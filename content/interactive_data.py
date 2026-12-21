@@ -176,9 +176,81 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "behav_ch18_piaget": {
+        "title": "Piaget's Stages of Cognitive Development Explorer (TPD p192-194; TOP p134)",
+        "types": [
+            {
+                "name": "Sensorimotor",
+                "badge": "Birth to 2 Years",
+                "hemodynamics": "Object Permanence | Six Substages",
+                "summary": "From reflexes to new behavior; object permanence attained at 18 months to 2 years. Dental use: give the child a toy to hold in the chair."
+            },
+            {
+                "name": "Preoperational",
+                "badge": "2 to 7 Years (TOP 2-6)",
+                "hemodynamics": "Preconceptual 2-4 | Intuitive 4-7",
+                "summary": "Symbols and words; one attribute at a time; fails the glass water test. Dental use: constructivism, cognitive equilibrium, animism ('Whistling Willie')."
+            },
+            {
+                "name": "Concrete Operational",
+                "badge": "7 to 11 Years (TOP 6-12)",
+                "hemodynamics": "Conservation | Reversibility",
+                "summary": "Seriation, transitivity, classification, decentering. Dental use: concrete instructions, let the child hold the mirror and suction tip."
+            },
+            {
+                "name": "Formal Operational",
+                "badge": "Beyond 11 Years (TOP 11-15)",
+                "hemodynamics": "Abstract Reasoning",
+                "summary": "Hypothetical problems, thinks about thinking. Dental use: understands health and prevention; esthetic and corrective treatment."
+            }
+        ]
+    },
+    "behav_ch18_learning_theories": {
+        "title": "Operant Conditioning Types Explorer (TPD p196; TOP p133)",
+        "types": [
+            {
+                "name": "Positive Reinforcement",
+                "badge": "Behavior Increases",
+                "hemodynamics": "Pleasant Stimulus Added",
+                "summary": "Toy given for behaving well during treatment; good behavior likely at future visits."
+            },
+            {
+                "name": "Negative Reinforcement",
+                "badge": "Behavior Increases",
+                "hemodynamics": "Unpleasant Stimulus Removed",
+                "summary": "A tantrum that lets the child escape the clinic is reinforced and recurs next time."
+            },
+            {
+                "name": "Omission (Time Out)",
+                "badge": "Behavior Decreases",
+                "hemodynamics": "Pleasant Stimulus Removed",
+                "summary": "Favourite toy taken away for a short time after a tantrum."
+            },
+            {
+                "name": "Punishment",
+                "badge": "Behavior Decreases",
+                "hemodynamics": "Unpleasant Stimulus Added",
+                "summary": "Palatal rake or tongue crib for tongue thrusting; mild form is voice control. TOP: use with caution."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
+    {
+        "id": "spot_ch18_white_coat",
+        "title": "Child Cries at the Sight of Any White Coat",
+        "clue": "A 4-year-old who had painful injections in hospital starts crying the moment the dentist in a white coat walks in, before anything is done.",
+        "diagnosis": "Classical conditioning with generalization (Pavlov).",
+        "viva_pearl": "Extinguished by subsequent visits without unpleasant experience; discrimination follows (TPD p195-196)."
+    },
+    {
+        "id": "spot_ch18_glass_water",
+        "title": "Says the Tall Glass Holds More Water",
+        "clue": "A 5-year-old watches equal water poured into a tall narrow glass and insists the tall glass now has more.",
+        "diagnosis": "Preoperational stage (Piaget) - no conservation, dominated by sensory impressions.",
+        "viva_pearl": "Explain simply: 'brushing makes your teeth white and smooth'; use animism such as 'Whistling Willie' (TPD p193)."
+    },
     {
         "id": "spot_ch54_leathery_dentin",
         "title": "Firm Leathery Discolored Dentin Over a Pulp Horn",
@@ -351,6 +423,24 @@ COMPARISON_PAIRS = [
             ["Shape", "I: horizontal (floating palate); II: pyramidal", "III: transverse"],
             ["Key sign", "I: malocclusion; II: telecanthus, nasal flattening", "III: dish face, CSF rhinorrhea"],
             ["Children", "I: uncommon before 10; II: commoner, may be unilateral", "III: rare"]
+        ]
+    },
+    {
+        "id": "comp_freud_erikson",
+        "title": "Freud versus Erikson (TPD p184-191; TOP p135)",
+        "table": [
+            ["Basis", "Freud: psychosexual, libido, erogenous zones", "Erikson: psychosocial, developmental tasks"],
+            ["Stages", "Freud: five (urethral added in TPD)", "Erikson: eight, whole life"],
+            ["Self", "Freud: unconscious instincts", "Erikson: conscious self as much as unconscious"]
+        ]
+    },
+    {
+        "id": "comp_classical_operant",
+        "title": "Classical versus Operant Conditioning (TPD p194-196)",
+        "table": [
+            ["Author", "Classical: Pavlov 1927", "Operant: Skinner 1938"],
+            ["Learning", "Classical: association of stimuli", "Operant: consequences of behavior"],
+            ["Dental", "Classical: white coat fear", "Operant: reward, time out, voice control"]
         ]
     },
 ]

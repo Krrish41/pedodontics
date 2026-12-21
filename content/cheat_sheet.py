@@ -2,13 +2,13 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapter 18 (Child Psychology); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
     {
         "id": "chap_rapid_revision_cheat_sheet",
-        "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+        "title": "Rapid Revision Master Cheat Sheet: Child Psychology, Pulp Therapy, Dental and Maxillofacial Trauma",
         "badge": "Rapid Revision Master Cheat Sheet",
         "category": "Rapid Revision & Cheat Sheet",
         "reading_time": "6 min read",
@@ -45,7 +45,9 @@ CHAPTERS = [
             "Root preparation for an avulsed tooth dry more than 60 minutes? (Answer: Citric acid, 2 percent stannous fluoride and doxycycline, 5 minutes each [TPD p759].)",
             "Are avulsed primary teeth replanted? (Answer: No [TPD p767; IADT 3 p13].)",
             "Commonest mandibular fracture site in children? (Answer: Condyle, bilateral in about 20 percent [TPD p781].)",
-            "Fluid bolus for shock in a traumatized child? (Answer: 20 mL/kg warm crystalloid [TPD p783].)"
+            "Fluid bolus for shock in a traumatized child? (Answer: 20 mL/kg warm crystalloid [TPD p783].)",
+            "Psychodynamic theories with years? (Answer: Freud 1905, Piaget 1952, Erikson 1963 [TPD p183].)",
+            "Four types of operant conditioning? (Answer: Positive reinforcement, negative reinforcement, omission, punishment [TPD p196].)"
         ],
         "sections": [
             {
@@ -105,6 +107,19 @@ CHAPTERS = [
 | **Fixation period** | TOP p518 | Children heal faster | 4-6 weeks vs 6-8 adults |
 | **Le Fort** | TPD p787-789 | I Guerin; II pyramidal; III transverse | MMF 2 weeks; avoid buttress under 12 |
 | **Orbit / nose** | TPD p790-791 | Roof under 7; no antral packing; open book nose | Blowout object under 5-6 cm; drain septal hematoma |"""
+            },
+            {
+                "title": "5. Master Matrix: Child Psychology (Chapter 18)",
+                "content": """| Theory | Author (year) | Core idea | Numbers / stages |
+| :--- | :--- | :--- | :--- |
+| **Psychosexual** | Freud 1905; triad 1923 | Id (pleasure), ego (reality), superego (conscience) | Oral 0-1.5, anal 1.5-3, urethral 3-4, phallic 4-5, latency 5-puberty, genital (TPD p185-187) |
+| **Psychosocial** | Erikson 1950 (book) / 1963 | Eight crises of developmental tasks | Trust 0-1, autonomy 1-2, initiative 2-6, industry 6-12, identity 12-18 (TPD p188-190) |
+| **Cognitive** | Piaget 1952 | Assimilation, accommodation, equilibration | Sensorimotor 0-2, preoperational 2-7, concrete 7-11, formal 11+ (TPD); 2-6, 6-12, 11-15 (TOP) |
+| **Classical conditioning** | Pavlov 1927 | Learning by association | Acquisition, generalization, extinction, discrimination (TPD p195) |
+| **Operant conditioning** | Skinner 1938 | Consequence shapes behavior | +R, -R increase; omission, punishment decrease (TPD p196) |
+| **Social learning** | Bandura 1963 | Modeling and reinforcement | Attention, retention, reproduction, motivation (TPD p197) |
+| **Hierarchy of needs** | Maslow 1943 paper / 1954 | Five-level pyramid | Physiologic, safety, belonging, esteem, self-actualization (TPD p197-198) |
+| **Object relations** | Mahler 1933 (TOP) | Separation-individualisation | 5-10, 10-16, 16-24, 24-36 months (TOP p132-133) |"""
             }
         ]
     }

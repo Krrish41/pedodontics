@@ -36,6 +36,7 @@ ACCENT_TEXT = _PORTAL_TOK['accentText']
 ACCENT_CONTRAST = _PORTAL_TOK['accentContrast']
 
 from content.chapters import CHAPTERS as c1
+from content.behav_child_psychology import CHAPTERS as c_behav18
 from content.pulp_vital_pulp_therapy import CHAPTERS as c_pulp54
 from content.pulp_nonvital_pulp_therapy import CHAPTERS as c_pulp55
 from content.surg_traumatic_injuries_anterior_teeth import CHAPTERS as c_surg63
@@ -45,7 +46,7 @@ from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_pulp54 + c_pulp55 + c_surg63 + c_surg65 + c_cheat
+ALL_CHAPTERS = c1 + c_behav18 + c_pulp54 + c_pulp55 + c_surg63 + c_surg65 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

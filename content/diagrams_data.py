@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, intuitive analogies, and active-recall flashcards
 for Pedodontics Pro. Zero textbook images or Unicode emojis.
-Coverage: Section 10 (Pediatric Endodontics), Chapters 54 and 55; Section 12, Chapters 63 and 65.
+Coverage: Section 5 (Behavioral Pedodontics), Chapter 18; Section 10 (Pediatric Endodontics), Chapters 54 and 55; Section 12, Chapters 63 and 65.
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -661,8 +661,185 @@ def _svg_ch65_lefort():
         </svg>''')
 
 
+def _box(x, y, w, h, col, lines, size=11):
+    out = [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="8" fill="#13223e" stroke="{col}" stroke-width="1.6"/>']
+    cy = y + h / 2 - (len(lines) - 1) * (size + 3) / 2 + size / 3
+    for i, (txt, fill, bold) in enumerate(lines):
+        fw = ' font-weight="700"' if bold else ''
+        out.append(f'<text x="{x + w / 2}" y="{cy + i * (size + 3)}" fill="{fill}" font-size="{size}"{fw} text-anchor="middle">{txt}</text>')
+    return "".join(out)
+
+
+def _svg_ch18_theory_tree():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CLASSIFICATION OF THEORIES OF CHILD PSYCHOLOGY (TPD p183; TOP p129, p132)")]
+    p.append(_box(310, 56, 200, 46, "#f43f5e", [("THEORIES OF", "#fda4af", True), ("CHILD PSYCHOLOGY", "#fda4af", True)], 12))
+    p.append('<path d="M410 102 L410 126 L210 126 L210 148 M410 126 L610 126 L610 148" fill="none" stroke="#94a3b8" stroke-width="2"/>')
+    p.append(_box(90, 148, 240, 44, "#fbbf24", [("1. PSYCHODYNAMIC", "#fbbf24", True), ("theories", "#e2e8f0", False)], 12))
+    p.append(_box(490, 148, 240, 44, "#38bdf8", [("2. LEARNING / BEHAVIOURAL", "#38bdf8", True), ("theories of behavior", "#e2e8f0", False)], 12))
+    left = [("Psychosexual", "Freud 1905"), ("Cognitive", "Piaget 1952"), ("Psychosocial", "Erikson 1963")]
+    right = [("Classical conditioning", "Pavlov 1927"), ("Operant conditioning", "Skinner 1938"), ("Hierarchy of needs", "Maslow 1954"), ("Social learning", "Bandura 1963")]
+    for i, (a, b) in enumerate(left):
+        y = 212 + i * 58
+        p.append(f'<line x1="210" y1="{y - 20}" x2="210" y2="{y}" stroke="#94a3b8"/>')
+        p.append(_box(110, y, 200, 44, "#fbbf24", [(a, "#e2e8f0", True), (b, "#94a3b8", False)]))
+    for i, (a, b) in enumerate(right):
+        y = 212 + i * 58
+        p.append(f'<line x1="610" y1="{y - 20}" x2="610" y2="{y}" stroke="#94a3b8"/>')
+        p.append(_box(510, y, 200, 44, "#38bdf8", [(a, "#e2e8f0", True), (b, "#94a3b8", False)]))
+    p.append(_box(110, 392, 200, 44, "#34d399", [("Object relations (TOP only)", "#e2e8f0", True), ("Mahler 1933", "#94a3b8", False)]))
+    p.append('<text x="410" y="456" fill="#94a3b8" font-size="10" text-anchor="middle">TOP calls group 2 "Behavioural theories"; Erikson dated 1950 by his book, Maslow 1943 by his paper (TPD p188, p197)</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch18_iceberg():
+    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="FREUD: THE ICEBERG AND THE PSYCHIC TRIAD (TPD p184-185; TOP p129)") + '''
+            <rect x="24" y="150" width="500" height="300" fill="#0c2a4a" opacity="0.7"/>
+            <line x1="24" y1="150" x2="524" y2="150" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6,4"/>
+            <text x="500" y="144" fill="#38bdf8" font-size="10" text-anchor="end">Water line</text>
+            <path d="M234 70 L294 70 L330 150 L198 150 Z" fill="#e2e8f0" opacity="0.9"/>
+            <path d="M198 150 L330 150 L372 210 L156 210 Z" fill="#cbd5e1" opacity="0.75"/>
+            <path d="M156 210 L372 210 L470 430 L60 430 Z" fill="#94a3b8" opacity="0.55"/>
+            <text x="264" y="118" fill="#0b1329" font-size="12" font-weight="700" text-anchor="middle">CONSCIOUS</text>
+            <text x="264" y="186" fill="#0b1329" font-size="12" font-weight="700" text-anchor="middle">PRECONSCIOUS</text>
+            <text x="264" y="300" fill="#0b1329" font-size="13" font-weight="700" text-anchor="middle">UNCONSCIOUS</text>
+            <text x="264" y="318" fill="#0b1329" font-size="10" text-anchor="middle">impulses, passions, inaccessible memories</text>
+            <rect x="236" y="96" width="60" height="230" fill="none" stroke="#fbbf24" stroke-width="2.5" rx="6"/>
+            <text x="266" y="344" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">EGO</text>
+            <rect x="306" y="120" width="54" height="130" fill="none" stroke="#34d399" stroke-width="2.5" rx="6"/>
+            <text x="372" y="262" fill="#34d399" font-size="11" font-weight="700">SUPEREGO</text>
+            <ellipse cx="190" cy="384" rx="60" ry="26" fill="none" stroke="#f43f5e" stroke-width="2.5"/>
+            <text x="190" y="388" fill="#f43f5e" font-size="12" font-weight="700" text-anchor="middle">ID</text>
+            <rect x="540" y="56" width="256" height="394" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
+            <text x="668" y="84" fill="#f43f5e" font-size="12.5" font-weight="700" text-anchor="middle">ID - pleasure principle</text>
+            <text x="668" y="102" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Present at birth; reservoir of instincts</text>
+            <text x="668" y="118" fill="#94a3b8" font-size="10" text-anchor="middle">Wants food whatever the circumstances</text>
+            <text x="668" y="160" fill="#fbbf24" font-size="12.5" font-weight="700" text-anchor="middle">EGO - reality principle</text>
+            <text x="668" y="178" fill="#e2e8f0" font-size="10.5" text-anchor="middle">From id at 2nd-6th month (TOP)</text>
+            <text x="668" y="194" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Executive organ; spans all three levels</text>
+            <text x="668" y="210" fill="#94a3b8" font-size="10" text-anchor="middle">Hunger must wait until food is given</text>
+            <text x="668" y="252" fill="#34d399" font-size="12.5" font-weight="700" text-anchor="middle">SUPEREGO - conscience</text>
+            <text x="668" y="270" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Internalized values of society</text>
+            <text x="668" y="286" fill="#94a3b8" font-size="10" text-anchor="middle">Shame and guilt (TOP); forms in phallic stage</text>
+            <text x="668" y="330" fill="#fda4af" font-size="11.5" font-weight="700" text-anchor="middle">ANXIETY (TOP p129)</text>
+            <text x="668" y="348" fill="#e2e8f0" font-size="10" text-anchor="middle">Discomfort from conflict between</text>
+            <text x="668" y="364" fill="#e2e8f0" font-size="10" text-anchor="middle">the three components</text>
+            <text x="668" y="404" fill="#94a3b8" font-size="10" text-anchor="middle">Tripartite structural model, 1923</text>
+            <text x="668" y="420" fill="#94a3b8" font-size="10" text-anchor="middle">Psychosexual theory, 1905</text>
+        </svg>''')
+
+
+def _svg_ch18_erikson():
+    steps = [("Trust vs Mistrust", "0-1 (TOP 0-1)", "Parent holds child"), ("Autonomy vs Doubt", "1-2 (TOP 2-3)", "Treatment is his choice"),
+             ("Initiative vs Guilt", "2-6 (TOP 4-5)", "Exploratory first visit"), ("Industry vs Inferiority", "6-12", "Attainable goals"),
+             ("Identity vs Role confusion", "12-18 (TOP 13-18)", "For him, not to him"), ("Intimacy vs Isolation", "19-40 (TOP 19-25)", "Esthetic, ortho"),
+             ("Generativity vs Stagnation", "40-65 (TOP 26-50)", ""), ("Integrity vs Despair", "65+ (TOP 50+)", "")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="ERIKSON: EIGHT PSYCHOSOCIAL CRISES (TPD p188-191; TOP p135)")]
+    for i, (c, a, d) in enumerate(steps):
+        x = 24 + i * 98
+        y = 400 - i * 42
+        col = "#f43f5e" if i < 5 else "#94a3b8"
+        p.append(f'<rect x="{x}" y="{y}" width="96" height="{450 - y}" fill="#13223e" stroke="{col}" stroke-width="1.5"/>')
+        p.append(f'<text x="{x + 48}" y="{y + 16}" fill="#fda4af" font-size="11" font-weight="700" text-anchor="middle">{i + 1}</text>')
+        words = c.split(" vs ")
+        p.append(f'<text x="{x + 48}" y="{y - 30}" fill="#e2e8f0" font-size="9.5" font-weight="700" text-anchor="middle">{words[0]}</text>')
+        p.append(f'<text x="{x + 48}" y="{y - 18}" fill="#e2e8f0" font-size="9.5" text-anchor="middle">vs {words[1]}</text>')
+        p.append(f'<text x="{x + 48}" y="{y - 6}" fill="#fbbf24" font-size="9" text-anchor="middle">{a}</text>')
+        if d:
+            p.append(f'<text x="{x + 48}" y="{y + 32}" fill="#94a3b8" font-size="8.5" text-anchor="middle">{d}</text>')
+    p.append('<text x="410" y="464" fill="#94a3b8" font-size="10" text-anchor="middle">Ages in years from the TPD text; TOP Table 4.4 in brackets. Red steps carry the dental applications.</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch18_piaget():
+    stages = [("SENSORIMOTOR", "0-2 y (TOP 0-2)", "Object permanence", "#34d399"), ("PREOPERATIONAL", "2-7 y (TOP 2-6)", "Animism, no conservation", "#fbbf24"),
+              ("CONCRETE OPERATIONAL", "7-11 y (TOP 6-12)", "Conservation, reversibility", "#38bdf8"), ("FORMAL OPERATIONAL", "11+ y (TOP 11-15)", "Abstract reasoning", "#f43f5e")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PIAGET: STAGES AND THE GLASS WATER EXPERIMENT (TPD p192-194; TOP p134)")]
+    for i, (n, a, f, col) in enumerate(stages):
+        x = 24 + i * 194
+        p.append(_box(x, 56, 186, 78, col, [(n, col, True), (a, "#e2e8f0", False), (f, "#94a3b8", False)], 11))
+    p.append('<rect x="24" y="150" width="772" height="300" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>')
+    p.append('<text x="410" y="176" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">GLASS WATER EXPERIMENT (Figs 18.5A to C)</text>')
+    glasses = [(90, 260, 70, 120, 60), (200, 260, 70, 120, 60), (380, 260, 70, 120, 60), (560, 210, 40, 170, 110)]
+    for gx, gy, gw, gh, wh in glasses:
+        p.append(f'<rect x="{gx}" y="{gy}" width="{gw}" height="{gh}" fill="none" stroke="#e2e8f0" stroke-width="2"/>')
+        p.append(f'<rect x="{gx + 2}" y="{gy + gh - wh}" width="{gw - 4}" height="{wh - 2}" fill="#38bdf8" opacity="0.6"/>')
+    p.append('<text x="180" y="404" fill="#e2e8f0" font-size="10.5" text-anchor="middle">A. Two equal glasses: child agrees equal</text>')
+    p.append('<path d="M460 300 L540 300" stroke="#fbbf24" stroke-width="2.5" marker-end="url(#arr18)"/>')
+    p.append('<defs><marker id="arr18" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#fbbf24"/></marker></defs>')
+    p.append('<text x="500" y="404" fill="#e2e8f0" font-size="10.5" text-anchor="middle">B-C. One poured into a tall narrow glass</text>')
+    p.append('<text x="680" y="270" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">Preoperational:</text>')
+    p.append('<text x="680" y="286" fill="#e2e8f0" font-size="10.5" text-anchor="middle">"the tall one has more"</text>')
+    p.append('<text x="680" y="318" fill="#38bdf8" font-size="11" font-weight="700" text-anchor="middle">Concrete operational:</text>')
+    p.append('<text x="680" y="334" fill="#e2e8f0" font-size="10.5" text-anchor="middle">"same amount" (reversibility)</text>')
+    p.append('<text x="410" y="432" fill="#94a3b8" font-size="10" text-anchor="middle">Thought dominated by immediate sensory impressions in the preoperational child</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch18_conditioning():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CLASSICAL CONDITIONING AND OPERANT TYPES (TPD p195-196; TOP p132-133)")]
+    p.append('<rect x="24" y="50" width="420" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>')
+    p.append('<text x="234" y="76" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">A. PAVLOV (1927): BELL-DOG</text>')
+    rows = [("Food (US)", "Salivation (UR)"), ("Bell alone (NS)", "No response"), ("Bell + food", "Salivation (UR)"), ("Bell alone (CS)", "Salivation (CR)")]
+    for i, (a, b) in enumerate(rows):
+        y = 96 + i * 62
+        p.append(_box(44, y, 160, 42, "#fbbf24", [(a, "#e2e8f0", True)]))
+        p.append(f'<line x1="204" y1="{y + 21}" x2="256" y2="{y + 21}" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr18b)"/>')
+        p.append(_box(262, y, 164, 42, "#38bdf8", [(b, "#e2e8f0", True)]))
+    p.append('<defs><marker id="arr18b" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#94a3b8"/></marker></defs>')
+    p.append('<text x="234" y="370" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Dental: handpiece sound + dentist, then dentist alone = anxiety</text>')
+    p.append('<text x="234" y="390" fill="#94a3b8" font-size="10" text-anchor="middle">Acquisition, generalization (white coats),</text>')
+    p.append('<text x="234" y="406" fill="#94a3b8" font-size="10" text-anchor="middle">extinction, discrimination</text>')
+    p.append('<rect x="460" y="50" width="336" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>')
+    p.append('<text x="628" y="76" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">B. SKINNER (1938): OPERANT GRID</text>')
+    p.append('<text x="602" y="104" fill="#94a3b8" font-size="10.5" text-anchor="middle">Stimulus ADDED</text><text x="730" y="104" fill="#94a3b8" font-size="10.5" text-anchor="middle">Stimulus REMOVED</text>')
+    p.append('<text x="500" y="170" fill="#94a3b8" font-size="10" text-anchor="middle">Pleasant</text><text x="500" y="290" fill="#94a3b8" font-size="10" text-anchor="middle">Unpleasant</text>')
+    p.append(_box(540, 114, 124, 110, "#34d399", [("POSITIVE", "#34d399", True), ("REINFORCEMENT", "#34d399", True), ("increases", "#e2e8f0", False), ("toy reward", "#94a3b8", False)], 10))
+    p.append(_box(668, 114, 124, 110, "#fbbf24", [("OMISSION", "#fbbf24", True), ("(time out)", "#fbbf24", True), ("decreases", "#e2e8f0", False), ("toy taken away", "#94a3b8", False)], 10))
+    p.append(_box(540, 232, 124, 110, "#f43f5e", [("PUNISHMENT", "#f43f5e", True), ("decreases", "#e2e8f0", False), ("palatal rake;", "#94a3b8", False), ("voice control", "#94a3b8", False)], 10))
+    p.append(_box(668, 232, 124, 110, "#38bdf8", [("NEGATIVE", "#38bdf8", True), ("REINFORCEMENT", "#38bdf8", True), ("increases", "#e2e8f0", False), ("tantrum escapes", "#94a3b8", False)], 10))
+    p.append('<text x="628" y="372" fill="#e2e8f0" font-size="10.5" text-anchor="middle">TOP: positive and negative reinforcement</text>')
+    p.append('<text x="628" y="388" fill="#e2e8f0" font-size="10.5" text-anchor="middle">suit the dental office; others with caution</text>')
+    p.append('<text x="628" y="420" fill="#94a3b8" font-size="10" text-anchor="middle">Bandura 1963: modeling - attention, retention,</text>')
+    p.append('<text x="628" y="436" fill="#94a3b8" font-size="10" text-anchor="middle">motoric reproduction, reinforcement and motivation</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch18_maslow():
+    tiers = [("SELF-ACTUALIZATION", "passion or mission; very few reach it", "#f43f5e"), ("ESTEEM", "self-respect, competence, appreciation", "#fb7185"),
+             ("LOVE AND BELONGING", "affection of parents, peers; inclusion", "#fbbf24"), ("SAFETY", "protection, stability, pain avoidance", "#38bdf8"),
+             ("PHYSIOLOGIC", "food, water, air, sleep, clothing", "#34d399")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="MASLOW: HIERARCHY OF NEEDS (TPD p197-198; TOP p135)")]
+    for i, (n, d, col) in enumerate(tiers):
+        y = 60 + i * 76
+        half_top = 30 + i * 62
+        half_bot = 30 + (i + 1) * 62
+        p.append(f'<path d="M{320 - half_top} {y} L{320 + half_top} {y} L{320 + half_bot} {y + 72} L{320 - half_bot} {y + 72} Z" fill="#13223e" stroke="{col}" stroke-width="2"/>')
+        p.append(f'<text x="320" y="{y + 34}" fill="{col}" font-size="11.5" font-weight="700" text-anchor="middle">{5 - i}. {n}</text>')
+        p.append(f'<text x="320" y="{y + 52}" fill="#94a3b8" font-size="9.5" text-anchor="middle">{d}</text>')
+    p.append('<line x1="676" y1="430" x2="676" y2="80" stroke="#fbbf24" stroke-width="2.5" marker-end="url(#arr18c)"/>')
+    p.append('<defs><marker id="arr18c" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#fbbf24"/></marker></defs>')
+    p.append('<text x="700" y="110" fill="#fbbf24" font-size="10.5">Rational</text><text x="700" y="124" fill="#fbbf24" font-size="10.5">intellectual</text>')
+    p.append('<text x="700" y="410" fill="#fbbf24" font-size="10.5">Instinctive</text><text x="700" y="424" fill="#fbbf24" font-size="10.5">motives</text>')
+    p.append('<text x="720" y="250" fill="#e2e8f0" font-size="10" text-anchor="middle">Lower need first</text>')
+    p.append('<text x="720" y="266" fill="#94a3b8" font-size="9.5" text-anchor="middle">Afraid child needs</text>')
+    p.append('<text x="720" y="280" fill="#94a3b8" font-size="9.5" text-anchor="middle">safety more than adult</text></svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "behav_ch18_definitions_theories" in ch_id:
+        return _svg_ch18_theory_tree()
+    if "behav_ch18_freud" in ch_id:
+        return _svg_ch18_iceberg()
+    if "behav_ch18_erikson" in ch_id:
+        return _svg_ch18_erikson()
+    if "behav_ch18_piaget" in ch_id:
+        return _svg_ch18_piaget()
+    if "behav_ch18_learning_theories" in ch_id:
+        return _svg_ch18_conditioning()
+    if "behav_ch18_maslow_mahler" in ch_id:
+        return _svg_ch18_maslow()
     if "surg_ch65_maxillofacial_evaluation" in ch_id:
         return _svg_ch65_skull()
     if "surg_ch65_soft_tissue_injuries" in ch_id:
@@ -705,6 +882,30 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "behav_ch18_definitions_theories": {
+        "title": "Different Maps of the Same City",
+        "analogy": "A road map, a metro map and a tourist map all show the same city but help with different trips. The theories of child psychology are maps of the same child: some show the inner forces and stages (psychodynamic), others show how habits are learned (learning theories). The dentist picks the map that fits the problem in the chair."
+    },
+    "behav_ch18_freud": {
+        "title": "An Iceberg With Three Crew Members",
+        "analogy": "Only the tip of an iceberg shows above water; most of it is hidden. Freud saw the mind that way, steered by three crew: an impatient passenger who wants everything now (id), a captain who checks the weather and decides (ego), and a strict rule-keeper (superego)."
+    },
+    "behav_ch18_erikson": {
+        "title": "Eight Levels of a Video Game",
+        "analogy": "Each level of a game has one boss to beat before the next level opens. Erikson's eight stages are levels, each with one crisis; a child who skips a boss carries that weakness into every later level, so the dentist helps the child win the boss of the current level."
+    },
+    "behav_ch18_piaget": {
+        "title": "Software Upgrades of the Mind",
+        "analogy": "A phone with old software cannot run a new app, however clearly you explain it. A 5-year-old runs 'preoperational' software, so explain brushing as 'it makes teeth shiny'; by 12 the mind has the upgrade to understand germs, acids and prevention."
+    },
+    "behav_ch18_learning_theories": {
+        "title": "The Doorbell and the Biscuit Jar",
+        "analogy": "A dog that hears the doorbell every time biscuits arrive soon drools at the bell alone (classical conditioning). Give a child a sticker after a calm visit and calm visits become more likely (operant). Let the child watch a calm sibling first and the child copies the calm (social learning)."
+    },
+    "behav_ch18_maslow_mahler": {
+        "title": "Building a House From the Foundation Up",
+        "analogy": "You cannot paint the top floor of a house that has no foundation. A hungry, frightened child is missing the lower floors - food and safety - so praise and explanations (the upper floors) cannot hold until the child first feels safe."
+    },
     "pulp_ch54_indirect_pulp_capping": {
         "title": "Scraping Rot Off a Wooden Beam",
         "analogy": "Think of a beam with surface rot: you scrape away the soft, crumbling, rotten outer layer, but stop when the wood is merely stained yet firm, because digging further would go straight through. Seal it with varnish and the sound wood underneath hardens and strengthens itself over the following weeks."
@@ -784,6 +985,36 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "behav_ch18_definitions_theories": [
+        {"q": "Define child psychology.", "a": "The science that deals with the mental power or an interaction through (TPD) / between (TOP) the conscious and subconscious element in a child (TPD p182; TOP p128)."},
+        {"q": "Define behaviour management (Wright 1975).", "a": "The means by which the dental health team effectively and efficiently performs treatment for a child and simultaneously instills a positive dental attitude in the child (TOP p128)."},
+        {"q": "Two groups of child psychology theories?", "a": "Psychodynamic (Freud, Piaget, Erikson) and learning / behavioural (Pavlov, Skinner, Maslow, Bandura) (TPD p183)."}
+    ],
+    "behav_ch18_freud": [
+        {"q": "Psychic triad and governing principles?", "a": "Id - pleasure; ego - reality; superego - conscience (TPD p185)."},
+        {"q": "Freud's stages with TPD ages?", "a": "Oral 0-1.5, anal 1.5-3, urethral 3-4, phallic 4-5, latency 5-puberty, genital puberty on (TPD p185-187)."},
+        {"q": "Symptoms of oral fixation?", "a": "Smoking, nail biting, drinking, sarcasm (TPD p185)."}
+    ],
+    "behav_ch18_erikson": [
+        {"q": "Erikson's first four crises?", "a": "Trust vs mistrust, autonomy vs doubt, initiative vs guilt, industry vs inferiority (TPD p188-189)."},
+        {"q": "Stage of the first dental visit?", "a": "Initiative vs guilt - exploratory visit with little work (TPD p189)."},
+        {"q": "Adolescent rule for orthodontics?", "a": "Treat if the child wants it; done for him, not to him (TPD p190)."}
+    ],
+    "behav_ch18_piaget": [
+        {"q": "Piaget's stages (TPD)?", "a": "Sensorimotor 0-2, preoperational 2-7, concrete 7-11, formal beyond 11 (TPD p192)."},
+        {"q": "Assimilation vs accommodation?", "a": "Fitting new information into existing schemas vs altering schemas (TPD p191-192)."},
+        {"q": "Three areas of focus in the preoperational stage?", "a": "Constructivism, cognitive equilibrium, animism (TPD p193)."}
+    ],
+    "behav_ch18_learning_theories": [
+        {"q": "Principles of classical conditioning?", "a": "Acquisition, generalization, extinction, discrimination (TPD p195)."},
+        {"q": "Four types of operant conditioning?", "a": "Positive reinforcement, negative reinforcement, omission (time out), punishment (TPD p196)."},
+        {"q": "Processes of modeling (Bandura)?", "a": "Attentional, retention, motoric reproduction, reinforcement and motivation (TPD p197)."}
+    ],
+    "behav_ch18_maslow_mahler": [
+        {"q": "Maslow's five levels?", "a": "Physiologic, safety, love and belonging, esteem, self-actualization (TPD p197-198)."},
+        {"q": "Mahler's separation-individualisation subphases?", "a": "Differentiation 5-10, practicing 10-16, rapprochement 16-24, consolidation 24-36 months (TOP p132-133)."},
+        {"q": "Characteristic anxiety of differentiation?", "a": "Stranger anxiety (TOP p133)."}
+    ],
     "pulp_ch54_indirect_pulp_capping": [
         {"q": "Define indirect pulp capping (Ingle).", "a": "A procedure where a small amount of carious dentin is retained in deep areas of the cavity to avoid pulp exposure, followed by a suitable medicament and restorative material that seals off the carious dentin and encourages pulp recovery (TPD p639)."},
         {"q": "Eidelman's (1965) objectives of IPC?", "a": "Arrest the carious process, promote dentin sclerosis, stimulate tertiary dentin, remineralize carious dentin (TPD p639)."},
