@@ -95,6 +95,63 @@
     ]
   },
   {
+    "id": "pulpectomy-in-primary-teeth-definitions-indications-root-canal-anatomy-and-procedure",
+    "title": "Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure",
+    "category": "Pulp Therapy",
+    "readMinutes": 18,
+    "readingTime": "18 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 6,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/pulpectomy-in-primary-teeth-definitions-indications-root-canal-anatomy-and-procedure",
+    "order": 6,
+    "tags": [
+      "Pulp Therapy",
+      "pedo",
+      "pulpectomy-in-primary-teeth-definitions-indications-root-canal-anatomy-and-procedure"
+    ]
+  },
+  {
+    "id": "obturation-of-primary-teeth-ideal-requirements-techniques-and-materials",
+    "title": "Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials",
+    "category": "Pulp Therapy",
+    "readMinutes": 15,
+    "readingTime": "15 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 7,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/obturation-of-primary-teeth-ideal-requirements-techniques-and-materials",
+    "order": 7,
+    "tags": [
+      "Pulp Therapy",
+      "pedo",
+      "obturation-of-primary-teeth-ideal-requirements-techniques-and-materials"
+    ]
+  },
+  {
+    "id": "apexification-of-nonvital-immature-permanent-teeth",
+    "title": "Apexification of Nonvital Immature Permanent Teeth",
+    "category": "Pulp Therapy",
+    "readMinutes": 16,
+    "readingTime": "16 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 8,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/apexification-of-nonvital-immature-permanent-teeth",
+    "order": 8,
+    "tags": [
+      "Pulp Therapy",
+      "pedo",
+      "apexification-of-nonvital-immature-permanent-teeth"
+    ]
+  },
+  {
     "id": "rapid-revision-master-cheat-sheet-pulp-therapy",
     "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy",
     "category": "Rapid Revision & Cheat Sheet",
@@ -103,10 +160,10 @@
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
-    "chapter": 6,
+    "chapter": 9,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy",
-    "order": 6,
+    "order": 9,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",

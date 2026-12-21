@@ -60,6 +60,35 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "pulp_ch55_obturation_materials": {
+        "title": "Primary Root Canal Filling Materials Explorer (TPD p662-664; TOP p361)",
+        "types": [
+            {
+                "name": "Zinc Oxide Eugenol",
+                "badge": "Most Commonly Used",
+                "hemodynamics": "Slow Resorption | Sets Hard",
+                "summary": "Bonastre 1837, Chisholm 1876, Sweet 1930. Limitations: slow resorption, periapical irritation, bone and cementum necrosis, deflects successor."
+            },
+            {
+                "name": "Iodoform Pastes (KRI, Maisto, Walkhoff)",
+                "badge": "Bactericidal, Resorbable",
+                "hemodynamics": "Does Not Set | Removable",
+                "summary": "KRI: iodoform 80.8%, camphor 4.86%, parachlorophenol 2.025%, menthol 1.215%; KRI 84% versus ZOE 65% (Holan 1993)."
+            },
+            {
+                "name": "Calcium Hydroxide with Iodoform (Vitapex, Metapex)",
+                "badge": "Nearly Ideal",
+                "hemodynamics": "Resorbs Faster Than Root | Radiopaque",
+                "summary": "Extruded material resorbed in 1 or 2 weeks without foreign body reaction; 96 to 100 percent success."
+            },
+            {
+                "name": "Gutta Percha",
+                "badge": "Contraindicated",
+                "hemodynamics": "Non-resorbable",
+                "summary": "Not used in primary teeth because it does not resorb (TOP p361)."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -91,6 +120,20 @@ SPOTTER_HOTSPOTS = [
         "diagnosis": "Successful Cvek partial pulpotomy (apexogenesis).",
         "viva_pearl": "Mejare and Cvek 1978; permanent restoration with amalgam after the bridge is seen (TPD p651)."
     },
+    {
+        "id": "spot_ch55_dark_oozing",
+        "title": "Dark Red, Slowly Oozing Bleeding From Radicular Stumps",
+        "clue": "During a planned pulpotomy of a primary molar the canal orifices keep oozing dark blood that a moist pellet cannot stop; no periapical change on radiograph.",
+        "diagnosis": "Radicular pulpitis - convert to single visit pulpectomy.",
+        "viva_pearl": "Extension of the pulpotomy, decided on the spot (TPD p658)."
+    },
+    {
+        "id": "spot_ch55_blunderbuss",
+        "title": "Wide Open Apex With Thin Divergent Walls",
+        "clue": "Nonvital immature permanent incisor; radiograph shows a canal widening toward a wide open apex.",
+        "diagnosis": "Blunderbuss canal - indication for apexification.",
+        "viva_pearl": "Ca(OH)2 2 mm short of apex, re-entry after 6 to 24 months; or MTA plug 3 to 4 mm (TPD p664-666)."
+    },
 ]
 
 COMPARISON_PAIRS = [
@@ -110,6 +153,23 @@ COMPARISON_PAIRS = [
             ["Fixation", "Formocresol: reversible, zones migrate apically", "Glutaraldehyde: cross-linking, fixed zone superficial"],
             ["Elimination", "Formocresol: systemic distribution", "Glutaraldehyde: 90 percent gone in 3 days"],
             ["Clinical success (Table 8.9)", "Formocresol: about 95% at 2 years", "Glutaraldehyde: 98-100%"]
+        ]
+    },
+    {
+        "id": "comp_apexogenesis_apexification",
+        "title": "Apexogenesis versus Apexification (TOP Table 8.13; TPD p654, p664)",
+        "table": [
+            ["Pulp", "Apexogenesis: vital, minimal inflammation", "Apexification: necrotic (pulpless)"],
+            ["Procedure", "Apexogenesis: capping or pulpotomy with Ca(OH)2", "Apexification: canal filled with Ca(OH)2 or MTA plug"],
+            ["Outcome", "Apexogenesis: normal root end development", "Apexification: calcific barrier more commonly"]
+        ]
+    },
+    {
+        "id": "comp_single_multiple_pulpectomy",
+        "title": "Single versus Multiple Visit Pulpectomy (TPD p658-661)",
+        "table": [
+            ["Indication", "Single: uncontrollable dark red bleeding, no periapical change", "Multiple: abscess, sinus, necrosis with periapical involvement"],
+            ["Visits", "Single: one", "Multiple: three, 5 to 7 days apart"]
         ]
     },
 ]

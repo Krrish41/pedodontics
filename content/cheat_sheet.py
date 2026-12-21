@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 10, Chapter 54 (Pulp Therapy for Vital Teeth).
+Current coverage: Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth).
 """
 
 CHAPTERS = [
@@ -18,7 +18,10 @@ CHAPTERS = [
             "Pulpotomy (Finn 1995); classification: devitalization, preservation, regeneration, mortal (TPD p645).",
             "Buckley's formocresol (1904): cresol 35, glycerol 15, formaldehyde 19, water 31; 1/5 strength for 4 min (TPD p646-647).",
             "Glutaraldehyde 2-5% (Kopel 1979); ferric sulfate 15.5%; electrosurgery 40% power, 1 s arc (TPD p649-650; TOP p354).",
-            "MTA: Torabinejad 1995, pH 10.2 to 12.5, 70 MPa; Cvek's pulpotomy: Mejare and Cvek 1978 (TPD p651-652)."
+            "MTA: Torabinejad 1995, pH 10.2 to 12.5, 70 MPa; Cvek's pulpotomy: Mejare and Cvek 1978 (TPD p651-652).",
+            "Pulpectomy (Mathewson 1995); multiple visit indications by Paterson and Curzon 1992; appointments 5 to 7 days apart (TPD p657-661).",
+            "Working length 2 to 3 mm short; minimum file 30 to 35; gutta percha contraindicated in primary teeth (TOP p360-361).",
+            "Apexification: Ca(OH)2 2 mm short of apex, re-entry 6 to 24 months; MTA plug 3 to 4 mm, checked after 2 days (TPD p665-666)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -31,7 +34,10 @@ CHAPTERS = [
             "Who proposed Cvek's pulpotomy? (Answer: Mejare and Cvek, 1978 [TPD p651].)",
             "MTA set pH? (Answer: 12.5 [TPD p652].)",
             "Which laser is used for pulpotomy? (Answer: Nd:YAG at 20 Hz [TPD p650].)",
-            "Define apexogenesis. (Answer: Treatment of a vital pulp by capping or pulpotomy to permit continued root growth and closure of the open apex [TPD p654].)"
+            "Define apexogenesis. (Answer: Treatment of a vital pulp by capping or pulpotomy to permit continued root growth and closure of the open apex [TPD p654].)",
+            "Who gave ideal requirements of primary root canal fillings? (Answer: Castagnola [TPD p661].)",
+            "Who advocated the lentulospiral technique? (Answer: Kopel, 1970 [TPD p662].)",
+            "List Frank's criteria for apexification. (Answer: Apex closed with minimum canal recession; closed with no change in root space; radiographic calcific bridge; definite stop on instrumentation [TPD p666].)"
         ],
         "sections": [
             {
@@ -48,6 +54,21 @@ CHAPTERS = [
 | **Electrosurgery** | Mark / Mack and Dean 1993 | Non-chemical devitalization | 40% power, 1-2 mm, 1 s arc, 5 s cool, 99% |
 | **MTA** | Torabinejad 1995 | Regeneration pulpotomy, capping | pH 10.2 to 12.5; 70 MPa; 4 h set |
 | **Cvek's pulpotomy** | Mejare and Cvek 1978 | Young permanent tooth, open apex | AAPD: 1-3 mm depth, exposure 4 mm or less, up to 9 days |"""
+            },
+            {
+                "title": "2. Master Matrix: Nonvital Pulp Therapy (Chapter 55)",
+                "content": """| Item | Author / source | Key point | Key numbers |
+| :--- | :--- | :--- | :--- |
+| **Pulpectomy** | Mathewson 1995; Finn | Pulp canal treatment preferred term (TPD p657) | Rabinowitch 1363 canals: 5.5 / 7.7 visits |
+| **Multiple visit pulpectomy** | Paterson and Curzon 1992 | Abscess, sinus, periapical involvement | 3 visits, 5-7 days apart; recall 1 week |
+| **Cleaning and shaping** | TOP Reference | Relative pulpectomy, selective filing | WL 2-3 mm short; file 30-35 |
+| **Ideal requirements** | Castagnola | Resorbs with root, harmless to germ | None fulfils all (TOP p360) |
+| **Pressure syringe** | Greenberg; Spedding and Krakow 1965 (TOP: Camp 1984) | ZOE placement | 1 mm short, 3 mm per quarter turn |
+| **Lentulospiral / incremental** | Kopel 1970 / Gould 1972 | Paste filling | - |
+| **ZOE** | Bonastre 1837; Chisholm 1876; Sweet 1930 | Slow resorption | Holan 1993: 65% |
+| **KRI / Vitapex** | - | Resorbable iodoform pastes | KRI 84%; Vitapex 96-100%, extrusion resorbs in 1-2 weeks |
+| **Apexification (Ca(OH)2)** | Frank 1966 (CMCP); Weine 1976 | Nonvital open apex | 2 mm short; 6-24 months; size 35 file test |
+| **Apexification (MTA)** | TPD p666; AAPD p7 | Apical plug | 3-4 mm; 2 days; recall 3-6 months; above 94% |"""
             }
         ]
     }

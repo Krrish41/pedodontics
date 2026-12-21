@@ -37,12 +37,13 @@ ACCENT_CONTRAST = _PORTAL_TOK['accentContrast']
 
 from content.chapters import CHAPTERS as c1
 from content.pulp_vital_pulp_therapy import CHAPTERS as c_pulp54
+from content.pulp_nonvital_pulp_therapy import CHAPTERS as c_pulp55
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_pulp54 + c_cheat
+ALL_CHAPTERS = c1 + c_pulp54 + c_pulp55 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []
@@ -296,8 +297,8 @@ li {{
     <div class="cover-subtitle">15-Mark University Examination Master Monograph</div>
     <div class="cover-meta">
         <strong>Curriculum:</strong> Final-Year BDS (Year IV · Pedodontics)<br>
-        <strong>Primary Reference:</strong> Add primary source acronym when authoring Module 1<br>
-        <strong>Core Inclusions:</strong> Complete Dentures, Removable &amp; Fixed Partial Dentures, Maxillofacial Prosthetics &amp; 10-Tier Exam Blueprints
+        <strong>Primary Reference:</strong> TPD Reference, merged with TOP Reference (AAPD and IADT guidelines as supplements)<br>
+        <strong>Core Inclusions:</strong> Pulp Therapy, Behaviour Management, Dental Caries, Preventive and Restorative Dentistry, Trauma &amp; 10-Tier Exam Blueprints
     </div>
 </div>
 """)

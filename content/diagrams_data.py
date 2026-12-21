@@ -2,20 +2,12 @@
 """
 Original inline SVG schematics, intuitive analogies, and active-recall flashcards
 for Pedodontics Pro. Zero textbook images or Unicode emojis.
-Coverage: Section 10 (Pediatric Endodontics), Chapter 54.
+Coverage: Section 10 (Pediatric Endodontics), Chapters 54 and 55.
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
 
 _TITLE = '<text x="{x}" y="32" fill="#fb7185" font-size="15" font-weight="700" text-anchor="middle">{t}</text>'
-
-
-def _molar_outline(x, y, s=1.0):
-    """Generic primary molar crown and two divergent roots, origin at top-left of crown."""
-    return f'''
-            <g transform="translate({x},{y}) scale({s})">
-                <path d="M10 70 Q0 20 40 10 Q80 0 120 10 Q160 0 200 10 Q240 20 230 70 L222 130 Q200 150 170 140 L178 300 Q168 320 150 300 L128 160 L112 160 L90 300 Q72 320 62 300 L70 140 Q40 150 18 130 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>
-            </g>'''
 
 
 def _svg_ch54_ipc_layers():
@@ -208,6 +200,122 @@ def _svg_ch54_cvek_apexogenesis():
         </svg>''')
 
 
+def _svg_ch55_pulpectomy():
+    panels = [
+        ("1. ACCESS AND EXTIRPATION", "Deroof chamber; broach removes pulp", "Do not grind the thin pulpal floor"),
+        ("2. CLEANING AND SHAPING", "File 2-3 mm short of radiographic apex", "Minimum size 30-35; NaOCl, RC-prep"),
+        ("3. OBTURATION", "Resorbable paste; chamber sealed", "Stainless steel crown; recall 1 week"),
+    ]
+    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PULPECTOMY IN A PRIMARY MOLAR (TPD p658-661; TOP p357-360)")]
+    for i, (head, l1, l2) in enumerate(panels):
+        x = 24 + i * 262
+        parts.append(f'''
+            <g transform="translate({x},50)">
+                <rect width="250" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
+                <rect width="250" height="28" fill="#9f1239" rx="8"/>
+                <text x="125" y="19" fill="#fff" font-size="11.5" font-weight="700" text-anchor="middle">{head}</text>
+                <path d="M30 90 Q24 60 60 54 Q125 44 190 54 Q226 60 220 90 L214 140 Q196 156 176 150 L190 300 Q180 316 168 300 L144 176 L106 176 L82 300 Q70 316 60 300 L74 150 Q54 156 36 140 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>
+                <ellipse cx="125" cy="330" rx="40" ry="22" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
+                <text x="125" y="334" fill="#94a3b8" font-size="9.5" text-anchor="middle">Successor bud</text>
+                <text x="125" y="372" fill="#e2e8f0" font-size="10.5" text-anchor="middle">{l1}</text>
+                <text x="125" y="390" fill="#fbbf24" font-size="10" text-anchor="middle">{l2}</text>''')
+        if i == 0:
+            parts.append('''
+                <rect x="82" y="96" width="86" height="34" fill="#0b1329" stroke="#f87171"/>
+                <path d="M96 176 L80 290" stroke="#9f1239" stroke-width="8"/>
+                <path d="M154 176 L176 290" stroke="#9f1239" stroke-width="8"/>
+                <line x1="150" y1="60" x2="168" y2="250" stroke="#e2e8f0" stroke-width="2"/>
+                <text x="200" y="110" fill="#e2e8f0" font-size="9.5">Broach</text>''')
+        elif i == 1:
+            parts.append('''
+                <rect x="82" y="96" width="86" height="34" fill="#0b1329" stroke="#f87171"/>
+                <path d="M96 176 L84 272" stroke="#475569" stroke-width="8"/>
+                <path d="M154 176 L170 272" stroke="#475569" stroke-width="8"/>
+                <line x1="150" y1="60" x2="168" y2="272" stroke="#fbbf24" stroke-width="2.5"/>
+                <line x1="150" y1="272" x2="200" y2="272" stroke="#fbbf24" stroke-dasharray="3,3"/>
+                <line x1="150" y1="298" x2="200" y2="298" stroke="#94a3b8" stroke-dasharray="3,3"/>
+                <text x="206" y="290" fill="#fbbf24" font-size="9.5">2-3 mm</text>''')
+        else:
+            parts.append('''
+                <path d="M26 92 L32 52 Q125 36 218 52 L224 92 Z" fill="#94a3b8"/>
+                <rect x="82" y="96" width="86" height="34" fill="#e7e5e4"/>
+                <path d="M96 176 L84 272" stroke="#fde68a" stroke-width="8"/>
+                <path d="M154 176 L170 272" stroke="#fde68a" stroke-width="8"/>
+                <text x="125" y="118" fill="#0f172a" font-size="9.5" text-anchor="middle">Seal</text>''')
+        parts.append('''
+            </g>''')
+    parts.append('''
+        </svg>''')
+    return "".join(parts)
+
+
+def _svg_ch55_obturation():
+    methods = [
+        ("PRESSURE SYRINGE", "Greenberg; Spedding and Krakow 1965", "Needle 1 mm short; withdraw 3 mm", "per quarter turn"),
+        ("LENTULOSPIRAL", "Kopel 1970", "Rotated to predetermined length;", "add paste until filled"),
+        ("INCREMENTAL (PLUGGER)", "Gould 1972", "Thick mix shaped like a flame,", "tapped apically with plugger"),
+        ("TUBERCULIN SYRINGE", "Aylord and Johnson 1987", "26 gauge, 3/8 inch needle;", "slow finger pressure"),
+    ]
+    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="OBTURATION TECHNIQUES FOR PRIMARY TEETH (TPD p661-662)")]
+    for i, (name, who, l1, l2) in enumerate(methods):
+        x = 24 + (i % 2) * 392
+        y = 50 + (i // 2) * 206
+        parts.append(f'''
+            <g transform="translate({x},{y})">
+                <rect width="380" height="194" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
+                <text x="250" y="30" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">{name}</text>
+                <text x="250" y="52" fill="#94a3b8" font-size="10" text-anchor="middle">{who}</text>
+                <text x="250" y="96" fill="#e2e8f0" font-size="10.5" text-anchor="middle">{l1}</text>
+                <text x="250" y="114" fill="#e2e8f0" font-size="10.5" text-anchor="middle">{l2}</text>
+                <path d="M40 30 L80 30 L74 170 Q60 184 46 170 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="1.8"/>
+                <path d="M52 40 L68 40 L64 150 L56 150 Z" fill="#fde68a"/>''')
+        if i == 0:
+            parts.append('''
+                <rect x="54" y="0" width="12" height="20" fill="#94a3b8"/>
+                <line x1="60" y1="20" x2="60" y2="140" stroke="#cbd5e1" stroke-width="2"/>''')
+        elif i == 1:
+            parts.append('''
+                <path d="M60 10 L60 30 Q54 40 66 50 Q54 60 66 70 Q54 80 66 90 Q54 100 66 110 Q54 120 60 130" fill="none" stroke="#fbbf24" stroke-width="2"/>''')
+        elif i == 2:
+            parts.append('''
+                <rect x="54" y="0" width="12" height="40" fill="#94a3b8"/>
+                <path d="M56 100 Q60 80 64 100 Q60 120 56 100 Z" fill="#f59e0b"/>''')
+        else:
+            parts.append('''
+                <rect x="48" y="0" width="24" height="16" fill="#94a3b8"/>
+                <line x1="60" y1="16" x2="60" y2="120" stroke="#cbd5e1" stroke-width="1.5"/>''')
+        parts.append('''
+                <text x="250" y="160" fill="#fbbf24" font-size="10" text-anchor="middle">Prevent extrusion; check by radiograph</text>
+            </g>''')
+    parts.append('''
+        </svg>''')
+    return "".join(parts)
+
+
+def _svg_ch55_apexification():
+    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="APEXIFICATION: CALCIUM HYDROXIDE VERSUS MTA APICAL PLUG (TPD p665-666)") + '''
+            <rect x="24" y="50" width="380" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
+            <text x="214" y="74" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">A. CALCIUM HYDROXIDE</text>
+            <path d="M150 96 L278 96 L272 200 L286 410 L262 410 L240 220 L188 220 L166 410 L142 410 L156 200 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>
+            <path d="M192 110 L236 110 L256 380 L172 380 Z" fill="#f1f5f9"/>
+            <text x="214" y="250" fill="#0f172a" font-size="11" font-weight="700" text-anchor="middle">Ca(OH)2</text>
+            <text x="214" y="266" fill="#0f172a" font-size="9.5" text-anchor="middle">+ BaSO4</text>
+            <path d="M166 406 Q214 392 262 406" fill="none" stroke="#34d399" stroke-width="4"/>
+            <text x="300" y="392" fill="#94a3b8" font-size="9.5">2 mm short</text>
+            <text x="214" y="432" fill="#34d399" font-size="10" text-anchor="middle">Calcific barrier: re-enter after 6-24 months</text>
+
+            <rect x="416" y="50" width="380" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
+            <text x="606" y="74" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">B. MTA APICAL PLUG</text>
+            <path d="M542 96 L670 96 L664 200 L678 410 L654 410 L632 220 L580 220 L558 410 L534 410 L548 200 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>
+            <path d="M584 110 L628 110 L644 340 L568 340 Z" fill="#fb7185"/>
+            <text x="606" y="230" fill="#0f172a" font-size="11" font-weight="700" text-anchor="middle">Gutta percha</text>
+            <path d="M568 340 L644 340 L654 408 L558 408 Z" fill="#cbd5e1"/>
+            <text x="606" y="380" fill="#0f172a" font-size="11" font-weight="700" text-anchor="middle">MTA 3-4 mm</text>
+            <text x="606" y="432" fill="#34d399" font-size="10" text-anchor="middle">Hardening checked after 2 days; recall 3-6 months</text>
+            <text x="410" y="462" fill="#94a3b8" font-size="10" text-anchor="middle">Thin divergent (blunderbuss) walls remain - fracture risk</text>
+        </svg>''')
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
     if "pulp_ch54_indirect_pulp_capping" in ch_id:
@@ -220,6 +328,12 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch54_agent_map()
     if "pulp_ch54_current_concepts_cvek_apexogenesis" in ch_id:
         return _svg_ch54_cvek_apexogenesis()
+    if "pulp_ch55_pulpectomy_primary_teeth" in ch_id:
+        return _svg_ch55_pulpectomy()
+    if "pulp_ch55_obturation_materials" in ch_id:
+        return _svg_ch55_obturation()
+    if "pulp_ch55_apexification" in ch_id:
+        return _svg_ch55_apexification()
     return ""
 
 
@@ -243,6 +357,18 @@ LAYMAN_ANALOGIES = {
     "pulp_ch54_current_concepts_cvek_apexogenesis": {
         "title": "Letting a Sapling Finish Growing",
         "analogy": "A young tree with a damaged crown can still grow its roots if you trim only the damaged part and protect the rest. Cvek pulpotomy and apexogenesis trim just the injured pulp so the living tissue can keep building the root longer and its walls thicker."
+    },
+    "pulp_ch55_pulpectomy_primary_teeth": {
+        "title": "Cleaning a Tangle of Old Pipes",
+        "analogy": "A primary molar's canals are like a tangle of thin, branching old pipes that are already being dismantled from below. You cannot scrub every branch, so you flush them with a strong cleaner, stop well short of the crumbling end, and fill them with a material that will dissolve away when the pipes are removed."
+    },
+    "pulp_ch55_obturation_materials": {
+        "title": "Temporary Filler in a Wall Due for Demolition",
+        "analogy": "If a wall is going to be knocked down for a new one, you patch its holes with a soft filler that crumbles away with it, never with steel rods that would block the new wall. Primary root fillings must likewise resorb with the root and spare the permanent tooth waiting underneath, which is why gutta percha is not used."
+    },
+    "pulp_ch55_apexification": {
+        "title": "Building a Stop at the End of a Wide Pipe",
+        "analogy": "A wide, open-ended pipe cannot hold a plug pushed from above because nothing stops it falling through. Apexification first builds a hard shelf at the open end - slowly with calcium hydroxide, or at once with an MTA plug - so the filling can then be packed firmly against it."
     },
 }
 
@@ -281,5 +407,26 @@ FLASHCARDS = {
         {"q": "Who proposed Cvek's pulpotomy?", "a": "Mejare and Cvek in 1978 (TPD p651)."},
         {"q": "Define apexogenesis.", "a": "Treatment of a vital pulp by capping or pulpotomy to permit continued root growth and closure of the open apex (TPD p654)."},
         {"q": "AAPD partial pulpotomy depth?", "a": "1 mm to 3 mm or deeper; calcium silicate at least 1.5 mm thick (AAPD p6)."}
+    ],
+    "pulp_ch55_pulpectomy_primary_teeth": [
+        {"q": "Define pulpectomy (Mathewson 1995).", "a": "Complete removal of the necrotic pulp from the root canals of primary teeth and filling them with an inert resorbable material so as to maintain the tooth in the dental arch (TPD p657)."},
+        {"q": "Who gave indications for multiple visit pulpectomy?", "a": "Paterson and Curzon, 1992 (TPD p660)."},
+        {"q": "Interval between pulpectomy appointments?", "a": "5 to 7 days (TPD p661)."},
+        {"q": "Working length in primary teeth?", "a": "2 or 3 mm short of the radiographic root length; minimum file size 30 to 35 (TOP p360)."},
+        {"q": "When is LSTR preferred to pulpectomy?", "a": "When the tooth is to be maintained for less than 12 months and exhibits root resorption (AAPD p5)."}
+    ],
+    "pulp_ch55_obturation_materials": [
+        {"q": "Who gave ideal requirements of primary root canal filling material?", "a": "Castagnola (TPD p661)."},
+        {"q": "Pressure syringe technique?", "a": "Needle 1 mm short of apex, withdrawn 3 mm per quarter turn; Spedding and Krakow 1965 (TPD p661)."},
+        {"q": "Lentulospiral technique by?", "a": "Kopel, 1970 (TPD p662)."},
+        {"q": "KRI paste composition?", "a": "Iodoform 80.8%, camphor 4.86%, parachlorophenol 2.025%, menthol 1.215% (TOP p361)."},
+        {"q": "Why no gutta percha in primary teeth?", "a": "It is not resorbable (TOP p361)."}
+    ],
+    "pulp_ch55_apexification": [
+        {"q": "Define apexification (Cohen).", "a": "A method to induce development of the root apex of an immature pulpless tooth by formation of osteocementum/bone like tissue (TPD p664)."},
+        {"q": "Ca(OH)2 placement in apexification?", "a": "2 mm short of the radiographic apex; barium sulfate for radiopacity; re-entry after 6-24 months (TPD p665)."},
+        {"q": "Frank's criteria?", "a": "Apex closed with minimum canal recession; closed with no change in root space; radiographic calcific bridge; no radiographic closure but definite stop on instrumentation (TPD p666)."},
+        {"q": "Which file tests the apical barrier?", "a": "Size 35 file (TOP p367)."},
+        {"q": "MTA apical plug depth and check?", "a": "Apical 3 to 4 mm; hardening checked after 2 days; recall 3-6 months (TPD p666)."}
     ],
 }
