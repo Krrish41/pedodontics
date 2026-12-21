@@ -2,13 +2,13 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth).
+Current coverage: Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapter 63 (Traumatic Injuries to Anterior Teeth).
 """
 
 CHAPTERS = [
     {
         "id": "chap_rapid_revision_cheat_sheet",
-        "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy",
+        "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy and Dental Trauma",
         "badge": "Rapid Revision Master Cheat Sheet",
         "category": "Rapid Revision & Cheat Sheet",
         "reading_time": "6 min read",
@@ -21,7 +21,9 @@ CHAPTERS = [
             "MTA: Torabinejad 1995, pH 10.2 to 12.5, 70 MPa; Cvek's pulpotomy: Mejare and Cvek 1978 (TPD p651-652).",
             "Pulpectomy (Mathewson 1995); multiple visit indications by Paterson and Curzon 1992; appointments 5 to 7 days apart (TPD p657-661).",
             "Working length 2 to 3 mm short; minimum file 30 to 35; gutta percha contraindicated in primary teeth (TOP p360-361).",
-            "Apexification: Ca(OH)2 2 mm short of apex, re-entry 6 to 24 months; MTA plug 3 to 4 mm, checked after 2 days (TPD p665-666)."
+            "Apexification: Ca(OH)2 2 mm short of apex, re-entry 6 to 24 months; MTA plug 3 to 4 mm, checked after 2 days (TPD p665-666).",
+            "Trauma: upper central incisor 37 percent; Hallet 1954 four factors; Ellis and Davey 9 classes; Andreasen 1981 four groups (TPD p737-744).",
+            "Avulsion: DCNA 1995 cut-offs 20 and 60 minutes; HBSS pH 7.2, 320 mOsm/kg; IADT storage order milk, HBSS, saliva, saline (TPD p759-761; IADT 2 p2)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -37,7 +39,11 @@ CHAPTERS = [
             "Define apexogenesis. (Answer: Treatment of a vital pulp by capping or pulpotomy to permit continued root growth and closure of the open apex [TPD p654].)",
             "Who gave ideal requirements of primary root canal fillings? (Answer: Castagnola [TPD p661].)",
             "Who advocated the lentulospiral technique? (Answer: Kopel, 1970 [TPD p662].)",
-            "List Frank's criteria for apexification. (Answer: Apex closed with minimum canal recession; closed with no change in root space; radiographic calcific bridge; definite stop on instrumentation [TPD p666].)"
+            "List Frank's criteria for apexification. (Answer: Apex closed with minimum canal recession; closed with no change in root space; radiographic calcific bridge; definite stop on instrumentation [TPD p666].)",
+            "Who gave the four factors of dental trauma? (Answer: Hallet, 1954 [TPD p737].)",
+            "pH and osmolality of HBSS? (Answer: pH 7.2, 320 mOsm/kg [TPD p761].)",
+            "Root preparation for an avulsed tooth dry more than 60 minutes? (Answer: Citric acid, 2 percent stannous fluoride and doxycycline, 5 minutes each [TPD p759].)",
+            "Are avulsed primary teeth replanted? (Answer: No [TPD p767; IADT 3 p13].)"
         ],
         "sections": [
             {
@@ -69,6 +75,21 @@ CHAPTERS = [
 | **KRI / Vitapex** | - | Resorbable iodoform pastes | KRI 84%; Vitapex 96-100%, extrusion resorbs in 1-2 weeks |
 | **Apexification (Ca(OH)2)** | Frank 1966 (CMCP); Weine 1976 | Nonvital open apex | 2 mm short; 6-24 months; size 35 file test |
 | **Apexification (MTA)** | TPD p666; AAPD p7 | Apical plug | 3-4 mm; 2 days; recall 3-6 months; above 94% |"""
+            },
+            {
+                "title": "3. Master Matrix: Traumatic Injuries to Anterior Teeth (Chapter 63)",
+                "content": """| Item | Author / source | Key point | Key numbers |
+| :--- | :--- | :--- | :--- |
+| **Prevalence** | TPD p737; TOP p499 | Primary 11-30%; permanent 5-29% (TPD) / 6-29% (TOP) | Teeth: 37 / 18 / 6 / 3 percent |
+| **Factors of impact** | Hallet 1954 | Energy, resilience, shape, direction | Energy = mass x velocity |
+| **Classification** | Ellis and Davey; Andreasen 1981 | 9 classes; 4 groups (WHO-based) | WHO 873.60-873.69 |
+| **Complicated crown fracture** | TPD p748; TOP p520 | Capping vs pulpotomy | 4-5 min (TPD); 1 mm, 24 h; pulpotomy within 72 h (TOP) |
+| **Root fracture** | TPD p750-751; IADT 1 | Beam within 15-20 degrees | 0.5-7% / 2-4%; splint 2-3 months (TPD) / 4 weeks (IADT) |
+| **Luxations** | TPD p752-756 | Intrusion shorter, extrusion longer | Wait 3 months (1-2 mm); splint 2-3 weeks; lateral 2 / 6-8 weeks |
+| **Avulsion** | DCNA 1995 (TPD p759) | Less than 20 / 20-60 / more than 60 min | Survival 51-89%, PDL 9-50%, pulp 4-15% |
+| **Storage media** | TPD p760-762; IADT 2 | HBSS best; IADT order milk, HBSS, saliva, saline | HBSS pH 7.2, 320 mOsm/kg; milk 20 min |
+| **Composite splint** | TPD p765; IADT | Middle third, one abutment each side | 37% acid 30 s; wire up to 0.4 mm |
+| **Primary dentition** | TPD p765-767; IADT 3 | Never replant; protect successor | Intrusion re-erupts 2-4 months (TPD) / 6 months; 23 / 12 / 2 percent defects |"""
             }
         ]
     }

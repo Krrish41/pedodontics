@@ -89,6 +89,64 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "surg_ch63_classification_etiology": {
+        "title": "Andreasen (1981) Classification Explorer (TPD p744; TOP p507-509)",
+        "types": [
+            {
+                "name": "Hard Dental Tissues and Pulp",
+                "badge": "N873.60 to N873.64",
+                "hemodynamics": "Infraction | Crown | Crown-Root | Root",
+                "summary": "Enamel infraction; enamel fracture and enamel-dentin fracture (uncomplicated); complicated crown fracture; uncomplicated and complicated crown-root fracture; root fracture."
+            },
+            {
+                "name": "Periodontal Tissues",
+                "badge": "N873.66 to N873.68",
+                "hemodynamics": "Concussion to Avulsion",
+                "summary": "Concussion, subluxation, extrusive luxation, lateral luxation, intrusive luxation, avulsion (exarticulation)."
+            },
+            {
+                "name": "Supporting Bone",
+                "badge": "Mandible N802.20 | Maxilla N802.40",
+                "hemodynamics": "Socket to Jaw",
+                "summary": "Comminution of alveolar socket; fracture of socket wall; fracture of alveolar process; fracture of mandible or maxilla (jaw fracture)."
+            },
+            {
+                "name": "Gingiva and Oral Mucosa",
+                "badge": "Laceration N873.69",
+                "hemodynamics": "Laceration | Contusion | Abrasion",
+                "summary": "Laceration (tear, sharp object); contusion (bruise, blunt object, submucosal hemorrhage); abrasion (raw bleeding surface from rubbing)."
+            }
+        ]
+    },
+    "surg_ch63_avulsion_reimplantation": {
+        "title": "Storage Media for Avulsed Teeth Explorer (TPD p760-762; IADT 2 p2)",
+        "types": [
+            {
+                "name": "Hank's Balanced Salt Solution",
+                "badge": "Best | pH 7.2 | 320 mOsm/kg",
+                "hemodynamics": "Shelf Life 2 Years",
+                "summary": "No refrigeration; glucose, calcium and magnesium reconstitute PDL cells; Save-A-Tooth with inner net."
+            },
+            {
+                "name": "Milk",
+                "badge": "IADT First Choice",
+                "hemodynamics": "Use Within 20 Minutes | Good for 6 Hours",
+                "summary": "pH and osmolality compatible; pasteurized, nearly bacteria free; recommended by the American Association of Endodontists."
+            },
+            {
+                "name": "Saliva and Saline",
+                "badge": "Short Term Only",
+                "hemodynamics": "Saliva 60-70 | Saline 280 mOsm/kg",
+                "summary": "Saliva damages PDL cells after an hour and adds bacteria; saline lacks nutrients and is harmful beyond two hours."
+            },
+            {
+                "name": "Tap Water and Gatorade",
+                "badge": "Unacceptable / Last Resort",
+                "hemodynamics": "Hypotonic | pH 3",
+                "summary": "Tap water lyses PDL cells (Blomlof 1981); Gatorade beats tap water but is worse than all others; water still better than drying (IADT)."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -134,6 +192,34 @@ SPOTTER_HOTSPOTS = [
         "diagnosis": "Blunderbuss canal - indication for apexification.",
         "viva_pearl": "Ca(OH)2 2 mm short of apex, re-entry after 6 to 24 months; or MTA plug 3 to 4 mm (TPD p664-666)."
     },
+    {
+        "id": "spot_ch63_short_crown",
+        "title": "Incisor Crown Shorter Than Its Neighbour, Metallic on Percussion",
+        "clue": "After a fall, an immobile maxillary incisor looks shorter; radiograph shows the apical PDL space obliterated.",
+        "diagnosis": "Intrusive luxation.",
+        "viva_pearl": "Minor (1-2 mm): wait up to 3 months; severe: orthodontic or surgical extrusion (TPD p753)."
+    },
+    {
+        "id": "spot_ch63_pdl_one_side",
+        "title": "PDL Widened on One Side, Lamina Dura Crushed on the Other",
+        "clue": "Displaced, immobile incisor with the crown pushed palatally; high metallic note.",
+        "diagnosis": "Lateral luxation.",
+        "viva_pearl": "Disengage the apex and reposition under LA; splint 2 weeks (TPD) / 4 weeks (IADT)."
+    },
+    {
+        "id": "spot_ch63_bowl_cavities",
+        "title": "Bowl-Shaped Radiolucencies Along a Replanted Root",
+        "clue": "Replanted incisor is loose, extruded and gives a dull percussion tone; excavations in adjacent bone.",
+        "diagnosis": "Inflammatory (infection-related) resorption.",
+        "viva_pearl": "Toxins from infected pulp travel through tubules; start root canal treatment with Ca(OH)2 (TPD p763; IADT 1 p13)."
+    },
+    {
+        "id": "spot_ch63_circular_groove",
+        "title": "Brown Opacity With a Cervical Groove on a Newly Erupted Incisor",
+        "clue": "Child had an intruded primary incisor at age 2; the erupted permanent incisor shows a stained opacity with a horizontal groove encircling the crown.",
+        "diagnosis": "White or yellow-brown discoloration with circular enamel hypoplasia.",
+        "viva_pearl": "Seen in 12 percent after primary injuries; plain discoloration in 23 percent (TPD p765)."
+    },
 ]
 
 COMPARISON_PAIRS = [
@@ -170,6 +256,33 @@ COMPARISON_PAIRS = [
         "table": [
             ["Indication", "Single: uncontrollable dark red bleeding, no periapical change", "Multiple: abscess, sinus, necrosis with periapical involvement"],
             ["Visits", "Single: one", "Multiple: three, 5 to 7 days apart"]
+        ]
+    },
+    {
+        "id": "comp_intrusion_extrusion",
+        "title": "Intrusive versus Extrusive Luxation (TPD p753-754)",
+        "table": [
+            ["Crown", "Intrusion: appears shorter", "Extrusion: appears longer"],
+            ["Radiograph", "Intrusion: apical PDL obliterated", "Extrusion: PDL widened"],
+            ["Treatment", "Intrusion: wait 3 months / extrude", "Extrusion: reposition, splint 2-3 weeks"]
+        ]
+    },
+    {
+        "id": "comp_replacement_inflammatory",
+        "title": "Replacement versus Inflammatory Resorption (TPD p763)",
+        "table": [
+            ["Cause", "Replacement: loss of vital PDL", "Inflammatory: infected pulp plus PDL injury"],
+            ["Percussion", "Replacement: metallic", "Inflammatory: dull, tooth loose"],
+            ["Prevention", "Replacement: short dry time, storage", "Inflammatory: timely endodontics"]
+        ]
+    },
+    {
+        "id": "comp_primary_permanent_avulsion",
+        "title": "Primary versus Permanent Avulsion (TPD p757, p767; IADT 2-3)",
+        "table": [
+            ["Replant", "Primary: never", "Permanent: yes, immediately"],
+            ["Tooth not found", "Primary: chest X-ray / emergency room", "Permanent: storage medium"],
+            ["Splint", "Primary: none", "Permanent: flexible 2 weeks"]
         ]
     },
 ]

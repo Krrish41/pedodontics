@@ -152,22 +152,155 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy",
+    "id": "traumatic-dental-injuries-tissue-response-etiology-epidemiology-mechanism-and-classification",
+    "title": "Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification",
+    "category": "Oral Surgery and Trauma",
+    "readMinutes": 34,
+    "readingTime": "34 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 9,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/traumatic-dental-injuries-tissue-response-etiology-epidemiology-mechanism-and-classification",
+    "order": 9,
+    "tags": [
+      "Oral Surgery and Trauma",
+      "pedo",
+      "traumatic-dental-injuries-tissue-response-etiology-epidemiology-mechanism-and-classification"
+    ]
+  },
+  {
+    "id": "examination-and-diagnosis-of-the-traumatized-child",
+    "title": "Examination and Diagnosis of the Traumatized Child",
+    "category": "Oral Surgery and Trauma",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 10,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/examination-and-diagnosis-of-the-traumatized-child",
+    "order": 10,
+    "tags": [
+      "Oral Surgery and Trauma",
+      "pedo",
+      "examination-and-diagnosis-of-the-traumatized-child"
+    ]
+  },
+  {
+    "id": "crown-crown-root-and-root-fractures-of-permanent-anterior-teeth",
+    "title": "Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth",
+    "category": "Oral Surgery and Trauma",
+    "readMinutes": 15,
+    "readingTime": "15 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 11,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/crown-crown-root-and-root-fractures-of-permanent-anterior-teeth",
+    "order": 11,
+    "tags": [
+      "Oral Surgery and Trauma",
+      "pedo",
+      "crown-crown-root-and-root-fractures-of-permanent-anterior-teeth"
+    ]
+  },
+  {
+    "id": "luxation-injuries-concussion-subluxation-intrusive-extrusive-and-lateral-luxation",
+    "title": "Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation",
+    "category": "Oral Surgery and Trauma",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 12,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/luxation-injuries-concussion-subluxation-intrusive-extrusive-and-lateral-luxation",
+    "order": 12,
+    "tags": [
+      "Oral Surgery and Trauma",
+      "pedo",
+      "luxation-injuries-concussion-subluxation-intrusive-extrusive-and-lateral-luxation"
+    ]
+  },
+  {
+    "id": "avulsion-reimplantation-storage-media-and-periodontal-healing-reactions",
+    "title": "Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions",
+    "category": "Oral Surgery and Trauma",
+    "readMinutes": 17,
+    "readingTime": "17 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 13,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/avulsion-reimplantation-storage-media-and-periodontal-healing-reactions",
+    "order": 13,
+    "tags": [
+      "Oral Surgery and Trauma",
+      "pedo",
+      "avulsion-reimplantation-storage-media-and-periodontal-healing-reactions"
+    ]
+  },
+  {
+    "id": "splinting-of-traumatized-teeth",
+    "title": "Splinting of Traumatized Teeth",
+    "category": "Oral Surgery and Trauma",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 14,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/splinting-of-traumatized-teeth",
+    "order": 14,
+    "tags": [
+      "Oral Surgery and Trauma",
+      "pedo",
+      "splinting-of-traumatized-teeth"
+    ]
+  },
+  {
+    "id": "trauma-to-the-primary-dentition-effects-on-the-developing-dentition-sequelae-and-prevention",
+    "title": "Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention",
+    "category": "Oral Surgery and Trauma",
+    "readMinutes": 13,
+    "readingTime": "13 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 15,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/trauma-to-the-primary-dentition-effects-on-the-developing-dentition-sequelae-and-prevention",
+    "order": 15,
+    "tags": [
+      "Oral Surgery and Trauma",
+      "pedo",
+      "trauma-to-the-primary-dentition-effects-on-the-developing-dentition-sequelae-and-prevention"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-and-dental-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy and Dental Trauma",
     "category": "Rapid Revision & Cheat Sheet",
     "readMinutes": 5,
     "readingTime": "5 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
-    "chapter": 9,
+    "chapter": 16,
     "type": "cheat-sheet",
-    "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy",
-    "order": 9,
+    "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-and-dental-trauma",
+    "order": 16,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",
-      "rapid-revision-master-cheat-sheet-pulp-therapy"
+      "rapid-revision-master-cheat-sheet-pulp-therapy-and-dental-trauma"
     ]
   }
 ]
