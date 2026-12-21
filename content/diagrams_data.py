@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, intuitive analogies, and active-recall flashcards
 for Pedodontics Pro. Zero textbook images or Unicode emojis.
-Coverage: Section 10 (Pediatric Endodontics), Chapters 54 and 55; Section 12, Chapter 63.
+Coverage: Section 10 (Pediatric Endodontics), Chapters 54 and 55; Section 12, Chapters 63 and 65.
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -534,8 +534,143 @@ def _svg_ch63_primary():
         </svg>''')
 
 
+def _svg_ch65_skull():
+    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="CHILD VERSUS ADULT SKULL PROPORTIONS (TPD p780-783; TOP p518)") + '''
+            <rect x="24" y="50" width="380" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
+            <text x="214" y="76" fill="#fda4af" font-size="12.5" font-weight="700" text-anchor="middle">CHILD: SKULL-TO-FACE RATIO HIGH</text>
+            <ellipse cx="214" cy="190" rx="150" ry="104" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>
+            <path d="M120 250 Q214 236 308 250 L296 330 Q214 368 132 330 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>
+            <circle cx="170" cy="262" r="16" fill="none" stroke="#94a3b8"/><circle cx="258" cy="262" r="16" fill="none" stroke="#94a3b8"/>
+            <circle cx="150" cy="322" r="9" fill="#4c0519" stroke="#fda4af"/><circle cx="180" cy="334" r="9" fill="#4c0519" stroke="#fda4af"/>
+            <circle cx="248" cy="334" r="9" fill="#4c0519" stroke="#fda4af"/><circle cx="278" cy="322" r="9" fill="#4c0519" stroke="#fda4af"/>
+            <text x="214" y="170" fill="#e2e8f0" font-size="11" text-anchor="middle">Large cranium, prominent forehead</text>
+            <text x="214" y="186" fill="#94a3b8" font-size="10" text-anchor="middle">Skeletal body ratio 8:1 in first year (TOP)</text>
+            <text x="214" y="300" fill="#94a3b8" font-size="9.5" text-anchor="middle">Sinuses unpneumatized</text>
+            <text x="214" y="390" fill="#fbbf24" font-size="10.5" text-anchor="middle">Tooth crypts fill the mandible (mixed dentition)</text>
+            <text x="214" y="408" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Elastic bone: greenstick, nondisplaced</text>
+            <text x="214" y="426" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Midface 0.5 percent (Rowe); Le Fort rare before 2</text>
+            <rect x="416" y="50" width="380" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
+            <text x="606" y="76" fill="#fda4af" font-size="12.5" font-weight="700" text-anchor="middle">MANDIBULAR FRACTURE SITES</text>
+            <path d="M470 170 L470 280 Q480 360 606 380 Q732 360 742 280 L742 170" fill="none" stroke="#e2e8f0" stroke-width="10" stroke-linecap="round"/>
+            <circle cx="470" cy="160" r="14" fill="#f43f5e"/><circle cx="742" cy="160" r="14" fill="#f43f5e"/>
+            <circle cx="606" cy="380" r="12" fill="#fbbf24"/>
+            <circle cx="478" cy="300" r="10" fill="#38bdf8"/><circle cx="734" cy="300" r="10" fill="#38bdf8"/>
+            <text x="606" y="140" fill="#f43f5e" font-size="11.5" font-weight="700" text-anchor="middle">1. Condyle - commonest, bilateral 20%</text>
+            <text x="606" y="156" fill="#94a3b8" font-size="10" text-anchor="middle">Male:female 8:1; thin neck, vascular head</text>
+            <text x="606" y="230" fill="#fbbf24" font-size="11.5" font-weight="700" text-anchor="middle">2. Symphysis / parasymphysis</text>
+            <text x="606" y="246" fill="#94a3b8" font-size="10" text-anchor="middle">More than adults; often greenstick</text>
+            <text x="606" y="300" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">3. Angle, then body</text>
+            <text x="606" y="420" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Nasal bones commonest overall; mandible second (TPD)</text>
+            <text x="606" y="438" fill="#94a3b8" font-size="10" text-anchor="middle">TOP: mandible commonest in hospitalized children</text>
+        </svg>''')
+
+
+def _svg_ch65_lip_closure():
+    layers = [("Oral mucosa - closed first", "#fb7185"), ("Muscle - resorbable sutures", "#f43f5e"),
+              ("Key suture at vermilion border", "#fbbf24"), ("Skin - non-resorbable, everted, tension free", "#e2e8f0")]
+    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="LAYERED CLOSURE OF A THROUGH-AND-THROUGH LIP LACERATION (TOP p516-517)"),
+             '<rect x="24" y="50" width="400" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>',
+             '<path d="M90 120 Q224 96 360 120 L360 380 Q224 404 90 380 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>',
+             '<rect x="90" y="120" width="40" height="260" fill="#7f1d1d" opacity="0.8"/>',
+             '<rect x="320" y="120" width="40" height="260" fill="#fef3c7" opacity="0.35"/>',
+             '<line x1="210" y1="110" x2="240" y2="392" stroke="#fbbf24" stroke-width="3" stroke-dasharray="7,4"/>',
+             '<text x="110" y="110" fill="#fda4af" font-size="10" text-anchor="middle">Mucosa</text>',
+             '<text x="340" y="110" fill="#e2e8f0" font-size="10" text-anchor="middle">Skin</text>',
+             '<text x="224" y="430" fill="#94a3b8" font-size="10" text-anchor="middle">Wound line through the full thickness</text>',
+             '<rect x="440" y="50" width="356" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>',
+             '<text x="618" y="78" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">ORDER OF CLOSURE</text>']
+    for i, (txt, col) in enumerate(layers):
+        y = 96 + i * 52
+        parts.append(f'<rect x="460" y="{y}" width="316" height="38" rx="8" fill="#13223e" stroke="{col}" stroke-width="1.6"/>')
+        parts.append(f'<text x="618" y="{y + 24}" fill="#e2e8f0" font-size="11.5" text-anchor="middle">{i + 1}. {txt}</text>')
+    parts.append('''
+            <text x="618" y="330" fill="#94a3b8" font-size="10.5" text-anchor="middle">Debride, irrigate, remove grit (tattooing)</text>
+            <text x="618" y="350" fill="#94a3b8" font-size="10.5" text-anchor="middle">Close within 12 hours (TPD p783)</text>
+            <text x="618" y="370" fill="#94a3b8" font-size="10.5" text-anchor="middle">Tetanus prophylaxis in all wounds</text>
+            <text x="618" y="390" fill="#94a3b8" font-size="10.5" text-anchor="middle">Steristrips 48 h; sutures out at 5 days</text>
+            <text x="618" y="410" fill="#94a3b8" font-size="10.5" text-anchor="middle">Soft tissue radiograph if fragments missing</text>
+        </svg>''')
+    return "".join(parts)
+
+
+def _svg_ch65_mandible():
+    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="CAP SPLINT WITH CIRCUMMANDIBULAR WIRES AND DISLOCATION REDUCTION (TPD p784, p791)") + '''
+            <rect x="24" y="50" width="420" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
+            <text x="234" y="76" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">A. OPEN CAP SPLINT (INFANCY - 2 YEARS)</text>
+            <path d="M60 140 L60 260 Q70 360 234 380 Q398 360 408 260 L408 140" fill="#13223e" stroke="#e2e8f0" stroke-width="3"/>
+            <path d="M90 150 L90 250 Q100 330 234 348 Q368 330 378 250 L378 150" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+            <circle cx="130" cy="300" r="11" fill="#4c0519" stroke="#fda4af"/><circle cx="180" cy="330" r="11" fill="#4c0519" stroke="#fda4af"/>
+            <circle cx="290" cy="330" r="11" fill="#4c0519" stroke="#fda4af"/><circle cx="340" cy="300" r="11" fill="#4c0519" stroke="#fda4af"/>
+            <path d="M74 196 L102 196 L102 244 Q112 300 234 318 Q356 300 366 244 L366 196 L394 196" fill="none" stroke="#38bdf8" stroke-width="6" opacity="0.8"/>
+            <line x1="250" y1="300" x2="262" y2="390" stroke="#fbbf24" stroke-width="3"/>
+            <path d="M206 312 Q200 360 214 392" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+            <path d="M296 306 Q304 356 290 392" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+            <text x="234" y="414" fill="#38bdf8" font-size="10.5" text-anchor="middle">Acrylic cap splint over teeth and alveolus</text>
+            <text x="234" y="430" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Two circumferential wires (awl), one each side of fracture; 2-3 weeks</text>
+            <text x="234" y="446" fill="#94a3b8" font-size="9.5" text-anchor="middle">Crypts shown in red - avoid with monocortical screws</text>
+            <rect x="460" y="50" width="336" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
+            <text x="628" y="76" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">B. REDUCING ANTERIOR DISLOCATION</text>
+            <path d="M520 200 Q560 150 620 160 L700 160 Q720 170 700 182 L640 186" fill="none" stroke="#94a3b8" stroke-width="2"/>
+            <text x="652" y="152" fill="#94a3b8" font-size="10" text-anchor="middle">Articular eminence</text>
+            <circle cx="690" cy="196" r="14" fill="#f43f5e"/>
+            <text x="690" y="226" fill="#fda4af" font-size="10" text-anchor="middle">Condyle in front</text>
+            <path d="M690 196 Q660 240 610 214" fill="none" stroke="#fbbf24" stroke-width="2.5" marker-end="url(#arr65)"/>
+            <defs><marker id="arr65" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#fbbf24"/></marker></defs>
+            <text x="628" y="270" fill="#e2e8f0" font-size="11" text-anchor="middle">Thumbs on mandibular molars</text>
+            <text x="628" y="290" fill="#e2e8f0" font-size="11" text-anchor="middle">Fingers under angle and body</text>
+            <text x="628" y="310" fill="#fbbf24" font-size="11" text-anchor="middle">Press DOWN, then BACK</text>
+            <text x="628" y="340" fill="#94a3b8" font-size="10" text-anchor="middle">Muscle relaxant / analgesic helps</text>
+            <text x="628" y="358" fill="#94a3b8" font-size="10" text-anchor="middle">(temporalis, lateral pterygoid spasm)</text>
+            <text x="628" y="388" fill="#94a3b8" font-size="10" text-anchor="middle">Success: mouth closes at once</text>
+            <text x="628" y="406" fill="#94a3b8" font-size="10" text-anchor="middle">Risk: iatrogenic fracture, cartilage avulsion</text>
+        </svg>''')
+
+
+def _svg_ch65_lefort():
+    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="LE FORT LINES AND THE ZYGOMATIC COMPLEX (TPD p787-790; TOP p519)") + '''
+            <rect x="24" y="50" width="460" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
+            <path d="M254 70 Q380 74 410 170 Q420 260 380 320 L360 410 Q254 440 148 410 L128 320 Q88 260 98 170 Q128 74 254 70 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>
+            <ellipse cx="190" cy="190" rx="44" ry="36" fill="#0b1329" stroke="#94a3b8"/>
+            <ellipse cx="318" cy="190" rx="44" ry="36" fill="#0b1329" stroke="#94a3b8"/>
+            <path d="M254 200 L236 290 L272 290 Z" fill="#0b1329" stroke="#94a3b8"/>
+            <rect x="180" y="352" width="148" height="26" rx="6" fill="#e2e8f0" opacity="0.8"/>
+            <path d="M120 330 Q254 318 388 330" fill="none" stroke="#34d399" stroke-width="4"/>
+            <path d="M150 318 L200 232 L232 176 L254 168 L276 176 L308 232 L358 318" fill="none" stroke="#fbbf24" stroke-width="4"/>
+            <path d="M96 180 L146 178 L190 154 L254 150 L318 154 L362 178 L412 180" fill="none" stroke="#f43f5e" stroke-width="4"/>
+            <circle cx="122" cy="160" r="7" fill="#38bdf8"/><circle cx="150" cy="226" r="7" fill="#38bdf8"/>
+            <circle cx="140" cy="290" r="7" fill="#38bdf8"/><circle cx="100" cy="230" r="7" fill="#38bdf8"/>
+            <text x="254" y="440" fill="#94a3b8" font-size="10" text-anchor="middle">Blue dots: ZMC sites - FZ suture, infraorbital rim, buttress, arch</text>
+            <rect x="500" y="50" width="296" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
+            <text x="648" y="82" fill="#34d399" font-size="12.5" font-weight="700" text-anchor="middle">LE FORT I (green)</text>
+            <text x="648" y="100" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Horizontal at nasal fossa; floating palate</text>
+            <text x="648" y="116" fill="#94a3b8" font-size="10" text-anchor="middle">Guerin; uncommon before 10 years</text>
+            <text x="648" y="154" fill="#fbbf24" font-size="12.5" font-weight="700" text-anchor="middle">LE FORT II (yellow)</text>
+            <text x="648" y="172" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Pyramidal; telecanthus, nasal flattening</text>
+            <text x="648" y="188" fill="#94a3b8" font-size="10" text-anchor="middle">Commoner in children, may be unilateral</text>
+            <text x="648" y="226" fill="#f43f5e" font-size="12.5" font-weight="700" text-anchor="middle">LE FORT III (red)</text>
+            <text x="648" y="244" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Transverse; dish face, CSF rhinorrhea</text>
+            <text x="648" y="260" fill="#94a3b8" font-size="10" text-anchor="middle">Severe airway obstruction</text>
+            <text x="648" y="300" fill="#fda4af" font-size="11.5" font-weight="700" text-anchor="middle">CHILD-SPECIFIC POINTS</text>
+            <text x="648" y="320" fill="#e2e8f0" font-size="10" text-anchor="middle">MMF 2 weeks is adequate</text>
+            <text x="648" y="338" fill="#e2e8f0" font-size="10" text-anchor="middle">Piriform rim takes plates well</text>
+            <text x="648" y="356" fill="#e2e8f0" font-size="10" text-anchor="middle">Avoid buttress under 12 years</text>
+            <text x="648" y="374" fill="#e2e8f0" font-size="10" text-anchor="middle">No antral packing; explore orbital floor</text>
+            <text x="648" y="392" fill="#e2e8f0" font-size="10" text-anchor="middle">Blowout: object under 5-6 cm</text>
+            <text x="648" y="410" fill="#e2e8f0" font-size="10" text-anchor="middle">Orbit under 7 years: roof more than floor</text>
+            <text x="648" y="428" fill="#e2e8f0" font-size="10" text-anchor="middle">Nasal: open book fracture</text>
+        </svg>''')
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "surg_ch65_maxillofacial_evaluation" in ch_id:
+        return _svg_ch65_skull()
+    if "surg_ch65_soft_tissue_injuries" in ch_id:
+        return _svg_ch65_lip_closure()
+    if "surg_ch65_mandibular_fractures" in ch_id:
+        return _svg_ch65_mandible()
+    if "surg_ch65_midface_fractures" in ch_id:
+        return _svg_ch65_lefort()
     if "surg_ch63_classification_etiology" in ch_id:
         return _svg_ch63_classification()
     if "surg_ch63_examination_diagnosis" in ch_id:
@@ -629,6 +764,22 @@ LAYMAN_ANALOGIES = {
     "surg_ch63_primary_dentition_trauma": {
         "title": "A Baby Tooth Sitting on an Egg",
         "analogy": "A baby tooth sits directly over its permanent successor like a stone resting on an egg. Treatment is planned around protecting the egg: often the gentlest choice is to watch and wait, and a knocked-out baby tooth is never pushed back because it could crack the egg or be inhaled."
+    },
+    "surg_ch65_maxillofacial_evaluation": {
+        "title": "A Green Twig and a Dry Stick",
+        "analogy": "Bend a dry stick and it snaps cleanly; bend a green twig and it only cracks on one side. A child's face is the green twig - springy, padded with fat and tucked under a large skull - so it fractures less often and differently, but it is still growing, so any damage can show up years later as a crooked face."
+    },
+    "surg_ch65_soft_tissue_injuries": {
+        "title": "Mending a Torn Sleeve Neatly",
+        "analogy": "A tailor washes the grit out of a torn sleeve, lines up the seams and the edge of the cuff first, then stitches the lining, the cloth and finally the visible outer layer. Close a child's facial wound the same way - clean, align the landmarks (vermilion border, eyelid margin), and close inside to outside - or the mismatch shows for life."
+    },
+    "surg_ch65_mandibular_fractures": {
+        "title": "Splinting a Box Full of Eggs",
+        "analogy": "A child's jaw is like a carton holding eggs (the developing teeth): you cannot drive nails through it, so you clamp a moulded cover over it with straps around the outside (cap splint and circummandibular wires) for a short time, and you keep the hinge (condyle) moving so it does not seize."
+    },
+    "surg_ch65_midface_fractures": {
+        "title": "A Building Without a Basement Yet",
+        "analogy": "The child's midface is like a house whose basement rooms (the sinuses) have not been dug yet - solid, low and protected under a large roof, so it rarely collapses. Once the rooms are hollowed out in adolescence the house develops weak floors, and the classic Le Fort cracks appear."
     },
 }
 
@@ -737,5 +888,33 @@ FLASHCARDS = {
         {"q": "Effects on successor and frequencies?", "a": "Discoloration 23%, with circular hypoplasia 12%, root arrest 2%; dilaceration, odontoma-like, root duplication (TPD p765-766)."},
         {"q": "Black versus yellow traumatized primary incisor?", "a": "Black: nonvital - pulpectomy; yellow: calcific - observe (TOP p530)."},
         {"q": "Primary prevention of dental injuries?", "a": "General safety measures, early treatment of large overjet, mouthguards (Welbury and Murray 1990, TOP p532)."}
+    ],
+    "surg_ch65_maxillofacial_evaluation": [
+        {"q": "Incidence of facial fractures in children?", "a": "1.3-4.9 percent under 11 years, 4.1-9.2 percent under 16 years (TPD p780); 4-6 percent of all facial fractures (TOP p497)."},
+        {"q": "Commonest mandibular fracture site in children?", "a": "Condyle, bilateral in about 20 percent; male:female 8:1 (TPD p781)."},
+        {"q": "Shock signs and fluid bolus in a child?", "a": "Tachycardia, cool extremities, systolic BP below 70 mm Hg; 20 mL/kg warm crystalloid (TPD p783)."},
+        {"q": "Intraosseous infusion site?", "a": "Proximal tibia under 5 years, distal tibia over 5 years (TOP p510)."},
+        {"q": "Radiograph of choice for mandible fractures?", "a": "OPG; CT for TMJ, midface and NOE (TPD p782)."}
+    ],
+    "surg_ch65_soft_tissue_injuries": [
+        {"q": "Define abrasion (TOP).", "a": "Friction injury peeling off superficial skin layers, leaving a raw, exposed or bleeding surface (TOP p498)."},
+        {"q": "Most injured soft tissue site in children?", "a": "Chin, then lip; laceration the commonest type (TOP p499)."},
+        {"q": "Basic principles of soft tissue management?", "a": "Debridement, hemostasis, contamination control, primary closure, drains, post-operative care (TOP p516-517)."},
+        {"q": "When is secondary closure needed?", "a": "Infected wounds or more than five days after injury (TOP p517)."},
+        {"q": "ABA minor burn in a child under 6?", "a": "First and second degree burns covering less than 10 percent BSA (TOP p517)."}
+    ],
+    "surg_ch65_mandibular_fractures": [
+        {"q": "Fixation in a child under 2 years?", "a": "Acrylic open cap splint with two circumferential wires for 2-3 weeks (TPD p784)."},
+        {"q": "Fixation at 5-8 years?", "a": "Gunning-type splints with occlusal blocks; circumferential and prenasal wires (TPD p784)."},
+        {"q": "Condylar fracture features?", "a": "Shortened ramus, chin deviated to the affected side, open bite on the unaffected side (TPD p787)."},
+        {"q": "Condylar fracture treatment in children?", "a": "Closed treatment; MMF 6-9 days only for extracapsular; exercise 3 months (TPD p787)."},
+        {"q": "Reduction of anterior dislocation?", "a": "Thumbs on mandibular molars, press down and back until the condyle passes the eminence (TPD p791)."}
+    ],
+    "surg_ch65_midface_fractures": [
+        {"q": "Le Fort I other names?", "a": "Guerin fracture, floating palate (TPD p787)."},
+        {"q": "Le Fort III features?", "a": "Dish face, epistaxis and CSF rhinorrhea, mobile midface, airway obstruction (TPD p788-789)."},
+        {"q": "Zygomatic arch view?", "a": "Submental (jug handle) view (TPD p790)."},
+        {"q": "Orbital blowout radiographic sign?", "a": "Hanging tear drop sign; open trap door appearance (TPD p790)."},
+        {"q": "Characteristic pediatric nasal fracture?", "a": "Open book fracture; drain septal hematoma with a number 11 blade (TPD p790-791)."}
     ],
 }

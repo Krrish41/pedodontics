@@ -285,22 +285,98 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-and-dental-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy and Dental Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 5,
-    "readingTime": "5 min read",
+    "id": "maxillofacial-trauma-in-children-incidence-pediatric-anatomy-evaluation-and-emergency-care",
+    "title": "Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care",
+    "category": "Oral Surgery and Trauma",
+    "readMinutes": 19,
+    "readingTime": "19 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 16,
-    "type": "cheat-sheet",
-    "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-and-dental-trauma",
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/maxillofacial-trauma-in-children-incidence-pediatric-anatomy-evaluation-and-emergency-care",
     "order": 16,
+    "tags": [
+      "Oral Surgery and Trauma",
+      "pedo",
+      "maxillofacial-trauma-in-children-incidence-pediatric-anatomy-evaluation-and-emergency-care"
+    ]
+  },
+  {
+    "id": "soft-tissue-injuries-and-burns-of-the-face-in-children",
+    "title": "Soft Tissue Injuries and Burns of the Face in Children",
+    "category": "Oral Surgery and Trauma",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 17,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/soft-tissue-injuries-and-burns-of-the-face-in-children",
+    "order": 17,
+    "tags": [
+      "Oral Surgery and Trauma",
+      "pedo",
+      "soft-tissue-injuries-and-burns-of-the-face-in-children"
+    ]
+  },
+  {
+    "id": "mandibular-fractures-in-children-dentoalveolar-fractures-and-mandibular-dislocation",
+    "title": "Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation",
+    "category": "Oral Surgery and Trauma",
+    "readMinutes": 11,
+    "readingTime": "11 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 18,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/mandibular-fractures-in-children-dentoalveolar-fractures-and-mandibular-dislocation",
+    "order": 18,
+    "tags": [
+      "Oral Surgery and Trauma",
+      "pedo",
+      "mandibular-fractures-in-children-dentoalveolar-fractures-and-mandibular-dislocation"
+    ]
+  },
+  {
+    "id": "midface-zygomatic-orbital-nasal-and-upper-facial-fractures-in-children",
+    "title": "Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children",
+    "category": "Oral Surgery and Trauma",
+    "readMinutes": 12,
+    "readingTime": "12 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 19,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/midface-zygomatic-orbital-nasal-and-upper-facial-fractures-in-children",
+    "order": 19,
+    "tags": [
+      "Oral Surgery and Trauma",
+      "pedo",
+      "midface-zygomatic-orbital-nasal-and-upper-facial-fractures-in-children"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 20,
+    "type": "cheat-sheet",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "order": 20,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",
-      "rapid-revision-master-cheat-sheet-pulp-therapy-and-dental-trauma"
+      "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma"
     ]
   }
 ]

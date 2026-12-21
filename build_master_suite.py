@@ -39,12 +39,13 @@ from content.chapters import CHAPTERS as c1
 from content.pulp_vital_pulp_therapy import CHAPTERS as c_pulp54
 from content.pulp_nonvital_pulp_therapy import CHAPTERS as c_pulp55
 from content.surg_traumatic_injuries_anterior_teeth import CHAPTERS as c_surg63
+from content.surg_maxillofacial_trauma import CHAPTERS as c_surg65
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_pulp54 + c_pulp55 + c_surg63 + c_cheat
+ALL_CHAPTERS = c1 + c_pulp54 + c_pulp55 + c_surg63 + c_surg65 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

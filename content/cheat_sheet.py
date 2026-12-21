@@ -2,13 +2,13 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapter 63 (Traumatic Injuries to Anterior Teeth).
+Current coverage: Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
     {
         "id": "chap_rapid_revision_cheat_sheet",
-        "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy and Dental Trauma",
+        "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
         "badge": "Rapid Revision Master Cheat Sheet",
         "category": "Rapid Revision & Cheat Sheet",
         "reading_time": "6 min read",
@@ -43,7 +43,9 @@ CHAPTERS = [
             "Who gave the four factors of dental trauma? (Answer: Hallet, 1954 [TPD p737].)",
             "pH and osmolality of HBSS? (Answer: pH 7.2, 320 mOsm/kg [TPD p761].)",
             "Root preparation for an avulsed tooth dry more than 60 minutes? (Answer: Citric acid, 2 percent stannous fluoride and doxycycline, 5 minutes each [TPD p759].)",
-            "Are avulsed primary teeth replanted? (Answer: No [TPD p767; IADT 3 p13].)"
+            "Are avulsed primary teeth replanted? (Answer: No [TPD p767; IADT 3 p13].)",
+            "Commonest mandibular fracture site in children? (Answer: Condyle, bilateral in about 20 percent [TPD p781].)",
+            "Fluid bolus for shock in a traumatized child? (Answer: 20 mL/kg warm crystalloid [TPD p783].)"
         ],
         "sections": [
             {
@@ -90,6 +92,19 @@ CHAPTERS = [
 | **Storage media** | TPD p760-762; IADT 2 | HBSS best; IADT order milk, HBSS, saliva, saline | HBSS pH 7.2, 320 mOsm/kg; milk 20 min |
 | **Composite splint** | TPD p765; IADT | Middle third, one abutment each side | 37% acid 30 s; wire up to 0.4 mm |
 | **Primary dentition** | TPD p765-767; IADT 3 | Never replant; protect successor | Intrusion re-erupts 2-4 months (TPD) / 6 months; 23 / 12 / 2 percent defects |"""
+            },
+            {
+                "title": "4. Master Matrix: Maxillofacial Trauma in Children (Chapter 65)",
+                "content": """| Item | Author / source | Key point | Key numbers |
+| :--- | :--- | :--- | :--- |
+| **Incidence** | TPD p780; TOP p497 | Rare; nasal and mandible most | 1.3-4.9% under 11; 4.1-9.2% under 16; midface 0.5% (Rowe) |
+| **Condyle** | TPD p781, p787 | Commonest mandibular site; closed treatment | 20% bilateral; 8:1 male; MMF 6-9 days; exercise 3 months |
+| **Emergency** | TPD p783; TOP p510 | Airway, C-spine, hemorrhage | Shock: SBP below 70; 20 mL/kg warm crystalloid |
+| **Soft tissue** | TOP p516-517 | Debride, hemostasis, tetanus, layered closure | Close within 12 h (TPD); sutures out 5 days; drains out 48 h |
+| **Mandible by age** | TPD p784 | Cap splint, eyelet, Gunning, arch bar | 0-2, 2-4, 5-8, 9-11 years; splint 2-3 weeks |
+| **Fixation period** | TOP p518 | Children heal faster | 4-6 weeks vs 6-8 adults |
+| **Le Fort** | TPD p787-789 | I Guerin; II pyramidal; III transverse | MMF 2 weeks; avoid buttress under 12 |
+| **Orbit / nose** | TPD p790-791 | Roof under 7; no antral packing; open book nose | Blowout object under 5-6 cm; drain septal hematoma |"""
             }
         ]
     }
