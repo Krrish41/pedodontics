@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 8, Chapter 38 (Dental Caries); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -26,7 +26,8 @@ CHAPTERS = [
             "Avulsion: DCNA 1995 cut-offs 20 and 60 minutes; HBSS pH 7.2, 320 mOsm/kg; IADT storage order milk, HBSS, saliva, saline (TPD p759-761; IADT 2 p2).",
             "Behavior management: Wright 1975; Frankl scale 1962 with Wright's symbols; tell-show-do, Addleston 1959; HOME, Jordan 1920, 3-6 years, not more than 20-30 s (TPD p215-230; TOP p146-159).",
             "Sedation: nitrous oxide 30% with 70% oxygen, 100% oxygen 5 min after; oral midazolam 0.5-0.75 mg/kg; chloral hydrate 50 mg/kg; flumazenil 0.01 mg/kg; naloxone 0.1 mg/kg (TPD p243-253).",
-            "Special child: mental retardation - one instruction at a time; cerebral palsy - stabilize the head; autism - consistency; blind - feel-show-do; deaf - face the patient (TPD p255-259). Third molars erupt at 17-21, roots by 25 (TOP p176-177)."
+            "Special child: mental retardation - one instruction at a time; cerebral palsy - stabilize the head; autism - consistency; blind - feel-show-do; deaf - face the patient (TPD p255-259). Third molars erupt at 17-21, roots by 25 (TOP p176-177).",
+            "Caries: Newbrun 1989, Shafer 1993; Keyes and Jordan 1960; Orland 1954; Stephan and Miller 1944, critical pH 5.5, recovery 30-60 min; Miller 1889; Hopewood DMF 1.6 vs 10.7; Vipeholm 436 patients; Turku xylitol (TPD p466-479)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -63,7 +64,10 @@ CHAPTERS = [
             "Reversal agent for benzodiazepines? (Answer: Flumazenil 0.01 mg/kg [TPD p249].)",
             "Who is a dentally handicapped person? (Answer: One in whom pain, infection or lack of functional dentition affects diet, growth or a major life activity [TPD p255].)",
             "Rewards used in autism? (Answer: Sweet foods early, social rewards later [TPD p256].)",
-            "Emotional disorder specific to adolescence? (Answer: Acute identity confusion [TOP p178].)"
+            "Emotional disorder specific to adolescence? (Answer: Acute identity confusion [TOP p178].)",
+            "Critical pH of enamel? (Answer: About 5.5 [TPD p472].)",
+            "Four zones of enamel caries? (Answer: Translucent, dark, body, surface [TPD p473].)",
+            "Main lesson of Vipeholm? (Answer: Retentive sugar between meals is worst [TPD p479].)"
         ],
         "sections": [
             {
@@ -211,6 +215,25 @@ CHAPTERS = [
 | **Dental ages** | Erupted; roots; third molars erupt; third molar roots | 12-13; 16; 17-21; 25 | TOP p176-177 |
 | **Personality types** | Self-directed, adaptive, submissive, defiant, unadjusted | 5 | TOP p178-179 |
 | **Approach** | Firm but kind; responsibility to the adolescent | - | TOP p182-183 |"""
+            },
+            {
+                "title": "11. Master Matrix: Dental Caries (Chapter 38)",
+                "content": """| Item | Author / source | Key point | Key numbers |
+| :--- | :--- | :--- | :--- |
+| **Definitions** | Newbrun 1989, Shafer 1993; Ostrom 1980, Hume 1993 | Localized destruction by microorganisms | TPD p466; TOP p185 |
+| **Root caries** | Billings 1986 | Initial, shallow, cavitation, pulpal | 0.50 mm (TOP p187) |
+| **Occult caries** | Seow 2000 | Radiograph only; fluoride bombs | 0.8% to 50% (TOP p186) |
+| **Epidemiology** | TPD p468; TOP p191 | Peaks 4-8, 11-19, 55-65 years | India 70-80% affected |
+| **Theories** | Robertson 1835, Miller 1889, Gottlieb 1947, Schatz 1955 | Acid, chemoparasitic, proteolytic, chelation | TPD p469-470 |
+| **Bacteria proven** | Orland 1954; Fitzgerald 1968 | Germ-free rats | 0 of 22; 38 of 39 |
+| **Stephan curve** | Stephan and Miller 1944 | Resting, fall, critical, recovery | 6-7; 5.5; 30-60 min |
+| **Enamel zones** | TPD p473-475 | Translucent, dark, body, surface | Pores 1, 2-4, 5-25%; loss 1-10% |
+| **Dentin zones** | TPD p475 | Decomposed, bacterial, demineralized, sclerotic, fatty | 5 zones |
+| **Saliva** | TPD p475-477 | Clearance, ions, proteins, bicarbonate | 0.3 mL/min; F 0.01-0.03 ppm |
+| **Diet studies** | Hopewood, Vipeholm, Turku | No sugar; frequency; xylitol | 1.6 vs 10.7; 436; 125 |
+| **Sweeteners** | TPD p479-481 | Saccharin oldest, aspartame most used | 0.5 to 9000 times |
+| **Vaccine** | Taubman and Smith | AgI/II, GTF, GBP | S-IgA 100-300 ug/mL |
+| **Replacement therapy** | Hillman | BCS3-L1, mutacin 1140 | Single 3 min application |"""
             }
         ]
     }

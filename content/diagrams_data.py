@@ -1406,8 +1406,212 @@ def _svg_ch23_identity():
     return "".join(p)
 
 
+def _svg_ch38_classification():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="CLASSIFICATION OF DENTAL CARIES (TPD p466-468; TOP p186-188)")]
+    p.append(_box(320, 50, 180, 36, "#f43f5e", [("DENTAL CARIES", "#fecdd3", True)], 13))
+    p.append(_arrow(360, 86, 210, 112))
+    p.append(_arrow(460, 86, 610, 112))
+    p.append(_panel(20, 112, 380, 362, "TPD: SEVEN BASES", "#38bdf8"))
+    p.append(_panel(420, 112, 380, 362, "TOP: FOUR BASES", "#fbbf24"))
+    left = [("Occurrence", "Incipient, recurrent, residual"), ("Speed", "Acute, chronic"), ("Location", "Pit and fissure, smooth, root"),
+            ("Direction", "Forward, backward"), ("Age", "Early childhood, adolescent, senile"), ("Surfaces", "Simple 1, compound 2, complex over 2"), ("Surface type", "Occlusal, proximal")]
+    for i, (a, b) in enumerate(left):
+        y = 150 + i * 44
+        p.append(f'<rect x="34" y="{y}" width="352" height="36" rx="6" fill="#13223e"/>')
+        p.append(f'<text x="46" y="{y + 23}" fill="#7dd3fc" font-size="11.5" font-weight="700">{a}</text>')
+        p.append(f'<text x="136" y="{y + 23}" fill="#e2e8f0" font-size="11">{b}</text>')
+    right = [("A. Anatomic site", ["Occlusal; smooth (proximal, cervical)", "Root: Billings grades 1 to 4"]),
+             ("B. Severity", ["Incipient (white spot); occult (hidden)", "Cavitation"]),
+             ("C. Progression", ["Arrested (eburnation); recurrent", "Radiation caries"]),
+             ("D. Chronology: 4-8, 11-19, 55-65 years", ["Early childhood; linear enamel", "Teenage; adult"])]
+    for i, (a, rows) in enumerate(right):
+        y = 150 + i * 78
+        p.append(f'<rect x="434" y="{y}" width="352" height="68" rx="6" fill="#13223e"/>')
+        p.append(f'<text x="446" y="{y + 20}" fill="#fcd34d" font-size="11.5" font-weight="700">{a}</text>')
+        p.append(_lines(446, y + 38, rows, 11, 17))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch38_decline():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="WHY CARIES DECLINED: SIGNIFICANCE RATINGS (TPD p487)")]
+    rows = [("Fluoride toothpastes", 95, "#34d399"), ("Water fluoridation", 85, "#34d399"), ("Fluoride tablets", 50, "#34d399"),
+            ("Better brushing habits", 80, "#38bdf8"), ("Professional plaque removal", 50, "#38bdf8"),
+            ("Reduced sugar frequency", 55, "#fbbf24"), ("Improved nutrition", 35, "#fbbf24"), ("Sugar substitutes", 30, "#fbbf24"), ("Reduced sugar amount", 20, "#fbbf24"),
+            ("Better dental materials", 40, "#c4b5fd"), ("Pit and fissure sealants", 25, "#c4b5fd")]
+    for i, (n, v, col) in enumerate(rows):
+        y = 62 + i * 34
+        p.append(f'<text x="228" y="{y + 16}" fill="#e2e8f0" font-size="11.5" text-anchor="end">{n}</text>')
+        p.append(f'<rect x="240" y="{y}" width="500" height="22" rx="4" fill="#13223e"/>')
+        p.append(f'<rect x="240" y="{y}" width="{v * 5}" height="22" rx="4" fill="{col}" fill-opacity="0.8"/>')
+        p.append(f'<text x="{250 + v * 5}" y="{y + 16}" fill="#f8fafc" font-size="11.5" font-weight="700">{v}</text>')
+    for i, (n, col) in enumerate([("Fluoride", "#34d399"), ("Plaque", "#38bdf8"), ("Diet", "#fbbf24"), ("Miscellaneous", "#c4b5fd")]):
+        p.append(f'<rect x="{190 + i * 120}" y="446" width="12" height="12" fill="{col}"/><text x="{208 + i * 120}" y="457" fill="#e2e8f0" font-size="11">{n}</text>')
+    p.append('<text x="410" y="484" fill="#94a3b8" font-size="11" text-anchor="middle">Decline also occurred in industrialized countries without water fluoridation (TPD p486)</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch38_theories():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="THEORIES OF DENTAL CARIES (TPD p469-470)")]
+    items = [("Legend of the Worm", "About 5000 BC", "Sumerian text"), ("Humoral", "Galen", "Four humors"), ("Vital", "Late 18th century", "From within the tooth"),
+             ("Chemical", "Robertson 1835", "Acid, no organisms"), ("Parasitic", "Erdl 1843", "Filamentous parasites"),
+             ("Chemoparasitic", "Miller 1889", "Acid plus organisms"), ("Proteolytic", "Gottlieb 1947", "Organic matrix first"), ("Sulfatase", "Pincus 1950", "Sulfuric acid"),
+             ("Proteolysis-chelation", "Schatz 1955", "Both together"), ("Phosphorylation", "Complexing", "Loss of phosphate")]
+    for i, (a, b, c) in enumerate(items):
+        x, y = 20 + (i % 5) * 158, 56 + (i // 5) * 118
+        col = "#f43f5e" if a == "Chemoparasitic" else "#38bdf8"
+        p.append(_box(x, y, 148, 88, col, [(a, "#fda4af" if col == "#f43f5e" else "#7dd3fc", True), (b, "#fcd34d", False), (c, "#e2e8f0", False)], 11.5))
+    p.append(_panel(20, 296, 780, 164, "MILLER'S CHEMOPARASITIC THEORY: TWO STAGES"))
+    steps = [("Carbohydrate", "lodged on teeth"), ("Organisms", "ferment to acid"), ("Stage 1", "decalcification"), ("Stage 2", "residue dissolved"), ("Cavity", "proteolytic enzymes")]
+    for i, (a, b) in enumerate(steps):
+        x = 36 + i * 153
+        p.append(_box(x, 340, 128, 62, "#fbbf24", [(a, "#fcd34d", True), (b, "#e2e8f0", False)], 11.5))
+        if i < 4:
+            p.append(_arrow(x + 129, 371, x + 152, 371))
+    p.append('<text x="410" y="436" fill="#94a3b8" font-size="11" text-anchor="middle">Not a single species: multiple microbial activities, acid production and protein degradation</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch38_stephan():
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="KEYES CIRCLES AND THE STEPHAN CURVE (TPD p470-473)")]
+    for cx, cy, col, t, tx, ty in [(160, 160, "#38bdf8", "HOST (tooth)", 160, 100), (110, 245, "#34d399", "AGENT", 78, 282), (210, 245, "#fbbf24", "SUBSTRATE", 246, 282)]:
+        p.append(f'<circle cx="{cx}" cy="{cy}" r="84" fill="{col}" fill-opacity="0.16" stroke="{col}" stroke-width="2"/>')
+        p.append(f'<text x="{tx}" y="{ty}" fill="{col}" font-size="12" font-weight="700" text-anchor="middle">{t}</text>')
+    p.append('<text x="160" y="222" fill="#fecdd3" font-size="13" font-weight="700" text-anchor="middle">CARIES</text>')
+    p.append(_lines(160, 366, ["Keyes and Jordan 1960: three primary factors", "Newbrun 1982: secondary factors", "set the rate of progression"], 11, 18, anchor="middle"))
+    x0, y0 = 390, 370
+    def yy(ph): return y0 - (ph - 4) * 90
+    p.append(f'<line x1="{x0}" y1="{y0}" x2="790" y2="{y0}" stroke="#94a3b8" stroke-width="1.5"/><line x1="{x0}" y1="{y0}" x2="{x0}" y2="72" stroke="#94a3b8" stroke-width="1.5"/>')
+    for ph in (4, 5, 6, 7):
+        p.append(f'<text x="{x0 - 10}" y="{yy(ph) + 4}" fill="#94a3b8" font-size="11" text-anchor="end">{ph}</text>')
+    p.append(f'<rect x="{x0}" y="{yy(5.5)}" width="400" height="{y0 - yy(5.5)}" fill="#f43f5e" fill-opacity="0.10"/>')
+    p.append(f'<line x1="{x0}" y1="{yy(5.5)}" x2="790" y2="{yy(5.5)}" stroke="#f43f5e" stroke-width="1.8" stroke-dasharray="7 5"/>')
+    p.append(f'<path d="M{x0} {yy(6.7)} L{x0 + 60} {yy(6.7)} C{x0 + 78} {yy(6.5)} {x0 + 84} {yy(4.9)} {x0 + 112} {yy(4.8)} C{x0 + 170} {yy(4.85)} {x0 + 215} {yy(5.9)} {x0 + 300} {yy(6.5)} S{x0 + 370} {yy(6.7)} {x0 + 400} {yy(6.7)}" fill="none" stroke="#38bdf8" stroke-width="3"/>')
+    p.append(f'<text x="{x0 + 8}" y="{yy(6.7) - 12}" fill="#7dd3fc" font-size="11" font-weight="700">1. Resting pH 6-7</text>')
+    p.append(f'<text x="{x0 + 92}" y="{yy(6.15)}" fill="#7dd3fc" font-size="11" font-weight="700">2. Rapid fall</text>')
+    p.append(f'<text x="786" y="{yy(5.5) + 16}" fill="#fda4af" font-size="11" font-weight="700" text-anchor="end">3. Critical pH about 5.5</text>')
+    p.append(f'<text x="786" y="{yy(6.95)}" fill="#7dd3fc" font-size="11" font-weight="700" text-anchor="end">4. Recovery 30-60 min</text>')
+    p.append(f'<text x="{x0 + 250}" y="{yy(4.4)}" fill="#fda4af" font-size="11" text-anchor="middle">Demineralization</text>')
+    p.append(f'<text x="{x0 + 200}" y="{y0 + 22}" fill="#94a3b8" font-size="11" text-anchor="middle">Time after a glucose rinse (10 mL, 10 percent, 10 seconds)</text>')
+    p.append(f'<text x="{x0 + 200}" y="{y0 + 48}" fill="#94a3b8" font-size="10.5" text-anchor="middle">Schematic shape; Stephan and Miller 1944</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch38_histology():
+    p = [_SVG_OPEN.format(w=820, h=510), _TITLE.format(x=410, t="ZONES OF ENAMEL AND DENTINAL CARIES (TPD p473-475)")]
+    p.append('<rect x="40" y="60" width="350" height="180" fill="#dbeafe" fill-opacity="0.16" stroke="#93c5fd"/><rect x="40" y="240" width="350" height="200" fill="#fcd34d" fill-opacity="0.13" stroke="#fbbf24"/>')
+    p.append('<path d="M85 60 L345 60 L215 236 Z" fill="#7dd3fc" fill-opacity="0.55"/><path d="M103 60 L327 60 L215 212 Z" fill="#78350f"/><path d="M125 60 L305 60 L215 180 Z" fill="#fb7185"/><rect x="85" y="60" width="260" height="16" fill="#e2e8f0"/>')
+    p.append('<path d="M110 240 L320 240 L215 430 Z" fill="#fde68a" fill-opacity="0.45"/><path d="M127 240 L303 240 L215 399 Z" fill="#38bdf8" fill-opacity="0.75"/><path d="M147 240 L283 240 L215 363 Z" fill="#a78bfa"/><path d="M166 240 L264 240 L215 328 Z" fill="#f43f5e"/><path d="M186 240 L244 240 L215 290 Z" fill="#450a0a"/>')
+    p.append('<text x="48" y="232" fill="#bfdbfe" font-size="11">ENAMEL</text><text x="48" y="430" fill="#fcd34d" font-size="11">DENTIN</text>')
+    en = [("Surface zone", "1-10% mineral loss, negative birefringence", "#e2e8f0", 300, 68), ("Body of lesion", "Pores 5% at edge to 25%, positive", "#fb7185", 250, 110),
+          ("Dark (positive) zone", "Pores 2-4%, filled with air", "#d97706", 266, 134), ("Translucent zone", "Pores 1% (normal 0.1%), advancing front", "#7dd3fc", 270, 158)]
+    for i, (a, b, col, px, py) in enumerate(en):
+        y = 74 + i * 42
+        p.append(f'<line x1="{px}" y1="{py}" x2="440" y2="{y}" stroke="{col}" stroke-width="1"/><text x="446" y="{y + 1}" fill="{col}" font-size="12" font-weight="700">{a}</text><text x="446" y="{y + 16}" fill="#e2e8f0" font-size="10.5">{b}</text>')
+    de = [("1. Decomposed dentin", "Coalesced liquefaction foci", "#fca5a5", 218, 256), ("2. Bacterial invasion", "Ballooned tubules: liquefaction foci", "#f43f5e", 224, 300),
+          ("3. Demineralization", "Intertubular matrix affected", "#a78bfa", 224, 336), ("4. Dentinal sclerosis", "Translucent; blocks the advance", "#38bdf8", 224, 374), ("5. Fatty degeneration", "Innermost", "#fde68a", 220, 412)]
+    for i, (a, b, col, px, py) in enumerate(de):
+        y = 262 + i * 42
+        p.append(f'<line x1="{px}" y1="{py}" x2="440" y2="{y}" stroke="{col}" stroke-width="1"/><text x="446" y="{y + 1}" fill="{col}" font-size="12" font-weight="700">{a}</text><text x="446" y="{y + 16}" fill="#e2e8f0" font-size="10.5">{b}</text>')
+    p.append('<text x="410" y="488" fill="#94a3b8" font-size="11" text-anchor="middle">Smooth surface lesion: base on the enamel surface, apex toward dentin; spreads laterally at the junction</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch38_saliva():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="HOW SALIVA PROTECTS THE TOOTH (TPD p475-477)")]
+    cards = [("CLEARANCE", ["0.3 mL/min unstimulated flow", "Faster than bacterial generation"], "#38bdf8"),
+             ("MINERALS AND FLUORIDE", ["Calcium, phosphate: remineralize", "Fluoride 0.01-0.03 ppm"], "#34d399"),
+             ("ANTIBACTERIAL", ["Lysozyme, lactoperoxidase", "Lactoferrin, IgA"], "#fbbf24"),
+             ("AGGLUTININS", ["Glycoproteins clump bacteria", "Gibbons 1970"], "#c4b5fd"),
+             ("STATHERIN AND PRPs", ["Statherin 5,380; 43 amino acids", "Keep saliva supersaturated"], "#fb7185"),
+             ("BUFFER", ["Bicarbonate most powerful", "Diffuses into plaque"], "#2dd4bf")]
+    for i, (t, rows, col) in enumerate(cards):
+        x, y = (20 if i % 2 == 0 else 560), 60 + (i // 2) * 124
+        p.append(_arrow(410 + (-58 if i % 2 == 0 else 58), 180 + (i // 2) * 52, (262 if i % 2 == 0 else 558), y + 52, col))
+        p.append(_panel(x, y, 240, 104, t, col))
+        p.append(_lines(x + 120, y + 56, rows, 11, 20, anchor="middle"))
+    p.append('<path d="M410 86 C450 160 484 206 484 258 A74 74 0 0 1 336 258 C336 206 370 160 410 86 Z" fill="#0c4a6e" stroke="#38bdf8" stroke-width="2.5"/>')
+    p.append('<text x="410" y="246" fill="#e0f2fe" font-size="15" font-weight="700" text-anchor="middle">SALIVA</text><text x="410" y="266" fill="#bae6fd" font-size="11" text-anchor="middle">six defences</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch38_diet():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LANDMARK DIET AND CARIES STUDIES (TPD p478-479)")]
+    cols = [("HOPEWOOD HOUSE", "#34d399", ["NSW, Australia, 1942", "Children, natural diet", "No refined carbohydrate", "Followed 10 years", "DMF 1.6 versus 10.7", "Caries free 53% versus 0.4%", "Oral hygiene was poor"], "Remove sugar"),
+            ("VIPEHOLM", "#fbbf24", ["Lund, Sweden, 1939", "436 patients", "Control and 6 groups", "Sucrose 300 g; bread 345 g", "Chocolate 65 g; caramel 22", "Toffee 8 or 24", "Effect reversed on withdrawal"], "Sticky, between meals"),
+            ("TURKU", "#38bdf8", ["Finland, 1975", "125 subjects, own choice", "Sucrose, fructose, xylitol", "Year 1: sucrose = fructose", "Year 2: sucrose rose further", "Xylitol: almost no caries", "White spots remineralized"], "Xylitol wins")]
+    for i, (t, col, rows, res) in enumerate(cols):
+        x = 20 + i * 264
+        p.append(_panel(x, 54, 252, 268, t, col))
+        p.append(_lines(x + 126, 104, rows, 11.5, 23, anchor="middle"))
+        p.append(f'<rect x="{x + 16}" y="270" width="220" height="38" rx="6" fill="{col}" fill-opacity="0.18" stroke="{col}"/><text x="{x + 126}" y="294" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="middle">{res}</text>')
+    p.append(_panel(20, 338, 384, 132, "EXPERIMENTAL CARIES IN MAN", "#f43f5e"))
+    p.append(_lines(212, 384, ["Denmark 1970, Britain 1978", "9 daily rinses, 10 mL of 50 percent sucrose", "White spots in 3 weeks", "Reversed by hygiene and 0.2 percent NaF"], 11.5, 21, anchor="middle"))
+    p.append(_panel(416, 338, 384, 132, "HEREDITARY FRUCTOSE INTOLERANCE", "#c4b5fd"))
+    p.append(_lines(608, 384, ["Froesch 1959, autosomal recessive", "Fructose-1-phosphate aldolase deficient", "Cannot take fruit or cane sugar", "Strikingly reduced caries"], 11.5, 21, anchor="middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch38_sweeteners():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="SWEETNESS LADDER OF SUGAR SUBSTITUTES (TPD p479-481)")]
+    rows = [("Sorbitol", "Half", 40, "Bulk sweetener; diarrhea in large quantities", "#34d399"), ("Xylitol", "Equal", 70, "Bactericidal; less mother-infant transmission", "#34d399"),
+            ("Stevia", "100-300 times", 150, "Stevioside; dietary supplement 1995", "#38bdf8"), ("Aspartame", "About 200 times", 160, "Dipeptide methyl ester; most widely used", "#38bdf8"),
+            ("Saccharin", "200-500 times", 200, "Oldest; bitter; bladder concern 1970", "#fbbf24"), ("Neotame", "6000-9000 times", 300, "Heat stable; like aspartame", "#f43f5e")]
+    for i, (n, s, w, note, col) in enumerate(rows):
+        y = 58 + i * 52
+        p.append(f'<text x="106" y="{y + 23}" fill="#e2e8f0" font-size="12.5" font-weight="700" text-anchor="end">{n}</text>')
+        p.append(f'<rect x="118" y="{y}" width="{w}" height="36" rx="6" fill="{col}" fill-opacity="0.35" stroke="{col}"/>')
+        p.append(f'<text x="{128 + w}" y="{y + 16}" fill="{col}" font-size="12" font-weight="700">{s}</text><text x="{128 + w}" y="{y + 32}" fill="#e2e8f0" font-size="10.5">{note}</text>')
+    p.append(_panel(20, 380, 780, 82, "NO SWEETNESS FIGURE GIVEN IN THE CHAPTER", "#94a3b8"))
+    p.append(_lines(410, 426, ["Sucralose: trichlorinated sucrose, no health concerns reported", "Acesulfame potassium: FDA 1988, dose-dependent cytogenetic toxicity raised"], 11.5, 20, anchor="middle"))
+    p.append('<text x="800" y="372" fill="#94a3b8" font-size="10" text-anchor="end">Compared with sucrose; bars not to scale</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch38_vaccine():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="CARIES VACCINE: WHERE ANTIBODY CAN BLOCK (TPD p481-484)")]
+    st = [("1. ATTACHMENT", ["Adhesin binds the pellicle", "Antigen I/II, Pac, P1"], "Blocks adhesin-receptor", "#38bdf8"),
+          ("2. ACCUMULATION", ["GTF makes insoluble glucan", "Glucan binding proteins"], "Blocks GTF and glucan", "#fbbf24"),
+          ("3. ACID", ["Lactic acid in thick plaque", "dissolves hydroxyapatite"], "Blocks glucose uptake", "#f43f5e")]
+    for i, (t, rows, blk, col) in enumerate(st):
+        x = 20 + i * 270
+        p.append(_panel(x, 56, 240, 106, t, col))
+        p.append(_lines(x + 120, 108, rows, 11.5, 21, anchor="middle"))
+        p.append(f'<path d="M{x + 120} 218 V196 M{x + 120} 196 L{x + 104} 176 M{x + 120} 196 L{x + 136} 176" stroke="#a7f3d0" stroke-width="4" fill="none" stroke-linecap="round"/>')
+        p.append(f'<text x="{x + 120}" y="238" fill="#6ee7b7" font-size="12" font-weight="700" text-anchor="middle">{blk}</text>')
+        if i < 2:
+            p.append(_arrow(x + 242, 109, x + 268, 109))
+    p.append(_panel(20, 256, 384, 100, "ACTIVE: ROUTES", "#34d399"))
+    p.append(_lines(212, 302, ["Oral (GALT), intranasal (NALT), tonsillar", "Minor salivary gland, rectal", "Goal: salivary S-IgA, 100-300 ug/mL"], 11.5, 19, anchor="middle"))
+    p.append(_panel(416, 256, 384, 100, "PASSIVE: READY ANTIBODY", "#c4b5fd"))
+    p.append(_lines(608, 302, ["Bovine milk, hen egg yolk IgY", "Monoclonal antibody to antigen I/II", "Tobacco plant S-IgA: at least 4 months"], 11.5, 19, anchor="middle"))
+    p.append(_panel(20, 370, 780, 92, "REPLACEMENT THERAPY: STRAIN BCS3-L1", "#f43f5e"))
+    p.append(_lines(410, 416, ["Mutacin 1140 kills other mutans strains; effector strain keeps the niche", "Give once, immediately after tooth eruption begins; life-long protection claimed"], 11.5, 21, anchor="middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "caries_ch38_definition_classification" in ch_id:
+        return _svg_ch38_classification()
+    if "caries_ch38_epidemiology_decline" in ch_id:
+        return _svg_ch38_decline()
+    if "caries_ch38_theories" in ch_id:
+        return _svg_ch38_theories()
+    if "caries_ch38_current_concept_stephan" in ch_id:
+        return _svg_ch38_stephan()
+    if "caries_ch38_histopathology" in ch_id:
+        return _svg_ch38_histology()
+    if "caries_ch38_saliva" in ch_id:
+        return _svg_ch38_saliva()
+    if "caries_ch38_diet_studies" in ch_id:
+        return _svg_ch38_diet()
+    if "caries_ch38_sugar_substitutes" in ch_id:
+        return _svg_ch38_sweeteners()
+    if "caries_ch38_vaccine_replacement" in ch_id:
+        return _svg_ch38_vaccine()
     if "behav_ch23_dentally_handicapped_shcn" in ch_id:
         return _svg_ch23_dental_home()
     if "behav_ch23_mental_retardation_cerebral_palsy" in ch_id:
@@ -1510,6 +1714,42 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "caries_ch38_definition_classification": {
+        "title": "Many Labels, One Leak",
+        "analogy": "A leaking roof can be described by where it leaks, how fast, how old it is and how many rooms are wet. Caries is the same: one disease, named from several angles."
+    },
+    "caries_ch38_epidemiology_decline": {
+        "title": "Fewer Fires in Town",
+        "analogy": "When fires fall in a town, it may be the smoke alarms, the wiring or the fire brigade. Caries fell for many reasons at once, with fluoride toothpaste as the alarm in every house."
+    },
+    "caries_ch38_theories": {
+        "title": "Solving a Crime Over Centuries",
+        "analogy": "First a worm was blamed, then the body's fluids, then acid, then germs. Miller put the germs and the acid at the same scene and closed most of the case."
+    },
+    "caries_ch38_current_concept_stephan": {
+        "title": "A Bank Account of Mineral",
+        "analogy": "Every sugar snack is a withdrawal of mineral and every quiet hour is a deposit by saliva. Caries starts when withdrawals come faster than deposits."
+    },
+    "caries_ch38_histopathology": {
+        "title": "A Wall Rotting Behind the Paint",
+        "analogy": "The paint on a damp wall may look sound while the plaster behind it has turned porous. The surface zone is the paint and the body of the lesion is the plaster."
+    },
+    "caries_ch38_saliva": {
+        "title": "The River That Cleans the City",
+        "analogy": "A flowing river carries away rubbish, brings minerals and dilutes acid spills. When the river dries, the rubbish and acid stay where they fall."
+    },
+    "caries_ch38_diet_studies": {
+        "title": "One Meal or a Dripping Tap",
+        "analogy": "A bucket of water poured once drains away; a tap dripping all day rots the floor. Sticky sugar between meals is the dripping tap."
+    },
+    "caries_ch38_sugar_substitutes": {
+        "title": "A Key That Fits but Does Not Turn",
+        "analogy": "Sugar substitutes fit the lock of the taste bud, but the bacteria cannot turn them into acid."
+    },
+    "caries_ch38_vaccine_replacement": {
+        "title": "Guards or a Better Tenant",
+        "analogy": "A vaccine posts guards who stop S. mutans at the door. Replacement therapy lets the room to a harmless tenant who never leaves."
+    },
     "behav_ch23_dentally_handicapped_shcn": {
         "title": "A Ramp Beside the Stairs",
         "analogy": "A building with only stairs shuts some people out, though nothing is wrong with the rooms inside. The dental home is the ramp: the same care, with the route made fit for the child."
@@ -1709,6 +1949,51 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "caries_ch38_definition_classification": [
+        {"q": "Which definition calls caries irreversible?", "a": "Shafer, 1993 (TPD p466)."},
+        {"q": "Fluoride bombs?", "a": "Occult caries masked by intact fissure enamel (TOP p186)."},
+        {"q": "Depth dividing Billings grades 2 and 3?", "a": "0.50 mm (TOP p187)."}
+    ],
+    "caries_ch38_epidemiology_decline": [
+        {"q": "Highest rated factor in the decline?", "a": "Fluoride toothpastes, 95 (TPD p487)."},
+        {"q": "DMFT at 15-16 years in India?", "a": "About 4 rural, 5 urban (TOP p191)."},
+        {"q": "First national survey planned?", "a": "1984, Indian Dental Association (TOP p191)."}
+    ],
+    "caries_ch38_theories": [
+        {"q": "Chemical theory?", "a": "Robertson, 1835 (TPD p469)."},
+        {"q": "Miller's two stages?", "a": "Decalcification, then dissolution of the softened residue (TPD p470)."},
+        {"q": "Proteolysis-chelation?", "a": "Schatz et al, 1955 (TPD p470)."}
+    ],
+    "caries_ch38_current_concept_stephan": [
+        {"q": "Critical pH of enamel?", "a": "About 5.5 (TPD p472)."},
+        {"q": "Recovery time of plaque pH?", "a": "30 to 60 minutes (TPD p472)."},
+        {"q": "Orland's germ-free rats?", "a": "22 of 22 caries free; 38 of 39 controls carious (TPD p471)."}
+    ],
+    "caries_ch38_histopathology": [
+        {"q": "Pore volume of the dark zone?", "a": "2 to 4 percent (TPD p474)."},
+        {"q": "Which enamel zone is the advancing front?", "a": "Translucent zone (TPD p473)."},
+        {"q": "Zone 4 of dentinal caries?", "a": "Dentinal sclerosis (TPD p475)."}
+    ],
+    "caries_ch38_saliva": [
+        {"q": "Unstimulated salivary flow?", "a": "About 0.3 mL/min (TPD p475)."},
+        {"q": "Statherin?", "a": "43 amino acids, molecular weight 5,380; prevents precipitation (TPD p476)."},
+        {"q": "Main salivary buffer?", "a": "Bicarbonate (TPD p477)."}
+    ],
+    "caries_ch38_diet_studies": [
+        {"q": "Hopewood DMF?", "a": "1.6 against 10.7 in NSW (TPD p478)."},
+        {"q": "Vipeholm's worst sugar habit?", "a": "Retentive sugar between meals (TPD p479)."},
+        {"q": "Enzyme lacking in HFI?", "a": "Fructose-1-phosphate aldolase (TPD p479)."}
+    ],
+    "caries_ch38_sugar_substitutes": [
+        {"q": "Oldest artificial sweetener?", "a": "Saccharin (TPD p480)."},
+        {"q": "Sweetness of sorbitol?", "a": "Half of sucrose (TPD p480)."},
+        {"q": "Sweetness of neotame?", "a": "6000 to 9000 times sucrose (TPD p480-481)."}
+    ],
+    "caries_ch38_vaccine_replacement": [
+        {"q": "Three vaccine targets?", "a": "Adhesins, GTF, glucan binding proteins (TPD p482)."},
+        {"q": "Bacteriocin of the effector strain?", "a": "Mutacin 1140 (TPD p486)."},
+        {"q": "Protection by plant S-IgA?", "a": "At least 4 months (TPD p484)."}
+    ],
     "behav_ch23_dentally_handicapped_shcn": [
         {"q": "Three effects that make a person dentally handicapped?", "a": "Restricts diet, delays or alters growth, inhibits a major life activity (TPD p255)."},
         {"q": "Who gave five reasons for inadequate care?", "a": "Plummer (TPD p255)."},

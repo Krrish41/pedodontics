@@ -2,6 +2,70 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "caries_ch38_definition_classification": {
+        "title": "Dental Caries Classification Explorer (TPD p466-468; TOP p186-188)",
+        "types": [
+            {
+                "name": "Incipient",
+                "badge": "White Spot",
+                "hemodynamics": "Subsurface Demineralization | Intact Surface",
+                "summary": "Often reversible. Disappears on wetting; not an indication for restoration (TOP p186)."
+            },
+            {
+                "name": "Occult",
+                "badge": "Hidden, Fluoride Bomb",
+                "hemodynamics": "Radiograph Only | Dentin Cavitation",
+                "summary": "0.8 percent at 14-15 years to 50 percent at 20 years, Seow 2000 (TOP p186)."
+            },
+            {
+                "name": "Recurrent",
+                "badge": "Secondary",
+                "hemodynamics": "Next to a Restoration",
+                "summary": "Marginal leakage or inadequate extension (TOP p187)."
+            },
+            {
+                "name": "Arrested",
+                "badge": "Eburnation of Dentin",
+                "hemodynamics": "Brown | Indurated",
+                "summary": "Follows a shift in oral conditions (TOP p187)."
+            },
+            {
+                "name": "Root caries",
+                "badge": "Billings 1986",
+                "hemodynamics": "Grades 1 to 4",
+                "summary": "Initial, shallow under 0.50 mm, cavitation over 0.50 mm, pulpal (TOP p187)."
+            }
+        ]
+    },
+    "caries_ch38_histopathology": {
+        "title": "Zones of Enamel Caries Explorer (TPD p473-475)",
+        "types": [
+            {
+                "name": "Translucent zone",
+                "badge": "Advancing Front",
+                "hemodynamics": "Pore Volume 1 percent",
+                "summary": "Inconsistent; loss of carbonate and magnesium first."
+            },
+            {
+                "name": "Dark zone",
+                "badge": "Positive Zone",
+                "hemodynamics": "Pore Volume 2-4 percent",
+                "summary": "Micropores filled with air; birefringence reverses to positive."
+            },
+            {
+                "name": "Body of lesion",
+                "badge": "Radiolucent",
+                "hemodynamics": "Pore Volume 5-25 percent",
+                "summary": "Enhanced striae of Retzius; positively birefringent."
+            },
+            {
+                "name": "Surface zone",
+                "badge": "Apparently Intact",
+                "hemodynamics": "Mineral Loss 1-10 percent",
+                "summary": "Negative birefringence over the body of the lesion."
+            }
+        ]
+    },
     "pulp_ch54_pulpotomy_formocresol": {
         "title": "Pulpotomy Classification Explorer (TPD p645; TOP p348-349)",
         "types": [
@@ -552,6 +616,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch38_white_spot",
+        "title": "The Spot That Vanished When Wet",
+        "clue": "A chalky white area near the gingival margin disappears when the tooth is wetted.",
+        "diagnosis": "Incipient caries.",
+        "viva_pearl": "A developmental defect persists on wetting; the carious white spot can remineralize (TOP p186)."
+    },
+    {
+        "id": "spot_ch38_occult",
+        "title": "Sound Fissure, Dark Radiograph",
+        "clue": "A molar fissure looks intact clinically, but the bitewing shows a radiolucency in dentin.",
+        "diagnosis": "Occult (hidden) caries, the fluoride bomb.",
+        "viva_pearl": "Fluoride hardens the fissure enamel while cavitation continues in dentin (TOP p186)."
+    },
+    {
+        "id": "spot_ch38_hfi",
+        "title": "The Child Who Never Eats Fruit",
+        "clue": "A child vomits and turns pale after fruit or cane sugar and has almost no caries.",
+        "diagnosis": "Hereditary fructose intolerance.",
+        "viva_pearl": "Froesch 1959; hepatic fructose-1-phosphate aldolase deficiency, autosomal recessive (TPD p479)."
+    },
+    {
         "id": "spot_ch23_autism",
         "title": "The Chair Was Moved and the Child Screamed",
         "clue": "A child with no eye contact settles only when the same room, the same nurse and the same order are kept, and becomes extremely anxious when the chair is moved.",
@@ -729,6 +814,69 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_incipient_hypoplasia",
+        "title": "Incipient Caries versus Enamel Defect (TOP p186)",
+        "table": [
+            [
+                "On wetting",
+                "Caries: disappears",
+                "Defect: persists"
+            ],
+            [
+                "Position",
+                "Caries: at plaque sites",
+                "Defect: away from the gingival margin"
+            ],
+            [
+                "Symmetry",
+                "Caries: not a feature",
+                "Defect: contralateral tooth affected"
+            ]
+        ]
+    },
+    {
+        "id": "comp_miller_schatz",
+        "title": "Chemoparasitic versus Proteolysis-Chelation Theory (TPD p470)",
+        "table": [
+            [
+                "Author",
+                "Miller 1889",
+                "Schatz et al 1955"
+            ],
+            [
+                "First event",
+                "Acid decalcification",
+                "Proteolysis without demineralization"
+            ],
+            [
+                "Mineral loss",
+                "By acid",
+                "By chelation"
+            ]
+        ]
+    },
+    {
+        "id": "comp_hopewood_vipeholm",
+        "title": "Hopewood House versus Vipeholm (TPD p478-479)",
+        "table": [
+            [
+                "Idea",
+                "Hopewood: sugar removed",
+                "Vipeholm: sugar added"
+            ],
+            [
+                "Place",
+                "NSW, Australia",
+                "Lund, Sweden"
+            ],
+            [
+                "Lesson",
+                "Caries falls without fluoride",
+                "Form and frequency matter most"
+            ]
+        ]
+    },
     {
         "id": "comp_ipc_dpc",
         "title": "Indirect versus Direct Pulp Capping (TPD p639-645; TOP p343)",
