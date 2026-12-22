@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -34,6 +34,7 @@ CHAPTERS = [
             "Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD p520-522; TOP p214).",
             "Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD p525-533).",
             "Diet and nutrition: BMR kcal/m²/hour; SDA fat 2, carbohydrate 6, protein 12%; B2 magenta tongue, B12 beefy red; basic seven 1943, basic four 1957, five groups 1979, pyramid 1992 (Sweden 1974), My Plate 2011 = 30, 30, 20, 20; juice 0, 4, 4-6, 8 oz; added sugar under 25 g a day (TPD p262-273; AAPD Diet p2-3).",
+            "Diet counseling: worst is sticky sucrose between meals; exposures x 20 min; diet score = food (max 96) + nutrient - sweet (x5, x10, x15); 56 or less = modify diet; nondirective approach; 8 steps; follow-up at 2 weeks; awareness, interest, involvement, action, habit (TPD p274-279; TOP p232-238).",
             "Sealants: Simonsen 1978; Nagano V 34, IK 26, I 19, U 14, inverted Y 7%; Buonocore 1955, Bowen 1965, Nuva-Seal 1971; 37% acid, 30 s primary, 20 s permanent, wash 30, dry 15, re-etch 10; ages 3-4, 6-7, 11-13 (TPD p280-289; TOP p242).",
             "Fluorides: 1 ppm; ppm = 0.34/E; school 4.5 times; NaF 2% x 4, SnF2 8% yearly, APF 1.23% twice a year; Duraphat 22,600 ppm; supplements 0.25, 0.50, 1.00 mg; safe 8-16, toxic 16-32, lethal 32-64 mg/kg; act at 5 and 15 mg/kg; Dean 0-4, TF 0-9; Nalgonda 1974 (TPD p331-343)."
         ],
@@ -415,6 +416,24 @@ CHAPTERS = [
 | **Dietary goals** | TPD p269 | Fat 40 to 30; complex carbohydrate 28 to 48 percent | Cholesterol 300 mg, salt 5 g |
 | **Juice limits** | AAP 2017 | Under 1, 1-3, 4-6, 7-18 years | None, 4, 4-6, 8 oz |
 | **Added sugar** | AHA | None under 2 years | Under 25 g a day |"""
+            },
+            {
+                "title": "20. Master Matrix: Diet Counseling (Chapter 25)",
+                "content": """| Item | Source | Key point | Key numbers |
+| :--- | :--- | :--- | :--- |
+| **Effect of food** | TPD p274 | Nutritional before eruption, topical after | - |
+| **Cariogenicity order** | TOP p232 | Sticky between, sticky at, liquid between, liquid at meals | 4 groups |
+| **Rules of diet** | TPD p274 | Adequate, least change, nutrients, likes | 4 rules |
+| **Session** | TOP p235 | Consultation room, not the operatory | Max 45 min; several of 20 |
+| **Diary** | TPD p275-278; TOP p235 | Mother writes for a young child | 24 h, 5 days, week; TOP 6 days |
+| **Exposure** | TOP p237 | One time of eating, whatever the amount | x 20 minutes |
+| **Food score** | TPD p275 | Milk x8, meat x12, others x6 | Highest 96 |
+| **Sweet score** | TPD p275 | Liquid, sticky, slowly dissolving | x5, x10, x15 |
+| **Bands** | TPD p275 | Excellent, adequate, barely, not adequate | 72-96, 64-72, 56-64, 56 or less |
+| **Counseling visit** | TPD p278 | No dentistry on that day | 8 steps; recall 2 weeks |
+| **Stages of change** | TPD p279 | Awareness to habit | 5 stages |
+| **Substitutes** | TOP p238; Katz 1981 | Nuts and cheese | - |
+| **Recall** | TOP p238 | Comments, diaries, Snyder test, judgement | - |"""
             }
         ]
     }

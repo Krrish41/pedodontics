@@ -106,6 +106,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
 * Recommendations for the **average daily amounts** that meet the needs of most people. If intake meets the RDA, the probability of deficiency is **negligible** *(TPD p263)*.
 
 **The RDA is the basis for** *(TPD p263)*:
+
 1. Standards for USRDA nutritional labeling
 2. The food guides
 3. Diets and products for therapeutic uses
@@ -605,6 +606,7 @@ On the food wheel the milk segment is marked **2** servings.
             {
                 "title": "5. My Plate, 2011",
                 "content": """*(TPD Reference, p269, p272)*
+
 * Four slightly different sections: **vegetables 30, grains 30, fruits 20, protein 20 percent**. Fruits and vegetables fill **half**; grains and protein the other half.
 * A smaller **circle for dairy**: a glass of low-fat or nonfat milk, or a yogurt cup.
 * **Messages:** "Make half your plate fruits and vegetables," "Switch to 1 percent or skim milk," "Make at least half your grains whole," "Vary your protein food choices."
@@ -721,6 +723,7 @@ Eat a variety of foods; adequate starch and fiber (whole-grain bread, cereals, r
             {
                 "title": "2. Infant Feeding and Caries",
                 "content": """*(AAPD Guideline, Diet p1-2)*
+
 * Feeding habits that affect caries risk: **frequency** of breast or bottle use, exposure to fluoridated water, introduction of solid foods.
 * **Breastfeeding up to 12 months:** reduced caries risk. **More than 12 months:** increased risk, further increased if **nocturnal or more frequent**.
 * **Bottle feeding to sleep at 24 months:** more early childhood caries and overweight. Teach settling and bottle-cessation methods.
@@ -773,6 +776,7 @@ No juice in containers that make sipping easy, none at **bedtime**. These are ma
             {
                 "title": "5. Diet, Obesity and the Dentist",
                 "content": """*(AAPD Guideline, Diet p2-4)*
+
 * Caries and **obesity** are both multifactorial with large dietary components. SSB raise BMI and body weight.
 * **BMI** is simple and noninvasive for monitoring weight trends, but **not a stand-alone measure** of health. Refer children at risk to a pediatric or nutritional specialist.
 * **Survey of pediatric dentists, 2016:** 17 percent offer obesity interventions; 94 percent give information or other help on SSB.
@@ -784,6 +788,7 @@ No juice in containers that make sipping easy, none at **bedtime**. These are ma
             {
                 "title": "6. AAPD Policy Statement",
                 "content": """**The AAPD supports** *(Guideline, Diet p3-4)*:
+
 1. Breastfeeding prior to 12 months of age.
 2. Plain fluoridated water from 6 months.
 3. Fluoridated water as the preferred hydration for children and adolescents.

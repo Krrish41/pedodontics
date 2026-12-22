@@ -2,6 +2,34 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "prev_ch25_principles_diet_caries": {
+        "title": "Cariogenicity Ladder Explorer (TOP p232)",
+        "types": [
+            {"name": "Sticky, Between Meals", "badge": "Rank 1", "hemodynamics": "Most Cariogenic", "summary": "Adherent sucrose foods eaten frequently between meals."},
+            {"name": "Sticky, At Meals", "badge": "Rank 2", "hemodynamics": "High", "summary": "Adherent sucrose foods eaten during meals."},
+            {"name": "Liquid, Between Meals", "badge": "Rank 3", "hemodynamics": "Moderate", "summary": "Sucrose beverages taken frequently between meals."},
+            {"name": "Liquid, At Meals", "badge": "Rank 4", "hemodynamics": "Least of the Four", "summary": "Non-retentive sucrose foods taken during meals."}
+        ]
+    },
+    "prev_ch25_diary_diet_score": {
+        "title": "Dental Health Diet Score Explorer (TPD p275)",
+        "types": [
+            {"name": "72 to 96", "badge": "Excellent", "hemodynamics": "No Counseling", "summary": "Counseling not required."},
+            {"name": "64 to 72", "badge": "Adequate", "hemodynamics": "Educate", "summary": "Educate the patient."},
+            {"name": "56 to 64", "badge": "Barely Adequate", "hemodynamics": "Counsel", "summary": "Counseling required."},
+            {"name": "56 or Less", "badge": "Not Adequate", "hemodynamics": "Modify Diet", "summary": "Counseling with diet modifications."}
+        ]
+    },
+    "prev_ch25_counseling_visit_motivation": {
+        "title": "Stage of Change Explorer (TPD p279)",
+        "types": [
+            {"name": "Awareness", "badge": "Stage 1", "hemodynamics": "Problem Seen", "summary": "Hard candies produce acid, which can cause my teeth to decay."},
+            {"name": "Interest", "badge": "Stage 2", "hemodynamics": "No Action Yet", "summary": "Maybe I should give up the hard candies."},
+            {"name": "Involvement", "badge": "Stage 3", "hemodynamics": "Intention", "summary": "I definitely will give up hard candy."},
+            {"name": "Action", "badge": "Stage 4", "hemodynamics": "Trial", "summary": "I have given up hard candies."},
+            {"name": "Habit", "badge": "Stage 5", "hemodynamics": "Sustained", "summary": "I have not consumed a hard candy in six months."}
+        ]
+    },
     "prev_ch24_definitions_energy_rda": {
         "title": "Daily Need by Age Explorer (TOP p234)",
         "types": [
@@ -1069,6 +1097,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch25_xs",
+        "title": "A Diary Full of Red Xs",
+        "clue": "A six-day chart of breakfast, lunch, dinner and between meals is marked with red and blue Xs by the child and the dentist together.",
+        "diagnosis": "Diet diary coded to isolate the sugar factors.",
+        "viva_pearl": "Red is harmful, blue is good; exposures x 20 minutes = acid time (TOP p236-237)."
+    },
+    {
+        "id": "spot_ch25_icecream",
+        "title": "Ice Cream for Breakfast",
+        "clue": "The counselor looks shocked at the first answer. The child then claims a dinner of meat, potatoes, spinach and salad.",
+        "diagnosis": "False diet history caused by negative and positive feedback.",
+        "viva_pearl": "Give neither positive nor negative feedback during recall (TPD p278)."
+    },
+    {
         "id": "spot_ch24_magenta",
         "title": "A Purple-Red Tongue",
         "clue": "A child on a poor diet has cracked corners of the mouth, shiny red lips and a sore magenta tongue with enlarged fungiform papillae.",
@@ -1414,6 +1456,25 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_directive_nondirective",
+        "title": "Directive versus Nondirective Counseling (TPD p277)",
+        "table": [
+            ["Patient", "Directive: passive", "Nondirective: decides"],
+            ["Counselor", "Directive: decides", "Nondirective: clarifies and guides"],
+            ["Diet counseling", "Directive: not recommended approach", "Nondirective: recommended"]
+        ]
+    },
+    {
+        "id": "comp_diary_tpd_top",
+        "title": "Diet Assessment: TPD versus TOP",
+        "table": [
+            ["Diary", "TPD: 24 hours, 5 days or a week", "TOP: 24 hours, then 6 days"],
+            ["Marking", "TPD: circles", "TOP: red and blue Xs"],
+            ["Adequacy", "TPD: Dental Health Diet Score", "TOP: servings of five groups"],
+            ["Recall", "TPD: 2 weeks", "TOP: regular intervals, Snyder test"]
+        ]
+    },
     {
         "id": "comp_pyramid_plate",
         "title": "Food Guide Pyramid versus My Plate (TPD p269)",

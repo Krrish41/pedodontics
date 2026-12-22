@@ -38,71 +38,74 @@
 33. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
 34. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
 35. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
-36. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
-37. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
-38. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
-39. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
-40. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
-41. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
-42. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
-43. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
-44. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
-45. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
-46. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
-47. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
-48. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
-49. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
-50. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
-51. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
-52. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
-53. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
-54. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
-55. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
-56. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
-57. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
-58. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
-59. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
-60. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-61. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
-62. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
-63. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
-64. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
-65. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
-66. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
-67. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
-68. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
-69. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
-70. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
-71. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
-72. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
-73. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
-74. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
-75. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-76. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
-77. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
-78. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
-79. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
-80. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
-81. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-82. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-83. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-84. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-85. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-86. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-87. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-88. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-89. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-90. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-91. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-92. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-93. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-94. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-95. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-96. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-97. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-98. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-99. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-100. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+36. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
+37. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
+38. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
+39. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
+40. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
+41. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
+42. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
+43. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
+44. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
+45. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
+46. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
+47. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
+48. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
+49. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
+50. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
+51. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
+52. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
+53. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
+54. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
+55. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
+56. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
+57. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
+58. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
+59. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
+60. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
+61. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
+62. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
+63. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
+64. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+65. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+66. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+67. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+68. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+69. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+70. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
+71. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
+72. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
+73. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
+74. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
+75. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
+76. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
+77. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
+78. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
+79. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+80. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+81. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
+82. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
+83. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
+84. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+85. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+86. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+87. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+88. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+89. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+90. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+91. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+92. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+93. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+94. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+95. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+96. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+97. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+98. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+99. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+100. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+101. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+102. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+103. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -5582,6 +5585,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
 * Recommendations for the **average daily amounts** that meet the needs of most people. If intake meets the RDA, the probability of deficiency is **negligible** *(TPD p263)*.
 
 **The RDA is the basis for** *(TPD p263)*:
+
 1. Standards for USRDA nutritional labeling
 2. The food guides
 3. Diets and products for therapeutic uses
@@ -6121,6 +6125,7 @@ On the food wheel the milk segment is marked **2** servings.
 #### 5. My Plate, 2011
 
 *(TPD Reference, p269, p272)*
+
 * Four slightly different sections: **vegetables 30, grains 30, fruits 20, protein 20 percent**. Fruits and vegetables fill **half**; grains and protein the other half.
 * A smaller **circle for dairy**: a glass of low-fat or nonfat milk, or a yogurt cup.
 * **Messages:** "Make half your plate fruits and vegetables," "Switch to 1 percent or skim milk," "Make at least half your grains whole," "Vary your protein food choices."
@@ -6248,6 +6253,7 @@ Draw the **1992 pyramid with servings** next to **My Plate with percentages**, a
 #### 2. Infant Feeding and Caries
 
 *(AAPD Guideline, Diet p1-2)*
+
 * Feeding habits that affect caries risk: **frequency** of breast or bottle use, exposure to fluoridated water, introduction of solid foods.
 * **Breastfeeding up to 12 months:** reduced caries risk. **More than 12 months:** increased risk, further increased if **nocturnal or more frequent**.
 * **Bottle feeding to sleep at 24 months:** more early childhood caries and overweight. Teach settling and bottle-cessation methods.
@@ -6303,6 +6309,7 @@ No juice in containers that make sipping easy, none at **bedtime**. These are ma
 #### 5. Diet, Obesity and the Dentist
 
 *(AAPD Guideline, Diet p2-4)*
+
 * Caries and **obesity** are both multifactorial with large dietary components. SSB raise BMI and body weight.
 * **BMI** is simple and noninvasive for monitoring weight trends, but **not a stand-alone measure** of health. Refer children at risk to a pediatric or nutritional specialist.
 * **Survey of pediatric dentists, 2016:** 17 percent offer obesity interventions; 94 percent give information or other help on SSB.
@@ -6315,6 +6322,7 @@ No juice in containers that make sipping easy, none at **bedtime**. These are ma
 #### 6. AAPD Policy Statement
 
 **The AAPD supports** *(Guideline, Diet p3-4)*:
+
 1. Breastfeeding prior to 12 months of age.
 2. Plain fluoridated water from 6 months.
 3. Fluoridated water as the preferred hydration for children and adolescents.
@@ -6381,6 +6389,615 @@ Draw an **age line from birth to 18 years** with milk, water, juice limits and t
 - Which condition should be considered in dental erosion? (Answer: Gastroesophageal reflux disease [AAPD Diet p2].)
 - Snacks for a toddler? (Answer: 2 to 3 healthy snacks a day, planned and supervised [AAPD Diet p3].)
 - By when should a dental home be set up? (Answer: 12 months of age [AAPD Diet p2].)
+
+
+---
+
+<a id='prev_ch25_principles_diet_caries'></a>
+## Diet and Dental Caries: Principles of Diet Management and Patient Selection
+**Category:** Preventive Dentistry | **Standard:** Long Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Before eruption food acts nutritionally on matrix and mineralization; after eruption it acts topically (TPD Reference, p274).
+- Watch three things: frequency of between-meal snacks, physical form and retentiveness, and sugar added to food and drink (TPD p274).
+- Four rules of diet management: adequacy, least change, essential nutrients, likes and dislikes (TPD p274).
+- Worst food: adherent, sucrose-containing, eaten often between meals (TOP Reference, p232).
+- The patient, not the counselor, is responsible for the change (TPD p274).
+- Counsel in a consultation room, never in the operatory (TOP p235; TPD p277).
+
+> [!TIP]
+> **Clinical Pearl:** Do not ask for a sugar-free child. Move sugar to mealtime and follow it with oral hygiene: going from very cariogenic to less cariogenic is better than obtaining nothing (TOP p238).
+
+> [!NOTE]
+> **Layman's Intuition — Rain on a Roof:**
+> One heavy shower runs off a roof; a drizzle all day soaks it through. Sugar at one meal is the shower, and sticky snacks all day are the drizzle.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Explain the diet counseling of a child for caries prevention (*TPD questionnaire, p279*).
+* **Short Notes (5 Marks each):** (a) What are the principles of diet management? (*TPD questionnaire, p279*); (b) Cariogenicity of foods; (c) Objectives of a diet counseling program.
+* **Brief Answers (2 Marks each):** (1) Topical effect of food; (2) Who should give counseling? (3) Where should counseling take place? (4) Intelligent use of sugar; (5) Order of cariogenicity.
+
+
+#### 2. How Diet Acts on the Teeth
+
+* **Pre-eruptive period:** foods have a **nutritional effect** on the formation of dental matrix and mineralization *(TPD p274)*.
+* **Post-eruptive period:** foods have a **dietary and topical effect** *(TPD p274)*.
+* Diet counseling is called the **most neglected** of all preventive measures *(TOP p231)*.
+
+**Choices and habits that merit attention** *(TPD p274)*:
+
+1. Frequency of **between-meal snacking**
+2. **Physical form and retentiveness** of sugar-sweetened snacks
+3. **Amount of sugar** added to food or beverages
+
+### Sucrose and Cariogenic Potential *(TOP Reference, p232)*
+* Caries is widely accepted as caused by fermentable carbohydrates, particularly **sucrose**. Sucrose is rarely eaten alone; it comes in foods of different texture.
+* **The cariogenic potential of a food depends on its ability to:** be retained by teeth, form acids, dissolve enamel, and neutralize or buffer acids.
+* Retentive sucrose foods are worse than liquid, non-retentive ones.
+* **Frequency and time** matter: food eaten at meals gives less caries than the same food between meals.
+
+**Decreasing order of cariogenicity** *(TOP p232)*:
+
+1. **Adherent** sucrose foods, frequently **between meals**
+2. **Adherent** sucrose foods, **during meals**
+3. **Liquid** sucrose beverages, frequently **between meals**
+4. **Liquid** sucrose foods, **during meals**
+
+
+#### 3. Principles of Diet Management
+
+**Four rules when modifying a diet** *(TPD Reference, p274)*:
+
+1. Maintain **overall nutritional adequacy**: conform to the USDA daily food guide for at least the recommended servings of each group.
+2. The prescribed diet should **vary from the normal pattern as little as possible**.
+3. It should meet the body's requirement for the **essential nutrients**.
+4. It should accommodate the patient's **likes and dislikes, food habits** and other environmental factors, as long as they do not interfere with the objectives.
+
+**Conclusions from effective counseling** *(TPD p274)*:
+
+* The guidance improves general as well as dental health.
+* Personalized counseling added to other preventive measures should reduce caries recurrence significantly.
+* **Basic elements of a low-caries diet:** a balanced and varied selection from the food groups, avoiding sweets retained next to enamel, and stopping between-meal snacking.
+* For acceptance, find and manage the **reasons for the original diet**, and fit the new diet to daily routine and lifestyle.
+* Objectivity, personalization and time spent are rewarded financially and by the satisfaction of a useful service.
+
+
+#### 4. Objectives and Minimal Requirements
+
+### Objectives of a Program for the Dental Office *(TOP p232)*
+1. Correct **diet imbalances** that could affect general health and may show in oral health.
+2. Modify **dietary habits**, particularly sucrose foods in forms, amounts and circumstances that promote caries.
+
+### Prerequisite and Minimal Requirements *(TPD p274)*
+* **Prerequisite:** the patient, **not the counselor**, bears the responsibility for change.
+* **Minimal requirements:** enrolling, active patient involvement in planning, implementing and evaluating the diet before and after counseling, and insisting on **follow-up visits**.
+
+
+#### 5. Who, Where and for Whom
+
+| Question | Answer | Source |
+| :--- | :--- | :--- |
+| **Where?** | A **consultation room or office**, not the operatory: distractions and anxiety-producing instruments break communication. TPD: a separate room with a small conference table, few chairs, blackboard and visual aids | TOP p235; TPD p277 |
+| **By whom?** | Someone with dental and nutrition knowledge: **dentist, dental hygienist, nutritionist** | TOP p235 |
+| **For whom?** | Ideally **all children** brought for dental care | TOP p235 |
+| **Good candidates** | Give high priority to prevention, willing to make long-term efforts, and have a **demonstrable need** on their current food intake. Counseling will **not succeed with every patient** | TPD p274-275 |
+
+### By Age *(TOP p235)*
+| Child | Approach |
+| :--- | :--- |
+| **Under 6 years** | Almost completely dependent on the parent: counsel the **mother** as educator and model |
+| **Elementary school** | Educate the child, with the **parent as observer** |
+| **Adolescent** | **Direct** communication and counseling |
+
+**Time:** elementary level, not more than **45 minutes**; several **20-minute** sessions may be better than one long one.
+
+
+#### 6. Patients with High Caries Activity
+
+Counseling is part of a preventive procedure that includes *(TOP Reference, p238)*:
+
+1. **Immediate removal** of all carious tissue and **ZnOE** temporary restorations.
+2. **Topical fluoride** applications.
+3. **Plaque control** instructions.
+4. Home use of **fluoride dentifrices and mouth rinses**.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Form and frequency beat amount** *(TPD p278; TOP p232)*.
+* **Catch question:** which is worse, a toffee at lunch or a cola between meals? By the TOP order, the **adherent** food even at meals ranks above the liquid between meals *(TOP p232)*.
+* **Catch question:** should all sugar be cut? No; use it at mealtime and follow with oral hygiene *(TOP p238)*.
+* **Catch question:** who is responsible for the change? The patient *(TPD p274, p277)*.
+
+
+#### 8. Must-Draw Diagram: Ladder of Cariogenicity
+
+Draw a **four-step ladder** of cariogenicity from liquid at meals up to sticky between meals, beside a box with the **four rules of diet management**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Nutritional versus Topical Effect of Food (TPD p274)
+
+| Feature | Nutritional | Topical |
+| --- | --- | --- |
+| Period | Pre-eruptive | Post-eruptive |
+| Acts on | Dental matrix and mineralization | Erupted tooth surface |
+| Counsel about | Adequate nutrients | Snack frequency, form and added sugar |
+
+
+##### Counseling by Age (TOP p235)
+
+| Feature | Under 6 years | School child | Adolescent |
+| --- | --- | --- | --- |
+| Main listener | Mother | Child | Adolescent |
+| Parent's role | Educator and model | Observer | Not described |
+| Reason | Food supply depends on the parent | Gains control of food choice | Communicates directly |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four-step ladder of cariogenicity by form and time of eating, with a side box of the four rules of diet management.
+
+
+### High-Yield Viva Voce Pearls
+- What effect do foods have before eruption? (Answer: Nutritional, on dental matrix formation and mineralization [TPD p274].)
+- What effect do they have after eruption? (Answer: Dietary and topical [TPD p274].)
+- State the four rules of diet management. (Answer: Nutritional adequacy, least change from the normal diet, essential nutrients met, and likes, dislikes and habits accommodated [TPD p274].)
+- Which carbohydrate is most linked with caries? (Answer: Sucrose [TOP p232].)
+- What decides the cariogenic potential of a food? (Answer: Its ability to be retained, form acid, dissolve enamel and buffer acid [TOP p232].)
+- Most cariogenic food pattern? (Answer: Adherent sucrose foods eaten frequently between meals [TOP p232].)
+- Least cariogenic of the four groups? (Answer: Liquid sucrose foods during meals [TOP p232].)
+- Two objectives of a diet counseling program? (Answer: Correct diet imbalances and modify dietary habits [TOP p232].)
+- Who should give counseling? (Answer: Dentist, dental hygienist or nutritionist [TOP p235].)
+- Where should it take place? (Answer: In a consultation room, not in the operatory [TOP p235; TPD p277].)
+- Whom do you counsel for a child under 6? (Answer: The mother [TOP p235].)
+- Maximum length of a session? (Answer: 45 minutes; several 20-minute sessions may be better [TOP p235].)
+- What is intelligent use of sugar? (Answer: Sugared food at mealtime, followed by oral hygiene [TOP p238].)
+- What temporary restoration is used in high caries activity? (Answer: Zinc oxide eugenol after removing all carious tissue [TOP p238].)
+- Who bears responsibility for dietary change? (Answer: The patient, not the counselor [TPD p274].)
+
+
+---
+
+<a id='prev_ch25_diary_diet_score'></a>
+## Food Diary, Sugar Exposures and the Dental Health Diet Score
+**Category:** Preventive Dentistry | **Standard:** Long Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Food diary: a record of all food and beverages consumed during a specific period (TPD Reference, p275).
+- Length: 24 hours or one week (TPD p275), 5 days in the workbook and follow-up (TPD p276, p278), 6 consecutive days (TOP Reference, p232, p235).
+- Each sugar exposure = 20 minutes of acid, from Stephan's curve (TOP p237; TPD p276).
+- Dental Health Diet Score = food score + nutrient score - sweet score; highest food score 96 (TPD p275).
+- Sweet multipliers: liquid 5, solid and sticky 10, slowly dissolving 15 (TPD p275).
+- 72-96 excellent; 64-72 adequate; 56-64 barely adequate; 56 or less not adequate (TPD p275).
+
+> [!TIP]
+> **Clinical Pearl:** Hand out the diary before you mention sugar. Once a family knows what you are looking for, they record an ideal diet instead of the real one (TOP p235).
+
+> [!NOTE]
+> **Layman's Intuition — A Household Expense Book:**
+> Nobody knows where the money goes until it is written down. The diary shows where the sugar goes, and the score is the balance: good foods are income, sweets are spending.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the assessment of a child's diet by food diary and Dental Health Diet Score.
+* **Short Notes (5 Marks each):** (a) Explain the concept of food diary (*TPD questionnaire, p279*); (b) What is dental health score? (*TPD questionnaire, p279*); (c) Prepare a diet chart that highlights the sugar exposures (*TOP self-assessment, p239*).
+* **Brief Answers (2 Marks each):** (1) Define exposure; (2) 24-hour recall; (3) Sweet score; (4) Total acid time; (5) Red and blue Xs.
+
+
+#### 2. The Food Diary
+
+> "A food diary is, as the name implies, a record of all food and beverages consumed during a specific period." *(TPD Reference, p275)*
+
+* **Who writes it:** for a young child the **mother**, at home, **after** foods are eaten *(TPD p275)*.
+* **What to record:**
+ * Every solid and liquid at meals and between meals, at the soda fountain, or while watching a film or television; also candies, chewing gum, cough drops and syrups *(TOP p235)*.
+ * Amount in **household measures**: 1 cup, 2 tablespoons (T), 1 teaspoon (t) *(TOP p235)*.
+ * Kind of food and how it was prepared: baked chicken, raw apple, cooked cereal *(TOP p235)*.
+ * **Additions** at the table or in cooking: butter, sugar, cream, milk, syrups *(TPD p275; TOP p235)*.
+
+| Length | Source |
+| :--- | :--- |
+| **24 hours or one week**; the 24-hour recall gives only a sketchy picture | TPD p275 |
+| **5 days:** sample workbook and the follow-up diary | TPD p276, p278 |
+| 24-hour record first, then **6 consecutive days** | TOP p232, p235 |
+
+**Form** *(TOP Table 6.7a, p236)*: six rows for days; columns for **breakfast, lunch, dinner and between meals**, each with amount and food.
+
+**Rules when giving it out** *(TOP p235)*: do not be judgmental, do not stress sucrose before the diary is complete, do not patronize or lecture.
+
+
+#### 3. Isolating the Sugar Factor
+
+### Foods Containing Sugar *(TOP Table 6.7b, p236)*
+| In solution | Solid and retentive |
+| :--- | :--- |
+| Soft drinks, soda pop, powdered drink mixes, fruit drinks | Cakes, doughnuts, cookies, candy bars, brownies, chocolates |
+| Sweetened condensed milk, syrups | Pastries, pudding, muffins, sweet rolls, pies |
+| Sweetened sauces: chocolate, butterscotch | Sugar-containing cereals, sugar-coated gum |
+| Chocolate milk, hot chocolate, cocoa | Dried fruits: raisins, dates, apricots; fruit cooked in sugar |
+| Milk shakes, malts | Ice cream, jams, jellies, marmalades |
+| - | Sugar-containing gum, caramels, bonbons; hard candy, mints, lollipops, jelly beans |
+| - | Frosting, honey; cough drops, syrups |
+
+**Hidden sugar:** cough syrups and antacids (liquid and tablets) contain variable amounts of sucrose *(TOP p236)*.
+
+### Coding the Diary
+* **TOP** *(p236)*: patient and interviewer together mark **red Xs** for harmful choices and times, and **blue Xs** for good choices and meal pattern. Make it a game: count the red Xs, choose which to eliminate, write them in the workbook, and praise a lower count next time.
+* **TPD** *(p278)*: **circle** each sugar exposure, including sugar or syrup added to food, and dried fruit.
+
+
+#### 4. Counting Exposures and Acid Time
+
+> "Exposure is defined as eating the food at one time and is not related to the amount of food sucrose ingested." *(TOP Reference, p237)*
+
+**Total acid time = total exposures x 20 minutes** *(TOP p237; TPD p276)*
+
+The 20 minutes come from **Stephan's curve**: plaque pH stays below the critical level for an average of 20 minutes after sucrose enters the mouth *(TOP p237)*. It gives the patient only a **rough idea** of the risk *(TOP p238)*.
+
+### Worked Example *(TOP Table 6.8, p237; read from page image)*
+| Time | Eaten | Sugar exposures |
+| :--- | :--- | :--- |
+| **7.30 am, breakfast** | 3 idly; milk with 2 t sugar | Milk with sugar |
+| **10.30 am, snack** | 3 cookies; small coke | Cookies; coke |
+| **12.30 pm, lunch** | 2 chapaties, vegetables, rice, sugar-coated doughnut | Doughnut |
+| **1.30 pm, snack** | Small pastry; cream-filled cup cake | Pastry; cup cake |
+| **6.00 pm, snack** | Large candy bar | Candy bar |
+| **7.30 pm, dinner** | 2 chapaties, vegetable, dhal | None |
+| **9.00 pm, snack** | Caramel; chocolate milk | Caramel; chocolate milk |
+
+| Form | During meals | Between meals | At bedtime |
+| :--- | :--- | :--- | :--- |
+| **In solution** | 1 | 1 | 1 |
+| **Solid, retentive** | 1 | 4 | 1 |
+
+**Total 9 exposures.** 9 x 20 = **180 minutes, or 3 hours of acid in one day** *(the multiplication is extra; the total of 9 is printed)*.
+
+**Equation shown to the child:** sugar (in food) + bacteria (germs) = acid; tooth + acid = decay *(TPD p276; TOP p237)*.
+
+
+#### 5. Dental Health Diet Score
+
+*(TPD Reference, p275; table read from page image)*
+
+A simple scoring procedure that can disclose a potential dietary problem likely to affect dental health.
+
+**Dental Health Diet Score = [Food score + Nutrient score] - Sweet score**
+
+### A. Food Score (highest possible 96)
+| Food | RDA servings | Multiply by | Highest |
+| :--- | :--- | :--- | :--- |
+| **Milk** | 3 | 8 | 24 |
+| **Meat** | 2 | 12 | 24 |
+| **Fruits and vegetables** | 1 | 6 | 6 |
+| **Vitamin C source** | 1 | 6 | 6 |
+| **Others** | 2 | 6 | 12 |
+| **Breads and cereals** | 4 | 6 | 24 |
+
+*The last column is worked out from the table and adds up to the printed 96.*
+
+### B. Nutrient Score: One Point for Each Nutrient Consumed
+| Nutrient | Foods |
+| :--- | :--- |
+| **Protein and vitamin A** | Cheese, dried peas, dried beans, eggs, fish, meat, milk, apricot, butter, carrot, liver, spinach |
+| **Iron** | Beef, eggs, liver, green leafy vegetables |
+| **Folic acid** | Cereals, spinach, yeasts |
+| **Riboflavin** | Broccoli, chicken breasts, eggs, milk, mushrooms |
+| **Vitamin C** | Grapefruit, green peppers, oranges, strawberries, tomatoes |
+| **Calcium and phosphorus** | Cheese, eggs, green leafy vegetables, milk |
+
+### C. Sweet Score
+| Nature | Multiply by | Examples |
+| :--- | :--- | :--- |
+| **Liquid** | **5** | Soft drinks, fruit drinks, cocoa, sugar and honey in beverages, ice cream, flavored yogurt, pudding, custard |
+| **Solid and sticky** | **10** | Cake, doughnuts, sweet rolls, pastry, canned fruit in syrup, bananas, cookies, chocolate candy, caramel, chewing gum, dried fruit, marshmallows, jelly, jam |
+| **Slowly dissolving** | **15** | Hard candies, breath mints, antacid tablets, cough drops |
+
+### D. Interpretation
+| Score | Result | Action |
+| :--- | :--- | :--- |
+| **72-96** | Excellent | Counseling not required |
+| **64-72** | Adequate | Educate the patient |
+| **56-64** | Barely adequate | Counseling required |
+| **56 or less** | Not adequate | Counseling with diet modifications |
+
+**Print notes:** the bands share their end values (72, 64, 56), and the text speaks of **ten nutrients** while the table names eight. Kept as printed.
+
+
+#### 6. Checking Adequacy: The Diet Workbook
+
+Count servings in each food group and compare with the recommended number *(TOP p238)*. The sample workbook does this over 5 days *(TPD Fig. 25.1, p276; read from page image)*:
+
+| Group | Day 1 | Day 2 | Day 3 | Day 4 | Day 5 | Average | Should have | Difference |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Milk** | 3 | 2 | 4 | 4 | 2 | 15/5 = 3 | 2-3 or more | OK |
+| **Meat** | 2 | 1 | 3 | 2 | 1 | 9/5 = 1 4/5 | 2 or more | -1/5 |
+| **Fruit-vegetable** | 3 | 5 | 2 | 3 | 2 | 15/5 = 3 | 4 or more | -1 |
+| **Bread-cereal** | 5 | 4 | 2 | 5 | 4 | 20/5 = 4 | 4 or more | OK |
+
+**Told to the patient in the workbook:** sticky sweet foods are much worse than liquid ones; the longer sugar stays on the tooth, the more acid. **Very bad:** candy, cookies, chocolate-covered ice cream, cake, pie, jam. **Not so bad:** plain ice cream, pudding, jell-O, soft drinks.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **5, 10, 15:** liquid, sticky, slowly dissolving *(TPD p275)*.
+* **Catch question:** why is a cough drop worse than a cake? It dissolves slowly, so its multiplier is 15 against 10 *(TPD p275)*.
+* **Catch question:** five toffees eaten together or five through the day? One exposure against five *(applies the definition on TOP p237)*.
+* **Catch question:** can medicine cause exposures? Yes: cough syrups and antacids *(TOP p236)*.
+* **Source conflict kept:** diary of 24 hours, 5 days or one week (TPD) against 6 consecutive days (TOP).
+
+
+#### 8. Must-Draw Diagram: One Day of Sugar
+
+Draw a **24-hour line** with the nine exposures of the sample day as 20-minute acid blocks, and the **score formula** with its four bands. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### 24-Hour Recall versus Diet Diary
+
+| Feature | 24-hour recall | Diet diary |
+| --- | --- | --- |
+| Picture (TPD p275) | Sketchy | Detailed |
+| Length | One day | 5 days (TPD), 6 days (TOP), one week (TPD) |
+| Use (TOP p232) | First idea of the food consumed | Analysis of balance and sugar factors |
+
+
+##### Types of Sweets in the Sweet Score (TPD p275)
+
+| Feature | Liquid | Solid and sticky | Slowly dissolving |
+| --- | --- | --- | --- |
+| Multiplier | 5 | 10 | 15 |
+| Examples | Soft drink, ice cream, custard | Cake, caramel, dried fruit, banana | Hard candy, mints, cough drops |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Twenty-four-hour line with nine sugar exposures shown as 20-minute acid blocks, and the Dental Health Diet Score formula with its four bands.
+
+
+### High-Yield Viva Voce Pearls
+- Define a food diary. (Answer: A record of all food and beverages consumed during a specific period [TPD p275].)
+- Who fills it for a young child? (Answer: Usually the mother, at home, after foods are eaten [TPD p275].)
+- How many days does TOP advise? (Answer: Six consecutive days [TOP p235].)
+- Value of a 24-hour recall? (Answer: It gives a sketchy picture of food intake [TPD p275].)
+- Define exposure. (Answer: Eating the food at one time; it is not related to the amount of sucrose [TOP p237].)
+- Why multiply exposures by 20? (Answer: Plaque pH stays below critical for an average of 20 minutes, from Stephan's curve [TOP p237].)
+- Formula of the Dental Health Diet Score? (Answer: Food score plus nutrient score minus sweet score [TPD p275].)
+- Highest food score? (Answer: 96 [TPD p275].)
+- Multiplier for solid sticky sweets? (Answer: 10 [TPD p275].)
+- Multiplier for slowly dissolving sweets? (Answer: 15 [TPD p275].)
+- Score needing diet modification? (Answer: 56 or less [TPD p275].)
+- Meaning of 72 to 96? (Answer: Excellent, counseling not required [TPD p275].)
+- What do red and blue Xs mean? (Answer: Red marks harmful choices and times, blue marks good ones [TOP p236].)
+- Name hidden sources of sucrose. (Answer: Cough syrups and antacids [TOP p236].)
+- Why not stress sugar before the diary is complete? (Answer: The patient may record an ideal rather than a real diet [TOP p235].)
+
+
+---
+
+<a id='prev_ch25_counseling_visit_motivation'></a>
+## Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up
+**Category:** Preventive Dentistry | **Standard:** Long Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Communication combines interviewing, teaching, counseling and motivation (TPD Reference, p277).
+- Nondirective counseling is recommended: the patient makes the final decision (TPD p277).
+- Before counseling: elicit true responses, phrase questions correctly, listen and wait (TPD p278).
+- Eight steps of the counseling visit, from pursuing the diary to follow-up (TPD p278).
+- Follow-up 2 weeks later with a second 5-day diary; no dentistry on the counseling day (TPD p278).
+- Five decision stages: awareness, interest, involvement, action, habit (TPD p279).
+- Recall is judged by comments, new diaries, Snyder test and clinical judgement (TOP Reference, p238).
+
+> [!TIP]
+> **Clinical Pearl:** Keep a straight face. Shock at ice cream for breakfast teaches the child to invent a dinner of meat and spinach (TPD p278).
+
+> [!NOTE]
+> **Layman's Intuition — A Guide, Not a Driver:**
+> A directive counselor drives the car and the passenger never learns the road. A nondirective counselor reads the map while the patient drives, so the patient can find the way home alone.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe counseling of a dental patient (*TPD questionnaire, p279*). What are the steps in conducting diet counseling for a high risk caries child? (*TOP self-assessment, p239*)
+* **Short Notes (5 Marks each):** (a) Directive and nondirective counseling; (b) Stages in changing a dietary pattern; (c) Sugar substitutes for snacks.
+* **Brief Answers (2 Marks each):** (1) Open-ended question; (2) Goal of the interview; (3) Diet prescription; (4) When is the follow-up visit? (5) Define motivation.
+
+
+#### 2. Communication Techniques
+
+*(TPD Reference, p277)*
+
+* **Communication** is the giving and receiving of information; it involves the knowledge, thoughts and opinions of both counselor and patient.
+* **Verbal:** words transmit information. **Nonverbal:** tone of voice, facial expression and gestures convey sincerity, enthusiasm and empathy. **Eye contact** face to face is a powerful motivator.
+* Adapt the message to the patient's needs and level; a **personalized** message changes behavior for longer.
+* A combination of **interviewing, teaching, counseling and motivation** is used.
+
+
+#### 3. Interviewing
+
+*(TPD Reference, p277)*
+
+| Heading | Point |
+| :--- | :--- |
+| **Purpose** | Understand the problem, the factors behind it and the patient's personality |
+| **Advantage** | Diagnostic aid: knowledge of the daily routine for adapting a caries preventive diet |
+| **Physical setting** | Private, comfortable, relaxed; a **separate room**, not chairside, which can cause fear and withdrawal |
+| **Interviewer** | Skill, time, and background in nutrition and in how food habits are formed |
+
+**Procedure:**
+
+1. Brief statement of the purpose.
+2. Questions that let the patient express feelings about dental health and keeping the natural teeth.
+3. **Listen before speaking:** the patient may reveal the answer.
+4. Be encouraging and sympathetic, never an adversary.
+5. Let the patient choose what they can cooperate with.
+6. Close by **recapitulating** what was learned and the action agreed on.
+
+**Teaching and learning:** education is more than giving information; it must have enough impact to **stimulate action**. Booklets on nutrition and dental health help.
+
+
+#### 4. Counseling: Approaches and Guidelines
+
+*(TPD Reference, p277)*
+
+* **Directive:** patient passive, counselor decides.
+* **Nondirective:** counselor helps the patient clarify and understand the situation; the **patient makes the final decision**. **Recommended for diet counseling.**
+
+**Guidelines:**
+
+1. **Gather information:** personal data, likes and dislikes, the patient's perception.
+2. **Evaluate and interpret:** relative adequacy of diet and eating habits.
+3. **Develop and implement a plan of action:** qualitative modifications of the diet.
+4. **Seek active participation of the family** in all aspects.
+5. **Follow up** to assess progress.
+
+### Pre-Requirements of Counseling *(TPD p278)*
+| Rule | Right | Wrong |
+| :--- | :--- | :--- |
+| **Elicit a true response** | No positive or negative feedback during recall | "An ice cream???" with shock; then "That's great" when the patient invents a dinner |
+| **Phrase questions correctly** (open-ended) | "What did you put in your cereal?" - "Milk and sugar." "How much milk?" - "About 2/3 cup" | "Did you put milk in your cereal?" - "Yes" "Did you put 1/2 cup of milk?" - "Yes" |
+| **Listen and wait** | Silence after the question - "I had eggs" | Filling the silence: "Was it cereal?" |
+
+
+#### 5. The Counseling Visit: Eight Steps
+
+*(TPD Reference, p278)*
+
+1. **Pursue the diary for completion.** Diaries are often inaccurate. If the patient walks in chewing gum that is not in the diary, ask "How often do you chew gum?"
+2. **Determine the daily routine.** Understand not only what but **why** the patient eats it.
+3. **Explain the cause of decay.** Bacteria use dietary sugar for energy and form an acid that can "dissolve" the tooth.
+4. **Isolate the sugar factor.** Circle every sugar exposure, including sugar and syrup added to cookies, cakes, cereals, fruit and beverages, and dried fruit.
+5. **Analyze sweets intake.** **Form and frequency**, more than amount, determine cariogenicity. Count the circles; ask which foods can go.
+6. **Determine adequacy of diet** by the Dental Health Diet Score.
+7. **Diet prescription and suggested menu.** Commend the patient; let the patient suggest improvements and **write the prescription**, delete sugar from plaque-forming foods, choose nonplaque-promoting snacks, and build menus from the existing one.
+8. **Reinforcement by follow-up.** Visit **2 weeks later** with a **second 5-day diary** completed just before; compare with the original plan. Repetition, clarification and encouragement are the keys.
+
+**No dentistry on the counseling day**, so that counseling gets its due importance. Use the diet workbook.
+
+### TOP Sequence *(p232, p235-238)*
+1. First appointment of **15 to 20 minutes**: find out what the child eats, give the diary forms, and explain the purpose (possible dietary causes of caries) and the benefit (oral health, appearance, general health).
+2. 24-hour diet record, then six-day diary.
+3. Analyze for balance.
+4. Isolate the sugar factors.
+5. Educate on the role of sugar.
+6. Substitute less cariogenic foods.
+7. Recognize practical limits to immediate success.
+8. Give continuous positive reinforcement.
+
+
+#### 6. Diet Prescription, Menu and Substitutes
+
+### Sample Prescription *(TPD Fig. 25.1, p276; read from page image)*
+* **Continue eating:** milk group, bread-cereal group. **Eat more of:** meat group (eggs, cheeseburger, bologna, tuna fish); vegetable-fruit group (apples, peaches, tomato juice, raw carrot).
+
+| Time | Suggested menu |
+| :--- | :--- |
+| **Breakfast** | Orange juice; cereal with fruit and milk |
+| **Lunch** | Bologna sandwich, fruit, milk |
+| **After school** | Juice; crackers and cheese |
+| **Supper** | Meat, fish or poultry; vegetables; rice, milk; Jell-O |
+| **Before bed** | Toast with cream cheese; milk |
+
+**Snack ideas** *(TPD p276)*:
+
+* **Raw vegetables** kept in water in the refrigerator: celery, lettuce, carrot, cucumber, cauliflower, radish, green pepper, tomato; fill celery with cream cheese, meat or cheese spread, or peanut butter.
+* **Fruit** chunks on toothpicks, or blended with milk: orange, melon, plum, grapes, peach, apple, pear, grapefruit, pineapple, tangerine, strawberry.
+* **Drinks:** milk, unsweetened fruit and vegetable juice, sugar-free carbonated beverages.
+* **Others:** slices of turkey, chicken, beef, bologna, salami or cheese, alone or in a sandwich; unsweetened dry cereal with milk; nuts, chips, popcorn, pretzels.
+* **Cheese cookies:** 1 jar sharp cheese, 1 stick margarine, 1 cup plus 1 tbsp flour, 1/2 cup chopped nuts; roll, chill several hours, slice, bake at 400 degrees (scale not printed) for 6 to 8 minutes.
+* **Popsicles:** frozen unsweetened juice, or yogurt or buttermilk mixed with juice.
+
+### List of Substitutes *(TOP Table 6.9, p238)*
+Peanuts, walnuts, pecans, almonds and other nuts; popcorn, corn chips, potato chips, whole wheat biscuits, unsweetened dry cereal; unsweetened cold meats; cheese cubes; pizza, toast; fresh fruit, salad; carrot, celery and cucumber; baked and fried potatoes; hamburgers, hot dogs; unsweetened or freshly squeezed juice; sugarless gum; sandwiches.
+
+* The substitute must satisfy the **dentist** (less cariogenic) and the **patient** (taste). Make the list jointly.
+* **Katz and others, 1981:** "nuts and cheese tend to diminish the pH in plaque after the ingestion of acetic foods or those containing sugar" *(verbatim, TOP p238)*. **Print note:** the sense intended is probably that they reduce the pH **drop** *(extra: not in the source)*.
+* It is not fair to cut all sugar. **Intelligent use:** at mealtime, followed by oral hygiene. A **compromise** from very to less cariogenic is acceptable.
+
+
+#### 7. Motivation and Recall
+
+**Motivation** "is an incentive for action." The counselor's positive attitude and conviction can start an improved dietary pattern *(TPD p278-279)*.
+
+### Five Decision Stages *(TPD p279)*
+| Stage | Meaning | Example |
+| :--- | :--- | :--- |
+| **1. Awareness** | Problem recognized, no inclination to solve it | "Hard candies produce acid, which can cause my teeth to decay." |
+| **2. Interest** | Greater awareness, still no inclination to act | "Maybe I should give up the hard candies." |
+| **3. Involvement** | Definite **intention** to act | "I definitely will give up hard candy." |
+| **4. Action** | **Trial** performance | "I have given up hard candies and chew sugarless gum instead." |
+| **5. Habit** | Commitment over a sustained period | "I have not consumed a hard candy in six months." |
+
+### Recall Visits *(TOP p238)*
+* At regular intervals over the next months: evaluate progress, give psychological reinforcement.
+* **Evaluate by:** patient's comments; new diet diaries; susceptibility tests such as the **Snyder test**; clinical judgement.
+* **Reinforce** by praise; point out better diet, better test results and no new lesions. Make the patient aware that the benefits come from **their own efforts**.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Order of the visit:** diary, routine, cause, sugar, sweets, adequacy, prescription, follow-up *(TPD p278)*.
+* **Catch question:** who writes the diet prescription? The patient *(TPD p278)*.
+* **Catch question:** involvement or action? Involvement is intention; action is a trial *(TPD p279)*.
+* **Catch question:** can you do a filling on the same day? No dentistry on the counseling day *(TPD p278)*.
+* **Conflict kept:** both books accept unsweetened juice and sugarless gum or sugar-free drinks; the AAPD policy limits juice and does not recommend nonsugar sweeteners for children *(AAPD Guideline, Diet p2)*.
+
+
+#### 9. Must-Draw Diagram: Counseling Flowchart
+
+Draw the **eight-step visit** as a flowchart returning to the diary at 2 weeks, with the **five stages of change** as a staircase below. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Directive versus Nondirective Counseling (TPD p277)
+
+| Feature | Directive | Nondirective |
+| --- | --- | --- |
+| Patient's role | Passive | Makes the final decision |
+| Counselor's role | Makes the decisions | Clarifies and guides |
+| For diet counseling | Not the recommended approach | Recommended |
+
+
+##### Counseling Program: TPD versus TOP
+
+| Feature | TPD p278 | TOP p232-238 |
+| --- | --- | --- |
+| Diary | 5 days in the workbook and follow-up | 24-hour record, then 6 days |
+| Sugar marking | Circles | Red and blue Xs |
+| Adequacy | Dental Health Diet Score | Servings of the five food groups |
+| Follow-up | 2 weeks later, second diary | Regular intervals over months; diaries and Snyder test |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Flowchart of the eight-step counseling visit with a two-week loop back to a new diary, and a staircase of the five stages of dietary change.
+
+
+### High-Yield Viva Voce Pearls
+- Which four skills make up communication with a patient? (Answer: Interviewing, teaching, counseling and motivation [TPD p277].)
+- Goal of the interview? (Answer: To understand the problem, the contributing factors and the patient's personality [TPD p277].)
+- Which counseling approach is recommended? (Answer: Nondirective [TPD p277].)
+- What is directive counseling? (Answer: The patient is passive and the counselor decides [TPD p277].)
+- Three pre-requirements of counseling? (Answer: Elicit a true response, phrase questions correctly, listen and wait [TPD p278].)
+- Give an open-ended diet question. (Answer: What did you put in your cereal? [TPD p278].)
+- List the eight steps of the counseling visit. (Answer: Pursue diary, daily routine, cause of decay, isolate sugar, analyze sweets, adequacy, prescription and menu, follow-up [TPD p278].)
+- When is the follow-up? (Answer: Two weeks later, with a second 5-day diary [TPD p278].)
+- Why no dentistry on that day? (Answer: So that counseling is given due importance [TPD p278].)
+- What is motivation? (Answer: An incentive for action [TPD p278].)
+- Five stages of dietary change? (Answer: Awareness, interest, involvement, action, habit [TPD p279].)
+- How long is the first appointment in TOP? (Answer: 15 to 20 minutes [TOP p235].)
+- Name four good substitutes for sweets. (Answer: Nuts, cheese cubes, popcorn, fresh fruit [TOP p238].)
+- Which foods did Katz link with plaque pH in 1981? (Answer: Nuts and cheese [TOP p238].)
+- How is progress evaluated at recall? (Answer: Patient's comments, new diet diaries, Snyder test and clinical judgement [TOP p238].)
 
 
 ---
@@ -19215,6 +19832,7 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 - Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD p520-522; TOP p214).
 - Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD p525-533).
 - Diet and nutrition: BMR kcal/m²/hour; SDA fat 2, carbohydrate 6, protein 12%; B2 magenta tongue, B12 beefy red; basic seven 1943, basic four 1957, five groups 1979, pyramid 1992 (Sweden 1974), My Plate 2011 = 30, 30, 20, 20; juice 0, 4, 4-6, 8 oz; added sugar under 25 g a day (TPD p262-273; AAPD Diet p2-3).
+- Diet counseling: worst is sticky sucrose between meals; exposures x 20 min; diet score = food (max 96) + nutrient - sweet (x5, x10, x15); 56 or less = modify diet; nondirective approach; 8 steps; follow-up at 2 weeks; awareness, interest, involvement, action, habit (TPD p274-279; TOP p232-238).
 - Sealants: Simonsen 1978; Nagano V 34, IK 26, I 19, U 14, inverted Y 7%; Buonocore 1955, Bowen 1965, Nuva-Seal 1971; 37% acid, 30 s primary, 20 s permanent, wash 30, dry 15, re-etch 10; ages 3-4, 6-7, 11-13 (TPD p280-289; TOP p242).
 - Fluorides: 1 ppm; ppm = 0.34/E; school 4.5 times; NaF 2% x 4, SnF2 8% yearly, APF 1.23% twice a year; Duraphat 22,600 ppm; supplements 0.25, 0.50, 1.00 mg; safe 8-16, toxic 16-32, lethal 32-64 mg/kg; act at 5 and 15 mg/kg; Dean 0-4, TF 0-9; Nalgonda 1974 (TPD p331-343).
 
@@ -19556,6 +20174,25 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 | **Dietary goals** | TPD p269 | Fat 40 to 30; complex carbohydrate 28 to 48 percent | Cholesterol 300 mg, salt 5 g |
 | **Juice limits** | AAP 2017 | Under 1, 1-3, 4-6, 7-18 years | None, 4, 4-6, 8 oz |
 | **Added sugar** | AHA | None under 2 years | Under 25 g a day |
+
+
+#### 20. Master Matrix: Diet Counseling (Chapter 25)
+
+| Item | Source | Key point | Key numbers |
+| :--- | :--- | :--- | :--- |
+| **Effect of food** | TPD p274 | Nutritional before eruption, topical after | - |
+| **Cariogenicity order** | TOP p232 | Sticky between, sticky at, liquid between, liquid at meals | 4 groups |
+| **Rules of diet** | TPD p274 | Adequate, least change, nutrients, likes | 4 rules |
+| **Session** | TOP p235 | Consultation room, not the operatory | Max 45 min; several of 20 |
+| **Diary** | TPD p275-278; TOP p235 | Mother writes for a young child | 24 h, 5 days, week; TOP 6 days |
+| **Exposure** | TOP p237 | One time of eating, whatever the amount | x 20 minutes |
+| **Food score** | TPD p275 | Milk x8, meat x12, others x6 | Highest 96 |
+| **Sweet score** | TPD p275 | Liquid, sticky, slowly dissolving | x5, x10, x15 |
+| **Bands** | TPD p275 | Excellent, adequate, barely, not adequate | 72-96, 64-72, 56-64, 56 or less |
+| **Counseling visit** | TPD p278 | No dentistry on that day | 8 steps; recall 2 weeks |
+| **Stages of change** | TPD p279 | Awareness to habit | 5 stages |
+| **Substitutes** | TOP p238; Katz 1981 | Nuts and cheese | - |
+| **Recall** | TOP p238 | Comments, diaries, Snyder test, judgement | - |
 
 
 ### High-Yield Viva Voce Pearls

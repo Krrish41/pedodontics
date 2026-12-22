@@ -2538,8 +2538,77 @@ def _svg_ch24_drinks():
     return "".join(p)
 
 
+def _svg_ch25_ladder():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="LADDER OF CARIOGENICITY AND RULES OF DIET (TOP p232; TPD p274)")]
+    st = [("LIQUID, AT MEALS", "least of the four", "#34d399"), ("LIQUID, BETWEEN MEALS", "sweet drinks, frequent", "#fbbf24"), ("STICKY, AT MEALS", "retained on teeth", "#fb923c"), ("STICKY, BETWEEN MEALS", "most cariogenic", "#f43f5e")]
+    for i, (a, b, col) in enumerate(st):
+        x, y = 24 + i * 100, 322 - i * 76
+        p.append(f'<rect x="{x}" y="{y}" width="196" height="66" rx="8" fill="{col}"/><text x="{x + 98}" y="{y + 29}" fill="#0b1329" font-size="13" font-weight="700" text-anchor="middle">{a}</text><text x="{x + 98}" y="{y + 49}" fill="#0b1329" font-size="12.5" text-anchor="middle">{b}</text>')
+    p.append(_arrow(60, 300, 226, 84, "#f43f5e"))
+    p.append('<text x="30" y="72" fill="#fda4af" font-size="13" font-weight="700">Cariogenicity rises</text>')
+    p.append(_lines(278, 354, ["Depends on: retention, acid formation,", "enamel dissolution, buffering"], 12.5, 19))
+    p.append(_panel(536, 48, 264, 214, "FOUR RULES (TPD p274)", "#38bdf8"))
+    p.append(_lines(552, 102, ["1. Adequate: all food groups", "2. Change as little as possible", "3. Essential nutrients met", "4. Respect likes, dislikes, habits"], 13.5, 38))
+    p.append(_panel(536, 276, 264, 156, "INTELLIGENT SUGAR (TOP p238)", "#a78bfa"))
+    p.append(_lines(552, 328, ["Sugared food only at mealtime", "Follow with oral hygiene", "Accept a compromise"], 13.5, 34))
+    p.append('<text x="270" y="424" fill="#fbbf24" font-size="13" text-anchor="middle">Form and frequency matter more than amount (TPD p278)</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch25_day():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="ONE DAY OF SUGAR AND THE DIET SCORE (TOP p237; TPD p275)")]
+    p.append(_panel(20, 48, 780, 190, "SAMPLE DAY: 9 EXPOSURES, 20 MINUTES OF ACID EACH", "#f43f5e"))
+    p.append('<path d="M50 180 H772" stroke="#94a3b8" stroke-width="3"/>')
+    ev = [("7.30 am", ["Milk, sugar"], 1), ("10.30 am", ["Cookies", "Coke"], 2), ("12.30 pm", ["Doughnut"], 1), ("1.30 pm", ["Pastry", "Cup cake"], 2), ("6.00 pm", ["Candy bar"], 1), ("7.30 pm", ["No sugar"], 0), ("9.00 pm", ["Caramel", "Choc. milk"], 2)]
+    for i, (t, l, n) in enumerate(ev):
+        x = 84 + i * 108
+        for k in range(n):
+            p.append(f'<rect x="{x - 20}" y="{154 - k * 26}" width="40" height="22" rx="4" fill="#f43f5e"/><text x="{x}" y="{170 - k * 26}" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">20</text>')
+        p.append(f'<circle cx="{x}" cy="180" r="5" fill="#fda4af"/><text x="{x}" y="202" fill="#fcd34d" font-size="13" font-weight="700" text-anchor="middle">{t}</text>')
+        p.append(f'<text x="{x}" y="{120 if n == 2 else (146 if n == 1 else 168)}" fill="#e2e8f0" font-size="11.5" text-anchor="middle">{", ".join(l)}</text>')
+    p.append('<text x="410" y="228" fill="#fecdd3" font-size="13.5" font-weight="700" text-anchor="middle">9 x 20 = 180 minutes of acid in one day</text>')
+    p.append(_box(20, 254, 780, 44, "#38bdf8", [("DIET SCORE = [ FOOD SCORE (max 96) + NUTRIENT SCORE ] - SWEET SCORE", "#bae6fd", True)], 15))
+    p.append(_panel(20, 312, 380, 152, "SWEET SCORE MULTIPLIERS", "#fbbf24"))
+    for i, (n, v, e) in enumerate([("Liquid", 5, "soft drink, ice cream"), ("Solid, sticky", 10, "cake, caramel"), ("Slowly dissolving", 15, "hard candy, mints")]):
+        y = 350 + i * 36
+        p.append(f'<text x="34" y="{y + 17}" fill="#e2e8f0" font-size="13">{n}</text><rect x="150" y="{y}" width="{v * 7}" height="24" rx="4" fill="#fbbf24"/><text x="{150 + v * 3.5}" y="{y + 17}" fill="#0b1329" font-size="13" font-weight="700" text-anchor="middle">{v}</text><text x="{160 + v * 7}" y="{y + 17}" fill="#cbd5e1" font-size="12">{e}</text>')
+    p.append(_panel(416, 312, 384, 152, "WHAT THE SCORE MEANS", "#34d399"))
+    for i, (s, r, a, col) in enumerate([("72-96", "Excellent", "none needed", "#34d399"), ("64-72", "Adequate", "educate", "#a3e635"), ("56-64", "Barely adequate", "counsel", "#fbbf24"), ("56 or less", "Not adequate", "modify diet", "#f43f5e")]):
+        y = 344 + i * 28
+        p.append(f'<rect x="430" y="{y}" width="92" height="23" rx="4" fill="{col}"/><text x="476" y="{y + 16}" fill="#0b1329" font-size="13" font-weight="700" text-anchor="middle">{s}</text><text x="536" y="{y + 16}" fill="#f8fafc" font-size="13">{r}</text><text x="786" y="{y + 16}" fill="#cbd5e1" font-size="13" text-anchor="end">{a}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch25_visit():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="DIET COUNSELING VISIT AND STAGES OF CHANGE (TPD p278-279)")]
+    st = [("1. DIARY", "Pursue for", "completion"), ("2. ROUTINE", "What and why", "the child eats"), ("3. CAUSE", "Sugar, bacteria,", "acid"), ("4. SUGAR", "Circle every", "exposure"), ("5. SWEETS", "Form and", "frequency"), ("6. ADEQUACY", "Dental Health", "Diet Score"), ("7. PRESCRIBE", "Patient writes", "diet and menu"), ("8. FOLLOW-UP", "2 weeks, new", "5-day diary")]
+    for i, (t, a, b) in enumerate(st):
+        r, c = divmod(i, 4)
+        x = 34 + (c if r == 0 else 3 - c) * 192
+        y = 54 + r * 108
+        p.append(_box(x, y, 172, 82, "#f43f5e" if i == 7 else "#38bdf8", [(t, "#bae6fd", True), (a, "#e2e8f0", False), (b, "#e2e8f0", False)], 13.5))
+        if c < 3:
+            p.append(_arrow(x + 172, y + 41, x + 191, y + 41) if r == 0 else _arrow(x, y + 41, x - 19, y + 41))
+    p.append(_arrow(696, 136, 696, 161))
+    p.append(_arrow(120, 161, 120, 137, "#f43f5e"))
+    p.append('<text x="410" y="266" fill="#fbbf24" font-size="13.5" font-weight="700" text-anchor="middle">No dentistry on the counseling day. Nondirective approach: the patient decides.</text>')
+    sg = [("AWARENESS", "problem seen"), ("INTEREST", "maybe I should"), ("INVOLVEMENT", "I will"), ("ACTION", "trial"), ("HABIT", "six months")]
+    for i, (a, b) in enumerate(sg):
+        x, y = 30 + i * 154, 402 - i * 30
+        p.append(f'<rect x="{x}" y="{y}" width="146" height="{470 - y}" rx="6" fill="#13223e" stroke="#34d399" stroke-width="1.8"/><text x="{x + 73}" y="{y + 26}" fill="#6ee7b7" font-size="13.5" font-weight="700" text-anchor="middle">{a}</text><text x="{x + 73}" y="{y + 47}" fill="#e2e8f0" font-size="13" text-anchor="middle">{b}</text>')
+    p.append('<text x="40" y="312" fill="#a7f3d0" font-size="13.5" font-weight="700">Five stages of changing a habit</text></svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "prev_ch25_principles_diet_caries" in ch_id:
+        return _svg_ch25_ladder()
+    if "prev_ch25_diary_diet_score" in ch_id:
+        return _svg_ch25_day()
+    if "prev_ch25_counseling_visit_motivation" in ch_id:
+        return _svg_ch25_visit()
     if "prev_ch24_definitions_energy_rda" in ch_id:
         return _svg_ch24_energy()
     if "prev_ch24_vitamins_minerals" in ch_id:
@@ -2742,6 +2811,18 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "prev_ch25_principles_diet_caries": {
+        "title": "Rain on a Roof",
+        "analogy": "One heavy shower runs off a roof; a drizzle all day soaks it through. Sugar at one meal is the shower, and sticky snacks all day are the drizzle."
+    },
+    "prev_ch25_diary_diet_score": {
+        "title": "A Household Expense Book",
+        "analogy": "Nobody knows where the money goes until it is written down. The diary shows where the sugar goes, and the score is the balance: good foods are income, sweets are spending."
+    },
+    "prev_ch25_counseling_visit_motivation": {
+        "title": "A Guide, Not a Driver",
+        "analogy": "A directive counselor drives the car and the passenger never learns the road. A nondirective counselor reads the map while the patient drives, so the patient can find the way home alone."
+    },
     "prev_ch24_definitions_energy_rda": {
         "title": "Rent, Travel and Bank Charges",
         "analogy": "Basal metabolism is the rent you pay even when you stay in bed. Activity is travel, more on busy days. Specific dynamic action is the bank charge for every deposit, and protein carries the highest charge."
@@ -3141,6 +3222,21 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "prev_ch25_principles_diet_caries": [
+        {"q": "Most cariogenic pattern?", "a": "Adherent sucrose foods, often between meals (TOP p232)."},
+        {"q": "Rule 2 of diet management?", "a": "Vary from the normal diet as little as possible (TPD p274)."},
+        {"q": "Whom to counsel under 6 years?", "a": "The mother (TOP p235)."}
+    ],
+    "prev_ch25_diary_diet_score": [
+        {"q": "Acid time per exposure?", "a": "20 minutes (TOP p237)."},
+        {"q": "Sweet score multipliers?", "a": "Liquid 5, sticky 10, slowly dissolving 15 (TPD p275)."},
+        {"q": "Score that needs diet modification?", "a": "56 or less (TPD p275)."}
+    ],
+    "prev_ch25_counseling_visit_motivation": [
+        {"q": "Recommended counseling approach?", "a": "Nondirective (TPD p277)."},
+        {"q": "Follow-up visit?", "a": "2 weeks later with a second 5-day diary (TPD p278)."},
+        {"q": "Five stages of change?", "a": "Awareness, interest, involvement, action, habit (TPD p279)."}
+    ],
     "prev_ch24_definitions_energy_rda": [
         {"q": "Define BMR.", "a": "Kilocalories expended per square meter of body surface per hour (TPD p262)."},
         {"q": "SDA of protein?", "a": "12 percent (TPD p262)."},
