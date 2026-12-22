@@ -2905,8 +2905,198 @@ def _svg_ch03_age():
     return "".join(p)
 
 
+def _svg_ch44_teeth():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="PRIMARY VERSUS PERMANENT MOLAR (TPD p537-538; TOP p281-283)")]
+    p.append(_panel(20, 48, 385, 456, "PRIMARY MOLAR", "#f43f5e") + _panel(415, 48, 385, 456, "PERMANENT MOLAR", "#38bdf8"))
+    # primary: bulbous crown, narrow table, constricted neck, high furcation, flared roots
+    p.append('<path d="M168 112 Q190 104 212 114 Q236 104 258 112 Q300 150 300 186 Q298 214 272 226 L300 300 Q316 350 304 396 Q286 372 268 320 L238 256 L188 256 L158 320 Q140 372 122 396 Q110 350 126 300 L154 226 Q128 214 126 186 Q126 150 168 112 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>')
+    p.append('<path d="M174 121 Q190 114 212 123 Q236 114 252 121 Q288 154 289 186 Q287 206 268 218 L292 300 Q304 344 300 372 Q286 350 274 316 L242 247 L184 247 L152 316 Q140 350 126 372 Q122 344 134 300 L158 218 Q139 206 137 186 Q138 154 174 121 Z" fill="#fbbf24" opacity="0.75"/>')
+    p.append('<path d="M166 150 L176 176 Q212 164 246 178 L258 156 L262 196 Q266 220 270 246 L290 340 L262 280 L240 236 L186 236 L164 280 L136 340 L156 246 Q160 220 164 196 Z" fill="#be123c" stroke="#fda4af" stroke-width="1.5"/>')
+    p.append('<path d="M200 238 V256 M226 238 V256" stroke="#fecdd3" stroke-width="3"/>')
+    p.append('<path d="M128 204 L142 196 M130 212 L146 205 M298 204 L284 196 M296 212 L280 205" stroke="#0f172a" stroke-width="2.5"/>')
+    # permanent: wide table, less neck, low furcation, short trunk pulp
+    p.append('<path d="M534 118 Q560 102 586 116 Q608 126 630 116 Q656 102 682 118 Q706 160 698 200 Q692 226 684 240 L686 330 Q682 386 664 398 Q646 372 636 318 L580 318 Q570 372 552 398 Q534 386 530 330 L532 240 Q524 226 518 200 Q510 160 534 118 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>')
+    p.append('<path d="M548 142 Q566 130 586 140 Q608 150 630 140 Q650 130 668 142 Q684 172 680 204 Q676 226 674 242 L676 330 Q672 366 662 380 Q650 356 644 308 L572 308 Q566 356 554 380 Q544 366 540 330 L542 242 Q540 226 536 204 Q532 172 548 142 Z" fill="#fbbf24" opacity="0.75"/>')
+    p.append('<path d="M574 196 L584 208 Q608 202 632 208 L642 196 L648 250 L658 358 L640 296 L576 296 L558 358 L568 250 Z" fill="#be123c" stroke="#fda4af" stroke-width="1.5"/>')
+    p.append('<path d="M520 214 L538 222 M524 226 L540 233 M696 214 L678 222 M692 226 L676 233" stroke="#0f172a" stroke-width="2.5"/>')
+    lab = "#e2e8f0"
+
+    def tag(x1, y1, x2, y2, rows, anchor):
+        dx = 5 if anchor == "start" else -5
+        return f'<path d="M{x1} {y1} L{x2} {y2}" stroke="#94a3b8" stroke-width="1.4"/>' + _lines(x2 + dx, y2 + 4, rows, 12.5, 15, lab, anchor)
+    p.append(tag(292, 160, 318, 130, ["Enamel", "1 mm"], "start") + tag(262, 170, 318, 176, ["High pulp", "horn"], "start") + tag(292, 200, 318, 222, ["Rods slope", "occlusally"], "start") + tag(226, 250, 318, 276, ["Accessory", "canals here"], "start"))
+    p.append(tag(156, 226, 106, 232, ["Marked", "neck"], "end") + tag(128, 180, 106, 172, ["Broad", "contact"], "end"))
+    p.append(tag(692, 160, 712, 130, ["Enamel", "2 to 3 mm"], "start") + tag(642, 200, 712, 178, ["Low pulp", "horn"], "start") + tag(690, 222, 712, 230, ["Rods slope", "gingivally"], "start") + tag(634, 316, 712, 300, ["Low", "furcation"], "start") + tag(516, 170, 502, 160, ["Contact", "point"], "end") + tag(554, 390, 502, 372, ["Accessory", "canals at", "apex"], "end"))
+    p.append(_lines(212, 428, ["Long, slender, flared roots; high furcation", "Large pulp; poor localization of infection", "Reparative dentin more extensive"], 13, 22, "#fecdd3", "middle"))
+    p.append(_lines(608, 428, ["Short, robust roots; larger trunk", "Small pulp; better localization of infection", "Calcific scarring"], 13, 22, "#bae6fd", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch44_classes():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="CAVITY CLASSES AND THE SITE-SIZE GRID (TPD p536-538; TOP p285-286)")]
+    d = [("CLASS I", "Pit and fissure", "m"), ("CLASS II", "Proximal, posterior", "m"), ("CLASS III", "Proximal, angle intact", "a"), ("CLASS IV", "Incisal angle involved", "a"), ("CLASS V", "Gingival third", "a"), ("CLASS VI (Simon)", "Incisal edge or cusp tip", "a")]
+    for i, (a, b, k) in enumerate(d):
+        x, y = 20 + (i % 3) * 263, 48 + (i // 3) * 142
+        p.append(_panel(x, y, 254, 134, a, "#f43f5e"))
+        cx = x + 127
+        if k == "m":
+            p.append(f'<rect x="{cx - 42}" y="{y + 34}" width="84" height="70" rx="20" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><path d="M{cx - 24} {y + 69} H{cx + 24} M{cx - 10} {y + 50} V{y + 88} M{cx + 12} {y + 50} V{y + 88}" stroke="#94a3b8" stroke-width="2"/>')
+            p.append(f'<path d="M{cx - 24} {y + 69} H{cx + 24} M{cx} {y + 58} V{y + 80}" stroke="#7f1d1d" stroke-width="9" stroke-linecap="round"/>' if i == 0 else f'<path d="M{cx + 42} {y + 52} H{cx + 26} V{y + 86} H{cx + 42} Z" fill="#7f1d1d"/>')
+        else:
+            p.append(f'<path d="M{cx - 30} {y + 102} Q{cx - 22} {y + 108} {cx} {y + 106} Q{cx + 22} {y + 108} {cx + 30} {y + 102} L{cx + 24} {y + 48} Q{cx} {y + 24} {cx - 24} {y + 48} Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>')
+            m = {2: f'<ellipse cx="{cx + 25}" cy="{y + 74}" rx="6" ry="11" fill="#7f1d1d"/>', 3: f'<path d="M{cx + 30} {y + 102} L{cx + 27} {y + 78} L{cx + 8} {y + 106} Q{cx + 22} {y + 107} {cx + 30} {y + 102} Z" fill="#7f1d1d"/>', 4: f'<ellipse cx="{cx}" cy="{y + 50}" rx="17" ry="7" fill="#7f1d1d"/>', 5: f'<rect x="{cx - 24}" y="{y + 99}" width="48" height="8" rx="4" fill="#7f1d1d"/>'}
+            p.append(m[i])
+        p.append(f'<text x="{cx}" y="{y + 126}" fill="#e2e8f0" font-size="13" text-anchor="middle">{b}</text>')
+    p.append(_panel(20, 336, 780, 170, "MOUNT AND HUME 1998: SITE x SIZE", "#38bdf8"))
+    for c, h in enumerate(["Size 1 Minimal", "Size 2 Moderate", "Size 3 Enlarged", "Size 4 Extensive"]):
+        p.append(f'<text x="{300 + c * 138}" y="384" fill="#7dd3fc" font-size="13" font-weight="700" text-anchor="middle">{h}</text>')
+    cols = ["#14532d", "#854d0e", "#9a3412", "#7f1d1d"]
+    for r, s in enumerate(["Site 1 Pit, fissure", "Site 2 Contact area", "Site 3 Cervical"]):
+        yy = 394 + r * 35
+        p.append(f'<text x="40" y="{yy + 21}" fill="#e2e8f0" font-size="13.5" font-weight="700">{s}</text>')
+        for c in range(4):
+            p.append(f'<rect x="{236 + c * 138}" y="{yy}" width="128" height="30" rx="5" fill="{cols[c]}"/><text x="{300 + c * 138}" y="{yy + 21}" fill="#f8fafc" font-size="15" font-weight="700" text-anchor="middle">{r + 1}.{c + 1}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch44_principles():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="NINE STEPS OF TOOTH PREPARATION (TPD p539; TOP p289)")]
+    p.append(_panel(20, 48, 285, 436, "INITIAL PREPARATION", "#38bdf8") + _panel(320, 48, 285, 436, "FINAL PREPARATION", "#34d399") + _panel(620, 48, 180, 436, "PULP HEAT LIMIT", "#f43f5e"))
+    a = [("1. Outline form", "and initial depth"), ("2. Primary resistance", "tooth and filling do not break"), ("3. Primary retention", "filling does not come out"), ("4. Convenience", "see, reach, operate")]
+    b = [("5. Remove infected dentin", "and old material"), ("6. Pulp protection", "if indicated"), ("7. Secondary resistance", "and retention: locks, grooves"), ("8. Finish external walls", "seal, smooth, strong"), ("9. Clean, inspect, seal", "remove debris, dry, check")]
+    for i, (t, u) in enumerate(a):
+        y = 88 + i * 100
+        p.append(_box(36, y, 253, 62, "#38bdf8", [(t, "#7dd3fc", True), (u, "#e2e8f0", False)], 14))
+        if i < 3:
+            p.append(_arrow(162, y + 62, 162, y + 98))
+    for i, (t, u) in enumerate(b):
+        y = 86 + i * 79
+        p.append(_box(336, y, 253, 56, "#34d399", [(t, "#6ee7b7", True), (u, "#e2e8f0", False)], 14))
+        if i < 4:
+            p.append(_arrow(462, y + 56, 462, y + 78))
+    p.append(_arrow(290, 420, 334, 116))
+    p.append('<rect x="650" y="90" width="28" height="300" rx="14" fill="#1e293b" stroke="#cbd5e1" stroke-width="2"/><rect x="656" y="130" width="16" height="256" fill="#f43f5e"/><circle cx="664" cy="402" r="24" fill="#f43f5e" stroke="#cbd5e1" stroke-width="2"/>')
+    p.append('<path d="M680 150 H700 M680 240 H700" stroke="#fbbf24" stroke-width="3"/>')
+    p.append(_lines(704, 146, ["Above 55 C", "necrosis"], 14, 18, "#fca5a5") + _lines(704, 236, ["Above 46 C", "stasis,", "thrombosis"], 14, 18, "#fde68a"))
+    p.append(_lines(710, 450, ["Keep 2 mm dentin", "Water spray"], 14, 20, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch44_class2():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="CLASS II CAVITY IN A PRIMARY MOLAR (TPD p540; TOP p295-296)")]
+    p.append(_panel(20, 48, 480, 426, "MESIODISTAL SECTION") + _panel(515, 48, 285, 426, "OCCLUSAL OUTLINE BY TOOTH", "#38bdf8"))
+    p.append('<path d="M130 130 Q170 112 214 130 Q258 112 306 130 Q364 190 350 250 Q338 282 316 292 L330 400 L296 400 L262 324 L176 324 L142 400 L108 400 L122 292 Q98 282 88 250 Q76 190 130 130 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>')
+    p.append('<path d="M140 148 Q172 132 214 148 Q258 132 298 148 Q342 196 332 246 Q322 270 304 282 L316 392 L300 392 L268 312 L170 312 L138 392 L122 392 L134 282 Q114 270 106 246 Q96 196 140 148 Z" fill="#fbbf24" opacity="0.8"/>')
+    p.append('<path d="M142 206 L156 234 Q214 218 272 236 L288 190 L296 270 L306 370 L272 300 L166 300 L132 370 L142 270 Z" fill="#be123c" stroke="#fda4af" stroke-width="1.5"/>')
+    p.append('<clipPath id="c44tooth"><path d="M130 130 Q170 112 214 130 Q258 112 306 130 Q364 190 350 250 Q338 282 316 292 L122 292 Q98 282 88 250 Q76 190 130 130 Z"/></clipPath><path clip-path="url(#c44tooth)" d="M190 100 L190 158 L286 158 Q300 160 308 176 Q322 200 318 236 L370 240 L370 100 Z" fill="#0b1329" stroke="#34d399" stroke-width="3"/>')
+
+    def tag(x1, y1, x2, y2, rows, anchor="start"):
+        dx = 5 if anchor == "start" else -5
+        return f'<path d="M{x1} {y1} L{x2} {y2}" stroke="#94a3b8" stroke-width="1.5"/>' + _lines(x2 + dx, y2 + 4, rows, 13, 16, "#e2e8f0", anchor)
+    p.append(tag(302, 164, 372, 100, ["Rounded", "axiopulpal angle"]) + tag(318, 204, 372, 160, ["Axial wall", "follows contour"]) + tag(338, 238, 372, 224, ["Gingival seat:", "NO bevel"]) + tag(290, 206, 372, 286, ["Mesial pulp horn", "1.6 mm away in", "lower first molar"]))
+    p.append(_lines(260, 430, ["Floor 0.5 mm into dentin; total depth 1.5 to 2.0 mm", "Isthmus: 1/2 (TPD) or not more than 1/3 (TOP) intercuspal width"], 13.5, 22, "#fde68a", "middle"))
+    t = [("First primary molar", "half way across", "M592 {a} H650 M592 {b} V{c}"), ("Lower second primary molar", "all pits and fissures", ""), ("Upper second primary molar", "nearest pit; spare oblique ridge", "")]
+    for i, (a, b, _) in enumerate(t):
+        y = 84 + i * 130
+        p.append(f'<rect x="585" y="{y}" width="145" height="76" rx="22" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>')
+        w = [72, 122, 58][i]
+        p.append(f'<path d="M730 {y + 16} H706 V{y + 28} H{730 - w} Q{722 - w} {y + 38} {730 - w} {y + 48} H706 V{y + 60} H730 Z" fill="#0b1329" stroke="#34d399" stroke-width="2.5"/>')
+        if i == 2:
+            p.append(f'<path d="M604 {y + 66} L658 {y + 10}" stroke="#f43f5e" stroke-width="5"/>')
+        p.append(f'<text x="657" y="{y + 94}" fill="#7dd3fc" font-size="13.5" font-weight="700" text-anchor="middle">{a}</text><text x="657" y="{y + 111}" fill="#e2e8f0" font-size="13" text-anchor="middle">{b}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch44_dam():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="RUBBER DAM CLAMP AND HOLE POSITIONS (TPD p543-549; TOP p294)")]
+    p.append(_panel(20, 48, 330, 270, "WINGED CLAMP") + _panel(365, 48, 213, 270, "MAXILLARY ARCH", "#38bdf8") + _panel(588, 48, 212, 270, "MANDIBULAR ARCH", "#34d399"))
+    p.append('<path d="M112 210 Q72 96 185 92 Q298 96 258 210" fill="none" stroke="#cbd5e1" stroke-width="15"/>')
+    for s in (1, -1):
+        g = 185
+        p.append(f'<path d="M{g - s * 82} 204 L{g - s * 112} 216 L{g - s * 112} 250 L{g - s * 78} 262 L{g - s * 30} 268 L{g - s * 44} 236 L{g - s * 30} 206 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="2"/><circle cx="{g - s * 78}" cy="234" r="7" fill="#0b1329"/>')
+    p.append('<path d="M185 84 L238 74" stroke="#94a3b8" stroke-width="1.5"/>' + _lines(242, 78, ["Bow"], 14, 16, "#fde68a"))
+    p.append(_lines(44, 286, ["Wing"], 14, 16, "#fde68a") + '<path d="M62 272 L78 250 M107 272 L107 243 M185 280 L160 262 M185 280 L210 262" stroke="#94a3b8" stroke-width="1.5"/>' + _lines(92, 286, ["Hole"], 14, 16, "#fde68a") + _lines(185, 296, ["2 jaws, 4 prongs"], 14, 16, "#fde68a", "middle") + _lines(262, 286, ["Floss here"], 13, 16, "#7dd3fc"))
+    for x0, up, lab, col in ((382, True, "3.5 cm (1.25 in)", "#38bdf8"), (604, False, "4.5 cm (1.75 in)", "#34d399")):
+        p.append(f'<rect x="{x0}" y="100" width="180" height="180" fill="#065f46" stroke="#6ee7b7" stroke-width="2"/><text x="{x0 + 90}" y="94" fill="#e2e8f0" font-size="13" text-anchor="middle">nose side</text>')
+        cy = 176 if up else 194
+        p.append(f'<line x1="{x0 + 90}" y1="100" x2="{x0 + 90}" y2="{cy}" stroke="#fbbf24" stroke-width="2.5"/>')
+        sg = -1 if up else 1
+        names = ("e", "d", "c") if up else ("c", "d", "e")
+        for k, n in enumerate(names):
+            hx, hy, r = x0 + 90 + k * 20, cy + sg * k * 24, (9 - 2 * k)
+            p.append(f'<circle cx="{hx}" cy="{hy}" r="{r}" fill="#0b1329" stroke="#f8fafc" stroke-width="1.5"/><text x="{hx + 14}" y="{hy + 5}" fill="#f8fafc" font-size="14" font-weight="700">{n}</text>')
+        p.append(f'<text x="{x0 + 6}" y="{128 if up else 124}" fill="#fde68a" font-size="12">{lab.split(" (")[0]}</text><text x="{x0 + 10}" y="{230 if up else 172}" fill="#fecdd3" font-size="13">40 degrees</text>')
+        p.append(f'<text x="{x0 + 90}" y="304" fill="#e2e8f0" font-size="13" text-anchor="middle">{lab}</text>')
+    q = [("A. TOGETHER", ["Clamp through dam,", "both on the tooth"], "#f43f5e"), ("B. DAM FIRST", ["Dam over tooth,", "then clamp"], "#fbbf24"), ("C. CLAMP FIRST", ["Clamp, check, lubricate,", "stretch dam over it"], "#38bdf8"), ("SPLIT DAM", ["2 holes 5 mm apart,", "join, clamp neighbour, seal"], "#a78bfa")]
+    for i, (a, l, col) in enumerate(q):
+        x = 20 + i * 197
+        p.append(_panel(x, 332, 189, 92, a, col) + _lines(x + 94, 382, l, 13, 20, anchor="middle"))
+    p.append(_lines(410, 452, ["Thin 0.15   Medium 0.20   Heavy 0.25   Extra heavy 0.30   Special heavy 0.35 mm", "Shiny side to the tissues, dull side occlusal; medium for endodontics"], 14, 24, "#fde68a", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch44_wedge():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="MATRIX BAND AND WEDGE (TPD p540-542)")]
+    p.append(_panel(20, 48, 385, 300, "BAND WITH WEDGE", "#34d399") + _panel(415, 48, 385, 300, "BAND WITHOUT WEDGE", "#f43f5e"))
+    for x0, ok in ((20, True), (415, False)):
+        p.append(f'<path d="M{x0 + 40} 120 Q{x0 + 110} 100 {x0 + 184} 120 Q{x0 + 194} 170 {x0 + 160} 236 L{x0 + 156} 330 H{x0 + 60} L{x0 + 52} 236 Q{x0 + 20} 170 {x0 + 40} 120 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>')
+        p.append(f'<path d="M{x0 + 202} 120 Q{x0 + 276} 100 {x0 + 346} 120 Q{x0 + 364} 170 {x0 + 334} 236 L{x0 + 326} 330 H{x0 + 230} L{x0 + 224} 236 Q{x0 + 188} 170 {x0 + 202} 120 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>')
+        edge = f'Q{x0 + 194} 170 {x0 + 166} 226' if ok else f'Q{x0 + 194} 170 {x0 + 184} 236 L{x0 + 168} 246'
+        p.append(f'<path d="M{x0 + 100} 109 L{x0 + 100} 146 L{x0 + 146} 146 Q{x0 + 152} 190 {x0 + 142} 226 L{x0 + 166} 226 {edge[len("Q"):] and ""}' + (f'Q{x0 + 194} 170 {x0 + 184} 120 Z" ' if ok else f'L{x0 + 168} 246 L{x0 + 184} 234 Q{x0 + 194} 170 {x0 + 184} 120 Z" ') + 'fill="#64748b" stroke="#cbd5e1" stroke-width="1.5"/>')
+        p.append(f'<path d="M{x0 + 186} 106 Q{x0 + 196} 170 {x0 + (166 if ok else 187)} {236 if ok else 252}" fill="none" stroke="#fbbf24" stroke-width="4"/>')
+        if ok:
+            p.append(f'<path d="M{x0 + 193} 190 L{x0 + 224} 250 L{x0 + 162} 250 Z" fill="#a16207" stroke="#fde68a" stroke-width="2"/>')
+    p.append(_lines(219, 296, ["Wedge"], 14, 16, "#fde68a", "middle") + '<path d="M212 278 V252" stroke="#fbbf24" stroke-width="2"/>')
+    p.append(_lines(114, 200, ["Restoration", "sealed"], 13.5, 18, "#0f172a", "middle"))
+    p.append(_lines(509, 200, ["Restoration", "overhangs"], 13.5, 18, "#0f172a", "middle"))
+    p.append('<path d="M560 268 L590 246" stroke="#f43f5e" stroke-width="2.5"/><text x="545" y="284" fill="#be123c" font-size="14" font-weight="700" text-anchor="middle">overhang</text>')
+    q = [("1. BASE ANGLE", ["matches tangents of teeth:", "rigid support"]), ("2. BASE WIDTH", ["slightly more than the", "interdental space: stability"]), ("3. HEIGHT", ["decides the", "contact point"]), ("4. SIDE CONCAVITY", ["decides the", "proximal contour"])]
+    for i, (a, l) in enumerate(q):
+        x = 20 + i * 197
+        p.append(_panel(x, 362, 189, 92, a, "#fbbf24") + _lines(x + 94, 410, l, 13, 20, anchor="middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch44_air():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="AIR ABRASION: NOZZLE, DISTANCE AND PRESSURE (TPD p549-551)")]
+    p.append(_panel(20, 48, 500, 386, "AT THE TOOTH") + _panel(535, 48, 265, 386, "PRESSURE (psi)", "#38bdf8"))
+    p.append('<path d="M120 300 Q170 270 230 296 Q290 270 340 300 Q360 350 336 420 H126 Q100 350 120 300 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><path d="M212 292 Q230 330 256 288 Z" fill="#7f1d1d"/>')
+    p.append('<path d="M376 116 L398 138 L292 244 L270 222 Z" fill="#64748b" stroke="#cbd5e1" stroke-width="2"/><path d="M270 222 L292 244 L276 252 L262 238 Z" fill="#cbd5e1"/>')
+    for i, (x, y) in enumerate(((262, 250), (256, 260), (264, 262), (248, 266), (254, 274), (244, 278), (238, 290), (248, 290), (232, 302))):
+        p.append(f'<circle cx="{x}" cy="{y}" r="3.2" fill="#fbbf24"/>')
+    p.append('<path d="M60 210 L84 194 L176 270 L160 290 Z" fill="#1d4ed8" stroke="#93c5fd" stroke-width="2"/>')
+    p.append(_lines(40, 176, ["High volume suction"], 14, 16, "#93c5fd") + _lines(330, 238, ["45 degree angle", "1 to 2 mm away", "keep it moving"], 14, 20, "#fde68a") + _lines(60, 104, ["Aluminium oxide", "27 or 50 micrometres"], 14, 20, "#fde68a") + '<path d="M206 118 L250 254" stroke="#94a3b8" stroke-width="1.5"/>')
+    p.append(_lines(230, 370, ["Class I to V, sealants, repair", "Bonded restoration follows"], 14, 22, "#0f172a", "middle"))
+    p.append('<rect x="575" y="92" width="36" height="320" rx="8" fill="#1e293b" stroke="#cbd5e1" stroke-width="2"/>')
+    for v, t, col in ((160, "upper limit", "#f43f5e"), (135, "power plus booster", "#a78bfa"), (100, "CUTTING", "#34d399"), (80, "SURFACE ETCHING", "#fbbf24"), (40, "lower limit", "#38bdf8")):
+        y = 404 - (v - 40) * 2.5
+        p.append(f'<path d="M578 {y} H622" stroke="{col}" stroke-width="5"/><text x="628" y="{y + 5}" fill="{col}" font-size="14" font-weight="700">{v}: {t}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "resto_ch44_primary_permanent_differences" in ch_id:
+        return _svg_ch44_teeth()
+    if "resto_ch44_cavity_classification" in ch_id:
+        return _svg_ch44_classes()
+    if "resto_ch44_cavity_principles" in ch_id:
+        return _svg_ch44_principles()
+    if "resto_ch44_primary_modifications" in ch_id:
+        return _svg_ch44_class2()
+    if "resto_ch44_rubber_dam" in ch_id:
+        return _svg_ch44_dam()
+    if "resto_ch44_matrix_wedges" in ch_id:
+        return _svg_ch44_wedge()
+    if "resto_ch44_air_abrasion" in ch_id:
+        return _svg_ch44_air()
     if "prev_ch03_infant_oral_health_care" in ch_id:
         return _svg_ch03_infant()
     if "prev_ch03_feeding_weaning_pacifiers" in ch_id:
@@ -3143,6 +3333,34 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "resto_ch44_primary_permanent_differences": {
+        "title": "A Small House with Thin Walls",
+        "analogy": "A primary tooth is a small house with thin walls and very large rooms. Knock a little too hard on the wall and you are inside the pulp. A permanent tooth has thick walls and small rooms."
+    },
+    "resto_ch44_cavity_classification": {
+        "title": "Address and Damage Report",
+        "analogy": "Black writes only the address of the damage: which street, which door. Mount and Hume add how bad it is, so the repair can be sized to the damage."
+    },
+    "resto_ch44_cavity_principles": {
+        "title": "Building a Drawer",
+        "analogy": "Outline is where you cut. Resistance is a drawer that does not crack under weight. Retention is a drawer that does not fall out. Convenience is a handle you can reach."
+    },
+    "resto_ch44_primary_modifications": {
+        "title": "Digging Above a Water Pipe",
+        "analogy": "The pulp horn is a water pipe just below the soil. In a small garden you dig a narrow and shallow bed with rounded corners, because one deep cut floods everything."
+    },
+    "resto_ch44_rubber_dam": {
+        "title": "Raincoat, Hanger and Clip",
+        "analogy": "The tooth wears a raincoat, the hanger keeps the coat stretched and the clip keeps it from flying away. The child already knows all three, so nothing new is frightening."
+    },
+    "resto_ch44_matrix_wedges": {
+        "title": "Mould and Doorstop",
+        "analogy": "Concrete needs a mould to take its shape: that is the matrix. A doorstop pushed at the bottom keeps the mould tight so nothing leaks out: that is the wedge."
+    },
+    "resto_ch44_air_abrasion": {
+        "title": "Sand on a Windy Beach",
+        "analogy": "Wind with fine sand wears away soft paint without touching you with a tool. Air abrasion does the same to a tooth, but in a stream as thin as a needle."
+    },
     "prev_ch03_infant_oral_health_care": {
         "title": "Guarding an Empty House",
         "analogy": "It is easier to keep intruders out of an empty house than to throw them out later. The first settlers open the door for worse ones, so the guard must be there before they arrive."
@@ -3610,6 +3828,41 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "resto_ch44_primary_permanent_differences": [
+        {"q": "Enamel thickness: primary and permanent?", "a": "About 1 mm and 2 to 3 mm (TPD p537; TOP p281)."},
+        {"q": "Accessory canals in primary teeth?", "a": "Furcation area (TPD p537)."},
+        {"q": "Dentin forming cells active for?", "a": "360 days primary, 700 days permanent (TOP p283)."}
+    ],
+    "resto_ch44_cavity_classification": [
+        {"q": "Who added Class VI?", "a": "Simon (TPD p538)."},
+        {"q": "Compound cavity?", "a": "Two surfaces (TOP p286)."},
+        {"q": "Code 3.4?", "a": "Cervical site, extensive size (TOP p286)."}
+    ],
+    "resto_ch44_cavity_principles": [
+        {"q": "Four initial steps?", "a": "Outline, resistance, retention, convenience (TPD p539)."},
+        {"q": "Heat that causes pulp necrosis?", "a": "Above 55 degrees C (TOP p289)."},
+        {"q": "Recent concept?", "a": "Constriction with conservation (TOP p288)."}
+    ],
+    "resto_ch44_primary_modifications": [
+        {"q": "Total depth of primary Class I?", "a": "1.5 to 2.0 mm (TPD p540)."},
+        {"q": "Rodda's depth?", "a": "1 mm (TPD p540)."},
+        {"q": "Why no gingival bevel?", "a": "Rods run horizontally or occlusally (TPD p540)."}
+    ],
+    "resto_ch44_rubber_dam": [
+        {"q": "Who introduced rubber dam?", "a": "Barnum, 1864 (TPD p542)."},
+        {"q": "Dam for endodontics?", "a": "Medium, 0.20 mm (TOP p294)."},
+        {"q": "Clamp for primary incisors?", "a": "0 Ivory (TOP p294)."}
+    ],
+    "resto_ch44_matrix_wedges": [
+        {"q": "Unilateral matrix?", "a": "Ivory No. 1 (TPD p541)."},
+        {"q": "Wedge height decides?", "a": "Contact point (TPD p542)."},
+        {"q": "Matrix for posterior composite?", "a": "Sectional with G-rings (TOP p298)."}
+    ],
+    "resto_ch44_air_abrasion": [
+        {"q": "Particle in air abrasion?", "a": "Aluminium oxide, 27 or 50 micrometres (TPD p550)."},
+        {"q": "Cutting pressure?", "a": "100 psi (TPD p550)."},
+        {"q": "First unit?", "a": "Airdent, 1951 (TPD p549)."}
+    ],
     "prev_ch03_infant_oral_health_care": [
         {"q": "When do microbes settle in the mouth?", "a": "Within 6 to 8 hours of birth (TOP p217)."},
         {"q": "First dental visit?", "a": "Within six months of the first primary tooth (TOP p219)."},

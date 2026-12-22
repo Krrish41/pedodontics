@@ -2,6 +2,76 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "resto_ch44_primary_permanent_differences": {
+        "title": "Primary Tooth Feature Explorer (TPD p537-538; TOP p281-283)",
+        "types": [
+            {"name": "Enamel", "badge": "About 1 mm", "hemodynamics": "Permanent 2 to 3 mm", "summary": "Thin and even, so the cavity must be shallow."},
+            {"name": "Cervical Rods", "badge": "Slope Occlusally", "hemodynamics": "No Gingival Bevel", "summary": "Permanent rods slope gingivally."},
+            {"name": "Pulp Horns", "badge": "High", "hemodynamics": "Mesial Highest", "summary": "Risk of exposure, most in the first molar."},
+            {"name": "Contact", "badge": "Broad Area", "hemodynamics": "Situated Gingivally", "summary": "Needs a wide gingival floor."},
+            {"name": "Accessory Canals", "badge": "Furcation", "hemodynamics": "Porous Pulp Floor", "summary": "In permanent teeth they lie at the apex."}
+        ]
+    },
+    "resto_ch44_cavity_classification": {
+        "title": "Cavity Classification Explorer (TPD p536-538; TOP p285-286)",
+        "types": [
+            {"name": "Black", "badge": "Five Classes", "hemodynamics": "Site of Lesion", "summary": "Class I to V."},
+            {"name": "Simon", "badge": "Class VI", "hemodynamics": "Edge or Cusp Tip", "summary": "Added to Black's classification."},
+            {"name": "Finn", "badge": "Primary Teeth", "hemodynamics": "Class II via Occlusal", "summary": "The classification used in pediatric dentistry."},
+            {"name": "Sturdevant", "badge": "Surfaces", "hemodynamics": "1, 2, More than 2", "summary": "Simple, compound, complex."},
+            {"name": "Mount and Hume", "badge": "1998", "hemodynamics": "3 Sites x 4 Sizes", "summary": "Codes 1.1 to 3.4."}
+        ]
+    },
+    "resto_ch44_cavity_principles": {
+        "title": "Forms of the Preparation (TPD p539; TOP p287-288)",
+        "types": [
+            {"name": "Outline", "badge": "Margins", "hemodynamics": "0.5 mm into Dentin", "summary": "Location the peripheries will occupy."},
+            {"name": "Resistance", "badge": "Does Not Break", "hemodynamics": "Flat, Box, Rounded", "summary": "Withstands force along the long axis."},
+            {"name": "Retention", "badge": "Does Not Come Out", "hemodynamics": "Dovetail, Grooves", "summary": "Resists tipping and lifting."},
+            {"name": "Convenience", "badge": "Access", "hemodynamics": "See and Reach", "summary": "Eases preparation and restoration."},
+            {"name": "Conservation", "badge": "Recent Concept", "hemodynamics": "Lesion Decides", "summary": "Constriction with conservation."}
+        ]
+    },
+    "resto_ch44_primary_modifications": {
+        "title": "Primary Tooth Cavity Explorer (TPD p540; TOP p295-296)",
+        "types": [
+            {"name": "Class I", "badge": "0.5 mm into Dentin", "hemodynamics": "Total 1.5 to 2.0 mm", "summary": "Narrow, rounded, slightly concave floor."},
+            {"name": "Class II Box", "badge": "Wide Gingival Floor", "hemodynamics": "No Bevel", "summary": "Walls converge occlusally and are not flared."},
+            {"name": "Isthmus", "badge": "1/2 or 1/3", "hemodynamics": "TPD versus TOP", "summary": "Of the intercuspal width; quote both."},
+            {"name": "Lower First Molar", "badge": "1.6 mm to Horn", "hemodynamics": "Rodda 1 mm", "summary": "The central pit decays first."},
+            {"name": "Class III", "badge": "Triangle", "hemodynamics": "Lingual Dovetail", "summary": "Base of the outline is gingival."}
+        ]
+    },
+    "resto_ch44_rubber_dam": {
+        "title": "Rubber Dam Explorer (TPD p542-549; TOP p291-295)",
+        "types": [
+            {"name": "Sheet", "badge": "Raincoat", "hemodynamics": "0.15 to 0.35 mm", "summary": "Shiny side to the tissues."},
+            {"name": "Clamp", "badge": "Clip", "hemodynamics": "4 Prongs, 2 Jaws", "summary": "Tie floss before use."},
+            {"name": "Frame", "badge": "Hanger", "hemodynamics": "Young's, Nygaard Ostby", "summary": "Keeps the dam under tension."},
+            {"name": "Split Dam", "badge": "Broken Tooth", "hemodynamics": "2 Holes 5 mm Apart", "summary": "Clamp the neighbour and seal."},
+            {"name": "Optra Dam", "badge": "Anterior", "hemodynamics": "No Clamps", "summary": "One layer below the lips and one over."}
+        ]
+    },
+    "resto_ch44_matrix_wedges": {
+        "title": "Matrix and Wedge Explorer (TPD p541-542; TOP p297-298)",
+        "types": [
+            {"name": "Ivory No. 1", "badge": "Unilateral", "hemodynamics": "With Retainer", "summary": "Metallic, patent, nonanatomical."},
+            {"name": "Ivory No. 8", "badge": "Universal", "hemodynamics": "With Retainer", "summary": "Metallic."},
+            {"name": "S-band", "badge": "No Retainer", "hemodynamics": "Metal", "summary": "Used for Class II and distal of cuspid."},
+            {"name": "Celluloid Strip", "badge": "Class III, V", "hemodynamics": "Tooth Coloured", "summary": "Transparent for light cured material."},
+            {"name": "Sectional", "badge": "G-rings", "hemodynamics": "Posterior Composite", "summary": "Two proximal restorations in one placement."}
+        ]
+    },
+    "resto_ch44_air_abrasion": {
+        "title": "Air Abrasion Parameter Explorer (TPD p550-551)",
+        "types": [
+            {"name": "Cutting", "badge": "100 psi", "hemodynamics": "Range 40 to 160", "summary": "Recommended pressure for cutting."},
+            {"name": "Surface Etching", "badge": "80 psi", "hemodynamics": "Lower Pressure", "summary": "Recommended pressure for surface etching."},
+            {"name": "Small Particle", "badge": "27 micrometres", "hemodynamics": "Smaller Cavity", "summary": "Slower."},
+            {"name": "Large Particle", "badge": "50 micrometres", "hemodynamics": "Larger Cavity", "summary": "Faster."},
+            {"name": "Tip", "badge": "45 Degrees", "hemodynamics": "1 to 2 mm Away", "summary": "Always keep it moving."}
+        ]
+    },
     "prev_ch03_infant_oral_health_care": {
         "title": "Infant Risk and Approach Explorer (TOP p217-219)",
         "types": [
@@ -1234,6 +1304,41 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch44_clamp",
+        "title": "Steel Clamp with Holes in Its Wings",
+        "clue": "A steel spring with a bow, two jaws and four prongs; dental floss passes through two holes.",
+        "diagnosis": "Winged rubber dam clamp (retainer).",
+        "viva_pearl": "Child word is clip; floss is tied before placement (TPD p543, p547)."
+    },
+    {
+        "id": "spot_ch44_punch",
+        "title": "Punch with a Turning Table",
+        "clue": "A plier-like instrument has a rotating metal table with six holes of increasing size and a sharp plunger.",
+        "diagnosis": "Rubber dam punch.",
+        "viva_pearl": "Holes 0.7 to 2 mm; largest for molars, smallest for lower incisors (TPD p545)."
+    },
+    {
+        "id": "spot_ch44_optra",
+        "title": "Blue Ring Behind the Lips",
+        "clue": "A flexible ring with a stretched blue sheet exposes the upper front teeth; no clamp is seen.",
+        "diagnosis": "Optra dam.",
+        "viva_pearl": "One layer goes below the lips and one over (TPD p549)."
+    },
+    {
+        "id": "spot_ch44_gring",
+        "title": "Open Ring on a Small Curved Band",
+        "clue": "A spring ring holds a short contoured metal band between two posterior teeth.",
+        "diagnosis": "Sectional matrix with G-ring.",
+        "viva_pearl": "Used for posterior composites (TOP p298)."
+    },
+    {
+        "id": "spot_ch44_air",
+        "title": "Handpiece without a Bur",
+        "clue": "A nozzle held at 45 degrees throws white powder at a molar while suction runs beside it.",
+        "diagnosis": "Air abrasion (kinetic cavity preparation).",
+        "viva_pearl": "Aluminium oxide, 27 or 50 micrometres; 100 psi for cutting (TPD p550)."
+    },
+    {
         "id": "spot_ch03_gauze",
         "title": "Gauze on an Infant's Gum Pad",
         "clue": "A parent holds a baby's head in the lap and wipes the ridge with a small wet gauze. No teeth are seen.",
@@ -1663,6 +1768,31 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch44_isthmus",
+        "title": "Class II: Primary versus Permanent Molar (TPD p540; TOP p287, p296)",
+        "table": [
+            ["Isthmus", "Primary: 1/2 (TPD) or 1/3 (TOP)", "Permanent: 1/4 to 1/5"],
+            ["Gingival bevel", "Primary: not given", "Permanent: given"],
+            ["Gingival floor", "Primary: wide", "Permanent: contact point"]
+        ]
+    },
+    {
+        "id": "comp_ch44_concepts",
+        "title": "Extension for Prevention versus Constriction with Conservation (TOP p287-288)",
+        "table": [
+            ["Margins", "Black: self-cleansing areas", "Recent: only the lesion"],
+            ["Softened tooth", "Black: removed", "Recent: retained and remineralized"]
+        ]
+    },
+    {
+        "id": "comp_ch44_resist",
+        "title": "Resistance versus Retention (TPD p539)",
+        "table": [
+            ["Guards against", "Resistance: fracture", "Retention: displacement"],
+            ["Force", "Resistance: along the long axis", "Retention: tipping or lifting"]
+        ]
+    },
     {
         "id": "comp_breast_bottle",
         "title": "Breast versus Bottle Feeding (TOP p220)",
