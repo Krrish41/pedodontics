@@ -33,7 +33,7 @@
 28. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
 29. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
 30. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-31. [Rapid Revision Master Cheat Sheet: Child Psychology and Dental Fear, Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+31. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -6718,7 +6718,7 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 ---
 
 <a id='chap_rapid_revision_cheat_sheet'></a>
-## Rapid Revision Master Cheat Sheet: Child Psychology and Dental Fear, Pulp Therapy, Dental and Maxillofacial Trauma
+## Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma
 **Category:** Rapid Revision & Cheat Sheet | **Standard:** Rapid Revision Master Cheat Sheet | **Reading Time:** 6 min read
 
 ### High-Yield Key Points

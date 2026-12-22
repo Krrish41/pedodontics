@@ -8,7 +8,7 @@ Current coverage: Section 5, Chapters 18 to 20 (Child Psychology; Fear and Anxie
 CHAPTERS = [
     {
         "id": "chap_rapid_revision_cheat_sheet",
-        "title": "Rapid Revision Master Cheat Sheet: Child Psychology and Dental Fear, Pulp Therapy, Dental and Maxillofacial Trauma",
+        "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
         "badge": "Rapid Revision Master Cheat Sheet",
         "category": "Rapid Revision & Cheat Sheet",
         "reading_time": "6 min read",
