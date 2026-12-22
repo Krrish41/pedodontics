@@ -2178,8 +2178,266 @@ def _svg_ch26_retention():
     return "".join(p)
 
 
+def _svg_ch29_metabolism():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="METABOLISM OF FLUORIDE (TPD p326)")]
+    p.append(_box(20, 60, 170, 70, "#38bdf8", [("INTAKE", "#bae6fd", True), ("Water, food, tea", "#e2e8f0", False), ("dental products", "#e2e8f0", False)], 12))
+    p.append(_arrow(190, 95, 230, 95))
+    p.append(_box(232, 60, 200, 70, "#fbbf24", [("STOMACH", "#fde68a", True), ("Passive diffusion", "#e2e8f0", False), ("faster when acid", "#e2e8f0", False)], 12))
+    p.append(_arrow(432, 95, 472, 95))
+    p.append(_box(474, 60, 326, 70, "#f43f5e", [("PLASMA", "#fecdd3", True), ("Ionic, not bound to protein", "#e2e8f0", False), ("Half-life 4 to 10 hours", "#fcd34d", True)], 12))
+    p.append('<path d="M637 130 V148 M110 148 H700" stroke="#94a3b8" stroke-width="2" fill="none"/>')
+    d = [("BONE AND TEETH", ["99 percent in bone"], "#a78bfa"), ("SOFT TISSUE", ["Below plasma level,", "except the kidney"], "#38bdf8"), ("PLACENTA", ["Fetal level 75%", "of the mother"], "#f472b6"), ("SALIVA", ["About 1 micromol/L", "then to plaque"], "#34d399")]
+    for i, (t, l, col) in enumerate(d):
+        x = 20 + i * 197
+        p.append(_arrow(x + 90, 148, x + 90, 166))
+        p.append(_box(x, 168, 180, 70, col, [(t, "#f8fafc", True)] + [(a, "#e2e8f0", False) for a in l], 12))
+    p.append(_panel(20, 256, 380, 204, "EXCRETION", "#34d399"))
+    for i, (a, b) in enumerate([("Kidney, 3 hours", "30 percent"), ("Kidney, 24 hours", "40 to 60 percent"), ("Faeces", "10 percent"), ("Sweat, 1 hour", "10 to 25 percent"), ("Breast milk", "0.01 to 0.05 ppm"), ("Renal clearance", "30 to 50 mL/min")]):
+        y = 306 + i * 27
+        p.append(f'<text x="40" y="{y}" fill="#e2e8f0" font-size="12.5">{a}</text><text x="380" y="{y}" fill="#6ee7b7" font-size="12.5" font-weight="700" text-anchor="end">{b}</text>')
+    p.append(_panel(420, 256, 380, 204, "FLUORIDE IN THE TOOTH (ppm)", "#fbbf24"))
+    for i, (n, v, tx, col) in enumerate([("Cementum", 4500, "4500", "#f43f5e"), ("Enamel", 3200, "2200 to 3200", "#38bdf8"), ("Pulp", 650, "100 to 650", "#f472b6"), ("Dentin", 300, "200 to 300", "#fbbf24")]):
+        y = 300 + i * 38
+        w = v / 4500 * 180
+        p.append(f'<text x="438" y="{y + 16}" fill="#e2e8f0" font-size="12.5">{n}</text><rect x="516" y="{y}" width="{w:.0f}" height="22" rx="4" fill="{col}"/><text x="{524 + w:.0f}" y="{y + 16}" fill="#f8fafc" font-size="12" font-weight="700">{tx}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch29_history():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="FLUORIDE TIMELINE AND MILESTONE STUDIES (TPD p327-331; TOP p248-249)")]
+    p.append('<path d="M30 116 H796" stroke="#94a3b8" stroke-width="3"/>')
+    for i, (y, a, b) in enumerate([("1901", "McKay", "Colorado stains"), ("1916", "McKay, Black", "6,873 people"), ("1931", "Churchill", "13.7 ppm"), ("1934", "Dean", "Shoe Leather"), ("1939", "Dean", "4 Illinois cities"), ("1945", "Grand Rapids", "25 January"), ("1969", "WHO", "1 ppm")]):
+        x = 66 + i * 114
+        p.append(f'<circle cx="{x}" cy="116" r="8" fill="#fbbf24"/><text x="{x}" y="96" fill="#fcd34d" font-size="14" font-weight="700" text-anchor="middle">{y}</text>')
+        p.append(f'<text x="{x}" y="144" fill="#f8fafc" font-size="12" font-weight="700" text-anchor="middle">{a}</text><text x="{x}" y="161" fill="#cbd5e1" font-size="11.5" text-anchor="middle">{b}</text>')
+    p.append(_panel(20, 184, 390, 276, "SHOE LEATHER SURVEY: WATER FLUORIDE", "#f472b6"))
+    for i, (a, b, c) in enumerate([("1 ppm or less", "No mottling of esthetic significance", "#f8fafc"), ("2 to 3 ppm", "Dull chalky teeth", "#e2e8f0"), ("3 ppm or more", "Mottling widespread", "#d6b88a"), ("4 ppm or more", "Discrete pitting", "#a16207")]):
+        y = 224 + i * 48
+        p.append(f'<rect x="36" y="{y}" width="30" height="38" rx="8" fill="{c}" stroke="#64748b"/>')
+        if i == 3:
+            p.append(f'<circle cx="45" cy="{y + 12}" r="3" fill="#292524"/><circle cx="56" cy="{y + 20}" r="3" fill="#292524"/><circle cx="46" cy="{y + 28}" r="3" fill="#292524"/>')
+        p.append(f'<text x="80" y="{y + 16}" fill="#fcd34d" font-size="12.5" font-weight="700">{a}</text><text x="80" y="{y + 33}" fill="#e2e8f0" font-size="12">{b}</text>')
+    p.append('<text x="215" y="440" fill="#94a3b8" font-size="12" text-anchor="middle">1197 questionnaires, 632 replies, 97 localities</text>')
+    p.append(_panel(426, 184, 374, 276, "CARIES REDUCTION, PERCENT", "#38bdf8"))
+    for i, (n, v, col) in enumerate([("Tiel: smooth surface", 88, "#34d399"), ("Tiel: pit and fissure", 43, "#fb923c"), ("Hastings: approximal", 69, "#34d399"), ("Hastings: occlusal", 49, "#fb923c"), ("Brantford", 50, "#38bdf8"), ("Evanston", 40, "#38bdf8")]):
+        y = 226 + i * 37
+        p.append(f'<text x="440" y="{y + 15}" fill="#e2e8f0" font-size="12">{n}</text><rect x="576" y="{y}" width="{v * 1.9:.0f}" height="21" rx="4" fill="{col}"/><text x="{584 + v * 1.9:.0f}" y="{y + 16}" fill="#f8fafc" font-size="12.5" font-weight="700">{v}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch29_mechanism():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="VOID THEORY AND THE HF TRAP (TPD p328-329; TOP p251-252)")]
+    p.append(_panel(20, 48, 460, 250, "CALCIUM TRIANGLE SEEN FROM THE SIDE", "#38bdf8"))
+    for k, (t, a) in enumerate([("Hydroxyapatite", "OH off the plane"), ("Void", "One OH eliminated"), ("Fluorapatite", "F in the plane")]):
+        cx = 98 + k * 152
+        for r in range(3):
+            y = 108 + r * 56
+            p.append(f'<path d="M{cx - 46} {y} H{cx + 46}" stroke="#64748b" stroke-width="2"/><circle cx="{cx - 46}" cy="{y}" r="9" fill="#a78bfa"/><circle cx="{cx + 46}" cy="{y}" r="9" fill="#a78bfa"/>')
+            if k == 1 and r == 1:
+                p.append(f'<circle cx="{cx}" cy="{y - 9}" r="11" fill="none" stroke="#f43f5e" stroke-width="2" stroke-dasharray="4 3"/>')
+            elif k == 2:
+                p.append(f'<circle cx="{cx}" cy="{y}" r="11" fill="#34d399"/><text x="{cx}" y="{y + 4}" fill="#052e16" font-size="12" font-weight="700" text-anchor="middle">F</text>')
+            else:
+                p.append(f'<circle cx="{cx}" cy="{y - 9}" r="11" fill="#fbbf24"/><text x="{cx}" y="{y - 5}" fill="#422006" font-size="10.5" font-weight="700" text-anchor="middle">OH</text>')
+        p.append(f'<text x="{cx}" y="258" fill="#fcd34d" font-size="12.5" font-weight="700" text-anchor="middle">{t}</text><text x="{cx}" y="276" fill="#e2e8f0" font-size="12" text-anchor="middle">{a}</text>')
+    p.append('<text x="250" y="292" fill="#c4b5fd" font-size="11.5" text-anchor="middle">Purple: calcium</text>')
+    p.append(_panel(496, 48, 304, 250, "HF ENTERS THE BACTERIUM", "#f43f5e"))
+    p.append('<rect x="516" y="86" width="264" height="64" rx="8" fill="#3b1220"/><text x="648" y="108" fill="#fecdd3" font-size="12.5" font-weight="700" text-anchor="middle">Plaque, pH 4</text><text x="648" y="132" fill="#f8fafc" font-size="13" text-anchor="middle">H + F becomes HF</text>')
+    p.append(_arrow(648, 150, 648, 186))
+    p.append('<text x="660" y="172" fill="#fcd34d" font-size="12">HF crosses the wall</text>')
+    p.append('<rect x="516" y="188" width="264" height="96" rx="40" fill="#12314a" stroke="#38bdf8" stroke-width="3"/><text x="648" y="212" fill="#bae6fd" font-size="12.5" font-weight="700" text-anchor="middle">Inside the cell, pH 7</text><text x="648" y="236" fill="#f8fafc" font-size="13" text-anchor="middle">HF splits: H acidifies the cell</text><text x="648" y="260" fill="#6ee7b7" font-size="13" font-weight="700" text-anchor="middle">F blocks enolase</text>')
+    p.append(_panel(20, 314, 780, 168, "NINE MECHANISMS (TABLE 29.1)", "#fbbf24"))
+    for i, t in enumerate(["1. Improved crystallinity", "2. Void theory", "3. Lower acid solubility", "4. Enzyme inhibition", "5. Suppressing the flora", "6. Antibacterial action", "7. Lower surface energy", "8. Desorption of protein", "9. Altered tooth shape"]):
+        p.append(_box(36 + (i % 3) * 254, 350 + (i // 3) * 42, 240, 34, ["#38bdf8", "#f43f5e", "#34d399"][i // 3], [(t, "#f8fafc", True)], 12.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch29_water():
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="OPTIMUM WATER FLUORIDE AND EQUIPMENT (TPD p331)")]
+    p.append(_panel(20, 48, 390, 230, "RICHARDS 1967: WARMER CLIMATE, LESS FLUORIDE", "#f43f5e"))
+    p.append('<rect x="56" y="88" width="26" height="150" rx="13" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/><rect x="62" y="120" width="14" height="124" fill="#f43f5e"/><circle cx="69" cy="250" r="18" fill="#f43f5e"/>')
+    for i, (a, b, col) in enumerate([("Above 26.7 C", "0.5 to 0.7 ppm", "#f43f5e"), ("18.9 to 26.6 C", "0.8 to 1.0 ppm", "#fbbf24"), ("Below 18.3 C", "1.1 to 1.3 ppm", "#38bdf8")]):
+        p.append(_box(108, 86 + i * 60, 284, 50, col, [(a, "#f8fafc", True), (b, "#fcd34d", True)], 13.5))
+    p.append(_panel(426, 48, 374, 230, "GALAGAN AND VERMILLION 1957", "#a78bfa"))
+    p.append(_box(446, 88, 334, 40, "#a78bfa", [("ppm F = 0.34 / E", "#f8fafc", True)], 17))
+    p.append(_box(446, 138, 334, 40, "#a78bfa", [("E = -0.038 + 0.0062 x t", "#f8fafc", True)], 16))
+    p.append(_lines(446, 204, ["E: daily water intake of a child, oz per lb", "t: mean maximum daily temperature, F", "Example at 80 F (extra): 0.74 ppm"], 12.5, 24))
+    for i, (t, a, b, c, col) in enumerate([("SATURATOR", "4% NaF solution, pumped in", "Clean the gravel bed", "Below 3.8 million L/day", "#38bdf8"), ("DRY FEEDER", "Powder to a dissolving basin", "Pipes block, powder compacts", "3.8 to 19 million L/day", "#fbbf24"), ("SOLUTION FEEDER", "Pump: hydrofluosilicic acid", "Needs acid-proof plastic", "Above 7.6 million L/day", "#34d399")]):
+        p.append(_box(20 + i * 265, 296, 250, 98, col, [(t, "#f8fafc", True), (a, "#e2e8f0", False), (b, "#e2e8f0", False), (c, "#fcd34d", True)], 12.5))
+    p.append(_box(20, 408, 780, 38, "#f472b6", [("School water: 4.5 times the normal level (TPD p332); 4 to 6 times (TOP p259)", "#fbcfe8", True)], 13))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch29_modes():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="MODES OF ADMINISTRATION AND SUPPLEMENT SCHEDULE (TOP p257; TPD p333)")]
+    p.append(_panel(20, 48, 250, 200, "SYSTEMIC", "#38bdf8"))
+    p.append(_lines(40, 96, ["Water: 1 ppm", "School water: 4.5 times", "Salt: Wespi 1955", "Milk: Ziegler 1956", "Sugar", "Drops, tablets, lozenges"], 13, 25))
+    p.append(_panel(285, 48, 250, 200, "TOPICAL, PROFESSIONAL", "#fbbf24"))
+    p.append(_lines(305, 96, ["Solution: NaF, SnF2, APF", "Gel", "Varnish", "Foam"], 13, 25))
+    p.append(_panel(550, 48, 250, 200, "TOPICAL, SELF", "#34d399"))
+    p.append(_lines(570, 96, ["Dentifrice", "Rinse", "Solution", "Floss", "Slow-release devices"], 13, 25))
+    p.append(_panel(20, 264, 780, 200, "DAILY SUPPLEMENT (mg F) BY AGE AND WATER FLUORIDE", "#f472b6"))
+    rows = [("Water fluoride", "Birth to 6 mo", "6 mo to 3 yr", "3 to 6 yr", "6 to 16 yr"), ("Below 0.3 ppm", "0", "0.25", "0.50", "1.00"), ("0.3 to 0.6 ppm", "0", "0", "0.25", "0.50"), ("Above 0.6 ppm", "0", "0", "0", "0")]
+    for r, row in enumerate(rows):
+        for c, v in enumerate(row):
+            hot = r and c and v != "0"
+            x, y = 36 + c * 151, 298 + r * 38
+            p.append(f'<rect x="{x}" y="{y}" width="146" height="33" rx="5" fill="{"#14532d" if hot else "#1e293b"}"/><text x="{x + 73}" y="{y + 22}" fill="{"#fcd34d" if (r == 0 or c == 0) else "#f8fafc"}" font-size="{12.5 if (r == 0 or c == 0) else 15}" font-weight="700" text-anchor="middle">{v}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch29_topical():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="NaF, SnF2 AND APF COMPARED (TPD p333-336; TOP p262-264)")]
+    d = [("SODIUM FLUORIDE", "#38bdf8", ["2 percent", "pH 7", "9200 ppm", "4 weekly visits", "3, 7, 11, 13 years", "Apply once, let dry", "CaF2", "45, then 36%"]),
+         ("STANNOUS FLUORIDE", "#fbbf24", ["8 percent", "pH 2.1 to 2.3", "19,360 ppm", "Once a year", "Mix fresh each time", "Reapply 15 to 30 s", "Sn trifluorophosphate", "32%"]),
+         ("ACIDULATED PHOSPHATE", "#34d399", ["1.23 percent F", "pH 3.0; gel 4 to 5", "12,300 ppm", "Twice a year", "Solution or tray gel", "Reapply 30 s", "DCPD, fluorapatite", "28%"])]
+    for r, t in enumerate(["Strength", "pH", "Fluoride", "Visits", "Note", "In 4 minutes", "Product", "Caries less by"]):
+        p.append(f'<text x="24" y="{104 + r * 28}" fill="#fcd34d" font-size="12.5" font-weight="700">{t}</text>')
+    for i, (t, col, l) in enumerate(d):
+        x = 130 + i * 226
+        p.append(_panel(x, 48, 214, 264, t, col))
+        p.append(_lines(x + 107, 104, l, 13, 28, anchor="middle"))
+    p.append(_panel(20, 328, 780, 138, "CHOKING OFF EFFECT OF SODIUM FLUORIDE", "#f43f5e"))
+    p.append('<rect x="50" y="424" width="420" height="30" fill="#e2e8f0"/><text x="260" y="444" fill="#0f172a" font-size="13" font-weight="700" text-anchor="middle">Enamel (hydroxyapatite)</text><rect x="50" y="402" width="420" height="22" fill="#38bdf8"/><text x="260" y="418" fill="#082f49" font-size="13" font-weight="700" text-anchor="middle">Thick CaF2 layer</text>')
+    for x in (100, 180, 260, 340, 420):
+        p.append(_arrow(x, 374, x, 400, "#f43f5e"))
+        p.append(f'<text x="{x}" y="370" fill="#fecdd3" font-size="13" font-weight="700" text-anchor="middle">F</text>')
+    p.append(_lines(490, 382, ["The first CaF2 layer blocks more fluoride,", "so NaF is applied once and left to dry.", "All: 4 minutes, nothing by mouth for", "30 minutes."], 13, 21))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch29_varnish():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="FLUORIDE STRENGTH LADDER; VARNISH AND SDF STEPS")]
+    p.append(_panel(20, 48, 780, 206, "PROFESSIONAL AGENTS, ppm FLUORIDE", "#38bdf8"))
+    for i, (n, v, tx, col) in enumerate([("Fluor Protector varnish", 7000, "7,000", "#a78bfa"), ("NaF 2%; foam 0.92% F", 9200, "9,200", "#38bdf8"), ("APF 1.23% F", 12300, "12,300", "#34d399"), ("SnF2 8%", 19360, "19,360", "#fbbf24"), ("Duraphat varnish", 22600, "22,600", "#fb923c"), ("SDF 38%", 44800, "44,800", "#f43f5e")]):
+        y = 84 + i * 27
+        w = v / 44800 * 500
+        p.append(f'<text x="38" y="{y + 15}" fill="#e2e8f0" font-size="12.5">{n}</text><rect x="196" y="{y}" width="{w:.0f}" height="20" rx="4" fill="{col}"/><text x="{204 + w:.0f}" y="{y + 15}" fill="#f8fafc" font-size="12.5" font-weight="700">{tx}</text>')
+    p.append(_panel(20, 270, 382, 234, "VARNISH (TPD p337)", "#fb923c"))
+    p.append(_lines(38, 320, ["1. Prophylaxis; dry the teeth", "2. No cotton rolls: varnish sticks", "3. 0.3 to 0.5 mL for the whole mouth", "4. Lower arch first, proximal surfaces first", "5. Mouth open for 4 minutes", "6. No rinsing or drinking for 1 hour", "7. Liquids, semisolids till next morning"], 13, 26))
+    p.append(_panel(418, 270, 382, 234, "SDF 38% (AAPD GUIDELINE 2017, p8)", "#f43f5e"))
+    p.append(_lines(436, 320, ["1. Consent: the lesion turns black", "2. Plastic dish, bib and glasses", "3. Remove debris; no excavation needed", "4. Protect gingiva; isolate; dry", "5. Dab on the affected surface only", "6. Gentle air for at least 1 minute", "7. Blot excess; isolate up to 3 minutes"], 13, 26))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch29_self():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="PASTE AMOUNTS, RINSES AND SLOW-RELEASE DEVICES")]
+    p.append(_panel(20, 48, 440, 190, "FLUORIDE PASTE (AAPD, FLUORIDE THERAPY p3-4)", "#34d399"))
+    for i, (t, a, w, h) in enumerate([("SMEAR: under 3 years", "0.1 mg F", 34, 8), ("PEA: 3 to 6 years", "0.25 mg F", 22, 22)]):
+        y = 92 + i * 72
+        p.append(f'<rect x="40" y="{y + 24}" width="150" height="12" rx="6" fill="#38bdf8"/>')
+        for k in range(9):
+            p.append(f'<rect x="{112 + k * 8}" y="{y + 4}" width="5" height="20" fill="#e2e8f0"/>')
+        p.append(f'<rect x="{147 - w / 2}" y="{y + 4 - h}" width="{w}" height="{h}" rx="{h / 2}" fill="#6ee7b7"/>')
+        p.append(f'<text x="212" y="{y + 16}" fill="#fcd34d" font-size="13" font-weight="700">{t}</text><text x="212" y="{y + 36}" fill="#e2e8f0" font-size="13">{a}, twice daily, supervised</text>')
+    p.append('<text x="240" y="228" fill="#94a3b8" font-size="12" text-anchor="middle">TPD p339 and TOP p267: no fluoride paste below 4 years</text>')
+    p.append(_panel(476, 48, 324, 190, "MOUTH RINSES (TOP p267)", "#fbbf24"))
+    p.append(_lines(638, 100, ["HOME: 0.05% NaF, 225 ppm", "10 ml daily, 2.3 mg F", "SCHOOL: 0.2% NaF, 900 ppm", "10 ml weekly, 9.0 mg F", "Not for children under 5"], 13, 27, anchor="middle"))
+    for i, (t, col, l) in enumerate([("COPOLYMER, COWSAR 1976", "#38bdf8", ["8 x 3 x 2 mm", "HEMA/MMA core and membrane", "0.02 to 1.0 mg F a day", "Up to 180 days"]), ("GLASS, LEEDS", "#a78bfa", ["Dome, kidney, then disk", "13.3 to 21.9% fluoride", "Dissolves slowly in saliva", "Up to 2 years"]), ("HA-EUDRAGIT RS100", "#f472b6", ["18 mg NaF", "Upper incisor, molar buccal", "0.15 mg F a day", "At least 1 month"])]):
+        x = 20 + i * 265
+        p.append(_panel(x, 254, 250, 220, t, col))
+        cx = x + 125
+        if i == 0:
+            p.append(f'<rect x="{cx - 56}" y="298" width="112" height="42" rx="6" fill="#0ea5e9"/><rect x="{cx - 44}" y="307" width="88" height="24" rx="4" fill="#fcd34d"/><text x="{cx}" y="324" fill="#422006" font-size="12" font-weight="700" text-anchor="middle">NaF core</text>')
+        elif i == 1:
+            p.append(f'<path d="M{cx - 88} 338 Q{cx - 66} 292 {cx - 44} 338 Z" fill="#c4b5fd"/><path d="M{cx - 26} 316 Q{cx} 290 {cx + 26} 316 Q{cx + 24} 342 {cx + 8} 332 Q{cx} 326 {cx - 8} 332 Q{cx - 24} 342 {cx - 26} 316 Z" fill="#c4b5fd"/><rect x="{cx + 42}" y="298" width="44" height="40" rx="5" fill="none" stroke="#e2e8f0" stroke-width="3"/><circle cx="{cx + 64}" cy="318" r="13" fill="#c4b5fd"/>')
+        else:
+            p.append(f'<rect x="{cx - 46}" y="302" width="92" height="34" rx="17" fill="#f9a8d4"/>' + "".join(f'<circle cx="{cx - 30 + k * 12}" cy="{312 + (k % 2) * 13}" r="3" fill="#831843"/>' for k in range(6)))
+        p.append(_lines(cx, 372, l, 13, 26, anchor="middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch29_toxicity():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="DEAN'S INDEX AND THE EMERGENCY LADDER (TPD p339-341)")]
+    d = [("0", "Normal", "Translucent"), ("0.5", "Questionable", "Few flecks"), ("1", "Very mild", "Up to 25%"), ("2", "Mild", "25 to 50%"), ("3", "Moderate", "All surfaces"), ("4", "Severe", "Pits, brown")]
+    spots = [[], [(-12, 14), (10, 26)], [(-16, 14), (8, 10), (14, 30)], [(-16, 14), (8, 10), (14, 30), (-10, 40), (4, 56), (-18, 62)], [], []]
+    for i, (s, n, c) in enumerate(d):
+        cx = 84 + i * 130
+        fill = ["#fdf6e3", "#fdf6e3", "#fdf6e3", "#fdf6e3", "#ffffff", "#d6b88a"][i]
+        p.append(f'<path d="M{cx - 34} 60 H{cx + 34} Q{cx + 38} 130 {cx + 24} 152 Q{cx} 166 {cx - 24} 152 Q{cx - 38} 130 {cx - 34} 60 Z" fill="{fill}" stroke="#94a3b8" stroke-width="2"/>')
+        for a, b in spots[i]:
+            p.append(f'<ellipse cx="{cx + a}" cy="{66 + b}" rx="{4 if i == 1 else 10}" ry="{3 if i == 1 else 7}" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>')
+        if i == 4:
+            p.append(f'<path d="M{cx - 28} 84 Q{cx} 76 {cx + 28} 84 M{cx - 28} 104 Q{cx} 96 {cx + 28} 104 M{cx - 26} 124 Q{cx} 116 {cx + 26} 124" stroke="#cbd5e1" stroke-width="3" fill="none"/>')
+        if i == 5:
+            p.append("".join(f'<circle cx="{cx + a}" cy="{66 + b}" r="5" fill="#5b3410"/>' for a, b in [(-20, 14), (0, 10), (18, 20), (-12, 36), (12, 42), (-20, 58), (4, 64), (20, 70)]))
+        p.append(f'<text x="{cx}" y="190" fill="#fcd34d" font-size="17" font-weight="700" text-anchor="middle">{s}</text><text x="{cx}" y="209" fill="#f8fafc" font-size="12.5" font-weight="700" text-anchor="middle">{n}</text><text x="{cx}" y="226" fill="#cbd5e1" font-size="12" text-anchor="middle">{c}</text>')
+    for i, (t, col, l) in enumerate([("LESS THAN 5 mg/kg", "#34d399", ["Give milk", "Induce vomiting"]), ("MORE THAN 5 mg/kg", "#fbbf24", ["Milk, induce vomiting", "5% calcium gluconate", "Hospitalize"]), ("MORE THAN 15 mg/kg", "#f43f5e", ["Vomiting, hospitalize", "Cardiac monitoring", "Slow 10% calcium gluconate", "Urine output, shock care"])]):
+        h = 100 + i * 30
+        x = 20 + i * 265
+        p.append(_panel(x, 420 - h, 250, h, t, col))
+        p.append(_lines(x + 125, 420 - h + 48, l, 13, 24, anchor="middle"))
+    p.append(_box(20, 436, 780, 48, "#38bdf8", [("Safe 8-16; toxic 16-32; lethal 32-64 mg/kg (TPD p339)", "#f8fafc", True), ("AAPD: probably toxic dose 5 mg/kg", "#fcd34d", True)], 13))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch29_nalgonda():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="NALGONDA TECHNIQUE, DOMESTIC (NAWALAKHE 1974; TPD p343)")]
+    p.append('<path d="M70 130 H330 L312 430 H88 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="3"/><path d="M74 176 H326 L314 394 H86 Z" fill="#1d6fa5"/><path d="M86 394 H314 L312 428 H88 Z" fill="#a16207"/>')
+    p.append('<rect x="314" y="370" width="34" height="10" fill="#cbd5e1"/><rect x="340" y="370" width="10" height="24" fill="#cbd5e1"/>')
+    p.append('<text x="200" y="280" fill="#e0f2fe" font-size="15" font-weight="700" text-anchor="middle">Clear water</text><text x="200" y="304" fill="#e0f2fe" font-size="13" text-anchor="middle">20 to 25 L container</text><text x="200" y="416" fill="#fef3c7" font-size="13" font-weight="700" text-anchor="middle">Sludge (flocs)</text>')
+    p.append('<text x="366" y="414" fill="#fcd34d" font-size="12.5" text-anchor="middle">Tap 3-5 cm</text><text x="366" y="430" fill="#fcd34d" font-size="12.5" text-anchor="middle">above base</text>')
+    for i, (t, col) in enumerate([("1. Lime", "#e2e8f0"), ("2. Bleach", "#6ee7b7"), ("3. Alum", "#fcd34d")]):
+        x = 116 + i * 86
+        p.append(f'<text x="{x}" y="74" fill="{col}" font-size="13" font-weight="700" text-anchor="middle">{t}</text>')
+        p.append(_arrow(x, 84, x, 166, col))
+    for i, (t, a, col) in enumerate([("LIME OR SODIUM ALUMINATE", "Hastens settling of the precipitate", "#e2e8f0"), ("BLEACHING POWDER", "Disinfects", "#34d399"), ("ALUM SOLUTION, LAST", "Coagulant that removes fluoride", "#fbbf24"), ("STIR 10 MINUTES", "Flocculation", "#38bdf8"), ("SETTLE 1 HOUR", "Sedimentation", "#a78bfa"), ("TAP OR DECANT", "Do not disturb the sediment", "#f472b6")]):
+        y = 56 + i * 64
+        p.append(_box(440, y, 360, 50, col, [(t, "#f8fafc", True), (a, "#e2e8f0", False)], 13))
+        if i < 5:
+            p.append(_arrow(620, y + 50, 620, y + 63))
+    p.append('<text x="410" y="470" fill="#94a3b8" font-size="13" text-anchor="middle">Target: below 1 mg/L (TOP p270). Modifications: PAC, PAHS, two bucket technique (TPD p344)</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch29_horizon():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="METHODS ON THE HORIZON AND CARIES VACCINE (TOP p274-278)")]
+    for i, (t, col, l) in enumerate([("COMBAT THE ORGANISM", "#f43f5e", ["GTF inhibitors", "Mango leaf, neem, tea", "Controlled release devices", "Replacement therapy", "Vaccine"]), ("STRENGTHEN THE TOOTH", "#38bdf8", ["Polymeric coating", "Two-step fluoride uptake", "ACP gum with fluoride paste", "CO2 laser", "Self assembling peptides"]), ("MODIFY THE DIET", "#34d399", ["Lactitol sweets", "Xylitol gum", "Urea gum: highest pH", "Fluoride gum: second", ""])]):
+        x = 20 + i * 265
+        p.append(_panel(x, 48, 250, 184, t, col))
+        p.append(_lines(x + 125, 100, l, 13, 27, anchor="middle"))
+    p.append(_panel(20, 248, 382, 206, "ACTIVE: PATIENT MAKES THE ANTIBODY", "#fbbf24"))
+    p.append(_lines(211, 298, ["Oral: secretory IgA, safer", "Systemic: IgG by crevicular fluid", "Gingivo-salivary: localized", "Synthetic peptide from GTF", "Cholera toxin subunit, Salmonella", "Liposomes: efficacy doubled in rats"], 13, 25, anchor="middle"))
+    p.append(_panel(418, 248, 382, 206, "PASSIVE: ANTIBODY SUPPLIED, TEMPORARY", "#a78bfa"))
+    p.append(_lines(609, 298, ["Monoclonal to antigen I/II", "Bovine milk and whey: IgG", "Egg yolk: Hamada 1990", "Transgenic plants: cheap, large scale", "Must be applied repeatedly"], 13, 25, anchor="middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "prev_ch29_environment_foods_metabolism" in ch_id:
+        return _svg_ch29_metabolism()
+    if "prev_ch29_history_milestone_studies" in ch_id:
+        return _svg_ch29_history()
+    if "prev_ch29_mechanism_of_action" in ch_id:
+        return _svg_ch29_mechanism()
+    if "prev_ch29_water_school_fluoridation" in ch_id:
+        return _svg_ch29_water()
+    if "prev_ch29_salt_milk_supplements" in ch_id:
+        return _svg_ch29_modes()
+    if "prev_ch29_topical_naf_snf2_apf" in ch_id:
+        return _svg_ch29_topical()
+    if "prev_ch29_varnish_foam_sdf" in ch_id:
+        return _svg_ch29_varnish()
+    if "prev_ch29_self_applied_slow_release" in ch_id:
+        return _svg_ch29_self()
+    if "prev_ch29_toxicity_fluorosis" in ch_id:
+        return _svg_ch29_toxicity()
+    if "prev_ch29_defluoridation_nalgonda" in ch_id:
+        return _svg_ch29_nalgonda()
+    if "prev_ch29_methods_horizon_vaccine" in ch_id:
+        return _svg_ch29_horizon()
     if "prev_ch26_morphology_fissure_caries_history" in ch_id:
         return _svg_ch26_fissures()
     if "prev_ch26_types_properties_products" in ch_id:
@@ -2350,6 +2608,50 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "prev_ch29_environment_foods_metabolism": {
+        "title": "Salary, Savings and Spending",
+        "analogy": "Fluoride is paid into the blood through the stomach. Some is saved in bone and teeth, and the kidney spends the rest within a day."
+    },
+    "prev_ch29_history_milestone_studies": {
+        "title": "A Detective Story",
+        "analogy": "McKay found the stain, Churchill named the suspect and Dean showed how much was a crime and how much was a help."
+    },
+    "prev_ch29_mechanism_of_action": {
+        "title": "Filling a Missing Brick",
+        "analogy": "A wall with missing bricks is weak. Fluoride is a brick that fits the gap exactly, so acid finds it harder to pull the wall down."
+    },
+    "prev_ch29_water_school_fluoridation": {
+        "title": "Salt in the Family Pot",
+        "analogy": "Seasoning the whole pot reaches everyone at the table without asking each one. If people eat more on hot days, you season it more lightly."
+    },
+    "prev_ch29_salt_milk_supplements": {
+        "title": "Different Delivery Vans",
+        "analogy": "The parcel is the same; the van changes. Where there is no water pipe, salt reaches almost every kitchen, while milk reaches only some."
+    },
+    "prev_ch29_topical_naf_snf2_apf": {
+        "title": "Paint That Skins Over",
+        "analogy": "Sodium fluoride is like paint that forms a skin: more paint on top does not soak in. Stannous and acidulated fluoride have to be kept wet."
+    },
+    "prev_ch29_varnish_foam_sdf": {
+        "title": "A Plaster Against a Splash",
+        "analogy": "A rinse is a splash that runs off. Varnish is a plaster that stays and keeps releasing. SDF stops the rot but leaves a black mark."
+    },
+    "prev_ch29_self_applied_slow_release": {
+        "title": "Drip Irrigation",
+        "analogy": "A plant does better with a steady drip than with a bucket once a month. Paste twice a day, or a slow-release device, is the drip."
+    },
+    "prev_ch29_toxicity_fluorosis": {
+        "title": "Dose Makes the Poison",
+        "analogy": "One tablet cures, a full bottle harms. Too much at once is an emergency; a little too much for years marks the teeth and stiffens the bones."
+    },
+    "prev_ch29_defluoridation_nalgonda": {
+        "title": "Clearing Muddy Water",
+        "analogy": "Alum makes fine particles clump and sink. Fluoride is carried down with the clumps, and the clear water on top is safe to draw."
+    },
+    "prev_ch29_methods_horizon_vaccine": {
+        "title": "Guard Dog or Hired Guard",
+        "analogy": "Active immunity trains your own guard dog, which remembers the thief. Passive immunity hires a guard who leaves when the contract ends."
+    },
     "prev_ch26_morphology_fissure_caries_history": {
         "title": "Cracks in a Pavement",
         "analogy": "Dirt collects in the cracks of a pavement, not on the flat stone. A brush sweeps the stone but never reaches the bottom of a narrow crack."
@@ -2685,6 +2987,61 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "prev_ch29_environment_foods_metabolism": [
+        {"q": "Plasma half-life of fluoride?", "a": "4 to 10 hours (TPD p326)."},
+        {"q": "Dental tissue with the most fluoride?", "a": "Cementum, 4500 ppm (TPD p326)."},
+        {"q": "Water with the highest fluoride?", "a": "Lake Nakuru, Kenya, 2800 ppm (TPD p324)."}
+    ],
+    "prev_ch29_history_milestone_studies": [
+        {"q": "Who did the Shoe Leather Survey?", "a": "H Trendley Dean: 1197 sent, 632 replies, 97 localities (TPD p327)."},
+        {"q": "Who measured 13.7 ppm in Bauxite?", "a": "Churchill, 1931 (TPD p327)."},
+        {"q": "First city to fluoridate its water?", "a": "Grand Rapids, 25 January 1945 (TPD p329)."}
+    ],
+    "prev_ch29_mechanism_of_action": [
+        {"q": "What is the void theory?", "a": "Fluoride fills the gap left by a missing hydroxyl and steadies the crystal (TPD p329)."},
+        {"q": "Enzyme inhibited by fluoride?", "a": "Enolase (TPD p329)."},
+        {"q": "Form that enters bacteria?", "a": "HF (TOP p251)."}
+    ],
+    "prev_ch29_water_school_fluoridation": [
+        {"q": "Galagan and Vermillion formula?", "a": "ppm F = 0.34/E; E = -0.038 + 0.0062 x t (TPD p331)."},
+        {"q": "Fluoride level in school water?", "a": "4.5 times normal (TPD p332)."},
+        {"q": "What is the halo effect?", "a": "Benefit carried by drinks bottled in fluoridated areas (TOP p258)."}
+    ],
+    "prev_ch29_salt_milk_supplements": [
+        {"q": "Who introduced salt and milk fluoridation?", "a": "Wespi 1955 and Ziegler 1956 (TPD p332)."},
+        {"q": "Supplement doses below 0.3 ppm?", "a": "0.25, 0.50 and 1.00 mg (TPD p333)."},
+        {"q": "When is no supplement needed?", "a": "Before 6 months, or above 0.6 ppm (TPD p333)."}
+    ],
+    "prev_ch29_topical_naf_snf2_apf": [
+        {"q": "Knutson's technique?", "a": "2 percent NaF, 4 weekly applications at 3, 7, 11 and 13 years (TPD p333)."},
+        {"q": "What is choking off?", "a": "The first CaF2 layer blocks further fluoride (TPD p334)."},
+        {"q": "pH of APF solution?", "a": "3.0 (TPD p335)."}
+    ],
+    "prev_ch29_varnish_foam_sdf": [
+        {"q": "Fluoride in Duraphat and Fluor Protector?", "a": "22,600 and 7000 ppm (TPD p336)."},
+        {"q": "Why no cotton rolls with varnish?", "a": "It sticks to cotton (TPD p337)."},
+        {"q": "Main drawback of SDF?", "a": "Permanent black staining of the lesion (AAPD Guideline, SDF p5)."}
+    ],
+    "prev_ch29_self_applied_slow_release": [
+        {"q": "MFP in toothpaste?", "a": "0.76 percent, 0.1 percent F (TPD p338)."},
+        {"q": "Weekly school rinse?", "a": "0.2 percent NaF, 900 ppm (TOP p267)."},
+        {"q": "Longest-acting device?", "a": "Fluoride glass, up to 2 years (TPD p345)."}
+    ],
+    "prev_ch29_toxicity_fluorosis": [
+        {"q": "Safe, toxic and lethal doses?", "a": "8-16, 16-32, 32-64 mg/kg (TPD p339)."},
+        {"q": "Above 15 mg/kg?", "a": "Hospital, cardiac monitoring, slow 10 percent calcium gluconate (TPD p339)."},
+        {"q": "Dean's score for questionable fluorosis?", "a": "0.5 (TPD p341)."}
+    ],
+    "prev_ch29_defluoridation_nalgonda": [
+        {"q": "Three Nalgonda chemicals?", "a": "Lime, bleaching powder, alum, in order (TPD p343)."},
+        {"q": "Who gave the technique?", "a": "Nawalakhe, 1974 (TPD p343)."},
+        {"q": "What is Defluoron-2?", "a": "Sulphonated coal on the aluminum cycle, 1968 (TPD p343)."}
+    ],
+    "prev_ch29_methods_horizon_vaccine": [
+        {"q": "Main antibody in saliva?", "a": "Secretory IgA (TOP p276)."},
+        {"q": "Drawback of passive immunization?", "a": "Temporary; repeated applications (TOP p277)."},
+        {"q": "Which gum gave the highest plaque pH?", "a": "Urea (TOP p275)."}
+    ],
     "prev_ch26_morphology_fissure_caries_history": [
         {"q": "Define a fissure.", "a": "Deep clefts between adjoining cusps (TPD p280)."},
         {"q": "Commonest fissure type?", "a": "V type, 34 percent (TPD p281)."},

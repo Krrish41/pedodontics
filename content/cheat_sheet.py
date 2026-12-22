@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 26 (Pit and Fissure Sealants); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -33,7 +33,8 @@ CHAPTERS = [
             "ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD p509-517; AAPD p1-3).",
             "Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD p520-522; TOP p214).",
             "Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD p525-533).",
-            "Sealants: Simonsen 1978; Nagano V 34, IK 26, I 19, U 14, inverted Y 7%; Buonocore 1955, Bowen 1965, Nuva-Seal 1971; 37% acid, 30 s primary, 20 s permanent, wash 30, dry 15, re-etch 10; ages 3-4, 6-7, 11-13 (TPD p280-289; TOP p242)."
+            "Sealants: Simonsen 1978; Nagano V 34, IK 26, I 19, U 14, inverted Y 7%; Buonocore 1955, Bowen 1965, Nuva-Seal 1971; 37% acid, 30 s primary, 20 s permanent, wash 30, dry 15, re-etch 10; ages 3-4, 6-7, 11-13 (TPD p280-289; TOP p242).",
+            "Fluorides: 1 ppm; ppm = 0.34/E; school 4.5 times; NaF 2% x 4, SnF2 8% yearly, APF 1.23% twice a year; Duraphat 22,600 ppm; supplements 0.25, 0.50, 1.00 mg; safe 8-16, toxic 16-32, lethal 32-64 mg/kg; act at 5 and 15 mg/kg; Dean 0-4, TF 0-9; Nalgonda 1974 (TPD p331-343)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -91,7 +92,11 @@ CHAPTERS = [
             "Source of papain? (Answer: Carica papaya latex [TPD p531].)",
             "Who introduced acid etching? (Answer: Buonocore, 1955 [TPD p281].)",
             "Etching time, primary and permanent? (Answer: 30 and 20 seconds [TPD p287].)",
-            "Most caries-prone fissure? (Answer: Inverted Y [TPD p294].)"
+            "Most caries-prone fissure? (Answer: Inverted Y [TPD p294].)",
+            "What is the choking off effect? (Answer: The first CaF2 layer blocks further fluoride uptake [TPD p334].)",
+            "Fluoride level in school water? (Answer: 4.5 times normal [TPD p332].)",
+            "Lethal dose of fluoride? (Answer: 32 to 64 mg/kg [TPD p339].)",
+            "Three chemicals of the Nalgonda technique? (Answer: Lime, bleaching powder, alum [TPD p343].)"
         ],
         "sections": [
             {
@@ -367,6 +372,28 @@ CHAPTERS = [
 | **Cost** | Simonsen 1987 | Restoring unsealed surfaces | 1.64 times in 10 years |
 | **Estrogenicity** | Olea 1996 | BPA; no concrete evidence | TPD p290 |
 | **Guideline** | AAPD/ADA 2016 | Seal sound and noncavitated molars | 76 percent less caries |"""
+            },
+            {
+                "title": "18. Master Matrix: Fluorides (Chapter 29)",
+                "content": """| Item | Author (year) | Key point | Key numbers |
+| :--- | :--- | :--- | :--- |
+| **Metabolism** | TPD p326 | Stomach, passive diffusion; kidney excretes | Half-life 4-10 h; 40-60 percent in 24 h |
+| **Mottled enamel** | McKay 1901; Churchill 1931 | Colorado stains; Bauxite water | 13.7 ppm |
+| **Shoe Leather Survey** | Dean 1934 | Pitting at 4 ppm or more | 1197, 632, 97 |
+| **First fluoridation** | Grand Rapids 1945 | Control Muskegon | DMF 12.48 to 6.22 |
+| **Optimum level** | USPH 1986; WHO 1994; US 2015 | Falls in hot climates | 0.7-1.2; 0.5-1.0; 0.7 ppm |
+| **Formula** | Galagan, Vermillion 1957 | ppm = 0.34/E | E = -0.038 + 0.0062 x t |
+| **Salt, milk** | Wespi 1955; Ziegler 1956 | Salt viable in India, milk not | 200-350 mgF/kg; 0.625 mg in 250 mL |
+| **Supplements** | TPD p333 | None before 6 months or above 0.6 ppm | 0.25, 0.50, 1.00 mg |
+| **NaF** | Knutson, Feldman 1948 | Choking off | 2 percent; 3, 7, 11, 13 years |
+| **SnF2** | Dudding, Muhler 1957 | Fresh mix, stains | 8 percent, yearly |
+| **APF** | Brudevold 1963 | DCPD | 1.23 percent F, twice a year |
+| **Varnish** | Schmidt 1964 | Lower arch first, no cotton rolls | 22,600 and 7000 ppm |
+| **SDF** | AAPD 2017 | Arrests cavitated primary lesions, stains black | 38 percent; 68 percent arrested |
+| **Toxicity** | TPD p339 | Milk, vomiting, calcium gluconate | 8-16, 16-32, 32-64 mg/kg |
+| **Indices** | Dean 1934; TF; FDI 1989 | Grade enamel, not stain | 0-4; 0-9; 1-5 |
+| **Skeletal fluorosis** | Teotia | Marble white bone | Over 4 mild, over 8 ppm severe |
+| **Nalgonda** | Nawalakhe 1974 | Lime, bleaching powder, alum | Stir 10 min, settle 1 h |"""
             }
         ]
     }

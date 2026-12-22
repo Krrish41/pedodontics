@@ -2,6 +2,105 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "prev_ch29_environment_foods_metabolism": {
+        "title": "Fluoride Belt Explorer: India (TPD p325)",
+        "types": [
+            {"name": "70 to 100 Percent", "badge": "Most Affected", "hemodynamics": "3 States", "summary": "Rajasthan, Gujarat and Andhra Pradesh."},
+            {"name": "40 to 70 Percent", "badge": "Widely Affected", "hemodynamics": "North, Center, South", "summary": "Haryana reaches 48.0 ppm and Punjab 42.5 ppm."},
+            {"name": "1 to 40 Percent", "badge": "Less Affected", "hemodynamics": "4 States", "summary": "Jammu and Kashmir, West Bengal, Orissa and Kerala."}
+        ]
+    },
+    "prev_ch29_history_milestone_studies": {
+        "title": "Milestone Study Explorer (TOP p249)",
+        "types": [
+            {"name": "Grand Rapids-Muskegon", "badge": "USA", "hemodynamics": "DMF 12.48 to 6.22", "summary": "First study: proved cause and effect."},
+            {"name": "Newburgh-Kingston", "badge": "USA", "hemodynamics": "23.5 to 13.9 Percent", "summary": "Ten-year study."},
+            {"name": "Brantford", "badge": "Canada", "hemodynamics": "50 Percent Less", "summary": "Seventeen years; Stratford had natural 1.3 ppm."},
+            {"name": "Tiel-Culemborg", "badge": "Netherlands", "hemodynamics": "88 and 43 Percent", "summary": "Smooth surfaces gained more than fissures."},
+            {"name": "Hastings", "badge": "New Zealand", "hemodynamics": "DMF 5.48 to 2.46", "summary": "Approximal 69 percent, occlusal 49 percent less."}
+        ]
+    },
+    "prev_ch29_mechanism_of_action": {
+        "title": "Mechanism Explorer (TPD p329)",
+        "types": [
+            {"name": "Acts on the Crystal", "badge": "Tooth", "hemodynamics": "Less Soluble", "summary": "Improved crystallinity, void theory and fluorapatite formation."},
+            {"name": "Acts on Bacteria", "badge": "Plaque", "hemodynamics": "Less Acid", "summary": "Enolase inhibition, thiol oxidation by SnF2, less glucose uptake above 2 ppm."},
+            {"name": "Acts on the Surface", "badge": "Pellicle", "hemodynamics": "Less Adhesion", "summary": "Lower free surface energy and desorption of acidic protein."},
+            {"name": "Acts on Tooth Shape", "badge": "Pre-eruptive", "hemodynamics": "Self-Cleansing", "summary": "Rounded cusps and shallow fissures."}
+        ]
+    },
+    "prev_ch29_water_school_fluoridation": {
+        "title": "Fluoridation Equipment Explorer (TPD p331)",
+        "types": [
+            {"name": "Saturator", "badge": "4 Percent NaF", "hemodynamics": "Below 3.8 Million L/day", "summary": "Solution injected by a pump; the gravel bed needs cleaning."},
+            {"name": "Dry Feeder", "badge": "Powder", "hemodynamics": "3.8 to 19 Million L/day", "summary": "Powder goes into a dissolving basin; pipes may block."},
+            {"name": "Solution Feeder", "badge": "Hydrofluosilicic Acid", "hemodynamics": "Above 7.6 Million L/day", "summary": "Volumetric pump; built in acid-resistant plastic."}
+        ]
+    },
+    "prev_ch29_salt_milk_supplements": {
+        "title": "Supplement Dose Explorer, Water Below 0.3 ppm (TPD p333)",
+        "types": [
+            {"name": "Birth to 6 Months", "badge": "None", "hemodynamics": "0 mg", "summary": "No supplement at any water level."},
+            {"name": "6 Months to 3 Years", "badge": "Drops", "hemodynamics": "0.25 mg", "summary": "None if water has 0.3 ppm or more."},
+            {"name": "3 to 6 Years", "badge": "Half Milligram", "hemodynamics": "0.50 mg", "summary": "0.25 mg at 0.3 to 0.6 ppm."},
+            {"name": "6 to 16 Years", "badge": "Full Dose", "hemodynamics": "1.00 mg", "summary": "0.50 mg at 0.3 to 0.6 ppm."}
+        ]
+    },
+    "prev_ch29_topical_naf_snf2_apf": {
+        "title": "Topical Agent Explorer (TPD p333-336)",
+        "types": [
+            {"name": "Sodium Fluoride", "badge": "2 Percent", "hemodynamics": "4 Weekly Visits", "summary": "Neutral, stable, no stain; choking off effect."},
+            {"name": "Stannous Fluoride", "badge": "8 Percent", "hemodynamics": "Once a Year", "summary": "Fresh mix; metallic taste; stains teeth."},
+            {"name": "APF", "badge": "1.23 Percent F", "hemodynamics": "Twice a Year", "summary": "Forms DCPD, then fluorapatite; solution or gel."},
+            {"name": "Amine Fluoride", "badge": "Muhlemann 1945", "hemodynamics": "Surface Active", "summary": "Organic part adds physicochemical protection."}
+        ]
+    },
+    "prev_ch29_varnish_foam_sdf": {
+        "title": "Varnish, Foam and SDF Explorer",
+        "types": [
+            {"name": "Duraphat", "badge": "22,600 ppm", "hemodynamics": "Sodium Fluoride", "summary": "Most effective varnish (TPD p336, p346)."},
+            {"name": "Fluor Protector", "badge": "7000 ppm", "hemodynamics": "Difluorosilane", "summary": "Twice the deposit, less caries inhibition (TPD p337)."},
+            {"name": "Foam", "badge": "9200 ppm", "hemodynamics": "pH 4.5", "summary": "Light and flows well, but poor retention (TOP p265)."},
+            {"name": "SDF", "badge": "38 Percent", "hemodynamics": "44,800 ppm", "summary": "Arrests cavitated lesions; stains them black (AAPD Guideline)."}
+        ]
+    },
+    "prev_ch29_self_applied_slow_release": {
+        "title": "Slow-Release Device Explorer (TPD p344-346)",
+        "types": [
+            {"name": "Copolymer Membrane", "badge": "Cowsar 1976", "hemodynamics": "Up to 180 Days", "summary": "HEMA/MMA core and membrane, 0.02 to 1.0 mg F a day."},
+            {"name": "Fluoride Glass", "badge": "Leeds", "hemodynamics": "Up to 2 Years", "summary": "Dome, then kidney, then disk in a plastic bracket."},
+            {"name": "HA-Eudragit RS100", "badge": "Newest", "hemodynamics": "At Least 1 Month", "summary": "18 mg NaF, 0.15 mg F a day."}
+        ]
+    },
+    "prev_ch29_toxicity_fluorosis": {
+        "title": "Dean's Index Explorer (TPD p341)",
+        "types": [
+            {"name": "Questionable", "badge": "0.5", "hemodynamics": "Few Flecks", "summary": "A few white flecks to occasional white spots."},
+            {"name": "Very Mild", "badge": "1", "hemodynamics": "Up to 25 Percent", "summary": "Small, opaque, paper white areas."},
+            {"name": "Mild", "badge": "2", "hemodynamics": "25 to 50 Percent", "summary": "More extensive white opacity."},
+            {"name": "Moderate", "badge": "3", "hemodynamics": "All Surfaces", "summary": "All surfaces affected, with attrition; brown stain in TOP."},
+            {"name": "Severe", "badge": "4", "hemodynamics": "Form Changed", "summary": "Marked hypoplasia, pitting and brown stains."}
+        ]
+    },
+    "prev_ch29_defluoridation_nalgonda": {
+        "title": "Defluoridation Method Explorer (TPD p342-343)",
+        "types": [
+            {"name": "Adsorption", "badge": "Activated Alumina", "hemodynamics": "Bone Char, Brick", "summary": "Fluoride is held on the surface of the agent."},
+            {"name": "Ion Exchange", "badge": "Defluoron-2", "hemodynamics": "Resins", "summary": "Sulphonated coal on the aluminum cycle, 1968."},
+            {"name": "Precipitation", "badge": "Alum and Lime", "hemodynamics": "Coagulants", "summary": "Fluoride leaves as an insoluble salt."},
+            {"name": "Reverse Osmosis", "badge": "Membrane", "hemodynamics": "45 to 90 Percent", "summary": "Removal rises as pH goes from 5.5 to 7."},
+            {"name": "Electrolysis", "badge": "Aluminum Electrode", "hemodynamics": "No Chemicals", "summary": "Little sludge, small floor space."}
+        ]
+    },
+    "prev_ch29_methods_horizon_vaccine": {
+        "title": "Passive Immunization Explorer (TOP p277-278)",
+        "types": [
+            {"name": "Monoclonal Antibody", "badge": "Antigen I/II", "hemodynamics": "Topical", "summary": "Marked fall in implanted S. mutans."},
+            {"name": "Bovine Milk and Whey", "badge": "IgG", "hemodynamics": "Diet or Rinse", "summary": "From cows immunized with whole streptococci."},
+            {"name": "Egg Yolk", "badge": "Hamada 1990", "hemodynamics": "Anti-GTF", "summary": "Caries reduction found."},
+            {"name": "Transgenic Plants", "badge": "Latest", "hemodynamics": "Large Scale", "summary": "Cheap; antibody can be adapted to humans."}
+        ]
+    },
     "prev_ch26_morphology_fissure_caries_history": {
         "title": "Fissure Type Explorer (TPD p281-282; TOP p241)",
         "types": [
@@ -922,6 +1021,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch29_snowcap",
+        "title": "White Tips and Fine Lines",
+        "clue": "A child from an endemic village has fine white lines along the perikymata, best seen when dried, and opaque white cusp tips.",
+        "diagnosis": "Early dental fluorosis with the snow cap phenomenon.",
+        "viva_pearl": "Grade by enamel change and not by brown color, which is posteruptive (TPD p340-341)."
+    },
+    {
+        "id": "spot_ch29_black",
+        "title": "A Hard Black Cavity",
+        "clue": "Cavities in the primary incisors of a three-year-old were dabbed with a clear liquid from a plastic dish. At recall they are black and hard.",
+        "diagnosis": "Caries arrested with 38 percent silver diamine fluoride.",
+        "viva_pearl": "Take consent for staining; do not use in silver allergy (AAPD Guideline, SDF p5, p8)."
+    },
+    {
+        "id": "spot_ch29_bucket",
+        "title": "A Bucket with a Raised Tap",
+        "clue": "A 25 L bucket has a tap 4 cm above its base. Lime, bleaching powder and alum are added, stirred for 10 minutes and left for 1 hour.",
+        "diagnosis": "Nalgonda technique of defluoridation.",
+        "viva_pearl": "Lime settles, bleach disinfects, alum coagulates (TPD p343)."
+    },
+    {
         "id": "spot_ch26_frosted",
         "title": "Frosted White Enamel",
         "clue": "A first permanent molar under rubber dam was rinsed for 30 seconds and dried for 15. The occlusal surface now looks frosted white.",
@@ -1225,6 +1345,26 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_naf_snf2",
+        "title": "Sodium versus Stannous Fluoride (TPD p333-335)",
+        "table": [
+            ["Strength", "NaF: 2 percent, pH 7", "SnF2: 8 percent, pH 2.1-2.3"],
+            ["Visits", "NaF: 4 weekly at 3, 7, 11, 13 years", "SnF2: once a year"],
+            ["Stability", "NaF: stable in plastic", "SnF2: mix fresh"],
+            ["Stain", "NaF: none", "SnF2: teeth and margins"]
+        ]
+    },
+    {
+        "id": "comp_duraphat_fluorprotector",
+        "title": "Duraphat versus Fluor Protector (TPD p336-337)",
+        "table": [
+            ["Compound", "Duraphat: sodium fluoride", "Fluor Protector: difluorosilane"],
+            ["Fluoride", "Duraphat: 22,600 ppm", "Fluor Protector: 7000 ppm"],
+            ["Deposit in enamel", "Duraphat: less", "Fluor Protector: twice as much"],
+            ["Caries inhibition", "Duraphat: greater", "Fluor Protector: far less"]
+        ]
+    },
     {
         "id": "comp_filled_unfilled_sealant",
         "title": "Unfilled versus Filled Sealant (TPD p284, p289)",
