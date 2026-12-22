@@ -2601,8 +2601,172 @@ def _svg_ch25_visit():
     return "".join(p)
 
 
+def _svg_ch27_plaque():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="PLAQUE BY SITE AND METHODS OF CONTROL (TPD p296-297)")]
+    p.append(_panel(20, 48, 400, 374, "WHERE PLAQUE SITS", "#f43f5e"))
+    p.append('<rect x="36" y="250" width="150" height="150" fill="#fb7185"/><path d="M186 400 V250 C186 226 164 214 150 236 L128 250 Z" fill="#fb7185"/><rect x="36" y="318" width="136" height="82" fill="#94a3b8"/>')
+    p.append('<path d="M200 90 C260 84 300 100 300 150 V232 H196 C186 190 184 120 200 90 Z" fill="#f8fafc"/><path d="M196 232 H300 V400 H208 C200 340 198 280 196 232 Z" fill="#fde68a"/>')
+    p.append('<path d="M190 130 C184 160 185 180 189 206" stroke="#34d399" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M190 214 L193 232" stroke="#fbbf24" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M197 246 L201 300" stroke="#a78bfa" stroke-width="7" fill="none" stroke-linecap="round"/>')
+    for x, y, a, b, col, tx, ty in [(312, 130, "Supragingival", "calculus", "#34d399", 190, 160), (312, 206, "Marginal", "gingivitis", "#fbbf24", 192, 222), (312, 282, "Subgingival", "calculus, tissue loss", "#a78bfa", 199, 276)]:
+        p.append(f'<path d="M{x - 4} {y} L{tx} {ty}" stroke="{col}" stroke-width="1.8" stroke-dasharray="5 3"/><text x="{x}" y="{y}" fill="{col}" font-size="13.5" font-weight="700">{a}</text><text x="{x}" y="{y + 18}" fill="#e2e8f0" font-size="12">{b}</text>')
+    p.append(_panel(436, 48, 176, 200, "MECHANICAL", "#38bdf8"))
+    p.append(_lines(524, 100, ["Dentifrice", "Toothbrush", "Dental floss", "Oral irrigation", "Interdental aids"], 13.5, 29, anchor="middle"))
+    p.append(_panel(624, 48, 176, 200, "CHEMICAL", "#a78bfa"))
+    p.append(_lines(712, 100, ["Mouthwash", "Chlorhexidine", "Other compounds"], 13.5, 29, anchor="middle"))
+    p.append(_panel(436, 264, 364, 158, "TWO-TONE SOLUTION (BLOCK 1975)", "#fbbf24"))
+    p.append('<rect x="456" y="306" width="150" height="46" rx="8" fill="#2563eb"/><text x="531" y="334" fill="#ffffff" font-size="14" font-weight="700" text-anchor="middle">OLD, THICK: blue</text><rect x="630" y="306" width="150" height="46" rx="8" fill="#be123c"/><text x="705" y="334" fill="#ffffff" font-size="14" font-weight="700" text-anchor="middle">NEW, THIN: red</text>')
+    p.append('<text x="618" y="380" fill="#e2e8f0" font-size="13" text-anchor="middle">FD and C green no. 3 with red no. 3</text><text x="618" y="404" fill="#cbd5e1" font-size="12.5" text-anchor="middle">Easlick: Bismark brown. Skinner: iodine.</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch27_tube():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="INSIDE THE TOOTHPASTE TUBE (TPD p298, p314-315)")]
+    d = [("Abrasive", "20-40%", "calcium carbonate", "cleans, polishes", "#f43f5e", 170), ("Humectant", "20-40%", "glycerin, sorbitol", "keeps moist", "#38bdf8", 170), ("Water", "20-40%", "transport", "medium", "#60a5fa", 150), ("Flavor", "1-15%", "peppermint", "masks taste", "#34d399", 116)]
+    x = 24
+    for n, pc, e, u, col, w in d:
+        p.append(f'<rect x="{x}" y="60" width="{w}" height="120" fill="{col}"/><text x="{x + w / 2}" y="92" fill="#0b1329" font-size="15" font-weight="700" text-anchor="middle">{n}</text><text x="{x + w / 2}" y="114" fill="#0b1329" font-size="14" font-weight="700" text-anchor="middle">{pc}</text><text x="{x + w / 2}" y="138" fill="#0b1329" font-size="12.5" text-anchor="middle">{e}</text><text x="{x + w / 2}" y="158" fill="#0b1329" font-size="12.5" text-anchor="middle">{u}</text>')
+        x += w + 2
+    p.append(f'<path d="M{x} 60 L{x + 58} 94 V146 L{x} 180 Z" fill="#fbbf24"/><rect x="{x + 60}" y="90" width="60" height="60" rx="6" fill="#e2e8f0"/><text x="{x + 90}" y="125" fill="#0b1329" font-size="13" font-weight="700" text-anchor="middle">CAP</text>')
+    sm = [("Detergent 1.2%", "sodium lauryl sulphate"), ("Binder 1-2%", "alginates, silica"), ("Sweetener 2-3%", "sorbitol, glycerin"), ("Fluoride 1-2%", "therapeutic agent"), ("Color 2-3%", "attractiveness")]
+    p.append('<text x="410" y="206" fill="#fbbf24" font-size="13" font-weight="700" text-anchor="middle">Small parts (yellow shoulder); preservatives also present</text>')
+    for i, (a, b) in enumerate(sm):
+        p.append(_box(20 + i * 157, 218, 149, 58, "#fbbf24", [(a, "#fde68a", True), (b, "#e2e8f0", False)], 12.5))
+    for i, (a, b, c, col, r) in enumerate([("INFANT", "No paste", "cloth or gauze", "#f43f5e", 0), ("PRESCHOOL", "Pea-sized", "parent dispenses", "#fbbf24", 11), ("SCHOOL AGE", "Fluoride paste", "at each brushing", "#34d399", 18)]):
+        x = 20 + i * 263
+        p.append(_panel(x, 296, 254, 116, a, col))
+        p.append(f'<rect x="{x + 18}" y="362" width="66" height="14" rx="3" fill="#cbd5e1"/><rect x="{x + 22}" y="348" width="40" height="14" fill="#64748b"/>')
+        if r:
+            p.append(f'<ellipse cx="{x + 42}" cy="{346 - r / 3}" rx="{r}" ry="{r / 2}" fill="#6ee7b7"/>')
+        p.append(f'<text x="{x + 170}" y="354" fill="#f8fafc" font-size="14.5" font-weight="700" text-anchor="middle">{b}</text><text x="{x + 170}" y="378" fill="#cbd5e1" font-size="13" text-anchor="middle">{c}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch27_brush():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="TOOTHBRUSH: PARTS, ADA VALUES, SIZE AND HISTORY (TPD p299-301)")]
+    p.append('<rect x="40" y="112" width="190" height="24" rx="10" fill="#38bdf8"/><path d="M228 116 C270 116 290 122 330 122 V132 C290 132 270 134 228 134 Z" fill="#60a5fa"/><path d="M328 114 H740 C764 114 764 142 740 142 H328 Z" fill="#a78bfa"/>')
+    for i in range(10):
+        p.append(f'<rect x="{50 + i * 17}" y="70" width="11" height="42" rx="2" fill="#f8fafc"/>')
+    for x, w, t in [(40, 188, "HEAD: tufts of bristles"), (232, 94, "SHANK"), (332, 424, "HANDLE")]:
+        p.append(f'<path d="M{x} 152 V160 H{x + w} V152" stroke="#fcd34d" stroke-width="2" fill="none"/><text x="{x + w / 2}" y="180" fill="#fcd34d" font-size="13.5" font-weight="700" text-anchor="middle">{t}</text>')
+    p.append(_panel(20, 200, 380, 168, "ADA SPECIFICATIONS", "#38bdf8"))
+    for i, (a, b) in enumerate([("Length", "1-1.25 inch"), ("Width", "5/16-3/8 inch"), ("Rows; tufts per row", "2-4; 5-12"), ("Bristles per tuft", "80-85"), ("Soft; hard bristle", "0.007; 0.014 inch")]):
+        p.append(f'<text x="38" y="{250 + i * 25}" fill="#cbd5e1" font-size="13.5">{a}</text><text x="384" y="{250 + i * 25}" fill="#f8fafc" font-size="13.5" font-weight="700" text-anchor="end">{b}</text>')
+    p.append(_panel(416, 200, 384, 168, "HEAD SIZE BY AGE", "#34d399"))
+    for i, (a, mm) in enumerate([("0-2 yr", 15), ("2-6 yr", 19), ("6-12 yr", 22), ("Over 12", 25)]):
+        x = 466 + i * 94
+        p.append(f'<circle cx="{x}" cy="282" r="{mm * 1.6:.0f}" fill="#34d399"/><text x="{x}" y="287" fill="#0b1329" font-size="13.5" font-weight="700" text-anchor="middle">{mm} mm</text><text x="{x}" y="350" fill="#e2e8f0" font-size="13" text-anchor="middle">{a}</text>')
+    p.append('<path d="M50 418 H770" stroke="#94a3b8" stroke-width="3"/>')
+    for i, (y, t) in enumerate([("1780", "Addis"), ("1857", "Wadsworth patent"), ("1938", "DuPont nylon"), ("1954", "Woog electric"), ("1980", "Reach"), ("1987", "Interplak")]):
+        x = 80 + i * 132
+        p.append(f'<circle cx="{x}" cy="418" r="8" fill="#fb7185"/><text x="{x}" y="402" fill="#fda4af" font-size="14" font-weight="700" text-anchor="middle">{y}</text><text x="{x}" y="446" fill="#e2e8f0" font-size="13" text-anchor="middle">{t}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch27_techniques():
+    p = [_SVG_OPEN.format(w=820, h=600), _TITLE.format(x=410, t="TOOTHBRUSHING TECHNIQUES AND JENKINS CONCEPT (TPD p302, p306)")]
+    d = [("SCRUB", "Horizontal; back and forth", "Small children", 0, "h", "#34d399"), ("BASS", "45 degrees into sulcus", "Older children", 45, "v", "#34d399"), ("CHARTERS", "45 degrees coronal; circles", "Hard; interproximal", -45, "c", "#38bdf8"), ("FONES", "Perpendicular; teeth closed", "Rotary; may traumatize", 0, "c", "#fbbf24"), ("ROLL", "Apical, then roll over tooth", "Sulcus not cleaned", 70, "r", "#fbbf24"), ("STILLMAN'S", "Oblique, ends stationary", "Best stimulation", 60, "v", "#38bdf8")]
+    for i, (n, a, b, ang, mo, col) in enumerate(d):
+        x, y = 20 + (i % 3) * 263, 48 + (i // 3) * 190
+        p.append(_panel(x, y, 254, 180, n, col))
+        cx, cy = x + 98, y + 96
+        p.append(f'<path d="M{cx - 60} {y + 36} C{cx - 20} {y + 32} {cx} {y + 46} {cx} {y + 70} V{y + 98} H{cx - 60} Z" fill="#f8fafc"/><path d="M{cx - 60} {y + 98} H{cx} V{y + 134} H{cx - 60} Z" fill="#fde68a"/><path d="M{cx + 2} {y + 134} V{y + 106} C{cx + 4} {y + 88} {cx + 26} {y + 96} {cx + 30} {y + 134} Z" fill="#fb7185"/>')
+        ty = y + (96 if n in ("SCRUB", "BASS", "STILLMAN'S", "ROLL") else (84 if n == "CHARTERS" else 76))
+        tx = cx + 4
+        p.append(f'<g transform="rotate({-ang if ang else 0} {tx} {ty})">' + "".join(f'<line x1="{tx}" y1="{ty - 9 + k * 4.5}" x2="{tx + 40}" y2="{ty - 9 + k * 4.5}" stroke="#38bdf8" stroke-width="2.4"/>' for k in range(5)) + f'<rect x="{tx + 40}" y="{ty - 14}" width="11" height="28" rx="4" fill="#a78bfa"/></g>')
+        ax, ay = x + 206, y + 84
+        if mo == "h":
+            p.append(_arrow(ax, ay, ax + 34, ay, "#fcd34d") + _arrow(ax, ay, ax - 28, ay, "#fcd34d"))
+        elif mo == "v":
+            p.append(f'<path d="M{ax - 14} {ay} l6 -9 l7 18 l7 -18 l7 18 l6 -9" stroke="#fcd34d" stroke-width="2.6" fill="none"/>')
+        elif mo == "c":
+            p.append(f'<circle cx="{ax + 4}" cy="{ay}" r="14" fill="none" stroke="#fcd34d" stroke-width="2.6"/><path d="M{ax + 18} {ay + 7} l-7 -8 h13 Z" fill="#fcd34d"/>')
+        else:
+            p.append(f'<path d="M{ax - 6} {ay + 22} C{ax + 26} {ay + 14} {ax + 26} {ay - 16} {ax - 2} {ay - 22}" stroke="#fcd34d" stroke-width="2.6" fill="none"/><path d="M{ax - 10} {ay - 24} l11 -6 l-1 13 Z" fill="#fcd34d"/>')
+        p.append(f'<text x="{x + 127}" y="{y + 154}" fill="#e2e8f0" font-size="12.5" text-anchor="middle">{a}</text><text x="{x + 127}" y="{y + 172}" fill="{col}" font-size="12.5" font-weight="700" text-anchor="middle">{b}</text>')
+    p.append(_panel(20, 430, 780, 156, "JENKINS: BRUSH BEFORE THE MEAL", "#f43f5e"))
+    p.append('<path d="M70 466 V566 H470" stroke="#94a3b8" stroke-width="2" fill="none"/><path d="M70 530 H470" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 4"/>')
+    p.append('<path d="M70 478 H120 L170 488 L230 480 H470" stroke="#34d399" stroke-width="3" fill="none"/><path d="M70 480 H120 L180 552 H230 L290 530 L450 478" stroke="#f43f5e" stroke-width="3" fill="none"/>')
+    p.append('<text x="30" y="484" fill="#cbd5e1" font-size="12">pH 7</text><text x="30" y="556" fill="#cbd5e1" font-size="12">pH 5</text><text x="476" y="534" fill="#7dd3fc" font-size="12.5">enamel dissolves below</text>')
+    p.append('<text x="500" y="476" fill="#6ee7b7" font-size="13" font-weight="700">Brushed before sugar: small dip</text><text x="500" y="500" fill="#fda4af" font-size="13" font-weight="700">Not brushed before: deep fall</text><text x="476" y="566" fill="#cbd5e1" font-size="12.5">Saliva left in place remineralizes</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch27_floss():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="FLOSSING AND INTERDENTAL AIDS (TPD p306-311)")]
+    p.append(_panel(20, 48, 360, 270, "FLOSS IN A C-SHAPE", "#38bdf8"))
+    p.append('<path d="M40 250 C60 200 90 214 100 250 C130 210 160 200 196 236 C230 200 270 210 296 250 C310 214 340 206 360 250 V304 H40 Z" fill="#fb7185"/>')
+    p.append('<path d="M70 96 C110 84 180 90 192 120 C200 150 186 220 172 262 H104 C80 220 58 130 70 96 Z" fill="#f8fafc"/><path d="M322 96 C282 84 212 90 200 120 C192 150 206 220 222 262 H290 C314 220 334 130 322 96 Z" fill="#f8fafc"/>')
+    p.append('<path d="M196 232 L176 262 H218 Z" fill="#fb7185"/>')
+    p.append('<path d="M120 246 C150 262 178 252 190 206 C196 178 196 150 196 78" stroke="#fbbf24" stroke-width="4.5" fill="none"/>')
+    p.append(_arrow(214, 240, 214, 190, "#34d399"))
+    p.append('<text x="200" y="280" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">2 to 3 mm below papilla tip</text><text x="200" y="297" fill="#ffffff" font-size="13" text-anchor="middle">slide up and down; never snap</text>')
+    p.append(_panel(396, 48, 404, 270, "WHICH AID?", "#34d399"))
+    for i, (a, b, col) in enumerate([("Floss", "tight contact, normal papilla", "#fbbf24"), ("Interproximal brush", "wide space, concave surface", "#34d399"), ("End-tufted brush", "gumline, crowns, crowding, braces", "#38bdf8"), ("Wooden tip", "embrasure, facial side only", "#fb923c"), ("Irrigation", "appliances, fixed prostheses", "#a78bfa")]):
+        y = 84 + i * 45
+        p.append(f'<rect x="410" y="{y}" width="376" height="38" rx="7" fill="#13223e" stroke="{col}" stroke-width="1.6"/><text x="422" y="{y + 24}" fill="{col}" font-size="13.5" font-weight="700">{a}</text><text x="774" y="{y + 24}" fill="#e2e8f0" font-size="12.5" text-anchor="end">{b}</text>')
+    p.append(_panel(20, 334, 780, 120, "INTERPROXIMAL BRUSH SIZE AND WIRE IN MM (ISO 16409:2006)", "#f472b6"))
+    for i, (n, s, w, col, tc) in enumerate([("Pink", "0", "0.4", "#f472b6", "#0b1329"), ("Orange", "1", "0.45", "#fb923c", "#0b1329"), ("Red", "2", "0.5", "#dc2626", "#ffffff"), ("Blue", "3", "0.6", "#2563eb", "#ffffff"), ("Yellow", "4", "0.7", "#facc15", "#0b1329"), ("Green", "5", "0.8", "#16a34a", "#ffffff"), ("Purple", "6", "1.1", "#7c3aed", "#ffffff"), ("Gray", "7", "1.3", "#94a3b8", "#0b1329"), ("Black", "7", "1.5", "#000000", "#ffffff")]):
+        x = 34 + i * 84
+        p.append(f'<rect x="{x}" y="368" width="76" height="46" rx="7" fill="{col}" stroke="#cbd5e1"/><text x="{x + 38}" y="397" fill="{tc}" font-size="17" font-weight="700" text-anchor="middle">{s}</text><text x="{x + 38}" y="436" fill="#e2e8f0" font-size="12.5" text-anchor="middle">{n} {w}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch27_chx():
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="HOW CHLORHEXIDINE WORKS (TPD p312)")]
+    p.append(_panel(20, 48, 470, 300, "ACTION ON THE BACTERIAL CELL", "#38bdf8"))
+    p.append('<ellipse cx="290" cy="212" rx="170" ry="104" fill="#13223e" stroke="#34d399" stroke-width="8"/><ellipse cx="290" cy="212" rx="148" ry="84" fill="none" stroke="#fbbf24" stroke-width="4" stroke-dasharray="40 10"/>')
+    for x, y in [(290, 112), (400, 136), (454, 212), (400, 292), (290, 316), (180, 292)]:
+        p.append(f'<text x="{x}" y="{y + 1}" fill="#ffffff" font-size="20" font-weight="700" text-anchor="middle">-</text>')
+    for x, y, tx, ty in [(58, 140, 138, 172), (58, 212, 118, 212), (58, 284, 138, 254)]:
+        p.append(f'<circle cx="{x}" cy="{y}" r="17" fill="#f43f5e"/><text x="{x}" y="{y + 7}" fill="#ffffff" font-size="20" font-weight="700" text-anchor="middle">+</text>' + _arrow(x + 19, y, tx, ty, "#fda4af"))
+    p.append('<text x="290" y="180" fill="#fcd34d" font-size="13.5" font-weight="700" text-anchor="middle">Inner membrane: binds phospholipids</text><text x="290" y="202" fill="#e2e8f0" font-size="13" text-anchor="middle">becomes more permeable</text>')
+    for x in (240, 290, 340):
+        p.append(f'<circle cx="{x}" cy="240" r="13" fill="#a78bfa"/><text x="{x}" y="245" fill="#0b1329" font-size="12.5" font-weight="700" text-anchor="middle">K+</text>')
+    p.append(_arrow(340, 254, 378, 330, "#a78bfa"))
+    p.append('<text x="392" y="336" fill="#c4b5fd" font-size="13" font-weight="700">K+ leaks out</text><text x="36" y="332" fill="#fda4af" font-size="13">Cationic drug</text>')
+    p.append(_panel(506, 48, 294, 300, "STOPS PLAQUE IN THREE WAYS", "#34d399"))
+    for i, (a, b, c) in enumerate([("1. Pellicle", "blocks acidic groups on", "salivary glycoprotein"), ("2. Adsorption", "binds the bacterial surface", "in sublethal amounts"), ("3. Formation", "precipitates agglutination", "factors, displaces calcium")]):
+        y = 104 + i * 82
+        p.append(f'<text x="522" y="{y}" fill="#6ee7b7" font-size="14.5" font-weight="700">{a}</text><text x="522" y="{y + 21}" fill="#e2e8f0" font-size="13.5">{b}</text><text x="522" y="{y + 40}" fill="#e2e8f0" font-size="13.5">{c}</text>')
+    p.append(_panel(20, 362, 780, 84, "SUBSTANTIVITY AFTER ONE RINSE", "#fbbf24"))
+    p.append('<rect x="36" y="398" width="230" height="32" rx="6" fill="#fbbf24"/><text x="151" y="419" fill="#0b1329" font-size="13.5" font-weight="700" text-anchor="middle">Saliva: up to 5 hours</text><rect x="276" y="398" width="508" height="32" rx="6" fill="#34d399"/><text x="530" y="419" fill="#0b1329" font-size="13.5" font-weight="700" text-anchor="middle">Oral surfaces: over 12 hours</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch27_ages():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="HANDING OVER THE BRUSH (TPD p314-315)")]
+    p.append('<path d="M20 60 H800 V110 L20 250 Z" fill="#be123c" opacity="0.85"/><path d="M20 254 L800 114 V254 Z" fill="#38bdf8" opacity="0.85"/>')
+    p.append('<text x="150" y="132" fill="#ffffff" font-size="17" font-weight="700">PARENT CLEANS</text><text x="560" y="226" fill="#0b1329" font-size="17" font-weight="700">CHILD CLEANS</text>')
+    d = [("INFANT", ["Damp cloth, gauze", "once a day", "No paste"], "#f43f5e"), ("TODDLER", ["Soft brush, floss", "Pea-sized paste", "by the parent"], "#fb923c"), ("EARLY SCHOOL", ["Child tries, parent", "finishes at night", "Disclosing agent"], "#fbbf24"), ("PREADOLESCENT", ["Skill by", "10 or 11 years", "Supervise"], "#34d399"), ("ADOLESCENT", ["Skill present", "Motivation", "may be lacking"], "#38bdf8")]
+    for i, (a, l, col) in enumerate(d):
+        x = 20 + i * 157
+        p.append(_panel(x, 266, 152, 104, a, col))
+        p.append(_lines(x + 76, 314, l, 13, 20, anchor="middle"))
+    p.append(_panel(20, 382, 780, 86, "KNEE TO KNEE FOR THE TODDLER", "#a78bfa"))
+    p.append('<circle cx="60" cy="420" r="11" fill="#fda4af"/><path d="M60 431 V458 H100" stroke="#fda4af" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="196" cy="420" r="11" fill="#7dd3fc"/><path d="M196 431 V458 H156" stroke="#7dd3fc" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="92" cy="444" r="8" fill="#fcd34d"/><path d="M102 446 H168" stroke="#fcd34d" stroke-width="9" stroke-linecap="round"/>')
+    p.append('<text x="240" y="430" fill="#e2e8f0" font-size="14">Parents face each other; the child lies supine on their knees.</text><text x="240" y="452" fill="#e2e8f0" font-size="14">One parent brushes, the other stabilizes.</text></svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "prev_ch27_plaque_disclosing_agents" in ch_id:
+        return _svg_ch27_plaque()
+    if "prev_ch27_dentifrices" in ch_id:
+        return _svg_ch27_tube()
+    if "prev_ch27_toothbrush_powered" in ch_id:
+        return _svg_ch27_brush()
+    if "prev_ch27_brushing_techniques" in ch_id:
+        return _svg_ch27_techniques()
+    if "prev_ch27_interdental_irrigation" in ch_id:
+        return _svg_ch27_floss()
+    if "prev_ch27_chemical_plaque_control" in ch_id:
+        return _svg_ch27_chx()
+    if "prev_ch27_home_hygiene_by_age" in ch_id:
+        return _svg_ch27_ages()
     if "prev_ch25_principles_diet_caries" in ch_id:
         return _svg_ch25_ladder()
     if "prev_ch25_diary_diet_score" in ch_id:
@@ -2811,6 +2975,34 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "prev_ch27_plaque_disclosing_agents": {
+        "title": "Footprints in Fresh and Old Snow",
+        "analogy": "Plain dye tells you someone walked there. Two-tone dye tells you when: red marks are fresh steps, blue marks are a path that has been used for days."
+    },
+    "prev_ch27_dentifrices": {
+        "title": "Washing the Dishes",
+        "analogy": "The abrasive is the scrubber, the detergent is the soap, water carries both, the humectant keeps the sponge moist, and fluoride is the protective coat put on after washing."
+    },
+    "prev_ch27_toothbrush_powered": {
+        "title": "Broom and Vacuum Cleaner",
+        "analogy": "A broom works well in skilled hands. A vacuum cleaner does the moving for you, so it helps most when the hands are weak or the room is full of furniture, like braces."
+    },
+    "prev_ch27_brushing_techniques": {
+        "title": "Learning to Write",
+        "analogy": "A child first scribbles in broad strokes and only later joins letters. Scrub is the scribble that still covers the page; Bass is joined writing and needs a trained hand."
+    },
+    "prev_ch27_interdental_irrigation": {
+        "title": "Cleaning Between Books",
+        "analogy": "A cloth cleans the front of a bookshelf. Tight books need a thin card slid between them, wide gaps need a brush. Floss is the card and the interproximal brush fills the gap."
+    },
+    "prev_ch27_chemical_plaque_control": {
+        "title": "Paint That Stays Wet",
+        "analogy": "Most rinses are like water on a wall, gone in minutes. Chlorhexidine soaks into the wall and keeps seeping out for hours, so germs cannot settle."
+    },
+    "prev_ch27_home_hygiene_by_age": {
+        "title": "Learning to Ride a Bicycle",
+        "analogy": "First the parent pushes, then holds the seat, then runs alongside, then only watches. Let go too early and the child falls; in brushing, the fall is caries."
+    },
     "prev_ch25_principles_diet_caries": {
         "title": "Rain on a Roof",
         "analogy": "One heavy shower runs off a roof; a drizzle all day soaks it through. Sugar at one meal is the shower, and sticky snacks all day are the drizzle."
@@ -3222,6 +3414,41 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "prev_ch27_plaque_disclosing_agents": [
+        {"q": "Which plaque causes gingivitis?", "a": "Marginal plaque (TPD p296)."},
+        {"q": "Old plaque with two-tone solution?", "a": "Blue (TPD p297)."},
+        {"q": "Easlick's solution?", "a": "Bismark brown (TPD p297)."}
+    ],
+    "prev_ch27_dentifrices": [
+        {"q": "Detergent in toothpaste?", "a": "Sodium lauryl sulphate (TPD p298)."},
+        {"q": "Humectants?", "a": "Glycerin and sorbitol, 20-40 percent (TPD p298)."},
+        {"q": "0.24 percent NaF gives?", "a": "1100 ppm fluoride (TPD p298)."}
+    ],
+    "prev_ch27_toothbrush_powered": [
+        {"q": "First nylon brush?", "a": "DuPont, 24 February 1938 (TPD p300)."},
+        {"q": "First electric brush?", "a": "Woog, Switzerland, 1954 (TPD p300)."},
+        {"q": "Head size at 6-12 years?", "a": "22 mm (TPD p301)."}
+    ],
+    "prev_ch27_brushing_techniques": [
+        {"q": "Technique for small children?", "a": "Scrub (TPD p305)."},
+        {"q": "Bass angle?", "a": "45 degrees apically, into the sulcus (TPD p306)."},
+        {"q": "Jenkins concept?", "a": "Brush before meals (TPD p302)."}
+    ],
+    "prev_ch27_interdental_irrigation": [
+        {"q": "Inventor of floss?", "a": "Parmly, 1819 (TPD p306)."},
+        {"q": "Floss length, string method?", "a": "18 inches (TPD p307)."},
+        {"q": "ADA Type III floss?", "a": "Contains a drug (TPD p307)."}
+    ],
+    "prev_ch27_chemical_plaque_control": [
+        {"q": "Chlorhexidine rinse strength?", "a": "0.12 to 0.2 percent (TPD p312)."},
+        {"q": "Key feature of chlorhexidine?", "a": "Substantivity (TPD p312)."},
+        {"q": "Agent that does not stain?", "a": "Triclosan, nonionic (TPD p313)."}
+    ],
+    "prev_ch27_home_hygiene_by_age": [
+        {"q": "Paste for an infant?", "a": "None (TPD p314)."},
+        {"q": "Age of brushing and flossing skill?", "a": "10 or 11 years (TPD p315)."},
+        {"q": "Problem in adolescence?", "a": "Motivation (TPD p315)."}
+    ],
     "prev_ch25_principles_diet_caries": [
         {"q": "Most cariogenic pattern?", "a": "Adherent sucrose foods, often between meals (TOP p232)."},
         {"q": "Rule 2 of diet management?", "a": "Vary from the normal diet as little as possible (TPD p274)."},

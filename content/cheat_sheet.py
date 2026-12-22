@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -35,6 +35,7 @@ CHAPTERS = [
             "Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD p525-533).",
             "Diet and nutrition: BMR kcal/m²/hour; SDA fat 2, carbohydrate 6, protein 12%; B2 magenta tongue, B12 beefy red; basic seven 1943, basic four 1957, five groups 1979, pyramid 1992 (Sweden 1974), My Plate 2011 = 30, 30, 20, 20; juice 0, 4, 4-6, 8 oz; added sugar under 25 g a day (TPD p262-273; AAPD Diet p2-3).",
             "Diet counseling: worst is sticky sucrose between meals; exposures x 20 min; diet score = food (max 96) + nutrient - sweet (x5, x10, x15); 56 or less = modify diet; nondirective approach; 8 steps; follow-up at 2 weeks; awareness, interest, involvement, action, habit (TPD p274-279; TOP p232-238).",
+            "Plaque control: WHO 1978; two-tone, Block 1975, old blue and new red; SLS 1.2%; NaF 0.24% = 1100 ppm; Addis 1780, DuPont 1938, Woog 1954; head 15, 19, 22, 25 mm; scrub then Bass (45 degrees); Jenkins: brush before meals; Parmly 1819, 18 inches; chlorhexidine 0.12-0.2%, 5 h saliva, 12 h surfaces (TPD p296-315).",
             "Sealants: Simonsen 1978; Nagano V 34, IK 26, I 19, U 14, inverted Y 7%; Buonocore 1955, Bowen 1965, Nuva-Seal 1971; 37% acid, 30 s primary, 20 s permanent, wash 30, dry 15, re-etch 10; ages 3-4, 6-7, 11-13 (TPD p280-289; TOP p242).",
             "Fluorides: 1 ppm; ppm = 0.34/E; school 4.5 times; NaF 2% x 4, SnF2 8% yearly, APF 1.23% twice a year; Duraphat 22,600 ppm; supplements 0.25, 0.50, 1.00 mg; safe 8-16, toxic 16-32, lethal 32-64 mg/kg; act at 5 and 15 mg/kg; Dean 0-4, TF 0-9; Nalgonda 1974 (TPD p331-343)."
         ],
@@ -434,6 +435,27 @@ CHAPTERS = [
 | **Stages of change** | TPD p279 | Awareness to habit | 5 stages |
 | **Substitutes** | TOP p238; Katz 1981 | Nuts and cheese | - |
 | **Recall** | TOP p238 | Comments, diaries, Snyder test, judgement | - |"""
+            },
+            {
+                "title": "21. Master Matrix: Plaque Control in Children (Chapter 27)",
+                "content": """| Item | Author (year) | Key point | Key numbers |
+| :--- | :--- | :--- | :--- |
+| **Plaque** | WHO 1978 | Specific but highly variable structural entity | TPD p296 |
+| **Two-tone solution** | Block 1975 | Old plaque blue, new plaque red | Green 3, red 3 |
+| **Dentifrice** | Hippocrates first advised | Abrasive, humectant, water | 20-40 percent each |
+| **Fluoride paste** | TPD p298 | NaF 0.24; MFP 0.76 percent | 1100; 1000 ppm |
+| **Toothbrush** | Addis; Wadsworth; DuPont; Woog | Mass made; patent; nylon; electric | 1780; 1857; 1938; 1954 |
+| **ADA brush** | TPD p300 | 2-4 rows, 5-12 tufts, 80-85 bristles | 1-1.25 by 5/16-3/8 inch |
+| **Head size** | TPD p301 | 0-2, 2-6, 6-12, over 12 years | 15, 19, 22, 25 mm |
+| **Ultrasonic** | TPD p304 | Below this is sonic | 20,000 Hz |
+| **Technique** | TPD p305-306 | Scrub first, Bass later | 45 degrees |
+| **Timing** | Jenkins | Brush before meals | TPD p302 |
+| **Floss** | Parmly 1819; Bass 1948 | ADA Types I, II, III | 18 inches; 2-3 mm deep |
+| **Interdental brush** | ISO 16409:2006 | Slightly larger than embrasure | Sizes 1-7 |
+| **Chlorhexidine** | TPD p312 | Cationic, substantivity, stain | 0.12-0.2 percent; 5 h, 12 h |
+| **Listerine** | Goodson 1985 | Essential oils | Plaque 20-34 percent less |
+| **CPC; triclosan** | TPD p313 | Rapid release; nonionic, no stain | 0.05 percent |
+| **Home care** | TPD p314-315 | Parent until the child has skill | 10 or 11 years |"""
             }
         ]
     }

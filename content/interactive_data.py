@@ -2,6 +2,75 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "prev_ch27_plaque_disclosing_agents": {
+        "title": "Disclosing Agent Explorer (TPD p297)",
+        "types": [
+            {"name": "Two-Tone", "badge": "Block 1975", "hemodynamics": "Green 3 + Red 3", "summary": "Older plaque stains blue, newer plaque stains red."},
+            {"name": "Erythrosine", "badge": "Topical or Tablet", "hemodynamics": "FD and C Red 3", "summary": "0.8 g in 100 mL water, or a 15 mg tablet."},
+            {"name": "Bismark Brown", "badge": "Easlick", "hemodynamics": "3.0 g", "summary": "With ethyl alcohol 10 mL and glycerin 120 mL."},
+            {"name": "Plak Light", "badge": "Squillaro", "hemodynamics": "Sodium Fluorescein", "summary": "Glycerin 75 percent with FD and C yellow no. 8."}
+        ]
+    },
+    "prev_ch27_dentifrices": {
+        "title": "Dentifrice Component Explorer (TPD p298)",
+        "types": [
+            {"name": "Abrasive", "badge": "20-40 Percent", "hemodynamics": "Calcium Carbonate", "summary": "Cleans; polishing agents leave a smooth surface."},
+            {"name": "Humectant", "badge": "20-40 Percent", "hemodynamics": "Glycerin, Sorbitol", "summary": "Retains moisture and prevents hardening."},
+            {"name": "Detergent", "badge": "1.2 Percent", "hemodynamics": "Sodium Lauryl Sulphate", "summary": "Lowers surface tension, emulsifies debris, foams."},
+            {"name": "Binder", "badge": "1-2 Percent", "hemodynamics": "Alginates", "summary": "Stops solid and liquid from separating."},
+            {"name": "Therapeutic", "badge": "1-2 Percent", "hemodynamics": "Fluoride", "summary": "NaF 0.24 percent gives 1100 ppm."}
+        ]
+    },
+    "prev_ch27_toothbrush_powered": {
+        "title": "Newer Toothbrush Explorer (TPD p302-305)",
+        "types": [
+            {"name": "Superbrush", "badge": "Three Heads", "hemodynamics": "Disabled Children", "summary": "Outer, inner and chewing surfaces are cleaned together."},
+            {"name": "Pulsar", "badge": "Manual with Chip", "hemodynamics": "Vibrating Bristles", "summary": "Helps break up plaque between teeth."},
+            {"name": "Ultrasonic", "badge": "20,000 Hz or More", "hemodynamics": "Usually 1.6 MHz", "summary": "At least 2,400,000 movements a minute."},
+            {"name": "Oral-B D10", "badge": "Kids Power Brush", "hemodynamics": "Oscillating Head", "summary": "Plays music each minute; no soft tissue damage."},
+            {"name": "Chewable", "badge": "No Water", "hemodynamics": "Disposable", "summary": "Miniature molded plastic; must not be swallowed."}
+        ]
+    },
+    "prev_ch27_brushing_techniques": {
+        "title": "Brushing Technique Explorer (TPD p306)",
+        "types": [
+            {"name": "Scrub", "badge": "Small Children", "hemodynamics": "Horizontal", "summary": "Anterior-posterior strokes; easy to learn."},
+            {"name": "Bass", "badge": "Older Children", "hemodynamics": "45 Degrees Apical", "summary": "Short vibration with bristles in the sulcus."},
+            {"name": "Charters", "badge": "Hard to Learn", "hemodynamics": "45 Degrees Coronal", "summary": "Small circles; clears interproximal areas."},
+            {"name": "Fones", "badge": "Teeth Closed", "hemodynamics": "Rotary", "summary": "Easy, but interproximal areas are not cleaned."},
+            {"name": "Stillman's", "badge": "Gingival Stimulation", "hemodynamics": "Oblique Apical", "summary": "Slight rotary motion with bristle ends stationary."}
+        ]
+    },
+    "prev_ch27_interdental_irrigation": {
+        "title": "Interdental Aid Explorer (TPD p306-311)",
+        "types": [
+            {"name": "Floss", "badge": "Parmly 1819", "hemodynamics": "18 Inches", "summary": "2 to 3 mm below the papilla tip; never snap."},
+            {"name": "Interproximal Brush", "badge": "ISO 1 to 7", "hemodynamics": "Wide Spaces", "summary": "Slightly larger than the embrasure."},
+            {"name": "End-Tufted Brush", "badge": "Gumline", "hemodynamics": "Crowded Teeth", "summary": "For crowns, bridges and orthodontic appliances."},
+            {"name": "Wooden Tip", "badge": "Stim-U-Dent", "hemodynamics": "Facial Only", "summary": "Triangular bass or balsa wood."},
+            {"name": "Irrigation", "badge": "Adjunct", "hemodynamics": "Subgingival Plaque", "summary": "Avoid in leukemia, AIDS, diabetes, bleeding disorders."}
+        ]
+    },
+    "prev_ch27_chemical_plaque_control": {
+        "title": "Plaque Control Agent Explorer (TPD p312-313)",
+        "types": [
+            {"name": "Chlorhexidine", "badge": "0.12-0.2 Percent", "hemodynamics": "Over 12 Hours", "summary": "Cationic bisbiguanide; stains teeth, alters taste."},
+            {"name": "Essential Oils", "badge": "Listerine", "hemodynamics": "Plaque 20-34 Percent", "summary": "Cell wall disruption; initial burning."},
+            {"name": "Cetylpyridinium", "badge": "0.05 Percent", "hemodynamics": "Rapid Release", "summary": "Cationic but less effective than chlorhexidine."},
+            {"name": "Triclosan", "badge": "Nonionic", "hemodynamics": "No Stain", "summary": "Combined with zinc citrate, copolymer or pyrophosphate."},
+            {"name": "Sanguinarine", "badge": "Bloodroot", "hemodynamics": "Plaque 17-42 Percent", "summary": "Used in rinse and toothpaste."}
+        ]
+    },
+    "prev_ch27_home_hygiene_by_age": {
+        "title": "Home Care by Age Explorer (TPD p314-315)",
+        "types": [
+            {"name": "Infant", "badge": "Parent", "hemodynamics": "Damp Gauze", "summary": "From the first tooth, once a day, no paste."},
+            {"name": "Toddler", "badge": "Parent Totally", "hemodynamics": "Soft Brush", "summary": "Knee-to-knee; pea-sized paste given by the parent."},
+            {"name": "Early School Age", "badge": "Parent Mainly", "hemodynamics": "Disclosing Agent", "summary": "Parent removes plaque each evening before bed."},
+            {"name": "Preadolescent", "badge": "Child, Supervised", "hemodynamics": "10 or 11 Years", "summary": "Coordination for brushing and flossing is achieved."},
+            {"name": "Adolescent", "badge": "Self", "hemodynamics": "Motivation", "summary": "Has the skill but may lack the will."}
+        ]
+    },
     "prev_ch25_principles_diet_caries": {
         "title": "Cariogenicity Ladder Explorer (TOP p232)",
         "types": [
@@ -1097,6 +1166,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch27_twotone",
+        "title": "Blue and Red Plaque",
+        "clue": "After a rinse with a disclosing solution some areas of plaque look blue and others red.",
+        "diagnosis": "Two-tone disclosing solution (Block and co-workers, 1975).",
+        "viva_pearl": "Blue is thicker, older plaque; red is thinner, newer plaque (TPD p297)."
+    },
+    {
+        "id": "spot_ch27_superbrush",
+        "title": "A Brush with Three Heads",
+        "clue": "Three small brush heads are joined on one handle so that all sides of a tooth are brushed at once.",
+        "diagnosis": "Superbrush, mostly indicated in disabled children.",
+        "viva_pearl": "Cleans outer, inner and chewing surfaces together and shortens brushing time (TPD p303)."
+    },
+    {
+        "id": "spot_ch27_chx_stain",
+        "title": "Yellowish Stain after a Mouthwash",
+        "clue": "A child with poor brushing used a prescribed rinse for some weeks. The teeth have a yellowish stain and food tastes different.",
+        "diagnosis": "Side effects of chlorhexidine.",
+        "viva_pearl": "Its key feature is substantivity: over 12 hours on oral surfaces (TPD p312)."
+    },
+    {
+        "id": "spot_ch27_wood",
+        "title": "Small Triangular Wooden Sticks",
+        "clue": "Soft triangular sticks of bass wood are pushed in and out of the embrasure from the facial side.",
+        "diagnosis": "Wooden tips, Stim-U-Dent.",
+        "viva_pearl": "Use is limited to facial surfaces (TPD p310)."
+    },
+    {
         "id": "spot_ch25_xs",
         "title": "A Diary Full of Red Xs",
         "clue": "A six-day chart of breakfast, lunch, dinner and between meals is marked with red and blue Xs by the child and the dentist together.",
@@ -1456,6 +1553,42 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_bass_charters",
+        "title": "Bass versus Charters Technique (TPD p306)",
+        "table": [
+            ["Bristles", "Bass: apical, 45 degrees", "Charters: coronal, 45 degrees"],
+            ["Motion", "Bass: short vibration", "Charters: small circles"],
+            ["Cleans", "Bass: sulcus, cervical area", "Charters: interproximal"],
+            ["Learning", "Bass: easy", "Charters: hard"]
+        ]
+    },
+    {
+        "id": "comp_manual_powered",
+        "title": "Manual versus Powered Toothbrush (TPD p303)",
+        "table": [
+            ["Duration", "Manual: 20-40 seconds", "Powered: 1-3 minutes"],
+            ["Load", "Manual: 150-1000 g", "Powered: 50-250 g"],
+            ["Head speed", "Manual: zero", "Powered: 1000s a minute"]
+        ]
+    },
+    {
+        "id": "comp_chx_cpc",
+        "title": "Chlorhexidine versus Cetylpyridinium (TPD p312-313)",
+        "table": [
+            ["Strength", "Chlorhexidine: 0.12-0.2 percent", "CPC: 0.05 percent"],
+            ["Retention", "Chlorhexidine: over 12 hours", "CPC: released rapidly"],
+            ["Stain", "Chlorhexidine: yellowish teeth", "CPC: yellow-brown tongue, margins"]
+        ]
+    },
+    {
+        "id": "comp_sonic_ultrasonic",
+        "title": "Sonic versus Ultrasonic Brush (TPD p304)",
+        "table": [
+            ["Frequency", "Sonic: below 20,000 Hz", "Ultrasonic: 20,000 Hz or more"],
+            ["Movements", "Sonic: below 2.4 million/min", "Ultrasonic: 2.4 million/min or more"]
+        ]
+    },
     {
         "id": "comp_directive_nondirective",
         "title": "Directive versus Nondirective Counseling (TPD p277)",
