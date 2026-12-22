@@ -2,6 +2,58 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "caries_ch41_definition_classification_stages": {
+        "title": "Stages of ECC Explorer (TPD p510)",
+        "types": [
+            {
+                "name": "I",
+                "badge": "Initial Reversible",
+                "hemodynamics": "10-18 Months",
+                "summary": "Chalky white cervical demineralization; no pain."
+            },
+            {
+                "name": "II",
+                "badge": "Damaged Carious",
+                "hemodynamics": "18-24 Months",
+                "summary": "Yellowish brown lesion, may reach dentin; pain with cold food."
+            },
+            {
+                "name": "III",
+                "badge": "Deep Lesion",
+                "hemodynamics": "24-36 Months",
+                "summary": "Molars affected; frequent pain; pulp of maxillary incisors involved."
+            },
+            {
+                "name": "IV",
+                "badge": "Traumatic",
+                "hemodynamics": "36-48 Months",
+                "summary": "Teeth fracture on small force; maxillary incisors nonvital."
+            }
+        ]
+    },
+    "caries_ch41_prevention_barriers": {
+        "title": "Fluoride Supplement Explorer (TPD p517)",
+        "types": [
+            {
+                "name": "0-2 years",
+                "badge": "Below 0.3 ppm: 0.25 mg",
+                "hemodynamics": "0.3-0.7 ppm: None",
+                "summary": "No supplement when water has over 0.7 ppm."
+            },
+            {
+                "name": "2-3 years",
+                "badge": "Below 0.3 ppm: 0.50 mg",
+                "hemodynamics": "0.3-0.7 ppm: 0.25 mg",
+                "summary": "No supplement when water has over 0.7 ppm."
+            },
+            {
+                "name": "3-16 years",
+                "badge": "Below 0.3 ppm: 1.00 mg",
+                "hemodynamics": "0.3-0.7 ppm: 0.50 mg",
+                "summary": "No supplement when water has over 0.7 ppm."
+            }
+        ]
+    },
     "caries_ch40_light_laser_fluorescence": {
         "title": "DIAGNOdent Reading Explorer (TPD p504)",
         "types": [
@@ -732,6 +784,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch41_ecc",
+        "title": "Brown Upper Teeth, Clean Lower Teeth",
+        "clue": "A 20-month-old who sleeps with a sweet bottle has brown cervical lesions on all maxillary incisors; the lower incisors are sound.",
+        "diagnosis": "Early childhood caries, Type II, damaged carious stage.",
+        "viva_pearl": "Lower incisors are protected by the tongue and saliva (TOP p212; TPD p509-510)."
+    },
+    {
+        "id": "spot_ch41_white",
+        "title": "The White Line Under the Lip",
+        "clue": "A 12-month-old has a dull chalky band along the gum line of the upper incisors. The parent has not noticed it.",
+        "diagnosis": "Initial reversible stage; by AAPD criteria, severe ECC.",
+        "viva_pearl": "Any smooth-surface caries under 3 years is S-ECC (TPD p510)."
+    },
+    {
+        "id": "spot_ch41_stumps",
+        "title": "Broken Incisors After a Tiny Fall",
+        "clue": "A 3-year-old's upper incisors broke off after a light bump, leaving brown black stumps.",
+        "diagnosis": "Traumatic stage of ECC.",
+        "viva_pearl": "Teeth weakened by caries fracture on small forces, age 36-48 months (TPD p510)."
+    },
+    {
         "id": "spot_ch40_diagnodent",
         "title": "The Pen That Shows a Number",
         "clue": "A handpiece with a red light at its tip is placed on a fissure and a box displays 20.",
@@ -972,6 +1045,69 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ecc_type2_3",
+        "title": "Type II versus Type III ECC (TPD p509; TOP p210)",
+        "table": [
+            [
+                "Lower incisors",
+                "Type II: unaffected",
+                "Type III: affected"
+            ],
+            [
+                "Severity",
+                "Type II: moderate to severe",
+                "Type III: severe, rampant"
+            ],
+            [
+                "Age",
+                "Type II: soon after eruption",
+                "Type III: 3-5 years"
+            ]
+        ]
+    },
+    {
+        "id": "comp_milk",
+        "title": "Human versus Bovine Milk (TPD p514)",
+        "table": [
+            [
+                "Lactose",
+                "Human: 7%",
+                "Bovine: 3%"
+            ],
+            [
+                "Protein",
+                "Human: 1.2 g per 100 mL",
+                "Bovine: 3.3 g per 100 mL"
+            ],
+            [
+                "Minerals",
+                "Human: lower",
+                "Bovine: higher"
+            ]
+        ]
+    },
+    {
+        "id": "comp_smear_pea",
+        "title": "Smear versus Pea-Sized Toothpaste (AAPD p2)",
+        "table": [
+            [
+                "Age",
+                "Smear: under 3 years",
+                "Pea: 3 to 6 years"
+            ],
+            [
+                "Fluoride",
+                "Smear: about 0.1 mg",
+                "Pea: about 0.25 mg"
+            ],
+            [
+                "Paste",
+                "Smear: 1000 ppm",
+                "Pea: 1000 ppm"
+            ]
+        ]
+    },
     {
         "id": "comp_qlf_dd",
         "title": "QLF versus DIAGNOdent (TPD p502-504)",

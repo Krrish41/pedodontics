@@ -45,6 +45,7 @@ from content.behav_handicapped_adolescent import CHAPTERS as c_behav23
 from content.caries_dental_caries import CHAPTERS as c_caries38
 from content.caries_risk_assessment import CHAPTERS as c_caries39
 from content.caries_diagnostic_aids import CHAPTERS as c_caries40
+from content.caries_early_childhood import CHAPTERS as c_caries41
 from content.pulp_vital_pulp_therapy import CHAPTERS as c_pulp54
 from content.pulp_nonvital_pulp_therapy import CHAPTERS as c_pulp55
 from content.surg_traumatic_injuries_anterior_teeth import CHAPTERS as c_surg63
@@ -54,7 +55,7 @@ from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_behav18 + c_behav19 + c_behav20 + c_behav21 + c_behav22 + c_behav23 + c_caries38 + c_caries39 + c_caries40 + c_pulp54 + c_pulp55 + c_surg63 + c_surg65 + c_cheat
+ALL_CHAPTERS = c1 + c_behav18 + c_behav19 + c_behav20 + c_behav21 + c_behav22 + c_behav23 + c_caries38 + c_caries39 + c_caries40 + c_caries41 + c_pulp54 + c_pulp55 + c_surg63 + c_surg65 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

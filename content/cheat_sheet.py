@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -29,7 +29,8 @@ CHAPTERS = [
             "Special child: mental retardation - one instruction at a time; cerebral palsy - stabilize the head; autism - consistency; blind - feel-show-do; deaf - face the patient (TPD p255-259). Third molars erupt at 17-21, roots by 25 (TOP p176-177).",
             "Caries: Newbrun 1989, Shafer 1993; Keyes and Jordan 1960; Orland 1954; Stephan and Miller 1944, critical pH 5.5, recovery 30-60 min; Miller 1889; Hopewood DMF 1.6 vs 10.7; Vipeholm 436 patients; Turku xylitol (TPD p466-479).",
             "Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD p490-497; TOP p194-202).",
-            "Caries diagnosis: visual 25-50%, radiograph 40-65%; DIAGNOdent 655 nm with cut-offs 4, 10, 18; QLF 370 nm; caries meter 600, 250, 15 K = green, yellow, orange, red; DSR above zero = progression (TPD p499-506)."
+            "Caries diagnosis: visual 25-50%, radiograph 40-65%; DIAGNOdent 655 nm with cut-offs 4, 10, 18; QLF 370 nm; caries meter 600, 250, 15 K = green, yellow, orange, red; DSR above zero = progression (TPD p499-506).",
+            "ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD p509-517; AAPD p1-3)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -75,7 +76,10 @@ CHAPTERS = [
             "Green sector of the Cariogram? (Answer: Chance of avoiding caries [TPD p495].)",
             "DIAGNOdent wavelength? (Answer: 655 nm [TPD p503].)",
             "Caries meter red light? (Answer: Below 15 K, pulpal involvement [TPD p504].)",
-            "Why is the explorer condemned? (Answer: Damages early lesions, spreads organisms, false catch [TOP p204].)"
+            "Why is the explorer condemned? (Answer: Damages early lesions, spreads organisms, false catch [TOP p204].)",
+            "Severe ECC under 3 years? (Answer: Any smooth-surface caries [TPD p510].)",
+            "Why are lower incisors spared? (Answer: Tongue and saliva [TOP p212].)",
+            "Juice before 1 year? (Answer: None [AAPD p2].)"
         ],
         "sections": [
             {
@@ -283,6 +287,26 @@ CHAPTERS = [
 | **CarieScan Pro** | Insensitive current | - | Yellow 1-99; 92.5 percent |
 | **Ultrasound detector** | Pulse-echo | Matalon 2003 | TPD p504 |
 | **Antibodies / thermography** | Bacterial surface / heat | Shi 1998 / Kaneko 1999 | TPD p506 |"""
+            },
+            {
+                "title": "14. Master Matrix: Early Childhood Caries (Chapter 41)",
+                "content": """| Item | Author (year) | Key point | Key numbers |
+| :--- | :--- | :--- | :--- |
+| **ECC** | AAPD | 1 or more dmf surfaces, primary teeth | 71 months or younger (TPD p510) |
+| **S-ECC** | AAPD | Smooth-surface caries under 3 years | Score 4, 5, 6 at ages 3, 4, 5 |
+| **Nursing bottle mouth** | Fass 1962 | First comprehensive description | TPD p509 |
+| **Nursing caries** | Winter 1966 | Prolonged nursing habit | TOP p209 |
+| **Types** | Wyne | I isolated; II maxillary incisors; III all teeth | TPD p509 |
+| **Stages** | TPD p510 | White, brown, deep, fractured | 10-18, 18-24, 24-36, 36-48 months |
+| **Visible plaque** | Alaluusua | Classifies risk | 91 percent |
+| **Transmission** | Berkovitz 1981 | Maternal saliva | 10^5: 52 percent; 10^3: 6 percent |
+| **Clearance** | Hanaki 1993 | Slowest on labial maxillary incisors | TPD p513 |
+| **Milk** | Reynolds 1995 | Casein protects | Lactose 7 v 3 percent |
+| **RAPIDD** | Prochaska, DiClemente | Parent's stage of change | 38 items, 4 constructs |
+| **Stop BBTD** | - | Community program | 33, 18, 27 percent |
+| **Supplements** | TPD p517 | By age and water level | 0.25, 0.50, 1.00 mg below 0.3 ppm |
+| **Toothpaste** | AAPD | 1000 ppm twice daily | 0.1 and 0.25 mg F |
+| **Management** | TOP p213 | Three visits | Diet record 1 week; recall 3 months |"""
             }
         ]
     }

@@ -1807,8 +1807,129 @@ def _svg_ch40_meter():
     return "".join(p)
 
 
+def _svg_ch41_stages():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="STAGES OF EARLY CHILDHOOD CARIES (TPD p510)")]
+    def pair(x, st):
+        s = f'<path d="M{x} 78 H{x + 172} V110 Q{x + 129} 132 {x + 86} 108 Q{x + 43} 132 {x} 110 Z" fill="#fb7185" fill-opacity="0.75"/>'
+        for k in (0, 1):
+            a = x + 12 + k * 78
+            if st < 3:
+                s += f'<path d="M{a} 116 Q{a + 35} 132 {a + 70} 116 L{a + 68} 206 Q{a + 35} 216 {a + 2} 206 Z" fill="#f8fafc"/>'
+            if st == 0:
+                s += f'<path d="M{a + 3} 122 Q{a + 35} 138 {a + 67} 122 L{a + 66} 136 Q{a + 35} 150 {a + 4} 136 Z" fill="#cbd5e1" stroke="#64748b" stroke-dasharray="3 2"/>'
+            if st == 1:
+                s += f'<path d="M{a + 3} 122 Q{a + 35} 138 {a + 67} 122 L{a + 64} 150 Q{a + 35} 164 {a + 5} 150 Z" fill="#ca8a04"/>'
+            if st == 2:
+                s += f'<path d="M{a + 2} 120 Q{a + 35} 136 {a + 68} 120 L{a + 60} 182 Q{a + 35} 194 {a + 10} 182 Z" fill="#78350f"/><circle cx="{a + 35}" cy="152" r="7" fill="#ef4444"/>'
+            if st == 3:
+                s += f'<path d="M{a + 6} 118 Q{a + 35} 132 {a + 64} 118 L{a + 58} 142 L{a + 44} 132 L{a + 32} 148 L{a + 20} 134 L{a + 10} 144 Z" fill="#451a03"/>'
+        return s
+    data = [("I. INITIAL", "10-18 months", ["Chalky white", "cervical band", "No pain", "Reversible"], "#38bdf8"), ("II. DAMAGED", "18-24 months", ["Yellowish brown", "May reach dentin", "Pain with cold food", "Maxillary anteriors"], "#facc15"),
+            ("III. DEEP", "24-36 months", ["Molars affected", "Frequent pain", "Pulp involved in", "maxillary incisors"], "#fb923c"), ("IV. TRAUMATIC", "36-48 months", ["Fracture on small force", "Incisors nonvital", "Molars have", "pulpal problems"], "#f43f5e")]
+    for i, (n, g, l, col) in enumerate(data):
+        x = 18 + i * 200
+        p.append(pair(x + 6, i))
+        p.append(f'<rect x="{x}" y="232" width="184" height="172" rx="8" fill="#13223e" stroke="{col}" stroke-width="1.6"/><text x="{x + 92}" y="256" fill="{col}" font-size="13" font-weight="700" text-anchor="middle">{n}</text><text x="{x + 92}" y="278" fill="#fcd34d" font-size="12.5" font-weight="700" text-anchor="middle">{g}</text>')
+        p.append(_lines(x + 92, 304, l, 12, 23, anchor="middle"))
+        if i < 3:
+            p.append(_arrow(x + 185, 318, x + 199, 318))
+    p.append('<text x="410" y="432" fill="#94a3b8" font-size="12" text-anchor="middle">TOP p738 ages: 10-20, 16-24, 20-36 and 30-48 months</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch41_overview():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="HOW EARLY CHILDHOOD CARIES DEVELOPS (TPD p510)")]
+    B = lambda x, y, w, t, col, h=44: _box(x, y, w, h, col, [(a, "#e2e8f0", k == 0) for k, a in enumerate(t)], 12)
+    p.append(B(24, 56, 220, ["Sugars", "Frequency, oral clearance"], "#fbbf24", 52))
+    p.append(_arrow(134, 108, 134, 138))
+    p.append(B(24, 140, 220, ["Fermentable carbohydrates"], "#fbbf24"))
+    p.append('<text x="262" y="169" fill="#f8fafc" font-size="22" font-weight="700" text-anchor="middle">+</text>')
+    p.append(B(280, 140, 220, ["Cariogenic bacteria"], "#f43f5e"))
+    for i, t in enumerate(["Acids", "Demineralization", "Tooth surface", "ECC"]):
+        y = 212 + i * 68
+        p.append(_arrow(390, y - 28, 390, y - 2))
+        p.append(B(280, y, 220, [t], "#f43f5e"))
+    p.append(B(24, 348, 220, ["Enamel hypoplasia"], "#c4b5fd") + _arrow(244, 370, 278, 370))
+    p.append(B(280, 56, 220, ["Crevicular fluid"], "#38bdf8") + _arrow(390, 100, 390, 138, "#38bdf8"))
+    for t, y in [("Antibacterial activity", 140), ("Buffering activity", 212)]:
+        p.append(B(536, y, 176, [t], "#34d399") + _arrow(536, y + 22, 502, y + 22, "#34d399"))
+    p.append(B(536, 280, 176, ["Remineralization activity"], "#34d399") + _arrow(624, 324, 624, 346, "#34d399"))
+    p.append(B(536, 348, 176, ["Remineralization"], "#34d399") + _arrow(536, 364, 502, 364, "#34d399") + _arrow(502, 378, 536, 378, "#f43f5e"))
+    p.append('<rect x="738" y="140" width="62" height="184" rx="8" fill="#064e3b" stroke="#34d399"/><text x="769" y="232" fill="#a7f3d0" font-size="13" font-weight="700" text-anchor="middle" transform="rotate(90 769 232)">SALIVA</text>')
+    for y in (162, 234, 302):
+        p.append(f'<path d="M738 {y} H712" stroke="#34d399" stroke-width="2"/>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch41_rings():
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="SECONDARY RISK FACTORS OF ECC (TPD p514-515; TOP p212)")]
+    for r, col in [(182, "#c4b5fd"), (128, "#fbbf24"), (74, "#38bdf8")]:
+        p.append(f'<circle cx="230" cy="250" r="{r}" fill="{col}" fill-opacity="0.12" stroke="{col}" stroke-width="2"/>')
+    p.append('<path d="M206 226 Q216 214 230 222 Q244 214 254 226 Q260 246 252 262 L246 284 L236 266 H224 L214 284 L208 262 Q200 246 206 226 Z" fill="#f8fafc"/>')
+    for t, y, col in [("SOCIETY", 92, "#c4b5fd"), ("FAMILY", 146, "#fbbf24"), ("HOST", 200, "#38bdf8")]:
+        p.append(f'<text x="230" y="{y}" fill="{col}" font-size="12.5" font-weight="700" text-anchor="middle">{t}</text>')
+    rows = [("HOST", "#38bdf8", ["sIgA in saliva, IgG in crevicular fluid", "Immature enamel just after eruption", "Hypoplasia; thin primary enamel", "Birth weight under 2500 g; iron deficiency, lead"]),
+            ("FAMILY", "#fbbf24", ["Dental knowledge (more was not protective)", "Parental stress and anxiety (Brown)", "Over indulgence; crowded home; less sleep", "Acid fruit drinks"]),
+            ("SOCIETY", "#c4b5fd", ["Low socioeconomic status", "Ethnic groups with 70-80 percent ECC", "Cultural norms and child rearing", "Access and cost of care"])]
+    for i, (n, col, l) in enumerate(rows):
+        y = 58 + i * 130
+        p.append(_panel(446, y, 356, 120, n, col))
+        p.append(_lines(624, y + 46, l, 12, 20, anchor="middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch41_timeline():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PREVENTION OF ECC: BIRTH TO SIX YEARS (TPD p515-517; AAPD p2-3)")]
+    p.append('<path d="M50 150 H786" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>')
+    pts = [(74, "Mother", ["Treat caries,", "lower her count"]), (212, "First tooth", ["Start brushing", "with a smear"]), (350, "12 months", ["Dental home set;", "stop night bottle"]), (488, "2 years", ["No added sugar", "until now"]), (626, "3 years", ["Change to", "pea size"]), (752, "6 years", ["Varnish advice", "to here"])]
+    for x, t, l in pts:
+        p.append(f'<circle cx="{x}" cy="150" r="9" fill="#f43f5e" stroke="#f8fafc" stroke-width="2"/><text x="{x}" y="128" fill="#fcd34d" font-size="12.5" font-weight="700" text-anchor="middle">{t}</text>')
+        p.append(_lines(x, 180, l, 11.5, 17, anchor="middle"))
+    p.append('<text x="410" y="90" fill="#94a3b8" font-size="12" text-anchor="middle">Juice: none before 1 year; at most 4 ounces a day from 1 to 3 years</text>')
+    p.append(_panel(18, 224, 252, 228, "TOOTHPASTE, 1000 ppm", "#34d399"))
+    for x, w, t, s, d in [(82, 44, "Smear", "Under 3 years", "0.1 mg F"), (204, 14, "Pea size", "3-6 years", "0.25 mg F")]:
+        p.append(f'<rect x="{x - 36}" y="286" width="72" height="26" rx="6" fill="#e2e8f0"/><ellipse cx="{x}" cy="{297 if w > 20 else 292}" rx="{w / 2 if w > 20 else 11}" ry="{3 if w > 20 else 10}" fill="#38bdf8"/>')
+        p.append(_lines(x, 344, [t, s, d], 12, 22, anchor="middle"))
+    p.append(_panel(284, 224, 252, 228, "HIGH RISK CHILD", "#f43f5e"))
+    p.append(_lines(410, 276, ["Fluoride varnish 5% NaF", "Sealants", "Chlorhexidine varnish", "Xylitol substitutes", "Fluoride supplements", "Dietary counseling"], 12, 26, anchor="middle"))
+    p.append(_panel(550, 224, 252, 228, "RAPIDD SCALE", "#c4b5fd"))
+    p.append(_lines(676, 276, ["38 items, 5-point scale", "Openness to information", "Valuing dental health", "Convenience, difficulty", "Child permissiveness", "Stage of parental change"], 12, 26, anchor="middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch41_visits():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="NURSING CARIES: THREE-VISIT PLAN (TOP p213)")]
+    cols = [("FIRST VISIT", "Control and find the cause", "#f43f5e", ["Excavate and restore", "Assess pulp therapy", "Drain any abscess", "Radiographs", "Saliva flow and viscosity", "Topical fluoride", "Counsel; diet record"]),
+            ("SECOND VISIT", "One week later", "#fbbf24", ["Analyze the diet chart", "Explain with an equation", "Isolate sugar factors", "Recheck restorations", "Activity tests, monthly"]),
+            ("THIRD VISIT ON", "Rehabilitate", "#34d399", ["Restore gross decay", "Endodontic treatment", "Extract unrestorable teeth", "Space maintenance", "Crowns"])]
+    for i, (t, s, col, l) in enumerate(cols):
+        x = 18 + i * 270
+        p.append(_panel(x, 56, 244, 290, t, col))
+        p.append(f'<text x="{x + 122}" y="102" fill="#fcd34d" font-size="12" font-weight="700" text-anchor="middle">{s}</text>')
+        for k, v in enumerate(l):
+            y = 132 + k * 30
+            p.append(f'<circle cx="{x + 24}" cy="{y - 4}" r="9" fill="{col}"/><text x="{x + 24}" y="{y}" fill="#0b1329" font-size="11" font-weight="700" text-anchor="middle">{k + 1}</text><text x="{x + 42}" y="{y}" fill="#e2e8f0" font-size="12.5">{v}</text>')
+        if i < 2:
+            p.append(_arrow(x + 246, 200, x + 268, 200))
+    p.append('<path d="M680 346 V382 H140 V350" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="7 5"/><path d="M134 356 L140 346 L146 356 Z" fill="#38bdf8"/><text x="410" y="406" fill="#7dd3fc" font-size="13" font-weight="700" text-anchor="middle">Review and recall every 3 months</text></svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "caries_ch41_definition_classification_stages" in ch_id:
+        return _svg_ch41_stages()
+    if "caries_ch41_primary_risk_factors" in ch_id:
+        return _svg_ch41_overview()
+    if "caries_ch41_secondary_risk_factors" in ch_id:
+        return _svg_ch41_rings()
+    if "caries_ch41_prevention_barriers" in ch_id:
+        return _svg_ch41_timeline()
+    if "caries_ch41_management" in ch_id:
+        return _svg_ch41_visits()
     if "caries_ch40_classification_conventional" in ch_id:
         return _svg_ch40_tree()
     if "caries_ch40_advanced_radiography" in ch_id:
@@ -1949,6 +2070,26 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "caries_ch41_definition_classification_stages": {
+        "title": "An Apple Left on the Shelf",
+        "analogy": "First a dull patch, then a brown spot, then a soft hole, and at last it breaks in your hand. ECC goes through the same four steps."
+    },
+    "caries_ch41_primary_risk_factors": {
+        "title": "A Night-Long Party",
+        "analogy": "Give the bacteria sugar at bedtime, send the cleaning staff (saliva) home, and the party runs all night on the upper front teeth."
+    },
+    "caries_ch41_secondary_risk_factors": {
+        "title": "Why Some Houses Leak",
+        "analogy": "Rain falls on every house. Thin roofs, poor repairs and no money for a plumber decide which ones leak."
+    },
+    "caries_ch41_prevention_barriers": {
+        "title": "Guarding the Gate",
+        "analogy": "Germs enter from the mother's mouth as the first teeth appear. Guard that gate, and the rest of the wall is easier to defend."
+    },
+    "caries_ch41_management": {
+        "title": "Put Out the Fire, Find the Stove, Rebuild",
+        "analogy": "Visit one puts out the fire, visit two finds what caused it, visit three rebuilds the house."
+    },
     "caries_ch40_classification_conventional": {
         "title": "Finding a Leak in a Wall",
         "analogy": "You look for a stain, tap the wall, shine a torch, or take an X-ray. Poking a damp patch with a screwdriver finds the leak but makes the hole."
@@ -2224,6 +2365,31 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "caries_ch41_definition_classification_stages": [
+        {"q": "Age limit in the AAPD definition of ECC?", "a": "71 months or younger (TPD p510)."},
+        {"q": "Which type spares lower incisors?", "a": "Type II (TPD p509)."},
+        {"q": "Age of the traumatic stage?", "a": "36-48 months (TPD p510)."}
+    ],
+    "caries_ch41_primary_risk_factors": [
+        {"q": "Infant infection at maternal 10^5 CFU?", "a": "52 percent (TPD p512)."},
+        {"q": "Slowest glucose clearance?", "a": "Labial of maxillary incisors (TPD p513)."},
+        {"q": "Protective milk protein?", "a": "Casein (TPD p513)."}
+    ],
+    "caries_ch41_secondary_risk_factors": [
+        {"q": "Most susceptible time for a tooth?", "a": "Immediately after eruption (TPD p514)."},
+        {"q": "Source of oral IgG?", "a": "Serum and crevicular fluid (TPD p514)."},
+        {"q": "Low birth weight?", "a": "Under 2500 g (TOP p212)."}
+    ],
+    "caries_ch41_prevention_barriers": [
+        {"q": "RAPIDD items?", "a": "38, on a five-point scale (TPD p515)."},
+        {"q": "Dental home by?", "a": "12 months (AAPD p2)."},
+        {"q": "Smear of toothpaste carries?", "a": "About 0.1 mg fluoride (AAPD p2)."}
+    ],
+    "caries_ch41_management": [
+        {"q": "Second visit timing?", "a": "One week after the first (TOP p213)."},
+        {"q": "Recall interval?", "a": "Every 3 months (TOP p213)."},
+        {"q": "When in doubt today?", "a": "Seal, repair or remineralize (TOP p738)."}
+    ],
     "caries_ch40_classification_conventional": [
         {"q": "Accuracy of visual examination?", "a": "25 to 50 percent (TPD p499)."},
         {"q": "Floss sign of proximal caries?", "a": "Resistance on withdrawal and torn fibers (TPD p500)."},
