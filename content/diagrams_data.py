@@ -3874,8 +3874,52 @@ def _svg_ch53_files():
     return "".join(p)
 
 
+def _svg_ch56_systems():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="ROTARY SYSTEMS AND THEIR SPEEDS (TPD p668-669)")]
+    p.append(_box(300, 48, 220, 36, "#f43f5e", [("TABLE 56.1", "#fda4af", True)], 14))
+    p.append('<path d="M410 84 V98 M98 98 H722" stroke="#94a3b8" stroke-width="2" fill="none"/>')
+    g = [("CONVENTIONAL", ["Racer, Giromatic", "Endo-Gripper", "Endolift"], "#38bdf8"), ("FLEXIBLE", ["Excalibur", "Endoplaner", "Canal-Finder"], "#34d399"), ("SONIC", ["Sonic Air 3000", "Endostar 5", "6000 Hz"], "#fbbf24"), ("ULTRASONIC", ["Cavi-Endo", "Magnetostrictive", "25000 Hz"], "#a78bfa"), ("Ni-Ti", ["Rotation 360", "ProFile first,", "1994"], "#f43f5e")]
+    for i, (a, b, c) in enumerate(g):
+        x = 20 + i * 156
+        p.append(_arrow(x + 78, 98, x + 78, 112) + _box(x, 112, 150, 96, c, [(a, c, True)] + [(t, "#e2e8f0", False) for t in b], 13.5))
+    p.append(_panel(20, 220, 780, 256, "Ni-Ti SYSTEMS: SPEED IN RPM AND WHAT THEY LOOK LIKE", "#fbbf24"))
+    d = [("Light-speed", 0, 1500, "1500", "Gates Glidden drill"), ("Race", 600, 700, "600 to 700", "Reamer"), ("Hero", 300, 600, "300 to 600", "H file, positive rake"), ("K3", 350, 500, "350 to 500", "McSpadden's design"), ("ProFile", 150, 300, "150 to 300", "Blunt tip"), ("ProTaper", 150, 300, "150 to 300", "K file, variable taper")]
+    for i, (n, lo, hi, t, k) in enumerate(d):
+        y = 264 + i * 32
+        x0, w = (160 + 1490 * 0.2, 10) if n == "Light-speed" else (160 + lo * 0.2, (hi - lo) * 0.2)
+        p.append(_lines(38, y + 14, [n], 14, 16, "#fde68a") + f'<path d="M160 {y + 9} H468" stroke="#334155" stroke-width="2"/><rect x="{x0:.0f}" y="{y}" width="{w:.0f}" height="18" rx="4" fill="#fb7185"/>' + _lines(486, y + 14, [t], 14, 16) + _lines(596, y + 14, [k], 14, 16, "#7dd3fc"))
+    p.append(_lines(160, 464, ["0"], 12, 14, "#94a3b8", "middle") + _lines(260, 464, ["500"], 12, 14, "#94a3b8", "middle") + _lines(360, 464, ["1000"], 12, 14, "#94a3b8", "middle") + _lines(460, 464, ["1500"], 12, 14, "#94a3b8", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch56_technique():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="PROTAPER IN A PRIMARY MOLAR (TPD p669-671)")]
+    p.append(_panel(20, 48, 420, 220, "WHICH FILE?"))
+    d = [("SX", 9, 1.2, "#34d399", "USE", "Safe taper"), ("S1", 5, 0.6, "#f43f5e", "AVOID", "Too small"), ("S2", 7, 1.6, "#34d399", "USE", "Size 20, 4%"), ("F", 13, 3.4, "#f43f5e", "AVOID", "Taper 7-9%")]
+    for i, (n, w, t, c, u, r) in enumerate(d):
+        x = 74 + i * 104
+        p.append(f'<rect x="{x - 14}" y="86" width="28" height="16" rx="4" fill="{c}"/><path d="M{x - w} 102 H{x + w} L{x + t} 200 H{x - t} Z" fill="#cbd5e1"/>' + "".join(f'<path d="M{x - w * (1 - k * 0.09):.1f} {116 + k * 10} L{x + w * (1 - k * 0.09):.1f} {108 + k * 10}" stroke="#334155" stroke-width="2"/>' for k in range(9)))
+        p.append(_lines(x + 22, 128, [n], 15, 16, "#fde68a") + _lines(x, 224, [u], 13.5, 16, c, "middle") + _lines(x, 246, [r], 13.5, 16, "#e2e8f0", "middle"))
+    p.append(_panel(452, 48, 348, 220, "WHY AN H FILE AS WELL?", "#fbbf24"))
+    p.append('<ellipse cx="626" cy="136" rx="124" ry="50" fill="#d6b97b"/><rect x="532" y="116" width="188" height="40" rx="20" fill="#e11d48"/><circle cx="626" cy="136" r="26" fill="#0b1329" stroke="#cbd5e1" stroke-width="3"/>')
+    p.append(_lines(626, 141, ["Rotary"], 12, 14, "#e2e8f0", "middle") + _lines(626, 210, ["Rotary cuts round, canal is a ribbon:", "tissue stays on both sides. Brush with", "H file 20 or 30 and hypochlorite."], 13.5, 20, "#e2e8f0", "middle"))
+    p.append(_panel(20, 280, 510, 206, "STEPS", "#38bdf8"))
+    st = ["1. Straight line access, moist canal", "2. 150 to 300 rpm, almost no pressure", "3. Enter and leave while rotating", "4. Two entries at most with each file", "5. No crown-down needed", "6. H file, irrigate, obturate"]
+    p.append(_lines(40, 330, st, 14.5, 27))
+    p.append(_lines(442, 372, ["4 to 5", "minutes", "for all canals"], 14, 20, "#6ee7b7", "middle"))
+    p.append(_panel(542, 280, 258, 206, "CARE OF THE FILES", "#34d399"))
+    p.append(_lines(560, 330, ["Discard after 5 teeth", "or at any distortion", "Sponge: 0.2% chlorhexidine", "Enzyme soak: 30 minutes", "Ultrasonic: 15 minutes", "Tap water: 20 seconds"], 14, 27))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "pulp_ch56_rotary_systems" in ch_id:
+        return _svg_ch56_systems()
+    if "pulp_ch56_rotary_technique" in ch_id:
+        return _svg_ch56_technique()
     if "pulp_ch53_classification_iso" in ch_id:
         return _svg_ch53_iso()
     if "pulp_ch53_basic_obturating" in ch_id:
@@ -4198,6 +4242,14 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "pulp_ch56_rotary_systems": {
+        "title": "From Hand Saw to Power Saw",
+        "analogy": "Each new system is a better power tool: first one that shakes, then one that hums, then one that turns fully round with a flexible blade."
+    },
+    "pulp_ch56_rotary_technique": {
+        "title": "A Round Brush in a Flat Tunnel",
+        "analogy": "A round brush spinning in a flat, wide tunnel cleans only the middle. You still need a hand brush for the two corners: that is the H file."
+    },
     "pulp_ch53_classification_iso": {
         "title": "Shoe Sizes for Files",
         "analogy": "Before standards, one maker's number 3 was another's number 5. ISO made file sizes like shoe sizes: the number and the color mean the same thing in every clinic."
@@ -4837,6 +4889,16 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "pulp_ch56_rotary_systems": [
+        {"q": "First rotary Ni-Ti?", "a": "ProFile, 1994 (TPD p668)."},
+        {"q": "First endodontic handpiece?", "a": "Rollins, 1889 (TPD p668)."},
+        {"q": "Speed of Light-speed?", "a": "1500 rpm (TPD p668)."}
+    ],
+    "pulp_ch56_rotary_technique": [
+        {"q": "Best ProTaper file for primary molars?", "a": "S2 (TPD p669)."},
+        {"q": "Entries allowed for each file?", "a": "Two (TPD p670)."},
+        {"q": "Files discarded after?", "a": "Five primary teeth (TPD p671)."}
+    ],
     "pulp_ch53_classification_iso": [
         {"q": "Difference between D0 and D16?", "a": "0.32 mm (TPD p634)."},
         {"q": "Who first proposed standardization?", "a": "Trebitsch, 1929 (TPD p633)."},

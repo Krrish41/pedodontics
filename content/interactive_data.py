@@ -2,6 +2,28 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "pulp_ch56_rotary_systems": {
+        "title": "Rotary System Explorer (TPD p668-669)",
+        "types": [
+            {"name": "Light-speed", "badge": "1500 rpm", "hemodynamics": "Low Torque", "summary": "Too many instruments in sequence."},
+            {"name": "ProFile", "badge": "1994", "hemodynamics": "150-300 rpm", "summary": "First rotary Ni-Ti; fractures."},
+            {"name": "K3", "badge": "McSpadden", "hemodynamics": "350-500 rpm", "summary": "Better cutting efficiency."},
+            {"name": "Hero", "badge": "Positive Rake", "hemodynamics": "300-600 rpm", "summary": "Looks like an H file."},
+            {"name": "Race", "badge": "Like a Reamer", "hemodynamics": "600-700 rpm", "summary": "More flexible."},
+            {"name": "ProTaper", "badge": "Variable Taper", "hemodynamics": "150-300 rpm", "summary": "Three shaping, three finishing files."}
+        ]
+    },
+    "pulp_ch56_rotary_technique": {
+        "title": "Primary Molar Protocol Explorer (TPD p669-671)",
+        "types": [
+            {"name": "SX", "badge": "Use", "hemodynamics": "Gradual Taper", "summary": "Selective, safe dentin removal."},
+            {"name": "S1", "badge": "Avoid", "hemodynamics": "Too Small", "summary": "Does not prepare the canal."},
+            {"name": "S2", "badge": "Use", "hemodynamics": "Size 20, 4%", "summary": "Fits primary molar canals."},
+            {"name": "F Series", "badge": "Avoid", "hemodynamics": "7-9% Taper", "summary": "Excess apical dentin removed."},
+            {"name": "H File", "badge": "No. 20 or 30", "hemodynamics": "Brushing Motion", "summary": "Cleans the ribbon-shaped canal."},
+            {"name": "Reciproc, Wave-One", "badge": "M-Wire", "hemodynamics": "Reciprocation", "summary": "Several strokes complete 360 degrees."}
+        ]
+    },
     "pulp_ch53_classification_iso": {
         "title": "Instrument Group Explorer (TPD p633-634)",
         "types": [
@@ -1667,6 +1689,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch56_protaper",
+        "title": "File with a Changing Taper",
+        "clue": "A nickel-titanium file for a low-speed handpiece has a triangular section and a taper that changes along its length; S2 is marked on it.",
+        "diagnosis": "ProTaper shaping file S2.",
+        "viva_pearl": "Tip size 20 and 4 percent apical taper suit primary molars (TPD p669)."
+    },
+    {
+        "id": "spot_ch56_unwound",
+        "title": "Unwound Flutes",
+        "clue": "After use in a second tooth a rotary file shows stretched, uneven flutes.",
+        "diagnosis": "Flute distortion of a rotary Ni-Ti file.",
+        "viva_pearl": "Discard at once; even a sound file is discarded after five primary teeth (TPD p671)."
+    },
+    {
         "id": "spot_ch53_barbed",
         "title": "Thin Wire with Hooks",
         "clue": "A short handled soft steel instrument has fine projections slanting towards its handle.",
@@ -2299,6 +2335,15 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch56_rotary_manual",
+        "title": "Rotary versus Manual Preparation (TPD p670-671)",
+        "table": [
+            ["Time", "Rotary: 4 to 5 minutes for all canals", "Manual: longer"],
+            ["Dentin removed", "Rotary: less", "Manual: more"],
+            ["Ribbon canals", "Rotary: needs an H file", "Manual: not described in this chapter"]
+        ]
+    },
     {
         "id": "comp_ch53_k_reamer",
         "title": "K File versus Reamer (TPD p636)",
