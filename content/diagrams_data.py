@@ -2414,8 +2414,142 @@ def _svg_ch29_horizon():
     return "".join(p)
 
 
+def _svg_ch24_energy():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="ENERGY NEED OF THE BODY (TPD p262; TOP p234)")]
+    p.append(_panel(20, 48, 390, 384, "THREE COMPONENTS", "#38bdf8"))
+    for y, h, col, a, b in [(88, 70, "#fbbf24", "Specific dynamic action", "digesting and absorbing food"), (164, 96, "#34d399", "Physical activity", "maintenance, light, moderate, strenuous"), (266, 150, "#38bdf8", "Basal metabolism", "men 1600-1800, women 1200-1450 kcal")]:
+        p.append(f'<rect x="40" y="{y}" width="350" height="{h}" rx="6" fill="{col}" opacity="0.9"/>')
+        p.append(f'<text x="215" y="{y + h / 2 - 3}" fill="#0b1329" font-size="15" font-weight="700" text-anchor="middle">{a}</text><text x="215" y="{y + h / 2 + 17}" fill="#0b1329" font-size="12.5" text-anchor="middle">{b}</text>')
+    p.append(_panel(426, 48, 374, 150, "SPECIFIC DYNAMIC ACTION, PERCENT", "#fbbf24"))
+    for i, (n, v) in enumerate([("Fat", 2), ("Carbohydrate", 6), ("Protein", 12)]):
+        y = 88 + i * 34
+        p.append(f'<text x="442" y="{y + 16}" fill="#e2e8f0" font-size="13">{n}</text><rect x="548" y="{y}" width="{v * 16}" height="22" rx="4" fill="#fbbf24"/><text x="{556 + v * 16}" y="{y + 16}" fill="#f8fafc" font-size="13" font-weight="700">{v}</text>')
+    p.append(_panel(426, 212, 374, 220, "DAILY CALORIES (PROTEIN) BY AGE", "#f472b6"))
+    for i, (n, v, t) in enumerate([("Toddler", 1500, "1200-1500 (18-20 g)"), ("Preschool", 1500, "1500 (22 g)"), ("School", 1800, "1800 (33 g)"), ("Adolescent", 2500, "2500 (50 g)"), ("Adult", 2800, "2800 (55 g)")]):
+        y = 250 + i * 35
+        w = v / 21
+        p.append(f'<text x="442" y="{y + 16}" fill="#e2e8f0" font-size="13">{n}</text><rect x="520" y="{y}" width="{w:.0f}" height="22" rx="4" fill="#f472b6"/><text x="{526 + w:.0f}" y="{y + 16}" fill="#f8fafc" font-size="12">{t}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch24_vitamins():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="VITAMIN DEFICIENCY AND THE MOUTH (TPD p263)")]
+    p.append('<rect x="250" y="330" width="320" height="126" fill="#64748b"/>')
+    p.append('<path d="M300 250 C300 330 330 420 366 420 C384 420 382 340 410 340 C438 340 436 420 454 420 C490 420 520 330 520 250 Z" fill="#fde68a"/>')
+    p.append('<path d="M296 250 C282 170 300 96 350 104 C380 108 390 124 410 124 C430 124 440 108 470 104 C520 96 538 170 524 250 Z" fill="#f8fafc"/>')
+    p.append('<path d="M322 250 C312 190 326 134 356 138 C384 142 392 156 410 156 C428 156 436 142 464 138 C494 134 508 190 498 250 Z" fill="#fde68a"/>')
+    p.append('<path d="M348 250 C344 206 354 180 372 184 L410 198 L448 184 C466 180 476 206 472 250 C466 290 460 320 452 344 C440 320 426 306 410 306 C394 306 380 320 368 344 C360 320 354 290 348 250 Z" fill="#fb7185"/>')
+    p.append('<path d="M250 246 C276 238 290 246 304 268 L316 330 L250 330 Z" fill="#f43f5e"/><path d="M570 246 C544 238 530 246 516 268 L504 330 L570 330 Z" fill="#f43f5e"/>')
+    p.append(_panel(20, 56, 216, 100, "VITAMIN A", "#fbbf24"))
+    p.append(_lines(128, 100, ["Enamel disturbed or", "arrested; irregular dentin;", "caries risk up"], 12.5, 18, anchor="middle"))
+    p.append(_arrow(236, 120, 300, 150, "#fbbf24"))
+    p.append(_panel(20, 176, 216, 100, "VITAMIN C", "#34d399"))
+    p.append(_lines(128, 220, ["Scurvy: red, swollen,", "friable gingiva;", "inadequate dentin"], 12.5, 18, anchor="middle"))
+    p.append(_arrow(236, 240, 270, 262, "#34d399"))
+    p.append(_panel(20, 296, 216, 100, "VITAMIN D", "#38bdf8"))
+    p.append(_lines(128, 340, ["Teeth and alveolar bone", "poorly mineralized;", "enamel hypoplasia"], 12.5, 18, anchor="middle"))
+    p.append(_arrow(236, 360, 272, 380, "#38bdf8"))
+    p.append(_panel(20, 412, 216, 56, "VITAMIN K", "#f472b6"))
+    p.append('<text x="128" y="456" fill="#e2e8f0" font-size="12.5" text-anchor="middle">Bleeding, candidiasis</text>')
+    p.append(_panel(586, 56, 214, 412, "TONGUE SIGNS", "#a78bfa"))
+    for i, (col, a, b, c) in enumerate([("#c026d3", "B2 riboflavin", "Magenta, sore;", "filiform atrophy"), ("#fca5a5", "Niacin", "Tip red, swollen;", "dorsum dry, smooth"), ("#b91c1c", "B12", "Beefy red,", "smooth and glossy")]):
+        y = 92 + i * 124
+        p.append(f'<path d="M604 {y + 6} H664 V{y + 62} C664 {y + 104} 604 {y + 104} 604 {y + 62} Z" fill="{col}"/>')
+        if i == 1:
+            p.append(f'<path d="M604 {y + 62} C604 {y + 104} 664 {y + 104} 664 {y + 62} Z" fill="#dc2626"/>')
+        if i == 0:
+            p.append("".join(f'<circle cx="{614 + (k % 3) * 20}" cy="{y + 22 + (k // 3) * 20}" r="3.5" fill="#fbcfe8"/>' for k in range(9)))
+        p.append(f'<text x="674" y="{y + 28}" fill="#ddd6fe" font-size="13.5" font-weight="700">{a}</text><text x="674" y="{y + 50}" fill="#e2e8f0" font-size="12">{b}</text><text x="674" y="{y + 68}" fill="#e2e8f0" font-size="12">{c}</text>')
+    p.append('<text x="410" y="86" fill="#cbd5e1" font-size="12.5" text-anchor="middle">Enamel, dentin, pulp, gingiva, bone</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch24_groups():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="FOOD GUIDE FOR CHILDREN AND THE FIVE FOOD GROUPS")]
+    p.append(_panel(20, 48, 400, 424, "CHILD'S FOOD GUIDE, SERVINGS (TOP p239)", "#34d399"))
+    p.append(_box(150, 92, 140, 62, "#f43f5e", [("Fats, oils, sweets", "#fecdd3", True), ("Use minimally", "#e2e8f0", False)], 13))
+    p.append(_box(92, 160, 126, 82, "#38bdf8", [("Milk, cheese,", "#bae6fd", True), ("shrikhand", "#bae6fd", True), ("1 1/2 to 2", "#e2e8f0", False)], 13))
+    p.append(_box(222, 160, 126, 82, "#f472b6", [("Meat, fish,", "#fbcfe8", True), ("poultry, egg", "#fbcfe8", True), ("1 to 2", "#e2e8f0", False)], 13))
+    p.append(_box(62, 248, 156, 82, "#34d399", [("Vegetables", "#a7f3d0", True), ("1 to 5", "#e2e8f0", False)], 14))
+    p.append(_box(222, 248, 156, 82, "#a3e635", [("Fruits", "#d9f99d", True), ("1 to 2", "#e2e8f0", False)], 14))
+    p.append(_box(34, 336, 372, 88, "#fbbf24", [("Cereal, wheat, pulses, rice, rava", "#fde68a", True), ("4 to 6", "#e2e8f0", False)], 15))
+    p.append('<text x="220" y="454" fill="#cbd5e1" font-size="12.5" text-anchor="middle">Foundation foods give 75-100% of the RDA (TOP p232)</text>')
+    p.append(_panel(436, 48, 364, 424, "USDA FIVE GROUPS (TPD p264-267)", "#fbbf24"))
+    for i, (n, sv, nu, col) in enumerate([("Vegetable-fruit", "4", "Vitamins A and C, fiber", "#34d399"), ("Bread-cereal", "4", "B vitamins, iron; cheapest", "#fbbf24"), ("Milk-cheese", "3-4", "2/3 calcium, 1/2 riboflavin", "#38bdf8"), ("Meat, fish, beans", "2+", "Protein, iron, B12", "#f472b6"), ("Fats, sweets, alcohol", "0", "Mostly calories", "#f43f5e")]):
+        y = 88 + i * 76
+        p.append(f'<rect x="450" y="{y}" width="336" height="66" rx="8" fill="#13223e" stroke="{col}" stroke-width="1.6"/><circle cx="486" cy="{y + 33}" r="23" fill="{col}"/><text x="486" y="{y + 38}" fill="#0b1329" font-size="15" font-weight="700" text-anchor="middle">{sv}</text>')
+        p.append(f'<text x="522" y="{y + 28}" fill="#f8fafc" font-size="14.5" font-weight="700">{n}</text><text x="522" y="{y + 49}" fill="#cbd5e1" font-size="13">{nu}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch24_pyramid():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="FROM PYRAMID TO PLATE (TPD p267-273)")]
+    p.append(_panel(20, 48, 440, 326, "FOOD GUIDE PYRAMID, 1992: SERVINGS", "#fbbf24"))
+    p.append('<path d="M240 82 L278 146 H202 Z" fill="#f43f5e"/><path d="M200 150 H238 V214 H162 Z" fill="#38bdf8"/><path d="M242 150 H280 L318 214 H242 Z" fill="#f472b6"/><path d="M160 218 H238 V284 H121 Z" fill="#34d399"/><path d="M242 218 H320 L359 284 H242 Z" fill="#a3e635"/><path d="M119 288 H361 L402 358 H78 Z" fill="#fbbf24"/>')
+    for x, y, t in [(208, 180, "Milk"), (272, 180, "Meat"), (190, 250, "Vegetable"), (290, 250, "Fruit"), (240, 318, "Bread, cereal, rice, pasta")]:
+        p.append(f'<text x="{x}" y="{y}" fill="#0b1329" font-size="13" font-weight="700" text-anchor="middle">{t}</text>')
+    for x, y, t in [(208, 200, "2-3"), (272, 200, "2-3"), (190, 271, "3-5"), (290, 271, "2-4"), (240, 342, "6-11")]:
+        p.append(f'<text x="{x}" y="{y}" fill="#0b1329" font-size="14" font-weight="700" text-anchor="middle">{t}</text>')
+    p.append('<text x="290" y="106" fill="#fecdd3" font-size="13" font-weight="700">Fats, oils, sweets</text><text x="290" y="124" fill="#e2e8f0" font-size="12.5">use sparingly</text>')
+    p.append(_panel(476, 48, 324, 326, "MY PLATE, 2011", "#34d399"))
+    p.append('<circle cx="610" cy="234" r="118" fill="#e2e8f0"/>')
+    p.append('<path d="M606 230 V122 A112 112 0 0 0 516 176 L516 176 A112 112 0 0 0 502 209 Z" fill="#f43f5e"/>')
+    p.append('<path d="M606 236 L501 215 A108 108 0 0 0 606 342 Z" fill="#34d399"/>')
+    p.append('<path d="M614 236 V122 A112 112 0 0 1 720 258 Z" fill="#fbbf24"/>')
+    p.append('<path d="M614 242 L718 264 A108 108 0 0 1 614 342 Z" fill="#a78bfa"/>')
+    for x, y, a, b in [(566, 172, "Fruits", "20%"), (558, 270, "Vegetables", "30%"), (660, 190, "Grains", "30%"), (656, 294, "Protein", "20%")]:
+        p.append(f'<text x="{x}" y="{y}" fill="#0b1329" font-size="13.5" font-weight="700" text-anchor="middle">{a}</text><text x="{x}" y="{y + 18}" fill="#0b1329" font-size="13.5" font-weight="700" text-anchor="middle">{b}</text>')
+    p.append('<circle cx="754" cy="124" r="36" fill="#38bdf8"/><text x="754" y="129" fill="#0b1329" font-size="13.5" font-weight="700" text-anchor="middle">Dairy</text>')
+    p.append('<path d="M50 420 H770" stroke="#94a3b8" stroke-width="3"/>')
+    for i, (y, t) in enumerate([("1894", "Atwater"), ("1943", "Basic seven"), ("1957", "Basic four"), ("1974", "Sweden"), ("1979", "Five groups"), ("1992", "Pyramid"), ("2005", "My Pyramid"), ("2011", "My Plate")]):
+        x = 62 + i * 99
+        p.append(f'<circle cx="{x}" cy="420" r="8" fill="#fb7185"/><text x="{x}" y="402" fill="#fda4af" font-size="14" font-weight="700" text-anchor="middle">{y}</text><text x="{x}" y="446" fill="#e2e8f0" font-size="12.5" text-anchor="middle">{t}</text>')
+    p.append('<text x="410" y="480" fill="#fbbf24" font-size="13" text-anchor="middle">Goals: fat 40 to 30%, complex carbohydrate 28 to 48%, cholesterol 300 mg, salt 5 g a day</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch24_drinks():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="DRINKS AND SUGAR BY AGE (AAPD GUIDELINE, DIET p1-3)")]
+    ages = [("0-6 mo", 0), ("6-12 mo", 1), ("1-3 yr", 2), ("4-6 yr", 3), ("7-18 yr", 4)]
+    for n, i in ages:
+        x = 160 + i * 128
+        p.append(f'<rect x="{x}" y="50" width="122" height="30" rx="6" fill="#be123c"/><text x="{x + 61}" y="70" fill="#ffffff" font-size="14" font-weight="700" text-anchor="middle">{n}</text>')
+    rows = [("Milk", [(0, 2, "Breast milk or formula", "#38bdf8"), (2, 3, "Plain milk (stated for under 5)", "#38bdf8")]),
+            ("Water", [(1, 4, "Plain, fluoridated: preferred drink", "#34d399")]),
+            ("Fruit juice", [(0, 2, "None", "#f43f5e"), (2, 1, "4 oz", "#fbbf24"), (3, 1, "4-6 oz", "#fbbf24"), (4, 1, "8 oz", "#fbbf24")])]
+    for r, (n, bars) in enumerate(rows):
+        y = 94 + r * 50
+        p.append(f'<text x="28" y="{y + 25}" fill="#fda4af" font-size="14.5" font-weight="700">{n}</text>')
+        for a, w, t, col in bars:
+            p.append(f'<rect x="{160 + a * 128}" y="{y}" width="{w * 128 - 6}" height="40" rx="6" fill="{col}"/><text x="{160 + a * 128 + (w * 128 - 6) / 2}" y="{y + 25}" fill="#0b1329" font-size="13.5" font-weight="700" text-anchor="middle">{t}</text>')
+    p.append('<text x="28" y="269" fill="#fda4af" font-size="14.5" font-weight="700">Added sugar</text>')
+    p.append('<rect x="160" y="244" width="314" height="40" rx="6" fill="#f43f5e"/><text x="317" y="269" fill="#0b1329" font-size="13.5" font-weight="700" text-anchor="middle">None under 2 years</text>')
+    p.append('<rect x="480" y="244" width="314" height="40" rx="6" fill="#fbbf24"/><text x="637" y="269" fill="#0b1329" font-size="13.5" font-weight="700" text-anchor="middle">Under 25 g a day</text>')
+    p.append(_panel(20, 304, 780, 128, "TEASPOONS OF SUGAR", "#f472b6"))
+    for i, (n, v, col) in enumerate([("Whole day limit", 6, "#34d399"), ("One 12 oz can of soda", 10, "#f43f5e")]):
+        y = 344 + i * 42
+        p.append(f'<text x="40" y="{y + 19}" fill="#e2e8f0" font-size="13.5">{n}</text>')
+        for k in range(v):
+            p.append(f'<rect x="{210 + k * 50}" y="{y}" width="42" height="28" rx="5" fill="{col}"/>')
+        p.append(f'<text x="{218 + v * 50}" y="{y + 20}" fill="#f8fafc" font-size="15" font-weight="700">about {v}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "prev_ch24_definitions_energy_rda" in ch_id:
+        return _svg_ch24_energy()
+    if "prev_ch24_vitamins_minerals" in ch_id:
+        return _svg_ch24_vitamins()
+    if "prev_ch24_food_groups_servings" in ch_id:
+        return _svg_ch24_groups()
+    if "prev_ch24_pyramid_myplate_goals" in ch_id:
+        return _svg_ch24_pyramid()
+    if "prev_ch24_aapd_beverages_sugar" in ch_id:
+        return _svg_ch24_drinks()
     if "prev_ch29_environment_foods_metabolism" in ch_id:
         return _svg_ch29_metabolism()
     if "prev_ch29_history_milestone_studies" in ch_id:
@@ -2608,6 +2742,26 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "prev_ch24_definitions_energy_rda": {
+        "title": "Rent, Travel and Bank Charges",
+        "analogy": "Basal metabolism is the rent you pay even when you stay in bed. Activity is travel, more on busy days. Specific dynamic action is the bank charge for every deposit, and protein carries the highest charge."
+    },
+    "prev_ch24_vitamins_minerals": {
+        "title": "Tools, Not Bricks",
+        "analogy": "Vitamins are the workmen's tools and minerals are part of the bricks. With no tools the bricks lie unused; with no bricks the tools have nothing to build."
+    },
+    "prev_ch24_food_groups_servings": {
+        "title": "A Cricket Team",
+        "analogy": "Each food group plays its own position. Eleven bowlers do not make a team, and extra bread cannot do the job of milk."
+    },
+    "prev_ch24_pyramid_myplate_goals": {
+        "title": "From a Map to a Photograph",
+        "analogy": "The pyramid is a map that must be explained. The plate is a photograph of dinner: look at your own plate and see what is missing."
+    },
+    "prev_ch24_aapd_beverages_sugar": {
+        "title": "A Daily Sugar Purse",
+        "analogy": "A child starts each day with about six coins of sugar to spend. One can of soda costs ten, so the purse is empty before lunch."
+    },
     "prev_ch29_environment_foods_metabolism": {
         "title": "Salary, Savings and Spending",
         "analogy": "Fluoride is paid into the blood through the stomach. Some is saved in bone and teeth, and the kidney spends the rest within a day."
@@ -2987,6 +3141,31 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "prev_ch24_definitions_energy_rda": [
+        {"q": "Define BMR.", "a": "Kilocalories expended per square meter of body surface per hour (TPD p262)."},
+        {"q": "SDA of protein?", "a": "12 percent (TPD p262)."},
+        {"q": "RDA published since?", "a": "1943, by the Food and Nutrition Board (TPD p262)."}
+    ],
+    "prev_ch24_vitamins_minerals": [
+        {"q": "Magenta tongue?", "a": "Riboflavin deficiency (TPD p263)."},
+        {"q": "RDA of vitamin C?", "a": "60 mg/day (TPD p263)."},
+        {"q": "What in spinach binds calcium?", "a": "Oxalic acid (TPD p264)."}
+    ],
+    "prev_ch24_food_groups_servings": [
+        {"q": "Most economical food group?", "a": "Bread and cereal (TPD p265)."},
+        {"q": "Milk servings for a child?", "a": "3 to 4 (TPD p265); 1 1/2 to 2 (TOP p239)."},
+        {"q": "RDA covered by foundation foods?", "a": "75 to 100 percent (TOP p232)."}
+    ],
+    "prev_ch24_pyramid_myplate_goals": [
+        {"q": "First food guide?", "a": "Basic seven, 1943 (TPD p267)."},
+        {"q": "First food pyramid?", "a": "Sweden, 1974 (TPD p269)."},
+        {"q": "My Plate percentages?", "a": "Grains 30, vegetables 30, fruits 20, protein 20 (TPD p269)."}
+    ],
+    "prev_ch24_aapd_beverages_sugar": [
+        {"q": "Juice before 1 year?", "a": "None (AAPD Diet p2)."},
+        {"q": "Daily added sugar limit for a child?", "a": "Under 25 g, about 6 teaspoons (AAPD Diet p3)."},
+        {"q": "Sugar in a 12 oz soda?", "a": "About 10 teaspoons (AAPD Diet p3)."}
+    ],
     "prev_ch29_environment_foods_metabolism": [
         {"q": "Plasma half-life of fluoride?", "a": "4 to 10 hours (TPD p326)."},
         {"q": "Dental tissue with the most fluoride?", "a": "Cementum, 4500 ppm (TPD p326)."},

@@ -2,6 +2,54 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "prev_ch24_definitions_energy_rda": {
+        "title": "Daily Need by Age Explorer (TOP p234)",
+        "types": [
+            {"name": "Toddler", "badge": "1200-1500 kcal", "hemodynamics": "18-20 g Protein", "summary": "Cereals 2 1/3 servings, milk 1 1/2 servings a day."},
+            {"name": "Preschool", "badge": "1500 kcal", "hemodynamics": "22 g Protein", "summary": "Milk is highest among children: 2 1/2 servings, 250 mL."},
+            {"name": "School", "badge": "1800 kcal", "hemodynamics": "33 g Protein", "summary": "Cereals 3 servings, pulses 2 servings."},
+            {"name": "Adolescent", "badge": "2500 kcal", "hemodynamics": "50 g Protein", "summary": "Cereals 4 servings, green leafy vegetables 2 1/2 servings."}
+        ]
+    },
+    "prev_ch24_vitamins_minerals": {
+        "title": "Vitamin Deficiency Explorer (TPD p263)",
+        "types": [
+            {"name": "Riboflavin", "badge": "1.5 mg/day", "hemodynamics": "Magenta Tongue", "summary": "Angular cheilosis, atrophy of filiform papillae, shiny red lips."},
+            {"name": "Vitamin B12", "badge": "Animal Foods Only", "hemodynamics": "Beefy Red Tongue", "summary": "Smooth glossy tongue, epithelial dysplasia, taste loss, xerostomia."},
+            {"name": "Vitamin C", "badge": "60 mg/day", "hemodynamics": "Scurvy", "summary": "Red swollen friable gingivae and inadequate dentin."},
+            {"name": "Vitamin A", "badge": "5000 IU", "hemodynamics": "Enamel Disturbed", "summary": "Irregular tubular dentin and increased caries risk."},
+            {"name": "Vitamin D", "badge": "400 IU", "hemodynamics": "Rickets", "summary": "Incomplete mineralization of teeth and alveolar bone."}
+        ]
+    },
+    "prev_ch24_food_groups_servings": {
+        "title": "USDA Five Group Explorer (TPD p265-267)",
+        "types": [
+            {"name": "Vegetable-Fruit", "badge": "4 Servings", "hemodynamics": "Vitamins A and C", "summary": "One good vitamin C source daily; one serving is half a cup."},
+            {"name": "Bread-Cereal", "badge": "4 Servings", "hemodynamics": "B Vitamins, Iron", "summary": "Most economical source of nutrients; prefer whole grain."},
+            {"name": "Milk-Cheese", "badge": "3 to 4 Servings", "hemodynamics": "Two-Thirds of Calcium", "summary": "Low in vitamin C and iron."},
+            {"name": "Meat, Fish, Beans", "badge": "2 or More", "hemodynamics": "Protein and B12", "summary": "Usually the most expensive items in the diet."},
+            {"name": "Fats, Sweets, Alcohol", "badge": "None Defined", "hemodynamics": "Mostly Calories", "summary": "Vegetable oil gives vitamin E and essential fatty acids."}
+        ]
+    },
+    "prev_ch24_pyramid_myplate_goals": {
+        "title": "Food Guide Timeline Explorer (TPD p267-273)",
+        "types": [
+            {"name": "Basic Seven", "badge": "1943", "hemodynamics": "Wartime Rationing", "summary": "First food guide; butter and margarine formed group seven."},
+            {"name": "Basic Four", "badge": "1957", "hemodynamics": "Four Groups", "summary": "Vegetables and fruits, milk, meat, cereals and breads."},
+            {"name": "Five Group Guide", "badge": "1979", "hemodynamics": "Plus Fats, Sweets", "summary": "Fats, sweets and alcohol added to the basic four."},
+            {"name": "Food Guide Pyramid", "badge": "1992", "hemodynamics": "Servings", "summary": "Bread 6-11 at the base; fats and sweets at the tip."},
+            {"name": "My Plate", "badge": "2011", "hemodynamics": "30-30-20-20", "summary": "Grains, vegetables, fruits, protein, with a dairy circle."}
+        ]
+    },
+    "prev_ch24_aapd_beverages_sugar": {
+        "title": "Fruit Juice Limit Explorer (AAPD Diet p2)",
+        "types": [
+            {"name": "Under 1 Year", "badge": "No Juice", "hemodynamics": "Breast Milk, Formula", "summary": "Plain fluoridated water from 6 months once solids start."},
+            {"name": "1 to 3 Years", "badge": "4 oz a Day", "hemodynamics": "Maximum", "summary": "Not at bedtime and not in containers for easy sipping."},
+            {"name": "4 to 6 Years", "badge": "4 to 6 oz", "hemodynamics": "Maximum", "summary": "Fresh fruit is preferred to juice."},
+            {"name": "7 to 18 Years", "badge": "8 oz a Day", "hemodynamics": "Maximum", "summary": "Water stays the preferred drink; added sugar under 25 g."}
+        ]
+    },
     "prev_ch29_environment_foods_metabolism": {
         "title": "Fluoride Belt Explorer: India (TPD p325)",
         "types": [
@@ -1021,6 +1069,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch24_magenta",
+        "title": "A Purple-Red Tongue",
+        "clue": "A child on a poor diet has cracked corners of the mouth, shiny red lips and a sore magenta tongue with enlarged fungiform papillae.",
+        "diagnosis": "Riboflavin (vitamin B2) deficiency.",
+        "viva_pearl": "B12 gives a beefy red, smooth and glossy tongue instead (TPD p263)."
+    },
+    {
+        "id": "spot_ch24_plate",
+        "title": "A Plate in Four Colors",
+        "clue": "A chart shows a plate in four slightly different sections with a small circle beside it.",
+        "diagnosis": "My Plate, USDA, 2 June 2011; the circle is dairy.",
+        "viva_pearl": "Grains 30, vegetables 30, fruits 20, protein 20 percent (TPD p269)."
+    },
+    {
+        "id": "spot_ch24_stairs",
+        "title": "A Pyramid with a Staircase",
+        "clue": "A pyramid is drawn in vertical colored wedges with a figure climbing stairs on its left side.",
+        "diagnosis": "My Pyramid, USDA, 15 April 2005.",
+        "viva_pearl": "Stairs mean exercise; the white tip means discretionary calories (TPD p269)."
+    },
+    {
         "id": "spot_ch29_snowcap",
         "title": "White Tips and Fine Lines",
         "clue": "A child from an endemic village has fine white lines along the perikymata, best seen when dried, and opaque white cusp tips.",
@@ -1345,6 +1414,25 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_pyramid_plate",
+        "title": "Food Guide Pyramid versus My Plate (TPD p269)",
+        "table": [
+            ["Year", "Pyramid: 1992", "My Plate: 2011"],
+            ["Amounts", "Pyramid: servings", "My Plate: percent of plate"],
+            ["Largest share", "Pyramid: bread, 6-11 servings", "My Plate: grains and vegetables, 30 percent each"],
+            ["Fats and sweets", "Pyramid: at the tip, sparingly", "My Plate: not shown"]
+        ]
+    },
+    {
+        "id": "comp_ssb_scb",
+        "title": "Sugar-Sweetened versus Sugar-Containing Beverages (AAPD Diet p2)",
+        "table": [
+            ["Sugar", "SSB: added", "SCB: added or natural"],
+            ["Example", "SSB: soda, sports drink", "SCB: also 100 percent juice"],
+            ["Advice", "SSB: avoid", "SCB: juice within age limits"]
+        ]
+    },
     {
         "id": "comp_naf_snf2",
         "title": "Sodium versus Stannous Fluoride (TPD p333-335)",
