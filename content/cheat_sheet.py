@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -37,6 +37,7 @@ CHAPTERS = [
             "Diet counseling: worst is sticky sucrose between meals; exposures x 20 min; diet score = food (max 96) + nutrient - sweet (x5, x10, x15); 56 or less = modify diet; nondirective approach; 8 steps; follow-up at 2 weeks; awareness, interest, involvement, action, habit (TPD p274-279; TOP p232-238).",
             "Plaque control: WHO 1978; two-tone, Block 1975, old blue and new red; SLS 1.2%; NaF 0.24% = 1100 ppm; Addis 1780, DuPont 1938, Woog 1954; head 15, 19, 22, 25 mm; scrub then Bass (45 degrees); Jenkins: brush before meals; Parmly 1819, 18 inches; chlorhexidine 0.12-0.2%, 5 h saliva, 12 h surfaces (TPD p296-315).",
             "Disabled child: same goals, modified means; hygienist leads, checklist monitors; 5 support levels; 5 positions; grasp: velcro, closure: thick grip, manipulation: Superbrush or powered, reach: long handle; chlorhexidine by spray or swab; fluoride gel by brush, trays usually contraindicated (TPD p317-321).",
+            "Infant and parent: microbes 6-8 h after birth; first visit within 6 months of first tooth; Nowak 1995 guidance, 1997 first visit; gum pads first week, 2 x 2 inch gauze, twice a day; bottle dilution 1/3, 2/3, water; recall 3 months high risk, 6 months low; paste once, twice, thrice by age; injuries 12-30 months (TOP p217-230).",
             "Sealants: Simonsen 1978; Nagano V 34, IK 26, I 19, U 14, inverted Y 7%; Buonocore 1955, Bowen 1965, Nuva-Seal 1971; 37% acid, 30 s primary, 20 s permanent, wash 30, dry 15, re-etch 10; ages 3-4, 6-7, 11-13 (TPD p280-289; TOP p242).",
             "Fluorides: 1 ppm; ppm = 0.34/E; school 4.5 times; NaF 2% x 4, SnF2 8% yearly, APF 1.23% twice a year; Duraphat 22,600 ppm; supplements 0.25, 0.50, 1.00 mg; safe 8-16, toxic 16-32, lethal 32-64 mg/kg; act at 5 and 15 mg/kg; Dean 0-4, TF 0-9; Nalgonda 1974 (TPD p331-343)."
         ],
@@ -475,6 +476,27 @@ CHAPTERS = [
 | **Chlorhexidine** | Spray or swab | TPD p321 |
 | **Fluoride gel** | Toothbrush after brushing; trays usually contraindicated | TPD p321 |
 | **Positions** | Wheelchair, bed or sofa, floor lying, beanbag, floor sitting | TPD p321 |"""
+            },
+            {
+                "title": "23. Master Matrix: Infant Oral Health and Parent Counselling (TOP 6.1, 6.2)",
+                "content": """| Item | Key point | Source |
+| :--- | :--- | :--- |
+| **Microbes** | Established 6 to 8 hours after birth | TOP p217 |
+| **First visit** | Within six months of the first primary tooth; by 6 months of age in the parent list | TOP p219, p224 |
+| **Goal of visit** | Nowak 1997: risk, prevention, guidance, periodicity | TOP p218 |
+| **Predictor** | Grindefford 1995: mother's education | TOP p219 |
+| **High; low risk** | Recall 3 months; 6 months | TOP p218 |
+| **Anticipatory guidance** | Nowak 1995: needs at each stage of life | TOP p221 |
+| **Breast feeding** | IgA, muscle activity; not at will at night | TOP p219-220 |
+| **Bottle dilution** | Johnson 1997: 1/3, 2/3, water | TOP p223 |
+| **Weaning** | 5 to 6 months; vegetables before fruits | TOP p220, p224 |
+| **Gum pads** | First week; 2 x 2 inch gauze; twice a day; 2 to 3 minutes | TOP p222 |
+| **Parent counselling** | Educate on status, care and prevention | TOP p225 |
+| **Five nots** | Fear, threat, shame, promise, bribe | TOP p225-226 |
+| **3 to 6 years** | Parent brushes at bedtime; paste once a day | TOP p228 |
+| **6 to 12 years** | Sealants; paste twice a day; skill by 10 years | TOP p228-229 |
+| **Adolescent** | Compliance, braces, tobacco; paste thrice a day | TOP p229 |
+| **Injury** | 12 to 30 months; milk or saline; mouth guard | TOP p230 |"""
             }
         ]
     }

@@ -33,88 +33,93 @@
 28. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
 29. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
 30. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
-31. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
-32. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
-33. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
-34. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
-35. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
-36. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
-37. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
-38. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
-39. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
-40. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
-41. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
-42. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
-43. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
-44. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
-45. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
-46. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
-47. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
-48. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
-49. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
-50. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
-51. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
-52. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
-53. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
-54. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
-55. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
-56. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
-57. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
-58. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
-59. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
-60. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
-61. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
-62. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
-63. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
-64. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
-65. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
-66. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
-67. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
-68. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
-69. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
-70. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
-71. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
-72. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-73. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
-74. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
-75. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
-76. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
-77. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
-78. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
-79. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
-80. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
-81. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
-82. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
-83. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
-84. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
-85. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
-86. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
-87. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-88. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
-89. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
-90. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
-91. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
-92. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
-93. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-94. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-95. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-96. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-97. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-98. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-99. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-100. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-101. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-102. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-103. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-104. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-105. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-106. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-107. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-108. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-109. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-110. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-111. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-112. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+31. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
+32. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
+33. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
+34. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
+35. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
+36. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
+37. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
+38. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
+39. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
+40. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
+41. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
+42. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
+43. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
+44. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
+45. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
+46. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
+47. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
+48. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
+49. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
+50. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
+51. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
+52. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
+53. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
+54. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
+55. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
+56. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
+57. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
+58. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
+59. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
+60. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
+61. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
+62. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
+63. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
+64. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
+65. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
+66. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
+67. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
+68. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
+69. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
+70. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
+71. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
+72. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
+73. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
+74. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
+75. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
+76. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
+77. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
+78. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+79. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+80. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+81. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+82. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+83. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+84. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
+85. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
+86. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
+87. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
+88. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
+89. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
+90. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
+91. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
+92. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
+93. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+94. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+95. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
+96. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
+97. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
+98. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+99. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+100. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+101. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+102. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+103. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+104. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+105. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+106. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+107. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+108. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+109. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+110. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+111. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+112. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+113. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+114. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+115. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+116. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+117. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -5493,6 +5498,795 @@ Draw a **scale of identity** from the self-directed to the defiant and unadjuste
 - Why does an adolescent regress to childlike behavior? (Answer: Defense mechanism to an unpleasant experience [TOP p182].)
 - Role of the dentist? (Answer: Parent surrogate who respects the adolescent and gives him responsibility [TOP p182-183].)
 - Which restoration can change behavior in rampant caries? (Answer: Temporary esthetic anterior restorations [TOP p181].)
+
+
+---
+
+<a id='prev_ch03_infant_oral_health_care'></a>
+## Infant Oral Health Care: Rationale, Approach and Risk-Based Care
+**Category:** Preventive Dentistry | **Standard:** Long Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Infant oral health care is primordial or primary prevention, started before disease (TOP Reference, p217).
+- Microorganisms are established in the mouth within 6 to 8 hours of birth (TOP p217).
+- Streptococcus mutans is transmitted from mother to infant and gains a foothold just after eruption (TOP p217-218).
+- Nowak 1997: first visit assesses risk, starts prevention, gives guidance, sets recall (TOP p218).
+- Steps: history, examination, risk assessment, therapy (TOP p219).
+- First visit: within six months of eruption of the first primary tooth (TOP p219).
+- Recall: high risk every 3 months, low risk every 6 months (TOP p218).
+
+> [!TIP]
+> **Clinical Pearl:** Ask about the mother's education and her own caries. Socio-demographic factors predict early caries, and a high caries level in the mother can appear in the child (TOP p219, p223).
+
+> [!NOTE]
+> **Layman's Intuition — Guarding an Empty House:**
+> It is easier to keep intruders out of an empty house than to throw them out later. The first settlers open the door for worse ones, so the guard must be there before they arrive.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** What are the reasons for starting oral health care in infants? Summarize the various measures involved (*TOP self-assessment, p224*).
+* **Short Notes (5 Marks each):** (a) Modalities of treatment based on risk assessment; (b) Timing and goals of the first dental visit; (c) Role of the dentist in infant oral health.
+* **Brief Answers (2 Marks each):** (1) What do you understand by colonization of pioneer bacteria? (*TOP p224*); (2) When does the oral cavity get invaded with microorganisms? (*TOP p224*); (3) Define infant; (4) Teething advice; (5) Recall interval in a high risk child.
+
+**Source note:** TPD Reference Chapter 3 is missing from this copy of the book. TOP 6.1 stands in for it.
+
+
+#### 2. Why Infant Oral Health Care?
+
+*(TOP Reference, p217-218)*
+
+* An **infant** is a child who has not yet reached the age of **one year**.
+* Industrialized countries may claim a fall in caries, but in India incidence is still rising. Measures begun **before** disease are effective.
+
+### Microbial Basis
+
+* The oral mucosa is the **first** site in the body where microorganisms are established, within **6 to 8 hours** of birth.
+* Most are transient; **Streptococcus** is consistently present within a few hours.
+* **Tooth eruption** changes the flora in quality and quantity. **Pioneer bacteria** colonize first and give a substrate for **secondary invaders**, which are generally more pathogenic. Care at this stage prevents the secondary colonization.
+
+### Six Reasons
+
+1. **Infectious disease:** *S. mutans* passes from mother to infant. A cariogenic weaning diet causes rapid destruction; low pH drinks cause **erosion**; faulty feeding causes **nursing bottle caries**.
+2. **Traumatic injuries:** poor motor coordination.
+3. **Habits:** thumb sucking begins now and may persist.
+4. **Child abuse and neglect** may be detected.
+5. **Handicapped children, cleft lip and palate** need attention from birth.
+6. **Speech and language problems** need early detection.
+
+
+#### 3. Goal of the First Visit
+
+> "the goal of the first oral supervision visit is to assess the risk for dental disease, initiate a preventive program, provide anticipating guidance and decide on the periodicity of subsequent visits" - Nowak (1997) *(TOP p218)*
+
+**Timing: two statements in the same chapter**
+
+* "within the first six months of the eruption of the first primary tooth" *(TOP p219)*.
+* "at least by the time the baby is 6 months of age" *(TOP p224, guidelines to parents)*.
+
+
+#### 4. How to Proceed
+
+*(TOP Reference, p219)*
+
+1. **History:** prenatal, birth and postnatal; demographic details. **Grindefford (1995):** socio-demographic factors, importantly the **mother's education**, are a significant predictor of early caries.
+2. **Examination:** general assessment first, for systemic problems; then a thorough oral examination.
+3. **Risk assessment:** diet, amount of plaque, feeding practices. **Customize** the protocol; do not generalize.
+4. **Therapy:** restorative or prophylactic measures as needed.
+
+### Eruption Guide for Parents
+| Age | Teeth erupted |
+| :--- | :--- |
+| **6-10 months** | Bottom front teeth, then top front or side bottom front teeth |
+| **9-13 months** | Top front teeth |
+| **13-19 months** | First molars, then canines, then second molar |
+| **2 1/2-3 years** | All the teeth |
+
+A difference of **6 to 12 months** can be considered normal.
+
+### Teething Advice
+
+* Explain the signs of teething.
+* **Discourage** rubbing honey on the gums: it predisposes to caries.
+* **Acceptable:** teething toys or hard sugar-free rusks.
+
+
+#### 5. Treatment Based on Risk Assessment
+
+*(TOP Reference, p218, Table 6.1; read from page image)*
+
+| Group | Professional therapy | Home care |
+| :--- | :--- | :--- |
+| **High risk** | Oral prophylaxis; complete rehabilitation of all carious lesions; antimicrobial therapy (chlorhexidine gel); pit and fissure sealants, specially in young permanent teeth; topical fluoride, preferably **varnish**; diet modification; dental health education; recall **every 3 months** | Supervised home care with disclosing agents; home fluoride application; sustained release fluoride tablets; self gel applications; fluoride dentifrice if not in use, **above 4 years**; salivary substitutes in xerostomia; chewing gum with anticariogenic properties |
+| **Low risk** | **Annual** topical application; regular recall at **6 months**; dental health education | Fluoride dentifrice, if not in use |
+
+### The Wider Preventive Program *(TOP p217)*
+
+* Infant oral health care.
+* Parent counselling and diet counselling.
+* Fluoride programs.
+* Pit and fissure sealants.
+* Other methods on the horizon.
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **3 and 6 months:** recall for high and low risk *(TOP p218)*.
+* **Catch question:** are the pioneer bacteria the harmful ones? The secondary invaders are generally more pathogenic *(TOP p217)*.
+* **Catch question:** first look at the teeth? No, general assessment first *(TOP p219)*.
+* **Catch question:** preferred topical fluoride in high risk? Varnish *(TOP p218)*.
+
+
+#### 7. Must-Draw Diagram: Birth to First Visit
+
+Draw a **timeline** from birth (6 to 8 hours, microorganisms) through eruption (pioneer, then secondary bacteria) to the first visit, with the **four-step approach** and the **risk table** below it. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### High Risk versus Low Risk Child (TOP p218)
+
+| Feature | High risk | Low risk |
+| --- | --- | --- |
+| Recall | Every 3 months | 6 months |
+| Topical fluoride | Application, preferably varnish | Annual application |
+| Home care | Supervised, with several fluoride and saliva aids | Fluoride dentifrice |
+| Other | Rehabilitation, chlorhexidine gel, sealants | Dental health education |
+
+
+##### Pioneer Bacteria versus Secondary Invaders (TOP p217)
+
+| Feature | Pioneer bacteria | Secondary invaders |
+| --- | --- | --- |
+| Order | First | Later |
+| Role | Give a substrate | Attach to it |
+| Pathogenicity | Less | Generally more |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Timeline from birth to first dental visit with microbial events, the four-step approach, and the high and low risk care table.
+
+
+### High-Yield Viva Voce Pearls
+- Who is an infant? (Answer: A child who has not yet reached the age of one year [TOP p217].)
+- When are microorganisms established in the mouth? (Answer: Within 6 to 8 hours after birth [TOP p217].)
+- Which organism is consistently present early? (Answer: Streptococcus [TOP p217].)
+- What are pioneer bacteria? (Answer: The first colonizers, which give a substrate for secondary invaders [TOP p217].)
+- From whom does the infant get S. mutans? (Answer: The mother [TOP p217].)
+- Give reasons for infant oral health care. (Answer: Infectious disease, trauma, habits, abuse and neglect, handicap or cleft, and speech problems [TOP p217-218].)
+- State Nowak's goal of the first visit. (Answer: Assess risk, initiate a preventive program, give guidance and decide the recall interval [TOP p218].)
+- When should the first dental visit be? (Answer: Within six months of eruption of the first primary tooth [TOP p219]; by 6 months of age in the parent guidelines [TOP p224].)
+- What did Grindefford find? (Answer: Socio-demographic factors, importantly the mother's education, predict early caries [TOP p219].)
+- Normal variation in eruption? (Answer: 6 to 12 months [TOP p219].)
+- Is honey good for teething? (Answer: No, it predisposes to caries; use teething toys or sugar-free rusks [TOP p219].)
+- Recall for a high risk child? (Answer: Every 3 months [TOP p218].)
+- Antimicrobial for a high risk child? (Answer: Chlorhexidine gel [TOP p218].)
+- What is assessed for risk? (Answer: Dietary factors, amount of plaque and feeding practices [TOP p219].)
+
+
+---
+
+<a id='prev_ch03_feeding_weaning_pacifiers'></a>
+## Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers
+**Category:** Preventive Dentistry | **Standard:** Short Notes Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Breast milk has nutritional, systemic and immunologic advantages over formula (TOP Reference, p219-220).
+- Prolonged, at will, night breast feeding beyond weaning age is linked with nursing caries (TOP p219).
+- Bottle as a pacifier before and during sleep causes devastating nursing caries (TOP p220).
+- Colostrum: IgA, maternal macrophages, gut control factor (TOP p220).
+- Vegetables before fruits at weaning (TOP p220).
+- Dilute the sleep-time bottle: 1/3, 2/3, then only water over 3 weeks (TOP p223).
+- Semi-solid food by 5 to 6 months (TOP p224).
+
+> [!TIP]
+> **Clinical Pearl:** Do not just forbid the night bottle. Give the three-week dilution plan: one third water, two thirds water, only water (TOP p223).
+
+> [!NOTE]
+> **Layman's Intuition — Turning Down the Light:**
+> Switch off a child's night light at once and there are tears. Dim it over three weeks and the child barely notices. The sleep-time bottle fades the same way, with water.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss infant feeding practices and their dental importance.
+* **Short Notes (5 Marks each):** (a) List out the differences between breast and bottle feeding (*TOP self-assessment, p224*); (b) Weaning; (c) Pacifiers.
+* **Brief Answers (2 Marks each):** (1) Define weaning; (2) Colostrum; (3) Gradual dilution of the bottle; (4) Nuk nipple; (5) Tips on bottle feeding.
+
+
+#### 2. Breast Feeding versus Bottle Feeding
+
+*(TOP Reference, p220, Table 6.2; read from page image)*
+
+| Aspect | Breast feeding | Bottle feeding |
+| :--- | :--- | :--- |
+| **Function: muscles** | Stimulates muscles around the mouth and tongue activity: normal growth of teeth and jaws | Muscles do not work hard; growth may be affected |
+| **Function: flow** | On demand | Continuous flow does not let muscles work |
+| **Function: gravity** | Works correctly on swallowing muscles | Lying on the back keeps the tongue in an unnatural forward position to keep from drowning |
+| **Nutrition** | Complete source of all required nutrients; easily digestible | May be incomplete; its fat is hard for some to digest |
+| **Lactoalbumin** (sulfur containing amino acids) | Higher percentage | Less |
+| **Vitamins** such as C and D | Higher percentage | Not sufficient |
+| **Immunologic** | Colostrum rich in **IgA**, with **maternal macrophages** | Lacks this defence |
+| **Gut** | Colostrum may contain a gut control factor and stimulate growth of the GI tract | No colostrum |
+| **Intake** | Infant controls own intake | No control on overfeeding; more weight gain in the first year |
+| **Ear and respiratory infections** | Reduced risk | More common |
+| **Deleterious habits** | Decreased incidence | High incidence |
+
+**Print note:** the breast column says it "reduces possibility of feeding"; **overfeeding** is probably meant *(extra: not in the source)*.
+
+**The other side:** prolonged and at will breast feeding beyond weaning time, specially through the night, is associated with **nursing caries** *(p219)*.
+
+
+#### 3. Bottle Feeding: Risk and Tips
+
+* Busy parents quieten a crying child with a bottle of milk or sweetened drink. Given often before and during **sleep**, when saliva does little cleansing, it causes a **devastating pattern of nursing caries**. Explain the acid process with a simple diagram *(TOP p220)*.
+
+### Tips for Parents *(TOP p220-221)*
+
+* Give the child more **attention**.
+* **Remove the bottle** immediately after feeding.
+* Substitute the milk or nonsweetened juice with **plain boiled water**.
+* Keep the baby **upright** with a bottle.
+* Use a nipple with a **small hole**, so that the muscles work.
+* Introduce a **cup** as soon as possible.
+* Feed at **intervals**; never use the bottle as a pacifier.
+* Give **water** after the feed and clean the mouth, preferably after every meal or at least once a day.
+
+### Nipples *(TOP p221, Fig 6.1)*
+The figure compares the **Nuk** nipple (printed "Nuk sugar"), broad with a flattened oval lumen, and the **conventional** nipple, narrow and round.
+
+
+#### 4. Weaning
+
+> "Weaning is a process of expanding the diet to include foods and drinks other than breast milk or milk formulae." *(TOP p219)*
+
+* Introduce **vegetables before fruits**: the infant learns to accept them, while sweeter fruits are naturally welcomed *(p220)*.
+* Start semi-solids by **5 to 6 months** and reduce bottle or breast *(p224)*.
+* Choose weaning foods free of, or low in, **nonmilk extrinsic sugars** *(p223)*.
+
+### Stopping the Sleep-Time Bottle *(Johnson 1997, TOP p223)*
+At **10 months** the child is assertive and parents may give in. Dilute gradually:
+
+| Week | Bottle |
+| :--- | :--- |
+| **1** | 1/3 water |
+| **2** | 2/3 water |
+| **3** | Only water |
+
+
+#### 5. Pacifiers
+
+*(TOP Reference, p221)*
+
+**Disadvantages:**
+
+* Dipped in **honey or sugar**: more caries.
+* **Malocclusion.**
+* **Unhygienic:** infections and gastrointestinal disorders.
+
+**Types shown in the figures:** Edwall's physiologic pacifier; Edward's functional nursing nipple; primary and secondary pacifiers.
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** can breast feeding cause caries? Yes, if prolonged, at will and at night *(TOP p219)*.
+* **Catch question:** fruits or vegetables first? Vegetables *(TOP p220)*.
+* **Catch question:** why a small hole in the nipple? To make the muscles work *(TOP p221)*.
+
+
+#### 7. Must-Draw Diagram: Two Feeds and the Fading Bottle
+
+Draw a **two-column chart** of breast and bottle feeding, and **three bottles** with rising water levels for weeks 1, 2 and 3. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Breast versus Bottle Feeding (TOP p220)
+
+| Feature | Breast | Bottle |
+| --- | --- | --- |
+| Muscle activity | Stimulated | Little work |
+| Milk flow | On demand | Continuous |
+| Immunity | IgA and macrophages in colostrum | Lacking |
+| Overfeeding | Infant controls intake | No control |
+| Habits | Decreased | High incidence |
+
+
+##### Nuk versus Conventional Nipple (TOP p221, Fig 6.1)
+
+| Feature | Nuk | Conventional |
+| --- | --- | --- |
+| Side view | Broad and contoured | Narrow |
+| Cross section | Flattened oval lumen | Round |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two-column chart of breast and bottle feeding effects, with three bottles showing one third, two thirds and full water in weeks 1 to 3.
+
+
+### High-Yield Viva Voce Pearls
+- Define weaning. (Answer: Expanding the diet to include foods and drinks other than breast milk or milk formulae [TOP p219].)
+- Which antibody is rich in colostrum? (Answer: IgA [TOP p220].)
+- Which protein is higher in breast milk? (Answer: Lactoalbumin, rich in sulfur containing amino acids [TOP p220].)
+- How does breast feeding help the jaws? (Answer: It stimulates the muscles around the mouth and tongue activity [TOP p220].)
+- Tongue position in a bottle-fed child lying down? (Answer: Unnatural forward position [TOP p220].)
+- When is breast feeding harmful to teeth? (Answer: When prolonged and at will beyond weaning time, specially at night [TOP p219].)
+- Why is the night bottle dangerous? (Answer: There is little cleansing action of saliva [TOP p220].)
+- Which food is introduced first, vegetable or fruit? (Answer: Vegetable [TOP p220].)
+- Position for bottle feeding? (Answer: Upright [TOP p221].)
+- How is the sleep-time bottle stopped? (Answer: One third, two thirds, then only water over three weeks [TOP p223].)
+- Three disadvantages of pacifiers? (Answer: Caries if sweetened, malocclusion, infection and GIT disorders [TOP p221].)
+- Age to start semi-solids? (Answer: 5 to 6 months [TOP p224].)
+- What sugars are avoided in weaning foods? (Answer: Nonmilk extrinsic sugars [TOP p223].)
+
+
+---
+
+<a id='prev_ch03_infant_hygiene_guidance'></a>
+## Infant Oral Hygiene, Anticipatory Guidance and the Health Team
+**Category:** Preventive Dentistry | **Standard:** Short Notes Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Anticipatory guidance, Nowak 1995: proactive, developmentally based counseling for each stage of life (TOP Reference, p221).
+- Clean gum pads from the first week, with 2 x 2 inch gauze, twice a day, 2 to 3 minutes (TOP p222).
+- The pediatrician is usually the first health care provider for the infant (TOP p223).
+- Poor maternal periodontal health raises the potential for premature low birth weight babies (TOP p223).
+- Fourteen guidelines to parents (TOP p224).
+- Dental visit every half year (TOP p224).
+
+> [!TIP]
+> **Clinical Pearl:** Use just enough pressure to remove the film on the gum pad. Position the infant first, then let the parent repeat it under your supervision (TOP p222-223).
+
+> [!NOTE]
+> **Layman's Intuition — A Road Map Before the Trip:**
+> Anticipatory guidance is a map given before the journey. It shows the next town and the bad stretch of road, so the parent slows down before the bend.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe oral hygiene practices for the infant and the guidelines given to parents.
+* **Short Notes (5 Marks each):** (a) What is anticipatory guidance? (*TOP self-assessment, p224*); (b) How are the gum pads of the infant cleaned? (*TOP p224*); (c) What is the role of the pediatrician in infant's oral health care? (*TOP p224*)
+* **Brief Answers (2 Marks each):** (1) When to start gum pad cleaning; (2) Gauze size; (3) Role of the neonatologist; (4) Effect of maternal periodontal disease; (5) Advice on sugared medicines.
+
+
+#### 2. Anticipatory Guidance
+
+> "a proactive, developmentally based counseling technique that focuses on the needs of a child at each stage of life." - Nowak (1995) *(TOP p221)*
+
+* Do not be disheartened if the child lacks cooperation at this age.
+* Insight into development **involves the parent** in a focussed strategy.
+* At every stage consider the **milestones of dental development**.
+* Parents are more at ease, and many dental problems are prevented *(TOP p222)*.
+
+
+#### 3. Cleaning Gum Pads and Teeth
+
+### Gum Pads *(TOP p222)*
+**Start:** as early as **within the first week of birth**.
+
+1. Lay the baby down with the head in **your lap** and feet pointing away.
+2. Open the mouth, slide the **forefinger** along the cheek and press down on the back of the lower gum pad.
+3. Hold a small gauze (**2 x 2 inch**) between thumb and forefinger and wipe over the ridge of both jaws.
+4. Infant toothbrushes, **finger cots** and wipes can also be used.
+5. Use pressure just adequate to remove the film.
+6. Clean at least **twice a day**: after the morning feed and the last feed at night.
+7. Spend at least **2 to 3 minutes**.
+
+### Teeth *(TOP p223)*
+* Positioning depends on whether one or both parents take part. The dentist **demonstrates**, then **supervises**.
+* Support the child at all times; move slowly and carefully.
+* If there is a problem, address it; do not just repeat instructions.
+
+
+#### 4. Role of the Health Team
+
+*(TOP Reference, p219, p223)*
+
+| Person | Role |
+| :--- | :--- |
+| **Dentist** | Source of information one to one or in groups; dental association teaches the masses; decides timing of the first visit |
+| **Pediatrician** | Usually the first provider and in most frequent contact. Discuss eruption, preventive hygiene, orofacial development, fluoridation and diet. Helps at weaning; low sugar foods; fluoride supplement by water fluoride and the child's need; refers to nearby dentists |
+| **Nurse, midwife** | Guidance and referral at newborn screening; immunization, accident prevention, dental health |
+| **Gynecologist, obstetrician** | Prenatal classes: clean from the first tooth |
+| **Neonatologist** | Counsels on congenital defects such as cleft lip and palate |
+| **All medical personnel** | Importance of breast feeding; antibiotics pass in breast milk and affect dental health; the mother's own hygiene |
+
+**Mother and child** *(p223)*: poor maternal **periodontal health** increases the potential for **premature low birth weight**. High caries in the mother can result in an equally high level in the child.
+
+
+#### 5. Guidelines to Parents
+
+*(TOP Reference, p224)*
+
+1. First dental visit early, at least by **6 months of age**.
+2. **Breast feed**, but not at will.
+3. Avoid frequent bottles of sugared milk or drinks; give more attention.
+4. Do not put the child to **bed** with the bottle or at the breast.
+5. **Dilute** the milk gradually, ending with plain water.
+6. **Supervise** feeding at all times.
+7. Semi-solids by **5 to 6 months**.
+8. No pacifiers dipped in honey or sugar.
+9. Avoid extended use of **sugared medicines** such as syrups.
+10. Clean gums and later teeth with a cloth or soft brush after every meal or before sleep.
+11. Parents clean **every day** until the child can manage.
+12. Contact the dentist immediately after any **accident**.
+13. Know the benefits and proper use of **fluoride** in formulas and dentifrices.
+14. **Half-yearly** dental visits.
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** clean before teeth erupt? Yes, from the first week *(TOP p222)*. TPD starts by the first tooth *(TPD p314)*.
+* **Catch question:** who sees the infant first, dentist or pediatrician? Pediatrician *(TOP p223)*.
+* **Nowak twice:** 1995 anticipatory guidance, 1997 goal of the first visit *(TOP p218, p221)*.
+
+
+#### 7. Must-Draw Diagram: Cleaning the Gum Pad
+
+Draw a **gum pad with a gauze-wrapped finger** and the numbers (first week, 2 x 2 inch, twice a day, 2 to 3 minutes), beside a **wheel of the health team**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Role of the Dentist versus the Pediatrician (TOP p219, p223)
+
+| Feature | Dentist | Pediatrician |
+| --- | --- | --- |
+| Contact | From the first dental visit | Usually the first provider, frequent contact |
+| Task | Risk assessment, demonstration, therapy | Evaluate oral health, inform and refer |
+
+
+##### Gum Pad versus Tooth Cleaning in Infancy
+
+| Feature | Gum pads | Teeth |
+| --- | --- | --- |
+| Start | First week of birth (TOP p222) | As they erupt (TOP p221; TPD p314) |
+| Tool | 2 x 2 inch gauze, finger cot, wipes (TOP p222) | Cloth or soft brush (TOP p224) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Gauze-wrapped finger cleaning an infant gum pad with the key numbers, beside a wheel of the infant oral health team.
+
+
+### High-Yield Viva Voce Pearls
+- Define anticipatory guidance. (Answer: A proactive, developmentally based counseling technique that focuses on the needs of a child at each stage of life [TOP p221].)
+- Who described it? (Answer: Nowak, 1995 [TOP p221].)
+- When does gum pad cleaning start? (Answer: Within the first week of birth [TOP p222].)
+- Size of gauze used? (Answer: 2 x 2 inch [TOP p222].)
+- How often are gum pads cleaned? (Answer: At least twice a day, after the morning and last night feeds [TOP p222].)
+- How long? (Answer: 2 to 3 minutes [TOP p222].)
+- Position of the baby? (Answer: Head in the parent's lap, feet pointing away [TOP p222].)
+- Why is the pediatrician important? (Answer: Usually the first provider and in frequent contact with child and parents [TOP p223].)
+- Topics discussed with the pediatrician? (Answer: Eruption, preventive hygiene, orofacial development, fluoridation and diet [TOP p223].)
+- Role of the neonatologist? (Answer: Counseling on congenital defects such as cleft lip and palate [TOP p223].)
+- Effect of poor maternal periodontal health? (Answer: Increased potential for premature low birth weight babies [TOP p223].)
+- Advice on syrups? (Answer: Avoid extended use of sugared medicines [TOP p224].)
+- How often should the infant see a dentist? (Answer: Half-yearly [TOP p224].)
+
+
+---
+
+<a id='prev_ch03_parent_counselling'></a>
+## Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance
+**Category:** Preventive Dentistry | **Standard:** Long Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Parent counselling: educating parents on oral health status, optimal care and prevention (TOP Reference, p225).
+- A child's cooperation is directly related to the opinion and anxieties of the mother (TOP p225).
+- Do not voice fears, threaten, shame, bribe or promise (TOP p225-226).
+- Prenatal counseling covers development, disease, feeding, hygiene, mother's health and food needs (TOP p226).
+- Primary teeth: foundation, space, jaw growth, appearance, chewing (TOP p226).
+- Table 6.3 content areas: development, fluoride, hygiene, habits, diet, injury (TOP p227).
+
+> [!TIP]
+> **Clinical Pearl:** Tell parents what not to say. A promise, a bribe or a threat before the visit undoes the dentist's behavior management (TOP p225-226).
+
+> [!NOTE]
+> **Layman's Intuition — Preparing the Soil:**
+> A good seed fails in poor soil. The child is the seed and the home is the soil, so the dentist works on the parents first.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define parent counselling. What is its purpose, and what topics need to be discussed with the parents? (*TOP self-assessment, p230*)
+* **Short Notes (5 Marks each):** (a) What is the significance of prenatal counselling? (*TOP p230*); (b) Instructions to the parent before a dental visit; (c) Parent education guidelines for infants and toddlers.
+* **Brief Answers (2 Marks each):** (1) Define parent counselling; (2) Why are primary teeth important? (3) Role of the mother; (4) Home child proofing; (5) Age to begin professional fluoride.
+
+
+#### 2. Definition and Purpose
+
+> "Parent counselling can be defined as educating the parents regarding the child's oral health status, optimal health care and informing them about the prevention of potential dental diseases" *(TOP Reference, p225)*
+
+**Why parents?** Unmet need cannot be controlled by treatment alone; prevention rests on health education. Parents are **role models**, and the child's cooperation is related to the opinion and anxieties of the **maternal figure**. Educators should target mothers.
+
+### Purpose
+
+1. Discuss emotional problems of children, particularly about dental treatment.
+2. Give the dentist insight into parental influences that produce unnecessary anxiety.
+3. Know the parents' attitude to **behavior management** techniques.
+4. Obtain cooperation, establish **rapport** and use effective behavior management.
+5. Educate parents about dental diseases, sequelae and prevention.
+
+**Key line:** to have a good child patient, **first educate the parents** *(TOP p225)*.
+
+
+#### 3. Instructions to the Parent
+
+*(TOP Reference, p225-226)*
+
+| Do | Do not |
+| :--- | :--- |
+| Familiarize the child by a visit to the dental office | Voice personal fears in front of the child |
+| Keep **moderate** parental attitudes at home | Use dentistry as a **threat** of punishment |
+| Seek regular dental care | Shame, scold or ridicule to overcome fear |
+| Say casually that they have been **invited** to visit | **Promise** what the dentist will or will not do |
+| Commit the child to the dentist's care in the office | **Bribe** the child to go |
+| Show occasional courage in dental matters | Enter the treatment room unless requested |
+
+
+#### 4. Prenatal Counseling and Primary Teeth
+
+### Prenatal Topics *(TOP p226)*
+
+1. Dental **development** of the child.
+2. The dental **disease** process.
+3. **Feeding** practices and hazards of improper bottle and breast feeding.
+4. **Oral hygiene** for infants and toddlers.
+5. The **mother's health** and harmful habits in pregnancy.
+6. Increased **food need** in pregnancy, for fetal growth and normal labor.
+
+### Why Are the Primary Teeth Important? *(TOP p226)*
+
+* **Foundation** for permanent teeth.
+* **Maintain space.**
+* Help growth of **jaw height** and give shape to the face.
+* **Self worth**, through appearance.
+* First step of **grinding** solid food.
+
+Many children have dental disease **before 3 years**; nursing caries is a particularly devastating form.
+
+
+#### 5. Education Guidelines for Infants and Toddlers
+
+*(TOP Reference, p227, Table 6.3)*
+
+| Content area | Topic | Dentist's action |
+| :--- | :--- | :--- |
+| **Oral development** | Gum pads to complete primary dentition; establishment of occlusion | Discuss eruption, teething facts and unhygienic myths, oral stimulator, importance of primary teeth, bruxism |
+| **Fluorides** | Topical and systemic; recommendation **against topical fluoride till 3 years** | Assess fluoride status; supplements if needed; professional application from **3 years**, when swallowing can be controlled |
+| **Oral hygiene** | Gum pad care, cleaning technique, periodicity of visits | Soft clean cloth after each feed; soft brush and **pea size** paste; teach brushing; stress periodic visits |
+| **Habits** | Non-nutritional sucking, pacifier, thumb sucking | Review pacifier safety and hygiene; ill effects of thumb sucking on dentofacial structures |
+| **Nutrition and diet** | Baby bottle tooth decay; importance of diet | Proper feeding and use of bottle; food for growth; frequent sugar initiates caries |
+| **Injury prevention** | Oral trauma; home child proofing | Immediate referral; **baby walker** when learning to walk; **car seat** or mother's lap; do not leave alone for long; electric cord safety |
+
+**Source conflict kept:** this table advises against topical fluoride before 3 years, yet lists pea size paste for this group. For the guideline on early fluoride paste and varnish see the Fluorides topics of Chapter 29 *(AAPD Guideline)*.
+
+**Extra (not in the source):** many child safety bodies now advise against wheeled baby walkers and against carrying a child on the lap in a car. Quote the table for the exam only.
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Five "nots":** fear, threat, shame, promise, bribe *(TOP p225-226)*.
+* **Catch question:** should parents enter the operatory? Not unless requested by the dentist *(TOP p226)*.
+* **Catch question:** which parent influences cooperation most? The maternal figure *(TOP p225)*.
+
+
+#### 7. Must-Draw Diagram: Do and Do Not
+
+Draw a **two-panel card** of what parents should and should not do, over a **row of the six content areas** of Table 6.3. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Helpful versus Harmful Parent Behavior (TOP p225-226)
+
+| Feature | Helpful | Harmful |
+| --- | --- | --- |
+| Talk | A casual invitation to visit | Own fears, threats, promises |
+| Motivation | Example of courage | Bribe, shame, scolding |
+| In the office | Commit the child to the dentist | Enter uninvited |
+
+
+##### Prenatal versus Toddler Counseling (TOP p226-227)
+
+| Feature | Prenatal | Infant and toddler |
+| --- | --- | --- |
+| Focus | Mother's health, food needs, what to expect | Hygiene, habits, diet, injury |
+| Fluoride | Not listed | Assess status; professional use from 3 years |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two-panel card of parental do's and do not's above a row of the six education areas for infants and toddlers.
+
+
+### High-Yield Viva Voce Pearls
+- Define parent counselling. (Answer: Educating the parents regarding the child's oral health status, optimal health care and prevention of potential dental diseases [TOP p225].)
+- Give its purposes. (Answer: Discuss emotional problems, understand parental influences and attitudes, obtain cooperation, and educate about disease and prevention [TOP p225].)
+- Whose anxiety affects the child most? (Answer: The maternal figure's [TOP p225].)
+- Can dentistry be used as a threat? (Answer: Never [TOP p225].)
+- Should parents promise a painless visit? (Answer: No, they should not promise what the dentist will or will not do [TOP p225].)
+- How should the visit be announced? (Answer: Casually, as an invitation [TOP p226].)
+- When may a parent enter the treatment room? (Answer: Only when requested by the dentist [TOP p226].)
+- List prenatal counseling topics. (Answer: Development, disease process, feeding, hygiene, mother's health and increased food need [TOP p226].)
+- Why are primary teeth important? (Answer: Foundation, space, jaw height and face shape, appearance and grinding food [TOP p226].)
+- Name the six areas of Table 6.3. (Answer: Oral development, fluorides, oral hygiene, habits, nutrition and diet, injury prevention [TOP p227].)
+- When does professional fluoride begin by TOP? (Answer: At 3 years, when swallowing can be controlled [TOP p227].)
+- How are gum pads cleaned in Table 6.3? (Answer: With a soft clean cloth after each feeding [TOP p227].)
+- Name injury prevention advice. (Answer: Home child proofing, car seat, electric cord safety and not leaving the child alone [TOP p227].)
+
+
+---
+
+<a id='prev_ch03_parent_education_by_age'></a>
+## Parent Education by Age: 3 Years to Adolescence and Injury Prevention
+**Category:** Preventive Dentistry | **Standard:** Long Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Frequency of sugar exposure is the most important dietary factor; limit exposures, not just the total (TOP Reference, p226, p228).
+- 3 to 6 years: parent brushes and flosses at least once a day, ideally at bedtime (TOP p228).
+- Semiannual visits and professional fluoride gel begin at 3 years (TOP p228).
+- 6 to 12 years: first permanent molar and sealants (TOP p228).
+- By 10 years most children have the fine motor coordination for brushing (TOP p229).
+- Adolescent: compliance, orthodontic appliances, smokeless tobacco (TOP p229).
+- Most primary tooth injuries occur at 12 to 30 months (TOP p230).
+
+> [!TIP]
+> **Clinical Pearl:** With an adolescent who uses tobacco, do not nag or punish: it may entrench the habit. Use the teenager's concern for appearance as the motive to stop (TOP p229-230).
+
+> [!NOTE]
+> **Layman's Intuition — From Driver to Passenger:**
+> At 3 the parent drives. At 10 the parent sits beside the learner. With a teenager the parent can only advise from the back seat, and shouting makes the driving worse.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the education of parents for prevention of dental disease from 3 years of age to adolescence.
+* **Short Notes (5 Marks each):** (a) Prevention of dental disease in the adolescent; (b) Parent advice for the 3 to 6 year old; (c) Prevention of dental injuries.
+* **Brief Answers (2 Marks each):** (1) Who influences an adolescent more to develop the smokeless tobacco habit? (*TOP self-assessment, p230*); (2) Safe snacks; (3) Why bedtime brushing? (4) Storage of an avulsed tooth; (5) When systemic fluoride stops helping.
+
+
+#### 2. From 3 to 6 Years
+
+Gingivitis is frequent. **Rampant decay** may follow nursing caries, or eating patterns after weaning *(TOP p226)*.
+
+### Diet *(TOP p226, p228; p226 read from page image)*
+
+* **Frequency** of exposure is the most important factor.
+* **Clearance:** sticky chocolates and toffees are more cariogenic than sugared drinks that clear quickly.
+* **Relatively safe snacks:** cheese, peanuts, milk, sugarless gum, raw vegetables.
+* **Avoid:** sugared gum, dried fruits, fruit juices, sugared soft drinks, cakes, candy.
+* **Most important advice:** limit the **number of carbohydrate exposures** a day rather than the total amount.
+
+### Oral Hygiene *(TOP p228)*
+
+* Parent brushes at least **once a day** and **flosses** teeth in contact.
+* **Bedtime** is ideal: salivary flow slows in sleep, so natural protection falls.
+* The child may do additional brushing unaided.
+
+### Fluorides *(TOP p228)*
+
+* Investigate fluoride consumption; supplement if appropriate.
+* Fluoride paste **once daily**, **pea-sized**, supervised to ensure expectoration; other times nonfluoridated paste.
+* Professional high concentration **gel** usually begins at **3 years**.
+
+### Professional Care *(TOP p228)*
+
+* Caries moves fast in small primary teeth, and timing of visits is critical.
+* **Semiannual** visits from 3 years through adolescence.
+
+
+#### 3. From 6 to 12 Years
+
+**Milestone:** eruption of the **first permanent molar** at about 6 years *(TOP p228)*.
+
+| Area | Advice |
+| :--- | :--- |
+| **Sealants** | Most effective aid against pit and fissure decay; for permanent molars |
+| **Diet** | Child chooses food at school; parents monitor, especially with smooth surface decay |
+| **Fluorides** | Swallowing controlled, so topical fluoride is safe; **twice-daily** fluoride paste; most expectorate by 6 years, but parents monitor |
+| **Oral hygiene** | Move from parent care to **supervised self-care**; by **10 years** most can brush well and begin daily flossing |
+| **Habits** | Educate about any oral habit, changes in the developing dentition and the importance of both dentitions |
+
+*(TOP p228-229)*
+
+
+#### 4. The Adolescent
+
+Caries prevention continues; **periodontal disease** becomes a special concern *(TOP p229)*.
+
+**Processes of adolescence:** rejection of many parental values; beginning of independence; testing of behavior. Parents should be **diplomatic, friendly and supportive**, and monitor habits.
+
+| Area | Advice *(TOP p229)* |
+| :--- | :--- |
+| **Oral hygiene** | Has the skill; **compliance** is the problem. Remove plaque wherever tooth touches gingiva; floss |
+| **Diet** | High caries rate goes with poor hygiene and frequent sugar. Diet control and aggressive topical fluoride can halt lesions |
+| **Fluorides** | Systemic fluoride is of no benefit after the last permanent tooth erupts at about **13 years**, except for functional third molars. Topical is most effective for smooth surface caries. Fluoride dentifrice **thrice daily** |
+| **Orthodontics** | High risk of gingivitis, gingival hyperplasia and caries around appliances: topical fluoride and thorough plaque removal |
+| **Smokeless tobacco** | Peer pressure and advertising; may cause addiction and ultimately oral cancer. **Signs:** tobacco shreds, localized hyperkeratosis |
+
+### Counseling for Tobacco *(TOP p229-230)*
+
+* Parents should **not nag or punish**: it may entrench the habit.
+* Ask why: peer pressure, home environment, bad company; and how long.
+* The dentist starts counseling with the parents' support.
+* Use concern for **health and appearance** as motivation.
+
+
+#### 5. Preventing Dental Injuries
+
+*(TOP Reference, p230)*
+
+* Injury can cause discoloration, malformation and tooth loss, with emotional impact.
+* **Peak for primary teeth:** toddlers of **12 to 30 months**.
+* Another major cause: **falls during play**. **Contact sports** carry the greatest risk; **mouth guards** significantly reduce injuries.
+* **Avulsed tooth:** keep it under the child's tongue, or in **milk or saline**. A storage medium improves survival of the replanted tooth.
+* **Contact the dentist immediately:** prognosis worsens with delay.
+
+**Extra (not in the source):** this advice is for **permanent** teeth; avulsed primary teeth are generally not replanted. A small child may swallow a tooth kept under the tongue, so milk is safer.
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Fluoride paste once, twice, thrice:** 3 to 6 years, 6 to 12 years, adolescent *(TOP p228-229)*.
+* **Catch question:** total sugar or number of exposures? Exposures *(TOP p228)*.
+* **Catch question:** is fruit juice a safe snack? No, it is on the avoid list *(TOP p226)*.
+* **Age of skill:** TOP says **10** years *(p229)*; TPD says **10 or 11** *(TPD p315)*.
+
+
+#### 7. Must-Draw Diagram: Ladder of Advice
+
+Draw a **three-column chart** (3 to 6, 6 to 12, adolescent) with rows for hygiene, fluoride and the special concern of each age, and a **strip on injury**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Advice by Age (TOP p226-229)
+
+| Feature | 3 to 6 years | 6 to 12 years | Adolescent |
+| --- | --- | --- | --- |
+| Who brushes | Parent | Supervised child | Self |
+| Fluoride paste | Once daily, pea-sized | Twice daily | Thrice daily |
+| Special concern | Rampant decay, diet | First permanent molar, sealants | Compliance, appliances, tobacco |
+
+
+##### Snacks to Allow versus Avoid (TOP p226)
+
+| Feature | Relatively safe | Avoid |
+| --- | --- | --- |
+| Examples | Cheese, peanuts, milk, raw vegetables | Dried fruits, juices, soft drinks, cakes, candy |
+| Gum | Sugarless | Sugared |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three-column chart of parent advice at 3 to 6 years, 6 to 12 years and adolescence, with a strip on injury prevention.
+
+
+### High-Yield Viva Voce Pearls
+- Most important dietary factor in caries? (Answer: Frequency of exposure [TOP p226].)
+- Most important dietary advice? (Answer: Limit the number of carbohydrate exposures per day rather than the total amount [TOP p228].)
+- Name safe snacks. (Answer: Cheese, peanuts, milk, sugarless gum and raw vegetables [TOP p226].)
+- Why is bedtime ideal for brushing? (Answer: Salivary flow slows in sleep and natural protection is reduced [TOP p228].)
+- How much paste for a 3 to 6 year old? (Answer: Pea-sized, once daily with fluoride, supervised [TOP p228].)
+- When do semiannual visits begin? (Answer: At 3 years [TOP p228].)
+- Milestone at 6 years? (Answer: Eruption of the first permanent molar [TOP p228].)
+- Most effective aid against pit and fissure caries? (Answer: Professionally applied sealants [TOP p228].)
+- When does systemic fluoride stop being useful? (Answer: After the last permanent tooth erupts at about 13 years, except functional third molars [TOP p229].)
+- Risks with orthodontic appliances? (Answer: Gingivitis, gingival hyperplasia and caries [TOP p229].)
+- Oral signs of smokeless tobacco? (Answer: Tobacco shreds and localized hyperkeratosis [TOP p229].)
+- Why not punish the adolescent? (Answer: It may further entrench the habit [TOP p229].)
+- Age of most primary tooth injuries? (Answer: 12 to 30 months [TOP p230].)
+- Storage of an avulsed tooth by TOP? (Answer: Under the child's tongue, or in milk or saline [TOP p230].)
+- Protection in contact sports? (Answer: Mouth guards [TOP p230].)
 
 
 ---
@@ -21244,6 +22038,7 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 - Diet counseling: worst is sticky sucrose between meals; exposures x 20 min; diet score = food (max 96) + nutrient - sweet (x5, x10, x15); 56 or less = modify diet; nondirective approach; 8 steps; follow-up at 2 weeks; awareness, interest, involvement, action, habit (TPD p274-279; TOP p232-238).
 - Plaque control: WHO 1978; two-tone, Block 1975, old blue and new red; SLS 1.2%; NaF 0.24% = 1100 ppm; Addis 1780, DuPont 1938, Woog 1954; head 15, 19, 22, 25 mm; scrub then Bass (45 degrees); Jenkins: brush before meals; Parmly 1819, 18 inches; chlorhexidine 0.12-0.2%, 5 h saliva, 12 h surfaces (TPD p296-315).
 - Disabled child: same goals, modified means; hygienist leads, checklist monitors; 5 support levels; 5 positions; grasp: velcro, closure: thick grip, manipulation: Superbrush or powered, reach: long handle; chlorhexidine by spray or swab; fluoride gel by brush, trays usually contraindicated (TPD p317-321).
+- Infant and parent: microbes 6-8 h after birth; first visit within 6 months of first tooth; Nowak 1995 guidance, 1997 first visit; gum pads first week, 2 x 2 inch gauze, twice a day; bottle dilution 1/3, 2/3, water; recall 3 months high risk, 6 months low; paste once, twice, thrice by age; injuries 12-30 months (TOP p217-230).
 - Sealants: Simonsen 1978; Nagano V 34, IK 26, I 19, U 14, inverted Y 7%; Buonocore 1955, Bowen 1965, Nuva-Seal 1971; 37% acid, 30 s primary, 20 s permanent, wash 30, dry 15, re-etch 10; ages 3-4, 6-7, 11-13 (TPD p280-289; TOP p242).
 - Fluorides: 1 ppm; ppm = 0.34/E; school 4.5 times; NaF 2% x 4, SnF2 8% yearly, APF 1.23% twice a year; Duraphat 22,600 ppm; supplements 0.25, 0.50, 1.00 mg; safe 8-16, toxic 16-32, lethal 32-64 mg/kg; act at 5 and 15 mg/kg; Dean 0-4, TF 0-9; Nalgonda 1974 (TPD p331-343).
 
@@ -21645,6 +22440,28 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 | **Chlorhexidine** | Spray or swab | TPD p321 |
 | **Fluoride gel** | Toothbrush after brushing; trays usually contraindicated | TPD p321 |
 | **Positions** | Wheelchair, bed or sofa, floor lying, beanbag, floor sitting | TPD p321 |
+
+
+#### 23. Master Matrix: Infant Oral Health and Parent Counselling (TOP 6.1, 6.2)
+
+| Item | Key point | Source |
+| :--- | :--- | :--- |
+| **Microbes** | Established 6 to 8 hours after birth | TOP p217 |
+| **First visit** | Within six months of the first primary tooth; by 6 months of age in the parent list | TOP p219, p224 |
+| **Goal of visit** | Nowak 1997: risk, prevention, guidance, periodicity | TOP p218 |
+| **Predictor** | Grindefford 1995: mother's education | TOP p219 |
+| **High; low risk** | Recall 3 months; 6 months | TOP p218 |
+| **Anticipatory guidance** | Nowak 1995: needs at each stage of life | TOP p221 |
+| **Breast feeding** | IgA, muscle activity; not at will at night | TOP p219-220 |
+| **Bottle dilution** | Johnson 1997: 1/3, 2/3, water | TOP p223 |
+| **Weaning** | 5 to 6 months; vegetables before fruits | TOP p220, p224 |
+| **Gum pads** | First week; 2 x 2 inch gauze; twice a day; 2 to 3 minutes | TOP p222 |
+| **Parent counselling** | Educate on status, care and prevention | TOP p225 |
+| **Five nots** | Fear, threat, shame, promise, bribe | TOP p225-226 |
+| **3 to 6 years** | Parent brushes at bedtime; paste once a day | TOP p228 |
+| **6 to 12 years** | Sealants; paste twice a day; skill by 10 years | TOP p228-229 |
+| **Adolescent** | Compliance, braces, tobacco; paste thrice a day | TOP p229 |
+| **Injury** | 12 to 30 months; milk or saline; mouth guard | TOP p230 |
 
 
 ### High-Yield Viva Voce Pearls

@@ -2,6 +2,54 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "prev_ch03_infant_oral_health_care": {
+        "title": "Infant Risk and Approach Explorer (TOP p217-219)",
+        "types": [
+            {"name": "High Risk", "badge": "Recall 3 Months", "hemodynamics": "Varnish", "summary": "Rehabilitation, chlorhexidine gel, sealants, supervised home care."},
+            {"name": "Low Risk", "badge": "Recall 6 Months", "hemodynamics": "Annual Fluoride", "summary": "Health education and fluoride dentifrice."},
+            {"name": "Birth", "badge": "6 to 8 Hours", "hemodynamics": "Streptococcus", "summary": "Microorganisms are established in the mouth."},
+            {"name": "Eruption", "badge": "Pioneer Bacteria", "hemodynamics": "Then Secondary", "summary": "S. mutans from the mother gains a foothold."},
+            {"name": "First Visit", "badge": "Nowak 1997", "hemodynamics": "Assess Risk", "summary": "Within six months of the first primary tooth."}
+        ]
+    },
+    "prev_ch03_feeding_weaning_pacifiers": {
+        "title": "Infant Feeding Explorer (TOP p219-223)",
+        "types": [
+            {"name": "Breast Feeding", "badge": "IgA", "hemodynamics": "On Demand Flow", "summary": "Stimulates muscles; infant controls intake."},
+            {"name": "Bottle Feeding", "badge": "Continuous Flow", "hemodynamics": "Overfeeding", "summary": "Upright, small hole nipple, remove after the feed."},
+            {"name": "Weaning", "badge": "5 to 6 Months", "hemodynamics": "Vegetables First", "summary": "Low in nonmilk extrinsic sugars."},
+            {"name": "Dilution Plan", "badge": "3 Weeks", "hemodynamics": "1/3, 2/3, Water", "summary": "Stops the sleep-time bottle."},
+            {"name": "Pacifier", "badge": "Caution", "hemodynamics": "Never Sweetened", "summary": "Caries, malocclusion, infection."}
+        ]
+    },
+    "prev_ch03_infant_hygiene_guidance": {
+        "title": "Infant Oral Health Team Explorer (TOP p219-223)",
+        "types": [
+            {"name": "Parent", "badge": "First Week", "hemodynamics": "2 x 2 Inch Gauze", "summary": "Cleans gum pads twice a day for 2 to 3 minutes."},
+            {"name": "Dentist", "badge": "Demonstrates", "hemodynamics": "Risk Assessment", "summary": "Anticipatory guidance at each stage."},
+            {"name": "Pediatrician", "badge": "First Provider", "hemodynamics": "Refers", "summary": "Eruption, hygiene, fluoridation, diet."},
+            {"name": "Neonatologist", "badge": "Congenital Defects", "hemodynamics": "Cleft Lip, Palate", "summary": "Counsels parents on dental and overall health."},
+            {"name": "Obstetrician", "badge": "Prenatal Class", "hemodynamics": "First Tooth", "summary": "Stresses cleaning as soon as a tooth erupts."}
+        ]
+    },
+    "prev_ch03_parent_counselling": {
+        "title": "Parent Counselling Explorer (TOP p225-227)",
+        "types": [
+            {"name": "Purpose", "badge": "Five Aims", "hemodynamics": "Cooperation", "summary": "Emotions, influences, attitudes, rapport, education."},
+            {"name": "Do Not", "badge": "Five Nots", "hemodynamics": "Fear, Threat", "summary": "No fear talk, threat, shame, promise or bribe."},
+            {"name": "Prenatal", "badge": "Before Birth", "hemodynamics": "Mother's Health", "summary": "Development, disease, feeding, hygiene, food need."},
+            {"name": "Toddler", "badge": "Table 6.3", "hemodynamics": "Six Areas", "summary": "Development, fluoride, hygiene, habits, diet, injury."}
+        ]
+    },
+    "prev_ch03_parent_education_by_age": {
+        "title": "Parent Education by Age Explorer (TOP p226-230)",
+        "types": [
+            {"name": "3 to 6 Years", "badge": "Parent Brushes", "hemodynamics": "Bedtime", "summary": "Pea-sized fluoride paste once a day; visits from 3 years."},
+            {"name": "6 to 12 Years", "badge": "Sealants", "hemodynamics": "First Molar", "summary": "Supervised self-care; fluoride paste twice a day."},
+            {"name": "Adolescent", "badge": "Compliance", "hemodynamics": "Thrice Daily", "summary": "Appliances, periodontal health and smokeless tobacco."},
+            {"name": "Injury", "badge": "12 to 30 Months", "hemodynamics": "Mouth Guard", "summary": "Contact the dentist at once; delay worsens prognosis."}
+        ]
+    },
     "prev_ch28_poh_program_positions": {
         "title": "Home Care Position Explorer (TPD p321)",
         "types": [
@@ -1186,6 +1234,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch03_gauze",
+        "title": "Gauze on an Infant's Gum Pad",
+        "clue": "A parent holds a baby's head in the lap and wipes the ridge with a small wet gauze. No teeth are seen.",
+        "diagnosis": "Cleaning of the gum pads.",
+        "viva_pearl": "Start in the first week; twice a day, 2 to 3 minutes (TOP p222)."
+    },
+    {
+        "id": "spot_ch03_nuk",
+        "title": "Broad Flattened Nipple",
+        "clue": "Two feeding nipples are shown. One is narrow and round; the other is broad with a flattened oval lumen in cross section.",
+        "diagnosis": "The broad one is the Nuk nipple; the other is conventional.",
+        "viva_pearl": "Choose a nipple with a small hole, so that the infant's muscles work (TOP p221)."
+    },
+    {
+        "id": "spot_ch03_tobacco",
+        "title": "White Patch Where Tobacco Is Kept",
+        "clue": "An adolescent has shreds of tobacco in the mouth and a localized hyperkeratotic area.",
+        "diagnosis": "Smokeless tobacco use.",
+        "viva_pearl": "Motivate and counsel; nagging or punishment may entrench the habit (TOP p229)."
+    },
+    {
         "id": "spot_ch28_velcro",
         "title": "Brush in a Palm Strap",
         "clue": "A toothbrush sits in a pocket on the palm side of a velcro strap around the hand.",
@@ -1594,6 +1663,32 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_breast_bottle",
+        "title": "Breast versus Bottle Feeding (TOP p220)",
+        "table": [
+            ["Muscles", "Breast: stimulated", "Bottle: little work"],
+            ["Flow", "Breast: on demand", "Bottle: continuous"],
+            ["Immunity", "Breast: IgA, macrophages", "Bottle: lacking"],
+            ["Intake", "Breast: infant controls", "Bottle: overfeeding possible"]
+        ]
+    },
+    {
+        "id": "comp_high_low_risk",
+        "title": "High versus Low Risk Child (TOP p218)",
+        "table": [
+            ["Recall", "High: every 3 months", "Low: 6 months"],
+            ["Fluoride", "High: varnish preferred", "Low: annual topical"]
+        ]
+    },
+    {
+        "id": "comp_ch03_first_cleaning",
+        "title": "Start of Cleaning: TOP versus TPD",
+        "table": [
+            ["Start", "TOP p222: first week of birth", "TPD p314: first tooth"],
+            ["Frequency", "TOP p222: twice a day", "TPD p314: once a day"]
+        ]
+    },
     {
         "id": "comp_ch28_grasp_reach",
         "title": "Loss of Grasp versus Loss of Reach (TPD p318-320)",

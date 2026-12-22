@@ -2810,8 +2810,113 @@ def _svg_ch28_brushes():
     return "".join(p)
 
 
+def _svg_ch03_infant():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="INFANT ORAL HEALTH: FROM BIRTH TO RISK-BASED CARE (TOP p217-219)")]
+    p.append('<path d="M60 92 H760" stroke="#94a3b8" stroke-width="4"/>')
+    for x, a, l, col in [(110, "BIRTH", ["6 to 8 hours: microbes", "Streptococcus stays"], "#38bdf8"), (310, "FIRST TOOTH", ["Pioneer bacteria, then", "secondary invaders"], "#fbbf24"), (510, "WITHIN 6 MONTHS", ["First dental visit", "Nowak 1997"], "#34d399"), (710, "RECALL", ["3 months: high risk", "6 months: low risk"], "#f43f5e")]:
+        p.append(f'<circle cx="{x}" cy="92" r="13" fill="{col}"/><text x="{x}" y="68" fill="{col}" font-size="14" font-weight="700" text-anchor="middle">{a}</text>')
+        p.append(_lines(x, 126, l, 13, 19, anchor="middle"))
+    for i, (a, l, col) in enumerate([("1. HISTORY", ["Prenatal, birth,", "postnatal; mother's", "education"], "#38bdf8"), ("2. EXAMINATION", ["General first,", "then oral"], "#a78bfa"), ("3. RISK", ["Diet, plaque,", "feeding practices"], "#fbbf24"), ("4. THERAPY", ["Restorative or", "prophylactic"], "#34d399")]):
+        x = 20 + i * 198
+        p.append(_panel(x, 164, 184, 104, a, col))
+        p.append(_lines(x + 92, 212, l, 13, 20, anchor="middle"))
+        if i < 3:
+            p.append(_arrow(x + 185, 216, x + 196, 216, "#e2e8f0"))
+    p.append(_panel(20, 284, 500, 172, "HIGH RISK", "#f43f5e"))
+    p.append(_lines(36, 332, ["Prophylaxis, full rehabilitation", "Chlorhexidine gel, sealants", "Fluoride, preferably varnish", "Diet modification", "Recall every 3 months"], 13, 24, anchor="start"))
+    p.append(_lines(282, 332, ["Home: disclosing agents", "Home fluoride, self gel", "Paste, above 4 years", "Saliva substitutes", "Anticariogenic gum"], 13, 24, anchor="start"))
+    p.append(_panel(534, 284, 266, 172, "LOW RISK", "#34d399"))
+    p.append(_lines(667, 332, ["Annual topical fluoride", "Dental health education", "Recall at 6 months", "Home: fluoride dentifrice"], 13, 24, anchor="middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch03_feeding():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="BREAST, BOTTLE AND WEANING (TOP p219-223)")]
+    p.append(_panel(20, 48, 384, 212, "BREAST FEEDING", "#34d399"))
+    p.append(_lines(36, 98, ["Muscles and tongue stimulated: normal jaw growth", "Milk on demand; infant controls intake", "Complete nutrients, easily digested", "Colostrum: IgA and maternal macrophages", "Fewer ear and respiratory infections, habits", "BUT at will, all night: nursing caries"], 13, 27, anchor="start"))
+    p.append(_panel(416, 48, 384, 212, "BOTTLE FEEDING", "#f43f5e"))
+    p.append(_lines(432, 98, ["Muscles do little work", "Continuous flow; overfeeding, weight gain", "Fat harder to digest; vitamins not sufficient", "No colostrum", "Lying down: tongue pushed forward", "Asleep with sweet bottle: nursing caries"], 13, 27, anchor="start"))
+    p.append(_panel(20, 276, 440, 200, "STOP THE SLEEP-TIME BOTTLE IN 3 WEEKS", "#38bdf8"))
+    for i, (a, b, f) in enumerate([("WEEK 1", "1/3 water", 1 / 3), ("WEEK 2", "2/3 water", 2 / 3), ("WEEK 3", "only water", 1)]):
+        x = 62 + i * 140
+        h = 82
+        p.append(f'<path d="M{x + 24} 322 C{x + 24} 306 {x + 46} 306 {x + 46} 322 Z" fill="#fcd34d"/><rect x="{x + 14}" y="322" width="42" height="9" fill="#94a3b8"/><rect x="{x + 6}" y="332" width="58" height="{h}" fill="#f8fafc"/><rect x="{x + 6}" y="{332 + h * (1 - f):.0f}" width="58" height="{h * f:.0f}" fill="#38bdf8"/><rect x="{x + 6}" y="332" width="58" height="{h}" rx="6" fill="none" stroke="#e2e8f0" stroke-width="3"/>')
+        p.append(f'<text x="{x + 35}" y="438" fill="#7dd3fc" font-size="13.5" font-weight="700" text-anchor="middle">{a}</text><text x="{x + 35}" y="458" fill="#e2e8f0" font-size="13" text-anchor="middle">{b}</text>')
+    p.append(_panel(474, 276, 326, 200, "WEANING AND PACIFIERS", "#fbbf24"))
+    p.append(_lines(490, 326, ["Semi-solids by 5 to 6 months", "Vegetables before fruits", "Low nonmilk extrinsic sugar", "Cup as soon as possible", "Pacifier: never dip in honey or sugar", "Pacifier: malocclusion, infection"], 13.5, 26, anchor="start"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch03_gumpad():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="CLEANING THE GUM PAD AND THE HEALTH TEAM (TOP p222-223)")]
+    p.append(_panel(20, 48, 400, 386, "LOWER GUM PAD", "#fb7185"))
+    p.append('<path d="M70 270 C70 130 360 130 360 270 L314 270 C314 186 116 186 116 270 Z" fill="#fb7185"/><path d="M84 268 C88 148 342 148 346 268" stroke="#fda4af" stroke-width="5" fill="none"/><path d="M130 270 C134 204 296 204 300 270 C284 290 146 290 130 270 Z" fill="#be123c"/>')
+    for x, y in [(98, 218), (134, 184), (180, 167), (228, 165), (276, 178), (320, 208)]:
+        p.append(f'<path d="M{x} {y - 9} V{y + 9}" stroke="#be123c" stroke-width="2"/>')
+    p.append('<g transform="rotate(28 300 140)"><rect x="284" y="60" width="32" height="96" rx="15" fill="#fcd9bd"/><path d="M279 112 H321 V152 C321 172 279 172 279 152 Z" fill="#f8fafc" stroke="#94a3b8"/><path d="M279 126 H321 M279 140 H321 M293 112 V164 M307 112 V164" stroke="#cbd5e1" stroke-width="1.4"/></g>')
+    p.append('<text x="66" y="118" fill="#e2e8f0" font-size="13">gauze on finger</text>' + _arrow(172, 114, 262, 132, "#e2e8f0"))
+    p.append(_lines(220, 318, ["Start: first week of birth", "Gauze 2 x 2 inch, finger cot or wipe", "Twice a day: morning and last night feed", "2 to 3 minutes, gentle pressure", "Head in your lap, feet away"], 14, 25, anchor="middle"))
+    p.append(_panel(434, 48, 366, 386, "WHO HELPS THE INFANT?", "#38bdf8"))
+    for i, (a, b, col) in enumerate([("Dentist", "demonstrates, supervises, guides", "#34d399"), ("Pediatrician", "first provider; informs, refers", "#38bdf8"), ("Nurse, midwife", "newborn screening advice", "#fbbf24"), ("Obstetrician", "prenatal class", "#fb923c"), ("Neonatologist", "cleft and congenital defects", "#a78bfa"), ("Mother", "her own oral health matters", "#f472b6")]):
+        y = 88 + i * 56
+        p.append(f'<rect x="450" y="{y}" width="334" height="48" rx="8" fill="#13223e" stroke="{col}" stroke-width="1.6"/><text x="464" y="{y + 20}" fill="{col}" font-size="14" font-weight="700">{a}</text><text x="464" y="{y + 39}" fill="#e2e8f0" font-size="13">{b}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch03_parent():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="PARENT COUNSELLING (TOP p225-227)")]
+    p.append(_panel(20, 48, 384, 220, "DO", "#34d399"))
+    p.append(_lines(76, 100, ["Bring the child to see the office", "Keep moderate attitudes at home", "Say casually: you are invited", "Hand the child over to the dentist", "Show courage yourself"], 14, 34, anchor="start"))
+    p.append(_panel(416, 48, 384, 220, "DO NOT", "#f43f5e"))
+    p.append(_lines(472, 100, ["Voice your own fears", "Threaten with dentistry", "Shame, scold or ridicule", "Promise what the dentist will do", "Bribe the child"], 14, 34, anchor="start"))
+    for i in range(5):
+        y = 95 + i * 34
+        p.append(f'<path d="M42 {y} l7 8 l13 -16" stroke="#34d399" stroke-width="4" fill="none"/><path d="M438 {y - 7} l15 15 M453 {y - 7} l-15 15" stroke="#f43f5e" stroke-width="4"/>')
+    p.append('<text x="410" y="294" fill="#fcd34d" font-size="14.5" font-weight="700" text-anchor="middle">SIX AREAS TO TEACH FOR INFANTS AND TODDLERS (Table 6.3)</text>')
+    for i, (a, l, col) in enumerate([("DEVELOPMENT", ["Eruption,", "teething facts"], "#38bdf8"), ("FLUORIDE", ["Assess status;", "clinic use at 3 yr"], "#34d399"), ("HYGIENE", ["Cloth, soft brush,", "regular visits"], "#fbbf24"), ("HABITS", ["Pacifier,", "thumb sucking"], "#fb923c"), ("DIET", ["Bottle use,", "sugar frequency"], "#f472b6"), ("INJURY", ["Child proofing,", "quick referral"], "#a78bfa")]):
+        x = 20 + i * 131
+        p.append(_panel(x, 308, 125, 92, a, col))
+        p.append(_lines(x + 62, 358, l, 12.5, 20, anchor="middle"))
+    p.append('<text x="410" y="430" fill="#e2e8f0" font-size="14" text-anchor="middle">For a good child patient, first educate the parents.</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch03_age():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PARENT EDUCATION FROM 3 YEARS TO ADOLESCENCE (TOP p226-230)")]
+    cols = [("3 TO 6 YEARS", "#fbbf24"), ("6 TO 12 YEARS", "#34d399"), ("ADOLESCENT", "#38bdf8")]
+    rows = [("Brushing", ["Parent, at bedtime", "Supervised; skill by 10", "Self; compliance fails"]), ("Fluoride paste", ["Once a day, pea-sized", "Twice a day", "Thrice a day"]), ("Clinic", ["Gel and visits from 3 yr", "Sealants", "Topical, for braces too"]), ("Diet", ["Limit sugar exposures", "Watch school snacks", "Control if caries is high"]), ("Watch for", ["Rampant decay", "First permanent molar", "Smokeless tobacco"])]
+    for i, (t, col) in enumerate(cols):
+        x = 138 + i * 222
+        p.append(f'<rect x="{x}" y="48" width="216" height="34" rx="7" fill="{col}"/><text x="{x + 108}" y="70" fill="#0b1329" font-size="14.5" font-weight="700" text-anchor="middle">{t}</text>')
+    for r, (a, c) in enumerate(rows):
+        y = 90 + r * 50
+        p.append(f'<text x="24" y="{y + 27}" fill="#fcd34d" font-size="14" font-weight="700">{a}</text>')
+        for i, t in enumerate(c):
+            x = 138 + i * 222
+            p.append(f'<rect x="{x}" y="{y}" width="216" height="43" rx="7" fill="#13223e" stroke="{cols[i][1]}" stroke-width="1.3"/><text x="{x + 108}" y="{y + 27}" fill="#e2e8f0" font-size="13.5" text-anchor="middle">{t}</text>')
+    p.append(_panel(20, 350, 780, 106, "DENTAL INJURY", "#f43f5e"))
+    for i, (a, b) in enumerate([("12 to 30 months", "peak for primary teeth"), ("Mouth guard", "for contact sports"), ("Avulsed tooth", "store in milk or saline"), ("Dentist at once", "delay worsens outcome")]):
+        x = 117 + i * 195
+        p.append(f'<text x="{x}" y="406" fill="#fda4af" font-size="14.5" font-weight="700" text-anchor="middle">{a}</text><text x="{x}" y="430" fill="#e2e8f0" font-size="13" text-anchor="middle">{b}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "prev_ch03_infant_oral_health_care" in ch_id:
+        return _svg_ch03_infant()
+    if "prev_ch03_feeding_weaning_pacifiers" in ch_id:
+        return _svg_ch03_feeding()
+    if "prev_ch03_infant_hygiene_guidance" in ch_id:
+        return _svg_ch03_gumpad()
+    if "prev_ch03_parent_counselling" in ch_id:
+        return _svg_ch03_parent()
+    if "prev_ch03_parent_education_by_age" in ch_id:
+        return _svg_ch03_age()
     if "prev_ch28_poh_program_positions" in ch_id:
         return _svg_ch28_positions()
     if "prev_ch28_aids_brush_modifications" in ch_id:
@@ -3038,6 +3143,26 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "prev_ch03_infant_oral_health_care": {
+        "title": "Guarding an Empty House",
+        "analogy": "It is easier to keep intruders out of an empty house than to throw them out later. The first settlers open the door for worse ones, so the guard must be there before they arrive."
+    },
+    "prev_ch03_feeding_weaning_pacifiers": {
+        "title": "Turning Down the Light",
+        "analogy": "Switch off a child's night light at once and there are tears. Dim it over three weeks and the child barely notices. The sleep-time bottle fades the same way, with water."
+    },
+    "prev_ch03_infant_hygiene_guidance": {
+        "title": "A Road Map Before the Trip",
+        "analogy": "Anticipatory guidance is a map given before the journey. It shows the next town and the bad stretch of road, so the parent slows down before the bend."
+    },
+    "prev_ch03_parent_counselling": {
+        "title": "Preparing the Soil",
+        "analogy": "A good seed fails in poor soil. The child is the seed and the home is the soil, so the dentist works on the parents first."
+    },
+    "prev_ch03_parent_education_by_age": {
+        "title": "From Driver to Passenger",
+        "analogy": "At 3 the parent drives. At 10 the parent sits beside the learner. With a teenager the parent can only advise from the back seat, and shouting makes the driving worse."
+    },
     "prev_ch28_poh_program_positions": {
         "title": "Same Destination, Different Vehicle",
         "analogy": "Every traveller wants to reach the same city, a clean mouth. One walks alone, one needs a guide, one needs to be carried by two people. The program only chooses the vehicle."
@@ -3485,6 +3610,31 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "prev_ch03_infant_oral_health_care": [
+        {"q": "When do microbes settle in the mouth?", "a": "Within 6 to 8 hours of birth (TOP p217)."},
+        {"q": "First dental visit?", "a": "Within six months of the first primary tooth (TOP p219)."},
+        {"q": "Recall for high risk?", "a": "Every 3 months (TOP p218)."}
+    ],
+    "prev_ch03_feeding_weaning_pacifiers": [
+        {"q": "Antibody in colostrum?", "a": "IgA (TOP p220)."},
+        {"q": "Vegetables or fruits first?", "a": "Vegetables (TOP p220)."},
+        {"q": "Dilution of the bottle?", "a": "1/3, 2/3, then only water (TOP p223)."}
+    ],
+    "prev_ch03_infant_hygiene_guidance": [
+        {"q": "Who described anticipatory guidance?", "a": "Nowak, 1995 (TOP p221)."},
+        {"q": "Gum pad cleaning starts?", "a": "First week of birth (TOP p222)."},
+        {"q": "First health care provider?", "a": "Usually the pediatrician (TOP p223)."}
+    ],
+    "prev_ch03_parent_counselling": [
+        {"q": "Five things parents must not do?", "a": "Voice fear, threaten, shame, promise, bribe (TOP p225-226)."},
+        {"q": "Whose anxiety matters most?", "a": "The maternal figure's (TOP p225)."},
+        {"q": "Professional fluoride from?", "a": "3 years (TOP p227)."}
+    ],
+    "prev_ch03_parent_education_by_age": [
+        {"q": "Fluoride paste at 3-6, 6-12, adolescent?", "a": "Once, twice, thrice daily (TOP p228-229)."},
+        {"q": "Best time for parent brushing?", "a": "Bedtime (TOP p228)."},
+        {"q": "Peak age of primary tooth injury?", "a": "12 to 30 months (TOP p230)."}
+    ],
     "prev_ch28_poh_program_positions": [
         {"q": "Who leads the POH program?", "a": "Usually the dental hygienist (TPD p317)."},
         {"q": "How is it monitored?", "a": "Checklist of staff compliance (TPD p317)."},
