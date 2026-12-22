@@ -2,6 +2,75 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "resto_ch45_silver_amalgam": {
+        "title": "Amalgam Alloy Explorer (TPD p553-554; TOP p310-311)",
+        "types": [
+            {"name": "High Copper", "badge": "Above 12%", "hemodynamics": "Gamma 2 Free", "summary": "Creep 0.05 to 0.09 percent; above 250 MPa at 1 hour."},
+            {"name": "Low Copper", "badge": "Below 6%", "hemodynamics": "Gamma 2 Present", "summary": "Creep up to 6.3 percent."},
+            {"name": "Lathe-Cut", "badge": "50% Mercury", "hemodynamics": "Irregular Filings", "summary": "45 MPa at 1 hour."},
+            {"name": "Spherical", "badge": "42% Mercury", "hemodynamics": "Atomized", "summary": "Easy to pack."},
+            {"name": "Gallium", "badge": "Mercury Free", "hemodynamics": "Substitute", "summary": "Encouraging results in children (TOP p312)."}
+        ]
+    },
+    "resto_ch45_mercury_bonded_amalgam": {
+        "title": "Mercury and Sealing Explorer (TPD p554-555; TOP p312)",
+        "types": [
+            {"name": "Exposure Limit", "badge": "50 micrograms", "hemodynamics": "Per Cubic Metre a Day", "summary": "Maximum considered safe."},
+            {"name": "Scrap", "badge": "Under Water", "hemodynamics": "Sealed Container", "summary": "Never incinerate or heat sterilize."},
+            {"name": "Copal Varnish", "badge": "Two Coats", "hemodynamics": "Short Lived", "summary": "Immediate marginal seal."},
+            {"name": "Resin Bond", "badge": "One Coat", "hemodynamics": "Light Cure First", "summary": "Seals and may strengthen the crown."},
+            {"name": "Bonded Amalgam", "badge": "Panavia EX", "hemodynamics": "Amalgambond", "summary": "Less leakage and cuspal flexure."}
+        ]
+    },
+    "resto_ch45_composite_types": {
+        "title": "Composite Type Explorer (TPD p556-558)",
+        "types": [
+            {"name": "Hybrid", "badge": "60% Filler or More", "hemodynamics": "All Classes", "summary": "Most commonly used."},
+            {"name": "Flowable", "badge": "Low Filler", "hemodynamics": "Class V, Liner", "summary": "High shrinkage."},
+            {"name": "Condensable", "badge": "High Filler", "hemodynamics": "Class II", "summary": "Better contact point."},
+            {"name": "Compomer", "badge": "Composite and GIC", "hemodynamics": "Primary Teeth", "summary": "Needs an adhesive."},
+            {"name": "Silorane", "badge": "Ring Opening", "hemodynamics": "Low Shrinkage", "summary": "Siloxanes and oxiranes."}
+        ]
+    },
+    "resto_ch45_composite_technique": {
+        "title": "Curing and Bonding Explorer (TPD p557; TOP p307-309)",
+        "types": [
+            {"name": "Wavelength", "badge": "400 to 500 nm", "hemodynamics": "Camphorquinone 470", "summary": "Light in the blue range."},
+            {"name": "Power", "badge": "600 at Source", "hemodynamics": "400 at Resin", "summary": "mW per square centimetre."},
+            {"name": "Increment", "badge": "1 to 2 mm", "hemodynamics": "Over 2 mm Deep: Layer", "summary": "First position of light is critical."},
+            {"name": "Etch", "badge": "37% Phosphoric", "hemodynamics": "20 to 30 micrometres", "summary": "Bevel exposes rod ends."},
+            {"name": "Dentin", "badge": "Wet, Not Flooded", "hemodynamics": "Primer then Adhesive", "summary": "Collagen stays open."}
+        ]
+    },
+    "resto_ch45_calcium_hydroxide_liners": {
+        "title": "Lining Material Explorer (TPD p559-560; TOP p312-313)",
+        "types": [
+            {"name": "Calcium Hydroxide", "badge": "pH 12.5 to 13", "hemodynamics": "Bridge Formation", "summary": "Dissolves after a year."},
+            {"name": "Zinc Oxide Eugenol", "badge": "Sedative", "hemodynamics": "Temporary", "summary": "Too weak under amalgam."},
+            {"name": "Zinc Phosphate", "badge": "Out of Date", "hemodynamics": "Mild Irritant", "summary": "No therapeutic value."},
+            {"name": "Glass Ionomer", "badge": "Material of Choice", "hemodynamics": "Ion Exchange", "summary": "Best barrier to leakage."}
+        ]
+    },
+    "resto_ch45_gic_composition_setting": {
+        "title": "GIC Type Explorer (TPD p561-562)",
+        "types": [
+            {"name": "Type I", "badge": "Luting", "hemodynamics": "Ratio 1.5:1", "summary": "Crowns, bridges, orthodontic devices."},
+            {"name": "Type II", "badge": "Restorative", "hemodynamics": "Ratio 3:1", "summary": "II.1 aesthetic, II.2 reinforced."},
+            {"name": "Type III", "badge": "Lining", "hemodynamics": "Fast Setting", "summary": "Under metallic restorations."},
+            {"name": "Type IV", "badge": "Sealant", "hemodynamics": "Fissures", "summary": "Type V is for orthodontic cementation."},
+            {"name": "Type VIII", "badge": "ART", "hemodynamics": "High Viscosity", "summary": "Type IX: geriatric and pediatric."}
+        ]
+    },
+    "resto_ch45_gic_clinical_modifications": {
+        "title": "GIC Modification Explorer (TPD p564; TOP p301)",
+        "types": [
+            {"name": "Miracle Mix", "badge": "Simmons", "hemodynamics": "Amalgam Alloy", "summary": "Core build-up; poor esthetics."},
+            {"name": "Cermet", "badge": "McLean and Gasser", "hemodynamics": "Sintered Silver", "summary": "Better abrasion resistance."},
+            {"name": "RMGIC", "badge": "HEMA", "hemodynamics": "Tri Cure", "summary": "First product Vitrebond."},
+            {"name": "High Viscosity", "badge": "Fuji IX, Ketac Molar", "hemodynamics": "ART", "summary": "Sets by neutralization only."},
+            {"name": "Compomer", "badge": "Not a GIC", "hemodynamics": "Light Cure", "summary": "No ion exchange adhesion."}
+        ]
+    },
     "resto_ch44_primary_permanent_differences": {
         "title": "Primary Tooth Feature Explorer (TPD p537-538; TOP p281-283)",
         "types": [
@@ -1304,6 +1373,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch45_gray",
+        "title": "Gray Filling in a Primary Molar",
+        "clue": "A gray metallic restoration fills the distal of a primary first molar; the gingiva nearby has a bluish spot.",
+        "diagnosis": "Amalgam restoration with an amalgam tattoo.",
+        "viva_pearl": "Amalgam tattoo is a common pitfall of amalgam (TPD p554)."
+    },
+    {
+        "id": "spot_ch45_light",
+        "title": "Blue Light Over a Molar",
+        "clue": "A blue light tip rests just above a tooth while small layers of tooth coloured material are added.",
+        "diagnosis": "Incremental curing of composite resin.",
+        "viva_pearl": "400 to 500 nm, within 1 mm at 90 degrees, layers of 1 to 2 mm (TPD p557)."
+    },
+    {
+        "id": "spot_ch45_capsule",
+        "title": "Capsule with an Angled Nozzle",
+        "clue": "A small capsule with an angled tip sits in an applicator gun.",
+        "diagnosis": "Premeasured glass ionomer capsule.",
+        "viva_pearl": "Ensures the correct ratio and acts as a syringe (TPD p563)."
+    },
+    {
+        "id": "spot_ch45_weep",
+        "title": "Canal That Never Dries",
+        "clue": "Clear or reddish fluid appears in the canal at every visit; the culture is negative.",
+        "diagnosis": "Weeping canal.",
+        "viva_pearl": "Dry with paper points and place calcium hydroxide (TPD p560)."
+    },
+    {
         "id": "spot_ch44_clamp",
         "title": "Steel Clamp with Holes in Its Wings",
         "clue": "A steel spring with a bow, two jaws and four prongs; dental floss passes through two holes.",
@@ -1768,6 +1865,33 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch45_condition_etch",
+        "title": "Conditioning versus Etching (TOP p303-304, p308)",
+        "table": [
+            ["Material", "Conditioning: glass ionomer", "Etching: composite"],
+            ["Acid", "10 percent polyacrylic, 10 s", "37 percent phosphoric"],
+            ["Bond", "Ion exchange", "Micromechanical"]
+        ]
+    },
+    {
+        "id": "comp_ch45_gic_composite",
+        "title": "GIC versus Hybrid Composite (TPD p561)",
+        "table": [
+            ["Compressive strength", "GIC: up to 200 MPa", "Composite: 350 to 500 MPa"],
+            ["Tensile strength", "GIC: 15 MPa", "Composite: 34 to 62 MPa"],
+            ["Thermal expansion", "GIC: 10.2 to 11.4", "Composite: 25 to 38"]
+        ]
+    },
+    {
+        "id": "comp_ch45_copper",
+        "title": "High versus Low Copper Amalgam (TPD p553-554; TOP p311)",
+        "table": [
+            ["Copper", "High: above 12 percent", "Low: below 6 percent"],
+            ["Gamma 2", "High: free", "Low: present"],
+            ["Creep", "High: 0.05 to 0.09 percent", "Low: 6.3 percent"]
+        ]
+    },
     {
         "id": "comp_ch44_isthmus",
         "title": "Class II: Primary versus Permanent Molar (TPD p540; TOP p287, p296)",

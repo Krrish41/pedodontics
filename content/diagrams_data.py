@@ -3081,8 +3081,172 @@ def _svg_ch44_air():
     return "".join(p)
 
 
+def _svg_ch45_amalgam():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="AMALGAMATION AND EARLY STRENGTH (TPD p553-554; TOP p311-312)")]
+    fr = [("1. TRITURATE", "#94a3b8"), ("2. DISSOLVE AND CRYSTALLIZE", "#38bdf8"), ("3. SET MASS", "#34d399")]
+    for i, (t, c) in enumerate(fr):
+        x = 20 + i * 263
+        p.append(_panel(x, 48, 254, 236, t, c) + f'<rect x="{x + 22}" y="86" width="210" height="130" rx="10" fill="#cbd5e1" opacity="{0.95 if i == 0 else 0.55 if i == 1 else 0.15}"/>')
+        for k, (a, b, r) in enumerate(((66, 122, 24), (126, 170, 28), (190, 118, 23), (194, 184, 18), (62, 184, 18))):
+            rr = r - i * 5
+            p.append(f'<circle cx="{x + a}" cy="{b}" r="{rr}" fill="#475569" stroke="{"#f59e0b" if i == 0 else "#e2e8f0"}" stroke-width="{5 if i == 0 else 1.5}"/>')
+        if i:
+            for k, (a, b) in enumerate(((96, 104), (150, 128), (92, 150), (160, 200), (40, 150), (214, 150), (96, 202), (222, 100))):
+                p.append(f'<rect x="{x + a - 6}" y="{b - 6}" width="{8 + i * 4}" height="{8 + i * 4}" fill="#38bdf8" transform="rotate(30 {x + a} {b})"/>')
+            for a, b in ((120, 116), (34, 110), (222, 206), (70, 152)):
+                p.append(f'<path d="M{x + a} {b - 9} L{x + a + 9} {b + 7} L{x + a - 9} {b + 7} Z" fill="#f43f5e"/>')
+        l = [["Oxide film (gold ring)", "must be rubbed off"], ["Blue: gamma 1 (Ag2Hg3), first", "Red: gamma 2 (Sn7Hg), later"], ["Unreacted cores", "35 to 50 percent"]][i]
+        p.append(_lines(x + 127, 242, l, 13.5, 20, anchor="middle"))
+    p.append(_panel(20, 298, 385, 178, "COMPRESSIVE STRENGTH AT 1 HOUR (MPa)", "#fbbf24"))
+    p.append('<rect x="190" y="342" width="180" height="34" rx="4" fill="#34d399"/><rect x="190" y="396" width="33" height="34" rx="4" fill="#f43f5e"/>')
+    p.append(_lines(180, 364, ["High-copper"], 14, 16, anchor="end") + _lines(180, 418, ["Lathe-cut"], 14, 16, anchor="end") + _lines(280, 364, ["more than 250"], 14, 16, "#0b1329", "middle") + _lines(234, 418, ["45"], 15, 16, "#fda4af"))
+    p.append(_lines(212, 460, ["High early strength resists early fracture"], 13, 16, "#fde68a", "middle"))
+    p.append(_panel(415, 298, 385, 178, "CHAIRSIDE NUMBERS", "#a78bfa") + _lines(436, 346, ["Mercury: lathe-cut 50 percent, spherical 42 percent", "Test mix: drop from 30 cm", "Condense within 4 minutes", "Zinc plus moisture: delayed expansion", "Avoid ultrasonic condensation: vapour"], 14, 26))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch45_bonded():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="BONDED AMALGAM AND MERCURY HYGIENE (TPD p554-555)")]
+    p.append(_panel(20, 48, 385, 386, "BONDED AMALGAM IN SECTION"))
+    p.append('<path d="M62 130 Q120 108 210 130 Q300 108 358 130 Q384 200 352 270 L340 330 H80 L68 270 Q36 200 62 130 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/><path d="M84 152 Q140 134 210 152 Q280 134 336 152 Q356 204 330 262 L320 330 H100 L90 262 Q64 204 84 152 Z" fill="#fbbf24" opacity="0.8"/><path d="M160 330 V276 L176 246 L210 260 L244 246 L260 276 V330 Z" fill="#be123c"/>')
+    p.append('<path d="M138 119 L142 220 H278 L282 119 Q240 120 210 130 Q180 120 138 119 Z" fill="#64748b"/><path d="M140 196 L141 226 H279 L280 196 L272 212 H148 Z" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1.5"/><path d="M138 119 L140 152 M282 119 L280 152" stroke="#f43f5e" stroke-width="5"/>')
+    p.append(_lines(210, 176, ["Amalgam"], 15, 16, "#f8fafc", "middle"))
+    p.append('<path d="M150 218 L96 354 M282 136 L318 354" stroke="#94a3b8" stroke-width="1.5"/>' + _lines(110, 370, ["Glass ionomer base,", "set 6 minutes"], 13.5, 18, "#7dd3fc", "middle") + _lines(312, 370, ["Etched margin, 40 percent", "phosphoric acid, 20 s"], 13.5, 18, "#fda4af", "middle"))
+    p.append(_lines(212, 420, ["Less leakage, less cuspal flexure, less tooth cut"], 13.5, 18, "#fde68a", "middle"))
+    p.append(_panel(415, 48, 385, 386, "MERCURY RULES", "#38bdf8"))
+    q = [("LIMIT", "50 micrograms per m3 per day"), ("AIR", "ventilate the operatory"), ("SCRAP", "sealed jar with water"), ("NO HEAT", "never burn or heat sterilize"), ("SKIN", "wash with soap and water"), ("FLOOR", "limit carpeting")]
+    for i, (a, b) in enumerate(q):
+        y = 86 + i * 57
+        p.append(f'<rect x="432" y="{y}" width="352" height="47" rx="8" fill="#13223e" stroke="#38bdf8" stroke-width="1.4"/><text x="448" y="{y + 30}" fill="#7dd3fc" font-size="14" font-weight="700">{a}</text><text x="532" y="{y + 30}" fill="#e2e8f0" font-size="14">{b}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch45_fillers():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="COMPOSITE FILLER FAMILIES (TPD p556-558; TOP p306)")]
+    d = [("MACROFILLED", "strong, radiopaque", "rough, wears", "#f43f5e"), ("MICROFILLED", "smoothest, esthetic", "weak, low filler", "#fbbf24"), ("HYBRID", "strong and polishable", "still shrinks", "#34d399"), ("FLOWABLE", "wets every gap", "high shrinkage", "#38bdf8")]
+    for i, (a, g, b, c) in enumerate(d):
+        x = 20 + i * 198
+        p.append(_panel(x, 48, 188, 246, a, c) + f'<rect x="{x + 24}" y="84" width="140" height="130" rx="6" fill="#fef3c7"/>')
+        big = [(56, 112, 19), (112, 118, 21), (72, 168, 22), (130, 176, 19)]
+        if i in (0, 2):
+            for a1, b1, r in big:
+                r = r if i == 0 else r - 6
+                p.append(f'<path d="M{x + a1 - r} {b1} L{x + a1 - r // 3} {b1 - r} L{x + a1 + r} {b1 - r // 3} L{x + a1 + r // 2} {b1 + r} L{x + a1 - r // 2} {b1 + r - 3} Z" fill="#64748b"/>')
+        if i:
+            st = {1: 13, 2: 17, 3: 28}[i]
+            for yy in range(94, 212, st):
+                for xx in range(34, 162, st):
+                    if i == 2 and any((xx - a1) ** 2 + (yy - b1) ** 2 < (r - 2) ** 2 for a1, b1, r in big):
+                        continue
+                    p.append(f'<circle cx="{x + xx}" cy="{yy}" r="{2.6 if i < 3 else 4.5}" fill="#475569"/>')
+        p.append(f'<text x="{x + 94}" y="244" fill="#6ee7b7" font-size="14" text-anchor="middle">+ {g}</text><text x="{x + 94}" y="270" fill="#fda4af" font-size="14" text-anchor="middle">- {b}</text>')
+    p.append(_panel(20, 308, 780, 148, "FROM GLASS IONOMER TO COMPOSITE", "#a78bfa"))
+    q = [("GLASS IONOMER", "acid base", "#38bdf8"), ("RESIN MODIFIED", "acid base + light", "#22d3ee"), ("COMPOMER", "light, water later", "#a78bfa"), ("GIOMER", "pre-reacted glass", "#f472b6"), ("COMPOSITE", "resin only", "#fbbf24")]
+    for i, (a, b, c) in enumerate(q):
+        x = 34 + i * 153
+        p.append(_box(x, 350, 134, 54, c, [(a, c, True), (b, "#e2e8f0", False)], 13))
+        if i < 4:
+            p.append(_arrow(x + 134, 377, x + 152, 377))
+    p.append(_lines(410, 436, ["Fluoride release falls to the right; strength, esthetics and need for bonding rise"], 14, 16, "#fde68a", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch45_curing():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="INCREMENTS, LIGHT AND BONDING (TPD p557; TOP p303-309)")]
+    p.append(_panel(20, 48, 440, 418, "PLACE IN INCREMENTS"))
+    p.append('<path d="M70 190 Q150 168 238 190 Q326 168 406 190 L392 400 H84 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/><path d="M94 212 Q160 194 238 212 Q316 194 382 212 L372 400 H104 Z" fill="#fbbf24" opacity="0.8"/>')
+    p.append('<path d="M150 180 V340 H326 V180 Q284 178 238 190 Q192 178 150 180 Z" fill="#0b1329"/><path d="M150 340 V270 L260 340 Z" fill="#93c5fd" stroke="#1d4ed8"/><path d="M326 340 V270 L260 340 Z" fill="#60a5fa" stroke="#1d4ed8"/><path d="M150 270 L260 340 L326 270 V232 L150 206 Z" fill="#bfdbfe" stroke="#1d4ed8"/>')
+    p.append(_lines(172, 326, ["1"], 17, 16, "#0b1329") + _lines(302, 326, ["2"], 17, 16, "#0b1329") + _lines(238, 274, ["3"], 17, 16, "#0b1329", "middle"))
+    p.append('<rect x="218" y="80" width="44" height="80" rx="8" fill="#475569" stroke="#cbd5e1" stroke-width="2"/><path d="M222 162 L206 220 H274 L258 162 Z" fill="#38bdf8" opacity="0.4"/>')
+    p.append(_lines(276, 98, ["400 to 500 nm", "within 1 mm, at 90 degrees", "never beyond 4 mm"], 13.5, 19, "#7dd3fc") + _lines(36, 98, ["600 mW/cm2 at source", "400 mW/cm2 reaches", "first increment"], 13.5, 19, "#fde68a"))
+    p.append(_lines(238, 428, ["Each 1 to 2 mm thick; cure towards the tooth, not away", "Depth: microfilled 2 to 3 mm, hybrid 4 to 5 mm"], 13.5, 21, "#e2e8f0", "middle"))
+    p.append(_panel(475, 48, 325, 204, "CONDITION: GLASS IONOMER", "#34d399") + _panel(475, 262, 325, 204, "ETCH: COMPOSITE", "#f43f5e"))
+    p.append('<rect x="496" y="172" width="120" height="58" fill="#fbbf24"/><path d="M516 172 V230 M546 172 V230 M576 172 V230 M604 172 V230" stroke="#92400e" stroke-width="5"/><rect x="496" y="86" width="120" height="60" fill="#e0f2fe"/><rect x="496" y="146" width="120" height="26" fill="#34d399"/>' + _lines(556, 121, ["Cement"], 13.5, 16, "#0b1329", "middle") + _lines(556, 164, ["ion layer"], 13, 16, "#0b1329", "middle"))
+    p.append(_lines(630, 106, ["10 percent", "polyacrylic acid", "10 seconds", "Wash, dry lightly", "Ion exchange"], 14, 24))
+    p.append('<rect x="496" y="300" width="120" height="64" fill="#93c5fd"/><path d="M496 364 H616 V444 H496 Z" fill="#f8fafc"/>')
+    for k in range(6):
+        p.append(f'<path d="M{502 + k * 20} 362 V390 H{510 + k * 20} V362 Z" fill="#93c5fd"/>')
+    p.append(_lines(556, 336, ["Resin tags"], 13.5, 16, "#0b1329", "middle") + _lines(556, 424, ["Enamel"], 13.5, 16, "#0b1329", "middle"))
+    p.append(_lines(630, 320, ["37 percent", "phosphoric acid", "20 to 30", "micrometres deep", "Micromechanical"], 14, 24))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch45_caoh():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="CALCIUM HYDROXIDE: ZONES AND ACTION (TPD p559-560; TOP p313)")]
+    p.append(_panel(20, 48, 400, 386, "UNDER THE DRESSING, 4 TO 9 DAYS"))
+    z = [("Calcium hydroxide, pH 12.5 to 12.8", "#f8fafc", "#0b1329", 44), ("1. Coagulation necrosis", "#7f1d1d", "#fecaca", 58), ("2. Deep staining, osteodentin", "#a16207", "#fef3c7", 58), ("3. Odontoblast layer", "#fbbf24", "#0b1329", 34), ("Near normal pulp, slightly hyperemic", "#be123c", "#ffe4e6", 104)]
+    y = 88
+    for t, f, c, h in z:
+        p.append(f'<rect x="50" y="{y}" width="340" height="{h}" fill="{f}" stroke="#0b1329"/><text x="220" y="{y + h / 2 + 5}" fill="{c}" font-size="15" font-weight="700" text-anchor="middle">{t}</text>')
+        y += h
+    p.append(_lines(220, 410, ["Bridge forms where necrotic meets vital tissue"], 14, 16, "#fde68a", "middle"))
+    p.append(_panel(432, 48, 368, 256, "ACTION ON TISSUE", "#34d399"))
+    st = ["High pH", "Alkaline phosphatase active", "Phosphate set free", "Calcium from BLOOD joins", "Hydroxyapatite"]
+    for i, t in enumerate(st):
+        yy = 84 + i * 44
+        p.append(_box(476, yy, 280, 30, "#34d399", [(t, "#e2e8f0", True)], 14))
+        if i < 4:
+            p.append(_arrow(616, yy + 30, 616, yy + 43))
+    p.append(_panel(432, 316, 368, 118, "WEEPING CANAL", "#38bdf8") + _lines(616, 362, ["Culture negative: antibiotics do not help", "Acidic tissue becomes basic", "Exudate stops, then obturate"], 14, 24, anchor="middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch45_gicset():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="GLASS IONOMER: SETTING REACTION (TPD p561-563; TOP p301-303)")]
+    p.append(_panel(20, 48, 385, 262, "ACID ATTACKS THE GLASS") + _panel(415, 48, 385, 262, "SET CEMENT", "#34d399"))
+    p.append('<path d="M90 170 L130 110 L200 100 L240 150 L228 220 L160 246 L104 226 Z" fill="#64748b" stroke="#cbd5e1" stroke-width="3"/>' + _lines(166, 168, ["Calcium", "fluoroalumino-", "silicate glass"], 13.5, 18, "#f8fafc", "middle"))
+    for i, (t, x, y, c) in enumerate((("Ca", 292, 112, "#38bdf8"), ("Al", 322, 160, "#fbbf24"), ("Na", 292, 208, "#a78bfa"), ("F", 322, 250, "#34d399"))):
+        p.append(_arrow(238, 150 + i * 18, x - 20, y, c) + f'<circle cx="{x}" cy="{y}" r="18" fill="{c}"/><text x="{x}" y="{y + 5}" fill="#0b1329" font-size="14" font-weight="700" text-anchor="middle">{t}</text>')
+    p.append(_arrow(56, 100, 100, 146, "#f43f5e") + _lines(40, 92, ["H+ from polyacid"], 13.5, 16, "#fda4af") + _lines(212, 294, ["Hydrogen goes in, metal ions and fluoride come out"], 13.5, 16, "#fde68a", "middle"))
+    p.append('<rect x="436" y="84" width="343" height="164" rx="8" fill="#1e3a5f"/>')
+    for x, y in ((496, 134), (590, 180), (690, 128), (736, 206), (482, 212)):
+        p.append(f'<circle cx="{x}" cy="{y}" r="29" fill="#94a3b8"/><path d="M{x - 17} {y - 5} L{x - 4} {y - 18} L{x + 16} {y - 9} L{x + 12} {y + 14} L{x - 12} {y + 15} Z" fill="#475569"/>')
+    for x, y in ((544, 108), (640, 220), (640, 110), (546, 228), (764, 150)):
+        p.append(f'<circle cx="{x}" cy="{y}" r="8" fill="#34d399"/>')
+    p.append(_lines(607, 272, ["Glass cores in silica gel, held by Ca and Al polysalts", "Green dots: free fluoride, ready for release"], 13.5, 21, "#e2e8f0", "middle"))
+    p.append(_panel(20, 322, 780, 154, "WHICH CHAIN FORMS WHEN", "#fbbf24"))
+    p.append(_arrow(50, 440, 776, 440) + '<rect x="60" y="364" width="300" height="56" rx="8" fill="#38bdf8"/><rect x="300" y="364" width="466" height="56" rx="8" fill="#fbbf24" opacity="0.92"/>')
+    p.append(_lines(178, 388, ["CALCIUM first", "fragile, water soluble"], 14, 19, "#0b1329", "middle") + _lines(540, 388, ["ALUMINIUM later", "strong, insoluble, main body"], 14, 19, "#0b1329", "middle") + _lines(60, 462, ["Protect with resin coat"], 13.5, 16, "#7dd3fc") + _lines(766, 462, ["time"], 13.5, 16, "#e2e8f0", "end"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch45_ion():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="ION EXCHANGE AND THE FLUORIDE RESERVOIR (TOP p303-305)")]
+    p.append(_panel(20, 48, 385, 386, "ION EXCHANGE LAYER"))
+    p.append('<rect x="46" y="84" width="332" height="96" fill="#e0f2fe"/><rect x="46" y="180" width="332" height="50" fill="#34d399"/><rect x="46" y="230" width="332" height="96" fill="#fbbf24"/>')
+    p.append(_lines(212, 112, ["GLASS IONOMER"], 15, 16, "#0b1329", "middle") + _lines(212, 211, ["NEW ION ENRICHED LAYER"], 15, 16, "#052e16", "middle") + _lines(212, 306, ["TOOTH"], 15, 16, "#451a03", "middle"))
+    p.append(_arrow(110, 128, 110, 176, "#1d4ed8") + _arrow(300, 280, 300, 234, "#b91c1c") + _lines(124, 148, ["acid, Al, F"], 14, 16, "#1d4ed8") + _lines(290, 268, ["Ca, PO4"], 14, 16, "#7f1d1d", "end"))
+    p.append(_lines(212, 356, ["Stronger against acid than tooth or cement", "Failure is cohesive, never at the interface", "Condition 10 s, wash, dry lightly"], 14, 24, "#fde68a", "middle"))
+    p.append(_panel(415, 48, 385, 386, "FLUORIDE RELEASE", "#38bdf8"))
+    p.append('<path d="M460 90 V330 H784" stroke="#cbd5e1" stroke-width="2.5" fill="none"/><path d="M462 104 C480 230 520 282 580 288 L660 290 L668 200 C680 270 700 288 780 290" stroke="#38bdf8" stroke-width="4" fill="none"/><path d="M460 290 H784" stroke="#34d399" stroke-width="2" stroke-dasharray="6,5"/>')
+    p.append(_lines(490, 112, ["Generous at first"], 14, 16, "#7dd3fc") + _lines(480, 316, ["about 1 month"], 13.5, 16, "#e2e8f0") + _lines(776, 316, ["steady, 10 ppm"], 13.5, 16, "#6ee7b7", "end") + _arrow(668, 156, 668, 196, "#fbbf24") + _lines(668, 146, ["Topical fluoride recharges"], 13.5, 16, "#fde68a", "middle"))
+    p.append(_lines(607, 366, ["Resin coat guards Type II.1 for 1 to 24 hours", "Not for dry mouth patients", "Compomer: low release, not a reservoir"], 14, 24, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "resto_ch45_silver_amalgam" in ch_id:
+        return _svg_ch45_amalgam()
+    if "resto_ch45_mercury_bonded_amalgam" in ch_id:
+        return _svg_ch45_bonded()
+    if "resto_ch45_composite_types" in ch_id:
+        return _svg_ch45_fillers()
+    if "resto_ch45_composite_technique" in ch_id:
+        return _svg_ch45_curing()
+    if "resto_ch45_calcium_hydroxide_liners" in ch_id:
+        return _svg_ch45_caoh()
+    if "resto_ch45_gic_composition_setting" in ch_id:
+        return _svg_ch45_gicset()
+    if "resto_ch45_gic_clinical_modifications" in ch_id:
+        return _svg_ch45_ion()
     if "resto_ch44_primary_permanent_differences" in ch_id:
         return _svg_ch44_teeth()
     if "resto_ch44_cavity_classification" in ch_id:
@@ -3333,6 +3497,34 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "resto_ch45_silver_amalgam": {
+        "title": "Sugar Cubes in Syrup",
+        "analogy": "Mercury is the syrup and alloy particles are wrapped sugar cubes. Rubbing removes the wrapper, the outside melts and new crystals glue the leftover cubes together."
+    },
+    "resto_ch45_mercury_bonded_amalgam": {
+        "title": "Glue Under the Wallpaper",
+        "analogy": "Ordinary amalgam is a plug wedged into a hole; water creeps around it. Bonded amalgam has glue behind it, so the wall is held together and nothing creeps in."
+    },
+    "resto_ch45_composite_types": {
+        "title": "Concrete with Different Stones",
+        "analogy": "Resin is cement and filler is stone. Big stones make strong but rough concrete, sand makes it smooth but weak, and a mixture gives both. Too much water and it flows, but it shrinks."
+    },
+    "resto_ch45_composite_technique": {
+        "title": "Painting a Thick Wall",
+        "analogy": "One thick coat dries on top and stays wet below. Thin coats dry right through. Composite is the same: thin layers, with the lamp close and straight."
+    },
+    "resto_ch45_calcium_hydroxide_liners": {
+        "title": "A Building Site, Not a Brick Supplier",
+        "analogy": "Calcium hydroxide clears the bacteria and fences off the site. The bricks, calcium and phosphate, are brought by the pulp's own blood supply."
+    },
+    "resto_ch45_gic_composition_setting": {
+        "title": "Quick Scaffold, Then Steel",
+        "analogy": "Calcium chains are a bamboo scaffold: up in minutes but spoiled by rain. Aluminium chains are the steel frame that comes later. Keep the rain off until the steel is in."
+    },
+    "resto_ch45_gic_clinical_modifications": {
+        "title": "A Rechargeable Battery",
+        "analogy": "Glass ionomer gives out fluoride like a battery, strongly at first and then steadily. Fluoride paste or gel charges it again. Compomer is a battery without a charger."
+    },
     "resto_ch44_primary_permanent_differences": {
         "title": "A Small House with Thin Walls",
         "analogy": "A primary tooth is a small house with thin walls and very large rooms. Knock a little too hard on the wall and you are inside the pulp. A permanent tooth has thick walls and small rooms."
@@ -3828,6 +4020,41 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "resto_ch45_silver_amalgam": [
+        {"q": "Mercury for lathe-cut alloy?", "a": "About 50 percent (TPD p554)."},
+        {"q": "Gamma 2 phase?", "a": "Sn7Hg, in low copper amalgam (TPD p554; TOP p311)."},
+        {"q": "Condense within?", "a": "4 minutes (TOP p311)."}
+    ],
+    "resto_ch45_mercury_bonded_amalgam": [
+        {"q": "Safe mercury level?", "a": "50 micrograms per cubic metre of air per day (TPD p554)."},
+        {"q": "Scrap storage?", "a": "Sealed container with water (TPD p555)."},
+        {"q": "Coats of copal varnish?", "a": "Two (TOP p312)."}
+    ],
+    "resto_ch45_composite_types": [
+        {"q": "Who classified composites by filler?", "a": "Lutz and Phillips, 1983 (TPD p556)."},
+        {"q": "Coupling agent?", "a": "Silane (TOP p306)."},
+        {"q": "Composite for contact point?", "a": "Condensable (TPD p557)."}
+    ],
+    "resto_ch45_composite_technique": [
+        {"q": "Etching depth?", "a": "20 to 30 micrometres (TOP p308)."},
+        {"q": "Depth of cure of hybrid?", "a": "4 to 5 mm (TOP p309)."},
+        {"q": "Curing distance?", "a": "Less than 1 mm at 90 degrees (TPD p557)."}
+    ],
+    "resto_ch45_calcium_hydroxide_liners": [
+        {"q": "Enzyme activated by calcium hydroxide?", "a": "Alkaline phosphatase (TPD p559)."},
+        {"q": "Contact time for enterococci?", "a": "24 hours (TPD p559)."},
+        {"q": "Lining of choice?", "a": "Glass ionomer (TOP p313)."}
+    ],
+    "resto_ch45_gic_composition_setting": [
+        {"q": "First marketed GIC?", "a": "ASPA IV, 1973 (TPD p560)."},
+        {"q": "Type VIII GIC?", "a": "For ART (TPD p561)."},
+        {"q": "Strong chain in set GIC?", "a": "Aluminium polyacrylate (TOP p303)."}
+    ],
+    "resto_ch45_gic_clinical_modifications": [
+        {"q": "Conditioner?", "a": "10 percent polyacrylic acid, 10 seconds (TOP p303)."},
+        {"q": "Steady fluoride level?", "a": "About 10 ppm (TOP p305)."},
+        {"q": "Cermet by?", "a": "McLean and Gasser (TPD p564)."}
+    ],
     "resto_ch44_primary_permanent_differences": [
         {"q": "Enamel thickness: primary and permanent?", "a": "About 1 mm and 2 to 3 mm (TPD p537; TOP p281)."},
         {"q": "Accessory canals in primary teeth?", "a": "Furcation area (TPD p537)."},

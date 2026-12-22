@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -40,7 +40,8 @@ CHAPTERS = [
             "Infant and parent: microbes 6-8 h after birth; first visit within 6 months of first tooth; Nowak 1995 guidance, 1997 first visit; gum pads first week, 2 x 2 inch gauze, twice a day; bottle dilution 1/3, 2/3, water; recall 3 months high risk, 6 months low; paste once, twice, thrice by age; injuries 12-30 months (TOP p217-230).",
             "Sealants: Simonsen 1978; Nagano V 34, IK 26, I 19, U 14, inverted Y 7%; Buonocore 1955, Bowen 1965, Nuva-Seal 1971; 37% acid, 30 s primary, 20 s permanent, wash 30, dry 15, re-etch 10; ages 3-4, 6-7, 11-13 (TPD p280-289; TOP p242).",
             "Fluorides: 1 ppm; ppm = 0.34/E; school 4.5 times; NaF 2% x 4, SnF2 8% yearly, APF 1.23% twice a year; Duraphat 22,600 ppm; supplements 0.25, 0.50, 1.00 mg; safe 8-16, toxic 16-32, lethal 32-64 mg/kg; act at 5 and 15 mg/kg; Dean 0-4, TF 0-9; Nalgonda 1974 (TPD p331-343).",
-            "Operative dentistry: Black 1924, Simon VI, Finn, Mount and Hume 1998 (3 x 4); enamel 1 mm; Class I 0.5 mm into dentin, total 1.5-2.0; isthmus 1/2 (TPD) or 1/3 (TOP); 1.6 mm to horn, Rodda 1 mm; pulp 46 and 55 C, 2 mm dentin; Barnum 1864; dam 0.15-0.35 mm; air abrasion 27 or 50 micrometres, 100 psi (TPD p536-551; TOP p280-298)."
+            "Operative dentistry: Black 1924, Simon VI, Finn, Mount and Hume 1998 (3 x 4); enamel 1 mm; Class I 0.5 mm into dentin, total 1.5-2.0; isthmus 1/2 (TPD) or 1/3 (TOP); 1.6 mm to horn, Rodda 1 mm; pulp 46 and 55 C, 2 mm dentin; Barnum 1864; dam 0.15-0.35 mm; air abrasion 27 or 50 micrometres, 100 psi (TPD p536-551; TOP p280-298).",
+            "Materials: high copper above 12%, creep 0.05-0.09%, condense in 4 min, mercury 50 micrograms per cubic metre; composite Bowen 1962, etch 37%, 20-30 micrometres, 400-500 nm, 1-2 mm layers; Ca(OH)2 pH 12.5-12.8, Hermann; GIC Wilson and Kent 1969, 1.5:1 and 3:1, 10% polyacrylic 10 s, 10 ppm fluoride (TPD p553-564; TOP p299-313)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -519,6 +520,27 @@ CHAPTERS = [
 | **Matrix** | Ivory 1 unilateral; Ivory 8 and Toffelmire universal | TPD p541 |
 | **Wedge** | Base angle, base width, height, concavity | TPD p542 |
 | **Air abrasion** | Robert Black; Airdent 1951; 100 psi cut, 80 psi etch | TPD p549-550 |"""
+            },
+            {
+                "title": "25. Master Matrix: Restorative Materials (Chapter 45)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Amalgam alloys** | High copper above 12 percent, low below 6 percent; zinc limit 0.01 percent | TPD p553 |
+| **1-hour strength** | High-copper above 250 MPa; lathe-cut 45 MPa | TPD p553 |
+| **Phases** | Gamma 1 Ag2Hg3 first, gamma 2 Sn7Hg later | TPD p554 |
+| **Mercury** | 50 micrograms per cubic metre a day; scrap under water | TPD p554-555 |
+| **Bonded amalgam** | Panavia EX, Amalgambond; less leakage and flexure | TPD p555 |
+| **Composite** | Bowen 1962; Buonocore 1954; Lutz and Phillips 1983 | TPD p556; TOP p305 |
+| **Curing** | 400 to 500 nm; 600 and 400 mW/cm2; 1 to 2 mm; below 1 mm away | TPD p557 |
+| **Etch and condition** | 37 percent phosphoric; 10 percent polyacrylic for 10 s | TOP p303, p308 |
+| **Compomer** | Light cured composite with ionomer glass; primary teeth | TPD p558; TOP p301 |
+| **Calcium hydroxide** | Nygren 1838, Hermann; alkaline phosphatase; three zones | TPD p559-560 |
+| **Weeping canal** | Calcium hydroxide changes acidic to basic | TPD p560 |
+| **GIC powder** | CaF2 34.2, silica 29, alumina 16.6, AlPO4 9.9, cryolite 5 percent | TPD p561-562 |
+| **GIC types** | I luting, II restorative, III lining, VIII ART, IX pediatric | TPD p561 |
+| **GIC set** | Calcium chains first, aluminium later; coat with resin | TOP p303-304 |
+| **Fluoride** | Settles at 10 ppm; rechargeable | TOP p305 |
+| **AAPD choices** | GIC Class I; RMGIC, composite, amalgam, compomer Class I and II in primary teeth | AAPD Restorative p4-6 |"""
             }
         ]
     }
