@@ -234,9 +234,45 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "behav_ch19_emotions": {
+        "title": "Types of Cry Explorer (Elsbach 1963; TOP p137-138)",
+        "types": [
+            {
+                "name": "Obstinate Cry",
+                "badge": "External Response to Anxiety",
+                "hemodynamics": "Loud | High-pitched | Siren Wail",
+                "summary": "Temper tantrum thrown to thwart dental treatment; a belligerent cry."
+            },
+            {
+                "name": "Frightened Cry",
+                "badge": "Overwhelmed",
+                "hemodynamics": "Torrent of Tears | Breath-catching Sobs",
+                "summary": "Convulsive sobbing; the child has been overwhelmed by the situation."
+            },
+            {
+                "name": "Hurt Cry",
+                "badge": "Discomfort",
+                "hemodynamics": "Single Tear | Small Whimper",
+                "summary": "Initially a single tear from the corner of the eye without sound or resistance; may become loud."
+            },
+            {
+                "name": "Compensatory Cry",
+                "badge": "Coping Mechanism",
+                "hemodynamics": "Slow | Monotone | Not a Cry",
+                "summary": "A sound the child makes to drown out the noise of the drill."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
+    {
+        "id": "spot_ch19_parent_stories",
+        "title": "Terrified Before the First Ever Dental Visit",
+        "clue": "A 6-year-old with no previous dental treatment trembles in the waiting room; the mother says she herself has always dreaded dentists and the child has heard her stories.",
+        "diagnosis": "Subjective (imagined, suggested / imitative) fear.",
+        "viva_pearl": "Shoben and Borland: dental fear rests more on what is heard from parents than anything else (TPD p202)."
+    },
     {
         "id": "spot_ch18_white_coat",
         "title": "Child Cries at the Sight of Any White Coat",
@@ -441,6 +477,15 @@ COMPARISON_PAIRS = [
             ["Author", "Classical: Pavlov 1927", "Operant: Skinner 1938"],
             ["Learning", "Classical: association of stimuli", "Operant: consequences of behavior"],
             ["Dental", "Classical: white coat fear", "Operant: reward, time out, voice control"]
+        ]
+    },
+    {
+        "id": "comp_objective_subjective_fear",
+        "title": "Objective versus Subjective Fear (TPD p202; TOP p139-140)",
+        "table": [
+            ["Source", "Objective: direct stimulation of sense organs", "Subjective: suggested by others or imitated"],
+            ["Parental origin", "Objective: generally not", "Subjective: parents, peers, media"],
+            ["Example", "Objective: previous painful visit, white uniforms", "Subjective: mother's dental horror stories"]
         ]
     },
 ]

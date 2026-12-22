@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, intuitive analogies, and active-recall flashcards
 for Pedodontics Pro. Zero textbook images or Unicode emojis.
-Coverage: Section 5 (Behavioral Pedodontics), Chapter 18; Section 10 (Pediatric Endodontics), Chapters 54 and 55; Section 12, Chapters 63 and 65.
+Coverage: Section 5 (Behavioral Pedodontics), Chapters 18 and 19; Section 10 (Pediatric Endodontics), Chapters 54 and 55; Section 12, Chapters 63 and 65.
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -826,8 +826,115 @@ def _svg_ch18_maslow():
     return "".join(p)
 
 
+def _svg_ch19_cries():
+    cries = [("1. OBSTINATE", "#f43f5e", ["Loud, high-pitched", "Siren like wail", "Temper tantrum", "External response", "to anxiety"]),
+             ("2. FRIGHTENED", "#fbbf24", ["Torrent of tears", "Convulsive breath-", "catching sobs", "Overwhelmed by", "the situation"]),
+             ("3. HURT", "#38bdf8", ["Single silent tear", "from eye corner", "Small whimper,", "may be loud", "Discomfort"]),
+             ("4. COMPENSATORY", "#34d399", ["Not a cry at all", "Slow, monotone", "Drowns out the drill", "Coping mechanism", ""])]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="FOUR TYPES OF CRY (ELSBACH 1963) AND ANGER BY AGE (TOP p137-139)")]
+    for i, (n, col, lines) in enumerate(cries):
+        x = 24 + i * 194
+        p.append(f'<rect x="{x}" y="52" width="186" height="230" rx="8" fill="#101a33" stroke="{col}" stroke-width="1.8"/>')
+        p.append(f'<text x="{x + 93}" y="78" fill="{col}" font-size="12.5" font-weight="700" text-anchor="middle">{n}</text>')
+        p.append(f'<circle cx="{x + 93}" cy="122" r="26" fill="#13223e" stroke="{col}" stroke-width="2"/>')
+        p.append(f'<circle cx="{x + 84}" cy="116" r="3" fill="{col}"/><circle cx="{x + 102}" cy="116" r="3" fill="{col}"/>')
+        mouth = {0: f'<ellipse cx="{x + 93}" cy="134" rx="10" ry="8" fill="{col}"/>', 1: f'<path d="M{x + 82} 138 Q{x + 93} 128 {x + 104} 138" fill="none" stroke="{col}" stroke-width="2"/>',
+                 2: f'<line x1="{x + 85}" y1="134" x2="{x + 101}" y2="134" stroke="{col}" stroke-width="2"/>', 3: f'<ellipse cx="{x + 93}" cy="134" rx="6" ry="3" fill="{col}"/>'}[i]
+        p.append(mouth)
+        if i in (1, 2):
+            p.append(f'<path d="M{x + 104} 120 L{x + 107} 134" stroke="#38bdf8" stroke-width="2"/>')
+        for j, t in enumerate(lines):
+            p.append(f'<text x="{x + 93}" y="{176 + j * 18}" fill="#e2e8f0" font-size="10.5" text-anchor="middle">{t}</text>')
+    ages = [("15 mo", "throws objects"), ("2 y", "attacks to hurt"), ("4 y", "begging"), ("5 y", "less anger"), ("6 y", "violent again"),
+            ("7 y", "kicks, throws"), ("8-9 y", "one person"), ("10 y", "physical"), ("12 y", "verbal"), ("14 y", "on someone else")]
+    p.append('<rect x="24" y="300" width="772" height="150" rx="8" fill="#101a33" stroke="#f43f5e" stroke-width="1.5"/>')
+    p.append('<text x="410" y="324" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">EXPRESSION OF ANGER BY AGE</text>')
+    p.append('<line x1="50" y1="370" x2="770" y2="370" stroke="#94a3b8" stroke-width="2"/>')
+    for k, (a, t) in enumerate(ages):
+        x = 60 + k * 78
+        p.append(f'<circle cx="{x}" cy="370" r="5" fill="#fbbf24"/>')
+        p.append(f'<text x="{x}" y="356" fill="#fbbf24" font-size="10" text-anchor="middle">{a}</text>')
+        p.append(f'<text x="{x}" y="394" fill="#e2e8f0" font-size="9" text-anchor="middle">{t}</text>')
+    p.append('<text x="410" y="430" fill="#94a3b8" font-size="10" text-anchor="middle">Distress (cry) is the primary emotion present at birth; anger comes from lack of skill in handling the situation</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch19_fear_quadrant():
+    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="FEAR, ANXIETY, WORRY AND PHOBIA (TPD p200-202; TOP p139-144)") + '''
+            <rect x="24" y="50" width="480" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
+            <text x="210" y="74" fill="#94a3b8" font-size="10.5" text-anchor="middle">KNOWN stimulus</text>
+            <text x="400" y="74" fill="#94a3b8" font-size="10.5" text-anchor="middle">UNKNOWN / anticipated</text>
+            <rect x="120" y="86" width="180" height="150" rx="8" fill="#13223e" stroke="#f43f5e" stroke-width="2"/>
+            <text x="210" y="130" fill="#f43f5e" font-size="15" font-weight="700" text-anchor="middle">FEAR</text>
+            <text x="210" y="152" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Reaction to known danger</text>
+            <text x="210" y="170" fill="#94a3b8" font-size="10" text-anchor="middle">Fight or flight</text>
+            <text x="210" y="188" fill="#94a3b8" font-size="10" text-anchor="middle">Source: consciousness (TOP)</text>
+            <rect x="310" y="86" width="180" height="150" rx="8" fill="#13223e" stroke="#fbbf24" stroke-width="2"/>
+            <text x="400" y="130" fill="#fbbf24" font-size="15" font-weight="700" text-anchor="middle">ANXIETY</text>
+            <text x="400" y="152" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Reaction to unknown</text>
+            <text x="400" y="168" fill="#e2e8f0" font-size="10.5" text-anchor="middle">anticipated stimuli</text>
+            <text x="400" y="188" fill="#94a3b8" font-size="10" text-anchor="middle">Generalized, subjective</text>
+            <rect x="120" y="246" width="180" height="150" rx="8" fill="#13223e" stroke="#38bdf8" stroke-width="2"/>
+            <text x="210" y="290" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="middle">WORRY</text>
+            <text x="210" y="312" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Thinking about a</text>
+            <text x="210" y="328" fill="#e2e8f0" font-size="10.5" text-anchor="middle">known stimulus</text>
+            <text x="210" y="348" fill="#94a3b8" font-size="10" text-anchor="middle">"Borrowing trouble"</text>
+            <rect x="310" y="246" width="180" height="150" rx="8" fill="#13223e" stroke="#34d399" stroke-width="2"/>
+            <text x="400" y="290" fill="#34d399" font-size="15" font-weight="700" text-anchor="middle">PHOBIA</text>
+            <text x="400" y="312" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Anxiety about a</text>
+            <text x="400" y="328" fill="#e2e8f0" font-size="10.5" text-anchor="middle">specific thing</text>
+            <text x="400" y="348" fill="#94a3b8" font-size="10" text-anchor="middle">Compelling avoidance</text>
+            <text x="70" y="166" fill="#94a3b8" font-size="10.5" text-anchor="middle">GENERAL</text>
+            <text x="70" y="326" fill="#94a3b8" font-size="10.5" text-anchor="middle">SPECIFIC</text>
+            <text x="264" y="432" fill="#94a3b8" font-size="10" text-anchor="middle">TPD p200 one-line distinctions</text>
+            <rect x="520" y="50" width="276" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
+            <text x="658" y="78" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">TYPES OF FEAR</text>
+            <text x="658" y="106" fill="#f43f5e" font-size="11.5" font-weight="700" text-anchor="middle">Objective (real)</text>
+            <text x="658" y="124" fill="#e2e8f0" font-size="10" text-anchor="middle">Direct sense-organ stimulation</text>
+            <text x="658" y="140" fill="#94a3b8" font-size="10" text-anchor="middle">Painful visit, white uniforms, smells</text>
+            <text x="658" y="176" fill="#fbbf24" font-size="11.5" font-weight="700" text-anchor="middle">Subjective (imagined)</text>
+            <text x="658" y="194" fill="#e2e8f0" font-size="10" text-anchor="middle">Suggested by parents, peers, media</text>
+            <text x="658" y="210" fill="#94a3b8" font-size="10" text-anchor="middle">Imitative fear - deep-seated</text>
+            <text x="658" y="246" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">Innate (TOP)</text>
+            <text x="658" y="264" fill="#e2e8f0" font-size="10" text-anchor="middle">No stimulus or prior experience</text>
+            <text x="658" y="306" fill="#fda4af" font-size="11.5" font-weight="700" text-anchor="middle">FEAR-RELATED PATTERNS</text>
+            <text x="658" y="326" fill="#e2e8f0" font-size="10" text-anchor="middle">Shyness (strange age, 6 months)</text>
+            <text x="658" y="344" fill="#e2e8f0" font-size="10" text-anchor="middle">Embarrassment (after 5-6 years)</text>
+            <text x="658" y="362" fill="#e2e8f0" font-size="10" text-anchor="middle">Worry, anxiety</text>
+            <text x="658" y="400" fill="#94a3b8" font-size="10" text-anchor="middle">Fear lowers the pain threshold</text>
+            <text x="658" y="416" fill="#94a3b8" font-size="10" text-anchor="middle">(TPD p202)</text>
+        </svg>''')
+
+
+def _svg_ch19_five_factors():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="FIVE FACTORS OF DENTAL FEAR AND AGE-GRADED CONTROL (TPD p202-204)")]
+    p.append('<circle cx="250" cy="250" r="62" fill="#4c0519" stroke="#f43f5e" stroke-width="2.5"/>')
+    p.append('<text x="250" y="246" fill="#fecdd3" font-size="13" font-weight="700" text-anchor="middle">DENTAL</text><text x="250" y="264" fill="#fecdd3" font-size="13" font-weight="700" text-anchor="middle">FEAR</text>')
+    spokes = [("1. Pain or its", "anticipation", 250, 90), ("2. Betrayal", "(lack of trust)", 420, 190), ("3. Loss of", "control", 380, 390),
+              ("4. The unknown", "tell-show-do", 120, 390), ("5. Intrusion", "personal space", 80, 190)]
+    for a, b, x, y in spokes:
+        p.append(f'<line x1="250" y1="250" x2="{x}" y2="{y}" stroke="#94a3b8" stroke-width="1.5"/>')
+        p.append(_box(x - 70, y - 24, 140, 48, "#fbbf24", [(a, "#e2e8f0", True), (b, "#94a3b8", False)], 10.5))
+    p.append('<rect x="520" y="50" width="276" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>')
+    p.append('<text x="658" y="78" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">DECISIONAL CONTROL BY AGE</text>')
+    steps = [("10 YEARS", "Easy treatment today", "(exams, unwell)", "#34d399"), ("6 YEARS", "Whether to have LA", "not whether to restore", "#38bdf8"), ("4 YEARS", "Which tooth to polish first", "not whether to polish", "#fbbf24")]
+    for k, (a, b, c, col) in enumerate(steps):
+        y = 100 + k * 96
+        x = 560 + (2 - k) * 0
+        p.append(_box(x, y, 196, 78, col, [(a, col, True), (b, "#e2e8f0", False), (c, "#94a3b8", False)], 11))
+    p.append('<text x="658" y="400" fill="#94a3b8" font-size="10" text-anchor="middle">Information about discomfort:</text>')
+    p.append('<text x="658" y="416" fill="#e2e8f0" font-size="10" text-anchor="middle">immediately before, not long in advance</text></svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "behav_ch19_emotions" in ch_id:
+        return _svg_ch19_cries()
+    if "behav_ch19_fear_anxiety_phobia" in ch_id:
+        return _svg_ch19_fear_quadrant()
+    if "behav_ch19_dental_fear" in ch_id:
+        return _svg_ch19_five_factors()
     if "behav_ch18_definitions_theories" in ch_id:
         return _svg_ch18_theory_tree()
     if "behav_ch18_freud" in ch_id:
@@ -882,6 +989,18 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "behav_ch19_emotions": {
+        "title": "Reading a Baby's Different Alarms",
+        "analogy": "A house has different alarms - fire, burglar, low battery - and each needs a different response. A child's cries are alarms too: a siren-like wail is protest, sobbing with floods of tears is being overwhelmed, a single quiet tear is real hurt, and a steady hum is the child covering the noise of the drill."
+    },
+    "behav_ch19_fear_anxiety_phobia": {
+        "title": "A Dog Seen, a Dog Imagined",
+        "analogy": "Shaking at a barking dog in front of you is fear; dreading that a dog might be round the next corner is anxiety; replaying yesterday's dog in your head is worry; refusing to walk down any street where a dog ever lived is phobia."
+    },
+    "behav_ch19_dental_fear": {
+        "title": "Five Locks on One Door",
+        "analogy": "Dental fear is a door held shut by five locks - pain, broken trust, losing control, not knowing, and someone in your personal space. Opening one lock is not enough; the dentist works on each: painless technique, honesty, small choices, tell-show-do, and respect for the child's space."
+    },
     "behav_ch18_definitions_theories": {
         "title": "Different Maps of the Same City",
         "analogy": "A road map, a metro map and a tourist map all show the same city but help with different trips. The theories of child psychology are maps of the same child: some show the inner forces and stages (psychodynamic), others show how habits are learned (learning theories). The dentist picks the map that fits the problem in the chair."
@@ -985,6 +1104,21 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "behav_ch19_emotions": [
+        {"q": "Emotion present at birth?", "a": "Distress or cry (TOP p137)."},
+        {"q": "Four types of cry (Elsbach 1963)?", "a": "Obstinate, frightened, hurt, compensatory (TOP p137-138)."},
+        {"q": "How does a two-year-old express anger?", "a": "Attacks other children with an intention to hurt (TOP p138)."}
+    ],
+    "behav_ch19_fear_anxiety_phobia": [
+        {"q": "Fear vs anxiety vs worry vs phobia?", "a": "Known danger; unknown anticipated stimuli; thinking about a known stimulus; anxiety about a specific thing (TPD p200)."},
+        {"q": "Define dental anxiety.", "a": "A state of apprehension that something dreadful is going to happen in relation to dental treatment, coupled with a sense of losing control (TPD p200)."},
+        {"q": "Objective vs subjective fear?", "a": "Direct sense-organ stimulation, generally not parental vs suggested by others without personal experience (TPD p202)."}
+    ],
+    "behav_ch19_dental_fear": [
+        {"q": "Five factors of dental fear?", "a": "Pain or its anticipation, betrayal, loss of control, the unknown, intrusion (TPD p202-204)."},
+        {"q": "Prevalence of dental fear in children?", "a": "5-20 percent across countries (TPD p204); 3-21 percent (TOP p139)."},
+        {"q": "Steps of the reality approach?", "a": "Grant reality of symptoms; explore thoroughly; positive assurance; admit not knowing all answers; search for psychological treatment (TPD p204-205)."}
+    ],
     "behav_ch18_definitions_theories": [
         {"q": "Define child psychology.", "a": "The science that deals with the mental power or an interaction through (TPD) / between (TOP) the conscious and subconscious element in a child (TPD p182; TOP p128)."},
         {"q": "Define behaviour management (Wright 1975).", "a": "The means by which the dental health team effectively and efficiently performs treatment for a child and simultaneously instills a positive dental attitude in the child (TOP p128)."},

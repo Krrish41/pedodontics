@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapter 18 (Child Psychology); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 and 19 (Child Psychology; Fear and Anxiety); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -47,7 +47,9 @@ CHAPTERS = [
             "Commonest mandibular fracture site in children? (Answer: Condyle, bilateral in about 20 percent [TPD p781].)",
             "Fluid bolus for shock in a traumatized child? (Answer: 20 mL/kg warm crystalloid [TPD p783].)",
             "Psychodynamic theories with years? (Answer: Freud 1905, Piaget 1952, Erikson 1963 [TPD p183].)",
-            "Four types of operant conditioning? (Answer: Positive reinforcement, negative reinforcement, omission, punishment [TPD p196].)"
+            "Four types of operant conditioning? (Answer: Positive reinforcement, negative reinforcement, omission, punishment [TPD p196].)",
+            "Five factors of dental fear? (Answer: Pain or its anticipation, betrayal, loss of control, the unknown, intrusion [TPD p202-204].)",
+            "Four types of cry (Elsbach 1963)? (Answer: Obstinate, frightened, hurt, compensatory [TOP p137-138].)"
         ],
         "sections": [
             {
@@ -120,6 +122,19 @@ CHAPTERS = [
 | **Social learning** | Bandura 1963 | Modeling and reinforcement | Attention, retention, reproduction, motivation (TPD p197) |
 | **Hierarchy of needs** | Maslow 1943 paper / 1954 | Five-level pyramid | Physiologic, safety, belonging, esteem, self-actualization (TPD p197-198) |
 | **Object relations** | Mahler 1933 (TOP) | Separation-individualisation | 5-10, 10-16, 16-24, 24-36 months (TOP p132-133) |"""
+            },
+            {
+                "title": "6. Master Matrix: Fear and Anxiety (Chapter 19)",
+                "content": """| Item | Source | Key point | Key numbers |
+| :--- | :--- | :--- | :--- |
+| **Fear / anxiety / worry / phobia** | TPD p200 | Known danger / unknown anticipated / thinking about known / specific thing | Dental fear 4th common, 9th intense; Hall 1897 |
+| **Fear definitions** | TPD p200; TOP p139 | Dorland, Delbridge, Rubin; TOP | Rubin: reaction to a known danger |
+| **Fear-related patterns** | TPD p200-201 | Shyness, embarrassment, worry, anxiety | Strange age 6 months; embarrassment after 5-6 years |
+| **Types of fear** | TPD p202; TOP p139-140 | Objective, subjective (Shoben and Borland); innate | 70% acquire fear early (TOP) |
+| **Types of cry** | TOP p137-138 | Elsbach 1963: obstinate, frightened, hurt, compensatory | Distress present at birth |
+| **Five factors** | TPD p202-204 | Pain, betrayal, loss of control, unknown, intrusion | Control at 4, 6, 10 years |
+| **Prevalence** | TPD p204; TOP p139 | Children across countries | 5-20% (TPD); 3-21% (TOP); Marya 50.2% vs 4.38% |
+| **Phobia** | TOP p143-144 | Shelhan 1982: exogenous, endogenous; simple, situational, social | Animals 2-4 y; darkness 4-6 y; school 11-12 y |"""
             }
         ]
     }
