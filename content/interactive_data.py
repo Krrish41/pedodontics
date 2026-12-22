@@ -2,6 +2,66 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "resto_ch48_ssc_definition_classification": {
+        "title": "Crown Type Explorer (TPD p580-581)",
+        "types": [
+            {"name": "Untrimmed", "badge": "Rocky Mountain", "hemodynamics": "Straight Walls", "summary": "Needs a lot of adaptation."},
+            {"name": "Pretrimmed", "badge": "Denovo", "hemodynamics": "Festooned Margin", "summary": "Still needs contouring."},
+            {"name": "Precontoured", "badge": "Ni-Chro Ion", "hemodynamics": "Festooned and Shaped", "summary": "Minimal trimming."},
+            {"name": "18-8 Steel", "badge": "Austenitic", "hemodynamics": "67% Iron", "summary": "Best corrosion resistance."},
+            {"name": "Nickel-Base", "badge": "Inconel 600", "hemodynamics": "Over 70% Nickel", "summary": "Harder to adapt."}
+        ]
+    },
+    "resto_ch48_ssc_indications_evaluation": {
+        "title": "Indication Explorer (TPD p579-580; TOP p324)",
+        "types": [
+            {"name": "Extensive Caries", "badge": "3 Surfaces", "hemodynamics": "Or Past Line Angles", "summary": "Filling would not hold."},
+            {"name": "Pulp Therapy", "badge": "Mandatory", "hemodynamics": "Weak and Brittle", "summary": "Prevents fracture."},
+            {"name": "Hypoplasia", "badge": "Quadrant Wise", "hemodynamics": "Under 2 mm Opening", "summary": "Cement before the next quadrant."},
+            {"name": "Bruxism", "badge": "Vertical Dimension", "hemodynamics": "Does Not Wear", "summary": "Prevents pulp exposure."},
+            {"name": "Do Not Crown", "badge": "Half the Root Gone", "hemodynamics": "Mobile, Nickel Allergy", "summary": "Or close to exfoliation."}
+        ]
+    },
+    "resto_ch48_ssc_selection_preparation": {
+        "title": "Preparation Explorer (TPD p582-585; TOP p326)",
+        "types": [
+            {"name": "Occlusal", "badge": "1.0-1.5 mm", "hemodynamics": "TOP 1.5-2.0 mm", "summary": "Reduce first."},
+            {"name": "Proximal", "badge": "2-5 Degrees", "hemodynamics": "TOP 10 Degrees", "summary": "Feather edge, no ledge."},
+            {"name": "Buccal and Lingual", "badge": "Mostly Uncut", "hemodynamics": "Natural Undercuts", "summary": "Trim first molar bulge if needed."},
+            {"name": "Line Angles", "badge": "Rounded", "hemodynamics": "30-45 Degrees", "summary": "Finishing bur."},
+            {"name": "Check", "badge": "Wax and Probe", "hemodynamics": "No Mark, No Catch", "summary": "Shows clearance and ledges."}
+        ]
+    },
+    "resto_ch48_ssc_adaptation_cementation": {
+        "title": "Adaptation Explorer (TPD p585-589)",
+        "types": [
+            {"name": "Floss", "badge": "Buccal Glue", "hemodynamics": "Safety", "summary": "Prevents aspiration."},
+            {"name": "Trim", "badge": "1 mm", "hemodynamics": "Below Scratch Line", "summary": "Blanching means too long."},
+            {"name": "Contour", "badge": "No. 114", "hemodynamics": "Belling", "summary": "Work hardens the crown."},
+            {"name": "Crimp", "badge": "No. 417", "hemodynamics": "Gingival Third", "summary": "Walk without lifting."},
+            {"name": "Cement", "badge": "Two-Thirds Full", "hemodynamics": "Lingual First", "summary": "Remove all excess."}
+        ]
+    },
+    "resto_ch48_hall_technique": {
+        "title": "Hall Stage Explorer (TPD p582)",
+        "types": [
+            {"name": "Size", "badge": "Smallest", "hemodynamics": "Covers All Surfaces", "summary": "After separators."},
+            {"name": "Fill", "badge": "Glass Ionomer", "hemodynamics": "Dry Crown", "summary": "No anesthesia."},
+            {"name": "Seat", "badge": "Finger, Then Bite", "hemodynamics": "Locate", "summary": "Wipe excess."},
+            {"name": "Seat Further", "badge": "2-3 Minutes", "hemodynamics": "Firm Bite", "summary": "Holds until set."},
+            {"name": "Clean", "badge": "Scaler and Floss", "hemodynamics": "Contacts", "summary": "Check sulcus."}
+        ]
+    },
+    "resto_ch48_ssc_modifications_complications": {
+        "title": "Modification Explorer (TPD p589-591; TOP p330-332)",
+        "types": [
+            {"name": "Oversized Crown", "badge": "Overlap", "hemodynamics": "Spot Weld", "summary": "Mink and Hill 1971."},
+            {"name": "Undersized Crown", "badge": "0.004 Inch Band", "hemodynamics": "Weld and Solder", "summary": "For a larger tooth."},
+            {"name": "Space Loss", "badge": "Howe Pliers", "hemodynamics": "Squeeze Ridges", "summary": "McEvoy 1977."},
+            {"name": "Open Face", "badge": "Labial Window", "hemodynamics": "Composite", "summary": "Allows pulp testing."},
+            {"name": "Lost Crown", "badge": "Chest Radiograph", "hemodynamics": "5-10 Days", "summary": "Bronchoscopy if in the lung."}
+        ]
+    },
     "resto_ch47_art_concept_armamentarium": {
         "title": "ART Instrument Explorer (TPD p574)",
         "types": [
@@ -1442,6 +1502,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch48_ledge",
+        "title": "Crown That Will Not Seat",
+        "clue": "A well sized crown stops short of full seating; a probe catches on a step at the mesial gingival margin.",
+        "diagnosis": "Interproximal ledge from wrong bur angulation.",
+        "viva_pearl": "The slice must end in a feather edge below the contact (TPD p582, p591)."
+    },
+    {
+        "id": "spot_ch48_blanch",
+        "title": "White Gingiva Round a New Crown",
+        "clue": "During trial fit the buccal gingiva turns pale at one point.",
+        "diagnosis": "Overextended crown margin.",
+        "viva_pearl": "Re-mark and trim only where blanching is seen (TPD p586)."
+    },
+    {
+        "id": "spot_ch48_hall",
+        "title": "Crown Without a Bur",
+        "clue": "Separators were placed a few days ago; a crown full of glass ionomer is now bitten into place over a carious molar.",
+        "diagnosis": "Hall technique.",
+        "viva_pearl": "No anesthesia, caries removal or preparation (TPD p581-582)."
+    },
+    {
         "id": "spot_ch47_finger",
         "title": "Finger on a Molar",
         "clue": "A gloved finger smeared with jelly presses over a molar in a school camp; no handpiece is in sight.",
@@ -1969,6 +2050,24 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch48_hall",
+        "title": "Hall versus Conventional Crown (TPD p581-588)",
+        "table": [
+            ["Preparation", "Hall: none", "Conventional: occlusal and proximal"],
+            ["Caries", "Hall: sealed in", "Conventional: removed"],
+            ["Contacts", "Hall: separators", "Conventional: proximal slice"]
+        ]
+    },
+    {
+        "id": "comp_ch48_contour_crimp",
+        "title": "Contouring versus Crimping (TPD p587; TOP p328)",
+        "table": [
+            ["Pliers", "Contouring: No. 114", "Crimping: No. 417"],
+            ["Region", "Contouring: middle third", "Crimping: gingival third"],
+            ["Aim", "Contouring: tooth shape", "Crimping: tight margin"]
+        ]
+    },
     {
         "id": "comp_ch47_art_itr",
         "title": "ART versus ITR (AAPD Restorative p5)",

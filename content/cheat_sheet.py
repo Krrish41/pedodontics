@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -43,7 +43,8 @@ CHAPTERS = [
             "Operative dentistry: Black 1924, Simon VI, Finn, Mount and Hume 1998 (3 x 4); enamel 1 mm; Class I 0.5 mm into dentin, total 1.5-2.0; isthmus 1/2 (TPD) or 1/3 (TOP); 1.6 mm to horn, Rodda 1 mm; pulp 46 and 55 C, 2 mm dentin; Barnum 1864; dam 0.15-0.35 mm; air abrasion 27 or 50 micrometres, 100 psi (TPD p536-551; TOP p280-298).",
             "Materials: high copper above 12%, creep 0.05-0.09%, condense in 4 min, mercury 50 micrograms per cubic metre; composite Bowen 1962, etch 37%, 20-30 micrometres, 400-500 nm, 1-2 mm layers; Ca(OH)2 pH 12.5-12.8, Hermann; GIC Wilson and Kent 1969, 1.5:1 and 3:1, 10% polyacrylic 10 s, 10 ppm fluoride (TPD p553-564; TOP p299-313).",
             "Minimal intervention: control, remineralize, minimal surgery, repair; Knight and Hunt 1984, Mount and Hume 1997, 3 sites and sizes 0-4; tunnel 2-2.5 mm below ridge, slot in deciduous teeth, proximal approach radiopaque; laminate etch 15 s; partial excavation 80% vs stepwise 56% (TPD p566-571; TOP p313-320; AAPD Restorative p2-3).",
-            "ART: hand instruments alone plus adhesive material; Zimbabwe and Thailand, WHO 1994; eye to tooth 30-35 cm, assistant 10-15 cm higher; liquid on a wet pellet conditions; finger press; no biting for half an hour; life two years, one surface only (TPD p572-577; TOP p314-315)."
+            "ART: hand instruments alone plus adhesive material; Zimbabwe and Thailand, WHO 1994; eye to tooth 30-35 cm, assistant 10-15 cm higher; liquid on a wet pellet conditions; finger press; no biting for half an hour; life two years, one surface only (TPD p572-577; TOP p314-315).",
+            "Stainless steel crowns: 1947 Rocky Mountain, Humphrey 1950, Mink and Bennett; 18-8 steel, Inconel 600; occlusal 1.0-1.5 mm (TPD) or 1.5-2.0 mm (TOP), taper 2-5 or 10 degrees, feather edge; cut 1 mm below scratch line; pliers 114 contour, 417 crimp; two-thirds cement; Hall: separators, GIC, 2-3 min bite (TPD p579-592; TOP p321-332)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -576,6 +577,27 @@ CHAPTERS = [
 | **After care** | Jelly or varnish; no biting for half an hour | TPD p575 |
 | **Limits** | Two years average; small and medium one surface | TPD p577 |
 | **Evidence** | Single surface: 3 years primary, 5 years permanent | AAPD Restorative p5 |"""
+            },
+            {
+                "title": "28. Master Matrix: Stainless Steel Crowns (Chapter 48)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Definition** | Prefabricated crown forms, adapted to individual teeth, cemented with a biocompatible luting agent | TPD p579 |
+| **Origin** | Rocky Mountain 1947; Humphrey 1950 | TPD p579; TOP p321 |
+| **By trimming** | Untrimmed, pretrimmed, precontoured | TPD p580 |
+| **18-8 steel** | Iron 67, chromium 17 to 19, nickel 10 to 13, minor 4 percent | TPD p581; TOP p323 |
+| **Contraindications** | Near exfoliation, over half the root gone, mobile, unrestorable, nickel allergy | TPD p580 |
+| **Bite opening** | Less than 2 mm | TOP p324 |
+| **Occlusal reduction** | 1.0 to 1.5 mm; 1.5 to 2.0 mm | TPD p582; TOP p326 |
+| **Proximal taper** | 2 to 5 degrees; 10 degrees | TPD p582; TOP p326 |
+| **Margin** | Cut 1 mm below the scratch line; 1 mm buccal, 0.5 mm lingual | TPD p586 |
+| **Gingival shapes** | Second molar smile; first molar buccal stretched S; proximal frown | TPD p586 |
+| **Pliers** | 114 contour, 417 crimp, 112 contact | TPD p587; TOP p328 |
+| **Cement** | Two-thirds full; glass ionomer (TPD), polycarboxylate (TOP) | TPD p588, p591; TOP p330 |
+| **Hall** | Separators, no cutting, glass ionomer, bite 2 to 3 minutes | TPD p581-582 |
+| **Wrong size** | Overlap and weld; or add 0.004 inch band | TOP p331 |
+| **Swallowed crown** | Chest radiograph; passes in 5 to 10 days | TOP p332 |
+| **5-year failure** | Amalgam 26 percent, metal crown 7 percent | AAPD Restorative p6 |"""
             }
         ]
     }

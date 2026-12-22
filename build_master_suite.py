@@ -59,6 +59,7 @@ from content.resto_operative_dentistry import CHAPTERS as c_resto44
 from content.resto_restorative_materials import CHAPTERS as c_resto45
 from content.resto_minimal_intervention import CHAPTERS as c_resto46
 from content.resto_atraumatic_restorative_treatment import CHAPTERS as c_resto47
+from content.resto_stainless_steel_crowns import CHAPTERS as c_resto48
 from content.pulp_vital_pulp_therapy import CHAPTERS as c_pulp54
 from content.pulp_nonvital_pulp_therapy import CHAPTERS as c_pulp55
 from content.surg_traumatic_injuries_anterior_teeth import CHAPTERS as c_surg63
@@ -68,7 +69,7 @@ from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_behav18 + c_behav19 + c_behav20 + c_behav21 + c_behav22 + c_behav23 + c_prev03 + c_prev24 + c_prev25 + c_prev26 + c_prev27 + c_prev28 + c_prev29 + c_caries38 + c_caries39 + c_caries40 + c_caries41 + c_caries42 + c_caries43 + c_resto44 + c_resto45 + c_resto46 + c_resto47 + c_pulp54 + c_pulp55 + c_surg63 + c_surg65 + c_cheat
+ALL_CHAPTERS = c1 + c_behav18 + c_behav19 + c_behav20 + c_behav21 + c_behav22 + c_behav23 + c_prev03 + c_prev24 + c_prev25 + c_prev26 + c_prev27 + c_prev28 + c_prev29 + c_caries38 + c_caries39 + c_caries40 + c_caries41 + c_caries42 + c_caries43 + c_resto44 + c_resto45 + c_resto46 + c_resto47 + c_resto48 + c_pulp54 + c_pulp55 + c_surg63 + c_surg65 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

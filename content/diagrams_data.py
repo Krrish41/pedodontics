@@ -3376,8 +3376,172 @@ def _svg_ch47_steps():
     return "".join(p)
 
 
+_SSC_FORMS = {
+    "straight": "M10 100 V30 Q10 8 32 14 Q60 28 88 14 Q110 8 110 30 V100 Z",
+    "festooned": "M10 92 V30 Q10 8 32 14 Q60 28 88 14 Q110 8 110 30 V92 Q60 116 10 92 Z",
+    "contoured": "M16 94 Q-4 62 12 28 Q16 8 34 14 Q60 28 86 14 Q104 8 108 28 Q124 62 104 94 Q60 114 16 94 Z",
+}
+
+
+def _ssc(x, y, s=1.0, kind="contoured", extra=""):
+    """Original steel crown form, 120 x 116 units, with a light streak and an optional overlay."""
+    return (f'<g transform="translate({x},{y}) scale({s})"><path d="{_SSC_FORMS[kind]}" fill="#94a3b8" stroke="#f1f5f9" stroke-width="2.5"/>'
+            f'<path d="M26 34 V78" stroke="#f8fafc" stroke-width="6" stroke-linecap="round" opacity="0.6"/>{extra}</g>')
+
+
+def _svg_ch48_types():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="STAINLESS STEEL CROWNS: TYPES AND ALLOYS (TPD p580-581; TOP p323)")]
+    r = [("UNTRIMMED", "straight", "Straight wall, flat edge", "Most work", "Rocky Mountain", "#f43f5e"),
+         ("PRETRIMMED", "festooned", "Straight wall, festooned edge", "Contour, trim a little", "Unitek, Denovo", "#fbbf24"),
+         ("PRECONTOURED", "contoured", "Curved wall, festooned edge", "Least work", "Ni-Chro Ion, Unitek", "#34d399")]
+    for i, (a, k, b, c, d, col) in enumerate(r):
+        x = 20 + i * 263
+        p.append(_panel(x, 48, 254, 236, a, col) + _ssc(x + 67, 86, 1.0, k))
+        p.append(_lines(x + 127, 226, [b, c], 14, 20, "#e2e8f0", "middle") + _lines(x + 127, 268, [d], 14, 18, "#7dd3fc", "middle"))
+    p.append(_panel(20, 294, 780, 172, "COMPOSITION"))
+    bars = [("18-8 STEEL", 346, [(67, "Iron 67%", "#64748b", "#ffffff"), (18, "Cr 17-19%", "#0ea5e9", "#04131f"), (11, "Ni 10-13%", "#fbbf24", "#1f1300"), (4, "", "#f43f5e", "#ffffff")]),
+            ("INCONEL 600", 404, [(76, "Nickel 76% (TPD), 72% (TOP)", "#fbbf24", "#1f1300"), (15, "Cr 14-15%", "#0ea5e9", "#04131f"), (9, "Iron", "#64748b", "#ffffff")])]
+    for n, y, seg in bars:
+        p.append(_lines(36, y + 22, [n], 14, 16, "#fda4af"))
+        x = 150.0
+        for w, t, c, tc in seg:
+            ww = w * 6.3
+            p.append(f'<rect x="{x:.1f}" y="{y}" width="{ww:.1f}" height="34" fill="{c}" stroke="#0b1329" stroke-width="2"/>' + _lines(round(x + ww / 2, 1), y + 22, [t], 13, 16, tc, "middle"))
+            x += ww
+    p.append(_lines(780, 396, ["Minor elements 4%"], 13, 16, "#fda4af", "end"))
+    p.append(_lines(410, 458, ["Harder: more difficult to contour. Bars are drawn to approximate scale."], 13.5, 16, "#cbd5e1", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch48_decision():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="CROWN OR NO CROWN? (TPD p579-580; TOP p324)")]
+    p.append(_panel(20, 48, 385, 418, "FOUR GATES", "#fbbf24"))
+    g = [("Can the tooth be restored?", "No"), ("Firm, not close to exfoliation?", "No"), ("Half or more of the root present?", "No"), ("Free of nickel allergy?", "No")]
+    for i, (a, b) in enumerate(g):
+        y = 88 + i * 74
+        p.append(_box(36, y, 252, 48, "#fbbf24", [(a, "#fde68a", True)], 14))
+        p.append(_arrow(288, y + 24, 322, y + 24, "#f43f5e") + _lines(304, y + 16, [b], 13, 16, "#fda4af", "middle"))
+        p.append(_arrow(162, y + 48, 162, y + 74, "#34d399") + _lines(174, y + 66, ["Yes"], 13, 16, "#6ee7b7"))
+    p.append('<rect x="322" y="88" width="68" height="270" rx="8" fill="#13223e" stroke="#f43f5e" stroke-width="1.6"/>' + _lines(356, 216, ["DO", "NOT", "CROWN"], 14, 20, "#fda4af", "middle"))
+    p.append(_box(36, 384, 252, 62, "#34d399", [("CROWN IF AN INDICATION", "#6ee7b7", True), ("IS PRESENT", "#6ee7b7", True)], 14))
+    p.append(_panel(415, 48, 385, 418, "INDICATIONS", "#34d399"))
+    r = [("Caries", "3 or more surfaces, past line angles"), ("Rampant or recurrent", "full cover protects"), ("After pulp therapy", "weak and brittle"), ("Enamel defects", "hypoplasia, imperfecta"), ("Bruxism", "restores vertical dimension"), ("Fractured tooth", "temporary cover"), ("Abutment", "prosthesis, space maintainer"), ("Crossbite", "reversed crown, 45 degrees")]
+    for i, (a, b) in enumerate(r):
+        y = 92 + i * 43
+        p.append(f'<circle cx="436" cy="{y + 7}" r="6" fill="#34d399"/>' + _lines(452, y + 4, [a], 14.5, 16, "#6ee7b7") + _lines(452, y + 21, [b], 13.5, 16))
+    p.append(_lines(607, 452, ["Bite opening: less than 2 mm"], 14, 16, "#fde68a", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch48_preparation():
+    old = "M20 40 Q56 16 100 40 Q144 16 180 40 Q200 96 178 150 L168 205 H32 L22 150 Q0 96 20 40 Z"
+    pulp = '<path d="M70 205 V156 L78 128 L100 146 L122 128 L130 156 V205 Z" fill="#be123c"/>'
+    shapes = ["M40 70 Q60 48 100 70 Q140 48 160 70 L176 160 L168 205 H32 L24 160 Z",
+              "M46 72 Q66 50 100 70 Q134 50 154 72 L185 98 Q188 126 178 150 L168 205 H32 L22 150 Q12 126 15 98 Z",
+              "M40 70 Q60 48 100 70 Q140 48 160 70 L164 146 H179 L168 205 H32 L21 146 H36 Z"]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="TOOTH PREPARATION FOR A STEEL CROWN (TPD p582-585; TOP p326-328)")]
+    heads = [("MESIODISTAL VIEW", "#34d399"), ("BUCCOLINGUAL VIEW", "#38bdf8"), ("THE ERROR: LEDGE", "#f43f5e")]
+    for i, (h, c) in enumerate(heads):
+        x = 20 + i * 263
+        p.append(_panel(x, 48, 254, 300, h, c))
+        p.append(f'<g transform="translate({x + 27},92)"><path d="{shapes[i]}" fill="#fbbf24" stroke="#f8fafc" stroke-width="2"/>{pulp}<path d="{old}" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="6,5"/></g>')
+    p.append(_arrow(147, 86, 147, 118, "#7dd3fc") + _arrow(147, 176, 147, 163, "#7dd3fc"))
+    p.append('<circle cx="222" cy="250" r="9" fill="none" stroke="#34d399" stroke-width="2.5"/><circle cx="72" cy="250" r="9" fill="none" stroke="#34d399" stroke-width="2.5"/>')
+    p.append(_lines(147, 318, ["Slices taper, contact broken", "Feather edge (circles)"], 13.5, 18, "#6ee7b7", "middle"))
+    p.append('<circle cx="496" cy="194" r="9" fill="none" stroke="#7dd3fc" stroke-width="2.5"/><circle cx="324" cy="194" r="9" fill="none" stroke="#7dd3fc" stroke-width="2.5"/>')
+    p.append(_lines(410, 318, ["Occlusal third only is rounded", "Undercut (circles) kept: retention"], 13.5, 18, "#7dd3fc", "middle"))
+    p.append('<circle cx="744" cy="238" r="12" fill="none" stroke="#fb7185" stroke-width="3"/><circle cx="602" cy="238" r="12" fill="none" stroke="#fb7185" stroke-width="3"/>')
+    p.append(_lines(673, 318, ["Wrong bur angle leaves a step", "Crown will not seat"], 13.5, 18, "#fda4af", "middle"))
+    p.append(_panel(20, 358, 780, 108, "NUMBERS IN THE TWO BOOKS", "#fbbf24"))
+    for x, r, c in ((40, ["", "TPD Reference", "TOP Reference"], "#fde68a"), (230, ["Occlusal", "1.0 to 1.5 mm", "1.5 to 2.0 mm"], "#e2e8f0"), (400, ["Taper", "2 to 5 degrees", "10 degrees"], "#e2e8f0"), (580, ["Check", "Wax bite, thin probe", "Explorer passes between"], "#e2e8f0")):
+        p.append(_lines(x, 404, r, 14, 22, c))
+    p.append(_lines(30, 368, [""], 13, 16))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch48_adaptation():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="MARGINS, PLIERS AND SEATING (TPD p586-588; TOP p325-329)")]
+    p.append(_panel(20, 48, 780, 176, "GINGIVAL MARGIN DECIDES THE CROWN MARGIN"))
+    r = [("SMILE", "Second molar: buccal, lingual", "First molar: lingual", "M-60 -8 Q0 34 60 -8"), ("STRETCHED S", "First molar: buccal", "Lowest at mesiobuccal", "M-60 20 C-30 34 -10 -6 20 -4 S50 2 60 -8"), ("FROWN", "Proximal surface", "All primary molars", "M-60 20 Q0 -22 60 20")]
+    for i, (a, b, c, d) in enumerate(r):
+        x = 150 + i * 260
+        p.append(f'<g transform="translate({x},116)"><path d="{d} V42 H-60 Z" fill="#be123c" opacity="0.7"/><path d="{d}" fill="none" stroke="#fda4af" stroke-width="5"/></g>')
+        p.append(_lines(x, 180, [a], 14.5, 16, "#fde68a", "middle") + _lines(x, 198, [b, c], 13, 16, "#e2e8f0", "middle"))
+    p.append(_panel(20, 234, 385, 242, "CONTOUR, THEN CRIMP", "#38bdf8"))
+    p.append('<path d="M70 300 H150 V420 Q150 440 140 456 H70 Z" fill="#fbbf24" opacity="0.85"/><path d="M176 420 Q160 424 158 456 H236 V420 Z" fill="#be123c" opacity="0.75"/>')
+    p.append('<path d="M70 286 H146 Q170 300 172 350 Q172 396 154 436" fill="none" stroke="#e2e8f0" stroke-width="7"/>')
+    p.append(_arrow(214, 340, 180, 340, "#7dd3fc") + _lines(220, 336, ["Middle third: No. 114", "belling effect"], 14, 18, "#7dd3fc"))
+    p.append(_arrow(214, 396, 172, 408, "#6ee7b7") + _lines(220, 390, ["Gingival third: No. 417", "walk, do not lift"], 14, 18, "#6ee7b7"))
+    p.append(_lines(246, 446, ["Margin 1 mm into sulcus"], 13, 18, "#fde68a"))
+    p.append(_panel(415, 234, 385, 242, "SEAT LINGUAL TO BUCCAL", "#34d399"))
+    p.append('<path d="M500 456 L510 350 Q560 330 606 350 Q640 400 622 456 Z" fill="#fbbf24" opacity="0.85"/>')
+    p.append('<g transform="rotate(-14 494 420)"><path d="M494 436 Q478 380 496 334 Q556 306 620 334 Q650 380 630 420" fill="none" stroke="#e2e8f0" stroke-width="7"/></g>')
+    p.append('<path d="M600 290 Q664 312 660 372" fill="none" stroke="#6ee7b7" stroke-width="3"/>' + _arrow(661, 360, 658, 390, "#6ee7b7"))
+    p.append(_lines(436, 416, ["Lingual"], 14, 18, "#7dd3fc") + _lines(652, 420, ["Buccal bulge"], 14, 18, "#7dd3fc") + _lines(680, 296, ["Rolls over the", "bulge and", "snaps"], 14, 18, "#6ee7b7"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch48_hall():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="HALL TECHNIQUE IN SIX STAGES (TPD p582)")]
+    car = '<path d="M150 30 H190 V96 Q160 104 146 76 Z" fill="#7c2d12"/>'
+    cem = '<path d="M14 30 Q56 6 100 30 Q144 6 186 30 Q208 96 186 152" fill="none" stroke="#e0f2fe" stroke-width="9"/>'
+    d = [("1. SIZE", "Smallest that covers all surfaces", -52, False), ("2. FILL", "Dry crown, glass ionomer", -52, True), ("3. LOCATE, SEAT", "Finger pressure, then bite", -26, True), ("4. WIPE", "Cotton roll takes the excess", 0, True), ("5. SEAT FURTHER", "Firm bite 2 to 3 minutes", 0, True), ("6. CLEAN", "Scaler, then floss contacts", 0, True)]
+    for i, (t, l, dy, filled) in enumerate(d):
+        x = 20 + (i % 3) * 263
+        y = 48 + (i // 3) * 198
+        c = ["#38bdf8", "#fbbf24", "#34d399"][i % 3]
+        p.append(_panel(x, y, 254, 190, t, c) + _ch46_molar(x + 82, y + 72, 0.45, car, "hall" + str(i)))
+        shell = "M8 152 Q-12 92 14 34 Q56 4 100 28 Q144 4 186 34 Q212 92 192 152"
+        fill = "#e0f2fe" if filled and dy < 0 else "none"
+        p.append(f'<g transform="translate({x + 82},{y + 72 + dy * 0.6:.1f}) scale(0.45)"><path d="{shell}" fill="{fill}" fill-opacity="0.35" stroke="#cbd5e1" stroke-width="13"/></g>')
+        p.append(_lines(x + 127, y + 180, [l], 13.5, 16, "#e2e8f0", "middle"))
+    p.append(_arrow(660, 118, 660, 138, "#6ee7b7") + _arrow(397, 288, 397, 308, "#fbbf24"))
+    p.append('<rect x="58" y="330" width="34" height="18" rx="9" fill="#f8fafc"/><rect x="196" y="330" width="34" height="18" rx="9" fill="#f8fafc"/><path d="M620 300 Q610 340 622 376" stroke="#6ee7b7" stroke-width="3" fill="none"/>')
+    p.append(_lines(410, 462, ["Separators first. No anesthesia, no caries removal, no cutting: brown caries stays sealed in."], 14, 16, "#fde68a", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch48_modifications():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="CHANGING THE CROWN, AND THE LOST CROWN (TPD p590-591; TOP p331-332)")]
+    dots = "".join(f'<circle cx="60" cy="{y}" r="3.5" fill="#f43f5e"/>' for y in (38, 56, 74, 92))
+    r = [("OVERSIZED CROWN", "Cut, overlap, spot weld", '<path d="M50 22 H72 V106 H50 Z" fill="#475569" stroke="#f1f5f9" stroke-width="1.5"/>' + dots, "#38bdf8"),
+         ("UNDERSIZED CROWN", "Add 0.004 inch band, solder", '<path d="M44 20 H76 V107 H44 Z" fill="#fbbf24" stroke="#1f1300" stroke-width="1.5"/>', "#fbbf24"),
+         ("OPEN-FACE CROWN", "Labial window, composite", '<path d="M26 36 Q60 46 94 36 Q104 62 92 84 Q60 98 28 84 Q16 62 26 36 Z" fill="#f8fafc" stroke="#475569" stroke-width="2"/>', "#34d399")]
+    for i, (a, b, ex, c) in enumerate(r):
+        x = 20 + i * 263
+        p.append(_panel(x, 48, 254, 180, a, c) + _ssc(x + 67, 82, 1.0, "contoured", ex) + _lines(x + 127, 216, [b], 14, 16, "#e2e8f0", "middle"))
+    p.append(_panel(20, 238, 780, 238, "CROWN SLIPS INTO THE THROAT", "#f43f5e"))
+    p.append(_box(40, 280, 200, 62, "#f43f5e", [("Hold child upside down,", "#fda4af", True), ("try to remove it", "#fda4af", True)], 14))
+    p.append(_arrow(240, 311, 300, 311) + _lines(270, 302, ["Fails"], 13, 16, "#cbd5e1", "middle"))
+    p.append(_box(300, 280, 200, 62, "#fbbf24", [("Immediate chest", "#fde68a", True), ("radiograph", "#fde68a", True)], 14))
+    p.append(_arrow(500, 300, 566, 290) + _box(566, 266, 214, 52, "#f43f5e", [("In bronchus or lung", "#fda4af", True), ("Bronchoscopy", "#e2e8f0", False)], 14))
+    p.append(_arrow(500, 322, 566, 350) + _box(566, 330, 214, 52, "#34d399", [("Not in the chest: swallowed", "#6ee7b7", True), ("Passes in 5 to 10 days", "#e2e8f0", False)], 14))
+    p.append(_lines(410, 416, ["Prevent it: rubber dam until cementation, floss tied to the crown, child upright.", "Other complications: interproximal ledge, crown tilt, poor margins."], 14, 24, "#e2e8f0", "middle"))
+    p.append(_lines(410, 464, ["For a choking child follow current basic life support (extra)."], 13, 16, "#94a3b8", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "resto_ch48_ssc_definition_classification" in ch_id:
+        return _svg_ch48_types()
+    if "resto_ch48_ssc_indications_evaluation" in ch_id:
+        return _svg_ch48_decision()
+    if "resto_ch48_ssc_selection_preparation" in ch_id:
+        return _svg_ch48_preparation()
+    if "resto_ch48_ssc_adaptation_cementation" in ch_id:
+        return _svg_ch48_adaptation()
+    if "resto_ch48_hall_technique" in ch_id:
+        return _svg_ch48_hall()
+    if "resto_ch48_ssc_modifications_complications" in ch_id:
+        return _svg_ch48_modifications()
     if "resto_ch47_art_concept_armamentarium" in ch_id:
         return _svg_ch47_positions()
     if "resto_ch47_art_procedure_evidence" in ch_id:
@@ -3656,6 +3820,30 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "resto_ch48_ssc_definition_classification": {
+        "title": "Ready-Made Shoes",
+        "analogy": "A stainless steel crown is a shoe from the shelf, not one made to measure. Some come as plain leather that needs all the shaping, some are half finished and some fit almost at once."
+    },
+    "resto_ch48_ssc_indications_evaluation": {
+        "title": "Helmet for a Cracked Shell",
+        "analogy": "When a shell has lost too many walls, one more patch will not hold it. A full helmet does. But nobody buys a helmet for a shell that will be thrown away next month."
+    },
+    "resto_ch48_ssc_selection_preparation": {
+        "title": "Sharpening a Pencil to Fit Its Cap",
+        "analogy": "Take a little off the top and shave the two sides smoothly. Leave a step on the side and the cap stops there."
+    },
+    "resto_ch48_ssc_adaptation_cementation": {
+        "title": "Fitting a Jar Lid",
+        "analogy": "The lid must be the right height, curved like the jar and turned in at the rim. Then it snaps on, stays on and keeps things out."
+    },
+    "resto_ch48_hall_technique": {
+        "title": "Locking the Thief in an Empty Room",
+        "analogy": "The bacteria are not chased out. They are sealed in with no food, so they cannot go on with the damage."
+    },
+    "resto_ch48_ssc_modifications_complications": {
+        "title": "Altering a Ready-Made Belt",
+        "analogy": "Too long: overlap and stitch. Too short: sew in an extra piece. The crown is altered in the same way, with a welder in place of a needle."
+    },
     "resto_ch47_art_concept_armamentarium": {
         "title": "A Workshop Without Electricity",
         "analogy": "ART is a carpenter with hand tools in a village without power. A good seat, good light, a helper to mix the glue and the right tool for each job matter more than a machine."
@@ -4207,6 +4395,36 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "resto_ch48_ssc_definition_classification": [
+        {"q": "Untrimmed crown example?", "a": "Rocky Mountain (TPD p580)."},
+        {"q": "Alloy of Ion crowns?", "a": "Inconel 600 (TPD p581)."},
+        {"q": "Best occlusal anatomy?", "a": "Unitek (TPD p580)."}
+    ],
+    "resto_ch48_ssc_indications_evaluation": [
+        {"q": "Carious surfaces that call for a crown?", "a": "Three or more (TPD p579)."},
+        {"q": "Safe bite opening?", "a": "Less than 2 mm (TOP p324)."},
+        {"q": "Allergy that forbids it?", "a": "Nickel (TPD p580)."}
+    ],
+    "resto_ch48_ssc_selection_preparation": [
+        {"q": "Occlusal reduction?", "a": "1.0 to 1.5 mm (TPD p582); 1.5 to 2.0 mm (TOP p326)."},
+        {"q": "Finish line?", "a": "Feather edge (TPD p582)."},
+        {"q": "Which surface first?", "a": "Occlusal (TOP p326)."}
+    ],
+    "resto_ch48_ssc_adaptation_cementation": [
+        {"q": "Crimping pliers?", "a": "No. 417 (TPD p587)."},
+        {"q": "Cement fill?", "a": "Two-thirds (TPD p588)."},
+        {"q": "Second molar gingival shape?", "a": "Smile (TPD p586)."}
+    ],
+    "resto_ch48_hall_technique": [
+        {"q": "Named after?", "a": "Dr Norna Hall (TPD p581)."},
+        {"q": "Mandatory first step?", "a": "Separators (TPD p582)."},
+        {"q": "Bite time?", "a": "2 to 3 minutes (TPD p582)."}
+    ],
+    "resto_ch48_ssc_modifications_complications": [
+        {"q": "Oversized crown?", "a": "Cut, overlap, spot weld (TOP p331)."},
+        {"q": "Band for an undersized crown?", "a": "0.004 inch (TOP p331)."},
+        {"q": "Swallowed crown passes in?", "a": "5 to 10 days (TOP p332)."}
+    ],
     "resto_ch47_art_concept_armamentarium": [
         {"q": "ART began in?", "a": "Zimbabwe and Thailand (TPD p572)."},
         {"q": "Eye to tooth distance?", "a": "30 to 35 cm (TPD p572)."},
