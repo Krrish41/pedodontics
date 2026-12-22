@@ -7488,8 +7488,8 @@ Draw a **tree** of systemic and topical modes and beside it a **step chart** of 
 * NaF reacts with hydroxyapatite to form **CaF2**, the dominant product. A thick layer stops more fluoride from reaching the crystal: the **choking off effect**. So NaF is applied once and left to dry for 4 minutes.
 * CaF2 then reacts with hydroxyapatite to form fluoridated hydroxyapatite: more **stable**, **less acid soluble**, **antienzymatic** in plaque, helps **remineralize** decalcified areas.
 
-Ca10(PO4)6(OH)2 + 20 F → 10 CaF2 + 6 PO4 + 2 OH
-CaF2 + 2 Ca5(PO4)3OH → 2 Ca5(PO4)3F + Ca(OH)2
+* Ca10(PO4)6(OH)2 + 20 F → 10 CaF2 + 6 PO4 + 2 OH
+* CaF2 + 2 Ca5(PO4)3OH → 2 Ca5(PO4)3F + Ca(OH)2
 
 | Advantages | Disadvantages |
 | :--- | :--- |
@@ -7515,9 +7515,9 @@ CaF2 + 2 Ca5(PO4)3OH → 2 Ca5(PO4)3F + Ca(OH)2
 * New crystalline product: **stannous trifluorophosphate**. Tin and fluoride penetrate rapidly, in 30 seconds, hence the continuous reapplication.
 * Three more products: **stannous hydroxyphosphate, calcium fluoride, calcium trifluorostannate**.
 
-**Low concentration:** Ca5(PO4)3OH + 2 SnF2 → 2 CaF2 + Sn2(OH)PO4 + Ca3(PO4)2
-**High concentration:** Ca5(PO4)3OH + 16 SnF2 → CaF2 + 2 Sn3F3PO4 + Sn2(OH)PO4 + 4 CaF2(SnF3)2 *(TOP p263; TPD p335 prints 2 CaF2 and 2 SnF3PO4)*
-**Then:** 2 Ca5(PO4)3OH + CaF2 → 2 Ca5(PO4)3F + Ca(OH)2
+* **Low concentration:** Ca5(PO4)3OH + 2 SnF2 → 2 CaF2 + Sn2(OH)PO4 + Ca3(PO4)2
+* **High concentration:** Ca5(PO4)3OH + 16 SnF2 → CaF2 + 2 Sn3F3PO4 + Sn2(OH)PO4 + 4 CaF2(SnF3)2 *(TOP p263; TPD p335 prints 2 CaF2 and 2 SnF3PO4)*
+* **Then:** 2 Ca5(PO4)3OH + CaF2 → 2 Ca5(PO4)3F + Ca(OH)2
 
 | Advantages *(TOP p262)* | Disadvantages *(TPD p335; TOP p263)* |
 | :--- | :--- |
@@ -7551,9 +7551,9 @@ TOP seats upper and lower trays **together** and has the patient bite down tight
 3. DCPD is highly reactive with fluoride and forms **fluorapatite**; amount and depth depend on the DCPD.
 4. Full conversion needs a continuous supply: apply **every 30 seconds**, wet for 4 minutes.
 
-Ca5(PO4)3OH + 4 H → 5 Ca + 3 HPO4 + H2O
-Ca + HPO4 → CaHPO4.2H2O (DCPD)
-5 CaHPO4.2H2O + F → Ca5(PO4)3F + 2 HPO4 + 3 H + 2 H2O
+* Ca5(PO4)3OH + 4 H → 5 Ca + 3 HPO4 + H2O
+* Ca + HPO4 → CaHPO4.2H2O (DCPD)
+* 5 CaHPO4.2H2O + F → Ca5(PO4)3F + 2 HPO4 + 3 H + 2 H2O
 
 **Thixotropic gel** *(TOP p264):* high viscosity at low shear, very low at high shear. It **thins under biting force** and flows between teeth, but stays in the tray at rest and does not run down the throat.
 
