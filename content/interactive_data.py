@@ -2,6 +2,26 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "prev_ch28_poh_program_positions": {
+        "title": "Home Care Position Explorer (TPD p321)",
+        "types": [
+            {"name": "Wheelchair", "badge": "Lock Wheels", "hemodynamics": "Tilt into Lap", "summary": "Stand or sit behind; lock first, then tilt back."},
+            {"name": "Bed or Sofa", "badge": "Head in Lap", "hemodynamics": "Arm Support", "summary": "Support head and shoulders with your arm."},
+            {"name": "Lying on Floor", "badge": "Pillow", "hemodynamics": "Kneel Behind", "summary": "Use your arm to hold the child still."},
+            {"name": "Beanbag Chair", "badge": "Cannot Sit Straight", "hemodynamics": "Relaxed", "summary": "No fear of falling; same position as bed or sofa."},
+            {"name": "Sitting on Floor", "badge": "Head on Knees", "hemodynamics": "Legs over Arms", "summary": "You sit behind on a chair; legs restrain if uncooperative."}
+        ]
+    },
+    "prev_ch28_aids_brush_modifications": {
+        "title": "Toothbrush Modification Explorer (TPD p318-320)",
+        "types": [
+            {"name": "Velcro Strap", "badge": "Cannot Grasp", "hemodynamics": "Palm Pocket", "summary": "The handle is fastened to the hand."},
+            {"name": "Thick Handle", "badge": "Limited Closure", "hemodynamics": "Ball or Sponge", "summary": "Sponge, tubing, handlebar grip or soft rubber ball."},
+            {"name": "Many Heads", "badge": "Cannot Manipulate", "hemodynamics": "Superbrush", "summary": "Double or triple head, or a powered brush."},
+            {"name": "Long Handle", "badge": "Limited Reach", "hemodynamics": "Strong Material", "summary": "Keeps contact and lateral pressure."},
+            {"name": "Vac-U-Brush", "badge": "Aspiration Risk", "hemodynamics": "Suction Groove", "summary": "For bedside use with a suction unit."}
+        ]
+    },
     "prev_ch27_plaque_disclosing_agents": {
         "title": "Disclosing Agent Explorer (TPD p297)",
         "types": [
@@ -1166,6 +1186,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch28_velcro",
+        "title": "Brush in a Palm Strap",
+        "clue": "A toothbrush sits in a pocket on the palm side of a velcro strap around the hand.",
+        "diagnosis": "Velcro strapped brush for a child who cannot grasp and hold.",
+        "viva_pearl": "The objective is to fasten the brush handle to the hand (TPD p318)."
+    },
+    {
+        "id": "spot_ch28_ball",
+        "title": "Handle Pushed into a Rubber Ball",
+        "clue": "The handle of an ordinary toothbrush has been pushed into a soft rubber ball.",
+        "diagnosis": "Enlarged grip for limited hand closure or reduced dexterity.",
+        "viva_pearl": "Sponge, tubing or a bicycle handlebar grip does the same job (TPD p318)."
+    },
+    {
+        "id": "spot_ch28_vac",
+        "title": "Brush with a Suction Groove",
+        "clue": "A child-size head has soft bristles in a horseshoe pattern, a central groove and a tube at the end of the handle.",
+        "diagnosis": "Vac-U-Brush.",
+        "viva_pearl": "For bedside use in patients at risk of aspiration (TPD p319)."
+    },
+    {
         "id": "spot_ch27_twotone",
         "title": "Blue and Red Plaque",
         "clue": "After a rinse with a disclosing solution some areas of plaque look blue and others red.",
@@ -1553,6 +1594,22 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch28_grasp_reach",
+        "title": "Loss of Grasp versus Loss of Reach (TPD p318-320)",
+        "table": [
+            ["Objective", "Grasp: fasten brush to hand", "Reach: lengthen the handle"],
+            ["Means", "Grasp: velcro strap", "Reach: strong long material"]
+        ]
+    },
+    {
+        "id": "comp_ch28_tray_brush",
+        "title": "Fluoride by Tray versus Toothbrush (TPD p321)",
+        "table": [
+            ["Status", "Tray: usually contraindicated", "Toothbrush: method of choice"],
+            ["Reason", "Tray: poor cooperation, bruxism", "Toothbrush: applied after normal brushing"]
+        ]
+    },
     {
         "id": "comp_bass_charters",
         "title": "Bass versus Charters Technique (TPD p306)",

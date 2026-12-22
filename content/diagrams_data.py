@@ -2751,8 +2751,71 @@ def _svg_ch27_ages():
     return "".join(p)
 
 
+def _svg_ch28_positions():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="CAREGIVER SUPPORT AND HOME CARE POSITIONS (TPD p318, p321)")]
+    p.append(_panel(20, 48, 780, 214, "FIVE LEVELS OF SUPPORT: DEPENDENCE RISES", "#38bdf8"))
+    d = [("Independent", ["No assistance"], "#34d399"), ("Partial", ["Verbal prompt or", "hand over hand"], "#38bdf8"), ("Dependent", ["Staff brushes; no", "behavior problem"], "#fbbf24"), ("Dependent", ["Head, lip and", "jaw control"], "#fb923c"), ("Dependent", ["More than one", "staff person"], "#f43f5e")]
+    for i, (a, l, col) in enumerate(d):
+        x, h = 34 + i * 151, 34 + i * 18
+        p.append(f'<rect x="{x}" y="{252 - h}" width="146" height="{h}" fill="{col}" opacity="0.9"/><text x="{x + 73}" y="{252 - h + 28}" fill="#0b1329" font-size="17" font-weight="700" text-anchor="middle">{i + 1}</text>')
+        y = 252 - h - 8 - 17 * len(l)
+        p.append(f'<text x="{x + 73}" y="{y}" fill="{col}" font-size="13.5" font-weight="700" text-anchor="middle">{a}</text>')
+        for k, t in enumerate(l):
+            p.append(f'<text x="{x + 73}" y="{y + 17 * (k + 1)}" fill="#e2e8f0" font-size="12.5" text-anchor="middle">{t}</text>')
+    q = [("WHEELCHAIR", ["Lock wheels first,", "tilt back into", "your lap"], "#f43f5e"), ("BED OR SOFA", ["Head in your lap,", "arm supports head", "and shoulders"], "#fbbf24"), ("LYING ON FLOOR", ["Head on pillow,", "kneel behind,", "arm holds still"], "#34d399"), ("BEANBAG CHAIR", ["Cannot sit straight;", "no fear", "of falling"], "#38bdf8"), ("SITTING ON FLOOR", ["Head on your knees;", "legs over arms", "if uncooperative"], "#a78bfa")]
+    for i, (a, l, col) in enumerate(q):
+        x = 20 + i * 157
+        p.append(_panel(x, 278, 152, 206, a, col))
+        c, s = "#fcd34d", "#7dd3fc"
+        if i == 0:
+            g = f'<circle cx="{x + 66}" cy="394" r="19" fill="none" stroke="#cbd5e1" stroke-width="4"/><path d="M{x + 92} 374 H{x + 60} L{x + 44} 334" stroke="#cbd5e1" stroke-width="4" fill="none"/><circle cx="{x + 47}" cy="328" r="10" fill="{c}"/><path d="M{x + 53} 340 L{x + 66} 368 H{x + 98} V396" stroke="{c}" stroke-width="8" fill="none"/><circle cx="{x + 22}" cy="318" r="10" fill="{s}"/><path d="M{x + 22} 330 V410" stroke="{s}" stroke-width="8"/>'
+        elif i in (1, 3):
+            base = f'<rect x="{x + 14}" y="388" width="124" height="22" rx="4" fill="#64748b"/>' if i == 1 else f'<path d="M{x + 40} 410 C{x + 34} 372 {x + 70} 366 {x + 90} 384 C{x + 126} 380 {x + 146} 396 {x + 138} 410 Z" fill="#64748b"/>'
+            g = base + f'<circle cx="{x + 28}" cy="338" r="10" fill="{s}"/><path d="M{x + 28} 350 V382 H{x + 50}" stroke="{s}" stroke-width="8" fill="none"/><circle cx="{x + 54}" cy="368" r="10" fill="{c}"/><path d="M{x + 66} 372 L{x + 132} 382" stroke="{c}" stroke-width="9"/>'
+        elif i == 2:
+            g = f'<path d="M{x + 12} 410 H{x + 140}" stroke="#64748b" stroke-width="4"/><rect x="{x + 46}" y="396" width="26" height="11" rx="5" fill="#e2e8f0"/><circle cx="{x + 60}" cy="387" r="10" fill="{c}"/><path d="M{x + 72} 396 H{x + 136}" stroke="{c}" stroke-width="9"/><circle cx="{x + 28}" cy="344" r="10" fill="{s}"/><path d="M{x + 28} 356 V390 L{x + 14} 404 M{x + 28} 366 L{x + 52} 380" stroke="{s}" stroke-width="7" fill="none"/>'
+        else:
+            g = f'<path d="M{x + 12} 410 H{x + 140}" stroke="#64748b" stroke-width="4"/><path d="M{x + 24} 374 H{x + 52} V408 M{x + 26} 374 V408" stroke="#cbd5e1" stroke-width="4" fill="none"/><circle cx="{x + 36}" cy="326" r="10" fill="{s}"/><path d="M{x + 36} 338 V366 H{x + 66} V404" stroke="{s}" stroke-width="8" fill="none"/><circle cx="{x + 82}" cy="360" r="10" fill="{c}"/><path d="M{x + 82} 372 V402 H{x + 126}" stroke="{c}" stroke-width="8" fill="none"/>'
+        p.append(g + _lines(x + 76, 432, l, 12.5, 18, anchor="middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch28_brushes():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="MATCH THE HANDLE TO THE HAND (TPD p318-321)")]
+    d = [("CANNOT GRASP", "Velcro strap, palm pocket", "#f43f5e"), ("LIMITED HAND CLOSURE", "Thick grip: ball, sponge, tubing", "#fbbf24"), ("CANNOT MANIPULATE", "Two or three heads, or powered", "#34d399"), ("LIMITED ARM REACH", "Long, strong handle", "#38bdf8")]
+    for i, (a, b, col) in enumerate(d):
+        x, y = 20 + (i % 2) * 396, 48 + (i // 2) * 146
+        p.append(_panel(x, y, 384, 136, a, col))
+        hx, hy = x + 34, y + 74
+        ln = 316 if i == 3 else 210
+        p.append(f'<rect x="{hx}" y="{hy}" width="{ln}" height="11" rx="5" fill="#a78bfa"/>')
+        if i == 2:
+            p.append(f'<rect x="{hx - 6}" y="{hy - 26}" width="66" height="7" fill="#a78bfa"/><rect x="{hx - 6}" y="{hy + 30}" width="66" height="7" fill="#a78bfa"/><path d="M{hx + 60} {hy - 22} L{hx + 78} {hy + 5} L{hx + 60} {hy + 33}" stroke="#a78bfa" stroke-width="6" fill="none"/>')
+            for k in range(7):
+                p.append(f'<path d="M{hx + k * 9} {hy - 19} v12 M{hx + k * 9} {hy + 30} v-12 M{hx + k * 9} {hy} v-6" stroke="#f8fafc" stroke-width="4"/>')
+        else:
+            for k in range(6):
+                p.append(f'<rect x="{hx + 3 + k * 10}" y="{hy - 20}" width="7" height="20" fill="#f8fafc"/>')
+        if i == 0:
+            p.append(f'<rect x="{hx + 118}" y="{hy - 22}" width="70" height="54" rx="16" fill="#fda4af"/><rect x="{hx + 134}" y="{hy - 26}" width="30" height="62" rx="5" fill="#be123c"/><text x="{hx + 204}" y="{hy - 8}" fill="#fda4af" font-size="13" font-weight="700">strap on hand</text>')
+        if i == 1:
+            p.append(f'<circle cx="{hx + 176}" cy="{hy + 5}" r="29" fill="#fbbf24"/><text x="{hx + 214}" y="{hy + 10}" fill="#fde68a" font-size="13" font-weight="700">rubber ball</text>')
+        p.append(f'<text x="{x + 192}" y="{y + 126}" fill="#e2e8f0" font-size="13.5" text-anchor="middle">{b}</text>')
+    for i, (a, l, col) in enumerate([("PASTE", ["Foam hides teeth, causes gagging", "Moisten brush with water instead"], "#fb923c"), ("CHLORHEXIDINE", ["Spray or swab when the child", "cannot rinse and expectorate"], "#a78bfa"), ("FLUORIDE GEL", ["By toothbrush after brushing", "Trays: usually contraindicated"], "#f472b6")]):
+        x = 20 + i * 263
+        p.append(_panel(x, 344, 254, 92, a, col))
+        p.append(_lines(x + 127, 394, l, 13, 22, anchor="middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "prev_ch28_poh_program_positions" in ch_id:
+        return _svg_ch28_positions()
+    if "prev_ch28_aids_brush_modifications" in ch_id:
+        return _svg_ch28_brushes()
     if "prev_ch27_plaque_disclosing_agents" in ch_id:
         return _svg_ch27_plaque()
     if "prev_ch27_dentifrices" in ch_id:
@@ -2975,6 +3038,14 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "prev_ch28_poh_program_positions": {
+        "title": "Same Destination, Different Vehicle",
+        "analogy": "Every traveller wants to reach the same city, a clean mouth. One walks alone, one needs a guide, one needs to be carried by two people. The program only chooses the vehicle."
+    },
+    "prev_ch28_aids_brush_modifications": {
+        "title": "Tailor, Not Shop",
+        "analogy": "A shop sells one size. A tailor looks at the person first: a strap for the hand that cannot hold, a thick grip for the hand that cannot close, a long handle for the arm that cannot reach."
+    },
     "prev_ch27_plaque_disclosing_agents": {
         "title": "Footprints in Fresh and Old Snow",
         "analogy": "Plain dye tells you someone walked there. Two-tone dye tells you when: red marks are fresh steps, blue marks are a path that has been used for days."
@@ -3414,6 +3485,16 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "prev_ch28_poh_program_positions": [
+        {"q": "Who leads the POH program?", "a": "Usually the dental hygienist (TPD p317)."},
+        {"q": "How is it monitored?", "a": "Checklist of staff compliance (TPD p317)."},
+        {"q": "First step with a wheelchair?", "a": "Lock the wheels (TPD p321)."}
+    ],
+    "prev_ch28_aids_brush_modifications": [
+        {"q": "Child cannot grasp?", "a": "Velcro strap with palm pocket (TPD p318)."},
+        {"q": "Risk of aspiration?", "a": "Vac-U-Brush (TPD p319)."},
+        {"q": "Fluoride gel: method of choice?", "a": "Toothbrush after normal brushing (TPD p321)."}
+    ],
     "prev_ch27_plaque_disclosing_agents": [
         {"q": "Which plaque causes gingivitis?", "a": "Marginal plaque (TPD p296)."},
         {"q": "Old plaque with two-tone solution?", "a": "Blue (TPD p297)."},
