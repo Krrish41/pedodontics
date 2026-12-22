@@ -2,6 +2,64 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "caries_ch40_light_laser_fluorescence": {
+        "title": "DIAGNOdent Reading Explorer (TPD p504)",
+        "types": [
+            {
+                "name": "0-4",
+                "badge": "No Caries or Outer Enamel",
+                "hemodynamics": "655 nm Laser",
+                "summary": "No caries, or histological caries limited to the outer half of enamel."
+            },
+            {
+                "name": "4.01-10",
+                "badge": "Enamel",
+                "hemodynamics": "655 nm Laser",
+                "summary": "Caries beyond the outer half but confined to enamel."
+            },
+            {
+                "name": "10.01-18",
+                "badge": "Outer Dentin",
+                "hemodynamics": "655 nm Laser",
+                "summary": "Dentinal caries limited to the outer half of dentin."
+            },
+            {
+                "name": ">18.01",
+                "badge": "Inner Dentin",
+                "hemodynamics": "655 nm Laser",
+                "summary": "Dentinal caries extending into the inner half of dentin."
+            }
+        ]
+    },
+    "caries_ch40_electrical_ultrasonic_other": {
+        "title": "Caries Meter Explorer (TPD p504)",
+        "types": [
+            {
+                "name": "Green",
+                "badge": "No Caries",
+                "hemodynamics": "Above 600 K",
+                "summary": "No treatment."
+            },
+            {
+                "name": "Yellow",
+                "badge": "Enamel Caries",
+                "hemodynamics": "250-600 K",
+                "summary": "Observe."
+            },
+            {
+                "name": "Orange",
+                "badge": "Dentinal Caries",
+                "hemodynamics": "15-250 K",
+                "summary": "Needs restoration."
+            },
+            {
+                "name": "Red",
+                "badge": "Pulpal Involvement",
+                "hemodynamics": "Below 15 K",
+                "summary": "Pulpal treatment."
+            }
+        ]
+    },
     "caries_ch39_activity_tests_buffer": {
         "title": "Caries Activity Tests Explorer (TPD p493-495)",
         "types": [
@@ -674,6 +732,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch40_diagnodent",
+        "title": "The Pen That Shows a Number",
+        "clue": "A handpiece with a red light at its tip is placed on a fissure and a box displays 20.",
+        "diagnosis": "DIAGNOdent; caries extends into the inner half of dentin.",
+        "viva_pearl": "Readings: 0-4, 4.01-10, 10.01-18, over 18.01 (TPD p504)."
+    },
+    {
+        "id": "spot_ch40_foti",
+        "title": "The Dark Shadow Between Two Incisors",
+        "clue": "Light is passed through the embrasure of the front teeth and one proximal area looks dark.",
+        "diagnosis": "Proximal caries seen on fiberoptic transillumination.",
+        "viva_pearl": "Decay has a lower index of light transmission; most effective in the anterior region (TOP p206)."
+    },
+    {
+        "id": "spot_ch40_cariescan",
+        "title": "The Brush Tip and the Lip Clip",
+        "clue": "A handheld device has a tufted disposable sensor on the tooth and a metal clip over the lip. The display is yellow with the number 40.",
+        "diagnosis": "CarieScan Pro; early caries needing only preventive care.",
+        "viva_pearl": "Green sound, yellow 1-99 preventive, red operative (TPD p505)."
+    },
+    {
         "id": "spot_ch39_cariogram",
         "title": "The Pie with a Small Green Slice",
         "clue": "A computer printout shows a pie chart with a large red sector and a small green one.",
@@ -893,6 +972,69 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_qlf_dd",
+        "title": "QLF versus DIAGNOdent (TPD p502-504)",
+        "table": [
+            [
+                "Wavelength",
+                "QLF: 370 nm",
+                "DIAGNOdent: 655 nm"
+            ],
+            [
+                "In caries",
+                "QLF: fluorescence falls",
+                "DIAGNOdent: fluorescence rises"
+            ],
+            [
+                "Output",
+                "QLF: image",
+                "DIAGNOdent: number 0-99"
+            ]
+        ]
+    },
+    {
+        "id": "comp_foti_difoti",
+        "title": "FOTI versus DIFOTI (TPD p502-503)",
+        "table": [
+            [
+                "Seen by",
+                "FOTI: the eye",
+                "DIFOTI: CCD camera"
+            ],
+            [
+                "Record",
+                "FOTI: none",
+                "DIFOTI: digital image"
+            ],
+            [
+                "Nature",
+                "FOTI: subjective",
+                "DIFOTI: quantitative"
+            ]
+        ]
+    },
+    {
+        "id": "comp_vanguard_meter",
+        "title": "Vanguard Detector versus Caries Meter (TPD p504)",
+        "table": [
+            [
+                "Reading",
+                "Vanguard: 0 to 9",
+                "Caries meter: colored lights"
+            ],
+            [
+                "Saliva",
+                "Vanguard: removed",
+                "Caries meter: one drop in the fissure"
+            ],
+            [
+                "Second contact",
+                "Vanguard: hand-held connector",
+                "Caries meter: clip on oral electrode"
+            ]
+        ]
+    },
     {
         "id": "comp_sm_lb",
         "title": "Strip Mutans versus Dentocult LB (TPD p492-493; TOP p201)",

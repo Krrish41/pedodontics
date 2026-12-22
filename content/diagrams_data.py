@@ -1727,8 +1727,96 @@ def _svg_ch39_ladder():
     return "".join(p)
 
 
+def _svg_ch40_tree():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="DIAGNOSTIC AIDS IN DENTAL CARIES (TPD p500)")]
+    p.append(_box(290, 48, 240, 38, "#f43f5e", [("DIAGNOSTIC AIDS", "#fecdd3", True)], 13))
+    p.append(_arrow(350, 86, 200, 112) + _arrow(470, 86, 610, 112))
+    p.append(_panel(16, 114, 370, 360, "CONVENTIONAL", "#38bdf8"))
+    p.append(_panel(410, 114, 394, 360, "RECENT ADVANCES", "#fbbf24"))
+    a = [("Visual", "Eyes, magnifying lens"), ("Tactile", "Probe, floss, separation"), ("Illumination", "Ultraviolet light"), ("Dyes", "Basic fuchsin, Procion"), ("Radiographs", "IOPA, bitewing, xeroradiography")]
+    b = [("Illumination", "FOTI, WFOTI, DIFOTI, camera"), ("Endoscopy", "Filtered fluorescence, videoscope"), ("Ultrasonic", "Ultrasound caries detector"), ("Electrical", "Vanguard, caries meter, CarieScan"), ("Radiographic", "Digital, DSR, MRMI, PSP, TACT"), ("Lasers", "DIAGNOdent, Midwest, DELF, D-Carie"), ("Other", "Antibodies, TV camera, infrared")]
+    for i, (n, t) in enumerate(a):
+        y = 158 + i * 60
+        p.append(f'<rect x="30" y="{y}" width="104" height="42" rx="6" fill="#0c4a6e"/><text x="82" y="{y + 26}" fill="#bae6fd" font-size="12" font-weight="700" text-anchor="middle">{n}</text><text x="146" y="{y + 26}" fill="#e2e8f0" font-size="12">{t}</text>')
+    for i, (n, t) in enumerate(b):
+        y = 156 + i * 44
+        p.append(f'<rect x="424" y="{y}" width="104" height="34" rx="6" fill="#713f12"/><text x="476" y="{y + 22}" fill="#fde68a" font-size="12" font-weight="700" text-anchor="middle">{n}</text><text x="540" y="{y + 22}" fill="#e2e8f0" font-size="12">{t}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch40_dsr():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="DIGITAL SUBTRACTION RADIOGRAPHY (TPD p502)")]
+    def tooth(x, y, r):
+        s = f'<rect x="{x}" y="{y}" width="170" height="150" rx="8" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>'
+        s += f'<path d="M{x + 45} {y + 30} Q{x + 85} {y + 14} {x + 125} {y + 30} Q{x + 138} {y + 60} {x + 122} {y + 84} L{x + 112} {y + 138} L{x + 92} {y + 96} L{x + 78} {y + 96} L{x + 58} {y + 138} L{x + 48} {y + 84} Q{x + 32} {y + 60} {x + 45} {y + 30} Z" fill="#cbd5e1"/>'
+        s += f'<path d="M{x + 72} {y + 52} H{x + 98} V{y + 76} H{x + 72} Z" fill="#475569"/>'
+        return s + (f'<circle cx="{x + 126}" cy="{y + 54}" r="{r}" fill="#0f172a"/>' if r else '')
+    p.append(tooth(60, 60, 14) + tooth(326, 60, 7))
+    p.append('<text x="278" y="146" fill="#fda4af" font-size="36" font-weight="700" text-anchor="middle">-</text><text x="540" y="146" fill="#fda4af" font-size="32" font-weight="700" text-anchor="middle">=</text>')
+    p.append('<rect x="584" y="60" width="170" height="150" rx="8" fill="#64748b" stroke="#94a3b8" stroke-width="1.5"/><circle cx="710" cy="114" r="14" fill="#f43f5e"/><circle cx="710" cy="114" r="7" fill="#64748b"/>')
+    for x, t in [(145, "Later image"), (411, "Earlier image"), (669, "Only the change remains")]:
+        p.append(f'<text x="{x}" y="232" fill="#e2e8f0" font-size="12.5" font-weight="700" text-anchor="middle">{t}</text>')
+    p.append('<text x="410" y="260" fill="#94a3b8" font-size="12" text-anchor="middle">Same projection geometry; aligned spatially and densitometrically by software</text>')
+    for i, (v, m, s, col) in enumerate([("BELOW ZERO", "Regression", "Pixel values decrease", "#34d399"), ("ZERO", "No change", "Image without details", "#94a3b8"), ("ABOVE ZERO", "Progression", "Pixel values increase", "#f43f5e")]):
+        p.append(_box(40 + i * 254, 284, 232, 78, col, [(v, col, True), (m, "#f8fafc", True), (s, "#cbd5e1", False)], 12.5))
+    p.append('<text x="410" y="396" fill="#fcd34d" font-size="12" text-anchor="middle">Weakness: physical noise between the two radiographs gives large errors</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch40_diagnodent():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="DIAGNODENT READINGS AND DEVICE WAVELENGTHS (TPD p502-505)")]
+    p.append(_panel(16, 52, 788, 290, "DIAGNODENT: LASER FLUORESCENCE AT 655 nm", "#f43f5e"))
+    p.append('<path d="M60 170 Q80 134 112 158 L130 172 L148 158 Q180 134 200 170 Q212 220 192 250 L176 322 L150 270 L110 270 L84 322 L68 250 Q48 220 60 170 Z" fill="#e2e8f0"/>')
+    p.append('<path d="M78 190 Q100 172 130 194 Q160 172 182 190 Q190 220 178 242 L166 272 L150 256 L110 256 L94 272 L82 242 Q70 220 78 190 Z" fill="#fde68a"/><path d="M106 220 Q130 206 154 220 L146 246 H114 Z" fill="#fb7185"/>')
+    p.append('<path d="M124 164 L136 164 L133 206 L127 206 Z" fill="#7f1d1d"/><rect x="123" y="92" width="14" height="66" rx="4" fill="#94a3b8"/>')
+    p.append('<path d="M128 158 V166" stroke="#ef4444" stroke-width="4"/><path d="M137 112 H236" stroke="#ef4444" stroke-width="2.5"/>')
+    p.append(_box(236, 92, 170, 48, "#f43f5e", [("Tip emits 655 nm and", "#e2e8f0", False), ("collects fluorescence", "#e2e8f0", False)], 12))
+    p.append(_arrow(408, 116, 444, 116))
+    p.append('<rect x="448" y="90" width="112" height="52" rx="6" fill="#111827" stroke="#ef4444"/><text x="504" y="126" fill="#ef4444" font-size="26" font-weight="700" text-anchor="middle">15 | 18</text>')
+    p.append('<text x="580" y="112" fill="#cbd5e1" font-size="12">Two LED displays, 0 to 99</text><text x="580" y="130" fill="#cbd5e1" font-size="12">Higher number, more caries</text>')
+    for i, (v, a, b, col) in enumerate([("0-4", "None or outer", "half of enamel", "#34d399"), ("4.01-10", "Confined to", "enamel", "#facc15"), ("10.01-18", "Outer half", "of dentin", "#fb923c"), (">18.01", "Inner half", "of dentin", "#f43f5e")]):
+        x = 236 + i * 138
+        p.append(f'<rect x="{x}" y="180" width="138" height="34" fill="{col}"/><text x="{x + 69}" y="202" fill="#0b1329" font-size="14" font-weight="700" text-anchor="middle">{v}</text>')
+        p.append(_lines(x + 69, 238, [a, b], 12, 18, anchor="middle"))
+    p.append('<text x="512" y="300" fill="#fda4af" font-size="12" text-anchor="middle">Not accurate for secondary and proximal caries</text>')
+    p.append(_panel(16, 356, 788, 148, "WHICH DEVICE USES WHICH LIGHT", "#38bdf8"))
+    p.append('<path d="M60 440 H760" stroke="#94a3b8" stroke-width="2"/>')
+    X = lambda nm: 60 + (nm - 340) * 700 / 560
+    for nm, n, col in [(370, "QLF", "#a78bfa"), (405, "Vista Proof", "#60a5fa"), (655, "DIAGNOdent", "#ef4444")]:
+        x = X(nm); up = nm != 405
+        p.append(f'<circle cx="{x:.0f}" cy="440" r="7" fill="{col}"/><text x="{x:.0f}" y="{404 if up else 466}" fill="{col}" font-size="12" font-weight="700" text-anchor="middle">{n}</text><text x="{x:.0f}" y="{421 if up else 483}" fill="#e2e8f0" font-size="11.5" text-anchor="middle">{nm} nm</text>')
+    p.append(f'<rect x="{X(635):.0f}" y="450" width="{X(880) - X(635):.0f}" height="10" rx="5" fill="#fb7185"/><text x="{X(757):.0f}" y="482" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">Midwest Caries ID 635-880 nm</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch40_meter():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="CARIES METER: LIGHT, IMPEDANCE, DEPTH (TPD p504)")]
+    p.append('<path d="M70 170 Q100 112 160 146 L190 166 L220 146 Q280 112 310 170 Q328 250 300 300 L276 430 L232 336 L148 336 L104 430 L80 300 Q52 250 70 170 Z" fill="#e2e8f0"/>')
+    p.append('<path d="M96 204 Q136 172 190 208 Q244 172 284 204 Q296 250 278 296 L262 372 L232 316 L148 316 L118 372 L102 296 Q84 250 96 204 Z" fill="#fde68a"/><path d="M142 260 Q190 238 238 260 L226 300 H154 Z" fill="#fb7185"/>')
+    p.append('<path d="M180 160 L190 166 L200 160 L198 246 H182 Z" fill="#451a03"/>')
+    for y, col in [(160, "#22c55e"), (188, "#facc15"), (222, "#fb923c"), (262, "#ef4444")]:
+        p.append(f'<circle cx="190" cy="{y}" r="7" fill="{col}" stroke="#0b1329" stroke-width="1.5"/><path d="M198 {y} L356 {y}" stroke="{col}" stroke-width="1.5" stroke-dasharray="5 4"/>')
+    p.append('<path d="M190 152 V70 H300" fill="none" stroke="#94a3b8" stroke-width="3"/><rect x="300" y="52" width="130" height="38" rx="6" fill="#13223e" stroke="#38bdf8"/><text x="365" y="76" fill="#7dd3fc" font-size="12" font-weight="700" text-anchor="middle">Meter</text><path d="M430 70 H500" stroke="#94a3b8" stroke-width="3"/><rect x="500" y="52" width="190" height="38" rx="6" fill="#13223e" stroke="#38bdf8"/><text x="595" y="76" fill="#7dd3fc" font-size="12" font-weight="700" text-anchor="middle">Clip on oral electrode</text>')
+    p.append('<text x="178" y="104" fill="#e2e8f0" font-size="12" text-anchor="end">Probe tip in</text><text x="178" y="120" fill="#e2e8f0" font-size="12" text-anchor="end">moist fissure</text>')
+    for i, (c, v, s, t, col) in enumerate([("GREEN", "Above 600 K", "No caries", "No treatment", "#22c55e"), ("YELLOW", "250-600 K", "Enamel caries", "Observe", "#facc15"), ("ORANGE", "15-250 K", "Dentinal caries", "Restore", "#fb923c"), ("RED", "Below 15 K", "Pulp involved", "Pulpal treatment", "#ef4444")]):
+        y = 134 + i * 74
+        p.append(f'<rect x="372" y="{y}" width="430" height="62" rx="8" fill="#13223e" stroke="{col}" stroke-width="1.5"/><rect x="372" y="{y}" width="92" height="62" rx="8" fill="{col}"/><text x="418" y="{y + 36}" fill="#0b1329" font-size="13" font-weight="700" text-anchor="middle">{c}</text>')
+        p.append(f'<text x="480" y="{y + 36}" fill="#f8fafc" font-size="13" font-weight="700">{v}</text><text x="590" y="{y + 27}" fill="#e2e8f0" font-size="12.5">{s}</text><text x="590" y="{y + 46}" fill="{col}" font-size="12.5">{t}</text>')
+    p.append('<text x="587" y="456" fill="#94a3b8" font-size="12" text-anchor="middle">Deeper lesion, more saliva-filled pores, lower resistance (TOP p206)</text></svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "caries_ch40_classification_conventional" in ch_id:
+        return _svg_ch40_tree()
+    if "caries_ch40_advanced_radiography" in ch_id:
+        return _svg_ch40_dsr()
+    if "caries_ch40_light_laser_fluorescence" in ch_id:
+        return _svg_ch40_diagnodent()
+    if "caries_ch40_electrical_ultrasonic_other" in ch_id:
+        return _svg_ch40_meter()
     if "caries_ch39_etiology_risk_factors" in ch_id:
         return _svg_ch39_tetralogy()
     if "caries_ch39_risk_definitions_high_risk" in ch_id:
@@ -1861,6 +1949,22 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "caries_ch40_classification_conventional": {
+        "title": "Finding a Leak in a Wall",
+        "analogy": "You look for a stain, tap the wall, shine a torch, or take an X-ray. Poking a damp patch with a screwdriver finds the leak but makes the hole."
+    },
+    "caries_ch40_advanced_radiography": {
+        "title": "Spot the Difference",
+        "analogy": "Lay two nearly identical pictures over each other and cancel what matches. Only what changed is left: that is subtraction radiography."
+    },
+    "caries_ch40_light_laser_fluorescence": {
+        "title": "Torch Through a Hand",
+        "analogy": "Shine a torch through your fingers and the bones show as shadows. Decay blocks light in the same way in transillumination."
+    },
+    "caries_ch40_electrical_ultrasonic_other": {
+        "title": "Dry Wood and Wet Wood",
+        "analogy": "Dry wood does not carry current; wet wood does. Sound enamel is dry wood, and a carious pore full of saliva is wet wood."
+    },
     "caries_ch39_etiology_risk_factors": {
         "title": "Fire Needs Four Things",
         "analogy": "Fuel, a spark, something to burn and enough time make a fire. Remove any one and it goes out: that is the caries tetralogy."
@@ -2120,6 +2224,26 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "caries_ch40_classification_conventional": [
+        {"q": "Accuracy of visual examination?", "a": "25 to 50 percent (TPD p499)."},
+        {"q": "Floss sign of proximal caries?", "a": "Resistance on withdrawal and torn fibers (TPD p500)."},
+        {"q": "Dye application time?", "a": "About 10 seconds (TPD p501)."}
+    ],
+    "caries_ch40_advanced_radiography": [
+        {"q": "DSR above zero?", "a": "Caries progression (TPD p502)."},
+        {"q": "Radiographs per TACT image?", "a": "Eight (TPD p506)."},
+        {"q": "Risk with phosphor screens?", "a": "Cross infection (TPD p506)."}
+    ],
+    "caries_ch40_light_laser_fluorescence": [
+        {"q": "DIAGNOdent wavelength?", "a": "655 nm (TPD p503)."},
+        {"q": "DIAGNOdent above 18.01?", "a": "Inner half of dentin (TPD p504)."},
+        {"q": "QLF in demineralization?", "a": "Autofluorescence is reduced (TPD p503)."}
+    ],
+    "caries_ch40_electrical_ultrasonic_other": [
+        {"q": "Caries meter yellow?", "a": "250-600 K, enamel caries, observe (TPD p504)."},
+        {"q": "CarieScan accuracy?", "a": "92.5 percent sensitivity and specificity (TPD p505)."},
+        {"q": "Method for lesion activity?", "a": "Infrared thermography, Kaneko 1999 (TPD p506)."}
+    ],
     "caries_ch39_etiology_risk_factors": [
         {"q": "Fourth factor of the tetralogy?", "a": "Time, Newbrun 1982 (TOP p194)."},
         {"q": "First window of infectivity?", "a": "7-24 months (TOP p196)."},

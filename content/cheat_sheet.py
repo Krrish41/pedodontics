@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -28,7 +28,8 @@ CHAPTERS = [
             "Sedation: nitrous oxide 30% with 70% oxygen, 100% oxygen 5 min after; oral midazolam 0.5-0.75 mg/kg; chloral hydrate 50 mg/kg; flumazenil 0.01 mg/kg; naloxone 0.1 mg/kg (TPD p243-253).",
             "Special child: mental retardation - one instruction at a time; cerebral palsy - stabilize the head; autism - consistency; blind - feel-show-do; deaf - face the patient (TPD p255-259). Third molars erupt at 17-21, roots by 25 (TOP p176-177).",
             "Caries: Newbrun 1989, Shafer 1993; Keyes and Jordan 1960; Orland 1954; Stephan and Miller 1944, critical pH 5.5, recovery 30-60 min; Miller 1889; Hopewood DMF 1.6 vs 10.7; Vipeholm 436 patients; Turku xylitol (TPD p466-479).",
-            "Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD p490-497; TOP p194-202)."
+            "Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD p490-497; TOP p194-202).",
+            "Caries diagnosis: visual 25-50%, radiograph 40-65%; DIAGNOdent 655 nm with cut-offs 4, 10, 18; QLF 370 nm; caries meter 600, 250, 15 K = green, yellow, orange, red; DSR above zero = progression (TPD p499-506)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -71,7 +72,10 @@ CHAPTERS = [
             "Main lesson of Vipeholm? (Answer: Retentive sugar between meals is worst [TPD p479].)",
             "Window of infectivity? (Answer: 7-24 months; second 6-12 years [TOP p196].)",
             "Snyder test yellow at 24 hours? (Answer: Marked caries activity [TPD p493].)",
-            "Green sector of the Cariogram? (Answer: Chance of avoiding caries [TPD p495].)"
+            "Green sector of the Cariogram? (Answer: Chance of avoiding caries [TPD p495].)",
+            "DIAGNOdent wavelength? (Answer: 655 nm [TPD p503].)",
+            "Caries meter red light? (Answer: Below 15 K, pulpal involvement [TPD p504].)",
+            "Why is the explorer condemned? (Answer: Damages early lesions, spreads organisms, false catch [TOP p204].)"
         ],
         "sections": [
             {
@@ -257,6 +261,28 @@ CHAPTERS = [
 | **Buffer** | Dentobuff | Acid from pH 7 to 6 | 0.05 N lactic acid; 5 min |
 | **Cariogram** | Krasse; Bratthall 1997 | Green, dark blue, red, light blue, yellow | 5 sectors (TPD p495-496) |
 | **CAT / pathway** | AAPD | Low, moderate, high | Decay 24, 24, 12 months; recall 6-12, 6, 3 months |"""
+            },
+            {
+                "title": "13. Master Matrix: Diagnostic Aids in Dental Caries (Chapter 40)",
+                "content": """| Aid | Principle | Author (year) | Key numbers |
+| :--- | :--- | :--- | :--- |
+| **Visual** | Color and texture | - | 25-50 percent (TPD p499) |
+| **Explorer** | Tug back, now condemned | Black 1924 | TOP p203-204 |
+| **Dyes** | Stain porous tissue | - | 10 seconds (TPD p501) |
+| **Radiograph** | Bitewing, IOPA | - | 40-65 percent (TPD p501) |
+| **DSR** | Subtract two images | Hekmatian 2005 | Zero, above, below (TPD p502) |
+| **TACT** | Layers | - | 8 radiographs (TPD p506) |
+| **FOTI** | Dark shadow | Marcus and Friedman 1970 | 150 W halogen (TPD p502) |
+| **DIFOTI** | CCD image | Schneiderman 1997 | TPD p503 |
+| **QLF** | Loss of autofluorescence | - | 370 nm; filter over 540 nm; r 0.73-0.86 |
+| **Vista Proof** | Green sound, red caries | Thoms 2006 | Six LEDs, 405 nm |
+| **DIAGNOdent** | Increased fluorescence | KaVo | 655 nm; 4, 10, 18 (TPD p504) |
+| **Midwest Caries ID** | Reflectance and refraction | - | 635-880 nm |
+| **D-Carie mini** | Laser fluorescence | Neks 2006 | 92 and 80 percent; FDA 2007 |
+| **Vanguard / caries meter** | Conductance | Magitot; 1980 | 0-9 / 600, 250, 15 K |
+| **CarieScan Pro** | Insensitive current | - | Yellow 1-99; 92.5 percent |
+| **Ultrasound detector** | Pulse-echo | Matalon 2003 | TPD p504 |
+| **Antibodies / thermography** | Bacterial surface / heat | Shi 1998 / Kaneko 1999 | TPD p506 |"""
             }
         ]
     }
