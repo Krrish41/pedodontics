@@ -478,9 +478,93 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "behav_ch23_mental_retardation_cerebral_palsy": {
+        "title": "Special Child Management Explorer (TPD p255-259)",
+        "types": [
+            {
+                "name": "Mental Retardation",
+                "badge": "Tell-Show-Do",
+                "hemodynamics": "One Instruction | Favorite Toy",
+                "summary": "Short visits early in the day; repeat slowly; praise each success."
+            },
+            {
+                "name": "Cerebral Palsy",
+                "badge": "Wheelchair",
+                "hemodynamics": "Head Stable | Rubber Dam",
+                "summary": "Back slightly elevated, limbs close to the body; warn before every stimulus."
+            },
+            {
+                "name": "Autism",
+                "badge": "Consistency",
+                "hemodynamics": "Positive Reinforcement",
+                "summary": "No sudden movements; rewards move from sweet foods to social rewards."
+            },
+            {
+                "name": "Visual Impairment",
+                "badge": "Feel-Show-Do",
+                "hemodynamics": "Touch | Braille",
+                "summary": "Describe every step; never touch without warning; keep eyeglasses on."
+            },
+            {
+                "name": "Hearing Loss",
+                "badge": "Lip Reading | Sign",
+                "hemodynamics": "Face the Patient",
+                "summary": "Speak slowly without shouting; adjust the hearing aid before the handpiece."
+            }
+        ]
+    },
+    "behav_ch23_adolescent_psychology": {
+        "title": "Adolescent Personality Explorer (TOP p178-179)",
+        "types": [
+            {
+                "name": "Self-Directed",
+                "badge": "Strong Identity",
+                "hemodynamics": "Leader | Achiever",
+                "summary": "Conscientious, orderly, self-critical and strong-willed."
+            },
+            {
+                "name": "Adaptive",
+                "badge": "Well Developed Identity",
+                "hemodynamics": "Friendly | Outgoing",
+                "summary": "Accepts leadership naturally; a successful conformist."
+            },
+            {
+                "name": "Submissive",
+                "badge": "Identity Not Strong",
+                "hemodynamics": "Follower",
+                "summary": "Seeks approval of authority; strong sense of duty."
+            },
+            {
+                "name": "Defiant",
+                "badge": "Negative Identity",
+                "hemodynamics": "Openly Hostile",
+                "summary": "Poor school work, refuses expectations, never-ending grudge."
+            },
+            {
+                "name": "Unadjusted",
+                "badge": "Unstable Identity",
+                "hemodynamics": "Anxious | Insecure",
+                "summary": "Not openly hostile; in danger of acute identity confusion."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
+    {
+        "id": "spot_ch23_autism",
+        "title": "The Chair Was Moved and the Child Screamed",
+        "clue": "A child with no eye contact settles only when the same room, the same nurse and the same order are kept, and becomes extremely anxious when the chair is moved.",
+        "diagnosis": "Childhood autism: intense desire for consistency.",
+        "viva_pearl": "Keep the environment the same and use positive reinforcement (TPD p256)."
+    },
+    {
+        "id": "spot_ch23_erosion",
+        "title": "Eroded Teeth in a Teenage Girl",
+        "clue": "A 16-year-old girl, worried about her weight, has erosion of the teeth.",
+        "diagnosis": "Bulimia.",
+        "viva_pearl": "Table 4.13 links erosion to bulimia; acetone breath suggests excessive dieting (TOP p181)."
+    },
     {
         "id": "spot_ch22_blank_stare",
         "title": "Eyes Open, Flickering, Staring at Nothing",
@@ -805,6 +889,24 @@ COMPARISON_PAIRS = [
             ["Reverses", "Flumazenil: benzodiazepines", "Naloxone: opioids"],
             ["Dose", "Flumazenil: 0.01 mg/kg, up to 4 repeats", "Naloxone: 0.1 mg/kg under 20 kg"],
             ["Watch", "Flumazenil: resedation", "Naloxone: abrupt disturbed waking"]
+        ]
+    },
+    {
+        "id": "comp_mr_cp",
+        "title": "Mental Retardation versus Cerebral Palsy (TPD p255-256)",
+        "table": [
+            ["Problem", "MR: intellectual functioning", "CP: motor centers of the brain"],
+            ["In the chair", "MR: short attention span", "CP: involuntary movements"],
+            ["Key step", "MR: one instruction at a time", "CP: stabilize the head"]
+        ]
+    },
+    {
+        "id": "comp_defiant_unadjusted",
+        "title": "Defiant versus Unadjusted Adolescent (TOP p178-179)",
+        "table": [
+            ["Hostility", "Defiant: open", "Unadjusted: not so open"],
+            ["Identity", "Defiant: negative identity", "Unadjusted: risk of identity confusion"],
+            ["Picture", "Defiant: grudge, poor school work", "Unadjusted: anxious, insecure"]
         ]
     },
 ]

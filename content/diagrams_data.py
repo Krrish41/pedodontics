@@ -1296,8 +1296,128 @@ def _svg_ch22_ga():
     return "".join(p)
 
 
+def _svg_ch23_dental_home():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="SPECIAL HEALTH CARE NEEDS: AAPD HEADINGS AND GUIDANCE LADDER (TPD p255-258)")]
+    p.append('<path d="M250 190 L322 140 L394 190 L394 256 L250 256 Z" fill="#13223e" stroke="#fbbf24" stroke-width="2.5"/>')
+    p.append('<text x="322" y="212" fill="#fbbf24" font-size="15" font-weight="700" text-anchor="middle">DENTAL HOME</text><text x="322" y="234" fill="#e2e8f0" font-size="10.5" text-anchor="middle">individualized care</text>')
+    items = [(30, 60, "Scheduling", "SHCN, longer visit"), (240, 60, "Assessment", "history, caries risk"), (450, 60, "Consultation", "physician"), (30, 172, "Communication", "directly to patient"), (450, 172, "Informed consent", "signed, witnessed"), (30, 284, "Behavior guidance", "see ladder"), (240, 284, "Prevention", "sealants, fluoride"), (450, 284, "Barriers", "community resources")]
+    for x, y, a, b in items:
+        p.append(_box(x, y, 164, 54, "#38bdf8", [(a, "#38bdf8", True), (b, "#e2e8f0", False)], 11.5))
+        cx, cy = x + 82, y + 27
+        ex, ey = {30: 250, 240: 322, 450: 394}[x], {60: 160, 172: 210, 284: 256}[y]
+        sx = {30: x + 164, 240: cx, 450: x}[x]
+        sy = {60: y + 54, 172: cy, 284: y}[y] if x == 240 else cy
+        if x == 240 and y == 60:
+            ey = 140
+        if x != 240 and y == 60:
+            ex = 280 if x == 30 else 364
+        p.append(f'<line x1="{sx}" y1="{sy}" x2="{ex}" y2="{ey}" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3"/>')
+    for i, (a, b, col) in enumerate([("3. Sedation or GA", "if not feasible or effective", "#f43f5e"), ("2. Stabilization", "if guidance not adequate", "#fbbf24"), ("1. Basic guidance", "with parent's assistance", "#34d399")]):
+        p.append(_box(636, 60 + i * 100, 164, 62, col, [(a, col, True), (b, "#e2e8f0", False)], 11))
+        if i:
+            y = 60 + i * 100
+            p.append(f'<path d="M718 {y - 4} L718 {y - 26}" stroke="#fbbf24" stroke-width="2"/><path d="M712 {y - 24} L718 {y - 35} L724 {y - 24} Z" fill="#fbbf24"/>')
+    p.append(_panel(24, 358, 772, 96, "DENTALLY HANDICAPPED (AAPD 1996): PAIN, INFECTION OR LACK OF FUNCTIONAL DENTITION THAT"))
+    for x, t in [(152, "Restricts adequate diet"), (410, "Delays or alters growth"), (668, "Inhibits a major life activity")]:
+        p.append(f'<text x="{x}" y="420" fill="#e2e8f0" font-size="13" font-weight="700" text-anchor="middle">{t}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch23_cp_position():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CHAIR POSITION IN CEREBRAL PALSY; STEPS IN MENTAL RETARDATION (TPD p255-256)")]
+    p.append(_panel(24, 50, 500, 400, "CEREBRAL PALSY"))
+    p.append('<path d="M112 190 L238 306 L420 306 L420 324 L230 324 L98 204 Z" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/><path d="M296 324 L296 384 M250 384 L342 384" stroke="#38bdf8" stroke-width="7" stroke-linecap="round"/>')
+    p.append('<path d="M158 208 L252 286 L402 290" fill="none" stroke="#e2e8f0" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/><path d="M158 208 L252 286 L402 290" fill="none" stroke="#13223e" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/><path d="M178 214 L250 268" stroke="#fb7185" stroke-width="7" stroke-linecap="round"/>')
+    p.append('<circle cx="130" cy="176" r="26" fill="#13223e" stroke="#e2e8f0" stroke-width="2.5"/><path d="M104 152 A36 36 0 0 0 100 196" fill="none" stroke="#fbbf24" stroke-width="6" stroke-linecap="round"/><rect x="142" y="154" width="15" height="15" fill="#34d399" transform="rotate(38 149 161)"/>')
+    labs = [(40, 104, "Head stabilized", 60, 110, 98, 158, "#fbbf24"), (182, 116, "Rubber dam", 206, 122, 156, 156, "#34d399"), (300, 176, "Arms and legs close to the body", 330, 182, 224, 246, "#fb7185"), (300, 232, "Midline of the chair", 330, 238, 330, 282, "#e2e8f0"), (40, 292, "Back slightly elevated", 100, 280, 150, 244, "#38bdf8")]
+    for x, y, t, a, b, c, d, col in labs:
+        p.append(f'<text x="{x}" y="{y}" fill="{col}" font-size="11.5" font-weight="700">{t}</text><line x1="{a}" y1="{b}" x2="{c}" y2="{d}" stroke="{col}" stroke-width="1.2"/>')
+    p.append('<text x="274" y="414" fill="#fda4af" font-size="11.5" text-anchor="middle">Warn before movement, noise or light; introduce stimuli slowly</text><text x="274" y="434" fill="#94a3b8" font-size="11" text-anchor="middle">Or treat in the wheelchair; transfer by two person lift</text>')
+    p.append(_panel(540, 50, 256, 400, "MENTAL RETARDATION"))
+    p.append(_lines(556, 104, ["1. Brief office tour", "2. Introduce the staff", "3. Bring a favorite toy", "4. Speak slowly, repeat", "5. One instruction at a time", "6. Listen; watch gestures", "7. Parent in the operatory", "8. Praise each success", "9. Short appointment", "10. Easy to difficult", "11. Early in the day"], 12.5, 30))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch23_senses():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="AUTISM, VISUAL IMPAIRMENT AND HEARING LOSS: WHICH CHANNEL TO USE (TPD p256-259)")]
+    cols = [("AUTISM", "#a78bfa", "ROUTINE AND REWARD", ["Keep surroundings the same", "Positive reinforcement", "Early: sweet foods", "Later: pat or hug"], ["Sudden movements", "Changes in routine"]),
+            ("VISUAL IMPAIRMENT", "#38bdf8", "TOUCH, TASTE, SMELL", ["Feel-show-do, Braille", "Describe before each step", "Rubber cup on fingernail", "Keep eyeglasses on"], ["Touching without warning", "Sight references, loud noise"]),
+            ("HEARING LOSS", "#34d399", "SIGHT", ["Face him, speak slowly", "Lip reading, sign, writing", "Welcome letter before visit", "Adjust hearing aid first"], ["Shouting", "Leaving without explaining"])]
+    for i, (t, col, ch, do, no) in enumerate(cols):
+        x = 24 + i * 262
+        c = x + 124
+        p.append(f'<rect x="{x}" y="50" width="248" height="354" rx="10" fill="#101a33" stroke="{col}" stroke-width="2"/><text x="{c}" y="76" fill="{col}" font-size="14" font-weight="700" text-anchor="middle">{t}</text>')
+        if i == 0:
+            p.append(f'<path d="M{c - 26} 118 A27 27 0 1 1 {c - 12} 138" fill="none" stroke="{col}" stroke-width="4"/><path d="M{c - 38} 114 L{c - 26} 128 L{c - 17} 112 Z" fill="{col}"/>')
+        elif i == 1:
+            for r in range(3):
+                for q in range(2):
+                    fill = col if (r, q) in ((0, 0), (1, 0), (2, 1)) else "none"
+                    p.append(f'<circle cx="{c - 11 + q * 22}" cy="{96 + r * 20}" r="7" fill="{fill}" stroke="{col}" stroke-width="2"/>')
+        else:
+            p.append(f'<path d="M{c - 36} 116 Q{c} 84 {c + 36} 116 Q{c} 148 {c - 36} 116 Z" fill="none" stroke="{col}" stroke-width="3"/><circle cx="{c}" cy="116" r="10" fill="{col}"/>')
+        p.append(f'<text x="{c}" y="172" fill="#fbbf24" font-size="12.5" font-weight="700" text-anchor="middle">{ch}</text><text x="{x + 16}" y="202" fill="#34d399" font-size="11.5" font-weight="700">DO</text>')
+        p.append(_lines(x + 16, 224, do, 11.5, 22) + f'<text x="{x + 16}" y="328" fill="#f43f5e" font-size="11.5" font-weight="700">AVOID</text>' + _lines(x + 16, 350, no, 11.5, 22))
+    p.append('<text x="410" y="438" fill="#fbbf24" font-size="12" text-anchor="middle">Blindness: acuity not above 20/200 in the better eye with lenses, or field no greater than 20 degrees</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch23_adolescent_map():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="ADOLESCENT: DENTAL TIMELINE AND EXAMINATION MAP (TOP p176-181)")]
+    f = lambda a: 70 + (a - 11) / 15 * 690
+    p.append('<line x1="60" y1="130" x2="770" y2="130" stroke="#94a3b8" stroke-width="3"/>')
+    p.append(f'<rect x="{f(17):.0f}" y="122" width="{f(21) - f(17):.0f}" height="16" fill="#38bdf8" opacity="0.75"/><text x="{f(19):.0f}" y="104" fill="#38bdf8" font-size="12" font-weight="700" text-anchor="middle">17-21: third molars erupt</text>')
+    for a, rows, col, up in [(12, ["Permanent teeth", "erupted"], "#34d399", True), (13, ["Second molars", "at the latest"], "#34d399", False), (16, ["Roots complete", "except third molars"], "#fbbf24", False), (25, ["Third molar", "roots complete"], "#f43f5e", False)]:
+        x = f(a)
+        p.append(f'<circle cx="{x:.0f}" cy="130" r="8" fill="{col}"/>')
+        y = 76 if up else 156
+        p.append(f'<text x="{x:.0f}" y="{112 if up else 156}" fill="{col}" font-size="13" font-weight="700" text-anchor="middle">{a}</text>')
+        p.append(_lines(x, y if up else y + 16, rows, 10.5, 14, anchor="middle"))
+    p.append(_panel(24, 204, 772, 248, "WHAT THE FINDING SUGGESTS"))
+    left = [("Skin: acne", "Antibiotics"), ("Mucosa: erythema", "Smoking, STD"), ("Buccal: hyperkeratosis", "Smokeless tobacco"), ("Tongue: coating, odor", "Smoking, poor hygiene, fungus"), ("Breath: acetone, alcohol", "Dieting, alcohol, diabetes")]
+    right = [("Gingiva: inflammation", "Hormones, contraceptive"), ("Teeth: erosion", "Bulimia"), ("Teeth: wear facets", "TMJ disorder, bruxism"), ("Teeth: stains", "Tobacco"), ("Teeth: discoloration", "Pulp damage from trauma")]
+    for x, rows in ((44, left), (420, right)):
+        for i, (a, b) in enumerate(rows):
+            y = 256 + i * 40
+            p.append(f'<text x="{x}" y="{y}" fill="#e2e8f0" font-size="12">{a}</text>' + _arrow(x + 146, y - 4, x + 172, y - 4, "#94a3b8") + f'<text x="{x + 182}" y="{y}" fill="#fbbf24" font-size="12" font-weight="700">{b}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch23_identity():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="IDENTITY IN ADOLESCENCE: FIVE PERSONALITY TYPES (TOP p177-182)")]
+    ty = [("SELF-DIRECTED", "#34d399", ["Leader, achiever", "Conscientious", "Self-critical", "Strong-willed"]), ("ADAPTIVE", "#38bdf8", ["Friendly, outgoing", "Leads naturally", "Successful", "conformist"]), ("SUBMISSIVE", "#fbbf24", ["Follower", "Avoids conflict", "Seeks approval", "Sense of duty"]), ("DEFIANT", "#f43f5e", ["Openly hostile", "Poor school work", "Bears a grudge", "Negative identity"]), ("UNADJUSTED", "#fb923c", ["Anxious, insecure", "Unhappy", "Needs help", "Identity confusion"])]
+    for i, (t, col, rows) in enumerate(ty):
+        x = 24 + i * 156
+        p.append(f'<rect x="{x}" y="54" width="148" height="148" rx="8" fill="#13223e" stroke="{col}" stroke-width="2"/><text x="{x + 74}" y="80" fill="{col}" font-size="13" font-weight="700" text-anchor="middle">{t}</text>')
+        p.append(_lines(x + 74, 108, rows, 11.5, 24, anchor="middle"))
+    for x, w, col, t in [(24, 304, "#34d399", "WELL DEVELOPED IDENTITY"), (336, 148, "#fbbf24", "NOT STRONG"), (492, 304, "#f43f5e", "NO STABLE IDENTITY")]:
+        p.append(f'<rect x="{x}" y="212" width="{w}" height="24" rx="5" fill="{col}" opacity="0.85"/><text x="{x + w / 2}" y="229" fill="#0b1329" font-size="11.5" font-weight="700" text-anchor="middle">{t}</text>')
+    for i, (a, b, c) in enumerate([("EARLY", "Casts off", "childhood role"), ("MIDDLE", "Teenage subculture,", "peer group identity"), ("LATE", "Emergence of", "adult behavior")]):
+        x = 24 + i * 262
+        p.append(_box(x, 256, 248, 70, "#a78bfa", [(a, "#a78bfa", True), (b, "#e2e8f0", False), (c, "#e2e8f0", False)], 11.5))
+        if i < 2:
+            p.append(f'<path d="M{x + 249} 286 L{x + 260} 291 L{x + 249} 296 Z" fill="#fbbf24"/>')
+    p.append(_panel(24, 344, 772, 108, "ROLE OF THE DENTIST"))
+    p.append(_lines(44, 394, ["Firm but kind, not authoritarian", "Parent surrogate, not the parent"], 12.5, 28) + _lines(420, 394, ["Lets him make his own appointments", "Respects him; does not embarrass him"], 12.5, 28))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "behav_ch23_dentally_handicapped_shcn" in ch_id:
+        return _svg_ch23_dental_home()
+    if "behav_ch23_mental_retardation_cerebral_palsy" in ch_id:
+        return _svg_ch23_cp_position()
+    if "behav_ch23_autism_vision_hearing" in ch_id:
+        return _svg_ch23_senses()
+    if "behav_ch23_adolescent_changes" in ch_id:
+        return _svg_ch23_adolescent_map()
+    if "behav_ch23_adolescent_psychology" in ch_id:
+        return _svg_ch23_identity()
     if "behav_ch22_definitions_guidelines" in ch_id:
         return _svg_ch22_continuum()
     if "behav_ch22_routes_sedation" in ch_id:
@@ -1390,6 +1510,26 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "behav_ch23_dentally_handicapped_shcn": {
+        "title": "A Ramp Beside the Stairs",
+        "analogy": "A building with only stairs shuts some people out, though nothing is wrong with the rooms inside. The dental home is the ramp: the same care, with the route made fit for the child."
+    },
+    "behav_ch23_mental_retardation_cerebral_palsy": {
+        "title": "One Step at a Time on a Moving Bus",
+        "analogy": "A child who tires or loses focus needs one short instruction at a time; a child whose muscles move on their own needs a firm hold and a warning before each turn, like a passenger on a moving bus."
+    },
+    "behav_ch23_autism_vision_hearing": {
+        "title": "Use the Door That Is Open",
+        "analogy": "If one door is locked, use the next. The blind child learns the clinic by touch, the deaf child by sight, and the autistic child by finding everything exactly where it was last time."
+    },
+    "behav_ch23_adolescent_changes": {
+        "title": "A House Under Renovation",
+        "analogy": "The adolescent is a house being rebuilt while people live in it: walls move, wiring changes and the bill comes later. The dentist checks each room, because a stain may point to a leak elsewhere."
+    },
+    "behav_ch23_adolescent_psychology": {
+        "title": "Learning to Drive",
+        "analogy": "A learner needs his own hands on the wheel with a calm instructor beside him. Grab the wheel and he resists; leave the car and he crashes. Firm but kind is the instructor's seat."
+    },
     "behav_ch22_definitions_guidelines": {
         "title": "A Dimmer Switch, Not an On-Off Button",
         "analogy": "Sedation works like a dimmer: each turn makes the room darker, and it is easy to go further than planned. Conscious sedation is the setting where the light is low but the child still answers and breathes for himself."
@@ -1569,6 +1709,31 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "behav_ch23_dentally_handicapped_shcn": [
+        {"q": "Three effects that make a person dentally handicapped?", "a": "Restricts diet, delays or alters growth, inhibits a major life activity (TPD p255)."},
+        {"q": "Who gave five reasons for inadequate care?", "a": "Plummer (TPD p255)."},
+        {"q": "Next step if stabilization fails?", "a": "Sedation or general anesthesia (TPD p258)."}
+    ],
+    "behav_ch23_mental_retardation_cerebral_palsy": [
+        {"q": "Best time for a child with mental retardation?", "a": "Early in the day, short appointment (TPD p256)."},
+        {"q": "Transfer from the wheelchair if no preference?", "a": "Two person lift (TPD p256)."},
+        {"q": "Two reflexes to guard against in cerebral palsy?", "a": "Startle and gag (TPD p256)."}
+    ],
+    "behav_ch23_autism_vision_hearing": [
+        {"q": "Rewards in autism?", "a": "Sweet foods early, social rewards later (TPD p256)."},
+        {"q": "Blindness limits?", "a": "20/200 in the better eye with lenses; field 20 degrees (TPD p256)."},
+        {"q": "What is done before the handpiece runs in a deaf child?", "a": "Adjust the hearing aid (TPD p257)."}
+    ],
+    "behav_ch23_adolescent_changes": [
+        {"q": "When do third molars erupt and complete?", "a": "17 to 21 years; roots as late as 25 (TOP p176-177)."},
+        {"q": "What does erosion suggest in an adolescent?", "a": "Bulimia (TOP p181)."},
+        {"q": "Medical limits of adolescence?", "a": "Secondary sex characters to cessation of somatic growth (TOP p175)."}
+    ],
+    "behav_ch23_adolescent_psychology": [
+        {"q": "Five personality types?", "a": "Self-directed, adaptive, submissive, defiant, unadjusted (TOP p178-179)."},
+        {"q": "Disorder specific to adolescence?", "a": "Acute identity confusion (TOP p178)."},
+        {"q": "Three sub-stages?", "a": "Early, middle, late (TOP p180)."}
+    ],
     "behav_ch22_definitions_guidelines": [
         {"q": "Fasting for clear liquids, breast milk and formula?", "a": "2, 4 and 6 hours (TPD p239)."},
         {"q": "Expand SOAPME.", "a": "Suction, oxygen, airway, pharmacy, monitors, special equipment (TPD p239)."},

@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 22 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -25,7 +25,8 @@ CHAPTERS = [
             "Trauma: upper central incisor 37 percent; Hallet 1954 four factors; Ellis and Davey 9 classes; Andreasen 1981 four groups (TPD p737-744).",
             "Avulsion: DCNA 1995 cut-offs 20 and 60 minutes; HBSS pH 7.2, 320 mOsm/kg; IADT storage order milk, HBSS, saliva, saline (TPD p759-761; IADT 2 p2).",
             "Behavior management: Wright 1975; Frankl scale 1962 with Wright's symbols; tell-show-do, Addleston 1959; HOME, Jordan 1920, 3-6 years, not more than 20-30 s (TPD p215-230; TOP p146-159).",
-            "Sedation: nitrous oxide 30% with 70% oxygen, 100% oxygen 5 min after; oral midazolam 0.5-0.75 mg/kg; chloral hydrate 50 mg/kg; flumazenil 0.01 mg/kg; naloxone 0.1 mg/kg (TPD p243-253)."
+            "Sedation: nitrous oxide 30% with 70% oxygen, 100% oxygen 5 min after; oral midazolam 0.5-0.75 mg/kg; chloral hydrate 50 mg/kg; flumazenil 0.01 mg/kg; naloxone 0.1 mg/kg (TPD p243-253).",
+            "Special child: mental retardation - one instruction at a time; cerebral palsy - stabilize the head; autism - consistency; blind - feel-show-do; deaf - face the patient (TPD p255-259). Third molars erupt at 17-21, roots by 25 (TOP p176-177)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -59,7 +60,10 @@ CHAPTERS = [
             "Longest duration of HOME? (Answer: 20-30 seconds [TOP p159].)",
             "Ideal nitrous oxide concentration? (Answer: 30% with 70% oxygen [TPD p253].)",
             "Dose of oral midazolam? (Answer: 0.5 to 0.75 mg/kg [TPD p247].)",
-            "Reversal agent for benzodiazepines? (Answer: Flumazenil 0.01 mg/kg [TPD p249].)"
+            "Reversal agent for benzodiazepines? (Answer: Flumazenil 0.01 mg/kg [TPD p249].)",
+            "Who is a dentally handicapped person? (Answer: One in whom pain, infection or lack of functional dentition affects diet, growth or a major life activity [TPD p255].)",
+            "Rewards used in autism? (Answer: Sweet foods early, social rewards later [TPD p256].)",
+            "Emotional disorder specific to adolescence? (Answer: Acute identity confusion [TOP p178].)"
         ],
         "sections": [
             {
@@ -191,6 +195,22 @@ CHAPTERS = [
 | **Ketamine / fentanyl / propofol** | Dissociative / stiff chest / milk of amnesia | 1 mg/kg IV / 100 x morphine / egg allergy | TPD p246-251 |
 | **Reversal** | Flumazenil, naloxone | 0.01 mg/kg x 4; 0.1 mg/kg | TPD p249 |
 | **Premedication** | Atropine, glycopyrrolate | 0.02; 0.01 mg/kg | TOP p170 |"""
+            },
+            {
+                "title": "10. Master Matrix: Handicapped Child and Adolescents (Chapter 23)",
+                "content": """| Item | Key point | Key numbers | Source |
+| :--- | :--- | :--- | :--- |
+| **Dentally handicapped** | Diet, growth, major life activity | AAPD 1996 | TPD p255 |
+| **Reasons for neglect** | Plummer: profession, information, planners, parents, home care | 5 | TPD p255 |
+| **Mental retardation** | Tell-show-do, one instruction, favorite toy, early in the day | AAMD definition | TPD p255-259 |
+| **Cerebral palsy** | Wheelchair, head stable, rubber dam, warn before stimuli | Two person lift | TPD p256 |
+| **Autism** | Consistency, positive reinforcement | Printed Kanmer 1944 | TPD p256 |
+| **Visual impairment** | Feel-show-do, Braille | 20/200; 20 degrees | TPD p256-259 |
+| **Hearing loss** | Face him, no shouting, adjust the hearing aid | - | TPD p257 |
+| **Ephebodontics** | Dentistry for adolescents | 12 dental problems | TOP p175-176 |
+| **Dental ages** | Erupted; roots; third molars erupt; third molar roots | 12-13; 16; 17-21; 25 | TOP p176-177 |
+| **Personality types** | Self-directed, adaptive, submissive, defiant, unadjusted | 5 | TOP p178-179 |
+| **Approach** | Firm but kind; responsibility to the adolescent | - | TOP p182-183 |"""
             }
         ]
     }
