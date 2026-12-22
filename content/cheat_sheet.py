@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 20 (Child Psychology; Fear and Anxiety; Psychometric Assessment); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 21 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -23,7 +23,8 @@ CHAPTERS = [
             "Working length 2 to 3 mm short; minimum file 30 to 35; gutta percha contraindicated in primary teeth (TOP p360-361).",
             "Apexification: Ca(OH)2 2 mm short of apex, re-entry 6 to 24 months; MTA plug 3 to 4 mm, checked after 2 days (TPD p665-666).",
             "Trauma: upper central incisor 37 percent; Hallet 1954 four factors; Ellis and Davey 9 classes; Andreasen 1981 four groups (TPD p737-744).",
-            "Avulsion: DCNA 1995 cut-offs 20 and 60 minutes; HBSS pH 7.2, 320 mOsm/kg; IADT storage order milk, HBSS, saliva, saline (TPD p759-761; IADT 2 p2)."
+            "Avulsion: DCNA 1995 cut-offs 20 and 60 minutes; HBSS pH 7.2, 320 mOsm/kg; IADT storage order milk, HBSS, saliva, saline (TPD p759-761; IADT 2 p2).",
+            "Behavior management: Wright 1975; Frankl scale 1962 with Wright's symbols; tell-show-do, Addleston 1959; HOME, Jordan 1920, 3-6 years, not more than 20-30 s (TPD p215-230; TOP p146-159)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -51,7 +52,10 @@ CHAPTERS = [
             "Five factors of dental fear? (Answer: Pain or its anticipation, betrayal, loss of control, the unknown, intrusion [TPD p202-204].)",
             "Four types of cry (Elsbach 1963)? (Answer: Obstinate, frightened, hurt, compensatory [TOP p137-138].)",
             "MDAS range and cut off? (Answer: 5-25; 19 or above [TPD p210].)",
-            "CFSS-DS clinical dental fear score? (Answer: 38 or more, range 15-75 [TPD p209].)"
+            "CFSS-DS clinical dental fear score? (Answer: 38 or more, range 15-75 [TPD p209].)",
+            "Who gave tell-show-do? (Answer: Addleston, 1959 [TPD p223; TOP p155].)",
+            "Frankl's four ratings? (Answer: Definitely negative, negative, positive, definitely positive [TPD p221].)",
+            "Longest duration of HOME? (Answer: 20-30 seconds [TOP p159].)"
         ],
         "sections": [
             {
@@ -151,6 +155,22 @@ CHAPTERS = [
 | **Venham** | Venham et al 1980 | Picture test 8 pairs; anxiety and behavior 0-5 | 5 = restraint (TPD p211-212) |
 | **FIS / SFP** | - / Buchanan | 5 faces / 7 faces | Faces 4-5 high anxiety (TPD p212) |
 | **CDFP** | Klingberg 1994 (TOP) | 10 animal pictures, 5 pointing pictures, 15 sentences | Pointing 5-20 (TOP p144-145) |"""
+            },
+            {
+                "title": "8. Master Matrix: Nonpharmacologic Behavior Management (Chapter 21)",
+                "content": """| Item | Author (year) | Key point | Source |
+| :--- | :--- | :--- | :--- |
+| **Behavior management / modification** | Wright 1975 / Eysenck 1964 | Positive dental attitude / laws of learning theory | TPD p215 |
+| **Word pictures** | Washington Nursing School, Forrester | Attention 1-5, 4-8, 8-12, 12-28 min at 2-5 years | TPD p215-216 |
+| **Six activities** | Jenks 1964 | Data, structuring, externalization, empathy, flexible authority, education | TOP p149 |
+| **Maternal attitudes** | Bayley and Schaefer | Overprotective shy; overindulgent aggressive; rejecting disobedient; authoritarian evasive | TPD p218-219 |
+| **Behavior classifications** | Wilson 1933, Frankl 1962, Lampshire 1970, Wright 1975, Pinkham | 4, 4, 8, 3 and 4 groups | TPD p220-222; TOP p146-147 |
+| **Tell-show-do** | Addleston 1959 | First visit, new procedure; above 3 years | TPD p223; TOP p155 |
+| **Desensitization / modeling** | Wolpe / Bandura | Relaxation and graded stimuli / mastery and coping models | TPD p224-225 |
+| **Contingency management** | Skinner | Positive, negative, omission, punishment; social reinforcer best | TPD p226 |
+| **White noise / biofeedback / hypnosis** | Gardner 1959 / Buonomono 1979 / Mesmer 1773 | Audio analgesia; hypnodontics - Richardson 1980 | TOP p157-158; TPD p229 |
+| **Voice control / HOME** | Pinkham 1985 / Jordan 1920 | HOME 3-6 years, 20-30 s; HOMAR 15 s, avoid | TPD p229-230; TOP p159 |
+| **Stabilization** | Mink (sheet) | Consent; Pedi-Wrap mesh prevents hyperthermia | TPD p231-233 |"""
             }
         ]
     }

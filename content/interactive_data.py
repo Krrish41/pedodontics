@@ -292,9 +292,123 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "behav_ch21_maternal_influence": {
+        "title": "Maternal Attitude Explorer (TPD p218-219; TOP p151-153)",
+        "types": [
+            {
+                "name": "Overprotective",
+                "badge": "Shy Child",
+                "hemodynamics": "Submissive | Anxious",
+                "summary": "Excessive care past the usual age. Build self-confidence, familiarize with the clinic, use tell-show-do."
+            },
+            {
+                "name": "Overindulgent",
+                "badge": "Spoilt Child",
+                "hemodynamics": "Aggressive | Demanding | Tantrums",
+                "summary": "Gives the child whatever he wants; the child tries to dominate the dentist."
+            },
+            {
+                "name": "Under Affectionate",
+                "badge": "Quiet Child",
+                "hemodynamics": "Well Behaved | Cries Easily",
+                "summary": "Mild detachment to neglect; responds well to emotional support and affection."
+            },
+            {
+                "name": "Rejecting",
+                "badge": "Disobedient Child",
+                "hemodynamics": "Aggressive | Overactive",
+                "summary": "Neglect, severe punishment, nagging; battered baby syndrome. Show love and care."
+            },
+            {
+                "name": "Authoritarian",
+                "badge": "Evasive Child",
+                "hemodynamics": "Dawdling | Resentful",
+                "summary": "Nonlove oriented discipline; heightened avoidance gradient, obeys slowly and with delay."
+            }
+        ]
+    },
+    "behav_ch21_classification_behaviour": {
+        "title": "Frankl Behaviour Rating Explorer (TPD p220-221; TOP p146)",
+        "types": [
+            {
+                "name": "Rating 1: Definitely Negative",
+                "badge": "(- -)",
+                "hemodynamics": "Refuses | Cries Forcefully",
+                "summary": "Extremely negative behavior associated with fear."
+            },
+            {
+                "name": "Rating 2: Negative",
+                "badge": "(-)",
+                "hemodynamics": "Reluctant | Slight Negativism",
+                "summary": "Immature, timid, influenced or whining behavior."
+            },
+            {
+                "name": "Rating 3: Positive",
+                "badge": "(+)",
+                "hemodynamics": "Accepts | Cautious",
+                "summary": "Tense cooperative, conservative or timid; may become uncooperative after a bad experience."
+            },
+            {
+                "name": "Rating 4: Definitely Positive",
+                "badge": "(++)",
+                "hemodynamics": "Unique | Good Rapport",
+                "summary": "Looks forward to and understands the importance of good preventive care."
+            }
+        ]
+    },
+    "behav_ch21_voice_control_home_restraint": {
+        "title": "Stabilization Aids Explorer (TPD p232-234)",
+        "types": [
+            {
+                "name": "Papoose Board",
+                "badge": "Body",
+                "hemodynamics": "Head Stabilizers | Reusable",
+                "summary": "Monitor respiration if combined with sedation; hyperthermia if used too long."
+            },
+            {
+                "name": "Pedi-Wrap",
+                "badge": "Body",
+                "hemodynamics": "Mesh Fabric | Needs Straps",
+                "summary": "Allows some movement; mesh prevents hyperthermia; watch that the child does not roll out."
+            },
+            {
+                "name": "Triangular Sheet",
+                "badge": "Body",
+                "hemodynamics": "Mink | Upright for Radiographs",
+                "summary": "Needs straps; difficult on small patients; airway impingement possible."
+            },
+            {
+                "name": "Molt Mouth Prop",
+                "badge": "Mouth",
+                "hemodynamics": "Adult and Child Sizes",
+                "summary": "Risk of lip and palatal lacerations and luxation of teeth if used incorrectly."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
+    {
+        "id": "spot_ch21_stoic",
+        "title": "Silent, Expressionless Child During an Injection",
+        "clue": "A child accepts a painful injection and extraction without any protest, sound or change of expression.",
+        "diagnosis": "Stoic behavior.",
+        "viva_pearl": "Characteristic of physically abused children; often mistaken as cooperative (TPD p222; TOP p148)."
+    },
+    {
+        "id": "spot_ch21_hides",
+        "title": "Hiding Behind the Mother in the Waiting Room",
+        "clue": "A 4-year-old hides behind the mother, stalls and avoids looking at or talking to the dentist, but finally sits in the chair.",
+        "diagnosis": "Outwardly apprehensive child (Lampshire 1970).",
+        "viva_pearl": "Eventually accepts dental treatment (TPD p221; TOP p147)."
+    },
+    {
+        "id": "spot_ch21_mesh_wrap",
+        "title": "Mesh Fabric Wrap With Straps",
+        "clue": "A wrap of mesh fabric in various sizes confines a child in the dental chair while allowing some movement.",
+        "diagnosis": "Pedi-Wrap (passive protective stabilization).",
+        "viva_pearl": "Mesh prevents hyperthermia; straps and constant supervision are needed (TPD p233)."
+    },
     {
         "id": "spot_ch20_venham_five",
         "title": "Loud General Crying, Cannot Listen, Tries to Escape",
@@ -531,6 +645,33 @@ COMPARISON_PAIRS = [
             ["Author", "DAS: Corah and Pantera 1969", "MDAS: Humphris et al 1995"],
             ["Items", "DAS: 4 (check-up, waiting room, drill, scaling)", "MDAS: 5 (local anesthetic added)"],
             ["Scoring", "DAS: total 20; 15-20 severe", "MDAS: 5-25; 19 or above highly anxious"]
+        ]
+    },
+    {
+        "id": "comp_home_homar",
+        "title": "HOME versus HOMAR (TOP p159; TPD p230)",
+        "table": [
+            ["Airway", "HOME: not restricted", "HOMAR: nostrils pinched"],
+            ["Time", "HOME: not more than 20-30 s", "HOMAR: 15 s"],
+            ["Legal", "HOME: no liability if proper and with consent", "HOMAR: objectionable, liability possible"]
+        ]
+    },
+    {
+        "id": "comp_reward_bribe",
+        "title": "Positive versus Negative Reinforcement (TPD p226; TOP p157)",
+        "table": [
+            ["Stimulus", "Positive: pleasant, presented", "Negative: unpleasant, withdrawn"],
+            ["Effect", "Positive: behavior increases", "Negative: behavior increases"],
+            ["Example", "Positive: praise, sticker", "Negative: handpiece stopped"]
+        ]
+    },
+    {
+        "id": "comp_mgmt_modification",
+        "title": "Behavior Management versus Modification (TPD p215; TOP p153)",
+        "table": [
+            ["Author", "Management: Wright 1975", "Modification: Eysenck 1964"],
+            ["Meaning", "Management: means of performing treatment and instilling a positive attitude", "Modification: attempt to alter behavior and emotion"],
+            ["Basis", "Management: relationship and communication", "Modification: laws of learning theory"]
         ]
     },
 ]

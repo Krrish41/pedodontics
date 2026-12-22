@@ -988,8 +988,213 @@ def _svg_ch20_faces():
     return "".join(p)
 
 
+def _panel(x, y, w, h, title, col="#f43f5e"):
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#101a33" stroke="{col}" stroke-width="1.5" rx="8"/>'
+            f'<text x="{x + w / 2}" y="{y + 24}" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">{title}</text>')
+
+
+def _lines(x, y, rows, size=10.5, step=16, col="#e2e8f0", anchor="start"):
+    return "".join(f'<text x="{x}" y="{y + i * step}" fill="{col}" font-size="{size}" text-anchor="{anchor}">{r}</text>' for i, r in enumerate(rows))
+
+
+def _arrow(x1, y1, x2, y2, col="#94a3b8"):
+    dx, dy = x2 - x1, y2 - y1
+    n = (dx * dx + dy * dy) ** 0.5 or 1
+    ux, uy = dx / n, dy / n
+    bx, by = x2 - 9 * ux, y2 - 9 * uy
+    return (f'<line x1="{x1}" y1="{y1}" x2="{bx:.1f}" y2="{by:.1f}" stroke="{col}" stroke-width="2"/>'
+            f'<path d="M{x2} {y2} L{bx - 5 * uy:.1f} {by + 5 * ux:.1f} L{bx + 5 * uy:.1f} {by - 5 * ux:.1f} Z" fill="{col}"/>')
+
+
+def _svg_ch21_word_pictures():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="WORD PICTURE LADDER: 2 TO 5 YEARS (TPD p215-216)")]
+    steps = [("2 YEARS", "1-5 min", "5-200 words", "Watches others", "Unsteady, topples", "#f43f5e"),
+             ("3 YEARS", "4-8 min", "800-900 words", "Beginning parallel play", "Rides a tricycle", "#fbbf24"),
+             ("4 YEARS", "8-12 min", "About 1500 words", "Cooperative, 2 or 3", "Throws large ball", "#38bdf8"),
+             ("5 YEARS", "12-28 min", "About 2200 words", "Groups of 2 to 5", "Skips on both feet", "#34d399")]
+    for i, (age, att, voc, play, mot, col) in enumerate(steps):
+        x, y = 30 + i * 192, 270 - i * 66
+        h = 420 - y
+        p.append(f'<rect x="{x}" y="{y}" width="184" height="{h}" rx="8" fill="#13223e" stroke="{col}" stroke-width="1.8"/>')
+        p.append(f'<text x="{x + 92}" y="{y + 26}" fill="{col}" font-size="15" font-weight="700" text-anchor="middle">{age}</text>')
+        for k, (lab, val) in enumerate([("Attention", att), ("Vocabulary", voc), ("Play", play), ("Motor", mot)]):
+            p.append(f'<text x="{x + 12}" y="{y + 52 + k * 26}" fill="#94a3b8" font-size="9.5">{lab}</text>')
+            p.append(f'<text x="{x + 172}" y="{y + 52 + k * 26}" fill="#e2e8f0" font-size="10" text-anchor="end">{val}</text>')
+    p.append('<text x="40" y="76" fill="#e2e8f0" font-size="11">Plan each step within the attention span.</text>')
+    p.append('<text x="40" y="96" fill="#94a3b8" font-size="10.5">University of Washington Nursing School and Forrester</text>')
+    p.append('<text x="410" y="448" fill="#fbbf24" font-size="11" text-anchor="middle">Intellectual age of 3 years = maturational readiness to accept dental treatment (TPD p217)</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch21_factors():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="FACTORS INFLUENCING CHILD BEHAVIOUR, BY CONTROL (TOP p148-153)")]
+    cols = [("UNDER THE DENTIST", "#34d399", ["Dental office environment", "Activity and attitudes", "Dentist's attire", "Parent present or absent", "Presence of an older sibling"]),
+            ("OUT OF CONTROL", "#fbbf24", ["Growth and development", "Nutritional factors", "Past dental experiences", "Genetics", "School environment (50%)", "Socioeconomic status"]),
+            ("UNDER THE PARENTS", "#38bdf8", ["Home environment", "Family and peer influence", "Maternal behavior"])]
+    p.append('<circle cx="410" cy="104" r="42" fill="#4c0519" stroke="#f43f5e" stroke-width="2.5"/>')
+    p.append('<text x="410" y="100" fill="#fecdd3" font-size="12" font-weight="700" text-anchor="middle">CHILD</text><text x="410" y="116" fill="#fecdd3" font-size="10" text-anchor="middle">behaviour</text>')
+    for i, (t, col, rows) in enumerate(cols):
+        x = 26 + i * 262
+        p.append(_arrow(x + 122, 172, 410 + (i - 1) * 40, 104 + (30 if i != 1 else 43), col))
+        p.append(_panel(x, 172, 244, 190, t, col))
+        p.append(_lines(x + 122, 222, rows, 11, 23, anchor="middle"))
+    p.append(_panel(26, 374, 768, 80, "JENKS (1964): SIX ACTIVITIES THAT FOSTER COOPERATION (TOP p149)"))
+    p.append(_lines(410, 420, ["Data gathering and observation  |  Structuring  |  Externalization", "Empathy and support  |  Flexible authority  |  Education and training"], 11, 19, anchor="middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch21_maternal():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="MATERNAL ATTITUDE AND THE CHILD (TPD p218-219; TOP p151)")]
+    p.append(_panel(24, 50, 290, 400, "TWO AXES (ONE-TAILED, BELL)"))
+    p.append(_arrow(169, 250, 169, 130, "#fbbf24") + _arrow(169, 250, 169, 370, "#fbbf24") + _arrow(169, 250, 66, 250, "#38bdf8") + _arrow(169, 250, 272, 250, "#38bdf8"))
+    p.append('<text x="169" y="120" fill="#fbbf24" font-size="12" font-weight="700" text-anchor="middle">AUTONOMY</text><text x="169" y="390" fill="#fbbf24" font-size="12" font-weight="700" text-anchor="middle">CONTROL</text>')
+    p.append('<text x="62" y="238" fill="#38bdf8" font-size="12" font-weight="700" text-anchor="middle">HOSTILITY</text><text x="274" y="238" fill="#38bdf8" font-size="12" font-weight="700" text-anchor="middle">LOVE</text>')
+    p.append(_lines(240, 164, ["Friendly,", "cooperative", "child"], 10.5, 14, "#34d399", "middle"))
+    p.append(_lines(169, 420, ["Autonomy with affection gives", "the friendly, cooperative child (TOP p151)"], 10, 14, "#94a3b8", "middle"))
+    p.append(_panel(330, 50, 466, 400, "BAYLEY AND SCHAEFER: MOTHER TO CHILD"))
+    rows = [("Overprotective", "Submissive, shy, anxious", "#fbbf24"), ("Overindulgent", "Aggressive, spoilt, tantrums", "#fb7185"), ("Under affectionate", "Well behaved, cries easily", "#38bdf8"),
+            ("Rejecting", "Aggressive, overactive, disobedient", "#f43f5e"), ("Authoritarian", "Evasive and dawdling", "#a78bfa")]
+    for i, (m, c, col) in enumerate(rows):
+        y = 92 + i * 66
+        p.append(_box(346, y, 160, 46, col, [(m, col, True)], 12))
+        p.append(_arrow(508, y + 23, 548, y + 23, col))
+        p.append(_box(550, y, 232, 46, col, [(c, "#e2e8f0", False)], 11))
+    p.append('<text x="563" y="436" fill="#94a3b8" font-size="10.5" text-anchor="middle">Mother\'s presence helps at 42 to 49 months (Frankl, TPD p220)</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch21_frankl():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="FRANKL BEHAVIOUR RATING SCALE, 1962 (TPD p220-221; TOP p146)")]
+    r = [("1", "(- -)", "DEFINITELY NEGATIVE", ["Refuses treatment", "Cries forcefully", "Extreme fear"], "#f43f5e"), ("2", "(-)", "NEGATIVE", ["Reluctant to accept", "Slight negativism", "Timid, whining"], "#fb923c"),
+         ("3", "(+)", "POSITIVE", ["Accepts treatment", "Cautious", "May turn uncooperative"], "#fbbf24"), ("4", "(++)", "DEFINITELY POSITIVE", ["Unique behavior", "Good rapport", "Values prevention"], "#34d399")]
+    for i, (n, sym, name, rows, col) in enumerate(r):
+        x = 26 + i * 194
+        p.append(f'<rect x="{x}" y="56" width="186" height="190" rx="8" fill="#13223e" stroke="{col}" stroke-width="2"/>')
+        p.append(f'<circle cx="{x + 34}" cy="88" r="18" fill="{col}"/><text x="{x + 34}" y="94" fill="#0b1329" font-size="16" font-weight="700" text-anchor="middle">{n}</text>')
+        p.append(f'<text x="{x + 120}" y="96" fill="{col}" font-size="22" font-weight="700" text-anchor="middle">{sym}</text>')
+        p.append(f'<text x="{x + 93}" y="136" fill="{col}" font-size="12" font-weight="700" text-anchor="middle">{name}</text>')
+        p.append(_lines(x + 93, 164, rows, 11, 22, anchor="middle"))
+    p.append(_arrow(200, 272, 620, 272, "#38bdf8"))
+    p.append('<text x="410" y="292" fill="#38bdf8" font-size="11" text-anchor="middle">Wright 1975: symbols added; an arrow to the right records a change during treatment</text>')
+    p.append(_panel(26, 308, 768, 146, "OTHER CLASSIFICATIONS"))
+    p.append(_lines(44, 356, ["Wilson 1933 (TOP): normal or bold; tasteful or timid; hysterical or rebellious; nervous or fearful",
+                              "Lampshire 1970: cooperative, tense cooperative, outwardly apprehensive, fearful, stubborn, hypermotive, handicapped, immature",
+                              "Wright 1975: cooperative; lacking cooperative ability; potentially cooperative (5 subtypes)",
+                              "Pinkham: I emotionally compromised; II shy, introvert; III frightened; IV adverse to authority"], 11, 25))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch21_tsd():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="TELL - SHOW - DO, ADDLESTON 1959 (TPD p223-224; TOP p155)")]
+    b = [("TELL", "#fbbf24", ["Words of the child's level", "Before, during and after", "Soft, firm, confident voice", "Truthful about discomfort"]),
+         ("SHOW", "#38bdf8", ["See, hear, smell, touch", "On self, model or object", "Slowly, nonthreatening", "Do not show the syringe"]),
+         ("DO", "#34d399", ["Without deviating", "Exactly as told and shown", "Same tone of voice", "Only when child is aware"])]
+    for i, (t, col, rows) in enumerate(b):
+        x = 26 + i * 270
+        p.append(f'<rect x="{x}" y="54" width="228" height="176" rx="10" fill="#13223e" stroke="{col}" stroke-width="2.2"/>')
+        p.append(f'<text x="{x + 114}" y="90" fill="{col}" font-size="22" font-weight="700" text-anchor="middle">{t}</text>')
+        p.append(_lines(x + 114, 124, rows, 11.5, 25, anchor="middle"))
+        if i < 2:
+            p.append(_arrow(x + 230, 142, x + 268, 142, "#f43f5e"))
+    p.append(_arrow(60, 256, 760, 256, "#fb7185"))
+    p.append('<text x="410" y="276" fill="#fda4af" font-size="11" text-anchor="middle">Graded from the least fear promoting object to the more fearful; effective above 3 years</text>')
+    p.append(_panel(26, 290, 768, 164, "SECOND LANGUAGE (EUPHEMISMS, TPD p223)"))
+    e = [("Rubber dam", "Raincoat"), ("Steel crown", "Hat for the tooth"), ("Anesthetic", "Sleepy water"), ("X-ray", "Camera"), ("Explorer", "Tooth counter"), ("Matrix", "Fence for filling"), ("Evacuator", "Vacuum cleaner"), ("Handpiece", "Whistling train")]
+    for i, (a, c) in enumerate(e):
+        p.append(_box(40 + (i % 4) * 187, 326 + (i // 4) * 60, 179, 50, "#94a3b8", [(a, "#94a3b8", False), (c, "#fbbf24", True)], 11.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch21_contingency():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CONTINGENCY GRID AND THE LADDER OF DENTAL FEAR (TPD p225-226)")]
+    p.append(_panel(24, 50, 470, 400, "CONTINGENCY MANAGEMENT (SKINNER)"))
+    p.append('<text x="220" y="100" fill="#94a3b8" font-size="11" font-weight="700" text-anchor="middle">PRESENTED</text><text x="396" y="100" fill="#94a3b8" font-size="11" font-weight="700" text-anchor="middle">WITHDRAWN</text>')
+    p.append(_lines(82, 172, ["PLEASANT", "stimulus"], 10.5, 15, "#94a3b8", "middle") + _lines(82, 322, ["UNPLEASANT", "stimulus"], 10.5, 15, "#94a3b8", "middle"))
+    g = [(136, 112, "#34d399", ["Positive", "reinforcement"], "Reward: praise", "INCREASES"), (312, 112, "#fb7185", ["Omission /", "time-out"], "Mother asked out", "DECREASES"),
+         (136, 262, "#f43f5e", ["Punishment", ""], "Voice control, HOME", "DECREASES"), (312, 262, "#38bdf8", ["Negative", "reinforcement"], "Handpiece stopped", "INCREASES")]
+    for x, y, col, t, ex, eff in g:
+        p.append(f'<rect x="{x}" y="{y}" width="168" height="138" rx="8" fill="#13223e" stroke="{col}" stroke-width="2"/>')
+        p.append(_lines(x + 84, y + 32, t, 13, 18, col, "middle"))
+        p.append(f'<text x="{x + 84}" y="{y + 84}" fill="#e2e8f0" font-size="11" text-anchor="middle">{ex}</text><text x="{x + 84}" y="{y + 114}" fill="{col}" font-size="11" font-weight="700" text-anchor="middle">{eff}</text>')
+    p.append('<text x="259" y="430" fill="#94a3b8" font-size="10.5" text-anchor="middle">Reward after, bribe before; social reinforcers are best</text>')
+    p.append(_panel(510, 50, 286, 400, "HOWITT AND STRICKER"))
+    rungs = ["Injection", "Dental environment", "Dental drill", "Rubber dam", "Hand instruments", "Prophylaxis"]
+    cols = ["#be123c", "#f43f5e", "#fb7185", "#fb923c", "#fbbf24", "#34d399"]
+    for i, (r, col) in enumerate(zip(rungs, cols)):
+        y = 92 + i * 52
+        p.append(f'<rect x="{560 + i * 8}" y="{y}" width="{212 - i * 16}" height="38" rx="6" fill="#13223e" stroke="{col}" stroke-width="2"/>')
+        p.append(f'<text x="666" y="{y + 24}" fill="#e2e8f0" font-size="12" font-weight="600" text-anchor="middle">{r}</text>')
+    p.append(_arrow(536, 396, 536, 96, "#f43f5e"))
+    p.append('<text x="653" y="430" fill="#94a3b8" font-size="10.5" text-anchor="middle">Desensitize from the bottom upwards</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch21_hypnosis():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="HYPNOSIS STEPS AND TWO KINDS OF COPING (TPD p227-230; TOP p158)")]
+    st = [("1. Preparation", ["Consent,", "simple explanation"]), ("2. Induction", ["Focus, repeat,", "couple"]), ("3. Deepening", ["3 or 4 inductions", "in sequence"]), ("4. Posthypnotic", ["Suggest calm", "next visit"]), ("5. Alerting", ["Count 1 to 5,", "eyes open at 5"])]
+    for i, (t, rows) in enumerate(st):
+        x = 24 + i * 157
+        p.append(f'<rect x="{x}" y="54" width="136" height="98" rx="8" fill="#13223e" stroke="#f43f5e" stroke-width="1.8"/>')
+        p.append(f'<text x="{x + 68}" y="82" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">{t}</text>')
+        p.append(_lines(x + 68, 108, rows, 10.5, 18, anchor="middle"))
+        if i < 4:
+            p.append(_arrow(x + 137, 103, x + 156, 103, "#fbbf24"))
+    p.append('<text x="410" y="174" fill="#94a3b8" font-size="10.5" text-anchor="middle">Mesmer 1773; hypnodontics - Richardson 1980</text>')
+    p.append('<path d="M200 196 A118 118 0 0 0 200 432 Z" fill="#13223e" stroke="#38bdf8" stroke-width="2"/><path d="M208 196 A118 118 0 0 1 208 432 Z" fill="#1a1433" stroke="#a78bfa" stroke-width="2" stroke-dasharray="6 4"/>')
+    p.append(_lines(146, 282, ["BEHAVIORAL", "Visible", "Questions,", "activity"], 11, 20, "#38bdf8", "middle") + _lines(262, 282, ["COGNITIVE", "Hidden", "Reappraisal,", "reassurance"], 11, 20, "#a78bfa", "middle"))
+    p.append('<text x="204" y="454" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">COPING</text>')
+    p.append(_panel(350, 196, 446, 254, "RELATED TECHNIQUES"))
+    rows = [("Audio distraction", "Headphones: hides sound"), ("Audiovisual distraction", "Hides both sight and sound"), ("Audio analgesia", "White noise, 1959"), ("Biofeedback", "Instrument shows fear signs, 1979"), ("Visual imagery", "Controlled day dreaming"), ("Relaxation", "15 min per day at home"), ("Signal system", "Raise hand when it hurts, 1991"), ("Drawings / poetry", "3-5 years / above 7 years")]
+    for i, (a, b) in enumerate(rows):
+        y = 246 + i * 25
+        p.append(f'<text x="368" y="{y}" fill="#fbbf24" font-size="11.5" font-weight="600">{a}</text><text x="544" y="{y}" fill="#e2e8f0" font-size="11.5">{b}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch21_home():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="HAND OVER MOUTH FLOW AND STABILIZATION AIDS (TPD p230-234; TOP p158-160)")]
+    p.append(_panel(24, 50, 380, 400, "HOME (JORDAN 1920)"))
+    st = [("Healthy, 3-6 years, understands,", "but defiant or hysterical", "#fbbf24"), ("Parents informed,", "consent obtained", "#fbbf24"), ("Hand over mouth,", "AIRWAY FREE", "#f43f5e"), ("Explain expectations", "calmly, close to the ear", "#38bdf8"), ("Cooperates: remove hand,", "compliment and praise", "#34d399")]
+    for i, (a, b, col) in enumerate(st):
+        y = 84 + i * 64
+        p.append(_box(84, y, 260, 46, col, [(a, "#e2e8f0", True), (b, "#e2e8f0", False)], 11))
+        if i < 4:
+            p.append(_arrow(214, y + 46, 214, y + 64, "#94a3b8"))
+    p.append('<path d="M344 363 L374 363 L374 235 L346 235" fill="none" stroke="#fb7185" stroke-width="2" stroke-dasharray="5 4"/><text x="388" y="300" fill="#fb7185" font-size="10" text-anchor="middle" transform="rotate(90 388 300)">repeat if needed</text>')
+    p.append('<text x="214" y="418" fill="#fda4af" font-size="11" text-anchor="middle">Not more than 20-30 seconds</text><text x="214" y="436" fill="#94a3b8" font-size="10.5" text-anchor="middle">HOMAR: nostrils 15 s - to be avoided (Belanger 1993)</text>')
+    p.append(_panel(420, 50, 376, 400, "PROTECTIVE STABILIZATION"))
+    p.append('<circle cx="600" cy="130" r="30" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/><path d="M590 143 Q600 149 610 143" fill="none" stroke="#fb7185" stroke-width="2.5"/>')
+    p.append('<path d="M572 170 Q600 158 628 170 L634 290 Q600 300 566 290 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/><path d="M572 174 L540 262 M628 174 L660 262 M582 294 L576 392 M618 294 L624 392" stroke="#e2e8f0" stroke-width="12" stroke-linecap="round"/><path d="M572 174 L540 262 M628 174 L660 262 M582 294 L576 392 M618 294 L624 392" stroke="#13223e" stroke-width="8" stroke-linecap="round"/>')
+    p.append('<path d="M534 250 L552 256 M648 256 L666 250 M568 366 L586 368 M614 368 L632 366" stroke="#fbbf24" stroke-width="6"/>')
+    p.append(_lines(434, 104, ["HEAD", "Head positioner", "Plastic bowl"], 10.5, 15, "#38bdf8") + _lines(690, 104, ["MOUTH", "Molt prop", "Bite block", "Tongue blade", "Finger guard"], 10.5, 15, "#fb7185"))
+    p.append(_lines(690, 214, ["BODY", "Papoose Board", "Pedi-Wrap", "Triangular sheet", "Beanbag insert", "Safety belt"], 10.5, 15, "#34d399") + _lines(434, 300, ["EXTREMITIES", "Posey straps", "Velcro straps", "Towel and tape"], 10.5, 15, "#fbbf24"))
+    p.append('<path d="M516 116 L568 124 M686 120 L614 144 M686 230 L636 232 M516 296 L538 262" stroke="#94a3b8" stroke-width="1.3"/>')
+    p.append('<text x="608" y="422" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Documented consent; never as punishment</text><text x="608" y="438" fill="#94a3b8" font-size="10.5" text-anchor="middle">or for the convenience of the staff</text></svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "behav_ch21_definitions_word_pictures" in ch_id:
+        return _svg_ch21_word_pictures()
+    if "behav_ch21_factors_dentist_role" in ch_id:
+        return _svg_ch21_factors()
+    if "behav_ch21_maternal_influence" in ch_id:
+        return _svg_ch21_maternal()
+    if "behav_ch21_classification_behaviour" in ch_id:
+        return _svg_ch21_frankl()
+    if "behav_ch21_communication_tsd" in ch_id:
+        return _svg_ch21_tsd()
+    if "behav_ch21_behaviour_modification" in ch_id:
+        return _svg_ch21_contingency()
+    if "behav_ch21_distraction_coping_hypnosis" in ch_id:
+        return _svg_ch21_hypnosis()
+    if "behav_ch21_voice_control_home_restraint" in ch_id:
+        return _svg_ch21_home()
     if "behav_ch20_self_report_scales" in ch_id:
         return _svg_ch20_scales()
     if "behav_ch20_observational_picture_scales" in ch_id:
@@ -1054,6 +1259,38 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "behav_ch21_definitions_word_pictures": {
+        "title": "Reading the Label Before Using the Product",
+        "analogy": "A label tells you what to expect from what is inside. A word picture is the label for an age: it tells you a two-year-old will listen for a few minutes only, while a five-year-old can follow a whole story, so you plan the visit to fit."
+    },
+    "behav_ch21_factors_dentist_role": {
+        "title": "Preparing for a Guest",
+        "analogy": "You cannot change the guest's past or mood, but you can tidy the house, choose the right hour and greet them warmly. The dentist works the same way: control the clinic, the clock and your own conduct, and allow for the rest."
+    },
+    "behav_ch21_maternal_influence": {
+        "title": "The Plant and the Gardener",
+        "analogy": "Too much water, too little water or a cramped pot each make a plant grow differently. The way a mother gives care, freedom or control shapes the child who arrives in the chair, so look at the gardener to understand the plant."
+    },
+    "behav_ch21_classification_behaviour": {
+        "title": "Traffic Signals With an Arrow",
+        "analogy": "Red, amber and green tell a driver what to do now, and an arrow shows where things are heading. The Frankl ratings show the child's behavior today and the arrow records whether it is getting better."
+    },
+    "behav_ch21_communication_tsd": {
+        "title": "Teaching a Child to Swim",
+        "analogy": "A good coach explains the water, lets the child dip a hand, and only then goes in, doing exactly what was promised. Tell-show-do builds trust in the same order."
+    },
+    "behav_ch21_behaviour_modification": {
+        "title": "Climbing Stairs One Step at a Time",
+        "analogy": "Nobody jumps to the top floor. The child climbs from the easy polish to the injection one step at a time, with praise on every landing, and watching another child climb first makes it easier."
+    },
+    "behav_ch21_distraction_coping_hypnosis": {
+        "title": "Watching a Film on a Long Flight",
+        "analogy": "A passenger absorbed in a film hardly notices the bumps. Distraction, imagery and hypnosis fill the child's attention so that less is left for the drill."
+    },
+    "behav_ch21_voice_control_home_restraint": {
+        "title": "The Emergency Brake",
+        "analogy": "The brake under glass is there for rare moments, with rules on who may use it and for how long. Hand over mouth and restraint are the emergency brake of behavior management, never the way to drive."
+    },
     "behav_ch20_self_report_scales": {
         "title": "A Weather Forecast Before the Trip",
         "analogy": "Checking the forecast before a trip tells you whether to pack an umbrella. A two-minute anxiety questionnaire in the waiting room is the forecast for the appointment: a high score means plan a slower, gentler visit before the storm arrives in the chair."
@@ -1177,6 +1414,46 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "behav_ch21_definitions_word_pictures": [
+        {"q": "Attention span at 2, 3, 4 and 5 years?", "a": "1-5, 4-8, 8-12 and 12-28 minutes (TPD p215-216)."},
+        {"q": "Who defined behavior management and when?", "a": "Wright, 1975 (TPD p215; TOP p153)."},
+        {"q": "Who gave the objectives of behavior management?", "a": "Snowder, 1980 (TPD p215)."}
+    ],
+    "behav_ch21_factors_dentist_role": [
+        {"q": "Jenks' six categories (1964)?", "a": "Data gathering and observation, structuring, externalization, empathy and support, flexible authority, education and training (TOP p149)."},
+        {"q": "Effect of an older sibling?", "a": "Little at 3, most noticeable at 4, none at 5 years (TOP p150)."},
+        {"q": "Ideal appointment for a young child?", "a": "Early morning, less than 30 minutes (TOP p148)."}
+    ],
+    "behav_ch21_maternal_influence": [
+        {"q": "Child of an authoritarian mother?", "a": "Evasive and dawdling (TOP p151)."},
+        {"q": "Two axes of the mother-child relationship?", "a": "Autonomy versus control, hostility versus love (TPD p218)."},
+        {"q": "Age helped by the mother's presence?", "a": "42 to 49 months, Frankl (TPD p220)."}
+    ],
+    "behav_ch21_classification_behaviour": [
+        {"q": "Frankl's four ratings?", "a": "Definitely negative, negative, positive, definitely positive - 1962 (TPD p220-221)."},
+        {"q": "Wilson's four types (1933)?", "a": "Normal or bold, tasteful or timid, hysterical or rebellious, nervous or fearful (TOP p146)."},
+        {"q": "What does stoic behavior suggest?", "a": "Physical abuse (TPD p222; TOP p148)."}
+    ],
+    "behav_ch21_communication_tsd": [
+        {"q": "Who gave tell-show-do?", "a": "Addleston, 1959 (TPD p223; TOP p155)."},
+        {"q": "Euphemism for rubber dam and matrix?", "a": "Raincoat; fence for filling (TPD p223)."},
+        {"q": "Who defined reframing?", "a": "Benjamin Peretz, 1999 (TOP p154)."}
+    ],
+    "behav_ch21_behaviour_modification": [
+        {"q": "Howitt and Stricker hierarchy?", "a": "Injection, dental environment, drill, rubber dam, hand instruments, prophylaxis (TPD p225)."},
+        {"q": "Time-out versus negative reinforcement?", "a": "Pleasant stimulus withdrawn versus unpleasant stimulus withdrawn (TPD p226)."},
+        {"q": "Types of models?", "a": "Mastery and coping (TPD p225)."}
+    ],
+    "behav_ch21_distraction_coping_hypnosis": [
+        {"q": "What is audio analgesia?", "a": "White noise - Gardner, Licklider 1959 (TOP p157)."},
+        {"q": "Who first suggested hypnosis?", "a": "Franz A Mesmer, 1773 (TPD p229)."},
+        {"q": "Age for drawings and for poetry?", "a": "3 to 5 years; above 7 years (TPD p229)."}
+    ],
+    "behav_ch21_voice_control_home_restraint": [
+        {"q": "HOME age and duration?", "a": "3-6 years; not more than 20-30 seconds (TOP p159)."},
+        {"q": "HOMAR?", "a": "Nostrils pinched for 15 seconds; Belanger 1993 advised avoiding it (TOP p159)."},
+        {"q": "Active versus passive restraint?", "a": "Without versus with a restraining device (TOP p159)."}
+    ],
     "behav_ch20_self_report_scales": [
         {"q": "DAS scoring bands?", "a": "a-e scored 1-5, total 20; 9-12 moderate, 13-14 high, 15-20 severe or phobia (TPD p208)."},
         {"q": "MDAS range and cut off?", "a": "5-25; 19 or above highly anxious, possibly phobic (Humphris 1995, TPD p210)."},
