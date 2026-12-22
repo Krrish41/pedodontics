@@ -2039,8 +2039,157 @@ def _svg_ch43_papain():
     return "".join(p)
 
 
+def _svg_ch26_fissures():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="FISSURE TYPES (NAGANO 1961) AND FISSURE CARIES (TPD p281-282)")]
+    d = [("V", "34%", "M-30 0 L0 56 L30 0", "Wide top, narrow", "bottom", "#34d399"),
+         ("U", "14%", "M-17 0 V34 Q-17 56 0 56 Q17 56 17 34 V0", "Same width top", "to bottom", "#34d399"),
+         ("I", "19%", "M-4 0 V62 H4 V0", "Extremely", "narrow slit", "#fbbf24"),
+         ("IK", "26%", "M-4 0 V34 Q-22 44 -14 60 Q0 74 14 60 Q22 44 4 34 V0", "Narrow slit, larger", "space at bottom", "#fb923c"),
+         ("Inverted Y", "7%", "M-5 0 V34 L-24 62 L-15 68 L0 46 L15 68 L24 62 L5 34 V0", "Most prone", "to caries", "#f43f5e")]
+    for i, (n, pc, path, a, b, col) in enumerate(d):
+        x = 90 + i * 160
+        p.append(f'<path d="M{x - 68} 168 V112 Q{x - 60} 70 {x - 34} 70 Q{x - 14} 74 {x - 4} 92 H{x + 4} Q{x + 14} 74 {x + 34} 70 Q{x + 60} 70 {x + 68} 112 V168 Z" fill="#e2e8f0"/>')
+        p.append(f'<g transform="translate({x} 84)"><path d="{path}" fill="#0b1329" stroke="{col}" stroke-width="2.5"/></g>')
+        p.append(f'<text x="{x}" y="194" fill="{col}" font-size="14" font-weight="700" text-anchor="middle">{n}: {pc}</text>')
+        p.append(_lines(x, 214, [a, b], 11.5, 17, anchor="middle"))
+    p.append('<text x="410" y="254" fill="#fcd34d" font-size="12.5" text-anchor="middle">V and U: self-cleansing, non-invasive. I and K: caries susceptible, invasive technique (TOP p241)</text>')
+    st = [("1. TWO WALL LESIONS", "At the orifice, on opposing inclines", 0), ("2. UNION AT THE BASE", "Two lesions coalesce", 1), ("3. SPREAD ALONG THE DEJ", "Enamel support lost: cavitation", 2)]
+    for i, (t, c, k) in enumerate(st):
+        x = 20 + i * 266
+        cx = x + 124
+        p.append(_panel(x, 272, 248, 182, t, "#38bdf8"))
+        p.append(f'<rect x="{x + 24}" y="312" width="200" height="82" fill="#e2e8f0"/><rect x="{x + 24}" y="394" width="200" height="26" fill="#fde68a"/>')
+        if k == 0:
+            p.append(f'<path d="M{cx - 26} 312 L{cx - 4} 312 V350 Z M{cx + 26} 312 L{cx + 4} 312 V350 Z" fill="#92400e"/>')
+        if k >= 1:
+            p.append(f'<path d="M{cx - 18} 312 H{cx + 18} L{cx + 30} 380 Q{cx} 396 {cx - 30} 380 Z" fill="#92400e"/>')
+        if k == 2:
+            p.append(f'<path d="M{cx - 56} 394 Q{cx} 372 {cx + 56} 394 L{cx + 24} 416 H{cx - 24} Z" fill="#78350f"/>')
+        p.append(f'<path d="M{cx - 4} 312 V368 H{cx + 4} V312 Z" fill="#0b1329"/>')
+        if k == 0:
+            p.append(f'<text x="{x + 34}" y="386" fill="#334155" font-size="11">Enamel</text><text x="{x + 34}" y="411" fill="#713f12" font-size="11">Dentin</text>')
+        p.append(f'<text x="{cx}" y="441" fill="#cbd5e1" font-size="11.5" text-anchor="middle">{c}</text>')
+        if i < 2:
+            p.append(_arrow(x + 249, 362, x + 265, 362))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch26_types():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CLASSIFICATION OF PIT AND FISSURE SEALANTS (TPD p282-284)")]
+    p.append(_box(300, 48, 220, 34, "#f43f5e", [("SEALANTS", "#fecdd3", True)], 13))
+    d = [("MONOMER", ["MMA, TEGDM", "BPD, Bis-GMA", "ESPE monomer", "PMU"], "#38bdf8"), ("GENERATION", ["1. UV light", "2. Self cure", "3. Visible light", "4. Fluoride releasing"], "#a78bfa"),
+         ("FILLER", ["Unfilled: flows,", "abrades", "Filled: resists wear,", "adjust occlusion"], "#fbbf24"), ("COLOR", ["Clear: Helioseal", "Opaque: Delton", "Colored: Clinpro", "(pink on setting)"], "#f472b6"), ("CURING", ["Auto-", "polymerizing", "Light cure"], "#34d399")]
+    p.append('<path d="M410 82 V98 M92 98 H728" stroke="#94a3b8" stroke-width="2" fill="none"/>')
+    for i, (t, l, col) in enumerate(d):
+        x = 18 + i * 159
+        p.append(_arrow(x + 74, 98, x + 74, 114))
+        p.append(_panel(x, 116, 148, 130, t, col))
+        p.append(_lines(x + 74, 166, l, 12, 21, anchor="middle"))
+    p.append(_panel(18, 262, 392, 192, "RATING AGAINST THE IDEAL (TPD p284)", "#fbbf24"))
+    for i, (n, v, col) in enumerate([("Ideal", 100, "#34d399"), ("Light cured, filled", 75, "#38bdf8"), ("Light cured, unfilled", 62, "#a78bfa"), ("Self cured", 53, "#fb923c")]):
+        y = 304 + i * 36
+        p.append(f'<text x="34" y="{y + 15}" fill="#e2e8f0" font-size="12">{n}</text><rect x="164" y="{y}" width="{v * 1.9:.0f}" height="20" rx="4" fill="{col}"/><text x="{170 + v * 1.9:.0f}" y="{y + 15}" fill="#f8fafc" font-size="12" font-weight="700">{v}%</text>')
+    p.append(_panel(426, 262, 376, 192, "CURRENT PRODUCTS (TPD p290-292)", "#34d399"))
+    for i, (a, b) in enumerate([("Fluoride", "Seal-Rite, FluoroShield, Conceal F"), ("Fluorescing", "Delton Seal-N-Glo, UV pen"), ("Moist bonding", "Embrace WetBond, 12 microns"), ("With ACP", "Aegis, acts at pH 5.9"), ("BPA-free", "UltraSeal XT hydro")]):
+        y = 314 + i * 29
+        p.append(f'<text x="440" y="{y}" fill="#6ee7b7" font-size="12" font-weight="700">{a}</text><text x="540" y="{y}" fill="#e2e8f0" font-size="12">{b}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch26_selection():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="SHOULD THIS FISSURE BE SEALED? (TOP p242-243)")]
+    p.append(_panel(20, 48, 380, 104, "SEAL", "#34d399"))
+    p.append(_lines(210, 96, ["Deep or stained fissures, no softness", "Erupted; can be isolated", "No proximal caries"], 12, 20, anchor="middle"))
+    p.append(_panel(420, 48, 380, 104, "DO NOT SEAL", "#f43f5e"))
+    p.append(_lines(610, 96, ["Caries-free for 4 years or longer", "Tooth cannot be isolated", "Caries on the proximal surface"], 12, 20, anchor="middle"))
+    p.append(_box(250, 170, 320, 34, "#fbbf24", [("Doubt about the occlusal surface", "#fde68a", True)], 13))
+    p.append(_arrow(410, 204, 410, 220))
+    p.append(_box(280, 222, 260, 34, "#38bdf8", [("Bite wing radiograph", "#bae6fd", True)], 13))
+    p.append('<path d="M410 256 V270 M144 270 H676" stroke="#94a3b8" stroke-width="2" fill="none"/>')
+    d = [("No dentin involvement", ["SEAL", "Recall: integrity,", "retention, caries"], "#34d399"), ("Early dentin suspected", ["OPEN WITH SMALL BURS", "Minimal composite", "plus sealant"], "#fbbf24"), ("Extensive caries", ["RESTORE", "Standard dental", "restoration"], "#f43f5e")]
+    for i, (t, l, col) in enumerate(d):
+        x = 20 + i * 266
+        p.append(_arrow(x + 124, 270, x + 124, 286))
+        p.append(_box(x, 288, 248, 34, col, [(t, "#f8fafc", True)], 12.5))
+        p.append(_arrow(x + 124, 322, x + 124, 338))
+        p.append(_box(x, 340, 248, 72, col, [(l[0], "#fcd34d", True), (l[1], "#e2e8f0", False), (l[2], "#e2e8f0", False)], 12.5))
+    p.append(_panel(20, 426, 780, 60, "AGES FOR SEALING (TOP p242)", "#a78bfa"))
+    p.append('<text x="410" y="472" fill="#e2e8f0" font-size="12.5" text-anchor="middle">Primary molars 3-4 years; first permanent molar 6-7 years; second permanent molar and premolars 11-13 years</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch26_etching():
+    p = [_SVG_OPEN.format(w=820, h=510), _TITLE.format(x=410, t="ACID ETCHING AND SEALANT PLACEMENT (TPD p285-289)")]
+    p.append(_panel(20, 48, 390, 262, "ETCHED ENAMEL AND RESIN TAGS", "#38bdf8"))
+    p.append('<rect x="40" y="84" width="200" height="40" fill="#60a5fa"/><text x="140" y="109" fill="#0b1329" font-size="13" font-weight="700" text-anchor="middle">Sealant</text>')
+    p.append('<rect x="40" y="124" width="200" height="166" fill="#e2e8f0"/>')
+    for i in range(8):
+        x = 47 + i * 24.5
+        p.append(f'<path d="M{x:.1f} 122 L{x + 3:.1f} {212 if i % 2 else 194} H{x + 9:.1f} L{x + 12:.1f} 122 Z" fill="#60a5fa"/>')
+    for y, a, b in [(124, "Etched zone", "10 microns"), (158, "Qualitative porous", "20 microns"), (208, "Quantitative porous", "20 microns")]:
+        p.append(f'<path d="M240 {y} H258" stroke="#fcd34d" stroke-width="2"/><text x="262" y="{y + 18}" fill="#fcd34d" font-size="12" font-weight="700">{a}</text><text x="262" y="{y + 34}" fill="#e2e8f0" font-size="12">{b}</text>')
+    p.append('<path d="M240 258 H258" stroke="#fcd34d" stroke-width="2"/><text x="262" y="280" fill="#94a3b8" font-size="12">Sound enamel</text>')
+    p.append(_panel(426, 48, 374, 262, "ETCH PATTERNS (SILVERSTONE 1975)", "#f472b6"))
+    for k, (t, a, b) in enumerate([("Type 1", "Prism centers", "hollowed"), ("Type 2", "Peripheries lost,", "cores project"), ("Type 3", "General", "roughening")]):
+        x = 440 + k * 121
+        p.append(f'<rect x="{x}" y="88" width="106" height="130" rx="6" fill="#cbd5e1"/>')
+        for r in range(4):
+            for c in range(3):
+                cx, cy = x + 20 + c * 33, 106 + r * 31
+                if k == 0:
+                    p.append(f'<circle cx="{cx}" cy="{cy}" r="12" fill="#f8fafc" stroke="#64748b" stroke-width="3"/><circle cx="{cx}" cy="{cy}" r="7" fill="#0f172a"/>')
+                elif k == 1:
+                    p.append(f'<circle cx="{cx}" cy="{cy}" r="14" fill="#0f172a"/><circle cx="{cx}" cy="{cy}" r="9" fill="#f8fafc"/>')
+                else:
+                    p.append(f'<path d="M{cx - 12} {cy + 4} l6 -9 l5 7 l6 -8 l6 9" stroke="#334155" stroke-width="2.5" fill="none"/>')
+        p.append(f'<text x="{x + 53}" y="244" fill="#fbcfe8" font-size="13" font-weight="700" text-anchor="middle">{t}</text>')
+        p.append(_lines(x + 53, 264, [a, b], 11.5, 17, anchor="middle"))
+    st = [("ISOLATE", "Rubber dam or", "cotton rolls"), ("ETCH 37%", "Primary 30 s", "Permanent 20 s"), ("WASH", "30 seconds", "air water spray"), ("DRY", "15 seconds", "frosted white"), ("BOND", "Displaces saliva", "better wetting"), ("SEAL, CURE", "Lower: distal", "to mesial")]
+    for i, (t, a, b) in enumerate(st):
+        x = 20 + i * 132
+        p.append(_box(x, 330, 120, 84, "#34d399", [(t, "#6ee7b7", True), (a, "#e2e8f0", False), (b, "#e2e8f0", False)], 12))
+        if i < 5:
+            p.append(_arrow(x + 120, 372, x + 131, 372))
+    p.append(_panel(20, 430, 780, 66, "SALIVA CONTAMINATION", "#f43f5e"))
+    p.append('<text x="410" y="480" fill="#fecdd3" font-size="13" text-anchor="middle">1 second of saliva gives a layer that resists 30 seconds of rinsing: re-etch for 10 seconds and repeat</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch26_retention():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="COMPLETE SEALANT RETENTION OVER TIME (TPD p289)")]
+    p.append(_panel(20, 48, 500, 372, "COMPLETE RETENTION, PERCENT OF SEALANTS", "#38bdf8"))
+    p.append('<path d="M56 90 V376 H506" stroke="#94a3b8" stroke-width="2" fill="none"/>')
+    for i, (y, v) in enumerate([(1, 92), (2, 85), (3, 71), (5, 67), (7, 66), (10, 53), (20, 28)]):
+        x = 70 + i * 62
+        h = v * 2.7
+        p.append(f'<rect x="{x}" y="{376 - h:.0f}" width="44" height="{h:.0f}" rx="4" fill="#38bdf8"/><text x="{x + 22}" y="{368 - h:.0f}" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="middle">{v}</text><text x="{x + 22}" y="396" fill="#cbd5e1" font-size="12" text-anchor="middle">{y} yr</text>')
+    p.append(_panel(536, 48, 264, 200, "CARIES FREE AT 15 YEARS", "#34d399"))
+    for i, (n, v, col) in enumerate([("Sealed once", 68.8, "#34d399"), ("Unsealed", 17, "#f43f5e")]):
+        y = 98 + i * 66
+        p.append(f'<text x="552" y="{y}" fill="#e2e8f0" font-size="12.5">{n}</text><rect x="552" y="{y + 8}" width="{v * 2.5:.0f}" height="22" rx="4" fill="{col}"/><text x="{560 + v * 2.5:.0f}" y="{y + 24}" fill="#f8fafc" font-size="13" font-weight="700">{v}%</text>')
+    p.append('<text x="668" y="234" fill="#94a3b8" font-size="11.5" text-anchor="middle">Simonsen, permanent molars</text>')
+    p.append(_panel(536, 262, 264, 158, "NUMBERS TO QUOTE", "#fbbf24"))
+    p.append(_lines(668, 310, ["Cost if unsealed: 1.64 times in 10 years", "(TPD p290)", "Fissure caries: 76% less than unsealed", "at 2-3 years (AAPD p5)"], 11.5, 26, anchor="middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "prev_ch26_morphology_fissure_caries_history" in ch_id:
+        return _svg_ch26_fissures()
+    if "prev_ch26_types_properties_products" in ch_id:
+        return _svg_ch26_types()
+    if "prev_ch26_case_selection_sealant_cycle" in ch_id:
+        return _svg_ch26_selection()
+    if "prev_ch26_acid_etching_technique" in ch_id:
+        return _svg_ch26_etching()
+    if "prev_ch26_retention_cost_safety_evidence" in ch_id:
+        return _svg_ch26_retention()
     if "caries_ch43_principle_caridex" in ch_id:
         return _svg_ch43_timeline()
     if "caries_ch43_carisolv" in ch_id:
@@ -2201,6 +2350,26 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "prev_ch26_morphology_fissure_caries_history": {
+        "title": "Cracks in a Pavement",
+        "analogy": "Dirt collects in the cracks of a pavement, not on the flat stone. A brush sweeps the stone but never reaches the bottom of a narrow crack."
+    },
+    "prev_ch26_types_properties_products": {
+        "title": "Choosing a Grout",
+        "analogy": "Runny grout fills narrow gaps but wears; stiff grout lasts but may stand proud and need trimming. Unfilled and filled sealants behave the same way."
+    },
+    "prev_ch26_case_selection_sealant_cycle": {
+        "title": "Paint Before the Rust",
+        "analogy": "Paint protects sound metal and can hold back a speck of rust. Once the rust has eaten through, painting over it is not enough and the part needs repair."
+    },
+    "prev_ch26_acid_etching_technique": {
+        "title": "Roots in Tilled Soil",
+        "analogy": "Etching tills the smooth ground into tiny holes. The resin sends roots into them and locks. A film of saliva is like plastic sheeting over the soil."
+    },
+    "prev_ch26_retention_cost_safety_evidence": {
+        "title": "A Raincoat That Needs Checking",
+        "analogy": "A raincoat protects only where it is whole. Sealants work the same way: check them at every visit and patch the gaps."
+    },
     "caries_ch43_principle_caridex": {
         "title": "Soaking a Burnt Pan",
         "analogy": "Scrubbing a burnt pan scratches it. Soak it first and only the burnt layer lifts off: that is chemomechanical caries removal."
@@ -2516,6 +2685,31 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "prev_ch26_morphology_fissure_caries_history": [
+        {"q": "Define a fissure.", "a": "Deep clefts between adjoining cusps (TPD p280)."},
+        {"q": "Commonest fissure type?", "a": "V type, 34 percent (TPD p281)."},
+        {"q": "First commercial sealant?", "a": "Nuva-Seal, 1971 (TPD p281)."}
+    ],
+    "prev_ch26_types_properties_products": [
+        {"q": "Four generations?", "a": "UV light, self cure, visible light, fluoride releasing (TPD p282-284)."},
+        {"q": "Who gave the requisites of a sealant?", "a": "Brauer, 1978 (TPD p284)."},
+        {"q": "pH at which ACP is released?", "a": "5.9 (TPD p292)."}
+    ],
+    "prev_ch26_case_selection_sealant_cycle": [
+        {"q": "Age for sealing first permanent molars?", "a": "6-7 years (TOP p242)."},
+        {"q": "Which Simonsen group is sealed?", "a": "Group 2, moderate risk (TOP p242)."},
+        {"q": "Longest recall for a high-risk child?", "a": "12 months (TPD p285)."}
+    ],
+    "prev_ch26_acid_etching_technique": [
+        {"q": "Etching time?", "a": "Primary 30 s, permanent 20 s (TPD p287)."},
+        {"q": "Depth of the three etched zones?", "a": "10, 20 and 20 microns (TPD p287)."},
+        {"q": "Saliva touches etched enamel?", "a": "Re-etch for 10 seconds (TPD p288)."}
+    ],
+    "prev_ch26_retention_cost_safety_evidence": [
+        {"q": "Complete retention at 15 years?", "a": "27.6 percent (TPD p289)."},
+        {"q": "Cost ratio of unsealed to sealed?", "a": "1.64 over 10 years (TPD p290)."},
+        {"q": "Reduction in occlusal caries?", "a": "76 percent at 2-3 years (AAPD Guideline p5)."}
+    ],
     "caries_ch43_principle_caridex": [
         {"q": "First chemomechanical agent?", "a": "GK-101 (TPD p533)."},
         {"q": "Caridex is also called?", "a": "GK-101E (TPD p525)."},

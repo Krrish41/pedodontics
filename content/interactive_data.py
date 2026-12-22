@@ -2,6 +2,51 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "prev_ch26_morphology_fissure_caries_history": {
+        "title": "Fissure Type Explorer (TPD p281-282; TOP p241)",
+        "types": [
+            {"name": "V Type", "badge": "34 Percent", "hemodynamics": "Non-invasive", "summary": "Wide at the top, narrowing toward the bottom; self-cleansing."},
+            {"name": "U Type", "badge": "14 Percent", "hemodynamics": "Non-invasive", "summary": "Almost the same width from top to bottom; self-cleansing."},
+            {"name": "I Type", "badge": "19 Percent", "hemodynamics": "Invasive", "summary": "Extremely narrow slit; caries susceptible."},
+            {"name": "IK Type", "badge": "26 Percent", "hemodynamics": "Invasive (K, TOP)", "summary": "Extremely narrow slit with a larger space at the bottom."},
+            {"name": "Inverted Y", "badge": "7 Percent", "hemodynamics": "Most Caries-Prone", "summary": "Slit that divides at the base (TPD p282, p294)."}
+        ]
+    },
+    "prev_ch26_types_properties_products": {
+        "title": "Sealant Generation Explorer (TPD p282-284)",
+        "types": [
+            {"name": "First Generation", "badge": "Ultraviolet Light", "hemodynamics": "Nuva-lite", "summary": "Excessive absorption and incomplete polymerization at depth."},
+            {"name": "Second Generation", "badge": "Self Cure", "hemodynamics": "Concise White", "summary": "Accelerator catalyst system."},
+            {"name": "Third Generation", "badge": "Visible Blue Light", "hemodynamics": "Helioseal", "summary": "Polymerized on demand by blue light."},
+            {"name": "Fourth Generation", "badge": "Fluoride Releasing", "hemodynamics": "Seal right", "summary": "Release peaks by 24 hours, then falls sharply (TPD p291)."}
+        ]
+    },
+    "prev_ch26_case_selection_sealant_cycle": {
+        "title": "Treatment Alternative Explorer (TPD p285)",
+        "types": [
+            {"name": "Observe", "badge": "Self-Cleansing", "hemodynamics": "6-Month Recall", "summary": "Well coalesced, shallow fissures with no explorer wedging."},
+            {"name": "Seal", "badge": "Stained or Wedging", "hemodynamics": "Isolation Needed", "summary": "No interproximal caries; if isolation fails, seal within 1 to 3 months."},
+            {"name": "Preventive Restoration", "badge": "Incipient Caries", "hemodynamics": "Limited Areas", "summary": "Restore isolated pits, then seal the rest."},
+            {"name": "Restore", "badge": "Obvious Caries", "hemodynamics": "Undermined Enamel", "summary": "Composite, amalgam or glass ionomer."}
+        ]
+    },
+    "prev_ch26_acid_etching_technique": {
+        "title": "Etch Pattern Explorer (TPD p287)",
+        "types": [
+            {"name": "Type 1", "badge": "Centers Hollowed", "hemodynamics": "Silverstone 1975", "summary": "Prism centers lost, peripheries relatively intact."},
+            {"name": "Type 2", "badge": "Peripheries Damaged", "hemodynamics": "Silverstone 1975", "summary": "Prism cores project towards the original surface."},
+            {"name": "Type 3", "badge": "Neither Pattern", "hemodynamics": "Silverstone 1975", "summary": "Generalized surface roughening."}
+        ]
+    },
+    "prev_ch26_retention_cost_safety_evidence": {
+        "title": "2016 Sealant Recommendation Explorer (AAPD Guideline p5-8)",
+        "types": [
+            {"name": "Sealant versus None", "badge": "Strong", "hemodynamics": "Moderate Evidence", "summary": "Use sealants on sound and noncavitated molars; 76 percent less caries."},
+            {"name": "Sealant versus Varnish", "badge": "Conditional", "hemodynamics": "Low Evidence", "summary": "Sealants suggested; 73 percent less caries on sound surfaces."},
+            {"name": "Choice of Material", "badge": "Conditional", "hemodynamics": "Very Low Evidence", "summary": "No material proven superior; choose by isolation and retention."},
+            {"name": "Adverse Events", "badge": "None Found", "hemodynamics": "Two Trials", "summary": "Small transient BPA exposure is not shown to place patients at risk."}
+        ]
+    },
     "caries_ch43_carisolv": {
         "title": "Carisolv Hand Instrument Explorer (TPD p528-529)",
         "types": [
@@ -877,6 +922,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch26_frosted",
+        "title": "Frosted White Enamel",
+        "clue": "A first permanent molar under rubber dam was rinsed for 30 seconds and dried for 15. The occlusal surface now looks frosted white.",
+        "diagnosis": "Correctly etched enamel, ready for bonding agent and sealant.",
+        "viva_pearl": "Etch 30 s primary, 20 s permanent; if saliva touches it, re-etch 10 s (TPD p287-288)."
+    },
+    {
+        "id": "spot_ch26_glow",
+        "title": "A Molar That Glows Under a Pen Light",
+        "clue": "At recall a UV pen light makes the fissures of a molar glow blue/white, showing the margins of the material.",
+        "diagnosis": "Fluorescing pit and fissure sealant (Delton Seal-N-Glo).",
+        "viva_pearl": "Verifies margins at placement and retention at recall (TPD p291)."
+    },
+    {
         "id": "spot_ch43_carisolv",
         "title": "The Pink Gel in a Twin Syringe",
         "clue": "A twin syringe gives a pink gel that is left on carious dentin for 30 seconds and scraped with a star-shaped tip.",
@@ -1166,6 +1225,24 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_filled_unfilled_sealant",
+        "title": "Unfilled versus Filled Sealant (TPD p284, p289)",
+        "table": [
+            ["Flow", "Unfilled: better", "Filled: less"],
+            ["Wear", "Unfilled: abrades rapidly", "Filled: resists wear"],
+            ["Occlusion", "Unfilled: small discrepancy tolerated", "Filled: adjustment is a must"]
+        ]
+    },
+    {
+        "id": "comp_etch_primary_permanent",
+        "title": "Etching Primary versus Permanent Teeth (TPD p287)",
+        "table": [
+            ["Etch", "Primary: 30 seconds", "Permanent: 20 seconds"],
+            ["Wash", "Primary: 30 seconds", "Permanent: 30 seconds"],
+            ["Dry", "Primary: 15 seconds", "Permanent: 15 seconds"]
+        ]
+    },
     {
         "id": "comp_caridex_carisolv",
         "title": "Caridex versus Carisolv (TPD p531)",

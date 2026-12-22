@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 26 (Pit and Fissure Sealants); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -32,7 +32,8 @@ CHAPTERS = [
             "Caries diagnosis: visual 25-50%, radiograph 40-65%; DIAGNOdent 655 nm with cut-offs 4, 10, 18; QLF 370 nm; caries meter 600, 250, 15 K = green, yellow, orange, red; DSR above zero = progression (TPD p499-506).",
             "ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD p509-517; AAPD p1-3).",
             "Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD p520-522; TOP p214).",
-            "Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD p525-533)."
+            "Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD p525-533).",
+            "Sealants: Simonsen 1978; Nagano V 34, IK 26, I 19, U 14, inverted Y 7%; Buonocore 1955, Bowen 1965, Nuva-Seal 1971; 37% acid, 30 s primary, 20 s permanent, wash 30, dry 15, re-etch 10; ages 3-4, 6-7, 11-13 (TPD p280-289; TOP p242)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -87,7 +88,10 @@ CHAPTERS = [
             "When is restoration started? (Answer: Once caries is under control [TPD p522].)",
             "Amino acids of Carisolv? (Answer: Glutamic acid, leucine, lysine [TPD p526].)",
             "End point with Carisolv? (Answer: Gel no longer cloudy, surface hard [TPD p530].)",
-            "Source of papain? (Answer: Carica papaya latex [TPD p531].)"
+            "Source of papain? (Answer: Carica papaya latex [TPD p531].)",
+            "Who introduced acid etching? (Answer: Buonocore, 1955 [TPD p281].)",
+            "Etching time, primary and permanent? (Answer: 30 and 20 seconds [TPD p287].)",
+            "Most caries-prone fissure? (Answer: Inverted Y [TPD p294].)"
         ],
         "sections": [
             {
@@ -344,6 +348,25 @@ CHAPTERS = [
 | **Papacarie** | Brazil 2003 | Papain, chloramines, toluidine blue | 30-40 seconds (TPD p532) |
 | **Papain healing** | Mandelbaum | Debridement, granulation, tensile strength | TPD p531 |
 | **Papain antimicrobial** | Pereira | Streptococcus, Lactobacillus | TPD p531 |"""
+            },
+            {
+                "title": "17. Master Matrix: Pit and Fissure Sealants (Chapter 26)",
+                "content": """| Item | Author (year) | Key point | Key numbers |
+| :--- | :--- | :--- | :--- |
+| **Sealant** | Simonsen 1978 | Micromechanically bonded protective layer | TPD p280 |
+| **Fissure types** | Nagano 1961; TOP: 1960, four types | V, U, I, IK, inverted Y | 34, 14, 19, 26, 7 percent |
+| **Acid etching** | Buonocore 1955 | Now 37 percent phosphoric acid | TOP: 85 percent, 30 s |
+| **BIS-GMA** | Bowen 1965 | Base resin of most sealants | - |
+| **Nuva-Seal** | LD Caulk 1971 | First commercial sealant, UV light | - |
+| **Generations** | TPD p282-284 | UV, self, visible, fluoride releasing | - |
+| **Requisites** | Brauer 1978 | Viscosity, working time, cure, adhesion, wear | Ratings 53, 62, 75% |
+| **Case selection** | Simonsen 1983 | Seal Group 2 | 3-4, 6-7, 11-13 years (TOP p242) |
+| **Etch times** | IADR 1991 | Primary, permanent | 30 s, 20 s; wash 30; dry 15 |
+| **Etched zones** | Silverstone | Etched, qualitative, quantitative porous | 10, 20, 20 microns |
+| **Retention** | Simonsen | 15 years, single application | 27.6% complete, 35% partial |
+| **Cost** | Simonsen 1987 | Restoring unsealed surfaces | 1.64 times in 10 years |
+| **Estrogenicity** | Olea 1996 | BPA; no concrete evidence | TPD p290 |
+| **Guideline** | AAPD/ADA 2016 | Seal sound and noncavitated molars | 76 percent less caries |"""
             }
         ]
     }
