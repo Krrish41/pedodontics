@@ -2,6 +2,36 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "resto_ch49_anterior_ssc_preveneered": {
+        "title": "Steel Crown Explorer (TPD p596-600)",
+        "types": [
+            {"name": "Plain Steel", "badge": "Durable", "hemodynamics": "Silver Look", "summary": "Stays until exfoliation."},
+            {"name": "Open Face", "badge": "Maxillary Canine", "hemodynamics": "Composite Window", "summary": "Facial 1 mm, lingual 0.5 mm."},
+            {"name": "Cheng", "badge": "1987", "hemodynamics": "Mesh-Based Composite", "summary": "Can be heat sterilized."},
+            {"name": "Kinder Krowns", "badge": "IncisaLock", "hemodynamics": "Pedo 1 and Pedo 2", "summary": "Bonding plus mechanical retention."},
+            {"name": "Pedo Pearls", "badge": "Aluminum", "hemodynamics": "Either Side", "summary": "Soft, less durable."}
+        ]
+    },
+    "resto_ch49_polycarbonate_strip": {
+        "title": "Resin Crown Explorer (TPD p600-603; TOP p321)",
+        "types": [
+            {"name": "Polycarbonate", "badge": "Thermoplastic", "hemodynamics": "Poor Abrasion Resistance", "summary": "Not in bruxism or deep bite."},
+            {"name": "Reduction", "badge": "0.5 mm", "hemodynamics": "Incisal 1-2 mm", "summary": "Labiolingual figure first."},
+            {"name": "Modified Type", "badge": "Microglass Fibers", "hemodynamics": "Universal Shade", "summary": "Lining changes the shade."},
+            {"name": "Strip Crown", "badge": "Celluloid", "hemodynamics": "Form Removed", "summary": "Composite stays."},
+            {"name": "Strip Timings", "badge": "1 min Etch", "hemodynamics": "15 s Bond", "summary": "Cure 1 minute each side."}
+        ]
+    },
+    "resto_ch49_shell_recent_zirconia": {
+        "title": "New Crown Explorer (TPD p602-604; AAPD Restorative p9)",
+        "types": [
+            {"name": "Shell Crown", "badge": "Indirect", "hemodynamics": "Silicone Positioner", "summary": "Made on a cast."},
+            {"name": "Pedo Jacket", "badge": "Copolyester", "hemodynamics": "Left On", "summary": "One size only."},
+            {"name": "New Millenium", "badge": "Laboratory Composite", "hemodynamics": "Or Zirconia", "summary": "No long-term studies."},
+            {"name": "Artglass", "badge": "75% Filler", "hemodynamics": "55 + 20", "summary": "Wears like enamel."},
+            {"name": "Zirconia", "badge": "1.5-2 mm", "hemodynamics": "Cannot Be Adjusted", "summary": "76% at 3 years."}
+        ]
+    },
     "resto_ch48_ssc_definition_classification": {
         "title": "Crown Type Explorer (TPD p580-581)",
         "types": [
@@ -1502,6 +1532,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch49_strip",
+        "title": "Clear Shell on an Incisor",
+        "clue": "A transparent form with two small holes at its incisal corners is filled with composite and seated on a prepared primary incisor.",
+        "diagnosis": "Strip crown (celluloid form).",
+        "viva_pearl": "The holes let out air and excess resin; the form is stripped off after curing (TPD p603)."
+    },
+    {
+        "id": "spot_ch49_openface",
+        "title": "White Window, Metal Rim",
+        "clue": "A maxillary primary canine shows a composite face with a thin metal border.",
+        "diagnosis": "Facial cut out (open face) stainless steel crown.",
+        "viva_pearl": "Used in maxillary canines where strength matters most (TPD p597)."
+    },
+    {
         "id": "spot_ch48_ledge",
         "title": "Crown That Will Not Seat",
         "clue": "A well sized crown stops short of full seating; a probe catches on a step at the mesial gingival margin.",
@@ -2050,6 +2094,15 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch49_strip_poly",
+        "title": "Strip versus Polycarbonate Crown (TPD p600-603; TOP p321)",
+        "table": [
+            ["Form", "Strip: celluloid, removed", "Polycarbonate: stays"],
+            ["Held by", "Strip: etch and bond", "Polycarbonate: lining and cement"],
+            ["Weak point", "Strip: moisture", "Polycarbonate: abrasion"]
+        ]
+    },
     {
         "id": "comp_ch48_hall",
         "title": "Hall versus Conventional Crown (TPD p581-588)",

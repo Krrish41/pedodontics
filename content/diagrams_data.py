@@ -3528,8 +3528,93 @@ def _svg_ch48_modifications():
 
 
 
+_INC = "M24 8 Q60 -2 96 8 Q108 52 98 92 Q88 116 82 122 H38 Q32 116 22 92 Q12 52 24 8 Z"
+
+
+def _inc_front(x, y, s=1.0, fill="#f8fafc", extra="", stroke="#cbd5e1"):
+    """Original front view of a primary incisor crown, incisal edge up, 120 x 124 units."""
+    return f'<g transform="translate({x},{y}) scale({s})"><path d="{_INC}" fill="{fill}" stroke="{stroke}" stroke-width="2.5"/>{extra}</g>'
+
+
+def _svg_ch49_steel():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="STEEL CROWNS FOR PRIMARY ANTERIOR TEETH (TPD p596-600)")]
+    win = '<path d="M34 20 Q60 12 86 20 Q94 54 86 86 Q60 98 34 86 Q26 54 34 20 Z" fill="#f8fafc" stroke="#475569" stroke-width="2"/>'
+    r = [("PLAIN", "#94a3b8", "", ["Strongest, cheapest", "Silver look"], "#38bdf8"), ("OPEN FACE", "#94a3b8", win, ["Window cut after cementing", "Maxillary canines"], "#fbbf24"), ("PREVENEERED", "#f1f5f9", '<path d="M38 122 H82 L88 114 H32 Z" fill="#94a3b8"/>', ["Facing bonded in factory", "Breaks if crimped"], "#34d399")]
+    for i, (a, f, ex, b, c) in enumerate(r):
+        x = 20 + i * 172
+        p.append(_panel(x, 48, 164, 238, a, c) + _inc_front(x + 28, 90, 0.9, f, ex) + _lines(x + 82, 238, b, 12.5, 20, "#e2e8f0", "middle"))
+    p.append(_panel(536, 48, 264, 238, "REDUCTION, SIDE VIEW", "#f43f5e"))
+    p.append('<path d="M660 88 Q700 130 704 184 Q704 210 690 226 H626 Q612 210 616 184 Q626 130 646 88 Z" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="6,5"/>')
+    p.append('<path d="M658 108 Q682 140 686 184 Q690 210 690 226 H626 Q622 200 626 176 Q636 136 650 108 Z" fill="#fbbf24"/><path d="M652 226 Q650 180 656 156 Q664 180 664 226 Z" fill="#be123c"/>')
+    p.append(_arrow(728, 170, 698, 170, "#7dd3fc") + _lines(732, 158, ["Facial", "1 mm"], 14, 18, "#7dd3fc") + _arrow(592, 170, 620, 170, "#6ee7b7") + _lines(588, 158, ["Lingual", "0.5 mm"], 14, 18, "#6ee7b7", "end"))
+    p.append(_lines(668, 262, ["Feather edge at the gingiva"], 13.5, 18, "#fde68a", "middle"))
+    p.append(_panel(20, 298, 780, 168, "NAMES TO KNOW"))
+    q = [("CHENG", ["1987", "Mesh-based", "composite"]), ("DURA", ["Crimped on", "both sides", "Knife edge"]), ("KINDER KROWNS", ["IncisaLock", "Pedo 1 white", "Pedo 2 natural"]), ("PEDO PEARLS", ["Coated aluminum", "Either side", "Soft"])]
+    for i, (a, b) in enumerate(q):
+        x = 116 + i * 196
+        p.append(f'<rect x="{x - 90}" y="334" width="180" height="118" rx="8" fill="#13223e" stroke="#475569"/>' + _lines(x, 358, [a], 14, 16, "#fde68a", "middle") + _lines(x, 384, b, 14, 21, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch49_strip():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="STRIP CROWN IN SIX FRAMES (TPD p603)")]
+    stump = '<path d="M36 34 Q60 26 84 34 L92 92 Q88 116 82 122 H38 Q32 116 28 92 Z" fill="#fbbf24"/>'
+    vent = '<circle cx="32" cy="16" r="5" fill="#0b1329" stroke="#fb7185" stroke-width="2"/><circle cx="88" cy="16" r="5" fill="#0b1329" stroke="#fb7185" stroke-width="2"/>'
+    form = f'<path d="{_INC}" fill="#7dd3fc" fill-opacity="0.18" stroke="#7dd3fc" stroke-width="3"/>'
+    comp = f'<path d="{_INC}" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>'
+    d = [("1. PREPARE", "Incisal, mesial, distal", f'<path d="{_INC}" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="6,5"/>' + stump),
+         ("2. TRIM AND VENT", "Curved scissors; two holes", form + vent),
+         ("3. FILL", "Composite, hollow center", comp + '<path d="M42 122 Q44 56 60 50 Q76 56 78 122 Z" fill="#0b1329"/>' + form + vent),
+         ("4. ETCH AND BOND", "1 minute; cure bond 15 s", stump + '<path d="M36 34 Q60 26 84 34 L92 92" fill="none" stroke="#a78bfa" stroke-width="6"/><path d="M36 34 L28 92" stroke="#a78bfa" stroke-width="6"/>'),
+         ("5. SEAT AND CURE", "1 minute, labial and palatal", comp + form + vent + '<path d="M128 40 L172 26 V74 Z" fill="#38bdf8" opacity="0.75"/>'),
+         ("6. STRIP AND POLISH", "Probe under the edge", comp + '<path d="M104 116 Q130 92 124 50" fill="none" stroke="#7dd3fc" stroke-width="3"/><path d="M96 120 L150 104" stroke="#cbd5e1" stroke-width="5"/>')]
+    for i, (t, l, g) in enumerate(d):
+        x = 20 + (i % 3) * 263
+        y = 48 + (i // 3) * 198
+        c = ["#38bdf8", "#fbbf24", "#34d399"][i % 3]
+        p.append(_panel(x, y, 254, 190, t, c) + f'<g transform="translate({x + 67},{y + 38})">{g}</g>' + _lines(x + 127, y + 180, [l], 13.5, 16, "#e2e8f0", "middle"))
+    p.append(_lines(410, 462, ["Keep it dry: saliva spoils the bond, blood changes the color. 80 percent retained at 3 years (AAPD p8)."], 14, 16, "#fde68a", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch49_new():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="SHELL CROWNS AND NEWER MATERIALS (TPD p602-604; AAPD p9)")]
+    p.append(_panel(20, 48, 780, 200, "SHELL CROWN: MADE ON A CAST"))
+    cast = '<path d="M-54 60 H54 V38 H-54 Z" fill="#a8a29e"/>'
+    teeth = "".join(f'<path d="M{x} 38 L{x + 4} 6 Q{x + 11} 0 {x + 18} 6 L{x + 22} 38 Z" fill="{{c}}" stroke="#475569"/>' for x in (-48, -23, 2, 27))
+    st = [("1. IMPRESSION", "Excavate, pour cast", cast + teeth.format(c="#d6d3d1")), ("2. BUILD UP", "Composite on cast", cast + teeth.format(c="#f8fafc")), ("3. POSITIONER", "Silicone over shells", cast + teeth.format(c="#f8fafc") + '<path d="M-58 34 V-2 Q0 -22 58 -2 V34 H50 V8 Q0 -8 -50 8 V34 Z" fill="#a78bfa"/>'), ("4. CEMENT", "Seat all in the mouth", '<path d="M-54 60 H54 V38 H-54 Z" fill="#be123c"/>' + teeth.format(c="#f8fafc") + '<path d="M-58 24 V-12 Q0 -32 58 -12 V24 H50 V-2 Q0 -18 -50 -2 V24 Z" fill="#a78bfa" opacity="0.8"/>')]
+    for i, (a, b, g) in enumerate(st):
+        x = 118 + i * 195
+        p.append(f'<g transform="translate({x},122)">{g}</g>' + _lines(x, 210, [a], 14, 16, "#fde68a", "middle") + _lines(x, 230, [b], 13.5, 16, "#e2e8f0", "middle"))
+        if i < 3:
+            p.append(_arrow(x + 72, 150, x + 122, 150))
+    p.append(_panel(20, 258, 385, 208, "ARTGLASS", "#fbbf24"))
+    x = 40.0
+    for w, t, c, tc in ((55, "Microglass 55%", "#38bdf8", "#04131f"), (20, "Silica 20%", "#fbbf24", "#1f1300"), (25, "Matrix", "#64748b", "#ffffff")):
+        ww = w * 3.45
+        p.append(f'<rect x="{x:.1f}" y="298" width="{ww:.1f}" height="36" fill="{c}" stroke="#0b1329" stroke-width="2"/>' + _lines(round(x + ww / 2, 1), 321, [t], 12.5 if w == 20 else 13.5, 16, tc, "middle"))
+        x += ww
+    p.append(_lines(40, 364, ["Cross-linked methacrylate: polymer glass", "Wears like enamel", "Over 50% stronger in flexure than porcelain", "Repaired in the mouth; Vita shades"], 14, 25))
+    p.append(_panel(415, 258, 385, 208, "ZIRCONIA: SURVIVAL", "#34d399"))
+    for i, (a, v) in enumerate((("12 months", 93), ("24 months", 85), ("36 months", 76))):
+        y = 298 + i * 36
+        p.append(_lines(435, y + 18, [a], 14, 16) + f'<rect x="520" y="{y}" width="{v * 2.1:.0f}" height="26" rx="4" fill="#34d399"/>' + _lines(530 + v * 2.1, y + 18, [f"{v}%"], 14, 16, "#6ee7b7"))
+    p.append(_lines(607, 426, ["Reduce 1.5 to 2 mm, feather margin", "The crown cannot be adjusted"], 14, 22, "#fde68a", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "resto_ch49_anterior_ssc_preveneered" in ch_id:
+        return _svg_ch49_steel()
+    if "resto_ch49_polycarbonate_strip" in ch_id:
+        return _svg_ch49_strip()
+    if "resto_ch49_shell_recent_zirconia" in ch_id:
+        return _svg_ch49_new()
     if "resto_ch48_ssc_definition_classification" in ch_id:
         return _svg_ch48_types()
     if "resto_ch48_ssc_indications_evaluation" in ch_id:
@@ -3820,6 +3905,18 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "resto_ch49_anterior_ssc_preveneered": {
+        "title": "Armour with a Painted Front",
+        "analogy": "The steel crown is strong armour. An open face crown has a window cut in the armour and filled in white. A preveneered crown comes painted from the factory, and the paint chips if the armour is bent."
+    },
+    "resto_ch49_polycarbonate_strip": {
+        "title": "Jelly in a Mould",
+        "analogy": "A strip crown is a mould: fill it, let it set and peel the mould away. A polycarbonate crown is a ready cup that is lined, fitted and left in place."
+    },
+    "resto_ch49_shell_recent_zirconia": {
+        "title": "Tailor, Ready-Made and Stone",
+        "analogy": "A shell crown is tailored on a model. A Pedo Jacket is a ready-made coat in one size. Zirconia is stone: it will not bend, so the tooth must be shaped to suit it."
+    },
     "resto_ch48_ssc_definition_classification": {
         "title": "Ready-Made Shoes",
         "analogy": "A stainless steel crown is a shoe from the shelf, not one made to measure. Some come as plain leather that needs all the shaping, some are half finished and some fit almost at once."
@@ -4395,6 +4492,21 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "resto_ch49_anterior_ssc_preveneered": [
+        {"q": "Tooth for a facial cut out crown?", "a": "Maxillary canine (TPD p597)."},
+        {"q": "Facial and lingual reduction?", "a": "1 mm and 0.5 mm (TPD p598)."},
+        {"q": "Year of Cheng crowns?", "a": "1987 (TPD p599)."}
+    ],
+    "resto_ch49_polycarbonate_strip": [
+        {"q": "Form used for strip crowns?", "a": "Celluloid (TPD p601)."},
+        {"q": "Where are vent holes?", "a": "Mesial and distal incisal corners (TPD p603)."},
+        {"q": "Contraindication of polycarbonate crowns?", "a": "Bruxism, deep bite (TPD p600; TOP p321)."}
+    ],
+    "resto_ch49_shell_recent_zirconia": [
+        {"q": "Filler in Artglass?", "a": "75 percent (TPD p604)."},
+        {"q": "Form left on the tooth?", "a": "Pedo Jacket (TPD p604)."},
+        {"q": "Reduction for zirconia?", "a": "1.5 to 2 mm (AAPD Restorative p9)."}
+    ],
     "resto_ch48_ssc_definition_classification": [
         {"q": "Untrimmed crown example?", "a": "Rocky Mountain (TPD p580)."},
         {"q": "Alloy of Ion crowns?", "a": "Inconel 600 (TPD p581)."},
