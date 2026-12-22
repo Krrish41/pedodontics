@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -30,7 +30,8 @@ CHAPTERS = [
             "Caries: Newbrun 1989, Shafer 1993; Keyes and Jordan 1960; Orland 1954; Stephan and Miller 1944, critical pH 5.5, recovery 30-60 min; Miller 1889; Hopewood DMF 1.6 vs 10.7; Vipeholm 436 patients; Turku xylitol (TPD p466-479).",
             "Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD p490-497; TOP p194-202).",
             "Caries diagnosis: visual 25-50%, radiograph 40-65%; DIAGNOdent 655 nm with cut-offs 4, 10, 18; QLF 370 nm; caries meter 600, 250, 15 K = green, yellow, orange, red; DSR above zero = progression (TPD p499-506).",
-            "ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD p509-517; AAPD p1-3)."
+            "ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD p509-517; AAPD p1-3).",
+            "Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD p520-522; TOP p214)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -79,7 +80,10 @@ CHAPTERS = [
             "Why is the explorer condemned? (Answer: Damages early lesions, spreads organisms, false catch [TOP p204].)",
             "Severe ECC under 3 years? (Answer: Any smooth-surface caries [TPD p510].)",
             "Why are lower incisors spared? (Answer: Tongue and saliva [TOP p212].)",
-            "Juice before 1 year? (Answer: None [AAPD p2].)"
+            "Juice before 1 year? (Answer: None [AAPD p2].)",
+            "Rampant caries in numbers? (Answer: More than 5 new lesions in a year [TPD p520].)",
+            "Radiation caries? (Answer: Rampant caries from low saliva after radiotherapy [TPD p521].)",
+            "When is restoration started? (Answer: Once caries is under control [TPD p522].)"
         ],
         "sections": [
             {
@@ -307,6 +311,21 @@ CHAPTERS = [
 | **Supplements** | TPD p517 | By age and water level | 0.25, 0.50, 1.00 mg below 0.3 ppm |
 | **Toothpaste** | AAPD | 1000 ppm twice daily | 0.1 and 0.25 mg F |
 | **Management** | TOP p213 | Three visits | Diet record 1 week; recall 3 months |"""
+            },
+            {
+                "title": "15. Master Matrix: Rampant Caries (Chapter 42)",
+                "content": """| Item | Author (year) | Key point | Key numbers |
+| :--- | :--- | :--- | :--- |
+| **Rampant caries** | Massler 1945 | Sudden, widespread, burrowing, early pulp | More than 5 lesions a year (TPD p520) |
+| **Rampant caries** | Winter 1966 | Acute onset, areas not usually susceptible | TPD p520 |
+| **Nursing caries** | Winter 1966 | Type of rampant caries | Lower incisors spared |
+| **Teenage pattern** | TPD p521 | Buccal, lingual of posteriors; lower incisors | - |
+| **Radiation caries** | TPD p521 | Low salivary flow | - |
+| **Diet** | TPD p521 | Sugar at meals only | 3-day record |
+| **Bottle** | TPD p521 | Dilute, then cup | 2 or 3 weeks |
+| **Brushing** | TPD p521 | Scrub under 8; Bass after 11-12 | 40 seconds; 30 percent |
+| **Fluoride** | TPD p522 | APF, tablets, gel tray, rinse | 1.23 percent x 4; 0.05 percent NaF |
+| **Restoration** | TPD p522 | Composite, strip crown, cermet, steel crown | After control phase |"""
             }
         ]
     }

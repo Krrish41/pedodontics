@@ -57,26 +57,28 @@
 52. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
 53. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
 54. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-55. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-56. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-57. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-58. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-59. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-60. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-61. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-62. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-63. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-64. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-65. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-66. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-67. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-68. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-69. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-70. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-71. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-72. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-73. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-74. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+55. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+56. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+57. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+58. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+59. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+60. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+61. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+62. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+63. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+64. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+65. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+66. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+67. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+68. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+69. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+70. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+71. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+72. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+73. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+74. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+75. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+76. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -9494,6 +9496,304 @@ Draw **three columns** for the visits with their steps and a loop marked recall 
 
 ---
 
+<a id='caries_ch42_definition_clinical_features'></a>
+## Rampant Caries: Definition and Clinical Features
+**Category:** Dental Caries | **Standard:** Long Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Rampant caries: more than 5 new lesions in a year at any age (TPD Reference, p520).
+- Massler 1945: suddenly appearing, widespread, rapidly spreading, burrowing, early pulp involvement, immune teeth affected (TPD p520).
+- Nursing caries is a type of rampant caries (TPD p520; TOP Reference, p214).
+- First lesion: labial surface of maxillary incisors near the gingival margin (TPD p520).
+- Adolescents: buccal and lingual of premolars and molars, proximal and labial of mandibular incisors (TPD p521).
+- Radiation caries follows reduced saliva after head and neck radiotherapy or tumor surgery (TPD p521).
+- Mandibular incisors: spared in nursing caries, affected in rampant caries (TOP p214).
+
+> [!TIP]
+> **Clinical Pearl:** Look at the lower incisors: sound ones point to nursing caries, decayed ones to generalized rampant caries (TOP p214).
+
+> [!NOTE]
+> **Layman's Intuition — A Forest Fire, Not a Campfire:**
+> Ordinary caries is a small campfire in one place. Rampant caries is a forest fire: sudden, everywhere, and burning trees that usually do not catch.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define rampant caries. Give its clinical features and treatment options. (*TPD questionnaire, p524*)
+* **Short Notes (5 Marks each):** (a) Nursing versus rampant caries (*TOP self-assessment, p215*); (b) Clinical appearance of rampant caries; (c) Radiation caries.
+* **Brief Answers (2 Marks each):** (1) Define rampant caries (*TPD p524; TOP p215*); (2) Massler's definition; (3) Winter's definition; (4) Rampant caries in adolescents.
+
+### Definitions (quote word for word)
+> **Rampant caries, Massler (1945):** "Suddenly appearing widespread, rapidly spreading, burrowing type of caries, resulting in early involvement of pulp and affecting those teeth, which are usually regarded as immune to decay." *(TPD Reference, p520)*
+
+> **Rampant caries, Winter et al. (1966):** "Caries of acute onset involving many or all the teeth in areas that are usually not susceptible." *(TPD Reference, p520)* They associated it with rapid destruction of crowns and frequent involvement of the pulp.
+
+> **Rampant caries by number:** "Rampant caries is appearance of more than 5 new lesions in an individual of any age group in a year." *(TPD Reference, p520)*
+
+> **Rampant caries (TOP):** "Acute, widespread caries with early pulpal involvement of teeth which are usually immune to decay." *(TOP Reference, p214)*
+
+
+#### 2. Nursing Caries as a Type of Rampant Caries
+
+* Nursing caries occurs in children and may be attributed to the **bottle feeding habit**; it is a **type of rampant caries** *(TPD Reference, p520)*.
+* Maxillary anterior teeth are affected first, then posteriors; mandibular anteriors are usually spared. Cause: frequent, prolonged contact with a bottle of sweet beverage or milk *(p520)*.
+
+### Terminologies for Nursing Caries *(TPD p520)*
+Nursing caries, Winter (1966); nursing bottle mouth, Kroll (1967); nursing bottle syndrome, Shelton (1977); night bottle syndrome, Dilley (1980); nursing bottle caries, Tsamtsouris (1986; printed 'Tsintaosaurus'); baby bottle tooth decay, Min Kelly (1987); milk bottle syndrome, Ripa (1988). The full table with definitions is in the Chapter 41 topic on ECC definitions.
+
+
+#### 3. Clinical Appearance in the Primary Dentition
+
+| Step *(TPD Reference, p520)* | Appearance |
+| :--- | :--- |
+| **1. Initial** | Whitish decalcification or pitting on the **labial surface of maxillary incisors**, close to the gingival margin, shortly after eruption |
+| **2. Pigmented** | Light yellow; extends **laterally** to proximal surfaces and **downward** to the incisal edge |
+| **Less common start** | Palatal surface, or the incisal edge in extreme cases |
+| **3. Advanced** | Extends around the **circumference**; **pathologic fracture** on minimal trauma |
+| **4. Other teeth** | First primary molars, then second primary molars, eventually canines |
+
+* The pattern follows **eruption order, except the mandibular incisors**: they are near the **submandibular** secretions (TOP p212 says sublingual) and cleansed by the **tongue** during suckling *(p520)*.
+
+### Causes *(TPD p520-521)*
+* Infant falls asleep with a bottle of milk or sugar-containing fluid: **vitamin C syrup, sweetened fruit juice, carbonated drinks**.
+* Prolonged **breastfeeding**; **pacifiers** dipped in honey, sugar or syrup.
+* **Low salivary flow in sleep** and pooling of sweet fluid make a highly cariogenic environment.
+
+
+#### 4. Adolescents and Radiation Caries
+
+### Teenagers *(TPD Reference, p521)*
+* **Cause:** frequent cariogenic snacks and sweet drinks between meals.
+* **Pattern:** **buccal and lingual** caries of premolars and molars; **proximal and labial** caries of **mandibular incisors**.
+
+### Radiation Caries *(p521)*
+Rampant caries in children and adolescents with **greatly reduced salivary flow** from **radiotherapy** for head and neck cancer, or **surgical removal of neoplasm** in the oral cavity.
+
+
+#### 5. Nursing versus Rampant Caries
+
+### Table 5.11 *(TOP Reference, p214; read from page image)*
+| Feature | Nursing caries | Rampant caries |
+| :--- | :--- | :--- |
+| **Nature** | Specific form of rampant caries | Acute, widespread caries with early pulpal involvement of teeth usually immune |
+| **Age** | Infants and toddlers | All ages, including adolescence |
+| **Dentition** | Primary | Primary and permanent |
+| **Features** | Specific pattern: maxillary incisors, then molars. **Mandibular incisors not involved** | Immune surfaces involved, thus **mandibular incisors affected**; rapid new lesions, not just years of neglect |
+| **Etiology** | Improper feeding: bottle before sleep, sweetened pacifiers, prolonged at will breastfeeding | More multifactorial: frequent snacks, sticky refined carbohydrate, decreased salivary flow, genetic background |
+| **Treatment** | Early: topical fluoride and education; maintain teeth till transition | Multiple pulp exposures need pulp therapy; long-term treatment if permanent teeth are involved |
+| **Prevention** | Educate prospective and new mothers | Mass dental health education at all ages |
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* Number to say: **more than 5 new lesions a year** *(TPD p520)*.
+* Massler's words: **sudden, widespread, rapid, burrowing, early pulp, immune teeth** *(TPD p520)*.
+* **Catch question:** is all nursing caries rampant caries? Yes, a type of it; the reverse is not true *(TPD p520)*.
+* **Catch question:** which lower teeth decay in teenage rampant caries? Mandibular incisors, proximal and labial *(TPD p521)*.
+
+
+#### 7. Must-Draw Diagram: Two Patterns
+
+Draw **two charts of upper and lower teeth**: nursing caries with sound lower incisors, and rampant caries with all teeth affected. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Nursing Caries versus Rampant Caries
+
+| Feature | Nursing caries | Rampant caries |
+| --- | --- | --- |
+| Age | Infants and toddlers | All ages |
+| Dentition | Primary | Primary and permanent |
+| Mandibular incisors | Spared | Affected |
+| Main cause | Improper feeding | Multifactorial |
+| Prevention | Educate mothers | Mass education |
+
+
+##### Rampant Caries in Infants versus Adolescents
+
+| Feature | Infants | Adolescents |
+| --- | --- | --- |
+| Cause | Bottle, pacifier, prolonged breastfeeding | Snacks and sweet drinks between meals |
+| First or typical site | Labial of maxillary incisors | Buccal and lingual of posteriors; mandibular incisors |
+| Lower incisors | Spared | Proximal and labial caries |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two tooth charts comparing nursing caries (sound mandibular incisors) with rampant caries (all teeth affected).
+
+
+### High-Yield Viva Voce Pearls
+- Define rampant caries by Massler. (Answer: Suddenly appearing, widespread, rapidly spreading, burrowing caries with early pulp involvement, affecting teeth usually immune [TPD p520].)
+- How many new lesions a year make rampant caries? (Answer: More than 5 [TPD p520].)
+- Winter's definition? (Answer: Caries of acute onset involving many or all teeth in areas usually not susceptible [TPD p520].)
+- Relation of nursing and rampant caries? (Answer: Nursing caries is a type of rampant caries [TPD p520].)
+- Where does the first lesion appear? (Answer: Labial surface of maxillary incisors near the gingival margin [TPD p520].)
+- What color follows the white stage? (Answer: Light yellow [TPD p520].)
+- Order of spread after the incisors? (Answer: First primary molars, second primary molars, canines [TPD p520].)
+- Which glands protect the lower incisors in TPD? (Answer: Submandibular [TPD p520].)
+- Typical rampant caries in teenagers? (Answer: Buccal and lingual of premolars and molars, proximal and labial of mandibular incisors [TPD p521].)
+- What is radiation caries? (Answer: Rampant caries from greatly reduced saliva after radiotherapy or tumor surgery [TPD p521].)
+- Dentition involved in rampant caries? (Answer: Primary and permanent [TOP p214].)
+- Key tooth that separates the two? (Answer: Mandibular incisor [TOP p214].)
+- Etiology of rampant caries in TOP? (Answer: Multifactorial: snacks, sticky refined carbohydrate, low saliva, genetic background [TOP p214].)
+
+
+---
+
+<a id='caries_ch42_treatment_prevention'></a>
+## Rampant Caries: Treatment and Prevention
+**Category:** Dental Caries | **Standard:** Long Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Treatment depends on motivation, extent of decay, age and cooperation (TPD Reference, p521).
+- Control first: provisional restorations, diet, hygiene, fluoride; then comprehensive restoration (TPD p521).
+- Diet record: 3 consecutive days (TPD p521).
+- Stop the night bottle by dilution over 2 or 3 weeks, then a feeding cup (TPD p521).
+- Brushing: circular scrub under 8 years, Bass technique after 11 to 12 years (TPD p521).
+- APF 1.23 percent four times a year at all ages (TPD p522).
+- First dental visit before 12 months of age (TPD p524).
+
+> [!TIP]
+> **Clinical Pearl:** Do not start crowns in an active mouth: stabilize with provisional restorations, diet change and fluoride first, unless pain, abscess, sinus or swelling demands immediate care (TPD p521).
+
+> [!NOTE]
+> **Layman's Intuition — Turn Off the Tap Before Mopping:**
+> Mopping a flooded floor is useless while the tap runs. Control diet, plaque and fluoride first, then restore.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the treatment and prevention of rampant caries. (*TPD questionnaire, p524*)
+* **Short Notes (5 Marks each):** (a) Fluoride regimen for children with rampant caries (*TPD p524*); (b) Dietary management; (c) Age specific prevention.
+* **Brief Answers (2 Marks each):** (1) Weaning from the bottle; (2) Tooth brushing by age; (3) Strip crowns; (4) Provisional restorations; (5) Chewing a fluoride tablet.
+
+
+#### 2. Initial Phase
+
+**Decides the plan:** motivation of patient and parents, extent of decay, age and cooperation; assess in the first few visits *(TPD Reference, p521)*.
+
+| Step *(TPD p521)* | Detail |
+| :--- | :--- |
+| **Emergency** | Immediate treatment for gross caries with **pain, abscess, sinus or facial swelling** |
+| **Stabilize** | Provisional restorations in symptom-free teeth with dentinal caries: less risk of pulpal exposure, better function |
+| **Diet** | Record amount and quantity at and between meals for **3 consecutive days**; include vitamin supplements and oral medicines. Sugar only at **meal times** |
+| **Bottle** | Gradually **dilute with water** and cut added sugar over **2 or 3 weeks**, then replace with a **feeding cup** |
+| **Oral hygiene** | See below |
+| **Fluoride** | Home and professional |
+
+### Tooth Brushing *(TPD p521)*
+* Young adults brush for **less than 40 seconds**, only **30 percent** of it on caries-susceptible surfaces.
+* **Under 8 years:** circular scrub technique, parental supervision. **After 11 to 12 years:** Bass technique.
+
+
+#### 3. Fluoride Regimen
+
+Choice depends on fluoride in drinking water and stage of the dentition *(TPD Reference, p521)*.
+
+### Table 42.1: Water Fluoride 0.3 to 0.7 ppm *(TPD p522; read from page image)*
+| Type | 0-2 years | 2-3 years | 3-13 years | > 13 years |
+| :--- | :--- | :--- | :--- | :--- |
+| **Dietary supplement** | Not indicated | **0.25 mg F daily** | **0.5 mg F daily** | Not indicated |
+| **Operator-applied** | APF solution or gel **1.23% F, four times a year** | Same | Same | Same |
+| **Self-applied** | Not indicated | Not indicated | Gel-tray daily for about **4 weeks**, then daily rinse (**0.05% NaF**) | Same as 3-13 |
+| **Dentifrice** | Fluoride dentifrice | Same | Same | Same |
+
+* **Tablets:** chew or suck, preferably at **bedtime**: a **topical** effect on erupted teeth, then a **systemic** effect on developing enamel after swallowing *(p522)*. Primary dentition benefits from tablets and a small amount of fluoride toothpaste *(p521-522)*.
+
+
+#### 4. Comprehensive Restorative Phase
+
+Begins once rampant caries is **under control** *(TPD Reference, p522)*.
+
+| Situation *(TPD p522)* | Treatment |
+| :--- | :--- |
+| **White spot, surface intact** | Better hygiene, diet change, **weekly** topical fluoride; restorations may be avoided |
+| **Anterior cavities** | Acid-etched **composite resin** |
+| **Anterior gross destruction** | **Pedo-form strip crowns**: more esthetic, functional and durable |
+| **Alternative** | **Glass-ionomer cement**: adheres to enamel and dentin, releases fluoride; less esthetic |
+| **Posterior teeth** | Composite, **glass-ionomer-silver cermet**, **stainless steel crowns** |
+| **Pulp involvement** | Pulpotomy, pulpectomy or extraction |
+| **After extraction** | Prosthesis for maintenance (of space), function and esthetics |
+
+
+#### 5. Age Specific Prevention
+
+*(TPD Reference, p522; read from page image)*
+
+| Age | Advice | Therapy | Control |
+| :--- | :--- | :--- | :--- |
+| **0-5 years** | Counsel parents on good nursing techniques | Toothpaste; fluoride tablets if water is not fluoridated; professional topical fluoride every 6 months | Hygiene instructions to **parents**; brushing **with** supervision; 6-month recall |
+| **5-12 years** | Counsel parents and patients | Toothpaste; tablets **up to 8 years**; **mouth rinse**; topical fluoride every 6 months | Instructions to **patient**; brushing **without** supervision; **sealants**; 6-month recall |
+| **12 years onward** | Counsel parents and patients | Toothpaste; mouth rinse; topical fluoride every 6 months | Instructions; brushing; **floss**; sealants |
+
+### Team Approach *(TPD p522, p524)*
+**Pediatrician, pediatric dentist, parents and child.** The pediatrician, often the first to see the baby, teaches nursing, diet and hygiene and sends the child for screening **before 12 months**. Reinforce education where prevalence is high.
+
+[NOTE: professional fluoride is every 6 months in this table but four times a year in Table 42.1, which is for children who already have rampant caries.]
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **3-day** diet record, **2-3 week** weaning, **4-week** gel tray *(TPD p521-522)*.
+* APF **1.23 percent, four times a year** *(TPD p522)*.
+* **Catch question:** supplement for a 1-year-old at 0.5 ppm? Not indicated *(TPD p522)*.
+* **Catch question:** brushing technique at 6 years? Circular scrub, not Bass *(TPD p521)*.
+
+
+#### 7. Must-Draw Diagram: Treatment Ladder
+
+Draw a **flowchart**: assess, emergency or stabilize, control phase (diet, hygiene, fluoride), then restorative choices, then recall. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Strip Crown versus Glass-Ionomer in Anterior Teeth
+
+| Feature | Strip crown (composite) | Glass-ionomer |
+| --- | --- | --- |
+| Use | Gross coronal destruction | Alternative restoration |
+| Esthetics | Better | Less pleasing |
+| Special benefit | Functional and durable | Adheres and releases fluoride |
+
+
+##### Prevention at 0-5 versus 5-12 Years
+
+| Feature | 0-5 years | 5-12 years |
+| --- | --- | --- |
+| Counsel | Parents | Parents and patients |
+| Brushing | With parental supervision | Without parental supervision |
+| Mouth rinse | No | Yes |
+| Sealants | Not listed | Yes |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Flowchart of rampant caries care: assessment, emergency or stabilization, control phase, restorative phase by severity, recall.
+
+
+### High-Yield Viva Voce Pearls
+- What decides the treatment of rampant caries? (Answer: Motivation, extent of decay, age and cooperation [TPD p521].)
+- Why place provisional restorations? (Answer: To reduce risk of pulpal exposure and improve function [TPD p521].)
+- How long is the diet record? (Answer: 3 consecutive days [TPD p521].)
+- How is the bottle stopped? (Answer: Dilute with water and reduce sugar over 2 or 3 weeks, then use a feeding cup [TPD p521].)
+- Brushing technique below 8 years? (Answer: Circular scrub with parental supervision [TPD p521].)
+- When is the Bass technique taught? (Answer: After 11 to 12 years [TPD p521].)
+- Strength and frequency of APF? (Answer: 1.23 percent F, four times a year [TPD p522].)
+- Supplement at 2-3 years with 0.3-0.7 ppm water? (Answer: 0.25 mg F daily [TPD p522].)
+- Self-applied fluoride at 3-13 years? (Answer: Gel-tray daily for about 4 weeks, then 0.05 percent NaF rinse [TPD p522].)
+- Why chew the fluoride tablet at bedtime? (Answer: Topical effect on erupted teeth, then systemic effect on developing enamel [TPD p522].)
+- Crown for grossly decayed anteriors? (Answer: Pedo-form strip crown [TPD p522].)
+- Up to what age are tablets given? (Answer: 8 years, where water is not fluoridated [TPD p522].)
+- By what age should the first dental visit be? (Answer: Before 12 months [TPD p524].)
+- Who is in the team? (Answer: Pediatrician, pediatric dentist, parents and child [TPD p524].)
+
+
+---
+
 <a id='pulp_ch54_indirect_pulp_capping'></a>
 ## Indirect Pulp Capping (Indirect Pulp Therapy)
 **Category:** Pulp Therapy | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
@@ -14326,6 +14626,7 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 - Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD p490-497; TOP p194-202).
 - Caries diagnosis: visual 25-50%, radiograph 40-65%; DIAGNOdent 655 nm with cut-offs 4, 10, 18; QLF 370 nm; caries meter 600, 250, 15 K = green, yellow, orange, red; DSR above zero = progression (TPD p499-506).
 - ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD p509-517; AAPD p1-3).
+- Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD p520-522; TOP p214).
 
 > [!TIP]
 > **Clinical Pearl:** Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.
@@ -14572,6 +14873,22 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 | **Management** | TOP p213 | Three visits | Diet record 1 week; recall 3 months |
 
 
+#### 15. Master Matrix: Rampant Caries (Chapter 42)
+
+| Item | Author (year) | Key point | Key numbers |
+| :--- | :--- | :--- | :--- |
+| **Rampant caries** | Massler 1945 | Sudden, widespread, burrowing, early pulp | More than 5 lesions a year (TPD p520) |
+| **Rampant caries** | Winter 1966 | Acute onset, areas not usually susceptible | TPD p520 |
+| **Nursing caries** | Winter 1966 | Type of rampant caries | Lower incisors spared |
+| **Teenage pattern** | TPD p521 | Buccal, lingual of posteriors; lower incisors | - |
+| **Radiation caries** | TPD p521 | Low salivary flow | - |
+| **Diet** | TPD p521 | Sugar at meals only | 3-day record |
+| **Bottle** | TPD p521 | Dilute, then cup | 2 or 3 weeks |
+| **Brushing** | TPD p521 | Scrub under 8; Bass after 11-12 | 40 seconds; 30 percent |
+| **Fluoride** | TPD p522 | APF, tablets, gel tray, rinse | 1.23 percent x 4; 0.05 percent NaF |
+| **Restoration** | TPD p522 | Composite, strip crown, cermet, steel crown | After control phase |
+
+
 ### High-Yield Viva Voce Pearls
 - Who gave the objectives of IPC? (Answer: Eidelman, 1965 [TPD p639].)
 - Who described histological changes after pulp capping? (Answer: Glass and Zander, 1949 [TPD p642].)
@@ -14619,6 +14936,9 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 - Severe ECC under 3 years? (Answer: Any smooth-surface caries [TPD p510].)
 - Why are lower incisors spared? (Answer: Tongue and saliva [TOP p212].)
 - Juice before 1 year? (Answer: None [AAPD p2].)
+- Rampant caries in numbers? (Answer: More than 5 new lesions in a year [TPD p520].)
+- Radiation caries? (Answer: Rampant caries from low saliva after radiotherapy [TPD p521].)
+- When is restoration started? (Answer: Once caries is under control [TPD p522].)
 
 
 ---

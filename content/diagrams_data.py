@@ -1918,8 +1918,55 @@ def _svg_ch41_visits():
     return "".join(p)
 
 
+def _svg_ch42_patterns():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="NURSING CARIES VERSUS RAMPANT CARIES (TOP p214; TPD p520-521)")]
+    names = ["E", "D", "C", "B", "A", "A", "B", "C", "D", "E"]
+    def chart(x0, bad_u, bad_l, title, col, notes):
+        s = _panel(x0, 52, 386, 380, title, col)
+        for r, bad in ((0, bad_u), (1, bad_l)):
+            for i, n in enumerate(names):
+                x = x0 + 18 + i * 35.4
+                w = 32
+                y = 112 if r == 0 else 192
+                hit = n in bad
+                s += f'<rect x="{x:.1f}" y="{y}" width="{w}" height="52" rx="{12 if n in "ED" else 9}" fill="{"#92400e" if hit else "#f8fafc"}" stroke="#64748b"/>'
+                s += f'<text x="{x + w / 2:.1f}" y="{y + 31}" fill="{"#fde68a" if hit else "#0b1329"}" font-size="13" font-weight="700" text-anchor="middle">{n}</text>'
+        s += f'<text x="{x0 + 193}" y="104" fill="#94a3b8" font-size="11" text-anchor="middle">Upper</text><text x="{x0 + 193}" y="260" fill="#94a3b8" font-size="11" text-anchor="middle">Lower</text>'
+        return s + _lines(x0 + 193, 290, notes, 12.5, 24, anchor="middle")
+    p.append(chart(16, "ABCDE", "DE", "NURSING CARIES", "#38bdf8", ["Infants and toddlers; primary teeth", "Upper incisors first, then molars", "Lower incisors spared: tongue and saliva", "Cause: improper feeding", "Prevent: educate mothers"]))
+    p.append(chart(418, "ABCDE", "ABCDE", "RAMPANT CARIES", "#f43f5e", ["All ages; primary and permanent teeth", "More than 5 new lesions in a year", "Lower incisors affected", "Cause: multifactorial", "Early pulp involvement"]))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch42_ladder():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="TREATMENT OF RAMPANT CARIES (TPD p521-522)")]
+    B = lambda x, y, w, h, col, t: _box(x, y, w, h, col, [(a, "#e2e8f0" if k else col, k == 0) for k, a in enumerate(t)], 12)
+    p.append(B(230, 48, 360, 46, "#38bdf8", ["ASSESS", "Motivation, extent, age, cooperation"]))
+    p.append(_arrow(320, 94, 200, 122) + _arrow(500, 94, 620, 122))
+    p.append(B(30, 124, 350, 62, "#f43f5e", ["PAIN, ABSCESS, SINUS, SWELLING", "Immediate treatment"]))
+    p.append(B(440, 124, 350, 62, "#fbbf24", ["SYMPTOM-FREE", "Provisional restorations"]))
+    p.append(_arrow(205, 186, 205, 212) + _arrow(615, 186, 615, 212))
+    p.append(_panel(30, 214, 760, 106, "CONTROL PHASE", "#34d399"))
+    for i, (a, b, c) in enumerate([("Diet", "3-day record", "Sugar at meals only"), ("Bottle", "Dilute over 2-3 weeks", "Then feeding cup"), ("Hygiene", "Scrub under 8 years", "Bass after 11-12"), ("Fluoride", "APF 1.23%, 4 a year", "Tablet, tray, paste")]):
+        x = 126 + i * 190
+        p.append(f'<text x="{x}" y="260" fill="#fcd34d" font-size="12.5" font-weight="700" text-anchor="middle">{a}</text>')
+        p.append(_lines(x, 282, [b, c], 12, 20, anchor="middle"))
+    p.append(_arrow(410, 320, 410, 342))
+    for i, t in enumerate([("WHITE SPOT", "Fluoride weekly,", "no restoration"), ("ANTERIOR", "Composite or", "strip crown"), ("POSTERIOR", "Cermet, composite,", "steel crown"), ("PULP", "Pulpotomy, pulpectomy,", "extraction, prosthesis")]):
+        p.append(B(30 + i * 193, 344, 180, 76, "#c4b5fd", t))
+    p.append(_arrow(410, 420, 410, 442))
+    p.append(B(230, 444, 360, 40, "#38bdf8", ["RECALL EVERY 6 MONTHS"]))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "caries_ch42_definition_clinical_features" in ch_id:
+        return _svg_ch42_patterns()
+    if "caries_ch42_treatment_prevention" in ch_id:
+        return _svg_ch42_ladder()
     if "caries_ch41_definition_classification_stages" in ch_id:
         return _svg_ch41_stages()
     if "caries_ch41_primary_risk_factors" in ch_id:
@@ -2070,6 +2117,14 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "caries_ch42_definition_clinical_features": {
+        "title": "A Forest Fire, Not a Campfire",
+        "analogy": "Ordinary caries is a small campfire in one place. Rampant caries is a forest fire: sudden, everywhere, and burning trees that usually do not catch."
+    },
+    "caries_ch42_treatment_prevention": {
+        "title": "Turn Off the Tap Before Mopping",
+        "analogy": "Mopping a flooded floor is useless while the tap runs. Control diet, plaque and fluoride first, then restore."
+    },
     "caries_ch41_definition_classification_stages": {
         "title": "An Apple Left on the Shelf",
         "analogy": "First a dull patch, then a brown spot, then a soft hole, and at last it breaks in your hand. ECC goes through the same four steps."
@@ -2365,6 +2420,16 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "caries_ch42_definition_clinical_features": [
+        {"q": "New lesions per year in rampant caries?", "a": "More than 5 (TPD p520)."},
+        {"q": "Who defined it in 1945?", "a": "Massler (TPD p520)."},
+        {"q": "Lower incisors in rampant caries?", "a": "Affected (TOP p214)."}
+    ],
+    "caries_ch42_treatment_prevention": [
+        {"q": "Diet record length?", "a": "3 consecutive days (TPD p521)."},
+        {"q": "APF schedule?", "a": "1.23 percent F, four times a year (TPD p522)."},
+        {"q": "Weaning period for the bottle?", "a": "2 or 3 weeks (TPD p521)."}
+    ],
     "caries_ch41_definition_classification_stages": [
         {"q": "Age limit in the AAPD definition of ECC?", "a": "71 months or younger (TPD p510)."},
         {"q": "Which type spares lower incisors?", "a": "Type II (TPD p509)."},

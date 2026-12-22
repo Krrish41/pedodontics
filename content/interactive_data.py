@@ -2,6 +2,35 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "caries_ch42_treatment_prevention": {
+        "title": "Fluoride by Age in Rampant Caries (TPD p522)",
+        "types": [
+            {
+                "name": "0-2 years",
+                "badge": "No Supplement",
+                "hemodynamics": "APF 1.23% x 4 a Year",
+                "summary": "Fluoride dentifrice; no self-applied gel."
+            },
+            {
+                "name": "2-3 years",
+                "badge": "0.25 mg F Daily",
+                "hemodynamics": "APF 1.23% x 4 a Year",
+                "summary": "Fluoride dentifrice; no self-applied gel."
+            },
+            {
+                "name": "3-13 years",
+                "badge": "0.5 mg F Daily",
+                "hemodynamics": "APF 1.23% x 4 a Year",
+                "summary": "Gel-tray daily for about 4 weeks, then 0.05 percent NaF rinse; dentifrice."
+            },
+            {
+                "name": ">13 years",
+                "badge": "No Supplement",
+                "hemodynamics": "APF 1.23% x 4 a Year",
+                "summary": "Gel-tray daily for about 4 weeks, then 0.05 percent NaF rinse; dentifrice."
+            }
+        ]
+    },
     "caries_ch41_definition_classification_stages": {
         "title": "Stages of ECC Explorer (TPD p510)",
         "types": [
@@ -784,6 +813,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch42_teen",
+        "title": "Lower Front Teeth Decaying in a Teenager",
+        "clue": "A 15-year-old who sips sweet drinks all day has eight new cavities this year, including the proximal surfaces of the lower incisors.",
+        "diagnosis": "Rampant caries.",
+        "viva_pearl": "More than 5 new lesions in a year, with teeth usually immune affected (TPD p520-521)."
+    },
+    {
+        "id": "spot_ch42_radiation",
+        "title": "New Cavities After Neck Radiotherapy",
+        "clue": "A boy treated with radiotherapy for a head and neck tumor has a dry mouth and many new lesions.",
+        "diagnosis": "Radiation caries.",
+        "viva_pearl": "A specific form of rampant caries from greatly reduced salivary flow (TPD p521)."
+    },
+    {
         "id": "spot_ch41_ecc",
         "title": "Brown Upper Teeth, Clean Lower Teeth",
         "clue": "A 20-month-old who sleeps with a sweet bottle has brown cervical lesions on all maxillary incisors; the lower incisors are sound.",
@@ -1045,6 +1088,43 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_nursing_rampant",
+        "title": "Nursing versus Rampant Caries (TOP p214)",
+        "table": [
+            [
+                "Age",
+                "Nursing: infants and toddlers",
+                "Rampant: all ages"
+            ],
+            [
+                "Lower incisors",
+                "Nursing: not involved",
+                "Rampant: affected"
+            ],
+            [
+                "Cause",
+                "Nursing: improper feeding",
+                "Rampant: multifactorial"
+            ]
+        ]
+    },
+    {
+        "id": "comp_scrub_bass",
+        "title": "Circular Scrub versus Bass Technique (TPD p521)",
+        "table": [
+            [
+                "Age",
+                "Scrub: under 8 years",
+                "Bass: after 11 to 12 years"
+            ],
+            [
+                "Supervision",
+                "Scrub: parent supervises",
+                "Bass: child manages"
+            ]
+        ]
+    },
     {
         "id": "comp_ecc_type2_3",
         "title": "Type II versus Type III ECC (TPD p509; TOP p210)",
