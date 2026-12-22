@@ -2,6 +2,70 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "caries_ch43_carisolv": {
+        "title": "Carisolv Hand Instrument Explorer (TPD p528-529)",
+        "types": [
+            {
+                "name": "1",
+                "badge": "Star 3, Flat 0",
+                "hemodynamics": "Extra Bend",
+                "summary": "Crown margins and areas difficult to access."
+            },
+            {
+                "name": "2",
+                "badge": "Multistar, Star 3",
+                "hemodynamics": "Basic Instrument",
+                "summary": "Applies gel and starts caries removal; multistar promotes penetration."
+            },
+            {
+                "name": "3",
+                "badge": "Star 2, Star 1",
+                "hemodynamics": "Small Cavities",
+                "summary": "Root caries and deciduous teeth."
+            },
+            {
+                "name": "4",
+                "badge": "Flat 3, Flat 2",
+                "hemodynamics": "Near the Pulp",
+                "summary": "Removes softened dentin close to the pulp."
+            },
+            {
+                "name": "5",
+                "badge": "Flat 1, Flat 0",
+                "hemodynamics": "DEJ",
+                "summary": "Caries at the dentino-enamel junction."
+            }
+        ]
+    },
+    "caries_ch43_principle_caridex": {
+        "title": "Chemomechanical Agent Explorer (TPD p525-531)",
+        "types": [
+            {
+                "name": "GK-101",
+                "badge": "N-monochloroglycine",
+                "hemodynamics": "First Agent",
+                "summary": "More effective than hypochlorite alone but very slow."
+            },
+            {
+                "name": "Caridex",
+                "badge": "Aminobutyric Acid",
+                "hemodynamics": "30-45 Minutes | 100-500 mL",
+                "summary": "Heated liquid with pump; FDA 1984; bulky and expensive."
+            },
+            {
+                "name": "Carisolv",
+                "badge": "Three Amino Acids",
+                "hemodynamics": "5-15 Minutes | 0.2-1.0 mL",
+                "summary": "Gel with 0.5 percent NaOCl; Sweden 1998."
+            },
+            {
+                "name": "Papacarie",
+                "badge": "Papain",
+                "hemodynamics": "30-40 Second Applications",
+                "summary": "Brazil 2003; toluidine blue; vitreous end point."
+            }
+        ]
+    },
     "caries_ch42_treatment_prevention": {
         "title": "Fluoride by Age in Rampant Caries (TPD p522)",
         "types": [
@@ -813,6 +877,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch43_carisolv",
+        "title": "The Pink Gel in a Twin Syringe",
+        "clue": "A twin syringe gives a pink gel that is left on carious dentin for 30 seconds and scraped with a star-shaped tip.",
+        "diagnosis": "Carisolv chemomechanical caries removal.",
+        "viva_pearl": "0.5 percent NaOCl with glutamic acid, leucine and lysine; stop when gel no longer turns cloudy (TPD p526, p530)."
+    },
+    {
+        "id": "spot_ch43_papain",
+        "title": "The Blue Gel That Bubbles",
+        "clue": "A blue gel placed in a cavity forms bubbles after half a minute. The dentist scrapes with the back of an excavator.",
+        "diagnosis": "Papain gel (Papacarie).",
+        "viva_pearl": "Toluidine blue colors it; the end point is a vitreous cavity (TPD p531-532)."
+    },
+    {
         "id": "spot_ch42_teen",
         "title": "Lower Front Teeth Decaying in a Teenager",
         "clue": "A 15-year-old who sips sweet drinks all day has eight new cavities this year, including the proximal surfaces of the lower incisors.",
@@ -1088,6 +1166,48 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_caridex_carisolv",
+        "title": "Caridex versus Carisolv (TPD p531)",
+        "table": [
+            [
+                "Form",
+                "Caridex: liquid",
+                "Carisolv: gel"
+            ],
+            [
+                "Volume",
+                "Caridex: 100-500 mL",
+                "Carisolv: 0.2-1.0 mL"
+            ],
+            [
+                "Time",
+                "Caridex: 30-45 minutes",
+                "Carisolv: 5-15 minutes"
+            ]
+        ]
+    },
+    {
+        "id": "comp_carisolv_papain",
+        "title": "Carisolv versus Papain Gel (TPD p526-532)",
+        "table": [
+            [
+                "Active agent",
+                "Carisolv: chlorinated amino acids",
+                "Papain gel: papain and chloramines"
+            ],
+            [
+                "Color",
+                "Carisolv: red or pink",
+                "Papain gel: toluidine blue"
+            ],
+            [
+                "End point",
+                "Carisolv: gel no longer cloudy",
+                "Papain gel: vitreous cavity"
+            ]
+        ]
+    },
     {
         "id": "comp_nursing_rampant",
         "title": "Nursing versus Rampant Caries (TOP p214)",

@@ -1961,8 +1961,92 @@ def _svg_ch42_ladder():
     return "".join(p)
 
 
+def _svg_ch43_timeline():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="CHEMOMECHANICAL CARIES REMOVAL: EVOLUTION (TPD p525-531)")]
+    p.append('<path d="M40 112 H780" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>')
+    d = [("1975", "NaOCl 5%", ["Habib et al.", "Toxic to", "healthy tissue"], "#94a3b8"), ("Next", "GK-101", ["N-monochloro-", "glycine", "Very slow"], "#fbbf24"), ("1984", "Caridex", ["GK-101E, amino-", "butyric acid", "Heated, bulky"], "#fb923c"), ("1998", "Carisolv", ["Three amino acids", "Gel, no pump", "Needs training"], "#f472b6"), ("2003", "Papacarie", ["Papain enzyme", "Toluidine blue", "Public health"], "#34d399")]
+    for i, (y, n, l, col) in enumerate(d):
+        x = 92 + i * 159
+        p.append(f'<circle cx="{x}" cy="112" r="10" fill="{col}" stroke="#f8fafc" stroke-width="2"/><text x="{x}" y="88" fill="#fcd34d" font-size="13" font-weight="700" text-anchor="middle">{y}</text>')
+        p.append(f'<rect x="{x - 72}" y="138" width="144" height="118" rx="8" fill="#13223e" stroke="{col}" stroke-width="1.6"/><text x="{x}" y="162" fill="{col}" font-size="13.5" font-weight="700" text-anchor="middle">{n}</text>')
+        p.append(_lines(x, 188, l, 12, 22, anchor="middle"))
+    p.append(_panel(20, 274, 780, 148, "HOW CARIDEX SOFTENS CARIOUS DENTIN (TPD p525-526)", "#fb923c"))
+    for i, (a, b) in enumerate([("Degraded collagen", "is chlorinated"), ("Hydroxyproline becomes", "pyrrole-2-carboxylic acid"), ("Altered fibers", "are disrupted"), ("Carious dentin", "is scraped away")]):
+        x = 36 + i * 193
+        p.append(_box(x, 326, 168, 62, "#fb923c", [(a, "#fed7aa", True), (b, "#e2e8f0", False)], 12))
+        if i < 3:
+            p.append(_arrow(x + 169, 357, x + 191, 357))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch43_carisolv():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="CARISOLV: FROM SYRINGE TO CLEAN CAVITY (TPD p526-531)")]
+    def tooth(x, y, st):
+        s = f'<path d="M{x} {y + 20} Q{x + 36} {y - 4} {x + 66} {y + 14} Q{x + 96} {y - 4} {x + 132} {y + 20} Q{x + 142} {y + 76} {x + 124} {y + 112} H{x + 8} Q{x - 10} {y + 76} {x} {y + 20} Z" fill="#e2e8f0"/><path d="M{x + 14} {y + 44} Q{x + 66} {y + 22} {x + 118} {y + 44} Q{x + 122} {y + 84} {x + 112} {y + 112} H{x + 20} Q{x + 10} {y + 84} {x + 14} {y + 44} Z" fill="#fde68a"/>'
+        c = f'M{x + 42} {y + 8} L{x + 90} {y + 8} L{x + 96} {y + 56} Q{x + 66} {y + 84} {x + 36} {y + 56} Z'
+        s += f'<path d="{c}" fill="#0b1329"/>'
+        if st in (0, 1):
+            s += f'<path d="M{x + 38} {y + 42} H{x + 94} L{x + 96} {y + 56} Q{x + 66} {y + 84} {x + 36} {y + 56} Z" fill="#78350f"/>'
+        if st == 0:
+            s += f'<path d="M{x + 41} {y + 18} H{x + 91} L{x + 94} {y + 44} H{x + 38} Z" fill="#f472b6" fill-opacity="0.9"/>'
+        if st == 1:
+            s += f'<path d="M{x + 41} {y + 22} H{x + 91} L{x + 94} {y + 48} H{x + 38} Z" fill="#9d8f99"/><path d="M{x + 112} {y - 34} L{x + 70} {y + 44}" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"/><circle cx="{x + 70}" cy="{y + 46}" r="7" fill="#34d399"/>'
+        return s
+    for k, (t, col) in enumerate([("NaOCl 0.5%", "#e2e8f0"), ("3 amino acids", "#f472b6")]):
+        y = 92 + k * 54
+        p.append(f'<rect x="40" y="{y}" width="96" height="22" rx="4" fill="{col}" stroke="#94a3b8"/><path d="M136 {y + 11} H158" stroke="#94a3b8" stroke-width="4"/><path d="M40 {y + 11} H24 M24 {y + 2} V{y + 20}" stroke="#94a3b8" stroke-width="3"/><text x="88" y="{y + 38}" fill="#e2e8f0" font-size="11.5" text-anchor="middle">{t}</text>')
+    p.append(_arrow(164, 130, 208, 130))
+    for i, st in enumerate([0, 1, 2]):
+        x = 226 + i * 200
+        p.append(tooth(x, 84, st))
+        if i < 2:
+            p.append(_arrow(x + 144, 140, x + 188, 140))
+    for x, t in [(90, "1. MIX"), (292, "2. SOAK, 30 SECONDS"), (492, "3. SCRAPE"), (692, "4. CLEAN AND HARD")]:
+        p.append(f'<text x="{x}" y="228" fill="#fcd34d" font-size="12.5" font-weight="700" text-anchor="middle">{t}</text>')
+    for x, t in [(292, "Gel on carious dentin"), (492, "Cloudy gel: continue"), (692, "Gel stays clear: stop")]:
+        p.append(f'<text x="{x}" y="248" fill="#cbd5e1" font-size="12" text-anchor="middle">{t}</text>')
+    p.append(_panel(20, 266, 380, 218, "MODE OF ACTION (TPD p528)", "#f472b6"))
+    p.append(_lines(210, 314, ["Amino acids bind chlorine: chloramines, pH 11", "Three charges reach the whole collagen fiber", "Chlorine less reactive to healthy tissue", "Degraded collagen has an open structure", "It breaks down; sound collagen resists"], 12, 32, anchor="middle"))
+    p.append(_panel(420, 266, 380, 218, "HAND INSTRUMENTS (TPD p528-529)", "#38bdf8"))
+    for i, (n, a, b) in enumerate([("1", "Star 3, flat 0", "Crown margins"), ("2", "Multistar, star 3", "Basic instrument"), ("3", "Star 2, star 1", "Small cavities"), ("4", "Flat 3, flat 2", "Near the pulp"), ("5", "Flat 1, flat 0", "Dentino-enamel junction")]):
+        y = 316 + i * 33
+        p.append(f'<circle cx="444" cy="{y - 4}" r="11" fill="#38bdf8"/><text x="444" y="{y}" fill="#0b1329" font-size="12" font-weight="700" text-anchor="middle">{n}</text><text x="466" y="{y}" fill="#f8fafc" font-size="12.5">{a}</text><text x="610" y="{y}" fill="#7dd3fc" font-size="12.5">{b}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch43_papain():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="PAPAIN GEL: CLINICAL STEPS (TPD p532)")]
+    st = [("1. PREPARE", ["Radiograph; pumice", "prophylaxis; rinse"], "#38bdf8"), ("2. ISOLATE", ["Isolate the", "target tooth"], "#38bdf8"), ("3. APPLY GEL", ["Work time", "30-40 seconds"], "#60a5fa"),
+          ("4. SCRAPE", ["Back of excavator,", "pendulum; never cut"], "#fbbf24"), ("5. CHECK", ["Glassy cavity:", "caries-free"], "#34d399"), ("6. FINISH", ["Chlorhexidine or water,", "dry, restore"], "#34d399")]
+    for i, (t, l, col) in enumerate(st):
+        x = 20 + (i % 3) * 270
+        y = 52 + (i // 3) * 122
+        p.append(_panel(x, y, 240, 100, t, col))
+        p.append(_lines(x + 120, y + 52, l, 12.5, 22, anchor="middle"))
+        if i % 3 < 2:
+            p.append(_arrow(x + 242, y + 50, x + 268, y + 50))
+    p.append('<path d="M680 152 V163 H140 V172" fill="none" stroke="#94a3b8" stroke-width="2"/><path d="M135 166 L140 174 L145 166 Z" fill="#94a3b8"/>')
+    p.append(_panel(20, 292, 510, 142, "WHAT THE GEL DOES", "#60a5fa"))
+    p.append('<path d="M46 350 H176 V404 Q111 424 46 404 Z" fill="#78350f"/><path d="M46 338 H176 V368 H46 Z" fill="#3b82f6" fill-opacity="0.85"/>')
+    for cx, cy, r in [(66, 356, 5), (88, 348, 4), (108, 360, 6), (132, 350, 4), (154, 358, 5), (98, 334, 4), (142, 332, 5)]:
+        p.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#e0f2fe" stroke-width="1.6"/>')
+    p.append(_lines(196, 348, ["Papain breaks partially degraded collagen", "Helps remove the fibrin mantle of caries", "Oxygen is freed: bubbles, gel turns cloudy"], 12.5, 28, anchor="start"))
+    p.append(_panel(550, 292, 250, 142, "CONTENTS (TPD p531)", "#34d399"))
+    p.append(_lines(675, 340, ["Papain from Carica papaya", "Chloramines", "Toluidine blue", "Salts, thickening vehicle"], 12.5, 24, anchor="middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "caries_ch43_principle_caridex" in ch_id:
+        return _svg_ch43_timeline()
+    if "caries_ch43_carisolv" in ch_id:
+        return _svg_ch43_carisolv()
+    if "caries_ch43_papain_gel" in ch_id:
+        return _svg_ch43_papain()
     if "caries_ch42_definition_clinical_features" in ch_id:
         return _svg_ch42_patterns()
     if "caries_ch42_treatment_prevention" in ch_id:
@@ -2117,6 +2201,18 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "caries_ch43_principle_caridex": {
+        "title": "Soaking a Burnt Pan",
+        "analogy": "Scrubbing a burnt pan scratches it. Soak it first and only the burnt layer lifts off: that is chemomechanical caries removal."
+    },
+    "caries_ch43_carisolv": {
+        "title": "Three Keys for One Lock",
+        "analogy": "Each amino acid carries a different charge, like three keys that together open the whole length of the damaged collagen."
+    },
+    "caries_ch43_papain_gel": {
+        "title": "Raw Papaya and Tough Meat",
+        "analogy": "Cooks rub raw papaya on tough meat to soften it. The same enzyme softens the damaged collagen of carious dentin."
+    },
     "caries_ch42_definition_clinical_features": {
         "title": "A Forest Fire, Not a Campfire",
         "analogy": "Ordinary caries is a small campfire in one place. Rampant caries is a forest fire: sudden, everywhere, and burning trees that usually do not catch."
@@ -2420,6 +2516,21 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "caries_ch43_principle_caridex": [
+        {"q": "First chemomechanical agent?", "a": "GK-101 (TPD p533)."},
+        {"q": "Caridex is also called?", "a": "GK-101E (TPD p525)."},
+        {"q": "FDA approval of Caridex?", "a": "1984 (TPD p525)."}
+    ],
+    "caries_ch43_carisolv": [
+        {"q": "Amino acids of Carisolv?", "a": "Glutamic acid, leucine, lysine (TPD p526)."},
+        {"q": "Waiting time?", "a": "At least 30 seconds (TPD p530)."},
+        {"q": "Volume needed?", "a": "0.2-1.0 mL (TPD p531)."}
+    ],
+    "caries_ch43_papain_gel": [
+        {"q": "Where was Papacarie developed?", "a": "Brazil, 2003 (TPD p531)."},
+        {"q": "Work time of the gel?", "a": "30 to 40 seconds (TPD p532)."},
+        {"q": "Sign that caries is gone?", "a": "Vitreous cavity (TPD p532)."}
+    ],
     "caries_ch42_definition_clinical_features": [
         {"q": "New lesions per year in rampant caries?", "a": "More than 5 (TPD p520)."},
         {"q": "Who defined it in 1945?", "a": "Massler (TPD p520)."},

@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -31,7 +31,8 @@ CHAPTERS = [
             "Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD p490-497; TOP p194-202).",
             "Caries diagnosis: visual 25-50%, radiograph 40-65%; DIAGNOdent 655 nm with cut-offs 4, 10, 18; QLF 370 nm; caries meter 600, 250, 15 K = green, yellow, orange, red; DSR above zero = progression (TPD p499-506).",
             "ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD p509-517; AAPD p1-3).",
-            "Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD p520-522; TOP p214)."
+            "Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD p520-522; TOP p214).",
+            "Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD p525-533)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -83,7 +84,10 @@ CHAPTERS = [
             "Juice before 1 year? (Answer: None [AAPD p2].)",
             "Rampant caries in numbers? (Answer: More than 5 new lesions in a year [TPD p520].)",
             "Radiation caries? (Answer: Rampant caries from low saliva after radiotherapy [TPD p521].)",
-            "When is restoration started? (Answer: Once caries is under control [TPD p522].)"
+            "When is restoration started? (Answer: Once caries is under control [TPD p522].)",
+            "Amino acids of Carisolv? (Answer: Glutamic acid, leucine, lysine [TPD p526].)",
+            "End point with Carisolv? (Answer: Gel no longer cloudy, surface hard [TPD p530].)",
+            "Source of papain? (Answer: Carica papaya latex [TPD p531].)"
         ],
         "sections": [
             {
@@ -326,6 +330,20 @@ CHAPTERS = [
 | **Brushing** | TPD p521 | Scrub under 8; Bass after 11-12 | 40 seconds; 30 percent |
 | **Fluoride** | TPD p522 | APF, tablets, gel tray, rinse | 1.23 percent x 4; 0.05 percent NaF |
 | **Restoration** | TPD p522 | Composite, strip crown, cermet, steel crown | After control phase |"""
+            },
+            {
+                "title": "16. Master Matrix: Chemomechanical Caries Removal (Chapter 43)",
+                "content": """| Item | Author (year) | Key point | Key numbers |
+| :--- | :--- | :--- | :--- |
+| **NaOCl** | Habib 1975 | Toxic to healthy tissue | 5 percent (TPD p525) |
+| **GK-101** | - | N-monochloroglycine; first agent | Very slow |
+| **Caridex** | Habib; FDA 1984 | GK-101E; heated liquid and pump | 1% NaOCl; 100-500 mL; 30-45 min |
+| **Carisolv** | Hedwards, Strid, Ericson, Bornstein 1998 | Glutamic acid, leucine, lysine; chloramines | 0.5% NaOCl; pH 11; 0.2-1.0 mL; 5-15 min |
+| **Carisolv procedure** | TPD p530 | Soak, wait, scrape, no flushing | 30 seconds |
+| **Instruments** | TPD p528-529 | Star, multistar, flat | 1 margins, 2 basic, 3 small, 4 pulp, 5 DEJ |
+| **Papacarie** | Brazil 2003 | Papain, chloramines, toluidine blue | 30-40 seconds (TPD p532) |
+| **Papain healing** | Mandelbaum | Debridement, granulation, tensile strength | TPD p531 |
+| **Papain antimicrobial** | Pereira | Streptococcus, Lactobacillus | TPD p531 |"""
             }
         ]
     }
