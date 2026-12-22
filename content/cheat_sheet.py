@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -45,7 +45,8 @@ CHAPTERS = [
             "Minimal intervention: control, remineralize, minimal surgery, repair; Knight and Hunt 1984, Mount and Hume 1997, 3 sites and sizes 0-4; tunnel 2-2.5 mm below ridge, slot in deciduous teeth, proximal approach radiopaque; laminate etch 15 s; partial excavation 80% vs stepwise 56% (TPD p566-571; TOP p313-320; AAPD Restorative p2-3).",
             "ART: hand instruments alone plus adhesive material; Zimbabwe and Thailand, WHO 1994; eye to tooth 30-35 cm, assistant 10-15 cm higher; liquid on a wet pellet conditions; finger press; no biting for half an hour; life two years, one surface only (TPD p572-577; TOP p314-315).",
             "Stainless steel crowns: 1947 Rocky Mountain, Humphrey 1950, Mink and Bennett; 18-8 steel, Inconel 600; occlusal 1.0-1.5 mm (TPD) or 1.5-2.0 mm (TOP), taper 2-5 or 10 degrees, feather edge; cut 1 mm below scratch line; pliers 114 contour, 417 crimp; two-thirds cement; Hall: separators, GIC, 2-3 min bite (TPD p579-592; TOP p321-332).",
-            "Anterior crowns: open face for maxillary canines, facial 1 mm and lingual 0.5 mm; Cheng 1987; polycarbonate 0.5 mm labiolingual, 1-2 mm incisal, not in bruxism; strip crown etch 1 min, bond 15 s, cure 1 min, vent holes, 80% at 3 years; Artglass 55+20=75% filler; zirconia 1.5-2 mm, 93/85/76% (TPD p596-604; TOP p321; AAPD Restorative p8-9)."
+            "Anterior crowns: open face for maxillary canines, facial 1 mm and lingual 0.5 mm; Cheng 1987; polycarbonate 0.5 mm labiolingual, 1-2 mm incisal, not in bruxism; strip crown etch 1 min, bond 15 s, cure 1 min, vent holes, 80% at 3 years; Artglass 55+20=75% filler; zirconia 1.5-2 mm, 93/85/76% (TPD p596-604; TOP p321; AAPD Restorative p8-9).",
+            "Primary canals: roots complete 16-20 months after eruption; no clear canal entrances; incisor chamber fan-shaped, no apical constriction; mandibular central has a constriction, lateral none; canine longest, curves distally; molar horn 2 mm from surface; horns 3, one per cusp, 4, 5 (TPD p609-614)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -615,6 +616,20 @@ CHAPTERS = [
 | **Pedo Jacket** | Copolyester left on the tooth; one size | TPD p604 |
 | **Artglass** | 75 percent filler: 55 microglass, 20 silica | TPD p604 |
 | **Zirconia** | 2010; reduce 1.5 to 2 mm; 93, 85, 76 percent at 1, 2, 3 years | AAPD Restorative p9 |"""
+            },
+            {
+                "title": "30. Master Matrix: Primary Root Canal Morphology (Chapter 50)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Root completion** | 16 to 20 months after eruption | TPD p609 |
+| **Pulp chamber** | Relatively larger; thin dentin; projecting mesial horns | TPD p609 |
+| **Incisors** | Fan-shaped chamber, oval canal, no clear apical constriction | TPD p609-610 |
+| **Mandibular incisors** | Central has a definite constriction, lateral none | TPD p610-611 |
+| **Canine** | Longest canal, apical third curves distally, tapers evenly | TPD p611 |
+| **Molars** | Horn as little as 2 mm from surface; Eastman burs; furcation near the cementoenamel junction | TPD p611-612 |
+| **Pulp horns** | Maxillary first 3, second one per cusp; mandibular first 4, second 5 | TPD p612-614 |
+| **Canal variation** | Hibbard and Ireland, Barker; lingual with distobuccal in maxillary first | TPD p612 |
+| **Mandibular mesial canals** | First molar: join near apex; second molar: divide near apex | TPD p614 |"""
             }
         ]
     }

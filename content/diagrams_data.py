@@ -3607,8 +3607,52 @@ def _svg_ch49_new():
 
 
 
+def _svg_ch50_anterior():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="PULP CAVITIES OF PRIMARY ANTERIOR TEETH (TPD p609-611)")]
+    tooth = '<path d="M-46 0 Q-50 44 -30 78 Q-26 170 {t} 238 Q30 170 32 78 Q50 44 46 0 Q0 -10 -46 0 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/><path d="M-36 14 Q-38 46 -24 80 Q-20 166 {t} 232 Q24 166 26 80 Q38 46 36 14 Q0 6 -36 14 Z" fill="#d6b97b"/>'
+    canine = '<path d="M-46 24 Q-24 14 0 -14 Q24 14 46 24 Q50 50 32 78 Q32 180 26 262 Q-14 200 -30 78 Q-50 50 -46 24 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/><path d="M-36 32 Q-18 24 0 2 Q18 24 36 32 Q38 52 26 80 Q28 176 24 254 Q-8 196 -24 80 Q-38 52 -36 32 Z" fill="#d6b97b"/>'
+    plain = '<path d="M-26 30 Q-13 24 -9 32 Q0 22 9 32 Q13 24 26 30 Q20 62 14 90 Q12 160 4 232 H-4 Q-12 160 -14 90 Q-20 62 -26 30 Z" fill="#e11d48"/>'
+    waist = '<path d="M-24 30 Q0 22 24 30 Q22 62 5 80 Q13 92 11 120 Q8 180 4 232 H-4 Q-8 180 -11 120 Q-13 92 -5 80 Q-22 62 -24 30 Z" fill="#e11d48"/>'
+    even = '<path d="M-22 30 Q0 22 22 30 Q18 64 12 92 Q10 160 4 232 H-4 Q-10 160 -12 92 Q-18 64 -22 30 Z" fill="#e11d48"/>'
+    can = '<path d="M-20 48 Q-8 36 0 20 Q8 36 20 48 Q18 82 14 110 Q18 180 24 252 Q0 190 -12 110 Q-18 82 -20 48 Z" fill="#e11d48"/>'
+    r = [("MAXILLARY CENTRAL", tooth.format(t=0) + plain, ["Three small projections", "No constriction"], "#38bdf8"),
+         ("MANDIBULAR CENTRAL", tooth.format(t=0) + waist, ["Definite constriction", "at chamber and canal"], "#fbbf24"),
+         ("MANDIBULAR LATERAL", tooth.format(t=0) + even, ["No constriction", "Follows outer form"], "#34d399"),
+         ("CANINE", canine + can, ["Longest canal", "Apex curves distally"], "#a78bfa")]
+    for i, (a, g, b, c) in enumerate(r):
+        x = 20 + i * 197
+        p.append(_panel(x, 48, 189, 352, a, c) + f'<g transform="translate({x + 94},96) scale(0.88)">{g}</g>' + _lines(x + 94, 364, b, 13.5, 20, "#e2e8f0", "middle"))
+    p.append(_lines(410, 428, ["Incisor chamber: fan-shaped from the front, wedge-shaped from the side.", "The canal is oval and wide, with no clear apical constriction."], 14, 24, "#fde68a", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch50_molars():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="PULP OF PRIMARY MOLARS (TPD p611-614)")]
+    p.append(_panel(20, 48, 400, 426, "MANDIBULAR PRIMARY MOLAR IN SECTION"))
+    p.append('<path d="M122 150 Q134 118 166 124 Q190 112 216 126 Q248 112 284 126 Q306 128 312 152 Q320 196 300 222 Q330 300 338 396 Q322 402 314 388 Q288 290 218 256 Q148 290 122 388 Q114 402 98 396 Q106 300 136 222 Q114 196 122 150 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>')
+    p.append('<path d="M134 160 Q146 136 170 142 Q194 132 216 144 Q248 132 282 142 Q298 146 302 164 Q306 196 292 220 Q322 300 332 390 Q290 278 218 244 Q146 278 104 390 Q114 300 144 220 Q128 196 134 160 Z" fill="#d6b97b"/>')
+    p.append('<path d="M156 154 Q166 176 188 182 Q216 170 240 184 Q262 176 276 160 Q282 194 276 218 Q306 300 328 388 Q276 268 246 226 H190 Q160 268 108 388 Q130 300 160 218 Q152 194 156 154 Z" fill="#e11d48"/>')
+    p.append(_arrow(96, 112, 152, 148, "#7dd3fc") + _lines(34, 92, ["Mesial horn: as little", "as 2 mm to surface"], 13.5, 17, "#7dd3fc"))
+    p.append(_arrow(218, 330, 218, 262, "#fbbf24") + _lines(218, 348, ["Low furcation:", "perforation risk"], 13.5, 18, "#fde68a", "middle"))
+    p.append(_lines(220, 430, ["As many horns as cusps. Thin walls.", "Canals irregular, ribbon-like, divergent."], 14, 22, "#e2e8f0", "middle"))
+    p.append(_panel(432, 48, 368, 178, "PULP HORNS AND CANALS", "#38bdf8"))
+    for i, (a, b) in enumerate((("Maxillary first", "3 horns, 3 canals"), ("Maxillary second", "A horn for each cusp"), ("Mandibular first", "4 horns, 3 canals"), ("Mandibular second", "5 horns, 3 canals"))):
+        p.append(_lines(450, 104 + i * 32, [a], 14, 16, "#fde68a") + _lines(610, 104 + i * 32, [b], 14, 16))
+    p.append(_panel(432, 238, 368, 236, "MESIAL CANALS OF MANDIBULAR MOLARS", "#34d399"))
+    p.append('<path d="M500 280 Q492 340 520 372 L522 408 M548 280 Q556 340 528 372 L526 408 M506 332 Q524 340 542 332" fill="none" stroke="#fb7185" stroke-width="7" stroke-linecap="round"/>')
+    p.append('<path d="M690 280 H728 L722 334 Q742 366 738 408 H728 Q728 372 709 346 Q690 372 690 408 H680 Q676 366 696 334 Z" fill="#fb7185"/>')
+    p.append(_lines(524, 434, ["First molar:", "join near apex"], 14, 20, "#e2e8f0", "middle") + _lines(709, 434, ["Second molar:", "divide near apex"], 14, 20, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "pulp_ch50_general_anterior" in ch_id:
+        return _svg_ch50_anterior()
+    if "pulp_ch50_molars" in ch_id:
+        return _svg_ch50_molars()
     if "resto_ch49_anterior_ssc_preveneered" in ch_id:
         return _svg_ch49_steel()
     if "resto_ch49_polycarbonate_strip" in ch_id:
@@ -3905,6 +3949,14 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "pulp_ch50_general_anterior": {
+        "title": "A Big Room with Thin Walls",
+        "analogy": "A primary tooth is a small house with one big room and thin walls. A nail driven into any wall soon reaches the room, just as a small cavity soon reaches the pulp."
+    },
+    "pulp_ch50_molars": {
+        "title": "Streams in a Delta",
+        "analogy": "The canals of a primary molar are not neat pipes. They are flat streams that split and join like a river delta, so a brush in one channel does not clean the others."
+    },
     "resto_ch49_anterior_ssc_preveneered": {
         "title": "Armour with a Painted Front",
         "analogy": "The steel crown is strong armour. An open face crown has a window cut in the armour and filled in white. A preveneered crown comes painted from the factory, and the paint chips if the armour is bent."
@@ -4492,6 +4544,16 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "pulp_ch50_general_anterior": [
+        {"q": "When are primary roots complete?", "a": "16 to 20 months after eruption (TPD p609)."},
+        {"q": "Which mandibular incisor has a constriction?", "a": "Central (TPD p610)."},
+        {"q": "Longest primary canal?", "a": "Canine (TPD p611)."}
+    ],
+    "pulp_ch50_molars": [
+        {"q": "Pulp horns of the mandibular second molar?", "a": "Five (TPD p614)."},
+        {"q": "Horn to surface distance?", "a": "As little as 2 mm (TPD p611)."},
+        {"q": "Why does the furcation perforate?", "a": "It lies close to the cementoenamel junction (TPD p612)."}
+    ],
     "resto_ch49_anterior_ssc_preveneered": [
         {"q": "Tooth for a facial cut out crown?", "a": "Maxillary canine (TPD p597)."},
         {"q": "Facial and lingual reduction?", "a": "1 mm and 0.5 mm (TPD p598)."},

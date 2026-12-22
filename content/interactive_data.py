@@ -2,6 +2,25 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "pulp_ch50_general_anterior": {
+        "title": "Anterior Pulp Explorer (TPD p609-611)",
+        "types": [
+            {"name": "Maxillary Central", "badge": "Three Projections", "hemodynamics": "No Constriction", "summary": "Tapers evenly to the apex."},
+            {"name": "Maxillary Lateral", "badge": "Demarcation", "hemodynamics": "Like the Central", "summary": "Chamber and canal are separate in form."},
+            {"name": "Mandibular Central", "badge": "Constriction", "hemodynamics": "Definite", "summary": "Follows the outer crown."},
+            {"name": "Mandibular Lateral", "badge": "No Constriction", "hemodynamics": "Follows Outer Form", "summary": "Unlike the central."},
+            {"name": "Canine", "badge": "Longest Canal", "hemodynamics": "Distal Curve", "summary": "No border between chamber and canal."}
+        ]
+    },
+    "pulp_ch50_molars": {
+        "title": "Molar Pulp Explorer (TPD p611-614)",
+        "types": [
+            {"name": "Maxillary First", "badge": "3 Horns", "hemodynamics": "3 Canals", "summary": "Apical anastomoses are common."},
+            {"name": "Maxillary Second", "badge": "One Horn per Cusp", "hemodynamics": "Little Branching", "summary": "Mesiobuccal horn is the largest."},
+            {"name": "Mandibular First", "badge": "4 Horns", "hemodynamics": "3 Canals", "summary": "Mesial canals join near the apex."},
+            {"name": "Mandibular Second", "badge": "5 Horns", "hemodynamics": "3 Canals", "summary": "Mesial canals divide near the apex."}
+        ]
+    },
     "resto_ch49_anterior_ssc_preveneered": {
         "title": "Steel Crown Explorer (TPD p596-600)",
         "types": [
@@ -1532,6 +1551,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch50_canine",
+        "title": "Long Curved Canal",
+        "clue": "A section of a primary tooth shows an unbroken tapering pulp cavity, a very long canal and an apical third that bends distally.",
+        "diagnosis": "Deciduous canine.",
+        "viva_pearl": "It has the longest root canal of the deciduous teeth (TPD p611)."
+    },
+    {
+        "id": "spot_ch50_horns",
+        "title": "Five Horns",
+        "clue": "A primary molar section shows five pulp horns, a very large chamber and two mesial canals that part near the apex.",
+        "diagnosis": "Mandibular second deciduous molar.",
+        "viva_pearl": "Its mesiobuccal and mesiolingual horns are the largest and longest (TPD p614)."
+    },
+    {
         "id": "spot_ch49_strip",
         "title": "Clear Shell on an Incisor",
         "clue": "A transparent form with two small holes at its incisal corners is filled with composite and seated on a prepared primary incisor.",
@@ -2094,6 +2127,15 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch50_mesial",
+        "title": "Mesial Canals of Mandibular Primary Molars (TPD p614)",
+        "table": [
+            ["Horns", "First molar: four", "Second molar: five"],
+            ["At the chamber", "First molar: separate or ribbon", "Second molar: confluent ribbon"],
+            ["At the apex", "First molar: join", "Second molar: divide"]
+        ]
+    },
     {
         "id": "comp_ch49_strip_poly",
         "title": "Strip versus Polycarbonate Crown (TPD p600-603; TOP p321)",
