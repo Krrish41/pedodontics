@@ -263,9 +263,45 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "behav_ch20_self_report_scales": {
+        "title": "Self-report Dental Anxiety Scales Explorer (TPD p208-211)",
+        "types": [
+            {
+                "name": "Corah's DAS",
+                "badge": "Most Widely Used",
+                "hemodynamics": "4 Items | Total 20",
+                "summary": "Corah and Pantera 1969; 9-12 moderate, 13-14 high, 15-20 severe; self-administered in 2 minutes."
+            },
+            {
+                "name": "Modified DAS",
+                "badge": "Humphris 1995",
+                "hemodynamics": "5 Items | 5-25 | Cut off 19",
+                "summary": "Fifth question on local anesthetic injection; same five answer options for all items."
+            },
+            {
+                "name": "Kleinknecht's DFS",
+                "badge": "Second Most Used",
+                "hemodynamics": "20 Items | 20-100",
+                "summary": "27 items (1973) reduced to 20 (1984): avoidance, physiological arousal, specific stimuli, overall fear."
+            },
+            {
+                "name": "CFSS-DS",
+                "badge": "Best for Children",
+                "hemodynamics": "15 Items | 15-75 | 38 or more",
+                "summary": "Dental subscale by Cuthbert and Melamed of Scherer and Nakamura's 80-item schedule (1968)."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
+    {
+        "id": "spot_ch20_venham_five",
+        "title": "Loud General Crying, Cannot Listen, Tries to Escape",
+        "clue": "During an examination a child cries loudly regardless of what is done, does not respond to the dentist's words and keeps trying to climb out of the chair.",
+        "diagnosis": "Venham anxiety rating 5 (and behavior rating 5).",
+        "viva_pearl": "Out of contact with the reality of the threat; physical restraint required (Venham et al 1980, TPD p212)."
+    },
     {
         "id": "spot_ch19_parent_stories",
         "title": "Terrified Before the First Ever Dental Visit",
@@ -486,6 +522,15 @@ COMPARISON_PAIRS = [
             ["Source", "Objective: direct stimulation of sense organs", "Subjective: suggested by others or imitated"],
             ["Parental origin", "Objective: generally not", "Subjective: parents, peers, media"],
             ["Example", "Objective: previous painful visit, white uniforms", "Subjective: mother's dental horror stories"]
+        ]
+    },
+    {
+        "id": "comp_das_mdas",
+        "title": "DAS versus MDAS (TPD p208-210)",
+        "table": [
+            ["Author", "DAS: Corah and Pantera 1969", "MDAS: Humphris et al 1995"],
+            ["Items", "DAS: 4 (check-up, waiting room, drill, scaling)", "MDAS: 5 (local anesthetic added)"],
+            ["Scoring", "DAS: total 20; 15-20 severe", "MDAS: 5-25; 19 or above highly anxious"]
         ]
     },
 ]

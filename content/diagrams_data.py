@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, intuitive analogies, and active-recall flashcards
 for Pedodontics Pro. Zero textbook images or Unicode emojis.
-Coverage: Section 5 (Behavioral Pedodontics), Chapters 18 and 19; Section 10 (Pediatric Endodontics), Chapters 54 and 55; Section 12, Chapters 63 and 65.
+Coverage: Section 5 (Behavioral Pedodontics), Chapters 18 to 20; Section 10 (Pediatric Endodontics), Chapters 54 and 55; Section 12, Chapters 63 and 65.
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -927,8 +927,73 @@ def _svg_ch19_five_factors():
     return "".join(p)
 
 
+def _scale_bar(y, label, lo, hi, bands, note):
+    x0, x1 = 60, 760
+    w = x1 - x0
+    out = [f'<text x="{x0}" y="{y - 14}" fill="#fda4af" font-size="12.5" font-weight="700">{label}</text>',
+           f'<rect x="{x0}" y="{y}" width="{w}" height="26" rx="5" fill="#13223e" stroke="#94a3b8"/>']
+    for a, b, col, txt in bands:
+        bx = x0 + (a - lo) / (hi - lo) * w
+        bw = (b - a) / (hi - lo) * w
+        out.append(f'<rect x="{bx:.1f}" y="{y}" width="{bw:.1f}" height="26" fill="{col}" opacity="0.75"/>')
+        out.append(f'<text x="{bx + bw / 2:.1f}" y="{y + 17}" fill="#0b1329" font-size="10" font-weight="700" text-anchor="middle">{txt}</text>')
+    out.append(f'<text x="{x0}" y="{y + 42}" fill="#94a3b8" font-size="10">{lo}</text><text x="{x1}" y="{y + 42}" fill="#94a3b8" font-size="10" text-anchor="end">{hi}</text>')
+    out.append(f'<text x="410" y="{y + 42}" fill="#e2e8f0" font-size="10" text-anchor="middle">{note}</text>')
+    return "".join(out)
+
+
+def _svg_ch20_scales():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="SCORING OF DAS, MDAS AND CFSS-DS (TPD p208-210)")]
+    p.append(_scale_bar(86, "CORAH'S DAS (Corah and Pantera 1969) - 4 items, total 20", 4, 20,
+                        [(9, 13, "#fbbf24", "9-12 moderate"), (13, 15, "#fb7185", "13-14 high"), (15, 20, "#f43f5e", "15-20 severe / phobia")],
+                        "No band printed below 9; self-administered in 2 minutes"))
+    p.append(_scale_bar(212, "MODIFIED DAS (Humphris et al 1995) - 5 items incl. local anesthetic", 5, 25,
+                        [(19, 25, "#f43f5e", "19 or above: highly anxious, possibly phobic")], "Not = 1, slightly = 2, fairly = 3, very = 4, extremely = 5"))
+    p.append(_scale_bar(338, "CFSS-DS (Cuthbert and Melamed) - 15 items, 1 to 5 each", 15, 75,
+                        [(38, 75, "#f43f5e", "38 or more: clinical dental fear")], "Dental subscale of Scherer and Nakamura's 80-item schedule (1968)"))
+    p.append('<text x="410" y="446" fill="#94a3b8" font-size="10" text-anchor="middle">DFS (Kleinknecht) 20 items, 20-100; DAQ single item 1-4; STAI (Spielberger 1983) 40 items</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch20_faces():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="FACIAL IMAGE SCALE AND VENHAM'S ANXIETY RATING (TPD p211-212)")]
+    p.append('<rect x="24" y="50" width="400" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>')
+    p.append('<text x="224" y="76" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">FACIAL IMAGE SCALE (5 FACES)</text>')
+    curves = [(-9, "#f43f5e"), (-5, "#fb7185"), (0, "#fbbf24"), (5, "#38bdf8"), (9, "#34d399")]
+    for i, (c, col) in enumerate(curves):
+        cx = 64 + i * 80
+        p.append(f'<circle cx="{cx}" cy="150" r="30" fill="#13223e" stroke="{col}" stroke-width="2.5"/>')
+        p.append(f'<circle cx="{cx - 10}" cy="142" r="3.5" fill="{col}"/><circle cx="{cx + 10}" cy="142" r="3.5" fill="{col}"/>')
+        p.append(f'<path d="M{cx - 13} {162 - c / 2} Q{cx} {162 + c} {cx + 13} {162 - c / 2}" fill="none" stroke="{col}" stroke-width="2.5"/>')
+        p.append(f'<text x="{cx}" y="200" fill="{col}" font-size="14" font-weight="700" text-anchor="middle">{5 - i}</text>')
+    p.append('<rect x="34" y="212" width="160" height="22" rx="6" fill="#4c0519" stroke="#f43f5e"/>')
+    p.append('<text x="114" y="227" fill="#fecdd3" font-size="10.5" text-anchor="middle">Faces 4 and 5 = high anxiety</text>')
+    p.append('<text x="224" y="270" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Child points to the face felt most like now</text>')
+    p.append('<text x="224" y="288" fill="#e2e8f0" font-size="10.5" text-anchor="middle">1 = most positive, 5 = most negative</text>')
+    p.append('<text x="224" y="324" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">Smiley Faces Program (Buchanan)</text>')
+    p.append('<text x="224" y="342" fill="#94a3b8" font-size="10" text-anchor="middle">Computerized FIS, 7 faces, based on MDAS</text>')
+    p.append('<text x="224" y="376" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">Venham picture test</text>')
+    p.append('<text x="224" y="394" fill="#94a3b8" font-size="10" text-anchor="middle">8 paired drawings; score = fearful choices</text>')
+    p.append('<text x="224" y="428" fill="#94a3b8" font-size="10" text-anchor="middle">Anxiety thermometer: 10 = extreme anxiety</text>')
+    p.append('<rect x="440" y="50" width="356" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>')
+    p.append('<text x="618" y="76" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">VENHAM ANXIETY RATING (1980)</text>')
+    rungs = [("0", "Relaxed, smiling, converses", "#34d399"), ("1", "Uneasy; brief quiet protest", "#38bdf8"), ("2", "Scared; quiet crying, hands raised", "#fbbf24"),
+             ("3", "Reluctant; pronounced protest, hands stop", "#fb7185"), ("4", "General crying; reachable verbally", "#f43f5e"), ("5", "Out of contact; escape; RESTRAINT", "#be123c")]
+    for k, (n, t, col) in enumerate(rungs):
+        y = 380 - k * 56
+        p.append(f'<rect x="460" y="{y}" width="316" height="44" rx="7" fill="#13223e" stroke="{col}" stroke-width="1.6"/>')
+        p.append(f'<text x="484" y="{y + 28}" fill="{col}" font-size="16" font-weight="700" text-anchor="middle">{n}</text>')
+        p.append(f'<text x="632" y="{y + 27}" fill="#e2e8f0" font-size="10.5" text-anchor="middle">{t}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "behav_ch20_self_report_scales" in ch_id:
+        return _svg_ch20_scales()
+    if "behav_ch20_observational_picture_scales" in ch_id:
+        return _svg_ch20_faces()
     if "behav_ch19_emotions" in ch_id:
         return _svg_ch19_cries()
     if "behav_ch19_fear_anxiety_phobia" in ch_id:
@@ -989,6 +1054,14 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "behav_ch20_self_report_scales": {
+        "title": "A Weather Forecast Before the Trip",
+        "analogy": "Checking the forecast before a trip tells you whether to pack an umbrella. A two-minute anxiety questionnaire in the waiting room is the forecast for the appointment: a high score means plan a slower, gentler visit before the storm arrives in the chair."
+    },
+    "behav_ch20_observational_picture_scales": {
+        "title": "Pointing at a Mood Chart",
+        "analogy": "A child too young to describe feelings can still point to a sad or happy face on a chart. Picture scales let the child point; observational scales let the dentist read the signs - from a relaxed smile at 0 to a child who must be held at 5."
+    },
     "behav_ch19_emotions": {
         "title": "Reading a Baby's Different Alarms",
         "analogy": "A house has different alarms - fire, burglar, low battery - and each needs a different response. A child's cries are alarms too: a siren-like wail is protest, sobbing with floods of tears is being overwhelmed, a single quiet tear is real hurt, and a steady hum is the child covering the noise of the drill."
@@ -1104,6 +1177,16 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "behav_ch20_self_report_scales": [
+        {"q": "DAS scoring bands?", "a": "a-e scored 1-5, total 20; 9-12 moderate, 13-14 high, 15-20 severe or phobia (TPD p208)."},
+        {"q": "MDAS range and cut off?", "a": "5-25; 19 or above highly anxious, possibly phobic (Humphris 1995, TPD p210)."},
+        {"q": "CFSS-DS range and clinical cut off?", "a": "15-75; 38 or more (Cuthbert and Melamed, TPD p209)."}
+    ],
+    "behav_ch20_observational_picture_scales": [
+        {"q": "Venham's two scales?", "a": "Anxiety rating scale and uncooperative behavior rating scale, each 0-5 (Venham et al 1980, TPD p212)."},
+        {"q": "Faces indicating high anxiety on FIS?", "a": "Faces four and five (TPD p212)."},
+        {"q": "Three subtests of the CDFP (Klingberg 1994)?", "a": "Dental setting pictures, pointing pictures, sentence completion task (TOP p144)."}
+    ],
     "behav_ch19_emotions": [
         {"q": "Emotion present at birth?", "a": "Distress or cry (TOP p137)."},
         {"q": "Four types of cry (Elsbach 1963)?", "a": "Obstinate, frightened, hurt, compensatory (TOP p137-138)."},

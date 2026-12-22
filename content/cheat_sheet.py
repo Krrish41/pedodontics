@@ -2,13 +2,13 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 and 19 (Child Psychology; Fear and Anxiety); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 20 (Child Psychology; Fear and Anxiety; Psychometric Assessment); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
     {
         "id": "chap_rapid_revision_cheat_sheet",
-        "title": "Rapid Revision Master Cheat Sheet: Child Psychology, Pulp Therapy, Dental and Maxillofacial Trauma",
+        "title": "Rapid Revision Master Cheat Sheet: Child Psychology and Dental Fear, Pulp Therapy, Dental and Maxillofacial Trauma",
         "badge": "Rapid Revision Master Cheat Sheet",
         "category": "Rapid Revision & Cheat Sheet",
         "reading_time": "6 min read",
@@ -49,7 +49,9 @@ CHAPTERS = [
             "Psychodynamic theories with years? (Answer: Freud 1905, Piaget 1952, Erikson 1963 [TPD p183].)",
             "Four types of operant conditioning? (Answer: Positive reinforcement, negative reinforcement, omission, punishment [TPD p196].)",
             "Five factors of dental fear? (Answer: Pain or its anticipation, betrayal, loss of control, the unknown, intrusion [TPD p202-204].)",
-            "Four types of cry (Elsbach 1963)? (Answer: Obstinate, frightened, hurt, compensatory [TOP p137-138].)"
+            "Four types of cry (Elsbach 1963)? (Answer: Obstinate, frightened, hurt, compensatory [TOP p137-138].)",
+            "MDAS range and cut off? (Answer: 5-25; 19 or above [TPD p210].)",
+            "CFSS-DS clinical dental fear score? (Answer: 38 or more, range 15-75 [TPD p209].)"
         ],
         "sections": [
             {
@@ -135,6 +137,20 @@ CHAPTERS = [
 | **Five factors** | TPD p202-204 | Pain, betrayal, loss of control, unknown, intrusion | Control at 4, 6, 10 years |
 | **Prevalence** | TPD p204; TOP p139 | Children across countries | 5-20% (TPD); 3-21% (TOP); Marya 50.2% vs 4.38% |
 | **Phobia** | TOP p143-144 | Shelhan 1982: exogenous, endogenous; simple, situational, social | Animals 2-4 y; darkness 4-6 y; school 11-12 y |"""
+            },
+            {
+                "title": "7. Master Matrix: Psychometric Assessment of Dental Fear (Chapter 20)",
+                "content": """| Scale | Author (year) | Format | Key numbers |
+| :--- | :--- | :--- | :--- |
+| **DAS** | Corah and Pantera 1969 | 4 items, a-e = 1-5 | Total 20; 9-12 moderate, 13-14 high, 15-20 severe; 2 minutes (TPD p208) |
+| **MDAS** | Humphris et al 1995 | 5 items (LA added) | 5-25; cut off 19 (TPD p210) |
+| **DFS** | Kleinknecht 1973 / 1984 | 27 to 20 items | 20-100 (TPD p209) |
+| **CFSS / CFSS-DS** | Scherer and Nakamura 1968; Cuthbert and Melamed | 80 items; 15 items | 15-75; 38 or more clinical fear (TPD p209) |
+| **DAQ** | Single item | "Are you afraid of going to the dentist?" | 1-4 (TPD p210) |
+| **STAI** | Spielberger 1983 | 40 items, state and trait | 1-4 each (TPD p210-211) |
+| **Venham** | Venham et al 1980 | Picture test 8 pairs; anxiety and behavior 0-5 | 5 = restraint (TPD p211-212) |
+| **FIS / SFP** | - / Buchanan | 5 faces / 7 faces | Faces 4-5 high anxiety (TPD p212) |
+| **CDFP** | Klingberg 1994 (TOP) | 10 animal pictures, 5 pointing pictures, 15 sentences | Pointing 5-20 (TOP p144-145) |"""
             }
         ]
     }
