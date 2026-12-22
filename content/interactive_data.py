@@ -2,6 +2,47 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "pulp_ch52_classification_thermal": {
+        "title": "Thermal Test Explorer (TPD p624-625)",
+        "types": [
+            {"name": "Ice", "badge": "5 Seconds", "hemodynamics": "Facial Surface", "summary": "Made in empty anesthetic cartridges."},
+            {"name": "Refrigerant Spray", "badge": "Cotton Pellet", "hemodynamics": "1-3 s Faster", "summary": "DDM replaced because of ozone."},
+            {"name": "Carbon Dioxide Snow", "badge": "Odontotest", "hemodynamics": "Pencil Stick", "summary": "Superior to ice and ethyl chloride."},
+            {"name": "Heated Gutta-Percha", "badge": "Lubricant", "hemodynamics": "5 s at Most", "summary": "Hard to use on posterior teeth."},
+            {"name": "No Response", "badge": "Nonvital", "hemodynamics": "Or Trauma", "summary": "Confirm with an electric test."}
+        ]
+    },
+    "pulp_ch52_electric_pulp_test": {
+        "title": "Electric Pulp Test Explorer (TPD p625-627; TOP p340)",
+        "types": [
+            {"name": "Principle", "badge": "Action Potential", "hemodynamics": "Nodes of Ranvier", "summary": "Myelinated fibers only."},
+            {"name": "Contact", "badge": "Toothpaste", "hemodynamics": "Flat Tip", "summary": "Labial, incisal two-thirds."},
+            {"name": "Low Reading", "badge": "Acute Pulpitis", "hemodynamics": "Low Threshold", "summary": "Less current needed."},
+            {"name": "High Reading", "badge": "Chronic Inflammation", "hemodynamics": "Or Nonvital", "summary": "More current needed."},
+            {"name": "Avoid In", "badge": "Crowns", "hemodynamics": "Orthodontic Bands", "summary": "Metal conducts the current."}
+        ]
+    },
+    "pulp_ch52_vitality_experimental": {
+        "title": "Vitality Test Explorer (TPD p627-629)",
+        "types": [
+            {"name": "Laser Doppler", "badge": "Gazelius 1986", "hemodynamics": "Red Cell Flux", "summary": "Splint the probe."},
+            {"name": "Pulse Oximeter", "badge": "Aoyagi", "hemodynamics": "Oxygen Saturation", "summary": "Needs pulsatile flow."},
+            {"name": "Dual Wavelength", "badge": "Capillary Bed", "hemodynamics": "Oxygenation Change", "summary": "No pulse needed."},
+            {"name": "Thermography", "badge": "1 Hour Rest", "hemodynamics": "Rubber Dam", "summary": "Vital teeth are warmer."},
+            {"name": "Test Cavity", "badge": "1975", "hemodynamics": "No Anesthesia", "summary": "Last resort."},
+            {"name": "Anesthetic Test", "badge": "Grossman 1978", "hemodynamics": "Posterior Tooth First", "summary": "Finds the source of pain."}
+        ]
+    },
+    "pulp_ch52_limitations": {
+        "title": "Limitation Explorer (TPD p629-631)",
+        "types": [
+            {"name": "False Positive", "badge": "Nonvital Responds", "hemodynamics": "Metal, Wet, Fear", "summary": "Dead pulp missed."},
+            {"name": "False Negative", "badge": "Vital Silent", "hemodynamics": "Trauma, Open Apex", "summary": "Live pulp at risk."},
+            {"name": "Sensitivity", "badge": "Finds Nonvital", "hemodynamics": "0.80 = 80%", "summary": "Disease detected when present."},
+            {"name": "Specificity", "badge": "Finds Vital", "hemodynamics": "0.80 = 80%", "summary": "Absence of disease detected."},
+            {"name": "Child", "badge": "Below 10 Years", "hemodynamics": "Mumford", "summary": "Prefer tests of blood flow."}
+        ]
+    },
     "pulp_ch51_pulp_features": {
         "title": "Pulp Zone Explorer (TOP p336-337)",
         "types": [
@@ -1594,6 +1635,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch52_odontometer",
+        "title": "Box with a Probe and Lip Hook",
+        "clue": "A small battery unit with a digital readout is used with toothpaste on its flat tip; the child feels tingling.",
+        "diagnosis": "Electric pulp tester.",
+        "viva_pearl": "It shows nerve response, not blood flow (TPD p625-626)."
+    },
+    {
+        "id": "spot_ch52_oximeter",
+        "title": "Clip with a Red Light",
+        "clue": "Two diodes shine through a tooth to a detector on the other side and a saturation value appears.",
+        "diagnosis": "Pulse oximeter for pulp vitality.",
+        "viva_pearl": "Red 640 nm and infrared 940 nm; no response needed from the child (TPD p628)."
+    },
+    {
         "id": "spot_ch51_polyp",
         "title": "Red Mass in an Open Molar",
         "clue": "A firm, painless red mass fills the open crown of a young molar; lifting it with a spoon excavator shows a stalk going into the chamber.",
@@ -2191,6 +2246,24 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch52_ldf_po",
+        "title": "Laser Doppler versus Pulse Oximeter (TPD p627-628)",
+        "table": [
+            ["Reads", "Laser Doppler: red cell velocity", "Oximeter: oxygen saturation"],
+            ["Light", "Laser Doppler: 632.8 nm", "Oximeter: 640 and 940 nm"],
+            ["Weak point", "Laser Doppler: movement", "Oximeter: needs a pulse"]
+        ]
+    },
+    {
+        "id": "comp_ch52_false",
+        "title": "False Positive versus False Negative (TPD p626-630)",
+        "table": [
+            ["Pulp", "False positive: nonvital", "False negative: vital"],
+            ["Cause", "False positive: metal, wet tooth, anxiety", "False negative: trauma, open apex, drugs"],
+            ["Danger", "False positive: disease missed", "False negative: needless treatment"]
+        ]
+    },
     {
         "id": "comp_ch51_pulpitis",
         "title": "Reversible versus Irreversible Pulpitis (TPD p617; TOP p338)",

@@ -3730,8 +3730,86 @@ def _svg_ch51_diagnosis():
     return "".join(p)
 
 
+def _svg_ch52_thermal():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="PULP TESTS AND THERMAL RESPONSE (TPD p623-625)")]
+    for i, (a, b, c, col) in enumerate((("VITALITY", "Blood supply", "Laser Doppler, oximeter", "#f43f5e"), ("SENSIBILITY", "Nerve response", "Thermal, electric", "#38bdf8"), ("SENSITIVITY", "Over-responsive pulp", "Seen in pulpitis", "#fbbf24"))):
+        p.append(_box(20 + i * 263, 50, 254, 70, col, [(a, col, True), (b, "#e2e8f0", False), (c, "#e2e8f0", False)], 13.5))
+    p.append(_panel(20, 134, 520, 340, "PAIN AFTER A COLD STIMULUS"))
+    p.append('<path d="M70 176 V424 H520" fill="none" stroke="#94a3b8" stroke-width="2"/><rect x="100" y="176" width="110" height="248" fill="#38bdf8" opacity="0.16"/>')
+    p.append(_lines(155, 444, ["Stimulus on"], 13, 16, "#7dd3fc", "middle") + _lines(360, 444, ["Stimulus removed: time"], 13, 16, "#cbd5e1", "middle"))
+    p.append('<text x="48" y="300" fill="#cbd5e1" font-size="13" text-anchor="middle" transform="rotate(-90 48 300)">Pain</text>')
+    p.append('<path d="M100 420 C130 420 130 206 160 206 S200 222 210 226 C280 240 380 270 510 330" fill="none" stroke="#f43f5e" stroke-width="4"/>')
+    p.append('<path d="M100 421 C136 421 136 244 166 244 S206 250 212 262 C222 300 226 420 250 421" fill="none" stroke="#fbbf24" stroke-width="4"/>')
+    p.append('<path d="M100 422 C140 422 140 344 168 344 S206 346 212 354 C222 370 226 421 246 422" fill="none" stroke="#34d399" stroke-width="4"/>')
+    p.append('<path d="M100 423 H510" stroke="#94a3b8" stroke-width="3" stroke-dasharray="7,5"/>')
+    p.append(_lines(330, 222, ["Irreversible: lingers"], 14, 16, "#fda4af") + _lines(246, 320, ["Reversible: strong, 1 to 2 s"], 14, 16, "#fde68a") + _lines(252, 374, ["Normal: mild, 1 to 2 s"], 14, 16, "#6ee7b7") + _lines(380, 412, ["Nonvital: none"], 14, 16, "#cbd5e1"))
+    p.append(_panel(552, 134, 248, 164, "COLD: MORE RELIABLE", "#38bdf8") + _lines(568, 186, ["Ice stick, 5 seconds, facial", "Spray on a cotton pellet", "Carbon dioxide snow", "Colder is better"], 14, 28))
+    p.append(_panel(552, 310, 248, 164, "HEAT: 5 SECONDS AT MOST", "#f43f5e") + _lines(568, 362, ["Gutta-percha with lubricant", "Hot ball burnisher, no touch", "A delta first, then C fibers", "11 C rise harms the pulp"], 14, 28))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch52_ept():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="ELECTRIC PULP TEST: THE CIRCUIT (TPD p625-627)")]
+    p.append(_panel(20, 48, 480, 426, "CIRCUIT"))
+    p.append('<path d="M250 110 Q300 96 350 110 Q372 180 350 250 Q340 370 300 440 Q260 370 250 250 Q228 180 250 110 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/><path d="M262 130 Q300 118 338 130 Q352 184 336 250 Q328 360 300 428 Q272 360 264 250 Q248 184 262 130 Z" fill="#d6b97b"/><path d="M282 176 Q300 166 318 176 Q322 220 312 260 Q308 360 300 420 Q292 360 288 260 Q278 220 282 176 Z" fill="#e11d48"/>')
+    p.append('<rect x="44" y="96" width="112" height="70" rx="8" fill="#13223e" stroke="#38bdf8" stroke-width="2"/><rect x="58" y="108" width="84" height="28" rx="3" fill="#a7f3d0"/>' + _lines(100, 128, ["34"], 16, 16, "#064e3b", "middle") + _lines(100, 156, ["TESTER"], 12, 14, "#7dd3fc", "middle"))
+    p.append('<path d="M156 130 H196 Q208 130 208 158 H226" fill="none" stroke="#38bdf8" stroke-width="4"/><rect x="224" y="150" width="14" height="20" fill="#cbd5e1"/><circle cx="242" cy="160" r="7" fill="#34d399"/>')
+    p.append('<path d="M250 160 H284" stroke="#fde047" stroke-width="3" stroke-dasharray="5,4"/><path d="M302 190 V416 M302 420 Q360 450 420 420 Q452 390 452 330" fill="none" stroke="#fde047" stroke-width="3" stroke-dasharray="6,5"/>')
+    p.append('<path d="M438 330 Q438 306 452 306 Q466 306 466 330" fill="none" stroke="#cbd5e1" stroke-width="5"/><path d="M452 304 V84 H100 V96" fill="none" stroke="#38bdf8" stroke-width="3"/>')
+    p.append(_lines(38, 208, ["Toothpaste on a flat tip,", "labial, incisal two-thirds"], 13.5, 19, "#6ee7b7") + _lines(38, 300, ["Path: enamel prisms,", "dentine tubules, pulp"], 13.5, 19, "#fde047") + _lines(38, 380, ["Tingling at the", "pain threshold"], 13.5, 19, "#fda4af") + _lines(392, 268, ["Lip clip"], 13.5, 16, "#cbd5e1"))
+    p.append(_panel(512, 48, 288, 170, "FALSE POSITIVE: DEAD, RESPONDS", "#f43f5e") + _lines(530, 102, ["Touching metal or gingiva", "Anxious child", "Liquefaction necrosis", "Tooth not isolated or dry"], 14, 27))
+    p.append(_panel(512, 230, 288, 170, "FALSE NEGATIVE: ALIVE, SILENT", "#fbbf24") + _lines(530, 284, ["Recent trauma", "Immature apex", "Calcified canal", "Sedatives, analgesics"], 14, 27))
+    p.append(_panel(512, 412, 288, 62, "READING (TOP p340)", "#38bdf8") + _lines(656, 460, ["Low: acute pulpitis. High: chronic"], 14, 16, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch52_vitality():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="TESTS OF BLOOD FLOW (TPD p627-629; TOP p339-341)")]
+    tooth = '<path d="M-46 30 Q0 14 46 30 Q60 84 44 134 Q34 200 0 236 Q-34 200 -44 134 Q-60 84 -46 30 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/><path d="M-22 66 Q0 56 22 66 Q26 104 14 136 Q10 190 0 224 Q-10 190 -14 136 Q-26 104 -22 66 Z" fill="#e11d48"/>' + "".join(f'<circle cx="{x}" cy="{y}" r="5" fill="#fecdd3"/>' for x, y in ((-8, 82), (8, 100), (-4, 118), (6, 142), (-2, 168)))
+    gum = '<path d="M-104 252 V144 Q-74 128 -46 140 M46 140 Q74 128 104 144 V252" fill="none" stroke="#fb7185" stroke-width="6"/>'
+    p.append(_panel(20, 48, 384, 312, "LASER DOPPLER FLOWMETRY"))
+    p.append(f'<g transform="translate(236,78)">{gum}{tooth}<rect x="-74" y="84" width="22" height="50" rx="4" fill="#a78bfa"/><rect x="-128" y="98" width="76" height="16" rx="4" fill="#cbd5e1"/><path d="M-50 103 H-14" stroke="#f43f5e" stroke-width="3"/><path d="M-14 111 H-50" stroke="#fde047" stroke-width="3" stroke-dasharray="4,3"/></g>')
+    p.append(_lines(32, 98, ["Gazelius 1986", "632.8 nm, 1 mW", "Probe 2 mm wide,", "splinted still"], 13, 19, "#e2e8f0"))
+    p.append(_lines(212, 346, ["2 to 3 mm from the margin; reads red cell flux"], 13.5, 16, "#fde68a", "middle"))
+    p.append(_panel(416, 48, 384, 312, "PULSE OXIMETRY", "#38bdf8"))
+    p.append(f'<g transform="translate(608,78)">{gum}{tooth}<rect x="-90" y="76" width="30" height="48" rx="5" fill="#334155" stroke="#cbd5e1"/><circle cx="-68" cy="88" r="6" fill="#f43f5e"/><circle cx="-68" cy="110" r="6" fill="#a78bfa"/><rect x="60" y="76" width="30" height="48" rx="5" fill="#334155" stroke="#cbd5e1"/><path d="M-60 88 H58" stroke="#f43f5e" stroke-width="2.5"/><path d="M-60 110 H58" stroke="#a78bfa" stroke-width="2.5"/></g>')
+    p.append(_lines(430, 98, ["Red 640 nm", "Infrared 940 nm"], 13, 19) + _lines(790, 98, ["Detector on the", "opposite side"], 13, 19, "#e2e8f0", "end"))
+    p.append(_lines(608, 346, ["Aoyagi, 1970s; reads oxygen saturation, needs a pulse"], 13.5, 16, "#fde68a", "middle"))
+    p.append(_panel(20, 372, 384, 114, "OTHER NONINVASIVE", "#34d399") + _lines(36, 418, ["Reich 1952: photoplethysmography", "Dual wavelength: no pulse needed", "Probeye camera: 0.1 C change"], 13.5, 25))
+    p.append(_panel(416, 372, 384, 114, "INVASIVE", "#fbbf24") + _lines(432, 418, ["Test cavity: Seltzer and Bender 1975, last resort", "Anesthetic test: Grossman 1978, posterior first", "Hemogram: Guthrie and Baume 1966"], 13.5, 25))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch52_limits():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LIMITATIONS OF PULP TESTING (TPD p629-631; TOP p340)")]
+    p.append(_lines(330, 72, ["RESPONDS"], 14, 16, "#7dd3fc", "middle") + _lines(620, 72, ["NO RESPONSE"], 14, 16, "#7dd3fc", "middle"))
+    p.append(_lines(104, 124, ["PULP", "VITAL"], 14, 20, "#6ee7b7", "middle") + _lines(104, 214, ["PULP", "NONVITAL"], 14, 20, "#fda4af", "middle"))
+    for x, y, c, r in ((190, 84, "#34d399", ["TRUE RESPONSE"]), (480, 84, "#fbbf24", ["FALSE NEGATIVE", "Trauma, open apex, drugs"]), (190, 174, "#f43f5e", ["FALSE POSITIVE", "Metal, wet tooth, fear"]), (480, 174, "#34d399", ["TRUE NO RESPONSE"])):
+        p.append(_box(x, y, 280, 80, c, [(t, "#f8fafc" if i == 0 else "#e2e8f0", i == 0) for i, t in enumerate(r)], 14))
+    p.append(_panel(20, 274, 780, 100, "AFTER TRAUMA: WHEN DOES THE PULP ANSWER AGAIN?", "#fbbf24"))
+    p.append('<path d="M60 326 H760" stroke="#94a3b8" stroke-width="3"/>')
+    for x, a, b in ((60, "Injury", "nerve silent"), (240, "10 to 12 days", "starts to respond"), (470, "4 to 6 weeks", "minimum for a valid test"), (690, "8 weeks or longer", "normal response")):
+        an = "start" if x == 60 else "middle"
+        p.append(f'<circle cx="{x}" cy="326" r="7" fill="#fbbf24"/>' + _lines(x, 316, [a], 13.5, 16, "#fde68a", an) + _lines(x, 352, [b], 13, 16, "#e2e8f0", an))
+    p.append(_panel(20, 386, 384, 90, "IN CHILDREN", "#38bdf8") + _lines(36, 432, ["Below 10 years: unreliable (Mumford)", "Nerves complete 4 to 5 years after eruption"], 13.5, 24))
+    p.append(_panel(416, 386, 384, 90, "WHAT TO TRUST", "#34d399") + _lines(432, 432, ["Carbon dioxide snow: works with an open apex", "Blood flow tests: the true measure of vitality"], 13.5, 24))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "pulp_ch52_classification_thermal" in ch_id:
+        return _svg_ch52_thermal()
+    if "pulp_ch52_electric_pulp_test" in ch_id:
+        return _svg_ch52_ept()
+    if "pulp_ch52_vitality_experimental" in ch_id:
+        return _svg_ch52_vitality()
+    if "pulp_ch52_limitations" in ch_id:
+        return _svg_ch52_limits()
     if "pulp_ch51_pulp_features" in ch_id:
         return _svg_ch51_zones()
     if "pulp_ch51_pulp_diseases" in ch_id:
@@ -4040,6 +4118,22 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "pulp_ch52_classification_thermal": {
+        "title": "Knocking on a Door",
+        "analogy": "A thermal test is a knock on the door. If someone answers, somebody is home. If nobody answers, the house may be empty, or the person inside may only be deaf for now."
+    },
+    "pulp_ch52_electric_pulp_test": {
+        "title": "Testing a Bulb",
+        "analogy": "The electric tester closes a circuit through the tooth like a bulb tester. If a wire touches metal beside the socket, a dead bulb seems to work; if the contact is poor, a good bulb seems dead."
+    },
+    "pulp_ch52_vitality_experimental": {
+        "title": "Traffic Camera for the Pulp",
+        "analogy": "Laser Doppler is a speed camera watching red cells move. The pulse oximeter checks what they carry. Neither needs the patient to say a word."
+    },
+    "pulp_ch52_limitations": {
+        "title": "A Smoke Alarm with a Low Battery",
+        "analogy": "A silent alarm does not prove that there is no fire, and a beep does not prove that there is one. Pulp tests in children need a second look and a second day."
+    },
     "pulp_ch51_pulp_features": {
         "title": "A Tent Inside a Brick Room",
         "analogy": "The pulp is soft tissue inside walls that cannot stretch. When a sprained ankle swells the skin gives way; when a pulp swells nothing gives, so pressure and pain rise at once."
@@ -4651,6 +4745,26 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "pulp_ch52_classification_thermal": [
+        {"q": "Who first reported thermal tests?", "a": "Jack, 1899 (TPD p624)."},
+        {"q": "Longest time for heat?", "a": "5 seconds (TPD p625)."},
+        {"q": "Lingering pain means?", "a": "Irreversible pulpitis (TPD p624)."}
+    ],
+    "pulp_ch52_electric_pulp_test": [
+        {"q": "Conducting medium?", "a": "Toothpaste (TPD p626)."},
+        {"q": "Probe site?", "a": "Labial, incisal or occlusal two-thirds (TPD p626)."},
+        {"q": "Low current response?", "a": "Acute pulpitis (TOP p340)."}
+    ],
+    "pulp_ch52_vitality_experimental": [
+        {"q": "Wavelengths of the pulse oximeter?", "a": "640 and 940 nm (TPD p628)."},
+        {"q": "Laser Doppler: who and when?", "a": "Gazelius, 1986 (TPD p627)."},
+        {"q": "Last resort test?", "a": "Test cavity (TPD p629)."}
+    ],
+    "pulp_ch52_limitations": [
+        {"q": "Unreliable below what age?", "a": "10 years (TPD p631)."},
+        {"q": "Sensitivity of a pulp test finds?", "a": "Nonvital teeth (TPD p630)."},
+        {"q": "Test that works with an open apex?", "a": "Carbon dioxide snow (TPD p630)."}
+    ],
     "pulp_ch51_pulp_features": [
         {"q": "Life of a primary pulp?", "a": "8.3 years on average (TPD p616)."},
         {"q": "Intrapulpal pressure?", "a": "10 mm Hg (TOP p336)."},
