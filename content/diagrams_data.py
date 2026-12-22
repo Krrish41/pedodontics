@@ -3231,8 +3231,113 @@ def _svg_ch45_ion():
     return "".join(p)
 
 
+def _ch46_molar(x, y, s=1.0, cut="", uid="a"):
+    """Original molar crown section, 200 x 210 units, with a pulp and an inserted lesion or filling."""
+    e = "M20 40 Q56 16 100 40 Q144 16 180 40 Q200 96 178 150 L168 205 H32 L22 150 Q0 96 20 40 Z"
+    d = "M38 60 Q66 42 100 60 Q134 42 162 60 Q176 100 158 150 L150 205 H50 L42 150 Q24 100 38 60 Z"
+    p = "M66 205 V150 L74 116 L100 140 L126 116 L134 150 V205 Z"
+    return (f'<g transform="translate({x},{y}) scale({s})"><clipPath id="c46{uid}"><path d="{e}"/></clipPath><path d="{e}" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2.5"/>'
+            f'<path d="{d}" fill="#fbbf24" opacity="0.85"/><path d="{p}" fill="#be123c"/><g clip-path="url(#c46{uid})">{cut}</g></g>')
+
+
+def _svg_ch46_principles():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="MINIMAL INTERVENTION: FOUR PRINCIPLES (TPD p566-567)")]
+    st = [("1. CONTROL", "reduce cariogenic flora", "chlorhexidine", "#f43f5e"), ("2. REMINERALIZE", "early lesions", "white spots heal", "#fbbf24"), ("3. MINIMAL SURGERY", "only if cavitated", "lesion decides shape", "#38bdf8"), ("4. REPAIR", "do not replace", "save the crown", "#34d399")]
+    p.append(_panel(20, 48, 780, 176, "CLIMB IN THIS ORDER"))
+    for i, (a, b, c, col) in enumerate(st):
+        p.append(_box(38 + i * 190, 142 - i * 18, 174, 68, col, [(a, col, True), (b, "#e2e8f0", False), (c, "#cbd5e1", False)], 13.5))
+    p.append(_panel(20, 236, 385, 200, "OLD: STANDARD CAVITY") + _panel(415, 236, 385, 200, "NEW: LESION DECIDES", "#34d399"))
+    p.append(_ch46_molar(36, 272, 0.74, '<path d="M48 10 H152 V104 H48 Z" fill="#64748b"/>', "o"))
+    p.append(_ch46_molar(431, 272, 0.74, '<path d="M88 10 H112 V72 Q100 84 88 72 Z" fill="#38bdf8"/>', "n"))
+    p.append(_lines(202, 296, ["Sound tooth cut for", "geometric perfection", "Inert filling", "Disease still active"], 14, 27))
+    p.append(_lines(597, 296, ["Only the lesion is cut", "Adhesive filling", "Ion exchange", "Disease controlled first"], 14, 27))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch46_sites():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="SITES AND SIZES: MOUNT AND HUME (TPD p567-568)")]
+    p.append(_panel(20, 48, 780, 206, "THREE SITES"))
+    p.append(_ch46_molar(150, 80, 0.8, "", "s1") + _ch46_molar(312, 80, 0.8, "", "s2"))
+    p.append('<circle cx="230" cy="110" r="12" fill="#38bdf8"/><circle cx="311" cy="152" r="12" fill="#f43f5e"/><circle cx="172" cy="220" r="12" fill="#34d399"/>')
+    for x, y, t in ((230, 115, "1"), (311, 157, "2"), (172, 225, "3")):
+        p.append(f'<text x="{x}" y="{y}" fill="#0b1329" font-size="15" font-weight="700" text-anchor="middle">{t}</text>')
+    p.append(_lines(508, 116, ["Site 1: pits and fissures"], 15, 20, "#7dd3fc") + _lines(508, 154, ["Site 2: contact areas"], 15, 20, "#fda4af") + _lines(508, 192, ["Site 3: cervical, exposed root"], 15, 20, "#6ee7b7"))
+    p.append(_panel(20, 266, 780, 210, "FIVE SIZES (occlusal examples)", "#fbbf24"))
+    cut = ['<path d="M92 24 L100 44 L108 24" fill="none" stroke="#e11d48" stroke-width="6"/>', '<path d="M92 20 H108 L112 72 Q100 82 88 72 Z" fill="#7c2d12"/>', '<path d="M78 10 H122 L130 80 Q100 96 70 80 Z" fill="#7c2d12"/>', '<path d="M56 6 H146 L152 92 Q100 108 50 92 Z" fill="#7c2d12"/><path d="M152 92 L178 134" stroke="#0b1329" stroke-width="5"/>', '<path d="M50 0 H200 V108 Q120 116 50 92 Z" fill="#7c2d12"/>']
+    tx = [("0", "No cavity", "Seal, heal"), ("1", "Smallest", "Defect only"), ("2", "Moderate", "Laminate if loaded"), ("3", "Cusp may split", "Protect crown"), ("4", "Cusp lost", "Extensive")]
+    for i, c in enumerate(cut):
+        x = 48 + i * 154
+        p.append(_ch46_molar(x, 296, 0.52, c, "z" + str(i)))
+        p.append(_lines(x + 52, 424, ["Size " + tx[i][0]], 15, 16, "#fde68a", "middle") + _lines(x + 52, 444, [tx[i][1], tx[i][2]], 13, 18, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch46_proximal():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="THREE CONSERVATIVE PROXIMAL CAVITIES (TPD p569-570; TOP p318-320)")]
+    d = [("TUNNEL", "#38bdf8", '<path d="M124 22 L150 26 L196 96 L186 116 L158 104 Z" fill="#38bdf8"/>', ["Ridge kept intact", "2 to 2.5 mm below ridge", "Enter from the fossa", "Glass ionomer"]),
+         ("SLOT OR MINIBOX", "#fbbf24", '<path d="M150 10 H210 V122 H158 Q150 80 150 10 Z" fill="#38bdf8"/>', ["Through the ridge", "Deciduous teeth", "Leave the axial wall", "Glass ionomer or laminate"]),
+         ("PROXIMAL APPROACH", "#34d399", '<path d="M206 74 H172 Q158 92 170 114 H206 Z" fill="#38bdf8"/>', ["Ridge not touched", "Adjacent tooth cut or missing", "Leave demineralized ring", "Radiopaque material"])]
+    for i, (t, c, cut, l) in enumerate(d):
+        x = 20 + i * 263
+        p.append(_panel(x, 48, 254, 378, t, c) + _ch46_molar(x + 18, 100, 0.95, cut, "p" + str(i)))
+        p.append(_lines(x + 127, 334, l, 14, 24, anchor="middle"))
+    p.append(_arrow(142, 80, 164, 118, "#fde68a") + _arrow(462, 80, 462, 116, "#fde68a") + _arrow(794, 189, 748, 189, "#fde68a"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch46_prr():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="PREVENTIVE RESIN RESTORATION AND LAMINATION (TOP p313-318)")]
+    g = [("GROUP A", "Round bur 1/2 or less", "Unfilled resin", 10, 34, "#38bdf8"), ("GROUP B", "Size 2 round bur", "Resin with some filler", 18, 56, "#fbbf24"), ("GROUP C", "Larger bur and bevel", "Unfilled, then filled", 30, 78, "#34d399")]
+    for i, (t, a, b, w, h, c) in enumerate(g):
+        y = 48 + i * 131
+        p.append(_panel(20, y, 400, 124, t, c))
+        bev = f"L{170 + w} 68 L{170 + w + 12} 58" if i == 2 else f"L{170 + w} 58"
+        bl = f"M{170 - w - 12} 58 L{170 - w} 68" if i == 2 else f"M{170 - w} 58"
+        yy = y - 24
+        p.append(f'<g transform="translate(-58,{yy})"><rect x="92" y="58" width="156" height="42" fill="#f8fafc"/><rect x="92" y="100" width="156" height="36" fill="#fbbf24" opacity="0.85"/>')
+        ht = 58 + min(h, 66)
+        p.append(f'<path d="{bl} L{170 - w * 0.8} {ht} Q170 {ht + 10} {170 + w * 0.8} {ht} {bev} Z" fill="{c}" stroke="#0b1329" stroke-width="1.5"/></g>')
+        p.append(_lines(212, y + 58, [a, b], 14, 26))
+    p.append(_panel(432, 48, 368, 388, "LAMINATED RESTORATION", "#a78bfa"))
+    p.append(_ch46_molar(502, 82, 1.1, '<path d="M60 0 H140 V62 H60 Z" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/><path d="M60 62 H140 V104 H60 Z" fill="#34d399" stroke="#065f46" stroke-width="2"/>', "l"))
+    p.append(_lines(612, 136, ["Composite"], 13.5, 16, "#0b1329", "middle") + _lines(612, 178, ["GIC"], 14, 16, "#0b1329", "middle"))
+    p.append(_lines(616, 334, ["Composite replaces enamel, at least 2 mm", "Glass ionomer replaces dentin", "Etch both: 37 percent acid, 15 s", "Increments 3 mm or less, 40 s each"], 14, 25, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch46_deep():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="DEEP CARIES: FOUR OPTIONS (AAPD Restorative p2-3)")]
+    f = '<path d="M62 0 H138 V{b} H62 Z" fill="{c}"/>'
+    k = '<path d="M62 {a} H138 V108 Q100 120 62 108 Z" fill="#7c2d12"/>'
+    d = [("COMPLETE", "#f43f5e", f.format(b=112, c="#38bdf8"), ["All caries removed", "One visit", "Most pulp", "exposures"]),
+         ("STEPWISE", "#fbbf24", k.format(a=84) + f.format(b=84, c="#e2e8f0"), ["2 steps", "Temporary first", "Success at 5 years", "56 percent"]),
+         ("PARTIAL", "#34d399", k.format(a=84) + f.format(b=84, c="#38bdf8"), ["1 step", "Final at once", "Success at 5 years", "80 percent"]),
+         ("NO REMOVAL", "#a78bfa", k.format(a=40) + f.format(b=40, c="#38bdf8"), ["Primary molars", "3 to 10 years", "Works only if the", "seal is kept"])]
+    for i, (t, c, cut, l) in enumerate(d):
+        x = 20 + i * 198
+        p.append(_panel(x, 48, 188, 320, t, c) + _ch46_molar(x + 18, 82, 0.76, cut, "d" + str(i)) + _lines(x + 94, 272, l, 14, 23, anchor="middle"))
+    p.append('<rect x="70" y="384" width="18" height="18" fill="#7c2d12" stroke="#cbd5e1"/><rect x="262" y="384" width="18" height="18" fill="#e2e8f0"/><rect x="474" y="384" width="18" height="18" fill="#38bdf8"/>')
+    p.append(_lines(96, 398, ["Caries left behind"], 14, 16) + _lines(288, 398, ["Temporary filling"], 14, 16) + _lines(500, 398, ["Final restoration"], 14, 16) + _lines(410, 426, ["Leave caries only over a normal pulp or in reversible pulpitis"], 14, 16, "#fde68a", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "resto_ch46_concept_principles" in ch_id:
+        return _svg_ch46_principles()
+    if "resto_ch46_site_size_management" in ch_id:
+        return _svg_ch46_sites()
+    if "resto_ch46_tunnel_slot_proximal" in ch_id:
+        return _svg_ch46_proximal()
+    if "resto_ch46_prr_lamination_smart" in ch_id:
+        return _svg_ch46_prr()
+    if "resto_ch46_when_to_restore_deep_caries" in ch_id:
+        return _svg_ch46_deep()
     if "resto_ch45_silver_amalgam" in ch_id:
         return _svg_ch45_amalgam()
     if "resto_ch45_mercury_bonded_amalgam" in ch_id:
@@ -3497,6 +3602,26 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "resto_ch46_concept_principles": {
+        "title": "Fire in the House",
+        "analogy": "The old way knocked down half the house after every fire. Minimal intervention puts out the fire first, saves what is singed, mends only the burnt part and patches old repairs instead of rebuilding."
+    },
+    "resto_ch46_site_size_management": {
+        "title": "Address and Size",
+        "analogy": "Site is the address of the lesion and size is how big the crowd is. Two numbers tell the next dentist where to go and how much help is needed."
+    },
+    "resto_ch46_tunnel_slot_proximal": {
+        "title": "Three Ways into a Locked Room",
+        "analogy": "The tunnel goes in through the roof and leaves the wall standing. The slot takes out a small piece of the wall. The proximal approach walks in through the neighbour's broken wall."
+    },
+    "resto_ch46_prr_lamination_smart": {
+        "title": "Cushion and Tile",
+        "analogy": "Glass ionomer is the cushion that grips the floor. Composite is the hard tile on top. A tile on bare floor lifts, and a bare cushion wears out."
+    },
+    "resto_ch46_when_to_restore_deep_caries": {
+        "title": "Starving the Garrison",
+        "analogy": "You need not kill every bacterium in the fort. Seal the gates well and those inside starve. Digging for the last one may break into the pulp."
+    },
     "resto_ch45_silver_amalgam": {
         "title": "Sugar Cubes in Syrup",
         "analogy": "Mercury is the syrup and alloy particles are wrapped sugar cubes. Rubbing removes the wrapper, the outside melts and new crystals glue the leftover cubes together."
@@ -4020,6 +4145,31 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "resto_ch46_concept_principles": [
+        {"q": "How many principles?", "a": "Four (TPD p566)."},
+        {"q": "First principle?", "a": "Control the disease (TPD p566)."},
+        {"q": "Pioneers?", "a": "Knight and Hunt, 1984 (TPD p571)."}
+    ],
+    "resto_ch46_site_size_management": [
+        {"q": "Site 2?", "a": "Contact areas (TPD p567)."},
+        {"q": "Size 0?", "a": "No cavitation, may heal (TPD p567)."},
+        {"q": "Glass ionomer in a fissure is called?", "a": "Fissure protection (TPD p568)."}
+    ],
+    "resto_ch46_tunnel_slot_proximal": [
+        {"q": "Depth for a tunnel?", "a": "2 to 2.5 mm below the ridge (TPD p569)."},
+        {"q": "Teeth for a slot?", "a": "Deciduous (TPD p569)."},
+        {"q": "Material for proximal approach?", "a": "Radiopaque glass ionomer (TPD p570)."}
+    ],
+    "resto_ch46_prr_lamination_smart": [
+        {"q": "Group C needs?", "a": "Bevel, unfilled then filled resin (TOP p313)."},
+        {"q": "Why does PRR fail early?", "a": "Insufficient etching (TOP p314)."},
+        {"q": "Etch time in lamination?", "a": "15 seconds (TOP p318)."}
+    ],
+    "resto_ch46_when_to_restore_deep_caries": [
+        {"q": "Partial excavation at 5 years?", "a": "80 percent (AAPD Restorative p2)."},
+        {"q": "Stepwise at 5 years?", "a": "56 percent (AAPD Restorative p2)."},
+        {"q": "Infiltration is for?", "a": "Noncavitated interproximal and white-spot lesions (AAPD Restorative p3)."}
+    ],
     "resto_ch45_silver_amalgam": [
         {"q": "Mercury for lathe-cut alloy?", "a": "About 50 percent (TPD p554)."},
         {"q": "Gamma 2 phase?", "a": "Sn7Hg, in low copper amalgam (TPD p554; TOP p311)."},

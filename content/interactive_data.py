@@ -2,6 +2,55 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "resto_ch46_concept_principles": {
+        "title": "Principle Explorer (TPD p566-567)",
+        "types": [
+            {"name": "Control", "badge": "Step 1", "hemodynamics": "Cariogenic Flora", "summary": "Chlorhexidine is probably the best lavage."},
+            {"name": "Remineralize", "badge": "Step 2", "hemodynamics": "White Spots", "summary": "Needs patient education and cooperation."},
+            {"name": "Minimal Surgery", "badge": "Step 3", "hemodynamics": "Only if Cavitated", "summary": "Plaque cannot be controlled in a cavity."},
+            {"name": "Repair", "badge": "Step 4", "hemodynamics": "Not Replace", "summary": "Each replacement weakens the crown."},
+            {"name": "Pioneers", "badge": "1984", "hemodynamics": "Knight and Hunt", "summary": "Classification: Mount and Hume, 1997."}
+        ]
+    },
+    "resto_ch46_site_size_management": {
+        "title": "Size Explorer (TPD p567-568)",
+        "types": [
+            {"name": "Size 0", "badge": "No Cavity", "hemodynamics": "May Heal", "summary": "Seal the fissure; watch the contact area."},
+            {"name": "Size 1", "badge": "Smallest", "hemodynamics": "Just into Dentin", "summary": "Instrument only the defect."},
+            {"name": "Size 2", "badge": "Moderate", "hemodynamics": "Crown Still Strong", "summary": "Laminate if load is in doubt."},
+            {"name": "Size 3", "badge": "Enlarged", "hemodynamics": "Cusp May Split", "summary": "Protect the remaining crown."},
+            {"name": "Size 4", "badge": "Extensive", "hemodynamics": "Cusp Lost", "summary": "Transitional glass ionomer first."}
+        ]
+    },
+    "resto_ch46_tunnel_slot_proximal": {
+        "title": "Proximal Design Explorer (TPD p569-570; TOP p318-320)",
+        "types": [
+            {"name": "Tunnel", "badge": "2 to 2.5 mm Below", "hemodynamics": "Ridge Kept", "summary": "Entry from the occlusal fossa."},
+            {"name": "Blind Tunnel", "badge": "Not Cavitated", "hemodynamics": "Wall Left", "summary": "Enamel remineralizes."},
+            {"name": "Slot", "badge": "Deciduous Teeth", "hemodynamics": "Through Ridge", "summary": "Also called minibox."},
+            {"name": "Proximal Approach", "badge": "Side Entry", "hemodynamics": "Radiopaque", "summary": "Adjacent tooth is cut or missing."}
+        ]
+    },
+    "resto_ch46_prr_lamination_smart": {
+        "title": "PRR and Lamination Explorer (TOP p313-318)",
+        "types": [
+            {"name": "Group A", "badge": "Bur 1/2 or Less", "hemodynamics": "Unfilled Resin", "summary": "Deep susceptible fissure."},
+            {"name": "Group B", "badge": "Size 2 Bur", "hemodynamics": "Some Filler", "summary": "Minimal exploratory lesion."},
+            {"name": "Group C", "badge": "Larger Bur", "hemodynamics": "Bevel and Composite", "summary": "Isolated definite caries."},
+            {"name": "Laminate Base", "badge": "Glass Ionomer", "hemodynamics": "Dentin Substitute", "summary": "Ion exchange with dentin."},
+            {"name": "Laminate Top", "badge": "Composite", "hemodynamics": "2.0 mm or More", "summary": "Etch 15 seconds."}
+        ]
+    },
+    "resto_ch46_when_to_restore_deep_caries": {
+        "title": "Deep Caries Explorer (AAPD Restorative p2-3)",
+        "types": [
+            {"name": "Complete", "badge": "All Removed", "hemodynamics": "More Exposures", "summary": "Avoid when exposure is likely."},
+            {"name": "Stepwise", "badge": "2 Visits", "hemodynamics": "56% at 5 Years", "summary": "Temporary filling first."},
+            {"name": "Partial", "badge": "1 Visit", "hemodynamics": "80% at 5 Years", "summary": "Final restoration at once."},
+            {"name": "No Removal", "badge": "Seal Only", "hemodynamics": "Primary Molars", "summary": "Reported at 3 to 10 years."},
+            {"name": "Infiltration", "badge": "Noncavitated", "hemodynamics": "Low Viscosity Resin", "summary": "Also for white spots."}
+        ]
+    },
     "resto_ch45_silver_amalgam": {
         "title": "Amalgam Alloy Explorer (TPD p553-554; TOP p310-311)",
         "types": [
@@ -1373,6 +1422,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch46_tunnel",
+        "title": "Small Occlusal Hole, Ridge Intact",
+        "clue": "A small triangular opening lies in the fossa beside an unbroken marginal ridge; it leads towards the proximal surface.",
+        "diagnosis": "Tunnel cavity preparation.",
+        "viva_pearl": "Used when the lesion is 2 to 2.5 mm below the marginal ridge (TPD p569)."
+    },
+    {
+        "id": "spot_ch46_slot",
+        "title": "Small Notch in a Primary Molar",
+        "clue": "A small box opens the marginal ridge only; the occlusal fissures are untouched.",
+        "diagnosis": "Slot cavity or minibox.",
+        "viva_pearl": "Preferred for small proximal lesions in deciduous teeth (TOP p320)."
+    },
+    {
+        "id": "spot_ch46_laminate",
+        "title": "Two-Layer Filling",
+        "clue": "A section shows a tooth coloured base over dentin, covered by a glossy resin up to enamel margins.",
+        "diagnosis": "Laminated restoration: glass ionomer with composite.",
+        "viva_pearl": "Etch enamel and glass ionomer for 15 seconds only (TOP p318)."
+    },
+    {
         "id": "spot_ch45_gray",
         "title": "Gray Filling in a Primary Molar",
         "clue": "A gray metallic restoration fills the distal of a primary first molar; the gingiva nearby has a bluish spot.",
@@ -1865,6 +1935,23 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch46_designs",
+        "title": "Tunnel versus Slot (TPD p569; TOP p318-320)",
+        "table": [
+            ["Entry", "Tunnel: occlusal fossa", "Slot: marginal ridge"],
+            ["Marginal ridge", "Tunnel: preserved", "Slot: opened"],
+            ["Teeth", "Tunnel: small lesion well below the ridge", "Slot: deciduous teeth"]
+        ]
+    },
+    {
+        "id": "comp_ch46_step_partial",
+        "title": "Stepwise versus Partial Excavation (AAPD Restorative p2)",
+        "table": [
+            ["Visits", "Stepwise: two", "Partial: one"],
+            ["Success at 5 years", "Stepwise: 56 percent", "Partial: 80 percent"]
+        ]
+    },
     {
         "id": "comp_ch45_condition_etch",
         "title": "Conditioning versus Etching (TOP p303-304, p308)",

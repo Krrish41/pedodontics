@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -41,7 +41,8 @@ CHAPTERS = [
             "Sealants: Simonsen 1978; Nagano V 34, IK 26, I 19, U 14, inverted Y 7%; Buonocore 1955, Bowen 1965, Nuva-Seal 1971; 37% acid, 30 s primary, 20 s permanent, wash 30, dry 15, re-etch 10; ages 3-4, 6-7, 11-13 (TPD p280-289; TOP p242).",
             "Fluorides: 1 ppm; ppm = 0.34/E; school 4.5 times; NaF 2% x 4, SnF2 8% yearly, APF 1.23% twice a year; Duraphat 22,600 ppm; supplements 0.25, 0.50, 1.00 mg; safe 8-16, toxic 16-32, lethal 32-64 mg/kg; act at 5 and 15 mg/kg; Dean 0-4, TF 0-9; Nalgonda 1974 (TPD p331-343).",
             "Operative dentistry: Black 1924, Simon VI, Finn, Mount and Hume 1998 (3 x 4); enamel 1 mm; Class I 0.5 mm into dentin, total 1.5-2.0; isthmus 1/2 (TPD) or 1/3 (TOP); 1.6 mm to horn, Rodda 1 mm; pulp 46 and 55 C, 2 mm dentin; Barnum 1864; dam 0.15-0.35 mm; air abrasion 27 or 50 micrometres, 100 psi (TPD p536-551; TOP p280-298).",
-            "Materials: high copper above 12%, creep 0.05-0.09%, condense in 4 min, mercury 50 micrograms per cubic metre; composite Bowen 1962, etch 37%, 20-30 micrometres, 400-500 nm, 1-2 mm layers; Ca(OH)2 pH 12.5-12.8, Hermann; GIC Wilson and Kent 1969, 1.5:1 and 3:1, 10% polyacrylic 10 s, 10 ppm fluoride (TPD p553-564; TOP p299-313)."
+            "Materials: high copper above 12%, creep 0.05-0.09%, condense in 4 min, mercury 50 micrograms per cubic metre; composite Bowen 1962, etch 37%, 20-30 micrometres, 400-500 nm, 1-2 mm layers; Ca(OH)2 pH 12.5-12.8, Hermann; GIC Wilson and Kent 1969, 1.5:1 and 3:1, 10% polyacrylic 10 s, 10 ppm fluoride (TPD p553-564; TOP p299-313).",
+            "Minimal intervention: control, remineralize, minimal surgery, repair; Knight and Hunt 1984, Mount and Hume 1997, 3 sites and sizes 0-4; tunnel 2-2.5 mm below ridge, slot in deciduous teeth, proximal approach radiopaque; laminate etch 15 s; partial excavation 80% vs stepwise 56% (TPD p566-571; TOP p313-320; AAPD Restorative p2-3)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -541,6 +542,24 @@ CHAPTERS = [
 | **GIC set** | Calcium chains first, aluminium later; coat with resin | TOP p303-304 |
 | **Fluoride** | Settles at 10 ppm; rechargeable | TOP p305 |
 | **AAPD choices** | GIC Class I; RMGIC, composite, amalgam, compomer Class I and II in primary teeth | AAPD Restorative p4-6 |"""
+            },
+            {
+                "title": "26. Master Matrix: Minimal Intervention (Chapter 46)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Four principles** | Control, remineralize, minimal surgery, repair | TPD p566-567 |
+| **Pioneers** | Knight and Hunt 1984; Mount and Hume 1997 (TOP 1998) | TPD p567; TOP p286 |
+| **Sites** | 1 pits and fissures, 2 contact, 3 cervical | TPD p567 |
+| **Sizes** | 0 no cavity, 1 smallest, 2 moderate, 3 cusp at risk, 4 cusp lost | TPD p567 |
+| **Proximal caries speed** | Up to 4 years in enamel and 4 more in dentin | TPD p568 |
+| **Transitional GIC** | Replace after 3 months or more | TPD p568 |
+| **Tunnel** | 2 to 2.5 mm below ridge; triangular entry from the fossa | TPD p569; TOP p318 |
+| **Slot** | Deciduous teeth; through the ridge; leave the axial wall | TPD p569; TOP p320 |
+| **Proximal approach** | Adjacent tooth cut or missing; radiopaque material | TPD p570; TOP p320 |
+| **PRR** | A unfilled, B some filler, C bevel and composite | TOP p313 |
+| **Lamination** | Etch 15 s; 2.0 mm deep; increments 3.0 mm; 40 s | TOP p318 |
+| **Deep caries** | Partial 80 percent, stepwise 56 percent at 5 years | AAPD Restorative p2 |
+| **Resin infiltration** | Noncavitated interproximal and white-spot lesions | AAPD Restorative p3 |"""
             }
         ]
     }
