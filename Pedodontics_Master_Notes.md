@@ -8847,7 +8847,7 @@ Done by **professional removal**, by **patient-performed hygiene**, or both *(TP
 | **Mercurochrome preparation** | Mercurochrome 1.5 g; water 30 mL; oil of peppermint 3 drops; artificial noncalorigenic sweetener |
 | **Bismark brown (Easlick's solution)** | Bismark brown 3.0 g; ethyl alcohol 10 mL; glycerin 120 mL; flavoring agent 1 drop |
 | **Erythrosine, topical** | Erythrosine 0.8 g; water 100 mL; alcohol (95 percent) 10.0 mL; oil of peppermint 2 drops |
-| **Erythrosine, tablet** | FD and C red no. 3, 15.0 mg; sodium chloride 0.747; sodium sucaryl 0.747; calcium stearate 0.975; soluble saccharin 0.186; white oil 0.124; flavoring 2.239 percent |
+| **Erythrosine, tablet** | FD and C red no. 3, 15.0 mg; sodium chloride 0.747, sodium sucaryl 0.747, calcium stearate 0.975, soluble saccharin 0.186, white oil 0.124 and flavoring 2.239 (all percent) |
 | **Two-tone solution** (Block and co-workers, 1975) | FD and C **green no. 3** and **red no. 3**. **Thicker (older) plaque stains blue, thinner (newer) stains red** |
 | **Plak light system** (Squillaro and co-workers) | Sodium fluorescein; glycerin 75 percent; FD and C yellow no. 8 |
 
@@ -9077,19 +9077,19 @@ Draw a **toothpaste tube cut into bands** in proportion to the components with o
 | **Tang dynasty, China** | First bristle toothbrush found |
 | **1223** | Japanese Zen master Dogen Kigen records monks in China using horse-tail hair on an ox-bone handle |
 | **17th century; 1690** | Adopted in Europe; the word "toothbrush" in Anthony Wood's autobiography |
-| **1780** | **William Addis**, England: first mass-produced brush, conceived in prison from a bone and bristles (Wisdom Toothbrushes) |
+| **1780** | **William Addis**, England, a rag picker jailed in 1770: first mass-produced brush, conceived in prison from a bone and bristles in place of a rag with soot and salt (Wisdom Toothbrushes) |
 | **1857** | First patent, **HN Wadsworth**, US 18,653; US mass production only in 1885; bone handle, Siberian boar hair |
 | **1900s** | Celluloid replaces bone handles |
 | **24 February 1938** | First **nylon** bristle brush, **DuPont** |
 | **1954** | First **electric** brush, **Dr Philippe-Guy Woog**, Switzerland (Broxo SA); ran on AC line voltage; for limited motor skill and orthodontic patients |
 | **1959 / 1960** | Broxodent in the USA by Squibb (p302 gives 1959, p300 gives 1960) |
-| **1961** | General Electric rechargeable cordless brush; bulky, sealed NiCad batteries |
+| **1961** | General Electric rechargeable cordless brush with a charging stand; bulky; sealed NiCad batteries, so the whole unit was discarded when they failed |
 | **1980** | **Reach**, Johnson and Johnson: first specialized design, modified angulation |
 | **1987** | **Interplak**, first rotary action electric brush for home use |
 | **2000** | Low-price power brushes become popular |
 | **January 2003** | Toothbrush voted number one invention, Lemelson-MIT survey |
 
-**Print note:** the timeline credits the bristle brush to China in **1223**, while the text places it in the earlier **Tang dynasty** and uses 1223 for Kigen's record.
+**Print note:** the timeline credits the bristle brush to China in **1223**, while the text places it in the earlier **Tang dynasty** and uses 1223 for Kigen's record. Page 301 prints natural bristles as coming from "logs"; **hogs** is probably meant *(extra: not in the source)*.
 
 
 #### 3. Parts and ADA Specifications
@@ -9292,7 +9292,8 @@ Draw a **manual brush** labelled head, shank and handle with the ADA numbers, **
 
 * Jenkins suggested that brushing **before a meal is optimal**.
 * **Reason:** saliva is a good **remineralizing agent**; it neutralizes and buffers the low pH caused by acidic foods and fermentable carbohydrates. Brushing **after** meals may remove saliva and reduce remineralization.
-* **Graph:** with brushing before sugar, plaque pH dips only slightly and stays in the range where **enamel is insoluble**. Without it, pH falls below the critical line within about 5 minutes and recovers above it by about 15 minutes; brushing after food falls within this acid period.
+* **Graph 1, brushing before sugar:** plaque pH dips only slightly and stays in the range where **enamel is insoluble**.
+* **Graph 2, brushing after sugar:** pH falls to about 4.9, below the line where enamel dissolves, by about 5 minutes. It recovers above the line by about 15 minutes and is back to its starting level by about 30 minutes *(values read from the curve)*.
 
 
 #### 4. Tongue Cleansing
@@ -9439,14 +9440,14 @@ The usual interdental aids are **dental floss, interproximal brush, wooden tips,
 6. Pass below the gingival margin, **curve around the tooth**, press, and slide up and down. Loop over the distal of the last tooth and teeth next to edentulous areas.
 
 ### String Method *(TPD p307-309)*
-1. Take **18 inches**; wind around the middle fingers. Leave **1 to 2 inches** between thumbs and index fingers. Thumbs direct floss for upper teeth.
+1. Take **18 inches**; wrap **2 to 3 inches** around the middle finger of each hand. Leave **1 to 2 inches** between thumbs and index fingers. Thumbs direct floss for upper teeth.
 2. Index fingers guide it for lower teeth.
 3. Use a gentle **zig-zag** motion. Do not snap. Contour around the side of the tooth.
 4. Slide up and down and under the gumline; a clean section for each tooth.
 
 ### Circle Method *(TPD p307, p309; steps read from page image)*
 1. Take about **10 to 12 inches**; make a circle, about the size of an **orange**, that fits the fingers without the thumbs.
-2. **Double knot** it so that it does not slip.
+2. **Double knot** it so that it does not slip; keep the knot to the left of the working area.
 3. Place the middle, ring and little fingers of both hands inside and keep it taut.
 4. Upper left: left thumb and right index. Upper right: right thumb and left index.
 5. Not more than **1 inch** between thumb and index (index fingers only for lower teeth).
@@ -9462,7 +9463,7 @@ The usual interdental aids are **dental floss, interproximal brush, wooden tips,
 
 *(TPD Reference, p308)*
 
-* The **col is not keratinized** and is open to bacterial invasion. Too much pressure, especially with **fine floss**, can destroy the attachment. This matters most in **children with erupting teeth**, whose epithelium is less firmly attached.
+* The **col is not keratinized** and is open to bacterial invasion. Too much pressure, especially with **fine floss**, which tears more easily, can destroy the attachment. This matters most in **children with erupting teeth**, whose epithelium is less firmly attached.
 * Do not hold a **long piece** between the fingers for insertion.
 * Do not **snap** through the contact.
 * **Not all children can floss.** Ability depends on age, manual dexterity and hand-eye coordination.
@@ -9475,7 +9476,7 @@ The usual interdental aids are **dental floss, interproximal brush, wooden tips,
 * For **large, irregular or concave** surfaces next to **wide** interdental spaces.
 * Insert interproximally; short back and forth strokes.
 * Diameter **slightly larger than the embrasure**, so bristles press on the tooth.
-* Single-tufted brushes help on the lingual of mandibular molars and premolars, where the tongue impedes a regular brush.
+* Single-tufted brushes help on the lingual of mandibular molars and premolars, where the tongue impedes a regular brush. The source prints "slightly effective"; **highly** effective is probably meant *(extra: not in the source)*.
 * **Shape:** tapered (Christmas tree) or nontapered (bottle neck).
 * **ISO 16409:2006**, sizes 1 to 7 by **passage hole diameter (PHD)**.
 
@@ -9655,9 +9656,9 @@ Binds to teeth, mucosa, pellicle and saliva. After one rinse **saliva is antibac
 
 | Agent | Nature and dose | Mechanism | Effect | Adverse effects |
 | :--- | :--- | :--- | :--- | :--- |
-| **Essential oils (Listerine)** | Oldest mouthwash; thymol, eucalyptol, menthol, methyl salicylate | Cell wall disruption; inhibits bacterial enzymes. Anti-inflammatory, prostaglandin synthetase inhibitor (**Goodson 1985**); free radical scavenger (**Kuehl 1977**) | Plaque 20-34, gingivitis 28-34 percent less | Initial burning, bitter taste |
-| **Quaternary ammonium: cetylpyridinium chloride** | Cationic, 0.05 percent; Cepacol 0.05, Scope 0.45 percent (as printed) | Ruptures cell wall, alters cytoplasm. Binds plaque strongly but is **released rapidly** | Less effective than chlorhexidine | Yellow-brown tongue and gingival margin stain, burning, occasional desquamation |
-| **Triclosan** | Trichloro-2-hydroxyl diphenyl ether; bisphenol; **nonionic** germicide of low toxicity | Broad spectrum; inhibits cyclo-oxygenase and lipoxygenase | Anti-inflammatory; binds poorly, so it is combined | **No stain** |
+| **Essential oils (Listerine)** | Oldest mouthwash; thymol, eucalyptol, menthol, methyl salicylate | Cell wall disruption; inhibits bacterial enzymes. Anti-inflammatory, prostaglandin synthetase inhibitor (**Goodson 1985**); free radical scavenger (**Kuehl 1977**), so it should affect leukocyte activity | Plaque 20-34, gingivitis 28-34 percent less | Initial burning, bitter taste |
+| **Quaternary ammonium: cetylpyridinium chloride** | Cationic, 0.05 percent; Cepacol 0.05, Scope 0.45 percent (as printed) | Ruptures cell wall, alters cytoplasm. Binds oral tissues less strongly than bisbiguanides; binds plaque and teeth strongly but is **released rapidly** | Less effective than chlorhexidine | Yellow-brown tongue and gingival margin stain, burning, occasional desquamation |
+| **Triclosan** | Trichloro-2-hydroxyl diphenyl ether; bisphenol; **nonionic** germicide of low toxicity | In dentifrices and rinses. Broad spectrum; inhibits cyclo-oxygenase and lipoxygenase, so less prostaglandin and leukotriene | Anti-inflammatory; binds poorly, so it is combined | **No stain** |
 | **Sanguinarine** | Alkaloid of bloodroot, *Sanguinaria canadensis*; extract 0.03 percent (0.01 percent sanguinarine, 0.2 percent zinc chloride) | Not given | Plaque 17-42, gingivitis 18-57 percent less | Initial burning |
 | **Propolis** (printed "Propoile") | Bee product: wax, plant extracts; flavones, flavanones, flavonols | Not given | Very low clinical effectiveness but significant plaque inhibition | Not given |
 | **Stannous fluoride** | Aqueous gel; **0.04 percent** most effective (as printed); once or twice daily | Interferes with bacterial synthesis, metabolism and aggregation | Also lowers enamel solubility, aids mineralization | Not given in this chapter |
@@ -9804,6 +9805,7 @@ Draw a **bacterial cell** with a negative wall, positive chlorhexidine molecules
 * **Who holds the brush?** Parent, parent, parent with child, child with supervision, child alone *(TPD p314-315)*.
 * **Catch question:** what fails in adolescence, skill or will? Will *(TPD p315)*.
 * **Catch question:** should a toddler be stopped from brushing? No; encourage it, then finish the job *(TPD p314)*.
+* **Summary line of the chapter:** clean with **warm gauze** as soon as teeth erupt, later shift to a **finger brush** *(TPD p315)*.
 * **Later stages in detail,** with diet, fluoride and injuries, are in the parent counseling topics *(TOP p226-230)*.
 
 

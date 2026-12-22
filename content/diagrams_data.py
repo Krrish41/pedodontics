@@ -2689,7 +2689,7 @@ def _svg_ch27_techniques():
     p.append('<path d="M70 466 V566 H470" stroke="#94a3b8" stroke-width="2" fill="none"/><path d="M70 530 H470" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 4"/>')
     p.append('<path d="M70 478 H120 L170 488 L230 480 H470" stroke="#34d399" stroke-width="3" fill="none"/><path d="M70 480 H120 L180 552 H230 L290 530 L450 478" stroke="#f43f5e" stroke-width="3" fill="none"/>')
     p.append('<text x="30" y="484" fill="#cbd5e1" font-size="12">pH 7</text><text x="30" y="556" fill="#cbd5e1" font-size="12">pH 5</text><text x="476" y="534" fill="#7dd3fc" font-size="12.5">enamel dissolves below</text>')
-    p.append('<text x="500" y="476" fill="#6ee7b7" font-size="13" font-weight="700">Brushed before sugar: small dip</text><text x="500" y="500" fill="#fda4af" font-size="13" font-weight="700">Not brushed before: deep fall</text><text x="476" y="566" fill="#cbd5e1" font-size="12.5">Saliva left in place remineralizes</text></svg>')
+    p.append('<text x="500" y="476" fill="#6ee7b7" font-size="13" font-weight="700">Brushed before sugar: small dip</text><text x="500" y="500" fill="#fda4af" font-size="13" font-weight="700">Brushed after sugar: deep fall</text><text x="476" y="566" fill="#cbd5e1" font-size="12.5">Saliva left in place remineralizes</text></svg>')
     return "".join(p)
 
 
