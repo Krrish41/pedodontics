@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 8, Chapter 38 (Dental Caries); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -27,7 +27,8 @@ CHAPTERS = [
             "Behavior management: Wright 1975; Frankl scale 1962 with Wright's symbols; tell-show-do, Addleston 1959; HOME, Jordan 1920, 3-6 years, not more than 20-30 s (TPD p215-230; TOP p146-159).",
             "Sedation: nitrous oxide 30% with 70% oxygen, 100% oxygen 5 min after; oral midazolam 0.5-0.75 mg/kg; chloral hydrate 50 mg/kg; flumazenil 0.01 mg/kg; naloxone 0.1 mg/kg (TPD p243-253).",
             "Special child: mental retardation - one instruction at a time; cerebral palsy - stabilize the head; autism - consistency; blind - feel-show-do; deaf - face the patient (TPD p255-259). Third molars erupt at 17-21, roots by 25 (TOP p176-177).",
-            "Caries: Newbrun 1989, Shafer 1993; Keyes and Jordan 1960; Orland 1954; Stephan and Miller 1944, critical pH 5.5, recovery 30-60 min; Miller 1889; Hopewood DMF 1.6 vs 10.7; Vipeholm 436 patients; Turku xylitol (TPD p466-479)."
+            "Caries: Newbrun 1989, Shafer 1993; Keyes and Jordan 1960; Orland 1954; Stephan and Miller 1944, critical pH 5.5, recovery 30-60 min; Miller 1889; Hopewood DMF 1.6 vs 10.7; Vipeholm 436 patients; Turku xylitol (TPD p466-479).",
+            "Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD p490-497; TOP p194-202)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -67,7 +68,10 @@ CHAPTERS = [
             "Emotional disorder specific to adolescence? (Answer: Acute identity confusion [TOP p178].)",
             "Critical pH of enamel? (Answer: About 5.5 [TPD p472].)",
             "Four zones of enamel caries? (Answer: Translucent, dark, body, surface [TPD p473].)",
-            "Main lesson of Vipeholm? (Answer: Retentive sugar between meals is worst [TPD p479].)"
+            "Main lesson of Vipeholm? (Answer: Retentive sugar between meals is worst [TPD p479].)",
+            "Window of infectivity? (Answer: 7-24 months; second 6-12 years [TOP p196].)",
+            "Snyder test yellow at 24 hours? (Answer: Marked caries activity [TPD p493].)",
+            "Green sector of the Cariogram? (Answer: Chance of avoiding caries [TPD p495].)"
         ],
         "sections": [
             {
@@ -234,6 +238,25 @@ CHAPTERS = [
 | **Sweeteners** | TPD p479-481 | Saccharin oldest, aspartame most used | 0.5 to 9000 times |
 | **Vaccine** | Taubman and Smith | AgI/II, GTF, GBP | S-IgA 100-300 ug/mL |
 | **Replacement therapy** | Hillman | BCS3-L1, mutacin 1140 | Single 3 min application |"""
+            },
+            {
+                "title": "12. Master Matrix: Caries Risk Assessment (Chapter 39)",
+                "content": """| Item | Author (year) | Key point | Key numbers |
+| :--- | :--- | :--- | :--- |
+| **Tetralogy** | Newbrun 1982 | Tooth, flora, substrate, time | TOP p194 |
+| **Window of infectivity** | Printed Carfield 1993 | Erupting primary teeth | 7-24 months; second 6-12 years (TOP p196) |
+| **Risk / activity** | TPD p490 | Future / present | - |
+| **High risk child** | TOP p200 | Sugar, xerostomia, plaque | Solid over 3, liquid over 5; S. mutans over 10^5 |
+| **Strip Mutans** | Jensen and Bratthall 1989 | Sucrose broth with bacitracin | 1 min chew; 48 h; class 0-3 (TPD p492) |
+| **Adherence method** | TPD p492 | Growth on glass | 0.1 mL; 60 degrees; 24 h |
+| **Lactobacillus count** | Hadley 1933; Larmas 1975 | Rogosa agar; dip slide | 4 days; over 10,000 marked |
+| **Snyder** | Snyder | Bromcresol green, pH 4.7-5 | 0.2 mL; 24, 48, 72 h (TPD p493) |
+| **Alban** | - | Simplified Snyder | 60 g/L; 98.6 F; 4 days |
+| **Swab** | Grainger 1965 | No saliva collection | pH 4.1 to over 4.6; 48 h |
+| **Reductase** | Treatex kit | Diazoresorcinol | 5 mL; 15 min; score 1-5 |
+| **Buffer** | Dentobuff | Acid from pH 7 to 6 | 0.05 N lactic acid; 5 min |
+| **Cariogram** | Krasse; Bratthall 1997 | Green, dark blue, red, light blue, yellow | 5 sectors (TPD p495-496) |
+| **CAT / pathway** | AAPD | Low, moderate, high | Decay 24, 24, 12 months; recall 6-12, 6, 3 months |"""
             }
         ]
     }

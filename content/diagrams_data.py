@@ -1592,8 +1592,155 @@ def _svg_ch38_vaccine():
     return "".join(p)
 
 
+def _svg_ch39_tetralogy():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="CARIES TETRALOGY WITH SECONDARY FACTORS (TOP p194-195)")]
+    p.append('<circle cx="410" cy="214" r="166" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="8 5"/>')
+    p.append('<rect x="276" y="38" width="268" height="22" rx="6" fill="#0b1329"/><text x="410" y="53" fill="#5eead4" font-size="11" font-weight="700" text-anchor="middle">SALIVA: flow rate, pH, buffering, composition</text>')
+    for cx, cy, col, t, tx, ty in [(410, 160, "#34d399", "FLORA", 410, 104), (352, 216, "#38bdf8", "TOOTH", 296, 220), (468, 216, "#c4b5fd", "TIME", 524, 220), (410, 272, "#fbbf24", "SUBSTRATE", 410, 334)]:
+        p.append(f'<circle cx="{cx}" cy="{cy}" r="84" fill="{col}" fill-opacity="0.15" stroke="{col}" stroke-width="2"/>')
+        p.append(f'<text x="{tx}" y="{ty}" fill="{col}" font-size="12" font-weight="700" text-anchor="middle">{t}</text>')
+    p.append('<text x="410" y="221" fill="#fecdd3" font-size="13" font-weight="700" text-anchor="middle">CARIES</text>')
+    p.append(_panel(16, 110, 200, 190, "TOOTH", "#38bdf8"))
+    p.append(_lines(116, 160, ["Age", "Fluorides", "Morphology", "Nutrition", "Trace elements", "Carbonate level"], 11, 22, anchor="middle"))
+    p.append(_panel(604, 60, 200, 124, "FLORA", "#34d399"))
+    p.append(_lines(704, 108, ["S. mutans", "Oral hygiene", "Fluoride in plaque"], 11, 22, anchor="middle"))
+    p.append(_panel(604, 200, 200, 172, "SUBSTRATE", "#fbbf24"))
+    p.append(_lines(704, 248, ["Oral clearance", "Oral hygiene", "Detergency of food", "Frequency of eating", "Carbohydrate type, amount"], 11, 23, anchor="middle"))
+    for i, (ph, a, b, col) in enumerate([("pH 6.8 - 6.0", "H+ meets phosphate", "in saliva and plaque", "#34d399"), ("pH 5.5 - 5.0 (critical)", "Hydroxyapatite dissolves", "fluorapatite forms", "#fbbf24"), ("pH 4.5 - 3.5", "Both apatites", "dissolve", "#f43f5e")]):
+        p.append(_box(20 + i * 264, 420, 252, 80, col, [(ph, col, True), (a, "#e2e8f0", False), (b, "#e2e8f0", False)], 12))
+        if i < 2:
+            p.append(_arrow(272 + i * 264, 460, 284 + i * 264, 460))
+    p.append('<text x="410" y="408" fill="#94a3b8" font-size="11" text-anchor="middle">Demineralization runs left to right, remineralization right to left (McIntyre et al 1998)</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch39_balance():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="HIGH RISK VERSUS LOW RISK CHILD (TOP p200)")]
+    p.append('<path d="M410 60 L410 112" stroke="#94a3b8" stroke-width="4"/><path d="M190 98 L630 70" stroke="#fda4af" stroke-width="5" stroke-linecap="round"/><circle cx="410" cy="84" r="8" fill="#f43f5e"/>')
+    p.append('<path d="M190 98 V126 M630 70 V126" stroke="#94a3b8" stroke-width="2"/>')
+    p.append(_panel(20, 126, 340, 346, "HIGH RISK", "#f43f5e"))
+    p.append(_panel(460, 126, 340, 346, "LOW RISK", "#34d399"))
+    rows = [("Social", "Low status, caries in siblings", "Aware, motivated"), ("Medical", "Xerostomia, syrups, handicap", "Healthy, normal birth"),
+            ("Diet", "Solid sugar over 3, liquid over 5", "Sugar in limits"), ("Fluoride", "Deficient, none used", "Optimum water, toothpaste"),
+            ("Hygiene", "Poor, excess plaque", "Fair"), ("Saliva", "Low buffer", "High buffer"), ("S. mutans", "More than 100,000", "Less than 100,000")]
+    for i, (n, a, b) in enumerate(rows):
+        y = 168 + i * 42
+        p.append(f'<rect x="368" y="{y}" width="84" height="30" rx="6" fill="#13223e"/><text x="410" y="{y + 19}" fill="#fcd34d" font-size="11.5" font-weight="700" text-anchor="middle">{n}</text>')
+        p.append(f'<text x="190" y="{y + 19}" fill="#e2e8f0" font-size="12" text-anchor="middle">{a}</text><text x="630" y="{y + 19}" fill="#e2e8f0" font-size="12" text-anchor="middle">{b}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch39_microbial():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="CHAIR-SIDE MICROBIAL TESTS (TPD p491-493; TOP p201-202)")]
+    p.append(_panel(16, 52, 788, 190, "STRIP MUTANS (DENTOCULT SM): MUTANS STREPTOCOCCI", "#38bdf8"))
+    st = [("Discs", "15 min in broth"), ("Chew", "paraffin 1 min"), ("Strip", "turned in mouth"), ("Withdraw", "closed lips"), ("Incubate", "48 h, 35-37 C")]
+    for i, (a, b) in enumerate(st):
+        p.append(_box(30 + i * 154, 92, 132, 54, "#38bdf8", [(a, "#7dd3fc", True), (b, "#e2e8f0", False)], 11.5))
+        if i < 4:
+            p.append(_arrow(163 + i * 154, 119, 183 + i * 154, 119))
+    for i in range(4):
+        x = 180 + i * 120
+        p.append(f'<rect x="{x}" y="166" width="84" height="30" rx="5" fill="#e2e8f0"/>')
+        for k in range([0, 4, 12, 27][i]):
+            p.append(f'<circle cx="{x + 8 + (k % 9) * 8.5}" cy="{173 + (k // 9) * 8}" r="2.4" fill="#1d4ed8"/>')
+        p.append(f'<text x="{x + 42}" y="216" fill="#e2e8f0" font-size="11" text-anchor="middle">Class {i}</text>')
+    p.append('<text x="674" y="185" fill="#fda4af" font-size="11">Class 3 = 10^6 CFU/mL</text>')
+    p.append(_panel(16, 260, 788, 204, "DENTOCULT LB: LACTOBACILLI (LARMAS 1975)", "#fbbf24"))
+    for i, (a, b) in enumerate([("Saliva", "undiluted, over slide"), ("Dip slide", "modified Rogosa agar"), ("Incubate", "4 days at 37 C"), ("Compare", "with model chart")]):
+        p.append(_box(30 + i * 194, 300, 166, 54, "#fbbf24", [(a, "#fcd34d", True), (b, "#e2e8f0", False)], 11.5))
+        if i < 3:
+            p.append(_arrow(197 + i * 194, 327, 223 + i * 194, 327))
+    for i, (r, t, col) in enumerate([("0-1000", "Little or none", "#34d399"), ("1000-5000", "Slight", "#a3e635"), ("5000-10,000", "Moderate", "#fbbf24"), ("Over 10,000", "Marked", "#f43f5e")]):
+        p.append(f'<rect x="{30 + i * 190}" y="378" width="190" height="24" fill="{col}" fill-opacity="0.75"/><text x="{125 + i * 190}" y="395" fill="#0b1329" font-size="12" font-weight="700" text-anchor="middle">{r}</text><text x="{125 + i * 190}" y="422" fill="{col}" font-size="12" text-anchor="middle">{t}</text>')
+    p.append('<text x="410" y="448" fill="#94a3b8" font-size="11" text-anchor="middle">Lactobacilli per mL of saliva and caries activity</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch39_colors():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="READING THE CARIES ACTIVITY TESTS (TPD p493-495)")]
+    Y, G, B = "#facc15", "#22c55e", "#3b82f6"
+    p.append(_panel(16, 52, 386, 222, "SNYDER: BROMCRESOL GREEN", "#fbbf24"))
+    for i, (h, yv, gv) in enumerate([("24 h", "Marked", "Incubate"), ("48 h", "Definite", "Incubate"), ("72 h", "Limited", "Inactive")]):
+        x = 44 + i * 118
+        p.append(f'<text x="{x + 50}" y="98" fill="#e2e8f0" font-size="12" font-weight="700" text-anchor="middle">{h}</text>')
+        for k, (col, v) in enumerate([(Y, yv), (G, gv)]):
+            xx = x + 8 + k * 50
+            p.append(f'<path d="M{xx} 110 V196 A14 14 0 0 0 {xx + 28} 196 V110" fill="none" stroke="#cbd5e1" stroke-width="2"/><path d="M{xx + 2} 140 V196 A12 12 0 0 0 {xx + 26} 196 V140 Z" fill="{col}"/>')
+            p.append(f'<text x="{xx + 14}" y="{230 + k * 20}" fill="{col}" font-size="11" font-weight="700" text-anchor="middle">{v}</text>')
+    p.append(_panel(418, 52, 386, 222, "REDUCTASE: DIAZORESORCINOL", "#c4b5fd"))
+    for i, (c, n, t, v) in enumerate([("#3b82f6", "Blue", "15 min", "Non"), ("#c084fc", "Orchid", "15 min", "Slight"), ("#ef4444", "Red", "15 min", "Moderate"), ("#ef4444", "Red", "At once", "High"), ("#f8fafc", "White", "At once", "Extreme")]):
+        x = 456 + i * 76
+        p.append(f'<circle cx="{x}" cy="130" r="24" fill="{c}"/><text x="{x}" y="135" fill="#0b1329" font-size="15" font-weight="700" text-anchor="middle">{i + 1}</text>')
+        p.append(_lines(x, 176, [n, t, v], 11, 20, anchor="middle"))
+    p.append('<text x="611" y="256" fill="#94a3b8" font-size="11" text-anchor="middle">Score 1 non-conducive to 5 extremely conducive</text>')
+    p.append(_panel(16, 290, 788, 106, "SWAB TEST (GRAINGER 1965): pH AFTER 48 HOURS", "#38bdf8"))
+    for i, (a, b, col) in enumerate([("4.1", "Marked", "#f43f5e"), ("4.2-4.4", "Active", "#fb923c"), ("4.5-4.6", "Slightly active", "#facc15"), ("Over 4.6", "Inactive", "#34d399")]):
+        x = 34 + i * 188
+        p.append(f'<rect x="{x}" y="328" width="188" height="24" fill="{col}" fill-opacity="0.8"/><text x="{x + 94}" y="345" fill="#0b1329" font-size="12" font-weight="700" text-anchor="middle">{a}</text><text x="{x + 94}" y="374" fill="{col}" font-size="12" text-anchor="middle">{b}</text>')
+    p.append(_panel(16, 410, 788, 94, "DENTOBUFF STRIP: BUFFER CAPACITY, READ WITHIN 5 MINUTES", "#34d399"))
+    for i, (c, t) in enumerate([(Y, "Yellow: low"), (G, "Green: intermediate"), (B, "Blue: normal")]):
+        x = 110 + i * 240
+        p.append(f'<rect x="{x}" y="450" width="36" height="36" rx="5" fill="{c}"/><text x="{x + 48}" y="473" fill="#e2e8f0" font-size="12.5">{t}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch39_cariogram():
+    import math
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="CARIOGRAM: FIVE SECTORS (TPD p495-496; TOP p202)")]
+    cx, cy, r = 210, 236, 150
+    secs = [("Chance to avoid caries", 56, "#16a34a"), ("Diet", 9, "#1e3a8a"), ("Bacteria", 18, "#dc2626"), ("Susceptibility", 9, "#38bdf8"), ("Circumstances", 9, "#facc15")]
+    tot = sum(v for _, v, _ in secs)
+    a = math.radians(160)
+    for n, v, col in secs:
+        b = a + 2 * math.pi * v / tot
+        big = 1 if v / tot > 0.5 else 0
+        p.append(f'<path d="M{cx} {cy} L{cx + r * math.cos(a):.1f} {cy + r * math.sin(a):.1f} A{r} {r} 0 {big} 1 {cx + r * math.cos(b):.1f} {cy + r * math.sin(b):.1f} Z" fill="{col}" stroke="#0b1329" stroke-width="3"/>')
+        m = (a + b) / 2
+        p.append(f'<text x="{cx + r * 0.68 * math.cos(m):.1f}" y="{cy + r * 0.68 * math.sin(m) + 4:.1f}" fill="{"#0b1329" if col in ("#facc15", "#38bdf8") else "#ffffff"}" font-size="13" font-weight="700" text-anchor="middle">{v}%</text>')
+        a = b
+    notes = [("#16a34a", "GREEN: chance of avoiding caries", "What is left; bigger is better"), ("#1e3a8a", "DARK BLUE: diet", "Contents and frequency"), ("#dc2626", "RED: bacteria", "Plaque amount and mutans streptococci"),
+             ("#38bdf8", "LIGHT BLUE: susceptibility", "Fluoride program, saliva secretion, buffer capacity"), ("#facc15", "YELLOW: circumstances", "Caries experience and related diseases")]
+    for i, (c, t, s) in enumerate(notes):
+        y = 70 + i * 66
+        p.append(f'<rect x="410" y="{y}" width="394" height="56" rx="8" fill="#13223e"/><rect x="410" y="{y}" width="14" height="56" rx="4" fill="{c}" stroke="#94a3b8" stroke-width="0.6"/>')
+        p.append(f'<text x="438" y="{y + 23}" fill="#f8fafc" font-size="12.5" font-weight="700">{t}</text><text x="438" y="{y + 42}" fill="#cbd5e1" font-size="11.5">{s}</text>')
+    p.append('<text x="410" y="430" fill="#94a3b8" font-size="11" text-anchor="middle">Example values from TPD p496. Krasse laid the foundation; Bratthall 1997 developed the program</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch39_ladder():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="CARIES RISK: CRITERIA AND CARE PATHWAY (TPD p497; AAPD p4-5)")]
+    rows = [("HIGH RISK", "#f43f5e", ["Decay within 12 months", "More than one white spot area", "Between-meal sugar 3 or more", "Active decay in the mother"], ["Recall 3 months; radiographs 6 months", "Topical fluoride every 3 months", "38 percent SDF on cavitated lesions", "Restore; interim restorations"]),
+            ("MODERATE RISK", "#fbbf24", ["Decay within 24 months", "One white spot area; gingivitis", "Between-meal sugar 1-2", "Irregular dental care"], ["Recall 6 months; radiographs 6-12", "Topical fluoride every 6 months", "Active surveillance of white spots", "Restore cavitated lesions"]),
+            ("LOW RISK", "#34d399", ["No decay in 24 months", "No white spots or plaque", "Sugar mainly at mealtimes", "Dental home"], ["Recall 6-12; radiographs 12-24 months", "Fluoridated water and toothpaste", "Diet counseling and sealants", "Surveillance"])]
+    p.append('<text x="190" y="66" fill="#94a3b8" font-size="12" font-weight="700" text-anchor="middle">TEXTBOOK CAT CRITERIA</text><text x="636" y="66" fill="#94a3b8" font-size="12" font-weight="700" text-anchor="middle">AAPD PATHWAY</text>')
+    for i, (t, col, a, b) in enumerate(rows):
+        y = 78 + i * 136
+        p.append(f'<rect x="20" y="{y}" width="340" height="122" rx="8" fill="#13223e" stroke="{col}" stroke-width="1.6"/><rect x="466" y="{y}" width="340" height="122" rx="8" fill="#13223e" stroke="{col}" stroke-width="1.6"/>')
+        w = t.split(" ")
+        p.append(f'<rect x="368" y="{y + 30}" width="90" height="62" rx="8" fill="{col}"/><text x="413" y="{y + 57}" fill="#0b1329" font-size="12" font-weight="700" text-anchor="middle">{w[0]}</text><text x="413" y="{y + 75}" fill="#0b1329" font-size="12" font-weight="700" text-anchor="middle">{w[1]}</text>')
+        p.append(_lines(190, y + 30, a, 12, 25, anchor="middle"))
+        p.append(_lines(636, y + 30, b, 12, 25, anchor="middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "caries_ch39_etiology_risk_factors" in ch_id:
+        return _svg_ch39_tetralogy()
+    if "caries_ch39_risk_definitions_high_risk" in ch_id:
+        return _svg_ch39_balance()
+    if "caries_ch39_microbial_tests" in ch_id:
+        return _svg_ch39_microbial()
+    if "caries_ch39_activity_tests_buffer" in ch_id:
+        return _svg_ch39_colors()
+    if "caries_ch39_cariogram" in ch_id:
+        return _svg_ch39_cariogram()
+    if "caries_ch39_cat_aapd_pathways" in ch_id:
+        return _svg_ch39_ladder()
     if "caries_ch38_definition_classification" in ch_id:
         return _svg_ch38_classification()
     if "caries_ch38_epidemiology_decline" in ch_id:
@@ -1714,6 +1861,30 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "caries_ch39_etiology_risk_factors": {
+        "title": "Fire Needs Four Things",
+        "analogy": "Fuel, a spark, something to burn and enough time make a fire. Remove any one and it goes out: that is the caries tetralogy."
+    },
+    "caries_ch39_risk_definitions_high_risk": {
+        "title": "Weather Forecast, Not a Thermometer",
+        "analogy": "A thermometer tells today's temperature, like an activity test. A forecast tells what is coming, like risk assessment."
+    },
+    "caries_ch39_microbial_tests": {
+        "title": "Counting Ants on Sugar",
+        "analogy": "Leave a strip out and count the ants that stick to it. Many ants mean the kitchen invites them, though the wall may still be sound."
+    },
+    "caries_ch39_activity_tests_buffer": {
+        "title": "How Fast Does the Milk Turn Sour?",
+        "analogy": "Milk full of bacteria turns sour quickly. The Snyder and Alban tubes ask the same of saliva, with color in place of taste."
+    },
+    "caries_ch39_cariogram": {
+        "title": "Slices of a Pizza",
+        "analogy": "Four people take slices from the pizza and what remains is yours. The green slice is the child's chance of staying free of caries."
+    },
+    "caries_ch39_cat_aapd_pathways": {
+        "title": "Traffic Lights for Teeth",
+        "analogy": "Green means routine checks, amber means slow down and watch, red means stop and act every three months."
+    },
     "caries_ch38_definition_classification": {
         "title": "Many Labels, One Leak",
         "analogy": "A leaking roof can be described by where it leaks, how fast, how old it is and how many rooms are wet. Caries is the same: one disease, named from several angles."
@@ -1949,6 +2120,36 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "caries_ch39_etiology_risk_factors": [
+        {"q": "Fourth factor of the tetralogy?", "a": "Time, Newbrun 1982 (TOP p194)."},
+        {"q": "First window of infectivity?", "a": "7-24 months (TOP p196)."},
+        {"q": "pH at which fluorapatite also dissolves?", "a": "4.5 and below (TOP p194)."}
+    ],
+    "caries_ch39_risk_definitions_high_risk": [
+        {"q": "Risk assessment versus activity test?", "a": "Future caries versus present disease state (TPD p490)."},
+        {"q": "Sugar exposures in a high risk child?", "a": "Solid over 3, liquid over 5 (TOP p200)."},
+        {"q": "Most susceptible primary tooth?", "a": "Second molar (TOP p201)."}
+    ],
+    "caries_ch39_microbial_tests": [
+        {"q": "Strip Mutans incubation?", "a": "48 hours at 35-37 C (TPD p492)."},
+        {"q": "Who introduced the lactobacillus count?", "a": "Hadley, 1933 (TPD p493)."},
+        {"q": "High lactobacillus count?", "a": "More than 10,000 per mL (TPD p493)."}
+    ],
+    "caries_ch39_activity_tests_buffer": [
+        {"q": "Snyder indicator?", "a": "Bromcresol green (TPD p493)."},
+        {"q": "Test for an uncooperative child?", "a": "Swab test, Grainger 1965 (TPD p494)."},
+        {"q": "Dentobuff blue?", "a": "Normal buffer capacity (TPD p495)."}
+    ],
+    "caries_ch39_cariogram": [
+        {"q": "Green sector?", "a": "Chance of avoiding caries (TPD p495)."},
+        {"q": "Light blue sector?", "a": "Fluoride program, saliva secretion, buffer capacity (TPD p496)."},
+        {"q": "Developer?", "a": "Douglas Bratthall, 1997 (TPD p495)."}
+    ],
+    "caries_ch39_cat_aapd_pathways": [
+        {"q": "Decay-free period for low risk?", "a": "24 months (TPD p497)."},
+        {"q": "Recall in high risk?", "a": "3 months (AAPD p4)."},
+        {"q": "Does CAT diagnose?", "a": "No (TPD p497)."}
+    ],
     "caries_ch38_definition_classification": [
         {"q": "Which definition calls caries irreversible?", "a": "Shafer, 1993 (TPD p466)."},
         {"q": "Fluoride bombs?", "a": "Occult caries masked by intact fissure enamel (TOP p186)."},

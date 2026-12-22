@@ -42,26 +42,32 @@
 37. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
 38. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
 39. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-40. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-41. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-42. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-43. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-44. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-45. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-46. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-47. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-48. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-49. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-50. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-51. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-52. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-53. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-54. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-55. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-56. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-57. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-58. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-59. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+40. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+41. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+42. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+43. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+44. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+45. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+46. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+47. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+48. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+49. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+50. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+51. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+52. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+53. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+54. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+55. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+56. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+57. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+58. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+59. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+60. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+61. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+62. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+63. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+64. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+65. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -6895,6 +6901,1046 @@ Draw the **three stages** (attachment, accumulation, acid) with the antigen for 
 
 ---
 
+<a id='caries_ch39_etiology_risk_factors'></a>
+## Etiology and Risk Factors of Dental Caries
+**Category:** Dental Caries | **Standard:** Long Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- TOP groups the theories as early, endogenous (humoral, vital) and exogenous (chemical, parasitic, Miller, proteolytic, chelation) (TOP Reference, p192-193).
+- Caries tetralogy (Newbrun 1982): Keyes' three factors plus time (TOP p194).
+- Fluoride content: sound enamel 410 ppm, dentin 873 ppm; carious 139 and 223 ppm (TOP p194).
+- S. mutans takes about 5-6 years to penetrate 2.7 mm of enamel (TOP p196).
+- Window of infectivity (printed Carfield 1993): 7-24 months; second window 6-12 years (TOP p196).
+- Critical pH 5.2 to 5.5 depending on salivary calcium and phosphate (TOP p197).
+- Even 1.25% sucrose taken frequently drops pH to between 4 and 5 (TOP p197).
+
+> [!TIP]
+> **Clinical Pearl:** Treat the mother before the baby's teeth erupt: mutans streptococci establish between 7 and 24 months, on the virgin surfaces of newly erupted primary teeth (TOP p196, p202).
+
+> [!NOTE]
+> **Layman's Intuition — Fire Needs Four Things:**
+> Fuel, a spark, something to burn and enough time make a fire. Remove any one and it goes out: that is the caries tetralogy.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the etiology of dental caries. (*TOP self-assessment, p202*)
+* **Short Notes (5 Marks each):** (a) Caries tetralogy (*TOP p202*); (b) Window of infectivity; (c) Secondary factors of caries (*TOP p202*); (d) Role of the tooth in caries.
+* **Brief Answers (2 Marks each):** (1) Concept of critical pH (*TOP p202*); (2) Organisms responsible for initiation and progression (*TOP p202*); (3) Post-eruptive maturation; (4) Burch and Jackson hypothesis; (5) Heredity and caries.
+
+
+#### 2. Theories as Given in TOP Reference
+
+TPD's account is in the Chapter 38 topic 'Theories of Dental Caries'. TOP groups them differently and adds details *(TOP Reference, p192-193; read from page image)*.
+
+| Group | Theory | What TOP adds |
+| :--- | :--- | :--- |
+| **Early** | Legend of the worm | Marshes created the worm; equivalents in Japanese and Chinese literature; accepted in India and Egypt; remedies: fumigation, acupuncture |
+| **Endogenous** | Humoral | Imbalance of blood, phlegm, black bile, yellow bile |
+| | Vital | Process started from the tooth within |
+| **Exogenous** | Chemical (acid) | Inorganic acids; fermentation thought non-vital |
+| | Parasitic (septic) | Leeuwenhoek's 'animalcules' despite meticulous oral hygiene; mechanism not clear |
+| | Miller's chemico-parasitic (**acidogenic**) | See the quotation below |
+| | Proteolytic | Gottlieb 1947: organic pathways are invaded first |
+| | Proteolysis-chelation | Schatz et al 1955: **keratinolytic** organisms break down protein, chiefly **keratin**; soluble chelates decalcify enamel at a **neutral or even alkaline pH** |
+
+**Other theories**
+
+| Theory | What TOP adds |
+| :--- | :--- |
+| Sulfatase | Pincus 1950; **highly unlikely**, since sulfated polysaccharides in enamel are few and not accessible |
+| Complexing and phosphorylating | **Lura 1967**; **improbable**, since saliva is an abundant source of phosphate |
+| **Burch and Jackson hypothesis (1970)** | From Burch's auto-aggressive theory: **genes**, partly inherited and partly mutated, decide whether a site is at risk; an abnormal **mitotic control protein** disorders the odontoblasts and changes enamel resistance |
+
+> **Miller's summary (TOP):** "Dental decay is a chemico parasitic process consisting of 2 stages, the decalcification of enamel, which results in its total destruction & the decalcification of dentin, as a preliminary stage, followed by desolution of softened residue. The acid which affects this primary decalcification is derived from the fermentation of starches & sugar lodged in the retaining centers of the teeth". *(TOP Reference, p192; spelling as printed)*
+
+**Three factors Miller made essential:** oral microorganisms (acid production and proteolysis), carbohydrate substrate, and the acid that dissolves tooth mineral. Accepted by the majority in essentially unchanged form *(p192-193)*.
+
+
+#### 3. Current Concept: De- and Remineralization, Tetralogy
+
+Caries is a **prolonged imbalance** in which factors favouring demineralization overwhelm those favouring remineralization *(TOP Reference, p193)*.
+
+### Demineralization *(p193)*
+* Tooth mineral is **hydroxyapatite**, in equilibrium in a neutral environment saturated with calcium and phosphate; reactive to hydrogen ions at the **critical pH of 5.5 and below**.
+* Hydrogen ions convert **phosphate to hypophosphate** beside the crystal; hypophosphate cannot take part in the equilibrium, so the crystal dissolves. [NOTE: 'hypophosphate' and the formula Ca(PO4)6(OH)2 are as printed.]
+
+### Remineralization *(p194)*
+* Reversal if the pH is **neutral** with enough calcium and phosphate: neutrality is reached by **buffering**, or calcium and phosphate inhibit dissolution through the **common ion effect**. Partly dissolved crystals are rebuilt.
+
+### Cycle by pH *(McIntyre et al 1998; TOP p194; read from page image)*
+| pH | Event |
+| :--- | :--- |
+| **6.8 to 6.0** | Hydrogen ions react with phosphate ions in saliva and plaque |
+| **5.5 to 5.0** (critical) | **Hydroxyapatite dissolves**; **fluorapatite forms** in the presence of fluoride. On the way back, fluorapatite reforms |
+| **4.5 to 3.5** | **Both** fluorapatite and hydroxyapatite dissolve; recovery if hydrogen ions are exhausted or neutralized and all ions retained |
+
+### Primary Factors *(p194)*
+* **Keyes (1960):** susceptible host tissue (tooth), microflora with cariogenic potential, suitable local substrate.
+* **Caries tetralogy (Newbrun 1982):** adds a fourth factor, **time**.
+
+### Secondary Factors *(Fig. 5.4, Newbrun 1982, p195)*
+| Tooth | Flora | Substrate | Saliva (surrounds all) |
+| :--- | :--- | :--- | :--- |
+| Age, fluorides, morphology, nutrition, trace elements, carbonate level | Strep. mutans (substrate), oral hygiene, fluoride in plaque | Oral clearance, oral hygiene, detergency of food, frequency of eating, carbohydrate (type, concentration) | Flow rate, pH, buffering capacity, composition |
+
+### Primary Mechanism in Three Equations *(p194)*
+1. **Cariogenic bacterial plaque + suitable local substrate = organic acids.**
+2. **Organic acids (in plaque) + tooth mineral = loss of enamel.**
+3. **Demineralized tooth (dentin) + bacterial proteolytic enzymes = cavitation.**
+
+
+#### 4. Factor 1 - The Tooth; Factor 2 - Oral Bacteria
+
+### The Tooth *(TOP Reference, p194, p196)*
+| Aspect | Points |
+| :--- | :--- |
+| **Composition** | Surface enamel is **more resistant** than subsurface: highly mineralized, more fluoride, zinc, lead, iron and organic material; less carbonate and water. Fluoride: sound enamel **410 ppm**, dentin **873 ppm**; carious teeth **139** and **223 ppm** |
+| **Morphology** | **Hypoplasia** predisposes; the more severe, the more extensive the caries (linear enamel hypoplasia, LEH). Deep narrow occlusal fissures and buccal or lingual pits trap food and bacteria; defects are common at the base of fissures |
+| **Position** | Malaligned, rotated or out of position teeth are difficult to cleanse. Certain teeth and surfaces are more susceptible |
+
+### Essentiality of Bacteria *(p196)*
+* Caries is an **infectious disease**; a shift in the microbial community changes the ecosystem at the tooth surface.
+* A newborn's sterile mouth is invaded within hours by Streptococcus, Neisseria, Actinomyces, Veillonella and Lactobacillus. They must stick to receptor sites or hide in interdental areas to resist salivary flow.
+* **Streptococcus mutans** is the important pathogen in **initiation**; about **5-6 years** to penetrate **2.7 mm** enamel.
+* Lactobacillus acidophilus, L. casei, Actinomyces and some S. sanguis can also cause caries, less than S. mutans.
+* All produce **extracellular polysaccharide** from glucose or sucrose.
+* **Lactobacilli increase only after a lesion has developed.**
+* Dentin destroyers must make acid, be **aciduric**, and break down dentin protein.
+
+### Window of Infectivity *(p196)*
+| Window | Age | Why |
+| :--- | :--- | :--- |
+| **First** (printed Carfield 1993; followed from birth to 5 years) | **7-24 months** | Erupting primary teeth are a virgin habitat; MS avoid competition. Later they must compete with indigenous bacteria |
+| **Less susceptible** | **2-6 years** | Krass et al 1967, Edrman et al 1975 (names as printed) |
+| **Second** | **6-12 years** | Permanent teeth erupt (Klock and Kroske 1977, as printed) |
+
+* 90% of teenagers have MS colonization, while others found only 3% of adults (mothers) (as printed). Davey and Rogers (1984): children acquire additional strains as new teeth emerge, undetected because few.
+
+
+#### 5. Factor 3 - Substrate; Factor 4 - Environment and Plaque
+
+### Substrate *(TOP Reference, p196-197)*
+Cariogenicity varies with **frequency of ingestion, physical form, chemical composition, route of administration and other food constituents**.
+1. **Frequency** of sugar-containing food is directly proportional to caries experience.
+2. **In-between meal snacks** (candies, cookies, chewing gum, carbonated beverages) increase caries.
+3. Frequent sucrose, even at **1.25%**, drops pH to **between 4 and 5**.
+4. High salivary sugar with **prolonged clearance time** correlates with caries activity.
+5. **Retentive, sticky, sweet** foods with little detergent property are potentially highly cariogenic.
+6. **Mono- and disaccharides** are more harmful than polysaccharides, being easily fermentable.
+
+### Saliva *(p197)*
+* Normally **supersaturated** with calcium and phosphorus, so hydroxyapatite does not dissolve while pH is maintained.
+* Bicarbonates and phosphates buffer a pH drop; **stimulated saliva** has more bicarbonate and buffers better.
+* Critical pH **5.2 to 5.5**, depending on calcium and phosphate of the mixed saliva (TPD p472: about 5.5).
+* **Post-eruptive maturation:** the erupted tooth is not fully mature; saliva helps it become less prone to caries.
+* Calcium and phosphate exist as **ultrafilterable** (can precipitate) and **non-ultrafilterable** (bound to statherin and proline-rich proteins, which block crystal growth).
+
+### Table 5.5: Mechanisms of Salivary Factors *(p198; read from page image)*
+| Factor | Mineralization | Bacteria | Aggregation or adherence | pH |
+| :--- | :--- | :--- | :--- | :--- |
+| **Bicarbonate** | - | - | - | Main buffer in saliva |
+| **Urea; arginine-rich proteins** | - | - | - | Release NH3 |
+| **Lactoferrin** | - | Binds iron; also inhibits independently of iron | - | - |
+| **Lysozyme** | - | Hydrolyzes cell wall polysaccharides | May promote clearance through aggregation | - |
+| **Peroxidase** | - | Produces OSCN, inhibits glycolysis | - | - |
+| **Secretory IgA** | - | Neutralizes toxins and enzymes | Binds bacterial surface, prevents adherence | - |
+| **Alpha amylase** | - | Produces glucose and maltose | Indirectly produces glucans | - |
+| **Histatins** | Bind hydroxyapatite, aid supersaturation | Some inhibition of mutans streptococci | - | - |
+| **Proline-rich proteins** | Bind hydroxyapatite, aid supersaturation | - | Promote adherence in some cases | - |
+| **Cystatins** | Bind hydroxyapatite, aid supersaturation | - | - | - |
+| **Statherin** | Bind hydroxyapatite, aid supersaturation | - | Promote adherence in some cases | - |
+| **Mucins** | Physical and chemical barrier in pellicle | - | Aggregation and clearance (MG2) | - |
+
+### Plaque *(p197, p199)*
+* The **plaque-tooth interface** is what matters: acid **localized** on the tooth, held by plaque as a reservoir for long periods.
+* Two factors: (a) **buffering ability** of plaque and the diffusion or concentration of lactic acid; (b) **quantity and quality** of the flora: high S. mutans versus benign Actinomyces and Veillonella.
+
+
+#### 6. Other Factors
+
+| Factor *(TOP Reference, p199)* | Points |
+| :--- | :--- |
+| **Heredity** | Racial tendency follows hereditary patterns; Black children showed less caries than a comparable group of white children; high DMF parents have high DMF offspring; **identical twins** resemble each other more than fraternal twins |
+| **Systemic conditions** | **Xerostomia** (drugs, irradiation, diabetes mellitus); cystic fibrosis and phenylketonuria through special diets and life style |
+| **Medicated syrups** | Chronic **sucrose-sweetened syrups** increase caries in both dentitions |
+| **Prenatal deficiency** | Protein, minerals and vitamins: predispose the infant |
+| **Vitamins** | High caries in hypoplasia from vitamin deficiency; infants with rampant caries and no nursing bottle were strongly associated with **vitamin deficiency** |
+| **Protein** | Deficiency delays eruption and increases susceptibility; protein also protects against demineralization |
+| **Trace elements** | **Selenium, cadmium, lead, manganese, barium** increase caries experience |
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* Triad + time = **tetralogy** *(TOP p194)*.
+* **S. mutans starts, lactobacillus follows** *(TOP p196)*.
+* First window **7-24 months**, second **6-12 years** *(TOP p196)*.
+* Fluorapatite survives pH 5.0-5.5; below **4.5** nothing survives *(TOP p194)*.
+* **Catch question:** which has more fluoride, enamel or dentin? In this table dentin, 873 against 410 ppm *(TOP p194)*.
+* **Catch question:** complexing theory, whose? Lura 1967 *(TOP p193)*; TPD names no author.
+
+
+#### 8. Must-Draw Diagram: Caries Tetralogy with Secondary Factors
+
+Draw **four overlapping circles** (tooth, flora, substrate, time) with caries at the centre, a saliva ring, and the secondary factors listed beside each; below, the pH strip of the de- and remineralization cycle. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### First versus Second Window of Infectivity
+
+| Feature | First window | Second window |
+| --- | --- | --- |
+| Age | 7-24 months | 6-12 years |
+| Teeth erupting | Primary | Permanent |
+| Reason | Virgin habitat without competition | New surfaces emerge |
+
+
+##### Surface versus Subsurface Enamel
+
+| Feature | Surface | Subsurface |
+| --- | --- | --- |
+| Caries resistance | More | Less |
+| Fluoride, zinc, lead, iron | More | Less |
+| Carbonate and water | Less | More |
+| Organic material | More | Less |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four overlapping circles of the caries tetralogy (tooth, flora, substrate, time) with secondary factors, a saliva ring, and the pH strip showing hydroxyapatite and fluorapatite dissolving.
+
+
+### High-Yield Viva Voce Pearls
+- What is the caries tetralogy? (Answer: Newbrun 1982: tooth, microflora, substrate and time [TOP p194].)
+- Name the endogenous theories. (Answer: Humoral and vital [TOP p192].)
+- What is the Burch and Jackson hypothesis? (Answer: Genes decide whether a tooth site is at risk through an abnormal mitotic control protein affecting odontoblasts, 1970 [TOP p193].)
+- Who proposed the complexing and phosphorylating theory? (Answer: Lura, 1967 [TOP p193].)
+- What happens at pH 5.5 to 5.0? (Answer: Hydroxyapatite dissolves and fluorapatite forms if fluoride is present [TOP p194].)
+- At what pH do both apatites dissolve? (Answer: 4.5 and below [TOP p194].)
+- Fluoride content of sound enamel and dentin? (Answer: 410 and 873 ppm [TOP p194].)
+- Time for S. mutans to penetrate enamel? (Answer: 5-6 years for 2.7 mm [TOP p196].)
+- When do lactobacilli increase? (Answer: Only after a carious lesion has developed [TOP p196].)
+- What is the window of infectivity? (Answer: The period of initial acquisition of mutans streptococci, 7-24 months [TOP p196].)
+- What is the second window? (Answer: 6-12 years, in the permanent dentition [TOP p196].)
+- What is post-eruptive maturation? (Answer: Maturation of the erupted tooth, aided by saliva, making it less prone to caries [TOP p197].)
+- Critical pH according to TOP? (Answer: 5.2 to 5.5, depending on salivary calcium and phosphate [TOP p197].)
+- Which trace elements increase caries? (Answer: Selenium, cadmium, lead, manganese and barium [TOP p199].)
+- Which salivary mucin clears bacteria? (Answer: MG2 [TOP p198].)
+
+
+---
+
+<a id='caries_ch39_risk_definitions_high_risk'></a>
+## Caries Risk Assessment: Definitions, Uses and the High Risk Child
+**Category:** Dental Caries | **Standard:** Long Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Caries risk assessment predicts future caries before clinical onset; an activity test estimates the present state (TPD Reference, p490).
+- Risk factor is directly involved (plaque, saliva, diet); risk indicator is indirectly associated (socioeconomic) (TPD p490).
+- Beck: a risk model excludes predictors like past disease; a prediction model includes any good predictor (TPD p490).
+- Three approaches: past caries experience, socioeconomic factors, biological factors (TPD p490).
+- Snyder listed the ideal requirements of a caries activity test (TPD p490).
+- High risk child: solid sugar exposure over 3, liquid over 5, S. mutans above 10^5 (TOP Reference, p200).
+- Most susceptible: primary second molar; permanent first molar. Least: primary central; lower cuspid (TOP p201).
+
+> [!TIP]
+> **Clinical Pearl:** No single, simple caries test exists because caries is a complex disease: test the factors, then treat the main ones, 'not only to fill the cavity' (TPD p491).
+
+> [!NOTE]
+> **Layman's Intuition — Weather Forecast, Not a Thermometer:**
+> A thermometer tells today's temperature, like an activity test. A forecast tells what is coming, like risk assessment.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define and explain caries risk assessment. (*TPD questionnaire, p498*)
+* **Short Notes (5 Marks each):** (a) High risk versus low risk child (*TOP p202*); (b) Uses of caries risk assessment; (c) Ideal requirements of a caries activity test.
+* **Brief Answers (2 Marks each):** (1) Caries activity versus caries susceptibility; (2) Risk factor versus risk indicator; (3) Most and least susceptible teeth (*TOP p202*); (4) Beck's risk model; (5) Prediction model.
+
+### Definitions (quote word for word)
+> **Caries risk assessment:** "Caries risk assessment can be defined as a procedure to predict future caries development before the clinical onset of the disease." *(TPD Reference, p490)*
+
+> **Caries activity test:** "Caries activity test are defined as tests that estimate the actual state of disease activity (progression/regression)." *(TPD Reference, p490)*
+
+> **Risk factor:** "Risk factor is defined as factor which plays an essential role in the etiology and occurrence of the disease, like the life-style and biochemical determinants to which the tooth is directly exposed and which contribute to the development or progression of the lesion (plaque, saliva, diet, etc.)." *(TPD Reference, p490)*
+
+> **Risk indicator:** "Risk indicator is a factor or circumstance that is indirectly associated with the disease like socioeconomic factors and epidemiologic factors." *(TPD Reference, p490)*
+
+> **Caries susceptibility and activity (TOP):** "Caries susceptibility refers to the number of new lesions that may develop in an individual over a period of time while caries activity suggests the number of lesions that an individual has at the time of recording (new and old)." *(TOP Reference, p201; read from page image)*
+
+> **Caries-risk assessment (AAPD):** "Caries-risk assessment is the determination of the likelihood of the increased incidence of caries (ie, new cavitated or incipient lesions) during a certain time period or the likelihood that there will be a change in the size or activity of lesions already present." *(AAPD Guideline, p2)*
+
+
+#### 2. Concept, Models and Uses
+
+### The Idea *(TPD Reference, p490)*
+(a) **Identify** those most likely to develop caries; (b) **provide** them proper preventive and treatment measures.
+
+### Beck's Models *(p490)*
+| Model | Used when | Rule |
+| :--- | :--- | :--- |
+| **Risk model** | One wants risk factors as points for intervention | **Excludes** risk predictors such as past disease and number of teeth, as they do not cause further disease |
+| **Prediction model** | One wants to know **who** is at high risk | Maximizes **sensitivity and specificity**; any good predictor may be included |
+
+### Three Approaches *(p490)*
+1. Past caries experience. 2. Socioeconomic factors. 3. Biological factors.
+
+### Uses *(p490)*
+1. Determine need and extent of personalized preventive measures.
+2. Motivation of the patient.
+3. Monitor the effectiveness of programs.
+4. Criteria for success of therapeutic measures.
+5. Identify high-risk groups.
+6. Determine need for caries control measures.
+7. Aid in recall appointments.
+8. Aid in selection of patients for caries study.
+
+### Two Situations Where Tests Matter *(p490-491)*
+* **Individual treatment:** shows which etiological factors are present; repeated tests check the effect.
+* **Prediction:** finds the group that develops much more caries, before irreversible lesions are established.
+
+### Ideal Caries Activity Test (Snyder) *(p490)*
+Sound theoretical basis; simple; easy to perform; inexpensive; little time for test and result; adaptable for chair-side; accurate and reproducible; maximal correlation with clinical status; good validity, reliability and feasibility.
+
+
+#### 3. Risk Factors in Children
+
+### Fig. 39.1: 'Nonexclusive' Contributory Disease Model *(TPD Reference, p491; read from page image)*
+| Branch | Factors |
+| :--- | :--- |
+| **Infectious agent** | S. mutans (serotype, quantity); others: lactobacilli, Actinomyces, other streptococci |
+| **Genetics** | Immune system (IgA, IgG); saliva (flow, composition); tooth morphology (formation disorders, pits and fissures) |
+| **Environment** | **Teeth present:** number, type (primary, permanent), caries history (current or restored; occlusal or interproximal), sealants |
+| | **Family caries history:** mother's flora and caries history, siblings |
+| | **Sugar:** frequency, amount, timing (bedtime) |
+| | **Socioeconomic status, fluoride exposures, dental visit frequency, cultural practices** |
+| | **Other:** xerostomia, antibiotics, orthodontic appliances |
+
+### Table 5.6: High and Low Risk Child *(TOP Reference, p200; read from page image)*
+| History | High risk child | Low risk child |
+| :--- | :--- | :--- |
+| **Social** | Low socioeconomic status; high caries in siblings; poor dental awareness; low motivation | Middle or upper class; low caries in siblings; conscious of dental health; high motivation |
+| **Medical** | Handicapped (poor manual control); conditions predisposing to xerostomia; long term cariogenic medicines (syrups); **traumatic delivery** | No medical problem, handicap or salivary deficiency; normal birth |
+| **Dietary** | Frequent sugar: **solid exposure > 3, liquid exposure > 5**; refined carbohydrate; pacifier habits, prolonged breast feeding | Sugar in limits; less refined carbohydrate; no such history |
+| **Fluoride** | Deficient; no supplements or toothpaste | Optimum water fluoride; supplements if indicated; toothpaste used |
+| **Oral hygiene** | Poor, excessive plaque | Fair |
+| **Saliva** | Low buffering; S. mutans **more than 10^5**; lactobacillus 'less than 10,000/ml' (as printed) | High buffering; S. mutans **less than 10^5**; lactobacillus **less than 1000/ml** |
+
+[NOTE: the high-risk lactobacillus entry is printed 'less than 10,000/ml'. TOP p201 states that **more** than 10,000 CFU/ml is high, so 'more than' is almost certainly meant.]
+
+
+#### 4. Caries Susceptibility of Teeth and Surfaces
+
+Descending order *(TOP Reference, p201; read from page image)*:
+
+| Dentition | Most to least susceptible |
+| :--- | :--- |
+| **Primary teeth** | Second molar, first molar, canine, lateral, central |
+| **Permanent teeth** | First molars; second molars; upper second bicuspids; upper first and lower second bicuspids; upper central and lateral; upper cuspids and lower first bicuspids; lower central and lateral incisors and lower cuspids |
+| **Surfaces in primary teeth** | Occlusal; molar interproximal; incisor interproximal |
+
+Susceptibility varies between individuals, between teeth and between surfaces.
+
+
+#### 5. High-Yield Viva Pearls & Rapid Review
+
+* Risk = **future**; activity = **present** *(TPD p490)*.
+* Past caries belongs in a **prediction** model, not a **risk** model *(TPD p490)*.
+* **3 solid, 5 liquid** exposures mark high risk *(TOP p200)*.
+* First tooth to look at: **primary second molar, permanent first molar** *(TOP p201)*.
+* **Catch question:** socioeconomic status, factor or indicator? Indicator *(TPD p490)*.
+
+
+#### 6. Must-Draw Diagram: High and Low Risk Child
+
+Draw a **balance**: high risk factors on one pan and protective ones on the other, with the six histories (social, medical, dietary, fluoride, oral hygiene, saliva). View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Risk Factor versus Risk Indicator
+
+| Feature | Risk factor | Risk indicator |
+| --- | --- | --- |
+| Link with caries | Essential role in etiology, direct exposure | Indirect association |
+| Examples | Plaque, saliva, diet | Socioeconomic, epidemiologic factors |
+
+
+##### Caries Susceptibility versus Caries Activity
+
+| Feature | Susceptibility | Activity |
+| --- | --- | --- |
+| Meaning | New lesions that may develop | Lesions present now, new and old |
+| Time | Over a period | At the time of recording |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A balance with high-risk features (low socioeconomic status, xerostomia, solid sugar over 3, liquid over 5, no fluoride, plaque, S. mutans above 10^5) against low-risk features.
+
+
+### High-Yield Viva Voce Pearls
+- Define caries risk assessment. (Answer: A procedure to predict future caries development before the clinical onset of the disease [TPD p490].)
+- Define a caries activity test. (Answer: A test that estimates the actual state of disease activity, progression or regression [TPD p490].)
+- Risk factor or indicator: diet? (Answer: Risk factor [TPD p490].)
+- Why does a risk model exclude past caries? (Answer: Past disease does not cause further disease [TPD p490].)
+- Three approaches to risk assessment? (Answer: Past caries experience, socioeconomic, biological [TPD p490].)
+- Who summarized the ideal requirements of an activity test? (Answer: Snyder [TPD p490].)
+- Give four uses of risk assessment. (Answer: Personalized prevention, motivation, monitoring programs, identifying high-risk groups [TPD p490].)
+- Is there a single test for caries? (Answer: No, because caries is a complex disease [TPD p491].)
+- S. mutans count in a high risk child? (Answer: More than 10^5 [TOP p200].)
+- Sugar exposures in a high risk child? (Answer: Solid more than 3, liquid more than 5 [TOP p200].)
+- Most susceptible primary tooth? (Answer: Second molar [TOP p201].)
+- Most susceptible permanent tooth? (Answer: First molar [TOP p201].)
+- Least susceptible permanent teeth? (Answer: Lower incisors and lower cuspids [TOP p201].)
+- Most susceptible surface in primary teeth? (Answer: Occlusal [TOP p201].)
+
+
+---
+
+<a id='caries_ch39_microbial_tests'></a>
+## Microbial Tests: Mutans Streptococci and Lactobacilli
+**Category:** Dental Caries | **Standard:** Long Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Mutans tests: laboratory (MSB agar), chair-side (Strip Mutans), survey, selective and adherence methods (TPD Reference, p491-493).
+- Strip Mutans: chew paraffin 1 min, incubate 48 hours at 35-37 C, score 0 to 3; class 3 = 10^6 CFU/mL (TPD p491-492).
+- Bacitracin inhibits all other oral streptococci except mutans on mitis salivarius medium (TOP Reference, p202).
+- Adherence method: 0.1 mL saliva, tube at 60 degrees, 37 C, 24 hours (TPD p492).
+- Lactobacillus count: Hadley 1933; highest before breakfast; over 10,000 = marked activity (TPD p493).
+- Dentocult LB: Larmas 1975, dip slide with modified Rogosa agar (TOP p201).
+
+> [!TIP]
+> **Clinical Pearl:** A raised mutans count does not prove caries: many infected people have no caries and some with abundant caries have no mutans, so its diagnostic value is only relative (TOP p201).
+
+> [!NOTE]
+> **Layman's Intuition — Counting Ants on Sugar:**
+> Leave a strip out and count the ants that stick to it. Many ants mean the kitchen invites them, though the wall may still be sound.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** What are the microbial tests for mutans streptococci detection? (*TPD questionnaire, p498*)
+* **Short Notes (5 Marks each):** (a) Strip mutans test; (b) Lactobacillus count test; (c) Dentocult LB.
+* **Brief Answers (2 Marks each):** (1) MSB agar; (2) Adherence method; (3) Role of bacitracin; (4) Uses of the S. mutans test; (5) Interpretation of the lactobacillus count.
+
+
+#### 2. Mutans Streptococci: Laboratory, Chair-side and Survey Methods
+
+### 1. Laboratory Method *(TPD Reference, p491)*
+1. Collect saliva or plaque.
+2. Mix with transport medium and send to a laboratory.
+3. Incubate on a selective medium, commonly **mitis-salivarius-bacitracin (MSB) agar**.
+4. Count colonies: **CFU per mL saliva**.
+
+**Screening variant:** wooden spatulas contaminated with saliva are pressed directly on selective agar; colonies on a set area are counted. No transport, dilution or plating.
+
+### 2. Chair-side Method: Strip Mutans (Dentocult SM) *(p491-492; flowchart read from page image)*
+**Basis:** mutans streptococci grow on **hard surfaces**, in a selective broth of **high sucrose with bacitracin**.
+**Kit:** test strips, bacitracin discs, tubes with broth, paraffin, standard chart.
+1. Add bacitracin discs to the broth **at least 15 min** before use.
+2. Chew paraffin for **1 min**.
+3. Turn the plastic strip around in the mouth.
+4. Withdraw it through **closed lips**, leaving a thin layer of saliva.
+5. Incubate in the broth **48 hours at 35-37 C**.
+6. Compare with the chart: **class 0 (low) to 3 (high, 10^6 CFU per mL)**. Colonies are small dots, dark to pale blue.
+
+### 3. Survey Method *(p492)*
+* Field studies: plates in plastic bags of **expired air**, sealed (**Seal-a-Meal**), incubated at **37 C**.
+* More than **100 CFU** is proportional to more than **10^8 CFU per mL** of saliva by conventional methods (printed 108).
+
+
+#### 3. Mutans Streptococci: Selective and Adherence Methods
+
+### 4. Selective Method (Kristoffersson and Bratthall) *(TPD Reference, p492; flowchart read from page image)*
+Shows mutans at **specific sites**. Equipment: sterile toothpicks, Ringer solution, platinum loop, mitis-salivarius agar with **sulphadimetine**, incubator.
+1. Collect plaque from the **gingival third of the buccal** surface; insert toothpicks into the approximal spaces.
+2. Place in **Ringer's solution**; shake to homogeneity.
+3. Press contaminated sides on selective agar.
+4. Incubate at **37 C for 72 hours**; identify sites with or without mutans.
+
+### 5. Adherence Method *(p492-493)*
+Grades saliva by the ability of S. mutans to **adhere to glass** when grown in **sucrose-containing broth**. MSB broth (Showa Yakuhin Kako, Tokyo) receives a paper strip with **bacitracin, tellurite and crystal violet**, eluted within **10 minutes**.
+1. Inoculate **0.1 mL unstimulated saliva** in MSB broth.
+2. Set tubes at **60 degrees**; incubate aerobically at **37 C for 24 hours**.
+3. Remove the supernatant; examine cells adhering to the glass microscopically and score.
+
+| Score | Growth on glass |
+| :--- | :--- |
+| **-** | No growth; S. mutans less than **10^4** CFU per mL |
+| **+** | A few deposits, 1-10 |
+| **++** | Scattered deposits of smaller size |
+| **+++** | Numerous minute deposits with more than 20 large ones; S. mutans above **10^5** CFU per mL |
+
+### Commercial Systems *(TOP Reference, p202)*
+| System | Author | Maker |
+| :--- | :--- | :--- |
+| **MSBB method** | Matsukubo et al 1981 | Showa Yakuhin, Tokyo |
+| **Caries Screen SM** | Jordan et al 1987 | Apo Diagnostics, Toronto |
+| **Strip mutans test** | Jensen and Bratthall 1989 | Orion Diagnostica, Espoo, Finland |
+
+All rest on one fact: **bacitracin inhibits all other oral streptococci except mutans** on mitis salivarius medium.
+
+### Uses of the S. mutans Test *(TOP p202)*
+1. Preselection for dental examination (not accurate enough for final diagnosis).
+2. Demonstration of cariogenic infection.
+3. Objective evaluation of a **mouthrinse** medication.
+4. Didactic purposes in health education.
+5. Finding **mutans bearing parents before eruption** of the child's deciduous teeth.
+
+
+#### 4. Lactobacillus Count Test
+
+### Background
+* Introduced by **Hadley in 1933** *(TPD Reference, p493)*. One of the earliest and most used tests; in the 1920s lactobacilli were thought to be the cause of caries *(TOP Reference, p201)*.
+* Estimates **acidogenic and aciduric** bacteria by colonies on **LBS agar (Rogosa)**. Count is higher in the **early morning before breakfast and brushing** *(TPD p493)*.
+* **Equipment:** saliva-collecting bottles, paraffin, two 9-mL tubes of saline, two agar plates, two bent glass rods, incubating facilities, Quebec counter, pipettes.
+
+### Laboratory Method *(TPD p493; flowchart read from page image)*
+1. Obtain saliva by chewing paraffin.
+2. Shake with **glass beads** to break up aggregates.
+3. Mix with buffer; **1 mL** of the **10^-2 and 10^-3** dilutions with **10 mL melted SL-agar**.
+4. Pour 10 mL into the Petri dish.
+5. Incubate at **37 C for 4 days**.
+6. Count the **whitish dots**.
+
+### Chair-side Method: Dentocult LB
+* **Larmas (1975):** undiluted saliva is run over a **dip slide** coated with slightly modified **Rogosa agar** *(TOP p201)*; aerobic incubation **4 days at 37 C**; compare with the maker's chart *(TPD p493)*.
+* Correlation with caries experience **65-90%** *(TOP p201)*.
+
+| Lactobacilli per mL *(TPD p493)* | Caries activity |
+| :--- | :--- |
+| **0-1000** | Little or none |
+| **1000-5000** | Slight |
+| **5000-10,000** | Moderate |
+| **More than 10,000** | Marked |
+
+TOP: more than **10,000 CFU/ml high**, less than **1000 low** *(p201)*.
+
+### Indications for Dentocult LB *(TOP p201)*
+1. Pre-selection for yearly or half yearly check-ups.
+2. Educational aid for motivation and dietary counseling; show and explain the results.
+3. Control of the efficacy of dietary counseling.
+4. A high, steady count may indicate a **medically compromised** patient, e.g. **diabetes mellitus**.
+5. An **unchanged** value is a **contraindication** for expensive bridges, implants or orthodontic treatment; an insurance for the dentist against accusations of malpractice.
+
+
+#### 5. High-Yield Viva Pearls & Rapid Review
+
+* SM = strep mutans, **2 days**; LB = lactobacillus, **4 days** *(TPD p492-493)*.
+* Hadley 1933; Larmas 1975; Jensen and Bratthall 1989 *(TPD p493; TOP p201-202)*.
+* **Catch question:** which count tells about diet? Lactobacillus: used in dietary counseling *(TOP p201)*.
+* **Catch question:** why sucrose in the broth? Mutans adheres to hard surfaces when grown in sucrose *(TPD p491-492)*.
+
+
+#### 6. Must-Draw Diagram: Strip Mutans and Dentocult LB
+
+Draw two **flow strips**: Strip Mutans (discs 15 min, chew 1 min, strip, closed lips, 48 hours, score 0-3) and Dentocult LB (saliva over dip slide, 4 days, count bands). View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Strip Mutans versus Dentocult LB
+
+| Feature | Strip Mutans (SM) | Dentocult LB |
+| --- | --- | --- |
+| Organism | Mutans streptococci | Lactobacilli |
+| Carrier | Plastic strip in selective broth | Dip slide with modified Rogosa agar |
+| Incubation | 48 hours at 35-37 C | 4 days at 37 C |
+| Result | Class 0-3 | Count compared with chart; over 10,000 high |
+| Best use | Cariogenic infection, mothers | Dietary counseling |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two flow strips: Strip Mutans (15 min, 1 min, 48 hours, class 0-3) and Dentocult LB (dip slide, 4 days, bands of 1000, 5000 and 10,000 per mL).
+
+
+### High-Yield Viva Voce Pearls
+- Name the five methods of detecting mutans streptococci. (Answer: Laboratory, chair-side, survey, selective, adherence [TPD p491-492].)
+- What is MSB agar? (Answer: Mitis-salivarius-bacitracin agar, selective for mutans [TPD p491].)
+- Why is bacitracin added? (Answer: It inhibits other oral streptococci except mutans [TOP p202].)
+- How long is the Strip Mutans test incubated? (Answer: 48 hours at 35-37 C [TPD p492].)
+- What does class 3 mean? (Answer: High count, equivalent to 10^6 CFU per mL [TPD p492].)
+- At what angle are the adherence tubes set? (Answer: 60 degrees, 37 C, 24 hours [TPD p492].)
+- Who described the site-specific toothpick method? (Answer: Kristoffersson and Bratthall [TPD p492].)
+- Who introduced the lactobacillus count? (Answer: Hadley, 1933 [TPD p493].)
+- Medium for lactobacilli? (Answer: LBS agar, Rogosa [TPD p493].)
+- When are lactobacilli highest in saliva? (Answer: Early morning before breakfast and brushing [TPD p493].)
+- Count for marked caries activity? (Answer: More than 10,000 per mL [TPD p493].)
+- Who developed Dentocult? (Answer: Larmas, 1975 [TOP p201].)
+- Which systemic disease raises lactobacilli? (Answer: Diabetes mellitus [TOP p201].)
+- What does an unchanged Dentocult-LB value contraindicate? (Answer: Expensive bridges, implants or orthodontic treatment [TOP p201].)
+
+
+---
+
+<a id='caries_ch39_activity_tests_buffer'></a>
+## Caries Activity Tests and Salivary Buffer Capacity
+**Category:** Dental Caries | **Standard:** Long Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Snyder test: rate of acid formation in glucose agar at pH 4.7-5 with bromcresol green; read at 24, 48, 72 hours (TPD Reference, p493).
+- Yellow at 24 h marked, 48 h definite, 72 h limited; green at 72 h inactive (TPD p493).
+- Alban test: simplified Snyder, 4 days at 98.6 F, blue to yellow (TPD p494).
+- Swab test: Grainger 1965, no saliva needed, 48 hours; pH 4.1 marked, over 4.6 inactive (TPD p494).
+- Reductase test: diazoresorcinol, blue to red to colorless; Treatex kit; 15 minutes (TPD p494).
+- Buffer capacity: acid needed from pH 7 to 6; Dentobuff strip yellow low, green intermediate, blue normal (TPD p495).
+
+> [!TIP]
+> **Clinical Pearl:** For a very young or uncooperative child choose the swab test: it samples the buccal surfaces with a cotton applicator and needs no saliva collection (TPD p494).
+
+> [!NOTE]
+> **Layman's Intuition — How Fast Does the Milk Turn Sour?:**
+> Milk full of bacteria turns sour quickly. The Snyder and Alban tubes ask the same of saliva, with color in place of taste.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Enumerate the caries activity tests and describe the Snyder test.
+* **Short Notes (5 Marks each):** (a) Snyder test (*TPD questionnaire, p498*); (b) Reductase test and its color changes (*TPD p498*); (c) Salivary buffer capacity test (*TPD p498*).
+* **Brief Answers (2 Marks each):** (1) Alban test; (2) Swab test; (3) Dentobuff; (4) Bromcresol green; (5) Diazoresorcinol.
+
+The best evaluated caries activity tests are **Snyder, Alban, Reductase and Swab** *(TPD Reference, p498)*.
+
+
+#### 2. Snyder Test
+
+### Principle *(TPD Reference, p493)*
+Measures the ability of salivary microorganisms to form **organic acids** from carbohydrate: the **rapidity of acid formation** when stimulated saliva is inoculated into **glucose agar at pH 4.7 to 5** with **bromcresol green**.
+
+**Equipment:** saliva-collecting bottles, paraffin, tube of Snyder glucose agar with bromcresol green, pipettes, incubator.
+
+### Procedure *(flowchart read from page image)*
+1. Collect saliva **before breakfast** by chewing paraffin.
+2. Melt a tube of Snyder glucose agar and cool to **50 C**.
+3. Shake the saliva vigorously for **3 minutes**.
+4. Pipette **0.2 mL** saliva into the agar; mix immediately by rotating.
+5. Let it solidify; incubate at **37 C**.
+6. Observe the color after **24, 48 and 72 hours** against an uninoculated tube on a white background.
+
+| Color | 24 hours | 48 hours | 72 hours |
+| :--- | :--- | :--- | :--- |
+| **Yellow** | Marked | Definite | Limited |
+| **Green** | Continue to incubate | Continue to incubate | **Caries inactive** |
+
+**Advantages:** simple equipment and procedure, only some training, cost effective. **High correlation** with the lactobacillus plate count.
+
+
+#### 3. Alban, Swab and Reductase Tests
+
+### Alban Test *(TPD Reference, p494; flowchart read from page image)*
+A **simplified substitute for the Snyder test**: simple, cost effective, motivational.
+1. **60 g** of Snyder test agar in **1 liter** of water.
+2. Bring to a boil over a low flame.
+3. Distribute about **5 mL per tube**.
+4. Autoclave **15 minutes**; cool; store in a refrigerator.
+5. The patient expectorates a small amount of saliva directly into **2 tubes**.
+6. Label; incubate at **98.6 F for 4 days**.
+7. Observe daily for change from **blue to green to definite yellow** with falling pH.
+
+| Depth of color change | Score |
+| :--- | :--- |
+| No change | - (printed as '3/4', a symbol error) |
+| Beginning change | + |
+| One half | ++ |
+| Three fourths | +++ |
+| Total change to yellow | ++++ |
+
+### Swab Test (Grainger et al, 1965) *(p494)*
+* For **young and uncooperative** patients: no saliva collection.
+* Swab the **buccal surfaces** with a cotton applicator; incubate **48 hours**; read the pH.
+
+| pH | Caries activity |
+| :--- | :--- |
+| **4.1** | Marked |
+| **4.2-4.4** | Active |
+| **4.5-4.6** | Slightly active |
+| **Over 4.6** | Inactive |
+
+### Reductase Test *(p494; flowchart read from page image)*
+Measures the activity of the **reductase enzyme** of salivary bacteria: the rate at which **diazoresorcinol** changes from **blue to red to colorless**. Kit: **Treatex** (CW Erwin and Co.).
+1. Chew flavored paraffin; expectorate into the calibrated tube.
+2. At the **5 mL** mark, replace the reagent cap.
+3. Saliva mixes with a fixed amount of diazoresorcinol.
+4. Read the color after **30 seconds** and after **15 minutes**.
+
+| Color | Time | Score | Caries activity |
+| :--- | :--- | :--- | :--- |
+| **Blue** | 15 min | 1 | Non-conducive |
+| **Orchid** | 15 min | 2 | Slightly conducive |
+| **Red** | 15 min | 3 | Moderately conducive |
+| **Red** | Immediate | 4 | Highly conducive |
+| **White** | Immediate | 5 | Extremely conducive |
+
+
+#### 4. Salivary Buffer Capacity Test
+
+### Significance *(TPD Reference, p494-495)*
+* Maintains pH in saliva and plaque. **Inverse trend** with caries activity: mouths with many lesions often have lower buffering.
+* **Weakly** correlated with caries increment and does **not correlate adequately** with activity; but below a threshold, caries is facilitated.
+* **Measures** the milliliters of acid needed to lower saliva through an arbitrary interval such as **pH 7.0 to 6.0**, or acid or base to bring color indicators to their end point.
+* **Equipment:** pH meter and titration equipment, **0.05 N lactic acid, 0.05 N base**, paraffin, sterile glass jars with a small amount of **oil**.
+
+### Laboratory Method *(p495; flowchart read from page image)*
+1. Collect **10 mL** (printed 10 mm) of stimulated saliva **under oil**, at least **1 hour after eating**.
+2. Measure **5 mL** into a beaker.
+3. Correct the pH meter to room temperature; adjust saliva to **pH 7.0** with lactic acid or base.
+4. Re-record the level of lactic acid in the graduated cylinder.
+5. Add lactic acid until **pH 6.0**.
+6. The milliliters needed from 7.0 to 6.0 (printed '70 to 60') measure the buffer capacity; convertible to milliequivalents per liter.
+
+### Chair-side Method: Dentobuff Strip *(p495)*
+1. One **drop** of stimulated saliva on a strip containing acid and a pH indicator.
+2. After reaction, compare the pad with the chart.
+3. Read within **5 minutes**.
+
+| Color | Buffer capacity |
+| :--- | :--- |
+| **Yellow** | Low |
+| **Green** | Intermediate |
+| **Blue** | Normal |
+
+
+#### 5. High-Yield Viva Pearls & Rapid Review
+
+* **Yellow is bad** in Snyder, Alban and Dentobuff *(TPD p493-495)*.
+* Snyder reads at 24, 48, 72 hours; Alban up to 4 days; swab 48 hours; reductase 15 minutes *(TPD p493-494)*.
+* The fastest is **reductase**; the one without saliva is **swab** *(TPD p494)*.
+* **Catch question:** Snyder green at 24 hours, caries inactive? No, continue to incubate *(TPD p493)*.
+* **Catch question:** which test counts bacteria? None of these four: they measure acid or enzyme activity *(TPD p493-494)*.
+
+
+#### 6. Must-Draw Diagram: Color Changes of Activity Tests
+
+Draw **colored tubes** for the Snyder test at 24, 48 and 72 hours, the reductase color row with scores 1-5, the swab pH scale and the Dentobuff strip. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Snyder versus Alban versus Swab versus Reductase
+
+| Feature | Snyder | Alban | Swab | Reductase |
+| --- | --- | --- | --- | --- |
+| Measures | Rate of acid formation | Depth of acid color change | pH after incubation | Reductase enzyme |
+| Sample | 0.2 mL stimulated saliva | Expectorated saliva | Swab of buccal surfaces | 5 mL stimulated saliva |
+| Indicator | Bromcresol green | Snyder agar, blue to yellow | pH reading | Diazoresorcinol |
+| Time | 24-72 hours | 4 days | 48 hours | 15 minutes |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Color chart: Snyder tubes yellow at 24, 48, 72 hours; reductase blue, orchid, red, red, white scored 1-5; swab pH 4.1 to over 4.6; Dentobuff yellow, green, blue.
+
+
+### High-Yield Viva Voce Pearls
+- Principle of the Snyder test? (Answer: Rapidity of acid formation by salivary organisms in glucose agar with bromcresol green [TPD p493].)
+- pH of Snyder agar? (Answer: 4.7 to 5 [TPD p493].)
+- Volume of saliva in the Snyder test? (Answer: 0.2 mL [TPD p493].)
+- Snyder yellow at 48 hours? (Answer: Definite caries activity [TPD p493].)
+- Green at 72 hours? (Answer: Caries inactive [TPD p493].)
+- What is the Alban test? (Answer: A simplified substitute for the Snyder test [TPD p494].)
+- Incubation of the Alban test? (Answer: 98.6 F for 4 days [TPD p494].)
+- Who developed the swab test? (Answer: Grainger et al, 1965 [TPD p494].)
+- Swab pH of 4.1? (Answer: Marked caries activity [TPD p494].)
+- Indicator in the reductase test? (Answer: Diazoresorcinol [TPD p494].)
+- Reductase score for immediate white? (Answer: 5, extremely conducive [TPD p494].)
+- What is Treatex? (Answer: The reductase test kit [TPD p494].)
+- What does buffer capacity measure? (Answer: Acid needed to lower saliva from pH 7.0 to 6.0 [TPD p495].)
+- Dentobuff strip turning yellow? (Answer: Low buffer capacity [TPD p495].)
+- When and how is saliva collected for the laboratory buffer test? (Answer: Under oil, at least one hour after eating [TPD p495].)
+
+
+---
+
+<a id='caries_ch39_cariogram'></a>
+## Cariogram
+**Category:** Dental Caries | **Standard:** Short Note Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Computer-based caries risk model; foundation by Bo Krasse (Goteborg), developed by Douglas Bratthall 1997 (Malmo) (TPD Reference, p495); Bratthall et al 1999 in TOP (p202).
+- Five sectors: green, dark blue, red, light blue, yellow (TPD p495-496; TOP p202).
+- Green = chance of avoiding caries; the bigger the better (TPD p495).
+- Dark blue diet; red bacteria; light blue susceptibility; yellow circumstances (TPD p496).
+- Ten factors are scored, clinical judgement preset at 1 (TPD p496).
+- It expresses caries risk only (TPD p495).
+
+> [!TIP]
+> **Clinical Pearl:** Show the patient the pie: 'the green slice is your chance of staying cavity free'. The largest colored slice tells you where preventive effort will work best (TPD p495).
+
+> [!NOTE]
+> **Layman's Intuition — Slices of a Pizza:**
+> Four people take slices from the pizza and what remains is yours. The green slice is the child's chance of staying free of caries.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Note (5 Marks):** Describe the Cariogram. (*TPD questionnaire, p498; TOP p202*)
+* **Brief Answers (2 Marks each):** (1) Green sector; (2) Factors in the light blue sector; (3) Who developed the Cariogram? (4) Advantages; (5) Preset value of clinical judgement.
+
+
+#### 2. What It Is and How It Is Made
+
+### Development *(TPD Reference, p495)*
+* **Bo Krasse** and team at **Goteborg** laid the foundation; **Douglas Bratthall (1997)** and coworkers at **Malmo** developed the computer model. TOP credits **Bratthall et al (1999)** *(TOP Reference, p202)*.
+* A program whose algorithm gives a **'weighted' analysis**, mainly of biological factors, showing to what extent each etiological factor affects caries risk, with examples of preventive and treatment strategies.
+
+### Steps *(p495)*
+1. Examine the patient; collect data on bacteria, diet and susceptibility.
+2. Score each factor on a predetermined scale and enter it.
+3. The built-in formula draws a **pie diagram**; what the four risk sectors leave is the **green** sector.
+
+### The Five Sectors *(TPD p495-496; TOP p202)*
+| Color | Sector | Based on |
+| :--- | :--- | :--- |
+| **Dark blue** | Diet | Diet contents and diet frequency |
+| **Red** | Bacteria | Amount of plaque and mutans streptococci |
+| **Light blue** | Susceptibility | Fluoride program, saliva secretion and saliva buffer capacity |
+| **Yellow** | Circumstances | Past caries experience and related diseases |
+| **Green** | **Chance of avoiding caries** | What is left |
+
+**Reading it:** bigger green is better; small green = low chance of avoiding caries = **high risk**. For the other sectors, smaller is better. It shows high, intermediate or low risk, the responsible factors, and where action will have the best effect. It **expresses caries risk only**.
+
+### Example in the Book *(Fig. 39.2, p496; read from page image)*
+Green 56%, diet 9%, bacteria 18%, susceptibility 9%, circumstances 9%.
+
+
+#### 3. The Ten Factors Scored
+
+*(TPD Reference, p496)*
+
+| Factor | What is judged | Data needed |
+| :--- | :--- | :--- |
+| **Caries experience** | Cavities, fillings, missing teeth; several new cavities in the preceding year score **3** even if fillings are few | DMFT, DMFS, new caries in the past year |
+| **Related general diseases** | Diseases associated with caries | Medical history, medications |
+| **Diet, contents** | Cariogenicity, fermentable carbohydrate | Diet history (lactobacillus count) |
+| **Diet, frequency** | Meals and snacks per day, mean for a normal day | 24 hour or 3 day recall |
+| **Plaque amount** | Hygiene, e.g. Silness-Loe index; allow for crowding | Plaque index |
+| **Mutans streptococci** | S. mutans and S. sobrinus in saliva | Strip mutans or similar |
+| **Fluoride program** | Fluoride available over the coming period | Interview |
+| **Saliva secretion** | Paraffin-stimulated flow, mL per minute | Stimulated saliva test |
+| **Saliva buffer capacity** | Capacity to buffer acids | Dentobuff or similar |
+| **Clinical judgement** | Examiner's 'clinical feeling' | Preset score of **1** |
+
+### Advantages *(p496)*
+Affordable; user-friendly; easy to understand; motivates the patient; supports clinical decisions when selecting preventive strategies.
+
+**Evidence:** the Cariogram and **CAMBRA** are the two tools validated in clinical trials and outcome studies *(AAPD Guideline, p1)*.
+
+
+#### 4. High-Yield Viva Pearls & Rapid Review
+
+* **Green good, everything else small** *(TPD p495)*.
+* Light blue has **three** factors, all others two *(TPD p496)*.
+* **Catch question:** does it plan the treatment? It gives examples of strategies but expresses risk only *(TPD p495)*.
+* **Catch question:** 1997 or 1999? TPD 1997, TOP 1999: quote both *(TPD p495; TOP p202)*.
+
+
+#### 5. Must-Draw Diagram: Cariogram Pie
+
+Draw the **pie** with the five colored sectors, and write beside each the factors it combines. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Risk Sectors versus Green Sector
+
+| Feature | Green sector | Other four sectors |
+| --- | --- | --- |
+| Meaning | Chance of avoiding caries | Contribution to caries risk |
+| Desired size | Large | Small |
+| If small | High caries risk | Low contribution |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Cariogram pie with green (chance to avoid caries), dark blue (diet), red (bacteria), light blue (susceptibility) and yellow (circumstances) sectors and the factors in each.
+
+
+### High-Yield Viva Voce Pearls
+- What is a Cariogram? (Answer: A computer program that shows a pie diagram of a possible overall caries risk scenario [TPD p495].)
+- Who pioneered and who developed it? (Answer: Bo Krasse; Douglas Bratthall 1997 [TPD p495].)
+- How many sectors? (Answer: Five [TOP p202].)
+- What does green show? (Answer: Chance of avoiding caries [TPD p495].)
+- What is the dark blue sector? (Answer: Diet: contents and frequency [TPD p496].)
+- What is the red sector? (Answer: Bacteria: plaque amount and mutans streptococci [TPD p496].)
+- What is the light blue sector? (Answer: Susceptibility: fluoride program, saliva secretion, buffer capacity [TPD p496].)
+- What is the yellow sector? (Answer: Circumstances: caries experience and related diseases [TPD p496].)
+- A small green sector means? (Answer: High caries risk [TPD p495].)
+- Preset score of clinical judgement? (Answer: 1 [TPD p496].)
+- Which test supplies the mutans score? (Answer: Strip mutans test [TPD p496].)
+- Which test supplies buffer capacity? (Answer: Dentobuff [TPD p496].)
+- Which plaque index is used as the example? (Answer: Silness-Loe [TPD p496].)
+
+
+---
+
+<a id='caries_ch39_cat_aapd_pathways'></a>
+## Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways
+**Category:** Dental Caries | **Standard:** Long Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- CAT classifies risk as low, moderate or high from clinical, environmental and general health factors (TPD Reference, p497).
+- CAT is applied periodically, by dental and nondental personnel, and gives no diagnosis (TPD p497).
+- No decay in 24 months is low; decay in 24 months moderate; in 12 months high (TPD p497).
+- Current AAPD forms are by age: 0-5 and 6 years or older, with risk, protective and disease indicator factors (AAPD Guideline, p2-3).
+- Recall: low 6-12 months, moderate 6, high 3 (AAPD Guideline, p4-5).
+- Radiographs: low 12-24 months, moderate 6-12, high 6 (AAPD Guideline, p4-5).
+
+> [!TIP]
+> **Clinical Pearl:** Lesions and recent fillings are disease indicators, not causes: they do not produce caries, but they show that the factors that do are present (AAPD Guideline, p2).
+
+> [!NOTE]
+> **Layman's Intuition — Traffic Lights for Teeth:**
+> Green means routine checks, amber means slow down and watch, red means stop and act every three months.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the caries-risk assessment tool and risk-based management of caries in children.
+* **Short Notes (5 Marks each):** (a) CAT of the AAPD; (b) Management of a high caries risk child; (c) Active surveillance.
+* **Brief Answers (2 Marks each):** (1) Caveats of CAT; (2) Disease indicators; (3) Protective factors; (4) Recall interval by risk; (5) CAMBRA.
+
+
+#### 2. CAT as Given in the Textbook
+
+A first step to bring evidence into a concise, practical tool for dental and nondental providers, based on physical, environmental and general health factors *(TPD Reference, p497)*.
+
+| | Low risk | Moderate risk | High risk |
+| :--- | :--- | :--- | :--- |
+| **Clinical conditions** | No decayed teeth in past **24 months**; no enamel demineralization (white-spot lesions); no visible plaque; no gingivitis | Decayed teeth in the past **24 months**; **one** area of enamel demineralization; gingivitis | Decayed teeth in the past **12 months**; **more than one** area of demineralization; radiographic enamel caries; visible plaque on anterior teeth; **high titers of mutans streptococci**; dental or orthodontic appliances; enamel hypoplasia |
+| **Environmental characteristics** | Optimal systemic and topical fluoride; simple sugars primarily **at mealtimes**; regular care in an established **dental home** | Suboptimal systemic with optimal topical fluoride; **occasional (1-2)** between meal exposures; mid-level caregiver socioeconomics; irregular dental services | Suboptimal topical fluoride; **frequent (3 or more)** between meal exposures; low caregiver socioeconomic status; no usual source of care; **active decay in the mother** of a preschool child |
+| **General health** | - | - | Special health care needs; conditions impairing saliva composition or flow |
+
+[NOTE: enamel hypoplasia is printed within the high-risk list under environmental characteristics; it is placed here with the clinical conditions.]
+
+### Caveats for Users *(p497)*
+1. Classifies risk **at a point in time**, so apply it periodically.
+2. Use when clinical guidelines call for caries risk assessment.
+3. Any clinical setting with reliable clinical, environmental and general health information.
+4. Dental and nondental personnel can use it; it does **not render a diagnosis**; users must know the presentation of caries and its factors.
+5. Radiographs and microbiologic tests are included but **not essential**.
+
+
+#### 3. Current AAPD Forms (2022 Revision)
+
+Supplement to the textbooks *(AAPD Guideline, p1-3; forms read from page image)*. Assessment starts with the **age 1 visit**.
+
+**Why assess?** It treats the **disease process** instead of its outcome; explains the factors for the patient; individualizes preventive and restorative treatment and its frequency; anticipates progression or stabilization *(p1)*.
+
+### Form for 0-5 Years *(p2)*
+| Group | High risk | Moderate risk | Low risk |
+| :--- | :--- | :--- | :--- |
+| **Social, behavioral, medical** | Mother or caregiver has active caries; life-time of poverty or low health literacy; between-meal sugar **more than 3 times a day**; bottle or nonspill cup with sugar between meals or at bedtime | Recent immigrant; special health care needs | - |
+| **Clinical** | Visible plaque; enamel defects | - | - |
+| **Protective** | - | - | Fluoridated water or supplements; daily fluoridated toothpaste; professional topical fluoride; dental home |
+| **Disease indicators** | White spot lesions; visible lesions; recent restorations or teeth missing due to caries | - | - |
+
+### Form for 6 Years and Older *(p3)*
+| Group | High risk | Moderate risk | Low risk |
+| :--- | :--- | :--- | :--- |
+| **Social, behavioral, medical** | Poverty or low health literacy; between-meal sugar more than 3 times a day | Recent immigrant; **hyposalivatory medication**; special health care needs | - |
+| **Clinical** | Low salivary flow; visible plaque; enamel defects | Intraoral appliance; defective restorations | - |
+| **Protective** | - | - | Fluoridated water; daily fluoridated toothpaste; professional topical fluoride; dental home |
+| **Disease indicators** | Interproximal lesion; new white spot lesions; new cavitated lesions or lesions into dentin on radiograph; restorations in the last **3 years** (new patient) or **12 months** (patient of record) | - | - |
+
+**Scoring:** no points; the level is set by the **preponderance** of factors with clinical judgment.
+
+### Limitations *(p3)*
+Past caries is not particularly useful in young children, activity matters more than number; salivary flow is difficult to measure; sugar frequency is hard to quantitate; sociodemographic factors are only a proxy; predictive ability across the life span is not determined; genome-level factors may account for substantial variation.
+
+
+#### 4. Risk-Based Management Pathways
+
+Modern management is conservative: early detection, individual risk, **active surveillance**. Surgical treatment alone does not stop the disease, many lesions do not progress, and restorations have a finite life *(AAPD Guideline, p4)*.
+
+| Item *(p4-5)* | Low risk | Moderate risk | High risk |
+| :--- | :--- | :--- | :--- |
+| **Recall** | 6-12 months | 6 months | **3 months** |
+| **Radiographs** | 12-24 months | 6-12 months | **6 months** |
+| **Water** | Fluoridated | Fluoridated, or supplements if deficient | Same as moderate |
+| **Brushing** | Twice daily, fluoridated toothpaste | Same | 0-5 years: same. **6 years and over: 0.5% fluoride gel or paste** |
+| **Professional topical fluoride** | - | Every 6 months | **Every 3 months** |
+| **Silver diammine fluoride** | - | - | **38%** on cavitated lesions; consent for staining |
+| **Diet counseling; sealants** | Yes | Yes | Yes |
+| **Restorative** | Surveillance | Active surveillance of white spots; restore cavitated or enlarging lesions | Same, plus **interim therapeutic restorations** until permanent ones can be placed |
+
+### Notes *(p4-5)*
+* **Toothpaste:** a **smear** under 3 years, **pea-size** for 3-5 years and at 6 years, with parental supervision.
+* **Surveillance:** periodic monitoring for progression. **Active surveillance:** active measures by parents and professionals to reduce the cariogenic environment and monitor progression.
+* **Sealants:** decide on both individual and tooth-level risk.
+
+### Recommendations *(p5-6)*
+1. Risk assessment should be **routine** in new and periodic examinations.
+2. Estimate low, moderate or high risk by a preponderance of factors.
+3. Use **care pathways** based on age and risk.
+
+
+#### 5. High-Yield Viva Pearls & Rapid Review
+
+* Decay-free 24 months low; decay within 24 moderate; within 12 high *(TPD p497)*.
+* Between-meal sugar: textbook high risk is **3 or more**; current AAPD form **more than 3** a day *(TPD p497; AAPD p2)*.
+* **3, 6, 6-12** months: recall for high, moderate, low *(AAPD p4)*.
+* Validated tools: **Cariogram and CAMBRA** *(AAPD p1)*.
+* **Catch question:** can a nurse use CAT? Yes, nondental personnel can; it is not a diagnosis *(TPD p497)*.
+
+
+#### 6. Must-Draw Diagram: Risk Ladder and Pathway
+
+Draw a **three-step ladder** (low, moderate, high) with the textbook criteria on the left and recall, radiograph and fluoride intervals on the right. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Low versus Moderate versus High Risk (CAT)
+
+| Feature | Low | Moderate | High |
+| --- | --- | --- | --- |
+| Decay | None in 24 months | Within 24 months | Within 12 months |
+| White spots | None | One area | More than one area |
+| Between-meal sugar | At mealtimes | 1-2 | 3 or more |
+| Recall (AAPD) | 6-12 months | 6 months | 3 months |
+
+
+##### Risk Factor versus Disease Indicator
+
+| Feature | Risk factor | Disease indicator |
+| --- | --- | --- |
+| Causes caries? | Thought to cause or predict it | No |
+| Example | Plaque, sugar frequency | White spot, recent restoration |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three-step ladder of low, moderate and high caries risk with CAT criteria on one side and AAPD recall, radiograph and topical fluoride intervals on the other.
+
+
+### High-Yield Viva Voce Pearls
+- What is CAT? (Answer: The AAPD Caries-Risk Assessment Tool, classifying risk as low, moderate or high [TPD p497].)
+- Does CAT give a diagnosis? (Answer: No [TPD p497].)
+- Why repeat CAT? (Answer: It classifies risk only at a point in time [TPD p497].)
+- How many white spot areas make high risk? (Answer: More than one [TPD p497].)
+- Between-meal sugar in moderate risk? (Answer: Occasional, 1-2 [TPD p497].)
+- Which maternal finding makes high risk? (Answer: Active decay in the mother of a preschool child [TPD p497].)
+- When should risk assessment begin? (Answer: At the age 1 visit [AAPD p2].)
+- Name the two validated tools. (Answer: Cariogram and CAMBRA [AAPD p1].)
+- What are disease indicators? (Answer: Lesions or recent restorations that show the causes are present but do not cause caries [AAPD p2].)
+- Name three protective factors. (Answer: Fluoridated water, daily fluoridated toothpaste, professional topical fluoride, dental home [AAPD p2].)
+- Recall for a high risk child? (Answer: Every 3 months [AAPD p4].)
+- Radiographs for a high risk child? (Answer: Every 6 months [AAPD p4].)
+- Concentration of silver diammine fluoride? (Answer: 38 percent [AAPD p4].)
+- Toothpaste amount under 3 years? (Answer: A smear [AAPD p4].)
+
+
+---
+
 <a id='pulp_ch54_indirect_pulp_capping'></a>
 ## Indirect Pulp Capping (Indirect Pulp Therapy)
 **Category:** Pulp Therapy | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
@@ -11724,6 +12770,7 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 - Sedation: nitrous oxide 30% with 70% oxygen, 100% oxygen 5 min after; oral midazolam 0.5-0.75 mg/kg; chloral hydrate 50 mg/kg; flumazenil 0.01 mg/kg; naloxone 0.1 mg/kg (TPD p243-253).
 - Special child: mental retardation - one instruction at a time; cerebral palsy - stabilize the head; autism - consistency; blind - feel-show-do; deaf - face the patient (TPD p255-259). Third molars erupt at 17-21, roots by 25 (TOP p176-177).
 - Caries: Newbrun 1989, Shafer 1993; Keyes and Jordan 1960; Orland 1954; Stephan and Miller 1944, critical pH 5.5, recovery 30-60 min; Miller 1889; Hopewood DMF 1.6 vs 10.7; Vipeholm 436 patients; Turku xylitol (TPD p466-479).
+- Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD p490-497; TOP p194-202).
 
 > [!TIP]
 > **Clinical Pearl:** Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.
@@ -11906,6 +12953,26 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 | **Replacement therapy** | Hillman | BCS3-L1, mutacin 1140 | Single 3 min application |
 
 
+#### 12. Master Matrix: Caries Risk Assessment (Chapter 39)
+
+| Item | Author (year) | Key point | Key numbers |
+| :--- | :--- | :--- | :--- |
+| **Tetralogy** | Newbrun 1982 | Tooth, flora, substrate, time | TOP p194 |
+| **Window of infectivity** | Printed Carfield 1993 | Erupting primary teeth | 7-24 months; second 6-12 years (TOP p196) |
+| **Risk / activity** | TPD p490 | Future / present | - |
+| **High risk child** | TOP p200 | Sugar, xerostomia, plaque | Solid over 3, liquid over 5; S. mutans over 10^5 |
+| **Strip Mutans** | Jensen and Bratthall 1989 | Sucrose broth with bacitracin | 1 min chew; 48 h; class 0-3 (TPD p492) |
+| **Adherence method** | TPD p492 | Growth on glass | 0.1 mL; 60 degrees; 24 h |
+| **Lactobacillus count** | Hadley 1933; Larmas 1975 | Rogosa agar; dip slide | 4 days; over 10,000 marked |
+| **Snyder** | Snyder | Bromcresol green, pH 4.7-5 | 0.2 mL; 24, 48, 72 h (TPD p493) |
+| **Alban** | - | Simplified Snyder | 60 g/L; 98.6 F; 4 days |
+| **Swab** | Grainger 1965 | No saliva collection | pH 4.1 to over 4.6; 48 h |
+| **Reductase** | Treatex kit | Diazoresorcinol | 5 mL; 15 min; score 1-5 |
+| **Buffer** | Dentobuff | Acid from pH 7 to 6 | 0.05 N lactic acid; 5 min |
+| **Cariogram** | Krasse; Bratthall 1997 | Green, dark blue, red, light blue, yellow | 5 sectors (TPD p495-496) |
+| **CAT / pathway** | AAPD | Low, moderate, high | Decay 24, 24, 12 months; recall 6-12, 6, 3 months |
+
+
 ### High-Yield Viva Voce Pearls
 - Who gave the objectives of IPC? (Answer: Eidelman, 1965 [TPD p639].)
 - Who described histological changes after pulp capping? (Answer: Glass and Zander, 1949 [TPD p642].)
@@ -11944,6 +13011,9 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 - Critical pH of enamel? (Answer: About 5.5 [TPD p472].)
 - Four zones of enamel caries? (Answer: Translucent, dark, body, surface [TPD p473].)
 - Main lesson of Vipeholm? (Answer: Retentive sugar between meals is worst [TPD p479].)
+- Window of infectivity? (Answer: 7-24 months; second 6-12 years [TOP p196].)
+- Snyder test yellow at 24 hours? (Answer: Marked caries activity [TPD p493].)
+- Green sector of the Cariogram? (Answer: Chance of avoiding caries [TPD p495].)
 
 
 ---

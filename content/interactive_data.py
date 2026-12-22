@@ -2,6 +2,64 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "caries_ch39_activity_tests_buffer": {
+        "title": "Caries Activity Tests Explorer (TPD p493-495)",
+        "types": [
+            {
+                "name": "Snyder",
+                "badge": "Bromcresol Green",
+                "hemodynamics": "24, 48, 72 Hours",
+                "summary": "Yellow at 24 h marked, 48 h definite, 72 h limited; green at 72 h inactive."
+            },
+            {
+                "name": "Alban",
+                "badge": "Simplified Snyder",
+                "hemodynamics": "4 Days at 98.6 F",
+                "summary": "Depth of blue to yellow change, scored - to ++++."
+            },
+            {
+                "name": "Swab",
+                "badge": "Grainger 1965",
+                "hemodynamics": "48 Hours | No Saliva",
+                "summary": "pH 4.1 marked, 4.2-4.4 active, 4.5-4.6 slightly active, over 4.6 inactive."
+            },
+            {
+                "name": "Reductase",
+                "badge": "Treatex",
+                "hemodynamics": "15 Minutes | Diazoresorcinol",
+                "summary": "Blue 1, orchid 2, red 3, immediate red 4, immediate white 5."
+            },
+            {
+                "name": "Dentobuff",
+                "badge": "Buffer Capacity",
+                "hemodynamics": "Read Within 5 Minutes",
+                "summary": "Yellow low, green intermediate, blue normal."
+            }
+        ]
+    },
+    "caries_ch39_cat_aapd_pathways": {
+        "title": "Caries Risk Level Explorer (TPD p497; AAPD p4-5)",
+        "types": [
+            {
+                "name": "Low",
+                "badge": "No Decay in 24 Months",
+                "hemodynamics": "Recall 6-12 Months",
+                "summary": "Sugar at mealtimes, optimal fluoride, dental home; radiographs every 12-24 months."
+            },
+            {
+                "name": "Moderate",
+                "badge": "Decay Within 24 Months",
+                "hemodynamics": "Recall 6 Months",
+                "summary": "One white spot area, gingivitis, 1-2 between-meal sugars; topical fluoride every 6 months."
+            },
+            {
+                "name": "High",
+                "badge": "Decay Within 12 Months",
+                "hemodynamics": "Recall 3 Months",
+                "summary": "More than one white spot area, 3 or more between-meal sugars; topical fluoride every 3 months; 38 percent SDF."
+            }
+        ]
+    },
     "caries_ch38_definition_classification": {
         "title": "Dental Caries Classification Explorer (TPD p466-468; TOP p186-188)",
         "types": [
@@ -616,6 +674,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch39_cariogram",
+        "title": "The Pie with a Small Green Slice",
+        "clue": "A computer printout shows a pie chart with a large red sector and a small green one.",
+        "diagnosis": "Cariogram of a high caries risk patient; bacteria is the main factor.",
+        "viva_pearl": "Red combines plaque amount and mutans streptococci; the green sector is the chance of avoiding caries (TPD p495-496)."
+    },
+    {
+        "id": "spot_ch39_strip",
+        "title": "Blue Dots on a Plastic Strip",
+        "clue": "A plastic strip incubated for 48 hours carries many small blue dots and is matched to a chart.",
+        "diagnosis": "Strip Mutans (Dentocult SM) test.",
+        "viva_pearl": "Class 3 is equivalent to 10^6 mutans CFU per mL of saliva (TPD p492)."
+    },
+    {
+        "id": "spot_ch39_snyder",
+        "title": "A Green Tube Turned Yellow Overnight",
+        "clue": "A tube of glucose agar inoculated with saliva is yellow at 24 hours.",
+        "diagnosis": "Snyder test: marked caries activity.",
+        "viva_pearl": "Bromcresol green in agar of pH 4.7 to 5; green at 72 hours means inactive (TPD p493)."
+    },
+    {
         "id": "spot_ch38_white_spot",
         "title": "The Spot That Vanished When Wet",
         "clue": "A chalky white area near the gingival margin disappears when the tooth is wetted.",
@@ -814,6 +893,69 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_sm_lb",
+        "title": "Strip Mutans versus Dentocult LB (TPD p492-493; TOP p201)",
+        "table": [
+            [
+                "Organism",
+                "SM: mutans streptococci",
+                "LB: lactobacilli"
+            ],
+            [
+                "Incubation",
+                "SM: 48 hours",
+                "LB: 4 days"
+            ],
+            [
+                "Use",
+                "SM: cariogenic infection",
+                "LB: dietary counseling"
+            ]
+        ]
+    },
+    {
+        "id": "comp_snyder_alban",
+        "title": "Snyder versus Alban Test (TPD p493-494)",
+        "table": [
+            [
+                "Sample",
+                "Snyder: 0.2 mL pipetted",
+                "Alban: patient expectorates"
+            ],
+            [
+                "Reading",
+                "Snyder: time to yellow",
+                "Alban: depth of yellow"
+            ],
+            [
+                "Time",
+                "Snyder: up to 72 hours",
+                "Alban: 4 days"
+            ]
+        ]
+    },
+    {
+        "id": "comp_risk_activity",
+        "title": "Caries Risk versus Caries Activity (TPD p490)",
+        "table": [
+            [
+                "Question",
+                "Risk: who will get caries?",
+                "Activity: how active is it now?"
+            ],
+            [
+                "Timing",
+                "Risk: before clinical onset",
+                "Activity: present state"
+            ],
+            [
+                "Example",
+                "Risk: Cariogram, CAT",
+                "Activity: Snyder test"
+            ]
+        ]
+    },
     {
         "id": "comp_incipient_hypoplasia",
         "title": "Incipient Caries versus Enamel Defect (TOP p186)",
