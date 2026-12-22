@@ -3647,8 +3647,99 @@ def _svg_ch50_molars():
     return "".join(p)
 
 
+def _svg_ch51_zones():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="ZONES OF THE DENTAL PULP (TOP p336-337; TPD p616)")]
+    z = [(20, 130, "#a78b5a", "DENTIN", ["Unyielding", "wall"]), (150, 90, "#38bdf8", "ODONTOBLASTS", ["Predentin", "matrix"]), (240, 150, "#64748b", "ZONE OF WEIL", ["Cell free", "Free nerve endings"]), (390, 170, "#f59e0b", "CELL RICH ZONE", ["Reserve cells", "Fibroblasts"]), (560, 240, "#be123c", "CENTRAL PULP", ["Loose stroma", "Large nerves, vessels"])]
+    for x, w, c, a, b in z:
+        p.append(f'<rect x="{x}" y="78" width="{w}" height="180" fill="{c}" fill-opacity="0.38" stroke="{c}" stroke-width="1.5"/>')
+        p.append(_lines(x + w / 2, 66, [a], 11, 14, "#fde68a", "middle") + _lines(x + w / 2, 282, b, 12.5, 18, "#e2e8f0", "middle"))
+    p.append("".join(f'<path d="M22 {y} H150" stroke="#e7d3a1" stroke-width="1"/>' for y in range(92, 256, 16)))
+    p.append("".join(f'<rect x="162" y="{y}" width="62" height="20" rx="9" fill="#7dd3fc"/><circle cx="210" cy="{y + 10}" r="5" fill="#0c4a6e"/>' for y in range(84, 250, 25)))
+    p.append("".join(f'<circle cx="{404 + (i * 37) % 146}" cy="{94 + (i * 53) % 152}" r="6" fill="#fde68a"/>' for i in range(22)))
+    p.append('<path d="M800 120 H620 Q500 122 380 108 Q300 104 250 98 M620 120 Q480 150 260 146 M800 214 H640 Q480 214 256 190" fill="none" stroke="#fde047" stroke-width="3"/>')
+    p.append('<path d="M800 168 H600 Q440 172 330 160 Q282 164 330 176 Q440 186 600 182 H800" fill="none" stroke="#fb7185" stroke-width="4"/>')
+    p.append(_lines(790, 112, ["Nerve"], 12, 14, "#fde047", "end") + _lines(790, 200, ["Vessel"], 12, 14, "#fda4af", "end"))
+    p.append(_panel(20, 326, 780, 138, "LIFE OF A PRIMARY PULP: AVERAGE 8.3 YEARS", "#34d399"))
+    for x, w, a, b, c in ((40, 150, "GROWTH", "1 year", "#38bdf8"), (190, 240, "MATURATION", "3 years", "#34d399"), (430, 350, "REGRESSION", "3 to 6 years", "#f59e0b")):
+        p.append(f'<rect x="{x}" y="362" width="{w}" height="46" fill="{c}" fill-opacity="0.35" stroke="{c}"/>' + _lines(x + w / 2, 382, [a, b], 13, 18, "#f8fafc", "middle"))
+    p.append(_lines(115, 434, ["Crown and roots form"], 12, 14, "#e2e8f0", "middle") + _lines(310, 434, ["Root complete to resorption"], 12, 14, "#e2e8f0", "middle") + _lines(605, 434, ["Resorption to exfoliation"], 12, 14, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch51_diseases():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="COURSE OF PULP DISEASE (TPD p617-618; TOP p337-338)")]
+    p.append(_box(20, 60, 190, 74, "#94a3b8", [("IRRITANT", "#fda4af", True), ("Bacterial, mechanical,", "#e2e8f0", False), ("thermal, chemical", "#e2e8f0", False)], 13))
+    p.append(_box(270, 60, 220, 74, "#34d399", [("REVERSIBLE PULPITIS", "#6ee7b7", True), ("Sharp, stops at once", "#e2e8f0", False), ("Never spontaneous", "#e2e8f0", False)], 13))
+    p.append(_box(560, 60, 240, 74, "#fbbf24", [("IRREVERSIBLE PULPITIS", "#fde68a", True), ("Lingers, spontaneous", "#e2e8f0", False), ("Worse on lying down", "#e2e8f0", False)], 13))
+    p.append(_arrow(210, 97, 268, 97) + _arrow(490, 97, 558, 97))
+    p.append(_box(270, 164, 220, 40, "#34d399", [("Remove cause: heals", "#6ee7b7", True)], 13) + _arrow(380, 134, 380, 162, "#34d399"))
+    p.append(_box(560, 178, 112, 62, "#f43f5e", [("SYMPTOMATIC", "#fda4af", True), ("Exudate held", "#e2e8f0", False)], 12.5))
+    p.append(_box(684, 178, 116, 62, "#a78bfa", [("ASYMPTOMATIC", "#ddd6fe", True), ("Exudate vented", "#e2e8f0", False)], 12.5))
+    p.append(_arrow(616, 134, 616, 176) + _arrow(742, 134, 742, 176))
+    p.append(_box(560, 282, 240, 62, "#94a3b8", [("NECROSIS", "#fda4af", True), ("No pain unless ligament involved", "#e2e8f0", False)], 13))
+    p.append(_arrow(616, 240, 616, 280) + _arrow(742, 240, 742, 280))
+    p.append(_box(560, 392, 240, 62, "#f43f5e", [("PERIAPICAL LESION", "#fda4af", True), ("Tender to percussion", "#e2e8f0", False)], 13) + _arrow(680, 344, 680, 390))
+    crown = '<path d="M0 60 Q-6 20 14 6 Q40 -6 60 8 Q82 -6 106 6 Q126 20 120 60 Q124 84 108 100 Q116 140 112 176 Q92 150 84 116 H36 Q28 150 8 176 Q4 140 12 100 Q-4 84 0 60 Z" fill="#d6b97b" stroke="#f1f5f9" stroke-width="5"/>'
+    p.append(_panel(20, 222, 250, 258, "PULP POLYP", "#a78bfa"))
+    p.append('<g transform="translate(84,276)">' + crown + '<path d="M24 -8 H96 L82 58 H38 Z" fill="#101a33"/><path d="M38 100 Q34 60 42 48 Q14 34 20 8 Q32 -18 58 -14 Q92 -18 100 10 Q102 36 78 48 Q86 60 82 100 Q92 130 104 162 Q84 132 74 112 H46 Q36 132 16 162 Q28 130 38 100 Z" fill="#fb7185" stroke="#be123c" stroke-width="2"/></g>')
+    p.append(_lines(145, 470, ["Grows out of an open cavity"], 13, 16, "#e2e8f0", "middle"))
+    p.append(_panel(286, 222, 250, 258, "INTERNAL RESORPTION", "#f43f5e"))
+    p.append('<g transform="translate(350,276)">' + crown + '<path d="M32 40 Q40 52 60 48 Q80 52 88 40 Q92 70 84 100 Q94 130 104 162 Q84 132 74 108 H46 Q36 132 16 162 Q26 130 36 100 Q28 70 32 40 Z" fill="#e11d48"/><ellipse cx="86" cy="50" rx="28" ry="26" fill="#fb7185"/></g>')
+    p.append(_lines(411, 470, ["Pink tooth: pulp shows through"], 13, 16, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch51_periapical():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="SIX PERIAPICAL LESIONS (TPD p619-620)")]
+    root = '<path d="M-26 0 H26 Q24 60 0 100 Q-24 60 -26 0 Z" fill="#d6b97b" stroke="#f1f5f9" stroke-width="2"/><path d="M-6 0 H6 L1 98 H-1 Z" fill="#475569"/>'
+    lig = '<path d="M-31 0 Q-28 64 0 106 Q28 64 31 0" fill="none" stroke="{c}" stroke-width="{w}"/>'
+    d = [("ACUTE APICAL PERIODONTITIS", lig.format(c="#fb7185", w=8), "", ["Percussion positive", "Ligament may be widened"], "#f43f5e"),
+         ("ACUTE ABSCESS", lig.format(c="#fb7185", w=5) + '<ellipse cx="0" cy="112" rx="34" ry="22" fill="#fde047" stroke="#f43f5e" stroke-width="3"/>', "", ["Rapid pain, pus, swelling", "Nonvital"], "#f43f5e"),
+         ("CHRONIC ABSCESS", lig.format(c="#94a3b8", w=3) + '<ellipse cx="0" cy="110" rx="28" ry="20" fill="#0b1329" stroke="#fbbf24" stroke-width="2"/><path d="M26 108 Q60 96 88 62" fill="none" stroke="#fde047" stroke-width="6"/><circle cx="90" cy="60" r="6" fill="#fde047"/>', "", ["Sinus tract drains", "Painless"], "#fbbf24"),
+         ("CONDENSING OSTEITIS", '<ellipse cx="0" cy="92" rx="62" ry="40" fill="#f8fafc" fill-opacity="0.75"/>' + lig.format(c="#0b1329", w=3), "", ["Radiopaque", "Low-grade irritation"], "#38bdf8"),
+         ("GRANULOMA", lig.format(c="#94a3b8", w=3) + '<ellipse cx="0" cy="110" rx="30" ry="22" fill="#fb7185" fill-opacity="0.6"/>', "", ["Granulation tissue", "Lamina dura lost"], "#34d399"),
+         ("RADICULAR CYST", lig.format(c="#94a3b8", w=3) + '<ellipse cx="0" cy="114" rx="38" ry="26" fill="#0b1329" stroke="#f8fafc" stroke-width="4"/><ellipse cx="0" cy="114" rx="32" ry="20" fill="none" stroke="#a78bfa" stroke-width="3" stroke-dasharray="4,3"/>', "", ["Thin radiopaque border", "Rests of Malassez"], "#a78bfa")]
+    for i, (a, g, _, b, c) in enumerate(d):
+        x = 20 + (i % 3) * 263
+        y = 48 + (i // 3) * 222
+        p.append(_panel(x, y, 254, 214, a, c) + f'<rect x="{x + 12}" y="{y + 34}" width="230" height="132" rx="6" fill="#334155"/>' + f'<g transform="translate({x + 127},{y + 36}) scale(0.9)">{g}{root}</g>' + _lines(x + 127, y + 184, b, 13, 18, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch51_diagnosis():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="FROM PAIN TO DIAGNOSIS (TPD p620-621; TOP p338-339)")]
+    p.append(_box(310, 52, 200, 44, "#f43f5e", [("PAIN IN A TOOTH", "#fda4af", True)], 14))
+    p.append('<path d="M410 96 V112 M210 112 H610" stroke="#94a3b8" stroke-width="2" fill="none"/>' + _arrow(210, 112, 210, 130) + _arrow(610, 112, 610, 130))
+    p.append(_box(90, 130, 240, 50, "#38bdf8", [("PROVOKED", "#7dd3fc", True), ("Hot, cold, sweet, touch", "#e2e8f0", False)], 13))
+    p.append(_box(490, 130, 240, 50, "#fbbf24", [("SPONTANEOUS", "#fde68a", True), ("Throbbing, wakes the child", "#e2e8f0", False)], 13))
+    p.append(_arrow(150, 180, 150, 208) + _arrow(280, 180, 330, 208) + _arrow(610, 180, 560, 208))
+    p.append(_box(40, 208, 220, 62, "#34d399", [("Stops with the stimulus", "#e2e8f0", False), ("REVERSIBLE", "#6ee7b7", True)], 14))
+    p.append(_box(300, 208, 400, 62, "#f43f5e", [("Lingers, or comes by itself", "#e2e8f0", False), ("IRREVERSIBLE", "#fda4af", True)], 14))
+    p.append(_panel(20, 292, 250, 182, "BLEEDING AT EXPOSURE"))
+    p.append('<circle cx="56" cy="350" r="17" fill="#fb7185"/><circle cx="56" cy="414" r="17" fill="#7f1d1d" stroke="#fca5a5"/>' + _lines(86, 346, ["Light red, stops easily:", "coronal pulp only"], 13.5, 18) + _lines(86, 410, ["Deep red:", "into the root canals"], 13.5, 18))
+    p.append(_panel(282, 292, 256, 182, "MOBILITY GRADES", "#fbbf24"))
+    for i, (g, t) in enumerate((("0", "below 0.2 mm"), ("1", "0.2 to 1 mm"), ("2", "1 to 2 mm"), ("3", "over 2 mm and vertical"))):
+        p.append(_lines(304, 346 + i * 32, [g], 15, 16, "#fde68a") + _lines(332, 346 + i * 32, [t], 14, 16))
+    p.append(_panel(550, 292, 250, 182, "QUALITY OF PAIN", "#38bdf8"))
+    for i, (g, t) in enumerate((("Dull, aching", "bone"), ("Throbbing", "vessel"), ("Stabbing", "nerve, pulp"), ("On bending", "pulp or sinus"))):
+        p.append(_lines(568, 346 + i * 32, [g], 14, 16, "#7dd3fc") + _lines(682, 346 + i * 32, [t], 14, 16))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "pulp_ch51_pulp_features" in ch_id:
+        return _svg_ch51_zones()
+    if "pulp_ch51_pulp_diseases" in ch_id:
+        return _svg_ch51_diseases()
+    if "pulp_ch51_periapical_lesions" in ch_id:
+        return _svg_ch51_periapical()
+    if "pulp_ch51_diagnosis" in ch_id:
+        return _svg_ch51_diagnosis()
     if "pulp_ch50_general_anterior" in ch_id:
         return _svg_ch50_anterior()
     if "pulp_ch50_molars" in ch_id:
@@ -3949,6 +4040,22 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "pulp_ch51_pulp_features": {
+        "title": "A Tent Inside a Brick Room",
+        "analogy": "The pulp is soft tissue inside walls that cannot stretch. When a sprained ankle swells the skin gives way; when a pulp swells nothing gives, so pressure and pain rise at once."
+    },
+    "pulp_ch51_pulp_diseases": {
+        "title": "Doorbell and Fire Alarm",
+        "analogy": "Reversible pulpitis is a doorbell: it rings only when pressed and stops at once. Irreversible pulpitis is a fire alarm: it goes off by itself and keeps ringing."
+    },
+    "pulp_ch51_periapical_lesions": {
+        "title": "Smoke Under the Door",
+        "analogy": "The pulp is the burning room and the bone at the apex is the corridor. An acute abscess is thick smoke filling it; a sinus tract is a window that lets smoke out, so nobody complains while the fire goes on."
+    },
+    "pulp_ch51_diagnosis": {
+        "title": "A Young Witness",
+        "analogy": "A child is a witness who may forget, exaggerate or be afraid. Listen first, then check the story against the evidence: touch, tapping, radiograph and bleeding."
+    },
     "pulp_ch50_general_anterior": {
         "title": "A Big Room with Thin Walls",
         "analogy": "A primary tooth is a small house with one big room and thin walls. A nail driven into any wall soon reaches the room, just as a small cavity soon reaches the pulp."
@@ -4544,6 +4651,26 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "pulp_ch51_pulp_features": [
+        {"q": "Life of a primary pulp?", "a": "8.3 years on average (TPD p616)."},
+        {"q": "Intrapulpal pressure?", "a": "10 mm Hg (TOP p336)."},
+        {"q": "Zone of Weil?", "a": "Cell free zone under the odontoblasts (TOP p336)."}
+    ],
+    "pulp_ch51_pulp_diseases": [
+        {"q": "Two signs of irreversible pulpitis?", "a": "Lingering and spontaneous pain (TPD p617)."},
+        {"q": "Pink tooth?", "a": "Internal resorption (TPD p618)."},
+        {"q": "Localized pulp calcification?", "a": "Pulp stones (TPD p618)."}
+    ],
+    "pulp_ch51_periapical_lesions": [
+        {"q": "Hallmark of acute apical periodontitis?", "a": "Percussion sensitivity (TPD p619)."},
+        {"q": "Radiopaque periapical lesion?", "a": "Condensing osteitis (TPD p620)."},
+        {"q": "Treatment of a sinus tract?", "a": "None special; treat the tooth (TPD p619)."}
+    ],
+    "pulp_ch51_diagnosis": [
+        {"q": "Three C's?", "a": "Color, contour, consistency (TPD p621)."},
+        {"q": "Grade 3 mobility?", "a": "Over 2 mm and vertical (TPD p621)."},
+        {"q": "Deep red blood at exposure?", "a": "Inflammation in the canals (TPD p621)."}
+    ],
     "pulp_ch50_general_anterior": [
         {"q": "When are primary roots complete?", "a": "16 to 20 months after eruption (TPD p609)."},
         {"q": "Which mandibular incisor has a constriction?", "a": "Central (TPD p610)."},

@@ -2,6 +2,49 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "pulp_ch51_pulp_features": {
+        "title": "Pulp Zone Explorer (TOP p336-337)",
+        "types": [
+            {"name": "Odontoblast Layer", "badge": "First Cells", "hemodynamics": "Under Dentin", "summary": "Glycoprotein synthesis: predentin matrix."},
+            {"name": "Zone of Weil", "badge": "Cell Free", "hemodynamics": "Capillary Plexus", "summary": "Free nerve endings give pain only."},
+            {"name": "Cell Rich Zone", "badge": "Reserve Cells", "hemodynamics": "Fibroblasts", "summary": "Borders the central pulp."},
+            {"name": "Central Pulp", "badge": "Main Body", "hemodynamics": "Large Nerves and Vessels", "summary": "Loose connective tissue."},
+            {"name": "Pressure", "badge": "10 mm Hg", "hemodynamics": "Varies with Pulse", "summary": "No effective collateral circulation."}
+        ]
+    },
+    "pulp_ch51_pulp_diseases": {
+        "title": "Pulp Disease Explorer (TPD p617-618; TOP p337-338)",
+        "types": [
+            {"name": "Reversible Pulpitis", "badge": "Heals", "hemodynamics": "Pain Stops at Once", "summary": "Remove the irritant."},
+            {"name": "Irreversible Pulpitis", "badge": "Beyond Repair", "hemodynamics": "Lingering Pain", "summary": "Endodontic therapy or extraction."},
+            {"name": "Hyperplastic Pulpitis", "badge": "Pulp Polyp", "hemodynamics": "Young Pulp", "summary": "Pedicle leads into the pulp."},
+            {"name": "Necrosis", "badge": "Silent", "hemodynamics": "Discoloration", "summary": "No pain unless the ligament is involved."},
+            {"name": "Internal Resorption", "badge": "Pink Tooth", "hemodynamics": "Dentinoclasts", "summary": "Removing the pulp stops it."},
+            {"name": "Degeneration", "badge": "With Age", "hemodynamics": "Atrophy, Fibrosis, Calcification", "summary": "Usually asymptomatic."}
+        ]
+    },
+    "pulp_ch51_periapical_lesions": {
+        "title": "Periapical Lesion Explorer (TPD p619-620)",
+        "types": [
+            {"name": "Acute Apical Periodontitis", "badge": "Percussion", "hemodynamics": "Pain on Biting", "summary": "Vitality may or may not be present."},
+            {"name": "Acute Abscess", "badge": "Pus", "hemodynamics": "Rapid Onset", "summary": "Drain and treat the canal."},
+            {"name": "Chronic Abscess", "badge": "Sinus Tract", "hemodynamics": "Painless", "summary": "Found on a routine radiograph."},
+            {"name": "Recrudescent Abscess", "badge": "Acute on Chronic", "hemodynamics": "Elevated Tooth", "summary": "Well defined radiolucency."},
+            {"name": "Condensing Osteitis", "badge": "Radiopaque", "hemodynamics": "Low-Grade Irritation", "summary": "Resolves after endodontic therapy."},
+            {"name": "Granuloma", "badge": "Granulation Tissue", "hemodynamics": "Lamina Dura Lost", "summary": "Root canal therapy."},
+            {"name": "Radicular Cyst", "badge": "Epithelium Lined", "hemodynamics": "Thin Radiopaque Border", "summary": "Surgery only if root canal treatment fails."}
+        ]
+    },
+    "pulp_ch51_diagnosis": {
+        "title": "Pain Type Explorer (TPD p620-621)",
+        "types": [
+            {"name": "Momentary", "badge": "Coronal Pulp", "hemodynamics": "Stops with Stimulus", "summary": "Limited pathosis."},
+            {"name": "Persistent", "badge": "Radicular Pulp", "hemodynamics": "Thermal", "summary": "Widespread inflammation."},
+            {"name": "Spontaneous", "badge": "Irreversible", "hemodynamics": "Night Pain", "summary": "Throbbing, constant."},
+            {"name": "Provoked", "badge": "Reversible", "hemodynamics": "Irritant Needed", "summary": "Deep lesion or faulty restoration."},
+            {"name": "Hormonal", "badge": "Menstrual Toothache", "hemodynamics": "Fluid Retention", "summary": "Ends with the cycle."}
+        ]
+    },
     "pulp_ch50_general_anterior": {
         "title": "Anterior Pulp Explorer (TPD p609-611)",
         "types": [
@@ -1551,6 +1594,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch51_polyp",
+        "title": "Red Mass in an Open Molar",
+        "clue": "A firm, painless red mass fills the open crown of a young molar; lifting it with a spoon excavator shows a stalk going into the chamber.",
+        "diagnosis": "Chronic hyperplastic pulpitis (pulp polyp).",
+        "viva_pearl": "Differentiate from pyogenic granuloma of the gingiva by the pedicle (TPD p618)."
+    },
+    {
+        "id": "spot_ch51_pink",
+        "title": "Pink Crown",
+        "clue": "A symptomless incisor with a history of impact shows a pink area through its enamel.",
+        "diagnosis": "Internal resorption (pink tooth).",
+        "viva_pearl": "Endodontic therapy arrests it (TPD p618)."
+    },
+    {
+        "id": "spot_ch51_opaque",
+        "title": "White Bone at the Apex",
+        "clue": "A radiograph shows increased radiodensity around the root of a heavily restored molar.",
+        "diagnosis": "Focal sclerosing osteomyelitis (condensing osteitis).",
+        "viva_pearl": "It resolves after endodontic therapy when the pulp has irreversible pulpitis (TPD p620)."
+    },
+    {
         "id": "spot_ch50_canine",
         "title": "Long Curved Canal",
         "clue": "A section of a primary tooth shows an unbroken tapering pulp cavity, a very long canal and an apical third that bends distally.",
@@ -2127,6 +2191,24 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch51_pulpitis",
+        "title": "Reversible versus Irreversible Pulpitis (TPD p617; TOP p338)",
+        "table": [
+            ["Pain", "Reversible: stops at once", "Irreversible: lingers"],
+            ["Spontaneous", "Reversible: never", "Irreversible: often"],
+            ["Treatment", "Reversible: remove cause", "Irreversible: endodontics or extraction"]
+        ]
+    },
+    {
+        "id": "comp_ch51_granuloma_cyst",
+        "title": "Granuloma versus Radicular Cyst (TPD p620)",
+        "table": [
+            ["Content", "Granuloma: granulation tissue", "Cyst: epithelium lined cavity"],
+            ["Border", "Granuloma: lamina dura lost", "Cyst: thin radiopaque border"],
+            ["Swelling", "Granuloma: rare", "Cyst: possible"]
+        ]
+    },
     {
         "id": "comp_ch50_mesial",
         "title": "Mesial Canals of Mandibular Primary Molars (TPD p614)",

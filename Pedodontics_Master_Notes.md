@@ -132,26 +132,30 @@
 127. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
 128. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
 129. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-130. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-131. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-132. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-133. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-134. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-135. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-136. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-137. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-138. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-139. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-140. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-141. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-142. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-143. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-144. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-145. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-146. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-147. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-148. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-149. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+130. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+131. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+132. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+133. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+134. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+135. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+136. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+137. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+138. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+139. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+140. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+141. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+142. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+143. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+144. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+145. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+146. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+147. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+148. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+149. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+150. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+151. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+152. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+153. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -23340,6 +23344,783 @@ Draw a **primary molar** with its horns, thin walls, low furcation and ribbon ca
 
 ---
 
+<a id='pulp_ch51_pulp_features'></a>
+## Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy
+**Category:** Pulp Therapy | **Standard:** Short Notes Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- 20 primary pulp organs, mean volume of a single pulp 0.01 cc (TPD Reference, p616).
+- Apical foramen: maxillary anteriors 0.4 mm, mandibular anteriors 0.3 mm (TPD p616).
+- Primary pulp organ functions about 8.3 years: growth 1 year, maturation 3 years, regression 3 to 6 years (TPD p616).
+- Permanent pulp takes 12 years to develop; the maxillary arch is slower (TPD p617).
+- Intrapulpal pressure is normally 10 mm Hg and varies with the arterial pulse (TOP Reference, p336).
+- Zone of Weil: the cell free, sub-dentinoblastic region (TOP p336).
+- Free nerve endings only, so any stimulus is felt as pain (TOP p336).
+
+> [!TIP]
+> **Clinical Pearl:** The pulp swells inside walls that cannot give, with no effective collateral circulation. That is why pulpal injury is so often irreversible and painful (TOP p336; TPD p617).
+
+> [!NOTE]
+> **Layman's Intuition — A Tent Inside a Brick Room:**
+> The pulp is soft tissue inside walls that cannot stretch. When a sprained ankle swells the skin gives way; when a pulp swells nothing gives, so pressure and pain rise at once.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) What is dental pulp and what is so special about it (*TOP self-assessment, p341*)?; (b) What are the important factors to be considered for planning pulp therapy (*TOP, p341*)?; (c) Primary objectives of pulp therapy (*TOP, p341*); (d) Functions of dental pulp (*TOP, p341*).
+* **Brief Answers (2 Marks each):** (1) What is the Zone of Weil (*TOP, p341*)?; (2) Apical foramen relocation; (3) Primary pulp organs; (4) Intrapulpal pressure; (5) Accessory canals.
+
+### Definitions
+
+* **Dental pulp (TOP Reference, p336):** "Dental pulp may be defined as a special organ with a unique environment of the unyielding dentin surrounding a resistant, resilient soft tissue of mesenchymal origin reinforced with a ground substance."
+* **Pediatric endodontics (TOP Reference, p335):** "a relatively new terminology, which deals with the management of pulpally involved teeth in children."
+* **Pulp dentin complex (TOP p336):** the functional entity formed by the odontoblasts and dentin.
+
+
+#### 2. Historical Note and Special Problems
+
+*(TPD Reference, p616; TOP Reference, p335)*
+
+* **Chinese and Egyptians** were first to describe caries and alveolar abscess. **Greeks and Romans** began pulpal treatment by cauterization with a hot needle, boiling oil and fomentation of opium.
+* Primary dentition is a special problem because of differences in **pulp anatomy**, in **pulp response**, and changes caused by the normal **resorptive process** (printed "receptive").
+* **TOP:** pulp therapy in children is still controversial, mainly for lack of efficacious medicaments and because of the skill and patience it needs. Premature loss of primary and young permanent teeth continues to be common.
+
+
+#### 3. General Features of the Pulp
+
+*(TPD Reference, p616-617)*
+
+| Part | What it is |
+| :--- | :--- |
+| **Pulp organ** | Soft connective tissue in the center of the tooth. **20** primary pulp organs; mean volume of a single pulp **0.01 cc** |
+| **Coronal pulp** | In the center of the crown; resembles the outer surface of coronal dentin. **Six surfaces:** buccal, lingual, occlusal, mesial, distal and the floor. Becomes smaller with age through continuous dentin deposition |
+| **Radicular pulp** | From the cervical region to the apex. **Single in anterior, multiple in posterior** teeth. Also decreases with age |
+| **Apical foramen** | Average **0.4 mm** in maxillary anteriors, **0.3 mm** in mandibular anteriors |
+| **Accessory canals** | Lateral, in the **apical third**. Exact mechanism not known; due to premature loss of root sheath cells |
+
+### Apical Foramen Relocation
+
+The location and shape of the foramen depend on functional influence. If a tooth migrates, the foramen exerts pressure and causes **resorption**; at the same time **cementum** is laid down on the opposite side.
+
+
+#### 4. Life of the Primary and Permanent Pulp
+
+*(TPD Reference, p616-617)*
+
+| Period of the primary pulp organ | When | Duration |
+| :--- | :--- | :--- |
+| **Growth** | While crown and roots develop | 1 year |
+| **Maturation** | After root completion until root resorption begins | 3 years |
+| **Regression** | Beginning of resorption until exfoliation | 3 to 6 years |
+
+* **Average functional life of a primary pulp: 8.3 years.**
+* **Permanent pulp organs** need **12 years** to develop. The **maxillary** arch takes longer than the mandibular for each process.
+
+
+#### 5. Pulp Physiology
+
+*(TOP Reference, p336; TPD Reference, p617)*
+
+* **High circulatory force:** fluid interchange between capillaries and tissue maintains hydrostatic pressure in a non-compliant chamber. This **intrapulpal pressure** is normally **10 mm Hg** and varies with each arterial pulse.
+* **No consistent effective collateral circulation**, even though teeth have accessory canals. Pulpal injury is therefore frequently irreversible and painful.
+* **Pain fibers:** **A delta** (fast pain) and **polymodal** fibers (slow pain). Table 8.1 calls them **A-delta and C** *(TOP p337)*.
+* **Why the pulp responds uniquely (TPD p617):** lack of collateral circulation, presence of odontoblasts, and encasement in unyielding dentin.
+
+
+#### 6. Pulp Histology
+
+### Two Zones (TOP Reference, p336)
+
+* **Central pulp zone:** the main body. A core of loose connective tissue (stroma) with large nerves and vessels that branch to the outer layers. It is outlined by the **cell rich zone**, full of undifferentiated mesenchymal (reserve) cells and fibroblasts. Main extracellular components: ground substance and collagen.
+* **Peripheral zone:** the sub-dentinoblastic region or **zone of Weil**, a **cell free zone** that may shrink or temporarily disappear. Plexuses of capillaries and small nerve fibers ramify here, deep to the odontoblastic layer. The fibers lose their **myelin sheath** and end as **free nerve endings**, so the pulp shows **pain as the only sensation** whatever the stimulus.
+
+### Table 8.1 Structural Elements of the Pulp (TOP p337, read from page image)
+
+| Cellular component | Location | Function |
+| :--- | :--- | :--- |
+| **Fibroblast** | Throughout the cell rich zone | Produces matrix and collagen |
+| **Reserve cell** | Capillaries and cell rich zone | Pluripotent |
+| **Histiocyte** | Connective tissue | Phagocytosis |
+| **Odontoblast** | First cell type as pulp is approached from the dentin | Glycoprotein synthesis (predentin matrix) |
+
+| Extracellular component | Distribution | Function |
+| :--- | :--- | :--- |
+| **Fibres** | Throughout | Support for structural elements |
+| **Ground substance** | Makes up the bulk of the pulp | Gel like medium in which all elements are placed |
+| **Nerve fibres (A-delta and C)** | Not stated | Transmit pain impulses only |
+| **Arterioles, venules, lymphatics** | Not stated | Not stated |
+
+* **TPD (p617)** adds: myelinated and unmyelinated nerves, lymphatics, odontoblasts, fibroblasts, undifferentiated cells and certain **immune cells**.
+
+
+#### 7. Planning and Goals of Pulp Therapy
+
+### Factors Influencing Appropriate Pulp Therapy (TOP Reference, p335)
+
+It is desirable to keep the pulp vital, but a tooth can function without a vital pulp. Ask five questions:
+
+1. **Is the child a reasonable patient?** Value of the tooth in the child's development, and ability to cooperate.
+2. **Is the child medically fit?** Congenital heart disease, immunosuppression or poor healing (diabetes) make success questionable.
+3. **Is the tooth restorable?** Gross destruction of the crown, or caries penetrating the **floor of the pulp chamber**, makes it unrestorable.
+4. **Is it necessary to keep the tooth?** Amount of root remaining and extent of bone loss.
+5. **Are the parents cooperative**, and do they understand the options? Consent and periodic evaluation.
+
+### Goals of Pulp Therapy (TOP Reference, p336)
+
+**Primary objective:** to maintain the integrity and health of oral tissues.
+
+1. Keep the tooth in the mouth in a **non-pathological** state.
+2. Maintain **arch length and tooth space**.
+3. Restore the tooth to a **functionally efficient** form.
+4. Prevent **aberrant habits and speech abnormality**.
+5. Maintain **esthetics** and so prevent psychological trauma.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **8.3 years** = life of a primary pulp; **1, 3, 3 to 6** = growth, maturation, regression *(TPD p616)*.
+* **0.4 and 0.3 mm** = maxillary and mandibular anterior foramen *(TPD p616)*.
+* **Catch question:** cell free or cell rich? **Zone of Weil is cell free**; the cell rich zone lies central to it *(TOP p336)*.
+* **Catch question:** why does cold hurt and not feel cold? The pulp has only **free nerve endings** *(TOP p336)*.
+
+
+#### 9. Must-Draw Diagram: Zones of the Pulp
+
+Draw **dentin, odontoblasts, zone of Weil, cell rich zone and central pulp** in order, and a time line of the **primary pulp organ**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Primary versus Permanent Pulp Organs (TPD p616-617)
+
+| Feature | Primary | Permanent |
+| --- | --- | --- |
+| Time | Functions 8.3 years on average | Needs 12 years to develop |
+| Periods | Growth, maturation, regression | Maxillary arch slower than mandibular |
+| End | Root resorption and exfoliation | Not described |
+
+
+##### Central versus Peripheral Pulp Zone (TOP p336)
+
+| Feature | Central zone | Peripheral zone (Weil) |
+| --- | --- | --- |
+| Cells | Loose stroma, bordered by the cell rich zone | Cell free |
+| Nerves | Large nerve trunks | Small fibers ending free |
+| Vessels | Large vessels | Capillary plexus |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Zones of the pulp from dentin inwards: odontoblasts, cell free zone of Weil, cell rich zone, central pulp; time line 1, 3, 3 to 6 years.
+
+
+### High-Yield Viva Voce Pearls
+- Define dental pulp. (Answer: A special organ with a unique environment of the unyielding dentin surrounding a resistant, resilient soft tissue of mesenchymal origin reinforced with a ground substance [TOP p336].)
+- Mean volume of a single primary pulp? (Answer: 0.01 cc [TPD p616].)
+- How many surfaces has the coronal pulp? (Answer: Six [TPD p616].)
+- Average apical foramen in maxillary and mandibular anteriors? (Answer: 0.4 mm and 0.3 mm [TPD p616].)
+- What is apical foramen relocation? (Answer: Resorption on one side with cementum deposition on the other as a tooth migrates [TPD p616].)
+- Cause of accessory canals? (Answer: Premature loss of root sheath cells; exact mechanism unknown [TPD p616].)
+- Three periods of the primary pulp organ? (Answer: Growth 1 year, maturation 3 years, regression 3 to 6 years [TPD p616].)
+- Average functional life of a primary pulp? (Answer: 8.3 years [TPD p616].)
+- How long does a permanent pulp take to develop? (Answer: 12 years [TPD p617].)
+- Normal intrapulpal pressure? (Answer: 10 mm of Hg [TOP p336].)
+- What is the zone of Weil? (Answer: The cell free, sub-dentinoblastic region of the pulp [TOP p336].)
+- Which cells fill the cell rich zone? (Answer: Undifferentiated mesenchymal cells and fibroblasts [TOP p336].)
+- Why does the pulp feel only pain? (Answer: It has only free nerve endings [TOP p336].)
+- Which fibers carry fast and slow pain? (Answer: A delta fast; polymodal or C fibers slow [TOP p336-337].)
+- Function of the odontoblast? (Answer: Glycoprotein synthesis, the predentin matrix [TOP p337].)
+- When is a tooth unrestorable? (Answer: Gross coronal destruction or caries through the floor of the pulp chamber [TOP p335].)
+- Name three goals of pulp therapy. (Answer: Non-pathological tooth, arch length, functional form [TOP p336].)
+
+
+---
+
+<a id='pulp_ch51_pulp_diseases'></a>
+## Diseases of the Pulp
+**Category:** Pulp Therapy | **Standard:** Long Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Commonest cause of pulp and periapical disease: microorganisms within the tooth (TPD Reference, p617).
+- Causes: bacterial, mechanical, thermal, electrical, chemical (TPD p617).
+- TOP classification: hyperemia, pulpitis, pulp degeneration, necrosis (TOP Reference, p337).
+- Reversible pulpitis: short sharp pain with a stimulus, never spontaneous (TPD p617).
+- Irreversible pulpitis: lingering and spontaneous pain, worse on lying down (TPD p617; TOP p338).
+- Pulp polyp: proliferative overgrowth in a chronically inflamed young pulp; lift it to see its pedicle (TPD p618).
+- Internal resorption: pink tooth; pulp removal arrests it (TPD p618).
+
+> [!TIP]
+> **Clinical Pearl:** Ask two questions: does the pain linger, and does it come by itself? Two noes mean reversible pulpitis; a yes means irreversible (TOP p337-338).
+
+> [!NOTE]
+> **Layman's Intuition — Doorbell and Fire Alarm:**
+> Reversible pulpitis is a doorbell: it rings only when pressed and stops at once. Irreversible pulpitis is a fire alarm: it goes off by itself and keeps ringing.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Explain the diseases of pulp (*TPD questionnaire, p622*).
+* **Short Notes (5 Marks each):** (a) How will you differentiate clinically reversible pulpitis and symptomatic irreversible pulpitis (*TOP self-assessment, p341*)?; (b) Chronic hyperplastic pulpitis; (c) Internal resorption; (d) Pulp degenerations; (e) Dentinal hypersensitivity.
+* **Brief Answers (2 Marks each):** (1) Pink tooth; (2) Pulp stones; (3) Painful pulpitis; (4) Asymptomatic irreversible pulpitis; (5) Grossman's saying on reversible pulpitis.
+
+### Definitions
+
+* **Painful pulpitis (TOP Reference, p337):** "Painful pulpitis is a clinically detectable inflammatory response of the pulpal connective tissue to an irritant."
+* **Hyperplastic pulpitis (TPD Reference, p618):** "Hyperplastic pulpitis (pulp polyp) is a productive inflammatory response of pulp."
+* **Hyperplastic pulpitis (TOP p338):** "a reddish cauliflower-like overgrowth of pulp tissue through and around a carious exposure."
+* **Internal resorption (TPD p618):** "The term internal resorption is applied to the destruction of predentin and dentin."
+* **Necrosis (TOP p338):** "Necrosis, death of the pulp, may result from untreated irreversible pulpitis or may occur immediately after a traumatic injury that disrupts the blood supply to the pulp."
+* **Dentine sensitivity (TPD p617):** "When pain occurs with thermal, chemical, tactile, or osmotic stimuli associated with exposed dentine, the diagnosis is dentine sensitivity."
+* **Atrophy (TPD p618):** "Atrophy is a normal physiologic process that occurs with age and is asymptomatic."
+
+
+#### 2. Classification of Pulp Diseases
+
+### TOP Reference (p337, read from page image)
+
+1. **Hyperemia:** reversible; irreversible.
+2. **Pulpitis:** acute pulpitis; chronic ulcerative pulpitis; chronic hyperplastic pulpitis.
+3. **Pulp degeneration:** calcific; fibrous; atrophic; internal resorption.
+4. **Necrosis of pulp.**
+
+### TPD Reference (p617-618, order of its table)
+
+1. Dentinal hypersensitivity.
+2. Reversible pulpitis.
+3. Irreversible pulpitis.
+4. Hyperplastic pulpitis.
+5. Necrosis.
+6. Internal resorption.
+7. Pulp degenerations: atrophy, fibrosis, calcification.
+
+**Conflict:** TOP's list puts **internal resorption** under degeneration, but its text (p338) describes it as a form of **asymptomatic irreversible pulpitis**; TPD lists it separately. TOP starts with **hyperemia**, which TPD does not use.
+
+
+#### 3. Etiology
+
+*(TPD Reference, p617)*
+
+**Most common cause:** microorganisms within the involved tooth.
+
+| Group | Examples |
+| :--- | :--- |
+| **Bacterial** | Direct invasion, or indirectly by toxins |
+| **Mechanical** | Trauma, attrition, abrasion, erosion, cavity preparation, crown preparation, orthodontic movement, osteotomy, cracked tooth |
+| **Thermal** | Friction during cutting, exothermic reaction of materials, heat conduction in deep fillings, laser burn |
+| **Electrical** | Galvanism |
+| **Chemical** | Etchants, cements, cavity disinfectants and desiccants |
+
+* **Mechanism of pain (TOP p337):** the exudative (acute) force is hyperactive; pain shows that intrapulpal pressure has passed the threshold of the pain fibers.
+* **Vented or not (TOP p338):** if the exudate can escape, the tooth may stay quiet; if it stays in the hard confines of the canal, pain will probably occur.
+
+### The Normal Pulp (TOP p336)
+
+Asymptomatic; **mild to moderate transient** response to thermal and electric stimuli that subsides almost immediately; no pain on percussion or palpation; radiograph shows a clearly delineated tapering canal, no calcification and an intact lamina dura.
+
+
+#### 4. Dentinal Hypersensitivity
+
+*(TPD Reference, p617)*
+
+* An **exaggerated response of the normal** pulpo-dentinal complex: severe and sharp on stimulating exposed dentin. **No lingering** discomfort.
+* Nerves in exposed tubules respond to hot, cold, sweet and sour, and to **scratching with a finger nail** or tooth brushing. Patients avoid brushing the area, and plaque makes it worse.
+
+**Treatment**
+
+* An **insulating cement base** under amalgam prevents thermal shock. In time irritation dentin protects the pulp.
+* **Marginal microleakage** also causes hypersensitivity: replace the restoration.
+* **Desensitizing dentifrices** act by nerve desensitization or by occluding tubules.
+
+
+#### 5. Reversible and Irreversible Pulpitis
+
+### Reversible Pulpitis
+
+* **Mild inflammation**; capable of healing once the irritant is removed *(TPD p617)*. **TOP (p337): "not a disease but merely a symptom."**
+* Pain **only with a stimulus** (cold or sweet, sometimes heat); stops in a few seconds or at once. Cause: movement of dentinal fluid towards the pulp. **Short, sharp, never spontaneous** *(TPD p617)*.
+* **No radiographic change** in the periapical region *(TPD p617)*.
+* **Treatment:** remove the noxious stimulus. Grossman: "The best treatment for reversible pulpitis is its prevention." *(TPD p617)*
+
+### Irreversible Pulpitis
+
+* The pulp is damaged **beyond repair**; it degenerates progressively to necrosis *(TPD p617)*. It may be acute, subacute or chronic, partial or total, infected or sterile *(TOP p338)*.
+* **Lingering pain** to thermal stimuli: very sharp at first, then dull ache or throbbing for **minutes to hours**. **Spontaneous pain** is the other hallmark *(TPD p617)*.
+* Pain increases on **bending or lying down** *(both)*.
+* Tender to **percussion** if periapical tissues are involved. Radiographs mostly do not make the diagnosis but may show the cause *(TPD p617)*.
+* **Treatment:** pulp extirpation and endodontic therapy if salvageable; otherwise extraction *(TPD p617)*.
+
+### Symptomatic and Asymptomatic Forms (TOP p338)
+
+| Symptomatic | Asymptomatic |
+| :--- | :--- |
+| Spontaneous intermittent or continuous paroxysms | Quiescent, as the exudate was quickly vented |
+| Prolonged response to **cold, relieved by heat**; response to **heat, relieved by cold** | Follows a large carious exposure, or an old injury with a painless exposure |
+| Moderate to severe, sharp or dull, localized or **referred** (mandibular molar to the ear or temporal area) | Forms: **hyperplastic pulpitis, internal resorption** |
+
+
+#### 6. Hyperplastic Pulpitis (Pulp Polyp)
+
+* **Where:** chronically inflamed **young** pulp, widely exposed by caries on the **occlusal** aspect *(TPD p618)*.
+* **Why:** low-grade chronic irritation and the high vascularity of a young pulp *(TOP p338)*.
+* **Features (TPD p618):** proliferating inflamed connective tissue rising out of the carious crown; mostly **firm and insensitive to touch**, occasionally mild discomfort on chewing. Often **covered with epithelium**.
+* **Differential:** resembles a **pyogenic granuloma of the gingiva**. Lift it from the walls with a **spoon excavator** and look for the **pedicle** of its origin.
+* **Tests:** responds to pulp testing, often **delayed**. No significant radiographic change unless the periapex is involved.
+* **Treatment:** usually **extraction**, as the crown is badly decayed. If restorable: pulpectomy and endodontic therapy, then restoration.
+
+
+#### 7. Necrosis and Internal Resorption
+
+### Necrosis
+
+* **No true symptoms** when complete, as the sensory nerves are destroyed. Pain only if the periodontal ligament is affected; mild pain in **partial** necrosis *(TPD p618)*.
+* First sign may be a routine radiograph or **coronal discoloration**. History: trauma, earlier pain, restorations, caries *(TPD p618)*.
+* Radiograph helps only if a periradicular lesion exists; the canal itself does not change *(TPD p618)*.
+* Remnants may be **liquefied or coagulated**; the treatment is the same *(TOP p338)*.
+* **Treatment:** endodontic therapy if salvageable, else extraction *(TPD p618)*.
+
+### Internal Resorption (Pink Tooth)
+
+* **Asymptomatic**; found on a routine radiograph. May begin **anywhere in the pulp space** and, untreated, can **perforate** above bone or into the periodontal ligament *(TPD p618)*.
+* In the crown the pulp may show through the enamel: **"pink tooth"** *(TPD p618)*.
+* **Etiology unclear:** probably metaplastic change or activation of **dentinoclasts** in inflamed pulp. **Impact trauma** is often found in the history *(TPD p618)*. TOP: chronic inflammatory cells in granulation tissue *(p338)*.
+* **Treatment:** endodontic therapy; removing the pulp arrests it *(TPD p618)*.
+
+
+#### 8. Pulp Degenerations
+
+*(TPD Reference, p618)*
+
+| Change | What happens | Findings |
+| :--- | :--- | :--- |
+| **Atrophy** | Physiologic, with age. Fewer cells, more intercellular material | Asymptomatic. Sensitivity tests normal or delayed. No radiographic sign |
+| **Fibrosis** | Accompanies atrophy; extent depends on the number of irritant episodes | Not evident clinically |
+| **Calcification** | Pulp replaced by calcific material, **diffuse or localized (pulp stones)** | Usually asymptomatic. No or delayed response to electric test. Chamber outline lost, canal narrow or not visible |
+
+
+#### 9. High-Yield Viva Pearls & Rapid Review
+
+* **Two methods** to separate reversible from irreversible pulpitis: does pain **linger**, and is it **spontaneous** *(TOP p337-338)*.
+* **Catch question:** a painless red mass in a molar: from pulp or gingiva? Trace the **pedicle** *(TPD p618)*.
+* **Catch question:** does a dead pulp hurt? Not unless the periodontal ligament is involved *(TPD p618)*.
+* **Catch question:** cold relieves the pain. What does it mean? Symptomatic irreversible pulpitis with pain to heat *(TOP p338)*.
+
+
+#### 10. Must-Draw Diagram: Course of Pulp Disease
+
+Draw a **flowchart**: irritant, reversible pulpitis, irreversible pulpitis (symptomatic and asymptomatic), necrosis, periapical lesion; and beside it the **pulp polyp** and **pink tooth**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Reversible versus Symptomatic Irreversible Pulpitis (TPD p617; TOP p337-338)
+
+| Feature | Reversible | Irreversible |
+| --- | --- | --- |
+| Pain after the stimulus | Stops in seconds or at once | Lingers for minutes to hours |
+| Spontaneous pain | Never | Often present |
+| Quality | Short, sharp | Sharp, then dull ache or throbbing |
+| Posture | No effect stated | Worse on bending or lying down |
+| Pulp | Can heal | Beyond repair |
+| Treatment | Remove the cause | Endodontic therapy or extraction |
+
+
+##### Pulp Polyp versus Pyogenic Granuloma of Gingiva (TPD p618)
+
+| Feature | Pulp polyp | Pyogenic granuloma |
+| --- | --- | --- |
+| Origin | Pulp chamber | Gingiva |
+| Pedicle on lifting | Leads into the pulp | Leads to the gingiva |
+| Tooth | Widely open carious crown | Not required |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Flowchart from irritant to necrosis and periapical lesion, with a section of a pulp polyp and a tooth with internal resorption.
+
+
+### High-Yield Viva Voce Pearls
+- Commonest cause of pulp disease? (Answer: Microorganisms within the tooth [TPD p617].)
+- Classify pulp diseases by TOP. (Answer: Hyperemia, pulpitis, pulp degeneration, necrosis [TOP p337].)
+- Three forms of pulpitis in TOP? (Answer: Acute, chronic ulcerative, chronic hyperplastic [TOP p337].)
+- Define dentine sensitivity. (Answer: Pain with thermal, chemical, tactile or osmotic stimuli associated with exposed dentine [TPD p617].)
+- Is reversible pulpitis a disease? (Answer: TOP says it is not a disease but merely a symptom [TOP p337].)
+- Two clinical methods to separate the two pulpitides? (Answer: Lingering pain and spontaneous pain mark the irreversible form [TOP p338].)
+- What did Grossman say of reversible pulpitis? (Answer: The best treatment is its prevention [TPD p617].)
+- Effect of posture in irreversible pulpitis? (Answer: Pain increases on bending or lying down [TPD p617].)
+- Where may pain of a mandibular molar be referred? (Answer: To the ear or up to the temporal area [TOP p338].)
+- Why may an irreversible pulpitis be painless? (Answer: The exudate has been vented [TOP p338].)
+- What is a pulp polyp? (Answer: A productive inflammatory response of a chronically inflamed young pulp widely exposed by caries [TPD p618].)
+- How do you confirm its origin? (Answer: Lift it with a spoon excavator and see the pedicle [TPD p618].)
+- What is a pink tooth? (Answer: Internal resorption of the crown with pulp showing through the enamel [TPD p618].)
+- Cells responsible for internal resorption? (Answer: Dentinoclasts in inflamed pulp [TPD p618].)
+- How is internal resorption arrested? (Answer: By removing the pulp [TPD p618].)
+- First sign of necrosis? (Answer: Radiographic finding or coronal discoloration [TPD p618].)
+- What are pulp stones? (Answer: Localized calcification of the pulp [TPD p618].)
+- Radiographic sign of calcific degeneration? (Answer: Chamber outline lost, canal narrow or not evident [TPD p618].)
+
+
+---
+
+<a id='pulp_ch51_periapical_lesions'></a>
+## Periapical Lesions
+**Category:** Pulp Therapy | **Standard:** Long Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Normal periradicular tissue: not tender, intact lamina dura, uniform ligament space (TPD Reference, p619).
+- Bacteria and by-products act as antigens from a necrotic pulp (TPD p619).
+- Acute apical periodontitis: tenderness to percussion is the hallmark (TPD p619).
+- Acute periapical abscess: rapid onset, spontaneous pain, pus, swelling, no vitality (TPD p619).
+- Chronic periradicular abscess: painless, draining sinus tract (TPD p619).
+- Recrudescent abscess: acute flare of a chronic lesion with a well defined radiolucency (TPD p619).
+- Condensing osteitis is the only radiopaque lesion of the group (TPD p620).
+
+> [!TIP]
+> **Clinical Pearl:** Acute lesions are found by percussion, chronic ones by radiograph (TPD p619-620).
+
+> [!NOTE]
+> **Layman's Intuition — Smoke Under the Door:**
+> The pulp is the burning room and the bone at the apex is the corridor. An acute abscess is thick smoke filling it; a sinus tract is a window that lets smoke out, so nobody complains while the fire goes on.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the diseases of periapical tissues (*TPD questionnaire, p622*).
+* **Short Notes (5 Marks each):** (a) Acute periapical abscess; (b) Chronic periradicular abscess; (c) Periapical granuloma versus cyst; (d) Condensing osteitis.
+* **Brief Answers (2 Marks each):** (1) Recrudescent abscess; (2) Hallmark of acute apical periodontitis; (3) Rests in a radicular cyst; (4) Management of a sinus tract.
+
+### Definitions (TPD Reference, p619-620)
+
+* **Acute apical periodontitis:** "It is painful inflammation of the periodontal tissues."
+* **Acute periapical abscess:** "It refers to painful localized collection of pus in the periapical connective tissue."
+* **Chronic periradicular abscess:** "An inflammatory reaction to pulpal infection and necrosis characterized by gradual onset, little or no discomfort and intermittent discharge of pus through an associated sinus tract."
+* **Recrudescent abscess:** "It refers to an acute exacerbation arising from a pre-existing chronic lesion."
+* **Periapical granuloma:** "This disease entity is characterized by growth of granulation tissue in relation to the periodontium at the apex in response continued bacterial irritation." (as printed)
+* **Periapical cyst:** "The radicular cyst is a chronic inflammatory lesion with a closed pathologic cavity, lined either partially or completely by epithelium."
+
+
+#### 2. Classification
+
+*(TPD Reference, p619-620; grouping into acute and chronic is by the descriptions given)*
+
+| Acute, painful | Chronic, usually painless |
+| :--- | :--- |
+| Acute apical periodontitis | Chronic periradicular abscess (suppurative periradicular periodontitis) |
+| Acute periapical abscess | Focal sclerosing osteomyelitis (condensing osteitis) |
+| Recrudescent abscess (acute on chronic) | Periapical granuloma |
+| | Periapical (radicular) cyst |
+
+
+#### 3. Pathogenesis
+
+*(TPD Reference, p619)*
+
+* **Normal periradicular tissues:** not sensitive to percussion or palpation; intact lamina dura; uniform periodontal ligament space.
+* **Bacteria and their by-products**, acting as antigens, may elicit **nonspecific inflammatory** responses and **specific immunological** reactions in the periradicular tissues.
+* Lesions from necrotic pulp are among the **most frequent pathologies of alveolar bone**.
+* The lesions are **interrelated**: left alone, one may lead to another.
+
+
+#### 4. Acute Lesions
+
+*(TPD Reference, p619)*
+
+| Feature | Acute apical periodontitis | Acute periapical abscess | Recrudescent abscess |
+| :--- | :--- | :--- | :--- |
+| **Cause** | Microbes spreading from the canal; trauma; irritation of the area | Pus in the periapical tissue | Flare of a chronic lesion |
+| **Symptoms** | Discomfort on biting or chewing | **Rapid onset, spontaneous pain**, pus, often swelling | Tooth feels **elevated** in its socket, severely tender |
+| **Percussion** | **Hallmark: sensitive** | **Exquisitely sensitive** | Severely tender |
+| **Palpation** | May or may not be sensitive | May be sensitive | May be positive, inflamed mucosa |
+| **Hot and cold** | Usually not sensitive | Not stated | Not stated |
+| **Vitality** | May or may not respond, by cause | **Negative** | Negative to electric test |
+| **Radiograph** | Ligament space normal, widened, or a distinct radiolucency | Normal, slightly widened, or distinct radiolucency | **Well defined radiolucency** |
+
+* **Site of swelling in the abscess:** buccal vestibule, lingual or palatal, or a **facial space infection**, depending on the position of the apices and **muscle attachments**.
+
+
+#### 5. Chronic Lesions
+
+*(TPD Reference, p619-620)*
+
+| Feature | Chronic periradicular abscess | Condensing osteitis | Granuloma | Cyst |
+| :--- | :--- | :--- | :--- | :--- |
+| **Cause** | Pulp infection and necrosis | Low-grade chronic inflammation: necrotic pulp, extensive restoration, crack | Continued bacterial irritation | Irritation of **epithelial rests of Malassez** |
+| **Symptoms** | None, or very rarely mild pain; **sinus tract** | None, or a wide range of pulpal symptoms | Usually none | Mostly none |
+| **Percussion, palpation** | Not sensitive | May or may not be sensitive | Not responsive to percussion | Seldom sensitive |
+| **Vitality** | Generally negative | May or may not respond | Generally nonvital | Not stated |
+| **Swelling** | Drains intermittently | - | Rarely; no cortical expansion | May swell or **move the root** by pressure |
+| **Radiograph** | Periradicular radiolucency | **Increased radiodensity** around one or more roots | Loss of lamina dura, radiolucency | Distinct rarefaction with a **thin radiopaque border** |
+
+
+#### 6. Treatment
+
+*(TPD Reference, p619-620)*
+
+| Lesion | Treatment |
+| :--- | :--- |
+| **Acute apical periodontitis** | Find the cause and relieve symptoms; endodontic therapy if the pulp is involved |
+| **Acute periapical abscess** | Endodontic treatment **with drainage**; control systemic manifestations |
+| **Chronic periradicular abscess** | Endodontic therapy if restorable, otherwise extraction. The **sinus tract needs no special treatment** |
+| **Recrudescent abscess** | As for the acute abscess |
+| **Condensing osteitis** | Endodontic therapy if the pulpal diagnosis is irreversible pulpitis; the density then resolves |
+| **Periapical granuloma** | Root canal therapy |
+| **Periapical cyst** | Conservative first: root canal treatment. **Surgery only if this fails** |
+
+* The book gives no drug names or doses here.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which periapical lesion is radiopaque? **Condensing osteitis** *(TPD p620)*.
+* **Catch question:** which abscess has a large radiolucency from the first day of pain? **Recrudescent**, as it is acute on chronic *(TPD p619)*.
+* **Catch question:** does the sinus tract need excision? Generally **no special treatment** *(TPD p619)*.
+* **Granuloma or cyst?** The cyst has a **thin radiopaque border** *(TPD p620)*.
+
+
+#### 8. Must-Draw Diagram: Periapical Lesions Side by Side
+
+Draw **six root apices**: widened ligament, abscess, sinus tract, sclerosed bone, granuloma and cyst with its border. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Acute versus Chronic Periapical Abscess (TPD p619)
+
+| Feature | Acute | Chronic |
+| --- | --- | --- |
+| Onset | Rapid | Gradual |
+| Pain | Spontaneous, severe on percussion | Little or none |
+| Pus | Collects, often with swelling | Drains intermittently by a sinus tract |
+| Radiograph | May be normal | Periradicular radiolucency |
+
+
+##### Periapical Granuloma versus Cyst (TPD p620)
+
+| Feature | Granuloma | Cyst |
+| --- | --- | --- |
+| Tissue | Granulation tissue | Epithelium lined closed cavity |
+| Expansion | Rarely any swelling | Swelling or root movement possible |
+| Radiograph | Loss of lamina dura, radiolucency | Rarefaction with thin radiopaque border |
+| Treatment | Root canal therapy | Root canal therapy first, surgery if it fails |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Six apices: acute apical periodontitis, acute abscess, chronic abscess with sinus tract, condensing osteitis, granuloma, cyst with radiopaque border.
+
+
+### High-Yield Viva Voce Pearls
+- Radiographic look of normal periradicular tissue? (Answer: Intact lamina dura and uniform periodontal ligament space [TPD p619].)
+- Hallmark test of acute apical periodontitis? (Answer: Sensitivity to percussion [TPD p619].)
+- Does it respond to hot and cold? (Answer: Usually not [TPD p619].)
+- Define acute periapical abscess. (Answer: Painful localized collection of pus in the periapical connective tissue [TPD p619].)
+- What decides the site of its swelling? (Answer: Location of the apices and muscle attachments [TPD p619].)
+- Its vitality response? (Answer: Negative [TPD p619].)
+- Another name for chronic periradicular abscess? (Answer: Suppurative periradicular periodontitis [TPD p619].)
+- Treatment of the sinus tract? (Answer: Generally none; treat the tooth [TPD p619].)
+- What is a recrudescent abscess? (Answer: Acute exacerbation of a pre-existing chronic lesion [TPD p619].)
+- How does the tooth feel in it? (Answer: Elevated in its socket [TPD p619].)
+- Another name for condensing osteitis? (Answer: Focal sclerosing osteomyelitis [TPD p620].)
+- Its radiographic sign? (Answer: Increased radiodensity around one or more roots [TPD p620].)
+- What fills a granuloma? (Answer: Granulation tissue [TPD p620].)
+- Which rests give rise to a radicular cyst? (Answer: Epithelial rests of Malassez [TPD p620].)
+- Radiographic sign of a cyst? (Answer: Distinct rarefaction with a thin radiopaque border [TPD p620].)
+- First treatment of a periapical cyst? (Answer: Conservative root canal treatment [TPD p620].)
+
+
+---
+
+<a id='pulp_ch51_diagnosis'></a>
+## Diagnosis of Pulp Pathology in Children
+**Category:** Pulp Therapy | **Standard:** Long Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Pain history must not be the only criterion in young children (TPD Reference, p620).
+- Six simple questions to ask the child about pain (TOP Reference, p339).
+- Momentary pain: coronal pulp only; persistent pain: into the radicular filaments (TPD p621).
+- Three C's of examination: color, contour, consistency (TPD p621).
+- Mobility grades: below 0.2, 0.2 to 1, 1 to 2, above 2 mm with vertical (TPD p621).
+- Percussion in a child: finger pressure while watching the eyes (TPD p621).
+- Light red blood that stops easily: coronal pulp only; deep red: into the canals (TPD p621).
+
+> [!TIP]
+> **Clinical Pearl:** In a child, a large cavity may be painless and a sound tooth may 'hurt' from fear. Let the examination, the radiograph and the bleeding decide (TOP p339; TPD p620-621).
+
+> [!NOTE]
+> **Layman's Intuition — A Young Witness:**
+> A child is a witness who may forget, exaggerate or be afraid. Listen first, then check the story against the evidence: touch, tapping, radiograph and bleeding.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** What are the methods for diagnosis of pulp and periapical pathologies (*TPD questionnaire, p622*)?
+* **Short Notes (5 Marks each):** (a) History of pain in a child; (b) Types of pain and their meaning; (c) Grading of tooth mobility; (d) Significance of the exposure site and bleeding.
+* **Brief Answers (2 Marks each):** (1) Three C's; (2) Menstrual toothache; (3) Percussion test in a child; (4) Transillumination; (5) Why is a pulp test unreliable in deciduous teeth?
+
+
+#### 2. Scheme of Diagnosis
+
+1. **History**, medical and dental, with the pain history.
+2. **Extraoral** and **intraoral** examination.
+3. **Coronal** evaluation of the tooth.
+4. **Mobility, percussion, palpation.**
+5. **Radiographs.**
+6. **Exposure site** and bleeding, seen during treatment.
+7. **Pulp testing** (Chapter 52).
+
+* **A diagnostician needs (TOP p338):** knowledge of percussion, palpation, probing and pulp testing; of pathosis and its radiographic and clinical signs; awareness of treatment modalities; and above all, a **questioning mind**.
+* A complete history will not decide the treatment, but may modify it, especially if the patient's health has changed *(TOP p338-339)*.
+
+
+#### 3. Pain History in a Child
+
+*(TOP Reference, p339)*
+
+* Children are **not good historians**. Symptoms mislead because of apprehension and parent involvement. A large lesion may give **no complaint**, and a child may complain of pain from **fear** without a deep lesion.
+
+### Six Questions to Ask
+
+1. Do you have any discomfort on eating **ice cream** or drinking **hot soup**?
+2. What happens when you eat anything **sweet** like a candy bar?
+3. Does your tooth bother you at **night** when you go to sleep?
+4. **How long** does the pain last?
+5. Does your tooth **jump** when you hit it with a tooth brush or spoon?
+6. **How often** do you get this pain?
+
+**Purpose:** to see whether the tooth is influenced by thermal or chemical stimuli or percussion. **Spontaneous pain at night indicates trouble.**
+
+
+#### 4. Analysis of Pain
+
+*(TPD Reference, p620-621)*
+
+Record the type, duration, frequency, location, spread, and aggravating (printed "aggregating") and relieving factors.
+
+| Heading | Question or meaning |
+| :--- | :--- |
+| **Mode** | Spontaneous or provoked? |
+| **Periodicity** | Temporal pattern, or sporadic? **Early pulpitis:** symptoms in the evening or after a meal |
+| **Frequency** | Persistent since it began, or intermittent? |
+| **Duration** | How long do symptoms last? |
+| **Quality** | **Dull, aching:** bony origin. **Throbbing, pounding, pulsing:** vascular origin. **Sharp, recurrent, stabbing:** nerve root complexes, irreversible pulpitis |
+| **Postural change** | Worse on bending over or blowing the nose: **maxillary sinus** |
+| **Time of day** | Pain in masticatory muscles on working: occlusal disharmony, TMJ dysfunction or acute pulpalgia |
+| **Hormonal** | **Menstrual toothache** from body fluid retention; teeth tender to percussion; ends with the cycle |
+
+### Types of Pain (TPD p621)
+
+| Type | Meaning |
+| :--- | :--- |
+| **Momentary** | Response to hot or cold that disappears: pathosis limited to the **coronal pulp** |
+| **Persistent** | Widespread inflammation, extending into the **radicular filaments** |
+| **Spontaneous** | Throbbing, constant, keeps the child awake: **irreversible pulpitis** |
+| **Provoked** | By thermal, chemical or mechanical irritant, ends with it: dentine sensitivity from a deep lesion or faulty restoration; pulp is **reversible** |
+
+**Note:** bending over also worsens irreversible pulpitis *(TPD p617; TOP p338)*, so posture alone does not separate tooth from sinus.
+
+
+#### 5. Clinical Examination
+
+* **Extraoral (TOP p339):** localized swelling, color change, bruises, abrasions, cuts or scars; face, lips and neck. **Enlarged lymph nodes** show the spread of inflammation.
+* **Intraoral (TOP p339):** vestibules, buccal and lingual mucosa, palate, for swelling, **sinus tract** or color change; then carious lesions and discolorations.
+* **Visual and tactile (TPD p621):** the simplest test, often done casually. Check the **three C's: color, contour, consistency**.
+* **Coronal evaluation (TOP p339):** mirror, explorer and possibly a **fiber optic light**, for caries, defective restoration, discoloration, enamel loss. **Transillumination** locates vertical and horizontal fractures.
+* **Percussion (TPD p621):** pain means the periodontal ligament is inflamed. In a child, apply **finger pressure** and **watch the eyes**.
+* **Palpation (TPD p621):** light fingertip pressure for tissue consistency and pain; shows presence, intensity and location of pain and **bony crepitus**.
+
+
+#### 6. Mobility
+
+*(TPD Reference, p621)*
+
+* In a primary tooth mobility may be **physiological or pathological**. The book states that mobility is "directly proportional to the integrity of the attachment apparatus" (as printed; the sense is that mobility rises as the attachment is lost).
+* **Method:** two **mouth mirror handles**, alternating lateral forces in a faciolingual direction.
+
+| Grade (Wymans Index, 1975, as printed) | Movement |
+| :--- | :--- |
+| **0** | Horizontal, less than 0.2 mm |
+| **1** | Horizontal, 0.2 to 1 mm |
+| **2** | Horizontal, 1 to 2 mm |
+| **3** | Horizontal, more than 2 mm, **and vertical** |
+
+
+#### 7. Radiographs, Exposure Site and Pulp Testing
+
+*(TPD Reference, p621)*
+
+* **Recent preoperative radiographs** are a prerequisite for pulp therapy in primary and young permanent teeth. They show pathology and the **position of the succedaneous tooth**, and so decide whether to treat.
+
+| Exposure site | Meaning |
+| :--- | :--- |
+| **Light red blood, easily arrested** | Inflammation limited to the **coronal pulp** |
+| **Deep red blood** | Inflammation has extended into the **root canals** of primary molars |
+
+* **Pulp testing** suits mature permanent teeth. It is **not reliable in deciduous teeth**: fear of the electric vitalometer gives inaccurate results, and newly erupted teeth have **incomplete innervation**. See Chapter 52.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Pain words:** dull is bone, throbbing is vessel, stabbing is nerve *(TPD p620)*.
+* **Catch question:** which test needs you to watch the child's face? **Percussion** by finger pressure *(TPD p621)*.
+* **Catch question:** what single sign at operation tells the level of inflammation? **Color and control of bleeding** *(TPD p621)*.
+* **Grade 3** is the only grade with **vertical** movement *(TPD p621)*.
+
+
+#### 9. Must-Draw Diagram: From Pain to Diagnosis
+
+Draw a **flowchart**: pain provoked or spontaneous, lingering or not, leading to reversible or irreversible pulpitis; add the **bleeding** and **mobility** keys. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Provoked versus Spontaneous Pain (TPD p621)
+
+| Feature | Provoked | Spontaneous |
+| --- | --- | --- |
+| Start | Thermal, chemical or mechanical irritant | By itself |
+| End | When the stimulus is removed | Constant, throbbing |
+| Night | Not typical | May keep the patient awake |
+| Pulp | Reversible stage | Irreversible pulpitis |
+
+
+##### Bleeding at the Exposure Site (TPD p621)
+
+| Feature | Light red | Deep red |
+| --- | --- | --- |
+| Control | Arrested easily | Not described as easily arrested |
+| Extent | Coronal pulp | Into the root canals |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Decision chart from provoked or spontaneous pain to diagnosis, with keys for bleeding color and mobility grades.
+
+
+### High-Yield Viva Voce Pearls
+- Why is a child's pain history unreliable? (Answer: Apprehension and parent involvement; large lesions may be painless and fear may mimic pain [TOP p339].)
+- Ask a child two questions about pain. (Answer: Ice cream or hot soup discomfort; does the tooth bother you at night [TOP p339].)
+- What does spontaneous night pain mean? (Answer: Irreversible pulpitis [TPD p621].)
+- What does momentary pain mean? (Answer: Pathosis limited to the coronal pulp [TPD p621].)
+- What does persistent pain mean? (Answer: Inflammation extending into the radicular filaments [TPD p621].)
+- Origin of throbbing pain? (Answer: Vascular [TPD p620].)
+- Origin of dull aching pain? (Answer: Bony [TPD p620].)
+- Pain on blowing the nose suggests? (Answer: Maxillary sinus involvement [TPD p620].)
+- Cause of menstrual toothache? (Answer: Increased body fluid retention [TPD p621].)
+- What are the three C's? (Answer: Color, contour, consistency [TPD p621].)
+- How is mobility tested? (Answer: Alternating lateral force with two mouth mirror handles [TPD p621].)
+- Grade 2 mobility? (Answer: Horizontal, 1 to 2 mm [TPD p621].)
+- How is percussion done in a child? (Answer: Finger pressure while watching the eyes [TPD p621].)
+- What does palpation detect? (Answer: Tissue consistency, pain and bony crepitus [TPD p621].)
+- Meaning of deep red bleeding at an exposure? (Answer: Inflammation has reached the root canals [TPD p621].)
+- Why take a preoperative radiograph? (Answer: Shows pathology and the succedaneous tooth, and decides pulp therapy [TPD p621].)
+- Why are pulp tests unreliable in deciduous teeth? (Answer: Fear, and incomplete innervation of newly erupted teeth [TPD p621].)
+
+
+---
+
 <a id='pulp_ch54_indirect_pulp_capping'></a>
 ## Indirect Pulp Capping (Indirect Pulp Therapy)
 **Category:** Pulp Therapy | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
@@ -28188,6 +28969,7 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 - Stainless steel crowns: 1947 Rocky Mountain, Humphrey 1950, Mink and Bennett; 18-8 steel, Inconel 600; occlusal 1.0-1.5 mm (TPD) or 1.5-2.0 mm (TOP), taper 2-5 or 10 degrees, feather edge; cut 1 mm below scratch line; pliers 114 contour, 417 crimp; two-thirds cement; Hall: separators, GIC, 2-3 min bite (TPD p579-592; TOP p321-332).
 - Anterior crowns: open face for maxillary canines, facial 1 mm and lingual 0.5 mm; Cheng 1987; polycarbonate 0.5 mm labiolingual, 1-2 mm incisal, not in bruxism; strip crown etch 1 min, bond 15 s, cure 1 min, vent holes, 80% at 3 years; Artglass 55+20=75% filler; zirconia 1.5-2 mm, 93/85/76% (TPD p596-604; TOP p321; AAPD Restorative p8-9).
 - Primary canals: roots complete 16-20 months after eruption; no clear canal entrances; incisor chamber fan-shaped, no apical constriction; mandibular central has a constriction, lateral none; canine longest, curves distally; molar horn 2 mm from surface; horns 3, one per cusp, 4, 5 (TPD p609-614).
+- Pulp and periapex: primary pulp lives 8.3 years (1, 3, 3-6), foramen 0.4 and 0.3 mm, pressure 10 mm Hg, zone of Weil cell free; lingering or spontaneous pain = irreversible; pink tooth; condensing osteitis is radiopaque; mobility 0.2, 1, 2 mm; light red blood = coronal pulp only (TPD p616-621; TOP p336-339).
 
 > [!TIP]
 > **Clinical Pearl:** Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.
@@ -28742,6 +29524,27 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 | **Pulp horns** | Maxillary first 3, second one per cusp; mandibular first 4, second 5 | TPD p612-614 |
 | **Canal variation** | Hibbard and Ireland, Barker; lingual with distobuccal in maxillary first | TPD p612 |
 | **Mandibular mesial canals** | First molar: join near apex; second molar: divide near apex | TPD p614 |
+
+
+#### 31. Master Matrix: Pulp and Periapical Diseases (Chapter 51)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Primary pulp life** | 8.3 years: growth 1, maturation 3, regression 3 to 6 | TPD p616 |
+| **Apical foramen** | 0.4 mm maxillary, 0.3 mm mandibular anteriors | TPD p616 |
+| **Intrapulpal pressure** | 10 mm Hg | TOP p336 |
+| **Zone of Weil** | Cell free, sub-dentinoblastic | TOP p336 |
+| **Pulp disease classes** | Hyperemia, pulpitis, degeneration, necrosis | TOP p337 |
+| **Reversible pulpitis** | Short, sharp, never spontaneous; remove the cause | TPD p617 |
+| **Irreversible pulpitis** | Lingers minutes to hours, spontaneous, worse lying down | TPD p617 |
+| **Pulp polyp** | Young pulp, open cavity; see the pedicle with a spoon excavator | TPD p618 |
+| **Pink tooth** | Internal resorption; pulp removal arrests it | TPD p618 |
+| **Acute apical periodontitis** | Percussion is the hallmark | TPD p619 |
+| **Recrudescent abscess** | Acute on chronic; well defined radiolucency | TPD p619 |
+| **Condensing osteitis** | Radiopaque; low-grade irritation | TPD p620 |
+| **Radicular cyst** | Rests of Malassez; thin radiopaque border | TPD p620 |
+| **Mobility** | Below 0.2, 0.2 to 1, 1 to 2, over 2 mm with vertical | TPD p621 |
+| **Exposure bleeding** | Light red: coronal; deep red: into the canals | TPD p621 |
 
 
 ### High-Yield Viva Voce Pearls
