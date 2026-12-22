@@ -385,9 +385,123 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "behav_ch22_definitions_guidelines": {
+        "title": "Levels of Sedation Explorer (TPD p237-238)",
+        "types": [
+            {
+                "name": "Minimal Sedation",
+                "badge": "Anxiolysis",
+                "hemodynamics": "Normal Verbal Response",
+                "summary": "Cognition and coordination may be impaired; ventilation and circulation unaffected."
+            },
+            {
+                "name": "Conscious Sedation",
+                "badge": "Reflexes Intact",
+                "hemodynamics": "Keeps Own Airway",
+                "summary": "Responds appropriately to physical stimulation or verbal command."
+            },
+            {
+                "name": "Deep Sedation",
+                "badge": "Partial Reflex Loss",
+                "hemodynamics": "Responds to Painful Stimulus",
+                "summary": "May need help with the airway; spontaneous ventilation may be inadequate."
+            },
+            {
+                "name": "General Anesthesia",
+                "badge": "Unconscious",
+                "hemodynamics": "Not Arousable",
+                "summary": "Positive pressure ventilation may be required; cardiovascular function may be impaired."
+            }
+        ]
+    },
+    "behav_ch22_nitrous_oxide": {
+        "title": "Planes of Relative Analgesia Explorer (TOP p165-166)",
+        "types": [
+            {
+                "name": "Plane I",
+                "badge": "5-25% N2O",
+                "hemodynamics": "Tingling | Relaxed",
+                "summary": "Moderate sedation and analgesia; pupils normal and contract to light."
+            },
+            {
+                "name": "Plane II",
+                "badge": "25-45% N2O",
+                "hemodynamics": "Floaty | Detached",
+                "summary": "Dissociation, euphoria, reduced blink rate; answers with considerable mental effort."
+            },
+            {
+                "name": "Plane III",
+                "badge": "45-65% N2O",
+                "hemodynamics": "Complete Analgesia | Amnesia",
+                "summary": "Extraction possible; Federmesser divided it into lightest, somnolent and deepest planes."
+            },
+            {
+                "name": "Plane IV",
+                "badge": "Beyond 65-85%",
+                "hemodynamics": "Contact Lost",
+                "summary": "Light anesthesia; outside conscious sedation."
+            }
+        ]
+    },
+    "behav_ch22_sedative_drugs": {
+        "title": "Sedative Drug Explorer (TPD p246-249)",
+        "types": [
+            {
+                "name": "Midazolam",
+                "badge": "Benzodiazepine",
+                "hemodynamics": "Oral 0.5-0.75 mg/kg",
+                "summary": "Drug of choice in children; anterograde amnesia; reversed by flumazenil."
+            },
+            {
+                "name": "Chloral Hydrate",
+                "badge": "Ethyl Alcohol Derivative",
+                "hemodynamics": "50 mg/kg Oral",
+                "summary": "Onset 30-45 min, 2-5 h; avoid in heart, renal and hepatic disease."
+            },
+            {
+                "name": "Ketamine",
+                "badge": "Dissociative",
+                "hemodynamics": "1 mg/kg IV",
+                "summary": "Nystagmus and blank stare; keeps airway reflexes; vivid nightmares."
+            },
+            {
+                "name": "Fentanyl",
+                "badge": "Opioid",
+                "hemodynamics": "100 x Morphine",
+                "summary": "Stiff chest syndrome if given rapidly; reversed by naloxone."
+            },
+            {
+                "name": "Propofol",
+                "badge": "Milk of Amnesia",
+                "hemodynamics": "Narrow Safety Margin",
+                "summary": "Sedative dose close to anesthetic dose; ask about egg allergy."
+            }
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
+    {
+        "id": "spot_ch22_blank_stare",
+        "title": "Eyes Open, Flickering, Staring at Nothing",
+        "clue": "Two minutes after an IV injection a child lies with open eyes, nystagmus and a blank stare, does not react to pain, yet breathes and swallows normally.",
+        "diagnosis": "Dissociative anesthesia with ketamine.",
+        "viva_pearl": "1 mg/kg IV acts in 2 minutes and lasts 15 to 30 minutes (TPD p249)."
+    },
+    {
+        "id": "spot_ch22_snoring",
+        "title": "Snoring With a Rocking Chest During Sedation",
+        "clue": "A sedated child snores, the chest and abdomen rock and the pulse oximeter falls to 88 percent.",
+        "diagnosis": "Airway obstruction with hypoxemia.",
+        "viva_pearl": "Head tilt, chin lift or jaw thrust first; stop further drug (TPD p249-253)."
+    },
+    {
+        "id": "spot_ch22_end_gas",
+        "title": "Headgear Removed Straight After Nitrous Oxide",
+        "clue": "The mask is taken off as soon as the filling is finished, without a period on oxygen, and saturation drops for a short time.",
+        "diagnosis": "Diffusion hypoxia.",
+        "viva_pearl": "Give 100% oxygen for 3 to 5 minutes at the end (TPD p245)."
+    },
     {
         "id": "spot_ch21_stoic",
         "title": "Silent, Expressionless Child During an Injection",
@@ -672,6 +786,25 @@ COMPARISON_PAIRS = [
             ["Author", "Management: Wright 1975", "Modification: Eysenck 1964"],
             ["Meaning", "Management: means of performing treatment and instilling a positive attitude", "Modification: attempt to alter behavior and emotion"],
             ["Basis", "Management: relationship and communication", "Modification: laws of learning theory"]
+        ]
+    },
+    {
+        "id": "comp_sedation_ga",
+        "title": "Conscious Sedation versus General Anesthesia (TOP p166)",
+        "table": [
+            ["Patient", "Sedation: cooperative but anxious", "GA: uncooperative"],
+            ["Visits", "Sedation: several", "GA: single sitting"],
+            ["Airway", "Sedation: maintained by the patient", "GA: ventilation required"],
+            ["NPO", "Sedation: not required (TOP)", "GA: strict"]
+        ]
+    },
+    {
+        "id": "comp_flumazenil_naloxone",
+        "title": "Flumazenil versus Naloxone (TPD p249)",
+        "table": [
+            ["Reverses", "Flumazenil: benzodiazepines", "Naloxone: opioids"],
+            ["Dose", "Flumazenil: 0.01 mg/kg, up to 4 repeats", "Naloxone: 0.1 mg/kg under 20 kg"],
+            ["Watch", "Flumazenil: resedation", "Naloxone: abrupt disturbed waking"]
         ]
     },
 ]

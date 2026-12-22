@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 21 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 5, Chapters 18 to 22 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -24,7 +24,8 @@ CHAPTERS = [
             "Apexification: Ca(OH)2 2 mm short of apex, re-entry 6 to 24 months; MTA plug 3 to 4 mm, checked after 2 days (TPD p665-666).",
             "Trauma: upper central incisor 37 percent; Hallet 1954 four factors; Ellis and Davey 9 classes; Andreasen 1981 four groups (TPD p737-744).",
             "Avulsion: DCNA 1995 cut-offs 20 and 60 minutes; HBSS pH 7.2, 320 mOsm/kg; IADT storage order milk, HBSS, saliva, saline (TPD p759-761; IADT 2 p2).",
-            "Behavior management: Wright 1975; Frankl scale 1962 with Wright's symbols; tell-show-do, Addleston 1959; HOME, Jordan 1920, 3-6 years, not more than 20-30 s (TPD p215-230; TOP p146-159)."
+            "Behavior management: Wright 1975; Frankl scale 1962 with Wright's symbols; tell-show-do, Addleston 1959; HOME, Jordan 1920, 3-6 years, not more than 20-30 s (TPD p215-230; TOP p146-159).",
+            "Sedation: nitrous oxide 30% with 70% oxygen, 100% oxygen 5 min after; oral midazolam 0.5-0.75 mg/kg; chloral hydrate 50 mg/kg; flumazenil 0.01 mg/kg; naloxone 0.1 mg/kg (TPD p243-253)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -55,7 +56,10 @@ CHAPTERS = [
             "CFSS-DS clinical dental fear score? (Answer: 38 or more, range 15-75 [TPD p209].)",
             "Who gave tell-show-do? (Answer: Addleston, 1959 [TPD p223; TOP p155].)",
             "Frankl's four ratings? (Answer: Definitely negative, negative, positive, definitely positive [TPD p221].)",
-            "Longest duration of HOME? (Answer: 20-30 seconds [TOP p159].)"
+            "Longest duration of HOME? (Answer: 20-30 seconds [TOP p159].)",
+            "Ideal nitrous oxide concentration? (Answer: 30% with 70% oxygen [TPD p253].)",
+            "Dose of oral midazolam? (Answer: 0.5 to 0.75 mg/kg [TPD p247].)",
+            "Reversal agent for benzodiazepines? (Answer: Flumazenil 0.01 mg/kg [TPD p249].)"
         ],
         "sections": [
             {
@@ -171,6 +175,22 @@ CHAPTERS = [
 | **White noise / biofeedback / hypnosis** | Gardner 1959 / Buonomono 1979 / Mesmer 1773 | Audio analgesia; hypnodontics - Richardson 1980 | TOP p157-158; TPD p229 |
 | **Voice control / HOME** | Pinkham 1985 / Jordan 1920 | HOME 3-6 years, 20-30 s; HOMAR 15 s, avoid | TPD p229-230; TOP p159 |
 | **Stabilization** | Mink (sheet) | Consent; Pedi-Wrap mesh prevents hyperthermia | TPD p231-233 |"""
+            },
+            {
+                "title": "9. Master Matrix: Conscious Sedation (Chapter 22)",
+                "content": """| Item | Key point | Key numbers | Source |
+| :--- | :--- | :--- | :--- |
+| **Levels** | Minimal, conscious, deep, general anesthesia | ADA 1993 (TOP), ADA 2012 (TPD) | TPD p237-238; TOP p161 |
+| **Objectives** | Benett 1978 | 7 | TOP p164 |
+| **Fasting** | Clear liquids, breast milk, formula and light meal | 2, 4, 6 h | TPD p239 |
+| **Checklists** | SOAPME (sedation), STATICS (anesthesia) | - | TPD p239; TOP p171 |
+| **Nitrous oxide** | Blood gas coefficient 0.47, 750 psi, MAC above 1 atmosphere | 30:70; oxygen 2-3 min before, 5 min after | TPD p243 |
+| **Planes** | I, II, III, IV | 5-25, 25-45, 45-65, 65-85% | TOP p165-166 |
+| **Midazolam** | Oral, intranasal, rectal | 0.5-0.75, 0.2-0.4, 0.3-0.4 mg/kg | TPD p247-248 |
+| **Chloral hydrate** | Not in heart, renal, hepatic disease | 50 mg/kg; max 1500 mg (TOP) | TPD p248; TOP p162 |
+| **Ketamine / fentanyl / propofol** | Dissociative / stiff chest / milk of amnesia | 1 mg/kg IV / 100 x morphine / egg allergy | TPD p246-251 |
+| **Reversal** | Flumazenil, naloxone | 0.01 mg/kg x 4; 0.1 mg/kg | TPD p249 |
+| **Premedication** | Atropine, glycopyrrolate | 0.02; 0.01 mg/kg | TOP p170 |"""
             }
         ]
     }

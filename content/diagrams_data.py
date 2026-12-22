@@ -1177,8 +1177,139 @@ def _svg_ch21_home():
     return "".join(p)
 
 
+def _svg_ch22_continuum():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CONTINUUM OF SEDATION (TPD p237-240; TOP p161)")]
+    lv = [("MINIMAL", "(anxiolysis)", "#34d399", ["Normal response", "to verbal command", "Airway unaffected", "Ventilation normal"]), ("CONSCIOUS", "sedation", "#38bdf8", ["Appropriate response", "Keeps own airway", "Reflexes intact", "Vital signs stable"]),
+          ("DEEP", "sedation", "#fbbf24", ["Responds to repeated", "or painful stimulus", "Airway may need help", "Partial reflex loss"]), ("GENERAL", "anesthesia", "#f43f5e", ["Not arousable", "even by pain", "Airway help needed", "Ventilation impaired"])]
+    for i, (a, b, col, rows) in enumerate(lv):
+        x = 26 + i * 194
+        p.append(f'<rect x="{x}" y="56" width="186" height="176" rx="8" fill="#13223e" stroke="{col}" stroke-width="2"/>')
+        p.append(f'<text x="{x + 93}" y="84" fill="{col}" font-size="15" font-weight="700" text-anchor="middle">{a}</text><text x="{x + 93}" y="102" fill="#94a3b8" font-size="11" text-anchor="middle">{b}</text>')
+        p.append(_lines(x + 93, 134, rows, 11, 23, anchor="middle"))
+    p.append(_arrow(40, 252, 780, 252, "#fb7185"))
+    p.append('<text x="410" y="272" fill="#fda4af" font-size="11" text-anchor="middle">Too deep? Stop the dental procedure until the child returns to the intended level</text>')
+    st = [("Select", "ASA I, II"), ("Consent", "written"), ("Instruct", "parents"), ("Prepare", "SOAPME"), ("Give", "agent"), ("Monitor", "SpO2, ETCO2"), ("Complete", "treatment"), ("Discharge", "criteria met")]
+    for i, (a, b) in enumerate(st):
+        x = 26 + i * 97
+        p.append(_box(x, 290, 85, 58, "#38bdf8", [(a, "#e2e8f0", True), (b, "#94a3b8", False)], 11))
+        if i < 7:
+            p.append(f'<path d="M{x + 86} 314 L{x + 96} 319 L{x + 86} 324 Z" fill="#fbbf24"/>')
+    p.append(_panel(26, 364, 768, 88, "FASTING BEFORE ELECTIVE SEDATION (TPD p239)"))
+    for i, (a, b) in enumerate([("Clear liquids", "2 h"), ("Breast milk", "4 h"), ("Infant formula", "6 h"), ("Nonhuman milk", "6 h"), ("Light meal", "6 h")]):
+        p.append(f'<text x="{110 + i * 150}" y="412" fill="#e2e8f0" font-size="11" text-anchor="middle">{a}</text><text x="{110 + i * 150}" y="436" fill="#fbbf24" font-size="16" font-weight="700" text-anchor="middle">{b}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch22_routes():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="SIX ROUTES OF CONSCIOUS SEDATION (TPD p241-243; TOP p162-163)")]
+    p.append('<circle cx="410" cy="120" r="38" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/><path d="M398 137 Q410 144 422 137" fill="none" stroke="#fb7185" stroke-width="2.5"/><path d="M410 114 L405 126 L413 126" fill="none" stroke="#e2e8f0" stroke-width="1.6"/>')
+    p.append('<path d="M374 172 Q410 156 446 172 L450 300 Q410 316 370 300 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>')
+    p.append('<path d="M374 178 L334 276 M446 178 L486 276 M390 308 L382 430 M430 308 L438 430" stroke="#e2e8f0" stroke-width="18" stroke-linecap="round"/><path d="M374 178 L334 276 M446 178 L486 276 M390 308 L382 430 M430 308 L438 430" stroke="#13223e" stroke-width="13" stroke-linecap="round"/>')
+    items = [(24, 60, "1. INHALATION", ["Nitrous oxide by nasal hood", "Recommended route", "Most reliable onset, recovery"], "#34d399", (274, 96, 402, 122)), (24, 200, "2. INTRAVENOUS", ["Onset within 30 seconds", "Below 14 years: hospital", "Midazolam, single drug"], "#f43f5e", (274, 236, 344, 246)),
+             (24, 340, "3. INTRAMUSCULAR", ["Small child: vastus lateralis", "Others: upper outer gluteal", "Not recommended in children"], "#fbbf24", (274, 376, 380, 370)), (546, 60, "4. ORAL", ["Easiest, best accepted", "Given only in the facility", "Slow recovery, hard to reverse"], "#38bdf8", (546, 96, 422, 138)),
+             (546, 200, "5. SUBMUCOSAL", ["Intranasal is the best method", "Oral site: buccal vestibule", "Rarely used (TOP)"], "#a78bfa", (546, 236, 424, 140)), (546, 340, "6. RECTAL", ["Hospital facility and", "qualified anesthetist", "Rarely used (TOP)"], "#fb923c", (546, 376, 412, 306))]
+    for x, y, t, rows, col, (a, b, c, d) in items:
+        p.append(f'<rect x="{x}" y="{y}" width="250" height="106" rx="8" fill="#101a33" stroke="{col}" stroke-width="1.8"/><text x="{x + 125}" y="{y + 26}" fill="{col}" font-size="13" font-weight="700" text-anchor="middle">{t}</text>')
+        p.append(_lines(x + 125, y + 50, rows, 11, 20, anchor="middle") + f'<line x1="{a}" y1="{b}" x2="{c}" y2="{d}" stroke="{col}" stroke-width="1.5" stroke-dasharray="4 3"/><circle cx="{c}" cy="{d}" r="4" fill="{col}"/>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch22_nitrous():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="NITROUS OXIDE: PLANES AND ADMINISTRATION CURVE (TOP p165-166; TPD p243)")]
+    x0, w = 60, 700
+    bands = [(5, 25, "#34d399", "PLANE I", ["Tingling, relaxed,", "pain threshold raised"]), (25, 45, "#38bdf8", "PLANE II", ["Floaty, detached,", "euphoric"]), (45, 65, "#fbbf24", "PLANE III", ["Complete analgesia,", "marked amnesia"]), (65, 85, "#f43f5e", "PLANE IV", ["Light anesthesia,", "contact lost"])]
+    f = lambda v: x0 + v / 90 * w
+    p.append(f'<rect x="{x0}" y="66" width="{w}" height="34" rx="5" fill="#13223e" stroke="#94a3b8"/>')
+    for a, b, col, t, rows in bands:
+        p.append(f'<rect x="{f(a):.1f}" y="66" width="{f(b) - f(a):.1f}" height="34" fill="{col}" opacity="0.85"/><text x="{(f(a) + f(b)) / 2:.1f}" y="88" fill="#0b1329" font-size="13" font-weight="700" text-anchor="middle">{t}</text>')
+        p.append(_lines((f(a) + f(b)) / 2, 138, rows, 11, 16, anchor="middle"))
+    for v in (5, 25, 45, 65, 85):
+        p.append(f'<text x="{f(v):.1f}" y="116" fill="#e2e8f0" font-size="11" text-anchor="middle">{v}%</text>')
+    p.append('<path d="M100 400 L100 200 M100 400 L780 400" stroke="#94a3b8" stroke-width="2" fill="none"/>')
+    p.append('<path d="M100 220 L230 220 L330 274 L600 274 L620 220 L770 220" fill="none" stroke="#38bdf8" stroke-width="3"/><path d="M100 398 L230 398 L330 344 L600 344 L620 398 L770 398" fill="none" stroke="#f43f5e" stroke-width="3"/>')
+    p.append('<path d="M230 200 L230 400 M330 200 L330 400 M610 200 L610 400" stroke="#94a3b8" stroke-dasharray="4 4"/>')
+    p.append('<text x="465" y="264" fill="#38bdf8" font-size="12" font-weight="700" text-anchor="middle">OXYGEN 70%</text><text x="465" y="366" fill="#fb7185" font-size="12" font-weight="700" text-anchor="middle">NITROUS OXIDE 30%</text>')
+    p.append('<text x="92" y="224" fill="#94a3b8" font-size="10.5" text-anchor="end">100%</text><text x="92" y="402" fill="#94a3b8" font-size="10.5" text-anchor="end">0%</text>')
+    for x, a, b in [(165, "100% oxygen", "2-3 min"), (280, "Titrate", "slowly"), (470, "Procedure with", "continuous monitoring"), (692, "100% oxygen", "5 min")]:
+        p.append(f'<text x="{x}" y="418" fill="#e2e8f0" font-size="11" text-anchor="middle">{a}</text><text x="{x}" y="433" fill="#fbbf24" font-size="11" text-anchor="middle">{b}</text>')
+    p.append('<text x="692" y="300" fill="#fda4af" font-size="10.5" text-anchor="middle">Prevents diffusion</text><text x="692" y="314" fill="#fda4af" font-size="10.5" text-anchor="middle">hypoxia</text>')
+    p.append('<text x="410" y="458" fill="#94a3b8" font-size="10.5" text-anchor="middle">Open mouth sign: child keeps the mouth open himself, so no mouth props</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch22_drugs():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="MIDAZOLAM DOSE CARD AND DURATION OF SEDATIVES (TPD p246-252)")]
+    p.append(_panel(24, 50, 300, 400, "MIDAZOLAM IN CHILDREN"))
+    for i, (r, d, t, col) in enumerate([("ORAL", "0.5-0.75 mg/kg", "Mixture 20-30 min before", "#38bdf8"), ("INTRANASAL", "0.2-0.4 mg/kg", "Onset 10-15 min", "#a78bfa"), ("RECTAL", "0.3-0.4 mg/kg", "Max 10 mg, 10 min before", "#fb923c")]):
+        y = 92 + i * 100
+        p.append(f'<rect x="44" y="{y}" width="260" height="86" rx="8" fill="#13223e" stroke="{col}" stroke-width="1.8"/><text x="174" y="{y + 24}" fill="{col}" font-size="12" font-weight="700" text-anchor="middle">{r}</text><text x="174" y="{y + 50}" fill="#e2e8f0" font-size="18" font-weight="700" text-anchor="middle">{d}</text><text x="174" y="{y + 72}" fill="#94a3b8" font-size="11" text-anchor="middle">{t}</text>')
+    p.append('<text x="174" y="414" fill="#fbbf24" font-size="11" text-anchor="middle">Reversal: flumazenil 0.01 mg/kg</text><text x="174" y="432" fill="#94a3b8" font-size="10.5" text-anchor="middle">Paradox: Angry Child Syndrome (IV)</text>')
+    p.append(_panel(340, 50, 456, 400, "DURATION OF ACTION (LONGEST VALUE)"))
+    d = [("Propofol", 15, "10-15 min", "#34d399"), ("Methohexital", 15, "10-15 min", "#34d399"), ("Midazolam", 30, "20-30 min", "#38bdf8"), ("Ketamine", 30, "15-30 min", "#38bdf8"), ("Fentanyl", 60, "30-60 min", "#fbbf24"), ("Meperidine", 240, "2-4 h", "#fb923c"), ("Morphine", 240, "2-4 h (text 3-4 h)", "#fb923c"), ("Chloral hydrate", 300, "2-5 h (oral)", "#fb7185"), ("Lorazepam", 480, "6-8 h", "#f43f5e"), ("Diazepam", 480, "1-8 h", "#f43f5e")]
+    for i, (n, v, t, col) in enumerate(d):
+        y = 92 + i * 33
+        bw = v / 480 * 200
+        p.append(f'<text x="446" y="{y + 15}" fill="#e2e8f0" font-size="11" text-anchor="end">{n}</text><rect x="454" y="{y}" width="{bw:.1f}" height="21" rx="4" fill="{col}"/><text x="{454 + bw + 8:.1f}" y="{y + 15}" fill="#94a3b8" font-size="10.5">{t}</text>')
+    p.append('<text x="568" y="436" fill="#94a3b8" font-size="10.5" text-anchor="middle">Bars to scale, maximum 8 hours</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch22_rescue():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="AIRWAY OBSTRUCTION LADDER AND REVERSAL AGENTS (TPD p249-253)")]
+    st = [("1. Reposition", "Head tilt, chin lift, jaw thrust", "#34d399"), ("2. Airway adjuncts", "If obstruction persists", "#38bdf8"), ("3. Suspend drug", "No further administration", "#fbbf24"), ("4. Bag-mask", "Positive ventilation", "#fb923c"), ("5. Intubation", "If not corrected", "#f43f5e")]
+    for i, (a, b, col) in enumerate(st):
+        x, y = 30 + i * 46, 372 - i * 72
+        p.append(_box(x, y, 250, 58, col, [(a, col, True), (b, "#e2e8f0", False)], 12.5))
+    p.append(_lines(34, 80, ["Signs: stridor or snoring,", "rocking chest movements,", "absent breath sounds"], 11, 18, "#fda4af"))
+    p.append(_panel(500, 50, 296, 176, "REVERSAL AGENTS"))
+    p.append('<text x="516" y="104" fill="#38bdf8" font-size="13" font-weight="700">Flumazenil: benzodiazepines</text><text x="516" y="124" fill="#e2e8f0" font-size="11.5">0.01 mg/kg, repeat up to 4 times</text>')
+    p.append('<text x="516" y="160" fill="#fbbf24" font-size="13" font-weight="700">Naloxone: opioids</text><text x="516" y="180" fill="#e2e8f0" font-size="11.5">0.1 mg/kg under 20 kg</text><text x="516" y="198" fill="#e2e8f0" font-size="11.5">2 mg over 20 kg, IV preferred</text>')
+    p.append(_panel(500, 242, 296, 208, "DANGER LIMITS"))
+    for i, (a, b, c) in enumerate([("PaCO2", "above 44 mm Hg", "Hypercarbia"), ("PaO2", "below 60 mm Hg", "Hypoxemia"), ("SpO2", "below 90 percent", "Hypoxemia")]):
+        y = 300 + i * 48
+        p.append(f'<text x="516" y="{y}" fill="#fb7185" font-size="14" font-weight="700">{a}</text><text x="572" y="{y}" fill="#e2e8f0" font-size="12">{b}</text><text x="784" y="{y}" fill="#94a3b8" font-size="11" text-anchor="end">{c}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch22_ga():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="GENERAL ANESTHESIA TIMELINE AND THE CHILD AIRWAY (TOP p168-174)")]
+    p.append('<line x1="50" y1="140" x2="776" y2="140" stroke="#94a3b8" stroke-width="3"/>')
+    ev = [("2 weeks", "Health", "assessment", "#34d399"), ("6-8 h", "Solids", "stopped", "#fbbf24"), ("2-3 h", "Clear liquids", "stopped", "#fbbf24"), ("30 min", "Atropine IM", "0.02 mg/kg", "#38bdf8"), ("2-5 min", "100% oxygen", "", "#38bdf8"), ("0", "INDUCTION", "", "#f43f5e"), ("+3 h", "Clear fluids", "", "#34d399"), ("3 months", "Recall", "", "#34d399")]
+    for i, (t, a, b, col) in enumerate(ev):
+        x = 66 + i * 98
+        p.append(f'<circle cx="{x}" cy="140" r="9" fill="{col}"/><text x="{x}" y="116" fill="{col}" font-size="12.5" font-weight="700" text-anchor="middle">{t}</text><text x="{x}" y="170" fill="#e2e8f0" font-size="10.5" text-anchor="middle">{a}</text><text x="{x}" y="184" fill="#e2e8f0" font-size="10.5" text-anchor="middle">{b}</text>')
+    p.append('<text x="213" y="80" fill="#94a3b8" font-size="11" text-anchor="middle">BEFORE</text><text x="703" y="80" fill="#94a3b8" font-size="11" text-anchor="middle">AFTER</text>')
+    p.append(_panel(24, 206, 370, 246, "CHILD AIRWAY"))
+    p.append('<path d="M96 252 Q170 238 176 276 L176 300 L186 330 L180 356 L186 430 M96 292 Q118 278 142 292 Q152 304 146 322 L154 356 L148 430" fill="none" stroke="#e2e8f0" stroke-width="2.5"/><path d="M98 290 Q122 262 150 290 Q134 300 98 290 Z" fill="#4c0519" stroke="#fb7185" stroke-width="2"/>')
+    p.append('<path d="M150 332 L182 332" stroke="#38bdf8" stroke-width="3"/><path d="M152 356 L182 356" stroke="#fbbf24" stroke-width="3" stroke-dasharray="4 3"/>')
+    p.append('<path d="M128 278 L214 262 M182 332 L214 316 M182 356 L214 362" stroke="#94a3b8"/>')
+    p.append(_lines(218, 260, ["Relatively large tongue:", "obstructs easily"], 10.5, 14, "#fda4af") + _lines(218, 314, ["Vocal cords"], 10.5, 14, "#38bdf8") + _lines(218, 360, ["Narrowest part:", "below the vocal cords"], 10.5, 14, "#fbbf24") + _lines(218, 412, ["Shorter trachea, less", "cartilage in lower airway"], 10.5, 14))
+    p.append(_panel(410, 206, 386, 246, "KEY LISTS"))
+    p.append(_lines(426, 256, ["STATICS: Scope, Tube, Airway, Tape,", "Introducer, Connector, Suction"], 11.5, 18, "#38bdf8"))
+    p.append(_lines(426, 308, ["No thiopental in: respiratory obstruction,", "shock, severe asthma, porphyria"], 11.5, 18, "#fb7185"))
+    p.append(_lines(426, 360, ["Bradycardia is serious: output depends", "on heart rate, not stroke volume"], 11.5, 18, "#fbbf24"))
+    p.append(_lines(426, 412, ["Day care anesthesia: ASA I and II only"], 11.5, 18, "#34d399"))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "behav_ch22_definitions_guidelines" in ch_id:
+        return _svg_ch22_continuum()
+    if "behav_ch22_routes_sedation" in ch_id:
+        return _svg_ch22_routes()
+    if "behav_ch22_nitrous_oxide" in ch_id:
+        return _svg_ch22_nitrous()
+    if "behav_ch22_sedative_drugs" in ch_id:
+        return _svg_ch22_drugs()
+    if "behav_ch22_reversal_complications" in ch_id:
+        return _svg_ch22_rescue()
+    if "behav_ch22_general_anesthesia" in ch_id:
+        return _svg_ch22_ga()
     if "behav_ch21_definitions_word_pictures" in ch_id:
         return _svg_ch21_word_pictures()
     if "behav_ch21_factors_dentist_role" in ch_id:
@@ -1259,6 +1390,30 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "behav_ch22_definitions_guidelines": {
+        "title": "A Dimmer Switch, Not an On-Off Button",
+        "analogy": "Sedation works like a dimmer: each turn makes the room darker, and it is easy to go further than planned. Conscious sedation is the setting where the light is low but the child still answers and breathes for himself."
+    },
+    "behav_ch22_routes_sedation": {
+        "title": "Six Roads to the Same Town",
+        "analogy": "One road is quick but needs an expert driver, another is easy but slow and hard to turn back on. The dentist picks the road by the child, the distance and the help available."
+    },
+    "behav_ch22_nitrous_oxide": {
+        "title": "Floating in Warm Water",
+        "analogy": "The child feels light and warm, still hears you and can answer, and the feeling drains away in minutes once the gas is changed to oxygen."
+    },
+    "behav_ch22_sedative_drugs": {
+        "title": "Tools of Different Strength",
+        "analogy": "A toolbox has a small hammer and a heavy one. Midazolam is the small quick tool for short jobs; propofol and the barbiturates are heavy tools that need an expert hand."
+    },
+    "behav_ch22_reversal_complications": {
+        "title": "Keep the Fire Extinguisher Next to the Stove",
+        "analogy": "Nobody plans a kitchen fire, but the extinguisher stays within reach. Flumazenil, naloxone, oxygen and a bag-mask are the extinguisher for every sedation."
+    },
+    "behav_ch22_general_anesthesia": {
+        "title": "Preparing an Aircraft for Take-off",
+        "analogy": "Checks two weeks before, fuel rules, a checklist at the gate and oxygen before take-off. General anesthesia is safe because each check is done in order."
+    },
     "behav_ch21_definitions_word_pictures": {
         "title": "Reading the Label Before Using the Product",
         "analogy": "A label tells you what to expect from what is inside. A word picture is the label for an age: it tells you a two-year-old will listen for a few minutes only, while a five-year-old can follow a whole story, so you plan the visit to fit."
@@ -1414,6 +1569,36 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "behav_ch22_definitions_guidelines": [
+        {"q": "Fasting for clear liquids, breast milk and formula?", "a": "2, 4 and 6 hours (TPD p239)."},
+        {"q": "Expand SOAPME.", "a": "Suction, oxygen, airway, pharmacy, monitors, special equipment (TPD p239)."},
+        {"q": "Who gave the objectives of relative analgesia?", "a": "Benett, 1978 (TOP p164)."}
+    ],
+    "behav_ch22_routes_sedation": [
+        {"q": "Recommended route in pediatric dentistry?", "a": "Inhalation (TPD p241)."},
+        {"q": "IM site in small children?", "a": "Anterior thigh, vastus lateralis (TPD p242)."},
+        {"q": "Onset of IV sedation?", "a": "Within 30 seconds (TPD p243)."}
+    ],
+    "behav_ch22_nitrous_oxide": [
+        {"q": "Working concentration of nitrous oxide?", "a": "30% with 70% oxygen (TPD p253)."},
+        {"q": "Concentrations of planes I to IV?", "a": "5-25, 25-45, 45-65, beyond 65-85% (TOP p165-166)."},
+        {"q": "How is diffusion hypoxia prevented?", "a": "Oxygen for 3 to 5 minutes at the end (TPD p245)."}
+    ],
+    "behav_ch22_sedative_drugs": [
+        {"q": "Midazolam doses?", "a": "Oral 0.5-0.75, intranasal 0.2-0.4, rectal 0.3-0.4 mg/kg (TPD p247-248)."},
+        {"q": "Chloral hydrate dose?", "a": "50 mg/kg, range 40-60 (TPD p248)."},
+        {"q": "What is dissociative anesthesia?", "a": "Dissociation of cortical and limbic systems by ketamine (TPD p249)."}
+    ],
+    "behav_ch22_reversal_complications": [
+        {"q": "Flumazenil dose?", "a": "0.01 mg/kg, repeated up to 4 times (TPD p249)."},
+        {"q": "Naloxone dose in children?", "a": "0.1 mg/kg under 20 kg; 2 mg over 20 kg (TPD p249)."},
+        {"q": "Commonest complication of moderate sedation?", "a": "Airway obstruction (TPD p249)."}
+    ],
+    "behav_ch22_general_anesthesia": [
+        {"q": "Atropine premedication dose?", "a": "0.02 mg/kg IV at anesthesia or IM 30 minutes before (TOP p170)."},
+        {"q": "Expand STATICS.", "a": "Scope, tube, airway, tape, introducer, connector, suction (TOP p171)."},
+        {"q": "Absolute contraindications of thiopental?", "a": "Respiratory obstruction, shock, severe asthma, porphyria (TOP p172)."}
+    ],
     "behav_ch21_definitions_word_pictures": [
         {"q": "Attention span at 2, 3, 4 and 5 years?", "a": "1-5, 4-8, 8-12 and 12-28 minutes (TPD p215-216)."},
         {"q": "Who defined behavior management and when?", "a": "Wright, 1975 (TPD p215; TOP p153)."},
