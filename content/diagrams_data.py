@@ -3800,8 +3800,88 @@ def _svg_ch52_limits():
     return "".join(p)
 
 
+def _svg_ch53_iso():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="THE STANDARD FILE (TPD p634)")]
+    p.append(_panel(20, 48, 780, 210, "DIMENSIONS"))
+    p.append('<rect x="660" y="118" width="112" height="52" rx="16" fill="#fbbf24"/><path d="M684 118 V170 M702 118 V170 M720 118 V170" stroke="#92400e" stroke-width="3"/><path d="M420 130 H660 V158 H420 Z" fill="#94a3b8"/>')
+    p.append('<path d="M74 144 L96 138 L420 126 V162 L96 150 Z" fill="#cbd5e1"/>' + "".join(f'<path d="M{100 + i * 20} {151 + i * 0.7:.1f} L{112 + i * 20} {137 - i * 0.7:.1f}" stroke="#334155" stroke-width="3"/>' for i in range(16)))
+    p.append('<path d="M74 176 V214 M420 168 V194 M660 176 V214" stroke="#7dd3fc" stroke-width="1.5"/>')
+    p.append(_arrow(240, 186, 76, 186, "#7dd3fc") + _arrow(250, 186, 418, 186, "#7dd3fc") + _lines(247, 204, ["Cutting part 16 mm"], 14, 16, "#7dd3fc", "middle"))
+    p.append(_arrow(360, 226, 76, 226, "#fde68a") + _arrow(370, 226, 658, 226, "#fde68a") + _lines(366, 246, ["Nominal length (25 mm in the 1958 figure)"], 14, 16, "#fde68a", "middle"))
+    p.append(_arrow(82, 112, 82, 136, "#fb7185") + _lines(40, 104, ["D0 (old D1), tip 75 degrees"], 13.5, 16, "#fda4af") + _arrow(420, 106, 420, 124, "#fb7185") + _lines(420, 98, ["D16 (old D2) = D0 + 0.32 mm"], 13.5, 16, "#fda4af", "middle"))
+    p.append(_panel(20, 268, 780, 208, "COLOR CODE: SIZE AND TIP DIAMETER IN HUNDREDTHS OF A MM", "#38bdf8"))
+    cols = [("White", "#f8fafc", 15, 45, 90), ("Yellow", "#facc15", 20, 50, 100), ("Red", "#ef4444", 25, 55, 110), ("Blue", "#38bdf8", 30, 60, 120), ("Green", "#4ade80", 35, 70, 130), ("Black", "#1f2937", 40, 80, 140)]
+    for i, (n, c, a, b, d) in enumerate(cols):
+        x = 88 + i * 128
+        p.append(f'<rect x="{x - 48}" y="306" width="96" height="34" rx="12" fill="{c}" stroke="#94a3b8" stroke-width="1.5"/>' + _lines(x, 328, [n], 14, 16, "#ffffff" if n in ("Black", "Red") else "#0f172a", "middle") + _lines(x, 364, [f"{a}", f"{b}", f"{d}"], 15, 24, "#e2e8f0", "middle"))
+    p.append(_lines(410, 448, ["Smallest: 6 pink, 8 grey, 10 purple. Taper 0.02 mm for each mm.", "1929 Trebitsch, 1958 Ingle, 1974 ISO, 2002 new standard"], 13.5, 20, "#fde68a", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch53_basic():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="SIX INSTRUMENTS TO RECOGNIZE (TPD p635-637)")]
+    h = '<rect x="-94" y="-9" width="52" height="18" rx="6" fill="{c}"/>'
+    barbs = "".join(f'<path d="M{x} 0 L{x - 9} -9 M{x + 5} 0 L{x - 4} 9" stroke="#e2e8f0" stroke-width="2.5"/>' for x in range(16, 88, 11))
+    spiral = "".join(f'<path d="M{x} -10 Q{x + 9} 0 {x} 10 Q{x - 4} 0 {x + 11} -10" fill="none" stroke="#e2e8f0" stroke-width="2.5"/>' for x in range(-6, 80, 12))
+    d = [("SMOOTH BROACH", h.format(c="#334155") + '<path d="M-42 -4 L94 0 L-42 4 Z" fill="#e2e8f0"/>', ["Miller needle", "Pathfinder, fine curved canals"], "#38bdf8"),
+         ("BARBED BROACH", h.format(c="#334155") + '<path d="M-42 -3 L94 -1 V1 L-42 3 Z" fill="#e2e8f0"/>' + barbs, ["Barbs point to the handle", "Pulls out pulp, straight canals"], "#f43f5e"),
+         ("ENDODONTIC EXPLORER", '<rect x="-36" y="-9" width="72" height="18" rx="5" fill="#94a3b8"/><path d="M36 0 H94 M-36 0 H-74 L-92 -34" fill="none" stroke="#e2e8f0" stroke-width="4"/>', ["Straight end: orifices", "L end: roof left behind"], "#34d399"),
+         ("SPREADER", h.format(c="#fbbf24") + '<path d="M-42 -7 L96 0 L-42 7 Z" fill="#e2e8f0"/>', ["Pointed tip", "Lateral condensation"], "#fbbf24"),
+         ("PLUGGER", h.format(c="#fbbf24") + '<path d="M-42 -8 L92 -5 V5 L-42 8 Z" fill="#e2e8f0"/>', ["Blunt flat tip", "Vertical condensation"], "#fbbf24"),
+         ("LENTULO-SPIRAL", '<path d="M-94 -7 H-46 V7 H-94 V2 H-88 V-2 H-94 Z" fill="#a78bfa"/><path d="M-46 0 H-6" stroke="#e2e8f0" stroke-width="4"/>' + spiral, ["Reverse spiral, slow speed", "Paste in primary teeth"], "#a78bfa")]
+    for i, (a, g, b, c) in enumerate(d):
+        x = 20 + (i % 3) * 263
+        y = 48 + (i // 3) * 198
+        p.append(_panel(x, y, 254, 188, a, c) + f'<g transform="translate({x + 127},{y + 88})">{g}</g>' + _lines(x + 127, y + 146, b, 13.5, 21, "#e2e8f0", "middle"))
+    p.append(_lines(410, 464, ["Grossman: explore, debride, clean and shape, obturate"], 14.5, 16, "#fde68a", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch53_files():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="FLUTES, CROSS-SECTIONS AND ACTION (TPD p636-637)")]
+
+    def shaft(kind):
+        o = ['<path d="M-15 0 H15 L4 196 L0 210 L-4 196 Z" fill="#94a3b8"/>']
+        if kind == "h":
+            o = ["".join(f'<path d="M-{17 - i * 1.2:.1f} {i * 21} H{17 - i * 1.2:.1f} L{6 - i * 0.4:.1f} {i * 21 + 21} H-{6 - i * 0.4:.1f} Z" fill="#cbd5e1" stroke="#475569"/>' for i in range(10))]
+        else:
+            n, st = {"k": (17, 12), "r": (7, 29), "f": (13, 16)}[kind]
+            for i in range(n):
+                y = 6 + i * st
+                w = 15 - y * 0.055
+                lo = kind == "f" and i % 2
+                o.append(f'<path d="M-{w:.1f} {y + 10} L{w:.1f} {y}" stroke="{"#fbbf24" if lo else "#1e293b"}" stroke-width="{2 if lo else 3.5}"/>')
+        return "".join(o)
+
+    d = [("K FILE", "k", '<rect x="-13" y="-13" width="26" height="26" fill="#38bdf8"/>', ["Twisted square", "or triangle", "1.5 to 2.5 per mm", "Rasp or pull"], "#38bdf8"),
+         ("REAMER", "r", '<path d="M0 -16 L16 12 H-16 Z" fill="#34d399"/>', ["Twisted square", "or triangle", "0.5 to 1 per mm", "Rotate to cut"], "#34d399"),
+         ("K-FLEX", "f", '<path d="M0 -18 L12 0 L0 18 L-12 0 Z" fill="#fbbf24"/>', ["Rhomboid, 1982", "High and low flutes", "Flexible", "Lifts debris"], "#fbbf24"),
+         ("H FILE", "h", '<circle r="15" fill="#f43f5e"/>', ["Machined from a", "round tapered blank", "Cuts on pulling", "Best in primary teeth"], "#f43f5e")]
+    for i, (a, k, sec, b, c) in enumerate(d):
+        x = 20 + i * 197
+        p.append(_panel(x, 48, 189, 360, a, c) + f'<rect x="{x + 48}" y="84" width="34" height="18" rx="5" fill="{c}"/><g transform="translate({x + 65},102)">{shaft(k)}</g><g transform="translate({x + 138},150)">{sec}</g>' + _lines(x + 138, 192, ["Blank"], 12.5, 14, "#94a3b8", "middle"))
+        if k == "h":
+            p.append(_arrow(x + 138, 300, x + 138, 222, "#fda4af"))
+        elif k == "r":
+            p.append(f'<path d="M{x + 118} 256 A20 12 0 1 1 {x + 150} 266" fill="none" stroke="#6ee7b7" stroke-width="3"/>' + _arrow(x + 150, 266, x + 136, 272, "#6ee7b7"))
+        else:
+            p.append(_arrow(x + 138, 300, x + 138, 222, c) + _arrow(x + 138, 222, x + 138, 300, c))
+        p.append(_lines(x + 94, 336, b, 13, 19, "#e2e8f0", "middle"))
+    p.append(_panel(20, 418, 780, 68, "NICKEL-TITANIUM: 55 PERCENT NICKEL, 45 PERCENT TITANIUM", "#a78bfa") + _lines(410, 468, ["Memory effect, follows the original canal, faster; but costly and must be learnt"], 14, 16, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "pulp_ch53_classification_iso" in ch_id:
+        return _svg_ch53_iso()
+    if "pulp_ch53_basic_obturating" in ch_id:
+        return _svg_ch53_basic()
+    if "pulp_ch53_files_reamers" in ch_id:
+        return _svg_ch53_files()
     if "pulp_ch52_classification_thermal" in ch_id:
         return _svg_ch52_thermal()
     if "pulp_ch52_electric_pulp_test" in ch_id:
@@ -4118,6 +4198,18 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "pulp_ch53_classification_iso": {
+        "title": "Shoe Sizes for Files",
+        "analogy": "Before standards, one maker's number 3 was another's number 5. ISO made file sizes like shoe sizes: the number and the color mean the same thing in every clinic."
+    },
+    "pulp_ch53_basic_obturating": {
+        "title": "A Plumber's Tool Bag",
+        "analogy": "First a thin wire to see if the pipe is open, then a hook to pull out the blockage, then a brush for the walls and lastly a rod to pack the filling. Each endodontic group does one of these jobs."
+    },
+    "pulp_ch53_files_reamers": {
+        "title": "Screw, Drill and Grater",
+        "analogy": "A reamer is a drill: it works only when turned. A K file is a rasp. An H file is a cheese grater held one way: it cuts only when pulled."
+    },
     "pulp_ch52_classification_thermal": {
         "title": "Knocking on a Door",
         "analogy": "A thermal test is a knock on the door. If someone answers, somebody is home. If nobody answers, the house may be empty, or the person inside may only be deaf for now."
@@ -4745,6 +4837,21 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "pulp_ch53_classification_iso": [
+        {"q": "Difference between D0 and D16?", "a": "0.32 mm (TPD p634)."},
+        {"q": "Who first proposed standardization?", "a": "Trebitsch, 1929 (TPD p633)."},
+        {"q": "Color of a size 30 file?", "a": "Blue (TPD p634)."}
+    ],
+    "pulp_ch53_basic_obturating": [
+        {"q": "Miller needle?", "a": "Smooth broach (TPD p635)."},
+        {"q": "Direction of barbs?", "a": "Towards the handle (TPD p636)."},
+        {"q": "Instrument for paste in primary teeth?", "a": "Lentulo-spiral (TPD p637)."}
+    ],
+    "pulp_ch53_files_reamers": [
+        {"q": "Flutes per mm of a K file?", "a": "1.5 to 2.5 (TPD p636)."},
+        {"q": "File recommended by Kennedy?", "a": "H file (TPD p637)."},
+        {"q": "Nickel content of Ni-Ti?", "a": "55 percent (TPD p637)."}
+    ],
     "pulp_ch52_classification_thermal": [
         {"q": "Who first reported thermal tests?", "a": "Jack, 1899 (TPD p624)."},
         {"q": "Longest time for heat?", "a": "5 seconds (TPD p625)."},

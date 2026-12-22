@@ -2,6 +2,38 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "pulp_ch53_classification_iso": {
+        "title": "Instrument Group Explorer (TPD p633-634)",
+        "types": [
+            {"name": "ISO Group I", "badge": "Hand Use", "hemodynamics": "Files, Broaches, Pluggers", "summary": "Hand instruments only."},
+            {"name": "ISO Group II", "badge": "Engine Latch", "hemodynamics": "Lentulo-Spiral", "summary": "Engine driven."},
+            {"name": "ISO Group III", "badge": "Engine Latch", "hemodynamics": "Gates Glidden, Peeso", "summary": "Engine driven."},
+            {"name": "ISO Group IV", "badge": "Filling Points", "hemodynamics": "Gutta-Percha, Silver", "summary": "Root canal filling points."},
+            {"name": "Standard File", "badge": "16 mm Cutting Part", "hemodynamics": "0.02 per mm", "summary": "D16 is D0 plus 0.32 mm."}
+        ]
+    },
+    "pulp_ch53_basic_obturating": {
+        "title": "Basic Instrument Explorer (TPD p634-637)",
+        "types": [
+            {"name": "Endodontic Explorer", "badge": "Double Ended", "hemodynamics": "Straight and L-Shaped", "summary": "Orifices and remaining roof."},
+            {"name": "Smooth Broach", "badge": "Miller Needle", "hemodynamics": "Flexible", "summary": "Pathfinder."},
+            {"name": "Barbed Broach", "badge": "Soft Steel", "hemodynamics": "Straight Canals", "summary": "Extirpates the pulp."},
+            {"name": "Spreader", "badge": "Pointed", "hemodynamics": "Lateral", "summary": "Hand or finger type."},
+            {"name": "Plugger", "badge": "Blunt", "hemodynamics": "Vertical", "summary": "Long handled or finger type."},
+            {"name": "Lentulo-Spiral", "badge": "Reverse Spiral", "hemodynamics": "Slow Speed", "summary": "Sealer and paste."}
+        ]
+    },
+    "pulp_ch53_files_reamers": {
+        "title": "File Explorer (TPD p636-637)",
+        "types": [
+            {"name": "K File", "badge": "Kerr 1904", "hemodynamics": "1.5-2.5 Flutes per mm", "summary": "Resists breakage, less flexible."},
+            {"name": "Reamer", "badge": "0.5-1 Flute per mm", "hemodynamics": "Rotation", "summary": "More cutting efficiency."},
+            {"name": "K-Flex", "badge": "Rhomboid", "hemodynamics": "1982", "summary": "High and low flutes."},
+            {"name": "Flex-O", "badge": "Triangular", "hemodynamics": "1.81 Flutes per mm", "summary": "Does not fracture easily."},
+            {"name": "H File", "badge": "Round Blank", "hemodynamics": "Pull Only", "summary": "Kennedy's choice in primary teeth."},
+            {"name": "Ni-Ti File", "badge": "55 + 45", "hemodynamics": "Memory Effect", "summary": "Costly, must be learnt."}
+        ]
+    },
     "pulp_ch52_classification_thermal": {
         "title": "Thermal Test Explorer (TPD p624-625)",
         "types": [
@@ -1635,6 +1667,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch53_barbed",
+        "title": "Thin Wire with Hooks",
+        "clue": "A short handled soft steel instrument has fine projections slanting towards its handle.",
+        "diagnosis": "Barbed broach.",
+        "viva_pearl": "Extirpates pulp in straight canals (TPD p636)."
+    },
+    {
+        "id": "spot_ch53_lentulo",
+        "title": "Tiny Spring on a Latch",
+        "clue": "A fine reverse spiral wire fits a slow speed handpiece and carries paste into a primary canal.",
+        "diagnosis": "Lentulo-spiral.",
+        "viva_pearl": "It may break in the canal (TPD p637)."
+    },
+    {
+        "id": "spot_ch53_hfile",
+        "title": "File Like Stacked Cones",
+        "clue": "A stainless steel file with cone-like flutes cuts only when it is withdrawn.",
+        "diagnosis": "Hedstrom (H) file.",
+        "viva_pearl": "Kennedy recommends it for primary teeth (TPD p637)."
+    },
+    {
         "id": "spot_ch52_odontometer",
         "title": "Box with a Probe and Lip Hook",
         "clue": "A small battery unit with a digital readout is used with toothpaste on its flat tip; the child feels tingling.",
@@ -2246,6 +2299,24 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch53_k_reamer",
+        "title": "K File versus Reamer (TPD p636)",
+        "table": [
+            ["Flutes per mm", "K file: 1.5 to 2.5", "Reamer: 0.5 to 1"],
+            ["Action", "K file: rasp or pull", "Reamer: push, rotate, retract"],
+            ["Cutting", "K file: lesser", "Reamer: more"]
+        ]
+    },
+    {
+        "id": "comp_ch53_broaches",
+        "title": "Smooth versus Barbed Broach (TPD p635-636)",
+        "table": [
+            ["Group", "Smooth: exploring", "Barbed: debridement"],
+            ["Canal", "Smooth: fine, curved", "Barbed: straight"],
+            ["Use", "Smooth: pathfinder", "Barbed: removes pulp"]
+        ]
+    },
     {
         "id": "comp_ch52_ldf_po",
         "title": "Laser Doppler versus Pulse Oximeter (TPD p627-628)",
