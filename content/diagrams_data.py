@@ -3326,8 +3326,62 @@ def _svg_ch46_deep():
     return "".join(p)
 
 
+def _svg_ch47_positions():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="ART: POSITIONS AND INSTRUMENTS (TPD p572-574)")]
+    p.append(_panel(20, 48, 385, 262, "SEEN FROM ABOVE, RIGHT-HANDED OPERATOR"))
+    p.append('<circle cx="212" cy="196" r="82" fill="#13223e" stroke="#475569" stroke-width="2"/><path d="M212 196 L141 155 A82 82 0 0 1 253 125 Z" fill="#fbbf24" opacity="0.45"/>')
+    p.append('<rect x="186" y="206" width="52" height="66" rx="16" fill="#38bdf8"/><circle cx="212" cy="190" r="20" fill="#fcd9b6"/><circle cx="198" cy="98" r="15" fill="#fbbf24"/><circle cx="312" cy="190" r="15" fill="#34d399"/>')
+    for x, y, t in ((150, 146, "10"), (261, 120, "1"), (212, 294, "6")):
+        p.append(f'<text x="{x - 6 if t == "10" else x}" y="{y}" fill="#e2e8f0" font-size="14" font-weight="700" text-anchor="middle">{t}</text>')
+    p.append(_lines(178, 96, ["Operator behind", "the head"], 13.5, 17, "#fde68a", "end") + _lines(334, 188, ["Assistant,", "left side"], 13.5, 17, "#6ee7b7") + _lines(34, 220, ["Eye to tooth", "30 to 35 cm"], 13.5, 18, "#7dd3fc") + _lines(300, 254, ["Head 10 to 15", "cm higher"], 13.5, 18, "#6ee7b7"))
+    p.append(_panel(415, 48, 385, 262, "HEAD TILT", "#38bdf8"))
+    r = [("Upper right posterior", "behind", "back", "mirror"), ("Upper left posterior", "behind", "back", "direct (palatal)"), ("Lower left posterior", "right rear", "forward", "direct"), ("Lower right posterior", "right rear", "forward", "direct"), ("Upper anterior", "behind", "back", "mirror (lingual)"), ("Lower anterior", "behind", "forward", "direct")]
+    for x, t in ((430, "Region"), (576, "Operator"), (648, "Tilt"), (704, "Vision")):
+        p.append(_lines(x, 94, [t], 13, 16, "#7dd3fc"))
+    for i, (a, b, c, d) in enumerate(r):
+        y = 122 + i * 31
+        col = "#fde68a" if c == "back" else "#6ee7b7"
+        p.append(f'<path d="M428 {y - 19} H788" stroke="#24344f"/>' + _lines(430, y, [a], 13, 16) + _lines(576, y, [b], 13, 16) + _lines(648, y, [c], 13, 16, col) + _lines(704, y, [d], 12.5, 16))
+    p.append(_panel(20, 322, 780, 154, "THE TRAY", "#34d399"))
+    q = [("HATCHET", "opens enamel"), ("EXCAVATOR", "removes soft dentin"), ("CARVER", "blunt: insert"), ("JELLY", "keeps cement dry"), ("STRIP, WEDGE", "shape proximal wall")]
+    sh = ['<path d="M-46 0 H20 L34 -14 V8 L20 6 H-46 Z" fill="#cbd5e1"/>', '<path d="M-46 -3 H18 V3 H-46 Z" fill="#cbd5e1"/><ellipse cx="30" cy="0" rx="14" ry="9" fill="#cbd5e1"/>', '<path d="M-34 -4 H30 L48 0 L30 5 H-34 Z" fill="#cbd5e1"/><circle cx="-36" cy="0" r="9" fill="#cbd5e1"/>', '<rect x="-20" y="-15" width="40" height="30" rx="5" fill="#fde68a"/>', '<rect x="-44" y="-10" width="50" height="20" fill="#7dd3fc"/><path d="M14 10 L46 10 L46 -8 Z" fill="#d97706"/>']
+    for i, (a, b) in enumerate(q):
+        x = 98 + i * 156
+        p.append(f'<g transform="translate({x},378)">{sh[i]}</g>' + _lines(x, 420, [a], 14, 16, "#6ee7b7", "middle") + _lines(x, 440, [b], 13, 16, "#e2e8f0", "middle"))
+    p.append(_lines(410, 458, ["sharp: shape"], 13, 16, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch47_steps():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="ART IN SIX FRAMES (TPD p575; TOP p315)")]
+    car = '<path d="M78 0 H122 V34 L140 66 Q100 100 60 66 L78 34 Z" fill="#7c2d12"/>'
+    hole = '<path d="M66 0 H134 V34 L142 66 Q100 96 58 66 L66 34 Z" fill="#0b1329"/>'
+    soft = '<path d="M58 62 Q100 92 142 62 L142 66 Q100 100 58 66 Z" fill="#a16207"/>'
+    gic = '<path d="M66 0 H134 V34 L142 66 Q100 96 58 66 L66 34 Z" fill="#e0f2fe"/>'
+    d = [("1. OPEN", "Hatchet widens the entrance", car, '<path d="M176 88 L146 124 L136 118 L166 82 Z" fill="#cbd5e1"/>'),
+         ("2. EXCAVATE", "Walls clean, floor left alone", hole + soft, '<path d="M182 84 L142 142" stroke="#cbd5e1" stroke-width="6"/><ellipse cx="139" cy="146" rx="10" ry="7" fill="#cbd5e1"/>'),
+         ("3. CONDITION", "Wet pellet with cement liquid", hole + soft + '<circle cx="100" cy="52" r="17" fill="#7dd3fc"/>', ''),
+         ("4. FILL", "Thick mix, slightly overfilled", gic, '<path d="M96 112 Q127 92 158 112 Q127 126 96 112 Z" fill="#e0f2fe"/>'),
+         ("5. PRESS", "Gloved finger with jelly", gic, '<path d="M104 76 V98 Q104 114 127 114 Q150 114 150 98 V76 Z" fill="#a78bfa"/><path d="M106 110 Q127 124 148 110" stroke="#fde68a" stroke-width="4" fill="none"/>'),
+         ("6. COAT", "Jelly or varnish; no biting 30 min", gic, '<path d="M94 110 Q112 108 127 116 Q142 108 160 110" stroke="#fde68a" stroke-width="6" fill="none"/>')]
+    for i, (t, l, cut, over) in enumerate(d):
+        x = 20 + (i % 3) * 263
+        y = 48 + (i // 3) * 200
+        c = ["#38bdf8", "#fbbf24", "#34d399"][i % 3]
+        p.append(_panel(x, y, 254, 192, t, c) + f'<g transform="translate({x + 25},{y + 14}) scale(0.8)">' + _ch46_molar(62, 48, 0.65, cut, "art" + str(i)) + f'<g transform="translate(0,-48)">{over}</g></g>')
+        p.append(_lines(x + 127, y + 180, [l], 13.5, 16, "#e2e8f0", "middle"))
+    p.append(_lines(410, 470, ["Average life two years; small and medium one surface cavities only"], 14, 16, "#fde68a", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "resto_ch47_art_concept_armamentarium" in ch_id:
+        return _svg_ch47_positions()
+    if "resto_ch47_art_procedure_evidence" in ch_id:
+        return _svg_ch47_steps()
     if "resto_ch46_concept_principles" in ch_id:
         return _svg_ch46_principles()
     if "resto_ch46_site_size_management" in ch_id:
@@ -3602,6 +3656,14 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "resto_ch47_art_concept_armamentarium": {
+        "title": "A Workshop Without Electricity",
+        "analogy": "ART is a carpenter with hand tools in a village without power. A good seat, good light, a helper to mix the glue and the right tool for each job matter more than a machine."
+    },
+    "resto_ch47_art_procedure_evidence": {
+        "title": "Pressing Putty into a Window",
+        "analogy": "Scrape the edges clean, wet them, press the putty with an oiled thumb until it holds, trim the extra and leave it alone while it hardens."
+    },
     "resto_ch46_concept_principles": {
         "title": "Fire in the House",
         "analogy": "The old way knocked down half the house after every fire. Minimal intervention puts out the fire first, saves what is singed, mends only the burnt part and patches old repairs instead of rebuilding."
@@ -4145,6 +4207,16 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "resto_ch47_art_concept_armamentarium": [
+        {"q": "ART began in?", "a": "Zimbabwe and Thailand (TPD p572)."},
+        {"q": "Eye to tooth distance?", "a": "30 to 35 cm (TPD p572)."},
+        {"q": "Head tilt for lower teeth?", "a": "Forwards (TPD p574)."}
+    ],
+    "resto_ch47_art_procedure_evidence": [
+        {"q": "Matrix in ART?", "a": "Gloved finger (TOP p315)."},
+        {"q": "Average life?", "a": "Two years (TPD p577)."},
+        {"q": "Avoid biting for?", "a": "At least half an hour (TPD p575)."}
+    ],
     "resto_ch46_concept_principles": [
         {"q": "How many principles?", "a": "Four (TPD p566)."},
         {"q": "First principle?", "a": "Control the disease (TPD p566)."},

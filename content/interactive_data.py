@@ -2,6 +2,26 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "resto_ch47_art_concept_armamentarium": {
+        "title": "ART Instrument Explorer (TPD p574)",
+        "types": [
+            {"name": "Hatchet", "badge": "Enamel", "hemodynamics": "Widens Entrance", "summary": "Slices thin unsupported enamel."},
+            {"name": "Spoon Excavator", "badge": "Dentin", "hemodynamics": "Soft Caries", "summary": "Small or medium size."},
+            {"name": "Carver", "badge": "Double Ended", "hemodynamics": "Blunt and Sharp", "summary": "Inserts cement, then shapes it."},
+            {"name": "Petroleum Jelly", "badge": "Moisture Barrier", "hemodynamics": "On Glove", "summary": "Stops the glove sticking."},
+            {"name": "Cotton Rolls", "badge": "Saliva", "hemodynamics": "Short Term", "summary": "Rotate towards the gingiva in upper teeth."}
+        ]
+    },
+    "resto_ch47_art_procedure_evidence": {
+        "title": "ART Fact Explorer (TPD p575-577; AAPD Restorative p5)",
+        "types": [
+            {"name": "Conditioner", "badge": "Cement Liquid", "hemodynamics": "Wet Pellet", "summary": "Washed out at once."},
+            {"name": "Finger Press", "badge": "Matrix", "hemodynamics": "Until Initial Set", "summary": "Keeps the filling dry."},
+            {"name": "After Care", "badge": "Half an Hour", "hemodynamics": "No Biting", "summary": "Jelly or varnish on top."},
+            {"name": "Life", "badge": "2 Years", "hemodynamics": "Average", "summary": "Depends on caries activity."},
+            {"name": "Limit", "badge": "One Surface", "hemodynamics": "Small and Medium", "summary": "Multisurface evidence conflicts."}
+        ]
+    },
     "resto_ch46_concept_principles": {
         "title": "Principle Explorer (TPD p566-567)",
         "types": [
@@ -1422,6 +1442,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch47_finger",
+        "title": "Finger on a Molar",
+        "clue": "A gloved finger smeared with jelly presses over a molar in a school camp; no handpiece is in sight.",
+        "diagnosis": "Press finger step of atraumatic restorative treatment.",
+        "viva_pearl": "The gloved finger acts as the matrix until the initial set (TPD p575; TOP p315)."
+    },
+    {
+        "id": "spot_ch47_hatchet",
+        "title": "Hand Instrument at a Cavity Mouth",
+        "clue": "A bladed hand instrument is turned at a small opening in enamel before an excavator is used.",
+        "diagnosis": "Dental hatchet widening the entrance in ART.",
+        "viva_pearl": "It also slices away thin unsupported carious enamel (TPD p574)."
+    },
+    {
         "id": "spot_ch46_tunnel",
         "title": "Small Occlusal Hole, Ridge Intact",
         "clue": "A small triangular opening lies in the fossa beside an unbroken marginal ridge; it leads towards the proximal surface.",
@@ -1935,6 +1969,15 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch47_art_itr",
+        "title": "ART versus ITR (AAPD Restorative p5)",
+        "table": [
+            ["Goal", "ART: definitive", "ITR: interim"],
+            ["For", "ART: little access to care", "ITR: very young, uncooperative, special needs"],
+            ["Technique", "ART: hand instruments, glass ionomer", "ITR: similar"]
+        ]
+    },
     {
         "id": "comp_ch46_designs",
         "title": "Tunnel versus Slot (TPD p569; TOP p318-320)",
