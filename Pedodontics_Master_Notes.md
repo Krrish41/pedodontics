@@ -288,152 +288,155 @@
 283. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
 284. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
 285. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-286. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
-287. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
-288. [Gingivitis in Children: Stages and Types](#ging_ch58_stages_types) - *Gingiva and Periodontium*
-289. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
-290. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
-291. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
-292. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
-293. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
-294. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
-295. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
-296. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
-297. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
-298. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
-299. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
-300. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
-301. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
-302. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
-303. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
-304. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
-305. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
-306. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
-307. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
-308. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
-309. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
-310. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-311. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-312. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-313. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-314. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-315. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-316. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-317. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
-318. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
-319. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
-320. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
-321. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
-322. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
-323. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-324. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-325. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-326. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-327. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
-328. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
-329. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
-330. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
-331. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
-332. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
-333. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
-334. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
-335. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
-336. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
-337. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
-338. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
-339. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
-340. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
-341. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
-342. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
-343. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
-344. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
-345. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
-346. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
-347. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
-348. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
-349. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
-350. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
-351. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
-352. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
-353. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
-354. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
-355. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
-356. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
-357. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
-358. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
-359. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
-360. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
-361. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
-362. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
-363. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
-364. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
-365. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
-366. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
-367. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
-368. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
-369. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
-370. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
-371. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
-372. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
-373. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
-374. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
-375. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
-376. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
-377. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
-378. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
-379. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
-380. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
-381. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
-382. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
-383. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
-384. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
-385. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
-386. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
-387. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
-388. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
-389. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
-390. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
-391. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
-392. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
-393. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
-394. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
-395. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
-396. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
-397. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
-398. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
-399. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
-400. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
-401. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
-402. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
-403. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
-404. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
-405. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
-406. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
-407. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
-408. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
-409. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
-410. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
-411. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
-412. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
-413. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
-414. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
-415. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
-416. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
-417. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
-418. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
-419. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
-420. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
-421. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
-422. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
-423. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
-424. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
-425. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
-426. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
-427. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
-428. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
-429. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
-430. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
-431. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+286. [Revascularization and Pulp Regeneration: Concepts, Stem Cells, Scaffolds and Growth Factors](#pulp_ch83_concepts_triad) - *Pulp Therapy*
+287. [Revascularization: Case Selection, Two-Appointment Protocol and Follow-up](#pulp_ch83_clinical_protocol) - *Pulp Therapy*
+288. [Revascularization: Histology of the New Tissue, Problems, Merits and Limitations](#pulp_ch83_outcomes_problems) - *Pulp Therapy*
+289. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
+290. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
+291. [Gingivitis in Children: Stages and Types](#ging_ch58_stages_types) - *Gingiva and Periodontium*
+292. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
+293. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
+294. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
+295. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
+296. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
+297. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
+298. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
+299. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
+300. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
+301. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
+302. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
+303. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
+304. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
+305. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
+306. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
+307. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
+308. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
+309. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
+310. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
+311. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
+312. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
+313. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+314. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+315. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+316. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+317. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+318. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+319. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+320. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
+321. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
+322. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
+323. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
+324. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
+325. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
+326. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+327. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+328. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+329. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+330. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
+331. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
+332. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
+333. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
+334. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
+335. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
+336. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
+337. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
+338. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
+339. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
+340. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
+341. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
+342. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
+343. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
+344. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
+345. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
+346. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
+347. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
+348. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
+349. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
+350. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
+351. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
+352. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
+353. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
+354. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
+355. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
+356. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
+357. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
+358. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
+359. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
+360. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
+361. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
+362. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
+363. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
+364. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
+365. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
+366. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
+367. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
+368. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
+369. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
+370. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
+371. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
+372. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
+373. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
+374. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
+375. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
+376. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
+377. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
+378. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
+379. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
+380. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
+381. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
+382. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
+383. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
+384. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
+385. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
+386. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
+387. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
+388. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
+389. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
+390. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
+391. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
+392. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
+393. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
+394. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
+395. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
+396. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
+397. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
+398. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
+399. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
+400. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
+401. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
+402. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
+403. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
+404. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
+405. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
+406. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
+407. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
+408. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
+409. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
+410. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
+411. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
+412. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
+413. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
+414. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
+415. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
+416. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
+417. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
+418. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
+419. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
+420. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
+421. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
+422. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
+423. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
+424. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
+425. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
+426. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
+427. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
+428. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
+429. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
+430. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
+431. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
+432. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
+433. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
+434. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -51040,6 +51043,636 @@ Draw the **file choice** (SX, S1, S2, F), the **steps** and a **ribbon canal wit
 
 ---
 
+<a id='pulp_ch83_concepts_triad'></a>
+## Revascularization and Pulp Regeneration: Concepts, Stem Cells, Scaffolds and Growth Factors
+**Category:** Pulp Therapy | **Standard:** Long Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Pulp revascularization: reintroduction of vascularity in the root canal system (TPD4 Reference, p1040).
+- Revitalization is the term suggested by Lenzi and Trope, as the vital tissue formed is nonspecific (TPD4 p1040).
+- Works in immature teeth: the open apex lets vital pulp cells survive in spite of periapical infection (TPD4 p1040).
+- Three goals of Banchs and Trope: disinfect, give a scaffold, seal against bacteria (TPD4 p1041).
+- Triad of tissue regeneration: stem cells, scaffolds, growth factors (TPD4 p1041-1042).
+- SCAP are the key cells; canal blood has 400 to 600 times more mesenchymal stem cell markers than systemic blood (TPD4 p1041).
+- PRP is first generation, over 1 million platelets per mL, 5 times normal; PRF is second generation, without anticoagulant (TPD4 p1041-1042).
+- History: Nygaard-Ostby 1960s, Iwaya 2001, Trope 2007 (TPD4 p1041).
+
+> [!TIP]
+> **Clinical Pearl:** Do not remove vital apical tissue from an immature tooth with a periapical lesion: those surviving cells are the target of the whole procedure (TPD4 p1040).
+
+> [!NOTE]
+> **Layman's Intuition — Replanting a Garden:**
+> Seeds are the stem cells, soil is the scaffold, fertilizer is the growth factor. Miss any one and nothing grows.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define pulp revascularization. Discuss its rationale and the biological concept of regenerative endodontics.
+* **Short Notes (5 Marks each):** (a) What are the triads of tissue regeneration (*TPD4 questionnaire, p1048*)? (b) Difference between pulp regeneration and revascularization (*TPD4 questionnaire, p1048*); (c) Scaffolds in regenerative endodontics; (d) Platelet-rich fibrin.
+* **Brief Answers (2 Marks each):** (1) Revitalization; (2) SCAP; (3) Ideal properties of a scaffold; (4) Chitosan; (5) Three goals of Banchs and Trope.
+
+
+#### 2. Definitions and Terms
+
+*(TPD4 Reference, p1040)*
+
+* **Dental regeneration:** "the process by which specialized dental tissues are replaced by the recruitment, proliferation, migration, and differentiation of dental stem cells."
+* **Pulp revascularization:** "in the simplest terms may be defined as reintroduction of vascularity in the root canal system."
+* **Revitalization** (Lenzi and Trope): suggested as more appropriate, because it describes the **nonspecific vital tissue** that forms in the root canal.
+* **REP:** regenerative endodontic procedure. The chapter uses it as a synonym of revascularization and warns that this may confuse readers.
+
+| Point | Regeneration | Revascularization |
+| :--- | :--- | :--- |
+| **Aim** | Specialized dental tissue is replaced | Blood supply returns to the canal |
+| **By** | Dental stem cells: recruitment, proliferation, migration, differentiation | Blood clot or other scaffold, after disinfection |
+| **Tissue formed** | Pulp-dentin complex | Nonspecific vital tissue; case reports do not prove pulp *(p1046)* |
+
+
+#### 3. Rationale
+
+*(TPD4 Reference, p1040)*
+
+| Mature tooth | Immature tooth |
+| :--- | :--- |
+| Pulp is **completely necrosed** before infection reaches the periapical tissues | **Open apex:** large communication between pulp and apical tissues |
+| No vital cells left | **Potential vital pulp cells remain** even when infection has reached the periapex |
+
+1. These surviving cells are the **primary targets** of all revascularization procedures.
+2. **Abundant vascular supply** plus successful disinfection lets the stem cells proliferate and recreate tissue in the pulp space.
+3. **Asepsis** with effective medicaments is therefore critical to revascularization, or **maturogenesis**.
+4. The **necrotic uninfected pulp** may act as a scaffold for ingrowth of tissue from the periapical area.
+5. **Autologous platelet-rich plasma** is gaining ground as a scaffold.
+
+
+#### 4. History
+
+*(TPD4 Reference, p1041)*
+
+| Year | Worker | Contribution |
+| :--- | :--- | :--- |
+| **1960s** | **Nygaard-Ostby** and colleagues | Pioneered regenerative procedures |
+| **1971** | Nygaard-Ostby and Hjortdal | Role of the **blood clot** in healing |
+| (2000 in the reference list) | **Yanpiset and Trope** | Revascularization in **replanted immature dog teeth** |
+| **2001** | **Iwaya** and colleagues | Revascularization of an immature permanent tooth; renewed the interest |
+| **2007** | **Trope** | Necrotic infected immature **maxillary central incisor**, by stimulating a blood clot from the periapical tissues |
+
+* From the 2007 case the authors predicted that revascularization could replace **apexification** with calcium hydroxide or MTA, if proven in controlled research models.
+
+
+#### 5. Goals: Banchs and Trope
+
+*(TPD4 Reference, p1041)*
+
+Three goals of a regenerative endodontic procedure in an immature tooth:
+
+1. **Elimination of bacteria** by effective canal disinfection.
+2. **Creation of a scaffold** for the ingrowth of new tissue.
+3. **Prevention of reinfection** with a **bacteria-tight seal**.
+
+
+#### 6. Triad, Part 1: Stem Cells
+
+*(TPD4 Reference, p1041)*
+
+| Abbreviation | Source |
+| :--- | :--- |
+| **SCAP** | Stem cells from the **apical papilla**: special attention in revascularization |
+| **DFPC** | Dental follicle precursor cells |
+| **DPSC** | Dental pulp stem cells |
+| **PDLSC** | Periodontal ligament stem cells |
+| **SHED** | Stem cells from human exfoliated deciduous teeth |
+| **Induced blood clot** | Over instrumentation of the canal brings stem cells |
+
+* Blood collected from the canal has **400 to 600 times** more mesenchymal stem cell markers than systemic blood.
+
+
+#### 7. Triad, Part 2: Scaffolds
+
+*(TPD4 Reference, p1041)*
+
+* **Purpose:** a three-dimensional structure in which stem cells proliferate and differentiate. It should promote cell-biomaterial interaction, cell adhesion and extracellular matrix deposition, and let gases, nutrients and regulatory factors through.
+
+### Ideal Properties
+
+1. High **porosity** and adequate **pore size**, for cell seeding and diffusion.
+2. Effective **transport** of nutrients, oxygen and waste.
+3. **Biodegradable**, at a rate that coincides with tissue formation, and **biocompatible**.
+4. Adequate **physical and mechanical strength**.
+
+### Classification
+
+| Biological / natural | Synthetic / artificial |
+| :--- | :--- |
+| Blood clot | **Polymers:** polylactic acid, polyglycolic acid |
+| Platelet-rich plasma (PRP) | **Bioceramics:** calcium phosphate, bioactive glass, glass ceramics |
+| Platelet-rich fibrin (PRF) | |
+| Collagen | |
+| Chitosan | |
+| Glycosaminoglycans | |
+| Demineralized dentin matrix | |
+
+
+#### 8. Each Scaffold: Merits and Demerits
+
+*(TPD4 Reference, p1041-1042)*
+
+| Scaffold | What it is | Merits | Demerits |
+| :--- | :--- | :--- | :--- |
+| **Blood clot** | Used in most REPs | Simple; has cytokines and growth factors | Low concentration of factors; promotes **healing rather than regeneration** |
+| **PRP** | **First generation** platelet aggregate; over **1 million/mL**, 5 times normal | Rich in PDGF, TGF-beta, IGF, VEGF, EGF, released from **alpha granules**; easy to prepare | Blood must be drawn, reagents needed; fewer cytokines and slower healing than PRF; costlier than a clot |
+| **PRF** | **Choukroun's PRF**, **second generation**; blood centrifuged at once **without anticoagulant**, clots on touching the glass tube | 3D structure; PDGF, TGF-beta 1, IGF and cytokines; healing and **angiogenesis**. "Ideal biomaterial for pulp-dentine regeneration" | None stated |
+| **Collagen** | Extracellular matrix protein, gives tensile strength; gel, sponge, sheet | Biocompatible, biodegradable, high **alkaline phosphatase** activity, easy placement of cells and factors, replaced by natural tissue; simulates dentin matrix | **Rapid degradation and contraction** |
+| **Chitosan** | Deacetylated **chitin** (crustacean exoskeleton, some fungal cell walls) | Porous, biocompatible, biodegradable, high alkaline phosphatase, **antibacterial**, hydrophilic, moldable | **Weak**; inconsistent with inoculated cells; possible toxicity after chemical modification |
+| **Hyaluronic acid** | A **glycosaminoglycan** of the matrix; injectable or sponge | Bioactive; osteogenesis, chondrogenesis, odontogenesis; nonimmunogenic, wound healing, nonthrombogenic | High **water solubility** loses structure: use **cross-linked** HA |
+| **Demineralized dentin matrix** | Collagenous and noncollagenous proteins | Nonimmunogenic, biocompatible; odontogenesis and osteogenesis | **Time consuming** to obtain |
+| **Polymers** | PLA, PLLA, PGA, PCL (polyepsiloncaprolactone) | Biocompatible; degrade by simple **hydrolysis**; rate, porosity, microstructure and stiffness can be controlled | **Acute inflammatory** reactions |
+| **Bioceramics** | Calcium phosphates (beta-TCP or HA), bioactive glasses, glass ceramics; Ca-P most common | Favorable 3D scaffold for human dental pulp stem cells; odontogenic differentiation | No organic phase, **slow** degradation, brittle, difficult to fabricate |
+
+**Print point:** "HA" is hyaluronic acid under glycosaminoglycans but stands beside beta-TCP under bioceramics, where hydroxyapatite is meant *(extra)*.
+
+
+#### 9. Triad, Part 3: Growth Factors
+
+*(TPD4 Reference, p1042)*
+
+* **Role:** regulate transplanted or endogenous cells of the pulp-dentin complex, by influencing **migration, proliferation and differentiation**. They are polypeptides or proteins.
+
+| Factor | Full name |
+| :--- | :--- |
+| **PDGF** | Platelet-derived growth factor |
+| **TGF** | Transforming growth factor |
+| **BMP** | Bone morphogenic proteins |
+| **VEGF** | Vascular endothelial growth factor: potent angiogenic factor that aids revascularization *(p1044)* |
+| **FGF** | Fibroblast growth factor |
+| **IGF** | Insulin-like growth factor |
+
+* **From dentin:** EDTA conditions dentin to release factors such as **TGF-beta** *(p1043)*.
+
+
+#### 10. High-Yield Viva Pearls & Rapid Review
+
+* **Triad:** cells, scaffold, signals *(TPD4 p1041-1042)*.
+* **Goals are not the triad:** disinfect, scaffold, seal *(TPD4 p1041)*.
+* **Catch question:** PRP or PRF, which needs no anticoagulant? **PRF** *(TPD4 p1042)*.
+* **Catch question:** does a blood clot regenerate pulp? It is considered to promote **healing** *(TPD4 p1041)*.
+
+
+#### 11. Must-Draw Diagram: The Triad in an Open Apex
+
+Draw an **immature root** with SCAP at the open apex, a scaffold in the canal and the seal above; beside it a **triangle** of stem cells, scaffold and growth factors. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### PRP versus PRF (TPD4 p1041-1042)
+
+| Feature | PRP | PRF |
+| --- | --- | --- |
+| Generation | First | Second (Choukroun) |
+| Additives | Reagents needed | No anticoagulant |
+| Cytokines | Fewer | More |
+| Healing | Slower | Faster |
+| Structure | Plasma concentrate | 3D structure |
+| Platelets | Over 1 million/mL, 5 times normal | Not stated |
+
+
+##### Natural versus Synthetic Scaffolds (TPD4 p1041-1042)
+
+| Feature | Natural | Synthetic |
+| --- | --- | --- |
+| Examples | Clot, PRP, PRF, collagen, chitosan, HA, dentin matrix | PLA, PLLA, PGA, PCL, calcium phosphates, bioactive glass |
+| Growth factors | Present in clot, PRP, PRF | None mentioned |
+| Control of properties | Limited | Polymers: rate, porosity, stiffness |
+| Typical problem | Fast breakdown, weak structure | Inflammation (polymers), brittleness (ceramics) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Immature root with open apex, SCAP, scaffold and coronal seal, beside the triangle of stem cells, scaffolds and growth factors.
+
+
+### High-Yield Viva Voce Pearls
+- Define pulp revascularization. (Answer: Reintroduction of vascularity in the root canal system [TPD4 p1040].)
+- Define dental regeneration. (Answer: Replacement of specialized dental tissues by recruitment, proliferation, migration and differentiation of dental stem cells [TPD4 p1040].)
+- Who suggested the term revitalization, and why? (Answer: Lenzi and Trope; the tissue formed is nonspecific vital tissue [TPD4 p1040].)
+- Why does it work in immature teeth? (Answer: Open apex keeps potential vital pulp cells alive [TPD4 p1040].)
+- Three goals of Banchs and Trope? (Answer: Disinfection, scaffold, bacteria-tight seal [TPD4 p1041].)
+- Name the triad. (Answer: Stem cells, scaffolds, growth factors [TPD4 p1041-1042].)
+- What is SCAP? (Answer: Stem cells from the apical papilla [TPD4 p1041].)
+- What is SHED? (Answer: Stem cells from human exfoliated deciduous teeth [TPD4 p1041].)
+- Stem cell markers in canal blood? (Answer: 400-600 times more than systemic blood [TPD4 p1041].)
+- Four ideal properties of a scaffold? (Answer: Porosity, transport, biodegradability with biocompatibility, strength [TPD4 p1041].)
+- Platelet concentration of PRP? (Answer: Over 1 million/mL, 5 times normal [TPD4 p1041].)
+- Which granules release the growth factors? (Answer: Alpha granules of platelets [TPD4 p1041].)
+- Whose name is given to PRF? (Answer: Choukroun [TPD4 p1041].)
+- Source of chitosan? (Answer: Deacetylated chitin of crustaceans and some fungi [TPD4 p1042].)
+- Main drawback of collagen? (Answer: Rapid degradation and contraction [TPD4 p1042].)
+- How is the solubility of hyaluronic acid overcome? (Answer: Cross-linking [TPD4 p1042].)
+- How do the polymers degrade? (Answer: Simple hydrolysis [TPD4 p1042].)
+- Who renewed the interest in 2001? (Answer: Iwaya and colleagues [TPD4 p1041].)
+- Three functions of growth factors? (Answer: Cell migration, proliferation, differentiation [TPD4 p1042].)
+
+
+---
+
+<a id='pulp_ch83_clinical_protocol'></a>
+## Revascularization: Case Selection, Two-Appointment Protocol and Follow-up
+**Category:** Pulp Therapy | **Standard:** Long Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- AAE case selection: necrotic pulp, immature apex, pulp space not needed for a post and core (TPD4 Reference, p1042).
+- First visit: 20 mL NaOCl, gently, at 2.5 to 3 percent; 5.25 to 6 percent seems harmful to stem cells (TPD4 p1043).
+- 3 MIX paste: ciprofloxacin, metronidazole, minocycline 1:1:1 by volume, in macrogol and propylene glycol, below the CEJ (TPD4 p1043).
+- Seal with 3 to 4 mm of Cavit and recall in 2 to 4 weeks, ideally 21 days (TPD4 p1043).
+- Second visit: 3 percent mepivacaine without vasoconstrictor, then 20 mL EDTA (TPD4 p1043).
+- Evoke bleeding to just below the CEJ and wait 15 minutes for the clot (TPD4 p1043).
+- Seal with 3 to 4 mm of MTA, then reinforced glass ionomer or composite (TPD4 p1044).
+- Healing 3 to 21 months, mean 8; root development 10 to 29 months, mean 16 (TPD4 p1044).
+
+> [!TIP]
+> **Clinical Pearl:** Use plain 3 percent mepivacaine at the second visit: epinephrine stops the very bleeding you are trying to start (TPD4 p1043).
+
+> [!NOTE]
+> **Layman's Intuition — Clean the Pot, Add Soil, Close the Lid:**
+> First kill the weeds, wait three weeks, then let fresh soil in and close the greenhouse so that no weed returns.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** What is the procedure for revascularization and what are its limitations (*TPD4 questionnaire, p1048*)?
+* **Short Notes (5 Marks each):** (a) Triple antibiotic paste; (b) Case selection for regenerative endodontics; (c) Follow-up after revascularization; (d) Autologous fibrin matrix.
+* **Brief Answers (2 Marks each):** (1) Why is epinephrine avoided?; (2) Role of EDTA; (3) Concentration of NaOCl and why; (4) Material for the coronal seal; (5) Why is instrumentation of the walls avoided?
+
+
+#### 2. Case Selection and Consent
+
+*(TPD4 Reference, p1042-1043, after the American Association of Endodontists, AAE)*
+
+* The considerations are "one possible source of information": **no standardized protocol** exists yet.
+* **Candidate:** any tooth with a **necrotic pulp** and an **immature apex**, provided the pulp space is **not needed for a post and core** and final restoration.
+* **Compliance** matters, because follow-up is frequent.
+
+### Informed Consent
+
+1. Treatment takes **two or more appointments**.
+2. **Frequent follow-up** is needed.
+3. **Antimicrobials** are used: ask about allergies and sensitivities.
+
+### Points to Weigh First (Garcia-Godoy and Murray, p1045)
+
+Necrosis or infection; periodontal status; periapical lesions; stage of root development; vitality status; the patient's age and health status.
+
+
+#### 3. Prognostic Factors
+
+*(TPD4 Reference, p1045, p1048)*
+
+| Factor | Why it matters |
+| :--- | :--- |
+| **Young age:** most cases were 6 to 18 years | Stem cell population and regenerative potential |
+| **Open apex:** foramen over **1 mm** shows better results | Better access to pluripotent cells of the apical papilla *(p1048)* |
+| **Short, open root** | Conducive to tissue ingrowth; more SCAP |
+| **Size of the apical opening** (Kling, avulsed immature teeth) | Affects success of revascularization |
+| **No instrumentation of the walls** | Disinfection is chemical; the noninfected necrotic pulp and the clot act as a lattice for progenitor cells |
+| **Vital tissue at the apex** | Outcome may differ from teeth in which the pulp is lost |
+| **Blood clot or protein scaffold** | Present in most reported cases |
+
+
+#### 4. First Appointment: Access and Disinfection
+
+*(TPD4 Reference, p1043)*
+
+1. **Rubber dam**, then access.
+2. **Irrigate** copiously and gently with **20 mL NaOCl**, using a system that limits extrusion: a needle with a **closed end and side vents**, or **EndoVac**.
+3. Use a **lower concentration, 2.5 to 3 percent**. Higher ones, **5.25 to 6 percent**, seem harmful for stem cells.
+4. **Dry** with sterile paper points.
+5. Place **antibiotic paste below the cementoenamel junction** by lentulo spiral or syringe.
+6. **Seal** with **3 to 4 mm of Cavit**, followed by immediate restorative material, glass ionomer or another temporary.
+7. **Recall after 2 to 4 weeks**.
+
+**Print point:** the text prints the drying and paste step both before and after isolation and irrigation; the working order is given here.
+
+
+#### 5. The Antibiotic Paste
+
+*(TPD4 Reference, p1043, p1046)*
+
+* **3 MIX, or triple antibiotic paste** (Hoshino): effective in vitro and in vivo.
+
+| Item | Detail |
+| :--- | :--- |
+| **Drugs** | **Ciprofloxacin, metronidazole, minocycline** |
+| **Ratio** | **1:1:1 by volume** |
+| **Preparation** | Pills crushed with mortar and pestle |
+| **Carrier** | **Macrogol ointment and propylene glycol**, to a slurry |
+| **Fresh** | Prepared fresh for each case *(p1048)* |
+| **Problem** | **Minocycline stains dentin** |
+| **Alternative** | Leave minocycline out (**2 MIX**, double antibiotic paste) or exchange it with **cefaclor** |
+
+* **Other substitutes for minocycline** (Hoshino, p1046): amoxicillin, cefaclor, cefroxadine, fosfomycin, rokitamycin. With metronidazole and ciprofloxacin, each was just as effective.
+* **Do not confuse:** the AAPD mix for lesion sterilization in primary teeth uses **clindamycin** instead of minocycline *(AAPD Guideline, p4; see the Chapter 55 topic)*.
+
+
+#### 6. Second Appointment: Stimulate, Scaffold and Seal
+
+*(TPD4 Reference, p1043-1044)*
+
+**Timing:** 2 to 4 weeks, ideally **21 days**.
+
+1. **Assess.** In necrosis with chronic apical abscess, **absence of a sinus tract** often predicts effective disinfection. If infection persists, give more time or another antimicrobial.
+2. **Anesthetize** with **3 percent mepivacaine without vasoconstrictor**. Epinephrine reduces blood flow.
+3. **Rubber dam**: strict asepsis.
+4. **Irrigate** gently with **20 mL EDTA**: removes smear layer, exposes tubules, conditions dentin to release **TGF-beta**.
+5. Then **normal saline or Hanks balanced salt solution**, by a similar closed-end needle.
+6. **Dry** with sterile paper points.
+7. **Evoke bleeding** by **overinstrumenting** with an endofile or endo-explorer. This raises undifferentiated mesenchymal stem cell markers in the canal. Tip: a small **bend** in the file, dipped in **EDTA** (an anticoagulant).
+8. **Clot** to **just below the CEJ**: wait **15 minutes** *(Fig 83.1)*.
+9. **Seal** with **3 to 4 mm of MTA**, then reinforced glass ionomer or composite. "Composite cannot be directly placed on MTA."
+10. **Esthetic zone:** white MTA stains dentin, so use another barrier, for example **glass ionomer**.
+
+
+#### 7. When No Blood Comes: Autologous Fibrin Matrix
+
+*(TPD4 Reference, p1043-1044)*
+
+* **Alternative:** draw blood and inject it into the canal. A clot is a network of fibrin, platelets, red cells and white cells.
+* **Autologous fibrin matrix (AFM):** level of the clot is **controlled**, whether or not bleeding can be evoked; easy to collect; 3D scaffold; concentrated TGF-beta 1 and VEGF.
+* **Torabinejad and Turman:** no bleeding was evoked, but injected **PRP** was thought to attract stem cells into the canal.
+
+### Modified Protocol with AFM or PRP (Figs 83.2A to I)
+
+1. Necrosis with chronic apical abscess, lateral incisor with **dens invaginatus**, sinus tract present.
+2. **2 MIX** paste in macrogol and propylene glycol for the esthetic area.
+3. Sinus tract and coronal staining absent.
+4. **AFM or PRP** in the canal.
+5. **Collatape** over the PRP.
+6. **Resin modified glass ionomer** over the Collatape; enamel beveled.
+7. Etched, and restored with **composite**.
+
+
+#### 8. Follow-up
+
+*(TPD4 Reference, p1044-1045, p1047)*
+
+| Sign (Chueh and Huang) | Range | Mean |
+| :--- | :--- | :--- |
+| **Bony healing** on radiograph | 3 to 21 months | **8 months** |
+| **Root development** on radiograph | 10 to 29 months | **16 months** |
+
+* Both should occur **within 2 years**. Tell the parents that success is judged after a long period.
+* **Failure:** pain, soft tissue swelling, sinus tract, increasing radiolucency, no root development, root resorption.
+* **Then consider:** artificial apical barrier with **MTA** or other apexification, nonsurgical root canal treatment, or extraction.
+
+
+#### 9. Special Situations
+
+*(TPD4 Reference, p1045-1046, p1048)*
+
+* **Replanted avulsed teeth** show a greater likelihood of revascularization.
+* **Closed apex:** may require instrumentation of the apex to about **1 to 2 mm** diameter to let blood in.
+* **Younger adults** generally heal better.
+* **Multirooted teeth** can also be treated successfully.
+* **Thermal test:** case reports show continued root formation and return of a positive response, though it is not clear that the tissue is pulp.
+
+
+#### 10. High-Yield Viva Pearls & Rapid Review
+
+* **20 and 20:** 20 mL NaOCl at visit one, 20 mL EDTA at visit two *(TPD4 p1043)*.
+* **3 to 4 mm** twice: Cavit at visit one, MTA at visit two *(TPD4 p1043-1044)*.
+* **8 and 16:** months to bone healing and root growth *(TPD4 p1044)*.
+* **Catch question:** which step of root canal treatment is left out? **Instrumentation of the walls** *(TPD4 p1045)*.
+* **Catch question:** where does the paste stop? **Below the CEJ** *(TPD4 p1043)*.
+
+
+#### 11. Must-Draw Diagram: Two Visits
+
+Draw **four immature roots** in a row: irrigation, antibiotic paste under Cavit, blood clot below the CEJ, and MTA with the final restoration and grown root. Write the **volumes, times and thicknesses**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### First versus Second Appointment (TPD4 p1043-1044)
+
+| Feature | First | Second |
+| --- | --- | --- |
+| Aim | Disinfect | Stimulate, scaffold, seal |
+| Irrigant | 20 mL NaOCl, 2.5-3 percent | 20 mL EDTA, then saline or Hanks solution |
+| In the canal | Antibiotic paste below CEJ | Blood clot or AFM just below CEJ |
+| Seal | 3-4 mm Cavit and temporary | 3-4 mm MTA and final restoration |
+| Next step | 2-4 weeks, ideally 21 days | Follow for 2 years |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four immature roots: irrigation with NaOCl, antibiotic paste below CEJ under 3-4 mm Cavit, blood clot below CEJ, 3-4 mm MTA with restoration and continued root growth.
+
+
+### High-Yield Viva Voce Pearls
+- AAE criteria for case selection? (Answer: Necrotic pulp, immature apex, no need for a post and core [TPD4 p1042].)
+- Volume of NaOCl? (Answer: 20 mL, gentle [TPD4 p1043].)
+- Concentration and reason? (Answer: 2.5-3 percent; 5.25-6 percent seems harmful to stem cells [TPD4 p1043].)
+- Which needle? (Answer: Closed end with side vents, or EndoVac [TPD4 p1043].)
+- Composition of 3 MIX? (Answer: Ciprofloxacin, metronidazole, minocycline 1:1:1 [TPD4 p1043].)
+- Its carrier? (Answer: Macrogol ointment and propylene glycol [TPD4 p1043].)
+- Which drug stains? (Answer: Minocycline [TPD4 p1043].)
+- Its replacement? (Answer: Cefaclor, or leave it out [TPD4 p1043].)
+- Up to what level is the paste placed? (Answer: Below the CEJ [TPD4 p1043].)
+- Temporary seal? (Answer: 3-4 mm Cavit with a restorative over it [TPD4 p1043].)
+- Ideal interval? (Answer: 21 days [TPD4 p1043].)
+- Anesthetic at the second visit? (Answer: 3 percent mepivacaine without vasoconstrictor [TPD4 p1043].)
+- Three actions of EDTA? (Answer: Removes smear layer, exposes tubules, releases growth factors [TPD4 p1043].)
+- How is bleeding evoked? (Answer: Overinstrumentation with a bent file [TPD4 p1043].)
+- Waiting time for the clot? (Answer: 15 minutes [TPD4 p1043].)
+- Thickness of MTA? (Answer: 3-4 mm [TPD4 p1044].)
+- Mean time to bone healing? (Answer: 8 months [TPD4 p1044].)
+- Mean time to root development? (Answer: 16 months [TPD4 p1044].)
+- Better results with a foramen wider than? (Answer: 1 mm [TPD4 p1048].)
+- Age of most reported patients? (Answer: 6-18 years [TPD4 p1045].)
+
+
+---
+
+<a id='pulp_ch83_outcomes_problems'></a>
+## Revascularization: Histology of the New Tissue, Problems, Merits and Limitations
+**Category:** Pulp Therapy | **Standard:** Long Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Four healing outcomes of Andreasen and Bakland: canal obliteration; cementum and PDL; cementum, PDL and bone; bone and marrow (TPD4 Reference, p1046).
+- Their review: over 1,200 traumatized teeth and 370 autotransplanted premolars (TPD4 p1046).
+- Radiographic root growth does not prove pulp regeneration (TPD4 p1046).
+- Torabinejad 2014: pulp-like tissue with PRP in a human tooth, no bone (TPD4 p1046).
+- Five problems: discoloration, no bleeding, MTA collapse, allergy, failure of healing (TPD4 p1046-1047).
+- MTA sets in over 2.5 hours, ideal seal at 48 hours; a collagen matrix over the clot supports it (TPD4 p1047).
+- Merit: lateral walls are reinforced with dentin and hard tissue (TPD4 p1047).
+- Not for teeth that will need a post and core (TPD4 p1048).
+
+> [!TIP]
+> **Clinical Pearl:** If MTA keeps sinking into the clot, lay a collagen matrix over the clot first and pack the MTA against it (TPD4 p1047).
+
+> [!NOTE]
+> **Layman's Intuition — Grass, Not Always Roses:**
+> The empty bed turns green, but it may be grass instead of the roses you lost. Alive, useful, yet not the same plant.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the problems, merits and limitations of revascularization of immature necrotic teeth.
+* **Short Notes (5 Marks each):** (a) Histology of the regenerated tissue; (b) Discoloration after revascularization and its prevention; (c) Limitations of revascularization (*TPD4 questionnaire, p1048*).
+* **Brief Answers (2 Marks each):** (1) Collapse of MTA; (2) Root Canal Projector; (3) Four healing outcomes; (4) Two merits; (5) Goals of apexogenesis by Webber.
+
+
+#### 2. Histology of the Regenerated Tissue
+
+*(TPD4 Reference, p1046)*
+
+* Continued root development in case reports is encouraging but **not sufficient to demonstrate regeneration of pulp**.
+
+### Four Types of Healing (Andreasen and Bakland)
+
+Based on more than **1,200 traumatized teeth** and **370 autotransplanted premolars**:
+
+1. **Revascularization** of the pulp with accelerated dentin formation, leading to **pulp canal obliteration (PCO)**.
+2. Ingrowth of **cementum and periodontal ligament**.
+3. Ingrowth of **cementum, PDL and bone**.
+4. Ingrowth of **bone and bone marrow**.
+
+### Evidence
+
+| Study | Material | Finding |
+| :--- | :--- | :--- |
+| **Wang** | Immature necrotic teeth of **dogs** | Intracanal cementum, apical cementum, some bone or bone-like tissue, PDL-like tissue: closer to **extracanal tissue** than pulp |
+| **Huang** | Human tooth fragments, 6 to 7 mm, with dental stem cells on a **PLG scaffold**, under the skin of **immunodeficient mice**, 3 to 4 months | Well-vascularized soft tissue, and a continuous **dentin-like** layer lined by odontoblast-like cells |
+| **Torabinejad, 2014** | Tissue removed from a **young patient** treated with **PRP** | Vital **pulp-like** connective tissue, no bone, very few inflammatory cells |
+
+* There is a **lack of histologic data on human teeth**, so the tissue in the canal cannot be named with certainty.
+
+
+#### 3. Problem 1: Discoloration
+
+*(TPD4 Reference, p1046-1047)*
+
+* **Cause:** **minocycline** above the CEJ gives a **bluish** stain. It occurred even when care was taken to keep the paste below the CEJ.
+
+| Prevention | Worker |
+| :--- | :--- |
+| Replace minocycline with **cefaclor**, a second generation cephalosporin (or amoxicillin, cefroxadine, fosfomycin, rokitamycin) | Hoshino |
+| Seal chamber tubules with **bonded composite resin** | Reynolds |
+| **Dentin bonding** adhesive on the canal walls before the paste | Jong-Hyun |
+| **Root Canal Projector:** place in the access, seal the coronal dentin with composite, remove it, then place the paste | Cited to Law |
+
+* **Treatment:** intracoronal **bleaching with sodium perborate**.
+
+
+#### 4. Problems 2 to 5
+
+*(TPD4 Reference, p1047)*
+
+| Problem | Cause or sign | Answer |
+| :--- | :--- | :--- |
+| **2. No significant bleeding** | **Epinephrine** in the anesthetic. Without a clot stem cells cannot migrate | Anesthetic **without vasoconstrictor**; overinstrument with a slightly bent file dipped in **17 percent EDTA** |
+| **3. Collapse of MTA** | MTA sets in **over 2.5 hours**, ideal seal at **48 hours**; the clot cannot hold it | **Collagen matrix** over the clot, MTA packed against it |
+| **4. Allergic reaction** | Reported after **topical** use of these antibiotics; none reported from root canals | Inform, and ask about related allergies |
+| **5. Failure of bone healing or ingrowth** | Persistent or enlarging radiolucency, no root development, root resorption, pain, swelling, sinus tract | Expect bone healing at about **8 months** and root growth at **16 months**; otherwise apexification, nonsurgical root canal treatment or extraction |
+
+**Print point:** the collagen matrix is printed "CoUaplug", probably **Collaplug**.
+
+
+#### 5. Merits
+
+*(TPD4 Reference, p1047)*
+
+1. **Technically simple**, with available instruments and medicaments; no expensive biotechnology.
+2. The patient's **own blood cells**: no immune rejection, no pathogen transmission.
+3. **Lateral walls are reinforced** with dentin and hard tissue. After apexification or apexogenesis, as printed, the walls stay thin, fragile and fracture prone.
+
+* **Caution:** the source of the regenerated tissue has not been identified.
+
+**Print point:** the text sets the merit against "apexification/apexogenesis"; by Webber's own goals *(p1048)* apexogenesis reinforces the walls, so the comparison fits **apexification**.
+
+
+#### 6. Limitations
+
+*(TPD4 Reference, p1048)*
+
+1. **Unpredictable cells:** concentration and composition of the cells trapped in the clot vary, more so in older patients. Tissue engineering needs an effective, known concentration.
+2. The **whole canal may calcify**.
+3. **Difficult in fully formed teeth:** the foramen must be enlarged, and cells in the **coronal part** may die or survive only in **hypoxic** conditions before angiogenesis.
+4. **Resistant bacterial strains** from long-term antimicrobials.
+5. **Allergy** to the intracanal medicament.
+6. **Necrosis** if the tissue is reinfected.
+7. **Minimal case reports** published to date.
+8. **Unsuitable** where a **post and core** will be needed *(Points to Remember)*.
+
+
+#### 7. Webber's Goals of Apexogenesis
+
+*(TPD4 Reference, p1048)*
+
+1. Sustain a viable **Hertwig's epithelial root sheath**: favorable **crown/root ratio**.
+2. Maintain **pulp vitality**: reinforce thin dentinal walls.
+3. Promote **root end closure**.
+4. Create a **dentinal bridge** at the site of pulpotomy.
+
+* Definition and technique of apexogenesis are in the Chapter 54 topic; apexification is in the Chapter 55 topic.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **2.5 and 48:** hours to set and to seal, MTA *(TPD4 p1047)*.
+* **Catch question:** the root has grown on the radiograph. Has pulp regenerated? **Not proven** *(TPD4 p1046)*.
+* **Catch question:** which animal gave cementum in the canal? **Dog** *(TPD4 p1046)*. Which model gave pulp-like tissue? **Mouse**, with human stem cells.
+* **Points to remember:** innovative and simple; an alternative to apexification; younger patients do better; minimum wall instrumentation; fresh paste for each case; also in multirooted teeth *(TPD4 p1048)*.
+
+
+#### 9. Must-Draw Diagram: Four Healing Outcomes
+
+Draw **four roots** showing canal obliteration, cementum with PDL, cementum with PDL and bone, and bone with marrow, using one color for each tissue. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Revascularization versus Apexification (TPD4 p1041, p1046-1048)
+
+| Feature | Revascularization | Apexification (Ca(OH)2 or MTA) |
+| --- | --- | --- |
+| Aim | New vital tissue in the canal | Hard tissue barrier at the apex |
+| Root length and walls | Can continue to grow and thicken | Thin, fragile, fracture prone |
+| Canal contents | Blood clot, AFM or PRP | Calcium hydroxide or MTA |
+| Later post and core | Not suitable | Possible |
+| Evidence | Mostly case reports | Traditional method |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four roots with the four healing outcomes of Andreasen and Bakland, and a five-item strip of problems with their solutions.
+
+
+### High-Yield Viva Voce Pearls
+- Name the four healing outcomes. (Answer: Pulp canal obliteration; cementum and PDL; cementum, PDL and bone; bone and marrow [TPD4 p1046].)
+- Who described them? (Answer: Andreasen and Bakland [TPD4 p1046].)
+- Does root growth prove pulp regeneration? (Answer: No [TPD4 p1046].)
+- Finding of Wang in dogs? (Answer: Cementum, bone-like and PDL-like tissue, closer to extracanal tissue [TPD4 p1046].)
+- Finding of Torabinejad in 2014? (Answer: Pulp-like tissue in a human tooth after PRP, no bone [TPD4 p1046].)
+- Cause of bluish discoloration? (Answer: Minocycline [TPD4 p1046].)
+- Three ways of preventing it? (Answer: Replace with cefaclor, seal dentin with bonding or composite, Root Canal Projector [TPD4 p1046].)
+- How is a stained crown treated? (Answer: Intracoronal bleaching with sodium perborate [TPD4 p1047].)
+- Why may bleeding fail? (Answer: Epinephrine in the anesthetic [TPD4 p1047].)
+- Concentration of EDTA used on the file? (Answer: 17 percent [TPD4 p1047].)
+- Setting time of MTA? (Answer: Over 2.5 hours [TPD4 p1047].)
+- When does MTA attain an ideal seal? (Answer: 48 hours [TPD4 p1047].)
+- How is MTA collapse prevented? (Answer: Collagen matrix over the clot [TPD4 p1047].)
+- Main merit over apexification? (Answer: Walls reinforced with dentin and hard tissue [TPD4 p1047].)
+- Why is there no rejection? (Answer: The patient's own blood cells are used [TPD4 p1047].)
+- Limitation in restorative planning? (Answer: Not suitable if a post and core is needed [TPD4 p1048].)
+- Why is it hard in mature teeth? (Answer: Foramen must be enlarged; coronal cells lack oxygen [TPD4 p1048].)
+- Who gave the goals of apexogenesis? (Answer: Webber [TPD4 p1048].)
+
+
+---
+
 <a id='ging_ch57_parts_landmarks'></a>
 ## Normal Gingiva in Children: Parts and Landmarks
 **Category:** Gingiva and Periodontium | **Standard:** Long Essay Model | **Reading Time:** 9 min read
@@ -77833,6 +78466,7 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - OHI-S (Greene and Vermillion 1964): 16, 11, 26, 36, 31, 46; good to 1.2, fair to 3.0. Plaque index Silness and Loe 1964; gingival index bleeds at 2; Russell 0, 1, 2, 4, 6, 8; CPITN codes 0-4 (TPD4 p1097-1101).
 - DMF: Klein, Palmer, Knutson 1938, 28 teeth; dmf: Gruebbel 1944; e of deft = extracted or indicated; PUFA = pulp, ulcer, fistula, abscess (TPD4 p1101-1104).
 - Zirconia crowns: EZPEDO 2006 (fitted 2008), Kids-e-Crown India 2017; reduce 1.5-2 mm occlusal, 0.5-1 mm chamfer, 1-2 mm subgingival feather edge; passive fit, finger pressure (TPD4 p1035-1039).
+- Revascularization: visit 1 NaOCl 20 mL 2.5-3%, 3 MIX below CEJ, Cavit 3-4 mm; 21 days; visit 2 plain mepivacaine 3%, EDTA 20 mL, clot 15 min, MTA 3-4 mm; bone 8 and root 16 months (TPD4 p1043-1044).
 
 > [!TIP]
 > **Clinical Pearl:** Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.
@@ -79429,6 +80063,21 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 | **Trimming** | Diamond bur, intermittent, water, then polish | TPD4 p1039 |
 
 
+#### 89. Master Matrix: Revascularization and Pulp Regeneration (Chapter 83)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Definition** | Reintroduction of vascularity in the root canal system | TPD4 p1040 |
+| **Goals** | Disinfect, scaffold, bacteria-tight seal (Banchs and Trope) | TPD4 p1041 |
+| **Triad** | Stem cells (SCAP), scaffolds, growth factors | TPD4 p1041-1042 |
+| **Case** | Necrotic pulp, immature apex, no post and core needed | TPD4 p1042 |
+| **Visit 1** | 20 mL NaOCl 2.5-3%; 3 MIX 1:1:1 below CEJ; Cavit 3-4 mm | TPD4 p1043 |
+| **Visit 2** | 21 days; plain 3% mepivacaine; 20 mL EDTA; clot 15 min; MTA 3-4 mm | TPD4 p1043-1044 |
+| **Follow-up** | Bone 3-21 months (8); root 10-29 months (16) | TPD4 p1044 |
+| **Problems** | Stain, no bleeding, MTA collapse, allergy, no healing | TPD4 p1046-1047 |
+| **Outcomes** | PCO; cementum, PDL; with bone; bone and marrow | TPD4 p1046 |
+
+
 ### High-Yield Viva Voce Pearls
 - Who gave the objectives of IPC? (Answer: Eidelman, 1965 [TPD p639].)
 - Who described histological changes after pulp capping? (Answer: Glass and Zander, 1949 [TPD p642].)
@@ -79552,6 +80201,9 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Filled tooth with recurrent caries in DMFT? (Answer: D [TPD4 p1101].)
 - Occlusal reduction for a zirconia crown? (Answer: 1.5-2 mm [TPD4 p1037].)
 - Can a zirconia crown be crimped? (Answer: No [TPD4 p1039].)
+- Triad of tissue regeneration? (Answer: Stem cells, scaffolds, growth factors [TPD4 p1041-1042].)
+- Which drug in 3 MIX stains dentin? (Answer: Minocycline [TPD4 p1043].)
+- Anesthetic for evoking bleeding? (Answer: 3 percent mepivacaine without vasoconstrictor [TPD4 p1043].)
 
 
 ---

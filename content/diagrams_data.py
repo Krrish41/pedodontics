@@ -9036,8 +9036,93 @@ def _svg_ch82_steps():
     return "".join(p) + '</svg>'
 
 
+def _ch83_root(x, y, h=200, w=64, canal="#1e293b", grown=False):
+    """Immature incisor: crown at the top, open apex below; canal filled with one color."""
+    a = 10 if grown else 23
+    e = h + 26 if grown else h
+    return (f'<path d="M{x - w / 2 - 8} {y + 70} Q{x - w / 2 - 10} {y + 20} {x - 26} {y} H{x + 26} Q{x + w / 2 + 10} {y + 20} {x + w / 2 + 8} {y + 70} L{x + 30} {y + e} L{x + a} {y + e + 4} L{x + 20} {y + 74} Q{x} {y + 40} {x - 20} {y + 74} L{x - a} {y + e + 4} L{x - 30} {y + e} Z" fill="#f5deb3" stroke="#b45309" stroke-width="2"/>'
+            f'<path d="M{x - 20} {y + 74} Q{x} {y + 40} {x + 20} {y + 74} L{x + a} {y + e + 4} H{x - a} Z" fill="{canal}"/>')
+
+
+def _svg_ch83_triad():
+    p = [_SVG_OPEN.format(w=820, h=510), _TITLE.format(x=410, t="TRIAD OF TISSUE REGENERATION IN AN OPEN APEX (TPD4 p1040-1042)")]
+    p.append(_panel(14, 48, 330, 352, "", "#38bdf8") + _lines(179, 74, ["IMMATURE NECROTIC TOOTH"], 15.5, 18, "#7dd3fc", "middle"))
+    p.append('<path d="M30 186 Q90 172 122 186 V392 H30 Z M328 186 Q268 172 236 186 V392 H328 Z" fill="#d6b98c"/>')
+    p.append(_ch83_root(179, 92, 236, 72, "#b91c1c"))
+    p.append('<rect x="159" y="150" width="40" height="22" fill="#94a3b8" stroke="#e2e8f0"/>')
+    p.append("".join(f'<circle cx="{x}" cy="{y}" r="6" fill="#34d399" stroke="#065f46"/>' for x, y in ((150, 348), (164, 354), (179, 350), (194, 354), (208, 348), (171, 366), (187, 366))))
+    p.append(_lines(222, 128, ["Tight seal"], 15, 18, "#e2e8f0") + _arrow(256, 134, 202, 158, "#e2e8f0") + _lines(244, 226, ["Scaffold:", "clot, PRP,", "PRF"], 15, 18, "#7f1d1d") + _arrow(240, 236, 198, 246, "#7f1d1d") + _lines(33, 340, ["SCAP: cells", "of the apical", "papilla"], 15, 18, "#065f46") + _arrow(124, 350, 142, 352, "#065f46"))
+    p.append('<path d="M575 92 L720 312 H430 Z" fill="none" stroke="#fbbf24" stroke-width="3"/>')
+    p.append(_box(480, 52, 190, 74, "#34d399", [("STEM CELLS", "#6ee7b7", True), ("SCAP, DPSC, PDLSC,", "#e2e8f0", False), ("SHED, DFPC", "#e2e8f0", False)], 15))
+    p.append(_box(358, 286, 206, 114, "#f43f5e", [("SCAFFOLDS", "#fda4af", True), ("Clot, PRP, PRF, collagen,", "#e2e8f0", False), ("chitosan, hyaluronic acid,", "#e2e8f0", False), ("dentin matrix, polymers,", "#e2e8f0", False), ("bioceramics", "#e2e8f0", False)], 15))
+    p.append(_box(586, 286, 220, 114, "#a78bfa", [("GROWTH FACTORS", "#c4b5fd", True), ("PDGF, TGF, BMP,", "#e2e8f0", False), ("VEGF, FGF, IGF", "#e2e8f0", False), ("Migrate, multiply,", "#e2e8f0", False), ("differentiate", "#e2e8f0", False)], 15))
+    p.append(_lines(575, 210, ["NEW VITAL", "TISSUE"], 17, 22, "#fcd34d", "middle"))
+    b = [("GOALS: BANCHS AND TROPE", "#38bdf8", ["Disinfect, scaffold, seal"]), ("PRP", "#fbbf24", ["Over 1 million/mL, 5 times normal"]), ("PRF", "#34d399", ["No anticoagulant, more cytokines"])]
+    for i, (t, c, n) in enumerate(b):
+        p.append(_box(14 + i * 268, 416, 256, 78, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 15))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch83_visits():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="REVASCULARIZATION: TWO VISITS AND THE RESULT (TPD4 p1043-1044)")]
+    st = [("VISIT 1: IRRIGATE", "#38bdf8", ["20 mL NaOCl, 2.5-3%", "Side-vented needle", "Do not file the walls"]), ("VISIT 1: PASTE", "#fbbf24", ["3 MIX, below CEJ", "3-4 mm Cavit", "Wait 21 days"]), ("VISIT 2: CLOT", "#f43f5e", ["Plain 3% mepivacaine", "20 mL EDTA, then bleed", "Clot: 15 minutes"]), ("SEAL AND GROW", "#34d399", ["3-4 mm MTA, restoration", "Bone: 8 months (mean)", "Root: 16 months (mean)"])]
+    for i, (t, c, n) in enumerate(st):
+        px = 14 + i * 200; x = px + 95
+        p.append(f'<rect x="{px}" y="48" width="190" height="388" rx="8" fill="#101a33" stroke="{c}" stroke-width="1.6"/><text x="{x}" y="72" fill="{c}" font-size="15.5" font-weight="700" text-anchor="middle">{t}</text>')
+        p.append(f'<path d="M{px + 6} 164 Q{px + 40} 154 {x - 34} 166 V362 H{px + 6} Z M{px + 184} 164 Q{px + 150} 154 {x + 34} 166 V362 H{px + 184} Z" fill="#d6b98c"/>')
+        p.append(_ch83_root(x, 88, 218, 60, ["#bfdbfe", "#fde68a", "#b91c1c", "#ef4444"][i], i == 3))
+        p.append(f'<line x1="{px + 12}" y1="158" x2="{px + 178}" y2="158" stroke="#f8fafc" stroke-width="1.5" stroke-dasharray="5 4"/>')
+        if i < 3:
+            p.append(f'<ellipse cx="{x}" cy="326" rx="34" ry="14" fill="{"#7f1d1d" if i < 2 else "#ef4444"}"/>')
+        if i == 0:
+            p.append(f'<rect x="{x - 5}" y="78" width="10" height="70" fill="#94a3b8"/><rect x="{x - 2.5}" y="148" width="5" height="96" fill="#e2e8f0"/>' + _arrow(x + 3, 230, x + 17, 226, "#1d4ed8") + _arrow(x - 3, 230, x - 17, 226, "#1d4ed8"))
+        elif i == 1:
+            p.append(f'<path d="M{x - 16} 90 H{x + 16} V144 H{x - 16} Z" fill="#f8fafc" stroke="#64748b"/><path d="M{x - 18} 144 H{x + 18} V166 H{x - 18} Z" fill="#a78bfa" stroke="#4c1d95"/>' + _lines(x, 134, ["Cavit"], 12.5, 14, "#0f172a", "middle"))
+        elif i == 2:
+            p.append(f'<path d="M{x - 18} 136 H{x + 18} V166 H{x - 18} Z" fill="#1e293b"/><path d="M{x} 78 V286 Q{x} 316 {x + 12} 330" fill="none" stroke="#e2e8f0" stroke-width="3"/>' + _arrow(x - 14, 320, x - 14, 250, "#fecaca"))
+        else:
+            p.append(f'<path d="M{x - 16} 90 H{x + 16} V140 H{x - 16} Z" fill="#93c5fd" stroke="#1d4ed8"/><path d="M{x - 18} 140 H{x + 18} L{x + 19} 176 H{x - 19} Z" fill="#94a3b8" stroke="#334155"/>' + _lines(x, 164, ["MTA"], 12.5, 14, "#0f172a", "middle"))
+        p.append(_lines(x, 384, n, 14.5, 19, "#e2e8f0", "middle"))
+    p.append('<rect x="14" y="448" width="790" height="60" rx="8" fill="#13223e" stroke="#fb923c" stroke-width="1.6"/>' + _lines(409, 473, ["Dashed line: CEJ. Paste and clot stay below it; minocycline above it stains the crown."], 15.5, 22, "#fdba74", "middle") + _lines(409, 496, ["No bleeding? Inject autologous fibrin matrix or PRP. MTA sinking? Collagen over the clot."], 15.5, 22, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch83_outcomes():
+    p = [_SVG_OPEN.format(w=820, h=510), _TITLE.format(x=410, t="WHAT GROWS IN THE CANAL? FOUR OUTCOMES, FIVE PROBLEMS (TPD4 p1046-1047)")]
+    cem, pdl, bone, mar = "#c084fc", "#34d399", "#d6b98c", "#ef4444"
+    st = [("1. OBLITERATION", "#fbbf24", "Rapid dentin (PCO)"), ("2. CEMENTUM, PDL", cem, "Ingrowth"), ("3. PLUS BONE", pdl, "Cementum, PDL, bone"), ("4. BONE, MARROW", mar, "No pulp")]
+    for i, (t, c, n) in enumerate(st):
+        px = 14 + i * 200; x = px + 95
+        p.append(f'<rect x="{px}" y="48" width="190" height="262" rx="8" fill="#101a33" stroke="{c}" stroke-width="1.6"/><text x="{x}" y="72" fill="{c}" font-size="15.5" font-weight="700" text-anchor="middle">{t}</text>')
+        fill = ["#e9c88b", cem, cem, bone][i]
+        p.append(_ch83_root(x, 86, 170, 60, fill, True))
+        if i == 0:
+            p.append(f'<path d="M{x - 3} 146 L{x - 2} 282 H{x + 2} L{x + 3} 146 Z" fill="#b91c1c"/>')
+        elif i == 1:
+            p.append(f'<path d="M{x - 11} 152 L{x - 6} 284 H{x + 6} L{x + 11} 152 Q{x} 140 {x - 11} 152 Z" fill="{pdl}"/>')
+        elif i == 2:
+            p.append(f'<path d="M{x - 13} 154 L{x - 7} 284 H{x + 7} L{x + 13} 154 Q{x} 140 {x - 13} 154 Z" fill="{pdl}"/><path d="M{x - 7} 164 L{x - 3} 284 H{x + 3} L{x + 7} 164 Q{x} 152 {x - 7} 164 Z" fill="{bone}"/>')
+        else:
+            p.append("".join(f'<ellipse cx="{x + (-4 if k % 2 else 4)}" cy="{160 + k * 20}" rx="{7 - k * 0.6:.1f}" ry="7" fill="{mar}"/>' for k in range(6)))
+        p.append(_lines(x, 302, [n], 14, 18, "#e2e8f0", "middle"))
+    key = (("Dentin", "#e9c88b"), ("Cementum", cem), ("PDL", pdl), ("Bone", bone), ("Pulp or marrow", mar))
+    for k, (t, c) in enumerate(key):
+        p.append(f'<rect x="{40 + k * 150}" y="322" width="18" height="14" fill="{c}"/>' + _lines(64 + k * 150, 335, [t], 14.5, 18))
+    b = [("STAIN", "#38bdf8", ["Minocycline:", "use cefaclor,", "bond dentin"]), ("NO BLOOD", "#f43f5e", ["Plain anesthetic;", "bent file, 17%", "EDTA"]), ("MTA SINKS", "#fbbf24", ["Collagen matrix;", "sets over 2.5 h,", "seals at 48 h"]), ("ALLERGY", "#a78bfa", ["Ask about drug", "allergy first"]), ("NO HEALING", "#fb923c", ["Apexification,", "RCT or", "extraction"])]
+    for i, (t, c, n) in enumerate(b):
+        p.append(_box(14 + i * 160, 350, 150, 102, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 14.5))
+    p.append(_box(14, 464, 790, 36, "#34d399", [("Root growth on a radiograph does not prove that pulp has regenerated", "#6ee7b7", True)], 15.5))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "pulp_ch83_concepts_triad" in ch_id:
+        return _svg_ch83_triad()
+    if "pulp_ch83_clinical_protocol" in ch_id:
+        return _svg_ch83_visits()
+    if "pulp_ch83_outcomes_problems" in ch_id:
+        return _svg_ch83_outcomes()
     if "resto_ch82_zirconia_material" in ch_id:
         return _svg_ch82_section()
     if "resto_ch82_zirconia_technique" in ch_id:
@@ -9902,6 +9987,18 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "pulp_ch83_concepts_triad": {
+        "title": "Replanting a Garden",
+        "analogy": "Seeds are the stem cells, soil is the scaffold, fertilizer is the growth factor. Miss any one and nothing grows."
+    },
+    "pulp_ch83_clinical_protocol": {
+        "title": "Clean the Pot, Add Soil, Close the Lid",
+        "analogy": "First kill the weeds, wait three weeks, then let fresh soil in and close the greenhouse so that no weed returns."
+    },
+    "pulp_ch83_outcomes_problems": {
+        "title": "Grass, Not Always Roses",
+        "analogy": "The empty bed turns green, but it may be grass instead of the roses you lost. Alive, useful, yet not the same plant."
+    },
     "resto_ch82_zirconia_material": {
         "title": "Porcelain Cup, Steel Heart",
         "analogy": "It looks like a white cup but behaves like steel. You can sterilize it and chew on it, but like any cup it breaks if you knock it the wrong way."
@@ -11625,6 +11722,60 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "pulp_ch83_concepts_triad": [
+        {
+            "q": "Triad?",
+            "a": "Stem cells, scaffolds, growth factors (TPD4 p1041-1042)."
+        },
+        {
+            "q": "Three goals?",
+            "a": "Disinfect, scaffold, seal: Banchs and Trope (TPD4 p1041)."
+        },
+        {
+            "q": "PRP platelets?",
+            "a": "Over 1 million/mL, 5 times normal (TPD4 p1041)."
+        },
+        {
+            "q": "Stem cell markers in canal blood?",
+            "a": "400-600 times systemic (TPD4 p1041)."
+        }
+    ],
+    "pulp_ch83_clinical_protocol": [
+        {
+            "q": "NaOCl?",
+            "a": "20 mL, 2.5-3% (TPD4 p1043)."
+        },
+        {
+            "q": "3 MIX?",
+            "a": "Ciprofloxacin, metronidazole, minocycline 1:1:1 (TPD4 p1043)."
+        },
+        {
+            "q": "Anesthetic, visit two?",
+            "a": "3% mepivacaine plain (TPD4 p1043)."
+        },
+        {
+            "q": "Bone and root?",
+            "a": "Mean 8 and 16 months (TPD4 p1044)."
+        }
+    ],
+    "pulp_ch83_outcomes_problems": [
+        {
+            "q": "Cause of blue crown?",
+            "a": "Minocycline (TPD4 p1046)."
+        },
+        {
+            "q": "MTA sets?",
+            "a": "Over 2.5 h; seal at 48 h (TPD4 p1047)."
+        },
+        {
+            "q": "Four outcomes by?",
+            "a": "Andreasen and Bakland (TPD4 p1046)."
+        },
+        {
+            "q": "Not for?",
+            "a": "Teeth needing post and core (TPD4 p1048)."
+        }
+    ],
     "resto_ch82_zirconia_material": [
         {
             "q": "Zirconia is?",

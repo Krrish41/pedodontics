@@ -2,6 +2,105 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "pulp_ch83_concepts_triad": {
+        "title": "Scaffolds for Regenerative Endodontics (TPD4 p1041-1042)",
+        "types": [
+            {
+                "name": "Blood clot",
+                "badge": "Natural",
+                "hemodynamics": "Few growth factors",
+                "summary": "Most used; healing rather than regeneration."
+            },
+            {
+                "name": "PRP",
+                "badge": "First generation",
+                "hemodynamics": "Over 1 million/mL, 5 times normal",
+                "summary": "Needs reagents; slower healing than PRF."
+            },
+            {
+                "name": "PRF",
+                "badge": "Second generation",
+                "hemodynamics": "No anticoagulant",
+                "summary": "3D structure; Choukroun."
+            },
+            {
+                "name": "Collagen, chitosan, hyaluronic acid",
+                "badge": "Natural",
+                "hemodynamics": "Biocompatible, biodegradable",
+                "summary": "Contraction; weakness; water solubility."
+            },
+            {
+                "name": "Polymers",
+                "badge": "Synthetic",
+                "hemodynamics": "PLA, PLLA, PGA, PCL",
+                "summary": "Hydrolysis; may evoke acute inflammation."
+            },
+            {
+                "name": "Bioceramics",
+                "badge": "Synthetic",
+                "hemodynamics": "Calcium phosphate, bioactive glass",
+                "summary": "Brittle, slow to degrade."
+            }
+        ]
+    },
+    "pulp_ch83_clinical_protocol": {
+        "title": "Visits in Revascularization (TPD4 p1043-1044)",
+        "types": [
+            {
+                "name": "First visit",
+                "badge": "Disinfect",
+                "hemodynamics": "20 mL NaOCl 2.5-3%",
+                "summary": "3 MIX below CEJ, 3-4 mm Cavit."
+            },
+            {
+                "name": "Interval",
+                "badge": "2-4 weeks",
+                "hemodynamics": "Ideally 21 days",
+                "summary": "Look for loss of the sinus tract."
+            },
+            {
+                "name": "Second visit",
+                "badge": "Stimulate, scaffold, seal",
+                "hemodynamics": "Plain 3% mepivacaine, 20 mL EDTA",
+                "summary": "Clot 15 minutes, MTA 3-4 mm."
+            },
+            {
+                "name": "Follow-up",
+                "badge": "2 years",
+                "hemodynamics": "Bone 8 months, root 16 months (means)",
+                "summary": "Pain, swelling, radiolucency mean failure."
+            }
+        ]
+    },
+    "pulp_ch83_outcomes_problems": {
+        "title": "Healing Outcomes (Andreasen and Bakland, TPD4 p1046)",
+        "types": [
+            {
+                "name": "Type 1",
+                "badge": "PCO",
+                "hemodynamics": "Accelerated dentin",
+                "summary": "Revascularized pulp, canal obliterated."
+            },
+            {
+                "name": "Type 2",
+                "badge": "Cementum + PDL",
+                "hemodynamics": "Ingrowth",
+                "summary": "Seen in dog studies."
+            },
+            {
+                "name": "Type 3",
+                "badge": "Cementum + PDL + bone",
+                "hemodynamics": "Ingrowth",
+                "summary": "Mixed extracanal tissue."
+            },
+            {
+                "name": "Type 4",
+                "badge": "Bone + marrow",
+                "hemodynamics": "Ingrowth",
+                "summary": "No pulp tissue."
+            }
+        ]
+    },
     "resto_ch82_zirconia_material": {
         "title": "Zirconia Crown Systems (TPD4 p1036-1037)",
         "types": [
@@ -4571,6 +4670,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch83_blue",
+        "title": "Blue Crown after a Good Result",
+        "clue": "An immature incisor treated with antibiotic paste heals well, but the crown turns bluish.",
+        "diagnosis": "Minocycline staining from triple antibiotic paste",
+        "viva_pearl": "Exchange minocycline with cefaclor; bleach with sodium perborate (TPD4 p1046-1047)."
+    },
+    {
+        "id": "spot_ch83_dry",
+        "title": "The Canal That Will Not Bleed",
+        "clue": "Second visit: lignocaine with epinephrine was given and overinstrumentation brings no blood.",
+        "diagnosis": "Vasoconstrictor has stopped the bleeding",
+        "viva_pearl": "Use 3% mepivacaine plain (TPD4 p1043)."
+    },
+    {
+        "id": "spot_ch83_sink",
+        "title": "Sinking Plug",
+        "clue": "The radiograph shows MTA lying in the middle third instead of below the CEJ.",
+        "diagnosis": "Collapse of MTA into the blood clot",
+        "viva_pearl": "Put a collagen matrix over the clot (TPD4 p1047)."
+    },
+    {
         "id": "spot_ch82_nickel",
         "title": "The Child Who Cannot Wear Steel",
         "clue": "A 5-year-old with a pulpotomized molar, 3 mm of sound tooth above the gingiva and a rash to costume jewelry.",
@@ -6456,6 +6576,68 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch83_apexif",
+        "title": "Revascularization versus Apexification",
+        "table": [
+            [
+                "Feature",
+                "A: Revascularization",
+                "B: Apexification"
+            ],
+            [
+                "Aim",
+                "Vital tissue in the canal",
+                "Barrier at the apex"
+            ],
+            [
+                "Walls",
+                "Thicken",
+                "Stay thin"
+            ],
+            [
+                "Post and core later",
+                "Not suitable",
+                "Possible"
+            ],
+            [
+                "Source",
+                "TPD4 p1047-1048",
+                "TPD4 p1041, p1047"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch83_prp",
+        "title": "PRP versus PRF",
+        "table": [
+            [
+                "Feature",
+                "A: PRP",
+                "B: PRF"
+            ],
+            [
+                "Generation",
+                "First",
+                "Second"
+            ],
+            [
+                "Anticoagulant or reagents",
+                "Needed",
+                "Not added"
+            ],
+            [
+                "Healing",
+                "Slower",
+                "Faster"
+            ],
+            [
+                "Source",
+                "TPD4 p1041",
+                "TPD4 p1041-1042"
+            ]
+        ]
+    },
     {
         "id": "comp_ch82_steel",
         "title": "Zirconia versus Stainless Steel Crown",
