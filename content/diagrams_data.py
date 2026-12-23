@@ -7277,8 +7277,92 @@ def _svg_ch05_consent():
     return "".join(p)
 
 
+def _svg_ch06_history():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="ORAL EXAMINATION AND DIAGNOSIS: SIX COMPONENTS (TPD4 p81)")]
+    steps = [("1. HISTORY", "#f43f5e"), ("2. EXAMINATION", "#fbbf24"), ("3. PROVISIONAL DIAGNOSIS", "#38bdf8"), ("4. SPECIAL EXAMINATION", "#a78bfa"), ("5. FINAL DIAGNOSIS", "#34d399"), ("6. TREATMENT PLAN", "#fb923c")]
+    for i, (t, c) in enumerate(steps):
+        y = 54 + i * 71
+        p.append(_box(24, y, 270, 48, c, [(t, c, True)], 14))
+        if i < 5:
+            p.append(_arrow(159, y + 48, 159, y + 71))
+    p.append('<path d="M294 78 H336" stroke="#f43f5e" stroke-width="2"/>')
+    p.append(_panel(336, 50, 460, 420, "ELEVEN HEADS OF HISTORY"))
+    rows = [("Vital statistics", "name, age, sex, address"), ("Chief complaint", "child first; own words"), ("Present illness", "onset, duration, severity"), ("Family, social", "genetic disease, home, school"), ("Medical", "by body systems"), ("Drug", "current drugs, reactions"), ("Dental", "past care, pain control"), ("Pre-, natal, postnatal", "Rh factor, forceps, vaccines"), ("Behavioral", "past negative visits"), ("Growth, development", "milestones, speech, motor"), ("Diet", "snacks, sugar exposures")]
+    for i, (a, b) in enumerate(rows):
+        y = 106 + i * 33
+        p.append(f'<text x="354" y="{y}" fill="#fda4af" font-size="14" font-weight="700">{a}</text><text x="546" y="{y}" fill="#e2e8f0" font-size="14">{b}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch06_faces():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="HEAD SHAPES, FACIAL FORMS AND PROFILES (TPD4 p84-85)")]
+    p.append(_lines(20, 120, ["HEAD", "from above"], 13, 18, "#38bdf8") + _lines(20, 280, ["FACE", "from the front"], 13, 18, "#fbbf24") + _lines(20, 430, ["PROFILE", "from the side"], 13, 18, "#34d399"))
+    xs = [230, 450, 670]
+    for x, (rx, ry, n, s) in zip(xs, [(46, 54, "Mesocephalic", "average"), (36, 60, "Dolichocephalic", "long, narrow; narrow arch"), (57, 48, "Brachycephalic", "broad, short; broad arch")]):
+        p.append(f'<ellipse cx="{x}" cy="112" rx="{rx}" ry="{ry}" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2.5"/><path d="M{x - 7} {112 - ry + 1} L{x} {112 - ry - 9} L{x + 7} {112 - ry + 1}" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2.5"/><ellipse cx="{x - rx}" cy="112" rx="5" ry="10" fill="#38bdf8"/><ellipse cx="{x + rx}" cy="112" rx="5" ry="10" fill="#38bdf8"/>')
+        p.append(f'<text x="{x}" y="190" fill="#e2e8f0" font-size="14" font-weight="700" text-anchor="middle">{n}</text><text x="{x}" y="206" fill="#94a3b8" font-size="12" text-anchor="middle">{s}</text>')
+    for x, (rx, ry, n, s) in zip(xs, [(42, 50, "Mesoprosopic", "average"), (33, 57, "Leptoprosopic", "long, narrow"), (52, 44, "Euryprosopic", "broad, short")]):
+        p.append(f'<ellipse cx="{x}" cy="276" rx="{rx}" ry="{ry}" fill="#7c5a2a" stroke="#fbbf24" stroke-width="2.5"/><circle cx="{x - rx * 0.42}" cy="266" r="4" fill="#0b1329"/><circle cx="{x + rx * 0.42}" cy="266" r="4" fill="#0b1329"/><path d="M{x} 270 V286 M{x - 12} {276 + ry * 0.52} Q{x} {276 + ry * 0.66} {x + 12} {276 + ry * 0.52}" stroke="#0b1329" stroke-width="2.5" fill="none"/>')
+        p.append(f'<text x="{x}" y="352" fill="#e2e8f0" font-size="14" font-weight="700" text-anchor="middle">{n}</text><text x="{x}" y="368" fill="#94a3b8" font-size="12" text-anchor="middle">{s}</text>')
+    for x, (f, l, c, n) in zip(xs, [(0, 0, 0, "Straight"), (-3, 3, -13, "Convex"), (5, -9, 7, "Concave")]):
+        p.append(f'<path d="M{x - 36} 484 L{x - 36} 396 Q{x - 14} 380 {x + 12 + f} 392 L{x + 14 + f} 412 L{x + 26 + l} 430 L{x + 14 + l} 434 L{x + 19 + l} 444 L{x + 13 + (l + c) / 2} 450 L{x + 17 + (l + c) / 2} 458 L{x + 10 + (l + c) / 2} 463 Q{x + 18 + c} 472 {x + 8 + c} 482 Z" fill="#134e4a" stroke="#34d399" stroke-width="2.5" stroke-linejoin="round"/>')
+        p.append(f'<path d="M{x + 13 + f} 402 L{x + 15 + l} 436 L{x + 14 + c} 474" fill="none" stroke="#fda4af" stroke-width="2" stroke-dasharray="5 3"/>')
+        p.append(f'<text x="{x}" y="506" fill="#e2e8f0" font-size="14" font-weight="700" text-anchor="middle">{n}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch06_index_teeth():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="INDEX TEETH AND THE FOUR AREAS SCORED (TOP p17-18)")]
+    def arch(y, names, idx, col):
+        o = ""
+        for i, n in enumerate(names):
+            x = 22 + i * 33
+            on = n in idx
+            o += f'<rect x="{x}" y="{y}" width="29" height="36" rx="7" fill="{col if on else "#13223e"}" stroke="{col}" stroke-width="1.6"/><text x="{x + 14.5}" y="{y + 23}" fill="{"#0b1329" if on else "#cbd5e1"}" font-size="13" font-weight="700" text-anchor="middle">{n}</text>'
+        return o
+    up = [str(i) for i in range(18, 10, -1)] + [str(i) for i in range(21, 29)]
+    lo = [str(i) for i in range(48, 40, -1)] + [str(i) for i in range(31, 39)]
+    p.append('<text x="22" y="74" fill="#fbbf24" font-size="14" font-weight="700">PERMANENT: 16, 12, 24, 36, 32, 44</text>')
+    p.append(arch(86, up, {"16", "12", "24"}, "#fbbf24") + arch(130, lo, {"36", "32", "44"}, "#fbbf24"))
+    pu = [str(i) for i in range(55, 50, -1)] + [str(i) for i in range(61, 66)]
+    pl = [str(i) for i in range(85, 80, -1)] + [str(i) for i in range(71, 76)]
+    p.append('<text x="22" y="212" fill="#38bdf8" font-size="14" font-weight="700">PRIMARY: 55, 52, 64, 75, 72, 84</text>')
+    p.append('<g transform="translate(99,0)">' + arch(224, pu, {"55", "52", "64"}, "#38bdf8") + arch(268, pl, {"75", "72", "84"}, "#38bdf8") + '</g>')
+    p.append(_lines(22, 342, ["Both teeth present: score the permanent tooth.", "Both absent: score the tooth distal, or only 5 teeth.", "Tooth score = sum of 4 areas / 4", "Person = sum of tooth scores / teeth examined"], 13.5, 24))
+    p.append(_panel(572, 50, 228, 384, "FOUR AREAS (GINGIVAL INDEX)", "#34d399"))
+    p.append('<path d="M640 160 Q634 104 660 100 Q686 92 712 100 Q738 104 732 160 Q720 186 686 186 Q652 186 640 160 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>')
+    p.append('<g stroke-width="9" fill="none" stroke-linecap="round"><path d="M632 150 Q636 172 652 182" stroke="#f43f5e"/><path d="M664 190 Q686 196 708 190" stroke="#fbbf24"/><path d="M720 182 Q736 172 740 150" stroke="#38bdf8"/></g>')
+    p.append('<text x="686" y="144" fill="#0b1329" font-size="13" text-anchor="middle">Facial view</text>')
+    p.append(_lines(590, 232, ["1. Distofacial papilla"], 13.5, 20, "#fda4af") + _lines(590, 256, ["2. Mid-facial margin"], 13.5, 20, "#fbbf24") + _lines(590, 280, ["3. Mesiofacial papilla"], 13.5, 20, "#38bdf8") + _lines(590, 304, ["4. Entire lingual margin"], 13.5, 20, "#34d399"))
+    p.append(_lines(590, 342, ["0  normal", "1  mild, no bleeding", "2  bleeds on probing", "3  spontaneous bleeding"], 13.5, 23))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch06_phases():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="SIX PHASES OF THE TREATMENT PLAN (TPD4 p90)")]
+    st = [("1. EMERGENCY", ["Relieve pain", "Access opening"], "#f43f5e"), ("2. MEDICAL", ["Refer through", "pediatrician"], "#fb923c"), ("3. PREVENTIVE", ["Risk, diet chart", "Sealant, fluoride"], "#fbbf24"), ("4. PREPARATORY", ["Behavior", "Prophylaxis"], "#38bdf8"), ("5. CORRECTIVE", ["Restore, endo,", "surgery, ortho"], "#a78bfa"), ("6. MAINTENANCE", ["Recall: 1 week", "to 6-12 months"], "#34d399")]
+    for i, (t, b, c) in enumerate(st):
+        x, y = 16 + i * 132, 296 - i * 44
+        p.append(f'<rect x="{x}" y="{y}" width="128" height="{396 - y}" fill="{c}" fill-opacity="0.14" stroke="{c}" stroke-width="2"/><text x="{x + 64}" y="{y + 26}" fill="{c}" font-size="12.5" font-weight="700" text-anchor="middle">{t}</text>')
+        p.append(_lines(x + 64, y + 50, b, 13, 19, "#e2e8f0", "middle"))
+    p.append('<path d="M740 72 V54 H60 V276" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="6 4"/>' + _arrow(60, 268, 60, 292, "#34d399") + '<text x="330" y="74" fill="#34d399" font-size="13" text-anchor="middle">Recall: examine again</text>')
+    p.append('<text x="410" y="424" fill="#cbd5e1" font-size="13" text-anchor="middle">TOP p19: five phases, starting with systemic; surgery and endodontics are preparatory; recall 3-6 months.</text><text x="410" y="446" fill="#94a3b8" font-size="13" text-anchor="middle">Diagnosis comes first: provisional, special examination, final.</text></svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "dx_ch06_case_history" in ch_id:
+        return _svg_ch06_history()
+    if "dx_ch06_clinical_examination" in ch_id:
+        return _svg_ch06_faces()
+    if "dx_ch06_indices_advanced_aids" in ch_id:
+        return _svg_ch06_index_teeth()
+    if "dx_ch06_diagnosis_treatment_plan" in ch_id:
+        return _svg_ch06_phases()
     if "intro_ch05_practice_styles" in ch_id:
         return _svg_ch05_styles()
     if "intro_ch05_practice_analysis" in ch_id:
@@ -7973,6 +8057,22 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "dx_ch06_case_history": {
+        "title": "A Detective's Notebook",
+        "analogy": "A detective writes the witness's exact words first and draws conclusions later. The chief complaint is recorded in the same way."
+    },
+    "dx_ch06_clinical_examination": {
+        "title": "Inspecting a House",
+        "analogy": "You look at the street, then the outer walls, then the rooms. The child is examined the same way: general, extraoral, intraoral."
+    },
+    "dx_ch06_indices_advanced_aids": {
+        "title": "Sampling a Pot of Rice",
+        "analogy": "You taste a few grains to judge the pot. Six index teeth judge the whole mouth."
+    },
+    "dx_ch06_diagnosis_treatment_plan": {
+        "title": "A House with a Leak",
+        "analogy": "Stop the leak, call the specialist, prevent the next one, prepare the wall, repair it, then inspect every few months."
+    },
     "intro_ch05_practice_styles": {
         "title": "Cook, Caterer or Restaurant",
         "analogy": "Work in a hotel kitchen (general practice), cook in other people's kitchens (consulting), or open your own restaurant (exclusive). The last costs most and waits longest, but the menu is yours."
@@ -9356,6 +9456,26 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "dx_ch06_case_history": [
+        {"q": "Who is asked first for the complaint?", "a": "The child, then the parent (TPD4 p82)."},
+        {"q": "Forceps delivery and dentistry?", "a": "Predisposes to TMJ disorder (TPD4 p83)."},
+        {"q": "Rh incompatibility in teeth?", "a": "Hump and blue-green discoloration (TOP p15)."}
+    ],
+    "dx_ch06_clinical_examination": [
+        {"q": "Normal mouth opening?", "a": "40-45 mm (TPD4 p86)."},
+        {"q": "Long, narrow head?", "a": "Dolichocephalic, narrow arches (TPD4 p84)."},
+        {"q": "Three gingival red flags?", "a": "Inflammation without gross plaque, early exfoliation, mobile permanent teeth (TPD4 p87)."}
+    ],
+    "dx_ch06_indices_advanced_aids": [
+        {"q": "Permanent index teeth?", "a": "16, 12, 24, 36, 32, 44 (TOP p17)."},
+        {"q": "Bleeding on probing starts at?", "a": "Gingival Index score 2 (TOP p18)."},
+        {"q": "Perio temp probe sensitivity?", "a": "0.1 °C (TOP p18)."}
+    ],
+    "dx_ch06_diagnosis_treatment_plan": [
+        {"q": "Six phases?", "a": "Emergency, medical, preventive, preparatory, corrective, maintenance (TPD4 p90)."},
+        {"q": "Recall in TOP?", "a": "3-6 months (TOP p19)."},
+        {"q": "Provisional diagnosis uses laboratory tests?", "a": "No (TPD4 p90; TOP p13)."}
+    ],
     "intro_ch05_practice_styles": [
         {"q": "Four components of a practice?", "a": "Marketing, quality, finance, development (TPD4 p64)."},
         {"q": "Style with quick returns?", "a": "Consulting practice (TPD4 p64)."},

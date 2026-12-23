@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 1, Chapter 5 (Practice Management); Section 1, Chapter 4 (Pedodontic Clinic); Section 1, Chapter 3 (Dental Home); Section 1, Chapter 2 (First Dental Visit); Section 1, Chapter 1 (Introduction); Section 14, Chapter 72 (Prosthodontic Management of Pediatric Patient); Section 14, Chapter 71 (Cleft Lip and Palate); Section 14, Chapter 70 (Dental Consideration of Handicapped Child); Section 13, Chapter 69 (Pharmacological Considerations in Pediatric Dentistry); Section 13, Chapter 68 (General Anesthesia in Pediatric Dentistry); Section 13, Chapter 67 (Cardiopulmonary Resuscitation); Section 13, Chapter 66 (Medical Emergencies in Dental Practice); Section 12, Chapter 64 (Pediatric Minor Oral Surgery); Section 12, Chapter 62 (Pediatric Exodontia); Section 12, Chapter 61 (Local Anesthesia); Section 12, Chapter 60 (Infection Control); Section 3, Chapter 13 (Principles, Assessment and Factors Influencing Growth); Section 3, Chapter 12 (Prenatal and Postnatal Development of Head and Face); Section 3, Chapter 11 (Theories of Growth); Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 2, Chapter 6 (Oral Examination and Diagnosis); Section 1, Chapter 5 (Practice Management); Section 1, Chapter 4 (Pedodontic Clinic); Section 1, Chapter 3 (Dental Home); Section 1, Chapter 2 (First Dental Visit); Section 1, Chapter 1 (Introduction); Section 14, Chapter 72 (Prosthodontic Management of Pediatric Patient); Section 14, Chapter 71 (Cleft Lip and Palate); Section 14, Chapter 70 (Dental Consideration of Handicapped Child); Section 13, Chapter 69 (Pharmacological Considerations in Pediatric Dentistry); Section 13, Chapter 68 (General Anesthesia in Pediatric Dentistry); Section 13, Chapter 67 (Cardiopulmonary Resuscitation); Section 13, Chapter 66 (Medical Emergencies in Dental Practice); Section 12, Chapter 64 (Pediatric Minor Oral Surgery); Section 12, Chapter 62 (Pediatric Exodontia); Section 12, Chapter 61 (Local Anesthesia); Section 12, Chapter 60 (Infection Control); Section 3, Chapter 13 (Principles, Assessment and Factors Influencing Growth); Section 3, Chapter 12 (Prenatal and Postnatal Development of Head and Face); Section 3, Chapter 11 (Theories of Growth); Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -55,7 +55,8 @@ CHAPTERS = [
             "First dental visit: 3 years (old), Nowak 1997 12 months, AAPD 1986 within 6 months of first tooth, now 6 months; Lenchner 1975, Wolking 1963, Bandura 1967; sibling is the best model; knee to knee; nothing painful (TPD4 p47-52).",
             "Dental home: AAPD, ongoing relationship by 12 months with referral; medical home AAP 1992; Nowak 1999; Doykos cost; ABCD Washington; 7 characteristics: accessible, family centered and five Cs (TPD4 p53-55).",
             "Pedodontic clinic: 4-5 compartments, horse-shoe traffic, operatory last; bright colors (TPD4) or neutral walls (TOP); 1-2 mirrors; I messages; knob 5 ft; supine, feet up; never bribe (TPD4 p57-62; TOP p36-41).",
-            "Practice management: MQFD; SWOT; NP = TO - OE; Blake-Mouton grid; Theory X and Y; Porter's five forces; four interaction models; morning visit under 30 min; five treatment steps; consent in local language (TPD4 p63-76; TOP p36-40)."
+            "Practice management: MQFD; SWOT; NP = TO - OE; Blake-Mouton grid; Theory X and Y; Porter's five forces; four interaction models; morning visit under 30 min; five treatment steps; consent in local language (TPD4 p63-76; TOP p36-40).",
+            "Oral examination: child asked first, own words; forceps and TMJ; three heads, faces, profiles; opening 40-45 mm; Plaque Index 1964 and Gingival Index 0-3; six phases (TPD4) or five (TOP); recall 3-6 months (TPD4 p81-91; TOP p13-25)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -127,7 +128,9 @@ CHAPTERS = [
             "What is the horse-shoe traffic pattern? (Answer: Children enter the operatory by one door and exit by a second [TPD4 p62].)",
             "Pinkham on language competence? (Answer: Not before the second birthday; all normal children after the fourth [TPD4 p60].)",
             "Net profit of a practice? (Answer: Turnover minus outgoing expenditure in a month [TPD4 p66].)",
-            "Exceptions to consent? (Answer: Life threatening emergency, court order, request of the police [TOP p39].)"
+            "Exceptions to consent? (Answer: Life threatening emergency, court order, request of the police [TOP p39].)",
+            "Normal mouth opening? (Answer: 40-45 mm [TPD4 p86].)",
+            "Phases of a treatment plan? (Answer: Emergency, medical, preventive, preparatory, corrective, maintenance [TPD4 p90].)"
         ],
         "sections": [
             {
@@ -1301,6 +1304,25 @@ CHAPTERS = [
 | **Hands** | Four (TOP); 6/8 (TPD4); quadrant dentistry | TOP p40; TPD4 p76 |
 | **Sequence** | Emergency, prevention, restoration, ortho or prostho, recall | TOP p40 |
 | **Consent** | Local language; three exceptions | TOP p39 |"""
+            },
+            {
+                "title": "67. Master Matrix: Oral Examination and Diagnosis (Chapter 6)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Components** | History, examination, provisional diagnosis, special examination, final diagnosis, plan | TPD4 p81 |
+| **Chief complaint** | Child first, then parent; own words; chronological order | TPD4 p82 |
+| **Under 5 years** | Interview the parent or guardian | TOP p13 |
+| **Birth** | Forceps: TMJ disorder; Rh incompatibility: hump, blue-green teeth | TPD4 p83; TOP p15 |
+| **Head** | Mesocephalic, dolichocephalic, brachycephalic | TPD4 p84 |
+| **Face** | Mesoprosopic, leptoprosopic, euryprosopic | TPD4 p84 |
+| **Mouth opening** | 40-45 mm | TPD4 p86 |
+| **Red flags** | Gingival inflammation without plaque, early exfoliation, mobile permanent teeth | TPD4 p87 |
+| **WHO 1987** | Permanent 0-9; primary A-G | TOP p17 |
+| **Index teeth** | 16, 12, 24, 36, 32, 44; 55, 52, 64, 75, 72, 84 | TOP p17 |
+| **Plaque Index** | 0 excellent; 0.1-0.9 good; 1.0-1.9 fair; 2.0-3.0 poor | TOP p17 |
+| **Gingival Index** | 0.1-1.0 mild; 1.1-2.0 moderate; 2.1-3.0 severe; bleeding from score 2 | TOP p18 |
+| **Phases** | Emergency, medical, preventive, preparatory, corrective, maintenance | TPD4 p90 |
+| **Recall** | 1 week to 6 months or 1 year (TPD4); 3-6 months (TOP) | TPD4 p90; TOP p19 |"""
             }
         ]
     }

@@ -2,6 +2,48 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "dx_ch06_case_history": {
+        "title": "Heads of History (TPD4 p81)",
+        "types": [
+            {"name": "Vital statistics", "badge": "1", "hemodynamics": "Name, age, sex, address", "summary": "Record, rapport, medicolegal."},
+            {"name": "Chief complaint", "badge": "2", "hemodynamics": "Patient's own words", "summary": "Child first, then the parent."},
+            {"name": "Present illness", "badge": "3", "hemodynamics": "Onset, duration, severity", "summary": "Points to cause and nature."},
+            {"name": "Family and medical", "badge": "4", "hemodynamics": "Genetic, systemic disease", "summary": "Affects oral care."},
+            {"name": "Birth history", "badge": "5", "hemodynamics": "Prenatal, natal, postnatal", "summary": "Rh factor, forceps, milestones."},
+            {"name": "Dental and diet", "badge": "6", "hemodynamics": "Past care, snacking", "summary": "Behavior and caries risk."}
+        ]
+    },
+    "dx_ch06_clinical_examination": {
+        "title": "Head Shapes and Facial Forms (TPD4 p84)",
+        "types": [
+            {"name": "Mesocephalic", "badge": "Head", "hemodynamics": "Average head and arch", "summary": "Average shape."},
+            {"name": "Dolichocephalic", "badge": "Head", "hemodynamics": "Long and narrow", "summary": "Narrow dental arches."},
+            {"name": "Brachycephalic", "badge": "Head", "hemodynamics": "Broad and short", "summary": "Broad dental arches."},
+            {"name": "Mesoprosopic", "badge": "Face", "hemodynamics": "Average", "summary": "Average facial form."},
+            {"name": "Euryprosopic", "badge": "Face", "hemodynamics": "Broad and short", "summary": "Short facial form."},
+            {"name": "Leptoprosopic", "badge": "Face", "hemodynamics": "Long and narrow", "summary": "Long face."}
+        ]
+    },
+    "dx_ch06_indices_advanced_aids": {
+        "title": "Gingival Index Scores (TOP p18)",
+        "types": [
+            {"name": "Score 0", "badge": "Normal", "hemodynamics": "No inflammation", "summary": "Normal gingiva."},
+            {"name": "Score 1", "badge": "Mild", "hemodynamics": "Slight color change, slight edema", "summary": "No bleeding on probing."},
+            {"name": "Score 2", "badge": "Moderate", "hemodynamics": "Redness, edema, glazing", "summary": "Bleeding on probing."},
+            {"name": "Score 3", "badge": "Severe", "hemodynamics": "Marked redness, ulceration", "summary": "Tendency to spontaneous bleeding."}
+        ]
+    },
+    "dx_ch06_diagnosis_treatment_plan": {
+        "title": "Phases of Treatment (TPD4 p90)",
+        "types": [
+            {"name": "Emergency", "badge": "1", "hemodynamics": "Relief of acute pain", "summary": "Emergency access opening."},
+            {"name": "Medical", "badge": "2", "hemodynamics": "Specialist referral", "summary": "With the pediatrician."},
+            {"name": "Preventive", "badge": "3", "hemodynamics": "Risk, sealant, fluoride", "summary": "Includes diet charts and ART."},
+            {"name": "Preparatory", "badge": "4", "hemodynamics": "Behavior, prophylaxis", "summary": "Interdisciplinary consultation."},
+            {"name": "Corrective", "badge": "5", "hemodynamics": "Active treatment", "summary": "Restorative, endodontic, surgical and others."},
+            {"name": "Maintenance", "badge": "6", "hemodynamics": "Recall", "summary": "One week to 6 months or 1 year."}
+        ]
+    },
     "intro_ch05_leadership_team": {
         "title": "Five Styles on the Managerial Grid (TPD4 p67)",
         "types": [
@@ -2960,6 +3002,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch06_lids",
+        "title": "Swollen Eyelid",
+        "clue": "A 6-year-old with a deeply carious maxillary molar has a puffy lower eyelid and no eye disease.",
+        "diagnosis": "Eyelid swelling from maxillary tooth inflammation",
+        "viva_pearl": "Puffiness also occurs in respiratory infection, sinusitis and allergy (TPD4 p85)."
+    },
+    {
+        "id": "spot_ch06_redflag",
+        "title": "Clean Mouth, Red Gums",
+        "clue": "Little plaque, profound gingival inflammation and mobile permanent teeth.",
+        "diagnosis": "Suspect a serious underlying disease",
+        "viva_pearl": "Prematurely exfoliating teeth are the third warning (TPD4 p87)."
+    },
+    {
+        "id": "spot_ch06_koplik",
+        "title": "White Specks before the Rash",
+        "clue": "A feverish child shows small spots on the buccal mucosa.",
+        "diagnosis": "Koplik's spots of early measles",
+        "viva_pearl": "Systemic disease may first show in the mucosa (TOP p16)."
+    },
+    {
         "id": "spot_ch05_forces",
         "title": "Four Arrows Point Inward",
         "clue": "A central box of rival firms with arrows from entrants, buyers, suppliers and substitutes.",
@@ -4355,6 +4418,28 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch06_phases",
+        "title": "Treatment Phases: TPD4 versus TOP",
+        "table": [
+            ["Feature", "A: TPD4 p90", "B: TOP p19"],
+            ["Number", "Six", "Five"],
+            ["Starts with", "Emergency, medical", "Systemic"],
+            ["Endodontics", "Corrective", "Preparatory"],
+            ["Recall", "1 week to 6 months or 1 year", "3-6 months"]
+        ]
+    },
+    {
+        "id": "comp_ch06_indices",
+        "title": "Plaque Index versus Gingival Index",
+        "table": [
+            ["Feature", "A: Plaque Index", "B: Gingival Index"],
+            ["Measures", "Soft deposits", "Gingivitis"],
+            ["Score 2", "Deposits seen with the naked eye", "Bleeding on probing"],
+            ["Result", "Excellent, good, fair, poor", "Mild, moderate, severe"],
+            ["Source", "TOP p16-17", "TOP p18"]
+        ]
+    },
     {
         "id": "comp_ch05_xy",
         "title": "Theory X versus Theory Y",
