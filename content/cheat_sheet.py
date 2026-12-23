@@ -24,8 +24,9 @@ CHAPTERS = [
             "Working length 2 to 3 mm short; minimum file 30 to 35; gutta percha contraindicated in primary teeth (TOP p360-361).",
             "Apexification: Ca(OH)2 2 mm short of apex, re-entry 6 to 24 months; MTA plug 3 to 4 mm, checked after 2 days (TPD4 p716-717).",
             "LSTR (Niigata, NIET): ciprofloxacin, metronidazole, minocycline 1:3:3 on the pulpal floor after EDTA; bidirectional spiral Musikant 1998; lentulo 15,000 rpm apical third (TPD4 p711, p715).",
-            "Trauma: upper central incisor 37 percent; Hallet 1954 four factors; Ellis and Davey 9 classes; Andreasen 1981 four groups (TPD p737-744).",
-            "Avulsion: DCNA 1995 cut-offs 20 and 60 minutes; HBSS pH 7.2, 320 mOsm/kg; IADT storage order milk, HBSS, saliva, saline (TPD p759-761; IADT 2 p2).",
+            "Trauma: upper central incisor 37 percent; Hallet 1954 four factors; Ellis and Davey 9 classes; Andreasen 1981 four groups (TPD4 p802-810).",
+            "Trauma, new in the 4th edition: Fried and Erickson 1995 (primary teeth, Classes I to VI); Spinas 2002 (crown lesions A to D, with b1, c1, d1 for pulp exposure) (TPD4 p810).",
+            "Avulsion: DCNA 1995 cut-offs 20 and 60 minutes; HBSS pH 7.2, 320 mOsm/kg; IADT storage order milk, HBSS, saliva, saline (TPD4 p824-826; IADT 2 p2).",
             "Behavior management: Wright 1975; Frankl scale 1962 with Wright's symbols; tell-show-do, Addleston 1959; HOME, Jordan 1920, 3-6 years, not more than 20-30 s (TPD p215-230; TOP p146-159).",
             "Sedation: nitrous oxide 30% with 70% oxygen, 100% oxygen 5 min after; oral midazolam 0.5-0.75 mg/kg; chloral hydrate 50 mg/kg; flumazenil 0.01 mg/kg; naloxone 0.1 mg/kg (TPD p243-253).",
             "Special child: mental retardation - one instruction at a time; cerebral palsy - stabilize the head; autism - consistency; blind - feel-show-do; deaf - face the patient (TPD p255-259). Third molars erupt at 17-21, roots by 25 (TOP p176-177).",
@@ -120,10 +121,11 @@ CHAPTERS = [
             "Who gave ideal requirements of primary root canal fillings? (Answer: Castagnola [TPD4 p711].)",
             "Who advocated the lentulospiral technique? (Answer: Kopel, 1970 [TPD4 p711].)",
             "List Frank's criteria for apexification. (Answer: Apex closed with minimum canal recession; closed with no change in root space; radiographic calcific bridge; definite stop on instrumentation [TPD4 p717].)",
-            "Who gave the four factors of dental trauma? (Answer: Hallet, 1954 [TPD p737].)",
-            "pH and osmolality of HBSS? (Answer: pH 7.2, 320 mOsm/kg [TPD p761].)",
-            "Root preparation for an avulsed tooth dry more than 60 minutes? (Answer: Citric acid, 2 percent stannous fluoride and doxycycline, 5 minutes each [TPD p759].)",
-            "Are avulsed primary teeth replanted? (Answer: No [TPD p767; IADT 3 p13].)",
+            "Who gave the four factors of dental trauma? (Answer: Hallet, 1954 [TPD4 p802].)",
+            "pH and osmolality of HBSS? (Answer: pH 7.2, 320 mOsm/kg [TPD4 p826].)",
+            "Root preparation for an avulsed tooth dry more than 60 minutes? (Answer: Citric acid, 2 percent stannous fluoride and doxycycline, 5 minutes each [TPD4 p824].)",
+            "Are avulsed primary teeth replanted? (Answer: No [TPD4 p830; IADT 3 p13].)",
+            "Pulp necrosis after intrusion of a permanent incisor? (Answer: 100 percent with closed apices, 62.5 percent with open apices; Andreasen [TPD4 p832].)",
             "Commonest mandibular fracture site in children? (Answer: Condyle, bilateral in about 20 percent [TPD p781].)",
             "Fluid bolus for shock in a traumatized child? (Answer: 20 mL/kg warm crystalloid [TPD p783].)",
             "Psychodynamic theories with years? (Answer: Freud 1905, Piaget 1952, Erikson 1963 [TPD p183].)",
@@ -280,16 +282,17 @@ CHAPTERS = [
                 "title": "3. Master Matrix: Traumatic Injuries to Anterior Teeth (Chapter 63)",
                 "content": """| Item | Author / source | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **Prevalence** | TPD p737; TOP p499 | Primary 11-30%; permanent 5-29% (TPD) / 6-29% (TOP) | Teeth: 37 / 18 / 6 / 3 percent |
+| **Prevalence** | TPD4 p802; TOP p499 | Primary 11-30%; permanent 5-29% (TPD4) / 6-29% (TOP) | Teeth: 37 / 18 / 6 / 3 percent |
 | **Factors of impact** | Hallet 1954 | Energy, resilience, shape, direction | Energy = mass x velocity |
 | **Classification** | Ellis and Davey; Andreasen 1981 | 9 classes; 4 groups (WHO-based) | WHO 873.60-873.69 |
-| **Complicated crown fracture** | TPD p748; TOP p520 | Capping vs pulpotomy | 4-5 min (TPD); 1 mm, 24 h; pulpotomy within 72 h (TOP) |
-| **Root fracture** | TPD p750-751; IADT 1 | Beam within 15-20 degrees | 0.5-7% / 2-4%; splint 2-3 months (TPD) / 4 weeks (IADT) |
-| **Luxations** | TPD p752-756 | Intrusion shorter, extrusion longer | Wait 3 months (1-2 mm); splint 2-3 weeks; lateral 2 / 6-8 weeks |
-| **Avulsion** | DCNA 1995 (TPD p759) | Less than 20 / 20-60 / more than 60 min | Survival 51-89%, PDL 9-50%, pulp 4-15% |
-| **Storage media** | TPD p760-762; IADT 2 | HBSS best; IADT order milk, HBSS, saliva, saline | HBSS pH 7.2, 320 mOsm/kg; milk 20 min |
-| **Composite splint** | TPD p765; IADT | Middle third, one abutment each side | 37% acid 30 s; wire up to 0.4 mm |
-| **Primary dentition** | TPD p765-767; IADT 3 | Never replant; protect successor | Intrusion re-erupts 2-4 months (TPD) / 6 months; 23 / 12 / 2 percent defects |"""
+| **Newer classifications** | Fried and Erickson 1995; Spinas 2002 (TPD4 p810) | Primary teeth I to VI; crown lesions A to D | b1, c1, d1 = pulp exposed; C = at least a third of the crown |
+| **Complicated crown fracture** | TPD4 p814; TOP p520 | Capping vs pulpotomy | 4-5 min (TPD4); 1 mm, 24 h; pulpotomy within 72 h (TOP) |
+| **Root fracture** | TPD4 p816-817; IADT 1 | Beam within 15-20 degrees | 0.5-7% / 2-4%; splint 2-3 months (TPD4) / 4 weeks (IADT) |
+| **Luxations** | TPD4 p818-821 | Intrusion shorter, extrusion longer | Wait 3 months (1-2 mm); splint 2-3 weeks; lateral 2 / 6-8 weeks |
+| **Avulsion** | DCNA 1995 (TPD4 p824) | Less than 20 / 20-60 / more than 60 min | Survival 51-89%, PDL 9-50%, pulp 4-15% |
+| **Storage media** | TPD4 p825-827; IADT 2 | HBSS best; IADT order milk, HBSS, saliva, saline | HBSS pH 7.2, 320 mOsm/kg; milk 20 min |
+| **Composite splint** | TPD4 p829; IADT | Middle third, one abutment each side | 37% acid 30 s; wire up to 0.4 mm |
+| **Primary dentition** | TPD4 p829-831; IADT 3 | Never replant; protect successor | Intrusion re-erupts 2-4 months (TPD4) / 6 months; 23 / 12 / 2 percent defects |"""
             },
             {
                 "title": "4. Master Matrix: Maxillofacial Trauma in Children (Chapter 65)",

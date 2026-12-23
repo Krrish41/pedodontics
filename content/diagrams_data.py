@@ -364,7 +364,7 @@ def _incisor(x, y, s=1.0, fill="#13223e"):
 
 
 def _svg_ch63_classification():
-    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="ELLIS AND DAVEY CLASSES AND HALLET'S FACTORS (TPD p737-740)"),
+    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="ELLIS AND DAVEY CLASSES AND HALLET'S FACTORS (TPD4 p802, p806)"),
              '<rect x="24" y="50" width="440" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>']
     cols = [(90, "Class I", "Enamel only", 62), (190, "Class II", "Enamel + dentin", 92), (290, "Class III", "Pulp exposed", 118), (390, "Class VI", "Root fracture", 200)]
     for x, cls, lab, fy in cols:
@@ -377,7 +377,7 @@ def _svg_ch63_classification():
         parts.append(f'<text x="{x}" y="348" fill="#e2e8f0" font-size="10.5" text-anchor="middle">{lab}</text>')
     parts.append('''
             <text x="244" y="384" fill="#94a3b8" font-size="10.5" text-anchor="middle">IV nonvital | V avulsion | VII displacement</text>
-            <text x="244" y="402" fill="#94a3b8" font-size="10.5" text-anchor="middle">VIII crown en masse (TPD displacement / TOP replacement)</text>
+            <text x="244" y="402" fill="#94a3b8" font-size="10.5" text-anchor="middle">VIII crown en masse (TPD4 displacement / TOP replacement)</text>
             <text x="244" y="420" fill="#94a3b8" font-size="10.5" text-anchor="middle">IX primary teeth (Cohen: cracked tooth; Mathewson: cyclic dislocation)</text>
             <rect x="480" y="50" width="316" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
             <text x="638" y="76" fill="#fda4af" font-size="12.5" font-weight="700" text-anchor="middle">HALLET (1954): EXTENT OF TRAUMA</text>
@@ -407,7 +407,7 @@ def _svg_ch63_examination():
              ("Percussion: metallic = locked in bone; dull = subluxation / extrusion", "#38bdf8"),
              ("Sensibility tests (baseline; not in primary teeth - IADT)", "#a78bfa"),
              ("Radiographs: 3 periapicals + occlusal + lower incisors (IADT)", "#e2e8f0")]
-    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="EXAMINATION OF THE TRAUMATIZED CHILD (TPD p744-747; TOP p510-514)")]
+    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="EXAMINATION OF THE TRAUMATIZED CHILD (TPD4 p810-813; TOP p510-514)")]
     for i, (txt, col) in enumerate(steps):
         y = 52 + i * 51
         parts.append(f'<rect x="130" y="{y}" width="560" height="38" rx="8" fill="#101a33" stroke="{col}" stroke-width="1.6"/>')
@@ -419,7 +419,7 @@ def _svg_ch63_examination():
 
 
 def _svg_ch63_root_fracture():
-    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="ROOT FRACTURE LEVELS AND MANAGEMENT (TPD p751; TOP p528; IADT 1 Table 7)"),
+    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="ROOT FRACTURE LEVELS AND MANAGEMENT (TPD4 p817; TOP p528; IADT 1 Table 7)"),
              '<rect x="24" y="50" width="360" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>',
              '<rect x="60" y="230" width="290" height="200" fill="#1e293b" opacity="0.7"/>',
              '<text x="330" y="446" fill="#94a3b8" font-size="10" text-anchor="end">Alveolar bone</text>',
@@ -431,15 +431,15 @@ def _svg_ch63_root_fracture():
              '<text x="204" y="140" fill="#cbd5e1" font-size="10" text-anchor="middle">Labial wire-composite splint</text>',
              '''<rect x="400" y="50" width="396" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
             <text x="598" y="80" fill="#fbbf24" font-size="12.5" font-weight="700" text-anchor="middle">CERVICAL THIRD (near gingival margin)</text>
-            <text x="598" y="100" fill="#e2e8f0" font-size="10.5" text-anchor="middle">TPD: orthodontic / surgical extrusion, crown</text>
+            <text x="598" y="100" fill="#e2e8f0" font-size="10.5" text-anchor="middle">TPD4: orthodontic / surgical extrusion, crown</text>
             <text x="598" y="116" fill="#e2e8f0" font-size="10.5" text-anchor="middle">TOP: root canal or extraction</text>
             <text x="598" y="132" fill="#94a3b8" font-size="10" text-anchor="middle">IADT: flexible splint up to 4 months</text>
             <text x="598" y="176" fill="#fb7185" font-size="12.5" font-weight="700" text-anchor="middle">MIDDLE THIRD</text>
-            <text x="598" y="196" fill="#e2e8f0" font-size="10.5" text-anchor="middle">TPD: extraction</text>
+            <text x="598" y="196" fill="#e2e8f0" font-size="10.5" text-anchor="middle">TPD4: extraction</text>
             <text x="598" y="212" fill="#e2e8f0" font-size="10.5" text-anchor="middle">TOP: splint 2-3 months (Andreasen 1981)</text>
             <text x="598" y="228" fill="#94a3b8" font-size="10" text-anchor="middle">IADT: reposition, flexible splint 4 weeks</text>
             <text x="598" y="272" fill="#38bdf8" font-size="12.5" font-weight="700" text-anchor="middle">APICAL THIRD</text>
-            <text x="598" y="292" fill="#e2e8f0" font-size="10.5" text-anchor="middle">TPD: obturate to working length +</text>
+            <text x="598" y="292" fill="#e2e8f0" font-size="10.5" text-anchor="middle">TPD4: obturate to working length +</text>
             <text x="598" y="308" fill="#e2e8f0" font-size="10.5" text-anchor="middle">apical surgery to remove fragment</text>
             <text x="598" y="324" fill="#94a3b8" font-size="10" text-anchor="middle">Best prognosis; pulp often stays vital</text>
             <text x="598" y="372" fill="#fda4af" font-size="11" text-anchor="middle">Beam within 15-20 degrees of fracture plane</text>
@@ -455,7 +455,7 @@ def _svg_ch63_luxation():
              ("INTRUSION", 26, 0, "Crown shorter", "Apical PDL obliterated"),
              ("EXTRUSION", -26, 0, "Crown longer", "PDL widened"),
              ("LATERAL", 0, 1, "Crown palatal, apex labial", "PDL wide / crushed")]
-    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="LUXATION INJURIES (TPD p752-756; IADT 1 Tables 9-13)")]
+    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="LUXATION INJURIES (TPD4 p818-821; IADT 1 Tables 9-13)")]
     for i, (name, dy, tilt, l1, l2) in enumerate(items):
         cx = 90 + i * 160
         parts.append(f'<rect x="{cx - 72}" y="50" width="144" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.2" rx="8"/>')
@@ -473,7 +473,7 @@ def _svg_ch63_luxation():
 
 
 def _svg_ch63_avulsion():
-    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="AVULSION: DCNA 1995 ROOT PREPARATION AND HEALING TYPES (TPD p759-763)") + '''
+    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="AVULSION: DCNA 1995 ROOT PREPARATION AND HEALING TYPES (TPD4 p824-828)") + '''
             <rect x="24" y="50" width="470" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
             <rect x="170" y="62" width="180" height="32" rx="8" fill="#1e293b" stroke="#fbbf24"/>
             <text x="260" y="83" fill="#e2e8f0" font-size="11.5" text-anchor="middle">Avulsed permanent tooth</text>
@@ -519,7 +519,7 @@ def _svg_ch63_avulsion():
 
 
 def _svg_ch63_splint():
-    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="WIRE-COMPOSITE SPLINT (TPD p765; IADT 1 p13; IADT 2 p5)"),
+    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="WIRE-COMPOSITE SPLINT (TPD4 p829; IADT 1 p13; IADT 2 p5)"),
              '<rect x="24" y="50" width="772" height="270" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>']
     labels = ["13", "12", "11", "21", "22", "23"]
     for i, lab in enumerate(labels):
@@ -545,7 +545,7 @@ def _svg_ch63_splint():
 
 
 def _svg_ch63_primary():
-    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="PRIMARY INCISOR TRAUMA AND THE SUCCESSOR GERM (TPD p765-767; IADT 3)") + '''
+    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="PRIMARY INCISOR TRAUMA AND THE SUCCESSOR GERM (TPD4 p829-831; IADT 3)") + '''
             <rect x="24" y="50" width="370" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
             <text x="209" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">A. APEX DISPLACED LABIALLY</text>
             <rect x="44" y="170" width="330" height="200" fill="#1e293b" opacity="0.75"/>
@@ -554,7 +554,7 @@ def _svg_ch63_primary():
             <text x="250" y="304" fill="#fecdd3" font-size="10" text-anchor="middle">Successor</text>
             <text x="209" y="396" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Image foreshortened; away from germ</text>
             <text x="209" y="414" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Allow spontaneous re-eruption</text>
-            <text x="209" y="432" fill="#94a3b8" font-size="10" text-anchor="middle">TPD 2-4 months; TOP / IADT within 6 months</text>
+            <text x="209" y="432" fill="#94a3b8" font-size="10" text-anchor="middle">TPD4 2-4 months; TOP / IADT within 6 months</text>
             <rect x="410" y="50" width="386" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
             <text x="603" y="74" fill="#f87171" font-size="12" font-weight="700" text-anchor="middle">B. APEX DISPLACED INTO THE GERM</text>
             <rect x="430" y="170" width="346" height="200" fill="#1e293b" opacity="0.75"/>
@@ -567,7 +567,7 @@ def _svg_ch63_primary():
             <text x="700" y="250" fill="#fbbf24" font-size="10">hypoplasia 12%</text>
             <text x="700" y="272" fill="#fbbf24" font-size="10">Dilaceration,</text>
             <text x="700" y="286" fill="#fbbf24" font-size="10">root arrest 2%</text>
-            <text x="603" y="396" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Image elongated. TPD / TOP: extract if obstructing</text>
+            <text x="603" y="396" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Image elongated. TPD4 / TOP: extract if obstructing</text>
             <text x="603" y="414" fill="#e2e8f0" font-size="10.5" text-anchor="middle">IADT 2020: immediate extraction no longer advised</text>
             <text x="603" y="432" fill="#94a3b8" font-size="10" text-anchor="middle">Avulsed primary teeth are never replanted</text>
         </svg>''')
@@ -14751,51 +14751,54 @@ FLASHCARDS = {
         {"q": "MTA apical plug depth and check?", "a": "Apical 3 to 4 mm; hardening checked after 2 days; recall 3-6 months (TPD4 p717)."}
     ],
     "surg_ch63_classification_etiology": [
-        {"q": "Prevalence of dental trauma in primary and permanent teeth?", "a": "11-30 percent and 5-29 percent (TPD p737); 6-29 percent permanent (TOP p499)."},
-        {"q": "Hallet's four factors (1954)?", "a": "Energy of impact, resilience, shape and direction of the impacting object or force (TPD p737)."},
-        {"q": "Ellis and Davey Class IV and IX?", "a": "IV: traumatized tooth that becomes nonvital; IX: traumatic injuries of primary teeth (TPD p740)."},
-        {"q": "Four groups of Andreasen (1981)?", "a": "Hard dental tissues and pulp; periodontal tissues; supporting bone; gingiva and oral mucosa (TPD p744)."},
-        {"q": "Most commonly injured tooth?", "a": "Upper central incisor, 37 percent (TPD p737)."}
+        {"q": "Prevalence of dental trauma in primary and permanent teeth?", "a": "11-30 percent and 5-29 percent (TPD4 p802); 6-29 percent permanent (TOP p499)."},
+        {"q": "Hallet's four factors (1954)?", "a": "Energy of impact, resilience, shape and direction of the impacting object or force (TPD4 p802)."},
+        {"q": "Ellis and Davey Class IV and IX?", "a": "IV: traumatized tooth that becomes nonvital; IX: traumatic injuries of primary teeth (TPD4 p806)."},
+        {"q": "Four groups of Andreasen (1981)?", "a": "Hard dental tissues and pulp; periodontal tissues; supporting bone; gingiva and oral mucosa (TPD4 p810)."},
+        {"q": "Most commonly injured tooth?", "a": "Upper central incisor, 37 percent (TPD4 p802)."},
+        {"q": "Spinas classification (2002)?", "a": "A enamel; B enamel-dentin with an angle and the incisal edge; C at least a third of the crown; D crown-root. Subclasses b1, c1, d1: pulp exposed (TPD4 p810)."},
+        {"q": "Fried and Erickson classes for primary teeth?", "a": "I enamel; II enamel and dentin; III small pulp exposure; IV significant pulp exposure; V complete loss; VI root fracture (TPD4 p810)."}
     ],
     "surg_ch63_examination_diagnosis": [
-        {"q": "Signs of cerebral involvement?", "a": "Amnesia, unconsciousness, drowsiness, vomiting or headache (TPD p746)."},
-        {"q": "Metallic versus dull percussion sound?", "a": "Metallic: locked in bone; dull: subluxation or extrusive luxation (TPD p746)."},
+        {"q": "Signs of cerebral involvement?", "a": "Amnesia, unconsciousness, drowsiness, vomiting or headache (TPD4 p812)."},
+        {"q": "Metallic versus dull percussion sound?", "a": "Metallic: locked in bone; dull: subluxation or extrusive luxation (TPD4 p812-813)."},
         {"q": "Laser Doppler and pulse oximetry for pulp - who?", "a": "Gazelius et al 1986; Curt Goho 1999 (TOP p514)."},
         {"q": "IADT radiographic series?", "a": "Three parallel periapicals (midline, right lateral, left lateral), one maxillary occlusal, one lower incisor periapical (IADT 1, p2)."},
         {"q": "Review schedule after trauma (TOP)?", "a": "1 month, 3 months, then every 6 months for at least 2 years (TOP p529)."}
     ],
     "surg_ch63_crown_root_fractures": [
-        {"q": "Pulp capping criterion after complicated crown fracture (TPD)?", "a": "Small exposure exposed not more than 4 to 5 minutes; beyond 5 minutes pulpotomy / RCT (TPD p748)."},
+        {"q": "Pulp capping criterion after complicated crown fracture (TPD4)?", "a": "Small exposure exposed not more than 4 to 5 minutes; beyond 5 minutes pulpotomy / RCT (TPD4 p814)."},
         {"q": "TOP criteria for pulp capping?", "a": "Exposure less than 1 mm, not over 24 hours, minimal hemorrhage (TOP p520)."},
         {"q": "Tubules per square mm of dentin?", "a": "20,000 to 45,000 (TOP p519)."},
-        {"q": "Root fracture splinting?", "a": "TPD rigid 2-3 months; IADT flexible 4 weeks, cervical up to 4 months (TPD p751; IADT 1, Table 7)."},
-        {"q": "Vertical root fracture other name and treatment?", "a": "Cracked tooth syndrome; extraction (single root) or hemisection (multi-rooted) (TPD p752)."}
+        {"q": "Root fracture splinting?", "a": "TPD4 rigid 2-3 months; IADT flexible 4 weeks, cervical up to 4 months (TPD4 p817; IADT 1, Table 7)."},
+        {"q": "Vertical root fracture other name and treatment?", "a": "Cracked tooth syndrome; extraction (single root) or hemisection (multi-rooted) (TPD4 p817-818)."}
     ],
     "surg_ch63_luxation_injuries": [
-        {"q": "Define subluxation.", "a": "Injury to supporting structures with abnormal loosening but without clinically or radiographically demonstrable displacement (TPD p752)."},
-        {"q": "Radiograph of intrusion versus lateral luxation?", "a": "Intrusion: apical PDL obliterated; lateral: PDL widened one side, lamina dura crushed other side (TPD p753, p756)."},
-        {"q": "Minor intrusion (1-2 mm) management?", "a": "Wait up to 3 months for spontaneous eruption (TPD p753)."},
-        {"q": "Splint periods: extrusion and lateral luxation (TPD)?", "a": "Extrusion 2-3 weeks; lateral 2 weeks, 6-8 weeks with marginal bone breakdown (TPD p754, p756)."},
-        {"q": "IADT intrusion of mature tooth 3-7 mm?", "a": "Reposition surgically (preferably) or orthodontically; RCT at 2 weeks (IADT 1, Table 13)."}
+        {"q": "Define subluxation.", "a": "Injury to supporting structures with abnormal loosening but without clinically or radiographically demonstrable displacement (TPD4 p818)."},
+        {"q": "Radiograph of intrusion versus lateral luxation?", "a": "Intrusion: apical PDL obliterated; lateral: PDL widened one side, lamina dura crushed other side (TPD4 p819, p821)."},
+        {"q": "Minor intrusion (1-2 mm) management?", "a": "Wait up to 3 months for spontaneous eruption (TPD4 p819)."},
+        {"q": "Splint periods: extrusion and lateral luxation (TPD4)?", "a": "Extrusion 2-3 weeks; lateral 2 weeks, 6-8 weeks with marginal bone breakdown (TPD4 p820-821)."},
+        {"q": "IADT intrusion of mature tooth 3-7 mm?", "a": "Reposition surgically (preferably) or orthodontically; RCT at 2 weeks (IADT 1, Table 13)."},
+        {"q": "Pulp necrosis after intrusion: closed versus open apex?", "a": "100 percent versus 62.5 percent (Andreasen, TPD4 p832)."}
     ],
     "surg_ch63_avulsion_reimplantation": [
-        {"q": "Avulsion prognosis figures?", "a": "Survival 51-89%, PDL healing 9-50%, pulp healing 4-15% (TPD p757)."},
-        {"q": "Root preparation when dry more than 60 minutes?", "a": "Citric acid 5 min, 2% stannous fluoride 5 min, doxycycline 5 min; extraoral RCT (TPD p759)."},
-        {"q": "HBSS pH, osmolality, shelf life?", "a": "pH 7.2, 320 mOsm/kg, 2 years; Save-A-Tooth (TPD p761)."},
+        {"q": "Avulsion prognosis figures?", "a": "Survival 51-89%, PDL healing 9-50%, pulp healing 4-15% (TPD4 p822)."},
+        {"q": "Root preparation when dry more than 60 minutes?", "a": "Citric acid 5 min, 2% stannous fluoride 5 min, doxycycline 5 min; extraoral RCT (TPD4 p824)."},
+        {"q": "HBSS pH, osmolality, shelf life?", "a": "pH 7.2, 320 mOsm/kg, 2 years; Save-A-Tooth (TPD4 p826)."},
         {"q": "IADT storage order?", "a": "Milk, HBSS, saliva, saline; water better than drying (IADT 2, p2)."},
-        {"q": "Four healing reactions?", "a": "Normal PDL, surface resorption, replacement resorption (ankylosis), inflammatory resorption (TPD p762-763)."}
+        {"q": "Four healing reactions?", "a": "Normal PDL, surface resorption, replacement resorption (ankylosis), inflammatory resorption (TPD4 p827-828)."}
     ],
     "surg_ch63_splinting": [
-        {"q": "Define a splint.", "a": "A rigid or flexible device that maintains in position a displaced or movable part; also keeps in place and protects an injured part (TPD p764)."},
-        {"q": "Etching for a composite splint?", "a": "Middle 1/3rd of the crown, 37% phosphoric acid, 30 seconds (TPD p765)."},
-        {"q": "Classifications of splints?", "a": "Ross, Wiesgold and Wright (1968); Grant (1988) (TPD p764)."},
+        {"q": "Define a splint.", "a": "A rigid or flexible device that maintains in position a displaced or movable part; also keeps in place and protects an injured part (TPD4 p828)."},
+        {"q": "Etching for a composite splint?", "a": "Middle 1/3rd of the crown, 37% phosphoric acid, 30 seconds (TPD4 p829)."},
+        {"q": "Classifications of splints?", "a": "Ross, Wiesgold and Wright (1968); Grant (1988) (TPD4 p829)."},
         {"q": "SVED splint?", "a": "Removable acrylic splint over the occlusal / incisal surface (TOP p528)."},
         {"q": "IADT flexible splint material?", "a": "Stainless steel wire up to 0.4 mm or nylon 0.13-0.25 mm (IADT 2, p5)."}
     ],
     "surg_ch63_primary_dentition_trauma": [
-        {"q": "Primary intrusion threshold (TPD)?", "a": "Less than three-quarters of crown intruded: allow re-eruption in 2-4 months; more may need extraction (TPD p766)."},
-        {"q": "Why not replant avulsed primary teeth?", "a": "Necrosis, infection, damage to the successor; above all aspiration risk (TPD p767; IADT 3, p13)."},
-        {"q": "Effects on successor and frequencies?", "a": "Discoloration 23%, with circular hypoplasia 12%, root arrest 2%; dilaceration, odontoma-like, root duplication (TPD p765-766)."},
+        {"q": "Primary intrusion threshold (TPD4)?", "a": "Less than three-quarters of crown intruded: allow re-eruption in 2-4 months; more may need extraction (TPD4 p830)."},
+        {"q": "Why not replant avulsed primary teeth?", "a": "Necrosis, infection, damage to the successor; above all aspiration risk (TPD4 p830; IADT 3, p13)."},
+        {"q": "Effects on successor and frequencies?", "a": "Discoloration 23%, with circular hypoplasia 12%, root arrest 2%; dilaceration, odontoma-like, root duplication (TPD4 p830-831)."},
         {"q": "Black versus yellow traumatized primary incisor?", "a": "Black: nonvital - pulpectomy; yellow: calcific - observe (TOP p530)."},
         {"q": "Primary prevention of dental injuries?", "a": "General safety measures, early treatment of large overjet, mouthguards (Welbury and Murray 1990, TOP p532)."}
     ],

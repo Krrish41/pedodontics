@@ -57557,13 +57557,14 @@ Draw the **three-step bleeding ladder** (pressure, hot salt water, socket pack) 
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 18 min read
 
 ### High-Yield Key Points
-- An injury can be defined as an interruption in the continuity of tissues; healing is either repair (continuity restored, anatomy and function differ) or regeneration (both restored) (TPD Reference, p736).
-- Prevalence: primary dentition 11 to 30 percent; permanent dentition 5 to 29 percent (TPD Reference, p737) or 6 to 29 percent (TOP Reference, p499).
-- Teeth involved: upper central incisor 37 percent, lower central incisor 18 percent, lower lateral incisor 6 percent, upper lateral incisor 3 percent (TPD Reference, p737; TOP Reference, p499).
-- Most frequent injury: luxation in primary teeth, uncomplicated crown fracture in permanent teeth (TPD Reference, p737).
-- Hallet (1954) gave four factors governing the extent of trauma: energy of impact, resilience, shape and direction of the impacting object or force (TPD Reference, p737; TOP Reference, p505).
-- Ellis and Davey classification has nine classes; Class IX is traumatic injuries of primary teeth (TPD Reference, p740; TOP Reference, p507).
-- Andreasen (1981) modified the WHO system into four groups: hard dental tissues and pulp, periodontal tissues, supporting bone, gingiva and oral mucosa; it applies to both dentitions (TPD Reference, p744; TOP Reference, p507-509).
+- An injury can be defined as an interruption in the continuity of tissues; healing is either repair (continuity restored, anatomy and function differ) or regeneration (both restored) (TPD4 Reference, p801).
+- Prevalence: primary dentition 11 to 30 percent; permanent dentition 5 to 29 percent (TPD4 Reference, p802) or 6 to 29 percent (TOP Reference, p499).
+- Teeth involved: upper central incisor 37 percent, lower central incisor 18 percent, lower lateral incisor 6 percent, upper lateral incisor 3 percent (TPD4 Reference, p802; TOP Reference, p499).
+- Most frequent injury: luxation in primary teeth, uncomplicated crown fracture in permanent teeth (TPD4 Reference, p802).
+- Hallet (1954) gave four factors governing the extent of trauma: energy of impact, resilience, shape and direction of the impacting object or force (TPD4 Reference, p802; TOP Reference, p505).
+- Ellis and Davey classification has nine classes; Class IX is traumatic injuries of primary teeth (TPD4 Reference, p805; TOP Reference, p507).
+- Andreasen (1981) modified the WHO system into four groups: hard dental tissues and pulp, periodontal tissues, supporting bone, gingiva and oral mucosa; it applies to both dentitions (TPD4 Reference, p810; TOP Reference, p507-509).
+- New in the 4th edition: Fried and Erickson (1995) for primary teeth, six classes plus concussion, subluxation and luxation; Spinas (2002) for crown lesions, classes A to D with subclasses b1, c1 and d1 for pulp exposure (TPD4 Reference, p810).
 - Accident-prone profile: increased overjet with protruding upper incisors and insufficient lip closure, Class II division 1 malocclusion (TOP Reference, p503).
 
 > [!TIP]
@@ -57578,13 +57579,13 @@ Draw the **three-step bleeding ladder** (pressure, hot salt water, socket pack) 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Enumerate the classifications of traumatic injuries to anterior teeth and explain Andreasen's classification in detail. (Textbook questionnaire item 1, *TPD Reference, p768*.)
-* **Long Essay (15 Marks):** Explain the Ellis and Davey classification and give the management of a Class IV injury. (Questionnaire item 2, *TPD Reference, p768*.)
+* **Long Essay (15 Marks):** Enumerate the classifications of traumatic injuries to anterior teeth and explain Andreasen's classification in detail. (Textbook questionnaire item 1, *TPD4 Reference, p833*.)
+* **Long Essay (15 Marks):** Explain the Ellis and Davey classification and give the management of a Class IV injury. (Questionnaire item 2, *TPD4 Reference, p833*.)
 * **Short Notes (5 Marks each):** (a) Hallet's factors influencing dental trauma; (b) Etiology and predisposing factors of dental injuries in children; (c) Response of oral tissues to trauma; (d) Classify injuries to the permanent teeth in a pediatric patient (*TOP Reference, p532*).
-* **Brief Answers (2 Marks each):** (1) Which tooth is most commonly injured and in what percentage? (2) Most common injury in primary and in permanent teeth? (3) Give Ellis Class IX; (4) Who gave the four factors of impact and in which year? (5) Which WHO code denotes avulsion?
+* **Brief Answers (2 Marks each):** (1) Which tooth is most commonly injured and in what percentage? (2) Most common injury in primary and in permanent teeth? (3) Give Ellis Class IX; (4) Who gave the four factors of impact and in which year? (5) Which WHO code denotes avulsion? (6) What does subclass c1 of Spinas mean? (7) Give Fried and Erickson Class IV.
 
 ### Formal Verbatim Definitions
-> **Injury (TPD):** "An injury can be defined as an interruption in the continuity of tissues. The result of this process can either be tissue repair, where the continuity is restored but the healed tissue differs in anatomy and function or tissue regeneration, where both anatomy and function are restored." *(TPD Reference, p736)*
+> **Injury (TPD4):** "An injury can be defined as an interruption in the continuity of tissues. The result of this process can either be tissue repair, where the continuity is restored but the healed tissue differs in anatomy and function or tissue regeneration, where both anatomy and function are restored." *(TPD4 Reference, p801)*
 
 > **Trauma (TOP):** "Trauma refers to injury; damage; impairment; external violence producing injury or degeneration." *(TOP Reference, p498)*
 
@@ -57596,12 +57597,12 @@ Draw the **three-step bleeding ladder** (pressure, hot salt water, socket pack) 
 
 > **Traumatic injury (TOP):** "It may be defined as a damage to a part of the body tissue." *(TOP Reference, p498)*
 
-Dental tissues are unique in comparison to most other tissues in the body due to their ability to completely regenerate *(TPD Reference, p736)*. Traumatic injuries often have medico-legal implications, so accurate documentation with a simple and systematic recording method is essential *(TOP Reference, p506)*.
+Dental tissues are unique in comparison to most other tissues in the body due to their ability to completely regenerate *(TPD4 Reference, p801)*. Traumatic injuries often have medico-legal implications, so accurate documentation with a simple and systematic recording method is essential *(TOP Reference, p506)*.
 
 
 #### 2. Epidemiology: Incidence, Age, Sex and Teeth Involved
 
-### Incidence and Prevalence *(TPD Reference, p737)*
+### Incidence and Prevalence *(TPD4 Reference, p802)*
 * Prevalence in primary dentition is **11 to 30 percent** and permanent dentition **5 to 29 percent** (Table 63.1).
 * Boys show more frequency than girls in permanent teeth; **no significant sex difference in primary teeth**.
 * Peak incidence in boys is **2 to 4 years and 9 to 10 years**, and in girls **2 to 3 years**.
@@ -57615,7 +57616,7 @@ Dental tissues are unique in comparison to most other tissues in the body due to
 * **Seasonal variation:** the frequency of injuries increases during the **winter months**.
 * One peak incidence period for dental injuries is just before school age, mainly the result of falls *(TOP Reference, p503)*.
 
-### Teeth Involved *(TPD Reference, p737; TOP Reference, p499)*
+### Teeth Involved *(TPD4 Reference, p802; TOP Reference, p499)*
 | Tooth | Percentage |
 | :--- | :--- |
 | Upper central incisor | 37 percent |
@@ -57626,7 +57627,33 @@ Dental tissues are unique in comparison to most other tissues in the body due to
 ### IADT Guideline figures *(IADT Guideline 3, p1)*
 * For children aged 0 to 6 years, oral injuries account for **18%** of all physical injuries and the mouth is the second most common area injured; world prevalence of TDIs to primary teeth **22.7%**; most commonly between **2 and 6 years**, injuries to periodontal tissues occurring most frequently.
 
-### Distribution of Cause of Injury *(TPD Reference, p737)*
+### Survey Charts in an 11 to 13 Year Sample (Figs 63.1A to H) *(TPD4 Reference, p804)*
+| Chart | Values |
+| :--- | :--- |
+| A. Sample by sex | Male 57.20%, female 42.80% |
+| B. Sample by age | 11 years 45.9%, 12 years 29.7%, 13 years 24.5% |
+| C. Prevalence of traumatic dental injury (TDI) | Present **11.5%**, absent 88.5% |
+| D. TDI by gender | Male **78.5%**, female 21.5% |
+| E. TDI by age (present / absent) | 11 years 34.2% / 47.4%; 12 years 33.8% / 29.3%; 13 years 32% / 23.4% |
+| F. Number of fractured teeth per child | One 86.1%, two 12.7%, three 1.3% |
+| G. Cause of fracture | **Fall 57.0%**, sports 15.2%, accidents 12.7%, fight 6.3%, collision 5.1%, assaults 3.8% |
+| H. Ellis and Davey class | **Class I 39.2%**, Class II 35.4%, Class III 20.3%, Class IV 2.5%, Class IX 2.5% |
+
+The book prints the charts without naming the study they come from.
+
+### Research on Dental Traumatology: Epidemiology *(TPD4 Reference, p832)*
+| Study | Finding |
+| :--- | :--- |
+| **Oikarinen et al (1987)** | Falls were the commonest cause (**64.46%**): while playing sports, chasing each other, walking unguardedly, walking along a swimming pool, slipping in rain or snow. Most injuries were outdoors (**51.17%**); most indoor injuries happened at school |
+| **Ge L et al (2005)** | Crown fracture without pulp exposure commonest (**37.3%**), then crown fracture with pulp exposure (**33.9%**); no difference of patient distribution in the other trauma types |
+| **Onetto JE et al (1994)** | Highest occurrence at **9 to 10 years**: children are more active and often lack motor coordination, so they cannot precisely evaluate velocity and danger |
+| **Castro JC et al (2005)** | Maxillary anterior teeth affected in **97.07%**; one tooth involved in 54.49%, both central incisors in 31.45% |
+| **Bhavya DP et al (2013)** | Primary teeth, cross-sectional survey: enamel fracture **55.6%**, dentin fracture 9.6%; least prevalent were fractures involving pulp (2%) and tooth discoloration (3.6%) |
+| **Arikan V et al (2010)** | Most trauma between **2 and 4 years**; lateral luxation commonest (**33.3%**); most injuries (33.3%) presented in **May**; treatment was follow-up only 39.4%, extraction 29.3%, RCT 12.1% |
+
+**Differences to note:** TPD4 text gives luxation as the commonest primary tooth injury *(p802)*, as Arikan found, but Bhavya found enamel fracture. Arikan's peak month is May; TOP says injuries increase in the winter months *(TOP Reference, p499)*.
+
+### Distribution of Cause of Injury *(TPD Reference, p737; table not repeated in the 4th edition)*
 | Cause of tooth fracture | Frequency | Percent |
 | :--- | :--- | :--- |
 | Fall | 107 | 66.0 |
@@ -57682,7 +57709,7 @@ Dental tissues are unique in comparison to most other tissues in the body due to
 | Sweden | Borssen | 1997 | 1-16 years | 35% |
 | Spain | Zaragosa | 1998 | 6-12 years | 5.7% |
 
-### Reported Frequencies in Various Countries (Table 63.1) *(TPD Reference, p739)*
+### Reported Frequencies in Various Countries (Table 63.1) *(TPD4 Reference, p803)*
 | Examiner | Year | Country | Age | Sample | Injured (No.) | % |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Kessler | 1922-37 | Germany | - | 40.203 | 1.857 | 4.6 |
@@ -57733,7 +57760,7 @@ Dental tissues are unique in comparison to most other tissues in the body due to
 
 #### 3. Etiology and Predisposing Factors
 
-### Etiology *(TPD Reference, p737)*
+### Etiology *(TPD4 Reference, p802)*
 1. Falls in infancy.
 2. Child abuse - battered child syndrome.
 3. Sports injuries.
@@ -57769,7 +57796,7 @@ Dental tissues are unique in comparison to most other tissues in the body due to
 
 #### 4. Classification of Traumatic Injuries (Part 1): History and Numeric Systems
 
-### History of Dental Traumatic Injury Classifications (Table 63.2) *(TPD Reference, p740)*
+### History of Dental Traumatic Injury Classifications (Table 63.2) *(TPD4 Reference, p805)*
 | Year | Author and contribution |
 | :--- | :--- |
 | 1936 | Brauer classified fractures of anterior teeth |
@@ -57798,8 +57825,9 @@ Dental tissues are unique in comparison to most other tissues in the body due to
 | 2002 | Spinas and Altana classified crown fractures of teeth |
 | 2007 | Berman, Blanco and Cohen classified tooth injuries into crown fractures, root fractures and luxation injuries |
 
-### Sweet's Classification (1955) *(TPD Reference, p740)*
+### Sweet's Classification (1955) *(TPD4 Reference, p805)*
 Based on the anatomy and morphology of the tooth; **disadvantage:** no stress on injuries to supporting structures, soft tissue and bone; indicated more towards permanent than primary teeth.
+
 | Class | Description (as printed) |
 | :--- | :--- |
 | I | A simple of crown exposing no dentition |
@@ -57810,7 +57838,7 @@ Based on the anatomy and morphology of the tooth; **disadvantage:** no stress on
 | VI | Fracture of root with or without loss of crown structure |
 | VII | Tooth loss as a result of trauma |
 
-### Ellis and Davey Classification *(TPD Reference, p740, Figs 63.3A to I; TOP Reference, p507)*
+### Ellis and Davey Classification *(TPD4 Reference, p806, Figs 63.3A to I; TOP Reference, p507)*
 | Class | Description |
 | :--- | :--- |
 | **I** | Simple fracture of crown involving only enamel with little or no dentin |
@@ -57820,13 +57848,14 @@ Based on the anatomy and morphology of the tooth; **disadvantage:** no stress on
 | **V** | Total tooth loss - avulsion (TOP: teeth lost as a result of trauma) |
 | **VI** | Fracture of the root with or without loss of crown structure |
 | **VII** | Displacement of tooth with neither crown nor root fracture |
-| **VIII** | Fracture of crown en masse and its displacement (**TPD**); fracture of crown en masse and its **replacement** (**TOP**) |
-| **IX** | Traumatic injuries of primary teeth: according to Cohen - cracked tooth; according to Mathewson - cyclic dislocation of tooth (TPD) |
+| **VIII** | Fracture of crown en masse and its displacement (**TPD4**); fracture of crown en masse and its **replacement** (**TOP**) |
+| **IX** | Traumatic injuries of primary teeth: according to Cohen - cracked tooth; according to Mathewson - cyclic dislocation of tooth (TPD4) |
 
-* **Year:** TPD heads it "(1960)" but its Table 63.2 dates the Ellis and Davey modification to **1970**; TOP gives **1960**. TOP calls it "one of the most widely accepted methods of classification based on the numeric system"; injuries to primary teeth are considered separately because of the different treatment criteria and techniques *(TOP Reference, p507)*.
+* **Year:** TPD4 heads it "(1960)" but its Table 63.2 dates the Ellis and Davey modification to **1970**; TOP gives **1960**. TOP calls it "one of the most widely accepted methods of classification based on the numeric system"; injuries to primary teeth are considered separately because of the different treatment criteria and techniques *(TOP Reference, p507)*.
 
-### Bennett's Classification (1963) *(TPD Reference, p741)*
+### Bennett's Classification (1963) *(TPD4 Reference, p807)*
 According to injuries to periodontium and alveolus, considering the anatomy and morphology of the teeth; partially applicable to primary and permanent teeth.
+
 | Class | Description |
 | :--- | :--- |
 | I | Traumatized tooth: Ia firm in alveolus; Ib subluxed in alveolus |
@@ -57835,20 +57864,42 @@ According to injuries to periodontium and alveolus, considering the anatomy and 
 | IV | Root fracture: IVa without coronal fracture; IVb with coronal fracture |
 | V | Avulsion of tooth |
 
-### Modified Ellis Classification - McDonald, Avery and Lynch (1983) *(TPD Reference, p741; TOP Reference, p509)*
+### Modified Ellis Classification - McDonald, Avery and Lynch (1983) *(TPD4 Reference, p808; TOP Reference, p509)*
 Class I simple fracture of crown involving little or no dentin; Class II extensive fracture involving considerable dentin but not the pulp; Class III extensive fracture involving considerable dentin and exposing the pulp; **Class IV loss of the entire crown**.
 
-### Subgingival Fracture Classification - Heithersay and Morile *(TPD Reference, p741-742)*
+### Subgingival Fracture Classification - Heithersay and Morile *(TPD4 Reference, p808)*
 Based on the level of fracture in relation to horizontal planes of the periodontium: **Class I** fracture line does not extend below the level of attached gingiva; **Class II** below the attached gingiva but not below the alveolar crest; **Class III** extends below the level of alveolar crest; **Class IV** within the coronal third of root but below the alveolar crest. (The accompanying figure is labelled Classes I to IX; the text defines Classes I to IV only.)
 
-### Hargreaves and Craig Classification (1970) *(TPD Reference, p742)*
+### Hargreaves and Craig Classification (1970) *(TPD4 Reference, p808)*
 Class I no fracture or fracture of enamel only, with or without displacement; Class II fracture of crown involving enamel and dentin without pulp exposure, with or without displacement; Class III fracture of crown exposing the pulp, with or without displacement; Class IV fracture of root with or without coronal fracture, with or without displacement; Class V total displacement of tooth.
 
-### Garcia-Godoy Classification (1984) *(TPD Reference, p742)*
-Numerically descriptive, for primary and permanent teeth, based on Andreasen's modification of WHO: **0** enamel crack; **1** enamel fracture; **2** enamel-dentin fracture without pulp exposure; **3** enamel-dentin fracture with pulp exposure; **4** enamel-dentin-cementum fracture without pulp exposure; **5** enamel-dentin-cementum fracture with pulp exposure; **6** root fracture; **7** concussion; **8** luxation; **9** lateral displacement; **10** intrusion; **11** extrusion; **12** avulsion.
+### Garcia-Godoy Classification (1984) *(TPD4 Reference, p808)*
+Numerically descriptive, for primary and permanent teeth, based on Andreasen's modification of WHO (Table 63.2 dates it 1968, *p805*; the heading says 1984): **0** enamel crack; **1** enamel fracture; **2** enamel-dentin fracture without pulp exposure; **3** enamel-dentin fracture with pulp exposure; **4** enamel-dentin-cementum fracture without pulp exposure; **5** enamel-dentin-cementum fracture with pulp exposure; **6** root fracture; **7** concussion; **8** luxation; **9** lateral displacement; **10** intrusion; **11** extrusion; **12** avulsion.
 
-### David Classification (1988) *(TPD Reference, p742)*
+### David Classification (1988) *(TPD4 Reference, p808)*
 Simple and clear; injuries to supporting and soft tissue not described. Class I enamel chip off; Class II enamel + dentin involvement; Class III pulpal involvement; Class IV displacement.
+
+### Fried and Erickson Classification (1995) - Primary Teeth *(TPD4 Reference, p810)*
+| Hard tissue fractures | Description |
+| :--- | :--- |
+| Class I | Simple fracture of enamel only |
+| Class II | Fracture involving enamel and dentin |
+| Class III | Fracture extends farther into the tooth, with a **small pulpal exposure** |
+| Class IV | Fracture involves a **significant amount of pulpal exposure** |
+| Class V | Complete loss of the tooth |
+| Class VI | Fracture of the root |
+
+**Trauma affecting the periodontium:** *concussion* - sensitivity of the tooth to trauma without abnormal loosening or mobility; *subluxation* - "loosening of the tooth without mobility" (as printed; Andreasen's wording is abnormal loosening **without displacement**); *luxation* - displacement of the traumatized teeth.
+
+### Spinas Classification (2002) - Crown Lesions *(TPD4 Reference, p810)*
+An "easy to use" classification of dental crown lesions that helps to gather data easily, choose the right materials and improve communication among practitioners, including by electronic means. It has **4 classes (A, B, C, D) and 3 subclasses (b1, c1, d1)**; the subclass means the pulp is exposed. Table 63.2 credits it to Spinas and Altana *(p805)*.
+
+| Class | Lesion | With pulp exposure |
+| :--- | :--- | :--- |
+| **A** | All simple **enamel** lesions involving a mesial or distal crown angle, or only the incisal edge | - |
+| **B** | All **enamel-dentin** lesions involving a mesial or distal angle and the incisal edge | b1 |
+| **C** | All enamel-dentin lesions involving the incisal edge and **at least a third of the crown surface** | c1 |
+| **D** | All enamel-dentin lesions involving a mesial or distal crown angle and the incisal or palatal surface, **with root cement involvement** (crown-root fracture) | d1 |
 
 ### Rabinowitch (1956) - Primary Teeth *(TOP Reference, p507)*
 1. Fractures of the enamel or slightly into the dentin. 2. Fractures into the dentin. 3. Fractures into the pulp. 4. Fractures of the root. 5. Comminuted fractures. 6. Displaced teeth.
@@ -57859,7 +57910,7 @@ Evolved from a clinical endodontic point of view: **A.** fracture of enamel; **B
 
 #### 5. Classification of Traumatic Injuries (Part 2): WHO, ICD and Andreasen
 
-### WHO Classification (1993) *(TPD Reference, p742)*
+### WHO Classification (1993) *(TPD4 Reference, p808)*
 | Code | Injury |
 | :--- | :--- |
 | 873.60 | Enamel fracture |
@@ -57874,7 +57925,7 @@ Evolved from a clinical endodontic point of view: **A.** fracture of enamel; **B
 
 TOP: "Recently, WHO has recommended Andreasen's classification following only injuries to hard dental tissues and periodontal tissues" *(TOP Reference, p509)*.
 
-### International Classification of Diseases (1992) - Table 63.3 *(TPD Reference, p742-743)*
+### International Classification of Diseases (1992) - Table 63.3 *(TPD4 Reference, p809)*
 | Injury | Code | Description |
 | :--- | :--- | :--- |
 | Enamel infraction | N 502.50 | An incomplete fracture (crack) of the enamel without loss of tooth substance |
@@ -57886,7 +57937,7 @@ TOP: "Recently, WHO has recommended Andreasen's classification following only in
 | Concussion | N 503.20 | Injury to supporting structures without abnormal loosening or displacement, but with marked reaction to percussion |
 | Subluxation | N 503.20 | Abnormal loosening, but without displacement |
 | Extrusive luxation (peripheral dislocation, partial avulsion) | N 503.20 | Partial displacement of the tooth out of its socket |
-| Lateral luxation | N 503.20 | Displacement other than axially, with comminution or fracture of the alveolar socket |
+| Lateral luxation | N 503.20 | Displacement other than axially, with comminution (TPD4 prints "communication") or fracture of the alveolar socket |
 | Intrusive luxation (central dislocation) | N 503.21 | Displacement into the alveolar bone, with comminution or fracture of the socket |
 | Avulsion (exarticulation) | N 503.22 | Complete displacement of the tooth out of its socket |
 | Comminution of mandibular or maxillary alveolar socket | N 502.40 / N 502.60 | Crushing and compression of the socket; found with intrusive and lateral luxations |
@@ -57897,10 +57948,11 @@ TOP: "Recently, WHO has recommended Andreasen's classification following only in
 | Contusion of gingiva or oral mucosa | S 00.50 | Bruise from a blunt object without a break in the mucosa, usually submucosal hemorrhage |
 | Abrasion of gingiva or oral mucosa | S 00.50 | Superficial wound from rubbing or scraping, leaving a raw, bleeding surface |
 
-### Andreasen Classification (1981) *(TPD Reference, p744, Figs 63.4A to R; TOP Reference, p507-509 with codes)*
+### Andreasen Classification (1981) *(TPD4 Reference, p810, Figs 63.4A to R; TOP Reference, p507-509 with codes)*
 Based on the WHO application of ICD to Dentistry and Stomatology, adding entities WHO had not defined; based on **anatomical, therapeutic and prognostic considerations**; applies to **both primary and permanent dentition** (TOP).
 
 **A. Injuries to hard dental tissues and pulp**
+
 | Injury | TOP code | Definition |
 | :--- | :--- | :--- |
 | Enamel (crown) infraction | N873.60 | Incomplete fracture (crack) of enamel without loss of tooth substance |
@@ -57909,9 +57961,10 @@ Based on the WHO application of ICD to Dentistry and Stomatology, adding entitie
 | Complicated crown fracture | N873.62 | Involving enamel and dentin and exposing pulp |
 | Uncomplicated crown-root fracture | N873.64 | Involving enamel, dentin and cementum, not exposing pulp |
 | Complicated crown-root fracture | N873.64 | Involving enamel, dentin and cementum and exposing pulp |
-| Root fracture | N873.63 | Involving dentin, cementum and pulp; may also be classified by displacement of the coronal fragment (TPD) |
+| Root fracture | N873.63 | Involving dentin, cementum and pulp; may also be classified by displacement of the coronal fragment (TPD4) |
 
 **B. Injuries to periodontal tissues**
+
 | Injury | TOP code | Definition |
 | :--- | :--- | :--- |
 | Concussion | N873.66 | Injury to supporting structures without abnormal loosening or displacement, but with marked reaction to percussion |
@@ -57925,23 +57978,23 @@ Based on the WHO application of ICD to Dentistry and Stomatology, adding entitie
 * **Comminution of alveolar socket:** crushing and compression, found with intrusive and lateral luxation.
 * **Fracture of alveolar socket wall:** confined to the facial or lingual socket wall.
 * **Fracture of alveolar process:** may or may not involve the socket.
-* **Fracture of mandible or maxilla:** involving the base of mandible or maxilla and often the alveolar process (jaw fracture); may or may not involve the socket. (TPD's list attaches the "base of the mandible" wording to the alveolar process fracture; TOP lists it as a separate fourth item.)
+* **Fracture of mandible or maxilla:** involving the base of mandible or maxilla and often the alveolar process (jaw fracture); may or may not involve the socket. (TPD4's list attaches the "base of the mandible" wording to the alveolar process fracture; TOP lists it as a separate fourth item.)
 
 **D. Injuries to gingiva or oral mucosa** (TOP codes: laceration N873.69; contusion N 902.x; abrasion N 910.00)
 * **Laceration:** shallow or deep wound in the mucosa from a tear, usually by a sharp object.
 * **Contusion:** bruise from a blunt object, no break in mucosa, usually submucosal hemorrhage.
 * **Abrasion:** superficial wound from rubbing or scraping, leaving a raw bleeding surface.
 
-### Other Classifications *(TPD Reference, p742-744)*
+### Other Classifications *(TPD4 Reference, p807-810)*
 * **Zerman Cavalleri G (1995):** anatomic, morphological and supporting tissue categories, more for permanent dentition: fracture of enamel including chipping; enamel-dentin without pulp; enamel-dentin with pulp; root; crown-root without pulp; crown-root with pulp; concussion; subluxation; intrusive luxation; extrusive luxation; lateral luxation; avulsion.
-* **Hargreaves (1999):** by type of injury to individual teeth and to supporting tissues and alveolar bone: fracture of enamel only; fracture involving dentin (printed "denture"); fracture involving dental pulp; displacement or excessive mobility with no fracture; with fracture of enamel; with fracture of dentin; with fracture to dental pulp; discoloration but no other sign of injury; tooth lost because of trauma (luxation).
-* **Al-Majed (2001):** maxillary incisors, both dentitions, anatomic with therapeutic and prognostic considerations: Code 0 no trauma; 1 discoloration; 2 enamel fracture; 3 enamel and dentin; 4 enamel, dentin and pulp; 5 missing due to trauma; 6 acid etch composite restoration; 7 permanent replacement (crown, denture, bridge pontic); 8 temporary restoration; 9 assessment could not be made.
+* **Hargreaves (1999):** by type of injury to individual teeth and to supporting tissues and alveolar bone: fracture of enamel only; fracture involving dentin; fracture involving dental pulp; displacement or excessive mobility with no fracture; with fracture of enamel; with fracture of dentin; with fracture to dental pulp; discoloration but no other sign of injury; tooth lost because of trauma (luxation).
+* **Al-Majed (2001):** maxillary incisors, both dentitions, anatomic with therapeutic and prognostic considerations: Code 0 no trauma; 1 discoloration; 2 enamel fracture; 3 enamel and dentin; 4 enamel, dentin and pulp; 5 missing due to trauma; 6 acid etch composite restoration; 7 permanent replacement (crown, denture, bridge pontic); 8 temporary restoration; 9 assessment could not be made, when the tooth was either missing or badly broken by dental cases (as printed).
 * **Rocha MJC (2001):** by type of injury with due consideration to coronal fractures, radicular fractures and supporting tissue injuries. Crown fracture types: enamel fracture, radicular fracture, crown fracture with pulp exposure, crown fracture without pulp exposure, coronoradicular fracture with pulp exposure. Luxations: subluxation, intrusive luxation, avulsion, concussion, lateral luxation, extrusive luxation.
 
 
 #### 6. Pathophysiology: Response of Oral Tissues and Mechanism of Injury
 
-### Injury and its Sequelae in Important Structures *(TPD Reference, p736-737)*
+### Injury and its Sequelae in Important Structures *(TPD4 Reference, p801-802)*
 | Structure | Response to trauma | Significance |
 | :--- | :--- | :--- |
 | **Dental follicle** | When parts of the follicle are removed, ankylosis forms between the tooth surface and the crypt | Injuries are transmitted easily from primary to permanent dentition |
@@ -57954,12 +58007,12 @@ Based on the WHO application of ICD to Dentistry and Stomatology, adding entitie
 | **Periodontal ligament - cementum complex** | Temporary compressive, tensile or shearing stresses cause hemorrhage, edema, rupture or contusion of the PDL | Basis of luxation findings |
 | **Dentin - pulp complex** | Deviation in organic structure of dentin may lead to fracture (dentinogenesis imperfecta: high risk); exposed tubules allow bacterial invasion with permanent or transitory pulpal inflammation | Pulpal wound healing: damaged tissue replaced by newly formed pulpal tissue along the pulpo-dentinal border |
 
-### Mechanism of Dental Injuries *(TPD Reference, p737; TOP Reference, p505)*
-* **Direct trauma:** occurs when the tooth itself is struck, e.g. against a table or chair (TPD). TOP adds: or when an object strikes a tooth, e.g. playground equipment or the floor; it usually involves the **anterior dentition**.
-* **Indirect trauma:** the lower dental arch is forcefully closed against the upper, e.g. a blow to the chin (TPD). TOP adds: it favours **crown or crown-root fractures in the premolar or molar region** and the possibility of **jaw fractures in the condylar and/or symphysis regions**.
+### Mechanism of Dental Injuries *(TPD4 Reference, p802; TOP Reference, p505)*
+* **Direct trauma:** occurs when the tooth itself is struck, e.g. against a table or chair (TPD4). TOP adds: or when an object strikes a tooth, e.g. playground equipment or the floor; it usually involves the **anterior dentition**.
+* **Indirect trauma:** the lower dental arch is forcefully closed against the upper, e.g. a blow to the chin (TPD4). TOP adds: it favours **crown or crown-root fractures in the premolar or molar region** and the possibility of **jaw fractures in the condylar and/or symphysis regions**.
 
-### Hallet's Factors (1954) - Extent of Trauma *(TPD Reference, p737, Fig. 63.2; TOP Reference, p505)*
-| Factor | TPD Reference | TOP Reference |
+### Hallet's Factors (1954) - Extent of Trauma *(TPD4 Reference, p802, Fig. 63.2; TOP Reference, p505)*
+| Factor | TPD4 Reference | TOP Reference |
 | :--- | :--- | :--- |
 | **1. Energy of impact** | Energy = Mass x Velocity; more mass or high velocity gives a greater impact | Includes mass and velocity: high velocity, low mass (gun shot) or high mass, minimal velocity (ground). **Low velocity blows** cause the greatest damage to supporting structures, tooth fractures less frequent; **high velocity impacts** result in crown fractures, usually without damage to supporting structures |
 | **2. Resilience of impacting object** | Hard or soft; more injury with the former, less with the latter | A resilient or cushioned object, or a lip that absorbs the impact, reduces the chance of crown fracture but **increases the risk of luxation and alveolar fracture** |
@@ -57984,22 +58037,25 @@ In the primary dentition teeth are more frequently displaced or luxated than fra
 ### Primary versus Permanent Dentition Trauma
 | Feature | Primary | Permanent |
 | :--- | :--- | :--- |
-| Prevalence | 11 to 30 percent | 5 to 29 percent (TPD) / 6 to 29 percent (TOP) |
-| Peak age | 2 to 4 years boys, 2 to 3 girls (TPD); 1 to 2 1/2 years (TOP) | 9 to 10 years boys (TPD); 8 to 11 years (TOP) |
+| Prevalence | 11 to 30 percent | 5 to 29 percent (TPD4) / 6 to 29 percent (TOP) |
+| Peak age | 2 to 4 years boys, 2 to 3 girls (TPD4); 1 to 2 1/2 years (TOP) | 9 to 10 years boys (TPD4); 8 to 11 years (TOP) |
 | Sex | No significant difference | Boys more (1.5:1, TOP) |
 | Commonest injury | Luxation (pliable bone, large marrow spaces) | Uncomplicated crown fracture |
 
 
 #### 8. High-Yield Viva Pearls & Rapid Review
 
-* **Hallet 1954:** energy, resilience, shape, direction *(TPD p737)*.
-* **37 / 18 / 6 / 3 percent:** upper central, lower central, lower lateral, upper lateral *(TPD p737)*.
+* **Hallet 1954:** energy, resilience, shape, direction *(TPD4 p802)*.
+* **37 / 18 / 6 / 3 percent:** upper central, lower central, lower lateral, upper lateral *(TPD4 p802)*.
 * **Low velocity** damages supporting structures; **high velocity** fractures crowns *(TOP p505)*.
-* **Ellis Class IV** = traumatized tooth that becomes nonvital; **Class IX** = primary teeth *(TPD p740)*.
-* **McDonald, Avery and Lynch 1983:** Class IV = loss of the entire crown *(TPD p741)*.
-* **Garcia-Godoy 1984:** 13 classes, 0 (enamel crack) to 12 (avulsion) *(TPD p742)*.
-* **WHO 873.68** = avulsion; **873.69** = soft tissue *(TPD p742)*.
-* **Catch question:** which tissue of the tooth germ is most resistant to trauma? The cervical loop *(TPD p736)*.
+* **Ellis Class IV** = traumatized tooth that becomes nonvital; **Class IX** = primary teeth *(TPD4 p806)*.
+* **McDonald, Avery and Lynch 1983:** Class IV = loss of the entire crown *(TPD4 p808)*.
+* **Spinas 2002:** A enamel; B enamel-dentin; C at least a third of the crown; D crown-root; b1, c1, d1 = pulp exposed *(TPD4 p810)*.
+* **Fried and Erickson 1995:** primary teeth, Classes I to VI; III small and IV significant pulp exposure *(TPD4 p810)*.
+* **Falls** cause most injuries: 57.0% *(TPD4 p804)*, 64.46% (Oikarinen, *TPD4 p832*), 76.06% *(TOP p504)*.
+* **Garcia-Godoy 1984:** 13 classes, 0 (enamel crack) to 12 (avulsion) *(TPD4 p808)*.
+* **WHO 873.68** = avulsion; **873.69** = soft tissue *(TPD4 p808)*.
+* **Catch question:** which tissue of the tooth germ is most resistant to trauma? The cervical loop *(TPD4 p801)*.
 * **Catch question:** a cushioned blow (lip absorbs it) gives fewer crown fractures but more luxations and alveolar fractures *(TOP p505)*.
 
 
@@ -58009,6 +58065,17 @@ Draw a **maxillary central incisor in longitudinal section** marked with fractur
 
 
 ### Structured Differential Diagnosis & Comparisons
+
+##### Fried and Erickson versus Spinas (TPD4 p810)
+
+| Feature | Fried and Erickson (1995) | Spinas (2002) |
+| --- | --- | --- |
+| Teeth | Primary teeth | Dental crown lesions |
+| Classes | I to VI | A to D |
+| Pulp exposure | Class III small, Class IV significant | Subclasses b1, c1, d1 |
+| Root | Class VI, root fracture | Class D, crown-root fracture |
+| Periodontal injuries | Concussion, subluxation, luxation | Not included |
+
 
 ##### Ellis and Davey versus Andreasen Classification
 
@@ -58034,21 +58101,25 @@ Draw a **maxillary central incisor in longitudinal section** marked with fractur
 
 
 ### High-Yield Viva Voce Pearls
-- Define injury. (Answer: An interruption in the continuity of tissues; healing is by repair or regeneration [TPD p736].)
-- Which part of the tooth germ is highly resistant to trauma? (Answer: The cervical loop; only profound contusion from primary incisor intrusion arrests odontogenesis [TPD p736].)
-- What happens if ameloblasts are totally lost in the maturation stage? (Answer: Hypomineralized enamel develops [TPD p736].)
-- What is the prevalence of trauma in primary and permanent dentitions? (Answer: 11 to 30 percent and 5 to 29 percent [TPD p737]; TOP gives 6 to 29 percent for permanent [TOP p499].)
-- Which tooth is most commonly injured? (Answer: Upper central incisor, 37 percent [TPD p737].)
-- Most common injury in primary versus permanent teeth? (Answer: Luxation versus uncomplicated crown fracture [TPD p737].)
+- Define injury. (Answer: An interruption in the continuity of tissues; healing is by repair or regeneration [TPD4 p801].)
+- Which part of the tooth germ is highly resistant to trauma? (Answer: The cervical loop; only profound contusion from primary incisor intrusion arrests odontogenesis [TPD4 p801].)
+- What happens if ameloblasts are totally lost in the maturation stage? (Answer: Hypomineralized enamel develops [TPD4 p801].)
+- What is the prevalence of trauma in primary and permanent dentitions? (Answer: 11 to 30 percent and 5 to 29 percent [TPD4 p802]; TOP gives 6 to 29 percent for permanent [TOP p499].)
+- Which tooth is most commonly injured? (Answer: Upper central incisor, 37 percent [TPD4 p802].)
+- Most common injury in primary versus permanent teeth? (Answer: Luxation versus uncomplicated crown fracture [TPD4 p802].)
 - Why do primary teeth luxate rather than fracture? (Answer: Alveolar bone has large marrow spaces and is pliable [TOP p506].)
-- Who gave the factors influencing dental trauma? (Answer: Hallet, 1954 - energy, resilience, shape, direction [TPD p737].)
+- Who gave the factors influencing dental trauma? (Answer: Hallet, 1954 - energy, resilience, shape, direction [TPD4 p802].)
 - Which type of blow damages supporting structures most? (Answer: Low velocity blows; high velocity causes crown fractures [TOP p505].)
 - In which direction does enamel fracture most easily? (Answer: Parallel to the enamel rods; dentin perpendicular to the tubules [TOP p505].)
-- Give Ellis and Davey Class VII. (Answer: Displacement of tooth with neither crown nor root fracture [TPD p740].)
-- What is Ellis Class IX according to Cohen and Mathewson? (Answer: Cracked tooth; cyclic dislocation of tooth [TPD p740].)
-- Name the four groups of Andreasen's classification. (Answer: Hard dental tissues and pulp; periodontal tissues; supporting bone; gingiva and oral mucosa [TPD p744].)
-- Define concussion according to Andreasen. (Answer: Injury to supporting structures without abnormal loosening or displacement but with marked reaction to percussion [TPD p744].)
-- Who classified subgingival fractures by horizontal planes of the periodontium? (Answer: Heithersay and Morile, 1982 [TPD p740-741].)
+- Give Ellis and Davey Class VII. (Answer: Displacement of tooth with neither crown nor root fracture [TPD4 p806].)
+- What is Ellis Class IX according to Cohen and Mathewson? (Answer: Cracked tooth; cyclic dislocation of tooth [TPD4 p806].)
+- Name the four groups of Andreasen's classification. (Answer: Hard dental tissues and pulp; periodontal tissues; supporting bone; gingiva and oral mucosa [TPD4 p810].)
+- Define concussion according to Andreasen. (Answer: Injury to supporting structures without abnormal loosening or displacement but with marked reaction to percussion [TPD4 p810].)
+- Who classified subgingival fractures by horizontal planes of the periodontium? (Answer: Heithersay and Morile, 1982 [TPD4 p805, p808].)
+- What are the classes of Spinas (2002)? (Answer: A enamel lesions, B enamel-dentin with an angle and the incisal edge, C enamel-dentin with at least a third of the crown, D crown-root; subclasses b1, c1, d1 mean pulp exposure [TPD4 p810].)
+- Classify trauma to primary teeth after Fried and Erickson. (Answer: I enamel, II enamel and dentin, III small pulp exposure, IV significant pulp exposure, V complete loss of tooth, VI root fracture; plus concussion, subluxation and luxation [TPD4 p810].)
+- What did Oikarinen et al find in 1987? (Answer: Falls were the commonest cause, 64.46 percent, and 51.17 percent of injuries occurred outdoors [TPD4 p832].)
+- At what age did Onetto et al find most dental injuries? (Answer: 9 to 10 years [TPD4 p832].)
 - Name two accident-prone dentofacial features. (Answer: Increased overjet with insufficient lip closure; Class II division 1 malocclusion [TOP p503].)
 - In which season do dental injuries increase? (Answer: Winter months [TOP p499].)
 
@@ -58060,11 +58131,11 @@ Draw a **maxillary central incisor in longitudinal section** marked with fractur
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
 
 ### High-Yield Key Points
-- A dental injury should always be considered as an emergency and treated immediately to relieve pain, facilitate reduction of displaced teeth and improve prognosis (TPD Reference, p744).
-- Amnesia, unconsciousness, drowsiness, vomiting or headache indicate cerebral involvement (TPD Reference, p746).
-- The place of injury may indicate tetanus (TPD) and antibiotic (TOP) prophylaxis (TPD Reference, p746; TOP Reference, p511).
-- A blow to the chin gives crown-root fractures in premolars and molars and possible condylar or symphysis fracture (TPD Reference, p746; TOP Reference, p511).
-- A hard metallic percussion sound means the tooth is locked into bone; a dull sound means subluxation or extrusive luxation (TPD Reference, p746).
+- A dental injury should always be considered as an emergency and treated immediately to relieve pain, facilitate reduction of displaced teeth and improve prognosis (TPD4 Reference, p810).
+- Amnesia, unconsciousness, drowsiness, vomiting or headache indicate cerebral involvement (TPD4 Reference, p812).
+- The place of injury may indicate tetanus (TPD4) and antibiotic (TOP) prophylaxis (TPD4 Reference, p812; TOP Reference, p511).
+- A blow to the chin gives crown-root fractures in premolars and molars and possible condylar or symphysis fracture (TPD4 Reference, p812; TOP Reference, p511).
+- A hard metallic percussion sound means the tooth is locked into bone; a dull sound means subluxation or extrusive luxation (TPD4 Reference, p812-813).
 - Vitality tests: heat with gutta percha, ethyl chloride, ice, electric pulp tester, carbon dioxide snow; special tests: mechanical, CT, MRI, laser Doppler flowmetry (Gazelius 1986), pulse oximeter (Goho 1999) (TOP Reference, p514).
 - IADT: sensibility tests assess neural activity, not blood supply, so a negative response is not conclusive of necrosis; in primary teeth sensibility tests are not recommended (IADT Guideline 1, p13; IADT Guideline 3, p2).
 
@@ -58084,7 +58155,7 @@ Draw a **maxillary central incisor in longitudinal section** marked with fractur
 * **Short Notes (5 Marks each):** (a) Pulp testing after dental trauma; (b) Radiographic examination of dental injuries (IADT series); (c) Telephone advice to a parent after avulsion.
 * **Brief Answers (2 Marks each):** (1) What does a metallic percussion sound indicate? (2) Within what angle must the central beam lie to show a root fracture? (3) What is a Periotest? (4) Who introduced laser Doppler flowmetry for the pulp? (5) Why are pulp sensibility tests unreliable after trauma?
 
-### Principle *(TPD Reference, p744)*
+### Principle *(TPD4 Reference, p810)*
 "A dental injury should always be considered as an emergency and be treated immediately to relieve pain, facilitate reduction of displaced teeth and improve prognosis. Rational therapy depends upon a correct diagnosis, which can be achieved with the help of various examination techniques." Most injuries can be broken down into several smaller components; information from the examination helps define these components and set treatment priorities.
 
 ### Psychological Approach *(TOP Reference, p509)*
@@ -58093,25 +58164,25 @@ A sound psychological approach to both the child and the parent is important; pa
 
 #### 2. History and Clinical Presentation
 
-### History Questions and their Significance *(TPD Reference, p746; TOP Reference, p511, p513)*
+### History Questions and their Significance *(TPD4 Reference, p812; TOP Reference, p511, p513)*
 | Question | Why it matters |
 | :--- | :--- |
-| Name, age, sex, address, telephone | Ability to give the information gives clues to cerebral involvement or mental status (TPD) |
+| Name, age, sex, address, telephone | Ability to give the information gives clues to cerebral involvement or mental status (TPD4) |
 | When did the injury occur? | Time between injury and treatment significantly influences the result, e.g. reimplantation of avulsed teeth |
-| Where did it occur? | May indicate need for tetanus prophylaxis (TPD); tetanus and antibiotic prophylaxis (TOP) |
-| How did it occur? | A blow to the chin gives crown-root fractures in premolar and molar regions (TPD) and symphysis and/or condylar fracture (TOP); a fall with an object in the mouth (pacifier, toy) dislocates teeth labially |
+| Where did it occur? | May indicate need for tetanus prophylaxis (TPD4); tetanus and antibiotic prophylaxis (TOP) |
+| How did it occur? | A blow to the chin gives crown-root fractures in premolar and molar regions (TPD4) and symphysis and/or condylar fracture (TOP); a fall with an object in the mouth (pacifier, toy) dislocates teeth labially |
 | Treatment elsewhere / source of referral? | Immobilization, reduction or reimplantation must be considered; how the avulsed tooth was stored (tap water, sterilizing solution, dry) |
 | Previous dental injuries? | Repeated injuries influence sensibility tests and the recuperative capacity of pulp and periodontium |
-| General health | Allergy, epilepsy, bleeding disorders like hemophilia (TPD); cardiac disorders (TOP) influence emergency and later treatment |
+| General health | Allergy, epilepsy, bleeding disorders like hemophilia (TPD4); cardiac disorders (TOP) influence emergency and later treatment |
 | Drowsiness, vomiting or headache? | Amnesia, unconsciousness, drowsiness, vomiting or headache indicate cerebral involvement; amnesia shown by repeated "Where am I?" / "What happened?" |
 | Spontaneous pain? | Damage to supporting structures (hyperemia, extravasation into PDL) or pulp damage from crown or crown-root fracture |
 | Tender to touch, thermal or sweet/sour reaction? | Exposed dentin or pulp, roughly proportional to the area exposed |
-| Disturbance in the bite? | Suspect extrusive luxation, lateral luxation or alveolar fracture (TPD); jaw or crown-root fracture (TOP) |
+| Disturbance in the bite? | Suspect extrusive luxation, lateral luxation or alveolar fracture (TPD4); jaw or crown-root fracture (TOP) |
 
 ### Neurological Warning Signs *(TOP Reference, p510)*
 H/O loss of consciousness; altered mental status; dilated and unreactive pupil; blurring of vision; severe headache; dizziness; drowsiness; seizures; vomiting; loss of smell, taste, hearing and/or sight; discharge from the nose and ears. The Glasgow coma scale cannot be applied to the pediatric population as such, but is a good guideline for a rapid neurological examination.
 
-### Clinical Examination *(TPD Reference, p746; TOP Reference, p513)*
+### Clinical Examination *(TPD4 Reference, p812-813; TOP Reference, p513)*
 | Step | What to look for |
 | :--- | :--- |
 | Extraoral wounds and palpation of facial skeleton | Wound under the chin suggests premolar / molar injuries and condyle or symphysis fracture; palpation discloses jaw fractures |
@@ -58120,7 +58191,7 @@ H/O loss of consciousness; altered mental status; dilated and unreactive pupil; 
 | Displacement | Visual; minor ones via occlusion and radiographs at various angulations |
 | Occlusion and mobility | Occlusal abnormality suggests jaw or alveolar fracture; test horizontal and axial mobility; axial mobility means disrupted pulpal blood supply; several teeth moving together suggests bony fracture |
 | Percussion | Tap with mirror handle vertically and horizontally, starting on a **non-injured tooth**; pain means PDL injury; **hard metallic sound = tooth locked in bone**; **dull sound = subluxation or extrusive luxation**. **Periotest** is a calibrated percussion instrument but its force may add trauma, as in root fractures |
-| Pulp testing | Controversial at the initial visit (needs a cooperative, relaxed patient); serves as a reference for later follow-up |
+| Pulp testing | Controversial at the initial visit (needs a cooperative, relaxed patient); serves as a reference for later follow-up; the principle is to transmit stimuli to the sensory receptors of the pulp and register the reaction |
 
 TOP adds the signs to record: pain, crepitation, limited mandibular opening or excursions, step defects in bone contour, anesthesia or paresthesia *(TOP Reference, p513)*. Enamel infractions are easily visualized when the light beam is directed parallel to the vertical axis of the tooth *(TOP Reference, p519)*.
 
@@ -58129,7 +58200,7 @@ TOP adds the signs to record: pain, crepitation, limited mandibular opening or e
 
 ### Radiographs
 * **TOP Reference (p514):** intraoral - IOPA and occlusal; extraoral - OPG. They reveal the **stage of root formation** and injuries to the root and supporting tissues.
-* **TPD Reference (p751):** a root fracture is normally visible only if the central beam is within a maximum range of **15 to 20 degrees** of the fracture plane; crown-root fracture lines are almost perpendicular to the beam and seldom seen *(p750)*.
+* **TPD4 Reference (p816):** a root fracture is normally visible only if the central beam is within a maximum range of **15 to 20 degrees** of the fracture plane; crown-root fracture lines are almost perpendicular to the beam and seldom seen *(p815)*.
 * **IADT Guideline 1 (p2) - recommended series:** (1) one parallel periapical aimed through the midline to show both maxillary centrals; (2) one parallel periapical at the maxillary right lateral incisor; (3) one at the maxillary left lateral incisor; (4) one maxillary occlusal radiograph; (5) at least one parallel periapical of the lower incisors centred on the two mandibular centrals. The occlusal view is particularly helpful for **lateral luxations, root fractures and alveolar fractures**. **CBCT** gives enhanced visualization of root fractures, crown-root fractures and lateral luxations. Use film holders; initial radiographs are a baseline.
 * **IADT Guideline 3 (p2):** in children apply **ALARA**; use a thyroid collar and a lead apron when parents hold the child; CBCT is rarely indicated in young children.
 
@@ -58172,12 +58243,12 @@ All traumatized teeth are reviewed initially after **1 month, at 3 months and th
 
 #### 5. High-Yield Viva Pearls & Rapid Review
 
-* **Metallic sound** = locked in bone (lateral luxation, intrusion); **dull** = subluxation or extrusion *(TPD p746)*.
-* **15 to 20 degrees:** beam to fracture plane for a root fracture to show *(TPD p751)*.
+* **Metallic sound** = locked in bone (lateral luxation, intrusion); **dull** = subluxation or extrusion *(TPD4 p812-813)*.
+* **15 to 20 degrees:** beam to fracture plane for a root fracture to show *(TPD4 p816)*.
 * **Gazelius 1986:** laser Doppler; **Goho 1999:** pulse oximeter *(TOP p514)*.
 * **Never a probe on an exposed pulp** - use a saline pledget *(TOP p514)*.
 * **Review:** 1 month, 3 months, then every 6 months for 2 years *(TOP p529)*.
-* **Catch question:** why test an uninjured tooth first? To assure a reliable patient response *(TPD p746)*.
+* **Catch question:** why test an uninjured tooth first? To assure a reliable patient response *(TPD4 p812)*.
 * **Catch question:** a negative sensibility test straight after trauma does not mean necrosis *(IADT 1, p13)*.
 
 
@@ -58203,13 +58274,13 @@ Draw a **flowchart**: ABC and cervical spine -> neurological signs (refer if pre
 
 
 ### High-Yield Viva Voce Pearls
-- Why is a dental injury treated as an emergency? (Answer: To relieve pain, facilitate reduction of displaced teeth and improve prognosis [TPD p744].)
-- What signs indicate cerebral involvement? (Answer: Amnesia, unconsciousness, drowsiness, vomiting or headache [TPD p746].)
-- What does the place of injury tell you? (Answer: Need for tetanus prophylaxis [TPD p746]; tetanus and antibiotic prophylaxis [TOP p511].)
-- A wound under the chin suggests what? (Answer: Premolar and molar injuries and condylar or symphysis fracture [TPD p746].)
-- A child fell with a toy in the mouth - which way are the teeth displaced? (Answer: Labially [TPD p746].)
-- What does a hard metallic percussion sound indicate? (Answer: Tooth locked into bone [TPD p746].)
-- What is a Periotest and its drawback? (Answer: Calibrated percussion instrument; its force may cause new trauma as in root fractures [TPD p746].)
+- Why is a dental injury treated as an emergency? (Answer: To relieve pain, facilitate reduction of displaced teeth and improve prognosis [TPD4 p810].)
+- What signs indicate cerebral involvement? (Answer: Amnesia, unconsciousness, drowsiness, vomiting or headache [TPD4 p812].)
+- What does the place of injury tell you? (Answer: Need for tetanus prophylaxis [TPD4 p812]; tetanus and antibiotic prophylaxis [TOP p511].)
+- A wound under the chin suggests what? (Answer: Premolar and molar injuries and condylar or symphysis fracture [TPD4 p812].)
+- A child fell with a toy in the mouth - which way are the teeth displaced? (Answer: Labially [TPD4 p812].)
+- What does a hard metallic percussion sound indicate? (Answer: Tooth locked into bone [TPD4 p812-813].)
+- What is a Periotest and its drawback? (Answer: Calibrated percussion instrument; its force may cause new trauma as in root fractures [TPD4 p812].)
 - Name five thermal and electric vitality tests. (Answer: Heat with gutta percha, ethyl chloride, ice, electric pulp tester, carbon dioxide snow [TOP p514].)
 - How is a pulp exposure tested mechanically? (Answer: Cotton pledget soaked in saline; never a dental probe [TOP p514].)
 - Who recommended laser Doppler flowmetry for the pulp? (Answer: Gazelius et al, 1986 [TOP p514].)
@@ -58227,13 +58298,13 @@ Draw a **flowchart**: ABC and cervical spine -> neurological signs (refer if pre
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 17 min read
 
 ### High-Yield Key Points
-- Enamel infractions are crazing within enamel that does not cross the DEJ; treatment is layering with composite (TPD Reference, p747).
-- Uncomplicated crown fracture: immediate Ca(OH)2 on exposed dentin and restore; permanent treatment by reattachment, composite or full coverage crown (TPD Reference, p748).
+- Enamel infractions are crazing within enamel that does not cross the DEJ; treatment is layering with composite (TPD4 Reference, p813).
+- Uncomplicated crown fracture: immediate Ca(OH)2 on exposed dentin and restore; permanent treatment by reattachment, composite or full coverage crown (TPD4 Reference, p814).
 - One square millimetre of dentin exposes 20,000 to 45,000 dentinal tubules; dentin exposed less than 24 hours has a good prognosis (TOP Reference, p519).
-- Complicated crown fracture: small exposure, exposed not more than 4 to 5 minutes - pulp capping; large exposure, more than 5 minutes - pulpotomy or RCT (TPD Reference, p748).
+- Complicated crown fracture: small exposure, exposed not more than 4 to 5 minutes - pulp capping; large exposure, more than 5 minutes - pulpotomy or RCT (TPD4 Reference, p814).
 - TOP: pulp capping for exposure less than 1 mm, not over 24 hours, minimal hemorrhage; pulpotomy for larger exposure seen within 72 hours; pulpectomy when exposure is more than 72 hours (TOP Reference, p520-521).
-- Root fractures: 0.5 to 7 percent in permanent and 2 to 4 percent in primary teeth; visible only if the beam is within 15 to 20 degrees of the fracture plane (TPD Reference, p750-751).
-- TPD: rigid acid etch splint for 2 to 3 months; IADT: passive flexible splint for 4 weeks, up to 4 months for cervical fractures (TPD Reference, p751; IADT Guideline 1, Table 7, p7).
+- Root fractures: 0.5 to 7 percent in permanent and 2 to 4 percent in primary teeth; visible only if the beam is within 15 to 20 degrees of the fracture plane (TPD4 Reference, p816).
+- TPD4: rigid acid etch splint for 2 to 3 months; IADT: passive flexible splint for 4 weeks, up to 4 months for cervical fractures (TPD4 Reference, p817; IADT Guideline 1, Table 7, p7).
 
 > [!TIP]
 > **Clinical Pearl:** In a fractured young incisor the clock and the apex decide everything: the sooner the dentin is sealed and the smaller and fresher the exposure, the more pulp you can keep - and in an open-apex tooth keeping the pulp alive (cap or partial pulpotomy) matters more than anything else because only a living pulp completes the root.
@@ -58247,15 +58318,15 @@ Draw a **flowchart**: ABC and cervical spine -> neurological signs (refer if pre
 #### 1. Likely Exam Questions, Definitions & Terminology
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Classify root fractures and explain their management. (Questionnaire item 3, *TPD Reference, p768*.)
+* **Long Essay (15 Marks):** Classify root fractures and explain their management. (Questionnaire item 3, *TPD4 Reference, p833*.)
 * **Long Essay (15 Marks):** Discuss the management of Ellis Class II and Class III fractures in a young permanent incisor.
 * **Short Notes (5 Marks each):** (a) Enamel infraction; (b) Crown-root fracture; (c) Vertical root fracture; (d) Reattachment of a fractured fragment.
 * **Brief Answers (2 Marks each):** (1) Within how many minutes of exposure is pulp capping advised? (2) How many tubules per square mm of dentin? (3) Splinting period for root fracture? (4) Another name for vertical root fracture; (5) Which IADT material is placed on a traumatic pulp wound?
 
 ### Formal Verbatim Definitions
-> **Crown-root fracture:** "It is defined as a fracture involving enamel, dentin and cementum." *(TPD Reference, p748)*
+> **Crown-root fracture:** "It is defined as a fracture involving enamel, dentin, and cementum." *(TPD4 Reference, p815)*
 
-> **Root fracture:** "It is defined as fractures involving dentin, cementum and pulp." *(TPD Reference, p750)*
+> **Root fracture:** "It is defined as fractures involving dentin, cementum, and pulp." *(TPD4 Reference, p816)*
 
 > **Apexogenesis (TOP):** "physiological root end development and formation". *(TOP Reference, p520)*
 
@@ -58268,7 +58339,7 @@ Draw a **flowchart**: ABC and cervical spine -> neurological signs (refer if pre
 
 #### 2. Classification of Root Fractures
 
-### Classification of Root Fractures *(TPD Reference, p751)*
+### Classification of Root Fractures *(TPD4 Reference, p817)*
 | Basis | Types |
 | :--- | :--- |
 | **Direction of fracture line to long axis** | Horizontal (perpendicular to long axis); Oblique (at an angle); Vertical (parallel to long axis) |
@@ -58277,12 +58348,12 @@ Draw a **flowchart**: ABC and cervical spine -> neurological signs (refer if pre
 | **Extension of fracture line** | Partial (portion of root); Total (entire root) |
 | **Position of fragments** | Without displacement (segments face each other); With displacement (segments not aligned) |
 
-* **Leubke (1984):** complete and incomplete, or supraosseous and intraosseous *(TPD Reference, p740)*.
-* **Feiglin (1995):** transverse root fracture in three zones *(TPD Reference, p740)*.
+* **Leubke (1984):** complete and incomplete, or supraosseous and intraosseous *(TPD4 Reference, p805)*.
+* **Feiglin (1995):** transverse root fracture in three zones *(TPD4 Reference, p805)*.
 * **IADT:** the fracture may be horizontal, oblique or a combination of both; located at any level *(IADT Guideline 1, Table 7, p7)*.
-* **Crown-root fractures** are grouped by pulpal involvement into **uncomplicated and complicated** *(TPD Reference, p748)*.
+* **Crown-root fractures** are grouped by pulpal involvement into **uncomplicated and complicated** *(TPD4 Reference, p815)*.
 
-### Mechanism *(TPD Reference, p748, p750)*
+### Mechanism *(TPD4 Reference, p815, p816)*
 * Crown-root fractures anteriorly are usually from **direct trauma**; fractures of buccal or lingual cusps of premolars and molars from **indirect trauma**; the direction of impact determines the type.
 * Root fractures: a **frontal impact** creates compression zones labially and lingually; the resulting **shearing stress zone dictates the plane** of fracture.
 
@@ -58291,36 +58362,36 @@ Draw a **flowchart**: ABC and cervical spine -> neurological signs (refer if pre
 
 | Injury | Clinical features | Radiographic features |
 | :--- | :--- | :--- |
-| **Enamel infraction** *(TPD p747)* | Very common, often overlooked; crazing within enamel not crossing the DEJ, with or without loss of tooth substance; direct impact (traffic accidents), so frequent on labial surfaces of upper incisors; best seen along the long axis from the incisal edge; fibreoptic light and transillumination help | - |
-| **Enamel fracture** *(TPD p747)* | More common than complicated crown fractures in both dentitions; usually a single maxillary tooth; loss of enamel only | - |
-| **Uncomplicated crown fracture** *(TPD p747)* | Enamel and dentin without exposure; clean with water spray first; assess dentin exposed and search for minute exposure; sensitivity to thermal changes and mastication proportional to area exposed | IADT: one periapical; radiographs of lip or cheek to find missing fragments |
-| **Complicated crown fracture** *(TPD p748)* | Enamel, dentin and pulp exposure; fractured segment with **frank bleeding** from exposed pulp | IADT: exposed pulp sensitive to stimuli (air, cold, sweets) |
-| **Crown-root fracture** *(TPD p748-750)* | Fracture line begins a few mm incisal to the marginal gingiva on the facial aspect, oblique course below the gingival crevice orally; IADT: coronal, mesial or distal fragment usually present and mobile; tender to percussion | Seldom contributes because the oblique line is almost perpendicular to the beam; IADT: apical extension usually not visible, CBCT helpful |
-| **Root fracture** *(TPD p751)* | Predominantly maxillary centrals, **11 to 20 years**; coronal fragment displaced lingually or slightly extruded; temporary loss of sensitivity; IADT: bleeding from sulcus, may be tender | Line usually oblique and at an optimal angle; visible only if the beam is within **15 to 20 degrees** of the plane; IADT: three angulations plus occlusal; CBCT if insufficient |
-| **Vertical root fracture** *(TPD p752)* | Also called **cracked tooth syndrome**; runs lengthwise from crown towards apex; mostly posterior teeth; iatrogenic (screws, after pulp therapy) or traumatic occlusion; persistent dull pain of long standing; pain on pressure; **occlusal pressure test:** sharp pain on biting a cotton applicator or rubber polishing wheel | Radiolucent line only if the beam lies in the plane of fracture; thickened PDL |
+| **Enamel infraction** *(TPD4 p813)* | Very common, often overlooked; crazing within enamel not crossing the DEJ, with or without loss of tooth substance; direct impact (traffic accidents), so frequent on labial surfaces of upper incisors; best seen along the long axis from the incisal edge; fibreoptic light and transillumination help | - |
+| **Enamel fracture** *(TPD4 p813)* | More common than complicated crown fractures in both dentitions; usually a single maxillary tooth; loss of enamel only | - |
+| **Uncomplicated crown fracture** *(TPD4 p813)* | Enamel and dentin without exposure; clean with water spray first; assess dentin exposed and search for minute exposure; sensitivity to thermal changes and mastication proportional to area exposed | IADT: one periapical; radiographs of lip or cheek to find missing fragments |
+| **Complicated crown fracture** *(TPD4 p814)* | Enamel, dentin and pulp exposure; fractured segment with **frank bleeding** from exposed pulp | IADT: exposed pulp sensitive to stimuli (air, cold, sweets) |
+| **Crown-root fracture** *(TPD4 p815)* | Fracture line begins a few mm incisal to the marginal gingiva on the facial aspect, oblique course below the gingival crevice orally; IADT: coronal, mesial or distal fragment usually present and mobile; tender to percussion | Seldom contributes because the oblique line is almost perpendicular to the beam; IADT: apical extension usually not visible, CBCT helpful |
+| **Root fracture** *(TPD4 p816)* | Predominantly maxillary centrals, **11 to 20 years**; coronal fragment displaced lingually or slightly extruded; temporary loss of sensitivity; IADT: bleeding from sulcus, may be tender | Line usually oblique and at an optimal angle; visible only if the beam is within **15 to 20 degrees** of the plane; IADT: three angulations plus occlusal; CBCT if insufficient |
+| **Vertical root fracture** *(TPD4 p817-818)* | Also called **cracked tooth syndrome**; runs lengthwise from crown towards apex; mostly posterior teeth; iatrogenic (screws, after pulp therapy) or traumatic occlusion; persistent dull pain of long standing; pain on pressure; **occlusal pressure test:** sharp pain on biting a cotton applicator or rubber polishing wheel | Radiolucent line only if the beam lies in the plane of fracture; thickened PDL |
 
-### Incidence *(TPD Reference, p750)*
+### Incidence *(TPD4 Reference, p816)*
 Root fractures are relatively uncommon: **0.5 to 7 percent** in the permanent and **2 to 4 percent** in the primary dentition.
 
 
 #### 4. Management of Crown Fractures (Permanent Teeth)
 
-### Enamel Infraction *(TPD Reference, p747; TOP Reference, p519)*
-* TPD: treatment is **layering with composite**.
+### Enamel Infraction *(TPD4 Reference, p813; TOP Reference, p519)*
+* TPD4: treatment is **layering with composite**.
 * TOP: no treatment required, but because of associated injury to blood vessels, **vitality tests at regular intervals**.
 
-### Enamel Fracture (Ellis Class I) *(TPD Reference, p747; TOP Reference, p519; IADT Guideline 1, Table 2, p3)*
-* TPD: restoration with **composite resin**; corrective grinding and removal of sharp edges is also useful.
+### Enamel Fracture (Ellis Class I) *(TPD4 Reference, p813; TOP Reference, p519; IADT Guideline 1, Table 2, p3)*
+* TPD4: restoration with **composite resin**; corrective grinding and removal of sharp edges is also useful.
 * TOP: a radiograph to determine the full extent; **smoothening and fluoride application** to strengthen the surface layer is usually the treatment of choice; alternatively acid etch composite.
 * IADT: bond the fragment back if available; or smooth the edges or place composite; follow up at **6-8 weeks and 1 year**.
 
 ### Uncomplicated Crown Fracture - Enamel and Dentin (Ellis Class II)
-* **TPD (p748):** immediate provisional treatment - place **Ca(OH)2** on exposed dentin and restore; permanent treatment - **reattachment** of the crown fragment, composite, or full coverage crown.
+* **TPD4 (p814):** immediate provisional treatment - place **Ca(OH)2** on exposed dentin and restore; permanent treatment - **reattachment** of the crown fragment, composite, or full coverage crown.
 * **TOP (p519):** radiograph and vitality tests; one square mm of dentin exposes **20,000 to 45,000 tubules**, so any exposure needs immediate attention. Prognosis depends on: (1) time dentin has been exposed (**less than 24 hours** good); (2) remaining dentin thickness over the pulp; (3) state of pulp development. Apply **Ca(OH)2 or glass ionomer** at the earliest; restore with acid etch composite or a temporary crown; recall to check vitality; an **orthodontic band** may serve as a temporary matrix for the dressing; or **reattach** the fragment with composite after cleaning with saline.
 * **IADT Guideline 1 (Table 3, p3):** if the fragment is available and intact, bond it back, after **rehydrating in water or saline for 20 min**; cover exposed dentin with **glass ionomer or bonding agent and composite**; if exposed dentin is **within 0.5 mm of the pulp (pink, no bleeding)**, place a **calcium hydroxide lining** covered with glass ionomer. Follow up at 6-8 weeks and 1 year.
 
 ### Complicated Crown Fracture (Ellis Class III)
-* **TPD (p748):** treatment depends on extent and time of exposure. **Small exposure, not exposed more than 4 to 5 minutes: pulp capping.** **Large exposure, exposed more than 5 minutes: pulpotomy / RCT** (Figs 63.10A to E: RCT and reattachment).
+* **TPD4 (p814):** treatment depends on extent and time of exposure. **Small exposure, not exposed more than 4 to 5 minutes: pulp capping.** **Large exposure, exposed more than 5 minutes: pulpotomy / RCT** (Figs 63.10A to E: RCT and reattachment).
 * **TOP (p519-521):** factors - size of exposure; contamination (duration and place of injury); pulp vitality; root development. Procedures: direct pulp capping, pulpotomy (apexogenesis), pulpectomy, apexification, extraction.
 
 | Procedure (TOP) | Indications | Technique |
@@ -58347,7 +58418,7 @@ Root fractures are relatively uncommon: **0.5 to 7 percent** in the permanent an
 
 #### 5. Management of Crown-Root, Root and Vertical Root Fractures
 
-### Crown-Root Fracture *(TPD Reference, p750)*
+### Crown-Root Fracture *(TPD4 Reference, p815-816)*
 1. **Emergency:** stabilize the coronal fragment with an **acid etch splint** to adjacent teeth; definitive treatment must begin **within a few days**.
 2. **Uncomplicated, premolar and molar region:** remove the loose fragment and cover supragingival dentin with **GIC**; **anterior teeth:** stabilize the mobile segment with adhesive bonding.
 3. **Vertical fractures of immature permanent incisors** slightly apical to the alveolar crest: **orthodontic extrusion** to bring the fracture to a level where pulp capping and restoration are possible.
@@ -58356,23 +58427,31 @@ Root fractures are relatively uncommon: **0.5 to 7 percent** in the permanent an
 **IADT Guideline 1 (Tables 5 and 6, p5-6):** until a plan is finalized, temporarily stabilize the loose fragment to adjacent teeth or the non-mobile fragment. Uncomplicated: remove the coronal fragment and restore, or cover dentin with GIC / bonding and composite. Complicated: in **immature teeth preserve the pulp by partial pulpotomy** (rubber dam is challenging but should be tried); in **mature teeth pulp removal** is usually indicated. **Future options:** completion of RCT and restoration; **orthodontic extrusion** of the apical segment (may need periodontal re-contouring); **surgical extrusion**; RCT if pulp becomes necrotic (uncomplicated); **root submergence**; **intentional replantation with or without rotation**; **extraction**; **autotransplantation**. Follow up 1 week, 6-8 weeks, 3 months, 6 months, 1 year, then yearly for at least 5 years.
 
 ### Root Fracture
-* **TPD (p751-752):** principle - **reduction of displaced coronal fragments and firm immobilization** with a **rigid acid etch splint**; fixation **2 to 3 months** for hard tissue consolidation. By fracture line (Figs 63.14A to C): **middle third - extraction**; **apical third - obturation to the possible working length and apical surgery to remove the fragment**; **near the gingival margin - orthodontic or surgical extrusion** of the fragment, immobilization and later crown.
+* **TPD4 (p817):** principle - **reduction of displaced coronal fragments and firm immobilization** with a **rigid acid etch splint**; fixation **2 to 3 months** for hard tissue consolidation. By fracture line (Figs 63.14A to C): **middle third - extraction**; **apical third - obturation to the possible working length and apical surgery to remove the fragment**; **near the gingival margin - orthodontic or surgical extrusion** of the fragment, immobilization and later crown.
 * **TOP (p528):** apical and middle third fractures may keep pulp vitality for a long time; **coronal third** fractures near the gingival margin are susceptible to bacterial invasion and necrosis. Digital reduction under LA and **splinting**; Andreasen (1981) and Jain et al (1996) recommend a splint period of **2 to 3 months** with radiographic and vitality evaluation. TOP Table 10.11: cervical third - root canal or extraction; middle and apical third - splint; gold core with PFM crown, space maintainer or fixed prosthesis.
 * **IADT Guideline 1 (Table 7, p7):** reposition a displaced coronal fragment as soon as possible and check radiographically; stabilize with a **passive and flexible splint for 4 weeks**; **cervical fractures up to 4 months**; cervical fractures can heal, so do not remove the coronal fragment at the emergency visit; **no endodontic treatment at the emergency visit**; monitor healing for at least one year; necrosis usually occurs in the **coronal fragment only**, so endodontic treatment of the coronal segment only (apexification approach may be needed); in mature teeth with a cervical line above the alveolar crest and a very mobile coronal fragment, remove the fragment, RCT and a post-retained crown. Follow up 4 weeks (splint removal), 6-8 weeks, 4 months (splint removal for cervical), 6 months, 1 year, then yearly for 5 years.
 
-### Vertical Root Fracture *(TPD Reference, p752)*
+### Research and Case Reports on Fractures *(TPD4 Reference, p832)*
+| Study | Finding |
+| :--- | :--- |
+| **Mendonca DHDS et al (2012)** | Direct composite resin is a viable conservative treatment, esthetic and functional, for an oblique crown fracture with extensive involvement of the incisal angle and no pulp exposure |
+| **Fidel SR et al (2011)** | Complicated crown-root fracture of a maxillary left central incisor with a wide open apex, 10-year-old boy: cervical pulpotomy and adhesive reattachment of the fragment; after 1 year **pulp necrosis and a periapical lesion**; then calcium hydroxide dressing, root canal filling, orthodontic extrusion, post-core and crown |
+| **Sahebi S et al (2011)** | Crown-root fracture of maxillary central incisors treated by **forceps eruption with 180 degree rotation** to restore the biological width; at 18 months normal function and no inflammatory root resorption |
+| **Prabhakar AR et al (2016)** | Fragments stored in dry air, milk, coconut water or egg white before reattachment with G-aenial Universal Flo: along with milk, **coconut water** can be considered a viable alternative storage medium for fragments |
+
+### Vertical Root Fracture *(TPD4 Reference, p817-818)*
 * **Single-rooted teeth:** extraction.
 * **Multi-rooted teeth:** **hemisection**, endodontic treatment of the remaining tooth and a crown.
 
 
 #### 6. Specialty Considerations: Where the Sources Differ
 
-| Point | TPD Reference | TOP Reference | IADT Guideline |
+| Point | TPD4 Reference | TOP Reference | IADT Guideline |
 | :--- | :--- | :--- | :--- |
-| Pulp capping criterion | Small exposure, exposed not more than 4 to 5 minutes (p748) | Exposure less than 1 mm, not over 24 hours, minimal hemorrhage (p520) | Partial pulpotomy or pulp capping in immature teeth (Table 4) |
-| Pulpotomy criterion | Large exposure, more than 5 minutes (p748) | Large exposure within 72 hours, moderate hemorrhage (p520); Table 10.11: "1-2 hours duration" | Partial pulpotomy also preferred in mature teeth |
-| Root fracture splint | Rigid acid etch splint 2 to 3 months (p751) | 2 to 3 months (Andreasen 1981, Jain 1996) (p528) | Passive flexible splint 4 weeks; cervical up to 4 months (Table 7) |
-| Middle third root fracture | Extraction (p751) | Splint (Table 10.11) | Reposition and splint; heal potential |
+| Pulp capping criterion | Small exposure, exposed not more than 4 to 5 minutes (p814) | Exposure less than 1 mm, not over 24 hours, minimal hemorrhage (p520) | Partial pulpotomy or pulp capping in immature teeth (Table 4) |
+| Pulpotomy criterion | Large exposure, more than 5 minutes (p814) | Large exposure within 72 hours, moderate hemorrhage (p520); Table 10.11: "1-2 hours duration" | Partial pulpotomy also preferred in mature teeth |
+| Root fracture splint | Rigid acid etch splint 2 to 3 months (p817) | 2 to 3 months (Andreasen 1981, Jain 1996) (p528) | Passive flexible splint 4 weeks; cervical up to 4 months (Table 7) |
+| Middle third root fracture | Extraction (p817) | Splint (Table 10.11) | Reposition and splint; heal potential |
 | Pulp material | Ca(OH)2 | Hard-setting Ca(OH)2 cement | Non-setting Ca(OH)2 or non-staining calcium silicate cement |
 
 The exam answer is the textbooks'; the guideline is quoted as current best practice *(subject rule)*.
@@ -58380,19 +58459,20 @@ The exam answer is the textbooks'; the guideline is quoted as current best pract
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **4 to 5 minutes** (TPD) / **24 hours and 1 mm** (TOP) for pulp capping after trauma.
+* **4 to 5 minutes** (TPD4) / **24 hours and 1 mm** (TOP) for pulp capping after trauma.
 * **72 hours:** pulpotomy limit; beyond - pulpectomy *(TOP p520-521)*.
 * **20,000 to 45,000 tubules per square mm** *(TOP p519)*.
 * **Rehydrate a fragment 20 minutes** in water or saline before bonding *(IADT 1, Table 3)*.
 * **0.5 mm from pulp, pink:** Ca(OH)2 lining *(IADT 1, Table 3)*.
-* **Root fracture:** 11 to 20 years; 15-20 degrees beam; splint 2-3 months (TPD) or 4 weeks / 4 months cervical (IADT).
-* **Cracked tooth syndrome** = vertical root fracture; hemisection in multi-rooted teeth *(TPD p752)*.
+* **Root fracture:** 11 to 20 years; 15-20 degrees beam; splint 2-3 months (TPD4) or 4 weeks / 4 months cervical (IADT).
+* **Forceps eruption with 180 degree rotation** can restore the biological width in a crown-root fracture (Sahebi 2011) *(TPD4 p832)*.
+* **Cracked tooth syndrome** = vertical root fracture; hemisection in multi-rooted teeth *(TPD4 p817-818)*.
 * **Catch question:** after root fracture which fragment becomes necrotic? Usually the coronal fragment only *(IADT 1, Table 7)*.
 
 
 #### 8. Must-Draw Diagram: Root Fracture Levels and Management
 
-Draw an **incisor with three horizontal fracture lines** - **cervical (near gingival margin): extrusion and crown**, **middle third: extraction (TPD) / splint (TOP, IADT)**, **apical third: obturation to working length and apical surgery** - with a passive flexible wire-composite splint on the labial surface. View the vector diagram in the **Diagrams & Spotters** tab.
+Draw an **incisor with three horizontal fracture lines** - **cervical (near gingival margin): extrusion and crown**, **middle third: extraction (TPD4) / splint (TOP, IADT)**, **apical third: obturation to working length and apical surgery** - with a passive flexible wire-composite splint on the labial surface. View the vector diagram in the **Diagrams & Spotters** tab.
 
 
 ### Structured Differential Diagnosis & Comparisons
@@ -58422,22 +58502,24 @@ Draw an **incisor with three horizontal fracture lines** - **cervical (near ging
 
 
 ### High-Yield Viva Voce Pearls
-- Define crown-root fracture. (Answer: A fracture involving enamel, dentin and cementum [TPD p748].)
-- Define root fracture. (Answer: Fractures involving dentin, cementum and pulp [TPD p750].)
-- How is an enamel infraction best seen? (Answer: Along the long axis from the incisal edge; fibreoptic light and transillumination [TPD p747].)
-- Treatment of an enamel infraction? (Answer: Layering with composite [TPD p747]; TOP: no treatment, periodic vitality tests [TOP p519].)
-- Immediate treatment of an uncomplicated crown fracture? (Answer: Ca(OH)2 on exposed dentin and restore [TPD p748].)
+- Define crown-root fracture. (Answer: A fracture involving enamel, dentin and cementum [TPD4 p815].)
+- Define root fracture. (Answer: Fractures involving dentin, cementum and pulp [TPD4 p816].)
+- How is an enamel infraction best seen? (Answer: Along the long axis from the incisal edge; fibreoptic light and transillumination [TPD4 p813].)
+- Treatment of an enamel infraction? (Answer: Layering with composite [TPD4 p813]; TOP: no treatment, periodic vitality tests [TOP p519].)
+- Immediate treatment of an uncomplicated crown fracture? (Answer: Ca(OH)2 on exposed dentin and restore [TPD4 p814].)
 - How many tubules are exposed per square mm of dentin? (Answer: 20,000 to 45,000 [TOP p519].)
-- When is pulp capping advised in a complicated crown fracture? (Answer: Small exposure exposed not more than 4 to 5 minutes [TPD p748].)
+- When is pulp capping advised in a complicated crown fracture? (Answer: Small exposure exposed not more than 4 to 5 minutes [TPD4 p814].)
 - Give TOP's three criteria for pulp capping after trauma. (Answer: Exposure less than 1 mm, not over 24 hours, minimal hemorrhage [TOP p520].)
 - Indications of pulpotomy (apexogenesis) after trauma? (Answer: Relatively large exposure, seen within 72 hours, moderate hemorrhage [TOP p520].)
 - How often is the apexification dressing changed? (Answer: Every 3 months; canal instrumented 0.5 mm short [TOP p521].)
-- Why are crown-root fractures hard to see on radiographs? (Answer: The oblique line is almost perpendicular to the central beam [TPD p750].)
-- What is the incidence of root fractures? (Answer: 0.5 to 7 percent permanent, 2 to 4 percent primary [TPD p750].)
-- How long is a root-fractured tooth splinted? (Answer: 2 to 3 months rigid [TPD p751]; IADT 4 weeks flexible, up to 4 months for cervical [IADT 1, Table 7].)
-- Management of a middle third root fracture per TPD? (Answer: Extraction [TPD p751].)
-- What is the occlusal pressure test? (Answer: Sharp pain on biting a cotton applicator or rubber wheel in vertical root fracture [TPD p752].)
-- Treatment of vertical root fracture in a multi-rooted tooth? (Answer: Hemisection, endodontic treatment of the remaining part and crown [TPD p752].)
+- Why are crown-root fractures hard to see on radiographs? (Answer: The oblique line is almost perpendicular to the central beam [TPD4 p815].)
+- What is the incidence of root fractures? (Answer: 0.5 to 7 percent permanent, 2 to 4 percent primary [TPD4 p816].)
+- How long is a root-fractured tooth splinted? (Answer: 2 to 3 months rigid [TPD4 p817]; IADT 4 weeks flexible, up to 4 months for cervical [IADT 1, Table 7].)
+- Management of a middle third root fracture per TPD4? (Answer: Extraction [TPD4 p817].)
+- What is the occlusal pressure test? (Answer: Sharp pain on biting a cotton applicator or rubber wheel in vertical root fracture [TPD4 p818].)
+- Treatment of vertical root fracture in a multi-rooted tooth? (Answer: Hemisection, endodontic treatment of the remaining part and crown [TPD4 p818].)
+- Which storage media suit a broken crown fragment before reattachment? (Answer: Milk, with coconut water as a viable alternative; Prabhakar et al 2016 [TPD4 p832].)
+- How did Sahebi et al (2011) treat crown-root fractures? (Answer: Forceps eruption with 180 degree rotation to restore the biological width [TPD4 p832].)
 - Which materials does IADT place on a traumatic pulp wound? (Answer: Non-setting calcium hydroxide or non-staining calcium silicate cements [IADT 1, Table 4].)
 
 
@@ -58448,11 +58530,11 @@ Draw an **incisor with three horizontal fracture lines** - **cervical (near ging
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
 
 ### High-Yield Key Points
-- Concussion: crushing injury to apical vasculature and PDL with inflammatory edema, marked reaction to percussion, no loosening or displacement (TPD Reference, p752).
-- Subluxation: abnormal loosening without clinically or radiographically demonstrable displacement; bleeding at the gingival margin (TPD Reference, p752-753).
-- Intrusion: crown appears shorter, apical PDL space obliterated; minor (1 to 2 mm) intrusion - wait up to 3 months for spontaneous eruption (TPD Reference, p753).
-- Extrusion (peripheral displacement, partial avulsion): crown appears longer, PDL widened; reposition digitally and splint 2 to 3 weeks (TPD Reference, p754).
-- Lateral luxation: PDL widened on one side and lamina dura crushed on the other; splint 2 weeks, 6 to 8 weeks with marginal bone breakdown (TPD Reference, p756).
+- Concussion: crushing injury to apical vasculature and PDL with inflammatory edema, marked reaction to percussion, no loosening or displacement (TPD4 Reference, p818).
+- Subluxation: abnormal loosening without clinically or radiographically demonstrable displacement; bleeding at the gingival margin (TPD4 Reference, p818).
+- Intrusion: crown appears shorter, apical PDL space obliterated; minor (1 to 2 mm) intrusion - wait up to 3 months for spontaneous eruption (TPD4 Reference, p819).
+- Extrusion (peripheral displacement, partial avulsion): crown appears longer, PDL widened; reposition digitally and splint 2 to 3 weeks (TPD4 Reference, p820).
+- Lateral luxation: PDL widened on one side and lamina dura crushed on the other; splint 2 weeks, 6 to 8 weeks with marginal bone breakdown (TPD4 Reference, p821).
 - IADT splinting: subluxation up to 2 weeks only if needed; extrusion 2 weeks; lateral luxation 4 weeks; intrusion 4 weeks after surgical repositioning (IADT Guideline 1, Tables 10-13).
 - IADT intrusion of mature teeth: less than 3 mm wait 8 weeks; 3 to 7 mm surgical or orthodontic; beyond 7 mm surgical; RCT at 2 weeks (IADT Guideline 1, Table 13, p12).
 
@@ -58468,20 +58550,20 @@ Draw an **incisor with three horizontal fracture lines** - **cervical (near ging
 #### 1. Likely Exam Questions, Definitions & Terminology
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Give the detailed management of luxation injuries. (Questionnaire item 4, *TPD Reference, p768*.)
+* **Long Essay (15 Marks):** Give the detailed management of luxation injuries. (Questionnaire item 4, *TPD4 Reference, p833*.)
 * **Short Notes (5 Marks each):** (a) Intrusive luxation; (b) Concussion versus subluxation; (c) Lateral luxation.
 * **Brief Answers (2 Marks each):** (1) Radiographic feature of lateral luxation; (2) How long to wait for re-eruption of a 2 mm intrusion? (3) Another name for extrusive luxation; (4) Which luxation shows the crown shorter? (5) Splinting period for extrusion.
 
 ### Formal Verbatim Definitions
-> **Concussion (TPD):** "An injury to tooth supporting structures, when there is some crushing injury to apical vasculature and periodontal ligament with resultant inflammatory edema with marked reaction to percussion but without abnormal loosening or displacement." *(TPD Reference, p752)*
+> **Concussion (TPD4):** "An injury to tooth supporting structures, when there is some crushing injury to apical vasculature and PDL with resultant inflammatory edema with marked reaction to percussion but without abnormal loosening or displacement." *(TPD4 Reference, p818)*
 
-> **Subluxation (TPD):** "An injury to tooth supporting structures with abnormal loosening but without clinically or radiographically demonstrable displacement of the tooth." *(TPD Reference, p752)*
+> **Subluxation (TPD4):** "An injury to tooth supporting structures with abnormal loosening but without clinically or radiographically demonstrable displacement of the tooth." *(TPD4 Reference, p818)*
 
-> **Intrusive luxation (TPD):** "Term used to describe displacement of tooth into alveolar bone." *(TPD Reference, p753)*
+> **Intrusive luxation (TPD4):** "Term used to describe displacement of tooth into alveolar bone." *(TPD4 Reference, p819)*
 
-> **Extrusive luxation (TPD):** "It is also called peripheral displacement or partial avulsion. It is partial displacement of tooth out of its socket." *(TPD Reference, p754)*
+> **Extrusive luxation (TPD4):** "It is also called peripheral displacement or partial avulsion. It is partial displacement of tooth out of its socket." *(TPD4 Reference, p820)*
 
-> **Lateral luxation (TPD):** "It is displacement of tooth in any direction other than axial." *(TPD Reference, p756)*
+> **Lateral luxation (TPD4):** "It is displacement of tooth in any direction other than axial." *(TPD4 Reference, p821)*
 
 > **Intrusive luxation (IADT):** "Displacement of the tooth in an apical direction into the alveolar bone." *(IADT Guideline 1, Table 13, p12)*
 
@@ -58494,13 +58576,17 @@ Draw an **incisor with three horizontal fracture lines** - **cervical (near ging
 
 | Injury | Clinical features | Radiographic features |
 | :--- | :--- | :--- |
-| **Concussion** *(TPD p752)* | Tooth sore; tender to percussion; sensitive to biting forces. IADT: normal mobility; likely responds to sensibility tests | Widening of PDL space apically; reduction in size of pulp after a few months. IADT: no abnormalities |
-| **Subluxation** *(TPD p753)* | Tender on palpation; mobility; hemorrhage at the gingival margin. IADT: may not respond to sensibility testing initially (transient damage) | Widening of PDL space; reduction in pulp size after a few months. IADT: usually normal |
-| **Intrusive luxation** *(TPD p753)* | Displacement with fracture or crushing of alveolar bone; tooth mobile (TPD); bleeding from crevice; tender to percussion and mastication; **crown appears shorter**. IADT: tooth **immobile**, high **metallic (ankylotic) sound** | **Obliteration of apical PDL space**; crushing of lamina dura. IADT: PDL may not be visible; CEJ more apical than in adjacent teeth |
-| **Extrusive luxation** *(TPD p754)* | Mobile; bleeding from crevice; tender to percussion and mastication; **crown appears longer**. IADT: likely no response to sensibility tests | **Widening of PDL space**. IADT: increased PDL space apically and laterally; tooth not seated |
-| **Lateral luxation** *(TPD p756)* | Mobile and displaced; bleeding from crevice; tender. IADT: usually palatal / lingual or labial; usually alveolar fracture; **frequently immobile as the apex is locked**; high metallic (ankylotic) sound | **PDL widened on one side and lamina dura crushed on the other side**. IADT: best seen with horizontal angle shifts or occlusal exposures |
+| **Concussion** *(TPD4 p818)* | Tooth sore; tender to percussion; sensitive to biting forces. IADT: normal mobility; likely responds to sensibility tests | Widening of PDL space apically; reduction in size of pulp after a few months. IADT: no abnormalities |
+| **Subluxation** *(TPD4 p818)* | Tender on palpation; mobility; hemorrhage at the gingival margin. IADT: may not respond to sensibility testing initially (transient damage) | Widening of PDL space; reduction in pulp size after a few months. IADT: usually normal |
+| **Intrusive luxation** *(TPD4 p819)* | Displacement with fracture or crushing of alveolar bone; tooth mobile (TPD4); bleeding from crevice; tender to percussion and mastication; **crown appears shorter**. IADT: tooth **immobile**, high **metallic (ankylotic) sound** | **Obliteration of apical PDL space**; crushing of lamina dura. IADT: PDL may not be visible; CEJ more apical than in adjacent teeth |
+| **Extrusive luxation** *(TPD4 p820)* | Mobile; bleeding from crevice; tender to percussion and mastication; **crown appears longer**. IADT: likely no response to sensibility tests | **Widening of PDL space**. IADT: increased PDL space apically and laterally; tooth not seated |
+| **Lateral luxation** *(TPD4 p821)* | Mobile and displaced; bleeding from crevice; tender. IADT: usually palatal / lingual or labial; usually alveolar fracture; **frequently immobile as the apex is locked**; high metallic (ankylotic) sound | **PDL widened on one side and lamina dura crushed on the other side**. IADT: best seen with horizontal angle shifts or occlusal exposures |
 
-### Pathophysiology *(TPD Reference, p737, p746)*
+### Research on Intrusion *(TPD4 Reference, p832)*
+* **Andreasen:** after intrusion of permanent incisors pulp necrosis occurred in **100%** of teeth with closed apices and in **62.5%** with open apices, so with a closed apex endodontic treatment should start as early as possible to prevent inflammatory external root resorption.
+* Luxative intrusion is most frequent between **6 and 12 years** and makes up **1.9%** of traumatic injuries to permanent teeth.
+
+### Pathophysiology *(TPD4 Reference, p802, p812-813)*
 * The PDL responds to compressive, tensile or shearing stresses with hemorrhage, edema, rupture or contusion.
 * **Axial mobility** means disruption of the vascular supply to the pulp; a **dull** percussion sound indicates subluxation or extrusion; a **metallic** sound indicates the tooth is locked into bone.
 
@@ -58508,17 +58594,17 @@ Draw an **incisor with three horizontal fracture lines** - **cervical (near ging
 #### 3. Management of Luxation Injuries (Permanent Teeth)
 
 ### Concussion
-* **TPD (p752):** slight adjustment of the opposing tooth to relieve occlusion; **soft diet for 10 to 14 days**.
+* **TPD4 (p818):** slight adjustment of the opposing tooth to relieve occlusion; **soft diet for 10 to 14 days**.
 * **TOP Table 10.11 (p531), concussion with mobility:** mild - observe; severe - splint; relieve from occlusion.
 * **IADT (Table 9, p9):** no treatment needed; monitor pulp for at least one year; follow up at 4 weeks and 1 year.
 
 ### Subluxation
-* **TPD (p753, Fig. 63.18):** slight occlusal adjustment; **splinting for 10 days**; soft diet 10 to 14 days; clinical and radiographic follow-up.
+* **TPD4 (p818, Fig. 63.18):** slight occlusal adjustment; **splinting for 10 days**; soft diet 10 to 14 days; clinical and radiographic follow-up.
 * **TOP (p529):** no active treatment if slightly mobile; soft diet a few days and avoid pushing the tongue against the tooth; healing usually occurs in **1 to 2 weeks**; splint if marked loosening.
 * **IADT (Table 10, p9):** normally no treatment; a passive flexible splint for **up to 2 weeks** only if excessive mobility or tenderness on biting; follow up at 2 weeks (splint removal), 12 weeks, 6 months, 1 year.
 
 ### Intrusive Luxation
-* **TPD (p753-754):** spontaneous eruption, orthodontic or surgical repositioning (Figs 63.21 to 63.24), depending on degree of intrusion.
+* **TPD4 (p819-820):** spontaneous eruption, orthodontic or surgical repositioning (Figs 63.21 to 63.24), depending on degree of intrusion.
  1. **Minor (1-2 mm):** wait **up to 3 months** for spontaneous eruption before any treatment.
  2. **Severe:** **orthodontic extrusion** - methodical; indicated for incomplete root / apex formation; brings the tooth slowly without compromising blood and nerve supply; drawbacks: time-consuming, used for isolated single-tooth trauma. **Surgical extrusion** - more rigid, immediate result, indicated in multiple trauma, but may cause nonvitality by severing the blood supply.
  3. Suture the gingival laceration; **splint 2 to 3 weeks** after the tooth reaches normal position; soft diet **14 days**; follow up **1 year**.
@@ -58528,12 +58614,12 @@ Draw an **incisor with three horizontal fracture lines** - **cervical (near ging
  * **Mature teeth:** intruded **less than 3 mm** - allow re-eruption; if none within **8 weeks**, reposition surgically and **splint 4 weeks**, or orthodontically before ankylosis; **3-7 mm** - surgically (preferably) or orthodontically; **beyond 7 mm** - surgically. The pulp almost always becomes necrotic: start **RCT at 2 weeks** with corticosteroid-antibiotic or calcium hydroxide medicament.
 
 ### Extrusive Luxation
-* **TPD (p754, Fig. 63.24):** LA if forceful repositioning is anticipated; reposition with **digital pressure**; **splint 2 to 3 weeks**; soft diet; follow up **1 year**.
+* **TPD4 (p820-821, Fig. 63.24):** LA if forceful repositioning is anticipated; reposition with **digital pressure**; **splint 2 to 3 weeks**; soft diet; follow up **1 year**.
 * **TOP (p529):** push gently but firmly into position and splint for **2-3 weeks**; regular monitoring.
 * **IADT (Table 11, p10):** reposition by gently pushing back under LA; **splint 2 weeks** (passive, flexible); if marginal bone breakdown or fracture, **an additional 4 weeks**; RCT appropriate to root stage if necrosis.
 
 ### Lateral Luxation
-* **TPD (p756):** LA; reposition with digital pressure; **splint 2 weeks**, or **6 to 8 weeks if marginal bone breakdown**; soft diet; follow up 1 year.
+* **TPD4 (p821):** LA; reposition with digital pressure; **splint 2 weeks**, or **6 to 8 weeks if marginal bone breakdown**; soft diet; follow up 1 year.
 * **TOP (p529):** reposition under LA holding the tooth between finger and thumb (gauze improves the grip); **if the apex is locked in bone, extrude slightly before repositioning**; splint **2 to 3 weeks**; with alveolar fracture **4 to 8 weeks**; a **delayed** case is commonly locked in its new position and is left displaced; a quick acrylic removable splint over the incisal surface may be used.
 * **IADT (Table 12, p11):** reposition digitally by **disengaging it from its locked position** - palpate the apex in the gingiva, push down over the apex with one finger and push the tooth back with another finger or thumb - under LA; **splint 4 weeks**; endodontic evaluation at **about 2 weeks**; immature teeth may revascularize; mature teeth will likely become necrotic - start RCT.
 
@@ -58543,7 +58629,7 @@ Early endodontic treatment is advisable for fully developed teeth that have been
 
 #### 4. Where the Sources Differ
 
-| Injury | TPD Reference | TOP Reference | IADT Guideline |
+| Injury | TPD4 Reference | TOP Reference | IADT Guideline |
 | :--- | :--- | :--- | :--- |
 | Concussion | Relieve occlusion, soft diet 10-14 days | Mild observe, severe splint | No treatment |
 | Subluxation | Splint 10 days | Splint only if marked loosening; heals 1-2 weeks | Splint up to 2 weeks only if needed |
@@ -58554,11 +58640,12 @@ Early endodontic treatment is advisable for fully developed teeth that have been
 
 #### 5. High-Yield Viva Pearls & Rapid Review
 
-* **Shorter crown** = intrusion; **longer crown** = extrusion *(TPD p753-754)*.
-* **Lateral luxation radiograph:** PDL widened one side, lamina dura crushed other side *(TPD p756)*.
-* **Intrusion radiograph:** apical PDL obliterated *(TPD p753)*.
-* **Wait 3 months** for a minor intrusion *(TPD p753; TOP p529)*.
-* **Orthodontic vs surgical extrusion:** slow and vessel-sparing (immature, single) versus immediate (multiple) but devitalizing *(TPD p753)*.
+* **Shorter crown** = intrusion; **longer crown** = extrusion *(TPD4 p819-820)*.
+* **Lateral luxation radiograph:** PDL widened one side, lamina dura crushed other side *(TPD4 p821)*.
+* **Intrusion radiograph:** apical PDL obliterated *(TPD4 p819)*.
+* **Wait 3 months** for a minor intrusion *(TPD4 p819; TOP p529)*.
+* **Pulp necrosis after intrusion:** closed apex 100%, open apex 62.5% *(TPD4 p832)*.
+* **Orthodontic vs surgical extrusion:** slow and vessel-sparing (immature, single) versus immediate (multiple) but devitalizing *(TPD4 p819)*.
 * **Catch question:** a laterally luxated tooth is often immobile - why? The apex is locked by the bone fracture *(IADT 1, Table 12)*.
 * **Catch question:** IADT splint for extrusion? 2 weeks; lateral luxation 4 weeks *(IADT 1, Tables 11-12)*.
 
@@ -58577,7 +58664,7 @@ Draw **five incisors in their sockets** side by side: **concussion** (normal pos
 | Mobility | None | Abnormal loosening |
 | Bleeding at margin | No | Yes |
 | Percussion | Marked reaction | Tender |
-| Treatment (TPD) | Relieve occlusion, soft diet | Plus splint 10 days |
+| Treatment (TPD4) | Relieve occlusion, soft diet | Plus splint 10 days |
 
 
 ##### Intrusive versus Extrusive Luxation
@@ -58595,18 +58682,19 @@ Draw **five incisors in their sockets** side by side: **concussion** (normal pos
 
 
 ### High-Yield Viva Voce Pearls
-- Define concussion. (Answer: Crushing injury to apical vasculature and PDL with inflammatory edema, marked percussion reaction, no loosening or displacement [TPD p752].)
-- Radiographic feature of concussion? (Answer: Apical PDL widening; pulp size reduces after a few months [TPD p752].)
-- How long is a subluxated tooth splinted per TPD? (Answer: 10 days, with soft diet 10 to 14 days [TPD p753].)
+- Define concussion. (Answer: Crushing injury to apical vasculature and PDL with inflammatory edema, marked percussion reaction, no loosening or displacement [TPD4 p818].)
+- Radiographic feature of concussion? (Answer: Apical PDL widening; pulp size reduces after a few months [TPD4 p818].)
+- How long is a subluxated tooth splinted per TPD4? (Answer: 10 days, with soft diet 10 to 14 days [TPD4 p818].)
 - When does a subluxated tooth heal per TOP? (Answer: 1 to 2 weeks [TOP p529].)
-- Which luxation makes the crown appear shorter? (Answer: Intrusive luxation [TPD p753].)
-- What is the radiographic sign of intrusion? (Answer: Obliteration of the apical PDL space and crushing of lamina dura [TPD p753].)
-- How long to wait for re-eruption of a 1-2 mm intrusion? (Answer: Up to 3 months [TPD p753].)
-- Orthodontic versus surgical extrusion? (Answer: Orthodontic slow, spares vessels, for incomplete apex; surgical immediate, for multiple trauma but may devitalize [TPD p753].)
-- Other names for extrusive luxation? (Answer: Peripheral displacement or partial avulsion [TPD p754].)
-- Splinting period after extrusion per TPD and IADT? (Answer: 2 to 3 weeks; IADT 2 weeks [TPD p754; IADT 1, Table 11].)
-- Radiographic feature of lateral luxation? (Answer: PDL widening on one side, crushed lamina dura on the other [TPD p756].)
-- How long is lateral luxation splinted with marginal bone breakdown? (Answer: 6 to 8 weeks [TPD p756].)
+- Which luxation makes the crown appear shorter? (Answer: Intrusive luxation [TPD4 p819].)
+- What is the radiographic sign of intrusion? (Answer: Obliteration of the apical PDL space and crushing of lamina dura [TPD4 p819].)
+- How long to wait for re-eruption of a 1-2 mm intrusion? (Answer: Up to 3 months [TPD4 p819].)
+- How often does the pulp die after intrusion of a permanent incisor? (Answer: 100 percent with a closed apex, 62.5 percent with an open apex; Andreasen [TPD4 p832].)
+- Orthodontic versus surgical extrusion? (Answer: Orthodontic slow, spares vessels, for incomplete apex; surgical immediate, for multiple trauma but may devitalize [TPD4 p819].)
+- Other names for extrusive luxation? (Answer: Peripheral displacement or partial avulsion [TPD4 p820].)
+- Splinting period after extrusion per TPD4 and IADT? (Answer: 2 to 3 weeks; IADT 2 weeks [TPD4 p821; IADT 1, Table 11].)
+- Radiographic feature of lateral luxation? (Answer: PDL widening on one side, crushed lamina dura on the other [TPD4 p821].)
+- How long is lateral luxation splinted with marginal bone breakdown? (Answer: 6 to 8 weeks [TPD4 p821].)
 - How do you reposition a laterally luxated tooth locked in bone? (Answer: Extrude it slightly first / disengage the apex then push it back [TOP p529; IADT 1, Table 12].)
 - IADT management of a 5 mm intrusion in a mature tooth? (Answer: Reposition surgically (preferably) or orthodontically; RCT at 2 weeks [IADT 1, Table 13].)
 - For how long is calcium hydroxide used as intracanal medicament after luxation? (Answer: Placed 1-2 weeks after trauma for up to 1 month [IADT 1, p13].)
@@ -58619,13 +58707,13 @@ Draw **five incisors in their sockets** side by side: **concussion** (normal pos
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 20 min read
 
 ### High-Yield Key Points
-- Avulsion (exarticulation): complete displacement of tooth from its alveolus, most often maxillary teeth; bleeding socket with missing tooth (TPD Reference, p756).
-- Prognosis: tooth survival 51 to 89 percent, PDL healing 9 to 50 percent, pulp healing 4 to 15 percent (TPD Reference, p757).
-- DCNA 1995 protocol: extraoral time less than 20 minutes, 20 to 60 minutes and more than 60 minutes, each for open and closed apex (TPD Reference, p759).
-- Dry root more than 1 hour: citric acid 5 minutes, 2 percent stannous fluoride 5 minutes, doxycycline 5 minutes, extraoral endodontics (TPD Reference, p759).
-- Hank's balanced salt solution: pH 7.2, 320 mOsm/kg, shelf life 2 years, sold as Save-A-Tooth; milk: use within 20 minutes, good for 6 hours (TPD Reference, p760-761).
+- Avulsion (exarticulation): complete displacement of tooth from its alveolus, most often maxillary teeth; bleeding socket with missing tooth (TPD4 Reference, p821-822).
+- Prognosis: tooth survival 51 to 89 percent, PDL healing 9 to 50 percent, pulp healing 4 to 15 percent (TPD4 Reference, p822).
+- DCNA 1995 protocol: extraoral time less than 20 minutes, 20 to 60 minutes and more than 60 minutes, each for open and closed apex (TPD4 Reference, p824).
+- Dry root more than 1 hour: citric acid 5 minutes, 2 percent stannous fluoride 5 minutes, doxycycline 5 minutes, extraoral endodontics (TPD4 Reference, p824).
+- Hank's balanced salt solution: pH 7.2, 320 mOsm/kg, shelf life 2 years, sold as Save-A-Tooth; milk: use within 20 minutes, good for 6 hours (TPD4 Reference, p825-826).
 - IADT: after 30 minutes dry most PDL cells are non-viable; storage preference milk, HBSS, saliva, saline; splint 2 weeks with wire up to 0.4 mm; RCT within 2 weeks for closed apex (IADT Guideline 2, p2-5).
-- Healing reactions: normal PDL, surface resorption, replacement resorption (ankylosis), inflammatory resorption (TPD Reference, p762-763).
+- Healing reactions: normal PDL, surface resorption, replacement resorption (ankylosis), inflammatory resorption (TPD4 Reference, p827-828).
 
 > [!TIP]
 > **Clinical Pearl:** For an avulsed permanent tooth the periodontal ligament cells are the patient: every dry minute kills them, so the best treatment is replantation on the spot, the next best a physiological medium (milk or HBSS), and the clock (under 20, 20 to 60, over 60 minutes) plus the apex (open or closed) decide what you do when the child reaches the chair.
@@ -58639,15 +58727,15 @@ Draw **five incisors in their sockets** side by side: **concussion** (normal pos
 #### 1. Likely Exam Questions, Definitions & Terminology
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What is avulsion? Explain its management in the dental office with reference to reimplantation. (Questionnaire item 5, *TPD Reference, p768*.)
+* **Long Essay (15 Marks):** What is avulsion? Explain its management in the dental office with reference to reimplantation. (Questionnaire item 5, *TPD4 Reference, p833*.)
 * **Long Essay (15 Marks):** Explain the different types of storage media available for avulsed teeth. (Questionnaire item 6.)
 * **Short Notes (5 Marks each):** (a) Healing reactions after avulsive injury (item 8); (b) Ideal requirements of a storage medium; (c) Hank's balanced salt solution; (d) Precautions by parents after an avulsed tooth (*TOP Reference, p532*).
 * **Brief Answers (2 Marks each):** (1) pH and osmolality of HBSS; (2) Composition of Eagle's medium; (3) What is tunneling resorption? (4) Within how many minutes should milk be used? (5) Endodontic timing after reimplantation of a closed-apex tooth.
 
 ### Formal Verbatim Definitions
-> **Avulsion (TPD):** "Term used to describe complete displacement of tooth from its alveolus. It is also called as exarticulation and most often involves the maxillary teeth." *(TPD Reference, p756)*
+> **Avulsion (TPD4):** "Term used to describe complete displacement of tooth from its alveolus. It is also called as exarticulation and most often involves the maxillary teeth." *(TPD4 Reference, p821)*
 
-> **Avulsion (Andreasen):** "Avulsion (Exarticulation): Complete displacement of tooth out of its socket." *(TPD Reference, p744)*
+> **Avulsion (Andreasen):** "Avulsion (Exarticulation): Complete displacement of tooth out of its socket." *(TPD4 Reference, p810)*
 
 ### Epidemiology
 * Avulsion of permanent teeth is seen in **0.5% to 16%** of all dental injuries; one of the most serious dental injuries *(IADT Guideline 2, p1)*.
@@ -58657,13 +58745,13 @@ Draw **five incisors in their sockets** side by side: **concussion** (normal pos
 
 #### 2. Pathophysiology: Periodontal Healing Reactions
 
-### Sequence after Reimplantation *(TPD Reference, p762)*
+### Sequence after Reimplantation *(TPD4 Reference, p827)*
 * A **coagulum** forms between the two parts of the severed PDL; separation usually in the middle of the PDL (sometimes at the insertion of Sharpey's fibres).
 * **3 to 4 days:** gap obliterated by young connective tissue.
 * **1 week:** epithelium reattached at the **CEJ** - clinically important because it reduces gingival infection and bacterial invasion of the canal via the pocket.
 * **2 weeks:** split line healed; collagen fibres extend from cementum to alveolar bone.
 
-### Four Healing Modalities *(TPD Reference, p762-763)*
+### Four Healing Modalities *(TPD4 Reference, p827-828)*
 | Healing | Histology | Clinical and radiographic | Significance |
 | :--- | :--- | :--- | :--- |
 | **1. Normal PDL** (Fig. 63.31) | Complete regeneration of PDL in **2 to 4 weeks**; only if innermost cell layers on the root are vital | Normal PDL space, no resorption; normal position and percussion tone | Probably never occurs, as avulsion always injures the innermost PDL layer at least minimally |
@@ -58676,20 +58764,20 @@ IADT terms: **infection-related (inflammatory) resorption** and **ankylosis-rela
 
 #### 3. Clinical and Radiographic Features; Prognosis
 
-### Clinical Features *(TPD Reference, p756)*
+### Clinical Features *(TPD4 Reference, p822)*
 Bleeding socket with missing tooth (Fig. 63.29).
 
-### Radiographic Features *(TPD Reference, p757)*
+### Radiographic Features *(TPD4 Reference, p822)*
 * Empty socket.
 * Associated bone fractures.
 * If the wound is recent the lamina dura is visible; otherwise it is obliterated.
 
-### Treatment Outline *(TPD Reference, p757)*
+### Treatment Outline *(TPD4 Reference, p822)*
 * Reimplantation depends on extraoral time.
 * **Apical foramen not closed:** endodontic therapy delayed till first signs of apical closure.
 * **Apical foramen closed:** endodontic therapy after **1 to 2 weeks** depending on type of reimplantation.
 
-### Prognosis *(TPD Reference, p757)*
+### Prognosis *(TPD4 Reference, p822)*
 | Outcome | Percentage |
 | :--- | :--- |
 | Tooth survival | 51 to 89 percent |
@@ -58705,13 +58793,14 @@ After an extra-alveolar **dry time of 30 minutes, most PDL cells are non-viable*
 
 #### 4. Reimplantation: Office Management
 
-### Conditions Before Replanting a Permanent Tooth *(TPD Reference, p757)*
+### Conditions Before Replanting a Permanent Tooth *(TPD4 Reference, p822)*
 History must record the exact time between injury and reimplantation and the storage conditions (saline, saliva, milk, tap water or dry).
 * The alveolar socket should be reasonably intact to provide a seat.
 * The extra-alveolar period: **short extra-alveolar storage** - tooth placed in a suitable medium and the time elapsed is short; **long extra-alveolar storage** - extraoral dry period is long (Figs 63.30A to F: extraoral RCT, repositioning, splinting and suturing).
 
-### Management of Avulsion in the Dental Office - DCNA 1995 *(TPD Reference, p759)*
+### Management of Avulsion in the Dental Office - DCNA 1995 *(TPD4 Reference, p824)*
 **Preparation of the root**
+
 | Extraoral time | Open apex | Closed apex |
 | :--- | :--- | :--- |
 | **Less than 20 minutes** | Revascularization of pulp and root development possible; soak in **1 mg doxycycline in 20 mg physiologic saline for 5 minutes** (inhibits bacteria in the pulp lumen, removing the major obstacle to revascularization); rinse root with saline or water without disturbing PDL fibres and replant gently; follow up **every month till apex closes** | Revitalization not possible, but dry less than 20 minutes so PDL attachment chances are excellent; rinse with saline or water without disturbing PDL and replant gently |
@@ -58762,17 +58851,19 @@ Make sure it is a **permanent tooth: primary teeth should not be replanted**. Re
 
 #### 6. Storage Media for Avulsed Teeth
 
-### Factors Influencing Success of Reimplantation *(TPD Reference, p760)*
+### Factors Influencing Success of Reimplantation *(TPD4 Reference, p824)*
 Age, width and length of the root canal, stage of root development, mechanical damage during trauma and reimplantation, type of splinting, mastication, treatment of the socket, endodontic treatment, antibiotics, time of reimplantation, macroscopic contamination, storage media and storage period.
 
-### Effect of Storage on Periodontal Healing *(TPD Reference, p760)*
+### Effect of Storage on Periodontal Healing *(TPD4 Reference, p824-825)*
 * Dry storage is detrimental; storage media must have correct **osmolarity and pH**.
 * **Andreasen (1981):** even **30 minutes** of dry storage elicited greater inflammatory resorption than saline and saliva storage.
 * **Hammarstrom (1986):** logistic regression confirmed teeth stored in saliva, milk or saline did better than those allowed to dry.
 * **Patil (1994):** teeth stored dry for **120 min** had significantly fewer viable PDL cells.
 * With nonphysiological storage the chances of pulpal revascularization are minimal.
 
-### Ideal Requirements of a Storage Medium *(TPD Reference, p760)*
+* **Cvek et al:** teeth soaked in isotonic saline for **30 minutes** before replantation resorbed less than teeth stored dry for 15 to 40 minutes; so a tooth kept dry for **more than 15 minutes** should go into isotonic saline for about 30 minutes first, presuming that PDL cells may be reconditioned *(TPD4 Reference, p832)*.
+
+### Ideal Requirements of a Storage Medium *(TPD4 Reference, p825)*
 1. Antimicrobial characteristics.
 2. Maintains viability of periodontal fibres for an acceptable time.
 3. Favours proliferative capacity of the cells; same osmolarity as body fluids.
@@ -58784,7 +58875,7 @@ Age, width and length of the root canal, stage of root development, mechanical d
 9. Washes off extraneous materials and toxic waste products.
 10. Aids reconstitution of depleted cellular metabolites.
 
-### Types of Storage Media *(TPD Reference, p760-762)*
+### Types of Storage Media *(TPD4 Reference, p825-827)*
 | Medium | Key facts | Verdict |
 | :--- | :--- | :--- |
 | **Saline** | Osmolality **280 mOsm/kg**; compatible with PDL cells but lacks nutrients; Blomlof (1981), Courts 1983 and Krasner 1992: harmful if used **longer than two hours** | Short-term only |
@@ -58792,7 +58883,7 @@ Age, width and length of the root canal, stage of root development, mechanical d
 | **Saliva** | Short period only; damages PDL cells if used **longer than an hour**; osmolality much lower than saline (**60-70 mOsm/kg**); boosts bacterial contamination; only advantage is availability | Short-term |
 | **Milk** | Indicated by the **American Association of Endodontists**; pH and osmolality compatible with PDL cells, easy to obtain, essentially free of bacteria; must be used in the **first 20 minutes**; nutrients (amino acids, carbohydrates, vitamins); pasteurization reduces bacteria and inactivates harmful enzymes; Blomlof (1983) and Trope and Friedman (1992): excellent for **6 hours**, but cannot revive degenerated cells | Excellent, practical |
 | **Hank's balanced salt solution (HBSS)** | Standard saline used in biomedical research; non-toxic, biocompatible, **pH 7.2**, osmolality **320 mOsm/kg**; composition per litre: sodium chloride 8 g, D-glucose 0.4 g, potassium chloride 0.4 g, sodium bicarbonate 0.35 g, sodium phosphate 0.09 g, potassium phosphate 0.14 g, calcium chloride 0.14 g, magnesium chloride 0.1 g, magnesium sulfate 0.1 g; glucose, calcium and magnesium sustain and reconstitute PDL cells; **no refrigeration, shelf life 2 years**; sold as **Save-A-Tooth** (Pottstown, PA) with an inner net | **Best** |
-| **ViaSpan** (Dupont, USA) | Cold transport organ storage medium; osmolarity **320 mOsm/L**, **pH 7.4**; Hiltz and Trope (1991): **33 percent vital cells at 144 hours**; Trope: dog incisors stored up to **12 hours** showed no replacement or inflammatory resorption; even less available than HBSS | Effective, impractical |
+| **ViaSpan** (Dupont, USA) | Cold transport organ storage medium; osmolarity **320 mOsm/L**, **pH 7.4**; Hiltz and Trope (1991): **33 percent vital cells at 144 hours**; Trope: dog incisors stored up to **12 hours** showed no replacement or inflammatory resorption; even less available than HBSS. Research box (p832): Belzer UW-type organ transport solution (printed "Belzer VW-CSS"), 320 mOsm/kg, pH about 7.4 at room temperature; Hiltz and Trope stored **lip fibroblasts** in milk, HBSS and ViaSpan, and ViaSpan was best at all times, with **37.6 percent** living cells after 18 hours | Effective, impractical |
 | **Gatorade** (Quaker Oats, USA) | Sports drink at sporting events; water, sucrose, glucose, fructose syrups, citric acid, sodium chloride, sodium citrate, monopotassium phosphate, flavouring; **pH 3**, osmolarity **280-360 mOsm/L**; more viable cells than tap water but fewer than all others | Only if nothing better |
 | **Propolis** | Sticky resin from buds or bark of trees, chiefly conifers; resin, waxes, fatty acids, oils, pollen, proteins, minerals; antiseptic, antibiotic, antibacterial, antifungal, antiviral, antioxidant, anticarcinogenic, antithrombotic, immunomodulatory; Margaret and Pileggi (2004): highest PDL viability vs HBSS, milk and saline; Shaher (2004): viable for **20 hours** | Good natural alternative |
 | **Contact lens solution** | Available in schools, grounds and homes; buffered isotonic saline with preservatives; better than tap water and Gatorade, not as good as HBSS and milk | Convenient |
@@ -58805,16 +58896,17 @@ Age, width and length of the root canal, stage of root development, mechanical d
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **51-89 / 9-50 / 4-15 percent:** survival, PDL healing, pulp healing *(TPD p757)*.
+* **51-89 / 9-50 / 4-15 percent:** survival, PDL healing, pulp healing *(TPD4 p822)*.
 * **DCNA 1995 cut-offs:** 20 and 60 minutes; **IADT:** 15, 60 minutes; most PDL cells dead after **30 minutes** dry.
-* **More than 60 minutes:** citric acid, 2% stannous fluoride, doxycycline, 5 minutes each *(TPD p759)*.
-* **HBSS:** pH 7.2, 320 mOsm/kg, 2 year shelf life, Save-A-Tooth *(TPD p761)*.
-* **Saline 280, saliva 60-70 mOsm/kg; Gatorade pH 3** *(TPD p760-761)*.
-* **Milk:** within 20 minutes, good for 6 hours *(TPD p760-761)*.
-* **ViaSpan:** 33 percent vital cells at 144 hours *(TPD p761)*.
-* **Tunneling resorption** = late replacement resorption along the canal filling *(TPD p763)*.
+* **More than 60 minutes:** citric acid, 2% stannous fluoride, doxycycline, 5 minutes each *(TPD4 p824)*.
+* **HBSS:** pH 7.2, 320 mOsm/kg, 2 year shelf life, Save-A-Tooth *(TPD4 p825-826)*.
+* **Saline 280, saliva 60-70 mOsm/kg; Gatorade pH 3** *(TPD4 p825-826)*.
+* **Milk:** within 20 minutes, good for 6 hours *(TPD4 p825)*.
+* **ViaSpan:** 33 percent vital cells at 144 hours *(TPD4 p826)*.
+* **Cvek:** dry for more than 15 minutes - soak in isotonic saline for 30 minutes, then replant *(TPD4 p832)*.
+* **Tunneling resorption** = late replacement resorption along the canal filling *(TPD4 p828)*.
 * **Catch question:** under 12 years, why not doxycycline systemically? Tooth discoloration *(IADT 2, p5)*.
-* **Catch question:** which medium is unacceptable? Tap water (hypotonic, lyses cells) *(TPD p760)*.
+* **Catch question:** which medium is unacceptable? Tap water (hypotonic, lyses cells) *(TPD4 p825)*.
 
 
 #### 8. Must-Draw Diagram: Reimplantation Decision Chart and Healing Types
@@ -58849,22 +58941,23 @@ Draw a **decision chart**: avulsed permanent tooth -> extraoral time **less than
 
 
 ### High-Yield Viva Voce Pearls
-- Define avulsion. (Answer: Complete displacement of tooth from its alveolus; also called exarticulation [TPD p756].)
-- Radiographic features of avulsion? (Answer: Empty socket, associated bone fractures, lamina dura visible if recent [TPD p757].)
-- Give the prognosis figures for avulsion. (Answer: Survival 51-89, PDL healing 9-50, pulp healing 4-15 percent [TPD p757].)
-- When is endodontic treatment done in a reimplanted closed-apex tooth? (Answer: After 1 to 2 weeks [TPD p757]; IADT within 2 weeks [IADT 2, p3].)
-- How is an open-apex tooth with less than 20 minutes dry time prepared? (Answer: 1 mg doxycycline in 20 mg saline for 5 minutes, rinse and replant [TPD p759].)
-- How is the root prepared when dry for more than 60 minutes? (Answer: Citric acid 5 min, 2 percent stannous fluoride 5 min, doxycycline 5 min, extraoral RCT [TPD p759].)
-- How is the socket prepared? (Answer: Left undisturbed; aspirate clot just before replanting; reposition collapsed wall with a blunt instrument [TPD p759].)
-- State the pH and osmolality of HBSS. (Answer: pH 7.2, 320 mOsm/kg [TPD p761].)
-- Why is tap water unacceptable? (Answer: Very low osmolarity causes PDL cell lysis [TPD p760].)
-- Within what time must milk be used? (Answer: In the first 20 minutes after avulsion [TPD p761].)
-- Composition of Eagle's medium? (Answer: L-glutamine, penicillin, streptomycin, nystatin and 10 percent calf serum [TPD p762].)
-- Who found coconut water superior to HBSS? (Answer: Gopikrishna, 2008 [TPD p762].)
+- Define avulsion. (Answer: Complete displacement of tooth from its alveolus; also called exarticulation [TPD4 p821].)
+- Radiographic features of avulsion? (Answer: Empty socket, associated bone fractures, lamina dura visible if recent [TPD4 p822].)
+- Give the prognosis figures for avulsion. (Answer: Survival 51-89, PDL healing 9-50, pulp healing 4-15 percent [TPD4 p822].)
+- When is endodontic treatment done in a reimplanted closed-apex tooth? (Answer: After 1 to 2 weeks [TPD4 p822]; IADT within 2 weeks [IADT 2, p3].)
+- How is an open-apex tooth with less than 20 minutes dry time prepared? (Answer: 1 mg doxycycline in 20 mg saline for 5 minutes, rinse and replant [TPD4 p824].)
+- How is the root prepared when dry for more than 60 minutes? (Answer: Citric acid 5 min, 2 percent stannous fluoride 5 min, doxycycline 5 min, extraoral RCT [TPD4 p824].)
+- How is the socket prepared? (Answer: Left undisturbed; aspirate clot just before replanting; reposition collapsed wall with a blunt instrument [TPD4 p824].)
+- State the pH and osmolality of HBSS. (Answer: pH 7.2, 320 mOsm/kg [TPD4 p825].)
+- Why is tap water unacceptable? (Answer: Very low osmolarity causes PDL cell lysis [TPD4 p825].)
+- Within what time must milk be used? (Answer: In the first 20 minutes after avulsion [TPD4 p825].)
+- What did Cvek et al advise for a tooth dry for more than 15 minutes? (Answer: Soak it in isotonic saline for about 30 minutes before replantation [TPD4 p832].)
+- Composition of Eagle's medium? (Answer: L-glutamine, penicillin, streptomycin, nystatin and 10 percent calf serum [TPD4 p827].)
+- Who found coconut water superior to HBSS? (Answer: Gopikrishna, 2008 [TPD4 p827].)
 - List the IADT order of storage media. (Answer: Milk, HBSS, saliva, saline [IADT 2, p2].)
 - After how many dry minutes are most PDL cells non-viable? (Answer: 30 minutes [IADT 2, p2].)
-- What is tunneling resorption? (Answer: Late intensification of replacement resorption along the root canal filling [TPD p763].)
-- When is ankylosis demonstrable after reimplantation? (Answer: 2 weeks [TPD p763].)
+- What is tunneling resorption? (Answer: Late intensification of replacement resorption along the root canal filling [TPD4 p828].)
+- When is ankylosis demonstrable after reimplantation? (Answer: 2 weeks [TPD4 p828].)
 - What splint does IADT recommend for an avulsed tooth? (Answer: Passive flexible wire up to 0.4 mm or nylon 0.13-0.25 mm for 2 weeks [IADT 2, p2].)
 
 
@@ -58875,10 +58968,10 @@ Draw a **decision chart**: avulsed permanent tooth -> extraoral time **less than
 **Category:** Oral Surgery and Trauma | **Standard:** Short Note Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- Splint: a rigid or flexible device that maintains in position a displaced or movable part; also used to keep in place and protect an injured part (TPD Reference, p764).
-- Biologic rationale: rest, redistribution of forces, preservation of arch integrity, restoration of functional stability, psychological well-being (TPD Reference, p764).
-- Classified by Ross, Wiesgold and Wright (1968) and by Grant (1988) (TPD Reference, p764-765).
-- Composite splint: middle 1/3rd of the crown etched with 37 percent phosphoric acid for 30 seconds; wire includes at least one abutment tooth on either side (TPD Reference, p765).
+- Splint: a rigid or flexible device that maintains in position a displaced or movable part; also used to keep in place and protect an injured part (TPD4 Reference, p828).
+- Biologic rationale: rest, redistribution of forces, preservation of arch integrity, restoration of functional stability, psychological well-being (TPD4 Reference, p828).
+- Classified by Ross, Wiesgold and Wright (1968) and by Grant (1988) (TPD4 Reference, p829).
+- Composite splint: middle 1/3rd of the crown etched with 37 percent phosphoric acid for 30 seconds; wire includes at least one abutment tooth on either side (TPD4 Reference, p829).
 - Functions of a trauma splint: immobilize the loose tooth, hold repositioned teeth in alignment, protect damaged tissue from occlusal forces (TOP Reference, p528).
 - IADT: short-term, passive, flexible splints; stainless steel wire up to 0.4 mm diameter; keep composite away from gingiva and proximal areas (IADT Guideline 1, p13).
 
@@ -58894,22 +58987,22 @@ Draw a **decision chart**: avulsed permanent tooth -> extraoral time **less than
 #### 1. Likely Exam Questions, Definitions & Terminology
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Short Note (5 Marks):** Write a note on splinting. (Questionnaire item 7, *TPD Reference, p768*.)
+* **Short Note (5 Marks):** Write a note on splinting. (Questionnaire item 7, *TPD4 Reference, p833*.)
 * **Short Note (5 Marks):** Procedure for composite (wire-composite) splinting.
 * **Brief Answers (2 Marks each):** (1) Define a splint; (2) Two contraindications of splinting; (3) What is a SVED splint? (4) IADT wire diameter; (5) Etching time for a composite splint.
 
 ### Formal Verbatim Definition
-> **Splint:** "a rigid or flexible device that maintains in position a displaced or movable part; also used to keep in place and protect an injured part". *(TPD Reference, p764)*
+> **Splint:** "a rigid or flexible device that maintains in position a displaced or movable part; also used to keep in place and protect an injured part". *(TPD4 Reference, p828)*
 
 
 #### 2. Classification of Splints
 
-### Ross, Wiesgold and Wright (1968) *(TPD Reference, p764)*
+### Ross, Wiesgold and Wright (1968) *(TPD4 Reference, p829)*
 * **Temporary stabilization:** removable extracoronal splints; fixed extracoronal splints; intracoronal splints; etched metal resin-bonded splints.
 * **Provisional stabilization:** acrylic splints; metal-band-and-acrylic splints.
 * **Long-term stabilization:** removable splints; fixed splints; combination removable and fixed splints.
 
-### Grant (1988) *(TPD Reference, p764-765)*
+### Grant (1988) *(TPD4 Reference, p829)*
 * **Temporary**
  * External (extracoronal): ligature splint; enamel bonding material; welded band splints; continuous splints; night guards.
  * Internal (intracoronal): acrylic splints; composite splints; acrylic full crown.
@@ -58928,10 +59021,10 @@ Draw a **decision chart**: avulsed permanent tooth -> extraoral time **less than
 
 #### 3. Rationale, Indications & Contraindications
 
-### Biologic Rationale *(TPD Reference, p764)*
+### Biologic Rationale *(TPD4 Reference, p828)*
 Rest; redistribution of forces; preservation of arch integrity; restoration of functional stability; psychological well-being.
 
-### Clinical Rationale *(TPD Reference, p764)*
+### Clinical Rationale *(TPD4 Reference, p828)*
 Occlusal therapy; effects of splinting; implant and treatment planning paradigm shift.
 
 ### Functions of Splinting after Trauma *(TOP Reference, p528)*
@@ -58939,7 +59032,7 @@ Occlusal therapy; effects of splinting; implant and treatment planning paradigm 
 * Hold repositioned teeth in alignment.
 * Protect the damaged tissue from occlusal forces.
 
-### Indications *(TPD Reference, p764)*
+### Indications *(TPD4 Reference, p828-829)*
 1. Stabilize moderate-to-advanced tooth mobility that cannot be treated by any other means.
 2. Stabilize teeth in secondary occlusal trauma.
 3. Stabilize teeth when increased mobility interferes with mastication and comfort.
@@ -58949,7 +59042,7 @@ Occlusal therapy; effects of splinting; implant and treatment planning paradigm 
 7. Prevent extrusion of unopposed teeth.
 8. Stabilize teeth following acute trauma.
 
-### Contraindications *(TPD Reference, p764)*
+### Contraindications *(TPD4 Reference, p829)*
 1. Moderate-to-severe increased mobility in the presence of periodontal inflammation and/or primary occlusal trauma.
 2. Prior occlusal adjustment has not been done on teeth with occlusal interference and trauma.
 3. Insufficient numbers of immobile teeth to stabilize the mobile teeth.
@@ -58958,7 +59051,7 @@ Occlusal therapy; effects of splinting; implant and treatment planning paradigm 
 
 #### 4. Step-by-Step Procedure for Composite Splinting
 
-### Procedure *(TPD Reference, p765, flowchart)*
+### Procedure *(TPD4 Reference, p829, flowchart)*
 1. The teeth to be splinted are **repositioned** together with crowns of adjacent teeth, which act as support for the splint.
 2. An **orthodontic wire** of the desired gauge is selected and the required length fabricated so that it includes **at least one abutment tooth on either side**.
 3. The **middle 1/3rd of the crown** is etched with **37% phosphoric acid for 30 seconds**, followed by bonding agent.
@@ -58975,22 +59068,22 @@ Occlusal therapy; effects of splinting; implant and treatment planning paradigm 
 
 #### 5. Splinting Durations by Injury
 
-| Injury | TPD Reference | TOP Reference | IADT Guideline |
+| Injury | TPD4 Reference | TOP Reference | IADT Guideline |
 | :--- | :--- | :--- | :--- |
-| Subluxation | 10 days (p753) | Only if marked loosening (p529) | Up to 2 weeks, only if needed (Table 10) |
-| Extrusion | 2-3 weeks (p754) | 2-3 weeks (p529) | 2 weeks; +4 weeks with bone breakdown (Table 11) |
-| Lateral luxation | 2 weeks; 6-8 weeks with marginal bone breakdown (p756) | 2-3 weeks; 4-8 weeks with alveolar fracture (p529) | 4 weeks (Table 12) |
-| Intrusion | 2-3 weeks after normal position (p754) | - | 4 weeks after surgical repositioning (Table 13) |
-| Root fracture | 2-3 months, rigid (p751) | 2-3 months (p528) | 4 weeks; cervical up to 4 months (Table 7) |
+| Subluxation | 10 days (p818) | Only if marked loosening (p529) | Up to 2 weeks, only if needed (Table 10) |
+| Extrusion | 2-3 weeks (p821) | 2-3 weeks (p529) | 2 weeks; +4 weeks with bone breakdown (Table 11) |
+| Lateral luxation | 2 weeks; 6-8 weeks with marginal bone breakdown (p821) | 2-3 weeks; 4-8 weeks with alveolar fracture (p529) | 4 weeks (Table 12) |
+| Intrusion | 2-3 weeks after normal position (p820) | - | 4 weeks after surgical repositioning (Table 13) |
+| Root fracture | 2-3 months, rigid (p817) | 2-3 months (p528) | 4 weeks; cervical up to 4 months (Table 7) |
 | Alveolar fracture | - | - | 4 weeks (Table 8) |
 | Avulsion | - | 10-14 days (Table 10.11) | 2 weeks; rigid 4 weeks with alveolar / jaw fracture (IADT 2) |
 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **37% phosphoric acid, 30 seconds, middle third** of the crown *(TPD p765)*.
-* **At least one abutment tooth on either side** *(TPD p765)*.
-* **Cure the injured tooth last** *(TPD p765)*.
+* **37% phosphoric acid, 30 seconds, middle third** of the crown *(TPD4 p829)*.
+* **At least one abutment tooth on either side** *(TPD4 p829)*.
+* **Cure the injured tooth last** *(TPD4 p829)*.
 * **0.4 mm wire / 0.13-0.25 mm nylon** *(IADT)*.
 * **SVED splint** = removable acrylic splint over the incisal surface *(TOP p528)*.
 * **Catch question:** why flexible? Slight mobility and function promote PDL and pulp healing *(IADT 2, p5)*.
@@ -59007,7 +59100,7 @@ Draw the **labial view of maxillary incisors** (13 to 23) with a **thin wire** b
 
 | Feature | Rigid | Flexible (passive) |
 | --- | --- | --- |
-| Use | Root fracture (TPD), alveolar / jaw fracture | Luxation, avulsion, root fracture (IADT) |
+| Use | Root fracture (TPD4), alveolar / jaw fracture | Luxation, avulsion, root fracture (IADT) |
 | Material | Arch bar, heavy wire, acrylic | Wire up to 0.4 mm, nylon line, fibre ribbon |
 | Healing | Risk of ankylosis | Micro-movement aids PDL healing |
 
@@ -59017,13 +59110,13 @@ Draw the **labial view of maxillary incisors** (13 to 23) with a **thin wire** b
 
 
 ### High-Yield Viva Voce Pearls
-- Define a splint. (Answer: A rigid or flexible device that maintains in position a displaced or movable part; also keeps in place and protects an injured part [TPD p764].)
-- Give the biologic rationale for splinting. (Answer: Rest, redistribution of forces, arch integrity, functional stability, psychological well-being [TPD p764].)
-- Name two contraindications of splinting. (Answer: Mobility with periodontal inflammation; insufficient immobile teeth; poor oral hygiene [TPD p764].)
-- Who classified splints in 1968? (Answer: Ross, Wiesgold and Wright [TPD p764].)
-- What are Maryland splints? (Answer: Cast metal resin bonded FPDs used as permanent splints [TPD p765].)
-- Which area of the crown is etched for a composite splint and for how long? (Answer: Middle 1/3rd, 37 percent phosphoric acid for 30 seconds [TPD p765].)
-- Which tooth is cured last in a composite splint? (Answer: The tooth to be splinted [TPD p765].)
+- Define a splint. (Answer: A rigid or flexible device that maintains in position a displaced or movable part; also keeps in place and protects an injured part [TPD4 p828].)
+- Give the biologic rationale for splinting. (Answer: Rest, redistribution of forces, arch integrity, functional stability, psychological well-being [TPD4 p828].)
+- Name two contraindications of splinting. (Answer: Mobility with periodontal inflammation; insufficient immobile teeth; poor oral hygiene [TPD4 p829].)
+- Who classified splints in 1968? (Answer: Ross, Wiesgold and Wright [TPD4 p829].)
+- What are Maryland splints? (Answer: Cast metal resin bonded FPDs used as permanent splints [TPD4 p829].)
+- Which area of the crown is etched for a composite splint and for how long? (Answer: Middle 1/3rd, 37 percent phosphoric acid for 30 seconds [TPD4 p829].)
+- Which tooth is cured last in a composite splint? (Answer: The tooth to be splinted [TPD4 p829].)
 - Three functions of a trauma splint? (Answer: Immobilize, hold alignment, protect from occlusal forces [TOP p528].)
 - What is a SVED splint? (Answer: Removable acrylic splint extending over the incisal surface [TOP p528].)
 - Which fibre reinforcement is used in modern splints? (Answer: Plasma treated polyethylene ribbon in composite [TOP p528].)
@@ -59038,12 +59131,12 @@ Draw the **labial view of maxillary incisors** (13 to 23) with a **thin wire** b
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 17 min read
 
 ### High-Yield Key Points
-- Injuries to the primary dentition affect an estimated 30 percent of preschool children; treatment is dictated by concern for the safety of the permanent successor (TPD Reference, p766).
-- Most serious primary injuries for the successor: intrusion, avulsion (52 percent), extrusion and subluxation (each 34 percent) (TPD Reference, p766).
-- Primary intrusion: less than three-quarters of the crown intruded - allow re-eruption, usually in 2 to 4 months; more than three-quarters may need extraction (TPD Reference, p766).
-- Avulsed primary teeth are not reimplanted; if the tooth is not found take a chest radiograph (TOP) or refer to an emergency room (IADT) (TPD Reference, p767; TOP Reference, p525; IADT Guideline 3, Table 12).
+- Injuries to the primary dentition affect an estimated 30 percent of preschool children; treatment is dictated by concern for the safety of the permanent successor (TPD4 Reference, p829).
+- Most serious primary injuries for the successor: intrusion, avulsion (52 percent), extrusion and subluxation (each 34 percent) (TPD4 Reference, p829).
+- Primary intrusion: less than three-quarters of the crown intruded - allow re-eruption, usually in 2 to 4 months; more than three-quarters may need extraction (TPD4 Reference, p830).
+- Avulsed primary teeth are not reimplanted; if the tooth is not found take a chest radiograph (TOP) or refer to an emergency room (IADT) (TPD4 Reference, p830; TOP Reference, p525; IADT Guideline 3, Table 12).
 - IADT 2020: immediate extraction of an intruded primary tooth displaced toward the germ is no longer advised; spontaneous re-eruption usually within 6 months (IADT Guideline 3, p2; Table 11).
-- Effects on successors: white or yellow-brown discoloration (23 percent), with circular hypoplasia (12 percent), crown dilaceration, odontoma-like malformation, root duplication, root angulation, arrest of root formation (2 percent), sequestration, eruption disturbance (TPD Reference, p765-766).
+- Effects on successors: white or yellow-brown discoloration (23 percent), with circular hypoplasia (12 percent), crown dilaceration, odontoma-like malformation, root duplication, root angulation, arrest of root formation (2 percent), sequestration, eruption disturbance (TPD4 Reference, p830-831).
 - Primary prevention (Welbury and Murray 1990): general measures, early treatment of large overjet, mouthguards in sports (TOP Reference, p532).
 
 > [!TIP]
@@ -59058,11 +59151,11 @@ Draw the **labial view of maxillary incisors** (13 to 23) with a **thin wire** b
 #### 1. Likely Exam Questions & Principles
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe trauma to the primary dentition and its management. (Questionnaire item 9, *TPD Reference, p768*.)
+* **Long Essay (15 Marks):** Describe trauma to the primary dentition and its management. (Questionnaire item 9, *TPD4 Reference, p833*.)
 * **Short Notes (5 Marks each):** (a) Effects of trauma to primary teeth on the developing permanent dentition; (b) Management of an intruded primary incisor; (c) Sequelae of dental injuries; (d) Prevention of dental injuries.
 * **Brief Answers (2 Marks each):** (1) Why are avulsed primary teeth not replanted? (2) What is root duplication? (3) Colour change meaning in a traumatized primary tooth (black versus yellow); (4) Frequency of enamel discoloration after primary trauma; (5) Who classified prevention into primary and secondary?
 
-### Principles *(TPD Reference, p766)*
+### Principles *(TPD4 Reference, p829-830)*
 * Young children are unstable on their feet as they start to walk and then run; the roots of primary teeth are in close relationship to the developing successors, so an acute impact is easily transmitted.
 * Treatment should first relieve pain or discomfort and then restore, keeping the prognosis of the successor foremost; cooperation is the main problem; it may be necessary to advise analgesia, soft diet and oral hygiene and review the following week, especially if this is the child's first dental experience.
 
@@ -59084,7 +59177,7 @@ Draw the **labial view of maxillary incisors** (13 to 23) with a **thin wire** b
 
 #### 2. Effects of Traumatic Injuries on the Developing Dentition
 
-### Classification of Deviations *(TPD Reference, p765)*
+### Classification of Deviations *(TPD4 Reference, p830-831)*
 1. White or yellow-brown discoloration of enamel.
 2. White or yellow-brown discoloration of enamel with circular enamel hypoplasia.
 3. Crown dilaceration.
@@ -59096,7 +59189,7 @@ Draw the **labial view of maxillary incisors** (13 to 23) with a **thin wire** b
 9. Sequestration of permanent tooth germs.
 10. Disturbance in eruption.
 
-### Description *(TPD Reference, p765-766)*
+### Description *(TPD4 Reference, p831)*
 | Disturbance | Features | Frequency / mechanism |
 | :--- | :--- | :--- |
 | **White or yellow-brown discoloration** | Sharply demarcated stained enamel opacities, mostly on the facial surface; small spots to large fields; not seen on radiographs before eruption - diagnosed clinically | **23 percent** after primary trauma, commonly maxillary incisors |
@@ -59126,7 +59219,7 @@ Symptoms; crown discoloration; signs of pulp necrosis and infection (sinus tract
 
 #### 4. Management of Primary Tooth Injuries
 
-| Injury | TPD Reference (p766-767) | TOP Reference (p523-526, Table 10.10) | IADT Guideline 3 (Tables 1-12) |
+| Injury | TPD4 Reference (p830) | TOP Reference (p523-526, Table 10.10) | IADT Guideline 3 (Tables 1-12) |
 | :--- | :--- | :--- | :--- |
 | **Enamel infraction / fracture** | Infraction: no treatment; enamel fracture: composite, selective grinding | Generally no treatment; smoothen rough edges and **apply fluoride**; slight incisal recontouring; acid etch composite; open faced SSC or **strip crown** if considerable loss; 6-monthly checks (**Tahmassebi 1999**: enamel injuries often accompany luxations); may need extraction for internal resorption | Smooth sharp edges; no radiographs; no follow-up needed |
 | **Enamel-dentin fracture** | Ca(OH)2 and restoration | Radiographs mandatory; Ca(OH)2 or **glass ionomer** lining, then composite; if bonding not possible, preformed polycarboxylate, composite or esthetic crown; 6-monthly visits | Cover dentin with glass ionomer or composite; follow up 6-8 weeks |
@@ -59140,6 +59233,16 @@ Symptoms; crown discoloration; signs of pulp necrosis and infection (sinus tract
 | **Displacement (general)** | Most frequent primary injury (Andreasen); because of fear of damage some recommend extracting all displaced primary teeth (**McTigue**), others retain them until need arises (**Andreasen and Andreasen**); **Hardings**: teeth that cannot be repositioned or interfere with occlusion should be removed | Most frequent (resilient bone, short roots); very mobile teeth not retained (**danger of aspiration**) | Previous advice to extract an intruded tooth displaced toward the germ is **no longer advised** |
 | **Avulsion** | Maxillary centrals most often (Andreasen); locate the entire tooth to rule out intrusion or displacement into soft tissue; check crown and root complete; **not reimplanted** - pulp necrosis, infection, damage to the successor | Locate the tooth; if not found, **chest X-ray** to rule out airway; not replanted (damage to bud, ankylosis disturbs exfoliation); replacement prosthesis; Table: space maintainer if required | **Should not be replanted**; radiograph essential to ensure not intruded; if not found refer to an **emergency room**, especially with respiratory symptoms; follow up 6-8 weeks and at 6 years |
 | **Alveolar fracture** | - | - | Reposition mobile or interfering segment under LA; **flexible splint 4 weeks**; follow up 1 week, 4 weeks (splint removal), 8 weeks, 1 year, 6 years |
+
+### Case Reports on Primary Teeth *(TPD4 Reference, p832)*
+| Report | What was done |
+| :--- | :--- |
+| **Kambalimath et al (2015)** | Avulsed primary canine, 7-year-old: extraoral intentional Metapex pulpectomy, reimplantation and splinting; review at 7 and 21 days confirmed the immobilization |
+| **Acharya et al (2017)** | 3-year-old: avulsed primary left lateral incisor, displaced primary right lateral and central incisors and fractured alveolar bone; reimplantation and **semirigid splinting** |
+| **Kapur et al (2014)** | 3-year-old: avulsed primary central incisor; pulpectomy, then reimplantation with a multiflex wire and composite splint |
+| **Shanmugam HV et al (2011)** | 4-year-old girl: **surgical repositioning** as an alternative treatment for an intruded primary tooth |
+
+**Conflict inside the book:** the text says avulsed primary teeth are not reimplanted *(p830)* and that reimplantation is contraindicated *(p833)*, while the research box reports three replanted cases. In the exam answer "not replanted", as `TOP Reference` and the IADT guideline also say, and mention the case reports as isolated exceptions.
 
 ### Treatment Modalities for a Traumatized Primary Incisor (Table 10.10) *(TOP Reference, p530)*
 | Trauma present | Pulp treatment | Restoration |
@@ -59172,14 +59275,14 @@ Dental and facial trauma can be intentional; check that the history matches the 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **30 percent** of preschool children (TPD); **22.7 percent** world prevalence (IADT).
-* **52 percent** avulsion / intrusion, **34 percent** extrusion and subluxation affect the successor most *(TPD p766)*.
-* **Three-quarters of the crown:** intrusion threshold; re-eruption 2-4 months (TPD) / within 6 months (TOP, IADT).
-* **2 mm:** palatal luxation limit for repositioning (TPD); **3 mm:** extrusion limit for extraction (IADT).
-* **23 / 12 / 2 percent:** discoloration, discoloration with hypoplasia, root arrest *(TPD p765-766)*.
+* **30 percent** of preschool children (TPD4); **22.7 percent** world prevalence (IADT).
+* **52 percent** avulsion / intrusion, **34 percent** extrusion and subluxation affect the successor most *(TPD4 p829)*.
+* **Three-quarters of the crown:** intrusion threshold; re-eruption 2-4 months (TPD4) / within 6 months (TOP, IADT).
+* **2 mm:** palatal luxation limit for repositioning (TPD4); **3 mm:** extrusion limit for extraction (IADT).
+* **23 / 12 / 2 percent:** discoloration, discoloration with hypoplasia, root arrest *(TPD4 p831)*.
 * **Black = necrotic, pulpectomy; yellow = calcific, observe** *(TOP Table 10.10)*.
 * **Catch question:** most important reason not to replant a primary tooth? To avoid aspiration (medical emergency) *(IADT 3, p13)*.
-* **Catch question:** root duplication results from division of which structure? The cervical loop *(TPD p766)*.
+* **Catch question:** root duplication results from division of which structure? The cervical loop *(TPD4 p831)*.
 
 
 #### 7. Must-Draw Diagram: Primary Incisor and Successor Germ
@@ -59204,20 +59307,21 @@ Draw a **primary maxillary incisor** with its **permanent successor germ palatal
 
 
 ### High-Yield Viva Voce Pearls
-- What percentage of preschool children have primary tooth injuries? (Answer: 30 percent [TPD p766].)
-- Which primary injuries most damage the successor? (Answer: Intrusion, avulsion (52 percent), extrusion and subluxation (34 percent each) [TPD p766].)
-- How is an intruded primary incisor managed? (Answer: Allow re-eruption if less than three-quarters intruded and not obstructing the successor; else extract [TPD p766].)
-- When should an intruded primary tooth re-erupt? (Answer: 2 to 4 months [TPD p766]; within 6 months [TOP p525; IADT 3, Table 11].)
+- What percentage of preschool children have primary tooth injuries? (Answer: 30 percent [TPD4 p829].)
+- Which primary injuries most damage the successor? (Answer: Intrusion, avulsion (52 percent), extrusion and subluxation (34 percent each) [TPD4 p829].)
+- How is an intruded primary incisor managed? (Answer: Allow re-eruption if less than three-quarters intruded and not obstructing the successor; else extract [TPD4 p830].)
+- When should an intruded primary tooth re-erupt? (Answer: 2 to 4 months [TPD4 p830]; within 6 months [TOP p525; IADT 3, Table 11].)
 - What does IADT now say about immediate extraction of a primary tooth intruded toward the germ? (Answer: No longer advised [IADT 3, p2].)
-- Why are avulsed primary teeth not replanted? (Answer: Necrosis, infection, damage to the successor; most importantly to avoid aspiration [TPD p767; IADT 3, p13].)
+- Why are avulsed primary teeth not replanted? (Answer: Necrosis, infection, damage to the successor; most importantly to avoid aspiration [TPD4 p830; IADT 3, p13].)
+- Has replantation of primary teeth ever been reported? (Answer: Yes, isolated case reports - Kapur 2014, Kambalimath 2015, Acharya 2017 [TPD4 p832]; the text still calls it contraindicated [TPD4 p833].)
 - What if an avulsed primary tooth cannot be found? (Answer: Chest X-ray to rule out airway [TOP p525]; refer to emergency room [IADT 3, Table 12].)
-- Management of a palatally luxated primary incisor displaced 1 mm? (Answer: Gently reposition and splint, as displacement is less than 2 mm [TPD p766].)
+- Management of a palatally luxated primary incisor displaced 1 mm? (Answer: Gently reposition and splint, as displacement is less than 2 mm [TPD4 p830].)
 - Treatment of complicated crown fracture in a primary incisor per TOP? (Answer: Pulpectomy with ZOE or Vitapex if three-fourth of the root is present [TOP p523].)
 - A traumatized primary incisor turns yellow - what does it mean? (Answer: Calcific pulp; observe [TOP p530].)
-- What is the frequency of white or yellow-brown enamel discoloration after primary trauma? (Answer: 23 percent [TPD p765].)
-- What is circular enamel hypoplasia? (Answer: A narrow horizontal groove encircling the crown cervically to the discoloured area, 12 percent [TPD p765].)
-- What causes root duplication? (Answer: Traumatic division of the cervical loop after intrusion [TPD p766].)
-- What is a calciotraumatic line? (Answer: Line separating hard tissue formed before and after injury in arrested root formation [TPD p766].)
+- What is the frequency of white or yellow-brown enamel discoloration after primary trauma? (Answer: 23 percent [TPD4 p831].)
+- What is circular enamel hypoplasia? (Answer: A narrow horizontal groove encircling the crown cervically to the discoloured area, 12 percent [TPD4 p831].)
+- What causes root duplication? (Answer: Traumatic division of the cervical loop after intrusion [TPD4 p831].)
+- What is a calciotraumatic line? (Answer: Line separating hard tissue formed before and after injury in arrested root formation [TPD4 p831].)
 - Who described primary and secondary prevention of dental injuries? (Answer: Welbury and Murray, 1990 [TOP p532].)
 - Which chlorhexidine regimen does IADT advise after primary injuries? (Answer: Alcohol-free 0.1-0.2 percent applied twice a day for 1 week [IADT 3, tables].)
 
@@ -80904,8 +81008,9 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Working length 2 to 3 mm short; minimum file 30 to 35; gutta percha contraindicated in primary teeth (TOP p360-361).
 - Apexification: Ca(OH)2 2 mm short of apex, re-entry 6 to 24 months; MTA plug 3 to 4 mm, checked after 2 days (TPD4 p716-717).
 - LSTR (Niigata, NIET): ciprofloxacin, metronidazole, minocycline 1:3:3 on the pulpal floor after EDTA; bidirectional spiral Musikant 1998; lentulo 15,000 rpm apical third (TPD4 p711, p715).
-- Trauma: upper central incisor 37 percent; Hallet 1954 four factors; Ellis and Davey 9 classes; Andreasen 1981 four groups (TPD p737-744).
-- Avulsion: DCNA 1995 cut-offs 20 and 60 minutes; HBSS pH 7.2, 320 mOsm/kg; IADT storage order milk, HBSS, saliva, saline (TPD p759-761; IADT 2 p2).
+- Trauma: upper central incisor 37 percent; Hallet 1954 four factors; Ellis and Davey 9 classes; Andreasen 1981 four groups (TPD4 p802-810).
+- Trauma, new in the 4th edition: Fried and Erickson 1995 (primary teeth, Classes I to VI); Spinas 2002 (crown lesions A to D, with b1, c1, d1 for pulp exposure) (TPD4 p810).
+- Avulsion: DCNA 1995 cut-offs 20 and 60 minutes; HBSS pH 7.2, 320 mOsm/kg; IADT storage order milk, HBSS, saliva, saline (TPD4 p824-826; IADT 2 p2).
 - Behavior management: Wright 1975; Frankl scale 1962 with Wright's symbols; tell-show-do, Addleston 1959; HOME, Jordan 1920, 3-6 years, not more than 20-30 s (TPD p215-230; TOP p146-159).
 - Sedation: nitrous oxide 30% with 70% oxygen, 100% oxygen 5 min after; oral midazolam 0.5-0.75 mg/kg; chloral hydrate 50 mg/kg; flumazenil 0.01 mg/kg; naloxone 0.1 mg/kg (TPD p243-253).
 - Special child: mental retardation - one instruction at a time; cerebral palsy - stabilize the head; autism - consistency; blind - feel-show-do; deaf - face the patient (TPD p255-259). Third molars erupt at 17-21, roots by 25 (TOP p176-177).
@@ -81032,16 +81137,17 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | Author / source | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **Prevalence** | TPD p737; TOP p499 | Primary 11-30%; permanent 5-29% (TPD) / 6-29% (TOP) | Teeth: 37 / 18 / 6 / 3 percent |
+| **Prevalence** | TPD4 p802; TOP p499 | Primary 11-30%; permanent 5-29% (TPD4) / 6-29% (TOP) | Teeth: 37 / 18 / 6 / 3 percent |
 | **Factors of impact** | Hallet 1954 | Energy, resilience, shape, direction | Energy = mass x velocity |
 | **Classification** | Ellis and Davey; Andreasen 1981 | 9 classes; 4 groups (WHO-based) | WHO 873.60-873.69 |
-| **Complicated crown fracture** | TPD p748; TOP p520 | Capping vs pulpotomy | 4-5 min (TPD); 1 mm, 24 h; pulpotomy within 72 h (TOP) |
-| **Root fracture** | TPD p750-751; IADT 1 | Beam within 15-20 degrees | 0.5-7% / 2-4%; splint 2-3 months (TPD) / 4 weeks (IADT) |
-| **Luxations** | TPD p752-756 | Intrusion shorter, extrusion longer | Wait 3 months (1-2 mm); splint 2-3 weeks; lateral 2 / 6-8 weeks |
-| **Avulsion** | DCNA 1995 (TPD p759) | Less than 20 / 20-60 / more than 60 min | Survival 51-89%, PDL 9-50%, pulp 4-15% |
-| **Storage media** | TPD p760-762; IADT 2 | HBSS best; IADT order milk, HBSS, saliva, saline | HBSS pH 7.2, 320 mOsm/kg; milk 20 min |
-| **Composite splint** | TPD p765; IADT | Middle third, one abutment each side | 37% acid 30 s; wire up to 0.4 mm |
-| **Primary dentition** | TPD p765-767; IADT 3 | Never replant; protect successor | Intrusion re-erupts 2-4 months (TPD) / 6 months; 23 / 12 / 2 percent defects |
+| **Newer classifications** | Fried and Erickson 1995; Spinas 2002 (TPD4 p810) | Primary teeth I to VI; crown lesions A to D | b1, c1, d1 = pulp exposed; C = at least a third of the crown |
+| **Complicated crown fracture** | TPD4 p814; TOP p520 | Capping vs pulpotomy | 4-5 min (TPD4); 1 mm, 24 h; pulpotomy within 72 h (TOP) |
+| **Root fracture** | TPD4 p816-817; IADT 1 | Beam within 15-20 degrees | 0.5-7% / 2-4%; splint 2-3 months (TPD4) / 4 weeks (IADT) |
+| **Luxations** | TPD4 p818-821 | Intrusion shorter, extrusion longer | Wait 3 months (1-2 mm); splint 2-3 weeks; lateral 2 / 6-8 weeks |
+| **Avulsion** | DCNA 1995 (TPD4 p824) | Less than 20 / 20-60 / more than 60 min | Survival 51-89%, PDL 9-50%, pulp 4-15% |
+| **Storage media** | TPD4 p825-827; IADT 2 | HBSS best; IADT order milk, HBSS, saliva, saline | HBSS pH 7.2, 320 mOsm/kg; milk 20 min |
+| **Composite splint** | TPD4 p829; IADT | Middle third, one abutment each side | 37% acid 30 s; wire up to 0.4 mm |
+| **Primary dentition** | TPD4 p829-831; IADT 3 | Never replant; protect successor | Intrusion re-erupts 2-4 months (TPD4) / 6 months; 23 / 12 / 2 percent defects |
 
 
 #### 4. Master Matrix: Maxillofacial Trauma in Children (Chapter 65)
@@ -82671,10 +82777,11 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Who gave ideal requirements of primary root canal fillings? (Answer: Castagnola [TPD4 p711].)
 - Who advocated the lentulospiral technique? (Answer: Kopel, 1970 [TPD4 p711].)
 - List Frank's criteria for apexification. (Answer: Apex closed with minimum canal recession; closed with no change in root space; radiographic calcific bridge; definite stop on instrumentation [TPD4 p717].)
-- Who gave the four factors of dental trauma? (Answer: Hallet, 1954 [TPD p737].)
-- pH and osmolality of HBSS? (Answer: pH 7.2, 320 mOsm/kg [TPD p761].)
-- Root preparation for an avulsed tooth dry more than 60 minutes? (Answer: Citric acid, 2 percent stannous fluoride and doxycycline, 5 minutes each [TPD p759].)
-- Are avulsed primary teeth replanted? (Answer: No [TPD p767; IADT 3 p13].)
+- Who gave the four factors of dental trauma? (Answer: Hallet, 1954 [TPD4 p802].)
+- pH and osmolality of HBSS? (Answer: pH 7.2, 320 mOsm/kg [TPD4 p826].)
+- Root preparation for an avulsed tooth dry more than 60 minutes? (Answer: Citric acid, 2 percent stannous fluoride and doxycycline, 5 minutes each [TPD4 p824].)
+- Are avulsed primary teeth replanted? (Answer: No [TPD4 p830; IADT 3 p13].)
+- Pulp necrosis after intrusion of a permanent incisor? (Answer: 100 percent with closed apices, 62.5 percent with open apices; Andreasen [TPD4 p832].)
 - Commonest mandibular fracture site in children? (Answer: Condyle, bilateral in about 20 percent [TPD p781].)
 - Fluid bolus for shock in a traumatized child? (Answer: 20 mL/kg warm crystalloid [TPD p783].)
 - Psychodynamic theories with years? (Answer: Freud 1905, Piaget 1952, Erikson 1963 [TPD p183].)

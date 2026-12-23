@@ -4490,7 +4490,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "surg_ch63_classification_etiology": {
-        "title": "Andreasen (1981) Classification Explorer (TPD p744; TOP p507-509)",
+        "title": "Andreasen (1981) Classification Explorer (TPD4 p810; TOP p507-509)",
         "types": [
             {
                 "name": "Hard Dental Tissues and Pulp",
@@ -4519,7 +4519,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "surg_ch63_avulsion_reimplantation": {
-        "title": "Storage Media for Avulsed Teeth Explorer (TPD p760-762; IADT 2 p2)",
+        "title": "Storage Media for Avulsed Teeth Explorer (TPD4 p825-827; IADT 2 p2)",
         "types": [
             {
                 "name": "Hank's Balanced Salt Solution",
@@ -6888,28 +6888,28 @@ SPOTTER_HOTSPOTS = [
         "title": "Incisor Crown Shorter Than Its Neighbour, Metallic on Percussion",
         "clue": "After a fall, an immobile maxillary incisor looks shorter; radiograph shows the apical PDL space obliterated.",
         "diagnosis": "Intrusive luxation.",
-        "viva_pearl": "Minor (1-2 mm): wait up to 3 months; severe: orthodontic or surgical extrusion (TPD p753)."
+        "viva_pearl": "Minor (1-2 mm): wait up to 3 months; severe: orthodontic or surgical extrusion (TPD4 p819)."
     },
     {
         "id": "spot_ch63_pdl_one_side",
         "title": "PDL Widened on One Side, Lamina Dura Crushed on the Other",
         "clue": "Displaced, immobile incisor with the crown pushed palatally; high metallic note.",
         "diagnosis": "Lateral luxation.",
-        "viva_pearl": "Disengage the apex and reposition under LA; splint 2 weeks (TPD) / 4 weeks (IADT)."
+        "viva_pearl": "Disengage the apex and reposition under LA; splint 2 weeks (TPD4) / 4 weeks (IADT)."
     },
     {
         "id": "spot_ch63_bowl_cavities",
         "title": "Bowl-Shaped Radiolucencies Along a Replanted Root",
         "clue": "Replanted incisor is loose, extruded and gives a dull percussion tone; excavations in adjacent bone.",
         "diagnosis": "Inflammatory (infection-related) resorption.",
-        "viva_pearl": "Toxins from infected pulp travel through tubules; start root canal treatment with Ca(OH)2 (TPD p763; IADT 1 p13)."
+        "viva_pearl": "Toxins from infected pulp travel through tubules; start root canal treatment with Ca(OH)2 (TPD4 p828; IADT 1 p13)."
     },
     {
         "id": "spot_ch63_circular_groove",
         "title": "Brown Opacity With a Cervical Groove on a Newly Erupted Incisor",
         "clue": "Child had an intruded primary incisor at age 2; the erupted permanent incisor shows a stained opacity with a horizontal groove encircling the crown.",
         "diagnosis": "White or yellow-brown discoloration with circular enamel hypoplasia.",
-        "viva_pearl": "Seen in 12 percent after primary injuries; plain discoloration in 23 percent (TPD p765)."
+        "viva_pearl": "Seen in 12 percent after primary injuries; plain discoloration in 23 percent (TPD4 p831)."
     },
     {
         "id": "spot_ch65_chin_deviation",
@@ -9358,7 +9358,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_intrusion_extrusion",
-        "title": "Intrusive versus Extrusive Luxation (TPD p753-754)",
+        "title": "Intrusive versus Extrusive Luxation (TPD4 p819-820)",
         "table": [
             ["Crown", "Intrusion: appears shorter", "Extrusion: appears longer"],
             ["Radiograph", "Intrusion: apical PDL obliterated", "Extrusion: PDL widened"],
@@ -9367,7 +9367,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_replacement_inflammatory",
-        "title": "Replacement versus Inflammatory Resorption (TPD p763)",
+        "title": "Replacement versus Inflammatory Resorption (TPD4 p828)",
         "table": [
             ["Cause", "Replacement: loss of vital PDL", "Inflammatory: infected pulp plus PDL injury"],
             ["Percussion", "Replacement: metallic", "Inflammatory: dull, tooth loose"],
@@ -9376,7 +9376,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_primary_permanent_avulsion",
-        "title": "Primary versus Permanent Avulsion (TPD p757, p767; IADT 2-3)",
+        "title": "Primary versus Permanent Avulsion (TPD4 p822, p830; IADT 2-3)",
         "table": [
             ["Replant", "Primary: never", "Permanent: yes, immediately"],
             ["Tooth not found", "Primary: chest X-ray / emergency room", "Permanent: storage medium"],
