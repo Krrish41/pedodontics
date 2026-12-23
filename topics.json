@@ -7657,18 +7657,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 101,
-    "readingTime": "101 min read",
+    "id": "laser-definition-history-principle-components-and-delivery-systems",
+    "title": "Laser: Definition, History, Principle, Components and Delivery Systems",
+    "category": "Advances and Research",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 404,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/laser-definition-history-principle-components-and-delivery-systems",
+    "order": 404,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "laser-definition-history-principle-components-and-delivery-systems"
+    ]
+  },
+  {
+    "id": "laser-tissue-interaction",
+    "title": "Laser Tissue Interaction",
+    "category": "Advances and Research",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 405,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/laser-tissue-interaction",
+    "order": 405,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "laser-tissue-interaction"
+    ]
+  },
+  {
+    "id": "types-of-lasers-classification-wavelengths-and-properties",
+    "title": "Types of Lasers: Classification, Wavelengths and Properties",
+    "category": "Advances and Research",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 406,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/types-of-lasers-classification-wavelengths-and-properties",
+    "order": 406,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "types-of-lasers-classification-wavelengths-and-properties"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 102,
+    "readingTime": "102 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 407,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "order": 404,
+    "order": 407,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",

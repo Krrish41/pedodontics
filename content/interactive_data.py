@@ -2,6 +2,147 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "adv_ch78_principle_components": {
+        "title": "Parts, Modes and Delivery (TPD4 p1006)",
+        "types": [
+            {
+                "name": "Active medium",
+                "badge": "Part 1",
+                "hemodynamics": "Gas, liquid, crystal, semiconductor",
+                "summary": "Gives off photons; names the laser."
+            },
+            {
+                "name": "Pumping source",
+                "badge": "Part 2",
+                "hemodynamics": "Electrical, chemical, thermal, optical",
+                "summary": "Excites the atoms."
+            },
+            {
+                "name": "Resonating chamber",
+                "badge": "Part 3",
+                "hemodynamics": "Full and partial mirrors",
+                "summary": "Amplifies; lets the beam out."
+            },
+            {
+                "name": "Hollow waveguide",
+                "badge": "Delivery",
+                "hemodynamics": "Mirror finish inside",
+                "summary": "Noncontact; CO2."
+            },
+            {
+                "name": "Fiberoptic cable",
+                "badge": "Delivery",
+                "hemodynamics": "200-1,000 microns",
+                "summary": "Mostly contact; fragile."
+            }
+        ]
+    },
+    "adv_ch78_tissue_interaction": {
+        "title": "Interactions and Effects (TPD4 p1007-1008)",
+        "types": [
+            {
+                "name": "Absorption",
+                "badge": "Desired",
+                "hemodynamics": "Pigment, water, wavelength",
+                "summary": "Energy taken up by the target."
+            },
+            {
+                "name": "Transmission",
+                "badge": "No effect",
+                "hemodynamics": "Nd:YAG through water",
+                "summary": "Passes through; retina at risk."
+            },
+            {
+                "name": "Scattering",
+                "badge": "Weakens",
+                "hemodynamics": "Heat to neighbors",
+                "summary": "Helps cure composite."
+            },
+            {
+                "name": "Reflection",
+                "badge": "Danger",
+                "hemodynamics": "Beyond 3 m",
+                "summary": "Eye injury."
+            },
+            {
+                "name": "Photochemical",
+                "badge": "Effect",
+                "hemodynamics": "Chromophores",
+                "summary": "Biochemical reactions."
+            },
+            {
+                "name": "Photothermal",
+                "badge": "Effect",
+                "hemodynamics": "Heat",
+                "summary": "60 C coagulates, 100 C vaporizes."
+            },
+            {
+                "name": "Photomechanical",
+                "badge": "Effect",
+                "hemodynamics": "Shock wave",
+                "summary": "Breaks structures apart."
+            },
+            {
+                "name": "Photoelectrical",
+                "badge": "Effect",
+                "hemodynamics": "Charged ions",
+                "summary": "Photoplasmolysis."
+            }
+        ]
+    },
+    "adv_ch78_types_of_lasers": {
+        "title": "Dental Lasers by Wavelength (TPD4 p1009-1011)",
+        "types": [
+            {
+                "name": "Argon",
+                "badge": "488, 514 nm",
+                "hemodynamics": "Hemoglobin, melanin",
+                "summary": "Cures composite; hemostasis."
+            },
+            {
+                "name": "KTP",
+                "badge": "532 nm",
+                "hemodynamics": "Penetrates 1-3 mm",
+                "summary": "Frequency doubled Nd:YAG."
+            },
+            {
+                "name": "Diode",
+                "badge": "800-980 nm",
+                "hemodynamics": "Melanin",
+                "summary": "Soft tissue; portable, cheapest."
+            },
+            {
+                "name": "Nd:YAG",
+                "badge": "1,064 nm",
+                "hemodynamics": "Pigment",
+                "summary": "First dental laser; largest share."
+            },
+            {
+                "name": "Ho:YAG",
+                "badge": "2,120 nm",
+                "hemodynamics": "250 microsecond pulse",
+                "summary": "Soft tissue."
+            },
+            {
+                "name": "Er-Cr:YSGG",
+                "badge": "2,780-2,790 nm",
+                "hemodynamics": "Water, hydroxyapatite",
+                "summary": "Etching, caries, bone."
+            },
+            {
+                "name": "Er:YAG",
+                "badge": "2,940 nm",
+                "hemodynamics": "Water, hydroxyapatite",
+                "summary": "Caries, cavities, canals."
+            },
+            {
+                "name": "CO2",
+                "badge": "10,600 nm",
+                "hemodynamics": "Water, hydroxyapatite",
+                "summary": "Fast soft tissue remover."
+            }
+        ]
+    },
     "path_top12_counselling": {
         "title": "Prenatal Tests (TOP p649-651)",
         "types": [
@@ -3548,6 +3689,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch78_waveguide",
+        "title": "Hollow Arm Laser",
+        "clue": "A laser beam leaves a tube with a mirror finish inside and cuts a fibrous growth without touching it.",
+        "diagnosis": "CO2 laser on a hollow waveguide",
+        "viva_pearl": "Its drawback is loss of tactile sensation (TPD4 p1009)."
+    },
+    {
+        "id": "spot_ch78_mirror",
+        "title": "Cylinder with Two Mirrors",
+        "clue": "A drawing shows a rod between two parallel mirrors; one of them lets some light through.",
+        "diagnosis": "Optical resonating chamber",
+        "viva_pearl": "The partially reflecting mirror is the output device (TPD4 p1007)."
+    },
+    {
+        "id": "spot_ch78_blue",
+        "title": "Blue Beam on Composite",
+        "clue": "A 488 nm blue beam is held over a composite restoration.",
+        "diagnosis": "Argon laser curing",
+        "viva_pearl": "It activates camphorquinone (TPD4 p1010)."
+    },
+    {
         "id": "spot_top12_amnio",
         "title": "Needle at 17 Weeks",
         "clue": "At 17 weeks, 25 ml of fluid is drawn from around the fetus under ultrasound.",
@@ -5286,6 +5448,63 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch78_delivery",
+        "title": "Hollow Waveguide versus Fiberoptic Cable",
+        "table": [
+            [
+                "Feature",
+                "A: Waveguide",
+                "B: Fiber"
+            ],
+            [
+                "Contact",
+                "Noncontact",
+                "Mostly contact"
+            ],
+            [
+                "Weakness",
+                "No touch sense",
+                "Fragile"
+            ],
+            [
+                "Example",
+                "CO2",
+                "Nd:YAG, diode"
+            ],
+            [
+                "Source",
+                "TPD4 p1006, p1009",
+                "TPD4 p1006, p1010"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch78_hard_soft",
+        "title": "Hard versus Soft Lasers",
+        "table": [
+            [
+                "Feature",
+                "A: Hard",
+                "B: Soft"
+            ],
+            [
+                "Effect",
+                "Thermal, cuts",
+                "Cold thermal, stimulates"
+            ],
+            [
+                "Use",
+                "Soft tissue surgery",
+                "Analgesia, healing"
+            ],
+            [
+                "Source",
+                "TPD4 p1008",
+                "TPD4 p1008"
+            ]
+        ]
+    },
     {
         "id": "comp_top12_amnio_cvs",
         "title": "Amniocentesis versus Chorionic Villus Sampling",

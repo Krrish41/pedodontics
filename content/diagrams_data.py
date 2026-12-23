@@ -8476,8 +8476,89 @@ def _svg_top12_advances():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch78_chamber():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LASER: CHAMBER AND CHAIN REACTION (TPD4 p1004-1007)")]
+    p.append(_panel(14, 48, 792, 218, "PUMPING SOURCE (COIL): ELECTRICAL, CHEMICAL, THERMAL OR OPTICAL", "#38bdf8"))
+    p.append('<rect x="150" y="128" width="420" height="62" rx="10" fill="#7f1d1d" stroke="#fb7185" stroke-width="2"/>')
+    p.append('<rect x="124" y="112" width="13" height="94" fill="#e2e8f0"/><rect x="583" y="112" width="13" height="94" fill="#e2e8f0" opacity=".45" stroke="#e2e8f0" stroke-dasharray="4 3"/>')
+    p.append('<path d="M150 104 ' + " ".join(f"q10 -16 20 0 q10 16 20 0" for _ in range(10)) + '" fill="none" stroke="#fbbf24" stroke-width="3"/>')
+    p.append("".join(f'<line x1="170" y1="{y}" x2="550" y2="{y}" stroke="#fda4af" stroke-width="2" stroke-dasharray="14 7"/>' for y in (144, 174)))
+    p.append('<text x="360" y="164" fill="#fff1f2" font-size="15" font-weight="700" text-anchor="middle">ACTIVE MEDIUM: gas, liquid, crystal, semiconductor</text>')
+    p.append('<rect x="596" y="153" width="150" height="12" fill="#ef4444"/><path d="M746 146 L770 159 L746 172 Z" fill="#ef4444"/>')
+    p.append(_lines(92, 228, ["Full mirror"], 14.5, 18) + _lines(538, 228, ["Partial mirror (output)"], 14.5, 18) + _lines(690, 138, ["Laser beam"], 14.5, 18, "#fca5a5", "middle"))
+    p.append(_lines(330, 250, ["Mirrors exactly parallel: photons go back and forth"], 14, 18, "#94a3b8", "middle"))
+    p.append(_panel(14, 280, 470, 196, "STIMULATED EMISSION", "#a78bfa"))
+    for lvl, (x, n) in enumerate(((60, 1), (190, 2), (320, 4), (440, 8))):
+        for k in range(n):
+            y = 390 + (k - (n - 1) / 2) * (120 / max(n, 2))
+            p.append(f'<circle cx="{x}" cy="{y:.1f}" r="{9 if n < 8 else 6}" fill="#fb7185"/>')
+            if lvl < 3:
+                nx = (190, 320, 440)[lvl]
+                for j in (0, 1):
+                    m = 2 * n
+                    ny = 390 + (2 * k + j - (m - 1) / 2) * (120 / m)
+                    p.append(f'<line x1="{x + 10}" y1="{y:.1f}" x2="{nx - 10}" y2="{ny:.1f}" stroke="#c4b5fd" stroke-width="1.6"/>')
+    p.append(_lines(60, 468, ["1"], 14, 18, "#e2e8f0", "middle") + _lines(190, 468, ["2"], 14, 18, "#e2e8f0", "middle") + _lines(320, 468, ["4"], 14, 18, "#e2e8f0", "middle") + _lines(440, 468, ["8 photons"], 14, 18, "#e2e8f0", "middle"))
+    p.append(_box(498, 280, 308, 92, "#34d399", [("NECESSARY CONDITION", "#6ee7b7", True), ("Population inversion: more atoms", "#e2e8f0", False), ("excited than resting", "#e2e8f0", False)], 14.5))
+    p.append(_box(498, 384, 308, 92, "#fb923c", [("THE BEAM", "#fdba74", True), ("Monochromatic: one color", "#e2e8f0", False), ("Coherent: waves in phase", "#e2e8f0", False), ("Collimated: narrow", "#e2e8f0", False)], 14.5))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch78_interaction():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LASER MEETS TISSUE (TPD4 p1007-1008)")]
+    p.append('<rect x="14" y="140" width="792" height="96" fill="#b45367"/><rect x="14" y="140" width="792" height="10" fill="#f9a8d4"/>')
+    d = [("ABSORPTION", "#34d399", ["Desired effect"]), ("TRANSMISSION", "#38bdf8", ["No effect on target"]), ("SCATTERING", "#fbbf24", ["Weak; heats neighbors"]), ("REFLECTION", "#ef4444", ["Danger to eyes"])]
+    for i, (t, c, n) in enumerate(d):
+        x = 113 + i * 198
+        p.append(f'<text x="{x}" y="66" fill="{c}" font-size="15.5" font-weight="700" text-anchor="middle">{t}</text>' + _lines(x, 86, n, 14, 18, "#e2e8f0", "middle"))
+        if i == 0:
+            p.append(f'<line x1="{x}" y1="96" x2="{x}" y2="176" stroke="#fef08a" stroke-width="7"/><ellipse cx="{x}" cy="184" rx="34" ry="22" fill="#fde047" opacity=".85"/>')
+        elif i == 1:
+            p.append(f'<line x1="{x}" y1="96" x2="{x}" y2="250" stroke="#fef08a" stroke-width="7"/><path d="M{x - 11} 246 L{x} 266 L{x + 11} 246 Z" fill="#fef08a"/>')
+        elif i == 2:
+            p.append(f'<line x1="{x}" y1="96" x2="{x}" y2="158" stroke="#fef08a" stroke-width="7"/>' + "".join(_arrow(x, 160, x + a, 160 + b, "#fef08a") for a, b in ((-62, 20), (-34, 52), (0, 64), (34, 52), (62, 20))))
+        else:
+            p.append(f'<line x1="{x - 50}" y1="96" x2="{x}" y2="140" stroke="#fef08a" stroke-width="7"/>' + _arrow(x, 140, x + 60, 94, "#fca5a5"))
+    p.append(_panel(14, 278, 792, 122, "THERMAL LADDER (Fig. 78.5), DEGREES C", "#fb923c"))
+    p.append('<path d="M40 330 L780 312 V330 Z" fill="#ef4444"/>')
+    t = [("37", "Normal"), ("45", "Hyperthermia"), ("50", "Enzymes slow"), ("60", "Coagulation"), ("80", "Membranes leak"), ("100", "Vaporization"), ("150", "Carbonization"), ("300", "Melting")]
+    for i, (a, b) in enumerate(t):
+        x = 62 + i * 99
+        p.append(f'<line x1="{x}" y1="330" x2="{x}" y2="342" stroke="#e2e8f0" stroke-width="2"/><text x="{x}" y="360" fill="#fcd34d" font-size="15" font-weight="700" text-anchor="middle">{a}</text><text x="{x}" y="{380}" fill="#e2e8f0" font-size="13" text-anchor="middle">{b}</text>')
+    p.append(_box(14, 412, 390, 66, "#a78bfa", [("500-1,000 nm: pigmented tissue", "#c4b5fd", True), ("Longer: water and hydroxyapatite", "#e2e8f0", False)], 15))
+    p.append(_box(416, 412, 390, 66, "#38bdf8", [("Wet field: Nd:YAG works, CO2 is absorbed", "#7dd3fc", True), ("Nd:YAG reaches the retina", "#e2e8f0", False)], 15))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch78_scale():
+    import math
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="DENTAL LASERS ON THE WAVELENGTH SCALE (TPD4 p1009-1011)")]
+    f = lambda nm: 50 + 720 * (math.log(nm) - math.log(400)) / (math.log(12000) - math.log(400))
+    e = f(700)
+    p.append(f'<rect x="50" y="222" width="{e - 50:.1f}" height="30" fill="#6366f1"/><rect x="{f(500):.1f}" y="222" width="{e - f(500):.1f}" height="30" fill="#22c55e"/><rect x="{f(600):.1f}" y="222" width="{e - f(600):.1f}" height="30" fill="#ef4444"/><rect x="{e:.1f}" y="222" width="{770 - e:.1f}" height="30" fill="#7f1d1d"/>')
+    p.append(f'<text x="{(50 + e) / 2:.1f}" y="243" fill="#fff" font-size="14.5" font-weight="700" text-anchor="middle">VISIBLE</text><text x="{(770 + e) / 2:.1f}" y="243" fill="#fecaca" font-size="14.5" font-weight="700" text-anchor="middle">INVISIBLE: INFRARED (log scale)</text>')
+    L = [(488, "Argon blue", "488", 0, 86, 60), (514, "Argon green", "514", 1, 92, 300), (532, "KTP", "532", 0, 166, 140), (890, "Diode", "800-980", 0, 0, 100), (1064, "Nd:YAG", "1,064", 1, 0, 300), (2120, "Ho:YAG", "2,120", 1, 0, 300), (2780, "Er-Cr:YSGG", "2,780", 0, 0, 110), (2940, "Er:YAG", "2,940", 1, 560, 300), (10600, "CO2", "10,600", 0, 0, 130)]
+    for nm, n, v, low, lx, ly in L:
+        x = f(nm); tx = lx or x
+        if low:
+            p.append(f'<line x1="{x:.1f}" y1="252" x2="{tx:.1f}" y2="{ly - 16}" stroke="#94a3b8" stroke-width="1.6"/>' + _lines(tx, ly, [n, v + " nm"], 14.5, 18, "#fcd34d", "middle"))
+        else:
+            p.append(f'<line x1="{x:.1f}" y1="222" x2="{tx:.1f}" y2="{ly + 24}" stroke="#94a3b8" stroke-width="1.6"/>' + _lines(tx, ly, [n, v + " nm"], 14.5, 18, "#7dd3fc", "middle"))
+    b = [("PIGMENT, HEMOGLOBIN", "#34d399", ["Argon, KTP, diode, Nd:YAG", "Soft tissue, hemostasis", "Argon 488: cures composite"]), ("WATER, HYDROXYAPATITE", "#38bdf8", ["Erbium family", "Caries, cavities, bone", "Always with water spray"]), ("WATER (SURFACE)", "#fb923c", ["CO2, hollow waveguide", "Dense fibrous tissue", "No tactile sense"])]
+    for i, (t, c, n) in enumerate(b):
+        p.append(_box(14 + i * 268, 352, 256, 98, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 14.5))
+    p.append('<text x="410" y="474" fill="#94a3b8" font-size="14" text-anchor="middle">Nd:YAG: first laser made for dentistry. Diode: smallest and cheapest.</text>')
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "adv_ch78_principle_components" in ch_id:
+        return _svg_ch78_chamber()
+    if "adv_ch78_tissue_interaction" in ch_id:
+        return _svg_ch78_interaction()
+    if "adv_ch78_types_of_lasers" in ch_id:
+        return _svg_ch78_scale()
     if "path_top12_counselling" in ch_id:
         return _svg_top12_counselling()
     if "path_top12_gene_therapy" in ch_id:
@@ -9288,6 +9369,18 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "adv_ch78_principle_components": {
+        "title": "Marching Band",
+        "analogy": "Ordinary light is a crowd leaving a stadium. Laser light is a marching band: one uniform (one color), in step (coherent), in a narrow column (collimated)."
+    },
+    "adv_ch78_tissue_interaction": {
+        "title": "Sunlight on a Car",
+        "analogy": "Black seats get hot (absorption), windows let light through (transmission), a dirty windscreen spreads it (scattering) and chrome throws it in your eyes (reflection)."
+    },
+    "adv_ch78_types_of_lasers": {
+        "title": "Keys and Locks",
+        "analogy": "Each wavelength is a key for one lock: green for blood, infrared erbium for water in the tooth. No single key opens every door."
+    },
     "path_top12_counselling": {
         "title": "Weather Forecast",
         "analogy": "The counsellor is like a weather forecaster: they tell the family the chance of rain and how heavy it may be. The family decides whether to travel."
@@ -10903,6 +10996,60 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "adv_ch78_principle_components": [
+        {
+            "q": "LASER 1960?",
+            "a": "Maiman, pulsed ruby (TPD4 p1003)."
+        },
+        {
+            "q": "Condition for lasing?",
+            "a": "Population inversion (TPD4 p1005)."
+        },
+        {
+            "q": "Three parts?",
+            "a": "Medium, pump, chamber (TPD4 p1006)."
+        },
+        {
+            "q": "Fiber diameter?",
+            "a": "200-1,000 microns (TPD4 p1006)."
+        }
+    ],
+    "adv_ch78_tissue_interaction": [
+        {
+            "q": "Desired interaction?",
+            "a": "Absorption (TPD4 p1007)."
+        },
+        {
+            "q": "Coagulation?",
+            "a": "60 C (TPD4 p1008)."
+        },
+        {
+            "q": "Vaporization?",
+            "a": "100 C (TPD4 p1008)."
+        },
+        {
+            "q": "Reflection danger beyond?",
+            "a": "3 m (TPD4 p1007)."
+        }
+    ],
+    "adv_ch78_types_of_lasers": [
+        {
+            "q": "Er:YAG?",
+            "a": "2,940 nm (TPD4 p1009)."
+        },
+        {
+            "q": "Cures composite?",
+            "a": "Argon 488 nm (TPD4 p1010)."
+        },
+        {
+            "q": "Cheapest?",
+            "a": "Diode (TPD4 p1011)."
+        },
+        {
+            "q": "KTP?",
+            "a": "532 nm green (TPD4 p1010)."
+        }
+    ],
     "path_top12_counselling": [
         {"q": "Amniocentesis?", "a": "16-18 weeks, 20-30 ml (TOP p649)."},
         {"q": "Villus sampling?", "a": "9-12 weeks, 10-25 mg (TOP p650)."},
