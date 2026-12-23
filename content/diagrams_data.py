@@ -8729,8 +8729,109 @@ def _svg_ch81_map():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch87_charts():
+    import math
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="CHARTS AND WHAT THEY SHOW (TPD4 p1080-1082)")]
+    d = [("BAR CHART", "#38bdf8", "Length = frequency"), ("HISTOGRAM AND POLYGON", "#fbbf24", "Area = frequency"), ("LINE DIAGRAM", "#34d399", "Trend over time"), ("SCATTER DIAGRAM", "#a78bfa", "Relation of two variables"), ("OGIVE", "#fb923c", "Cumulative frequency"), ("PIE CHART", "#fb7185", "Frequency x 360 / total")]
+    for i, (t, c, n) in enumerate(d):
+        x, y = 14 + (i % 3) * 268, 46 + (i // 3) * 186
+        p.append(_panel(x, y, 256, 176, t, c) + _lines(x + 128, y + 164, [n], 15, 18, "#e2e8f0", "middle"))
+        b = y + 142
+        if i != 5:
+            p.append(f'<path d="M{x + 34} {y + 40} V{b} H{x + 228}" fill="none" stroke="#94a3b8" stroke-width="2"/>')
+        if i == 0:
+            p.append("".join(f'<rect x="{x + 50 + k * 45}" y="{b - h}" width="26" height="{h}" fill="{c}"/>' for k, h in enumerate((70, 48, 60, 88))))
+        elif i == 1:
+            hs = (24, 52, 88, 60, 30)
+            p.append("".join(f'<rect x="{x + 48 + k * 34}" y="{b - h}" width="34" height="{h}" fill="#b45309" stroke="#0b1329"/>' for k, h in enumerate(hs)) + '<polyline points="' + " ".join(f"{x + 65 + k * 34},{b - h}" for k, h in enumerate(hs)) + '" fill="none" stroke="#fde68a" stroke-width="3"/>')
+        elif i == 2:
+            pts = [(50, 14), (100, 30), (150, 62), (205, 88)]
+            p.append('<polyline points="' + " ".join(f"{x + a},{b - h}" for a, h in pts) + f'" fill="none" stroke="{c}" stroke-width="3"/>' + "".join(f'<circle cx="{x + a}" cy="{b - h}" r="5" fill="{c}"/>' for a, h in pts))
+        elif i == 3:
+            p.append("".join(f'<circle cx="{x + a}" cy="{b - h}" r="5" fill="{c}"/>' for a, h in ((50, 12), (68, 26), (84, 20), (100, 38), (118, 34), (132, 52), (150, 48), (166, 66), (184, 62), (204, 84), (118, 50), (170, 80))))
+        elif i == 4:
+            p.append(f'<path d="M{x + 40} {b - 8} C{x + 110} {b - 14} {x + 110} {b - 84} {x + 214} {b - 92}" fill="none" stroke="{c}" stroke-width="4"/>')
+        else:
+            cx, cy, r, a0 = x + 128, y + 92, 52, -90
+            for f, k in ((.45, "#fb7185"), (.3, "#fbbf24"), (.25, "#38bdf8")):
+                a1 = a0 + f * 360
+                p.append(f'<path d="M{cx} {cy} L{cx + r * math.cos(math.radians(a0)):.1f} {cy + r * math.sin(math.radians(a0)):.1f} A{r} {r} 0 0 1 {cx + r * math.cos(math.radians(a1)):.1f} {cy + r * math.sin(math.radians(a1)):.1f} Z" fill="{k}" stroke="#0b1329" stroke-width="2"/>')
+                a0 = a1
+    p.append(_box(14, 420, 792, 58, "#38bdf8", [("Pictogram: for the common man.  Spot map: geographic distribution.", "#7dd3fc", True), ("Many observations and narrow classes turn the polygon into a frequency curve", "#e2e8f0", False)], 15))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch87_sampling():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="HOW THE SAMPLE IS PICKED (TPD4 p1077-1078; TOP p703-704)")]
+    simple = {(1, 0), (6, 0), (3, 1), (8, 2), (0, 3), (5, 3), (7, 4), (2, 5), (9, 5), (4, 4)}
+    d = [("SIMPLE RANDOM", "#38bdf8", ["Equal chance:", "lottery, random table"]), ("SYSTEMATIC", "#fbbf24", ["Every K-th unit", "K = N / n"]), ("STRATIFIED", "#34d399", ["Some from every", "stratum"]), ("CLUSTER", "#fb923c", ["Everyone in the", "chosen groups"])]
+    band = ("#475569", "#1d4ed8", "#7c3aed")
+    for i, (t, c, n) in enumerate(d):
+        x, y = 14 + (i % 2) * 402, 46 + (i // 2) * 170
+        p.append(_panel(x, y, 390, 160, t, c))
+        for r in range(6):
+            for k in range(10):
+                q = r * 10 + k
+                gx = (k // 5) * 10 if i == 3 else 0
+                gy = (r // 2) * 6 if i in (2, 3) else 0
+                on = (k, r) in simple if i == 0 else q % 6 == 3 if i == 1 else (k + r * 3) % 6 == 1 if i == 2 else (k // 5, r // 2) in ((0, 0), (1, 2))
+                p.append(f'<circle cx="{x + 24 + k * 19 + gx}" cy="{y + 44 + r * 17 + gy}" r="6.5" fill="{c if on else band[r // 2] if i == 2 else "#475569"}"' + (' stroke="#f8fafc" stroke-width="2"' if on else "") + '/>')
+        p.append(_lines(x + 236, y + 82, n, 15, 22, "#e2e8f0"))
+    p.append(_box(14, 390, 256, 88, "#a78bfa", [("MULTISTAGE", "#c4b5fd", True), ("District, division,", "#e2e8f0", False), ("village, resident", "#e2e8f0", False)], 15))
+    p.append(_box(282, 390, 256, 88, "#fb7185", [("MULTIPHASE", "#fda4af", True), ("Caries, history,", "#e2e8f0", False), ("vitality test, radiograph", "#e2e8f0", False)], 15))
+    p.append(_box(550, 390, 256, 88, "#94a3b8", [("NOT RANDOM", "#e2e8f0", True), ("Judgment, convenience, quota", "#e2e8f0", False), ("Usually not advised", "#e2e8f0", False)], 15))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch87_normal():
+    import math
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="NORMAL CURVE AND STANDARD DEVIATION (TOP p706; TPD4 p1083)")]
+    f = lambda z: 262 - 190 * math.exp(-z * z / 2)
+    X = lambda z: 280 + z * 74
+    def area(a, b, c):
+        n = 24
+        return f'<path d="M{X(a):.1f} 262 ' + " ".join(f"L{X(a + (b - a) * k / n):.1f} {f(a + (b - a) * k / n):.1f}" for k in range(n + 1)) + f' L{X(b):.1f} 262 Z" fill="{c}"/>'
+    p.append(area(-3, 3, "#1e3a8a") + area(-2, 2, "#2563eb") + area(-1, 1, "#60a5fa"))
+    p.append('<line x1="40" y1="262" x2="520" y2="262" stroke="#e2e8f0" stroke-width="2"/><line x1="280" y1="66" x2="280" y2="262" stroke="#fde68a" stroke-width="3" stroke-dasharray="7 4"/>')
+    p.append("".join(f'<text x="{X(z)}" y="282" fill="#e2e8f0" font-size="14.5" text-anchor="middle">{z:+d} SD</text>' for z in (-3, -2, -1, 1, 2, 3)) + '<text x="280" y="282" fill="#fde68a" font-size="14.5" font-weight="700" text-anchor="middle">Mean</text>')
+    for k, (z, t) in enumerate(((1, "68%"), (2, "95%"), (3, "Almost 100%"))):
+        y = 304 + k * 20
+        p.append(f'<line x1="{X(-z)}" y1="{y}" x2="{X(z)}" y2="{y}" stroke="#94a3b8" stroke-width="2"/><rect x="{280 - (50 if k == 2 else 24)}" y="{y - 10}" width="{100 if k == 2 else 48}" height="20" fill="#0b1329"/><text x="280" y="{y + 5}" fill="#fcd34d" font-size="15" font-weight="700" text-anchor="middle">{t}</text>')
+    p.append(_lines(40, 80, ["Bell shaped", "Symmetric"], 15, 21, "#e2e8f0") + _lines(368, 80, ["Mean = median", "= mode"], 15, 21, "#fde68a"))
+    p.append(_panel(540, 48, 266, 306, "STANDARD DEVIATION", "#34d399"))
+    p.append(_lines(558, 100, ["1. Find the mean", "2. Deviation d of each", "3. Square: d x d", "4. Add them", "5. Divide by n - 1", "    = variance", "6. Square root = SD"], 15.5, 27) + _lines(558, 306, ["TOP divides by N", "Example: root of 28/10 = 1.67"], 14.5, 22, "#6ee7b7"))
+    b = [("MEAN", "#38bdf8", ["Sum / number", "Pulled by extremes"]), ("MEDIAN", "#fbbf24", ["Middle after ordering", "Resists extremes"]), ("MODE", "#a78bfa", ["Most frequent", "None, one or many"]), ("CV", "#fb923c", ["SD x 100 / mean", "Higher: more variable"])]
+    for i, (t, c, n) in enumerate(b):
+        p.append(_box(14 + i * 201, 372, 189, 104, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 15))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch87_tests():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="WHICH TEST OF SIGNIFICANCE? (TPD4 p1084-1085; TOP p706)")]
+    p.append(_box(220, 48, 380, 64, "#fb7185", [("Normal distribution, similar variances,", "#fda4af", True), ("truly numerical data?", "#fda4af", True)], 16))
+    p.append(_arrow(300, 112, 208, 150, "#34d399") + _arrow(520, 112, 612, 150, "#fb923c") + _lines(218, 128, ["Yes"], 15, 18, "#6ee7b7") + _lines(580, 128, ["No"], 15, 18, "#fdba74"))
+    p.append(_box(14, 152, 390, 44, "#34d399", [("PARAMETRIC", "#6ee7b7", True)], 16) + _box(416, 152, 390, 44, "#fb923c", [("NONPARAMETRIC (DISTRIBUTION FREE)", "#fdba74", True)], 16))
+    p.append(_arrow(110, 196, 110, 222) + _arrow(306, 196, 306, 222) + _arrow(516, 196, 516, 222) + _arrow(712, 196, 712, 222))
+    p.append(_box(14, 224, 189, 100, "#38bdf8", [("TWO MEANS", "#7dd3fc", True), ("Student t test", "#e2e8f0", False), ("paired or unpaired", "#e2e8f0", False)], 15.5))
+    p.append(_box(215, 224, 189, 100, "#38bdf8", [("OVER TWO SAMPLES", "#7dd3fc", True), ("ANOVA: one-way,", "#e2e8f0", False), ("two-way, multiway", "#e2e8f0", False)], 15.5))
+    p.append(_box(416, 224, 200, 100, "#a78bfa", [("CHI-SQUARE", "#c4b5fd", True), ("Proportion, association,", "#e2e8f0", False), ("goodness of fit", "#e2e8f0", False)], 15.5))
+    p.append(_box(628, 224, 178, 100, "#a78bfa", [("OTHERS", "#c4b5fd", True), ("Mann-Whitney, sign,", "#e2e8f0", False), ("Wilcoxon, phi,", "#e2e8f0", False), ("Fisher, Friedman", "#e2e8f0", False)], 15.5))
+    p.append(_panel(14, 338, 390, 138, "READING F = BETWEEN / WITHIN", "#fbbf24"))
+    p.append("".join(f'<rect x="{x}" y="380" width="120" height="34" fill="{c}"/>' for x, c in ((29, "#475569"), (149, "#ca8a04"), (269, "#dc2626"))) + _lines(149, 434, ["5% value"], 14.5, 18, "#fcd34d", "middle") + _lines(269, 434, ["1% value"], 14.5, 18, "#fcd34d", "middle") + _lines(89, 402, ["Not significant"], 14.5, 18, "#fff", "middle") + _lines(209, 402, ["Significant"], 14.5, 18, "#fff", "middle") + _lines(329, 402, ["Highly"], 14.5, 18, "#fff", "middle") + _lines(209, 460, ["Observed F rising"], 14.5, 18, "#94a3b8", "middle") + _arrow(276, 455, 380, 455))
+    p.append(_box(416, 338, 390, 138, "#a78bfa", [("CHI-SQUARE = SUM OF (O - E) SQUARED / E", "#c4b5fd", True), ("O observed, E expected", "#e2e8f0", False), ("Karl Pearson", "#e2e8f0", False), ("Smoking and cancer: association", "#e2e8f0", False)], 16))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "adv_ch87_data" in ch_id:
+        return _svg_ch87_charts()
+    if "adv_ch87_sampling" in ch_id:
+        return _svg_ch87_sampling()
+    if "adv_ch87_measures" in ch_id:
+        return _svg_ch87_normal()
+    if "adv_ch87_significance" in ch_id:
+        return _svg_ch87_tests()
     if "adv_ch81_growth" in ch_id:
         return _svg_ch81_growth()
     if "adv_ch81_timing" in ch_id:
@@ -9565,6 +9666,22 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "adv_ch87_data": {
+        "title": "Sorting the Laundry",
+        "analogy": "Nominal is sorting by color, ordinal by how dirty, and ratio is putting it on a scale and reading the kilos."
+    },
+    "adv_ch87_sampling": {
+        "title": "Tasting the Soup",
+        "analogy": "One spoon tells you about the pot, if it was stirred. If the soup is in layers, take a spoon from each layer: that is stratified sampling."
+    },
+    "adv_ch87_measures": {
+        "title": "Two Bus Services",
+        "analogy": "Both buses are on average on time. One is always within a minute, the other swings by half an hour. Same mean, very different standard deviation."
+    },
+    "adv_ch87_significance": {
+        "title": "Is the Coin Bent?",
+        "analogy": "Six heads in ten tosses may be luck. Sixty in a hundred makes you wonder. A test of significance says when to stop calling it luck."
+    },
     "adv_ch81_growth": {
         "title": "Fence Post by a Growing Tree",
         "analogy": "Nail a mark at child height on a post and watch the tree beside it grow. The post stays where it was put; the implant does the same while the teeth beside it move on."
@@ -11228,6 +11345,78 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "adv_ch87_data": [
+        {
+            "q": "Father of health statistics?",
+            "a": "John Graunt (TPD4 p1075)."
+        },
+        {
+            "q": "Centigrade scale?",
+            "a": "Interval (TPD4 p1076)."
+        },
+        {
+            "q": "First Indian census?",
+            "a": "1881 (TPD4 p1076)."
+        },
+        {
+            "q": "Pie angle?",
+            "a": "Frequency x 360 / total (TPD4 p1082)."
+        }
+    ],
+    "adv_ch87_sampling": [
+        {
+            "q": "K = ?",
+            "a": "N/n (TPD4 p1077)."
+        },
+        {
+            "q": "Heterogeneous population?",
+            "a": "Stratified (TPD4 p1077)."
+        },
+        {
+            "q": "Vaccination coverage?",
+            "a": "Cluster (TOP p704)."
+        },
+        {
+            "q": "Pathfinder?",
+            "a": "Stratified cluster (TPD4 p1078)."
+        }
+    ],
+    "adv_ch87_measures": [
+        {
+            "q": "SD?",
+            "a": "Root mean square deviation (TPD4 p1083)."
+        },
+        {
+            "q": "CV?",
+            "a": "SD x 100 / mean (TPD4 p1083)."
+        },
+        {
+            "q": "2 SD?",
+            "a": "About 95% (TOP p706)."
+        },
+        {
+            "q": "Median of 3,4,4,5,6,7,7?",
+            "a": "5 (TPD4 p1083)."
+        }
+    ],
+    "adv_ch87_significance": [
+        {
+            "q": "Chi-square by?",
+            "a": "Karl Pearson (TPD4 p1084)."
+        },
+        {
+            "q": "Over two samples?",
+            "a": "ANOVA (TPD4 p1084)."
+        },
+        {
+            "q": "F?",
+            "a": "Between / within (TPD4 p1084)."
+        },
+        {
+            "q": "F above 1% value?",
+            "a": "Highly significant (TPD4 p1085)."
+        }
+    ],
     "adv_ch81_growth": [
         {
             "q": "Implant behaves like?",

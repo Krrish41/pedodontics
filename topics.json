@@ -7885,18 +7885,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 104,
-    "readingTime": "104 min read",
+    "id": "biostatistics-definition-uses-data-and-its-presentation",
+    "title": "Biostatistics: Definition, Uses, Data and its Presentation",
+    "category": "Advances and Research",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 416,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/biostatistics-definition-uses-data-and-its-presentation",
+    "order": 416,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "biostatistics-definition-uses-data-and-its-presentation"
+    ]
+  },
+  {
+    "id": "sampling-methods-sample-size-and-errors",
+    "title": "Sampling: Methods, Sample Size and Errors",
+    "category": "Advances and Research",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 417,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/sampling-methods-sample-size-and-errors",
+    "order": 417,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "sampling-methods-sample-size-and-errors"
+    ]
+  },
+  {
+    "id": "measures-of-central-tendency-variability-and-normal-distribution",
+    "title": "Measures of Central Tendency, Variability and Normal Distribution",
+    "category": "Advances and Research",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 418,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/measures-of-central-tendency-variability-and-normal-distribution",
+    "order": 418,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "measures-of-central-tendency-variability-and-normal-distribution"
+    ]
+  },
+  {
+    "id": "tests-of-significance",
+    "title": "Tests of Significance",
+    "category": "Advances and Research",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 419,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/tests-of-significance",
+    "order": 419,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "tests-of-significance"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 105,
+    "readingTime": "105 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 420,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "order": 416,
+    "order": 420,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",

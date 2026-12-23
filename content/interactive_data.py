@@ -2,6 +2,158 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "adv_ch87_data": {
+        "title": "Types of Data (TPD4 p1076)",
+        "types": [
+            {
+                "name": "Nominal",
+                "badge": "Qualitative",
+                "hemodynamics": "Names only",
+                "summary": "Blood group."
+            },
+            {
+                "name": "Ordinal",
+                "badge": "Qualitative",
+                "hemodynamics": "Ranked",
+                "summary": "Mild, moderate, severe pain."
+            },
+            {
+                "name": "Dichotomous",
+                "badge": "Qualitative",
+                "hemodynamics": "Two values",
+                "summary": "Male or female."
+            },
+            {
+                "name": "Interval",
+                "badge": "Quantitative",
+                "hemodynamics": "No absolute zero",
+                "summary": "Centigrade."
+            },
+            {
+                "name": "Ratio",
+                "badge": "Quantitative",
+                "hemodynamics": "True zero",
+                "summary": "Kelvin."
+            }
+        ]
+    },
+    "adv_ch87_sampling": {
+        "title": "Random Sampling Methods (TPD4 p1077-1078)",
+        "types": [
+            {
+                "name": "Simple",
+                "badge": "Equal chance",
+                "hemodynamics": "Lottery, random table",
+                "summary": "Small homogeneous population."
+            },
+            {
+                "name": "Systematic",
+                "badge": "K = N/n",
+                "hemodynamics": "Every K-th unit",
+                "summary": "Large, scattered, homogeneous."
+            },
+            {
+                "name": "Stratified",
+                "badge": "Strata",
+                "hemodynamics": "Sample each stratum",
+                "summary": "Heterogeneous population."
+            },
+            {
+                "name": "Cluster",
+                "badge": "Groups",
+                "hemodynamics": "Everyone in the cluster",
+                "summary": "Natural groups."
+            },
+            {
+                "name": "Multistage",
+                "badge": "Stages",
+                "hemodynamics": "District to resident",
+                "summary": "Nationwide survey."
+            },
+            {
+                "name": "Multiphase",
+                "badge": "Phases",
+                "hemodynamics": "Subsample",
+                "summary": "More detail each phase."
+            }
+        ]
+    },
+    "adv_ch87_measures": {
+        "title": "Averages and Dispersion (TPD4 p1083; TOP p705)",
+        "types": [
+            {
+                "name": "Mean",
+                "badge": "Average",
+                "hemodynamics": "Sum / n",
+                "summary": "Pulled by extremes."
+            },
+            {
+                "name": "Median",
+                "badge": "Average",
+                "hemodynamics": "Middle value",
+                "summary": "Resists extremes."
+            },
+            {
+                "name": "Mode",
+                "badge": "Average",
+                "hemodynamics": "Most frequent",
+                "summary": "May be none or many."
+            },
+            {
+                "name": "Range",
+                "badge": "Dispersion",
+                "hemodynamics": "Lowest to highest",
+                "summary": "Poor measure."
+            },
+            {
+                "name": "Standard deviation",
+                "badge": "Dispersion",
+                "hemodynamics": "Root mean square",
+                "summary": "Most used."
+            },
+            {
+                "name": "Coefficient of variation",
+                "badge": "Dispersion",
+                "hemodynamics": "SD x 100 / mean",
+                "summary": "Compares unlike groups."
+            }
+        ]
+    },
+    "adv_ch87_significance": {
+        "title": "Tests of Significance (TPD4 p1084)",
+        "types": [
+            {
+                "name": "Student's t",
+                "badge": "Parametric",
+                "hemodynamics": "Two means",
+                "summary": "Paired or unpaired."
+            },
+            {
+                "name": "ANOVA",
+                "badge": "Parametric",
+                "hemodynamics": "F ratio",
+                "summary": "More than two samples."
+            },
+            {
+                "name": "Chi-square",
+                "badge": "Nonparametric",
+                "hemodynamics": "Sum (O-E)^2/E",
+                "summary": "Proportion, association, fit."
+            },
+            {
+                "name": "Mann-Whitney",
+                "badge": "Nonparametric",
+                "hemodynamics": "Distribution free",
+                "summary": "Data not normal."
+            },
+            {
+                "name": "Others",
+                "badge": "Nonparametric",
+                "hemodynamics": "Phi, Fisher, sign, Friedman, Wilcoxon",
+                "summary": "No assumption on the population."
+            }
+        ]
+    },
     "adv_ch81_growth": {
         "title": "Growth and its Effect on Implants (TPD4 p1031)",
         "types": [
@@ -4016,6 +4168,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch87_ogive",
+        "title": "Rising Curve",
+        "clue": "A curve of caries prevalence only rises, because each class adds the one before.",
+        "diagnosis": "Cumulative frequency diagram (ogive)",
+        "viva_pearl": "A line diagram shows a trend in time (TPD4 p1081)."
+    },
+    {
+        "id": "spot_ch87_scatter",
+        "title": "Cloud of Dots",
+        "clue": "Dots for sugar intake and caries cluster along a straight line.",
+        "diagnosis": "Scatter diagram with a linear relation",
+        "viva_pearl": "It relates two variables (TPD4 p1081)."
+    },
+    {
+        "id": "spot_ch87_bell",
+        "title": "Bell Curve",
+        "clue": "A symmetric curve has one line at its center marked mean, median and mode.",
+        "diagnosis": "Normal (Gaussian) distribution",
+        "viva_pearl": "Mean plus or minus 2 SD holds about 95% (TOP p706)."
+    },
+    {
         "id": "spot_ch81_infra",
         "title": "Short Front Crown",
         "clue": "A 17-year-old had an implant for a lost incisor at 12. The crown now sits higher than its neighbors and does not meet the lower teeth.",
@@ -5824,6 +5997,63 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch87_strata_cluster",
+        "title": "Stratified versus Cluster Sampling",
+        "table": [
+            [
+                "Feature",
+                "A: Stratified",
+                "B: Cluster"
+            ],
+            [
+                "Population",
+                "Heterogeneous",
+                "Natural groups"
+            ],
+            [
+                "Studied",
+                "Some from each stratum",
+                "All in chosen clusters"
+            ],
+            [
+                "Sampling error",
+                "Least",
+                "More"
+            ],
+            [
+                "Source",
+                "TPD4 p1077; TOP p704",
+                "TPD4 p1078; TOP p704"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch87_param",
+        "title": "Parametric versus Nonparametric",
+        "table": [
+            [
+                "Feature",
+                "A: Parametric",
+                "B: Nonparametric"
+            ],
+            [
+                "Distribution",
+                "Normal",
+                "No assumption"
+            ],
+            [
+                "Example",
+                "t test, ANOVA",
+                "Chi-square"
+            ],
+            [
+                "Source",
+                "TPD4 p1084",
+                "TPD4 p1084"
+            ]
+        ]
+    },
     {
         "id": "comp_ch81_sites",
         "title": "Anterior Maxilla versus Anterior Mandible",
