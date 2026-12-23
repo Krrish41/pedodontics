@@ -7044,8 +7044,50 @@ def _svg_ch01_emblem_scope():
     return "".join(p)
 
 
+def _svg_ch02_road():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="THE ROAD TO THE FIRST DENTAL VISIT (TPD4 p47-49)")]
+    p.append(_arrow(760, 92, 60, 92, "#94a3b8"))
+    for x, a, b, col in ((690, "3 YEARS", "Traditional", "#94a3b8"), (480, "12 MONTHS", "Nowak 1997: no later", "#fbbf24"), (265, "+ 6 MONTHS", "AAPD 1986: after first tooth", "#38bdf8"), (100, "6 MONTHS", "Now: tooth erupts", "#34d399")):
+        p.append(f'<circle cx="{x}" cy="92" r="11" fill="{col}"/><text x="{x}" y="70" fill="{col}" font-size="14" font-weight="700" text-anchor="middle">{a}</text><text x="{x}" y="124" fill="#e2e8f0" font-size="12" text-anchor="middle">{b}</text>')
+    p.append(_panel(20, 146, 250, 306, "1. MAILING", "#38bdf8"))
+    p.append(_lines(36, 196, ["Be as casual as possible", "Tell the child the day before", "or that morning", "Dentist will count the teeth", "No unfavorable talk at home", "Explain what will be done", "", "Not: it will not hurt", "Not: a bribe"], 13, 27))
+    p.append(_panel(285, 146, 250, 306, "2. MODELING: Bandura 1967", "#fbbf24"))
+    p.append(_box(299, 184, 222, 118, "#fbbf24", [("AUDIOVISUAL", "#fbbf24", True), ("Film before the visit", "#e2e8f0", False), ("Plus: nothing negative", "#34d399", False), ("Minus: cost, impersonal", "#fda4af", False)], 13))
+    p.append(_box(299, 316, 222, 122, "#fbbf24", [("LIVE", "#fbbf24", True), ("Older sibling, same sex", "#e2e8f0", False), ("Better than a parent", "#34d399", False), ("Minus: may misbehave", "#fda4af", False)], 13))
+    p.append(_panel(550, 146, 250, 306, "3. THE VISIT", "#34d399"))
+    p.append(_lines(566, 196, ["Mutual assessment session", "Early in the day", "Short and enjoyable", "Nothing painful", "", "Avoid the words:", "shot, needle, hurt,", "X-ray, drill"], 13, 27))
+    p.append(_arrow(271, 300, 284, 300, "#e2e8f0"))
+    p.append(_arrow(536, 300, 549, 300, "#e2e8f0"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch02_knee():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="KNEE TO KNEE EXAMINATION AND FIRST VISIT STEPS (TPD4 p49-51)")]
+    p.append(_panel(20, 48, 440, 404, "TOP VIEW", "#fbbf24"))
+    # parent on the left, dentist on the right, knees meeting
+    p.append('<g fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"><rect x="104" y="196" width="140" height="42" rx="20"/><rect x="104" y="272" width="140" height="42" rx="20"/><ellipse cx="88" cy="255" rx="34" ry="76"/><circle cx="84" cy="255" r="26"/></g>')
+    p.append('<g fill="#3b2a12" stroke="#fbbf24" stroke-width="2"><rect x="236" y="196" width="140" height="42" rx="20"/><rect x="236" y="272" width="140" height="42" rx="20"/><ellipse cx="392" cy="255" rx="34" ry="76"/><circle cx="396" cy="255" r="26"/></g>')
+    p.append('<g fill="#4c0519" stroke="#fb7185" stroke-width="2"><rect x="176" y="228" width="122" height="54" rx="26"/><path d="M182 238 L134 226 M182 272 L134 284" stroke-width="12" stroke-linecap="round"/><path d="M262 230 L228 206 M262 280 L228 304" stroke-width="9" stroke-linecap="round"/><circle cx="322" cy="255" r="27"/></g>')
+    p.append('<text x="84" y="260" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">Parent</text><text x="396" y="260" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">Dentist</text><text x="322" y="260" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">Head</text><text x="232" y="260" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">Child</text>')
+    p.append('<path d="M322 226 L322 128" stroke="#94a3b8" stroke-dasharray="4 3"/><text x="322" y="118" fill="#e2e8f0" font-size="13" text-anchor="middle">Head cradled on the dentist\'s lap</text>')
+    p.append('<path d="M150 292 L150 360" stroke="#94a3b8" stroke-dasharray="4 3"/><text x="160" y="376" fill="#e2e8f0" font-size="13" text-anchor="middle">Parent restrains gently</text>')
+    p.append(_lines(240, 412, ["No dental chair needed. Parental contact calms.", "Crying is expected below 30-36 months."], 13, 22, "#fbbf24", "middle"))
+    p.append(_panel(476, 48, 324, 404, "FIRST VISIT: FIVE STEPS", "#34d399"))
+    for i, (a, b) in enumerate([("1. HISTORY", "Social, dental, medical"), ("2. EXAMINATION", "Extraoral, intraoral"), ("3. RADIOGRAPHS", "If required"), ("4. EXPLAIN TO PARENTS", "Aims, toothbrush, cost, visits"), ("5. SIMPLE PROCEDURES", "Pain, prophylaxis, fluoride")]):
+        p.append(_box(492, 86 + i * 71, 292, 54, "#34d399", [(a, "#34d399", True), (b, "#e2e8f0", False)], 13))
+        if i < 4:
+            p.append(_arrow(638, 141 + i * 71, 638, 156 + i * 71, "#e2e8f0"))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "intro_ch02_timing_preappointment" in ch_id:
+        return _svg_ch02_road()
+    if "intro_ch02_procedures_infant_examination" in ch_id:
+        return _svg_ch02_knee()
     if "intro_ch01_definitions_aims" in ch_id:
         return _svg_ch01_aims()
     if "intro_ch01_pedodontic_triangle" in ch_id:
@@ -7710,6 +7752,14 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "intro_ch02_timing_preappointment": {
+        "title": "The Trailer Before the Film",
+        "analogy": "A good trailer shows what is coming without spoiling the mood. Mailing and modeling are the trailer; a parent's scary story is a bad review."
+    },
+    "intro_ch02_procedures_infant_examination": {
+        "title": "A Bridge of Knees",
+        "analogy": "Two people sit knee to knee and make a small bridge. The infant lies on it, holding on to the parent while the dentist looks from the head end."
+    },
     "intro_ch01_definitions_aims": {
         "title": "A Seat Kept with a Handbag",
         "analogy": "A primary tooth is like a bag left on a seat for a friend. Take the bag away early and strangers slide in; the friend, the permanent tooth, has nowhere to sit."
@@ -9033,6 +9083,16 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "intro_ch02_timing_preappointment": [
+        {"q": "AAPD 1986 on the first visit?", "a": "Within 6 months of eruption of the first primary tooth (TPD4 p47)."},
+        {"q": "Two preappointment methods?", "a": "Mailing and modeling (TPD4 p48, p52)."},
+        {"q": "Best live model?", "a": "Older sibling of the same sex (TPD4 p49)."}
+    ],
+    "intro_ch02_procedures_infant_examination": [
+        {"q": "Forbidden on the first visit?", "a": "Invasive, stressful, painful or traumatic procedures (TPD4 p49)."},
+        {"q": "Head position in knee to knee examination?", "a": "Cradled on the dentist's lap (TPD4 p50)."},
+        {"q": "Recall for infants?", "a": "Individualized, not a fixed 6 months (TPD4 p51)."}
+    ],
     "intro_ch01_definitions_aims": [
         {"q": "AAPD 1999 key phrase?", "a": "Age-defined specialty; primary and comprehensive, preventive and therapeutic care (TPD4 p40)."},
         {"q": "Four functions of primary teeth?", "a": "Chewing, speech, space, smile (TPD4 p40)."},

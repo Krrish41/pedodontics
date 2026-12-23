@@ -2,6 +2,24 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "intro_ch02_timing_preappointment": {
+        "title": "Preappointment Behavior Modification (TPD4 p48-49)",
+        "types": [
+            {"name": "Preappointment mailing", "badge": "Parents", "hemodynamics": "Letter before the visit", "summary": "Casual advice and what will be done."},
+            {"name": "Audiovisual modeling", "badge": "Film", "hemodynamics": "Prerecorded", "summary": "Safe content, but costly and impersonal."},
+            {"name": "Live modeling: sibling", "badge": "Best", "hemodynamics": "Older, same sex", "summary": "Natural role model at home."},
+            {"name": "Live modeling: parent", "badge": "Useful", "hemodynamics": "At the parent's recall visit", "summary": "Child often climbs into the chair afterwards."}
+        ]
+    },
+    "intro_ch02_procedures_infant_examination": {
+        "title": "Four Steps of the Infant Examination (TPD4 p50-51)",
+        "types": [
+            {"name": "Preappointment assessment", "badge": "Step 1", "hemodynamics": "Questionnaire", "summary": "Biographic, birth, medical, dental, feeding."},
+            {"name": "Interview and counseling", "badge": "Step 2", "hemodynamics": "Before the examination", "summary": "Parents' concerns first."},
+            {"name": "Examination", "badge": "Step 3", "hemodynamics": "Knee to knee", "summary": "General, head and neck, then mouth."},
+            {"name": "Recall schedule", "badge": "Step 4", "hemodynamics": "Individualized", "summary": "Check cleaning, snacking and prevention."}
+        ]
+    },
     "intro_ch01_pedodontic_triangle": {
         "title": "Models of the Pedodontic Relation (TPD4 p40-42)",
         "types": [
@@ -2901,6 +2919,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch02_knee",
+        "title": "Two Adults, Knees Touching",
+        "clue": "A parent and a dentist sit facing each other; an infant lies across their knees with the head in the dentist's lap.",
+        "diagnosis": "Knee to knee examination",
+        "viva_pearl": "No dental chair is needed; parental contact calms the child (TPD4 p50)."
+    },
+    {
+        "id": "spot_ch02_modeling",
+        "title": "Little Brother on the Stool",
+        "clue": "A 4 year old boy watches his 7 year old brother having his teeth polished.",
+        "diagnosis": "Live modeling by a sibling",
+        "viva_pearl": "Older sibling of the same sex is the best model (TPD4 p49)."
+    },
+    {
         "id": "spot_ch01_isosceles",
         "title": "The Mother Who Answers Everything",
         "clue": "You ask a 6 year old his name; the mother replies, and replies to every other question too.",
@@ -4247,6 +4279,16 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch02_modeling",
+        "title": "Audiovisual versus Live Modeling (TPD4 p48-49)",
+        "table": [
+            ["Feature", "A: Audiovisual", "B: Live"],
+            ["Content", "Prerecorded, controlled", "Real, not controlled"],
+            ["Weakness", "Cost, space, impersonal", "Model may misbehave"],
+            ["Best form", "Developed by the dentist", "Older sibling, same sex"]
+        ]
+    },
     {
         "id": "comp_ch01_child_adult",
         "title": "Child versus Adult Patient (TPD4 p40)",
