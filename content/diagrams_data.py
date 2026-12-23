@@ -5260,8 +5260,134 @@ def _svg_ch16_keys():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch17_anterior():
+    p = [_SVG_OPEN.format(w=820, h=560), _TITLE.format(x=410, t="PRIMARY ANTERIOR TEETH, LABIAL VIEW (TPD p175-177)")]
+    st = 'fill="#f8fafc" stroke="#475569" stroke-width="2.5" stroke-linejoin="round"'
+    rt = 'fill="#fde68a" stroke="#475569" stroke-width="2.5" stroke-linejoin="round"'
+    # crowns drawn with the cervical line at y=0 and the incisal edge at positive y; mesial is to the left
+    T = (("UPPER CENTRAL", "#38bdf8", "M-24 0 Q0 -8 24 0 L36 34 Q34 48 26 50 L-36 52 Q-38 26 -24 0 Z", "M-22 -2 Q-12 -70 0 -84 Q12 -70 22 -2 Z", ["Wider than tall", "Mesial angle acute"]),
+         ("UPPER LATERAL", "#34d399", "M-17 0 Q0 -7 17 0 L25 28 Q22 46 8 50 L-24 52 Q-26 24 -17 0 Z", "M-15 -2 Q-8 -78 2 -92 Q10 -78 15 -2 Z", ["Smaller", "Distal angle rounded"]),
+         ("UPPER CANINE", "#fbbf24", "M-20 0 Q0 -7 20 0 L36 30 L8 62 L-36 26 Z", "M-19 -2 Q-26 -20 -17 -44 Q-8 -92 2 -100 Q12 -90 18 -44 Q26 -20 19 -2 Z", ["Mesial edge longer", "Root widens at the neck"]),
+         ("LOWER CENTRAL", "#f43f5e", "M-14 0 Q0 -6 14 0 L20 46 L-20 46 Z", "M-13 -2 Q-6 -82 0 -92 Q6 -82 13 -2 Z", ["Symmetric", "Edge straight"]),
+         ("LOWER LATERAL", "#a78bfa", "M-15 0 Q0 -6 15 0 L23 38 Q20 44 14 45 L-22 54 Z", "M-14 -2 Q-6 -78 12 -100 Q14 -70 14 -2 Z", ["Edge slopes distally", "Apex bends distally"]),
+         ("LOWER CANINE", "#22d3ee", "M-16 0 Q0 -6 16 0 L26 24 L-8 62 L-24 34 Z", "M-15 -2 Q-7 -86 1 -98 Q9 -84 15 -2 Z", ["Distal edge longer", "Slender crown"]))
+    for i, (t, c, cr, ro, n) in enumerate(T):
+        x, y = 20 + (i % 3) * 265, 48 + (i // 3) * 246
+        lower = i > 2
+        m, cy = x + 125, y + (97 if lower else 134)
+        f = ' scale(1,-1)' if lower else ''
+        p.append(_panel(x, y, 250, 236, t, c) + f'<g transform="translate({m},{cy}){f}"><path d="{ro}" {rt}/><path d="{cr}" {st}/>')
+        if i == 2:
+            p.append('<path d="M-36 26 L8 62" stroke="#f43f5e" stroke-width="5"/>')
+        if i == 5:
+            p.append('<path d="M26 24 L-8 62" stroke="#f43f5e" stroke-width="5"/>')
+        p.append('</g>' + _lines(x + 14, y + 124, ["mesial"], 14, 18, "#94a3b8") + _lines(x + 236, y + 124, ["distal"], 14, 18, "#94a3b8", "end"))
+        p.append(_lines(m, y + 212, [n[0]], 14.5, 20, "#e2e8f0", "middle") + _lines(m, y + 229, [n[1]], 14.5, 20, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch17_molars():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="PRIMARY MOLARS, OCCLUSAL VIEW (TPD p177-179)")]
+    # buccal at the top, mesial to the left
+    T = (("UPPER FIRST: TRIANGULAR", "#38bdf8", "M-62 -46 Q0 -60 62 -44 Q66 -10 34 36 Q0 60 -30 40 Q-66 0 -62 -46 Z", (("MB", -26, -24, 25), ("DB", 40, -24, 14), ("ML", -4, 20, 28)), ["Mesiolingual cusp largest", "MB cusp: 2/3 of buccal surface"]),
+         ("UPPER SECOND: LIKE UPPER 6", "#34d399", "M-60 -50 Q0 -62 60 -48 Q70 0 56 46 Q0 60 -52 50 Q-72 0 -60 -50 Z", (("MB", -32, -26, 21), ("DB", 30, -26, 21), ("ML", -22, 22, 27), ("DL", 38, 24, 14)), ["Four cusps, three pits", "Distolingual cusp smallest"]),
+         ("LOWER FIRST: RHOMBOID", "#f43f5e", "M-72 -44 Q-10 -58 46 -44 Q66 -30 72 40 Q20 54 -42 42 Q-68 20 -72 -44 Z", (("MB", -34, -20, 25), ("DB", 28, -22, 17), ("ML", -18, 24, 19), ("DL", 40, 22, 14)), ["Heavy transverse ridge (red)", "Central pit most prominent"]),
+         ("LOWER SECOND: LIKE LOWER 6", "#fbbf24", "M-76 -42 Q-10 -60 66 -42 Q84 -10 66 40 Q0 56 -66 44 Q-88 0 -76 -42 Z", (("MB", -46, -20, 20), ("DB", 4, -22, 23), ("D", 52, -14, 14), ("ML", -32, 24, 18), ("DL", 28, 24, 18)), ["Three buccal, two lingual cusps", "Distobuccal is the largest buccal"]))
+    for i, (t, c, o, cu, n) in enumerate(T):
+        x, y = 20 + (i % 2) * 397, 48 + (i // 2) * 232
+        m, h = x + 191, y + 104
+        p.append(_panel(x, y, 383, 222, t, c) + f'<g transform="translate({m},{h}) scale(1.05)"><path d="{o}" fill="#f8fafc" stroke="#475569" stroke-width="3"/>')
+        if i == 2:
+            p.append('<path d="M-34 -20 L-18 24" stroke="#f43f5e" stroke-width="13" stroke-linecap="round"/>')
+        for k, cx, cy, r in cu:
+            p.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#fde68a" fill-opacity="0.85" stroke="#b45309" stroke-width="1.5"/><text x="{cx}" y="{cy + 5}" fill="#0b1329" font-size="14" font-weight="700" text-anchor="middle">{k}</text>')
+        if i == 2:
+            p.append('<path d="M-30 -5 L-27 6" stroke="#f43f5e" stroke-width="9" stroke-linecap="round"/>')
+        p.append('</g>' + _lines(x + 16, h - 26, ["buccal"], 14, 18, "#94a3b8") + _lines(x + 16, h + 40, ["lingual"], 14, 18, "#94a3b8") + _lines(x + 16, h + 7, ["mesial"], 14, 18, "#94a3b8") + _lines(x + 367, h + 7, ["distal"], 14, 18, "#94a3b8", "end"))
+        p.append(_lines(m, y + 192, n, 15, 20, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch17_number():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="ALTERATIONS OF NUMBER AND SIZE (TOP p104-106)")]
+    p.append(_panel(20, 48, 370, 376, "EXTRA TEETH IN THE UPPER ARCH", "#f43f5e") + _panel(406, 48, 394, 376, "THREE TYPES OF MICRODONTIA", "#38bdf8"))
+    p.append(_palate(205, 218, 1.35))
+    for x, y in ((205, 90), (322, 226), (300, 306)):
+        p.append(f'<circle cx="{x}" cy="{y}" r="10" fill="#fbbf24" stroke="#0b1329" stroke-width="2"/>')
+    p.append(_lines(222, 88, ["Mesiodens"], 15, 18, "#fde68a") + _lines(384, 206, ["Paramolar"], 15, 18, "#fde68a", "end") + _lines(284, 326, ["Distomolar"], 15, 18, "#fde68a", "end"))
+    p.append(_lines(205, 358, ["Rudimentary or normal in size", "Too little lamina: hypodontia", "Overactive lamina: hyperdontia"], 15, 24, "#e2e8f0", "middle"))
+    for i, (t, w, tw, n) in enumerate((("TRUE GENERALIZED", 150, [17] * 6, "all teeth small"), ("RELATIVE", 178, [23] * 6, "teeth normal, jaw large"), ("SINGLE TOOTH", 150, [24, 24, 12, 24, 24, 24], "upper lateral, third molar"))):
+        y = 92 + i * 110
+        p.append(f'<rect x="424" y="{y}" width="{w}" height="30" rx="12" fill="#e07a8d" stroke="#fda4af"/>')
+        g = (w - sum(tw)) / 7.0
+        x = 424 + g
+        for k in tw:
+            p.append(f'<rect x="{x:.1f}" y="{y + 18}" width="{k}" height="{int(k * 1.7)}" rx="5" fill="{"#fbbf24" if k == 12 else "#f8fafc"}" stroke="#475569" stroke-width="1.5"/>')
+            x += k + g
+        p.append(_lines(612, y + 20, [t], 15, 18, "#7dd3fc") + _lines(612, y + 42, [n], 14.5, 18, "#e2e8f0"))
+    p.append(_lines(603, 410, ["No specific treatment"], 15, 18, "#94a3b8", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch17_shape():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="ALTERATIONS OF SHAPE (TOP p106-109)")]
+    e = 'fill="#f8fafc" stroke="#475569" stroke-width="2.5" stroke-linejoin="round"'
+    pu = 'fill="#f43f5e" stroke="none"'
+    one = "M-24 -52 Q0 -58 24 -52 Q28 -20 18 -4 Q12 40 0 62 Q-12 40 -18 -4 Q-28 -20 -24 -52 Z"
+    A = (("GEMINATION", "#38bdf8", f'<path d="M-40 -54 Q-20 -62 0 -36 Q20 -62 40 -54 Q44 -20 24 0 Q14 44 0 62 Q-14 44 -24 0 Q-44 -20 -40 -54 Z" {e}/><path d="M-22 -34 Q-8 -10 0 -12 Q8 -10 22 -34 Q14 0 4 14 L0 50 L-4 14 Q-14 0 -22 -34 Z" {pu}/>', ["One bud divides", "Bifid crown, one canal"]),
+         ("FUSION", "#34d399", f'<path d="M-44 -54 Q-20 -60 0 -44 Q20 -60 44 -54 Q46 -20 38 0 Q32 40 24 62 Q10 44 0 14 Q-10 44 -24 62 Q-32 40 -38 0 Q-46 -20 -44 -54 Z" {e}/><path d="M-28 -34 Q-18 -30 -18 0 L-24 48 Q-32 0 -28 -34 Z" {pu}/><path d="M28 -34 Q18 -30 18 0 L24 48 Q32 0 28 -34 Z" {pu}/>', ["Two buds, dentin confluent", "Two canals"]),
+         ("CONCRESCENCE", "#fbbf24", f'<g transform="translate(-28,0) rotate(-3)"><path d="{one}" {e}/><path d="M-6 -30 H6 L0 46 Z" {pu}/></g><g transform="translate(28,0) rotate(3)"><path d="{one}" {e}/><path d="M-6 -30 H6 L0 46 Z" {pu}/></g><path d="M-14 8 Q0 2 14 8 L20 48 Q0 60 -20 48 Z" fill="#d97706" opacity="0.9"/>', ["Joined by cementum only", "Crowns separate"]),
+         ("TALON CUSP", "#f43f5e", f'<path d="M-6 56 Q-26 20 -22 -6 Q-20 -40 -2 -62 Q8 -40 10 -24 Q30 -36 34 -40 Q32 -16 20 0 Q16 30 -6 56 Z" transform="scale(1,1)" {e}/>', ["Side view: extra cusp from the", "cingulum, half crown height"]),
+         ("TAURODONTISM", "#a78bfa", f'<path d="M-40 -48 Q-20 -58 0 -46 Q20 -58 40 -48 Q42 0 36 36 Q30 58 20 62 Q12 52 0 46 Q-12 52 -20 62 Q-30 58 -36 36 Q-42 0 -40 -48 Z" {e}/><path d="M-22 -30 Q0 -20 22 -30 Q24 10 22 32 L20 52 L14 36 H-14 L-20 52 L-22 32 Q-24 10 -22 -30 Z" {pu}/>', ["Long body, short roots", "Big pulp, no cervical neck"]),
+         ("DILACERATION", "#22d3ee", f'<path d="M-24 -54 Q0 -60 24 -54 Q28 -24 18 -6 Q16 12 26 26 L46 52 Q20 50 2 30 Q-14 12 -18 -6 Q-28 -24 -24 -54 Z" {e}/><path d="M-6 -34 H6 Q6 6 14 26 L32 44 Q8 34 0 14 Q-6 0 -6 -34 Z" {pu}/>', ["Root bent by injury", "Permanent upper incisors"]))
+    for i, (t, c, s, n) in enumerate(A):
+        x, y = 20 + (i % 3) * 265, 48 + (i // 3) * 232
+        p.append(_panel(x, y, 250, 222, t, c) + f'<g transform="translate({x + 125},{y + 102})">{s}</g>' + _lines(x + 125, y + 192, n, 14.5, 20, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch17_structure():
+    p = [_SVG_OPEN.format(w=820, h=400), _TITLE.format(x=410, t="ALTERATIONS OF STRUCTURE (TOP p109-111)")]
+    D = "M-34 -30 Q-18 -46 0 -34 Q18 -46 34 -30 Q36 10 28 34 L22 92 L8 42 H-8 L-22 92 L-28 34 Q-36 10 -34 -30 Z"
+    E = "M-48 28 Q-54 -30 -40 -56 Q-18 -70 0 -52 Q18 -70 40 -56 Q54 -30 48 28 L32 34 Q38 -10 32 -28 Q16 -42 0 -32 Q-16 -42 -32 -28 Q-38 -10 -32 34 Z"
+    N = "M-39 28 Q-44 -20 -37 -38 Q-18 -54 0 -40 Q18 -54 37 -38 Q44 -20 39 28 L32 34 Q38 -10 32 -28 Q16 -42 0 -32 Q-16 -42 -32 -28 Q-38 -10 -32 34 Z"
+    pulp = '<path d="M-16 -14 Q0 -4 16 -14 L15 26 L20 70 L6 32 H-6 L-20 70 L-15 26 Z" fill="#f43f5e"/>'
+    S = (("NORMAL", "#94a3b8", E, "#f8fafc", "#fde68a", 1, ["Full enamel", "Normal pulp"]),
+         ("HYPOPLASTIC", "#38bdf8", N, "#f8fafc", "#fde68a", 1, ["Thin, pitted", "or ridged"]),
+         ("HYPOMATURATION", "#fbbf24", E, "#d6b98c", "#fde68a", 1, ["Mottled, soft,", "chips off"]),
+         ("HYPOCALCIFIED", "#fb923c", "", "", "#fde68a", 1, ["Enamel lost,", "dentin cores"]),
+         ("DENTINOGENESIS", "#a78bfa", "", "", "#8b9dc3", 0, ["Blue-brown dentin,", "pulp obliterated"]))
+    for i, (t, c, en, ef, df, pl, n) in enumerate(S):
+        x = 14 + i * 160
+        m = x + 76
+        p.append(f'<rect x="{x}" y="48" width="152" height="296" rx="12" fill="#111c33" stroke="{c}" stroke-width="2"/>' + _lines(m, 74, [t], 13.5, 18, c, "middle") + f'<g transform="translate({m},172)"><path d="{D}" fill="{df}" stroke="#475569" stroke-width="2"/>')
+        if en:
+            p.append(f'<path d="{en}" fill="{ef}" stroke="#475569" stroke-width="2"/>')
+        if i == 1:
+            p.append("".join(f'<circle cx="{a}" cy="{b}" r="2.6" fill="#475569"/>' for a, b in ((-38, 0), (-36, -22), (-18, -43), (18, -43), (36, -22), (38, 4))))
+        if i == 2:
+            p.append('<path d="M-46 -20 L-38 -16 M-20 -60 L-16 -46 M22 -58 L16 -46 M48 -8 L38 -4" stroke="#7c2d12" stroke-width="3"/>' + "".join(f'<circle cx="{a}" cy="{b}" r="4" fill="#f8fafc"/>' for a, b in ((-42, 8), (-34, -46), (32, -46), (43, 14))))
+        if i == 3:
+            p.append('<path d="M-46 30 Q-50 6 -44 -8 L-35 -4 Q-36 14 -31 33 Z" fill="#fb923c" stroke="#7c2d12" stroke-width="1.5"/>')
+        if i == 4:
+            p.append('<path d="M46 28 Q50 0 42 -20 L35 -14 Q37 8 31 33 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/><path d="M-4 26 L0 0 L4 26 Z" fill="#f43f5e"/>')
+        p.append((pulp if pl else '') + '</g>' + _lines(m, 304, n, 14.5, 21, "#e2e8f0", "middle"))
+    p.append(_lines(410, 376, ["Hypoplastic, hypomaturation and hypocalcified are the three basic forms of amelogenesis imperfecta"], 15, 20, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "dent_ch17_anterior_morphology" in ch_id:
+        return _svg_ch17_anterior()
+    if "dent_ch17_molar_morphology" in ch_id:
+        return _svg_ch17_molars()
+    if "dent_ch17_number_size" in ch_id:
+        return _svg_ch17_number()
+    if "dent_ch17_shape" in ch_id:
+        return _svg_ch17_shape()
+    if "dent_ch17_structure" in ch_id:
+        return _svg_ch17_structure()
     if "dent_ch16_gum_pads" in ch_id:
         return _svg_ch16_gumpads()
     if "dent_ch16_primary_dentition" in ch_id:
@@ -5728,6 +5854,26 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "dent_ch17_anterior_morphology": {
+        "title": "Roof with Uneven Slopes",
+        "analogy": "A canine is a roof with one longer side: the long side faces the midline above and away from it below."
+    },
+    "dent_ch17_molar_morphology": {
+        "title": "Small Copies and Originals",
+        "analogy": "The second primary molars are pocket copies of the big molars; the first ones are designs of their own."
+    },
+    "dent_ch17_number_size": {
+        "title": "Baker with the Wrong Tray",
+        "analogy": "Too few buns, too many, too small or too big: the recipe is normal, but the count or size is off."
+    },
+    "dent_ch17_shape": {
+        "title": "Loaves in the Oven",
+        "analogy": "One loaf that splits is gemination, two that bake into each other are fusion, two glued afterwards are concrescence."
+    },
+    "dent_ch17_structure": {
+        "title": "Paint and Plaster",
+        "analogy": "In amelogenesis imperfecta the paint is faulty; in dentinogenesis imperfecta the plaster is, and good paint falls off it."
+    },
     "dent_ch16_gum_pads": {
         "title": "Egg Tray before the Eggs",
         "analogy": "Ten shallow hollows wait in each pad, one for every tooth to come."
@@ -6655,6 +6801,31 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "dent_ch17_anterior_morphology": [
+        {"q": "Primary tooth wider than tall?", "a": "Maxillary central incisor (TPD p175)."},
+        {"q": "Upper canine, longer edge?", "a": "Mesioincisal (TPD p176)."},
+        {"q": "Lower canine, longer edge?", "a": "Distoincisal (TPD p177)."}
+    ],
+    "dent_ch17_molar_morphology": [
+        {"q": "Outline of the upper first molar?", "a": "Triangular (TPD p177)."},
+        {"q": "Key feature of the lower first molar?", "a": "Heavy transverse ridge (TPD p178)."},
+        {"q": "Lower second molar resembles?", "a": "Mandibular first permanent molar (TPD p179)."}
+    ],
+    "dent_ch17_number_size": [
+        {"q": "Syndrome of hypodontia?", "a": "Hereditary ectodermal dysplasia (TOP p104)."},
+        {"q": "Types of supernumerary teeth?", "a": "Mesiodens, supplemental, paramolar, distomolar (TOP p104)."},
+        {"q": "Common single microdont?", "a": "Maxillary lateral incisor (TOP p106)."}
+    ],
+    "dent_ch17_shape": [
+        {"q": "Concrescence, joined by?", "a": "Cementum (TOP p107)."},
+        {"q": "Gemination, how many canals?", "a": "One (TOP p106)."},
+        {"q": "Taurodontism, cause?", "a": "Error of Hertwig's root sheath (TOP p109)."}
+    ],
+    "dent_ch17_structure": [
+        {"q": "Hypocalcified enamel at eruption?", "a": "Orange-yellow (TOP p110)."},
+        {"q": "Pulp in dentinogenesis imperfecta?", "a": "Obliterated (TOP p111)."},
+        {"q": "Ghost teeth?", "a": "Regional odontodysplasia (TOP p112)."}
+    ],
     "dent_ch16_gum_pads": [
         {"q": "Segments in a gum pad?", "a": "Ten (TPD p160)."},
         {"q": "Lateral sulcus?", "a": "Between canine and first molar segments (TPD p160)."},

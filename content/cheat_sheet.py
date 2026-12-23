@@ -895,6 +895,24 @@ CHAPTERS = [
 | **Ugly duckling** | Broadbent 1937; 8 to 11 years; canines; do not treat | TPD p168 |
 | **Sequence** | Upper 6-1-2-4-5-3-7-8; lower 6-1-2-3-4-5-7-8 | TPD p169 |
 | **Andrews** | 120 patients; relation, tip, inclination, no rotation, tight contacts, Spee 1.5 mm | TPD p169-171 |"""
+            },
+            {
+                "title": "46. Master Matrix: Morphology of Primary Dentition (Chapter 17)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Upper A** | Wider mesiodistally than tall | TPD p175 |
+| **Upper C, lower C** | Longer edge mesial above, distal below | TPD p176-177 |
+| **Lower B** | Edge slopes distally; root apex bends distally | TPD p177 |
+| **Upper D** | Triangular; mesiolingual cusp largest | TPD p177-178 |
+| **Upper E, lower E** | Like the first permanent molars; roots more divergent | TPD p178-179 |
+| **Lower D** | Rhomboid; heavy transverse ridge | TPD p178 |
+| **Hypodontia, hyperdontia** | Ectodermal dysplasia; cleidocranial dysplasia, Gardner, cleft | TOP p104 |
+| **Gemination, fusion, concrescence** | One bud; two buds with dentin; cementum only | TOP p106-107 |
+| **Talon cusp** | At least half way from the cementoenamel junction to the edge | TOP p107 |
+| **Taurodontism** | Hertwig's root sheath; third molars | TOP p109 |
+| **Amelogenesis imperfecta** | Hypoplastic, hypomaturation, hypocalcified, with taurodontism | TOP p109-111 |
+| **Dentinogenesis imperfecta** | Type I 1 in 8 to 10,000; pulps obliterated | TOP p111 |
+| **Ghost teeth** | Regional odontodysplasia; maxilla | TOP p112 |"""
             }
         ]
     }

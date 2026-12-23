@@ -2,6 +2,57 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "dent_ch17_anterior_morphology": {
+        "title": "Primary Anterior Tooth Identifier (TPD p175-177)",
+        "types": [
+            {"name": "Upper Central", "badge": "Wider than Tall", "hemodynamics": "Conical Root", "summary": "Smooth labial surface, strong cingulum."},
+            {"name": "Upper Lateral", "badge": "Rounded DI Angle", "hemodynamics": "Longer Root Ratio", "summary": "Smaller than the central."},
+            {"name": "Upper Canine", "badge": "Mesial Edge Longer", "hemodynamics": "Root Bulges at Neck", "summary": "All surfaces convex."},
+            {"name": "Lower Central", "badge": "Symmetric", "hemodynamics": "Straight Edge", "summary": "Both angles almost right angles."},
+            {"name": "Lower Lateral", "badge": "Edge Slopes Distally", "hemodynamics": "Apex Bends Distally", "summary": "Groove on the distal root surface."},
+            {"name": "Lower Canine", "badge": "Distal Edge Longer", "hemodynamics": "Slender", "summary": "Weak cingulum and marginal ridges."}
+        ]
+    },
+    "dent_ch17_molar_morphology": {
+        "title": "Primary Molar Identifier (TPD p177-179)",
+        "types": [
+            {"name": "Upper First", "badge": "Triangular", "hemodynamics": "ML Cusp Largest", "summary": "Three slender, divergent roots."},
+            {"name": "Upper Second", "badge": "Like Upper 6", "hemodynamics": "Four Cusps", "summary": "Roots thinner and wider apart."},
+            {"name": "Lower First", "badge": "Rhomboid", "hemodynamics": "Transverse Ridge", "summary": "Strong buccocervical ridge."},
+            {"name": "Lower Second", "badge": "Like Lower 6", "hemodynamics": "Five Cusps", "summary": "Distobuccal is the largest buccal cusp."}
+        ]
+    },
+    "dent_ch17_number_size": {
+        "title": "Number and Size Explorer (TOP p104-106)",
+        "types": [
+            {"name": "Hypodontia", "badge": "Missing Teeth", "hemodynamics": "Ectodermal Dysplasia", "summary": "Close the space or give a prosthesis."},
+            {"name": "Hyperdontia", "badge": "Extra Teeth", "hemodynamics": "Lamina Overactive", "summary": "Surgical removal, then alignment."},
+            {"name": "Microdontia", "badge": "Small Teeth", "hemodynamics": "Upper 2 and 8", "summary": "True, relative or single tooth."},
+            {"name": "Macrodontia", "badge": "Large Teeth", "hemodynamics": "No Treatment", "summary": "True, relative or single tooth."}
+        ]
+    },
+    "dent_ch17_shape": {
+        "title": "Shape Anomaly Explorer (TOP p106-109)",
+        "types": [
+            {"name": "Gemination", "badge": "One Bud", "hemodynamics": "One Canal", "summary": "Tooth count normal."},
+            {"name": "Fusion", "badge": "Two Buds", "hemodynamics": "Dentin Confluent", "summary": "Separate roots or canals."},
+            {"name": "Concrescence", "badge": "Cementum", "hemodynamics": "After Root Formation", "summary": "Crowns separate."},
+            {"name": "Dens Evaginatus", "badge": "Occlusal Tubercle", "hemodynamics": "Pulp Horn", "summary": "Calcium hydroxide dressing."},
+            {"name": "Talon Cusp", "badge": "Palatal of Anterior", "hemodynamics": "Half Crown Height", "summary": "Periodic grinding, seal fissures."},
+            {"name": "Taurodontism", "badge": "Root Sheath Error", "hemodynamics": "Long Body", "summary": "No special therapy."},
+            {"name": "Dilaceration", "badge": "Bend", "hemodynamics": "Injury to Germ", "summary": "Remove if grossly deformed."}
+        ]
+    },
+    "dent_ch17_structure": {
+        "title": "Structure Anomaly Explorer (TOP p109-112)",
+        "types": [
+            {"name": "AI, Hypoplastic", "badge": "Thin Enamel", "hemodynamics": "Type I", "summary": "Pitted or ridged."},
+            {"name": "AI, Hypomaturation", "badge": "Soft, Chips", "hemodynamics": "Type II", "summary": "Mottled white, brown or yellow."},
+            {"name": "AI, Hypocalcified", "badge": "Rapidly Lost", "hemodynamics": "No Mineral", "summary": "Orange-yellow; leaves dentin cores."},
+            {"name": "Dentinogenesis Imperfecta", "badge": "Blue to Brown", "hemodynamics": "Pulp Obliterated", "summary": "Deciduous teeth worst."},
+            {"name": "Ghost Teeth", "badge": "Localized", "hemodynamics": "Maxilla", "summary": "Soft, rough, yellow-brown teeth."}
+        ]
+    },
     "dent_ch16_gum_pads": {
         "title": "Gum Pad Landmark Explorer (TPD p160; TOP p60-61)",
         "types": [
@@ -2364,6 +2415,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch17_ridge",
+        "title": "Rhomboid Molar with a Bridge",
+        "clue": "A small rhomboid lower molar has a heavy ridge joining its mesiobuccal and mesiolingual cusps.",
+        "diagnosis": "Primary mandibular first molar.",
+        "viva_pearl": "The transverse ridge distinguishes it (TPD p178)."
+    },
+    {
+        "id": "spot_ch17_double",
+        "title": "Double Crown, Normal Count",
+        "clue": "A bifid incisor crown has one root canal and the tooth count is normal.",
+        "diagnosis": "Gemination.",
+        "viva_pearl": "One bud has divided (TOP p106)."
+    },
+    {
+        "id": "spot_ch17_talon",
+        "title": "Claw behind the Incisor",
+        "clue": "An extra cusp rises from the cingulum of an upper lateral incisor to half its crown height.",
+        "diagnosis": "Talon cusp.",
+        "viva_pearl": "Grind periodically if it interferes; seal the fissures (TOP p107)."
+    },
+    {
+        "id": "spot_ch17_di",
+        "title": "Blue-Brown Worn Teeth",
+        "clue": "A child's primary teeth are translucent blue-brown and badly worn, with no visible pulps on the film.",
+        "diagnosis": "Dentinogenesis imperfecta.",
+        "viva_pearl": "May accompany osteogenesis imperfecta (TOP p111)."
+    },
+    {
         "id": "spot_ch16_open_bite",
         "title": "Toothless Baby, Pads Apart in Front",
         "clue": "A newborn's gum pads touch only at the back.",
@@ -3283,6 +3362,40 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch17_canines",
+        "title": "Primary Upper versus Lower Canine (TPD p176-177)",
+        "table": [
+            ["Longer incisal edge", "Upper: mesial", "Lower: distal"],
+            ["Build", "Upper: bulky", "Lower: slender"]
+        ]
+    },
+    {
+        "id": "comp_ch17_first_molars",
+        "title": "Primary Upper versus Lower First Molar (TPD p177-178)",
+        "table": [
+            ["Occlusal outline", "Upper: triangular", "Lower: rhomboid"],
+            ["Roots", "Upper: three", "Lower: two"],
+            ["Key feature", "Upper: mesiolingual cusp largest", "Lower: heavy transverse ridge"]
+        ]
+    },
+    {
+        "id": "comp_ch17_fusion_concrescence",
+        "title": "Fusion versus Concrescence (TOP p106-107)",
+        "table": [
+            ["Joined by", "Fusion: enamel or dentin", "Concrescence: cementum"],
+            ["Time", "Fusion: tooth bud stage", "Concrescence: after root formation"]
+        ]
+    },
+    {
+        "id": "comp_ch17_ai_di",
+        "title": "Amelogenesis versus Dentinogenesis Imperfecta (TOP p109-111)",
+        "table": [
+            ["Tissue", "AI: enamel", "DI: dentin"],
+            ["Color", "AI: white, yellow, brown", "DI: blue to brown, translucent"],
+            ["Pulp", "AI: large in some type IV teeth", "DI: obliterated"]
+        ]
+    },
     {
         "id": "comp_ch16_shifts",
         "title": "Early versus Late Mesial Shift (TPD p165-166)",

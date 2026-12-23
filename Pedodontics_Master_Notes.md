@@ -19,222 +19,227 @@
 14. [Mixed Dentition: Transitional Periods, Incisor Liability and Leeway Space](#dent_ch16_mixed_dentition) - *Developing Dentition*
 15. [Ugly Duckling Stage and Self-Correcting Anomalies](#dent_ch16_self_correcting) - *Developing Dentition*
 16. [Permanent Dentition and Andrews' Six Keys of Occlusion](#dent_ch16_permanent_andrews) - *Developing Dentition*
-17. [Child Psychology: Definitions, Aims, Classification of Theories and Approaches](#behav_ch18_definitions_theories) - *Behaviour Management*
-18. [Freud's Psychoanalytic (Psychosexual) Theory](#behav_ch18_freud) - *Behaviour Management*
-19. [Erikson's Psychosocial Theory (Theory of Developmental Tasks)](#behav_ch18_erikson) - *Behaviour Management*
-20. [Piaget's Theory of Cognitive Development](#behav_ch18_piaget) - *Behaviour Management*
-21. [Learning Theories: Classical Conditioning, Operant Conditioning and Social Learning](#behav_ch18_learning_theories) - *Behaviour Management*
-22. [Maslow's Hierarchy of Needs, Mahler's Theory and Comparison of Psychological Theories](#behav_ch18_maslow_mahler) - *Behaviour Management*
-23. [Emotional Development in Children: Emotions, Types of Cry and Anger](#behav_ch19_emotions) - *Behaviour Management*
-24. [Fear, Anxiety and Phobia: Definitions, Fear-related Patterns, Types and Development](#behav_ch19_fear_anxiety_phobia) - *Behaviour Management*
-25. [Dental Fear: Etiology, Determinants, Prevalence and Management](#behav_ch19_dental_fear) - *Behaviour Management*
-26. [Self-report Dental Anxiety Scales: DAS, MDAS, DFS, CFSS-DS, DAQ and STAI](#behav_ch20_self_report_scales) - *Behaviour Management*
-27. [Observational and Picture Scales: Venham, Facial Image Scale, Smiley Faces, Anxiety Thermometer and Dental Fear Picture Test](#behav_ch20_observational_picture_scales) - *Behaviour Management*
-28. [Behaviour Management: Definitions, Objectives and Word Pictures of the Preschool Child](#behav_ch21_definitions_word_pictures) - *Behaviour Management*
-29. [Factors Influencing Child Behaviour in the Dental Office and the Role of the Dentist](#behav_ch21_factors_dentist_role) - *Behaviour Management*
-30. [Maternal Influence, Parental Presence and Parent-Child Separation](#behav_ch21_maternal_influence) - *Behaviour Management*
-31. [Classification of Child Behaviour in the Dental Office: Frankl, Wright, Lampshire, Wilson and Pinkham](#behav_ch21_classification_behaviour) - *Behaviour Management*
-32. [Behaviour Management Techniques: Classification, Preappointment Modification, Communication and Tell-Show-Do](#behav_ch21_communication_tsd) - *Behaviour Management*
-33. [Behaviour Modification: Desensitization, Modeling, Behaviour Shaping, Contingency Management and Retraining](#behav_ch21_behaviour_modification) - *Behaviour Management*
-34. [Distraction, Coping, Audio Analgesia, Biofeedback, Humor and Hypnosis](#behav_ch21_distraction_coping_hypnosis) - *Behaviour Management*
-35. [Voice Control, Hand Over Mouth Exercise and Protective Stabilization](#behav_ch21_voice_control_home_restraint) - *Behaviour Management*
-36. [Conscious Sedation: Definitions, Objectives, Patient Selection and Clinical Guidelines](#behav_ch22_definitions_guidelines) - *Behaviour Management*
-37. [Routes of Conscious Sedation and Table of Oral, Intramuscular and Intravenous Agents](#behav_ch22_routes_sedation) - *Behaviour Management*
-38. [Nitrous Oxide-Oxygen Inhalation Sedation (Relative Analgesia)](#behav_ch22_nitrous_oxide) - *Behaviour Management*
-39. [Drugs Used for Conscious Sedation: Opioids, Benzodiazepines, Barbiturates, Chloral Hydrate, Propofol and Ketamine](#behav_ch22_sedative_drugs) - *Behaviour Management*
-40. [Reversal Agents and Complications of Moderate and Deep Sedation](#behav_ch22_reversal_complications) - *Behaviour Management*
-41. [General Anesthesia and Premedication for the Child Dental Patient](#behav_ch22_general_anesthesia) - *Behaviour Management*
-42. [The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations](#behav_ch23_dentally_handicapped_shcn) - *Behaviour Management*
-43. [Behavior Management of the Child with Mental Retardation and Cerebral Palsy](#behav_ch23_mental_retardation_cerebral_palsy) - *Behaviour Management*
-44. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
-45. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
-46. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
-47. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
-48. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
-49. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
-50. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
-51. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
-52. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
-53. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
-54. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
-55. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
-56. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
-57. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
-58. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
-59. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
-60. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
-61. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
-62. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
-63. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
-64. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
-65. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
-66. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
-67. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
-68. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
-69. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
-70. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
-71. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
-72. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
-73. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
-74. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
-75. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
-76. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
-77. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
-78. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
-79. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
-80. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
-81. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
-82. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
-83. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
-84. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
-85. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
-86. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
-87. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
-88. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
-89. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
-90. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
-91. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
-92. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
-93. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
-94. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
-95. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
-96. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
-97. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
-98. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
-99. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
-100. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
-101. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
-102. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
-103. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
-104. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
-105. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
-106. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
-107. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
-108. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
-109. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
-110. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
-111. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
-112. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
-113. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
-114. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
-115. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
-116. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
-117. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
-118. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
-119. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
-120. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
-121. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
-122. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
-123. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
-124. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
-125. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
-126. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
-127. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
-128. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
-129. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
-130. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
-131. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
-132. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
-133. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
-134. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
-135. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
-136. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
-137. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
-138. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
-139. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
-140. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
-141. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
-142. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
-143. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
-144. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
-145. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
-146. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
-147. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-148. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
-149. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
-150. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
-151. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
-152. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
-153. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
-154. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
-155. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
-156. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
-157. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
-158. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
-159. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
-160. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
-161. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
-162. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-163. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
-164. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
-165. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
-166. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
-167. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
-168. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
-169. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
-170. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
-171. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
-172. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
-173. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
-174. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
-175. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
-176. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
-177. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
-178. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
-179. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
-180. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
-181. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
-182. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
-183. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
-184. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
-185. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
-186. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
-187. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
-188. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
-189. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
-190. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
-191. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
-192. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
-193. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
-194. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
-195. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
-196. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
-197. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
-198. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
-199. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-200. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
-201. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
-202. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
-203. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
-204. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
-205. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
-206. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
-207. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-208. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-209. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-210. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-211. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-212. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-213. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-214. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-215. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-216. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-217. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-218. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-219. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-220. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-221. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-222. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-223. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-224. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-225. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-226. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-227. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-228. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-229. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-230. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-231. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-232. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+17. [Morphology of Primary Incisors and Canines](#dent_ch17_anterior_morphology) - *Developing Dentition*
+18. [Morphology of Primary Molars](#dent_ch17_molar_morphology) - *Developing Dentition*
+19. [Developmental Disturbances: Number and Size of Teeth](#dent_ch17_number_size) - *Developing Dentition*
+20. [Developmental Disturbances: Shape of Teeth](#dent_ch17_shape) - *Developing Dentition*
+21. [Developmental Disturbances: Structure of Teeth](#dent_ch17_structure) - *Developing Dentition*
+22. [Child Psychology: Definitions, Aims, Classification of Theories and Approaches](#behav_ch18_definitions_theories) - *Behaviour Management*
+23. [Freud's Psychoanalytic (Psychosexual) Theory](#behav_ch18_freud) - *Behaviour Management*
+24. [Erikson's Psychosocial Theory (Theory of Developmental Tasks)](#behav_ch18_erikson) - *Behaviour Management*
+25. [Piaget's Theory of Cognitive Development](#behav_ch18_piaget) - *Behaviour Management*
+26. [Learning Theories: Classical Conditioning, Operant Conditioning and Social Learning](#behav_ch18_learning_theories) - *Behaviour Management*
+27. [Maslow's Hierarchy of Needs, Mahler's Theory and Comparison of Psychological Theories](#behav_ch18_maslow_mahler) - *Behaviour Management*
+28. [Emotional Development in Children: Emotions, Types of Cry and Anger](#behav_ch19_emotions) - *Behaviour Management*
+29. [Fear, Anxiety and Phobia: Definitions, Fear-related Patterns, Types and Development](#behav_ch19_fear_anxiety_phobia) - *Behaviour Management*
+30. [Dental Fear: Etiology, Determinants, Prevalence and Management](#behav_ch19_dental_fear) - *Behaviour Management*
+31. [Self-report Dental Anxiety Scales: DAS, MDAS, DFS, CFSS-DS, DAQ and STAI](#behav_ch20_self_report_scales) - *Behaviour Management*
+32. [Observational and Picture Scales: Venham, Facial Image Scale, Smiley Faces, Anxiety Thermometer and Dental Fear Picture Test](#behav_ch20_observational_picture_scales) - *Behaviour Management*
+33. [Behaviour Management: Definitions, Objectives and Word Pictures of the Preschool Child](#behav_ch21_definitions_word_pictures) - *Behaviour Management*
+34. [Factors Influencing Child Behaviour in the Dental Office and the Role of the Dentist](#behav_ch21_factors_dentist_role) - *Behaviour Management*
+35. [Maternal Influence, Parental Presence and Parent-Child Separation](#behav_ch21_maternal_influence) - *Behaviour Management*
+36. [Classification of Child Behaviour in the Dental Office: Frankl, Wright, Lampshire, Wilson and Pinkham](#behav_ch21_classification_behaviour) - *Behaviour Management*
+37. [Behaviour Management Techniques: Classification, Preappointment Modification, Communication and Tell-Show-Do](#behav_ch21_communication_tsd) - *Behaviour Management*
+38. [Behaviour Modification: Desensitization, Modeling, Behaviour Shaping, Contingency Management and Retraining](#behav_ch21_behaviour_modification) - *Behaviour Management*
+39. [Distraction, Coping, Audio Analgesia, Biofeedback, Humor and Hypnosis](#behav_ch21_distraction_coping_hypnosis) - *Behaviour Management*
+40. [Voice Control, Hand Over Mouth Exercise and Protective Stabilization](#behav_ch21_voice_control_home_restraint) - *Behaviour Management*
+41. [Conscious Sedation: Definitions, Objectives, Patient Selection and Clinical Guidelines](#behav_ch22_definitions_guidelines) - *Behaviour Management*
+42. [Routes of Conscious Sedation and Table of Oral, Intramuscular and Intravenous Agents](#behav_ch22_routes_sedation) - *Behaviour Management*
+43. [Nitrous Oxide-Oxygen Inhalation Sedation (Relative Analgesia)](#behav_ch22_nitrous_oxide) - *Behaviour Management*
+44. [Drugs Used for Conscious Sedation: Opioids, Benzodiazepines, Barbiturates, Chloral Hydrate, Propofol and Ketamine](#behav_ch22_sedative_drugs) - *Behaviour Management*
+45. [Reversal Agents and Complications of Moderate and Deep Sedation](#behav_ch22_reversal_complications) - *Behaviour Management*
+46. [General Anesthesia and Premedication for the Child Dental Patient](#behav_ch22_general_anesthesia) - *Behaviour Management*
+47. [The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations](#behav_ch23_dentally_handicapped_shcn) - *Behaviour Management*
+48. [Behavior Management of the Child with Mental Retardation and Cerebral Palsy](#behav_ch23_mental_retardation_cerebral_palsy) - *Behaviour Management*
+49. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
+50. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
+51. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
+52. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
+53. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
+54. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
+55. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
+56. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
+57. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
+58. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
+59. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
+60. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
+61. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
+62. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
+63. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
+64. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
+65. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
+66. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
+67. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
+68. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
+69. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
+70. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
+71. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
+72. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
+73. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
+74. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
+75. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
+76. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
+77. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
+78. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
+79. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
+80. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
+81. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
+82. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
+83. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
+84. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
+85. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
+86. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
+87. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
+88. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
+89. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
+90. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
+91. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
+92. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
+93. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
+94. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
+95. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
+96. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
+97. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
+98. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
+99. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
+100. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
+101. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
+102. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
+103. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
+104. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
+105. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
+106. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
+107. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
+108. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
+109. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
+110. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
+111. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
+112. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
+113. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
+114. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
+115. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
+116. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
+117. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
+118. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
+119. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
+120. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
+121. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
+122. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
+123. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
+124. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
+125. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
+126. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
+127. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
+128. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
+129. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
+130. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
+131. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
+132. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
+133. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
+134. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
+135. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
+136. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
+137. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
+138. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
+139. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
+140. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
+141. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
+142. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
+143. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
+144. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
+145. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
+146. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
+147. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
+148. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
+149. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
+150. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
+151. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
+152. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
+153. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+154. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+155. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+156. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+157. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+158. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+159. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
+160. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
+161. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
+162. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
+163. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
+164. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
+165. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
+166. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
+167. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
+168. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+169. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+170. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
+171. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
+172. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
+173. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
+174. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
+175. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
+176. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
+177. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
+178. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
+179. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
+180. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
+181. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
+182. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
+183. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
+184. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
+185. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
+186. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
+187. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
+188. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
+189. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
+190. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
+191. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
+192. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
+193. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
+194. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
+195. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
+196. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
+197. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
+198. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
+199. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
+200. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
+201. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
+202. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
+203. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
+204. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
+205. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+206. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+207. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+208. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+209. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
+210. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
+211. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
+212. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
+213. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+214. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+215. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+216. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+217. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+218. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+219. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+220. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+221. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+222. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+223. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+224. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+225. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+226. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+227. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+228. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+229. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+230. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+231. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+232. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+233. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+234. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+235. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+236. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+237. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -2975,6 +2980,735 @@ Draw six small boxes: molar relation, tip, inclination, rotation, contacts and a
 - Maximum curve of Spee? (Answer: 1.5 mm [TPD p171].)
 - What does a reverse curve do? (Answer: Leaves excessive room for the upper teeth [TPD p171].)
 - Fall in overjet from 12 to 20 years? (Answer: 0.7 mm [TPD p169].)
+
+
+---
+
+<a id='dent_ch17_anterior_morphology'></a>
+## Morphology of Primary Incisors and Canines
+**Category:** Developing Dentition | **Standard:** Short Notes Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Primary upper central incisor: mesiodistal width greater than inciso-cervical height (TPD Reference, p175).
+- Upper lateral incisor: smaller, with a more rounded distoincisal angle (TPD p175).
+- Upper canine: mesioincisal edge is the longer (TPD p176).
+- Lower canine: distoincisal edge is the longer (TPD p177).
+- Lower central incisor: symmetric, both angles almost right angles (TPD p176).
+- Lower lateral incisor: incisal edge slopes down distally; root tip inclines distally (TPD p177).
+
+> [!TIP]
+> **Clinical Pearl:** To side a primary canine, compare its two incisal slopes: the longer is mesial above and distal below (TPD p176-177).
+
+> [!NOTE]
+> **Layman's Intuition — Roof with Uneven Slopes:**
+> A canine is a roof with one longer side: the long side faces the midline above and away from it below.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the morphology of the primary anterior teeth.
+* **Short Notes (5 Marks each):** (a) Primary maxillary central incisor; (b) Primary maxillary and mandibular canines compared; (c) Primary mandibular incisors.
+* **Brief Answers (2 Marks each):** (1) Crown proportion of the upper central incisor; (2) Longer incisal edge of the upper canine; (3) Root of the lower lateral incisor.
+
+TPD gives no questionnaire for this chapter. Knowing external form and dimensions helps in **identifying and treating** primary teeth *(TPD Reference, p175)*; the chapter prints no measurements.
+
+
+#### 2. Maxillary Incisors
+
+**Central incisor** *(TPD Reference, p175)*
+
+* **Crown:** mesiodistal measurement **greater** than the inciso-cervical, the first notable difference from its permanent successor.
+* **Labial surface:** slightly convex, relatively smooth, little evidence of developmental lines or grooves.
+* **Incisal edge:** joins the mesial surface at an **acute** angle and the distal at a more **obtuse** angle.
+* **Lingual surface:** well-developed cingulum and marginal ridges; pits and grooves usually missing.
+* **Root:** conical, tapered toward the apex.
+
+**Lateral incisor** *(TPD p175)*
+
+* Smaller than the central in most dimensions.
+* **Distoincisal angle** more rounded; lingual anatomy usually less prominent.
+* **Root:** essentially the same as the central's, but **longer in proportion to the crown**. *(TPD prints this line at the top of the chapter; it belongs here.)*
+
+
+#### 3. Mandibular Incisors
+
+**Central incisor** *(TPD Reference, p176)*
+
+* Smaller in all dimensions than the upper central.
+* **Symmetric** from the labial: both incisal angles are almost **right angles**; incisal edge perfectly straight in the horizontal plane.
+* Labial surface less convex than the upper central's, smooth, without developmental landmarks.
+* Lingual surface smooth, with a poorly defined fossa and marginal ridges.
+* **Root:** long, evenly tapered, at times slightly compressed mesially and distally.
+
+**Lateral incisor** *(TPD p177)*
+
+* Similar to the central, but the incisal edge **slopes downward distally**, giving a more obtuse distoincisal angle.
+* Crown slightly larger incisocervically and mesiodistally.
+* **Root:** conical, longer than the central's, with a definite **distal inclination** at its apex. The distal surface often has a **longitudinal groove** dividing it into labial and lingual parts.
+
+
+#### 4. Canines
+
+**Maxillary canine** *(TPD Reference, p176)*
+
+* Larger than the upper incisors in **all** dimensions.
+* All crown surfaces are convex, so the **cervical constriction** is more pronounced.
+* Prominent cusp; the **mesioincisal** edge is the longer.
+* Lingual: prominent lingual ridge, lingual fossae and marginal ridges.
+* **Root:** long and tapered, with a characteristic **increase in diameter** just apical to the cervical line.
+
+**Mandibular canine** *(TPD p177)*
+
+* **More slender:** smaller mesiodistal diameter in relation to crown height.
+* The **distoincisal** edge is the longer.
+* Marginal ridges and cingulum much less prominent, so the labiolingual diameter is smaller.
+* **Root:** smoothly tapered from the cervical line to the apex.
+
+
+#### 5. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which primary tooth is wider than it is tall? The **maxillary central incisor** *(TPD p175)*.
+* **Catch question:** which lower incisor is symmetric? The **central** *(TPD p176)*.
+* **Catch question:** which way does the lower lateral's root tip point? **Distally** *(TPD p177)*.
+
+
+#### 6. Must-Draw Diagram: Primary Anterior Teeth
+
+Draw the six anterior teeth of one side from the labial. Mark the wide upper central, the longer mesial slope of the upper canine and the longer distal slope of the lower canine. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Primary Maxillary versus Mandibular Canine (TPD p176-177)
+
+| Feature | Maxillary | Mandibular |
+| --- | --- | --- |
+| Longer incisal edge | Mesioincisal | Distoincisal |
+| Crown | Bulky, all surfaces convex | Slender |
+| Lingual ridges and cingulum | Prominent | Much less prominent |
+| Root | Widens just below the cervical line | Smoothly tapered |
+
+
+##### Primary Mandibular Central versus Lateral Incisor (TPD p176-177)
+
+| Feature | Central | Lateral |
+| --- | --- | --- |
+| Incisal edge | Straight | Slopes down distally |
+| Distoincisal angle | Almost a right angle | More obtuse |
+| Size | Smaller | Slightly larger |
+| Root | Evenly tapered | Longer, apex inclined distally |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Labial outlines of the primary anterior teeth with the longer incisal slope of each canine marked.
+
+
+### High-Yield Viva Voce Pearls
+- First difference between the primary and permanent upper central incisor? (Answer: The primary one is wider mesiodistally than it is high incisocervically [TPD p175].)
+- Labial surface of the primary upper central? (Answer: Slightly convex and smooth, few developmental lines [TPD p175].)
+- Its incisal angles? (Answer: Acute mesially, more obtuse distally [TPD p175].)
+- Which lingual features does it usually lack? (Answer: Pits and grooves [TPD p175].)
+- Distoincisal angle of the upper lateral? (Answer: More rounded than the central's [TPD p175].)
+- Longer incisal edge of the upper canine? (Answer: Mesioincisal [TPD p176].)
+- Characteristic of the upper canine root? (Answer: Increase in diameter just apical to the cervical line [TPD p176].)
+- Why is the upper canine constricted at the cervix? (Answer: All its crown surfaces are convex [TPD p176].)
+- Which primary incisor is symmetric? (Answer: Mandibular central [TPD p176].)
+- How does the lower lateral differ from the central? (Answer: Its incisal edge slopes down distally [TPD p177].)
+- Where is the groove on the lower lateral root? (Answer: On the distal surface [TPD p177].)
+- Longer incisal edge of the lower canine? (Answer: Distoincisal [TPD p177].)
+- Why does the lower canine look slender? (Answer: Its mesiodistal diameter is small in relation to crown height [TPD p177].)
+
+
+---
+
+<a id='dent_ch17_molar_morphology'></a>
+## Morphology of Primary Molars
+**Category:** Developing Dentition | **Standard:** Long Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Upper first molar: triangular from the occlusal; mesiolingual cusp largest (TPD Reference, p177-178).
+- Upper second molar resembles the upper first permanent molar (TPD p178).
+- Lower first molar: rhomboid, with a heavy transverse ridge (TPD p178).
+- Lower second molar: smaller replica of the lower first permanent molar (TPD p179).
+- Three buccal cusps on the lower second molar; distobuccal largest (TPD p179).
+- Common to all: buccocervical ridge and flared roots from a short root base (TPD p178-179).
+
+> [!TIP]
+> **Clinical Pearl:** The second primary molars mimic the first permanent molars behind them, so check the thinner, more divergent roots before calling a tooth permanent (TPD p178-179).
+
+> [!NOTE]
+> **Layman's Intuition — Small Copies and Originals:**
+> The second primary molars are pocket copies of the big molars; the first ones are designs of their own.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the morphology of the primary molars.
+* **Short Notes (5 Marks each):** (a) Primary mandibular first molar; (b) Primary maxillary first molar; (c) Primary mandibular second molar and the permanent first molar.
+* **Brief Answers (2 Marks each):** (1) Transverse ridge; (2) Buccocervical ridge; (3) Largest cusp of the upper molars; (4) Root flare.
+
+
+#### 2. Maxillary First Molar
+
+*(TPD Reference, p177-178)*
+
+* **Outline:** **triangular** from the occlusal; proximal surfaces converge lingually, so the crown is wider at the buccal.
+* **Cusps by size:** mesiolingual, then mesiobuccal, then distobuccal.
+* The **mesiobuccal** cusp takes **two-thirds** of the buccal surface and is also taller incisocervically, which increases the curve of the cervical line in the mesial half.
+* **Buccocervical ridge:** prominent from the mesial; characteristic of primary molars, first molars in particular.
+* **Roots:** three, long and slender: lingual longest, then mesiobuccal, then distobuccal. They diverge from an **extremely short root base**.
+
+
+#### 3. Maxillary Second Molar
+
+*(TPD Reference, p178)*
+
+* Similar to the **maxillary first permanent molar** in crown form, pits, grooves and cusps.
+* **Four major cusps:** mesiolingual largest, distolingual smallest, mesiobuccal and distobuccal nearly equal.
+* **Three pits:** distal, central, mesial, where the developmental grooves meet.
+* **Roots:** lingual largest, distobuccal smallest; **thinner** and **more divergent** than those of the permanent molar.
+
+
+#### 4. Mandibular First Molar
+
+*(TPD Reference, p178)*
+
+* **Outline:** **rhomboid** from the occlusal.
+* **Cusps:** usually two buccal and two lingual; the **mesiobuccal** is clearly larger mesiodistally and incisocervically.
+* Marked **apical curve of the cervical line** and a well-developed **buccocervical ridge** in the same area: characteristic.
+* **Heavy transverse ridge** joining the mesiobuccal and mesiolingual cusps: the distinguishing feature.
+* **Pits:** central (most prominent), mesial, distal.
+* **Roots:** mesial and distal, flared, each ending in a sharp edge that may be slightly **bifid**.
+
+
+#### 5. Mandibular Second Molar
+
+*(TPD Reference, p179)*
+
+* Smaller replica of the **mandibular first permanent molar**.
+* **Three buccal cusps:** distobuccal largest, then mesiobuccal, then distal.
+* **Two lingual cusps** of similar size.
+* **Pits:** central deepest; mesial and distal less prominent.
+* Typical cervical constriction and buccocervical ridge.
+* **Roots:** two, narrow mesiodistally and broad buccolingually; **more divergent** than those of the first molar.
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** largest cusp of both upper molars? **Mesiolingual** *(TPD p178)*.
+* **Catch question:** largest buccal cusp of the lower second molar? **Distobuccal** *(TPD p179)*; in the lower first it is the mesiobuccal *(TPD p178)*.
+* **Catch question:** which primary molars look like permanent molars? The **second** molars *(TPD p178-179)*.
+
+
+#### 7. Must-Draw Diagram: Occlusal Outlines
+
+Draw the four molars from the occlusal: triangle, four-cusped second molar, rhomboid with its transverse ridge, and five-cusped second molar. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### The Four Primary Molars (TPD p177-179)
+
+| Feature | Upper first | Upper second | Lower first | Lower second |
+| --- | --- | --- | --- | --- |
+| Outline or likeness | Triangular | Upper first permanent molar | Rhomboid | Lower first permanent molar |
+| Cusps | ML, MB, DB | Four | Usually two buccal, two lingual | Three buccal, two lingual |
+| Largest cusp | Mesiolingual | Mesiolingual | Mesiobuccal more developed | Distobuccal (of the buccal cusps) |
+| Special feature | MB cusp takes two-thirds of the buccal surface | Three pits | Heavy transverse ridge | Deepest pit is central |
+| Roots | Three | Three | Two | Two, more divergent |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Occlusal outlines of the four primary molars with cusps named and the transverse ridge of the lower first molar marked.
+
+
+### High-Yield Viva Voce Pearls
+- Occlusal outline of the primary upper first molar? (Answer: Triangular [TPD p177].)
+- Its largest cusp? (Answer: Mesiolingual [TPD p178].)
+- How much of its buccal surface is the mesiobuccal cusp? (Answer: Two-thirds [TPD p178].)
+- Its longest root? (Answer: Lingual [TPD p178].)
+- What is typical of primary molar roots? (Answer: They diverge from an extremely short root base [TPD p178].)
+- Which tooth does the upper second molar resemble? (Answer: The maxillary first permanent molar [TPD p178].)
+- Its smallest cusp? (Answer: Distolingual [TPD p178].)
+- How do its roots differ from the permanent molar's? (Answer: Thinner and more divergent [TPD p178].)
+- Outline of the lower first molar? (Answer: Rhomboid [TPD p178].)
+- Its distinguishing feature? (Answer: Heavy transverse ridge between the mesiobuccal and mesiolingual cusps [TPD p178].)
+- Its most prominent pit? (Answer: Central [TPD p178].)
+- How many cusps has the lower second molar? (Answer: Three buccal and two lingual [TPD p179].)
+- Largest of its buccal cusps? (Answer: Distobuccal [TPD p179].)
+- Shape of the lower second molar roots? (Answer: Narrow mesiodistally, broad buccolingually [TPD p179].)
+
+
+---
+
+<a id='dent_ch17_number_size'></a>
+## Developmental Disturbances: Number and Size of Teeth
+**Category:** Developing Dentition | **Standard:** Short Notes Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Developmental disturbances are commoner in the permanent than the deciduous dentition (TOP Reference, p104).
+- Heredity is believed to be the most frequent cause (TOP p104).
+- Hypodontia: linked with hereditary ectodermal dysplasia (TOP p104).
+- Hyperdontia: linked with cleft lip and palate, cleidocranial dysplasia and Gardner syndrome (TOP p104).
+- Supernumerary types: mesiodens, supplemental, paramolar, distomolar (TOP p104).
+- Single-tooth microdontia: upper lateral incisor and third molar (TOP p106).
+
+> [!TIP]
+> **Clinical Pearl:** Several missing teeth in a child should prompt a look at hair, skin and nails for ectodermal dysplasia (the syndrome link is from TOP p104; the examination hint is Extra).
+
+> [!NOTE]
+> **Layman's Intuition — Baker with the Wrong Tray:**
+> Too few buns, too many, too small or too big: the recipe is normal, but the count or size is off.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Classify the developmental disturbances of teeth and describe those of number and size.
+* **Short Notes (5 Marks each):** (a) Hypodontia; (b) Supernumerary teeth; (c) Classify microdontia (*TOP self-assessment, p112*).
+* **Brief Answers (2 Marks each):** (1) Mesiodens; (2) Relative generalized macrodontia; (3) Syndromes with hyperdontia.
+
+
+#### 2. Overview
+
+Disturbances of eruption age, size, shape, number and position are **more common in the permanent dentition**. **Heredity** is believed to be the most frequent cause *(TOP Reference, p104)*.
+
+| Group | Conditions in TOP | Pages |
+| :--- | :--- | :--- |
+| **Number** | Hypodontia, hyperdontia | p104 |
+| **Size** | Microdontia, macrodontia | p106 |
+| **Shape** | Gemination, fusion, concrescence, dens evaginatus, talon cusp, taurodontism, dilaceration | p106-109 |
+| **Structure** | Amelogenesis imperfecta, dentinogenesis imperfecta, regional odontodysplasia | p109-112 |
+
+
+#### 3. Hypodontia
+
+* **Definition:** "The developmental absence of multiple teeth usually in association with systemic manifestations (Stewart 1982)." *(TOP Reference, p104)*
+* **Extra:** many books keep hypodontia for one to a few missing teeth and call the absence of many teeth oligodontia.
+
+**Etiology** *(TOP p104)*
+
+* Autosomal dominant with **incomplete penetrance**.
+* Trauma or infection of the developing tooth bud.
+* Radiation overdose; glandular dysfunction.
+* Systemic conditions such as **rickets or syphilis**.
+* German measles in pregnancy; severe intrauterine disturbances.
+* Absence of appropriate **dental lamina**.
+
+**Clinical features:** missing primary or permanent tooth; also fusion, ankylosis and short roots. Syndrome: **hereditary ectodermal dysplasia**.
+
+**Treatment:** orthodontic closure of the space or a prosthesis; control of caries; crown recontouring *(TOP p104)*.
+
+
+#### 4. Hyperdontia
+
+* **Definition:** "An excess number of teeth when compared to the normal dental formula." *(TOP Reference, p104)*
+
+**Etiology** *(TOP p104)*
+
+* Recessive, autosomal or sex linked.
+* Cleft lip and palate (**28 percent**), cleidocranial dysplasia, Gardner syndrome *(printed "Gardiner's")*.
+* Continued activity of the **dental lamina** after the normal number of buds.
+* Complete division of an early developing bud.
+
+**Clinical features**
+
+* Rudimentary or normal in size; erupted or impacted; may displace adjacent teeth.
+* **Types:** mesiodens, supplemental tooth, paramolar, distomolar.
+
+**Treatment:** surgical removal; orthodontic alignment if needed *(TOP p104)*.
+
+
+#### 5. Microdontia and Macrodontia
+
+*(TOP Reference, p106)*
+
+| Type | Microdontia: "Teeth smaller than normal." | Macrodontia: "Teeth larger than normal." |
+| :--- | :--- | :--- |
+| **True generalized** | All teeth smaller than normal | All teeth larger than normal |
+| **Relative generalized** | Normal or slightly smaller teeth in jaws somewhat **larger** than normal | Normal or slightly larger teeth in **smaller** jaws |
+| **Single tooth** | Rather common: **maxillary lateral incisor** and **third molar** | Occasional, of unknown etiology |
+| **Treatment** | No specific treatment | No specific treatment |
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** in relative microdontia, what is abnormal? The **jaw** is too large *(TOP p106)*.
+* **Catch question:** too little dental lamina gives? **Hypodontia**; overactive lamina gives **hyperdontia** *(TOP p104)*.
+
+
+#### 7. Must-Draw Diagram: Number and Size
+
+Draw an upper arch marking a mesiodens, paramolar and distomolar, and three pairs of jaws for true, relative and single-tooth microdontia. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hypodontia versus Hyperdontia (TOP p104)
+
+| Feature | Hypodontia | Hyperdontia |
+| --- | --- | --- |
+| Number | Teeth missing | Extra teeth |
+| Inheritance | Autosomal dominant, incomplete penetrance | Recessive, autosomal or sex linked |
+| Dental lamina | Absent | Stays active too long |
+| Syndrome | Hereditary ectodermal dysplasia | Cleidocranial dysplasia, Gardner |
+| Treatment | Close the space or prosthesis | Surgical removal, alignment |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Upper arch with mesiodens, paramolar and distomolar, and the three types of microdontia.
+
+
+### High-Yield Viva Voce Pearls
+- In which dentition are developmental disturbances commoner? (Answer: Permanent [TOP p104].)
+- Their most frequent cause? (Answer: Heredity [TOP p104].)
+- Define hypodontia. (Answer: The developmental absence of multiple teeth usually in association with systemic manifestations [TOP p104].)
+- Inheritance of hypodontia? (Answer: Autosomal dominant with incomplete penetrance [TOP p104].)
+- Syndrome linked with hypodontia? (Answer: Hereditary ectodermal dysplasia [TOP p104].)
+- Treatment of hypodontia? (Answer: Orthodontic space closure or a prosthesis, caries control, crown recontouring [TOP p104].)
+- Define hyperdontia. (Answer: An excess number of teeth when compared to the normal dental formula [TOP p104].)
+- Name its types. (Answer: Mesiodens, supplemental tooth, paramolar, distomolar [TOP p104].)
+- Conditions linked with hyperdontia? (Answer: Cleft lip and palate, cleidocranial dysplasia, Gardner syndrome [TOP p104].)
+- How does the dental lamina cause extra teeth? (Answer: Continued activity after the normal number of buds has formed [TOP p104].)
+- Classify microdontia. (Answer: True generalized, relative generalized, single tooth [TOP p106].)
+- Teeth most often affected by single-tooth microdontia? (Answer: Maxillary lateral incisor and third molar [TOP p106].)
+- What is relative generalized macrodontia? (Answer: Normal or slightly larger teeth in smaller jaws [TOP p106].)
+
+
+---
+
+<a id='dent_ch17_shape'></a>
+## Developmental Disturbances: Shape of Teeth
+**Category:** Developing Dentition | **Standard:** Long Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Gemination: one bud divides; bifid crown, one root canal, normal tooth count (TOP Reference, p106).
+- Fusion: two buds unite; dentin is confluent, separate roots or canals (TOP p106).
+- Concrescence: roots joined by cementum only, after root formation (TOP p107).
+- Dens evaginatus: tubercle with a pulp horn, on posterior occlusal surfaces (TOP p107).
+- Talon cusp: extends at least half way from the cementoenamel junction to the incisal edge (TOP p107).
+- Taurodontism: Hertwig's root sheath error; long body, short roots (TOP p109).
+- Dilaceration: bend from an injury to the tooth germ (TOP p109).
+
+> [!TIP]
+> **Clinical Pearl:** Count the teeth with the double tooth taken as one: a normal count points to gemination (Levitas, TOP p106). A count one short points to fusion (Extra).
+
+> [!NOTE]
+> **Layman's Intuition — Loaves in the Oven:**
+> One loaf that splits is gemination, two that bake into each other are fusion, two glued afterwards are concrescence.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the developmental disturbances in the shape of teeth.
+* **Short Notes (5 Marks each):** (a) Difference between fusion and concrescence; (b) Gemination; (c) Etiology of talon cusp; (d) Clinical features of taurodontism; (e) Treatment of dilaceration (*all TOP self-assessment, p112*).
+* **Brief Answers (2 Marks each):** (1) Dens evaginatus; (2) Taurodont tooth; (3) Treatment of talon cusp.
+
+
+#### 2. Definitions
+
+*(TOP Reference, p106-109)*
+
+* **Gemination:** "Gemination can be defined as counting the bifid crown as one tooth, the normal no. of teeth are present and the anomalous tooth has probably only one root canal. (Levitas 1965)"
+* **Fusion:** "Fusion can be defined as an incomplete attempt of two tooth buds to fuse into one."
+* **Concrescence:** "A form of fusion which occurs after root formation, has been completed."
+* **Dens evaginatus:** "A tubercle or protuberance from the involved surface of the affected tooth."
+* **Talon cusp:** "The talons cusp is an uncommon dental anomaly referring to an accessory cusp like structure projecting from the cingulum area or cementoenamel junction of the maxillary or mandibular anterior teeth."
+* **Taurodontism:** "Taurodontism is the enlargement of the body and pulp chamber of a multirooted tooth with apical displacement of the pulpal floor and bifurcation of the roots. Neville 1994."
+* **Dilaceration:** "Abnormal angulation or bend in the root or less frequently the crown of a tooth."
+
+
+#### 3. Joined Teeth
+
+| Anomaly | Etiology | Clinical features | Treatment |
+| :--- | :--- | :--- | :--- |
+| **Gemination** *(p106)* | A single bud divides: bifid crown, common root and canal | Normal number of teeth may be present; two crowns, one canal | Close monitoring |
+| **Fusion** *(p106)* | Two normally separate buds *(printed "reported")* unite with confluence of dentin; physical force or pressure is thought to bring them into contact | Two crowns joined by enamel or dentin; two separate roots or canals; complete or incomplete | Surgical division and selected shaping of the crown have been tried |
+| **Concrescence** *(p107)* | Trauma or crowding with resorption of interdental bone; the roots touch and cementum joins them | Radiograph: roots fused by **cementum**, crowns separate | None unless it interferes with eruption; then consider surgical removal |
+
+*(TOP Reference, p106-107)*
+
+
+#### 4. Extra Cusps
+
+**Dens evaginatus** *(TOP Reference, p107)*
+
+* **Etiology:** part of the **inner enamel epithelium** proliferates and evaginates into the **stellate reticulum**, creating a tubercle of enamel and dentin with a **horn of pulp**.
+* **Features:** pronounced elevation on the **occlusal** surface of posterior teeth: a drop, or a pointed or cylindrical cone. In anterior teeth, a conical extension of the **cingulum**.
+* **Treatment:** remove the enamel of the tubercle and place **calcium hydroxide** to stimulate reparative dentin. If the pulp is involved, endodontic treatment. *(TOP prints "dens invaginatus" in this line; evaginatus is meant.)*
+
+**Talon cusp** *(TOP p107)*
+
+* **Etiology:** arises in **morphodifferentiation**; may be an outward folding of inner enamel epithelial cells with transient focal hyperplasia of the peripheral cells of the **dental papilla**.
+* **Features:** extra cusp projecting from the **palatal** surface of a primary or permanent anterior tooth, extending at least **half** the distance from the cementoenamel junction to the incisal edge; sharp and spike-like, or rounded and smooth.
+* **Treatment:** if it interferes with occlusion, remove by **periodic grinding**; seal deep fissures between cusp and tooth with pit and fissure sealant.
+
+
+#### 5. Taurodontism and Dilaceration
+
+**Taurodontism** *(TOP Reference, p109)*
+
+* **Etiology:** genetic or hereditary; error in the function of **Hertwig's epithelial root sheath**. The sheath begins to form from the cervical ring, which tends to limit the pulpal mesenchyme by an apical diaphragm.
+* **Features:** **third molars** most affected; unilateral or bilateral, one tooth or several molars. Long body, short roots; pulp chamber elongated apico-occlusally with **no constriction** at the cervix.
+* **Treatment:** no special therapy.
+
+**Dilaceration** *(TOP p109)*
+
+* **Etiology:** an **injury** displaces the calcified part of the germ and the rest forms at an angle; or secondary to an adjacent cyst, tumor or odontogenic hamartoma.
+* **Features:** most often **permanent maxillary incisors**, then mandibular anteriors; the bend may be anywhere along the tooth.
+* **Treatment:** grossly deformed teeth require surgical removal.
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** what joins the teeth in fusion and in concrescence? **Enamel or dentin** against **cementum only** *(TOP p106-107)*.
+* **Catch question:** why not simply grind off a dens evaginatus? It holds a **pulp horn** *(TOP p107)*.
+* **Catch question:** which structure fails in taurodontism? **Hertwig's root sheath** *(TOP p109)*.
+
+
+#### 7. Must-Draw Diagram: Shape Anomalies
+
+Draw gemination, fusion and concrescence side by side with their pulps, then a talon cusp, a taurodont molar and a dilacerated root. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Gemination versus Fusion versus Concrescence (TOP p106-107)
+
+| Feature | Gemination | Fusion | Concrescence |
+| --- | --- | --- | --- |
+| Tooth buds | One, divides | Two, unite | Two, complete teeth |
+| Joined by | Common root | Enamel or dentin | Cementum |
+| Root canal | One | Separate | Separate |
+| Crowns | Bifid | Joined | Separate |
+| Treatment | Close monitoring | Division and shaping tried | None unless eruption is blocked |
+
+
+##### Dens Evaginatus versus Talon Cusp (TOP p107)
+
+| Feature | Dens evaginatus | Talon cusp |
+| --- | --- | --- |
+| Usual site | Occlusal surface of posterior teeth | Palatal surface of anterior teeth |
+| Shape | Drop, pointed or cylindrical cone | Spike-like, or rounded |
+| Treatment | Remove tubercle, calcium hydroxide | Periodic grinding, seal fissures |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Gemination, fusion and concrescence with their pulps, and outlines of talon cusp, taurodontism and dilaceration.
+
+
+### High-Yield Viva Voce Pearls
+- What is gemination? (Answer: Division of a single tooth bud giving a bifid crown with a common root and canal [TOP p106].)
+- Who gave the counting definition? (Answer: Levitas, 1965 [TOP p106].)
+- Define fusion. (Answer: An incomplete attempt of two tooth buds to fuse into one [TOP p106].)
+- Define concrescence. (Answer: A form of fusion which occurs after root formation has been completed [TOP p107].)
+- What tissue joins teeth in concrescence? (Answer: Cementum [TOP p107].)
+- When is concrescence treated? (Answer: When it interferes with eruption [TOP p107].)
+- What does a dens evaginatus contain? (Answer: Enamel, dentin and a horn of pulp [TOP p107].)
+- Dressing placed after removing its enamel? (Answer: Calcium hydroxide [TOP p107].)
+- Where does a talon cusp arise? (Answer: Cingulum area or cementoenamel junction of an anterior tooth [TOP p107].)
+- In which stage does it form? (Answer: Morphodifferentiation [TOP p107].)
+- Define taurodontism. (Answer: Enlargement of the body and pulp chamber of a multirooted tooth with apical displacement of the pulpal floor and bifurcation of the roots [TOP p109].)
+- Teeth most affected by taurodontism? (Answer: Third molars [TOP p109].)
+- Cause of dilaceration? (Answer: Injury displacing the calcified part of the tooth germ, or an adjacent cyst, tumor or hamartoma [TOP p109].)
+- Teeth most often dilacerated? (Answer: Permanent maxillary incisors [TOP p109].)
+
+
+---
+
+<a id='dent_ch17_structure'></a>
+## Developmental Disturbances: Structure of Teeth
+**Category:** Developing Dentition | **Standard:** Long Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Amelogenesis imperfecta: hereditary alteration in the quantity and quality of enamel (TOP Reference, p109).
+- Its types: hypoplastic, hypomaturation, hypocalcified, and mixed with taurodontism (TOP p109-111).
+- Hypoplastic: thin enamel. Hypomaturation: soft, chipping enamel. Hypocalcified: enamel quickly lost (TOP p109-110).
+- Dentinogenesis imperfecta: blue to brown translucent teeth, obliterated pulps (TOP p111).
+- In dentinogenesis imperfecta the deciduous teeth are affected most severely (TOP p111).
+- Regional odontodysplasia: ghost teeth, localized, maxilla more than mandible (TOP p112).
+
+> [!TIP]
+> **Clinical Pearl:** In both imperfectas start prevention at eruption: the enamel is lost early and dentin wears fast (treatment advice from TOP p110-111; the reason for haste is Extra).
+
+> [!NOTE]
+> **Layman's Intuition — Paint and Plaster:**
+> In amelogenesis imperfecta the paint is faulty; in dentinogenesis imperfecta the plaster is, and good paint falls off it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Classify amelogenesis imperfecta. Describe its clinical features and management.
+* **Short Notes (5 Marks each):** (a) Difference between amelogenesis imperfecta and dentinogenesis imperfecta (*TOP self-assessment, p112*); (b) Dentinogenesis imperfecta; (c) Regional odontodysplasia.
+* **Brief Answers (2 Marks each):** (1) Ghost teeth (*TOP p112*); (2) Snow-capped teeth; (3) Frequency of dentinogenesis imperfecta type I.
+
+
+#### 2. Definitions
+
+*(TOP Reference, p109-112)*
+
+* **Amelogenesis imperfecta:** "Amelogenesis imperfecta is a group of hereditary disorder characterized by alteration of the quantity and quality of enamel in humans and is frequently associated with a significant dental disease as stated by Witkop and Sauk 1976."
+* **Dentinogenesis imperfecta:** "Dentinogenesis imperfecta is a hereditary developmental disturbance of the dentin that may be seen alone or in conjunction with the systemic hereditary disorder of the bone, osteogenesis imperfecta."
+* **Regional odontodysplasia (ghost teeth):** "Regional odontodysplasia is a localized disorder of the tissues of dental origin resulting in characteristically bizarre clinical and radiographic appearances."
+
+
+#### 3. Amelogenesis Imperfecta: Etiology and Classification
+
+**Etiology:** gene mutations in the enamel matrix cause hypoplasia, hypocalcification or hypomaturation; inheritance is autosomal dominant, autosomal recessive or X-linked *(TOP Reference, p109)*.
+
+| Type | Description | Inheritance |
+| :--- | :--- | :--- |
+| **IA** | Hypoplastic, pitted | Autosomal dominant |
+| **IB** | Hypoplastic, local | Autosomal dominant |
+| **IC** | Hypoplastic, local | Autosomal recessive |
+| **ID** | Hypoplastic, smooth | Dominant *(as printed)* |
+| **IE** | Hypoplastic | X-linked dominant |
+| **IF** | Hypoplastic, rough | Autosomal dominant |
+| **IG** | Enamel agenesis | Autosomal recessive |
+| **IIA** | Hypomaturation, pigmented | Autosomal recessive |
+| **IIB** | Hypomaturation | X-linked recessive |
+| **IIC** | Snow-capped teeth | X-linked |
+| **IID** | Snow-capped teeth | Autosomal dominant |
+| **IIIA** | No description printed | Autosomal dominant |
+| **IIIB** | No description printed | Autosomal recessive |
+| **IVA** | Hypomaturation-hypoplastic with taurodontism | Autosomal dominant |
+| **IVB** | Hypoplastic-hypomaturation with taurodontism | Autosomal dominant |
+
+*(TOP p109-111)*. **Extra:** Type III is the hypocalcified group, the only clinical form in the table without a type number.
+
+
+#### 4. Amelogenesis Imperfecta: Features and Treatment
+
+| Form | Defect | Appearance |
+| :--- | :--- | :--- |
+| **Hypoplastic** | Inadequate **deposition** of matrix; lacks normal thickness | Pitted, or horizontal or vertical ridges |
+| **Hypomaturation** | Normal matrix; defective **crystal** structure and mineralisation | Mottled, opaque white, brown or yellow; softer than normal; **chips** from the dentin |
+| **Hypocalcified** | Matrix laid down; **no significant mineralization** | Orange-yellow at eruption; rapidly lost, leaving **dentin cores** |
+| **Hypomaturation-hypoplastic with taurodontism** | Both defects | Mottled yellow-brown, thin; **taurodont molars**; other teeth may have enlarged pulp chambers |
+
+*(TOP Reference, p109-110)*
+
+**Treatment by problem** *(TOP p109-110)*
+
+| Problem | Treatment |
+| :--- | :--- |
+| **Poor esthetics** | Primary teeth: glass ionomer cement and composite veneer |
+| **Dentinal sensitivity** | Full coverage with **stainless steel crowns** |
+| **Dental caries** | Diet advice, fluoride therapy, glass ionomer and composite restorations, stainless steel crowns |
+| **Gingival inflammation** | Increased preventive oral health care |
+
+
+#### 5. Dentinogenesis Imperfecta
+
+| Type | Inheritance | Frequency |
+| :--- | :--- | :--- |
+| **I** | Autosomal dominant | 1 in 8 to 10,000 |
+| **II** | Autosomal dominant | 1 in 125,000 |
+| **III** | Autosomal dominant | 1 in 300,000 |
+| **IV** | Autosomal recessive | Unknown |
+
+*(TOP Reference, p111)*
+
+**Clinical features**
+
+* All teeth of both dentitions; **deciduous most severely**, then the permanent.
+* **Blue to brown**, often with a distinctive **translucence**.
+* Enamel frequently **separates** from the defective dentin.
+* Pulps usually **obliterated** by excess dentin; severe attrition is shown in the figure *(p108)*.
+
+**Treatment**
+
+* The entire dentition is at risk; root canals become thread-like.
+* **Overlay dentures** on teeth covered with fluoride-releasing glass ionomer cement.
+* Preventive measures at the earliest *(TOP p111)*.
+
+
+#### 6. Regional Odontodysplasia (Ghost Teeth)
+
+**Suggested etiology** *(TOP Reference, p112)*
+
+* Somatic mutation of the dental lamina in the area.
+* Activation of latent viruses.
+* Local circulatory disorders.
+* Drugs in pregnancy.
+* Neural disorders.
+* Rh incompatibility.
+* Failure of migration and differentiation of **neural crest cells**.
+
+**Clinical features** *(TOP p112)*
+
+* Yellow, yellowish-brown or brown teeth; rough surface.
+* Enamel of primary and permanent teeth reported **soft on probing**.
+* Permanent anterior teeth among those affected; **maxilla** more than mandible.
+* Where teeth fail to erupt: occlusal changes, drifting, over-eruption of adjacent or opposing teeth.
+
+TOP leaves the treatment column **blank**.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** normal matrix but no mineral? **Hypocalcified** type *(TOP p110)*.
+* **Catch question:** bone disease linked with dentinogenesis imperfecta? **Osteogenesis imperfecta** *(TOP p111)*.
+* **Catch question:** which dentition is worse in dentinogenesis imperfecta? **Deciduous** *(TOP p111)*.
+
+
+#### 8. Must-Draw Diagram: Structure Anomalies
+
+Draw five tooth sections: normal, hypoplastic, hypomaturation, hypocalcified and dentinogenesis imperfecta, showing enamel thickness and pulp. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Amelogenesis versus Dentinogenesis Imperfecta (TOP p109-111)
+
+| Feature | Amelogenesis imperfecta | Dentinogenesis imperfecta |
+| --- | --- | --- |
+| Tissue | Enamel | Dentin |
+| Inheritance | Autosomal dominant, recessive or X-linked | Autosomal dominant; type IV recessive |
+| Color | White, yellow, brown or orange-yellow | Blue to brown, translucent |
+| Enamel loss | Enamel itself thin, soft or uncalcified | Separates from defective dentin |
+| Pulp | Enlarged in some teeth of type IV | Obliterated |
+| Systemic link | None given | Osteogenesis imperfecta |
+
+
+##### Forms of Amelogenesis Imperfecta (TOP p109-110)
+
+| Feature | Hypoplastic | Hypomaturation | Hypocalcified |
+| --- | --- | --- | --- |
+| Matrix | Too little | Normal | Normal |
+| Mineral | Not described | Defective crystals | Not significant |
+| Clinical | Thin, pitted, ridged | Mottled, soft, chips | Orange-yellow, rapidly lost |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Tooth sections: normal, three forms of amelogenesis imperfecta, and dentinogenesis imperfecta with an obliterated pulp.
+
+
+### High-Yield Viva Voce Pearls
+- Define amelogenesis imperfecta. (Answer: A group of hereditary disorders characterized by alteration of the quantity and quality of enamel [TOP p109].)
+- Who is cited for this definition? (Answer: Witkop and Sauk, 1976 [TOP p109].)
+- What are the three basic enamel defects? (Answer: Hypoplasia, hypocalcification, hypomaturation [TOP p109].)
+- Feature of the hypoplastic form? (Answer: Enamel lacks normal thickness; pitted or ridged [TOP p109].)
+- Feature of hypomaturation? (Answer: Mottled, soft enamel that chips from the dentin [TOP p110].)
+- Feature of the hypocalcified form? (Answer: Orange-yellow enamel rapidly lost, leaving dentin cores [TOP p110].)
+- Which types are snow-capped teeth? (Answer: IIC and IID [TOP p110].)
+- Which type has taurodontism? (Answer: Type IV [TOP p110-111].)
+- How is dentinal sensitivity treated? (Answer: Full coverage with stainless steel crowns [TOP p109].)
+- Define dentinogenesis imperfecta. (Answer: A hereditary developmental disturbance of the dentin, seen alone or with osteogenesis imperfecta [TOP p111].)
+- Frequency of type I? (Answer: 1 in 8 to 10,000 [TOP p111].)
+- Color of the teeth? (Answer: Blue to brown, often translucent [TOP p111].)
+- What happens to the pulp? (Answer: Usually obliterated by excess dentin [TOP p111].)
+- What are ghost teeth? (Answer: Teeth of regional odontodysplasia, a localized disorder with bizarre clinical and radiographic appearances [TOP p112].)
+- Which jaw is mainly involved? (Answer: Maxilla [TOP p112].)
 
 
 ---
@@ -43278,6 +44012,25 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 | **Ugly duckling** | Broadbent 1937; 8 to 11 years; canines; do not treat | TPD p168 |
 | **Sequence** | Upper 6-1-2-4-5-3-7-8; lower 6-1-2-3-4-5-7-8 | TPD p169 |
 | **Andrews** | 120 patients; relation, tip, inclination, no rotation, tight contacts, Spee 1.5 mm | TPD p169-171 |
+
+
+#### 46. Master Matrix: Morphology of Primary Dentition (Chapter 17)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Upper A** | Wider mesiodistally than tall | TPD p175 |
+| **Upper C, lower C** | Longer edge mesial above, distal below | TPD p176-177 |
+| **Lower B** | Edge slopes distally; root apex bends distally | TPD p177 |
+| **Upper D** | Triangular; mesiolingual cusp largest | TPD p177-178 |
+| **Upper E, lower E** | Like the first permanent molars; roots more divergent | TPD p178-179 |
+| **Lower D** | Rhomboid; heavy transverse ridge | TPD p178 |
+| **Hypodontia, hyperdontia** | Ectodermal dysplasia; cleidocranial dysplasia, Gardner, cleft | TOP p104 |
+| **Gemination, fusion, concrescence** | One bud; two buds with dentin; cementum only | TOP p106-107 |
+| **Talon cusp** | At least half way from the cementoenamel junction to the edge | TOP p107 |
+| **Taurodontism** | Hertwig's root sheath; third molars | TOP p109 |
+| **Amelogenesis imperfecta** | Hypoplastic, hypomaturation, hypocalcified, with taurodontism | TOP p109-111 |
+| **Dentinogenesis imperfecta** | Type I 1 in 8 to 10,000; pulps obliterated | TOP p111 |
+| **Ghost teeth** | Regional odontodysplasia; maxilla | TOP p112 |
 
 
 ### High-Yield Viva Voce Pearls
