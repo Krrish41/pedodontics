@@ -2259,6 +2259,7 @@ Anemia is printed as "monocytic normochromic"; **normocytic** is the probable re
                 "content": """**General** *(TPD Reference, p846)*: frequent bleeding; **hemarthroses** with pain, stiffness and limited motion; debilitating arthritis; pseudotumors (hemorrhagic pseudocysts).
 
 **Oral** *(TOP Reference, p566)*
+
 1. Hemorrhage from many sites; gingival hemorrhage prolonged and massive.
 2. **Mouth lacerations**, a common cause of bleeding in children *(also TPD p846)*.
 3. **Mandibular pseudotumor:** tooth displacement, enlarged bone, delicate trabeculae, radiolucent areas.
@@ -2583,6 +2584,7 @@ Treatment: "fluconomide" ointment 0.5% (as printed; probably fluocinonide, extra
 
 ### Disinfectants for Inanimate Objects *(TPD p847; TOP p578)*
 Printed as "innate objects". Remove dried blood first; **never use chemicals for needles and syringes** *(TOP)*.
+
 * Calcium hypochlorite; **0.2% sodium hypochlorite**; 6% hydrogen peroxide for more than 30 minutes; 2% glutaraldehyde with 6% hydrogen peroxide; sodium dichloroisocyanurate (printed dichloroisocyanate).
 * **10 minutes at room temperature:** 10% household bleach, 50% ethanol, 3% hydrogen peroxide *(both)*; 35% isopropanol, 0.5% paraformaldehyde *(TOP)*.
 * **Living tissue** *(TOP)*: povidone (iodine), "2% propranol" (as printed), ethanol.

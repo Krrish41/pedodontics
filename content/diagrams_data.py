@@ -6769,8 +6769,200 @@ def _svg_ch71_lifeline():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch72_options():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="PROSTHODONTIC OPTIONS FOR A CHILD (TPD p870; TOP p605-606)")]
+    p.append(_box(230, 46, 360, 40, "#fde68a", [("DAMAGED OR MISSING TOOTH", "#ffffff", True)], 16.5))
+    p.append(_arrow(410, 88, 410, 108, "#fde68a"))
+    p.append(_box(130, 110, 560, 60, "#34d399", [("FIRST CHOICE: RESIN BONDING, LAMINATE VENEER", "#ffffff", True), ("not satisfactory, or tooth missing: go on", "#e2e8f0", False)], 16))
+    cols = (("A. FIXED", "#38bdf8", ["single crowns", "partial dentures", "post and core", "implant"]), ("B. REMOVABLE", "#a78bfa", ["overdenture", "partial denture", "implant retained"]), ("C. MAXILLOFACIAL", "#fb923c", ["obturators", "rehabilitation", "prosthesis"]), ("D. SPECIAL", "#f43f5e", ["special case", "considerations"]))
+    for i, (t, c, rows) in enumerate(cols):
+        x = 20 + i * 197
+        p.append(_arrow(x + 94, 172, x + 94, 194, c) + _panel(x, 196, 189, 136, t, c) + _lines(x + 94, 246, rows, 16, 22, "#e2e8f0", "middle"))
+    p.append(_panel(20, 344, 780, 132, "EIGHT THINGS TO PLAN FOR", "#fbbf24"))
+    p.append(_lines(44, 396, ["1. growth", "2. mastication"], 16, 26, "#ffffff") + _lines(214, 396, ["3. speech", "4. interarch distance"], 16, 26, "#ffffff") + _lines(410, 396, ["5. space management", "6. neuromuscular skill"], 16, 26, "#ffffff") + _lines(616, 396, ["7. patient education", "8. parent attitude"], 16, 26, "#ffffff"))
+    p.append(_lines(410, 458, ["Fixed work often from 12-14 years: erupted, roots complete, pulp safe"], 16, 20, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch72_crowns():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="CROWN PREPARATIONS AND POST SPACE (TPD p871-873)")]
+    for x, t, c, d, rows in ((20, "ALL-CERAMIC", "#38bdf8", 13, ["shoulder 0.8 mm", "axial 0.8 mm", "lingual 1.0 mm", "incisal 1.5-2.0 mm"]), (286, "METAL CERAMIC", "#fbbf24", 18, ["labial 1.2 mm, planar", "chamfer 1 mm", "lingual line up to 0.5 mm", "lingual 1.0, incisal 2.0 mm"])):
+        cx = x + 126
+        p.append(_panel(x, 48, 254, 416, t, c))
+        p.append(f'<path d="M{cx - 44} 232 L{cx - 30} 334 Q{cx} 352 {cx + 30} 334 L{cx + 44} 232 Z" fill="#d6a76c"/><path d="M{cx - 44} 232 Q{cx - 58} 150 {cx - 36} 96 H{cx + 24} Q{cx + 40} 150 {cx + 44} 232 Z" fill="{c}" fill-opacity=".45" stroke="{c}" stroke-width="2" stroke-dasharray="5,4"/>')
+        if d == 13:
+            p.append(f'<path d="M{cx - 44} 232 H{cx - 32} L{cx - 34} 170 L{cx - 20} 118 H{cx + 8} Q{cx + 14} 170 {cx + 32} 200 V232 H{cx + 44} V236 H{cx - 44} Z" fill="#fde9c8" stroke="#92400e" stroke-width="1.8"/>')
+        else:
+            p.append(f'<path d="M{cx - 44} 232 Q{cx - 28} 230 {cx - 28} 214 L{cx - 32} 172 L{cx - 14} 122 H{cx + 6} Q{cx + 12} 170 {cx + 34} 200 Q{cx + 36} 228 {cx + 44} 232 V236 H{cx - 44} Z" fill="#fde9c8" stroke="#92400e" stroke-width="1.8"/>')
+        p.append(f'<path d="M{cx - 92} 240 H{cx - 46} M{cx + 46} 240 H{cx + 92}" stroke="#fb7185" stroke-width="6"/>')
+        p.append(_lines(x + 14, 128, ["labial"], 15, 18, "#ffffff") + _lines(x + 240, 128, ["lingual"], 15, 18, "#ffffff", "end") + _lines(x + 240, 264, ["gingiva"], 15, 18, "#fecdd3", "end"))
+        p.append(_lines(cx, 378, rows, 15.5, 23, "#e2e8f0", "middle"))
+    x, cx = 552, 660
+    p.append(_panel(552, 48, 248, 416, "POST AND CORE", "#34d399"))
+    p.append(f'<path d="M{cx - 40} 178 L{cx - 22} 344 Q{cx} 362 {cx + 22} 344 L{cx + 40} 178 Z" fill="#d6a76c"/><path d="M{cx - 42} 178 Q{cx - 50} 120 {cx - 32} 88 H{cx + 32} Q{cx + 50} 120 {cx + 42} 178 Z" fill="#e0f2fe" stroke="#38bdf8" stroke-width="2"/><path d="M{cx - 28} 178 L{cx - 20} 108 H{cx + 20} L{cx + 28} 178 Z" fill="#a78bfa"/><path d="M{cx - 7} 124 H{cx + 7} L{cx + 5} 300 H{cx - 5} Z" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/><path d="M{cx - 5} 302 H{cx + 5} L{cx + 3} 348 H{cx - 3} Z" fill="#f43f5e"/>')
+    p.append(f'<path d="M{cx + 42} 104 L728 104 M{cx + 20} 148 L728 148 M{cx + 6} 226 L728 226 M{cx + 4} 326 L712 326" stroke="#e2e8f0" stroke-width="1.4" stroke-dasharray="4,3"/>')
+    p.append(_lines(732, 109, ["crown"], 15, 18, "#bae6fd") + _lines(732, 153, ["core"], 15, 18, "#ddd6fe") + _lines(732, 231, ["post"], 15, 18, "#e2e8f0") + _lines(716, 322, ["apical seal", "3-6 mm"], 15, 18, "#fecdd3"))
+    p.append(_lines(676, 390, ["remove up to 2/3rd filling", "front: glass fiber", "back: metal"], 15.5, 23, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch72_fpd():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="CONVENTIONAL AND RESIN BONDED BRIDGE (TPD p873-875)")]
+    p.append(_panel(20, 48, 384, 386, "THREE UNIT BRIDGE", "#38bdf8"))
+    p.append('<rect x="36" y="222" width="352" height="96" rx="10" fill="#fb7185" fill-opacity=".45"/>')
+    for x in (100, 324):
+        p.append(f'<path d="M{x - 32} 216 L{x - 18} 304 Q{x} 316 {x + 18} 304 L{x + 32} 216 Z" fill="#d6a76c"/><rect x="{x - 42}" y="132" width="84" height="88" rx="18" fill="#38bdf8" stroke="#ffffff" stroke-width="2"/>')
+    p.append('<rect x="164" y="132" width="96" height="84" rx="18" fill="#fde68a" stroke="#ffffff" stroke-width="2"/><rect x="138" y="158" width="30" height="26" fill="#f97316"/><rect x="256" y="158" width="30" height="26" fill="#f97316"/><path d="M152 158 L190 114 M271 158 L234 114" stroke="#fdba74" stroke-width="1.6"/>')
+    p.append(_lines(100, 180, ["retainer"], 15.5, 18, "#0b1329", "middle") + _lines(324, 180, ["retainer"], 15.5, 18, "#0b1329", "middle") + _lines(212, 180, ["pontic"], 15.5, 18, "#451a03", "middle") + _lines(212, 108, ["connectors"], 15.5, 18, "#fdba74", "middle"))
+    p.append(_lines(212, 346, ["full crown preparation", "not for high pulp horns", "not for long span or bone loss"], 16, 25, "#e2e8f0", "middle"))
+    p.append(_panel(416, 48, 384, 386, "RESIN BONDED, LINGUAL VIEW", "#34d399"))
+    p.append('<rect x="432" y="222" width="352" height="96" rx="10" fill="#fb7185" fill-opacity=".45"/>')
+    for x in (496, 720):
+        p.append(f'<path d="M{x - 40} 224 Q{x - 52} 160 {x - 40} 124 H{x + 40} Q{x + 52} 160 {x + 40} 224 L{x + 18} 304 Q{x} 316 {x - 18} 304 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.8"/>')
+    p.append('<path d="M470 156 H746 V204 H470 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="2"/><path d="M572 224 Q560 160 574 128 H642 Q656 160 644 224 Z" fill="#fde68a" stroke="#ffffff" stroke-width="2"/>')
+    p.append("".join(f'<circle cx="{x}" cy="{y}" r="4.5" fill="#0b1329"/>' for x in (486, 510, 534, 682, 706, 730) for y in (170, 190)))
+    p.append(_lines(608, 182, ["pontic"], 15.5, 18, "#451a03", "middle") + _lines(496, 108, ["wing"], 15.5, 18, "#e2e8f0", "middle") + _lines(720, 108, ["wing"], 15.5, 18, "#e2e8f0", "middle") + '<path d="M496 112 V158 M720 112 V158" stroke="#e2e8f0" stroke-width="1.4" stroke-dasharray="4,3"/>')
+    p.append(_lines(608, 346, ["Rochette 1973: one missing incisor", "minimal preparation, no injection", "fails by debonding"], 16, 25, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch72_rpd():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="ACRYLIC PARTIAL DENTURE AND BRAUER'S CLASSES (TPD p876; TOP p609)")]
+    p.append(_panel(20, 48, 380, 416, "PARTS (UPPER ARCH)", "#38bdf8"))
+    p.append('<path d="M96 360 V210 Q104 96 206 92 Q308 96 316 210 V360 Q206 330 96 360 Z" fill="#fda4af" fill-opacity=".5"/><path d="M122 318 V214 Q128 126 206 122 Q284 126 290 214 V318 Q206 262 122 318 Z" fill="#fb7185" stroke="#ffffff" stroke-width="2"/>')
+    teeth = ((186, 104, 34, 20), (226, 104, 34, 20), (150, 120, 26, 22), (262, 120, 26, 22), (124, 152, 24, 26), (288, 152, 24, 26), (112, 194, 30, 36), (300, 194, 30, 36), (108, 240, 34, 42), (304, 240, 34, 42), (106, 296, 40, 50), (306, 296, 40, 50))
+    for i, (x, y, w, h) in enumerate(teeth):
+        c = "#fde68a" if i in (6, 8, 7, 9) else "#ffffff"
+        p.append(f'<rect x="{x - w / 2}" y="{y - h / 2}" width="{w}" height="{h}" rx="7" fill="{c}" stroke="#64748b" stroke-width="1.5"/>')
+    p.append('<path d="M128 262 Q96 262 84 296 Q84 320 100 324 M284 262 Q316 262 328 296 Q328 320 312 324" fill="none" stroke="#cbd5e1" stroke-width="4"/><rect x="100" y="270" width="20" height="12" rx="4" fill="#f97316"/><rect x="292" y="270" width="20" height="12" rx="4" fill="#f97316"/><path d="M312 276 L346 254 M328 300 L346 312" stroke="#e2e8f0" stroke-width="1.4" stroke-dasharray="4,3"/>')
+    p.append(_lines(206, 208, ["acrylic", "base"], 16, 20, "#ffffff", "middle") + _lines(348, 252, ["rest"], 15, 18, "#fdba74") + _lines(348, 318, ["clasp"], 15, 18, "#e2e8f0") + _lines(324, 196, ["artificial", "teeth"], 15, 18, "#fde68a"))
+    p.append(_lines(210, 388, ["base: stability; clasp: retention", "rest on first permanent molar", "stops it from tipping mesially"], 16, 24, "#e2e8f0", "middle"))
+    p.append(_panel(412, 48, 388, 416, "BRAUER, 1964 (RED = MISSING)", "#fbbf24"))
+    rows = (("1", 1, "R"), ("2", 0, "R"), ("3", 1, "RL"), ("4", 0, "RL"), ("5", 1, "RLA"), ("6", 0, "RLA"), ("7", 1, "A"), ("8", 1, "RLA"))
+    for i, (n, up, z) in enumerate(rows):
+        cx, y = 464 + (i % 4) * 94, 96 + (i // 4) * 150
+        s = 1 if up else -1
+        oy = y + 10 if up else y + 80
+        r, l = (cx - 30, cx + 30)
+        def col(k): return "#f43f5e" if k in z else "#e2e8f0"
+        p.append(f'<path d="M{r} {oy + s * 34} V{oy + s * 72}" stroke="{col("R")}" stroke-width="13"/><path d="M{l} {oy + s * 34} V{oy + s * 72}" stroke="{col("L")}" stroke-width="13"/><path d="M{r} {oy + s * 30} Q{cx} {oy - s * 24} {l} {oy + s * 30}" stroke="{col("A")}" stroke-width="13" fill="none"/>')
+        p.append(_lines(cx, y + 54, [n], 20, 22, "#fde68a", "middle") + _lines(cx, y + 112, ["complete" if n == "8" else ("either jaw" if n == "7" else ("maxillary" if up else "mandibular"))], 15, 18, "#ffffff", "middle"))
+    p.append(_lines(606, 390, ["1-2 one side; 3-4 both sides", "5-6 front and back; 7 front only", "8 complete primary denture"], 16, 24, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch72_steps():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="COMPLETE DENTURE FOR A CHILD: TEN STEPS (TOP p606-608)")]
+    steps = (("1. TRAY", "practice at home"), ("2. MATERIAL", "alginate or silicone"), ("3. IMPRESSION", "lower, then upper"), ("4. PRIMARY CAST", "special tray"), ("5. SECONDARY", "ZOE or silicone"), ("6. RIMS", "soft wax if needed"), ("7. MOUNT", "hinge or Dentatus"), ("8. TEETH", "zero degree, flat"), ("9. SETTING", "according to age"), ("10. DELIVERY", "24 hour recall"))
+    for i, (a, b) in enumerate(steps):
+        x, y = 20 + (i % 5) * 158, 48 + (i // 5) * 86
+        p.append(_box(x, y, 148, 66, "#38bdf8" if i < 5 else "#a78bfa", [(a, "#ffffff", True), (b, "#e2e8f0", False)], 15))
+    p.append(_panel(20, 222, 300, 176, "TRAYS FOR A TINY JAW", "#fbbf24"))
+    p.append('<circle cx="92" cy="298" r="30" fill="#bae6fd" stroke="#94a3b8" stroke-width="5"/><path d="M92 330 V366" stroke="#94a3b8" stroke-width="7"/><path d="M206 350 V300 Q210 264 240 262 Q270 264 274 300 V350" fill="none" stroke="#cbd5e1" stroke-width="6"/>')
+    p.append(_lines(134, 296, ["mirror", "head:", "upper"], 15, 19, "#ffffff") + _lines(240, 384, ["1.6 mm wire: lower"], 15, 18, "#ffffff", "middle"))
+    p.append(_panel(332, 222, 468, 176, "RECALL AND CARE", "#34d399"))
+    p.append(_lines(566, 274, ["2-3 years old: every 6 months", "about 5 years old: after 3 months", "not worn during sleep", "relieve over erupting teeth, then reline"], 16, 28, "#e2e8f0", "middle"))
+    ages = (("2-5 y", "all primary"), ("6-7 y", "first molars"), ("7-8 y", "incisors"), ("9-10 y", "ugly duckling"), ("12-13 y", "all permanent"))
+    for i, (a, b) in enumerate(ages):
+        p.append(_box(20 + i * 158, 412, 148, 62, "#f43f5e", [(a, "#fde68a", True), (b, "#ffffff", False)], 15.5))
+    p.append(_lines(410, 502, ["Set the teeth to match the age of the child; primate spaces up to 8 years"], 16, 20, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch72_ed():
+    p = [_SVG_OPEN.format(w=820, h=510), _TITLE.format(x=410, t="ECTODERMAL DYSPLASIA: FACE, TEETH AND DENTURE CARE (TPD p877-879)")]
+    p.append(_panel(20, 48, 440, 328, "FACE", "#f43f5e"))
+    p.append('<path d="M150 170 Q146 92 240 84 Q334 92 330 170 Q336 250 304 306 Q240 366 176 306 Q144 250 150 170 Z" fill="#fcd5b5" stroke="#b45309" stroke-width="2"/><path d="M170 120 Q166 98 178 88 M196 100 Q194 82 206 74 M222 90 Q222 82 230 80 M256 90 Q262 81 272 81 M288 104 Q296 86 306 88 M310 126 Q322 110 328 112" stroke="#a16207" stroke-width="2" fill="none"/>')
+    p.append('<path d="M178 148 Q206 130 232 148 M248 148 Q274 130 302 148" stroke="#d97706" stroke-width="3" fill="none"/><ellipse cx="204" cy="186" rx="19" ry="10" fill="#ffffff" stroke="#78350f" stroke-width="2"/><ellipse cx="276" cy="186" rx="19" ry="10" fill="#ffffff" stroke="#78350f" stroke-width="2"/><circle cx="204" cy="186" r="7" fill="#78350f"/><circle cx="276" cy="186" r="7" fill="#78350f"/><path d="M226 178 Q236 206 224 232 Q240 246 256 232 Q244 206 254 178" fill="none" stroke="#b45309" stroke-width="3"/><path d="M202 282 Q222 258 240 268 Q258 258 278 282 Q240 276 202 282 Z M202 282 Q240 318 278 282 Q240 288 202 282 Z" fill="#fb7185" stroke="#9f1239" stroke-width="1.5"/>')
+    p.append('<path d="M130 96 L172 104 M130 148 L180 146 M130 222 L228 212 M344 118 L262 118 M344 290 L280 284 M344 200 L322 214" stroke="#e2e8f0" stroke-width="1.4" stroke-dasharray="4,3"/>')
+    p.append(_lines(126, 94, ["sparse,", "fine hair"], 15, 18, "#ffffff", "end") + _lines(126, 148, ["ridge", "above eye"], 15, 18, "#ffffff", "end") + _lines(126, 220, ["saddle", "nose"], 15, 18, "#ffffff", "end") + _lines(348, 116, ["frontal", "bossing"], 15, 18, "#ffffff") + _lines(348, 198, ["dry skin,", "few sweat", "glands"], 15, 18, "#ffffff") + _lines(348, 290, ["everted,", "thick lips"], 15, 18, "#ffffff"))
+    p.append(_panel(472, 48, 328, 156, "TEETH", "#fbbf24"))
+    p.append('<path d="M496 100 H776" stroke="#fb7185" stroke-width="12"/><path d="M534 106 H562 L548 152 Z M592 106 H620 L606 152 Z M676 106 H732 V136 Q704 146 676 136 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>')
+    p.append(_lines(578, 180, ["peg-shaped"], 15.5, 18, "#ffffff", "middle") + _lines(704, 170, ["second molar:", "taurodont"], 15.5, 19, "#ffffff", "middle"))
+    p.append(_panel(472, 214, 328, 162, "LOWER DENTURE", "#38bdf8"))
+    p.append('<path d="M504 350 Q506 266 574 262 Q642 266 644 350 H610 Q608 300 574 296 Q540 300 538 350 Z" fill="#fb7185" stroke="#ffffff" stroke-width="1.8"/><path d="M574 258 L568 272 L580 284 L572 300" stroke="#0b1329" stroke-width="3.5" fill="none"/>')
+    p.append(_lines(654, 274, ["breaks at the", "midline: make", "acrylic thick", "there"], 15.5, 21, "#ffffff"))
+    p.append('<path d="M40 420 H780" stroke="#34d399" stroke-width="5"/>')
+    for x, a, b in ((110, "EVERY YEAR", "examine the fit"), (300, "2-4 YEARS", "reline"), (490, "4-6 YEARS", "replace"), (690, "GROWTH OVER", "lasts about 10 years")):
+        p.append(f'<circle cx="{x}" cy="420" r="9" fill="#fde68a"/>' + _lines(x, 402, [a], 16, 18, "#fde68a", "middle") + _lines(x, 450, [b], 16, 18, "#ffffff", "middle"))
+    p.append(_lines(410, 490, ["TRIAD: hypotrichosis + hypodontia or anodontia + hypohidrosis.  Use monoplane occlusion."], 16, 20, "#fda4af", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch72_over():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="WHY KEEP THE ROOT? OVERDENTURE IN SECTION (TPD p879; TOP p610, p616)")]
+    for x, t, c, k in ((20, "OVERDENTURE", "#34d399", 1), (416, "CONVENTIONAL DENTURE", "#f43f5e", 0)):
+        cx = x + 128
+        top = 196 if k else 262
+        p.append(_panel(x, 48, 384, 376, t, c))
+        p.append(f'<path d="M{cx - 88} 340 V{top + 30} Q{cx - 80} {top} {cx} {top} Q{cx + 80} {top} {cx + 88} {top + 30} V340 Z" fill="#fde9c8" stroke="#fb7185" stroke-width="7"/>')
+        p.append(f'<path d="M{cx - 104} {top + 62} Q{cx - 108} {top - 26} {cx - 46} {top - 40} H{cx + 46} Q{cx + 108} {top - 26} {cx + 104} {top + 62} L{cx + 92} {top + 60} V{top + 28} Q{cx + 80} {top - 8} {cx} {top - 8} Q{cx - 80} {top - 8} {cx - 92} {top + 28} V{top + 60} Z" fill="#fb7185" stroke="#ffffff" stroke-width="1.5"/>')
+        p.append(f'<path d="M{cx - 36} {top - 38} L{cx - 40} {top - 84} Q{cx} {top - 74} {cx + 40} {top - 84} L{cx + 36} {top - 38} Z" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>')
+        if k:
+            p.append(f'<path d="M{cx - 24} {top + 6} Q{cx} {top - 16} {cx + 24} {top + 6} L{cx + 14} 324 Q{cx} 334 {cx - 14} 324 Z" fill="#d6a76c" stroke="#78350f" stroke-width="2"/><path d="M{cx - 5} {top} H{cx + 5} L{cx + 3} 318 H{cx - 3} Z" fill="#f43f5e"/><path d="M{cx + 18} 264 L268 264 M{cx + 72} 300 L268 306" stroke="#e2e8f0" stroke-width="1.4" stroke-dasharray="4,3"/>')
+            p.append(_lines(276, 260, ["domed root,", "canal filled"], 15.5, 19, "#ffffff") + _lines(276, 311, ["ridge kept"], 15.5, 19, "#bbf7d0") + _lines(276, 160, ["better grip", "and feel"], 15.5, 19, "#bbf7d0"))
+        else:
+            p.append(_lines(680, 290, ["ridge", "resorbs"], 15.5, 19, "#fecdd3") + _lines(674, 200, ["less grip", "and feel"], 15.5, 19, "#fecdd3"))
+    p.append(_lines(212, 372, ["primary overdenture from 3 years", "danger: caries of the root"], 16, 25, "#e2e8f0", "middle") + _lines(608, 372, ["fewer visits, lower cost", "rests on the mucosa only"], 16, 25, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch72_obturator():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="OBTURATORS IN POSITION (TPD p879-880; TOP p616-618)")]
+    for x, t, c, k in ((20, "DENTAL TYPE: HARD PALATE", "#38bdf8", 0), (416, "SPEECH BULB: SOFT PALATE", "#a78bfa", 1)):
+        p.append(_panel(x, 48, 384, 250, t, c))
+        p.append(f'<path d="M{x + 40} 92 H{x + 330} V286 H{x + 40} Z" fill="#0b1329"/><path d="M{x + 330} 92 H{x + 352} V286 H{x + 330} Z" fill="#fda4af"/>')
+        p.append(f'<path d="M{x + 60} 170 H{x + 80} V206 L{x + 70} 226 L{x + 58} 206 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>')
+        if k:
+            p.append(f'<path d="M{x + 56} 154 H{x + 222} V170 H{x + 56} Z" fill="#fda4af"/><path d="M{x + 222} 154 Q{x + 244} 158 {x + 252} 168 Q{x + 240} 174 {x + 222} 170 Z" fill="#fb7185"/><path d="M{x + 82} 173 H{x + 236} Q{x + 270} 176 {x + 282} 160" fill="none" stroke="#fbbf24" stroke-width="8"/><ellipse cx="{x + 302}" cy="150" rx="27" ry="22" fill="#fbbf24" stroke="#ffffff" stroke-width="2"/>')
+            p.append(_lines(x + 302, 155, ["bulb"], 15.5, 18, "#451a03", "middle") + _lines(x + 252, 116, ["short soft palate"], 15, 18, "#fecdd3", "middle"))
+        else:
+            p.append(f'<path d="M{x + 56} 154 H{x + 122} V170 H{x + 56} Z M{x + 174} 154 H{x + 222} V170 H{x + 174} Z" fill="#fda4af"/><path d="M{x + 222} 154 Q{x + 280} 160 {x + 300} 206 Q{x + 288} 212 {x + 278} 200 Q{x + 258} 174 {x + 222} 170 Z" fill="#fb7185"/><path d="M{x + 82} 173 H{x + 126} V156 H{x + 170} V173 H{x + 218} V181 H{x + 82} Z" fill="#fbbf24"/>')
+            p.append(_lines(x + 148, 144, ["defect closed"], 15, 18, "#fde68a", "middle"))
+        p.append(f'<path d="M{x + 84} 282 Q{x + 100} 218 {x + 190} 214 Q{x + 270} 220 {x + 290} 282 Z" fill="#e11d48"/>')
+        p.append(_lines(x + 186, 256, ["tongue"], 15.5, 18, "#ffffff", "middle") + _lines(x + 96, 116, ["nose"], 15.5, 18, "#94a3b8", "middle"))
+    for i, (a, b, d, c) in enumerate((("STAGE I", "0-18 months", "feeding, until lip repair", "#34d399"), ("STAGE II", "18 months-5 years", "three speech appliances", "#fbbf24"), ("STAGE III", "6-10 or 11 years", "interim, adjust for eruption", "#fb923c"))):
+        p.append(_box(20 + i * 264, 312, 252, 88, c, [(a, "#ffffff", True), (b, "#fde68a", True), (d, "#e2e8f0", False)], 16))
+    p.append(_box(20, 412, 780, 74, "#f43f5e", [("INFANT APPLIANCE: HOLDS OROGASTRIC AND OROTRACHEAL TUBES", "#ffffff", True), ("prevents palatal groove, acquired cleft and blocked nares", "#e2e8f0", False)], 16))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch72_face():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="MAP OF MAXILLOFACIAL PROSTHESES (TPD p880-881)")]
+    p.append(_panel(20, 48, 470, 416, "FACE AND SKULL", "#38bdf8"))
+    p.append('<path d="M160 214 Q156 100 255 92 Q354 100 350 214 Q352 300 318 356 Q255 416 192 356 Q158 300 160 214 Z" fill="#fcd5b5" stroke="#b45309" stroke-width="2"/><path d="M160 210 Q138 200 142 236 Q148 268 164 262 Z M350 210 Q372 200 368 236 Q362 268 346 262 Z" fill="#34d399" stroke="#065f46" stroke-width="2"/>')
+    p.append('<path d="M272 102 Q326 112 338 160 Q304 150 280 134 Z" fill="#94a3b8" stroke="#ffffff" stroke-width="2"/><path d="M180 268 H330 Q324 330 255 334 Q186 330 180 268 Z" fill="#fb923c" fill-opacity=".45" stroke="#c2410c" stroke-width="2" stroke-dasharray="5,4"/><ellipse cx="213" cy="214" rx="36" ry="26" fill="#a78bfa" fill-opacity=".6" stroke="#5b21b6" stroke-width="2"/><ellipse cx="213" cy="214" rx="17" ry="10" fill="#ffffff"/><circle cx="213" cy="214" r="7" fill="#78350f"/><ellipse cx="298" cy="214" rx="22" ry="12" fill="#ffffff" stroke="#78350f" stroke-width="2"/><circle cx="298" cy="214" r="11" fill="#f43f5e" stroke="#4c0519" stroke-width="2"/>')
+    p.append('<path d="M246 206 L234 268 Q255 284 276 268 L264 206 Z" fill="#fbbf24" stroke="#92400e" stroke-width="2"/><path d="M222 312 Q255 300 288 312 Q255 330 222 312 Z" fill="#e11d48"/>')
+    p.append('<path d="M128 176 L182 200 M128 262 L144 246 M128 316 L190 304 M384 126 L322 132 M384 200 L308 212 M384 268 L272 256" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="4,3"/>')
+    p.append(_lines(124, 164, ["ORBITAL", "socket and", "around"], 15, 18, "#ddd6fe", "end") + _lines(124, 262, ["AURICULAR"], 15, 18, "#a7f3d0", "end") + _lines(124, 312, ["MIDFACIAL", "middle", "third"], 15, 18, "#fdba74", "end") + _lines(388, 124, ["SKULL PLATE", "implanted"], 15, 18, "#e2e8f0") + _lines(388, 198, ["OCULAR", "eyeball only"], 15, 18, "#fecdd3") + _lines(388, 272, ["NASAL"], 15, 18, "#fde68a"))
+    p.append(_lines(255, 438, ["SOMATO: fingers, breasts, soft tissue"], 16, 20, "#ffffff", "middle"))
+    p.append(_panel(502, 48, 298, 236, "ORAL TYPES", "#fbbf24"))
+    p.append(_lines(520, 100, ["obturator: palate defect", "mandibular resection: jaw", "cleft palate: cleft, fistula", "palatal augmentation: tongue", "speech aid: neurologic", "trismus appliance: opening"], 15.5, 31, "#e2e8f0"))
+    p.append(_panel(502, 296, 298, 168, "FIVE OBJECTIVES", "#34d399"))
+    p.append(_lines(520, 344, ["1. esthetics", "2. function", "3. tissue protection", "4. healing", "5. psychologic therapy"], 15.5, 25, "#e2e8f0"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "special_ch72_introduction_planning" in ch_id:
+        return _svg_ch72_options()
+    if "special_ch72_crowns_post_core" in ch_id:
+        return _svg_ch72_crowns()
+    if "special_ch72_fixed_partial_denture" in ch_id:
+        return _svg_ch72_fpd()
+    if "special_ch72_removable_partial_denture" in ch_id:
+        return _svg_ch72_rpd()
+    if "special_ch72_complete_denture_child" in ch_id:
+        return _svg_ch72_steps()
+    if "special_ch72_ectodermal_dysplasia" in ch_id:
+        return _svg_ch72_ed()
+    if "special_ch72_overdentures_immediate" in ch_id:
+        return _svg_ch72_over()
+    if "special_ch72_obturators_infant_appliance" in ch_id:
+        return _svg_ch72_obturator()
+    if "special_ch72_maxillofacial_prosthesis" in ch_id:
+        return _svg_ch72_face()
     if "special_ch71_definitions_history_development" in ch_id:
         return _svg_ch71_palate()
     if "special_ch71_pathogenesis_incidence_etiology" in ch_id:
@@ -7409,6 +7601,42 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "special_ch72_introduction_planning": {
+        "title": "School Shoes",
+        "analogy": "You do not buy a growing child one pair of shoes for life. You buy a pair that fits now, check it often and change it in time. A child's prosthesis is the same."
+    },
+    "special_ch72_crowns_post_core": {
+        "title": "A Flagpole in the Ground",
+        "analogy": "The post is the pole's buried part, the core is the pole above the ground and the crown is the flag. Dig too deep and the seal at the bottom is lost."
+    },
+    "special_ch72_fixed_partial_denture": {
+        "title": "A Bridge on Two Banks",
+        "analogy": "The retainers grip the banks, the pontic is the road and the connectors are the joints. A long road on weak banks falls."
+    },
+    "special_ch72_removable_partial_denture": {
+        "title": "A Seat Saved with a Bag",
+        "analogy": "The denture keeps the seat of the missing tooth until its owner, the permanent tooth, arrives. When the owner is at the door, the bag must go."
+    },
+    "special_ch72_complete_denture_child": {
+        "title": "A Practice Match",
+        "analogy": "The empty tray taken home is a practice match. When the real game comes, the child already knows the ground."
+    },
+    "special_ch72_ectodermal_dysplasia": {
+        "title": "One Bad Batch of Seeds",
+        "analogy": "Hair, teeth, nails and sweat glands all grow from the same seed, the ectoderm. A fault in the seed shows in every plant."
+    },
+    "special_ch72_overdentures_immediate": {
+        "title": "Tent Pegs Left in the Ground",
+        "analogy": "Take out every peg and the ground sinks and the tent slides. Leave two pegs and both the ground and the tent hold."
+    },
+    "special_ch72_obturators_infant_appliance": {
+        "title": "The Bath Plug",
+        "analogy": "Obturare means to stop up. Without the plug, food and air run into the nose; with it, the mouth can again build pressure to suck, swallow and speak."
+    },
+    "special_ch72_maxillofacial_prosthesis": {
+        "title": "The Museum Restorer",
+        "analogy": "When a piece of a statue is lost, the restorer makes a matching part instead of cutting the statue further. The prosthesis restores the face with little or no surgery."
+    },
     "special_ch71_definitions_history_development": {
         "title": "The Drawbridge",
         "analogy": "The two palatal shelves hang down like the halves of a drawbridge while a ship, the tongue, is passing. When the ship sinks lower, the halves swing up, meet in the middle and lock. If the ship does not move, the bridge stays open."
@@ -8680,6 +8908,51 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "special_ch72_introduction_planning": [
+        {"q": "First choice for esthetic needs?", "a": "Resin bonding and laminate veneers (TPD p870)."},
+        {"q": "Earliest age for fixed treatment?", "a": "Often 12 to 14 years (TPD p870)."},
+        {"q": "Child's denture mucosa?", "a": "Thicker and well circulated (TOP p604)."}
+    ],
+    "special_ch72_crowns_post_core": [
+        {"q": "Shoulder depth, all-ceramic?", "a": "0.8 mm (TPD p871)."},
+        {"q": "Apical seal left for a post?", "a": "3 to 6 mm (TPD p873)."},
+        {"q": "Functional cusp reduction?", "a": "1.5 mm (TPD p872)."}
+    ],
+    "special_ch72_fixed_partial_denture": [
+        {"q": "Rochette, 1973?", "a": "Resin bonded retainers (TPD p875)."},
+        {"q": "Three parts of an FPD?", "a": "Retainer, connector, pontic (TPD p875)."},
+        {"q": "Commonest failure of resin bonded?", "a": "Debonding (TPD p875)."}
+    ],
+    "special_ch72_removable_partial_denture": [
+        {"q": "Brauer Class 7?", "a": "One or more anterior teeth (TOP p609)."},
+        {"q": "Bone needed over the successor?", "a": "More than 1 mm (TOP p609)."},
+        {"q": "Main function of clasps?", "a": "Retention (TOP p609)."}
+    ],
+    "special_ch72_complete_denture_child": [
+        {"q": "Tiny upper tray?", "a": "Dental mirror head (TOP p606)."},
+        {"q": "Which arch first?", "a": "Lower (TOP p606; TPD p878)."},
+        {"q": "First recall?", "a": "24 hours (TOP p608)."}
+    ],
+    "special_ch72_ectodermal_dysplasia": [
+        {"q": "Triad?", "a": "Hypotrichosis, hypodontia or anodontia, hypohidrosis (TPD p877)."},
+        {"q": "Hidrotic type?", "a": "Clouston, 1929 (TPD p877)."},
+        {"q": "Reline and replace?", "a": "2 to 4 years; 4 to 6 years (TPD p878)."}
+    ],
+    "special_ch72_overdentures_immediate": [
+        {"q": "Age for a primary overdenture?", "a": "3 years (TOP p610)."},
+        {"q": "Main complication?", "a": "Decay of abutments (TPD p879)."},
+        {"q": "Three types?", "a": "Immediate, transitional, remote (TOP p616)."}
+    ],
+    "special_ch72_obturators_infant_appliance": [
+        {"q": "Obturare?", "a": "To stop up (TPD p879)."},
+        {"q": "Soft palate defect?", "a": "Speech bulb obturator (TOP p617)."},
+        {"q": "Long-term orotracheal tube?", "a": "Palatal groove, acquired cleft palate (TOP p618)."}
+    ],
+    "special_ch72_maxillofacial_prosthesis": [
+        {"q": "Skull plate?", "a": "Implant craniofacial prosthesis (TPD p880)."},
+        {"q": "Partly removed tongue?", "a": "Palatal augmentation prosthesis (TPD p881)."},
+        {"q": "Number of objectives?", "a": "Five (TPD p880)."}
+    ],
     "special_ch71_definitions_history_development": [
         {"q": "When do the shelves become horizontal?", "a": "8th week (TPD p852)."},
         {"q": "When is fusion complete?", "a": "12th week (TPD p852; TOP p581)."},

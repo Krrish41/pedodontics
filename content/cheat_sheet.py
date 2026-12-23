@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 14, Chapter 71 (Cleft Lip and Palate); Section 14, Chapter 70 (Dental Consideration of Handicapped Child); Section 13, Chapter 69 (Pharmacological Considerations in Pediatric Dentistry); Section 13, Chapter 68 (General Anesthesia in Pediatric Dentistry); Section 13, Chapter 67 (Cardiopulmonary Resuscitation); Section 13, Chapter 66 (Medical Emergencies in Dental Practice); Section 12, Chapter 64 (Pediatric Minor Oral Surgery); Section 12, Chapter 62 (Pediatric Exodontia); Section 12, Chapter 61 (Local Anesthesia); Section 12, Chapter 60 (Infection Control); Section 3, Chapter 13 (Principles, Assessment and Factors Influencing Growth); Section 3, Chapter 12 (Prenatal and Postnatal Development of Head and Face); Section 3, Chapter 11 (Theories of Growth); Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 14, Chapter 72 (Prosthodontic Management of Pediatric Patient); Section 14, Chapter 71 (Cleft Lip and Palate); Section 14, Chapter 70 (Dental Consideration of Handicapped Child); Section 13, Chapter 69 (Pharmacological Considerations in Pediatric Dentistry); Section 13, Chapter 68 (General Anesthesia in Pediatric Dentistry); Section 13, Chapter 67 (Cardiopulmonary Resuscitation); Section 13, Chapter 66 (Medical Emergencies in Dental Practice); Section 12, Chapter 64 (Pediatric Minor Oral Surgery); Section 12, Chapter 62 (Pediatric Exodontia); Section 12, Chapter 61 (Local Anesthesia); Section 12, Chapter 60 (Infection Control); Section 3, Chapter 13 (Principles, Assessment and Factors Influencing Growth); Section 3, Chapter 12 (Prenatal and Postnatal Development of Head and Face); Section 3, Chapter 11 (Theories of Growth); Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -1182,6 +1182,28 @@ CHAPTERS = [
 | **Palate repair** | Von Langenbeck, V-Y pushback; two stage Schweckendiek | TPD p863; TOP p591-593 |
 | **Bone graft** | Just before the canine erupts; move it after 6 weeks | TOP p596 |
 | **Recurrence** | 2 to 5 percent with one affected child | TPD p867 |"""
+            },
+            {
+                "title": "61. Master Matrix: Prosthodontic Management of Pediatric Patient (Chapter 72)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **First choice** | Resin bonding and laminate veneers; fixed work often from 12-14 years | TPD p870 |
+| **Child tissues** | Thick mucosa, porous bone, good saliva, growing arches | TOP p604-605 |
+| **All-ceramic** | Shoulder 0.8, axial 0.8, lingual 1.0, incisal 1.5-2.0 mm; equigingival margin | TPD p871 |
+| **Metal ceramic** | Labial 1.2, chamfer 1, lingual line 0.5 at most, incisal 2.0 mm | TPD p871-872 |
+| **Posterior crown** | 1.5 mm functional, 1.0 mm nonfunctional cusps; bevel | TPD p872 |
+| **Post and core** | Remove up to 2/3rd; keep apical 3-6 mm; fiber in front, metal behind | TPD p872-873 |
+| **FPD in a child** | Interim RPD, finish growth, implant; FPD if no implant | TPD p873 |
+| **Resin bonded** | Rochette 1973; single missing lateral; fails by debonding | TPD p875 |
+| **RPD classes** | Brauer 1-8 by area; Finn by material | TOP p609 |
+| **Complete denture** | Tray home, lower first, soft wax rims, zero degree teeth, 24 h recall | TOP p606-608 |
+| **Ectodermal dysplasia** | Hair, teeth, sweat; 154 patterns, 11 subgroups | TPD p877 |
+| **Denture timing** | Check yearly, reline 2-4, replace 4-6 years | TPD p878 |
+| **Overdenture** | Bone and proprioception; from 3 years; recall 6 months | TPD p879; TOP p610 |
+| **Immediate denture** | Splint, no edentulous period; needs reline and replacement | TOP p616 |
+| **Obturator** | Feeding, surgical, functional, speech; TOP adds interim, hollow, metal base | TPD p880; TOP p616-617 |
+| **Infant appliance** | Holds orogastric and orotracheal tubes | TOP p618 |
+| **Maxillofacial** | Five objectives; ocular is the eyeball, orbital is the socket | TPD p880-881 |"""
             }
         ]
     }

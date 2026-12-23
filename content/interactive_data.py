@@ -2,6 +2,25 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "special_ch72_brauer_classes": {
+        "title": "Brauer's Classes of Partial Dentures, 1964 (TOP p609)",
+        "types": [
+            {"name": "Classes 1 and 2", "badge": "Unilateral", "hemodynamics": "Posterior teeth on one side", "summary": "1 maxillary, 2 mandibular."},
+            {"name": "Classes 3 and 4", "badge": "Bilateral", "hemodynamics": "Posterior teeth on both sides", "summary": "3 maxillary, 4 mandibular."},
+            {"name": "Classes 5 and 6", "badge": "Anterior posterior", "hemodynamics": "Bilateral anterior and posterior teeth", "summary": "5 maxillary, 6 mandibular."},
+            {"name": "Classes 7 and 8", "badge": "Anterior; complete", "hemodynamics": "7: one or more primary or permanent anterior", "summary": "8: complete primary denture."}
+        ]
+    },
+    "special_ch72_teeth_by_age": {
+        "title": "Setting Denture Teeth by Age (TOP p608)",
+        "types": [
+            {"name": "2-5 years", "badge": "Primary", "hemodynamics": "All deciduous teeth", "summary": "Primate spaces."},
+            {"name": "6-7 years", "badge": "Early mixed", "hemodynamics": "First permanent molars present", "summary": "Primate spaces and deep bite."},
+            {"name": "7-8 years", "badge": "Incisors", "hemodynamics": "Permanent incisors", "summary": "Upper laterals half visible."},
+            {"name": "9-10 years", "badge": "Ugly duckling", "hemodynamics": "Lower canines and first premolars", "summary": "Spaces are natural at this age."},
+            {"name": "12-13 years", "badge": "Permanent", "hemodynamics": "All permanent teeth", "summary": "Third molars absent."}
+        ]
+    },
     "special_ch71_veau_groups": {
         "title": "Veau's Classification, 1931 (TPD p854; TOP p583, p586)",
         "types": [
@@ -2872,6 +2891,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch72_ed",
+        "title": "Sparse Hair and Cone Shaped Teeth",
+        "clue": "Boy with fine sparse hair, frontal bossing, saddle nose, everted lips and two peg-shaped upper incisors; he feels feverish in summer.",
+        "diagnosis": "Hypohidrotic ectodermal dysplasia (Christ-Siemens-Touraine syndrome)",
+        "viva_pearl": "Hypotrichosis, hypodontia and hypohidrosis (TPD p877)."
+    },
+    {
+        "id": "spot_ch72_resin_bonded",
+        "title": "A Tooth with Two Metal Wings",
+        "clue": "Bridge with one pontic and two thin perforated metal wings that fit the lingual surfaces of the abutments.",
+        "diagnosis": "Resin bonded prosthesis (Rochette)",
+        "viva_pearl": "Best for one missing anterior tooth; debonding is the common failure (TPD p875). Perforated wings: extra."
+    },
+    {
+        "id": "spot_ch72_speech_bulb",
+        "title": "Plate with a Tail and a Bulb",
+        "clue": "Acrylic palatal plate with clasps and a posterior extension that ends in a bulb.",
+        "diagnosis": "Speech bulb obturator",
+        "viva_pearl": "For soft palate defects and velopharyngeal closure (TOP p617)."
+    },
+    {
+        "id": "spot_ch72_mirror_tray",
+        "title": "Mirror Head and Bent Wire",
+        "clue": "A dental mirror head and a 1.6 mm steel wire bent like a small arch, laid beside alginate.",
+        "diagnosis": "Impression trays for a very small jaw",
+        "viva_pearl": "Mirror head for the upper, wire for the lower jaw (TOP p606)."
+    },
+    {
         "id": "spot_ch71_bilateral",
         "title": "Mobile Forward Premaxilla",
         "clue": "Infant with clefts on both sides of the lip, a small prolabium, almost no columella and a premaxilla that moves.",
@@ -4176,6 +4223,36 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch72_ceramic",
+        "title": "All-Ceramic versus Metal Ceramic Crown (TPD p871-872)",
+        "table": [
+            ["Feature", "A: All-ceramic", "B: Metal ceramic"],
+            ["Finish line", "Shoulder 0.8 mm", "Chamfer 1 mm"],
+            ["Incisal", "1.5-2.0 mm", "2.0 mm"],
+            ["Heavy bite", "Contraindicated", "Indicated"]
+        ]
+    },
+    {
+        "id": "comp_ch72_ed_types",
+        "title": "Hypohidrotic versus Hidrotic Ectodermal Dysplasia (TPD p877)",
+        "table": [
+            ["Feature", "A: Hypohidrotic", "B: Hidrotic"],
+            ["Eponym", "Christ-Siemens-Touraine", "Clouston"],
+            ["Year", "1848", "1929"],
+            ["Clue", "Triad with hypohidrosis", "Hyperkeratosis of palms and soles"]
+        ]
+    },
+    {
+        "id": "comp_ch72_over_conventional",
+        "title": "Overdenture versus Conventional Denture (TPD p879; TOP p616)",
+        "table": [
+            ["Feature", "A: Overdenture", "B: Conventional"],
+            ["Ridge", "Conserved", "Resorbs more"],
+            ["Proprioception", "Better", "Less"],
+            ["Cost and visits", "More", "Less"]
+        ]
+    },
     {
         "id": "comp_ch71_millard_tennison",
         "title": "Millard versus Tennison-Randall Lip Repair (TOP p591)",

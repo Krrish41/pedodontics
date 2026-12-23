@@ -6023,18 +6023,189 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 80,
-    "readingTime": "80 min read",
+    "id": "pediatric-prosthodontics-scope-child-considerations-and-treatment-planning",
+    "title": "Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning",
+    "category": "Special Child",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 318,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/pediatric-prosthodontics-scope-child-considerations-and-treatment-planning",
+    "order": 318,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "pediatric-prosthodontics-scope-child-considerations-and-treatment-planning"
+    ]
+  },
+  {
+    "id": "crowns-for-young-permanent-teeth-all-ceramic-metal-ceramic-posterior-crown-post-and-core",
+    "title": "Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core",
+    "category": "Special Child",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 319,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/crowns-for-young-permanent-teeth-all-ceramic-metal-ceramic-posterior-crown-post-and-core",
+    "order": 319,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "crowns-for-young-permanent-teeth-all-ceramic-metal-ceramic-posterior-crown-post-and-core"
+    ]
+  },
+  {
+    "id": "fixed-partial-denture-and-resin-bonded-retainers-in-young-patients",
+    "title": "Fixed Partial Denture and Resin Bonded Retainers in Young Patients",
+    "category": "Special Child",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 320,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/fixed-partial-denture-and-resin-bonded-retainers-in-young-patients",
+    "order": 320,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "fixed-partial-denture-and-resin-bonded-retainers-in-young-patients"
+    ]
+  },
+  {
+    "id": "removable-partial-denture-in-children",
+    "title": "Removable Partial Denture in Children",
+    "category": "Special Child",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 321,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/removable-partial-denture-in-children",
+    "order": 321,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "removable-partial-denture-in-children"
+    ]
+  },
+  {
+    "id": "complete-denture-construction-for-a-child-patient",
+    "title": "Complete Denture Construction for a Child Patient",
+    "category": "Special Child",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 322,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/complete-denture-construction-for-a-child-patient",
+    "order": 322,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "complete-denture-construction-for-a-child-patient"
+    ]
+  },
+  {
+    "id": "ectodermal-dysplasia-features-and-denture-rehabilitation",
+    "title": "Ectodermal Dysplasia: Features and Denture Rehabilitation",
+    "category": "Special Child",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 323,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/ectodermal-dysplasia-features-and-denture-rehabilitation",
+    "order": 323,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "ectodermal-dysplasia-features-and-denture-rehabilitation"
+    ]
+  },
+  {
+    "id": "overdentures-and-immediate-dentures-in-children",
+    "title": "Overdentures and Immediate Dentures in Children",
+    "category": "Special Child",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 324,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/overdentures-and-immediate-dentures-in-children",
+    "order": 324,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "overdentures-and-immediate-dentures-in-children"
+    ]
+  },
+  {
+    "id": "obturators-and-the-intraoral-appliance-for-infants",
+    "title": "Obturators and the Intraoral Appliance for Infants",
+    "category": "Special Child",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 325,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/obturators-and-the-intraoral-appliance-for-infants",
+    "order": 325,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "obturators-and-the-intraoral-appliance-for-infants"
+    ]
+  },
+  {
+    "id": "maxillofacial-prosthesis-definition-history-objectives-and-types",
+    "title": "Maxillofacial Prosthesis: Definition, History, Objectives and Types",
+    "category": "Special Child",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 326,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/maxillofacial-prosthesis-definition-history-objectives-and-types",
+    "order": 326,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "maxillofacial-prosthesis-definition-history-objectives-and-types"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 82,
+    "readingTime": "82 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 327,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "order": 318,
+    "order": 327,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",
