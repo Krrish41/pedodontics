@@ -6164,8 +6164,124 @@ def _svg_ch64_apico():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch66_pathway():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="EMERGENCY RESPONSE PATHWAY (TPD p796, p802, p804)")]
+    rows = (("PREVENT", "#34d399", "History, examination, preparation, manual, kit"), ("STOP AND STAY CALM", "#fbbf24", "Act swiftly; no panic"), ("AIRWAY, BREATHING, CIRCULATION", "#f43f5e", "Always before drugs"), ("TREAT THE SYMPTOM", "#38bdf8", "One drug, with a definite indication"), ("PHYSICIAN OR HOSPITAL", "#a78bfa", "Hand over what was given"))
+    for i, (t, c, d) in enumerate(rows):
+        y = 50 + i * 76
+        p.append(_box(20, y, 440, 60, c, [(t, "#ffffff", True), (d, "#e2e8f0", False)], 16))
+        if i < 4:
+            p.append(_arrow(240, y + 60, 240, y + 75, "#e2e8f0"))
+    p.append(_panel(480, 50, 320, 364, "CHILD DOSE IS A RANGE", "#f43f5e"))
+    p.append('<path d="M520 176 L760 126 V176 Z" fill="#f43f5e" fill-opacity=".55" stroke="#fda4af" stroke-width="2"/>')
+    p.append(_lines(520, 200, ["30 lb"], 16.5, 18, "#ffffff", "middle") + _lines(752, 200, ["60 lb"], 16.5, 18, "#ffffff", "middle") + _lines(640, 104, ["adult dose: 150 lb"], 16, 18, "#fde68a", "middle"))
+    p.append(_lines(498, 240, ["Epinephrine 1:1000", "Benadryl", "Dextrose 50% IV", "Decadron"], 16, 38, "#e2e8f0") + _lines(784, 240, ["0.125 - 0.25 cc", "25 - 50 mg", "20 - 30 cc", "1 - 4 mg"], 16, 38, "#7dd3fc", "end"))
+    p.append(_lines(640, 396, ["Too slow to calculate mg/kg"], 15.5, 18, "#cbd5e1", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch66_syncope():
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="SYNCOPE: POSITION AND STAGES (TPD p803)")]
+    p.append(_panel(20, 48, 780, 176, "HEAD LOWER THAN THE FEET", "#34d399"))
+    p.append('<g transform="rotate(-9 400 150)"><rect x="210" y="152" width="380" height="20" rx="9" fill="#475569"/><rect x="180" y="148" width="50" height="18" rx="8" fill="#64748b"/><circle cx="212" cy="130" r="20" fill="#fcd5b5"/><rect x="236" y="122" width="170" height="30" rx="14" fill="#38bdf8"/><rect x="396" y="126" width="180" height="24" rx="12" fill="#1d4ed8"/><path d="M566 126 h20 v-16 h-14 Z" fill="#e2e8f0"/></g><path d="M400 176 V206 M340 208 H460" stroke="#64748b" stroke-width="10"/>')
+    p.append(_arrow(560, 88, 270, 134, "#f43f5e") + _lines(424, 90, ["venous return"], 16, 18, "#fda4af", "end") + _lines(70, 128, ["head", "down"], 16.5, 20, "#ffffff") + _lines(622, 130, ["Loosen clothing", "100% oxygen", "Ammonia, cold sponge"], 16, 26, "#e2e8f0"))
+    p.append(_panel(20, 238, 780, 206, "HEART RATE THROUGH THE THREE STAGES", "#38bdf8"))
+    for x, w, t, c in ((36, 250, "PRESYNCOPE (about 30 s)", "#fbbf24"), (290, 240, "SYNCOPE", "#f43f5e"), (534, 250, "POSTSYNCOPE", "#34d399")):
+        p.append(f'<rect x="{x}" y="274" width="{w}" height="92" fill="{c}" fill-opacity=".13"/>' + _lines(x + w / 2, 292, [t], 15, 18, c, "middle"))
+    p.append('<path d="M36 334 Q90 332 130 306 Q170 296 210 312 Q270 344 330 354 Q430 362 500 354 Q580 336 640 330 H784" fill="none" stroke="#ffffff" stroke-width="3.5"/>')
+    p.append(_lines(161, 390, ["warm, pale, sweating, nausea", "80 to 120 beats, then slowing"], 15.5, 22, "#e2e8f0", "middle") + _lines(410, 390, ["apnea, dilated pupils", "slow, weak pulse"], 15.5, 22, "#e2e8f0", "middle") + _lines(659, 390, ["disoriented for a short time", "pressure and pulse recover"], 15.5, 22, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch66_allergy():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="ALLERGY: TYPES AND DECISION CHART (TPD p796-797, p804)")]
+    for i, (t, a, b, c) in enumerate((("TYPE 1", "IgE", "few minutes", "#f43f5e"), ("TYPE 2", "IgM or IgG", "cytotoxic", "#fbbf24"), ("TYPE 3", "immune complex", "1 to 4 weeks", "#38bdf8"), ("TYPE 4", "sensitized T cells", "delayed", "#a78bfa"))):
+        p.append(_box(20 + i * 198, 48, 186, 82, c, [(t, "#ffffff", True), (a, "#e2e8f0", False), (b, "#e2e8f0", False)], 16))
+    p.append(_box(260, 150, 300, 44, "#e2e8f0", [("ALLERGIC SIGNS IN THE CHAIR", "#ffffff", True)], 16))
+    p.append(_arrow(330, 194, 210, 220, "#34d399") + _arrow(490, 194, 610, 220, "#f43f5e"))
+    p.append(_panel(20, 222, 384, 212, "SKIN ONLY: MILD", "#34d399") + _lines(40, 276, ["Itching, rash, swollen eyelids", "Benadryl: child 25-50 mg, adult 50-100 mg", "Remove the allergen", "Follow-up drug in 4 to 6 hours", "Send to the physician"], 16, 32, "#e2e8f0"))
+    p.append(_panel(420, 222, 380, 212, "WHEEZE OR LOW PRESSURE: SEVERE", "#f43f5e") + _lines(440, 276, ["Epinephrine 1:1000 at once", "Child 0.125-0.25 cc", "Adult 0.3-0.5 mg IM", "Airway, oxygen, IV fluids, flat position", "Steroid later (too slow); hospital"], 16, 32, "#e2e8f0"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch66_choking():
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="THE CHOKING CHILD (TPD p797-798)")]
+    p.append(_box(130, 48, 280, 48, "#e2e8f0", [("Can the child cough and speak?", "#ffffff", True)], 16.5))
+    p.append(_arrow(190, 96, 120, 124, "#34d399") + _arrow(350, 96, 390, 124, "#f43f5e") + _lines(120, 114, ["yes"], 15, 18, "#6ee7b7", "middle") + _lines(404, 114, ["no"], 15, 18, "#fda4af"))
+    p.append(_box(20, 126, 200, 78, "#34d399", [("Good air flow", "#ffffff", True), ("Let the child cough", "#e2e8f0", False)], 16) + _box(240, 126, 290, 78, "#f43f5e", [("Weak cough, crowing, blue", "#ffffff", True), ("Position, open the airway", "#e2e8f0", False)], 16))
+    p.append(_arrow(310, 204, 180, 234, "#f43f5e") + _arrow(430, 204, 430, 234, "#f43f5e"))
+    p.append(_box(20, 236, 250, 78, "#fbbf24", [("Under 1 year", "#ffffff", True), ("Back slaps + chest thrust", "#e2e8f0", False)], 16) + _box(284, 236, 246, 78, "#38bdf8", [("Older child", "#ffffff", True), ("Back blows, Heimlich", "#e2e8f0", False)], 16))
+    p.append(_arrow(145, 314, 220, 344, "#94a3b8") + _arrow(407, 314, 340, 344, "#94a3b8"))
+    p.append(_box(100, 346, 360, 88, "#a78bfa", [("Still blocked", "#ffffff", True), ("Magill forceps, suction, rescue breaths", "#e2e8f0", False), ("then cricothyrotomy or tracheostomy", "#e2e8f0", False)], 16))
+    p.append(_panel(548, 48, 252, 390, "INFANT: BACK SLAPS", "#fbbf24"))
+    p.append('<g transform="rotate(24 674 170)"><path d="M580 196 H760 Q776 196 776 210 Q776 224 760 224 H580 Z" fill="#e0a77e"/><rect x="620" y="156" width="110" height="42" rx="20" fill="#7dd3fc"/><circle cx="748" cy="180" r="24" fill="#fcd5b5"/><rect x="584" y="164" width="48" height="17" rx="8" fill="#fcd5b5"/><rect x="580" y="182" width="50" height="16" rx="8" fill="#fcd5b5"/></g><path d="M640 92 Q662 84 690 104 L700 122 Q680 132 660 118 Z" fill="#c98b62"/>')
+    p.append(_arrow(716, 92, 698, 132, "#f43f5e") + _lines(566, 280, ["Face down, head low"], 16, 18, "#ffffff"))
+    p.append(_lines(566, 318, ["Prevent with:", "rubber dam", "4 x 4 inch gauze curtain", "floss tied to clamps"], 16, 28, "#fde68a"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch66_chest():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="CHEST PAIN: ANGINA OR INFARCTION (TPD p799-800)")]
+    p.append(_panel(20, 48, 300, 386, "WHERE THE PAIN GOES", "#f43f5e"))
+    p.append('<circle cx="170" cy="122" r="36" fill="#1e293b" stroke="#94a3b8" stroke-width="2.5"/><path d="M154 156 V178 Q110 186 80 206 Q64 220 60 330 H84 L98 250 V400 H242 V250 L256 330 H280 Q276 220 260 206 Q230 186 186 178 V156 Z" fill="#1e293b" stroke="#94a3b8" stroke-width="2.5"/>')
+    p.append('<ellipse cx="174" cy="250" rx="34" ry="42" fill="#f43f5e" fill-opacity=".8"/><path d="M200 226 Q250 214 264 322" fill="none" stroke="#fb7185" stroke-width="13" stroke-linecap="round" stroke-opacity=".7"/><path d="M178 210 Q180 170 188 146" fill="none" stroke="#fb7185" stroke-width="11" stroke-linecap="round" stroke-opacity=".7"/><ellipse cx="172" cy="322" rx="22" ry="13" fill="#fb7185" fill-opacity=".45"/>')
+    p.append(_lines(228, 118, ["jaw, neck"], 15.5, 18, "#fecdd3") + _lines(292, 192, ["left arm"], 15.5, 18, "#fecdd3", "end") + _lines(170, 362, ["epigastric region"], 15.5, 18, "#fecdd3", "middle") + _lines(174, 254, ["substernal"], 13, 18, "#ffffff", "middle"))
+    p.append(_box(400, 50, 320, 66, "#fbbf24", [("Stop, sit up, oxygen", "#ffffff", True), ("Nitroglycerin 0.5 mg SL every 5 min", "#e2e8f0", False)], 16.5))
+    p.append(_arrow(490, 116, 440, 148, "#34d399") + _arrow(630, 116, 690, 148, "#f43f5e") + _lines(440, 136, ["relieved"], 15, 18, "#6ee7b7", "end") + _lines(690, 136, ["not relieved"], 15, 18, "#fda4af"))
+    p.append(_box(336, 150, 224, 112, "#34d399", [("ANGINA", "#ffffff", True), ("Short, dull pressure", "#e2e8f0", False), ("Call the physician", "#e2e8f0", False)], 16.5) + _box(576, 150, 224, 112, "#f43f5e", [("INFARCTION", "#ffffff", True), ("Chew aspirin 162-325 mg", "#e2e8f0", False), ("Hospital", "#e2e8f0", False), ("No surgery for 6 months", "#e2e8f0", False)], 16))
+    p.append(_panel(336, 278, 464, 156, "STROKE (TPD p803)", "#a78bfa") + _lines(356, 330, ["Confused, cannot speak, one side weak", "Semi supine, airway, suction, vital signs", "Short attack that clears = TIA, a warning"], 16.5, 34, "#e2e8f0"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch66_sugar():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="LOW SUGAR, HIGH SUGAR AND THE SEIZURE CLOCK (TPD p800-802; TOP p559)")]
+    for x, t, c, v in ((20, "LOW: INSULIN SHOCK", "#38bdf8", ("quick", "pale, sweaty", "strong, bounding", "hunger, confusion")), (430, "HIGH: DIABETIC COMA", "#fbbf24", ("slow", "dry", "weak", "acetone, Kussmaul"))):
+        p.append(_panel(x, 48, 370, 236, t, c) + _lines(x + 18, 104, ["Onset", "Skin", "Pulse", "Signs"], 16.5, 30, "#94a3b8") + _lines(x + 110, 104, v, 16.5, 30, "#ffffff"))
+    p.append(_lines(38, 234, ["Awake: 20 gm glucose by mouth", "Unconscious: 50% IV, child 20-30 cc"], 16, 28, "#7dd3fc") + _lines(448, 234, ["Fluids first, then insulin", "Hospital"], 16, 28, "#fde68a"))
+    p.append(_box(210, 296, 400, 38, "#f43f5e", [("IN DOUBT: GIVE GLUCOSE (TOP p559)", "#ffffff", True)], 16.5))
+    p.append('<path d="M50 392 H770" stroke="#475569" stroke-width="8" stroke-linecap="round"/><path d="M50 392 H290" stroke="#34d399" stroke-width="8" stroke-linecap="round"/><path d="M290 392 H590" stroke="#fbbf24" stroke-width="8"/><path d="M590 392 H770" stroke="#f43f5e" stroke-width="8" stroke-linecap="round"/><circle cx="290" cy="392" r="10" fill="#ffffff"/><circle cx="590" cy="392" r="10" fill="#ffffff"/>')
+    p.append(_lines(290, 372, ["2 min"], 16.5, 18, "#ffffff", "middle") + _lines(590, 372, ["5 min"], 16.5, 18, "#ffffff", "middle") + _lines(60, 372, ["Seizure starts"], 15.5, 18, "#cbd5e1"))
+    p.append(_lines(170, 424, ["Protect, airway,", "oxygen, suction"], 15.5, 21, "#6ee7b7", "middle") + _lines(440, 424, ["Diazepam, child", "0.2-0.5 mg/kg IV or IM"], 15.5, 21, "#fde68a", "middle") + _lines(684, 424, ["No help yet: child 25%", "dextrose 2 mL/kg"], 15.5, 21, "#fda4af", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch66_naocl():
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="HYPOCHLORITE ACCIDENT AND TOXICITY LADDER (TPD p801)")]
+    for i, (t, c) in enumerate((("LOOSE NEEDLE", "#34d399"), ("LOCKED NEEDLE", "#f43f5e"))):
+        x = 20 + i * 236
+        m = x + 112
+        p.append(_panel(x, 48, 224, 396, t, c) + f'<rect x="{x + 12}" y="196" width="200" height="190" fill="#e8dcc0"/><rect x="{x + 12}" y="180" width="200" height="18" fill="#fb7185"/>')
+        p.append(f'<path d="M{m - 46} 124 Q{m - 50} 170 {m - 36} 190 L{m - 14} 336 Q{m} 350 {m + 14} 336 L{m + 36} 190 Q{m + 50} 170 {m + 46} 124 Q{m} 112 {m - 46} 124 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.5"/>')
+        p.append(f'<path d="M{m - 15} 122 L{m - 10} 200 L{m - 4} 340 H{m + 4} L{m + 10} 200 L{m + 15} 122 Z" fill="#fde68a" stroke="#ca8a04" stroke-width="1"/>')
+        if i == 0:
+            p.append(f'<path d="M{m} 84 V240" stroke="#475569" stroke-width="5"/><rect x="{m - 9}" y="76" width="18" height="26" fill="#38bdf8"/>' + _arrow(m - 26, 240, m - 26, 130, "#0284c7") + _arrow(m + 26, 240, m + 26, 130, "#0284c7"))
+            p.append(_lines(m, 410, ["Fluid returns to the crown"], 15.5, 20, "#6ee7b7", "middle"))
+        else:
+            p.append(f'<path d="M{m} 84 V308" stroke="#475569" stroke-width="8"/><rect x="{m - 9}" y="76" width="18" height="26" fill="#38bdf8"/><path d="M{m} 338 Q{m - 46} 346 {m - 38} 370 Q{m} 384 {m + 38} 370 Q{m + 46} 346 {m} 338 Z" fill="#f43f5e" fill-opacity=".85"/>' + _lines(m, 368, ["NaOCl"], 14, 18, "#ffffff", "middle"))
+            p.append(_lines(m, 408, ["Pain, swelling, bleeding", "Let it bleed"], 15.5, 22, "#fda4af", "middle"))
+    p.append(_panel(492, 48, 308, 396, "LOCAL ANESTHETIC OVERDOSE", "#fbbf24"))
+    for i, (t, d, c) in enumerate((("1. AGITATION", "light-headed", "#34d399"), ("2. TWITCHING", "tinnitus, blurred vision", "#fbbf24"), ("3. CONVULSIONS", "anticonvulsant, oxygen", "#fb923c"), ("4. DEPRESSION", "breathing and pressure fall", "#f43f5e"))):
+        p.append(_box(506 + i * 14, 84 + i * 68, 238, 56, c, [(t, "#ffffff", True), (d, "#e2e8f0", False)], 15.5))
+    p.append(_lines(646, 378, ["Lidocaine limit: 4.4 mg/kg plain", "7.0 mg/kg with epinephrine", "Aspirate every time"], 16, 25, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "hosp_ch66_principles_quick_reference" in ch_id:
+        return _svg_ch66_pathway()
+    if "hosp_ch66_syncope_shock_pressure" in ch_id:
+        return _svg_ch66_syncope()
+    if "hosp_ch66_allergy_anaphylaxis" in ch_id:
+        return _svg_ch66_allergy()
+    if "hosp_ch66_respiratory_emergencies" in ch_id:
+        return _svg_ch66_choking()
+    if "hosp_ch66_cardiac_stroke" in ch_id:
+        return _svg_ch66_chest()
+    if "hosp_ch66_diabetic_adrenal_epilepsy" in ch_id:
+        return _svg_ch66_sugar()
+    if "hosp_ch66_drug_toxicity_hypochlorite" in ch_id:
+        return _svg_ch66_naocl()
     if "surg_ch64_principles_flaps_sutures" in ch_id:
         return _svg_ch64_flap()
     if "surg_ch64_mucocele_ranula" in ch_id:
@@ -6726,6 +6842,34 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "hosp_ch66_principles_quick_reference": {
+        "title": "A Fire Drill",
+        "analogy": "Nobody reads the fire manual during a fire. The doses, the kit and the duties are fixed on a quiet day."
+    },
+    "hosp_ch66_syncope_shock_pressure": {
+        "title": "Water in a Hose",
+        "analogy": "Lift one end of a half empty hose and the water runs to the other end. Raise the legs and the blood runs to the brain."
+    },
+    "hosp_ch66_allergy_anaphylaxis": {
+        "title": "A Burglar Alarm",
+        "analogy": "An allergy is an alarm that rings for a harmless visitor. In anaphylaxis every alarm in the town rings together."
+    },
+    "hosp_ch66_respiratory_emergencies": {
+        "title": "A Blocked Straw",
+        "analogy": "A cork in the straw is obstruction, a pinched straw is asthma, and blowing too fast through an open straw is hyperventilation."
+    },
+    "hosp_ch66_cardiac_stroke": {
+        "title": "A Narrow Fuel Pipe",
+        "analogy": "A narrow pipe starves the engine only uphill: angina. A blocked pipe stops it for good: infarction."
+    },
+    "hosp_ch66_diabetic_adrenal_epilepsy": {
+        "title": "Fuel, Reserve Tank and Wiring",
+        "analogy": "Low sugar is an empty tank, adrenal failure is a missing reserve tank, and a seizure is a short circuit."
+    },
+    "hosp_ch66_drug_toxicity_hypochlorite": {
+        "title": "A Garden Hose in a Bottle",
+        "analogy": "Water returns if the hose is loose in the bottle neck. Jam it tight and open the tap, and the bottom bursts."
+    },
     "surg_ch64_principles_flaps_sutures": {
         "title": "A Tent Flap",
         "analogy": "A tent flap stays strong when it is wide where it joins the tent. A gum flap stays alive when it is wide at its base."
@@ -7841,6 +7985,41 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "hosp_ch66_principles_quick_reference": [
+        {"q": "Best emergency therapy?", "a": "Prevention (TPD p804)."},
+        {"q": "Weights behind child doses?", "a": "30 and 60 pounds (TPD p802)."},
+        {"q": "Child epinephrine 1:1000?", "a": "0.125 to 0.25 cc (TPD p804)."}
+    ],
+    "hosp_ch66_syncope_shock_pressure": [
+        {"q": "Atropine dose?", "a": "0.6 mg in 5 mL, slowly IV (TPD p803)."},
+        {"q": "Tilt in shock?", "a": "15 degree Trendelenburg (TPD p796)."},
+        {"q": "Delay after syncope?", "a": "24 hours (TPD p803)."}
+    ],
+    "hosp_ch66_allergy_anaphylaxis": [
+        {"q": "Most life threatening type?", "a": "Type 1, IgE (TPD p796)."},
+        {"q": "Drug of choice?", "a": "Epinephrine (TPD p797)."},
+        {"q": "Why not steroids first?", "a": "Too slow (TPD p797)."}
+    ],
+    "hosp_ch66_respiratory_emergencies": [
+        {"q": "Choking infant?", "a": "Back slaps and chest thrusts (TPD p798)."},
+        {"q": "Albuterol?", "a": "2 puffs every 2 minutes (TPD p798)."},
+        {"q": "Paper bag rate?", "a": "6 to 10 breaths a minute (TPD p798)."}
+    ],
+    "hosp_ch66_cardiac_stroke": [
+        {"q": "Nitroglycerin?", "a": "0.5 mg SL every 5 minutes (TPD p800)."},
+        {"q": "Aspirin?", "a": "Chew 162 to 325 mg (TPD p800)."},
+        {"q": "Surgery after infarction?", "a": "Not for 6 months (TPD p799)."}
+    ],
+    "hosp_ch66_diabetic_adrenal_epilepsy": [
+        {"q": "Oral glucose?", "a": "20 gm (TPD p800)."},
+        {"q": "Hydrocortisone in adrenal crisis?", "a": "100 mg IV, every 6 hours (TPD p801)."},
+        {"q": "Child diazepam?", "a": "0.2 to 0.5 mg/kg (TPD p802)."}
+    ],
+    "hosp_ch66_drug_toxicity_hypochlorite": [
+        {"q": "Lidocaine maximum?", "a": "4.4 mg/kg plain, 7.0 with epinephrine (TPD p802)."},
+        {"q": "Delayed toxicity?", "a": "Impaired biotransformation (TPD p801)."},
+        {"q": "Hypochlorite accident cause?", "a": "Needle locked in the canal (TPD p801)."}
+    ],
     "surg_ch64_principles_flaps_sutures": [
         {"q": "Releasing incision angle?", "a": "About 100 degrees (TOP p483)."},
         {"q": "Biopsy fluid?", "a": "10 percent formal saline (TOP p484)."},

@@ -2,6 +2,36 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "hosp_ch66_position": {
+        "title": "Position in an Emergency Explorer (TPD p796-803)",
+        "types": [
+            {"name": "Syncope", "badge": "Head Down", "hemodynamics": "Legs Raised", "summary": "Venous return to the heart and brain."},
+            {"name": "Shock", "badge": "15 Degrees", "hemodynamics": "Trendelenburg", "summary": "Blanket, fluids, oxygen."},
+            {"name": "Asthma", "badge": "Upright", "hemodynamics": "Arms Outstretched", "summary": "Leaning forward in TOP p560."},
+            {"name": "Angina", "badge": "Semi-upright", "hemodynamics": "Nitroglycerin 0.5 mg", "summary": "Every 5 minutes under the tongue."},
+            {"name": "Aspirated Object", "badge": "Left Lateral", "hemodynamics": "Encourage Cough", "summary": "Bronchoscopy if not retrieved."},
+            {"name": "Adrenal Crisis", "badge": "Supine", "hemodynamics": "Hydrocortisone 100 mg", "summary": "Repeat every 6 hours for 24 hours."}
+        ]
+    },
+    "hosp_ch66_gell_coombs": {
+        "title": "Gell and Coombs Explorer (TPD p796)",
+        "types": [
+            {"name": "Type 1", "badge": "IgE", "hemodynamics": "Few Minutes", "summary": "Most life threatening."},
+            {"name": "Type 2", "badge": "IgM or IgG", "hemodynamics": "Cytotoxic", "summary": "Antibody mediated."},
+            {"name": "Type 3", "badge": "Immune Complex", "hemodynamics": "1-4 Weeks", "summary": "IgM, IgG, soluble metabolite."},
+            {"name": "Type 4", "badge": "T Cells", "hemodynamics": "Delayed", "summary": "Sensitized lymphocytes."}
+        ]
+    },
+    "hosp_ch66_child_doses": {
+        "title": "Child Emergency Dose Explorer (TPD p802, p804)",
+        "types": [
+            {"name": "Epinephrine 1:1000", "badge": "0.125-0.25 cc", "hemodynamics": "Anaphylaxis, Asthma", "summary": "Adult 0.5 cc in anaphylaxis."},
+            {"name": "Benadryl", "badge": "25-50 mg", "hemodynamics": "Allergy", "summary": "Oral if mild, IM if moderate."},
+            {"name": "Dextrose 50%", "badge": "20-30 cc IV", "hemodynamics": "Insulin Shock", "summary": "Oral sugar if conscious."},
+            {"name": "Diazepam", "badge": "0.2-0.5 mg/kg", "hemodynamics": "Seizure Over 2 Minutes", "summary": "IV or IM."},
+            {"name": "Decadron", "badge": "1-4 mg", "hemodynamics": "Adrenal Crisis", "summary": "IV or IM."}
+        ]
+    },
     "surg_ch64_newborn": {
         "title": "Newborn Lesion Explorer (TPD p770)",
         "types": [
@@ -2715,6 +2745,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch66_faint",
+        "title": "Pale Child in the Chair",
+        "clue": "A fasting child turns pale and sweats at the sight of blood; the pulse races, then becomes slow and weak.",
+        "diagnosis": "Syncope.",
+        "viva_pearl": "Lower the head below the feet; 100 percent oxygen (TPD p803)."
+    },
+    {
+        "id": "spot_ch66_acetone",
+        "title": "Fruity Breath",
+        "clue": "A drowsy, thirsty child with dry skin, a weak pulse and deep rapid breathing.",
+        "diagnosis": "Hyperglycemia with ketoacidosis.",
+        "viva_pearl": "Kussmaul's respiration; fluids and insulin in hospital (TPD p800; TOP p559)."
+    },
+    {
+        "id": "spot_ch66_naocl",
+        "title": "Sudden Pain During Irrigation",
+        "clue": "Extreme pain, swelling in minutes and profuse bleeding from the canal.",
+        "diagnosis": "Hypochlorite accident.",
+        "viva_pearl": "Let it bleed; antibiotic 5 days, analgesic 3 days (TPD p801)."
+    },
+    {
+        "id": "spot_ch66_crow",
+        "title": "Crowing Child",
+        "clue": "After a crown slips, the child has a weak cough, a crowing sound and loses the voice.",
+        "diagnosis": "Partial airway obstruction with poor air exchange.",
+        "viva_pearl": "Prevent with rubber dam and floss ligature (TPD p797)."
+    },
+    {
         "id": "spot_ch64_mucocele",
         "title": "Blue Blister on the Lip",
         "clue": "A painless bluish translucent swelling of the lower lip, beside the midline, that burst and came back.",
@@ -3872,6 +3930,39 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch66_sugar",
+        "title": "Hypoglycemia versus Hyperglycemia (TPD p800; TOP p559)",
+        "table": [
+            ["Skin", "Hypoglycemia: sweaty", "Hyperglycemia: dry"],
+            ["Pulse", "Hypoglycemia: bounding", "Hyperglycemia: weak"],
+            ["Onset", "Hypoglycemia: quick", "Hyperglycemia: slow"]
+        ]
+    },
+    {
+        "id": "comp_ch66_angina",
+        "title": "Angina versus Infarction (TPD p800)",
+        "table": [
+            ["Duration", "Angina: short", "Infarction: long"],
+            ["Nitroglycerin", "Angina: relieves", "Infarction: no relief"]
+        ]
+    },
+    {
+        "id": "comp_ch66_asthma",
+        "title": "Asthma versus Hyperventilation (TPD p798)",
+        "table": [
+            ["Breath", "Asthma: long expiration", "Hyperventilation: rapid and deep"],
+            ["Treatment", "Asthma: albuterol, oxygen", "Hyperventilation: paper bag"]
+        ]
+    },
+    {
+        "id": "comp_ch66_toxic",
+        "title": "Overdose versus Allergy (TPD p796, p801)",
+        "table": [
+            ["Cause", "Overdose: dose related", "Allergy: immunological"],
+            ["Sign", "Overdose: twitching, tinnitus", "Allergy: urticaria, wheeze"]
+        ]
+    },
     {
         "id": "comp_ch64_mucocele_ranula",
         "title": "Mucocele versus Ranula",
