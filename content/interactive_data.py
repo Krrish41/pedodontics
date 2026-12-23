@@ -2,6 +2,80 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "ortho_ch33_myofunctional_basics": {
+        "title": "Functional Appliance Group Explorer (TPD p397-398)",
+        "types": [
+            {"name": "Tooth-borne passive", "badge": "No Springs", "hemodynamics": "Muscle Stretch", "summary": "Activator, bionator, Herbst."},
+            {"name": "Tooth-borne active", "badge": "Springs, Screws", "hemodynamics": "Added Force", "summary": "Modified activator; twin block in TOP."},
+            {"name": "Tissue-borne", "badge": "Vestibule", "hemodynamics": "Little Tooth Contact", "summary": "Frankel functional regulator."},
+            {"name": "Myotonic", "badge": "Muscle Mass", "hemodynamics": "Passive", "summary": "Depends on muscle mass."},
+            {"name": "Myodynamic", "badge": "Muscle Activity", "hemodynamics": "Active", "summary": "Depends on muscle activity."}
+        ]
+    },
+    "ortho_ch33_vestibular_screen_lip_bumper": {
+        "title": "Screening Appliance Explorer (TPD p398, p403)",
+        "types": [
+            {"name": "Vestibular screen", "badge": "Basic", "hemodynamics": "Labial Folds", "summary": "Stops sucking habits and lip dysfunction."},
+            {"name": "With breathing holes", "badge": "Mouth Breather", "hemodynamics": "Nasal Breathing", "summary": "Re-establishes nasal breathing."},
+            {"name": "With tongue crib", "badge": "Tongue Thrust", "hemodynamics": "Combination", "summary": "Screen and crib together."},
+            {"name": "Lip bumper", "badge": "0.93 mm Tube", "hemodynamics": "Lip Pressure", "summary": "Lip sucking, anchorage, molar distalization."},
+            {"name": "Denholtz", "badge": "Maxillary", "hemodynamics": "Upper Lip", "summary": "Lip bumper of the upper arch."}
+        ]
+    },
+    "ortho_ch33_activator": {
+        "title": "Activator Modification Explorer (TPD p400)",
+        "types": [
+            {"name": "Schwarz bow", "badge": "Elastic Bow", "hemodynamics": "Stepwise", "summary": "Gradual sagittal advancement."},
+            {"name": "Wunderer", "badge": "Class III", "hemodynamics": "Anterior Screw", "summary": "Moves the maxillary part forward."},
+            {"name": "Reduced", "badge": "Like Bionator", "hemodynamics": "Less Acrylic", "summary": "Maxillary anterior acrylic removed."},
+            {"name": "Palate free", "badge": "Open Palate", "hemodynamics": "No Acrylic", "summary": "Palate is free of acrylic."},
+            {"name": "Karwetzky", "badge": "U-Loop", "hemodynamics": "First Molar", "summary": "Two plates joined by a U-loop."}
+        ]
+    },
+    "ortho_ch33_function_regulator": {
+        "title": "Frankel Type Explorer (TPD p401)",
+        "types": [
+            {"name": "FR I", "badge": "Class I, II div 1", "hemodynamics": "Ia, Ib, Ic", "summary": "Ib up to 7 mm overjet, Ic above."},
+            {"name": "FR II", "badge": "Class II", "hemodynamics": "Mandibular Deficiency", "summary": "Division number missing in print."},
+            {"name": "FR III", "badge": "Class III", "hemodynamics": "Maxillary Deficiency", "summary": "For Class III malocclusion."},
+            {"name": "FR IV", "badge": "Open Bite", "hemodynamics": "Bimaxillary", "summary": "Open bite and bimaxillary protrusion."},
+            {"name": "FR V", "badge": "Headgear", "hemodynamics": "Combined", "summary": "Regulator with headgear."}
+        ]
+    },
+    "ortho_ch33_bionator": {
+        "title": "Bionator Type Explorer (TPD p401-402)",
+        "types": [
+            {"name": "Standard", "badge": "Class II div 1", "hemodynamics": "Narrow Arches", "summary": "Anterior palate uncovered."},
+            {"name": "Class III", "badge": "Reversed", "hemodynamics": "Palatal Arch Forward", "summary": "Wire in front of the lower incisors."},
+            {"name": "Open bite", "badge": "Anterior Acrylic", "hemodynamics": "Tongue Barrier", "summary": "Stops tongue thrust."}
+        ]
+    },
+    "ortho_ch33_herbst_jasper": {
+        "title": "Fixed Functional Explorer (TPD p402-403)",
+        "types": [
+            {"name": "Herbst", "badge": "Rigid", "hemodynamics": "Tube and Plunger", "summary": "Upper molar to lower first premolar."},
+            {"name": "Jasper jumper", "badge": "Flexible", "hemodynamics": "Coil Module", "summary": "Seven sizes, 26 to 38 mm."}
+        ]
+    },
+    "ortho_ch33_twin_block": {
+        "title": "Twin Block Visit Explorer (TPD p405-406)",
+        "types": [
+            {"name": "First visit", "badge": "Fit", "hemodynamics": "Measure Overjet", "summary": "Relieve the lingual flange."},
+            {"name": "Second visit", "badge": "10 Days", "hemodynamics": "Trim Upper Block", "summary": "Lower molars 1 mm clear in deep bite."},
+            {"name": "Third visit", "badge": "4 Weeks", "hemodynamics": "Review", "summary": "Keep the labial bow off the incisors."},
+            {"name": "Fourth visit", "badge": "6 Weeks", "hemodynamics": "Trim in Sequence", "summary": "Reduce the overbite."},
+            {"name": "Support phase", "badge": "Stage 2", "hemodynamics": "Inclined Plane", "summary": "Buccal teeth settle in 4 to 6 months."}
+        ]
+    },
+    "ortho_ch33_headgear_chincap_pendulum": {
+        "title": "Orthopedic Appliance Explorer (TOP p431-433)",
+        "types": [
+            {"name": "Headgear", "badge": "400 g a Side", "hemodynamics": "12-16 Hours", "summary": "Restricts the maxilla."},
+            {"name": "Chin cap", "badge": "Class III", "hemodynamics": "Mandible", "summary": "Chin rotates down and back."},
+            {"name": "Pendulum", "badge": "0.032 TMA", "hemodynamics": "Non-compliance", "summary": "Distalizes the upper first molars."},
+            {"name": "Horseshoe", "badge": "Two Plates", "hemodynamics": "Class III", "summary": "Covers all teeth and prevents extrusion."}
+        ]
+    },
     "ortho_ch32_incipient_diagnosis": {
         "title": "Swallowing Type Explorer (TOP p379)",
         "types": [
@@ -2014,6 +2088,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch33_twin_block",
+        "title": "Two Blocks Meeting on a Slope",
+        "clue": "Separate upper and lower plates carry acrylic blocks that meet at a 70 degree slope.",
+        "diagnosis": "Twin block appliance (Clark).",
+        "viva_pearl": "Worn full time, even for meals (TPD p404)."
+    },
+    {
+        "id": "spot_ch33_herbst",
+        "title": "Telescope between the Jaws",
+        "clue": "A metal tube at the upper molar receives a plunger fixed at the lower first premolar.",
+        "diagnosis": "Herbst appliance.",
+        "viva_pearl": "Fixed functional appliance; suits uncooperative patients (TPD p402)."
+    },
+    {
+        "id": "spot_ch33_pendulum",
+        "title": "Palatal Button with Two Springs",
+        "clue": "A large acrylic button on the palate carries two springs running back to the upper first molars.",
+        "diagnosis": "Pendulum appliance.",
+        "viva_pearl": "0.032 TMA springs; non-compliance therapy (TOP p432)."
+    },
+    {
         "id": "spot_ch32_catalan",
         "title": "Sloping Acrylic on the Lower Incisors",
         "clue": "An acrylic plane is cemented on the lower incisors at 45 degrees; one upper incisor bites behind the lower teeth.",
@@ -2793,6 +2888,30 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch33_activator_bionator",
+        "title": "Activator versus Bionator (TPD p399-401)",
+        "table": [
+            ["Bulk", "Activator: bulky", "Bionator: slender and elastic"],
+            ["Developer", "Activator: Andresen and Haupl", "Bionator: Balters"]
+        ]
+    },
+    {
+        "id": "comp_ch33_herbst_jasper",
+        "title": "Herbst versus Jasper Jumper (TPD p402-403)",
+        "table": [
+            ["Rigidity", "Herbst: rigid tube and plunger", "Jasper jumper: flexible coil"],
+            ["Hygiene", "Herbst: plaque and decalcification", "Jasper jumper: easier to maintain"]
+        ]
+    },
+    {
+        "id": "comp_ch33_headgear_chincap",
+        "title": "Headgear versus Chin Cap (TOP p431-432)",
+        "table": [
+            ["Restrains", "Headgear: maxilla", "Chin cap: mandible"],
+            ["Used in", "Headgear: Class II", "Chin cap: Class III"]
+        ]
+    },
     {
         "id": "comp_ch32_prev_inter",
         "title": "Preventive versus Interceptive Orthodontics (TPD p384)",

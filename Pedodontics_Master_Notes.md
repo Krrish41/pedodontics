@@ -90,114 +90,122 @@
 85. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
 86. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
 87. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
-88. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
-89. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
-90. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
-91. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
-92. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
-93. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
-94. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
-95. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
-96. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
-97. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
-98. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
-99. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
-100. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
-101. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
-102. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
-103. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
-104. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
-105. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
-106. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
-107. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
-108. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
-109. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
-110. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-111. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
-112. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
-113. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
-114. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
-115. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
-116. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
-117. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
-118. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
-119. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
-120. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
-121. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
-122. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
-123. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
-124. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
-125. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-126. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
-127. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
-128. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
-129. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
-130. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
-131. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
-132. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
-133. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
-134. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
-135. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
-136. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
-137. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
-138. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
-139. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
-140. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
-141. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
-142. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
-143. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
-144. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
-145. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
-146. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
-147. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
-148. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
-149. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
-150. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
-151. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
-152. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
-153. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
-154. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
-155. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
-156. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
-157. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
-158. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
-159. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
-160. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
-161. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
-162. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-163. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
-164. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
-165. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
-166. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
-167. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
-168. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
-169. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
-170. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-171. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-172. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-173. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-174. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-175. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-176. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-177. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-178. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-179. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-180. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-181. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-182. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-183. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-184. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-185. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-186. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-187. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-188. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-189. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-190. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-191. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-192. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-193. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-194. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-195. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+88. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
+89. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
+90. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
+91. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
+92. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
+93. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
+94. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
+95. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
+96. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
+97. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
+98. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
+99. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
+100. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
+101. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
+102. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
+103. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
+104. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
+105. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
+106. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
+107. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
+108. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
+109. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
+110. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
+111. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
+112. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
+113. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
+114. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
+115. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
+116. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
+117. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
+118. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
+119. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+120. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+121. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+122. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+123. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+124. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+125. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
+126. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
+127. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
+128. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
+129. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
+130. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
+131. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
+132. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
+133. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
+134. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+135. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+136. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
+137. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
+138. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
+139. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
+140. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
+141. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
+142. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
+143. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
+144. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
+145. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
+146. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
+147. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
+148. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
+149. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
+150. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
+151. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
+152. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
+153. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
+154. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
+155. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
+156. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
+157. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
+158. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
+159. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
+160. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
+161. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
+162. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
+163. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
+164. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
+165. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
+166. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
+167. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
+168. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
+169. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
+170. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
+171. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+172. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+173. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+174. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+175. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
+176. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
+177. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
+178. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
+179. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+180. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+181. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+182. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+183. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+184. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+185. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+186. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+187. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+188. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+189. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+190. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+191. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+192. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+193. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+194. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+195. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+196. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+197. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+198. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+199. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+200. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+201. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+202. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+203. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -16171,6 +16179,1156 @@ Draw the central incisors with a **low frenum** and a gap, then the same teeth t
 - What is the drawback of a split labial bow? (Answer: Space may be created between the laterals [TOP p426].)
 - Which appliance suits diastema with increased overjet? (Answer: Hawley's plate with an active labial bow [TOP p426].)
 - How is relapse prevented? (Answer: Long term retention with a bonded multistranded lingual wire [TOP p428].)
+
+
+---
+
+<a id='ortho_ch33_myofunctional_basics'></a>
+## Myofunctional Appliances: Definition, Classification, Effects and Timing
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- A myofunctional appliance harnesses natural forces of the orofacial musculature and transmits them to teeth and alveolar bone (TPD Reference, p397).
+- Roux 1883 studied dolphin tail fins; Haupl 1938 applied the idea to the jaws (TPD p397).
+- Tooth-borne passive, tooth-borne active and tissue-borne; myotonic and myodynamic; removable and fixed; Groups I to III (TPD p397-398).
+- Not used in adults after growth has ceased, nor for individual tooth movement (TPD p398).
+- Best time to start: late mixed dentition, using the pubertal growth spurt (TOP Reference, p433).
+- They retrocline upper incisors and procline lower incisors (TOP p429).
+
+> [!TIP]
+> **Clinical Pearl:** Two questions before choosing one: is the child still growing, and will the child wear it? If either answer is no, a removable functional appliance will fail (TPD p398; TOP p433).
+
+> [!NOTE]
+> **Layman's Intuition — A Sail, Not an Engine:**
+> A fixed brace is an engine that pushes. A functional appliance is a sail: it makes no force of its own, it only turns the wind of the muscles in the right direction.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define myofunctional appliance and give its classification (*TPD questionnaire, p406*). Add the mode of action, advantages and limitations.
+* **Short Notes (5 Marks each):** (a) Effects of functional appliances on the dentoskeletal complex; (b) Limitations of functional appliances; (c) When to treat.
+* **Brief Answers (2 Marks each):** (1) Tissue-borne appliance; (2) Myotonic versus myodynamic; (3) Construction bite; (4) Hybrid appliance; (5) Who studied dolphin tail fins?
+
+
+#### 2. Definitions
+
+* **TPD:** "A myofunctional appliance is defined as an appliance that harnesses the natural forces of the orafacial musculature and transmits it to the teeth and alveolar bone in a predetermined direction." *(TPD Reference, p397; "orafacial" as printed)*
+* **Frankel (1974):** "A functional appliance can be defined as a removable or fixed appliance which favourably changes the soft tissue environment." *(TOP Reference, p428)*
+* **Mills (1991):** "A functional appliance can be defined as a removable or fixed appliance which changes the position of the mandible so as to transmit forces generated by the stretching of the muscles, fascia and/or periosteum, through the acrylic and wirework to the dentition and the underlying skeletal structures." *(TOP p428)*
+
+**Fixed orthodontic versus functional** *(TOP p428)*: fixed appliances generate **mechanical** forces on teeth; functional appliances tap **neuromuscular activity** to alter stresses on teeth and jaw bones.
+
+
+#### 3. History
+
+*(TPD Reference, p397, p398-404)*
+
+| Year | Name | Contribution |
+| :--- | :--- | :--- |
+| **1880** | Kinsley *(spelling as printed)* | "Jumping the bite" |
+| **1883** | Roux | Influence of natural forces and functional stimulation on form: tail fins of **dolphins** |
+| **1902** | Robin | **Monobloc**, the first reported functional appliance *(TOP Reference, p429)* |
+| **1938** | Haupl | Applied Roux's hypothesis to correct jaw and arch deformities; function is inherent in all cells, tissues and organs |
+| **1963** | Graber | Article "The three Ms: Muscles, Malformation, and Malocclusion" |
+
+They are primarily **orthopedic** tools acting on the condylar and sutural areas of the growing child, but they also have orthodontic effects in the dentoalveolar area.
+
+
+#### 4. Classification
+
+**TPD** *(TPD Reference, p397-398)*
+
+| Basis | Type | Meaning and example |
+| :--- | :--- | :--- |
+| **Support** | Tooth-borne **passive** | No springs or screws; depend on soft tissue stretch and muscular activity: activator, bionator, Herbst |
+| | Tooth-borne **active** | Activator and bionator modifications **with springs and screws** for transverse or anteroposterior changes |
+| | **Tissue-borne** | Mostly in the **vestibule**, little or no contact with teeth: functional regulator of Frankel |
+| **Muscle** | **Myotonic** | Depend on muscle **mass** |
+| | **Myodynamic** | Depend on muscle **activity** |
+| **Removal** | **Removable** | Patient removes and inserts |
+| | **Fixed** | Fitted by the operator; cannot be removed at will |
+| **Force transmission** | **Group I** | Muscle force directly to teeth: oral screen, inclined planes |
+| | **Group II** | Reposition the mandible; resultant force to teeth and other structures: activator, bionator |
+| | **Group III** | Reposition the mandible but act from the vestibule outside the arch: Frankel, vestibular screen |
+
+**TOP** *(TOP Reference, p428)*: removable or fixed; tooth borne passive (bionator), tooth borne active (**Clark twin block**), tissue borne (Frankel). Also by components: the **hybrid appliance**.
+
+**Three basic components of a hybrid appliance** *(TOP p428)*
+
+1. **Eruption: biteplanes.** Anterior, flat or inclined, in acrylic or wire. Encourage **differential eruption** and remove intercuspal interferences.
+2. **Linguofacial muscle balance: shields or screens.** By the **equilibrium theory**, teeth move in response to any alteration in the balance between tongue and lips or cheeks. Shields hold the lips and cheeks away, permitting unopposed buccal movement.
+3. **Mandibular repositioning: construction or working bite.** Displacing the mandible from rest stretches the muscles; reflex activity tends to restore it.
+
+
+#### 5. Action and Effects
+
+**Action in TPD** *(TPD Reference, p397)*
+
+* **Orthopedic:** accelerate condylar growth; remodel the **glenoid fossa**; restrictive influence on growth; change the direction of jaw growth.
+* **Dentoalveolar:** changes in sagittal, transverse and vertical directions.
+* **Muscular:** improve the tonicity of orofacial muscles.
+
+**Rationale** *(TOP Reference, p429)*: a **new pattern of function**, directed by the appliance, leads to a **new morphologic pattern**. Evidence comes from animal experiments and human cephalometric studies.
+
+**Effects reviewed by Dare and Nixon (1999)** *(TOP p429)*
+
+| Tissue | Effects |
+| :--- | :--- |
+| **Skeletal** | Growth at the condyles; some growth restriction of the maxilla |
+| **Dentoalveolar** | Inhibits downward and forward eruption of maxillary teeth; **retroclines upper incisors**; **proclines lower incisors**; intrudes the lower labial segment; levels the curve of Spee and tips the occlusal plane |
+| **Soft tissue** | Removes the **lip trap** and improves lip competence; removes adaptive tongue activity; lowers the rest position of the mandible; removes pressure from cheeks and lips |
+
+
+#### 6. Indications and When to Treat
+
+**Indications** *(TOP Reference, p428-429)*
+
+* **Alone:** mild skeletal discrepancy, proclined upper incisors, no dental crowding.
+* **With fixed appliances:** most common use; improves the anteroposterior relation first, reduces the amount of fixed therapy, and may reduce the need for **orthognathic surgery**, particularly in Class II.
+* **Interceptive:** to use the growth-enhancing effect, and to reduce prominence of proclined upper incisors, which are susceptible to **trauma**.
+
+**When to treat** *(TOP p433)*
+
+* Best time to start: **late mixed dentition**. For example, a medium opening activator for early reduction of a deep overbite and for sagittal correction.
+* Assess girls, boys and early maturers **individually**.
+* Use the **pubertal growth spurt** for growth restraint or enhancement.
+* **Maxilla:** growth is retarded, so growth left after treatment may cause **recurrence**. **Mandible:** growth is enhanced with the help of the spurt. The spurt cannot be predicted with great accuracy from stature, so some authors question the use.
+
+
+#### 7. Advantages and Limitations
+
+**Advantages** *(TPD Reference, p398)*: eliminate abnormal muscle function; can start in the mixed dentition; avoid psychological disturbance; less chairside time, being made in the laboratory; do not interfere with oral hygiene; fewer visits.
+
+**Limitations**
+
+| TPD *(p398)* | TOP *(p433)* |
+| :--- | :--- |
+| Not in adults after growth has ceased | Needs a favourable **horizontal growth pattern** in Class II correction |
+| No individual tooth movement | Discomfort, as upper and lower teeth are joined |
+| Depend on patient wear and cooperation | Depend on compliance |
+| May need pre-functional tooth movement | Removed during mastication, when the strongest forces act |
+| Fixed therapy may be needed to finish | Two-stage treatment may add **up to 18 months** |
+| | May interfere with speech; needs laboratory resources; high cost |
+
+**Conflict (cost):** TOP lists **high cost** *(p433)*; TPD calls the activator **economical** *(p400)*.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** myotonic or myodynamic? Myo**tonic**: muscle **mass**; myo**dynamic**: muscle **activity** *(TPD p397)*.
+* **Catch question:** the only true tissue-borne appliance? **Functional regulator** *(TOP p431)*.
+* **Catch question:** what happens to the lower incisors? They are **proclined** *(TOP p429)*.
+* **Catch question:** first reported functional appliance? **Monobloc**, Robin 1902 *(TOP p429)*.
+
+
+#### 9. Must-Draw Diagram: Classification
+
+Draw a tree: **tooth-borne passive, tooth-borne active, tissue-borne**, with examples, then the paired terms **myotonic and myodynamic, removable and fixed**, and Groups I to III. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Tooth-Borne versus Tissue-Borne Appliances (TPD p397; TOP p428)
+
+| Feature | Tooth-borne | Tissue-borne |
+| --- | --- | --- |
+| Contact with teeth | Yes | Little or none |
+| Site | Within the arches | Mostly the vestibule |
+| Example | Activator, bionator, twin block | Frankel functional regulator |
+
+
+##### Fixed Orthodontic versus Functional Appliance (TPD p398; TOP p428)
+
+| Feature | Fixed orthodontic | Functional |
+| --- | --- | --- |
+| Source of force | Mechanical | Neuromuscular activity |
+| Main effect | Tooth movement | Orthopedic, in a growing child |
+| Detailing of teeth | Possible | Not possible |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Classification tree of functional appliances with one example of each type.
+
+
+### High-Yield Viva Voce Pearls
+- Define a myofunctional appliance. (Answer: An appliance that harnesses the natural forces of the orofacial musculature and transmits them to the teeth and alveolar bone in a predetermined direction [TPD p397].)
+- What did Roux study in 1883? (Answer: The tail fins of dolphins, to show that function influences form [TPD p397].)
+- Who applied Roux's hypothesis to the jaws? (Answer: Haupl, 1938 [TPD p397].)
+- What are the three Ms of Graber? (Answer: Muscles, malformation and malocclusion [TPD p397].)
+- Name three tooth-borne passive appliances. (Answer: Activator, bionator and Herbst [TPD p397].)
+- What is a tooth-borne active appliance? (Answer: One with springs or screws, such as a modified activator; TOP gives the twin block [TPD p397; TOP p428].)
+- Which appliances are Group I? (Answer: Oral screen and inclined planes [TPD p398].)
+- Which group contains the Frankel appliance? (Answer: Group III [TPD p398].)
+- What are the three components of a hybrid appliance? (Answer: Biteplanes, shields or screens, and a construction bite [TOP p428].)
+- State the equilibrium theory. (Answer: Teeth move in response to altered balance between the tongue and the lips and cheeks [TOP p428].)
+- What are the soft tissue effects? (Answer: Removal of the lip trap, better lip competence, less adaptive tongue activity and lower mandibular rest position [TOP p429].)
+- Why not use them in adults? (Answer: Growth has ceased [TPD p398].)
+- When is the best time to start? (Answer: Late mixed dentition [TOP p433].)
+- How much can two-stage treatment prolong therapy? (Answer: Up to 18 months [TOP p433].)
+
+
+---
+
+<a id='ortho_ch33_vestibular_screen_lip_bumper'></a>
+## Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer
+**Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- The vestibular screen is the basic appliance for screening therapy (TPD Reference, p398).
+- It breaks contact between the tongue tip and lower lip, a vestige of infantile suckling (TPD p398).
+- Models are covered with 2 to 3 mm of wax over the labial surfaces (TPD p399).
+- No holding ring: it might interfere with lip seal (TPD p399).
+- The lip bumper is a combined removable-fixed appliance in 0.93 mm round molar tubes (TPD p403).
+- In the maxilla it is called the Denholtz appliance (TPD p403).
+
+> [!TIP]
+> **Clinical Pearl:** In a hyperkinetic child with finger sucking and tongue thrust, begin with a vestibular shield: it is more likely to succeed and causes less psychologic trauma (TPD p398).
+
+> [!NOTE]
+> **Layman's Intuition — A Windbreak in the Garden:**
+> Young plants lean when the wind blows from one side. Put a screen on that side and they straighten by themselves.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Write a note on vestibular screen (*TPD questionnaire, p406*); (b) What are the uses of lip bumper? (*TPD p406*); (c) Fabrication of the vestibular screen.
+* **Brief Answers (2 Marks each):** (1) Modifications of the vestibular screen; (2) Denholtz appliance; (3) Why is there no holding ring?; (4) Pre-orthodontic trainer.
+
+
+#### 2. Vestibular Screen: Action and Modifications
+
+*(TPD Reference, p398)*
+
+* Basic appliance for **screening therapy**.
+* Eliminates abnormal **sucking habits and lip dysfunction**, if properly made and worn.
+* Helps establish a proper **lip seal**, and indirectly influences tongue posture.
+* Interrupts contact between the **tip of the tongue and the lower lip**, a vestige of the infantile suckling pattern, and so creates a **somatic swallowing pattern**.
+
+**Modifications:** lower lip shield; tongue crib; combination of vestibular screen and tongue crib; vestibular screen with **breathing holes**.
+
+
+#### 3. Vestibular Screen: Indications
+
+*(TPD Reference, p398)*
+
+**Deciduous dentition**
+
+* Acquired malocclusions from abnormal habits, by eliminating abnormal perioral muscle function.
+* **Pretreatment** before a later activator, to reduce severity.
+* **Hyperkinetic children**, or those with potential behavior problems, with persistent finger sucking and tongue thrust.
+* **Nasorespiratory problems:** breathing holes help re-establish nasal breathing.
+
+**Mixed dentition**
+
+* With other appliances, if screens alone cannot correct.
+* Pretreatment, to eliminate abnormal perioral muscle function.
+* **Retention** adjunct in dentofacial orthopedic therapy.
+
+
+#### 4. Vestibular Screen: Fabrication
+
+*(TPD Reference, Flow chart 33.1, p399; read from the page image)*
+
+1. Take impressions of the upper and lower arch and make **plaster models**.
+2. Articulate the models and cover the **labial surfaces** with **2 to 3 mm of wax**.
+3. Make the shield in **self curing acrylic** over the wax relief.
+4. The completed screen should contact **only the upper and lower labial folds** during anterior positioning of the mandible.
+5. Make it **without a holding ring**, which might interfere with the desired lip seal.
+
+
+#### 5. Lip Bumper
+
+*(TPD Reference, p403-404)* Also called lip plumper (printed "lip plumber"). A **combined removable fixed** appliance, a modified vestibular screen for applying or eliminating muscular force.
+
+**Design**
+
+* Thick **stainless steel wire** from one molar to the opposite molar, lying **away from the anterior teeth**.
+* Inserted into **round molar tubes of 0.93 mm** diameter soldered to bands on the first molars.
+* Canine to canine part may be reinforced with **acrylic**.
+* Mostly mandibular; the maxillary version is the **Denholtz appliance**.
+
+**Uses**
+
+1. Lower lip habits such as **lip sucking**.
+2. **Hyperactive mentalis**, which flattens or crowds the lower anteriors.
+3. **Augmenting anchorage.**
+4. **Distalizing** the first molars.
+5. **Space regainer** where the lower molar has drifted mesially after early loss of deciduous molars.
+
+
+#### 6. Pre-Orthodontic Trainer
+
+*(TOP Reference, p432-433)*
+
+* **Starting (blue) trainer:** only a light force on the teeth.
+* After **6 to 8 months**, the **firmer (pink) trainer:** a much higher force on malaligned anterior teeth.
+* Principle: as in the **straight wire technique**, light wire first, then firmer.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** where does the screen touch? Only the **labial folds** *(TPD p399)*.
+* **Catch question:** which group is the vestibular screen? **Group III**, with Frankel; the oral screen is listed in **Group I** *(TPD p398)*.
+* **Catch question:** blue or pink first? **Blue**, the light one *(TOP p432)*.
+
+
+#### 8. Must-Draw Diagram: Vestibular Screen and Lip Bumper
+
+Draw a side view of the **vestibular screen** between the lips and incisors, touching only the labial folds, and an occlusal view of the **lip bumper** with its wire, acrylic pad and molar tubes. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Vestibular Screen versus Lip Bumper (TPD p398-399, p403)
+
+| Feature | Vestibular screen | Lip bumper |
+| --- | --- | --- |
+| Type | Removable | Combined removable-fixed |
+| Material | Self curing acrylic | Thick steel wire with acrylic pad |
+| Support | Labial folds | Tubes on first molar bands |
+| Extra use | Breathing holes for mouth breathers | Molar distalization, anchorage |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Vestibular screen in side view and lip bumper in occlusal view.
+
+
+### High-Yield Viva Voce Pearls
+- What is the basic appliance of screening therapy? (Answer: The vestibular screen [TPD p398].)
+- Name its modifications. (Answer: Lower lip shield, tongue crib, screen with tongue crib, and screen with breathing holes [TPD p398].)
+- How does it change swallowing? (Answer: It interrupts contact between the tongue tip and lower lip and creates a somatic pattern [TPD p398].)
+- How thick is the wax relief? (Answer: 2 to 3 mm over the labial surfaces [TPD p399].)
+- Which acrylic is used? (Answer: Self curing acrylic [TPD p399].)
+- Why is there no holding ring? (Answer: It might interfere with lip seal [TPD p399].)
+- Why are breathing holes added? (Answer: To help re-establish normal nasal breathing [TPD p398].)
+- What type of appliance is a lip bumper? (Answer: A combined removable-fixed appliance [TPD p403].)
+- What is the diameter of the molar tube? (Answer: 0.93 mm [TPD p403].)
+- What is a Denholtz appliance? (Answer: A maxillary lip bumper [TPD p403].)
+- Give four uses of a lip bumper. (Answer: Lip sucking, hyperactive mentalis, anchorage and distalizing first molars [TPD p403].)
+- What are the two stages of the pre-orthodontic trainer? (Answer: Light blue trainer, then a firmer pink one after 6 to 8 months [TOP p432-433].)
+
+
+---
+
+<a id='ortho_ch33_activator'></a>
+## Activator
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Viggo Andresen first used it as a biomechanical working retainer; with Haupl he named it activator (TPD Reference, p399).
+- It activates muscle forces: loosely fitting, the mandible must move forward to engage it (TPD p399).
+- Construction bite: advance 4 to 5 mm, open 2 to 3 mm beyond the freeway space (TPD p399).
+- Upper labial bow of 0.8 to 0.9 mm wire (TPD p399).
+- Typical indication: Class II division 1 with deep bite (TOP Reference, p429).
+- Contraindicated in crowded Class I and severely proclined lower incisors (TPD p400).
+
+> [!TIP]
+> **Clinical Pearl:** If the overjet is more than 10 mm, advance the mandible in stages, not in one construction bite (TOP p429).
+
+> [!NOTE]
+> **Layman's Intuition — A Loose Shoe:**
+> Because the shoe is loose, the foot must grip to keep it on. The activator is loose on purpose: the jaw must come forward to hold it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the indications, contraindications, mode of action and modifications of activator (*TPD questionnaire, p406*).
+* **Short Notes (5 Marks each):** (a) Construction bite; (b) Modifications of the activator; (c) Trimming of the activator.
+* **Brief Answers (2 Marks each):** (1) Monobloc; (2) Why the name activator?; (3) Wunderer's modification; (4) Wear time.
+
+
+#### 2. History
+
+*(TPD Reference, p398-399)*
+
+* **Kinsley (1880)**, "Jumping the bite" for mandibular retrusion: a vulcanite palatal plate with an **anterior incline** that guided the mandible forward without tipping the lower incisors.
+* **Hotz** used the appliance in deep bite retrognathism.
+* **Robin**, the **monoblock**: positioned the mandible forward in **glossoptosis** and severe mandibular retrognathism.
+* **Viggo Andresen (1908):** a modified Kinsley plate, with vertical extensions on the lingual surfaces of the mandibular teeth, as a **retainer for his daughter** over the summer vacation after fixed treatment of a distoocclusion. The bite kept improving: "biomechanical working retainer".
+* **Andresen and Karl Haupl** (University of Oslo) called it the **activator**, for its ability to activate muscle forces.
+
+**Conflict (dates):** TPD gives Andresen **1908** *(p399)*. TOP says Robin designed the monobloc in **1902**, Andresen modified it in **1936**, and it was termed activator in **1957** *(TOP Reference, p429)*.
+
+
+#### 3. Mode of Action
+
+*(TPD Reference, p399)* According to Andresen and Haupl it induces **musculoskeletal adaptation** by a **new pattern of mandibular closure**.
+
+Loose fit, so the patient moves the mandible forward to engage it: **elevator muscles stretch**: **kinetic energy** is generated, which causes:
+
+1. Prevention of further forward growth of the maxillary dentoalveolar process.
+2. Distal movement of the maxillary dentoalveolar process.
+3. A reciprocal **forward force on the mandible**.
+4. **Condylar adaptation** by backward and upward growth.
+
+
+#### 4. Construction Bite
+
+**Definition** *(TPD Reference, p399)*: "The construction bite is an intermaxillary wax record used to relate the mandible to the maxilla in three dimensions of space." The mandible is moved forward and the bite opened.
+
+| Author | Horizontal | Vertical |
+| :--- | :--- | :--- |
+| **TPD** *(p399)* | 4 to 5 mm advancement in most cases | 2 to 3 mm beyond the freeway space |
+| **TOP, general rule** *(TOP Reference, p429)* | Edge to edge, or 2 mm less than maximum protrusion | 5 mm posteriorly |
+| **Schwarz (1956)** *(TOP p429)* | Half of the individual's maximum range | |
+| **Woodside (1977)** *(TOP p429)* | 3.0 mm distal to the most protrusive position | |
+
+Overjet of **more than 10 mm**: **stage-wise** advancement *(TOP p429)*.
+
+
+#### 5. Parts, Trimming and Wear
+
+**Parts** *(TPD Reference, p399)*
+
+* **Wire:** upper labial bow, **0.8 to 0.9 mm**.
+* **Acrylic:** maxillary, mandibular and interocclusal parts.
+
+**Trimming** *(p400)*
+
+* **Vertical:** to extrude or intrude teeth.
+* **Sagittal:** to protrude or retrude anterior teeth; buccal teeth can be moved mesially or distally.
+* **Transverse:** acrylic is left in contact with the lingual surfaces of teeth to be moved transversely.
+
+**Wear**
+
+* TPD *(p399)*: convince and teach the patient; **2 to 3 hours a day in the first week**; from the second week up to **3 hours a day and while sleeping**.
+* TOP *(TOP Reference, p431)*: designed for night wear. An **8 mm** overjet may need **10 to 12 months**; less with wear of **more than 14 hours a day**.
+
+
+#### 6. Indications and Contraindications
+
+| Indications | Contraindications |
+| :--- | :--- |
+| Class II division 1, Class II division 2, Class III *(both books)* | Class I with crowding *(TPD Reference, p400; TOP Reference, p429)* |
+| Class I open bite, deep bite *(TPD p400)* | Excess lower facial height and extreme vertical mandibular growth *(TPD p400)* |
+| Before fixed therapy, to improve skeletal jaw relation *(TPD p400)* | Severely proclined lower incisors *(TPD p400)* |
+| Post-treatment retention *(TPD p400)* | Nasal stenosis from structural problems *(TPD p400)* |
+| Lack of vertical development *(TPD p400)* | Non growing children: limited application *(TPD p400)* |
+| Typical: **Class II division 1 with deep bite** *(TOP p429)* | Where individual tooth movement is needed *(TOP p429)* |
+
+
+#### 7. Advantages and Disadvantages
+
+*(TPD Reference, p400)*
+
+* **Advantages:** uses existing jaw growth; minimal oral hygiene problems; long interval between appointments; short appointments; economical.
+* **Disadvantages:** needs good cooperation; no precise detailing and finishing; may produce moderate **mandibular rotation**.
+
+
+#### 8. Modifications
+
+*(TPD Reference, p400)*
+
+| Modification | Feature |
+| :--- | :--- |
+| **Bow activator of AM Schwarz** | Two portions joined by an **elastic bow**; allows **stepwise sagittal advancement** |
+| **Wunderer's** | **Class III**: portions joined by an **anterior screw**; opening it moves the maxillary part anteriorly with a reciprocal backward thrust on the mandible |
+| **Reduced activator** | Resembles a bionator; acrylic removed from the maxillary anterior area, leaving a small flange on the palatal slopes; halves may be joined by a palatal wire |
+| **Palate free activator** | Palate free of acrylic |
+| **Karwetzky** | Plates joined by a **U-loop** at the first permanent molar |
+| **Herreus** *(as printed)* | Overcompensates the neutral position of the mandible in the wax bite by sealing the appliance firmly against the maxillary arch |
+
+
+#### 9. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** for whom was the first activator made? Andresen's **daughter** *(TPD p399)*.
+* **Catch question:** does it fit tightly? **No, loosely** *(TPD p399)*.
+* **Catch question:** condyle grows which way? **Backward and upward** *(TPD p399)*.
+* **Catch question:** Schwarz or Wunderer for Class III? **Wunderer** *(TPD p400)*.
+
+
+#### 10. Must-Draw Diagram: Action of the Activator
+
+Draw a side view with the **acrylic block** between the jaws and the **upper labial bow**, arrows showing the mandible forward and the maxillary teeth held back. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Activator versus Bionator (TPD p399-401; TOP p431)
+
+| Feature | Activator | Bionator |
+| --- | --- | --- |
+| Bulk | Bulky | Less bulky, more elastic; open activator |
+| Maxillary anterior region | Covered | Uncovered |
+| Wear | Mainly night, up to 14 hours or more | Day and night for maximum benefit |
+| Developed by | Andresen and Haupl | Balters |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Side view of the activator with its labial bow and the direction of forces on the maxilla and mandible.
+
+
+### High-Yield Viva Voce Pearls
+- Who first used the activator? (Answer: Viggo Andresen, 1908 [TPD p399].)
+- What was it called at first? (Answer: Biomechanical working retainer [TPD p399].)
+- Why was it named activator? (Answer: It activates the muscle forces [TPD p399].)
+- Who introduced jumping the bite? (Answer: Kinsley, 1880, as printed [TPD p398].)
+- What was Robin's appliance called and for whom? (Answer: Monoblock, for glossoptosis and severe mandibular retrognathism [TPD p399].)
+- How does the activator generate force? (Answer: It stretches the elevator muscles and generates kinetic energy [TPD p399].)
+- Define construction bite. (Answer: An intermaxillary wax record relating the mandible to the maxilla in three dimensions [TPD p399].)
+- How much is the mandible advanced? (Answer: 4 to 5 mm, with the bite 2 to 3 mm beyond the freeway space [TPD p399].)
+- What does Woodside advise? (Answer: 3 mm distal to the most protrusive position [TOP p429].)
+- What wire is used for the labial bow? (Answer: 0.8 to 0.9 mm [TPD p399].)
+- Give three contraindications. (Answer: Crowded Class I, severely proclined lower incisors and extreme vertical growth [TPD p400].)
+- How long does an 8 mm overjet take? (Answer: 10 to 12 months [TOP p431].)
+- Which modification has an elastic bow? (Answer: The bow activator of Schwarz [TPD p400].)
+- Which modification has a U-loop? (Answer: Karwetzky's [TPD p400].)
+
+
+---
+
+<a id='ortho_ch33_function_regulator'></a>
+## Function Regulator (Frankel Appliance)
+**Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Developed by Rolf Frankel of Germany; also called vestibular and oral gymnastic appliance (TPD Reference, p400).
+- The only true tissue-borne appliance (TOP Reference, p431).
+- Buccal shields and lip pads pull on the periosteum, causing bone formation (TPD p400).
+- FR I for Class I and Class II division 1; FR III for Class III; FR IV for open bite; FR V with headgear (TPD p401).
+- FR Ib up to 7 mm overjet, FR Ic above 7 mm (TPD p401).
+- Full time wear only after 8 weeks (TPD p401).
+
+> [!TIP]
+> **Clinical Pearl:** Build up the wear slowly: 2 to 4 hours a day at first and full time only after 8 weeks, because the pads work on tissues that are not used to them (hours TPD p401; the reason is extra).
+
+> [!NOTE]
+> **Layman's Intuition — Tent Poles in the Cheek:**
+> The shields hold the cheeks out like tent poles. Inside the tent the arch has room to widen.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** What is Frankel appliance and what are its various types? (*TPD questionnaire, p406*)
+* **Short Notes (5 Marks each):** (a) Mode of action of the Frankel appliance; (b) Types of function regulator.
+* **Brief Answers (2 Marks each):** (1) Buccal shield; (2) Lip pads; (3) FR III; (4) Wear time of the Frankel appliance.
+
+
+#### 2. Introduction and Main Effects
+
+Developed by **Professor Rolf Frankel of Germany**. Also called **Frankel appliance, vestibular appliance and oral gymnastic appliance** *(TPD Reference, p400)*.
+
+**Two main treatment effects** *(p400)*
+
+1. Serves as a **template** against which the craniofacial muscles function; its framework balances the environment artificially and promotes a normal pattern of muscle activity.
+2. **Removes muscle forces** in labial and buccal areas that restrict skeletal growth.
+
+**TOP** *(TOP Reference, p431)*: the only true **tissue-borne** appliance, though its wirework extends onto the occlusal surfaces of the maxillary canines and first permanent molars. Mostly vestibular; works by altering mandibular posture and the contour with the dentition. Enhances eruption, and corrects anteroposterior and lateral discrepancies.
+
+
+#### 3. Mode of Action
+
+*(TPD Reference, p400-401)*
+
+| Action | How |
+| :--- | :--- |
+| **More transverse and sagittal intraoral space** | **Buccal shields and lip pads** remove abnormal perioral forces and favor forces from within. Their constant outward pull passes through fibers inserted into the **periosteum**: bone forms, and the dentoalveolar shell moves laterally |
+| **More vertical space** | Kept free of the posterior teeth, which are **free to erupt** |
+| **Mandibular protraction** | The **lingual pad** guides the mandible to a more mesial position |
+| **Muscle function adaptation** | Pads and shields **massage** soft tissue and improve blood circulation; loosen tight muscles and improve tone. The **lip pad** prevents mentalis hyperactivity, eliminates lip trap and helps lip seal |
+
+
+#### 4. Types
+
+*(TPD Reference, p401)*
+
+| Type | Use |
+| :--- | :--- |
+| **FR I** | Class I and Class II division 1 |
+| **FR Ia** | Class I with minor crowding, deep bite |
+| **FR Ib** | Class II division 1, overjet **not exceeding 7 mm** |
+| **FR Ic** | Class II division 1, overjet **more than 7 mm** |
+| **FR II** | Class II division *(the division number is missing in print)* |
+| **FR III** | Class III |
+| **FR IV** | Open bite and bimaxillary protrusion |
+| **FR V** | Incorporates **headgear** |
+
+**Print point:** the entry for FR II stops at "Class II div" *(p401)*. `TPD` Chapter 32 uses FR-II for Class II from **mandibular deficiency** *(p395)*. Standard teaching gives FR II for Class II divisions 1 and 2 *(extra, not in the source)*.
+
+
+#### 5. Wear and Advancement
+
+**Wear time** *(TPD Reference, p401)*
+
+* First 2 weeks: **2 to 4 hours a day**.
+* After 3 weeks: **4 to 6 hours a day**.
+* After 8 weeks: **full time**.
+
+**Advancement** *(TOP Reference, p431)*: Frankel advises **2 to 3 mm every 4 to 5 months**, and **notching the maxillary teeth** to aid retention.
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** how can shields form bone? By pull on the **periosteum** *(TPD p400)*.
+* **Catch question:** which part protrudes the mandible? The **lingual pad** *(TPD p400)*.
+* **Catch question:** which part controls the mentalis? The **lip pad** *(TPD p401)*.
+* **Catch question:** cut-off between FR Ib and Ic? **7 mm** overjet *(TPD p401)*.
+
+
+#### 7. Must-Draw Diagram: Action of Shields and Pads
+
+Draw a cross-section through the molars with the **buccal shields** standing away from the teeth, arrows of **periosteal pull**, and teeth moving outwards; add a side view with **lip pad and lingual pad**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Frankel Appliance versus Activator (TPD p397-401; TOP p431)
+
+| Feature | Frankel | Activator |
+| --- | --- | --- |
+| Support | Tissue-borne | Tooth-borne |
+| Site | Vestibule | Inside the arches |
+| Group | III | II |
+| Wear | Full time after 8 weeks | Mainly while sleeping |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Cross-section showing buccal shields and periosteal pull, with a side view of the lip pad and lingual pad.
+
+
+### High-Yield Viva Voce Pearls
+- Who developed the function regulator? (Answer: Professor Rolf Frankel of Germany [TPD p400].)
+- What are its other names? (Answer: Vestibular appliance and oral gymnastic appliance [TPD p400].)
+- Why is it called tissue-borne? (Answer: It lies mostly in the vestibule with little or no contact with the teeth [TPD p397].)
+- How do the shields cause bone formation? (Answer: They pull on fibers inserted into the periosteum [TPD p400].)
+- Why do posterior teeth erupt? (Answer: The appliance is kept free of them [TPD p400].)
+- What does the lingual pad do? (Answer: Guides the mandible to a more mesial position [TPD p400].)
+- What does the lip pad do? (Answer: Prevents mentalis hyperactivity, eliminates lip trap and helps lip seal [TPD p401].)
+- What is FR III used for? (Answer: Class III malocclusion [TPD p401].)
+- What is FR IV used for? (Answer: Open bite and bimaxillary protrusion [TPD p401].)
+- Which type has headgear? (Answer: FR V [TPD p401].)
+- When is full time wear begun? (Answer: After 8 weeks [TPD p401].)
+- How fast does Frankel advance the mandible? (Answer: 2 to 3 mm every 4 to 5 months [TOP p431].)
+
+
+---
+
+<a id='ortho_ch33_bionator'></a>
+## Bionator
+**Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Developed by Balters; less bulky and more elastic than the activator (TPD Reference, p401).
+- Called an open activator because of its reduced bulk (TOP Reference, p431).
+- Three types: standard, Class III (reversed) and open bite (TPD p401-402; TOP p431).
+- Palatal arch 1.2 mm, kept 1 mm from the mucosa; vestibular wire 0.9 mm (TPD p402).
+- In the Class III type the palatal arch is reversed (TPD p402; TOP p431).
+- Best in well-aligned Class II division 1 with a retruded mandible (TPD p402).
+
+> [!TIP]
+> **Clinical Pearl:** The vestibular wire stays a sheet of paper's thickness away from the incisors. If it touches them it becomes a retracting bow, not a muscle screen (thickness TPD p402; the reason is extra).
+
+> [!NOTE]
+> **Layman's Intuition — The Activator on a Diet:**
+> Same idea, less plastic. With the front of the palate open the child can speak and wear it by day.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Explain the Bionator (*TPD questionnaire, p406*).
+* **Short Notes (5 Marks each):** (a) Types of bionator; (b) Wire components of the standard bionator.
+* **Brief Answers (2 Marks each):** (1) Why is it called an open activator?; (2) Palatal arch; (3) Reverse bionator; (4) Indications.
+
+
+#### 2. Introduction
+
+* Developed by **Balters** (printed "Batlers" in TPD) in the **early 1950s** *(TPD Reference, p401)*.
+* Much in common with the activator, but **less bulky and more elastic** *(TPD p401)*.
+* Termed **"open activators"** for their reduced bulk *(TOP Reference, p431)*.
+* Maximum benefit when worn **day and night** *(TOP p431)*.
+
+**Conflict (date):** TPD early **1950s** *(p401)*; TOP **1964** *(p431)*.
+
+
+#### 3. Standard Appliance
+
+**Use:** Class II division 1, and Class I with **narrow dental arches** *(TPD Reference, p401)*; a **deficient mandible** *(TOP Reference, p431)*.
+
+**Acrylic** *(TPD p401)*
+
+* Slender body on the lingual aspect of the mandibular arch and part of the maxillary arch, up to the **distal of the first permanent molars**.
+* Maxillary plate covers only molars and premolars; the **anterior region is uncovered**.
+* Extends **2 mm below the gingival margin**.
+* Interocclusal acrylic over **half of the occlusal surface** of some buccal teeth stabilizes it. Selective trimming guides eruption *(TOP p431)*.
+
+**Wire** *(TPD p402)*
+
+| Wire | Size | Course |
+| :--- | :--- | :--- |
+| **Palatal arch** | **1.2 mm** | Emerges opposite the middle of the first premolars, follows the palate to the distal of the first permanent molars; **1 mm away from the mucosa**. Its loop controls tongue position *(TOP p431)* |
+| **Vestibular wire** | **0.9 mm** steel | Emerges below the contact of upper canine and premolar, rises vertically, runs distally along the middle of the upper premolar crowns, bends round mesial to the molar, runs at the level of the lower papilla to the mandibular canine, then to the upper canine; mirror image on the other side. A **sheet of paper** away from the incisors; lateral parts away from the teeth, to allow expansion. Buccal extensions reduce muscle forces *(TOP p431)* |
+
+
+#### 4. Class III and Open Bite Appliances
+
+**Class III (reversed) appliance**
+
+* Used in **mandibular prognathism** *(TPD Reference, p402)*; to stimulate an **underdeveloped maxilla** *(TOP Reference, p431)*.
+* Acrylic similar; some is left **between the teeth** *(TOP p431)*.
+* **Palatal arch reversed**, its rounded arch anterior; the vestibular wire runs **in front of the lower incisors** *(TPD p402)*.
+
+**Open bite appliance**
+
+* Maxillary acrylic also **covers the anterior area** *(TPD p402)*.
+* Stops the tongue thrusting between the teeth, the cause in most cases *(TPD p402)*; inhibits abnormal tongue posture or function *(TOP p431)*.
+
+
+#### 5. Indications
+
+*(TPD Reference, p402)*
+
+* **Class II division 1** with: well-aligned arches; retruded mandible; skeletal discrepancy not very severe; labial tipping of upper incisors.
+* **Class III**, with the reverse bionator.
+* **Open bite.**
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which wire is thicker? The **palatal arch**, 1.2 mm; the vestibular wire is 0.9 mm *(TPD p402)*.
+* **Catch question:** which bionator covers the anterior palate? The **open bite** type *(TPD p402)*.
+* **Catch question:** which way does the palatal arch open in Class III? It is **reversed** *(TPD p402)*.
+
+
+#### 7. Must-Draw Diagram: Standard and Reversed Bionator
+
+Draw occlusal views of the **standard** bionator (arch curving to the back) and the **Class III** bionator (arch curving to the front), labelling the 1.2 mm palatal arch and 0.9 mm vestibular wire. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three Types of Bionator (TPD p401-402; TOP p431)
+
+| Feature | Standard | Class III | Open bite |
+| --- | --- | --- | --- |
+| Use | Class II division 1, narrow Class I | Mandibular prognathism | Tongue thrust open bite |
+| Palatal arch | Curve towards the molars | Reversed, curve anterior | Not described separately |
+| Anterior maxillary acrylic | Absent | As standard | Present |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Occlusal views of the standard and Class III bionators with wire sizes.
+
+
+### High-Yield Viva Voce Pearls
+- Who developed the bionator? (Answer: Balters [TPD p401; TOP p431].)
+- How does it differ from the activator? (Answer: It is less bulky and more elastic [TPD p401].)
+- What is an open activator? (Answer: A bionator, from its reduced bulk [TOP p431].)
+- Name the three types. (Answer: Standard, Class III and open bite [TPD p401-402].)
+- What is the diameter of the palatal arch? (Answer: 1.2 mm [TPD p402].)
+- What is the diameter of the vestibular wire? (Answer: 0.9 mm [TPD p402].)
+- How far is the palatal arch from the mucosa? (Answer: 1 mm [TPD p402].)
+- How far below the gingival margin does the acrylic go? (Answer: 2 mm [TPD p401].)
+- How far is the vestibular wire from the incisors? (Answer: The thickness of a sheet of paper [TPD p402].)
+- How is the Class III bionator different? (Answer: Reversed palatal arch, and vestibular wire in front of the lower incisors [TPD p402].)
+- Why does the open bite type cover the anterior area? (Answer: To stop the tongue thrusting between the teeth [TPD p402].)
+- Give the features of an ideal Class II case. (Answer: Well-aligned arches, retruded mandible, mild skeletal discrepancy and labially tipped upper incisors [TPD p402].)
+
+
+---
+
+<a id='ortho_ch33_herbst_jasper'></a>
+## Fixed Functional Appliances: Herbst and Jasper Jumper
+**Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Herbst: fixed functional appliance by Emil Herbst, early 1900s; popularized again by Pancherz in 1979 (TPD Reference, p402).
+- Works like an artificial joint: tube on the maxillary molar, rod on the lower first premolar (TPD p402).
+- Suits postadolescent, mouth breathing and uncooperative patients (TPD p402).
+- May leave a posterior open bite at the end (TPD p402).
+- Jasper jumper (JJ Jasper, 1980): flexible module, seven sizes, 26 to 38 mm (TPD p403).
+- Jasper jumper: skeletal to dentoalveolar change 40:60 (TPD p403).
+
+> [!TIP]
+> **Clinical Pearl:** In a Class II patient near the end of growth who will not wear removable appliances, think of a fixed functional appliance (TPD p402).
+
+> [!NOTE]
+> **Layman's Intuition — Door Closer and Spring:**
+> Herbst is the rigid piston on a heavy door. Jasper is the bendy spring that does the same job more gently.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Write a note on Herbst appliance (*TPD questionnaire, p406*); (b) Jasper jumper; (c) Fixed functional appliances.
+* **Brief Answers (2 Marks each):** (1) Parts of the Herbst appliance; (2) Advantages of the Herbst appliance; (3) Effects of the Jasper jumper; (4) Pancherz.
+
+
+#### 2. Herbst Appliance
+
+*(TPD Reference, p402)*
+
+* **Fixed functional** appliance by **Emil Herbst**, early 1900s; popularized again by **Hans Pancherz, 1979**.
+* An **artificial joint** between maxilla and mandible that keeps the mandible in an **anterior position**.
+* **Parts:** a **tube** into which a **plunger** fits. The tube is fixed at the distal end of the **maxillary molars**; the rod to the **lower first premolar**.
+* **Bonded or banded** type.
+
+**Indications**
+
+1. Skeletal Class II from a retrognathic mandible.
+2. Anterior repositioning splint in **TMJ disorders**.
+3. **Postadolescent** patients.
+4. **Mouth breathing.**
+5. **Uncooperative** patients.
+
+
+#### 3. Herbst: Advantages and Disadvantages
+
+*(TPD Reference, p402)*
+
+| Advantages | Disadvantages |
+| :--- | :--- |
+| Cannot be removed; action is **continuous** | Initial discomfort |
+| **Short** treatment duration | Minor, temporary functional disturbances of the masticatory system |
+| Less cooperation needed | Repeated **breakage and loosening** |
+| Works at the **end of growth** | Plaque accumulation and enamel **decalcification** |
+| Usable in mouth breathers with nasal airway obstruction | Tendency for **posterior open bite** at the end of therapy |
+
+
+#### 4. Jasper Jumper
+
+*(TPD Reference, p403)*
+
+* A **flexible, fixed, tooth borne** functional appliance introduced by **JJ Jasper in 1980**. Acts like the Herbst but **lacks rigidity**.
+* **Modules** attach to fixed appliances on both arches.
+* Each module: a **stainless steel coil** with stainless steel end caps, covered in opaque **polyurethane** for hygiene and comfort. **Seven sizes, 26 to 38 mm**.
+* **Indication:** skeletal Class II with **maxillary excess and mandibular deficiency**.
+* **Advantages:** continuous force; better compliance; greater freedom than the Herbst; easier oral hygiene.
+
+
+#### 5. Effects of the Jasper Jumper
+
+Rankin, Parker and Blockwood: skeletal and dentoalveolar changes in the ratio **40:60** *(TPD Reference, p403)*.
+
+| Skeletal | Dental |
+| :--- | :--- |
+| Holds and displaces the **maxilla distally** | Posterior tipping and **intrusion of the upper molar** |
+| Small distal shift of **point A** | Backward tipping of maxillary incisors |
+| **Clockwise rotation** of the mandible | Anterior translation and tipping of mandibular teeth |
+| Condyle moves **forward** | Intrusion of mandibular incisors |
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** where is the tube of the Herbst? **Upper molar**; the rod is on the **lower first premolar** *(TPD p402)*.
+* **Catch question:** a fixed appliance listed as tooth-borne passive? **Herbst** *(TPD p397)*.
+* **Catch question:** is most of the Jasper effect skeletal? No, **60 parts of 100 are dentoalveolar** *(TPD p403)*.
+
+
+#### 7. Must-Draw Diagram: Herbst and Jasper Jumper
+
+Draw side views of the arches with the rigid **tube and plunger** of the Herbst (upper molar to lower first premolar) and the curved flexible **module** of the Jasper jumper. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Herbst versus Jasper Jumper (TPD p402-403)
+
+| Feature | Herbst | Jasper jumper |
+| --- | --- | --- |
+| Introduced by | Emil Herbst; Pancherz 1979 | JJ Jasper, 1980 |
+| Mechanism | Rigid tube and plunger | Flexible coil module |
+| Attachment | Bonded or banded | To fixed appliances on both arches |
+| Oral hygiene | Plaque, decalcification | Easier |
+| Freedom of movement | Less | More |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Side views of the Herbst tube and plunger and the Jasper jumper module.
+
+
+### High-Yield Viva Voce Pearls
+- Who developed the Herbst appliance? (Answer: Emil Herbst, in the early 1900s [TPD p402].)
+- Who repopularized it? (Answer: Hans Pancherz, 1979 [TPD p402].)
+- To what is the Herbst compared? (Answer: An artificial joint between the maxilla and mandible [TPD p402].)
+- Where are the tube and rod fixed? (Answer: Tube at the maxillary molar, rod at the lower first premolar [TPD p402].)
+- Why is it good for uncooperative patients? (Answer: It is fixed and acts continuously [TPD p402].)
+- How can it be used in TMJ disorders? (Answer: As an anterior repositioning splint [TPD p402].)
+- What bite problem may remain after Herbst therapy? (Answer: Posterior open bite [TPD p402].)
+- Who introduced the Jasper jumper? (Answer: JJ Jasper, 1980 [TPD p403].)
+- What is the module made of? (Answer: Stainless steel coil and end caps with a polyurethane cover [TPD p403].)
+- In how many sizes is it available? (Answer: Seven, 26 to 38 mm [TPD p403].)
+- What is the ratio of skeletal to dentoalveolar change? (Answer: 40:60 [TPD p403].)
+- What is the indication for the Jasper jumper? (Answer: Skeletal Class II with maxillary excess and mandibular deficiency [TPD p403].)
+
+
+---
+
+<a id='ortho_ch33_twin_block'></a>
+## Twin Block Appliance
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Developed by William Clark in 1977 as a two piece appliance (TPD Reference, p404).
+- Upper and lower bite blocks interlock at 70 degrees (TPD p404; TOP Reference, p431).
+- Designed for full time wear, even while eating (TPD p404).
+- Primary indication: early mixed dentition Class II division 1 with incisors resting outside the lower lip (TPD p405).
+- Active phase 6 to 9 months, then a support phase with an anterior inclined plane (TPD p405-406).
+- Overjet up to 10 mm can be corrected without reactivation if growth is favorable (TPD p406).
+
+> [!TIP]
+> **Clinical Pearl:** In a deep bite trim the upper block occlusodistally to leave the lower molars 1 mm clear, so they erupt and reduce the overbite (TPD p405).
+
+> [!NOTE]
+> **Layman's Intuition — Two Wedges Sliding:**
+> Push two wedges together and one must slide forward along the slope. Every bite slides the lower jaw forward.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the features, construction and treatment with twin block appliance (*TPD questionnaire, p406*).
+* **Short Notes (5 Marks each):** (a) Stages of twin block treatment; (b) Features of the twin block.
+* **Brief Answers (2 Marks each):** (1) Angle of the inclined planes; (2) Support phase; (3) Trimming in deep overbite; (4) Objectives in early mixed dentition.
+
+
+#### 2. Introduction and Construction
+
+*(TPD Reference, p404)*
+
+* Developed by **William Clark, 1977**, resembling a **Schwartz double plate** and a **split activator**.
+* Simple bite blocks that modify the **occlusal inclined plane** and guide the mandible forward.
+* Upper and lower blocks interlock at **70 degrees**, usually covering the buccal segments.
+* **Full time wear**, to use all functional forces, including **mastication**.
+
+**TOP** *(TOP Reference, p431)*: upper and lower removable plates with acrylic trimmed at **70 degrees** (printed "acrylic hooks") and a **midline expansion screw** in the upper plate for simultaneous expansion. Originally for **high angle cases**, often with an attachment in the upper block for **high-pull headgear**.
+
+**Conflict (date):** TPD **1977** *(p404)*; TOP **1988** *(p431)*.
+
+
+#### 3. Features
+
+*(TPD Reference, p404)*
+
+* Made to a **protrusive bite**.
+* Unfavorable cuspal contacts of distal occlusion are replaced by favorable **proprioceptive contacts** of the inclined planes.
+* Muscle behavior is influenced **immediately**.
+* Bony changes are **gradual**, over several months. Occlusal forces give constant proprioceptive stimuli that influence growth rate and **trabecular structure**.
+
+
+#### 4. Indications and Objectives
+
+**Primary indication** *(TPD Reference, p405)*: early mixed dentition, **Class II division 1**, prominent upper incisors resting **outside the lower lip** and vulnerable to fracture.
+
+**Three objectives**
+
+1. Reduce overjet and correct distal occlusion.
+2. Control overbite, whether deep or open.
+3. Improve arch form by transverse or sagittal development.
+
+
+#### 5. Stage 1: Active Phase
+
+Worn **full time**, average **6 to 9 months**. Overjet and overbite are normally corrected within **6 months**; lower molars erupt into occlusion within **9 months** *(TPD Reference, p405)*.
+
+| Visit | What to do |
+| :--- | :--- |
+| **First** | Measure the **overjet**. Relieve the lingual flange slightly behind the lower incisors, to avoid gingival irritation. Check a comfortable protrusive bite |
+| **Second, after 10 days** | Patient wears it comfortably and eats with it. Deep overbite: trim the upper block **occlusodistally**, lower molars **1 mm clear** |
+| **Third, after 4 weeks** | Measure overjet; check the buccal segments. Keep the labial bow out of contact with the upper incisors, and the lower molars clear of the upper block |
+| **Fourth, after 6 weeks** | Similar adjustment; trim the blocks in sequence to reduce the overbite |
+
+**Progress** *(p406)*: an overjet as large as **10 mm** can be corrected without reactivating the block if mandibular growth is favorable. Full sagittal correction may take as little as **2 to 6 months**. The buccal segments are still out of occlusion.
+
+
+#### 6. Stage 2: Support Phase
+
+*(TPD Reference, p406)*
+
+* **Aim:** retain the corrected incisor relation until the buccal occlusion is fully established.
+* **Appliance:** upper removable appliance with an **anterior inclined plane** engaging the lower incisors and canines.
+* Full time at first; buccal teeth usually occlude within **4 to 6 months**; full time for another **3 to 6 months** for reorientation of the trabecular system. Then used as a **retainer**.
+* Stability is **excellent**, partly due to this phase.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** 45 or 70 degrees? **70** for the twin block; 45 is Catalan's plane *(TPD p404; TOP p420)*.
+* **Catch question:** removed for meals? **No** *(TPD p404)*.
+* **Catch question:** tooth-borne active or passive? TOP lists it as **active** *(TOP p428)*.
+* **Catch question:** what is open after stage 1? The **buccal segments** *(TPD p406)*.
+
+
+#### 8. Must-Draw Diagram: Twin Block
+
+Draw side views of the upper and lower blocks meeting at **70 degrees**, the mandible guided forward, and the **support phase** plate with its anterior inclined plane. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Twin Block versus Activator (TPD p399, p404; TOP p431, p433)
+
+| Feature | Twin block | Activator |
+| --- | --- | --- |
+| Pieces | Two | One |
+| Wear | Full time, including meals | Mainly night; removed for meals |
+| Action | Inclined planes at 70 degrees | Loose fit stretches elevator muscles |
+| Screw | Midline expansion screw (TOP) | Only in modifications |
+
+
+##### Active versus Support Phase (TPD p405-406)
+
+| Feature | Active | Support |
+| --- | --- | --- |
+| Appliance | Twin blocks | Upper plate with anterior inclined plane |
+| Aim | Correct arch relation | Hold incisors while buccal teeth settle |
+| Time | 6 to 9 months | 4 to 6 months, then 3 to 6 more |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Twin blocks interlocking at 70 degrees and the support phase plate.
+
+
+### High-Yield Viva Voce Pearls
+- Who developed the twin block and when? (Answer: William Clark, 1977 in TPD, 1988 in TOP [TPD p404; TOP p431].)
+- At what angle do the blocks interlock? (Answer: 70 degrees [TPD p404].)
+- What does it resemble? (Answer: A Schwartz double plate and a split activator [TPD p404].)
+- Why is it worn while eating? (Answer: To use the forces of mastication [TPD p404].)
+- What is the primary indication? (Answer: Class II division 1 in the early mixed dentition with incisors outside the lower lip [TPD p405].)
+- Give the three objectives. (Answer: Reduce overjet, control overbite and improve arch form [TPD p405].)
+- How long is the active phase? (Answer: 6 to 9 months on average [TPD p405].)
+- What is done at the first visit? (Answer: Measure overjet, relieve the lingual flange, check the protrusive bite [TPD p405].)
+- How is a deep overbite reduced? (Answer: Trim the upper block so that the lower molars are 1 mm clear and can erupt [TPD p405].)
+- What is the support phase appliance? (Answer: An upper removable appliance with an anterior inclined plane [TPD p406].)
+- How large an overjet can be corrected without reactivation? (Answer: As large as 10 mm, if growth is favorable [TPD p406].)
+- Which screw does TOP describe? (Answer: A midline expansion screw in the upper plate [TOP p431].)
+
+
+---
+
+<a id='ortho_ch33_headgear_chincap_pendulum'></a>
+## Headgear, Chin Cap, Pendulum and Horseshoe Appliances
+**Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Headgear restricts maxillary growth: 12 to 16 hours a day, 400 g a side (TOP Reference, p431-432).
+- Excess vertical force extrudes the molar and impedes mandibular growth (TOP p431).
+- Pendulum: non-compliance molar distalization with 0.032 TMA springs and a large Nance button (TOP p432).
+- Chin cap: for excessive mandibular growth, ideal with short vertical height when the force is below the condyle (TOP p432).
+- Horseshoe appliance: Class III, two separate plates, easy to make (TOP p431, p433).
+- Headgear needs cooperation; the pendulum does not (TOP p432).
+
+> [!TIP]
+> **Clinical Pearl:** Before ordering headgear decide which jaw is at fault: too much maxilla, or a mandible that may still catch up (TOP p431).
+
+> [!NOTE]
+> **Layman's Intuition — Reins and a Swing:**
+> Headgear and chin cap are reins that hold a jaw back. The pendulum is a swing that carries the molars backwards.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Headgear; (b) What is non-compliance therapy for distalization of molars? (*TOP self-assessment, p433*); (c) Chin cap.
+* **Brief Answers (2 Marks each):** (1) Force and hours for headgear; (2) Anchorage regions of headgear; (3) Horseshoe appliance; (4) TMA springs.
+
+
+#### 2. Headgear
+
+*(TOP Reference, p431-432)*
+
+* **Use:** skeletal overgrowth of the **maxilla**; the most commonly used extraoral appliance to restrict it.
+* **Key to success:** is it maxillary overgrowth, and how much, or a mandible lacking in growth that may catch up?
+* **Forces** act **through the teeth**, with horizontal and vertical components. Excess vertical force causes **molar extrusion**, which harms the molar and impedes mandibular growth.
+* **Anchorage:** cervical, occipital and parietal regions.
+* **Specifications:** minimum **12 to 16 hours a day**; generally **400 g on either side**.
+* Patient **cooperation** is of paramount importance.
+
+
+#### 3. Pendulum Appliance
+
+*(TOP Reference, p432)*
+
+* **Non-compliance** therapy for **molar distalization**.
+* A **hybrid**: a larger **Nance acrylic button** in the palate for anchorage, and **0.032 TMA springs** giving a light continuous force to the upper first molar.
+* A broad swinging arc, or **pendulum of force**, from the midline of the palate to the upper molars.
+* **Used in** Class I skeletal relation with Class II **dental** malocclusion.
+
+
+#### 4. Chin Cap
+
+*(TOP Reference, p432)* For excessive growth of the **mandible**. Its efficacy is not accepted by all clinicians, but it is a valuable aid.
+
+| Direction of force | Result |
+| :--- | :--- |
+| **Through the condyle** | Supported by animal experiments, but clinical findings are **disappointing**, partly because the maxilla and mandible grow by different mechanisms |
+| **Below the condyle** | Chin rotates **downward and backward**. Ideal in **short vertical height** |
+
+TPD uses the chin cup with headgear to restrict mandibular growth in Class III *(TPD Reference, p395)*.
+
+
+#### 5. Horseshoe Appliance
+
+*(TOP Reference, p431, p433)*
+
+* Corrects a **Class III** molar relationship; suggested by Yang (1997).
+* **Two separate plates**, upper and lower, covering the whole dentition.
+* **Advantages:** easy to construct; prevents **extrusion** and individual tooth movement, as acrylic covers all the teeth.
+
+**Conflict inside TOP (date):** developed by Schwarz **1997** on p431, but **1966** on p433, where 1997 belongs to Yang. Use 1966 for Schwarz.
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which jaw does headgear restrain, and which does the chin cap? **Maxilla; mandible** *(TOP p431-432)*.
+* **Catch question:** chin cap in a long face? **No.** The chin rotates down and back, so it suits **short** vertical height *(TOP p432)*.
+* **Catch question:** which appliance distalizes molars without cooperation? **Pendulum** *(TOP p432)*.
+
+
+#### 7. Must-Draw Diagram: Extraoral Forces and Pendulum
+
+Draw a head with the **cervical, occipital and parietal** pulls of headgear, a **chin cap** with force through and below the condyle, and the palate with a **pendulum** appliance. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Headgear versus Chin Cap (TOP p431-432)
+
+| Feature | Headgear | Chin cap |
+| --- | --- | --- |
+| Jaw restrained | Maxilla | Mandible |
+| Malocclusion | Class II | Class III |
+| Wrong use | Excess vertical force extrudes molars | Long face made longer (from its downward rotation) |
+
+
+##### Headgear versus Pendulum for Distalizing Molars (TOP p413, p432)
+
+| Feature | Headgear | Pendulum |
+| --- | --- | --- |
+| Cooperation | Essential | Not needed |
+| Anchorage | Neck or head | Nance button on the palate |
+| Case | Skeletal maxillary overgrowth | Class I skeletal, Class II dental |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Headgear pulls, chin cap force lines and the pendulum appliance on the palate.
+
+
+### High-Yield Viva Voce Pearls
+- What is headgear used for? (Answer: To restrict growth of the maxilla [TOP p431].)
+- How long must headgear be worn? (Answer: At least 12 to 16 hours a day [TOP p432].)
+- What force is applied? (Answer: Generally 400 g on either side [TOP p432].)
+- From which regions is anchorage taken? (Answer: Cervical, occipital and parietal [TOP p431].)
+- What does excess vertical force cause? (Answer: Molar extrusion, which impedes mandibular growth [TOP p431].)
+- What is non-compliance therapy? (Answer: Molar distalization with a pendulum appliance [TOP p432].)
+- Which springs does the pendulum use? (Answer: 0.032 TMA springs [TOP p432].)
+- In which case is the pendulum used? (Answer: Class I skeletal with Class II dental malocclusion [TOP p432].)
+- When is a chin cap used? (Answer: Excessive growth of the mandible [TOP p432].)
+- What happens when force passes below the condyle? (Answer: The chin rotates downward and backward [TOP p432].)
+- Which face suits a chin cap? (Answer: Short vertical height [TOP p432].)
+- What is a horseshoe appliance used for? (Answer: Class III correction [TOP p431, p433].)
 
 
 ---
@@ -37449,6 +38607,24 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 | **Catalan** | 45 degree lower inclined plane, not beyond 2 or 3 weeks | TOP p420 |
 | **Posterior crossbite** | W-arch bilateral; cross elastics unilateral; screw 1/4 turn a week | TOP p423 |
 | **Diastema** | Over 0.5 mm; close before frenectomy; long term retention | TOP p425-428 |
+
+
+#### 40. Master Matrix: Myofunctional Therapy (Chapter 33)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Definition** | Harnesses the natural forces of the orofacial musculature | TPD p397 |
+| **Types** | Tooth-borne passive, tooth-borne active, tissue-borne; Groups I to III | TPD p397-398 |
+| **Vestibular screen** | 2 to 3 mm wax relief; no holding ring | TPD p399 |
+| **Activator** | Andresen and Haupl; 4 to 5 mm forward, 2 to 3 mm beyond freeway space | TPD p399 |
+| **Frankel** | FR I to V; buccal shields, lip pads, lingual pad | TPD p400-401 |
+| **Bionator** | Balters; palatal arch 1.2 mm, vestibular wire 0.9 mm | TPD p401-402 |
+| **Herbst** | Tube upper molar, rod lower first premolar; Pancherz 1979 | TPD p402 |
+| **Jasper jumper** | 1980; seven sizes, 26 to 38 mm; 40:60 | TPD p403 |
+| **Lip bumper** | 0.93 mm tubes; Denholtz in the maxilla | TPD p403 |
+| **Twin block** | Clark 1977 (TOP 1988); 70 degrees; full time | TPD p404; TOP p431 |
+| **Headgear** | 12 to 16 hours, 400 g a side | TOP p432 |
+| **Pendulum** | Nance button, 0.032 TMA springs | TOP p432 |
 
 
 ### High-Yield Viva Voce Pearls

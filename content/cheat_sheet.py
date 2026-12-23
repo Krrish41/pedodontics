@@ -797,6 +797,23 @@ CHAPTERS = [
 | **Catalan** | 45 degree lower inclined plane, not beyond 2 or 3 weeks | TOP p420 |
 | **Posterior crossbite** | W-arch bilateral; cross elastics unilateral; screw 1/4 turn a week | TOP p423 |
 | **Diastema** | Over 0.5 mm; close before frenectomy; long term retention | TOP p425-428 |"""
+            },
+            {
+                "title": "40. Master Matrix: Myofunctional Therapy (Chapter 33)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Definition** | Harnesses the natural forces of the orofacial musculature | TPD p397 |
+| **Types** | Tooth-borne passive, tooth-borne active, tissue-borne; Groups I to III | TPD p397-398 |
+| **Vestibular screen** | 2 to 3 mm wax relief; no holding ring | TPD p399 |
+| **Activator** | Andresen and Haupl; 4 to 5 mm forward, 2 to 3 mm beyond freeway space | TPD p399 |
+| **Frankel** | FR I to V; buccal shields, lip pads, lingual pad | TPD p400-401 |
+| **Bionator** | Balters; palatal arch 1.2 mm, vestibular wire 0.9 mm | TPD p401-402 |
+| **Herbst** | Tube upper molar, rod lower first premolar; Pancherz 1979 | TPD p402 |
+| **Jasper jumper** | 1980; seven sizes, 26 to 38 mm; 40:60 | TPD p403 |
+| **Lip bumper** | 0.93 mm tubes; Denholtz in the maxilla | TPD p403 |
+| **Twin block** | Clark 1977 (TOP 1988); 70 degrees; full time | TPD p404; TOP p431 |
+| **Headgear** | 12 to 16 hours, 400 g a side | TOP p432 |
+| **Pendulum** | Nance button, 0.032 TMA springs | TOP p432 |"""
             }
         ]
     }
