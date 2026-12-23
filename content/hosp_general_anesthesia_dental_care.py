@@ -66,10 +66,9 @@ The definition, stages and drugs of general anesthesia are in the Chapter 68 top
 ### Contraindications
 
 1. A child who **can be managed chairside** with our techniques and expertise.
-2. **Cancel or delay** for:
-   * upper respiratory tract infection, productive cough, rhinitis or wheezing;
-   * uncompensated vascular heart lesions (as printed);
-   * failure to follow **nil per os (NPO)** instructions.
+2. **Cancel or delay** for upper respiratory tract infection, productive cough, rhinitis or wheezing.
+3. **Cancel or delay** for uncompensated vascular heart lesions (as printed).
+4. **Cancel or delay** if **nil per os (NPO)** instructions were not followed.
 
 **Print point:** the Points to Remember *(p1061)* say "physiological maturity"; the list on p1055 says psychological or emotional maturity."""
             },
