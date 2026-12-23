@@ -6266,8 +6266,48 @@ def _svg_ch66_naocl():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch67_cab():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="CPR: THE C-A-B CYCLE FOR ADULTS (TPD p806-807)")]
+    for i, (t, c, r) in enumerate((("C: COMPRESSIONS", "#f43f5e", ["30 pushes, at least 2 inches", "At least 100 a minute", "Full recoil every time"]), ("A: AIRWAY", "#34d399", ["Head tilt, chin lift", "Watch the chest", "Listen for air"]), ("B: BREATHING", "#fbbf24", ["2 breaths, 1 second each", "Chest must rise", "Back to compressions"]))):
+        x = 20 + i * 266
+        m = x + 124
+        p.append(_panel(x, 48, 248, 290, t, c) + f'<circle cx="{m}" cy="158" r="74" fill="{c}" fill-opacity=".14" stroke="{c}" stroke-width="2.5"/>' + _lines(m, 266, r, 16, 26, "#e2e8f0", "middle"))
+        if i == 0:
+            p.append(f'<rect x="{m - 58}" y="176" width="116" height="26" rx="12" fill="#38bdf8"/><path d="M{m - 18} 100 L{m - 10} 160 H{m + 10} L{m + 18} 100 Z" fill="#fcd5b5"/><rect x="{m - 27}" y="158" width="54" height="11" rx="5" fill="#e0a77e"/><rect x="{m - 23}" y="168" width="46" height="10" rx="5" fill="#fcd5b5"/>' + _arrow(m + 42, 122, m + 42, 168, "#ffffff"))
+        elif i == 1:
+            p.append(f'<g transform="rotate(-24 {m} 166)"><circle cx="{m - 8}" cy="156" r="34" fill="#fcd5b5"/><path d="M{m - 20} 122 L{m - 8} 106 L{m + 2} 124 Z" fill="#fcd5b5"/><rect x="{m + 18}" y="158" width="46" height="24" rx="8" fill="#fcd5b5"/></g><path d="M{m - 52} 176 Q{m - 64} 132 {m - 36} 108" fill="none" stroke="#ffffff" stroke-width="3"/>' + _arrow(m - 42, 113, m - 32, 104, "#ffffff"))
+        else:
+            p.append(f'<circle cx="{m - 6}" cy="124" r="25" fill="#e0a77e"/><circle cx="{m - 6}" cy="182" r="25" fill="#fcd5b5"/><path d="M{m - 14} 146 h16 v14 h-16 Z" fill="#7dd3fc"/><rect x="{m + 16}" y="176" width="46" height="22" rx="10" fill="#38bdf8"/>' + _arrow(m + 40, 172, m + 40, 142, "#ffffff"))
+        if i < 2:
+            p.append(_arrow(x + 248, 158, x + 265, 158, "#ffffff"))
+    p.append('<path d="M676 340 V366 H144 V350" fill="none" stroke="#94a3b8" stroke-width="2.5"/>' + _arrow(144, 356, 144, 340, "#94a3b8"))
+    p.append(_lines(410, 390, ["Call for help first. Repeat 30:2; change compressors every 2 minutes; pauses under 10 seconds."], 16, 20, "#fde68a", "middle") + _lines(410, 414, ["AED as soon as it arrives, then compress again at once."], 16, 20, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch67_ages():
+    p = [_SVG_OPEN.format(w=820, h=464), _TITLE.format(x=410, t="COMPRESSIONS IN THE ADULT, CHILD AND INFANT (TPD p807-810)")]
+    d = (("ADULT", "#38bdf8", 1.0, ["At least 2 inches (5 cm)", "Ratio 30:2 always", "Call for help first"], "two hands"), ("CHILD", "#fbbf24", .8, ["About 2 inches (5 cm)", "30:2 alone, 15:2 for two", "2 minutes of CPR, then call"], "one or two hands"), ("INFANT", "#f43f5e", .6, ["About 1½ inches (4 cm)", "30:2 alone, 15:2 for two", "2 minutes of CPR, then call"], "two fingers or thumbs"))
+    for i, (t, c, s, r, h) in enumerate(d):
+        x = 20 + i * 266
+        m = x + 124
+        p.append(_panel(x, 48, 248, 384, t, c) + f'<g transform="translate({m},196) scale({s})"><circle cx="0" cy="-88" r="27" fill="#fcd5b5"/><path d="M-13 -66 H13 V-50 Q58 -46 66 -26 L80 58 H60 L52 4 V88 H-52 V4 L-60 58 H-80 L-66 -26 Q-58 -46 -13 -50 Z" fill="#fcd5b5"/><circle cx="-26" cy="-14" r="4.5" fill="#b45309"/><circle cx="26" cy="-14" r="4.5" fill="#b45309"/><path d="M-50 -14 H50" stroke="#b45309" stroke-width="1.5" stroke-dasharray="4,4"/></g>')
+        if i < 2:
+            y = 196 + (4 if i == 0 else 2)
+            p.append(f'<rect x="{m - 17}" y="{y - 8}" width="34" height="24" rx="8" fill="{c}" stroke="#0b1329" stroke-width="2"/>' + (f'<rect x="{m - 21}" y="{y - 1}" width="42" height="17" rx="7" fill="{c}" stroke="#0b1329" stroke-width="2"/>' if i == 0 else ""))
+        else:
+            p.append(f'<rect x="{m - 10}" y="192" width="8" height="19" rx="4" fill="{c}" stroke="#0b1329" stroke-width="1.5"/><rect x="{m + 2}" y="192" width="8" height="19" rx="4" fill="{c}" stroke="#0b1329" stroke-width="1.5"/>')
+        p.append(_lines(m, 312, [h], 16.5, 20, c, "middle") + _lines(m, 344, r, 16, 26, "#e2e8f0", "middle"))
+    p.append(_lines(410, 453, ["Rate at every age: at least 100 per minute"], 15.5, 20, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "hosp_ch67_cpr_principles_adult" in ch_id:
+        return _svg_ch67_cab()
+    if "hosp_ch67_cpr_children_infants" in ch_id:
+        return _svg_ch67_ages()
     if "hosp_ch66_principles_quick_reference" in ch_id:
         return _svg_ch66_pathway()
     if "hosp_ch66_syncope_shock_pressure" in ch_id:
@@ -6842,6 +6882,14 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "hosp_ch67_cpr_principles_adult": {
+        "title": "A Hand Pump",
+        "analogy": "The tank still has water; only the motor has stopped. Work the pump by hand first, then refill the tank."
+    },
+    "hosp_ch67_cpr_children_infants": {
+        "title": "Small Engine, Small Hands",
+        "analogy": "The same pump is built in three sizes. The rhythm stays the same; the push gets smaller."
+    },
     "hosp_ch66_principles_quick_reference": {
         "title": "A Fire Drill",
         "analogy": "Nobody reads the fire manual during a fire. The doses, the kit and the duties are fixed on a quiet day."
@@ -7985,6 +8033,16 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "hosp_ch67_cpr_principles_adult": [
+        {"q": "C-A-B?", "a": "Compressions, Airway, Breathing (TPD p806)."},
+        {"q": "Adult depth?", "a": "At least 2 inches (TPD p807)."},
+        {"q": "Change compressors?", "a": "Every 2 minutes (TPD p807)."}
+    ],
+    "hosp_ch67_cpr_children_infants": [
+        {"q": "Two-rescuer child ratio?", "a": "15:2 (TPD p808)."},
+        {"q": "Infant depth?", "a": "About 1½ inches (TPD p809)."},
+        {"q": "Alone with a child: phone?", "a": "After 2 minutes of CPR (TPD p808)."}
+    ],
     "hosp_ch66_principles_quick_reference": [
         {"q": "Best emergency therapy?", "a": "Prevention (TPD p804)."},
         {"q": "Weights behind child doses?", "a": "30 and 60 pounds (TPD p802)."},

@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 13, Chapter 66 (Medical Emergencies in Dental Practice); Section 12, Chapter 64 (Pediatric Minor Oral Surgery); Section 12, Chapter 62 (Pediatric Exodontia); Section 12, Chapter 61 (Local Anesthesia); Section 12, Chapter 60 (Infection Control); Section 3, Chapter 13 (Principles, Assessment and Factors Influencing Growth); Section 3, Chapter 12 (Prenatal and Postnatal Development of Head and Face); Section 3, Chapter 11 (Theories of Growth); Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 13, Chapter 67 (Cardiopulmonary Resuscitation); Section 13, Chapter 66 (Medical Emergencies in Dental Practice); Section 12, Chapter 64 (Pediatric Minor Oral Surgery); Section 12, Chapter 62 (Pediatric Exodontia); Section 12, Chapter 61 (Local Anesthesia); Section 12, Chapter 60 (Infection Control); Section 3, Chapter 13 (Principles, Assessment and Factors Influencing Growth); Section 3, Chapter 12 (Prenatal and Postnatal Development of Head and Face); Section 3, Chapter 11 (Theories of Growth); Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -1081,6 +1081,21 @@ CHAPTERS = [
 | **Seizure** | Over 2 minutes: diazepam 0.2-0.5 mg/kg | TPD p802 |
 | **LA overdose** | Lidocaine 4.4 plain, 7.0 mg/kg with epinephrine | TPD p802 |
 | **Hypochlorite accident** | Pain, swelling, bleeding; let it bleed | TPD p801 |"""
+            },
+            {
+                "title": "56. Master Matrix: Cardiopulmonary Resuscitation (Chapter 67)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Sequence** | C-A-B since AHA 2010 | TPD p806 |
+| **Reason** | Compressions start sooner; ventilation delay is minimal | TPD p807 |
+| **Rate** | At least 100 per minute at every age | TPD p810 |
+| **Depth** | Adult at least 2 inches, child about 2, infant about 1½ | TPD p810 |
+| **Ratio** | 30:2; child and infant 15:2 with two rescuers | TPD p808-810 |
+| **Hands** | Adult two, child one or two, infant two fingers or thumbs | TPD p807-809 |
+| **Calling** | Adult first; child and infant after 2 minutes (5 sets) | TPD p807-809 |
+| **Breaths** | 2, one second each; advanced airway 8-10 per minute | TPD p807, p810 |
+| **Trauma** | Jaw thrust | TPD p810 |
+| **AED** | As soon as available; compress immediately after the shock | TPD p810 |"""
             }
         ]
     }

@@ -5415,18 +5415,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 72,
-    "readingTime": "72 min read",
+    "id": "cardiopulmonary-resuscitation-principles-the-change-from-a-b-c-to-c-a-b-and-cpr-for-adults",
+    "title": "Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults",
+    "category": "Hospital Dentistry and Drugs",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 286,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/cardiopulmonary-resuscitation-principles-the-change-from-a-b-c-to-c-a-b-and-cpr-for-adults",
+    "order": 286,
+    "tags": [
+      "Hospital Dentistry and Drugs",
+      "pedo",
+      "cardiopulmonary-resuscitation-principles-the-change-from-a-b-c-to-c-a-b-and-cpr-for-adults"
+    ]
+  },
+  {
+    "id": "cpr-for-children-and-infants-with-the-summary-of-basic-life-support-components",
+    "title": "CPR for Children and Infants, with the Summary of Basic Life Support Components",
+    "category": "Hospital Dentistry and Drugs",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 287,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/cpr-for-children-and-infants-with-the-summary-of-basic-life-support-components",
+    "order": 287,
+    "tags": [
+      "Hospital Dentistry and Drugs",
+      "pedo",
+      "cpr-for-children-and-infants-with-the-summary-of-basic-life-support-components"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 73,
+    "readingTime": "73 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 288,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "order": 286,
+    "order": 288,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",

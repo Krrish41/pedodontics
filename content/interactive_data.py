@@ -2,6 +2,22 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "hosp_ch67_ages": {
+        "title": "CPR by Age Explorer (TPD p807-810)",
+        "types": [
+            {"name": "Adult", "badge": "At Least 2 Inches", "hemodynamics": "30:2", "summary": "Two hands, center of the chest; call first."},
+            {"name": "Child", "badge": "About 2 Inches", "hemodynamics": "30:2 or 15:2", "summary": "One or two hands below the nipple line."},
+            {"name": "Infant", "badge": "About 1½ Inches", "hemodynamics": "30:2 or 15:2", "summary": "Two fingers or two encircling thumbs."}
+        ]
+    },
+    "hosp_ch67_cab": {
+        "title": "C-A-B Explorer (TPD p806-807)",
+        "types": [
+            {"name": "Compressions", "badge": "First", "hemodynamics": "100 per Minute", "summary": "Full recoil; interruptions under 10 seconds."},
+            {"name": "Airway", "badge": "Second", "hemodynamics": "Head Tilt-Chin Lift", "summary": "Jaw thrust if trauma is suspected."},
+            {"name": "Breathing", "badge": "Third", "hemodynamics": "2 Breaths", "summary": "One second each, chest rises."}
+        ]
+    },
     "hosp_ch66_position": {
         "title": "Position in an Emergency Explorer (TPD p796-803)",
         "types": [
@@ -2745,6 +2761,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch67_infant",
+        "title": "Two Thumbs on a Small Chest",
+        "clue": "A rescuer's hands circle an infant's chest and both thumbs press just below the nipple line.",
+        "diagnosis": "Two-thumb encircling technique.",
+        "viva_pearl": "About 1½ inches; 15:2 with two rescuers (TPD p809)."
+    },
+    {
+        "id": "spot_ch67_gasp",
+        "title": "Gasping Child",
+        "clue": "A child does not answer and only gasps now and then.",
+        "diagnosis": "Cardiac arrest until proved otherwise.",
+        "viva_pearl": "Start compressions; 2 minutes of CPR before calling (TPD p808)."
+    },
+    {
         "id": "spot_ch66_faint",
         "title": "Pale Child in the Chair",
         "clue": "A fasting child turns pale and sweats at the sight of blood; the pulse races, then becomes slow and weak.",
@@ -3930,6 +3960,22 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch67_abc_cab",
+        "title": "A-B-C versus C-A-B (TPD p806-807)",
+        "table": [
+            ["First step", "A-B-C: airway", "C-A-B: compressions"],
+            ["Ratio", "A-B-C: 15:2", "C-A-B: 30:2"]
+        ]
+    },
+    {
+        "id": "comp_ch67_child_infant",
+        "title": "Child versus Infant CPR (TPD p808-809)",
+        "table": [
+            ["Depth", "Child: 2 inches", "Infant: 1½ inches"],
+            ["Hands", "Child: 1 or 2 hands", "Infant: 2 fingers or thumbs"]
+        ]
+    },
     {
         "id": "comp_ch66_sugar",
         "title": "Hypoglycemia versus Hyperglycemia (TPD p800; TOP p559)",
