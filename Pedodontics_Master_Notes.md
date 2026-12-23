@@ -292,85 +292,90 @@
 287. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
 288. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
 289. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
-290. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
-291. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
-292. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
-293. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
-294. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
-295. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
-296. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
-297. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
-298. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
-299. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
-300. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
-301. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
-302. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
-303. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-304. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-305. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-306. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-307. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-308. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-309. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-310. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
-311. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
-312. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
-313. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
-314. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
-315. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
-316. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-317. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-318. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-319. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-320. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
-321. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
-322. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
-323. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
-324. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
-325. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
-326. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
-327. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
-328. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
-329. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
-330. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
-331. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
-332. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
-333. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
-334. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
-335. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
-336. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
-337. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
-338. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
-339. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
-340. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
-341. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
-342. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
-343. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
-344. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
-345. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
-346. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
-347. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
-348. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
-349. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
-350. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
-351. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
-352. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
-353. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
-354. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
-355. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
-356. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
-357. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
-358. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
-359. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
-360. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
-361. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
-362. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
-363. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
-364. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
-365. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
-366. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
-367. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
-368. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+290. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
+291. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
+292. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
+293. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
+294. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
+295. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
+296. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
+297. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
+298. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
+299. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
+300. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
+301. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
+302. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
+303. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
+304. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
+305. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
+306. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
+307. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
+308. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+309. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+310. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+311. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+312. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+313. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+314. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+315. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
+316. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
+317. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
+318. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
+319. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
+320. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
+321. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+322. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+323. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+324. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+325. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
+326. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
+327. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
+328. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
+329. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
+330. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
+331. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
+332. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
+333. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
+334. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
+335. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
+336. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
+337. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
+338. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
+339. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
+340. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
+341. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
+342. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
+343. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
+344. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
+345. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
+346. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
+347. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
+348. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
+349. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
+350. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
+351. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
+352. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
+353. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
+354. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
+355. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
+356. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
+357. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
+358. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
+359. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
+360. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
+361. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
+362. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
+363. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
+364. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
+365. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
+366. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
+367. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
+368. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
+369. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
+370. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
+371. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
+372. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
+373. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -51667,6 +51672,858 @@ Draw a **tree of enlargements** and a sketch of **lobulated phenytoin overgrowth
 
 ---
 
+<a id='ging_ch59_classification'></a>
+## Classification of Periodontal Diseases in Children
+**Category:** Gingiva and Periodontium | **Standard:** Long Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Periodontal disease may encompass all pathological conditions of the periodontal tissues (TPD4 Reference, p744).
+- AAP classifications of periodontitis: 1977, 1986 and 1989 (TPD4 Table 59.1, p744).
+- European Workshop, 1993: early-onset, adult and necrotizing periodontitis (TPD4 p745).
+- International Workshop, 1999: eight groups, from gingival diseases to developmental or acquired deformities (TPD4 p745).
+- 1999 names: 'aggressive' and 'chronic' stand where 'early-onset' and 'adult' stood in 1989 (TPD4 p744-747; the pairing is extra).
+- Severity by CAL: slight 1-2 mm, moderate 3-4 mm, severe 5 mm or more (TPD4 p745).
+- Generalized means more than 30% of sites (TPD4 p745).
+
+> [!TIP]
+> **Clinical Pearl:** Name the year with every classification. TPD4 still describes the diseases under the 1989 names, so translate: early-onset is aggressive, adult is chronic (TPD4 p744-747; pairing extra).
+
+> [!NOTE]
+> **Layman's Intuition — Slow Leak and Burst Pipe:**
+> Chronic periodontitis is a slow leak that rots the floor over decades. Aggressive periodontitis is a burst pipe in a new house.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Classify gingival and periodontal disease in children *(TPD4 questionnaire, p752)*.
+* **Short Notes (5 Marks each):** (a) International Workshop classification, 1999; (b) AAP classification, 1989; (c) European classification, 1993.
+* **Brief Answers (2 Marks each):** (1) Periodontitis; (2) Generalized periodontitis; (3) Clinical attachment loss grades; (4) Refractory periodontitis.
+
+
+#### 2. Definitions
+
+> **Periodontal disease:** "The term 'periodontal disease' may encompass all pathological conditions of the periodontal tissues." *(TPD4 p744)*
+
+> **Periodontitis:** "Inflammatory lesion recognized by research as color change and/or by bleeding on gentle probing within the gingival sulcus or pocket orifice along with loss of support of the affected tooth, i.e. destruction of the tooth-attached fibers and the bone into which they are inserted, is also present, the condition is characterized as periodontitis." *(TPD4 p744)*
+
+
+#### 3. American Academy of Periodontology
+
+*(TPD4 Table 59.1, p744; after the World Workshop in Clinical Periodontics, 1989)*
+
+| 1977 | 1986 | 1989 |
+| :--- | :--- | :--- |
+| Juvenile periodontitis | Juvenile periodontitis: prepubertal, localized juvenile, generalized juvenile | **Early-onset periodontitis:** prepubertal (localized, generalized), juvenile (localized, generalized), rapidly progressive |
+| Chronic marginal periodontitis | Adult periodontitis | Adult periodontitis |
+| - | Necrotizing ulcerative gingivo-periodontitis | Necrotizing ulcerative periodontitis |
+| - | Refractory periodontitis | Refractory periodontitis |
+| - | - | Periodontitis associated with systemic disease |
+
+
+#### 4. European Workshop, 1993
+
+**Why the older systems were unsatisfactory** *(TPD4 p745)*
+
+1. Extensive **overlap**.
+2. The need to **assume past progression** (progressive periodontitis).
+3. No detailed information on the quality of **previous treatment**, compliance and tissue response (refractory).
+4. No **consistent basis** for classification.
+
+It recommended a classification by **causative factors and host-response factors**:
+
+* Early-onset periodontitis
+* Adult periodontitis
+* Necrotizing periodontitis
+
+
+#### 5. International Workshop, 1999
+
+*(TPD4 p745)*
+
+| Group | Contents |
+| :--- | :--- |
+| **I. Gingival diseases** | Plaque-induced; nonplaque-induced lesions |
+| **II. Chronic periodontitis** | Localized; generalized (over 30% of sites) |
+| **III. Aggressive periodontitis** | Localized; generalized (over 30% of sites) |
+| **IV. Periodontitis as a manifestation of systemic diseases** | Hematological disorders; genetic disorders; not otherwise specified |
+| **V. Necrotizing periodontal diseases** | Necrotizing ulcerative gingivitis; necrotizing ulcerative periodontitis |
+| **VI. Abscesses of the periodontium** | Gingival, periodontal, pericoronal |
+| **VII. Periodontitis associated with endodontic lesions** | Combined periodontic-endodontic lesions |
+| **VIII. Developmental or acquired deformities and conditions** | Localized tooth-related factors; mucogingival deformities round teeth; mucogingival deformities on edentulous ridges; occlusal trauma |
+
+**Severity by clinical attachment loss (CAL)**
+
+| Grade | Chronic | Aggressive |
+| :--- | :--- | :--- |
+| Slight | printed "> 1-2 mm" | 1-2 mm |
+| Moderate | 3-4 mm | 3-4 mm |
+| Severe | printed "> 5 mm" | printed "> 5 mm" |
+
+Severe is **5 mm or more** in the workshop system; the "greater than" signs look like misprints *(extra)*.
+
+
+#### 6. How the Diseases Are Linked
+
+*(TPD4 flowchart, p747; read from the page image)*
+
+* **Health + plaque** gives **gingivitis**.
+* Gingivitis + **hormones** gives puberty gingivitis; + **drug therapy** gives gingival overgrowth; + **stress, smoking and other factors** gives necrotizing ulcerative gingivitis and periodontitis.
+* With plaque and **host susceptibility** comes **periodontitis**:
+ - with systemic disease: systemic disease forms of periodontitis
+ - slow progression: **chronic** (localized or generalized)
+ - rapid progression: **aggressive** (localized or generalized)
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** where does prepubertal periodontitis stand in 1986 and 1989? Under juvenile in 1986, under early-onset in 1989 *(TPD4 p744)*.
+* **Catch question:** how many groups in 1999? Eight *(TPD4 p745)*.
+* **Extra:** the 2017 World Workshop replaced chronic and aggressive by one periodontitis with stages and grades. It is not in either book.
+
+
+#### 8. Must-Draw Diagram: From Health to Periodontitis
+
+Draw the **flowchart** health, gingivitis, periodontitis with its side branches. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Chronic versus Aggressive Periodontitis (TPD4 p745-747)
+
+| Feature | Chronic (adult) | Aggressive (early-onset) |
+| --- | --- | --- |
+| Progression | Slow | Rapid |
+| Age | Starts after puberty, shows in the fourth decade | Usually under 35 years |
+| Family pattern | Not a key feature | Aggregates in families |
+| Extent | Localized or generalized (over 30%) | Localized or generalized (over 30%) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Flowchart from health through gingivitis to chronic, aggressive and systemic forms of periodontitis.
+
+
+### High-Yield Viva Voce Pearls
+- What does the term periodontal disease include? (Answer: All pathological conditions of the periodontal tissues [TPD4 p744].)
+- In which years did the AAP classify periodontitis, as listed in TPD4? (Answer: 1977, 1986 and 1989 [TPD4 p744].)
+- 1977 AAP classification? (Answer: Juvenile periodontitis and chronic marginal periodontitis [TPD4 p744].)
+- What are the early-onset forms in 1989? (Answer: Prepubertal, juvenile and rapidly progressive [TPD4 p744].)
+- European classification of 1993? (Answer: Early-onset, adult and necrotizing periodontitis [TPD4 p745].)
+- On what basis did the European Workshop want to classify? (Answer: Causative factors and host-response factors [TPD4 p745].)
+- How many groups are there in the 1999 classification? (Answer: Eight [TPD4 p745].)
+- Group III of 1999? (Answer: Aggressive periodontitis [TPD4 p745].)
+- When is periodontitis generalized? (Answer: When more than 30% of sites are involved [TPD4 p745].)
+- CAL in moderate periodontitis? (Answer: 3-4 mm [TPD4 p745].)
+- Three abscesses of the periodontium? (Answer: Gingival, periodontal and pericoronal [TPD4 p745].)
+- Sub-groups of periodontitis with systemic disease? (Answer: Hematological disorders, genetic disorders, not otherwise specified [TPD4 p745].)
+- What turns gingivitis into periodontitis? (Answer: Plaque with host susceptibility [TPD4 p747].)
+
+
+---
+
+<a id='ging_ch59_early_onset'></a>
+## Early-Onset Periodontitis: Prepubertal and Juvenile Forms
+**Category:** Gingiva and Periodontium | **Standard:** Long Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Early-onset periodontitis: under 35 years, destruction advanced for the age, runs in families (TPD4 Reference, p745).
+- Localized (juvenile): loss of over 4 mm on at least two permanent first molars and incisors, one of them a first molar (Hart et al; TPD4 p745).
+- Generalized: loss of over 5 mm on at least eight permanent teeth, three of them not first molars or incisors (Hart et al; TPD4 p746).
+- Most striking feature: deep pockets with little clinical inflammation (TPD4 p745; TOP Reference, p679).
+- Arc-shaped bone loss from the distal of the second premolar to the mesial of the second molar (TOP p680).
+- Key organism: Actinobacillus actinomycetemcomitans (TPD4 p746, p748).
+- Bone loss is 3-4 times faster than in typical periodontitis (TOP p680).
+- Tetracycline is the drug of choice; gingival fluid level 2-10 times that of serum (TOP p681).
+
+> [!TIP]
+> **Clinical Pearl:** A healthy teenager with clean teeth, drifting incisors and loose first molars has juvenile periodontitis until a radiograph proves otherwise (TOP p680).
+
+> [!NOTE]
+> **Layman's Intuition — Quiet Termites:**
+> The mouth looks clean, yet the posts under the first molars are being eaten. Nothing shows until the furniture, the incisors, begins to lean.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss early-onset periodontitis in children and adolescents: types, clinical features, radiographic findings, microbiology and management.
+* **Short Notes (5 Marks each):** (a) Localized juvenile periodontitis *(TPD4 questionnaire, p752)*; (b) Prepubertal periodontitis; (c) Characteristic features of juvenile periodontitis *(TOP self-assessment, p685)*; (d) Necrotizing ulcerative periodontitis.
+* **Brief Answers (2 Marks each):** (1) Arc-shaped bone loss; (2) Hart's criteria; (3) Why tetracycline; (4) Incidental attachment loss; (5) Adult periodontitis.
+
+
+#### 2. Early-Onset Periodontitis: General Features
+
+*(TPD4 p745)*
+
+* Usually diagnosed **under 35 years**.
+* Destruction is **advanced for the age** of onset.
+* Tends to **aggregate in families**.
+
+> **Juvenile periodontitis (JP):** "JP is relatively an uncommon form of severe periodontal disease belonging to a group termed as an early onset aggressive periodontal disease." *(TOP p678)*
+
+* **Wannenmacher (1938)** described it as a localized disease of the supporting tissues in teenagers *(TOP p679)*.
+* Three types: chronic slowly progressive; fairly generalized; acute progressive and more general *(TOP p679)*.
+* JP occurs (1) in otherwise healthy persons, called **localized**, and (2) with systemic disease, called **generalized** *(TOP p679)*.
+
+
+#### 3. Localized Early-Onset (Juvenile) Periodontitis
+
+**Criteria of Hart et al** *(TPD4 p745)*
+
+1. Attachment loss of **more than 4 mm** on at least two permanent first molars and incisors, one of which must be a **first molar**.
+2. **Not more than two** other permanent teeth affected.
+3. Systemically healthy and **under 35 years**.
+
+**Clinical features**
+
+* **Deep pockets without clinical inflammation** *(TOP p679)*. The attack follows the order of eruption.
+* First molars and incisors most, canine-premolar area least; often **bilaterally symmetrical** *(TOP p680)*.
+* First symptoms: **mobility and migration** of first molars and incisors; **distolabial migration** of the maxillary incisors with a **diastema** *(TOP p680)*.
+* Thin plaque film, rarely calculus *(TOP p680)*.
+* Regional lymph nodes enlarged in about a **third** of patients *(TOP p680)*.
+* Later: sensitive roots, deep dull radiating pain on chewing, abscesses *(TPD4 p745; TOP p680)*.
+* Mobility of **primary incisors and first primary molars** may be seen *(TPD4 p745; TOP p680)*.
+* Fast: **3-4 times** the usual rate of bone loss *(TOP p680)*. Untreated, it becomes generalized *(TOP p679-680)*.
+
+**Three patterns of bone loss** *(TOP p680)*: (1) first molar and/or incisors; (2) these plus some teeth, fewer than 14 in all; (3) generalized.
+
+**Radiograph** *(TOP p680)*: vertical loss round first molars and incisors in a healthy teenager; "an arc-shaped loss of alveolar bone extending from the distal surface of the second premolar to the mesial surface of the second molar".
+
+
+#### 4. Generalized and Prepubertal Forms
+
+**Generalized early-onset** *(TPD4 p746)*: from puberty to 35 years. Criteria of Hart et al: loss of **more than 5 mm** on at least **eight** permanent teeth, one a first molar, at least **three not first molars or incisors**, in a healthy person.
+
+**Prepubertal periodontitis**
+
+* Extremely rare; starts during or soon after eruption of the **primary teeth** *(TPD4 p745)*. Around **4 years** or before, but may not be diagnosed until **7-9 years** *(TOP p684)*.
+* Familial, commoner in **females** *(TPD4 p745; TOP p684)*. TOP suggests X-linked inheritance.
+* Common to both forms: defective blood leukocyte function *(TOP p684)*.
+
+| Feature *(TOP p684)* | Localized | Generalized |
+| :--- | :--- | :--- |
+| **Teeth** | Some; pattern not determined | All primary; permanent may or may not be |
+| **Inflammation** | Little or none | Extremely acute, gingival proliferation |
+| **Bone loss** | Not as rapid | Very rapid, bone and gingiva |
+| **Leukocyte defect** | Neutrophils **or** monocytes, not both | Profound, neutrophils **and** monocytes; neutrophils absent from the gingiva |
+| **White cell count** | - | Markedly raised |
+| **Infections** | Otitis media not frequent | Otitis media, skin, upper respiratory |
+| **Antibiotics** | Responds to curettage and antibiotics | May be refractory |
+
+TPD4 p745 on the localized form: moderate plaque, little inflammation but **bleeding on probing**, no systemic condition, responds to treatment.
+
+**Diagnosis** *(TOP p684)*: pocket flora, leukocyte chemotaxis, serum antibodies; serum and urinary markers to exclude **hypophosphatasia**.
+
+**Prognosis** *(TOP p685)*: the permanent dentition may be normal, or show periodontitis of first molars and incisors, or severe generalized disease.
+
+
+#### 5. Key Types in Adolescents Compared
+
+*(TPD4 Table 59.2, p746)*
+
+| Feature | Incipient adult | Localized early-onset | Generalized early-onset | Incidental loss |
+| :--- | :--- | :--- | :--- | :--- |
+| **Onset** | Early teens | Puberty or later; bone loss may show in the primary dentition | Puberty or later, before 35 | Puberty or later |
+| **Loss** | 1 or 2 mm | Over 3 mm | Over 3 mm; at least three teeth besides first molars and incisors | Over 3 mm at one to three sites |
+| **Radiograph** | Incipient horizontal crestal loss, serial bitewings | Severe, arc-shaped, angular, at first molars and incisors | Severe, more generalized | Severe at a few sites |
+| **Frequency** | Prevalent | Low | Low | Low |
+| **Progress** | Slow | Variable, slower than generalized | Fastest | Variable; may become early-onset |
+| **Host** | No evidence | Some reports of altered neutrophils | Same | Little research |
+| **Flora** | Spirochetes, *P. gingivalis*, *P. intermedia*, *A.a.* | ***A.a.*** is the key organism | *B. forsythus*, *P. gingivalis*, *P. intermedia*, *A.a.*, *C. rectus*, *F. nucleatum* | Little research |
+| **Calculus, inflammation** | Significant association with loss | "Little calculus" is now challenged; significant association | Even more loss with calculus and inflammation | Weak association |
+| **Ethnic** | Indo-Pakistani | Blacks | Blacks | Blacks |
+| **Genetic basis** | Not a key feature | Yes | Yes | Little research |
+
+**Conflict on attachment loss:** Hart's criteria need over 4 mm and over 5 mm *(p745-746)*; Table 59.2 uses over 3 mm for both *(p746)*.
+
+
+#### 6. Etiology of Juvenile Periodontitis
+
+*(TOP p679-680)*
+
+* A **specific infection:** rod-shaped organisms at the base of the defect, mainly ***Actinobacillus actinomycetemcomitans***; *Capnocytophaga* goes with progression.
+* **Heredity:** family aggregation, commoner in females.
+* **Neutrophils** with diminished chemotaxis and phagocytosis.
+
+**Model of destruction** *(TOP Fig. 13.7, p679; read from the page image)*: PMN dysfunction, susceptibility to infection, *A. actinomycetemcomitans*, leukotoxins met by antibody (with serum amplification and neutralization), local PMN and macrophage destruction, accelerated disease.
+
+**Differential diagnosis** of early bone and tooth loss *(TOP p680)*: hypophosphatasia, Papillon-Lefevre syndrome, histiocytosis X, neutropenia, cyclic neutropenia.
+
+
+#### 7. Treatment
+
+**Juvenile periodontitis** *(TOP p680-681)*
+
+1. **Scaling and root planing** with **surgery**, with or without adjunctive tetracycline: controls progression and reduces *A.a.*
+2. **Tetracycline**, drug of choice: active against *A.a.*; gingival fluid level **2-10 times** the serum level; enhances osseous repair.
+3. Others reported: induced eruption by occlusal adjustment or passive eruption, root resection, subgingival irrigation with iodine and hydrogen peroxide.
+
+**Prepubertal periodontitis** *(TOP p684-685)*
+
+* Localized: curettage, antibiotics and better hygiene stop it.
+* Tetracycline is an important adjunct, mainly in nonsurgical cases *(Palmer et al, 1996)*.
+* Transfusion of **granulocytes** from normal donors has improved the periodontium.
+* Extraction of **hopeless molars** with aggressive plaque control.
+
+**Caution (extra):** tetracycline stains developing teeth, so it is avoided in young children.
+
+
+#### 8. Adult and Necrotizing Periodontitis
+
+**Adult periodontitis** *(TPD4 p747)*: probably starts at or soon after puberty, but gives no symptoms until the **middle of the fourth decade**. Slow, with possible acute exacerbations at any stage.
+
+**Necrotizing forms** *(TPD4 p747-748)*
+
+* **NUG:** gingival necrosis as **"punched-out" papillae**, bleeding and pain; halitosis and pseudomembrane secondary. Fusiforms, other gram-negative anaerobes, spirochetes. Factors: emotional stress, poor diet, smoking, seasonal changes, HIV.
+* **NUP:** necrosis of **gingiva, periodontal ligament and alveolar bone**, in viral infection, severe malnutrition and immunosuppression. It is preceded by NUG.
+
+
+#### 9. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** why is JP missed? Deep pockets without inflammation *(TOP p679)*.
+* **Catch question:** which teeth escape longest? Canines and premolars *(TOP p680)*.
+* **Catch question:** must a first molar be involved in Hart's criteria? Yes, in both forms *(TPD4 p745-746)*.
+
+
+#### 10. Must-Draw Diagram: Arc-Shaped Bone Loss
+
+Draw **lower second premolar, first molar and second molar** with an arc of bone loss round the first molar, and a mouth map with first molars and incisors shaded. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Localized versus Generalized Early-Onset Periodontitis (TPD4 p745-746)
+
+| Feature | Localized | Generalized |
+| --- | --- | --- |
+| Age | Under 35, from puberty | Puberty to 35 years |
+| Attachment loss (Hart) | Over 4 mm | Over 5 mm |
+| Teeth | Two or more first molars and incisors; up to two others | Eight or more; three not first molars or incisors |
+| Key flora | A. actinomycetemcomitans | Mixed: P. gingivalis, B. forsythus and others |
+| Progress | Slower | Faster |
+
+
+##### Prepubertal versus Juvenile Periodontitis (TPD4 p745; TOP p679-684)
+
+| Feature | Prepubertal | Juvenile |
+| --- | --- | --- |
+| Dentition | Primary, from eruption | Permanent, from puberty |
+| Sites | Some or all primary teeth | First molars and incisors |
+| Systemic | Generalized form: frequent infections | Healthy in the localized form |
+| Must exclude | Hypophosphatasia | Neutropenia, Papillon-Lefevre syndrome |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Arc-shaped bone loss round the first permanent molar, with a mouth map of the affected teeth.
+
+
+### High-Yield Viva Voce Pearls
+- Age limit for early-onset periodontitis? (Answer: Under 35 years [TPD4 p745].)
+- Hart's criteria for the localized form? (Answer: Attachment loss of more than 4 mm on at least two permanent first molars and incisors, one a first molar, and not more than two other teeth [TPD4 p745].)
+- Hart's criteria for the generalized form? (Answer: More than 5 mm on at least eight permanent teeth, one a first molar and at least three not first molars or incisors [TPD4 p746].)
+- Who described juvenile periodontitis in 1938? (Answer: Wannenmacher [TOP p679].)
+- Most striking feature of juvenile periodontitis? (Answer: Deep pockets with a lack of clinical inflammation [TOP p679].)
+- Radiographic sign? (Answer: Arc-shaped bone loss from the distal of the second premolar to the mesial of the second molar [TOP p680].)
+- How do the upper incisors migrate? (Answer: Distolabially, with a diastema [TOP p680].)
+- How fast is bone lost? (Answer: 3-4 times faster than in typical periodontitis [TOP p680].)
+- Key organism of localized early-onset periodontitis? (Answer: Actinobacillus actinomycetemcomitans [TPD4 p746].)
+- Drug of choice in juvenile periodontitis? (Answer: Tetracycline [TOP p681].)
+- Why tetracycline? (Answer: It acts on A. actinomycetemcomitans and reaches 2-10 times the serum level in gingival fluid [TOP p681].)
+- When does prepubertal periodontitis start? (Answer: During or soon after eruption of the primary teeth [TPD4 p745].)
+- Which sex is affected more? (Answer: Females [TPD4 p745].)
+- Leukocyte defect in the localized prepubertal form? (Answer: Neutrophils or monocytes, but not both [TOP p684].)
+- Which infections go with the generalized prepubertal form? (Answer: Otitis media, skin and upper respiratory infections [TOP p684].)
+- Which disease must be excluded by serum and urinary markers? (Answer: Hypophosphatasia [TOP p684].)
+- What transfusion helped prepubertal periodontitis? (Answer: Granulocytes from normal donors [TOP p685].)
+- When does adult periodontitis give symptoms? (Answer: In the middle of the fourth decade [TPD4 p747].)
+- Tissues lost in NUP? (Answer: Gingiva, periodontal ligament and alveolar bone [TPD4 p747].)
+- What is incidental attachment loss? (Answer: Loss of over 3 mm at one to three sites [TPD4 p746].)
+- Which teeth show the least destruction? (Answer: Canines and premolars [TOP p680].)
+
+
+---
+
+<a id='ging_ch59_micro_pathogenesis'></a>
+## Microbiology and Etiopathogenesis of Periodontitis
+**Category:** Gingiva and Periodontium | **Standard:** Short Notes Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Actinobacillus actinomycetemcomitans meets all four criteria for a pathogen in localized early-onset periodontitis (TPD4 Reference, p748).
+- So do Porphyromonas gingivalis and Prevotella intermedia (TPD4 p748).
+- Haemophilus and Actinomyces naeslundii are associated with health (TPD4 p748).
+- Host defense: tissues, cells and molecules that protect against infectious agents (TPD4 p748).
+- IL-8 draws neutrophils from E-selectin-bearing vessels into the junctional epithelium (TPD4 Fig. 59.1A, p748).
+- Macrophage IL-1 acts on fibroblasts and osteoblasts: collagenase and bone resorption (TPD4 p748-749).
+
+> [!TIP]
+> **Clinical Pearl:** Bacteria start periodontitis, but most of the tissue is destroyed by the host's own enzymes (TPD4 p749; emphasis is extra).
+
+> [!NOTE]
+> **Layman's Intuition — Riot Police:**
+> IL-8 calls the police to the scene. IL-1 is the order to use force: it stops the rioters but also breaks the shop windows, the collagen and bone.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the etiopathogenesis of periodontitis in children and the host's protective mechanisms.
+* **Short Notes (5 Marks each):** (a) Enumerate the organisms causing gingival and periodontal disease in children *(TPD4 questionnaire, p752)*; (b) Protective mechanisms of the periodontium; (c) Role of interleukin-1.
+* **Brief Answers (2 Marks each):** (1) Gingival crevicular fluid in defense; (2) E-selectin; (3) Species associated with health; (4) Collagenase.
+
+
+#### 2. Suspected Pathogens in Localized Early-Onset Periodontitis
+
+*(TPD4 Table 59.3, p748; read from the page image)*
+
+| Organism | More prevalent in disease | Less in health or gingivitis | More in active sites | Falls with treatment |
+| :--- | :--- | :--- | :--- | :--- |
+| ***A. actinomycetemcomitans*** | Yes | Yes | Yes | Yes |
+| ***P. gingivalis*** | Yes | Yes | Yes | Yes |
+| ***P. intermedia*** | Yes | Yes | Yes | Yes |
+| ***Capnocytophaga*** | Yes | Yes | - | Yes |
+| ***F. nucleatum*** | Yes | - | Yes | Yes |
+| ***E. corrodens*** | Yes | - | Yes | Yes |
+| **Spirochetes** | Yes | Yes | - | - |
+| ***Campylobacter*** | Yes | - | - | - |
+| ***Eubacterium*** | Yes | - | - | - |
+| **Black-pigmented anaerobic rods** | Yes | - | - | - |
+| ***B. forsythus*** | "Unaware of any studies" | - | - | - |
+
+
+#### 3. Other Species Investigated
+
+*(TPD4 Table 59.4, p748)*
+
+| Species | Suspected role |
+| :--- | :--- |
+| *Haemophilus* | Associated with **health** |
+| *Actinomyces naeslundii* | Associated with **health** |
+| *Enterococcus* | Occurs frequently, may contribute in high numbers |
+| *Staphylococcus* | Occurs frequently, may contribute in high numbers |
+| *Streptococcus* | Higher numbers, not associated with disease |
+| *Peptostreptococcus* | More prevalent in adult periodontitis |
+| *Kingella* | No correlation with disease |
+| *Mycoplasma* | Invades oral epithelium; numbers rise in disease |
+| Yeasts | Associated with tissue invasion |
+
+
+#### 4. Host Response and Protective Mechanisms
+
+> **Host defense system:** "comprises a collection of tissues, cells, and molecules whose function is to protect the host against infectious agents." *(TPD4 p748)*
+
+1. **Physical barrier:** skin and mucous membrane.
+2. **Washing** by tears, saliva, urine and gingival crevicular fluid, which also contain bactericidal agents.
+3. **Intact epithelium** of gingiva, sulcus and junction: stops bacterial invasion and products.
+4. **Epithelial cell wall, secreted proteins and fatty acids:** toxic to many microbes.
+5. **Saliva:** continuous flushing, agglutinins, specific antibodies.
+6. **Gingival crevicular fluid:** flushes the sulcus and brings serum components, complement and specific antibodies.
+
+*(TPD4 p748-749)*
+
+
+#### 5. How Tissue Is Destroyed
+
+**Step A: neutrophils are called** *(TPD4 Fig. 59.1A, p748)*: plaque irritates the junctional epithelium, which releases **IL-8**. Endothelial cells show **E-selectin**; neutrophils leave the vessel and move toward the plaque.
+
+**Step B: macrophages go too far** *(TPD4 p749 and Fig. 59.1B)*: macrophages release cytokines such as **interleukin-1**.
+
+* IL-1 to **fibroblasts**: proteases, **collagenase**.
+* IL-1 to **osteoblasts**, then **osteoclasts**: **bone resorption**.
+* Together: tissue breakdown.
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which three organisms meet all four criteria? *A.a.*, *P. gingivalis*, *P. intermedia* *(TPD4 p748)*.
+* **Catch question:** does IL-1 act directly on osteoclasts in the book's figure? No, through osteoblasts *(TPD4 p748)*.
+* **Extra:** *A. actinomycetemcomitans* is now *Aggregatibacter*, and *B. forsythus* is now *Tannerella forsythia*.
+
+
+#### 7. Must-Draw Diagram: Etiopathogenesis
+
+Draw the **two panels**: IL-8 calling a neutrophil through a vessel wall, and IL-1 leading to collagenase and bone resorption. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### IL-8 versus IL-1 in Periodontitis (TPD4 p748-749)
+
+| Feature | IL-8 | IL-1 |
+| --- | --- | --- |
+| Source | Junctional epithelium | Macrophage |
+| Target | Neutrophil | Fibroblast, osteoblast |
+| Effect | Migration to the plaque front | Collagenase, bone resorption |
+| Balance | Defense | Destruction |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two panels: neutrophil migration under IL-8, and IL-1 from the macrophage causing collagenase release and bone resorption.
+
+
+### High-Yield Viva Voce Pearls
+- Which organisms meet all four criteria as pathogens? (Answer: A. actinomycetemcomitans, P. gingivalis and P. intermedia [TPD4 p748].)
+- What are the four criteria? (Answer: Higher prevalence, lower levels in health or gingivitis, increase in active sites, reduction with treatment [TPD4 p748].)
+- Which species go with health? (Answer: Haemophilus and Actinomyces naeslundii [TPD4 p748].)
+- Which organism invades epithelium and rises in disease? (Answer: Mycoplasma [TPD4 p748].)
+- Which genus is more prevalent in adult periodontitis? (Answer: Peptostreptococcus [TPD4 p748].)
+- Define the host defense system. (Answer: A collection of tissues, cells and molecules whose function is to protect the host against infectious agents [TPD4 p748].)
+- What does gingival crevicular fluid deliver? (Answer: Serum components, including complement and specific antibodies [TPD4 p749].)
+- What does saliva supply? (Answer: Continuous flushing, agglutinins and specific antibodies [TPD4 p749].)
+- Role of IL-8? (Answer: It draws neutrophils to the junctional epithelium [TPD4 p748].)
+- Where is E-selectin found? (Answer: On endothelial cells [TPD4 p748].)
+- Which cell releases IL-1? (Answer: Macrophage [TPD4 p749].)
+- Effect of IL-1 on fibroblasts? (Answer: Production of proteases such as collagenase [TPD4 p748-749].)
+- Effect of IL-1 on bone? (Answer: Resorption through osteoblasts and osteoclasts [TPD4 p748].)
+
+
+---
+
+<a id='ging_ch59_systemic'></a>
+## Systemic Diseases and Periodontitis in Children
+**Category:** Gingiva and Periodontium | **Standard:** Long Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Inborn defects of neutrophil chemotaxis always go with severe prepubertal periodontitis (TPD4 Reference, p749).
+- Papillon-Lefevre syndrome, 1924: palmoplantar hyperkeratosis with early loss of both dentitions; autosomal recessive; 1 in 3 or 4 million (TPD4 p749-750).
+- In it all primary teeth are lost by 3.5-4.5 years and permanent teeth by 13-14 years (TOP Reference, p681).
+- Hypophosphatasia: low serum alkaline phosphatase, raised urinary phosphoethanolamine, cementum hypoplasia or aplasia (TPD4 p750).
+- About 75% of hypophosphatasia patients lose primary teeth early (TOP p682).
+- Cyclic neutropenia: neutrophils disappear about every 3 weeks and return in 5-8 days (TOP p683).
+- Chediak-Higashi: giant lysosomal granules in granulocytes; ascorbic acid corrects leukocyte function (TPD4 p749).
+- Down's syndrome: 1 in 700 live births; periodontitis worst in lower anteriors (TPD4 p750).
+- Ehlers-Danlos type VIII: aggressive early-onset periodontitis (TPD4 p750).
+
+> [!TIP]
+> **Clinical Pearl:** Premature loss of a primary incisor without trauma or caries is a medical sign. Think of hypophosphatasia first and ask for serum alkaline phosphatase by age (TOP p682).
+
+> [!NOTE]
+> **Layman's Intuition — Post without Cement:**
+> In hypophosphatasia the fence post is sound but was set without cement, so it lifts out whole. In Papillon-Lefevre syndrome the ground round it is dug away.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the influence of systemic diseases on periodontitis in children and adolescents. Add a note on premature loss of primary teeth.
+* **Short Notes (5 Marks each):** (a) Papillon-Lefevre syndrome; (b) Hypophosphatasia *(TOP self-assessment, p685)*; (c) Cyclic neutropenia *(TOP p685)*; (d) Histiocytosis X; (e) Chediak-Higashi syndrome.
+* **Brief Answers (2 Marks each):** (1) Floating teeth; (2) Retinoids; (3) Leukocyte adhesion deficiency; (4) Ehlers-Danlos type VIII; (5) Risk factors in children *(TPD4 questionnaire, p752)*.
+
+
+#### 2. List of Conditions
+
+*(TPD4 p749)*
+
+* **Leukocyte disorders:** neutropenia, Chediak-Higashi syndrome, leukocyte adhesion deficiency syndrome
+* Papillon-Lefevre syndrome
+* Down's syndrome
+* Histiocytosis syndromes
+* Ehlers-Danlos syndrome
+* Hypophosphatasia
+* Virus-associated hemophagocytic syndrome
+* Juvenile hyaline fibromatosis of gingiva
+* Acquired immunodeficiency syndrome
+* Malnutrition
+* Diabetes mellitus
+
+They reduce the **host response** and raise susceptibility to bone loss and tooth loss.
+
+
+#### 3. Neutropenia and Cyclic Neutropenia
+
+**Group** *(TPD4 p749)*: agranulocytosis, cyclic neutropenia, chronic benign, chronic idiopathic and familial benign chronic neutropenia.
+
+**Dental** *(TPD4 p749)*: attached, papillary and marginal gingiva enlarged, edematous, erythematous, bleeding on gentle probing; extreme inflammation with proliferation of the marginal gingiva. TOP adds cleft formation, recession, and rapid bone loss to the apex *(p683)*.
+
+**Cyclic neutropenia** *(TOP p683)*
+
+* Neutrophils disappear about **every 3 weeks** and begin to return after **5-8 days**. Cycle 14-24 days, **average 21**; it may shorten. TOP: autosomal recessive. *(Extra: now known as autosomal dominant, ELANE gene.)*
+* Periodic skin lesions, ear infections, mucosal ulcers, severe stomatitis; monocytosis with or just before it.
+* Disease in the neutropenic stage, **health returns** between; destruction exceeds repair, so teeth exfoliate early. Antibiotics are ineffective.
+* **Diagnosis:** one normal count does not exclude it. No history of periodic oral inflammation tends to exclude it.
+* **Prognosis:** not encouraging; risk of overwhelming fatal infection.
+
+**Treatment** *(TPD4 p749)*: recombinant human **granulocyte colony-stimulating factor** corrects chemotherapy-induced neutropenia and helps control infection.
+
+
+#### 4. Chediak-Higashi and Leukocyte Adhesion Deficiency
+
+**Chediak-Higashi syndrome** *(TPD4 p749-750)*
+
+* Rare, **autosomal recessive** immunodeficiency. **Large lysosomal granules** in granulocytes, defects of neutrophils and monocytes, intermittent fever, recurrent infections.
+* "Partial oculocutaneous **infections**" is printed; **albinism** is meant *(extra)*.
+* **Dental:** severe gingivitis and periodontitis, mobility, tooth loss; ulcers of mucosa, tongue and hard palate.
+* **Treatment:** ascorbic acid corrects the leukocyte defect. Others: vincristine-corticosteroids; etoposide-corticosteroids-intrathecal methotrexate; high-dose intravenous globulin: transient remission.
+
+**Leukocyte adhesion deficiency** *(TPD4 p750)*
+
+* Defective **integrin receptors**: poor adhesion and chemotaxis. Otitis media, septicemia, **impaired pus formation**, delayed healing.
+* **Early-onset prepubertal periodontitis:** rapid attachment and bone loss shortly after eruption of the primary dentition; early exfoliation.
+
+
+#### 5. Papillon-Lefevre Syndrome
+
+> "In 1924, Papillon and Lefevre first described a syndrome characterized by hyperkeratosis of palms and soles combined with precocious periodontal destruction and shedding of the deciduous and permanent dentitions." *(TPD4 p749)*
+
+**Etiology**
+
+* **Autosomal recessive**, 1 in 3 or 4 million, often consanguineous families *(TPD4 p750)*.
+* Impaired neutrophil chemotaxis, phagocytosis and killing. *P. gingivalis*, *F. nucleatum*, *E. corrodens*; the role of ***A. actinomycetemcomitans*** seems pivotal *(TPD4 p750)*.
+* Papillon and Lefevre suspected an endocrinopathy with vitamin A deficiency. Later: many motile gram-negative rods and spirochetes; decreased lymphocyte stimulation *(TOP p681)*.
+
+**Triad** *(TOP p681)*
+
+1. **Palmoplantar hyperkeratosis:** starts between the 1st and 4th year, well demarcated, bilateral; dry and scaly, painful **fissures in winter**.
+2. **Precocious periodontal destruction** of both dentitions.
+3. **Ectopic intracranial calcification** (tentorium, falx cerebri, choroid plexus): not constant.
+
+**Dental course** *(TOP p681)*
+
+* Primary teeth erupt normally. After the last one erupts: swollen gingiva, migration, mobility, pockets, fetor oris, painless exfoliation.
+* **All primary teeth lost by 3.5-4.5 years;** inflammation then **regresses**.
+* Permanent teeth erupt early, even by 5 years; the cycle repeats and all are lost by **13-14 years**, third molars later. Sockets heal well.
+* Radiograph: severe **horizontal** loss beyond the apices; unerupted teeth displaced; incomplete roots *(TOP p682)*. Infections and low hemoglobin reported.
+
+**Differential** *(TOP p682)*: acatalasia, Chediak-Higashi syndrome, neutropenia.
+
+**Treatment:** meticulous plaque control, **chlorhexidine**, systemic antibiotics against known pathogens, and **retinoids** *(TPD4 p750)*. Retinoids decrease the keratin content of keratinocytes *(TOP p682)*. Life expectancy is normal *(TOP p682)*.
+
+
+#### 6. Hypophosphatasia
+
+> "Hypophosphatasia is a rather rare genetic disease manifested by bone pain with spontaneous fractures, rickets-like bone lesions during childhood which are resistant to treatment with vitamin D, and premature loss of the deciduous teeth." *(TOP p682)*
+
+* **Inheritance:** autosomal *(TPD4 p750)*; mostly recessive, some dominant *(TOP p682)*.
+* **Biochemistry:** low **serum alkaline phosphatase**, raised urinary **phosphoethanolamine**, defective bone and tooth mineralization *(TPD4 p750)*.
+* **Dental:** **cementum hypoplasia or aplasia**, so primary teeth exfoliate early *(TPD4 p750)*. About **75%** of patients, often the **first symptom**; primary incisors, sometimes canines; permanent teeth usually normal *(TOP p682)*.
+
+| Form | TPD4 p750 | TOP p682 |
+| :--- | :--- | :--- |
+| 1 | Lethal neonatal or perinatal | Infantile: birth to 6 months |
+| 2 | Severe infantile | Childhood: 6 to 14 months |
+| 3 | Milder, childhood or late adolescence | Adult: printed as "manifests during childhood", with osseous radiolucencies |
+
+**Diagnosis** *(TOP p682)*: low ALP with a consistent history. Children normally have **higher ALP than adults**, so read it against the age range.
+
+**Treatment** *(TOP p682)*: none proven. Oral phosphate gave limited success; plasma infusions no benefit.
+
+
+#### 7. Histiocytosis, Down's and Ehlers-Danlos Syndromes
+
+**Histiocytosis X (Langerhans cell histiocytosis)** *(TOP p683)*
+
+* Reactive proliferation of **Langerhans cells** from disturbed immunoregulation; not truly neoplastic, not genetic.
+* Former variants: **eosinophilic granuloma, Hand-Schuller-Christian disease, Letterer-Siwe disease**; now held to be separate entities.
+* Oral: ulcerative necrotizing gingival lesions, root exposure, mobility, halitosis, osteolysis with **"floating teeth"**.
+
+**Down's syndrome** *(TPD4 p750)*
+
+* **Trisomy 21**, 1 in **700** live births. T-cell immunodeficiency, inappropriate enzyme regulation, neutrophil and monocyte defects, abnormal capillaries, connective tissue disorder, hyperinnervated gingiva.
+* Periodontal disease very prevalent, severe, especially **lower anteriors**; not explained by plaque; rapid; starts in the primary dentition.
+
+**Ehlers-Danlos syndrome** *(TPD4 p750)*
+
+* Collagen disorder: loose joints, fragile hyperextensible skin, easily traumatized mucosa, prolonged bleeding (do hematological tests).
+* Ten types. **Type VIII** (autosomal dominant): aggressive early-onset periodontitis with early loss of permanent teeth. Separate it by **skin biopsy** from **type IV**, which can be life-threatening.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which tissue is missing on the root in hypophosphatasia? Cementum *(TPD4 p750)*.
+* **Catch question:** what happens to the gingiva when all primary teeth are lost in Papillon-Lefevre syndrome? It returns to normal *(TOP p681)*.
+* **Catch question:** can one blood count exclude cyclic neutropenia? No *(TOP p683)*.
+
+
+#### 9. Must-Draw Diagram: Premature Loss of Primary Teeth
+
+Draw a **decision map**: child with premature tooth loss, then the clue (palms and soles, low ALP, 21-day cycle, floating teeth, trisomy) and the diagnosis. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Causes of Premature Loss of Primary Teeth (TPD4 p749-750; TOP p681-683)
+
+| Disease | Clue | Test | Main treatment |
+| --- | --- | --- | --- |
+| Papillon-Lefevre | Thick palms and soles | Clinical; intracranial calcification | Plaque control, antibiotics, retinoids |
+| Hypophosphatasia | Rickets-like bones, lost incisors, no inflammation (extra) | Low serum ALP, urinary phosphoethanolamine | None proven |
+| Cyclic neutropenia | Ulcers every 3 weeks | Repeated neutrophil counts (extra) | Hygiene; G-CSF for neutropenia |
+| Histiocytosis X | Floating teeth | Biopsy (extra) | Not given in either book |
+| Chediak-Higashi | Albinism (extra), fever | Large granules in granulocytes | Ascorbic acid |
+
+
+##### Papillon-Lefevre Syndrome versus Hypophosphatasia (TPD4 p750; TOP p681-682)
+
+| Feature | Papillon-Lefevre | Hypophosphatasia |
+| --- | --- | --- |
+| Defect | Neutrophil function, keratinization | Alkaline phosphatase, cementum |
+| Teeth lost | Both dentitions | Mostly primary incisors |
+| Gingiva | Severely inflamed | Little inflammation (extra) |
+| Outside the mouth | Palms and soles | Bone pain, fractures |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Decision map for premature loss of primary teeth: clue, disease and test.
+
+
+### High-Yield Viva Voce Pearls
+- Who described Papillon-Lefevre syndrome and when? (Answer: Papillon and Lefevre, 1924 [TPD4 p749].)
+- Inheritance and frequency of Papillon-Lefevre syndrome? (Answer: Autosomal recessive, 1 in 3 or 4 million [TPD4 p750].)
+- Triad of Papillon-Lefevre syndrome? (Answer: Palmoplantar hyperkeratosis, precocious periodontal destruction, ectopic intracranial calcification [TOP p681].)
+- By what age are the primary teeth lost in it? (Answer: 3.5-4.5 years [TOP p681].)
+- By what age are the permanent teeth lost? (Answer: 13-14 years [TOP p681].)
+- Treatment of Papillon-Lefevre syndrome? (Answer: Meticulous plaque control, chlorhexidine, systemic antibiotics and retinoids [TPD4 p750].)
+- What enzyme is low in hypophosphatasia? (Answer: Serum alkaline phosphatase [TPD4 p750].)
+- What is raised in the urine in hypophosphatasia? (Answer: Phosphoethanolamine [TPD4 p750].)
+- Why are teeth lost in hypophosphatasia? (Answer: Cementum hypoplasia or aplasia [TPD4 p750].)
+- How many hypophosphatasia patients lose primary teeth early? (Answer: About 75% [TOP p682].)
+- Length of the cycle in cyclic neutropenia? (Answer: 14-24 days, average 21 [TOP p683].)
+- When do neutrophils reappear? (Answer: After 5-8 days [TOP p683].)
+- Drug that corrects chemotherapy-induced neutropenia? (Answer: Recombinant human granulocyte colony-stimulating factor [TPD4 p749].)
+- Cell finding in Chediak-Higashi syndrome? (Answer: Large lysosomal granules in granulocytes [TPD4 p749].)
+- Which vitamin corrects the leukocyte defect in Chediak-Higashi syndrome? (Answer: Ascorbic acid [TPD4 p749].)
+- Defect in leukocyte adhesion deficiency? (Answer: Integrin receptors of leukocytes [TPD4 p750].)
+- Three former variants of histiocytosis X? (Answer: Eosinophilic granuloma, Hand-Schuller-Christian disease, Letterer-Siwe disease [TOP p683].)
+- What are floating teeth? (Answer: The radiographic appearance of teeth in osteolytic alveolar bone in histiocytosis X [TOP p683].)
+- Where is periodontitis worst in Down's syndrome? (Answer: Lower anteriors [TPD4 p750].)
+- Which Ehlers-Danlos type has periodontitis? (Answer: Type VIII, autosomal dominant [TPD4 p750].)
+- How is type VIII separated from type IV? (Answer: By skin biopsy [TPD4 p750].)
+
+
+---
+
+<a id='ging_ch59_screening'></a>
+## Periodontal Screening, Diagnosis and Prevention in Children
+**Category:** Gingiva and Periodontium | **Standard:** Short Notes Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Screening is simple, quick and comfortably tolerated and shows the need for treatment (TPD4 Reference, p751).
+- Index teeth of the basic periodontal examination: 16, 11, 26, 46, 31, 36 (TPD4 Fig. 59.2, p751).
+- Age 7-11 years: only codes 0-2 are used (TPD4 p751).
+- Code 3 is a shallow pocket of 4 or 5 mm; code 4 is 6 mm or more (TPD4 p751).
+- Treatment has three phases: initial, corrective and supportive (TPD4 p751).
+- Smoking cessation by four A's: ask, advise, assist, arrange (TPD4 p752).
+- Check the family when early-onset periodontitis is found (TPD4 p752).
+
+> [!TIP]
+> **Clinical Pearl:** Do not record pockets at 7 to 11 years: false pockets round erupting teeth mislead, so stop at code 2 (TPD4 p751; the reason is extra).
+
+> [!NOTE]
+> **Layman's Intuition — Traffic Lights:**
+> Codes 0 and 1 are green, 2 is amber, 3 and 4 are red. For a child of 7 to 11 you read only up to amber.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** How will you screen, diagnose and manage periodontal disease in a child or adolescent?
+* **Short Notes (5 Marks each):** (a) Basic periodontal examination in children; (b) Prevention of periodontal disease in children and adolescents; (c) Risk factors for gingival disease in children *(TPD4 questionnaire, p752)*.
+* **Brief Answers (2 Marks each):** (1) Index teeth; (2) Codes 0 to 4; (3) Four A's; (4) Supportive therapy.
+
+
+#### 2. History before the Examination
+
+Involve **both the child or adolescent and the parents or guardians** of minors *(TPD4 p751)*.
+
+| Step *(TPD4 chart, p751; read from the page image)* | Ask |
+| :--- | :--- |
+| **Reason for attendance** | Routine check, referral, or a problem |
+| **Presenting complaint** | Nature, onset, duration, severity |
+| **Past dental history** | Regular attender? Previous periodontal, conservation, orthodontic treatment, extractions? Local analgesia: compliance, problems? Preventive advice? |
+| **Past medical history** | Full history; systemic risk factors: diabetes, smoking; is the child at risk from probing, for example congenital heart disease? |
+| **Social history** | Availability to attend, motivation, parents' plaque control |
+
+
+#### 3. Basic Periodontal Examination
+
+**Index teeth: 16, 11, 26 / 46, 31, 36.** Record the **worst finding**. **Codes 0-2 only at 7-11 years** *(TPD4 Fig. 59.2, p751; read from the page image)*.
+
+| Code | Finding | Treatment need |
+| :--- | :--- | :--- |
+| **0** | Healthy | None |
+| **1** | Bleeding on probing | Plaque control instruction (PCI) |
+| **2** | Calculus or plaque retention factor (PRF) | PCI + scaling + remove PRFs |
+| **3** | Shallow pocket, **4 or 5 mm** | As above, may take longer |
+| **4** | Deep pocket, **6 mm or more**; or furcation, or recession + probing depth = 7 mm | Full assessment, complex therapy, specialist referral may be needed |
+
+
+#### 4. From Diagnosis to Recall
+
+*(TPD4 chart, p751)*
+
+1. **History and examination**, with systemic and local risk factors, screening and radiographs.
+2. **Diagnosis**, by classification:
+ - **Gingivitis:** plaque-induced; necrotizing ulcerative; associated with hormones, drugs, systemic factors.
+ - **Periodontitis:** incipient adult, early-onset, necrotizing ulcerative.
+ - **Mucogingival problem:** localized recession.
+3. **Treatment plan.**
+4. **Treatment:** initial therapy, corrective therapy, supportive therapy.
+5. **Recall** at an appropriate interval.
+
+Disease ranges from reversible gingival conditions to loss of attachment and bone, which may jeopardize primary or permanent teeth. A younger age group needs different strategies from the adult *(TPD4 p751)*.
+
+
+#### 5. Health Promotion and Behavioral Approaches
+
+*(TPD4 table, p752)*
+
+| Area | At the chairside | In society |
+| :--- | :--- | :--- |
+| **Smoking cessation** | Four A's: **ask, advise, assist, arrange**. Chart smoking; test nicotine dependence (Fagerstrom test). Work with family and peers. Ask reasons for quitting and obstacles. Do not victimize. Delay the start rather than strictly ban. Explain common risk factors. Give written information | Strict supervised school ban; plans with colleagues; other health professionals; local anti-tobacco coalitions |
+| **Oral health education** | Involve mother, father and peers. Do not victimize. Make the **easy choice the healthy choice**, such as where to buy an electric toothbrush and its cost. **Keep it simple:** self-assessment of bleeding | Leaflets in schools and drug stores; meetings with school health educators; dental association; support from toothpaste and toothbrush companies |
+| **Recall and intensive prevention** | **Family checkups** when early-onset periodontitis is suspected: siblings may need help, and family support is needed for exceptionally high hygiene | - |
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** six index teeth? 16, 11, 26, 46, 31, 36 *(TPD4 p751)*.
+* **Catch question:** which codes at 9 years? 0, 1 and 2 *(TPD4 p751)*.
+* **Catch question:** why ask about congenital heart disease? Probing may put the child at risk *(TPD4 p751)*.
+
+
+#### 7. Must-Draw Diagram: Codes and Index Teeth
+
+Draw the **six-box grid** of index teeth and a **ladder of codes 0-4** with findings and treatment. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Screening at 7-11 Years versus 12 Years and Over (TPD4 p751)
+
+| Feature | 7-11 years | 12 years and over (extra) |
+| --- | --- | --- |
+| Codes | 0-2 | 0-4 |
+| Index teeth | 16, 11, 26, 46, 31, 36 | Same six |
+| Pockets | Not recorded | Recorded |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Grid of the six index teeth and a ladder of codes 0 to 4 with treatment needs.
+
+
+### High-Yield Viva Voce Pearls
+- Why screen children for periodontal disease? (Answer: It is a simple, quick and well-tolerated way of finding the need for treatment or further assessment [TPD4 p751].)
+- Index teeth for screening? (Answer: 16, 11, 26, 46, 31, 36 [TPD4 p751].)
+- Which codes are used at 7-11 years? (Answer: 0 to 2 [TPD4 p751].)
+- What is code 1? (Answer: Bleeding on probing [TPD4 p751].)
+- What is code 2? (Answer: Calculus or a plaque retention factor [TPD4 p751].)
+- Pocket depth in code 3? (Answer: 4 or 5 mm [TPD4 p751].)
+- Pocket depth in code 4? (Answer: 6 mm or more [TPD4 p751].)
+- Treatment for code 2? (Answer: Plaque control instruction, scaling and removal of plaque retention factors [TPD4 p751].)
+- Three phases of treatment? (Answer: Initial, corrective and supportive [TPD4 p751].)
+- Name systemic risk factors to ask for. (Answer: Diabetes and smoking [TPD4 p751].)
+- The four A's of smoking cessation? (Answer: Ask, advise, assist, arrange [TPD4 p752].)
+- Test for nicotine dependence? (Answer: Fagerstrom test [TPD4 p752].)
+- What do you do for the family of a child with early-onset periodontitis? (Answer: Family checkups, because siblings may be affected [TPD4 p752].)
+- Simple self-check for patients? (Answer: Self-assessment of gingival bleeding [TPD4 p752].)
+
+
+---
+
 <a id='surg_ch60_ppe_hand_hygiene'></a>
 ## Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
@@ -66534,6 +67391,9 @@ Draw a **face with labels**: ocular, orbital, nasal, auricular, midfacial, skull
 - Gingivitis stages (Page and Schroeder 1976): 2-4 days PMNL, 4-7 days lymphocytes, 14-21 days plasma cells, over a month attachment loss (TPD4 p739-740).
 - Herpetic gingivostomatitis: HSV-1, under 3 y (TPD4) or 5 y (TOP), 10-14 days, supportive care; ANUG: papillary necrosis, pain, bleeding, peroxide and debridement (TPD4 p741-742; TOP p670-673).
 - Gingival enlargement: phenytoin 2-3 weeks to 18-24 months, up to 50%; cyclosporine, nifedipine; leukemic mostly acute monocytic (TPD4 p742; TOP p674-678).
+- Early-onset periodontitis (Hart): localized over 4 mm on first molars and incisors, generalized over 5 mm on eight teeth; A. actinomycetemcomitans; arc-shaped bone loss; tetracycline (TPD4 p745-746; TOP p679-681).
+- Premature loss of primary teeth: Papillon-Lefevre (palms and soles), hypophosphatasia (low ALP, no cementum), cyclic neutropenia (21 days), histiocytosis X (floating teeth) (TPD4 p749-750; TOP p681-683).
+- Basic periodontal examination: teeth 16, 11, 26, 46, 31, 36; codes 0-2 at 7-11 years; code 3 is 4-5 mm, code 4 is 6 mm or more (TPD4 p751).
 
 > [!TIP]
 > **Clinical Pearl:** Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.
@@ -67877,6 +68737,22 @@ Draw a **face with labels**: ocular, orbital, nasal, auricular, midfacial, skull
 | **Gingival abscess** | Foreign body; points in 24-48 h; incise, rinse every 2 h | TOP p670 |
 
 
+#### 73. Master Matrix: Periodontal Diseases in Children (Chapter 59)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Classifications** | AAP 1977, 1986, 1989; European 1993; International Workshop 1999 (eight groups) | TPD4 p744-745 |
+| **CAL** | Slight 1-2, moderate 3-4, severe 5 mm; generalized over 30% of sites | TPD4 p745 |
+| **Localized early-onset** | Over 4 mm, first molars and incisors, up to two other teeth; under 35 years | TPD4 p745 |
+| **Generalized** | Over 5 mm, eight teeth, three not first molars or incisors | TPD4 p746 |
+| **Juvenile** | Deep pockets, no inflammation; bone loss 3-4 times faster; tetracycline 2-10 times serum | TOP p679-681 |
+| **Prepubertal** | From eruption of primary teeth; females; leukocyte defect | TPD4 p745; TOP p684 |
+| **Papillon-Lefevre** | 1924; recessive; teeth lost by 3.5-4.5 and 13-14 years; retinoids | TPD4 p749-750; TOP p681 |
+| **Hypophosphatasia** | Low ALP, urinary phosphoethanolamine, cementum aplasia, 75% | TPD4 p750; TOP p682 |
+| **Cyclic neutropenia** | Every 21 days, back in 5-8 days | TOP p683 |
+| **IL-8 / IL-1** | Calls neutrophils / collagenase and bone resorption | TPD4 p748-749 |
+
+
 ### High-Yield Viva Voce Pearls
 - Who gave the objectives of IPC? (Answer: Eidelman, 1965 [TPD p639].)
 - Who described histological changes after pulp capping? (Answer: Glass and Zander, 1949 [TPD p642].)
@@ -67960,6 +68836,9 @@ Draw a **face with labels**: ocular, orbital, nasal, auricular, midfacial, skull
 - Dominant cell in each stage of gingivitis? (Answer: PMNL, lymphocyte, plasma cell with B lymphocyte, plasma cell [TPD4 p740].)
 - Three diagnostic criteria of ANUG? (Answer: Necrosis and ulceration of papillae, pain, bleeding [TOP p671].)
 - Drugs causing gingival enlargement? (Answer: Phenytoin, cyclosporine, nifedipine [TPD4 p742; TOP p675].)
+- Hart's criteria for localized early-onset periodontitis? (Answer: More than 4 mm loss on at least two permanent first molars and incisors, one a first molar, and not more than two other teeth [TPD4 p745].)
+- Triad of Papillon-Lefevre syndrome? (Answer: Palmoplantar hyperkeratosis, precocious periodontal destruction, ectopic intracranial calcification [TOP p681].)
+- Index teeth for periodontal screening in children? (Answer: 16, 11, 26, 46, 31, 36 [TPD4 p751].)
 
 
 ---

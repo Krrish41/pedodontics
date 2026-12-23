@@ -7709,8 +7709,112 @@ def _svg_ch58_enlargement():
     return "".join(p)
 
 
+def _svg_ch59_flow():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="FROM HEALTH TO PERIODONTITIS (TPD4 p747)")]
+    b = lambda x, y, w, t, c, h=42: _box(x, y, w, h, c, [(k, "#f8fafc", True) for k in t], 14.5)
+    p.append(b(310, 48, 200, ["HEALTH"], "#34d399") + _arrow(410, 90, 410, 116) + '<text x="424" y="108" fill="#fcd34d" font-size="14">Plaque</text>' + b(310, 116, 200, ["GINGIVITIS"], "#fbbf24"))
+    p.append('<path d="M310 137 H130 V178 M510 137 H690 V178" fill="none" stroke="#94a3b8" stroke-width="2"/>' + _arrow(130, 170, 130, 188) + _arrow(690, 170, 690, 188) + _arrow(410, 158, 410, 188))
+    p.append('<text x="220" y="130" fill="#fcd34d" font-size="14" text-anchor="middle">Hormones</text><text x="424" y="178" fill="#fcd34d" font-size="14">Drugs</text><text x="600" y="130" fill="#fcd34d" font-size="14" text-anchor="middle">Stress, smoking</text>')
+    p.append(b(30, 188, 200, ["Puberty gingivitis"], "#fb923c") + b(310, 188, 200, ["Gingival overgrowth"], "#fb923c") + b(590, 188, 200, ["NUG and NUP"], "#ef4444"))
+    p.append(_arrow(410, 230, 410, 266) + '<text x="424" y="252" fill="#fcd34d" font-size="14">Plaque + host susceptibility</text>' + b(310, 266, 200, ["PERIODONTITIS"], "#f43f5e"))
+    p.append('<path d="M310 287 H130 V330 M510 287 H690 V330" fill="none" stroke="#94a3b8" stroke-width="2"/>' + _arrow(130, 320, 130, 340) + _arrow(690, 320, 690, 340) + _arrow(410, 308, 410, 340))
+    p.append('<text x="220" y="280" fill="#fcd34d" font-size="14" text-anchor="middle">Systemic disease</text><text x="424" y="329" fill="#fcd34d" font-size="14">Slow</text><text x="600" y="280" fill="#fcd34d" font-size="14" text-anchor="middle">Rapid</text>')
+    p.append(b(30, 340, 200, ["Systemic disease form"], "#a78bfa") + b(310, 340, 200, ["CHRONIC"], "#38bdf8") + b(590, 340, 200, ["AGGRESSIVE"], "#ef4444"))
+    for x in (410, 690):
+        p.append(_arrow(x - 40, 382, x - 60, 410) + _arrow(x + 40, 382, x + 60, 410) + b(x - 118, 410, 112, ["Localized"], "#64748b", 34) + b(x + 6, 410, 112, ["Generalized"], "#64748b", 34))
+    p.append('<text x="410" y="474" fill="#cbd5e1" font-size="14" text-anchor="middle">Generalized: more than 30% of sites. CAL: slight 1-2, moderate 3-4, severe 5 mm</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch59_arc():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="LOCALIZED JUVENILE PERIODONTITIS (TPD4 p745; TOP p679-681)")]
+    p.append(_panel(16, 48, 440, 290, "ARC-SHAPED BONE LOSS", "#ef4444"))
+    p.append('<path d="M30 190 H100 Q124 192 134 206 Q176 296 236 298 Q296 296 334 206 Q344 192 368 190 H442 V324 H30 Z" fill="#a16207"/>')
+    p.append(_tooth_side(84, 176, 58, "PM2", False, 0, "#e2e8f0", 62, 104, "#0f172a") + _tooth_side(236, 176, 104, "M1", False, 0, "#fda4af", 66, 112, "#4c0519") + _tooth_side(394, 176, 88, "M2", False, 0, "#e2e8f0", 66, 104, "#0f172a"))
+    p.append('<path d="M112 196 Q176 290 236 290 Q296 290 352 196" fill="none" stroke="#fef08a" stroke-width="3" stroke-dasharray="7,4"/><text x="236" y="318" fill="#fef9c3" font-size="14" font-weight="700" text-anchor="middle">Distal of PM2 to mesial of M2</text>')
+    p.append(_panel(472, 48, 332, 290, "WHICH TEETH", "#38bdf8"))
+    import math
+    for row, cy, sg in (("U", 166, -1), ("L", 214, 1)):
+        for i in range(14):
+            a = math.pi * (i + 0.5) / 14
+            x, y = 638 - 112 * math.cos(a), cy + sg * 78 * math.sin(a)
+            n = i if i < 7 else 13 - i
+            hit = n in (1, 5, 6)
+            p.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{12 if n < 2 else 9.5}" fill="{"#ef4444" if hit else "#e2e8f0"}" stroke="#475569" stroke-width="1.5"/>')
+    p.append('<text x="638" y="184" fill="#fca5a5" font-size="14" font-weight="700" text-anchor="middle">Red: first molars</text><text x="638" y="202" fill="#fca5a5" font-size="14" font-weight="700" text-anchor="middle">and incisors</text><text x="638" y="326" fill="#e2e8f0" font-size="14" text-anchor="middle">Canines and premolars escape longest</text>')
+    c = [("HART'S CRITERIA", ["Loss over 4 mm", "One must be a first molar", "Up to two other teeth"], "#fbbf24"), ("SIGNS", ["Deep pocket, no redness", "Incisors drift, diastema", "3-4 times faster"], "#fb7185"), ("CAUSE", ["A. actinomycetemcomitans", "Neutrophil defect", "Family pattern"], "#a78bfa"), ("TREATMENT", ["Root planing, surgery", "Tetracycline", "Check siblings"], "#34d399")]
+    for i, (t, n, col) in enumerate(c):
+        p.append(_box(16 + i * 199, 352, 190, 104, col, [(t, col, True)] + [(k, "#e2e8f0", False) for k in n], 13.5))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch59_pathogenesis():
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="ETIOPATHOGENESIS OF PERIODONTITIS (TPD4 p748-749)")]
+    p.append(_panel(16, 48, 388, 356, "A. DEFENSE: IL-8 CALLS NEUTROPHILS", "#38bdf8") + _panel(416, 48, 388, 356, "B. DAMAGE: IL-1 FROM THE MACROPHAGE", "#ef4444"))
+    p.append('<path d="M32 90 H74 Q84 200 66 330 H32 Z" fill="#e2e8f0"/><path d="M76 96 Q92 110 84 200 Q80 280 68 326 Q62 210 76 96 Z" fill="#a3e635"/>')
+    for i in range(9):
+        p.append(f'<ellipse cx="{112 - abs(i - 3) * 1.5}" cy="{112 + i * 24}" rx="15" ry="11" fill="#c084fc" stroke="#6b21a8" stroke-width="1.5"/><circle cx="{112 - abs(i - 3) * 1.5}" cy="{112 + i * 24}" r="4" fill="#6b21a8"/>')
+    p.append('<circle cx="330" cy="246" r="48" fill="#7f1d1d" stroke="#fca5a5" stroke-width="7"/><circle cx="222" cy="212" r="22" fill="#fde68a" stroke="#b45309" stroke-width="2"/><path d="M211 206 q8 -10 12 2 q8 -8 10 6 q-6 12 -12 2 q-8 8 -10 -10 Z" fill="#b45309"/>')
+    p.append(_arrow(286, 232, 246, 219, "#f8fafc") + _arrow(198, 208, 132, 196, "#f8fafc"))
+    p.append(_lines(176, 182, ["IL-8"], 15, 17, "#fcd34d", "middle") + _lines(222, 252, ["Neutrophil"], 14, 17, "#fde68a", "middle") + _lines(330, 250, ["Vessel"], 14, 17, "#fecaca", "middle") + _lines(326, 318, ["E-selectin on", "endothelium"], 14, 17, "#fca5a5", "middle") + _lines(24, 352, ["Tooth, plaque and junctional epithelium"], 14, 17, "#e2e8f0"))
+    p.append('<text x="210" y="386" fill="#7dd3fc" font-size="14" text-anchor="middle">Crevicular fluid adds complement, antibody</text>')
+    p.append('<path d="M440 196 Q436 160 474 160 Q520 158 516 200 Q518 242 474 240 Q438 240 440 196 Z" fill="#e879f9" stroke="#86198f" stroke-width="2"/><circle cx="478" cy="200" r="14" fill="#86198f"/>' + _lines(478, 262, ["Macrophage"], 14, 17, "#f0abfc", "middle"))
+    p.append(_arrow(520, 200, 548, 200, "#f8fafc") + '<text x="570" y="206" fill="#fcd34d" font-size="18" font-weight="700" text-anchor="middle">IL-1</text>' + _arrow(582, 184, 612, 142, "#f8fafc") + _arrow(582, 216, 604, 262, "#f8fafc"))
+    p.append('<path d="M598 128 Q634 102 672 128 Q634 152 598 128 Z" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/><circle cx="635" cy="128" r="8" fill="#991b1b"/>' + _lines(635, 100, ["Fibroblast"], 14, 17, "#fca5a5", "middle"))
+    p.append('<circle cx="618" cy="284" r="21" fill="#a5b4fc" stroke="#3730a3" stroke-width="2"/><circle cx="618" cy="284" r="8" fill="#3730a3"/>' + _lines(618, 326, ["Osteoblast"], 14, 17, "#c7d2fe", "middle") + _arrow(642, 284, 680, 284, "#f8fafc"))
+    p.append('<circle cx="706" cy="284" r="23" fill="#fde68a" stroke="#b45309" stroke-width="2"/>' + "".join(f'<circle cx="{a}" cy="{b}" r="4" fill="#b45309"/>' for a, b in ((698, 276), (712, 274), (700, 290), (714, 290))) + _lines(712, 326, ["Osteoclast"], 14, 17, "#fde68a", "middle"))
+    p.append(_arrow(676, 132, 706, 156, "#f8fafc") + _box(664, 158, 126, 36, "#fb923c", [("Collagenase", "#fdba74", True)], 14) + _arrow(712, 258, 720, 244, "#f8fafc") + _box(664, 206, 126, 36, "#fb923c", [("Bone resorption", "#fdba74", True)], 14))
+    p.append(_box(432, 350, 356, 40, "#ef4444", [("TISSUE BREAKDOWN", "#fca5a5", True)], 16) + '</svg>')
+    return "".join(p)
+
+
+def _svg_ch59_systemic():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="PRIMARY TEETH LOST TOO EARLY: READ THE CLUE (TPD4 p749-750; TOP p681-683)")]
+    p.append(_box(16, 48, 788, 38, "#f43f5e", [("CHILD WITH LOOSE OR LOST TEETH: no trauma, no caries", "#fda4af", True)], 15.5))
+    r = [("Thick, scaly palms and soles", "PAPILLON-LEFEVRE", "Recessive; both dentitions lost", "Plaque control, retinoids", "#fbbf24"),
+         ("Bone pain, rickets-like", "HYPOPHOSPHATASIA", "No cementum; primary incisors", "Serum ALP is low", "#38bdf8"),
+         ("Ulcers every 3 weeks", "CYCLIC NEUTROPENIA", "Neutrophils back in 5-8 days", "Repeat blood counts", "#fb7185"),
+         ("Floating teeth on radiograph", "HISTIOCYTOSIS X", "Langerhans cells", "Three old variants", "#a78bfa"),
+         ("Fever, giant granules", "CHEDIAK-HIGASHI", "Recessive; leukocyte defect", "Ascorbic acid", "#fb923c"),
+         ("Trisomy 21, 1 in 700", "DOWN'S SYNDROME", "Lower anteriors worst", "Not explained by plaque", "#34d399"),
+         ("Loose joints, fragile skin", "EHLERS-DANLOS VIII", "Dominant; permanent teeth lost", "Skin biopsy", "#e879f9")]
+    p.append(_lines(140, 108, ["CLUE"], 13.5, 16, "#94a3b8", "middle") + _lines(388, 108, ["DISEASE"], 13.5, 16, "#94a3b8", "middle") + _lines(664, 108, ["REMEMBER"], 13.5, 16, "#94a3b8", "middle"))
+    for i, (a, b, d, e, c) in enumerate(r):
+        y = 118 + i * 54
+        p.append(_box(16, y, 248, 46, c, [(a, "#e2e8f0", False)], 15) + _arrow(264, y + 23, 290, y + 23, c) + _box(290, y, 206, 46, c, [(b, c, True)], 15) + _arrow(496, y + 23, 522, y + 23, c) + _box(522, y, 282, 46, c, [(d, "#e2e8f0", False), (e, c, True)], 14))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch59_bpe():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="BASIC PERIODONTAL EXAMINATION IN CHILDREN (TPD4 p751)")]
+    p.append(_panel(16, 48, 268, 210, "SIX INDEX TEETH", "#fbbf24"))
+    for i, t in enumerate(("16", "11", "26", "46", "31", "36")):
+        x, y = 40 + (i % 3) * 75, 86 + (i // 3) * 64
+        p.append(f'<rect x="{x}" y="{y}" width="70" height="58" rx="6" fill="#fde68a"/><text x="{x + 35}" y="{y + 38}" fill="#0f172a" font-size="24" font-weight="700" text-anchor="middle">{t}</text>')
+    p.append('<text x="150" y="242" fill="#e2e8f0" font-size="14.5" text-anchor="middle">Record the worst finding</text>')
+    p.append(_box(16, 272, 268, 74, "#38bdf8", [("AGE 7-11 YEARS", "#7dd3fc", True), ("Codes 0, 1 and 2 only", "#e2e8f0", False)], 16))
+    p.append(_box(16, 360, 268, 74, "#a78bfa", [("TREATMENT PHASES", "#c4b5fd", True), ("Initial, corrective, supportive", "#e2e8f0", False)], 15.5))
+    r = [("0", "Healthy", "None", "#34d399"), ("1", "Bleeding on probing", "Plaque control instruction", "#a3e635"), ("2", "Calculus or plaque trap", "Add scaling, remove trap", "#fbbf24"), ("3", "Pocket 4 or 5 mm", "Same, may take longer", "#fb923c"), ("4", "Pocket 6 mm or more", "Full assessment, referral", "#ef4444")]
+    for i, (n, a, b, c) in enumerate(r):
+        y = 48 + i * 78
+        p.append(f'<rect x="300" y="{y}" width="504" height="70" rx="8" fill="#13223e" stroke="{c}" stroke-width="2"/><rect x="300" y="{y}" width="62" height="70" rx="8" fill="{c}"/><text x="331" y="{y + 46}" fill="#0b1329" font-size="30" font-weight="700" text-anchor="middle">{n}</text>')
+        p.append(f'<rect x="378" y="{y + 10}" width="26" height="22" fill="#e2e8f0"/><path d="M378 {y + 32} H404 L398 {y + 62} H384 Z" fill="#cbd5e1"/><path d="M404 {y + 28 + i * 5} H426 V{y + 62} H400 Z" fill="{"#fda4af" if i < 1 else "#e11d48"}"/>')
+        p.append(f'<text x="444" y="{y + 30}" fill="{c}" font-size="16" font-weight="700">{a}</text><text x="444" y="{y + 53}" fill="#e2e8f0" font-size="15">{b}</text>')
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "ging_ch59_classification" in ch_id:
+        return _svg_ch59_flow()
+    if "ging_ch59_early_onset" in ch_id:
+        return _svg_ch59_arc()
+    if "ging_ch59_micro_pathogenesis" in ch_id:
+        return _svg_ch59_pathogenesis()
+    if "ging_ch59_systemic" in ch_id:
+        return _svg_ch59_systemic()
+    if "ging_ch59_screening" in ch_id:
+        return _svg_ch59_bpe()
     if "ging_ch58_stages_types" in ch_id:
         return _svg_ch58_stages()
     if "ging_ch58_herpetic_hiv" in ch_id:
@@ -8449,6 +8553,26 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "ging_ch59_classification": {
+        "title": "Slow Leak and Burst Pipe",
+        "analogy": "Chronic periodontitis is a slow leak that rots the floor over decades. Aggressive periodontitis is a burst pipe in a new house."
+    },
+    "ging_ch59_early_onset": {
+        "title": "Quiet Termites",
+        "analogy": "The mouth looks clean, yet the posts under the first molars are being eaten. Nothing shows until the furniture, the incisors, begins to lean."
+    },
+    "ging_ch59_micro_pathogenesis": {
+        "title": "Riot Police",
+        "analogy": "IL-8 calls the police to the scene. IL-1 is the order to use force: it stops the rioters but also breaks the shop windows, the collagen and bone."
+    },
+    "ging_ch59_systemic": {
+        "title": "Post without Cement",
+        "analogy": "In hypophosphatasia the fence post is sound but was set without cement, so it lifts out whole. In Papillon-Lefevre syndrome the ground round it is dug away."
+    },
+    "ging_ch59_screening": {
+        "title": "Traffic Lights",
+        "analogy": "Codes 0 and 1 are green, 2 is amber, 3 and 4 are red. For a child of 7 to 11 you read only up to amber."
+    },
     "ging_ch58_stages_types": {
         "title": "A Fire and Its Crews",
         "analogy": "First the patrol car arrives (neutrophils), then the local crew (lymphocytes), then the heavy trucks that stay for weeks (plasma cells). If the fire burns over a month, the building itself, the bone, is lost."
@@ -9920,6 +10044,36 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "ging_ch59_classification": [
+        {"q": "Groups in 1999?", "a": "Eight (TPD4 p745)."},
+        {"q": "Generalized?", "a": "Over 30% of sites (TPD4 p745)."},
+        {"q": "European year?", "a": "1993 (TPD4 p745)."},
+        {"q": "Moderate CAL?", "a": "3-4 mm (TPD4 p745)."}
+    ],
+    "ging_ch59_early_onset": [
+        {"q": "Localized, Hart?", "a": "Over 4 mm (TPD4 p745)."},
+        {"q": "Generalized, Hart?", "a": "Over 5 mm, eight teeth (TPD4 p746)."},
+        {"q": "Speed of bone loss?", "a": "3-4 times (TOP p680)."},
+        {"q": "Drug?", "a": "Tetracycline (TOP p681)."}
+    ],
+    "ging_ch59_micro_pathogenesis": [
+        {"q": "Key organism?", "a": "A. actinomycetemcomitans (TPD4 p748)."},
+        {"q": "Species of health?", "a": "Haemophilus, A. naeslundii (TPD4 p748)."},
+        {"q": "Neutrophil caller?", "a": "IL-8 (TPD4 p748)."},
+        {"q": "Destroyer cytokine?", "a": "IL-1 (TPD4 p749)."}
+    ],
+    "ging_ch59_systemic": [
+        {"q": "Papillon-Lefevre year?", "a": "1924 (TPD4 p749)."},
+        {"q": "Low in hypophosphatasia?", "a": "Serum alkaline phosphatase (TPD4 p750)."},
+        {"q": "Cyclic neutropenia?", "a": "21 days on average (TOP p683)."},
+        {"q": "Floating teeth?", "a": "Histiocytosis X (TOP p683)."}
+    ],
+    "ging_ch59_screening": [
+        {"q": "Index teeth?", "a": "16, 11, 26, 46, 31, 36 (TPD4 p751)."},
+        {"q": "Codes at 7-11 years?", "a": "0-2 (TPD4 p751)."},
+        {"q": "Code 4?", "a": "6 mm or more (TPD4 p751)."},
+        {"q": "Four A's?", "a": "Ask, advise, assist, arrange (TPD4 p752)."}
+    ],
     "ging_ch58_stages_types": [
         {"q": "Early lesion days?", "a": "4-7 (TPD4 p740)."},
         {"q": "Plasma cells first dominate in?", "a": "Established lesion (TPD4 p739)."},

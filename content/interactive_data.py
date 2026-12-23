@@ -2,6 +2,57 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "ging_ch59_classification": {
+        "title": "International Workshop, 1999 (TPD4 p745)",
+        "types": [
+            {"name": "I", "badge": "Gingival diseases", "hemodynamics": "Plaque or nonplaque", "summary": "Reversible group."},
+            {"name": "II", "badge": "Chronic", "hemodynamics": "Slow", "summary": "Localized or generalized over 30%."},
+            {"name": "III", "badge": "Aggressive", "hemodynamics": "Rapid", "summary": "Localized or generalized over 30%."},
+            {"name": "IV", "badge": "Systemic", "hemodynamics": "Hematological, genetic", "summary": "Manifestation of systemic disease."},
+            {"name": "V", "badge": "Necrotizing", "hemodynamics": "NUG, NUP", "summary": "Punched-out papillae."},
+            {"name": "VI", "badge": "Abscess", "hemodynamics": "Gingival, periodontal, pericoronal", "summary": "Acute."},
+            {"name": "VII", "badge": "Endodontic", "hemodynamics": "Combined lesions", "summary": "Perio-endo."},
+            {"name": "VIII", "badge": "Deformities", "hemodynamics": "Developmental or acquired", "summary": "Tooth factors, mucogingival, occlusal trauma."}
+        ]
+    },
+    "ging_ch59_early_onset": {
+        "title": "Early-Onset Periodontitis (TPD4 p745-746)",
+        "types": [
+            {"name": "Prepubertal", "badge": "From eruption", "hemodynamics": "Leukocyte defect", "summary": "Extremely rare; primary teeth; females."},
+            {"name": "Localized", "badge": "Over 4 mm", "hemodynamics": "A. actinomycetemcomitans", "summary": "First molars and incisors."},
+            {"name": "Generalized", "badge": "Over 5 mm", "hemodynamics": "Mixed flora", "summary": "Eight or more teeth, up to 35 years."}
+        ]
+    },
+    "ging_ch59_micro_pathogenesis": {
+        "title": "Organisms in Early-Onset Periodontitis (TPD4 p748)",
+        "types": [
+            {"name": "Four of four criteria", "badge": "Strongest", "hemodynamics": "A.a., P. gingivalis, P. intermedia", "summary": "More in disease and activity; fall with treatment."},
+            {"name": "Three of four", "badge": "Likely", "hemodynamics": "Capnocytophaga, F. nucleatum, E. corrodens", "summary": "Fall with treatment."},
+            {"name": "Health", "badge": "Not guilty", "hemodynamics": "Haemophilus, A. naeslundii", "summary": "Associated with health."},
+            {"name": "Invaders", "badge": "Tissue", "hemodynamics": "Mycoplasma, yeasts", "summary": "Associated with tissue invasion."}
+        ]
+    },
+    "ging_ch59_systemic": {
+        "title": "Systemic Diseases with Periodontitis (TPD4 p749-750)",
+        "types": [
+            {"name": "Papillon-Lefevre", "badge": "Recessive", "hemodynamics": "Neutrophil defects", "summary": "Thick palms and soles; both dentitions lost."},
+            {"name": "Hypophosphatasia", "badge": "Low ALP", "hemodynamics": "No cementum", "summary": "Primary incisors lost early."},
+            {"name": "Cyclic neutropenia", "badge": "21 days", "hemodynamics": "Neutrophils vanish", "summary": "Ulcers and gingivitis in cycles."},
+            {"name": "Chediak-Higashi", "badge": "Recessive", "hemodynamics": "Giant granules", "summary": "Ascorbic acid helps."},
+            {"name": "Down's", "badge": "Trisomy 21", "hemodynamics": "T cell and neutrophil defects", "summary": "Lower anteriors worst."},
+            {"name": "Ehlers-Danlos VIII", "badge": "Dominant", "hemodynamics": "Collagen disorder", "summary": "Loose joints, fragile skin."}
+        ]
+    },
+    "ging_ch59_screening": {
+        "title": "Basic Periodontal Examination Codes (TPD4 p751)",
+        "types": [
+            {"name": "0", "badge": "Healthy", "hemodynamics": "No treatment", "summary": "Recall."},
+            {"name": "1", "badge": "Bleeding", "hemodynamics": "Plaque control instruction", "summary": "Reversible."},
+            {"name": "2", "badge": "Calculus, PRF", "hemodynamics": "Add scaling, remove PRFs", "summary": "Highest code at 7-11 years."},
+            {"name": "3", "badge": "4-5 mm", "hemodynamics": "As above, longer", "summary": "Shallow pocket."},
+            {"name": "4", "badge": "6 mm or more", "hemodynamics": "Full assessment", "summary": "Specialist referral may be needed."}
+        ]
+    },
     "ging_ch58_stages_types": {
         "title": "Stages of Gingivitis, Page and Schroeder 1976 (TPD4 p740)",
         "types": [
@@ -3166,6 +3217,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch59_jp",
+        "title": "Clean Mouth, Loose Molars",
+        "clue": "A healthy 15-year-old has drifting upper incisors, loose first molars and almost no plaque. The radiograph shows an arc of bone loss.",
+        "diagnosis": "Localized juvenile (early-onset, aggressive) periodontitis",
+        "viva_pearl": "Arc from the distal of the second premolar to the mesial of the second molar (TOP p680)."
+    },
+    {
+        "id": "spot_ch59_pls",
+        "title": "Thick Palms, Missing Teeth",
+        "clue": "A 5-year-old has lost all primary teeth and has scaly, fissured palms and soles. The parents are cousins.",
+        "diagnosis": "Papillon-Lefevre syndrome",
+        "viva_pearl": "Autosomal recessive; plaque control, chlorhexidine, antibiotics and retinoids (TPD4 p750)."
+    },
+    {
+        "id": "spot_ch59_hypo",
+        "title": "The Incisor with a Full Root",
+        "clue": "A 2-year-old sheds lower primary incisors with intact roots and without inflammation.",
+        "diagnosis": "Hypophosphatasia",
+        "viva_pearl": "Low serum alkaline phosphatase; cementum hypoplasia or aplasia (TPD4 p750)."
+    },
+    {
+        "id": "spot_ch59_float",
+        "title": "Teeth in the Air",
+        "clue": "A radiograph of a toddler shows primary molars that seem to float in destroyed bone.",
+        "diagnosis": "Histiocytosis X (Langerhans cell histiocytosis)",
+        "viva_pearl": "Three former variants: eosinophilic granuloma, Hand-Schuller-Christian, Letterer-Siwe (TOP p683)."
+    },
+    {
         "id": "spot_ch58_herpes",
         "title": "Feverish Toddler Who Will Not Eat",
         "clue": "A 2-year-old has fever, drooling, red gingiva and many small yellowish ulcers on tongue, lips and palate.",
@@ -4673,6 +4752,29 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch59_local_general",
+        "title": "Localized versus Generalized Early-Onset Periodontitis",
+        "table": [
+            ["Feature", "A: Localized", "B: Generalized"],
+            ["Loss (Hart)", "Over 4 mm", "Over 5 mm"],
+            ["Teeth", "First molars, incisors", "Eight or more"],
+            ["Flora", "A. actinomycetemcomitans", "Mixed"],
+            ["Progress", "Slower", "Faster"],
+            ["Source", "TPD4 p745", "TPD4 p746"]
+        ]
+    },
+    {
+        "id": "comp_ch59_pls_hypo",
+        "title": "Papillon-Lefevre Syndrome versus Hypophosphatasia",
+        "table": [
+            ["Feature", "A: Papillon-Lefevre", "B: Hypophosphatasia"],
+            ["Teeth lost", "Both dentitions", "Primary incisors"],
+            ["Clue", "Palms and soles", "Bone pain, rickets-like"],
+            ["Test", "Clinical", "Low serum ALP"],
+            ["Source", "TPD4 p750; TOP p681", "TPD4 p750; TOP p682"]
+        ]
+    },
     {
         "id": "comp_ch58_herpes_anug",
         "title": "Herpetic Gingivostomatitis versus ANUG",
