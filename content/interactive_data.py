@@ -2,6 +2,34 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "surg_ch64_newborn": {
+        "title": "Newborn Lesion Explorer (TPD p770)",
+        "types": [
+            {"name": "Epstein's Pearls", "badge": "75-80 Percent", "hemodynamics": "Palatal Midline", "summary": "Trapped epithelium along the fusion line."},
+            {"name": "Dental Lamina Cysts", "badge": "Ridge Crest", "hemodynamics": "First Molar Region", "summary": "Remnants of the dental lamina, often bilateral."},
+            {"name": "Bohn's Nodules", "badge": "Buccal and Lingual", "hemodynamics": "Away From Midline", "summary": "Salivary gland remnants."}
+        ]
+    },
+    "surg_ch64_sutures": {
+        "title": "Suture Explorer (TOP p484)",
+        "types": [
+            {"name": "Silk", "badge": "3/0, 4/0", "hemodynamics": "2 Years", "summary": "General closure; braided."},
+            {"name": "Surgical Gut", "badge": "3/0", "hemodynamics": "70 Days", "summary": "Extraction suture; strength 2 to 3 days."},
+            {"name": "Chromic Catgut", "badge": "4/0 Taper", "hemodynamics": "Strength 5 Days", "summary": "General closure."},
+            {"name": "Nylon", "badge": "3/0, 4/0, 6/0", "hemodynamics": "Non-resorbable", "summary": "Large flaps, palate, skin."},
+            {"name": "Polyglycolic Acid", "badge": "3/0, 4/0", "hemodynamics": "90 Days", "summary": "Mucosa and gingiva; collects plaque."}
+        ]
+    },
+    "surg_ch64_soft_tissue_ops": {
+        "title": "Minor Surgery Explorer (TPD p771-777; TOP p485-496)",
+        "types": [
+            {"name": "Mucocele", "badge": "Excision", "hemodynamics": "Lower Lip", "summary": "Take the minor glands as well."},
+            {"name": "Ranula", "badge": "Marsupialization", "hemodynamics": "Gauze 7-10 Days", "summary": "Protect the submandibular duct."},
+            {"name": "Labial Frenum", "badge": "Frenectomy", "hemodynamics": "Bell Defect", "summary": "After the canines and laterals erupt."},
+            {"name": "Tongue-tie", "badge": "V to Y", "hemodynamics": "5.0 Catgut", "summary": "Frenotomy with scissors in infants."},
+            {"name": "Apicoectomy", "badge": "Under One-third", "hemodynamics": "Seal the Tip", "summary": "Flap one tooth on either side."}
+        ]
+    },
     "surg_ch62_techniques": {
         "title": "Exodontia Technique Explorer (TPD p729)",
         "types": [
@@ -2687,6 +2715,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch64_mucocele",
+        "title": "Blue Blister on the Lip",
+        "clue": "A painless bluish translucent swelling of the lower lip, beside the midline, that burst and came back.",
+        "diagnosis": "Mucocele.",
+        "viva_pearl": "Excise with the adjacent minor glands (TPD p771; TOP p485)."
+    },
+    {
+        "id": "spot_ch64_ranula",
+        "title": "Frog Under the Tongue",
+        "clue": "A blue thin walled swelling on one side of the floor of the mouth lifts the tongue.",
+        "diagnosis": "Ranula.",
+        "viva_pearl": "Marsupialize; cannulate the submandibular duct (TPD p773)."
+    },
+    {
+        "id": "spot_ch64_heart",
+        "title": "Heart-Shaped Tongue",
+        "clue": "The tongue tip notches in the middle when the child puts it out.",
+        "diagnosis": "Ankyloglossia.",
+        "viva_pearl": "V-shaped defect closed as a Y (TPD p775)."
+    },
+    {
+        "id": "spot_ch64_infant",
+        "title": "Swollen Eye at Two Weeks",
+        "clue": "A two week old infant has sudden eyelid and palatal edema with proptosis.",
+        "diagnosis": "Acute osteomyelitis of the maxilla.",
+        "viva_pearl": "Staphylococcus aureus; drain intraorally and give antibiotics (TOP p493)."
+    },
+    {
         "id": "spot_ch62_bud",
         "title": "Extra Crown Between the Roots",
         "clue": "A small calcified crown is held between the roots of an extracted primary molar.",
@@ -3816,6 +3872,39 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch64_mucocele_ranula",
+        "title": "Mucocele versus Ranula",
+        "table": [
+            ["Site", "Mucocele: lower lip", "Ranula: floor of the mouth"],
+            ["Gland", "Mucocele: minor glands", "Ranula: sublingual"],
+            ["Surgery", "Mucocele: excision", "Ranula: marsupialization"]
+        ]
+    },
+    {
+        "id": "comp_ch64_marsup_enuc",
+        "title": "Marsupialization versus Enucleation (TOP p488)",
+        "table": [
+            ["Lining", "Marsupialization: part removed", "Enucleation: all removed"],
+            ["Closure", "Marsupialization: open", "Enucleation: primary"]
+        ]
+    },
+    {
+        "id": "comp_ch64_frenum",
+        "title": "Frenotomy versus Frenectomy (TPD p773)",
+        "table": [
+            ["Extent", "Frenotomy: partial, relocation", "Frenectomy: complete excision"],
+            ["Tool", "Frenotomy: scissors", "Frenectomy: incisions and sutures"]
+        ]
+    },
+    {
+        "id": "comp_ch64_osteo",
+        "title": "Osteomyelitis: Infant versus Older (TOP p493-494)",
+        "table": [
+            ["Jaw", "Infant: maxilla", "Adult: mandible"],
+            ["Sign", "Infant: proptosis", "Older: numb lip"]
+        ]
+    },
     {
         "id": "comp_ch62_root_end",
         "title": "Fractured versus Resorbed Root End (TPD p734)",

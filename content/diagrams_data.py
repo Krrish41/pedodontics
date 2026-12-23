@@ -6054,8 +6054,130 @@ def _svg_ch62_postop():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch64_flap():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="FLAP DESIGN AND SUTURE ABSORPTION (TOP p483-484)")]
+    p.append(_panel(20, 48, 440, 372, "MUCOPERIOSTEAL FLAP", "#38bdf8"))
+    p.append('<rect x="36" y="86" width="408" height="190" fill="#fda4af"/><path d="M96 110 H384 L332 250 Q312 226 292 250 Q266 222 240 250 Q214 222 188 250 Q168 226 148 250 Z" fill="#be123c" fill-opacity=".45" stroke="#7f1d1d" stroke-width="3" stroke-dasharray="8,5"/>')
+    p.append("".join(f'<path d="M{x} 254 Q{x + 22} 226 {x + 44} 254 L{x + 40} 326 Q{x + 22} 336 {x + 4} 326 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>' for x in (46, 98, 150, 202, 254, 306, 358)))
+    p.append(_lines(240, 134, ["broad base: blood supply"], 16.5, 18, "#4c0519", "middle") + _lines(240, 192, ["bone under every", "incision line"], 16, 20, "#4c0519", "middle"))
+    p.append('<path d="M340 226 A26 26 0 0 0 312 236" fill="none" stroke="#1e3a8a" stroke-width="3"/>' + _lines(362, 214, ["100"], 17, 18, "#1e3a8a") + _lines(394, 214, ["deg"], 14, 18, "#1e3a8a"))
+    p.append(_lines(240, 364, ["Whole papilla stays in the flap."], 16.5, 20, "#e2e8f0", "middle") + _lines(240, 392, ["No releasing incisions in the palate."], 16.5, 20, "#fde68a", "middle"))
+    p.append(_panel(476, 48, 324, 372, "ABSORPTION", "#34d399"))
+    for i, (n, w, t, c) in enumerate((("Surgical gut 3/0", 70, "70 days", "#fbbf24"), ("Polyglycolic acid", 90, "90 days", "#34d399"), ("Surgical silk", 270, "2 years", "#a78bfa"), ("Nylon (skin 6/0)", 286, "not absorbed", "#38bdf8"))):
+        y = 100 + i * 66
+        p.append(_lines(494, y, [n], 16.5, 18, "#ffffff") + f'<rect x="494" y="{y + 10}" width="{w}" height="24" rx="5" fill="{c}"/>' + (_lines(494 + w + 10, y + 28, [t], 16, 18, "#e2e8f0") if w < 100 else _lines(506, y + 28, [t], 16, 18, "#0b1329")))
+    p.append(_lines(638, 382, ["Chromic catgut: strength 5 days", "(silk bar not to scale)"], 15.5, 21, "#cbd5e1", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch64_ranula():
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="MUCOCELE AND RANULA (TPD p771-773; TOP p485)")]
+    p.append(_panel(20, 48, 384, 392, "MUCOCELE: LOWER LIP", "#38bdf8"))
+    p.append('<path d="M44 150 Q212 96 380 150 Q372 262 212 272 Q52 262 44 150 Z" fill="#f472b6" fill-opacity=".75" stroke="#9d174d" stroke-width="3"/><path d="M44 150 Q212 176 380 150" fill="none" stroke="#9d174d" stroke-width="2.5"/>')
+    p.append('<ellipse cx="284" cy="206" rx="54" ry="34" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="8,5"/><circle cx="284" cy="202" r="21" fill="#7dd3fc" stroke="#0369a1" stroke-width="2.5"/><circle cx="256" cy="222" r="6" fill="#fde68a"/><circle cx="284" cy="232" r="6" fill="#fde68a"/><circle cx="312" cy="222" r="6" fill="#fde68a"/><path d="M212 132 V262" stroke="#fce7f3" stroke-width="2" stroke-dasharray="4,5"/>')
+    p.append(_lines(204, 236, ["midline"], 15, 18, "#4a044e", "end") + _lines(212, 306, ["1. Elliptical incision", "2. Down to the muscle layer", "3. Remove the minor glands (yellow)", "4. Close in layers"], 16.5, 27, "#e2e8f0", "middle") + _lines(212, 422, ["Puncture alone recurs."], 16, 20, "#fde68a", "middle"))
+    p.append(_panel(420, 48, 380, 392, "RANULA: FLOOR OF THE MOUTH", "#f43f5e"))
+    p.append('<path d="M452 88 Q610 66 768 88 L756 180 Q700 158 610 160 Q520 158 464 180 Z" fill="#f472b6" fill-opacity=".8" stroke="#9d174d" stroke-width="2.5"/><path d="M438 150 h22 v96 h-22 Z M760 150 h22 v96 h-22 Z" fill="#e8dcc0" stroke="#a8936a" stroke-width="2"/><path d="M460 232 Q610 292 760 232" fill="none" stroke="#b91c1c" stroke-width="11"/>')
+    p.append('<path d="M654 244 Q640 214 656 188 Q700 166 740 190 Q754 214 738 234 Q722 246 706 248 L712 270 Q748 286 736 318 Q712 340 680 322 Q664 296 688 272 L684 254 Q668 254 654 244 Z" fill="#7dd3fc" stroke="#0369a1" stroke-width="3"/>')
+    p.append(_lines(610, 120, ["tongue"], 16.5, 18, "#4a044e", "middle") + _lines(698, 214, ["ranula"], 16, 18, "#0b1329", "middle") + _lines(540, 226, ["sublingual space"], 15, 18, "#cbd5e1", "middle") + _lines(530, 294, ["mylohyoid"], 15.5, 18, "#fca5a5", "middle") + _lines(664, 318, ["plunging part"], 15.5, 18, "#bae6fd", "end"))
+    p.append(_lines(610, 366, ["Marsupialize; pack gauze 7 to 10 days", "Protect the submandibular duct", "Plunging: remove the sublingual gland"], 16, 27, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch64_frenum():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="MAXILLARY FRENECTOMY AND TONGUE-TIE RELEASE (TPD p774-775)")]
+    p.append(_panel(20, 48, 384, 372, "MAXILLARY LABIAL FRENUM", "#38bdf8"))
+    for i, x in enumerate((36, 220)):
+        p.append(f'<rect x="{x}" y="90" width="168" height="130" fill="#fda4af"/><path d="M{x} 90 H{x + 168} V120 Q{x + 84} 136 {x} 120 Z" fill="#e11d48" fill-opacity=".7"/>')
+        p.append("".join(f'<path d="M{x + a} 214 Q{x + a + w / 2} 188 {x + a + w} 214 L{x + a + w - 3} 276 H{x + a + 3} Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>' for a, w in ((2, 26), (31, 38), (99, 38), (140, 26))))
+        if i == 0:
+            p.append(f'<path d="M{x + 70} 122 L{x + 80} 210 H{x + 88} L{x + 98} 122 Z" fill="#fecdd3" stroke="#881337" stroke-width="2.5"/>')
+        else:
+            p.append(f'<path d="M{x + 80} 118 H{x + 88} Q{x + 96} 150 {x + 106} 164 H{x + 62} Q{x + 72} 150 {x + 80} 118 Z" fill="#881337"/><path d="M{x + 84} 168 L{x + 97} 188 L{x + 84} 210 L{x + 71} 188 Z" fill="#fbbf24" stroke="#881337" stroke-width="2"/>')
+    p.append(_lines(120, 304, ["before: diastema"], 15.5, 18, "#cbd5e1", "middle") + _lines(304, 304, ["after excision"], 15.5, 18, "#cbd5e1", "middle"))
+    p.append(_lines(212, 336, ["Bell shaped defect: 5.0 chromic catgut", "Diamond (yellow): secondary intention", "After canines and laterals erupt"], 16.5, 27, "#e2e8f0", "middle"))
+    p.append(_panel(420, 48, 380, 372, "LINGUAL FRENUM: V CLOSED AS Y", "#34d399"))
+    for i, x in enumerate((516, 704)):
+        p.append(f'<path d="M{x - 66} 276 Q{x - 74} 130 {x - 24} 98 Q{x} 86 {x + 24} 98 Q{x + 74} 130 {x + 66} 276 Z" fill="#f472b6" fill-opacity=".85" stroke="#9d174d" stroke-width="2.5"/>')
+        if i == 0:
+            p.append(f'<path d="M{x} 130 L{x + 34} 252 H{x - 34} Z" fill="#881337" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="6,4"/>')
+        else:
+            p.append(f'<path d="M{x} 126 V212 M{x} 212 L{x - 36} 256 M{x} 212 L{x + 36} 256" stroke="#881337" stroke-width="4"/>' + "".join(f'<path d="M{x - 11} {y} H{x + 11}" stroke="#0b1329" stroke-width="2.5"/>' for y in (142, 162, 182, 202)) + "".join(f'<path d="M{x + s * 13 - 7} {222 + 0} l14 10 M{x + s * 27 - 7} {240} l14 10" stroke="#0b1329" stroke-width="2.5"/>' for s in (1, -1)))
+    p.append(_arrow(592, 190, 628, 190, "#34d399") + _lines(516, 304, ["V, apex to the tip"], 15.5, 18, "#cbd5e1", "middle") + _lines(704, 304, ["closed as Y"], 15.5, 18, "#cbd5e1", "middle"))
+    p.append(_lines(610, 336, ["Sign: heart-shaped tongue", "Prevalence 0.1 to 10.7 percent", "Infant: frenotomy with scissors"], 16.5, 27, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch64_cyst():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="CYST SURGERY AND THE SLOB RULE (TOP p488, p490)")]
+    for i, (t, c, r) in enumerate((("MARSUPIALIZATION", "#34d399", ["Lining sutured to mucosa", "Gauze in; stays open", "Large cyst, useful tooth"]), ("ENUCLEATION", "#f43f5e", ["Whole lining removed", "Primary closure", "Tooth removed too"]))):
+        x = 20 + i * 264
+        m = x + 126
+        p.append(_panel(x, 48, 252, 382, t, c) + f'<rect x="{x + 14}" y="112" width="224" height="190" fill="#e8dcc0"/><path d="M{x + 14} 98 H{x + 238} V116 H{x + 14} Z" fill="#fb7185"/>')
+        if i == 0:
+            p.append(f'<path d="M{m - 44} 97 Q{m - 84} 180 {m - 62} 238 Q{m} 288 {m + 62} 238 Q{m + 84} 180 {m + 44} 97 Z" fill="#0f1a35" stroke="#0369a1" stroke-width="5"/><path d="M{m - 30} 100 q14 16 28 4 q14 -12 30 6 M{m - 42} 132 q20 18 42 2 q20 -14 42 6" fill="none" stroke="#f8fafc" stroke-width="5"/>')
+            p.append(f'<circle cx="{m - 45}" cy="104" r="5" fill="#0b1329"/><circle cx="{m + 45}" cy="104" r="5" fill="#0b1329"/>')
+        else:
+            p.append(f'<path d="M{m - 60} 124 Q{m - 84} 180 {m - 62} 238 Q{m} 288 {m + 62} 238 Q{m + 84} 180 {m + 60} 124 Z" fill="#7f1d1d" fill-opacity=".55" stroke="#a8936a" stroke-width="2"/>' + "".join(f'<path d="M{m + d} 94 v26" stroke="#0b1329" stroke-width="3"/>' for d in (-30, 0, 30)))
+        p.append(f'<path d="M{m - 20} 206 Q{m} 184 {m + 20} 206 L{m + 14} 232 Q{m + 6} 268 {m} 276 Q{m - 6} 268 {m - 14} 232 Z" fill="{"#f8fafc" if i == 0 else "none"}" stroke="#e2e8f0" stroke-width="2.5"{"" if i == 0 else " stroke-dasharray=" + chr(34) + "5,4" + chr(34)}/>')
+        p.append(_lines(m, 336, r, 16.5, 29, "#e2e8f0", "middle"))
+    p.append(_panel(548, 48, 252, 382, "SLOB RULE", "#fbbf24"))
+    p.append('<path d="M568 176 Q674 128 780 176" fill="none" stroke="#e8dcc0" stroke-width="22"/><circle cx="674" cy="122" r="11" fill="#f43f5e"/><circle cx="674" cy="188" r="11" fill="#38bdf8"/>')
+    p.append(_lines(692, 110, ["buccal"], 15.5, 18, "#fecdd3") + _lines(692, 210, ["lingual"], 15.5, 18, "#bae6fd"))
+    p.append(_lines(566, 252, ["Cone moves"], 15.5, 18, "#fde68a") + _arrow(676, 247, 776, 247, "#fde68a") + _lines(566, 284, ["Lingual"], 15.5, 18, "#bae6fd") + _arrow(676, 279, 776, 279, "#38bdf8") + _lines(566, 316, ["Buccal"], 15.5, 18, "#fecdd3") + _arrow(776, 311, 676, 311, "#f43f5e"))
+    p.append(_lines(674, 354, ["Same: Lingual", "Opposite: Buccal", "Add an occlusal film"], 16.5, 27, "#ffffff", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch64_osteo():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="OSTEOMYELITIS OF THE JAWS (TOP p493-494)")]
+    for i, (t, c, a, b) in enumerate((("ACUTE INFECTION", "#f43f5e", "Fever up to 105 F", "Drain; no curettage"), ("FIRST TEN DAYS", "#94a3b8", "Radiograph normal", "Treat on signs"), ("LATER", "#fbbf24", "Radiolucent patches", "Trabeculae broken"), ("SEQUESTRUM", "#38bdf8", "Dead bone, dark rim", "Remove it"))):
+        x = 20 + i * 198
+        p.append(_box(x, 50, 186, 96, c, [(t, "#ffffff", True), (a, "#e2e8f0", False), (b, "#e2e8f0", False)], 15.5))
+        if i < 3:
+            p.append(_arrow(x + 186, 98, x + 197, 98, "#e2e8f0"))
+    p.append(_panel(20, 162, 384, 258, "INFANT: MAXILLA", "#34d399") + _lines(40, 218, ["Two weeks after birth, sudden", "Birth trauma, bottle, nipple, boils", "Staphylococcus aureus", "Palate and eyelid edema, proptosis", "Abscess in the canine fossa", "Drain inside the mouth; antibiotics"], 16.5, 34, "#e2e8f0"))
+    p.append(_panel(420, 162, 380, 258, "OLDER CHILD AND ADULT", "#a78bfa") + _lines(440, 218, ["Abscess, dry socket, sinusitis", "Child: after measles, typhoid, others", "Numb lip, trismus, sinuses", "Midline shift, fracture", "Extract the offending tooth", "Chronic: sequestrectomy, saucerization"], 16.5, 34, "#e2e8f0"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch64_apico():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="APICOECTOMY IN FOUR STEPS (TPD p777; TOP p496)")]
+    for i, (t, r, c) in enumerate((("1. FILL THE CANAL", ["Lesion persists", "after root filling"], "#94a3b8"), ("2. FLAP AND WINDOW", ["Round bur holes,", "join with fissure bur"], "#38bdf8"), ("3. RESECT, CURETTE", ["Less than one-third", "of the root"], "#f43f5e"), ("4. SEAL AND CLOSE", ["Burnisher or amalgam;", "press 10 minutes"], "#34d399"))):
+        x = 20 + i * 198
+        m = x + 93
+        p.append(_panel(x, 48, 186, 362, t, c) + f'<rect x="{x + 10}" y="82" width="166" height="190" fill="#e8dcc0"/><rect x="{x + 10}" y="250" width="166" height="24" fill="#fb7185"/>')
+        if i < 3:
+            p.append(f'<circle cx="{m}" cy="122" r="27" fill="{("#7f1d1d", "#7f1d1d", "#0f1a35")[i]}"/>')
+        else:
+            p.append(f'<circle cx="{m}" cy="122" r="27" fill="#f5e9cf" stroke="#a8936a" stroke-width="2" stroke-dasharray="4,4"/>')
+        top = 122 if i < 2 else 152
+        w = 5 if i < 2 else 12
+        p.append(f'<path d="M{m - w} {top} H{m + w} L{m + 24} 262 L{m + 28} 326 H{m - 28} L{m - 24} 262 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><path d="M{m} {top + 4} V300" stroke="#f97316" stroke-width="6"/>')
+        if i == 1:
+            p.append("".join(f'<circle cx="{m + dx}" cy="{122 + dy}" r="5" fill="#0b1329" stroke="#ffffff" stroke-width="1.5"/>' for dx, dy in ((0, -36), (26, -26), (36, 0), (26, 26), (-26, 26), (-36, 0), (-26, -26))))
+        if i == 2:
+            p.append(f'<path d="M{m - 60} 150 H{m + 60}" stroke="#f43f5e" stroke-width="3.5" stroke-dasharray="7,4"/>')
+        if i == 3:
+            p.append(f'<rect x="{m - 7}" y="150" width="14" height="13" rx="2" fill="#475569"/>' + "".join(f'<path d="M{x + k} 240 v20" stroke="#0b1329" stroke-width="3"/>' for k in (24, 44, 142, 162)))
+        p.append(_lines(m, 360, r, 16, 22, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "surg_ch64_principles_flaps_sutures" in ch_id:
+        return _svg_ch64_flap()
+    if "surg_ch64_mucocele_ranula" in ch_id:
+        return _svg_ch64_ranula()
+    if "surg_ch64_frenectomy_ankyloglossia" in ch_id:
+        return _svg_ch64_frenum()
+    if "surg_ch64_cysts_supernumerary" in ch_id:
+        return _svg_ch64_cyst()
+    if "surg_ch64_osteomyelitis" in ch_id:
+        return _svg_ch64_osteo()
+    if "surg_ch64_apicoectomy" in ch_id:
+        return _svg_ch64_apico()
     if "surg_ch62_indications_contraindications" in ch_id:
         return _svg_ch62_decision()
     if "surg_ch62_principles_techniques" in ch_id:
@@ -6604,6 +6726,30 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "surg_ch64_principles_flaps_sutures": {
+        "title": "A Tent Flap",
+        "analogy": "A tent flap stays strong when it is wide where it joins the tent. A gum flap stays alive when it is wide at its base."
+    },
+    "surg_ch64_mucocele_ranula": {
+        "title": "A Leaking Pipe",
+        "analogy": "Mopping the puddle does not fix a leaking pipe. Pricking the blister does not stop the gland that fills it."
+    },
+    "surg_ch64_frenectomy_ankyloglossia": {
+        "title": "A Short Leash",
+        "analogy": "The frenum is a leash. A short one holds two teeth apart, or holds the tongue down."
+    },
+    "surg_ch64_cysts_supernumerary": {
+        "title": "Balloon in a Box",
+        "analogy": "You can take the whole balloon out, or open it and let it shrink first. A very large balloon is safer to open."
+    },
+    "surg_ch64_osteomyelitis": {
+        "title": "Rot Inside a Beam",
+        "analogy": "Rot starts inside a wooden beam before the paint shows it. The radiograph stays normal for ten days in the same way."
+    },
+    "surg_ch64_apicoectomy": {
+        "title": "Trimming a Pipe End",
+        "analogy": "When the end of a pipe leaks and cannot be reached from the tap, you cut off the end and cap it."
+    },
     "surg_ch62_indications_contraindications": {
         "title": "Traffic Lights",
         "analogy": "Green means take the tooth out, amber means wait or ask the physician, and red means a blood vessel tumor lies behind the tooth."
@@ -7695,6 +7841,36 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "surg_ch64_principles_flaps_sutures": [
+        {"q": "Releasing incision angle?", "a": "About 100 degrees (TOP p483)."},
+        {"q": "Biopsy fluid?", "a": "10 percent formal saline (TOP p484)."},
+        {"q": "Polyglycolic acid absorbed in?", "a": "90 days (TOP p484)."}
+    ],
+    "surg_ch64_mucocele_ranula": [
+        {"q": "Epstein's pearls site?", "a": "Median palatal raphe (TPD p770)."},
+        {"q": "Mucocele site?", "a": "Lower lip, lateral to the midline (TPD p771)."},
+        {"q": "Best operation for ranula?", "a": "Marsupialization (TOP p485)."}
+    ],
+    "surg_ch64_frenectomy_ankyloglossia": [
+        {"q": "Frenectomy?", "a": "Complete excision of the frenum (TPD p773)."},
+        {"q": "Test for an abnormal frenum?", "a": "Blanching on lip stretching (TPD p774)."},
+        {"q": "Tongue shape in tongue-tie?", "a": "Heart-shaped on protrusion (TPD p775)."}
+    ],
+    "surg_ch64_cysts_supernumerary": [
+        {"q": "Cyst without epithelium?", "a": "Traumatic bone cyst (TOP p488)."},
+        {"q": "SLOB?", "a": "Same lingual, opposite buccal (TOP p490)."},
+        {"q": "Odontoma types?", "a": "Compound and complex (TOP p490)."}
+    ],
+    "surg_ch64_osteomyelitis": [
+        {"q": "Infantile organism?", "a": "Staphylococcus aureus (TOP p493)."},
+        {"q": "Radiograph silent for?", "a": "The first ten days (TOP p494)."},
+        {"q": "Contraindicated in the acute stage?", "a": "Curettage (TOP p494)."}
+    ],
+    "surg_ch64_apicoectomy": [
+        {"q": "Root removed?", "a": "Less than one-third (TPD p777)."},
+        {"q": "Retrofilling in TOP?", "a": "Zinc free amalgam (TOP p496)."},
+        {"q": "Pressure after closure?", "a": "10 minutes (TOP p496)."}
+    ],
     "surg_ch62_indications_contraindications": [
         {"q": "Absolute contraindications?", "a": "Haemangioma and arteriovenous fistula (TOP p479)."},
         {"q": "Wait after irradiation?", "a": "At least 1 year (TPD p728)."},
