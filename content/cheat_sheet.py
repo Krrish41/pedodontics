@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 2, Chapter 8 (Radiographic Techniques); Section 2, Chapter 7 (Teeth Identification and Numbering Systems); Section 2, Chapter 6 (Oral Examination and Diagnosis); Section 1, Chapter 5 (Practice Management); Section 1, Chapter 4 (Pedodontic Clinic); Section 1, Chapter 3 (Dental Home); Section 1, Chapter 2 (First Dental Visit); Section 1, Chapter 1 (Introduction); Section 14, Chapter 72 (Prosthodontic Management of Pediatric Patient); Section 14, Chapter 71 (Cleft Lip and Palate); Section 14, Chapter 70 (Dental Consideration of Handicapped Child); Section 13, Chapter 69 (Pharmacological Considerations in Pediatric Dentistry); Section 13, Chapter 68 (General Anesthesia in Pediatric Dentistry); Section 13, Chapter 67 (Cardiopulmonary Resuscitation); Section 13, Chapter 66 (Medical Emergencies in Dental Practice); Section 12, Chapter 64 (Pediatric Minor Oral Surgery); Section 12, Chapter 62 (Pediatric Exodontia); Section 12, Chapter 61 (Local Anesthesia); Section 12, Chapter 60 (Infection Control); Section 3, Chapter 13 (Principles, Assessment and Factors Influencing Growth); Section 3, Chapter 12 (Prenatal and Postnatal Development of Head and Face); Section 3, Chapter 11 (Theories of Growth); Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 2, Chapter 9 (Digital Radiographic Diagnosis); Section 2, Chapter 8 (Radiographic Techniques); Section 2, Chapter 7 (Teeth Identification and Numbering Systems); Section 2, Chapter 6 (Oral Examination and Diagnosis); Section 1, Chapter 5 (Practice Management); Section 1, Chapter 4 (Pedodontic Clinic); Section 1, Chapter 3 (Dental Home); Section 1, Chapter 2 (First Dental Visit); Section 1, Chapter 1 (Introduction); Section 14, Chapter 72 (Prosthodontic Management of Pediatric Patient); Section 14, Chapter 71 (Cleft Lip and Palate); Section 14, Chapter 70 (Dental Consideration of Handicapped Child); Section 13, Chapter 69 (Pharmacological Considerations in Pediatric Dentistry); Section 13, Chapter 68 (General Anesthesia in Pediatric Dentistry); Section 13, Chapter 67 (Cardiopulmonary Resuscitation); Section 13, Chapter 66 (Medical Emergencies in Dental Practice); Section 12, Chapter 64 (Pediatric Minor Oral Surgery); Section 12, Chapter 62 (Pediatric Exodontia); Section 12, Chapter 61 (Local Anesthesia); Section 12, Chapter 60 (Infection Control); Section 3, Chapter 13 (Principles, Assessment and Factors Influencing Growth); Section 3, Chapter 12 (Prenatal and Postnatal Development of Head and Face); Section 3, Chapter 11 (Theories of Growth); Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -58,7 +58,8 @@ CHAPTERS = [
             "Practice management: MQFD; SWOT; NP = TO - OE; Blake-Mouton grid; Theory X and Y; Porter's five forces; four interaction models; morning visit under 30 min; five treatment steps; consent in local language (TPD4 p63-76; TOP p36-40).",
             "Oral examination: child asked first, own words; forceps and TMJ; three heads, faces, profiles; opening 40-45 mm; Plaque Index 1964 and Gingival Index 0-3; six phases (TPD4) or five (TOP); recall 3-6 months (TPD4 p81-91; TOP p13-25).",
             "Tooth numbering: Zsigmondy 1861, Palmer 1870, Parreidt 1882 Universal 1-32 and A-T, Viohl FDI 1970 with quadrants 1-4 and 5-8; traits: set, arch, class, type (TPD4 p92-98).",
-            "Radiography: Roentgen 1895; paralleling (Fitzgerald) and bisecting (Price 1904); bitewing Raper 1925; Clark SLOB 1910; panoramic Numata 1933; ALARA; operator 6 feet at 90-135 degrees (TPD4 p100-113)."
+            "Radiography: Roentgen 1895; paralleling (Fitzgerald) and bisecting (Price 1904); bitewing Raper 1925; Clark SLOB 1910; panoramic Numata 1933; ALARA; operator 6 feet at 90-135 degrees (TPD4 p100-113).",
+            "Digital imaging: direct CCD (RVG, Mouyen 1981) and indirect PSP (Digora 1994); resolution film 16-20, CCD 8-10, PSP 6-8 lp/mm; CBCT 360 degree scan in 10-70 s (TPD4 p117-122)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -136,7 +137,9 @@ CHAPTERS = [
             "Who developed the FDI two-digit system? (Answer: Dr Jochen Viohl of Berlin, introduced in 1970 [TPD4 p93, p95].)",
             "Universal letters of primary second molars? (Answer: A, J, K, T [TPD4 p96].)",
             "State the SLOB rule. (Answer: Same side lingual, opposite buccal: a lingual object moves with the tube, a buccal object against it [TPD4 p107].)",
-            "Vertical angulations for primary teeth in the bisecting technique? (Answer: Maxillary anterior +45, posterior +30; mandibular anterior -15, posterior -10 degrees [TPD4 p104].)"
+            "Vertical angulations for primary teeth in the bisecting technique? (Answer: Maxillary anterior +45, posterior +30; mandibular anterior -15, posterior -10 degrees [TPD4 p104].)",
+            "Four components of RVG? (Answer: X-ray set with electronic timer, intraoral sensor, display processing unit, printer [TPD4 p118].)",
+            "Uses of CBCT in pediatric dentistry? (Answer: TMJ evaluation, evaluation of growth, cleft cases [TPD4 p122].)"
         ],
         "sections": [
             {
@@ -1361,6 +1364,21 @@ CHAPTERS = [
 | **Sialogram** | Tree parotid, bush submandibular, cherry blossom Sjogren | TPD4 p110 |
 | **Protection** | Filter 57%, rectangular cone 80-85%, collar 50%, E-speed half the time | TPD4 p111-112 |
 | **Operator** | 6 feet, 90-135 degrees, badge at waist, never holds the film | TPD4 p112 |"""
+            },
+            {
+                "title": "70. Master Matrix: Digital Radiographic Diagnosis (Chapter 9)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Direct** | Scintillation screen, CCD; instant image; thick, rigid | TPD4 p117-118 |
+| **Indirect** | PSP plate, BaFBr:Eu, blue light, photomultiplier; thin, flexible | TPD4 p117-118 |
+| **Resolution** | Film 16-20, CCD 8-10, PSP 6-8 lp/mm | TPD4 p117 |
+| **RVG** | Mouyen 1981, commercial 1989; 0.02 s, 70 kVp; 23% of D-speed dose | TPD4 p118-119 |
+| **Digora / DenOptix** | 1994, two plate sizes, under 30 s / 1997, five sizes, 29 plates | TPD4 p120 |
+| **CT** | Radon 1917; Hounsfield 1972; Dentascan, Schwartz 1987 | TPD4 p121 |
+| **CBCT** | Cone beam, one 360 degree scan, 10-70 s; TMJ, growth, clefts | TPD4 p121-122 |
+| **MRI** | Hydrogen nuclei, no radiation; cannot tell benign from malignant | TPD4 p120; TOP p32 |
+| **Nuclear** | Bone metabolism, subtle fractures; PET with CT for recurrence | TPD4 p121 |
+| **TACT** | External root resorption | TOP p32 |"""
             }
         ]
     }

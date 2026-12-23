@@ -2,6 +2,32 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "dx_ch09_digital_imaging": {
+        "title": "Intraoral Receptors (TPD4 p117)",
+        "types": [
+            {"name": "Film", "badge": "16-20 lp/mm", "hemodynamics": "Chemical image", "summary": "Thin, flexible, single use, high dose."},
+            {"name": "CCD", "badge": "8-10 lp/mm", "hemodynamics": "Instant on computer", "summary": "Thick, rigid, reusable, low dose."},
+            {"name": "PSP", "badge": "6-8 lp/mm", "hemodynamics": "Scanned, then computer", "summary": "Thin, flexible, reusable after erasure."}
+        ]
+    },
+    "dx_ch09_rvg": {
+        "title": "Generations of RVG (TPD4 p118-119)",
+        "types": [
+            {"name": "Mark 1", "badge": "5-6 lp/mm", "hemodynamics": "Hardware, no microprocessor", "summary": "256 gray levels; zoom 7-8.5."},
+            {"name": "Mark 2", "badge": "ZHR 11 lp/mm", "hemodynamics": "32-bit software-driven", "summary": "First version showed 64 gray levels."},
+            {"name": "Mark 3", "badge": "9 lp/mm", "hemodynamics": "Stand-alone and PC versions", "summary": "Millimeter grid and pseudocolor."}
+        ]
+    },
+    "dx_ch09_advanced_imaging": {
+        "title": "Advanced Imaging (TPD4 p120-122; TOP p32)",
+        "types": [
+            {"name": "MRI", "badge": "No radiation", "hemodynamics": "Hydrogen nuclei", "summary": "Soft tissue tumors and staging."},
+            {"name": "Nuclear", "badge": "1950s", "hemodynamics": "Radiopharmaceutical", "summary": "Bone metabolism, subtle fractures."},
+            {"name": "CT", "badge": "Hounsfield 1972", "hemodynamics": "Slices", "summary": "High dose and cost."},
+            {"name": "CBCT", "badge": "10-70 s", "hemodynamics": "Volume from a cone beam", "summary": "TMJ, growth, cleft cases."},
+            {"name": "Ultrasound", "badge": "Sound waves", "hemodynamics": "No X-rays", "summary": "Floor of the mouth, salivary glands."}
+        ]
+    },
     "dx_ch08_xray_basics": {
         "title": "Properties of a Film Image (TPD4 p101-102)",
         "types": [
@@ -3086,6 +3112,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch09_plate",
+        "title": "Thin Plate, Blue Light",
+        "clue": "A thin cordless plate is taken from the mouth and put in a scanner; the image appears in under 30 seconds.",
+        "diagnosis": "PSP image plate, Digora system (indirect digital imaging)",
+        "viva_pearl": "Scanning releases blue fluorescent light, read by a photomultiplier tube (TPD4 p118, p120)."
+    },
+    {
+        "id": "spot_ch09_cleft",
+        "title": "One Turn round the Head",
+        "clue": "A child with a cleft has a single 360 degree scan with a head holder, and the jaws are seen in three planes.",
+        "diagnosis": "Cone-beam computed tomography",
+        "viva_pearl": "Pediatric uses: TMJ, growth, cleft cases. The child must keep still because of movement artifacts (TPD4 p122)."
+    },
+    {
         "id": "spot_ch08_slob",
         "title": "The Shifting Canine",
         "clue": "The tube is moved mesially for the second film, and the crown of the unerupted maxillary canine also moves mesially.",
@@ -4537,6 +4577,30 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch09_ccd_psp",
+        "title": "CCD versus PSP",
+        "table": [
+            ["Feature", "A: CCD", "B: PSP"],
+            ["Type", "Direct", "Indirect"],
+            ["Image", "Instant", "Delayed, scanned"],
+            ["Construction", "Thick, rigid", "Thin, flexible"],
+            ["Resolution", "8-10 lp/mm", "6-8 lp/mm"],
+            ["Example", "RVG", "Digora"],
+            ["Source", "TPD4 p117-118", "TPD4 p117-120"]
+        ]
+    },
+    {
+        "id": "comp_ch09_ct_cbct",
+        "title": "CT versus CBCT",
+        "table": [
+            ["Feature", "A: CT", "B: CBCT"],
+            ["Data", "Slices", "Volume"],
+            ["Dose", "High", "Near a periapical survey"],
+            ["Time", "Relatively long", "10-70 s"],
+            ["Source", "TPD4 p121", "TPD4 p121-122"]
+        ]
+    },
     {
         "id": "comp_ch08_parallel_bisect",
         "title": "Paralleling versus Bisecting Angle",

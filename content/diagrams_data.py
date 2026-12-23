@@ -7533,8 +7533,64 @@ def _svg_ch08_film_steps():
     return "".join(p)
 
 
+def _svg_ch09_digital_flow():
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="DIRECT AND INDIRECT DIGITAL IMAGING (TPD4 p117-118)")]
+    rows = [("DIRECT: CCD", "#38bdf8", 50, [("X-RAY", "beam"), ("SCINTILLATION", "screen"), ("CCD", "stores image"), ("ANALOG", "signal"), ("BINARY", "numbers")], "Instant image. Sensor thick and rigid. 8-10 lp/mm. Example: RVG"),
+            ("INDIRECT: PSP", "#fbbf24", 218, [("X-RAY", "beam"), ("PHOSPHOR", "BaFBr:Eu plate"), ("SCANNER", "blue light"), ("PHOTO-", "multiplier"), ("DIGITAL", "signal")], "Image after scanning. Plate thin and flexible. 6-8 lp/mm. Example: Digora")]
+    for t, c, y, st, n in rows:
+        p.append(_panel(16, y, 788, 156, t, c))
+        for i, (a, b) in enumerate(st):
+            x = 28 + i * 130
+            p.append(_box(x, y + 42, 114, 64, c, [(a, c, True), (b, "#e2e8f0", False)], 13) + _arrow(x + 114, y + 74, x + 130, y + 74, "#cbd5e1"))
+        p.append(f'<rect x="680" y="{y + 40}" width="108" height="62" rx="5" fill="#0b1329" stroke="#34d399" stroke-width="2.5"/><path d="M722 {y + 102} V{y + 112} H746 V{y + 102}" fill="none" stroke="#34d399" stroke-width="2.5"/><text x="734" y="{y + 76}" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">SCREEN</text>')
+        p.append(f'<text x="350" y="{y + 138}" fill="#e2e8f0" font-size="14" text-anchor="middle">{n}</text>')
+    p.append('<text x="410" y="406" fill="#cbd5e1" font-size="14.5" font-weight="700" text-anchor="middle">Film: 16-20 lp/mm, the best resolution, but the highest dose</text><text x="410" y="432" fill="#94a3b8" font-size="14" text-anchor="middle">Digital imaging needs only 5-50% of the dose</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch09_rvg():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="COMPONENTS OF RVG (TPD4 p118-119)")]
+    st = [("1. X-RAY SET", ["70 kVp", "Timer: 0.02 second", "Also works with film"], "#fb7185"), ("2. SENSOR", ["Rare-earth screen", "coupled to CCDs", "40 x 22 x 14 mm"], "#38bdf8"), ("3. DISPLAY UNIT", ["Analog to digital,", "pixel by pixel", "256 gray levels"], "#fbbf24"), ("4. PRINTER", ["Video printer", "Some resolution", "is lost in the print"], "#34d399")]
+    for i, (t, d, c) in enumerate(st):
+        x = 16 + i * 200
+        p.append(_panel(x, 52, 186, 250, t, c) + _lines(x + 93, 246, d, 14, 19, "#e2e8f0", "middle"))
+        if i < 3:
+            p.append(f'<path d="M{x + 188} 160 l10 8 l-10 8 Z" fill="#cbd5e1"/>')
+    p.append('<rect x="50" y="120" width="70" height="50" rx="10" fill="#64748b"/><path d="M120 132 H150 V158 H120 Z" fill="#cbd5e1"/><path d="M152 138 L190 124 M152 145 H192 M152 152 L190 166" stroke="#fb7185" stroke-width="2.5"/><path d="M84 170 V214" stroke="#94a3b8" stroke-width="6"/>')
+    p.append('<rect x="270" y="100" width="78" height="112" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="2.5"/><rect x="282" y="114" width="54" height="24" fill="#a78bfa"/><rect x="282" y="144" width="54" height="54" fill="#0ea5e9"/><path d="M300 144 V198 M318 144 V198 M282 162 H336 M282 180 H336" stroke="#0b1329" stroke-width="1.5"/><path d="M309 212 Q309 226 340 224" fill="none" stroke="#94a3b8" stroke-width="3"/>')
+    p.append('<text x="309" y="131" fill="#0b1329" font-size="13" font-weight="700" text-anchor="middle">Screen</text><rect x="290" y="163" width="38" height="17" fill="#0ea5e9"/><text x="309" y="177" fill="#0b1329" font-size="13" font-weight="700" text-anchor="middle">CCD</text>')
+    p.append('<rect x="444" y="98" width="130" height="92" rx="6" fill="#0b1329" stroke="#fbbf24" stroke-width="2.5"/><path d="M496 190 V206 H522 V190 M478 208 H540" fill="none" stroke="#fbbf24" stroke-width="2.5"/>' + _tooth_side(509, 142, 38, "", False, 0, "#cbd5e1", 32, 40))
+    p.append('<rect x="650" y="142" width="118" height="52" rx="6" fill="#64748b"/><rect x="668" y="100" width="82" height="42" fill="#f8fafc"/><rect x="668" y="180" width="82" height="34" fill="#f8fafc"/><path d="M678 192 H740 M678 202 H726" stroke="#475569" stroke-width="2"/>')
+    p.append(_box(16, 318, 384, 104, "#a78bfa", [("DOSE AND RESOLUTION", "#c4b5fd", True), ("23% of D-speed, 41% of E-speed", "#e2e8f0", False), ("Mark 1: 5-6, zoom 7-8.5 lp/mm", "#e2e8f0", False), ("ZHR 11; Mark 3: 9 lp/mm", "#e2e8f0", False)], 14.5))
+    p.append(_box(416, 318, 386, 104, "#fb923c", [("ENHANCEMENT", "#fdba74", True), ("X-function: expands 60 gray levels", "#e2e8f0", False), ("Edge enhancement, pseudocolor", "#e2e8f0", False), ("Millimeter grid for endodontics", "#e2e8f0", False)], 14.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_ch09_ct_cbct():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="CT AND CONE-BEAM CT (TPD4 p121-122)")]
+    p.append(_panel(16, 50, 388, 284, "CT: SLICES", "#38bdf8") + _panel(416, 50, 388, 284, "CBCT: ONE VOLUME", "#34d399"))
+    head = lambda x: f'<path d="M{x - 44} 270 V236 Q{x - 66} 206 {x - 60} 168 Q{x - 52} 116 {x} 114 Q{x + 56} 116 {x + 58} 172 Q{x + 60} 214 {x + 38} 236 V270 Z" fill="#13223e" stroke="#cbd5e1" stroke-width="2.5"/>'
+    p.append(head(210) + '<path d="M56 196 L338 184 V208 Z" fill="#38bdf8" fill-opacity="0.45"/><circle cx="54" cy="196" r="11" fill="#fb7185"/><path d="M340 172 Q354 196 340 220" fill="none" stroke="#fbbf24" stroke-width="9"/>')
+    p.append('<path d="M150 160 H268 M150 172 H268 M154 220 H262 M162 232 H254" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="5,4"/>')
+    p.append(head(610) + '<path d="M456 196 L734 122 V270 Z" fill="#34d399" fill-opacity="0.32"/><circle cx="454" cy="196" r="11" fill="#fb7185"/><rect x="736" y="118" width="12" height="156" fill="#fbbf24"/>')
+    p.append('<path d="M548 92 Q610 74 672 92" fill="none" stroke="#fda4af" stroke-width="2.5"/><path d="M682 97 L668 96 L674 86 Z" fill="#fda4af"/><text x="610" y="104" fill="#fda4af" font-size="13" text-anchor="middle">360 degrees</text>')
+    p.append(_lines(54, 226, ["Source"], 13.5, 17, "#fb7185", "middle") + _lines(454, 226, ["Source"], 13.5, 17, "#fb7185", "middle") + _lines(346, 160, ["Detectors"], 13.5, 17, "#fbbf24", "middle") + _lines(744, 292, ["Area detector"], 13.5, 17, "#fbbf24", "middle"))
+    p.append(_lines(210, 306, ["Many projections build", "one cross-section at a time"], 14, 18, "#e2e8f0", "middle") + _lines(600, 312, ["Cone beam, single turn, 10-70 s"], 14, 18, "#e2e8f0", "middle"))
+    cards = [("CT", ["Hounsfield, 1972", "High dose and cost", "Craniofacial anomaly"], "#38bdf8"), ("CBCT IN CHILDREN", ["TMJ, growth, clefts", "Dose near IOPA survey", "Must keep still"], "#34d399"), ("MRI", ["Hydrogen nuclei", "No radiation", "Soft tissue tumors"], "#a78bfa"), ("NUCLEAR", ["Bone metabolism", "Subtle fractures", "PET with CT"], "#fb923c")]
+    for i, (t, d, c) in enumerate(cards):
+        p.append(_box(16 + i * 200, 350, 188, 122, c, [(t, c, True)] + [(r, "#e2e8f0", False) for r in d], 14.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "dx_ch09_digital_imaging" in ch_id:
+        return _svg_ch09_digital_flow()
+    if "dx_ch09_rvg" in ch_id:
+        return _svg_ch09_rvg()
+    if "dx_ch09_advanced_imaging" in ch_id:
+        return _svg_ch09_ct_cbct()
     if "dx_ch08_xray_basics" in ch_id:
         return _svg_ch08_tube()
     if "dx_ch08_periapical_techniques" in ch_id:
@@ -8255,6 +8311,18 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "dx_ch09_digital_imaging": {
+        "title": "Phone Camera and Photocopy",
+        "analogy": "A phone camera shows the picture at once: that is the CCD. A page that must go through a scanner first is the PSP plate."
+    },
+    "dx_ch09_rvg": {
+        "title": "Live Video Call",
+        "analogy": "The camera, the wire, the screen and the printer each do one job. RVG has the same chain: X-ray set and sensor, display unit, printer."
+    },
+    "dx_ch09_advanced_imaging": {
+        "title": "Bread and Balloon",
+        "analogy": "CT looks at a loaf slice by slice. CBCT walks once round the whole loaf and can cut it later in any direction."
+    },
     "dx_ch08_xray_basics": {
         "title": "Hammer and Anvil",
         "analogy": "Electrons are the hammer and the tungsten target is the anvil. The blow gives a spark, the X-ray, and a lot of heat, which the copper stem carries away."
@@ -9690,6 +9758,24 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "dx_ch09_digital_imaging": [
+        {"q": "Direct receptor?", "a": "CCD (TPD4 p117)."},
+        {"q": "Indirect receptor?", "a": "PSP plate (TPD4 p117)."},
+        {"q": "Resolution of film?", "a": "16-20 lp/mm (TPD4 p117)."},
+        {"q": "Digora year?", "a": "1994 (TPD4 p120)."}
+    ],
+    "dx_ch09_rvg": [
+        {"q": "RVG inventor?", "a": "Dr Francis Mouyen, 1981 (TPD4 p118)."},
+        {"q": "Dose against D-speed film?", "a": "23% (TPD4 p119)."},
+        {"q": "X-function?", "a": "Expands 60 of the 256 gray levels (TPD4 p118)."},
+        {"q": "Mark 3 resolution?", "a": "9 lp/mm (TPD4 p119)."}
+    ],
+    "dx_ch09_advanced_imaging": [
+        {"q": "First clinical CT?", "a": "GN Hounsfield, 1972 (TPD4 p121)."},
+        {"q": "CBCT scan time?", "a": "10-70 seconds (TPD4 p122)."},
+        {"q": "CBCT in children?", "a": "TMJ, growth, cleft cases (TPD4 p122)."},
+        {"q": "TACT is used for?", "a": "External root resorption (TOP p32)."}
+    ],
     "dx_ch08_xray_basics": [
         {"q": "First dental radiograph?", "a": "Otto Walkhoff, 1896, 25 minutes (TPD4 p101)."},
         {"q": "Focal spot is made of?", "a": "Tungsten (TPD4 p103)."},
