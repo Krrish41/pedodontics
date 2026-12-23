@@ -3914,7 +3914,7 @@ def _svg_ch53_files():
 
 
 def _svg_ch56_systems():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="ROTARY SYSTEMS AND THEIR SPEEDS (TPD p668-669)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="ROTARY SYSTEMS AND THEIR SPEEDS (TPD4 p721-722)")]
     p.append(_box(300, 48, 220, 36, "#f43f5e", [("TABLE 56.1", "#fda4af", True)], 14))
     p.append('<path d="M410 84 V98 M98 98 H722" stroke="#94a3b8" stroke-width="2" fill="none"/>')
     g = [("CONVENTIONAL", ["Racer, Giromatic", "Endo-Gripper", "Endolift"], "#38bdf8"), ("FLEXIBLE", ["Excalibur", "Endoplaner", "Canal-Finder"], "#34d399"), ("SONIC", ["Sonic Air 3000", "Endostar 5", "6000 Hz"], "#fbbf24"), ("ULTRASONIC", ["Cavi-Endo", "Magnetostrictive", "25000 Hz"], "#a78bfa"), ("Ni-Ti", ["Rotation 360", "ProFile first,", "1994"], "#f43f5e")]
@@ -3933,7 +3933,7 @@ def _svg_ch56_systems():
 
 
 def _svg_ch56_technique():
-    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="PROTAPER IN A PRIMARY MOLAR (TPD p669-671)")]
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="PROTAPER IN A PRIMARY MOLAR (TPD p669-671; TPD4 p727-730)")]
     p.append(_panel(20, 48, 420, 220, "WHICH FILE?"))
     d = [("SX", 9, 1.2, "#34d399", "USE", "Safe taper"), ("S1", 5, 0.6, "#f43f5e", "AVOID", "Too small"), ("S2", 7, 1.6, "#34d399", "USE", "Size 20, 4%"), ("F", 13, 3.4, "#f43f5e", "AVOID", "Taper 7-9%")]
     for i, (n, w, t, c, u, r) in enumerate(d):
@@ -3944,11 +3944,33 @@ def _svg_ch56_technique():
     p.append('<ellipse cx="626" cy="136" rx="124" ry="50" fill="#d6b97b"/><rect x="532" y="116" width="188" height="40" rx="20" fill="#e11d48"/><circle cx="626" cy="136" r="26" fill="#0b1329" stroke="#cbd5e1" stroke-width="3"/>')
     p.append(_lines(626, 141, ["Rotary"], 12, 14, "#e2e8f0", "middle") + _lines(626, 210, ["Rotary cuts round, canal is a ribbon:", "tissue stays on both sides. Brush with", "H file 20 or 30 and hypochlorite."], 13.5, 20, "#e2e8f0", "middle"))
     p.append(_panel(20, 280, 510, 206, "STEPS", "#38bdf8"))
-    st = ["1. Straight line access, moist canal", "2. 150 to 300 rpm, almost no pressure", "3. Enter and leave while rotating", "4. Two entries at most with each file", "5. No crown-down needed", "6. H file, irrigate, obturate"]
+    st = ["1. Straight line access, moist canal", "2. 200-400 rpm (TPD: 150-300), no pressure", "3. Enter and leave while rotating", "4. Two entries at most with each file", "5. No crown-down needed", "6. H file, irrigate, obturate"]
     p.append(_lines(40, 330, st, 14.5, 27))
     p.append(_lines(442, 372, ["4 to 5", "minutes", "for all canals"], 14, 20, "#6ee7b7", "middle"))
     p.append(_panel(542, 280, 258, 206, "CARE OF THE FILES", "#34d399"))
     p.append(_lines(560, 330, ["Discard after 5 teeth", "or at any distortion", "Sponge: 0.2% chlorhexidine", "Enzyme soak: 30 minutes", "Ultrasonic: 15 minutes", "Tap water: 20 seconds"], 14, 27))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch56_pediatric_files():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="ROTARY FILES MADE FOR PRIMARY TEETH (TPD4 p723-729)")]
+    cols = [("KEDO-S, SG, SG BLUE", "#38bdf8", [("D1", "#ef4444", "0.25, narrower molar"), ("E1", "#3b82f6", "0.30, wider molar"), ("U1", "#0f172a", "0.40, anterior")], ["16 mm, flutes 12 mm", "Taper 4 to 8%, variable", "Jeevanandan, 2016"]),
+            ("PRIMEPEDO", "#fbbf24", [("ST", "#94a3b8", "12%, No. 17, orifice"), ("P1", "#94a3b8", "6%, No. 15, thin canal"), ("P2", "#94a3b8", "6%, No. 25, all canals")], ["Starter 16 mm, others 18 mm", "Thin canal: P1, then P2", "Larger canal: P2 alone"]),
+            ("PRO-AF-BABY", "#34d399", [("B0", "#94a3b8", "17/08, orifice"), ("B1", "#facc15", "20/04, narrow, then B2"), ("B2", "#ef4444", "25/04, then B3 or B4"), ("B4", "#3b82f6", "30/04, anterior, then B5")], ["B3 is 25/06: medium canal", "B5 is 40/04: anterior", "Constant taper"])]
+    for i, (h, c, files, notes) in enumerate(cols):
+        x = 20 + i * 264
+        p.append(_panel(x, 48, 252, 300, h, c))
+        step = 43 if len(files) == 4 else 56
+        for k, (n, fc, t) in enumerate(files):
+            y = 92 + k * step
+            p.append(f'<rect x="{x + 14}" y="{y}" width="38" height="28" rx="5" fill="{fc}" stroke="#e2e8f0" stroke-width="1.5"/>')
+            p.append(_lines(x + 33, y + 19, [n], 13.5, 16, "#0f172a" if fc in ("#94a3b8", "#facc15") else "#ffffff", "middle") + _lines(x + 62, y + 19, [t], 13.5, 16))
+        p.append(_lines(x + 126, 288, notes, 13, 20, "#fde68a", "middle"))
+    p.append(_panel(20, 360, 384, 126, "READ THE CANAL WITH A HAND K FILE", "#f43f5e"))
+    p.append(_lines(40, 412, ["Snug fit: narrow canal, smaller file", "Loose fit: wide canal, larger file", "Working length: 1 to 2 mm short of the apex"], 14, 25))
+    p.append(_panel(416, 360, 384, 126, "MOTOR AND FOLLOW-UP", "#a78bfa"))
+    p.append(_lines(436, 412, ["200 to 400 rpm, torque 2 to 4 N/cm", "Never in a dry canal; two entries for each file", "X-ray at once, 1, 3, 6 months, then yearly"], 14, 25))
     p.append('</svg>')
     return "".join(p)
 
@@ -9872,6 +9894,8 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch30_lip()
     if "pulp_ch56_rotary_systems" in ch_id:
         return _svg_ch56_systems()
+    if "pulp_ch56_pediatric_rotary_files" in ch_id:
+        return _svg_ch56_pediatric_files()
     if "pulp_ch56_rotary_technique" in ch_id:
         return _svg_ch56_technique()
     if "pulp_ch53_classification_iso" in ch_id:
@@ -11319,6 +11343,10 @@ LAYMAN_ANALOGIES = {
     "pulp_ch56_rotary_systems": {
         "title": "From Hand Saw to Power Saw",
         "analogy": "Each new system is a better power tool: first one that shakes, then one that hums, then one that turns fully round with a flexible blade."
+    },
+    "pulp_ch56_pediatric_rotary_files": {
+        "title": "Children's Shoes, Not Cut-Down Adult Shoes",
+        "analogy": "Adult files in a baby tooth are like adult shoes on a toddler: too long and too wide. Kedo, PrimePedo and Pro-AF-Baby are made in children's sizes, with colors to tell the sizes apart."
     },
     "pulp_ch56_rotary_technique": {
         "title": "A Round Brush in a Flat Tunnel",
@@ -13902,14 +13930,22 @@ FLASHCARDS = {
         {"q": "Type A self-injury?", "a": "Superimposed on a pre-existing lesion (TPD p368)."}
     ],
     "pulp_ch56_rotary_systems": [
-        {"q": "First rotary Ni-Ti?", "a": "ProFile, 1994 (TPD p668)."},
-        {"q": "First endodontic handpiece?", "a": "Rollins, 1889 (TPD p668)."},
-        {"q": "Speed of Light-speed?", "a": "1500 rpm (TPD p668)."}
+        {"q": "First rotary Ni-Ti?", "a": "ProFile, 1994 (TPD4 p721)."},
+        {"q": "First endodontic handpiece?", "a": "Rollins, 1889 (TPD4 p720)."},
+        {"q": "Speed of Light-speed?", "a": "1500 rpm (TPD4 p721)."}
+    ],
+    "pulp_ch56_pediatric_rotary_files": [
+        {"q": "Kedo files introduced by?", "a": "Ganesh Jeevanandan, 2016 (TPD4 p723)."},
+        {"q": "D1, E1, U1 colors and tips?", "a": "Red 0.25, blue 0.30, black 0.40 (TPD4 p725)."},
+        {"q": "PrimePedo files?", "a": "Starter 12% No. 17; P1 6% No. 15; P2 6% No. 25 (TPD4 p726)."},
+        {"q": "Pro-AF-Baby orifice opener?", "a": "B0, No. 17, 8% taper (TPD4 p728)."},
+        {"q": "Speed and torque?", "a": "200 to 400 rpm, 2 to 4 N/cm (TPD4 p726)."}
     ],
     "pulp_ch56_rotary_technique": [
-        {"q": "Best ProTaper file for primary molars?", "a": "S2 (TPD p669)."},
-        {"q": "Entries allowed for each file?", "a": "Two (TPD p670)."},
-        {"q": "Files discarded after?", "a": "Five primary teeth (TPD p671)."}
+        {"q": "Best ProTaper file for primary molars?", "a": "S2 (TPD4 p730)."},
+        {"q": "Entries allowed for each file?", "a": "Two (TPD4 p727)."},
+        {"q": "Files discarded after?", "a": "Five primary teeth (TPD4 p729)."},
+        {"q": "Working length in a primary tooth?", "a": "1 to 2 mm short of the radiographic apex (TPD4 p723); 2 or 3 mm (TOP p360)."}
     ],
     "pulp_ch53_classification_iso": [
         {"q": "Difference between D0 and D16?", "a": "0.32 mm (TPD p634)."},

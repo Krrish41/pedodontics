@@ -52,7 +52,8 @@ CHAPTERS = [
             "Pulp and periapex: primary pulp lives 8.3 years (1, 3, 3-6), foramen 0.4 and 0.3 mm, pressure 10 mm Hg, zone of Weil cell free; lingering or spontaneous pain = irreversible; pink tooth; condensing osteitis is radiopaque; mobility 0.2, 1, 2 mm; light red blood = coronal pulp only (TPD p616-621; TOP p336-339).",
             "Pulp testing: vitality = blood, sensibility = nerve; Jack 1899 thermal, Magitot 1867 electric; ice 5 s, heat 5 s at most; probe labial, incisal two-thirds; laser Doppler Gazelius 1986, 632.8 nm; oximeter Aoyagi, 640 and 940 nm; test cavity 1975, anesthetic test 1978, hemogram 1966; unreliable below 10 years (TPD p623-631; TOP p339-341).",
             "Armamentarium: Maynard first instrument, Arthur 1852, Trebitsch 1929, Ingle 1958, ISO 1974, new 2002; D16 = D0 + 0.32 mm over 16 mm; K file 1.5-2.5 and reamer 0.5-1 flutes per mm; K-Flex 1982 rhomboid; H file pulls, Kennedy's choice in primary teeth; Ni-Ti 55 and 45 percent (TPD p633-637).",
-            "Rotary: Oltramare first, Rollins 1889, Giromatic 1964, ProFile 1994 first Ni-Ti; ProTaper in primary molars: SX and S2 (size 20, 4%), not S1 or F (7-9%), 150-300 rpm, two entries, H file 20 or 30 for ribbon canals, 4-5 min, discard after 5 teeth; Yared 2007 reciprocation, Wave-One and Reciproc in M-Wire (TPD p668-671).",
+            "Rotary: Oltramare first, Rollins 1889, Giromatic 1964, ProFile 1994 first Ni-Ti; ProTaper in primary molars: SX and S2 (size 20, 4%), not S1 or F (7-9%), 200-400 rpm (TPD4) or 150-300 (TPD), two entries, H file 20 or 30 for ribbon canals, 4-5 min, discard after 5 teeth; Yared 2007 reciprocation, Wave-One and Reciproc in M-Wire (TPD4 p720-730; TPD p669-671).",
+            "Pediatric rotary files: Kedo (Jeevanandan 2016) D1 red 25, E1 blue 30, U1 black 40; PrimePedo Starter, P1, P2; Pro-AF-Baby B0 to B5; working length 1-2 mm short (TPD4 p723-729).",
             "Introduction: AAPD 1999 age-defined specialty; Wright 1975 triangle, McDonald 2004 society, Padmanabhan square; Bunon 1764, Hurlock 1763, AAP 1947, AAPD 1984; Amritsar 1950, ISPPD 1979, Vacher (TPD4 p39-46; TOP p8-12).",
             "First dental visit: 3 years (old), Nowak 1997 12 months, AAPD 1986 within 6 months of first tooth, now 6 months; Lenchner 1975, Wolking 1963, Bandura 1967; sibling is the best model; knee to knee; nothing painful (TPD4 p47-52).",
             "Dental home: AAPD, ongoing relationship by 12 months with referral; medical home AAP 1992; Nowak 1999; Doykos cost; ABCD Washington; 7 characteristics: accessible, family centered and five Cs (TPD4 p53-55).",
@@ -827,16 +828,22 @@ CHAPTERS = [
                 "title": "34. Master Matrix: Rotary Endodontics in Primary Molars (Chapter 56)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **History** | Oltramare; Rollins 1889; Cursor 1928; Racer 1958; Giromatic 1964 | TPD p668 |
-| **Groups** | Conventional, flexible, sonic, ultrasonic, Ni-Ti | TPD p669 |
-| **ProFile** | First rotary Ni-Ti, 1994; fractures often | TPD p668 |
-| **Speeds** | Light-speed 1500; Race 600 to 700; Hero 300 to 600; K3 350 to 500; ProTaper 150 to 300 rpm | TPD p668-669 |
-| **Taper** | 4 percent narrow canals, 6 percent larger | TPD p669 |
+| **History** | Oltramare; Rollins 1889; Cursor 1928; Racer 1958; Giromatic 1964 | TPD4 p720 |
+| **Groups** | Conventional, flexible, sonic, ultrasonic, Ni-Ti | TPD4 p721 |
+| **ProFile** | First rotary Ni-Ti, 1994; fractures often | TPD4 p721 |
+| **Speeds** | Light-speed 1500; Race 600 to 700; Hero 300 to 600; K3 350 to 500; ProTaper 150 to 300 rpm | TPD4 p721-722 |
+| **Taper** | 4 percent narrow canals, 6 percent larger | TPD4 p730 |
 | **ProTaper choice** | SX and S2; not S1 or F series | TPD p669-670 |
-| **H file** | No. 20 or 30 for ribbon-shaped canals | TPD p670 |
-| **Limits** | Two entries for each file; discard after five primary teeth | TPD p670-671 |
-| **Cleaning** | 0.2 percent chlorhexidine, enzyme 30 min, ultrasonic 15 min, rinse 20 s | TPD p671 |
-| **Reciprocation** | Yared 2007 with F2; Wave-One and Reciproc in M-Wire | TPD p671 |"""
+| **H file** | No. 20 or 30 for ribbon-shaped canals | TPD4 p730 |
+| **Limits** | Two entries for each file; discard after five primary teeth | TPD4 p727, p729 |
+| **Speed in primary teeth** | 200 to 400 rpm, 2 to 4 N/cm; 3rd edition 150 to 300 rpm | TPD4 p727; TPD p670 |
+| **Working length** | 1 to 2 mm short; a further 1 to 2 mm if resorbing | TPD4 p723 |
+| **Kedo** | D1 red 0.25 narrow; E1 blue 0.30 wide; U1 black 0.40 anterior; 16 mm, 4 to 8 percent | TPD4 p725 |
+| **PrimePedo** | Starter 12%/17; P1 6%/15; P2 6%/25 | TPD4 p726 |
+| **Pro-AF-Baby** | B0 orifice; B1, B2 narrow; B2, B3 medium; B2, B4 wide; B4, B5 anterior | TPD4 p728-729 |
+| **Follow-up** | At once, 1, 3, 6 months, then yearly | TPD4 p727 |
+| **Cleaning** | 0.2 percent chlorhexidine, enzyme 30 min, ultrasonic 15 min, rinse 20 s | TPD4 p729 |
+| **Reciprocation** | Yared 2007 with F2; Wave-One and Reciproc in M-Wire | TPD4 p730 |"""
             },
             {
                 "title": "35. Master Matrix: Oral Habits (Chapter 30)",

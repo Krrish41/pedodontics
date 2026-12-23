@@ -3223,7 +3223,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch56_rotary_systems": {
-        "title": "Rotary System Explorer (TPD p668-669)",
+        "title": "Rotary System Explorer (TPD4 p721-722)",
         "types": [
             {"name": "Light-speed", "badge": "1500 rpm", "hemodynamics": "Low Torque", "summary": "Too many instruments in sequence."},
             {"name": "ProFile", "badge": "1994", "hemodynamics": "150-300 rpm", "summary": "First rotary Ni-Ti; fractures."},
@@ -3233,8 +3233,19 @@ CLASSIFICATION_PRESETS = {
             {"name": "ProTaper", "badge": "Variable Taper", "hemodynamics": "150-300 rpm", "summary": "Three shaping, three finishing files."}
         ]
     },
+    "pulp_ch56_pediatric_rotary_files": {
+        "title": "Pediatric Rotary File Explorer (TPD4 p723-729)",
+        "types": [
+            {"name": "Kedo D1", "badge": "Red 0.25", "hemodynamics": "4-8% Taper", "summary": "Narrower molar canals."},
+            {"name": "Kedo E1", "badge": "Blue 0.30", "hemodynamics": "4-8% Taper", "summary": "Wider molar canals."},
+            {"name": "Kedo U1", "badge": "Black 0.40", "hemodynamics": "4-8% Taper", "summary": "Anterior canals."},
+            {"name": "PrimePedo Starter", "badge": "No. 17", "hemodynamics": "12%, 16 mm", "summary": "Enlarges the orifice."},
+            {"name": "PrimePedo P1 and P2", "badge": "No. 15 and 25", "hemodynamics": "6%, 18 mm", "summary": "P1 then P2 in thin canals; P2 alone in larger ones."},
+            {"name": "Pro-AF-Baby", "badge": "B0 to B5", "hemodynamics": "4-6% Constant", "summary": "Pairs of files for narrow, medium and wide canals."}
+        ]
+    },
     "pulp_ch56_rotary_technique": {
-        "title": "Primary Molar Protocol Explorer (TPD p669-671)",
+        "title": "Primary Molar Protocol Explorer (TPD4 p729-730; TPD p669-671)",
         "types": [
             {"name": "SX", "badge": "Use", "hemodynamics": "Gradual Taper", "summary": "Selective, safe dentin removal."},
             {"name": "S1", "badge": "Avoid", "hemodynamics": "Too Small", "summary": "Does not prepare the canal."},
@@ -6243,14 +6254,21 @@ SPOTTER_HOTSPOTS = [
         "title": "File with a Changing Taper",
         "clue": "A nickel-titanium file for a low-speed handpiece has a triangular section and a taper that changes along its length; S2 is marked on it.",
         "diagnosis": "ProTaper shaping file S2.",
-        "viva_pearl": "Tip size 20 and 4 percent apical taper suit primary molars (TPD p669)."
+        "viva_pearl": "Tip size 20 and 4 percent apical taper suit primary molars (TPD4 p730)."
+    },
+    {
+        "id": "spot_ch56_kedo",
+        "title": "Short Files in Red, Blue and Black",
+        "clue": "Three nickel-titanium files, 16 mm long, are marked D1, E1 and U1 and colored red, blue and black.",
+        "diagnosis": "Kedo-S rotary files for primary teeth.",
+        "viva_pearl": "D1 narrower molar canals, E1 wider molar canals, U1 anterior canals (TPD4 p725)."
     },
     {
         "id": "spot_ch56_unwound",
         "title": "Unwound Flutes",
         "clue": "After use in a second tooth a rotary file shows stretched, uneven flutes.",
         "diagnosis": "Flute distortion of a rotary Ni-Ti file.",
-        "viva_pearl": "Discard at once; even a sound file is discarded after five primary teeth (TPD p671)."
+        "viva_pearl": "Discard at once; even a sound file is discarded after five primary teeth (TPD4 p729)."
     },
     {
         "id": "spot_ch53_barbed",
@@ -8571,11 +8589,20 @@ COMPARISON_PAIRS = [
         ]
     },
     {
+        "id": "comp_ch56_kedo_primepedo",
+        "title": "Kedo-S versus PrimePedo (TPD4 p725-726)",
+        "table": [
+            ["Files", "Kedo-S: D1, E1, U1", "PrimePedo: Starter, P1, P2"],
+            ["Taper", "Kedo-S: 4 to 8 percent, variable", "PrimePedo: 12 percent starter, then 6 percent"],
+            ["Length", "Kedo-S: 16 mm", "PrimePedo: 16 mm starter, then 18 mm"]
+        ]
+    },
+    {
         "id": "comp_ch56_rotary_manual",
-        "title": "Rotary versus Manual Preparation (TPD p670-671)",
+        "title": "Rotary versus Manual Preparation (TPD4 p730; TPD p670-671)",
         "table": [
             ["Time", "Rotary: 4 to 5 minutes for all canals", "Manual: longer"],
-            ["Dentin removed", "Rotary: less", "Manual: more"],
+            ["Dentin removed", "Rotary: optimal (TPD4), less (TPD)", "Manual: more"],
             ["Ribbon canals", "Rotary: needs an H file", "Manual: not described in this chapter"]
         ]
     },
