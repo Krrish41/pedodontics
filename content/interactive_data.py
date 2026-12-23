@@ -2,6 +2,46 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "ortho_ch31_cephalometric_technique": {
+        "title": "Cephalometrics History Explorer (TPD p371)",
+        "types": [
+            {"name": "Simon", "badge": "1922", "hemodynamics": "Photographic Technique", "summary": "Evaluated facial morphology."},
+            {"name": "Rancini and Carrera", "badge": "1926", "hemodynamics": "Lateral Skull View", "summary": "First lateral view of the skull."},
+            {"name": "Broadbent", "badge": "1931", "hemodynamics": "Pioneer", "summary": "Recognized the need to assess craniofacial morphology."},
+            {"name": "Todd", "badge": "After 1931", "hemodynamics": "First Cephalometer", "summary": "Based on the anthropometer."}
+        ]
+    },
+    "ortho_ch31_landmarks_planes": {
+        "title": "Reference Plane Explorer (TPD p372, p375)",
+        "types": [
+            {"name": "Frankfort", "badge": "Po-Or", "hemodynamics": "Horizontal", "summary": "Parallel to the floor during exposure."},
+            {"name": "SN", "badge": "S-N", "hemodynamics": "Cranial Base", "summary": "Sella to nasion."},
+            {"name": "Basion-nasion", "badge": "Ba-N", "hemodynamics": "Cranial Base", "summary": "Crossed at a right angle by the facial axis."},
+            {"name": "Palatal", "badge": "ANS-PNS", "hemodynamics": "Maxilla", "summary": "Tip to tip of the nasal spines."},
+            {"name": "Facial axis", "badge": "Pt-Gn", "hemodynamics": "Chin", "summary": "From the Pt point to gnathion."}
+        ]
+    },
+    "ortho_ch31_downs_analysis": {
+        "title": "Downs Skeletal Angle Explorer (TPD p376-377)",
+        "types": [
+            {"name": "Facial angle", "badge": "87.8", "hemodynamics": "82 to 95", "summary": "Increased in Class III, decreased in Class II."},
+            {"name": "Convexity", "badge": "0", "hemodynamics": "-8.5 to 10", "summary": "Positive means a convex profile."},
+            {"name": "A-B plane", "badge": "-4.6", "hemodynamics": "-9 to 0", "summary": "Positive in Class III."},
+            {"name": "Mandibular plane", "badge": "21.9", "hemodynamics": "17 to 28", "summary": "Increased in a vertical grower."},
+            {"name": "Y-axis", "badge": "59", "hemodynamics": "53 to 66", "summary": "Larger in Class II, smaller in Class III."}
+        ]
+    },
+    "ortho_ch31_steiner_tweed_wits": {
+        "title": "Steiner and Tweed Value Explorer (TPD p379-381)",
+        "types": [
+            {"name": "SNA", "badge": "82", "hemodynamics": "Maxilla", "summary": "Larger: prognathic maxilla."},
+            {"name": "SNB", "badge": "80", "hemodynamics": "Mandible", "summary": "Larger: prognathic mandible."},
+            {"name": "ANB", "badge": "2", "hemodynamics": "Jaw Relation", "summary": "Increased: Class II tendency."},
+            {"name": "FMA", "badge": "25", "hemodynamics": "Tweed", "summary": "Frankfort to mandibular plane."},
+            {"name": "IMPA", "badge": "90", "hemodynamics": "Tweed", "summary": "Lower incisor to mandibular plane."},
+            {"name": "FMIA", "badge": "65", "hemodynamics": "Tweed", "summary": "Frankfort to mandibular incisor."}
+        ]
+    },
     "ortho_ch36_serial_extraction_basis": {
         "title": "Serial Extraction History Explorer (TPD p449; TOP p416)",
         "types": [
@@ -1906,6 +1946,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch31_convexity",
+        "title": "Positive Angle at Point A",
+        "clue": "On a lateral tracing, N-A and A-Pog meet at a positive angle of 14 degrees.",
+        "diagnosis": "Convex skeletal profile with a prominent maxilla.",
+        "viva_pearl": "Normal is 0, range -8.5 to 10 degrees (TPD p376)."
+    },
+    {
+        "id": "spot_ch31_tear_drop",
+        "title": "Tear Drop behind the Maxilla",
+        "clue": "A tear drop shaped shadow lies between the pterygoid plate and the maxilla on a lateral film.",
+        "diagnosis": "Pterygomaxillary fissure (Ptm).",
+        "viva_pearl": "The Pt point is on its posterior wall (TPD p372)."
+    },
+    {
         "id": "spot_ch36_ditching",
         "title": "Gap beside the Canine",
         "clue": "After serial extraction the canine leans distally and the second premolar leans mesially, with a space between them.",
@@ -2650,6 +2704,23 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch31_downs_steiner",
+        "title": "Downs versus Steiner (TPD p376-381)",
+        "table": [
+            ["Main plane", "Downs: Frankfort horizontal", "Steiner: sella-nasion"],
+            ["Mandibular plane angle", "Downs: 21.9 degrees", "Steiner: 32 degrees"],
+            ["Interincisal angle", "Downs: 135.4 degrees", "Steiner: 130 degrees"]
+        ]
+    },
+    {
+        "id": "comp_ch31_sna_snb",
+        "title": "SNA versus SNB (TPD p379)",
+        "table": [
+            ["Jaw", "SNA: maxilla", "SNB: mandible"],
+            ["Mean", "SNA: 82 degrees", "SNB: 80 degrees"]
+        ]
+    },
     {
         "id": "comp_ch36_tweed_nance",
         "title": "Tweed versus Nance (TPD p452-453)",

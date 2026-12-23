@@ -4342,8 +4342,120 @@ def _svg_ch36_types():
     return "".join(p)
 
 
+_C31 = {"S": (160, 85), "N": (330, 60), "Or": (318, 150), "Po": (100, 150), "Ba": (122, 196), "ANS": (354, 216), "PNS": (222, 222),
+        "A": (333, 234), "B": (317, 334), "Pog": (322, 378), "Gn": (317, 392), "Me": (304, 398), "Go": (138, 330),
+        "U1": (346, 290), "U1a": (320, 238), "L1": (336, 282), "L1a": (307, 340), "M": (236, 296)}
+
+
+def _ceph31(names=(), side=None):
+    """Original schematic lateral tracing on a 420 x 420 field."""
+    side = side or {}
+    p = ['<path d="M348 14 Q338 44 344 64 Q372 128 402 186 Q408 206 370 220 Q392 250 382 268 L364 280 Q388 290 376 312 Q350 324 356 350 Q364 392 330 412" fill="none" stroke="#e0a98f" stroke-width="2.5"/>'
+         '<path d="M330 60 Q250 40 176 76 Q178 98 160 98 Q142 96 146 76 L122 196" fill="none" stroke="#94a3b8" stroke-width="2"/>'
+         '<path d="M330 60 L348 92 M318 150 Q290 146 292 100" fill="none" stroke="#94a3b8" stroke-width="2"/>'
+         '<path d="M222 222 L354 216 Q330 226 333 240 L330 256 Q280 236 222 222 Z" fill="#13223e" stroke="#cbd5e1" stroke-width="2"/>'
+         '<path d="M126 172 Q112 160 126 152 Q142 152 142 172 L172 214 Q186 214 192 196 Q202 236 206 292 L300 312 Q322 322 317 334 Q312 352 322 376 Q322 392 304 398 Q220 368 138 330 Q122 260 126 172 Z" fill="#13223e" stroke="#cbd5e1" stroke-width="2"/>'
+         '<path d="M320 238 Q344 258 346 290 L338 288 Q322 262 316 242 Z" fill="#f8fafc" stroke="#475569"/><path d="M307 340 Q314 306 330 282 L337 284 Q336 312 313 340 Z" fill="#f8fafc" stroke="#475569"/>'
+         '<rect x="220" y="268" width="32" height="24" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="224" y="294" width="32" height="24" rx="5" fill="#e2e8f0" stroke="#475569"/>']
+    for n in names:
+        x, y = _C31[n]
+        dx, dy, a = side.get(n, (9, -7, "start"))
+        p.append(f'<circle cx="{x}" cy="{y}" r="4.5" fill="#fbbf24"/><text x="{x + dx}" y="{y + dy}" fill="#fde68a" font-size="15" font-weight="700" text-anchor="{a}">{n}</text>')
+    return "".join(p)
+
+
+def _cl31(a, b, col, e1=0.0, e2=0.0, dash=False):
+    """Line through two landmarks, extended by a fraction at each end."""
+    (x1, y1), (x2, y2) = _C31[a], _C31[b]
+    dx, dy = x2 - x1, y2 - y1
+    d = ' stroke-dasharray="6,4"' if dash else ''
+    return f'<line x1="{x1 - e1 * dx:.0f}" y1="{y1 - e1 * dy:.0f}" x2="{x2 + e2 * dx:.0f}" y2="{y2 + e2 * dy:.0f}" stroke="{col}" stroke-width="2.6"{d}/>'
+
+
+_S31 = {"S": (-10, 4, "end"), "N": (-8, -8, "end"), "Po": (-2, -10, "middle"), "Ba": (-10, 16, "end"), "PNS": (-6, 20, "middle"), "ANS": (8, 0, "start"),
+        "A": (-10, 14, "end"), "B": (-10, 2, "end"), "Pog": (-12, 2, "end"), "Gn": (10, 14, "start"), "Me": (-6, 20, "middle"), "Go": (-10, 6, "end"), "Or": (-10, 20, "end")}
+
+
+def _svg_ch31_cephalostat():
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="LATERAL CEPHALOSTAT SET-UP (TPD p371)")]
+    p.append(_panel(20, 48, 480, 356, "SEEN FROM IN FRONT", "#38bdf8"))
+    p.append(_box(36, 178, 92, 62, "#fbbf24", [("X-ray", "#fde68a", True), ("source", "#fde68a", True)], 16))
+    p.append('<path d="M250 170 Q250 104 306 104 Q362 104 362 170 L360 236 Q350 296 306 306 Q262 296 252 236 Z" fill="#13223e" stroke="#e0a98f" stroke-width="2.5"/>'
+             '<path d="M274 188 Q286 178 298 188 M314 188 Q326 178 338 188 M306 194 L300 228 L312 228 M288 262 Q306 270 324 262" fill="none" stroke="#e0a98f" stroke-width="2.2"/>'
+             '<rect x="226" y="202" width="26" height="14" rx="4" fill="#34d399"/><rect x="360" y="202" width="26" height="14" rx="4" fill="#34d399"/>'
+             '<rect x="303" y="84" width="7" height="86" fill="#a78bfa"/><rect x="297" y="162" width="19" height="13" rx="4" fill="#a78bfa"/>'
+             '<rect x="398" y="104" width="16" height="210" rx="3" fill="#38bdf8"/>')
+    p.append(_arrow(130, 209, 224, 209, "#fbbf24") + '<path d="M36 384 H484" stroke="#94a3b8" stroke-width="3"/>')
+    p.append(_lines(174, 238, ["Beam at", "ear rod level"], 15, 19, "#fde68a", "middle") + _lines(322, 94, ["Nasal piece"], 15, 18, "#c4b5fd") + _lines(424, 130, ["Film"], 15, 18, "#7dd3fc"))
+    p.append(_lines(306, 334, ["Ear rods hold both sides"], 15, 18, "#6ee7b7", "middle") + _lines(260, 374, ["Floor: parallel to the Frankfort plane"], 15, 18, "#e2e8f0", "middle"))
+    p.append(_panel(514, 48, 286, 356, "STEPS", "#f43f5e") + _lines(530, 106, ["1. Seat ear rods, nasal piece", "2. Frankfort plane parallel", "    to the floor", "3. Film close to the patient", "4. Beam perpendicular to film", "5. Trace on a view-box", "6. Mark points, draw planes", "7. Measure lines and angles"], 16, 36) + '</svg>')
+    return "".join(p)
+
+
+def _svg_ch31_landmarks():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LATERAL LANDMARKS AND PLANES (TPD p372-375)")]
+    p.append(_panel(20, 46, 480, 430, "SCHEMATIC TRACING, NOT TO SCALE", "#38bdf8") + '<g transform="translate(66,66) scale(0.96)">')
+    p.append(_ceph31())
+    p.append(_cl31("S", "N", "#a78bfa", 0.2, 0.15) + _cl31("Po", "Or", "#34d399", 0.18, 0.3) + _cl31("PNS", "ANS", "#38bdf8", 0.3, 0.2) + _cl31("Go", "Me", "#f43f5e", 0.25, 0.25) + _cl31("Ba", "N", "#94a3b8", 0, 0, True))
+    p.append('<line x1="180" y1="291" x2="378" y2="284" stroke="#fbbf24" stroke-width="2.6"/>')
+    p.append(_ceph31_points(["S", "N", "Po", "Or", "Ba", "ANS", "PNS", "A", "B", "Pog", "Gn", "Me", "Go"]) + '</g>')
+    p.append(_panel(514, 46, 286, 430, "PLANES", "#f43f5e"))
+    for i, (c, t) in enumerate((("#a78bfa", "SN: sella to nasion"), ("#34d399", "Frankfort: Po to Or"), ("#94a3b8", "BN: basion to nasion"), ("#38bdf8", "Palatal: ANS to PNS"), ("#fbbf24", "Occlusal: between teeth"), ("#f43f5e", "Mandibular: lower border"))):
+        y = 100 + i * 33
+        p.append(f'<line x1="530" y1="{y - 5}" x2="560" y2="{y - 5}" stroke="{c}" stroke-width="4"/>' + _lines(570, y, [t], 16, 18))
+    p.append(_lines(530, 312, ["S: middle of pituitary fossa", "A: deepest point on maxilla", "B: deepest point above chin", "Pog: front of chin", "Me: bottom of symphysis", "Gn: between Pog and Me"], 16, 28, "#fde68a") + '</svg>')
+    return "".join(p)
+
+
+def _ceph31_points(names):
+    p = []
+    for n in names:
+        x, y = _C31[n]
+        dx, dy, a = _S31.get(n, (9, -7, "start"))
+        p.append(f'<circle cx="{x}" cy="{y}" r="4.5" fill="#fbbf24"/><text x="{x + dx}" y="{y + dy}" fill="#fde68a" font-size="16" font-weight="700" text-anchor="{a}" stroke="#0b1329" stroke-width="3" paint-order="stroke">{n}</text>')
+    return "".join(p)
+
+
+def _svg_ch31_downs():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="DOWNS ANALYSIS (TPD p376-379)")]
+    p.append(_panel(20, 46, 480, 430, "LINES FOR THE FIVE SKELETAL ANGLES", "#38bdf8") + '<g transform="translate(66,66) scale(0.96)">')
+    p.append(_ceph31())
+    p.append(_cl31("Po", "Or", "#34d399", 0.18, 0.3) + _cl31("N", "Pog", "#f8fafc", 0, 0.06) + _cl31("N", "A", "#38bdf8") + _cl31("A", "Pog", "#38bdf8") + _cl31("Go", "Me", "#f43f5e", 0.25, 0.25) + _cl31("S", "Gn", "#fbbf24", 0, 0.03, True) + _cl31("A", "B", "#f472b6", 0.1, 0.1, True))
+    p.append(_ceph31_points(["S", "N", "Po", "Or", "A", "B", "Pog", "Gn", "Me", "Go"]) + '</g>')
+    p.append(_panel(514, 46, 286, 430, "MEAN VALUES (DEGREES)", "#f43f5e"))
+    p.append(_lines(530, 98, ["SKELETAL"], 15, 18, "#fda4af") + _lines(530, 294, ["DENTAL"], 15, 18, "#fda4af"))
+    for y0, rows in ((126, (("Facial angle", "87.8"), ("Angle of convexity", "0"), ("A-B plane angle", "-4.6"), ("Mandibular plane", "21.9"), ("Y-axis", "59"))), (322, (("Occlusal plane cant", "9.3"), ("Interincisal", "135.4"), ("L1 to occlusal plane", "14.5"), ("L1 to mandibular", "1.4"), ("U1 to A-Pog", "2.7 mm")))):
+        for i, (a, b) in enumerate(rows):
+            p.append(_lines(530, y0 + i * 30, [a], 16, 18) + _lines(784, y0 + i * 30, [b], 16, 18, "#fde68a", "end"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch31_steiner():
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="STEINER, TWEED AND WITS (TPD p379-382)")]
+    p.append(_panel(20, 48, 256, 396, "STEINER AT NASION", "#38bdf8") + _panel(286, 48, 262, 396, "TWEED TRIANGLE", "#fbbf24") + _panel(558, 48, 242, 396, "WITS APPRAISAL", "#34d399"))
+    p.append('<path d="M58 128 L216 104" stroke="#a78bfa" stroke-width="3"/><path d="M216 104 L212 226" stroke="#38bdf8" stroke-width="3"/><path d="M216 104 L184 306" stroke="#f43f5e" stroke-width="3"/>')
+    for x, y, n, dx, dy in ((58, 128, "S", -8, -12), (216, 104, "N", 14, -4), (212, 226, "A", 18, 6), (184, 306, "B", 16, 8)):
+        p.append(f'<circle cx="{x}" cy="{y}" r="5" fill="#fbbf24"/>' + _lines(x + dx, y + dy, [n], 17, 18, "#fde68a", "middle"))
+    p.append(_lines(148, 346, ["SNA 82 | SNB 80", "ANB 2 degrees", "SN to Go-Gn: 32"], 16, 28, "#e2e8f0", "middle"))
+    p.append('<path d="M304 130 H524" stroke="#34d399" stroke-width="3"/><path d="M304 130 L485 214" stroke="#f43f5e" stroke-width="3"/><path d="M485 214 L524 130" stroke="#f8fafc" stroke-width="3"/><path d="M470 207 L476 194 L491 201" fill="none" stroke="#94a3b8" stroke-width="2"/>')
+    p.append(_lines(414, 118, ["Frankfort plane"], 15, 18, "#6ee7b7", "middle") + _lines(366, 147, ["FMA 25"], 15, 18, "#fde68a") + _lines(512, 147, ["FMIA 65"], 15, 18, "#fde68a", "end") + _lines(485, 238, ["IMPA 90"], 15, 18, "#fde68a", "middle") + _lines(304, 224, ["Mandibular plane"], 15, 18, "#fda4af") + _lines(417, 284, ["White line: long axis", "of lower incisor"], 15, 20, "#f8fafc", "middle"))
+    p.append(_lines(417, 346, ["25 + 90 + 65 = 180", "Average values", "Tweed, 1946"], 16, 28, "#e2e8f0", "middle"))
+    p.append('<path d="M574 206 H784" stroke="#a78bfa" stroke-width="3"/><path d="M716 124 V206 M670 286 V206" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="6,4"/><circle cx="716" cy="124" r="5" fill="#fbbf24"/><circle cx="670" cy="286" r="5" fill="#fbbf24"/><circle cx="716" cy="206" r="5" fill="#f8fafc"/><circle cx="670" cy="206" r="5" fill="#f8fafc"/>')
+    p.append(_lines(732, 128, ["A"], 17, 18, "#fde68a") + _lines(686, 294, ["B"], 17, 18, "#fde68a") + _lines(722, 228, ["AO"], 16, 18) + _lines(660, 196, ["BO"], 16, 18, "#e2e8f0", "end") + _lines(576, 226, ["Occlusal plane"], 13, 18, "#c4b5fd"))
+    p.append(_lines(679, 346, ["Class II: BO behind AO", "(shown here)", "Class III: BO ahead"], 16, 28, "#e2e8f0", "middle") + '</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "ortho_ch31_cephalometric_technique" in ch_id:
+        return _svg_ch31_cephalostat()
+    if "ortho_ch31_landmarks_planes" in ch_id:
+        return _svg_ch31_landmarks()
+    if "ortho_ch31_downs_analysis" in ch_id:
+        return _svg_ch31_downs()
+    if "ortho_ch31_steiner_tweed_wits" in ch_id:
+        return _svg_ch31_steiner()
     if "ortho_ch36_serial_extraction_basis" in ch_id:
         return _svg_ch36_selection()
     if "ortho_ch36_serial_extraction_methods" in ch_id:
@@ -4714,6 +4826,22 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "ortho_ch31_cephalometric_technique": {
+        "title": "The Passport Photo Booth",
+        "analogy": "Same seat, same distance, same head position every time. Only then can this year's picture be compared with last year's."
+    },
+    "ortho_ch31_landmarks_planes": {
+        "title": "Towns and Roads",
+        "analogy": "Landmarks are towns and planes are the roads between them. Know where the towns are and the roads draw themselves."
+    },
+    "ortho_ch31_downs_analysis": {
+        "title": "A Building Survey",
+        "analogy": "Five readings check the frame of the building and five check the windows. Fix your opinion of the frame before you judge the windows."
+    },
+    "ortho_ch31_steiner_tweed_wits": {
+        "title": "Two Flags on One Pole",
+        "analogy": "Nasion is the pole; A and B are flags hanging from it. ANB is the gap between the flags. If the pole itself leans, measure on the ground instead: that is the Wits appraisal."
+    },
     "ortho_ch36_serial_extraction_basis": {
         "title": "Thinning Seedlings",
         "analogy": "Too many seedlings in one tray never grow straight. A gardener removes a few at the right time and the rest fill the room by themselves."
@@ -5449,6 +5577,26 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "ortho_ch31_cephalometric_technique": [
+        {"q": "Pioneer of cephalometrics?", "a": "B Holly Broadbent (TPD p383)."},
+        {"q": "First cephalometer?", "a": "TW Todd (TPD p383)."},
+        {"q": "Plane parallel to the floor?", "a": "Frankfort horizontal (TPD p371)."}
+    ],
+    "ortho_ch31_landmarks_planes": [
+        {"q": "Point A?", "a": "Subspinale (TPD p372)."},
+        {"q": "Frankfort plane points?", "a": "Porion and orbitale (TPD p375)."},
+        {"q": "Facial axis?", "a": "Pt point to gnathion (TPD p375)."}
+    ],
+    "ortho_ch31_downs_analysis": [
+        {"q": "Downs sample?", "a": "20 Caucasians, 12 to 17 years (TPD p376)."},
+        {"q": "Mean facial angle?", "a": "87.8 degrees (TPD p376)."},
+        {"q": "Mean interincisal angle?", "a": "135.4 degrees (TPD p378)."}
+    ],
+    "ortho_ch31_steiner_tweed_wits": [
+        {"q": "SNA, SNB, ANB?", "a": "82, 80 and 2 degrees (TPD p379)."},
+        {"q": "Tweed angles?", "a": "FMA 25, IMPA 90, FMIA 65 (TPD p381)."},
+        {"q": "Wits in Class II?", "a": "BO behind AO (TPD p382)."}
+    ],
     "ortho_ch36_serial_extraction_basis": [
         {"q": "Who coined serial extraction?", "a": "Kjellgren, 1929 (TPD p449)."},
         {"q": "Father of serial extraction?", "a": "Nance (TPD p454)."},

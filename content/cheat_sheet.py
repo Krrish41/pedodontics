@@ -766,6 +766,21 @@ CHAPTERS = [
 | **Ditching** | Canine leans distally, second premolar mesially | TOP p418 |
 | **Timely extraction** | No permanent teeth removed; Stemm 1973; 4 to 9 mm | TOP p418-419 |
 | **Wilkinson's extraction** | First molars, before the second molar erupts | TOP p419 |"""
+            },
+            {
+                "title": "38. Master Matrix: Cephalometric Diagnosis (Chapter 31)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Names** | Broadbent 1931 pioneer; Todd first cephalometer; Simon 1922 photographs | TPD p371, p383 |
+| **Technique** | Frankfort plane parallel to floor; beam at ear rods, perpendicular to film | TPD p371 |
+| **Counts** | 18 main points, 12 planes | TPD p383 |
+| **Downs skeletal** | Facial 87.8; convexity 0; A-B -4.6; mandibular plane 21.9; Y-axis 59 | TPD p376-377 |
+| **Downs dental** | Cant 9.3; interincisal 135.4; L1-occlusal 14.5; L1-mandibular 1.4; U1-APog 2.7 mm | TPD p377-378 |
+| **Steiner skeletal** | SNA 82; SNB 80; ANB 2; Go-Gn to SN 32; occlusal 14.5 | TPD p379-380 |
+| **Steiner dental** | U1-NA 22 degrees, 4 mm; L1-NB 25 degrees, 4 mm; interincisal 130 | TPD p380 |
+| **S-line** | Chin to middle of the S below the nose; lips should touch it | TPD p381 |
+| **Tweed 1946** | FMA 25; IMPA 90; FMIA 65 | TPD p381 |
+| **Wits** | Class II: BO behind AO; Class III: BO ahead | TPD p382 |"""
             }
         ]
     }
