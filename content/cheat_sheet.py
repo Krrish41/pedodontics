@@ -1128,19 +1128,19 @@ CHAPTERS = [
                 "title": "51. Master Matrix: Infection Control (Chapter 60)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Sterilization** | Frees an article of all microorganisms including spores | TPD p696 |
-| **Disinfection** | Virtually all pathogens on inanimate objects; many endospores survive | TPD p696 |
-| **Universal precautions** | Treat all blood and saliva as infectious | TPD p697 |
-| **Order of wearing** | Gown, then mask and eyewear | TPD p697 |
-| **Handwash** | Rub 30 to 60 seconds; surgical 2 to 6 minutes to the elbow | TPD p699 |
-| **Sonication** | 8 to 10 minutes | TPD p701 |
-| **Autoclave** | 121 C, 15 psi, 15 to 20 minutes | TPD p703 |
-| **Chemiclave** | 131 C, 20 psi, 30 minutes | TPD p703 |
-| **Dry heat** | 160 C 120 min; 170 C 60 min; 190 C 6 to 12 min | TPD p703 |
-| **Monitoring** | Mechanical, chemical, biological (most accepted) | TPD p704 |
-| **Water lines** | Under 500 CFU/mL; flush 20 to 30 seconds between patients | TPD p705 |
-| **Waste bags** | Yellow incinerate; red autoclave; blue shred; black landfill | TPD p706 |
-| **Sharps** | Three fourths full; one hand scoop | TPD p706 |"""
+| **Sterilization** | Frees an article of all microorganisms including spores | TPD4 p757 |
+| **Disinfection** | Virtually all pathogens on inanimate objects; many endospores survive | TPD4 p757 |
+| **Universal precautions** | Treat all blood and saliva as infectious | TPD4 p758 |
+| **Order of wearing** | Gown, then mask and eyewear | TPD4 p758 |
+| **Handwash** | Rub 30 to 60 seconds; surgical 2 to 6 minutes to the elbow | TPD4 p760 |
+| **Sonication** | 8 to 10 minutes | TPD4 p764 |
+| **Autoclave** | 121 C, 15 psi, 15 to 20 minutes | TPD4 p764 |
+| **Chemiclave** | 131 C, 20 psi, 30 minutes | TPD4 p764-765 |
+| **Dry heat** | 160 C 120 min; 170 C 60 min; 190 C 6 to 12 min | TPD4 p765 |
+| **Monitoring** | Mechanical, chemical, biological (most accepted) | TPD4 p765 |
+| **Water lines** | Under 500 CFU/mL; flush 20 to 30 seconds between patients | TPD4 p766 |
+| **Waste bags** | Yellow incinerate; red autoclave; blue shred; black landfill | TPD4 p767 |
+| **Sharps** | Three fourths full; one hand scoop | TPD4 p767 |"""
             },
             {
                 "title": "52. Master Matrix: Local Anesthesia (Chapter 61)",

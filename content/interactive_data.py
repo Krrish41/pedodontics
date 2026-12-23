@@ -2276,7 +2276,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "surg_ch60_sterilizers": {
-        "title": "Sterilizer Explorer (TPD p703-704)",
+        "title": "Sterilizer Explorer (TPD4 p764-765)",
         "types": [
             {"name": "Autoclave", "badge": "121 C, 15 psi", "hemodynamics": "15-20 Minutes", "summary": "Most common and reliable; corrodes carbon steel."},
             {"name": "Fast Autoclave", "badge": "134 C, 30 psi", "hemodynamics": "3-5 Minutes", "summary": "Same steam, shorter time."},
@@ -2287,7 +2287,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "surg_ch60_waste": {
-        "title": "Waste Bag Explorer (TPD p706)",
+        "title": "Waste Bag Explorer (TPD4 p767)",
         "types": [
             {"name": "Yellow", "badge": "Tissue, Teeth", "hemodynamics": "Incineration", "summary": "Also deep burial."},
             {"name": "Red", "badge": "Linen, Instruments", "hemodynamics": "Autoclave", "summary": "Never incinerated."},
@@ -5820,21 +5820,21 @@ SPOTTER_HOTSPOTS = [
         "title": "The Damp Mask",
         "clue": "After a long ultrasonic scaling the inner surface of the dentist's mask is wet.",
         "diagnosis": "Strike through.",
-        "viva_pearl": "Use a mask impervious to liquid. Air leaking at the edge is blow-by (TPD p697)."
+        "viva_pearl": "Use a mask impervious to liquid. Air leaking at the edge is blow-by (TPD4 p758)."
     },
     {
         "id": "spot_ch60_tape",
         "title": "Stripes on the Pouch",
         "clue": "The tape on a pouch has changed color. The assistant says the instruments are sterile.",
         "diagnosis": "External chemical indicator; it proves exposure only.",
-        "viva_pearl": "Spore testing assesses killing directly (TPD p704)."
+        "viva_pearl": "Spore testing assesses killing directly (TPD4 p765)."
     },
     {
         "id": "spot_ch60_yellow",
         "title": "Where Does the Tooth Go?",
         "clue": "An extracted primary molar and bloody gauze lie on the tray.",
         "diagnosis": "Yellow bag, for incineration and deep burial.",
-        "viva_pearl": "Burs and LA cartridges go to the blue or white container (TPD p706)."
+        "viva_pearl": "Burs and LA cartridges go to the blue or white container (TPD4 p767)."
     },
     {
         "id": "spot_ch13_sesamoid",
@@ -8090,7 +8090,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch60_steril_disinfect",
-        "title": "Sterilization versus Disinfection (TPD p696)",
+        "title": "Sterilization versus Disinfection (TPD4 p757)",
         "table": [
             ["Organisms", "Sterilization: all, with spores", "Disinfection: virtually all pathogens"],
             ["Spores", "Sterilization: killed", "Disinfection: many survive"]
@@ -8098,7 +8098,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch60_autoclave_dry",
-        "title": "Autoclave versus Dry Heat (TPD p703-705)",
+        "title": "Autoclave versus Dry Heat (TPD4 p764-766)",
         "table": [
             ["Cycle", "Autoclave: 121 C, 15-20 min", "Dry heat: 160 C, 120 min"],
             ["Corrosion", "Autoclave: carbon steel", "Dry heat: none"],
@@ -8107,7 +8107,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch60_blowby_strike",
-        "title": "Blow-by versus Strike Through (TPD p697)",
+        "title": "Blow-by versus Strike Through (TPD4 p758)",
         "table": [
             ["What passes", "Blow-by: air", "Strike through: liquid"],
             ["Where", "Blow-by: mask edge", "Strike through: mask layers"]

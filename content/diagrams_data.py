@@ -5902,7 +5902,7 @@ def _svg_ch13_forecast():
 
 
 def _svg_ch60_ppe():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PROTECTIVE EQUIPMENT AND HANDWASH SEQUENCE (TPD p697-699)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PROTECTIVE EQUIPMENT AND HANDWASH SEQUENCE (TPD4 p758-760)")]
     p.append(_panel(20, 48, 400, 406, "GOWN FIRST, THEN MASK AND EYEWEAR"))
     p.append('<path d="M142 446 Q134 300 160 250 Q186 226 220 226 Q254 226 280 250 Q306 300 298 446 Z" fill="#0f766e" stroke="#5eead4" stroke-width="2.5"/><path d="M160 256 L104 344 L160 374 L176 344 L150 334 L176 296 Z M280 256 L336 344 L280 374 L264 344 L290 334 L264 296 Z" fill="#0f766e" stroke="#5eead4" stroke-width="2.5"/>')
     p.append('<rect x="200" y="196" width="40" height="38" fill="#e8b890"/><ellipse cx="220" cy="150" rx="46" ry="56" fill="#f5cfae" stroke="#b4805a" stroke-width="2"/><path d="M172 140 Q174 84 220 84 Q266 84 268 140 Q246 108 220 110 Q194 108 172 140 Z" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/>')
@@ -5920,7 +5920,7 @@ def _svg_ch60_ppe():
 
 
 def _svg_ch60_cycle():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="INSTRUMENT PROCESSING CYCLE AND STERILIZER SETTINGS (TPD p701-704)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="INSTRUMENT PROCESSING CYCLE AND STERILIZER SETTINGS (TPD4 p763-765)")]
     st = [("1. RECEIVE", "sort in one area", "#94a3b8"), ("2. CLEAN", "ultrasonic 8-10 min", "#38bdf8"), ("3. INSPECT", "dry, no debris", "#38bdf8"), ("4. PACK", "hinges open, indicator", "#fbbf24"), ("5. STERILIZE", "full cycle", "#f43f5e"), ("6. DRY, STORE", "date on the pack", "#34d399")]
     for i, (a, b, c) in enumerate(st):
         x = 24 + (i if i < 3 else 5 - i) * 262
@@ -5936,7 +5936,7 @@ def _svg_ch60_cycle():
 
 
 def _svg_ch60_waste():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="COLOR CODED DENTAL WASTE (TPD p706-707)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="COLOR CODED DENTAL WASTE (TPD4 p767-768)")]
     bins = [("YELLOW", "#facc15", "#1c1917", ["Extracted teeth", "Biopsy tissue", "Bloody gauze", "Gutta-percha"], ["Incinerate,", "deep burial"]), ("RED", "#dc2626", "#ffffff", ["Towels, aprons", "OT gown", "Surgical", "instruments"], ["Autoclave;", "never incinerate"]), ("BLUE / WHITE", "#3b82f6", "#ffffff", ["Burs", "LA cartridges", "Endo files", "Gloves, syringes"], ["Autoclave,", "then shred"]), ("BLACK", "#1f2937", "#f8fafc", ["Alginate", "Old casts", "Acrylic", "Old medicines"], ["Secured", "landfill"])]
     for i, (n, c, tc, items, tr) in enumerate(bins):
         x = 20 + i * 158
@@ -13424,19 +13424,19 @@ FLASHCARDS = {
         {"q": "Why is syncope rare in children?", "a": "They move and cry (TOP p476)."}
     ],
     "surg_ch60_ppe_hand_hygiene": [
-        {"q": "First protective item worn?", "a": "Gown (TPD p697)."},
-        {"q": "Strike through?", "a": "Liquid passing through the mask (TPD p697)."},
-        {"q": "Handwash rub time?", "a": "30 to 60 seconds (TPD p699)."}
+        {"q": "First protective item worn?", "a": "Gown (TPD4 p758)."},
+        {"q": "Strike through?", "a": "Liquid passing through the mask (TPD4 p758)."},
+        {"q": "Handwash rub time?", "a": "30 to 60 seconds (TPD4 p760)."}
     ],
     "surg_ch60_sterilization_disinfection": [
-        {"q": "Autoclave standard cycle?", "a": "121 C, 15 psi, 15 to 20 minutes (TPD p703)."},
-        {"q": "Chemiclave?", "a": "131 C, 20 psi, 30 minutes (TPD p703)."},
-        {"q": "Most accepted indicator?", "a": "Biological spore test (TPD p704)."}
+        {"q": "Autoclave standard cycle?", "a": "121 C, 15 psi, 15 to 20 minutes (TPD4 p764)."},
+        {"q": "Chemiclave?", "a": "131 C, 20 psi, 30 minutes (TPD4 p764-765)."},
+        {"q": "Most accepted indicator?", "a": "Biological spore test (TPD4 p765)."}
     ],
     "surg_ch60_biowaste_osha": [
-        {"q": "Extracted teeth: which bag?", "a": "Yellow (TPD p706)."},
-        {"q": "Sharps box limit?", "a": "Three fourths full (TPD p706)."},
-        {"q": "Water line limit?", "a": "Less than 500 CFU/mL (TPD p705)."}
+        {"q": "Extracted teeth: which bag?", "a": "Yellow (TPD4 p767)."},
+        {"q": "Sharps box limit?", "a": "Three fourths full (TPD4 p767)."},
+        {"q": "Water line limit?", "a": "Less than 500 CFU/mL (TPD4 p766)."}
     ],
     "growth_ch13_factors": [
         {"q": "Group II hormone?", "a": "Parathormone (TPD p122)."},
