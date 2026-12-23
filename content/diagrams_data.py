@@ -7627,8 +7627,98 @@ def _svg_ch57_child_adult():
     return "".join(p)
 
 
+def _svg_ch58_stages():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="STAGES OF GINGIVITIS: PAGE AND SCHROEDER 1976 (TPD4 p739-740)")]
+    st = [("I INITIAL", "2-4 days", "PMNL", ["Leaky vessels", "More gingival fluid"], "#34d399", 0), ("II EARLY", "4-7 days", "Lymphocytes", ["Vessels proliferate", "Bleeding on probing"], "#fbbf24", 6), ("III ESTABLISHED", "14-21 days", "Plasma, B cells", ["Blood stasis", "Color, size, texture"], "#fb923c", 12), ("IV ADVANCED", "Over a month", "Plasma cells", ["Attachment lost", "Bone lost, pocket"], "#ef4444", 34)]
+    for i, (t, d, c, n, col, dp) in enumerate(st):
+        x = 14 + i * 201
+        p.append(_panel(x, 48, 189, 320, t, col) + f'<text x="{x + 94}" y="98" fill="{col}" font-size="17" font-weight="700" text-anchor="middle">{d}</text>')
+        p.append(f'<path d="M{x + 28} 116 H{x + 82} L{x + 88} 156 L{x + 74} 262 H{x + 28} Z" fill="#e2e8f0"/>')
+        by = 184 + dp
+        p.append(f'<path d="M{x + 80 - dp * 0.1} {by} H{x + 164} V262 H{x + 75} Z" fill="#a16207"/>')
+        p.append(f'<path d="M{x + 88} {152 - dp / 4} Q{x + 118} {140 - dp / 3} {x + 164} 172 V{by} H{x + 82} Z" fill="{["#fda4af", "#fb7185", "#e11d48", "#9f1239"][i]}"/>')
+        if i:
+            p.append(f'<path d="M{x + 89} 152 L{x + 82} {by - 4} L{x + 92 + i * 2} 152 Z" fill="#0b1329"/>')
+        for k in range(3 + i * 3):
+            p.append(f'<circle cx="{x + 100 + (k * 17) % 56}" cy="{160 + (k * 11) % 22}" r="3.2" fill="#fef3c7"/>')
+        p.append(f'<text x="{x + 94}" y="290" fill="#fef3c7" font-size="15.5" font-weight="700" text-anchor="middle">{c}</text>' + _lines(x + 94, 318, n, 14, 20, "#e2e8f0", "middle"))
+    p.append(_arrow(30, 392, 790, 392, "#fda4af") + '<text x="410" y="418" fill="#cbd5e1" font-size="14" text-anchor="middle">Plaque left undisturbed. Bacteria stay outside the tissue in every stage</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch58_herpes():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="COURSE OF HERPES SIMPLEX INFECTION (TPD4 p741; TOP p672-673)")]
+    p.append(_box(16, 60, 180, 80, "#38bdf8", [("FIRST CONTACT", "#7dd3fc", True), ("HSV-1, no antibodies", "#e2e8f0", False), ("Under 3 to 5 years", "#e2e8f0", False)], 14))
+    p.append(_box(316, 48, 488, 46, "#34d399", [("99% SUBCLINICAL: no illness noticed", "#6ee7b7", True)], 15) + _arrow(196, 86, 314, 72, "#34d399"))
+    p.append(_box(316, 108, 488, 46, "#f43f5e", [("1% ACUTE HERPETIC GINGIVOSTOMATITIS", "#fda4af", True)], 15) + _arrow(196, 114, 314, 130, "#f43f5e"))
+    st = [("PRODROME", ["Fever, vomiting", "Irritable, malaise"], "#fbbf24"), ("VESICLES", ["Yellow, white, gray", "Shiny red gingiva"], "#fb923c"), ("ULCERS", ["Small, yellowish", "Red margin, painful"], "#ef4444"), ("HEALING", ["10-14 days", "Self-limiting"], "#34d399")]
+    for i, (t, n, c) in enumerate(st):
+        x = 16 + i * 202
+        p.append(_panel(x, 178, 182, 158, t, c) + _lines(x + 91, 300, n, 14, 20, "#e2e8f0", "middle"))
+        if i < 3:
+            p.append(_arrow(x + 182, 250, x + 202, 250, "#cbd5e1"))
+        if i == 0:
+            p.append(f'<rect x="{x + 84}" y="214" width="14" height="48" rx="7" fill="#e2e8f0"/><rect x="{x + 88}" y="230" width="6" height="36" fill="#ef4444"/><circle cx="{x + 91}" cy="268" r="11" fill="#ef4444"/>')
+        else:
+            p.append(f'<rect x="{x + 41}" y="212" width="100" height="66" rx="10" fill="{["", "#fb7185", "#e11d48", "#fda4af"][i]}"/>')
+            if i < 3:
+                for a, b in ((60, 230), (88, 224), (118, 236), (72, 258), (104, 262)):
+                    p.append(f'<circle cx="{x + a}" cy="{b}" r="8" fill="{"#f8fafc" if i == 1 else "#fde68a"}" stroke="{"#fbbf24" if i == 1 else "#7f1d1d"}" stroke-width="2.5"/>')
+    p.append(_box(16, 354, 386, 70, "#a78bfa", [("CARRIER FOR LIFE: over 60% of people", "#c4b5fd", True), ("Later: herpes labialis, the cold sore", "#e2e8f0", False)], 14.5))
+    p.append(_box(418, 354, 386, 70, "#38bdf8", [("CARE", "#7dd3fc", True), ("Fluids, rest, analgesic, topical anesthetic", "#e2e8f0", False)], 14.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_ch58_anug():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="ACUTE NECROTIZING ULCERATIVE GINGIVITIS (TPD4 p741-742; TOP p671-672)")]
+    p.append(_panel(16, 48, 440, 250, "PUNCHED-OUT PAPILLAE", "#ef4444") + '<path d="M36 184 H436 V284 H36 Z" fill="#9f1239"/>')
+    for i in range(5):
+        x = 76 + i * 80
+        p.append(f'<path d="M{x - 30} 92 H{x + 30} L{x + 24} 196 Q{x} 214 {x - 24} 196 Z" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>')
+        if i < 4:
+            p.append(f'<path d="M{x + 20} 180 Q{x + 40} 232 {x + 60} 180 L{x + 60} 196 Q{x + 40} 252 {x + 20} 196 Z" fill="#94a3b8" stroke="#ef4444" stroke-width="2.5"/>')
+    p.append('<path d="M196 226 L170 252" stroke="#fef3c7" stroke-width="2"/><text x="170" y="270" fill="#fef3c7" font-size="14" font-weight="700" text-anchor="middle">Gray slough in a crater</text>')
+    p.append(_box(472, 48, 332, 118, "#f43f5e", [("THREE CRITERIA", "#fda4af", True), ("1. Papillary necrosis and ulcer", "#e2e8f0", False), ("2. Pain", "#e2e8f0", False), ("3. Bleeding", "#e2e8f0", False)], 15.5))
+    p.append(_box(472, 180, 332, 118, "#fbbf24", [("SECONDARY SIGNS", "#fcd34d", True), ("Pseudomembrane (not essential)", "#e2e8f0", False), ("Fetid odor, bad taste", "#e2e8f0", False), ("Wooden sensation of teeth", "#e2e8f0", False)], 15))
+    p.append(_box(16, 314, 252, 110, "#a78bfa", [("PREDISPOSING", "#c4b5fd", True), ("Poor hygiene, stress", "#e2e8f0", False), ("Malnutrition, low immunity", "#e2e8f0", False), ("Long hospital stay", "#e2e8f0", False)], 14))
+    p.append(_box(284, 314, 252, 110, "#34d399", [("TREATMENT", "#6ee7b7", True), ("Gentle debridement", "#e2e8f0", False), ("Hydrogen peroxide", "#e2e8f0", False), ("Penicillin only if toxic", "#e2e8f0", False)], 14))
+    p.append(_box(552, 314, 252, 110, "#ef4444", [("UNTREATED", "#fca5a5", True), ("Bone and root exposure", "#e2e8f0", False), ("Noma (cancrum oris)", "#e2e8f0", False), ("Recurrence", "#e2e8f0", False)], 14) + '</svg>')
+    return "".join(p)
+
+
+def _svg_ch58_enlargement():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="GINGIVAL ENLARGEMENT IN CHILDREN (TPD4 p742; TOP p669-678)")]
+    p.append(_box(300, 46, 220, 36, "#f43f5e", [("GINGIVAL ENLARGEMENT", "#fda4af", True)], 14))
+    c = [("INFLAMMATORY", ["Chronic: plaque", "Acute: abscess"], "#fb7185"), ("DRUG-INDUCED", ["Phenytoin", "Cyclosporine", "Nifedipine"], "#fbbf24"), ("COMBINED", ["Hyperplasia plus", "inflammation"], "#fb923c"), ("CONDITIONED", ["Puberty, scurvy", "Allergy", "Pyogenic granuloma"], "#a78bfa"), ("LEUKEMIC", ["Acute, monocytic", "Bluish, bleeds"], "#ef4444"), ("CYST", ["Lower canine", "and premolar"], "#38bdf8")]
+    for i, (t, n, col) in enumerate(c):
+        x = 10 + i * 135
+        p.append(f'<path d="M410 82 V96 H{x + 63} V108" fill="none" stroke="#64748b" stroke-width="1.6"/>' + _box(x, 108, 127, 98, col, [(t, col, True)] + [(k, "#e2e8f0", False) for k in n], 13))
+    p.append(_panel(16, 222, 430, 262, "PHENYTOIN OVERGROWTH", "#fbbf24") + '<rect x="36" y="262" width="390" height="62" fill="#fb7185"/>')
+    for i in range(4):
+        x = 88 + i * 96
+        p.append(f'<path d="M{x - 40} 306 L{x - 36} 432 Q{x} 444 {x + 36} 432 L{x + 40} 306 Z" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>')
+    for i in range(5):
+        x = 40 + i * 96
+        l, r = max(36, x - 46), min(426, x + 46)
+        p.append(f'<path d="M{l} 318 Q{l} 374 {(l + r) / 2} 384 Q{r} 374 {r} 318 Z" fill="#fda4af" stroke="#be123c" stroke-width="2"/>')
+    p.append('<path d="M184 366 V410" stroke="#fbbf24" stroke-width="2"/><text x="184" y="426" fill="#92400e" font-size="13" font-weight="700" text-anchor="middle">Cleft</text>')
+    p.append('<text x="231" y="468" fill="#e2e8f0" font-size="14" text-anchor="middle">Firm, pink lobules; pseudopockets; worst buccal and anterior</text>')
+    p.append(_box(462, 222, 342, 82, "#fbbf24", [("TIME", "#fcd34d", True), ("Starts at 2-3 weeks", "#e2e8f0", False), ("Peaks at 18-24 months", "#e2e8f0", False)], 15))
+    p.append(_box(462, 314, 342, 82, "#34d399", [("CARE", "#6ee7b7", True), ("Plaque control; physician may alter drug", "#e2e8f0", False), ("Severe: gingivectomy", "#e2e8f0", False)], 15))
+    p.append(_box(462, 406, 342, 78, "#ef4444", [("WARNING", "#fca5a5", True), ("No electrosurgery with a pacemaker", "#e2e8f0", False), ("Leukemia: blood tests first", "#e2e8f0", False)], 15) + '</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "ging_ch58_stages_types" in ch_id:
+        return _svg_ch58_stages()
+    if "ging_ch58_herpetic_hiv" in ch_id:
+        return _svg_ch58_herpes()
+    if "ging_ch58_anug" in ch_id:
+        return _svg_ch58_anug()
+    if "ging_ch58_enlargement" in ch_id:
+        return _svg_ch58_enlargement()
     if "ging_ch57_parts_landmarks" in ch_id:
         return _svg_ch57_zones()
     if "ging_ch57_child_adult" in ch_id:
@@ -8359,6 +8449,22 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "ging_ch58_stages_types": {
+        "title": "A Fire and Its Crews",
+        "analogy": "First the patrol car arrives (neutrophils), then the local crew (lymphocytes), then the heavy trucks that stay for weeks (plasma cells). If the fire burns over a month, the building itself, the bone, is lost."
+    },
+    "ging_ch58_herpetic_hiv": {
+        "title": "A Lodger Who Never Leaves",
+        "analogy": "The virus moves in during childhood, usually without noise. It then lives quietly in the house for life and shows itself now and then as a cold sore."
+    },
+    "ging_ch58_anug": {
+        "title": "Frostbitten Mountain Tops",
+        "analogy": "The papillae are the peaks between the teeth. In ANUG the peaks die first and leave craters."
+    },
+    "ging_ch58_enlargement": {
+        "title": "Rising Dough",
+        "analogy": "Phenytoin overgrowth rises slowly like dough between the teeth. Plaque is the yeast: with less of it the dough rises less."
+    },
     "ging_ch57_parts_landmarks": {
         "title": "Collar and Shirt",
         "analogy": "The free gingiva is a loose collar round the neck of the tooth. The attached gingiva is the shirt stitched to the body: it takes the pull so that the collar stays in place."
@@ -9814,6 +9920,30 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "ging_ch58_stages_types": [
+        {"q": "Early lesion days?", "a": "4-7 (TPD4 p740)."},
+        {"q": "Plasma cells first dominate in?", "a": "Established lesion (TPD4 p739)."},
+        {"q": "Mouth breathing gingivitis site?", "a": "Maxillary anterior (TPD4 p740)."},
+        {"q": "Gingivitis without hygiene?", "a": "15-21 days (TOP p670)."}
+    ],
+    "ging_ch58_herpetic_hiv": [
+        {"q": "Virus?", "a": "HSV-1 (TPD4 p741)."},
+        {"q": "Subclinical share?", "a": "99% (TOP p672)."},
+        {"q": "Rapid test?", "a": "Tzanck smear (TOP p673)."},
+        {"q": "Course?", "a": "10-14 days (TOP p673)."}
+    ],
+    "ging_ch58_anug": [
+        {"q": "Three criteria?", "a": "Papillary necrosis, pain, bleeding (TOP p671)."},
+        {"q": "Rinse?", "a": "Hydrogen peroxide (TPD4 p742)."},
+        {"q": "Untreated?", "a": "Cancrum oris, noma (TPD4 p741)."},
+        {"q": "Antibiotic?", "a": "Penicillin, only if toxic (TOP p672)."}
+    ],
+    "ging_ch58_enlargement": [
+        {"q": "Phenytoin peak?", "a": "18-24 months (TOP p674)."},
+        {"q": "Pyogenic granuloma recurrence?", "a": "About 15% (TOP p676)."},
+        {"q": "Leukemia type?", "a": "Acute monocytic (TOP p678)."},
+        {"q": "Third drug besides phenytoin and cyclosporine?", "a": "Nifedipine (TOP p675)."}
+    ],
     "ging_ch57_parts_landmarks": [
         {"q": "Free margin and CEJ?", "a": "About 2 mm coronal to it (TPD4 p736)."},
         {"q": "Retrocuspid papilla frequency?", "a": "85% of children (TOP p667)."},

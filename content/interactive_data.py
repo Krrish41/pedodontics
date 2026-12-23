@@ -2,6 +2,42 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "ging_ch58_stages_types": {
+        "title": "Stages of Gingivitis, Page and Schroeder 1976 (TPD4 p740)",
+        "types": [
+            {"name": "Initial", "badge": "2-4 days", "hemodynamics": "PMNL; permeable vessels", "summary": "Increased gingival fluid flow."},
+            {"name": "Early", "badge": "4-7 days", "hemodynamics": "Lymphocytes; vascular proliferation", "summary": "Erythema and bleeding on probing."},
+            {"name": "Established", "badge": "14-21 days", "hemodynamics": "Plasma cells, B lymphocytes; stasis", "summary": "Color, size and texture change."},
+            {"name": "Advanced", "badge": "Over a month", "hemodynamics": "Plasma cells; degeneration", "summary": "Attachment and bone loss, pocket."}
+        ]
+    },
+    "ging_ch58_herpetic_hiv": {
+        "title": "Tests for Herpes Simplex (TOP p673)",
+        "types": [
+            {"name": "Tzanck smear", "badge": "Rapid", "hemodynamics": "Cytology", "summary": "Fairly sensitive and inexpensive."},
+            {"name": "Virus isolation", "badge": "Culture", "hemodynamics": "Tissue or chick embryo", "summary": "Changes prevented by herpes antibody."},
+            {"name": "Antibody titer", "badge": "Primary only", "hemodynamics": "Serology", "summary": "Little change in reinfection."},
+            {"name": "Stained section", "badge": "Inclusions", "hemodynamics": "Histology", "summary": "Eosinophilic intranuclear bodies."}
+        ]
+    },
+    "ging_ch58_anug": {
+        "title": "Signs of ANUG (TOP p671)",
+        "types": [
+            {"name": "Primary", "badge": "Needed", "hemodynamics": "Bleeding, pain, papillary necrosis", "summary": "Enough for a reliable diagnosis."},
+            {"name": "Secondary", "badge": "Supportive", "hemodynamics": "Pseudomembrane, odor, bad taste", "summary": "Wooden sensation of the teeth."},
+            {"name": "Severe", "badge": "Systemic", "hemodynamics": "103-104 F, rapid pulse, leukocytosis", "summary": "Worse in children."}
+        ]
+    },
+    "ging_ch58_enlargement": {
+        "title": "Gingival Enlargements (TOP p669-678)",
+        "types": [
+            {"name": "Inflammatory", "badge": "Commonest", "hemodynamics": "Plaque; or abscess", "summary": "Life preserver-like bulge."},
+            {"name": "Drug-induced", "badge": "Up to 50%", "hemodynamics": "Phenytoin, cyclosporine, nifedipine", "summary": "Firm, pink, lobulated."},
+            {"name": "Conditioned", "badge": "Systemic state", "hemodynamics": "Hormonal, nutritional, allergic, nonspecific", "summary": "Needs local irritation too."},
+            {"name": "Leukemic", "badge": "Acute, monocytic", "hemodynamics": "Bluish red, shiny", "summary": "Bleeds without gingivitis."},
+            {"name": "Cyst", "badge": "Rare", "hemodynamics": "Lower canine and premolar, lingual", "summary": "Painless; removal cures."}
+        ]
+    },
     "ging_ch57_parts_landmarks": {
         "title": "Zones of the Gingiva (TPD4 p736; TOP p665-667)",
         "types": [
@@ -3130,6 +3166,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch58_herpes",
+        "title": "Feverish Toddler Who Will Not Eat",
+        "clue": "A 2-year-old has fever, drooling, red gingiva and many small yellowish ulcers on tongue, lips and palate.",
+        "diagnosis": "Acute herpetic gingivostomatitis (HSV-1)",
+        "viva_pearl": "Self-limiting in 10-14 days: fluids, rest, analgesic, topical anesthetic before meals (TPD4 p741; TOP p673)."
+    },
+    {
+        "id": "spot_ch58_anug",
+        "title": "Craters between the Teeth",
+        "clue": "A malnourished child in a hospital ward has punched-out, gray papillae, pain, bleeding and foul breath.",
+        "diagnosis": "Acute necrotizing ulcerative gingivitis",
+        "viva_pearl": "Debridement with hydrogen peroxide; untreated it may become noma (TPD4 p741-742)."
+    },
+    {
+        "id": "spot_ch58_phenytoin",
+        "title": "Epileptic Child, Hidden Incisors",
+        "clue": "A child on an antiepileptic for a year has firm, pink, lobulated gingiva covering half the incisor crowns.",
+        "diagnosis": "Phenytoin-induced gingival overgrowth",
+        "viva_pearl": "Starts at 2-3 weeks, peaks at 18-24 months; talk to the physician before surgery (TOP p674)."
+    },
+    {
+        "id": "spot_ch58_leukemia",
+        "title": "Blue Gums That Bleed",
+        "clue": "A pale child has bluish red, shiny, swollen papillae that bleed without plaque or visible gingivitis.",
+        "diagnosis": "Leukemic gingival enlargement",
+        "viva_pearl": "Bleeding and clotting times, platelet count and a hematologist before scaling (TOP p678)."
+    },
+    {
         "id": "spot_ch57_retrocuspid",
         "title": "Small Bump behind the Canine",
         "clue": "A 6-year-old has a small raised nodule on the lingual attached gingiva of the lower canine, 1 mm below the free gingival groove.",
@@ -4609,6 +4673,29 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch58_herpes_anug",
+        "title": "Herpetic Gingivostomatitis versus ANUG",
+        "table": [
+            ["Feature", "A: Herpetic", "B: ANUG"],
+            ["Cause", "HSV-1", "Fusospirochetal, mixed anaerobes"],
+            ["Lesion", "Vesicles, round ulcers", "Punched-out papillae"],
+            ["Site", "Whole oral mucosa", "Papillae and margins"],
+            ["Treatment", "Supportive", "Debridement, peroxide"],
+            ["Source", "TPD4 p741; TOP p672", "TPD4 p741-742"]
+        ]
+    },
+    {
+        "id": "comp_ch58_knife_electro",
+        "title": "Knife versus Electrosurgery in Overgrowth",
+        "table": [
+            ["Feature", "A: Knife", "B: Electrosurgery"],
+            ["Healing", "Faster", "Delayed"],
+            ["Bleeding", "More", "Less"],
+            ["Barred in", "-", "Pacemaker"],
+            ["Source", "TOP p674", "TOP p674"]
+        ]
+    },
     {
         "id": "comp_ch57_child_adult",
         "title": "Child versus Adult Gingiva",
