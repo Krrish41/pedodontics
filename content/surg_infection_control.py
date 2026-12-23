@@ -6,6 +6,7 @@ Source: TPD Reference Ch 60 (PDF p696-708). TOP Reference has no matching chapte
 its one line on clinic infection control (PDF p39) is quoted where it applies.
 
 Essay topics:
+
 1. Infection Control: Definitions, History, Protective Equipment, Hand Hygiene and Surface Barriers
 2. Disinfection and Sterilization of Dental Instruments
 3. Dental Biowaste, Safe Handling of Sharps, Water Lines and OSHA Regulations
@@ -79,6 +80,7 @@ CHAPTERS = [
             {
                 "title": "2. Principles: Why Dental Staff Need Protection",
                 "content": """*(TPD Reference, p697)*
+
 * The WHO Global safety challenge, **"clean care is safer care"**, focuses on four things: **clean hands, clean equipment, clean clinical procedures and clean environment**.
 * Wear a barrier whenever there is a risk of contact with mucous membranes or body fluids.
 * Dentists, other dental personnel and dental students are **high risk groups** for occupational infection because of needle stick injuries and contact with blood and other body fluids.
@@ -159,6 +161,7 @@ CHAPTERS = [
             {
                 "title": "5. Surface Barriers",
                 "content": """*(TPD Reference, p700)*
+
 * Sterile for surgical care, nonsterile for routine nonsurgical care.
 * **Change between patients.** Disinfect surfaces at the beginning and end of the session and when visibly soiled.
 * Cover air/water syringes, high volume evacuator (HVE) and saliva ejector to at least **6 inches below the couplings**.
@@ -166,6 +169,7 @@ CHAPTERS = [
 * **Aluminum foil** can be used as a barrier.
 
 **Surfaces covered with single use barriers:**
+
 1. Dental unit light handles; electrical or mechanical controls
 2. Dental chair head and arm rest
 3. Handpiece
@@ -363,6 +367,7 @@ The advantages columns name their own agent and do not line up with the rows on 
 
 ### Flash Sterilization *(TPD Reference, p704)*
 Sterilization of **unwrapped** instruments. Time depends on the sterilizer and whether the item is porous or nonporous. Allowed only when:
+
 1. Instruments are thoroughly cleaned and dried first.
 2. Mechanical monitors are checked and chemical indicators used each cycle.
 3. Thermal injury to staff or patients is avoided.
@@ -519,6 +524,7 @@ Molten salt; electric reactors; plasma system or plasma torch; molten glass; inf
             {
                 "title": "3. Safe Handling of Sharps",
                 "content": """*(TPD Reference, p706)*
+
 1. Dispose of sharps **immediately** in a clearly labeled, puncture resistant container.
 2. Do **not bend or manipulate** needles for disposal.
 3. Fill the container only **three fourths** full; it needs a tightly fitting, sealing lid.
@@ -545,6 +551,7 @@ Molten salt; electric reactors; plasma system or plasma torch; molten glass; inf
             {
                 "title": "5. OSHA Regulations to Prevent Cross Infection",
                 "content": """The CDC (Atlanta) guidelines for dentistry, issued in **1993** and updated in **2003**, are regarded as the **"Gold Standard"** *(TPD Reference, p706-707)*:
+
 1. **Hepatitis B immunization** is a must for all.
 2. **Universal precautions** against blood and other infectious material.
 3. Safe handling of needles and other sharps.

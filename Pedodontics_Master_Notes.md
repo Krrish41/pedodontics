@@ -44725,6 +44725,7 @@ Draw the **file choice** (SX, S1, S2, F), the **steps** and a **ribbon canal wit
 #### 2. Principles: Why Dental Staff Need Protection
 
 *(TPD Reference, p697)*
+
 * The WHO Global safety challenge, **"clean care is safer care"**, focuses on four things: **clean hands, clean equipment, clean clinical procedures and clean environment**.
 * Wear a barrier whenever there is a risk of contact with mucous membranes or body fluids.
 * Dentists, other dental personnel and dental students are **high risk groups** for occupational infection because of needle stick injuries and contact with blood and other body fluids.
@@ -44808,6 +44809,7 @@ Draw the **file choice** (SX, S1, S2, F), the **steps** and a **ribbon canal wit
 #### 5. Surface Barriers
 
 *(TPD Reference, p700)*
+
 * Sterile for surgical care, nonsterile for routine nonsurgical care.
 * **Change between patients.** Disinfect surfaces at the beginning and end of the session and when visibly soiled.
 * Cover air/water syringes, high volume evacuator (HVE) and saliva ejector to at least **6 inches below the couplings**.
@@ -44815,6 +44817,7 @@ Draw the **file choice** (SX, S1, S2, F), the **steps** and a **ribbon canal wit
 * **Aluminum foil** can be used as a barrier.
 
 **Surfaces covered with single use barriers:**
+
 1. Dental unit light handles; electrical or mechanical controls
 2. Dental chair head and arm rest
 3. Handpiece
@@ -45023,6 +45026,7 @@ The advantages columns name their own agent and do not line up with the rows on 
 
 ### Flash Sterilization *(TPD Reference, p704)*
 Sterilization of **unwrapped** instruments. Time depends on the sterilizer and whether the item is porous or nonporous. Allowed only when:
+
 1. Instruments are thoroughly cleaned and dried first.
 2. Mechanical monitors are checked and chemical indicators used each cycle.
 3. Thermal injury to staff or patients is avoided.
@@ -45190,6 +45194,7 @@ Molten salt; electric reactors; plasma system or plasma torch; molten glass; inf
 #### 3. Safe Handling of Sharps
 
 *(TPD Reference, p706)*
+
 1. Dispose of sharps **immediately** in a clearly labeled, puncture resistant container.
 2. Do **not bend or manipulate** needles for disposal.
 3. Fill the container only **three fourths** full; it needs a tightly fitting, sealing lid.
@@ -45218,6 +45223,7 @@ Molten salt; electric reactors; plasma system or plasma torch; molten glass; inf
 #### 5. OSHA Regulations to Prevent Cross Infection
 
 The CDC (Atlanta) guidelines for dentistry, issued in **1993** and updated in **2003**, are regarded as the **"Gold Standard"** *(TPD Reference, p706-707)*:
+
 1. **Hepatitis B immunization** is a must for all.
 2. **Universal precautions** against blood and other infectious material.
 3. Safe handling of needles and other sharps.
@@ -45382,6 +45388,7 @@ TOP gives the same definition and credits it to **Malamed (1980)** *(TOP Referen
 #### 4. Composition of the Solution
 
 *(TPD Reference, p710; TOP Reference, p469-470)*
+
 | Constituent | Example | Purpose |
 | :--- | :--- | :--- |
 | **Local anesthetic agent** | Lignocaine | Blocks conduction |
@@ -45393,6 +45400,7 @@ TOP gives the same definition and credits it to **Malamed (1980)** *(TOP Referen
 
 ### Why Add a Vasoconstrictor? *(TPD Reference, p710; TOP Reference, p469)*
 All local anesthetics **except cocaine** dilate vessels. The vasoconstrictor:
+
 1. Decreases blood flow to the site.
 2. Slows absorption into the cardiovascular system, so blood levels are lower.
 3. Lowers the risk of toxicity.
@@ -45538,6 +45546,7 @@ Draw the **three-part molecule** (aromatic ring, ester or amide chain, amine) an
 
 ### Worked Example (extra, invented weight)
 A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
+
 * TOP limit: 4 x 20 = 80 mg = **4 mL**.
 * TPD limit with vasoconstrictor: 7 x 20 = 140 mg = **7 mL**.
 * Safer choice: stay within the lower figure.
@@ -45546,6 +45555,7 @@ A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
 #### 3. Lidocaine (Lignocaine)
 
 *(TPD Reference, p713)*
+
 * Metabolized in the liver to monoethyl glycine and **xylidide**; xylidide is a local anesthetic and potentially toxic.
 * **Allergy to lidocaine and other amides is virtually nonexistent.**
 * Onset rapid, **2 to 3 minutes**. Effective concentration 2%.
@@ -45600,6 +45610,7 @@ A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
 #### 5. Esters and Topical Agents
 
 *(TPD Reference, p712, p716-717)*
+
 | Agent | Remember |
 | :--- | :--- |
 | **Procaine** | Most potent vasodilator, so a clean field is difficult; allergy due to PABA; reduces the effect of sulfonamides; rapid hydrolysis, low toxicity; used to break arteriospasm after accidental intra-arterial injection (thiopental). Onset 6-10 minutes |
@@ -45778,6 +45789,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 * **Indication:** five anterior maxillary teeth on one side.
 
 **Technique (bicuspid approach):**
+
 1. Maxillary occlusal plane at **45 degrees** to the floor.
 2. Picture a line through the supraorbital and infraorbital notches: it passes through the pupil, infraorbital foramen, bicuspids and mental foramen.
 3. Find the infraorbital notch; move the finger down about **0.5 cm** to a shallow depression, the **infraorbital foramen**.
@@ -45790,6 +45802,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 * **Indication:** operative work on molars. Combine with a **palatal injection** for extraction.
 
 **Technique:**
+
 1. Maxillary occlusal plane at **45 degrees** to the floor.
 2. Slide the finger back along the mucobuccal fold from the bicuspids to the **zygomatic process**; the tip rests in a concavity behind it.
 3. Rotate the finger so its pad still touches the back of the zygomatic process.
@@ -45805,6 +45818,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 * **Indications:** palatal anesthesia; supplement to the anterior and middle superior alveolar blocks; to augment the six incisors (as printed); to complete anesthesia of the nasal septum.
 
 **Technique:** very painful, so give a **preparatory injection**.
+
 1. Insert into the labial interseptal tissue between the central incisors at right angles to the labial plate until resistance; deposit **0.25 mL**.
 2. Insert into the **incisive papilla**, in line with the labial alveolar plate.
 3. Advance slowly about **0.5 cm** into the canal; inject **0.25 to 0.5 mL** very slowly.
@@ -45814,6 +45828,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 * **Indications:** with a posterior or middle superior alveolar block; surgery of the posterior hard palate.
 
 **Technique:**
+
 1. The foramen lies **between the second and third molars, about 1 cm from the palatal gingival margin** toward the midline.
 2. Approach from the **opposite side**, needle as near to a right angle with the palatal curve as possible.
 3. Advance to bone; inject very slowly. The nerve can be blocked anywhere along its course.
@@ -45825,6 +45840,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 * **Indications:** extensive surgery; when terminal blocks are not feasible; diagnosis or treatment of tics and neuralgias of the maxillary division.
 
 **Greater palatine canal approach** *(p720)*:
+
 1. Palpate the depression of the greater palatine foramen.
 2. Anesthetize the overlying tissue by infiltration.
 3. Insert the needle, probing slightly to find the foramen.
@@ -46120,6 +46136,7 @@ It is most commonly used to numb mucosa **before an injection**.
 #### 2. Topical Agents
 
 *(TOP Reference, p475)*
+
 | Form | Content | Onset and duration | Notes |
 | :--- | :--- | :--- | :--- |
 | **Spray** | **10%** lignocaine hydrochloride, water miscible base | About **1 minute**; lasts about **10 minutes** | Dry the area; spray onto a small cotton roll; hold in the sulcus about a minute. Fruit flavors help children |
@@ -46140,6 +46157,7 @@ It is most commonly used to numb mucosa **before an injection**.
 
 ### Safety Syringes *(TPD Reference, p724)*
 A sheath locks over the needle on withdrawal, preventing needle stick injury.
+
 * **Advantages:** disposable, single use, sterile until opened, lightweight.
 * **Disadvantages:** costly; difficult (printed "different") for first timers.
 
@@ -46296,6 +46314,7 @@ Draw the **Wand**: computer unit with cartridge, microtubing, pen-like handpiece
 #### 2. Problems Special to Children
 
 *(TOP Reference, p476)*
+
 | Problem | What happens | Prevention |
 | :--- | :--- | :--- |
 | **Fear of the numb feeling** | Unwarned child becomes upset | Explain the feeling beforehand |
@@ -46308,6 +46327,7 @@ Short-acting agents (chloroprocaine) help a child likely to bite; bupivacaine is
 #### 3. Complications of Injection
 
 *(TOP Reference, p476)*
+
 | Complication | Cause | Note |
 | :--- | :--- | :--- |
 | **Vasovagal syncope** | Pooling of blood | Children rarely faint: constant limb movement and loud crying prevent pooling |
@@ -46510,6 +46530,7 @@ TPD: there are **few absolute contraindications**. It is often best to treat the
 **Purpose:** to show the whole root structure and the alveolar bone investing the tooth. **Views:** IOPA, lateral oblique, OPG.
 
 **Main indications:**
+
 * History of difficult or attempted extractions; a tooth resistant to forceps; removal by dissection planned.
 * Close relation to the **maxillary sinus, inferior alveolar canal or mental nerves**.
 * All 3rd molars, in-standing premolars, misplaced canines.
@@ -46614,6 +46635,7 @@ Draw a **three-column decision chart**: extract now, wait or consult, and never 
 #### 2. Mechanical Principles
 
 *(TPD Reference, p728-729)*
+
 | Principle | What it is | Used with |
 | :--- | :--- | :--- |
 | **Expansion of the socket** | The tooth is the **dilating instrument**; crestal and principal PDL fibers separate and the socket widens | Forceps |
@@ -46626,6 +46648,7 @@ Draw a **three-column decision chart**: extract now, wait or consult, and never 
 *(TPD Reference, p729)*
 ### I. Forceps Technique (Closed)
 Most commonly used; least trauma if used judiciously. **Not for** hypercementosed or deformed roots.
+
 1. Seat the beaks as far **apically** as possible, after reflecting the cervical gingiva, without compressing soft tissue.
 2. Place the beaks as **parallel** as possible to the long axis.
 3. Avoid **excessive force**: the process or the tooth may fracture.
@@ -46698,6 +46721,7 @@ Cutting the tooth apart: multirooted deciduous or permanent teeth with **diverge
 #### 6. Extraction of Roots
 
 *(TPD Reference, p733)*
+
 | Situation | Method |
 | :--- | :--- |
 | Root not decayed | Forceps: bayonet or universal in the upper jaw; premolar type in the mandible |
@@ -46948,6 +46972,7 @@ Draw the **four root sections** with their force arrows, and a **primary molar w
 #### 2. Operative Complications
 
 *(TPD Reference, p734)*
+
 | Group | Complications |
 | :--- | :--- |
 | **Tooth** | Fracture of the tooth; injuries to adjacent teeth; extraction of the wrong tooth; **damage to the permanent successor** |
@@ -46967,6 +46992,7 @@ Draw the **four root sections** with their force arrows, and a **primary molar w
 #### 3. Control of Hemorrhage in Children
 
 *(TOP Reference, p481-482)*
+
 1. **All cases:** gauze held firmly between the jaws over the site for a **full half hour**. No mouthwash for **6 hours**; vigorous use before the clot forms may stimulate bleeding.
 2. **Mild bleeding:** hold **hot salt water** in the mouth until it cools to body temperature; refill and repeat until **1 pint** has been used.
 3. **Bleeding not controlled by pressure:** suspect the **alveolar vessels**. Pack the socket with (a) adrenaline on gauze, (b) thrombin on gauze, or (c) **gel foam dipped in thrombin**: needs no removal and prevents secondary hemorrhage.
@@ -46977,6 +47003,7 @@ Draw the **four root sections** with their force arrows, and a **primary molar w
 #### 4. Immediate Care of the Socket
 
 *(TPD Reference, p734)*
+
 1. Inspect the socket; remove loose bone fragments; irrigate if necessary.
 2. Press the alveolar process together with **thumb and forefinger** to reduce distortion.
 3. **Suture** after multiple extractions, and if gingival flaps are loose enough to be approximated.
@@ -48768,6 +48795,7 @@ Draw a **primary maxillary incisor** with its **permanent successor germ palatal
 #### 2. Special Considerations in Children
 
 *(TPD Reference, p770)*
+
 | Consideration | What it is | Why it matters |
 | :--- | :--- | :--- |
 | **Preoperative evaluation** | Clinical and radiographic; intraoral films, and extraoral if the area extends beyond the dentoalveolar complex | Shows the full field |
@@ -48812,6 +48840,7 @@ Swelling and pain fall dramatically.
 #### 5. Biopsy
 
 *(TOP Reference, p483-484)*
+
 | | Incisional | Excisional |
 | :--- | :--- | :--- |
 | What | Part of the lesion | Whole small lesion in an **ellipse** of tissue |
@@ -48829,6 +48858,7 @@ Swelling and pain fall dramatically.
 #### 6. Suture Materials Used in Children (Table 10.3)
 
 *(TOP Reference, p484)*
+
 | Suture | Indications | Size | Needle | Absorption and remarks |
 | :--- | :--- | :--- | :--- | :--- |
 | **Surgical silk** | General closure of most oral soft tissues; where strength is required | 3/0, 4/0 | Cutting | Degraded by **two years**; braided, not as clean as new material |
@@ -48933,6 +48963,7 @@ Draw the **envelope flap with two releasing incisions** (broad base, about 100 d
 #### 2. Lesions of the Newborn
 
 *(TPD Reference, p770)*
+
 | Lesion | Site | Origin |
 | :--- | :--- | :--- |
 | **Epstein's pearls** | Median palatal raphe; **75 to 80 percent** of newborns | Epithelial remnants trapped along the fusion of the palatal halves |
@@ -49343,6 +49374,7 @@ Lateral periodontal and residual cysts are rare in childhood.
 #### 4. Traumatic Bone Cyst
 
 *(TOP Reference, p488-490)*
+
 * **Other names:** extravasation bone cyst; progressive hemorrhage bone cavity.
 * **Status:** most common **non-odontogenic** cyst in childhood.
 * **Etiology:** trauma.
@@ -49354,11 +49386,13 @@ Lateral periodontal and residual cysts are rare in childhood.
 #### 5. Supernumerary Tooth
 
 *(TOP Reference, p490)*
+
 * One of the most common reasons for lack of eruption of **maxillary incisors**. The maxillary anterior region is the most common site.
 * **Early** removal, before the incisor's root is complete: it may erupt on its own. **Late:** eruption potential is lost and orthodontic traction may be needed.
 
 ### Localize First: Parallax or SLOB Rule
 Take an IOPA with the cone shifted slightly **distally**:
+
 * object moves the **same** way as the cone: **lingual**;
 * object moves the **opposite** way (mesially): **buccal**.
 
@@ -49376,6 +49410,7 @@ TOP also illustrates an **impacted primary central incisor** exposed after bone 
 #### 6. Odontoma
 
 *(TOP Reference, p490-493)*
+
 * Most common of the odontogenic tumors; called **composite** because it contains a variety of tissues.
 * **Types:** compound and complex.
 * **Found:** on a routine radiograph; may obstruct eruption (a maxillary right central incisor in Fig. 10.13, p492).
@@ -49536,6 +49571,7 @@ Localized or widespread; necrosis with sequestration or pathological fracture.
 #### 4. Chronic Osteomyelitis
 
 *(TOP Reference, p494)*
+
 * Usually **secondary** to acute osteomyelitis; **primary** when host resistance is good and virulence is low.
 * Less severe: dull boring pain; history of chronic discharge in the mouth or on the face.
 * **Sequestration** is common: necrotic bone separates from living bone.
@@ -49678,6 +49714,7 @@ Draw a **time line** from acute infection to sequestrum with the ten day radiogr
 #### 4. Bevel and Retrofilling
 
 *(TOP Reference, p496)*
+
 | Point | What it is | Why it matters |
 | :--- | :--- | :--- |
 | **Bevel** | Cut with a fissure bur such as **#701**: flat, smooth, easily seen surface | Gives access to the apex for **retrograde filling** |

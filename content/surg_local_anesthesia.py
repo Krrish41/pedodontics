@@ -6,6 +6,7 @@ Sources: TPD Reference Ch 61 (PDF p709-726), merged with TOP Reference 10.1 (PDF
 Technique flowcharts (TPD p718-723) and all dose tables were read from page images.
 
 Essay topics:
+
 1. Definition, Classification, Structure, Composition and Mechanism of Action
 2. Local Anesthetic Agents and Maximum Doses in Children
 3. Injection Techniques: Infiltration and Maxillary Nerve Blocks
@@ -108,6 +109,7 @@ TOP gives the same definition and credits it to **Malamed (1980)** *(TOP Referen
             {
                 "title": "4. Composition of the Solution",
                 "content": """*(TPD Reference, p710; TOP Reference, p469-470)*
+
 | Constituent | Example | Purpose |
 | :--- | :--- | :--- |
 | **Local anesthetic agent** | Lignocaine | Blocks conduction |
@@ -119,6 +121,7 @@ TOP gives the same definition and credits it to **Malamed (1980)** *(TOP Referen
 
 ### Why Add a Vasoconstrictor? *(TPD Reference, p710; TOP Reference, p469)*
 All local anesthetics **except cocaine** dilate vessels. The vasoconstrictor:
+
 1. Decreases blood flow to the site.
 2. Slows absorption into the cardiovascular system, so blood levels are lower.
 3. Lowers the risk of toxicity.
@@ -254,6 +257,7 @@ All local anesthetics **except cocaine** dilate vessels. The vasoconstrictor:
 
 ### Worked Example (extra, invented weight)
 A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
+
 * TOP limit: 4 x 20 = 80 mg = **4 mL**.
 * TPD limit with vasoconstrictor: 7 x 20 = 140 mg = **7 mL**.
 * Safer choice: stay within the lower figure."""
@@ -261,6 +265,7 @@ A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
             {
                 "title": "3. Lidocaine (Lignocaine)",
                 "content": """*(TPD Reference, p713)*
+
 * Metabolized in the liver to monoethyl glycine and **xylidide**; xylidide is a local anesthetic and potentially toxic.
 * **Allergy to lidocaine and other amides is virtually nonexistent.**
 * Onset rapid, **2 to 3 minutes**. Effective concentration 2%.
@@ -313,6 +318,7 @@ A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
             {
                 "title": "5. Esters and Topical Agents",
                 "content": """*(TPD Reference, p712, p716-717)*
+
 | Agent | Remember |
 | :--- | :--- |
 | **Procaine** | Most potent vasodilator, so a clean field is difficult; allergy due to PABA; reduces the effect of sulfonamides; rapid hydrolysis, low toxicity; used to break arteriospasm after accidental intra-arterial injection (thiopental). Onset 6-10 minutes |
@@ -480,6 +486,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 * **Indication:** five anterior maxillary teeth on one side.
 
 **Technique (bicuspid approach):**
+
 1. Maxillary occlusal plane at **45 degrees** to the floor.
 2. Picture a line through the supraorbital and infraorbital notches: it passes through the pupil, infraorbital foramen, bicuspids and mental foramen.
 3. Find the infraorbital notch; move the finger down about **0.5 cm** to a shallow depression, the **infraorbital foramen**.
@@ -492,6 +499,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 * **Indication:** operative work on molars. Combine with a **palatal injection** for extraction.
 
 **Technique:**
+
 1. Maxillary occlusal plane at **45 degrees** to the floor.
 2. Slide the finger back along the mucobuccal fold from the bicuspids to the **zygomatic process**; the tip rests in a concavity behind it.
 3. Rotate the finger so its pad still touches the back of the zygomatic process.
@@ -506,6 +514,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 * **Indications:** palatal anesthesia; supplement to the anterior and middle superior alveolar blocks; to augment the six incisors (as printed); to complete anesthesia of the nasal septum.
 
 **Technique:** very painful, so give a **preparatory injection**.
+
 1. Insert into the labial interseptal tissue between the central incisors at right angles to the labial plate until resistance; deposit **0.25 mL**.
 2. Insert into the **incisive papilla**, in line with the labial alveolar plate.
 3. Advance slowly about **0.5 cm** into the canal; inject **0.25 to 0.5 mL** very slowly.
@@ -515,6 +524,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 * **Indications:** with a posterior or middle superior alveolar block; surgery of the posterior hard palate.
 
 **Technique:**
+
 1. The foramen lies **between the second and third molars, about 1 cm from the palatal gingival margin** toward the midline.
 2. Approach from the **opposite side**, needle as near to a right angle with the palatal curve as possible.
 3. Advance to bone; inject very slowly. The nerve can be blocked anywhere along its course.
@@ -526,6 +536,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 * **Indications:** extensive surgery; when terminal blocks are not feasible; diagnosis or treatment of tics and neuralgias of the maxillary division.
 
 **Greater palatine canal approach** *(p720)*:
+
 1. Palpate the depression of the greater palatine foramen.
 2. Anesthetize the overlying tissue by infiltration.
 3. Insert the needle, probing slightly to find the foramen.
@@ -800,6 +811,7 @@ It is most commonly used to numb mucosa **before an injection**."""
             {
                 "title": "2. Topical Agents",
                 "content": """*(TOP Reference, p475)*
+
 | Form | Content | Onset and duration | Notes |
 | :--- | :--- | :--- | :--- |
 | **Spray** | **10%** lignocaine hydrochloride, water miscible base | About **1 minute**; lasts about **10 minutes** | Dry the area; spray onto a small cotton roll; hold in the sulcus about a minute. Fruit flavors help children |
@@ -819,6 +831,7 @@ It is most commonly used to numb mucosa **before an injection**."""
                 "title": "3. New Delivery Systems",
                 "content": """### Safety Syringes *(TPD Reference, p724)*
 A sheath locks over the needle on withdrawal, preventing needle stick injury.
+
 * **Advantages:** disposable, single use, sterile until opened, lightweight.
 * **Disadvantages:** costly; difficult (printed "different") for first timers.
 
@@ -965,6 +978,7 @@ Centbucridine, ropivacaine, tetrodotoxin."""
             {
                 "title": "2. Problems Special to Children",
                 "content": """*(TOP Reference, p476)*
+
 | Problem | What happens | Prevention |
 | :--- | :--- | :--- |
 | **Fear of the numb feeling** | Unwarned child becomes upset | Explain the feeling beforehand |
@@ -976,6 +990,7 @@ Short-acting agents (chloroprocaine) help a child likely to bite; bupivacaine is
             {
                 "title": "3. Complications of Injection",
                 "content": """*(TOP Reference, p476)*
+
 | Complication | Cause | Note |
 | :--- | :--- | :--- |
 | **Vasovagal syncope** | Pooling of blood | Children rarely faint: constant limb movement and loud crying prevent pooling |

@@ -6,6 +6,7 @@ Sources: TPD Reference Ch 62 (PDF p727-735), merged with TOP Reference 10.2 (PDF
 Flow chart 62.1 (TPD p730) and TOP Fig. 10.6 (p480) were read from page images.
 
 Essay topics:
+
 1. Extraction in Children: Definition, Indications, Contraindications and Preparation
 2. Principles and Techniques of Extraction; Permanent Teeth and Roots
 3. Extraction of Primary Teeth and Preparing the Child
@@ -113,6 +114,7 @@ CHAPTERS = [
 **Purpose:** to show the whole root structure and the alveolar bone investing the tooth. **Views:** IOPA, lateral oblique, OPG.
 
 **Main indications:**
+
 * History of difficult or attempted extractions; a tooth resistant to forceps; removal by dissection planned.
 * Close relation to the **maxillary sinus, inferior alveolar canal or mental nerves**.
 * All 3rd molars, in-standing premolars, misplaced canines.
@@ -208,6 +210,7 @@ CHAPTERS = [
             {
                 "title": "2. Mechanical Principles",
                 "content": """*(TPD Reference, p728-729)*
+
 | Principle | What it is | Used with |
 | :--- | :--- | :--- |
 | **Expansion of the socket** | The tooth is the **dilating instrument**; crestal and principal PDL fibers separate and the socket widens | Forceps |
@@ -219,6 +222,7 @@ CHAPTERS = [
                 "content": """*(TPD Reference, p729)*
 ### I. Forceps Technique (Closed)
 Most commonly used; least trauma if used judiciously. **Not for** hypercementosed or deformed roots.
+
 1. Seat the beaks as far **apically** as possible, after reflecting the cervical gingiva, without compressing soft tissue.
 2. Place the beaks as **parallel** as possible to the long axis.
 3. Avoid **excessive force**: the process or the tooth may fracture.
@@ -288,6 +292,7 @@ Cutting the tooth apart: multirooted deciduous or permanent teeth with **diverge
             {
                 "title": "6. Extraction of Roots",
                 "content": """*(TPD Reference, p733)*
+
 | Situation | Method |
 | :--- | :--- |
 | Root not decayed | Forceps: bayonet or universal in the upper jaw; premolar type in the mandible |
@@ -517,6 +522,7 @@ Cutting the tooth apart: multirooted deciduous or permanent teeth with **diverge
             {
                 "title": "2. Operative Complications",
                 "content": """*(TPD Reference, p734)*
+
 | Group | Complications |
 | :--- | :--- |
 | **Tooth** | Fracture of the tooth; injuries to adjacent teeth; extraction of the wrong tooth; **damage to the permanent successor** |
@@ -535,6 +541,7 @@ Cutting the tooth apart: multirooted deciduous or permanent teeth with **diverge
             {
                 "title": "3. Control of Hemorrhage in Children",
                 "content": """*(TOP Reference, p481-482)*
+
 1. **All cases:** gauze held firmly between the jaws over the site for a **full half hour**. No mouthwash for **6 hours**; vigorous use before the clot forms may stimulate bleeding.
 2. **Mild bleeding:** hold **hot salt water** in the mouth until it cools to body temperature; refill and repeat until **1 pint** has been used.
 3. **Bleeding not controlled by pressure:** suspect the **alveolar vessels**. Pack the socket with (a) adrenaline on gauze, (b) thrombin on gauze, or (c) **gel foam dipped in thrombin**: needs no removal and prevents secondary hemorrhage.
@@ -544,6 +551,7 @@ Cutting the tooth apart: multirooted deciduous or permanent teeth with **diverge
             {
                 "title": "4. Immediate Care of the Socket",
                 "content": """*(TPD Reference, p734)*
+
 1. Inspect the socket; remove loose bone fragments; irrigate if necessary.
 2. Press the alveolar process together with **thumb and forefinger** to reduce distortion.
 3. **Suture** after multiple extractions, and if gingival flaps are loose enough to be approximated.

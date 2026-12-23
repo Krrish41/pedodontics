@@ -7,6 +7,7 @@ Flowcharts (TPD p773-775, p777), TOP Table 10.3 (p484) and TOP p488, p490, p496 
 from page images.
 
 Essay topics:
+
 1. Principles: Surgical Considerations, Flaps, Drainage, Biopsy and Sutures
 2. Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula
 3. Maxillary Frenectomy and Ankyloglossia
@@ -45,6 +46,7 @@ CHAPTERS = [
             {
                 "title": "2. Special Considerations in Children",
                 "content": """*(TPD Reference, p770)*
+
 | Consideration | What it is | Why it matters |
 | :--- | :--- | :--- |
 | **Preoperative evaluation** | Clinical and radiographic; intraoral films, and extraoral if the area extends beyond the dentoalveolar complex | Shows the full field |
@@ -86,6 +88,7 @@ Swelling and pain fall dramatically."""
             {
                 "title": "5. Biopsy",
                 "content": """*(TOP Reference, p483-484)*
+
 | | Incisional | Excisional |
 | :--- | :--- | :--- |
 | What | Part of the lesion | Whole small lesion in an **ellipse** of tissue |
@@ -102,6 +105,7 @@ Swelling and pain fall dramatically."""
             {
                 "title": "6. Suture Materials Used in Children (Table 10.3)",
                 "content": """*(TOP Reference, p484)*
+
 | Suture | Indications | Size | Needle | Absorption and remarks |
 | :--- | :--- | :--- | :--- | :--- |
 | **Surgical silk** | General closure of most oral soft tissues; where strength is required | 3/0, 4/0 | Cutting | Degraded by **two years**; braided, not as clean as new material |
@@ -197,6 +201,7 @@ Swelling and pain fall dramatically."""
             {
                 "title": "2. Lesions of the Newborn",
                 "content": """*(TPD Reference, p770)*
+
 | Lesion | Site | Origin |
 | :--- | :--- | :--- |
 | **Epstein's pearls** | Median palatal raphe; **75 to 80 percent** of newborns | Epithelial remnants trapped along the fusion of the palatal halves |
@@ -581,6 +586,7 @@ Lateral periodontal and residual cysts are rare in childhood.
             {
                 "title": "4. Traumatic Bone Cyst",
                 "content": """*(TOP Reference, p488-490)*
+
 * **Other names:** extravasation bone cyst; progressive hemorrhage bone cavity.
 * **Status:** most common **non-odontogenic** cyst in childhood.
 * **Etiology:** trauma.
@@ -591,11 +597,13 @@ Lateral periodontal and residual cysts are rare in childhood.
             {
                 "title": "5. Supernumerary Tooth",
                 "content": """*(TOP Reference, p490)*
+
 * One of the most common reasons for lack of eruption of **maxillary incisors**. The maxillary anterior region is the most common site.
 * **Early** removal, before the incisor's root is complete: it may erupt on its own. **Late:** eruption potential is lost and orthodontic traction may be needed.
 
 ### Localize First: Parallax or SLOB Rule
 Take an IOPA with the cone shifted slightly **distally**:
+
 * object moves the **same** way as the cone: **lingual**;
 * object moves the **opposite** way (mesially): **buccal**.
 
@@ -612,6 +620,7 @@ TOP also illustrates an **impacted primary central incisor** exposed after bone 
             {
                 "title": "6. Odontoma",
                 "content": """*(TOP Reference, p490-493)*
+
 * Most common of the odontogenic tumors; called **composite** because it contains a variety of tissues.
 * **Types:** compound and complex.
 * **Found:** on a routine radiograph; may obstruct eruption (a maxillary right central incisor in Fig. 10.13, p492).
@@ -761,6 +770,7 @@ Localized or widespread; necrosis with sequestration or pathological fracture.
             {
                 "title": "4. Chronic Osteomyelitis",
                 "content": """*(TOP Reference, p494)*
+
 * Usually **secondary** to acute osteomyelitis; **primary** when host resistance is good and virulence is low.
 * Less severe: dull boring pain; history of chronic discharge in the mouth or on the face.
 * **Sequestration** is common: necrotic bone separates from living bone.
@@ -892,6 +902,7 @@ TOP illustrates osteomyelitis of the mandible treated by curettage *(Fig. 10.14,
             {
                 "title": "4. Bevel and Retrofilling",
                 "content": """*(TOP Reference, p496)*
+
 | Point | What it is | Why it matters |
 | :--- | :--- | :--- |
 | **Bevel** | Cut with a fissure bur such as **#701**: flat, smooth, easily seen surface | Gives access to the apex for **retrograde filling** |
