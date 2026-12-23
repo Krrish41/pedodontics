@@ -6065,7 +6065,7 @@ def _svg_ch61_toxicity():
 
 
 def _svg_ch62_decision():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="EXTRACT, WAIT OR DO NOT EXTRACT (TPD p727-728; TOP p478-479)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="EXTRACT, WAIT OR DO NOT EXTRACT (TPD4 p791-792; TOP p478-479)")]
     cols = [("EXTRACT", "#34d399", ["Unrestorable caries", "Decay in the bifurcation", "Sinus opening", "Retained tooth deflecting", "the successor", "Mesiodens", "Before radiation therapy", "Abscess with cellulitis:", "at once, with antibiotics"]),
             ("WAIT OR CONSULT", "#fbbf24", ["Herpetic stomatitis", "Vincent's infection", "Acute childhood infection", "Blood dyscrasia", "Heart or kidney disease", "Diabetes: same diet", "After irradiation: 1 year", "After infarction: 6 months"]),
             ("ABSOLUTE: DO NOT PULL", "#f43f5e", ["Haemangioma", "Arteriovenous fistula"])]
@@ -6079,7 +6079,7 @@ def _svg_ch62_decision():
 
 
 def _svg_ch62_principles():
-    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="THREE MECHANICAL PRINCIPLES OF EXTRACTION (TPD p728-729)")]
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="THREE MECHANICAL PRINCIPLES OF EXTRACTION (TPD4 p793)")]
     for i, (t, c, a, b) in enumerate((("1. EXPANSION OF THE SOCKET", "#34d399", "Tooth dilates the socket", "Forceps"), ("2. LEVER AND FULCRUM", "#fbbf24", "Path of least resistance", "Alveolar crest is the fulcrum"), ("3. INSERTION OF A WEDGE", "#38bdf8", "Between root and bone", "Tooth rises; small root tips"))):
         x = 20 + i * 264
         m = x + 126
@@ -6120,7 +6120,7 @@ def _svg_ch62_primary():
 
 
 def _svg_ch62_postop():
-    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="BLEEDING LADDER AND POSTOPERATIVE TIME LINE (TOP p481-482; TPD p734)")]
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="BLEEDING LADDER AND POSTOPERATIVE TIME LINE (TOP p481-482; TPD4 p799)")]
     for i, (t, a, b, c) in enumerate((("1. PRESSURE", "Firm gauze between the jaws", "Full half hour", "#34d399"), ("2. HOT SALT WATER", "Hold until it cools, repeat", "Until 1 pint is used", "#fbbf24"), ("3. PACK THE SOCKET", "Adrenaline or thrombin gauze", "Gel foam in thrombin", "#f43f5e"))):
         x = 20 + i * 264
         p.append(_box(x, 88 - i * 14, 252, 112 + i * 14, c, [(t, "#ffffff", True), (a, "#e2e8f0", False), (b, "#e2e8f0", False)], 16.5))
@@ -13399,21 +13399,21 @@ FLASHCARDS = {
     ],
     "surg_ch62_indications_contraindications": [
         {"q": "Absolute contraindications?", "a": "Haemangioma and arteriovenous fistula (TOP p479)."},
-        {"q": "Wait after irradiation?", "a": "At least 1 year (TPD p728)."},
+        {"q": "Wait after irradiation?", "a": "At least 1 year (TPD4 p792)."},
         {"q": "Extract at once in which acute infection?", "a": "Dentoalveolar abscess with cellulitis (TOP p478)."}
     ],
     "surg_ch62_principles_techniques": [
-        {"q": "Three principles?", "a": "Socket expansion, lever and fulcrum, wedge (TPD p728-729)."},
-        {"q": "Operator for the lower right quadrant?", "a": "Behind the patient (TPD p729)."},
-        {"q": "Moon's probe?", "a": "Detaches the cervical gingiva (TPD p730)."}
+        {"q": "Three principles?", "a": "Socket expansion, lever and fulcrum, wedge (TPD4 p793)."},
+        {"q": "Operator for the lower right quadrant?", "a": "Behind the patient (TPD4 p794)."},
+        {"q": "Moon's probe?", "a": "Detaches the cervical gingiva (TPD4 p794)."}
     ],
     "surg_ch62_primary_teeth": [
-        {"q": "Most critical step?", "a": "Giving local anesthesia (TPD p733)."},
+        {"q": "Most critical step?", "a": "Giving local anesthesia (TPD4 p798)."},
         {"q": "Curette a granuloma?", "a": "No; radiograph at 6 to 8 months (TOP p481)."},
-        {"q": "Root tip near the bud?", "a": "Leave it (TPD p734)."}
+        {"q": "Root tip near the bud?", "a": "Leave it (TPD4 p798)."}
     ],
     "surg_ch62_complications_postop": [
-        {"q": "Gauze time?", "a": "Half an hour (TPD p734; TOP p481)."},
+        {"q": "Gauze time?", "a": "Half an hour (TPD4 p799; TOP p481)."},
         {"q": "Best socket pack?", "a": "Gel foam in thrombin; no removal needed (TOP p482)."},
         {"q": "No rinsing for?", "a": "24 hours (TOP p482)."}
     ],

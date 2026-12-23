@@ -1170,20 +1170,20 @@ CHAPTERS = [
                 "title": "53. Master Matrix: Pediatric Exodontia (Chapter 62)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Ideal extraction** | Painless, whole tooth or root, minimum trauma, uneventful healing | TPD p727; TOP p478 |
+| **Ideal extraction** | Painless, whole tooth or root, minimum trauma, uneventful healing | TPD4 p791; TOP p478 |
 | **Absolute contraindications** | Haemangioma, arteriovenous fistula; rubber band extraction | TOP p479 |
-| **Waiting times** | Irradiation 1 year; infarction 6 months | TPD p728 |
+| **Waiting times** | Irradiation 1 year; infarction 6 months | TPD4 p792 |
 | **Exception** | Abscess with cellulitis: extract at once with antibiotics | TOP p478 |
-| **Principles** | Socket expansion, lever and fulcrum, wedge | TPD p728-729 |
-| **Techniques** | Forceps, elevator, transalveolar, odontotomy | TPD p729 |
-| **Position** | Behind for the lower right; right side for the rest | TPD p729; TOP p481 |
-| **Chair** | 8 cm below the shoulder (upper); 16 cm below the elbow (lower) | TPD p729 |
+| **Principles** | Socket expansion, lever and fulcrum, wedge | TPD4 p793 |
+| **Techniques** | Forceps, elevator, transalveolar, odontotomy | TPD4 p793-794 |
+| **Position** | Behind for the lower right; right side for the rest | TPD4 p794; TOP p481 |
+| **Chair** | 8 cm below the shoulder (upper); 16 cm below the elbow (lower) | TPD4 p794 |
 | **Telling the child** | 8-10 years: 4-7 days ahead; younger: same day | TOP p479 |
 | **Primary roots** | Round, oval, curved palatal, flat elliptical | TOP p481 |
 | **Bud** | No deep beaks, no curette; replace and suture if removed | TOP p481 |
-| **Root tip** | Leave if close to the bud | TPD p734 |
+| **Root tip** | Leave if close to the bud | TPD4 p798 |
 | **Bleeding** | Gauze half hour; hot salt water to 1 pint; gel foam in thrombin | TOP p481-482 |
-| **After care** | 10 minutes in the chair; no rinsing 24 hours; no straw | TPD p734; TOP p482 |"""
+| **After care** | 10 minutes in the chair; no rinsing 24 hours; no straw | TPD4 p799; TOP p482 |"""
             },
             {
                 "title": "54. Master Matrix: Pediatric Minor Oral Surgery (Chapter 64)",

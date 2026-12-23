@@ -56888,13 +56888,13 @@ Draw a **rising ladder** with plasma level from 0 to 24 mcg/mL on the side and t
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Ideal extraction: painless removal of the whole tooth or root with minimum trauma, so that the wound heals uneventfully with no postoperative problem (TPD Reference, p727; TOP Reference, p478).
+- Ideal extraction: painless removal of the whole tooth or root with minimum trauma, so that the wound heals uneventfully with no postoperative problem (TPD4 Reference, p791; TOP Reference, p478).
 - In children the main reasons are unrestorable caries, over-retained primary teeth that deflect successors, sinus openings and poor periapical prognosis (TOP Reference, p478).
 - Two absolute contraindications: haemangioma and arteriovenous fistula; rubber band extraction can be done instead (TOP Reference, p479).
 - Acute stomatitis, Vincent's infection and herpetic stomatitis are cleared first; acute dentoalveolar abscess with cellulitis is the exception and needs immediate extraction (TOP Reference, p478).
-- Wait at least 1 year after irradiation and 6 months after myocardial infarction (TPD Reference, p728).
-- Extract before radiation therapy, not after it (TPD Reference, p727; TOP Reference, p478).
-- General anesthesia: nothing by mouth for at least 6 hours (TPD Reference, p728).
+- Wait at least 1 year after irradiation and 6 months after myocardial infarction (TPD4 Reference, p792).
+- Extract before radiation therapy, not after it (TPD4 Reference, p792; TOP Reference, p478).
+- General anesthesia: nothing by mouth for at least 6 hours (TPD4 Reference, p792).
 
 > [!TIP]
 > **Clinical Pearl:** Most contraindications only mean 'not yet' or 'not without the physician'. The two that mean 'do not pull this tooth' are vascular: haemangioma and arteriovenous fistula. Suspect them before every extraction, because the bleeding cannot be controlled at the chairside.
@@ -56908,16 +56908,16 @@ Draw a **rising ladder** with plasma level from 0 to 24 mcg/mL on the side and t
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What are the indications and contraindications for tooth extraction? (questionnaire item 1, *TPD Reference, p735*; self-assessment item 3, *TOP Reference, p482*). Add preoperative preparation.
+* **Long Essay (15 Marks):** What are the indications and contraindications for tooth extraction? (questionnaire item 1, *TPD4 Reference, p800*; self-assessment item 3, *TOP Reference, p482*). Add preoperative preparation.
 * **Short Notes (5 Marks each):** (a) Contraindications of extraction in children; (b) Pre-extraction radiograph; (c) What are the pediatric considerations in oral surgery? (*TOP p482*).
 * **Brief Answers (2 Marks each):** (1) Define ideal extraction; (2) Two absolute contraindications; (3) Rubber band extraction; (4) Waiting time after irradiation; (5) Diet advice for a diabetic child.
 
 ### Formal Verbatim Definitions
-> **Ideal tooth extraction (TPD):** "The ideal tooth extraction is the procedure of painless removal of whole tooth, or root with minimum trauma to soft tissue and hard tissue so that the wound heals uneventfully and with no postoperative problem." *(TPD Reference, p727)*
+> **Ideal tooth extraction (TPD4):** "The ideal tooth extraction is the procedure of painless removal of whole tooth, or root with minimum trauma to soft tissue and hard tissue so that the wound heals uneventfully and with no postoperative problem." *(TPD4 Reference, p791)*
 
 > **Ideal extraction (TOP):** "An ideal extraction is the painless removal of the whole tooth or root or the remaining portion of the tooth with minimal trauma to the investing tissues, so that the wound heals uneventfully and no future problems are created." *(TOP Reference, p478)*
 
-* TPD warns that dentists often treat extraction as minor and, without proper training, attempt difficult cases. Evaluate the care involved, the anesthesia and a good radiograph first *(TPD p727)*.
+* TPD4 warns that dentists often treat extraction as minor and, without proper training, attempt difficult cases. Evaluate the care involved, the anesthesia and a good radiograph first *(TPD4 p791)*.
 
 
 #### 2. Indications
@@ -56931,7 +56931,7 @@ Draw a **rising ladder** with plasma level from 0 to 24 mcg/mL on the side and t
 6. Root fractured by trauma, with later infection.
 7. Rudimentary supernumerary teeth or **mesiodens** preventing eruption or causing malalignment.
 
-### General List, Primary and Permanent Teeth *(TPD Reference, p727)*
+### General List, Primary and Permanent Teeth *(TPD4 Reference, p791-792)*
 | Group | Indications |
 | :--- | :--- |
 | **Disease of the tooth** | Advanced caries and its sequelae; pulpal lesions (pulpitis, pink spot, pulp polyp); teeth affected by crown (as printed), abrasion, attrition or hypoplasia |
@@ -56943,26 +56943,26 @@ Draw a **rising ladder** with plasma level from 0 to 24 mcg/mL on the side and t
 
 #### 3. Contraindications
 
-TPD: there are **few absolute contraindications**. It is often best to treat the infection first and extract when the acute symptoms subside; analgesics and antibiotics keep the patient comfortable *(TPD p727-728)*.
+TPD4: there are **few absolute contraindications**. It is sometimes best to treat the infection first and extract when the acute symptoms subside; analgesics and antibiotics keep the patient comfortable *(TPD4 p792)*.
 
 ### Local
 | Condition | What to do | Source |
 | :--- | :--- | :--- |
-| Necrotising ulcerative gingivitis (Vincent's), herpetic gingivostomatitis, stomatitis | Eliminate first: virulent or numerous organisms can cause **bacteremia** | TPD p728; TOP p478 |
+| Necrotising ulcerative gingivitis (Vincent's), herpetic gingivostomatitis, stomatitis | Eliminate first: virulent or numerous organisms can cause **bacteremia** | TPD4 p792; TOP p478 |
 | **Acute dentoalveolar abscess with cellulitis** | **Exception: immediate extraction**, with antibiotics before and after | TOP p478 |
-| Pericoronitis | Delay if difficult surgery with bone removal is expected | TPD p728 |
-| Previously irradiated area | Allow **at least 1 year** for circulation to recover | TPD p728 |
+| Pericoronitis | Delay if difficult surgery with bone removal is expected | TPD4 p792 |
+| Previously irradiated area | Allow **at least 1 year** for circulation to recover | TPD4 p792 |
 | Malignancy | Trauma speeds growth and spread of the tumor | TOP p478 |
 
 ### Systemic
 | Condition | What to do | Source |
 | :--- | :--- | :--- |
 | Acute systemic infections of childhood | Delay: lowered resistance | TOP p479 |
-| Blood dyscrasias, untreated coagulopathies | Infection and hemorrhage risk; consult a hematologist | TOP p479; TPD p728 |
+| Blood dyscrasias, untreated coagulopathies | Infection and hemorrhage risk; consult a hematologist | TOP p479; TPD4 p792 |
 | Rheumatic heart disease, congenital heart disease, kidney disease | Antibiotic coverage; consult the physician | TOP p479 |
-| Diabetes mellitus | Consult first; the child keeps the **same diet in quality and quantity** after extraction | TOP p479 (TPD: uncontrolled diabetes, p728) |
-| Adrenal insufficiency; general debilitation | Relative contraindication | TPD p728 |
-| Myocardial infarction | Wait **6 months** | TPD p728 |
+| Diabetes mellitus | Consult first; the child keeps the **same diet in quality and quantity** after extraction | TOP p479 (TPD4: uncontrolled diabetes, p792) |
+| Adrenal insufficiency; general debilitation | Relative contraindication | TPD4 p792 |
+| Myocardial infarction | Wait **6 months** | TPD4 p792 |
 
 ### Absolute Contraindications *(TOP Reference, p479)*
 1. **Haemangioma**
@@ -56970,21 +56970,21 @@ TPD: there are **few absolute contraindications**. It is often best to treat the
 
 **Rubber band extraction** can be done in these cases: a rubber band is tied around the tooth and the tooth slowly extrudes out of the socket.
 
-[NOTE] **Tumors, two statements to keep apart.** TPD lists teeth involved in tumors or cysts as an *indication* (p727); TOP lists malignancy as a *contraindication* (p478). Both agree that teeth are extracted *before* the jaw is irradiated.
+[NOTE] **Tumors, two statements to keep apart.** TPD4 lists teeth involved in tumors or cysts as an *indication* (p792); TOP lists malignancy as a *contraindication* (p478). Both agree that teeth are extracted *before* the jaw is irradiated.
 
 
 #### 4. Preoperative Assessment, Radiographs and Anesthesia
 
-### Assessment *(TPD Reference, p728)*
+### Assessment *(TPD4 Reference, p792)*
 1. History of general disease, nervousness or difficult extractions: this governs anesthesia and procedure.
 2. Observe cleanliness and oral hygiene; scale **at least one week** before surgery in neglected mouths.
 3. A sick or fatigued patient rests first; a highly apprehensive patient receives sedation.
 4. For general anesthesia: omit the previous meal; nothing by mouth for **at least 6 hours**.
 5. Antiseptic mouth rinse if the gingiva is inflamed or infected.
 6. Remove removable prostheses.
-7. Prophylactic antibiotics are recommended in all medically compromised patients (as stated by TPD).
+7. Prophylactic antibiotics are recommended in all medically compromised patients (as stated by TPD4).
 
-### Pre-extraction Radiograph *(TPD Reference, p728)*
+### Pre-extraction Radiograph *(TPD4 Reference, p792)*
 **Purpose:** to show the whole root structure and the alveolar bone investing the tooth. **Views:** IOPA, lateral oblique, OPG.
 
 **Main indications:**
@@ -57000,10 +57000,10 @@ TPD: there are **few absolute contraindications**. It is often best to treat the
 | :--- | :--- |
 | Cleidocranial dysostosis | Pseudo-anodontia |
 | Osteitis deformans | Hypercementosed roots |
-| Therapeutic irradiation | Poor bone healing (reason added; TPD gives only the name) |
-| Osteopetrosis | Dense bone (reason added; TPD gives only the name) |
+| Therapeutic irradiation | Poor bone healing (reason added; TPD4 gives only the name) |
+| Osteopetrosis | Dense bone (reason added; TPD4 gives only the name) |
 
-### Choice of Anesthesia *(TPD Reference, p728)*
+### Choice of Anesthesia *(TPD4 Reference, p792)*
 * Most extractions can be done under **local anesthesia alone**; sedation can be added for nervousness.
 * In young children **general anesthesia** may be indicated to facilitate management.
 * Observe in a recovery area until fit to go home unaided or accompanied by an adult; no driving.
@@ -57012,7 +57012,7 @@ TPD: there are **few absolute contraindications**. It is often best to treat the
 #### 5. High-Yield Viva Pearls & Rapid Review
 
 * **Two absolute contraindications:** haemangioma, arteriovenous fistula *(TOP p479)*.
-* **1 year** after irradiation; **6 months** after infarction *(TPD p728)*.
+* **1 year** after irradiation; **6 months** after infarction *(TPD4 p792)*.
 * **Catch question:** acute infection means wait. When not? Acute dentoalveolar abscess with cellulitis: extract immediately under antibiotics *(TOP p478)*.
 * **Catch question:** why must a diabetic child eat the same diet afterwards? Because the diet should stay the same in quality and quantity after the extraction; plan with the physician *(TOP p479)*.
 * **Catch question:** which root resorption fault deflects lower incisors? Improper resorption of the primary root *(TOP p478)*.
@@ -57025,9 +57025,9 @@ Draw a **three-column decision chart**: extract now, wait or consult, and never 
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Contraindications: TPD Reference versus TOP Reference
+##### Contraindications: TPD4 Reference versus TOP Reference
 
-| Point | TPD Reference (p727-728) | TOP Reference (p478-479) |
+| Point | TPD4 Reference (p792) | TOP Reference (p478-479) |
 | --- | --- | --- |
 | Absolute | Few; none named | Haemangioma, arteriovenous fistula |
 | Acute infection | Treat first, extract when acute symptoms subside | Same, except abscess with cellulitis: extract at once |
@@ -57041,20 +57041,20 @@ Draw a **three-column decision chart**: extract now, wait or consult, and never 
 
 
 ### High-Yield Viva Voce Pearls
-- Define ideal extraction. (Answer: Painless removal of the whole tooth or root with minimum trauma to soft and hard tissue so that the wound heals uneventfully with no postoperative problem [TPD p727].)
+- Define ideal extraction. (Answer: Painless removal of the whole tooth or root with minimum trauma to soft and hard tissue so that the wound heals uneventfully with no postoperative problem [TPD4 p791].)
 - Name the two absolute contraindications. (Answer: Haemangioma and arteriovenous fistula [TOP p479].)
 - What can be done in those cases? (Answer: Rubber band extraction [TOP p479].)
 - Which acute infection needs immediate extraction? (Answer: Acute dentoalveolar abscess with cellulitis [TOP p478].)
 - Why avoid extraction in herpetic stomatitis? (Answer: Risk of bacteremia when organisms are virulent or numerous [TOP p478].)
-- How long do you wait after irradiation? (Answer: At least 1 year [TPD p728].)
-- How long after myocardial infarction? (Answer: 6 months [TPD p728].)
+- How long do you wait after irradiation? (Answer: At least 1 year [TPD4 p792].)
+- How long after myocardial infarction? (Answer: 6 months [TPD4 p792].)
 - Why is malignancy a contraindication? (Answer: Trauma enhances growth and spread of the tumor [TOP p478].)
 - Give three signs that a primary tooth is unrestorable or hopeless. (Answer: Decay into the bifurcation, sinus opening, periapical pathosis with poor prognosis [TOP p478].)
 - Which primary teeth commonly deflect their successors? (Answer: Lower anteriors [TOP p478].)
-- Name three views used before extraction. (Answer: IOPA, lateral oblique, OPG [TPD p728].)
-- Why take a radiograph in osteitis deformans? (Answer: Roots are hypercementosed [TPD p728].)
-- How long is a child kept fasting before general anesthesia? (Answer: At least 6 hours [TPD p728].)
-- When should scaling be done? (Answer: At least one week before surgery [TPD p728].)
+- Name three views used before extraction. (Answer: IOPA, lateral oblique, OPG [TPD4 p792].)
+- Why take a radiograph in osteitis deformans? (Answer: Roots are hypercementosed [TPD4 p792].)
+- How long is a child kept fasting before general anesthesia? (Answer: At least 6 hours [TPD4 p792].)
+- When should scaling be done? (Answer: At least one week before surgery [TPD4 p792].)
 - What cover does a child with congenital heart disease need? (Answer: Proper antibiotic coverage and physician consultation [TOP p479].)
 
 
@@ -57065,13 +57065,13 @@ Draw a **three-column decision chart**: extract now, wait or consult, and never 
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
 
 ### High-Yield Key Points
-- Three mechanical principles: expansion of the socket, lever and fulcrum, insertion of a wedge (TPD Reference, p728-729).
-- Four techniques: forceps (closed), elevator, transalveolar (open) and odontotomy (TPD Reference, p729).
-- The operator stands on the right hand side, except for the right mandibular quadrant, where the operator stands behind (TPD Reference, p729; TOP Reference, p481).
-- Chair height: maxillary site 8 cm below the operator's shoulder; mandibular 16 cm below the elbow (TPD Reference, p729).
-- Moon's probe detaches the cervical gingiva before the forceps are applied (TPD Reference, p730).
-- Upper central incisors can be rotated; the upper first molar is removed without rotation (TPD Reference, p729-730).
-- Mandibular molar roots: elevator between them with the interradicular septum as the fulcrum (TPD Reference, p733).
+- Three mechanical principles: expansion of the socket, lever and fulcrum, insertion of a wedge (TPD4 Reference, p793).
+- Four techniques: forceps (closed), elevator, transalveolar (open) and odontotomy (TPD4 Reference, p793).
+- The operator stands on the right hand side, except for the right mandibular quadrant, where the operator stands behind (TPD4 Reference, p794; TOP Reference, p481).
+- Chair height: maxillary site 8 cm below the operator's shoulder; mandibular 16 cm below the elbow (TPD4 Reference, p794).
+- Moon's probe detaches the cervical gingiva before the forceps are applied (TPD4 Reference, p794).
+- Upper central incisors can be rotated; the upper first molar is removed without rotation (TPD4 Reference, p794-796).
+- Mandibular molar roots: elevator between them with the interradicular septum as the fulcrum (TPD4 Reference, p796).
 
 > [!TIP]
 > **Clinical Pearl:** Root shape decides movement. One conical root can be rotated; roots that are flat, multiple or divergent are rocked. If a tooth resists sensible force, stop and take a radiograph rather than squeeze harder.
@@ -57085,14 +57085,14 @@ Draw a **three-column decision chart**: extract now, wait or consult, and never 
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe the techniques of extraction (questionnaire item 2, *TPD Reference, p735*). Add principles and positions.
+* **Long Essay (15 Marks):** Describe the techniques of extraction (questionnaire item 2, *TPD4 Reference, p800*). Add principles and positions.
 * **Short Notes (5 Marks each):** (a) Explain the principles of extraction (item 3; *TOP p482* item 2); (b) What are the operating positions for extracting different teeth? (item 4); (c) Extraction of roots.
 * **Brief Answers (2 Marks each):** (1) Odontotomy; (2) Moon's probe; (3) Elevator as a wedge; (4) Chair height for maxillary teeth; (5) Open beak technique.
 
 
 #### 2. Mechanical Principles
 
-*(TPD Reference, p728-729)*
+*(TPD4 Reference, p793)*
 
 | Principle | What it is | Used with |
 | :--- | :--- | :--- |
@@ -57103,7 +57103,7 @@ Draw a **three-column decision chart**: extract now, wait or consult, and never 
 
 #### 3. Exodontia Techniques
 
-*(TPD Reference, p729)*
+*(TPD4 Reference, p793-794)*
 ### I. Forceps Technique (Closed)
 Most commonly used; least trauma if used judiciously. **Not for** hypercementosed or deformed roots.
 
@@ -57120,7 +57120,7 @@ In multiple extractions reflect the marginal gingiva and smooth sharp prominence
 | How | Alveolar crest is the fulcrum | Displacement |
 | Then | Remove compressed bone with a file or rongeur: less pain and infection | If the tip does not dislodge easily, use the open view method |
 
-Avoid traumatizing the gingiva and loosening adjacent teeth.
+Avoid traumatizing the gingiva and loosening adjacent teeth. **Elevators shown (Figs 62.3A to D, p794):** straight, Cryer, Miller and periosteal.
 
 ### III. Transalveolar Method (Open View Technique)
 For roots inaccessible to forceps or elevator, roots that cannot be luxated with simple forces, or roots covered by bone. **Far less traumatic** than prolonged forceps or elevator attempts.
@@ -57138,9 +57138,9 @@ Cutting the tooth apart: multirooted deciduous or permanent teeth with **diverge
 | Mandibular left and anterior | Right hand side | About **16 cm below the elbow** |
 | **Mandibular right quadrant** | **Behind** the patient | Adjusted for a clear view |
 
-*(TPD Reference, p729)* TOP uses the same quadrant rule (in front and to the side; right mandible: in back and to the side) but advises a **sitting** position for four-handed dentistry *(TOP Reference, p479, p481)*. Good illumination is essential *(TPD p729)*.
+*(TPD4 Reference, p794)* TOP uses the same quadrant rule (in front and to the side; right mandible: in back and to the side) but advises a **sitting** position for four-handed dentistry *(TOP Reference, p479, p481)*. Good illumination is essential *(TPD4 p794)*.
 
-### Technique (Flow Chart 62.1) *(TPD Reference, p730)*
+### Technique (Flow Chart) *(TPD4 Reference, p794)*
 1. Administer local anesthesia.
 2. Detach the gingiva at the cervical region with **Moon's probe**.
 3. Insert the beaks under the gingiva as far as possible on the outer and inner aspects.
@@ -57153,7 +57153,7 @@ Cutting the tooth apart: multirooted deciduous or permanent teeth with **diverge
 
 #### 5. Individual Permanent Teeth
 
-### Maxillary Teeth *(TPD Reference, p729-731)*
+### Maxillary Teeth *(TPD4 Reference, p794-796)*
 | Tooth | Root | Forceps and movement |
 | :--- | :--- | :--- |
 | **Central incisor** | Conical, rarely curved | Straight wide beaked; **rotate** one way then the other, slight traction |
@@ -57165,9 +57165,9 @@ Cutting the tooth apart: multirooted deciduous or permanent teeth with **diverge
 | **2nd molar** | Similar | Same; moderate torsion permissible |
 | **3rd molar** | Crown more posterior than roots | Same forceps. Buccally inclined: easy. Distally inclined: may fracture |
 
-**Semi-erupted upper 3rd molar:** no forceps unless both buccal and lingual surfaces are visible. Upward pressure may push it into the **maxillary antrum** *(TPD p730-731)*.
+**Semi-erupted upper 3rd molar:** no forceps unless both buccal and lingual surfaces are visible. Upward pressure may push it into the **maxillary antrum** *(TPD4 p796)*.
 
-### Mandibular Teeth *(TPD Reference, p731-732)*
+### Mandibular Teeth *(TPD4 Reference, p796)*
 | Tooth | Root | Forceps and movement |
 | :--- | :--- | :--- |
 | **Incisors** | Fine, flattened sides; thin alveolar process | Fine bladed (lower universal); rock **labially** |
@@ -57178,7 +57178,7 @@ Cutting the tooth apart: multirooted deciduous or permanent teeth with **diverge
 
 #### 6. Extraction of Roots
 
-*(TPD Reference, p733)*
+*(TPD4 Reference, p796)*
 
 | Situation | Method |
 | :--- | :--- |
@@ -57192,11 +57192,12 @@ Cutting the tooth apart: multirooted deciduous or permanent teeth with **diverge
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **8 cm** below the shoulder, **16 cm** below the elbow *(TPD p729)*.
-* **Behind the patient** only for the right lower quadrant *(TPD p729)*.
-* **Print points:** TPD prints beaks "sealed" (read seated), "hypercementoid", "gradual fraction" (read traction), "carefully socked" (read rocked) and "tulcorum" (read fulcrum) *(TPD p729-733)*.
-* **Catch question:** what is the fulcrum when a lower molar root is elevated? The interradicular septum *(TPD p733)*.
-* **Catch question:** is the open method more traumatic? No, it is far less traumatic than prolonged blind attempts *(TPD p729)*.
+* **8 cm** below the shoulder, **16 cm** below the elbow *(TPD4 p794)*.
+* **Behind the patient** only for the right lower quadrant *(TPD4 p794)*.
+* **Print points:** TPD4 prints beaks "sealed" (read seated), "hypercementoid", "gradual fraction" (read traction), "carefully socked" (read rocked) and "tulcorum" (read fulcrum). It also prints "three time mechanical principles" and "periodontal ligament (PDL) injection" where only the ligament is meant *(TPD4 p793-796)*.
+* **Open or closed?** The TPD4 list labels the elevator technique "Open method" (p793), yet its text sends a tip that will not dislodge to an "open view method" (p794). Quote the list as printed, and keep "open view" for the transalveolar method.
+* **Catch question:** what is the fulcrum when a lower molar root is elevated? The interradicular septum *(TPD4 p796)*.
+* **Catch question:** is the open method more traumatic? No, it is far less traumatic than prolonged blind attempts *(TPD4 p794)*.
 
 
 #### 8. Must-Draw Diagram: Three Principles
@@ -57206,7 +57207,7 @@ Draw three sockets side by side: **expansion** with forceps, **lever and fulcrum
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Closed versus Open Extraction (TPD p729)
+##### Closed versus Open Extraction (TPD4 p793-794)
 
 | Feature | Closed (forceps, elevator) | Open (transalveolar) |
 | --- | --- | --- |
@@ -57221,21 +57222,21 @@ Draw three sockets side by side: **expansion** with forceps, **lever and fulcrum
 
 
 ### High-Yield Viva Voce Pearls
-- Name the three mechanical principles of extraction. (Answer: Expansion of the socket, lever and fulcrum, insertion of a wedge [TPD p728-729].)
-- Which instrument dilates the socket? (Answer: The tooth itself, held in the forceps [TPD p728].)
-- Name four exodontia techniques. (Answer: Forceps, elevator, transalveolar, odontotomy [TPD p729].)
-- What is odontotomy? (Answer: Cutting a tooth apart to simplify its removal, as in divergent roots with a decayed crown [TPD p729].)
-- What is Moon's probe used for? (Answer: Detaching the cervical gingiva before extraction [TPD p730].)
-- Where do you stand for a lower right molar? (Answer: Behind the patient [TPD p729].)
-- What is the chair height for upper teeth? (Answer: Site about 8 cm below the operator's shoulder [TPD p729].)
-- And for lower teeth? (Answer: About 16 cm below the elbow [TPD p729].)
-- Which upper tooth can be rotated safely? (Answer: Central incisor, conical root [TPD p729].)
-- Why is the upper canine difficult? (Answer: Long root with frequent apical curvature; the labial plate often fractures [TPD p730].)
-- Why does the upper first premolar fracture? (Answer: Two fine, curved, divergent roots [TPD p730].)
-- What is the longest root of the upper first molar? (Answer: Palatal [TPD p730].)
-- What risk comes with upward pressure on an upper third molar? (Answer: Displacement into the maxillary antrum [TPD p731].)
-- What is the open beak technique? (Answer: Grasping alveolar bone instead of the root, then removing the crushed bone [TPD p733].)
-- How are fused mandibular molar roots removed? (Answer: Separate with a bur, then elevate each using the interradicular septum [TPD p733].)
+- Name the three mechanical principles of extraction. (Answer: Expansion of the socket, lever and fulcrum, insertion of a wedge [TPD4 p793].)
+- Which instrument dilates the socket? (Answer: The tooth itself, held in the forceps [TPD4 p793].)
+- Name four exodontia techniques. (Answer: Forceps, elevator, transalveolar, odontotomy [TPD4 p793].)
+- What is odontotomy? (Answer: Cutting a tooth apart to simplify its removal, as in divergent roots with a decayed crown [TPD4 p794].)
+- What is Moon's probe used for? (Answer: Detaching the cervical gingiva before extraction [TPD4 p794].)
+- Where do you stand for a lower right molar? (Answer: Behind the patient [TPD4 p794].)
+- What is the chair height for upper teeth? (Answer: Site about 8 cm below the operator's shoulder [TPD4 p794].)
+- And for lower teeth? (Answer: About 16 cm below the elbow [TPD4 p794].)
+- Which upper tooth can be rotated safely? (Answer: Central incisor, conical root [TPD4 p794].)
+- Why is the upper canine difficult? (Answer: Long root with frequent apical curvature; the labial plate often fractures [TPD4 p796].)
+- Why does the upper first premolar fracture? (Answer: Two fine, curved, divergent roots [TPD4 p796].)
+- What is the longest root of the upper first molar? (Answer: Palatal [TPD4 p796].)
+- What risk comes with upward pressure on an upper third molar? (Answer: Displacement into the maxillary antrum [TPD4 p796].)
+- What is the open beak technique? (Answer: Grasping alveolar bone instead of the root, then removing the crushed bone [TPD4 p796].)
+- How are fused mandibular molar roots removed? (Answer: Separate with a bur, then elevate each using the interradicular septum [TPD4 p796].)
 
 
 ---
@@ -57245,13 +57246,13 @@ Draw three sockets side by side: **expansion** with forceps, **lever and fulcrum
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
 
 ### High-Yield Key Points
-- The main consideration is to avoid injury to the developing permanent dentition (TPD Reference, p733).
-- The most critical step is giving local anesthesia; a child who allows it will cooperate for the extraction (TPD Reference, p733).
+- The main consideration is to avoid injury to the developing permanent dentition (TPD4 Reference, p798).
+- The most critical step is giving local anesthesia; a child who allows it will cooperate for the extraction (TPD4 Reference, p798).
 - Tell an 8 to 10 year old four to seven days ahead; tell a younger child on the day (Baldwin 1966; TOP Reference, p479).
 - Primary molars: slight lingual force, then a sustained buccal force (TOP Reference, p481).
 - Primary maxillary anteriors have round roots: apical, slight lingual, unscrewing motion, labial delivery (TOP Reference, p481).
 - Do not place beaks high on the roots and do not curette periapical granulomas: the tooth bud lies there (TOP Reference, p481).
-- A root tip close to the tooth bud is left to resorb or to appear with the erupting tooth (TPD Reference, p734).
+- A root tip close to the tooth bud is left to resorb or to appear with the erupting tooth (TPD4 Reference, p798).
 
 > [!TIP]
 > **Clinical Pearl:** The successor's crown sits between the roots of a primary molar. That one fact explains fine beaks placed on the root and not deep, no curette, no blind digging for a root tip, and checking every extracted root for a clean end.
@@ -57265,7 +57266,7 @@ Draw three sockets side by side: **expansion** with forceps, **lever and fulcrum
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Write a note on extraction of deciduous teeth (questionnaire item 5, *TPD Reference, p735*). Add preparation of child and parent, forces and precautions.
+* **Long Essay (15 Marks):** Write a note on extraction of deciduous teeth (questionnaire item 5, *TPD4 Reference, p800*). Add preparation of child and parent, forces and precautions.
 * **Short Notes (5 Marks each):** (a) Preoperative preparation of the parent and the child; (b) Forces used in primary teeth; (c) Management of a fractured primary root; (d) Behavior shaping before extraction.
 * **Brief Answers (2 Marks each):** (1) Why no curettage? (2) Fractured versus resorbed root end; (3) When to tell the child; (4) Euphemisms for the needle; (5) What if the tooth bud comes out?
 
@@ -57292,7 +57293,7 @@ Draw three sockets side by side: **expansion** with forceps, **lever and fulcrum
 
 #### 3. Behavior Shaping before Anesthesia
 
-TPD: pulse rate and blood pressure rise during the injection, so most anxiety is generated in this phase *(TPD Reference, p733)*.
+TPD4: pulse rate and blood pressure rise during the injection, so most anxiety is generated in this phase *(TPD4 Reference, p798)*.
 
 | Method | How |
 | :--- | :--- |
@@ -57304,15 +57305,17 @@ TPD: pulse rate and blood pressure rise during the injection, so most anxiety is
 | **Modeling** | A close friend or sibling performs the desired behavior |
 | **Physical restraints** | **Last and least preferred**; highly uncooperative or special children |
 
-*(TPD Reference, p733-734)*
+**Most important in children, by the Points to Remember:** tell-show-feel-do, audiovisual distraction and modeling *(p799)*.
+
+*(TPD4 Reference, p798)*
 
 
 #### 4. Technique and Forces
 
 ### General Rules
-* Examine thoroughly; use **pediatric instruments**, because crown and root form differ from adult teeth *(TPD p733)*.
-* Blades must be fine enough to pass down the **periodontal membrane** and be applied to the roots *(TPD p734)*.
-* TPD general movement: firm **lingual** movement makes the tooth rise; deliver by moving **buccally** and rotating forwards *(TPD p734)*.
+* Examine thoroughly; use **pediatric instruments**, because crown and root form differ from adult teeth *(TPD4 p798)*.
+* Blades must be fine enough to pass down the **periodontal membrane** and be applied to the roots *(TPD4 p798)*.
+* TPD4 general movement: firm **lingual** movement makes the tooth rise; deliver by moving **buccally** and rotating forwards *(TPD4 p798)*.
 
 ### Forces by Tooth *(TOP Reference, p481; Fig. 10.6, p480)*
 | Tooth | Root section | Sequence |
@@ -57334,12 +57337,12 @@ TPD: pulse rate and blood pressure rise during the injection, so most anxiety is
 | Beaks high on the primary roots | Avoid: the partially formed permanent tooth may come out with the primary tooth | TOP p481 |
 | **Bud removed by accident** | Free bud and surrounding bone in **one piece** from the primary roots, **replace** in the alveolus, **suture** the soft tissue over it | TOP p481 |
 | Periapical granuloma | **No curette.** Radiograph at **6 to 8 months** to see whether bone or a cyst has replaced it; a cyst is infrequent | TOP p481 |
-| Root fragment, superficial and away from the bud | Remove by re-instrumentation | TPD p734 |
-| Root fragment **close to the bud** | **Leave it**: it may resorb or appear with the erupting tooth | TPD p734 |
+| Root fragment, superficial and away from the bud | Remove by re-instrumentation | TPD4 p798 |
+| Root fragment **close to the bud** | **Leave it**: it may resorb or appear with the erupting tooth | TPD4 p798 |
 
-**First step with any fragment:** visualize it radiographically before retrieval *(TPD p734)*.
+**First step with any fragment:** visualize it radiographically before retrieval *(TPD4 p798)*.
 
-### Is the Extracted Root Complete? *(TPD Reference, p734)*
+### Is the Extracted Root Complete? *(TPD4 Reference, p798)*
 | Fractured root | Resorbed root |
 | :--- | :--- |
 | Flat, shiny surface | Irregular |
@@ -57348,7 +57351,7 @@ TPD: pulse rate and blood pressure rise during the injection, so most anxiety is
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Critical step:** the local anesthetic, not the forceps *(TPD p733)*.
+* **Critical step:** the local anesthetic, not the forceps *(TPD4 p798)*.
 * **Four to seven days** for ages 8 to 10; same day for younger children *(TOP p479)*.
 * **Catch question:** why check the eyes and not the answer? The child's response may not be reliable *(TOP p479)*.
 * **Catch question:** you see a premolar bud between the roots of the extracted molar. What now? Replace it with its bone and suture *(TOP p481)*.
@@ -57367,9 +57370,9 @@ Draw the **four root sections** with their force arrows, and a **primary molar w
 | Feature | Primary molar | Permanent molar |
 | --- | --- | --- |
 | Main worry | Successor tooth bud | Sinus, nerve, plate fracture |
-| Instrument | Small pediatric forceps, fine blades (TPD p733-734) | Full molar forceps (TPD p732) |
-| Beak depth | Not high up on the roots (TOP p481) | As far apically as possible (TPD p729) |
-| Root tip | Leave if close to the bud (TPD p734) | Elevator or open view (TPD p733) |
+| Instrument | Small pediatric forceps, fine blades (TPD4 p798) | Full molar forceps (TPD4 p796) |
+| Beak depth | Not high up on the roots (TOP p481) | As far apically as possible (TPD4 p793) |
+| Root tip | Leave if close to the bud (TPD4 p798) | Elevator or open view (TPD4 p796) |
 | Curettage of a granuloma | Contraindicated (TOP p481) | Not restricted by a bud |
 
 
@@ -57378,21 +57381,21 @@ Draw the **four root sections** with their force arrows, and a **primary molar w
 
 
 ### High-Yield Viva Voce Pearls
-- What is the main consideration when removing a primary tooth? (Answer: Avoiding injury to the developing permanent dentition [TPD p733].)
-- What is the most critical step? (Answer: Administration of local anesthesia [TPD p733].)
+- What is the main consideration when removing a primary tooth? (Answer: Avoiding injury to the developing permanent dentition [TPD4 p798].)
+- What is the most critical step? (Answer: Administration of local anesthesia [TPD4 p798].)
 - When do you tell an 8 to 10 year old about an extraction? (Answer: Four to seven days in advance [TOP p479].)
 - And a younger child? (Answer: On the day of the appointment [TOP p479].)
 - How do you explain pressure to a child? (Answer: By pushing on the shoulder [TOP p479].)
 - How do you confirm anesthesia in a child? (Answer: Elevator in the gingival crevice while watching the eye reaction [TOP p479].)
-- Which behavior method is the last choice? (Answer: Physical restraint [TPD p734].)
+- Which behavior method is the last choice? (Answer: Physical restraint [TPD4 p798].)
 - What is the root section of upper primary incisors, and the movement? (Answer: Round; unscrewing motion then labial force [TOP p481].)
 - Root section of lower primary incisors? (Answer: Oval [TOP p481].)
 - Which root dictates the direction in an upper primary molar? (Answer: The curved palatal root [TOP p481].)
 - Why is rotation contraindicated in lower primary molars? (Answer: The roots are flat mesiodistally and elliptical [TOP p481].)
 - Why not place the beaks high on primary roots? (Answer: The partially formed permanent tooth can be removed with the primary tooth [TOP p481].)
 - What do you do if the bud comes out? (Answer: Free it with its bone in one piece, replace it and suture [TOP p481].)
-- When is a root fragment left? (Answer: When it is close to the underlying tooth bud [TPD p734].)
-- How does a fractured root end look? (Answer: Flat and shiny with sharp margins [TPD p734].)
+- When is a root fragment left? (Answer: When it is close to the underlying tooth bud [TPD4 p798].)
+- How does a fractured root end look? (Answer: Flat and shiny with sharp margins [TPD4 p798].)
 
 
 ---
@@ -57402,13 +57405,13 @@ Draw the **four root sections** with their force arrows, and a **primary molar w
 **Category:** Oral Surgery and Trauma | **Standard:** 10-Mark Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- Thirteen operative complications are listed; damage to the permanent successor is the one special to children (TPD Reference, p734).
-- Bite on gauze for half an hour (TPD Reference, p734; TOP Reference, p481).
+- Thirteen operative complications are listed; damage to the permanent successor is the one special to children (TPD4 Reference, p798-799).
+- Bite on gauze for half an hour (TPD4 Reference, p799; TOP Reference, p481).
 - Mild bleeding: hot salt water held in the mouth, repeated until 1 pint is used (TOP Reference, p481).
 - Bleeding not controlled by pressure: suspect alveolar vessels and pack with adrenaline gauze, thrombin gauze or gel foam in thrombin (TOP Reference, p482).
 - No rinsing for 24 hours and no straw that day (TOP Reference, p482).
-- Keep the child in the chair for at least 10 minutes before discharge (TPD Reference, p734).
-- Smoking raises alveolar osteitis; stop for five days (TPD Reference, p734).
+- Keep the child in the chair for at least 10 minutes before discharge (TPD4 Reference, p799).
+- Smoking raises alveolar osteitis; stop for five days (TPD4 Reference, p799).
 
 > [!TIP]
 > **Clinical Pearl:** Tell the parent about the stained pillow before they leave. A little blood mixed with a night of saliva looks like a great deal, and one sentence of warning saves a midnight call.
@@ -57422,29 +57425,29 @@ Draw the **four root sections** with their force arrows, and a **primary molar w
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (10 to 15 Marks):** Complications of extraction in relation to children (questionnaire item 7, *TPD Reference, p735*; item 4, *TOP Reference, p482*).
-* **Short Notes (5 Marks each):** (a) Enumerate the postextraction instructions given to a patient (item 6, *TPD p735*; item 5, *TOP p482*); (b) Control of hemorrhage in children.
+* **Long Essay (10 to 15 Marks):** Complications of extraction in relation to children (questionnaire item 7, *TPD4 Reference, p800*; item 4, *TOP Reference, p482*).
+* **Short Notes (5 Marks each):** (a) Enumerate the postextraction instructions given to a patient (item 6, *TPD4 p800*; item 5, *TOP p482*); (b) Control of hemorrhage in children.
 * **Brief Answers (2 Marks each):** (1) Gel foam; (2) Hot salt water method; (3) Why no straw? (4) Prevention of dry socket; (5) Blood on the pillow.
 
 
 #### 2. Operative Complications
 
-*(TPD Reference, p734)*
+*(TPD4 Reference, p798-799)*
 
 | Group | Complications |
 | :--- | :--- |
 | **Tooth** | Fracture of the tooth; injuries to adjacent teeth; extraction of the wrong tooth; **damage to the permanent successor** |
 | **Bone** | Fracture of the alveolar bone; fracture of the tuberosity |
 | **Sinus and spaces** | Root displaced in the sinus; maxillary sinus perforation; root displaced in the **submandibular space** |
-| **Soft tissue** | Gingival and mucosal lacerations; cheek biting (Points to Remember, p735) |
+| **Soft tissue** | Gingival and mucosal lacerations; cheek biting (Points to Remember, p799) |
 | **Nerve and vessel** | Injury to the inferior alveolar nerve; hemorrhage and hematoma |
 | **Joint** | TMJ trauma |
 
 ### Prevention in Children (Collected from the Chapter)
-* **Successor:** no deep beaks, no curette, leave a tip near the bud *(TOP p481; TPD p734)*.
-* **Sinus:** no upward pressure on an upper 3rd molar *(TPD p731)*.
-* **Mandible and TMJ:** support the mandible with the other hand *(TPD p730)*.
-* **Lip and cheek:** warn that the area stays numb for a time *(TPD p734)*.
+* **Successor:** no deep beaks, no curette, leave a tip near the bud *(TOP p481; TPD4 p798)*.
+* **Sinus:** no upward pressure on an upper 3rd molar *(TPD4 p796)*.
+* **Mandible and TMJ:** support the mandible with the other hand *(TPD4 p794)*.
+* **Lip and cheek:** warn that the area stays numb for a time *(TPD4 p799)*.
 
 
 #### 3. Control of Hemorrhage in Children
@@ -57460,7 +57463,7 @@ Draw the **four root sections** with their force arrows, and a **primary molar w
 
 #### 4. Immediate Care of the Socket
 
-*(TPD Reference, p734)*
+*(TPD4 Reference, p799)*
 
 1. Inspect the socket; remove loose bone fragments; irrigate if necessary.
 2. Press the alveolar process together with **thumb and forefinger** to reduce distortion.
@@ -57470,7 +57473,7 @@ Draw the **four root sections** with their force arrows, and a **primary molar w
 
 #### 5. Postoperative Instructions
 
-### General *(TPD Reference, p734)*
+### General *(TPD4 Reference, p799)*
 | Instruction | Why it matters |
 | :--- | :--- |
 | No sucking the wound, no tongue in the socket, no rinsing on the first day | Disturbs the clot; may cause **dry socket** |
@@ -57481,7 +57484,7 @@ Draw the **four root sections** with their force arrows, and a **primary molar w
 | Cold application; pressure dressing | Limits swelling, which is proportional to surgical trauma |
 | No smoking for **five days** | Alveolar osteitis |
 
-### Extra Advice for Children *(TPD Reference, p734)*
+### Extra Advice for Children *(TPD4 Reference, p799)*
 1. Parent checks the cotton so that the child does not swallow it.
 2. Keep the cotton for **30 minutes to 1 hour**; avoid spitting.
 3. **Cold food such as ice-cream** aids clot formation.
@@ -57495,16 +57498,16 @@ Draw the **four root sections** with their force arrows, and a **primary molar w
 
 **For the parent:** reinforce the same advice; light meal, no hard food; analgesic if the extraction was traumatic; antibiotic if the area was infected; **blood on the pillow** next day is slight oozing mixed with saliva; call if undue symptoms develop.
 
-[NOTE] **Rinsing, as printed:** TOP says no mouthwash for 6 hours (p481) and no rinsing for 24 hours (p482); TPD says no rinsing on the first day (p734). The 24 hour rule satisfies all three.
+[NOTE] **Rinsing, as printed:** TOP says no mouthwash for 6 hours (p481) and no rinsing for 24 hours (p482); TPD4 says no rinsing on the first day (p799). The 24 hour rule satisfies all three.
 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
 * **Half an hour** of gauze; **10 minutes** in the chair; **24 hours** without rinsing; **5 days** without smoking.
 * **Gel foam with thrombin:** no removal, no secondary hemorrhage *(TOP p482)*.
-* **Catch question:** why no straw? Suction disturbs the clot (TOP gives the rule on p482; TPD gives the reason for sucking on p734).
-* **Catch question:** when is the analgesic given? Before the anesthetic wears off *(TPD p734)*.
-* **Catch question:** which complication is special to children? Damage to the permanent successor *(TPD p734)*.
+* **Catch question:** why no straw? Suction disturbs the clot (TOP gives the rule on p482; TPD4 gives the reason for sucking on p799).
+* **Catch question:** when is the analgesic given? Before the anesthetic wears off *(TPD4 p799)*.
+* **Catch question:** which complication is special to children? Damage to the permanent successor *(TPD4 p799)*.
 
 
 #### 7. Must-Draw Diagram: Bleeding Steps and Time Line
@@ -57514,9 +57517,9 @@ Draw the **three-step bleeding ladder** (pressure, hot salt water, socket pack) 
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Postoperative Advice: TPD Reference versus TOP Reference
+##### Postoperative Advice: TPD4 Reference versus TOP Reference
 
-| Point | TPD Reference (p734) | TOP Reference (p481-482) |
+| Point | TPD4 Reference (p799) | TOP Reference (p481-482) |
 | --- | --- | --- |
 | Gauze or cotton | Half an hour; child 30 minutes to 1 hour | Full half hour, then cotton roll for half an hour after clotting |
 | Rinsing | Not on the first day | No mouthwash 6 hours; no rinsing 24 hours |
@@ -57530,21 +57533,21 @@ Draw the **three-step bleeding ladder** (pressure, hot salt water, socket pack) 
 
 
 ### High-Yield Viva Voce Pearls
-- Name five operative complications of extraction. (Answer: Tooth fracture, alveolar fracture, root in the sinus, inferior alveolar nerve injury, hemorrhage [TPD p734].)
-- Which complication is special to children? (Answer: Damage to the permanent successor [TPD p734].)
-- How long should gauze be held? (Answer: Half an hour [TPD p734; TOP p481].)
+- Name five operative complications of extraction. (Answer: Tooth fracture, alveolar fracture, root in the sinus, inferior alveolar nerve injury, hemorrhage [TPD4 p798-799].)
+- Which complication is special to children? (Answer: Damage to the permanent successor [TPD4 p799].)
+- How long should gauze be held? (Answer: Half an hour [TPD4 p799; TOP p481].)
 - How is mild bleeding controlled at home? (Answer: Hot salt water held until it cools, repeated up to 1 pint [TOP p481].)
 - What does bleeding that resists pressure suggest? (Answer: Bleeding from the alveolar vessels [TOP p482].)
 - Name three socket packs. (Answer: Adrenaline gauze, thrombin gauze, gel foam dipped in thrombin [TOP p482].)
 - What is the advantage of gel foam? (Answer: No removal needed, and it prevents secondary hemorrhage [TOP p482].)
-- Why is rinsing avoided on the first day? (Answer: It disturbs the clot and may cause dry socket [TPD p734].)
-- When do warm saline rinses begin? (Answer: The day after surgery [TPD p734].)
-- When should the analgesic be taken? (Answer: Before the anesthetic wears off [TPD p734].)
-- How long does the child stay in the chair? (Answer: At least 10 minutes [TPD p734].)
-- Why is ice-cream advised? (Answer: Cold food aids clot formation [TPD p734].)
-- How long is smoking stopped? (Answer: Five days [TPD p734].)
+- Why is rinsing avoided on the first day? (Answer: It disturbs the clot and may cause dry socket [TPD4 p799].)
+- When do warm saline rinses begin? (Answer: The day after surgery [TPD4 p799].)
+- When should the analgesic be taken? (Answer: Before the anesthetic wears off [TPD4 p799].)
+- How long does the child stay in the chair? (Answer: At least 10 minutes [TPD4 p799].)
+- Why is ice-cream advised? (Answer: Cold food aids clot formation [TPD4 p799].)
+- How long is smoking stopped? (Answer: Five days [TPD4 p799].)
 - How do you explain blood on the pillow? (Answer: Slight oozing mixed with saliva looks like a large quantity [TOP p482].)
-- Why compress the alveolar process after extraction? (Answer: To reduce distortion of the supporting tissues [TPD p734].)
+- Why compress the alveolar process after extraction? (Answer: To reduce distortion of the supporting tissues [TPD4 p799].)
 
 
 ---
@@ -81962,20 +81965,20 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Ideal extraction** | Painless, whole tooth or root, minimum trauma, uneventful healing | TPD p727; TOP p478 |
+| **Ideal extraction** | Painless, whole tooth or root, minimum trauma, uneventful healing | TPD4 p791; TOP p478 |
 | **Absolute contraindications** | Haemangioma, arteriovenous fistula; rubber band extraction | TOP p479 |
-| **Waiting times** | Irradiation 1 year; infarction 6 months | TPD p728 |
+| **Waiting times** | Irradiation 1 year; infarction 6 months | TPD4 p792 |
 | **Exception** | Abscess with cellulitis: extract at once with antibiotics | TOP p478 |
-| **Principles** | Socket expansion, lever and fulcrum, wedge | TPD p728-729 |
-| **Techniques** | Forceps, elevator, transalveolar, odontotomy | TPD p729 |
-| **Position** | Behind for the lower right; right side for the rest | TPD p729; TOP p481 |
-| **Chair** | 8 cm below the shoulder (upper); 16 cm below the elbow (lower) | TPD p729 |
+| **Principles** | Socket expansion, lever and fulcrum, wedge | TPD4 p793 |
+| **Techniques** | Forceps, elevator, transalveolar, odontotomy | TPD4 p793-794 |
+| **Position** | Behind for the lower right; right side for the rest | TPD4 p794; TOP p481 |
+| **Chair** | 8 cm below the shoulder (upper); 16 cm below the elbow (lower) | TPD4 p794 |
 | **Telling the child** | 8-10 years: 4-7 days ahead; younger: same day | TOP p479 |
 | **Primary roots** | Round, oval, curved palatal, flat elliptical | TOP p481 |
 | **Bud** | No deep beaks, no curette; replace and suture if removed | TOP p481 |
-| **Root tip** | Leave if close to the bud | TPD p734 |
+| **Root tip** | Leave if close to the bud | TPD4 p798 |
 | **Bleeding** | Gauze half hour; hot salt water to 1 pint; gel foam in thrombin | TOP p481-482 |
-| **After care** | 10 minutes in the chair; no rinsing 24 hours; no straw | TPD p734; TOP p482 |
+| **After care** | 10 minutes in the chair; no rinsing 24 hours; no straw | TPD4 p799; TOP p482 |
 
 
 #### 54. Master Matrix: Pediatric Minor Oral Surgery (Chapter 64)

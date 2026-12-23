@@ -2225,7 +2225,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "surg_ch62_techniques": {
-        "title": "Exodontia Technique Explorer (TPD p729)",
+        "title": "Exodontia Technique Explorer (TPD4 p793-794)",
         "types": [
             {"name": "Forceps", "badge": "Closed", "hemodynamics": "Socket Expansion", "summary": "Most used; not for hypercementosed or deformed roots."},
             {"name": "Elevator as Lever", "badge": "Whole Roots", "hemodynamics": "Crest Is Fulcrum", "summary": "Remove compressed bone afterwards."},
@@ -5789,7 +5789,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Flat Shiny Root End",
         "clue": "The end of an extracted primary root is flat and shiny with sharp margins.",
         "diagnosis": "Fractured root, not physiological resorption.",
-        "viva_pearl": "Take a radiograph; leave the tip if it is close to the bud (TPD p734)."
+        "viva_pearl": "Take a radiograph; leave the tip if it is close to the bud (TPD4 p798)."
     },
     {
         "id": "spot_ch62_pillow",
@@ -8050,7 +8050,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch62_root_end",
-        "title": "Fractured versus Resorbed Root End (TPD p734)",
+        "title": "Fractured versus Resorbed Root End (TPD4 p798)",
         "table": [
             ["Surface", "Fractured: flat, shiny", "Resorbed: irregular"],
             ["Margin", "Fractured: sharp", "Resorbed: irregular"],
@@ -8059,7 +8059,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch62_lever_wedge",
-        "title": "Elevator as Lever versus Wedge (TPD p729)",
+        "title": "Elevator as Lever versus Wedge (TPD4 p793-794)",
         "table": [
             ["Removes", "Lever: whole or nearly whole roots", "Wedge: small root tips"],
             ["Action", "Lever: crest is the fulcrum", "Wedge: displacement"]
