@@ -2,6 +2,25 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "surg_ch62_techniques": {
+        "title": "Exodontia Technique Explorer (TPD p729)",
+        "types": [
+            {"name": "Forceps", "badge": "Closed", "hemodynamics": "Socket Expansion", "summary": "Most used; not for hypercementosed or deformed roots."},
+            {"name": "Elevator as Lever", "badge": "Whole Roots", "hemodynamics": "Crest Is Fulcrum", "summary": "Remove compressed bone afterwards."},
+            {"name": "Elevator as Wedge", "badge": "Root Tips", "hemodynamics": "Displacement", "summary": "If it fails, use the open view."},
+            {"name": "Transalveolar", "badge": "Open View", "hemodynamics": "Bone Covered Roots", "summary": "Less traumatic than prolonged blind attempts."},
+            {"name": "Odontotomy", "badge": "Sectioning", "hemodynamics": "Divergent Roots", "summary": "Decayed crown on a multirooted tooth."}
+        ]
+    },
+    "surg_ch62_primary_forces": {
+        "title": "Primary Tooth Force Explorer (TOP p481)",
+        "types": [
+            {"name": "Maxillary Anterior", "badge": "Round", "hemodynamics": "Unscrewing", "summary": "Apical, slight lingual, counterclockwise, labial."},
+            {"name": "Mandibular Anterior", "badge": "Oval", "hemodynamics": "Labial", "summary": "Apical, sustained labial, then counterclockwise."},
+            {"name": "Maxillary Molar", "badge": "Curved Palatal Root", "hemodynamics": "Buccal", "summary": "Slight lingual, sustained buccal, counterclockwise."},
+            {"name": "Mandibular Molar", "badge": "Flat, Elliptical", "hemodynamics": "Buccal", "summary": "No rotation to loosen; slight lingual, then buccal."}
+        ]
+    },
     "surg_ch61_agents": {
         "title": "Local Anesthetic Explorer (TPD p712-717)",
         "types": [
@@ -2668,6 +2687,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch62_bud",
+        "title": "Extra Crown Between the Roots",
+        "clue": "A small calcified crown is held between the roots of an extracted primary molar.",
+        "diagnosis": "Premolar bud removed with the primary tooth.",
+        "viva_pearl": "Free it with its bone in one piece, replace it and suture (TOP p481)."
+    },
+    {
+        "id": "spot_ch62_tip",
+        "title": "Flat Shiny Root End",
+        "clue": "The end of an extracted primary root is flat and shiny with sharp margins.",
+        "diagnosis": "Fractured root, not physiological resorption.",
+        "viva_pearl": "Take a radiograph; leave the tip if it is close to the bud (TPD p734)."
+    },
+    {
+        "id": "spot_ch62_pillow",
+        "title": "Blood on the Pillow",
+        "clue": "A parent calls the morning after an extraction about a stained pillow; the child is well.",
+        "diagnosis": "Slight oozing mixed with saliva.",
+        "viva_pearl": "Warn the parent before discharge (TOP p482)."
+    },
+    {
         "id": "spot_ch61_lip",
         "title": "The Chewed Lip",
         "clue": "A child returns the next day with a swollen ulcer of the lower lip after a mandibular block.",
@@ -3776,6 +3816,31 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch62_root_end",
+        "title": "Fractured versus Resorbed Root End (TPD p734)",
+        "table": [
+            ["Surface", "Fractured: flat, shiny", "Resorbed: irregular"],
+            ["Margin", "Fractured: sharp", "Resorbed: irregular"],
+            ["Action", "Fractured: radiograph", "Resorbed: none"]
+        ]
+    },
+    {
+        "id": "comp_ch62_lever_wedge",
+        "title": "Elevator as Lever versus Wedge (TPD p729)",
+        "table": [
+            ["Removes", "Lever: whole or nearly whole roots", "Wedge: small root tips"],
+            ["Action", "Lever: crest is the fulcrum", "Wedge: displacement"]
+        ]
+    },
+    {
+        "id": "comp_ch62_age",
+        "title": "When to Tell the Child (TOP p479)",
+        "table": [
+            ["8 to 10 years", "Four to seven days ahead", "Needs a working through period"],
+            ["Younger", "Day of the appointment", "Keep the wait short"]
+        ]
+    },
     {
         "id": "comp_ch61_ester_amide",
         "title": "Ester versus Amide (TOP p468-471)",

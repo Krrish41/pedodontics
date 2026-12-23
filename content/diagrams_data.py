@@ -5985,8 +5985,85 @@ def _svg_ch61_toxicity():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch62_decision():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="EXTRACT, WAIT OR DO NOT EXTRACT (TPD p727-728; TOP p478-479)")]
+    cols = [("EXTRACT", "#34d399", ["Unrestorable caries", "Decay in the bifurcation", "Sinus opening", "Retained tooth deflecting", "the successor", "Mesiodens", "Before radiation therapy", "Abscess with cellulitis:", "at once, with antibiotics"]),
+            ("WAIT OR CONSULT", "#fbbf24", ["Herpetic stomatitis", "Vincent's infection", "Acute childhood infection", "Blood dyscrasia", "Heart or kidney disease", "Diabetes: same diet", "After irradiation: 1 year", "After infarction: 6 months"]),
+            ("ABSOLUTE: DO NOT PULL", "#f43f5e", ["Haemangioma", "Arteriovenous fistula"])]
+    for i, (t, c, rows) in enumerate(cols):
+        x = 20 + i * 264
+        p.append(_panel(x, 48, 252, 372, t, c) + _lines(x + 18, 108, rows, 16.5, 34, "#e2e8f0"))
+    p.append(_lines(674, 208, ["Rubber band extraction"], 16.5, 20, "#fecdd3", "middle"))
+    p.append('<path d="M564 262 H640 V400 H564 Z M708 262 H784 V400 H708 Z" fill="#e8dcc0"/><path d="M646 238 Q640 222 658 222 H690 Q708 222 702 238 L698 272 Q694 350 674 376 Q654 350 650 272 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><rect x="644" y="266" width="60" height="9" rx="4" fill="#f43f5e"/>')
+    p.append(_arrow(728, 254, 728, 222, "#fbbf24") + _lines(602, 252, ["band"], 15, 18, "#fecdd3", "middle") + '<path d="M620 250 L644 268" stroke="#fecdd3" stroke-width="2"/>')
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch62_principles():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="THREE MECHANICAL PRINCIPLES OF EXTRACTION (TPD p728-729)")]
+    for i, (t, c, a, b) in enumerate((("1. EXPANSION OF THE SOCKET", "#34d399", "Tooth dilates the socket", "Forceps"), ("2. LEVER AND FULCRUM", "#fbbf24", "Path of least resistance", "Alveolar crest is the fulcrum"), ("3. INSERTION OF A WEDGE", "#38bdf8", "Between root and bone", "Tooth rises; small root tips"))):
+        x = 20 + i * 264
+        m = x + 126
+        p.append(_panel(x, 48, 252, 360, t, c))
+        p.append(f'<path d="M{x + 14} 190 H{m - 32} Q{m - 28} 300 {m} 326 Q{m + 28} 300 {m + 32} 190 H{x + 238} V346 H{x + 14} Z" fill="#e8dcc0" stroke="#a8936a" stroke-width="2"/>')
+        rot = ("", f' transform="rotate(9 {m} 300) translate(0 -8)"', ' transform="translate(6 -16)"')[i]
+        if i < 2:
+            p.append(f'<path d="M{m - 28} 178 Q{m - 36} 126 {m - 16} 122 Q{m} 130 {m + 16} 122 Q{m + 36} 126 {m + 28} 178 Q{m + 22} 286 {m} 312 Q{m - 22} 286 {m - 28} 178 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"{rot}/>')
+        else:
+            p.append(f'<path d="M{m - 22} 226 L{m - 6} 214 L{m + 8} 224 L{m + 24} 212 Q{m + 22} 286 {m + 4} 308 Q{m - 16} 286 {m - 22} 226 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"{rot}/>')
+        if i == 0:
+            p.append(f'<path d="M{m - 18} 92 Q{m - 58} 124 {m - 34} 206 M{m + 18} 92 Q{m + 58} 124 {m + 34} 206" fill="none" stroke="#94a3b8" stroke-width="9" stroke-linecap="round"/>' + _arrow(m - 40, 250, m - 84, 250, "#be123c") + _arrow(m + 40, 250, m + 84, 250, "#be123c"))
+        elif i == 1:
+            p.append(f'<path d="M{x + 22} 116 L{m - 24} 214" stroke="#94a3b8" stroke-width="10" stroke-linecap="round"/><circle cx="{m - 40}" cy="196" r="9" fill="#f43f5e" stroke="#ffffff" stroke-width="2"/>' + _arrow(m + 52, 160, m + 66, 112, "#fbbf24") + _lines(x + 22, 238, ["fulcrum"], 15, 18, "#9f1239"))
+        else:
+            p.append(f'<path d="M{m - 74} 92 L{m - 38} 176 L{m - 20} 262 L{m - 46} 184 L{m - 84} 98 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.5"/>' + _arrow(m + 8, 184, m + 8, 128, "#fbbf24") + _lines(x + 176, 330, ["wedge in"], 15, 18, "#075985", "middle"))
+        p.append(_lines(m, 372, [a], 16.5, 20, "#ffffff", "middle") + _lines(m, 395, [b], 15.5, 20, "#cbd5e1", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch62_primary():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="PRIMARY TEETH: ROOT SECTION, FORCE AND THE TOOTH BUD (TOP p480-481)")]
+    rows = [("UPPER ANTERIOR", '<circle cx="{x}" cy="{y}" r="21" {s}/>', "Round root", "Lingual, unscrew, out labially", "#34d399"),
+            ("LOWER ANTERIOR", '<ellipse cx="{x}" cy="{y}" rx="13" ry="22" {s}/>', "Oval root", "Labial, then turn", "#38bdf8"),
+            ("UPPER MOLAR", '<circle cx="{x}" cy="{b}" r="12" {s}/><circle cx="{l}" cy="{a}" r="9" {s}/><circle cx="{r}" cy="{a}" r="9" {s}/>', "Palatal root is curved", "Slight lingual, then buccal", "#a78bfa"),
+            ("LOWER MOLAR", '<ellipse cx="{l}" cy="{y}" rx="8" ry="21" {s}/><ellipse cx="{r}" cy="{y}" rx="8" ry="21" {s}/>', "Flat roots: do not rotate", "Slight lingual, then buccal", "#fbbf24")]
+    for i, (t, g, a, b, c) in enumerate(rows):
+        y = 48 + i * 104
+        p.append(f'<rect x="20" y="{y}" width="404" height="94" rx="10" fill="#0f1a35" stroke="{c}" stroke-width="2"/>' + g.format(x=70, y=y + 47, a=y + 32, b=y + 62, l=52, r=88, s='fill="#fde68a" stroke="#b45309" stroke-width="2.5"'))
+        p.append(_lines(122, y + 28, [t], 15.5, 18, c) + _lines(122, y + 52, [a], 16.5, 18, "#ffffff") + _lines(122, y + 76, [b], 15.5, 18, "#cbd5e1"))
+    p.append(_panel(440, 48, 360, 406, "THE BUD LIES BETWEEN THE ROOTS", "#f43f5e"))
+    p.append('<path d="M456 200 H784 V392 H456 Z" fill="#e8dcc0"/><path d="M556 190 Q544 130 566 122 Q592 134 620 124 Q648 134 674 122 Q696 130 684 190 Q706 250 690 322 Q668 310 660 250 Q654 222 620 220 Q586 222 580 250 Q572 310 550 322 Q534 250 556 190 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.5"/>')
+    p.append('<path d="M592 296 Q590 262 606 256 Q620 264 634 256 Q650 262 648 296 Q620 312 592 296 Z" fill="#7dd3fc" stroke="#0369a1" stroke-width="2.5"/><path d="M584 304 Q584 244 620 242 Q656 244 656 304 Q620 326 584 304 Z" fill="none" stroke="#be123c" stroke-width="2.5" stroke-dasharray="5,4"/>')
+    p.append('<path d="M600 82 Q528 110 546 216 M640 82 Q712 110 694 216" fill="none" stroke="#64748b" stroke-width="9" stroke-linecap="round"/>')
+    p.append(_lines(620, 348, ["premolar bud"], 15.5, 18, "#075985", "middle") + _lines(472, 236, ["beaks", "stop here"], 15, 18, "#14532d") + _lines(620, 378, ["No deep beaks. No curette."], 16, 18, "#9f1239", "middle"))
+    p.append(_lines(620, 418, ["Tip close to the bud: leave it."], 16, 22, "#e2e8f0", "middle") + _lines(620, 442, ["Bud pulled out: replace it and suture."], 16, 22, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch62_postop():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="BLEEDING LADDER AND POSTOPERATIVE TIME LINE (TOP p481-482; TPD p734)")]
+    for i, (t, a, b, c) in enumerate((("1. PRESSURE", "Firm gauze between the jaws", "Full half hour", "#34d399"), ("2. HOT SALT WATER", "Hold until it cools, repeat", "Until 1 pint is used", "#fbbf24"), ("3. PACK THE SOCKET", "Adrenaline or thrombin gauze", "Gel foam in thrombin", "#f43f5e"))):
+        x = 20 + i * 264
+        p.append(_box(x, 88 - i * 14, 252, 112 + i * 14, c, [(t, "#ffffff", True), (a, "#e2e8f0", False), (b, "#e2e8f0", False)], 16.5))
+    p.append(_lines(146, 226, ["every child"], 15.5, 18, "#94a3b8", "middle") + _lines(410, 226, ["mild bleeding"], 15.5, 18, "#94a3b8", "middle") + _lines(674, 226, ["pressure fails: alveolar vessel"], 15.5, 18, "#94a3b8", "middle"))
+    p.append('<line x1="50" y1="298" x2="776" y2="298" stroke="#7dd3fc" stroke-width="5"/>')
+    for i, (t, r) in enumerate((("10 min", ["Stay in the", "chair"]), ("30 min", ["Gauze out", "if clotted"]), ("6 hours", ["No mouthwash", "before this"]), ("24 hours", ["Then warm", "saline rinses"]), ("5 days", ["Smoking", "stopped"]))):
+        x = 88 + i * 161
+        p.append(f'<circle cx="{x}" cy="298" r="11" fill="#38bdf8" stroke="#ffffff" stroke-width="2.5"/>' + _lines(x, 274, [t], 18, 18, "#fde68a", "middle") + _lines(x, 334, r, 16, 21, "#e2e8f0", "middle"))
+    p.append(_lines(410, 404, ["First day: no straw, no spitting, no lip biting, soft or cold food."], 16.5, 20, "#fecdd3", "middle"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "surg_ch62_indications_contraindications" in ch_id:
+        return _svg_ch62_decision()
+    if "surg_ch62_principles_techniques" in ch_id:
+        return _svg_ch62_principles()
+    if "surg_ch62_primary_teeth" in ch_id:
+        return _svg_ch62_primary()
+    if "surg_ch62_complications_postop" in ch_id:
+        return _svg_ch62_postop()
     if "surg_ch61_basics_mechanism" in ch_id:
         return _svg_ch61_molecule()
     if "surg_ch61_agents_doses" in ch_id:
@@ -6527,6 +6604,22 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "surg_ch62_indications_contraindications": {
+        "title": "Traffic Lights",
+        "analogy": "Green means take the tooth out, amber means wait or ask the physician, and red means a blood vessel tumor lies behind the tooth."
+    },
+    "surg_ch62_principles_techniques": {
+        "title": "A Post in the Ground",
+        "analogy": "You rock a fence post to widen its hole, prise it with a bar on a stone, or drive a wedge beside it. Teeth come out by the same three tricks."
+    },
+    "surg_ch62_primary_teeth": {
+        "title": "An Egg Under the Chair",
+        "analogy": "The new tooth sits between the roots like an egg between the legs of a chair. Lift the chair without touching the egg."
+    },
+    "surg_ch62_complications_postop": {
+        "title": "Wet Cement",
+        "analogy": "The clot is wet cement in the hole. Rinsing, sucking or poking it on the first day washes it out."
+    },
     "surg_ch61_basics_mechanism": {
         "title": "A Plug in the Keyhole",
         "analogy": "The nerve message needs sodium to pass through a gate. The drug sits in the gate like a plug in a keyhole, so the message stops there."
@@ -7602,6 +7695,26 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "surg_ch62_indications_contraindications": [
+        {"q": "Absolute contraindications?", "a": "Haemangioma and arteriovenous fistula (TOP p479)."},
+        {"q": "Wait after irradiation?", "a": "At least 1 year (TPD p728)."},
+        {"q": "Extract at once in which acute infection?", "a": "Dentoalveolar abscess with cellulitis (TOP p478)."}
+    ],
+    "surg_ch62_principles_techniques": [
+        {"q": "Three principles?", "a": "Socket expansion, lever and fulcrum, wedge (TPD p728-729)."},
+        {"q": "Operator for the lower right quadrant?", "a": "Behind the patient (TPD p729)."},
+        {"q": "Moon's probe?", "a": "Detaches the cervical gingiva (TPD p730)."}
+    ],
+    "surg_ch62_primary_teeth": [
+        {"q": "Most critical step?", "a": "Giving local anesthesia (TPD p733)."},
+        {"q": "Curette a granuloma?", "a": "No; radiograph at 6 to 8 months (TOP p481)."},
+        {"q": "Root tip near the bud?", "a": "Leave it (TPD p734)."}
+    ],
+    "surg_ch62_complications_postop": [
+        {"q": "Gauze time?", "a": "Half an hour (TPD p734; TOP p481)."},
+        {"q": "Best socket pack?", "a": "Gel foam in thrombin; no removal needed (TOP p482)."},
+        {"q": "No rinsing for?", "a": "24 hours (TOP p482)."}
+    ],
     "surg_ch61_basics_mechanism": [
         {"q": "Reducing agent?", "a": "Sodium metabisulfite, 0.05 to 0.1 percent (TPD p710)."},
         {"q": "Most accepted theory?", "a": "Specific receptor, Strichartz 1987 (TOP p470)."},
