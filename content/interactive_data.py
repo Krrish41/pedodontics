@@ -2,6 +2,117 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "special_ch86_pnam_rationale": {
+        "title": "Milestones in Presurgical Molding (TPD4 p1063)",
+        "types": [
+            {
+                "name": "Hoffman",
+                "badge": "1689",
+                "hemodynamics": "Facial binding",
+                "summary": "Narrowed the cleft."
+            },
+            {
+                "name": "Hullihen",
+                "badge": "1844",
+                "hemodynamics": "Adhesive tapes",
+                "summary": "Presurgical preparation."
+            },
+            {
+                "name": "Brophy",
+                "badge": "1927",
+                "hemodynamics": "Silver wire",
+                "summary": "Tightened through the alveolus."
+            },
+            {
+                "name": "McNeil",
+                "badge": "1950",
+                "hemodynamics": "Series of plates",
+                "summary": "Modern school; popularized by Burston."
+            },
+            {
+                "name": "Matsuo",
+                "badge": "1988",
+                "hemodynamics": "Estrogen and hyaluronic acid",
+                "summary": "Basis of PNAM."
+            },
+            {
+                "name": "Grayson; Cutting",
+                "badge": "1993; 1998",
+                "hemodynamics": "Alveolus, lip and nose",
+                "summary": "Technique, then popularized."
+            }
+        ]
+    },
+    "special_ch86_pnam_plate_taping": {
+        "title": "Specifications of the Molding Plate (TPD4 p1065-1067)",
+        "types": [
+            {
+                "name": "Thickness",
+                "badge": "2-3 mm",
+                "hemodynamics": "Hard self-cure acrylic",
+                "summary": "Strength and room for adjustment."
+            },
+            {
+                "name": "Airway hole",
+                "badge": "6-8 mm",
+                "hemodynamics": "5 mm from posterior border",
+                "summary": "Airway if the plate drops."
+            },
+            {
+                "name": "Retention button",
+                "badge": "45 degrees",
+                "hemodynamics": "One or two",
+                "summary": "Unilateral one, bilateral two."
+            },
+            {
+                "name": "Elastics",
+                "badge": "100 grams",
+                "hemodynamics": "0.25 inch, stretched twice",
+                "summary": "Tapes to the cheeks."
+            },
+            {
+                "name": "Activation",
+                "badge": "1 mm",
+                "hemodynamics": "Weekly",
+                "summary": "Negative sculpturing, passive molding."
+            }
+        ]
+    },
+    "special_ch86_pnam_stent_followup": {
+        "title": "Complications of PNAM (TPD4 p1068-1069)",
+        "types": [
+            {
+                "name": "Soft tissue",
+                "badge": "Common",
+                "hemodynamics": "Ulcer, bleeding, rash",
+                "summary": "Trim sore points; wet the tape."
+            },
+            {
+                "name": "Infection",
+                "badge": "Candidiasis",
+                "hemodynamics": "Poor hygiene, full time wear",
+                "summary": "Nystatin or amphotericin."
+            },
+            {
+                "name": "Nasal",
+                "badge": "Meganostril",
+                "hemodynamics": "Excess stent pressure",
+                "summary": "Also inflamed nasal lining."
+            },
+            {
+                "name": "Hard tissue",
+                "badge": "T shaped arch",
+                "hemodynamics": "Lesser segment over rotated",
+                "summary": "Also premature eruption."
+            },
+            {
+                "name": "Airway",
+                "badge": "Emergency",
+                "hemodynamics": "Plate dislodged",
+                "summary": "Hole of 6-8 mm prevents it."
+            }
+        ]
+    },
     "hosp_ch85_ga_decision": {
         "title": "ASA Physical Status (TPD4 p1056)",
         "types": [
@@ -4798,6 +4909,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch86_hole",
+        "title": "Acrylic Plate with a Hole",
+        "clue": "A small acrylic plate for a newborn has a peg at its front edge and a round hole near its back edge.",
+        "diagnosis": "Nasoalveolar molding plate with retention button and airway hole",
+        "viva_pearl": "Hole 6-8 mm, about 5 mm from the posterior border (TPD4 p1065)."
+    },
+    {
+        "id": "spot_ch86_swan",
+        "title": "The Swan Neck",
+        "clue": "A curved wire ends in a two-lobed, kidney shaped acrylic bead that sits in the nostril of an infant.",
+        "diagnosis": "Nasal stent of PNAM",
+        "viva_pearl": "Upper lobe lifts the dome, lower lobe the nostril apex (TPD4 p1067)."
+    },
+    {
+        "id": "spot_ch86_tshape",
+        "title": "Right Angle Arch",
+        "clue": "After weeks of molding, the lesser alveolar segment meets the greater one perpendicularly.",
+        "diagnosis": "T shaped arch from over rotation",
+        "viva_pearl": "Take care while modifying the plate (TPD4 p1069)."
+    },
+    {
         "id": "spot_ch85_cough",
         "title": "The Morning Cough",
         "clue": "A 4-year-old booked for full mouth rehabilitation arrives fasting but with a productive cough and wheeze.",
@@ -6732,6 +6864,37 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch86_uni_bi",
+        "title": "PNAM: Unilateral versus Bilateral",
+        "table": [
+            [
+                "Feature",
+                "A: Unilateral",
+                "B: Bilateral"
+            ],
+            [
+                "Retention buttons",
+                "One",
+                "Two"
+            ],
+            [
+                "Nasal stents",
+                "One",
+                "Two"
+            ],
+            [
+                "Nasal bridge, prolabium tape",
+                "No",
+                "Yes"
+            ],
+            [
+                "Source",
+                "TPD4 p1065-1067",
+                "TPD4 p1065-1067"
+            ]
+        ]
+    },
     {
         "id": "comp_ch85_place",
         "title": "Outpatient versus Inpatient GA",

@@ -9206,8 +9206,79 @@ def _svg_ch85_day():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch86_rationale():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="PNAM: TWO CLEFT NOSES AND THE SIX WEEK WINDOW (TPD4 p1062-1063)")]
+    for px, t, c in ((14, "UNILATERAL (FROM BELOW)", "#38bdf8"), (282, "BILATERAL (FROM BELOW)", "#fb923c")):
+        p.append(f'<rect x="{px}" y="48" width="256" height="262" rx="8" fill="#101a33" stroke="{c}" stroke-width="1.6"/><text x="{px + 128}" y="72" fill="{c}" font-size="15.5" font-weight="700" text-anchor="middle">{t}</text>')
+    p.append('<path d="M66 214 Q50 176 88 130 Q112 98 140 104 Q172 118 196 164 Q226 196 214 220 Q150 236 66 214 Z" fill="#fcd9b6" stroke="#b45309" stroke-width="2"/>')
+    p.append('<ellipse cx="102" cy="180" rx="16" ry="28" fill="#7f1d1d" transform="rotate(18 102 180)"/><path d="M142 178 Q176 160 204 198 Q196 218 146 212 Z" fill="#7f1d1d"/><path d="M112 212 L138 132" stroke="#fbbf24" stroke-width="5"/>')
+    p.append('<path d="M52 226 Q100 236 138 226 L132 258 Q92 262 52 250 Z M184 230 Q214 230 236 224 V248 Q212 256 188 252 Z" fill="#f49aa9" stroke="#be123c"/>')
+    p.append(_lines(22, 96, ["Oblique", "columella"], 13, 16, "#fcd34d") + _arrow(80, 110, 124, 164, "#fbbf24") + _lines(180, 100, ["Depressed", "dome"], 14, 17, "#7dd3fc") + _arrow(204, 122, 188, 148, "#7dd3fc") + _lines(142, 280, ["Wide nostril, split lip"], 14.5, 18, "#e2e8f0", "middle") + _lines(142, 300, ["Septum to noncleft side"], 14.5, 18, "#e2e8f0", "middle"))
+    p.append('<path d="M306 212 Q300 160 350 136 Q410 112 470 136 Q520 160 514 212 Q410 232 306 212 Z" fill="#fcd9b6" stroke="#b45309" stroke-width="2"/><ellipse cx="354" cy="186" rx="32" ry="16" fill="#7f1d1d"/><ellipse cx="466" cy="186" rx="32" ry="16" fill="#7f1d1d"/><rect x="398" y="164" width="24" height="16" rx="4" fill="#fbbf24"/><path d="M384 180 H436 L444 236 Q410 250 376 236 Z" fill="#fda4af" stroke="#be123c" stroke-width="2"/>')
+    p.append('<path d="M296 226 Q324 236 350 232 L346 256 Q320 258 296 248 Z M470 232 Q500 236 524 226 V248 Q500 258 474 256 Z" fill="#f49aa9" stroke="#be123c"/>')
+    p.append(_lines(410, 100, ["Columella short or absent"], 14, 17, "#fcd34d", "middle") + _arrow(410, 106, 410, 160, "#fbbf24") + _lines(410, 218, ["premaxilla"], 13, 16, "#4c0519", "middle") + _lines(410, 280, ["Wide alae, lip in three parts"], 14.5, 18, "#e2e8f0", "middle") + _lines(410, 300, ["Prolabium without good muscle"], 14.5, 18, "#e2e8f0", "middle"))
+    p.append(_panel(550, 48, 256, 262, "", "#34d399") + _lines(678, 72, ["ESTROGEN WINDOW"], 15.5, 18, "#6ee7b7", "middle"))
+    p.append('<rect x="590" y="92" width="112" height="170" fill="#064e3b"/><path d="M590 88 V262 H794" fill="none" stroke="#e2e8f0" stroke-width="2"/><path d="M590 106 Q680 108 702 146 Q728 226 790 244" fill="none" stroke="#34d399" stroke-width="4"/><line x1="702" y1="92" x2="702" y2="262" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5 4"/>')
+    p.append(_lines(646, 200, ["MOLD", "NOW"], 16, 20, "#a7f3d0", "middle") + _lines(712, 112, ["6 weeks"], 14.5, 18, "#fcd34d") + _lines(590, 282, ["Birth"], 14.5, 18) + _lines(794, 282, ["Age"], 14.5, 18, "#e2e8f0", "end") + _lines(678, 302, ["Maternal estrogen in the infant"], 14, 18, "#6ee7b7", "middle"))
+    ch = [("ESTROGEN", "high after birth"), ("HYALURONIC ACID", "increases"), ("MATRIX", "breaks down"), ("CARTILAGE", "can be molded")]
+    for i, (t, n) in enumerate(ch):
+        p.append(_box(14 + i * 203, 326, 183, 58, "#34d399", [(t, "#6ee7b7", True), (n, "#e2e8f0", False)], 15))
+        if i < 3:
+            p.append(_arrow(197 + i * 203, 355, 217 + i * 203, 355, "#fbbf24"))
+    p.append('<rect x="14" y="398" width="792" height="108" rx="8" fill="#13223e" stroke="#a78bfa" stroke-width="1.6"/>' + _lines(410, 422, ["WHAT PNAM GIVES THE SURGEON"], 16, 18, "#c4b5fd", "middle") + _lines(34, 448, ["Symmetrical nasal cartilages", "Longer columella, projected tip", "Lip segments together, finer scar"], 15, 21) + _lines(420, 448, ["Premaxilla back, ridges aligned", "Fewer bone grafts and operations", "More mucosal lining"], 15, 21))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch86_plate():
+    p = [_SVG_OPEN.format(w=820, h=510), _TITLE.format(x=410, t="MOLDING PLATE AND WEEKLY ACTIVATION (TPD4 p1064-1067)")]
+    p.append(_panel(14, 48, 392, 300, "", "#38bdf8") + _lines(210, 74, ["MOLDING PLATE, UNILATERAL"], 15.5, 18, "#7dd3fc", "middle"))
+    p.append('<path d="M120 318 Q92 190 146 138 Q204 96 262 138 Q318 190 290 318 Q250 296 205 296 Q160 296 120 318 Z" fill="#fecdd3" stroke="#be123c" stroke-width="2.5"/><circle cx="205" cy="262" r="16" fill="#0b1329" stroke="#fbbf24" stroke-width="3"/>')
+    p.append('<path d="M232 128 L252 90 L272 100 L250 138 Z" fill="#f8fafc" stroke="#64748b" stroke-width="2"/><path d="M243 107 L262 117 M248 98 L267 108" stroke="#dc2626" stroke-width="3"/>')
+    p.append(_lines(286, 112, ["Button at 45", "degrees, two", "grooves"], 14.5, 18) + _arrow(284, 110, 268, 106, "#e2e8f0"))
+    p.append(_lines(26, 118, ["Acrylic", "2-3 mm thick"], 14.5, 18, "#fda4af") + _arrow(74, 142, 124, 180, "#fda4af"))
+    p.append(_lines(312, 232, ["Airway", "hole", "6-8 mm"], 14.5, 18, "#fcd34d") + _arrow(308, 244, 224, 260, "#fbbf24"))
+    p.append('<line x1="205" y1="278" x2="205" y2="296" stroke="#1d4ed8" stroke-width="3"/>' + _lines(26, 262, ["5 mm from", "the back"], 14.5, 18, "#93c5fd") + _arrow(102, 270, 200, 287, "#93c5fd"))
+    p.append(_panel(414, 48, 392, 300, "", "#34d399") + _lines(610, 74, ["ACTIVATION: 1 mm, WEEKLY"], 15.5, 18, "#6ee7b7", "middle"))
+    p.append('<path d="M484 316 Q458 200 530 150 Q580 122 640 142 L634 176 Q586 160 548 184 Q502 216 520 316 Z" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/><path d="M668 190 L692 168 Q742 210 730 316 H694 Q704 232 668 190 Z" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/>')
+    p.append(_lines(566, 124, ["+ + + +"], 19, 18, "#4ade80") + _lines(568, 198, ["- - - -"], 21, 18, "#fca5a5") + _lines(646, 236, ["+ +"], 19, 18, "#4ade80") + _lines(740, 214, ["- - -"], 21, 18, "#fca5a5"))
+    p.append(_arrow(664, 104, 636, 138, "#fbbf24") + _arrow(650, 276, 684, 238, "#fbbf24"))
+    p.append(_lines(540, 254, ["Greater", "segment:", "inward, back"], 14.5, 18) + _lines(612, 312, ["Lesser:", "outward"], 14.5, 18))
+    p.append(_box(14, 362, 256, 60, "#4ade80", [("+ ADD SOFT LINER", "#86efac", True), ("on the side that pushes", "#e2e8f0", False)], 15) + _box(282, 362, 256, 60, "#fca5a5", [("- REMOVE HARD ACRYLIC", "#fca5a5", True), ("where the segment will go", "#e2e8f0", False)], 15) + _box(550, 362, 256, 60, "#fbbf24", [("ELASTICS 0.25 INCH", "#fcd34d", True), ("twice stretched: 100 grams", "#e2e8f0", False)], 15))
+    p.append(_box(14, 434, 390, 64, "#a78bfa", [("IMPRESSION: AWAKE, UPSIDE DOWN", "#c4b5fd", True), ("Medium bodied silicone, anesthetist ready", "#e2e8f0", False)], 15) + _box(416, 434, 390, 64, "#ef4444", [("NO ALGINATE", "#fca5a5", True), ("Torn pieces can block the airway", "#e2e8f0", False)], 15))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch86_stent():
+    p = [_SVG_OPEN.format(w=820, h=510), _TITLE.format(x=410, t="NASAL STENT AND THE BILATERAL CASE (TPD4 p1067-1069)")]
+    p.append(_panel(14, 48, 392, 300, "", "#38bdf8") + _lines(210, 74, ["SWAN NECK STENT, SIDE VIEW"], 15.5, 18, "#7dd3fc", "middle"))
+    p.append('<path d="M396 92 Q352 96 316 120 Q262 134 238 168 Q228 188 250 196 Q286 200 300 206 L296 232 Q276 240 286 256 Q300 266 316 262 V342 H396 Z" fill="#fcd9b6" stroke="#b45309" stroke-width="2"/>')
+    p.append('<path d="M262 190 Q262 158 300 150 Q322 156 316 184 Q300 200 262 190 Z" fill="#7f1d1d"/>')
+    p.append('<path d="M302 268 H390 V284 H302 Z" fill="#fecdd3" stroke="#be123c" stroke-width="2"/><path d="M306 268 L262 300 L272 314 L318 284 Z" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>')
+    p.append('<path d="M298 274 Q212 278 206 230 Q206 200 246 204 Q276 206 284 182" fill="none" stroke="#94a3b8" stroke-width="5"/>')
+    p.append('<path d="M272 188 Q264 164 288 158 Q306 158 302 176 Q296 186 300 194 Q302 212 284 212 Q266 208 272 188 Z" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/>')
+    p.append(_arrow(286, 158, 268, 122, "#fbbf24"))
+    p.append(_lines(26, 106, ["Upper lobe lifts", "the dome: moderate", "blanching"], 14.5, 18, "#7dd3fc") + _arrow(160, 128, 274, 166, "#7dd3fc") + _lines(26, 184, ["Lower lobe:", "nostril apex,", "columella"], 14.5, 18, "#7dd3fc") + _arrow(120, 196, 272, 206, "#7dd3fc") + _lines(26, 262, ["Swan neck wire:", "enters 3-4 mm"], 14.5, 18, "#cbd5e1") + _arrow(136, 258, 206, 244, "#cbd5e1") + _lines(150, 326, ["Button"], 14.5, 18) + _arrow(202, 322, 260, 308, "#e2e8f0") + _lines(338, 308, ["Plate"], 14.5, 18, "#7f1d1d"))
+    p.append(_panel(414, 48, 392, 300, "", "#fb923c") + _lines(610, 74, ["BILATERAL: THREE FORCES"], 15.5, 18, "#fdba74", "middle"))
+    p.append('<path d="M548 196 Q540 130 610 100 Q680 130 672 196 Q610 212 548 196 Z" fill="#fcd9b6" stroke="#b45309" stroke-width="2"/><ellipse cx="582" cy="180" rx="20" ry="13" fill="#7f1d1d"/><ellipse cx="638" cy="180" rx="20" ry="13" fill="#7f1d1d"/><circle cx="582" cy="178" r="9" fill="#38bdf8"/><circle cx="638" cy="178" r="9" fill="#38bdf8"/>')
+    p.append('<rect x="572" y="194" width="76" height="11" rx="5" fill="#a78bfa" stroke="#4c1d95"/><path d="M588 206 H632 L638 252 Q610 262 582 252 Z" fill="#fda4af" stroke="#be123c"/><rect x="596" y="214" width="28" height="74" fill="#e2e8f0" opacity="0.85"/>')
+    p.append('<path d="M500 226 Q540 232 566 226 L562 262 Q530 268 500 256 Z M720 226 Q680 232 654 226 L658 262 Q690 268 720 256 Z" fill="#f49aa9" stroke="#be123c"/><rect x="560" y="282" width="18" height="30" rx="5" fill="#f8fafc" stroke="#64748b"/><rect x="642" y="282" width="18" height="30" rx="5" fill="#f8fafc" stroke="#64748b"/><path d="M569 290 L610 284 L651 290" fill="none" stroke="#dc2626" stroke-width="3"/>')
+    p.append(_arrow(582, 166, 566, 116, "#38bdf8") + _arrow(638, 166, 654, 116, "#38bdf8") + _arrow(610, 236, 610, 326, "#1d4ed8") + _arrow(736, 199, 652, 199, "#a78bfa"))
+    p.append(_lines(426, 112, ["UP, FORWARD:", "two stents"], 14.5, 18, "#7dd3fc") + _lines(700, 156, ["BACK:", "nasal bridge"], 14.5, 18, "#c4b5fd") + _lines(426, 316, ["Two buttons"], 14.5, 18) + _arrow(510, 312, 556, 300, "#e2e8f0") + _lines(676, 312, ["DOWN:", "prolabium tape"], 14.5, 18, "#93c5fd"))
+    b = [("WHEN TO ADD", "#38bdf8", ["Grayson: gap 5 mm", "Figueroa: from the start"]), ("SURGERY", "#34d399", ["3-4 months, Rule of 10", "Then silicone conformer"]), ("WATCH FOR", "#ef4444", ["Ulcer, candidiasis, rash,", "meganostril, T shaped arch"])]
+    for i, (t, c, n) in enumerate(b):
+        p.append(_box(14 + i * 268, 362, 256, 82, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 15))
+    p.append(_box(14, 456, 792, 42, "#fbbf24", [("Bilateral order of tapes: prolabium first, horizontal lip tape after. Aim: a longer columella without surgery", "#fcd34d", True)], 15))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "special_ch86_pnam_rationale" in ch_id:
+        return _svg_ch86_rationale()
+    if "special_ch86_pnam_plate_taping" in ch_id:
+        return _svg_ch86_plate()
+    if "special_ch86_pnam_stent_followup" in ch_id:
+        return _svg_ch86_stent()
     if "hosp_ch85_ga_decision" in ch_id:
         return _svg_ch85_decision()
     if "hosp_ch85_ga_step_by_step" in ch_id:
@@ -10086,6 +10157,18 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "special_ch86_pnam_rationale": {
+        "title": "Clay Before It Dries",
+        "analogy": "A newborn's nose is wet clay: gentle fingers can shape it. By six weeks the clay is drying, so the potter must begin on the first day."
+    },
+    "special_ch86_pnam_plate_taping": {
+        "title": "Making Room for a Seed to Grow Toward",
+        "analogy": "Scrape the pot on one side and pad it on the other, a little every week. The segment moves into the space by itself."
+    },
+    "special_ch86_pnam_stent_followup": {
+        "title": "Tent Pole and Guy Rope",
+        "analogy": "The stent is the pole that lifts the tent; the tape on the prolabium is the rope that pulls it down. Between them the columella is stretched."
+    },
     "hosp_ch85_ga_decision": {
         "title": "Last Bus Home",
         "analogy": "General anesthesia is the last bus: you take it when every earlier one has gone, and the driver first checks that you are fit to travel."
@@ -11837,6 +11920,60 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "special_ch86_pnam_rationale": [
+        {
+            "q": "Basis of PNAM?",
+            "a": "Estrogen raises hyaluronic acid (TPD4 p1063)."
+        },
+        {
+            "q": "Concept by?",
+            "a": "Matsuo, 1988 (TPD4 p1063)."
+        },
+        {
+            "q": "Start when?",
+            "a": "At birth, within 6 weeks (TPD4 p1063)."
+        },
+        {
+            "q": "Plates by?",
+            "a": "McNeil, 1950 (TPD4 p1063)."
+        }
+    ],
+    "special_ch86_pnam_plate_taping": [
+        {
+            "q": "Material?",
+            "a": "Medium bodied silicone (TPD4 p1064)."
+        },
+        {
+            "q": "Hole?",
+            "a": "6-8 mm, 5 mm from the back (TPD4 p1065)."
+        },
+        {
+            "q": "Button angle?",
+            "a": "45 degrees (TPD4 p1065)."
+        },
+        {
+            "q": "Activation?",
+            "a": "1 mm, weekly (TPD4 p1066-1067)."
+        }
+    ],
+    "special_ch86_pnam_stent_followup": [
+        {
+            "q": "Grayson adds stent at?",
+            "a": "5 mm gap (TPD4 p1067)."
+        },
+        {
+            "q": "Stent depth?",
+            "a": "3-4 mm past the nostril (TPD4 p1067)."
+        },
+        {
+            "q": "Surgery?",
+            "a": "3-4 months, Rule of 10 (TPD4 p1068)."
+        },
+        {
+            "q": "Candidiasis?",
+            "a": "Nystatin or amphotericin (TPD4 p1069)."
+        }
+    ],
     "hosp_ch85_ga_decision": [
         {
             "q": "ASA III?",
