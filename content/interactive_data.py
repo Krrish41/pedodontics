@@ -2,6 +2,36 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "hosp_ch68_stages": {
+        "title": "Guedel Stage Explorer (TPD p815-816)",
+        "types": [
+            {"name": "Stage 1", "badge": "Analgesia", "hemodynamics": "Conscious", "summary": "Dream like; short procedures only."},
+            {"name": "Stage 2", "badge": "Delirium", "hemodynamics": "Jerky Breathing", "summary": "Struggles, vomits; no stimulus."},
+            {"name": "Stage 3", "badge": "Surgical Anesthesia", "hemodynamics": "Regular Breathing", "summary": "Four planes."},
+            {"name": "Stage 4", "badge": "Medullary Paralysis", "hemodynamics": "No Breathing", "summary": "Wide pupil, circulation fails."}
+        ]
+    },
+    "hosp_ch68_agents": {
+        "title": "Anesthetic Agent Explorer (TPD p816-818)",
+        "types": [
+            {"name": "Nitrous Oxide", "badge": "Gas", "hemodynamics": "MAC 105 Percent", "summary": "Carrier and adjuvant."},
+            {"name": "Halothane", "badge": "Volatile", "hemodynamics": "2-4 Percent, Then 0.5-1", "summary": "Depresses the heart."},
+            {"name": "Thiopentone", "badge": "Inducing", "hemodynamics": "3-5 mg/kg", "summary": "Awake in 6 to 10 minutes."},
+            {"name": "Propofol", "badge": "Inducing", "hemodynamics": "2 mg/kg", "summary": "Then 9 mg/kg/hr."},
+            {"name": "Ketamine", "badge": "Dissociative", "hemodynamics": "1-3 mg/kg IV", "summary": "Breathing not depressed."},
+            {"name": "Fentanyl", "badge": "Opioid", "hemodynamics": "30-50 Minutes", "summary": "Balanced anesthesia."}
+        ]
+    },
+    "hosp_ch68_premedication": {
+        "title": "Premedication Explorer (TPD p812)",
+        "types": [
+            {"name": "Morphine", "badge": "10 mg IM", "hemodynamics": "Opioid", "summary": "Calm and analgesia."},
+            {"name": "Diazepam", "badge": "5-10 mg Oral", "hemodynamics": "Antianxiety", "summary": "Smooth induction."},
+            {"name": "Atropine", "badge": "0.6 mg", "hemodynamics": "Anticholinergic", "summary": "Dry airway; child 0.02 mg/kg (TOP p170)."},
+            {"name": "Ranitidine", "badge": "150 mg Oral", "hemodynamics": "H2 Blocker", "summary": "Less acid gastric juice."},
+            {"name": "Metoclopramide", "badge": "10-20 mg IM", "hemodynamics": "Antiemetic", "summary": "Less vomiting."}
+        ]
+    },
     "hosp_ch67_ages": {
         "title": "CPR by Age Explorer (TPD p807-810)",
         "types": [
@@ -2761,6 +2791,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch68_stare",
+        "title": "Hard Stare Under the Mask",
+        "clue": "During nitrous oxide sedation the eyes become fixed in a hard stare and the pupils widen.",
+        "diagnosis": "Sedation too deep, approaching excitation.",
+        "viva_pearl": "Reduce the N2O to O2 ratio; talk to and touch the patient (TPD p816)."
+    },
+    {
+        "id": "spot_ch68_ketamine",
+        "title": "Eyes Open, No Pain",
+        "clue": "A child lies with open eyes and moving limbs, breathes well, and feels nothing.",
+        "diagnosis": "Dissociative anesthesia by ketamine.",
+        "viva_pearl": "1 to 3 mg/kg IV or 5 mg/kg IM (TPD p818)."
+    },
+    {
+        "id": "spot_ch68_struggle",
+        "title": "Shouting on the Table",
+        "clue": "After losing consciousness on ether the patient shouts, clenches the jaws and holds the breath.",
+        "diagnosis": "Stage of delirium.",
+        "viva_pearl": "No stimulus; deepen quickly (TPD p815-816)."
+    },
+    {
         "id": "spot_ch67_infant",
         "title": "Two Thumbs on a Small Chest",
         "clue": "A rescuer's hands circle an infant's chest and both thumbs press just below the nipple line.",
@@ -3960,6 +4011,31 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch68_iv",
+        "title": "Thiopentone versus Propofol (TPD p817-818)",
+        "table": [
+            ["Dose", "Thiopentone: 3-5 mg/kg", "Propofol: 2 mg/kg"],
+            ["Strength", "Thiopentone: 2.5 percent", "Propofol: 1 percent"],
+            ["Recovery", "Thiopentone: residual 12 hours", "Propofol: short, clear"]
+        ]
+    },
+    {
+        "id": "comp_ch68_stage",
+        "title": "Stage 1 versus Stage 2 (TPD p815)",
+        "table": [
+            ["Mind", "Stage 1: conscious", "Stage 2: unconscious"],
+            ["Breathing", "Stage 1: normal", "Stage 2: jerky"]
+        ]
+    },
+    {
+        "id": "comp_ch68_consent",
+        "title": "Specific versus Blanket Consent (TPD p813)",
+        "table": [
+            ["Names teeth", "Specific: yes", "Blanket: no"],
+            ["Accepted", "Specific: always", "Blanket: only for agreed EUA"]
+        ]
+    },
     {
         "id": "comp_ch67_abc_cab",
         "title": "A-B-C versus C-A-B (TPD p806-807)",

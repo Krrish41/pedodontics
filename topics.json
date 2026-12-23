@@ -5453,18 +5453,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 73,
-    "readingTime": "73 min read",
+    "id": "general-anesthesia-in-children-definition-history-objectives-indications-and-preanesthetic-medication",
+    "title": "General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication",
+    "category": "Hospital Dentistry and Drugs",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 288,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/general-anesthesia-in-children-definition-history-objectives-indications-and-preanesthetic-medication",
+    "order": 288,
+    "tags": [
+      "Hospital Dentistry and Drugs",
+      "pedo",
+      "general-anesthesia-in-children-definition-history-objectives-indications-and-preanesthetic-medication"
+    ]
+  },
+  {
+    "id": "procedure-of-general-anesthesia-care-pathway-consent-personnel-monitoring-and-discharge",
+    "title": "Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge",
+    "category": "Hospital Dentistry and Drugs",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 289,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/procedure-of-general-anesthesia-care-pathway-consent-personnel-monitoring-and-discharge",
+    "order": 289,
+    "tags": [
+      "Hospital Dentistry and Drugs",
+      "pedo",
+      "procedure-of-general-anesthesia-care-pathway-consent-personnel-monitoring-and-discharge"
+    ]
+  },
+  {
+    "id": "stages-of-anesthesia-guedel-and-complications-of-general-anesthesia",
+    "title": "Stages of Anesthesia (Guedel) and Complications of General Anesthesia",
+    "category": "Hospital Dentistry and Drugs",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 290,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/stages-of-anesthesia-guedel-and-complications-of-general-anesthesia",
+    "order": 290,
+    "tags": [
+      "Hospital Dentistry and Drugs",
+      "pedo",
+      "stages-of-anesthesia-guedel-and-complications-of-general-anesthesia"
+    ]
+  },
+  {
+    "id": "drugs-used-for-general-anesthesia-inhalational-and-intravenous-agents",
+    "title": "Drugs Used for General Anesthesia: Inhalational and Intravenous Agents",
+    "category": "Hospital Dentistry and Drugs",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 291,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/drugs-used-for-general-anesthesia-inhalational-and-intravenous-agents",
+    "order": 291,
+    "tags": [
+      "Hospital Dentistry and Drugs",
+      "pedo",
+      "drugs-used-for-general-anesthesia-inhalational-and-intravenous-agents"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 75,
+    "readingTime": "75 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 292,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "order": 288,
+    "order": 292,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",

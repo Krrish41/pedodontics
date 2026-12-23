@@ -6302,8 +6302,78 @@ def _svg_ch67_ages():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch68_pillars():
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="GENERAL ANESTHESIA: FOUR PILLARS AND SIX PREMEDICANTS (TPD p811-812)")]
+    p.append('<path d="M60 104 L410 46 L760 104 Z" fill="#13223e" stroke="#f43f5e" stroke-width="2.5"/><rect x="60" y="204" width="700" height="14" fill="#f43f5e" fill-opacity=".6"/>' + _lines(410, 92, ["GENERAL ANESTHESIA"], 17, 18, "#ffffff", "middle"))
+    for i, (a, b, c) in enumerate((("No pain", "all sensation lost", "#f43f5e"), ("Sleep", "and amnesia", "#fbbf24"), ("No movement", "muscles relaxed", "#38bdf8"), ("No reflexes", "airway unprotected", "#34d399"))):
+        x = 76 + i * 174
+        p.append(f'<rect x="{x}" y="106" width="146" height="98" fill="{c}" fill-opacity=".16" stroke="{c}" stroke-width="2"/>' + _lines(x + 73, 150, [a], 17, 20, "#ffffff", "middle") + _lines(x + 73, 176, [b], 15.5, 20, "#e2e8f0", "middle"))
+    for i, (a, b, d, c) in enumerate((("OPIOID", "Morphine 10 mg", "calm, less pain", "#f43f5e"), ("ANTIANXIETY", "Diazepam 5-10 mg", "smooth induction", "#fbbf24"), ("ANTICHOLINERGIC", "Atropine 0.6 mg", "dry airway", "#38bdf8"), ("NEUROLEPTIC", "Haloperidol 2-4 mg", "calm, less vomiting", "#a78bfa"), ("H2 BLOCKER", "Ranitidine 150 mg", "less acid juice", "#34d399"), ("ANTIEMETIC", "Metoclopramide 10-20 mg", "less vomiting", "#fb923c"))):
+        p.append(_box(20 + (i % 3) * 264, 236 + (i // 3) * 92, 252, 80, c, [(a, "#ffffff", True), (b, "#e2e8f0", False), (d, "#cbd5e1", False)], 15.5))
+    p.append(_lines(410, 442, ["Adult doses. Child atropine: 0.02 mg/kg (TOP p170)"], 16, 20, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch68_pathway():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CARE PATHWAY AND MONITORING (TPD p813-815)")]
+    p.append(_box(20, 50, 400, 58, "#94a3b8", [("1. REFERRING DENTIST", "#ffffff", True), ("cannot be managed in general practice", "#e2e8f0", False)], 16))
+    p.append(_arrow(220, 108, 220, 126, "#e2e8f0") + _box(20, 128, 400, 78, "#fbbf24", [("2. ASSESSMENT (separate day)", "#ffffff", True), ("history, examination, radiographs", "#e2e8f0", False), ("one complete treatment plan", "#e2e8f0", False)], 16))
+    for i, (a, b, d, c) in enumerate((("NO GA", "LA with or", "without sedation", "#34d399"), ("GA", "outpatient:", "written consent", "#38bdf8"), ("GA, HIGH RISK", "inpatient and", "pediatric team", "#f43f5e"))):
+        x = 20 + i * 136
+        p.append(_arrow(120 + i * 100, 206, x + 64, 236, c) + _box(x, 238, 128, 92, c, [(a, "#ffffff", True), (b, "#e2e8f0", False), (d, "#e2e8f0", False)], 15))
+    p.append(_arrow(220, 330, 220, 352, "#38bdf8") + _arrow(356, 330, 320, 352, "#f43f5e") + _box(20, 354, 400, 96, "#a78bfa", [("3. HOSPITAL", "#ffffff", True), ("anesthetist, consent confirmed", "#e2e8f0", False), ("all treatment in one sitting", "#e2e8f0", False), ("minimum three persons", "#e2e8f0", False)], 16))
+    p.append(_panel(440, 50, 360, 400, "FOUR THINGS ARE WATCHED", "#f43f5e"))
+    p.append('<rect x="470" y="150" width="300" height="16" rx="7" fill="#475569"/><path d="M620 166 V188 M570 190 H670" stroke="#64748b" stroke-width="8"/><circle cx="500" cy="130" r="19" fill="#fcd5b5"/><path d="M522 150 V128 Q524 114 542 114 H720 Q750 118 754 150 Z" fill="#38bdf8"/><path d="M500 110 Q504 88 540 86" fill="none" stroke="#e2e8f0" stroke-width="5"/><rect x="494" y="106" width="12" height="13" fill="#e2e8f0"/>')
+    p.append('<path d="M560 96 h34 l7 -14 l9 26 l8 -18 l6 6 h40" fill="none" stroke="#34d399" stroke-width="3"/>')
+    for i, (a, b, c) in enumerate((("Oxygenation", "color, pulse oximeter", "#38bdf8"), ("Ventilation", "end-tidal CO2, breath sounds", "#fbbf24"), ("Circulation", "ECG, pulse, blood pressure", "#34d399"), ("Temperature", "malignant hyperthermia", "#f43f5e"))):
+        y = 224 + i * 56
+        p.append(f'<circle cx="466" cy="{y}" r="9" fill="{c}"/>' + _lines(486, y + 1, [a], 16.5, 18, "#ffffff") + _lines(486, y + 22, [b], 15.5, 18, "#cbd5e1"))
+    p.append(_lines(620, 440, ["Stay until discharge criteria are met"], 15.5, 18, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch68_guedel():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="GUEDEL'S STAGES OF ETHER ANESTHESIA, 1920 (TPD p815-816)")]
+    cols = ((110, 108, "1. ANALGESIA", "#34d399"), (222, 108, "2. DELIRIUM", "#fbbf24"), (334, 356, "3. SURGICAL ANESTHESIA", "#38bdf8"), (694, 112, "4. PARALYSIS", "#f43f5e"))
+    for x, w, t, c in cols:
+        p.append(f'<rect x="{x}" y="48" width="{w}" height="386" rx="6" fill="{c}" fill-opacity=".1" stroke="{c}" stroke-width="1.8"/>' + _lines(x + w / 2, 72, [t], 14.5, 18, c, "middle"))
+    p.append("".join(f'<path d="M{x} 84 V434" stroke="#38bdf8" stroke-opacity=".45" stroke-width="1.5"/>' for x in (423, 512, 601)) + "".join(_lines(378 + i * 89, 102, [f"plane {i + 1}"], 15, 18, "#bae6fd", "middle") for i in range(4)))
+    p.append(_lines(14, 148, ["Breathing"], 15.5, 18, "#ffffff") + _lines(14, 228, ["Pupil"], 15.5, 18, "#ffffff") + _lines(14, 304, ["Signs"], 15.5, 18, "#ffffff"))
+    wave = lambda x, n, w, a: f'<path d="M{x} 144 ' + " ".join(f'q{w / 4} {-a} {w / 2} 0 q{w / 4} {a} {w / 2} 0' for _ in range(n)) + '" fill="none" stroke="#ffffff" stroke-width="2.8"/>'
+    p.append(wave(122, 3, 28, 26) + '<path d="M232 144 l8 -26 l7 44 l9 -30 l10 12 h22 l6 -28 l8 46 l8 -18 h8" fill="none" stroke="#ffffff" stroke-width="2.8"/>')
+    p.append(wave(342, 3, 25, 32) + wave(431, 3, 25, 28) + wave(520, 3, 25, 18) + wave(609, 3, 25, 9) + '<path d="M702 144 H798" stroke="#ffffff" stroke-width="2.8"/>')
+    for x, r in ((164, 8), (276, 15), (378, 7), (467, 8), (556, 13), (645, 17), (750, 21)):
+        p.append(f'<circle cx="{x}" cy="222" r="25" fill="#7dd3fc" stroke="#e2e8f0" stroke-width="2"/><circle cx="{x}" cy="222" r="{r}" fill="#0b1329"/>')
+    for x, r in ((164, ["awake,", "dream like,", "short", "procedures"]), (276, ["shouts,", "struggles,", "vomits: no", "stimulus"]), (378, ["eyeballs", "rove, then", "fix"]), (467, ["corneal and", "laryngeal", "reflex lost"]), (556, ["light", "reflex", "lost"]), (645, ["intercostals", "paralysed,", "belly", "breathing"]), (750, ["no pulse", "felt, flabby", "muscles,", "death"])):
+        p.append(_lines(x, 290, r, 14.5, 24, "#e2e8f0", "middle"))
+    p.append(_lines(276, 408, ["pass quickly"], 15, 18, "#fde68a", "middle") + _lines(512, 408, ["operate here"], 15, 18, "#bae6fd", "middle") + _lines(750, 408, ["never enter"], 15, 18, "#fecdd3", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch68_drugs():
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="ANESTHETIC DRUGS AND WHY THIOPENTONE IS SHORT ACTING (TPD p816-818)")]
+    p.append(_panel(20, 48, 400, 396, "CLASSIFICATION", "#38bdf8"))
+    p.append(_box(36, 84, 368, 36, "#38bdf8", [("INHALATION", "#ffffff", True)], 16) + _lines(48, 146, ["Gas: nitrous oxide (MAC 105%)", "Liquids: ether, halothane, isoflurane,", "desflurane, sevoflurane"], 16, 25, "#e2e8f0"))
+    p.append(_box(36, 214, 368, 36, "#f43f5e", [("INTRAVENOUS", "#ffffff", True)], 16))
+    for i, (a, b) in enumerate((("Thiopentone", "3-5 mg/kg, 2.5%"), ("Propofol", "2 mg/kg, 1%"), ("Ketamine", "1-3 mg/kg, 5 IM"), ("Diazepam", "0.2-0.3 mg/kg"), ("Midazolam", "1-2.5 mg"), ("Fentanyl", "2-4 microgram/kg"))):
+        p.append(_lines(48, 278 + i * 27, [a], 16, 20, "#ffffff") + _lines(396, 278 + i * 27, [b], 16, 20, "#fda4af", "end"))
+    p.append(_panel(436, 48, 364, 396, "REDISTRIBUTION OF ONE DOSE", "#fbbf24"))
+    p.append('<path d="M478 90 V330 H784" fill="none" stroke="#94a3b8" stroke-width="2.5"/><path d="M480 326 Q488 108 500 106 Q528 236 600 286 Q680 312 780 318" fill="none" stroke="#f43f5e" stroke-width="4"/><path d="M480 328 Q540 300 590 236 Q650 176 780 168" fill="none" stroke="#38bdf8" stroke-width="4"/><path d="M572 96 V330" stroke="#fde68a" stroke-width="2" stroke-dasharray="6,5"/>')
+    p.append(_lines(522, 130, ["brain"], 16, 18, "#fda4af") + _lines(676, 156, ["muscle and fat"], 16, 18, "#bae6fd") + _lines(580, 108, ["wakes at 6-10 min"], 15.5, 18, "#fde68a") + _lines(630, 354, ["time (curves drawn for the idea only)"], 15, 18, "#cbd5e1", "middle"))
+    p.append(_lines(454, 386, ["Asleep in 15 to 20 seconds", "The drug moves, it is not yet destroyed", "Escort needed for 12 hours"], 16, 25, "#e2e8f0"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "hosp_ch68_definition_indications_premedication" in ch_id:
+        return _svg_ch68_pillars()
+    if "hosp_ch68_procedure_monitoring_discharge" in ch_id:
+        return _svg_ch68_pathway()
+    if "hosp_ch68_stages_complications" in ch_id:
+        return _svg_ch68_guedel()
+    if "hosp_ch68_anesthetic_drugs" in ch_id:
+        return _svg_ch68_drugs()
     if "hosp_ch67_cpr_principles_adult" in ch_id:
         return _svg_ch67_cab()
     if "hosp_ch67_cpr_children_infants" in ch_id:
@@ -6882,6 +6952,22 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "hosp_ch68_definition_indications_premedication": {
+        "title": "Switching Off the House",
+        "analogy": "Sedation dims the lights. General anesthesia turns off the main switch, so somebody must stand at the door: the airway."
+    },
+    "hosp_ch68_procedure_monitoring_discharge": {
+        "title": "A Flight Checklist",
+        "analogy": "The crew checks papers, instruments and fuel before take off, watches the dials in the air, and stays until every passenger is off."
+    },
+    "hosp_ch68_stages_complications": {
+        "title": "Going Down in a Lift",
+        "analogy": "The lift passes a noisy floor on its way to the quiet one. Pass delirium quickly, and never let the lift reach the basement."
+    },
+    "hosp_ch68_anesthetic_drugs": {
+        "title": "Ink in a Fountain",
+        "analogy": "Pour ink into a small bowl joined to a big tank. The bowl clears in minutes because the ink has moved, not because it is gone. That is redistribution."
+    },
     "hosp_ch67_cpr_principles_adult": {
         "title": "A Hand Pump",
         "analogy": "The tank still has water; only the motor has stopped. Work the pump by hand first, then refill the tank."
@@ -8033,6 +8119,26 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "hosp_ch68_definition_indications_premedication": [
+        {"q": "Ether, 1846?", "a": "Morton (TPD p811)."},
+        {"q": "Cardinal features?", "a": "No pain, sleep, immobility, no reflexes (TPD p811)."},
+        {"q": "Atropine is for?", "a": "Less secretion (TPD p812)."}
+    ],
+    "hosp_ch68_procedure_monitoring_discharge": [
+        {"q": "Minimum team?", "a": "Three (TPD p814)."},
+        {"q": "Monitor in an intubated patient?", "a": "End-tidal CO2 (TPD p815)."},
+        {"q": "Water after GA?", "a": "Usually after 5 hours (TPD p815)."}
+    ],
+    "hosp_ch68_stages_complications": [
+        {"q": "Guedel's year?", "a": "1920 (TPD p815)."},
+        {"q": "Plane 1 sign?", "a": "Roving eyeballs (TPD p816)."},
+        {"q": "Stage 4?", "a": "Medullary paralysis (TPD p816)."}
+    ],
+    "hosp_ch68_anesthetic_drugs": [
+        {"q": "Propofol dose?", "a": "2 mg/kg, then 9 mg/kg/hr (TPD p818)."},
+        {"q": "Why is thiopentone short?", "a": "Redistribution (TPD p817)."},
+        {"q": "MAC of N2O?", "a": "105 percent (TPD p816)."}
+    ],
     "hosp_ch67_cpr_principles_adult": [
         {"q": "C-A-B?", "a": "Compressions, Airway, Breathing (TPD p806)."},
         {"q": "Adult depth?", "a": "At least 2 inches (TPD p807)."},
