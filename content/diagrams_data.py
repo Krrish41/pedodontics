@@ -224,7 +224,7 @@ def _svg_ch55_pulpectomy():
         ("2. CLEANING AND SHAPING", "File 2-3 mm short of radiographic apex", "Minimum size 30-35; NaOCl, RC-prep"),
         ("3. OBTURATION", "Resorbable paste; chamber sealed", "Stainless steel crown; recall 1 week"),
     ]
-    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PULPECTOMY IN A PRIMARY MOLAR (TPD p658-661; TOP p357-360)")]
+    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PULPECTOMY IN A PRIMARY MOLAR (TPD4 p707-710; TOP p357-360)")]
     for i, (head, l1, l2) in enumerate(panels):
         x = 24 + i * 262
         parts.append(f'''
@@ -272,9 +272,9 @@ def _svg_ch55_obturation():
         ("PRESSURE SYRINGE", "Greenberg; Spedding and Krakow 1965", "Needle 1 mm short; withdraw 3 mm", "per quarter turn"),
         ("LENTULOSPIRAL", "Kopel 1970", "Rotated to predetermined length;", "add paste until filled"),
         ("INCREMENTAL (PLUGGER)", "Gould 1972", "Thick mix shaped like a flame,", "tapped apically with plugger"),
-        ("TUBERCULIN SYRINGE", "Aylord and Johnson 1987", "26 gauge, 3/8 inch needle;", "slow finger pressure"),
+        ("TUBERCULIN SYRINGE", "Aylard and Johnson 1987", "26 gauge, 3/8 inch needle;", "slow finger pressure"),
     ]
-    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="OBTURATION TECHNIQUES FOR PRIMARY TEETH (TPD p661-662)")]
+    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="OBTURATION TECHNIQUES FOR PRIMARY TEETH (TPD4 p710-711)")]
     for i, (name, who, l1, l2) in enumerate(methods):
         x = 24 + (i % 2) * 392
         y = 50 + (i // 2) * 206
@@ -310,8 +310,29 @@ def _svg_ch55_obturation():
     return "".join(parts)
 
 
+def _svg_ch55_lstr():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LESION STERILIZATION AND TISSUE REPAIR (TPD4 p715; AAPD p4)")]
+    p.append(_panel(20, 48, 340, 426, "PASTE ON THE FLOOR, CANALS NOT FILED"))
+    p.append('<path d="M70 176 Q64 132 100 122 Q190 104 280 122 Q316 132 310 176 L304 226 Q278 244 250 234 L262 400 Q250 412 240 400 L214 262 L166 262 L140 400 Q130 412 118 400 L130 234 Q102 244 76 226 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>')
+    p.append('<path d="M64 176 L74 118 Q190 88 306 118 L316 176 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.5"/>')
+    p.append('<rect x="122" y="150" width="136" height="48" rx="4" fill="#bae6fd"/><rect x="122" y="198" width="136" height="42" rx="4" fill="#34d399"/>')
+    p.append('<path d="M140 240 L128 392" stroke="#9f1239" stroke-width="7" stroke-linecap="round"/><path d="M240 240 L251 392" stroke="#9f1239" stroke-width="7" stroke-linecap="round"/>')
+    p.append(_lines(190, 138, ["Stainless steel crown"], 13, 16, "#0f172a", "middle") + _lines(190, 179, ["Glass ionomer"], 13, 16, "#0f172a", "middle") + _lines(190, 224, ["Antibiotic paste"], 13, 16, "#0f172a", "middle"))
+    p.append(_lines(190, 330, ["Canals", "left", "unfiled"], 13.5, 18, "#fecdd3", "middle") + _lines(190, 446, ["Repair may occur if the lesion is disinfected"], 13, 16, "#e2e8f0", "middle"))
+    p.append(_panel(376, 48, 424, 208, "THREE MIXTURE, RATIO 1 : 3 : 3", "#34d399"))
+    for y, n, t in ((94, 1, "Ciprofloxacin"), (134, 3, "Metronidazole (or ornidazole)"), (174, 3, "Minocycline (AAPD: clindamycin)")):
+        for k in range(n):
+            p.append(f'<rect x="{396 + k * 30}" y="{y}" width="24" height="24" rx="4" fill="#34d399"/>')
+        p.append(_lines(498, y + 17, [t], 14, 16))
+    p.append(_lines(588, 234, ["Rifampicin of the four mixture discolors the tooth"], 13, 16, "#fbbf24", "middle"))
+    p.append(_panel(376, 268, 424, 206, "STEPS", "#38bdf8"))
+    p.append(_lines(396, 324, ["1. Access cavity and mechanical debridement", "2. Clean walls: EDTA (AAPD: 37% phosphoric acid)", "3. Cover the pulpal floor with the paste", "4. Glass ionomer, then steel crown (AAPD)"], 14.5, 32))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def _svg_ch55_apexification():
-    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="APEXIFICATION: CALCIUM HYDROXIDE VERSUS MTA APICAL PLUG (TPD p665-666)") + '''
+    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="APEXIFICATION: CALCIUM HYDROXIDE VERSUS MTA APICAL PLUG (TPD4 p716-717)") + '''
             <rect x="24" y="50" width="380" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
             <text x="214" y="74" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">A. CALCIUM HYDROXIDE</text>
             <path d="M150 96 L278 96 L272 200 L286 410 L262 410 L240 220 L188 220 L166 410 L142 410 L156 200 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>
@@ -10169,6 +10190,8 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch54_cvek_apexogenesis()
     if "pulp_ch55_pulpectomy_primary_teeth" in ch_id:
         return _svg_ch55_pulpectomy()
+    if "pulp_ch55_lstr_newer_pastes" in ch_id:
+        return _svg_ch55_lstr()
     if "pulp_ch55_obturation_materials" in ch_id:
         return _svg_ch55_obturation()
     if "pulp_ch55_apexification" in ch_id:
@@ -11892,6 +11915,10 @@ LAYMAN_ANALOGIES = {
     "pulp_ch55_obturation_materials": {
         "title": "Temporary Filler in a Wall Due for Demolition",
         "analogy": "If a wall is going to be knocked down for a new one, you patch its holes with a soft filler that crumbles away with it, never with steel rods that would block the new wall. Primary root fillings must likewise resorb with the root and spare the permanent tooth waiting underneath, which is why gutta percha is not used."
+    },
+    "pulp_ch55_lstr_newer_pastes": {
+        "title": "Disinfect the Drain, Leave the Pipes",
+        "analogy": "Instead of scrubbing every bent pipe under an old sink, a strong cleaner is left at the drain opening to soak down. LSTR leaves antibiotics on the floor of the tooth and lets them reach the canals."
     },
     "pulp_ch55_apexification": {
         "title": "Building a Stop at the End of a Wide Pipe",
@@ -14629,25 +14656,34 @@ FLASHCARDS = {
         {"q": "AAPD partial pulpotomy depth?", "a": "1 mm to 3 mm or deeper; calcium silicate at least 1.5 mm thick (AAPD p6)."}
     ],
     "pulp_ch55_pulpectomy_primary_teeth": [
-        {"q": "Define pulpectomy (Mathewson 1995).", "a": "Complete removal of the necrotic pulp from the root canals of primary teeth and filling them with an inert resorbable material so as to maintain the tooth in the dental arch (TPD p657)."},
-        {"q": "Who gave indications for multiple visit pulpectomy?", "a": "Paterson and Curzon, 1992 (TPD p660)."},
-        {"q": "Interval between pulpectomy appointments?", "a": "5 to 7 days (TPD p661)."},
+        {"q": "Define pulpectomy (Mathewson 1995).", "a": "Complete removal of the necrotic pulp from the root canals of primary teeth and filling them with an inert resorbable material so as to maintain the tooth in the dental arch (TPD4 p706)."},
+        {"q": "Who gave indications for multiple visit pulpectomy?", "a": "Paterson and Curzon, 1992 (TPD4 p709)."},
+        {"q": "Interval between pulpectomy appointments?", "a": "5 to 7 days (TPD4 p710)."},
         {"q": "Working length in primary teeth?", "a": "2 or 3 mm short of the radiographic root length; minimum file size 30 to 35 (TOP p360)."},
         {"q": "When is LSTR preferred to pulpectomy?", "a": "When the tooth is to be maintained for less than 12 months and exhibits root resorption (AAPD p5)."}
     ],
     "pulp_ch55_obturation_materials": [
-        {"q": "Who gave ideal requirements of primary root canal filling material?", "a": "Castagnola (TPD p661)."},
-        {"q": "Pressure syringe technique?", "a": "Needle 1 mm short of apex, withdrawn 3 mm per quarter turn; Spedding and Krakow 1965 (TPD p661)."},
-        {"q": "Lentulospiral technique by?", "a": "Kopel, 1970 (TPD p662)."},
+        {"q": "Who gave ideal requirements of primary root canal filling material?", "a": "Castagnola (TPD4 p711)."},
+        {"q": "Pressure syringe technique?", "a": "Needle 1 mm short of apex, withdrawn 3 mm per quarter turn; Spedding and Krakow 1965 (TPD4 p710)."},
+        {"q": "Lentulospiral technique by?", "a": "Kopel, 1970 (TPD4 p711)."},
         {"q": "KRI paste composition?", "a": "Iodoform 80.8%, camphor 4.86%, parachlorophenol 2.025%, menthol 1.215% (TOP p361)."},
-        {"q": "Why no gutta percha in primary teeth?", "a": "It is not resorbable (TOP p361)."}
+        {"q": "Why no gutta percha in primary teeth?", "a": "It is not resorbable (TOP p361)."},
+        {"q": "Bidirectional spiral?", "a": "Musikant, 1998; minimal paste passes the apex (TPD4 p711)."},
+        {"q": "Best lentulo speeds?", "a": "15,000 rpm apical third; 5,000 rpm cervical and middle thirds (TPD4 p711)."}
+    ],
+    "pulp_ch55_lstr_newer_pastes": [
+        {"q": "LSTR developed at?", "a": "Niigata University School of Dentistry (TPD4 p715)."},
+        {"q": "Three mixture and ratio?", "a": "Ciprofloxacin, metronidazole, minocycline, 1:3:3 (TPD4 p715)."},
+        {"q": "NIET stands for?", "a": "Noninstrumentation endodontic treatment (TPD4 p715)."},
+        {"q": "CF in Endoflas-CF?", "a": "Chlorophenol free (TPD4 p714)."},
+        {"q": "Calen paste is?", "a": "Radiopaque calcium hydroxide (TPD4 p714)."}
     ],
     "pulp_ch55_apexification": [
-        {"q": "Define apexification (Cohen).", "a": "A method to induce development of the root apex of an immature pulpless tooth by formation of osteocementum/bone like tissue (TPD p664)."},
-        {"q": "Ca(OH)2 placement in apexification?", "a": "2 mm short of the radiographic apex; barium sulfate for radiopacity; re-entry after 6-24 months (TPD p665)."},
-        {"q": "Frank's criteria?", "a": "Apex closed with minimum canal recession; closed with no change in root space; radiographic calcific bridge; no radiographic closure but definite stop on instrumentation (TPD p666)."},
+        {"q": "Define apexification (Cohen).", "a": "A method to induce development of the root apex of an immature pulpless tooth by formation of osteocementum/bone like tissue (TPD4 p715)."},
+        {"q": "Ca(OH)2 placement in apexification?", "a": "2 mm short of the radiographic apex; barium sulfate for radiopacity; re-entry after 6-24 months (TPD4 p716)."},
+        {"q": "Frank's criteria?", "a": "Apex closed with minimum canal recession; closed with no change in root space; radiographic calcific bridge; no radiographic closure but definite stop on instrumentation (TPD4 p717)."},
         {"q": "Which file tests the apical barrier?", "a": "Size 35 file (TOP p367)."},
-        {"q": "MTA apical plug depth and check?", "a": "Apical 3 to 4 mm; hardening checked after 2 days; recall 3-6 months (TPD p666)."}
+        {"q": "MTA apical plug depth and check?", "a": "Apical 3 to 4 mm; hardening checked after 2 days; recall 3-6 months (TPD4 p717)."}
     ],
     "surg_ch63_classification_etiology": [
         {"q": "Prevalence of dental trauma in primary and permanent teeth?", "a": "11-30 percent and 5-29 percent (TPD p737); 6-29 percent permanent (TOP p499)."},

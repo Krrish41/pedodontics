@@ -4428,8 +4428,18 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "pulp_ch55_lstr_newer_pastes": {
+        "title": "LSTR and Newer Pastes Explorer (TPD4 p714-715)",
+        "types": [
+            {"name": "Three Mixture (LSTR)", "badge": "Niigata", "hemodynamics": "Ratio 1:3:3", "summary": "Ciprofloxacin, metronidazole and minocycline on the pulpal floor; canals not filed."},
+            {"name": "Endoflas-CF", "badge": "Chlorophenol Free", "hemodynamics": "No Fixation Effect", "summary": "Made to avoid radiolucent lesions after treatment."},
+            {"name": "Calen Paste", "badge": "Ca(OH)2", "hemodynamics": "With Zinc Oxide", "summary": "Prevented pathologic root resorption and induced new bone."},
+            {"name": "Pulpotec", "badge": "Iodoform", "hemodynamics": "Anti-inflammatory", "summary": "For necrotic primary teeth and teeth with a bone lesion."},
+            {"name": "Ozonated Oil", "badge": "Oxidizing Agent", "hemodynamics": "Chandra et al.", "summary": "With zinc oxide: good clinical success at 12 months."}
+        ]
+    },
     "pulp_ch55_obturation_materials": {
-        "title": "Primary Root Canal Filling Materials Explorer (TPD p662-664; TOP p361)",
+        "title": "Primary Root Canal Filling Materials Explorer (TPD4 p712-714; TOP p361)",
         "types": [
             {
                 "name": "Zinc Oxide Eugenol",
@@ -6821,14 +6831,21 @@ SPOTTER_HOTSPOTS = [
         "title": "Dark Red, Slowly Oozing Bleeding From Radicular Stumps",
         "clue": "During a planned pulpotomy of a primary molar the canal orifices keep oozing dark blood that a moist pellet cannot stop; no periapical change on radiograph.",
         "diagnosis": "Radicular pulpitis - convert to single visit pulpectomy.",
-        "viva_pearl": "Extension of the pulpotomy, decided on the spot (TPD p658)."
+        "viva_pearl": "Extension of the pulpotomy, decided on the spot (TPD4 p707)."
+    },
+    {
+        "id": "spot_ch55_antibiotic_floor",
+        "title": "Antibiotic Paste on the Pulpal Floor, Canals Not Filed",
+        "clue": "A resorbing necrotic primary molar is opened, the walls are cleaned with EDTA and a paste of three antibiotics is spread over the pulpal floor.",
+        "diagnosis": "Lesion sterilization and tissue repair (LSTR, NIET).",
+        "viva_pearl": "Ciprofloxacin, metronidazole, minocycline 1:3:3; developed at Niigata University (TPD4 p715)."
     },
     {
         "id": "spot_ch55_blunderbuss",
         "title": "Wide Open Apex With Thin Divergent Walls",
         "clue": "Nonvital immature permanent incisor; radiograph shows a canal widening toward a wide open apex.",
         "diagnosis": "Blunderbuss canal - indication for apexification.",
-        "viva_pearl": "Ca(OH)2 2 mm short of apex, re-entry after 6 to 24 months; or MTA plug 3 to 4 mm (TPD p664-666)."
+        "viva_pearl": "Ca(OH)2 2 mm short of apex, re-entry after 6 to 24 months; or MTA plug 3 to 4 mm (TPD4 p715-717)."
     },
     {
         "id": "spot_ch63_short_crown",
@@ -9261,8 +9278,17 @@ COMPARISON_PAIRS = [
         ]
     },
     {
+        "id": "comp_ch55_lstr_pulpectomy",
+        "title": "LSTR versus Pulpectomy (TPD4 p710, p715; AAPD p4-5)",
+        "table": [
+            ["Canals", "LSTR: usually not instrumented", "Pulpectomy: filed and irrigated"],
+            ["Material", "LSTR: three mixture on the pulpal floor", "Pulpectomy: resorbable paste in the canals"],
+            ["Best for", "LSTR: tooth needed under 12 months, with resorption", "Pulpectomy: minimal or no resorption"]
+        ]
+    },
+    {
         "id": "comp_single_multiple_pulpectomy",
-        "title": "Single versus Multiple Visit Pulpectomy (TPD p658-661)",
+        "title": "Single versus Multiple Visit Pulpectomy (TPD4 p707-710)",
         "table": [
             ["Indication", "Single: uncontrollable dark red bleeding, no periapical change", "Multiple: abscess, sinus, necrosis with periapical involvement"],
             ["Visits", "Single: one", "Multiple: three, 5 to 7 days apart"]

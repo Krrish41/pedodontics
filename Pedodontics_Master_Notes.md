@@ -288,163 +288,164 @@
 283. [Newer Pulpotomy Agents: Biodentine, Portland Cement, Calcium-Enriched Mixture, Platelet-Rich Plasma, Pulpotec and Natural Agents](#pulp_ch54_newer_pulpotomy_agents) - *Pulp Therapy*
 284. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
 285. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-286. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-287. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-288. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-289. [Revascularization and Pulp Regeneration: Concepts, Stem Cells, Scaffolds and Growth Factors](#pulp_ch83_concepts_triad) - *Pulp Therapy*
-290. [Revascularization: Case Selection, Two-Appointment Protocol and Follow-up](#pulp_ch83_clinical_protocol) - *Pulp Therapy*
-291. [Revascularization: Histology of the New Tissue, Problems, Merits and Limitations](#pulp_ch83_outcomes_problems) - *Pulp Therapy*
-292. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
-293. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
-294. [Gingivitis in Children: Stages and Types](#ging_ch58_stages_types) - *Gingiva and Periodontium*
-295. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
-296. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
-297. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
-298. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
-299. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
-300. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
-301. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
-302. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
-303. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
-304. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
-305. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
-306. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
-307. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
-308. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
-309. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
-310. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
-311. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
-312. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
-313. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
-314. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
-315. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
-316. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-317. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-318. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-319. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-320. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-321. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-322. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-323. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
-324. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
-325. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
-326. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
-327. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
-328. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
-329. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-330. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-331. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-332. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-333. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
-334. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
-335. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
-336. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
-337. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
-338. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
-339. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
-340. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
-341. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
-342. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
-343. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
-344. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
-345. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
-346. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
-347. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
-348. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
-349. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
-350. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
-351. [Dental Care under General Anesthesia: Indications, ASA Status, Outpatient or Inpatient, Decision Making](#hosp_ch85_ga_decision) - *Hospital Dentistry and Drugs*
-352. [Full Mouth Rehabilitation under General Anesthesia: Step by Step and Operative Protocol](#hosp_ch85_ga_step_by_step) - *Hospital Dentistry and Drugs*
-353. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
-354. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
-355. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
-356. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
-357. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
-358. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
-359. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
-360. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
-361. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
-362. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
-363. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
-364. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
-365. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
-366. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
-367. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
-368. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
-369. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
-370. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
-371. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
-372. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
-373. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
-374. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
-375. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
-376. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
-377. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
-378. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
-379. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
-380. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
-381. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
-382. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
-383. [Presurgical Nasoalveolar Molding (PNAM): Deformity, History, Rationale, Objectives and Advantages](#special_ch86_pnam_rationale) - *Special Child*
-384. [PNAM Procedure: Preparation, Impression, Molding Plate, Taping and Activation](#special_ch86_pnam_plate_taping) - *Special Child*
-385. [PNAM Procedure: Nasal Stent, Bilateral Case, Follow-up, Complications and Modifications](#special_ch86_pnam_stent_followup) - *Special Child*
-386. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
-387. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
-388. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
-389. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
-390. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
-391. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
-392. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
-393. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
-394. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
-395. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
-396. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
-397. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
-398. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
-399. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
-400. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
-401. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
-402. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
-403. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
-404. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
-405. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
-406. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
-407. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
-408. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
-409. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
-410. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
-411. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
-412. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
-413. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
-414. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
-415. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
-416. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
-417. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
-418. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
-419. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
-420. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
-421. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
-422. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
-423. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
-424. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
-425. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
-426. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
-427. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
-428. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
-429. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
-430. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
-431. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
-432. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
-433. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
-434. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
-435. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
-436. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
-437. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
-438. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
-439. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
-440. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
-441. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
-442. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+286. [Lesion Sterilization and Tissue Repair, and Newer Obturating Pastes](#pulp_ch55_lstr_newer_pastes) - *Pulp Therapy*
+287. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+288. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+289. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+290. [Revascularization and Pulp Regeneration: Concepts, Stem Cells, Scaffolds and Growth Factors](#pulp_ch83_concepts_triad) - *Pulp Therapy*
+291. [Revascularization: Case Selection, Two-Appointment Protocol and Follow-up](#pulp_ch83_clinical_protocol) - *Pulp Therapy*
+292. [Revascularization: Histology of the New Tissue, Problems, Merits and Limitations](#pulp_ch83_outcomes_problems) - *Pulp Therapy*
+293. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
+294. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
+295. [Gingivitis in Children: Stages and Types](#ging_ch58_stages_types) - *Gingiva and Periodontium*
+296. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
+297. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
+298. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
+299. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
+300. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
+301. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
+302. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
+303. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
+304. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
+305. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
+306. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
+307. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
+308. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
+309. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
+310. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
+311. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
+312. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
+313. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
+314. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
+315. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
+316. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
+317. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+318. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+319. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+320. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+321. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+322. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+323. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+324. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
+325. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
+326. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
+327. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
+328. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
+329. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
+330. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+331. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+332. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+333. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+334. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
+335. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
+336. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
+337. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
+338. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
+339. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
+340. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
+341. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
+342. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
+343. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
+344. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
+345. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
+346. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
+347. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
+348. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
+349. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
+350. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
+351. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
+352. [Dental Care under General Anesthesia: Indications, ASA Status, Outpatient or Inpatient, Decision Making](#hosp_ch85_ga_decision) - *Hospital Dentistry and Drugs*
+353. [Full Mouth Rehabilitation under General Anesthesia: Step by Step and Operative Protocol](#hosp_ch85_ga_step_by_step) - *Hospital Dentistry and Drugs*
+354. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
+355. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
+356. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
+357. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
+358. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
+359. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
+360. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
+361. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
+362. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
+363. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
+364. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
+365. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
+366. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
+367. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
+368. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
+369. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
+370. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
+371. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
+372. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
+373. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
+374. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
+375. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
+376. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
+377. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
+378. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
+379. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
+380. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
+381. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
+382. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
+383. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
+384. [Presurgical Nasoalveolar Molding (PNAM): Deformity, History, Rationale, Objectives and Advantages](#special_ch86_pnam_rationale) - *Special Child*
+385. [PNAM Procedure: Preparation, Impression, Molding Plate, Taping and Activation](#special_ch86_pnam_plate_taping) - *Special Child*
+386. [PNAM Procedure: Nasal Stent, Bilateral Case, Follow-up, Complications and Modifications](#special_ch86_pnam_stent_followup) - *Special Child*
+387. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
+388. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
+389. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
+390. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
+391. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
+392. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
+393. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
+394. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
+395. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
+396. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
+397. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
+398. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
+399. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
+400. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
+401. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
+402. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
+403. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
+404. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
+405. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
+406. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
+407. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
+408. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
+409. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
+410. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
+411. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
+412. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
+413. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
+414. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
+415. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
+416. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
+417. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
+418. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
+419. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
+420. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
+421. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
+422. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
+423. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
+424. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
+425. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
+426. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
+427. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
+428. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
+429. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
+430. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
+431. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
+432. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
+433. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
+434. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
+435. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
+436. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
+437. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
+438. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
+439. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
+440. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
+441. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
+442. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
+443. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -50654,11 +50655,11 @@ Draw a **primary molar** with the coronal pulp removed, **Biodentine** on the st
 **Category:** Pulp Therapy | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
 
 ### High-Yield Key Points
-- Mathewson (1995): complete removal of the necrotic pulp from the root canals of primary teeth and filling them with an inert resorbable material so as to maintain the tooth in the dental arch (TPD Reference, p657).
-- Because canals are complex, accessory canals and resorption are ever present and the anatomical apex cannot be determined, the term pulp canal treatment is preferred to pulpectomy (TPD Reference, p657).
-- Rabinowitch studied 1363 canals: 5.5 visits for non-periapically involved and 7.7 visits for periapically involved teeth (TPD Reference, p657).
-- Single visit pulpectomy: on-the-spot extension of pulpotomy when stump bleeding is dark red, slowly oozing and uncontrollable but there are no periapical changes (TPD Reference, p658).
-- Multiple visit pulpectomy (Paterson and Curzon 1992): infection, abscess or chronic sinus; nonvital teeth; necrosis with periapical involvement; appointments 5 to 7 days apart (TPD Reference, p660-661).
+- Mathewson (1995): complete removal of the necrotic pulp from the root canals of primary teeth and filling them with an inert resorbable material so as to maintain the tooth in the dental arch (TPD4 Reference, p706).
+- Because canals are complex, accessory canals and resorption are ever present and the anatomical apex cannot be determined, the term pulp canal treatment is preferred to pulpectomy (TPD4 Reference, p706).
+- Rabinowitch studied 1363 canals: 5.5 visits for non-periapically involved and 7.7 visits for periapically involved teeth (TPD4 Reference, p706).
+- Single visit pulpectomy: on-the-spot extension of pulpotomy when stump bleeding is dark red, slowly oozing and uncontrollable but there are no periapical changes (TPD4 Reference, p707).
+- Multiple visit pulpectomy (Paterson and Curzon 1992): infection, abscess or chronic sinus; nonvital teeth; necrosis with periapical involvement; appointments 5 to 7 days apart (TPD4 Reference, p709-710).
 - Working length 2 or 3 mm short of the radiographic root length; canals enlarged to a minimum size 30 to 35; debridement is more chemical than mechanical (TOP Reference, p360).
 - AAPD: irrigate with chlorhexidine or 1% to 5% NaOCl or sterile water/saline; NaOCl must not be extruded; LSTR is preferred when the tooth must last less than 12 months and shows root resorption (AAPD Guideline, p4-5).
 
@@ -50674,24 +50675,24 @@ Draw a **primary molar** with the coronal pulp removed, **Biodentine** on the st
 #### 1. Likely Exam Questions, Definitions & Terminology
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define pulpectomy and give its indications and contraindications. Explain the procedure of pulpectomy in primary molars. (Textbook questionnaire items 1 and 2, *TPD Reference, p667*.)
+* **Long Essay (15 Marks):** Define pulpectomy and give its indications and contraindications. Explain the procedure of pulpectomy in primary molars. (Textbook questionnaire items 1 and 2, *TPD4 Reference, p718*.)
 * **Short Notes (5 Marks each):** (a) Root canal anatomy of primary molars; (b) Single visit versus multiple visit pulpectomy; (c) Access opening in primary teeth; (d) Lesion sterilization and tissue repair (guideline).
 * **Brief Answers (2 Marks each):** (1) Why is "pulp canal treatment" preferred to pulpectomy in primary teeth? (2) Interval between pulpectomy appointments; (3) Working length in primary teeth; (4) Who gave indications for multiple visit pulpectomy? (5) Approach for access in maxillary primary incisors.
 
 ### Formal Verbatim Definitions
-> **Pulpectomy (Mathewson 1995):** "the complete removal of the necrotic pulp from the root canals of primary teeth and filling them with an inert resorbable material so as to maintain the tooth in the dental arch." *(TPD Reference, p657)*
+> **Pulpectomy (Mathewson 1995):** "the complete removal of the necrotic pulp from the root canals of primary teeth and filling them with an inert resorbable material so as to maintain the tooth in the dental arch." *(TPD4 Reference, p706)*
 
-> **Pulpectomy (Finn):** "removal of all pulpal tissue from the coronal and radicular portions of the tooth." *(TPD Reference, p658)*
+> **Pulpectomy (Finn):** "removal of all pulpal tissue from the coronal and radicular portions of the tooth." *(TPD4 Reference, p706)*
 
 > **Pulpectomy (TOP):** "Pulpectomy involves removal of the roof and contents of the pulp chamber in order to gain access to the root canals which are debrided, enlarged and disinfected. The canals are filled with resorbable material." *(TOP Reference, p354)*
 
-> **Pulp canal treatment (TPD):** "Although, pulpectomy is the total removal of the pulp tissue from the root canals, this cannot be achieved in primary dentition, because of the complexity and irregularity of the canals, accessory canals, ever present resorption and inability to determine an anatomical apex, therefore the term pulpectomy should not be used, but rather the term pulp canal treatment should be used." *(TPD Reference, p657)*
+> **Pulp canal treatment (TPD4):** "Although, pulpectomy is the total removal of the pulp tissue from the root canals, this cannot be achieved in primary dentition, because of the complexity and irregularity of the canals, accessory canals, ever present resorption and inability to determine an anatomical apex, therefore the term pulpectomy should not be used, but rather the term pulp canal treatment should be used." *(TPD4 Reference, p706)*
 
 > **Pulpectomy (AAPD Guideline):** "Pulpectomy is a root canal procedure for pulp tissue that is irreversibly inflamed or necrotic due to caries or trauma." *(AAPD Guideline, p4)*
 
 > **Lesion sterilization/tissue repair (AAPD Guideline):** "Lesion sterilization/tissue repair (LSTR) is a procedure that usually has no instrumentation of the root canals but, instead, an antibiotic mixture is placed in the pulp chamber which is intended to disinfect the root canals." *(AAPD Guideline, p4)*
 
-### Concept and History *(TPD Reference, p657)*
+### Concept and History *(TPD4 Reference, p706)*
 * Most pulp therapy guidelines (AAPD, UK) divide pediatric endodontics into vital and nonvital therapy: if infection has spread to the radicular pulp with irreversible pulpitis the tooth is termed nonvital; treatment is **pulpectomy for primary teeth, apexification for young permanent teeth and RCT for permanent teeth**.
 * Historical view was against pulpectomy in primary teeth: **Cohen** - primary teeth not suitable for biomechanical endodontics; **Massler** - only the most dedicated pediatric dentists should attempt it; **Brauer** - impractical in children.
 * **Rabinowitch** documented **1363 root canals** on nonvital primary molars: average **5.5 visits** for non-periapically involved and **7.7 visits** for periapically involved teeth.
@@ -50701,8 +50702,8 @@ Draw a **primary molar** with the coronal pulp removed, **Biodentine** on the st
 
 | Type | Basis | Source |
 | :--- | :--- | :--- |
-| **Single visit pulpectomy** | Extension of pulpotomy; uncontrollable dark red radicular bleeding, no periapical changes | *TPD p658* |
-| **Multiple visit pulpectomy** | Infection, abscess or chronic sinus; nonvital teeth; necrosis with periapical involvement | *TPD p660* |
+| **Single visit pulpectomy** | Extension of pulpotomy; uncontrollable dark red radicular bleeding, no periapical changes | *TPD4 p707* |
+| **Multiple visit pulpectomy** | Infection, abscess or chronic sinus; nonvital teeth; necrosis with periapical involvement | *TPD4 p709* |
 | **Relative (partial) pulpectomy** | Tortuous canals and numerous accessory canals make complete removal difficult or impossible - all procedures are partial pulpectomy | *TOP p359* |
 | **Selective filing** | Resorption may have started and slender roots with thin apical ends may fracture with excessive preparation | *TOP p360* |
 | **Lesion sterilization/tissue repair (guideline)** | No instrumentation; triple antibiotic paste in the chamber | *AAPD p4* |
@@ -50736,34 +50737,36 @@ Rubber dam, first introduced by **Barnum (1864)**, is essential; it provides a c
 #### 4. Objectives, Indications & Contraindications
 
 ### Objectives
-| TPD Reference (p658) | TOP Reference (p354) | AAPD Guideline (p4) |
+| TPD4 Reference (p706) | TOP Reference (p354) | AAPD Guideline (p4) |
 | :--- | :--- | :--- |
 | Maintain the tooth free of infection | Infectious process should resolve | Radiographic infection resolves in 6 months by bone deposition; clinical signs resolve within a few weeks |
 | Biomechanically cleanse and obturate the canals | Radiographic evidence of successful filling without gross over-extension or underfilling | Same |
 | Promote physiologic root resorption | Permit resorption of primary roots and filling material at the appropriate time for normal eruption of the successor | Same |
 | Hold space for the erupting permanent tooth | No further breakdown of supporting tissues; alleviate and prevent sensitivity, pain or swelling; no internal or external root resorption or other pathology | No pathologic root resorption or furcation/apical radiolucency |
 
-### Indications *(TPD Reference, p658)*
+### Indications *(TPD4 Reference, p707)*
 * **General:** good general health with no serious disease; maximum cooperation of patient and parents.
 * **Clinical:** tooth planned for pulpotomy that shows uncontrolled pulpal hemorrhage; any primary tooth in absence of its permanent successor; any deciduous tooth with severe pulpal necrosis with no radiographic contraindication; primary teeth with necrotic pulps and minimum root resorption; pulpless primary teeth with stomas; pulpless primary teeth in hemophiliacs; pulpless primary anteriors when speech and esthetics are a factor; pulpless primary molars holding an orthodontic appliance.
 * **Radiographic:** adequate periodontal and bony support.
 
 **TOP Table 8.10 (p355):** strategically important tooth (e.g. deciduous second molar where the permanent first molar has not erupted); irreversible pulpitis; minimal periapical changes with sufficient bone support; at least 2/3rd of root length available; internal resorption without any obvious perforation.
 
-### Contraindications *(TPD Reference, p658)*
+### Contraindications *(TPD4 Reference, p707)*
 * **General:** young patient with systemic illness such as congenital ischemic heart disease, leukemia; children on long-term corticosteroid therapy.
 * **Clinical:** excessive tooth mobility; communication between the roof of the pulp chamber and the furcation; insufficient tooth structure for rubber dam isolation and extracoronal restoration.
 * **Radiographic:** external root resorption; internal root resorption in the apical 3rd; radicular cyst, dentigerous/follicular cyst with the primary tooth; inter-radicular radiolucency communicating with the gingival sulcus.
 
 **TOP Table 8.10 (p355):** systemic conditions; lack of patient cooperation; excessive mobility; non-restorable tooth.
 
-**Difference kept:** TOP lists internal resorption without obvious perforation as an indication; TPD lists internal resorption in the apical third as a contraindication.
+**Points to Remember (TPD4 p718):** single sitting pulpectomy is for a large carious exposure with frank involvement of the radicular pulp without periapical changes; multiple sitting pulpectomy is for primary teeth with pulpal necrosis or periapical changes.
 
-### Single Visit Pulpectomy - Indication *(TPD Reference, p658)*
+**Difference kept:** TOP lists internal resorption without obvious perforation as an indication; TPD4 lists internal resorption in the apical third as a contraindication.
+
+### Single Visit Pulpectomy - Indication *(TPD4 Reference, p707)*
 * Large carious exposure with frank involvement of radicular pulp but without periapical changes.
 * Primary teeth with inflammation beyond coronal pulp, shown by dark red, slowly oozing, uncontrollable hemorrhage from amputated radicular stumps.
 
-### Multiple Visit Pulpectomy - Indications (Paterson and Curzon 1992) *(TPD Reference, p660)*
+### Multiple Visit Pulpectomy - Indications (Paterson and Curzon 1992) *(TPD4 Reference, p709)*
 * Infection, an abscess or chronic sinus exists.
 * Nonvital primary teeth.
 * Teeth with necrotic pulp and periapical involvement.
@@ -50778,15 +50781,15 @@ Rubber dam, first introduced by **Barnum (1864)**, is essential; it provides a c
 
 | Item | Use | Source |
 | :--- | :--- | :--- |
-| Barbed broaches | Extirpate coronal and radicular pulp | *TPD p658, p660* |
+| Barbed broaches | Extirpate coronal and radicular pulp | *TPD4 p709* |
 | Files (gently curved) | Biomechanical preparation; enlarge several sizes past the first snug file, **minimum size 30 to 35** | *TOP p360* |
 | Sodium hypochlorite | Digests organic debris | *TOP p360* |
 | RC-prep | Produces effervescence to lift tissue from inaccessible areas | *TOP p360* |
-| Absorbent paper points | Dry the canals | *TPD p658; TOP p360* |
+| Absorbent paper points | Dry the canals | *TPD4 p709; TOP p360* |
 | Camphorated parachlorophenol (barely moist pellet) | Intracanal medicament sealed between visits in necrotic teeth | *TOP p360* |
-| Formocresol cotton pellet | Placed in chamber at the first appointment of multiple visit pulpectomy | *TPD p660* |
-| Temporary cement | Seal between appointments | *TPD p661* |
-| Stainless steel crown | Final restoration | *TPD p658, p661* |
+| Formocresol cotton pellet | Placed in chamber at the first appointment of multiple visit pulpectomy | *TPD4 p709* |
+| Temporary cement | Seal between appointments | *TPD4 p710* |
+| Stainless steel crown | Final restoration | *TPD4 p709, p710* |
 
 ### Irrigation and LSTR Medicaments *(AAPD Guideline, p3-4)*
 * No difference in success between **chlorhexidine, 1% to 5% sodium hypochlorite and sterile water/saline**; NaOCl is a potent tissue irritant and **must not be extruded beyond the apex**.
@@ -50796,22 +50799,22 @@ Rubber dam, first introduced by **Barnum (1864)**, is essential; it provides a c
 
 #### 6. Step-by-Step Procedures (Figs 55.2A to J)
 
-### A. Single Visit Pulpectomy *(TPD Reference, p658)*
+### A. Single Visit Pulpectomy *(TPD4 Reference, p709)*
 1. Tooth is anesthetized and isolated.
 2. Access cavity is prepared.
 3. Pulp chamber is deroofed.
 4. All accessible coronal and radicular pulp tissue is removed with broaches.
 5. Irrigate with saline.
 6. A diagnostic file radiograph is taken.
-7. The canals are filed with the aim of enlarging them to permit condensation of root canal filling material.
+7. The canals are filed with the aim of enlarging them to permit condensation of root canal filling material. (The 4th edition chart prints "filled" for filed, a misprint.)
 8. Flush out all debris and dentin shavings with irrigating solutions.
 9. Dry the canals with adsorbent paper points.
 10. Obturate the tooth completely sealing the coronal and radicular pulp.
 11. Place the final restoration and stainless steel crown.
 
-Figs 55.2A to J: preoperative carious tooth and radiograph; access opening; extirpation with broach; biomechanical preparation; working length radiograph; clean and enlarged canals; drying with paper point; obturating; postoperative X-ray *(TPD Reference, p659-660)*.
+Figs 55.2A to J: preoperative carious tooth and radiograph; access opening; extirpation with broach; working length radiograph; biomechanical preparation; clean and enlarged canals; drying with paper point; obturating; postoperative X-ray *(TPD4 Reference, p708-709)*.
 
-### B. Multiple Visit Pulpectomy *(TPD Reference, p660-661)*
+### B. Multiple Visit Pulpectomy *(TPD4 Reference, p709-710)*
 **First appointment (access opening):** tooth anesthetized and isolated; access cavity prepared; pulp chamber deroofed; all accessible coronal and radicular pulp removed with broaches; **formocresol cotton pellet** placed in the chamber and temporary restoration done.
 
 **Second appointment (cleaning and shaping):** appointments **5 to 7 days apart**; remove the temporary restoration; file the canals, progressively increasing file diameter to complete the biomechanical preparation (BMP); determine the working length; irrigate; **complete BMP is indicated by smooth canals with the same shape as the external walls**; irrigate and debride; dry the canals and place temporary restoration over a sterile cotton pellet in the chamber.
@@ -50854,14 +50857,14 @@ Open the chamber; enlarge orifices into receptacles; clean walls with 37% phosph
 
 #### 8. Comparison Tables
 
-### Single Visit versus Multiple Visit Pulpectomy *(TPD Reference, p658-661; TOP Reference, p360)*
+### Single Visit versus Multiple Visit Pulpectomy *(TPD4 Reference, p707-710; TOP Reference, p360)*
 | Feature | Single visit | Multiple visit |
 | :--- | :--- | :--- |
 | Pulp status | Radicular pulpitis, dark red uncontrollable bleeding | Nonvital, necrotic |
 | Periapical status | No periapical change (only inter-radicular radiolucency allowed in TOP) | Abscess, chronic sinus, periapical involvement |
 | Given by | Extension of pulpotomy | Paterson and Curzon 1992 |
 | Visits | One | Three: access, cleaning and shaping, obturation; 5 to 7 days apart |
-| Inter-visit medicament | None | Formocresol pellet (TPD) / camphorated parachlorophenol (TOP) |
+| Inter-visit medicament | None | Formocresol pellet (TPD4) / camphorated parachlorophenol (TOP) |
 
 ### Pulpectomy versus LSTR (AAPD Guideline, p4-5)
 | Feature | Pulpectomy | LSTR |
@@ -50874,10 +50877,10 @@ Open the chamber; enlarge orifices into receptacles; clean walls with 37% phosph
 
 #### 9. High-Yield Viva Pearls & Rapid Review
 
-* **Mathewson 1995** definition; **Finn** definition *(TPD p657-658)*.
-* **Rabinowitch:** 1363 canals; 5.5 and 7.7 visits *(p657)*.
-* **Paterson and Curzon 1992:** indications for multiple visit pulpectomy *(p660)*.
-* **Appointments 5 to 7 days apart; recall after 1 week** *(TPD p661)*.
+* **Mathewson 1995** definition; **Finn** definition *(TPD4 p706)*.
+* **Rabinowitch:** 1363 canals; 5.5 and 7.7 visits *(p706)*.
+* **Paterson and Curzon 1992:** indications for multiple visit pulpectomy *(p709)*.
+* **Appointments 5 to 7 days apart; recall after 1 week** *(TPD4 p710)*.
 * **Working length 2 to 3 mm short; minimum file 30 to 35** *(TOP p360)*.
 * **Barnum 1864:** rubber dam *(TOP p359)*.
 * **Canal percentages:** maxillary first molar MB bifurcation 75%; maxillary second molar 85-95%; mandibular molars mesial two canals 75% (first) and 85% (second); distal more than one canal 25% *(TOP p357)*.
@@ -50906,16 +50909,16 @@ Draw a **mandibular primary molar** in three panels: **(1) access and deroofing*
 
 
 ### High-Yield Viva Voce Pearls
-- Define pulpectomy according to Mathewson. (Answer: Complete removal of the necrotic pulp from the root canals of primary teeth and filling them with an inert resorbable material to maintain the tooth in the arch [TPD p657].)
-- Why should 'pulp canal treatment' be used instead of pulpectomy in primary teeth? (Answer: Complex irregular canals, accessory canals, ever present resorption and inability to determine an anatomical apex prevent total removal [TPD p657].)
-- What did Rabinowitch report? (Answer: 1363 canals; 5.5 visits without and 7.7 visits with periapical involvement [TPD p657].)
-- List the objectives of pulpectomy. (Answer: Keep the tooth free of infection, biomechanically cleanse and obturate the canals, promote physiologic root resorption, hold space for the successor [TPD p658].)
-- Give three clinical indications of pulpectomy. (Answer: Pulpotomy tooth with uncontrolled hemorrhage, absent successor, necrotic pulp with minimal resorption, pulpless teeth with stomas or in hemophiliacs [TPD p658].)
-- Give two radiographic contraindications. (Answer: External root resorption, internal resorption in apical third, cyst with the tooth, inter-radicular radiolucency communicating with the sulcus [TPD p658].)
-- When is single visit pulpectomy done? (Answer: When amputated radicular stumps bleed dark red, slowly oozing and uncontrollably but there are no periapical changes [TPD p658].)
-- Who gave indications for multiple visit pulpectomy? (Answer: Paterson and Curzon in 1992 [TPD p660].)
-- How far apart are pulpectomy appointments? (Answer: 5 to 7 days [TPD p661].)
-- What indicates complete biomechanical preparation? (Answer: Smooth canals with the same shape as the external walls [TPD p661].)
+- Define pulpectomy according to Mathewson. (Answer: Complete removal of the necrotic pulp from the root canals of primary teeth and filling them with an inert resorbable material to maintain the tooth in the arch [TPD4 p706].)
+- Why should 'pulp canal treatment' be used instead of pulpectomy in primary teeth? (Answer: Complex irregular canals, accessory canals, ever present resorption and inability to determine an anatomical apex prevent total removal [TPD4 p706].)
+- What did Rabinowitch report? (Answer: 1363 canals; 5.5 visits without and 7.7 visits with periapical involvement [TPD4 p706].)
+- List the objectives of pulpectomy. (Answer: Keep the tooth free of infection, biomechanically cleanse and obturate the canals, promote physiologic root resorption, hold space for the successor [TPD4 p706].)
+- Give three clinical indications of pulpectomy. (Answer: Pulpotomy tooth with uncontrolled hemorrhage, absent successor, necrotic pulp with minimal resorption, pulpless teeth with stomas or in hemophiliacs [TPD4 p707].)
+- Give two radiographic contraindications. (Answer: External root resorption, internal resorption in apical third, cyst with the tooth, inter-radicular radiolucency communicating with the sulcus [TPD4 p707].)
+- When is single visit pulpectomy done? (Answer: When amputated radicular stumps bleed dark red, slowly oozing and uncontrollably but there are no periapical changes [TPD4 p707].)
+- Who gave indications for multiple visit pulpectomy? (Answer: Paterson and Curzon in 1992 [TPD4 p709].)
+- How far apart are pulpectomy appointments? (Answer: 5 to 7 days [TPD4 p710].)
+- What indicates complete biomechanical preparation? (Answer: Smooth canals with the same shape as the external walls [TPD4 p710].)
 - What working length is used in primary teeth? (Answer: 2 or 3 mm short of the radiographic root length [TOP p360].)
 - What minimum file size is reached? (Answer: 30 to 35 [TOP p360].)
 - Why is debridement mainly chemical in primary teeth? (Answer: Many pulpal ramifications cannot be reached mechanically; NaOCl and RC-prep are used [TOP p360].)
@@ -50931,12 +50934,13 @@ Draw a **mandibular primary molar** in three panels: **(1) access and deroofing*
 **Category:** Pulp Therapy | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
 
 ### High-Yield Key Points
-- Castagnola's ideal requirements: resorbs with the root, non-irritant, stable disinfecting power, surplus resorbs, easy to insert and remove, insoluble in water, no discoloration, radiopaque, harmless to the tooth germ (TPD Reference, p661).
-- Endodontic pressure syringe: developed by Greenberg, technique by Spedding and Krakow (1965); needle 1 mm short of apex, withdrawn 3 mm with each quarter turn (TPD Reference, p661); TOP credits Camp (1984) with introducing it (TOP Reference, p360).
-- Lentulospiral technique advocated by Kopel (1970); mechanical syringe Greenberg (1971); tuberculin syringe Aylord and Johnson (1987); incremental filling Gould (1972) (TPD Reference, p661-662).
-- ZOE: discovered by Bonastre (1837), used in dentistry by Chisholm (1876), first root canal filling for primary teeth described by Sweet (1930); slow resorption is its main drawback (TPD Reference, p664).
-- Vitapex (calcium hydroxide + iodoform + oil) resorbs in 1 or 2 weeks if extruded; 96 to 100 percent success (TPD Reference, p664); TOP calls it nearly ideal (TOP Reference, p361).
+- Castagnola's ideal requirements: resorbs with the root, non-irritant, stable disinfecting power, surplus resorbs, easy to insert and remove, insoluble in water, no discoloration, radiopaque, harmless to the tooth germ (TPD4 Reference, p711).
+- Endodontic pressure syringe: developed by Greenberg, technique by Spedding and Krakow (1965); needle 1 mm short of apex, withdrawn 3 mm with each quarter turn (TPD4 Reference, p710); TOP credits Camp (1984) with introducing it (TOP Reference, p360).
+- Lentulospiral technique advocated by Kopel (1970); mechanical syringe Greenberg (1971); jiffy tubes Riffcin (1980); tuberculin syringe Aylard and Johnson (1987); incremental filling Gould (1972) (TPD4 Reference, p710-711).
+- ZOE: discovered by Bonastre (1837), used in dentistry by Chisholm (1876), first root canal filling for primary teeth described by Sweet (1930); slow resorption is its main drawback (TPD4 Reference, p712).
+- Vitapex (calcium hydroxide + iodoform + oil) resorbs in 1 or 2 weeks if extruded; 96 to 100 percent success (TPD4 Reference, p714); TOP calls it nearly ideal (TOP Reference, p361).
 - KRI paste success 84% versus ZOE 65% (Holan 1993; TOP Reference, p361); gutta percha is contraindicated in primary teeth (TOP Reference, p361).
+- Newer delivery systems: insulin syringe (2 mm short of apex), NaviTip, bidirectional spiral (Musikant 1998) and Pastinject, which gave the most optimally filled canals in Grover et al. (TPD4 Reference, p711).
 
 > [!TIP]
 > **Clinical Pearl:** The obturating paste for a primary tooth must behave like the root it fills - resorbing at the same pace, harmless to the successor beneath, and forgiving if a little is pushed past the apex - which is why gutta percha, the permanent-tooth standard, is contraindicated.
@@ -50950,19 +50954,23 @@ Draw a **mandibular primary molar** in three panels: **(1) access and deroofing*
 #### 1. Likely Exam Questions, Definitions & Terminology
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Enumerate the materials used for obturation of primary teeth and explain their ideal properties. Describe the obturation techniques. (Textbook questionnaire items 3 and 4, *TPD Reference, p667*.)
+* **Long Essay (15 Marks):** Enumerate the materials used for obturation of primary teeth and explain their ideal properties. Describe the obturation techniques. (Textbook questionnaire items 3 and 4, *TPD4 Reference, p718*.)
 * **Short Notes (5 Marks each):** (a) Zinc oxide eugenol as a root canal filling material for primary teeth; (b) Vitapex; (c) Iodoform pastes (KRI, Maisto).
-* **Brief Answers (2 Marks each):** (1) Who gave the ideal requirements? (2) Who advocated the lentulospiral technique? (3) Composition of KRI paste; (4) Why is gutta percha contraindicated? (5) Gauge of mechanical syringe needle.
+* **Brief Answers (2 Marks each):** (1) Who gave the ideal requirements? (2) Who advocated the lentulospiral technique? (3) Composition of KRI paste; (4) Why is gutta percha contraindicated? (5) Gauge of mechanical syringe needle; (6) Bidirectional spiral; (7) NaviTip; (8) Hollow tube effect.
 
 ### Formal Verbatim Definition
-> **Aim of obturation:** "The aim in obturating the root canal system is to prevent recontamination of the canal from either apical or coronal leakage and to isolate and neutralize any remaining pulpal tissue or bacteria." *(TPD Reference, p661)*
+> **Aim of obturation:** "The aim in obturating the root canal system is to prevent recontamination of the canal from either apical or coronal leakage and to isolate and neutralize any remaining pulpal tissue or bacteria." *(TPD4 Reference, p710)*
+
+> **Ultimate goal of obturation:** "The ultimate goal of endodontic obturation is to create a fluid-tight seal along the length of the root canal system, from the coronal opening to the apical termination." *(TPD4 Reference, p710)*
+
+An ideal technique offers **consistency**, is **easy to use** and can be **mastered by the user** *(TPD4 Reference, p710)*.
 
 > **Basis of the criteria (TOP):** "Developmental, anatomic and physiologic differences between the primary and permanent teeth calls for differences in the criteria for root canal filling materials." *(TOP Reference, p360)*
 
 
 #### 2. Classification of Obturating Materials and Techniques
 
-### Materials Used for Obturation (Figs 55.3A to H) *(TPD Reference, p662, table read from page)*
+### Materials Used for Obturation (Figs 55.3A to H) *(TPD4 Reference, p712-713, table read from page)*
 | Material | Composition |
 | :--- | :--- |
 | Zinc oxide eugenol | Zinc oxide powder + eugenol oil |
@@ -50971,7 +50979,7 @@ Draw a **mandibular primary molar** in three panels: **(1) access and deroofing*
 | Vitapex | Calcium hydroxide + iodoform + oil additives |
 | Walkhoff paste | Parachlorophenol + camphor + menthol |
 | KRI paste | Iodoform + camphor + parachlorophenol + menthol |
-| Maisto paste | Zinc oxide + iodoform + thymol + chlorphenolcamphor + lanolin |
+| Maisto paste | Zinc oxide + iodoform + thymol + chlorophenol camphor + lanolin |
 | Mineral trioxide aggregate | Tricalcium aluminate + tricalcium silicate + silicate oxide + tricalcium oxide + bismuth oxide |
 | Endoflas | Barium sulfate + calcium hydroxide + iodoform + zinc oxide eugenol |
 
@@ -50983,50 +50991,71 @@ Draw a **mandibular primary molar** in three panels: **(1) access and deroofing*
 | Menthol | Parachlorophenol 2.025% | Thymol 2 gm | Oily additives |
 | | Menthol 1.215% | Chlorophenol camphor 3 cc; lanolin 0.50 gms | |
 
-### Obturation Techniques *(TPD Reference, p661-662)*
+### Obturation Techniques *(TPD4 Reference, p710-711)*
 | Technique | Credited to | Year |
 | :--- | :--- | :--- |
 | Endodontic pressure syringe | Developed by Greenberg; technique described by Spedding and Krakow | 1965 |
 | Mechanical syringe | Greenberg | 1971 |
-| Tuberculin syringe (Jiffy tubes) | Aylord and Johnson; popularized by Riffcin in 1980 | 1987 |
+| Jiffy tubes | Popularized by Riffcin | 1980 |
+| Tuberculin syringe | Aylard and Johnson | 1987 |
 | Incremental filling technique | Gould | 1972 |
 | Lentulospiral technique | Kopel | 1970 |
 | Amalgam plugger | Nosonwitz (1960) and King (1984) | |
 | Paper points | Spedding | 1973 |
 | Plugging with wet cotton pellet | Donnenberg | 1974 |
-| Incremental filling with reamer | - | |
+| Reamer technique / incremental filling with reamer | - | |
+| Insulin syringe technique | Nagar et al. | 2011 (reference list) |
+| NaviTip | Ultradent | "Recently" |
+| Bidirectional spiral | Dr Barry Musikant | 1998 |
+| Pastinject | Micromega | - |
 
-**Difference kept:** TOP states that **Camp in 1984 introduced the endodontic pressure syringe** to overcome underfilling with thick ZOE *(TOP p360)*, whereas TPD credits Greenberg with developing it and Spedding and Krakow (1965) with the technique.
+**Edition difference:** the 3rd edition prints one heading, "Tuberculin syringe Jiffy tubes" *(TPD Reference, p661)*; the 4th describes them as two separate techniques *(TPD4 Reference, p710)*.
+
+**Difference kept:** TOP states that **Camp in 1984 introduced the endodontic pressure syringe** to overcome underfilling with thick ZOE *(TOP p360)*, whereas TPD4 credits Greenberg with developing it and Spedding and Krakow (1965) with the technique.
 
 
 #### 3. Governing Principles: Behaviour of Each Material
 
-### Zinc Oxide Eugenol *(TPD Reference, p664; TOP Reference, p360)*
+### Zinc Oxide Eugenol *(TPD4 Reference, p712; TOP Reference, p360)*
 * Most commonly used.
 * **Bonastre (1837)** discovered ZOE; used in dentistry by **Chisholm (1876)**; the **first root canal filling material recommended for primary teeth, described by Sweet in 1930**.
 * Said to have anti-inflammatory and analgesic properties.
-* **Limitations:** slow resorption, irritation to periapical tissues, necrosis of bone and cementum, alters the path of erupting teeth *(TPD)*; difference between its rate of resorption and that of the root *(TOP)*.
+* **Limitations:** slow resorption, irritation to periapical tissues, necrosis of bone and cementum, alters the path of erupting teeth *(TPD4)*; difference between its rate of resorption and that of the root *(TOP)*.
 * Thin mix coats the canal walls, then a thick mix is manually condensed into the lumen.
+* **Research on ZOE** *(TPD4 Reference, p712)*:
+ * **Praveen et al.:** excess forced through the apex can remain in the apical tissue during physiologic root resorption and takes a few months or even years to resorb.
+ * **Hashieh et al.:** eugenol released in the periapical zone is 10^-4 immediately after placement, falls to 10^-6 after 24 hours and reaches zero after 1 month; within these concentrations it is anti-inflammatory and analgesic. (Printed "10-4" and "10-6" without a unit; read here as powers of ten.)
+ * **Al-Ostwani et al.:** zinc oxide + **propolis (ZOP)** gave acceptable clinical and radiographic success, with faster resorption in some cases.
+ * **Chandra et al.:** zinc oxide + **ozonated oil** - bactericidal, debriding, stimulates angiogenesis, high oxidizing power; progressive periapical bone regeneration at 12 months.
+ * **Chawla et al.:** ZOE + Ca(OH)2 + **sodium fluoride** - fluoride gave a resorption rate that matched that of primary teeth.
 * Underfilling is frequently clinically acceptable; overfilling may cause a mild foreign body reaction *(TOP)*.
 
-### Iodoform Paste *(TPD Reference, p664; TOP Reference, p361)*
-* Iodoform added to obturating materials improves properties because these pastes are **bactericidal** *(TPD)*.
+### Iodoform Paste *(TPD4 Reference, p714; TOP Reference, p361)*
+* Iodoform added to obturating materials improves properties because these pastes are **bactericidal**; **Castagnola** showed they are bactericidal to microorganisms in the root canal *(TPD4)*.
+* **Disadvantages:** yellowish discoloration of the tooth and irritation to periapical tissues. Commercially available as Walkhoff paste and Maisto paste *(TPD4)*.
 * **KRI paste** resorbs rapidly, has no undesirable effects on successors in abscessed primary teeth; extruded KRI is rapidly replaced by normal tissue; long lasting bactericidal potential; does not set into a hard mass, so it can be removed for retreatment *(TOP)*.
 * **Maisto paste** has the same composition as KRI with additions; good results over many years *(TOP)*.
 
-### Calcium Hydroxide *(TPD Reference, p664; TOP Reference, p361)*
-* Since its introduction by **Herman**, used in many forms; now a prime root filling material for primary teeth, available as **Vitapex and Metapex** *(TPD)*.
-* Resorbs from within the canal **faster than physiologic root resorption**; success 80 to 90 percent *(TPD)*.
+### Calcium Hydroxide *(TPD4 Reference, p714; TOP Reference, p361)*
+* Since its introduction by **Herman**, used in many forms; now a prime root filling material for primary teeth, available as **Vitapex** (Neo Dental, Tokyo, Japan) and **Metapex** (Meta Biomed) *(TPD4)*.
+* **Antibacterial action:** liberation of **hydroxyl ions** and inactivation of enzymes in the bacterial cytoplasmic membrane *(TPD4)*.
+* **Hyperemic pulp:** Ca(OH)2 touching vital pulp remnants can trigger the cascade of **inflammatory root resorption** *(TPD4)*. Walia et al. also concluded that the type of paste can be a factor in accelerated root resorption after pulpectomy *(TPD4 Reference, p718)*.
+* Resorbs from within the canal **faster than physiologic root resorption**; success 80 to 90 percent *(TPD4)*.
 * TOP: generally not used for primary teeth alone, but the **calcium hydroxide-iodoform mixture (Vitapex, Neo Dental, Tokyo)** studied by **Fuchino and Nishino (1980)** is easy to apply, resorbs slightly faster than the root, has no toxic effect on the successor and is radiopaque - **nearly ideal**; Endoflas has a similar composition.
 
-### Vitapex *(TPD Reference, p664)*
-* When extruded into furcal or apical areas it diffuses away or is resorbed by macrophages in **1 or 2 weeks**, with no foreign body reaction.
+### Vitapex and the Hollow Tube Effect *(TPD4 Reference, p714)*
+* The book places this under the heading **"Hollow tube effect"**, without defining the term. When extruded into furcal or apical areas it diffuses away or is resorbed by macrophages in **1 or 2 weeks**, with no foreign body reaction.
 * Nurko C et al. and Kawakami T et al.: success **96 to 100 percent**.
 * Barcelos et al.: 89 percent clinical success, with evident resorption of overfilled material.
 
-### Endoflas / Endofloss - Two Books Differ
-* **TPD (p664):** Endofloss is a resorbable paste produced in **South America**, similar to Vitapex, zinc oxide and eugenol; powder of tri-iodomethane and iodine dibutilorthocresol **40.6%**, zinc oxide **56.5%**, calcium hydroxide **1.07%**, barium sulfate **1.63%**, mixed with eugenol and paramonochlorophenol liquid; hydrophilic (usable in humid canals), good seal, disinfects dentinal tubules, broad antibacterial spectrum, biocompatible; Ramar K et al. (2010): 100 percent clinical, 81.1 percent radiographic success.
+### Endoflas - Books Differ
+* **TPD4 (p714):** Endoflas ("Endofloss" in the 3rd edition, TPD p664) is a resorbable paste produced in **South America**, similar to Vitapex, zinc oxide and eugenol; powder of tri-iodomethane and iodine dibutilorthocresol **40.6%**, zinc oxide **56.5%**, calcium hydroxide **1.07%**, barium sulfate **1.63%**, mixed with eugenol and paramonochlorophenol liquid; hydrophilic (usable in humid canals), good seal, disinfects dentinal tubules, broad antibacterial spectrum, biocompatible; Ramar K et al. (2010): 100 percent clinical, 81.1 percent radiographic success.
 * **TOP (p361):** Endoflas (Sanlon Laboratories, Cali, Colombia) has a composition similar to Vitapex and is available in the United States.
+
+### Which Paste Is Most Antimicrobial? *(TPD4 Reference, p718)*
+**Navit et al. (2016):** Endoflas > ZOE > Ca(OH)2 + chlorhexidine > Ca(OH)2 + iodoform + distilled water, about equal to Metapex > saline.
+
+Newer pastes (Endoflas-CF, Calen paste, Pulpotec, aloe vera, ozonated oil) are in the next topic.
 
 ### Gutta Percha *(TOP Reference, p361)*
 Not a resorbable material, so its use is **contraindicated in primary teeth**.
@@ -51034,7 +51063,7 @@ Not a resorbable material, so its use is **contraindicated in primary teeth**.
 
 #### 4. Ideal Requirements of Root Canal Filling Material
 
-### Given by Castagnola *(TPD Reference, p661)*
+### Given by Castagnola *(TPD4 Reference, p711)*
 1. Should resorb as the primary tooth root resorbs.
 2. Should neither irritate the periapical tissues nor coagulate organic remnants in the canal.
 3. Should have a stable disinfecting power.
@@ -51062,7 +51091,7 @@ After drying, a resorbable material such as **nonreinforced ZOE, iodoform-based 
 
 #### 5. Armamentarium & Materials: Success-Rate Data
 
-### Table 55.1 - Success of Pulpectomy in Primary Molars by Filling Material *(TPD Reference, p662)*
+### Table 55.1 - Success of Pulpectomy in Primary Molars by Filling Material *(TPD4 Reference, p712)*
 | Investigator | Year | Follow-up (months) | Teeth | Material | Success |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Rabinowitch | 1953 | N/A | 1363 | Black ZOE | 99.5% (calculated) |
@@ -51080,22 +51109,46 @@ After drying, a resorbable material such as **nonreinforced ZOE, iodoform-based 
 | Coll et al. | 1999 | 3-22 | 33 | Vitapex | 100% |
 | Fuks et al. | 2002 | 6-52 | 55 | Endoflas | 70% |
 
-### ZOE Success Quoted in the Text *(TPD Reference, p664)*
+### ZOE Success Quoted in the Text *(TPD4 Reference, p712)*
 Barr et al. 82.3 percent; Gould 86.1 percent; Coll et al. 86.1 percent; Barcelos et al. 85 percent with overfilling evident even after the evaluation period. **Note:** the text gives Gould 86.1% whereas Table 55.1 gives Gould 82.9% - both printed values kept.
 
-### Instruments *(TPD Reference, p661-662; TOP Reference, p361-363)*
+### Research on Obturation Techniques *(TPD4 Reference, p711, p718)*
+| Study | Finding |
+| :--- | :--- |
+| **Aylard and Johnson; Dandashi et al.** | Lentulo spiral in a slow-speed handpiece was superior in straight and curved primary canals (in vitro) |
+| **Torres et al.** | Ca(OH)2 radiodensity in a curved canal was significantly greater with the lentulo spiral-only technique |
+| **Sigurdsson et al.** | Lentulo application was more homogeneous than injection of Ca(OH)2 paste |
+| **Deonizio et al.** | **15,000 rpm** filled the **apical third** better; **5,000 rpm** the **cervical and middle thirds** |
+| **Memarpour et al.** | Optimal filling more often with the Lentulo than with the packing technique |
+| **Grover et al.** | **Pastinject** most effective among lentulo spiral, bidirectional spiral, Pastinject and pressure syringe |
+| **Pandranki et al.** | With Endoflas, motor driven lentulo spiral and pluggers were almost equally efficient; both better than NaviTip |
+
+**Conflict kept:** most studies favour the lentulo spiral, but Grover et al. ranked Pastinject first *(p711)*.
+
+### Instruments *(TPD4 Reference, p710-711; TOP Reference, p361-363)*
 Endodontic pressure syringe (syringe barrel, threaded plunger, wrench, threaded needle); mechanical syringe with **30 gauge** needle; tuberculin syringe with standard **26 gauge, 3/8th inch** needle; endodontic plugger with rubber stop; lentulospiral on micromotor handpiece (Fig. 8.9); endodontic instrument holder (Fig. 8.10); reamer; amalgam plugger; paper points; wet cotton pellet.
 
 
 #### 6. Step-by-Step Obturation Techniques
 
-### TPD Reference Techniques *(TPD Reference, p661-662)*
-1. **Endodontic pressure syringe:** needle placed **1 mm short of the apex**; with a slow withdrawing motion the needle is withdrawn **3 mm with each quarter turn** of the screw until the canal is visibly filled at the orifice.
+### TPD4 Reference Techniques *(TPD4 Reference, p710-711)*
+1. **Endodontic pressure syringe** (syringe barrel, threaded plunger, wrench, threaded needle): needle placed **1 mm short of the apex**; with a slow withdrawing motion the needle is withdrawn **3 mm with each quarter turn** of the screw until the canal is visibly filled at the orifice. **Disadvantages:** overfill, more time, more voids.
 2. **Mechanical syringe (Greenberg 1971):** cement loaded into a syringe with a **30 gauge** needle per manufacturer's recommendation and expressed into the canal with continuous pressure while withdrawing.
-3. **Tuberculin syringe / Jiffy tubes (Aylord and Johnson 1987):** standard **26 gauge, 3/8th inch** needle; material expressed by slow finger pressure until visibly filled at the orifice; popularized by Riffcin (1980).
-4. **Incremental filling (Gould 1972):** endodontic plugger matched to canal size with rubber stop places a thick mix shaped into a **flame** corresponding to the canal, tapped gently into the apical area.
-5. **Lentulospiral (Kopel 1970):** lentulospiral dipped into the mix, introduced to its predetermined length and rotated; paste added until the canal is filled.
-6. **Others:** amalgam plugger (Nosonwitz 1960, King 1984); paper points (Spedding 1973); plugging with wet cotton pellet (Donnenberg 1974); incremental filling with reamer.
+3. **Jiffy tubes (Riffcin 1980):** standardized ZOE mix loaded into the tube, placed at the canal orifice and expressed with a **downward squeezing motion** until the orifice appears visibly filled.
+4. **Tuberculin syringe (Aylard and Johnson 1987):** standard **26 gauge, 3/8th inch** needle; material expressed by slow finger pressure until visibly filled at the orifice. **Disadvantage:** the tip is difficult to separate during injection, which may compromise filling and increase voids.
+5. **Incremental filling (Gould 1972):** endodontic plugger matched to canal size with rubber stop places a thick mix shaped into a **flame** corresponding to the canal, tapped gently into the apical area. **Disadvantages:** poor consistency of material; voids from incomplete condensation.
+6. **Reamer technique:** reamer coated with ZOE paste inserted with **clockwise** rotation and a **vibratory** motion so the material reaches the apex, then withdrawn while the clockwise rotation continues.
+7. **Insulin syringe (Nagar et al.):** homogeneous ZOE mix loaded, stopper set to the working length, needle kept about **2 mm short of the apex**; material pressed in while the needle is retrieved outward.
+8. **NaviTip (Ultradent):** thin, flexible metal tip in different lengths, with an adjustable rubber stop; it can express **Endoseal**, a syringe-delivered ZOE-based sealer.
+9. **Bidirectional spiral (Musikant 1998):** coronal spirals spin the material down toward the apex and apical spirals spin it up toward the coronal end, so a **minimal amount passes the apex**.
+10. **Pastinject (Micromega):** paste carrier with **flattened blades** that improve placement; fewest voids in Grover et al.
+11. **Lentulospiral (Kopel 1970):** dipped into the mix, introduced to its predetermined length and rotated; paste added until the canal is filled.
+ * Take a lentulo **one size smaller** than the last file (printed "last fill"). Coat the canals with a **very thin** mix, then insert the **thick** mix at **slow speed**.
+ * **Two precautions:** always work short of the working length; start the motion only after entering the canal orifice.
+ * One of the best methods for consistency, voids and filling. **Disadvantages:** overfill and instrument breakage.
+12. **Others:** amalgam plugger (Nosonwitz 1960, King 1984); paper points (Spedding 1973); plugging with wet cotton pellet (Donnenberg 1974); incremental filling with reamer.
+
+**Two books differ on the reamer:** TPD4 withdraws it with **clockwise** rotation continuing; TOP coats the walls with the reamer rotated **anticlockwise** while withdrawing.
 
 ### TOP Reference Techniques *(TOP Reference, p361-363)*
 1. Larger canals: thin mix coats the walls with a **reamer rotated anticlockwise while withdrawing slowly**, followed by a thicker mix pushed manually.
@@ -51104,7 +51157,7 @@ Endodontic pressure syringe (syringe barrel, threaded plunger, wrench, threaded 
 4. Whatever the method, prevent extrusion; check adequacy by radiograph; a small amount of ZOE forced through the foramen is left alone since it is resorbable (Fig. 8.11 - over obturation of distal root of mandibular second molar).
 5. Place a fast-set temporary cement in the chamber over the canal filling; restore with a stainless steel crown.
 
-### Final Steps (TPD third appointment, p661)
+### Final Steps (TPD4 third appointment, p710)
 Coat walls with thin watery mix using a reamer, then thick mix with lentulospirals; add fresh mix until no more can be incorporated; seal chamber with temporary restoration; recall after 1 week; final restoration and stainless steel crown.
 
 
@@ -51114,9 +51167,12 @@ Coat walls with thin watery mix using a reamer, then thick mix with lentulospira
 | :--- | :--- | :--- | :--- |
 | Underfilling | Thick ZOE mixes | Pressure syringe; underfilling often clinically acceptable | *TOP p360* |
 | Overfilling with ZOE | Material forced through foramen | Mild foreign body reaction; small excess left alone as it resorbs | *TOP p360, p363* |
-| Slow resorption of ZOE | Material property | Prefer resorbable pastes; monitor for over-retention | *TPD p664; TOP p363* |
-| Periapical irritation, bone and cementum necrosis, deflected successor | ZOE extrusion | Avoid extrusion | *TPD p664* |
-| Overfilled Vitapex | Extrusion | Resorbs in 1 or 2 weeks, no foreign body reaction | *TPD p664* |
+| Slow resorption of ZOE | Material property | Prefer resorbable pastes; monitor for over-retention | *TPD4 p712; TOP p363* |
+| Periapical irritation, bone and cementum necrosis, deflected successor | ZOE extrusion | Avoid extrusion | *TPD4 p712* |
+| Overfilled Vitapex | Extrusion | Resorbs in 1 or 2 weeks, no foreign body reaction | *TPD4 p714* |
+| Overfill and broken lentulo | Working to full length; starting outside the orifice | Work short of the working length; start only inside the orifice | *TPD4 p711* |
+| Voids | Tuberculin tip separation; poor condensation; pressure syringe | Lentulo spiral or Pastinject | *TPD4 p710-711* |
+| Yellowish tooth | Iodoform paste | Weigh in anterior teeth (extra) | *TPD4 p714* |
 | Wrong lentulo rotation | Material pulled out of canal | Check rotation direction | *TOP p363* |
 | Gutta percha in primary teeth | Non-resorbable | Contraindicated | *TOP p361* |
 
@@ -51138,10 +51194,10 @@ Coat walls with thin watery mix using a reamer, then thick mix with lentulospira
 
 Vitapex - Neo Dental Chemical Products Co. Ltd., Tokyo, Japan (2000).
 
-### ZOE versus Vitapex versus KRI *(TPD Reference, p662-664; TOP Reference, p361)*
+### ZOE versus Vitapex versus KRI *(TPD4 Reference, p712-714; TOP Reference, p361)*
 | Feature | ZOE | Vitapex | KRI paste |
 | :--- | :--- | :--- | :--- |
-| Resorption | Slower than root | Faster than root (TPD) / slightly faster (TOP) | Rapid |
+| Resorption | Slower than root | Faster than root (TPD4) / slightly faster (TOP) | Rapid |
 | Extruded material | Foreign body reaction, may deflect successor | Resorbed in 1 or 2 weeks | Rapidly replaced by normal tissue |
 | Success | 65% (Holan 1993) to 86.1% | 96 to 100% | 84% (Holan 1993) to 95.6% |
 | Sets hard | Yes | No | No - removable for retreatment |
@@ -51149,10 +51205,12 @@ Vitapex - Neo Dental Chemical Products Co. Ltd., Tokyo, Japan (2000).
 
 #### 9. High-Yield Viva Pearls & Rapid Review
 
-* **Castagnola** gave the ideal requirements *(TPD p661)*.
-* **ZOE:** Bonastre 1837, Chisholm 1876, Sweet 1930 *(p664)*.
-* **Kopel 1970** lentulospiral; **Gould 1972** incremental; **Greenberg 1971** mechanical syringe; **Spedding and Krakow 1965** pressure syringe *(p661-662)*.
-* **Needle numbers:** pressure syringe 1 mm short, withdrawn 3 mm per quarter turn; mechanical syringe 30 gauge; tuberculin 26 gauge 3/8 inch *(p661)*.
+* **Castagnola** gave the ideal requirements *(TPD4 p711)*.
+* **ZOE:** Bonastre 1837, Chisholm 1876, Sweet 1930 *(p712)*.
+* **Kopel 1970** lentulospiral; **Gould 1972** incremental; **Greenberg 1971** mechanical syringe; **Spedding and Krakow 1965** pressure syringe *(p710-711)*.
+* **Needle numbers:** pressure syringe 1 mm short, withdrawn 3 mm per quarter turn; mechanical syringe 30 gauge; tuberculin 26 gauge 3/8 inch *(p710)*.
+* **Newer systems:** insulin syringe 2 mm short; bidirectional spiral, Musikant 1998; Pastinject has flattened blades *(TPD4 p711)*.
+* **Lentulo speed:** 15,000 rpm for the apical third, 5,000 rpm for the cervical and middle thirds *(TPD4 p711)*.
 * **KRI:** iodoform 80.8%, camphor 4.86%, parachlorophenol 2.025%, menthol 1.215% *(TOP p361)*.
 * **Vitapex** syringe up to 1/5 the distance from the apex *(TOP p363)*.
 * **Catch question:** Which property is met by none of ZOE, Vitapex and KRI in Table 8.12? Resorbs at the same rate as the tooth *(TOP p363)*.
@@ -51165,13 +51223,17 @@ Draw a **primary molar root** with four labelled inset methods: **pressure syrin
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Obturation Techniques for Primary Teeth (TPD Reference, p661-662)
+##### Obturation Techniques for Primary Teeth (TPD4 Reference, p710-711)
 
 | Technique | Credited to | Key number |
 | --- | --- | --- |
 | Endodontic pressure syringe | Greenberg; Spedding and Krakow 1965 | 1 mm short; withdraw 3 mm per quarter turn |
 | Mechanical syringe | Greenberg 1971 | 30 gauge needle |
-| Tuberculin syringe (Jiffy tubes) | Aylord and Johnson 1987 | 26 gauge, 3/8 inch needle |
+| Jiffy tubes | Riffcin 1980 | Downward squeezing motion |
+| Tuberculin syringe | Aylard and Johnson 1987 | 26 gauge, 3/8 inch needle |
+| Insulin syringe | Nagar et al. | Needle 2 mm short of the apex |
+| Bidirectional spiral | Musikant 1998 | Minimal material past the apex |
+| Pastinject | Micromega | Flattened blades; best in Grover et al. |
 | Incremental filling | Gould 1972 | Flame-shaped thick mix with plugger |
 | Lentulospiral | Kopel 1970 | Rotated to predetermined length |
 
@@ -51181,21 +51243,219 @@ Draw a **primary molar root** with four labelled inset methods: **pressure syrin
 
 
 ### High-Yield Viva Voce Pearls
-- What is the aim of obturation? (Answer: To prevent recontamination of the canal from apical or coronal leakage and to isolate and neutralize remaining pulpal tissue or bacteria [TPD p661].)
-- Who gave the ideal requirements of a primary root canal filling material? (Answer: Castagnola [TPD p661].)
-- List four ideal requirements. (Answer: Resorbs with the root, stable disinfecting power, surplus resorbs, radiopaque, harmless to tooth germ, no discoloration, insoluble in water [TPD p661].)
-- Who described the endodontic pressure syringe technique? (Answer: Spedding and Krakow in 1965, syringe developed by Greenberg [TPD p661]; TOP credits Camp 1984 [TOP p360].)
-- How is the pressure syringe needle used? (Answer: Placed 1 mm short of the apex and withdrawn 3 mm with each quarter turn of the screw [TPD p661].)
-- Who advocated the lentulospiral technique? (Answer: Kopel in 1970 [TPD p662].)
-- What gauge needle is used in the tuberculin syringe technique? (Answer: Standard 26 gauge, 3/8th inch (Aylord and Johnson 1987) [TPD p661].)
-- Who discovered ZOE and who first recommended it for primary root canals? (Answer: Bonastre 1837 discovered it; Sweet 1930 described it for primary teeth [TPD p664].)
-- Give the limitations of ZOE. (Answer: Slow resorption, periapical irritation, necrosis of bone and cementum, alters the path of erupting teeth [TPD p664].)
-- What is the composition of Vitapex? (Answer: Calcium hydroxide, iodoform and oil additives [TPD p662; TOP p361].)
-- How long does extruded Vitapex take to resorb? (Answer: 1 or 2 weeks, with no foreign body reaction [TPD p664].)
+- What is the aim of obturation? (Answer: To prevent recontamination of the canal from apical or coronal leakage and to isolate and neutralize remaining pulpal tissue or bacteria [TPD4 p710].)
+- Who gave the ideal requirements of a primary root canal filling material? (Answer: Castagnola [TPD4 p711].)
+- List four ideal requirements. (Answer: Resorbs with the root, stable disinfecting power, surplus resorbs, radiopaque, harmless to tooth germ, no discoloration, insoluble in water [TPD4 p711].)
+- Who described the endodontic pressure syringe technique? (Answer: Spedding and Krakow in 1965, syringe developed by Greenberg [TPD4 p710]; TOP credits Camp 1984 [TOP p360].)
+- How is the pressure syringe needle used? (Answer: Placed 1 mm short of the apex and withdrawn 3 mm with each quarter turn of the screw [TPD4 p710].)
+- Who advocated the lentulospiral technique? (Answer: Kopel in 1970 [TPD4 p711].)
+- What gauge needle is used in the tuberculin syringe technique? (Answer: Standard 26 gauge, 3/8th inch (Aylard and Johnson 1987) [TPD4 p710].)
+- Who discovered ZOE and who first recommended it for primary root canals? (Answer: Bonastre 1837 discovered it; Sweet 1930 described it for primary teeth [TPD4 p712].)
+- Give the limitations of ZOE. (Answer: Slow resorption, periapical irritation, necrosis of bone and cementum, alters the path of erupting teeth [TPD4 p712].)
+- What is the composition of Vitapex? (Answer: Calcium hydroxide, iodoform and oil additives [TPD4 p712; TOP p361].)
+- How long does extruded Vitapex take to resorb? (Answer: 1 or 2 weeks, with no foreign body reaction [TPD4 p714].)
 - Give the composition of KRI paste. (Answer: Iodoform 80.8%, camphor 4.86%, parachlorophenol 2.025%, menthol 1.215% [TOP p361].)
-- What success did Holan et al. (1993) report for KRI versus ZOE? (Answer: 84% versus 65% [TPD p662; TOP p361].)
+- What success did Holan et al. (1993) report for KRI versus ZOE? (Answer: 84% versus 65% [TPD4 p712; TOP p361].)
 - Why is gutta percha contraindicated in primary teeth? (Answer: It is not resorbable [TOP p361].)
 - What is the composition of Maisto paste? (Answer: Zinc oxide 14 g, iodoform 42 g, thymol 2 g, chlorophenol camphor 3 cc, lanolin 0.50 g [TOP p361].)
+- What is the ultimate goal of obturation? (Answer: A fluid-tight seal along the length of the root canal system, from the coronal opening to the apical termination [TPD4 p710].)
+- How does the bidirectional spiral avoid overfilling? (Answer: Coronal spirals drive paste apically and apical spirals drive it coronally, so minimal material passes the apex; Musikant 1998 [TPD4 p711].)
+- Two precautions with a lentulo spiral? (Answer: Work short of the working length, and start rotation only after entering the canal orifice [TPD4 p711].)
+- How does calcium hydroxide kill bacteria? (Answer: Hydroxyl ions are released and enzymes of the bacterial cytoplasmic membrane are inactivated [TPD4 p714].)
+- Why avoid calcium hydroxide paste over a hyperemic pulp? (Answer: Contact with vital remnants can trigger inflammatory root resorption [TPD4 p714].)
+
+
+---
+
+<a id='pulp_ch55_lstr_newer_pastes'></a>
+## Lesion Sterilization and Tissue Repair, and Newer Obturating Pastes
+**Category:** Pulp Therapy | **Standard:** Short Note Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- LSTR was developed by the Niigata University School of Dentistry: damaged tissue may repair if lesions are disinfected (TPD4 Reference, p715).
+- It is also called noninstrumentation endodontic treatment (NIET) and uses a triple antibiotic paste of metronidazole, ciprofloxacin and minocycline (TPD4 Reference, p715).
+- Pinky et al.: ratio 1:3:3, one part ciprofloxacin to three parts each of metronidazole and minocycline; ornidazole can replace metronidazole (TPD4 Reference, p715).
+- Trairatvorakul and Detsomboonrat: three mixture cannot replace conventional root canal treatment (TPD4 Reference, p715).
+- AAPD uses clindamycin instead of minocycline and prefers LSTR when the tooth is needed for less than 12 months and shows root resorption (AAPD Guideline, p4-5).
+- Endoflas-CF is free of chlorophenol, Calen paste is a radiopaque calcium hydroxide, and Pulpotec has iodoform as its main component (TPD4 Reference, p714).
+- Rawi: induced periapical bleeding with MTA in nonvital deciduous molars, the clot acting as a scaffold (TPD4 Reference, p718).
+
+> [!TIP]
+> **Clinical Pearl:** LSTR treats the infection, not the canal: the paste sits on the pulpal floor and the canals are not filed, which suits a resorbing tooth needed only for a short time.
+
+> [!NOTE]
+> **Layman's Intuition — Disinfect the Drain, Leave the Pipes:**
+> Instead of scrubbing every bent pipe under an old sink, a strong cleaner is left at the drain opening to soak down. LSTR leaves antibiotics on the floor of the tooth and lets them reach the canals.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Lesion sterilization and tissue repair; (b) Triple antibiotic paste; (c) Newer obturating materials for primary teeth.
+* **Brief Answers (2 Marks each):** (1) NIET; (2) Ratio of the three mixture; (3) Endoflas-CF; (4) Calen paste; (5) Which drug of the mixture discolors teeth?
+
+### Formal Verbatim Definitions
+> **Theory of LSTR (TPD4):** "The theory behind lesion sterilization and tissue repair (LSTR) is that the repair of damaged tissue might occur if lesions are disinfected." *(TPD4 Reference, p715)*
+
+> **LSTR (AAPD Guideline):** "Lesion sterilization/tissue repair (LSTR) is a procedure that usually has no instrumentation of the root canals but, instead, an antibiotic mixture is placed in the pulp chamber which is intended to disinfect the root canals." *(AAPD Guideline, p4)*
+
+* **Origin:** Niigata University School of Dentistry.
+* **Other name:** noninstrumentation endodontic treatment (**NIET**) *(TPD4 Reference, p715)*.
+
+
+#### 2. Classification: Antibiotic Mixtures and Newer Pastes
+
+### Antibiotic Mixtures
+| Mixture | Drugs | Source |
+| :--- | :--- | :--- |
+| **Three mixture** | Metronidazole + ciprofloxacin + minocycline | *TPD4 p715* |
+| **Modified** | Ornidazole in place of metronidazole (Pinky et al.) | *TPD4 p715* |
+| **Four mixture** | Contains rifampicin; its other drugs are not listed | *TPD4 p715* |
+| **AAPD mixture** | Clindamycin + metronidazole + ciprofloxacin | *AAPD p4* |
+
+### Newer Obturating Pastes *(TPD4 Reference, p714-715)*
+| Paste | What it is |
+| :--- | :--- |
+| **Endoflas-CF** | Endoflas without chlorophenol |
+| **Calen paste with zinc oxide** | Radiopaque Ca(OH)2 thickened with zinc oxide |
+| **Pulpotec** | Iodoform is the main component |
+| **Zinc oxide + aloe vera** | Herbal additive |
+| **Zinc oxide + ozonated oil** | Ozone, an energized gaseous form of oxygen |
+| **Zinc oxide + propolis (ZOP)** | Al-Ostwani et al. *(p712)* |
+
+
+#### 3. Governing Principles: How They Work
+
+### LSTR *(TPD4 Reference, p715)*
+* The material can produce **vascular changes** in the pulp: inflammation and granulation tissue.
+* Connective tissue and macrophages undergo **metaplasia** to form osteoclast-like multinucleated giant **odontoclasts**.
+* The remaining vital pulp cells proliferate and form new pulp tissue into the coronal chamber, "so called **pulp revascularization**".
+
+### Newer Pastes *(TPD4 Reference, p714-715)*
+* **Endoflas-CF:** removing chlorophenol removes its **fixation effect**, which may affect osteoblast cells, and so avoids radiolucent lesions after treatment.
+* **Calen paste + zinc oxide:** prevented pathologic root resorption and induced new bone formation; zinc oxide gives better consistency.
+* **Pulpotec:** antiseptic, antibacterial and anti-inflammatory.
+* **Aloe vera:** enhances wound healing - macrophage recruitment, collagen synthesis, wound contraction.
+* **Ozonated oil:** strong oxidizing agent; bactericidal and fungicidal. Chandra et al. credited its success to the antibacterial and healing properties of **ozone peroxides**.
+
+### Induced Bleeding (Regenerative Approach) *(TPD4 Reference, p718)*
+**Rawi** applied a **blood clot technique** with **MTA** in nonvital deciduous molars. Inducing periapical bleeding was called a necessary step: the clot serves as a **matrix or scaffold** and brings mesenchymal stem cells from the periapical area.
+
+
+#### 4. Indications & Contraindications
+
+### LSTR *(AAPD Guideline, p4-5; the textbook lists none)*
+* **Indications:** primary tooth with irreversible pulpitis or necrosis; preferred to pulpectomy when it is to be kept for **less than 12 months** and shows **root resorption**.
+* **Contraindications:** allergy to the agents; excessive internal or external resorption; tooth nearing exfoliation; perforated pulpal floor; risk of infective endocarditis.
+
+### Pulpotec *(TPD4 Reference, p714)*
+* Necrotic primary teeth, and teeth showing a bone lesion; it helps reduce the clinical signs of infection.
+
+
+#### 5. Armamentarium & Materials
+
+| Item | Use | Source |
+| :--- | :--- | :--- |
+| **EDTA** (ethylenediaminetetraacetic acid) | Chemical cleaning of the access cavity walls | *TPD4 p715* |
+| **37% phosphoric acid** | The same step in the guideline | *AAPD p4* |
+| **Triple antibiotic paste** | Covers the pulpal floor | *TPD4 p715* |
+| **Polyethylene glycol and macrogol** | Vehicle for the paste | *AAPD p4* |
+| **10% sodium hypochlorite pellet** | Controls hemorrhage | *AAPD p4* |
+| **Light-cured GIC; stainless steel crown** | Cover and final restoration | *AAPD p4* |
+
+
+#### 6. Step-by-Step Procedure
+
+### Textbook Sequence *(TPD4 Reference, p715)*
+1. Prepare the access cavity.
+2. Mechanical debridement.
+3. Clean the walls chemically with **EDTA**.
+4. Cover the **pulpal floor** with the three mixture antibiotic paste.
+
+### Details Added by the AAPD Guideline *(p4)*
+1. Enlarge the canal orifices with a round bur into medication receptacles.
+2. Clean the walls with 37% phosphoric acid, rinse and dry.
+3. Control bleeding with a pellet in 10% sodium hypochlorite.
+4. Place the antibiotic mix over the floor.
+5. Cover with light-cured glass ionomer; restore, preferably with a stainless steel crown.
+
+
+#### 7. Evidence, Limitations & Complications
+
+| Study | Finding | Source |
+| :--- | :--- | :--- |
+| **Hoshino et al.** | Rifampicin, in the four mixture, discolors the tooth | *TPD4 p715* |
+| **Pinky et al.** | Ratio 1:3:3; ornidazole has longer action, better efficacy and slower metabolism than metronidazole | *TPD4 p715* |
+| **Trairatvorakul and Detsomboonrat** | Three mixture **cannot replace** conventional root canal treatment | *TPD4 p715* |
+| **Khairwa et al.** | Zinc oxide + aloe vera: good success; an alternative to ZOE | *TPD4 p715* |
+| **Chandra et al.** | Zinc oxide + ozonated oil: good clinical success at 12 months | *TPD4 p715* |
+
+**Discoloration, sources differ:** the textbook blames **rifampicin** *(TPD4 p715)*; the guideline warns of staining with **minocycline** and recommends mixtures without tetracycline *(AAPD p4)*.
+
+
+#### 8. Comparison Tables
+
+### LSTR in the Textbook and in the Guideline
+| Point | TPD4 Reference (p715) | AAPD Guideline (p4) |
+| :--- | :--- | :--- |
+| Third drug | Minocycline | Clindamycin |
+| Wall cleaning | EDTA | 37% phosphoric acid |
+| Staining blamed on | Rifampicin | Minocycline |
+| Place in treatment | Cannot replace root canal treatment | Preferred for short-term teeth with resorption |
+
+### Endoflas versus Endoflas-CF *(TPD4 Reference, p714)*
+| Feature | Endoflas | Endoflas-CF |
+| :--- | :--- | :--- |
+| Chlorophenol | Present in the liquid | Absent |
+| Fixation effect | Possible effect on osteoblasts | Removed |
+
+
+#### 9. High-Yield Viva Pearls & Rapid Review
+
+* **LSTR = Niigata; NIET** is the same treatment *(TPD4 p715)*.
+* **1:3:3** = ciprofloxacin : metronidazole : minocycline *(TPD4 p715)*.
+* **CF** = chlorophenol free *(TPD4 p714)*.
+* **Catch question:** are the canals filed in LSTR? No, usually not *(TPD4 p715; AAPD p4)*.
+* **Catch question:** which drug can replace metronidazole? Ornidazole *(TPD4 p715)*.
+
+
+#### 10. Must-Draw Diagram: LSTR in a Primary Molar
+
+Draw a **primary molar** with **antibiotic paste on the pulpal floor**, glass ionomer above it, a stainless steel crown, and **unfiled canals**. Beside it write the **1:3:3** drug ratio. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### LSTR versus Pulpectomy (TPD4 p710, p715; AAPD p4-5)
+
+| Feature | LSTR | Pulpectomy |
+| --- | --- | --- |
+| Canals | Usually not instrumented | Filed, irrigated and dried |
+| Material | Triple antibiotic paste on the floor | Resorbable paste in the canals |
+| Best for | Tooth needed under 12 months, with resorption | Minimal or no root resorption |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Primary molar treated by LSTR: antibiotic paste on the pulpal floor, glass ionomer, stainless steel crown, unfiled canals, with the 1:3:3 ratio.
+
+
+### High-Yield Viva Voce Pearls
+- Who developed LSTR? (Answer: Niigata University School of Dentistry [TPD4 p715].)
+- What is the theory of LSTR? (Answer: Damaged tissue might repair if lesions are disinfected [TPD4 p715].)
+- Expand NIET. (Answer: Noninstrumentation endodontic treatment [TPD4 p715].)
+- Name the three drugs in the textbook mixture. (Answer: Metronidazole, ciprofloxacin and minocycline [TPD4 p715].)
+- In what ratio are they mixed? (Answer: 1:3:3, ciprofloxacin, metronidazole, minocycline [TPD4 p715].)
+- Which drug can replace metronidazole and why? (Answer: Ornidazole; longer action, better efficacy, slower metabolism [TPD4 p715].)
+- What cleans the access cavity walls? (Answer: EDTA in the textbook [TPD4 p715]; 37% phosphoric acid in the guideline [AAPD p4].)
+- Which drug of the four mixture discolors teeth? (Answer: Rifampicin [TPD4 p715].)
+- Can three mixture replace root canal treatment? (Answer: No, according to Trairatvorakul and Detsomboonrat [TPD4 p715].)
+- Why was Endoflas-CF developed? (Answer: To remove the fixation effect of chlorophenol on osteoblasts and avoid radiolucent lesions [TPD4 p714].)
+- What is Calen paste? (Answer: A radiopaque calcium hydroxide paste; zinc oxide improves its consistency [TPD4 p714].)
+- Main component of Pulpotec? (Answer: Iodoform [TPD4 p714].)
+- How does aloe vera help healing? (Answer: Macrophage recruitment, collagen synthesis and wound contraction [TPD4 p715].)
+- What does the blood clot do in Rawi's technique? (Answer: Acts as a scaffold and brings mesenchymal stem cells from the periapical area [TPD4 p718].)
+- When does the AAPD prefer LSTR? (Answer: Tooth to be kept under 12 months and showing root resorption [AAPD p5].)
 
 
 ---
@@ -51205,12 +51465,12 @@ Draw a **primary molar root** with four labelled inset methods: **pressure syrin
 **Category:** Pulp Therapy | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
 
 ### High-Yield Key Points
-- Apexification: a method of inducing apical closure by formation of mineralized tissue in the apical region of a nonvital permanent tooth with an incompletely formed root apex (TPD Reference, p664).
-- Cohen: induce development of the root apex of an immature pulpless tooth by formation of osteocementum/bone like tissue; Morse et al. (1990) gave a similar definition (TPD Reference, p664).
-- Indicated for nonvital permanent teeth with open apex (blunderbuss canals); objective is apical closure or an apical calcific barrier against which obturation can be done (TPD Reference, p664).
-- Calcium hydroxide method: Ca(OH)2 filled 2 mm short of the radiographic apex, barium sulfate for radiopacity; re-entry after 6 to 24 months (TPD Reference, p665).
+- Apexification: a method of inducing apical closure by formation of mineralized tissue in the apical region of a nonvital permanent tooth with an incompletely formed root apex (TPD4 Reference, p715).
+- Cohen: induce development of the root apex of an immature pulpless tooth by formation of osteocementum/bone like tissue; Morse et al. (1990) gave a similar definition (TPD4 Reference, p715).
+- Indicated for nonvital permanent teeth with open apex (blunderbuss canals); objective is apical closure or an apical calcific barrier against which obturation can be done (TPD4 Reference, p715).
+- Calcium hydroxide method: Ca(OH)2 filled 2 mm short of the radiographic apex, barium sulfate for radiopacity; re-entry after 6 to 24 months (TPD4 Reference, p716).
 - Frank (1966) used calcium hydroxide with camphorated monochlorophenol (CMCP); Weine (1976) noted five possible outcomes at the 6 month recall (TOP Reference, p367).
-- MTA apical plug: tapped in at the apical 3 to 4 mm, hardening checked after 2 days, recall at 3 to 6 months (TPD Reference, p666); AAPD reports MTA plug success greater than 94% (AAPD Guideline, p7).
+- MTA apical plug: tapped in at the apical 3 to 4 mm, hardening checked after 2 days, recall at 3 to 6 months (TPD4 Reference, p717); AAPD reports MTA plug success greater than 94% (AAPD Guideline, p7).
 - Evaluation every 3 months; quality of the barrier tested with a size 35 file; barrier may take 3 months to a year or more (TOP Reference, p367-368).
 
 > [!TIP]
@@ -51225,16 +51485,16 @@ Draw a **primary molar root** with four labelled inset methods: **pressure syrin
 #### 1. Likely Exam Questions, Definitions & Terminology
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define apexification. Discuss its indications, materials and procedure, and differentiate it from apexogenesis. (Textbook questionnaire items 5 and 6, *TPD Reference, p667*.)
+* **Long Essay (15 Marks):** Define apexification. Discuss its indications, materials and procedure, and differentiate it from apexogenesis. (Textbook questionnaire items 5 and 6, *TPD4 Reference, p718*.)
 * **Short Notes (5 Marks each):** (a) Frank's criteria for apexification (questionnaire item 7); (b) MTA apical barrier versus calcium hydroxide apexification; (c) Problems in treating an immature incisor with a necrotic pulp.
 * **Brief Answers (2 Marks each):** (1) Define apexification (Cohen); (2) What is a blunderbuss canal? (3) How short of the apex is Ca(OH)2 placed? (4) When is the tooth re-entered? (5) Which file size tests the apical barrier?
 
 ### Formal Verbatim Definitions
-> **Apexification (TPD):** "It is a method of inducing apical closure by formation of a mineralized tissue in the apical region of a nonvital permanent tooth with an incompletely formed root apex." *(TPD Reference, p664)*
+> **Apexification (TPD4):** "It is a method of inducing apical closure by formation of a mineralized tissue in the apical region of a nonvital permanent tooth with an incompletely formed root apex." *(TPD4 Reference, p715)*
 
-> **Apexification (Cohen):** "It is defined as a method to induce development of the root apex of an immature pulpless tooth by formation of osteocementum/bone like tissue." *(TPD Reference, p664)*
+> **Apexification (Cohen):** "It is defined as a method to induce development of the root apex of an immature pulpless tooth by formation of osteocementum/bone like tissue." *(TPD4 Reference, p715)*
 
-> **Apexification (Morse et al. 1990):** "Apexification is a method of inducing apical closure through the formation of mineralized tissue in the apical pulp region of a nonvital tooth with an incompletely formed root and an open apex." *(TPD Reference, p664)*
+> **Apexification (Morse et al. 1990):** "Apexification is a method of inducing apical closure through the formation of mineralized tissue in the apical pulp region of a nonvital tooth with an incompletely formed root and an open apex." *(TPD4 Reference, p715)*
 
 > **Apexification (TOP, Table 8.13):** "It is the method of inducing the development of root apex in an immature pulpless tooth by formation of osteocementum or other bone like tissue." *(TOP Reference, p364)*
 
@@ -51247,7 +51507,7 @@ Draw a **primary molar root** with four labelled inset methods: **pressure syrin
 
 #### 2. Classification: Materials and Methods of Root End Closure
 
-### Materials Used *(TPD Reference, p665)*
+### Materials Used *(TPD4 Reference, p715)*
 * Zinc oxide eugenol.
 * Metacresylacetate - camphorated parachlorophenol.
 * Tricalcium phosphate + beta-tricalcium phosphate.
@@ -51267,6 +51527,8 @@ Most widely used and tested. Dry powder packed into the canal; powder with water
 2. **Regenerative endodontic treatment** (regeneration, pulp revascularization, revitalization).
 3. **Pulpectomy (conventional root canal treatment)** for apexified permanent teeth.
 
+**Print note:** the 4th edition prints "I(superscript 2)-tricalcium phosphate" for the third material *(TPD4 p715)*; the 3rd edition's beta-tricalcium phosphate *(TPD p665)* is the correct reading.
+
 
 #### 3. Governing Principles: The Problem of the Open Apex
 
@@ -51283,19 +51545,19 @@ Root canal treatment of these teeth requires a root end closure technique to for
 ### Shape after Apexification *(TOP Reference, p368)*
 The canal wall does not change during apexification; after the barrier forms the canal keeps a **reverse taper**, best suited to a **thermoplasticized** obturation technique (Fig. 8.14a, b, c).
 
-### Philosophy of Pulp Therapy in Children *(TPD Reference, p665-666)*
+### Philosophy of Pulp Therapy in Children *(TPD4 Reference, p716-717)*
 Teeth inflamed by caries do not represent a normal physiological system, so pulp treatment of primary teeth keeps them functional for a limited time. Success depends on good case selection, the child's general condition, parents' motivation, the cariogenicity of the mouth and follow-up. **The tooth is the best space maintainer and the pulp is the ideal filling material.**
 
 
 #### 4. Indications & Objectives
 
 ### Indication
-* For **nonvital permanent teeth with open apex (blunderbuss canals)** *(TPD Reference, p664)*.
+* For **nonvital permanent teeth with open apex (blunderbuss canals)** *(TPD4 Reference, p715)*.
 * Nonvital permanent teeth with incompletely formed roots *(TOP Reference, p364; AAPD Guideline, p7)*.
 * TOP Table 8.13: cases where there is no normal pulp tissue, i.e. the pulp has undergone irreversible pulpal necrosis *(p364)*.
 
 ### Objectives
-* **TPD (p664):** to induce either closure of the open apical third of the root canal or the formation of an apical calcific barrier against which obturation can be achieved.
+* **TPD4 (p715):** to induce either closure of the open apical third of the root canal or the formation of an apical calcific barrier against which obturation can be achieved.
 * **TOP (p364):** induce root end closure at the apices of immature roots as shown by periodic radiographs; no prolonged sensitivity, pain or swelling; no abnormal canal calcification, internal or external resorption, lateral root pathosis or breakdown of periradicular supporting tissues.
 * **AAPD (p7):** root end closure or an apical barrier confirmed clinically and radiographically; no external root resorption, lateral root pathosis, root fracture or periradicular breakdown; **the tooth should continue to erupt and the alveolus continue to grow with the adjacent teeth**.
 
@@ -51307,26 +51569,26 @@ Nonvital permanent teeth with incompletely formed roots; should give increased r
 
 | Item | Use | Source |
 | :--- | :--- | :--- |
-| Rubber dam, local anesthetic | Isolation | *TPD p665; TOP p367* |
-| Barbed broach | Remove debris and necrotic pulp | *TPD p665* |
-| Large reamers and files | Remove debris from the coronal half and circumferential enlargement | *TPD p665; TOP p367* |
-| Saline / sodium hypochlorite | Irrigation (repeated gentle NaOCl helps debris removal) | *TPD p665; TOP p367* |
-| Paper points | Drying | *TPD p665* |
-| Calcium hydroxide powder and saline | Fill the canal 2 mm short of the radiographic apex | *TPD p665* |
-| Barium sulfate | Added for radiopacity | *TPD p665* |
+| Rubber dam, local anesthetic | Isolation | *TPD4 p716; TOP p367* |
+| Barbed broach | Remove debris and necrotic pulp | *TPD4 p716* |
+| Large reamers and files | Remove debris from the coronal half and circumferential enlargement | *TPD4 p716; TOP p367* |
+| Saline / sodium hypochlorite | Irrigation (repeated gentle NaOCl helps debris removal) | *TPD4 p716; TOP p367* |
+| Paper points | Drying | *TPD4 p716* |
+| Calcium hydroxide powder and saline | Fill the canal 2 mm short of the radiographic apex | *TPD4 p716* |
+| Barium sulfate | Added for radiopacity | *TPD4 p716* |
 | Camphorated monochlorophenol (CMCP) | Pellet in chamber; mixed with Ca(OH)2 (Frank) | *TOP p367* |
 | Large plugger or cone-shaped instrument | Force paste to the apex | *TOP p367* |
-| MTA with distilled water; amalgam carrier | Apical plug | *TPD p666* |
-| Paper point or plugger | Tap MTA into the apical 3 to 4 mm | *TPD p666* |
-| Reinforced ZOE | Seal access after MTA, over wet cotton | *TPD p666* |
-| Gutta percha or bonded resin | Obturate the remaining canal | *TPD p666* |
+| MTA with distilled water; amalgam carrier | Apical plug | *TPD4 p717* |
+| Paper point or plugger | Tap MTA into the apical 3 to 4 mm | *TPD4 p717* |
+| Reinforced ZOE | Seal access after MTA, over wet cotton | *TPD4 p717* |
+| Gutta percha or bonded resin | Obturate the remaining canal | *TPD4 p717* |
 | Size 35 file | Test the quality of the apical barrier | *TOP p367* |
 | Absorbable collagen wound dressing | Placed at the root end when closure cannot be achieved by MTA, so MTA can be packed | *AAPD p7* |
 
 
 #### 6. Step-by-Step Procedures (Figs 55.5A to D)
 
-### A. Calcium Hydroxide Apexification - TPD *(TPD Reference, p665)*
+### A. Calcium Hydroxide Apexification - TPD4 *(TPD4 Reference, p716)*
 **First visit:**
 1. Preoperative assessment: clinical evaluation of colour, mobility, tenderness and swelling.
 2. Periapical radiograph evaluated.
@@ -51359,7 +51621,7 @@ Nonvital permanent teeth with incompletely formed roots; should give increased r
 9. When apical closure is accomplished, complete the root canal filling.
 10. If not complete, repeat cleaning and insertion of the Ca(OH)2-CMCP paste.
 
-### C. MTA Apical Barrier - TPD (comparative chart) *(TPD Reference, p666)*
+### C. MTA Apical Barrier - TPD4 (comparative chart) *(TPD4 Reference, p717)*
 1. Ca(OH)2 therapy done.
 2. After **1 to 2 weeks** of Ca(OH)2 therapy,
 3. MTA powder mixed with distilled water and carried into the canal with an **amalgam carrier**.
@@ -51381,7 +51643,7 @@ Ca(OH)2 traditionally placed for **2 weeks to 1 month** to disinfect; apical plu
 
 #### 7. Evaluation, Outcomes, Failures & Complications
 
-### Frank's Criteria for Apexification *(TPD Reference, p666)*
+### Frank's Criteria for Apexification *(TPD4 Reference, p717)*
 1. Apex is closed, through minimum recession of the canal.
 2. Apex is closed with no change in root space.
 3. Radiographically apparent calcific bridge at the apex.
@@ -51394,8 +51656,9 @@ Ca(OH)2 traditionally placed for **2 weeks to 1 month** to disinfect; apical plu
 4. Normal continuance of apical closure.
 5. Increased radiographic evidence of resolution of apical pathology.
 
-### Follow-up *(TPD Reference, p665; TOP Reference, p367-368)*
-* Apical development (Figs 55.6A to D) is monitored by comparing pre- and postoperative radiographs: formation of calcific bridge; continued apical development; absence of internal resorption or periapical radiolucency *(TPD)*.
+### Follow-up *(TPD4 Reference, p716; TOP Reference, p367-368)*
+* Apical development (Figs 55.6A to D) is monitored by comparing pre- and postoperative radiographs: formation of calcific bridge; continued apical development; absence of internal resorption or periapical radiolucency *(TPD4)*.
+* **Fig. 55.6, four calcific responses after apexification** *(TPD4 Reference, p717)*: (A) calcification **at the apex**; (B) calcification **coronal to the apex**; (C) **root growth and apical calcification**; (D) **dystrophic calcification**.
 * First evaluation after **3 months**; radiographic hard tissue is not reliable - test the barrier with a **size 35 file**; if the file penetrates easily, so will the obturating material, so reapply Ca(OH)2 *(TOP)*.
 * Little change at 3 months - recall after another 3 months; Ca(OH)2 need not be changed if it fills the canal and the coronal seal is satisfactory; any doubt requires replacement of both *(TOP)*.
 * **Shalini Gupta et al. (1999):** continued root formation in a carious non-vital immature mandibular second premolar after a **single visit** Ca(OH)2 apexification; barrier and a separate mesioapically growing root in 7 months; supports that frequent changing of Ca(OH)2 is not always required *(TOP p367-368)*.
@@ -51417,7 +51680,7 @@ Root end closure with an **MTA or other calcium silicate apical plug** has shown
 
 #### 8. Comparison Tables
 
-### MTA versus Calcium Hydroxide Apexification *(TPD Reference, p666)*
+### MTA versus Calcium Hydroxide Apexification *(TPD4 Reference, p717)*
 | Feature | MTA procedure | Calcium hydroxide procedure |
 | :--- | :--- | :--- |
 | Preliminary step | Ca(OH)2 therapy for 1 to 2 weeks | - |
@@ -51439,14 +51702,14 @@ See Topic 5 of Chapter 54 (TOP Table 8.13): apexogenesis keeps a vital pulp and 
 
 #### 9. High-Yield Viva Pearls & Rapid Review
 
-* **Definitions:** TPD, Cohen (osteocementum/bone like tissue), Morse et al. 1990 *(TPD p664)*.
-* **Blunderbuss canal** = open apex of a nonvital immature tooth *(TPD p664; TOP p364)*.
-* **Ca(OH)2 2 mm short**; BaSO4 for radiopacity; re-entry after **6 to 24 months** *(TPD p665)*.
+* **Definitions:** TPD4, Cohen (osteocementum/bone like tissue), Morse et al. 1990 *(TPD4 p715)*.
+* **Blunderbuss canal** = open apex of a nonvital immature tooth *(TPD4 p715; TOP p364)*.
+* **Ca(OH)2 2 mm short**; BaSO4 for radiopacity; re-entry after **6 to 24 months** *(TPD4 p716)*.
 * **Frank 1966:** Ca(OH)2 + CMCP; recall 1 to 3 weeks; 6 month recall *(TOP p367)*.
 * **Weine 1976:** five alternatives *(TOP p367)*.
 * **Size 35 file** tests the barrier; evaluate every 3 months *(TOP p367)*.
 * **Ca(OH)2 points:** 58% Ca(OH)2, 42% gutta percha *(TOP p367)*.
-* **MTA plug:** apical 3 to 4 mm; check after 2 days; recall 3 to 6 months *(TPD p666)*; success greater than 94% *(AAPD p7)*.
+* **MTA plug:** apical 3 to 4 mm; check after 2 days; recall 3 to 6 months *(TPD4 p717)*; success greater than 94% *(AAPD p7)*.
 * **Catch question:** Why not apicectomy for an open apex? Thin immature walls fracture *(TOP p364)*.
 
 
@@ -51457,7 +51720,7 @@ Draw **two immature incisors with blunderbuss canals**: **(A) Ca(OH)2** filling 
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Calcium Hydroxide versus MTA Apexification (TPD Reference, p666)
+##### Calcium Hydroxide versus MTA Apexification (TPD4 Reference, p717)
 
 | Feature | Calcium hydroxide | MTA apical plug |
 | --- | --- | --- |
@@ -51472,21 +51735,22 @@ Draw **two immature incisors with blunderbuss canals**: **(A) Ca(OH)2** filling 
 
 
 ### High-Yield Viva Voce Pearls
-- Define apexification. (Answer: A method of inducing apical closure by formation of a mineralized tissue in the apical region of a nonvital permanent tooth with an incompletely formed root apex [TPD p664].)
-- Give Cohen's definition of apexification. (Answer: A method to induce development of the root apex of an immature pulpless tooth by formation of osteocementum/bone like tissue [TPD p664].)
-- What is a blunderbuss canal? (Answer: The wide open apex of a nonvital immature permanent tooth; the indication for apexification [TPD p664; TOP p364].)
+- Define apexification. (Answer: A method of inducing apical closure by formation of a mineralized tissue in the apical region of a nonvital permanent tooth with an incompletely formed root apex [TPD4 p715].)
+- Give Cohen's definition of apexification. (Answer: A method to induce development of the root apex of an immature pulpless tooth by formation of osteocementum/bone like tissue [TPD4 p715].)
+- What is a blunderbuss canal? (Answer: The wide open apex of a nonvital immature permanent tooth; the indication for apexification [TPD4 p715; TOP p364].)
 - Why is apicectomy not advisable in an immature tooth? (Answer: Thin walls of immature roots are likely to fracture when sealing the apex [TOP p364].)
-- How short of the radiographic apex is calcium hydroxide placed? (Answer: 2 mm [TPD p665].)
-- What is added to calcium hydroxide for radiopacity? (Answer: Barium sulfate [TPD p665].)
-- When is the tooth re-entered after Ca(OH)2 apexification? (Answer: After 6 to 24 months [TPD p665].)
-- List Frank's criteria for apexification. (Answer: Apex closed with minimum canal recession; apex closed with no change in root space; radiographic calcific bridge; no radiographic closure but a definite stop on instrumentation [TPD p666].)
+- How short of the radiographic apex is calcium hydroxide placed? (Answer: 2 mm [TPD4 p716].)
+- What is added to calcium hydroxide for radiopacity? (Answer: Barium sulfate [TPD4 p716].)
+- When is the tooth re-entered after Ca(OH)2 apexification? (Answer: After 6 to 24 months [TPD4 p716].)
+- List Frank's criteria for apexification. (Answer: Apex closed with minimum canal recession; apex closed with no change in root space; radiographic calcific bridge; no radiographic closure but a definite stop on instrumentation [TPD4 p717].)
 - Which paste did Frank use in 1966? (Answer: Calcium hydroxide with camphorated monochlorophenol (CMCP) [TOP p367].)
 - Who described five alternatives at the 6 month recall? (Answer: Weine in 1976 [TOP p367].)
 - Which file tests the apical barrier? (Answer: Size 35 file [TOP p367].)
 - What is the composition of calcium hydroxide points? (Answer: 58% calcium hydroxide, 42% gutta percha and colouring agent [TOP p367].)
-- At what depth is MTA tapped for an apical plug? (Answer: Apical 3 to 4 mm [TPD p666].)
-- When is MTA hardening checked? (Answer: After 2 days [TPD p666].)
+- At what depth is MTA tapped for an apical plug? (Answer: Apical 3 to 4 mm [TPD4 p717].)
+- When is MTA hardening checked? (Answer: After 2 days [TPD4 p717].)
 - Which obturation technique suits the reverse taper canal after apexification? (Answer: Thermoplasticized technique [TOP p368].)
+- Name the four calcific responses after apexification. (Answer: Calcification at the apex, calcification coronal to the apex, root growth with apical calcification, dystrophic calcification [TPD4 p717].)
 - What success does the AAPD report for an MTA apical plug? (Answer: Greater than 94% [AAPD p7].)
 
 
@@ -80148,9 +80412,10 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Glutaraldehyde 2-5% (Kopel 1979); ferric sulfate 15.5%; electrosurgery 40% power, 1 s arc (TPD4 p693-695; TOP p354).
 - MTA: Torabinejad 1995, pH 10.2 to 12.5, 70 MPa; Cvek's pulpotomy: Mejare and Cvek 1978 (TPD4 p695-697).
 - Biodentine: tricalcium silicate 80.1%, final set 10.1 min against 175 min for MTA; stepwise excavation re-enters after 6 to 8 months (TPD4 p686, p701).
-- Pulpectomy (Mathewson 1995); multiple visit indications by Paterson and Curzon 1992; appointments 5 to 7 days apart (TPD p657-661).
+- Pulpectomy (Mathewson 1995); multiple visit indications by Paterson and Curzon 1992; appointments 5 to 7 days apart (TPD4 p706-710).
 - Working length 2 to 3 mm short; minimum file 30 to 35; gutta percha contraindicated in primary teeth (TOP p360-361).
-- Apexification: Ca(OH)2 2 mm short of apex, re-entry 6 to 24 months; MTA plug 3 to 4 mm, checked after 2 days (TPD p665-666).
+- Apexification: Ca(OH)2 2 mm short of apex, re-entry 6 to 24 months; MTA plug 3 to 4 mm, checked after 2 days (TPD4 p716-717).
+- LSTR (Niigata, NIET): ciprofloxacin, metronidazole, minocycline 1:3:3 on the pulpal floor after EDTA; bidirectional spiral Musikant 1998; lentulo 15,000 rpm apical third (TPD4 p711, p715).
 - Trauma: upper central incisor 37 percent; Hallet 1954 four factors; Ellis and Davey 9 classes; Andreasen 1981 four groups (TPD p737-744).
 - Avulsion: DCNA 1995 cut-offs 20 and 60 minutes; HBSS pH 7.2, 320 mOsm/kg; IADT storage order milk, HBSS, saliva, saline (TPD p759-761; IADT 2 p2).
 - Behavior management: Wright 1975; Frankl scale 1962 with Wright's symbols; tell-show-do, Addleston 1959; HOME, Jordan 1920, 3-6 years, not more than 20-30 s (TPD p215-230; TOP p146-159).
@@ -80259,16 +80524,19 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | Author / source | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **Pulpectomy** | Mathewson 1995; Finn | Pulp canal treatment preferred term (TPD p657) | Rabinowitch 1363 canals: 5.5 / 7.7 visits |
+| **Pulpectomy** | Mathewson 1995; Finn | Pulp canal treatment preferred term (TPD4 p706) | Rabinowitch 1363 canals: 5.5 / 7.7 visits |
 | **Multiple visit pulpectomy** | Paterson and Curzon 1992 | Abscess, sinus, periapical involvement | 3 visits, 5-7 days apart; recall 1 week |
 | **Cleaning and shaping** | TOP Reference | Relative pulpectomy, selective filing | WL 2-3 mm short; file 30-35 |
 | **Ideal requirements** | Castagnola | Resorbs with root, harmless to germ | None fulfils all (TOP p360) |
 | **Pressure syringe** | Greenberg; Spedding and Krakow 1965 (TOP: Camp 1984) | ZOE placement | 1 mm short, 3 mm per quarter turn |
-| **Lentulospiral / incremental** | Kopel 1970 / Gould 1972 | Paste filling | - |
+| **Lentulospiral / incremental** | Kopel 1970 / Gould 1972 | Paste filling | 15,000 rpm apical third; 5,000 rpm cervical and middle (TPD4 p711) |
+| **Jiffy tubes / tuberculin / insulin syringe** | Riffcin 1980 / Aylard and Johnson 1987 / Nagar | Paste delivery | 26 gauge tuberculin; insulin needle 2 mm short (TPD4 p710-711) |
+| **Bidirectional spiral / Pastinject** | Musikant 1998 / Micromega | Little paste past the apex / flattened blades | Pastinject best in Grover et al. (TPD4 p711) |
+| **LSTR (NIET)** | Niigata University | Antibiotic paste, no canal filing | 1:3:3 (TPD4 p715) |
 | **ZOE** | Bonastre 1837; Chisholm 1876; Sweet 1930 | Slow resorption | Holan 1993: 65% |
 | **KRI / Vitapex** | - | Resorbable iodoform pastes | KRI 84%; Vitapex 96-100%, extrusion resorbs in 1-2 weeks |
 | **Apexification (Ca(OH)2)** | Frank 1966 (CMCP); Weine 1976 | Nonvital open apex | 2 mm short; 6-24 months; size 35 file test |
-| **Apexification (MTA)** | TPD p666; AAPD p7 | Apical plug | 3-4 mm; 2 days; recall 3-6 months; above 94% |
+| **Apexification (MTA)** | TPD4 p717; AAPD p7 | Apical plug | 3-4 mm; 2 days; recall 3-6 months; above 94% |
 
 
 #### 3. Master Matrix: Traumatic Injuries to Anterior Teeth (Chapter 63)
@@ -81900,9 +82168,9 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - MTA set pH? (Answer: 12.5 [TPD4 p697].)
 - Which laser is used for pulpotomy? (Answer: Nd:YAG at 20 Hz [TPD4 p695].)
 - Define apexogenesis. (Answer: Treatment of a vital pulp by capping or pulpotomy to permit continued root growth and closure of the open apex [TPD4 p701].)
-- Who gave ideal requirements of primary root canal fillings? (Answer: Castagnola [TPD p661].)
-- Who advocated the lentulospiral technique? (Answer: Kopel, 1970 [TPD p662].)
-- List Frank's criteria for apexification. (Answer: Apex closed with minimum canal recession; closed with no change in root space; radiographic calcific bridge; definite stop on instrumentation [TPD p666].)
+- Who gave ideal requirements of primary root canal fillings? (Answer: Castagnola [TPD4 p711].)
+- Who advocated the lentulospiral technique? (Answer: Kopel, 1970 [TPD4 p711].)
+- List Frank's criteria for apexification. (Answer: Apex closed with minimum canal recession; closed with no change in root space; radiographic calcific bridge; definite stop on instrumentation [TPD4 p717].)
 - Who gave the four factors of dental trauma? (Answer: Hallet, 1954 [TPD p737].)
 - pH and osmolality of HBSS? (Answer: pH 7.2, 320 mOsm/kg [TPD p761].)
 - Root preparation for an avulsed tooth dry more than 60 minutes? (Answer: Citric acid, 2 percent stannous fluoride and doxycycline, 5 minutes each [TPD p759].)

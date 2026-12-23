@@ -20,9 +20,10 @@ CHAPTERS = [
             "Glutaraldehyde 2-5% (Kopel 1979); ferric sulfate 15.5%; electrosurgery 40% power, 1 s arc (TPD4 p693-695; TOP p354).",
             "MTA: Torabinejad 1995, pH 10.2 to 12.5, 70 MPa; Cvek's pulpotomy: Mejare and Cvek 1978 (TPD4 p695-697).",
             "Biodentine: tricalcium silicate 80.1%, final set 10.1 min against 175 min for MTA; stepwise excavation re-enters after 6 to 8 months (TPD4 p686, p701).",
-            "Pulpectomy (Mathewson 1995); multiple visit indications by Paterson and Curzon 1992; appointments 5 to 7 days apart (TPD p657-661).",
+            "Pulpectomy (Mathewson 1995); multiple visit indications by Paterson and Curzon 1992; appointments 5 to 7 days apart (TPD4 p706-710).",
             "Working length 2 to 3 mm short; minimum file 30 to 35; gutta percha contraindicated in primary teeth (TOP p360-361).",
-            "Apexification: Ca(OH)2 2 mm short of apex, re-entry 6 to 24 months; MTA plug 3 to 4 mm, checked after 2 days (TPD p665-666).",
+            "Apexification: Ca(OH)2 2 mm short of apex, re-entry 6 to 24 months; MTA plug 3 to 4 mm, checked after 2 days (TPD4 p716-717).",
+            "LSTR (Niigata, NIET): ciprofloxacin, metronidazole, minocycline 1:3:3 on the pulpal floor after EDTA; bidirectional spiral Musikant 1998; lentulo 15,000 rpm apical third (TPD4 p711, p715).",
             "Trauma: upper central incisor 37 percent; Hallet 1954 four factors; Ellis and Davey 9 classes; Andreasen 1981 four groups (TPD p737-744).",
             "Avulsion: DCNA 1995 cut-offs 20 and 60 minutes; HBSS pH 7.2, 320 mOsm/kg; IADT storage order milk, HBSS, saliva, saline (TPD p759-761; IADT 2 p2).",
             "Behavior management: Wright 1975; Frankl scale 1962 with Wright's symbols; tell-show-do, Addleston 1959; HOME, Jordan 1920, 3-6 years, not more than 20-30 s (TPD p215-230; TOP p146-159).",
@@ -115,9 +116,9 @@ CHAPTERS = [
             "MTA set pH? (Answer: 12.5 [TPD4 p697].)",
             "Which laser is used for pulpotomy? (Answer: Nd:YAG at 20 Hz [TPD4 p695].)",
             "Define apexogenesis. (Answer: Treatment of a vital pulp by capping or pulpotomy to permit continued root growth and closure of the open apex [TPD4 p701].)",
-            "Who gave ideal requirements of primary root canal fillings? (Answer: Castagnola [TPD p661].)",
-            "Who advocated the lentulospiral technique? (Answer: Kopel, 1970 [TPD p662].)",
-            "List Frank's criteria for apexification. (Answer: Apex closed with minimum canal recession; closed with no change in root space; radiographic calcific bridge; definite stop on instrumentation [TPD p666].)",
+            "Who gave ideal requirements of primary root canal fillings? (Answer: Castagnola [TPD4 p711].)",
+            "Who advocated the lentulospiral technique? (Answer: Kopel, 1970 [TPD4 p711].)",
+            "List Frank's criteria for apexification. (Answer: Apex closed with minimum canal recession; closed with no change in root space; radiographic calcific bridge; definite stop on instrumentation [TPD4 p717].)",
             "Who gave the four factors of dental trauma? (Answer: Hallet, 1954 [TPD p737].)",
             "pH and osmolality of HBSS? (Answer: pH 7.2, 320 mOsm/kg [TPD p761].)",
             "Root preparation for an avulsed tooth dry more than 60 minutes? (Answer: Citric acid, 2 percent stannous fluoride and doxycycline, 5 minutes each [TPD p759].)",
@@ -260,16 +261,19 @@ CHAPTERS = [
                 "title": "2. Master Matrix: Nonvital Pulp Therapy (Chapter 55)",
                 "content": """| Item | Author / source | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **Pulpectomy** | Mathewson 1995; Finn | Pulp canal treatment preferred term (TPD p657) | Rabinowitch 1363 canals: 5.5 / 7.7 visits |
+| **Pulpectomy** | Mathewson 1995; Finn | Pulp canal treatment preferred term (TPD4 p706) | Rabinowitch 1363 canals: 5.5 / 7.7 visits |
 | **Multiple visit pulpectomy** | Paterson and Curzon 1992 | Abscess, sinus, periapical involvement | 3 visits, 5-7 days apart; recall 1 week |
 | **Cleaning and shaping** | TOP Reference | Relative pulpectomy, selective filing | WL 2-3 mm short; file 30-35 |
 | **Ideal requirements** | Castagnola | Resorbs with root, harmless to germ | None fulfils all (TOP p360) |
 | **Pressure syringe** | Greenberg; Spedding and Krakow 1965 (TOP: Camp 1984) | ZOE placement | 1 mm short, 3 mm per quarter turn |
-| **Lentulospiral / incremental** | Kopel 1970 / Gould 1972 | Paste filling | - |
+| **Lentulospiral / incremental** | Kopel 1970 / Gould 1972 | Paste filling | 15,000 rpm apical third; 5,000 rpm cervical and middle (TPD4 p711) |
+| **Jiffy tubes / tuberculin / insulin syringe** | Riffcin 1980 / Aylard and Johnson 1987 / Nagar | Paste delivery | 26 gauge tuberculin; insulin needle 2 mm short (TPD4 p710-711) |
+| **Bidirectional spiral / Pastinject** | Musikant 1998 / Micromega | Little paste past the apex / flattened blades | Pastinject best in Grover et al. (TPD4 p711) |
+| **LSTR (NIET)** | Niigata University | Antibiotic paste, no canal filing | 1:3:3 (TPD4 p715) |
 | **ZOE** | Bonastre 1837; Chisholm 1876; Sweet 1930 | Slow resorption | Holan 1993: 65% |
 | **KRI / Vitapex** | - | Resorbable iodoform pastes | KRI 84%; Vitapex 96-100%, extrusion resorbs in 1-2 weeks |
 | **Apexification (Ca(OH)2)** | Frank 1966 (CMCP); Weine 1976 | Nonvital open apex | 2 mm short; 6-24 months; size 35 file test |
-| **Apexification (MTA)** | TPD p666; AAPD p7 | Apical plug | 3-4 mm; 2 days; recall 3-6 months; above 94% |"""
+| **Apexification (MTA)** | TPD4 p717; AAPD p7 | Apical plug | 3-4 mm; 2 days; recall 3-6 months; above 94% |"""
             },
             {
                 "title": "3. Master Matrix: Traumatic Injuries to Anterior Teeth (Chapter 63)",
