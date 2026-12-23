@@ -4703,8 +4703,122 @@ def _svg_ch33_extraoral():
     return "".join(p)
 
 
+_ARCH34 = ((16, 0, 12), (42, 12, 12), (62, 38, 13), (74, 70, 13), (81, 102, 14), (87, 140, 19), (90, 184, 20))
+
+
+def _arch34(cx, oy, k=1.2, cols=None):
+    """Occlusal arch, front at the top, teeth numbered 1 to 7."""
+    p = []
+    for i, (dx, dy, r) in enumerate(_ARCH34):
+        c = (cols or {}).get(i + 1, "#f8fafc")
+        for s in (-1, 1):
+            x, y = cx + s * dx * k, oy + dy * k
+            p.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r * k:.1f}" fill="{c}" stroke="#475569" stroke-width="2"/><text x="{x:.1f}" y="{y + 5:.1f}" font-size="14" font-weight="700" text-anchor="middle" fill="#0b1329">{i + 1}</text>')
+    return "".join(p)
+
+
+def _svg_ch34_pont():
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="ARCH WIDTH INDICES (TPD p408-409)")]
+    p.append(_panel(20, 48, 400, 356, "UPPER ARCH", "#38bdf8") + _arch34(220, 108, 1.25, {1: "#fde68a", 2: "#fde68a"}))
+    p.append('<path d="M146 196 H294" stroke="#38bdf8" stroke-width="4"/><path d="M136 283 H304" stroke="#34d399" stroke-width="4"/><path d="M220 196 V126" stroke="#f472b6" stroke-width="4"/>')
+    p.append(_lines(180, 217, ["A"], 18, 18, "#7dd3fc") + _lines(180, 305, ["B"], 18, 18, "#6ee7b7") + _lines(230, 166, ["C"], 18, 18, "#f9a8d4"))
+    p.append(_lines(220, 382, ["Yellow: four incisors added = SI"], 15.5, 18, "#fde68a", "middle"))
+    p.append(_panel(435, 48, 365, 356, "WHAT TO CALCULATE", "#fbbf24") + _lines(451, 102, ["A: premolar width, distal pits"], 16, 26, "#7dd3fc") + _lines(451, 130, ["Pont: SI x 100 / 80", "Linder Harth: SI x 100 / 85"], 16, 26))
+    p.append(_lines(451, 196, ["B: molar width, mesial pits"], 16, 26, "#6ee7b7") + _lines(451, 224, ["Both: SI x 100 / 64"], 16, 26) + _lines(451, 264, ["C: Korkhaus perpendicular"], 16, 26, "#f9a8d4") + _lines(451, 292, ["Long: proclined. Short: retroclined"], 16, 26))
+    p.append(_lines(451, 340, ["Measured less than calculated:", "expand the arch"], 16, 26, "#fde68a") + '</svg>')
+    return "".join(p)
+
+
+def _svg_ch34_carey():
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="CAREY AND ASHLEY HOWE (TPD p410-412)")]
+    p.append(_panel(20, 48, 385, 356, "BRASS WIRE, FIRST MOLAR TO FIRST MOLAR", "#38bdf8") + _arch34(212, 106, 1.25, {6: "#94a3b8", 7: "#94a3b8"}))
+    p.append('<path d="M84 258 Q92 98 212 84 Q332 98 340 258" fill="none" stroke="#fbbf24" stroke-width="4"/>')
+    p.append(_lines(212, 236, ["10 teeth added:", "5 to 5"], 16, 22, "#e2e8f0", "middle") + _lines(212, 386, ["Wire minus teeth = discrepancy"], 16, 18, "#fde68a", "middle"))
+    p.append(_panel(415, 48, 385, 172, "DISCREPANCY (mm)", "#34d399"))
+    for x, w, c, a, b in ((431, 117, "#34d399", "0 to 2.5", "strip"), (549, 117, "#fbbf24", "2.5 to 5", "extract 5s"), (667, 117, "#f43f5e", "over 5", "extract 4s")):
+        p.append(f'<rect x="{x}" y="98" width="{w}" height="46" fill="{c}"/>' + _lines(x + w / 2, 127, [a], 16, 18, "#0b1329", "middle") + _lines(x + w / 2, 172, [b], 16, 18, "#ffffff", "middle"))
+    p.append(_panel(415, 232, 385, 172, "HOWE: PMBAW / TOOTH MATERIAL x 100", "#f43f5e"))
+    for x, w, c, a, b in ((431, 117, "#f43f5e", "under 37", "extract"), (549, 117, "#fbbf24", "37 to 44", "borderline"), (667, 117, "#34d399", "44", "ideal")):
+        p.append(f'<rect x="{x}" y="280" width="{w}" height="46" fill="{c}"/>' + _lines(x + w / 2, 309, [a], 16, 18, "#0b1329", "middle") + _lines(x + w / 2, 350, [b], 16, 18, "#ffffff", "middle"))
+    p.append(_lines(607, 386, ["PMD more than PMBAW: do not expand"], 15.5, 18, "#fde68a", "middle") + '</svg>')
+    return "".join(p)
+
+
+def _svg_ch34_bolton():
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="TOOTH SIZE RATIOS (TPD p411-412)")]
+    for x, t, n, r, c in ((20, "OVERALL RATIO", 12, 91.3, "#38bdf8"), (285, "ANTERIOR RATIO", 6, 77.2, "#34d399")):
+        p.append(_panel(x, 48, 250, 356, t, c))
+        p.append(f'<rect x="{x + 20}" y="98" width="{210 * r / 100:.0f}" height="40" rx="5" fill="{c}"/><rect x="{x + 20}" y="152" width="210" height="40" rx="5" fill="#f8fafc"/>')
+        p.append(_lines(x + 30, 124, [f"lower {n}"], 16, 18, "#0b1329") + _lines(x + 30, 178, [f"upper {n}"], 16, 18, "#0b1329"))
+        p.append(_lines(x + 125, 232, [f"{r} percent"], 24, 26, "#fde68a", "middle") + _lines(x + 125, 276, ["Below this:", "upper teeth too big", "Above this:", "lower teeth too big"], 16, 27, "#e2e8f0", "middle"))
+    p.append(_panel(550, 48, 250, 356, "PECK AND PECK", "#fbbf24") + '<rect x="620" y="110" width="110" height="86" rx="34" fill="#f8fafc" stroke="#475569" stroke-width="3"/><path d="M620 212 H730" stroke="#fbbf24" stroke-width="4"/><path d="M606 110 V196" stroke="#f472b6" stroke-width="4"/>')
+    p.append(_lines(675, 232, ["MD"], 16, 18, "#fde68a", "middle") + _lines(598, 158, ["LL"], 16, 18, "#f9a8d4", "end") + _lines(675, 158, ["incisal view"], 14.5, 18, "#0b1329", "middle"))
+    p.append(_lines(675, 270, ["MD / LL x 100", "Central: 88 to 92", "Lateral: 90 to 95", "Above: strip"], 16, 28, "#e2e8f0", "middle") + '</svg>')
+    return "".join(p)
+
+
+def _svg_ch34_mixed():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="PREDICTING UNERUPTED TEETH (TPD p413, p416)")]
+    p.append(_panel(20, 48, 385, 366, "HUCKABA: CAST AND FILM", "#38bdf8"))
+    p.append('<rect x="36" y="92" width="168" height="196" rx="8" fill="#5b2636"/><rect x="220" y="92" width="168" height="196" rx="8" fill="#020617" stroke="#64748b" stroke-width="2"/>')
+    p.append(_tooth_side(120, 160, 72, "", False, 0, "#f8fafc", 44, 44) + _tooth_side(304, 158, 82, "", False, 0, "#cbd5e1", 50, 44) + _tooth_side(304, 244, 56, "", False, 0, "#94a3b8", 40, 26, False))
+    p.append('<path d="M84 122 H156" stroke="#fbbf24" stroke-width="4"/><path d="M263 122 H345" stroke="#fbbf24" stroke-width="4"/><path d="M276 280 H332" stroke="#34d399" stroke-width="4"/>')
+    p.append(_lines(166, 127, ["X1"], 17, 18, "#fde68a") + _lines(354, 127, ["X2"], 17, 18, "#fde68a") + _lines(342, 284, ["Y2"], 17, 18, "#6ee7b7") + _lines(120, 262, ["premolar hidden:", "Y1 = ?"], 15.5, 21, "#6ee7b7", "middle"))
+    p.append(_lines(120, 312, ["cast"], 15.5, 18, "#e2e8f0", "middle") + _lines(304, 312, ["film, enlarged"], 15.5, 18, "#e2e8f0", "middle") + _box(66, 330, 293, 44, "#fbbf24", [("Y1 = X1 x Y2 / X2", "#fde68a", True)], 19) + _lines(212, 399, ["9.0 x 8.0 / 10.0 = 7.2 mm"], 15.5, 18, "#e2e8f0", "middle"))
+    p.append(_panel(415, 48, 385, 366, "TANAKA-JOHNSTON", "#34d399") + "".join(f'<rect x="{x}" y="96" width="42" height="56" rx="12" fill="#fde68a" stroke="#475569" stroke-width="2"/>' for x in (516, 562, 608, 654)))
+    p.append(_lines(607, 178, ["Add the four lower incisors, then halve"], 15.5, 18, "#e2e8f0", "middle") + _box(431, 196, 353, 44, "#38bdf8", [("Lower 3+4+5 = half + 10.5 mm", "#ffffff", True)], 17) + _box(431, 250, 353, 44, "#a78bfa", [("Upper 3+4+5 = half + 11.0 mm", "#ffffff", True)], 17))
+    p.append(_lines(607, 326, ["One quadrant; double it for the arch", "Incisors 23: lower 22.0, upper 22.5", "Space = arch - (incisors + 2 x predicted)"], 15.5, 28, "#fde68a", "middle") + '</svg>')
+    return "".join(p)
+
+
+def _svg_ch34_moyers():
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="MOYER'S MIXED DENTITION ANALYSIS (TPD p413-414)")]
+    p.append(_panel(20, 48, 385, 356, "LOWER ARCH", "#38bdf8"))
+    for i, (dx, dy, r) in enumerate(_ARCH34[:6]):
+        for s in (-1, 1):
+            x, y = 212 + s * dx * 1.25, 108 + dy * 1.25
+            if i in (2, 3, 4):
+                p.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r * 1.2:.1f}" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,4"/><text x="{x:.1f}" y="{y + 5:.1f}" font-size="14" text-anchor="middle" fill="#cbd5e1">{i + 1}</text>')
+            else:
+                p.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r * 1.25:.1f}" fill="{"#fde68a" if i < 2 else "#f8fafc"}" stroke="#475569" stroke-width="2"/><text x="{x:.1f}" y="{y + 5:.1f}" font-size="14" font-weight="700" text-anchor="middle" fill="#0b1329">{i + 1}</text>')
+    p.append('<path d="M112 124 L74 258 M312 124 L350 258" stroke="#34d399" stroke-width="4"/>')
+    p.append(_lines(212, 212, ["space on", "each side"], 15.5, 20, "#6ee7b7", "middle") + _lines(212, 338, ["Yellow: add the four incisors", "Green: lateral to first molar"], 16, 28, "#e2e8f0", "middle"))
+    p.append(_panel(415, 48, 385, 356, "READ AT 75 PERCENT", "#fbbf24"))
+    rows = (("Incisors", "Lower", "Upper"), ("Boy 22.0", "21.4", "21.5"), ("Boy 23.0", "21.9", "22.0"), ("Girl 22.0", "20.8", "21.0"), ("Girl 23.0", "21.3", "21.3"))
+    for i, r in enumerate(rows):
+        y = 92 + i * 38
+        p.append(f'<rect x="435" y="{y}" width="345" height="36" fill="{"#1e3a5f" if i == 0 else "#13223e"}" stroke="#475569"/>')
+        for x, t in zip((495, 620, 722), r):
+            p.append(_lines(x, y + 24, [t], 16, 18, "#fde68a" if i == 0 else "#ffffff", "middle"))
+    p.append(_lines(607, 318, ["Predicted more than space: crowding", "75, not 50: the safe side", "One set of incisors serves both arches"], 16, 28, "#e2e8f0", "middle") + '</svg>')
+    return "".join(p)
+
+
+def _svg_ch34_total():
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="TOTAL SPACE ANALYSIS: LOWER ARCH (TPD p413, p415)")]
+    p.append(_panel(20, 48, 330, 356, "THREE AREAS", "#38bdf8"))
+    c = {1: "#7dd3fc", 2: "#7dd3fc", 3: "#7dd3fc", 4: "#fde68a", 5: "#fde68a", 6: "#fde68a", 7: "#fca5a5", 8: "#fca5a5"}
+    p.append(_arch34(185, 102, 1.15, c) + "".join(f'<circle cx="{185 + s * 106}" cy="366" r="22" fill="#fca5a5" stroke="#475569" stroke-width="2"/><text x="{185 + s * 106}" y="371" font-size="14" font-weight="700" text-anchor="middle" fill="#0b1329">8</text>' for s in (-1, 1)))
+    p.append(_lines(185, 178, ["anterior"], 16, 18, "#7dd3fc", "middle") + _lines(185, 240, ["middle"], 16, 18, "#fde68a", "middle") + _lines(185, 336, ["posterior"], 16, 18, "#fca5a5", "middle"))
+    for y, t, col, rows in ((48, "ANTERIOR", "#38bdf8", ["Incisors and canines", "TMIA change x 0.8 = mm", "Lip thicker than chin: difference x 2"]), (170, "MIDDLE", "#fbbf24", ["Premolars and first molar", "Curve of occlusion, right and left", "Brass wire for space available"]), (292, "POSTERIOR", "#f43f5e", ["Second and third molars", "First molar to ramus", "Add 3 mm a year: girls 14, boys 16"])):
+        p.append(_panel(365, y, 435, 112, t, col) + _lines(381, y + 48, rows, 16, 25))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "ortho_ch34_arch_width" in ch_id:
+        return _svg_ch34_pont()
+    if "ortho_ch34_carey_howe" in ch_id:
+        return _svg_ch34_carey()
+    if "ortho_ch34_tooth_size" in ch_id:
+        return _svg_ch34_bolton()
+    if "ortho_ch34_mixed_dentition" in ch_id:
+        return _svg_ch34_mixed()
+    if "ortho_ch34_moyers" in ch_id:
+        return _svg_ch34_moyers()
+    if "ortho_ch34_total_space" in ch_id:
+        return _svg_ch34_total()
     if "ortho_ch33_myofunctional_basics" in ch_id:
         return _svg_ch33_tree()
     if "ortho_ch33_vestibular_screen_lip_bumper" in ch_id:
@@ -5113,6 +5227,30 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "ortho_ch34_arch_width": {
+        "title": "Curtain and Window",
+        "analogy": "Measure the curtain (four incisors) and you can tell how wide the window (the arch) should be. If the real window is smaller, widen it."
+    },
+    "ortho_ch34_carey_howe": {
+        "title": "Seats on a Bench",
+        "analogy": "Carey asks how many centimetres of bench are missing. Howe asks if the floor under the bench is wide enough to take a longer one."
+    },
+    "ortho_ch34_tooth_size": {
+        "title": "Box and Lid",
+        "analogy": "The upper teeth are the lid and the lower teeth the box. The lid must be a little larger: the box is 91.3 percent of it."
+    },
+    "ortho_ch34_mixed_dentition": {
+        "title": "Shadow on the Wall",
+        "analogy": "A shadow is bigger than the hand. If you know the real hand and its shadow, you can find the real size of anything from its shadow. That is Huckaba."
+    },
+    "ortho_ch34_moyers": {
+        "title": "Packing for Rain",
+        "analogy": "The forecast is only a chance, so you carry an umbrella to be safe. Reading at 75 percent is the umbrella against crowding."
+    },
+    "ortho_ch34_total_space": {
+        "title": "Three Rooms",
+        "analogy": "The house is short of space, but which room? Measure the front, the middle and the back room one by one."
+    },
     "ortho_ch33_myofunctional_basics": {
         "title": "A Sail, Not an Engine",
         "analogy": "A fixed brace is an engine that pushes. A functional appliance is a sail: it makes no force of its own, it only turns the wind of the muscles in the right direction."
@@ -5924,6 +6062,36 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "ortho_ch34_arch_width": [
+        {"q": "Pont's premolar formula?", "a": "SI x 100 / 80 (TPD p409)."},
+        {"q": "Linder Harth premolar divisor?", "a": "85 (TPD p409)."},
+        {"q": "Instrument of Korkhaus?", "a": "Orthometer (TPD p409)."}
+    ],
+    "ortho_ch34_carey_howe": [
+        {"q": "Discrepancy of 4 mm?", "a": "Extract second premolars (TPD p410)."},
+        {"q": "Discrepancy of 6 mm?", "a": "Extract first premolars (TPD p410)."},
+        {"q": "PMBAW under 37 percent?", "a": "Basal deficiency, extraction (TPD p411)."}
+    ],
+    "ortho_ch34_tooth_size": [
+        {"q": "Bolton overall ratio?", "a": "91.3 percent (TPD p411)."},
+        {"q": "Bolton anterior ratio?", "a": "77.2 percent (TPD p411)."},
+        {"q": "Peck index, lower central?", "a": "88 to 92 percent (TPD p412)."}
+    ],
+    "ortho_ch34_mixed_dentition": [
+        {"q": "Huckaba formula?", "a": "Y1 = X1 x Y2 / X2 (TPD p413)."},
+        {"q": "Tanaka-Johnston, lower?", "a": "Half the lower incisors + 10.5 (TPD p416)."},
+        {"q": "Tanaka-Johnston, upper?", "a": "Half the lower incisors + 11.0 (TPD p416)."}
+    ],
+    "ortho_ch34_moyers": [
+        {"q": "Probability level used?", "a": "75 percent (TPD p413)."},
+        {"q": "Teeth measured?", "a": "Four mandibular incisors (TPD p413)."},
+        {"q": "Boy, 23 mm, lower?", "a": "21.9 mm (TPD p414)."}
+    ],
+    "ortho_ch34_total_space": [
+        {"q": "Total space analysis by?", "a": "Merrifield (TPD p413)."},
+        {"q": "TMIA degrees to mm?", "a": "x 0.8 (TPD p413)."},
+        {"q": "Yearly posterior increase?", "a": "3 mm, 1.5 mm a side (TPD p415)."}
+    ],
     "ortho_ch33_myofunctional_basics": [
         {"q": "Roux studied?", "a": "Dolphin tail fins, 1883 (TPD p397)."},
         {"q": "Only true tissue-borne appliance?", "a": "Frankel functional regulator (TOP p431)."},

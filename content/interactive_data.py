@@ -2,6 +2,60 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "ortho_ch34_arch_width": {
+        "title": "Arch Width Index Explorer (TPD p408-409)",
+        "types": [
+            {"name": "Pont premolar", "badge": "SI x 100 / 80", "hemodynamics": "Distal Pits", "summary": "Upper first premolar width."},
+            {"name": "Pont molar", "badge": "SI x 100 / 64", "hemodynamics": "Mesial Pits", "summary": "Printed 84 in TPD; 64 is correct (OAS p196)."},
+            {"name": "Linder Harth", "badge": "85 and 64", "hemodynamics": "New Formula", "summary": "Premolar 85, molar 64."},
+            {"name": "Korkhaus", "badge": "Orthometer", "hemodynamics": "Perpendicular", "summary": "More than ideal: proclined incisors."}
+        ]
+    },
+    "ortho_ch34_carey_howe": {
+        "title": "Discrepancy Explorer (TPD p410-411)",
+        "types": [
+            {"name": "0 to 2.5 mm", "badge": "Strip", "hemodynamics": "No Extraction", "summary": "Proximal stripping."},
+            {"name": "2.5 to 5 mm", "badge": "Second Premolars", "hemodynamics": "Extraction", "summary": "Extract second premolars."},
+            {"name": "Over 5 mm", "badge": "First Premolars", "hemodynamics": "Extraction", "summary": "Extract first premolars."},
+            {"name": "PMBAW under 37", "badge": "Extraction", "hemodynamics": "Basal Deficiency", "summary": "Howe: narrow apical base."},
+            {"name": "PMBAW 44", "badge": "Ideal", "hemodynamics": "No Extraction", "summary": "37 to 44 is borderline."}
+        ]
+    },
+    "ortho_ch34_tooth_size": {
+        "title": "Tooth Size Ratio Explorer (TPD p411-412)",
+        "types": [
+            {"name": "Overall ratio", "badge": "91.3", "hemodynamics": "12 Teeth", "summary": "Lower 12 over upper 12."},
+            {"name": "Anterior ratio", "badge": "77.2", "hemodynamics": "6 Teeth", "summary": "Lower 6 over upper 6."},
+            {"name": "Peck central", "badge": "88 to 92", "hemodynamics": "MD / LL", "summary": "Above the mean: strip."},
+            {"name": "Peck lateral", "badge": "90 to 95", "hemodynamics": "MD / LL", "summary": "Above the mean: strip."}
+        ]
+    },
+    "ortho_ch34_mixed_dentition": {
+        "title": "Mixed Dentition Method Explorer (TPD p412-416)",
+        "types": [
+            {"name": "Huckaba", "badge": "Y1 = X1 x Y2 / X2", "hemodynamics": "Cast and Film", "summary": "Corrects enlargement."},
+            {"name": "Hixon and Oldfather", "badge": "Chart", "hemodynamics": "Paralleling Film", "summary": "Incisors plus premolars of one side."},
+            {"name": "Nance Carey", "badge": "IOPA", "hemodynamics": "Brass Wire", "summary": "Every tooth measured."},
+            {"name": "Tanaka-Johnston", "badge": "10.5 and 11.0", "hemodynamics": "No Chart", "summary": "Half the lower incisor sum plus a constant."}
+        ]
+    },
+    "ortho_ch34_moyers": {
+        "title": "Moyer's Chart Explorer, 75 Percent Level (TPD p414)",
+        "types": [
+            {"name": "Boy, 22.0 mm", "badge": "21.4 Lower", "hemodynamics": "21.5 Upper", "summary": "Per quadrant."},
+            {"name": "Boy, 23.0 mm", "badge": "21.9 Lower", "hemodynamics": "22.0 Upper", "summary": "Per quadrant."},
+            {"name": "Girl, 22.0 mm", "badge": "20.8 Lower", "hemodynamics": "21.0 Upper", "summary": "Per quadrant."},
+            {"name": "Girl, 23.0 mm", "badge": "21.3 Lower", "hemodynamics": "21.3 Upper", "summary": "Per quadrant."}
+        ]
+    },
+    "ortho_ch34_total_space": {
+        "title": "Total Space Area Explorer (TPD p413, p415)",
+        "types": [
+            {"name": "Anterior", "badge": "TMIA x 0.8", "hemodynamics": "Incisors, Canines", "summary": "Also lip, chin and Z angle."},
+            {"name": "Middle", "badge": "Curve", "hemodynamics": "Premolars, First Molar", "summary": "Level the curve of occlusion."},
+            {"name": "Posterior", "badge": "3 mm a Year", "hemodynamics": "Second, Third Molars", "summary": "Until 14 in girls, 16 in boys."}
+        ]
+    },
     "ortho_ch33_myofunctional_basics": {
         "title": "Functional Appliance Group Explorer (TPD p397-398)",
         "types": [
@@ -2088,6 +2142,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch34_brass_wire",
+        "title": "Brass Wire on a Cast",
+        "clue": "A soft brass wire is laid on a cast from the first molar of one side to the other, along the premolar contacts.",
+        "diagnosis": "Measurement of arch perimeter (Carey's analysis on the lower cast).",
+        "viva_pearl": "2.5 to 5 mm short: extract second premolars (TPD p410)."
+    },
+    {
+        "id": "spot_ch34_probability_chart",
+        "title": "Chart with Probability Levels",
+        "clue": "A chart lists the width of four lower incisors on top and levels from 95 to 5 percent at the side.",
+        "diagnosis": "Moyer's probability chart.",
+        "viva_pearl": "Read at 75 percent, to stay on the safe side (TPD p414)."
+    },
+    {
         "id": "spot_ch33_twin_block",
         "title": "Two Blocks Meeting on a Slope",
         "clue": "Separate upper and lower plates carry acrylic blocks that meet at a 70 degree slope.",
@@ -2888,6 +2956,30 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch34_pont_linder",
+        "title": "Pont versus Linder Harth (TPD p409)",
+        "table": [
+            ["Premolar divisor", "Pont: 80", "Linder Harth: 85"],
+            ["Molar divisor", "Pont: 64 (printed 84)", "Linder Harth: 64"]
+        ]
+    },
+    {
+        "id": "comp_ch34_carey_howe",
+        "title": "Carey versus Ashley Howe (TPD p410-412)",
+        "table": [
+            ["Blames", "Carey: arch length", "Howe: arch width"],
+            ["Cut-offs", "Carey: 2.5 and 5 mm", "Howe: 37 and 44 percent"]
+        ]
+    },
+    {
+        "id": "comp_ch34_moyers_tanaka",
+        "title": "Moyer's versus Tanaka-Johnston (TPD p413-416)",
+        "table": [
+            ["Prediction", "Moyer's: chart at 75 percent", "Tanaka-Johnston: add 10.5 or 11.0"],
+            ["Sex", "Moyer's: separate tables", "Tanaka-Johnston: one formula"]
+        ]
+    },
     {
         "id": "comp_ch33_activator_bionator",
         "title": "Activator versus Bionator (TPD p399-401)",

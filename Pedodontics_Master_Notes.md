@@ -98,114 +98,120 @@
 93. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
 94. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
 95. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
-96. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
-97. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
-98. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
-99. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
-100. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
-101. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
-102. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
-103. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
-104. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
-105. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
-106. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
-107. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
-108. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
-109. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
-110. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
-111. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
-112. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
-113. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
-114. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
-115. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
-116. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
-117. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
-118. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-119. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
-120. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
-121. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
-122. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
-123. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
-124. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
-125. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
-126. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
-127. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
-128. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
-129. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
-130. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
-131. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
-132. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
-133. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-134. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
-135. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
-136. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
-137. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
-138. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
-139. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
-140. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
-141. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
-142. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
-143. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
-144. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
-145. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
-146. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
-147. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
-148. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
-149. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
-150. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
-151. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
-152. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
-153. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
-154. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
-155. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
-156. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
-157. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
-158. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
-159. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
-160. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
-161. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
-162. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
-163. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
-164. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
-165. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
-166. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
-167. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
-168. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
-169. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
-170. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-171. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
-172. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
-173. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
-174. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
-175. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
-176. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
-177. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
-178. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-179. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-180. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-181. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-182. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-183. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-184. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-185. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-186. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-187. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-188. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-189. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-190. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-191. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-192. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-193. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-194. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-195. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-196. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-197. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-198. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-199. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-200. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-201. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-202. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-203. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+96. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
+97. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
+98. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
+99. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
+100. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
+101. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
+102. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
+103. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
+104. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
+105. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
+106. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
+107. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
+108. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
+109. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
+110. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
+111. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
+112. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
+113. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
+114. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
+115. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
+116. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
+117. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
+118. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
+119. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
+120. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
+121. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
+122. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
+123. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
+124. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
+125. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+126. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+127. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+128. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+129. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+130. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+131. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
+132. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
+133. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
+134. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
+135. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
+136. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
+137. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
+138. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
+139. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
+140. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+141. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+142. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
+143. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
+144. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
+145. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
+146. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
+147. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
+148. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
+149. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
+150. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
+151. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
+152. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
+153. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
+154. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
+155. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
+156. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
+157. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
+158. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
+159. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
+160. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
+161. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
+162. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
+163. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
+164. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
+165. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
+166. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
+167. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
+168. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
+169. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
+170. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
+171. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
+172. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
+173. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
+174. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
+175. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
+176. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
+177. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+178. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+179. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+180. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+181. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
+182. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
+183. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
+184. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
+185. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+186. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+187. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+188. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+189. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+190. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+191. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+192. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+193. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+194. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+195. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+196. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+197. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+198. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+199. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+200. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+201. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+202. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+203. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+204. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+205. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+206. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+207. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+208. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+209. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -17329,6 +17335,946 @@ Draw a head with the **cervical, occipital and parietal** pulls of headgear, a *
 - What happens when force passes below the condyle? (Answer: The chin rotates downward and backward [TOP p432].)
 - Which face suits a chin cap? (Answer: Short vertical height [TOP p432].)
 - What is a horseshoe appliance used for? (Answer: Class III correction [TOP p431, p433].)
+
+
+---
+
+<a id='ortho_ch34_arch_width'></a>
+## Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Model analysis studies both arches in all three planes: sagittal, vertical and transverse (TPD Reference, p408).
+- Nine analyses for the permanent and six for the mixed dentition (TPD p408).
+- Pont (1909): the width of four maxillary incisors gives the ideal arch width (TPD p408).
+- Pont: premolar value = SI x 100 / 80. Molar divisor is printed 84 in TPD; use 64 (TPD p409; OAS Reference, p196).
+- Linder Harth: SI x 100 / 85 and SI x 100 / 64 (TPD p409).
+- Korkhaus adds the perpendicular from the interpremolar line to the incisors and the Orthometer (TPD p409).
+
+> [!TIP]
+> **Clinical Pearl:** Check any arch width answer with one look: the molar width must come out larger than the premolar width. This is how the printed divisor of 84 gives itself away (extra).
+
+> [!NOTE]
+> **Layman's Intuition — Curtain and Window:**
+> Measure the curtain (four incisors) and you can tell how wide the window (the arch) should be. If the real window is smaller, widen it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define model analysis and enumerate the mixed dentition analysis (*TPD questionnaire, p417*). Describe any one arch width index.
+* **Short Notes (5 Marks each):** (a) Pont's index; (b) Korkhaus analysis; (c) Linder Harth index.
+* **Brief Answers (2 Marks each):** (1) Sum of incisors; (2) Measured premolar value; (3) Orthometer; (4) Drawbacks of Pont's index.
+
+
+#### 2. Definition and Types
+
+**Definition** *(TPD Reference, p408)*: "Model analysis can be defined as the study of maxillary and mandibular arches in all the three planes of space (sagittal, vertical, transverse) and is a valuable tool in orthodontic diagnosis and treatment planning."
+
+* Shows the occlusion from all aspects; allows measurement of teeth, dental arches and basal bone for **space analysis**.
+* Main advantage over other aids: a **three-dimensional view**.
+
+| Permanent dentition | Mixed dentition |
+| :--- | :--- |
+| Pont's index | Huckaba's analysis |
+| Korkhaus analysis | Hixon and Oldfather's method |
+| Linder Harth analysis | Moyers mixed dentition analysis |
+| Arch perimeter analysis | Nance analysis |
+| Carey's analysis | Total space analysis |
+| Bolton's analysis | Tanaka-Johnston analysis |
+| Ashley Howe's analysis | |
+| Peck and Peck index | |
+| Sanin-Savara tooth size analysis | |
+
+
+#### 3. Pont's Index: Procedure
+
+**Pont, 1909:** the measurement of the four maxillary incisors automatically establishes the width of the arch in the premolar and molar region *(TPD Reference, p408)*.
+
+**Uses** *(p408)*: is the arch narrow or normal; is lateral expansion needed; how much expansion is possible at premolars and molars.
+
+**Procedure** *(flow chart, p409; read from the page image)*
+
+| Step | Value | How |
+| :--- | :--- | :--- |
+| **1** | **SI**, sum of incisors | Mesiodistal widths of the 4 maxillary incisors, added |
+| **2** | **MPV**, measured premolar value | Distal pit of one upper first premolar to the first premolar of the opposite side |
+| **3** | **MMV**, measured molar value | Mesial pit of one upper first molar to that of the other |
+| **4** | **CPV**, calculated premolar value | **SI x 100 / 80** |
+| **5** | **CMV**, calculated molar value | **SI x 100 / 64** (printed **84**, see below) |
+
+**Inference** *(p408)*: measured value **less than** calculated value: **expansion needed**. The difference is the amount.
+
+**Print error:** TPD prints CMV = SI x 100 / **84** *(p409)*. That would make the molar width smaller than the premolar width. The Orthodontics textbook gives **64** *(OAS Reference, p196)*, and TPD itself uses 64 for Linder Harth.
+
+
+#### 4. Pont's Index: Drawbacks
+
+*(TPD Reference, p409)*
+
+* Based on a **French population**; universal validity is questionable.
+* Does not consider the **alignment** of teeth.
+* Does not consider malformed teeth such as **peg laterals**.
+
+
+#### 5. Linder Harth Index and Korkhaus Analysis
+
+**Linder Harth** *(TPD Reference, p409)*: as Pont's, with a new formula.
+
+* Premolar value = **SI x 100 / 85**
+* Molar value = **SI x 100 / 64**
+
+**Korkhaus** *(p409)*: uses the Linder Harth formula, and also measures from the **midpoint of the interpremolar line** to a point between the two maxillary incisors. For a given incisor width, this distance should have a specific value.
+
+* **Orthometer:** his instrument. For a given sum of incisors it shows the ideal premolar and molar width and the ideal perpendicular.
+* **Inference:** perpendicular **more** than ideal: anteriors **proclined**; **less**: **retroclined**.
+* **Advantage:** tells about arch width and the position of the anterior teeth.
+
+
+#### 6. Worked Example
+
+*(Extra: numbers invented for practice, formulas from TPD Reference p409)*
+
+SI = **32 mm**, MPV = **36 mm**, MMV = **46 mm**.
+
+| Index | Premolar value | Molar value |
+| :--- | :--- | :--- |
+| **Pont** | 32 x 100 / 80 = **40.0 mm** | 32 x 100 / 64 = **50.0 mm** |
+| **Linder Harth** | 32 x 100 / 85 = **37.6 mm** | 32 x 100 / 64 = **50.0 mm** |
+| **Printed divisor 84** | | 32 x 100 / 84 = 38.1 mm, less than the premolar width, so impossible |
+
+**Answer by Pont:** premolar region 40 - 36 = **4 mm** narrow; molar region 50 - 46 = **4 mm** narrow. Expansion is needed.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** upper or lower incisors for Pont? **Upper** *(TPD p408)*. Moyers and Tanaka-Johnston use the **lower**.
+* **Catch question:** which pit? **Distal** pit of the premolar, **mesial** pit of the molar *(TPD p409)*.
+* **Catch question:** 80 or 85? **Pont 80, Linder Harth 85** *(TPD p409)*.
+* **Catch question:** what does Korkhaus add? The **anterior perpendicular** *(TPD p409)*.
+
+
+#### 8. Must-Draw Diagram: Arch Width Measurements
+
+Draw an upper arch with **line A** between first premolars, **line B** between first molars, and **line C** from the midpoint of A to the incisors, with the formulas beside it. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Pont, Linder Harth and Korkhaus (TPD p408-409; OAS p196)
+
+| Feature | Pont | Linder Harth | Korkhaus |
+| --- | --- | --- | --- |
+| Premolar formula | SI x 100 / 80 | SI x 100 / 85 | Linder Harth's |
+| Molar formula | SI x 100 / 64 (printed 84) | SI x 100 / 64 | Linder Harth's |
+| Extra measurement | None | None | Interpremolar line to incisors |
+| Tells about | Arch width | Arch width | Arch width and incisor position |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Upper arch with premolar width A, molar width B and Korkhaus perpendicular C.
+
+
+### High-Yield Viva Voce Pearls
+- Define model analysis. (Answer: The study of the maxillary and mandibular arches in all three planes of space, a valuable tool in orthodontic diagnosis and treatment planning [TPD p408].)
+- What is its main advantage? (Answer: A three-dimensional view [TPD p408].)
+- Name six mixed dentition analyses. (Answer: Huckaba, Hixon and Oldfather, Moyers, Nance, total space and Tanaka-Johnston [TPD p408].)
+- Who presented Pont's index and when? (Answer: Pont, 1909 [TPD p408].)
+- What is SI? (Answer: The sum of the mesiodistal widths of the four maxillary incisors [TPD p409].)
+- Where is the premolar width measured? (Answer: Between the distal pits of the upper first premolars [TPD p409].)
+- Where is the molar width measured? (Answer: Between the mesial pits of the upper first molars [TPD p409].)
+- Give Pont's premolar formula. (Answer: SI x 100 / 80 [TPD p409].)
+- What is wrong with the printed molar formula? (Answer: TPD prints 84; it should be 64 [TPD p409; OAS p196].)
+- What does a measured value less than calculated mean? (Answer: Expansion is needed [TPD p408].)
+- Give the Linder Harth formulas. (Answer: SI x 100 / 85 for premolars and SI x 100 / 64 for molars [TPD p409].)
+- What is the Orthometer? (Answer: Korkhaus's instrument for ideal arch widths and the anterior perpendicular [TPD p409].)
+- What does an increased Korkhaus perpendicular mean? (Answer: Proclined anterior teeth [TPD p409].)
+- Name three drawbacks of Pont's index. (Answer: French population, alignment ignored and malformed teeth ignored [TPD p409].)
+
+
+---
+
+<a id='ortho_ch34_carey_howe'></a>
+## Arch Perimeter, Carey's and Ashley Howe's Analyses
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Arch perimeter analysis is for the upper arch; Carey's is the same on the lower (TPD Reference, p410).
+- Tooth material: second premolar to second premolar. Arch perimeter: brass wire, first molar to first molar (TPD p410).
+- 0 to 2.5 mm: stripping; 2.5 to 5 mm: second premolars; over 5 mm: first premolars (TPD p410).
+- Ashley Howe: crowding is due to deficient arch width rather than arch length (TPD p411).
+- PMBAW % = PMBAW / TTM x 100 (TPD p412).
+- Below 37 percent extraction, 44 percent ideal, 37 to 44 borderline (TPD p411).
+
+> [!TIP]
+> **Clinical Pearl:** Use Carey's analysis to ask how much space is missing, and Howe's to ask whether the bone can take expansion (TPD p410-411).
+
+> [!NOTE]
+> **Layman's Intuition — Seats on a Bench:**
+> Carey asks how many centimetres of bench are missing. Howe asks if the floor under the bench is wide enough to take a longer one.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** What is Carey's analysis? (*TPD questionnaire, p417*) Add the treatment plan by discrepancy and a worked example.
+* **Short Notes (5 Marks each):** (a) Arch perimeter analysis; (b) Ashley Howe's analysis.
+* **Brief Answers (2 Marks each):** (1) Arch length discrepancy; (2) PMBAW; (3) Which premolar is extracted at 4 mm?; (4) Canine fossa.
+
+
+#### 2. Arch Perimeter Analysis: Procedure
+
+An **upper arch** analysis of the difference between basal bone and tooth material *(TPD Reference, p410; flow chart read from the page image)*.
+
+1. **Tooth material:** add the mesiodistal widths of all teeth from **second premolar to second premolar** (54321/12345).
+2. **Arch perimeter:** lay a **brass wire** from the buccal line angle of one upper first permanent molar, along the premolar contacts and through the **incisive papilla** on an imaginary repositioned arch form, through the opposite premolars, to the mesiobuccal line angle of the other first molar.
+3. **Arch length discrepancy** = arch length minus tooth material.
+
+**Print point:** the wire is said to start at the "mesiodistal buccal line angle" and end at the "mesiobuccal line angle". Use **mesiobuccal** on both sides.
+
+
+#### 3. Carey's Analysis and Inference
+
+The same steps on the **mandibular** arch: tooth material (space required), arch perimeter (space available), discrepancy *(TPD Reference, p410)*. Most often used for **minor space issues** *(p416)*.
+
+Tooth material more than space: **crowding**. Less: **spacing**.
+
+| Discrepancy | Upper arch perimeter | Carey's (lower) |
+| :--- | :--- | :--- |
+| **0 to 2.5 mm** | Non-extraction | Minimal excess: **proximal stripping** |
+| **2.5 to 5 mm** | Extract **second premolars** | Extract **second premolars** |
+| **More than 5 mm** | Extract **first premolars** | Extract **first premolars** |
+
+
+#### 4. Ashley Howe's Analysis: Idea and Procedure
+
+**Idea** *(TPD Reference, p411)*: crowding is not only due to tooth size but also to an inadequate **apical base**: a deficiency in arch **width** rather than arch length. He related the total width of the **12 teeth anterior to the second molars** to the arch width at the first premolars. Done in **both arches**.
+
+**Procedure** *(flow chart, p412; read from the page image)*
+
+| Measure | How |
+| :--- | :--- |
+| **TTM**, total tooth material | Widths of all teeth mesial to the second permanent molars, measured with dividers and added |
+| **PMD**, premolar diameter | Buccal cusp tip of one first premolar to that of the other |
+| **PMBAW**, premolar basal arch width | **Canine fossa to canine fossa**. The fossa lies distal to the canine eminence. This is the width at the apical base; or measure between the root apices of the first premolars |
+| **BAL**, basal arch length | Perpendicular from the tangent on the distal of the first permanent molars to the anterior limit of the arch |
+| **PMBAW %** | **PMBAW / TTM x 100**, compared with the standard table |
+
+
+#### 5. Ashley Howe's Analysis: Inference
+
+*(TPD Reference, p411)*
+
+* **PMD more than PMBAW:** expansion is **contraindicated**.
+
+| PMBAW % | Meaning |
+| :--- | :--- |
+| **Less than 37** | Basal arch deficiency: **extraction** |
+| **37 to 44** | **Borderline**: may or may not need extraction |
+| **44** | **Ideal**: no extraction |
+
+
+#### 6. Worked Examples
+
+*(Extra: numbers invented for practice, rules from TPD Reference p410-412)*
+
+**Carey's.** Tooth material **66 mm**, arch perimeter **62 mm**.
+
+* Discrepancy = 62 - 66 = **-4 mm**, so crowding of 4 mm.
+* 4 mm lies between 2.5 and 5: **extract the second premolars**.
+
+**Ashley Howe's.** TTM **96 mm**, PMBAW **40 mm**, PMD **42 mm**.
+
+* PMBAW % = 40 / 96 x 100 = **41.7 percent**: **borderline**.
+* PMD 42 is more than PMBAW 40: **do not expand**.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** Carey's on the upper cast is called? **Arch perimeter analysis** *(TPD p410)*.
+* **Catch question:** more than 5 mm: first or second premolars? **First** *(TPD p410)*.
+* **Catch question:** is the first molar counted? In **Howe's** yes (12 teeth), in **Carey's** no (10 teeth) *(TPD p410-412)*.
+* **Catch question:** width or length for Howe? **Width** *(TPD p411)*.
+
+
+#### 8. Must-Draw Diagram: Brass Wire and Basal Width
+
+Draw an arch with the **brass wire** from first molar to first molar, the discrepancy scale (**2.5 and 5 mm**) and Howe's percentage bar (**37 and 44**). View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Carey's versus Ashley Howe's Analysis (TPD p410-412)
+
+| Feature | Carey's | Ashley Howe's |
+| --- | --- | --- |
+| Teeth added | Second premolar to second premolar | First molar to first molar |
+| Compared with | Arch perimeter | Basal arch width at premolars |
+| Cause of crowding | Short arch length | Narrow apical base |
+| Cut-offs | 2.5 and 5 mm | 37 and 44 percent |
+| Arch | Lower | Both |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Arch with the brass wire, plus scales for discrepancy and PMBAW percent.
+
+
+### High-Yield Viva Voce Pearls
+- In which arch is arch perimeter analysis done? (Answer: The upper [TPD p410].)
+- In which arch is Carey's analysis done? (Answer: The lower [TPD p410].)
+- Which teeth are measured for tooth material? (Answer: Second premolar to second premolar [TPD p410].)
+- What is used to measure arch perimeter? (Answer: A brass wire [TPD p410].)
+- What is done for a 2 mm discrepancy? (Answer: Proximal stripping, no extraction [TPD p410].)
+- What is done for a 4 mm discrepancy? (Answer: Extract the second premolars [TPD p410].)
+- What is done for 7 mm? (Answer: Extract the first premolars [TPD p410].)
+- What did Ashley Howe blame for crowding? (Answer: Deficient arch width, an inadequate apical base [TPD p411].)
+- What is PMD? (Answer: Width between the buccal cusp tips of the first premolars [TPD p412].)
+- What is PMBAW? (Answer: Width from one canine fossa to the other [TPD p412].)
+- Give the formula for PMBAW percent. (Answer: PMBAW / TTM x 100 [TPD p412].)
+- What does 35 percent mean? (Answer: Basal arch deficiency needing extraction [TPD p411].)
+- When is expansion contraindicated? (Answer: When PMD is more than PMBAW [TPD p411].)
+- What is basal arch length? (Answer: Perpendicular from the tangent at the distal of the first molars to the anterior limit of the arch [TPD p412].)
+
+
+---
+
+<a id='ortho_ch34_tooth_size'></a>
+## Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara
+**Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Bolton: a ratio exists between the widths of maxillary and mandibular teeth (TPD Reference, p411).
+- Overall ratio 91.3 percent, using 12 teeth in each arch (TPD p411).
+- Anterior ratio 77.2 percent, using 6 teeth in each arch (TPD p411).
+- Low ratio: maxillary excess. High ratio: mandibular excess (TPD p411).
+- Peck and Peck: MD / LL x 100 of lower incisors; central 88 to 92, lateral 90 to 95 (TPD p412).
+- Sanin-Savara: precise crown widths, population tables and a chart (TPD p412).
+
+> [!TIP]
+> **Clinical Pearl:** If the arches will not fit after perfect alignment, suspect a tooth size mismatch and do a Bolton analysis (the use is extra; the ratio is TPD p411).
+
+> [!NOTE]
+> **Layman's Intuition — Box and Lid:**
+> The upper teeth are the lid and the lower teeth the box. The lid must be a little larger: the box is 91.3 percent of it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Write a note on Bolton's analysis (*TPD questionnaire, p417*); (b) Peck and Peck index; (c) Sanin-Savara analysis.
+* **Brief Answers (2 Marks each):** (1) Overall ratio; (2) Anterior ratio; (3) When is proximal stripping of lower incisors indicated?; (4) Boley gauge.
+
+
+#### 2. Bolton's Analysis: Procedure
+
+Also called **Bolton's tooth size ratio analysis** *(TPD Reference, p411; flow chart read from the page image)*. He studied the interarch effects of tooth size discrepancy. An average proportion between upper and lower teeth creates a normal **overjet and overbite**.
+
+1. **Sum of mandibular 12** and **sum of maxillary 12:** all teeth mesial to the second permanent molars.
+2. **Overall ratio = mandibular 12 / maxillary 12 x 100**
+3. **Sum of mandibular 6** and **sum of maxillary 6:** the anterior teeth.
+4. **Anterior ratio = mandibular 6 / maxillary 6 x 100**
+
+
+#### 3. Bolton's Analysis: Inference
+
+*(TPD Reference, p411)*
+
+| Ratio | Meaning | Ideal size to compare with |
+| :--- | :--- | :--- |
+| **Overall below 91.3** | Maxillary excess | Ideal maxillary 12 = mandibular 12 x 100 / 91.3 |
+| **Overall above 91.3** | Maxillary lack, that is mandibular excess | Ideal mandibular 12 = maxillary 12 x 91.3 / 100 |
+| **Anterior below 77.2** | Maxillary anterior excess | Ideal maxillary 6 = mandibular 6 x 100 / 77.2 |
+| **Anterior above 77.2** | Mandibular anterior excess | Ideal mandibular 6 = maxillary 6 x 77.2 / 100 |
+
+**Amount of excess** = actual size minus ideal size *(the subtraction is extra)*.
+
+**Print errors**
+
+* "Less than **91.5**" in one line and "more than **91.3**" in the next. The formulas use **91.3**.
+* Each formula has the same arch on both sides, for example "Sum of mandibular 12 = Sum of mandibular 12 x 100 / 91.3". The right side gives the ideal size of the **opposite** arch, as set out above.
+
+
+#### 4. Bolton's Analysis: Worked Example
+
+*(Extra: numbers invented for practice)*
+
+**Overall.** Mandibular 12 = **95 mm**, maxillary 12 = **100 mm**.
+
+* 95 / 100 x 100 = **95 percent**, above 91.3: mandibular excess.
+* Ideal mandibular 12 = 100 x 91.3 / 100 = 91.3 mm. Excess = 95 - 91.3 = **3.7 mm**.
+
+**Anterior.** Mandibular 6 = **34 mm**, maxillary 6 = **46 mm**.
+
+* 34 / 46 x 100 = **73.9 percent**, below 77.2: maxillary anterior excess.
+* Ideal maxillary 6 = 34 x 100 / 77.2 = 44.0 mm. Excess = 46 - 44.0 = **2.0 mm**.
+
+
+#### 5. Peck and Peck Index
+
+*(TPD Reference, p412; flow chart read from the page image)*
+
+* Done on the **lower arch**. Persons with ideal incisor alignment had a smaller mesiodistal and a comparatively larger labiolingual width than persons with crowding.
+* Measure each lower incisor: mesiodistal (**MD**) and labiolingual or faciolingual (**LL/FL**) width.
+* **Index = MD / LL x 100**
+
+| Tooth | Mean |
+| :--- | :--- |
+| **Mandibular central incisor** | 88 to 92 percent |
+| **Mandibular lateral incisor** | 90 to 95 percent |
+
+**Inference:** above the mean, the tooth is too wide mesiodistally: **proximal stripping** is indicated.
+
+**Example (extra, invented numbers):** central incisor MD 5.4 mm, LL 5.6 mm: 5.4 / 5.6 x 100 = **96.4 percent**, above 92: strip.
+
+
+#### 6. Sanin-Savara Tooth Size Analysis
+
+*(TPD Reference, p412)*
+
+* By **Sanin and Savara** and colleagues, **University of Oregon**.
+* A simple and ingenious way to find **individual and group** tooth size disharmonies.
+* Uses: precise mesiodistal crown measurements with a **Boley gauge**; **tables** of tooth size distribution in the population; a **chart** to plot the patient.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which arch is on top of the fraction? **Mandibular** *(TPD p411)*.
+* **Catch question:** 12 teeth include which molar? The **first** *(TPD p411)*.
+* **Catch question:** low Bolton ratio? **Maxillary** excess *(TPD p411)*.
+* **Catch question:** Peck index of 97 percent? **Strip** *(TPD p412)*.
+
+
+#### 8. Must-Draw Diagram: Bolton Ratios
+
+Draw two pairs of bars: **mandibular 12 over maxillary 12 (91.3)** and **mandibular 6 over maxillary 6 (77.2)**, with the meaning of a low and high ratio, and a lower incisor marked MD and LL. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Bolton versus Peck and Peck (TPD p411-412)
+
+| Feature | Bolton | Peck and Peck |
+| --- | --- | --- |
+| Compares | Lower teeth with upper teeth | Width with thickness of one tooth |
+| Teeth | 12 or 6 in each arch | Lower incisors |
+| Normal | 91.3 and 77.2 percent | 88 to 92 and 90 to 95 percent |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Bars for the overall and anterior Bolton ratios and a lower incisor with MD and LL widths.
+
+
+### High-Yield Viva Voce Pearls
+- What is the other name of Bolton's analysis? (Answer: Tooth size ratio analysis [TPD p411].)
+- Give the overall ratio formula. (Answer: Mandibular 12 / maxillary 12 x 100 [TPD p411].)
+- What is the normal overall ratio? (Answer: 91.3 percent [TPD p411].)
+- What is the normal anterior ratio? (Answer: 77.2 percent [TPD p411].)
+- What does a ratio of 88 percent mean? (Answer: Maxillary tooth material excess [TPD p411].)
+- What does an anterior ratio of 80 percent mean? (Answer: Mandibular anterior excess [TPD p411].)
+- Which teeth make up the 12? (Answer: All teeth mesial to the second permanent molars [TPD p411].)
+- What does a correct ratio give? (Answer: Normal overjet and overbite [TPD p411].)
+- On which teeth is the Peck index done? (Answer: Mandibular incisors [TPD p412].)
+- Give the Peck formula. (Answer: Mesiodistal width / labiolingual width x 100 [TPD p412].)
+- What is the mean for a lower lateral incisor? (Answer: 90 to 95 percent [TPD p412].)
+- What is indicated if the value is above the mean? (Answer: Proximal stripping [TPD p412].)
+- From which university is the Sanin-Savara analysis? (Answer: Oregon [TPD p412].)
+- Which instrument is used in it? (Answer: A Boley gauge [TPD p412].)
+
+
+---
+
+<a id='ortho_ch34_mixed_dentition'></a>
+## Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- All predict the size of unerupted canines and premolars (TPD Reference, p412-416).
+- Huckaba: Y1 = X1 x Y2 / X2, which corrects radiographic enlargement (TPD p413).
+- Hixon and Oldfather: lower incisors from the cast plus premolars from a paralleling film, then a chart (TPD p412).
+- Nance Carey: erupted teeth measured directly, unerupted on IOPA films (TPD p412).
+- Tanaka-Johnston (1974): half the lower incisor sum plus 10.5 mandibular or 11.0 maxillary (TPD p416).
+- Tanaka-Johnston needs no chart, but errs outside Northwestern European descent (TPD p416).
+
+> [!TIP]
+> **Clinical Pearl:** With no radiograph and no chart you can still predict: halve the lower incisor sum and add 10.5 or 11 (TPD p416).
+
+> [!NOTE]
+> **Layman's Intuition — Shadow on the Wall:**
+> A shadow is bigger than the hand. If you know the real hand and its shadow, you can find the real size of anything from its shadow. That is Huckaba.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe Huckaba model analysis (*TPD questionnaire, p417*). Compare radiographic with non-radiographic methods.
+* **Short Notes (5 Marks each):** (a) Tanaka-Johnston analysis; (b) Hixon and Oldfather's method; (c) Nance Carey's analysis.
+* **Brief Answers (2 Marks each):** (1) Radiographic enlargement; (2) Values 10.5 and 11.0; (3) Limitation of Tanaka-Johnston; (4) Huckaba formula.
+
+
+#### 2. Huckaba's Analysis
+
+*(TPD Reference, p413)*
+
+* Uses both **study casts and radiographs** to find the width of an unerupted tooth.
+* Radiographs enlarge. Measure an object seen on **both** film and cast, such as a **primary molar**.
+* **Accuracy:** fair to good, depending on film quality and position in the arch.
+* Works in **both arches** and in **all ethnic groups**.
+
+**Actual primary molar (X1) / apparent primary molar (X2) = actual premolar (Y1) / apparent premolar (Y2)**
+
+**Y1 = X1 x Y2 / X2**
+
+TOP gives the same proportion as its radiographic method *(TOP Reference, p395)*.
+
+
+#### 3. Hixon and Oldfather's Method
+
+*(TPD Reference, p412; flow chart read from the page image)*
+
+1. Mesiodistal widths of the mandibular **central and lateral incisor** from the cast.
+2. Width of the **premolars** from periapical radiographs, **paralleling technique**.
+3. **Add** the incisors and unerupted premolars of that side.
+4. Read the estimated width of the **canine and premolars** of that side from the standard chart.
+
+The chart is not printed in TPD. It is in TOP *(TOP Reference, p395)*, and is given in Chapter 35: a measured 26 mm gives 20.3 mm.
+
+
+#### 4. Nance Carey's Analysis
+
+*(TPD Reference, p412; flow chart read from the page image)*
+
+1. Measure the mesiodistal width of the **erupted** permanent teeth.
+2. Measure each **unerupted** canine and premolar on **IOPA** radiographs.
+3. The total for each quadrant is the **space required**.
+4. Measure the arch perimeter with **brass wire**: **space available**.
+5. Compare the two for the arch length discrepancy.
+
+
+#### 5. Tanaka-Johnston Analysis (1974)
+
+*(TPD Reference, p416; flow chart read from the page image)*
+
+1. From one first permanent molar to the other, measure the arch in **segments** over the contact points.
+2. Add them: **total arch circumference**.
+3. Measure the four mandibular incisors.
+4. Divide their sum by **2** and add **10.5 mm** (mandible) or **11.0 mm** (maxilla): canine and two premolars of **one quadrant**.
+5. **Double** it for both sides.
+6. **Space = total arch length - (sum of incisors + 2 x predicted width)**
+
+**Result:** positive, surplus; negative, deficit.
+
+* **Advantages:** relatively accurate in children of European ancestry; simple, repeatable, few materials; no prediction charts.
+* **Limitation:** errors if not of **Northwestern European** descent.
+
+**Print points:** the formula is printed without brackets, "total arch length - sum of incisors + 2 predicted width"; both must be subtracted. The chart says "double the total in step 6", but the total comes one box earlier.
+
+
+#### 6. Worked Examples
+
+*(Extra: numbers invented for practice)*
+
+**Huckaba.** Primary molar: cast X1 = **9.0**, film X2 = **10.0**. Premolar on film Y2 = **8.0**.
+
+* Y1 = 9.0 x 8.0 / 10.0 = **7.2 mm**.
+
+**Tanaka-Johnston, lower arch.** Lower incisors = **23 mm**, total arch length = **66 mm**.
+
+* Predicted 3+4+5 = 23 / 2 + 10.5 = **22.0 mm** a side. Upper would be 11.5 + 11.0 = 22.5 mm.
+* Needed = 23 + (2 x 22.0) = **67 mm**.
+* 66 - 67 = **-1 mm**: a deficit of 1 mm.
+
+**Nance Carey.** Erupted plus unerupted teeth = **68 mm**, brass wire = **65 mm**: deficit **3 mm**.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** lower incisors for predicting the upper canine? **Yes**, add 11.0 *(TPD p416)*.
+* **Catch question:** per arch or per quadrant? **Quadrant** *(TPD p416)*.
+* **Catch question:** which method suits all ethnic groups? **Huckaba** *(TPD p413)*.
+* **Conflict:** most reliable: **Moyers** *(TPD p416)*; most accurate: **Hixon and Oldfather** *(TOP p395)*.
+
+
+#### 8. Must-Draw Diagram: Huckaba and Tanaka-Johnston
+
+Draw the cast and film of a **primary molar over a premolar** with X1, X2, Y1, Y2 and the formula; beside it the four lower incisors with **half the sum plus 10.5 or 11.0**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Four Mixed Dentition Methods (TPD p412-413, p416)
+
+| Method | Radiograph | Chart | Main measurement |
+| --- | --- | --- | --- |
+| Huckaba | Yes | No | Primary molar on cast and film |
+| Hixon and Oldfather | Yes, paralleling | Yes | Incisors plus premolars of one side |
+| Nance Carey | Yes, IOPA | No | Every tooth, then brass wire |
+| Tanaka-Johnston | No | No | Four lower incisors |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Huckaba proportion on cast and film, and the Tanaka-Johnston prediction.
+
+
+### High-Yield Viva Voce Pearls
+- What does Huckaba's analysis correct? (Answer: Enlargement of the radiographic image [TPD p413].)
+- Give the Huckaba formula. (Answer: Y1 = X1 x Y2 / X2 [TPD p413].)
+- Which reference object is used? (Answer: A tooth seen on both cast and film, such as a primary molar [TPD p413].)
+- How accurate is it? (Answer: Fair to good [TPD p413].)
+- Which film technique does Hixon and Oldfather use? (Answer: Periapical, paralleling technique [TPD p412].)
+- Which teeth are added in it? (Answer: Lower central and lateral incisors and the unerupted premolars of one side [TPD p412].)
+- How does Nance Carey find space available? (Answer: Brass wire arch perimeter [TPD p412].)
+- When was the Tanaka-Johnston analysis described? (Answer: 1974 [TPD p416].)
+- Give the lower arch prediction. (Answer: Half the lower incisor sum plus 10.5 mm [TPD p416].)
+- Give the upper arch prediction. (Answer: Half the lower incisor sum plus 11.0 mm [TPD p416].)
+- What does a negative result mean? (Answer: The unerupted teeth need more space than is available [TPD p416].)
+- What is its limitation? (Answer: Error outside Northwestern European descent [TPD p416].)
+- Name one advantage over Moyers. (Answer: No prediction chart is needed [TPD p416].)
+
+
+---
+
+<a id='ortho_ch34_moyers'></a>
+## Moyer's Mixed Dentition Analysis with Probability Tables
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Sizes of different teeth in one person are highly correlated, so erupted teeth predict unerupted ones (TPD Reference, p413).
+- The four mandibular incisors predict canines and premolars of both arches (TPD p414).
+- Read the chart at the 75 percent level, not 50 (TPD p413-414).
+- Space is measured from the distal of the aligned lateral incisor to the mesial of the first permanent molar (TPD p413).
+- Predicted width greater than space: crowding expected (TPD p413).
+- Stated to be the most reliable and comprehensive tool for space analysis (TPD p416).
+
+> [!TIP]
+> **Clinical Pearl:** The 75 percent level errs on the safe side: crowding is a more serious clinical problem than spacing (TPD p414).
+
+> [!NOTE]
+> **Layman's Intuition — Packing for Rain:**
+> The forecast is only a chance, so you carry an umbrella to be safe. Reading at 75 percent is the umbrella against crowding.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe Moyer's mixed dentition analysis (*TPD questionnaire, p417*) with a worked example.
+* **Short Notes (5 Marks each):** (a) Advantages of Moyer's analysis; (b) Moyer's probability chart.
+* **Brief Answers (2 Marks each):** (1) Why the 75 percent level?; (2) Why are mandibular incisors used?; (3) Range of error in Moyer's analysis; (4) Inference.
+
+
+#### 2. Principle and Procedure
+
+**Principle** *(TPD Reference, p413)*: there is a high correlation between the sizes of different teeth in the same individual, so the teeth present predict the unerupted ones.
+
+**Procedure** *(flow chart, p413; read from the page image)*
+
+1. Measure the mesiodistal width of the **mandibular incisors**.
+2. **Lower space:** distal of the **aligned** lateral incisor to mesial of the first permanent molar.
+3. **Upper space:** the same in the maxilla.
+4. From the probability chart, at **75 percent**, read the summed width of the canine and premolars for upper and lower.
+5. Compare space available with space required in **all four quadrants**.
+
+**Inference:** predicted value greater than available arch length: **crowding** is expected.
+
+
+#### 3. Advantages
+
+*(TPD Reference, p413)*
+
+* Minimal error, and the range of possible error is **precisely known**.
+* Equal reliability for a **beginner or an expert**.
+* Not time consuming; no special equipment.
+* Can be done **in the mouth** as well as on the cast.
+* Can be used on **both arches**.
+
+
+#### 4. Mandibular Canine and Premolars (Table 34.1 A)
+
+*(TPD Reference, p414; checked on the page image.)* The top row is the sum of the four **mandibular** incisors in mm; the first column is the probability level.
+
+**Males**
+
+| % | 19.5 | 20.0 | 20.5 | 21.0 | 21.5 | 22.0 | 22.5 | 23.0 | 23.5 | 24.0 | 24.5 | 25.0 | 25.5 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **95** | 21.6 | 21.8 | 22.0 | 22.2 | 22.4 | 22.6 | 22.8 | 23.0 | 23.2 | 23.5 | 23.7 | 23.9 | 24.2 |
+| **85** | 20.8 | 21.0 | 21.2 | 21.4 | 21.6 | 21.9 | 22.1 | 22.3 | 22.5 | 22.7 | 23.0 | 23.2 | 23.4 |
+| **75** | 20.4 | 20.6 | 20.8 | 21.0 | 21.2 | 21.4 | 21.6 | 21.9 | 22.1 | 22.3 | 22.5 | 22.8 | 23.0 |
+| **65** | 20.0 | 20.2 | 20.4 | 20.6 | 20.9 | 21.1 | 21.3 | 21.5 | 21.8 | 22.0 | 22.2 | 22.4 | 22.7 |
+| **50** | 19.5 | 19.7 | 20.0 | 20.2 | 20.4 | 20.6 | 20.9 | 21.1 | 21.3 | 21.5 | 21.7 | 22.0 | 22.2 |
+| **35** | 19.0 | 19.3 | 19.5 | 19.7 | 20.0 | 20.2 | 20.4 | 20.7* | 20.9 | 21.1 | 21.3 | 21.5 | 21.7 |
+| **25** | 18.7 | 18.9 | 19.1 | 19.4 | 19.6 | 19.8 | 20.1 | 20.3 | 20.5 | 20.7 | 21.0 | 21.2 | 21.4 |
+| **15** | 18.2 | 18.5 | 18.7 | 18.9 | 19.2 | 19.4 | 19.6 | 19.9 | 20.1 | 20.3 | 20.5 | 20.7 | 20.9 |
+| **5** | 17.5 | 17.7 | 18.0 | 18.2 | 18.5 | 18.7 | 18.9 | 19.2 | 19.4 | 19.6 | 19.8 | 20.0 | 20.2 |
+
+**Females**
+
+| % | 19.5 | 20.0 | 20.5 | 21.0 | 21.5 | 22.0 | 22.5 | 23.0 | 23.5 | 24.0 | 24.5 | 25.0 | 25.5 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **95** | 20.8 | 21.0 | 21.2 | 21.5 | 21.7 | 22.0 | 22.2 | 22.5 | 22.7 | 23.0 | 23.3 | 23.6 | 23.9 |
+| **85** | 20.0 | 20.3 | 20.5 | 20.7 | 21.0 | 21.2 | 21.5 | 21.8 | 22.0 | 22.3 | 22.6 | 22.8 | 23.1 |
+| **75** | 19.6 | 19.8 | 20.1* | 20.3 | 20.6 | 20.8 | 21.1 | 21.3 | 21.6 | 21.9* | 22.1 | 22.4 | 22.7 |
+| **65** | 19.2 | 19.5 | 19.7 | 20.0 | 20.2 | 20.5 | 20.7 | 21.0 | 21.3 | 21.5 | 21.8 | 22.1 | 22.3 |
+| **50** | 18.7 | 19.0 | 19.2 | 19.5 | 19.8 | 20.0 | 20.3 | 20.5 | 20.8 | 21.1 | 21.3 | 21.6 | 21.8 |
+| **35** | 18.2 | 18.5 | 18.8 | 19.0 | 19.3 | 19.6 | 19.8 | 20.1 | 20.3 | 20.6 | 20.9 | 21.1 | 21.4 |
+| **25** | 17.9 | 18.1 | 18.4 | 18.7 | 19.0 | 19.2 | 19.5 | 19.7 | 20.0 | 20.3 | 20.5 | 20.8 | 21.0 |
+| **15** | 17.4 | 17.7 | 18.0 | 18.3 | 18.5 | 18.8 | 19.1 | 19.3 | 19.6 | 19.8 | 20.1 | 20.3 | 20.6 |
+| **5** | 16.7 | 17.0 | 17.2 | 17.5 | 17.8 | 18.1 | 18.3 | 18.6 | 18.9 | 19.1 | 19.3 | 19.6 | 19.8 |
+
+
+#### 5. Maxillary Canine and Premolars (Table 34.1 B)
+
+*(TPD Reference, p414.)* The top row is again the sum of the **mandibular** incisors.
+
+**Males**
+
+| % | 19.5 | 20.0 | 20.5 | 21.0 | 21.5 | 22.0 | 22.5 | 23.0 | 23.5 | 24.0 | 24.5 | 25.0 | 25.5 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **95** | 21.2 | 21.4 | 21.6 | 21.9 | 22.1 | 22.3 | 22.6 | 22.8 | 23.1 | 23.4 | 23.6 | 23.9 | 24.1 |
+| **85** | 20.6 | 20.9 | 21.1 | 21.3 | 21.6 | 21.8 | 22.1 | 22.3 | 22.6 | 22.8 | 23.1 | 23.3 | 23.6 |
+| **75** | 20.3 | 20.5 | 20.8 | 21.0 | 21.3 | 21.5 | 21.8 | 22.0 | 22.3 | 22.5 | 22.8 | 23.0 | 23.3 |
+| **65** | 20.0 | 20.3 | 20.5 | 20.8 | 21.0 | 21.3 | 21.5 | 21.8 | 22.0 | 22.3 | 22.5 | 22.8 | 23.0 |
+| **50** | 19.7 | 19.9 | 20.2 | 20.4 | 20.7 | 20.9 | 21.2 | 21.5 | 21.7 | 22.0 | 22.2 | 22.5 | 22.7 |
+| **35** | 19.3 | 19.5 | 19.9 | 20.1 | 20.4 | 20.6 | 20.9 | 21.1 | 21.4 | 21.6 | 21.9 | 22.1 | 22.4 |
+| **25** | 19.1 | 19.3 | 19.6 | 19.9 | 20.1 | 20.4 | 20.6 | 20.9 | 21.1 | 21.4 | 21.6 | 21.9 | 22.1 |
+| **15** | 18.8 | 19.0 | 19.3 | 19.6 | 19.8 | 20.1 | 20.3 | 20.6 | 20.8 | 21.1 | 21.3 | 21.6 | 21.8 |
+| **5** | 18.2 | 18.5 | 18.8 | 19.0 | 19.3 | 19.6 | 19.8 | 20.1 | 20.3 | 20.6 | 20.8 | 21.0 | 21.3 |
+
+**Females**
+
+| % | 19.5 | 20.0 | 20.5 | 21.0 | 21.5 | 22.0 | 22.5 | 23.0 | 23.5 | 24.0 | 24.5 | 25.0 | 25.5 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **95** | 21.4 | 21.6 | 21.7 | 21.8 | 21.9 | 22.0 | 22.2 | 22.3 | 22.5 | 22.6 | 22.8 | 22.9 | 23.1 |
+| **85** | 20.8 | 20.9 | 21.0 | 21.1 | 21.3 | 21.4 | 21.5 | 21.7 | 21.8 | 22.0 | 22.1 | 22.3 | 22.4 |
+| **75** | 20.4 | 20.5 | 20.6 | 20.8 | 20.9 | 21.0 | 21.2 | 21.3 | 21.5 | 21.6 | 21.8 | 21.9 | 22.1 |
+| **65** | 20.1 | 20.2 | 20.3 | 20.5 | 20.6 | 20.7 | 20.9 | 21.0 | 21.2 | 21.3 | 21.4 | 21.6 | 21.7 |
+| **50** | 19.6 | 19.8* | 19.9 | 20.1 | 20.2 | 20.3 | 20.5 | 20.6 | 20.8 | 20.9 | 21.0 | 21.2 | 21.3 |
+| **35** | 19.2 | 19.4 | 19.5 | 19.7 | 19.8 | 19.9 | 20.1 | 20.2 | 20.4 | 20.5 | 20.6 | 20.8 | 20.9 |
+| **25** | 18.9 | 19.1 | 19.2 | 19.4 | 19.5 | 19.6 | 19.8 | 19.9 | 20.1 | 20.2 | 20.3 | 20.5 | 20.6 |
+| **15** | 18.5 | 18.7 | 18.8 | 19.0 | 19.1 | 19.3 | 19.4 | 19.6 | 19.7 | 19.8 | 20.0 | 20.1 | 20.2 |
+| **5** | 17.8 | 18.0 | 18.2 | 18.3 | 18.5 | 18.6 | 18.8 | 18.9 | 19.1 | 19.2 | 19.3 | 19.4 | 19.5 |
+
+**Cells marked with an asterisk are misprinted in TPD.** The value shown is from the same table in the Orthodontics textbook *(OAS Reference, p198)*, and it fits the row.
+
+| Table | Level, incisor sum | Printed in TPD | Shown here |
+| :--- | :--- | :--- | :--- |
+| **Mandibular, males** | 35 percent, 23.0 | 20.67 | 20.7 |
+| **Mandibular, females** | 75 percent, 20.5 | 20.7 | 20.1 |
+| **Mandibular, females** | 75 percent, 24.0 | 2.9 | 21.9 |
+| **Maxillary, females** | 50 percent, 20.0 | 19.3 | 19.8 |
+
+One more small difference: maxillary males, 35 percent, 20.0 is **19.5** in TPD *(shown)* and 19.6 in OAS.
+
+
+#### 6. Why 75 Percent
+
+**Footnote to the table** *(TPD Reference, p414)*: "Ordinarily I use the 75% of probability rather than the mean of 50% since although the values distribute normally toward crowding and spacing, crowding is a much more serious clinical problem and the 75% predictive values thus protects the clinician on the safe side."
+
+The mandibular incisors are used for predicting **both** the mandibular and maxillary teeth.
+
+
+#### 7. Worked Example
+
+*(Extra: patient numbers invented for practice; predicted widths from Table 34.1)*
+
+A **boy**, four lower incisors = **23.0 mm**. Space per side: lower **20.5 mm**, upper **23.0 mm**.
+
+| Arch | Predicted at 75 percent | Space | Result per side |
+| :--- | :--- | :--- | :--- |
+| **Mandible** | **21.9 mm** | 20.5 mm | 20.5 - 21.9 = **-1.4 mm**, crowding |
+| **Maxilla** | **22.0 mm** | 23.0 mm | 23.0 - 22.0 = **+1.0 mm**, enough space |
+
+Both lower sides together: a deficit of **2.8 mm**.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which incisors predict the maxillary teeth? The **mandibular** *(TPD p414)*.
+* **Catch question:** 50 or 75 percent? **75** *(TPD p414)*.
+* **Catch question:** boys and girls, one chart? **No, separate** *(TPD p414)*.
+* **Catch question:** radiograph needed? **No special equipment** *(TPD p413)*.
+
+
+#### 9. Must-Draw Diagram: Moyer's Analysis
+
+Draw the lower arch with the **four incisors** bracketed and the **space** from lateral incisor to first molar on each side, then a small chart row showing **23.0 mm gives 21.9 lower and 22.0 upper**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Moyer's versus Tanaka-Johnston (TPD p413-416)
+
+| Feature | Moyer's | Tanaka-Johnston |
+| --- | --- | --- |
+| Based on | Four lower incisors | Four lower incisors |
+| Prediction | Probability chart, 75 percent | Half the sum plus 10.5 or 11.0 |
+| Sex | Separate tables | One formula |
+| Lower incisors 23 mm, boy | 21.9 lower, 22.0 upper | 22.0 lower, 22.5 upper |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Lower arch with incisor sum and lateral-to-molar spaces, and the 75 percent reading.
+
+
+### High-Yield Viva Voce Pearls
+- What is the principle of Moyer's analysis? (Answer: High correlation between sizes of different teeth in the same person [TPD p413].)
+- Which teeth are measured? (Answer: The four mandibular incisors [TPD p413].)
+- Between which points is the space measured? (Answer: Distal of the aligned lateral incisor to mesial of the first permanent molar [TPD p413].)
+- Which probability level is used? (Answer: 75 percent [TPD p413].)
+- Why not 50 percent? (Answer: Crowding is a more serious problem, so 75 percent keeps the clinician on the safe side [TPD p414].)
+- What does a predicted value greater than the space mean? (Answer: Crowding is expected [TPD p413].)
+- How many quadrants are compared? (Answer: All four [TPD p413].)
+- Can it be done in the mouth? (Answer: Yes, as well as on the cast [TPD p413].)
+- Is it reliable for a beginner? (Answer: Yes, equally with an expert [TPD p413].)
+- Lower prediction for a boy with incisors of 23 mm? (Answer: 21.9 mm at 75 percent [TPD p414].)
+- Upper prediction for the same boy? (Answer: 22.0 mm [TPD p414].)
+- How does TPD rate this analysis? (Answer: The most reliable and comprehensive tool for space analysis [TPD p416].)
+
+
+---
+
+<a id='ortho_ch34_total_space'></a>
+## Total Space Analysis (Merrifield)
+**Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Developed by Levenn Merrifield (TPD Reference, p413).
+- The lower arch is split into anterior, middle and posterior areas (TPD p413).
+- Uses both study models and cephalograms (TPD p413).
+- Anterior: TMIA difference x 0.8 gives mm (TPD p413).
+- Posterior: estimated increase 3 mm a year until 14 in girls and 16 in boys (TPD p415).
+- It shows exactly where the discrepancy lies (TPD p415-416).
+
+> [!TIP]
+> **Clinical Pearl:** Two children may both lack 6 mm, one in front and one behind. Only an area by area analysis shows which (TPD p415-416).
+
+> [!NOTE]
+> **Layman's Intuition — Three Rooms:**
+> The house is short of space, but which room? Measure the front, the middle and the back room one by one.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Total space analysis; (b) Anterior area in total space analysis; (c) Estimated increase in the posterior area.
+* **Brief Answers (2 Marks each):** (1) Three areas; (2) Z angle; (3) Wheeler's method; (4) Curve of occlusion.
+
+
+#### 2. Principle
+
+*(TPD Reference, p413, p415-416)*
+
+* By **Levenn Merrifield**. The **lower arch** is divided into **anterior, middle and posterior** areas.
+* Measurements from **study models and cephalograms**.
+* Discrepancy of each area = space required compared with space available. Add the three for the arch.
+* Tells **precisely where** the discrepancy is.
+
+
+#### 3. Anterior Area
+
+**Space required** *(TPD Reference, p413, p415)*
+
+1. **Teeth:** mandibular incisors on the cast, canines on the radiographs.
+2. **Cephalometric correction:** by Tweed's method, using **TMIA instead of IMPA**. Difference between actual and proposed TMIA in degrees **x 0.8** = mm.
+3. **Soft tissue modification:** upper lip thickness (vermilion border to the greatest curvature of the labial surface of the central incisor) against total chin thickness (soft tissue chin to the NB line).
+ * Lip **thicker** than chin: difference **x 2** is added to the space required.
+ * Lip **equal or thinner**: no modification.
+4. **Z angle of Merrifield:** add the cephalometric correction. Corrected angle **above 80 degrees**: modify the lower incisor angulation, up to an IMPA of about **92 degrees**. **Below 75 degrees**: upright the lower incisors further.
+
+**Space available:** brass wire from the mesiobuccal line angle of the first primary molar of one side to the other.
+
+
+#### 4. Middle Area
+
+*(TPD Reference, p415)*
+
+**Space required**
+
+1. **Teeth:** first permanent molars on the cast, unerupted premolars on the radiographs.
+2. **Curve of occlusion:** lay a flat object on the lower teeth, touching the incisors and first permanent molars. Measure the deepest point down to the primary molars on both sides.
+
+**Space to level the curve = (depth right + depth left + 0.5 mm) / 2** *(as printed)*
+
+**Space available:** brass wire from the mesiobuccal line angle of the first primary molar to the distobuccal line angle of the first permanent molar, each side.
+
+
+#### 5. Posterior Area
+
+*(TPD Reference, p415)*
+
+**Space required:** widths of the **second and third molars** from radiographs. If not visible, use **Wheeler's method** for the third molar.
+
+* X = third molar of the patient; Y = actual first molar; X1 = Wheeler's third molar; Y1 = Wheeler's first molar.
+* **Print error:** the formula is printed "X = Y - X1 / Y2", but Y2 is not in the key. As a proportion it should read **X = Y x X1 / Y1** *(extra: worked out from the key)*.
+
+**Space available** = present space + estimated increase
+
+* **Present space:** lateral cephalogram, along the occlusal plane, from the distal of the first permanent molar to the **anterior border of the ramus**.
+* **Estimated increase:** **3 mm a year (1.5 mm each side)** until **14 in girls** and **16 in boys**.
+
+**Increase = (14 or 16 - age) x 3**
+
+
+#### 6. Worked Example
+
+*(Extra: numbers invented for practice)* A girl of **12 years**.
+
+| Step | Working | Result |
+| :--- | :--- | :--- |
+| **TMIA correction** | Actual 60, proposed 65: 5 x 0.8 | **4 mm** |
+| **Lip and chin** | Lip 14 mm, chin 12 mm: 2 x 2 | **4 mm** |
+| **Curve of occlusion** | (2.0 + 1.5 + 0.5) / 2 | **2 mm** |
+| **Posterior increase** | (14 - 12) x 3 | **6 mm** |
+
+**Adding up:** anterior deficit 5 mm, middle surplus 1 mm, posterior deficit 4 mm: total deficit **8 mm**, mostly in front.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which Tweed angle? **TMIA**, not IMPA *(TPD p413)*.
+* **Catch question:** 3 mm a year on each side? No, **1.5 mm** each side *(TPD p415)*.
+* **Catch question:** 0.8 converts what? **Degrees to mm** *(TPD p413)*.
+* **Catch question:** which arch? The **lower** *(TPD p413)*.
+
+
+#### 8. Must-Draw Diagram: Three Areas of the Lower Arch
+
+Draw a lower arch coloured in **three areas**, with what is measured in each: incisors and canines; premolars and first molar; second and third molars. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three Areas (TPD p413, p415)
+
+| Area | Teeth | Extra correction | Space available |
+| --- | --- | --- | --- |
+| Anterior | Incisors, canines | TMIA x 0.8, lip and chin, Z angle | Brass wire, first primary molar to first primary molar |
+| Middle | Premolars, first molar | Curve of occlusion | Brass wire, first primary molar to first permanent molar |
+| Posterior | Second and third molars | Wheeler's method if not visible | First molar to ramus, plus growth |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Lower arch divided into anterior, middle and posterior areas.
+
+
+### High-Yield Viva Voce Pearls
+- Who developed total space analysis? (Answer: Levenn Merrifield [TPD p413].)
+- Which arch is divided? (Answer: The lower [TPD p413].)
+- Name the three areas. (Answer: Anterior, middle and posterior [TPD p413].)
+- Which records are needed? (Answer: Study models and cephalograms [TPD p413].)
+- How is TMIA change converted to mm? (Answer: Multiply the degrees by 0.8 [TPD p413].)
+- When is soft tissue modification added? (Answer: When the upper lip is thicker than the chin [TPD p413, p415].)
+- By what is the lip and chin difference multiplied? (Answer: 2 [TPD p415].)
+- What is done if the corrected Z angle is below 75 degrees? (Answer: Further uprighting of the lower incisors [TPD p415].)
+- How is the curve of occlusion measured? (Answer: Flat object on incisors and first molars, deepest point on both sides [TPD p415].)
+- How is present posterior space measured? (Answer: Distal of the first molar to the anterior border of the ramus on a cephalogram [TPD p415].)
+- What is the estimated yearly increase? (Answer: 3 mm, 1.5 mm on each side [TPD p415].)
+- Until what age? (Answer: 14 in girls and 16 in boys [TPD p415].)
+- What is the main benefit? (Answer: It shows where the discrepancy lies [TPD p416].)
 
 
 ---
@@ -38625,6 +39571,23 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 | **Twin block** | Clark 1977 (TOP 1988); 70 degrees; full time | TPD p404; TOP p431 |
 | **Headgear** | 12 to 16 hours, 400 g a side | TOP p432 |
 | **Pendulum** | Nance button, 0.032 TMA springs | TOP p432 |
+
+
+#### 41. Master Matrix: Model Analysis (Chapter 34)
+
+| Analysis | Formula or rule | Source |
+| :--- | :--- | :--- |
+| **Pont** | SI x 100 / 80 (premolar); SI x 100 / 64 (molar, printed 84) | TPD p409; OAS p196 |
+| **Linder Harth** | SI x 100 / 85; SI x 100 / 64 | TPD p409 |
+| **Korkhaus** | Linder Harth formula plus anterior perpendicular; Orthometer | TPD p409 |
+| **Carey (lower), arch perimeter (upper)** | 2.5 and 5 mm: strip, second premolars, first premolars | TPD p410 |
+| **Ashley Howe** | PMBAW / TTM x 100; under 37 extract, 44 ideal | TPD p411-412 |
+| **Bolton** | Overall 91.3; anterior 77.2 | TPD p411 |
+| **Peck and Peck** | MD / LL x 100; central 88 to 92, lateral 90 to 95 | TPD p412 |
+| **Huckaba** | Y1 = X1 x Y2 / X2 | TPD p413 |
+| **Tanaka-Johnston** | Half the lower incisors + 10.5 or 11.0 | TPD p416 |
+| **Moyers** | Lower incisors, chart at 75 percent | TPD p413-414 |
+| **Total space** | Anterior, middle, posterior; TMIA x 0.8; 3 mm a year | TPD p413-415 |
 
 
 ### High-Yield Viva Voce Pearls
