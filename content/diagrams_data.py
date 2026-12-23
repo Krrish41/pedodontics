@@ -8822,8 +8822,80 @@ def _svg_ch87_tests():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch88_reasoning():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="TWO WAYS OF REASONING (TPD4 p1087)")]
+    p.append(_panel(14, 46, 390, 262, "DEDUCTION", "#38bdf8") + _panel(416, 46, 390, 262, "INDUCTION", "#fbbf24"))
+    p.append('<path d="M44 90 H374 L209 246 Z" fill="#0c4a6e" stroke="#38bdf8" stroke-width="2.5"/><path d="M446 246 H776 L611 90 Z" fill="#713f12" stroke="#fbbf24" stroke-width="2.5"/>')
+    p.append(_lines(209, 116, ["GENERAL"], 16, 20, "#7dd3fc", "middle") + _arrow(209, 128, 209, 186, "#7dd3fc") + _lines(209, 206, ["Specific"], 15, 20, "#e2e8f0", "middle"))
+    p.append(_lines(611, 238, ["GENERAL"], 16, 20, "#fde68a", "middle") + _arrow(611, 160, 611, 216, "#fde68a") + _lines(611, 148, ["Specific"], 15, 20, "#e2e8f0", "middle"))
+    p.append(_lines(209, 270, ["Conclusion must follow", "No element of chance"], 15.5, 22, "#e2e8f0", "middle") + _lines(611, 270, ["Conclusion is only likely", "Used to make a hypothesis"], 15.5, 22, "#e2e8f0", "middle"))
+    for i, (t, c, n) in enumerate((("DIFFERENCE", "#34d399", ["Factor present in", "one group only"]), ("AGREEMENT", "#a78bfa", ["Same factor in all", "affected groups"]), ("CONCOMITANT", "#fb923c", ["Factor and disease vary", "together (extra)"]), ("ANALOGY", "#fb7185", ["Resembles another", "disease"]))):
+        p.append(_box(14 + i * 201, 344, 189, 88, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 15))
+    p.append(_lines(410, 332, ["MILL'S CANONS OF INDUCTIVE REASONING"], 15.5, 20, "#fda4af", "middle") + _lines(410, 460, ["Kept valid by sampling, randomization, controls, blinding, probability methods"], 15.5, 20, "#6ee7b7", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch88_process():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="FROM QUESTION TO REPORT (TOP p698-701)")]
+    s = [("1 PROBLEM", "#38bdf8", ["RIFEN"]), ("2 LITERATURE", "#34d399", ["What is known"]), ("3 PROTOCOL", "#fbbf24", ["The plan"]), ("4 CONDUCT", "#a78bfa", ["No violation"]), ("5 REPORT", "#fb7185", ["16 parts"])]
+    for i, (t, c, n) in enumerate(s):
+        x = 14 + i * 162
+        p.append(_box(x, 50, 144, 70, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 15.5))
+        if i < 4:
+            p.append(_arrow(x + 144, 85, x + 161, 85, "#cbd5e1"))
+    p.append(_panel(14, 138, 250, 200, "RIFEN PROBLEM", "#38bdf8") + _panel(276, 138, 268, 200, "PROTOCOL: 8 PARTS", "#fbbf24") + _panel(556, 138, 250, 200, "ADDED IN THE REPORT", "#fb7185"))
+    p.append(_lines(36, 190, ["R  Relevant", "I   Interesting", "F  Feasible", "E  Ethical", "N  Novel"], 17, 30))
+    p.append(_lines(294, 184, ["1. Title, investigators", "2. Introduction", "3. Objectives", "4. Materials and methods", "5. Ethical considerations", "6. Limitations", "7. References", "8. Appendices"], 15, 20.5))
+    p.append(_lines(574, 186, ["Certificate of originality", "Acknowledgements", "Literature review", "Results: the new section", "Discussion, summary", "Recommendations"], 15, 26))
+    p.append(_box(14, 352, 390, 124, "#a78bfa", [("VANCOUVER STYLE (ICMJE)", "#c4b5fd", True), ("Number in order of mention", "#e2e8f0", False), ("Index Medicus abbreviations", "#e2e8f0", False), ("Over six authors: six, then et al.", "#e2e8f0", False)], 16))
+    p.append(_box(416, 352, 390, 124, "#34d399", [("ETHICS IN THE PROTOCOL", "#6ee7b7", True), ("Ethical Committee clearance", "#e2e8f0", False), ("Benefits outweigh risks", "#e2e8f0", False), ("Privacy and informed consent", "#e2e8f0", False)], 16))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch88_designs():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="THREE OBSERVATIONAL DESIGNS (TPD4 p1088-1090)")]
+    p.append(_panel(14, 46, 256, 326, "CASE-CONTROL", "#fb7185") + _panel(282, 46, 256, 326, "COHORT", "#34d399") + _panel(550, 46, 256, 326, "CROSS-SECTIONAL", "#38bdf8"))
+    p.append(_box(28, 86, 108, 48, "#fb7185", [("Cases", "#fda4af", True), ("disease", "#e2e8f0", False)], 15) + _box(148, 86, 108, 48, "#94a3b8", [("Controls", "#e2e8f0", True), ("no disease", "#e2e8f0", False)], 15))
+    p.append(_arrow(82, 134, 82, 186, "#fda4af") + _arrow(202, 134, 202, 186, "#cbd5e1") + _lines(142, 166, ["Look back"], 14.5, 18, "#fda4af", "middle"))
+    p.append(_box(28, 188, 108, 48, "#fbbf24", [("Exposed or", "#fde68a", False), ("unexposed?", "#fde68a", False)], 15) + _box(148, 188, 108, 48, "#fbbf24", [("Exposed or", "#fde68a", False), ("unexposed?", "#fde68a", False)], 15))
+    p.append(_lines(142, 268, ["Rare disease", "Small sample, cheap", "No incidence", "Recall and selection bias"], 15, 25, "#e2e8f0", "middle"))
+    p.append(_box(320, 84, 180, 34, "#94a3b8", [("Disease-free sample", "#e2e8f0", True)], 15) + _arrow(370, 118, 350, 140) + _arrow(450, 118, 470, 140))
+    p.append(_box(296, 142, 108, 32, "#fbbf24", [("Exposed", "#fde68a", True)], 15) + _box(416, 142, 108, 32, "#fbbf24", [("Unexposed", "#fde68a", True)], 15))
+    p.append(_arrow(350, 174, 350, 200, "#6ee7b7") + _arrow(470, 174, 470, 200, "#6ee7b7") + _lines(410, 193, ["Follow"], 14.5, 18, "#6ee7b7", "middle"))
+    p.append(_box(296, 202, 108, 38, "#34d399", [("Disease?", "#6ee7b7", True)], 15) + _box(416, 202, 108, 38, "#34d399", [("Disease?", "#6ee7b7", True)], 15))
+    p.append(_lines(410, 268, ["Rare exposure", "Gives incidence", "Long, costly, large", "Attrition"], 15, 25, "#e2e8f0", "middle"))
+    p.append(_box(588, 84, 180, 34, "#94a3b8", [("Sample, one time", "#e2e8f0", True)], 15) + _arrow(678, 118, 678, 140))
+    for i, (a, b) in enumerate((("Exposed", "disease"), ("Exposed", "no disease"), ("Unexposed", "disease"), ("Unexposed", "no disease"))):
+        p.append(_box(564 + (i % 2) * 118, 142 + (i // 2) * 52, 110, 46, "#38bdf8", [(a, "#7dd3fc", False), (b, "#e2e8f0", False)], 14.5))
+    p.append(_lines(678, 268, ["Gives prevalence", "Short, less costly", "Starting point of a cohort", "No temporality"], 15, 25, "#e2e8f0", "middle"))
+    p.append(_box(14, 386, 390, 90, "#a78bfa", [("HISTORICAL COHORT", "#c4b5fd", True), ("Exposure rebuilt from old records,", "#e2e8f0", False), ("then followed as a cohort", "#e2e8f0", False)], 15.5))
+    p.append(_box(416, 386, 390, 90, "#fb923c", [("ECOLOGICAL STUDY", "#fdba74", True), ("The unit is a group or place", "#e2e8f0", False), ("Fallacy: group facts put on individuals", "#e2e8f0", False)], 15.5))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch88_phases():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="PHASES OF A CLINICAL TRIAL AND ITS ETHICS (TPD4 p1091-1092)")]
+    s = [("PHASE I", "#38bdf8", ["Volunteers", "Fraction of the dose", "1 or 2 months"]), ("PHASE II", "#34d399", ["Selected volunteers", "Effectiveness,", "dosage, safety"]), ("PHASE III", "#fbbf24", ["Patients, larger group", "Strict protocol", "Classical phase"]), ("PHASE IV", "#fb7185", ["Normal field setting", "Effect, safety,", "acceptability again"])]
+    for i, (t, c, n) in enumerate(s):
+        y = 158 - i * 36
+        p.append(f'<rect x="{14 + i * 201}" y="{y}" width="189" height="{310 - y}" rx="8" fill="#16213e" stroke="{c}" stroke-width="2"/>' + _lines(108 + i * 201, y + 28, [t], 17, 20, c, "middle") + _lines(108 + i * 201, y + 56, n, 15, 23, "#e2e8f0", "middle"))
+    p.append(_lines(14, 76, ["Animal toxicology first,", "then humans"], 15, 21, "#94a3b8"))
+    p.append(_box(14, 328, 256, 148, "#a78bfa", [("USUAL DESIGN", "#c4b5fd", True), ("Randomized", "#e2e8f0", False), ("Controlled", "#e2e8f0", False), ("Double-blind", "#e2e8f0", False), ("Groups 1:1", "#e2e8f0", False)], 16))
+    p.append(_box(282, 328, 256, 148, "#34d399", [("ETHICAL PRINCIPLES", "#6ee7b7", True), ("Beneficence", "#e2e8f0", False), ("Respect for rights", "#e2e8f0", False), ("Justice", "#e2e8f0", False)], 16))
+    p.append(_box(550, 328, 256, 148, "#fb923c", [("CODES AND CONSENT", "#fdba74", True), ("Nuremberg Code 1947", "#e2e8f0", False), ("Declaration of Helsinki", "#e2e8f0", False), ("Guardian consents for a child", "#e2e8f0", False), ("Free to withdraw any time", "#e2e8f0", False)], 15.5))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "adv_ch88_foundations" in ch_id:
+        return _svg_ch88_reasoning()
+    if "adv_ch88_protocol" in ch_id:
+        return _svg_ch88_process()
+    if "adv_ch88_observational" in ch_id:
+        return _svg_ch88_designs()
+    if "adv_ch88_trials_ethics" in ch_id:
+        return _svg_ch88_phases()
     if "adv_ch87_data" in ch_id:
         return _svg_ch87_charts()
     if "adv_ch87_sampling" in ch_id:
@@ -9666,6 +9738,22 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "adv_ch88_foundations": {
+        "title": "The Detective and the Rule Book",
+        "analogy": "Deduction is the referee who applies the rule book to one foul. Induction is the detective who builds a theory from many small clues, and may still be wrong."
+    },
+    "adv_ch88_protocol": {
+        "title": "Building a House",
+        "analogy": "The problem is why you need a house, the literature is looking at the neighbors' houses, the protocol is the blueprint, and the report is the tour you give when it is finished."
+    },
+    "adv_ch88_observational": {
+        "title": "Three Ways to Study a Fire",
+        "analogy": "Case-control walks through the ashes asking what was there before. Cohort watches houses with and without candles for years. Cross-sectional takes one aerial photo today."
+    },
+    "adv_ch88_trials_ethics": {
+        "title": "Testing a New Bridge",
+        "analogy": "First one light cart, then a few chosen trucks, then real traffic under supervision, and finally years of ordinary use with inspections."
+    },
     "adv_ch87_data": {
         "title": "Sorting the Laundry",
         "analogy": "Nominal is sorting by color, ordinal by how dirty, and ratio is putting it on a scale and reading the kilos."
@@ -11345,6 +11433,78 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "adv_ch88_foundations": [
+        {
+            "q": "Induction moves?",
+            "a": "Specific to general (TPD4 p1087)."
+        },
+        {
+            "q": "Four canons by?",
+            "a": "Mill (TPD4 p1087)."
+        },
+        {
+            "q": "Applied research?",
+            "a": "Problem-oriented (TPD4 p1086)."
+        },
+        {
+            "q": "Empirical research?",
+            "a": "Observation and experience (TPD4 p1086)."
+        }
+    ],
+    "adv_ch88_protocol": [
+        {
+            "q": "RIFEN?",
+            "a": "Relevant, interesting, feasible, ethical, novel (TOP p698)."
+        },
+        {
+            "q": "Protocol parts?",
+            "a": "Eight (TOP p699)."
+        },
+        {
+            "q": "Vancouver style by?",
+            "a": "ICMJE (TOP p700)."
+        },
+        {
+            "q": "New section of the report?",
+            "a": "Results (TOP p701)."
+        }
+    ],
+    "adv_ch88_observational": [
+        {
+            "q": "Rare disease?",
+            "a": "Case-control (TPD4 p1089)."
+        },
+        {
+            "q": "Incidence?",
+            "a": "Cohort (TOP p703)."
+        },
+        {
+            "q": "Prevalence?",
+            "a": "Cross-sectional (TPD4 p1090)."
+        },
+        {
+            "q": "Behavior changes when studied?",
+            "a": "Hawthorne effect (TPD4 p1089)."
+        }
+    ],
+    "adv_ch88_trials_ethics": [
+        {
+            "q": "Classical phase?",
+            "a": "III (TPD4 p1091)."
+        },
+        {
+            "q": "Field trial?",
+            "a": "Phase IV (TPD4 p1091)."
+        },
+        {
+            "q": "Nuremberg Code?",
+            "a": "1947 (TPD4 p1092)."
+        },
+        {
+            "q": "Equal burden and benefit?",
+            "a": "Justice (TPD4 p1092)."
+        }
+    ],
     "adv_ch87_data": [
         {
             "q": "Father of health statistics?",

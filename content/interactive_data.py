@@ -2,6 +2,152 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "adv_ch88_foundations": {
+        "title": "Mill's Canons and Categories (TPD4 p1086-1087)",
+        "types": [
+            {
+                "name": "Difference",
+                "badge": "Canon",
+                "hemodynamics": "Factor in one group only",
+                "summary": "It may be the cause."
+            },
+            {
+                "name": "Agreement",
+                "badge": "Canon",
+                "hemodynamics": "Factor common to all",
+                "summary": "It may be associated."
+            },
+            {
+                "name": "Concomitant variation",
+                "badge": "Canon",
+                "hemodynamics": "Named only",
+                "summary": "Rise and fall together (extra)."
+            },
+            {
+                "name": "Analogy",
+                "badge": "Canon",
+                "hemodynamics": "Resembles another disease",
+                "summary": "Common cause suggested."
+            },
+            {
+                "name": "Basic research",
+                "badge": "Category",
+                "hemodynamics": "No defined utility",
+                "summary": "Knowledge itself."
+            },
+            {
+                "name": "Applied research",
+                "badge": "Category",
+                "hemodynamics": "Problem-oriented",
+                "summary": "Solves an existing problem."
+            }
+        ]
+    },
+    "adv_ch88_protocol": {
+        "title": "Research Process (TOP p698-701)",
+        "types": [
+            {
+                "name": "Problem",
+                "badge": "Step 1",
+                "hemodynamics": "RIFEN",
+                "summary": "Choose the question."
+            },
+            {
+                "name": "Literature",
+                "badge": "Step 2",
+                "hemodynamics": "What is known",
+                "summary": "Find the gap."
+            },
+            {
+                "name": "Protocol",
+                "badge": "Step 3",
+                "hemodynamics": "Eight parts",
+                "summary": "Write the plan."
+            },
+            {
+                "name": "Conduct",
+                "badge": "Step 4",
+                "hemodynamics": "No violation",
+                "summary": "Report deviations."
+            },
+            {
+                "name": "Report",
+                "badge": "Step 5",
+                "hemodynamics": "Sixteen parts",
+                "summary": "Results are the new section."
+            }
+        ]
+    },
+    "adv_ch88_observational": {
+        "title": "Study Designs (TPD4 p1088-1090)",
+        "types": [
+            {
+                "name": "Case series",
+                "badge": "Descriptive",
+                "hemodynamics": "No control",
+                "summary": "Not for risk."
+            },
+            {
+                "name": "Case-control",
+                "badge": "Analytical",
+                "hemodynamics": "Backward",
+                "summary": "Rare disease."
+            },
+            {
+                "name": "Cohort",
+                "badge": "Analytical",
+                "hemodynamics": "Forward",
+                "summary": "Incidence; attrition."
+            },
+            {
+                "name": "Historical cohort",
+                "badge": "Analytical",
+                "hemodynamics": "From records",
+                "summary": "Past exposure reconstructed."
+            },
+            {
+                "name": "Cross-sectional",
+                "badge": "Both",
+                "hemodynamics": "One point in time",
+                "summary": "Prevalence."
+            },
+            {
+                "name": "Ecological",
+                "badge": "Both",
+                "hemodynamics": "Groups",
+                "summary": "Ecological fallacy."
+            }
+        ]
+    },
+    "adv_ch88_trials_ethics": {
+        "title": "Phases of Clinical Trials (TPD4 p1091)",
+        "types": [
+            {
+                "name": "Phase I",
+                "badge": "Volunteers",
+                "hemodynamics": "Fraction of dose",
+                "summary": "1 or 2 months."
+            },
+            {
+                "name": "Phase II",
+                "badge": "Selected volunteers",
+                "hemodynamics": "Effectiveness, dosage",
+                "summary": "Strict criteria."
+            },
+            {
+                "name": "Phase III",
+                "badge": "Patients",
+                "hemodynamics": "Large, heterogeneous",
+                "summary": "Classical phase."
+            },
+            {
+                "name": "Phase IV",
+                "badge": "Field",
+                "hemodynamics": "Normal conditions",
+                "summary": "Reassessment."
+            }
+        ]
+    },
     "adv_ch87_data": {
         "title": "Types of Data (TPD4 p1076)",
         "types": [
@@ -4168,6 +4314,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch88_casecontrol",
+        "title": "Asking About Bottles",
+        "clue": "Mothers of 50 children with early caries and 50 without are asked about past night bottles.",
+        "diagnosis": "Case-control (retrospective) study",
+        "viva_pearl": "It cannot give incidence (TPD4 p1089)."
+    },
+    {
+        "id": "spot_ch88_cohort",
+        "title": "Two Caries-Free Groups",
+        "clue": "Caries-free children, some who snack on sweets and some who do not, are examined every year for five years.",
+        "diagnosis": "Prospective cohort study",
+        "viva_pearl": "Attrition is its most serious problem (TPD4 p1090)."
+    },
+    {
+        "id": "spot_ch88_phase4",
+        "title": "Varnish in School Camps",
+        "clue": "An approved varnish is assessed again under ordinary school program conditions.",
+        "diagnosis": "Phase IV trial",
+        "viva_pearl": "It reassesses effectiveness, safety and acceptability (TPD4 p1091)."
+    },
+    {
         "id": "spot_ch87_ogive",
         "title": "Rising Curve",
         "clue": "A curve of caries prevalence only rises, because each class adds the one before.",
@@ -5997,6 +6164,63 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch88_cc_cohort",
+        "title": "Case-Control versus Cohort",
+        "table": [
+            [
+                "Feature",
+                "A: Case-control",
+                "B: Cohort"
+            ],
+            [
+                "Starts with",
+                "Disease",
+                "Exposure"
+            ],
+            [
+                "Suits",
+                "Rare disease",
+                "Rare exposure"
+            ],
+            [
+                "Incidence",
+                "No",
+                "Yes"
+            ],
+            [
+                "Source",
+                "TPD4 p1089",
+                "TPD4 p1089-1090; TOP p703"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch88_ded_ind",
+        "title": "Deduction versus Induction",
+        "table": [
+            [
+                "Feature",
+                "A: Deduction",
+                "B: Induction"
+            ],
+            [
+                "Direction",
+                "General to specific",
+                "Specific to general"
+            ],
+            [
+                "Chance",
+                "None",
+                "Present"
+            ],
+            [
+                "Source",
+                "TPD4 p1087",
+                "TPD4 p1087"
+            ]
+        ]
+    },
     {
         "id": "comp_ch87_strata_cluster",
         "title": "Stratified versus Cluster Sampling",

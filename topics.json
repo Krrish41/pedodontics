@@ -7961,18 +7961,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 105,
-    "readingTime": "105 min read",
+    "id": "research-definition-categories-and-scientific-foundations",
+    "title": "Research: Definition, Categories and Scientific Foundations",
+    "category": "Advances and Research",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 420,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/research-definition-categories-and-scientific-foundations",
+    "order": 420,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "research-definition-categories-and-scientific-foundations"
+    ]
+  },
+  {
+    "id": "research-project-components-protocol-and-report",
+    "title": "Research Project: Components, Protocol and Report",
+    "category": "Advances and Research",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 421,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/research-project-components-protocol-and-report",
+    "order": 421,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "research-project-components-protocol-and-report"
+    ]
+  },
+  {
+    "id": "descriptive-and-analytical-studies",
+    "title": "Descriptive and Analytical Studies",
+    "category": "Advances and Research",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 422,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/descriptive-and-analytical-studies",
+    "order": 422,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "descriptive-and-analytical-studies"
+    ]
+  },
+  {
+    "id": "experimental-studies-clinical-trials-and-ethics",
+    "title": "Experimental Studies, Clinical Trials and Ethics",
+    "category": "Advances and Research",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 423,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/experimental-studies-clinical-trials-and-ethics",
+    "order": 423,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "experimental-studies-clinical-trials-and-ethics"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 106,
+    "readingTime": "106 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 424,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "order": 420,
+    "order": 424,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",
