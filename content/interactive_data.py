@@ -2,6 +2,67 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "path_ch76_forensic_odontology": {
+        "title": "Fields of Forensic Odontology (TOP p709)",
+        "types": [
+            {"name": "Civil", "badge": "Non-criminal", "hemodynamics": "Majority of the work", "summary": "Remains, mass disasters, superimposition."},
+            {"name": "Criminal", "badge": "Crime", "hemodynamics": "Living or dead persons", "summary": "Identification and bite marks."},
+            {"name": "Research", "badge": "Training", "hemodynamics": "BDS, MBBS, MD, PhD", "summary": "Academic and postgraduate courses."}
+        ]
+    },
+    "path_ch76_definitions_recognition": {
+        "title": "Types of Child Abuse with Shares (TOP p711)",
+        "types": [
+            {"name": "Physical", "badge": "31.8%", "hemodynamics": "Nonaccidental injury", "summary": "Potentially fatal."},
+            {"name": "Educational", "badge": "26.3%", "hemodynamics": "Schooling denied", "summary": "Second in the TOP list."},
+            {"name": "Emotional", "badge": "23.3%", "hemodynamics": "Scapegoating, rejection", "summary": "Hard to detect."},
+            {"name": "Sexual", "badge": "6.8%", "hemodynamics": "Under 18 years", "summary": "Mostly family offenders."},
+            {"name": "Failure to thrive", "badge": "4.0%", "hemodynamics": "Weight below 3rd percentile", "summary": "First 2 years."},
+            {"name": "Drugging or poisoning", "badge": "Not specified", "hemodynamics": "Intentional", "summary": "Group 2 in TPD4."},
+            {"name": "Munchausen by proxy", "badge": "Not specified", "hemodynamics": "Illness made by a parent", "summary": "Roy Meadow."}
+        ]
+    },
+    "path_ch76_physical_abuse": {
+        "title": "Marks in Physical Abuse (TPD4 p988-989; TOP p714)",
+        "types": [
+            {"name": "Grab marks", "badge": "Oval", "hemodynamics": "Fingertips", "summary": "Upper arm, shoulder; shaking."},
+            {"name": "Slap marks", "badge": "2-3 parallel lines", "hemodynamics": "Cheek", "summary": "Finger width apart."},
+            {"name": "Strap marks", "badge": "1-2 inches", "hemodynamics": "Belt", "summary": "Sharp-bordered rectangle."},
+            {"name": "Lash marks", "badge": "Narrow line", "hemodynamics": "Branch or switch", "summary": "Straight-edged."},
+            {"name": "Loop marks", "badge": "Loop scar", "hemodynamics": "Doubled cord", "summary": "Distal end breaks skin."},
+            {"name": "Bizarre marks", "badge": "Shape of object", "hemodynamics": "Blunt instrument", "summary": "Always inflicted."},
+            {"name": "Tie marks", "badge": "Circumferential", "hemodynamics": "Ankle, wrist", "summary": "Cut from cord, burn from strap."},
+            {"name": "Gag marks", "badge": "Corner of mouth", "hemodynamics": "Screaming child", "summary": "Abrasions."}
+        ]
+    },
+    "path_ch76_sexual_munchausen": {
+        "title": "Two Hidden Forms of Abuse (TPD4 p989-991)",
+        "types": [
+            {"name": "Molestation", "badge": "Act", "hemodynamics": "Fondling", "summary": "Often repeated."},
+            {"name": "Incest", "badge": "Family", "hemodynamics": "Male parent, female child", "summary": "Commonest pattern."},
+            {"name": "Munchausen syndrome", "badge": "Asher 1951", "hemodynamics": "Adult fakes own illness", "summary": "Deception hidden from doctor."},
+            {"name": "Munchausen by proxy", "badge": "Meadow", "hemodynamics": "Parent makes child ill", "summary": "Needless tests and treatment."}
+        ]
+    },
+    "path_ch76_neglect": {
+        "title": "Forms of Neglect (TPD4 p990-991)",
+        "types": [
+            {"name": "Nutritional", "badge": "Failure to thrive", "hemodynamics": "50% parental neglect", "summary": "Gaunt face, wasted buttocks."},
+            {"name": "Healthcare", "badge": "Advice ignored", "hemodynamics": "Chronic disease worsens", "summary": "Child's right to life comes first."},
+            {"name": "Dental", "badge": "Untreated caries, pain", "hemodynamics": "No follow through", "summary": "Ubiquitous."},
+            {"name": "Safety", "badge": "Under 4 years", "hemodynamics": "No supervision", "summary": "Burns, poisonings, falls."},
+            {"name": "Emotional", "badge": "Rejection", "hemodynamics": "Verbal abuse", "summary": "Severe disturbed behavior."},
+            {"name": "Physical", "badge": "Dirty, underclothed", "hemodynamics": "Incomplete immunization", "summary": "With physical abuse."}
+        ]
+    },
+    "path_ch76_role_management": {
+        "title": "Levels of Prevention (TPD4 p992)",
+        "types": [
+            {"name": "Primary", "badge": "General population", "hemodynamics": "Screen, counsel", "summary": "No particular risk group."},
+            {"name": "Secondary", "badge": "High-risk families", "hemodynamics": "Better parenting", "summary": "Interdisciplinary approach."},
+            {"name": "Tertiary", "badge": "Identified cases", "hemodynamics": "Prevent recurrence", "summary": "Refer and stay involved."}
+        ]
+    },
     "path_ch75_cysts": {
         "title": "Cysts of the Jaws (TPD4 p970-975)",
         "types": [
@@ -3370,6 +3431,41 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch76_loop",
+        "title": "Loops on the Back",
+        "clue": "A child has loop-shaped scars on the back and thighs. The parent says the child fell.",
+        "diagnosis": "Loop marks of physical abuse",
+        "viva_pearl": "Doubled-over cord or rope; the distal end breaks the skin (TPD4 p989)."
+    },
+    {
+        "id": "spot_ch76_frenum",
+        "title": "Torn Frenum",
+        "clue": "An infant has a torn upper labial frenum and a bruised lip.",
+        "diagnosis": "Forced feeding",
+        "viva_pearl": "Upper lip and frenum bruises suggest impatient or forceful feeding (TPD4 p988)."
+    },
+    {
+        "id": "spot_ch76_frozen",
+        "title": "The Child Who Only Stares",
+        "clue": "A thin child in long sleeves on a hot day stares constantly, never smiles and avoids eye contact.",
+        "diagnosis": "Frozen watchfulness of an abused child",
+        "viva_pearl": "Overdressing may hide injuries (TOP p712-713)."
+    },
+    {
+        "id": "spot_ch76_coin",
+        "title": "Lines on the Back",
+        "clue": "A feverish Vietnamese child has symmetrical linear bruises on the back and chest.",
+        "diagnosis": "Coin rubbing (Cao gio), not abuse",
+        "viva_pearl": "Oil, then downward strokes with a coin edge (TPD4 p988)."
+    },
+    {
+        "id": "spot_ch76_proxy",
+        "title": "Illness Nobody Can Explain",
+        "clue": "A child is admitted again and again for bleeding. The mother is a nurse and collects the samples.",
+        "diagnosis": "Munchausen syndrome by proxy",
+        "viva_pearl": "Roy Meadow; the mother adds her own blood (TPD4 p991)."
+    },
+    {
         "id": "spot_ch75_dentigerous",
         "title": "Ring round the Crown",
         "clue": "A radiograph for a missing canine shows a well-defined radiolucency round the crown of the unerupted tooth, attached at its neck.",
@@ -5003,6 +5099,28 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch76_abuse_neglect",
+        "title": "Child Abuse versus Child Neglect",
+        "table": [
+            ["Feature", "A: Abuse", "B: Neglect"],
+            ["Act", "Commission", "Omission"],
+            ["Meaning", "Injury inflicted", "Needs not met"],
+            ["Commonest", "Physical 31.8%", "Emotional 27.8%"],
+            ["Source", "TPD4 p985; TOP p711", "TOP p711"]
+        ]
+    },
+    {
+        "id": "comp_ch76_bruises",
+        "title": "Inflicted versus Accidental Bruise",
+        "table": [
+            ["Feature", "A: Inflicted", "B: Accidental"],
+            ["Tissue", "Soft tissue", "Bony prominence"],
+            ["Site", "Buttock, cheek, ear, neck", "Knee, leg, forehead"],
+            ["Pattern", "Hand or object", "None"],
+            ["Source", "TPD4 p988", "TPD4 p988"]
+        ]
+    },
     {
         "id": "comp_ch75_dentigerous_radicular",
         "title": "Dentigerous versus Radicular Cyst",

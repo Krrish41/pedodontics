@@ -7334,18 +7334,132 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 97,
-    "readingTime": "97 min read",
+    "id": "forensic-odontology-and-the-role-of-the-pedodontist",
+    "title": "Forensic Odontology and the Role of the Pedodontist",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 387,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/forensic-odontology-and-the-role-of-the-pedodontist",
+    "order": 387,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "forensic-odontology-and-the-role-of-the-pedodontist"
+    ]
+  },
+  {
+    "id": "child-abuse-definitions-types-and-recognition",
+    "title": "Child Abuse: Definitions, Types and Recognition",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 388,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/child-abuse-definitions-types-and-recognition",
+    "order": 388,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "child-abuse-definitions-types-and-recognition"
+    ]
+  },
+  {
+    "id": "physical-child-abuse-bruises-and-marks",
+    "title": "Physical Child Abuse: Bruises and Marks",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 389,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/physical-child-abuse-bruises-and-marks",
+    "order": 389,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "physical-child-abuse-bruises-and-marks"
+    ]
+  },
+  {
+    "id": "child-sexual-abuse-and-munchausen-syndrome-by-proxy",
+    "title": "Child Sexual Abuse and Munchausen Syndrome by Proxy",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 390,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/child-sexual-abuse-and-munchausen-syndrome-by-proxy",
+    "order": 390,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "child-sexual-abuse-and-munchausen-syndrome-by-proxy"
+    ]
+  },
+  {
+    "id": "child-neglect-nutritional-healthcare-dental-safety-emotional-and-physical",
+    "title": "Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 391,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/child-neglect-nutritional-healthcare-dental-safety-emotional-and-physical",
+    "order": 391,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "child-neglect-nutritional-healthcare-dental-safety-emotional-and-physical"
+    ]
+  },
+  {
+    "id": "child-abuse-role-of-the-pedodontist-prevention-law-and-management",
+    "title": "Child Abuse: Role of the Pedodontist, Prevention, Law and Management",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 392,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/child-abuse-role-of-the-pedodontist-prevention-law-and-management",
+    "order": 392,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "child-abuse-role-of-the-pedodontist-prevention-law-and-management"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 98,
+    "readingTime": "98 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 393,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "order": 387,
+    "order": 393,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",

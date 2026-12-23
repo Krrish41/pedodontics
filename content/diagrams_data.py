@@ -8090,8 +8090,132 @@ def _svg_ch75_infections():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch76_fields():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="FORENSIC ODONTOLOGY: FIELDS AND ROLES (TOP p708-710)")]
+    p.append(_box(290, 48, 240, 38, "#fb7185", [("FORENSIC ODONTOLOGY", "#fda4af", True)], 15))
+    d = [("CIVIL", "#38bdf8", ["Majority of the work", "Unidentified remains", "Mass disasters", "Craniofacial superimposition"]),
+         ("CRIMINAL", "#ef4444", ["Identify living or dead", "Bite marks on food,", "assailant or victim", ""]),
+         ("RESEARCH", "#34d399", ["BDS and MBBS courses", "MD and PhD training", "", ""])]
+    for i, (t, c, n) in enumerate(d):
+        x = 14 + i * 268
+        p.append(_arrow(410, 86, x + 128, 111, c) + _panel(x, 112, 256, 122, t, c) + _lines(x + 128, 160, [k for k in n if k], 14, 20, "#e2e8f0", "middle"))
+    p.append('<text x="410" y="264" fill="#fcd34d" font-size="15" font-weight="700" text-anchor="middle">NINE AREAS FOR THE PEDODONTIST</text>')
+    r = ["1. Child abuse and neglect", "2. Mass disaster", "3. Oral trauma", "4. Dental fraud", "5. Age determination", "6. Bite marks", "7. Lip prints", "8. Poisoning", "9. Dental records"]
+    for i, t in enumerate(r):
+        p.append(_box(14 + (i % 3) * 268, 278 + (i // 3) * 44, 256, 36, "#fbbf24", [(t, "#e2e8f0", False)], 14.5))
+    p.append('<line x1="40" y1="440" x2="780" y2="440" stroke="#94a3b8" stroke-width="3"/>')
+    for i, (y, e) in enumerate([("2500 BC", "Giza"), ("45-70 AD", "Nero"), ("1477", "Charles"), ("1850", "Webster"), ("1897", "Paris fire"), ("1967", "Bite mark")]):
+        x = 70 + i * 136
+        p.append(f'<circle cx="{x}" cy="440" r="7" fill="#a78bfa"/><text x="{x}" y="426" fill="#c4b5fd" font-size="14" font-weight="700" text-anchor="middle">{y}</text><text x="{x}" y="466" fill="#e2e8f0" font-size="14" text-anchor="middle">{e}</text>')
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch76_body():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="HEAD TO TOE SIGNS OF CHILD ABUSE (TPD4 p986-989; TOP p712-713)")]
+    p.append('<rect x="270" y="46" width="280" height="380" rx="10" fill="#101a33" stroke="#fb7185" stroke-width="1.5"/>')
+    p.append('<g fill="#f3d3b5" stroke="#92400e" stroke-width="2"><path d="M394 150 H426 V172 H394 Z"/><path d="M362 176 L322 280 L336 286 L378 214 Z"/><path d="M458 176 L498 280 L484 286 L442 214 Z"/><path d="M380 296 L376 404 H398 L408 310 Z"/><path d="M440 296 L444 404 H422 L412 310 Z"/><circle cx="410" cy="110" r="46"/><circle cx="364" cy="112" r="8"/><circle cx="456" cy="112" r="8"/></g>')
+    p.append('<path d="M362 174 Q410 160 458 174 L446 304 H374 Z" fill="#38bdf8" stroke="#0c4a6e" stroke-width="2"/>')
+    p.append('<g fill="#1e293b"><circle cx="393" cy="106" r="5"/><circle cx="427" cy="106" r="5"/></g><path d="M396 134 H424" stroke="#7f1d1d" stroke-width="3"/><circle cx="427" cy="106" r="11" fill="none" stroke="#7e22ce" stroke-width="4"/><ellipse cx="386" cy="124" rx="9" ry="6" fill="#dc2626" opacity=".6"/><path d="M326 268 l14 6 M330 260 l13 6 M480 274 l14 -6 M376 392 h22 M422 392 h22" stroke="#dc2626" stroke-width="4"/><path d="M398 154 h24" stroke="#7e22ce" stroke-width="5"/>')
+    l = [(48, "SCALP", "Subgaleal hematoma", (258, 80, 372, 84)), (116, "CHEEK", "Slap marks, 2-3 lines", (258, 148, 376, 126)), (184, "MOUTH CORNERS", "Gag marks", (258, 214, 394, 136)), (252, "WRISTS", "Tie marks, rope burn", (258, 280, 324, 272)), (320, "THIGH, GENITALS", "Possible sexual abuse", (258, 350, 384, 322))]
+    r = [(48, "EYE", "Periorbital ecchymosis", (562, 80, 440, 102)), (116, "EARLOBE", "Pinching or pulling", (562, 146, 466, 114)), (184, "FRENUM, TEETH", "Forced feeding", (562, 212, 420, 136)), (252, "NECK", "Choke marks", (562, 280, 424, 156)), (320, "UPPER ARM", "Grab marks", (562, 350, 474, 222))]
+    for x, rows in ((14, l), (562, r)):
+        for y, t, n, a in rows:
+            p.append(_box(x, y, 244, 58, "#fbbf24", [(t, "#fcd34d", True), (n, "#e2e8f0", False)], 14.5) + _arrow(*a, "#fbbf24"))
+    p.append('<rect x="14" y="438" width="792" height="70" rx="8" fill="#13223e" stroke="#ef4444" stroke-width="1.6"/><text x="410" y="462" fill="#fca5a5" font-size="15" font-weight="700" text-anchor="middle">FIVE SUSPICIOUS HISTORIES</text><text x="410" y="490" fill="#e2e8f0" font-size="14.5" text-anchor="middle">Eyewitness  |  Unexplained  |  Implausible  |  Self-inflicted  |  Delay in seeking care</text>')
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch76_bruises():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="DATING A BRUISE AND READING THE MARK (TPD4 p988-989; TOP p714)")]
+    b = [("0-2 days", "Swollen", "#f3b8a5"), ("0-5 days", "Red-purple", "#7e22ce"), ("5-7 days", "Green", "#15803d"), ("7-10 days", "Yellow", "#eab308"), ("10-14 days", "Brown", "#78350f"), ("2-4 weeks", "Cleared", "#f3d3b5")]
+    for i, (d, n, c) in enumerate(b):
+        x = 14 + i * 133
+        p.append(f'<rect x="{x}" y="50" width="127" height="112" rx="8" fill="#f3d3b5"/><ellipse cx="{x + 63}" cy="88" rx="42" ry="24" fill="{c}"/><text x="{x + 63}" y="134" fill="#1e293b" font-size="14.5" font-weight="700" text-anchor="middle">{d}</text><text x="{x + 63}" y="153" fill="#1e293b" font-size="14" text-anchor="middle">{n}</text>')
+    m = [("GRAB", "Oval fingertips", '<g fill="#7e22ce"><ellipse cx="60" cy="38" rx="10" ry="14"/><ellipse cx="86" cy="32" rx="10" ry="14"/><ellipse cx="112" cy="34" rx="10" ry="14"/><ellipse cx="136" cy="44" rx="10" ry="14"/></g>'),
+         ("SLAP", "2-3 parallel lines", '<ellipse cx="96" cy="38" rx="56" ry="28" fill="#fca5a5"/><path d="M52 26 H140 M52 40 H140 M52 54 H140" stroke="#b91c1c" stroke-width="5"/>'),
+         ("PINCH", "Two crescents", '<path d="M78 16 Q58 38 78 60 M114 16 Q134 38 114 60" stroke="#7e22ce" stroke-width="7" fill="none"/>'),
+         ("STRAP", "Belt, 1-2 inches wide", '<rect x="36" y="24" width="120" height="30" fill="#7e22ce"/><rect x="44" y="30" width="104" height="18" fill="#a855f7"/>'),
+         ("LASH", "Branch or switch", '<path d="M36 22 L154 34 M42 56 L150 42" stroke="#b91c1c" stroke-width="3"/>'),
+         ("LOOP", "Doubled cord", '<path d="M40 30 H122 Q150 38 122 48 H40" stroke="#b91c1c" stroke-width="5" fill="none"/>'),
+         ("TIE", "Cord cuts, strap burns", '<rect x="66" y="4" width="60" height="68" fill="#e9b999"/><path d="M66 32 Q96 42 126 32 M66 42 Q96 52 126 42" stroke="#b91c1c" stroke-width="4" fill="none"/>'),
+         ("GAG", "Corners of the mouth", '<path d="M62 38 Q96 20 130 38 Q96 58 62 38 Z" fill="#be5a6a"/><path d="M44 32 l16 6 l-16 8 M148 32 l-16 6 l16 8" stroke="#b91c1c" stroke-width="4" fill="none"/>')]
+    for i, (t, n, g) in enumerate(m):
+        x, y = 14 + (i % 4) * 200, 176 + (i // 4) * 136
+        p.append(f'<rect x="{x}" y="{y}" width="192" height="126" rx="8" fill="#101a33" stroke="#fb923c" stroke-width="1.5"/><g transform="translate({x},{y + 4})"><rect x="26" y="4" width="140" height="68" rx="8" fill="#f3d3b5"/>{g}</g><text x="{x + 96}" y="{y + 96}" fill="#fdba74" font-size="15" font-weight="700" text-anchor="middle">{t}</text><text x="{x + 96}" y="{y + 115}" fill="#e2e8f0" font-size="14" text-anchor="middle">{n}</text>')
+    p.append(_box(14, 450, 792, 38, "#38bdf8", [("Accidental bruises lie over bone (knee, shin, forehead). Inflicted bruises lie on soft tissue.", "#7dd3fc", False)], 15))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch76_hidden():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="TWO HIDDEN FORMS OF ABUSE (TPD4 p989-991)")]
+    p.append(_panel(14, 48, 390, 428, "WHY SEXUAL ABUSE IS UNDERREPORTED", "#a78bfa"))
+    p.append(_box(119, 86, 180, 40, "#ef4444", [("ABUSE OCCURS", "#fca5a5", True)], 15))
+    for i, (a, b) in enumerate([("Victim", "fear, young age, no words"), ("Family", "stigma; offender is a relative"), ("Professional", "unsure of signs, fears error"), ("Body", "often no visible sign"), ("Law", "no accepted definition")]):
+        y = 144 + i * 50
+        p.append(f'<rect x="34" y="{y}" width="350" height="40" rx="8" fill="#13223e" stroke="#a78bfa" stroke-width="1.6"/><text x="48" y="{y + 26}" fill="#c4b5fd" font-size="14.5" font-weight="700">{a}</text><text x="146" y="{y + 26}" fill="#e2e8f0" font-size="14.5">{b}</text>' + (_arrow(209, y - 18 if i == 0 else y - 10, 209, y, "#94a3b8")))
+    p.append(_arrow(209, 384, 209, 404, "#94a3b8") + _box(59, 405, 300, 58, "#fbbf24", [("NOT REPORTED, SO REPEATED", "#fcd34d", True), ("Female to male 9:1; early teens", "#e2e8f0", False)], 14.5))
+    p.append(_panel(416, 48, 390, 428, "MUNCHAUSEN SYNDROME BY PROXY", "#38bdf8"))
+    c = [(521, 88, "Parent wants attention", "#38bdf8"), (616, 178, "Induces illness", "#fb923c"), (521, 268, "Needless tests, admission", "#ef4444"), (430, 178, "Attention gained", "#34d399")]
+    for x, y, t, col in c:
+        p.append(_box(x, y, 176 if y == 178 else 184, 48, col, [(t, "#e2e8f0", True)], 14))
+    p.append(_arrow(660, 136, 700, 177, "#94a3b8") + _arrow(700, 226, 660, 267, "#94a3b8") + _arrow(560, 268, 522, 227, "#94a3b8") + _arrow(522, 178, 560, 137, "#94a3b8"))
+    p.append(_box(430, 330, 362, 134, "#fbbf24", [("FACTITIOUS SIGNS", "#fcd34d", True), ("Bleeding: mother's own blood", "#e2e8f0", False), ("Sepsis: contaminated injection", "#e2e8f0", False), ("Diarrhea: laxatives", "#e2e8f0", False), ("Fever: rubbed thermometer", "#e2e8f0", False), ("Rash: rubbing or caustics", "#e2e8f0", False)], 15))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch76_neglect():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="SIX FORMS OF CHILD NEGLECT (TPD4 p990-991)")]
+    p.append('<circle cx="270" cy="262" r="50" fill="#13223e" stroke="#fb7185" stroke-width="2.5"/><circle cx="270" cy="244" r="13" fill="#f3d3b5"/><path d="M250 290 Q250 262 270 262 Q290 262 290 290 Z" fill="#38bdf8"/>')
+    w = [(14, 52, "NUTRITIONAL", "Failure to thrive", "Weight under 3rd centile", (210, 124, 240, 220)), (284, 52, "HEALTHCARE", "Advice ignored", "Refusal on belief", (370, 124, 300, 220)), (330, 224, "DENTAL", "Caries, infection, pain", "No follow through", (330, 262, 321, 262)), (284, 396, "SAFETY", "Under 4 years", "Burns, poison, falls", (370, 396, 300, 304)), (14, 396, "PHYSICAL", "Dirty, underclothed", "Not immunized", (210, 396, 240, 304)), (14, 224, "EMOTIONAL", "Scapegoating, rejection", "Verbal abuse", (211, 262, 219, 262))]
+    for i, (x, y, t, a, b, ar) in enumerate(w):
+        ww = 196 if y == 224 else 242
+        p.append(_box(x, y, ww, 74, ["#fb923c", "#38bdf8", "#fbbf24", "#ef4444", "#34d399", "#a78bfa"][i], [(t, "#fda4af", True), (a, "#e2e8f0", False), (b, "#e2e8f0", False)], 14.5) + (_arrow(*ar, "#94a3b8") if y != 224 else ""))
+    p.append(_panel(546, 52, 260, 418, "CAUSES OF FAILURE TO THRIVE", "#fb923c"))
+    import math
+    a0 = -90
+    for share, col, lab in ((50, "#ef4444", "50%"), (20, "#fbbf24", "20%"), (30, "#38bdf8", "30%")):
+        a1 = a0 + share * 3.6
+        f = lambda a, r=88: (676 + r * math.cos(math.radians(a)), 190 + r * math.sin(math.radians(a)))
+        (x0, y0), (x1, y1), (lx, ly) = f(a0), f(a1), f((a0 + a1) / 2, 52)
+        p.append(f'<path d="M676 190 L{x0:.1f} {y0:.1f} A88 88 0 0 1 {x1:.1f} {y1:.1f} Z" fill="{col}" stroke="#0b1329" stroke-width="2"/><text x="{lx:.1f}" y="{ly + 5:.1f}" fill="#0b1329" font-size="16" font-weight="700" text-anchor="middle">{lab}</text>')
+        a0 = a1
+    for i, (c, t) in enumerate((("#ef4444", "Parental neglect"), ("#fbbf24", "Understandable error"), ("#38bdf8", "Organic disease"))):
+        p.append(f'<rect x="566" y="{300 + i * 26}" width="16" height="16" fill="{c}"/><text x="592" y="{313 + i * 26}" fill="#e2e8f0" font-size="14.5">{t}</text>')
+    p.append(_lines(676, 402, ["Gaunt face, prominent ribs,", "wasted buttocks, thin limbs", "Seen in the first 2 years"], 14.5, 21, "#fcd34d", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch76_pathway():
+    p = [_SVG_OPEN.format(w=820, h=510), _TITLE.format(x=410, t="FROM SUSPICION TO SERVICE PLAN (TPD4 p991-993; TOP p722-723)")]
+    s = [("SUSPICION", "Findings do not fit the story", "#ef4444"), ("RECORD AND TREAT", "Photos, X-rays, dental injuries", "#fb923c"), ("TELL THE PARENT, REPORT", "Required by law", "#fbbf24"), ("SCREENING", "By the state agency", "#38bdf8"), ("INVESTIGATION", "Family, home visit, professionals", "#a78bfa")]
+    for i, (t, n, c) in enumerate(s):
+        y = 50 + i * 72
+        p.append(_box(14, y, 300, 54, c, [(t, c, True), (n, "#e2e8f0", False)], 14.5) + (_arrow(164, y + 54, 164, y + 71, "#94a3b8") if i < 4 else ""))
+    p.append(_arrow(100, 392, 86, 421, "#94a3b8") + _arrow(228, 392, 242, 421, "#94a3b8"))
+    p.append(_box(14, 422, 146, 74, "#94a3b8", [("NOT PROVED", "#cbd5e1", True), ("Services offered,", "#e2e8f0", False), ("voluntary", "#e2e8f0", False)], 14) + _box(170, 422, 146, 74, "#34d399", [("PROVED", "#6ee7b7", True), ("Risk assessed,", "#e2e8f0", False), ("service plan", "#e2e8f0", False)], 14))
+    p.append(_arrow(316, 458, 343, 458, "#34d399") + _box(344, 422, 462, 74, "#34d399", [("PLACEMENT", "#6ee7b7", True), ("Most children stay at home; better that the offender leaves", "#e2e8f0", False), ("Supervised visits, then reunion of the family", "#fcd34d", False)], 14.5))
+    p.append(_panel(344, 50, 462, 196, "LEVELS OF PREVENTION", "#fb7185"))
+    for i, (t, a, b, c) in enumerate([("PRIMARY", "General population", "Screen and counsel", "#34d399"), ("SECONDARY", "High-risk families", "Better parenting", "#fbbf24"), ("TERTIARY", "Identified cases", "Prevent recurrence", "#ef4444")]):
+        y = 88 + i * 50
+        p.append(f'<rect x="358" y="{y}" width="434" height="42" rx="8" fill="#13223e" stroke="{c}" stroke-width="1.6"/><text x="370" y="{y + 27}" fill="{c}" font-size="14.5" font-weight="700">{t}</text><text x="478" y="{y + 27}" fill="#e2e8f0" font-size="14.5">{a}</text><text x="640" y="{y + 27}" fill="#e2e8f0" font-size="14.5">{b}</text>')
+    p.append(_box(344, 258, 462, 152, "#38bdf8", [("LAW TO REMEMBER", "#7dd3fc", True), ("Parens Patriae doctrine", "#e2e8f0", False), ("Draft Model Child Protection Act, 1977", "#e2e8f0", False), ("Not reporting: misdemeanor, fine or 30 days in jail", "#fcd34d", False), ("The same law protects the one who reports", "#e2e8f0", False), ("Never alter the original record", "#e2e8f0", False)], 15))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "path_ch76_forensic_odontology" in ch_id:
+        return _svg_ch76_fields()
+    if "path_ch76_definitions_recognition" in ch_id:
+        return _svg_ch76_body()
+    if "path_ch76_physical_abuse" in ch_id:
+        return _svg_ch76_bruises()
+    if "path_ch76_sexual_munchausen" in ch_id:
+        return _svg_ch76_hidden()
+    if "path_ch76_neglect" in ch_id:
+        return _svg_ch76_neglect()
+    if "path_ch76_role_management" in ch_id:
+        return _svg_ch76_pathway()
     if "path_ch75_cysts" in ch_id:
         return _svg_ch75_cysts()
     if "path_ch75_tumors_cherubism" in ch_id:
@@ -8868,6 +8992,30 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "path_ch76_forensic_odontology": {
+        "title": "Witness, Not Judge",
+        "analogy": "The forensic dentist is like a translator in court: he says what the teeth say, and the judge decides what it means."
+    },
+    "path_ch76_definitions_recognition": {
+        "title": "The Story and the Wound",
+        "analogy": "Hold the story in one hand and the injury in the other. If they do not match, suspect abuse."
+    },
+    "path_ch76_physical_abuse": {
+        "title": "Fading Ink Stamp",
+        "analogy": "A mark is the stamp of the object that made it, and its color fades like ink: red-purple, green, yellow, brown, gone."
+    },
+    "path_ch76_sexual_munchausen": {
+        "title": "Illness as a Costume",
+        "analogy": "In Munchausen syndrome the adult wears the costume of illness. By proxy, the parent dresses the child in it."
+    },
+    "path_ch76_neglect": {
+        "title": "Plant Without Water",
+        "analogy": "Abuse breaks the plant; neglect simply forgets to water it. Both can kill it."
+    },
+    "path_ch76_role_management": {
+        "title": "Fire Alarm",
+        "analogy": "A person who smells smoke rings the alarm and does not wait to find the fire. Report on suspicion, and stay to help."
+    },
     "path_ch75_cysts": {
         "title": "Balloon and Tooth",
         "analogy": "A dentigerous cyst is a balloon tied round the neck of a buried tooth. A radicular cyst is a balloon at the root tip of a dead one. A keratocyst is a balloon with thin peeling skin that leaves scraps behind."
@@ -10415,6 +10563,42 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "path_ch76_forensic_odontology": [
+        {"q": "First evidence?", "a": "Giza, 2500 BC (TOP p708)."},
+        {"q": "Three fields?", "a": "Civil, criminal, research (TOP p709)."},
+        {"q": "Lip prints?", "a": "Cheiloscopy (TOP p710)."},
+        {"q": "Paris fire year?", "a": "1897 (TOP p708)."}
+    ],
+    "path_ch76_definitions_recognition": [
+        {"q": "First case?", "a": "Mary Ellen, 1874 (TPD4 p985)."},
+        {"q": "Battered child syndrome?", "a": "Kempe, 1962 (TPD4 p985)."},
+        {"q": "PITS?", "a": "Parent-infant traumatic stress, Caffey (TPD4 p986)."},
+        {"q": "Physical abuse share?", "a": "31.8% (TOP p711)."}
+    ],
+    "path_ch76_physical_abuse": [
+        {"q": "Green bruise?", "a": "5-7 days (TPD4 p988)."},
+        {"q": "Yellow bruise?", "a": "7-10 days (TPD4 p988)."},
+        {"q": "Strap width?", "a": "1-2 inches (TPD4 p989)."},
+        {"q": "Fractured teeth?", "a": "32% (TOP p716)."}
+    ],
+    "path_ch76_sexual_munchausen": [
+        {"q": "Victim ratio?", "a": "Female to male 9:1 (TPD4 p989)."},
+        {"q": "Asher year?", "a": "1951 (TPD4 p991)."},
+        {"q": "By proxy named by?", "a": "Roy Meadow (TPD4 p991)."},
+        {"q": "Usual offender?", "a": "Family member (TPD4 p989)."}
+    ],
+    "path_ch76_neglect": [
+        {"q": "Failure to thrive weight?", "a": "Below 3rd percentile (TPD4 p990)."},
+        {"q": "Neglect as its cause?", "a": "50% (TPD4 p990)."},
+        {"q": "Safety neglect age?", "a": "Under 4 years (TPD4 p990)."},
+        {"q": "Effects table by?", "a": "Skuse, 1993 (TPD4 p991)."}
+    ],
+    "path_ch76_role_management": [
+        {"q": "Doctrine?", "a": "Parens Patriae (TPD4 p993)."},
+        {"q": "Act year?", "a": "1977 (TPD4 p993)."},
+        {"q": "Jail term?", "a": "Usually 30 days (TPD4 p993)."},
+        {"q": "Tertiary aim?", "a": "No recurrence (TPD4 p992)."}
+    ],
     "path_ch75_cysts": [
         {"q": "Dentigerous lining from?", "a": "Reduced enamel epithelium (TPD4 p970)."},
         {"q": "Keratocyst site?", "a": "Angle of mandible (TPD4 p973)."},
