@@ -2,6 +2,25 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "intro_ch05_leadership_team": {
+        "title": "Five Styles on the Managerial Grid (TPD4 p67)",
+        "types": [
+            {"name": "Impoverished", "badge": "Low, low", "hemodynamics": "Production low, people low", "summary": "Delegate and disappear."},
+            {"name": "Country club", "badge": "Low, high", "hemodynamics": "Production low, people high", "summary": "Relationship oriented."},
+            {"name": "Dictatorial", "badge": "High, low", "hemodynamics": "Production high, people low", "summary": "Task oriented."},
+            {"name": "Middle of the road", "badge": "Medium", "hemodynamics": "Both medium", "summary": "Balance and compromise."},
+            {"name": "Team", "badge": "High, high", "hemodynamics": "Production high, people high", "summary": "Contribute and commit; recommended."}
+        ]
+    },
+    "intro_ch05_patients_communication": {
+        "title": "Four Models of Interaction (TPD4 p73)",
+        "types": [
+            {"name": "Dentist as expert", "badge": "Traditional", "hemodynamics": "Normative needs", "summary": "Paternalistic; patient underpowered."},
+            {"name": "Patient as expert", "badge": "Perceived needs", "hemodynamics": "Patient decides", "summary": "Dentist underpowered."},
+            {"name": "Consumer", "badge": "Exchange", "hemodynamics": "Services for a cost", "summary": "Little concern for trust."},
+            {"name": "Mutual", "badge": "Shared", "hemodynamics": "Dentist facilitates", "summary": "Needs great understanding."}
+        ]
+    },
     "intro_ch04_clinic_design": {
         "title": "Compartments of the Pedodontic Clinic (TPD4 p58)",
         "types": [
@@ -2941,6 +2960,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch05_forces",
+        "title": "Four Arrows Point Inward",
+        "clue": "A central box of rival firms with arrows from entrants, buyers, suppliers and substitutes.",
+        "diagnosis": "Porter's five forces model",
+        "viva_pearl": "The forces together decide long-term profitability (TPD4 p73)."
+    },
+    {
+        "id": "spot_ch05_curve",
+        "title": "The Interest That Fades",
+        "clue": "A curve of motivation rises fast after the first visit and then falls slowly toward the low line.",
+        "diagnosis": "Medium motivation patient",
+        "viva_pearl": "Interest drops midway or after treatment, from finance or changed priorities (TPD4 p71)."
+    },
+    {
         "id": "spot_ch04_plan",
         "title": "Two Doors, One Path",
         "clue": "A plan where children enter through a play area and leave the operatory through a different door.",
@@ -4322,6 +4355,17 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch05_xy",
+        "title": "Theory X versus Theory Y",
+        "table": [
+            ["Feature", "A: Theory X", "B: Theory Y"],
+            ["Management", "Authoritative", "Participative"],
+            ["View of work", "Disliked and avoided", "Natural"],
+            ["Drive", "Threat of punishment", "Self-directed"],
+            ["Person", "Boss", "Leader"]
+        ]
+    },
     {
         "id": "comp_ch04_colors",
         "title": "Clinic Colors: TPD4 versus TOP",

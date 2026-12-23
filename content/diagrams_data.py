@@ -7167,8 +7167,134 @@ def _svg_ch04_chair():
     return "".join(p)
 
 
+def _svg_ch05_styles():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="THREE STYLES OF PEDODONTIC PRACTICE (TPD4 p63-64)")]
+    cols = [("GENERAL PRACTICE", "#38bdf8", ["All ages", "Clinic may not suit children"], ["Wide scope", "No need of referrals", "Implants, esthetics too"], ["True potential not used", "Specialty not promoted"]),
+            ("CONSULTING", "#fbbf24", ["Children", "Clinic may not suit children"], ["Low investment", "No waiting period", "Quick returns"], ["Compromised conditions", "Dissatisfaction"]),
+            ("EXCLUSIVE", "#34d399", ["Children", "Usually child friendly"], ["Set-up as desired", "Few compromises", "Time for behavior"], ["Investment, waiting", "May need referrals"])]
+    for i, (t, c, f, a, d) in enumerate(cols):
+        x = 20 + i * 264
+        p.append(_panel(x, 48, 252, 318, t, c))
+        p.append(_lines(x + 126, 98, f, 13, 20, "#e2e8f0", "middle"))
+        p.append(f'<text x="{x + 126}" y="150" fill="#34d399" font-size="13" font-weight="700" text-anchor="middle">Advantages</text>')
+        p.append(_lines(x + 126, 174, a, 14, 24, "#e2e8f0", "middle"))
+        p.append(f'<text x="{x + 126}" y="268" fill="#f43f5e" font-size="13" font-weight="700" text-anchor="middle">Disadvantages</text>')
+        p.append(_lines(x + 126, 292, d, 14, 24, "#e2e8f0", "middle"))
+    for i, (t, c) in enumerate([("MARKETING", "#f43f5e"), ("QUALITY", "#a78bfa"), ("FINANCE", "#fbbf24"), ("DEVELOPMENT", "#38bdf8")]):
+        p.append(_box(20 + i * 196, 384, 190, 44, c, [(t, c, True)], 14))
+    p.append('<text x="410" y="454" fill="#94a3b8" font-size="13" text-anchor="middle">Four components carry every practice</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch05_swot():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="SWOT ANALYSIS OF A PEDODONTIC PRACTICE (TPD4 p66)")]
+    g = [("STRENGTHS", "#34d399", ["Team work, goodwill", "Treatment quality", "Infection control", "Child-friendly setup"]), ("WEAKNESSES", "#f43f5e", ["Inconsistent front desk", "Space in peak hours", "Waiting room delays", "No sedation or GA facility"]), ("OPPORTUNITIES", "#38bdf8", ["New branch", "Prenatal counseling program", "Newer endodontic methods"]), ("THREATS", "#fbbf24", ["Competition", "Practice divided if", "another branch opens"])]
+    for i, (t, c, r) in enumerate(g):
+        x, y = 20 + (i % 2) * 394, 48 + (i // 2) * 172
+        p.append(_panel(x, y, 386, 162, t, c) + _lines(x + 193, y + 60, r, 15, 26, "#e2e8f0", "middle"))
+    p.append(_box(20, 398, 386, 70, "#a78bfa", [("NP = TO - OE", "#a78bfa", True), ("profit = turnover - expenditure, per month", "#e2e8f0", False)], 14))
+    p.append(_box(414, 398, 386, 70, "#a78bfa", [("Productivity of the hour", "#a78bfa", True), ("monthly turnover / monthly working hours", "#e2e8f0", False)], 14))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch05_grid():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="MANAGERIAL GRID: BLAKE AND MOUTON (TPD4 p67)")]
+    p.append('<g stroke="#94a3b8" stroke-width="2.5" fill="none"><path d="M90 420 V52"/><path d="M90 420 H570"/></g><path d="M90 44 L84 58 H96 Z M578 420 L564 414 V426 Z" fill="#94a3b8"/>')
+    p.append('<g stroke="#334155" stroke-dasharray="4 4"><path d="M250 420 V60"/><path d="M410 420 V60"/><path d="M90 300 H570"/><path d="M90 180 H570"/></g>')
+    st = [(96, 66, "COUNTRY CLUB", "Relationship oriented", "#38bdf8"), (416, 66, "TEAM", "Contribute, commit", "#34d399"), (256, 194, "MIDDLE OF ROAD", "Balance, compromise", "#fbbf24"), (96, 318, "IMPOVERISHED", "Delegate, disappear", "#94a3b8"), (416, 318, "DICTATORIAL", "Task oriented", "#f43f5e")]
+    for x, y, a, b, c in st:
+        p.append(_box(x, y, 148, 90, c, [(a, c, True), (b, "#e2e8f0", False)], 12.5))
+    p.append('<text x="330" y="444" fill="#fbbf24" font-size="14" font-weight="700" text-anchor="middle">Concern for production: low to high</text><text x="58" y="236" fill="#fbbf24" font-size="14" font-weight="700" text-anchor="middle" transform="rotate(-90 58 236)">Concern for people: low to high</text>')
+    p.append(_panel(596, 48, 204, 418, "RECOMMENDED", "#34d399"))
+    p.append(_lines(612, 100, ["Democratic", "Team management", "", "Short project:", "autocratic", "", "Rejuvenation:", "charismatic", "", "McGregor", "Theory X: boss", "Theory Y: leader"], 14, 27))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch05_staff():
+    import math
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="STAFF: FROM SELECTION TO APPRAISAL (TPD4 p68-70)")]
+    st = [("1. CRITERIA", "Qualification, skills", "#38bdf8"), ("2. INTERVIEW", "Technical and personal", "#fbbf24"), ("3. REFERENCES", "Immediate past employer", "#34d399"), ("4. AGREEMENT", "1 year with probation", "#a78bfa"), ("5. APPRAISAL", "Once a year, open", "#f43f5e"), ("6. ACTION PLAN", "Agreed by both sides", "#38bdf8")]
+    pos = [(312, 48), (592, 146), (592, 304), (312, 402), (32, 304), (32, 146)]
+    for (x, y), (a, b, c) in zip(pos, st):
+        p.append(_box(x, y, 196, 68, c, [(a, c, True), (b, "#e2e8f0", False)], 14))
+    for a in [(512, 90, 610, 140), (690, 218, 690, 298), (610, 378, 514, 428), (308, 428, 210, 378)]:
+        p.append(_arrow(*a, "#94a3b8"))
+    p.append(_arrow(130, 300, 130, 220, "#94a3b8"))
+    p.append(_box(262, 186, 296, 146, "#fbbf24", [("AIM: A SYNERGISTIC TEAM", "#fbbf24", True), ("Skills matter most", "#e2e8f0", False), ("Self-appraisal and", "#e2e8f0", False), ("appraisal by others", "#e2e8f0", False)], 14))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch05_patients():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PATIENTS: LOYALTY, SATISFACTION AND MOTIVATION (TPD4 p71-72)")]
+    p.append('<text x="262" y="66" fill="#fbbf24" font-size="14" font-weight="700" text-anchor="middle">Loyalty</text><text x="178" y="88" fill="#cbd5e1" font-size="13" text-anchor="middle">Low</text><text x="340" y="88" fill="#cbd5e1" font-size="13" text-anchor="middle">High</text>')
+    p.append('<text x="30" y="250" fill="#fbbf24" font-size="14" font-weight="700" text-anchor="middle" transform="rotate(-90 30 250)">Satisfaction</text><text x="66" y="172" fill="#cbd5e1" font-size="13" text-anchor="middle">High</text><text x="66" y="324" fill="#cbd5e1" font-size="13" text-anchor="middle">Low</text>')
+    for x, y, a, b, c in [(100, 98, "SWITCHERS", "Happy, may leave", "#38bdf8"), (262, 98, "IDEAL", "Happy and loyal", "#34d399"), (100, 250, "HIGH-RISK", "Irregular, unpaid", "#f43f5e"), (262, 250, "VULNERABLE", "Loyal, not happy", "#fbbf24")]:
+        p.append(_box(x, y, 156, 144, c, [(a, c, True), (b, "#e2e8f0", False)], 14))
+    p.append('<path d="M490 394 V84" stroke="#94a3b8" stroke-width="2.5"/><path d="M490 394 H796" stroke="#94a3b8" stroke-width="2.5"/>')
+    p.append('<path d="M490 150 H780" stroke="#34d399" stroke-width="3"/><path d="M490 346 H780" stroke="#f43f5e" stroke-width="3"/><path d="M490 346 C505 130 545 130 600 200 C660 290 700 325 780 336" fill="none" stroke="#fbbf24" stroke-width="3.5"/>')
+    p.append('<text x="740" y="140" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">High</text><text x="690" y="250" fill="#fbbf24" font-size="14" font-weight="700" text-anchor="middle">Medium: drops</text><text x="740" y="370" fill="#f43f5e" font-size="14" font-weight="700" text-anchor="middle">Low</text>')
+    p.append('<text x="640" y="418" fill="#cbd5e1" font-size="13" text-anchor="middle">Time</text><text x="470" y="240" fill="#cbd5e1" font-size="13" text-anchor="middle" transform="rotate(-90 470 240)">Level of motivation</text>')
+    p.append('<text x="410" y="450" fill="#94a3b8" font-size="13" text-anchor="middle">Satisfaction is not loyalty. Great patients are made, not born.</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch05_forces():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="FIVE FORCES MODEL: PORTER (TPD4 p73-74)")]
+    p.append(_box(300, 190, 220, 110, "#f43f5e", [("INDUSTRY COMPETITORS", "#fda4af", True), ("Rivalry among", "#e2e8f0", False), ("existing firms", "#e2e8f0", False)], 14))
+    p.append(_box(300, 50, 220, 66, "#38bdf8", [("POTENTIAL ENTRANTS", "#38bdf8", True), ("Six barriers to entry", "#e2e8f0", False)], 14))
+    p.append(_box(300, 374, 220, 66, "#a78bfa", [("SUBSTITUTES", "#a78bfa", True), ("Grow with availability", "#e2e8f0", False)], 14))
+    p.append(_box(20, 200, 190, 90, "#fbbf24", [("SUPPLIERS", "#fbbf24", True), ("Control price", "#e2e8f0", False), ("and quality", "#e2e8f0", False)], 14))
+    p.append(_box(610, 200, 190, 90, "#34d399", [("BUYERS", "#34d399", True), ("Price down,", "#e2e8f0", False), ("quality up", "#e2e8f0", False)], 14))
+    p.append(_arrow(410, 118, 410, 184, "#38bdf8") + _arrow(410, 372, 410, 306, "#a78bfa") + _arrow(212, 245, 294, 245, "#fbbf24") + _arrow(608, 245, 526, 245, "#34d399"))
+    p.append('<text x="410" y="470" fill="#94a3b8" font-size="13" text-anchor="middle">Together they decide long-term profitability</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch05_steps():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="SEQUENCE OF PROCEDURES IN A CHILD (TOP p40)")]
+    st = [("1. EMERGENCY", ["Relieve pain,", "infection"], "#f43f5e"), ("2. PREVENTION", ["Plaque control,", "diet, fluoride"], "#34d399"), ("3. RESTORATION", ["From third visit,", "simple first"], "#fbbf24"), ("4. ORTHO, PROSTHO", ["Complex surgery", "also here"], "#38bdf8"), ("5. RECALL", ["Evaluation,", "follow-up"], "#a78bfa")]
+    for i, (a, b, c) in enumerate(st):
+        x, y = 20 + i * 157, 286 - i * 52
+        p.append(f'<rect x="{x}" y="{y}" width="152" height="{392 - y}" fill="{c}" fill-opacity="0.16" stroke="{c}" stroke-width="2"/><text x="{x + 76}" y="{y + 28}" fill="{c}" font-size="13" font-weight="700" text-anchor="middle">{a}</text>')
+        p.append(_lines(x + 76, y + 52, b, 13, 19, "#e2e8f0", "middle"))
+    p.append(_lines(30, 72, ["Morning appointment", "Less than 30 min (TOP p37)", "New child after a conditioned child", "Quadrant dentistry (TPD4 p76)"], 14, 25))
+    p.append('<text x="410" y="430" fill="#e2e8f0" font-size="14" text-anchor="middle">Prevention is reinforced at every visit</text><text x="410" y="456" fill="#94a3b8" font-size="13" text-anchor="middle">No treatment plan is complete without a recall appointment</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch05_consent():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CONSENT IN PEDIATRIC DENTISTRY (TOP p39)")]
+    p.append(_box(250, 48, 320, 70, "#38bdf8", [("PROCEDURE PLANNED", "#38bdf8", True), ("Invasive, complicated diagnostic, anesthesia, surgery", "#e2e8f0", False)], 12.5))
+    p.append(_box(290, 156, 240, 60, "#fbbf24", [("Is it an exception?", "#fbbf24", True)], 15))
+    p.append(_box(40, 256, 340, 104, "#34d399", [("NO: TAKE WRITTEN CONSENT", "#34d399", True), ("In the local language", "#e2e8f0", False), ("Parents, close relatives, guardians sign", "#e2e8f0", False)], 14))
+    p.append(_box(440, 256, 340, 104, "#f43f5e", [("YES: THREE EXCEPTIONS", "#f43f5e", True), ("Life threatening emergency", "#e2e8f0", False), ("Court order, request of the police", "#e2e8f0", False)], 14))
+    p.append(_box(250, 396, 320, 50, "#a78bfa", [("PROCEED AND RECORD", "#a78bfa", True)], 15))
+    p.append(_arrow(410, 120, 410, 150, "#94a3b8") + _arrow(320, 218, 230, 250, "#34d399") + _arrow(500, 218, 590, 250, "#f43f5e") + _arrow(230, 362, 300, 390, "#34d399") + _arrow(590, 362, 520, 390, "#f43f5e"))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "intro_ch05_practice_styles" in ch_id:
+        return _svg_ch05_styles()
+    if "intro_ch05_practice_analysis" in ch_id:
+        return _svg_ch05_swot()
+    if "intro_ch05_leadership_team" in ch_id:
+        return _svg_ch05_grid()
+    if "intro_ch05_recruitment_appraisal" in ch_id:
+        return _svg_ch05_staff()
+    if "intro_ch05_patients_communication" in ch_id:
+        return _svg_ch05_patients()
+    if "intro_ch05_marketing" in ch_id:
+        return _svg_ch05_forces()
+    if "intro_ch05_time_management" in ch_id:
+        return _svg_ch05_steps()
+    if "intro_ch05_records_consent" in ch_id:
+        return _svg_ch05_consent()
     if "intro_ch04_clinic_design" in ch_id:
         return _svg_ch04_plan()
     if "intro_ch04_child_likes_parents" in ch_id:
@@ -7847,6 +7973,38 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "intro_ch05_practice_styles": {
+        "title": "Cook, Caterer or Restaurant",
+        "analogy": "Work in a hotel kitchen (general practice), cook in other people's kitchens (consulting), or open your own restaurant (exclusive). The last costs most and waits longest, but the menu is yours."
+    },
+    "intro_ch05_practice_analysis": {
+        "title": "A Health Check-Up",
+        "analogy": "SWOT is the history taking. The profit formula, audit and feedback forms are the laboratory tests that confirm it."
+    },
+    "intro_ch05_leadership_team": {
+        "title": "Captain and Scorer",
+        "analogy": "The scorer watches today's numbers, like a manager. The captain watches the players and the season, like a leader."
+    },
+    "intro_ch05_recruitment_appraisal": {
+        "title": "Building a Cricket Team",
+        "analogy": "Eleven batsmen do not make a team. Choose skills that complement each other, then review every season."
+    },
+    "intro_ch05_patients_communication": {
+        "title": "A Regular at a Tea Stall",
+        "analogy": "Someone may enjoy the tea and still try the next stall. Liking the tea is satisfaction; coming back is loyalty."
+    },
+    "intro_ch05_marketing": {
+        "title": "A Shop in a Market",
+        "analogy": "Rivals next door, new shops opening, wholesalers setting rates, buyers bargaining, and other goods replacing yours: five forces on one shop."
+    },
+    "intro_ch05_time_management": {
+        "title": "Cooking for a Family",
+        "analogy": "While the rice boils you cut the vegetables. Dead time in the clinic is used in the same way."
+    },
+    "intro_ch05_records_consent": {
+        "title": "A Signed Receipt",
+        "analogy": "Nobody hands over something valuable without a receipt. Consent and records are the receipts of treatment."
+    },
     "intro_ch04_clinic_design": {
         "title": "A Theme Park Queue",
         "analogy": "A good theme park keeps you busy in the queue and leads you in by one gate and out by another, so nobody waiting sees a crying face. The horse-shoe plan does the same (the last point is extra)."
@@ -9198,6 +9356,46 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "intro_ch05_practice_styles": [
+        {"q": "Four components of a practice?", "a": "Marketing, quality, finance, development (TPD4 p64)."},
+        {"q": "Style with quick returns?", "a": "Consulting practice (TPD4 p64)."},
+        {"q": "Why is pedodontics easy to promote?", "a": "Age-specific, and people know pediatricians (TPD4 p64)."}
+    ],
+    "intro_ch05_practice_analysis": [
+        {"q": "Net profit?", "a": "NP = TO - OE in a month (TPD4 p66)."},
+        {"q": "Productivity of the hour?", "a": "Monthly turnover / monthly working hours (TPD4 p66)."},
+        {"q": "Three objective parameters?", "a": "Financial, quality, personnel (TPD4 p66)."}
+    ],
+    "intro_ch05_leadership_team": [
+        {"q": "Define leadership.", "a": "A process whereby an individual influences a group of individuals to achieve a common goal (TPD4 p67)."},
+        {"q": "High people, low production?", "a": "Country club (TPD4 p67)."},
+        {"q": "Theory Y?", "a": "Participative management; the leader's approach (TPD4 p68)."}
+    ],
+    "intro_ch05_recruitment_appraisal": [
+        {"q": "Most important selection criterion?", "a": "Skills (TPD4 p69)."},
+        {"q": "Appraisal how often?", "a": "At least once a year (TPD4 p69)."},
+        {"q": "Most important part of appraisal?", "a": "Agreed future action plan (TPD4 p70)."}
+    ],
+    "intro_ch05_patients_communication": [
+        {"q": "Satisfied but not loyal?", "a": "Switcher (TPD4 p72)."},
+        {"q": "Four models of interaction?", "a": "Dentist as expert, patient as expert, consumer, mutual (TPD4 p73)."},
+        {"q": "Regular attender?", "a": "Keeps six monthly preventive visits (TPD4 p70)."}
+    ],
+    "intro_ch05_marketing": [
+        {"q": "Porter's five forces?", "a": "Competitors, substitutes, suppliers, buyers, potential entrants (TPD4 p73-74)."},
+        {"q": "Kaufman's five processes?", "a": "Value creation, marketing, sales, value delivery, finance (TPD4 p74)."},
+        {"q": "Best publicity?", "a": "Word of mouth (TPD4 p74)."}
+    ],
+    "intro_ch05_time_management": [
+        {"q": "Best time and length for a child?", "a": "Morning, less than 30 min (TOP p37)."},
+        {"q": "Dead time?", "a": "Anesthesia acting or child rinsing; use it to prepare (TPD4 p75)."},
+        {"q": "Restorations begin at?", "a": "Usually the third visit (TOP p40)."}
+    ],
+    "intro_ch05_records_consent": [
+        {"q": "Exceptions to consent?", "a": "Life threatening emergency, court order, police request (TOP p39)."},
+        {"q": "Language of consent?", "a": "Local language (TOP p39)."},
+        {"q": "Status of records?", "a": "Legally mandatory (TOP p37)."}
+    ],
     "intro_ch04_clinic_design": [
         {"q": "Compartments of a pedodontic clinic?", "a": "Four to five: play, waiting, front desk, consulting, operatory, with staff area (TPD4 p57-58)."},
         {"q": "Horse-shoe pattern?", "a": "In by one door and out by a second (TPD4 p62)."},
