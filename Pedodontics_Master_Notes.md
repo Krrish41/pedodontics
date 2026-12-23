@@ -11,333 +11,336 @@
 6. [First Visit Procedures and Examination of the Infant and Toddler](#intro_ch02_procedures_infant_examination) - *Introduction and Practice*
 7. [Dental Home: Medical Home, Definition, Characteristics and Evidence](#intro_ch03_dental_home_concept) - *Introduction and Practice*
 8. [Advantages of the Dental Home, Specialized Referral and Recall](#intro_ch03_dental_home_advantages) - *Introduction and Practice*
-9. [Developmental Milestones: Gross and Fine Motor](#growth_ch10_motor_milestones) - *Growth and Development*
-10. [Language, Social and Emotional Milestones](#growth_ch10_language_social) - *Growth and Development*
-11. [Neonatal Reflexes and Developmental Red Flags](#growth_ch10_reflexes_red_flags) - *Growth and Development*
-12. [Age-wise Developmental Chart: Birth to 6 Years](#growth_ch10_age_chart) - *Growth and Development*
-13. [School Period, Puberty and Prediction of Adult Size](#growth_ch10_puberty_prediction) - *Growth and Development*
-14. [Growth and Development: Definitions, Bone Growth and Enlow's Principles](#growth_ch11_definitions_principles) - *Growth and Development*
-15. [Genetic, Cartilaginous and Sutural Theories of Growth](#growth_ch11_genetic_scott_sicher) - *Growth and Development*
-16. [Functional Matrix Concept (Moss Hypothesis)](#growth_ch11_functional_matrix) - *Growth and Development*
-17. [Van Limborgh's Concept, Cybernetics and Neurotrophism](#growth_ch11_limborgh_cybernetics) - *Growth and Development*
-18. [Prenatal Growth: Periods of Ovum, Embryo and Fetus](#growth_ch12_prenatal_periods) - *Growth and Development*
-19. [Development of the Face, Lips, Eyes, Tongue and Palate](#growth_ch12_face_palate) - *Growth and Development*
-20. [Prenatal and Postnatal Growth of the Maxilla](#growth_ch12_maxilla) - *Growth and Development*
-21. [Prenatal and Postnatal Growth of the Mandible and TMJ](#growth_ch12_mandible) - *Growth and Development*
-22. [Neonatal Skeleton, Skull, Fontanelles and Body Proportions](#growth_ch12_neonatal_skull) - *Growth and Development*
-23. [The Newborn: Face, Mouth, External Features and Reflexes](#growth_ch12_newborn_features) - *Growth and Development*
-24. [Factors Affecting Growth and Development](#growth_ch13_factors) - *Growth and Development*
-25. [Growth Pattern, Variability, Timing and Scammon's Curves](#growth_ch13_pattern_scammon) - *Growth and Development*
-26. [Growth Spurts and Tweed's Growth Trends](#growth_ch13_spurts_trends) - *Growth and Development*
-27. [Methods of Studying Growth](#growth_ch13_methods) - *Growth and Development*
-28. [Growth Assessment: Chronologic, Somatotypic, Height, Sexual and Facial Age](#growth_ch13_assessment_ages) - *Growth and Development*
-29. [Skeletal Age and Hand-Wrist Radiographs](#growth_ch13_skeletal_age) - *Growth and Development*
-30. [Dental Age: Nolla, Gron and Moorrees, and Demirjian Methods](#growth_ch13_dental_age) - *Growth and Development*
-31. [Growth Prediction, Computerized Forecasting and VTO](#growth_ch13_forecasting) - *Growth and Development*
-32. [Evolution of Dentition and Development of Teeth](#dent_ch14_evolution_development) - *Developing Dentition*
-33. [Tooth Eruption: Definitions, Phases and Tissue Changes](#dent_ch14_eruption_phases) - *Developing Dentition*
-34. [Theories of Tooth Eruption and Eruption Rhythm](#dent_ch14_eruption_theories) - *Developing Dentition*
-35. [Shedding of Deciduous Teeth](#dent_ch14_shedding) - *Developing Dentition*
-36. [Chronology of the Human Dentition](#dent_ch14_chronology) - *Developing Dentition*
-37. [Dental Age and Factors Affecting Development of the Dentition](#dent_ch14_dental_age_factors) - *Developing Dentition*
-38. [Teething: History, Signs and Symptoms](#dent_ch15_teething_signs) - *Developing Dentition*
-39. [Management of Teething](#dent_ch15_teething_management) - *Developing Dentition*
-40. [Eruption Hematoma, Eruption Sequestrum and Other Teething Problems](#dent_ch15_eruption_problems) - *Developing Dentition*
-41. [Natal and Neonatal Teeth](#dent_ch15_natal_neonatal) - *Developing Dentition*
-42. [Predentate Period and Gum Pads](#dent_ch16_gum_pads) - *Developing Dentition*
-43. [Primary Dentition: Features, Spacing and Arch Dimensions](#dent_ch16_primary_dentition) - *Developing Dentition*
-44. [Terminal Planes and Establishment of the First Permanent Molar Relation](#dent_ch16_terminal_planes) - *Developing Dentition*
-45. [Mixed Dentition: Transitional Periods, Incisor Liability and Leeway Space](#dent_ch16_mixed_dentition) - *Developing Dentition*
-46. [Ugly Duckling Stage and Self-Correcting Anomalies](#dent_ch16_self_correcting) - *Developing Dentition*
-47. [Permanent Dentition and Andrews' Six Keys of Occlusion](#dent_ch16_permanent_andrews) - *Developing Dentition*
-48. [Morphology of Primary Incisors and Canines](#dent_ch17_anterior_morphology) - *Developing Dentition*
-49. [Morphology of Primary Molars](#dent_ch17_molar_morphology) - *Developing Dentition*
-50. [Developmental Disturbances: Number and Size of Teeth](#dent_ch17_number_size) - *Developing Dentition*
-51. [Developmental Disturbances: Shape of Teeth](#dent_ch17_shape) - *Developing Dentition*
-52. [Developmental Disturbances: Structure of Teeth](#dent_ch17_structure) - *Developing Dentition*
-53. [Child Psychology: Definitions, Aims, Classification of Theories and Approaches](#behav_ch18_definitions_theories) - *Behaviour Management*
-54. [Freud's Psychoanalytic (Psychosexual) Theory](#behav_ch18_freud) - *Behaviour Management*
-55. [Erikson's Psychosocial Theory (Theory of Developmental Tasks)](#behav_ch18_erikson) - *Behaviour Management*
-56. [Piaget's Theory of Cognitive Development](#behav_ch18_piaget) - *Behaviour Management*
-57. [Learning Theories: Classical Conditioning, Operant Conditioning and Social Learning](#behav_ch18_learning_theories) - *Behaviour Management*
-58. [Maslow's Hierarchy of Needs, Mahler's Theory and Comparison of Psychological Theories](#behav_ch18_maslow_mahler) - *Behaviour Management*
-59. [Emotional Development in Children: Emotions, Types of Cry and Anger](#behav_ch19_emotions) - *Behaviour Management*
-60. [Fear, Anxiety and Phobia: Definitions, Fear-related Patterns, Types and Development](#behav_ch19_fear_anxiety_phobia) - *Behaviour Management*
-61. [Dental Fear: Etiology, Determinants, Prevalence and Management](#behav_ch19_dental_fear) - *Behaviour Management*
-62. [Self-report Dental Anxiety Scales: DAS, MDAS, DFS, CFSS-DS, DAQ and STAI](#behav_ch20_self_report_scales) - *Behaviour Management*
-63. [Observational and Picture Scales: Venham, Facial Image Scale, Smiley Faces, Anxiety Thermometer and Dental Fear Picture Test](#behav_ch20_observational_picture_scales) - *Behaviour Management*
-64. [Behaviour Management: Definitions, Objectives and Word Pictures of the Preschool Child](#behav_ch21_definitions_word_pictures) - *Behaviour Management*
-65. [Factors Influencing Child Behaviour in the Dental Office and the Role of the Dentist](#behav_ch21_factors_dentist_role) - *Behaviour Management*
-66. [Maternal Influence, Parental Presence and Parent-Child Separation](#behav_ch21_maternal_influence) - *Behaviour Management*
-67. [Classification of Child Behaviour in the Dental Office: Frankl, Wright, Lampshire, Wilson and Pinkham](#behav_ch21_classification_behaviour) - *Behaviour Management*
-68. [Behaviour Management Techniques: Classification, Preappointment Modification, Communication and Tell-Show-Do](#behav_ch21_communication_tsd) - *Behaviour Management*
-69. [Behaviour Modification: Desensitization, Modeling, Behaviour Shaping, Contingency Management and Retraining](#behav_ch21_behaviour_modification) - *Behaviour Management*
-70. [Distraction, Coping, Audio Analgesia, Biofeedback, Humor and Hypnosis](#behav_ch21_distraction_coping_hypnosis) - *Behaviour Management*
-71. [Voice Control, Hand Over Mouth Exercise and Protective Stabilization](#behav_ch21_voice_control_home_restraint) - *Behaviour Management*
-72. [Conscious Sedation: Definitions, Objectives, Patient Selection and Clinical Guidelines](#behav_ch22_definitions_guidelines) - *Behaviour Management*
-73. [Routes of Conscious Sedation and Table of Oral, Intramuscular and Intravenous Agents](#behav_ch22_routes_sedation) - *Behaviour Management*
-74. [Nitrous Oxide-Oxygen Inhalation Sedation (Relative Analgesia)](#behav_ch22_nitrous_oxide) - *Behaviour Management*
-75. [Drugs Used for Conscious Sedation: Opioids, Benzodiazepines, Barbiturates, Chloral Hydrate, Propofol and Ketamine](#behav_ch22_sedative_drugs) - *Behaviour Management*
-76. [Reversal Agents and Complications of Moderate and Deep Sedation](#behav_ch22_reversal_complications) - *Behaviour Management*
-77. [General Anesthesia and Premedication for the Child Dental Patient](#behav_ch22_general_anesthesia) - *Behaviour Management*
-78. [The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations](#behav_ch23_dentally_handicapped_shcn) - *Behaviour Management*
-79. [Behavior Management of the Child with Mental Retardation and Cerebral Palsy](#behav_ch23_mental_retardation_cerebral_palsy) - *Behaviour Management*
-80. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
-81. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
-82. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
-83. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
-84. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
-85. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
-86. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
-87. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
-88. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
-89. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
-90. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
-91. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
-92. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
-93. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
-94. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
-95. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
-96. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
-97. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
-98. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
-99. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
-100. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
-101. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
-102. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
-103. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
-104. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
-105. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
-106. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
-107. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
-108. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
-109. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
-110. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
-111. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
-112. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
-113. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
-114. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
-115. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
-116. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
-117. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
-118. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
-119. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
-120. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
-121. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
-122. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
-123. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
-124. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
-125. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
-126. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
-127. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
-128. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
-129. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
-130. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
-131. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
-132. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
-133. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
-134. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
-135. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
-136. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
-137. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
-138. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
-139. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
-140. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
-141. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
-142. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
-143. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
-144. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
-145. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
-146. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
-147. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
-148. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
-149. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
-150. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
-151. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
-152. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
-153. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
-154. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
-155. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
-156. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
-157. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
-158. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
-159. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
-160. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
-161. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
-162. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
-163. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
-164. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
-165. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
-166. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
-167. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
-168. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
-169. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
-170. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
-171. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
-172. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
-173. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
-174. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
-175. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
-176. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
-177. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
-178. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
-179. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
-180. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
-181. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
-182. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
-183. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-184. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
-185. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
-186. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
-187. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
-188. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
-189. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
-190. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
-191. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
-192. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
-193. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
-194. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
-195. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
-196. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
-197. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
-198. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-199. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
-200. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
-201. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
-202. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
-203. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
-204. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
-205. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
-206. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
-207. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
-208. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
-209. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
-210. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
-211. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
-212. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
-213. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
-214. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
-215. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
-216. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
-217. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
-218. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
-219. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
-220. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
-221. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
-222. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
-223. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
-224. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
-225. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
-226. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
-227. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
-228. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
-229. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
-230. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
-231. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
-232. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
-233. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
-234. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
-235. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-236. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
-237. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
-238. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
-239. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
-240. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
-241. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
-242. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
-243. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-244. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-245. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-246. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-247. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-248. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-249. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-250. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-251. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-252. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-253. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-254. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-255. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-256. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-257. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
-258. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
-259. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
-260. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
-261. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
-262. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
-263. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
-264. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
-265. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
-266. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
-267. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
-268. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
-269. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
-270. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-271. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-272. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-273. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-274. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-275. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-276. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-277. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
-278. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
-279. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
-280. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
-281. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
-282. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
-283. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-284. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-285. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-286. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-287. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
-288. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
-289. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
-290. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
-291. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
-292. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
-293. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
-294. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
-295. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
-296. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
-297. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
-298. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
-299. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
-300. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
-301. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
-302. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
-303. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
-304. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
-305. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
-306. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
-307. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
-308. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
-309. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
-310. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
-311. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
-312. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
-313. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
-314. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
-315. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
-316. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
-317. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
-318. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
-319. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
-320. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
-321. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
-322. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
-323. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
-324. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
-325. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
-326. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
-327. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
-328. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
-329. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
-330. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
-331. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
-332. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
-333. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
-334. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
-335. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+9. [Design of the Pedodontic Clinic](#intro_ch04_clinic_design) - *Introduction and Practice*
+10. [What Children Like and Dislike, and Preparing Child and Parent](#intro_ch04_child_likes_parents) - *Introduction and Practice*
+11. [Equipment, Dental Chair and Additional Considerations in the Child's Clinic](#intro_ch04_equipment_considerations) - *Introduction and Practice*
+12. [Developmental Milestones: Gross and Fine Motor](#growth_ch10_motor_milestones) - *Growth and Development*
+13. [Language, Social and Emotional Milestones](#growth_ch10_language_social) - *Growth and Development*
+14. [Neonatal Reflexes and Developmental Red Flags](#growth_ch10_reflexes_red_flags) - *Growth and Development*
+15. [Age-wise Developmental Chart: Birth to 6 Years](#growth_ch10_age_chart) - *Growth and Development*
+16. [School Period, Puberty and Prediction of Adult Size](#growth_ch10_puberty_prediction) - *Growth and Development*
+17. [Growth and Development: Definitions, Bone Growth and Enlow's Principles](#growth_ch11_definitions_principles) - *Growth and Development*
+18. [Genetic, Cartilaginous and Sutural Theories of Growth](#growth_ch11_genetic_scott_sicher) - *Growth and Development*
+19. [Functional Matrix Concept (Moss Hypothesis)](#growth_ch11_functional_matrix) - *Growth and Development*
+20. [Van Limborgh's Concept, Cybernetics and Neurotrophism](#growth_ch11_limborgh_cybernetics) - *Growth and Development*
+21. [Prenatal Growth: Periods of Ovum, Embryo and Fetus](#growth_ch12_prenatal_periods) - *Growth and Development*
+22. [Development of the Face, Lips, Eyes, Tongue and Palate](#growth_ch12_face_palate) - *Growth and Development*
+23. [Prenatal and Postnatal Growth of the Maxilla](#growth_ch12_maxilla) - *Growth and Development*
+24. [Prenatal and Postnatal Growth of the Mandible and TMJ](#growth_ch12_mandible) - *Growth and Development*
+25. [Neonatal Skeleton, Skull, Fontanelles and Body Proportions](#growth_ch12_neonatal_skull) - *Growth and Development*
+26. [The Newborn: Face, Mouth, External Features and Reflexes](#growth_ch12_newborn_features) - *Growth and Development*
+27. [Factors Affecting Growth and Development](#growth_ch13_factors) - *Growth and Development*
+28. [Growth Pattern, Variability, Timing and Scammon's Curves](#growth_ch13_pattern_scammon) - *Growth and Development*
+29. [Growth Spurts and Tweed's Growth Trends](#growth_ch13_spurts_trends) - *Growth and Development*
+30. [Methods of Studying Growth](#growth_ch13_methods) - *Growth and Development*
+31. [Growth Assessment: Chronologic, Somatotypic, Height, Sexual and Facial Age](#growth_ch13_assessment_ages) - *Growth and Development*
+32. [Skeletal Age and Hand-Wrist Radiographs](#growth_ch13_skeletal_age) - *Growth and Development*
+33. [Dental Age: Nolla, Gron and Moorrees, and Demirjian Methods](#growth_ch13_dental_age) - *Growth and Development*
+34. [Growth Prediction, Computerized Forecasting and VTO](#growth_ch13_forecasting) - *Growth and Development*
+35. [Evolution of Dentition and Development of Teeth](#dent_ch14_evolution_development) - *Developing Dentition*
+36. [Tooth Eruption: Definitions, Phases and Tissue Changes](#dent_ch14_eruption_phases) - *Developing Dentition*
+37. [Theories of Tooth Eruption and Eruption Rhythm](#dent_ch14_eruption_theories) - *Developing Dentition*
+38. [Shedding of Deciduous Teeth](#dent_ch14_shedding) - *Developing Dentition*
+39. [Chronology of the Human Dentition](#dent_ch14_chronology) - *Developing Dentition*
+40. [Dental Age and Factors Affecting Development of the Dentition](#dent_ch14_dental_age_factors) - *Developing Dentition*
+41. [Teething: History, Signs and Symptoms](#dent_ch15_teething_signs) - *Developing Dentition*
+42. [Management of Teething](#dent_ch15_teething_management) - *Developing Dentition*
+43. [Eruption Hematoma, Eruption Sequestrum and Other Teething Problems](#dent_ch15_eruption_problems) - *Developing Dentition*
+44. [Natal and Neonatal Teeth](#dent_ch15_natal_neonatal) - *Developing Dentition*
+45. [Predentate Period and Gum Pads](#dent_ch16_gum_pads) - *Developing Dentition*
+46. [Primary Dentition: Features, Spacing and Arch Dimensions](#dent_ch16_primary_dentition) - *Developing Dentition*
+47. [Terminal Planes and Establishment of the First Permanent Molar Relation](#dent_ch16_terminal_planes) - *Developing Dentition*
+48. [Mixed Dentition: Transitional Periods, Incisor Liability and Leeway Space](#dent_ch16_mixed_dentition) - *Developing Dentition*
+49. [Ugly Duckling Stage and Self-Correcting Anomalies](#dent_ch16_self_correcting) - *Developing Dentition*
+50. [Permanent Dentition and Andrews' Six Keys of Occlusion](#dent_ch16_permanent_andrews) - *Developing Dentition*
+51. [Morphology of Primary Incisors and Canines](#dent_ch17_anterior_morphology) - *Developing Dentition*
+52. [Morphology of Primary Molars](#dent_ch17_molar_morphology) - *Developing Dentition*
+53. [Developmental Disturbances: Number and Size of Teeth](#dent_ch17_number_size) - *Developing Dentition*
+54. [Developmental Disturbances: Shape of Teeth](#dent_ch17_shape) - *Developing Dentition*
+55. [Developmental Disturbances: Structure of Teeth](#dent_ch17_structure) - *Developing Dentition*
+56. [Child Psychology: Definitions, Aims, Classification of Theories and Approaches](#behav_ch18_definitions_theories) - *Behaviour Management*
+57. [Freud's Psychoanalytic (Psychosexual) Theory](#behav_ch18_freud) - *Behaviour Management*
+58. [Erikson's Psychosocial Theory (Theory of Developmental Tasks)](#behav_ch18_erikson) - *Behaviour Management*
+59. [Piaget's Theory of Cognitive Development](#behav_ch18_piaget) - *Behaviour Management*
+60. [Learning Theories: Classical Conditioning, Operant Conditioning and Social Learning](#behav_ch18_learning_theories) - *Behaviour Management*
+61. [Maslow's Hierarchy of Needs, Mahler's Theory and Comparison of Psychological Theories](#behav_ch18_maslow_mahler) - *Behaviour Management*
+62. [Emotional Development in Children: Emotions, Types of Cry and Anger](#behav_ch19_emotions) - *Behaviour Management*
+63. [Fear, Anxiety and Phobia: Definitions, Fear-related Patterns, Types and Development](#behav_ch19_fear_anxiety_phobia) - *Behaviour Management*
+64. [Dental Fear: Etiology, Determinants, Prevalence and Management](#behav_ch19_dental_fear) - *Behaviour Management*
+65. [Self-report Dental Anxiety Scales: DAS, MDAS, DFS, CFSS-DS, DAQ and STAI](#behav_ch20_self_report_scales) - *Behaviour Management*
+66. [Observational and Picture Scales: Venham, Facial Image Scale, Smiley Faces, Anxiety Thermometer and Dental Fear Picture Test](#behav_ch20_observational_picture_scales) - *Behaviour Management*
+67. [Behaviour Management: Definitions, Objectives and Word Pictures of the Preschool Child](#behav_ch21_definitions_word_pictures) - *Behaviour Management*
+68. [Factors Influencing Child Behaviour in the Dental Office and the Role of the Dentist](#behav_ch21_factors_dentist_role) - *Behaviour Management*
+69. [Maternal Influence, Parental Presence and Parent-Child Separation](#behav_ch21_maternal_influence) - *Behaviour Management*
+70. [Classification of Child Behaviour in the Dental Office: Frankl, Wright, Lampshire, Wilson and Pinkham](#behav_ch21_classification_behaviour) - *Behaviour Management*
+71. [Behaviour Management Techniques: Classification, Preappointment Modification, Communication and Tell-Show-Do](#behav_ch21_communication_tsd) - *Behaviour Management*
+72. [Behaviour Modification: Desensitization, Modeling, Behaviour Shaping, Contingency Management and Retraining](#behav_ch21_behaviour_modification) - *Behaviour Management*
+73. [Distraction, Coping, Audio Analgesia, Biofeedback, Humor and Hypnosis](#behav_ch21_distraction_coping_hypnosis) - *Behaviour Management*
+74. [Voice Control, Hand Over Mouth Exercise and Protective Stabilization](#behav_ch21_voice_control_home_restraint) - *Behaviour Management*
+75. [Conscious Sedation: Definitions, Objectives, Patient Selection and Clinical Guidelines](#behav_ch22_definitions_guidelines) - *Behaviour Management*
+76. [Routes of Conscious Sedation and Table of Oral, Intramuscular and Intravenous Agents](#behav_ch22_routes_sedation) - *Behaviour Management*
+77. [Nitrous Oxide-Oxygen Inhalation Sedation (Relative Analgesia)](#behav_ch22_nitrous_oxide) - *Behaviour Management*
+78. [Drugs Used for Conscious Sedation: Opioids, Benzodiazepines, Barbiturates, Chloral Hydrate, Propofol and Ketamine](#behav_ch22_sedative_drugs) - *Behaviour Management*
+79. [Reversal Agents and Complications of Moderate and Deep Sedation](#behav_ch22_reversal_complications) - *Behaviour Management*
+80. [General Anesthesia and Premedication for the Child Dental Patient](#behav_ch22_general_anesthesia) - *Behaviour Management*
+81. [The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations](#behav_ch23_dentally_handicapped_shcn) - *Behaviour Management*
+82. [Behavior Management of the Child with Mental Retardation and Cerebral Palsy](#behav_ch23_mental_retardation_cerebral_palsy) - *Behaviour Management*
+83. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
+84. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
+85. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
+86. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
+87. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
+88. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
+89. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
+90. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
+91. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
+92. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
+93. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
+94. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
+95. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
+96. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
+97. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
+98. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
+99. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
+100. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
+101. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
+102. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
+103. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
+104. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
+105. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
+106. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
+107. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
+108. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
+109. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
+110. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
+111. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
+112. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
+113. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
+114. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
+115. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
+116. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
+117. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
+118. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
+119. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
+120. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
+121. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
+122. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
+123. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
+124. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
+125. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
+126. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
+127. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
+128. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
+129. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
+130. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
+131. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
+132. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
+133. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
+134. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
+135. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
+136. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
+137. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
+138. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
+139. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
+140. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
+141. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
+142. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
+143. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
+144. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
+145. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
+146. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
+147. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
+148. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
+149. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
+150. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
+151. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
+152. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
+153. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
+154. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
+155. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
+156. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
+157. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
+158. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
+159. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
+160. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
+161. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
+162. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
+163. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
+164. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
+165. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
+166. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
+167. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
+168. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
+169. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
+170. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
+171. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
+172. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
+173. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
+174. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
+175. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
+176. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
+177. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
+178. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
+179. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
+180. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
+181. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
+182. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
+183. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
+184. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
+185. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
+186. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
+187. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+188. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+189. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+190. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+191. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+192. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+193. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
+194. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
+195. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
+196. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
+197. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
+198. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
+199. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
+200. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
+201. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
+202. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+203. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+204. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
+205. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
+206. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
+207. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
+208. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
+209. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
+210. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
+211. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
+212. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
+213. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
+214. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
+215. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
+216. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
+217. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
+218. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
+219. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
+220. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
+221. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
+222. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
+223. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
+224. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
+225. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
+226. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
+227. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
+228. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
+229. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
+230. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
+231. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
+232. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
+233. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
+234. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
+235. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
+236. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
+237. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
+238. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
+239. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+240. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+241. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+242. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+243. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
+244. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
+245. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
+246. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
+247. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+248. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+249. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+250. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+251. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+252. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+253. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+254. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+255. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+256. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+257. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+258. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+259. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+260. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
+261. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
+262. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
+263. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
+264. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
+265. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
+266. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
+267. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
+268. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
+269. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
+270. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
+271. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
+272. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
+273. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+274. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+275. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+276. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+277. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+278. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+279. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+280. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
+281. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
+282. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
+283. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
+284. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
+285. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
+286. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+287. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+288. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+289. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+290. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
+291. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
+292. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
+293. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
+294. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
+295. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
+296. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
+297. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
+298. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
+299. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
+300. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
+301. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
+302. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
+303. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
+304. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
+305. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
+306. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
+307. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
+308. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
+309. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
+310. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
+311. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
+312. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
+313. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
+314. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
+315. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
+316. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
+317. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
+318. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
+319. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
+320. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
+321. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
+322. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
+323. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
+324. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
+325. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
+326. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
+327. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
+328. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
+329. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
+330. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
+331. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
+332. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
+333. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
+334. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
+335. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
+336. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
+337. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
+338. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -1627,6 +1630,511 @@ Draw a **hub and spokes**: dental home in the center; around it prevention, anti
 - Emergency contact? (Answer: During or after working hours [TPD4 p55].)
 - Benefit for special children? (Answer: Accessible office with trained staff; oral-systemic problems prevented or managed [TPD4 p55].)
 - How does it help society? (Answer: More preventive services and fewer disease disparities [TPD4 p55].)
+
+
+---
+
+<a id='intro_ch04_clinic_design'></a>
+## Design of the Pedodontic Clinic
+**Category:** Introduction and Practice | **Standard:** Long Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Children have a 'place memory' (TPD4 Reference, p57).
+- Children are about 40% of the population, so clinics must be child-friendly (TPD4 p57).
+- Four to five compartments: play area, waiting area, front desk, consulting room, operatory, with assistants' area (TPD4 p57-58).
+- The operatory is isolated and is the last place shown on the first visit (TPD4 p57).
+- Horse-shoe traffic pattern: in by one door, out by a second (TPD4 p62).
+- 5-10 minutes of play before treatment refreshes the child (TPD4 p59).
+- Colors: TPD4 bright and bold; TOP neutral walls with colorful accessories (TPD4 p60; TOP Reference, p36).
+
+> [!TIP]
+> **Clinical Pearl:** Meet the child first in the consulting room, not around the dental chair, and without the white coat (TPD4 p59).
+
+> [!NOTE]
+> **Layman's Intuition — A Theme Park Queue:**
+> A good theme park keeps you busy in the queue and leads you in by one gate and out by another, so nobody waiting sees a crying face. The horse-shoe plan does the same (the last point is extra).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the design of a pedodontic clinic (*TPD4 questionnaire, p62, as "dental clinic"*).
+* **Short Notes (5 Marks each):** (a) Play and waiting area; (b) Colors, smells and sounds; (c) Front desk; (d) Team approach.
+* **Brief Answers (2 Marks each):** (1) Place memory; (2) Horse-shoe traffic pattern; (3) White coat anxiety; (4) Audiovisual aids; (5) Compartments of the clinic.
+
+
+#### 2. Principles
+
+*(TPD4 p57)*
+
+* Dentistry for children "is **not difficult but is different**" from that for adults.
+* **Place memory:** a child dislikes a place where he had discomfort and likes a place that is fun. It can be an advantage or a disadvantage.
+* Medical set-ups are often stereotyped, designed for the doctor and disliked by children.
+* The children's area should reflect the **percentage of children** in the practice.
+* Children are about **40%** of the nation's population and we live in a "child-centered" society: treat children as important visitors.
+
+> **Braham and Morris (as printed):** "The environment should encourage children to have the parents' side and well facilitate separation when child is transferred to the dental operation". *(TPD4 p57)* "Have" and "well" are probably "leave" and "will" *(extra)*.
+
+**TOP p36:** the ideal clinic is easy to approach for self, staff and patients, with ample **car parking**. Consider the **age range**, from preschool to the late teens, and the parents.
+
+
+#### 3. Layout
+
+*(TPD4 p57-58, Fig. 4.1; read from page image)* **Four to five compartments:**
+
+| Compartment | What it is | Why it matters |
+| :--- | :--- | :--- |
+| **Play area** | At the entry | Relieves anxiety before the child's turn |
+| **Front desk** | Between play area, waiting area and operatory | Receptionist watches and talks to the child |
+| **Waiting area** | Next to the play area, with a rest room | Books and games for older children and parents |
+| **Consulting room** | Between waiting area and operatory | History, casual first meeting, talk with parents |
+| **Dental operatory** | Well isolated; exit opens from it | **Last place** shown to the child on the first visit |
+| **Assistants' area** | Sterilization, storage, mini lab | Out of the child's path |
+
+**Direction:** entry, play area, waiting area, consulting room, operatory, exit. This is the **horse-shoe traffic pattern**: children are called in by one door and leave by a second *(TPD4 p62)*.
+
+
+#### 4. Nine Aspects of a Child-Friendly Clinic
+
+*(TPD4 p57-58)*
+
+1. Space provision.
+2. Reception at the front desk.
+3. Waiting area.
+4. Attire and presentation of the clinic staff.
+5. Colors, smells and sounds.
+6. Instructions for children and parents.
+7. Readiness to accept children as they are.
+8. Gifts and rewards.
+9. Audio-visual aids for entertainment.
+
+A **team approach** ties them together (tenth in the printed list).
+
+### Space and Play Area *(TPD4 p58-59)*
+
+* Children need **free, empty spaces**. A **fish tank or a slide** may be kept there.
+* Engage them in an interesting activity until their turn.
+
+### Front Desk *(TPD4 p59)*
+
+* The receptionist needs **communication skills**, calls each child **by name** and talks about the child's interests.
+* Children are often **threatened** with the doctor or injections, so they expect punishment. A friendly welcome removes this.
+* Place it **adjoining the play area**.
+
+### Waiting Area *(TPD4 p59; TOP p36-37)*
+
+* Books and games for elder children and parents. **5-10 min** of play is "refreshing"; long waiting bores the child.
+* TOP: aquarium visible from reception or the chair, soothing muffled music, books and magazines, cookery books for mothers, **large toys**, building blocks, wall-attached activity centers.
+
+### Attire *(TPD4 p59)*
+
+* Cap, apron, mask and gloves are not child-friendly. Use **alternatives to the apron**, because of **white coat anxiety**.
+* Meet the child casually in the consulting room, take a brief history, assess behavior, show the clinic, then go to the chair.
+
+
+#### 5. Colors, Smells and Sounds
+
+| Point | TPD4 p60 | TOP p36-37 |
+| :--- | :--- | :--- |
+| **Walls** | **Bold, bright, fresh:** yellow, red, blue, green, orange, pink | **Neutral:** beige, light green or blue, for a tranquil feeling |
+| **Decor** | Avoid gray, black and white, wooden, brown | Colorful accessories; circus, outer space, nursery rhymes |
+| **Sound** | Light instrumental music **masks** the air-rotor, suction, compressor, ultrasonic cleaner | Soothing, muffled music |
+| **Smell** | Spirit, eugenol, acrylic, waxes are disliked | - |
+
+Both are correct in their own book: quote the source. TPD4 also says bright colors are preferred to **pastels** *(p62)*.
+
+**Dental drawings** of the procedures on display reduce anxiety *(TOP p37)*.
+
+
+#### 6. Rewards, Audio-Visual Aids and Team
+
+**Gifts and rewards** *(TPD4 p61)*: a small gift at the **end** of the visit (cars, dolls, pencil, medals), a "star" on the hand, or "good boy/girl". **Never bribe the child before treatment.**
+
+**Audio-visual aids** *(TPD4 p61)*: cartoon films in front of the chair; a **camera attached to a TV** so that children watch themselves. A cooperative, distracted child needs less talking to.
+
+**Team approach** *(TPD4 p61)*
+
+* A plan for each visit, with **flexibility**.
+* Initial visits: ascertain cooperation, diagnosis and treatment planning.
+* Book an uncooperative child **after a cooperative child** who can model.
+* **Minimal cooperation procedures first**, complicated ones later.
+* A **separate session** for children in a busy general practice.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** best method of distraction? Audio-visual *(TPD4 p62)*.
+* **Catch question:** best way to ensure positive behavior next time? A reward *(TPD4 p62)*. Bribe and reward differ: bribe before, reward after.
+* **Catch question:** which room does the child see last? The operatory *(TPD4 p57)*.
+
+
+#### 8. Must-Draw Diagram: Floor Plan
+
+Draw the **floor plan**: entry, play area, waiting area with rest room, front desk, consulting room, operatory, assistants' area and exit, with arrows for the horse-shoe pattern. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Reward versus Bribe (TPD4 p61)
+
+| Feature | Reward | Bribe |
+| --- | --- | --- |
+| Timing | At the end of the visit | Before treatment |
+| Purpose | Appreciates good work | Buys behavior (extra) |
+| Advice | Give; brings fond memories | Never |
+
+
+##### Play Area versus Waiting Area (TPD4 p58-59)
+
+| Feature | Play area | Waiting area |
+| --- | --- | --- |
+| For | Young children | Elder children and parents |
+| Contents | Empty space, fish tank, slide | Books, smarter games |
+| Watched by | Receptionist, as the desk adjoins it | - |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Floor plan of a pedodontic clinic with compartments and arrows showing the horse-shoe traffic pattern.
+
+
+### High-Yield Viva Voce Pearls
+- What is place memory? (Answer: The child remembers a place as pleasant or unpleasant, which can help or harm [TPD4 p57].)
+- What share of the population are children? (Answer: About 40% [TPD4 p57].)
+- How many compartments? (Answer: Four to five [TPD4 p57].)
+- Name them. (Answer: Play area, waiting area, front desk, consulting room, operatory, with an assistants' area [TPD4 p58].)
+- Which area is shown last at the first visit? (Answer: Dental operatory [TPD4 p57].)
+- What is the horse-shoe pattern? (Answer: Children are called in by one door and exit by a second [TPD4 p62].)
+- Why is the front desk near the play area? (Answer: The receptionist can watch and talk to the child [TPD4 p59].)
+- How long may play before treatment last? (Answer: 5-10 min [TPD4 p59].)
+- What is white coat anxiety? (Answer: Fear of the apron and typical attire; use alternatives [TPD4 p59].)
+- Colors preferred by TPD4 and TOP? (Answer: Bright and bold [TPD4 p60]; neutral beige, light green or blue walls with colorful accessories [TOP p36].)
+- How is equipment noise masked? (Answer: Light instrumental music [TPD4 p60].)
+- Smells children dislike? (Answer: Spirit, eugenol, acrylic, waxes [TPD4 p60].)
+- When is a gift given? (Answer: At the end of the visit; never a bribe before [TPD4 p61].)
+- Why attach a camera to the TV? (Answer: Children love watching themselves [TPD4 p61].)
+- Where do you book an uncooperative child? (Answer: After a cooperative child who can model [TPD4 p61].)
+- Which procedures come first? (Answer: Those needing minimal cooperation [TPD4 p61].)
+
+
+---
+
+<a id='intro_ch04_child_likes_parents'></a>
+## What Children Like and Dislike, and Preparing Child and Parent
+**Category:** Introduction and Practice | **Standard:** Short Notes Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Children like play, bright colors, names, praise, 'I' messages, rewards and honest talk (TPD4 Reference, p58, Table 4.1).
+- They dislike waiting, ridicule, loaded trays, a chair moving backward, and being cheated about pain (TPD4 p58; TOP Reference, p41).
+- Use 'I' messages: 'I like children who listen to me carefully' (TPD4 p58).
+- Parents: no threats, no talk of pain, blood and injections, no promises (TPD4 p60).
+- Pinkham: no child is competent in language before 2; all normal children are after 4 (TPD4 p60).
+- Tell-show-do, modeling and voice control rest on these language facts (TPD4 p61).
+- Crying is acceptable as long as it is not due to pain (TPD4 p61).
+
+> [!TIP]
+> **Clinical Pearl:** Criticize the behavior, never the child (TPD4 p58).
+
+> [!NOTE]
+> **Layman's Intuition — Visiting a Child's Room:**
+> You kneel down, ask about the toys and do not rearrange the room. In the clinic, eye level, interest and patience work the same way.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Factors in the dental set-up that affect child behavior; (b) Instructions to parents before a dental visit; (c) Attitudes of children towards dentistry; (d) Attitude of a pedodontist.
+* **Brief Answers (2 Marks each):** (1) What is an "I" message? (2) Language competence by Pinkham; (3) Two instructions to parents; (4) What do children dislike about the chair? (5) When does a crying child worry you?
+
+
+#### 2. Impact on Child Behavior (TPD4 Table 4.1)
+
+*(TPD4 p58; read from page image)*
+
+| Children like | Children may not like |
+| :--- | :--- |
+| Playful environment | Clinic, hospital environment |
+| Fresh, bright, bold colors: red, yellow, orange | Dull, wooden, tiled walls; gray, black, brown |
+| Open spaces to move around | Restricted seating |
+| Smiles, being called by name | Being unnoticed, ignored, not greeted well |
+| To touch, feel and play with objects | Being asked not to touch |
+| Humor, compliments, praise, positive comparisons | Criticism, ridicule, negative comparisons |
+| Being called "grown-ups" | Being called "small", immature, young |
+| Shake-hands, pat on the back, claps | Too little or too much physical closeness |
+| Eye-to-eye contact while talking | Indirect talks |
+| Cartoon films, magic shows, advertisements | News, serials, films, other programs |
+| Talk of games, friends, school; stories, puzzles | Talk related to dentistry |
+| **"I" messages:** "I like children who listen to me carefully and follow my instructions" | "Why do not you stop crying and listen to me" |
+| **Comfort zone:** watching a cartoon while treated | Too many instructions, orders, distractions |
+| Prizes, rewards, stars | Punishment or ridicule (criticize the behavior, not the person) |
+| Friendly gestures, simple attire | Apron, mask, gloves, caps, eye-shields |
+| Chair moving **up and down**, spittoon, tumbler, light buttons | Chair moving **backward**, bright light, many arms, noises |
+| Tray with only **1-2 mouth mirrors** | Loaded tray; being shown a needle |
+| Simple words (euphemisms) | Pain, blood, injections, drill, pulling out teeth |
+| Attention, quick and graceful work | Long appointments, long waiting |
+| **Honest** talk: medicine puts the tooth to sleep; it may pain only as much as an ant or mosquito bite | **Cheating:** told there is no pain, then feeling it |
+
+
+#### 3. Attitudes towards Dentistry (TOP Table 1.3)
+
+*(TOP p41; read from page image)*
+
+| Likes | Dislikes |
+| :--- | :--- |
+| Interesting waiting room with background music | Being kept waiting |
+| Truthfulness | Unattractive waiting room |
+| Being called by the first name | Untruthfulness about a painful procedure |
+| Everything ready before arrival | Being made fun of |
+| Education of both child and parent | Fear-provoking words |
+| Dentist who talks while working | Undesirable mannerisms or facial expression |
+| Watching in a mirror | Words such as drill, sharp, needle |
+| Being told repeatedly that he or she is a good patient | Scolding by the dentist |
+| Getting into the chair unassisted, chair adjusted for comfort | Being compared to other children |
+| Preview of the next appointment, postoperative gift | Chair adjusted without consulting the child |
+
+**Difference to note:** TPD4 lists **positive comparisons** as liked *(p58)*; TOP lists **being compared to other children** as disliked *(p41)*.
+
+
+#### 4. Instructions to Parents
+
+*(TPD4 p60)* Give them by **notice boards** in the consultation room and a **booklet or brochure** mailed beforehand or handed over on entry.
+
+1. Do **not** tell your child about pain, blood and injections in the first place.
+2. Do **not** threaten: "because you do not brush your teeth properly, doctor will give you an injection".
+3. Do **not** voice your own fears in front of the child. Ask the dentist separately.
+4. Do **not** insist on treatment at the **first visit**. Time spent on rapport saves time later.
+5. Do **not** promise how long it will take or how much it will hurt. Say you do not know.
+6. **Report** any past negative experience.
+
+Discuss these **away from the child**.
+
+
+#### 5. Accepting Children and Their Language
+
+*(TPD4 p60-61)*
+
+* Accept children as they are and join their world, verbally and non-verbally (eye contact, shaking hands, pat, clap).
+* **Pinkham:** no child is competent in language **before the second birthday**; all normal children are competent **after the fourth**.
+* **Between 3 and 6 years:** fear of separation, strangers and new experience **diminishes**; control, conscience and aggression develop; the child learns peer interaction, self-discipline and values.
+* So this age group responds to **distraction, friendship, guilt, praise and the emotions of others**.
+* **Linguistic techniques** (tell-show-do, modeling, voice control) are based on these observations.
+* **Crying:** noise, taste, boredom or unwillingness may cause it. Do not panic. As long as the child does **not cry due to pain**, there is nothing to worry about.
+
+
+#### 6. Attitude of the Pedodontist and Sensory Care
+
+**Essentials** *(TOP p41)*: self-confidence with a positive attitude; goal orientation with clarity; patience; gentle approach with tender, loving care; friendly rapport; cheerful and honest; sincere and empathetic.
+
+**Special considerations** *(TOP p40)*
+
+| Sense | What to do | Why |
+| :--- | :--- | :--- |
+| **Touch** | Direct physical contact in all procedures | Security for the child, better control |
+| **Hands** | Observe the child's hands | Clues to genetic anomalies, systemic disease, oral habits |
+| **Sight** | Approach and talk at **eye level**; keep syringes, bur blocks and forceps out of sight | Rapport, less anxiety |
+| **Taste and smell** | Flavored topical anesthetic, fluoride, premedication and impression material; clean hands and breath | Local anesthetic and phosphofluoride are bitter |
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which chair movement does a child dislike? Backward *(TPD4 p58)*.
+* **Catch question:** how many mirrors on the first tray? One or two *(TPD4 p58)*.
+* **Catch question:** should you promise no pain? No, be honest; compare it with an ant or mosquito bite *(TPD4 p58)*.
+
+
+#### 8. Must-Draw Diagram: Like and Dislike Chart
+
+Draw a **two-column chart** by sense: sight, sound, smell and taste, touch, words; what the child likes on the left and dislikes on the right. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Good versus Poor Communication (TPD4 p58; TOP p41)
+
+| Situation | Good | Poor |
+| --- | --- | --- |
+| Restless hands | I like children who do not move hands while I am working | Do not move your hands when I am working |
+| Injection | Medicine to put the tooth to sleep; like a mosquito bite | You will feel no pain at all |
+| Naming | Big boy, big girl | Small, immature |
+| Mistake | Criticize the behavior | Criticize the person |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two-column chart of likes and dislikes arranged by sight, sound, smell and taste, touch and words.
+
+
+### High-Yield Viva Voce Pearls
+- Name four things children like in a clinic. (Answer: Bright colors, open space, being called by name, rewards [TPD4 p58].)
+- What is an 'I' message? (Answer: A statement such as 'I like children who listen to me carefully and follow my instructions' [TPD4 p58].)
+- What is a comfort zone? (Answer: The child is engaged, for example in a cartoon film, and still follows instructions [TPD4 p58].)
+- Ideal tray for initial examination? (Answer: Minimum things, only 1-2 mouth mirrors [TPD4 p58].)
+- How do you speak of an injection honestly? (Answer: Medicine to put the tooth to sleep, with pain like an ant or mosquito bite [TPD4 p58].)
+- Give three instructions to parents. (Answer: No talk of pain or injections, no threats, no insistence on treatment at the first visit [TPD4 p60].)
+- What should a parent say if asked about pain? (Answer: That he or she does not know [TPD4 p60].)
+- Where should fears be discussed? (Answer: In the absence of the child, for example in the consulting room [TPD4 p60].)
+- Pinkham on language? (Answer: Not competent before the second birthday; all normal children are after the fourth [TPD4 p60].)
+- What fears diminish between 3 and 6 years? (Answer: Separation, strangers, new experience [TPD4 p60].)
+- Name the linguistic techniques. (Answer: Tell-show-do, modeling, voice control [TPD4 p61].)
+- When is crying a concern? (Answer: When it is due to pain [TPD4 p61].)
+- Why look at a child's hands? (Answer: Clues to genetic anomalies, medical disease and oral habits [TOP p40].)
+- Why use flavored materials? (Answer: Children react adversely to bitter local anesthetic and phosphofluoride [TOP p40].)
+- Essentials of a pedodontist's attitude? (Answer: Confidence, clarity, patience, gentleness, rapport, honesty, empathy [TOP p41].)
+
+
+---
+
+<a id='intro_ch04_equipment_considerations'></a>
+## Equipment, Dental Chair and Additional Considerations in the Child's Clinic
+**Category:** Introduction and Practice | **Standard:** Short Notes Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- The equipment must be accommodated to the child, not vice versa (TPD4 Reference, p61).
+- Brush-up sinks at graduated heights; hard floor under the chairs (TPD4 p61).
+- Operatory door knobs about 5 ft from the floor (TPD4 p62).
+- One, preferably two, quiet operatories with soundproofing (TPD4 p62).
+- Contour chair: supine, body parallel to the floor, feet slightly elevated (TOP Reference, p39).
+- Four handed dentistry: the assistant's hands are constantly employed (TOP p40).
+- Fear-provoking instruments in inconspicuous positions (TPD4 p62).
+
+> [!TIP]
+> **Clinical Pearl:** Put the operatory door knob about 5 ft up: a small child cannot wander in or out (TPD4 p62).
+
+> [!NOTE]
+> **Layman's Intuition — School Furniture:**
+> A primary school has low benches and low taps. A child's clinic is built the same way: the furniture bends to the child.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Design of equipment in a pedodontic clinic; (b) Additional considerations in a clinic that treats young children; (c) Positioning the child in the dental chair; (d) Four handed dentistry.
+* **Brief Answers (2 Marks each):** (1) Height of door knobs; (2) Quiet operatory; (3) Contour chair; (4) Use of Patco doors; (5) Preparatory room.
+
+
+#### 2. Design of Equipment
+
+*(TPD4 p61)*
+
+* **Sterilization** equipment and area very accessible, for a large volume of children; large or multiple units (ultrasonic, steam or chemical).
+* Sufficient **instruments, mouth props and restraints**.
+* **Storage** in every conceivable spot: under holding benches, wall and under-counter cabinets.
+* **Brush-up sinks** at graduated heights.
+* **Hard surface floor** under operatory chairs.
+* **Foot controlled or automatic faucets.**
+* **Trash container** out of sight and reach of children.
+* A **colorful towel** to cover the restrained child.
+* A **camera** for the first examination photograph. The 3rd edition calls it "an excellent marketing activity" *(TPD p22)*.
+* **The equipment must be accommodated to the child, not vice versa.**
+
+Printed as "ultrasonic dug mat, steam or chemical mat sterilization" and "faneets"; read here as ultrasonic, steam or chemical units and faucets *(extra)*.
+
+
+#### 3. Additional Considerations: Building and Rooms
+
+*(TPD4 p62)*
+
+| Feature | Detail | Purpose |
+| :--- | :--- | :--- |
+| **Location** | Ground or first floor; elevator if above | Access |
+| **Play area** | Designated, in the reception | Young children |
+| **Walls** | Carpet or wallpaper rather than paint | Durable to small hands; reduces sound |
+| **Traffic** | **Horse-shoe pattern** | In by one door, out by another |
+| **Check-out** | Plenty of space | Parents with several children, peak hours |
+| **Conference room** | Office of the marketing coordinator or dental health educator: case presentation, home care, diet counseling; one small chair with a light | To show parents something in the mouth |
+| **Door knobs** | About **5 ft** from the floor, if codes permit | Prevents wandering |
+| **Quiet operatory** | At least one, preferably **two**, soundproof | Lengthy, complicated procedures |
+| **Glass "Patco" doors** | Built-in blinds | Visibility with soundproofing |
+| **Glass window** | Dentist's office looks on to the operatory; blinds | Supervision with privacy |
+| **Holding benches** | In the operatory | Double as storage |
+| **Preparatory** | Separate preparation space | Less preparation time; allows orientation |
+| **Chairs** | Narrow, thin backed | Dentist and assistant sit closer |
+| **Equipment size and place** | Comfortable for long periods | Dentist, auxiliary, patient |
+
+
+#### 4. Additional Considerations: Senses
+
+*(TPD4 p62)*
+
+* **Attention getters:** small ceiling television with earphones over each chair ("choke" as printed), or one wall-mounted TV; arcade-style video games **without sound**, to suit all ages.
+* **Toys:** stuffed animals and hand puppets give distraction and pleasure.
+* **Color:** bright preferred to pastel.
+* **Sound:** negative sound arouses anxiety. **Sound insulation is essential**; carpeting is very effective. The dentist's tone of voice may discourage confidence.
+* **Smell:** eugenol or formaldehyde is particularly unpleasant.
+* **Cleanliness and neatness** reflect the staff and encourage confidence.
+* **Sight:** fear-provoking instruments in inconspicuous positions.
+
+
+#### 5. Handling the Child in the Dental Chair
+
+*(TOP p39-40)*
+
+1. A **dental contour chair** is most effective for children.
+2. Child **supine**, body **parallel to the floor**, feet **slightly elevated**.
+3. The **assistant's arm** is held slightly above the child's chest: a comforting feeling of security.
+4. The assistant sits **across the chair** from the dentist.
+5. The dentist **sits** on a comfortable contoured stool.
+6. Handpieces, suction, air and water syringes on a **bracket** partly over the chair, everything within reach (the amalgamator in a portable cabinet).
+7. The assistant hands over and removes all instruments.
+
+> **Four handed dentistry:** "implies that the assistant's hands are constantly employed in the treatment of the child." *(TOP p40)*
+
+**Maintenance:** floors, walls, ceilings and surfaces must be of materials that are very easily kept clean *(TOP p39)*. **Health education room:** oral hygiene practice, with the child taking part until brushing and flossing become a habit; dietary counselling *(TOP p39)*.
+
+
+#### 6. Closing Statement
+
+> "The foundation of practicing dentistry for children is the ability to guide them through their dental experiences." *(TPD4 p62)*
+
+The dentist is also a **behavior therapist and counselor**. Visits with parents under treatment reduce fear and prepare the child.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** height of the operatory knob? About 5 ft *(TPD4 p62)*.
+* **Catch question:** sound of video games? Removed *(TPD4 p62)*.
+* **Catch question:** feet of the child in the chair? Slightly elevated *(TOP p39)*.
+
+
+#### 8. Must-Draw Diagram: Child, Dentist and Assistant
+
+Draw the **supine child** in a contour chair with the dentist on one side and the assistant across, arm above the chest, instruments out of the child's view. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Adult Clinic versus Child-Friendly Clinic (TPD4 p57-62)
+
+| Feature | Routine clinic | Child-friendly clinic |
+| --- | --- | --- |
+| Designed for | Doctor's requirements | Children's needs |
+| Walls | Tiles, office ambience | Bold colors, wallpaper or carpet |
+| Attire | Cap, apron, mask, gloves | Alternatives to the apron |
+| Traffic | One door (extra) | Horse-shoe pattern |
+| Tray | Loaded | Minimum instruments, sharp ones hidden |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Supine child in a contour chair with the dentist seated on one side and the assistant across, arm above the child's chest.
+
+
+### High-Yield Viva Voce Pearls
+- Rule for equipment? (Answer: It must be accommodated to the child, not vice versa [TPD4 p61].)
+- How are brush-up sinks placed? (Answer: At graduated heights [TPD4 p61].)
+- Where is the trash container? (Answer: Out of sight and out of reach of children [TPD4 p61].)
+- Why a colorful towel? (Answer: To cover the restrained child [TPD4 p61].)
+- Height of door knobs? (Answer: About 5 ft from the floor [TPD4 p62].)
+- How many quiet operatories? (Answer: At least one, preferably two [TPD4 p62].)
+- Use of glass doors? (Answer: Sound barrier with visibility [TPD4 p62].)
+- Best location of the clinic? (Answer: Ground or first floor, or with an elevator [TPD4 p62].)
+- Use of a preparatory? (Answer: Reduces preparation time and allows time for orientation [TPD4 p62].)
+- Why narrow, thin backed chairs? (Answer: Dentist and assistant can sit closer to the work [TPD4 p62].)
+- Position of the child in the chair? (Answer: Supine, body parallel to the floor, feet slightly elevated [TOP p39].)
+- Where is the assistant's arm? (Answer: Slightly above the child's chest [TOP p39].)
+- Define four handed dentistry. (Answer: The assistant's hands are constantly employed in the treatment of the child [TOP p40].)
+- Which smells are unpleasant? (Answer: Eugenol and formaldehyde [TPD4 p62].)
+- What does carpeting do? (Answer: Reduces sound levels very effectively [TPD4 p62].)
 
 
 ---
@@ -60858,6 +61366,7 @@ Draw a **face with labels**: ocular, orbital, nasal, auricular, midfacial, skull
 - Introduction: AAPD 1999 age-defined specialty; Wright 1975 triangle, McDonald 2004 society, Padmanabhan square; Bunon 1764, Hurlock 1763, AAP 1947, AAPD 1984; Amritsar 1950, ISPPD 1979, Vacher (TPD4 p39-46; TOP p8-12).
 - First dental visit: 3 years (old), Nowak 1997 12 months, AAPD 1986 within 6 months of first tooth, now 6 months; Lenchner 1975, Wolking 1963, Bandura 1967; sibling is the best model; knee to knee; nothing painful (TPD4 p47-52).
 - Dental home: AAPD, ongoing relationship by 12 months with referral; medical home AAP 1992; Nowak 1999; Doykos cost; ABCD Washington; 7 characteristics: accessible, family centered and five Cs (TPD4 p53-55).
+- Pedodontic clinic: 4-5 compartments, horse-shoe traffic, operatory last; bright colors (TPD4) or neutral walls (TOP); 1-2 mirrors; I messages; knob 5 ft; supine, feet up; never bribe (TPD4 p57-62; TOP p36-41).
 
 > [!TIP]
 > **Clinical Pearl:** Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.
@@ -62063,6 +62572,24 @@ Draw a **face with labels**: ocular, orbital, nasal, auricular, midfacial, skull
 | **Advantages** | Risk-based prevention, guidance, referral, tracking, comfort, own recall, emergency, special needs | TPD4 p55 |
 
 
+#### 65. Master Matrix: Pedodontic Clinic (Chapter 4)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Principle** | Place memory; children about 40% of the population | TPD4 p57 |
+| **Layout** | Play, waiting, front desk, consulting, operatory; staff area | TPD4 p57-58 |
+| **Traffic** | Horse-shoe: one door in, a second out | TPD4 p62 |
+| **Colors** | Bright and bold (TPD4); neutral walls, colorful accessories (TOP) | TPD4 p60; TOP p36 |
+| **Sound** | Mask with light instrumental music | TPD4 p60 |
+| **Attire** | Alternatives to the apron: white coat anxiety | TPD4 p59 |
+| **Parents** | No threats, no pain talk, no promises, no hurry | TPD4 p60 |
+| **Language** | Pinkham: not before 2, always after 4 | TPD4 p60 |
+| **Rewards** | At the end; never a bribe | TPD4 p61 |
+| **Door knobs** | About 5 ft; one or two quiet operatories | TPD4 p62 |
+| **Chair** | Contour; supine, feet slightly up; assistant's arm above the chest | TOP p39 |
+| **Four handed dentistry** | Assistant's hands constantly employed | TOP p40 |
+
+
 ### High-Yield Viva Voce Pearls
 - Who gave the objectives of IPC? (Answer: Eidelman, 1965 [TPD p639].)
 - Who described histological changes after pulp capping? (Answer: Glass and Zander, 1949 [TPD p642].)
@@ -62129,6 +62656,8 @@ Draw a **face with labels**: ocular, orbital, nasal, auricular, midfacial, skull
 - Position for infant examination? (Answer: Knee to knee, head on the dentist's lap [TPD4 p50].)
 - When does a dental home begin? (Answer: No later than 12 months of age [TPD4 p53].)
 - Who proposed the medical home? (Answer: American Academy of Pediatrics, 1992 [TPD4 p53].)
+- What is the horse-shoe traffic pattern? (Answer: Children enter the operatory by one door and exit by a second [TPD4 p62].)
+- Pinkham on language competence? (Answer: Not before the second birthday; all normal children after the fourth [TPD4 p60].)
 
 
 ---

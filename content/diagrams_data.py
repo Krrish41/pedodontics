@@ -7113,8 +7113,68 @@ def _svg_ch03_home_hub():
     return "".join(p)
 
 
+def _svg_ch04_plan():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="FLOOR PLAN OF A PEDODONTIC CLINIC (TPD4 p57-58, p62)")]
+    def room(x, y, w, h, c, t, sub=()):
+        o = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{c}" fill-opacity="0.16" stroke="{c}" stroke-width="2.5"/><text x="{x + w / 2}" y="{y + 28}" fill="{c}" font-size="15" font-weight="700" text-anchor="middle">{t}</text>'
+        return o + _lines(x + w / 2, y + 50, sub, 12.5, 18, "#e2e8f0", "middle")
+    p.append(room(100, 54, 290, 176, "#f472b6", "1. PLAY AREA", ["Fish tank, slide,", "free space"]))
+    p.append(room(390, 54, 350, 176, "#38bdf8", "2. WAITING AREA", ["Books and games for", "elder children, parents"]))
+    p.append('<rect x="670" y="54" width="70" height="56" fill="#020617" stroke="#94a3b8"/><text x="705" y="78" fill="#cbd5e1" font-size="11" text-anchor="middle">Rest</text><text x="705" y="93" fill="#cbd5e1" font-size="11" text-anchor="middle">room</text>')
+    p.append('<rect x="300" y="172" width="200" height="58" fill="#7c2d12" stroke="#fb923c" stroke-width="2.5"/><text x="400" y="206" fill="#fed7aa" font-size="15" font-weight="700" text-anchor="middle">FRONT DESK</text>')
+    p.append(room(550, 230, 190, 212, "#cbd5e1", "3. CONSULTING", ["Meet, history,", "talk to parents"]))
+    p.append(room(230, 230, 320, 212, "#fbbf24", "4. OPERATORY", ["Isolated; shown last"]))
+    p.append(room(100, 230, 130, 212, "#a78bfa", "STAFF AREA", ["Sterilization", "Storage", "Mini lab"]))
+    p.append('<rect x="350" y="318" width="76" height="92" rx="14" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/><circle cx="388" cy="336" r="13" fill="#fda4af"/><text x="388" y="384" fill="#e2e8f0" font-size="12" text-anchor="middle">Chair</text>')
+    p.append(_arrow(40, 142, 112, 142, "#34d399") + '<text x="56" y="130" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">ENTRY</text>')
+    p.append(_arrow(350, 142, 430, 142, "#34d399"))
+    p.append(_arrow(645, 180, 645, 236, "#34d399"))
+    p.append(_arrow(610, 372, 500, 372, "#34d399"))
+    p.append(_arrow(262, 300, 262, 214, "#f43f5e") + '<text x="262" y="204" fill="#f43f5e" font-size="14" font-weight="700" text-anchor="middle">EXIT</text>')
+    p.append('<text x="410" y="474" fill="#94a3b8" font-size="13" text-anchor="middle">Horse-shoe traffic: in by one door, out by a second. The front desk adjoins the play area.</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch04_likes():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="WHAT CHILDREN LIKE AND DISLIKE (TPD4 p58; TOP p41)")]
+    p.append('<text x="298" y="70" fill="#34d399" font-size="15" font-weight="700" text-anchor="middle">LIKE</text><text x="636" y="70" fill="#f43f5e" font-size="15" font-weight="700" text-anchor="middle">DISLIKE</text>')
+    rows = [("SIGHT", ["Bright colors, cartoons", "Tray with 1-2 mirrors"], ["Gray, brown, bright light", "Loaded tray, needle"]),
+            ("SOUND", ["Light music", "Own name, praise"], ["Air-rotor, compressor", "Scolding, comparison"]),
+            ("SMELL, TASTE", ["Flavored materials", "Clean hands and breath"], ["Eugenol, spirit", "Bitter anesthetic"]),
+            ("TOUCH, SPACE", ["Open space, a pat or clap", "Chair up and down"], ["Restricted seat, too close", "Chair moving backward"]),
+            ("WORDS", ["Honest, simple words", "I like children who ..."], ["Pain, blood, drill", "Being cheated"])]
+    for i, (s, a, b) in enumerate(rows):
+        y = 84 + i * 78
+        p.append(f'<rect x="20" y="{y}" width="110" height="68" rx="8" fill="#4c0519" stroke="#f43f5e"/><text x="75" y="{y + 39}" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">{s}</text>')
+        p.append(_box(140, y, 320, 68, "#34d399", [(a[0], "#e2e8f0", False), (a[1], "#e2e8f0", False)], 14))
+        p.append(_box(476, y, 324, 68, "#f43f5e", [(b[0], "#e2e8f0", False), (b[1], "#e2e8f0", False)], 14))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch04_chair():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CHILD IN THE CONTOUR CHAIR: FOUR HANDED DENTISTRY (TOP p39-40)")]
+    p.append('<g fill="none" stroke="#64748b" stroke-width="3"><path d="M60 392 H540"/></g>')
+    p.append('<path d="M110 286 Q150 266 190 280 L380 280 Q420 278 462 250 L478 262 Q440 300 392 304 L130 306 Z" fill="#334155" stroke="#94a3b8" stroke-width="2"/><rect x="270" y="304" width="34" height="80" fill="#334155"/><rect x="236" y="380" width="102" height="12" rx="4" fill="#475569"/>')
+    p.append('<g fill="#be123c" stroke="#fb7185" stroke-width="2"><circle cx="148" cy="250" r="24"/><rect x="172" y="242" width="124" height="36" rx="17"/><path d="M292 260 L392 260 L456 234" fill="none" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></g>')
+    p.append('<g fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"><circle cx="120" cy="136" r="22"/><path d="M100 160 Q120 152 142 160 L150 222 H92 Z"/></g><path d="M140 176 L166 226" stroke="#38bdf8" stroke-width="9" stroke-linecap="round"/><text x="120" y="102" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">Dentist, seated</text>')
+    p.append('<g fill="#3b2a12" stroke="#fbbf24" stroke-width="2"><circle cx="304" cy="136" r="22"/><path d="M284 160 Q304 152 326 160 L332 222 H278 Z"/></g><path d="M288 176 L222 226" stroke="#fbbf24" stroke-width="9" stroke-linecap="round"/><text x="320" y="102" fill="#fbbf24" font-size="14" font-weight="700" text-anchor="middle">Assistant, across the chair</text>')
+    p.append('<path d="M228 224 L228 190 L420 172" fill="none" stroke="#94a3b8" stroke-dasharray="4 3"/><text x="426" y="170" fill="#e2e8f0" font-size="12.5">Arm just above</text><text x="426" y="187" fill="#e2e8f0" font-size="12.5">the chest: security</text>')
+    p.append('<text x="486" y="236" fill="#e2e8f0" font-size="12.5">Feet slightly up</text><text x="300" y="424" fill="#94a3b8" font-size="13" text-anchor="middle">Child supine, body parallel to the floor</text><text x="300" y="446" fill="#94a3b8" font-size="12" text-anchor="middle">Seen from the side; dentist and assistant face each other</text>')
+    p.append(_panel(596, 48, 204, 404, "CLINIC NUMBERS", "#34d399"))
+    p.append(_lines(612, 100, ["Door knob: about 5 ft", "Quiet rooms: 1, better 2", "Sinks: graduated height", "Floor: hard under chair", "Location: ground, first", "Faucets: foot or auto", "", "Keep out of sight:", "syringe, bur block,", "forceps, trash", "", "Fit the equipment", "to the child."], 13, 25))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "intro_ch04_clinic_design" in ch_id:
+        return _svg_ch04_plan()
+    if "intro_ch04_child_likes_parents" in ch_id:
+        return _svg_ch04_likes()
+    if "intro_ch04_equipment_considerations" in ch_id:
+        return _svg_ch04_chair()
     if "intro_ch03_dental_home_concept" in ch_id:
         return _svg_ch03_home()
     if "intro_ch03_dental_home_advantages" in ch_id:
@@ -7787,6 +7847,18 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "intro_ch04_clinic_design": {
+        "title": "A Theme Park Queue",
+        "analogy": "A good theme park keeps you busy in the queue and leads you in by one gate and out by another, so nobody waiting sees a crying face. The horse-shoe plan does the same (the last point is extra)."
+    },
+    "intro_ch04_child_likes_parents": {
+        "title": "Visiting a Child's Room",
+        "analogy": "You kneel down, ask about the toys and do not rearrange the room. In the clinic, eye level, interest and patience work the same way."
+    },
+    "intro_ch04_equipment_considerations": {
+        "title": "School Furniture",
+        "analogy": "A primary school has low benches and low taps. A child's clinic is built the same way: the furniture bends to the child."
+    },
     "intro_ch03_dental_home_concept": {
         "title": "The Family Tailor",
         "analogy": "A family tailor knows your measurements, keeps your records and is open when a button falls off before a wedding. A shop you visit once knows none of this."
@@ -9126,6 +9198,21 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "intro_ch04_clinic_design": [
+        {"q": "Compartments of a pedodontic clinic?", "a": "Four to five: play, waiting, front desk, consulting, operatory, with staff area (TPD4 p57-58)."},
+        {"q": "Horse-shoe pattern?", "a": "In by one door and out by a second (TPD4 p62)."},
+        {"q": "Best distraction?", "a": "Audio-visual (TPD4 p62)."}
+    ],
+    "intro_ch04_child_likes_parents": [
+        {"q": "Example of an 'I' message?", "a": "I like children who listen to me carefully (TPD4 p58)."},
+        {"q": "Language competence, Pinkham?", "a": "None before 2 years; all normal children after 4 (TPD4 p60)."},
+        {"q": "Parent's answer about pain?", "a": "Say you do not know (TPD4 p60)."}
+    ],
+    "intro_ch04_equipment_considerations": [
+        {"q": "Door knob height?", "a": "About 5 ft (TPD4 p62)."},
+        {"q": "Child's position in the chair?", "a": "Supine, parallel to the floor, feet slightly elevated (TOP p39)."},
+        {"q": "Four handed dentistry?", "a": "Assistant's hands constantly employed in treatment (TOP p40)."}
+    ],
     "intro_ch03_dental_home_concept": [
         {"q": "Dental home begins by?", "a": "No later than 12 months of age (TPD4 p53)."},
         {"q": "Medical home: body and year?", "a": "American Academy of Pediatrics, 1992 (TPD4 p53)."},

@@ -2,6 +2,16 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "intro_ch04_clinic_design": {
+        "title": "Compartments of the Pedodontic Clinic (TPD4 p58)",
+        "types": [
+            {"name": "Play area", "badge": "Entry", "hemodynamics": "Free space, fish tank, slide", "summary": "Relieves anxiety."},
+            {"name": "Waiting area", "badge": "Second", "hemodynamics": "Books, smarter games", "summary": "Elder children and parents."},
+            {"name": "Front desk", "badge": "Center", "hemodynamics": "Adjoins the play area", "summary": "Calls each child by name."},
+            {"name": "Consulting room", "badge": "Third", "hemodynamics": "Casual first meeting", "summary": "History and talk with parents."},
+            {"name": "Operatory", "badge": "Last", "hemodynamics": "Well isolated", "summary": "Exit by a second door."}
+        ]
+    },
     "intro_ch03_dental_home_concept": {
         "title": "Seven Characteristics of a Dental Home (TPD4 p54)",
         "types": [
@@ -2931,6 +2941,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch04_plan",
+        "title": "Two Doors, One Path",
+        "clue": "A plan where children enter through a play area and leave the operatory through a different door.",
+        "diagnosis": "Horse-shoe traffic pattern",
+        "viva_pearl": "Entry by one door, exit by a second (TPD4 p62)."
+    },
+    {
+        "id": "spot_ch04_tray",
+        "title": "Almost Empty Tray",
+        "clue": "At the first examination the tray holds only two mouth mirrors.",
+        "diagnosis": "Child-friendly instrument tray",
+        "viva_pearl": "Loaded trays with needles and burs are disliked (TPD4 p58)."
+    },
+    {
         "id": "spot_ch03_home",
         "title": "The White House in a Circle",
         "clue": "A round AAPD sign shows a white house outline and two words.",
@@ -4298,6 +4322,16 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch04_colors",
+        "title": "Clinic Colors: TPD4 versus TOP",
+        "table": [
+            ["Feature", "A: TPD4 p60", "B: TOP p36"],
+            ["Walls", "Bold, bright", "Neutral: beige, light green or blue"],
+            ["Reason", "Children imagine and accept them", "Tranquil feeling"],
+            ["Decor", "Avoid gray, brown, wooden", "Colorful accessories, circus, nursery rhymes"]
+        ]
+    },
     {
         "id": "comp_ch03_homes",
         "title": "Medical Home versus Dental Home (TPD4 p53)",
