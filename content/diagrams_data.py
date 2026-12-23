@@ -6627,8 +6627,166 @@ def _svg_ch70_hiv():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch71_palate():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="DEVELOPMENT OF THE PALATE, FRONTAL SECTIONS (TPD p852; TOP p581)")]
+    for i, (t, c, rows) in enumerate((("7TH WEEK", "#f43f5e", ["shelves vertical,", "tongue fills the cavity"]), ("8TH WEEK", "#fbbf24", ["tongue drops,", "shelves horizontal"]), ("12TH WEEK", "#34d399", ["shelves and septum", "fused"]))):
+        x = 20 + i * 264
+        cx = x + 126
+        p.append(_panel(x, 48, 252, 318, t, c))
+        p.append(f'<path d="M{cx - 104} 100 Q{cx} 72 {cx + 104} 100 V270 Q{cx} 312 {cx - 104} 270 Z" fill="#fda4af" stroke="#9f1239" stroke-width="2"/><path d="M{cx - 70} 116 Q{cx} 96 {cx + 70} 116 V250 Q{cx} 280 {cx - 70} 250 Z" fill="#0b1329"/>')
+        sep = (150, 172, 204)[i]
+        p.append(f'<path d="M{cx - 7} 104 H{cx + 7} V{sep} H{cx - 7} Z" fill="#fda4af"/>')
+        if i == 0:
+            p.append(f'<path d="M{cx - 72} 168 Q{cx - 44} 172 {cx - 42} 236 Q{cx - 54} 246 {cx - 60} 232 L{cx - 72} 204 Z M{cx + 72} 168 Q{cx + 44} 172 {cx + 42} 236 Q{cx + 54} 246 {cx + 60} 232 L{cx + 72} 204 Z" fill="#fbbf24"/><path d="M{cx - 34} 262 V188 Q{cx} 142 {cx + 34} 188 V262 Q{cx} 272 {cx - 34} 262 Z" fill="#e11d48"/>')
+        elif i == 1:
+            p.append(f'<path d="M{cx - 72} 178 L{cx - 12} 182 Q{cx - 6} 190 {cx - 12} 198 L{cx - 72} 206 Z M{cx + 72} 178 L{cx + 12} 182 Q{cx + 6} 190 {cx + 12} 198 L{cx + 72} 206 Z" fill="#fbbf24"/><path d="M{cx - 54} 260 Q{cx - 46} 216 {cx} 214 Q{cx + 46} 216 {cx + 54} 260 Q{cx} 274 {cx - 54} 260 Z" fill="#e11d48"/>')
+        else:
+            p.append(f'<path d="M{cx - 72} 178 L{cx} 184 L{cx + 72} 178 V206 L{cx} 202 L{cx - 72} 206 Z" fill="#fbbf24"/><path d="M{cx - 54} 260 Q{cx - 46} 218 {cx} 216 Q{cx + 46} 218 {cx + 54} 260 Q{cx} 274 {cx - 54} 260 Z" fill="#e11d48"/>')
+        p.append(_lines(cx, 248, ["tongue"], 15, 18, "#ffffff", "middle") + _lines(cx, 328, rows, 15.5, 21, "#e2e8f0", "middle"))
+    p.append(_lines(410, 394, ["Yellow: palatal shelves of the maxillary process. Center: nasal septum.", "Fusion runs from the incisive foramen to the uvula, one week later in girls."], 15.5, 24, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch71_theories():
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="TWO THEORIES OF CLEFT LIP (TPD p850-851; TOP p581-582)")]
+    p.append(_panel(20, 48, 384, 234, "DURSY-HIS: PROCESSES DO NOT FUSE", "#f43f5e"))
+    p.append('<path d="M40 110 Q130 92 182 128 Q196 164 182 200 Q130 222 40 206 Z" fill="#fda4af" stroke="#9f1239" stroke-width="2.5"/><path d="M384 110 Q294 92 242 128 Q228 164 242 200 Q294 222 384 206 Z" fill="#fbbf24" stroke="#92400e" stroke-width="2.5"/>')
+    p.append(_lines(112, 156, ["median nasal", "process"], 16, 20, "#4c0519", "middle") + _lines(312, 156, ["maxillary", "process"], 16, 20, "#451a03", "middle") + _lines(212, 170, ["gap"], 15.5, 18, "#ffffff", "middle") + _lines(212, 252, ["the two never meet"], 16, 20, "#e2e8f0", "middle"))
+    p.append(_panel(416, 48, 384, 234, "VEAU: NO MESODERM BETWEEN LAYERS", "#38bdf8"))
+    p.append('<rect x="436" y="112" width="344" height="92" rx="10" fill="#e2e8f0"/><rect x="436" y="124" width="122" height="68" fill="#f97316"/><rect x="658" y="124" width="122" height="68" fill="#f97316"/><rect x="558" y="124" width="100" height="68" fill="#0b1329"/><path d="M598 106 l10 24 l-8 12 M620 210 l-10 -22 l8 -12" stroke="#f43f5e" stroke-width="4" fill="none"/>')
+    p.append(_lines(497, 163, ["mesoderm"], 16, 20, "#431407", "middle") + _lines(719, 163, ["mesoderm"], 16, 20, "#431407", "middle") + _lines(608, 163, ["empty"], 15.5, 18, "#fecdd3", "middle") + _lines(608, 232, ["unsupported epithelial membrane", "breaks down"], 16, 21, "#e2e8f0", "middle"))
+    p.append(_lines(30, 316, ["Type of cleft (TOP p582)"], 16, 20, "#fda4af"))
+    for x, w, t, c in ((30, 190, "lip 25%", "#f43f5e"), (220, 380, "lip and palate 50%", "#a78bfa"), (600, 190, "palate 25%", "#38bdf8")):
+        p.append(f'<rect x="{x}" y="328" width="{w}" height="36" fill="{c}" fill-opacity=".45" stroke="{c}" stroke-width="1.5"/>' + _lines(x + w / 2, 352, [t], 16, 20, "#ffffff", "middle"))
+    p.append(_lines(410, 392, ["Lip: boys. Palate alone: girls. Unilateral and left side are commoner.", "Causes: heredity, rubella, thalidomide, low folic acid and vitamin A", "One affected child: next child 2 to 5% (TPD p867)"], 15.5, 23, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch71_classes():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="VEAU'S GROUPS AND THE STRIPED Y (TPD p854-855; TOP p583, p586)")]
+    p.append(_panel(20, 48, 470, 406, "VEAU, 1931 (DARK = CLEFT)", "#f43f5e"))
+    for i, (n, t) in enumerate((("I", "soft palate"), ("II", "hard and soft"), ("III", "one side, complete"), ("IV", "both sides, complete"))):
+        cx, y = 142 + (i % 2) * 226, 84 + (i // 2) * 186
+        p.append(f'<path d="M{cx - 52} {y + 142} V{y + 58} Q{cx - 48} {y + 4} {cx} {y + 4} Q{cx + 48} {y + 4} {cx + 52} {y + 58} V{y + 142} Q{cx} {y + 154} {cx - 52} {y + 142} Z" fill="#fda4af" stroke="#ffffff" stroke-width="5"/><path d="M{cx - 50} {y + 98} H{cx + 50}" stroke="#9f1239" stroke-width="1.5" stroke-dasharray="4,3"/>')
+        if i == 0: d = f'M{cx} {y + 98} L{cx + 9} {y + 147} H{cx - 9} Z'
+        elif i == 1: d = f'M{cx} {y + 40} L{cx + 10} {y + 147} H{cx - 10} Z'
+        elif i == 2: d = f'M{cx + 24} {y} L{cx + 36} {y + 6} L{cx + 6} {y + 44} L{cx + 10} {y + 147} H{cx - 10} L{cx - 4} {y + 40} Z'
+        else: d = f'M{cx + 24} {y} L{cx + 36} {y + 6} L{cx + 6} {y + 44} L{cx + 10} {y + 147} H{cx - 10} L{cx - 6} {y + 44} L{cx - 36} {y + 6} L{cx - 24} {y} L{cx} {y + 34} Z'
+        p.append(f'<path d="{d}" fill="#0b1329"/><circle cx="{cx}" cy="{y + 40}" r="4" fill="#fbbf24"/>')
+        p.append(_lines(cx - 92, y + 74, [n], 22, 24, "#fde68a", "middle") + _lines(cx, y + 174, [t], 15.5, 18, "#ffffff", "middle"))
+    p.append(_panel(506, 48, 294, 406, "KERNAHAN'S STRIPED Y", "#38bdf8"))
+    p.append('<path d="M560 116 V176 Q562 240 628 244 V316 H668 V244 Q734 240 736 176 V116 H700 V176 Q698 206 648 208 Q598 206 596 176 V116 Z" fill="#fcd5b5" stroke="#78350f" stroke-width="2.5"/><path d="M560 160 H596 M700 160 H736 M572 214 L606 192 M724 214 L690 192 M628 268 H668 M628 292 H668 M648 208 V244" stroke="#78350f" stroke-width="2.5"/><circle cx="648" cy="244" r="6" fill="#7f1d1d"/><path d="M562 112 L578 96 L594 112 Z M702 112 L718 96 L734 112 Z" fill="#fbbf24"/>')
+    for x, y, t in ((578, 144, "1"), (578, 186, "2"), (612, 226, "3"), (718, 144, "4"), (718, 186, "5"), (684, 226, "6"), (648, 263, "7"), (648, 286, "8"), (648, 310, "9")):
+        p.append(_lines(x, y, [t], 16, 18, "#431407", "middle"))
+    p.append(_lines(540, 144, ["R"], 16, 18, "#ffffff", "middle") + _lines(756, 144, ["L"], 16, 18, "#ffffff", "middle") + _lines(690, 268, ["incisive", "foramen"], 15, 18, "#fecdd3"))
+    p.append(_lines(653, 342, ["1, 4 lip; 2, 5 alveolus", "3, 6 palate before the foramen", "7, 8 hard palate; 9 soft palate", "Millard adds the nasal floor", "(yellow): 11 areas in all"], 15.5, 23, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch71_features():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="LEFT UNILATERAL CLEFT: FACE AND ARCH (TPD p857; TOP p587-588)")]
+    p.append(_panel(20, 48, 384, 330, "FACE", "#f43f5e"))
+    p.append('<path d="M96 96 Q212 70 328 96 V270 Q300 350 212 356 Q124 350 96 270 Z" fill="#fcd5b5" stroke="#b45309" stroke-width="2"/><ellipse cx="156" cy="140" rx="20" ry="10" fill="#ffffff" stroke="#78350f" stroke-width="2"/><ellipse cx="268" cy="140" rx="20" ry="10" fill="#ffffff" stroke="#78350f" stroke-width="2"/><circle cx="156" cy="140" r="7" fill="#78350f"/><circle cx="268" cy="140" r="7" fill="#78350f"/>')
+    p.append('<path d="M206 140 Q196 180 172 208 Q166 226 182 228 Q196 232 204 224 M212 224 Q236 238 262 232 Q274 224 258 208 Q232 188 218 140" fill="none" stroke="#b45309" stroke-width="3.5"/><path d="M182 222 q8 -8 16 0 Z" fill="#451a03"/><path d="M222 228 q18 -10 36 -2 q-14 10 -36 2 Z" fill="#451a03"/>')
+    p.append('<path d="M150 284 Q176 262 206 268 L220 246 L226 272 L222 284 Z" fill="#e11d48"/><path d="M274 284 Q262 266 246 262 L238 238 L234 274 L240 284 Z" fill="#e11d48"/><path d="M222 236 L238 232 L236 286 H226 Z" fill="#451a03"/><path d="M150 286 Q212 326 274 286 Q212 296 150 286 Z" fill="#fb7185"/>')
+    p.append('<path d="M84 204 L170 212 M344 200 L268 218 M350 262 L240 262" stroke="#e2e8f0" stroke-width="1.6" stroke-dasharray="4,3"/>')
+    p.append(_lines(28, 186, ["tip to", "normal", "side"], 15, 18, "#e2e8f0") + _lines(396, 178, ["ala", "flared"], 15, 18, "#e2e8f0", "end") + _lines(396, 268, ["cleft"], 15, 18, "#e2e8f0", "end"))
+    p.append(_panel(416, 48, 384, 330, "UPPER ARCH", "#38bdf8"))
+    p.append('<path d="M510 344 V218 Q520 98 608 94 Q696 98 706 218 V344 Z" fill="#fda4af"/><path d="M640 92 L662 104 L616 170 L624 344 H594 L600 166 Z" fill="#0b1329"/>')
+    p.append("".join(f'<rect x="{x - w / 2}" y="{y - h / 2}" width="{w}" height="{h}" rx="6" fill="{c}" stroke="#64748b" stroke-width="1.5" transform="rotate({r} {x} {y})"/>' for x, y, w, h, r, c in ((574, 108, 28, 17, -20, "#ffffff"), (608, 98, 28, 17, 38, "#fde68a"), (546, 130, 22, 17, -42, "#ffffff"), (526, 160, 20, 20, 0, "#ffffff"), (514, 194, 23, 24, 0, "#ffffff"), (510, 228, 24, 26, 0, "#ffffff"), (508, 268, 28, 34, 0, "#ffffff"), (686, 160, 20, 20, 0, "#ffffff"), (692, 194, 23, 24, 0, "#ffffff"), (690, 228, 24, 26, 0, "#ffffff"), (688, 268, 28, 34, 0, "#ffffff"))) + '<path d="M636 140 l9 -14 l9 14 l-3 11 h-12 Z" fill="#fb923c" stroke="#7c2d12" stroke-width="1.5"/><rect x="664" y="110" width="22" height="18" rx="5" fill="none" stroke="#fecdd3" stroke-width="2" stroke-dasharray="4,3" transform="rotate(42 675 119)"/>')
+    p.append('<path d="M694 112 L716 106 M652 144 L722 160 M488 96 L590 92" stroke="#e2e8f0" stroke-width="1.6" stroke-dasharray="4,3"/>')
+    p.append(_lines(720, 98, ["lateral", "missing"], 15, 18, "#fecdd3") + _lines(724, 164, ["extra", "tooth"], 15, 18, "#fdba74") + _lines(430, 96, ["rotated", "central"], 15, 18, "#fde68a") + _lines(712, 270, ["cross-", "bite side"], 15, 18, "#e2e8f0"))
+    p.append(_box(20, 392, 780, 62, "#34d399", [("EAR: otitis media in the 1st month.  SPEECH: p, b, t, d, k, g and nasal twang", "#ffffff", True), ("Unrepaired face grows normally; a tight repaired lip holds back the midface", "#e2e8f0", False)], 16))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch71_team():
+    import math
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="THE CLEFT PALATE TEAM (TPD p858-859; TOP p589)")]
+    rows = (("PLASTIC SURGEON", "heads team, lip, palate", "#f43f5e"), ("PEDODONTIST", "orthopedics, oral health", "#34d399"), ("ORTHODONTIST", "alignment, records", "#38bdf8"), ("ORAL SURGEON", "bone graft, jaws", "#fbbf24"), ("SPEECH THERAPIST", "closure of palate, sounds", "#a78bfa"), ("ENT, AUDIOLOGIST", "glue ear, hearing", "#fb923c"), ("PEDIATRICIAN", "health, milestones", "#34d399"), ("GENETIC COUNSELOR", "syndrome, recurrence", "#38bdf8"))
+    spots = ((410, 84), (672, 130), (690, 250), (672, 370), (410, 416), (148, 370), (130, 250), (148, 130))
+    p.append("".join(f'<path d="M410 250 L{x} {y}" stroke="{r[2]}" stroke-width="2.5"/>' for (x, y), r in zip(spots, rows)))
+    p.append('<circle cx="410" cy="250" r="94" fill="#13223e" stroke="#ffffff" stroke-width="2.5"/><circle cx="410" cy="216" r="26" fill="#fcd5b5"/><path d="M388 208 Q410 178 432 208 Q410 198 388 208 Z" fill="#78350f"/><circle cx="401" cy="216" r="2.6" fill="#0b1329"/><circle cx="419" cy="216" r="2.6" fill="#0b1329"/><path d="M402 229 L412 225 L414 232 L418 229" stroke="#e11d48" stroke-width="3" fill="none"/>')
+    p.append(_lines(410, 268, ["CHILD AND", "PARENTS"], 16.5, 21, "#ffffff", "middle") + _lines(410, 316, ["consent"], 15, 18, "#fde68a", "middle"))
+    for (x, y), (a, b, c) in zip(spots, rows):
+        p.append(_box(x - 116, y - 32, 232, 64, c, [(a, "#ffffff", True), (b, "#e2e8f0", False)], 16))
+    p.append(_lines(410, 478, ["Also: coordinator, prosthodontist, psychologist, social worker, nurse. First visit in days or weeks."], 15.5, 20, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch71_feeding():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="WHY SUCTION FAILS, AND THREE FEEDERS (TPD p859-861; TOP p590)")]
+    for x, t, c, cleft in ((20, "NORMAL PALATE: SEALED", "#34d399", 0), (230, "CLEFT PALATE: LEAK", "#f43f5e", 1)):
+        p.append(_panel(x, 48, 200, 236, t, c))
+        p.append(f'<path d="M{x + 52} 92 Q{x + 150} 70 {x + 184} 130 Q{x + 192} 214 {x + 142} 250 L{x + 74} 248 Q{x + 50} 236 {x + 54} 214 L{x + 40} 196 L{x + 46} 176 L{x + 32} 160 L{x + 48} 128 Z" fill="#fcd5b5" stroke="#b45309" stroke-width="2"/><path d="M{x + 40} 158 Q{x + 96} 128 {x + 144} 150 L{x + 142} 168 H{x + 44} Z" fill="#0b1329"/><path d="M{x + 42} 184 H{x + 136} L{x + 144} 214 Q{x + 92} 220 {x + 48} 196 Z" fill="#0b1329"/><path d="M{x + 56} 206 Q{x + 92} 182 {x + 134} 204 Q{x + 138} 226 {x + 100} 226 Q{x + 66} 224 {x + 56} 206 Z" fill="#e11d48"/>')
+        p.append(f'<path d="M{x + 44} 176 H{x + (142 if not cleft else 74)}" stroke="#fda4af" stroke-width="13"/>' + (f'<path d="M{x + 126} 176 H{x + 142}" stroke="#fda4af" stroke-width="13"/><path d="M{x + 74} 169 H{x + 126} V184 H{x + 74} Z" fill="#0b1329"/>' + _arrow(x + 100, 200, x + 100, 150, "#38bdf8") if cleft else ""))
+        p.append(_lines(x + 100, 272, ["milk is drawn in" if not cleft else "air leaks to the nose"], 15.5, 18, "#ffffff", "middle"))
+    p.append(_panel(446, 48, 354, 236, "THREE FEEDERS", "#38bdf8"))
+    for cx, k in ((506, 0), (622, 1), (738, 2)):
+        nip = (f'<path d="M{cx - 9} 116 Q{cx - 9} 90 {cx} 88 Q{cx + 9} 90 {cx + 9} 116 Z" fill="#fbbf24"/>', f'<path d="M{cx - 15} 124 V96 Q{cx - 13} 78 {cx} 78 Q{cx + 13} 78 {cx + 15} 96 V124 Z" fill="#fbbf24"/><path d="M{cx - 16} 120 H{cx + 16}" stroke="#f43f5e" stroke-width="5"/>', f'<path d="M{cx - 14} 120 Q{cx - 12} 88 {cx} 88 Q{cx + 12} 88 {cx + 14} 120 Z" fill="#fbbf24"/><path d="M{cx - 11} 114 Q{cx - 10} 94 {cx - 2} 92" stroke="#ffffff" stroke-width="3" fill="none"/><path d="M{cx - 16} 118 H{cx + 16}" stroke="#f43f5e" stroke-width="5"/>')[k]
+        body = f'M{cx - 22} 124 H{cx + 22} V202 H{cx - 22} Z' if k else f'M{cx - 22} 124 H{cx + 22} Q{cx + 8} 162 {cx + 22} 202 H{cx - 22} Q{cx - 8} 162 {cx - 22} 124 Z'
+        p.append(f'<path d="{body}" fill="#e0f2fe" stroke="#38bdf8" stroke-width="2.5"/><path d="M{cx - 18} 172 H{cx + 18} V198 H{cx - 18} Z" fill="#ffffff"/>' + nip)
+    p.append(_arrow(474, 162, 496, 162, "#f43f5e") + _arrow(538, 162, 516, 162, "#f43f5e"))
+    p.append(_lines(506, 228, ["Mead-", "Johnson", "squeeze"], 15, 19, "#e2e8f0", "middle") + _lines(622, 228, ["Haberman", "valve (red),", "big nipple"], 15, 19, "#e2e8f0", "middle") + _lines(738, 228, ["Pigeon", "valve,", "thin side"], 15, 19, "#e2e8f0", "middle"))
+    for x, a, b, c in ((20, "UPRIGHT", ["head up 45 degrees", "milk stays out of nose"], "#34d399"), (217, "BURP OFTEN", ["much air is", "swallowed"], "#fbbf24"), (414, "30 MINUTES", ["at most, for", "2 to 3 ounces"], "#f43f5e"), (611, "CLEAN AFTER", ["2-3 teaspoons of", "sterile water"], "#a78bfa")):
+        p.append(_box(x, 300, 189, 96, c, [(a, "#ffffff", True)] + [(r, "#e2e8f0", False) for r in b], 15.5))
+    p.append(_lines(410, 424, ["Cleft lip only: the breast is possible. Cleft palate: expressed milk.", "TPD prefers a bottle; TOP prefers a spoon."], 15.5, 23, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch71_surgery():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LIP REPAIRS AND THE TIME LINE (TPD p861-863; TOP p591-596)")]
+    for x, t, c, k in ((20, "MILLARD: ROTATE AND ADVANCE", "#f43f5e", 0), (416, "TENNISON-RANDALL: TRIANGLE", "#38bdf8", 1)):
+        p.append(_panel(x, 48, 384, 240, t, c))
+        p.append(f'<rect x="{x + 40}" y="86" width="304" height="134" rx="10" fill="#fcd5b5"/><path d="M{x + 116} 100 q14 -16 30 0 M{x + 206} 102 q26 -20 48 2" fill="none" stroke="#451a03" stroke-width="5"/><path d="M{x + 40} 190 Q{x + 110} 176 {x + 158} 194 L{x + 178} 160 L{x + 184} 200 Q{x + 110} 232 {x + 40} 216 Z" fill="#e11d48"/><path d="M{x + 344} 190 Q{x + 270} 178 {x + 232} 192 L{x + 214} 158 L{x + 208} 200 Q{x + 270} 230 {x + 344} 216 Z" fill="#e11d48"/><path d="M{x + 180} 98 L{x + 208} 98 L{x + 212} 206 L{x + 182} 206 Z" fill="#0b1329"/>')
+        if not k:
+            p.append(f'<path d="M{x + 178} 164 Q{x + 168} 116 {x + 132} 112" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-dasharray="6,4"/><path d="M{x + 214} 160 L{x + 216} 112 H{x + 276}" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-dasharray="6,4"/>')
+            p.append(_lines(x + 126, 152, ["a"], 20, 20, "#1e3a8a", "middle") + _lines(x + 252, 150, ["b"], 20, 20, "#1e3a8a", "middle") + _lines(x + 168, 112, ["c"], 20, 20, "#1e3a8a", "middle"))
+            p.append(_lines(x + 192, 246, ["a rotation, b advancement, c columella", "little tissue lost, can be modified"], 15.5, 22, "#e2e8f0", "middle"))
+        else:
+            p.append(f'<path d="M{x + 178} 164 L{x + 140} 146 L{x + 178} 134" fill="#93c5fd" stroke="#1d4ed8" stroke-width="3"/><path d="M{x + 214} 160 L{x + 254} 146 L{x + 212} 130 Z" fill="#93c5fd" stroke="#1d4ed8" stroke-width="3"/>')
+            p.append(_lines(x + 104, 152, ["defect"], 15.5, 18, "#1e3a8a", "middle") + _lines(x + 288, 152, ["flap"], 15.5, 18, "#1e3a8a", "middle"))
+            p.append(_lines(x + 192, 246, ["exact measurement, no change after", "the cut, more prominent scar"], 15.5, 22, "#e2e8f0", "middle"))
+    p.append('<path d="M40 340 H780" stroke="#94a3b8" stroke-width="4"/>')
+    for x, a, b, c in ((110, "3-9 MONTHS", ["lip repair"], "#f43f5e"), (270, "10-18 MONTHS", ["palate repair"], "#fbbf24"), (430, "7-9 YEARS", ["expand, retain"], "#34d399"), (580, "BEFORE CANINE", ["bone graft"], "#38bdf8"), (724, "PERMANENT", ["braces, jaws"], "#a78bfa")):
+        p.append(f'<circle cx="{x}" cy="340" r="10" fill="{c}" stroke="#ffffff" stroke-width="2"/>' + _lines(x, 322, [a], 15, 18, "#ffffff", "middle") + _lines(x, 370, b, 15.5, 18, "#e2e8f0", "middle"))
+    p.append(_box(20, 390, 384, 84, "#34d399", [("RULE OF TEN", "#ffffff", True), ("10 weeks, 10 pounds, 10 gm% Hb", "#e2e8f0", False), ("TOP adds: WBC below 10,000", "#e2e8f0", False)], 16))
+    p.append(_box(416, 390, 384, 84, "#fbbf24", [("PALATE: THE BARGAIN", "#ffffff", True), ("early: good speech, poor midface growth", "#e2e8f0", False), ("late or two stage: better growth, poor speech", "#e2e8f0", False)], 16))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch71_lifeline():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="LIFE LINE OF THE CLEFT CHILD (TPD p864-866; TOP p588-590)")]
+    p.append('<path d="M30 234 H790" stroke="#94a3b8" stroke-width="5"/>')
+    cols = (("BIRTH", "#f43f5e", ["team visit", "genetics"], ["feeding plan", "orthopedics*"]), ("3-5 MONTHS", "#fb923c", ["LIP REPAIR", "ears, glue ear"], ["teach care of", "primary teeth"]), ("12 MONTHS", "#fbbf24", ["PALATE REPAIR", "first speech test"], ["explain", "eruption"]), ("2-6 YEARS", "#34d399", ["speech, VPI", "lip and nose"], ["sealant, fluoride", "yearly review"]), ("6-11 YEARS", "#38bdf8", ["BONE GRAFT", "9 years (TOP)"], ["crossbite,", "extra teeth"]), ("12-21 YEARS", "#a78bfa", ["JAW SURGERY", "rhinoplasty"], ["braces, bridge,", "implant"]))
+    for i, (a, c, up, dn) in enumerate(cols):
+        cx = 84 + i * 130
+        p.append(f'<path d="M{cx} 158 V310" stroke="{c}" stroke-width="2.5"/><circle cx="{cx}" cy="234" r="11" fill="{c}" stroke="#ffffff" stroke-width="2"/>')
+        p.append(_box(cx - 62, 86, 124, 72, c, [(r, "#ffffff" if r.isupper() else "#e2e8f0", r.isupper()) for r in up], 14.5) + _box(cx - 62, 310, 124, 66, c, [(r, "#e2e8f0", False) for r in dn], 14.5))
+        p.append(f'<rect x="{cx - 56}" y="184" width="112" height="24" fill="#0b1329"/>' + _lines(cx, 202, [a], 15, 18, "#fde68a", "middle"))
+    p.append(_lines(30, 72, ["SURGERY AND MEDICAL CARE"], 15.5, 18, "#fda4af") + _lines(94, 298, ["DENTAL CARE"], 15.5, 18, "#a7f3d0"))
+    p.append(_lines(410, 404, ["* TOP lists presurgical orthopedics among abandoned procedures (p596).", "Speech pathologist before arch expansion: a fistula may open."], 15.5, 24, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "special_ch71_definitions_history_development" in ch_id:
+        return _svg_ch71_palate()
+    if "special_ch71_pathogenesis_incidence_etiology" in ch_id:
+        return _svg_ch71_theories()
+    if "special_ch71_classification" in ch_id:
+        return _svg_ch71_classes()
+    if "special_ch71_clinical_features_growth" in ch_id:
+        return _svg_ch71_features()
+    if "special_ch71_team_parents_counseling" in ch_id:
+        return _svg_ch71_team()
+    if "special_ch71_neonate_feeding" in ch_id:
+        return _svg_ch71_feeding()
+    if "special_ch71_treatment_stages_surgery" in ch_id:
+        return _svg_ch71_surgery()
+    if "special_ch71_age_branch_intervention" in ch_id:
+        return _svg_ch71_lifeline()
     if "special_ch70_definition_classification" in ch_id:
         return _svg_ch70_tree()
     if "special_ch70_barriers_accessibility_prevention" in ch_id:
@@ -7251,6 +7409,38 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "special_ch71_definitions_history_development": {
+        "title": "The Drawbridge",
+        "analogy": "The two palatal shelves hang down like the halves of a drawbridge while a ship, the tongue, is passing. When the ship sinks lower, the halves swing up, meet in the middle and lock. If the ship does not move, the bridge stays open."
+    },
+    "special_ch71_pathogenesis_incidence_etiology": {
+        "title": "Wallpaper Without a Wall",
+        "analogy": "Skin on both sides with no mesoderm between is like wallpaper stretched over a hole. It looks closed for a while, then it tears."
+    },
+    "special_ch71_classification": {
+        "title": "A Map with One Landmark",
+        "analogy": "The incisive foramen is the town square. Everything in front is the primary palate, everything behind is the secondary palate. Once you find the square, every classification is easy to read."
+    },
+    "special_ch71_clinical_features_growth": {
+        "title": "A Tent with One Rope Cut",
+        "analogy": "Cut one rope and the tent leans to the side that is still tied. In a one-sided cleft the nose and larger segment are pulled to the normal side."
+    },
+    "special_ch71_team_parents_counseling": {
+        "title": "An Orchestra",
+        "analogy": "Each player is skilled, but without one plan there is only noise. The cleft team plays from one sheet, and the child and parents sit in the front row."
+    },
+    "special_ch71_neonate_feeding": {
+        "title": "A Straw with a Hole",
+        "analogy": "Try to drink through a straw with a hole in its side: you suck hard and get air. A cleft palate is that hole. Squeeze the drink in, and no sucking is needed."
+    },
+    "special_ch71_treatment_stages_surgery": {
+        "title": "Plaster on a Growing Tree",
+        "analogy": "Bind a young tree early and the trunk stays narrow at that point; bind it late and the crack has already done harm. Palate repair is timed between the two."
+    },
+    "special_ch71_age_branch_intervention": {
+        "title": "A Railway Timetable",
+        "analogy": "The train stops at fixed stations: lip, palate, bone graft, braces. Miss one station and the next journey is harder, so the team keeps the timetable."
+    },
     "special_ch70_definition_classification": {
         "title": "The Stairs and the Wheelchair",
         "analogy": "A person who cannot walk has a disability. The building with only stairs turns it into a handicap. Put in a ramp and the disability is the same, but the handicap is gone."
@@ -8490,6 +8680,46 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "special_ch71_definitions_history_development": [
+        {"q": "When do the shelves become horizontal?", "a": "8th week (TPD p852)."},
+        {"q": "When is fusion complete?", "a": "12th week (TPD p852; TOP p581)."},
+        {"q": "Define submucous cleft.", "a": "Cleft of the muscle layer of the soft palate with intact mucosa (TPD p850)."}
+    ],
+    "special_ch71_pathogenesis_incidence_etiology": [
+        {"q": "Dursy-His?", "a": "Median nasal and maxillary processes fail to fuse (TPD p851)."},
+        {"q": "Sex and cleft palate alone?", "a": "Female (TOP p582)."},
+        {"q": "Lip pits?", "a": "Van der Woude syndrome (TPD p857)."}
+    ],
+    "special_ch71_classification": [
+        {"q": "Veau III?", "a": "Complete unilateral cleft of palate, alveolus and lip (TPD p854)."},
+        {"q": "Millard's addition to the Y?", "a": "Nasal floor (TPD p855)."},
+        {"q": "Tessier's landmark?", "a": "Orbit (TPD p855)."}
+    ],
+    "special_ch71_clinical_features_growth": [
+        {"q": "Tooth usually missing?", "a": "Lateral incisor beside the cleft (TPD p857)."},
+        {"q": "Onset of otitis media?", "a": "1st month of life (TPD p857)."},
+        {"q": "Midface in an unrepaired cleft?", "a": "Functionally normal growth (TOP p587)."}
+    ],
+    "special_ch71_team_parents_counseling": [
+        {"q": "Who proposed the team?", "a": "Copper (TPD p858)."},
+        {"q": "Ten parental attitudes?", "a": "Weachter, 1959 (TPD p858)."},
+        {"q": "Recurrence with one affected child?", "a": "2 to 5 percent (TPD p867)."}
+    ],
+    "special_ch71_neonate_feeding": [
+        {"q": "Feeder with a one-way valve and large nipple?", "a": "Haberman (TPD p860)."},
+        {"q": "Feeding time?", "a": "No more than 30 minutes (TPD p861)."},
+        {"q": "Head position in TOP?", "a": "Raised about 45 degrees (TOP p590)."}
+    ],
+    "special_ch71_treatment_stages_surgery": [
+        {"q": "Rule of ten?", "a": "10 weeks, 10 pounds, 10 gm% hemoglobin (TPD p861)."},
+        {"q": "Schweckendiek?", "a": "Soft palate first, hard palate at 4 years or 4-5 years (TPD p863; TOP p593)."},
+        {"q": "Alveolar graft timing?", "a": "Just before the canine erupts (TOP p596)."}
+    ],
+    "special_ch71_age_branch_intervention": [
+        {"q": "Palate repair in the TOP protocol?", "a": "12 months (TOP p588)."},
+        {"q": "Bone graft in TOP?", "a": "9 years (TOP p590)."},
+        {"q": "Speech check after palate repair?", "a": "Three months later (TPD p866)."}
+    ],
     "special_ch70_definition_classification": [
         {"q": "Handicap versus disability?", "a": "Disability: departure from the norm in performance. Handicap: its social and environmental consequence (TPD p827)."},
         {"q": "Agerholm, 1975?", "a": "Intrinsic handicap cannot be separated from the person; extrinsic can (TPD p830)."},

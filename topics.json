@@ -5871,18 +5871,170 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 78,
-    "readingTime": "78 min read",
+    "id": "cleft-lip-and-palate-definitions-history-and-development-of-the-palate",
+    "title": "Cleft Lip and Palate: Definitions, History and Development of the Palate",
+    "category": "Special Child",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 310,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/cleft-lip-and-palate-definitions-history-and-development-of-the-palate",
+    "order": 310,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "cleft-lip-and-palate-definitions-history-and-development-of-the-palate"
+    ]
+  },
+  {
+    "id": "cleft-lip-and-palate-pathogenesis-incidence-etiology-and-syndromes",
+    "title": "Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes",
+    "category": "Special Child",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 311,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/cleft-lip-and-palate-pathogenesis-incidence-etiology-and-syndromes",
+    "order": 311,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "cleft-lip-and-palate-pathogenesis-incidence-etiology-and-syndromes"
+    ]
+  },
+  {
+    "id": "classification-of-cleft-lip-and-palate",
+    "title": "Classification of Cleft Lip and Palate",
+    "category": "Special Child",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 312,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/classification-of-cleft-lip-and-palate",
+    "order": 312,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "classification-of-cleft-lip-and-palate"
+    ]
+  },
+  {
+    "id": "clinical-features-dental-problems-and-facial-growth-in-cleft-lip-and-palate",
+    "title": "Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate",
+    "category": "Special Child",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 313,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/clinical-features-dental-problems-and-facial-growth-in-cleft-lip-and-palate",
+    "order": 313,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "clinical-features-dental-problems-and-facial-growth-in-cleft-lip-and-palate"
+    ]
+  },
+  {
+    "id": "cleft-palate-team-parental-attitudes-and-genetic-counseling",
+    "title": "Cleft Palate Team, Parental Attitudes and Genetic Counseling",
+    "category": "Special Child",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 314,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/cleft-palate-team-parental-attitudes-and-genetic-counseling",
+    "order": 314,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "cleft-palate-team-parental-attitudes-and-genetic-counseling"
+    ]
+  },
+  {
+    "id": "neonatal-care-and-feeding-of-the-infant-with-cleft-lip-and-palate",
+    "title": "Neonatal Care and Feeding of the Infant with Cleft Lip and Palate",
+    "category": "Special Child",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 315,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/neonatal-care-and-feeding-of-the-infant-with-cleft-lip-and-palate",
+    "order": 315,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "neonatal-care-and-feeding-of-the-infant-with-cleft-lip-and-palate"
+    ]
+  },
+  {
+    "id": "treatment-plan-of-cleft-lip-and-palate-four-stages-lip-repair-and-palate-repair",
+    "title": "Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair",
+    "category": "Special Child",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 316,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/treatment-plan-of-cleft-lip-and-palate-four-stages-lip-repair-and-palate-repair",
+    "order": 316,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "treatment-plan-of-cleft-lip-and-palate-four-stages-lip-repair-and-palate-repair"
+    ]
+  },
+  {
+    "id": "age-specific-and-branch-specific-intervention-in-cleft-lip-and-palate",
+    "title": "Age Specific and Branch Specific Intervention in Cleft Lip and Palate",
+    "category": "Special Child",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 317,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/age-specific-and-branch-specific-intervention-in-cleft-lip-and-palate",
+    "order": 317,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "age-specific-and-branch-specific-intervention-in-cleft-lip-and-palate"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 80,
+    "readingTime": "80 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 318,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "order": 310,
+    "order": 318,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",

@@ -2,6 +2,24 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "special_ch71_veau_groups": {
+        "title": "Veau's Classification, 1931 (TPD p854; TOP p583, p586)",
+        "types": [
+            {"name": "Group I", "badge": "Soft palate", "hemodynamics": "Cleft of the soft palate only", "summary": "Speech is the main problem (extra)."},
+            {"name": "Group II", "badge": "Hard and soft", "hemodynamics": "Up to the incisive foramen", "summary": "Lip and alveolus are normal."},
+            {"name": "Group III", "badge": "Unilateral", "hemodynamics": "Soft and hard palate, alveolus and lip on one side", "summary": "Nasal tip turns to the normal side (TOP p587)."},
+            {"name": "Group IV", "badge": "Bilateral", "hemodynamics": "Soft and hard palate, alveolus and lip on both sides", "summary": "Premaxilla protuberant and mobile (TPD p857)."}
+        ]
+    },
+    "special_ch71_treatment_stages": {
+        "title": "Four Stages of Cleft Treatment (TPD p861-864)",
+        "types": [
+            {"name": "Stage I: maxillary orthopedic", "badge": "Birth-18 months", "hemodynamics": "Feeding, obturator, presurgical orthopedics", "summary": "Lip closure at 3-9 months, palate at 10-18 months."},
+            {"name": "Stage II: primary dentition", "badge": "18 months-5 years", "hemodynamics": "Obturator adjustment, restorations", "summary": "Oral hygiene and watching eruption."},
+            {"name": "Stage III: mixed dentition", "badge": "After 5 years", "hemodynamics": "Crossbite, expansion", "summary": "Secondary grafting."},
+            {"name": "Stage IV: permanent dentition", "badge": "Last", "hemodynamics": "Fixed orthodontics", "summary": "Cosmetic repair is the last treatment."}
+        ]
+    },
     "special_ch70_cerebral_palsy_types": {
         "title": "Cerebral Palsy by Neuromuscular Type (TPD p834-835; TOP p549)",
         "types": [
@@ -2854,6 +2872,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch71_bilateral",
+        "title": "Mobile Forward Premaxilla",
+        "clue": "Infant with clefts on both sides of the lip, a small prolabium, almost no columella and a premaxilla that moves.",
+        "diagnosis": "Complete bilateral cleft lip and palate (Veau IV)",
+        "viva_pearl": "Convex profile that increases with growth (TPD p857)."
+    },
+    {
+        "id": "spot_ch71_vdw",
+        "title": "Pits on the Lower Lip",
+        "clue": "Child with a repaired cleft and two small pits on the lower lip; a parent has the same pits.",
+        "diagnosis": "Van der Woude syndrome",
+        "viva_pearl": "Autosomal dominant in TPD p857; TOP p583 prints recessive."
+    },
+    {
+        "id": "spot_ch71_robin",
+        "title": "Small Jaw, Noisy Breathing",
+        "clue": "Newborn with a very small mandible, tongue falling back and a cleft palate.",
+        "diagnosis": "Pierre Robin syndrome",
+        "viva_pearl": "Airway first, then feeding (TPD p859)."
+    },
+    {
+        "id": "spot_ch71_submucous",
+        "title": "Whole Palate, Nasal Voice",
+        "clue": "Child with hypernasal speech; the mucosa of the soft palate is intact but the muscle is divided.",
+        "diagnosis": "Submucous cleft palate",
+        "viva_pearl": "Look beneath the mucosa for the split muscle (TPD p850)."
+    },
+    {
         "id": "spot_ch70_down",
         "title": "Round Face with Slanting Eyes",
         "clue": "Child with a flat nasal bridge, epicanthic folds, spots in a ring on the iris and a protruding fissured tongue; hardly any caries but loose lower incisors.",
@@ -4130,6 +4176,36 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch71_millard_tennison",
+        "title": "Millard versus Tennison-Randall Lip Repair (TOP p591)",
+        "table": [
+            ["Feature", "A: Millard", "B: Tennison-Randall"],
+            ["Flap", "Rotation-advancement", "Triangular"],
+            ["Planning", "Can be modified", "Exact, cannot be modified"],
+            ["Scar", "Less prominent", "More prominent"]
+        ]
+    },
+    {
+        "id": "comp_ch71_primary_secondary",
+        "title": "Primary versus Secondary Palate (TPD p851-852; TOP p581)",
+        "table": [
+            ["Feature", "A: Primary", "B: Secondary"],
+            ["Site", "In front of the incisive foramen", "Behind it"],
+            ["Origin", "Median nasal process", "Shelves of the maxillary process"],
+            ["Time", "4-7 weeks", "7-12 weeks"]
+        ]
+    },
+    {
+        "id": "comp_ch71_one_two_stage",
+        "title": "Single versus Two Stage Palate Repair (TPD p863; TOP p593)",
+        "table": [
+            ["Feature", "A: Single stage", "B: Two stage"],
+            ["Procedure", "Von Langenbeck, V-Y pushback", "Schweckendiek"],
+            ["Speech", "Normal in 50-70%", "Unacceptably poor"],
+            ["Midface", "Retarded growth", "Better growth"]
+        ]
+    },
     {
         "id": "comp_ch70_comas",
         "title": "Hypoglycemia versus Hyperglycemia (TOP p558-559)",
