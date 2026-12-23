@@ -5540,8 +5540,138 @@ def _svg_ch11_limborgh():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch12_timeline():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="PRENATAL TIME LINE, 40 WEEKS (TPD p110-117; TOP p44-51)")]
+    X = lambda w: 30 + w * 19
+    for a, b, t, c in ((0, 1, "", "#a78bfa"), (1, 8, "EMBRYO", "#f43f5e"), (8, 40, "FETUS", "#38bdf8")):
+        p.append(f'<rect x="{X(a)}" y="196" width="{X(b) - X(a) - 2}" height="38" rx="4" fill="{c}"/>' + (f'<text x="{(X(a) + X(b)) / 2}" y="221" fill="#0b1329" font-size="16" font-weight="700" text-anchor="middle">{t}</text>' if t else ""))
+    p.append(_lines(30, 184, ["OVUM"], 15, 18, "#ddd6fe"))
+    for w in (1, 4, 8, 12, 24, 40):
+        p.append(f'<text x="{X(w)}" y="254" fill="#94a3b8" font-size="14.5" text-anchor="middle">{w}</text>')
+    for w, y, r in ((4, 74, ["4 wk: dental lamina"]), (6, 104, ["6 wk: primary tooth buds, primary palate"]), (8.5, 134, ["8.5 wk: palatal shelves meet"]), (14, 164, ["13 to 15 wk: primary incisors calcify"])):
+        p.append(f'<line x1="{X(w)}" y1="{y - 5}" x2="{X(w)}" y2="196" stroke="#fde68a" stroke-width="2"/><circle cx="{X(w)}" cy="{y - 5}" r="4.5" fill="#fde68a"/>' + _lines(X(w) + 12, y, r, 16, 18, "#e2e8f0"))
+    p.append(f'<line x1="{X(28)}" y1="150" x2="{X(28)}" y2="196" stroke="#6ee7b7" stroke-width="2"/>' + _lines(X(28), 142, ["28 wk: viable"], 16, 18, "#6ee7b7", "middle"))
+    for a, b, t, r, c in ((0, 12, "FIRST TRIMESTER", ["Insults cause", "malformation"], "#f43f5e"), (12, 24, "SECOND", ["Relatively safe for", "dental treatment"], "#34d399"), (24, 40, "THIRD", ["Risk of hypoxia at the end:", "utmost care"], "#fbbf24")):
+        p.append(_box(X(a), 276, X(b) - X(a) - 6, 100, c, [(t, "#ffffff", True), (r[0], "#e2e8f0", False), (r[1], "#e2e8f0", False)], 16))
+    p.append(_lines(410, 412, ["7th week: facial blood supply passes from internal to external carotid, the critical period."], 15.5, 18, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch12_face():
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="FACIAL PROCESSES AND THE PALATAL SHELVES (TPD p113-117)")]
+    p.append('<path d="M110 120 Q130 62 220 62 Q310 62 330 120 L330 250 Q330 390 220 396 Q110 390 110 250 Z" fill="#f5cfae" stroke="#b4805a" stroke-width="2.5"/>')
+    p.append('<path d="M150 74 Q220 50 290 74 L272 190 Q220 214 168 190 Z" fill="#fde68a" stroke="#b4805a" stroke-width="1.8"/>')
+    for s in (1, -1):
+        m = lambda x: 220 + s * x
+        p.append(f'<ellipse cx="{m(48)}" cy="204" rx="21" ry="30" fill="#7dd3fc" stroke="#0369a1" stroke-width="2"/><ellipse cx="{m(26)}" cy="214" rx="16" ry="28" fill="#34d399" stroke="#047857" stroke-width="2"/><ellipse cx="{m(38)}" cy="212" rx="8" ry="15" fill="#4c0519"/>')
+        p.append(f'<path d="M{m(110)} 214 Q{m(76)} 218 {m(44)} 246 Q{m(38)} 262 {m(60)} 268 L{m(110)} 280 Z" fill="#fb7185" stroke="#9f1239" stroke-width="2"/><circle cx="{m(98)}" cy="176" r="12" fill="#0b1329" stroke="#e2e8f0" stroke-width="2"/>')
+        p.append(f'<path d="M220 292 Q{m(70)} 288 {m(108)} 286 Q{m(100)} 352 220 358 Z" fill="#c4b5fd" stroke="#6d28d9" stroke-width="2"/>')
+    p.append('<path d="M150 276 Q220 254 290 276 Q220 300 150 276 Z" fill="#4c0519"/>')
+    for x, y, x2, y2, t, c, a in ((18, 92, 158, 106, "Frontonasal", "#fde68a", "start"), (424, 150, 282, 192, "Lateral nasal", "#7dd3fc", "end"), (426, 206, 252, 222, "Medial nasal", "#6ee7b7", "end"), (18, 238, 128, 244, "Maxillary", "#fda4af", "start"), (18, 340, 150, 322, "Mandibular", "#ddd6fe", "start"), (426, 304, 262, 278, "Stomatodeum", "#e2e8f0", "end")):
+        w = len(t) * 9.2
+        p.append(f'<line x1="{x + w if a == "start" else x - w}" y1="{y - 5}" x2="{x2}" y2="{y2}" stroke="{c}" stroke-width="1.8"/>' + _lines(x, y, [t], 15.5, 18, c, a))
+    p.append(_lines(220, 432, ["Upper lip: maxillary at the sides, frontonasal in the middle"], 15, 18, "#fde68a", "middle"))
+    for i, (t, sub) in enumerate((("7 WEEKS: shelves hang down", "tongue lies between them"), ("8.5 WEEKS: shelves fused", "tongue has moved down"))):
+        y = 48 + i * 202
+        p.append(_panel(452, y, 348, 192, t, ("#fbbf24", "#34d399")[i]))
+        p.append(f'<rect x="506" y="{y + 40}" width="240" height="112" rx="26" fill="#4c0519" stroke="#b4805a" stroke-width="7"/><rect x="621" y="{y + 42}" width="10" height="{34 if i == 0 else 44}" fill="#fde68a"/>')
+        if i == 0:
+            p.append(f'<ellipse cx="626" cy="{y + 118}" rx="42" ry="36" fill="#fb7185"/>')
+            for s in (1, -1):
+                p.append(f'<path d="M{626 + s * 116} {y + 68} Q{626 + s * 72} {y + 74} {626 + s * 62} {y + 136} Q{626 + s * 84} {y + 140} {626 + s * 116} {y + 100} Z" fill="#f5cfae" stroke="#b4805a" stroke-width="2"/>')
+        else:
+            p.append(f'<rect x="510" y="{y + 84}" width="232" height="17" fill="#f5cfae" stroke="#b4805a" stroke-width="2"/><line x1="626" y1="{y + 84}" x2="626" y2="{y + 101}" stroke="#9f1239" stroke-width="2.5"/><ellipse cx="626" cy="{y + 130}" rx="72" ry="18" fill="#fb7185"/>')
+        p.append(_lines(626, y + 178, [sub], 15.5, 18, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch12_maxilla():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="POSTNATAL GROWTH OF THE MAXILLA (TPD p118; TOP p76-79)")]
+    p.append('<path d="M96 262 L120 170 L150 84 L188 76 L196 134 Q246 170 312 146 L372 140 L394 170 L352 192 Q384 220 382 288 L366 316 L130 316 L98 296 Z" fill="#e8dcc0" stroke="#a8936a" stroke-width="3"/>')
+    p.append('<path d="M196 134 Q246 170 312 146 Q300 96 246 92 Q206 96 196 134 Z" fill="#0b1329" stroke="#a8936a" stroke-width="2"/><path d="M118 252 Q240 236 366 252" fill="none" stroke="#a8936a" stroke-width="2.5" stroke-dasharray="7,5"/>')
+    for i in range(8):
+        p.append(f'<path d="M{124 + i * 30} 314 h25 l-4 32 q-8 7 -17 0 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>')
+    pl = lambda x, y: f'<path d="M{x - 8} {y} h16 M{x} {y - 8} v16" stroke="#15803d" stroke-width="4.5"/>'
+    mi = lambda x, y: f'<path d="M{x - 8} {y} h16" stroke="#dc2626" stroke-width="4.5"/>'
+    p.append("".join(pl(366, y) for y in (232, 258, 284)) + "".join(pl(x, 268) for x in (170, 220, 270, 320)) + "".join(pl(x, 302) for x in (150, 200, 250, 300, 344)) + "".join(mi(x, 230) for x in (170, 220, 270, 320)) + "".join(mi(x, y) for x, y in ((126, 200), (116, 238), (110, 276))) + "".join(pl(x, 168) for x in (228, 260, 290)))
+    p.append(_arrow(100, 330, 30, 398, "#7dd3fc") + _lines(24, 420, ["displaced downward and forward"], 15.5, 18, "#bae6fd"))
+    p.append(_arrow(396, 262, 436, 262, "#6ee7b7") + _lines(300, 382, ["+ deposition"], 16, 18, "#6ee7b7") + _lines(300, 404, ["- resorption"], 16, 18, "#fca5a5"))
+    for i, (t, a, b, c) in enumerate((("TUBEROSITY", "Bone added behind: 3rd molar room,", "primary displacement forward", "#34d399"), ("CRANIAL BASE", "Pushes the complex: secondary", "displacement downward, forward", "#38bdf8"), ("SUTURES", "Median suture gives most of the width;", "frontal and zygomatic give height", "#fbbf24"), ("PALATE", "Nasal side resorbs, oral side gains:", "the palate moves down", "#f43f5e"))):
+        p.append(_box(448, 52 + i * 94, 356, 84, c, [(t, "#ffffff", True), (a, "#e2e8f0", False), (b, "#e2e8f0", False)], 16))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch12_mandible():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="POSTNATAL GROWTH OF THE MANDIBLE (TPD p118-120; TOP p60, p80)")]
+    p.append('<path d="M60 246 Q48 300 74 336 Q180 368 330 350 Q408 340 424 300 L452 112 Q456 78 426 74 Q396 76 398 106 L384 138 Q362 152 344 130 L334 82 Q318 72 312 96 L300 232 Q180 252 60 246 Z" fill="#e8dcc0" stroke="#a8936a" stroke-width="3"/>')
+    for i in range(8):
+        p.append(f'<path d="M{70 + i * 28} {248 - i * .8:.0f} q-1 -28 5 -31 h13 q6 3 5 31 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>')
+    pl = lambda x, y: f'<path d="M{x - 8} {y} h16 M{x} {y - 8} v16" stroke="#15803d" stroke-width="4.5"/>'
+    mi = lambda x, y: f'<path d="M{x - 8} {y} h16" stroke="#dc2626" stroke-width="4.5"/>'
+    p.append("".join(pl(x, y) for x, y in ((436, 134), (430, 172), (424, 210), (418, 248), (410, 286), (426, 92), (364, 156), (120, 334), (180, 344), (240, 346), (300, 340), (110, 262), (160, 264), (210, 262), (260, 256))) + "".join(mi(x, y) for x, y in ((322, 122), (319, 156), (315, 190), (312, 222), (72, 276), (72, 296))))
+    p.append('<circle cx="366" cy="222" r="8" fill="#4c0519"/><circle cx="150" cy="304" r="7" fill="#4c0519"/>' + _lines(360, 246, ["foramen"], 14.5, 18, "#4c0519", "middle") + _lines(164, 310, ["mental foramen"], 14.5, 18, "#4c0519"))
+    p.append(_arrow(456, 172, 486, 172, "#6ee7b7") + _arrow(70, 354, 24, 396, "#7dd3fc") + _lines(20, 418, ["displaced downward and forward"], 15.5, 18, "#bae6fd"))
+    p.append(_lines(300, 396, ["+ deposition"], 16, 18, "#6ee7b7") + _lines(300, 418, ["- resorption"], 16, 18, "#fca5a5") + _lines(256, 66, ["ramus moves back"], 15, 18, "#e2e8f0", "middle"))
+    p.append(_panel(500, 48, 304, 196, "ANGLE (TOP p80)", "#fbbf24"))
+    p.append('<path d="M526 190 L622 190 L668 124" fill="none" stroke="#fda4af" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M686 190 L764 190 L778 106" fill="none" stroke="#7dd3fc" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>')
+    p.append(_lines(590, 170, ["135"], 18, 18, "#ffffff", "middle") + _lines(734, 170, ["100"], 18, 18, "#ffffff", "middle") + _lines(590, 222, ["newborn"], 16, 18, "#fecdd3", "middle") + _lines(734, 222, ["adult"], 16, 18, "#bae6fd", "middle"))
+    p.append(_panel(500, 256, 304, 176, "MANDIBULAR FORAMEN AND OCCLUSAL PLANE", "#38bdf8"))
+    p.append('<line x1="516" y1="350" x2="788" y2="350" stroke="#fde68a" stroke-width="3" stroke-dasharray="9,6"/>')
+    for x, y, a in ((560, 372, "very young"), (652, 350, "primary teeth"), (748, 322, "adult")):
+        p.append(f'<circle cx="{x}" cy="{y}" r="9" fill="#f43f5e" stroke="#ffffff" stroke-width="2"/>' + _lines(x, 410, [a], 15, 18, "#e2e8f0", "middle"))
+    p.append(_lines(736, 308, ["7 mm above"], 15, 18, "#ffffff", "middle") + _lines(520, 342, ["occlusal plane"], 14.5, 18, "#fde68a"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch12_fontanelles():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="FONTANELLES OF THE NEWBORN SKULL AND THEIR CLOSURE (TOP p57-59)")]
+    p.append(_panel(20, 48, 383, 332, "FROM ABOVE") + _panel(417, 48, 383, 332, "FROM THE SIDE", "#38bdf8"))
+    p.append('<path d="M212 88 Q286 90 298 190 Q312 292 270 332 Q212 362 154 332 Q112 292 126 190 Q138 90 212 88 Z" fill="#e8dcc0" stroke="#a8936a" stroke-width="3"/>')
+    p.append('<path d="M212 90 V142 M212 190 V292 M124 194 Q168 164 184 166 M240 166 Q256 164 300 194 M212 306 Q176 318 146 326 M212 306 Q248 318 278 326" fill="none" stroke="#7c5a3a" stroke-width="3.5"/>')
+    p.append('<path d="M212 130 L246 166 L212 206 L178 166 Z" fill="#f43f5e" stroke="#ffffff" stroke-width="2"/><path d="M212 286 L228 312 H196 Z" fill="#fbbf24" stroke="#ffffff" stroke-width="2"/>')
+    p.append(_lines(34, 112, ["ANTERIOR", "18 to 24 mo"], 15.5, 19, "#fda4af") + '<line x1="126" y1="130" x2="184" y2="158" stroke="#fda4af" stroke-width="2"/>')
+    p.append(_lines(34, 352, ["POSTERIOR", "2 months"], 15.5, 19, "#fde68a") + '<line x1="134" y1="342" x2="196" y2="310" stroke="#fde68a" stroke-width="2"/>')
+    p.append(_lines(392, 104, ["metopic"], 15, 18, "#e2e8f0", "end") + '<line x1="334" y1="100" x2="216" y2="106" stroke="#e2e8f0" stroke-width="1.5"/>' + _lines(392, 172, ["coronal"], 15, 18, "#e2e8f0", "end") + '<line x1="338" y1="168" x2="272" y2="172" stroke="#e2e8f0" stroke-width="1.5"/>' + _lines(392, 246, ["sagittal"], 15, 18, "#e2e8f0", "end") + '<line x1="334" y1="242" x2="216" y2="242" stroke="#e2e8f0" stroke-width="1.5"/>' + _lines(392, 356, ["lambdoid"], 15, 18, "#e2e8f0", "end") + '<line x1="326" y1="350" x2="256" y2="322" stroke="#e2e8f0" stroke-width="1.5"/>')
+    p.append('<path d="M478 206 Q484 98 604 92 Q748 92 752 206 Q750 262 700 276 L648 280 L560 276 L540 322 L492 318 L484 282 L470 262 Z" fill="#e8dcc0" stroke="#a8936a" stroke-width="3"/><path d="M500 326 L552 330 L604 286 L614 298 L566 346 L504 346 Z" fill="#e8dcc0" stroke="#a8936a" stroke-width="2.5"/><circle cx="510" cy="240" r="21" fill="#0b1329" stroke="#a8936a" stroke-width="3"/>')
+    p.append('<path d="M572 94 Q556 150 566 206 M714 128 Q684 182 682 238 M574 216 Q628 176 676 240" fill="none" stroke="#7c5a3a" stroke-width="3.5"/><circle cx="566" cy="218" r="14" fill="#34d399" stroke="#ffffff" stroke-width="2"/><circle cx="684" cy="248" r="14" fill="#38bdf8" stroke="#ffffff" stroke-width="2"/>')
+    p.append(_lines(618, 316, ["SPHENOID: 3 months"], 15.5, 19, "#6ee7b7") + '<path d="M640 302 L574 232" stroke="#6ee7b7" stroke-width="2"/>' + _lines(618, 346, ["MASTOID: 12 months"], 15.5, 19, "#7dd3fc") + '<path d="M776 336 Q802 290 700 252" fill="none" stroke="#7dd3fc" stroke-width="2"/>')
+    p.append(_lines(410, 408, ["Depressed fontanelle: dehydration. Raised fontanelle: increased intracranial pressure."], 16, 20, "#fde68a", "middle") + _lines(410, 434, ["Neonate 45 skull bones, adult 22. Calvaria to face 8:1 at birth."], 15.5, 20, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch12_swallow():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="INFANTILE AND MATURE SWALLOW (TOP p65)")]
+    for i, (t, c, n) in enumerate((("INFANTILE SWALLOW", "#f43f5e", ["Jaws apart, tongue thrust forward", "Lips and cheeks work: orbicularis oris, buccinator", "Until the primary molars erupt"]), ("MATURE SWALLOW", "#34d399", ["Teeth together, no tongue thrust", "Muscles of mastication work", "From 18 months"]))):
+        x = 20 + i * 397
+        p.append(_panel(x, 48, 383, 366, t, c))
+        p.append(f'<path d="M{x + 74} 96 Q{x + 44} 150 {x + 50} 172 Q{x + 28} 190 {x + 54} 206 Q{x + 34} 226 {x + 62} 244 Q{x + 52} 280 {x + 96} 300 L{x + 340} 300 L{x + 340} 96 Z" fill="#f5cfae" stroke="#b4805a" stroke-width="2.5"/>')
+        p.append(f'<path d="M{x + 68} 178 Q{x + 180} 120 {x + 300} 176 L{x + 316} 250 L{x + 70} 250 Z" fill="#4c0519"/>')
+        if i == 0:
+            p.append(f'<path d="M{x + 78} 178 h130 v13 h-130 Z M{x + 82} 238 h126 v13 h-126 Z" fill="#fda4af"/><path d="M{x + 60} 214 Q{x + 64} 196 {x + 130} 198 Q{x + 250} 184 {x + 306} 214 L{x + 312} 250 L{x + 210} 238 L{x + 84} 234 Q{x + 62} 230 {x + 60} 214 Z" fill="#fb7185" stroke="#9f1239" stroke-width="2"/>')
+            p.append(_arrow(x + 170, 216, x + 84, 216, "#ffffff"))
+        else:
+            p.append(f'<path d="M{x + 98} 214 Q{x + 104} 174 {x + 180} 162 Q{x + 262} 158 {x + 304} 204 L{x + 312} 250 L{x + 110} 246 Z" fill="#fb7185" stroke="#9f1239" stroke-width="2"/>')
+            for k in range(6):
+                p.append(f'<rect x="{x + 74 + k * 24}" y="184" width="21" height="27" rx="5" fill="#f8fafc" stroke="#64748b"/><rect x="{x + 77 + k * 24}" y="211" width="21" height="27" rx="5" fill="#e2e8f0" stroke="#64748b"/>')
+            p.append(_lines(x + 262, 200, ["tongue"], 15, 18, "#ffffff", "middle"))
+        p.append(_lines(x + 191, 336, n, 15, 25, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "growth_ch12_prenatal_periods" in ch_id:
+        return _svg_ch12_timeline()
+    if "growth_ch12_face_palate" in ch_id:
+        return _svg_ch12_face()
+    if "growth_ch12_maxilla" in ch_id:
+        return _svg_ch12_maxilla()
+    if "growth_ch12_mandible" in ch_id:
+        return _svg_ch12_mandible()
+    if "growth_ch12_neonatal_skull" in ch_id:
+        return _svg_ch12_fontanelles()
+    if "growth_ch12_newborn_features" in ch_id:
+        return _svg_ch12_swallow()
     if "growth_ch11_definitions_principles" in ch_id:
         return _svg_ch11_enlow_v()
     if "growth_ch11_genetic_scott_sicher" in ch_id:
@@ -6036,6 +6166,30 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "growth_ch12_prenatal_periods": {
+        "title": "Laying the Foundation",
+        "analogy": "A mistake while the foundation is poured changes the whole house. The same mistake while painting is a small repair."
+    },
+    "growth_ch12_face_palate": {
+        "title": "Curtains and a Sofa",
+        "analogy": "Two curtains cannot meet while a sofa stands between them. When the tongue drops, the shelves can close."
+    },
+    "growth_ch12_maxilla": {
+        "title": "Pushing Off a Wall",
+        "analogy": "Stand with your back to a wall and push: you go forward although the push went backward."
+    },
+    "growth_ch12_mandible": {
+        "title": "A Moving Shelf Bracket",
+        "analogy": "Fill in behind and shave off in front, and the bracket walks backward, leaving a longer shelf."
+    },
+    "growth_ch12_neonatal_skull": {
+        "title": "Expansion Joints in a Bridge",
+        "analogy": "The gaps are not faults. They let the bridge flex at first and are closed when growth is over."
+    },
+    "growth_ch12_newborn_features": {
+        "title": "Starter Software",
+        "analogy": "The baby arrives with a few programs already running: suck, swallow, cry, gag. The rest are learned."
+    },
     "growth_ch11_definitions_principles": {
         "title": "A Bigger House or a Better One",
         "analogy": "Growth adds floor space. Development adds wiring, plumbing and rooms with different jobs."
@@ -7019,6 +7173,36 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "growth_ch12_prenatal_periods": [
+        {"q": "Period of embryo?", "a": "End of week 1 to week 8 (TPD p111)."},
+        {"q": "Dental lamina forms?", "a": "24 to 25 days (TOP p50)."},
+        {"q": "Safe trimester?", "a": "Second (TOP p49)."}
+    ],
+    "growth_ch12_face_palate": [
+        {"q": "Lateral upper lip?", "a": "Maxillary process (TPD p115)."},
+        {"q": "Shelves meet by?", "a": "8.5 weeks (TPD p117)."},
+        {"q": "Posterior third of tongue?", "a": "Cranial hypobranchial eminence (TPD p117)."}
+    ],
+    "growth_ch12_maxilla": [
+        {"q": "Primary displacement?", "a": "From tuberosity growth (TPD p118)."},
+        {"q": "Width of maxilla?", "a": "Median suture (TOP p78)."},
+        {"q": "Nasal side of palate?", "a": "Resorbs (TOP p79)."}
+    ],
+    "growth_ch12_mandible": [
+        {"q": "Ossification begins?", "a": "7th week (TPD p116)."},
+        {"q": "Angle, newborn and adult?", "a": "135 and 100 degrees (TOP p80)."},
+        {"q": "Foramen in the adult?", "a": "7 mm above the occlusal plane (TOP p60)."}
+    ],
+    "growth_ch12_neonatal_skull": [
+        {"q": "Anterior fontanelle closes?", "a": "18 to 24 months (TOP p57)."},
+        {"q": "Neonatal bones?", "a": "270 (TOP p54)."},
+        {"q": "Spheno-occipital closes?", "a": "17 to 20 years (TOP p57)."}
+    ],
+    "growth_ch12_newborn_features": [
+        {"q": "Infantile swallow ends?", "a": "When primary molars erupt (TOP p65)."},
+        {"q": "Gag reflex begins?", "a": "18 1/2 weeks in utero (TOP p65)."},
+        {"q": "Conditioned oral reflex?", "a": "Mastication (TOP p65)."}
+    ],
     "growth_ch11_definitions_principles": [
         {"q": "Todd: growth?", "a": "Increase in size (TPD p104)."},
         {"q": "Todd: development?", "a": "Increase in complexity (TPD p104)."},

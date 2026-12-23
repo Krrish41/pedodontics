@@ -12,243 +12,249 @@
 7. [Genetic, Cartilaginous and Sutural Theories of Growth](#growth_ch11_genetic_scott_sicher) - *Growth and Development*
 8. [Functional Matrix Concept (Moss Hypothesis)](#growth_ch11_functional_matrix) - *Growth and Development*
 9. [Van Limborgh's Concept, Cybernetics and Neurotrophism](#growth_ch11_limborgh_cybernetics) - *Growth and Development*
-10. [Evolution of Dentition and Development of Teeth](#dent_ch14_evolution_development) - *Developing Dentition*
-11. [Tooth Eruption: Definitions, Phases and Tissue Changes](#dent_ch14_eruption_phases) - *Developing Dentition*
-12. [Theories of Tooth Eruption and Eruption Rhythm](#dent_ch14_eruption_theories) - *Developing Dentition*
-13. [Shedding of Deciduous Teeth](#dent_ch14_shedding) - *Developing Dentition*
-14. [Chronology of the Human Dentition](#dent_ch14_chronology) - *Developing Dentition*
-15. [Dental Age and Factors Affecting Development of the Dentition](#dent_ch14_dental_age_factors) - *Developing Dentition*
-16. [Teething: History, Signs and Symptoms](#dent_ch15_teething_signs) - *Developing Dentition*
-17. [Management of Teething](#dent_ch15_teething_management) - *Developing Dentition*
-18. [Eruption Hematoma, Eruption Sequestrum and Other Teething Problems](#dent_ch15_eruption_problems) - *Developing Dentition*
-19. [Natal and Neonatal Teeth](#dent_ch15_natal_neonatal) - *Developing Dentition*
-20. [Predentate Period and Gum Pads](#dent_ch16_gum_pads) - *Developing Dentition*
-21. [Primary Dentition: Features, Spacing and Arch Dimensions](#dent_ch16_primary_dentition) - *Developing Dentition*
-22. [Terminal Planes and Establishment of the First Permanent Molar Relation](#dent_ch16_terminal_planes) - *Developing Dentition*
-23. [Mixed Dentition: Transitional Periods, Incisor Liability and Leeway Space](#dent_ch16_mixed_dentition) - *Developing Dentition*
-24. [Ugly Duckling Stage and Self-Correcting Anomalies](#dent_ch16_self_correcting) - *Developing Dentition*
-25. [Permanent Dentition and Andrews' Six Keys of Occlusion](#dent_ch16_permanent_andrews) - *Developing Dentition*
-26. [Morphology of Primary Incisors and Canines](#dent_ch17_anterior_morphology) - *Developing Dentition*
-27. [Morphology of Primary Molars](#dent_ch17_molar_morphology) - *Developing Dentition*
-28. [Developmental Disturbances: Number and Size of Teeth](#dent_ch17_number_size) - *Developing Dentition*
-29. [Developmental Disturbances: Shape of Teeth](#dent_ch17_shape) - *Developing Dentition*
-30. [Developmental Disturbances: Structure of Teeth](#dent_ch17_structure) - *Developing Dentition*
-31. [Child Psychology: Definitions, Aims, Classification of Theories and Approaches](#behav_ch18_definitions_theories) - *Behaviour Management*
-32. [Freud's Psychoanalytic (Psychosexual) Theory](#behav_ch18_freud) - *Behaviour Management*
-33. [Erikson's Psychosocial Theory (Theory of Developmental Tasks)](#behav_ch18_erikson) - *Behaviour Management*
-34. [Piaget's Theory of Cognitive Development](#behav_ch18_piaget) - *Behaviour Management*
-35. [Learning Theories: Classical Conditioning, Operant Conditioning and Social Learning](#behav_ch18_learning_theories) - *Behaviour Management*
-36. [Maslow's Hierarchy of Needs, Mahler's Theory and Comparison of Psychological Theories](#behav_ch18_maslow_mahler) - *Behaviour Management*
-37. [Emotional Development in Children: Emotions, Types of Cry and Anger](#behav_ch19_emotions) - *Behaviour Management*
-38. [Fear, Anxiety and Phobia: Definitions, Fear-related Patterns, Types and Development](#behav_ch19_fear_anxiety_phobia) - *Behaviour Management*
-39. [Dental Fear: Etiology, Determinants, Prevalence and Management](#behav_ch19_dental_fear) - *Behaviour Management*
-40. [Self-report Dental Anxiety Scales: DAS, MDAS, DFS, CFSS-DS, DAQ and STAI](#behav_ch20_self_report_scales) - *Behaviour Management*
-41. [Observational and Picture Scales: Venham, Facial Image Scale, Smiley Faces, Anxiety Thermometer and Dental Fear Picture Test](#behav_ch20_observational_picture_scales) - *Behaviour Management*
-42. [Behaviour Management: Definitions, Objectives and Word Pictures of the Preschool Child](#behav_ch21_definitions_word_pictures) - *Behaviour Management*
-43. [Factors Influencing Child Behaviour in the Dental Office and the Role of the Dentist](#behav_ch21_factors_dentist_role) - *Behaviour Management*
-44. [Maternal Influence, Parental Presence and Parent-Child Separation](#behav_ch21_maternal_influence) - *Behaviour Management*
-45. [Classification of Child Behaviour in the Dental Office: Frankl, Wright, Lampshire, Wilson and Pinkham](#behav_ch21_classification_behaviour) - *Behaviour Management*
-46. [Behaviour Management Techniques: Classification, Preappointment Modification, Communication and Tell-Show-Do](#behav_ch21_communication_tsd) - *Behaviour Management*
-47. [Behaviour Modification: Desensitization, Modeling, Behaviour Shaping, Contingency Management and Retraining](#behav_ch21_behaviour_modification) - *Behaviour Management*
-48. [Distraction, Coping, Audio Analgesia, Biofeedback, Humor and Hypnosis](#behav_ch21_distraction_coping_hypnosis) - *Behaviour Management*
-49. [Voice Control, Hand Over Mouth Exercise and Protective Stabilization](#behav_ch21_voice_control_home_restraint) - *Behaviour Management*
-50. [Conscious Sedation: Definitions, Objectives, Patient Selection and Clinical Guidelines](#behav_ch22_definitions_guidelines) - *Behaviour Management*
-51. [Routes of Conscious Sedation and Table of Oral, Intramuscular and Intravenous Agents](#behav_ch22_routes_sedation) - *Behaviour Management*
-52. [Nitrous Oxide-Oxygen Inhalation Sedation (Relative Analgesia)](#behav_ch22_nitrous_oxide) - *Behaviour Management*
-53. [Drugs Used for Conscious Sedation: Opioids, Benzodiazepines, Barbiturates, Chloral Hydrate, Propofol and Ketamine](#behav_ch22_sedative_drugs) - *Behaviour Management*
-54. [Reversal Agents and Complications of Moderate and Deep Sedation](#behav_ch22_reversal_complications) - *Behaviour Management*
-55. [General Anesthesia and Premedication for the Child Dental Patient](#behav_ch22_general_anesthesia) - *Behaviour Management*
-56. [The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations](#behav_ch23_dentally_handicapped_shcn) - *Behaviour Management*
-57. [Behavior Management of the Child with Mental Retardation and Cerebral Palsy](#behav_ch23_mental_retardation_cerebral_palsy) - *Behaviour Management*
-58. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
-59. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
-60. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
-61. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
-62. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
-63. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
-64. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
-65. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
-66. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
-67. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
-68. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
-69. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
-70. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
-71. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
-72. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
-73. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
-74. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
-75. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
-76. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
-77. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
-78. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
-79. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
-80. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
-81. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
-82. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
-83. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
-84. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
-85. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
-86. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
-87. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
-88. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
-89. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
-90. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
-91. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
-92. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
-93. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
-94. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
-95. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
-96. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
-97. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
-98. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
-99. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
-100. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
-101. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
-102. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
-103. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
-104. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
-105. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
-106. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
-107. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
-108. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
-109. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
-110. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
-111. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
-112. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
-113. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
-114. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
-115. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
-116. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
-117. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
-118. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
-119. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
-120. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
-121. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
-122. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
-123. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
-124. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
-125. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
-126. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
-127. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
-128. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
-129. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
-130. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
-131. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
-132. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
-133. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
-134. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
-135. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
-136. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
-137. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
-138. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
-139. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
-140. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
-141. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
-142. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
-143. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
-144. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
-145. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
-146. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
-147. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
-148. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
-149. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
-150. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
-151. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
-152. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
-153. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
-154. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
-155. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
-156. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
-157. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
-158. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
-159. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
-160. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
-161. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-162. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
-163. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
-164. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
-165. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
-166. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
-167. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
-168. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
-169. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
-170. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
-171. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
-172. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
-173. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
-174. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
-175. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
-176. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-177. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
-178. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
-179. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
-180. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
-181. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
-182. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
-183. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
-184. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
-185. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
-186. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
-187. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
-188. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
-189. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
-190. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
-191. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
-192. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
-193. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
-194. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
-195. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
-196. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
-197. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
-198. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
-199. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
-200. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
-201. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
-202. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
-203. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
-204. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
-205. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
-206. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
-207. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
-208. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
-209. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
-210. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
-211. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
-212. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
-213. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-214. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
-215. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
-216. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
-217. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
-218. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
-219. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
-220. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
-221. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-222. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-223. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-224. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-225. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-226. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-227. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-228. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-229. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-230. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-231. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-232. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-233. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-234. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-235. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-236. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-237. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-238. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-239. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-240. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-241. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-242. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-243. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-244. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-245. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-246. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+10. [Prenatal Growth: Periods of Ovum, Embryo and Fetus](#growth_ch12_prenatal_periods) - *Growth and Development*
+11. [Development of the Face, Lips, Eyes, Tongue and Palate](#growth_ch12_face_palate) - *Growth and Development*
+12. [Prenatal and Postnatal Growth of the Maxilla](#growth_ch12_maxilla) - *Growth and Development*
+13. [Prenatal and Postnatal Growth of the Mandible and TMJ](#growth_ch12_mandible) - *Growth and Development*
+14. [Neonatal Skeleton, Skull, Fontanelles and Body Proportions](#growth_ch12_neonatal_skull) - *Growth and Development*
+15. [The Newborn: Face, Mouth, External Features and Reflexes](#growth_ch12_newborn_features) - *Growth and Development*
+16. [Evolution of Dentition and Development of Teeth](#dent_ch14_evolution_development) - *Developing Dentition*
+17. [Tooth Eruption: Definitions, Phases and Tissue Changes](#dent_ch14_eruption_phases) - *Developing Dentition*
+18. [Theories of Tooth Eruption and Eruption Rhythm](#dent_ch14_eruption_theories) - *Developing Dentition*
+19. [Shedding of Deciduous Teeth](#dent_ch14_shedding) - *Developing Dentition*
+20. [Chronology of the Human Dentition](#dent_ch14_chronology) - *Developing Dentition*
+21. [Dental Age and Factors Affecting Development of the Dentition](#dent_ch14_dental_age_factors) - *Developing Dentition*
+22. [Teething: History, Signs and Symptoms](#dent_ch15_teething_signs) - *Developing Dentition*
+23. [Management of Teething](#dent_ch15_teething_management) - *Developing Dentition*
+24. [Eruption Hematoma, Eruption Sequestrum and Other Teething Problems](#dent_ch15_eruption_problems) - *Developing Dentition*
+25. [Natal and Neonatal Teeth](#dent_ch15_natal_neonatal) - *Developing Dentition*
+26. [Predentate Period and Gum Pads](#dent_ch16_gum_pads) - *Developing Dentition*
+27. [Primary Dentition: Features, Spacing and Arch Dimensions](#dent_ch16_primary_dentition) - *Developing Dentition*
+28. [Terminal Planes and Establishment of the First Permanent Molar Relation](#dent_ch16_terminal_planes) - *Developing Dentition*
+29. [Mixed Dentition: Transitional Periods, Incisor Liability and Leeway Space](#dent_ch16_mixed_dentition) - *Developing Dentition*
+30. [Ugly Duckling Stage and Self-Correcting Anomalies](#dent_ch16_self_correcting) - *Developing Dentition*
+31. [Permanent Dentition and Andrews' Six Keys of Occlusion](#dent_ch16_permanent_andrews) - *Developing Dentition*
+32. [Morphology of Primary Incisors and Canines](#dent_ch17_anterior_morphology) - *Developing Dentition*
+33. [Morphology of Primary Molars](#dent_ch17_molar_morphology) - *Developing Dentition*
+34. [Developmental Disturbances: Number and Size of Teeth](#dent_ch17_number_size) - *Developing Dentition*
+35. [Developmental Disturbances: Shape of Teeth](#dent_ch17_shape) - *Developing Dentition*
+36. [Developmental Disturbances: Structure of Teeth](#dent_ch17_structure) - *Developing Dentition*
+37. [Child Psychology: Definitions, Aims, Classification of Theories and Approaches](#behav_ch18_definitions_theories) - *Behaviour Management*
+38. [Freud's Psychoanalytic (Psychosexual) Theory](#behav_ch18_freud) - *Behaviour Management*
+39. [Erikson's Psychosocial Theory (Theory of Developmental Tasks)](#behav_ch18_erikson) - *Behaviour Management*
+40. [Piaget's Theory of Cognitive Development](#behav_ch18_piaget) - *Behaviour Management*
+41. [Learning Theories: Classical Conditioning, Operant Conditioning and Social Learning](#behav_ch18_learning_theories) - *Behaviour Management*
+42. [Maslow's Hierarchy of Needs, Mahler's Theory and Comparison of Psychological Theories](#behav_ch18_maslow_mahler) - *Behaviour Management*
+43. [Emotional Development in Children: Emotions, Types of Cry and Anger](#behav_ch19_emotions) - *Behaviour Management*
+44. [Fear, Anxiety and Phobia: Definitions, Fear-related Patterns, Types and Development](#behav_ch19_fear_anxiety_phobia) - *Behaviour Management*
+45. [Dental Fear: Etiology, Determinants, Prevalence and Management](#behav_ch19_dental_fear) - *Behaviour Management*
+46. [Self-report Dental Anxiety Scales: DAS, MDAS, DFS, CFSS-DS, DAQ and STAI](#behav_ch20_self_report_scales) - *Behaviour Management*
+47. [Observational and Picture Scales: Venham, Facial Image Scale, Smiley Faces, Anxiety Thermometer and Dental Fear Picture Test](#behav_ch20_observational_picture_scales) - *Behaviour Management*
+48. [Behaviour Management: Definitions, Objectives and Word Pictures of the Preschool Child](#behav_ch21_definitions_word_pictures) - *Behaviour Management*
+49. [Factors Influencing Child Behaviour in the Dental Office and the Role of the Dentist](#behav_ch21_factors_dentist_role) - *Behaviour Management*
+50. [Maternal Influence, Parental Presence and Parent-Child Separation](#behav_ch21_maternal_influence) - *Behaviour Management*
+51. [Classification of Child Behaviour in the Dental Office: Frankl, Wright, Lampshire, Wilson and Pinkham](#behav_ch21_classification_behaviour) - *Behaviour Management*
+52. [Behaviour Management Techniques: Classification, Preappointment Modification, Communication and Tell-Show-Do](#behav_ch21_communication_tsd) - *Behaviour Management*
+53. [Behaviour Modification: Desensitization, Modeling, Behaviour Shaping, Contingency Management and Retraining](#behav_ch21_behaviour_modification) - *Behaviour Management*
+54. [Distraction, Coping, Audio Analgesia, Biofeedback, Humor and Hypnosis](#behav_ch21_distraction_coping_hypnosis) - *Behaviour Management*
+55. [Voice Control, Hand Over Mouth Exercise and Protective Stabilization](#behav_ch21_voice_control_home_restraint) - *Behaviour Management*
+56. [Conscious Sedation: Definitions, Objectives, Patient Selection and Clinical Guidelines](#behav_ch22_definitions_guidelines) - *Behaviour Management*
+57. [Routes of Conscious Sedation and Table of Oral, Intramuscular and Intravenous Agents](#behav_ch22_routes_sedation) - *Behaviour Management*
+58. [Nitrous Oxide-Oxygen Inhalation Sedation (Relative Analgesia)](#behav_ch22_nitrous_oxide) - *Behaviour Management*
+59. [Drugs Used for Conscious Sedation: Opioids, Benzodiazepines, Barbiturates, Chloral Hydrate, Propofol and Ketamine](#behav_ch22_sedative_drugs) - *Behaviour Management*
+60. [Reversal Agents and Complications of Moderate and Deep Sedation](#behav_ch22_reversal_complications) - *Behaviour Management*
+61. [General Anesthesia and Premedication for the Child Dental Patient](#behav_ch22_general_anesthesia) - *Behaviour Management*
+62. [The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations](#behav_ch23_dentally_handicapped_shcn) - *Behaviour Management*
+63. [Behavior Management of the Child with Mental Retardation and Cerebral Palsy](#behav_ch23_mental_retardation_cerebral_palsy) - *Behaviour Management*
+64. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
+65. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
+66. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
+67. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
+68. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
+69. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
+70. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
+71. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
+72. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
+73. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
+74. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
+75. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
+76. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
+77. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
+78. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
+79. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
+80. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
+81. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
+82. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
+83. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
+84. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
+85. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
+86. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
+87. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
+88. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
+89. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
+90. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
+91. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
+92. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
+93. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
+94. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
+95. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
+96. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
+97. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
+98. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
+99. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
+100. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
+101. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
+102. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
+103. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
+104. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
+105. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
+106. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
+107. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
+108. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
+109. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
+110. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
+111. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
+112. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
+113. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
+114. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
+115. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
+116. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
+117. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
+118. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
+119. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
+120. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
+121. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
+122. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
+123. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
+124. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
+125. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
+126. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
+127. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
+128. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
+129. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
+130. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
+131. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
+132. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
+133. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
+134. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
+135. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
+136. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
+137. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
+138. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
+139. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
+140. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
+141. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
+142. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
+143. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
+144. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
+145. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
+146. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
+147. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
+148. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
+149. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
+150. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
+151. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
+152. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
+153. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
+154. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
+155. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
+156. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
+157. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
+158. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
+159. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
+160. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
+161. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
+162. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
+163. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
+164. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
+165. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
+166. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
+167. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
+168. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+169. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+170. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+171. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+172. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+173. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+174. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
+175. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
+176. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
+177. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
+178. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
+179. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
+180. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
+181. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
+182. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
+183. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+184. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+185. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
+186. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
+187. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
+188. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
+189. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
+190. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
+191. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
+192. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
+193. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
+194. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
+195. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
+196. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
+197. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
+198. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
+199. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
+200. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
+201. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
+202. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
+203. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
+204. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
+205. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
+206. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
+207. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
+208. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
+209. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
+210. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
+211. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
+212. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
+213. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
+214. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
+215. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
+216. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
+217. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
+218. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
+219. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
+220. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+221. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+222. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+223. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+224. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
+225. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
+226. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
+227. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
+228. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+229. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+230. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+231. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+232. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+233. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+234. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+235. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+236. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+237. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+238. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+239. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+240. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+241. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+242. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+243. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+244. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+245. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+246. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+247. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+248. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+249. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+250. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+251. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+252. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -1834,6 +1840,1102 @@ Draw genome and environment on the left, their arrows to the five factors in the
 - Define neurotrophism. (Answer: Nerve control of skeletal growth by transmission of a substance through its axons [TPD p108].)
 - Name its three types. (Answer: Neuroepithelial, neurovisceral, neuromuscular [TPD p108].)
 - What does TOP say of the neurotrophic effect? (Answer: Reported to be negligible [TOP p78].)
+
+
+---
+
+<a id='growth_ch12_prenatal_periods'></a>
+## Prenatal Growth: Periods of Ovum, Embryo and Fetus
+**Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Prenatal growth is 5000 times the postnatal growth (TPD Reference, p110).
+- Three periods: ovum (first week), embryo (to the eighth week), fetus (TPD p110-111).
+- Embryo: presomite 8 to 21 days, somite 21 to 31, postsomite 32 to 56 (TPD p112-113).
+- Fertilization takes place in the ampulla of the uterine tube (TPD p111).
+- Prenatal life is 40 weeks; the fetus is considered viable after 28 weeks (TOP Reference, p44).
+- Dental lamina forms at 24 to 25 days (TOP p50); tooth buds of primary teeth at 6 weeks (TOP p49).
+- The second trimester is relatively safe for dental treatment of the mother (TOP p49).
+
+> [!TIP]
+> **Clinical Pearl:** Treat the pregnant mother in the second trimester. In the first, the embryo is sensitive to genetic, intra and extrauterine insults; at the end of the third there is an increased risk of hypoxia to the fetus (TOP p49, p51).
+
+> [!NOTE]
+> **Layman's Intuition — Laying the Foundation:**
+> A mistake while the foundation is poured changes the whole house. The same mistake while painting is a small repair.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the periods of prenatal growth with the main events of each.
+* **Short Notes (5 Marks each):** (a) Period of ovum; (b) Somite period; (c) Trimesters and dental treatment; (d) Fetal growth changes by month.
+* **Brief Answers (2 Marks each):** (1) Morula; (2) Blastocyst; (3) Prechordal plate; (4) Quickening; (5) Vernix caseosa.
+
+*The chapter's own questionnaire (TPD Reference, p120) asks for the prenatal growth of the face, the postnatal growth of maxilla and of mandible, and the development of the palate.*
+
+
+#### 2. Periods and Definitions
+
+Growth has a prenatal and a postnatal period; the prenatal is the more dynamic, with growth **5000 times** that of the postnatal era *(TPD Reference, p110)*.
+
+| Period | Time | Note |
+| :--- | :--- | :--- |
+| **Ovum** (preimplantation) | First seven days | The ovum cleaves and attaches to the intrauterine wall *(TPD p110)* |
+| **Embryo** | End of first week till the eighth week | Presomite, somite and postsomite *(TPD p111)* |
+| **Fetus** | After the embryo; from the 9th week *(TOP Reference, p49)* | Rapid proliferation and differentiation |
+
+> **Spermatogenesis:** "It is the process of forming of spermatozoa in the walls of seminiferous tubules of testes" *(TPD p110)*
+
+> **Oogenesis:** "Process of formation of ovum by cells called oogonia" *(TPD p110)*
+
+> **Fertilization:** "It is the process in which male and female gamete fuse to form a zygote and fertilization takes place in ampulla of uterine tube" *(TPD p111)*
+
+
+#### 3. Period of Ovum: Events
+
+*(TPD Reference, p110-111)*
+
+1. **Spermatogenesis.**
+2. **Oogenesis.**
+3. **Ovulation:** the follicle enlarges, forms a bulge on the ovary surface and ruptures to shed the **ovum** (printed "to shed the ovary").
+4. **Fertilization** in the ampulla.
+5. **Cleavage:** mitotic divisions decrease cell size and increase cell number, three days after fertilization, as the embryo is about to enter the uterus. The **morula**: inner cell mass gives the **embryo proper**, outer cell mass contributes to the **placenta**.
+6. **Blastocyst:** fluid penetrates the morula in the uterine cavity and the spaces become one cavity.
+7. **Implantation:** at the **end of the first week**, trophoblast cells invade the epithelium.
+
+**TOP** *(TOP Reference, p44-45)*: fertilization within **24 hours** of ovulation; cleavage after **30 hours**; morula at 72 hours; implantation by **3 to 5 days**.
+
+**Difference:** implantation is at the end of the first week in TPD and by 3 to 5 days in TOP.
+
+
+#### 4. Period of Embryo in Three Stages
+
+| Stage | Days | Events (TPD Reference, p112-113) |
+| :--- | :--- | :--- |
+| **Presomite** | 8 to 21 | Trophoblast and embryoblast; embryoblast gives epiblast and hypoblast, a two layered germ disc (8 days); disc of ectoderm and endoderm (2 weeks); axis established; **prechordal plate** at the head end, which organizes the head; **primitive streak** forms the mesoderm (3 weeks) |
+| **Somite** | 21 to 31 | Ectoderm at the head end forms the **neural plate**; major organs and tissues differentiate, so the embryo is **susceptible to environmental influences** |
+| **Postsomite** | 32 to 56 | External features and **branchial arches**; facial features recognizable; the embryo is now called a fetus |
+
+
+#### 5. Embryo Week by Week
+
+*(TOP Reference, p44 and p49)*
+
+| Week | Events |
+| :--- | :--- |
+| **1 to 2** | Presomite embryo; bilaminar disc of ectoderm and endoderm; amniotic cavity and yolk sac; prochordal plate marks the future cranial region and primitive mouth |
+| **3** | First missed menstrual period; gastrulation gives intra-embryonic mesoderm (**trilaminar disc**); primitive streak; notochord; head and tail folds; paraxial mesoderm condenses for the somites; primitive heart tube by the end. **Cardiovascular system is the first to reach its functional stage.** Head is **1/2** of body length |
+| **4** | Neural tube; C-shaped disc; all major organs start from the 3 germ layers; foregut, midgut, hindgut; **3 pairs of branchial arches** by the 24th day; **dental lamina**; upper limb buds on the 27th day; crown rump length 4 to 5 mm |
+| **5** | Major head development; 4 branchial arches; 2nd arch overgrows the 3rd and 4th to form cervical sinuses; hand plates; otic placodes and optic vesicles; heart beat detectable by ultrasound; 42 to 44 pairs of somites; lower limb buds; twitching |
+| **6** | Primitive nose, **philtrum and primary palate**; auricular hillocks; retinal pigment; reflex response to touch; **tooth buds of primary teeth**; cranium to face ratio **40:1**; crown rump length 21 to 23 mm |
+| **7** | Eyelids begin; midgut herniation; blood supply of the face changes from the **internal to the external carotid**: the **critical period** |
+| **8, beginning** | Hands short and webbed; eyes open; stubby tail; scalp vascular plexus a band around the head |
+| **8, end** | Gross structure of the nervous system; tail gone; eyelids fused; gonads formed but external genitalia not distinguishable; first purposeful limb movements, not felt by the mother till about the 17th week |
+
+
+#### 6. Embryonic Events by Day and Length
+
+*(Table 2.1, TOP Reference, p50)*
+
+| Days | Length | Features |
+| :--- | :--- | :--- |
+| **14-15** | 0.2 mm | Primitive streak |
+| **16-18** | 0.4 mm | Notochordal process; haemopoietic cells in the yolk sac |
+| **19-20** | 1-20 mm (as printed; probably 1-2.0) | Intraembryonic mesoderm; primitive streak complete; umbilical vessels and cranial neural folds |
+| **20-21** | 2.0-3.0 mm | Cranial neural folds develop; elevated embryonic bud; primitive heart |
+| **22-23** | 3.0-3.5 mm | Neural folds fuse in the cervical region; neuropores open; **first and second visceral arches**; heart tube begins to fold |
+| **24-25** | 3.0-4.5 mm | Cephalocaudal folding; cranial neuropore closes; optic vesicles and placodes; **dental lamina** |
+| **26-27** | 3.5-5.0 mm | Caudal neuropore closed; upper limb buds; 3rd arches |
+| **28-30** | 4.0-6.0 mm | 4th arch; hindlimb buds; optic vesicle and lens placode |
+| **31-35** | 7.0-10.0 mm | Forelimb pads paddle shaped; **nasal pits**; C-shaped embryo |
+| **35-42** | 9.0-14.0 mm | Brain vesicles prominent; umbilical herniation; external auricle |
+| **43-49** | 13.0-22.0 mm | Retinal pigment; eyelids; **maxillary swellings fuse with medial nasal swellings as upper lip** |
+| **50-56** | 21.0-31.0 mm | Limbs elongate and bend; **face becomes human like**, tail disappears |
+
+**Conflict inside TOP:** crown rump length at 6 weeks is 21 to 23 mm in the text *(p49)* but 9 to 14 mm at 35 to 42 days in the table *(p50)*.
+
+
+#### 7. Period of Fetus Week by Week
+
+*(TOP Reference, p49 and p51)*
+
+| Week | Events |
+| :--- | :--- |
+| **9** | Fetal period begins; crown rump length 3 cm, weight 8 g |
+| **10** | External genitalia distinguishable |
+| **12** | Erythropoiesis falls in the liver and begins in the spleen; primary ossification centers, especially in skull and long bones, by the end |
+| **13 to 15** | Breathing and swallowing motions; **crown calcification of primary incisors and 1st molar**; condyle, coronoid and angle of mandible distinct |
+| **17 to 20** | Primordial follicles and oogonia in the ovaries; brown fat; **sucking reflex**; calcification of **canines and second molar**; myelination begins |
+| **20** | Lanugo and head hair; vernix caseosa; usual lower limit of fetal viability |
+| **24** | Lung surfactant; histodifferentiation gives ameloblasts and odontoblasts; second trimester ends |
+| **25** | Third trimester begins; 900 g, 25 cm |
+| **28** | Eyes reopen; grasp reflex well developed; head turns down; 1000 to 1300 g, 35 cm |
+| **30** | Reddish and wizened: thin skin, little fat |
+| **36 to 38** | Fat develops rapidly: red, smooth, plump. Head (printed "Hand") forms **1/3** of body length; cranium to face **8:1** |
+| **At birth** | Length 45 to 50 cm; weight 3200 g (2.5 to 4.5 kg, 5.5 to 10 lb); head circumference 35 cm |
+
+**Print points:** 45 to 50 cm is printed as "30 inches" but is about 18 to 20 inches. Viability is after 28 weeks on p44 and 20 weeks as the lower limit on p49.
+
+
+#### 8. Trimesters and Dental Treatment
+
+*(TOP Reference, p49 and p51)*
+
+| Trimester | Weeks | What to know | Dental treatment |
+| :--- | :--- | :--- | :--- |
+| **First** | 1 to 12 | Embryo sensitive to insults: miscarriage, deafness, mental retardation, congenital heart disease, cataract, **orofacial anomalies** from radiation, infection, mechanical or psychological trauma | Extra, not in the source: emergencies only |
+| **Second** | To 24 | Rapid body system growth | **Relatively safe** |
+| **Third** | From 25 | Increased risk of **hypoxia** at the end | Not without utmost care |
+
+
+#### 9. Fetal Growth Changes by Month
+
+*(TOP Reference, p52-54)*
+
+| End of month | Changes |
+| :--- | :--- |
+| **1st** | Neck longer; upper lip and nostrils form; palate incomplete; **enamel organs from the dental lamina**; external ears, eyelids and limbs developing; skeleton, viscera and kidneys begin; heart starts beating |
+| **2nd** | Eyes far apart, eyelids fused, nose flat; ossification begins; digits well formed; major blood vessels |
+| **3rd** | Eyes almost fully developed; bridge of nose; external ears; nails; umbilical protrusion reduced; heart beat detectable |
+| **4th** | Head large; human features; hair on head; skin bright pink; joints begin; ear on the side of the head |
+| **5th** | Head less disproportionate; lanugo; sebaceous glands give the cheesy covering; fetal movement, **"quickening"** |
+| **6th** | Eyelids separate, eyelashes form; skin wrinkled and pink |
+| **7th** | Head and body more proportionate; eyebrows; pupillary (printed "papillary") membrane separates; more plump |
+| **8th** | Subcutaneous fat; testes descend; bones of the head soft; lanugo lost except eyelids, eyebrows, scalp; umbilicus more central; survival much more likely |
+| **9th** | More fat; lanugo shed; nails reach beyond the finger tips |
+
+**Length and weight** *(Table 2.2, TOP p53)*
+
+| Weeks | Month | Crown-rump length (cm) | Weight (g) |
+| :--- | :--- | :--- | :--- |
+| **9-12** | 3 | 5-8 | 10-45 |
+| **13-16** | 4 | 9-14 | 60-200 |
+| **17-20** | 5 | 15-19 | 250-450 |
+| **21-24** | 6 | 20-23 | 500-820 |
+| **25-28** | 7 | 24-27 | 900-1300 |
+| **29-32** | 8 | 28-30 | 1400-2100 |
+| **33-36** | 9 | 31-34 | 2200-2900 |
+| **At birth** | "35-36" | "45-50" | 3400+ |
+
+**Probable misprint:** in the last row the columns have slipped; 35 to 36 cm is the crown-rump length and 45 to 50 cm the full length.
+
+
+#### 10. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** first system to function? **Cardiovascular** *(TOP p44)*.
+* **Catch question:** why is the 7th week critical for clefts? The blood supply of the face changes from the **internal to the external carotid** artery *(TOP p49)*.
+* **Catch question:** which stage is most open to teratogens? The **somite** period, when organs differentiate *(TPD p112)*.
+* **Cranium to face:** 40:1 at 6 weeks, 8:1 near birth *(TOP p49, p51)*.
+
+
+#### 11. Must-Draw Diagram: Prenatal Time Line
+
+Draw a 40 week line with the three periods and three trimesters, and mark dental lamina, tooth buds, palate fusion and first calcification. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Ovum, Embryo and Fetus (TPD p110-113; TOP p44-51)
+
+| Feature | Ovum | Embryo | Fetus |
+| --- | --- | --- | --- |
+| Time | First 7 days | End of week 1 to week 8 | Week 9 to birth |
+| Main event | Cleavage and implantation | Germ layers and organs form | Growth and maturation |
+| Dental event | None | Dental lamina, tooth buds | Calcification of primary teeth |
+| Risk | Loss of the ovum: extra | Malformation | Hypoxia near term |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Forty week time line with periods, trimesters, dental lamina, tooth buds, palate fusion and first calcification.
+
+
+### High-Yield Viva Voce Pearls
+- How much more is prenatal growth than postnatal? (Answer: 5000 times [TPD p110].)
+- Name the three prenatal periods. (Answer: Ovum, embryo, fetus [TPD p110].)
+- Where does fertilization occur? (Answer: Ampulla of the uterine tube [TPD p111].)
+- What does the inner cell mass form? (Answer: The embryo proper [TPD p111].)
+- What does the outer cell mass form? (Answer: It contributes to the placenta [TPD p111].)
+- What is the somite period? (Answer: 21 to 31 days [TPD p112].)
+- What does the primitive streak form? (Answer: Mesoderm [TPD p112].)
+- Which plate organizes the head? (Answer: Prechordal plate [TPD p112].)
+- When does the dental lamina form? (Answer: 24 to 25 days [TOP p50].)
+- When do primary tooth buds develop? (Answer: 6th week [TOP p49].)
+- When does the face become human like? (Answer: 50 to 56 days [TOP p50].)
+- What is quickening? (Answer: Fetal movement, by the end of the fifth month [TOP p53].)
+- Which trimester is safest for dental treatment? (Answer: Second [TOP p49].)
+- When does calcification of primary incisors begin? (Answer: 13 to 15 weeks [TOP p49].)
+
+
+---
+
+<a id='growth_ch12_face_palate'></a>
+## Development of the Face, Lips, Eyes, Tongue and Palate
+**Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- The face forms around the stomatodeum from the frontonasal, maxillary and mandibular processes (TPD Reference, p113).
+- Nasal placodes sink to form nasal pits with medial and lateral nasal processes (TPD p113).
+- Upper lip: lateral part from the maxillary process, median part from the frontonasal process (TPD p115).
+- Primary palate: medial nasal and frontonasal processes; secondary palate: palatal shelves of the maxillary process (TPD p117).
+- Shelves are first directed downwards beside the tongue and fuse by about 8.5 weeks (TPD p117).
+- Anterior two-thirds of tongue: two lingual swellings and tuberculum impar; posterior third: cranial hypobranchial eminence (TPD p117).
+
+> [!TIP]
+> **Clinical Pearl:** Maxillary and medial nasal swellings fuse as the upper lip at 43 to 49 days (TOP p50) and the shelves meet by 8.5 weeks (TPD p117). Extra, not in the source: failure at the first gives cleft lip, at the second cleft palate.
+
+> [!NOTE]
+> **Layman's Intuition — Curtains and a Sofa:**
+> Two curtains cannot meet while a sofa stands between them. When the tongue drops, the shelves can close.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the prenatal development of the face. Explain the development of the palate.
+* **Short Notes (5 Marks each):** (a) Development of palate; (b) Development of tongue; (c) Development of upper lip; (d) Nasal placodes.
+* **Brief Answers (2 Marks each):** (1) Stomatodeum; (2) Frontonasal process; (3) Copula; (4) Foramen cecum; (5) Primary palate.
+
+
+#### 2. Processes of the Face
+
+*(TPD Reference, p113)*
+
+* After the head fold forms, the **developing brain** and the **pericardium** make two swellings on the ventral aspect of the embryo, separated by the **stomatodeum**.
+* Mesoderm over the forebrain proliferates and overlaps the stomatodeum to form the **frontonasal process**.
+* The **mandibular arch** forms the lateral wall of the stomatodeum. Its dorsal end buds off the **maxillary process**; its ventromedial growth is the **mandibular process**.
+
+| Process | Gives |
+| :--- | :--- |
+| **Frontonasal** | Median part of upper lip; nose; with the medial nasal process, primary palate *(TPD p115, p117)* |
+| **Medial and lateral nasal** | Borders of the nasal pits; fuse with the maxillary process *(TPD p113)* |
+| **Maxillary** | Lateral part of upper lip; maxilla; palatal shelves *(TPD p115, p117)* |
+| **Mandibular** | Lower jaw and lower lip *(TPD p115)* |
+
+**Dated stages** *(Fig. 2.6, TOP Reference, p48)*: 24th day stomodeum, branchial arches and heart prominence; 28th day lens and nasal placodes; 31st day nasal pit and nasolacrimal groove; 35th day medial and lateral nasal prominences; 48th day medial nasal prominences merge with each other and with the lateral prominences; 14 weeks the intermaxillary segment forms the **philtrum**.
+
+
+#### 3. Development of the Nose
+
+*(TPD Reference, p113 and p115)*
+
+1. Bilateral ectodermal thickenings over the frontonasal process: **nasal placodes**.
+2. The placodes sink: **nasal pits**, with raised edges, the **medial and lateral nasal processes**.
+3. The maxillary processes fuse with the lateral and medial nasal processes, which also fuse with each other, cutting the pits off from the stomatodeum: **external nares**.
+4. The maxillary processes grow and the frontonasal process narrows, so the nares come close together.
+5. A horse-shoe shaped ridge connects the nasal pits to the olfactory apparatus and forms the nose.
+
+
+#### 4. Lips, Cheeks and Eyes
+
+* **Lower lip and jaw:** mandibular processes of both sides fuse in the midline *(TPD Reference, p115)*.
+* **Upper lip:** lateral part from the **maxillary process**, median part from the **frontonasal process** *(TPD p115)*. TOP names the partner more exactly: maxillary swellings fuse with **medial nasal** swellings, 43 to 49 days *(TOP Reference, p50)*.
+* **Cheeks:** the stomatodeum, now the mouth, is very broad at first; progressive fusion of the maxillary and mandibular processes narrows it and forms the cheeks *(TPD p115)*.
+* **Eyes:** the **lens placode**, an ectodermal thickening on the ventrolateral side of the forebrain, sinks from the surface. The eyes first look **laterally**, between the maxillary and lateral nasal processes, and come forward as the frontonasal process narrows *(TPD p115)*.
+
+
+#### 5. Development of the Tongue
+
+*(TPD Reference, p116-117)*
+
+* Two **lingual swellings** from the medial part of the mandibular arch, separated by the median **tuberculum impar**.
+* Epithelium of the tuberculum impar grows down as the **thyroglossal duct**, marked by the **foramen cecum**.
+* **Hypobranchial eminence**, medial to the 2nd, 3rd and 4th arches, has a cranial and a caudal part.
+
+| Part of tongue | Source |
+| :--- | :--- |
+| **Anterior two-thirds** | Two lingual swellings and tuberculum impar |
+| **Posterior one-third** | Cranial part of the hypobranchial eminence (**copula**) |
+
+
+#### 6. Development of the Palate
+
+*(TPD Reference, p117)*
+
+1. At first the oronasal cavity is bounded in front by the **primary palate** and filled mainly by the **tongue**.
+2. **Primary palate:** from the **medial nasal and frontonasal** processes. TOP dates it to the **6th week** *(TOP Reference, p49)*.
+3. **Secondary palate:** starts at the **8th week** of intrauterine life from the palatal shelves of the maxillary processes, with a contribution from the frontonasal process.
+4. The shelves are first directed **downwards** on each side of the tongue.
+5. At the **end of the 7th week** the tongue moves down and the shelves begin to grow toward each other.
+6. By **8.5 weeks** the shelves are in close approximation and fuse with each other and with the primary palate, first in the **central region**, then anteriorly and posteriorly.
+
+| | Primary palate | Secondary palate |
+| :--- | :--- | :--- |
+| **Source** | Medial nasal and frontonasal processes | Palatal shelves of maxillary processes |
+| **Time** | 6th week (TOP) | 8th week; closure about 8.5 weeks |
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** what stands between the shelves at first? The **tongue** *(TPD p117)*.
+* **Catch question:** where does palatal fusion start? The **central** region *(TPD p117)*.
+* **Catch question:** what does the foramen cecum mark? The origin of the **thyroglossal duct** *(TPD p116)*.
+* **Catch question:** which process forms both the lateral upper lip and the palatal shelves? The **maxillary process** *(TPD p115, p117)*.
+
+
+#### 8. Must-Draw Diagram: Facial Processes and Palatal Shelves
+
+Draw the front of the embryo's face with the frontonasal, medial and lateral nasal, maxillary and mandibular processes around the stomatodeum; beside it draw two coronal views: shelves down beside the tongue, then shelves fused above it. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Primary versus Secondary Palate (TPD p117; TOP p49)
+
+| Feature | Primary palate | Secondary palate |
+| --- | --- | --- |
+| Origin | Medial nasal and frontonasal processes | Maxillary palatal shelves |
+| Time | 6th week | 8th week, closed by about 8.5 weeks |
+| Obstacle | None | Tongue must descend first |
+
+
+##### Anterior versus Posterior Tongue (TPD p117)
+
+| Feature | Anterior two-thirds | Posterior one-third |
+| --- | --- | --- |
+| Source | Lingual swellings and tuberculum impar | Cranial hypobranchial eminence |
+| Arch | First | Medial to 2nd, 3rd and 4th arches |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Embryonic face with its processes, and two coronal views of the palatal shelves before and after the tongue descends.
+
+
+### High-Yield Viva Voce Pearls
+- What separates the brain and pericardial swellings? (Answer: The stomatodeum [TPD p113].)
+- How is the frontonasal process formed? (Answer: Mesoderm over the forebrain proliferates and overlaps the stomatodeum [TPD p113].)
+- From which arch does the maxillary process arise? (Answer: Mandibular, the first arch [TPD p113].)
+- What are nasal placodes? (Answer: Bilateral ectodermal thickenings over the frontonasal process [TPD p113].)
+- What forms the median part of the upper lip? (Answer: Frontonasal process [TPD p115].)
+- What forms the lateral part of the upper lip? (Answer: Maxillary process [TPD p115].)
+- How are cheeks formed? (Answer: Fusion of maxillary and mandibular processes narrows the mouth [TPD p115].)
+- Where do the eyes first face? (Answer: Laterally [TPD p115].)
+- What forms the anterior two-thirds of the tongue? (Answer: Two lingual swellings and tuberculum impar [TPD p117].)
+- What is the copula? (Answer: Cranial part of the hypobranchial eminence [TPD p117].)
+- What forms the primary palate? (Answer: Medial nasal and frontonasal processes [TPD p117].)
+- When does secondary palate formation start? (Answer: 8th week [TPD p117].)
+- By when do the shelves approximate? (Answer: 8.5 weeks [TPD p117].)
+
+
+---
+
+<a id='growth_ch12_maxilla'></a>
+## Prenatal and Postnatal Growth of the Maxilla
+**Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- The maxilla ossifies in the mesenchyme of the maxillary process of the first arch (TPD Reference, p115).
+- It develops in membranous tissue at the end of the sixth fetal week (TOP Reference, p59).
+- Postnatal growth: primary and secondary displacement, sutures and surface remodelling (TPD p117).
+- Primary displacement: tuberosity growth carries the maxilla anteriorly (TPD p118).
+- Secondary displacement: the growing cranial base pushes it downward and forward (TPD p118).
+- Height: sutures and alveolar process; width: median suture; length: tuberosity (TOP p76-78).
+
+> [!TIP]
+> **Clinical Pearl:** Bone added at the tuberosity makes room for the third molar (TPD p118), so posterior arch length still increases while the anterior surface resorbs (TOP p78).
+
+> [!NOTE]
+> **Layman's Intuition — Pushing Off a Wall:**
+> Stand with your back to a wall and push: you go forward although the push went backward.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the postnatal growth of the maxilla.
+* **Short Notes (5 Marks each):** (a) Primary and secondary displacement; (b) Remodelling of the maxilla; (c) Growth in maxillary height, width and length.
+* **Brief Answers (2 Marks each):** (1) Craniomaxillary sutures; (2) Growth at the tuberosity; (3) Maxilla at birth.
+
+
+#### 2. Prenatal Development
+
+*(TPD Reference, p115)*
+
+* Center of ossification in the **mesenchyme of the maxillary process** of the first arch.
+* Bone spreads **posteriorly** below the orbit toward the zygoma and **anteriorly** toward the incisor region.
+* It also spreads downward to form the **lateral alveolar plate**; with the medial alveolar plate, which forms the body of the maxilla, it makes a **trough** that encloses the tooth germs in bony crypts.
+* **Secondary cartilages**, such as the malar cartilage, help.
+
+**TOP** *(TOP Reference, p59)*: membranous tissue, end of the **sixth fetal week**. Joined to the neurocranium directly at the **frontomaxillary** sutures and indirectly through the nasal, lacrimal and ethmoid bones, the nasal septum with the vomer, the palatine bone and the zygomatic arch, mostly edge to edge.
+
+
+#### 3. Mechanisms of Postnatal Growth
+
+| Mechanism | What happens | Source |
+| :--- | :--- | :--- |
+| **Primary displacement** | Growth in the maxillary **tuberosity**, posteriorly, makes the maxilla move **anteriorly** | TPD Reference, p118 |
+| **Secondary displacement** | The growing **cranial base** presses on the nasomaxillary complex and displaces it **downward and forward** | TPD p118 |
+| **Growth at sutures** | Downward and forward displacement; frontomaxillary, frontonasal, zygomaticotemporal, zygomaticomaxillary and pterygopalatine sutures | TPD p118 |
+| **Surface remodelling** | Selective deposition and resorption | TPD p118 |
+
+**TOP** *(TOP Reference, p76 and p78)*: the mechanisms are the **sutures, nasal septum, periosteal and endosteal surfaces and alveolar processes**. Two interrelated events: a **shift in position** and an **enlargement** of the complex. Its position depends on growth at the **spheno-occipital and sphenoethmoidal synchondroses**. The face grows by several movements away from each other, so it is incorrect to assume that growth is only forward and downward.
+
+
+#### 4. Remodelling, Surface by Surface
+
+*(TPD Reference, p118)*
+
+| Site | Change | Purpose |
+| :--- | :--- | :--- |
+| **Orbital rim** | Resorption on the lateral surface, deposition on the external surface | Lateral movement of the eyeball |
+| **Floor of orbit** | Deposition on superior, lateral and anterior surfaces | |
+| **Maxillary tuberosity** | Deposition on the posterior aspect | Room for the **3rd molar** |
+| **Lateral wall of nose** | Resorption | Larger nasal cavity |
+| **Zygomatic bone** | Resorption on the anterior, deposition on the posterior surface | |
+| **Alveolar margins** | Deposition | Accommodates the teeth |
+
+**Palate** *(TOP Reference, p79)*: grows downward by deposition on the entire **oral** side and resorption on the **nasal** side.
+
+**Premaxilla** *(TOP p79)*: grows downward by resorption of the **labial** periosteal surface with deposition on the endosteal side and the lingual surface. This gives a slight **recession** of the incisor area, also seen in the mandible.
+
+
+#### 5. Growth in Height, Width and Length
+
+*(TOP Reference, p76 and p78)*
+
+| Dimension | How |
+| :--- | :--- |
+| **Height** | Sutural growth toward the frontal and zygomatic bones; apposition in the alveolar process; nasal floor lowered by resorption while the hard palate gains bone |
+| **Width** | **Median suture** is more important than appositional remodelling; divergence of the alveolar processes as they grow vertically also adds width |
+| **Length** | After about the **second year**, by apposition at the **tuberosity** and sutural growth toward the palatine bone; surface resorption anteriorly |
+
+Growth takes place in a **posterior** direction while the whole bone is repositioned **forward**, as in the mandible.
+
+
+#### 6. Age Changes in the Maxilla
+
+| | At birth | In the adult |
+| :--- | :--- | :--- |
+| **Greatest diameters** | Transverse and anteroposterior | **Vertical**, from the alveolar process and sinus |
+| **Body** | Little more than the alveolar process; tooth sockets almost reach the floor of the orbit | Enlarged with the sinus |
+| **Frontal process** | Well marked | |
+| **Maxillary sinus** | A mere furrow on the lateral wall of the nasal cavity | Large |
+
+*(TOP Reference, p78-79)*
+
+**Newborn** *(TOP p59)*: maxillary body almost filled with developing teeth; alveolar process faint; palate weakly curved; orbital cavities practically complete; sinuses slit-like.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** the tuberosity grows backward, so why does the maxilla go forward? It pushes against the structures behind: **primary displacement** *(TPD p118)*.
+* **Catch question:** which displacement is caused by the cranial base? **Secondary** *(TPD p118)*.
+* **Catch question:** most important site for maxillary width? The **median suture** *(TOP p78)*.
+* **Catch question:** which side of the palate resorbs? The **nasal** side *(TOP p79)*.
+
+
+#### 8. Must-Draw Diagram: Maxillary Remodelling
+
+Draw a side view of the maxilla with plus signs at the tuberosity, oral side of the palate and alveolar margin, minus signs on the nasal floor and anterior surface, and an arrow downward and forward. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Primary versus Secondary Displacement (TPD p118)
+
+| Feature | Primary | Secondary |
+| --- | --- | --- |
+| Caused by | Growth of the bone itself, at the tuberosity | Growth of the cranial base |
+| Direction | Anterior | Downward and forward |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Side view of the maxilla with deposition and resorption signs and a downward and forward displacement arrow.
+
+
+### High-Yield Viva Voce Pearls
+- Where does the maxilla ossify? (Answer: In mesenchyme of the maxillary process of the first arch [TPD p115].)
+- When does the maxilla develop? (Answer: End of the sixth fetal week [TOP p59].)
+- Name a secondary cartilage of the maxilla. (Answer: Malar cartilage [TPD p115].)
+- Name the mechanisms of postnatal maxillary growth. (Answer: Primary and secondary displacement, sutures, remodelling [TPD p117].)
+- What is primary displacement? (Answer: Tuberosity growth moving the maxilla anteriorly [TPD p118].)
+- What is secondary displacement? (Answer: Downward and forward movement by the growing cranial base [TPD p118].)
+- Name four craniomaxillary sutures. (Answer: Frontomaxillary, zygomaticomaxillary, zygomaticotemporal, pterygopalatine [TPD p118].)
+- Why does the lateral wall of the nose resorb? (Answer: To enlarge the nasal cavity [TPD p118].)
+- How does the zygomatic bone remodel? (Answer: Resorption in front, deposition behind [TPD p118].)
+- How does maxillary length increase? (Answer: Apposition at the tuberosity and sutural growth toward the palatine bone, after the second year [TOP p78].)
+- Which diameter is greatest in the adult maxilla? (Answer: Vertical [TOP p79].)
+- What is the maxillary sinus at birth? (Answer: A mere furrow on the lateral wall of the nasal cavity [TOP p78].)
+- Which synchondroses influence the maxilla? (Answer: Spheno-occipital and sphenoethmoidal [TOP p78].)
+
+
+---
+
+<a id='growth_ch12_mandible'></a>
+## Prenatal and Postnatal Growth of the Mandible and TMJ
+**Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Develops in relation to Meckel's cartilage, the cartilage of the first arch (TPD Reference, p115).
+- Intramembranous ossification begins in the 7th week along the lateral aspect of Meckel's cartilage (TPD p116).
+- The condylar cartilage appears in the 5th week, ossifies at about 14 weeks and fuses with the ramus (TPD p116).
+- Ramus: deposition behind, resorption in front (TPD p118-119).
+- Mandibular angle: about 135 degrees in the newborn, about 100 in the adult (TOP Reference, p80).
+- Mandibular foramen: below the occlusal plane in the very young child, 7 mm above in the adult (TOP p60).
+
+> [!TIP]
+> **Clinical Pearl:** The mandibular foramen lies below the occlusal plane in a very young child, about at it in the primary dentition and 7 mm above it in the adult (TOP p60). Extra, not in the source: aim the inferior alveolar block lower in a child.
+
+> [!NOTE]
+> **Layman's Intuition — A Moving Shelf Bracket:**
+> Fill in behind and shave off in front, and the bracket walks backward, leaving a longer shelf.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the postnatal growth of the mandible.
+* **Short Notes (5 Marks each):** (a) Meckel's cartilage; (b) Growth of ramus; (c) Condylar growth; (d) Age changes in the mandible.
+* **Brief Answers (2 Marks each):** (1) Mental ossicles; (2) Position of the mandibular foramen with age; (3) Development of chin; (4) Stages of TMJ development.
+
+
+#### 2. Prenatal Development
+
+*(TPD Reference, p115-116)*
+
+1. **6th week:** Meckel's cartilage, a hyaline rod in a fibrocellular capsule, extends from the **otic capsule** to the midline of the fused mandibular processes.
+2. Mesenchyme condenses.
+3. **7th week:** intramembranous ossification begins and spreads anteriorly and posteriorly along the **lateral aspect** of Meckel's cartilage.
+4. The two bony troughs come close but stay separate at the **symphysis till birth**. Posteriorly ossification goes to the point where the **mandibular nerve divides**.
+5. Medial and lateral **alveolar plates** grow up in relation to the tooth germs.
+6. **Ramus:** ossification spreads rapidly into the first arch mesenchyme, **turning away** from Meckel's cartilage.
+7. **Condyle:** mesenchymal condensation in the **5th week**; the cone shaped cartilage starts to ossify at about **14 weeks** and fuses with the ramus.
+8. **Accessory cartilages:** coronoid, disappears before birth; mental, forms the **mental ossicles**.
+
+**TOP:** condyle, coronoid and angle become distinct at 13 to 15 weeks *(TOP Reference, p49)*.
+
+
+#### 3. Mandible at Birth
+
+*(TOP Reference, p59-60 and p79)*
+
+* Two halves joined by a thin line of fibrocartilage and connective tissue at the symphysis.
+* Rami short; condylar development minimal; **coronoid process large**, projecting well above the condyle.
+* Shell-like, with **10 alveolar sockets**; muscles and alveolar processes poorly developed, so the basal arch decides the shape.
+* Mandibular canal runs low; mental foramen very close to the lower border; angle obtuse.
+* Of all facial bones the mandible shows the **largest postnatal growth** and the largest individual variation.
+
+**Closure of the symphysis:** between 4 months and the end of the 1st year *(TOP p59)*; by 12 months *(TOP p79)*; "by the age of 1-2 years" *(TOP p59)*. All three are printed.
+
+
+#### 4. Postnatal Growth, Part by Part
+
+The mandible is made up of many small units, each a mini-skeletal unit, so study it part by part *(TPD Reference, p118)*.
+
+| Part | Growth (TPD p118-120) |
+| :--- | :--- |
+| **Ramus** | Deposition on the **posterior**, resorption on the **anterior** aspect; moves back to accommodate molars and the masticatory muscle mass |
+| **Body** | Old ramal bone becomes the posterior body; deposition along the inferior margin; the body lengthens |
+| **Lingual tuberosity** | Moves posteriorly by deposition on its posterior surface, with resorption below in the lingual fossa |
+| **Angle** | Lingually: resorption posteroinferior, deposition anterosuperior. Buccally: deposition posterosuperior, resorption anterosuperior. Result: **flaring** |
+| **Coronoid process** | Deposition on the **lingual** surface; enlarging V principle, growing posteriorly |
+| **Condyle** | Deposition along the condylar cartilage against the cranial base displaces the mandible **downward and forward**; or soft tissue grows first and bone follows |
+| **Alveolar process** | Responds to the presence of teeth; deposition at the margins |
+| **Chin** | Resorption in the superior aspect over the mental concavity |
+
+
+#### 5. Postnatal Growth in TOP
+
+* **Main sites:** condylar cartilage, posterior borders of the rami and alveolar ridges *(TOP Reference, p79)*.
+* **Condylar cartilage** has two roles: articular cartilage of the TMJ, and growth cartilage like an epiphyseal plate. It is **no longer considered the primary growth centre**: the mandible may still grow after condylar fracture *(TOP p79)*.
+* **Ramus** lengthens by the condylar cartilage and periosteal bone on the posterior border; height by the condyle, base of the sigmoid notch, posterior border and coronoid tip *(TOP p80)*.
+* **Angle:** about **135 degrees** in the newborn to about **100 degrees** in the adult *(TOP p80)*.
+* **Height of the body:** mainly alveolar bone *(TOP p80)*.
+
+**Condylar and ramus growth together give** *(TOP p80)*
+
+1. Backward transposition of the ramus, which elongates the body.
+2. Displacement of the body **downward and forward**.
+3. Vertical lengthening of the ramus.
+4. Movable articulation during these changes.
+
+**Chin:** a separate subunit, poorly developed in the infant, prominent only during **pubertal** growth; resorption of the alveolar process above it adds to it *(TOP p80)*.
+
+**Width:** by the V principle, printed as deposition on the **outer** and resorption on the **inner** aspect *(TOP p80)*.
+
+**Conflict:** for the V principle itself both books print deposition on the **inner** and resorption on the **outer** side *(TPD p108; TOP p75-76)*. Quote each with its page.
+
+
+#### 6. Order of Growth, Age Changes and Jaw Relation
+
+**Order:** width is completed first, then length, then height. Width, including the dental arches, completes **before the adolescent growth spurt** *(TOP Reference, p80)*.
+
+**Age changes** *(TOP p60 and p80)*
+
+| Landmark | Child | Adult | Why it matters |
+| :--- | :--- | :--- | :--- |
+| **Mandibular foramen** | Below the occlusal plane (very young); slightly at it in the primary dentition | About **7 mm above** | Level of the nerve block: extra |
+| **Mental foramen** | Close to the lower border; faces anteriorly | Midway between the borders when teeth are present; faces posterosuperiorly, then almost horizontally | Direction of the mental nerve |
+| **Angle** | Obtuse | Smaller | |
+| **Body** | Short | Elongated behind the mental foramen | Space for permanent molars |
+
+**Maxillomandibular relation** *(TOP p59, p80)*: early fetal **mandibular protrusion**, reversed by birth, when the mandible is **retrognathic** (class II). Rapid mandibular growth soon gives **class I**, which follows the cephalocaudal gradient. Too little growth gives class II, overgrowth class III.
+
+
+#### 7. Temporomandibular Joint
+
+**Three prenatal stages (Velasco Merida et al, 1999)** *(TOP Reference, p60)*
+
+| Stage | Weeks | Event |
+| :--- | :--- | :--- |
+| **Blastemic** | 7 to 8 | Condyle, articular disc and capsule organize |
+| **Cavitation** | 9 to 11 | Inferior joint cavity forms, then condylar chondrogenesis |
+| **Maturation** | After 12 | |
+
+**Postnatal** *(TOP p60)*
+
+* Articular disc **flat** at birth; becomes S-shaped as the articular tubercle develops.
+* Condylar cartilage about **1.5 mm** thick at birth, soon about **0.5 mm**; replaced by endochondral ossification by 20 to 30 years.
+* The condyle grows **posteriorly, superiorly and laterally**; mature contour by the late mixed dentition.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** does Meckel's cartilage become the mandible? No; bone forms in membrane along its **lateral** side *(TPD p116)*.
+* **Catch question:** how do the molars get space? **Anterior ramus resorption** with posterior deposition *(TPD p118-119; TOP p80)*.
+* **Catch question:** is the condyle a primary growth centre? **No longer** *(TOP p79)*.
+* **Catch question:** which jaw dimension finishes first? **Width** *(TOP p80)*.
+
+
+#### 9. Must-Draw Diagram: Mandibular Remodelling
+
+Draw a side view of the mandible: plus signs on the posterior ramus, condyle, sigmoid notch, lower border and alveolar margin; minus signs on the anterior ramus and above the chin. Add the small mandible of the newborn inside. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Maxilla versus Mandible (TPD p115-120; TOP p59-80)
+
+| Feature | Maxilla | Mandible |
+| --- | --- | --- |
+| Prenatal start | End of 6th week, maxillary process | 7th week, beside Meckel's cartilage |
+| Space for molars | Tuberosity deposition | Anterior ramus resorption |
+| Displacement | Downward and forward | Downward and forward |
+| Pushed by | Cranial base, sutures, tuberosity | Condyle and soft tissue |
+| Postnatal amount | Less | Largest of the facial bones |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Side view of the mandible with deposition and resorption signs, and the newborn mandible inside the adult outline.
+
+
+### High-Yield Viva Voce Pearls
+- What is Meckel's cartilage? (Answer: The cartilage of the first arch [TPD p115].)
+- When does mandibular ossification begin? (Answer: 7th week, intramembranous [TPD p116].)
+- On which side of Meckel's cartilage does bone form? (Answer: Lateral [TPD p116].)
+- When does the condylar cartilage ossify? (Answer: About 14 weeks [TPD p116].)
+- What are mental ossicles? (Answer: Formed from accessory cartilages in the mental region [TPD p116].)
+- How does the ramus move posteriorly? (Answer: Deposition behind, resorption in front [TPD p118].)
+- What causes flaring of the angle? (Answer: Opposite patterns of deposition and resorption lingually and buccally [TPD p119].)
+- On which surface does the coronoid gain bone? (Answer: Lingual [TPD p119].)
+- What is the mandibular angle at birth and in the adult? (Answer: About 135 and 100 degrees [TOP p80].)
+- Where is the mandibular foramen in the adult? (Answer: 7 mm above the occlusal plane [TOP p60].)
+- When does the chin become prominent? (Answer: During pubertal growth [TOP p80].)
+- What is the jaw relation at birth? (Answer: Mandible retrognathic, class II [TOP p59, p80].)
+- How thick is the condylar cartilage at birth? (Answer: 1.5 mm [TOP p60].)
+- Name the stages of TMJ development. (Answer: Blastemic, cavitation, maturation [TOP p60].)
+
+
+---
+
+<a id='growth_ch12_neonatal_skull'></a>
+## Neonatal Skeleton, Skull, Fontanelles and Body Proportions
+**Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Neonate 270 bones, adult 206; skull bones 45 and 22 (TOP Reference, p54).
+- Calvaria to face: 8:1 at birth, 2.5:1 in the adult female, 2:1 in the adult male (TOP p54).
+- Neurocranium = desmocranium (vault, membrane) + chondrocranium (base, cartilage) (TOP p55).
+- Fontanelles close: posterior 2 months, sphenoid 3, mastoid 12, anterior 18 to 24 months (TOP p57).
+- Spheno-occipital synchondrosis closes by 17 to 20 years (TOP p57).
+- Facial growth after birth: height about 200, depth 75, width 15 percent (TOP p56).
+
+> [!TIP]
+> **Clinical Pearl:** A depressed fontanelle indicates dehydration; a raised one, increased intracranial pressure (TOP p57). Look before you treat a sick infant.
+
+> [!NOTE]
+> **Layman's Intuition — Expansion Joints in a Bridge:**
+> The gaps are not faults. They let the bridge flex at first and are closed when growth is over.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the skull of the newborn and its postnatal changes.
+* **Short Notes (5 Marks each):** (a) Fontanelles; (b) Cranial synchondroses; (c) Changes in body proportions; (d) Head circumference.
+* **Brief Answers (2 Marks each):** (1) Desmocranium; (2) Closure of the anterior fontanelle; (3) Craniotabes; (4) Midpoint of stature.
+
+
+#### 2. Neonatal Skeleton
+
+A child is "entirely different from an adult", not a miniature one; knowing the difference prevents mistaking normal features for disease *(TOP Reference, p52)*.
+
+| Feature | Neonate | Adult or closure (TOP p54) |
+| :--- | :--- | :--- |
+| **Bones of the body** | 270 | 206 |
+| **Skull bones** | 45 | 22 |
+| **Calvaria : face** | 8:1 | 2.5:1 female, 2:1 male |
+| **Frontal bone** | 2 halves | Fuse at 2 years |
+| **Parietal bones** | 2 | 2 |
+| **Occipital bone** | 4 pieces | Fuse by 3 to 4 years |
+| **Sphenoid** | 3 parts: body, lesser and greater wings | Fuse in the first year; sinuses not before the 5th year |
+| **Ethmoid** | 3 pieces | Fuse by the 5th or 6th year |
+| **Temporal** | 4 parts each | Fuse by puberty |
+| **Mastoid process** | Absent: **stylomastoid foramen is superficial** | Extra: the facial nerve is exposed in infants |
+
+
+#### 3. Body Proportions
+
+*(TOP Reference, p54-55)*
+
+| Age | Midpoint of stature | Head |
+| :--- | :--- | :--- |
+| **2 month embryo** | Chest, close to the chin | |
+| **Birth** | Just above the umbilicus | 22 percent |
+| **12 years** | | 13 percent |
+| **Adult** | **Pubic symphysis** | 10 percent |
+
+* The head **doubles** in length by adulthood, but the rest of the body grows still more.
+* The axis of increased growth from head to feet is the **cephalocaudal gradient**. In the face, the **mandible**, farthest from the brain, grows more than the maxilla.
+
+**Posture:** the newborn can be "folded" into the fetal posture of partial flexion. Mild lordosis and a protuberant abdomen are common at 2 to 3 years and go by 4 years.
+
+**Neck:** short; its muscles cannot support the head and develop function from 2 months. Extra, not in the source: support an infant's head in the dental chair.
+
+**Chest:** girth smaller than the head at birth, equal at **2 years**; 3:2 at 15 years; 5:3 in the adult; rounded in the newborn, final shape by puberty.
+
+**Abdomen:** umbilicus shed around the 12th to 15th day; protuberant but soft; equal to the chest until 2 years, then less.
+
+**Extremities** *(TOP p55)*
+
+| Age | Arms | Legs |
+| :--- | :--- | :--- |
+| **Birth** | Long | Short and curved |
+| **Birth to 2 years** | Length increases 6.75 percent (as printed; probably 60 to 75) | Increases 40 percent; fat on the medial foot looks like flat foot |
+| **6 years** | | Straight; knock-knee and flat foot corrected |
+| **8 years** | 50 percent longer than at 2 years | 50 percent longer than at 2 years |
+| **Later** | Slow growth by 16 to 18 years | Adolescence: 4 times the birth length |
+| **Early maturer** | Shorter arms | Shorter legs |
+
+
+#### 4. Parts of the Craniofacial Skeleton
+
+*(TOP Reference, p55-56)*
+
+| Part | Region | Ossification |
+| :--- | :--- | :--- |
+| **Desmocranium** (neurocranium) | Vault, or calvarium; evolved to protect the brain | **Intramembranous** |
+| **Chondrocranium** (neurocranium) | Base of the skull | **Endochondral** |
+| **Viscerocranium** | Facial skeleton, from the branchial arches | **Intramembranous** |
+
+
+#### 5. Dimensional Changes
+
+*(TOP Reference, p56)*
+
+* **Third month to birth:** cranium becomes longer and wider in relation to height.
+* **At birth:** 30 to 60 percent of total craniofacial growth is done. In the adult the head is about **one-eighth** of body height.
+* **After birth:** cerebral cranium increases about **50 percent**; facial skeleton grows to **more than twice** its size.
+* **By 4 years:** cranial growth almost complete. Circumference 33 cm at birth, 50 cm at 3 years, then only 6 cm more. It is a rough measure of **brain development**.
+* **From 4 years:** facial **height** grows most (about 200 percent), **depth** about 75, **width** least (about 15).
+* **Upper anterior face height** follows the cranial base; **lower face height** depends on muscle function, the airway and head posture.
+
+**Head circumference** *(TOP p56-57)*
+
+| Age | Value |
+| :--- | :--- |
+| **Birth** | About 35 cm (13.75 inches); 33 cm elsewhere on the same page |
+| **6 months** | 44 cm |
+| **First year** | 4 inches gained: 2 in the first 4 months, 2 in the next 8; equals the trunk by the end |
+| **1 to 2 years** | 4 inches more *(as printed)* |
+| **10 years** | 95 percent of head growth complete; width complete by 3 years, length by 17 to 18 years |
+
+The head may be **molded** at birth as the parietal bones override in the birth canal.
+
+
+#### 6. Fontanelles
+
+They bridge the gap between the bones that limit them. Layers from inside out: **dura mater, primitive periosteum, aponeurosis** *(TOP Reference, p57)*.
+
+| Fontanelle | Between | Closes after birth |
+| :--- | :--- | :--- |
+| **Anterior** (frontal) | Two parietals and frontal | **18 to 24 months** |
+| **Posterior** (occipital) | Two parietals and occipital | **2 months** |
+| **Sphenoid** (anterolateral, paired) | Frontal, parietal, temporal, sphenoid | **3 months** |
+| **Mastoid** (posterolateral, paired) | Parietal, occipital, temporal | Begins 1 to 2 months; complete by **12 months** |
+
+**Clinical importance**
+
+1. Lets the fetal skull change shape in the birth canal and permits rapid brain growth.
+2. State of closure helps gauge brain development.
+3. The anterior fontanelle is a landmark for drawing blood from the **superior sagittal sinus**.
+4. Depressed: **dehydration**. Raised: **increased intracranial pressure**.
+
+
+#### 7. Synchondroses and Sutures
+
+*(TOP Reference, p57 and p59)*
+
+| Synchondrosis | Closes |
+| :--- | :--- |
+| **Spheno-occipital** | By 17 to 20 years |
+| **Sphenoethmoidal** | By 2 to 4 years; may persist to adolescence; little importance in postnatal growth |
+| **Mid sphenoid** | Shortly after birth |
+| **Others** | Intraoccipital, sphenopetrosal, petro-occipital |
+
+**Conflict inside TOP:** p57 gives the sphenoethmoidal little postnatal importance, while p78 makes the maxilla's position depend on it.
+
+| Suture | Between | Closes |
+| :--- | :--- | :--- |
+| **Coronal** | Frontal and parietal | 24 to 35 years |
+| **Sagittal** | Two parietals | 22 to 30 years |
+| **Lambdoidal** | Two parietals and occipital | Starts around 29 years |
+| **Squamous** | Squamous temporal and parietal | Late in life |
+
+**Craniotabes:** soft skull from paper-thin bones, palpable in **premature** infants. Fig. 2.10b also marks the **metopic** suture between the frontal halves *(TOP p58)*.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which fontanelle closes last? The **anterior** *(TOP p57)*.
+* **Catch question:** in which direction does the face grow most? **Height**, then depth, then width *(TOP p56)*.
+* **Catch question:** why is the infant's facial nerve at risk? No mastoid process, so the **stylomastoid foramen is superficial** *(TOP p54)*.
+* **Catch question:** which synchondrosis stays open longest? The **spheno-occipital** *(TOP p57)*.
+
+
+#### 9. Must-Draw Diagram: Fontanelles of the Newborn Skull
+
+Draw the newborn skull from above (anterior and posterior fontanelles, metopic, coronal, sagittal and lambdoid sutures) and from the side (sphenoid and mastoid fontanelles) with closure times. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Desmocranium versus Chondrocranium (TOP p55)
+
+| Feature | Desmocranium | Chondrocranium |
+| --- | --- | --- |
+| Region | Vault | Base |
+| Ossification | Intramembranous | Endochondral |
+| Growth sites | Sutures | Synchondroses |
+
+
+##### Neonate versus Adult Skull (TOP p54-56)
+
+| Feature | Neonate | Adult |
+| --- | --- | --- |
+| Bones | 45 | 22 |
+| Calvaria to face | 8:1 | 2:1 to 2.5:1 |
+| Head to body | 22 percent | 10 percent, about one-eighth of height |
+| Fontanelles | Six: two single, two paired | None |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Newborn skull from above and from the side with the fontanelles, sutures and closure times.
+
+
+### High-Yield Viva Voce Pearls
+- How many bones has a neonate? (Answer: 270 [TOP p54].)
+- How many skull bones has a neonate? (Answer: 45 [TOP p54].)
+- What is the calvaria to face ratio at birth? (Answer: 8:1 [TOP p54].)
+- When do the frontal halves fuse? (Answer: 2 years [TOP p54].)
+- Where is the midpoint of stature in an adult? (Answer: Pubic symphysis [TOP p54].)
+- When do chest and head girth become equal? (Answer: 2 years [TOP p55].)
+- When does the anterior fontanelle close? (Answer: 18 to 24 months [TOP p57].)
+- When does the posterior fontanelle close? (Answer: 2 months [TOP p57].)
+- What does a depressed fontanelle mean? (Answer: Dehydration [TOP p57].)
+- When does the spheno-occipital synchondrosis close? (Answer: 17 to 20 years [TOP p57].)
+- What is craniotabes? (Answer: Soft skull from paper-thin bones in premature infants [TOP p57].)
+- By how much does facial height increase after birth? (Answer: About 200 percent [TOP p56].)
+- What is head circumference at birth? (Answer: About 35 cm; 33 cm is also printed [TOP p56].)
+- When does the sagittal suture close? (Answer: 22 to 30 years [TOP p57].)
+
+
+---
+
+<a id='growth_ch12_newborn_features'></a>
+## The Newborn: Face, Mouth, External Features and Reflexes
+**Category:** Growth and Development | **Standard:** Short Notes Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- The newborn face is round and flat with a high, bulging forehead (TOP Reference, p59).
+- The tongue is large, flat and blunt tipped and acts as a piston while suckling (TOP p61, p63).
+- The buccal pad of fat (Bichat) regresses once suckling ceases (TOP p63).
+- The labial tubercle, or suckling callus, lies in the midline of the upper lip (TOP p64).
+- Swallowing begins at 12 1/2 weeks; full sucking and swallowing at 32 to 36 weeks in utero (TOP p65).
+- Infantile swallow lasts until the primary molars erupt; mature swallow from 18 months (TOP p65).
+- The parachute reflex appears at 6 to 9 months and persists (TOP p65).
+
+> [!TIP]
+> **Clinical Pearl:** An asymmetrical Moro reflex suggests unequal muscle tone, a weak arm, or injury to the humerus or clavicle (TOP p64).
+
+> [!NOTE]
+> **Layman's Intuition — Starter Software:**
+> The baby arrives with a few programs already running: suck, swallow, cry, gag. The rest are learned.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the oral and general features of a newborn child. Add a note on the reflexes present at birth.
+* **Short Notes (5 Marks each):** (a) Infantile swallow; (b) Moro reflex; (c) Oral features of the neonate; (d) Tonsils and adenoids in the child.
+* **Brief Answers (2 Marks each):** (1) Suckling callus; (2) Buccal pad of fat; (3) Mongolian spots; (4) Gag reflex; (5) Parachute reflex.
+
+
+#### 2. Face
+
+*(TOP Reference, p59)*
+
+* **At birth:** middle and lower thirds underdeveloped, as there are no teeth; forehead high and bulging; face round and flat; the eyes dominate and look widely separated, as the nose has no root.
+* **After puberty:** forehead flattens and widens, lips thicken, the face becomes **oval**, mainly from growth of the jaws.
+* The child's **convex** profile straightens as the jaws come forward; the chin, orbital ridges and ridge of the nose become prominent.
+
+
+#### 3. Oral Features
+
+| Structure | Feature | Significance |
+| :--- | :--- | :--- |
+| **Gum pads** | Firm, pink, 10 segments each | Full account in the Development of Occlusion topic (Chapter 16) |
+| **Tongue** | Large for the mouth; flat, thin, blunt tipped, from the short frenum | One function: a **piston** while suckling *(TOP Reference, p61, p63)* |
+| **Buccal pad of fat** (corpus adiposum, Bichat's fat pad) | Firm encapsulated fat between the subcutaneous fat and cheek muscles; chubby cheeks | Reserve of energy; probably no role in suckling, yet regresses when it ceases *(TOP p63)* |
+| **Labial tubercle** (suckling callus) | Small midline projection of the upper lip | Said to disappear after suckling stops *(TOP p64)* |
+| **Lip line** | Thin line parallel to the free border separates inner from outer mucosa | May slowly form the transition zone after one year *(TOP p64)* |
+
+**Tonsils and adenoids** *(TOP p63)*
+
+| Age | State |
+| :--- | :--- |
+| **Birth** | Small; white-yellow follicles with red borders may appear and regress in a few days |
+| **First months** | Proliferate, more so with infection |
+| **6 months to 2 years** | Maximum growth: **primary physiological enlargement** |
+| **6 years** | **Secondary physiological enlargement**, with infection at school |
+| **Puberty** | Regression and atrophy |
+
+
+#### 4. Skin
+
+*(TOP Reference, p63)*
+
+| Finding | Description |
+| :--- | :--- |
+| **Red skin** | Like a lobster; many normal variations |
+| **Cyanotic look** | Thin skin and high hemoglobin; deep red-purple from brief anoxia with a closed glottis before a vigorous cry; hands and feet in the cold |
+| **Acrocyanosis** | Autonomic imbalance and peripheral vascular sluggishness; also gives the **Harlequin color change** |
+| **Mongolian spots** | Slate blue, well-circumscribed patches on the back and buttocks; over 50 percent of black infants, occasionally in white |
+| **Vernix caseosa** | Whitish covering of sebum and exfoliated cells from the end of the 5th month of gestation |
+| **Premature infant** | Deep red skin with fine lanugo |
+| **Post-term infant** | Whitish, peeling, parchment-like skin |
+| **Erythema toxicum** | Whitish vesiculopustular papules on a red base; lasts 1 week |
+| **Pustular melanosis** | Benign vesiculopapular rash at birth in some black infants |
+
+
+#### 5. Eyes, Nose, Lips and Ears
+
+*(TOP Reference, p64)*
+
+* **Eyes:** one-third of adult size; maximal growth in the first year. **Cornea** 10 mm, adult size (12 mm) by 2 years. **Lens** nearly spherical, greater refracting power. **Fundus** less pigmented, adult form by 4 to 6 months. **Retina** peppery mottling, pale periphery.
+* **Nose:** small and flat, narrow nostrils, depressed bridge; the nasal cartilage grows till puberty.
+* **Lips:** reddish pink, soft and supple.
+* **Ears:** almost completely developed; external canal short, straight and full of secretion; tympanic membrane dull gray and translucent.
+
+
+#### 6. General Reflexes
+
+*(TOP Reference, p64-66)*
+
+| Reflex | How it is elicited and seen | Note |
+| :--- | :--- | :--- |
+| **1. Moro** | Pull half-way to sitting, let the head fall back a little: arms abduct and extend, hands open, then come together as in an embrace | Shows muscle tone; asymmetry: weak arm or injury to humerus or clavicle. Disappears in **2 or 3 months** |
+| **2. Startle** | Sudden noise: elbows **flexed**, hands **closed**, less embrace | Separate from the Moro in TOP |
+| **3. Grasp** | Palm stimulated: hand closes; a similar plantar reflex | "By 24 months" as printed; TPD gives 2 to 3 months *(TPD Reference, p95)* |
+| **4. Walking / stepping** | Sole pressed on the couch: tries to walk | Persists as voluntary standing |
+| **5. Limb placement** | Front of leg or arm touches the table edge: lifts the limb over it | |
+| **6. Asymmetric tonic neck** | Head to one side, arm extended on that side, opposite knee flexed | Gone after 2 or 3 months; may persist in **spastic** children |
+| **15. Babinski** | Lateral sole stroked from heel to toe: flexion of the toe | TPD: toes fan out *(TPD p95)* |
+| **16. Parachute** | Held in ventral suspension and suddenly lowered: arms extend | Appears 6 to 9 months, **persists**; absent or abnormal in cerebral palsy, asymmetrical in spastic hemiplegia |
+| **17. Landau** | In suspension: head, spine and legs extended; flex the head and hips, knees and elbows flex | From 3 months, hard to elicit after 1 year; absent in hypotonia, hypertonia, severe mental abnormality |
+| **18. Tendon** | Present in the neonate | Exaggerated in spastic children |
+| **19. Abdominal** | Present in most newborns | |
+
+
+#### 7. Orofacial and Protective Reflexes
+
+*(TOP Reference, p65)*
+
+| Reflex | Description |
+| :--- | :--- |
+| **7. Rooting and sucking** | Cheek touches the breast: vigorous sucking. Corner of mouth touched: lower lip drops, tongue moves to the point, head turns to follow. Center of upper lip: the lip elevates. **Swallowing begins at 12 1/2 weeks**; full swallowing and sucking at **32 to 36 weeks** in utero |
+| **8. Gag** | From **18 1/2 weeks** in utero; protective; elicited at the posterior third of the tongue, the ectoderm-endoderm zone |
+| **9. Nasal** | Water or irritant on the face or in the nose: **apnea** in expiration with laryngeal closure, bradycardia, lower cardiac output; blood flow to heart and brain protected. Midwives blew on the face to induce the first breath |
+| **10. Infantile swallow** | Jaws apart, tongue thrust forward, facial muscles (orbicularis oris, buccinator); until the **primary molars erupt**. Non-conditional congenital reflex |
+| **Mature swallow** | From **18 months**, after the posterior primary teeth erupt: teeth together, masticatory muscles, no tongue thrust. Acquired reflex |
+| **11. Cry** | Nonconditioned and sporadic; as early as 21 to 29 weeks in utero |
+| **12. Mastication** | **Conditioned**; learned by irregular chewing, stabilized by responses of the TMJ and periodontal ligament |
+| **13. Blink** | Many stimuli; pupils react to light, awake or asleep |
+| **14. Doll's eye** | Holds fixation of faces or light against passive movement of the body, in the 1st week |
+
+**Sucking reflex, dates to compare:** onset 28 weeks *(TPD Reference, p95)*; develops at 17 to 20 weeks *(TOP p49)*; fully established at 32 to 36 weeks *(TOP p65)*.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which oral reflex is conditioned? **Mastication** *(TOP p65)*.
+* **Catch question:** which reflex never disappears? The **parachute** reflex persists *(TOP p65)*.
+* **Catch question:** Moro versus startle in TOP? Moro: hands **open**, elbows extend. Startle: hands **closed**, elbows flex *(TOP p64)*.
+* **Catch question:** an 8 year old swallows with the tongue between the teeth. Is it normal? No; the infantile swallow should change from **18 months** *(TOP p65)*.
+
+
+#### 9. Must-Draw Diagram: Infantile and Mature Swallow
+
+Draw two side views of the mouth: infantile swallow with gum pads apart and the tongue between them, and mature swallow with the molars together and the tongue behind the incisors. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Infantile versus Mature Swallow (TOP p65)
+
+| Feature | Infantile | Mature |
+| --- | --- | --- |
+| Jaws | Separated | Teeth together |
+| Tongue | Thrust forward | No thrust |
+| Muscles | Orbicularis oris, buccinator | Muscles of mastication |
+| Age | Until primary molars erupt | From 18 months |
+| Type | Congenital, non-conditional | Acquired |
+
+
+##### Moro versus Startle Reflex (TOP p64)
+
+| Feature | Moro | Startle |
+| --- | --- | --- |
+| Stimulus | Sudden neck movement | Sudden noise or other stimulus |
+| Elbows | Extend | Flexed |
+| Hands | Open | Closed |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Infantile swallow (jaws apart, tongue between the pads) beside mature swallow (molars together, tongue behind the incisors).
+
+
+### High-Yield Viva Voce Pearls
+- Describe the newborn face. (Answer: Round and flat, high bulging forehead, small lower two thirds [TOP p59].)
+- What is the function of the newborn tongue? (Answer: A piston while suckling [TOP p63].)
+- What is Bichat's fat pad? (Answer: The encapsulated buccal pad of fat [TOP p63].)
+- What is the suckling callus? (Answer: The labial tubercle in the midline of the upper lip [TOP p64].)
+- When is the primary physiological enlargement of tonsils? (Answer: 6 months to 2 years [TOP p63].)
+- What are Mongolian spots? (Answer: Slate blue patches on the back and buttocks [TOP p63].)
+- What is vernix caseosa? (Answer: Sebaceous secretion and exfoliated cells covering the skin [TOP p63].)
+- How large is the eye at birth? (Answer: One-third of adult size [TOP p64].)
+- What does an asymmetrical Moro reflex suggest? (Answer: Unequal tone, weak arm, or injury to humerus or clavicle [TOP p64].)
+- When does swallowing begin? (Answer: 12 1/2 weeks in utero [TOP p65].)
+- When does the gag reflex appear? (Answer: 18 1/2 weeks in utero [TOP p65].)
+- Until when does the infantile swallow last? (Answer: Until the primary molars erupt [TOP p65].)
+- What is the nasal reflex? (Answer: Apnea and bradycardia on stimulation of the face or nose with water or irritants [TOP p65].)
+- When does the parachute reflex appear? (Answer: 6 to 9 months, and it persists [TOP p65].)
 
 
 ---
@@ -45663,6 +46765,26 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 | **Multifactorial** | Van Limborgh 1970; intrinsic, 2 epigenetic, 2 environmental | TPD p107 |
 | **Cybernetics** | Petrovic 1974; command, comparator, gain; functional appliances | TPD p108; TOP p78 |
 | **Neurotrophism** | Behrents, Moss 1976; epithelial, visceral, muscular | TPD p108 |
+
+
+#### 49. Master Matrix: Prenatal and Postnatal Head and Face (Chapter 12)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Periods** | Ovum 7 days; embryo to 8 weeks; fetus | TPD p110-111 |
+| **Somite period** | 21 to 31 days; organs form; open to insults | TPD p112 |
+| **Dental lamina, tooth buds** | 24 to 25 days; 6th week | TOP p49-50 |
+| **Upper lip** | Maxillary at the sides, frontonasal in the middle | TPD p115 |
+| **Palate** | Primary 6th week; secondary 8th week; shelves meet by 8.5 weeks | TPD p117; TOP p49 |
+| **Tongue** | Front: lingual swellings and tuberculum impar; back: copula | TPD p117 |
+| **Maxilla** | Primary and secondary displacement, sutures, remodelling | TPD p117-118 |
+| **Mandible** | Lateral to Meckel's cartilage, 7th week; ramus + behind, - in front | TPD p116, p118 |
+| **Angle** | 135 to 100 degrees | TOP p80 |
+| **Mandibular foramen** | Below, at, then 7 mm above the occlusal plane | TOP p60 |
+| **Order of growth** | Width, length, height | TOP p80 |
+| **Fontanelles** | Posterior 2, sphenoid 3, mastoid 12, anterior 18 to 24 months | TOP p57 |
+| **Bones** | 270 to 206; skull 45 to 22 | TOP p54 |
+| **Infantile swallow** | Jaws apart, tongue thrust; mature from 18 months | TOP p65 |
 
 
 ### High-Yield Viva Voce Pearls

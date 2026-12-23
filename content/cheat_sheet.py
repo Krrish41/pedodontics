@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 3, Chapter 11 (Theories of Growth); Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 3, Chapter 12 (Prenatal and Postnatal Development of Head and Face); Section 3, Chapter 11 (Theories of Growth); Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -948,6 +948,25 @@ CHAPTERS = [
 | **Multifactorial** | Van Limborgh 1970; intrinsic, 2 epigenetic, 2 environmental | TPD p107 |
 | **Cybernetics** | Petrovic 1974; command, comparator, gain; functional appliances | TPD p108; TOP p78 |
 | **Neurotrophism** | Behrents, Moss 1976; epithelial, visceral, muscular | TPD p108 |"""
+            },
+            {
+                "title": "49. Master Matrix: Prenatal and Postnatal Head and Face (Chapter 12)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Periods** | Ovum 7 days; embryo to 8 weeks; fetus | TPD p110-111 |
+| **Somite period** | 21 to 31 days; organs form; open to insults | TPD p112 |
+| **Dental lamina, tooth buds** | 24 to 25 days; 6th week | TOP p49-50 |
+| **Upper lip** | Maxillary at the sides, frontonasal in the middle | TPD p115 |
+| **Palate** | Primary 6th week; secondary 8th week; shelves meet by 8.5 weeks | TPD p117; TOP p49 |
+| **Tongue** | Front: lingual swellings and tuberculum impar; back: copula | TPD p117 |
+| **Maxilla** | Primary and secondary displacement, sutures, remodelling | TPD p117-118 |
+| **Mandible** | Lateral to Meckel's cartilage, 7th week; ramus + behind, - in front | TPD p116, p118 |
+| **Angle** | 135 to 100 degrees | TOP p80 |
+| **Mandibular foramen** | Below, at, then 7 mm above the occlusal plane | TOP p60 |
+| **Order of growth** | Width, length, height | TOP p80 |
+| **Fontanelles** | Posterior 2, sphenoid 3, mastoid 12, anterior 18 to 24 months | TOP p57 |
+| **Bones** | 270 to 206; skull 45 to 22 | TOP p54 |
+| **Infantile swallow** | Jaws apart, tongue thrust; mature from 18 months | TOP p65 |"""
             }
         ]
     }

@@ -2,6 +2,58 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "growth_ch12_periods": {
+        "title": "Prenatal Period Explorer (TPD p110-113)",
+        "types": [
+            {"name": "Ovum", "badge": "First 7 Days", "hemodynamics": "Preimplantation", "summary": "Morula, blastocyst, implantation."},
+            {"name": "Presomite", "badge": "8-21 Days", "hemodynamics": "Germ Disc", "summary": "Primitive streak forms mesoderm."},
+            {"name": "Somite", "badge": "21-31 Days", "hemodynamics": "Organs Form", "summary": "Open to environmental insults."},
+            {"name": "Postsomite", "badge": "32-56 Days", "hemodynamics": "Branchial Arches", "summary": "Face becomes recognizable."},
+            {"name": "Fetus", "badge": "9 Weeks to Birth", "hemodynamics": "Growth", "summary": "Primary teeth calcify from 13 to 15 weeks."}
+        ]
+    },
+    "growth_ch12_processes": {
+        "title": "Facial Process Explorer (TPD p113-117)",
+        "types": [
+            {"name": "Frontonasal", "badge": "Forebrain Cover", "hemodynamics": "Median Upper Lip", "summary": "Also nose and primary palate."},
+            {"name": "Medial Nasal", "badge": "Nasal Pit Edge", "hemodynamics": "Primary Palate", "summary": "Fuses with the maxillary process."},
+            {"name": "Maxillary", "badge": "First Arch Bud", "hemodynamics": "Lateral Upper Lip", "summary": "Maxilla and palatal shelves."},
+            {"name": "Mandibular", "badge": "First Arch", "hemodynamics": "Lower Lip and Jaw", "summary": "Fuses in the midline."},
+            {"name": "Lingual Swellings", "badge": "First Arch", "hemodynamics": "Anterior Tongue", "summary": "With the tuberculum impar."},
+            {"name": "Hypobranchial Eminence", "badge": "Copula", "hemodynamics": "Posterior Tongue", "summary": "Cranial part only."}
+        ]
+    },
+    "growth_ch12_mandible_parts": {
+        "title": "Mandibular Growth Explorer (TPD p118-120)",
+        "types": [
+            {"name": "Ramus", "badge": "+ Behind", "hemodynamics": "- In Front", "summary": "Makes room for molars."},
+            {"name": "Body", "badge": "+ Lower Border", "hemodynamics": "Old Ramus", "summary": "Lengthens posteriorly."},
+            {"name": "Lingual Tuberosity", "badge": "+ Behind", "hemodynamics": "- Lingual Fossa", "summary": "Moves posteriorly."},
+            {"name": "Coronoid", "badge": "+ Lingual", "hemodynamics": "V Principle", "summary": "Grows posteriorly."},
+            {"name": "Condyle", "badge": "Cartilage", "hemodynamics": "Displaces Jaw", "summary": "Downward and forward."},
+            {"name": "Chin", "badge": "- Above", "hemodynamics": "Puberty", "summary": "Prominent late."}
+        ]
+    },
+    "growth_ch12_fontanelles": {
+        "title": "Fontanelle Explorer (TOP p57)",
+        "types": [
+            {"name": "Anterior", "badge": "18-24 Months", "hemodynamics": "Frontal and Parietals", "summary": "Closes last; blood sampling landmark."},
+            {"name": "Posterior", "badge": "2 Months", "hemodynamics": "Occipital and Parietals", "summary": "Closes first."},
+            {"name": "Sphenoid", "badge": "3 Months", "hemodynamics": "Paired", "summary": "Anterolateral."},
+            {"name": "Mastoid", "badge": "12 Months", "hemodynamics": "Paired", "summary": "Begins at 1 to 2 months."}
+        ]
+    },
+    "growth_ch12_reflexes": {
+        "title": "Orofacial Reflex Explorer (TOP p64-65)",
+        "types": [
+            {"name": "Swallowing", "badge": "12 1/2 Weeks IU", "hemodynamics": "First", "summary": "Full at 32 to 36 weeks."},
+            {"name": "Gag", "badge": "18 1/2 Weeks IU", "hemodynamics": "Protective", "summary": "Posterior third of tongue."},
+            {"name": "Nasal", "badge": "Water on Face", "hemodynamics": "Apnea", "summary": "Bradycardia; heart and brain protected."},
+            {"name": "Infantile Swallow", "badge": "Jaws Apart", "hemodynamics": "Tongue Thrust", "summary": "Until primary molars erupt."},
+            {"name": "Mature Swallow", "badge": "From 18 Months", "hemodynamics": "Teeth Together", "summary": "Masticatory muscles."},
+            {"name": "Mastication", "badge": "Conditioned", "hemodynamics": "Learned", "summary": "Guided by TMJ and ligament."}
+        ]
+    },
     "growth_ch11_theories": {
         "title": "Growth Theory Explorer (TPD p105-108)",
         "types": [
@@ -2508,6 +2560,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch12_shelves",
+        "title": "Two Flaps and a Tongue",
+        "clue": "A coronal section of a 7 week embryo shows two shelves hanging down on each side of the tongue.",
+        "diagnosis": "Palatal shelves before elevation.",
+        "viva_pearl": "They meet by about 8.5 weeks (TPD p117)."
+    },
+    {
+        "id": "spot_ch12_fontanelle",
+        "title": "Sunken Soft Spot",
+        "clue": "A listless infant with diarrhea has a depressed anterior fontanelle.",
+        "diagnosis": "Dehydration.",
+        "viva_pearl": "A raised fontanelle points to raised intracranial pressure (TOP p57)."
+    },
+    {
+        "id": "spot_ch12_callus",
+        "title": "Bump on the Baby's Lip",
+        "clue": "A breast-fed baby has a small projection in the midline of the upper lip.",
+        "diagnosis": "Labial tubercle or suckling callus.",
+        "viva_pearl": "Normal; disappears after suckling stops (TOP p64)."
+    },
+    {
+        "id": "spot_ch12_foramen",
+        "title": "Low Foramen on the Film",
+        "clue": "A child's radiograph shows the mandibular foramen below the occlusal plane.",
+        "diagnosis": "Normal position in a very young child.",
+        "viva_pearl": "It averages 7 mm above the plane in the adult (TOP p60)."
+    },
+    {
         "id": "spot_ch11_v",
         "title": "Plus Inside, Minus Outside",
         "clue": "A diagram shows two V shapes with plus signs on the inner side and minus signs on the outer side.",
@@ -3511,6 +3591,39 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch12_palates",
+        "title": "Primary versus Secondary Palate (TPD p117)",
+        "table": [
+            ["Origin", "Primary: medial nasal and frontonasal", "Secondary: maxillary shelves"],
+            ["Time", "Primary: 6th week", "Secondary: 8th week"]
+        ]
+    },
+    {
+        "id": "comp_ch12_displacement",
+        "title": "Primary versus Secondary Displacement (TPD p118)",
+        "table": [
+            ["Cause", "Primary: tuberosity growth", "Secondary: cranial base growth"],
+            ["Direction", "Primary: anterior", "Secondary: downward and forward"]
+        ]
+    },
+    {
+        "id": "comp_ch12_swallow",
+        "title": "Infantile versus Mature Swallow (TOP p65)",
+        "table": [
+            ["Jaws", "Infantile: apart", "Mature: teeth together"],
+            ["Muscles", "Infantile: lips and cheeks", "Mature: masticatory"],
+            ["Tongue", "Infantile: thrusts forward", "Mature: no thrust"]
+        ]
+    },
+    {
+        "id": "comp_ch12_cranium",
+        "title": "Desmocranium versus Chondrocranium (TOP p55)",
+        "table": [
+            ["Region", "Desmo: vault", "Chondro: base"],
+            ["Bone formation", "Desmo: intramembranous", "Chondro: endochondral"]
+        ]
+    },
     {
         "id": "comp_ch11_growth_development",
         "title": "Growth versus Development (TPD p104)",
