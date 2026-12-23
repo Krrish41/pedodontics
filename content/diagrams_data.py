@@ -9162,8 +9162,56 @@ def _svg_ch84_smart():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch85_decision():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="SHOULD THIS CHILD HAVE GENERAL ANESTHESIA? (TPD4 p1055-1056, p1061)")]
+    q = [("1. Can the child be managed at the chair?", "All behavior techniques tried first", "YES: no GA", "#38bdf8"), ("2. Is the child fit today?", "Cough, wheeze, infection, heart, NPO broken", "NO: postpone", "#fbbf24"), ("3. ASA class and parents?", "Individual assessment", "", "#a78bfa")]
+    for i, (t, n, o, c) in enumerate(q):
+        y = 50 + i * 88
+        p.append(_box(14, y, 340, 64, c, [(t, "#f8fafc", True), (n, "#e2e8f0", False)], 15))
+        if o:
+            p.append(_arrow(354, y + 32, 392, y + 32, "#ef4444") + _box(394, y + 8, 134, 48, "#ef4444", [(o, "#fca5a5", True)], 15) + _arrow(184, y + 64, 184, y + 86, c))
+            p.append(_lines(196, y + 82, ["NO" if i == 0 else "YES"], 14.5, 18, "#6ee7b7"))
+    p.append(_arrow(110, 290, 110, 314, "#34d399") + _arrow(280, 290, 396, 314, "#fb923c"))
+    p.append(_box(14, 318, 252, 100, "#34d399", [("OUTPATIENT (over 70%)", "#6ee7b7", True), ("ASA I or II", "#e2e8f0", False), ("Reliable parents", "#e2e8f0", False), ("Chronic disease well controlled", "#e2e8f0", False)], 15))
+    p.append(_box(276, 318, 252, 100, "#fb923c", [("INPATIENT", "#fdba74", True), ("ASA III generally, IV and higher", "#e2e8f0", False), ("Any doubt about the parents", "#e2e8f0", False), ("Needs close follow-up", "#e2e8f0", False)], 15))
+    p.append('<rect x="542" y="50" width="264" height="368" rx="8" fill="#101a33" stroke="#f43f5e" stroke-width="1.5"/>' + _lines(674, 76, ["ASA PHYSICAL STATUS"], 16, 18, "#fda4af", "middle"))
+    for i, (k, t, c) in enumerate((("I", "Normal, healthy", "#34d399"), ("II", "Mild disease", "#a3e635"), ("III", "Severe, restricted", "#fbbf24"), ("IV", "Constant threat to life", "#fb923c"), ("V", "Moribund", "#ef4444"), ("VI", "Brain dead donor", "#94a3b8"), ("E", "Added: emergency", "#38bdf8"))):
+        y = 90 + i * 46
+        p.append(f'<rect x="556" y="{y}" width="44" height="36" rx="6" fill="{c}"/><text x="578" y="{y + 24}" fill="#0f172a" font-size="17" font-weight="700" text-anchor="middle">{k}</text>' + _lines(612, y + 24, [t], 15.5, 18))
+    p.append(_box(14, 432, 390, 76, "#ef4444", [("FDA WARNING, APRIL 2017", "#fca5a5", True), ("Repeated or lengthy anesthesia under 3 years", "#e2e8f0", False), ("may affect the developing brain", "#e2e8f0", False)], 15))
+    p.append(_box(416, 432, 390, 76, "#38bdf8", [("ALSO WEIGH", "#7dd3fc", True), ("Age, cooperation, risk and number of teeth,", "#e2e8f0", False), ("special needs: sometimes extraction is better", "#e2e8f0", False)], 15))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch85_day():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="THE CHILD ON THE TABLE, AND THE TIMELINE (TPD4 p1057-1061)")]
+    p.append('<rect x="14" y="48" width="792" height="270" rx="8" fill="#101a33" stroke="#38bdf8" stroke-width="1.5"/>')
+    p.append('<rect x="190" y="252" width="430" height="20" rx="6" fill="#64748b"/><rect x="390" y="272" width="26" height="40" fill="#475569"/>')
+    p.append('<path d="M430 252 Q430 184 474 178 H600 Q620 172 620 200 V252 Z" fill="#0e7490" stroke="#67e8f9"/>' + _lines(528, 222, ["DRAPE"], 16, 18, "#cffafe", "middle"))
+    p.append('<path d="M212 252 Q176 236 178 196 Q184 150 236 140 Q258 136 270 146 Q284 128 300 108 Q312 110 308 134 L320 130 Q330 132 328 142 L324 168 L350 168 L352 142 Q358 130 370 136 Q390 134 396 152 Q398 170 392 182 Q412 192 440 190 V252 Z" fill="#fcd9b6" stroke="#b45309" stroke-width="2"/>')
+    p.append('<path d="M212 252 Q176 236 178 196 Q182 160 212 146 Q192 190 230 252 Z" fill="#78350f"/>')
+    p.append('<path d="M326 156 L350 156 Q356 190 350 208 Q392 216 440 214 V230 Q372 234 334 224 Q318 214 320 190 Z" fill="#7f1d1d"/>')
+    p.append('<path d="M306 74 V118 Q306 176 326 206 Q344 222 440 222" fill="none" stroke="#34d399" stroke-width="7"/>')
+    p.append('<ellipse cx="348" cy="211" rx="16" ry="12" fill="#f8fafc" stroke="#fb923c" stroke-width="3"/><rect x="330" y="142" width="18" height="34" rx="4" fill="#fbbf24" stroke="#92400e"/><rect x="238" y="133" width="36" height="13" rx="3" fill="#7dd3fc" stroke="#0369a1" transform="rotate(4 256 140)"/>')
+    p.append(_lines(28, 84, ["Eyes: ointment,", "taped shut"], 15, 18, "#7dd3fc") + _arrow(136, 96, 236, 136, "#7dd3fc") + _lines(178, 72, ["Nasal tube:", "mouth free"], 15, 18, "#6ee7b7") + _arrow(262, 82, 300, 90, "#34d399"))
+    p.append(_lines(400, 80, ["Mouth prop, then rubber dam"], 15, 18, "#fcd34d") + _arrow(396, 82, 346, 138, "#fbbf24") + _lines(424, 116, ["Throat pack: stops gas leak and debris.", "Remove it before extubation"], 15, 18, "#fdba74") + _arrow(420, 128, 364, 204, "#fb923c"))
+    p.append(_box(636, 160, 158, 96, "#a78bfa", [("DRUGS", "#c4b5fd", True), ("Sevoflurane mask", "#e2e8f0", False), ("IV line throughout", "#e2e8f0", False), ("Glycopyrrolate: dry", "#e2e8f0", False)], 14.5))
+    p.append('<line x1="40" y1="348" x2="780" y2="348" stroke="#fbbf24" stroke-width="3"/>')
+    for i, (a, b) in enumerate((("CLEARANCE", ["Pediatrician,", "tests, consent"]), ("MIDNIGHT", ["Nothing by", "mouth"]), ("1-3 HOURS", ["Operation"]), ("15 MIN BEFORE", ["Tell the", "anesthetist"]), ("RECOVERY", ["Discharge", "criteria"]), ("1 WEEK", ["Review in", "the clinic"]))):
+        x = 74 + i * 134
+        p.append(f'<circle cx="{x}" cy="348" r="8" fill="#fbbf24"/><text x="{x}" y="376" fill="#fcd34d" font-size="15" font-weight="700" text-anchor="middle">{a}</text>' + _lines(x, 395, b, 14.5, 18, "#e2e8f0", "middle"))
+    c = [("ORDER", "#38bdf8", ["Fillings and pulp first,", "then extractions with LA"]), ("CHOOSE", "#34d399", ["Steel crowns; extract", "doubtful teeth"]), ("AVOID", "#ef4444", ["Pulp therapy in a tooth", "with abscess or swelling"])]
+    for i, (t, k, n) in enumerate(c):
+        p.append(_box(14 + i * 268, 428, 256, 80, k, [(t, k, True)] + [(z, "#e2e8f0", False) for z in n], 15))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "hosp_ch85_ga_decision" in ch_id:
+        return _svg_ch85_decision()
+    if "hosp_ch85_ga_step_by_step" in ch_id:
+        return _svg_ch85_day()
     if "prev_ch84_sdf_history_mechanism" in ch_id:
         return _svg_ch84_action()
     if "prev_ch84_sdf_clinical_use" in ch_id:
@@ -10038,6 +10086,14 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "hosp_ch85_ga_decision": {
+        "title": "Last Bus Home",
+        "analogy": "General anesthesia is the last bus: you take it when every earlier one has gone, and the driver first checks that you are fit to travel."
+    },
+    "hosp_ch85_ga_step_by_step": {
+        "title": "Pit Stop",
+        "analogy": "The car comes in once, so every tool is laid out, each person knows the job, and nothing doubtful is left that would bring it back."
+    },
     "prev_ch84_sdf_history_mechanism": {
         "title": "Guard, Wall and Repairman",
         "analogy": "Silver is the guard who kills the burglars, the precipitate is the new wall, and fluoride is the repairman who hardens the broken bricks."
@@ -11781,6 +11837,42 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "hosp_ch85_ga_decision": [
+        {
+            "q": "ASA III?",
+            "a": "Severe disease, activity restricted (TPD4 p1056)."
+        },
+        {
+            "q": "Outpatient share?",
+            "a": "Over 70% (TPD4 p1056)."
+        },
+        {
+            "q": "FDA warning age?",
+            "a": "Under 3 years (TPD4 p1061)."
+        },
+        {
+            "q": "Postpone for?",
+            "a": "Cough, wheeze, infection, heart lesion, NPO broken (TPD4 p1056)."
+        }
+    ],
+    "hosp_ch85_ga_step_by_step": [
+        {
+            "q": "Induction agent?",
+            "a": "Sevoflurane (TPD4 p1058)."
+        },
+        {
+            "q": "Intubation?",
+            "a": "Nasal (TPD4 p1058)."
+        },
+        {
+            "q": "Tell the anesthetist?",
+            "a": "15 minutes before the end (TPD4 p1059)."
+        },
+        {
+            "q": "Review?",
+            "a": "1 week (TPD4 p1061)."
+        }
+    ],
     "prev_ch84_sdf_history_mechanism": [
         {
             "q": "First to document silver?",

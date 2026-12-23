@@ -109,6 +109,7 @@ from content.hosp_medical_emergencies import CHAPTERS as c_hosp66
 from content.hosp_cardiopulmonary_resuscitation import CHAPTERS as c_hosp67
 from content.hosp_general_anesthesia import CHAPTERS as c_hosp68
 from content.hosp_pharmacological_considerations import CHAPTERS as c_hosp69
+from content.hosp_general_anesthesia_dental_care import CHAPTERS as c_hosp85
 from content.special_handicapped_child import CHAPTERS as c_special70
 from content.special_cleft_lip_palate import CHAPTERS as c_special71
 from content.special_prosthodontic_management import CHAPTERS as c_special72
@@ -131,7 +132,7 @@ from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_intro01 + c_intro02 + c_intro03 + c_intro04 + c_intro05 + c_dx06 + c_dx07 + c_dx08 + c_dx09 + c_growth10 + c_growth11 + c_growth12 + c_growth13 + c_dent14 + c_dent15 + c_dent16 + c_dent17 + c_behav18 + c_behav19 + c_behav20 + c_behav21 + c_behav22 + c_behav23 + c_prev03 + c_prev24 + c_prev25 + c_prev26 + c_prev27 + c_prev28 + c_prev29 + c_prev84 + c_ortho30 + c_ortho31 + c_ortho32 + c_ortho33 + c_ortho34 + c_ortho35 + c_ortho36 + c_ortho37 + c_caries38 + c_caries39 + c_caries40 + c_caries41 + c_caries42 + c_caries43 + c_resto44 + c_resto45 + c_resto46 + c_resto47 + c_resto48 + c_resto49 + c_resto82 + c_pulp50 + c_pulp51 + c_pulp52 + c_pulp53 + c_pulp54 + c_pulp55 + c_pulp56 + c_pulp83 + c_ging57 + c_ging58 + c_ging59 + c_surg60 + c_surg61 + c_surg62 + c_surg63 + c_surg64 + c_surg65 + c_hosp66 + c_hosp67 + c_hosp68 + c_hosp69 + c_special70 + c_special71 + c_special72 + c_path73 + c_path74 + c_path75 + c_path76 + c_path77 + c_path12a + c_path12b + c_adv78 + c_adv79 + c_adv80 + c_adv81 + c_adv87 + c_adv88 + c_adv89 + c_cheat
+ALL_CHAPTERS = c1 + c_intro01 + c_intro02 + c_intro03 + c_intro04 + c_intro05 + c_dx06 + c_dx07 + c_dx08 + c_dx09 + c_growth10 + c_growth11 + c_growth12 + c_growth13 + c_dent14 + c_dent15 + c_dent16 + c_dent17 + c_behav18 + c_behav19 + c_behav20 + c_behav21 + c_behav22 + c_behav23 + c_prev03 + c_prev24 + c_prev25 + c_prev26 + c_prev27 + c_prev28 + c_prev29 + c_prev84 + c_ortho30 + c_ortho31 + c_ortho32 + c_ortho33 + c_ortho34 + c_ortho35 + c_ortho36 + c_ortho37 + c_caries38 + c_caries39 + c_caries40 + c_caries41 + c_caries42 + c_caries43 + c_resto44 + c_resto45 + c_resto46 + c_resto47 + c_resto48 + c_resto49 + c_resto82 + c_pulp50 + c_pulp51 + c_pulp52 + c_pulp53 + c_pulp54 + c_pulp55 + c_pulp56 + c_pulp83 + c_ging57 + c_ging58 + c_ging59 + c_surg60 + c_surg61 + c_surg62 + c_surg63 + c_surg64 + c_surg65 + c_hosp66 + c_hosp67 + c_hosp68 + c_hosp69 + c_hosp85 + c_special70 + c_special71 + c_special72 + c_path73 + c_path74 + c_path75 + c_path76 + c_path77 + c_path12a + c_path12b + c_adv78 + c_adv79 + c_adv80 + c_adv81 + c_adv87 + c_adv88 + c_adv89 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

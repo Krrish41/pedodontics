@@ -2,6 +2,76 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "hosp_ch85_ga_decision": {
+        "title": "ASA Physical Status (TPD4 p1056)",
+        "types": [
+            {
+                "name": "Class I",
+                "badge": "Normal",
+                "hemodynamics": "No systemic disease",
+                "summary": "Outpatient GA."
+            },
+            {
+                "name": "Class II",
+                "badge": "Mild",
+                "hemodynamics": "Mild systemic disease",
+                "summary": "Outpatient GA."
+            },
+            {
+                "name": "Class III",
+                "badge": "Severe",
+                "hemodynamics": "Some restriction of activity",
+                "summary": "Generally inpatient."
+            },
+            {
+                "name": "Class IV",
+                "badge": "Threat to life",
+                "hemodynamics": "Constant threat",
+                "summary": "Inpatient."
+            },
+            {
+                "name": "Class V",
+                "badge": "Moribund",
+                "hemodynamics": "Will not survive without operation",
+                "summary": "Inpatient."
+            },
+            {
+                "name": "Class VI",
+                "badge": "Donor",
+                "hemodynamics": "Declared brain dead",
+                "summary": "Organs removed for donation."
+            }
+        ]
+    },
+    "hosp_ch85_ga_step_by_step": {
+        "title": "Stages of a Dental GA Case (TPD4 p1057-1061)",
+        "types": [
+            {
+                "name": "Before",
+                "badge": "Clearance",
+                "hemodynamics": "Pediatrician, tests, anesthetist",
+                "summary": "Consent; NPO from midnight."
+            },
+            {
+                "name": "Induction",
+                "badge": "Sevoflurane",
+                "hemodynamics": "Mask, then IV line",
+                "summary": "Nasal tube, throat pack, mouth prop."
+            },
+            {
+                "name": "Operation",
+                "badge": "1-3 hours",
+                "hemodynamics": "Fillings and pulp first, rubber dam",
+                "summary": "Steel crowns; extract doubtful teeth."
+            },
+            {
+                "name": "After",
+                "badge": "Recovery",
+                "hemodynamics": "Pack out, extubate",
+                "summary": "Discharge criteria; review at 1 week."
+            }
+        ]
+    },
     "prev_ch84_sdf_history_mechanism": {
         "title": "Three Actions of SDF (TPD4 p1052)",
         "types": [
@@ -4728,6 +4798,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch85_cough",
+        "title": "The Morning Cough",
+        "clue": "A 4-year-old booked for full mouth rehabilitation arrives fasting but with a productive cough and wheeze.",
+        "diagnosis": "Postpone the general anesthesia",
+        "viva_pearl": "Respiratory infection, cough and wheezing delay GA (TPD4 p1056)."
+    },
+    {
+        "id": "spot_ch85_pack",
+        "title": "Gauze in the Throat",
+        "clue": "A ribbon of gauze lies in the oropharynx of a nasally intubated child during dental treatment.",
+        "diagnosis": "Throat pack",
+        "viva_pearl": "Remove it and inspect the oropharynx before extubation (TPD4 p1059)."
+    },
+    {
         "id": "spot_ch84_black",
         "title": "Hard Black Molars",
         "clue": "A 3-year-old with autism had a solution painted on open lesions six months ago. They are now black, hard and painless.",
@@ -6648,6 +6732,37 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch85_place",
+        "title": "Outpatient versus Inpatient GA",
+        "table": [
+            [
+                "Feature",
+                "A: Outpatient",
+                "B: Inpatient"
+            ],
+            [
+                "ASA class",
+                "I or II",
+                "III generally; IV and higher"
+            ],
+            [
+                "Parents",
+                "Reliable",
+                "Any doubt"
+            ],
+            [
+                "Chronic disease",
+                "Well controlled",
+                "Needs close follow-up"
+            ],
+            [
+                "Source",
+                "TPD4 p1056",
+                "TPD4 p1056"
+            ]
+        ]
+    },
     {
         "id": "comp_ch84_smart",
         "title": "SDF Alone versus SMART",
