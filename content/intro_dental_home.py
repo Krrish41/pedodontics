@@ -103,7 +103,7 @@ CHAPTERS = [
                 "content": """* **Catch question:** AAP or AAPD for 1992? The medical home, by the American Academy of **Pediatrics** *(TPD4 p53)*.
 * **Catch question:** is the ABCD program a dental home? No *(TPD4 p53-54)*.
 * **Catch question:** has the dental home been proved to reduce caries? Not studied; it is supported by indirect measures *(TPD4 p54)*.
-* **Memory aid (extra):** three A-F words and four Cs do not fit neatly, so learn "**A**ccess, **F**amily, then five **C**s": continuous, comprehensive, coordinated, compassionate, culturally competent."""
+* **Memory aid (extra):** "**A**ccess, **F**amily, then five **C**s": continuous, comprehensive, coordinated, compassionate, culturally competent."""
             },
             {
                 "title": "8. Must-Draw Diagram: The Dental Home",

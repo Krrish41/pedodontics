@@ -2,6 +2,18 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "intro_ch03_dental_home_concept": {
+        "title": "Seven Characteristics of a Dental Home (TPD4 p54)",
+        "types": [
+            {"name": "Accessible", "badge": "Place and payment", "hemodynamics": "Care in the child's community", "summary": "Emergency ready; no bias to special children."},
+            {"name": "Family centered", "badge": "Information", "hemodynamics": "Shared on an ongoing basis", "summary": "Role of parents in home care is set."},
+            {"name": "Continuous", "badge": "Time", "hemodynamics": "Infancy through adolescence", "summary": "Recall by need, not episodic care."},
+            {"name": "Comprehensive", "badge": "Extent", "hemodynamics": "24 h/day, 7 days/week", "summary": "Preventive, primary and tertiary care."},
+            {"name": "Coordinated", "badge": "Links", "hemodynamics": "Records centralized", "summary": "School and therapy linkages, as in cleft care."},
+            {"name": "Compassionate", "badge": "Attitude", "hemodynamics": "Expressed concern", "summary": "Child less anxious owing to familiarity."},
+            {"name": "Culturally competent", "badge": "Respect", "hemodynamics": "Background valued", "summary": "Staff may speak other languages."}
+        ]
+    },
     "intro_ch02_timing_preappointment": {
         "title": "Preappointment Behavior Modification (TPD4 p48-49)",
         "types": [
@@ -2919,6 +2931,13 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch03_home",
+        "title": "The White House in a Circle",
+        "clue": "A round AAPD sign shows a white house outline and two words.",
+        "diagnosis": "Symbol of the dental home (AAPD)",
+        "viva_pearl": "Ongoing relationship, established by 12 months of age (TPD4 p53-54)."
+    },
+    {
         "id": "spot_ch02_knee",
         "title": "Two Adults, Knees Touching",
         "clue": "A parent and a dentist sit facing each other; an infant lies across their knees with the head in the dentist's lap.",
@@ -4279,6 +4298,16 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch03_homes",
+        "title": "Medical Home versus Dental Home (TPD4 p53)",
+        "table": [
+            ["Feature", "A: Medical home", "B: Dental home"],
+            ["Body", "American Academy of Pediatrics", "American Academy of Pediatric Dentistry"],
+            ["Year", "1992", "Nowak 1999"],
+            ["Core", "Practitioner who knows child and family", "Ongoing dentist-patient relationship"]
+        ]
+    },
     {
         "id": "comp_ch02_modeling",
         "title": "Audiovisual versus Live Modeling (TPD4 p48-49)",

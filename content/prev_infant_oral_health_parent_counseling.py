@@ -4,9 +4,8 @@ Pedodontics Pro - Section 6: Preventive Pedodontics
 Infant Oral Health Care and Parent Counselling
 Source: TOP Reference 6.1 (PDF p217-224) and 6.2 (PDF p225-230).
 
-TPD Reference Ch 3 is missing from the workspace copy, so TOP 6.1 stands in for
-it here. That is why these topics carry the "ch03" id. Nothing is quoted from
-TPD Ch 3.
+These topics carry the "ch03" id because they were written before the textbook's
+Chapter 3 (Dental Home) was at hand. That chapter is in intro_dental_home.py.
 
 Essay topics:
 1. Infant Oral Health Care: Rationale, Approach and Risk-Based Care
@@ -41,7 +40,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Modalities of treatment based on risk assessment; (b) Timing and goals of the first dental visit; (c) Role of the dentist in infant oral health.
 * **Brief Answers (2 Marks each):** (1) What do you understand by colonization of pioneer bacteria? (*TOP p224*); (2) When does the oral cavity get invaded with microorganisms? (*TOP p224*); (3) Define infant; (4) Teething advice; (5) Recall interval in a high risk child.
 
-**Source note:** TPD Reference Chapter 3 is missing from this copy of the book. TOP 6.1 stands in for it."""
+**See also:** Dental Home (Chapter 3) and First Dental Visit (Chapter 2) in the Introduction and Practice section."""
             },
             {
                 "title": "2. Why Infant Oral Health Care?",

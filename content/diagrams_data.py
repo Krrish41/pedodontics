@@ -7082,8 +7082,43 @@ def _svg_ch02_knee():
     return "".join(p)
 
 
+def _svg_ch03_home():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="THE DENTAL HOME: SEVEN CHARACTERISTICS (TPD4 p53-54)")]
+    p.append('<path d="M410 50 L790 176 H30 Z" fill="#4c0519" stroke="#f43f5e" stroke-width="2.5"/>')
+    p.append('<text x="410" y="108" fill="#fda4af" font-size="15" font-weight="700" text-anchor="middle">ONGOING RELATIONSHIP</text><text x="410" y="131" fill="#e2e8f0" font-size="13" text-anchor="middle">dentist and patient, all aspects of oral care</text><text x="410" y="157" fill="#fbbf24" font-size="14" font-weight="700" text-anchor="middle">Begins no later than 12 months; includes referral</text>')
+    p.append('<rect x="62" y="182" width="696" height="262" fill="#101a33" stroke="#94a3b8" stroke-width="2"/>')
+    b = [("ACCESSIBLE", "Near home, payment easy", "#38bdf8"), ("FAMILY CENTERED", "Information shared", "#fbbf24"), ("CONTINUOUS", "Infancy to adolescence", "#34d399"), ("COMPREHENSIVE", "24 h, 7 days, all levels", "#a78bfa"), ("COORDINATED", "Records centralized", "#f43f5e"), ("COMPASSIONATE", "Concern shown", "#38bdf8"), ("CULTURALLY COMPETENT", "Background respected", "#fbbf24")]
+    for i, (a, t, c) in enumerate(b):
+        r, k = divmod(i, 3)
+        w = 218 if r < 2 else 676
+        x = 72 + k * 229 if r < 2 else 72
+        p.append(_box(x, 194 + r * 82, w, 70, c, [(a, c, True), (t, "#e2e8f0", False)], 14))
+    p.append(_lines(410, 468, ["Medical home: American Academy of Pediatrics, 1992. Dental home: Nowak, 1999.", "It is a philosophy, not only a building."], 13, 20, "#94a3b8", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch03_home_hub():
+    import math
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="WHAT THE DENTAL HOME DOES (TPD4 p55)")]
+    cx, cy = 410, 262
+    sp = [("RISK-BASED PREVENTION", "Early intervention", "#34d399"), ("GUIDANCE", "Growth, risk factors", "#fbbf24"), ("ORTHODONTIC REFERRAL", "At the right time", "#38bdf8"), ("PHYSICIAN", "Growth changes seen", "#a78bfa"), ("EMERGENCY CARE", "During or after hours", "#f43f5e"), ("OWN RECALL", "By risk, not fixed", "#34d399"), ("SPECIAL NEEDS", "Trained, welcoming staff", "#fbbf24"), ("TRACKING", "Sealants, eruption", "#38bdf8")]
+    for i, (a, b, c) in enumerate(sp):
+        t = math.radians(-90 + i * 45)
+        x, y = cx + 292 * math.cos(t), cy + 176 * math.sin(t)
+        p.append(f'<line x1="{cx}" y1="{cy}" x2="{x:.0f}" y2="{y:.0f}" stroke="{c}" stroke-width="2"/>')
+        p.append(_box(round(x - 100), round(y - 28), 200, 56, c, [(a, c, True), (b, "#e2e8f0", False)], 13))
+    p.append(f'<path d="M{cx - 74} {cy + 50} V{cy - 12} L{cx} {cy - 66} L{cx + 74} {cy - 12} V{cy + 50} Z" fill="#4c0519" stroke="#f43f5e" stroke-width="2.5"/><text x="{cx}" y="{cy + 4}" fill="#fda4af" font-size="15" font-weight="700" text-anchor="middle">DENTAL</text><text x="{cx}" y="{cy + 24}" fill="#fda4af" font-size="15" font-weight="700" text-anchor="middle">HOME</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "intro_ch03_dental_home_concept" in ch_id:
+        return _svg_ch03_home()
+    if "intro_ch03_dental_home_advantages" in ch_id:
+        return _svg_ch03_home_hub()
     if "intro_ch02_timing_preappointment" in ch_id:
         return _svg_ch02_road()
     if "intro_ch02_procedures_infant_examination" in ch_id:
@@ -7752,6 +7787,14 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "intro_ch03_dental_home_concept": {
+        "title": "The Family Tailor",
+        "analogy": "A family tailor knows your measurements, keeps your records and is open when a button falls off before a wedding. A shop you visit once knows none of this."
+    },
+    "intro_ch03_dental_home_advantages": {
+        "title": "A Vehicle with a Service Book",
+        "analogy": "With one garage and one service book, the next service is planned before the car breaks down. The dental home keeps that book for a child's mouth."
+    },
     "intro_ch02_timing_preappointment": {
         "title": "The Trailer Before the Film",
         "analogy": "A good trailer shows what is coming without spoiling the mood. Mailing and modeling are the trailer; a parent's scary story is a bad review."
@@ -9083,6 +9126,16 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "intro_ch03_dental_home_concept": [
+        {"q": "Dental home begins by?", "a": "No later than 12 months of age (TPD4 p53)."},
+        {"q": "Medical home: body and year?", "a": "American Academy of Pediatrics, 1992 (TPD4 p53)."},
+        {"q": "Seven characteristics?", "a": "Accessible, family centered, continuous, comprehensive, coordinated, compassionate, culturally competent (TPD4 p54)."}
+    ],
+    "intro_ch03_dental_home_advantages": [
+        {"q": "Basis of recall in a dental home?", "a": "Individual risk (TPD4 p55)."},
+        {"q": "Preventive step that is tracked?", "a": "Sealants on permanent first molars (TPD4 p55)."},
+        {"q": "Dentist sees the child more than the physician from?", "a": "2 or 3 years of age (TPD4 p55)."}
+    ],
     "intro_ch02_timing_preappointment": [
         {"q": "AAPD 1986 on the first visit?", "a": "Within 6 months of eruption of the first primary tooth (TPD4 p47)."},
         {"q": "Two preappointment methods?", "a": "Mailing and modeling (TPD4 p48, p52)."},
