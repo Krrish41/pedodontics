@@ -2,6 +2,72 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "dx_ch08_xray_basics": {
+        "title": "Properties of a Film Image (TPD4 p101-102)",
+        "types": [
+            {"name": "Density", "badge": "Darkness", "hemodynamics": "Overall degree of darkening", "summary": "Not very dark or very light."},
+            {"name": "Contrast", "badge": "Difference", "hemodynamics": "Between areas of the film", "summary": "Demarcates structures."},
+            {"name": "Sharpness", "badge": "Edge", "hemodynamics": "Defines an edge", "summary": "Marks the edge precisely."},
+            {"name": "Resolution", "badge": "Separation", "hemodynamics": "Small objects close together", "summary": "Records them separately."}
+        ]
+    },
+    "dx_ch08_periapical_techniques": {
+        "title": "Vertical Angulation, Primary Teeth (TPD4 p104)",
+        "types": [
+            {"name": "Maxillary anterior", "badge": "+45", "hemodynamics": "Beam points down", "summary": "Permanent incisor +40, canine +45."},
+            {"name": "Maxillary posterior", "badge": "+30", "hemodynamics": "Beam points down", "summary": "Permanent premolar +30, molar +20."},
+            {"name": "Mandibular anterior", "badge": "-15", "hemodynamics": "Beam points up", "summary": "Permanent incisor -15, canine -20."},
+            {"name": "Mandibular posterior", "badge": "-10", "hemodynamics": "Beam points up", "summary": "Permanent premolar -10, molar -5."}
+        ]
+    },
+    "dx_ch08_bitewing_occlusal_localization": {
+        "title": "Supplementary Techniques (TPD4 p106-108)",
+        "types": [
+            {"name": "Bitewing", "badge": "Raper 1925", "hemodynamics": "Crowns of both arches", "summary": "Interproximal caries and bone level."},
+            {"name": "Occlusal", "badge": "+45 / -55", "hemodynamics": "Whole arch", "summary": "Large lesions, fractures, impactions."},
+            {"name": "Bent film", "badge": "Children only", "hemodynamics": "Film is its own bite block", "summary": "Straighten before processing."},
+            {"name": "Clark", "badge": "SLOB, 1910", "hemodynamics": "Tube shift", "summary": "Maxilla."},
+            {"name": "Miller", "badge": "Right angle", "hemodynamics": "Two views", "summary": "Mandible."}
+        ]
+    },
+    "dx_ch08_protocol_interpretation": {
+        "title": "Survey by Age (TPD4 p108)",
+        "types": [
+            {"name": "3-5 years", "badge": "0 to 4 films", "hemodynamics": "Contacts decide", "summary": "Closed contacts: 2 bitewings."},
+            {"name": "6-7 years", "badge": "8-film", "hemodynamics": "Early mixed dentition", "summary": "Add periapicals if caries is extensive."},
+            {"name": "8-9 years", "badge": "12-film", "hemodynamics": "Mixed dentition", "summary": "Molar, canine, incisor, bitewing."},
+            {"name": "10-12 years", "badge": "12- or 16-film", "hemodynamics": "Late mixed dentition", "summary": "16 adds four permanent molar films."}
+        ]
+    },
+    "dx_ch08_panoramic_specialized": {
+        "title": "Extraoral Views (TOP p31-34)",
+        "types": [
+            {"name": "Panoramic", "badge": "Numata 1933", "hemodynamics": "Both jaws", "summary": "Poor for early caries."},
+            {"name": "Reverse-Towne", "badge": "Mouth open", "hemodynamics": "Condylar neck", "summary": "Suspected fracture."},
+            {"name": "Waters", "badge": "PNS view", "hemodynamics": "Sinuses, orbits", "summary": "Beam exits at the chin."},
+            {"name": "Submentovertex", "badge": "Floor to vertex", "hemodynamics": "Condyles, sphenoid sinus", "summary": "Shows curvature of the mandible."},
+            {"name": "Lateral oblique", "badge": "5 x 7 inch", "hemodynamics": "Body and ramus", "summary": "Each side separately."}
+        ]
+    },
+    "dx_ch08_protection_infection": {
+        "title": "Protection Measures (TPD4 p111-112)",
+        "types": [
+            {"name": "Aluminum filter", "badge": "57%", "hemodynamics": "Absorbs long wavelength rays", "summary": "Less somatic exposure."},
+            {"name": "Rectangular cone", "badge": "80-85%", "hemodynamics": "Less tissue irradiated", "summary": "Compared with a short circular cone."},
+            {"name": "Thyroid collar", "badge": "50%", "hemodynamics": "Neck shield", "summary": "All intraoral films."},
+            {"name": "Fast film", "badge": "Half the time", "hemodynamics": "E versus D speed", "summary": "Single most effective method."},
+            {"name": "Operator", "badge": "6 feet", "hemodynamics": "90-135 degrees", "summary": "Badge at waist level."}
+        ]
+    },
+    "dx_ch08_behavioral_considerations": {
+        "title": "Child in the X-Ray Room (TPD4 p113-114)",
+        "types": [
+            {"name": "Words", "badge": "Euphemism", "hemodynamics": "Blanket, camera", "summary": "Tell-show-do."},
+            {"name": "Model", "badge": "Imitation", "hemodynamics": "Parent, assistant, another child", "summary": "Works when the model succeeds."},
+            {"name": "Film", "badge": "Dampen, curve", "hemodynamics": "Insert flat, rotate upright", "summary": "Easiest areas first."},
+            {"name": "Still", "badge": "Count to 10", "hemodynamics": "Look at the wall", "summary": "Parent's lap if very uncooperative."}
+        ]
+    },
     "dx_ch07_traits_formula": {
         "title": "Trait Categories (TPD4 p92-93)",
         "types": [
@@ -3020,6 +3086,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch08_slob",
+        "title": "The Shifting Canine",
+        "clue": "The tube is moved mesially for the second film, and the crown of the unerupted maxillary canine also moves mesially.",
+        "diagnosis": "Palatally placed canine (SLOB rule)",
+        "viva_pearl": "Same side lingual, opposite buccal. Clark, 1910 (TPD4 p107)."
+    },
+    {
+        "id": "spot_ch08_blossom",
+        "title": "Blossom in the Gland",
+        "clue": "A sialogram shows huge dots of contrast between the ducts.",
+        "diagnosis": "Sjogren syndrome, cherry blossom appearance",
+        "viva_pearl": "Normal parotid is like a tree, normal submandibular gland like a bush (TPD4 p110)."
+    },
+    {
+        "id": "spot_ch08_condyle",
+        "title": "Chin Injury",
+        "clue": "A child fell on the chin and a fracture of the condylar neck is suspected. Which skull view?",
+        "diagnosis": "Reverse-Towne projection, mouth open",
+        "viva_pearl": "8 x 10 inch film, head tilted downward (TOP p34)."
+    },
+    {
         "id": "spot_ch07_h",
         "title": "A Chart from America",
         "clue": "The referral letter asks you to restore tooth H in a 6-year-old.",
@@ -4450,6 +4537,29 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch08_parallel_bisect",
+        "title": "Paralleling versus Bisecting Angle",
+        "table": [
+            ["Feature", "A: Paralleling", "B: Bisecting"],
+            ["Pioneer", "Fitzgerald", "Weston Price, 1904"],
+            ["Film", "Away from the tooth, parallel", "Close to the tooth"],
+            ["Central ray", "Perpendicular to tooth and film", "Perpendicular to the bisector"],
+            ["Cone", "Long", "Short"],
+            ["Accuracy", "More accurate", "Shortening or lengthening possible"],
+            ["Source", "TPD4 p103-104", "TPD4 p104-106"]
+        ]
+    },
+    {
+        "id": "comp_ch08_filter_collimator",
+        "title": "Filter versus Collimator",
+        "table": [
+            ["Feature", "A: Filter", "B: Collimator"],
+            ["Material", "Aluminum", "Lead plate with a hole"],
+            ["Action", "Absorbs long wavelength rays", "Restricts size and shape of the beam"],
+            ["Source", "TPD4 p111", "TPD4 p111"]
+        ]
+    },
     {
         "id": "comp_ch07_fdi_universal",
         "title": "FDI versus Universal System",

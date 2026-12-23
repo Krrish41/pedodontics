@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 2, Chapter 7 (Teeth Identification and Numbering Systems); Section 2, Chapter 6 (Oral Examination and Diagnosis); Section 1, Chapter 5 (Practice Management); Section 1, Chapter 4 (Pedodontic Clinic); Section 1, Chapter 3 (Dental Home); Section 1, Chapter 2 (First Dental Visit); Section 1, Chapter 1 (Introduction); Section 14, Chapter 72 (Prosthodontic Management of Pediatric Patient); Section 14, Chapter 71 (Cleft Lip and Palate); Section 14, Chapter 70 (Dental Consideration of Handicapped Child); Section 13, Chapter 69 (Pharmacological Considerations in Pediatric Dentistry); Section 13, Chapter 68 (General Anesthesia in Pediatric Dentistry); Section 13, Chapter 67 (Cardiopulmonary Resuscitation); Section 13, Chapter 66 (Medical Emergencies in Dental Practice); Section 12, Chapter 64 (Pediatric Minor Oral Surgery); Section 12, Chapter 62 (Pediatric Exodontia); Section 12, Chapter 61 (Local Anesthesia); Section 12, Chapter 60 (Infection Control); Section 3, Chapter 13 (Principles, Assessment and Factors Influencing Growth); Section 3, Chapter 12 (Prenatal and Postnatal Development of Head and Face); Section 3, Chapter 11 (Theories of Growth); Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 2, Chapter 8 (Radiographic Techniques); Section 2, Chapter 7 (Teeth Identification and Numbering Systems); Section 2, Chapter 6 (Oral Examination and Diagnosis); Section 1, Chapter 5 (Practice Management); Section 1, Chapter 4 (Pedodontic Clinic); Section 1, Chapter 3 (Dental Home); Section 1, Chapter 2 (First Dental Visit); Section 1, Chapter 1 (Introduction); Section 14, Chapter 72 (Prosthodontic Management of Pediatric Patient); Section 14, Chapter 71 (Cleft Lip and Palate); Section 14, Chapter 70 (Dental Consideration of Handicapped Child); Section 13, Chapter 69 (Pharmacological Considerations in Pediatric Dentistry); Section 13, Chapter 68 (General Anesthesia in Pediatric Dentistry); Section 13, Chapter 67 (Cardiopulmonary Resuscitation); Section 13, Chapter 66 (Medical Emergencies in Dental Practice); Section 12, Chapter 64 (Pediatric Minor Oral Surgery); Section 12, Chapter 62 (Pediatric Exodontia); Section 12, Chapter 61 (Local Anesthesia); Section 12, Chapter 60 (Infection Control); Section 3, Chapter 13 (Principles, Assessment and Factors Influencing Growth); Section 3, Chapter 12 (Prenatal and Postnatal Development of Head and Face); Section 3, Chapter 11 (Theories of Growth); Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -57,7 +57,8 @@ CHAPTERS = [
             "Pedodontic clinic: 4-5 compartments, horse-shoe traffic, operatory last; bright colors (TPD4) or neutral walls (TOP); 1-2 mirrors; I messages; knob 5 ft; supine, feet up; never bribe (TPD4 p57-62; TOP p36-41).",
             "Practice management: MQFD; SWOT; NP = TO - OE; Blake-Mouton grid; Theory X and Y; Porter's five forces; four interaction models; morning visit under 30 min; five treatment steps; consent in local language (TPD4 p63-76; TOP p36-40).",
             "Oral examination: child asked first, own words; forceps and TMJ; three heads, faces, profiles; opening 40-45 mm; Plaque Index 1964 and Gingival Index 0-3; six phases (TPD4) or five (TOP); recall 3-6 months (TPD4 p81-91; TOP p13-25).",
-            "Tooth numbering: Zsigmondy 1861, Palmer 1870, Parreidt 1882 Universal 1-32 and A-T, Viohl FDI 1970 with quadrants 1-4 and 5-8; traits: set, arch, class, type (TPD4 p92-98)."
+            "Tooth numbering: Zsigmondy 1861, Palmer 1870, Parreidt 1882 Universal 1-32 and A-T, Viohl FDI 1970 with quadrants 1-4 and 5-8; traits: set, arch, class, type (TPD4 p92-98).",
+            "Radiography: Roentgen 1895; paralleling (Fitzgerald) and bisecting (Price 1904); bitewing Raper 1925; Clark SLOB 1910; panoramic Numata 1933; ALARA; operator 6 feet at 90-135 degrees (TPD4 p100-113)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -133,7 +134,9 @@ CHAPTERS = [
             "Normal mouth opening? (Answer: 40-45 mm [TPD4 p86].)",
             "Phases of a treatment plan? (Answer: Emergency, medical, preventive, preparatory, corrective, maintenance [TPD4 p90].)",
             "Who developed the FDI two-digit system? (Answer: Dr Jochen Viohl of Berlin, introduced in 1970 [TPD4 p93, p95].)",
-            "Universal letters of primary second molars? (Answer: A, J, K, T [TPD4 p96].)"
+            "Universal letters of primary second molars? (Answer: A, J, K, T [TPD4 p96].)",
+            "State the SLOB rule. (Answer: Same side lingual, opposite buccal: a lingual object moves with the tube, a buccal object against it [TPD4 p107].)",
+            "Vertical angulations for primary teeth in the bisecting technique? (Answer: Maxillary anterior +45, posterior +30; mandibular anterior -15, posterior -10 degrees [TPD4 p104].)"
         ],
         "sections": [
             {
@@ -1340,6 +1343,24 @@ CHAPTERS = [
 | **FDI** | Viohl, 1970; permanent 1-4, primary 5-8, clockwise from upper right | TPD4 p95; TOP p16 |
 | **Universal** | Parreidt 1882; 1-32, A-T; only in the USA | TPD4 p96 |
 | **Universal memory aid** | A, J, K, T second molars; E, F, O, P central incisors | TPD4 p96 |"""
+            },
+            {
+                "title": "69. Master Matrix: Radiographic Techniques (Chapter 8)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Discovery** | Roentgen, November 8, 1895; first dental film Walkhoff, 1896, 25 min | TPD4 p100-102; TOP p26 |
+| **Paralleling** | Film parallel to the tooth, ray perpendicular; long cone, XCP; within 20 degrees in children | TPD4 p103-104 |
+| **Bisecting** | Price 1904; Cieszynski's rule; ray perpendicular to the bisector | TPD4 p104 |
+| **Primary teeth angles** | Maxilla +45 and +30; mandible -15 and -10 | TPD4 p104 |
+| **Occlusal angles** | Maxilla +45, mandible -55 | TPD4 p107 |
+| **Bitewing** | Raper 1925; interproximal caries, bone level | TPD4 p106 |
+| **Localization** | Clark 1910 maxilla (SLOB); Miller mandible | TPD4 p107-108 |
+| **Protocol** | 3-5 y none or 2 bitewings; 6-7 y 8-film; 8-9 y 12-film; 10-12 y 12- or 16-film | TPD4 p108 |
+| **Panoramic** | Numata 1933; film and source move opposite ways | TPD4 p108 |
+| **Condylar neck / sinuses** | Reverse-Towne, mouth open / Waters | TOP p34 |
+| **Sialogram** | Tree parotid, bush submandibular, cherry blossom Sjogren | TPD4 p110 |
+| **Protection** | Filter 57%, rectangular cone 80-85%, collar 50%, E-speed half the time | TPD4 p111-112 |
+| **Operator** | 6 feet, 90-135 degrees, badge at waist, never holds the film | TPD4 p112 |"""
             }
         ]
     }

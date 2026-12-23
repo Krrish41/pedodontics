@@ -7394,8 +7394,161 @@ def _svg_ch07_grids():
     return "".join(p)
 
 
+def _svg_ch08_tube():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="X-RAY TUBE (TPD4 p102-103, p111)")]
+    p.append('<rect x="40" y="70" width="500" height="200" rx="60" fill="#101a33" stroke="#94a3b8" stroke-width="3"/>')
+    p.append('<path d="M40 170 H110" stroke="#38bdf8" stroke-width="10"/><path d="M110 128 H150 V144 H132 V196 H150 V212 H110 Z" fill="#38bdf8"/><path d="M144 152 l10 6 l-10 6 l10 6 l-10 6 l10 6 l-10 6" fill="none" stroke="#fbbf24" stroke-width="3"/>')
+    p.append('<path d="M162 156 L386 166 M162 170 H386 M162 184 L386 174" stroke="#fbbf24" stroke-width="2" stroke-dasharray="6,5"/>')
+    p.append('<path d="M372 122 L412 122 H590 V218 H424 Z" fill="#b45309" stroke="#fb923c" stroke-width="2"/><path d="M378 134 L388 130 L416 202 L406 206 Z" fill="#e2e8f0"/>')
+    p.append('<path d="M394 172 L330 420 H462 Z" fill="#34d399" fill-opacity="0.22"/>')
+    p.append('<rect x="318" y="286" width="156" height="12" fill="#cbd5e1"/><rect x="270" y="322" width="88" height="18" fill="#64748b"/><rect x="432" y="322" width="88" height="18" fill="#64748b"/>')
+    p.append(_lines(130, 112, ["CATHODE (-)"], 14, 18, "#38bdf8", "middle") + _lines(452, 112, ["ANODE (+)"], 14, 18, "#fb923c", "middle"))
+    p.append(_lines(264, 146, ["electrons"], 14, 18, "#fbbf24", "middle") + _lines(508, 176, ["Copper stem"], 14, 18, "#fff7ed", "middle"))
+    p.append(_lines(130, 236, ["Filament in", "molybdenum cup"], 13, 17, "#cbd5e1", "middle"))
+    p.append(_lines(306, 297, ["Aluminum filter"], 13.5, 17, "#cbd5e1", "end") + _lines(258, 336, ["Lead collimator"], 13.5, 17, "#cbd5e1", "end"))
+    p.append(_lines(396, 446, ["Useful X-ray beam"], 14, 17, "#34d399", "middle"))
+    p.append(_panel(606, 56, 192, 400, "WHAT EACH PART DOES"))
+    rows = [("Tungsten filament", "gives electrons", "#fbbf24"), ("Molybdenum cup", "focuses electrons", "#38bdf8"), ("Tungsten target", "focal spot, makes X-rays", "#e2e8f0"), ("Copper stem", "removes heat", "#fb923c"), ("Aluminum filter", "stops weak rays", "#cbd5e1"), ("Lead collimator", "limits beam size", "#94a3b8")]
+    for i, (a, b, c) in enumerate(rows):
+        p.append(f'<text x="620" y="{112 + i * 58}" fill="{c}" font-size="14" font-weight="700">{a}</text><text x="620" y="{131 + i * 58}" fill="#e2e8f0" font-size="13">{b}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch08_two_techniques():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PARALLELING AND BISECTING ANGLE TECHNIQUES (TPD4 p103-104)")]
+    p.append(_panel(20, 50, 384, 400, "PARALLELING", "#34d399") + _panel(416, 50, 384, 400, "BISECTING ANGLE", "#fbbf24"))
+    p.append('<path d="M210 96 V340" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6,5"/>' + _tooth_side(210, 250, 46, "", True, 0, "#f8fafc", 54, 84, False))
+    p.append('<rect x="296" y="140" width="9" height="180" fill="#38bdf8"/>' + _arrow(50, 226, 294, 226, "#fb7185"))
+    p.append('<path d="M280 226 V212 H294" fill="none" stroke="#fb7185" stroke-width="2"/>')
+    p.append(_lines(52, 214, ["Central ray"], 14, 17, "#fb7185") + _lines(202, 112, ["Long axis"], 13, 17, "#cbd5e1", "end") + _lines(316, 160, ["Film"], 14, 17, "#38bdf8"))
+    p.append(_lines(212, 372, ["Film parallel to the tooth", "Ray at right angles to both", "Long cone, film holder (XCP)", "Children: within 20 degrees"], 14, 20, "#e2e8f0", "middle"))
+    p.append('<path d="M600 96 V318" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6,5"/>' + _tooth_side(600, 250, 46, "", True, 0, "#f8fafc", 54, 84, False))
+    p.append('<path d="M606 312 L712 166" stroke="#38bdf8" stroke-width="9"/><path d="M600 318 L668 109" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="7,5"/>')
+    p.append(_arrow(452, 170, 660, 238, "#fb7185"))
+    p.append(_lines(440, 158, ["Central ray"], 14, 17, "#fb7185") + _lines(592, 112, ["Long axis"], 13, 17, "#cbd5e1", "end") + _lines(676, 112, ["Bisector"], 14, 17, "#fbbf24") + _lines(718, 186, ["Film"], 14, 17, "#38bdf8"))
+    p.append(_lines(608, 372, ["Film touches the crown", "Ray at right angles to the bisector", "Short cone; Price, 1904", "Cieszynski: rule of isometry"], 14, 20, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch08_slob():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="SLOB RULE: TEETH SEEN FROM ABOVE (TPD4 p107)")]
+    def view(cx, dx, title):
+        o = _panel(cx - 170, 50, 340, 372, title, "#38bdf8")
+        o += f'<rect x="{cx - 140}" y="96" width="280" height="8" fill="#38bdf8"/><text x="{cx + 150}" y="92" fill="#38bdf8" font-size="13" text-anchor="end">Film</text>'
+        for y0, c in ((280, "#fbbf24"), (230, "#e2e8f0"), (180, "#34d399")):
+            fx = cx + dx * (1 - 316 / (420 - y0)) if dx else cx
+            o += f'<line x1="{cx + dx}" y1="384" x2="{fx:.1f}" y2="104" stroke="{c}" stroke-width="1.6" stroke-dasharray="5,4"/>' if dx or y0 == 230 else ''
+            if dx:
+                o += f'<circle cx="{fx:.1f}" cy="116" r="7" fill="{c}"/>'
+        if not dx:
+            o += f'<circle cx="{cx}" cy="116" r="7" fill="#e2e8f0"/><text x="{cx + 14}" y="124" fill="#cbd5e1" font-size="13">all three overlap</text>'
+        o += f'<circle cx="{cx}" cy="230" r="19" fill="#e2e8f0"/><text x="{cx}" y="235" fill="#0b1329" font-size="13" font-weight="700" text-anchor="middle">Ref</text>'
+        o += f'<circle cx="{cx}" cy="180" r="13" fill="#34d399"/><text x="{cx}" y="185" fill="#0b1329" font-size="13" font-weight="700" text-anchor="middle">L</text>'
+        o += f'<circle cx="{cx}" cy="280" r="13" fill="#fbbf24"/><text x="{cx}" y="285" fill="#0b1329" font-size="13" font-weight="700" text-anchor="middle">B</text>'
+        o += f'<path d="M{cx + dx - 16} 384 H{cx + dx + 16} L{cx + dx + 24} 412 H{cx + dx - 24} Z" fill="#fb7185"/><text x="{cx + dx - 34}" y="404" fill="#fb7185" font-size="14" text-anchor="end">Tube</text>'
+        return o
+    p.append(view(194, 0, "FIRST FILM") + view(626, 80, "SECOND FILM: TUBE MOVED RIGHT"))
+    p.append(_arrow(628, 366, 682, 366, "#fb7185"))
+    p.append('<text x="410" y="452" fill="#34d399" font-size="15" font-weight="700" text-anchor="middle">L: lingual image moves with the tube (same side)</text><text x="410" y="478" fill="#fbbf24" font-size="15" font-weight="700" text-anchor="middle">B: buccal image moves against the tube (opposite side)</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch08_survey():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="RADIOGRAPHIC SURVEY BY AGE (TPD4 p108)")]
+    col = {"BW": "#38bdf8", "AO": "#fbbf24", "UP": "#fb923c", "LP": "#a78bfa", "PM": "#fb923c", "C": "#34d399", "I": "#fbbf24", "M": "#fb7185"}
+    rows = [("4-FILM", "3-5 y, extensive caries", [("AO", 2), ("BW", 2)]), ("8-FILM", "6-7 years", [("AO", 2), ("UP", 2), ("LP", 2), ("BW", 2)]),
+            ("12-FILM", "8-9, 10-12 years", [("PM", 4), ("C", 4), ("I", 2), ("BW", 2)]), ("16-FILM", "10-12 years", [("PM", 4), ("C", 4), ("I", 2), ("BW", 2), ("M", 4)])]
+    for i, (n, age, g) in enumerate(rows):
+        y = 56 + i * 72
+        p.append(f'<rect x="16" y="{y}" width="788" height="62" rx="8" fill="#101a33" stroke="#334155" stroke-width="1.5"/><text x="28" y="{y + 27}" fill="#fda4af" font-size="15" font-weight="700">{n}</text><text x="28" y="{y + 47}" fill="#cbd5e1" font-size="13">{age}</text>')
+        x = 186
+        for k, m in g:
+            for _ in range(m):
+                p.append(f'<rect x="{x}" y="{y + 11}" width="33" height="40" rx="3" fill="{col[k]}" fill-opacity="0.22" stroke="{col[k]}" stroke-width="1.8"/><text x="{x + 16.5}" y="{y + 36}" fill="{col[k]}" font-size="13" font-weight="700" text-anchor="middle">{k}</text>')
+                x += 36
+            x += 8
+    leg = [("BW", "posterior bitewing"), ("AO", "anterior occlusal"), ("UP", "upper posterior occlusal or periapical"), ("LP", "lower posterior periapical"), ("PM", "primary molar-premolar periapical"), ("C", "canine periapical"), ("I", "incisor periapical"), ("M", "permanent molar")]
+    for i, (k, t) in enumerate(leg):
+        x, y = 24 + (i // 3) * 276, 372 + (i % 3) * 24
+        p.append(f'<text x="{x}" y="{y}" fill="{col[k]}" font-size="14" font-weight="700">{k}</text><text x="{x + 34}" y="{y}" fill="#e2e8f0" font-size="13">{t}</text>')
+    p.append('<text x="410" y="454" fill="#94a3b8" font-size="13" text-anchor="middle">3-5 years, no abnormality: open contacts none, closed contacts 2 bitewings. The 12-film table prints two PM films; four make 12.</text></svg>')
+    return "".join(p)
+
+
+def _svg_ch08_panoramic_sialo():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="PANORAMIC PRINCIPLE AND SIALOGRAMS (TPD4 p108-110; TOP p31)")]
+    p.append(_panel(16, 50, 384, 420, "PANORAMIC: HEAD FROM ABOVE", "#38bdf8"))
+    p.append('<ellipse cx="208" cy="250" rx="92" ry="112" fill="#13223e" stroke="#cbd5e1" stroke-width="2.5"/><path d="M200 138 L208 122 L216 138" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>')
+    p.append('<path d="M150 272 Q152 164 208 162 Q264 164 266 272" fill="none" stroke="#34d399" stroke-width="22" stroke-opacity="0.35"/><path d="M150 272 Q152 164 208 162 Q264 164 266 272" fill="none" stroke="#f8fafc" stroke-width="5" stroke-dasharray="9,4"/>')
+    p.append('<path d="M36 236 H70 L80 250 L70 264 H36 Z" fill="#fb7185"/><rect x="350" y="206" width="12" height="88" fill="#38bdf8"/><path d="M82 250 H348" stroke="#fb7185" stroke-width="2" stroke-dasharray="6,5"/>')
+    p.append(_arrow(56, 226, 74, 160, "#fb7185") + _arrow(356, 302, 338, 362, "#38bdf8"))
+    p.append(_lines(30, 288, ["Source"], 14, 17, "#fb7185") + _lines(384, 196, ["Film"], 14, 17, "#38bdf8", "end") + _lines(208, 300, ["Zone of", "image layer"], 13.5, 17, "#34d399", "middle"))
+    p.append(_lines(208, 402, ["Source and film move at the same time,", "in opposite directions, at the same speed.", "Outside the zone the image is blurred."], 14, 20, "#e2e8f0", "middle"))
+    boxes = [(416, 50, "NORMAL PAROTID", "Tree", "#34d399"), (612, 50, "NORMAL SUBMANDIBULAR", "Bush", "#34d399"), (416, 264, "CALCULUS", "Filling defect", "#fbbf24"), (612, 264, "SJOGREN SYNDROME", "Cherry blossom", "#f43f5e")]
+    for x, y, t, d, c in boxes:
+        p.append(_panel(x, y, 188, 206, t, c) + f'<text x="{x + 94}" y="{y + 192}" fill="{c}" font-size="14.5" font-weight="700" text-anchor="middle">{d}</text>')
+    tree = lambda x, y: f'<path d="M{x} {y} V{y - 124} M{x} {y - 34} L{x - 46} {y - 72} M{x} {y - 34} L{x + 46} {y - 72} M{x} {y - 66} L{x - 40} {y - 106} M{x} {y - 66} L{x + 40} {y - 106} M{x} {y - 94} L{x - 20} {y - 122} M{x} {y - 94} L{x + 20} {y - 122} M{x - 26} {y - 56} L{x - 50} {y - 50} M{x + 26} {y - 56} L{x + 50} {y - 50}" fill="none" stroke="#f8fafc" stroke-width="3" stroke-linecap="round"/>'
+    p.append(tree(510, 218))
+    p.append('<path d="M706 218 V172 M706 178 L668 140 M706 178 L744 140 M706 172 L686 122 M706 172 L726 122 M706 172 V116 M680 152 L656 156 M732 152 L756 156 M692 138 L672 118 M720 138 L740 118" fill="none" stroke="#f8fafc" stroke-width="5" stroke-linecap="round"/>')
+    p.append('<path d="M510 432 V408 M510 384 V308 M510 366 L472 332 M510 366 L548 332 M510 344 L486 312 M510 344 L534 312" fill="none" stroke="#f8fafc" stroke-width="4" stroke-linecap="round"/><ellipse cx="510" cy="396" rx="9" ry="11" fill="none" stroke="#fbbf24" stroke-width="2.5"/><text x="526" y="401" fill="#fbbf24" font-size="13">stone</text>')
+    p.append(tree(706, 432).replace('stroke-width="3"', 'stroke-width="1.8"'))
+    for a, b in ((660, 360), (676, 322), (700, 312), (730, 318), (752, 354), (744, 384), (668, 390), (690, 344), (722, 342), (694, 376), (720, 380)):
+        p.append(f'<circle cx="{a}" cy="{b}" r="7" fill="#fda4af"/>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch08_protection():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="WHERE THE OPERATOR STANDS (TPD4 p111-112)")]
+    p.append(_panel(16, 50, 470, 414, "SEEN FROM ABOVE", "#34d399"))
+    p.append('<path d="M250 262 L250 100 A162 162 0 0 0 135.4 147.4 Z" fill="#34d399" fill-opacity="0.3" stroke="#34d399" stroke-width="2"/><path d="M250 262 L250 424 A162 162 0 0 1 135.4 376.6 Z" fill="#34d399" fill-opacity="0.3" stroke="#34d399" stroke-width="2"/>')
+    p.append('<path d="M118 256 L470 212 V312 L118 268 Z" fill="#fb7185" fill-opacity="0.28"/><rect x="34" y="240" width="62" height="44" rx="8" fill="#64748b"/><rect x="96" y="252" width="24" height="20" fill="#cbd5e1"/>')
+    p.append('<circle cx="250" cy="262" r="30" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="250" y="267" fill="#0b1329" font-size="13" font-weight="700" text-anchor="middle">Child</text>')
+    p.append(_lines(388, 267, ["Primary beam"], 14, 17, "#fecdd3", "middle") + _lines(65, 304, ["Tube"], 14, 17, "#cbd5e1", "middle"))
+    p.append(_lines(262, 118, ["SAFE: 90 to 135 degrees", "to the beam, 6 feet away,", "behind a barrier"], 14, 18, "#34d399") + _lines(262, 410, ["Safe zone"], 14, 18, "#34d399"))
+    p.append(_panel(500, 50, 304, 414, "PATIENT PROTECTION", "#fbbf24"))
+    rows = [("Prescribe only what is needed", "first step", "#e2e8f0"), ("Aluminum filter", "up to 57% less", "#cbd5e1"), ("Rectangular cone", "80-85% less tissue", "#38bdf8"), ("Thyroid collar", "50% less", "#a78bfa"), ("Lead apron", "chest and lap, every film", "#34d399"), ("Fast film (E-speed)", "half the exposure time", "#fbbf24"), ("Film holder", "finger not exposed", "#fb923c")]
+    for i, (a, b, c) in enumerate(rows):
+        p.append(f'<text x="516" y="{104 + i * 51}" fill="{c}" font-size="15" font-weight="700">{a}</text><text x="516" y="{123 + i * 51}" fill="#e2e8f0" font-size="13.5">{b}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch08_film_steps():
+    p = [_SVG_OPEN.format(w=820, h=400), _TITLE.format(x=410, t="PLACING THE FILM IN A CHILD (TPD4 p113-114)")]
+    steps = [("1. TOUCH", ["Child inspects", "the packet"], "#fbbf24"), ("2. DAMPEN", ["Takes away", "the taste"], "#38bdf8"), ("3. CURVE", ["Spares the", "lingual tissue"], "#a78bfa"), ("4. INSERT FLAT", ["Horizontal,", "not directly"], "#fb923c"), ("5. ROTATE", ["Gently to", "upright"], "#34d399")]
+    for i, (t, d, c) in enumerate(steps):
+        x = 16 + i * 159
+        p.append(_panel(x, 54, 150, 236, t, c) + _lines(x + 75, 254, d, 14, 19, "#e2e8f0", "middle"))
+        if i < 4:
+            p.append(f'<path d="M{x + 151} 166 l7 6 l-7 6 Z" fill="#cbd5e1"/>')
+    p.append('<rect x="66" y="116" width="50" height="76" rx="5" fill="#f8fafc"/><circle cx="78" cy="128" r="3" fill="#475569"/><path d="M88 224 V188 q0 -8 7 -8 t7 8 V206 q18 0 18 14 v6" fill="#fcd9b6" stroke="#b45309" stroke-width="2"/>')
+    p.append('<rect x="225" y="140" width="50" height="76" rx="5" fill="#f8fafc"/><path d="M238 98 q-9 14 0 20 q9 -6 0 -20 M262 104 q-9 14 0 20 q9 -6 0 -20" fill="#38bdf8"/>')
+    p.append('<path d="M386 114 Q432 166 386 218" fill="none" stroke="#f8fafc" stroke-width="9" stroke-linecap="round"/>')
+    p.append(_tooth_side(568, 118, 46, "", True, 0, "#cbd5e1", 34, 20) + _tooth_side(568, 218, 46, "", False, 0, "#cbd5e1", 34, 20) + '<rect x="516" y="164" width="104" height="8" rx="3" fill="#f8fafc"/>')
+    p.append(_tooth_side(708, 184, 46, "", False, 0, "#cbd5e1", 40, 48) + '<rect x="748" y="122" width="8" height="92" rx="3" fill="#f8fafc"/><path d="M700 112 Q734 88 758 112" fill="none" stroke="#34d399" stroke-width="3"/><path d="M764 118 L750 113 L759 104 Z" fill="#34d399"/>')
+    p.append(_box(16, 306, 786, 76, "#fb7185", [("BEFORE: preset timer and tube; apron = blanket, machine = camera", "#fda4af", True), ("Easiest areas first (anterior). Child looks at the wall; count slowly to 10.", "#e2e8f0", False), ("Very uncooperative child: parent's lap", "#e2e8f0", False)], 14.5) + '</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "dx_ch08_xray_basics" in ch_id:
+        return _svg_ch08_tube()
+    if "dx_ch08_periapical_techniques" in ch_id:
+        return _svg_ch08_two_techniques()
+    if "dx_ch08_bitewing_occlusal_localization" in ch_id:
+        return _svg_ch08_slob()
+    if "dx_ch08_protocol_interpretation" in ch_id:
+        return _svg_ch08_survey()
+    if "dx_ch08_panoramic_specialized" in ch_id:
+        return _svg_ch08_panoramic_sialo()
+    if "dx_ch08_protection_infection" in ch_id:
+        return _svg_ch08_protection()
+    if "dx_ch08_behavioral_considerations" in ch_id:
+        return _svg_ch08_film_steps()
     if "dx_ch07_traits_formula" in ch_id:
         return _svg_ch07_traits()
     if "dx_ch07_numbering_systems" in ch_id:
@@ -8102,6 +8255,34 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "dx_ch08_xray_basics": {
+        "title": "Hammer and Anvil",
+        "analogy": "Electrons are the hammer and the tungsten target is the anvil. The blow gives a spark, the X-ray, and a lot of heat, which the copper stem carries away."
+    },
+    "dx_ch08_periapical_techniques": {
+        "title": "Evening Shadow",
+        "analogy": "Your shadow is true in length only when light, body and wall are set correctly. A low sun makes it long and a high sun makes it short, as a wrong vertical angle does to a tooth."
+    },
+    "dx_ch08_bitewing_occlusal_localization": {
+        "title": "Looking from a Train",
+        "analogy": "Near poles seem to run backward while far hills seem to travel with you. The buccal object is the near pole and the lingual object is the far hill."
+    },
+    "dx_ch08_protocol_interpretation": {
+        "title": "Buying by Need",
+        "analogy": "Nobody buys the whole shop for one meal. Films are chosen for the age, the contacts and the caries of that child."
+    },
+    "dx_ch08_panoramic_specialized": {
+        "title": "Photo of a Runner",
+        "analogy": "Move the camera with the runner and the runner stays sharp while the background blurs. The jaws stay sharp in the zone of image layer in the same way."
+    },
+    "dx_ch08_protection_infection": {
+        "title": "Standing near a Fire",
+        "analogy": "Come only when needed, use a screen and stand well back. Prescribing, shielding and distance follow the same sense."
+    },
+    "dx_ch08_behavioral_considerations": {
+        "title": "First Photo Day",
+        "analogy": "A child who has seen the camera, touched it and watched a friend pose will smile for the picture."
+    },
     "dx_ch07_traits_formula": {
         "title": "Sorting Letters",
         "analogy": "A sorter reads the country, then the city, the street and the house. Set, arch, class and type traits narrow down a tooth in the same way."
@@ -9509,6 +9690,48 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "dx_ch08_xray_basics": [
+        {"q": "First dental radiograph?", "a": "Otto Walkhoff, 1896, 25 minutes (TPD4 p101)."},
+        {"q": "Focal spot is made of?", "a": "Tungsten (TPD4 p103)."},
+        {"q": "Emulsion contains?", "a": "Silver bromide with some silver iodide (TOP p27)."},
+        {"q": "Hot cathode tube?", "a": "Coolidge, 1913 (TPD4 p102)."}
+    ],
+    "dx_ch08_periapical_techniques": [
+        {"q": "Cieszynski's rule?", "a": "Two triangles are equal when they share one complete side and have two equal angles (TPD4 p104)."},
+        {"q": "Primary maxillary posterior angle?", "a": "+30 degrees (TPD4 p104)."},
+        {"q": "XCP?", "a": "Extended Cone Positioner (TPD4 p104)."},
+        {"q": "Acceptable deviation in children?", "a": "20 degrees from parallel (TPD4 p104)."}
+    ],
+    "dx_ch08_bitewing_occlusal_localization": [
+        {"q": "SLOB?", "a": "Same side lingual, opposite buccal (TPD4 p107)."},
+        {"q": "Bitewing: who and when?", "a": "Howard Raper, 1925 (TPD4 p106)."},
+        {"q": "Occlusal angles?", "a": "Maxilla +45, mandible -55 degrees (TPD4 p107)."},
+        {"q": "Localization in the mandible?", "a": "Miller's right angle technique (TPD4 p108)."}
+    ],
+    "dx_ch08_protocol_interpretation": [
+        {"q": "3-5 years, closed contacts?", "a": "Two posterior bitewings (TPD4 p108)."},
+        {"q": "6-7 years?", "a": "8-film survey (TPD4 p108)."},
+        {"q": "16-film adds?", "a": "Four permanent molar films (TPD4 p108)."},
+        {"q": "Recall bitewings with no caries, primary dentition?", "a": "12-24 months (TOP p30)."}
+    ],
+    "dx_ch08_panoramic_specialized": [
+        {"q": "Panoramic: who?", "a": "Numata, 1933 (TPD4 p108)."},
+        {"q": "Cherry blossom?", "a": "Sjogren syndrome (TPD4 p110)."},
+        {"q": "Reverse-Towne shows?", "a": "Condylar neck fracture (TOP p34)."},
+        {"q": "Xeroradiography: who?", "a": "Chester Carlson, 1937 (TPD4 p109)."}
+    ],
+    "dx_ch08_protection_infection": [
+        {"q": "ALARA?", "a": "As low as reasonably achievable (TPD4 p111)."},
+        {"q": "Operator position?", "a": "6 feet, 90-135 degrees to the beam (TPD4 p112)."},
+        {"q": "Most effective single method?", "a": "Fast film (TPD4 p112)."},
+        {"q": "Thyroid collar?", "a": "50% less thyroid exposure (TPD4 p111)."}
+    ],
+    "dx_ch08_behavioral_considerations": [
+        {"q": "Apron and X-ray unit are called?", "a": "Blanket and camera (TPD4 p113)."},
+        {"q": "First films?", "a": "Upper anterior, the easiest (TOP p28)."},
+        {"q": "Why dampen the film?", "a": "To take away the taste (TPD4 p114)."},
+        {"q": "Extraoral view of choice in disability?", "a": "Oblique lateral (TPD4 p113)."}
+    ],
     "dx_ch07_traits_formula": [
         {"q": "Four trait categories?", "a": "Set, arch, class, type (TPD4 p92-93)."},
         {"q": "Tooth without a set trait?", "a": "Premolar (TPD4 p92)."},
