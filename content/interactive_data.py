@@ -2,6 +2,123 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "adv_ch80_basics": {
+        "title": "Size-Dependent Properties (TPD4 p1026)",
+        "types": [
+            {
+                "name": "Biological",
+                "badge": "Uptake",
+                "hemodynamics": "EPR effect",
+                "summary": "Targeted delivery, theragnostics."
+            },
+            {
+                "name": "Rheological",
+                "badge": "Flow",
+                "hemodynamics": "Fluid resistance",
+                "summary": "Better flow and solubility."
+            },
+            {
+                "name": "Optical",
+                "badge": "Light",
+                "hemodynamics": "Band gap",
+                "summary": "Absorption and emission change."
+            },
+            {
+                "name": "Thermal",
+                "badge": "Heat",
+                "hemodynamics": "Interfacial resistance",
+                "summary": "Low melting point."
+            },
+            {
+                "name": "Mechanical",
+                "badge": "Strength",
+                "hemodynamics": "Hardness",
+                "summary": "Stronger, lighter."
+            },
+            {
+                "name": "Chemical",
+                "badge": "Surface",
+                "hemodynamics": "Area to volume",
+                "summary": "Surface functionalization."
+            }
+        ]
+    },
+    "adv_ch80_materials": {
+        "title": "Nano Restorative Materials (TPD4 p1027-1028)",
+        "types": [
+            {
+                "name": "Microfilled",
+                "badge": "Anterior",
+                "hemodynamics": "High gloss",
+                "summary": "Weak: not for Class I, II, IV."
+            },
+            {
+                "name": "Nanofilled",
+                "badge": "1-100 nm",
+                "hemodynamics": "87% load",
+                "summary": "Strong, holds polish."
+            },
+            {
+                "name": "Nanohybrid",
+                "badge": "0.4-5 microns plus nano",
+                "hemodynamics": "Blend",
+                "summary": "Small fill the gaps."
+            },
+            {
+                "name": "Nano-adhesive",
+                "badge": "5-7 nm",
+                "hemodynamics": "Does not settle",
+                "summary": "Zirconia: radiopaque."
+            },
+            {
+                "name": "Nano-GIC",
+                "badge": "2007",
+                "hemodynamics": "5-25 nm, clusters 1-1.6 microns",
+                "summary": "Same fluoride release."
+            }
+        ]
+    },
+    "adv_ch80_implants": {
+        "title": "Mechanisms on a Nano Surface (TPD4 p1028)",
+        "types": [
+            {
+                "name": "Protein interaction",
+                "badge": "1",
+                "hemodynamics": "Fibronectin, vitronectin",
+                "summary": "First to adsorb."
+            },
+            {
+                "name": "Wettability",
+                "badge": "2",
+                "hemodynamics": "Contact angle",
+                "summary": "Decides matrix protein uptake."
+            },
+            {
+                "name": "Adhesion, motility",
+                "badge": "3",
+                "hemodynamics": "Integrins",
+                "summary": "Builds the interface."
+            },
+            {
+                "name": "Proliferation",
+                "badge": "4",
+                "hemodynamics": "Osteoblasts rise",
+                "summary": "Mechanism unclear."
+            },
+            {
+                "name": "Differentiation",
+                "badge": "5",
+                "hemodynamics": "ALP, calcium",
+                "summary": "Osteoblast lineage."
+            },
+            {
+                "name": "Selectivity",
+                "badge": "6",
+                "hemodynamics": "3:1",
+                "summary": "Bone cells over fibroblasts."
+            }
+        ]
+    },
     "adv_ch79_caries": {
         "title": "Laser Methods of Caries Detection (TPD4 p1012)",
         "types": [
@@ -3841,6 +3958,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch80_settle",
+        "title": "Sediment in the Bottle",
+        "clue": "Filler has settled at the bottom of a stored bonding agent; a second bottle with 5-7 nm filler is clear.",
+        "diagnosis": "Conventional filled adhesive versus nano-adhesive",
+        "viva_pearl": "Nanofillers stay unaggregated against gravity (TPD4 p1028)."
+    },
+    {
+        "id": "spot_ch80_cells",
+        "title": "Three Bone Cells to One",
+        "clue": "An implant surface seen under high power carries three osteoblasts for each fibroblast.",
+        "diagnosis": "Nanoscaled implant surface",
+        "viva_pearl": "Conventional surface: 1:1 (TPD4 p1028)."
+    },
+    {
         "id": "spot_ch79_diagnodent",
         "title": "Pen Probe with a Number",
         "clue": "A probe tip shines red light into a fissure and the unit shows a number between 0 and 99.",
@@ -5621,6 +5752,37 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch80_synthesis",
+        "title": "Bottom-up versus Top-down",
+        "table": [
+            [
+                "Feature",
+                "A: Bottom-up",
+                "B: Top-down"
+            ],
+            [
+                "Start",
+                "Atoms",
+                "Bulk"
+            ],
+            [
+                "Flaws",
+                "Fewer",
+                "More"
+            ],
+            [
+                "Method",
+                "Sol-gel",
+                "Milling"
+            ],
+            [
+                "Source",
+                "TPD4 p1025-1026",
+                "TPD4 p1026"
+            ]
+        ]
+    },
     {
         "id": "comp_ch79_qlf_diag",
         "title": "QLF versus DIAGNOdent",

@@ -8615,8 +8615,77 @@ def _svg_ch79_hazards():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch80_basics():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="NANOSCIENCE: SIX PROPERTIES, TWO ROUTES (TPD4 p1025-1026)")]
+    d = [(14, 50, "BIOLOGICAL", "#34d399", ["More cellular uptake", "EPR effect, targeting"]), (14, 142, "RHEOLOGICAL", "#38bdf8", ["Better flow", "More soluble"]), (14, 234, "OPTICAL", "#a78bfa", ["Absorption, emission", "Band gap altered"]), (596, 50, "CHEMICAL", "#fbbf24", ["Large surface area", "Functionalized surface"]), (596, 142, "MECHANICAL", "#ef4444", ["Strong and hard", "Less weight"]), (596, 234, "THERMAL", "#fb923c", ["Interfacial resistance", "Low melting point"])]
+    for x, y, t, c, n in d:
+        p.append(_box(x, y, 210, 82, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 15))
+        p.append(_arrow(326 if x < 100 else 494, 182 + (y - 142) * .45, 224 if x < 100 else 596, y + 41, c))
+    import math
+    p.append('<circle cx="410" cy="182" r="84" fill="#13223e" stroke="#fb7185" stroke-width="2.5"/>' + "".join(f'<circle cx="{410 + r * math.cos(k * 2 * math.pi / n):.1f}" cy="{160 + r * math.sin(k * 2 * math.pi / n):.1f}" r="9" fill="#fda4af"/>' for r, n in ((0, 1), (19, 6), (37, 11)) for k in range(n)))
+    p.append(_lines(410, 226, ["1-100 nm"], 17, 20, "#fcd34d", "middle") + _lines(410, 296, ["Feynman 1959: concept", "Taniguchi 1974: term"], 14.5, 20, "#e2e8f0", "middle"))
+    p.append(_panel(14, 330, 390, 146, "TOP-DOWN: MORE FLAWS", "#ef4444"))
+    p.append('<rect x="34" y="372" width="72" height="66" fill="#64748b"/>' + _arrow(112, 405, 142, 405) + "".join(f'<rect x="{150 + (k % 2) * 30}" y="{378 + (k // 2) * 30}" width="24" height="24" fill="#94a3b8"/>' for k in range(4)) + _arrow(214, 405, 244, 405) + "".join(f'<rect x="{252 + (k % 4) * 15}" y="{378 + (k // 4) * 15}" width="9" height="9" fill="#cbd5e1"/>' for k in range(16)))
+    p.append(_lines(322, 386, ["Milling,", "attrition,", "quenching"], 14.5, 20) + _lines(34, 464, ["Bulk material reduced"], 14.5, 18, "#fca5a5"))
+    p.append(_panel(416, 330, 390, 146, "BOTTOM-UP: SMALLER PARTICLES", "#34d399"))
+    p.append("".join(f'<circle cx="{440 + (k % 4) * 17}" cy="{382 + (k // 4) * 17}" r="4" fill="#6ee7b7"/>' for k in range(16)) + _arrow(504, 408, 534, 408) + "".join(f'<circle cx="{556 + a}" cy="{408 + b}" r="7" fill="#34d399"/>' for a, b in ((0, 0), (14, 0), (7, 12), (7, -12), (-7, 12), (-7, -12), (-14, 0))))
+    p.append(_lines(600, 380, ["Sol-gel, electrospinning,", "electrochemical deposition,", "co-precipitation"], 14.5, 20) + _lines(434, 464, ["Atom by atom.  Hybrid: lithography"], 14.5, 18, "#6ee7b7"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch80_materials():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="NANO RESTORATIVE MATERIALS (TPD4 p1027-1028)")]
+    t = [("MICROFILLED", "#fb923c", ["High gloss, weak", "Not Class I, II, IV"]), ("NANOFILLED: 1-100 nm", "#38bdf8", ["Strong, keeps polish", "Up to 87% filler"]), ("NANOHYBRID", "#34d399", ["0.4-5 microns plus nano", "Small fill the gaps"])]
+    big = ((48, 46), (112, 40), (176, 54), (74, 102), (142, 104), (206, 110))
+    for i, (n, c, l) in enumerate(t):
+        x = 14 + i * 268
+        p.append(_panel(x, 48, 256, 236, n, c) + f'<rect x="{x + 14}" y="84" width="228" height="140" rx="8" fill="#fde68a"/>')
+        if i == 0:
+            p.append("".join(f'<circle cx="{x + 14 + a * .96:.0f}" cy="{84 + b}" r="13" fill="#64748b"/>' for a, b in big))
+        else:
+            for r in range(9):
+                for q in range(15):
+                    a, b = 9 + q * 15, 10 + r * 15
+                    if i == 1 or all((a - u * .96) ** 2 + (b - v) ** 2 > 27 ** 2 for u, v in big):
+                        p.append(f'<circle cx="{x + 14 + a}" cy="{84 + b}" r="4" fill="#0369a1"/>')
+            if i == 2:
+                p.append("".join(f'<circle cx="{x + 14 + a * .96:.0f}" cy="{84 + b}" r="21" fill="#64748b"/>' for a, b in big))
+        p.append(_lines(x + 128, 248, l, 15, 21, "#e2e8f0", "middle"))
+    p.append(_panel(14, 296, 792, 74, "SILANE (MPTS) LINK", "#a78bfa"))
+    p.append('<circle cx="60" cy="342" r="17" fill="#0369a1"/><path d="M78 342 h36 l12 -9 l12 18 l12 -18 l12 18 l12 -9 h36" fill="none" stroke="#c4b5fd" stroke-width="3"/><rect x="212" y="328" width="74" height="28" rx="6" fill="#fde68a"/><text x="249" y="347" fill="#1e293b" font-size="14" font-weight="700" text-anchor="middle">RESIN</text>')
+    p.append(_lines(304, 340, ["Silica ester end bonds the filler; methacrylate end stops clumping", "Surfactant before curing, bonding agent during curing"], 14.5, 20))
+    b = [("WHY IT LOOKS CLEAR", "#fbbf24", ["Particle 20 nm; visible", "light 400-800 nm"]), ("NANO-ADHESIVE", "#38bdf8", ["5-7 nm: no settling", "Zirconia: radiopaque"]), ("NANO-GIC, 2007", "#34d399", ["About 69% loading", "Fluoride release same"])]
+    for i, (n, c, l) in enumerate(b):
+        p.append(_box(14 + i * 268, 382, 256, 94, c, [(n, c, True)] + [(k, "#e2e8f0", False) for k in l], 15.5))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch80_implant():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="NANOSCALE IMPLANT SURFACE (TPD4 p1028)")]
+    p.append(_panel(14, 48, 460, 300, "MAGNIFIED SURFACE", "#38bdf8"))
+    p.append('<path d="M34 334 V262 ' + " ".join("q5 -12 10 0 q5 10 10 0" for _ in range(21)) + ' V334 Z" fill="#94a3b8" stroke="#e2e8f0"/><text x="244" y="308" fill="#0f172a" font-size="16" font-weight="700" text-anchor="middle">IMPLANT: NANO TEXTURE</text>')
+    p.append("".join(f'<circle cx="{44 + k * 14}" cy="246" r="4.5" fill="#fbbf24"/>' for k in range(30)))
+    for k, x in enumerate((84, 180, 276)):
+        p.append(f'<path d="M{x - 40} 232 Q{x - 30} 184 {x} 182 Q{x + 32} 184 {x + 40} 232 Z" fill="#34d399" stroke="#065f46" stroke-width="2"/><circle cx="{x}" cy="210" r="10" fill="#065f46"/>')
+    p.append('<path d="M340 226 Q390 196 452 226 Q390 238 340 226 Z" fill="#fb923c" stroke="#9a3412" stroke-width="2"/><ellipse cx="394" cy="220" rx="11" ry="6" fill="#9a3412"/>')
+    p.append(_lines(180, 108, ["OSTEOBLASTS: 3"], 16, 20, "#6ee7b7", "middle") + _lines(394, 108, ["FIBROBLAST: 1"], 16, 20, "#fdba74", "middle") + _arrow(180, 116, 180, 178, "#34d399") + _arrow(394, 116, 394, 206, "#fb923c"))
+    p.append(_lines(34, 160, ["Protein layer:", "fibronectin,"], 14, 18, "#fcd34d") + _arrow(46, 182, 46, 238, "#fbbf24"))
+    p.append(_box(486, 48, 320, 88, "#a78bfa", [("COPIES NATURE", "#c4b5fd", True), ("Bone roughness: 32 nm", "#e2e8f0", False), ("Basement membrane pores: 70-100 nm", "#e2e8f0", False)], 15.5))
+    p.append(_panel(486, 148, 320, 200, "SIX MECHANISMS", "#fbbf24") + _lines(504, 200, ["1. Plasma protein interaction", "2. Contact angle, wettability", "3. Adhesion and motility (integrins)", "4. Proliferation", "5. Differentiation: ALP, calcium up", "6. Selectivity 3:1 (old: 1:1)"], 15.5, 26))
+    b = [("BACTERIA", "#34d399", ["Less adhesion and colonies", "Helps against peri-implantitis"]), ("NANOBOTS (IN DESIGN)", "#38bdf8", ["Hypersensitivity, caries,", "tooth movement, anesthesia"]), ("RESEARCH", "#fb923c", ["Cancer nanodiagnostics", "Polymer encapsulation"])]
+    for i, (n, c, l) in enumerate(b):
+        p.append(_box(14 + i * 268, 362, 256, 114, c, [(n, c, True)] + [(k, "#e2e8f0", False) for k in l], 15.5))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "adv_ch80_basics" in ch_id:
+        return _svg_ch80_basics()
+    if "adv_ch80_materials" in ch_id:
+        return _svg_ch80_materials()
+    if "adv_ch80_implants" in ch_id:
+        return _svg_ch80_implant()
     if "adv_ch79_caries" in ch_id:
         return _svg_ch79_caries()
     if "adv_ch79_soft_tissue" in ch_id:
@@ -9441,6 +9510,18 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "adv_ch80_basics": {
+        "title": "Sugar Cube and Caster Sugar",
+        "analogy": "Same sugar, but crushed fine it dissolves at once. Smaller pieces have more surface, and surface is where things happen."
+    },
+    "adv_ch80_materials": {
+        "title": "Jar of Stones and Sand",
+        "analogy": "Stones alone leave gaps. Pour in sand and the jar is nearly solid: that is a nanohybrid."
+    },
+    "adv_ch80_implants": {
+        "title": "Climbing Wall",
+        "analogy": "Bone cells are climbers. The nano texture gives holds of just their size, so three of them get on for every fibroblast."
+    },
     "adv_ch79_caries": {
         "title": "Banknote under Ultraviolet",
         "analogy": "A fake note looks fine until special light makes it glow. Caries under a fissure shows itself the same way under laser light."
@@ -11084,6 +11165,60 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "adv_ch80_basics": [
+        {
+            "q": "Nanoscale?",
+            "a": "1-100 nm (TPD4 p1025)."
+        },
+        {
+            "q": "Term by?",
+            "a": "Taniguchi, 1974 (TPD4 p1025)."
+        },
+        {
+            "q": "Lithography is?",
+            "a": "Hybrid approach (TPD4 p1025)."
+        },
+        {
+            "q": "Top-down methods?",
+            "a": "Milling, quenching (TPD4 p1026)."
+        }
+    ],
+    "adv_ch80_materials": [
+        {
+            "q": "Nanofilled load?",
+            "a": "87% (TPD4 p1027)."
+        },
+        {
+            "q": "Nano-adhesive filler?",
+            "a": "5-7 nm (TPD4 p1028)."
+        },
+        {
+            "q": "Nano-GIC year?",
+            "a": "2007 (TPD4 p1028)."
+        },
+        {
+            "q": "MPTS?",
+            "a": "Silane coupling agent (TPD4 p1027)."
+        }
+    ],
+    "adv_ch80_implants": [
+        {
+            "q": "Bone roughness?",
+            "a": "32 nm (TPD4 p1028)."
+        },
+        {
+            "q": "Osteoblast ratio?",
+            "a": "3:1 (TPD4 p1028)."
+        },
+        {
+            "q": "First protein?",
+            "a": "Fibronectin or vitronectin (TPD4 p1028)."
+        },
+        {
+            "q": "Enzyme raised?",
+            "a": "Alkaline phosphatase (TPD4 p1028)."
+        }
+    ],
     "adv_ch79_caries": [
         {
             "q": "DIAGNOdent?",
