@@ -3383,7 +3383,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch50_general_anterior": {
-        "title": "Anterior Pulp Explorer (TPD p609-611)",
+        "title": "Anterior Pulp Explorer (TPD4 p651-653)",
         "types": [
             {"name": "Maxillary Central", "badge": "Three Projections", "hemodynamics": "No Constriction", "summary": "Tapers evenly to the apex."},
             {"name": "Maxillary Lateral", "badge": "Demarcation", "hemodynamics": "Like the Central", "summary": "Chamber and canal are separate in form."},
@@ -3393,7 +3393,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch50_molars": {
-        "title": "Molar Pulp Explorer (TPD p611-614)",
+        "title": "Molar Pulp Explorer (TPD4 p654-656)",
         "types": [
             {"name": "Maxillary First", "badge": "3 Horns", "hemodynamics": "3 Canals", "summary": "Apical anastomoses are common."},
             {"name": "Maxillary Second", "badge": "One Horn per Cusp", "hemodynamics": "Little Branching", "summary": "Mesiobuccal horn is the largest."},
@@ -6349,14 +6349,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Long Curved Canal",
         "clue": "A section of a primary tooth shows an unbroken tapering pulp cavity, a very long canal and an apical third that bends distally.",
         "diagnosis": "Deciduous canine.",
-        "viva_pearl": "It has the longest root canal of the deciduous teeth (TPD p611)."
+        "viva_pearl": "It has the longest root canal of the deciduous teeth (TPD4 p653)."
     },
     {
         "id": "spot_ch50_horns",
         "title": "Five Horns",
         "clue": "A primary molar section shows five pulp horns, a very large chamber and two mesial canals that part near the apex.",
         "diagnosis": "Mandibular second deciduous molar.",
-        "viva_pearl": "Its mesiobuccal and mesiolingual horns are the largest and longest (TPD p614)."
+        "viva_pearl": "Its mesiobuccal and mesiolingual horns are the largest and longest (TPD4 p656)."
     },
     {
         "id": "spot_ch49_strip",
@@ -8697,7 +8697,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch50_mesial",
-        "title": "Mesial Canals of Mandibular Primary Molars (TPD p614)",
+        "title": "Mesial Canals of Mandibular Primary Molars (TPD4 p654, p656)",
         "table": [
             ["Horns", "First molar: four", "Second molar: five"],
             ["At the chamber", "First molar: separate or ribbon", "Second molar: confluent ribbon"],

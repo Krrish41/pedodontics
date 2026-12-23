@@ -759,15 +759,15 @@ CHAPTERS = [
                 "title": "30. Master Matrix: Primary Root Canal Morphology (Chapter 50)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Root completion** | 16 to 20 months after eruption | TPD p609 |
-| **Pulp chamber** | Relatively larger; thin dentin; projecting mesial horns | TPD p609 |
-| **Incisors** | Fan-shaped chamber, oval canal, no clear apical constriction | TPD p609-610 |
-| **Mandibular incisors** | Central has a definite constriction, lateral none | TPD p610-611 |
-| **Canine** | Longest canal, apical third curves distally, tapers evenly | TPD p611 |
-| **Molars** | Horn as little as 2 mm from surface; Eastman burs; furcation near the cementoenamel junction | TPD p611-612 |
-| **Pulp horns** | Maxillary first 3, second one per cusp; mandibular first 4, second 5 | TPD p612-614 |
-| **Canal variation** | Hibbard and Ireland, Barker; lingual with distobuccal in maxillary first | TPD p612 |
-| **Mandibular mesial canals** | First molar: join near apex; second molar: divide near apex | TPD p614 |"""
+| **Root completion** | 16 to 20 months after eruption | TPD4 p651 |
+| **Pulp chamber** | Relatively larger; thin dentin; projecting mesial horns | TPD4 p651 |
+| **Incisors** | Fan-shaped chamber, oval canal, no clear apical constriction | TPD4 p652 |
+| **Mandibular incisors** | Central has a definite constriction, lateral none | TPD4 p652-653 |
+| **Canine** | Longest canal, apical third curves distally, tapers evenly | TPD4 p653 |
+| **Molars** | Horn as little as 2 mm from surface; Eastman burs; furcation near the cementoenamel junction | TPD4 p654 |
+| **Pulp horns** | Maxillary first 3, second one per cusp; mandibular first 4, second 5 | TPD4 p654-656 |
+| **Canal variation** | Hibbard and Ireland, Barker; lingual with distobuccal in maxillary first | TPD4 p654 |
+| **Mandibular mesial canals** | First molar: join near apex; second molar: divide near apex | TPD4 p654, p656 |"""
             },
             {
                 "title": "31. Master Matrix: Pulp and Periapical Diseases (Chapter 51)",

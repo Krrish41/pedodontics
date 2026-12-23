@@ -2,8 +2,9 @@
 """
 Pedodontics Pro - Section 10: Pediatric Endodontics
 Chapter 50: Primary Root Canal Morphology
-Source: TPD Reference Ch 50 (PDF p609-615); wall measurements read from the page images of
-Figs 50.2 to 50.11. TOP Reference 8.1 has no section on canal morphology.
+Source: TPD4 Reference (4th edition) Ch 50 (PDF p651-656); wall measurements read from the page
+images of Figs 50.2 to 50.11. The 3rd edition (TPD Reference, PDF p609-615) has the same content.
+TOP Reference 8.1 has no section on canal morphology.
 
 Essay topics:
 1. General Features, Incisors and Canines
@@ -18,26 +19,26 @@ CHAPTERS = [
         "category": "Pulp Therapy",
         "reading_time": "10 min read",
         "key_points": [
-            "Roots of primary teeth are completely formed about 16 to 20 months after eruption (TPD Reference, p609).",
-            "Pulp chamber is relatively larger than in the permanent tooth, because the dentin walls are thinner (TPD p609).",
-            "There are no clearly defined root canal entrances (TPD p609).",
-            "Incisor chamber: fan-shaped from the labial, wedge-shaped labiolingually (TPD p609-610).",
-            "Incisor canal: oval, wide apical foramen, no clear apical constriction (TPD p610).",
-            "Mandibular central incisor has a definite chamber and canal constriction; the lateral has none (TPD p610-611).",
-            "The canine has the longest root canal of all deciduous teeth; its apical third curves distally (TPD p611)."
+            "Roots of primary teeth are completely formed about 16 to 20 months after eruption (TPD4 Reference, p651).",
+            "Pulp chamber is relatively larger than in the permanent tooth, because the dentin walls are thinner (TPD4 p651).",
+            "There are no clearly defined root canal entrances (TPD4 p651).",
+            "Incisor chamber: fan-shaped from the labial, wedge-shaped labiolingually (TPD4 p652).",
+            "Incisor canal: oval, wide apical foramen, no clear apical constriction (TPD4 p652).",
+            "Mandibular central incisor has a definite chamber and canal constriction; the lateral has none (TPD4 p652-653).",
+            "The canine has the longest root canal of all deciduous teeth; its apical third curves distally (TPD4 p653)."
         ],
-        "clinical_pearl": "The incisor pulp reaches further incisally under thin enamel, so even a simple cavity can expose it (TPD p609-610).",
+        "clinical_pearl": "The incisor pulp reaches further incisally under thin enamel, so even a simple cavity can expose it (TPD4 p652).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe the endodontic morphology of deciduous dentition (*TPD questionnaire, p615*).
-* **Short Notes (5 Marks each):** (a) What are the features of deciduous pulp cavity (*TPD questionnaire, p615*); (b) Pulp morphology of deciduous incisors; (c) Pulp morphology of the deciduous canine.
+* **Long Essay (15 Marks):** Describe the endodontic morphology of deciduous dentition (*TPD4 questionnaire, p656*).
+* **Short Notes (5 Marks each):** (a) What are the features of deciduous pulp cavity (*TPD4 questionnaire, p656*); (b) Pulp morphology of deciduous incisors; (c) Pulp morphology of the deciduous canine.
 * **Brief Answers (2 Marks each):** (1) When are primary roots completed?; (2) Why is the primary pulp chamber relatively larger?; (3) Shape of the incisor pulp chamber; (4) Longest primary root canal; (5) Mandibular central versus lateral incisor."""
             },
             {
                 "title": "2. Why Canal Morphology Matters",
-                "content": """*(TPD Reference, p609)*
+                "content": """*(TPD4 Reference, p651)*
 
 * Keeping the primary teeth ensures correct **tooth spacing, mastication, phonation, esthetics** and prevents the **psychological effects** of tooth loss.
 * Roots of primary teeth are formed completely about **16 to 20 months** after eruption.
@@ -46,7 +47,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. General Features of the Pulp Cavities of Deciduous Teeth",
-                "content": """*(TPD Reference, p609, Figs 50.1A and B)*
+                "content": """*(TPD4 Reference, p651, Figs 50.1A and B)*
 
 | Feature | Clinical significance (inference from the text) |
 | :--- | :--- |
@@ -60,7 +61,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Deciduous Incisors: Common Pattern",
-                "content": """*(TPD Reference, p609-610)*
+                "content": """*(TPD4 Reference, p652)*
 
 ### Pulp Chamber
 
@@ -78,7 +79,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Individual Incisors",
-                "content": """*(TPD Reference, p610-611, Figs 50.2 to 50.5)*
+                "content": """*(TPD4 Reference, p652-653, Figs 50.2 to 50.5)*
 
 | Tooth | Pulp chamber | Chamber and canal junction | Canal |
 | :--- | :--- | :--- | :--- |
@@ -89,7 +90,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Deciduous Canine",
-                "content": """*(TPD Reference, p611, Figs 50.6 and 50.7)*
+                "content": """*(TPD4 Reference, p653, Figs 50.6 and 50.7)*
 
 * Chamber similar to the deciduous incisors, but with a **single pulp horn** that matches the crown.
 * **No obvious border** between chamber and canal: the whole cavity **tapers evenly** from the roof of the chamber to the apex, without constrictions.
@@ -108,7 +109,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Wall Thickness Printed on the Figures",
-                "content": """*(TPD Reference, p610-612, read from the page images of Figs 50.2 to 50.7)*
+                "content": """*(TPD4 Reference, p652-653, read from the page images of Figs 50.2 to 50.7)*
 
 The figures print numbers beside the outer surface and inside the dentin. **The book gives no unit and no legend.** They fit millimetres: outer number = pulp to tooth surface, inner number = dentin alone. This reading is an inference, not a statement of the book.
 
@@ -136,10 +137,10 @@ The figures print numbers beside the outer surface and inside the dentin. **The 
             },
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** which mandibular incisor has a chamber and canal constriction? The **central** *(TPD p610)*.
-* **Catch question:** which maxillary incisor has a demarcation? The **lateral** *(TPD p610)*.
-* **16 to 20 months** after eruption: primary roots complete *(TPD p609)*.
-* **Canine:** longest canal, distal apical curve, no constriction *(TPD p611)*.
+                "content": """* **Catch question:** which mandibular incisor has a chamber and canal constriction? The **central** *(TPD4 p652)*.
+* **Catch question:** which maxillary incisor has a demarcation? The **lateral** *(TPD4 p652)*.
+* **16 to 20 months** after eruption: primary roots complete *(TPD4 p651)*.
+* **Canine:** longest canal, distal apical curve, no constriction *(TPD4 p653)*.
 * An open, wide apex means the file has no natural stop: the working length must be kept short *(inference; working length is in Chapter 55)*."""
             },
             {
@@ -149,7 +150,7 @@ The figures print numbers beside the outer surface and inside the dentin. **The 
         ],
         "comparisons": [
             {
-                "title": "Primary versus Permanent Anterior Pulp Cavity (TPD p609-611)",
+                "title": "Primary versus Permanent Anterior Pulp Cavity (TPD4 p651-653)",
                 "headers": ["Feature", "Primary", "Permanent"],
                 "rows": [
                     ["Incisor chamber", "Relatively wider, extends further incisally", "Narrower"],
@@ -160,7 +161,7 @@ The figures print numbers beside the outer surface and inside the dentin. **The 
                 ]
             },
             {
-                "title": "Incisor versus Canine Pulp in Primary Teeth (TPD p609-611)",
+                "title": "Incisor versus Canine Pulp in Primary Teeth (TPD4 p652-653)",
                 "headers": ["Feature", "Incisor", "Canine"],
                 "rows": [
                     ["Chamber", "Fan-shaped", "Similar, matches crown"],
@@ -172,22 +173,22 @@ The figures print numbers beside the outer surface and inside the dentin. **The 
         ],
         "must_draw": "Primary maxillary central, mandibular central, mandibular lateral and canine in section, with chamber shape, constriction and distal apical curve.",
         "viva_questions": [
-            "When are the roots of primary teeth completed? (Answer: About 16 to 20 months after eruption [TPD p609].)",
-            "Main goal of root canal therapy in deciduous teeth? (Answer: To clean the canals of infected tissue [TPD p609].)",
-            "Why is the primary pulp chamber relatively larger? (Answer: The dentin walls enclosing it are thinner [TPD p609].)",
-            "Which tooth has least dentin over the pulp? (Answer: Mandibular second deciduous molar [TPD p609].)",
-            "Are root canal entrances well defined in primary teeth? (Answer: No [TPD p609].)",
-            "Shape of the incisor pulp chamber? (Answer: Fan-shaped labially, wedge-shaped labiolingually [TPD p609-610].)",
-            "Why is the incisor pulp exposed easily? (Answer: It is wide and extends further incisally under thin enamel [TPD p609-610].)",
-            "Cross-section of the incisor canal? (Answer: Oval [TPD p610].)",
-            "Can a primary incisor have two canals? (Answer: Occasionally, a partial division by a mesiodistal dentin wall [TPD p610].)",
-            "Apical constriction in primary incisors? (Answer: Not clearly defined [TPD p610].)",
-            "Where are accessory canals in the incisors? (Answer: Apical third of the root [TPD p610].)",
-            "How many projections has the maxillary central pulp chamber? (Answer: Three [TPD p610].)",
-            "How do you tell the mandibular central from the lateral by pulp form? (Answer: The central has a definite constriction, the lateral has none [TPD p610-611].)",
-            "Longest root canal in the primary dentition? (Answer: Canine [TPD p611].)",
-            "Direction of curve of its apical third? (Answer: Distal [TPD p611].)",
-            "Order of size of pulp projections in the maxillary canine? (Answer: Central, distal, mesial [TPD p611].)"
+            "When are the roots of primary teeth completed? (Answer: About 16 to 20 months after eruption [TPD4 p651].)",
+            "Main goal of root canal therapy in deciduous teeth? (Answer: To clean the canals of infected tissue [TPD4 p651].)",
+            "Why is the primary pulp chamber relatively larger? (Answer: The dentin walls enclosing it are thinner [TPD4 p651].)",
+            "Which tooth has least dentin over the pulp? (Answer: Mandibular second deciduous molar [TPD4 p651].)",
+            "Are root canal entrances well defined in primary teeth? (Answer: No [TPD4 p651].)",
+            "Shape of the incisor pulp chamber? (Answer: Fan-shaped labially, wedge-shaped labiolingually [TPD4 p652].)",
+            "Why is the incisor pulp exposed easily? (Answer: It is wide and extends further incisally under thin enamel [TPD4 p652].)",
+            "Cross-section of the incisor canal? (Answer: Oval [TPD4 p652].)",
+            "Can a primary incisor have two canals? (Answer: Occasionally, a partial division by a mesiodistal dentin wall [TPD4 p652].)",
+            "Apical constriction in primary incisors? (Answer: Not clearly defined [TPD4 p652].)",
+            "Where are accessory canals in the incisors? (Answer: Apical third of the root [TPD4 p652].)",
+            "How many projections has the maxillary central pulp chamber? (Answer: Three [TPD4 p652].)",
+            "How do you tell the mandibular central from the lateral by pulp form? (Answer: The central has a definite constriction, the lateral has none [TPD4 p652-653].)",
+            "Longest root canal in the primary dentition? (Answer: Canine [TPD4 p653].)",
+            "Direction of curve of its apical third? (Answer: Distal [TPD4 p653].)",
+            "Order of size of pulp projections in the maxillary canine? (Answer: Central, distal, mesial [TPD4 p653].)"
         ]
     },
     {
@@ -197,15 +198,15 @@ The figures print numbers beside the outer surface and inside the dentin. **The 
         "category": "Pulp Therapy",
         "reading_time": "9 min read",
         "key_points": [
-            "The pulp chamber is very large relative to the crown, most of all in the mandibular second molar (TPD Reference, p611).",
-            "Pulp horn to enamel surface may be as little as 2 mm (TPD p611).",
-            "There are as many pulp horns as cusps, and they extend far under the cusps (TPD p611-612).",
-            "The furcation is very close to the cementoenamel junction: risk of lateral perforation (TPD p612).",
-            "Maxillary first molar: 3 horns, 3 canals, frequent apical anastomoses (TPD p612).",
-            "Maxillary second molar: one horn for each cusp, little branching (TPD p612, p614).",
-            "Mandibular first molar: 4 horns, 3 canals; second molar: 5 horns, 3 canals (TPD p614)."
+            "The pulp chamber is very large relative to the crown, most of all in the mandibular second molar (TPD4 Reference, p654).",
+            "Pulp horn to enamel surface may be as little as 2 mm (TPD4 p654).",
+            "There are as many pulp horns as cusps, and they extend far under the cusps (TPD4 p654).",
+            "The furcation is very close to the cementoenamel junction: risk of lateral perforation (TPD4 p654).",
+            "Maxillary first molar: 3 horns, 3 canals, frequent apical anastomoses (TPD4 p654).",
+            "Maxillary second molar: one horn for each cusp, little branching (TPD4 p654).",
+            "Mandibular first molar: 4 horns, 3 canals; second molar: 5 horns, 3 canals (TPD4 p654, p656)."
         ],
-        "clinical_pearl": "Two dangers in one tooth: the mesial pulp horn above and the shallow furcation below. Keep both the cavity and the access shallow (TPD p611-612).",
+        "clinical_pearl": "Two dangers in one tooth: the mesial pulp horn above and the shallow furcation below. Keep both the cavity and the access shallow (TPD4 p654).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
@@ -216,7 +217,7 @@ The figures print numbers beside the outer surface and inside the dentin. **The 
             },
             {
                 "title": "2. Common Features of Deciduous Molars",
-                "content": """*(TPD Reference, p611-612)*
+                "content": """*(TPD4 Reference, p654)*
 
 ### Pulp Chamber
 
@@ -232,7 +233,7 @@ The figures print numbers beside the outer surface and inside the dentin. **The 
             },
             {
                 "title": "3. The Four Molars Compared",
-                "content": """*(TPD Reference, p612-614, Figs 50.8 to 50.11)*
+                "content": """*(TPD4 Reference, p654-656, Figs 50.8 to 50.11)*
 
 | Tooth | Pulp horns | Order of size | Canals | Special point |
 | :--- | :--- | :--- | :--- | :--- |
@@ -243,13 +244,13 @@ The figures print numbers beside the outer surface and inside the dentin. **The 
             },
             {
                 "title": "4. Maxillary Molars",
-                "content": """### Maxillary First Molar (TPD p612)
+                "content": """### Maxillary First Molar (TPD4 p654)
 
 * Coronal pulp is similar to the external form.
 * Three canals correspond to the three roots.
 * **Hibbard and Ireland, and Barker:** variations from this basic anatomy are **fairly common**. Most frequent are **anastomoses and branching in the apical region**, often connecting the **lingual and distobuccal** canals.
 
-### Maxillary Second Molar (TPD p612, p614)
+### Maxillary Second Molar (TPD4 p654)
 
 * Chamber conforms to the external contours of the crown.
 * One pulp horn for each cusp.
@@ -257,13 +258,13 @@ The figures print numbers beside the outer surface and inside the dentin. **The 
             },
             {
                 "title": "5. Mandibular Molars",
-                "content": """### Mandibular First Molar (TPD p614)
+                "content": """### Mandibular First Molar (TPD4 p654)
 
 * "Typical" chamber with **four** pulp horns.
 * Three canals: **distal, mesiobuccal, mesiolingual**.
 * The two mesial canals leave the chamber **separately or in a ribbon shape**, and usually become **more confluent** by branching and anastomosing as they approach the apex.
 
-### Mandibular Second Molar (TPD p614)
+### Mandibular Second Molar (TPD4 p656)
 
 * **Five** pulp horns and **three** canals.
 * The mesiobuccal and mesiolingual canals are usually **confluent and ribbon shaped** as they leave the chamber, but **divide into separate canals** with occasional branching towards the apex.
@@ -272,7 +273,7 @@ The figures print numbers beside the outer surface and inside the dentin. **The 
             },
             {
                 "title": "6. Wall Thickness Printed on the Molar Figures",
-                "content": """*(TPD Reference, p612-614, read from the page images of Figs 50.8 to 50.11)*
+                "content": """*(TPD4 Reference, p654-656, read from the page images of Figs 50.8 to 50.11)*
 
 As for the anterior teeth, the book prints **no unit and no legend**; the numbers fit millimetres (inference). Outer = pulp to surface; inner = dentin alone.
 
@@ -292,11 +293,11 @@ As for the anterior teeth, the book prints **no unit and no legend**; the number
 | **Mandibular first** | 1.1, 1.2, 1.1, 1.0 | 0.7 on all sides |
 | **Mandibular second** | 1.9, 2.0, 1.8, 1.8 | 1.3 on all sides |
 
-* **Point to notice:** the figures show the **first** molars with the thinner walls, while the text names the **mandibular second** molar as the tooth with least dentin and the relatively largest chamber *(p609, p611)*. Give the text as the answer."""
+* **Point to notice:** the figures show the **first** molars with the thinner walls, while the text names the **mandibular second** molar as the tooth with least dentin and the relatively largest chamber *(p651, p654)*. Give the text as the answer."""
             },
             {
                 "title": "7. Morphology to Treatment",
-                "content": """| Morphology *(TPD p609-612)* | What it means at the chair (inference) |
+                "content": """| Morphology *(TPD4 p651-654)* | What it means at the chair (inference) |
 | :--- | :--- |
 | Horn within 2 mm of the surface | Shallow cavities; expect mesial exposures |
 | Large chamber, thin floor, low furcation | Do not drill the floor of the chamber |
@@ -306,10 +307,10 @@ As for the anterior teeth, the book prints **no unit and no legend**; the number
             },
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Horns: 3, 4, 4, 5** for maxillary first, maxillary second, mandibular first, mandibular second *(TPD p612-614)*.
-* **Largest horn in every molar:** mesiobuccal; in the mandibular second it shares this with the mesiolingual *(TPD p612-614)*.
-* **Catch question:** which canals join in the maxillary first molar? **Lingual and distobuccal** *(TPD p612)*.
-* **Catch question:** which bur is named for primary molars? **Eastman** *(TPD p611)*."""
+                "content": """* **Horns: 3, 4, 4, 5** for maxillary first, maxillary second, mandibular first, mandibular second *(TPD4 p654-656)*.
+* **Largest horn in every molar:** mesiobuccal; in the mandibular second it shares this with the mesiolingual *(TPD4 p654-656)*.
+* **Catch question:** which canals join in the maxillary first molar? **Lingual and distobuccal** *(TPD4 p654)*.
+* **Catch question:** which bur is named for primary molars? **Eastman** *(TPD4 p654)*."""
             },
             {
                 "title": "9. Must-Draw Diagram: Primary Molar Pulp",
@@ -318,7 +319,7 @@ As for the anterior teeth, the book prints **no unit and no legend**; the number
         ],
         "comparisons": [
             {
-                "title": "Mesial Canals of the Mandibular Molars (TPD p614)",
+                "title": "Mesial Canals of the Mandibular Molars (TPD4 p654, p656)",
                 "headers": ["Feature", "First molar", "Second molar"],
                 "rows": [
                     ["Pulp horns", "Four", "Five"],
@@ -328,7 +329,7 @@ As for the anterior teeth, the book prints **no unit and no legend**; the number
                 ]
             },
             {
-                "title": "Maxillary First versus Second Primary Molar (TPD p612, p614)",
+                "title": "Maxillary First versus Second Primary Molar (TPD4 p654)",
                 "headers": ["Feature", "First molar", "Second molar"],
                 "rows": [
                     ["Pulp horns", "Three", "One for each cusp"],
@@ -339,21 +340,21 @@ As for the anterior teeth, the book prints **no unit and no legend**; the number
         ],
         "must_draw": "Primary molar in section with projecting horns, 2 mm horn to surface, low furcation and ribbon canals; mesial canals of first and second mandibular molars.",
         "viva_questions": [
-            "Least distance from pulp horn to enamel surface in primary molars? (Answer: Sometimes as little as 2 mm [TPD p611].)",
-            "Which bur is advised for primary molars? (Answer: Eastman bur [TPD p611].)",
-            "How many pulp horns does a primary molar have? (Answer: As many as its cusps [TPD p611].)",
-            "Which horns extend furthest? (Answer: Mesial, most obviously in the second molars [TPD p612].)",
-            "Shape of primary molar canals? (Answer: Irregular, ribbon-like [TPD p612].)",
-            "Why is lateral perforation a risk? (Answer: The furcation is very close to the cementoenamel junction [TPD p612].)",
-            "Pulp horns in the maxillary first molar? (Answer: Three: mesiobuccal, mesiolingual, distobuccal [TPD p612].)",
-            "Who described variations in primary molar canals? (Answer: Hibbard and Ireland, and Barker [TPD p612].)",
-            "Commonest variation in the maxillary first molar? (Answer: Apical anastomoses and branching, often lingual to distobuccal [TPD p612].)",
-            "Does the maxillary second molar show many anastomoses? (Answer: No [TPD p614].)",
-            "Canals of the mandibular first molar? (Answer: Distal, mesiobuccal and mesiolingual [TPD p614].)",
-            "Pulp horns in the mandibular first molar? (Answer: Four [TPD p614].)",
-            "Pulp horns in the mandibular second molar? (Answer: Five [TPD p614].)",
-            "How do the mesial canals of the mandibular second molar behave? (Answer: Confluent and ribbon shaped at first, then divide towards the apex [TPD p614].)",
-            "Which tooth has the relatively largest pulp chamber? (Answer: Mandibular second molar [TPD p611].)"
+            "Least distance from pulp horn to enamel surface in primary molars? (Answer: Sometimes as little as 2 mm [TPD4 p654].)",
+            "Which bur is advised for primary molars? (Answer: Eastman bur [TPD4 p654].)",
+            "How many pulp horns does a primary molar have? (Answer: As many as its cusps [TPD4 p654].)",
+            "Which horns extend furthest? (Answer: Mesial, most obviously in the second molars [TPD4 p654].)",
+            "Shape of primary molar canals? (Answer: Irregular, ribbon-like [TPD4 p654].)",
+            "Why is lateral perforation a risk? (Answer: The furcation is very close to the cementoenamel junction [TPD4 p654].)",
+            "Pulp horns in the maxillary first molar? (Answer: Three: mesiobuccal, mesiolingual, distobuccal [TPD4 p654].)",
+            "Who described variations in primary molar canals? (Answer: Hibbard and Ireland, and Barker [TPD4 p654].)",
+            "Commonest variation in the maxillary first molar? (Answer: Apical anastomoses and branching, often lingual to distobuccal [TPD4 p654].)",
+            "Does the maxillary second molar show many anastomoses? (Answer: No [TPD4 p654].)",
+            "Canals of the mandibular first molar? (Answer: Distal, mesiobuccal and mesiolingual [TPD4 p654].)",
+            "Pulp horns in the mandibular first molar? (Answer: Four [TPD4 p654].)",
+            "Pulp horns in the mandibular second molar? (Answer: Five [TPD4 p656].)",
+            "How do the mesial canals of the mandibular second molar behave? (Answer: Confluent and ribbon shaped at first, then divide towards the apex [TPD4 p656].)",
+            "Which tooth has the relatively largest pulp chamber? (Answer: Mandibular second molar [TPD4 p654].)"
         ]
     },
 ]

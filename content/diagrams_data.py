@@ -3647,7 +3647,7 @@ def _svg_ch49_new():
 
 
 def _svg_ch50_anterior():
-    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="PULP CAVITIES OF PRIMARY ANTERIOR TEETH (TPD p609-611)")]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="PULP CAVITIES OF PRIMARY ANTERIOR TEETH (TPD4 p651-653)")]
     tooth = '<path d="M-46 0 Q-50 44 -30 78 Q-26 170 {t} 238 Q30 170 32 78 Q50 44 46 0 Q0 -10 -46 0 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/><path d="M-36 14 Q-38 46 -24 80 Q-20 166 {t} 232 Q24 166 26 80 Q38 46 36 14 Q0 6 -36 14 Z" fill="#d6b97b"/>'
     canine = '<path d="M-46 24 Q-24 14 0 -14 Q24 14 46 24 Q50 50 32 78 Q32 180 26 262 Q-14 200 -30 78 Q-50 50 -46 24 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/><path d="M-36 32 Q-18 24 0 2 Q18 24 36 32 Q38 52 26 80 Q28 176 24 254 Q-8 196 -24 80 Q-38 52 -36 32 Z" fill="#d6b97b"/>'
     plain = '<path d="M-26 30 Q-13 24 -9 32 Q0 22 9 32 Q13 24 26 30 Q20 62 14 90 Q12 160 4 232 H-4 Q-12 160 -14 90 Q-20 62 -26 30 Z" fill="#e11d48"/>'
@@ -3667,7 +3667,7 @@ def _svg_ch50_anterior():
 
 
 def _svg_ch50_molars():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="PULP OF PRIMARY MOLARS (TPD p611-614)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="PULP OF PRIMARY MOLARS (TPD4 p654-656)")]
     p.append(_panel(20, 48, 400, 426, "MANDIBULAR PRIMARY MOLAR IN SECTION"))
     p.append('<path d="M122 150 Q134 118 166 124 Q190 112 216 126 Q248 112 284 126 Q306 128 312 152 Q320 196 300 222 Q330 300 338 396 Q322 402 314 388 Q288 290 218 256 Q148 290 122 388 Q114 402 98 396 Q106 300 136 222 Q114 196 122 150 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>')
     p.append('<path d="M134 160 Q146 136 170 142 Q194 132 216 144 Q248 132 282 142 Q298 146 302 164 Q306 196 292 220 Q322 300 332 390 Q290 278 218 244 Q146 278 104 390 Q114 300 144 220 Q128 196 134 160 Z" fill="#d6b97b"/>')
@@ -14032,14 +14032,14 @@ FLASHCARDS = {
         {"q": "Deep red blood at exposure?", "a": "Inflammation in the canals (TPD p621)."}
     ],
     "pulp_ch50_general_anterior": [
-        {"q": "When are primary roots complete?", "a": "16 to 20 months after eruption (TPD p609)."},
-        {"q": "Which mandibular incisor has a constriction?", "a": "Central (TPD p610)."},
-        {"q": "Longest primary canal?", "a": "Canine (TPD p611)."}
+        {"q": "When are primary roots complete?", "a": "16 to 20 months after eruption (TPD4 p651)."},
+        {"q": "Which mandibular incisor has a constriction?", "a": "Central (TPD4 p652)."},
+        {"q": "Longest primary canal?", "a": "Canine (TPD4 p653)."}
     ],
     "pulp_ch50_molars": [
-        {"q": "Pulp horns of the mandibular second molar?", "a": "Five (TPD p614)."},
-        {"q": "Horn to surface distance?", "a": "As little as 2 mm (TPD p611)."},
-        {"q": "Why does the furcation perforate?", "a": "It lies close to the cementoenamel junction (TPD p612)."}
+        {"q": "Pulp horns of the mandibular second molar?", "a": "Five (TPD4 p656)."},
+        {"q": "Horn to surface distance?", "a": "As little as 2 mm (TPD4 p654)."},
+        {"q": "Why does the furcation perforate?", "a": "It lies close to the cementoenamel junction (TPD4 p654)."}
     ],
     "resto_ch49_anterior_ssc_preveneered": [
         {"q": "Tooth for a facial cut out crown?", "a": "Maxillary canine (TPD p597)."},
