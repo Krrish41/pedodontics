@@ -2,6 +2,62 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "growth_ch13_hormones": {
+        "title": "Growth Hormone Group Explorer (TPD p122)",
+        "types": [
+            {"name": "Group I", "badge": "Skeletal Growth", "hemodynamics": "GH, Insulin, Thyrotropic", "summary": "Dwarfism, cretinism, acromegaly, gigantism."},
+            {"name": "Group II", "badge": "Ossification", "hemodynamics": "Parathormone", "summary": "Resorption, vitamin D, calcium absorption."},
+            {"name": "Group III", "badge": "Pubertal Spurt", "hemodynamics": "Androgens, Estrogen, Progesterone", "summary": "Secondary sexual characters."},
+            {"name": "Group IV", "badge": "Miscellaneous", "hemodynamics": "Prolactin", "summary": "Synthesis of milk."}
+        ]
+    },
+    "growth_ch13_scammon": {
+        "title": "Scammon's Curve Explorer (TPD p124-125)",
+        "types": [
+            {"name": "General", "badge": "S Shaped", "hemodynamics": "Ends 18-20 Years", "summary": "Stature, weight, bone, muscle."},
+            {"name": "Neural", "badge": "Early", "hemodynamics": "Adult by 6-7 Years", "summary": "Brain, eyes, upper face."},
+            {"name": "Genital", "badge": "Late", "hemodynamics": "Puberty", "summary": "Negligible growth before puberty."},
+            {"name": "Lymphoid", "badge": "Overshoots", "hemodynamics": "Almost 200 Percent", "summary": "Involutes by 18 years."}
+        ]
+    },
+    "growth_ch13_trends": {
+        "title": "Tweed's Growth Trend Explorer (TPD p126-127)",
+        "types": [
+            {"name": "Type A", "badge": "Together", "hemodynamics": "ANB Same", "summary": "No treatment if class I and ANB up to 4.5."},
+            {"name": "A Subdivision", "badge": "Maxilla Protrudes", "hemodynamics": "ANB Over 4.5", "summary": "Restrict the maxilla; good prognosis."},
+            {"name": "Type B", "badge": "Maxilla More", "hemodynamics": "ANB Rises", "summary": "Poor prognosis."},
+            {"name": "B Subdivision", "badge": "Large ANB", "hemodynamics": "Still Growing", "summary": "Unfavorable."},
+            {"name": "Type C", "badge": "Mandible More", "hemodynamics": "ANB Falls", "summary": "Favorable; wait for the canine."},
+            {"name": "C Subdivision", "badge": "Mandible Ahead", "hemodynamics": "Incisors Tip", "summary": "Lower lingually, upper labially."}
+        ]
+    },
+    "growth_ch13_handwrist": {
+        "title": "Hand-Wrist Stage Explorer (TPD p131)",
+        "types": [
+            {"name": "Stage 1", "badge": "M 10.6 / F 8.1", "hemodynamics": "Index Proximal Phalanx", "summary": "Epiphysis equals diaphysis."},
+            {"name": "Stage 2", "badge": "M 12.0 / F 8.1", "hemodynamics": "Middle Phalanx", "summary": "Epiphysis equals diaphysis."},
+            {"name": "Stage 3", "badge": "M 12.6 / F 9.6", "hemodynamics": "Hamate, Pisiform", "summary": "Hamular process ossifies."},
+            {"name": "Stage 4", "badge": "M 13.0 / F 10.6", "hemodynamics": "Ulnar Sesamoid", "summary": "Spurt begins."},
+            {"name": "Stage 5", "badge": "M 14.0 / F 11.0", "hemodynamics": "Capping", "summary": "Peak of the spurt."},
+            {"name": "Stage 6", "badge": "M 15.0 / F 13.0", "hemodynamics": "Distal Phalanx Fuses", "summary": "Spurt ends."},
+            {"name": "Stage 7", "badge": "M 15.9 / F 13.3", "hemodynamics": "Proximal Phalanx Fuses", "summary": "Middle finger."},
+            {"name": "Stage 8", "badge": "M 16.9 / F 13.9", "hemodynamics": "Middle Phalanx Fuses", "summary": "Middle finger."},
+            {"name": "Stage 9", "badge": "M 18.5 / F 16.0", "hemodynamics": "Radius Fuses", "summary": "Skeletal growth ends."}
+        ]
+    },
+    "growth_ch13_demirjian": {
+        "title": "Demirjian Stage Explorer (TPD p133)",
+        "types": [
+            {"name": "A", "badge": "Calcification", "hemodynamics": "Top of Crypt", "summary": "First points."},
+            {"name": "B", "badge": "Cusps Fuse", "hemodynamics": "Occlusal Surface", "summary": "Outline forms."},
+            {"name": "C", "badge": "Enamel Complete", "hemodynamics": "Dentin Starts", "summary": "Converges cervically."},
+            {"name": "D", "badge": "Crown Complete", "hemodynamics": "To the CEJ", "summary": "Root begins as a spicule."},
+            {"name": "E", "badge": "Root < Crown", "hemodynamics": "Bifurcation Begins", "summary": "Molars."},
+            {"name": "F", "badge": "Root >= Crown", "hemodynamics": "Funnel Apex", "summary": "Chamber walls form a triangle."},
+            {"name": "G", "badge": "Parallel Canals", "hemodynamics": "Apex Open", "summary": "Molars."},
+            {"name": "H", "badge": "Apex Closed", "hemodynamics": "Even Membrane", "summary": "Development complete."}
+        ]
+    },
     "growth_ch12_periods": {
         "title": "Prenatal Period Explorer (TPD p110-113)",
         "types": [
@@ -2560,6 +2616,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch13_sesamoid",
+        "title": "The Tiny Bone by the Thumb",
+        "clue": "A hand-wrist film of an 11 year old girl shows a small round bone near the thumb joint that was absent last year.",
+        "diagnosis": "Ulnar sesamoid, stage 4.",
+        "viva_pearl": "Beginning of the pubertal growth spurt (TPD p131)."
+    },
+    {
+        "id": "spot_ch13_cap",
+        "title": "Cap on the Finger Bone",
+        "clue": "The epiphysis overlaps the edges of the diaphysis in the middle phalanx of the third finger.",
+        "diagnosis": "Stage 5, capping.",
+        "viva_pearl": "Peak of the pubertal growth spurt (TPD p131)."
+    },
+    {
+        "id": "spot_ch13_lymphoid",
+        "title": "Big Tonsils at Ten",
+        "clue": "A healthy 10 year old has large tonsils and no symptoms.",
+        "diagnosis": "Normal lymphoid overshoot on Scammon's curve.",
+        "viva_pearl": "Almost 200 percent of adult size, then involutes by 18 years (TPD p125)."
+    },
+    {
+        "id": "spot_ch13_nolla",
+        "title": "Crown Without a Root",
+        "clue": "A radiograph shows a premolar with a complete crown and no root.",
+        "diagnosis": "Nolla stage 6; crown completed.",
+        "viva_pearl": "In Demirjian's method the crown is complete at stage D (TPD p132-133)."
+    },
+    {
         "id": "spot_ch12_shelves",
         "title": "Two Flaps and a Tongue",
         "clue": "A coronal section of a 7 week embryo shows two shelves hanging down on each side of the tongue.",
@@ -3591,6 +3675,39 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch13_design",
+        "title": "Longitudinal versus Cross-sectional Study (TOP p82)",
+        "table": [
+            ["Subjects", "Longitudinal: same, repeatedly", "Cross-sectional: different, once"],
+            ["Spurt", "Longitudinal: seen", "Cross-sectional: masked"]
+        ]
+    },
+    {
+        "id": "comp_ch13_trend",
+        "title": "Tweed Type B versus Type C (TPD p126-127)",
+        "table": [
+            ["Faster jaw", "B: maxilla", "C: mandible"],
+            ["ANB", "B: increases", "C: decreases"],
+            ["Outlook", "B: poor", "C: favorable"]
+        ]
+    },
+    {
+        "id": "comp_ch13_build",
+        "title": "Endomorph versus Ectomorph (TPD p127)",
+        "table": [
+            ["Build", "Endomorph: stocky", "Ectomorph: tall, thin"],
+            ["Maturation", "Endomorph: early", "Ectomorph: late"]
+        ]
+    },
+    {
+        "id": "comp_ch13_scales",
+        "title": "Nolla versus Demirjian (TPD p132-133)",
+        "table": [
+            ["Crown complete", "Nolla: 6", "Demirjian: D"],
+            ["Apex closed", "Nolla: 10", "Demirjian: H"]
+        ]
+    },
     {
         "id": "comp_ch12_palates",
         "title": "Primary versus Secondary Palate (TPD p117)",

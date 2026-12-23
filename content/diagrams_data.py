@@ -5658,8 +5658,206 @@ def _svg_ch12_swallow():
     return "".join(p) + '</svg>'
 
 
+def _smooth(pts, col, dash=""):
+    d = f"M{pts[0][0]:.1f} {pts[0][1]:.1f}"
+    for i in range(len(pts) - 1):
+        (x0, y0), (x1, y1) = pts[i], pts[i + 1]
+        m = (x0 + x1) / 2
+        d += f" C{m:.1f} {y0:.1f} {m:.1f} {y1:.1f} {x1:.1f} {y1:.1f}"
+    return f'<path d="{d}" fill="none" stroke="{col}" stroke-width="4" stroke-dasharray="{dash}"/>'
+
+
+def _svg_ch13_factors():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="FACTORS AFFECTING GROWTH AND THE HORMONE GROUPS (TPD p121-123)")]
+    p.append(_panel(20, 48, 270, 232, "INHERITED AND BEFORE BIRTH", "#a78bfa") + _panel(530, 48, 270, 232, "AFTER BIRTH", "#fbbf24"))
+    p.append(_lines(38, 98, ["Genes: size and rate of onset", "Birth size: 18% fetal genome,", "20% maternal genome", "Size and placenta of the mother", "Race", "Family size and birth order", "Adult physique"], 15.5, 26, "#e2e8f0"))
+    p.append(_lines(548, 98, ["Nutrition: catch-up growth", "Muscles: broad or poor arches", "Illness, stress", "Socioeconomic status", "Climate and season", "Pressure on the skull", "Exercise: no effect on height"], 15.5, 26, "#e2e8f0"))
+    p.append(_baby_head(410, 108, 34))
+    p.append('<path d="M382 146 Q410 136 438 146 L444 218 H376 Z" fill="#38bdf8"/><path d="M384 152 L352 198 M436 152 L468 198" stroke="#f5cfae" stroke-width="13" stroke-linecap="round"/><path d="M396 218 V266 M424 218 V266" stroke="#f5cfae" stroke-width="15" stroke-linecap="round"/>')
+    p.append(_arrow(294, 246, 366, 246, "#a78bfa") + _arrow(526, 246, 454, 246, "#fbbf24"))
+    for i, (t, a, b, c) in enumerate((("GROUP I", "Skeletal growth", "GH, insulin, thyrotropic", "#34d399"), ("GROUP II", "Ossification", "Parathormone", "#38bdf8"), ("GROUP III", "Pubertal spurt", "Sex hormones", "#f43f5e"), ("GROUP IV", "Milk synthesis", "Prolactin", "#fbbf24"))):
+        p.append(_box(20 + i * 197, 300, 189, 92, c, [(t, "#ffffff", True), (a, "#e2e8f0", False), (b, "#e2e8f0", False)], 15.5))
+    p.append(_lines(410, 426, ["Growth hormone acts through somatomedin, which grows cartilage (TOP p76)."], 16, 18, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch13_scammon():
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="SCAMMON'S CURVES OF GROWTH, SCHEMATIC (TPD p124-125; TOP p73)")]
+    X = lambda a: 80 + a * 25
+    Y = lambda v: 400 - v * 1.65
+    for v in (0, 50, 100, 150, 200):
+        p.append(f'<line x1="80" y1="{Y(v)}" x2="580" y2="{Y(v)}" stroke="#334155" stroke-width="{2 if v in (0, 100) else 1}"/><text x="72" y="{Y(v) + 5}" fill="#94a3b8" font-size="14.5" text-anchor="end">{v}</text>')
+    for a in (0, 5, 10, 15, 20):
+        p.append(f'<text x="{X(a)}" y="420" fill="#94a3b8" font-size="14.5" text-anchor="middle">{a}</text>')
+    p.append(_lines(330, 444, ["Age in years (y axis: percent of adult size)"], 15, 18, "#cbd5e1", "middle"))
+    for pts, c in ((((0, 5), (5, 120), (11, 195), (18, 105), (20, 100)), "#34d399"), (((0, 25), (3, 78), (7, 96), (20, 100)), "#38bdf8"), (((0, 6), (3, 30), (9.5, 47), (15, 82), (20, 100)), "#fbbf24"), (((0, 2), (11, 9), (15, 60), (20, 100)), "#f43f5e")):
+        p.append(_smooth([(X(a), Y(v)) for a, v in pts], c))
+    p.append(_lines(X(11), Y(195) - 8, ["LYMPHOID"], 15, 18, "#6ee7b7", "middle") + _lines(X(9), Y(100) - 6, ["NEURAL"], 15, 18, "#7dd3fc", "middle") + _lines(X(7), Y(50) - 8, ["GENERAL"], 15, 18, "#fde68a", "middle") + _lines(X(8), Y(12) - 4, ["GENITAL"], 15, 18, "#fda4af", "middle"))
+    for i, (t, a, b, c) in enumerate((("LYMPHOID", "Almost 200%, then", "involutes by 18 years", "#34d399"), ("NEURAL", "Adult size by", "6 to 7 years", "#38bdf8"), ("GENERAL", "S shaped, ends at", "18 to 20 years", "#fbbf24"), ("GENITAL", "Waits for puberty", "", "#f43f5e"))):
+        p.append(_box(602, 52 + i * 92, 200, 82, c, [(t, "#ffffff", True), (a, "#e2e8f0", False)] + ([(b, "#e2e8f0", False)] if b else []), 16))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch13_spurts():
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="GROWTH VELOCITY AND TWEED'S TRENDS (TPD p125-127; TOP p74)")]
+    X = lambda a: 62 + a * 21
+    Y = lambda v: 392 - v * 16
+    for v in (5, 10, 15, 20):
+        p.append(f'<line x1="62" y1="{Y(v)}" x2="482" y2="{Y(v)}" stroke="#334155"/><text x="54" y="{Y(v) + 5}" fill="#94a3b8" font-size="14.5" text-anchor="end">{v}</text>')
+    p.append('<path d="M62 58 V392 H486" fill="none" stroke="#94a3b8" stroke-width="2"/>' + _lines(72, 70, ["cm per year"], 15, 18, "#cbd5e1"))
+    for a in (2, 7, 10, 12, 14, 20):
+        p.append(f'<text x="{X(a)}" y="412" fill="#94a3b8" font-size="14.5" text-anchor="middle">{a}</text>')
+    p.append(_lines(272, 436, ["Age in years; schematic, after Bjork 1975"], 15, 18, "#cbd5e1", "middle"))
+    p.append(_smooth([(X(a), Y(v)) for a, v in ((.4, 19.5), (2, 10), (6, 6.2), (11.2, 4.5), (14, 8.7), (17.5, 1.2), (20, .2))], "#38bdf8") + _smooth([(X(a), Y(v)) for a, v in ((6, 6.3), (10, 4.8), (12, 6.8), (15.4, 1), (18, .2))], "#f472b6", "7,5"))
+    p.append(_lines(X(14) + 4, Y(8.7) - 28, ["BOYS peak 14"], 15.5, 18, "#7dd3fc") + _lines(X(12) - 6, Y(6.8) - 46, ["GIRLS peak 12"], 15.5, 18, "#f9a8d4", "end") + f'<line x1="{X(12) - 20}" y1="{Y(6.8) - 40}" x2="{X(12)}" y2="{Y(6.8) - 8}" stroke="#f9a8d4" stroke-width="2"/>')
+    p.append(_lines(178, 96, ["Adolescent spurt: boys 14 to 16, girls 11 to 13", "Mixed dentition: boys 8 to 11, girls 7 to 9", "Appliances in the spurt, surgery after it"], 15, 22, "#fde68a"))
+    for i, (t, u, l, a, b, c) in enumerate((("TYPE A", 40, 40, "Jaws grow together", "ANB unchanged", "#38bdf8"), ("TYPE B", 62, 30, "Maxilla grows more", "ANB rises: poor", "#f43f5e"), ("TYPE C", 30, 62, "Mandible grows more", "ANB falls: favorable", "#34d399"))):
+        y = 48 + i * 132
+        p.append(_panel(506, y, 298, 124, t, c))
+        p.append(f'<rect x="{606 - u}" y="{y + 44}" width="{u + 10}" height="20" rx="5" fill="#e8dcc0"/><rect x="{606 - l}" y="{y + 84}" width="{l + 10}" height="20" rx="5" fill="#e8dcc0"/>' + _arrow(606 - u - 2, y + 54, 606 - u - 26, y + 54, "#fde68a") + _arrow(606 - l - 2, y + 94, 606 - l - 26, y + 94, "#fde68a"))
+        p.append(_lines(628, y + 62, [a, b], 15.5, 36, "#e2e8f0"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch13_methods():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="STUDY DESIGNS AND VITAL STAINING (TOP p82-84)")]
+    for i, (t, a, c) in enumerate((("LONGITUDINAL", ["Same children, many times", "Individual pattern is seen", "Slow, costly, dropouts"], "#34d399"), ("CROSS-SECTIONAL", ["Different ages, once", "Needs many subjects", "Hides the pubertal spurt"], "#f43f5e"), ("SEMI LONGITUDINAL", ["Overlapping age groups", "Followed only until the", "next group's age"], "#fbbf24"))):
+        x = 20 + i * 264
+        p.append(_panel(x, 48, 252, 214, t, c))
+        p.append(f'<path d="M{x + 30} 88 V166 H{x + 236}" fill="none" stroke="#94a3b8" stroke-width="2"/>' + _lines(x + 234, 184, ["age"], 14.5, 18, "#94a3b8", "end"))
+        seg = [[(k, 100 + r * 22) for k in range(6)] for r in range(3)] if i == 0 else [[(k, 152 - k * 10)] for k in range(6)] if i == 1 else [[(k + r * 2 - (r > 0) * 0, 146 - r * 20) for k in range(2 if r == 2 else 3)] for r in range(3)]
+        for s in seg:
+            q = [(x + 48 + k * 34, y) for k, y in s]
+            p.append(f'<path d="M{q[0][0]} {q[0][1]} L{q[-1][0]} {q[-1][1]}" stroke="{c}" stroke-width="3"/>' + "".join(f'<circle cx="{u}" cy="{v}" r="6" fill="{c}"/>' for u, v in q))
+        p.append(_lines(x + 126, 208, a, 15, 20, "#e2e8f0", "middle"))
+    p.append(_panel(20, 274, 384, 154, "VITAL STAINING: BELCHIER 1736"))
+    for k in range(6):
+        p.append(f'<rect x="{38 + k * 22}" y="314" width="22" height="92" fill="{"#dc2626" if k % 2 else "#f1e3c6"}"/>')
+    p.append('<rect x="38" y="314" width="132" height="92" fill="none" stroke="#a8936a" stroke-width="2.5"/>' + _lines(186, 330, ["Alizarin from madder", "Red band: dye was fed", "Pale band: dye stopped", "Shows site, amount, timing"], 15.5, 23, "#e2e8f0"))
+    p.append(_panel(416, 274, 384, 154, "OTHER METHODS", "#38bdf8") + _lines(434, 330, ["Implants: movement versus remodelling", "Cephalometry: two-dimensional", "99mTc: areas of rapid bone growth", "Natural markers: arrested growth lines"], 15.5, 26, "#e2e8f0"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch13_somatotypes():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="SHELDON'S SOMATOTYPES AND KROGMAN'S AGES (TPD p127-128; TOP p84)")]
+    for i, (t, w, h, b, n, c) in enumerate((("ENDOMORPH", 46, 0, 26, ["Stocky, more fat", "Matures EARLY"], "#fbbf24"), ("MESOMORPH", 38, 14, 19, ["Athletic, muscular", "In between"], "#34d399"), ("ECTOMORPH", 21, 18, 11, ["Tall, thin, fragile", "Matures LATE"], "#38bdf8"))):
+        x = 20 + i * 180
+        cx = x + 85
+        p.append(_panel(x, 48, 170, 384, t, c))
+        y = 118 - h
+        waist = w * (1.15 if i == 0 else .68 if i == 1 else .8)
+        hy = y + 122 + h * .5
+        p.append(f'<circle cx="{cx}" cy="{y + 2}" r="{22 if i < 2 else 19}" fill="#f5cfae"/><path d="M{cx - w} {y + 40} Q{cx} {y + 18} {cx + w} {y + 40} L{cx + waist} {hy - 20} L{cx + w * .82} {hy + 18} H{cx - w * .82} L{cx - waist} {hy - 20} Z" fill="{c}"/>')
+        for s in (1, -1):
+            p.append(f'<path d="M{cx + s * w} {y + 46} L{cx + s * (w + 16)} {hy}" stroke="#f5cfae" stroke-width="{b * .72:.0f}" stroke-linecap="round"/><path d="M{cx + s * w * .42} {hy + 18} V346" stroke="#f5cfae" stroke-width="{b}" stroke-linecap="round"/>')
+        p.append(_lines(cx, 392, n, 15.5, 22, "#e2e8f0", "middle"))
+    p.append(_panel(562, 48, 242, 384, "TYPES OF AGE (KROGMAN)", "#a78bfa"))
+    p.append(_lines(580, 104, ["1. Chronologic", "2. Biologic:", "- morphologic", "- skeletal", "- dental", "- circumpubertal", "3. Behavioral", "4. Mental", "5. Self concept"], 16, 27, "#e2e8f0"))
+    p.append(_lines(580, 366, ["Skeletal age matches", "development best.", "Facial age is the goal."], 15.5, 23, "#fde68a"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch13_hand():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="HAND-WRIST LANDMARKS OF THE PUBERTAL SPURT (TPD p129-131)")]
+    bone = lambda x, y, w, h, c="#e8dcc0": f'<rect x="{x - w / 2:.1f}" y="{y}" width="{w}" height="{h}" rx="{w * .32:.1f}" fill="{c}" stroke="#a8936a" stroke-width="1.6"/>'
+    for x, top, k in ((176, 104, 1), (226, 70, 1.06), (276, 92, 1), (324, 142, .82)):
+        y = top
+        for n, h in enumerate((36 * k, 48 * k, 66 * k)):
+            hot = x == 226 and n == 1
+            p.append(bone(x, y, 19 + n * 2, h, "#f43f5e" if hot else "#e8dcc0"))
+            y += h
+            p.append(f'<rect x="{x - 10 - n}" y="{y + 3:.1f}" width="{20 + 2 * n}" height="6" rx="3" fill="#fde68a"/>')
+            y += 13
+        p.append(bone(x, y, 22, 332 - y))
+    p.append('<g transform="rotate(-38 120 330)">' + bone(120, 182, 20, 38) + bone(120, 226, 23, 48) + bone(120, 280, 24, 62) + '</g><circle cx="106" cy="262" r="8" fill="#34d399" stroke="#ffffff" stroke-width="2"/>')
+    for x, y, n, c in ((158, 350, "Tm", "#cbd5e1"), (196, 348, "Td", "#cbd5e1"), (238, 352, "C", "#cbd5e1"), (286, 352, "H", "#fbbf24"), (172, 390, "S", "#cbd5e1"), (218, 394, "L", "#cbd5e1"), (262, 392, "Tq", "#cbd5e1"), (302, 390, "P", "#fbbf24")):
+        p.append(f'<ellipse cx="{x}" cy="{y}" rx="20" ry="17" fill="{c}" stroke="#64748b" stroke-width="1.6"/><text x="{x}" y="{y + 5}" fill="#0b1329" font-size="14.5" font-weight="700" text-anchor="middle">{n}</text>')
+    p.append('<rect x="152" y="418" width="70" height="8" rx="4" fill="#38bdf8"/><path d="M152 430 H222 L210 486 H166 Z M242 432 H298 L290 486 H250 Z" fill="#e8dcc0" stroke="#a8936a" stroke-width="2"/>' + _lines(188, 464, ["RADIUS"], 14.5, 18, "#4c0519", "middle") + _lines(270, 464, ["ULNA"], 14.5, 18, "#4c0519", "middle"))
+    p.append(_lines(24, 98, ["4: ULNAR", "SESAMOID"], 15, 18, "#6ee7b7") + '<line x1="64" y1="124" x2="101" y2="254" stroke="#6ee7b7" stroke-width="2"/>')
+    p.append(_lines(366, 84, ["5: capping, middle", "phalanx, 3rd finger"], 15, 18, "#fda4af") + '<line x1="362" y1="88" x2="238" y2="134" stroke="#fda4af" stroke-width="2"/>')
+    p.append(_lines(366, 356, ["3: hamate (H),", "pisiform (P)"], 15, 18, "#fde68a") + '<line x1="362" y1="358" x2="308" y2="354" stroke="#fde68a" stroke-width="2"/>')
+    p.append(_lines(366, 424, ["9: radius fuses,", "growth ends"], 15, 18, "#7dd3fc") + '<line x1="362" y1="424" x2="226" y2="422" stroke="#7dd3fc" stroke-width="2"/>')
+    p.append(_lines(20, 366, ["S scaphoid", "L lunate", "Tq triquetral", "Tm trapezium", "Td trapezoid", "C capitate"], 14.5, 19, "#cbd5e1"))
+    p.append(_panel(530, 48, 274, 208, "EPIPHYSIS AND DIAPHYSIS"))
+    for i, t in enumerate(("EQUAL", "CAPPED", "FUSED")):
+        x = 578 + i * 88
+        p.append(f'<path d="M{x - 21} {128 if i < 2 else 116} h42 l-9 40 v44 h-24 v-44 Z" transform="translate(0 {0 if i < 2 else -2})" fill="#e8dcc0" stroke="#a8936a" stroke-width="2"/>')
+        if i == 0:
+            p.append(f'<rect x="{x - 21}" y="110" width="42" height="11" rx="5" fill="#f43f5e"/>')
+        elif i == 1:
+            p.append(f'<path d="M{x - 29} 138 Q{x - 30} 106 {x} 106 Q{x + 30} 106 {x + 29} 138 L{x + 23} 138 Q{x + 22} 122 {x} 122 Q{x - 22} 122 {x - 23} 138 Z" fill="#f43f5e"/>')
+        p.append(_lines(x, 240, [t], 15, 18, "#ffffff", "middle"))
+    p.append(_panel(530, 268, 274, 216, "THE SPURT (BOYS / GIRLS)", "#34d399"))
+    p.append(_lines(546, 324, ["Begins: stage 4, 13.0 / 10.6", "Peak: stage 5, 14.0 / 11.0", "Ends: stage 6, 15.0 / 13.0", "Fusion, middle finger: distal,", "then proximal, then middle", "Radius: 18.5 / 16.0"], 15.5, 28, "#e2e8f0"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch13_demirjian():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="DEMIRJIAN'S STAGES A TO H IN A MOLAR (TPD p133)")]
+    notes = (("A", ["Calcification", "points"]), ("B", ["Cusps fuse", "together"]), ("C", ["Enamel complete,", "dentin begins"]), ("D", ["CROWN COMPLETE", "to the CEJ"]), ("E", ["Root shorter", "than crown"]), ("F", ["Root equal to or", "longer than crown"]), ("G", ["Canals parallel,", "apex open"]), ("H", ["APEX CLOSED,", "even membrane"]))
+    for i, (t, n) in enumerate(notes):
+        x, y = 20 + (i % 4) * 197, 48 + (i // 4) * 180
+        cx = x + 94
+        p.append(_panel(x, y, 189, 172, "STAGE " + t, "#34d399" if t in "DH" else "#f43f5e"))
+        e, d, k = "#f8fafc", "#e8c88a", "#9f1239"
+        top = y + 38
+        if i == 0:
+            p.append(f'<ellipse cx="{cx}" cy="{top + 38}" rx="38" ry="34" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,4"/><path d="M{cx - 22} {top + 26} l8 -8 l8 8 Z M{cx + 6} {top + 26} l8 -8 l8 8 Z" fill="{e}"/>')
+        elif i == 1:
+            p.append(f'<ellipse cx="{cx}" cy="{top + 38}" rx="38" ry="34" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,4"/><path d="M{cx - 28} {top + 32} Q{cx - 14} {top + 6} {cx} {top + 22} Q{cx + 14} {top + 6} {cx + 28} {top + 32} Q{cx} {top + 24} {cx - 28} {top + 32} Z" fill="{e}"/>')
+        else:
+            c = 32 if i == 2 else 38
+            p.append(f'<path d="M{cx - 31} {top + c} Q{cx - 38} {top + 8} {cx - 16} {top + 2} Q{cx} {top + 12} {cx + 16} {top + 2} Q{cx + 38} {top + 8} {cx + 31} {top + c} Z" fill="{e}" stroke="#94a3b8" stroke-width="1.5"/>')
+            r = {2: 0, 3: 7, 4: 24, 5: 42, 6: 50, 7: 54}[i]
+            if i == 2:
+                p.append(f'<path d="M{cx - 24} {top + 32} Q{cx} {top + 14} {cx + 24} {top + 32} Z" fill="{d}"/>')
+            elif i == 3:
+                p.append(f'<path d="M{cx - 30} {top + 38} l3 9 l5 -9 Z M{cx + 30} {top + 38} l-3 9 l-5 -9 Z" fill="{d}"/><path d="M{cx - 16} {top + 38} L{cx - 11} {top + 22} L{cx + 11} {top + 22} L{cx + 16} {top + 38} Z" fill="{k}"/>')
+            else:
+                tip = {4: 13, 5: 11, 6: 8, 7: 3}[i]
+                for s in (1, -1):
+                    p.append(f'<path d="M{cx + s * 31} {top + 38} Q{cx + s * 32} {top + 38 + r * .6:.0f} {cx + s * (17 + tip)} {top + 38 + r} L{cx + s * (17 - tip)} {top + 38 + r} Q{cx + s * 7} {top + 38 + r * .5:.0f} {cx} {top + 48} V{top + 38} Z" fill="{d}" stroke="#a8936a" stroke-width="1.5"/>')
+                    cw = {4: 9, 5: 7, 6: 4, 7: 1.5}[i]
+                    p.append(f'<path d="M{cx + s * 21} {top + 34} L{cx + s * (17 + cw)} {top + 38 + r - (7 if i == 7 else 0)} H{cx + s * (17 - cw)} L{cx + s * 12} {top + 34} Z" fill="{k}"/>')
+                p.append(f'<path d="M{cx - 21} {top + 38} L{cx - 14} {top + 20} L{cx + 14} {top + 20} L{cx + 21} {top + 38} Z" fill="{k}"/>')
+        p.append(_lines(cx, y + 147, n, 15, 17, "#e2e8f0", "middle"))
+    p.append(_lines(410, 432, ["Each stage gets a score; the total, 0 to 100, is converted to dental age by table."], 16, 18, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch13_forecast():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="RICKETTS GROWTH PREDICTION LINES (TPD p135-136)")]
+    p.append('<path d="M96 60 Q60 110 72 150 Q34 206 40 222 Q48 232 70 230 Q58 250 68 262 Q58 282 72 296 Q56 330 84 368 Q104 392 160 388" fill="none" stroke="#f5cfae" stroke-width="3"/>')
+    p.append('<path d="M360 192 Q386 184 390 208 L372 324 Q362 360 320 364 Q200 392 118 366 Q92 346 104 306 Q190 322 270 296 L292 214 Q310 200 318 226 Q336 236 348 214 Z" fill="#e8dcc0" fill-opacity=".9" stroke="#a8936a" stroke-width="2.5"/><path d="M108 206 L180 190 L262 204 L258 262 L112 270 Q96 240 108 206 Z" fill="#cdbf9f" stroke="#a8936a" stroke-width="2.5"/>')
+    L = lambda a, b, c, d, col, w=3.5: f'<line x1="{a}" y1="{b}" x2="{c}" y2="{d}" stroke="{col}" stroke-width="{w}"/>'
+    p.append(L(100, 128, 440, 214, "#38bdf8") + L(370, 197, 330, 296, "#dc2626") + L(330, 296, 102, 346, "#15803d") + L(100, 128, 98, 372, "#fbbf24", 2.5))
+    for x, y, t, tx, ty, a in ((100, 128, "N", 108, 116, "start"), (440, 214, "Ba", 440, 240, "middle"), (370, 197, "DC", 378, 180, "start"), (330, 296, "Xi", 340, 314, "start"), (108, 240, "A", 122, 246, "start"), (102, 346, "Pog", 92, 408, "middle")):
+        p.append(f'<circle cx="{x}" cy="{y}" r="6" fill="#ffffff" stroke="#0b1329" stroke-width="2"/>' + _lines(tx, ty, [t], 16, 18, "#4c0519" if t in ("Xi", "A") else "#ffffff", a))
+    p.append(_arrow(88, 125, 62, 118, "#7dd3fc") + _arrow(448, 216, 474, 223, "#7dd3fc"))
+    for i, (t, a, b, c) in enumerate((("Ba-N: CRANIAL BASE", "Grows 2 mm a year:", "1 mm at each end", "#38bdf8"), ("DC-Xi: CONDYLAR AXIS", "Xi moves down", "1 mm a year", "#f43f5e"), ("Xi-Pog: CORPUS AXIS", "Grows 2 mm a year", "Large angle: forward growth", "#34d399"), ("N-Pog: FACIAL PLANE", "Point A ahead: convex", "Point A behind: concave", "#fbbf24"))):
+        p.append(_box(520, 50 + i * 94, 284, 84, c, [(t, "#ffffff", True), (a, "#e2e8f0", False), (b, "#e2e8f0", False)], 16))
+    p.append(_lines(410, 438, ["To the A-Pog line: lower incisor 1 mm, upper incisor 3.5 mm; interincisal angle 130 degrees."], 15.5, 18, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "growth_ch13_factors" in ch_id:
+        return _svg_ch13_factors()
+    if "growth_ch13_pattern_scammon" in ch_id:
+        return _svg_ch13_scammon()
+    if "growth_ch13_spurts_trends" in ch_id:
+        return _svg_ch13_spurts()
+    if "growth_ch13_methods" in ch_id:
+        return _svg_ch13_methods()
+    if "growth_ch13_assessment_ages" in ch_id:
+        return _svg_ch13_somatotypes()
+    if "growth_ch13_skeletal_age" in ch_id:
+        return _svg_ch13_hand()
+    if "growth_ch13_dental_age" in ch_id:
+        return _svg_ch13_demirjian()
+    if "growth_ch13_forecasting" in ch_id:
+        return _svg_ch13_forecast()
     if "growth_ch12_prenatal_periods" in ch_id:
         return _svg_ch12_timeline()
     if "growth_ch12_face_palate" in ch_id:
@@ -6166,6 +6364,38 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "growth_ch13_factors": {
+        "title": "Seed and Soil",
+        "analogy": "The seed sets how tall the plant can be. Soil, water and season decide how close it gets."
+    },
+    "growth_ch13_pattern_scammon": {
+        "title": "Building a School",
+        "analogy": "Wiring goes in first (neural), the walls rise in two pushes (general), extra guards leave later (lymphoid), and the last wing opens at puberty (genital)."
+    },
+    "growth_ch13_spurts_trends": {
+        "title": "Catching the Tide",
+        "analogy": "Launch the boat while the tide rises. After it turns, you need a crane."
+    },
+    "growth_ch13_methods": {
+        "title": "Film or Photograph",
+        "analogy": "Following one child is a film. Photographing many children once is an album: quick, but nobody is seen to grow."
+    },
+    "growth_ch13_assessment_ages": {
+        "title": "Odometer, Not Model Year",
+        "analogy": "Two cars of the same year may have run very different distances. The birthday is the year; the bones are the odometer."
+    },
+    "growth_ch13_skeletal_age": {
+        "title": "Traffic Lights at the Wrist",
+        "analogy": "The sesamoid is green: the spurt starts. Capping is full speed. Fusion is red."
+    },
+    "growth_ch13_dental_age": {
+        "title": "Reading a Building Site",
+        "analogy": "Judge progress by how much is built on the plan, not by the day the roof first shows over the fence."
+    },
+    "growth_ch13_forecasting": {
+        "title": "Weather Forecast",
+        "analogy": "It uses averages, helps you plan, and can still be wrong for your street."
+    },
     "growth_ch12_prenatal_periods": {
         "title": "Laying the Foundation",
         "analogy": "A mistake while the foundation is poured changes the whole house. The same mistake while painting is a small repair."
@@ -7173,6 +7403,46 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "growth_ch13_factors": [
+        {"q": "Group II hormone?", "a": "Parathormone (TPD p122)."},
+        {"q": "Exercise and height?", "a": "No relation with linear growth (TPD p123)."},
+        {"q": "Birth size from the fetal genome?", "a": "18 percent (TPD p121)."}
+    ],
+    "growth_ch13_pattern_scammon": [
+        {"q": "Which curve reaches almost 200 percent?", "a": "Lymphoid (TPD p125)."},
+        {"q": "Neural adult size by?", "a": "6 to 7 years (TPD p124)."},
+        {"q": "Legs grow how many times?", "a": "5 (TOP p73)."}
+    ],
+    "growth_ch13_spurts_trends": [
+        {"q": "Adolescent spurt, girls and boys?", "a": "11 to 13 and 14 to 16 years (TPD p125)."},
+        {"q": "Poor growth trend?", "a": "Type B (TPD p126)."},
+        {"q": "Normal ANB?", "a": "2 degrees (TPD p126)."}
+    ],
+    "growth_ch13_methods": [
+        {"q": "Vital staining, who and when?", "a": "Belchier, 1736 (TOP p83)."},
+        {"q": "Design that masks the spurt?", "a": "Cross-sectional (TOP p82)."},
+        {"q": "Isotope for rapid bone growth?", "a": "99mTc (TOP p84)."}
+    ],
+    "growth_ch13_assessment_ages": [
+        {"q": "Late maturing build?", "a": "Ectomorph (TPD p127)."},
+        {"q": "Stages of sexual age?", "a": "Five (TPD p128)."},
+        {"q": "Ultimate goal of assessment?", "a": "Facial age (TPD p128)."}
+    ],
+    "growth_ch13_skeletal_age": [
+        {"q": "Ulnar sesamoid means?", "a": "Spurt begins (TPD p131)."},
+        {"q": "Capping means?", "a": "Peak of the spurt (TPD p131)."},
+        {"q": "Grave and Brown stages?", "a": "Nine (TPD p130)."}
+    ],
+    "growth_ch13_dental_age": [
+        {"q": "Nolla stage 6?", "a": "Crown completed (TPD p132)."},
+        {"q": "Demirjian stage D?", "a": "Crown complete to the CEJ (TPD p133)."},
+        {"q": "Demirjian stage H?", "a": "Apex closed (TPD p133)."}
+    ],
+    "growth_ch13_forecasting": [
+        {"q": "Pioneer of forecasting?", "a": "Ricketts (TPD p133)."},
+        {"q": "Cranial base grows?", "a": "2 mm a year (TPD p135)."},
+        {"q": "VTO designed by?", "a": "Bench (TPD p136)."}
+    ],
     "growth_ch12_prenatal_periods": [
         {"q": "Period of embryo?", "a": "End of week 1 to week 8 (TPD p111)."},
         {"q": "Dental lamina forms?", "a": "24 to 25 days (TOP p50)."},

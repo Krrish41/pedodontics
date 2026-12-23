@@ -18,243 +18,251 @@
 13. [Prenatal and Postnatal Growth of the Mandible and TMJ](#growth_ch12_mandible) - *Growth and Development*
 14. [Neonatal Skeleton, Skull, Fontanelles and Body Proportions](#growth_ch12_neonatal_skull) - *Growth and Development*
 15. [The Newborn: Face, Mouth, External Features and Reflexes](#growth_ch12_newborn_features) - *Growth and Development*
-16. [Evolution of Dentition and Development of Teeth](#dent_ch14_evolution_development) - *Developing Dentition*
-17. [Tooth Eruption: Definitions, Phases and Tissue Changes](#dent_ch14_eruption_phases) - *Developing Dentition*
-18. [Theories of Tooth Eruption and Eruption Rhythm](#dent_ch14_eruption_theories) - *Developing Dentition*
-19. [Shedding of Deciduous Teeth](#dent_ch14_shedding) - *Developing Dentition*
-20. [Chronology of the Human Dentition](#dent_ch14_chronology) - *Developing Dentition*
-21. [Dental Age and Factors Affecting Development of the Dentition](#dent_ch14_dental_age_factors) - *Developing Dentition*
-22. [Teething: History, Signs and Symptoms](#dent_ch15_teething_signs) - *Developing Dentition*
-23. [Management of Teething](#dent_ch15_teething_management) - *Developing Dentition*
-24. [Eruption Hematoma, Eruption Sequestrum and Other Teething Problems](#dent_ch15_eruption_problems) - *Developing Dentition*
-25. [Natal and Neonatal Teeth](#dent_ch15_natal_neonatal) - *Developing Dentition*
-26. [Predentate Period and Gum Pads](#dent_ch16_gum_pads) - *Developing Dentition*
-27. [Primary Dentition: Features, Spacing and Arch Dimensions](#dent_ch16_primary_dentition) - *Developing Dentition*
-28. [Terminal Planes and Establishment of the First Permanent Molar Relation](#dent_ch16_terminal_planes) - *Developing Dentition*
-29. [Mixed Dentition: Transitional Periods, Incisor Liability and Leeway Space](#dent_ch16_mixed_dentition) - *Developing Dentition*
-30. [Ugly Duckling Stage and Self-Correcting Anomalies](#dent_ch16_self_correcting) - *Developing Dentition*
-31. [Permanent Dentition and Andrews' Six Keys of Occlusion](#dent_ch16_permanent_andrews) - *Developing Dentition*
-32. [Morphology of Primary Incisors and Canines](#dent_ch17_anterior_morphology) - *Developing Dentition*
-33. [Morphology of Primary Molars](#dent_ch17_molar_morphology) - *Developing Dentition*
-34. [Developmental Disturbances: Number and Size of Teeth](#dent_ch17_number_size) - *Developing Dentition*
-35. [Developmental Disturbances: Shape of Teeth](#dent_ch17_shape) - *Developing Dentition*
-36. [Developmental Disturbances: Structure of Teeth](#dent_ch17_structure) - *Developing Dentition*
-37. [Child Psychology: Definitions, Aims, Classification of Theories and Approaches](#behav_ch18_definitions_theories) - *Behaviour Management*
-38. [Freud's Psychoanalytic (Psychosexual) Theory](#behav_ch18_freud) - *Behaviour Management*
-39. [Erikson's Psychosocial Theory (Theory of Developmental Tasks)](#behav_ch18_erikson) - *Behaviour Management*
-40. [Piaget's Theory of Cognitive Development](#behav_ch18_piaget) - *Behaviour Management*
-41. [Learning Theories: Classical Conditioning, Operant Conditioning and Social Learning](#behav_ch18_learning_theories) - *Behaviour Management*
-42. [Maslow's Hierarchy of Needs, Mahler's Theory and Comparison of Psychological Theories](#behav_ch18_maslow_mahler) - *Behaviour Management*
-43. [Emotional Development in Children: Emotions, Types of Cry and Anger](#behav_ch19_emotions) - *Behaviour Management*
-44. [Fear, Anxiety and Phobia: Definitions, Fear-related Patterns, Types and Development](#behav_ch19_fear_anxiety_phobia) - *Behaviour Management*
-45. [Dental Fear: Etiology, Determinants, Prevalence and Management](#behav_ch19_dental_fear) - *Behaviour Management*
-46. [Self-report Dental Anxiety Scales: DAS, MDAS, DFS, CFSS-DS, DAQ and STAI](#behav_ch20_self_report_scales) - *Behaviour Management*
-47. [Observational and Picture Scales: Venham, Facial Image Scale, Smiley Faces, Anxiety Thermometer and Dental Fear Picture Test](#behav_ch20_observational_picture_scales) - *Behaviour Management*
-48. [Behaviour Management: Definitions, Objectives and Word Pictures of the Preschool Child](#behav_ch21_definitions_word_pictures) - *Behaviour Management*
-49. [Factors Influencing Child Behaviour in the Dental Office and the Role of the Dentist](#behav_ch21_factors_dentist_role) - *Behaviour Management*
-50. [Maternal Influence, Parental Presence and Parent-Child Separation](#behav_ch21_maternal_influence) - *Behaviour Management*
-51. [Classification of Child Behaviour in the Dental Office: Frankl, Wright, Lampshire, Wilson and Pinkham](#behav_ch21_classification_behaviour) - *Behaviour Management*
-52. [Behaviour Management Techniques: Classification, Preappointment Modification, Communication and Tell-Show-Do](#behav_ch21_communication_tsd) - *Behaviour Management*
-53. [Behaviour Modification: Desensitization, Modeling, Behaviour Shaping, Contingency Management and Retraining](#behav_ch21_behaviour_modification) - *Behaviour Management*
-54. [Distraction, Coping, Audio Analgesia, Biofeedback, Humor and Hypnosis](#behav_ch21_distraction_coping_hypnosis) - *Behaviour Management*
-55. [Voice Control, Hand Over Mouth Exercise and Protective Stabilization](#behav_ch21_voice_control_home_restraint) - *Behaviour Management*
-56. [Conscious Sedation: Definitions, Objectives, Patient Selection and Clinical Guidelines](#behav_ch22_definitions_guidelines) - *Behaviour Management*
-57. [Routes of Conscious Sedation and Table of Oral, Intramuscular and Intravenous Agents](#behav_ch22_routes_sedation) - *Behaviour Management*
-58. [Nitrous Oxide-Oxygen Inhalation Sedation (Relative Analgesia)](#behav_ch22_nitrous_oxide) - *Behaviour Management*
-59. [Drugs Used for Conscious Sedation: Opioids, Benzodiazepines, Barbiturates, Chloral Hydrate, Propofol and Ketamine](#behav_ch22_sedative_drugs) - *Behaviour Management*
-60. [Reversal Agents and Complications of Moderate and Deep Sedation](#behav_ch22_reversal_complications) - *Behaviour Management*
-61. [General Anesthesia and Premedication for the Child Dental Patient](#behav_ch22_general_anesthesia) - *Behaviour Management*
-62. [The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations](#behav_ch23_dentally_handicapped_shcn) - *Behaviour Management*
-63. [Behavior Management of the Child with Mental Retardation and Cerebral Palsy](#behav_ch23_mental_retardation_cerebral_palsy) - *Behaviour Management*
-64. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
-65. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
-66. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
-67. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
-68. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
-69. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
-70. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
-71. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
-72. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
-73. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
-74. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
-75. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
-76. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
-77. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
-78. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
-79. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
-80. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
-81. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
-82. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
-83. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
-84. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
-85. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
-86. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
-87. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
-88. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
-89. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
-90. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
-91. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
-92. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
-93. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
-94. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
-95. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
-96. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
-97. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
-98. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
-99. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
-100. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
-101. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
-102. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
-103. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
-104. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
-105. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
-106. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
-107. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
-108. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
-109. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
-110. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
-111. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
-112. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
-113. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
-114. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
-115. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
-116. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
-117. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
-118. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
-119. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
-120. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
-121. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
-122. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
-123. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
-124. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
-125. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
-126. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
-127. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
-128. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
-129. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
-130. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
-131. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
-132. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
-133. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
-134. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
-135. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
-136. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
-137. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
-138. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
-139. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
-140. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
-141. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
-142. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
-143. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
-144. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
-145. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
-146. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
-147. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
-148. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
-149. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
-150. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
-151. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
-152. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
-153. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
-154. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
-155. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
-156. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
-157. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
-158. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
-159. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
-160. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
-161. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
-162. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
-163. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
-164. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
-165. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
-166. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
-167. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-168. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
-169. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
-170. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
-171. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
-172. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
-173. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
-174. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
-175. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
-176. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
-177. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
-178. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
-179. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
-180. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
-181. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
-182. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-183. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
-184. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
-185. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
-186. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
-187. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
-188. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
-189. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
-190. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
-191. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
-192. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
-193. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
-194. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
-195. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
-196. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
-197. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
-198. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
-199. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
-200. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
-201. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
-202. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
-203. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
-204. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
-205. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
-206. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
-207. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
-208. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
-209. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
-210. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
-211. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
-212. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
-213. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
-214. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
-215. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
-216. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
-217. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
-218. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
-219. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-220. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
-221. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
-222. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
-223. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
-224. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
-225. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
-226. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
-227. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-228. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-229. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-230. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-231. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-232. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-233. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-234. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-235. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-236. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-237. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-238. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-239. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-240. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-241. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-242. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-243. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-244. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-245. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-246. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-247. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-248. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-249. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-250. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-251. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-252. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+16. [Factors Affecting Growth and Development](#growth_ch13_factors) - *Growth and Development*
+17. [Growth Pattern, Variability, Timing and Scammon's Curves](#growth_ch13_pattern_scammon) - *Growth and Development*
+18. [Growth Spurts and Tweed's Growth Trends](#growth_ch13_spurts_trends) - *Growth and Development*
+19. [Methods of Studying Growth](#growth_ch13_methods) - *Growth and Development*
+20. [Growth Assessment: Chronologic, Somatotypic, Height, Sexual and Facial Age](#growth_ch13_assessment_ages) - *Growth and Development*
+21. [Skeletal Age and Hand-Wrist Radiographs](#growth_ch13_skeletal_age) - *Growth and Development*
+22. [Dental Age: Nolla, Gron and Moorrees, and Demirjian Methods](#growth_ch13_dental_age) - *Growth and Development*
+23. [Growth Prediction, Computerized Forecasting and VTO](#growth_ch13_forecasting) - *Growth and Development*
+24. [Evolution of Dentition and Development of Teeth](#dent_ch14_evolution_development) - *Developing Dentition*
+25. [Tooth Eruption: Definitions, Phases and Tissue Changes](#dent_ch14_eruption_phases) - *Developing Dentition*
+26. [Theories of Tooth Eruption and Eruption Rhythm](#dent_ch14_eruption_theories) - *Developing Dentition*
+27. [Shedding of Deciduous Teeth](#dent_ch14_shedding) - *Developing Dentition*
+28. [Chronology of the Human Dentition](#dent_ch14_chronology) - *Developing Dentition*
+29. [Dental Age and Factors Affecting Development of the Dentition](#dent_ch14_dental_age_factors) - *Developing Dentition*
+30. [Teething: History, Signs and Symptoms](#dent_ch15_teething_signs) - *Developing Dentition*
+31. [Management of Teething](#dent_ch15_teething_management) - *Developing Dentition*
+32. [Eruption Hematoma, Eruption Sequestrum and Other Teething Problems](#dent_ch15_eruption_problems) - *Developing Dentition*
+33. [Natal and Neonatal Teeth](#dent_ch15_natal_neonatal) - *Developing Dentition*
+34. [Predentate Period and Gum Pads](#dent_ch16_gum_pads) - *Developing Dentition*
+35. [Primary Dentition: Features, Spacing and Arch Dimensions](#dent_ch16_primary_dentition) - *Developing Dentition*
+36. [Terminal Planes and Establishment of the First Permanent Molar Relation](#dent_ch16_terminal_planes) - *Developing Dentition*
+37. [Mixed Dentition: Transitional Periods, Incisor Liability and Leeway Space](#dent_ch16_mixed_dentition) - *Developing Dentition*
+38. [Ugly Duckling Stage and Self-Correcting Anomalies](#dent_ch16_self_correcting) - *Developing Dentition*
+39. [Permanent Dentition and Andrews' Six Keys of Occlusion](#dent_ch16_permanent_andrews) - *Developing Dentition*
+40. [Morphology of Primary Incisors and Canines](#dent_ch17_anterior_morphology) - *Developing Dentition*
+41. [Morphology of Primary Molars](#dent_ch17_molar_morphology) - *Developing Dentition*
+42. [Developmental Disturbances: Number and Size of Teeth](#dent_ch17_number_size) - *Developing Dentition*
+43. [Developmental Disturbances: Shape of Teeth](#dent_ch17_shape) - *Developing Dentition*
+44. [Developmental Disturbances: Structure of Teeth](#dent_ch17_structure) - *Developing Dentition*
+45. [Child Psychology: Definitions, Aims, Classification of Theories and Approaches](#behav_ch18_definitions_theories) - *Behaviour Management*
+46. [Freud's Psychoanalytic (Psychosexual) Theory](#behav_ch18_freud) - *Behaviour Management*
+47. [Erikson's Psychosocial Theory (Theory of Developmental Tasks)](#behav_ch18_erikson) - *Behaviour Management*
+48. [Piaget's Theory of Cognitive Development](#behav_ch18_piaget) - *Behaviour Management*
+49. [Learning Theories: Classical Conditioning, Operant Conditioning and Social Learning](#behav_ch18_learning_theories) - *Behaviour Management*
+50. [Maslow's Hierarchy of Needs, Mahler's Theory and Comparison of Psychological Theories](#behav_ch18_maslow_mahler) - *Behaviour Management*
+51. [Emotional Development in Children: Emotions, Types of Cry and Anger](#behav_ch19_emotions) - *Behaviour Management*
+52. [Fear, Anxiety and Phobia: Definitions, Fear-related Patterns, Types and Development](#behav_ch19_fear_anxiety_phobia) - *Behaviour Management*
+53. [Dental Fear: Etiology, Determinants, Prevalence and Management](#behav_ch19_dental_fear) - *Behaviour Management*
+54. [Self-report Dental Anxiety Scales: DAS, MDAS, DFS, CFSS-DS, DAQ and STAI](#behav_ch20_self_report_scales) - *Behaviour Management*
+55. [Observational and Picture Scales: Venham, Facial Image Scale, Smiley Faces, Anxiety Thermometer and Dental Fear Picture Test](#behav_ch20_observational_picture_scales) - *Behaviour Management*
+56. [Behaviour Management: Definitions, Objectives and Word Pictures of the Preschool Child](#behav_ch21_definitions_word_pictures) - *Behaviour Management*
+57. [Factors Influencing Child Behaviour in the Dental Office and the Role of the Dentist](#behav_ch21_factors_dentist_role) - *Behaviour Management*
+58. [Maternal Influence, Parental Presence and Parent-Child Separation](#behav_ch21_maternal_influence) - *Behaviour Management*
+59. [Classification of Child Behaviour in the Dental Office: Frankl, Wright, Lampshire, Wilson and Pinkham](#behav_ch21_classification_behaviour) - *Behaviour Management*
+60. [Behaviour Management Techniques: Classification, Preappointment Modification, Communication and Tell-Show-Do](#behav_ch21_communication_tsd) - *Behaviour Management*
+61. [Behaviour Modification: Desensitization, Modeling, Behaviour Shaping, Contingency Management and Retraining](#behav_ch21_behaviour_modification) - *Behaviour Management*
+62. [Distraction, Coping, Audio Analgesia, Biofeedback, Humor and Hypnosis](#behav_ch21_distraction_coping_hypnosis) - *Behaviour Management*
+63. [Voice Control, Hand Over Mouth Exercise and Protective Stabilization](#behav_ch21_voice_control_home_restraint) - *Behaviour Management*
+64. [Conscious Sedation: Definitions, Objectives, Patient Selection and Clinical Guidelines](#behav_ch22_definitions_guidelines) - *Behaviour Management*
+65. [Routes of Conscious Sedation and Table of Oral, Intramuscular and Intravenous Agents](#behav_ch22_routes_sedation) - *Behaviour Management*
+66. [Nitrous Oxide-Oxygen Inhalation Sedation (Relative Analgesia)](#behav_ch22_nitrous_oxide) - *Behaviour Management*
+67. [Drugs Used for Conscious Sedation: Opioids, Benzodiazepines, Barbiturates, Chloral Hydrate, Propofol and Ketamine](#behav_ch22_sedative_drugs) - *Behaviour Management*
+68. [Reversal Agents and Complications of Moderate and Deep Sedation](#behav_ch22_reversal_complications) - *Behaviour Management*
+69. [General Anesthesia and Premedication for the Child Dental Patient](#behav_ch22_general_anesthesia) - *Behaviour Management*
+70. [The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations](#behav_ch23_dentally_handicapped_shcn) - *Behaviour Management*
+71. [Behavior Management of the Child with Mental Retardation and Cerebral Palsy](#behav_ch23_mental_retardation_cerebral_palsy) - *Behaviour Management*
+72. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
+73. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
+74. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
+75. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
+76. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
+77. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
+78. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
+79. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
+80. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
+81. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
+82. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
+83. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
+84. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
+85. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
+86. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
+87. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
+88. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
+89. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
+90. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
+91. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
+92. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
+93. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
+94. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
+95. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
+96. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
+97. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
+98. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
+99. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
+100. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
+101. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
+102. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
+103. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
+104. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
+105. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
+106. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
+107. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
+108. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
+109. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
+110. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
+111. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
+112. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
+113. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
+114. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
+115. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
+116. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
+117. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
+118. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
+119. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
+120. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
+121. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
+122. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
+123. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
+124. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
+125. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
+126. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
+127. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
+128. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
+129. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
+130. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
+131. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
+132. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
+133. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
+134. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
+135. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
+136. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
+137. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
+138. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
+139. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
+140. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
+141. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
+142. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
+143. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
+144. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
+145. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
+146. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
+147. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
+148. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
+149. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
+150. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
+151. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
+152. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
+153. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
+154. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
+155. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
+156. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
+157. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
+158. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
+159. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
+160. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
+161. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
+162. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
+163. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
+164. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
+165. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
+166. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
+167. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
+168. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
+169. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
+170. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
+171. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
+172. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
+173. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
+174. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
+175. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
+176. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+177. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+178. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+179. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+180. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+181. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+182. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
+183. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
+184. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
+185. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
+186. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
+187. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
+188. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
+189. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
+190. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
+191. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+192. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+193. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
+194. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
+195. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
+196. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
+197. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
+198. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
+199. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
+200. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
+201. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
+202. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
+203. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
+204. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
+205. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
+206. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
+207. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
+208. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
+209. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
+210. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
+211. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
+212. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
+213. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
+214. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
+215. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
+216. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
+217. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
+218. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
+219. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
+220. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
+221. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
+222. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
+223. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
+224. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
+225. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
+226. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
+227. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
+228. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+229. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+230. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+231. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+232. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
+233. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
+234. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
+235. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
+236. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+237. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+238. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+239. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+240. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+241. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+242. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+243. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+244. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+245. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+246. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+247. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+248. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+249. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+250. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+251. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+252. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+253. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+254. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+255. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+256. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+257. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+258. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+259. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+260. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -2936,6 +2944,1332 @@ Draw two side views of the mouth: infantile swallow with gum pads apart and the 
 - Until when does the infantile swallow last? (Answer: Until the primary molars erupt [TOP p65].)
 - What is the nasal reflex? (Answer: Apnea and bradycardia on stimulation of the face or nose with water or irritants [TOP p65].)
 - When does the parachute reflex appear? (Answer: 6 to 9 months, and it persists [TOP p65].)
+
+
+---
+
+<a id='growth_ch13_factors'></a>
+## Factors Affecting Growth and Development
+**Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Growth depends on a combination and interaction of genetic and environmental factors (TPD Reference, p121; TOP Reference, p87).
+- Size at birth: 18 percent fetal genome, 20 percent maternal genome (TPD p121; TOP p87).
+- Catch-up growth: unusually fast growth on return of good nutrition until the genetic curve is neared (TPD p122; TOP p88).
+- Hormones fall in four groups: skeletal growth, ossification, pubertal spurt, miscellaneous (TPD p122; TOP p88).
+- Wrestlers have well developed arches; myotonic dystrophy deteriorates craniofacial morphology (TPD p122; TOP p88-89).
+- Exercise builds muscle but has no relation with linear growth (TPD p123; TOP p89).
+- Secular trend: 15-year-old boys are 5 inches taller than 50 years back (TPD p123; TOP p89).
+
+> [!TIP]
+> **Clinical Pearl:** Ask about the parents' size, diet and past illness before calling a child small. During short malnutrition growth slows and waits, then catches up; girls are better buffered than boys (TOP p88).
+
+> [!NOTE]
+> **Layman's Intuition — Seed and Soil:**
+> The seed sets how tall the plant can be. Soil, water and season decide how close it gets.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Explain the factors affecting growth and development.
+* **Short Notes (5 Marks each):** (a) Hormones and growth; (b) Nutrition and catch-up growth; (c) Muscular function and jaw growth; (d) Secular trend.
+* **Brief Answers (2 Marks each):** (1) Catch-up growth; (2) Growth factors; (3) Effect of raised intracranial pressure; (4) Somatomedin.
+
+*The chapter's own questionnaire (TPD Reference, p136) asks: "Explain the factors affecting growth."*
+
+
+#### 2. Overview and Genetic Factors
+
+**The list** *(TPD Reference, p121)*: genetic; extracranial and intracranial pressure; maternal; socioeconomic; nutrition; hormones; muscular function; growth factors; race; illness; climate and season; adult physique; exercise; family size and birth order; secular trend; psychological disturbance.
+
+It is sometimes suggested that about **1 percent** of people reach their genetic final height; 99 percent are shorter because of negative factors in postnatal life *(TPD p121)*.
+
+**Genetic factors**
+
+* Genes in the nucleus orchestrate normal growth, and influence the **size** of the organism and the **rate of onset** of growth events *(TPD p121)*. Not all genes are active at birth *(TOP Reference, p87)*.
+* After birth the growth rate depends less on maternal factors and more on the child's **own genetic makeup** *(TPD p121; TOP p87)*.
+* **Bayley:** the child resembles the parent more closely with increasing growth *(TPD p121)*.
+* At 1 to 2 years growth shifts toward the mid-parental height; parental size is the best indicator of eventual size *(TOP p87)*.
+
+| Share of size at birth | TPD p121 (Polani) | TOP p87 |
+| :--- | :--- | :--- |
+| **Fetal genome** | 18 percent | 18 percent |
+| **Maternal genome** | 20 percent | 20 percent |
+| **Maternal environment** | Not given | 32 percent |
+| **Unknown** | 30 percent | 20 percent |
+
+**Print point:** neither set adds up to 100 (TPD 68, TOP 90).
+
+
+#### 3. Pressure, Maternal and Socioeconomic Factors
+
+**Intracranial pressure** *(TPD Reference, p122; TOP Reference, p87)*
+
+| Age at onset | Effect |
+| :--- | :--- |
+| **Infancy** | Ventricular dilatation, increased **cranial circumference** |
+| **Longstanding** | Sutural margins interdigitate deeply, with a **spiky** appearance |
+| **After sutures close** | Excessive **resorption of the inner table** of the vault |
+
+It is seen when hydrocephaly occurs with pathologic sutural obliteration, as in **Crouzon and Apert** syndromes *(TOP p87)*.
+
+**Extracranial pressure:** the skull was molded with a cradle board in many cultures; in Maya mythology skull shape symbolized social class. Symmetrically deformed skulls have a significantly **short cranial base and maxilla** *(TOP p87)*.
+
+**Maternal** *(TPD p122; TOP p90)*: size of a full term infant correlates with the size of the mother. Fat develops at 7 months in utero and the uterine size becomes a constraint. The **placenta** grows by cell number till 35 weeks, then by cell size till 38 to 40 weeks, then deteriorates, so a postmature infant may be underweight for its length.
+
+**Socioeconomic:** children in favorable conditions are larger and differ in type and timing of growth. **Leachtig A et al.:** the lower the status, the shorter the children *(TPD p122)*.
+
+
+#### 4. Nutrition and Catch-up Growth
+
+* Lack of nutrition delays growth and affects size of parts, body proportions, body chemistry, and the quality and texture of some tissues *(TPD Reference, p122; TOP Reference, p88)*. It may delay the **adolescent spurt** *(TOP p88)*.
+* **Iodine deficiency** retards craniofacial growth *(TPD p122)*, in all dimensions *(TOP p88)*.
+* Unless the mother's nutrition is quite poor, the fetus feeds at her expense *(TPD p122)*.
+* **Soft diet** retarded craniofacial growth, and the height and depth of the distal mandible, in male mice studied from 3 to 20 weeks *(TOP p88)*.
+
+> **Catch-up growth:** "with return of good nutrition growth take place unusually fast until the genetically determined curve is neared once more. This is called catch-up growth." *(TPD p122)*
+
+It is seen in both sexes, but females are better buffered against malnutrition *(TOP p88)*.
+
+
+#### 5. Hormones and the Physiology of Growth
+
+**Table 13.1** *(TPD Reference, p122; TOP Reference, p88)*
+
+| Group | Role | Hormones | Effects (TPD) |
+| :--- | :--- | :--- | :--- |
+| **I** | Skeletal bone growth | Growth hormone, insulin, thyrotropic hormone | Protein production; excess or deficiency may cause dwarfism, cretinism, acromegaly or gigantism |
+| **II** | Ossification of long bones | Parathormone | Osteoclastic resorption; conversion of vitamin D; calcium absorption |
+| **III** | Pubertal growth spurt | Androgens, progesterone, estrogen | Secondary sexual characters, sex differentiation, bulkier muscles, female genital tract and breast, behavior, secretory phase of the cycle, breast alveoli |
+| **IV** | Miscellaneous | Prolactin | Synthesis of milk |
+
+**Physiology** *(TOP p76)*
+
+* **Growth hormone** acts **indirectly**: it releases **somatomedin** (printed "stomatomedin"), which grows cartilage. It also alters carbohydrate and lipid metabolism.
+* **Insulin** may raise somatomedin; **thyroxin** modulates it; **glucocorticoids** suppress it.
+* **Skeletal maturation:** mainly thyroxin and steroids. **Pubertal spurt:** steroids and growth hormone.
+* **Parathormone** resorbs bone when blood calcium falls; **calcitonin** enhances deposition.
+* **Prolactin** has growth hormone-like effects in females.
+
+**Experiments** *(TOP p88)*
+
+* Thyroxine 20 micrograms/kg daily for 28 days: viscerocranium shorter after 14 days, cranial base growth increased between 14 and 28 days.
+* **Anabolic steroids:** all craniofacial measures increase. Low dose: proportionate. High dose: maxillary excess and jaw discrepancy, about 20 percent more body weight, longer incisors, deeper antegonial notch.
+
+
+#### 6. Muscular Function and Growth Factors
+
+Muscles influence bone as a tissue affecting **vascular supply** and as a **force element** *(TPD Reference, p122; TOP Reference, p88)*.
+
+| Muscle function | Result |
+| :--- | :--- |
+| **Increased loading of the jaws** | More sutural growth and apposition; transverse growth of the maxilla; broader dental arches *(TPD p122)* |
+| **Strong masticatory muscles** | **Anterior growth rotation** of the mandible; well developed angular, coronoid and condylar processes *(TOP p88)* |
+| **Wrestlers** | Wide arches, low frequency of malocclusion *(TOP p88-89)* |
+| **Primitive living conditions, medieval skulls** | Few malocclusions; heavy attrition *(TOP p88-89)* |
+| **Myotonic dystrophy** | Vertical growth, distal occlusion, anterior open bite, lateral crossbite, crowding; low bite force *(TOP p89)* |
+
+**Growth factors:** peptides that transmit signals within and between cells and modulate tissue growth *(TPD p122)*. Discovered in the early 1960s. Act by mitogenic action, migration, differentiation and gene regulation. Used to regenerate support tissue after periodontal surgery; a single application of **bone morphogenic protein (BMP)** around extraction socket implants increased bone *(TOP p89)*.
+
+
+#### 7. Remaining Factors
+
+| Factor | Points |
+| :--- | :--- |
+| **Race** | Has a role by itself: teeth calcify and erupt about **1 year faster** in blacks than whites *(TPD Reference, p122-123)* |
+| **Illness** | Serious prolonged debilitating disease has a marked effect; minor illness little *(TPD p123; TOP Reference, p89)* |
+| **Climate** | No direct effect on rate; cold climates give more adipose tissue (TPD prints "old climates"), hot climates thinner people *(TPD p123; TOP p89)* |
+| **Season** | Faster in spring and summer, slower in winter *(TPD p123)* |
+| **Adult physique** | Tall women mature later *(TPD p123; TOP p89)* |
+| **Exercise** | Fitness, motor skill and muscle mass; **no effect on linear growth** *(TPD p123; TOP p89)* |
+| **Family size and birth order** | First borns: less weight at birth, less stature, higher IQ *(TPD p123; TOP p89)* |
+| **Secular trend** | 15-year-old boys 5 inches taller than 50 years back *(TPD p123)*; menarche steadily earlier *(TOP p89)* |
+| **Psychological disturbance** | Stress inhibits **growth hormone** *(TPD p123; TOP p89)* |
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** does exercise make a child taller? **No** *(TPD p123)*.
+* **Catch question:** how does growth hormone lengthen bone? Indirectly, through **somatomedin** *(TOP p76)*.
+* **Catch question:** which sex stands malnutrition better? **Females** *(TOP p88)*.
+* **Catch question:** how does stress stunt growth? By inhibiting **growth hormone** *(TPD p123)*.
+
+
+#### 9. Must-Draw Diagram: Factors and Hormone Groups
+
+Draw a growing child in the center, genetic and prenatal factors on one side, environmental factors on the other, and the four hormone groups below. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Strong versus Weak Masticatory Function (TPD p122; TOP p88-89)
+
+| Feature | Strong (wrestler) | Weak (myotonic dystrophy) |
+| --- | --- | --- |
+| Arches | Wide, well developed | Crowding, crossbite |
+| Growth direction | Anterior rotation | Vertical |
+| Malocclusion | Low frequency | High; open bite, distal occlusion |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Child in the center with genetic and environmental factors around, and the four hormone groups below.
+
+
+### High-Yield Viva Voce Pearls
+- What two groups of factors regulate growth? (Answer: Genetic and environmental [TPD p121].)
+- What share of birth size is due to the fetal genome? (Answer: 18 percent [TPD p121; TOP p87].)
+- What is catch-up growth? (Answer: Unusually fast growth on return of good nutrition until the genetic curve is neared [TPD p122].)
+- Which deficiency retards craniofacial growth? (Answer: Iodine [TPD p122].)
+- Name the Group I hormones. (Answer: Growth hormone, insulin, thyrotropic hormone [TPD p122].)
+- Which hormone is in Group II? (Answer: Parathormone [TPD p122].)
+- Which hormones cause the pubertal spurt? (Answer: Androgens, progesterone, estrogen [TPD p122].)
+- How do glucocorticoids act on growth? (Answer: They suppress somatomedin [TOP p76].)
+- How do muscles influence bone? (Answer: Through vascular supply and as a force element [TPD p122].)
+- What are growth factors? (Answer: Peptides that transmit signals within and between cells [TPD p122].)
+- In which season is growth fastest? (Answer: Spring and summer [TPD p123].)
+- What is typical of first borns? (Answer: Lower birth weight, less stature, higher IQ [TPD p123].)
+- Give an example of the secular trend. (Answer: 15-year-old boys 5 inches taller than 50 years back [TPD p123].)
+- What happens to the inner table under raised pressure after suture closure? (Answer: Excessive resorption [TPD p122].)
+
+
+---
+
+<a id='growth_ch13_pattern_scammon'></a>
+## Growth Pattern, Variability, Timing and Scammon's Curves
+**Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Three concepts: pattern, variability, timing (TPD Reference, p123).
+- Cephalocaudal gradient: an axis of increased growth from head toward feet (TPD p123).
+- Head: almost 50 percent of length in early fetal life, about 12 percent in the adult (TPD p123).
+- Scammon: general, neural, genital and lymphoid curves (TPD p124).
+- Neural: adult size by 6 to 7 years. Lymphoid: almost 200 percent in late childhood (TPD p124-125).
+- Legs grow to 5 times, head only 2 times birth size (TOP Reference, p73).
+
+> [!TIP]
+> **Clinical Pearl:** Large tonsils in a 10 year old may be normal: lymphoid tissue reaches almost 200 percent of adult size in late childhood and involutes by 18 years (TPD p125).
+
+> [!NOTE]
+> **Layman's Intuition — Building a School:**
+> Wiring goes in first (neural), the walls rise in two pushes (general), extra guards leave later (lymphoid), and the last wing opens at puberty (genital).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe Scammon's curves of growth and their significance.
+* **Short Notes (5 Marks each):** (a) Cephalocaudal gradient of growth; (b) Differential growth; (c) Pattern, variability and timing.
+* **Brief Answers (2 Marks each):** (1) Lymphoid curve; (2) Neural curve; (3) Split growth; (4) Height at 1 year.
+
+*The chapter's own questionnaire (TPD Reference, p136) asks for the cephalocaudal gradient and Scammon's curve.*
+
+
+#### 2. Pattern
+
+> **Pattern:** "Pattern reflects proportionality usually of a complex set of proportions. In other words, the physical arrangement of the body at any one time is a pattern of spatially proportioned parts." *(TPD Reference, p123)*
+
+| Part | Early fetus (about one-third of intrauterine life) | Birth | Adult |
+| :--- | :--- | :--- | :--- |
+| **Head** | Almost 50 percent of body length | Reduced ("decreased by 30 percent") | About 12 percent |
+| **Legs** | Rudimentary | One-third | One-half |
+
+> **Cephalocaudal gradient:** "This means there is an axis of increased growth extending from head towards feet. This is called Cephalocaudal gradient of growth" *(TPD p123)*
+
+Lower limbs grow more than upper limbs after birth *(TPD p123)*.
+
+**Conflict:** the adult head is 12 percent in TPD *(p123)* and 10 percent in TOP, with 22 percent at birth *(TOP Reference, p54, p73)*.
+
+
+#### 3. Variability and Timing
+
+**Variability** *(TPD Reference, p123)*: nobody is alike, so one must decide whether a person is at the **extreme of normal** or **outside** the normal range. It is expressed **quantitatively**.
+
+**Timing** *(TPD p123)*: the same event happens for different individuals at different times.
+
+* Some children grow rapidly and mature early, high on the charts; slow growers lag, but with catch-up growth may surpass them.
+* A girl with menarche at **10 to 11 years** matures faster than one at **13 to 15 years**.
+
+
+#### 4. Differential Growth
+
+> **Differential growth:** "Different organs grow at different rates at a different amount and at different times. This is called differential growth." *(TPD Reference, p123)*
+
+**TOP** calls it asynchronous or **split growth**: parts grow at their own rate and mature independently, but in a coordinated fashion *(TOP Reference, p73)*.
+
+| Part, birth to adult | Increase | Organ | Growth completes |
+| :--- | :--- | :--- | :--- |
+| **Head** | 2 times | **Eye** | 5 years |
+| **Trunk** | 3 times | **Brain** | 10 years |
+| **Arms** | 4 times | **Heart** | 20 years |
+| **Legs** | 5 times | **Head width** | 3 years |
+| | | **Head length** | 17 to 18 years |
+
+* One "grows taller before growing heavy".
+* Less developed parts (muscles, lungs, bones, genitals) grow more; more developed parts (eyes, brain) grow less.
+* Head growth: 95 percent complete at 10 years, 98 percent at 15 *(TOP p73)*.
+
+**Conflict:** neural tissue reaches adult size by 6 to 7 years in TPD *(p124)*; the brain completes at 10 years in TOP *(p73)*. For the legs, TOP gives 5 times on p73 and 4 times on p55.
+
+
+#### 5. Scammon's Curves
+
+*(TPD Reference, p124-125)*
+
+| Curve | Tissues | Shape and timing |
+| :--- | :--- | :--- |
+| **General** | Stature, weight, bones, muscles, other organ systems | **S shaped**: rapid to 2 to 3 years, slow to about 10, rapid again from the 10th year, ends at 18 to 20 |
+| **Neural** | Brain, nervous system, eyes, upper face, parts of the skull | Very rapid early; about **95 percent by 7 years**; adult size by 6 to 7 years |
+| **Genital** | Primary and secondary sex characters | Negligible until **puberty**, then rapid to adult level |
+| **Lymphoid** | Lymph glands, thymus, tonsils, appendix, intestinal lymphoid patches | Almost **200 percent** of adult size in late childhood; involutes to adult size by 18 years |
+
+**Why lymphoid tissue overshoots:** children are more prone to infection *(TPD p125)*.
+
+**TOP:** lymphatic tissue peaks at **10 to 12 years**, then declines; genital organs peak at puberty *(TOP Reference, p73)*.
+
+**Extra, not in the source:** the maxilla lies nearer the neural curve and the mandible nearer the general curve, so the mandible grows later and longer.
+
+
+#### 6. Increments in Height and Weight
+
+*(TOP Reference, p90)*
+
+| Age | Height increment | Height reached |
+| :--- | :--- | :--- |
+| **Birth** | | 20 inches |
+| **0-6 months** | 1 inch/month | 26 inches |
+| **6-12 months** | 1/2 inch/month | 32 inches |
+| **1-7 years** | 3 inches/year | 50 inches |
+| **8-15 years** | 1 inch/year | 62 inches |
+
+| Age | Weight increment | Weight reached |
+| :--- | :--- | :--- |
+| **Birth** | | 7 to 8 lb |
+| **0-4 months** | 2 lb/month | 15 to 16 lb |
+| **4-12 months** | 2 lb/month (as printed; 1 lb fits the totals) | 23-24 lb |
+| **1-2 years** | 1/2 lb/year (as printed; per month fits) | 29-30 lb |
+| **2-10 years** | 5 lb/year | 69-70 lb |
+
+**Print point:** 6 months at half an inch gives 29 inches, not 32.
+
+**Weight milestones** *(TOP p73)*: birth weight regained at 1 month, doubled at 4 months, 5 times at 5 years; 80 to 90 lb at puberty. Body weight is probably the best index of nutrition and growth.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which curve goes above 100 percent? **Lymphoid** *(TPD p125)*.
+* **Catch question:** which curve is S shaped? **General** *(TPD p124)*.
+* **Catch question:** which part grows most after birth? The **legs**, 5 times *(TOP p73)*.
+* **Catch question:** which curve does the upper face follow? **Neural** *(TPD p124)*.
+
+
+#### 8. Must-Draw Diagram: Scammon's Curves
+
+Draw age 0 to 20 years on the x axis and percent of adult size 0 to 200 on the y axis, then the four labelled curves. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Neural versus Lymphoid Curve (TPD p124-125; TOP p73)
+
+| Feature | Neural | Lymphoid |
+| --- | --- | --- |
+| Peak | Adult size by 6 to 7 years | Almost 200 percent, late childhood (10 to 12 years) |
+| After the peak | Very little growth | Involutes by 18 years |
+| Purpose | Early brain function: extra | Resistance to infection |
+
+
+##### General versus Genital Curve (TPD p124)
+
+| Feature | General | Genital |
+| --- | --- | --- |
+| Shape | S shaped | Flat, then steep |
+| Fast phases | First 2 to 3 years and from the 10th year | Puberty only |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Graph of percent of adult size against age with general, neural, genital and lymphoid curves.
+
+
+### High-Yield Viva Voce Pearls
+- Name the three concepts of growth. (Answer: Pattern, variability, timing [TPD p123].)
+- What is the cephalocaudal gradient? (Answer: An axis of increased growth from head towards feet [TPD p123].)
+- How much of body length is the adult head? (Answer: About 12 percent in TPD, 10 percent in TOP [TPD p123; TOP p73].)
+- What is differential growth? (Answer: Organs grow at different rates, amounts and times [TPD p123].)
+- Name Scammon's four curves. (Answer: General, neural, genital, lymphoid [TPD p124].)
+- Describe the general curve. (Answer: S shaped; rapid to 2 to 3 years, slow to 10, rapid again to 18 to 20 [TPD p124].)
+- When does neural tissue reach adult size? (Answer: 6 to 7 years [TPD p124].)
+- What peak does lymphoid tissue reach? (Answer: Almost 200 percent of adult size [TPD p125].)
+- Why does lymphoid tissue overshoot? (Answer: Children are more prone to infection [TPD p125].)
+- When does eye growth complete? (Answer: 5 years [TOP p73].)
+- How many times do the legs grow? (Answer: 5 times birth size [TOP p73].)
+- What is the average height at birth? (Answer: 20 inches [TOP p90].)
+- When is birth weight doubled? (Answer: 4 months [TOP p73].)
+
+
+---
+
+<a id='growth_ch13_spurts_trends'></a>
+## Growth Spurts and Tweed's Growth Trends
+**Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Growth spurt: a sudden increase in growth (TPD Reference, p125; TOP Reference, p73).
+- Four spurts: just before birth, one year after birth, mixed dentition, adolescent (TPD p125; TOP p74).
+- Mixed dentition: boys 8 to 11, girls 7 to 9. Adolescent: boys 14 to 16, girls 11 to 13 (TPD p125; TOP p74).
+- Growth modification during the spurt; surgery only after it ends (TPD p125; TOP p74).
+- Tweed's trends: A grow together, B maxilla exceeds, C mandible exceeds (TPD p126-127; TOP p74-75).
+- Normal ANB is 2 degrees (TPD p126).
+
+> [!TIP]
+> **Clinical Pearl:** Clinicians tend to treat girls too late and boys too soon (TPD p125). Judge physiologic age, not the birthday, before timing an appliance.
+
+> [!NOTE]
+> **Layman's Intuition — Catching the Tide:**
+> Launch the boat while the tide rises. After it turns, you need a crane.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** What are growth spurts? Explain the adolescent spurt and its clinical applications.
+* **Short Notes (5 Marks each):** (a) Tweed's growth trends; (b) Clinical applications of growth spurts; (c) ANB angle.
+* **Brief Answers (2 Marks each):** (1) Timing of growth spurts; (2) Type B trend; (3) Peak height velocity; (4) Fat spurt.
+
+*The chapter's own questionnaire (TPD Reference, p136) asks: "What are growth spurts. Explain adolescent spurts?"*
+
+
+#### 2. Definition, Cause and Timing
+
+> **Growth spurt:** "Growth does not take place uniformly at all times. There seem to be periods when a sudden acceleration of growth occurs. This sudden increase in growth is called as growth spurt." *(TPD Reference, p125)*
+
+**Cause:** prenatal and infantile spurts come from **cell division** (a "biological" process in TPD, "biophysical" in TOP); the pubertal spurt from altered **hormonal secretion** *(TPD p125; TOP Reference, p74)*.
+
+| Spurt *(TPD p125; TOP p74)* | Boys | Girls |
+| :--- | :--- | :--- |
+| **Just before birth** | Yes | Yes |
+| **One year after birth** | Yes | Yes |
+| **Mixed dentition** | 8 to 11 years | 7 to 9 years |
+| **Adolescent** | 14 to 16 years | 11 to 13 years |
+
+**Peaks on the graphs:** girls near 12 and boys near 14 in TOP's Fig. 2.15 (modified from Bjork 1975) *(TOP p74)*; about 11 and 13 in TPD's Fig. 13.3 *(TPD p125)*, a little before the ages in the list.
+
+
+#### 3. Adolescent Spurt: Phases and Stages
+
+**Three phases** *(TOP Reference, p74)*
+
+1. **Prepubescent, take off stage:** moderate increment in height velocity.
+2. **Pubescent phase:** very rapid growth.
+3. **Post pubescent phase:** decelerating velocity; linear growth stops with **fusion of the epiphyses**.
+
+**Table 13.2** *(TPD Reference, p126)*
+
+| Stage | Girls | Boys |
+| :--- | :--- | :--- |
+| **First** | About the beginning of the spurt; breast buds and early pubic hair. Peak velocity 1 year after stage 1 begins (printed "inhibition of stage 1") | "Fat spurt": weight gain with feminine-like fat, from estrogen production by Leydig cells |
+| **Second** | Secondary sexual characteristics begin to appear | 1 year after stage 1; height starts to increase; fat redistributes and decreases; sexual organs grow |
+| **Third** | 1 to 1.5 years after stage 2; **menstruation** begins; adult type of fat distribution | 1 to 12 months after stage 2; **peak velocity in height**; axillary and facial hair; sexual organs reach adult size; muscular spurt |
+| **Fourth** | | 15 to 24 months after stage 3; growth in height ends; hair on the full face; more muscular strength |
+
+
+#### 4. Clinical Applications
+
+*(TPD Reference, p125)*
+
+| Problem | When to treat |
+| :--- | :--- |
+| **Interceptive orthodontics** | The growth spurt is the best time |
+| **Arch expansion** | During growth spurts |
+| **Class II and III malocclusion** | During the growth spurt |
+| **Class III tendency with mandibular prognathism** | Before the prepubertal spurt |
+| **Accelerating jaw growth** | Before the adolescent spurt in girls |
+| **Surgical correction** | Only after the spurt is completed |
+
+* Treat **girls earlier**; their spurt is early.
+* The earlier the onset of puberty, the **smaller** the adult, which explains the size difference between men and women.
+* Spurts are also affected by environmental variations.
+* Functional and orthodontic appliances give a better response during spurts *(TOP Reference, p74)*.
+
+
+#### 5. Tweed's Growth Trends
+
+Tweed overlapped consecutive cephalograms and named the patterns **growth trends** *(TPD Reference, p126-127; TOP Reference, p74-75)*.
+
+| Type | Growth | ANB | Treatment and prognosis |
+| :--- | :--- | :--- | :--- |
+| **A** | Maxilla and mandible grow together | Unchanged | With class I and ANB not above 4.5 degrees: none. More than 25 percent of cases (TOP: 25 percent) |
+| **A subdivision** | Maxilla protruding | More than 4.5 degrees | Restrict the maxilla, let the mandible catch up; good prognosis; may need premolar extraction |
+| **B** | Both forward and downward, **maxilla more**; middle and lower face mainly vertical | Increases | **Poor**: point B will not catch up with point A |
+| **B subdivision** | | Large and growing | Unfavorable |
+| **C** | Both forward and downward, **mandible more** | Decreasing | Favorable; no treatment until the canine erupts |
+| **C subdivision** | Mandible more forward; lower incisors touch the lingual of the upper | | Lower incisors tip lingually, upper labially; good prognosis, retain lower incisors cuspid to cuspid *(TOP p75)* |
+
+
+#### 6. ANB Angle
+
+*(TPD Reference, p126)*
+
+* Angle between point A on the maxilla and point B on the mandible (TPD credits "Sterner"; the usual spelling is Steiner).
+* Difference between **SNA and SNB**; shows the size of the skeletal jaw discrepancy.
+* Normal: **2 degrees**.
+
+**Printed error to know:** TPD prints that less than 2 degrees indicates class II and more than 2 indicates class III. This is **reversed**. The same page treats a large ANB as maxillary protrusion. Extra, not in the source: a **large** ANB means **class II**, a small or negative one **class III**.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** who spurts first? **Girls**, 11 to 13 years *(TPD p125)*.
+* **Catch question:** menarche comes before or after peak height velocity? **After** *(TOP p85)*.
+* **Catch question:** which trend has the worst outlook? **Type B** *(TPD p126)*.
+* **Catch question:** what stops linear growth? Fusion of the **epiphyses** *(TOP p74)*.
+
+
+#### 8. Must-Draw Diagram: Growth Velocity Curve
+
+Draw growth rate against age for boys and girls, mark the prepubertal minimum and the pubertal peaks, and add three small ANB sketches for types A, B and C. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Adolescent Spurt in Girls and Boys (TPD p125-126; TOP p74, p85)
+
+| Feature | Girls | Boys |
+| --- | --- | --- |
+| Age | 11 to 13 years | 14 to 16 years |
+| First sign | Breast buds | Fat spurt |
+| Peak velocity | Relatively early event | Relatively late event |
+| Adult size | Smaller | Larger |
+
+
+##### Tweed Type B versus Type C (TPD p126-127)
+
+| Feature | Type B | Type C |
+| --- | --- | --- |
+| Grows more | Maxilla | Mandible |
+| ANB | Increases | Decreases |
+| Outlook | Poor | Favorable |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Growth velocity curve for boys and girls with the pubertal peaks, and Tweed types A, B and C.
+
+
+### High-Yield Viva Voce Pearls
+- Define growth spurt. (Answer: Sudden increase in growth [TPD p125].)
+- Name the four growth spurts. (Answer: Just before birth, one year after birth, mixed dentition, adolescent [TPD p125].)
+- When is the adolescent spurt in girls? (Answer: 11 to 13 years [TPD p125].)
+- When is the adolescent spurt in boys? (Answer: 14 to 16 years [TPD p125].)
+- When is the mixed dentition spurt? (Answer: Boys 8 to 11, girls 7 to 9 years [TPD p125].)
+- What causes the pubertal spurt? (Answer: Altered hormonal secretion [TPD p125].)
+- When should jaw surgery be done? (Answer: After the growth spurt is completed [TPD p125].)
+- When is class III with a prognathic mandible treated? (Answer: Before the prepubertal spurt [TPD p125].)
+- What is the first sign of puberty in boys here? (Answer: Fat spurt [TPD p126].)
+- What is Tweed's type A trend? (Answer: Maxilla and mandible grow together, ANB unchanged [TPD p126].)
+- Which trend has a poor prognosis? (Answer: Type B [TPD p126].)
+- What is the type C trend? (Answer: Mandible grows forward faster, ANB decreases [TPD p127].)
+- What is the normal ANB? (Answer: 2 degrees [TPD p126].)
+- Name the phases of the adolescent spurt. (Answer: Prepubescent take off, pubescent, post pubescent [TOP p74].)
+
+
+---
+
+<a id='growth_ch13_methods'></a>
+## Methods of Studying Growth
+**Category:** Growth and Development | **Standard:** Short Notes Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Biometric designs: longitudinal, cross-sectional, semi longitudinal (TOP Reference, p82).
+- Longitudinal shows individual pattern but is slow, costly and has dropouts (TOP p82).
+- Cross-sectional masks individual variation, such as the age of the pubertal spurt (TOP p82).
+- Metal implants separate change in position from surface remodelling (TOP p82-83).
+- Vital staining: Belchier, 1736, alizarin from the madder plant (TOP p83).
+- 99mTc detects areas of rapid bone growth (TOP p84).
+
+> [!TIP]
+> **Clinical Pearl:** A plain cephalogram shows growth in two dimensions and cannot tell true movement from surface remodelling (TOP p82-83). Compare serial films on a stable reference, and read them with that limit in mind.
+
+> [!NOTE]
+> **Layman's Intuition — Film or Photograph:**
+> Following one child is a film. Photographing many children once is an album: quick, but nobody is seen to grow.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the methods of studying craniofacial growth.
+* **Short Notes (5 Marks each):** (a) Longitudinal and cross-sectional studies; (b) Vital staining; (c) Implant method; (d) Radioisotopes.
+* **Brief Answers (2 Marks each):** (1) Biometrics; (2) Craniometry; (3) Alizarin; (4) Natural markers.
+
+
+#### 2. Biometrics and Study Design
+
+**Biometrics:** the science of statistical biology, that is, the collection and statistical analysis of data regarding a living organism *(TOP Reference, p82)*.
+
+| Design | Method | Advantage | Drawback |
+| :--- | :--- | :--- | :--- |
+| **Longitudinal** | Serial measurements of the same individual or population over a long time | Individual pattern; variation within a group; comparison with norms | Expensive, slow, high dropout |
+| **Cross-sectional** | Groups of different ages examined once | Quick: extra | Needs large populations; masks individual variation, e.g. the age of the spurt |
+| **Semi longitudinal** | Age groups followed only for the period separating one group from the next | Reduces both sets of drawbacks | Needs suitable selection criteria |
+
+Race and sex must be considered when studying facial dimensions *(TOP p82)*.
+
+
+#### 3. Measuring the Living and the Dry Skull
+
+| Method | What it is | Limit |
+| :--- | :--- | :--- |
+| **Craniometry** | Metric study of cranial dimensions in **dry skulls** | Less suitable for growth in children |
+| **Somatometry** | Metric evaluation of facial dimensions, with soft tissue | Lacks reliable recording; little used |
+| **Anthropometry** | Dry skull landmarks measured in the living over soft tissue points; **Farkas (1987)** gave new facial proportion data | |
+
+*(TOP Reference, p82 and p84)*
+
+
+#### 4. Radiographic Methods
+
+*(TOP Reference, p82-83)*
+
+* **X-ray cephalometry:** allows longitudinal studies and gives most of what is known. It is **two-dimensional** and cannot separate change in position from **remodelling** of the surface.
+* **Metal indicators (implants):** metal markers in bone act as reference points, so changes in the contour can be studied.
+* **Superimposition:** serial films are laid on an anatomical reference structure to study positional change.
+* **Stereo pair images** (printed "Steriopairs"): positional change in **three dimensions** by computer.
+* **Electromyography:** action potentials of the masticatory muscles, correlated with form and with treatment.
+
+
+#### 5. Experimental Methods and Markers
+
+| Method | Principle | Shows |
+| :--- | :--- | :--- |
+| **Animal experiments** | Malformations and defects studied histologically and biochemically, with bone labelling | Events at the cellular level *(TOP Reference, p83)* |
+| **Vital staining** | **Belchier (1736)**: bones of animals that ate the **madder plant** were red from **alizarin**; stained and unstained bands alternate | Sites, direction, amount, timing and relative duration of growth. Procion and tetracycline are also used *(TOP p83)* |
+| **Radioisotopes** | Injected isotopes settle in growing bone; Geiger counter or autoradiography. **99mTc** detects rapid growth in humans | Areas of active growth *(TOP p84)* |
+| **Natural markers** | Trabeculae, nutrient canals, **lines of arrested growth** | Deposition, resorption, remodelling *(TOP p84)* |
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which study design hides the pubertal spurt? **Cross-sectional** *(TOP p82)*.
+* **Catch question:** who began vital staining? **Belchier**, 1736 *(TOP p83)*.
+* **Catch question:** why use implants? To separate **displacement from remodelling** *(TOP p82-83)*.
+* **Catch question:** which antibiotic labels bone? **Tetracycline** *(TOP p83)*.
+
+
+#### 7. Must-Draw Diagram: Study Designs and Vital Staining
+
+Draw three time charts for longitudinal, cross-sectional and semi longitudinal designs, and a bone section with alternate red and unstained bands. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Longitudinal versus Cross-sectional Study (TOP p82)
+
+| Feature | Longitudinal | Cross-sectional |
+| --- | --- | --- |
+| Subjects | Same, measured serially | Different ages, measured once |
+| Individual pattern | Shown | Masked |
+| Problem | Cost, time, dropout | Needs a large population |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Time charts for the three study designs, and a bone section with alizarin bands.
+
+
+### High-Yield Viva Voce Pearls
+- What is biometrics? (Answer: The science of statistical biology [TOP p82].)
+- What is a longitudinal study? (Answer: Serial measurements of the same subjects over a long time [TOP p82].)
+- Give two drawbacks of longitudinal studies. (Answer: Expensive and time consuming; high dropout [TOP p82].)
+- What is a cross-sectional study? (Answer: Groups of varying ages examined only once [TOP p82].)
+- What is a semi longitudinal study? (Answer: Age groups followed only for the period between one group and the next [TOP p82].)
+- What is craniometry? (Answer: Metric study of dry skulls [TOP p82].)
+- What is the main limit of cephalometry? (Answer: Two-dimensional; cannot separate movement from remodelling [TOP p82-83].)
+- What is the use of metal implants? (Answer: Reference points to study contour change [TOP p83].)
+- Who described vital staining? (Answer: Belchier, 1736 [TOP p83].)
+- What is the dye in madder? (Answer: Alizarin [TOP p83].)
+- What does vital staining show? (Answer: Growth sites, direction, amount and timing [TOP p83].)
+- Which isotope detects rapid bone growth? (Answer: 99mTc [TOP p84].)
+- Name natural markers of bone. (Answer: Trabeculae, nutrient canals, lines of arrested growth [TOP p84].)
+
+
+---
+
+<a id='growth_ch13_assessment_ages'></a>
+## Growth Assessment: Chronologic, Somatotypic, Height, Sexual and Facial Age
+**Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Assessment finds abnormal growth, guides orthodontic planning and tests treatment (TOP Reference, p84).
+- Chronologic age is easiest but neither accurate nor a good predictor (TPD Reference, p127; TOP p84).
+- Sheldon: endomorph, mesomorph, ectomorph (TPD p127).
+- Ectomorph matures late, endomorph early (TPD p127).
+- Sexual age has five stages (TPD p128-129).
+- Facial age is the ultimate goal of growth assessment (TPD p128; TOP p85).
+- Skeletal age correlates best with developmental age (TPD p128).
+
+> [!TIP]
+> **Clinical Pearl:** One height reading tells little. Plot the child's own longitudinal curve (TPD p128); after 2 years a child tends to keep the same percentile until puberty (TOP p84).
+
+> [!NOTE]
+> **Layman's Intuition — Odometer, Not Model Year:**
+> Two cars of the same year may have run very different distances. The birthday is the year; the bones are the odometer.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** What are the different growth assessment parameters?
+* **Short Notes (5 Marks each):** (a) Somatotypes; (b) Sexual age; (c) Facial age; (d) Height and weight age.
+* **Brief Answers (2 Marks each):** (1) Ectomorph; (2) Chronologic age; (3) Krogman's ages; (4) Basal metabolic rate and growth.
+
+*TOP's self-assessment (TOP Reference, p90) asks the first of these.*
+
+
+#### 2. Why Assess, and the Types of Age
+
+**Reasons** *(TOP Reference, p84)*
+
+1. Identify grossly abnormal or pathological growth.
+2. Recognize any significant deviation from normal.
+3. Plan orthodontic or orthopedic treatment.
+4. Determine the efficacy of treatment.
+
+**Types of age, Krogman WM** *(TPD Reference, p128)*: chronologic; **biologic** (morphologic, skeletal, dental, circumpubertal); behavioral; mental; self concept.
+
+TOP says Krogman defines **five** ages used by teams assessing short stature, endocrine and metabolic disorders, syndromes and forensics, then lists eight parameters *(TOP p84-87)*.
+
+
+#### 3. Chronologic Age
+
+* Figured from the **date of birth**; the most obvious and easily determined parameter *(TPD Reference, p127; TOP Reference, p84)*.
+* Children of the same age differ in timing of maturation, disease and environment *(TPD p127)*.
+* **Not** an accurate indicator of development, nor a good predictor of growth *(TPD p127; TOP p84)*.
+
+
+#### 4. Somatotypic Age
+
+**Sheldon** defined somatotype by **17 anthropometric measurements**; it is not related to nutritional status *(TPD Reference, p127)*.
+
+| Type | Build | Maturation |
+| :--- | :--- | :--- |
+| **Endomorph** | Stocky, abundant subcutaneous fat, highly developed digestive viscera | **Early** |
+| **Mesomorph** | Upright, sturdy, athletic; muscle, bone and connective tissue predominate | Middle: extra |
+| **Ectomorph** | Tall, thin, fragile; long slender limbs; minimal fat and muscle | **Late**; spurt about 1 year after mesomorphs *(TOP Reference, p84)* |
+
+It gives a gestalt of development but is not an accurate predictor *(TPD p127; TOP p84)*.
+
+
+#### 5. Height and Weight Age
+
+* The child's height is compared with the **standard growth curve** for the same chronologic age *(TPD Reference, p127)*.
+* Up to puberty all children follow nearly the same curves; the spurt then changes them greatly *(TPD p128)*.
+* A **single** measurement is limited, as height is genetic and environmental; a **longitudinal** curve is of more value *(TPD p128)*.
+* **Weight** correlates with height, but alone is a poor indicator *(TPD p128; TOP Reference, p85)*.
+* The earlier the spurt, the shorter it is, so **late maturers are taller** *(TPD p128)*.
+
+
+#### 6. Sexual Age
+
+Five stages, from **Reynolds, Wines and Tanner** *(Table 13.3, TPD Reference, p128-129)*
+
+| Stage | Pubic hair, both sexes | Breast, girls | Genitalia, boys |
+| :--- | :--- | :--- | :--- |
+| **1** | None | Elevation of papilla only | Childhood size and proportion |
+| **2** | Sparse, straight | Breast bud enlarges; areola widens | Testes and scrotum enlarge; skin texture changes |
+| **3** | Dark, coarse, curled | Further enlargement; areola contour not separate | Penis lengthens; testes and scrotum continue |
+| **4** | Adult type, smaller area | Areola forms a secondary mound | Breadth and glans develop; testes enlarge |
+| **5** | Adult quantity, spreads to medial thigh | Papilla projects further | Adult size and shape |
+
+**TOP** *(TOP Reference, p85)*: menarche **follows** maximal height velocity. Peak height velocity is a relatively **early** event in females and a relatively **late** one in males. Age at menarche and skeletal age at 13 years correlate at **0.85**.
+
+
+#### 7. Facial Age
+
+* The **ultimate goal** of growth assessment: find where the child is on their **own facial growth curve** and use it to predict growth *(TPD Reference, p128; TOP Reference, p85)*.
+* **Methods:** anthropometric measurement, facial growth velocity curve, cephalometric radiographs *(TPD p128)*.
+* **Other measurements** *(TOP p85)*: head circumference; inner canthal, interpupillary and outer canthal distances; ear length; philtrum length; width of the commissures.
+
+**How the face enlarges** *(TOP p85-86)*
+
+1. General growth and larger dental arches.
+2. Larger muscles of mastication and expression.
+3. Alveolar processes with eruption of both dentitions.
+4. Maxilla and maxillary sinus.
+5. Mandible.
+6. Nasal area and paranasal sinuses.
+7. Orbits.
+8. Ethmoid and sphenoid bones.
+
+
+#### 8. Skeletal, Dental and Metabolic Measures
+
+* **Skeletal age** correlates with developmental age more than any other parameter *(TPD Reference, p128)*: see the Skeletal Age topic.
+* **Dental age:** see the Dental Age topic.
+* **Basal metabolic rate:** directly related to growth; ideal curves of height gain and basal heat production can be constructed from fetal life to adulthood *(TOP Reference, p87)*.
+
+
+#### 9. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** easiest age to find, and is it reliable? **Chronologic**; no *(TPD p127)*.
+* **Catch question:** which build matures late? **Ectomorph** *(TPD p127)*.
+* **Catch question:** which parameter correlates best with developmental age? **Skeletal age** *(TPD p128)*.
+* **Catch question:** is somatotype a matter of nutrition? **No** *(TPD p127)*.
+
+
+#### 10. Must-Draw Diagram: Somatotypes
+
+Draw three body outlines, endomorph, mesomorph and ectomorph, with build and time of maturation, above a list of Krogman's ages. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Endomorph, Mesomorph and Ectomorph (TPD p127; TOP p84)
+
+| Feature | Endomorph | Mesomorph | Ectomorph |
+| --- | --- | --- | --- |
+| Build | Stocky | Athletic | Tall and thin |
+| Dominant tissue | Fat, digestive viscera | Muscle, bone, connective tissue | Minimal fat and muscle |
+| Maturation | Early | Between | Late |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three somatotype outlines with time of maturation, and the list of Krogman's ages.
+
+
+### High-Yield Viva Voce Pearls
+- Why is growth assessed? (Answer: To find abnormal growth or deviation, plan treatment and judge its efficacy [TOP p84].)
+- What is chronologic age? (Answer: Age figured from the date of birth [TPD p127].)
+- Who described somatotypes? (Answer: Sheldon [TPD p127].)
+- How many measurements define a somatotype? (Answer: 17 [TPD p127].)
+- Describe an ectomorph. (Answer: Tall, thin, fragile, minimal fat and muscle [TPD p127].)
+- Which somatotype matures early? (Answer: Endomorph [TPD p127].)
+- Why is a single height reading limited? (Answer: Height is related to genetic and environmental factors [TPD p128].)
+- How many stages has sexual age? (Answer: Five [TPD p128].)
+- What is stage 1 of sexual age? (Answer: Childhood state, no pubic hair [TPD p129].)
+- Does menarche precede peak height velocity? (Answer: No, it follows it [TOP p85].)
+- What is the ultimate goal of growth assessment? (Answer: Facial age [TPD p128; TOP p85].)
+- Name Krogman's biologic ages. (Answer: Morphologic, skeletal, dental, circumpubertal [TPD p128].)
+- Who is taller, an early or a late maturer? (Answer: Late [TPD p128].)
+
+
+---
+
+<a id='growth_ch13_skeletal_age'></a>
+## Skeletal Age and Hand-Wrist Radiographs
+**Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Hand-wrist assessment is the most reliable method of age assessment (TPD Reference, p136).
+- Standard view: PA radiograph of the left hand and wrist (TOP Reference, p86).
+- Eight carpals: scaphoid, lunate, triquetral, pisiform; trapezium, trapezoid, capitate, hamate (TPD p129).
+- Methods: Greulich and Pyle; Tanner and Whitehouse; Taranger; Bjork and Helm; Grave and Brown (TPD p130).
+- Ulnar sesamoid (stage 4) marks the beginning of the pubertal spurt (TPD p131).
+- Capping of the middle phalanx of the 3rd finger (stage 5) marks the peak (TPD p131).
+- Fusion of the radius (stage 9) marks the end of skeletal growth (TPD p131).
+
+> [!TIP]
+> **Clinical Pearl:** Look for the ulnar sesamoid of the thumb before planning growth modification: its mineralization marks the beginning of the pubertal spurt (TPD p131).
+
+> [!NOTE]
+> **Layman's Intuition — Traffic Lights at the Wrist:**
+> The sesamoid is green: the spurt starts. Capping is full speed. Fusion is red.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the assessment of skeletal age with hand-wrist radiographs.
+* **Short Notes (5 Marks each):** (a) Anatomy of the hand-wrist region; (b) Indications of hand-wrist radiographs; (c) Stages of skeletal development; (d) Tanner and Whitehouse method.
+* **Brief Answers (2 Marks each):** (1) Ulnar sesamoid; (2) RUS score; (3) Greulich and Pyle atlas; (4) Why the left hand.
+
+*The chapter's own questionnaire (TPD Reference, p136) asks for a note on hand-wrist radiographs.*
+
+
+#### 2. Principle and Advantages
+
+* Each endochondral bone starts from a **primary center of ossification**, which changes in shape, size and contour till fusion *(TPD Reference, p128)*.
+* Any skeletal growth center can be used; hand and wrist are the most common for pubertal maturation *(TPD p128)*.
+* **Advantages:** readily recognizable stages; regular sequence from birth to adulthood; characteristic progression of the epiphyseal centers *(TPD p128-129)*; easy to radiograph with **minimal exposure** *(TOP Reference, p86)*.
+* **Which hand:** PA view of the **left** hand and wrist. **Dreizen et al (1957):** a 3 month difference between the hands in 13 percent, more than 6 months in only 1.5 percent *(TOP p86)*. TPD prints "APA view" *(TPD p129)*.
+
+
+#### 3. Indications
+
+*(TPD Reference, p129)*
+
+1. Major difference between chronological and dental age.
+2. Skeletal maturity before treating skeletal malocclusion.
+3. Growth affected by neoplastic or infectious conditions.
+4. Predicting future maturation rate and status.
+5. Predicting the pubertal growth spurt.
+6. Studying heredity, environment and nutrition.
+7. Growth status before **orthognathic surgery**.
+
+
+#### 4. Anatomy of the Hand-Wrist Region
+
+*(TPD Reference, p129)*
+
+| Group | Bones | Why it matters |
+| :--- | :--- | :--- |
+| **Forearm** | Distal ends of radius and ulna, with styloid processes | Radius fusion ends skeletal growth |
+| **Carpals, proximal row** | Scaphoid, lunate, triquetral, **pisiform** | Pisiform ossifies in stage 3 |
+| **Carpals, distal row** | Trapezium, trapezoid, capitate, **hamate** | Hamular process of hamate: stages 3 and 4 |
+| **Metacarpals** | Five; one primary and one secondary center each | |
+| **Phalanges** | Three per finger, two in the thumb | Epiphysis to diaphysis width, capping, fusion |
+| **Sesamoid** | Small nodular bone in the tendon region of the thumb | Beginning of the spurt |
+
+
+#### 5. Methods
+
+| Method | Approach |
+| :--- | :--- |
+| **Greulich and Pyle** | Atlas of standards for each sex and age. Start with the same sex and nearest age, choose the closest standard, give each center a skeletal age, then find the overall age *(TPD Reference, p130)* |
+| **Tanner and Whitehouse** (1975) | Scores the maturity of individual bones: RUS, carpal and TW2 *(TPD p130; TOP Reference, p86-87)* |
+| **Taranger et al** | Mean appearance time (**MAT**) of bone stages *(TPD p130)* |
+| **Bjork and Helm** | Seven maturational stages related to the pubertal spurt *(TPD p130)* |
+| **Grave and Brown** | More ossification centers; **nine stages** *(TPD p130)* |
+| **Schopf** (1978) | Gave ages to the nine stages *(TPD p130)* |
+
+**Tanner and Whitehouse in detail** *(TOP p86-87)*
+
+* **RUS:** radius, ulna, metacarpals and phalanges of digits **1, 3 and 5**.
+* **Carpal:** carpal bones only; 97 percent of the score is reached by "13 years in females age 11 in males" as printed. Extra, not in the source: girls mature earlier, so the ages are probably reversed.
+* **TW2:** all bones, on a scale of 8 (**A to H**), except the radius with 9 (**A to I**); the numbers are totalled.
+
+**Order of reading, atlas method** *(TOP p86)*: distal radius, ulna, carpals, metacarpals, phalanges, then an average.
+
+
+#### 6. Nine Stages of Skeletal Development
+
+*(Table 13.4, TPD Reference, p131)*
+
+| Stage | Sign | Males (years) | Females (years) | Meaning |
+| :--- | :--- | :--- | :--- | :--- |
+| **1** | Epiphysis = diaphysis, proximal phalanx of **index** finger | 10.6 | 8.1 | 3 years before the peak |
+| **2** | Epiphysis = diaphysis, middle phalanx of **middle** finger | 12.0 | 8.1 | |
+| **3** | Hamular process of hamate; pisiform | 12.6 | 9.6 | |
+| **4** | **Ulnar sesamoid**; more hamular ossification | 13.0 | 10.6 | **Beginning** of the spurt |
+| **5** | Epiphysis **caps** diaphysis: middle phalanx of 3rd finger, proximal phalanx of thumb, radius | 14.0 | 11.0 | **Peak** |
+| **6** | Union, **distal** phalanx of middle finger | 15.0 | 13.0 | **End** of the spurt |
+| **7** | Union, **proximal** phalanx of middle finger | 15.9 | 13.3 | |
+| **8** | Union, **middle** phalanx of middle finger | 16.9 | 13.9 | |
+| **9** | Union of the **radius** | 18.5 | 16.0 | **End of skeletal growth** |
+
+**Print point:** stages 1 and 2 have the same female age, 8.1 years, so one is probably a misprint.
+
+**Order to remember:** equal, ossify, sesamoid, cap, then fuse: distal, proximal, middle, radius.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which stage is the best time for growth modification? Around stage 4 to 5, the **beginning to peak** of the spurt *(TPD p125, p131)*.
+* **Catch question:** which phalanx of the middle finger fuses first? The **distal** *(TPD p131)*.
+* **Catch question:** which carpal is a sesamoid like bone? The **pisiform**: extra, not in the source.
+* **Catch question:** how many bones in the thumb? **Two** phalanges *(TPD p129)*.
+
+
+#### 8. Must-Draw Diagram: Hand-Wrist Landmarks
+
+Draw the hand and wrist with radius, ulna, eight carpals, metacarpals, phalanges and the ulnar sesamoid; beside it draw a phalanx as equal, capped and fused. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Greulich and Pyle versus Tanner and Whitehouse (TPD p130; TOP p86-87)
+
+| Feature | Greulich and Pyle | Tanner and Whitehouse |
+| --- | --- | --- |
+| Approach | Atlas comparison | Bone by bone score |
+| Result | Average skeletal age | Total maturity score |
+| Variants | Standards for each sex | RUS, carpal, TW2 |
+
+
+##### Beginning, Peak and End of the Pubertal Spurt (TPD p131)
+
+| Feature | Beginning | Peak | End |
+| --- | --- | --- | --- |
+| Stage | 4 | 5 | 6 |
+| Sign | Ulnar sesamoid | Capping, middle phalanx of 3rd finger | Union, distal phalanx of middle finger |
+| Boys / girls (years) | 13.0 / 10.6 | 14.0 / 11.0 | 15.0 / 13.0 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Labelled hand and wrist with the ulnar sesamoid, and a phalanx shown equal, capped and fused.
+
+
+### High-Yield Viva Voce Pearls
+- What is the most reliable method of age assessment? (Answer: Skeletal age by hand-wrist radiograph [TPD p136].)
+- Which hand is radiographed? (Answer: The left, PA view [TOP p86].)
+- Name the proximal row of carpals. (Answer: Scaphoid, lunate, triquetral, pisiform [TPD p129].)
+- Name the distal row of carpals. (Answer: Trapezium, trapezoid, capitate, hamate [TPD p129].)
+- Where is the sesamoid bone? (Answer: In the tendon region of the thumb [TPD p129].)
+- What does the ulnar sesamoid indicate? (Answer: Beginning of the pubertal growth spurt [TPD p131].)
+- Which sign marks the peak of the spurt? (Answer: Epiphysis caps diaphysis in the middle phalanx of the 3rd finger [TPD p131].)
+- Which sign marks the end of the spurt? (Answer: Union in the distal phalanx of the middle finger [TPD p131].)
+- What does fusion of the radius signify? (Answer: End of skeletal growth [TPD p131].)
+- What did Greulich and Pyle publish? (Answer: An atlas of standard hand-wrist radiographs [TPD p130].)
+- What is RUS? (Answer: Radius, ulna, short bone score [TPD p130].)
+- How many stages did Grave and Brown use? (Answer: Nine [TPD p130].)
+- How many stages did Bjork and Helm correlate? (Answer: Seven [TPD p130].)
+- Give two indications of hand-wrist radiographs. (Answer: To predict the pubertal spurt; growth status before orthognathic surgery [TPD p129].)
+
+
+---
+
+<a id='growth_ch13_dental_age'></a>
+## Dental Age: Nolla, Gron and Moorrees, and Demirjian Methods
+**Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Eruption is the simplest but least accurate guide to dental age (TPD Reference, p130; TOP Reference, p85).
+- Atlas approach: Massler, Moorrees, Anderson. Scoring: Demirjian, Nolla, Johnson (TPD p130).
+- Gleiser and Hunt (1955): calcification is more meaningful than emergence (TOP p85).
+- Nolla: 0 absence of crypt, 6 crown completed, 10 apical end completed (TPD p132).
+- Demirjian: eight stages A to H and a maturity score on a 0 to 100 scale (TPD p130, p133; TOP p85).
+- Demirjian used letters so that stages do not look equidistant (TOP p85).
+
+> [!TIP]
+> **Clinical Pearl:** Do not age a child by counting erupted teeth. Emergence is a fleeting event moved by local factors; calcification is continuous and stays on the radiograph (TOP p85).
+
+> [!NOTE]
+> **Layman's Intuition — Reading a Building Site:**
+> Judge progress by how much is built on the plan, not by the day the roof first shows over the fence.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define dental age and explain the methods to evaluate it.
+* **Short Notes (5 Marks each):** (a) Nolla's classification; (b) Demirjian method; (c) Gron and Moorrees method.
+* **Brief Answers (2 Marks each):** (1) Nolla stage 6; (2) Drawbacks of eruption charts; (3) Demirjian stage D; (4) Atlas approach.
+
+*The chapter's own questionnaire (TPD Reference, p136) asks for dental age and Nolla's classification; TOP's self-assessment (TOP Reference, p90) asks: "What is dental age? How will you assess it?"*
+
+
+#### 2. Definition and Eruption Method
+
+> **Dental age:** "Dental age is estimated according to the last tooth erupted in oral cavity in normal sequence." *(TPD Reference, p130)*
+
+* **Simplest, least accurate:** teeth present in the mouth are compared with eruption charts *(TPD p130; TOP Reference, p85)*.
+* **Drawbacks:** wide variation in eruption time; local and environmental influence; none or several teeth may erupt in the same interval *(TPD p130)*.
+* Dental age is not well correlated with developmental status, but a few methods are fairly accurate, showing the close relation of dental and chronologic age *(TPD p130)*.
+* **Gleiser and Hunt (1955)** (printed "Gieiser"): first to advocate **calcification** as a more meaningful sign of somatic maturation than clinical emergence *(TOP p85)*.
+
+
+#### 3. Two Approaches
+
+*(TPD Reference, p130)*
+
+| Approach | How | Examples |
+| :--- | :--- | :--- |
+| **Atlas** | Compare distinct stages of mineralization on radiographs | Massler, Moorrees, Anderson |
+| **Scoring** | Divide development into stages, each with a score | Demirjian, Nolla, Johnson (printed "Jhonson") |
+
+
+#### 4. Gron and Moorrees Method
+
+*(TPD Reference, p130 and p132)*
+
+* Called the most commonly used method to date.
+* Scores **ten permanent teeth** by crown and root formation on standard dental films: maxillary and mandibular incisors, mandibular canine, premolars and molars.
+* The chart has a horizontal segment per tooth and an age scale; mark the stage of each tooth, then a **vertical line** through the marks gives the **mean dental age**.
+* **Anderson** later added the 3rd molar.
+
+**Coding symbols** *(Fig. 13.10, TPD p132)*
+
+| Crown | Root | Apex |
+| :--- | :--- | :--- |
+| Ci: initial cusp formation | Ri: initial root formation | A 1/2: apex half closed |
+| Cco: cusp coalescence | Cli: initial cleft formation (multirooted) | Ac: apex completely closed |
+| Coc: cusp outline complete | R 1/4, R 1/2, R 3/4 | |
+| Cr 1/2, Cr 3/4 | Rc: root length complete | |
+| Crc: crown complete | | |
+
+
+#### 5. Nolla's Stages (1960)
+
+*(Fig. 13.11, TPD Reference, p132)*
+
+| Stage | Radiographic status | Stage | Radiographic status |
+| :--- | :--- | :--- | :--- |
+| **0** | Absence of crypt | **6** | **Crown completed** |
+| **1** | Presence of crypt | **7** | One-third of root completed |
+| **2** | Initial calcification | **8** | Two-thirds of root completed |
+| **3** | One-third of crown completed | **9** | Root almost completed, open apex |
+| **4** | Two-thirds of crown completed | **10** | **Apical end of root completed** |
+| **5** | Crown almost completed | | |
+
+**Difference:** TOP dates Nolla 1952 and prints stage 1 as absence of crypt *(TOP Reference, p96)*; TPD cites the 1960 paper and has stage 0 for absence. See the tooth evolution topic (Chapter 15) for TOP's version.
+
+
+#### 6. Demirjian Method
+
+* Devised by **Demirjian and Goldstein** *(TPD Reference, p130)*; described with **panoramic** radiographs and dated 1973 *(TOP Reference, p85)*.
+* Eight stages **A to H**, and **0** for no calcification. Letters avoid the false impression that stages are equidistant *(TOP p85)*.
+* Each stage becomes a **score**; the scores are added to a **total maturity score** (0 to 100), then converted to dental age by table *(TPD p133; TOP p85)*.
+
+| Stage | Description *(Table 13.5, TPD p133)* |
+| :--- | :--- |
+| **O** | No sign of calcification |
+| **A** | Beginning of calcification at the superior level of the crypt |
+| **B** | Fusion of calcification points in the cuspal area to form the occlusal surface |
+| **C** | Enamel complete, converging to the cervical region; dentin deposit begins; pulp chamber outline curved at the occlusal border |
+| **D** | **Crown complete to the CEJ**; pulp chamber curved (uniradicular) or trapezoidal (molars); pulp horns project; root begins as a spicule |
+| **E** | Uniradicular: straight pulp chamber wall broken by pulp horns. Molars: bifurcation begins. **Root shorter than crown** |
+| **F** | Uniradicular: pulp chamber walls form a triangle, apex funnel shaped. Molars: more developed bifurcation. **Root equal to or longer than crown** |
+| **G** | Root canal walls **parallel**; apex still open in molars |
+| **H** | Apical end of the distal root **closed** in molars; periodontal membrane of uniform width around root and apex |
+
+
+#### 7. Demirjian Maturity Scores
+
+Read down to the year and across to the tenth of a year.
+
+**Boys** *(Table 13.6A, TPD Reference, p134)*
+
+| Year | .0 | .1 | .2 | .3 | .4 | .5 | .6 | .7 | .8 | .9 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **3** | 12.4 | 12.9 | 13.5 | 14 | 14.5 | 15 | 15.6 | 16.2 | 17 | 17.6 |
+| **4** | 18.2 | 18.9 | 19.7 | 20.4 | 21 | 21.7 | 22.4 | 23.1 | 23.8 | 24.6 |
+| **5** | 25.4 | 26.2 | 27 | 27.8 | 28.6 | 29.5 | 30.3 | 31.1 | 31.8 | 32.6 |
+| **6** | 33.6 | 34.7 | 35.8 | 36.9 | 39 | 39.2 | 40.6 | 42 | 43.6 | 45 |
+| **7** | 46 | 48.3 | 50 | 52 | 54.3 | 56.8 | 59.6 | 62.5 | 66 | 69 |
+| **8** | 71.6 | 73.5 | 75.1 | 76.4 | 77.7 | 79 | 80.2 | 81.2 | 82 | 82.8 |
+| **9** | 83.6 | 84.3 | 85 | 85.6 | 86.2 | 86.7 | 87.2 | 87.7 | 88.2 | 88.6 |
+| **10** | 89 | 89.3 | 89.7 | 90 | 90.3 | 90.6 | 91 | 91.3 | 91.6 | 91.8 |
+| **11** | 92 | 92.2 | 92.5 | 92.7 | 92.9 | 93.1 | 93.3 | 93.5 | 93.7 | 93.9 |
+| **12** | 94 | 94.2 | 94.4 | 94.5 | 95.6 | 94.8 | 95 | 95.1 | 95.2 | 95.4 |
+| **13** | 95.6 | 95.7 | 95.8 | 95.9 | 96 | 96.1 | 96.2 | 96.3 | 96.4 | 96.5 |
+| **14** | 96.6 | 96.7 | 96.8 | 96.9 | 97 | 97.1 | 97.2 | 97.3 | 97.4 | 97.5 |
+| **15** | 97.6 | 97.7 | 97.8 | 97.8 | 97.9 | 98 | 98.1 | 98.2 | 98.2 | 98.3 |
+| **16** | 198.4 | | | | | | | | | |
+
+**Girls** *(Table 13.6B, TPD Reference, p134)*
+
+| Year | .0 | .1 | .2 | .3 | .4 | .5 | .6 | .7 | .8 | .9 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **3** | 13.7 | 14.4 | 15.1 | 15.8 | 16.6 | 17.3 | 18 | 18.8 | 19.5 | 120.3 |
+| **4** | 21 | 21.8 | 22.5 | 23.2 | 24 | 24.8 | 25.6 | 26.4 | 27.2 | 28 |
+| **5** | 28.9 | 29.7 | 30.5 | 31.3 | 33 | 29.5 | 34 | 35 | 36 | 37 |
+| **6** | 38 | 39.1 | 40.2 | 41.3 | 42.5 | 43.9 | 45.2 | 46.7 | 48 | 49.5 |
+| **7** | 51 | 52.9 | 55.5 | 57.8 | 61 | 65 | 68 | 71.8 | 75 | 77 |
+| **8** | 80.2 | 73.5 | 81.2 | 82.2 | 83.1 | 84 | 84.8 | 85.3 | 86.1 | 86.7 |
+| **9** | 87.2 | 87.8 | 88.3 | 88.8 | 89.3 | 89.8 | 90.2 | 90.7 | 91.1 | 91.4 |
+| **10** | 91.8 | 92.1 | 92.3 | 92.6 | 92.9 | 93.2 | 93.7 | 91.3 | 94 | 94.2 |
+| **11** | 94.5 | 94.7 | 94.9 | 95.1 | 95.3 | 95.4 | 95.6 | 95.8 | 96 | 96.2 |
+| **12** | 96.3 | 96.4 | 96.5 | 96.6 | 96.7 | 96.8 | 96.9 | 97 | 97.1 | 97.2 |
+| **13** | 97.3 | 97.4 | 97.6 | 95.9 | 97.7 | 97.8 | 98 | 98.1 | 98.2 | 98.3 |
+| **14** | 98.4 | 98.5 | 98.6 | 98.7 | 98.7 | 98.8 | 98.9 | 99 | 99.1 | 99.1 |
+| **15** | 99.2 | 99.3 | 99.4 | 99.4 | 99.5 | 99.6 | 99.6 | 99.7 | 99.9 | 98.3 |
+| **16** | 100 | | | | | | | | | |
+
+**Values that break the sequence, probable misprints**
+
+* **Boys:** 16 years printed 198.4 (probably 98.4); 12.4 years 95.6 (probably 94.6).
+* **Girls:** 3.9 years printed 120.3 (probably 20.3). The scores for 5.5, 8.1, 10.7, 13.3 and 15.9 years repeat the boys' figures and fall below their neighbors, so do not rely on them.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** Nolla's stage for a completed crown? **6** *(TPD p132)*. Demirjian's? **D** *(TPD p133)*.
+* **Catch question:** which Demirjian stage has the root equal to the crown? **F** *(TPD p133)*.
+* **Catch question:** why letters, not numbers? So the stages do not seem **equidistant** *(TOP p85)*.
+* **Catch question:** who added the third molar to Moorrees' method? **Anderson** *(TPD p130)*.
+
+
+#### 9. Must-Draw Diagram: Demirjian's Stages
+
+Draw a molar in eight steps, A to H, with the crown complete at D, root shorter than crown at E, longer at F, parallel canal walls at G and a closed apex at H. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Nolla versus Demirjian (TPD p130-133; TOP p85)
+
+| Feature | Nolla | Demirjian |
+| --- | --- | --- |
+| Stages | 0 to 10 | O, then A to H |
+| Crown complete | 6 | D |
+| Apex closed | 10 | H |
+| Result | Stage of the tooth | Total score converted to dental age |
+
+
+##### Eruption versus Calcification (TPD p130; TOP p85)
+
+| Feature | Eruption | Calcification |
+| --- | --- | --- |
+| Nature | Fleeting event | Continuous process |
+| Record | Clinical inspection | Permanent radiograph |
+| Accuracy | Least | Better |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Molar development in Demirjian's stages A to H, with the crown and root landmarks labelled.
+
+
+### High-Yield Viva Voce Pearls
+- What is dental age? (Answer: Estimated according to the last tooth erupted in normal sequence [TPD p130].)
+- What is the least accurate method? (Answer: Eruption charts [TPD p130; TOP p85].)
+- Name three atlas methods. (Answer: Massler, Moorrees, Anderson [TPD p130].)
+- Name three scoring methods. (Answer: Demirjian, Nolla, Johnson [TPD p130].)
+- How many teeth are scored by Gron and Moorrees? (Answer: Ten permanent teeth [TPD p130].)
+- What is Nolla stage 2? (Answer: Initial calcification [TPD p132].)
+- What is Nolla stage 6? (Answer: Crown completed [TPD p132].)
+- What is Nolla stage 9? (Answer: Root almost completed, open apex [TPD p132].)
+- What is Demirjian stage D? (Answer: Crown complete to the CEJ, root begins [TPD p133].)
+- How do stages E and F differ? (Answer: Root shorter than crown in E; equal or longer in F [TPD p133].)
+- What is stage H? (Answer: Closed apex, periodontal membrane of uniform width [TPD p133].)
+- Why did Demirjian use letters? (Answer: So that stages do not appear equidistant [TOP p85].)
+- Who first advocated calcification as the guide? (Answer: Gleiser and Hunt, 1955 [TOP p85].)
+- What is the range of Demirjian's score? (Answer: 0 to 100 [TOP p85].)
+
+
+---
+
+<a id='growth_ch13_forecasting'></a>
+## Growth Prediction, Computerized Forecasting and VTO
+**Category:** Growth and Development | **Standard:** Short Notes Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Ricketts was the pioneer of growth forecasting (TPD Reference, p133).
+- Schulhof and Bagha used biomathematics to computerize it (TPD p133).
+- Cranial base (Ba-N) grows 2 mm a year: 1 mm at nasion, 1 mm at basion (TPD p135).
+- Xi point moves down the condylar axis 1 mm a year; the corpus axis grows 2 mm a year (TPD p135).
+- Point A grows forward the same as nasion (TPD p135).
+- VTO was incorporated by Bench (TPD p136).
+
+> [!TIP]
+> **Clinical Pearl:** Prediction uses average changes, and a patient may have neither the average amount nor direction of growth, so a significant error is possible (TPD p133). Recheck with progress records.
+
+> [!NOTE]
+> **Layman's Intuition — Weather Forecast:**
+> It uses averages, helps you plan, and can still be wrong for your street.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Explain growth prediction in the cranial base, mandible and maxilla.
+* **Short Notes (5 Marks each):** (a) Mandibular growth forecasting; (b) Computerized growth forecasting; (c) Visual treatment objective.
+* **Brief Answers (2 Marks each):** (1) Xi point; (2) Corpus axis; (3) Ba-N line; (4) Interincisal angle.
+
+*The chapter's own questionnaire (TPD Reference, p136) asks: "Explain mandibular growth forecasting."*
+
+
+#### 2. Computerized Growth Forecasting
+
+*(TPD Reference, p133)*
+
+* Describes the growth of the parts of the craniofacial complex, so that the clinician can evaluate the face and forecast the direction of jaw growth.
+* **Ricketts** was the pioneer and recognized its clinical usefulness in **1950**.
+* **Schulhof and Bagha** used biomathematics to computerize craniofacial growth.
+
+**Growth prediction** needs the **amount** of change at a point in a given period, and its **direction**. Data come from serial cephalograms of children who needed no orthodontic treatment. The main difficulty: an individual may not follow the average.
+
+
+#### 3. Cranial Base Prediction
+
+*(TPD Reference, p133 and p135)*
+
+* Important because of the spheno-ethmoidal and spheno-occipital synchondroses and endochondral bone formation.
+* Line from **Basion** (most anterior point of the foramen magnum) to **Nasion** (anterior point of the frontonasal suture).
+* Grows **2 mm a year**: nasion 1 mm forward, basion 1 mm backward, along the original line.
+
+
+#### 4. Mandibular Growth Prediction
+
+*(TPD Reference, p135)*
+
+| Term | What it is | Growth in a year |
+| :--- | :--- | :--- |
+| **DC point** | On the Ba-N line, midway between the borders of the condylar neck | |
+| **Xi point** | Geometric center of the ramus | Moves down the condylar axis **1 mm** |
+| **Condylar axis** | Line from DC to Xi | |
+| **Corpus axis** | Line from Xi to the anterior point on the symphysis; length of the body | **2 mm** |
+
+| Angle between the axes | Mandibular plane | Growth |
+| :--- | :--- | :--- |
+| **Small** | Steep | Vertical |
+| **Large** | Square | Forward |
+
+
+#### 5. Maxillary Prediction and Dentition
+
+**Maxilla** *(TPD Reference, p135)*
+
+* Point A grows forward the same as nasion, so the **N-A angle stays the same**.
+* Skeletal convexity depends on point A and the facial plane (N-Pog): A **ahead** gives a **convex** profile, A **behind** a **concave** one.
+
+**Dentition, related to the A-Pog line** *(TPD p135-136)*
+
+| Item | Normal |
+| :--- | :--- |
+| **Lower incisor edge** | 1 mm; stays constant throughout growth |
+| **Upper incisor edge** | 3.5 mm |
+| **Interincisal angle** | 130 degrees; upper incisor 28, lower 22 to A-Pog |
+| **Molars, class I** | Distal of the upper molar 3 mm behind the distal of the lower |
+
+
+#### 6. Visual Treatment Objective
+
+**Bench** incorporated orthodontic treatment design into computerized growth and designed the **VTO** for diagnosis and treatment planning *(TPD Reference, p136)*.
+
+1. Change the areas due to **normal growth**: cranial base, chin and maxilla.
+2. Change the areas affected by **orthopedic** alteration.
+3. Visualize the **orthodontic movement** of teeth to a more normal relationship.
+
+It allows for both growth and treatment, since a plan is more effective when changes are anticipated.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** does the lower incisor move away from A-Pog with growth? No, it stays **constant** *(TPD p135)*.
+* **Catch question:** a large angle between condylar and corpus axes means what? **Forward** growth *(TPD p135)*.
+* **Catch question:** what is the order in a VTO? **Growth, orthopedics, teeth** *(TPD p136)*.
+
+
+#### 8. Must-Draw Diagram: Growth Prediction Lines
+
+Draw a side view of the face with Ba-N, DC, Xi, condylar axis, corpus axis, point A and Pog, and write the yearly growth on each line. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Condylar Axis versus Corpus Axis (TPD p135)
+
+| Feature | Condylar axis | Corpus axis |
+| --- | --- | --- |
+| From and to | DC to Xi | Xi to anterior symphysis |
+| Represents | Ramus height: extra | Length of the body |
+| Yearly growth | 1 mm | 2 mm |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Side view with Ba-N, DC, Xi, condylar axis, corpus axis, point A and Pog, with yearly growth marked.
+
+
+### High-Yield Viva Voce Pearls
+- Who pioneered growth forecasting? (Answer: Ricketts [TPD p133].)
+- Who computerized growth forecasting? (Answer: Schulhof and Bagha [TPD p133].)
+- What two things does prediction specify? (Answer: Amount and direction of growth [TPD p133].)
+- What is the main weakness of prediction? (Answer: The patient may not follow the average [TPD p133].)
+- Which line represents the cranial base? (Answer: Basion to nasion [TPD p135].)
+- How much does the cranial base grow in a year? (Answer: 2 mm [TPD p135].)
+- What is the Xi point? (Answer: Geometric center of the mandibular ramus [TPD p135].)
+- What is the corpus axis? (Answer: Line from Xi to the anterior point of the symphysis [TPD p135].)
+- How much does the corpus axis grow in a year? (Answer: 2 mm [TPD p135].)
+- What does a small condylar to corpus angle mean? (Answer: Steep plane, vertical growth [TPD p135].)
+- What profile results if point A is ahead of N-Pog? (Answer: Convex [TPD p135].)
+- What is the normal interincisal angle? (Answer: 130 degrees [TPD p135].)
+- What is VTO? (Answer: Visual treatment objective, designed by Bench [TPD p136].)
 
 
 ---
@@ -46785,6 +48119,26 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 | **Fontanelles** | Posterior 2, sphenoid 3, mastoid 12, anterior 18 to 24 months | TOP p57 |
 | **Bones** | 270 to 206; skull 45 to 22 | TOP p54 |
 | **Infantile swallow** | Jaws apart, tongue thrust; mature from 18 months | TOP p65 |
+
+
+#### 50. Master Matrix: Growth Assessment and Factors (Chapter 13)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Hormone groups** | I skeletal (GH, insulin, thyrotropic); II parathormone; III sex hormones; IV prolactin | TPD p122 |
+| **Three concepts** | Pattern, variability, timing | TPD p123 |
+| **Scammon** | General S shaped; neural by 6 to 7 years; genital at puberty; lymphoid almost 200 percent | TPD p124-125 |
+| **Growth spurts** | Before birth; 1 year; mixed dentition (boys 8-11, girls 7-9); adolescent (boys 14-16, girls 11-13) | TPD p125 |
+| **Tweed** | A together; B maxilla more, poor; C mandible more, favorable | TPD p126-127 |
+| **ANB** | Normal 2 degrees; TPD prints the class II and III meanings reversed | TPD p126 |
+| **Study designs** | Longitudinal, cross-sectional, semi longitudinal | TOP p82 |
+| **Vital staining** | Belchier 1736, alizarin | TOP p83 |
+| **Somatotypes** | Endomorph early, ectomorph late | TPD p127 |
+| **Spurt on the hand film** | Sesamoid begins, capping peak, distal phalanx fusion ends, radius fusion stops growth | TPD p131 |
+| **Nolla** | 0 no crypt, 6 crown complete, 10 apex complete | TPD p132 |
+| **Demirjian** | D crown complete; E root shorter; F equal or longer; H apex closed | TPD p133 |
+| **Yearly growth** | Ba-N 2 mm; Xi 1 mm; corpus axis 2 mm | TPD p135 |
+| **A-Pog** | Lower incisor 1 mm, upper 3.5 mm, interincisal 130 degrees | TPD p135 |
 
 
 ### High-Yield Viva Voce Pearls
