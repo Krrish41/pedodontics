@@ -2,6 +2,58 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "growth_ch10_motor": {
+        "title": "Gross Motor Milestone Explorer (TPD p87)",
+        "types": [
+            {"name": "Neck Holding", "badge": "3 Months", "hemodynamics": "First Control", "summary": "Cephalic part gains control first."},
+            {"name": "Sits without Support", "badge": "8 Months", "hemodynamics": "Moro Gone", "summary": "7 months in the age chart; 40 weeks in TOP."},
+            {"name": "Stands with Support", "badge": "9 Months", "hemodynamics": "Cortical Control", "summary": "Equilibrium responses appear."},
+            {"name": "Walks without Support", "badge": "13 Months", "hemodynamics": "Independent", "summary": "15 months in TOP."},
+            {"name": "Runs", "badge": "18 Months", "hemodynamics": "Change of Direction", "summary": "Coordinated movement."},
+            {"name": "Rides Tricycle", "badge": "36 Months", "hemodynamics": "Both Books Agree", "summary": "Pedals and balances."}
+        ]
+    },
+    "growth_ch10_grasp": {
+        "title": "Grasp Explorer (TPD p89-90)",
+        "types": [
+            {"name": "Primitive Grasp", "badge": "Birth", "hemodynamics": "Reflex", "summary": "No voluntary use of the hands."},
+            {"name": "Bidextrous", "badge": "5 Months", "hemodynamics": "Ulnar Palm", "summary": "Both hands; transfer through the mouth."},
+            {"name": "Palmar", "badge": "7 Months", "hemodynamics": "Radial Palm", "summary": "Crude grasp from the palm."},
+            {"name": "Scissors", "badge": "8 Months", "hemodynamics": "Four Fingers", "summary": "All four fingers against the thumb."},
+            {"name": "Pincer", "badge": "9 Months", "hemodynamics": "Index and Thumb", "summary": "Picks up a pellet."}
+        ]
+    },
+    "growth_ch10_reflex": {
+        "title": "Neonatal Reflex Explorer (TPD p95)",
+        "types": [
+            {"name": "Rooting", "badge": "Stroke the Cheek", "hemodynamics": "Birth to 6-12 Months", "summary": "Head turns, mouth opens."},
+            {"name": "Moro", "badge": "Loud Noise", "hemodynamics": "To 16 Weeks", "summary": "Limbs thrown out, then pulled in."},
+            {"name": "Sucking", "badge": "Nipple in Mouth", "hemodynamics": "From 28 Weeks Gestation", "summary": "Rhythmical sucking."},
+            {"name": "Palmar", "badge": "Object in Palm", "hemodynamics": "To 2-3 Months", "summary": "Grasps the object."},
+            {"name": "Babinski", "badge": "Stroke the Sole", "hemodynamics": "To 6 Months", "summary": "Toes fan out."},
+            {"name": "Tonic Neck", "badge": "Turn the Head", "hemodynamics": "To 6 Months", "summary": "Fencer posture."},
+            {"name": "Galant", "badge": "Stroke the Back", "hemodynamics": "To 9 Months", "summary": "Trunk moves to that side."},
+            {"name": "Landau", "badge": "Placed on Stomach", "hemodynamics": "3 to 12 Months", "summary": "Back arches, head raises."}
+        ]
+    },
+    "growth_ch10_red_flags": {
+        "title": "Red Flag Explorer (TPD p93-94)",
+        "types": [
+            {"name": "Motor", "badge": "4, 9, 18 Months", "hemodynamics": "Head, Sit, Walk", "summary": "No head control, sitting or walking."},
+            {"name": "Cognitive", "badge": "2 to 36 Months", "hemodynamics": "Fixation to Speech", "summary": "No single words by 24 months."},
+            {"name": "Social", "badge": "6 to 24 Months", "hemodynamics": "Smile to Phrases", "summary": "No response to name at 12 months."},
+            {"name": "Any Age", "badge": "Loss of Skill", "hemodynamics": "Refer", "summary": "Loss of babbling, speech or social skills."}
+        ]
+    },
+    "growth_ch10_prediction": {
+        "title": "Growth Prediction Explorer (TOP p71-73)",
+        "types": [
+            {"name": "Girls' Peak", "badge": "10-12 Years", "hemodynamics": "Lower Peak", "summary": "Maximum growth the year before menarche."},
+            {"name": "Boys' Peak", "badge": "13-14 Years", "hemodynamics": "Higher Peak", "summary": "Strength spurt follows height."},
+            {"name": "Adult Weight, Boys", "badge": "5 x at 2 Years", "hemodynamics": "Girls 1 1/2", "summary": "Weight is the best index of nutrition."},
+            {"name": "Birth Weight", "badge": "x2 at 4 Months", "hemodynamics": "x5 at 5 Years", "summary": "Regained by 1 month."}
+        ]
+    },
     "dent_ch17_anterior_morphology": {
         "title": "Primary Anterior Tooth Identifier (TPD p175-177)",
         "types": [
@@ -2415,6 +2467,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch10_fencer",
+        "title": "The Little Fencer",
+        "clue": "A 2 month old lies with the head turned right, right arm and leg straight, left limbs bent.",
+        "diagnosis": "Asymmetric tonic neck reflex.",
+        "viva_pearl": "Normal; disappears by 6 months (TPD p88, p95)."
+    },
+    {
+        "id": "spot_ch10_startle",
+        "title": "Startled in the Waiting Room",
+        "clue": "A door bangs and a 6 week old throws both arms out, then brings them to the midline.",
+        "diagnosis": "Moro (startle) reflex.",
+        "viva_pearl": "16 weeks in the table, 6 months in the text (TPD p88, p95)."
+    },
+    {
+        "id": "spot_ch10_no_walk",
+        "title": "Carried at 18 Months",
+        "clue": "An 18 month old attending for a first visit cannot walk independently.",
+        "diagnosis": "Motor developmental red flag.",
+        "viva_pearl": "Refer for developmental and medical evaluation (TPD p93, p102)."
+    },
+    {
+        "id": "spot_ch10_pellet",
+        "title": "Picking Up a Pellet",
+        "clue": "A baby picks up a pellet between the index finger and thumb.",
+        "diagnosis": "Pincer grasp, about 9 months.",
+        "viva_pearl": "Also the age at which small objects reach the mouth easily: extra, not in the source (TPD p89)."
+    },
+    {
         "id": "spot_ch17_ridge",
         "title": "Rhomboid Molar with a Bridge",
         "clue": "A small rhomboid lower molar has a heavy ridge joining its mesiobuccal and mesiolingual cusps.",
@@ -3362,6 +3442,39 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch10_gross_fine",
+        "title": "Gross versus Fine Motor (TPD p87-89)",
+        "table": [
+            ["Uses", "Gross: whole body", "Fine: upper extremities"],
+            ["Reflex that must fade", "Gross: Moro", "Fine: primitive grasp"],
+            ["At 9 months", "Gross: stands with support", "Fine: pincer grasp"]
+        ]
+    },
+    {
+        "id": "comp_ch10_pointing",
+        "title": "Protoimperative versus Protodeclarative Pointing (TPD p97-98)",
+        "table": [
+            ["Purpose", "Imperative: to get an object", "Declarative: to express interest"],
+            ["Age", "Imperative: 12 months", "Declarative: 14 months"]
+        ]
+    },
+    {
+        "id": "comp_ch10_anxiety",
+        "title": "Stranger versus Separation Anxiety (TPD p96-100)",
+        "table": [
+            ["Begins", "Stranger: 6 months", "Separation: 9 months"],
+            ["Meaning", "Stranger: tells unfamiliar people apart", "Separation: reduces at 28 months"]
+        ]
+    },
+    {
+        "id": "comp_ch10_puberty",
+        "title": "Puberty in Girls versus Boys (TOP p71-72)",
+        "table": [
+            ["Onset", "Girls: 10 years", "Boys: 12 years"],
+            ["Peak height velocity", "Girls: 10 to 12 years, lower", "Boys: 13 to 14 years, higher"]
+        ]
+    },
     {
         "id": "comp_ch17_canines",
         "title": "Primary Upper versus Lower Canine (TPD p176-177)",

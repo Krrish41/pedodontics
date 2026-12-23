@@ -5376,8 +5376,116 @@ def _svg_ch17_structure():
     return "".join(p) + '</svg>'
 
 
+def _baby_head(x, y, r=12):
+    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="#f5cfae" stroke="#b4805a" stroke-width="1.6"/><path d="M{x - r} {y - 2} Q{x} {y - r * 1.9:.1f} {x + r} {y - 2} Q{x} {y - r * .7:.1f} {x - r} {y - 2} Z" fill="#7c5a3a"/>'
+
+
+def _limb(d, w=9):
+    return f'<path d="{d}" fill="none" stroke="#b4805a" stroke-width="{w + 2.5}" stroke-linecap="round" stroke-linejoin="round"/><path d="{d}" fill="none" stroke="#f5cfae" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
+
+
+def _svg_ch10_ladder():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="GROSS MOTOR LADDER (TPD Table 10.1, p87)")]
+    steps = (("3", "Neck", "holding"), ("5", "Sits with", "support"), ("8", "Sits", "alone"), ("9", "Stands with", "support"), ("12", "Stands", "alone"), ("13", "Walks", "alone"))
+    for i, (m, a, b) in enumerate(steps):
+        x, y = 20 + i * 131, 318 - i * 34
+        c = ("#38bdf8", "#38bdf8", "#34d399", "#34d399", "#fbbf24", "#f43f5e")[i]
+        p.append(f'<rect x="{x}" y="{y}" width="125" height="{404 - y}" fill="#13223e" stroke="{c}" stroke-width="2"/>')
+        p.append(f'<text x="{x + 62}" y="{y + 27}" fill="{c}" font-size="18" font-weight="700" text-anchor="middle">{m} mo</text>' + _lines(x + 62, y + 48, [a, b], 15, 18, "#e2e8f0", "middle"))
+        g, m2 = y - 6, x + 62
+        if i == 0:
+            p.append(_limb(f"M{m2 - 44} {g} L{m2 - 6} {g - 4} L{m2 + 14} {g - 20}", 12) + _limb(f"M{m2 + 10} {g - 16} L{m2 + 22} {g}") + _baby_head(m2 + 24, g - 34))
+        elif i in (1, 2):
+            p.append(_limb(f"M{m2 + 34} {g} L{m2 - 4} {g - 2} L{m2 - 6} {g - 34}", 12) + _limb(f"M{m2 - 6} {g - 30} L{m2 + 16} {g - 18}") + _baby_head(m2 - 5, g - 52))
+            if i == 1:
+                p.append(f'<path d="M{m2 - 46} {g + 3} V{g - 44} H{m2 - 22}" fill="none" stroke="#94a3b8" stroke-width="5"/>')
+        else:
+            sp = 15 if i == 5 else 6
+            p.append(_limb(f"M{m2 - sp} {g - 2} L{m2} {g - 30} L{m2 + sp} {g - 2}") + _limb(f"M{m2} {g - 30} L{m2} {g - 54}", 12) + _baby_head(m2, g - 72))
+            if i == 3:
+                p.append(_limb(f"M{m2} {g - 50} L{m2 + 26} {g - 42}", 7) + f'<path d="M{m2 + 22} {g - 36} H{m2 + 54} M{m2 + 50} {g - 36} V{g + 3}" stroke="#94a3b8" stroke-width="5" fill="none"/>')
+            else:
+                p.append(_limb(f"M{m2 - 22} {g - 60} L{m2} {g - 50} L{m2 + 22} {g - 60}", 7))
+    p.append(_lines(410, 432, ["Then: runs 18 months, walks upstairs 24 months, rides a tricycle 36 months. Head first, legs last."], 15.5, 18, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch10_language_social():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="LANGUAGE ABOVE, SOCIAL BELOW (TPD Tables 10.3 and 10.4, p92)")]
+    p.append('<rect x="30" y="212" width="760" height="22" rx="11" fill="#1e293b" stroke="#64748b" stroke-width="1.6"/>')
+    xs = {2: 60, 3: 148, 6: 256, 9: 364, 12: 472, 18: 580, 24: 670, 36: 760}
+    for m, x in xs.items():
+        p.append(f'<circle cx="{x}" cy="223" r="15" fill="#0b1329" stroke="#fde68a" stroke-width="2"/><text x="{x}" y="228" fill="#fde68a" font-size="14.5" font-weight="700" text-anchor="middle">{m}</text>')
+    for m, r, h in ((3, ["Cooing"], 150), (6, ["Mono-", "syllables"], 84), (9, ["Bisyllables", "mama, baba"], 150), (12, ["Two words", "with meaning"], 84), (18, ["Ten words"], 150), (24, ["Simple", "sentence"], 84), (36, ["Tells a", "story"], 150)):
+        p.append(f'<line x1="{xs[m]}" y1="208" x2="{xs[m]}" y2="{h + len(r) * 18 - 10}" stroke="#7dd3fc" stroke-width="2"/>' + _lines(xs[m], h, r, 15.5, 18, "#bae6fd", "middle"))
+    for m, r, h in ((2, ["Social", "smile"], 296), (3, ["Recognizes", "mother"], 358), (6, ["Smiles at", "mirror"], 296), (9, ["Waves", "bye-bye"], 358), (12, ["Simple ball", "game"], 296), (36, ["Knows", "gender"], 296)):
+        p.append(f'<line x1="{xs[m]}" y1="238" x2="{xs[m]}" y2="{h - 16}" stroke="#fda4af" stroke-width="2"/>' + _lines(xs[m], h, r, 15.5, 18, "#fecdd3", "middle"))
+    p.append(_lines(625, 330, ["15 mo: empathy", "24 mo: masks emotions"], 15, 20, "#c4b5fd", "middle"))
+    p.append(_lines(410, 420, ["Age in months. Present from birth: crying, bonding, and the emotions anger, joy and fear."], 15.5, 18, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch10_reflex_bars():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="NEONATAL REFLEXES: APPEARANCE AND EXIT (TPD p95)")]
+    x0, xb, x1 = 190, 420, 790
+    pre, post = (xb - x0) / 40, (x1 - xb) / 12
+    p.append(f'<line x1="{xb}" y1="52" x2="{xb}" y2="392" stroke="#fde68a" stroke-width="3"/><text x="{xb}" y="412" fill="#fde68a" font-size="15.5" font-weight="700" text-anchor="middle">BIRTH</text>')
+    for w in (10, 20, 30):
+        p.append(f'<line x1="{x0 + w * pre}" y1="56" x2="{x0 + w * pre}" y2="392" stroke="#1e3a5f" stroke-width="1"/><text x="{x0 + w * pre}" y="412" fill="#94a3b8" font-size="14.5" text-anchor="middle">{w} wk</text>')
+    for m in (3, 6, 9, 12):
+        p.append(f'<line x1="{xb + m * post}" y1="56" x2="{xb + m * post}" y2="392" stroke="#1e3a5f" stroke-width="1"/><text x="{xb + m * post}" y="412" fill="#94a3b8" font-size="14.5" text-anchor="middle">{m} mo</text>')
+    rows = (("Moro", 8.5, 3.7, "#f43f5e", "16 wk"), ("Palmar", 11, 2.5, "#fb923c", "2-3 mo"), ("Babinski", 18, 6, "#fbbf24", "6 mo"), ("Tonic neck", 18, 6, "#34d399", "6 mo"), ("Galant", 20, 9, "#38bdf8", "9 mo"), ("Sucking", 28, 1.2, "#a78bfa", "exit not given"), ("Rooting", 40, 9, "#f472b6", "6-12 mo"), ("Landau", None, 12, "#94a3b8", "12 mo"))
+    for i, (n, a, b, c, t) in enumerate(rows):
+        y = 62 + i * 41
+        xa = xb + 3 * post if a is None else x0 + a * pre
+        xz = xb + b * post
+        p.append(f'<text x="176" y="{y + 19}" fill="#e2e8f0" font-size="16" text-anchor="end">{n}</text><rect x="{xa:.0f}" y="{y}" width="{xz - xa:.0f}" height="26" rx="6" fill="{c}" opacity="0.88"/>')
+        p.append(f'<text x="{xz - 8 if n == "Landau" else xz + 8:.0f}" y="{y + 19}" fill="{"#0b1329" if n == "Landau" else "#e2e8f0"}" font-size="14.5" text-anchor="{"end" if n == "Landau" else "start"}">{t}</text>')
+    p.append(_lines(410, 438, ["Tonic labyrinthine: in utero to 4 months. Text of the chapter gives Moro up to 6 months (p88)."], 15, 18, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch10_shapes():
+    p = [_SVG_OPEN.format(w=820, h=390), _TITLE.format(x=410, t="SHAPES A CHILD CAN COPY OR DRAW (TPD p100-102)")]
+    shp = ('<circle cx="{m}" cy="150" r="44" {s}/>', '<rect x="{a}" y="108" width="84" height="84" {s}/>', '<path d="M{m} 102 L{b} 194 H{c} Z" {s}/>', '<path d="M{m} 96 L{b} 150 L{m} 204 L{c} 150 Z" {s}/>')
+    info = (("3 YEARS", "Circle", ["75% intelligible", "200+ words", "Independent eating"]), ("4 YEARS", "Square", ["100% intelligible", "300 to 1,000 words", "Brushes alone"]), ("5 YEARS", "Triangle", ["Skips", "2,000 words", "Dresses alone"]), ("6 YEARS", "Diamond", ["Reads", "10,000 words", "Ties shoes"]))
+    for i, (t, n, r) in enumerate(info):
+        x, c = 20 + i * 198, ("#38bdf8", "#34d399", "#fbbf24", "#f43f5e")[i]
+        m = x + 93
+        p.append(_panel(x, 50, 186, 278, t, c))
+        p.append(shp[i].format(m=m, a=m - 42, b=m + 50, c=m - 50, s=f'fill="none" stroke="{c}" stroke-width="5" stroke-linejoin="round"'))
+        p.append(f'<text x="{m}" y="236" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">{n}</text>' + _lines(m, 262, r, 15.5, 22, "#e2e8f0", "middle"))
+    p.append(_lines(410, 360, ["Cube tower: 2 at 12 months, 4 at 18 months, 8 at 30 months, 9 to 10 at 33 months"], 16, 18, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch10_velocity():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="HEIGHT VELOCITY AT PUBERTY (after TOP p71-72)")]
+    X = lambda a: 80 + (a - 6) * 58
+    p.append('<path d="M80 60 V350 H780" fill="none" stroke="#94a3b8" stroke-width="2.5"/>')
+    for a in range(6, 19, 2):
+        p.append(f'<text x="{X(a)}" y="372" fill="#94a3b8" font-size="15" text-anchor="middle">{a}</text>')
+    p.append(f'<rect x="{X(10)}" y="60" width="{X(12) - X(10)}" height="290" fill="#f472b6" opacity="0.13"/><rect x="{X(13)}" y="60" width="{X(14) - X(13)}" height="290" fill="#38bdf8" opacity="0.16"/>')
+    p.append(f'<path d="M{X(6)} 262 C{X(8)} 272 {X(9)} 262 {X(10)} 190 C{X(10.6)} 136 {X(11.4)} 136 {X(12)} 196 C{X(13)} 290 {X(14)} 340 {X(16)} 346" fill="none" stroke="#f472b6" stroke-width="4.5"/>')
+    p.append(f'<path d="M{X(6)} 258 C{X(9)} 284 {X(11.4)} 290 {X(12.4)} 196 C{X(13)} 92 {X(14)} 92 {X(14.6)} 190 C{X(15.4)} 300 {X(16.4)} 340 {X(18)} 347" fill="none" stroke="#38bdf8" stroke-width="4.5"/>')
+    p.append(_lines(X(8.9), 126, ["GIRLS", "10 to 12 years", "lower peak"], 16, 20, "#fbcfe8", "middle") + _lines(X(15.7), 104, ["BOYS", "13 to 14 years", "higher peak"], 16, 20, "#bae6fd", "middle"))
+    p.append(_arrow(X(12.35), 318, X(12.35), 236, "#fde68a") + _lines(X(12.35), 336, ["menarche"], 15, 18, "#fde68a", "middle"))
+    p.append(_lines(430, 396, ["Age in years"], 15, 18, "#94a3b8", "middle") + _lines(410, 420, ["Maximum growth in a girl comes the year before menarche. Curve shapes are schematic."], 15, 18, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "growth_ch10_motor_milestones" in ch_id:
+        return _svg_ch10_ladder()
+    if "growth_ch10_language_social" in ch_id:
+        return _svg_ch10_language_social()
+    if "growth_ch10_reflexes_red_flags" in ch_id:
+        return _svg_ch10_reflex_bars()
+    if "growth_ch10_age_chart" in ch_id:
+        return _svg_ch10_shapes()
+    if "growth_ch10_puberty_prediction" in ch_id:
+        return _svg_ch10_velocity()
     if "dent_ch17_anterior_morphology" in ch_id:
         return _svg_ch17_anterior()
     if "dent_ch17_molar_morphology" in ch_id:
@@ -5854,6 +5962,26 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "growth_ch10_motor_milestones": {
+        "title": "Lights Coming On Down a Street",
+        "analogy": "The lights come on one by one from the top of the street to the bottom: head first, then the back, then the legs."
+    },
+    "growth_ch10_language_social": {
+        "title": "Radio before Microphone",
+        "analogy": "The child receives long before it transmits. It understands you well before it can answer."
+    },
+    "growth_ch10_reflexes_red_flags": {
+        "title": "Scaffolding on a New Building",
+        "analogy": "The reflexes hold things up while the building is unfinished. Scaffolding that never comes down means something is wrong inside."
+    },
+    "growth_ch10_age_chart": {
+        "title": "A Railway Timetable",
+        "analogy": "Trains may run a little early or late, but the stations always come in the same order."
+    },
+    "growth_ch10_puberty_prediction": {
+        "title": "Two Runners, One Hill",
+        "analogy": "The girl sprints first over a smaller hill; the boy starts later and climbs a higher one."
+    },
     "dent_ch17_anterior_morphology": {
         "title": "Roof with Uneven Slopes",
         "analogy": "A canine is a roof with one longer side: the long side faces the midline above and away from it below."
@@ -6801,6 +6929,32 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "growth_ch10_motor_milestones": [
+        {"q": "Neck holding?", "a": "3 months (TPD p87)."},
+        {"q": "Pincer grasp?", "a": "9 months (TPD p89)."},
+        {"q": "Walks without support?", "a": "13 months (TPD p87)."},
+        {"q": "Order of development?", "a": "Cephalic to caudal, proximal to distal (TPD p87)."}
+    ],
+    "growth_ch10_language_social": [
+        {"q": "First measurable social milestone?", "a": "The smile (TPD p92)."},
+        {"q": "Emotions present at birth?", "a": "Anger, joy, fear (TPD p93)."},
+        {"q": "Ten words with meaning?", "a": "18 months (TPD p92)."}
+    ],
+    "growth_ch10_reflexes_red_flags": [
+        {"q": "Sucking reflex onset?", "a": "28 weeks of gestation (TPD p95)."},
+        {"q": "Reflex that appears after birth?", "a": "Landau, 3 months (TPD p95)."},
+        {"q": "Motor red flag at 9 months?", "a": "Inability to sit (TPD p93)."}
+    ],
+    "growth_ch10_age_chart": [
+        {"q": "Shape copied at 4 years?", "a": "Square (TPD p101)."},
+        {"q": "Speech clear at 3 years?", "a": "75 percent (TPD p100)."},
+        {"q": "Premature birth weight?", "a": "2500 g or less (TOP p67)."}
+    ],
+    "growth_ch10_puberty_prediction": [
+        {"q": "Girls' peak height velocity?", "a": "10 to 12 years (TOP p71)."},
+        {"q": "Adult weight, boys?", "a": "5 x weight at 2 years (TOP p73)."},
+        {"q": "Best index of nutrition?", "a": "Body weight (TOP p73)."}
+    ],
     "dent_ch17_anterior_morphology": [
         {"q": "Primary tooth wider than tall?", "a": "Maxillary central incisor (TPD p175)."},
         {"q": "Upper canine, longer edge?", "a": "Mesioincisal (TPD p176)."},

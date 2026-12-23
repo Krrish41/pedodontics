@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -913,6 +913,24 @@ CHAPTERS = [
 | **Amelogenesis imperfecta** | Hypoplastic, hypomaturation, hypocalcified, with taurodontism | TOP p109-111 |
 | **Dentinogenesis imperfecta** | Type I 1 in 8 to 10,000; pulps obliterated | TOP p111 |
 | **Ghost teeth** | Regional odontodysplasia; maxilla | TOP p112 |"""
+            },
+            {
+                "title": "47. Master Matrix: Developmental Milestones (Chapter 10)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Laws** | Cephalic to caudal; proximal to distal; general to specific | TPD p87 |
+| **Gross motor** | Neck 3, sits 8, stands with support 9, stands 12, walks 13, runs 18 months, tricycle 3 years | TPD p87 |
+| **Grasp** | Bidextrous 5, palmar 7, scissors 8, pincer 9 months | TPD p89-90 |
+| **Language** | Coos 3, mama 9, two words 12, ten words 18, sentence 24, story 36 months | TPD p92 |
+| **Social** | Smile 2, mother 3, mirror 6, bye-bye 9 months, gender 3 years | TPD p92 |
+| **Emotions at birth** | Anger, joy, fear; empathy 15 months; masks at 2 years | TPD p93 |
+| **Moro** | 8 to 9 weeks in utero to 16 weeks (6 months in the text) | TPD p88, p95 |
+| **Rooting, sucking** | Birth to 6 to 12 months; from 28 weeks of gestation | TPD p95 |
+| **Motor red flags** | Head 4, sit 9, walk 18 months | TPD p93 |
+| **Copies shapes** | Circle 3, square 4, triangle 5, diamond 6 years | TPD p100-102 |
+| **Premature newborn** | 28 to 37 weeks; 2500 g; 47 cm; head circumference below 33 cm | TOP p67 |
+| **Peak height velocity** | Girls 10 to 12, boys 13 to 14 years | TOP p71 |
+| **Weight** | x2 at 4 months, x5 at 5 years; adult = 5 x weight at 2 years (boys), 1 1/2 (girls) | TOP p73 |"""
             }
         ]
     }
