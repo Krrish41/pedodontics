@@ -2,6 +2,24 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "ging_ch57_parts_landmarks": {
+        "title": "Zones of the Gingiva (TPD4 p736; TOP p665-667)",
+        "types": [
+            {"name": "Marginal", "badge": "2 mm above CEJ", "hemodynamics": "Not attached", "summary": "Soft tissue wall of the sulcus; round and thick in the child."},
+            {"name": "Attached", "badge": "0.7 mm, 0-6 mm", "hemodynamics": "Bound to cementum and periosteum", "summary": "Clefts and retrocuspid papilla are unique to children."},
+            {"name": "Interdental", "badge": "Saddle or col", "hemodynamics": "Fills the embrasure", "summary": "Keratinized saddle in spaced primary teeth."},
+            {"name": "Alveolar mucosa", "badge": "Beyond the MGJ", "hemodynamics": "Movable, elastic", "summary": "Red because it has no keratin."}
+        ]
+    },
+    "ging_ch57_child_adult": {
+        "title": "Child versus Adult Periodontium (TPD4 p737)",
+        "types": [
+            {"name": "Child gingiva", "badge": "Pale pink, smooth", "hemodynamics": "Round margin", "summary": "Immature fibers, hydrated collagen."},
+            {"name": "Adult gingiva", "badge": "Coral pink, stippled", "hemodynamics": "Knife-edged margin", "summary": "Mature, organized fibers."},
+            {"name": "Child bone", "badge": "Large marrow spaces", "hemodynamics": "Thick trabeculae", "summary": "Wide periodontal ligament."},
+            {"name": "Adult bone", "badge": "Less marrow", "hemodynamics": "More trabeculae", "summary": "Narrow periodontal ligament."}
+        ]
+    },
     "dx_ch09_digital_imaging": {
         "title": "Intraoral Receptors (TPD4 p117)",
         "types": [
@@ -3112,6 +3130,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch57_retrocuspid",
+        "title": "Small Bump behind the Canine",
+        "clue": "A 6-year-old has a small raised nodule on the lingual attached gingiva of the lower canine, 1 mm below the free gingival groove.",
+        "diagnosis": "Retrocuspid papilla, a normal feature",
+        "viva_pearl": "Seen in 85% of children and decreases with age (TOP p667). No treatment (extra)."
+    },
+    {
+        "id": "spot_ch57_pigment",
+        "title": "Dark Gums, Smoking Parent",
+        "clue": "A child has excessive brown pigmentation of the gingiva and a parent who smokes at home.",
+        "diagnosis": "Gingival pigmentation associated with passive smoking",
+        "viva_pearl": "Hanioka et al, 2005: useful in parental education (TPD4 p737)."
+    },
+    {
         "id": "spot_ch09_plate",
         "title": "Thin Plate, Blue Light",
         "clue": "A thin cordless plate is taken from the mouth and put in a scanner; the image appears in under 30 seconds.",
@@ -4577,6 +4609,20 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch57_child_adult",
+        "title": "Child versus Adult Gingiva",
+        "table": [
+            ["Feature", "A: Child", "B: Adult"],
+            ["Color", "Pale pink", "Coral pink"],
+            ["Surface", "Smooth", "Stippled"],
+            ["Margin", "Thick, round", "Knife-edged"],
+            ["Interdental", "Keratinized saddle, clefts", "Nonkeratinized col"],
+            ["Sulcus", "2.1-2.3 mm", "2-3 mm"],
+            ["Ligament", "Wide", "Narrow"],
+            ["Source", "TPD4 p737", "TPD4 p737"]
+        ]
+    },
     {
         "id": "comp_ch09_ccd_psp",
         "title": "CCD versus PSP",

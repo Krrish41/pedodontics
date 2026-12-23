@@ -7583,8 +7583,56 @@ def _svg_ch09_ct_cbct():
     return "".join(p)
 
 
+def _svg_ch57_zones():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="ZONES OF THE GINGIVA IN A CHILD (TPD4 p736-737; TOP p666-667)")]
+    p.append(_panel(16, 48, 488, 406, "SPACED PRIMARY INCISORS", "#fb7185") + _panel(520, 48, 284, 406, "BETWEEN THE TEETH", "#38bdf8"))
+    p.append('<rect x="28" y="190" width="300" height="250" fill="#9f1239" fill-opacity="0.55"/><rect x="28" y="352" width="300" height="88" fill="#7f1d1d"/>')
+    for x in (84, 178, 272):
+        p.append(f'<path d="M{x - 34} 96 Q{x} 84 {x + 34} 96 L{x + 26} 196 Q{x} 226 {x - 26} 196 Z" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>')
+        p.append(f'<path d="M{x - 30} 192 Q{x} 234 {x + 30} 192 L{x + 34} 206 Q{x} 250 {x - 34} 206 Z" fill="#fda4af"/>')
+    p.append('<path d="M28 352 H328" stroke="#fbbf24" stroke-width="3" stroke-dasharray="8,5"/>')
+    p.append('<path d="M131 262 V310 M225 262 V310" stroke="#4c0519" stroke-width="5" stroke-linecap="round"/>')
+    lab = [(186, "Papilla", "flat saddle", 131, 190), (232, "Free gingiva", "round, thick", 296, 214), (286, "Interdental cleft", "normal feature", 226, 286), (330, "Attached gingiva", "0.7 mm (0-6)", 300, 326), (382, "Mucogingival junction", "none on the palate", 328, 352), (424, "Alveolar mucosa", "red, movable", 300, 410)]
+    for y, a, b, lx, ly in lab:
+        p.append(f'<path d="M340 {y - 5} L{lx} {ly}" stroke="#94a3b8" stroke-width="1.4"/><text x="344" y="{y}" fill="#fda4af" font-size="14" font-weight="700">{a}</text><text x="344" y="{y + 16}" fill="#e2e8f0" font-size="13">{b}</text>')
+    p.append('<path d="M560 130 Q548 100 580 92 H640 Q654 108 642 146 Z" fill="#e2e8f0"/><path d="M684 146 Q672 108 686 92 H746 Q778 100 766 130 Z" fill="#e2e8f0"/><path d="M560 190 V136 Q600 158 642 148 Q663 142 684 148 Q726 158 766 136 V190 Z" fill="#9f1239" stroke="#fda4af" stroke-width="2.5"/>')
+    p.append(_lines(662, 210, ["Saddle: child, keratinized", "less vulnerable"], 14, 18, "#e2e8f0", "middle"))
+    p.append('<path d="M560 290 V262 Q540 246 590 246 H652 Q666 270 656 290 Z" fill="#e2e8f0"/><path d="M670 290 Q660 270 674 246 H738 Q786 246 766 262 V290 Z" fill="#e2e8f0"/><path d="M590 370 L604 300 Q622 280 640 296 Q663 326 686 296 Q704 280 722 300 L736 370 Z" fill="#9f1239" stroke="#fda4af" stroke-width="2.5"/>')
+    p.append('<path d="M663 300 V312" stroke="#fbbf24" stroke-width="3"/>' + _lines(662, 392, ["Col: adult, nonkeratinized", "valley apical to the contact,", "more prone to infection"], 14, 18, "#e2e8f0", "middle") + '</svg>')
+    return "".join(p)
+
+
+def _svg_ch57_child_adult():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="CHILD AND ADULT PERIODONTIUM (TPD4 p737)")]
+    for x, t, col, w, r in ((16, "CHILD", "#fb7185", 26, True), (416, "ADULT", "#38bdf8", 10, False)):
+        p.append(_panel(x, 48, 388, 426, t, col))
+        p.append(f'<path d="M{x + 14} 84 H{x + 92} L{x + 104} 176 L{x + 84} 400 H{x + 14} Z" fill="#e2e8f0" stroke="#475569" stroke-width="2"/><path d="M{x + 14} 84 H{x + 92} L{x + 104} 176 H{x + 14} Z" fill="#f8fafc"/><text x="{x + 54}" y="140" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">Tooth</text>')
+        bx = x + 104 + w
+        p.append(f'<path d="M{x + 104} 222 L{x + 86} 400 H{x + 86 + w} L{bx} 222 Z" fill="#fbbf24" fill-opacity="0.75"/>')
+        p.append(f'<path d="M{bx} 222 H{x + 214} V400 H{x + 86 + w} Z" fill="#a16207"/>')
+        if r:
+            p.append(f'<path d="M{x + 106} 176 Q{x + 118} 150 {x + 146} 158 Q{x + 176} 172 {x + 192} 210 L{x + 214} 222 H{x + 104} Z" fill="#fda4af"/>')
+            for a, b in ((156, 262), (190, 300), (150, 336), (190, 372)):
+                p.append(f'<circle cx="{x + a}" cy="{b}" r="17" fill="#fef3c7"/>')
+        else:
+            p.append(f'<path d="M{x + 105} 166 L{x + 128} 184 Q{x + 160} 198 {x + 192} 212 L{x + 214} 222 H{x + 104} Z" fill="#e11d48"/>')
+            for a, b in ((134, 188), (148, 194), (162, 200), (176, 206)):
+                p.append(f'<circle cx="{x + a}" cy="{b + 5}" r="2.4" fill="#4c0519"/>')
+            for a in range(4):
+                for b in range(7):
+                    p.append(f'<circle cx="{x + 134 + a * 21}" cy="{242 + b * 24}" r="6" fill="#fef3c7"/>')
+        rows = ["Round, thick margin", "Pale pink, smooth", "Saddle and clefts", "Sulcus 2.1-2.3 mm", "", "WIDE ligament", "", "Thick trabeculae,", "large marrow spaces", "", "Hydrated collagen,", "immature fibers"] if r else ["Knife-edged margin", "Coral pink, stippled", "Nonkeratinized col", "Sulcus 2-3 mm", "", "NARROW ligament", "", "More trabeculae,", "less marrow", "", "Tightly cross-linked,", "organized fibers"]
+        p.append(_lines(x + 226, 120, rows, 14.5, 25))
+    p.append('<text x="210" y="452" fill="#fda4af" font-size="14" text-anchor="middle">Flaccid, retractable, vascular</text><text x="610" y="452" fill="#7dd3fc" font-size="14" text-anchor="middle">Firm, resilient</text></svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "ging_ch57_parts_landmarks" in ch_id:
+        return _svg_ch57_zones()
+    if "ging_ch57_child_adult" in ch_id:
+        return _svg_ch57_child_adult()
     if "dx_ch09_digital_imaging" in ch_id:
         return _svg_ch09_digital_flow()
     if "dx_ch09_rvg" in ch_id:
@@ -8311,6 +8359,14 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "ging_ch57_parts_landmarks": {
+        "title": "Collar and Shirt",
+        "analogy": "The free gingiva is a loose collar round the neck of the tooth. The attached gingiva is the shirt stitched to the body: it takes the pull so that the collar stays in place."
+    },
+    "ging_ch57_child_adult": {
+        "title": "Wet Sponge and Leather",
+        "analogy": "A child's gingiva is like a wet sponge: soft, full of water and blood. The adult's is like leather: dense, dimpled and firm."
+    },
     "dx_ch09_digital_imaging": {
         "title": "Phone Camera and Photocopy",
         "analogy": "A phone camera shows the picture at once: that is the CCD. A page that must go through a scanner first is the PSP plate."
@@ -9758,6 +9814,18 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "ging_ch57_parts_landmarks": [
+        {"q": "Free margin and CEJ?", "a": "About 2 mm coronal to it (TPD4 p736)."},
+        {"q": "Retrocuspid papilla frequency?", "a": "85% of children (TOP p667)."},
+        {"q": "Narrowest attached gingiva, primary?", "a": "Lower first molar, 1.34 mm (TPD4 p737)."},
+        {"q": "No mucogingival junction?", "a": "Palate (TPD4 p736)."}
+    ],
+    "ging_ch57_child_adult": [
+        {"q": "Stippling age?", "a": "3 years (TPD4 p736); about 5 (TOP p668)."},
+        {"q": "Ligament in a child?", "a": "Wide (TPD4 p737)."},
+        {"q": "Three causes of flaccidity?", "a": "Immature tissue, immature fibers, vascularity (TOP p668)."},
+        {"q": "First cementum?", "a": "Acellular (TOP p669)."}
+    ],
     "dx_ch09_digital_imaging": [
         {"q": "Direct receptor?", "a": "CCD (TPD4 p117)."},
         {"q": "Indirect receptor?", "a": "PSP plate (TPD4 p117)."},

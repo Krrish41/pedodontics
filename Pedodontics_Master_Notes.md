@@ -286,85 +286,87 @@
 281. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
 282. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
 283. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-284. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
-285. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
-286. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
-287. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
-288. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
-289. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
-290. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
-291. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
-292. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
-293. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
-294. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
-295. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
-296. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
-297. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-298. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-299. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-300. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-301. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-302. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-303. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-304. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
-305. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
-306. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
-307. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
-308. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
-309. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
-310. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-311. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-312. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-313. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-314. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
-315. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
-316. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
-317. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
-318. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
-319. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
-320. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
-321. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
-322. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
-323. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
-324. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
-325. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
-326. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
-327. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
-328. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
-329. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
-330. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
-331. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
-332. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
-333. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
-334. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
-335. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
-336. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
-337. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
-338. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
-339. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
-340. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
-341. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
-342. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
-343. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
-344. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
-345. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
-346. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
-347. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
-348. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
-349. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
-350. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
-351. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
-352. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
-353. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
-354. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
-355. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
-356. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
-357. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
-358. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
-359. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
-360. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
-361. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
-362. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+284. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
+285. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
+286. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
+287. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
+288. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
+289. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
+290. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
+291. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
+292. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
+293. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
+294. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
+295. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
+296. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
+297. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
+298. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
+299. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+300. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+301. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+302. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+303. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+304. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+305. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+306. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
+307. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
+308. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
+309. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
+310. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
+311. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
+312. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+313. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+314. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+315. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+316. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
+317. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
+318. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
+319. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
+320. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
+321. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
+322. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
+323. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
+324. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
+325. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
+326. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
+327. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
+328. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
+329. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
+330. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
+331. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
+332. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
+333. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
+334. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
+335. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
+336. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
+337. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
+338. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
+339. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
+340. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
+341. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
+342. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
+343. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
+344. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
+345. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
+346. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
+347. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
+348. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
+349. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
+350. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
+351. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
+352. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
+353. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
+354. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
+355. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
+356. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
+357. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
+358. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
+359. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
+360. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
+361. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
+362. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
+363. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
+364. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -50602,6 +50604,376 @@ Draw the **file choice** (SX, S1, S2, F), the **steps** and a **ribbon canal wit
 
 ---
 
+<a id='ging_ch57_parts_landmarks'></a>
+## Normal Gingiva in Children: Parts and Landmarks
+**Category:** Gingiva and Periodontium | **Standard:** Long Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Periodontium: gingiva, alveolar mucosa, cementum, periodontal ligament and alveolar bone (TPD4 Reference, p735).
+- Mucogingival junction separates bound gingiva from unbound alveolar mucosa; there is none on the palate (TPD4 p735-736).
+- Free gingival margin lies about 2 mm coronal to the CEJ (TPD4 p736).
+- Attached gingiva: average 0.7 mm, range 0 to 6 mm (Gargiulo, 1961); widens from primary to permanent dentition and with age (TPD4 p736).
+- Two features unique to the child's attached gingiva: interdental clefts and the retrocuspid papilla (TOP Reference, p667).
+- Retrocuspid papilla: 1 mm below the free gingival groove, lingual to the mandibular canine, in 85% of children (TOP p667).
+- Spaced primary teeth have a keratinized saddle area; the adult has a nonkeratinized col (TPD4 p737; TOP p667).
+- Sulcus depth in children: 2.1-2.3 mm (TPD4 p737); mean 1.4-2.1 mm (TOP p667).
+
+> [!TIP]
+> **Clinical Pearl:** In the primary dentition look between the teeth: a flat, keratinized saddle instead of a col is one reason why young children have fewer periodontal lesions (TOP p667).
+
+> [!NOTE]
+> **Layman's Intuition — Collar and Shirt:**
+> The free gingiva is a loose collar round the neck of the tooth. The attached gingiva is the shirt stitched to the body: it takes the pull so that the collar stays in place.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the features of children's gingiva *(TPD4 questionnaire, p738)* and compare it with the adult gingiva.
+* **Short Notes (5 Marks each):** (a) Attached gingiva in children; (b) Interdental papilla, col and saddle area; (c) Retrocuspid papilla; (d) Gingival sulcus and gingival fluid.
+* **Brief Answers (2 Marks each):** (1) Mucogingival junction; (2) Free gingiva; (3) Interdental clefts; (4) Sulcus depth in children; (5) Passive smoking and the gingiva.
+
+
+#### 2. Definitions
+
+> **Free or marginal gingiva:** "Unattached portion of the gingiva that surrounds the tooth in the region of the CEJ is called as free or marginal gingiva." *(TPD4 p736)*
+
+> **Interproximal papilla:** "The tissue that resides in the interproximal embrasure is called the interproximal papilla." *(TPD4 p736)*
+
+> **Col:** "This is a valley-like structure situated apical to the contact area." *(TPD4 p736)*
+
+> **Gingiva:** "It is a masticatory type of oral mucous membrane that forms the covering of the teeth." *(TOP p665)*
+
+> **Gingival sulcus:** "The gingival sulcus is the shallow crevice or space around the tooth bounded by the surface of the tooth on one side, and the epithelium lining the free margin of the gingiva on the other." *(TOP p667)*
+
+> **Oral mucosa:** "the lining which separates the interior of the oral cavity from the complex underlying organs." It protects these organs and receives and transmits stimuli from the environment. *(TOP p665)*
+
+
+#### 3. The Periodontium and Its Borders
+
+**Components** *(TPD4 p735)*: gingiva, alveolar mucosa, cementum, periodontal ligament, alveolar bone. They are the supporting apparatus of the teeth in function and in occlusal relationships.
+
+* The **gingiva** is firmly bound to the underlying bone. The **alveolar mucosa** lies apical to it and is unbound.
+* Their clear border is the **mucogingival junction**.
+* There is **no mucogingival junction on the palatal aspect of the maxilla**, because the gingiva continues into the palatal mucosa *(TPD4 p736)*.
+
+**Zones of the gingiva** *(TOP p665-666)*: marginal, attached and interdental (papillary).
+
+
+#### 4. Landmarks and Their Significance
+
+| Landmark | What it is | Why it matters |
+| :--- | :--- | :--- |
+| **Free gingival margin** | About **2 mm coronal to the CEJ** *(TPD4 p736)* | Fits closely round the tooth but is not attached; forms the soft tissue wall of the sulcus |
+| **Gingival margin in the child** | Thicker and rounder than round permanent teeth *(TOP p665)* | Caused by the cervical bulge and the constriction at the cementogingival junction |
+| **Attached gingiva** | From the base of the free gingiva to the mucogingival junction; bound to the cementum of the cervical third of the root and to the periosteum *(TPD4 p736)* | Withstands mastication and brushing; stops the free gingiva being pulled away when the alveolar mucosa is under tension |
+| **Interdental clefts** | Normal features in the interradicular zones under the saddle areas *(TOP p667)* | Unique to children; not a defect |
+| **Retrocuspid papilla** | About **1 mm below the free gingival groove**, lingual to the mandibular canine *(TOP p667)* | Present in **85%** of children, decreases with age; not to be taken for a lesion *(extra)* |
+| **Interdental papilla** | Triangular and knife-edged in front (point contacts), broad and square behind (broad contacts) *(TPD4 p736)* | Shape follows the contact, the interproximal width and the CEJ |
+| **Col** | Valley apical to the contact in wide papillae *(TPD4 p736)* | More susceptible to infection *(TOP p667)* |
+| **Saddle area** | Interdental gingiva where primary teeth are spaced *(TOP p667)* | Well keratinized, so less vulnerable to inflammation |
+| **Alveolar mucosa** | Thin, without keratin, rich in elastic fibers, movable *(TOP p667)* | Redder than the gingiva; its width increases with age and eruption |
+| **Gingival sulcus** | Shallow crevice round the tooth *(TOP p667)* | Its depth is an important diagnostic parameter |
+
+
+#### 5. Width of Attached Gingiva
+
+**General figures** *(TPD4 p736)*
+
+* Average **0.7 mm**, varying from **0 to 6 mm** *(Gargiulo, 1961)*. The book prints "average depth"; width is meant *(extra)*.
+* **Facial, maxilla:** widest in the incisor region, narrowest in the premolar region; range 1 to 9 mm.
+* **Facial, mandible:** narrowest in the premolar and canine regions.
+* **Lingual, mandible:** widest on the molars, narrowest on the incisors and canines, about **1.8 mm**.
+* Width increases from the primary to the permanent dentition and with age.
+
+**Conflict on one page:** the range is 0 to 6 mm in one line and 1 to 9 mm for the facial maxillary gingiva in the next *(TPD4 p736)*. Quote each with its site.
+
+**Korean study, Ihn-Ah Yoo, age 6 to 12 years** *(TPD4 p737)*
+
+| Dentition | Widest | Narrowest |
+| :--- | :--- | :--- |
+| **Primary** | Maxillary lateral incisor and canine, **3.50 mm** | Mandibular first molar, **1.34 mm** |
+| **Permanent** | Maxillary lateral incisor, **3.00 mm** | Mandibular first premolar, **0.55 mm** |
+
+* Wider in the maxilla than in the mandible for the same teeth.
+* At the age of tooth change it is wider on primary teeth than on their permanent successors, except the maxillary central incisors of boys.
+* Mucogingival problems are most frequent at the upper and lower **first primary molars** and the upper and lower **first premolars**, regardless of sex.
+
+
+#### 6. Sulcus and Gingival Fluid
+
+| Measurement | TPD4 p737 | TOP p667 |
+| :--- | :--- | :--- |
+| Sulcus depth, child | **2.1-2.3 mm** | Mean **1.4-2.1 mm** |
+| Sulcus depth, adult | 2-3 mm | Probing depth of a normal human sulcus 2-3 mm |
+| Child against adult | Adult range is wider | Greater round primary than round permanent teeth |
+
+**Gingival (sulcular) fluid** seeps from the gingival connective tissue through the thin sulcular wall *(TOP p667)*. It is believed to:
+
+1. Clean material from the sulcus.
+2. Contain plasma proteins that may improve adhesion of the epithelium to the tooth.
+3. Possess antimicrobial properties.
+4. Exert antibody activity in defense of the gingiva.
+
+
+#### 7. Other Studies in Children
+
+* **Takashi Hanioka et al, 2005** (case-control): excessive gingival pigmentation in children is associated with **passive smoking**. The visible change can be used in parental education *(TPD4 p737)*.
+* **Bimstein, Peretz and Holan, 2003:** stippling is evident **from 3 years** of age, with no particular change with age or gender. It was more evident in the maxilla than in the mandible, not statistically significant *(TPD4 p737)*.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** where is there no mucogingival junction? On the palate *(TPD4 p736)*.
+* **Catch question:** name the two unique features of the child's attached gingiva. Interdental clefts and retrocuspid papilla *(TOP p667)*.
+* **Catch question:** col or saddle in the primary dentition? Saddle, keratinized *(TPD4 p737)*.
+
+
+#### 9. Must-Draw Diagram: Zones of the Child's Gingiva
+
+Draw **spaced primary incisors** with papillary, marginal and attached gingiva, the mucogingival junction and alveolar mucosa. Beside them draw a **saddle** and a **col** in section. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Free versus Attached Gingiva (TPD4 p736; TOP p665-667)
+
+| Feature | Free gingiva | Attached gingiva |
+| --- | --- | --- |
+| Extent | Margin, about 2 mm coronal to the CEJ | Base of free gingiva to mucogingival junction |
+| Attachment | Fits closely, not attached | Cementum of cervical third and periosteum |
+| Role | Soft tissue wall of the sulcus | Resists chewing, brushing and mucosal pull |
+| Stippling | Absent | Present (less in children) |
+| In the child | Thick and round | Interdental clefts, retrocuspid papilla |
+
+
+##### Saddle Area versus Col (TPD4 p736-737; TOP p667)
+
+| Feature | Saddle area | Col |
+| --- | --- | --- |
+| Dentition | Spaced primary | Adult, wide posterior papillae |
+| Surface | Keratinized | Nonkeratinized |
+| Risk | Less vulnerable to inflammation | More susceptible to infection |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Zones of the gingiva round spaced primary incisors, with the retrocuspid papilla, and a saddle area beside a col.
+
+
+### High-Yield Viva Voce Pearls
+- Name the components of the periodontium. (Answer: Gingiva, alveolar mucosa, cementum, periodontal ligament, alveolar bone [TPD4 p735].)
+- What is the mucogingival junction? (Answer: The clear border between the bound gingiva and the unbound alveolar mucosa [TPD4 p735-736].)
+- Where is the mucogingival junction absent? (Answer: On the palatal aspect of the maxilla [TPD4 p736].)
+- Where does the free gingival margin lie? (Answer: About 2 mm coronal to the CEJ [TPD4 p736].)
+- Define free gingiva. (Answer: The unattached portion of the gingiva that surrounds the tooth in the region of the CEJ [TPD4 p736].)
+- Extent of the attached gingiva? (Answer: From the base of the free gingiva to the mucogingival junction [TPD4 p736].)
+- Functions of the attached gingiva? (Answer: Withstands chewing and brushing and prevents the free gingiva being pulled from the tooth [TPD4 p736].)
+- Average width of attached gingiva and its range? (Answer: 0.7 mm, 0 to 6 mm, Gargiulo 1961 [TPD4 p736].)
+- Where is the attached gingiva narrowest in the primary dentition? (Answer: Mandibular first primary molar, 1.34 mm [TPD4 p737].)
+- Where is it widest in the primary dentition? (Answer: Maxillary primary lateral incisor and canine, 3.50 mm [TPD4 p737].)
+- Narrowest site in the permanent dentition? (Answer: Mandibular first premolar, 0.55 mm [TPD4 p737].)
+- What decides the shape of the papilla? (Answer: The interproximal contact, the width of the interproximal area and the position of the CEJ [TPD4 p736].)
+- What is the col? (Answer: A valley-like structure apical to the contact area [TPD4 p736].)
+- What replaces the col between spaced primary teeth? (Answer: A keratinized saddle area [TPD4 p737; TOP p667].)
+- Where is the retrocuspid papilla? (Answer: About 1 mm below the free gingival groove, lingual to the mandibular canine [TOP p667].)
+- How common is the retrocuspid papilla? (Answer: In 85% of children, decreasing with age [TOP p667].)
+- What are interdental clefts? (Answer: Normal anatomic features in the interradicular zones underlying the saddle areas [TOP p667].)
+- Sulcus depth in children? (Answer: 2.1-2.3 mm in TPD4, mean 1.4-2.1 mm in TOP [TPD4 p737; TOP p667].)
+- Four functions of gingival fluid? (Answer: Cleans the sulcus, improves epithelial adhesion, antimicrobial action, antibody activity [TOP p667].)
+- What does excessive gingival pigmentation in a child suggest? (Answer: Passive smoking, Hanioka et al, 2005 [TPD4 p737].)
+- Why is the alveolar mucosa red? (Answer: Thin epithelium without keratin [TOP p667].)
+- Why is the gingival margin round and thick in children? (Answer: Because of the cervical bulge and the constriction at the cementogingival junction of primary teeth [TOP p665].)
+
+
+---
+
+<a id='ging_ch57_child_adult'></a>
+## Clinical and Microscopic Features: Child versus Adult Periodontium
+**Category:** Gingiva and Periodontium | **Standard:** Long Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Color: pale pink in the child, coral pink in the adult (TPD4 Reference, p737); TOP calls the child's attached gingiva redder (TOP Reference, p665).
+- Margin: thick and round in the child, knife-edged in the adult (TPD4 p737).
+- Stippling: from 3 years (TPD4 p736); in some children at about 5 years (TOP p668).
+- Collagen in children: more hydrated, less differentiated, with a low ratio of collagen to ground substance (TPD4 p737; TOP p668).
+- Periodontal ligament is wide in children (TPD4 p737).
+- Trabeculae are thick with large marrow spaces in children (TPD4 p737).
+- Flaccid, retractable gingiva: immature connective tissue, immature fibers, more vascularity (TOP p668).
+- Primary cementum is acellular and covers the cervical two-thirds of the root (TOP p669).
+
+> [!TIP]
+> **Clinical Pearl:** Children's gingiva is redder, rounder and more flaccid than an adult's in health. Judge gingivitis by change from this normal, not by the adult picture (extra).
+
+> [!NOTE]
+> **Layman's Intuition — Wet Sponge and Leather:**
+> A child's gingiva is like a wet sponge: soft, full of water and blood. The adult's is like leather: dense, dimpled and firm.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Tabulate the differences between the periodontium of a child and an adult, and correlate the clinical with the microscopic features.
+* **Short Notes (5 Marks each):** (a) Stippling; (b) Consistency of the gingiva in children; (c) Cementum; (d) Position of the gingiva during eruption.
+* **Brief Answers (2 Marks each):** (1) What type of oral mucosa is the gingiva? *(TOP self-assessment, p685)*; (2) When does stippling start to appear? *(TOP p685)*; (3) Clinical crown; (4) Acellular cementum.
+
+
+#### 2. Child versus Adult: The Master Table
+
+*(TPD4 p737; read from the page image)*
+
+| Characteristic | Children | Adult |
+| :--- | :--- | :--- |
+| **Color** | Pale pink | Coral pink |
+| **Surface** | Smooth | Stippled |
+| **Gingiva** | Thick and round | Knife-edged |
+| **Free gingiva** | Keratinized saddle area | Nonkeratinized interdental col |
+| **Interdental gingiva** | Interdental clefts | Not present |
+| **Attached gingiva** | Retrocuspid papilla | Retrocuspid papilla not present |
+| **Sulcus depth** | 2.1-2.3 mm | 2-3 mm |
+| **Alveolar mucosa** | Red, thin, vascular | Pink |
+| **Periodontal ligament** | Wide | Narrow |
+| **Collagen bundles** | More hydrated, less differentiated | More differentiated |
+| **Polypeptide chains** | Normal cross-linking | Tightly cross-linked |
+| **Ground substance** | Low ratio of collagen to ground substance | Normal ratio |
+| **Fibers** | Gingival fibers immature | Mature, organized |
+| **Trabeculae** | Thick, with large marrow spaces | More trabeculae, less marrow space |
+
+**Where TOP differs** *(p665, p667)*: the child's attached gingiva is **less dense and redder** than the adult's, because the epithelium is less keratinized and more vascular.
+
+
+#### 3. Color, Contour and Shape
+
+*(TOP p667)*
+
+| Feature | What decides it |
+| :--- | :--- |
+| **Color** (coral pink) | Vascular supply, thickness and keratinization of the epithelium, pigment-containing cells |
+| **Pigmentation** | Melanin, prominent in blacks; diffuse deep purplish, or irregular brown and light brown patches. TPD4: varies with race *(p736)* |
+| **Contour** | Shape and alignment of the teeth, site and size of the proximal contact, size of the facial and lingual embrasures |
+| **Shape of the papilla** | Contour of the proximal surfaces, site and shape of the embrasures |
+| **Height of the papilla** | Varies with the location of the proximal contact |
+
+Interdental clefting is common in the primary dentition.
+
+
+#### 4. Consistency: Why a Child's Gingiva Is Flaccid
+
+Marginal and attached gingiva round primary teeth are **very flaccid and retractable**. Three causes *(TOP p668)*:
+
+1. **Immature connective tissue composition.** Collagen bundles are less differentiated and more hydrated; polypeptide chains are less tightly cross-linked; the ratio of collagen to ground substance is lower.
+2. **Immature gingival fiber system.** The circular and the group A and B fibers are incompletely differentiated in their arrangement.
+3. **Increased vascularization.** More flow in this period of active metabolism promotes tissue hydration and fluid transfer into the sulcus.
+
+
+#### 5. Stippling
+
+* An **orange-peel** texture, best seen when the gingiva is **dried** *(TOP p668)*.
+* **Attached** gingiva is stippled; **marginal** gingiva is not. The center of the papilla is usually stippled, its borders are smooth.
+* **Microscopy:** alternate rounded protuberances and depressions. The papillary layer of the connective tissue projects into the elevations; both levels are covered by stratified squamous epithelium.
+* More keratinization goes with more stippling. It is an adaptive specialization, a reinforcement for function.
+
+| Point | TPD4 | TOP p668 |
+| :--- | :--- | :--- |
+| **Infancy** | Smooth *(p736)* | Absent |
+| **Starts** | **3 years** onwards *(p736-737)* | In some children at about **5 years** |
+| **Later** | Smoother with advanced age *(p736)* | Increases until adulthood, often disappears in old age |
+| **Meaning** | "its presence does not necessarily mean healthy" *(p736)* | A feature of healthy gingiva; reduction or loss is a common sign of disease and it returns after treatment |
+
+
+#### 6. Position and Eruption
+
+**Position** is the level at which the gingival margin is attached to the tooth *(TOP p668)*.
+
+* At eruption the margin and sulcus are at the **tip of the crown**; later they lie nearer the root.
+* The junctional, oral and reduced enamel epithelium are remodeled while the sulcus stays shallow. Without this the relation of gingiva to tooth would be abnormal.
+
+| Term | Meaning *(TOP p668)* |
+| :--- | :--- |
+| **Anatomic crown** | Portion covered by enamel |
+| **Anatomic root** | Portion covered by cementum |
+| **Clinical crown** | Part denuded of gingiva that projects into the oral cavity |
+| **Clinical root** | Portion covered by periodontal tissue |
+
+
+#### 7. Ligament, Cementum and Alveolar Process
+
+> **Periodontal ligament:** "the connective tissue structure that surrounds the root and connects it with the bone. It is continuous with the connective tissue of the gingiva and communicates with the marrow spaces through vascular channels in the bone." *(TOP p668)*
+
+> **Cementum:** "the calcified mesenchymal tissue that forms the outer covering of the anatomic root." *(TOP p668)*
+
+> **Alveolar process:** "the bone that forms and supports the tooth sockets (alveoli). It forms when the tooth erupts in order to provide the osseous attachment to the forming periodontal ligament; it disappears gradually when the tooth is lost." *(TOP p669)*
+
+| Cementum *(TOP p668-669)* | Primary (acellular) | Secondary (cellular) |
+| :--- | :--- | :--- |
+| **Formed** | First, before the tooth reaches the occlusal plane | After the tooth reaches the occlusal plane |
+| **Site** | About the cervical two-thirds of the root | Rest of the root *(extra)* |
+| **Cells** | None | In lacunae joined by anastomosing canaliculi |
+| **Structure** | Calcified interfibrillar matrix and collagen fibrils | Same, more irregular |
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which part of the gingiva is never stippled? The marginal gingiva *(TOP p668)*.
+* **Catch question:** stippling age? 3 years in TPD4, about 5 years in TOP. State both.
+* **Catch question:** does a wide ligament space in a child mean disease? No, it is normal *(TPD4 p737)*.
+
+
+#### 9. Must-Draw Diagram: Child and Adult Periodontium
+
+Draw **two halves of a tooth section**. Child: round margin, wide ligament, thick trabeculae with large marrow spaces. Adult: knife-edged stippled gingiva, narrow ligament, many trabeculae. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Acellular versus Cellular Cementum (TOP p668-669)
+
+| Feature | Acellular (primary) | Cellular (secondary) |
+| --- | --- | --- |
+| Formation | Before the occlusal plane is reached | After it is reached |
+| Site | Cervical two-thirds | Apical part (extra) |
+| Cells | None | In lacunae with canaliculi |
+| Regularity | More regular | More irregular |
+
+
+##### Anatomic versus Clinical Crown (TOP p668)
+
+| Feature | Anatomic crown | Clinical crown |
+| --- | --- | --- |
+| Limit | Covered by enamel | Projects into the mouth, free of gingiva |
+| Changes with eruption | No (extra) | Yes, lengthens (extra) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Section through a child's and an adult's periodontium side by side: margin, ligament width, trabeculae and marrow spaces.
+
+
+### High-Yield Viva Voce Pearls
+- What type of oral mucosa is the gingiva? (Answer: Masticatory mucosa [TOP p665].)
+- Color of the gingiva in a child and an adult? (Answer: Pale pink and coral pink [TPD4 p737].)
+- What gives gingiva its color? (Answer: Vascular supply, thickness and keratinization of the epithelium, and pigment cells [TOP p667].)
+- When does stippling appear? (Answer: From 3 years in TPD4; at about 5 years in some children in TOP [TPD4 p736; TOP p668].)
+- Histology of stippling? (Answer: Alternate rounded protuberances and depressions, with the papillary connective tissue projecting into the elevations [TOP p668].)
+- How do you see stippling best? (Answer: By drying the gingiva [TOP p668].)
+- Which gingiva is not stippled? (Answer: Marginal gingiva [TOP p668].)
+- Does stippling prove health? (Answer: No, its presence does not necessarily mean healthy [TPD4 p736].)
+- Three reasons for flaccid gingiva in children? (Answer: Immature connective tissue, immature fiber system, increased vascularization [TOP p668].)
+- Which gingival fibers are immature in children? (Answer: Circular and group A and B fibers [TOP p668].)
+- Collagen bundles in children? (Answer: More hydrated and less differentiated [TPD4 p737].)
+- Width of the periodontal ligament in children? (Answer: Wide [TPD4 p737].)
+- Trabecular pattern in children? (Answer: Thick trabeculae with large marrow spaces [TPD4 p737].)
+- Alveolar mucosa of a child? (Answer: Red, thin and vascular [TPD4 p737].)
+- Define clinical crown. (Answer: The part of the tooth denuded of its gingiva that projects into the oral cavity [TOP p668].)
+- Define cementum. (Answer: The calcified mesenchymal tissue that forms the outer covering of the anatomic root [TOP p668].)
+- Which cementum forms first? (Answer: Primary, acellular cementum over the cervical two-thirds of the root [TOP p669].)
+- What are lacunae in cementum? (Answer: Spaces that hold the cells of cellular cementum and communicate through canaliculi [TOP p669].)
+- When does the alveolar process form and disappear? (Answer: It forms when the tooth erupts and disappears gradually when the tooth is lost [TOP p669].)
+- Where is the gingival margin when the tooth first erupts? (Answer: At the tip of the crown [TOP p668].)
+
+
+---
+
 <a id='surg_ch60_ppe_hand_hygiene'></a>
 ## Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
@@ -65465,6 +65837,7 @@ Draw a **face with labels**: ocular, orbital, nasal, auricular, midfacial, skull
 - Tooth numbering: Zsigmondy 1861, Palmer 1870, Parreidt 1882 Universal 1-32 and A-T, Viohl FDI 1970 with quadrants 1-4 and 5-8; traits: set, arch, class, type (TPD4 p92-98).
 - Radiography: Roentgen 1895; paralleling (Fitzgerald) and bisecting (Price 1904); bitewing Raper 1925; Clark SLOB 1910; panoramic Numata 1933; ALARA; operator 6 feet at 90-135 degrees (TPD4 p100-113).
 - Digital imaging: direct CCD (RVG, Mouyen 1981) and indirect PSP (Digora 1994); resolution film 16-20, CCD 8-10, PSP 6-8 lp/mm; CBCT 360 degree scan in 10-70 s (TPD4 p117-122).
+- Normal gingiva in children: pale pink, smooth, round margin, saddle not col, interdental clefts, retrocuspid papilla (85%); attached gingiva 0.7 mm (0-6); stippling from 3 y (TPD4) or 5 y (TOP) (TPD4 p735-737; TOP p665-668).
 
 > [!TIP]
 > **Clinical Pearl:** Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.
@@ -66779,6 +67152,20 @@ Draw a **face with labels**: ocular, orbital, nasal, auricular, midfacial, skull
 | **TACT** | External root resorption | TOP p32 |
 
 
+#### 71. Master Matrix: Normal Features of Gingiva (Chapter 57)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Free margin** | 2 mm coronal to the CEJ; thick and round in the child | TPD4 p736-737 |
+| **Attached gingiva** | 0.7 mm (0-6), Gargiulo 1961; primary 1.34-3.50 mm, permanent 0.55-3.00 mm | TPD4 p736-737 |
+| **Retrocuspid papilla** | 1 mm below the free gingival groove, lingual to the lower canine, 85% | TOP p667 |
+| **Saddle and col** | Saddle keratinized (spaced primary teeth), col nonkeratinized (adult) | TPD4 p737; TOP p667 |
+| **Sulcus, child** | 2.1-2.3 mm (TPD4); mean 1.4-2.1 mm (TOP) | TPD4 p737; TOP p667 |
+| **Stippling** | From 3 y (TPD4); about 5 y (TOP); never on the margin | TPD4 p736; TOP p668 |
+| **Ligament, bone** | Wide ligament; thick trabeculae, large marrow spaces | TPD4 p737 |
+| **Cementum** | Acellular first, cervical two-thirds; cellular after the occlusal plane | TOP p669 |
+
+
 ### High-Yield Viva Voce Pearls
 - Who gave the objectives of IPC? (Answer: Eidelman, 1965 [TPD p639].)
 - Who described histological changes after pulp capping? (Answer: Glass and Zander, 1949 [TPD p642].)
@@ -66857,6 +67244,8 @@ Draw a **face with labels**: ocular, orbital, nasal, auricular, midfacial, skull
 - Vertical angulations for primary teeth in the bisecting technique? (Answer: Maxillary anterior +45, posterior +30; mandibular anterior -15, posterior -10 degrees [TPD4 p104].)
 - Four components of RVG? (Answer: X-ray set with electronic timer, intraoral sensor, display processing unit, printer [TPD4 p118].)
 - Uses of CBCT in pediatric dentistry? (Answer: TMJ evaluation, evaluation of growth, cleft cases [TPD4 p122].)
+- Two unique features of a child's attached gingiva? (Answer: Interdental clefts and the retrocuspid papilla [TOP p667].)
+- Why is a child's gingiva flaccid? (Answer: Immature connective tissue, immature fiber system and increased vascularization [TOP p668].)
 
 
 ---
