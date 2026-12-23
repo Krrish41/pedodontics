@@ -2,6 +2,16 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "intro_ch01_pedodontic_triangle": {
+        "title": "Models of the Pedodontic Relation (TPD4 p40-42)",
+        "types": [
+            {"name": "Equilateral triangle", "badge": "Wright 1975", "hemodynamics": "Child at the apex", "summary": "Balanced, reciprocal communication."},
+            {"name": "Modified triangle", "badge": "McDonald 2004", "hemodynamics": "Society in the center", "summary": "Methods must be acceptable to society."},
+            {"name": "Isosceles triangle", "badge": "Authoritative parent", "hemodynamics": "Parent answers for the child", "summary": "More parent-dentist interaction."},
+            {"name": "Right-angled triangle", "badge": "Neglecting parent", "hemodynamics": "Weak parent-dentist exchange", "summary": "Not effectively reciprocal."},
+            {"name": "Square", "badge": "Padmanabhan et al.", "hemodynamics": "Child in the center", "summary": "Dentist, pediatrician, family, society."}
+        ]
+    },
     "special_ch72_brauer_classes": {
         "title": "Brauer's Classes of Partial Dentures, 1964 (TOP p609)",
         "types": [
@@ -2891,6 +2901,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch01_isosceles",
+        "title": "The Mother Who Answers Everything",
+        "clue": "You ask a 6 year old his name; the mother replies, and replies to every other question too.",
+        "diagnosis": "Authoritative or over indulgent parent: isosceles pedodontic triangle",
+        "viva_pearl": "The neglecting parent gives a right-angled triangle (TPD4 p41)."
+    },
+    {
+        "id": "spot_ch01_emblem",
+        "title": "Three Circles and a Winged Staff",
+        "clue": "A society emblem of three overlapping circles; the top circle carries a winged staff with two serpents.",
+        "diagnosis": "Emblem of the Indian Society of Pedodontics and Preventive Dentistry",
+        "viva_pearl": "Circles from Keyes 1960; the intersection is caries (TPD4 p42)."
+    },
+    {
         "id": "spot_ch72_ed",
         "title": "Sparse Hair and Cone Shaped Teeth",
         "clue": "Boy with fine sparse hair, frontal bossing, saddle nose, everted lips and two peg-shaped upper incisors; he feels feverish in summer.",
@@ -4223,6 +4247,27 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch01_child_adult",
+        "title": "Child versus Adult Patient (TPD4 p40)",
+        "table": [
+            ["Feature", "A: Child", "B: Adult"],
+            ["Attendance", "Forced to come", "Seeks a service"],
+            ["Growth", "Dynamic", "Static"],
+            ["Relation", "Triangular", "Linear"],
+            ["Emphasis", "Prevention", "Rehabilitation"]
+        ]
+    },
+    {
+        "id": "comp_ch01_ldsc",
+        "title": "LDSc Course: TPD4 versus TOP",
+        "table": [
+            ["Feature", "A: TPD4 p44", "B: TOP p9"],
+            ["At the start", "1 year", "2 years"],
+            ["From 1926", "2 years", "3 years"],
+            ["BDS 1935", "4 years", "4 years"]
+        ]
+    },
     {
         "id": "comp_ch72_ceramic",
         "title": "All-Ceramic versus Metal Ceramic Crown (TPD p871-872)",

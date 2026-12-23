@@ -6943,8 +6943,117 @@ def _svg_ch72_face():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch01_aims():
+    import math
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="AIMS OF PEDODONTICS AND THE WORK OF PRIMARY TEETH (TPD4 p40)")]
+    cx, cy = 300, 272
+    aims = [("1. WHOLE CHILD", "general health"), ("2. ORAL HEALTH", "from the mother"), ("3. EARLY CARE", "from birth"), ("4. RESTORE MOUTH", "highest standard"), ("5. DENTITION", "observe, control"), ("6. PAIN RELIEF", "when needed"), ("7. KNOWLEDGE", "educate all"), ("8. ATTITUDE", "positive"), ("9. TOOTH LOSS", "tissue harmony"), ("10. SPECIAL", "without bias")]
+    cols = ["#f43f5e", "#fbbf24", "#38bdf8", "#34d399", "#a78bfa"]
+    for i, (a, b) in enumerate(aims):
+        t = math.radians(-90 + i * 36)
+        x, y = cx + 232 * math.cos(t), cy + 178 * math.sin(t)
+        c = cols[i % 5]
+        p.append(f'<line x1="{cx}" y1="{cy}" x2="{x:.1f}" y2="{y:.1f}" stroke="#475569" stroke-width="2"/>')
+        p.append(_box(round(x - 66, 1), round(y - 23, 1), 132, 46, c, [(a, c, True), (b, "#e2e8f0", False)], 12))
+    p.append(f'<circle cx="{cx}" cy="{cy}" r="48" fill="#4c0519" stroke="#f43f5e" stroke-width="2"/><text x="{cx}" y="{cy - 2}" fill="#fda4af" font-size="15" font-weight="700" text-anchor="middle">CHILD</text><text x="{cx}" y="{cy + 16}" fill="#e2e8f0" font-size="12" text-anchor="middle">at the hub</text>')
+    p.append(_panel(604, 90, 196, 330, "PRIMARY TEETH", "#34d399"))
+    for i, (a, b) in enumerate([("CHEW", "good nutrition"), ("SPEAK", "speech development"), ("SPACE", "for permanent teeth"), ("SMILE", "feel good")]):
+        p.append(_box(618, 130 + i * 60, 168, 48, "#34d399", [(a, "#34d399", True), (b, "#e2e8f0", False)], 12.5))
+    p.append(_lines(702, 390, ["Keep until lost naturally"], 12, 16, "#fbbf24", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch01_triangle():
+    p = [_SVG_OPEN.format(w=820, h=510), _TITLE.format(x=410, t="PEDODONTIC TRIANGLE AND ITS VARIANTS (TPD4 p40-42)")]
+
+    def two(x1, y1, x2, y2, col="#fbbf24"):
+        mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+        return (f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{col}" stroke-width="2"/>'
+                + _arrow(x1, y1, x1 + (mx - x1) * 0.8, y1 + (my - y1) * 0.8, col) + _arrow(x2, y2, x2 + (mx - x2) * 0.8, y2 + (my - y2) * 0.8, col))
+
+    def tri(c, f, d, col):
+        o = two(*c, *f, col) + two(*c, *d, col) + two(*f, *d, col)
+        for (x, y), t, k in ((c, "Child", -10), (f, "Family", 20), (d, "Dentist", 20)):
+            o += f'<circle cx="{x}" cy="{y}" r="5" fill="{col}"/><text x="{x}" y="{y + k}" fill="#e2e8f0" font-size="12" font-weight="700" text-anchor="middle">{t}</text>'
+        return o
+
+    p.append(_panel(20, 48, 250, 216, "CONVENTIONAL: Wright 1975", "#fbbf24"))
+    p.append(tri((145, 98), (75, 219), (215, 219), "#fbbf24"))
+    p.append('<text x="145" y="256" fill="#94a3b8" font-size="11" text-anchor="middle">Equilateral, reciprocal arrows</text>')
+    p.append(_panel(285, 48, 250, 216, "MODIFIED: McDonald 2004", "#38bdf8"))
+    p.append(tri((410, 98), (340, 219), (480, 219), "#38bdf8"))
+    p.append('<circle cx="410" cy="180" r="25" fill="#0c4a6e" stroke="#38bdf8"/><text x="410" y="184" fill="#e2e8f0" font-size="11" font-weight="700" text-anchor="middle">Society</text>')
+    p.append('<text x="410" y="256" fill="#94a3b8" font-size="11" text-anchor="middle">Society comes to the center</text>')
+    p.append(_panel(20, 280, 250, 216, "ISOSCELES", "#f43f5e"))
+    p.append(tri((145, 330), (100, 448), (190, 448), "#f43f5e"))
+    p.append('<text x="145" y="487" fill="#94a3b8" font-size="11" text-anchor="middle">Authoritative or over indulgent parent</text>')
+    p.append(_panel(285, 280, 250, 216, "RIGHT-ANGLED", "#a78bfa"))
+    p.append(tri((345, 330), (345, 448), (485, 448), "#a78bfa"))
+    p.append('<text x="410" y="487" fill="#94a3b8" font-size="11" text-anchor="middle">Neglecting parent</text>')
+    p.append(_panel(550, 48, 250, 448, "TREATMENT MODEL", "#34d399"))
+    p.append('<text x="675" y="92" fill="#94a3b8" font-size="11.5" text-anchor="middle">Padmanabhan et al.: a square</text>')
+    p.append('<rect x="595" y="180" width="160" height="180" fill="none" stroke="#34d399" stroke-width="2"/>')
+    p.append('<circle cx="675" cy="270" r="30" fill="#4c0519" stroke="#f43f5e" stroke-width="2"/><text x="675" y="275" fill="#fda4af" font-size="13" font-weight="700" text-anchor="middle">Child</text>')
+    for x, y in ((595, 180), (755, 180), (595, 360), (755, 360)):
+        dx, dy = 675 - x, 270 - y
+        p.append(_arrow(x, y, x + dx * 0.68, y + dy * 0.68, "#34d399"))
+    for x, y, a in ((600, 148, "Pedo dentist"), (750, 148, "Society"), (600, 382, "Parents"), (750, 382, "Pediatrician")):
+        p.append(f'<text x="{x}" y="{y + 14}" fill="#fbbf24" font-size="12" font-weight="700" text-anchor="middle">{a}</text>')
+    p.append('<text x="675" y="196" fill="#e2e8f0" font-size="11" text-anchor="middle">Prevention</text><text x="675" y="352" fill="#e2e8f0" font-size="11" text-anchor="middle">Risk assessment</text>')
+    p.append('<text transform="translate(588 270) rotate(-90)" fill="#e2e8f0" font-size="11" text-anchor="middle">Behavior management</text><text transform="translate(770 270) rotate(-90)" fill="#e2e8f0" font-size="11" text-anchor="middle">Child psychology</text>')
+    p.append(_lines(675, 426, ["Corners: four people", "Sides: four principles", "Center: the child"], 12, 20, "#94a3b8", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch01_history():
+    p = [_SVG_OPEN.format(w=820, h=540), _TITLE.format(x=410, t="TWO TIMELINES OF PEDODONTICS (TPD4 p44; TOP p9-11)")]
+    for x, head, col, rows in [(20, "WORLD", "#38bdf8", [("1563", "Eustachius: both dentitions"), ("1763", "Hurlock: first book"), ("1764", "Bunon: Father of Pedodontics"), ("1865", "First child clinic, Strasburg"), ("1926", "Harris: Detroit study club"), ("1927", "AAPDC"), ("1940", "ASDC"), ("1947", "AAP founded"), ("1969", "IADC, congress in Sienna"), ("1984", "AAP becomes AAPD"), ("1993", "IAPD congress, Chicago")]),
+                               (416, "INDIA", "#fbbf24", [("1920", "Calcutta college, Dr R Ahmed"), ("1920", "LDSc introduced"), ("1926", "LDSc lengthened"), ("1935", "BDS, 4 years"), ("1948", "Dentist Act, 29 March"), ("1950", "Amritsar starts pedodontics"), ("1978", "Undergraduate subject"), ("1979", "ISPPD, Dr BR Vacher"), ("1982", "Affiliate of IADC"), ("1988", "Separate entity, DCI (TOP)")])]:
+        p.append(_panel(x, 48, 384, 474, head, col))
+        n = len(rows)
+        p.append(f'<line x1="{x + 86}" y1="92" x2="{x + 86}" y2="{92 + (n - 1) * 40}" stroke="{col}" stroke-width="3"/>')
+        for i, (a, b) in enumerate(rows):
+            y = 92 + i * 40
+            hot = a in ("1764", "1950", "1979", "1984")
+            p.append(f'<circle cx="{x + 86}" cy="{y}" r="7" fill="{"#f43f5e" if hot else col}"/><text x="{x + 70}" y="{y + 5}" fill="{col}" font-size="14" font-weight="700" text-anchor="end">{a}</text><text x="{x + 104}" y="{y + 5}" fill="#e2e8f0" font-size="13.5">{b}</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch01_emblem_scope():
+    import math
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="ISPPD EMBLEM AND SCOPE OF PEDODONTICS (TPD4 p42; TOP p12)")]
+    p.append(_panel(20, 48, 330, 404, "EMBLEM: KEYES TRIAD", "#f43f5e"))
+    for x, y, c, t, tx, ty in ((185, 170, "#f43f5e", "TOOTH", 185, 138), (138, 250, "#38bdf8", "BACTERIA", 112, 276), (232, 250, "#fbbf24", "DIET", 258, 276)):
+        p.append(f'<circle cx="{x}" cy="{y}" r="76" fill="{c}" fill-opacity="0.18" stroke="{c}" stroke-width="2"/><text x="{tx}" y="{ty}" fill="{c}" font-size="13" font-weight="700" text-anchor="middle">{t}</text>')
+    p.append('<path d="M185 190 L212 241 L158 241 Z" fill="#4c0519" stroke="#fda4af" stroke-width="2"/><text x="185" y="231" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle">caries</text>')
+    p.append(_lines(185, 352, ["Triangle: delta, and child-parent-dentist", "Staff: authority", "Two serpents: healing", "Wings, 6 small and 3 large: knowledge"], 12.5, 24, "#e2e8f0", "middle"))
+    p.append('<ellipse cx="585" cy="250" rx="215" ry="196" fill="#101a33" stroke="#34d399" stroke-width="2"/>')
+    f = ["Preventive dentistry", "Cariology", "Radiology", "Oral medicine", "Restorative", "Immunology", "Neonatology", "Child psychology", "Preventive ortho", "Endodontics", "Periodontics", "Allied health", "Special care", "Materials", "Rehabilitation", "Oral surgery"]
+    left, right = f[:8], f[8:]
+    for i in range(8):
+        y = 106 + i * 41 + (0 if i < 4 else 8)
+        off = 0 if 2 <= i <= 5 else 26
+        for s, t in ((-1, left[i]), (1, right[i])):
+            x = 585 + s * (118 - off * 1.2)
+            p.append(f'<text x="{x:.0f}" y="{y}" fill="#e2e8f0" font-size="12.5" text-anchor="middle">{t}</text>')
+    p.append('<ellipse cx="585" cy="250" rx="54" ry="22" fill="#064e3b" stroke="#34d399" stroke-width="2"/><text x="585" y="254" fill="#ffffff" font-size="11.5" font-weight="700" text-anchor="middle">PEDODONTICS</text>')
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "intro_ch01_definitions_aims" in ch_id:
+        return _svg_ch01_aims()
+    if "intro_ch01_pedodontic_triangle" in ch_id:
+        return _svg_ch01_triangle()
+    if "intro_ch01_history" in ch_id:
+        return _svg_ch01_history()
+    if "intro_ch01_isppd_scope" in ch_id:
+        return _svg_ch01_emblem_scope()
     if "special_ch72_introduction_planning" in ch_id:
         return _svg_ch72_options()
     if "special_ch72_crowns_post_core" in ch_id:
@@ -7601,6 +7710,22 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "intro_ch01_definitions_aims": {
+        "title": "A Seat Kept with a Handbag",
+        "analogy": "A primary tooth is like a bag left on a seat for a friend. Take the bag away early and strangers slide in; the friend, the permanent tooth, has nowhere to sit."
+    },
+    "intro_ch01_pedodontic_triangle": {
+        "title": "A Three-Way Phone Call",
+        "analogy": "Treating an adult is a call between two people. Treating a child is a three-way call. If the parent talks over the child, or hangs up, the call no longer works."
+    },
+    "intro_ch01_history": {
+        "title": "A Shop That Grew into a Company",
+        "analogy": "One study club in Detroit changed its name again and again as it grew. Remember the names as one organization growing up."
+    },
+    "intro_ch01_isppd_scope": {
+        "title": "A Family Doctor for Teeth",
+        "analogy": "A pedodontist does a little of every dental branch, sized for a child, as a family doctor does a little of every medical branch."
+    },
     "special_ch72_introduction_planning": {
         "title": "School Shoes",
         "analogy": "You do not buy a growing child one pair of shoes for life. You buy a pair that fits now, check it often and change it in time. A child's prosthesis is the same."
@@ -8908,6 +9033,26 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "intro_ch01_definitions_aims": [
+        {"q": "AAPD 1999 key phrase?", "a": "Age-defined specialty; primary and comprehensive, preventive and therapeutic care (TPD4 p40)."},
+        {"q": "Four functions of primary teeth?", "a": "Chewing, speech, space, smile (TPD4 p40)."},
+        {"q": "Earliest attempt at prevention?", "a": "At the expectant mother (TPD4 p40)."}
+    ],
+    "intro_ch01_pedodontic_triangle": [
+        {"q": "Pedodontic triangle by?", "a": "Wright 1975; modified by McDonald et al. 2004 (TPD4 p40)."},
+        {"q": "Isosceles triangle?", "a": "Authoritative or over indulgent parent (TPD4 p41)."},
+        {"q": "Square model by?", "a": "Padmanabhan et al.; adds the pediatrician (TPD4 p42)."}
+    ],
+    "intro_ch01_history": [
+        {"q": "Father of Pedodontics?", "a": "Robert Bunon, 1764 (TPD4 p44)."},
+        {"q": "Pedodontics in India began?", "a": "Government Dental College, Amritsar, 1950 (TPD4 p44)."},
+        {"q": "AAP renamed AAPD?", "a": "1984 (TPD4 p44)."}
+    ],
+    "intro_ch01_isppd_scope": [
+        {"q": "Basis of the ISPPD emblem?", "a": "Keyes' triad, 1960 (TPD4 p42)."},
+        {"q": "First president of ISPPD?", "a": "ML Gauba (TOP p11)."},
+        {"q": "Belief of ISPPD?", "a": "Every child in India has a fundamental right to total dental health (TPD4 p43)."}
+    ],
     "special_ch72_introduction_planning": [
         {"q": "First choice for esthetic needs?", "a": "Resin bonding and laminate veneers (TPD p870)."},
         {"q": "Earliest age for fixed treatment?", "a": "Often 12 to 14 years (TPD p870)."},
