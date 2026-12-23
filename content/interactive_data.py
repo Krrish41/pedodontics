@@ -2,6 +2,38 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "path_top12_counselling": {
+        "title": "Prenatal Tests (TOP p649-651)",
+        "types": [
+            {"name": "Ultrasonography", "badge": "5 1/2-6 weeks", "hemodynamics": "Embryo seen", "summary": "Heart at 7-8 weeks."},
+            {"name": "Chorionic villus sampling", "badge": "9-12 weeks", "hemodynamics": "10-25 mg", "summary": "Direct result in 24-48 hours."},
+            {"name": "Amniocentesis", "badge": "16-18 weeks", "hemodynamics": "20-30 ml", "summary": "Culture for 1-3 weeks."},
+            {"name": "Fetal skin biopsy", "badge": "20 weeks", "hemodynamics": "Skin disease", "summary": "Epidermolytic hyperkeratosis."},
+            {"name": "Maternal blood", "badge": "From 33 days", "hemodynamics": "Fetal cells", "summary": "Anti-gamma globin antibody."},
+            {"name": "Preimplantation", "badge": "Before pregnancy", "hemodynamics": "1 or 2 cells", "summary": "Low success rate."}
+        ]
+    },
+    "path_top12_gene_therapy": {
+        "title": "Gene Delivery (TOP p655-656)",
+        "types": [
+            {"name": "Retrovirus", "badge": "Dividing cells", "hemodynamics": "Precise integration", "summary": "Not 100% safe."},
+            {"name": "Adenovirus", "badge": "Nondividing too", "hemodynamics": "Large DNA", "summary": "Immune reaction."},
+            {"name": "Adeno-associated", "badge": "Nondividing", "hemodynamics": "Stable", "summary": "Chromosome 19 risk."},
+            {"name": "Herpes S", "badge": "Nervous system", "hemodynamics": "Tumors", "summary": "May kill cells."},
+            {"name": "Vaccinia", "badge": "All cells", "hemodynamics": "Wide range", "summary": "Immune if vaccinated before."},
+            {"name": "Electroporation", "badge": "Nonviral", "hemodynamics": "Membrane pores", "summary": "Temporary."},
+            {"name": "Liposome", "badge": "Nonviral", "hemodynamics": "Cationic lipid", "summary": "Enters by fusion."}
+        ]
+    },
+    "path_top12_recent_advances": {
+        "title": "Advances in Genetics (TOP p659-662)",
+        "types": [
+            {"name": "DNA vaccine", "badge": "Plasmid", "hemodynamics": "Antigen made in the body", "summary": "Humoral and cellular."},
+            {"name": "Macroarray", "badge": "300 microns", "hemodynamics": "Ordinary scanner", "summary": "Larger spots."},
+            {"name": "Microarray", "badge": "Below 200 microns", "hemodynamics": "Robotics", "summary": "Thousands of spots."},
+            {"name": "Cloning", "badge": "Nuclear transfer", "hemodynamics": "Egg and donor cell", "summary": "Dolly."}
+        ]
+    },
     "path_top12_basic_concepts": {
         "title": "Types of Genes (TOP p627-628)",
         "types": [
@@ -3516,6 +3548,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_top12_amnio",
+        "title": "Needle at 17 Weeks",
+        "clue": "At 17 weeks, 25 ml of fluid is drawn from around the fetus under ultrasound.",
+        "diagnosis": "Amniocentesis",
+        "viva_pearl": "Best at 16-18 weeks; cells are cultured for 1-3 weeks (TOP p649-650)."
+    },
+    {
+        "id": "spot_top12_bubble",
+        "title": "Baby without Immunity",
+        "clue": "A child has severe combined immunodeficiency from the lack of one enzyme and is considered for gene therapy.",
+        "diagnosis": "Adenosine deaminase (ADA) deficiency",
+        "viva_pearl": "Simple always-on regulation makes it an early candidate (TOP p654)."
+    },
+    {
+        "id": "spot_top12_egg",
+        "title": "Egg Held by a Pipette",
+        "clue": "Under the microscope the chromosomes are sucked out of an unfertilized egg.",
+        "diagnosis": "Nuclear transfer for cloning",
+        "viva_pearl": "The egg is then fused with the donor cell (TOP p662)."
+    },
+    {
         "id": "spot_top12_ring",
         "title": "Circle on the Metaphase Plate",
         "clue": "A metaphase spread shows one chromosome joined into a circle.",
@@ -5233,6 +5286,28 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_top12_amnio_cvs",
+        "title": "Amniocentesis versus Chorionic Villus Sampling",
+        "table": [
+            ["Feature", "A: Amniocentesis", "B: Villus sampling"],
+            ["Weeks", "16-18", "9-12"],
+            ["Sample", "20-30 ml", "10-25 mg"],
+            ["Result", "1-3 weeks", "24-48 hours"],
+            ["Source", "TOP p649-650", "TOP p650"]
+        ]
+    },
+    {
+        "id": "comp_top12_retro_adeno",
+        "title": "Retrovirus versus Adenovirus",
+        "table": [
+            ["Feature", "A: Retrovirus", "B: Adenovirus"],
+            ["Cells", "Dividing", "Nondividing too"],
+            ["Integration", "Precise", "Inefficient"],
+            ["Lysis", "No", "Possible"],
+            ["Source", "TOP p655", "TOP p655"]
+        ]
+    },
     {
         "id": "comp_top12_ad_ar",
         "title": "Autosomal Dominant versus Recessive",

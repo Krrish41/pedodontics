@@ -8416,8 +8416,74 @@ def _svg_top12_pedigree():
     return "".join(p) + '</svg>'
 
 
+def _svg_top12_counselling():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="GENETIC COUNSELLING AND PRENATAL TESTS (TOP p649-652)")]
+    s = [("1. PEDIGREE", "From the index case up", "#38bdf8"), ("2. ANALYSE", "Mode of inheritance", "#34d399"), ("3. RISK", "Probability and burden", "#fbbf24"), ("4. DECISION", "Made by the family", "#fb923c")]
+    for i, (t, n, c) in enumerate(s):
+        x = 14 + i * 201
+        p.append(_box(x, 48, 186, 60, c, [(t, c, True), (n, "#e2e8f0", False)], 15) + (_arrow(x + 186, 78, x + 201, 78, "#94a3b8") if i < 3 else ""))
+    p.append(_panel(14, 122, 792, 212, "TIME LINE OF PREGNANCY (WEEKS)", "#a78bfa"))
+    X = lambda w: 50 + (w - 4) * 42
+    p.append(f'<path d="M{X(4)} 236 H{X(21)}" stroke="#94a3b8" stroke-width="3"/>' + "".join(f'<path d="M{X(w)} 230 V242" stroke="#94a3b8" stroke-width="2"/><text x="{X(w)}" y="259" fill="#cbd5e1" font-size="14" text-anchor="middle">{w}</text>' for w in range(4, 21, 2)))
+    for a, b, t, n, c, up in ((5.5, 6, "Ultrasound: embryo", "5 1/2 to 6", "#38bdf8", 1), (7, 8, "Heart seen", "7 to 8", "#fb7185", 0), (9, 12, "Villus sampling", "9 to 12; 10-25 mg", "#34d399", 1), (16, 18, "Amniocentesis", "16 to 18; 20-30 ml", "#fbbf24", 1), (19.8, 20.2, "Skin biopsy", "20", "#fb923c", 0)):
+        m = (X(a) + X(b)) / 2
+        p.append(f'<rect x="{X(a)}" y="226" width="{max(X(b) - X(a), 14)}" height="20" rx="5" fill="{c}"/>')
+        y = 180 if up else 290
+        p.append(f'<path d="M{m} {206 if up else 263} V{226 if up else 274}" stroke="{c}" stroke-width="1.5"/><text x="{m}" y="{y}" fill="{c}" font-size="14.5" font-weight="700" text-anchor="middle">{t}</text><text x="{m}" y="{y + 19}" fill="#e2e8f0" font-size="14" text-anchor="middle">{n}</text>')
+    p.append(_panel(14, 346, 390, 142, "RECURRENCE RISK", "#ef4444") + _lines(34, 390, ["Autosomal dominant 50%", "Autosomal recessive 25%", "Cleft lip and/or palate 4-10%", "Trisomy 21: 1%"], 15, 25))
+    p.append(_panel(416, 346, 390, 142, "BEFORE IMPLANTATION", "#38bdf8"))
+    p.append('<circle cx="484" cy="432" r="40" fill="#13223e" stroke="#7dd3fc" stroke-width="3"/>' + "".join(f'<circle cx="{484 + a}" cy="{432 + b}" r="14" fill="{c}" stroke="#0b1329" stroke-width="1.5"/>' for a, b, c in ((-14, -14, "#34d399"), (14, -14, "#34d399"), (-14, 14, "#34d399"), (14, 14, "#fbbf24"))) + _arrow(516, 446, 548, 446, "#fbbf24"))
+    p.append(_lines(562, 400, ["Polar body biopsy", "1-3 blastomeres", "Trophoblast of blastocyst"], 15, 26))
+    return "".join(p) + '</svg>'
+
+
+def _svg_top12_gene_therapy():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="HUMAN GENE THERAPY (TOP p654-657)")]
+    p.append(_panel(14, 48, 792, 196, "HOW A VIRAL VECTOR WORKS", "#38bdf8"))
+    hexa = lambda x, y, c: f'<path d="M{x} {y - 34} L{x + 30} {y - 17} V{y + 17} L{x} {y + 34} L{x - 30} {y + 17} V{y - 17} Z" fill="#13223e" stroke="{c}" stroke-width="3"/>'
+    wave = lambda x, y, c: f'<path d="M{x - 18} {y} q6 -12 12 0 t12 0 t12 0" stroke="{c}" stroke-width="4" fill="none"/>'
+    p.append(hexa(84, 142, "#ef4444") + wave(84, 142, "#ef4444") + '<text x="84" y="206" fill="#e2e8f0" font-size="14" text-anchor="middle">Virus with its</text><text x="84" y="224" fill="#e2e8f0" font-size="14" text-anchor="middle">own genes</text>')
+    p.append(_arrow(126, 142, 200, 142, "#e2e8f0") + hexa(246, 142, "#34d399") + wave(246, 142, "#34d399") + '<text x="246" y="206" fill="#e2e8f0" font-size="14" text-anchor="middle">Normal gene</text><text x="246" y="224" fill="#e2e8f0" font-size="14" text-anchor="middle">put in its place</text>')
+    p.append(_arrow(288, 142, 376, 142, "#e2e8f0") + '<ellipse cx="486" cy="150" rx="104" ry="66" fill="#3b2a4a" stroke="#c4b5fd" stroke-width="3"/><circle cx="506" cy="150" r="38" fill="#1e293b" stroke="#fbbf24" stroke-width="2.5"/>' + wave(506, 150, "#34d399") + '<text x="506" y="233" fill="#fcd34d" font-size="14" text-anchor="middle">Gene in the nucleus</text>')
+    p.append(_arrow(596, 150, 652, 150, "#e2e8f0") + _box(656, 116, 136, 68, "#34d399", [("Missing protein", "#86efac", True), ("is now made", "#e2e8f0", False)], 14.5))
+    p.append(_panel(14, 256, 480, 232, "VECTORS: GOOD AND BAD", "#fbbf24"))
+    p.append('<g fill="#fcd34d" font-size="14.5" font-weight="700"><text x="28" y="300">Vector</text><text x="156" y="300">Benefit</text><text x="326" y="300">Drawback</text></g>')
+    for i, (a, b, c) in enumerate((("Retrovirus", "Precise integration", "Needs dividing cells"), ("Adenovirus", "Nondividing cells", "Immune reaction"), ("Adeno-assoc.", "Stable", "Chromosome 19 risk"), ("Herpes S", "Nerve tumors", "May kill cells"), ("Vaccinia", "All cell types", "Old immunity"), ("Liposome", "Nonviral, fuses", "Not targeted"))):
+        y = 326 + i * 28
+        p.append(f'<text x="28" y="{y}" fill="#7dd3fc" font-size="14.5" font-weight="700">{a}</text><text x="156" y="{y}" fill="#e2e8f0" font-size="14.5">{b}</text><text x="326" y="{y}" fill="#fca5a5" font-size="14.5">{c}</text>')
+    p.append(_box(506, 256, 300, 70, "#34d399", [("BEST CANDIDATES", "#86efac", True), ("ADA, HPRT, PNP deficiency", "#e2e8f0", False)], 15))
+    p.append(_box(506, 338, 300, 70, "#a78bfa", [("ENHANCER", "#c4b5fd", True), ("50-100 bp; 10-100 times more", "#e2e8f0", False)], 15))
+    p.append(_box(506, 420, 300, 68, "#ef4444", [("ETHICS", "#fca5a5", True), ("Germline change; enhancement", "#e2e8f0", False)], 15))
+    return "".join(p) + '</svg>'
+
+
+def _svg_top12_advances():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="CLONING, DNA VACCINE AND BIOCHIP (TOP p659-662)")]
+    p.append(_panel(14, 48, 792, 206, "CLONING BY NUCLEAR TRANSFER", "#38bdf8"))
+    p.append('<circle cx="96" cy="136" r="42" fill="#3b2a4a" stroke="#c4b5fd" stroke-width="3"/><path d="M84 128 l10 12 M94 128 l-10 12 M100 134 l10 12 M110 134 l-10 12" stroke="#ef4444" stroke-width="3.5"/>' + _lines(96, 208, ["1. Unfertilized", "egg"], 14.5, 20, "#e2e8f0", "middle"))
+    p.append(_arrow(144, 136, 196, 136, "#e2e8f0") + '<circle cx="252" cy="136" r="42" fill="#3b2a4a" stroke="#c4b5fd" stroke-width="3"/><path d="M322 136 H262" stroke="#94a3b8" stroke-width="5"/><path d="M308 124 l10 10 M318 124 l-10 10" stroke="#ef4444" stroke-width="3"/>' + _lines(252, 208, ["2. Chromosomes", "sucked out"], 14.5, 20, "#e2e8f0", "middle"))
+    p.append(_arrow(336, 136, 384, 136, "#e2e8f0") + '<circle cx="438" cy="136" r="42" fill="#3b2a4a" stroke="#c4b5fd" stroke-width="3"/><circle cx="500" cy="122" r="24" fill="#1e293b" stroke="#34d399" stroke-width="3"/><circle cx="500" cy="122" r="9" fill="#34d399"/>' + _lines(462, 208, ["3. Fused with", "the donor cell"], 14.5, 20, "#e2e8f0", "middle"))
+    p.append(_arrow(530, 136, 584, 136, "#e2e8f0") + '<path d="M604 100 Q596 172 650 188 Q704 172 696 100 Z" fill="#7f1d1d" stroke="#fda4af" stroke-width="3"/><circle cx="650" cy="140" r="20" fill="#3b2a4a" stroke="#34d399" stroke-width="2.5"/><circle cx="650" cy="140" r="7" fill="#34d399"/>' + _lines(650, 208, ["4. Implanted in", "a surrogate"], 14.5, 20, "#e2e8f0", "middle"))
+    p.append(_lines(756, 122, ["Dolly:", "over 270", "attempts"], 14.5, 21, "#fcd34d", "middle"))
+    p.append(_panel(14, 266, 390, 212, "DNA VACCINE", "#34d399"))
+    for i, (t, c) in enumerate((("Plasmid DNA injected in muscle or skin", "#38bdf8"), ("Body cells make the antigen", "#34d399"), ("Humoral and cellular immunity", "#fbbf24"))):
+        p.append(_box(30, 302 + i * 52, 358, 38, c, [(t, "#e2e8f0", False)], 15) + (_arrow(209, 340 + i * 52, 209, 354 + i * 52, "#94a3b8") if i < 2 else ""))
+    p.append('<text x="209" y="465" fill="#fca5a5" font-size="14.5" text-anchor="middle">Risk: random integration</text>')
+    p.append(_panel(416, 266, 390, 212, "DNA CHIP", "#fb923c"))
+    cs = ["#ef4444", "#34d399", "#fbbf24", "#475569"]
+    p.append('<rect x="432" y="306" width="132" height="132" rx="6" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>' + "".join(f'<circle cx="{450 + a * 24}" cy="{324 + b * 24}" r="8" fill="{cs[(a * 3 + b * 5 + a * b) % 4]}"/>' for a in range(5) for b in range(5)))
+    p.append(_lines(582, 324, ["Known DNA on silicon", "Matches by base pairs", "Macro: 300 microns", "Micro: below 200", "Drug and toxin studies"], 14.5, 27))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "path_top12_counselling" in ch_id:
+        return _svg_top12_counselling()
+    if "path_top12_gene_therapy" in ch_id:
+        return _svg_top12_gene_therapy()
+    if "path_top12_recent_advances" in ch_id:
+        return _svg_top12_advances()
     if "path_top12_basic_concepts" in ch_id:
         return _svg_top12_basics()
     if "path_top12_chromosomal" in ch_id:
@@ -9222,6 +9288,18 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "path_top12_counselling": {
+        "title": "Weather Forecast",
+        "analogy": "The counsellor is like a weather forecaster: they tell the family the chance of rain and how heavy it may be. The family decides whether to travel."
+    },
+    "path_top12_gene_therapy": {
+        "title": "Delivery Truck",
+        "analogy": "The virus is a truck. Its own dangerous cargo is unloaded and a good gene is loaded. The truck must reach the right house and not crash into another one."
+    },
+    "path_top12_recent_advances": {
+        "title": "Recipe, not the Dish",
+        "analogy": "An ordinary vaccine sends the cooked dish. A DNA vaccine sends the recipe, and the body cooks it."
+    },
     "path_top12_basic_concepts": {
         "title": "Recipe and Cake",
         "analogy": "The genotype is the recipe and the phenotype is the cake. A hot oven may burn the cake, but the recipe stays the same."
@@ -10825,6 +10903,24 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "path_top12_counselling": [
+        {"q": "Amniocentesis?", "a": "16-18 weeks, 20-30 ml (TOP p649)."},
+        {"q": "Villus sampling?", "a": "9-12 weeks, 10-25 mg (TOP p650)."},
+        {"q": "Cleft lip and/or palate risk?", "a": "4-10% (TOP p652)."},
+        {"q": "Fetal cells in maternal blood?", "a": "From 33 days (TOP p650)."}
+    ],
+    "path_top12_gene_therapy": [
+        {"q": "Pioneer?", "a": "Mulligan, 1979 (TOP p654)."},
+        {"q": "ADA?", "a": "Adenosine deaminase (TOP p654)."},
+        {"q": "Enhancer length?", "a": "50-100 base pairs (TOP p656)."},
+        {"q": "Vector for nerve tumors?", "a": "Herpes S virus (TOP p655)."}
+    ],
+    "path_top12_recent_advances": [
+        {"q": "DNA vaccine contains?", "a": "Plasmid DNA (TOP p659)."},
+        {"q": "Microarray spot?", "a": "Below 200 microns (TOP p660)."},
+        {"q": "Cloning principle?", "a": "Nuclear transfer (TOP p662)."},
+        {"q": "Dolly's source cell?", "a": "Udder cell of an adult ewe (TOP p661)."}
+    ],
     "path_top12_basic_concepts": [
         {"q": "Short arm?", "a": "p arm (TOP p625)."},
         {"q": "Left-handed DNA?", "a": "Z-DNA (TOP p625)."},
