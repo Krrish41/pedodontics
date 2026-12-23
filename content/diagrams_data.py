@@ -6150,7 +6150,7 @@ def _svg_ch64_flap():
 
 
 def _svg_ch64_ranula():
-    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="MUCOCELE AND RANULA (TPD p771-773; TOP p485)")]
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="MUCOCELE AND RANULA (TPD4 p837-838; TOP p485)")]
     p.append(_panel(20, 48, 384, 392, "MUCOCELE: LOWER LIP", "#38bdf8"))
     p.append('<path d="M44 150 Q212 96 380 150 Q372 262 212 272 Q52 262 44 150 Z" fill="#f472b6" fill-opacity=".75" stroke="#9d174d" stroke-width="3"/><path d="M44 150 Q212 176 380 150" fill="none" stroke="#9d174d" stroke-width="2.5"/>')
     p.append('<ellipse cx="284" cy="206" rx="54" ry="34" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="8,5"/><circle cx="284" cy="202" r="21" fill="#7dd3fc" stroke="#0369a1" stroke-width="2.5"/><circle cx="256" cy="222" r="6" fill="#fde68a"/><circle cx="284" cy="232" r="6" fill="#fde68a"/><circle cx="312" cy="222" r="6" fill="#fde68a"/><path d="M212 132 V262" stroke="#fce7f3" stroke-width="2" stroke-dasharray="4,5"/>')
@@ -6164,7 +6164,7 @@ def _svg_ch64_ranula():
 
 
 def _svg_ch64_frenum():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="MAXILLARY FRENECTOMY AND TONGUE-TIE RELEASE (TPD p774-775)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="MAXILLARY FRENECTOMY AND TONGUE-TIE RELEASE (TPD4 p839-840)")]
     p.append(_panel(20, 48, 384, 372, "MAXILLARY LABIAL FRENUM", "#38bdf8"))
     for i, x in enumerate((36, 220)):
         p.append(f'<rect x="{x}" y="90" width="168" height="130" fill="#fda4af"/><path d="M{x} 90 H{x + 168} V120 Q{x + 84} 136 {x} 120 Z" fill="#e11d48" fill-opacity=".7"/>')
@@ -6221,7 +6221,7 @@ def _svg_ch64_osteo():
 
 
 def _svg_ch64_apico():
-    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="APICOECTOMY IN FOUR STEPS (TPD p777; TOP p496)")]
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="APICOECTOMY IN FOUR STEPS (TPD4 p842; TOP p496)")]
     for i, (t, r, c) in enumerate((("1. FILL THE CANAL", ["Lesion persists", "after root filling"], "#94a3b8"), ("2. FLAP AND WINDOW", ["Round bur holes,", "join with fissure bur"], "#38bdf8"), ("3. RESECT, CURETTE", ["Less than one-third", "of the root"], "#f43f5e"), ("4. SEAL AND CLOSE", ["Burnisher or amalgam;", "press 10 minutes"], "#34d399"))):
         x = 20 + i * 198
         m = x + 93
@@ -13373,14 +13373,14 @@ FLASHCARDS = {
         {"q": "Polyglycolic acid absorbed in?", "a": "90 days (TOP p484)."}
     ],
     "surg_ch64_mucocele_ranula": [
-        {"q": "Epstein's pearls site?", "a": "Median palatal raphe (TPD p770)."},
-        {"q": "Mucocele site?", "a": "Lower lip, lateral to the midline (TPD p771)."},
+        {"q": "Epstein's pearls site?", "a": "Median palatal raphe (TPD4 p836)."},
+        {"q": "Mucocele site?", "a": "Lower lip, lateral to the midline (TPD4 p837)."},
         {"q": "Best operation for ranula?", "a": "Marsupialization (TOP p485)."}
     ],
     "surg_ch64_frenectomy_ankyloglossia": [
-        {"q": "Frenectomy?", "a": "Complete excision of the frenum (TPD p773)."},
-        {"q": "Test for an abnormal frenum?", "a": "Blanching on lip stretching (TPD p774)."},
-        {"q": "Tongue shape in tongue-tie?", "a": "Heart-shaped on protrusion (TPD p775)."}
+        {"q": "Frenectomy?", "a": "Complete excision of the frenum (TPD4 p839)."},
+        {"q": "Test for an abnormal frenum?", "a": "Blanching on lip stretching (TPD4 p839)."},
+        {"q": "Tongue shape in tongue-tie?", "a": "Heart-shaped on protrusion (TPD4 p840)."}
     ],
     "surg_ch64_cysts_supernumerary": [
         {"q": "Cyst without epithelium?", "a": "Traumatic bone cyst (TOP p488)."},
@@ -13393,7 +13393,7 @@ FLASHCARDS = {
         {"q": "Contraindicated in the acute stage?", "a": "Curettage (TOP p494)."}
     ],
     "surg_ch64_apicoectomy": [
-        {"q": "Root removed?", "a": "Less than one-third (TPD p777)."},
+        {"q": "Root removed?", "a": "Less than one-third (TPD4 p842)."},
         {"q": "Retrofilling in TOP?", "a": "Zinc free amalgam (TOP p496)."},
         {"q": "Pressure after closure?", "a": "10 minutes (TOP p496)."}
     ],

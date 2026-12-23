@@ -2197,7 +2197,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "surg_ch64_newborn": {
-        "title": "Newborn Lesion Explorer (TPD p770)",
+        "title": "Newborn Lesion Explorer (TPD4 p836-837)",
         "types": [
             {"name": "Epstein's Pearls", "badge": "75-80 Percent", "hemodynamics": "Palatal Midline", "summary": "Trapped epithelium along the fusion line."},
             {"name": "Dental Lamina Cysts", "badge": "Ridge Crest", "hemodynamics": "First Molar Region", "summary": "Remnants of the dental lamina, often bilateral."},
@@ -2215,7 +2215,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "surg_ch64_soft_tissue_ops": {
-        "title": "Minor Surgery Explorer (TPD p771-777; TOP p485-496)",
+        "title": "Minor Surgery Explorer (TPD4 p837-842; TOP p485-496)",
         "types": [
             {"name": "Mucocele", "badge": "Excision", "hemodynamics": "Lower Lip", "summary": "Take the minor glands as well."},
             {"name": "Ranula", "badge": "Marsupialization", "hemodynamics": "Gauze 7-10 Days", "summary": "Protect the submandibular duct."},
@@ -5754,21 +5754,21 @@ SPOTTER_HOTSPOTS = [
         "title": "Blue Blister on the Lip",
         "clue": "A painless bluish translucent swelling of the lower lip, beside the midline, that burst and came back.",
         "diagnosis": "Mucocele.",
-        "viva_pearl": "Excise with the adjacent minor glands (TPD p771; TOP p485)."
+        "viva_pearl": "Excise with the adjacent minor glands (TPD4 p837; TOP p485)."
     },
     {
         "id": "spot_ch64_ranula",
         "title": "Frog Under the Tongue",
         "clue": "A blue thin walled swelling on one side of the floor of the mouth lifts the tongue.",
         "diagnosis": "Ranula.",
-        "viva_pearl": "Marsupialize; cannulate the submandibular duct (TPD p773)."
+        "viva_pearl": "Marsupialize; cannulate the submandibular duct (TPD4 p838)."
     },
     {
         "id": "spot_ch64_heart",
         "title": "Heart-Shaped Tongue",
         "clue": "The tongue tip notches in the middle when the child puts it out.",
         "diagnosis": "Ankyloglossia.",
-        "viva_pearl": "V-shaped defect closed as a Y (TPD p775)."
+        "viva_pearl": "V-shaped defect closed as a Y (TPD4 p840)."
     },
     {
         "id": "spot_ch64_infant",
@@ -8034,7 +8034,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch64_frenum",
-        "title": "Frenotomy versus Frenectomy (TPD p773)",
+        "title": "Frenotomy versus Frenectomy (TPD4 p839)",
         "table": [
             ["Extent", "Frenotomy: partial, relocation", "Frenectomy: complete excision"],
             ["Tool", "Frenotomy: scissors", "Frenectomy: incisions and sutures"]

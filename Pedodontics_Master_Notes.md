@@ -59229,8 +59229,8 @@ Draw a **primary maxillary incisor** with its **permanent successor germ palatal
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Surgery in children is complicated by developing tooth follicles, growth and unvoiced fears (TPD Reference, p770).
-- Condylar injury can restrict growth and cause ankylosis (TPD Reference, p770).
+- Surgery in children is complicated by developing tooth follicles, growth and unvoiced fears (TPD4 Reference, p836).
+- Condylar injury can restrict growth and cause ankylosis (TPD4 Reference, p836).
 - Envelope flap: crevicular incision, broad base, releasing incisions at about 100 degrees, whole papilla included, incision lines on sound bone (TOP Reference, p483).
 - Incise an abscess when the swelling points, that is, becomes a soft fluctuant mass (TOP Reference, p483).
 - Excisional biopsy: ellipse with its long axis parallel to the muscle pull; specimen in 10 percent formal saline, not water (TOP Reference, p484).
@@ -59255,7 +59255,7 @@ Draw a **primary maxillary incisor** with its **permanent successor germ palatal
 
 #### 2. Special Considerations in Children
 
-*(TPD Reference, p770)*
+*(TPD4 Reference, p836)*
 
 | Consideration | What it is | Why it matters |
 | :--- | :--- | :--- |
@@ -59361,8 +59361,8 @@ Draw the **envelope flap with two releasing incisions** (broad base, about 100 d
 
 
 ### High-Yield Viva Voce Pearls
-- Why is surgery in a child's jaws complicated? (Answer: Developing tooth follicles and growth can be affected [TPD p770].)
-- What can condylar injury cause? (Answer: Restricted growth and ankylosis [TPD p770].)
+- Why is surgery in a child's jaws complicated? (Answer: Developing tooth follicles and growth can be affected [TPD4 p836].)
+- What can condylar injury cause? (Answer: Restricted growth and ankylosis [TPD4 p836].)
 - Which flap is most common buccally? (Answer: Envelope [TOP p483].)
 - Why should the base be broad? (Answer: To maintain blood supply [TOP p483].)
 - At what angle are releasing incisions placed? (Answer: About 100 degrees, obtuse [TOP p483].)
@@ -59385,13 +59385,13 @@ Draw the **envelope flap with two releasing incisions** (broad base, about 100 d
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
 
 ### High-Yield Key Points
-- Epstein's pearls: median palatal raphe, 75 to 80 percent of newborns; dental lamina cysts: crest of the ridge; Bohn's nodules: buccal and lingual ridge (TPD Reference, p770).
-- These newborn cysts need no treatment and go within the first 3 months (TPD Reference, p770).
-- Mucocele: the most common benign salivary gland problem in childhood, usually on the lower lip lateral to the midline (TPD Reference, p771).
-- Remove the mucocele with the adjacent minor salivary glands; puncture alone recurs (TPD Reference, p771; TOP Reference, p485).
-- Ranula: a mucocele in the floor of the mouth, between the mylohyoid muscle and the lingual mucosa (TPD Reference, p771).
-- Plunging ranula passes through the mylohyoid and often needs excision of the sublingual gland (TPD Reference, p771).
-- Marsupialization is the best procedure for ranula (TOP Reference, p485); gauze stays 7 to 10 days (TPD Reference, p773).
+- Epstein's pearls: median palatal raphe, 75 to 80 percent of newborns; dental lamina cysts: crest of the ridge; Bohn's nodules: buccal and lingual ridge (TPD4 Reference, p836-837).
+- These newborn cysts need no treatment and go within the first 3 months (TPD4 Reference, p837).
+- Mucocele: the most common benign salivary gland problem in childhood, usually on the lower lip lateral to the midline (TPD4 Reference, p837).
+- Remove the mucocele with the adjacent minor salivary glands; puncture alone recurs (TPD4 Reference, p837; TOP Reference, p485).
+- Ranula: a mucocele in the floor of the mouth, between the mylohyoid muscle and the lingual mucosa (TPD4 Reference, p837).
+- Plunging ranula passes through the mylohyoid and often needs excision of the sublingual gland (TPD4 Reference, p838).
+- Marsupialization is the best procedure for ranula (TOP Reference, p485); gauze stays 7 to 10 days (TPD4 Reference, p838).
 
 > [!TIP]
 > **Clinical Pearl:** A mucocele that bursts looks cured and comes back, because the injured gland is still leaking. Whatever the technique, the gland that feeds the cyst has to come out or be sealed off.
@@ -59405,40 +59405,40 @@ Draw the **envelope flap with two releasing incisions** (broad base, about 100 d
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Discuss the clinical features and technique of removal of ranula (questionnaire item 2, *TPD Reference, p778*). Add mucocele.
-* **Short Notes (5 Marks each):** (a) Write a short note on mucocele (item 1, *TPD p778*); (b) What is the treatment of ranula? (item 4, *TOP p496*); (c) Why is enucleation contraindicated in ranula? (item 5, *TOP p496*); (d) Lesions of the newborn; (e) Eruption cyst.
+* **Long Essay (15 Marks):** Discuss the clinical features and technique of removal of ranula (questionnaire item 2, *TPD4 Reference, p843*). Add mucocele.
+* **Short Notes (5 Marks each):** (a) Write a short note on mucocele (item 1, *TPD4 p843*); (b) What is the treatment of ranula? (item 4, *TOP p496*); (c) Why is enucleation contraindicated in ranula? (item 5, *TOP p496*); (d) Lesions of the newborn; (e) Eruption cyst.
 * **Brief Answers (2 Marks each):** (1) Epstein's pearls; (2) Bohn's nodules; (3) Plunging ranula; (4) Origin of the word ranula; (5) Ducts of Rivini.
 
 ### Formal Verbatim Definitions
-> **Mucocele (TPD):** "An oral mucocele is a cavity of mucus that develops in association with the salivary glands." *(TPD Reference, p771)*
+> **Mucocele (TPD4):** "An oral mucocele is a cavity of mucus that develops in association with the salivary glands." *(TPD4 Reference, p837)*
 
-> **Ranula (TPD):** "Ranula is a mucocele in the floor of the mouth." *(TPD Reference, p771)*
+> **Ranula (TPD4):** "Ranula is a mucocele in the floor of the mouth." *(TPD4 Reference, p837)*
 
 > **Ranulas (TOP):** "Ranulas are cavities of cyst like nature located in the floor of the mouth." *(TOP Reference, p485)*
 
-> **Eruption cyst (TPD):** "The eruption cyst is a soft tissue cyst that results from a separation of the dental follicle from the crown of an erupting tooth." *(TPD Reference, p771)*
+> **Eruption cyst (TPD4):** "The eruption cyst is a soft tissue cyst that results from a separation of the dental follicle from the crown of an erupting tooth." *(TPD4 Reference, p837)*
 
-> **Natal and neonatal teeth (TPD):** "Natal teeth have been defined as those teeth present at birth, and neonatal teeth are those that erupt during the first 30 days of life." *(TPD Reference, p771)*
+> **Natal and neonatal teeth (TPD4):** "Natal teeth have been defined as those teeth present at birth, and neonatal teeth are those that erupt during the first 30 days of life." *(TPD4 Reference, p837)*
 
 
 #### 2. Lesions of the Newborn
 
-*(TPD Reference, p770)*
+*(TPD4 Reference, p836-837)*
 
 | Lesion | Site | Origin |
 | :--- | :--- | :--- |
 | **Epstein's pearls** | Median palatal raphe; **75 to 80 percent** of newborns | Epithelial remnants trapped along the fusion of the palatal halves |
 | **Dental lamina cysts** | **Crests** of the ridges, often bilateral in the first primary molar region | Remnants of the dental lamina |
 | **Bohn's nodules** | **Buccal and lingual** aspects of the ridge, away from the midline | Remnants of salivary gland epithelium |
-| **Congenital epulis** | Listed by TPD without details | |
+| **Congenital epulis** | Listed by TPD4 without details | |
 
 **Treatment:** none; the cysts usually disappear during the **first 3 months**.
 
 
 #### 3. Lesions of the Erupting Dentition
 
-* Eruption cyst, eruption hematoma, natal and neonatal teeth; occur throughout childhood with deciduous and permanent teeth *(TPD Reference, p770)*.
-* Small intraoral **hemangiomas** of the buccal mucosa and alveolar ridge should be considered: usually absent at birth, appearing within the first few months *(TPD p770)*.
+* Eruption cyst, eruption hematoma, natal and neonatal teeth; occur throughout childhood with deciduous and permanent teeth *(TPD4 Reference, p837)*.
+* Small intraoral **hemangiomas** of the buccal mucosa and alveolar ridge should be considered: usually absent at birth, appearing within the first few months *(TPD4 p837)*.
 
 ### Eruption Cyst in TOP *(TOP Reference, p485)*
 * **Looks like:** clear or blood tinged, fluid filled mass on the crest of the ridge.
@@ -59451,41 +59451,42 @@ Draw the **envelope flap with two releasing incisions** (broad base, about 100 d
 
 #### 4. Mucocele
 
-### Etiology *(TPD Reference, p771; TOP Reference, p485)*
+### Etiology *(TPD4 Reference, p837; TOP Reference, p485)*
 | Type | Mechanism | Lining |
 | :--- | :--- | :--- |
 | **Extravasation** | Trauma ruptures a minor salivary gland duct; mucin leaks into connective tissue, later walled by a fibrous capsule | **Pseudocyst**, no epithelium |
 | **Retention** | Duct partly or totally obstructed; saliva collects behind | **True cyst**, duct epithelium |
 
-### Clinical Features *(TPD p771)*
-* Well circumscribed, **bluish translucent**, fluctuant swelling (TPD adds "firm to palpation"); normal to whitish keratinized surface.
+### Clinical Features *(TPD4 p837)*
+* Well circumscribed, **bluish translucent**, fluctuant swelling (TPD4 adds "firm to palpation"); normal to whitish keratinized surface.
 * **Lower lip**, usually lateral to the midline; also buccal mucosa, ventral tongue, retromolar region, floor of the mouth.
 * Superficial lesions burst, leave shallow ulcers and heal in a few days.
 
 ### Technique of Removal
-1. Consider the **size**: **unroofing** for larger lesions, **dissection** for moderate ones *(TPD p771)*.
-2. **Approach A:** elliptical incision around the lesion, then excision *(TOP p485; TPD p771)*.
+1. Consider the **size**: **unroofing** for larger lesions, **dissection** for moderate ones *(TPD4 p837)*.
+2. **Approach A:** elliptical incision around the lesion, then excision *(TOP p485; TPD4 p837)*.
 3. **Approach B:** superficial incision over the lesion, tissue separated on either side, lesion excised *(TOP p485)*.
-4. Continue in the plane next to the capsule **down to the muscular layer** *(TPD p771)*.
+4. Continue in the plane next to the capsule **down to the muscular layer** *(TPD4 p837)*.
 5. Remove all marginal and associated **minor salivary glands** *(both books)*.
 6. Primary closure; if deep, suture **in layers** to eliminate dead space *(TOP p485)*.
 
-**Sequence in Fig. 64.1 (p772):** hold the lip, place the incision, excise with a scalpel, place sutures.
+**Sequence in Figs 64.1A to J (p838):** hold the lower lip, place the incision, excise the tissue with a scalpel, inspect the site after excision, place the sutures, examine the excised tissue, review postoperatively. TOP adds that all removed tissue is sent for histology *(TOP p484)*.
 
-### Complications *(TPD p771)*
+### Complications *(TPD4 p837)*
 * **Recurrence** is common; plain puncturing recurs *(TOP p485)*.
 * Lower lip excision may harm the **labial branches of the mental nerve**.
 
 
 #### 5. Ranula
 
-### Name and Origin *(TPD Reference, p771)*
+### Name and Origin *(TPD4 Reference, p837)*
 * From the Latin for **frog**: the raised tongue recalls the look of a frog's tongue.
 * Mostly pseudocysts from the deeper part of the **sublingual gland**; may be retention cysts of the **ducts of Rivini** (superficial part) or, less often, of **Wharton's duct**.
 
 ### Clinical Features
 | Point | Finding | Source |
 | :--- | :--- | :--- |
+| Presentation | Big swelling in the floor of the mouth, usually with **obstructive symptoms** | TPD4 p843 |
 | Infants and toddlers | **Congenital**: dilated ducts | Both |
 | Older children | Usually **traumatic** | Both |
 | Site | Sublingual space, between the **mylohyoid** and the lingual mucosa | Both |
@@ -59497,14 +59498,14 @@ Draw the **envelope flap with two releasing incisions** (broad base, about 100 d
 ### Treatment
 | Lesion | Treatment | Source |
 | :--- | :--- | :--- |
-| Small | Excision | TPD p771 |
-| Large | Observe several months until the lining is **mature**, then marsupialize | TPD p771, p773 |
-| Plunging | Often excision of the **sublingual gland** | TPD p771 |
+| Small | Excision | TPD4 p838 |
+| Large | Observe several months until the lining is **mature**, then marsupialize | TPD4 p838 |
+| Plunging | Often excision of the **sublingual gland** | TPD4 p838 |
 | Any, best procedure | **Marsupialization** | TOP p485 |
 
 **Not advised** *(TOP p485)*: simple incision and drainage **always recurs**; enucleation without rupture is practically impossible because the wall is thin, and once ruptured the lining cannot be followed.
 
-### Marsupialization Step-by-Step (Flowchart) *(TPD Reference, p773)*
+### Marsupialization Step-by-Step (Flowchart) *(TPD4 Reference, p838)*
 1. Wait until a distinct fibrous lining develops.
 2. Excise the **roof** of the pseudocyst.
 3. Drain; identify the mature lining and **suture it to the raw edge of the mucosa**.
@@ -59517,11 +59518,11 @@ Draw the **envelope flap with two releasing incisions** (broad base, about 100 d
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Midline palate** Epstein; **crest** dental lamina; **sides of the ridge** Bohn *(TPD p770)*.
-* **7 to 10 days** of gauze *(TPD p773)*.
-* **Catch question:** is a mucocele a cyst? The extravasation type is a pseudocyst; the retention type is a true cyst *(TPD p771)*.
+* **Midline palate** Epstein; **crest** dental lamina; **sides of the ridge** Bohn *(TPD4 p836-837)*.
+* **7 to 10 days** of gauze *(TPD4 p838)*.
+* **Catch question:** is a mucocele a cyst? The extravasation type is a pseudocyst; the retention type is a true cyst *(TPD4 p837)*.
 * **Catch question:** why not enucleate a ranula? The thin wall ruptures and the lining is lost *(TOP p485)*.
-* **Catch question:** which duct must be protected? The submandibular (Wharton's) duct *(TPD p773)*.
+* **Catch question:** which duct must be protected? The submandibular (Wharton's) duct *(TPD4 p838)*.
 
 
 #### 7. Must-Draw Diagram: Mucocele and Ranula
@@ -59535,16 +59536,16 @@ Draw the **elliptical excision of a lower lip mucocele** with its glands, and a 
 
 | Feature | Mucocele | Ranula |
 | --- | --- | --- |
-| Site | Lower lip, lateral to the midline (TPD p771) | Floor of the mouth (TPD p771) |
+| Site | Lower lip, lateral to the midline (TPD4 p837) | Floor of the mouth (TPD4 p837) |
 | Gland | Minor salivary glands | Sublingual, less often submandibular |
 | Cause | Trauma | Congenital in infants, traumatic later |
 | Treatment | Excision with adjacent glands | Marsupialization |
 | Nerve or duct at risk | Labial branches of the mental nerve | Submandibular duct |
 
 
-##### Ranula Treatment: TPD Reference versus TOP Reference
+##### Ranula Treatment: TPD4 Reference versus TOP Reference
 
-| Point | TPD Reference (p771-773) | TOP Reference (p485) |
+| Point | TPD4 Reference (p837-838) | TOP Reference (p485) |
 | --- | --- | --- |
 | Small | Can be excised | Enucleation practically impossible |
 | Large | Observe for months, then marsupialize and pack | Marsupialize |
@@ -59556,20 +59557,20 @@ Draw the **elliptical excision of a lower lip mucocele** with its glands, and a 
 
 
 ### High-Yield Viva Voce Pearls
-- Where are Epstein's pearls found? (Answer: Median palatal raphe [TPD p770].)
-- How common are they? (Answer: 75 to 80 percent of newborns [TPD p770].)
-- What do Bohn's nodules arise from? (Answer: Remnants of salivary gland epithelium [TPD p770].)
-- How are newborn cysts treated? (Answer: No treatment; they disappear in the first 3 months [TPD p770].)
-- Define eruption cyst. (Answer: Soft tissue cyst from separation of the dental follicle from the crown of an erupting tooth [TPD p771].)
+- Where are Epstein's pearls found? (Answer: Median palatal raphe [TPD4 p836].)
+- How common are they? (Answer: 75 to 80 percent of newborns [TPD4 p836].)
+- What do Bohn's nodules arise from? (Answer: Remnants of salivary gland epithelium [TPD4 p837].)
+- How are newborn cysts treated? (Answer: No treatment; they disappear in the first 3 months [TPD4 p837].)
+- Define eruption cyst. (Answer: Soft tissue cyst from separation of the dental follicle from the crown of an erupting tooth [TPD4 p837].)
 - When is an eruption cyst unroofed? (Answer: If painful, infected or bleeding [TOP p485].)
-- What is the commonest site of a mucocele? (Answer: Lower lip, lateral to the midline [TPD p771].)
-- Which mucocele has an epithelial lining? (Answer: The retention type [TPD p771].)
+- What is the commonest site of a mucocele? (Answer: Lower lip, lateral to the midline [TPD4 p837].)
+- Which mucocele has an epithelial lining? (Answer: The retention type [TPD4 p837].)
 - Why does a mucocele recur after puncture? (Answer: The damaged minor gland remains [TOP p485].)
-- Which nerve is at risk in lower lip excision? (Answer: Labial branches of the mental nerve [TPD p771].)
-- What does ranula mean? (Answer: Frog [TPD p771].)
-- What is a plunging ranula? (Answer: One that perforates the mylohyoid into the submental or submandibular space [TPD p771].)
+- Which nerve is at risk in lower lip excision? (Answer: Labial branches of the mental nerve [TPD4 p837].)
+- What does ranula mean? (Answer: Frog [TPD4 p837].)
+- What is a plunging ranula? (Answer: One that perforates the mylohyoid into the submental or submandibular space [TPD4 p838].)
 - What is the best procedure for ranula? (Answer: Marsupialization [TOP p485].)
-- How long is the gauze left? (Answer: 7 to 10 days [TPD p773].)
+- How long is the gauze left? (Answer: 7 to 10 days [TPD4 p838].)
 - How is the extent of a ranula estimated? (Answer: Contrast medium with lateral and postero-anterior views [TOP p485].)
 
 
@@ -59580,13 +59581,13 @@ Draw the **elliptical excision of a lower lip mucocele** with its glands, and a 
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
 
 ### High-Yield Key Points
-- Frenectomy is complete excision; frenotomy is partial removal or relocation (TPD Reference, p773).
-- The superior labial frenum is a remnant of the tectolabial bands (TPD Reference, p773).
-- Blanching of the interdental or palatal tissue on lip stretching shows an abnormal frenum (TPD Reference, p774).
-- Maxillary frenectomy is usually done after eruption of the permanent canines and lateral incisors (TPD Reference, p774).
-- Excision leaves a bell shaped defect; simple incision alone recurs (TPD Reference, p774; TOP Reference, p490).
-- Ankyloglossia: prevalence 0.1 to 10.7 percent; heart-shaped tongue on protrusion (TPD Reference, p775).
-- Lingual frenectomy: V-shaped defect closed as a Y with 5.0 chromic catgut (TPD Reference, p775).
+- Frenectomy is complete excision; frenotomy is partial removal or relocation (TPD4 Reference, p839).
+- The superior labial frenum is a remnant of the tectolabial bands (TPD4 Reference, p838).
+- Blanching of the interdental or palatal tissue on lip stretching shows an abnormal frenum (TPD4 Reference, p839).
+- Maxillary frenectomy is usually done after eruption of the permanent canines and lateral incisors (TPD4 Reference, p839).
+- Excision leaves a bell shaped defect; simple incision alone recurs (TPD4 Reference, p839; TOP Reference, p490).
+- Ankyloglossia: prevalence 0.1 to 10.7 percent; heart-shaped tongue on protrusion (TPD4 Reference, p840).
+- Lingual frenectomy: V-shaped defect closed as a Y with 5.0 chromic catgut (TPD4 Reference, p840).
 
 > [!TIP]
 > **Clinical Pearl:** Close the diastema first when you can. Surgery done after orthodontic closure lets the contracting scar hold the space shut; surgery done too early leaves a scar that can hold it open (second half added).
@@ -59600,30 +59601,30 @@ Draw the **elliptical excision of a lower lip mucocele** with its glands, and a 
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain maxillary frenectomy (questionnaire item 3, *TPD Reference, p778*). Describe the clinical implications and management of ankyloglossia (item 4).
+* **Long Essay (15 Marks):** Explain maxillary frenectomy (questionnaire item 3, *TPD4 Reference, p843*). Describe the clinical implications and management of ankyloglossia (item 4).
 * **Short Notes (5 Marks each):** (a) What is a tongue-tie? (item 3, *TOP p496*); (b) Diagnosis of an abnormal frenum; (c) Z-plasty; (d) Timing of frenectomy in midline diastema.
 * **Brief Answers (2 Marks each):** (1) Frenectomy versus frenotomy; (2) Blanching test; (3) Tectolabial bands; (4) Heart-shaped tongue; (5) Bell shaped defect.
 
 ### Formal Verbatim Definitions
-> **Superior labial frenum (TPD):** "The superior labial frenum is a triangular fold of tissue that originates in the lip and inserts into the attached gingiva at the maxillary midline." *(TPD Reference, p773)*
+> **Superior labial frenum (TPD4):** "The superior labial frenum is a triangular fold of tissue that originates in the lip and inserts into the attached gingiva at the maxillary midline." *(TPD4 Reference, p838)*
 
-> **Frenectomy and frenotomy (TPD):** "Frenectomy is the complete excision of the frenum and the term frenotomy indicates a partial removal (a relocation)." *(TPD Reference, p773)*
+> **Frenectomy and frenotomy (TPD4):** "Frenectomy is the complete excision of the frenum and the term frenotomy indicates a partial removal (relocation)." *(TPD4 Reference, p839)*
 
-> **Ankyloglossia (TPD):** "Ankyloglossia is a developmental anomaly of the tongue characterized by a prominent lingual frenum attached high on the lingual alveolar ridge, the thick lingual frenum resulting in limitation of tongue movement (partial ankyloglossia) or by the tongue appearing to be fused to the floor of the mouth (total ankyloglossia)." *(TPD Reference, p775)*
+> **Ankyloglossia (TPD4):** "Ankyloglossia is a developmental anomaly of the tongue characterized by a prominent lingual frenum attached high on the lingual alveolar ridge, the thick lingual frenum resulting in limitation of tongue movement (partial ankyloglossia) or by the tongue appearing to be fused to the floor of the mouth (total ankyloglossia)." *(TPD4 Reference, p840)*
 
 TOP describes the maxillary labial frenum as a band of **fibroelastic tissue** in the midline whose high attachment may cause the diastema to persist *(TOP Reference, p490)*.
 
 
 #### 2. Maxillary Frenum: Etiology, Features and Diagnosis
 
-### Etiology *(TPD Reference, p773)*
+### Etiology *(TPD4 Reference, p839)*
 The attachment normally moves **apically** as the alveolar process grows. If this migration fails, an abnormal attachment remains between the central incisors.
 
-### Clinical Features *(TPD p773)*
+### Clinical Features *(TPD4 p839)*
 * Prominent frenum: a common finding, a concern mainly with a **diastema**.
 * Interference with oral hygiene, esthetics and psychological reasons add to the need for treatment.
 
-### Diagnosis *(TPD p774)*
+### Diagnosis *(TPD4 p839)*
 | Sign | What it means |
 | :--- | :--- |
 | Excessively wide, or attached close to the gingival margin | Abnormal frenum |
@@ -59635,13 +59636,13 @@ The attachment normally moves **apically** as the alveolar process grows. If thi
 #### 3. Indications and Timing
 
 ### Indications
-| TPD Reference (p774) | TOP Reference (p490) |
+| TPD4 Reference (p839) | TOP Reference (p490) |
 | :--- | :--- |
 | Restricts lip movement | Gingival recession |
 | Prevents closure of a midline diastema | Diastema formation |
 | Prevents mechanical tooth cleansing | Accumulation of debris by reflection and opening of the sulcus |
 
-### Timing with a Midline Diastema *(TPD p774)*
+### Timing with a Midline Diastema *(TPD4 p839)*
 1. **Close the space first** orthodontically, then remove the frenum and retain: wound contraction helps retention.
 2. **Remove before the end** of active treatment, when the frenum may inhibit closure.
 
@@ -59650,7 +59651,7 @@ In both, usually **after eruption of the permanent canines and lateral incisors*
 
 #### 4. Maxillary Frenectomy: Technique
 
-### Simple Frenectomy (Flowchart) *(TPD Reference, p774)*
+### Simple Frenectomy (Flowchart) *(TPD4 Reference, p839)*
 1. Incise across the **base** of the frenum at its attachment to the **incisive papilla**.
 2. Dissect down to the **periosteum**.
 3. Extend on both sides of the frenum to its attachment on the labial mucosa.
@@ -59659,7 +59660,7 @@ In both, usually **after eruption of the permanent canines and lateral incisors*
 6. Close the labial flaps with **5.0 chromic catgut**.
 7. The **diamond shaped defect** in the attached gingiva heals by **secondary intention**.
 
-### Z-Plasty *(TPD p774)*
+### Z-Plasty *(TPD4 p839)*
 Excise the frenum, make **two oblique incisions** down to periosteum, raise the triangular flaps and suture them in a **reverse position** with interrupted sutures.
 
 ### TOP Technique *(TOP Reference, p490)*
@@ -59668,15 +59669,15 @@ Excise the frenum, make **two oblique incisions** down to periosteum, raise the 
 * Excise the tissue; deepen the vestibule if it is shallow.
 * Suture; a **periodontal pack** may cover the raw surface and is removed after **2 weeks**.
 
-[NOTE] **Depth differs:** TPD dissects to periosteum, TOP carries the incision to bone.
+[NOTE] **Depth differs:** TPD4 dissects to periosteum, TOP carries the incision to bone.
 
 
 #### 5. Ankyloglossia: Features and Surgery
 
-### Diagnosis *(TPD Reference, p775)*
+### Diagnosis *(TPD4 Reference, p840)*
 Observation and history are sufficient. Short, thick frenum with decreased mobility; **heart-shaped tongue** on protrusion. Prevalence **0.1 to 10.7 percent**.
 
-### Clinical Implications *(TPD p775)*
+### Clinical Implications *(TPD4 p840)*
 | Area | Effect |
 | :--- | :--- |
 | Feeding | More **nipple pain** in mothers |
@@ -59686,30 +59687,32 @@ Observation and history are sufficient. Short, thick frenum with decreased mobil
 | Jaws | Hypothesis: low tongue, maxillary hypodevelopment, mandibular prognathism, **class III** |
 | Prosthesis | Dislodges a denture |
 
-### Frenotomy (Flowchart) *(TPD p775)*
+### Frenotomy (Flowchart) *(TPD4 p840)*
 1. Not much discomfort; "may be performed with anesthesia in children below 1 year of age" (as printed).
 2. Stabilize the tongue with **gauze**.
 3. Cut with **straight scissors**, one or several cuts.
 4. Cut in the **uppermost free part** of the frenum and extend posteriorly **close to the tongue** until mobility is sufficient.
 5. Hemostats can be used for hemostasis.
 
-### Frenectomy (Flowchart) *(TPD p775)*
+### Frenectomy (Flowchart) *(TPD4 p840)*
 1. Cut the frenum from its **alveolar ridge** attachment.
 2. Make parallel incisions along the frenum; remove the band.
 3. Relieving incisions at the junction of the floor of the mouth and the tongue surface.
 4. The defect forms a **"V"**, apex towards the tip of the tongue.
 5. Undermine the edges and close as a **"Y"** with **5.0 chromic catgut**.
 
-**Z-plasty** is also shown for the tongue *(Fig. 64.5, p776)*. Results shown: better elevation and protrusion *(Fig. 64.4, p776)*.
+**Z-plasty** is also shown for the tongue *(Figs 64.4A and B, p840)*. The case in Figs 64.5A to H *(p841)* shows a heart-shaped tongue, high frenal attachment and restricted elevation, then an **elliptical incision** and relief of the attachment, with better elevation and protrusion afterwards.
+
+[NOTE] **Figure references, as printed:** the frenectomy flowchart points to the Z-plasty drawings (Fig. 64.4) and the frenotomy flowchart points to the elliptical incision case (Fig. 64.5). Learn the steps from the flowcharts.
 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Bell** after maxillary excision, **diamond** in the attached gingiva, **V to Y** under the tongue *(TPD p774-775)*.
-* **Catch question:** why operate after orthodontic closure? Wound contraction helps retention *(TPD p774)*.
-* **Catch question:** which teeth should have erupted first? Permanent canines and lateral incisors *(TPD p774)*.
-* **Catch question:** a W-shaped alveolar process means what? Incomplete fusion of the intermaxillary suture *(TPD p774)*.
-* **Unsure:** "with anesthesia ... below 1 year" may be a misprint for "without"; the page is clear, so it is quoted as printed *(TPD p775)*.
+* **Bell** after maxillary excision, **diamond** in the attached gingiva, **V to Y** under the tongue *(TPD4 p839-840)*.
+* **Catch question:** why operate after orthodontic closure? Wound contraction helps retention *(TPD4 p839)*.
+* **Catch question:** which teeth should have erupted first? Permanent canines and lateral incisors *(TPD4 p839)*.
+* **Catch question:** a W-shaped alveolar process means what? Incomplete fusion of the intermaxillary suture *(TPD4 p839)*.
+* **Unsure:** "with anesthesia ... below 1 year" may be a misprint for "without"; the page is clear, so it is quoted as printed *(TPD4 p840)*.
 
 
 #### 7. Must-Draw Diagram: Two Frenectomies
@@ -59719,7 +59722,7 @@ Draw the **maxillary midline** with the frenum outlined and the bell and diamond
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Frenotomy versus Frenectomy (TPD p773-775)
+##### Frenotomy versus Frenectomy (TPD4 p839-840)
 
 | Feature | Frenotomy | Frenectomy |
 | --- | --- | --- |
@@ -59734,21 +59737,21 @@ Draw the **maxillary midline** with the frenum outlined and the bell and diamond
 
 
 ### High-Yield Viva Voce Pearls
-- Define frenectomy. (Answer: Complete excision of the frenum [TPD p773].)
-- What is frenotomy? (Answer: Partial removal, a relocation [TPD p773].)
-- What is the embryonal origin of the labial frenum? (Answer: Tectolabial bands [TPD p773].)
-- How is an abnormal frenum tested? (Answer: Stretch the lip and look for movement and blanching [TPD p774].)
-- What does a W-shaped alveolar process suggest? (Answer: Incomplete fusion of the intermaxillary suture [TPD p774].)
-- When is maxillary frenectomy done? (Answer: Usually after eruption of permanent canines and lateral incisors [TPD p774].)
-- What advantage comes from operating after space closure? (Answer: Wound contraction helps retention [TPD p774].)
-- What defect results from excision? (Answer: Bell shaped [TPD p774; TOP p490].)
-- How does the attached gingival defect heal? (Answer: Secondary intention [TPD p774].)
+- Define frenectomy. (Answer: Complete excision of the frenum [TPD4 p839].)
+- What is frenotomy? (Answer: Partial removal, a relocation [TPD4 p839].)
+- What is the embryonal origin of the labial frenum? (Answer: Tectolabial bands [TPD4 p838].)
+- How is an abnormal frenum tested? (Answer: Stretch the lip and look for movement and blanching [TPD4 p839].)
+- What does a W-shaped alveolar process suggest? (Answer: Incomplete fusion of the intermaxillary suture [TPD4 p839].)
+- When is maxillary frenectomy done? (Answer: Usually after eruption of permanent canines and lateral incisors [TPD4 p839].)
+- What advantage comes from operating after space closure? (Answer: Wound contraction helps retention [TPD4 p839].)
+- What defect results from excision? (Answer: Bell shaped [TPD4 p839; TOP p490].)
+- How does the attached gingival defect heal? (Answer: Secondary intention [TPD4 p839].)
 - Why is simple incision avoided? (Answer: High recurrence [TOP p490].)
-- What is Z-plasty? (Answer: Excision with two oblique incisions and triangular flaps sutured in reverse position [TPD p774].)
-- Define ankyloglossia. (Answer: Developmental anomaly with a prominent lingual frenum attached high on the lingual ridge, limiting tongue movement [TPD p775].)
-- What is its prevalence? (Answer: 0.1 to 10.7 percent [TPD p775].)
-- What shape is the protruded tongue? (Answer: Heart [TPD p775].)
-- How is the lingual frenectomy wound closed? (Answer: V defect closed as a Y with 5.0 chromic catgut [TPD p775].)
+- What is Z-plasty? (Answer: Excision with two oblique incisions and triangular flaps sutured in reverse position [TPD4 p839].)
+- Define ankyloglossia. (Answer: Developmental anomaly with a prominent lingual frenum attached high on the lingual ridge, limiting tongue movement [TPD4 p840].)
+- What is its prevalence? (Answer: 0.1 to 10.7 percent [TPD4 p840].)
+- What shape is the protruded tongue? (Answer: Heart [TPD4 p840].)
+- How is the lingual frenectomy wound closed? (Answer: V defect closed as a Y with 5.0 chromic catgut [TPD4 p840].)
 
 
 ---
@@ -59964,7 +59967,7 @@ Draw **marsupialization beside enucleation** of a dentigerous cyst, and the **SL
 > **Osteomyelitis (TOP):** "Osteomyelitis is the inflammation of the soft tissue of the bone marrow spaces of the spongiosa and the haversian system of the cortex." *(TOP Reference, p493)*
 
 * **Site:** maxilla more than mandible in **infants**; mandible more in **adults** *(TOP p493)*.
-* TPD Ch 64 does not cover osteomyelitis; this topic is from TOP only.
+* TPD4 Ch 64 does not cover osteomyelitis; this topic is from TOP only.
 
 
 #### 2. Acute Osteomyelitis in Infants
@@ -60096,12 +60099,12 @@ Draw a **time line** from acute infection to sequestrum with the ten day radiogr
 **Category:** Oral Surgery and Trauma | **Standard:** 10-Mark Essay Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- Removal of the apical portion of the root with curettage of the periapical lesion (TPD Reference, p777).
+- Removal of the apical portion of the root with curettage of the periapical lesion (TPD4 Reference, p841).
 - Considered when a lesion or discomfort persists after conventional root canal treatment (TOP Reference, p494).
-- Contraindicated with systemic disease, deep pockets, grade three mobility and uncorrected traumatic occlusion (TPD Reference, p777).
-- Flap extends at least one tooth on either side (TPD Reference, p777).
-- Section less than one-third of the root length (TPD Reference, p777).
-- Seal: hot burnisher (TPD Reference, p777) or zinc free amalgam retrofilling (TOP Reference, p496).
+- Contraindicated with systemic disease, deep pockets, grade three mobility and uncorrected traumatic occlusion (TPD4 Reference, p842).
+- Flap extends at least one tooth on either side (TPD4 Reference, p842).
+- Section less than one-third of the root length (TPD4 Reference, p842).
+- Seal: hot burnisher (TPD4 Reference, p842) or zinc free amalgam retrofilling (TOP Reference, p496).
 - Press firmly for 10 minutes after closure (TOP Reference, p496).
 
 > [!TIP]
@@ -60121,26 +60124,28 @@ Draw a **time line** from acute infection to sequestrum with the ten day radiogr
 * **Brief Answers (2 Marks each):** (1) Purpose of the bevel; (2) How much root is removed? (3) Ochsenbein-Luebke flap.
 
 ### Formal Verbatim Definitions
-> **Apicoectomy (TPD):** "Apicoectomy is the term used for surgery involving the root apex to treat the apical infection. It is the removal of the apical portion of the root and curettage of periapical necrotic, granulomatous, inflammatory or cystic lesions." *(TPD Reference, p777)*
+> **Apicoectomy (TPD4):** "Apicoectomy is the term used for surgery involving the root apex to treat the apical infection. It is the removal of the apical portion of the root and curettage of periapical necrotic, granulomatous, inflammatory or cystic lesions." *(TPD4 Reference, p841)*
 
 > **Apicoectomy (TOP):** "Apicoectomy is the root resection or root amputation." *(TOP Reference, p494)*
 
 
 #### 2. Indications and Contraindications
 
-### Indications *(TPD Reference, p777)*
+### Indications *(TPD4 Reference, p841-842)*
 1. Apical anomalies: intracanal calcifications, dilacerations, open apex.
 2. Broken instruments or overfillings.
 3. Fracture of the **apical third**.
 4. Periapical granuloma or cyst.
-5. Draining sinus tract, not responsive to root canal treatment.
+5. Draining sinus tract, or a tooth nonresponsive to root canal treatment.
 6. Sealer or filling extended beyond the apex.
+
+[NOTE] **Print point:** TPD4 runs items 3 and 4 together ("Fracture of apical-third of the root formation of periapical granuloma or cyst", p841). They are two separate indications, as the 3rd edition lists them *(TPD Reference, p777)*.
 
 ### TOP: Two Clinical Situations *(TOP Reference, p494)*
 1. **Mechanical problem** during conventional treatment, such as apical discharge or perforation: the untreated apical portion is removed.
 2. Unsuccessfully treated **apical accessory canal**: apicoectomy removes it; failure is rare.
 
-### Contraindications *(TPD p777)*
+### Contraindications *(TPD4 p842)*
 1. Systemic diseases.
 2. Deep periodontal pockets and **grade three mobility**.
 3. Traumatic occlusion that cannot be corrected.
@@ -60149,7 +60154,7 @@ Draw a **time line** from acute infection to sequestrum with the ten day radiogr
 
 #### 3. Technique Step-by-Step
 
-### TPD Flowchart *(TPD Reference, p777)*
+### TPD4 Flowchart *(TPD4 Reference, p842)*
 1. Asepsis and isolation.
 2. Local anesthesia by infiltration.
 3. Incision design.
@@ -60161,6 +60166,8 @@ Draw a **time line** from acute infection to sequestrum with the ten day radiogr
 9. Remove granulation tissue with angulated curettes.
 10. Seal the root tip with a **hot burnisher**.
 11. Close the flap and suture.
+
+**Case in Figs 64.6A to G (p842):** chronic periapical abscess and subluxation after trauma to 21; access cavity; serosanguineous discharge from the canal; working length, master cone and obturation; apicoectomy with periapical curettage; review at **two weeks**.
 
 ### TOP Technique *(TOP Reference, p496)*
 1. Complete the root canal filling; decide the level that removes **any unfilled canal** and gives access to the cyst or granuloma.
@@ -60187,10 +60194,10 @@ Draw a **time line** from acute infection to sequestrum with the ten day radiogr
 
 #### 5. High-Yield Viva Pearls & Rapid Review
 
-* **Less than one-third** of the root *(TPD p777)*.
+* **Less than one-third** of the root *(TPD4 p842)*.
 * **10 minutes** of pressure *(TOP p496)*.
 * **Catch question:** purpose of the operation when there is no cyst or perforation? To make a bevel for retrograde filling *(TOP p496)*.
-* **Catch question:** when is the root canal filled? Before the resection in both books *(TPD p778, Fig. 64.6G; TOP p496)*.
+* **Catch question:** when is the root canal filled? Before the resection in both books *(TPD4 p842, Fig. 64.6G; TOP p496)*.
 
 
 #### 6. Must-Draw Diagram: Apicoectomy in Four Steps
@@ -60200,9 +60207,9 @@ Draw four incisors in sequence: **lesion and filled canal**, **flap and bony win
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Apicoectomy: TPD Reference versus TOP Reference
+##### Apicoectomy: TPD4 Reference versus TOP Reference
 
-| Point | TPD Reference (p777) | TOP Reference (p494-496) |
+| Point | TPD4 Reference (p842) | TOP Reference (p494-496) |
 | --- | --- | --- |
 | Level of cut | Less than one-third of the root | Enough to remove the unfilled canal |
 | Shape of cut | Horizontal | Bevel, inclination varies |
@@ -60216,16 +60223,16 @@ Draw four incisors in sequence: **lesion and filled canal**, **flap and bony win
 
 
 ### High-Yield Viva Voce Pearls
-- Define apicoectomy. (Answer: Removal of the apical portion of the root and curettage of the periapical lesion [TPD p777].)
-- Name four indications. (Answer: Broken instrument, apical third fracture, granuloma or cyst, sinus not responsive to root canal treatment [TPD p777].)
-- Name four contraindications. (Answer: Systemic disease, deep pockets with grade three mobility, uncorrected traumatic occlusion, nonresponsive acute infection [TPD p777].)
-- Which root anomalies are indications? (Answer: Calcified canals, dilaceration, open apex [TPD p777].)
+- Define apicoectomy. (Answer: Removal of the apical portion of the root and curettage of the periapical lesion [TPD4 p841].)
+- Name four indications. (Answer: Broken instrument, apical third fracture, granuloma or cyst, draining sinus or no response to root canal treatment [TPD4 p841].)
+- Name four contraindications. (Answer: Systemic disease, deep pockets with grade three mobility, uncorrected traumatic occlusion, nonresponsive acute infection [TPD4 p842].)
+- Which root anomalies are indications? (Answer: Calcified canals, dilaceration, open apex [TPD4 p841].)
 - What are TOP's two clinical situations? (Answer: A mechanical problem in treatment and an untreated apical accessory canal [TOP p494].)
-- Name the submarginal flap. (Answer: Ochsenbein-Luebke [TPD p777].)
-- How far does the flap extend? (Answer: At least one tooth on either side [TPD p777].)
-- How is the bony window made? (Answer: Round bur holes joined with a straight fissure bur [TPD p777].)
-- How much root is removed? (Answer: Less than one-third [TPD p777].)
-- How does TPD seal the tip? (Answer: Hot burnisher [TPD p777].)
+- Name the submarginal flap. (Answer: Ochsenbein-Luebke [TPD4 p842].)
+- How far does the flap extend? (Answer: At least one tooth on either side [TPD4 p842].)
+- How is the bony window made? (Answer: Round bur holes joined with a straight fissure bur [TPD4 p842].)
+- How much root is removed? (Answer: Less than one-third [TPD4 p842].)
+- How does TPD4 seal the tip? (Answer: Hot burnisher [TPD4 p842].)
 - Which retrofilling material does TOP name first? (Answer: Zinc free amalgam [TOP p496].)
 - Why bevel the root? (Answer: Access and visibility for retrograde filling [TOP p496].)
 - How is bleeding in the bone controlled? (Answer: Pressure, epinephrine pledgets, crushing the bleeding points [TOP p496].)
@@ -81989,16 +81996,16 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 | **Drainage** | When the swelling points; anesthetize around it | TOP p483 |
 | **Biopsy** | Ellipse along the muscle pull; 10% formal saline | TOP p484 |
 | **Sutures** | Gut 70 days, polyglycolic acid 90 days, nylon non-resorbable | TOP p484 |
-| **Newborn cysts** | Epstein midline, dental lamina crest, Bohn sides; gone in 3 months | TPD p770 |
-| **Mucocele** | Lower lip; excise with minor glands; mental nerve at risk | TPD p771; TOP p485 |
-| **Ranula** | Marsupialize; gauze 7-10 days; plunging passes the mylohyoid | TPD p771-773; TOP p485 |
-| **Labial frenectomy** | Blanching test; after canines and laterals; bell shaped defect | TPD p774 |
-| **Ankyloglossia** | 0.1-10.7%; heart-shaped tongue; V to Y | TPD p775 |
+| **Newborn cysts** | Epstein midline, dental lamina crest, Bohn sides; gone in 3 months | TPD4 p836-837 |
+| **Mucocele** | Lower lip; excise with minor glands; mental nerve at risk | TPD4 p837; TOP p485 |
+| **Ranula** | Marsupialize; gauze 7-10 days; plunging passes the mylohyoid | TPD4 p838; TOP p485 |
+| **Labial frenectomy** | Blanching test; after canines and laterals; bell shaped defect | TPD4 p839 |
+| **Ankyloglossia** | 0.1-10.7%; heart-shaped tongue; V to Y | TPD4 p840 |
 | **Cysts** | Marsupialize if very large or tooth useful; otherwise enucleate | TOP p488 |
 | **Traumatic bone cyst** | No epithelium; curette to fresh bleeding | TOP p488-490 |
 | **Supernumerary** | SLOB; occlusal film; plate after palatal removal | TOP p490 |
 | **Osteomyelitis** | Infant maxilla; S. aureus; ten days silent; no curettage when acute | TOP p493-494 |
-| **Apicoectomy** | Less than one-third; burnisher or zinc free amalgam | TPD p777; TOP p496 |
+| **Apicoectomy** | Less than one-third; burnisher or zinc free amalgam | TPD4 p842; TOP p496 |
 
 
 #### 55. Master Matrix: Medical Emergencies in Dental Practice (Chapter 66)

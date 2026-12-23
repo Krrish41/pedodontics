@@ -1193,16 +1193,16 @@ CHAPTERS = [
 | **Drainage** | When the swelling points; anesthetize around it | TOP p483 |
 | **Biopsy** | Ellipse along the muscle pull; 10% formal saline | TOP p484 |
 | **Sutures** | Gut 70 days, polyglycolic acid 90 days, nylon non-resorbable | TOP p484 |
-| **Newborn cysts** | Epstein midline, dental lamina crest, Bohn sides; gone in 3 months | TPD p770 |
-| **Mucocele** | Lower lip; excise with minor glands; mental nerve at risk | TPD p771; TOP p485 |
-| **Ranula** | Marsupialize; gauze 7-10 days; plunging passes the mylohyoid | TPD p771-773; TOP p485 |
-| **Labial frenectomy** | Blanching test; after canines and laterals; bell shaped defect | TPD p774 |
-| **Ankyloglossia** | 0.1-10.7%; heart-shaped tongue; V to Y | TPD p775 |
+| **Newborn cysts** | Epstein midline, dental lamina crest, Bohn sides; gone in 3 months | TPD4 p836-837 |
+| **Mucocele** | Lower lip; excise with minor glands; mental nerve at risk | TPD4 p837; TOP p485 |
+| **Ranula** | Marsupialize; gauze 7-10 days; plunging passes the mylohyoid | TPD4 p838; TOP p485 |
+| **Labial frenectomy** | Blanching test; after canines and laterals; bell shaped defect | TPD4 p839 |
+| **Ankyloglossia** | 0.1-10.7%; heart-shaped tongue; V to Y | TPD4 p840 |
 | **Cysts** | Marsupialize if very large or tooth useful; otherwise enucleate | TOP p488 |
 | **Traumatic bone cyst** | No epithelium; curette to fresh bleeding | TOP p488-490 |
 | **Supernumerary** | SLOB; occlusal film; plate after palatal removal | TOP p490 |
 | **Osteomyelitis** | Infant maxilla; S. aureus; ten days silent; no curettage when acute | TOP p493-494 |
-| **Apicoectomy** | Less than one-third; burnisher or zinc free amalgam | TPD p777; TOP p496 |"""
+| **Apicoectomy** | Less than one-third; burnisher or zinc free amalgam | TPD4 p842; TOP p496 |"""
             },
             {
                 "title": "55. Master Matrix: Medical Emergencies in Dental Practice (Chapter 66)",
