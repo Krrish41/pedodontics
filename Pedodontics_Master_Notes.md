@@ -263,175 +263,177 @@
 258. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
 259. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
 260. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
-261. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
-262. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-263. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
-264. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
-265. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
-266. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
-267. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
-268. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
-269. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
-270. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-271. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-272. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-273. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-274. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-275. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-276. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-277. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-278. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-279. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-280. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-281. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-282. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-283. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-284. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
-285. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
-286. [Gingivitis in Children: Stages and Types](#ging_ch58_stages_types) - *Gingiva and Periodontium*
-287. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
-288. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
-289. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
-290. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
-291. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
-292. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
-293. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
-294. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
-295. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
-296. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
-297. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
-298. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
-299. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
-300. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
-301. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
-302. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
-303. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
-304. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
-305. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
-306. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
-307. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
-308. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-309. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-310. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-311. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-312. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-313. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-314. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-315. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
-316. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
-317. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
-318. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
-319. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
-320. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
-321. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-322. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-323. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-324. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-325. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
-326. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
-327. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
-328. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
-329. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
-330. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
-331. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
-332. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
-333. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
-334. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
-335. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
-336. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
-337. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
-338. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
-339. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
-340. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
-341. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
-342. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
-343. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
-344. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
-345. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
-346. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
-347. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
-348. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
-349. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
-350. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
-351. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
-352. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
-353. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
-354. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
-355. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
-356. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
-357. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
-358. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
-359. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
-360. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
-361. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
-362. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
-363. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
-364. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
-365. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
-366. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
-367. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
-368. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
-369. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
-370. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
-371. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
-372. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
-373. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
-374. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
-375. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
-376. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
-377. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
-378. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
-379. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
-380. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
-381. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
-382. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
-383. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
-384. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
-385. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
-386. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
-387. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
-388. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
-389. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
-390. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
-391. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
-392. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
-393. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
-394. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
-395. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
-396. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
-397. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
-398. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
-399. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
-400. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
-401. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
-402. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
-403. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
-404. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
-405. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
-406. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
-407. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
-408. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
-409. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
-410. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
-411. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
-412. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
-413. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
-414. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
-415. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
-416. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
-417. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
-418. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
-419. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
-420. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
-421. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
-422. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
-423. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
-424. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
-425. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
-426. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
-427. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
-428. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
-429. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+261. [Zirconia Crowns: History, Properties, Indications and Crown Systems](#resto_ch82_zirconia_material) - *Restorative Dentistry*
+262. [Zirconia Crowns: Tooth Preparation, Cementation, Modification and Limits](#resto_ch82_zirconia_technique) - *Restorative Dentistry*
+263. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
+264. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
+265. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+266. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+267. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+268. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+269. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
+270. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
+271. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
+272. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
+273. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+274. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+275. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+276. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+277. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+278. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+279. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+280. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+281. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+282. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+283. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+284. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+285. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+286. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
+287. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
+288. [Gingivitis in Children: Stages and Types](#ging_ch58_stages_types) - *Gingiva and Periodontium*
+289. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
+290. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
+291. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
+292. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
+293. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
+294. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
+295. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
+296. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
+297. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
+298. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
+299. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
+300. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
+301. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
+302. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
+303. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
+304. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
+305. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
+306. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
+307. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
+308. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
+309. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
+310. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+311. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+312. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+313. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+314. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+315. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+316. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+317. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
+318. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
+319. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
+320. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
+321. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
+322. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
+323. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+324. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+325. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+326. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+327. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
+328. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
+329. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
+330. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
+331. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
+332. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
+333. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
+334. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
+335. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
+336. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
+337. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
+338. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
+339. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
+340. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
+341. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
+342. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
+343. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
+344. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
+345. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
+346. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
+347. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
+348. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
+349. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
+350. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
+351. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
+352. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
+353. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
+354. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
+355. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
+356. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
+357. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
+358. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
+359. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
+360. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
+361. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
+362. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
+363. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
+364. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
+365. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
+366. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
+367. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
+368. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
+369. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
+370. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
+371. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
+372. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
+373. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
+374. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
+375. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
+376. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
+377. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
+378. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
+379. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
+380. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
+381. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
+382. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
+383. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
+384. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
+385. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
+386. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
+387. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
+388. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
+389. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
+390. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
+391. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
+392. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
+393. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
+394. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
+395. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
+396. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
+397. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
+398. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
+399. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
+400. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
+401. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
+402. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
+403. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
+404. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
+405. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
+406. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
+407. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
+408. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
+409. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
+410. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
+411. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
+412. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
+413. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
+414. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
+415. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
+416. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
+417. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
+418. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
+419. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
+420. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
+421. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
+422. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
+423. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
+424. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
+425. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
+426. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
+427. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
+428. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
+429. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
+430. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
+431. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -45643,6 +45645,375 @@ Draw the **shell crown sequence** (cast, build-up, positioner, seating) and a **
 
 ---
 
+<a id='resto_ch82_zirconia_material'></a>
+## Zirconia Crowns: History, Properties, Indications and Crown Systems
+**Category:** Restorative Dentistry | **Standard:** Long Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Zirconia is zirconium dioxide, ZrO2, also named "ceramic steel" (TPD4 Reference, p1036).
+- Prefabricated crowns are monolith, yttrium-stabilized, and either milled or injection molded (TPD4 p1035).
+- EZPEDO: founded 2006, prototype 2007, first crown fitted 2008, sold 2010, renamed Sprig 2017 (TPD4 p1035).
+- NuSmile and Kinder Krowns zirconia: 2012. Kids-e-Crown, first Indian crown: 2017 (TPD4 p1035).
+- Fracture needs about 5 and 10 times the mean maximum molar biting force at 10 to 12 years (TPD4 p1036).
+- Indicated in nickel allergy, where a stainless steel crown is contraindicated (TPD4 p1036).
+- At least 2 mm of supragingival healthy tooth structure is needed (TPD4 p1036).
+- Contraindicated: crowding, uncooperative child, subgingival soft caries, soldering needed on the crown (TPD4 p1036).
+
+> [!TIP]
+> **Clinical Pearl:** If a space maintainer or orthodontic appliance must be soldered to the crown, zirconia is the wrong crown: choose stainless steel (TPD4 p1036).
+
+> [!NOTE]
+> **Layman's Intuition — Porcelain Cup, Steel Heart:**
+> It looks like a white cup but behaves like steel. You can sterilize it and chew on it, but like any cup it breaks if you knock it the wrong way.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** What are preformed zirconia crowns? Describe their properties, indications, contraindications and the systems available.
+* **Short Notes (5 Marks each):** (a) Pre-formed zirconia crowns in pediatric dentistry (*TPD4 questionnaire, p1039*); (b) Indications and contraindications of zirconia crowns (*TPD4 questionnaire, p1039*); (c) Properties of zirconia.
+* **Brief Answers (2 Marks each):** (1) Ceramic steel; (2) Zir-Lock Ultra; (3) NuSmile Try-In crown; (4) Kids-e-Crown; (5) Mid-size Kinder Krowns.
+
+
+#### 2. Definition and Need
+
+*(TPD4 Reference, p1035-1036)*
+
+* **Zirconia:** "Zirconia (zirconium dioxide, ZrO2), also named as "ceramic steel", has optimum properties for dental use - superior toughness, strength, and fatigue resistance, in addition to excellent wear properties and biocompatibility." *(p1036)*
+* **The crowns:** "Prefabricated monolith zirconia crowns are made of yttrium-stabilized zirconium and are either milled or injection molded." *(p1035)*
+
+### Why They Were Needed (p1035)
+
+1. Esthetic treatment of severely decayed primary teeth is one of the greatest challenges to pediatric dentists.
+2. In the last half century the emphasis shifted from **extraction to restoration**.
+3. Early **stainless steel crowns** were functional but unesthetic, so their use was limited to posterior teeth.
+4. Parents expect a higher esthetic standard. Full coverage must give an **esthetic appearance** as well as **function and durability**.
+5. Preformed zirconia crowns are being evaluated as an alternative to preformed steel, preveneered and strip crowns: superior biocompatibility, tooth color, adequate mechanical strength and toughness, and good chemical and dimensional stability.
+
+
+#### 3. History
+
+*(TPD4 Reference, p1035)*
+
+| Year | Event |
+| :--- | :--- |
+| **2006** | John Hansen and Jeffrey Fisher founded **EZPEDO, Inc** in the USA and developed the world's first pediatric zirconia crown |
+| **2007** | First **prototype** |
+| **2008** | First preformed zirconia crown **fitted** in a child's mouth |
+| **2010** | Crowns offered for **sale** |
+| **2012** | **NuSmile** (USA): full coverage zirconia system with exclusive **try-in** crowns |
+| **2012** | **Kinder Krowns** (USA): preformed zirconia crowns |
+| **2017** | EZPEDO renamed **Sprig** |
+| **2017** | **Kids-e-Crown:** first indigenously made crown in India, introduced as the first smart pediatric zirconia crowns |
+
+
+#### 4. Properties of Zirconia
+
+*(TPD4 Reference, p1035-1036)*
+
+| Property | Significance |
+| :--- | :--- |
+| Superior **toughness, strength, fatigue resistance** | Optimum for dental use |
+| **Flexural strength** far greater than that of a natural tooth | Resists bending fracture |
+| **Fracture load** about **5 and 10 times** the mean maximum biting force in the molar areas of children aged **10 to 12 years** | Wide margin of safety |
+| Withstands **stress** better than a tooth restored with a steel crown, even at maximal physiologic masticatory force, on a grossly destructed tooth | Suits badly broken teeth |
+| Excellent **wear** properties and **biocompatibility** | Good tissue response |
+| Excellent resistance to **chemicals and corrosion** | Stable in the mouth |
+| **Low thermal conductivity** | Extra: less heat reaches the pulp |
+| **Electrical insulation** | Extra: no galvanic effect |
+| Coefficient of **thermal expansion** similar to **iron** | Expands about as much as a metal |
+| **Modulus of elasticity** similar to **steel** | Stiff: it cannot be crimped *(p1039)* |
+| **Autoclavability** | Can be sterilized without change in property *(p1039)* |
+| Superior **esthetics** | Tooth color |
+
+**Print points:** the crowns are printed as "yttrium-stabilized zirconium"; the material is the oxide, zirconia *(p1036)*. "About 5 and 10 times" is as printed; "5 to 10 times" is probably meant.
+
+
+#### 5. Indications and Contraindications
+
+*(TPD4 Reference, p1036)*
+
+| Indications | Contraindications |
+| :--- | :--- |
+| Tooth defects requiring **esthetics** | **Crowded** dentition |
+| Tooth with a **large carious lesion** | **Uncooperative** child |
+| **Hypoplastic** defects or developmental anomalies: dentinogenesis or amelogenesis imperfecta | **Subgingival soft caries** |
+| Teeth that have undergone **pulp therapy** | Space maintainer or orthodontic appliance that requires **soldering** on the crown |
+| **Fractured** teeth | |
+| Extensive tooth loss from **bruxism, attrition or abrasion** | |
+| Patient **allergic to nickel**, contraindicated for a steel crown | |
+| Minimum **2 mm** of supragingival healthy tooth structure (a requirement) | |
+
+* The AAPD guideline also gives **2 mm** as the minimum abutment height for a posterior zirconia crown *(AAPD Restorative, p8; see the Chapter 49 topic)*.
+
+
+#### 6. Crown Systems: Design and Retention
+
+*(TPD4 Reference, p1036-1037)*
+
+| System | Design | Retention and special feature |
+| :--- | :--- | :--- |
+| **NuSmile Zr** | Developed with **CT and digital scans** of natural primary teeth. Margins **0.2 mm**. Two shades: light and extra light. **Narrow first primary molars** for crowded cases | **Try-In crown** checks the fit before final cementation: saves chairside time, avoids extra steps and disinfection of the crown, improves bonding to luting cement |
+| **Kinder Krowns Zr** | **Fine-feathered margin**, natural emergence profile. Regular and **mid size**. **LP - Less Prep** design needs less reduction and time | Internal retention system: **retention bands** lock the restoration after cementation |
+| **EZ Pedo (Sprig)** | Pioneer. **Flat-fit interproximal** contours for side by side placement | Patented **Zir-Lock Ultra**: retentive grooves right up to the margin. Prevents cement washout and entry of bacteria; **two times** more surface area for bonding. Also blasted with **aluminum oxide** |
+| **Cheng** | **Knife-edge (0.2 mm)** crimped margins. Satin finish on the facial, mirror-like on lingual and margins. Light and extra light | **Simulated crimp**; treated intaglio surfaces |
+| **Kids-e-Crown** | Inner **flat occlusal table**, uniform axial walls. Wall **0.3 mm**, margin **0.2 mm**. Universal anteriors | **Micromechanical boxes**. Label permanently embossed inside the crown |
+| **Signature** | **0.2 mm** feather edge margin, **0.5 mm** overall thickness. Flat distal wall of first molar and flat mesial wall of second molar | Permanent **laser engraved** label |
+
+* **Mid size (Kinder):** same **buccolingual** width as the regular size, **reduced mesiodistal** width. For back to back crowns and major space loss.
+* **Narrow size (Kids-e):** a mid-size with broader buccolingual dimension, for proximal lesions and space loss.
+
+
+#### 7. Crown Systems: Sizes
+
+*(TPD4 Reference, p1036-1037)*
+
+| System | Anterior | Posterior |
+| :--- | :--- | :--- |
+| **NuSmile Zr** | Upper anteriors and lower canines 0 to 6; lower incisors 1 to 4, universal | 1 to 7 |
+| **Kinder Krowns** | Universal and left or right. Centrals and laterals 1 to 6; canines 1 to 6 regular, 0.5 to 5.5 mid | 2 to 7 regular; 1.5 to 6.5 mid |
+| **EZ Pedo** | Not stated | Not stated |
+| **Cheng** | 1 to 6 | 1 to 6 |
+| **Kids-e-Crown** | 0 to 5, universal | Five regular, 2 to 6; three narrow, 3 to 5 |
+| **Signature** | 1 to 4; universal contoured and left/right; **no canine crowns** | 1 to 6; no narrow and no space loss crowns |
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **2006, 2007, 2008, 2010:** founded, prototype, fitted, sold *(TPD4 p1035)*.
+* **Catch question:** Cheng crowns have a crimp. Can the dentist crimp them? No, the crimp is **simulated** in manufacture; zirconia cannot be crimped *(TPD4 p1036, p1039)*.
+* **Catch question:** what is reduced in a mid-size crown? Only the **mesiodistal** width *(TPD4 p1036)*.
+* **Catch question:** child allergic to nickel, badly broken molar? **Zirconia** *(TPD4 p1036)*.
+
+
+#### 9. Must-Draw Diagram: Section of a Zirconia Crown
+
+Draw a **molar crown in section** on its preparation, label the **0.2 mm margin, internal retention, cement and 2 mm of healthy tooth**, and add the **timeline 2006 to 2017**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### How Each System Holds (TPD4 p1036-1037)
+
+| System | Retention | Remember |
+| --- | --- | --- |
+| NuSmile | Clean bonding surface kept by the try-in crown | Try-In |
+| Kinder Krowns | Internal retention bands | Mid size, Less Prep |
+| EZ Pedo (Sprig) | Zir-Lock Ultra grooves and aluminum oxide blasting | First in the world |
+| Cheng | Simulated crimp, treated intaglio | Satin facial, mirror lingual |
+| Kids-e-Crown | Micromechanical boxes | First in India |
+| Signature | Not stated | Laser engraved label, no canines |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Section of a zirconia crown on a primary molar: 0.2 mm margin, internal retention, cement, 2 mm supragingival tooth; timeline 2006 to 2017.
+
+
+### High-Yield Viva Voce Pearls
+- What is zirconia? (Answer: Zirconium dioxide, ZrO2 [TPD4 p1036].)
+- Its other name? (Answer: Ceramic steel [TPD4 p1036].)
+- What stabilizes it? (Answer: Yttrium [TPD4 p1035].)
+- How are the crowns made? (Answer: Milled or injection molded [TPD4 p1035].)
+- Who made the first pediatric zirconia crown? (Answer: Hansen and Fisher, EZPEDO, 2006 [TPD4 p1035].)
+- When was the first crown fitted in a child? (Answer: 2008 [TPD4 p1035].)
+- When were they first sold? (Answer: 2010 [TPD4 p1035].)
+- New name of EZPEDO? (Answer: Sprig, 2017 [TPD4 p1035].)
+- First Indian zirconia crown? (Answer: Kids-e-Crown, 2017 [TPD4 p1035].)
+- Modulus of elasticity is similar to? (Answer: Steel [TPD4 p1036].)
+- Coefficient of thermal expansion is similar to? (Answer: Iron [TPD4 p1036].)
+- Fracture force compared with biting force? (Answer: About 5 and 10 times the mean maximum in molar areas at 10-12 years [TPD4 p1036].)
+- Which allergy is an indication? (Answer: Nickel [TPD4 p1036].)
+- Minimum healthy tooth structure? (Answer: 2 mm supragingival [TPD4 p1036].)
+- Four contraindications? (Answer: Crowding, uncooperative child, subgingival soft caries, need for soldering [TPD4 p1036].)
+- What is Zir-Lock Ultra? (Answer: Retentive grooves up to the margin in EZ Pedo crowns [TPD4 p1036].)
+- Purpose of a try-in crown? (Answer: Checks fit without contaminating the final crown [TPD4 p1036].)
+- Wall thickness of Kids-e-Crown? (Answer: 0.3 mm, margin 0.2 mm [TPD4 p1036].)
+- Which company makes no canine crowns? (Answer: Signature [TPD4 p1037].)
+
+
+---
+
+<a id='resto_ch82_zirconia_technique'></a>
+## Zirconia Crowns: Tooth Preparation, Cementation, Modification and Limits
+**Category:** Restorative Dentistry | **Standard:** Long Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Six steps: selection, incisal or occlusal, supragingival, subgingival, check fit, cementation (TPD4 Reference, p1037).
+- Select by mesiodistal width (TPD4 p1037).
+- Reduce 1.5 to 2 mm incisally or occlusally with a donut shape bur (TPD4 p1037).
+- Equigingival chamfer of 0.5 to 1 mm on all four sides, then removed 1 to 2 mm subgingivally to a feather edge (TPD4 p1037).
+- The fit is passive: never force the crown (TPD4 p1039).
+- Seat with finger pressure until the cement sets; the child must not bite (TPD4 p1039).
+- Trim only with diamond burs, soft intermittent strokes and water, then polish (TPD4 p1039).
+- Burs on sintered zirconia may start microcracks (TPD4 p1039).
+
+> [!TIP]
+> **Clinical Pearl:** Do not ask the child to bite on the crown while the cement sets: zirconia may fracture. Hold it with finger pressure (TPD4 p1039).
+
+> [!NOTE]
+> **Layman's Intuition — Thimble on a Finger:**
+> A hard thimble will not stretch. If it does not slide on easily, you need a slimmer finger, not a harder push.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Write in detail the preparation technique for pre-formed zirconia crowns in pediatric dentistry (*TPD4 questionnaire, p1039*).
+* **Short Notes (5 Marks each):** (a) Cementation of zirconia crowns; (b) Advantages and disadvantages of zirconia crowns; (c) Modifying a zirconia crown.
+* **Brief Answers (2 Marks each):** (1) Passive fit; (2) Finish line for zirconia; (3) Why must a trimmed crown be polished?; (4) Donut shape bur; (5) Why does bleeding matter at cementation?
+
+
+#### 2. Principles before Starting
+
+*(TPD4 Reference, p1037, p1039)*
+
+* **Passive fit:** the crown is rigid and cannot be crimped or contoured, so the tooth is shaped to the crown.
+* **More reduction** than for a stainless steel crown, because zirconia crowns are thicker.
+* **Two stages of axial preparation:** supragingival, then subgingival with a **feather edge or no margin**.
+* The technique is the same for **anterior and posterior** teeth, apart from the incisal or occlusal step (Figs 82.1A and B).
+
+
+#### 3. Step-by-Step Technique
+
+*(TPD4 Reference, p1037, p1039)*
+
+| Step | What to do | Bur or tool |
+| :--- | :--- | :--- |
+| **1. Crown selection** | Select the size by measuring the **mesiodistal width** | - |
+| **2. Incisal or occlusal reduction** | **Anterior:** 1.5 to 2 mm incisally, following the **incisal plane**. **Posterior:** flat occlusal preparation of 1.5 to 2 mm | **Donut** shape bur |
+| **3. Supragingival reduction** | **Chamfer** finish line of **0.5 to 1 mm** on all four sides, equigingival. If the contact is tight, break it | **Chamfer** bur; **taper** bur for the contact |
+| **4. Subgingival reduction** | Remove the chamfer line going **1 to 2 mm subgingival**, to a **feather edge or no finish line** | **Taper** bur |
+| **5. Check fit, control bleeding** | Check for **passive fit**. Control bleeding with pressure or hemostat | - |
+| **6. Cementation** | Clean, dry, fill, seat, clear the excess, take a radiograph | See section 4 |
+
+* **Company variation in Step 2:** **NuSmile** advocates a **sloped** occlusal pattern following the cuspal inclines; **Kinder Krown, Sprig and Kids-e** advocate a **flat** preparation.
+* **Print point:** Step 4 is headed "Supragingival reduction" in the text, but it goes 1 to 2 mm subgingival, and Figs 82.1A and B label it **subgingival preparation**.
+
+
+#### 4. Cementation in Detail
+
+*(TPD4 Reference, p1039)*
+
+1. Clean the crown under **tap water** and with **alcohol** to remove blood and saliva.
+2. **Air dry** the crown.
+3. Fill it **completely** with luting cement.
+4. Seat it under **finger pressure** until the cement sets.
+5. **Do not tell the patient to bite** until the cement sets: the crown can fracture.
+6. Remove excess cement with an **explorer and floss**.
+7. Take an **X-ray** to check for residual cement.
+
+
+#### 5. Modifying a Zirconia Crown
+
+*(TPD4 Reference, p1039)*
+
+* **Diamond burs**, with soft **intermittent** motion and **water irrigation**.
+* The crown can be **reduced cervically**.
+* **Polish** after any trimming: unpolished zirconia can **abrade the opposing tooth**.
+* **Risk:** burs on sintered zirconia can lead to **microcracks** and a greater chance of fracture.
+
+**Difference between sources:** the AAPD guideline says the crown **cannot be adjusted**, so the tooth is reduced to fit *(AAPD Restorative, p9)*. TPD4 allows careful cervical trimming but agrees that it cannot be crimped or contoured *(p1039)*.
+
+
+#### 6. Advantages and Disadvantages
+
+*(TPD4 Reference, p1039)*
+
+| Advantages | Disadvantages |
+| :--- | :--- |
+| Highly **esthetic**; more durable than composite strip and preveneered crowns | **Thicker** than other crowns: greater tooth reduction |
+| Highly **biocompatible** and as strong as steel | Subgingival preparation causes **bleeding**, which can hamper the bond strength of the luting cement |
+| **High acceptance** by patients and parents | **Brittle:** can fracture if not handled properly |
+| **Less technique sensitive** than strip crowns: cemented, not bonded | Cannot be **crimped and contoured** |
+| Placement takes a bit longer than steel, about the same as preveneered, less than open-faced steel crowns | **High cost**, as more sizes are required |
+| Does **not chip** as preveneered crowns occasionally do | **Abrasion** of the opposite natural tooth if not polished properly |
+| Does not **discolor** or break down like resin strip crowns | **Shade** options limited |
+| Can be **autoclaved** without any change in property | |
+
+
+#### 7. Errors and How to Avoid Them
+
+*(Built from TPD4 Reference, p1036-1039)*
+
+| Error | Result | Prevention |
+| :--- | :--- | :--- |
+| Forcing a tight crown | Fracture | Reduce the tooth until the fit is passive |
+| Child bites during setting | Fracture | Finger pressure only |
+| Cementing over bleeding | Weak bond | Pressure or hemostat first |
+| Blood or saliva inside the crown | Weak bond | Water and alcohol, air dry, or use a try-in crown |
+| Trimming without water | Microcracks | Diamond bur, intermittent strokes, irrigation |
+| Trimmed area left rough | Wear of the opposing tooth | Polish |
+| Excess cement left behind | Residual cement | Explorer, floss, radiograph |
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Reduction sum:** 1.5 to 2 mm on top, 0.5 to 1 mm around, 1 to 2 mm below the gingiva *(TPD4 p1037)*.
+* **Catch question:** is the chamfer the final finish line? No, it is **removed** to a feather edge *(TPD4 p1037)*.
+* **Catch question:** steel crown snaps on; zirconia? **Passive fit** *(TPD4 p1039; steel comparison from the Chapter 48 topic)*.
+* **Catch question:** who wants a sloped occlusal reduction? **NuSmile** *(TPD4 p1037)*.
+
+
+#### 9. Must-Draw Diagram: Six Steps of Preparation
+
+Draw **six frames** for a primary molar: selection, occlusal, supragingival chamfer, subgingival feather edge, passive fit and cementation, with every **measurement**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Zirconia, Preveneered and Strip Crowns (TPD4 p1039)
+
+| Feature | Zirconia | Preveneered steel | Strip crown |
+| --- | --- | --- | --- |
+| Attachment | Cemented | Cemented | Bonded composite |
+| Durability | Greater | Less | Less |
+| Typical failure | Fracture if mishandled | Chips on occasion | Discolors and breaks down |
+| Placement time | About the same as preveneered | About the same as zirconia | Not stated |
+| Technique sensitivity | Lower than strip crowns | Not stated | High |
+
+
+##### Zirconia versus Stainless Steel Crown (TPD4 p1035-1039)
+
+| Feature | Zirconia | Stainless steel |
+| --- | --- | --- |
+| Esthetics | Highly esthetic | Unesthetic |
+| Tooth reduction | More | Less |
+| Crimping, contouring | Not possible | Possible |
+| Fit | Passive | By crimping (Ch 48 topic) |
+| Nickel allergy | Can be used | Contraindicated |
+| Soldering an appliance | Not possible | Possible |
+| Placement time | A bit longer | Shorter |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Six frames: crown selection, 1.5-2 mm occlusal reduction, 0.5-1 mm supragingival chamfer, 1-2 mm subgingival feather edge, passive fit, cementation under finger pressure.
+
+
+### High-Yield Viva Voce Pearls
+- How is crown size selected? (Answer: Mesiodistal width [TPD4 p1037].)
+- Incisal reduction? (Answer: 1.5-2 mm along the incisal plane [TPD4 p1037].)
+- Bur for occlusal reduction? (Answer: Donut shape bur [TPD4 p1037].)
+- Who advocates a sloped occlusal preparation? (Answer: NuSmile [TPD4 p1037].)
+- Supragingival finish line? (Answer: Chamfer, 0.5-1 mm, equigingival [TPD4 p1037].)
+- Bur used for a tight contact? (Answer: Taper bur [TPD4 p1037].)
+- Final finish line? (Answer: Feather edge or none, 1-2 mm subgingival [TPD4 p1037].)
+- What sort of fit is wanted? (Answer: Passive [TPD4 p1039].)
+- How is bleeding controlled? (Answer: Pressure or hemostat [TPD4 p1039].)
+- How is the crown cleaned before cementing? (Answer: Tap water and alcohol, then air dried [TPD4 p1039].)
+- Why should the child not bite? (Answer: The crown can fracture [TPD4 p1039].)
+- How is excess cement removed? (Answer: Explorer and floss [TPD4 p1039].)
+- Why take a radiograph afterwards? (Answer: To find residual cement [TPD4 p1039].)
+- How is a zirconia crown trimmed? (Answer: Diamond bur, intermittent motion, water [TPD4 p1039].)
+- Why polish it after trimming? (Answer: Rough zirconia abrades the opposing tooth [TPD4 p1039].)
+- Danger of using burs on sintered zirconia? (Answer: Microcracks and fracture [TPD4 p1039].)
+- Why less technique sensitive than strip crowns? (Answer: Cemented, not bonded [TPD4 p1039].)
+- Why more expensive? (Answer: More sizes are required [TPD4 p1039].)
+
+
+---
+
 <a id='pulp_ch50_general_anterior'></a>
 ## Primary Root Canal Morphology: General Features, Incisors and Canines
 **Category:** Pulp Therapy | **Standard:** Long Essay Model | **Reading Time:** 10 min read
@@ -77461,6 +77832,7 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Trials: I volunteers and dose, II effectiveness, III patients (classical), IV field. Beneficence, respect for rights, justice; Nuremberg 1947, then Helsinki (TPD4 p1091-1092).
 - OHI-S (Greene and Vermillion 1964): 16, 11, 26, 36, 31, 46; good to 1.2, fair to 3.0. Plaque index Silness and Loe 1964; gingival index bleeds at 2; Russell 0, 1, 2, 4, 6, 8; CPITN codes 0-4 (TPD4 p1097-1101).
 - DMF: Klein, Palmer, Knutson 1938, 28 teeth; dmf: Gruebbel 1944; e of deft = extracted or indicated; PUFA = pulp, ulcer, fistula, abscess (TPD4 p1101-1104).
+- Zirconia crowns: EZPEDO 2006 (fitted 2008), Kids-e-Crown India 2017; reduce 1.5-2 mm occlusal, 0.5-1 mm chamfer, 1-2 mm subgingival feather edge; passive fit, finger pressure (TPD4 p1035-1039).
 
 > [!TIP]
 > **Clinical Pearl:** Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.
@@ -79043,6 +79415,20 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 | **Prevention** | Promotion, protection, early treatment, limitation, rehabilitation | TOP p740 |
 
 
+#### 88. Master Matrix: Zirconia Crowns (Chapter 82)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Material** | Zirconium dioxide, "ceramic steel"; yttrium-stabilized; milled or injection molded | TPD4 p1035-1036 |
+| **History** | EZPEDO 2006, prototype 2007, fitted 2008, sold 2010, Sprig 2017; NuSmile and Kinder 2012; Kids-e-Crown 2017 | TPD4 p1035 |
+| **Strength** | Fracture load about 5 and 10 times mean maximum molar bite at 10-12 years | TPD4 p1036 |
+| **Indications** | Esthetics, large caries, hypoplasia, pulp therapy, fracture, bruxism, nickel allergy | TPD4 p1036 |
+| **Contraindications** | Crowding, uncooperative, subgingival soft caries, soldering | TPD4 p1036 |
+| **Reduction** | 1.5-2 mm occlusal; 0.5-1 mm chamfer; 1-2 mm subgingival feather edge | TPD4 p1037 |
+| **Cementation** | Water and alcohol, dry, fill, finger pressure, no biting, X-ray | TPD4 p1039 |
+| **Trimming** | Diamond bur, intermittent, water, then polish | TPD4 p1039 |
+
+
 ### High-Yield Viva Voce Pearls
 - Who gave the objectives of IPC? (Answer: Eidelman, 1965 [TPD p639].)
 - Who described histological changes after pulp capping? (Answer: Glass and Zander, 1949 [TPD p642].)
@@ -79164,6 +79550,8 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Design for a rare disease? (Answer: Case-control [TPD4 p1089].)
 - CPITN code 3? (Answer: 4 or 5 mm pocket [TPD4 p1100].)
 - Filled tooth with recurrent caries in DMFT? (Answer: D [TPD4 p1101].)
+- Occlusal reduction for a zirconia crown? (Answer: 1.5-2 mm [TPD4 p1037].)
+- Can a zirconia crown be crimped? (Answer: No [TPD4 p1039].)
 
 
 ---

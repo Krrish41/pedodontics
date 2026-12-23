@@ -2,6 +2,70 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "resto_ch82_zirconia_material": {
+        "title": "Zirconia Crown Systems (TPD4 p1036-1037)",
+        "types": [
+            {
+                "name": "NuSmile Zr",
+                "badge": "2012",
+                "hemodynamics": "Margin 0.2 mm; try-in crown",
+                "summary": "CT and digital scans; narrow first primary molars."
+            },
+            {
+                "name": "Kinder Krowns Zr",
+                "badge": "2012",
+                "hemodynamics": "Internal retention bands",
+                "summary": "Regular and mid sizes; Less Prep design."
+            },
+            {
+                "name": "EZ Pedo (Sprig)",
+                "badge": "First, 2006",
+                "hemodynamics": "Zir-Lock Ultra grooves",
+                "summary": "Twice the bonding surface; aluminum oxide blasted."
+            },
+            {
+                "name": "Cheng",
+                "badge": "Simulated crimp",
+                "hemodynamics": "Knife edge 0.2 mm",
+                "summary": "Satin facial, mirror-like lingual."
+            },
+            {
+                "name": "Kids-e-Crown",
+                "badge": "India, 2017",
+                "hemodynamics": "Wall 0.3 mm, margin 0.2 mm",
+                "summary": "Micromechanical boxes."
+            },
+            {
+                "name": "Signature",
+                "badge": "Laser label",
+                "hemodynamics": "0.5 mm thick, margin 0.2 mm",
+                "summary": "No canine, narrow or space loss crowns."
+            }
+        ]
+    },
+    "resto_ch82_zirconia_technique": {
+        "title": "Reduction for a Zirconia Crown (TPD4 p1037)",
+        "types": [
+            {
+                "name": "Incisal or occlusal",
+                "badge": "Donut bur",
+                "hemodynamics": "1.5-2 mm",
+                "summary": "Along the incisal plane, or flat; NuSmile sloped."
+            },
+            {
+                "name": "Supragingival",
+                "badge": "Chamfer bur",
+                "hemodynamics": "0.5-1 mm",
+                "summary": "Equigingival chamfer on four sides."
+            },
+            {
+                "name": "Subgingival",
+                "badge": "Taper bur",
+                "hemodynamics": "1-2 mm below gingiva",
+                "summary": "Chamfer removed: feather edge."
+            }
+        ]
+    },
     "adv_ch89_index_basics": {
         "title": "Classification of Indices (TPD4 p1095)",
         "types": [
@@ -4507,6 +4571,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch82_nickel",
+        "title": "The Child Who Cannot Wear Steel",
+        "clue": "A 5-year-old with a pulpotomized molar, 3 mm of sound tooth above the gingiva and a rash to costume jewelry.",
+        "diagnosis": "Nickel allergy: preformed zirconia crown",
+        "viva_pearl": "Nickel allergy contraindicates a steel crown (TPD4 p1036)."
+    },
+    {
+        "id": "spot_ch82_crack",
+        "title": "Cracked on the Day of Cementing",
+        "clue": "The child was asked to bite on a cotton roll while the cement of a white crown was still setting.",
+        "diagnosis": "Fractured zirconia crown",
+        "viva_pearl": "Finger pressure only, until the cement sets (TPD4 p1039)."
+    },
+    {
         "id": "spot_ch89_cpitn",
         "title": "Probe with a Ball",
         "clue": "A thin probe has a 0.5 mm ball at its tip and a colored band from 3.5 to 5.5 mm.",
@@ -6378,6 +6456,42 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch82_steel",
+        "title": "Zirconia versus Stainless Steel Crown",
+        "table": [
+            [
+                "Feature",
+                "A: Zirconia",
+                "B: Stainless steel"
+            ],
+            [
+                "Reduction",
+                "More",
+                "Less"
+            ],
+            [
+                "Crimping",
+                "Not possible",
+                "Possible"
+            ],
+            [
+                "Fit",
+                "Passive",
+                "Crimped"
+            ],
+            [
+                "Nickel allergy",
+                "Suitable",
+                "Contraindicated"
+            ],
+            [
+                "Source",
+                "TPD4 p1036-1039",
+                "TPD4 p1035-1039"
+            ]
+        ]
+    },
     {
         "id": "comp_ch89_dmft_dmfs",
         "title": "DMFT versus DMFS",

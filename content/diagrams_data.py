@@ -8981,8 +8981,67 @@ def _svg_ch89_levels():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch82_section():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="ZIRCONIA CROWN IN SECTION, AND ITS HISTORY (TPD4 p1035-1036)")]
+    p.append('<rect x="14" y="48" width="470" height="300" rx="8" fill="#101a33" stroke="#38bdf8" stroke-width="1.5"/>')
+    p.append('<path d="M110 340 V262 Q150 244 176 250 L180 340 Z M388 340 V262 Q350 244 322 250 L318 340 Z" fill="#f49aa9" stroke="#be123c"/>')
+    p.append('<path d="M172 262 L186 132 Q250 122 312 132 L326 262 Q330 300 318 344 H282 Q270 300 250 298 Q230 300 218 344 H180 Q168 300 172 262 Z" fill="#fcd9a5" stroke="#b45309" stroke-width="2"/>')
+    p.append('<path d="M222 168 Q250 156 276 168 L282 216 Q250 240 216 216 Z" fill="#fca5a5" stroke="#b91c1c"/>')
+    p.append('<path d="M170 264 L182 128 Q250 118 316 128 L328 264" fill="none" stroke="#fbbf24" stroke-width="5"/>')
+    p.append('<path d="M166 268 Q140 200 156 118 Q180 84 210 98 Q250 112 290 98 Q320 84 342 118 Q358 200 332 268 L322 132 Q250 114 178 132 Z" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>')
+    p.append("".join(f'<path d="M{172 - k * 1.2} {176 + k * 16} l-9 4" stroke="#0f172a" stroke-width="3"/><path d="M{326 + k * 1.2} {176 + k * 16} l9 4" stroke="#0f172a" stroke-width="3"/>' for k in range(4)))
+    p.append(_lines(26, 84, ["White: zirconia"], 15, 18, "#f8fafc") + _arrow(130, 90, 160, 112, "#f8fafc"))
+    p.append(_lines(26, 172, ["Internal", "retention", "grooves"], 15, 18, "#7dd3fc") + _arrow(100, 184, 160, 194, "#7dd3fc"))
+    p.append(_lines(372, 84, ["Yellow:", "luting cement"], 15, 18, "#fcd34d") + _arrow(370, 92, 318, 126, "#fcd34d"))
+    p.append(_lines(368, 176, ["Healthy tooth", "2 mm or more", "above gingiva"], 15, 18, "#fcd9a5"))
+    p.append('<line x1="360" y1="222" x2="360" y2="254" stroke="#fcd9a5" stroke-width="3"/><line x1="353" y1="222" x2="367" y2="222" stroke="#fcd9a5" stroke-width="2"/><line x1="353" y1="254" x2="367" y2="254" stroke="#fcd9a5" stroke-width="2"/>')
+    p.append(_lines(396, 290, ["Margin", "0.2 mm"], 15, 18, "#fca5a5") + _arrow(392, 288, 336, 270, "#fca5a5") + _lines(120, 318, ["Gingiva"], 14, 18, "#4c0519"))
+    p.append(_panel(498, 48, 308, 300, "TIMELINE", "#fbbf24") + '<line x1="524" y1="92" x2="524" y2="332" stroke="#fbbf24" stroke-width="3"/>')
+    for i, (y, t) in enumerate((("2006", "EZPEDO founded, USA"), ("2007", "First prototype"), ("2008", "First crown in a child"), ("2010", "On sale"), ("2012", "NuSmile; Kinder Krowns"), ("2017", "EZPEDO becomes Sprig"), ("2017", "Kids-e-Crown, India"))):
+        yy = 98 + i * 38
+        p.append(f'<circle cx="524" cy="{yy}" r="7" fill="#fbbf24"/><text x="542" y="{yy + 5}" fill="#fcd34d" font-size="15" font-weight="700">{y}</text>' + _lines(586, yy + 5, [t], 15, 18))
+    b = [("STRENGTH", "#34d399", ["Breaks at about 5 and 10 times", "the mean maximum molar bite"]), ("USE IT FOR", "#38bdf8", ["Esthetics, pulp-treated tooth,", "hypoplasia, nickel allergy"]), ("DO NOT USE IN", "#ef4444", ["Crowding, soft subgingival", "caries, soldering, no cooperation"])]
+    for i, (t, c, n) in enumerate(b):
+        p.append(_box(14 + i * 268, 364, 256, 108, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 15))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch82_steps():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="ZIRCONIA CROWN: SIX STEPS (TPD4 p1037, p1039)")]
+    st = [("1. SELECT", "Mesiodistal width", "#38bdf8"), ("2. OCCLUSAL 1.5-2 mm", "Donut shape bur", "#fbbf24"), ("3. SUPRAGINGIVAL 0.5-1 mm", "Chamfer, four sides", "#fb923c"), ("4. SUBGINGIVAL 1-2 mm", "Taper bur: feather edge", "#f43f5e"), ("5. PASSIVE FIT", "Stop bleeding: pressure", "#a78bfa"), ("6. CEMENT", "Finger pressure, no biting", "#34d399")]
+    root = lambda x, y: f'<path d="M{x - 40} {y + 78} Q{x - 46} {y + 112} {x - 36} {y + 140} H{x - 14} Q{x - 8} {y + 114} {x} {y + 112} Q{x + 8} {y + 114} {x + 14} {y + 140} H{x + 36} Q{x + 46} {y + 112} {x + 40} {y + 78} Z" fill="#fcd9a5" stroke="#b45309"/>'
+    full = "M{a} {t} Q{c} {q} {b} {t} Q{d} {m} {e} {g} H{f} Q{h} {m} {a} {t} Z"
+    def tooth(x, y, fill, dash=""):
+        return f'<path d="M{x - 46} {y + 14} Q{x - 24} {y - 6} {x} {y + 10} Q{x + 24} {y - 6} {x + 46} {y + 14} Q{x + 62} {y + 48} {x + 40} {y + 80} H{x - 40} Q{x - 62} {y + 48} {x - 46} {y + 14} Z" fill="{fill}" stroke="#94a3b8" stroke-width="2"{dash}/>'
+    gum = lambda x, y: f'<path d="M{x - 118} {y + 140} V{y + 84} Q{x - 70} {y + 62} {x - 44} {y + 78} L{x - 40} {y + 140} Z M{x + 118} {y + 140} V{y + 84} Q{x + 70} {y + 62} {x + 44} {y + 78} L{x + 40} {y + 140} Z" fill="#f49aa9" stroke="#be123c"/>'
+    ghost = ' stroke-dasharray="5 4"'
+    for i, (t, n, c) in enumerate(st):
+        px, py = 14 + (i % 3) * 268, 48 + (i // 3) * 234
+        p.append(_panel(px, py, 256, 222, "", c) + f'<text x="{px + 128}" y="{py + 25}" fill="{c}" font-size="16" font-weight="700" text-anchor="middle">{t}</text>')
+        x, y = px + 128, py + 46
+        p.append(gum(x, y) + root(x, y))
+        if i == 0:
+            p.append(tooth(x, y, "#f8fafc") + f'<path d="M{x + 6} {y + 6} Q{x + 34} {y} {x + 40} {y + 34} Q{x + 18} {y + 44} {x + 6} {y + 6} Z" fill="#78350f"/><line x1="{x - 52}" y1="{y - 8}" x2="{x + 52}" y2="{y - 8}" stroke="#38bdf8" stroke-width="3"/><path d="M{x - 60} {y - 8} l10 -6 v12 Z M{x + 60} {y - 8} l-10 -6 v12 Z" fill="#38bdf8"/>')
+        elif i == 1:
+            p.append(tooth(x, y, "none", ghost) + f'<path d="M{x - 53} {y + 30} H{x + 53} Q{x + 58} {y + 56} {x + 40} {y + 80} H{x - 40} Q{x - 58} {y + 56} {x - 53} {y + 30} Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><ellipse cx="{x + 74}" cy="{y + 22}" rx="20" ry="9" fill="#94a3b8" stroke="#e2e8f0"/><rect x="{x + 71}" y="{y - 14}" width="6" height="28" fill="#cbd5e1"/>')
+        elif i == 2:
+            p.append(tooth(x, y, "none", ghost) + f'<path d="M{x - 34} {y + 30} H{x + 34} L{x + 34} {y + 66} Q{x + 34} {y + 74} {x + 44} {y + 74} L{x + 40} {y + 84} H{x - 40} L{x - 44} {y + 74} Q{x - 34} {y + 74} {x - 34} {y + 66} Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>' + _arrow(x + 84, y + 44, x + 44, y + 70, "#fb923c") + _lines(x + 62, y + 36, ["chamfer"], 14, 16, "#fdba74"))
+        elif i == 3:
+            p.append(f'<path d="M{x - 30} {y + 30} H{x + 30} L{x + 38} {y + 112} H{x - 38} Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><path d="M{x + 40} {y + 30} l12 0 l-7 78 h-3 Z" fill="#94a3b8" stroke="#e2e8f0"/><line x1="{x - 56}" y1="{y + 76}" x2="{x - 56}" y2="{y + 112}" stroke="#7f1d1d" stroke-width="3"/><line x1="{x - 64}" y1="{y + 76}" x2="{x - 48}" y2="{y + 76}" stroke="#7f1d1d" stroke-width="2"/><line x1="{x - 64}" y1="{y + 112}" x2="{x - 48}" y2="{y + 112}" stroke="#7f1d1d" stroke-width="2"/>' + _lines(x - 114, y + 104, ["1-2 mm"], 14, 16, "#4c0519"))
+        elif i == 4:
+            p.append(f'<path d="M{x - 30} {y + 48} H{x + 30} L{x + 38} {y + 112} H{x - 38} Z" fill="#fcd9a5" stroke="#b45309"/>' + f'<g transform="translate(0 -6)">{tooth(x, y, "#e0f2fe")}</g>' + _arrow(x - 84, y - 2, x - 84, y + 52, "#a78bfa") + _arrow(x + 84, y - 2, x + 84, y + 52, "#a78bfa"))
+        else:
+            p.append(tooth(x, y + 6, "#f8fafc") + f'<path d="M{x - 26} {y - 14} Q{x} {y - 22} {x + 26} {y - 14} L{x + 20} {y + 12} Q{x} {y + 20} {x - 20} {y + 12} Z" fill="#fcd9b6" stroke="#b45309" stroke-width="2"/>' + _lines(x + 58, y + 6, ["finger"], 14, 16, "#fcd9b6"))
+        p.append(_lines(x, py + 210, [n], 15, 18, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "resto_ch82_zirconia_material" in ch_id:
+        return _svg_ch82_section()
+    if "resto_ch82_zirconia_technique" in ch_id:
+        return _svg_ch82_steps()
     if "adv_ch89_index_basics" in ch_id:
         return _svg_ch89_tree()
     if "adv_ch89_hygiene_periodontal" in ch_id:
@@ -9843,6 +9902,14 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "resto_ch82_zirconia_material": {
+        "title": "Porcelain Cup, Steel Heart",
+        "analogy": "It looks like a white cup but behaves like steel. You can sterilize it and chew on it, but like any cup it breaks if you knock it the wrong way."
+    },
+    "resto_ch82_zirconia_technique": {
+        "title": "Thimble on a Finger",
+        "analogy": "A hard thimble will not stretch. If it does not slide on easily, you need a slimmer finger, not a harder push."
+    },
     "adv_ch89_index_basics": {
         "title": "The Exam Marking Scheme",
         "analogy": "Two teachers with the same marking scheme give nearly the same marks. An index is that scheme for the mouth: fixed limits, clear rules, comparable scores."
@@ -11558,6 +11625,42 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "resto_ch82_zirconia_material": [
+        {
+            "q": "Zirconia is?",
+            "a": "Zirconium dioxide, ceramic steel (TPD4 p1036)."
+        },
+        {
+            "q": "First crown fitted?",
+            "a": "2008, EZPEDO (TPD4 p1035)."
+        },
+        {
+            "q": "Indian brand?",
+            "a": "Kids-e-Crown, 2017 (TPD4 p1035)."
+        },
+        {
+            "q": "Tooth needed?",
+            "a": "2 mm supragingival (TPD4 p1036)."
+        }
+    ],
+    "resto_ch82_zirconia_technique": [
+        {
+            "q": "Occlusal reduction?",
+            "a": "1.5-2 mm (TPD4 p1037)."
+        },
+        {
+            "q": "Chamfer?",
+            "a": "0.5-1 mm, then removed (TPD4 p1037)."
+        },
+        {
+            "q": "Subgingival depth?",
+            "a": "1-2 mm (TPD4 p1037)."
+        },
+        {
+            "q": "Fit?",
+            "a": "Passive (TPD4 p1039)."
+        }
+    ],
     "adv_ch89_index_basics": [
         {
             "q": "Irreversible index?",
