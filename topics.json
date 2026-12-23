@@ -7144,18 +7144,113 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 95,
-    "readingTime": "95 min read",
+    "id": "orofacial-syndromes-classification-and-chromosomal-syndromes",
+    "title": "Orofacial Syndromes: Classification and Chromosomal Syndromes",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 377,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/orofacial-syndromes-classification-and-chromosomal-syndromes",
+    "order": 377,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "orofacial-syndromes-classification-and-chromosomal-syndromes"
+    ]
+  },
+  {
+    "id": "orofacial-syndromes-affecting-bone",
+    "title": "Orofacial Syndromes Affecting Bone",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 378,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/orofacial-syndromes-affecting-bone",
+    "order": 378,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "orofacial-syndromes-affecting-bone"
+    ]
+  },
+  {
+    "id": "craniosynostosis-short-stature-and-overgrowth-syndromes",
+    "title": "Craniosynostosis, Short Stature and Overgrowth Syndromes",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 379,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/craniosynostosis-short-stature-and-overgrowth-syndromes",
+    "order": 379,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "craniosynostosis-short-stature-and-overgrowth-syndromes"
+    ]
+  },
+  {
+    "id": "branchial-arch-clefting-unusual-facies-and-periodontal-syndromes",
+    "title": "Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 380,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/branchial-arch-clefting-unusual-facies-and-periodontal-syndromes",
+    "order": 380,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "branchial-arch-clefting-unusual-facies-and-periodontal-syndromes"
+    ]
+  },
+  {
+    "id": "other-craniofacial-syndromes-in-children",
+    "title": "Other Craniofacial Syndromes in Children",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 381,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/other-craniofacial-syndromes-in-children",
+    "order": 381,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "other-craniofacial-syndromes-in-children"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 96,
+    "readingTime": "96 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 382,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "order": 377,
+    "order": 382,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",

@@ -2,6 +2,64 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "path_ch74_chromosomal": {
+        "title": "Chromosomal Syndromes (TPD4 p960-961)",
+        "types": [
+            {"name": "Down", "badge": "Trisomy 21", "hemodynamics": "IQ 30-50", "summary": "Periodontal disease over 90%, late eruption."},
+            {"name": "Patau", "badge": "Trisomy 13", "hemodynamics": "Mean 130 days", "summary": "Clefts, polydactyly, microphthalmia."},
+            {"name": "Edwards", "badge": "Trisomy 18", "hemodynamics": "Median 4 days", "summary": "Small mouth, overlapped fingers."},
+            {"name": "Turner", "badge": "Absent X", "hemodynamics": "Short, webbed neck", "summary": "Early eruption, small crowns."},
+            {"name": "Klinefelter", "badge": "Extra X, male", "hemodynamics": "IQ about 90", "summary": "Large crowns, taurodontism."}
+        ]
+    },
+    "path_ch74_bone": {
+        "title": "Bone Syndromes (TPD4 p962-965)",
+        "types": [
+            {"name": "Cleidocranial", "badge": "Dominant", "hemodynamics": "CBFA1", "summary": "Clavicles, unerupted extra teeth."},
+            {"name": "Caffey-Silverman", "badge": "Under 6 months", "hemodynamics": "Unknown", "summary": "Mandibular swelling, fever, irritability."},
+            {"name": "Marfan", "badge": "Dominant", "hemodynamics": "Fibrillin I", "summary": "Aneurysm, lens, long teeth."},
+            {"name": "McCune-Albright", "badge": "Triad", "hemodynamics": "Endocrine", "summary": "Ground-glass jaws."},
+            {"name": "Osteopetrosis", "badge": "Dense bone", "hemodynamics": "No resorption", "summary": "Osteomyelitis after extraction."},
+            {"name": "Achondroplasia", "badge": "Dwarfism", "hemodynamics": "FGFR3", "summary": "Midface deficiency."},
+            {"name": "Ellis-van Creveld", "badge": "Recessive", "hemodynamics": "Heart defects", "summary": "Lip fused, natal teeth."}
+        ]
+    },
+    "path_ch74_craniosynostosis_growth": {
+        "title": "Skull and Growth (TPD4 p965-967)",
+        "types": [
+            {"name": "Apert", "badge": "Syndactyly", "hemodynamics": "New mutation or dominant", "summary": "V arch, median furrow."},
+            {"name": "Crouzon", "badge": "Normal hands", "hemodynamics": "Dominant", "summary": "Proptosis, pseudocleft."},
+            {"name": "Carpenter", "badge": "Extra toes", "hemodynamics": "Recessive", "summary": "Obesity, heart defects."},
+            {"name": "Pfeiffer", "badge": "Broad thumbs", "hemodynamics": "1964", "summary": "Broad ridges, natal teeth."},
+            {"name": "Bloom", "badge": "Sun rash", "hemodynamics": "Neoplasia risk", "summary": "Lower lip fissure."},
+            {"name": "Rubinstein-Taybi", "badge": "Broad thumbs", "hemodynamics": "1963", "summary": "Talon cusps over 90%."},
+            {"name": "Beckwith-Wiedemann", "badge": "Macroglossia", "hemodynamics": "Hypoglycemia", "summary": "Open bite."}
+        ]
+    },
+    "path_ch74_facial_clefting": {
+        "title": "Face, Clefts, Gingiva (TPD4 p967-969; TOP p615)",
+        "types": [
+            {"name": "Treacher Collins", "badge": "TCOF1", "hemodynamics": "Dominant", "summary": "Lid coloboma, small malar bones."},
+            {"name": "Goldenhar", "badge": "Hemifacial", "hemodynamics": "TOP p615", "summary": "Skin tags, macrostomia."},
+            {"name": "Van der Woude", "badge": "Lip pits", "hemodynamics": "Dominant", "summary": "With cleft lip or palate."},
+            {"name": "Pierre Robin", "badge": "Micrognathia", "hemodynamics": "Airway", "summary": "Glossoptosis, cleft palate."},
+            {"name": "Noonan", "badge": "Webbed neck", "hemodynamics": "Dominant", "summary": "Face changes with age."},
+            {"name": "Parry-Romberg", "badge": "Half the face", "hemodynamics": "9 years", "summary": "Jacksonian epilepsy."},
+            {"name": "Papillon-Lefevre", "badge": "Palms and soles", "hemodynamics": "Recessive", "summary": "Teeth lost by 4 and 14 years."}
+        ]
+    },
+    "path_ch74_other_syndromes": {
+        "title": "Other Syndromes (TOP p598-615)",
+        "types": [
+            {"name": "Aldrich", "badge": "Low platelets", "hemodynamics": "Eczema, infection", "summary": "Gingival bleeding."},
+            {"name": "Bloch-Sulzberger", "badge": "Sex-linked dominant", "hemodynamics": "Pigment", "summary": "Peg teeth."},
+            {"name": "Ehlers-Danlos", "badge": "Connective tissue", "hemodynamics": "Elastic skin", "summary": "Fragile mucosa, pulp stones."},
+            {"name": "Gorlin-Goltz", "badge": "Dominant", "hemodynamics": "Basal cell carcinoma", "summary": "Keratocysts."},
+            {"name": "Hurler", "badge": "Mucopolysaccharide", "hemodynamics": "Claw hand", "summary": "Large tongue."},
+            {"name": "Sturge-Weber", "badge": "Hemangioma", "hemodynamics": "Meninges", "summary": "Trigeminal area."},
+            {"name": "Horner", "badge": "Sympathetic lesion", "hemodynamics": "Ptosis, miosis", "summary": "Anhidrosis."}
+        ]
+    },
     "path_ch73_number_size_position": {
         "title": "Anomalies of Number, Size, Position (TPD4 p946-948)",
         "types": [
@@ -3259,6 +3317,41 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch74_ccd",
+        "title": "Shoulders That Meet",
+        "clue": "A short child brings both shoulders together in front of the chest. The radiograph shows many unerupted extra teeth.",
+        "diagnosis": "Cleidocranial dysplasia",
+        "viva_pearl": "Dominant, CBFA1; removing primary teeth does not help eruption (TPD4 p962)."
+    },
+    {
+        "id": "spot_ch74_apert",
+        "title": "Mitten Hands",
+        "clue": "A child has a steep forehead, bulging eyes and fused fingers on both hands.",
+        "diagnosis": "Apert syndrome",
+        "viva_pearl": "Craniosynostosis with syndactyly; Crouzon has normal hands (TPD4 p966; TOP p599)."
+    },
+    {
+        "id": "spot_ch74_robin",
+        "title": "Blue Newborn with a Tiny Chin",
+        "clue": "A newborn with a very small chin and a U-shaped palatal cleft turns blue and struggles to feed.",
+        "diagnosis": "Pierre Robin sequence",
+        "viva_pearl": "Glossoptosis blocks the airway (TPD4 p968)."
+    },
+    {
+        "id": "spot_ch74_vdw",
+        "title": "Two Pits in the Lip",
+        "clue": "A child with a repaired cleft has two symmetrical pits on the lower lip.",
+        "diagnosis": "Van der Woude syndrome",
+        "viva_pearl": "Autosomal dominant; second premolars may be absent (TPD4 p968)."
+    },
+    {
+        "id": "spot_ch74_evc",
+        "title": "No Fold under the Lip",
+        "clue": "A dwarfed infant with six fingers has natal teeth, and the upper lip is tied to the gingiva.",
+        "diagnosis": "Ellis-van Creveld syndrome",
+        "viva_pearl": "Autosomal recessive; check the heart (TPD4 p965)."
+    },
+    {
         "id": "spot_ch73_mesiodens",
         "title": "A Cone between the Incisors",
         "clue": "An 8-year-old boy has a small conical tooth between the upper central incisors, which are pushed apart.",
@@ -4822,6 +4915,28 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch74_apert_crouzon",
+        "title": "Apert versus Crouzon Syndrome",
+        "table": [
+            ["Feature", "A: Apert", "B: Crouzon"],
+            ["Hands", "Syndactyly", "No syndactyly"],
+            ["Palate", "Median furrow, cleft soft palate", "Pseudocleft"],
+            ["Teeth", "Class III, delayed eruption", "Ectopic first molars"],
+            ["Source", "TPD4 p966; TOP p599", "TPD4 p966-967; TOP p599"]
+        ]
+    },
+    {
+        "id": "comp_ch74_turner_down",
+        "title": "Turner versus Down Syndrome",
+        "table": [
+            ["Feature", "A: Turner", "B: Down"],
+            ["Chromosome", "Absent X", "Trisomy 21"],
+            ["Eruption", "Early", "Late"],
+            ["Neck", "Webbed", "Broad, short"],
+            ["Source", "TPD4 p961", "TPD4 p960"]
+        ]
+    },
     {
         "id": "comp_ch73_fusion_gemination",
         "title": "Fusion versus Gemination",

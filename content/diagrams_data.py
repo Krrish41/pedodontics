@@ -7890,8 +7890,113 @@ def _svg_ch73_enamel():
     return "".join(p)
 
 
+def _svg_ch74_chromosomal():
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="FIVE CHROMOSOMAL SYNDROMES (TPD4 p960-961; TOP p613)")]
+    d = [("DOWN", "21", 3, "#fbbf24", ["IQ 30-50", "Upslanting eyes", "Short broad neck", "Leukemia risk"], ["Gum disease", "over 90%", "Late eruption", "Fissured tongue"]),
+         ("PATAU", "13", 3, "#fb7185", ["Mean 130 days", "Small eyes", "Extra fingers", "Heart defects"], ["Cleft lip", "Cleft palate", "Micrognathia"]),
+         ("EDWARDS", "18", 3, "#fb923c", ["Median 4 days", "Big occiput", "Overlapped", "flexed fingers"], ["Small mouth", "Micrognathia"]),
+         ("TURNER", "X", 1, "#a78bfa", ["Short stature", "Webbed neck", "Streak gonads", "Coarctation"], ["Early eruption", "Small crowns", "High palate"]),
+         ("KLINEFELTER", "XXY", 3, "#38bdf8", ["Tall, long legs", "Small testes", "Gynecomastia", "IQ about 90"], ["Large crowns", "Taurodontism", "Prognathism"])]
+    for i, (n, c, k, col, b, m) in enumerate(d):
+        x = 12 + i * 160
+        p.append(_panel(x, 48, 154, 358, n, col))
+        for j in range(k):
+            cx = x + 77 + (j - (k - 1) / 2) * 26
+            p.append(f'<path d="M{cx - 7} 86 Q{cx + 5} 102 {cx - 7} 122 M{cx + 7} 86 Q{cx - 5} 102 {cx + 7} 122" stroke="{col}" stroke-width="5" fill="none" stroke-linecap="round"/>')
+        t = {"21": "Three of 21", "13": "Three of 13", "18": "Three of 18", "X": "Only one X", "XXY": "Extra X in a male"}[c]
+        p.append(f'<text x="{x + 77}" y="146" fill="#f8fafc" font-size="14" font-weight="700" text-anchor="middle">{t}</text>')
+        p.append(f'<text x="{x + 77}" y="176" fill="{col}" font-size="13.5" font-weight="700" text-anchor="middle">BODY</text>' + _lines(x + 77, 198, b, 14, 20, "#e2e8f0", "middle"))
+        p.append(f'<line x1="{x + 14}" y1="276" x2="{x + 140}" y2="276" stroke="#334155" stroke-width="1.5"/><text x="{x + 77}" y="300" fill="{col}" font-size="13.5" font-weight="700" text-anchor="middle">MOUTH</text>' + _lines(x + 77, 322, m, 14, 20, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch74_bone():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="SYNDROMES AFFECTING BONE (TPD4 p962-965)")]
+    p.append(_panel(16, 48, 300, 416, "CLEIDOCRANIAL DYSPLASIA", "#fbbf24"))
+    p.append('<ellipse cx="166" cy="120" rx="50" ry="40" fill="#f3d3b5" stroke="#92400e" stroke-width="2"/><path d="M136 146 Q166 182 196 146 Z" fill="#f3d3b5" stroke="#92400e" stroke-width="2"/><circle cx="150" cy="130" r="4" fill="#1e293b"/><circle cx="182" cy="130" r="4" fill="#1e293b"/>')
+    p.append('<path d="M156 168 H176 V200 Q204 206 214 236 L206 296 H126 L118 236 Q128 206 156 200 Z" fill="#f3d3b5" stroke="#92400e" stroke-width="2"/>')
+    p.append('<path d="M162 214 L148 218 M170 214 L184 218" stroke="#f8fafc" stroke-width="6" stroke-linecap="round"/>' + _arrow(66, 236, 112, 236, "#fbbf24") + _arrow(266, 236, 220, 236, "#fbbf24"))
+    p.append(_lines(60, 262, ["Shoulders", "meet"], 13.5, 17, "#fcd34d", "middle") + _lines(270, 262, ["Clavicles", "absent"], 13.5, 17, "#fcd34d", "middle"))
+    p.append('<rect x="36" y="318" width="260" height="70" rx="12" fill="#7c4a2d"/>')
+    for i in range(8):
+        p.append(f'<rect x="{46 + i * 31}" y="306" width="22" height="26" rx="5" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>')
+        p.append(f'<ellipse cx="{57 + i * 31}" cy="{352 + (i % 2) * 16}" rx="10" ry="8" fill="#fde68a" stroke="#78350f" stroke-width="1.5"/>')
+    p.append(_lines(166, 412, ["Primary teeth stay; extra teeth unerupted", "CBFA1, dominant", "No cellular cementum"], 13.5, 19, "#e2e8f0", "middle"))
+    r = [("CAFFEY-SILVERMAN", ["Under 6 months; mandible swells", "Fever, irritable; not red or hot"], "#fb7185"), ("MARFAN", ["Fibrillin I; lens, aorta", "Long narrow teeth, lax joints"], "#38bdf8"),
+         ("McCUNE-ALBRIGHT", ["Fibrous dysplasia, brown spots, hormones", "Jaws: ground glass"], "#fb923c"), ("OSTEOPETROSIS", ["Dense bone, anemia, facial palsy", "Osteomyelitis after extraction"], "#ef4444"),
+         ("ACHONDROPLASIA", ["FGFR3; short limbs, frontal bossing", "Small maxilla"], "#a78bfa"), ("ELLIS-VAN CREVELD", ["Recessive; six fingers, heart defects", "Lip fused to gingiva, natal teeth"], "#34d399")]
+    for i, (a, b, c) in enumerate(r):
+        y = 48 + i * 70
+        p.append(f'<rect x="330" y="{y}" width="474" height="64" rx="8" fill="#13223e" stroke="{c}" stroke-width="1.7"/><text x="344" y="{y + 37}" fill="{c}" font-size="14" font-weight="700">{a}</text>' + _lines(510, y + 27, b, 14, 20, "#e2e8f0", "start"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch74_hands():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="CRANIOSYNOSTOSIS: TELL THEM BY THE HANDS AND FEET (TPD4 p966-967)")]
+    p.append(_panel(16, 48, 240, 184, "SUTURES CLOSE EARLY", "#fbbf24"))
+    p.append('<path d="M66 196 Q56 90 134 84 Q212 90 202 196 Z" fill="#f3d3b5" stroke="#92400e" stroke-width="2.5"/><path d="M72 142 l10 -8 l10 8 l10 -8 l10 8 l10 -8 l10 8 l10 -8 l10 8 l10 -8 l10 8 l10 -8 l12 8" stroke="#dc2626" stroke-width="3" fill="none"/><path d="M134 86 l-6 9 l12 9 l-12 9 l8 10 l-2 10" stroke="#dc2626" stroke-width="3" fill="none"/><text x="134" y="218" fill="#e2e8f0" font-size="14" text-anchor="middle">Tall or short skull</text>')
+    p.append(_box(270, 48, 534, 184, "#38bdf8", [("COMMON FACE", "#7dd3fc", True), ("Small midface, relative mandibular prognathism", "#e2e8f0", False), ("Shallow orbits, bulging eyes, hypertelorism", "#e2e8f0", False), ("Beaked nose, high narrow palate, crowding", "#e2e8f0", False), ("Cloverleaf skull in some", "#e2e8f0", False)], 15))
+    palm = '<rect x="-34" y="4" width="68" height="58" rx="16" fill="#f3d3b5" stroke="#92400e" stroke-width="2"/>'
+    f = lambda x, y, w, h: f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{min(w, h) / 2:.0f}" fill="#f3d3b5" stroke="#92400e" stroke-width="2"/>'
+    thumb = '<path d="M-32 44 Q-58 30 -56 10 Q-48 2 -42 14 L-30 26 Z" fill="#f3d3b5" stroke="#92400e" stroke-width="2"/>'
+    four = f(-34, -46, 15, 60) + f(-17, -58, 15, 72) + f(0, -52, 15, 66) + f(18, -36, 14, 50)
+    foot = '<path d="M-36 6 Q-40 60 -16 70 H12 Q34 60 34 6 Z" fill="#f3d3b5" stroke="#92400e" stroke-width="2"/>'
+    h = [("CROUZON", "#34d399", four + thumb + palm, ["Normal hands", "Dominant", "Pseudocleft palate"]),
+         ("APERT", "#ef4444", thumb + '<path d="M-34 10 V-34 Q-30 -54 0 -56 Q30 -54 34 -28 V10 Z" fill="#f3d3b5" stroke="#92400e" stroke-width="2"/><path d="M-16 -44 V-4 M2 -46 V-4 M18 -42 V-4" stroke="#c08457" stroke-width="2" stroke-dasharray="4,4"/>' + palm, ["Fingers fused", "New mutation, dominant", "V arch, median furrow"]),
+         ("PFEIFFER", "#a78bfa", four + '<path d="M-28 52 Q-76 40 -76 4 Q-64 -18 -46 0 L-28 22 Z" fill="#fbbf24" stroke="#92400e" stroke-width="2"/>' + palm, ["Broad thumb, great toe", "Natal teeth at times", "Broad ridges"]),
+         ("CARPENTER", "#fb923c", f(-56, -8, 17, 34).replace("#f3d3b5", "#fbbf24") + f(-37, -20, 20, 40) + f(-15, -18, 13, 34) + f(0, -14, 12, 30) + f(13, -8, 11, 26) + f(25, -2, 10, 20) + foot, ["Extra toe (foot)", "Recessive", "Obesity, heart defects"])]
+    for i, (t, c, s, n) in enumerate(h):
+        x = 16 + i * 200
+        p.append(_panel(x, 244, 188, 240, t, c) + f'<g transform="translate({x + 100},342)">{s}</g>' + _lines(x + 94, 436, n, 14, 19, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch74_robin():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="PIERRE ROBIN SEQUENCE AND OTHER FACIAL SYNDROMES (TPD4 p967-969; TOP p615)")]
+    def head(x, t, c, chin, tongue, air, note):
+        s = _panel(x, 48, 262, 270, t, c)
+        s += f'<g transform="translate({x},48)"><path d="M70 214 L70 150 Q44 40 130 34 Q196 36 198 92 L212 116 L198 124 L200 138 L192 146 {chin} L150 214 Z" fill="#f3d3b5" stroke="#92400e" stroke-width="2.5"/>'
+        s += '<path d="M118 126 H192" stroke="#92400e" stroke-width="5"/>' if "NORMAL" in t else '<path d="M160 126 H192" stroke="#92400e" stroke-width="5"/><path d="M118 126 H134" stroke="#92400e" stroke-width="5"/>'
+        s += '<path d="M100 104 Q96 160 104 214" stroke="#0f172a" stroke-width="15" fill="none"/>' + tongue
+        return s + f'<text x="131" y="240" fill="{air[1]}" font-size="14.5" font-weight="700" text-anchor="middle">{air[0]}</text><text x="131" y="260" fill="#e2e8f0" font-size="14" text-anchor="middle">{note}</text></g>'
+    p.append(head(16, "NORMAL INFANT", "#34d399", "L194 168 Q190 190 164 190", '<path d="M126 176 Q124 136 160 138 Q188 140 188 156 Q170 180 126 176 Z" fill="#e11d48"/>', ("Airway open", "#6ee7b7"), "Jaw carries the tongue"))
+    p.append(head(288, "PIERRE ROBIN", "#ef4444", "L170 160 Q164 178 148 184", '<path d="M96 186 Q90 124 128 120 Q160 134 164 154 Q140 186 96 186 Z" fill="#e11d48"/>', ("Tongue blocks the airway", "#fca5a5"), "Small jaw, cleft palate"))
+    p.append(_panel(560, 48, 244, 270, "VAN DER WOUDE", "#fbbf24"))
+    p.append('<path d="M592 156 Q636 112 682 136 Q728 112 772 156 Q682 176 592 156 Z" fill="#be5a6a"/><path d="M592 160 Q682 180 772 160 Q742 224 682 226 Q622 224 592 160 Z" fill="#d97786"/><path d="M700 128 L694 90 L706 90 L714 130 Z" fill="#7f1d1d"/><ellipse cx="660" cy="196" rx="8" ry="6" fill="#450a0a" stroke="#fbbf24" stroke-width="2"/><ellipse cx="704" cy="196" rx="8" ry="6" fill="#450a0a" stroke="#fbbf24" stroke-width="2"/>')
+    p.append(_lines(682, 256, ["Two pits in the lower lip", "1 mm to 2.5 cm deep", "With cleft lip or palate"], 14, 19, "#e2e8f0", "middle"))
+    b = [("TREACHER COLLINS", "#38bdf8", ["TCOF1, dominant", "Lid coloboma", "Malar bones small", "Bilateral"]), ("GOLDENHAR", "#a78bfa", ["One side of the face", "Skin tags", "Large mouth", "Arches I and II"]), ("PARRY-ROMBERG", "#fb923c", ["Half the face wastes", "About 9 years", "Epilepsy, neuralgia", "Lip and tongue"]), ("PAPILLON-LEFEVRE", "#34d399", ["Thick palms, soles", "Primary lost by 4", "Permanent by 14", "Recessive"])]
+    for i, (t, c, n) in enumerate(b):
+        p.append(_box(16 + i * 199, 332, 191, 142, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 14))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch74_signs():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="MOUTH SIGN TO SYNDROME (TPD4 p959-969; TOP p598-615)")]
+    p.append('<ellipse cx="410" cy="250" rx="96" ry="146" fill="#f3d3b5" stroke="#92400e" stroke-width="2.5"/><ellipse cx="374" cy="196" rx="13" ry="7" fill="#f8fafc" stroke="#475569"/><circle cx="374" cy="196" r="4" fill="#1e293b"/><ellipse cx="446" cy="196" rx="13" ry="7" fill="#f8fafc" stroke="#475569"/><circle cx="446" cy="196" r="4" fill="#1e293b"/><path d="M410 206 L400 246 H420 Z" fill="#e2b48c"/>')
+    p.append('<path d="M362 292 Q410 270 458 292 Q410 372 362 292 Z" fill="#7f1d1d"/><path d="M384 318 Q410 300 436 318 Q410 346 384 318 Z" fill="#fb7185"/>' + "".join(f'<rect x="{380 + i * 12}" y="286" width="10" height="12" rx="2" fill="#f8fafc"/>' for i in range(5)))
+    l = [("LARGE TONGUE", "Down, Beckwith-Wiedemann, Hurler", "#fb7185"), ("NATAL TEETH", "Ellis-van Creveld, Pfeiffer", "#fbbf24"), ("EXTRA TEETH", "Cleidocranial dysplasia", "#fb923c"), ("CONICAL TEETH", "Ellis-van Creveld, Bloch-Sulzberger", "#38bdf8"), ("EARLY LOSS", "Papillon-Lefevre, Down", "#ef4444")]
+    r = [("JAW CYSTS", "Gorlin-Goltz, Marfan (TOP)", "#a78bfa"), ("TAURODONTISM", "Klinefelter", "#34d399"), ("TALON CUSP", "Rubinstein-Taybi", "#fbbf24"), ("LARGE MOUTH", "Treacher Collins, Goldenhar", "#38bdf8"), ("BLEEDING", "Aldrich, Osler-Weber-Rendu", "#ef4444")]
+    for x, s in ((14, l), (536, r)):
+        for i, (a, b, c) in enumerate(s):
+            y = 56 + i * 80
+            p.append(_box(x, y, 270, 66, c, [(a, c, True), (b, "#e2e8f0", False)], 14.5))
+            ty = 292 + (i - 2) * 8
+            p.append(_arrow(284, y + 33, 356, ty, c) if x == 14 else _arrow(536, y + 33, 464, ty, c))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "path_ch74_chromosomal" in ch_id:
+        return _svg_ch74_chromosomal()
+    if "path_ch74_bone" in ch_id:
+        return _svg_ch74_bone()
+    if "path_ch74_craniosynostosis_growth" in ch_id:
+        return _svg_ch74_hands()
+    if "path_ch74_facial_clefting" in ch_id:
+        return _svg_ch74_robin()
+    if "path_ch74_other_syndromes" in ch_id:
+        return _svg_ch74_signs()
     if "path_ch73_number_size_position" in ch_id:
         return _svg_ch73_number()
     if "path_ch73_shape" in ch_id:
@@ -8648,6 +8753,26 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "path_ch74_chromosomal": {
+        "title": "Recipe Book",
+        "analogy": "A chromosome is a recipe book. An extra copy (trisomy) or a lost copy (Turner) changes every dish a little, so many organs are affected at once."
+    },
+    "path_ch74_bone": {
+        "title": "Builders and Demolishers",
+        "analogy": "Cleidocranial dysplasia lacks good builders. Osteopetrosis lacks demolishers, so old bone piles up and teeth cannot get out."
+    },
+    "path_ch74_craniosynostosis_growth": {
+        "title": "Zipped Coat",
+        "analogy": "Skull sutures are zips that let the brain grow. Zip them too early and the head bulges where it still can."
+    },
+    "path_ch74_facial_clefting": {
+        "title": "Drawer Too Short",
+        "analogy": "In Pierre Robin syndrome the jaw is a drawer too short for the tongue, so the tongue slides out at the back, into the airway."
+    },
+    "path_ch74_other_syndromes": {
+        "title": "Clues at a Scene",
+        "analogy": "One sign is a clue, not a verdict. A large tongue suggests three syndromes; the hands, skin and eyes decide which."
+    },
     "path_ch73_number_size_position": {
         "title": "Printing Run",
         "analogy": "The dental lamina is a printing press. It may stop too early and leave pages out, or run on and print extra copies."
@@ -10155,6 +10280,36 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "path_ch74_chromosomal": [
+        {"q": "Down IQ?", "a": "30-50 (TPD4 p960)."},
+        {"q": "Turner eruption?", "a": "Premature (TPD4 p961)."},
+        {"q": "Patau is trisomy?", "a": "13 (TPD4 p960)."},
+        {"q": "Klinefelter teeth?", "a": "Large crowns, taurodontism (TPD4 p961)."}
+    ],
+    "path_ch74_bone": [
+        {"q": "Cleidocranial gene?", "a": "CBFA1 (TPD4 p962)."},
+        {"q": "Marfan gene?", "a": "Fibrillin I (TPD4 p962)."},
+        {"q": "Ground glass?", "a": "McCune-Albright (TPD4 p963)."},
+        {"q": "Lip fused to gingiva?", "a": "Ellis-van Creveld (TPD4 p965)."}
+    ],
+    "path_ch74_craniosynostosis_growth": [
+        {"q": "Apert hands?", "a": "Syndactyly (TPD4 p966)."},
+        {"q": "Crouzon eyes?", "a": "Proptosis (TPD4 p966)."},
+        {"q": "Talon cusps?", "a": "Rubinstein-Taybi, over 90% (TPD4 p965)."},
+        {"q": "EMG?", "a": "Exomphalos-macroglossia-gigantism (TPD4 p965)."}
+    ],
+    "path_ch74_facial_clefting": [
+        {"q": "Lip pits?", "a": "Van der Woude (TPD4 p968)."},
+        {"q": "Glossoptosis?", "a": "Pierre Robin (TPD4 p968)."},
+        {"q": "TCOF1?", "a": "Treacher Collins (TPD4 p967)."},
+        {"q": "Palms, soles, teeth?", "a": "Papillon-Lefevre (TPD4 p969)."}
+    ],
+    "path_ch74_other_syndromes": [
+        {"q": "Keratocysts?", "a": "Gorlin-Goltz (TOP p612)."},
+        {"q": "Claw hand?", "a": "Hurler (TOP p612)."},
+        {"q": "Pulp stones, elastic skin?", "a": "Ehlers-Danlos (TOP p612)."},
+        {"q": "Ptosis and miosis?", "a": "Horner's (TOP p614)."}
+    ],
     "path_ch73_number_size_position": [
         {"q": "Hypodontia?", "a": "3-8%, females (TPD4 p946)."},
         {"q": "Hyperdontia?", "a": "1-3%, males (TPD4 p946)."},
