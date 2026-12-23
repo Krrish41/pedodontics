@@ -7985,8 +7985,123 @@ def _svg_ch74_signs():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch75_cysts():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="THREE CYSTS OF THE JAWS (TPD4 p970-975)")]
+    d = [("DENTIGEROUS", "#38bdf8", ["At the crown, held at the neck", "Lower third molar, upper canine"]), ("KERATOCYST", "#fb923c", ["Angle of the mandible, 75% mandible", "Soap bubble; recurs"]), ("RADICULAR", "#ef4444", ["At the apex of a nonvital tooth", "Maxilla 60%; 50% or more of cysts"])]
+    for i, (t, c, n) in enumerate(d):
+        x = 14 + i * 268
+        p.append(_panel(x, 48, 256, 246, t, c) + f'<rect x="{x + 14}" y="124" width="228" height="124" rx="10" fill="#8a6a45"/>')
+        cx = x + 128
+        if i == 0:
+            p.append(f'<path d="M{cx - 24} 202 Q{cx - 92} 196 {cx - 56} 150 Q{cx} 116 {cx + 56} 150 Q{cx + 92} 196 {cx + 24} 202 Z" fill="#0b1329" stroke="#f8fafc" stroke-width="3"/>')
+            p.append(_tooth_side(cx, 200, 54, crown=42, root=40))
+        elif i == 1:
+            p.append(f'<g fill="#0b1329" stroke="#f8fafc" stroke-width="2.5"><circle cx="{cx - 56}" cy="190" r="30"/><circle cx="{cx - 8}" cy="176" r="34"/><circle cx="{cx + 46}" cy="188" r="32"/><circle cx="{cx - 28}" cy="218" r="20"/><circle cx="{cx + 14}" cy="220" r="19"/></g>')
+            p.append(_tooth_side(cx + 95, 124, 32, crown=34, root=44))
+        else:
+            p.append(f'<circle cx="{cx}" cy="208" r="32" fill="#0b1329" stroke="#f8fafc" stroke-width="3"/>' + _tooth_side(cx, 124, 40, crown=36, root=54, two=False, fill="#9ca3af"))
+            p.append(_tooth_side(cx - 66, 124, 40, crown=36, root=54, two=False) + _tooth_side(cx + 66, 124, 40, crown=36, root=54, two=False))
+        p.append(_lines(x + 128, 266, n, 13.5, 18, "#e2e8f0", "middle"))
+    q = [("LINING: 2-4 CELLS", "#38bdf8", 3, ["Nonkeratinized, flat", "Reduced enamel epithelium"]), ("LINING: 5-8 CELLS", "#fb923c", 6, ["Corrugated, palisaded basal layer", "Weak attachment, daughter cysts"]), ("LINING: 6-20 CELLS", "#ef4444", 7, ["Nonkeratinized, inflamed", "Arcading pattern"])]
+    for i, (t, c, k, n) in enumerate(q):
+        x = 14 + i * 268
+        p.append(_panel(x, 306, 256, 180, t, c) + f'<rect x="{x + 14}" y="408" width="228" height="26" fill="#9f1239"/>')
+        for r in range(k):
+            y = 403 - r * 8.4
+            for m in range(16):
+                xx = x + 21 + m * 14.2
+                p.append(f'<rect x="{xx - 4:.1f}" y="{y - 7:.1f}" width="8" height="11" rx="3" fill="#fbcfe8" stroke="#7e22ce" stroke-width="1.4"/>' if i == 1 and r == 0 else f'<ellipse cx="{xx:.1f}" cy="{y:.1f}" rx="6.4" ry="3.7" fill="#fbcfe8" stroke="#9d174d" stroke-width="1"/>')
+        if i == 1:
+            p.append(f'<path d="M{x + 14} 350 ' + "".join(f'q7 -8 14 0 q7 6 14 0 ' for _ in range(8)) + '" stroke="#fbbf24" stroke-width="3" fill="none"/>' + f'<circle cx="{x + 190}" cy="421" r="8" fill="#0b1329" stroke="#fbcfe8" stroke-width="3"/>')
+        if i == 2:
+            p.append(f'<path d="M{x + 40} 408 q16 24 32 0 M{x + 100} 408 q16 24 32 0 M{x + 160} 408 q16 24 32 0" stroke="#fbcfe8" stroke-width="6" fill="none"/>')
+        p.append(_lines(x + 128, 454, n, 13.5, 18, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch75_tumors():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="ODONTOMES, AMELOBLASTOMA AND CHERUBISM (TPD4 p978-981)")]
+    p.append(_panel(14, 48, 256, 206, "COMPOUND ODONTOME", "#34d399") + '<ellipse cx="142" cy="140" rx="104" ry="60" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>')
+    for x, y, r in ((74, 126, -14), (102, 108, 6), (132, 104, -4), (162, 110, 12), (194, 122, -8), (92, 158, 10), (124, 154, -10), (156, 158, 4), (188, 160, 14)):
+        p.append(f'<path transform="translate({x},{y}) rotate({r})" d="M-9 -14 Q0 -19 9 -14 L7 0 L2 17 H-2 L-7 0 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/>')
+    p.append(_lines(142, 222, ["Many small teeth", "Incisor-canine area, maxilla"], 14, 19, "#e2e8f0", "middle"))
+    p.append(_panel(282, 48, 256, 206, "COMPLEX ODONTOME", "#fbbf24") + '<ellipse cx="410" cy="140" rx="84" ry="60" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/><path d="M344 140 Q352 96 392 98 Q420 82 446 104 Q482 114 474 148 Q470 184 430 182 Q398 196 370 176 Q340 170 344 140 Z" fill="#f8fafc"/><path d="M366 128 q20 -18 34 4 q14 16 32 -4 q14 -12 24 6 M370 154 q18 16 40 2 q20 -10 42 8" stroke="#94a3b8" stroke-width="5" fill="none"/>')
+    p.append(_lines(410, 222, ["Disordered mass", "Mandibular molar area"], 14, 19, "#e2e8f0", "middle"))
+    p.append(_panel(550, 48, 256, 206, "AMELOBLASTOMA", "#fb923c") + '<path d="M566 92 H620 L628 146 H794 V198 H606 Q576 196 572 158 Z" fill="#8a6a45"/><g fill="#0b1329" stroke="#f8fafc" stroke-width="2"><circle cx="596" cy="124" r="15"/><circle cx="594" cy="156" r="14"/><circle cx="622" cy="172" r="17"/><circle cx="656" cy="172" r="16"/><circle cx="688" cy="170" r="13"/></g>')
+    p.append(_lines(678, 222, ["Molar-ramus 70%; soap bubble", "Eggshell crackling"], 14, 19, "#e2e8f0", "middle"))
+    p.append(_box(14, 266, 256, 210, "#fb923c", [("AMELOBLASTOMA VARIANTS", "#fdba74", True), ("Follicular 32%: islands", "#e2e8f0", False), ("Plexiform 28%: network", "#e2e8f0", False), ("Acanthomatous 12%:", "#e2e8f0", False), ("squamous metaplasia", "#e2e8f0", False), ("Desmoplastic: old age", "#e2e8f0", False), ("Benign, locally invasive", "#fcd34d", False)], 14.5))
+    p.append(_panel(282, 266, 256, 210, "CHERUBISM", "#a78bfa") + '<path d="M348 340 Q350 292 410 292 Q470 292 472 340 Q500 376 474 416 Q440 440 410 438 Q380 440 346 416 Q320 376 348 340 Z" fill="#f3d3b5" stroke="#92400e" stroke-width="2.5"/>')
+    for x in (386, 434):
+        p.append(f'<ellipse cx="{x}" cy="342" rx="14" ry="12" fill="#ffffff" stroke="#475569" stroke-width="1.5"/><circle cx="{x}" cy="336" r="6" fill="#1e293b"/>')
+    p.append('<path d="M396 404 Q410 412 424 404" stroke="#7f1d1d" stroke-width="3" fill="none"/>' + '<text x="410" y="463" fill="#e2e8f0" font-size="14" text-anchor="middle">1-5 years; sclera below the iris</text>')
+    p.append(_box(550, 266, 256, 210, "#a78bfa", [("GRADES", "#c4b5fd", True), ("I: both rami", "#e2e8f0", False), ("II: plus tuberosities", "#e2e8f0", False), ("III: both jaws, not condyles", "#e2e8f0", False), ("IV: plus orbital floor", "#e2e8f0", False), ("Autosomal dominant", "#fcd34d", False), ("Giant cells, perivascular cuffs", "#fcd34d", False)], 14.5))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch75_salivary():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="SALIVARY GLAND CONDITIONS (TPD4 p975-978; TOP p686-687)")]
+    p.append(_panel(14, 48, 420, 428, "WHERE THE SWELLINGS SIT", "#fbbf24"))
+    p.append('<path d="M120 400 L116 312 Q66 250 78 170 Q100 86 196 86 Q286 90 296 176 L322 226 L300 238 L306 258 L292 270 L304 288 L292 300 Q296 334 262 342 Q220 348 206 368 L206 400 Z" fill="#f3d3b5" stroke="#92400e" stroke-width="2.5"/>')
+    p.append('<path d="M130 214 Q158 206 162 246 Q160 292 138 304 Q118 280 130 214 Z" fill="#fb923c" stroke="#7c2d12" stroke-width="2"/><ellipse cx="196" cy="326" rx="24" ry="13" fill="#38bdf8" stroke="#0c4a6e" stroke-width="2"/><ellipse cx="246" cy="312" rx="22" ry="8" fill="#a78bfa" stroke="#4c1d95" stroke-width="2"/><circle cx="292" cy="290" r="7" fill="#1d4ed8" stroke="#dbeafe" stroke-width="2"/>')
+    p.append('<text x="26" y="204" fill="#fdba74" font-size="14" font-weight="700">Parotid</text><text x="26" y="222" fill="#fdba74" font-size="14">60-65%</text>' + _arrow(82, 220, 126, 244, "#fb923c"))
+    p.append('<text x="26" y="346" fill="#7dd3fc" font-size="14" font-weight="700">Submand.</text><text x="26" y="364" fill="#7dd3fc" font-size="14">50%</text>' + _arrow(98, 342, 168, 328, "#38bdf8"))
+    p.append('<text x="326" y="352" fill="#c4b5fd" font-size="14" font-weight="700">Sublingual</text><text x="326" y="370" fill="#c4b5fd" font-size="14">25%; ranula</text>' + _arrow(322, 346, 264, 318, "#a78bfa"))
+    p.append('<text x="342" y="286" fill="#93c5fd" font-size="14" font-weight="700">Mucocele</text><text x="342" y="304" fill="#93c5fd" font-size="14">lower lip</text>' + _arrow(338, 290, 303, 290, "#60a5fa"))
+    p.append(_lines(224, 426, ["Percent = share of pleomorphic adenoma", "among the neoplasms of that gland", "10% of these adenomas occur in children"], 14, 19, "#e2e8f0", "middle"))
+    p.append(_box(446, 48, 360, 120, "#fb923c", [("PLEOMORPHIC ADENOMA", "#fdba74", True), ("Epithelial and mesenchymal cells", "#e2e8f0", False), ("Painless, firm, slow; parotid or palate", "#e2e8f0", False), ("Malignant change rare, rises with time", "#e2e8f0", False)], 15))
+    p.append(_box(446, 178, 360, 176, "#ef4444", [("SJOGREN'S SYNDROME", "#fca5a5", True), ("Dry eyes + dry mouth = primary", "#e2e8f0", False), ("+ arthritis or lupus = secondary", "#e2e8f0", False), ("Schirmer: under 5 mm in 5 min", "#fcd34d", False), ("Flow: below 0.5-1.0 mL/min", "#fcd34d", False), ("Rose Bengal: pink cornea", "#fcd34d", False), ("Women 10:1; risk of lymphoma", "#e2e8f0", False)], 15))
+    p.append(_box(446, 364, 360, 112, "#38bdf8", [("RANULA OR DERMOID?", "#7dd3fc", True), ("Ranula: blue, transilluminant", "#e2e8f0", False), ("Dermoid: midline, not transilluminant", "#e2e8f0", False), ("Plunging: behind mylohyoid", "#e2e8f0", False)], 15))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch75_tree():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="DECISION TREE FOR ORAL MUCOSAL LESIONS (TPD4 p971)")]
+    p.append(_box(300, 46, 220, 34, "#fbbf24", [("CLINICAL IMPRESSION", "#fcd34d", True)], 15))
+    p.append(_box(130, 100, 260, 34, "#38bdf8", [("SURFACE LESIONS", "#7dd3fc", True)], 15) + _box(500, 100, 290, 34, "#fb923c", [("SOFT TISSUE ENLARGEMENTS", "#fdba74", True)], 15))
+    p.append(_arrow(360, 80, 270, 99, "#fbbf24") + _arrow(460, 80, 630, 99, "#fbbf24"))
+    c = [(12, "WHITE", "#e2e8f0", [("Thickening", 1), "Geographic tongue", "Leukoedema", "Lichen planus", "Hyperkeratosis", "Carcinoma in situ", ("Surface debris", 1), "Candidiasis, burn", ("Subepithelial", 1), "Fordyce granules", "Keratotic cysts, scar"]),
+         (174, "PIGMENTED", "#a78bfa", [("Localized", 1), "Hemangioma, varix", "Hematoma", "Petechiae", "Nevus, melanoma", "Tattoo", ("Generalized", 1), "Addison's disease", "Peutz-Jeghers", "Heavy metal", "Pregnancy, drugs"]),
+         (336, "VESICLE, ULCER", "#fb7185", [("Hereditary", 1), "Epidermolysis bullosa", ("Viral", 1), "Herpes, herpangina", ("Autoimmune", 1), "Pemphigus, lupus", ("Idiopathic", 1), "Aphthae", "Erythema multiforme", ("Mycotic", 1), "Candidosis"]),
+         (498, "REACTIVE", "#34d399", ["Parulis, sinus track", "Periodontal abscess", "Mucocele", "Fibrous hyperplasia", "Papillary hyperplasia", "Necrotizing", "sialometaplasia"]),
+         (660, "TUMOR", "#ef4444", [("Benign", 1), "Papilloma, verruca", "Fibroma, lipoma", "Pleomorphic adenoma", ("Cysts", 1), "Lymphoepithelial", "Thyroglossal", ("Malignant", 1), "Squamous carcinoma", "Lymphoma, sarcoma", "Melanoma"])]
+    for i, (x, t, col, n) in enumerate(c):
+        p.append(_panel(x, 164, 150, 342, t, col) + _arrow((200, 260, 320, 600, 690)[i], 134, x + 75, 163, col))
+        for k, r in enumerate(n):
+            h = isinstance(r, tuple)
+            p.append(f'<text x="{x + 75}" y="{214 + k * 27}" fill="{"#fcd34d" if h else "#e2e8f0"}" font-size="13.5" font-weight="{700 if h else 400}" text-anchor="middle">{r[0] if h else r}</text>')
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch75_infections():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="ORAL INFECTIONS: LOOK WHERE THE LESION SITS (TOP p692-695)")]
+    p.append('<path d="M262 200 Q300 72 410 74 Q520 72 558 200 Q560 330 410 340 Q260 330 262 200 Z" fill="#be5a6a"/><path d="M288 200 Q316 98 410 98 Q504 98 532 200 Q530 304 410 314 Q290 304 288 200 Z" fill="#7f1d1d"/>')
+    p.append('<path d="M322 154 Q350 112 410 112 Q470 112 498 154 Q454 134 410 136 Q366 134 322 154 Z" fill="#fda4af"/>' + "".join(f'<rect x="{338 + i * 18}" y="{130 - (1 if 1 < i < 6 else -6)}" width="16" height="22" rx="4" fill="#f8fafc" stroke="#94a3b8"/>' for i in range(8)))
+    p.append('<path d="M348 202 Q410 156 472 202 Q470 216 410 208 Q350 216 348 202 Z" fill="#f9a8b8"/><path d="M402 204 Q410 232 418 204 Z" fill="#fda4af"/><path d="M334 290 Q340 236 410 236 Q480 236 486 290 Q450 312 410 312 Q370 312 334 290 Z" fill="#f1f5f9" stroke="#fb7185" stroke-width="2"/>')
+    p.append("".join(f'<circle cx="{x}" cy="{y}" r="3.4" fill="#dc2626"/>' for x, y in ((362, 268), (384, 256), (410, 252), (436, 258), (460, 270), (374, 288), (398, 278), (424, 280), (446, 290))))
+    p.append("".join(f'<circle cx="{x}" cy="{y}" r="4.5" fill="#fde047" stroke="#dc2626" stroke-width="1.6"/>' for x, y in ((348, 122), (384, 117), (430, 118))) + "".join(f'<circle cx="{x}" cy="{y}" r="4.5" fill="#fef9c3" stroke="#ef4444" stroke-width="1.6"/>' for x, y in ((366, 220), (384, 224), (436, 224), (454, 220))))
+    p.append("".join(f'<circle cx="{x}" cy="{y}" r="4" fill="#dbeafe" stroke="#ef4444" stroke-width="2"/>' for x, y in ((512, 200), (518, 214), (508, 226))) + '<path d="M392 184 q10 -8 20 0 q12 6 20 -2 q8 12 -8 14 q-24 4 -32 -12 Z" fill="#ffffff"/>')
+    l = [(14, 48, "HERPES (HSV-1)", "#fbbf24", "Ulcers + red gingiva", (242, 80, 340, 120)), (14, 132, "HERPANGINA", "#fb923c", "Back of mouth; coxsackie", (242, 164, 360, 218)), (14, 216, "STRAWBERRY TONGUE", "#fb7185", "Scarlet fever", (242, 248, 356, 266))]
+    r = [(578, 48, "THRUSH", "#e2e8f0", "Wipes off, red base", (578, 80, 436, 184)), (578, 132, "KOPLIK'S SPOTS", "#38bdf8", "Cheek; measles", (578, 164, 520, 200)), (578, 216, "CHICKENPOX", "#34d399", "Ulcers, no gingivitis", None)]
+    for x, y, t, c, n, a in l + r:
+        p.append(_box(x, y, 228, 66, c, [(t, c, True), (n, "#e2e8f0", False)], 14.5) + (_arrow(*a, c) if a else ""))
+    b = [("ZOSTER", "#a78bfa", ["One side only", "VZV in the ganglion", "Acyclovir"]), ("SYPHILIS", "#fbbf24", ["Notched teeth", "Deafness (8th nerve)", "Interstitial keratitis"]), ("NOMA", "#fb923c", ["Gangrene", "Undernourished child", "Starts at the gingiva"]), ("LUDWIG'S ANGINA", "#ef4444", ["Sublingual, submental,", "submandibular, bilateral", "Glottic edema kills"])]
+    for i, (t, c, n) in enumerate(b):
+        p.append(_box(14 + i * 200, 362, 192, 122, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 14.5))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "path_ch75_cysts" in ch_id:
+        return _svg_ch75_cysts()
+    if "path_ch75_tumors_cherubism" in ch_id:
+        return _svg_ch75_tumors()
+    if "path_ch75_salivary" in ch_id:
+        return _svg_ch75_salivary()
+    if "path_ch75_mucosal_lesions" in ch_id:
+        return _svg_ch75_tree()
+    if "path_ch75_infections" in ch_id:
+        return _svg_ch75_infections()
     if "path_ch74_chromosomal" in ch_id:
         return _svg_ch74_chromosomal()
     if "path_ch74_bone" in ch_id:
@@ -8753,6 +8868,26 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "path_ch75_cysts": {
+        "title": "Balloon and Tooth",
+        "analogy": "A dentigerous cyst is a balloon tied round the neck of a buried tooth. A radicular cyst is a balloon at the root tip of a dead one. A keratocyst is a balloon with thin peeling skin that leaves scraps behind."
+    },
+    "path_ch75_tumors_cherubism": {
+        "title": "Toy Box and Rubble",
+        "analogy": "A compound odontome is a box of toy teeth. A complex odontome is the rubble of teeth that were never shaped."
+    },
+    "path_ch75_salivary": {
+        "title": "Blocked Tap, Burst Pipe, Dry Well",
+        "analogy": "A mucocele is a damaged small pipe in the lip, a ranula a leaking larger one under the tongue, and Sjogren's syndrome is a well gone dry."
+    },
+    "path_ch75_mucosal_lesions": {
+        "title": "Sorting the Post",
+        "analogy": "First ask flat or raised. If flat, ask its color or whether it is broken. Two questions put most lesions in the right box."
+    },
+    "path_ch75_infections": {
+        "title": "Address of the Enemy",
+        "analogy": "Each infection has a favorite address: herpes on the gingiva, herpangina at the back door, measles on the cheek wall."
+    },
     "path_ch74_chromosomal": {
         "title": "Recipe Book",
         "analogy": "A chromosome is a recipe book. An extra copy (trisomy) or a lost copy (Turner) changes every dish a little, so many organs are affected at once."
@@ -10280,6 +10415,36 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "path_ch75_cysts": [
+        {"q": "Dentigerous lining from?", "a": "Reduced enamel epithelium (TPD4 p970)."},
+        {"q": "Keratocyst site?", "a": "Angle of mandible (TPD4 p973)."},
+        {"q": "Radicular share?", "a": "50% or more (TPD4 p974)."},
+        {"q": "Arcading in?", "a": "Radicular cyst (TPD4 p975)."}
+    ],
+    "path_ch75_tumors_cherubism": [
+        {"q": "Compound odontome site?", "a": "Anterior maxilla (TPD4 p978)."},
+        {"q": "Follicular share?", "a": "32% (TPD4 p979)."},
+        {"q": "Cherubism age?", "a": "1-5 years (TPD4 p981)."},
+        {"q": "Grade III spares?", "a": "Condylar process (TPD4 p981)."}
+    ],
+    "path_ch75_salivary": [
+        {"q": "Schirmer cut-off?", "a": "5 mm in 5 minutes (TPD4 p977)."},
+        {"q": "Sicca syndrome?", "a": "Primary Sjogren's (TPD4 p977)."},
+        {"q": "Mucocele site?", "a": "Lower lip (TOP p686)."},
+        {"q": "Ranula gland?", "a": "Sublingual (TOP p687)."}
+    ],
+    "path_ch75_mucosal_lesions": [
+        {"q": "Permanent stain?", "a": "Port-wine (TOP p687)."},
+        {"q": "Riga-Fede cause?", "a": "Natal or neonatal teeth (TOP p689)."},
+        {"q": "Minor aphthae heal in?", "a": "10-14 days (TOP p690)."},
+        {"q": "Fordyce granules are?", "a": "Sebaceous glands (TOP p690)."}
+    ],
+    "path_ch75_infections": [
+        {"q": "Koplik's spots?", "a": "Measles (TOP p693)."},
+        {"q": "Strawberry tongue?", "a": "Scarlet fever (TOP p693)."},
+        {"q": "Wipes off?", "a": "Thrush (TOP p693)."},
+        {"q": "Ludwig's spaces?", "a": "Sublingual, submental, submandibular (TOP p694)."}
+    ],
     "path_ch74_chromosomal": [
         {"q": "Down IQ?", "a": "30-50 (TPD4 p960)."},
         {"q": "Turner eruption?", "a": "Premature (TPD4 p961)."},

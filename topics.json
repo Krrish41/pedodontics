@@ -7239,18 +7239,113 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 96,
-    "readingTime": "96 min read",
+    "id": "cysts-of-the-jaws-dentigerous-keratocyst-and-radicular",
+    "title": "Cysts of the Jaws: Dentigerous, Keratocyst and Radicular",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 382,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/cysts-of-the-jaws-dentigerous-keratocyst-and-radicular",
+    "order": 382,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "cysts-of-the-jaws-dentigerous-keratocyst-and-radicular"
+    ]
+  },
+  {
+    "id": "odontoma-ameloblastoma-and-cherubism",
+    "title": "Odontoma, Ameloblastoma and Cherubism",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 383,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/odontoma-ameloblastoma-and-cherubism",
+    "order": 383,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "odontoma-ameloblastoma-and-cherubism"
+    ]
+  },
+  {
+    "id": "salivary-gland-conditions-pleomorphic-adenoma-sjogren-s-syndrome-and-others",
+    "title": "Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 384,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/salivary-gland-conditions-pleomorphic-adenoma-sjogren-s-syndrome-and-others",
+    "order": 384,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "salivary-gland-conditions-pleomorphic-adenoma-sjogren-s-syndrome-and-others"
+    ]
+  },
+  {
+    "id": "oral-mucosal-lesions-decision-tree-lip-tongue-and-cheek",
+    "title": "Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 385,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/oral-mucosal-lesions-decision-tree-lip-tongue-and-cheek",
+    "order": 385,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "oral-mucosal-lesions-decision-tree-lip-tongue-and-cheek"
+    ]
+  },
+  {
+    "id": "viral-fungal-and-bacterial-lesions-and-oral-swellings",
+    "title": "Viral, Fungal and Bacterial Lesions and Oral Swellings",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 386,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/viral-fungal-and-bacterial-lesions-and-oral-swellings",
+    "order": 386,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "viral-fungal-and-bacterial-lesions-and-oral-swellings"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 97,
+    "readingTime": "97 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 387,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "order": 382,
+    "order": 387,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",

@@ -2,6 +2,59 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "path_ch75_cysts": {
+        "title": "Cysts of the Jaws (TPD4 p970-975)",
+        "types": [
+            {"name": "Dentigerous", "badge": "Crown", "hemodynamics": "Reduced enamel epithelium", "summary": "2-4 cells, no rete pegs."},
+            {"name": "Keratocyst", "badge": "Angle", "hemodynamics": "Dental lamina", "summary": "5-8 cells, palisaded, recurs."},
+            {"name": "Radicular", "badge": "Apex", "hemodynamics": "Nonvital tooth", "summary": "6-20 cells, arcading."},
+            {"name": "Residual", "badge": "Edentulous site", "hemodynamics": "Tooth gone", "summary": "Radicular cyst left behind."}
+        ]
+    },
+    "path_ch75_tumors_cherubism": {
+        "title": "Odontogenic Tumors and Cherubism (TPD4 p978-981)",
+        "types": [
+            {"name": "Compound odontome", "badge": "Little teeth", "hemodynamics": "Anterior maxilla", "summary": "Denticles in fibrous stroma."},
+            {"name": "Complex odontome", "badge": "Mass", "hemodynamics": "Lower molars", "summary": "Sunburst opacity."},
+            {"name": "Follicular ameloblastoma", "badge": "32%", "hemodynamics": "Islands", "summary": "Stellate reticulum center."},
+            {"name": "Plexiform ameloblastoma", "badge": "28%", "hemodynamics": "Network", "summary": "Stromal cysts."},
+            {"name": "Acanthomatous", "badge": "12%", "hemodynamics": "Squamous metaplasia", "summary": "Keratin at times."},
+            {"name": "Cherubism", "badge": "1-5 years", "hemodynamics": "Dominant", "summary": "Heavenward look, floating teeth."}
+        ]
+    },
+    "path_ch75_salivary": {
+        "title": "Salivary Glands (TPD4 p975-978; TOP p686-695)",
+        "types": [
+            {"name": "Pleomorphic adenoma", "badge": "Parotid 60-65%", "hemodynamics": "Mixed cells", "summary": "Painless firm mass."},
+            {"name": "Primary Sjogren's", "badge": "Sicca", "hemodynamics": "Dry eyes, mouth", "summary": "No collagen disease."},
+            {"name": "Secondary Sjogren's", "badge": "With arthritis", "hemodynamics": "Lupus or rheumatoid", "summary": "Lymphocytic infiltration."},
+            {"name": "Mucocele", "badge": "Lower lip", "hemodynamics": "Lip biting", "summary": "Excision."},
+            {"name": "Ranula", "badge": "Floor of mouth", "hemodynamics": "Sublingual gland", "summary": "Transilluminant."},
+            {"name": "Mumps", "badge": "Virus", "hemodynamics": "Parotid", "summary": "Pain on chewing."}
+        ]
+    },
+    "path_ch75_mucosal_lesions": {
+        "title": "Mucosal Lesions (TPD4 p971; TOP p686-692)",
+        "types": [
+            {"name": "White", "badge": "Thickening, debris, subepithelial", "hemodynamics": "Candidiasis wipes off", "summary": "Fordyce granules are subepithelial."},
+            {"name": "Pigmented", "badge": "Localized or generalized", "hemodynamics": "Hemangioma, nevus", "summary": "Addison's, Peutz-Jeghers."},
+            {"name": "Vesicular-ulcerated", "badge": "Five groups", "hemodynamics": "Hereditary to mycotic", "summary": "Herpes, pemphigus, aphthae."},
+            {"name": "Reactive swelling", "badge": "Parulis, mucocele", "hemodynamics": "Irritation", "summary": "Fibrous hyperplasia."},
+            {"name": "Tumor or neoplasm", "badge": "Benign, cyst, malignant", "hemodynamics": "Papilloma, fibroma", "summary": "Squamous cell carcinoma."}
+        ]
+    },
+    "path_ch75_infections": {
+        "title": "Oral Infections (TOP p692-695)",
+        "types": [
+            {"name": "Herpes", "badge": "HSV-1", "hemodynamics": "4-7 days", "summary": "Ulcers with gingivitis."},
+            {"name": "Herpangina", "badge": "Coxsackie, ECHO", "hemodynamics": "Outbreaks", "summary": "Ulcers at the back."},
+            {"name": "Measles", "badge": "Rubeola", "hemodynamics": "4-5 days", "summary": "Koplik's spots on the cheek."},
+            {"name": "Thrush", "badge": "Candida", "hemodynamics": "Steroids, antibiotics", "summary": "Plaques wipe off."},
+            {"name": "Scarlet fever", "badge": "Streptococcus A", "hemodynamics": "Rash", "summary": "Strawberry tongue."},
+            {"name": "Congenital syphilis", "badge": "Treponema", "hemodynamics": "Triad", "summary": "Mulberry molars."},
+            {"name": "Ludwig's angina", "badge": "Streptococcus", "hemodynamics": "Glottic edema", "summary": "Three spaces, both sides."}
+        ]
+    },
     "path_ch74_chromosomal": {
         "title": "Chromosomal Syndromes (TPD4 p960-961)",
         "types": [
@@ -3317,6 +3370,41 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch75_dentigerous",
+        "title": "Ring round the Crown",
+        "clue": "A radiograph for a missing canine shows a well-defined radiolucency round the crown of the unerupted tooth, attached at its neck.",
+        "diagnosis": "Dentigerous cyst",
+        "viva_pearl": "From reduced enamel epithelium; lining 2-4 cells (TPD4 p970-972)."
+    },
+    {
+        "id": "spot_ch75_cherubism",
+        "title": "Eyes Raised to Heaven",
+        "clue": "A 4-year-old has symmetric painless jaw swelling, and white sclera shows below the iris.",
+        "diagnosis": "Cherubism",
+        "viva_pearl": "Autosomal dominant; eosinophilic perivascular cuffing (TPD4 p981)."
+    },
+    {
+        "id": "spot_ch75_riga",
+        "title": "Newborn Who Will Not Suck",
+        "clue": "An infant with a sharp lower tooth has an ulcer under the tongue and refuses feeds.",
+        "diagnosis": "Riga-Fede disease",
+        "viva_pearl": "Smooth or cover the tooth; extract if it has little root (TOP p689-690)."
+    },
+    {
+        "id": "spot_ch75_ranula",
+        "title": "Blue Dome under the Tongue",
+        "clue": "A child has a bluish swelling in the floor of the mouth that glows with a torch.",
+        "diagnosis": "Ranula",
+        "viva_pearl": "Sublingual gland; plunging type passes behind mylohyoid (TOP p687)."
+    },
+    {
+        "id": "spot_ch75_koplik",
+        "title": "White Specks before the Rash",
+        "clue": "A feverish coughing child has bluish-white spots with red margins on the cheek mucosa.",
+        "diagnosis": "Koplik's spots of measles",
+        "viva_pearl": "They disappear in 4-5 days (TOP p693)."
+    },
+    {
         "id": "spot_ch74_ccd",
         "title": "Shoulders That Meet",
         "clue": "A short child brings both shoulders together in front of the chest. The radiograph shows many unerupted extra teeth.",
@@ -4915,6 +5003,27 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch75_dentigerous_radicular",
+        "title": "Dentigerous versus Radicular Cyst",
+        "table": [
+            ["Feature", "A: Dentigerous", "B: Radicular"],
+            ["Origin", "Developmental", "Inflammatory"],
+            ["Tooth", "Crown, unerupted", "Apex, nonvital"],
+            ["Lining", "2-4 cells", "6-20 cells"],
+            ["Source", "TPD4 p970-972", "TPD4 p974-975"]
+        ]
+    },
+    {
+        "id": "comp_ch75_odontomes",
+        "title": "Compound versus Complex Odontome",
+        "table": [
+            ["Feature", "A: Compound", "B: Complex"],
+            ["Look", "Small teeth", "Irregular mass"],
+            ["Site", "Anterior maxilla", "Mandibular molars"],
+            ["Source", "TPD4 p978", "TPD4 p978"]
+        ]
+    },
     {
         "id": "comp_ch74_apert_crouzon",
         "title": "Apert versus Crouzon Syndrome",

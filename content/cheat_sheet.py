@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 15, Chapter 74 (Common Orofacial Syndromes in Children); Section 15, Chapter 73 (Developmental Anomalies of Dentition); Section 11, Chapter 59 (Periodontal Diseases in Children); Section 11, Chapter 58 (Gingivitis in Children); Section 11, Chapter 57 (Normal Features of Gingiva); Section 2, Chapter 9 (Digital Radiographic Diagnosis); Section 2, Chapter 8 (Radiographic Techniques); Section 2, Chapter 7 (Teeth Identification and Numbering Systems); Section 2, Chapter 6 (Oral Examination and Diagnosis); Section 1, Chapter 5 (Practice Management); Section 1, Chapter 4 (Pedodontic Clinic); Section 1, Chapter 3 (Dental Home); Section 1, Chapter 2 (First Dental Visit); Section 1, Chapter 1 (Introduction); Section 14, Chapter 72 (Prosthodontic Management of Pediatric Patient); Section 14, Chapter 71 (Cleft Lip and Palate); Section 14, Chapter 70 (Dental Consideration of Handicapped Child); Section 13, Chapter 69 (Pharmacological Considerations in Pediatric Dentistry); Section 13, Chapter 68 (General Anesthesia in Pediatric Dentistry); Section 13, Chapter 67 (Cardiopulmonary Resuscitation); Section 13, Chapter 66 (Medical Emergencies in Dental Practice); Section 12, Chapter 64 (Pediatric Minor Oral Surgery); Section 12, Chapter 62 (Pediatric Exodontia); Section 12, Chapter 61 (Local Anesthesia); Section 12, Chapter 60 (Infection Control); Section 3, Chapter 13 (Principles, Assessment and Factors Influencing Growth); Section 3, Chapter 12 (Prenatal and Postnatal Development of Head and Face); Section 3, Chapter 11 (Theories of Growth); Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 15, Chapter 75 (Common Oral Pathologic Conditions); Section 15, Chapter 74 (Common Orofacial Syndromes in Children); Section 15, Chapter 73 (Developmental Anomalies of Dentition); Section 11, Chapter 59 (Periodontal Diseases in Children); Section 11, Chapter 58 (Gingivitis in Children); Section 11, Chapter 57 (Normal Features of Gingiva); Section 2, Chapter 9 (Digital Radiographic Diagnosis); Section 2, Chapter 8 (Radiographic Techniques); Section 2, Chapter 7 (Teeth Identification and Numbering Systems); Section 2, Chapter 6 (Oral Examination and Diagnosis); Section 1, Chapter 5 (Practice Management); Section 1, Chapter 4 (Pedodontic Clinic); Section 1, Chapter 3 (Dental Home); Section 1, Chapter 2 (First Dental Visit); Section 1, Chapter 1 (Introduction); Section 14, Chapter 72 (Prosthodontic Management of Pediatric Patient); Section 14, Chapter 71 (Cleft Lip and Palate); Section 14, Chapter 70 (Dental Consideration of Handicapped Child); Section 13, Chapter 69 (Pharmacological Considerations in Pediatric Dentistry); Section 13, Chapter 68 (General Anesthesia in Pediatric Dentistry); Section 13, Chapter 67 (Cardiopulmonary Resuscitation); Section 13, Chapter 66 (Medical Emergencies in Dental Practice); Section 12, Chapter 64 (Pediatric Minor Oral Surgery); Section 12, Chapter 62 (Pediatric Exodontia); Section 12, Chapter 61 (Local Anesthesia); Section 12, Chapter 60 (Infection Control); Section 3, Chapter 13 (Principles, Assessment and Factors Influencing Growth); Section 3, Chapter 12 (Prenatal and Postnatal Development of Head and Face); Section 3, Chapter 11 (Theories of Growth); Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -72,7 +72,10 @@ CHAPTERS = [
             "Structure: AI fails at deposition, maturation or mineralization (IA-IVB); DI obliterated pulp, DSPP; dentin dysplasia rootless; ghost teeth 2-4 and 7-11 years (TPD4 p954-957).",
             "Chromosomal: Down (periodontal disease over 90%, late eruption), Patau 130 days, Edwards 4 days, Turner (early eruption), Klinefelter (taurodontism) (TPD4 p960-961).",
             "Bone: cleidocranial CBFA1, Marfan fibrillin, McCune-Albright triad, osteopetrosis osteomyelitis, achondroplasia FGFR3, Ellis-van Creveld lip fusion (TPD4 p962-965).",
-            "Face: Apert with and Crouzon without syndactyly; Treacher Collins TCOF1; Pierre Robin triad; Papillon-Lefevre loses teeth by 4 and 14 years (TPD4 p966-969; TOP p599)."
+            "Face: Apert with and Crouzon without syndactyly; Treacher Collins TCOF1; Pierre Robin triad; Papillon-Lefevre loses teeth by 4 and 14 years (TPD4 p966-969; TOP p599).",
+            "Cysts: dentigerous at the crown (2-4 cells), keratocyst at the angle (5-8 cells, recurs), radicular at a nonvital apex (6-20 cells, 50% or more) (TPD4 p970-975).",
+            "Tumors: compound odontome anterior maxilla, complex posterior mandible; ameloblastoma mandible 80%, follicular 32%; cherubism 1-5 years (TPD4 p978-981).",
+            "Mucosa: Riga-Fede from natal teeth; minor aphthae under 0.5 cm; thrush wipes off; Koplik's spots in measles; Ludwig's angina three spaces (TOP p689-695)."
         ],
         "clinical_pearl": "Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.",
         "viva_questions": [
@@ -166,7 +169,10 @@ CHAPTERS = [
             "Three types of amelogenesis imperfecta? (Answer: Hypoplastic, hypomaturation, hypocalcified [TPD4 p957].)",
             "Apert or Crouzon? (Answer: Apert has syndactyly, Crouzon does not [TOP p599].)",
             "Triad of Pierre Robin? (Answer: Micrognathia, cleft palate, glossoptosis [TPD4 p968].)",
-            "Gene in cleidocranial dysplasia? (Answer: CBFA1 [TPD4 p962].)"
+            "Gene in cleidocranial dysplasia? (Answer: CBFA1 [TPD4 p962].)",
+            "Why does a keratocyst recur? (Answer: Weak epithelial attachment and satellite cysts [TPD4 p974].)",
+            "Positive Schirmer test? (Answer: Under 5 mm in 5 minutes [TPD4 p977].)",
+            "Hutchinson's triad? (Answer: Tooth hypoplasia, eighth nerve deafness, interstitial keratitis [TOP p694].)"
         ],
         "sections": [
             {
@@ -1478,6 +1484,21 @@ CHAPTERS = [
 | **Beckwith-Wiedemann** | Macroglossia, omphalocele, gigantism, hypoglycemia | TPD4 p965 |
 | **Treacher Collins** | TCOF1, dominant; lid coloboma; small malar bones | TPD4 p967 |
 | **Papillon-Lefevre** | Recessive; palms and soles; teeth lost by 4 and 14 years | TPD4 p969 |"""
+            },
+            {
+                "title": "76. Master Matrix: Common Oral Pathologic Conditions (Chapter 75)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Dentigerous cyst** | Reduced enamel epithelium; lower third molar, upper canine; 1.8:1 | TPD4 p970-972 |
+| **Keratocyst** | Mandible 75%; parakeratin 80-90%; soap bubble; recurs | TPD4 p973-974 |
+| **Radicular cyst** | Nonvital tooth; maxilla 60%; arcading | TPD4 p974-975 |
+| **Pleomorphic adenoma** | Parotid 60-65%; 10% in children | TPD4 p975 |
+| **Sjogren's syndrome** | Schirmer under 5 mm in 5 min; women 10:1; lymphoma | TPD4 p977 |
+| **Ameloblastoma** | Mandible 80%; eggshell crackling; follicular 32%, plexiform 28% | TPD4 p979-980 |
+| **Cherubism** | Autosomal dominant; grades I-IV; heavenward look | TPD4 p981 |
+| **Ranula** | Sublingual gland; transilluminant; plunging type | TOP p687 |
+| **Aphthae** | Minor under 0.5 cm, 10-14 days; herpetiform 1-2 mm | TOP p690 |
+| **Ludwig's angina** | Sublingual, submental, submandibular; glottic edema | TOP p694-695 |"""
             }
         ]
     }
