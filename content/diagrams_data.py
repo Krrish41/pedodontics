@@ -4295,8 +4295,61 @@ def _svg_ch35_gerber():
     return "".join(p)
 
 
+def _svg_ch36_selection():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="SERIAL EXTRACTION: CASE SELECTION (TPD p450; TOP p417-418)")]
+    p.append(_panel(20, 48, 260, 376, "SUITABLE", "#34d399") + _lines(38, 104, ["Class I molars, both sides", "Good facial profile", "Crowding 8 to 10 mm or more", "All teeth present and sound", "Midlines coincide", "No open bite, no deep bite", "Early mixed dentition"], 15.5, 44))
+    p.append(_panel(290, 48, 260, 376, "UNSUITABLE", "#f43f5e") + _lines(308, 104, ["Severe Class II or III", "Mild crowding, spaced arch", "Missing lower second premolar", "Carious first molars", "Cleft lip and palate", "Deep bite, open bite", "Crossbite, rotations"], 15.5, 44))
+    p.append(_panel(560, 48, 240, 376, "DITCHING", "#fbbf24") + _gum(576, 240, 208, 90))
+    p.append(_tooth_side(651, 240, 36, "3", False, 14, two=False) + _tooth_side(709, 240, 38, "5", False, -14, two=False))
+    p.append('<path d="M680 222 L662 290 M680 222 L698 290" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="5,4"/>')
+    p.append(_lines(680, 112, ["Crowns tip together,", "a space stays below"], 14.5, 20, "#fde68a", "middle") + _arrow(680, 142, 680, 178, "#fbbf24"))
+    p.append(_lines(680, 360, ["Canine leans distally", "Second premolar leans mesially"], 14, 24, "#e2e8f0", "middle") + '</svg>')
+    return "".join(p)
+
+
+def _svg_ch36_methods():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="FOUR SEQUENCES OF SERIAL EXTRACTION (TPD p451-454)")]
+    T = {"B": ("B", "lateral incisors"), "C": ("C", "canines"), "D": ("D", "first molars"), "4": ("4", "first premolars"), "C4": ("C + 4", "together"), "3": ("3", "canines align")}
+    rows = [("DEWEL", "C-D-4", "#38bdf8", ["C", "D", "4"], ["8-9 yr", "1 year", "erupting"]),
+            ("TWEED", "D-C-4", "#fbbf24", ["D", "C4"], ["8 yr", "4-10 mo"]),
+            ("NANCE", "D-4-C", "#34d399", ["D", "4", "C"], ["first", "then", "last"]),
+            ("MOYER", "B-C-D-4", "#f43f5e", ["B", "C", "D", "4"], ["first", "7-8 mo", "then", "7-8 mo"])]
+    for i, (n, s, c, st, iv) in enumerate(rows):
+        y = 54 + i * 88
+        p.append(_box(20, y, 128, 70, c, [(n, c, True), (s, "#e2e8f0", True)], 17))
+        for k, (t, v) in enumerate(zip(st, iv)):
+            x = 226 + k * 152
+            p.append(_arrow(x - 76, y + 35, x - 3, y + 35, c) + f'<text x="{x - 40}" y="{y + 25}" fill="#cbd5e1" font-size="13" text-anchor="middle">{v}</text>')
+            p.append(_box(x, y + 3, 74, 64, c, [(T[t][0], "#ffffff", True)], 20))
+    p.append(_lines(560, 172, ["C is kept to hold back the canine,", "then removed with the premolar"], 14, 20, "#fde68a"))
+    p.append(_box(20, 412, 780, 52, "#94a3b8", [("B lateral incisor | C canine | D first molar (deciduous) | 4 first premolar", "#e2e8f0", True), ("Every tooth is removed in all four quadrants; recheck the case before taking 4", "#cbd5e1", False)], 14.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_ch36_types():
+    p = [_SVG_OPEN.format(w=820, h=400), _TITLE.format(x=410, t="SERIAL, TIMELY AND WILKINSON'S EXTRACTION (TOP p416-419)")]
+    def x_mark(x, y):
+        return f'<path d="M{x - 15} {y - 15} L{x + 15} {y + 15} M{x + 15} {y - 15} L{x - 15} {y + 15}" stroke="#f43f5e" stroke-width="5"/>'
+    for x, t, c in ((20, "SERIAL", "#38bdf8"), (285, "TIMELY", "#34d399"), (550, "WILKINSON'S", "#fbbf24")):
+        p.append(_panel(x, 48, 250, 336, t, c) + _gum(x + 12, 180, 226, 90))
+    for x in (20, 285):
+        p.append(_tooth_side(x + 58, 180, 36, "", two=False, root=50) + _tooth_side(x + 126, 180, 54, "", root=44) + _lines(x + 32, 160, ["C"], 16, 18, "#fda4af", "middle") + _lines(x + 90, 160, ["D"], 16, 18, "#fda4af", "middle") + _tooth_side(x + 198, 180, 60, "E", root=50) + x_mark(x + 58, 154) + x_mark(x + 126, 154))
+        p.append(_tooth_side(x + 126, 262, 34, "", False, 0, "#fde68a", 38, 0, False) + _lines(x + 94, 252, ["4"], 16, 18, "#fde68a", "middle"))
+    p.append(x_mark(146, 246))
+    p.append(_lines(145, 104, ["C, D and then 4"], 15.5, 20, "#7dd3fc", "middle") + _lines(410, 104, ["Deciduous teeth only"], 15.5, 20, "#6ee7b7", "middle") + _lines(675, 104, ["First permanent molar"], 15.5, 20, "#fde68a", "middle"))
+    p.append(_tooth_side(590, 180, 38, "5", two=False, root=50) + _tooth_side(660, 180, 66, "", root=52) + _lines(714, 160, ["6"], 16, 18, "#fda4af", "middle") + _tooth_side(746, 236, 62, "7", False, -8, "#fde68a", 44, 26) + x_mark(660, 152) + _arrow(716, 246, 676, 246, "#fbbf24"))
+    p.append(_lines(145, 304, ["Anterior crowding", "10 mm or more", "Kjellgren 1929"], 15, 25, "#e2e8f0", "middle") + _lines(410, 304, ["Crowding 4 to 9 mm", "Add a space maintainer", "Stemm 1973"], 15, 25, "#e2e8f0", "middle") + _lines(675, 304, ["Posterior crowding", "Before 7 erupts", "Check inclination of 5"], 15, 25, "#e2e8f0", "middle") + '</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "ortho_ch36_serial_extraction_basis" in ch_id:
+        return _svg_ch36_selection()
+    if "ortho_ch36_serial_extraction_methods" in ch_id:
+        return _svg_ch36_methods()
+    if "ortho_ch36_timely_wilkinson_extraction" in ch_id:
+        return _svg_ch36_types()
     if "ortho_ch35_preventive_interceptive" in ch_id:
         return _svg_ch35_timeline()
     if "ortho_ch35_space_loss" in ch_id:
@@ -4661,6 +4714,18 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "ortho_ch36_serial_extraction_basis": {
+        "title": "Thinning Seedlings",
+        "analogy": "Too many seedlings in one tray never grow straight. A gardener removes a few at the right time and the rest fill the room by themselves."
+    },
+    "ortho_ch36_serial_extraction_methods": {
+        "title": "Musical Chairs in Order",
+        "analogy": "The teeth leave one by one, and each empty chair is taken by the next in line. Change the order and someone ends up without a seat."
+    },
+    "ortho_ch36_timely_wilkinson_extraction": {
+        "title": "Making Room on a Bench",
+        "analogy": "Serial and timely extraction make room at the front of the bench; Wilkinson's makes room at the back."
+    },
     "ortho_ch35_preventive_interceptive": {
         "title": "Mending the Roof before the Rain",
         "analogy": "Prevention repairs the roof while the sky is clear. Interception runs in with a bucket when the first drops fall."
@@ -5384,6 +5449,21 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "ortho_ch36_serial_extraction_basis": [
+        {"q": "Who coined serial extraction?", "a": "Kjellgren, 1929 (TPD p449)."},
+        {"q": "Father of serial extraction?", "a": "Nance (TPD p454)."},
+        {"q": "Which malocclusion suits it?", "a": "Class I (TPD p449)."}
+    ],
+    "ortho_ch36_serial_extraction_methods": [
+        {"q": "Dewel's sequence?", "a": "C-D-4 (TPD p454)."},
+        {"q": "Tweed's sequence?", "a": "D-C-4 (TPD p454)."},
+        {"q": "Moyer's sequence?", "a": "B-C-D-4 (TPD p454)."}
+    ],
+    "ortho_ch36_timely_wilkinson_extraction": [
+        {"q": "Teeth spared in timely extraction?", "a": "Permanent teeth (TOP p418)."},
+        {"q": "Wilkinson's tooth?", "a": "First molar (TOP p419)."},
+        {"q": "Crowding for timed extraction?", "a": "4 to 9 mm (TOP p419)."}
+    ],
     "ortho_ch35_preventive_interceptive": [
         {"q": "Graber's preventive orthodontics: year?", "a": "1966 (TPD p418)."},
         {"q": "Prevention versus interception?", "a": "Timing (TPD p418)."},

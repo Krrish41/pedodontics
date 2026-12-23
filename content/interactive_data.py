@@ -2,6 +2,35 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "ortho_ch36_serial_extraction_basis": {
+        "title": "Serial Extraction History Explorer (TPD p449; TOP p416)",
+        "types": [
+            {"name": "Bunon", "badge": "1743", "hemodynamics": "Essay on Diseases of Teeth", "summary": "Remove deciduous teeth for better alignment."},
+            {"name": "Kjellgren", "badge": "1929", "hemodynamics": "Coined the Term", "summary": "Serial extraction."},
+            {"name": "Nance", "badge": "1940", "hemodynamics": "Father of Serial Extraction", "summary": "Called it progressive extraction."},
+            {"name": "Hotz", "badge": "1941", "hemodynamics": "Guidance of Eruption", "summary": "TOP cites 1970."},
+            {"name": "Dewel", "badge": "1969", "hemodynamics": "Definition", "summary": "Orderly removal in a predetermined sequence."}
+        ]
+    },
+    "ortho_ch36_serial_extraction_methods": {
+        "title": "Serial Extraction Method Explorer (TPD p451-454)",
+        "types": [
+            {"name": "Dewel", "badge": "C-D-4", "hemodynamics": "8-9 Years", "summary": "One year between C and D."},
+            {"name": "Tweed", "badge": "D-C-4", "hemodynamics": "8 Years", "summary": "Keeps C to hold back the canine."},
+            {"name": "Nance", "badge": "D-4-C", "hemodynamics": "C Last", "summary": "Similar to Tweed."},
+            {"name": "Moyer", "badge": "B-C-D-4", "hemodynamics": "7-8 Month Gaps", "summary": "For central incisor crowding."},
+            {"name": "Modified Dewel", "badge": "Enucleate 4", "hemodynamics": "With D", "summary": "Often needed in the mandible."}
+        ]
+    },
+    "ortho_ch36_timely_wilkinson_extraction": {
+        "title": "Extraction Type Explorer (TOP p416-419)",
+        "types": [
+            {"name": "Serial", "badge": "Deciduous and 4", "hemodynamics": "Anterior Crowding", "summary": "10 mm or more."},
+            {"name": "Timely", "badge": "Deciduous Only", "hemodynamics": "4-9 mm", "summary": "Stemm 1973."},
+            {"name": "Incisor", "badge": "One Incisor", "hemodynamics": "Narrow Jaws", "summary": "Teeth fanned out laterally."},
+            {"name": "Wilkinson", "badge": "First Molars", "hemodynamics": "Posterior Crowding", "summary": "Before the second molar erupts."}
+        ]
+    },
     "ortho_ch35_preventive_interceptive": {
         "title": "Preventive Measures Explorer (TOP p389-390)",
         "types": [
@@ -1877,6 +1906,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch36_ditching",
+        "title": "Gap beside the Canine",
+        "clue": "After serial extraction the canine leans distally and the second premolar leans mesially, with a space between them.",
+        "diagnosis": "Ditching after serial extraction.",
+        "viva_pearl": "Often needs fixed appliance correction (TPD p450; TOP p418)."
+    },
+    {
+        "id": "spot_ch36_opg",
+        "title": "Canine Ahead of Premolar",
+        "clue": "A panoramic film at 9 years shows the lower permanent canine erupting ahead of the first premolar.",
+        "diagnosis": "Unfavorable eruption sequence in serial extraction.",
+        "viva_pearl": "Enucleate the premolar, or remove E about 6 months after D (TPD p451)."
+    },
+    {
         "id": "spot_ch35_distal_shoe_film",
         "title": "Metal Bar into the Gum",
         "clue": "A radiograph shows a band on the first primary molar with a wire dipping into tissue in front of an unerupted first permanent molar.",
@@ -2607,6 +2650,22 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch36_tweed_nance",
+        "title": "Tweed versus Nance (TPD p452-453)",
+        "table": [
+            ["Sequence", "Tweed: D-C-4", "Nance: D-4-C"],
+            ["Deciduous canine", "Tweed: removed with the premolar", "Nance: removed after the premolar"]
+        ]
+    },
+    {
+        "id": "comp_ch36_serial_timely",
+        "title": "Serial versus Timely Extraction (TOP p416-419)",
+        "table": [
+            ["Permanent teeth", "Serial: first premolars removed", "Timely: none removed"],
+            ["Crowding", "Serial: 10 mm or more", "Timely: 4 to 9 mm"]
+        ]
+    },
     {
         "id": "comp_ch35_nance_tpa",
         "title": "Nance Arch versus Transpalatal Arch (TPD p433-435; TOP p405-407)",

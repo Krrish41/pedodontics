@@ -751,6 +751,21 @@ CHAPTERS = [
 | **Distal shoe** | E lost before 6 erupts; 1 mm below the mesial marginal ridge; Willet bar, Roche V | TPD p436-437; TOP p403 |
 | **Removable** | Brauer eight classes; mental age 2 1/2 years | TPD p443 |
 | **Regainers** | Jaffe 1963, Gerber, Hotz, King 1977, Hawley, Bayardo 1986 | TPD p446-447 |"""
+            },
+            {
+                "title": "37. Master Matrix: Serial Extraction (Chapter 36)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Serial extraction** | Correctly timed removal of certain deciduous and permanent teeth in the mixed dentition | TPD p449 |
+| **Names** | Bunon 1743; Kjellgren 1929 coined it; Nance 1940 father; Hotz guidance of eruption | TPD p449; TOP p416 |
+| **Case** | Class I, good profile, 8 to 10 mm or more | TPD p450 |
+| **Dewel** | C-D-4, from 8 to 9 years | TPD p452 |
+| **Tweed** | D-C-4, from 8 years, keeps C | TPD p451-452 |
+| **Nance** | D-4-C | TPD p453 |
+| **Moyer** | B-C-D-4, gaps of 7 to 8 months | TPD p453 |
+| **Ditching** | Canine leans distally, second premolar mesially | TOP p418 |
+| **Timely extraction** | No permanent teeth removed; Stemm 1973; 4 to 9 mm | TOP p418-419 |
+| **Wilkinson's extraction** | First molars, before the second molar erupts | TOP p419 |"""
             }
         ]
     }

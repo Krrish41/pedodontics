@@ -90,100 +90,103 @@
 85. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
 86. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
 87. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
-88. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
-89. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
-90. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
-91. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
-92. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
-93. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
-94. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
-95. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
-96. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-97. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
-98. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
-99. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
-100. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
-101. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
-102. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
-103. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
-104. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
-105. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
-106. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
-107. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
-108. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
-109. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
-110. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
-111. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-112. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
-113. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
-114. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
-115. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
-116. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
-117. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
-118. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
-119. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
-120. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
-121. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
-122. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
-123. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
-124. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
-125. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
-126. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
-127. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
-128. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
-129. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
-130. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
-131. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
-132. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
-133. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
-134. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
-135. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
-136. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
-137. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
-138. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
-139. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
-140. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
-141. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
-142. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
-143. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
-144. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
-145. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
-146. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
-147. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
-148. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-149. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
-150. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
-151. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
-152. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
-153. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
-154. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
-155. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
-156. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-157. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-158. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-159. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-160. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-161. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-162. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-163. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-164. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-165. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-166. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-167. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-168. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-169. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-170. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-171. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-172. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-173. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-174. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-175. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-176. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-177. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-178. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-179. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-180. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-181. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+88. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
+89. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
+90. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
+91. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
+92. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
+93. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
+94. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
+95. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
+96. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
+97. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
+98. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
+99. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
+100. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+101. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+102. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+103. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+104. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+105. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+106. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
+107. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
+108. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
+109. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
+110. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
+111. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
+112. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
+113. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
+114. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
+115. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+116. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+117. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
+118. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
+119. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
+120. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
+121. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
+122. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
+123. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
+124. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
+125. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
+126. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
+127. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
+128. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
+129. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
+130. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
+131. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
+132. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
+133. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
+134. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
+135. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
+136. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
+137. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
+138. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
+139. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
+140. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
+141. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
+142. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
+143. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
+144. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
+145. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
+146. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
+147. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
+148. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
+149. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
+150. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
+151. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
+152. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+153. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+154. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+155. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+156. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
+157. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
+158. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
+159. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
+160. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+161. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+162. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+163. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+164. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+165. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+166. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+167. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+168. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+169. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+170. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+171. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+172. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+173. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+174. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+175. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+176. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+177. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+178. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+179. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+180. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+181. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+182. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+183. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+184. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -16036,6 +16039,519 @@ Draw a banded molar with a **U tube**, a sliding **U wire**, soldered **stops** 
 - Who described the anterior space regainer? (Answer: Bayardo, 1986 [TPD p447].)
 - When did Jaffe describe his appliance? (Answer: 1963 [TPD p446].)
 - Which appliance did King describe in 1977? (Answer: A space regainer for both arches [TPD p446].)
+
+
+---
+
+<a id='ortho_ch36_serial_extraction_basis'></a>
+## Serial Extraction: Definition, History, Principles and Case Selection
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Correctly timed removal of certain deciduous and permanent teeth in the mixed dentition (TPD Reference, p449; TOP Reference, p417).
+- Term coined by Kjellgren in 1929; Nance is the father of serial extraction (TPD p449; TOP p416).
+- Two principles: arch length-tooth material discrepancy and physiologic tooth movement (TPD p449-450).
+- Best in Class I malocclusion with a good profile and severe crowding (TPD p450).
+- Discrepancy of at least 8 to 10 mm in an unmutilated mandibular arch (TPD p450); 10 mm or more in TOP (p417).
+- Appliance treatment is still often required afterwards (TPD p450; TOP p418).
+
+> [!TIP]
+> **Clinical Pearl:** Tell parents before the first extraction that it is a 2 to 3 year programme and that an appliance may still be needed at the end (TPD p450, p454).
+
+> [!NOTE]
+> **Layman's Intuition — Thinning Seedlings:**
+> Too many seedlings in one tray never grow straight. A gardener removes a few at the right time and the rest fill the room by themselves.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** What is serial extraction? Discuss in detail the methods, indications, advantages and disadvantages of serial extraction (*TOP self-assessment, p433*).
+* **Short Notes (5 Marks each):** (a) Define serial extraction and give its brief history (*TPD questionnaire, p454*); (b) Indications and contraindications of serial extraction; (c) Role of the pedodontist in serial extraction.
+* **Brief Answers (2 Marks each):** (1) Who coined the term serial extraction?; (2) Father of serial extraction; (3) Principles of serial extraction; (4) Ditching.
+
+
+#### 2. Definitions
+
+| Author | Definition | Source |
+| :--- | :--- | :--- |
+| **TPD** | "the correctly timed removal of certain deciduous and permanent teeth in mixed dentition cases with dentoalveolar disproportion in order to alleviate crowding of incisor teeth; allow unerupted teeth to guide themselves into improved positions; lessen (or eliminate) the period of active appliance therapy." | TPD Reference, p449 |
+| **Dewel (1969)** | "an orthodontic treatment procedure that involves the orderly removal of selected deciduous and permanent teeth in a predetermined sequence" | TPD p449 |
+| **TOP** | "the correctly timed, planned removal of certain deciduous and permanent teeth in mixed dentition cases with dento alveolar disproportion i.e., teeth to supporting bone imbalance" | TOP Reference, p417 |
+
+**TOP's three aims, with examples** *(p417)*
+
+* **Alleviate crowding of incisors:** when lateral incisors erupt at 7 to 8 years, deciduous canines may be extracted.
+* **Allow unerupted teeth to guide themselves:** the deciduous first molar is extracted to speed eruption of the first premolar, when its root is **halfway** formed.
+* **Lessen or eliminate** the period of active appliance therapy.
+
+It is an **interceptive** procedure, usually begun in the **early mixed dentition**, on the premise that future growth will be inadequate to accommodate all the teeth in normal alignment. Most effective in **Class I** *(TPD p449)*.
+
+
+#### 3. History
+
+| Year | Name | Contribution | Source |
+| :--- | :--- | :--- | :--- |
+| **1600s** | Paisson | First to point out extraction to improve irregular alignment and crowding | TPD Reference, p449 |
+| **1743** | Bunon | "Essay on the Diseases of the teeth": removal of deciduous teeth for better alignment of permanent teeth | TPD p449; TOP Reference, p416 |
+| **1929** | Kjellgren | Coined the term **serial extraction** | TPD p449; TOP p416 |
+| **1940** | Nance | "Progressive extraction"; **Father of Serial Extraction** philosophy in the United States | TPD p449; TOP p416 |
+| **1941** | Hotz | Named it **"Guidance of eruption"**, which covers all measures that influence tooth eruption | TPD p449 |
+
+**Conflict:** TOP cites Hotz as **1970** for "Guidance of eruption" *(p417)*; TPD gives **1941** *(p449)*. TOP prefers this term, because extraction is often done without proper diagnostic aids or later comprehensive correction.
+
+
+#### 4. Principles
+
+*(TPD Reference, p449-450)*
+
+**Treatment objective:** to intercept an arch length deficiency problem and reduce or eliminate the need for extensive appliance therapy.
+
+1. **Arch length-tooth material discrepancy.** When tooth material exceeds arch length, reduce it by selective extraction to achieve **stable** results; the rest of the teeth are guided to normal occlusion.
+2. **Physiologic tooth movement.** Human dentition tends to move **towards an extraction space**. Erupting teeth are guided by natural forces into the space created.
+
+
+#### 5. Indications
+
+**General rule** *(TPD Reference, p450)*: severe discrepancy between total tooth material and basal bone in a **Class I malocclusion with a good facial profile**. Mixed dentition analysis should show at least **8 to 10 mm** excess tooth material in an **unmutilated mandibular arch**.
+
+**List in TPD** *(p450)*
+
+* Premature loss of deciduous teeth.
+* Arch length deficiency and tooth size discrepancy.
+* Absence of physiologic spacing.
+* Lingual eruption of lateral incisors.
+* Unilateral deciduous canine loss and midline shifting.
+* Canines erupting mesial to the lateral incisors.
+* Mesial drift of the buccal segment.
+* Abnormal eruption direction and sequence.
+* Gingival recession on labially displaced incisors.
+* Flaring, ectopic eruption, ankylosis.
+* Abnormal or asymmetric primary canine root resorption.
+* Crowded maxillary and mandibular incisors with extreme labial proclination.
+* Deleterious oral habits.
+* Class I malocclusion with harmony between skeletal and muscular systems.
+
+**TOP** *(p417)* lists Class I with anterior crowding and space discrepancy of **10 mm or more**, then the same group: lingual laterals, midline shift potential, extreme proclination, abnormal canine root resorption, lack of developmental spacing, ankylosis and ectopic eruption.
+
+
+#### 6. Contraindications
+
+| TPD Reference, p450 | TOP Reference, p417 |
+| :--- | :--- |
+| Congenitally missing lower second premolars; unilateral congenital absence of teeth | Congenital absence of teeth providing space |
+| Extensive caries of permanent first molars | Same, where it requires their removal |
+| Severe Class II and III, dental or skeletal | Same |
+| Cleft lip and palate | Same |
+| Class I with minimal space deficiency; mild disproportion treatable by **proximal stripping** | Mild to moderate crowding (about **8 mm or less**) |
+| Reverse overjet, deep bite, open bite, rotation, gross malposition, crossbite | Deep or open bite without correction |
+| Spaced dentition | |
+| Abnormal tooth size, shape, color | |
+
+**Rules to be followed** *(TOP p417)*
+
+1. Class I molar relationship **bilaterally**.
+2. Facial-skeletal relation balanced anteroposteriorly, vertically and mesiodistally.
+3. Discrepancy of at least **5 mm in all quadrants**.
+4. Dental **midlines coincide**.
+5. **Neither open bite nor deep bite.**
+
+**Conflict (how much crowding):** TPD 8 to 10 mm for the arch *(p450)*, but "not less than 5 to 7 mm" according to most authors *(p451)*; TOP 10 mm or more, or at least 5 mm in every quadrant *(p417)*.
+
+
+#### 7. Advantages
+
+*(TPD Reference, p450)*
+
+* **Physiologic:** teeth are guided by physiologic forces.
+* Removal of the deciduous canine allows **spontaneous alignment** of crowded incisors, which simplifies later appliance treatment.
+* Extraction of the first premolar before crowding lets the permanent canine drift into alignment **without any appliance**.
+* Lessens the period of appliance therapy and the **cost**.
+* Avoids psychological trauma of malocclusion.
+* Better oral hygiene, lower risk of caries.
+* Health of investing tissues is preserved.
+* **Lesser retention period.**
+
+**TOP** *(p418)*: the key advantage is that further appliance therapy is minimized or eliminated; the complexity of treatment falls.
+
+
+#### 8. Disadvantages
+
+*(TPD Reference, p450)*
+
+* Not applicable in Class II and III; avoided in **Class II division 2**. May **increase overbite**.
+* **Psychological trauma:** four teeth extracted each time, on three or four occasions.
+* Extraction too early causes **space loss or delayed eruption** of successors.
+* Lower permanent canines may erupt ahead of the first premolar and **impact** it, making its removal difficult.
+* Patients quite frequently still need appliance treatment.
+* No single approach suits all patients; each needs a suitable timetable.
+* Prolonged: spread over **2 to 3 years**, with frequent visits, so cooperation is needed.
+* Spaces close gradually, so the patient may develop **tongue thrust**.
+* **Ditching** or space can remain between the canine and second premolar.
+
+**TOP** *(p418)*
+
+* Fixed appliance therapy often follows, particularly in Class I crowding with a relatively deep overbite, or with **distoaxial inclination of canines and mesioaxial inclination of second premolars**, which is termed **ditching**.
+* Only selective use in Class II malocclusions.
+* Psychological trauma may affect future dental treatment.
+* Caries may affect the second premolars and necessitate their removal.
+* Canines may stay **impacted** even after removal of the premolar.
+
+
+#### 9. Role of the Pedodontist
+
+*(TPD Reference, p454)*
+
+1. The pedodontist **observes** the problem and decides that serial extraction might be appropriate.
+2. Explains the plan to the patient or parents and **refers** to the orthodontist.
+3. The orthodontist decides the sequence and **communicates** with the pedodontist.
+4. The orthodontist explains the plan to the parents and warns that **further orthodontic treatment may be needed**.
+5. The pedodontist carries out the planned extractions, and so shares in the decision.
+
+
+#### 10. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** coined by, fathered by? **Kjellgren 1929** coined it; **Nance** is the father *(TPD p449, p454)*.
+* **Catch question:** which malocclusion? **Class I** only, with a good profile *(TPD p449-450)*.
+* **Catch question:** which bite worsens? Overbite may **increase** *(TPD p450)*.
+* **Catch question:** what is ditching? The space left when the canine leans distally and the second premolar mesially *(TPD p450; TOP p418)*.
+
+
+#### 11. Must-Draw Diagram: Case Selection
+
+Draw two columns, **suitable** (Class I, severe crowding, good profile, all teeth present) and **unsuitable** (Class II or III, missing teeth, deep or open bite), with a sketch of **ditching**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Suitable versus Unsuitable Case
+
+| Feature | Suitable | Unsuitable |
+| --- | --- | --- |
+| Molar relation | Class I on both sides (TOP p417) | Severe Class II or III (TPD p450) |
+| Crowding | 8 to 10 mm or more (TPD p450) | Mild; can be stripped (TPD p450) |
+| Bite | Neither open nor deep (TOP p417) | Deep or open bite |
+| Teeth | All present and sound (TPD p451) | Missing second premolars, carious first molars (TPD p450) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Case selection for serial extraction in two columns, with a sketch of ditching between the canine and second premolar.
+
+
+### High-Yield Viva Voce Pearls
+- Define serial extraction. (Answer: The correctly timed removal of certain deciduous and permanent teeth in mixed dentition cases with dentoalveolar disproportion to alleviate crowding, let unerupted teeth guide themselves and lessen appliance therapy [TPD p449].)
+- Who coined the term serial extraction? (Answer: Kjellgren, 1929 [TPD p449].)
+- Who is the father of serial extraction? (Answer: Nance [TPD p454; TOP p416].)
+- What did Hotz call the procedure? (Answer: Guidance of eruption [TPD p449].)
+- What did Bunon propose in 1743? (Answer: Removal of deciduous teeth for better alignment of permanent teeth [TPD p449].)
+- Name the two principles. (Answer: Arch length-tooth material discrepancy and physiologic tooth movement [TPD p449-450].)
+- In which malocclusion is it most effective? (Answer: Class I [TPD p449].)
+- How much discrepancy is needed? (Answer: At least 8 to 10 mm in TPD; 10 mm or more in TOP [TPD p450; TOP p417].)
+- Which congenitally missing tooth contraindicates it? (Answer: The lower second premolar [TPD p450].)
+- What is ditching? (Answer: Distal inclination of the canine and mesial inclination of the second premolar, leaving a gap [TOP p418].)
+- How long does the treatment take? (Answer: 2 to 3 years [TPD p450].)
+- Which habit may develop during treatment? (Answer: Tongue thrust [TPD p450].)
+- State TOP's rule for each quadrant. (Answer: Discrepancy of at least 5 mm in all quadrants [TOP p417].)
+
+
+---
+
+<a id='ortho_ch36_serial_extraction_methods'></a>
+## Serial Extraction: Stages and Methods
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Dewel C-D-4; Tweed D-C-4; Nance D-4-C; Moyer B-C-D-4 (TPD Reference, p454).
+- Deciduous canines are removed at about 8.5 years as upper laterals erupt (TPD p451; TOP Reference, p417).
+- First deciduous molars go when the first premolar root is half formed, at about 9.5 years (TPD p451; TOP p417).
+- Removal of the first premolar is the most important stage: recheck the case first (TPD p451; TOP p418).
+- Tweed keeps the deciduous canine to retard the permanent canine (TPD p451; TOP p418).
+- If the lower canine leads, enucleate the premolar or remove the second deciduous molar later (TPD p451; TOP p417-418).
+
+> [!TIP]
+> **Clinical Pearl:** Every step before the first premolar can be stopped; once a premolar is out the plan is fixed, so reassess with fresh records before that visit (TPD p451; TOP p418).
+
+> [!NOTE]
+> **Layman's Intuition — Musical Chairs in Order:**
+> The teeth leave one by one, and each empty chair is taken by the next in line. Change the order and someone ends up without a seat.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the technique and stages of serial extraction with the different methods.
+* **Short Notes (5 Marks each), from the TPD questionnaire (p454):** (a) Dewel method; (b) Tweed method; (c) Nance method; (d) Moyer method.
+* **Brief Answers (2 Marks each):** (1) When is the first premolar extracted?; (2) Enucleation; (3) Diagnostic records for serial extraction; (4) Why does Tweed keep the deciduous canine?
+
+
+#### 2. Diagnosis and Treatment Plan
+
+*(TPD Reference, p451)*
+
+* **Timing and sequencing** are the key to success.
+* The technique has a period of **incisor adjustment** followed by a period of **canine adjustment**.
+* **Records:** study models; periapical, panoramic and cephalometric radiographs. TOP adds clinical examination, mixed dentition analysis and **facial photographs** *(TOP Reference, p417)*.
+
+| Assessment | How |
+| :--- | :--- |
+| **Dental** | Tooth material-arch length discrepancy must exist; most authors want an arch length deficiency of **not less than 5 to 7 mm** |
+| **Lower arch** | **Carey's analysis** |
+| **Upper arch** | **Arch perimeter analysis** |
+| **Erupting buccal teeth** | Mixed dentition analysis |
+| **Eruption status** | Orthopantomogram (OPG) |
+| **Skeletal** | Comprehensive cephalometric examination |
+| **Soft tissue** | Clinical examination and cephalograms |
+
+
+#### 3. Stage 1: Removal of Deciduous Canines
+
+*(TPD Reference, p451)*
+
+* **Purpose:** eruption and optimal alignment of the **lateral incisors**. It also prevents mesial migration of canines into severe malpositions (as printed).
+* **When:** all four, as the upper permanent lateral incisors are erupting, at about **8.5 years**.
+* **Price:** incisors align at the expense of space for the **permanent canine**.
+* **TOP** *(p417)*: resorption of the deciduous canine by a lateral incisor can be an indication.
+
+
+#### 4. Stage 2: Removal of First Deciduous Molars
+
+*(TPD Reference, p451)*
+
+* **Purpose:** early eruption of the **first premolar**, ideally before the canine. This often fails in the lower arch.
+* **When:** first premolar root **half formed**, at about **9.5 years**. At 8.5 years the premolar has not reached half root length *(TOP Reference, p417)*.
+* Sometimes done earlier in the mandible to enhance eruption of the lower first premolar.
+* Incisor crowding may already have resolved by this stage *(TOP p417)*.
+
+**If the mandibular canine is erupting ahead of the first premolar, choose one:**
+
+1. **Combined procedure:** extract the deciduous first molars and surgically remove (**enucleate**) the unerupted first premolars.
+2. **Avoid surgery:** extract the deciduous first molars and, about **6 months later**, the deciduous **second molars**. The unerupted first premolar then moves distally in bone as the canine erupts. TOP does this with a **lingual arch** and removes the first premolars after the canines erupt *(p417-418)*.
+
+
+#### 5. Stage 3: Removal of Erupting First Premolars
+
+*(TPD Reference, p451)*
+
+* **When:** the upper permanent canine has **just emerged through the oral mucosa**.
+* The **most important stage**: recheck that the case is still suitable. TOP also insists on reassessment before this step *(TOP Reference, p418)*.
+* **Conditions:** all teeth present and sound; permanent canines **mesially inclined**; crowding sufficient to justify extraction.
+
+
+#### 6. Selection of Teeth for Extraction
+
+*(TPD Reference, p451, box read from page image. Each entry means the tooth in all four quadrants)*
+
+| Teeth removed | Effect |
+| :--- | :--- |
+| **C** | Maximum self-improvement in incisor crowding, with greatest interception of lingual crossbite of 1 and 2 |
+| **D** | Earliest eruption of 4, but less speed and amount of improvement in incisor crowding because C is retained; limited application |
+| **C and D together** | A compromise between rapid incisor improvement and early eruption of 4. Distal translation is reduced, and **3 and 4 are often impacted** |
+| **Enucleation of 3 buds** | Permits maximum distal translation of 4. Undesirable in certain cases: excessive chin and less resistance of anterior teeth for final space closure |
+
+**Print point:** the last two bullets are garbled in print. The third reads "eruption of" with the tooth symbol misplaced, and the fourth prints enucleation of the **3** (canine) buds. The table gives the printed tooth numbers; check the page before quoting them.
+
+
+#### 7. Dewel Method: C-D-4
+
+*(TPD Reference, p452-453; TOP Reference, p417)*
+
+1. **8 to 9 years:** extract the four **deciduous canines** to align the incisors.
+2. **One year later:** extract the four **deciduous first molars**, so eruption of the first premolars is accelerated.
+3. Extract the **erupting first premolars**, so the permanent canines erupt in their place.
+
+**Modified Dewel:** the first premolars are **enucleated** at the time of extraction of the first deciduous molars. Frequently needed in the **mandible**, where canines often erupt before the first premolars.
+
+TOP dates the sequence **Dewel 1978** *(p417)*.
+
+
+#### 8. Tweed Method: D-C-4
+
+*(TPD Reference, p451-452; TOP Reference, p418)*
+
+1. **About 8 years:** extract all four **deciduous first molars**. **Keep the deciduous canines** to retard eruption of the permanent canines, unless there is unhealthy soft tissue around the lower incisors or blocked out maxillary incisors.
+2. **After 4 to 10 months:** the first premolars have erupted to gum level. Do not remove them until their **crowns are through alveolar bone**.
+3. Remove the four **first premolars together with the four deciduous canines**.
+4. If done **4 to 6 months before** eruption of the permanent canines, these migrate posteriorly into good position and the mandibular incisor irregularity corrects itself.
+
+* Proposed in **1966** in both books.
+* **Dale (1985)** proposed the same technique for **alveolodental protrusion**. After extraction no effort is made to prevent lingual movement of the teeth *(TOP p418)*.
+
+
+#### 9. Nance and Moyer Methods
+
+**Nance: D-4-C** *(TPD Reference, p453)*
+
+* Similar to Tweed. Extract deciduous first molars, then **first premolars**, then deciduous canines. Canines erupt in alignment.
+
+**Moyer: B-C-D-4** *(TPD p453)*
+
+* Indicated when crowding is in the **central incisor region**.
+
+1. Extract all **deciduous lateral incisors** to align the central incisors.
+2. **After 7 to 8 months:** all **deciduous canines**, for space for the lateral incisors.
+3. All **deciduous first molars**, to stimulate eruption of the first premolars.
+4. **After 7 to 8 months:** the **first premolars**, which gives space to the canines and stimulates their eruption.
+
+
+#### 10. High-Yield Viva Pearls & Rapid Review
+
+* **Sequence code:** Dewel **C**-D-4; Tweed **D-C**-4; Nance **D-4**-C; Moyer **B**-C-D-4 *(TPD p454)*.
+* **Catch question:** Tweed versus Nance? Tweed removes 4 **together with** C; Nance removes 4 **before** C *(TPD p452-453)*.
+* **Catch question:** which method starts with incisors? Moyer *(TPD p453)*.
+* **Catch question:** why not extract D at 8 years by the book's own rule? The premolar root is not yet half formed, so eruption may be delayed rather than hastened *(TOP p417)*. Tweed accepts this age.
+* **Age ladder:** C at 8.5, D at 9.5, 4 when the upper 3 emerges *(TPD p451)*.
+
+
+#### 11. Must-Draw Diagram: Four Sequences
+
+Draw four rows, **Dewel, Tweed, Nance and Moyer**, with the teeth removed at each step and the age or interval above the arrows. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Four Methods of Serial Extraction (TPD p451-453)
+
+| Method | Sequence | Start | Special point |
+| --- | --- | --- | --- |
+| Dewel | C-D-4 | 8 to 9 years | One year between C and D; modified form enucleates 4 |
+| Tweed | D-C-4 | 8 years | C kept to retard the canine; 4 and C removed together |
+| Nance | D-4-C | Not stated | Similar to Tweed; C last |
+| Moyer | B-C-D-4 | Not stated | Central incisor crowding; 7 to 8 month gaps |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four rows showing the Dewel, Tweed, Nance and Moyer sequences with ages and intervals.
+
+
+### High-Yield Viva Voce Pearls
+- What is Dewel's sequence? (Answer: C-D-4 [TPD p454].)
+- What is Tweed's sequence? (Answer: D-C-4 [TPD p454].)
+- What is Nance's sequence? (Answer: D-4-C [TPD p454].)
+- What is Moyer's sequence? (Answer: B-C-D-4 [TPD p454].)
+- Why are deciduous canines removed first in Dewel's method? (Answer: To create space for alignment of the incisors [TPD p452].)
+- Why does Tweed retain the deciduous canine? (Answer: To retard eruption of the permanent canine [TPD p451].)
+- At what root stage of the first premolar is D removed? (Answer: Half formed, at about 9.5 years [TPD p451].)
+- When is the first premolar extracted? (Answer: When the upper permanent canine has just emerged through the oral mucosa [TPD p451].)
+- What is the modified Dewel technique? (Answer: Enucleation of the first premolars at the time of extraction of the first deciduous molars [TPD p453].)
+- When is Moyer's method indicated? (Answer: When crowding is in the central incisor region [TPD p453].)
+- Which analysis is used in the lower arch? (Answer: Carey's analysis [TPD p451].)
+- How can enucleation be avoided? (Answer: Remove the deciduous second molar about 6 months after the first, so the premolar moves distally [TPD p451].)
+- Which stage is the most important? (Answer: Removal of the erupting first premolars [TPD p451].)
+- When did Tweed propose his sequence? (Answer: 1966 [TPD p451; TOP p418].)
+
+
+---
+
+<a id='ortho_ch36_timely_wilkinson_extraction'></a>
+## Timely, Incisor and Wilkinson's Extractions
+**Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 4 min read
+
+### High-Yield Key Points
+- Timely extraction removes deciduous teeth in sequence but no permanent teeth (TOP Reference, p418).
+- The term timely extraction was recommended by Stemm in 1973 (TOP p418).
+- Best indication for timed extraction: crowding of 4 to 9 mm (TOP p419).
+- Incisor extraction suits narrow jaws with laterally fanned teeth (TOP p419).
+- Wilkinson's extraction removes first molars to relieve posterior crowding (TOP p419).
+- First molars are extracted preferably before eruption of the second molar (TOP p419).
+
+> [!TIP]
+> **Clinical Pearl:** Removing primary canines alone lets the lower incisors fall lingually and sideways, so always add space maintenance (TOP p419).
+
+> [!NOTE]
+> **Layman's Intuition — Making Room on a Bench:**
+> Serial and timely extraction make room at the front of the bench; Wilkinson's makes room at the back.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Timely extraction; (b) Wilkinson's extraction; (c) Extraction procedures for space creation in the mixed dentition.
+* **Brief Answers (2 Marks each):** (1) Difference between serial and timely extraction; (2) When is an incisor extracted?; (3) Best time for Wilkinson's extraction.
+
+
+#### 2. Extraction to Create Space
+
+*(TOP Reference, p416)*
+
+Extraction of teeth to create space is a well established procedure. The most recognized forms are **serial extraction, timely extraction and Wilkinson's extraction**. Observation and disking of primary teeth are the milder options for crowding, and belong to the topic on incipient malocclusion.
+
+
+#### 3. Timely Extraction
+
+*(TOP Reference, p418-419)*
+
+* Similar to serial extraction, with sequential removal of deciduous teeth, but **no permanent teeth are removed**.
+* Term recommended by **Stemm (1973)**.
+
+**Advocated when**
+
+* There is **gingival recession** due to labial positioning of the lower incisors, with inadequate arch length.
+* There is **ectopic eruption** of lateral incisors or first permanent molars. The tooth may lock below its deciduous neighbour, especially a maxillary molar, and space may also be lost.
+
+**Precaution:** plain removal of the canines causes **lateral and lingual shift** of the mandibular incisors. This may create arch length deficiency where none existed, so add **space maintenance**.
+
+**Best indication:** crowding of **4 to 9 mm**, because aligning the incisors after the permanent canines have erupted is difficult.
+
+
+#### 4. Incisor Extraction
+
+*(TOP Reference, p419)*
+
+* Occasionally gives a good result.
+* **Narrow jaws with teeth fanned out laterally.**
+* A **lateral incisor** with pathology that cannot be saved, or one excluded from the arch, may favour its extraction.
+
+
+#### 5. Wilkinson's Extraction
+
+*(TOP Reference, p419)*
+
+* Serial extraction relieves crowding in the **anterior** region. For crowding of the **posterior** segments, **first molar** extractions can be carried out.
+* Criteria are similar to those for serial extraction. Assess **dental age**.
+* **Timing:** preferably **before eruption of the second molar**, especially in the **mandible**, so that the second molar assumes a normal relationship.
+* **Check first:** inclination of the **second premolar**, which may incline further distally and become **impacted below the second molar**.
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** serial versus timely? Timely removes **no permanent teeth** *(TOP p418)*.
+* **Catch question:** Wilkinson removes which teeth? **First molars** *(TOP p419)*.
+* **Catch question:** which jaw needs stricter timing in Wilkinson's extraction? The **mandible** *(TOP p419)*.
+
+
+#### 7. Must-Draw Diagram: Serial, Timely and Wilkinson
+
+Draw three lower quadrants: **serial** (C, D and 4 removed), **timely** (deciduous teeth only) and **Wilkinson** (first molar removed, second molar moving forward). View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Serial versus Timely versus Wilkinson's Extraction (TOP p416-419)
+
+| Feature | Serial | Timely | Wilkinson's |
+| --- | --- | --- | --- |
+| Teeth removed | Deciduous teeth and first premolars | Deciduous teeth only | First molars |
+| Region relieved | Anterior | Incisors | Posterior |
+| Crowding | 10 mm or more | 4 to 9 mm | Posterior segments |
+| Name | Kjellgren 1929 | Stemm 1973 | Wilkinson |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three lower quadrants comparing serial, timely and Wilkinson's extractions.
+
+
+### High-Yield Viva Voce Pearls
+- How does timely extraction differ from serial extraction? (Answer: No permanent teeth are removed [TOP p418].)
+- Who recommended the term timely extraction? (Answer: Stemm, 1973 [TOP p418].)
+- Best indication for timed extraction? (Answer: Crowding of 4 to 9 mm [TOP p419].)
+- Why add a space maintainer after canine removal? (Answer: The mandibular incisors shift laterally and lingually and arch length may be lost [TOP p419].)
+- What is Wilkinson's extraction? (Answer: Extraction of first molars to relieve posterior crowding [TOP p419].)
+- When should the first molar be extracted? (Answer: Preferably before eruption of the second molar [TOP p419].)
+- What must be checked before removing first molars? (Answer: The inclination of the second premolar, which may be impacted below the second molar [TOP p419].)
+- When is an incisor extracted? (Answer: Narrow jaws with laterally fanned teeth, or a lateral incisor that cannot be saved or is excluded from the arch [TOP p419].)
 
 
 ---
@@ -34842,6 +35358,22 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 | **Distal shoe** | E lost before 6 erupts; 1 mm below the mesial marginal ridge; Willet bar, Roche V | TPD p436-437; TOP p403 |
 | **Removable** | Brauer eight classes; mental age 2 1/2 years | TPD p443 |
 | **Regainers** | Jaffe 1963, Gerber, Hotz, King 1977, Hawley, Bayardo 1986 | TPD p446-447 |
+
+
+#### 37. Master Matrix: Serial Extraction (Chapter 36)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Serial extraction** | Correctly timed removal of certain deciduous and permanent teeth in the mixed dentition | TPD p449 |
+| **Names** | Bunon 1743; Kjellgren 1929 coined it; Nance 1940 father; Hotz guidance of eruption | TPD p449; TOP p416 |
+| **Case** | Class I, good profile, 8 to 10 mm or more | TPD p450 |
+| **Dewel** | C-D-4, from 8 to 9 years | TPD p452 |
+| **Tweed** | D-C-4, from 8 years, keeps C | TPD p451-452 |
+| **Nance** | D-4-C | TPD p453 |
+| **Moyer** | B-C-D-4, gaps of 7 to 8 months | TPD p453 |
+| **Ditching** | Canine leans distally, second premolar mesially | TOP p418 |
+| **Timely extraction** | No permanent teeth removed; Stemm 1973; 4 to 9 mm | TOP p418-419 |
+| **Wilkinson's extraction** | First molars, before the second molar erupts | TOP p419 |
 
 
 ### High-Yield Viva Voce Pearls
