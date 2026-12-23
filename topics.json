@@ -7448,18 +7448,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 98,
-    "readingTime": "98 min read",
+    "id": "bite-marks-definition-classification-mechanism-and-factors",
+    "title": "Bite Marks: Definition, Classification, Mechanism and Factors",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 393,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/bite-marks-definition-classification-mechanism-and-factors",
+    "order": 393,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "bite-marks-definition-classification-mechanism-and-factors"
+    ]
+  },
+  {
+    "id": "identification-and-analysis-of-bite-marks",
+    "title": "Identification and Analysis of Bite Marks",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 394,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/identification-and-analysis-of-bite-marks",
+    "order": 394,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "identification-and-analysis-of-bite-marks"
+    ]
+  },
+  {
+    "id": "dental-identification-records-dna-lip-prints-and-sex",
+    "title": "Dental Identification: Records, DNA, Lip Prints and Sex",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 395,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/dental-identification-records-dna-lip-prints-and-sex",
+    "order": 395,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "dental-identification-records-dna-lip-prints-and-sex"
+    ]
+  },
+  {
+    "id": "dental-age-assessment-in-forensic-pedodontics",
+    "title": "Dental Age Assessment in Forensic Pedodontics",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 396,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/dental-age-assessment-in-forensic-pedodontics",
+    "order": 396,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "dental-age-assessment-in-forensic-pedodontics"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 99,
+    "readingTime": "99 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 397,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "order": 393,
+    "order": 397,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",

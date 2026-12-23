@@ -8202,8 +8202,118 @@ def _svg_ch76_pathway():
     return "".join(p) + '</svg>'
 
 
+def _bite_arch(cx, cy, rx, ry, up, sizes, col, op=1.0):
+    """Tooth marks along half an ellipse; sizes is a list of (angle, width, height, kind)."""
+    import math
+    o = []
+    for a, w, h, k in sizes:
+        for s in (1, -1):
+            r = math.radians(90 - s * a)
+            x, y = cx + rx * math.cos(r), cy + (-1 if up else 1) * ry * math.sin(r)
+            rot = (s * a) if up else (-s * a)
+            if k == "r":
+                g = f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="{h}" rx="1.5"/>'
+            elif k == "t":
+                g = f'<path d="M0 {-h / 2} L{w / 2} {h / 2} L{-w / 2} {h / 2} Z"/>'
+            else:
+                g = f'<ellipse rx="{w / 2}" ry="{h / 2}"/>'
+            o.append(f'<g transform="translate({x:.1f},{y:.1f}) rotate({rot:.1f})" fill="{col}" opacity="{op}">{g}</g>')
+    return "".join(o)
+
+
+_BITE_H = [(9, 15, 5, "r"), (28, 13, 5, "r"), (47, 11, 11, "t"), (66, 9, 12, "o"), (82, 9, 12, "o")]
+
+
+def _svg_ch77_mechanisms():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="BITE MARKS: MECHANISM AND DEGREE (TPD4 p995-996; TOP p718-719)")]
+    d = [("TOOTH PRESSURE", "#38bdf8", ["Pale edge, bruised margin", "Battered child syndrome"]), ("TONGUE PRESSURE", "#a78bfa", ["Central suck mark, sunburst", "Sexual abuse"]), ("TOOTH SCRAPE", "#fb923c", ["Scratches, abrasions", "Anterior teeth dragged"])]
+    import math
+    for i, (t, c, n) in enumerate(d):
+        x = 14 + i * 268
+        cx = x + 128
+        p.append(_panel(x, 48, 256, 250, t, c) + f'<rect x="{x + 18}" y="86" width="220" height="150" rx="10" fill="#f3d3b5"/>')
+        if i == 0:
+            p.append(_bite_arch(cx, 160, 62, 50, True, [(a, w + 7, h + 7, k) for a, w, h, k in _BITE_H], "#9f1239", .75) + _bite_arch(cx, 162, 56, 48, False, [(a, w + 7, h + 7, k) for a, w, h, k in _BITE_H], "#9f1239", .75) + _bite_arch(cx, 160, 62, 50, True, _BITE_H, "#fff7ed") + _bite_arch(cx, 162, 56, 48, False, _BITE_H, "#fff7ed"))
+        elif i == 1:
+            p.append(f'<ellipse cx="{cx}" cy="161" rx="24" ry="18" fill="#7e22ce" opacity=".8"/>' + "".join(f'<line x1="{cx + 28 * math.cos(k * math.pi / 8):.1f}" y1="{161 + 22 * math.sin(k * math.pi / 8):.1f}" x2="{cx + 46 * math.cos(k * math.pi / 8):.1f}" y2="{161 + 36 * math.sin(k * math.pi / 8):.1f}" stroke="#7e22ce" stroke-width="3"/>' for k in range(16)))
+            p.append(_bite_arch(cx, 160, 66, 54, True, _BITE_H, "#9f1239") + _bite_arch(cx, 162, 60, 52, False, _BITE_H, "#9f1239"))
+        else:
+            p.append("".join(f'<path d="M{cx - 46 + k * 22} 104 q8 50 -4 112" stroke="#b91c1c" stroke-width="{6 - k % 2 * 2}" fill="none" opacity=".8"/>' for k in range(5)))
+        p.append(_lines(cx, 260, n, 14.5, 21, "#e2e8f0", "middle"))
+    b = [("DEFINITE", "#38bdf8", ["Direct pressure of the edge", "damages the tissue"]), ("AMOROUS", "#a78bfa", ["Slow, no movement;", "upper teeth leave arches"]), ("AGGRESSIVE", "#ef4444", ["Scraping, tearing, avulsion;", "ears, nose, nipples"])]
+    for i, (t, c, n) in enumerate(b):
+        p.append(_box(14 + i * 268, 310, 256, 82, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 14.5))
+    p.append(_box(14, 404, 792, 82, "#fbbf24", [("IN CHILDREN: ABUSE UNTIL PROVEN DIFFERENTLY", "#fcd34d", True), ("Cheek, arm, shoulder: response to crying.  Buttocks, genitalia: punishment for soiling.", "#e2e8f0", False), ("Mark on unbroken skin: 7 to 24 h (TPD4); minutes to 24 h (TOP)", "#e2e8f0", False)], 14.5))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch77_analysis():
+    p = [_SVG_OPEN.format(w=820, h=510), _TITLE.format(x=410, t="HUMAN OR ANIMAL BITE, AND HOW IT IS ANALYZED (TPD4 p996-998)")]
+    p.append(_panel(14, 48, 396, 268, "HUMAN: OVAL, SUPERFICIAL", "#38bdf8") + '<rect x="28" y="84" width="368" height="220" rx="10" fill="#f3d3b5"/>')
+    p.append(_bite_arch(190, 186, 74, 66, True, [(a, w * 1.25, h * 1.25, k) for a, w, h, k in _BITE_H], "#9f1239", .55) + _bite_arch(190, 200, 66, 66, False, [(a, w * 1.25, h * 1.25, k) for a, w, h, k in _BITE_H], "#9f1239"))
+    p.append(_lines(294, 108, ["Upper: diffuse"], 14, 18, "#1e293b") + _lines(290, 292, ["Lower: distinct"], 14, 18, "#1e293b"))
+    p.append('<g fill="#1e293b" font-size="13.5"><text x="292" y="146">Incisor: bar</text><text x="292" y="194">Canine: triangle</text><text x="292" y="242">Premolar: oval</text></g>')
+    p.append(_arrow(288, 142, 212, 120, "#475569") + _arrow(288, 190, 252, 148, "#475569") + _arrow(288, 238, 262, 214, "#475569"))
+    p.append(_panel(422, 48, 384, 268, "ANIMAL: LONG, NARROW, DEEP", "#ef4444") + '<rect x="436" y="84" width="356" height="220" rx="10" fill="#f3d3b5"/>')
+    a = [(8, 6, 7, "r"), (20, 6, 7, "r"), (36, 13, 20, "t"), (56, 6, 10, "o"), (70, 6, 10, "o"), (83, 6, 10, "o")]
+    p.append(_bite_arch(526, 188, 38, 92, True, a, "#7f1d1d") + _bite_arch(526, 200, 34, 90, False, a, "#7f1d1d"))
+    p.append('<path d="M552 110 q20 22 8 54 M500 262 q-20 -16 -12 -46" stroke="#dc2626" stroke-width="6" fill="none"/>')
+    p.append(_lines(600, 132, ["Narrow teeth", "Narrow long arch", "Tearing, laceration", "Deep penetration"], 14.5, 34, "#1e293b"))
+    s = [("1. DESCRIBE", "#fbbf24", ["Site, contour, color,", "size, shape"]), ("2. VICTIM", "#fb923c", ["Photo, saliva swab,", "impression, tissue"]), ("3. SUSPECT", "#a78bfa", ["Consent first; casts,", "photos, saliva"]), ("4. COMPARE", "#34d399", ["Opinion, then", "court testimony"])]
+    for i, (t, c, n) in enumerate(s):
+        x = 14 + i * 201
+        p.append(_box(x, 330, 186, 84, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 14.5) + (_arrow(x + 186, 372, x + 201, 372, "#94a3b8") if i < 3 else ""))
+    p.append(_box(14, 426, 792, 72, "#38bdf8", [("ABFO SCALE NO. 2: 1:1 size, 18% gray, three circles against distortion", "#7dd3fc", True), ("Alternate light: hidden marks and fibers fluoresce. Furness 1968; ABFO guidelines 1986.", "#e2e8f0", False)], 15))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch77_identity():
+    p = [_SVG_OPEN.format(w=820, h=510), _TITLE.format(x=410, t="THREE ROUTES TO IDENTITY (TPD4 p998-999; TOP p720-723)")]
+    p.append(_box(300, 46, 220, 38, "#fb7185", [("UNKNOWN PERSON", "#fda4af", True)], 15))
+    d = [("COMPARATIVE", "#38bdf8", ["Records available", "Antemortem against", "postmortem records", "CAPMI by computer"]), ("RECONSTRUCTIVE", "#fbbf24", ["No clue to identity", "Age at death", "Sex", "Other findings"]), ("DNA PROFILE", "#34d399", ["No dental records", "Pulp cells; cells trapped", "in predentin and dentin", "Amplified by PCR"])]
+    for i, (t, c, n) in enumerate(d):
+        x = 14 + i * 268
+        p.append(_arrow(410, 84, x + 128, 105, c) + _panel(x, 106, 256, 122, t, c) + _lines(x + 128, 152, n, 14.5, 20, "#e2e8f0", "middle"))
+    p.append(_panel(14, 242, 524, 256, "SEX FROM THE JAW AND SKULL", "#a78bfa"))
+    for k, (x, t, w) in enumerate(((150, "MALE", 1.0), (402, "FEMALE", .8))):
+        pal = f'M{x - 46 * w} 352 V312 Q{x - 46 * w} 288 {x} 288 Q{x + 46 * w} 288 {x + 46 * w} 312 V352' if k == 0 else f'M{x - 46 * w} 352 Q{x - 34 * w} 286 {x} 284 Q{x + 34 * w} 286 {x + 46 * w} 352'
+        p.append(f'<text x="{x - 92}" y="330" fill="#c4b5fd" font-size="14.5" font-weight="700" text-anchor="middle">{t}</text><g transform="translate(0,8)"><path d="{pal}" fill="#be5a6a" stroke="#f8fafc" stroke-width="7" stroke-linejoin="round"/></g>')
+        cusps = ((-13, -10), (13, -10), (-14, 10), (6, 13), (19, 4)) if k == 0 else ((-10, -9), (10, -9), (-10, 9), (10, 9))
+        p.append(f'<rect x="{x - 28 * w}" y="{398 - 22 * w}" width="{56 * w}" height="{44 * w}" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>' + "".join(f'<circle cx="{x + a * w:.1f}" cy="{398 + b * w:.1f}" r="{7 * w:.1f}" fill="#cbd5e1" stroke="#64748b"/>' for a, b in cusps))
+    p.append(_lines(150, 440, ["U-shaped palate; 5 cusps", "Broad jaw, rough angle", "Small frontal angle"], 14, 20, "#e2e8f0", "middle") + _lines(402, 440, ["Parabolic palate; 4 cusps", "Small jaw, smooth angle", "Large frontal angle"], 14, 20, "#e2e8f0", "middle"))
+    p.append(_box(550, 242, 256, 124, "#34d399", [("DNA FINGERPRINT", "#6ee7b7", True), ("Jeffreys, 1985", "#e2e8f0", False), ("Minisatellites, 20 loci", "#e2e8f0", False), ("4-5 probes: 99.99%", "#fcd34d", False), ("HLA-DQ-alpha: 98-99%", "#e2e8f0", False)], 14.5))
+    p.append(_box(550, 376, 256, 122, "#fb923c", [("LIP PRINTS (CHEILOSCOPY)", "#fdba74", True), ("Vertical, branched,", "#e2e8f0", False), ("intersected, reticular", "#e2e8f0", False), ("Best test of sex: chromosome", "#fcd34d", False), ("Commonest: Barr body", "#e2e8f0", False)], 14.5))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch77_age():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="WHICH AGE METHOD, AND WHEN (TOP p724-727)")]
+    s = [("FETUS, INFANT", "#38bdf8", ["Gravimetric: ashed teeth,", "square root of weight", "Histologic: neonatal line"]), ("2 TO 6 YEARS", "#34d399", ["Visual with radiograph", "Logan and Kronfeld table", "Root resorption"]), ("3 TO 17 YEARS", "#fbbf24", ["Demirjian: 7 lower teeth", "Mornstad: measurements", "Townsend: tooth count"]), ("ADULT", "#ef4444", ["Gustafson: points", "Root transparency", "Cementum thickness"])]
+    p.append('<line x1="30" y1="66" x2="786" y2="66" stroke="#94a3b8" stroke-width="4"/>')
+    for i, (t, c, n) in enumerate(s):
+        x = 14 + i * 201
+        p.append(f'<circle cx="{x + 94}" cy="66" r="9" fill="{c}"/>' + _arrow(x + 94, 76, x + 94, 95, c) + _box(x, 96, 189, 104, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 14))
+    p.append(_panel(14, 214, 396, 272, "NEONATAL LINE IN A PRIMARY TOOTH", "#a78bfa"))
+    p.append('<path d="M70 440 V350 Q74 262 150 262 Q226 262 230 350 V440 Z" fill="#e2e8f0" stroke="#475569" stroke-width="2"/><path d="M92 440 V354 Q96 286 150 286 Q204 286 208 354 V440 Z" fill="#fcd9a5" stroke="#b45309" stroke-width="2"/><path d="M130 440 V384 Q132 352 150 352 Q168 352 170 384 V440 Z" fill="#be123c"/>')
+    p.append('<path d="M80 438 V352 Q84 273 150 273 Q216 273 220 352 V438" fill="none" stroke="#1e293b" stroke-width="3.5"/><path d="M106 438 V362 Q110 308 150 308 Q190 308 194 362 V438" fill="none" stroke="#1e293b" stroke-width="3.5"/>')
+    p.append('<path d="M150 312 V348" stroke="#1d4ed8" stroke-width="3"/><path d="M145 318 l5 -8 l5 8 Z M145 342 l5 8 l5 -8 Z" fill="#1d4ed8"/>')
+    p.append(_lines(252, 268, ["Enamel"], 14, 18, "#e2e8f0") + _arrow(248, 264, 214, 288, "#e2e8f0") + _lines(252, 312, ["Neonatal line"], 14, 18, "#c4b5fd") + _arrow(248, 308, 193, 344, "#c4b5fd") + _lines(252, 356, ["Measure dentin on", "the pulpal side:", "4 microns a day"], 14, 19, "#93c5fd") + _arrow(248, 356, 158, 332, "#60a5fa") + _lines(252, 430, ["Pulp"], 14, 18, "#fda4af") + _arrow(248, 426, 172, 420, "#fda4af"))
+    p.append('<text x="212" y="470" fill="#fcd34d" font-size="14" text-anchor="middle">Line present: survived the first 3 to 4 weeks</text>')
+    p.append(_box(424, 214, 382, 130, "#fbbf24", [("DEVELOPMENT BEATS EMERGENCE", "#fcd34d", True), ("Gleiser and Hunt, 1955", "#e2e8f0", False), ("Primary: 3 months in utero to the 4th year", "#e2e8f0", False), ("Permanent: first 6 months to 15 years", "#e2e8f0", False), ("Third molars: too variable", "#e2e8f0", False)], 14.5))
+    p.append(_box(424, 356, 382, 130, "#ef4444", [("LIMITS TO REMEMBER", "#fca5a5", True), ("Demirjian did not fit South Kanara children", "#e2e8f0", False), ("Tooth count is a discontinuous variable", "#e2e8f0", False), ("Crown changes follow diet and habit", "#e2e8f0", False), ("Transparency is least affected", "#fcd34d", False)], 14.5))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "path_ch77_classification" in ch_id:
+        return _svg_ch77_mechanisms()
+    if "path_ch77_identification_analysis" in ch_id:
+        return _svg_ch77_analysis()
+    if "path_ch77_dental_identification" in ch_id:
+        return _svg_ch77_identity()
+    if "path_ch77_dental_age" in ch_id:
+        return _svg_ch77_age()
     if "path_ch76_forensic_odontology" in ch_id:
         return _svg_ch76_fields()
     if "path_ch76_definitions_recognition" in ch_id:
@@ -8992,6 +9102,22 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "path_ch77_classification": {
+        "title": "Stamp, Suction Cup, Rake",
+        "analogy": "Tooth pressure is a stamp, tongue pressure a suction cup, and a scrape is a rake pulled across sand."
+    },
+    "path_ch77_identification_analysis": {
+        "title": "Shoe Print",
+        "analogy": "Class features tell you the shoe size. A nail in the sole, like a rotated tooth, tells you whose shoe it is."
+    },
+    "path_ch77_dental_identification": {
+        "title": "Missing Suitcase",
+        "analogy": "With a tag you match it (comparative). With no tag you describe its owner (reconstructive). If all else fails, test a hair inside (DNA)."
+    },
+    "path_ch77_dental_age": {
+        "title": "Tree Rings",
+        "analogy": "The incremental lines of a tooth are like tree rings, and the neonatal line is the ring of the hard year: birth."
+    },
     "path_ch76_forensic_odontology": {
         "title": "Witness, Not Judge",
         "analogy": "The forensic dentist is like a translator in court: he says what the teeth say, and the judge decides what it means."
@@ -10563,6 +10689,30 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "path_ch77_classification": [
+        {"q": "First analysis?", "a": "Sorup, 1924 (TPD4 p995)."},
+        {"q": "Suck mark means?", "a": "Tongue pressure (TPD4 p996)."},
+        {"q": "Arch mark needs?", "a": "4-5 adjacent teeth (TOP p717)."},
+        {"q": "Boys bitten at?", "a": "4-10 years (TOP p717)."}
+    ],
+    "path_ch77_identification_analysis": [
+        {"q": "Canine mark?", "a": "Triangle (TPD4 p997)."},
+        {"q": "Clearer arch?", "a": "Mandibular (TPD4 p997)."},
+        {"q": "Furness?", "a": "First method, 1968 (TPD4 p997)."},
+        {"q": "ABFO scale gray?", "a": "18% (TPD4 p998)."}
+    ],
+    "path_ch77_dental_identification": [
+        {"q": "CAPMI?", "a": "Computer-assisted postmortem identification (TPD4 p999)."},
+        {"q": "DNA fingerprinting?", "a": "Jeffreys, 1985 (TOP p721)."},
+        {"q": "Dental DNA source?", "a": "Pulp and dentin (TPD4 p998)."},
+        {"q": "Commonest sex test?", "a": "Barr body (TOP p723)."}
+    ],
+    "path_ch77_dental_age": [
+        {"q": "Dentin per day?", "a": "4 microns (TOP p725)."},
+        {"q": "Neonatal line?", "a": "About 15 days (TOP p724-725)."},
+        {"q": "Demirjian teeth?", "a": "Seven left lower (TOP p725)."},
+        {"q": "Gustafson year?", "a": "1950 (TOP p727)."}
+    ],
     "path_ch76_forensic_odontology": [
         {"q": "First evidence?", "a": "Giza, 2500 BC (TOP p708)."},
         {"q": "Three fields?", "a": "Civil, criminal, research (TOP p709)."},

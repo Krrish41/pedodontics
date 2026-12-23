@@ -2,6 +2,46 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "path_ch77_classification": {
+        "title": "Classification of Bite Marks (TPD4 p995; TOP p718)",
+        "types": [
+            {"name": "Human", "badge": "Agent", "hemodynamics": "Child, adult", "summary": "Oval, superficial."},
+            {"name": "Animal", "badge": "Agent", "hemodynamics": "Mammal, reptile, fish", "summary": "Long, narrow, deep."},
+            {"name": "Mechanical", "badge": "Agent", "hemodynamics": "Denture, saw, cord, belt", "summary": "Not a bite at all."},
+            {"name": "Definite", "badge": "Degree", "hemodynamics": "Direct pressure", "summary": "Tissue damage by biting edge."},
+            {"name": "Amorous", "badge": "Degree", "hemodynamics": "Slow, no movement", "summary": "Series of arches from upper teeth."},
+            {"name": "Aggressive", "badge": "Degree", "hemodynamics": "Tearing, avulsion", "summary": "Ears, nose, nipples."}
+        ]
+    },
+    "path_ch77_identification_analysis": {
+        "title": "Reading the Tooth Marks (TPD4 p996-997)",
+        "types": [
+            {"name": "Incisor", "badge": "Rectangle", "hemodynamics": "Narrow", "summary": "Puncture mark."},
+            {"name": "Canine", "badge": "Triangle", "hemodynamics": "Better in adults", "summary": "Pointed cusp."},
+            {"name": "Premolar", "badge": "Ovoid", "hemodynamics": "Behind the canine", "summary": "Rounded mark."},
+            {"name": "Upper teeth", "badge": "Diffuse", "hemodynamics": "Less clear", "summary": "Sucked tissue."},
+            {"name": "Lower teeth", "badge": "Distinct", "hemodynamics": "Clearer", "summary": "Easier to match."}
+        ]
+    },
+    "path_ch77_dental_identification": {
+        "title": "Three Routes to Identity (TPD4 p998)",
+        "types": [
+            {"name": "Comparative", "badge": "Records exist", "hemodynamics": "Antemortem and postmortem", "summary": "Congenital and acquired features."},
+            {"name": "Reconstructive", "badge": "No clue to identity", "hemodynamics": "Age, sex, findings", "summary": "Builds a profile."},
+            {"name": "DNA profiling", "badge": "No dental records", "hemodynamics": "Pulp, dentin cells", "summary": "PCR amplifies."}
+        ]
+    },
+    "path_ch77_dental_age": {
+        "title": "Methods of Dental Age (TOP p724-727)",
+        "types": [
+            {"name": "Gravimetric", "badge": "Fetus, infant", "hemodynamics": "Ashed teeth", "summary": "Square root of weight."},
+            {"name": "Histologic", "badge": "Neonatal line", "hemodynamics": "4 microns a day", "summary": "Survived 3-4 weeks."},
+            {"name": "Visual and radiographic", "badge": "2-6 years", "hemodynamics": "Tooth count, resorption", "summary": "Logan and Kronfeld."},
+            {"name": "Demirjian", "badge": "3-17 years", "hemodynamics": "Seven left lower teeth", "summary": "Population dependent."},
+            {"name": "Mornstad", "badge": "1994", "hemodynamics": "Crown, apex, root", "summary": "Regression."},
+            {"name": "Gustafson", "badge": "Adults, 1950", "hemodynamics": "Point scale", "summary": "Root transparency is steadier."}
+        ]
+    },
     "path_ch76_forensic_odontology": {
         "title": "Fields of Forensic Odontology (TOP p709)",
         "types": [
@@ -3431,6 +3471,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch77_suck",
+        "title": "Sunburst on the Skin",
+        "clue": "An oval mark on a child's arm has a bruised center with lines radiating outward.",
+        "diagnosis": "Tongue pressure (suck mark)",
+        "viva_pearl": "Most common in sexual abuse (TPD4 p996)."
+    },
+    {
+        "id": "spot_ch77_animal",
+        "title": "Long Narrow Bite",
+        "clue": "A leg wound shows a long narrow arch, thin tooth marks and torn deep tissue.",
+        "diagnosis": "Animal bite",
+        "viva_pearl": "Human bites are oval and superficial (TPD4 p997)."
+    },
+    {
+        "id": "spot_ch77_abfo",
+        "title": "L-Shaped Ruler with Three Circles",
+        "clue": "A scale is placed beside a bite mark before the photograph.",
+        "diagnosis": "ABFO scale number 2",
+        "viva_pearl": "1:1 size, 18% gray; circles reveal distortion (TPD4 p998)."
+    },
+    {
+        "id": "spot_ch77_neonatal",
+        "title": "Dark Line in the Enamel",
+        "clue": "A ground section of an infant's primary tooth shows one accentuated incremental line.",
+        "diagnosis": "Neonatal line",
+        "viva_pearl": "The infant survived the first 3 to 4 weeks (TOP p725)."
+    },
+    {
         "id": "spot_ch76_loop",
         "title": "Loops on the Back",
         "clue": "A child has loop-shaped scars on the back and thighs. The parent says the child fell.",
@@ -5099,6 +5167,27 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch77_human_animal",
+        "title": "Human versus Animal Bite",
+        "table": [
+            ["Feature", "A: Human", "B: Animal"],
+            ["Arch", "Oval", "Longer, narrower"],
+            ["Teeth", "Wider", "Narrower"],
+            ["Wound", "Bruise, abrasion", "Deep tear"],
+            ["Source", "TPD4 p997", "TPD4 p997"]
+        ]
+    },
+    {
+        "id": "comp_ch77_pressure",
+        "title": "Tooth versus Tongue Pressure",
+        "table": [
+            ["Feature", "A: Tooth", "B: Tongue"],
+            ["Mark", "Pale edge, bruised margin", "Suck mark, sunburst"],
+            ["Setting", "Battered child", "Sexual abuse"],
+            ["Source", "TPD4 p996; TOP p719", "TPD4 p996; TOP p719"]
+        ]
+    },
     {
         "id": "comp_ch76_abuse_neglect",
         "title": "Child Abuse versus Child Neglect",
