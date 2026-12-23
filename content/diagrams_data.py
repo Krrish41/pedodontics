@@ -8886,8 +8886,113 @@ def _svg_ch88_phases():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch89_tree():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="CLASSIFICATION OF INDICES (TPD4 p1095)")]
+    p.append(_box(300, 46, 220, 40, "#fb7185", [("DENTAL INDEX", "#fda4af", True)], 17))
+    g = [("DIRECTION", "#38bdf8", [("Irreversible", "Caries"), ("Reversible", "Periodontal")]), ("EXTENT", "#fbbf24", [("Full-mouth", "Russell's index"), ("Simplified", "OHI-S")]), ("ENTITY", "#34d399", [("Disease", "D of DMF"), ("Symptom", "Bleeding"), ("Treatment", "F of DMFT")]), ("GENERAL", "#a78bfa", [("Simple", "Plaque index"), ("Cumulative", "DMFT")])]
+    p.append('<path d="M410 86 V104 M108 104 H711" stroke="#94a3b8" stroke-width="2" fill="none"/>')
+    for i, (t, c, rows) in enumerate(g):
+        x = 14 + i * 201
+        p.append(_arrow(x + 94, 104, x + 94, 124) + _box(x, 126, 189, 40, c, [(t, c, True)], 16))
+        for k, (a, b) in enumerate(rows):
+            p.append(_box(x, 176 + k * 64, 189, 56, c, [(a, "#f8fafc", True), (b, "#cbd5e1", False)], 15.5))
+    p.append(_panel(14, 376, 792, 100, "IDEAL REQUISITES", "#94a3b8") + _lines(410, 426, ["Clarity and simplicity, validity, reliability,", "quantifiability, sensitivity, acceptability"], 16.5, 26, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch89_periodontal():
+    import math
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="INDEX TEETH AND THE CPITN PROBE (TPD4 p1097-1101)")]
+    def arch(cx, sel, col, title, note):
+        q = [_panel(cx - 124, 46, 248, 262, title, col)]
+        for up in (True, False):
+            for s in (-1, 1):
+                for n in range(1, 8):
+                    a = math.radians(6 + (n - 1) * 13)
+                    x, y = cx + s * 74 * math.sin(a), (172 - 82 * math.cos(a)) if up else (188 + 82 * math.cos(a))
+                    fdi = ((1 if s < 0 else 2) if up else (4 if s < 0 else 3)) * 10 + n
+                    on = fdi in sel
+                    q.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{9 if n > 5 else 7}" fill="{col if on else "#334155"}" stroke="#94a3b8" stroke-width="1.2"/>')
+                    if on:
+                        lx = x + s * 24 if n > 2 else x
+                        ly = y + 5 if n > 2 else (y + 26 if up else y - 16)
+                        q.append(f'<text x="{lx:.1f}" y="{ly:.1f}" fill="#f8fafc" font-size="14.5" font-weight="700" text-anchor="middle">{fdi}</text>')
+        return "".join(q) + _lines(cx, 296, [note], 14.5, 18, "#e2e8f0", "middle")
+    p.append(arch(138, {16, 11, 26, 36, 31, 46}, "#38bdf8", "OHI-S TEETH", "36, 46 lingual; others facial"))
+    p.append(arch(398, {16, 12, 24, 36, 32, 44}, "#fbbf24", "PLAQUE INDEX TEETH", "Four areas on each tooth"))
+    p.append(_panel(534, 46, 272, 262, "CPITN PROBE", "#34d399"))
+    p.append('<path d="M596 72 H620 V288" fill="none" stroke="#cbd5e1" stroke-width="7"/><rect x="616.5" y="190" width="7" height="34" fill="#dc2626"/><circle cx="620" cy="291" r="7" fill="#e2e8f0"/>')
+    for y, t in ((88, "11.5 mm"), (139, "8.5 mm"), (190, "5.5 mm"), (224, "3.5 mm")):
+        p.append(f'<line x1="610" y1="{y}" x2="640" y2="{y}" stroke="#6ee7b7" stroke-width="2"/>' + _lines(646, y + 5, [t], 15, 18, "#6ee7b7"))
+    p.append(_lines(646, 212, ["Color band"], 14.5, 18, "#fca5a5") + _lines(640, 296, ["Ball 0.5 mm"], 14.5, 18))
+    c = [("0", "Healthy", "No treatment", "#34d399"), ("1", "Bleeding", "I: instruction", "#fbbf24"), ("2", "Calculus", "II: add scaling", "#fb923c"), ("3", "4 or 5 mm", "II: add scaling", "#f97316"), ("4", "6 mm or more", "III: complex", "#fb7185")]
+    for i, (n, a, b, k) in enumerate(c):
+        p.append(_box(14 + i * 160, 322, 152, 82, k, [("CODE " + n, k, True), (a, "#e2e8f0", False), (b, "#cbd5e1", False)], 15))
+    p.append(_box(14, 416, 792, 60, "#a78bfa", [("RUSSELL 1956:  0,  1,  2,  4 (radiograph only),  6 (pocket),  8 (loose tooth)", "#c4b5fd", True), ("Gingival index: 1 no bleeding, 2 bleeding on probing, 3 spontaneous bleeding", "#e2e8f0", False)], 15.5))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch89_caries():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="COUNTING CARIES: DMFT AND PUFA (TPD4 p1101-1104)")]
+    tooth = "m0 24 q4 -18 22 -14 q16 6 32 0 q18 -4 22 14 q2 22 -8 34 q-4 40 -14 40 q-8 0 -10 -28 q-6 -6 -12 0 q-2 28 -10 28 q-10 0 -14 -40 q-10 -12 -8 -34 z"
+    d = [("D", "Decayed", "#fb7185", "Also recurrent caries"), ("M", "Missing", "#94a3b8", "Lost due to caries"), ("F", "Filled", "#38bdf8", "No recurrent decay"), ("SOUND", "Not counted", "#34d399", "Highest total 28")]
+    for i, (a, b, c, n) in enumerate(d):
+        x = 14 + i * 201
+        p.append(_panel(x, 46, 189, 206, a, c))
+        st = 'fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"' if a == "M" else 'fill="#f8fafc" stroke="#94a3b8" stroke-width="2"'
+        p.append(f'<g transform="translate({x + 56} 74)"><path d="{tooth}" {st}/>' + ('<path d="M26 10 q12 6 26 0 q2 18 -12 22 q-14 -2 -14 -22 z" fill="#451a03"/>' if a == "D" else '<path d="M24 10 q14 6 28 0 v12 h-28 z" fill="#64748b"/>' if a == "F" else "") + '</g>')
+        p.append(_lines(x + 94, 208, [b, n], 15, 24, "#e2e8f0", "middle"))
+    p.append(_box(14, 266, 390, 90, "#fbbf24", [("PERMANENT: DMF, 1938", "#fde68a", True), ("Klein, Palmer, Knutson", "#e2e8f0", False), ("DMFS: 5 posterior, 4 anterior surfaces", "#e2e8f0", False)], 16))
+    p.append(_box(416, 266, 390, 90, "#fbbf24", [("PRIMARY: dmf, 1944", "#fde68a", True), ("Gruebbel", "#e2e8f0", False), ("deft: e = extracted or indicated", "#e2e8f0", False)], 16))
+    for i, (a, b, n) in enumerate((("P", "Pulp exposure", "or only roots left"), ("U", "Ulceration", "from sharp edges"), ("F", "Fistula", "sinus releasing pus"), ("A", "Abscess", "swelling with pus"))):
+        p.append(_box(14 + i * 201, 390, 189, 86, "#fb7185", [(a, "#fda4af", True), (b, "#f8fafc", True), (n, "#e2e8f0", False)], 15.5))
+    p.append(_lines(410, 379, ["PUFA: what untreated caries has done"], 16, 20, "#fda4af", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch89_spots():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="THREE WHITE SPOTS (TOP p729)")]
+    crown = "M0 14 Q46 -8 92 14 Q104 80 90 146 Q46 158 2 146 Q-12 80 0 14 Z"
+    d = [("MILD FLUOROSIS", "#38bdf8", ["Snow cap at the edge", "Fades into normal enamel", "Matching teeth, 6 or 8", "Look along the surface"]), ("NON-FLUORIDE OPACITY", "#fbbf24", ["Round or oval, central", "Sharply outlined", "One to three teeth", "Strong light, straight on"]), ("INCIPIENT CARIES", "#fb7185", ["Cervical or proximal", "Under plaque", "Absent at eruption", "Seen on drying"])]
+    for i, (t, c, n) in enumerate(d):
+        x = 14 + i * 268
+        p.append(_panel(x, 46, 256, 318, t, c) + f'<g transform="translate({x + 82} 82)"><path d="{crown}" fill="#e7d9b5" stroke="#94a3b8" stroke-width="2"/>')
+        if i == 0:
+            p.append('<path d="M-1 104 Q46 118 95 104 Q94 126 90 146 Q46 158 2 146 Q-1 126 -1 104 Z" fill="#fff" opacity=".9"/><path d="M4 96 Q46 108 91 96 M6 88 Q46 98 90 88" stroke="#fff" stroke-width="2" fill="none" opacity=".7"/>')
+        elif i == 1:
+            p.append('<ellipse cx="46" cy="78" rx="22" ry="17" fill="#fff7d6" stroke="#b45309" stroke-width="2"/>')
+        else:
+            p.append('<path d="M6 20 Q46 2 86 20 Q84 34 46 28 Q10 34 6 20 Z" fill="#fff" stroke="#e5e7eb"/>')
+        p.append('</g>' + _lines(x + 128, 274, n, 15.5, 25, "#e2e8f0", "middle"))
+    p.append(_box(14, 378, 390, 98, "#34d399", [("GROWTH AXIS (TOP p732)", "#6ee7b7", True), ("Hypothalamus: GHRF. Pituitary: GH.", "#e2e8f0", False), ("Liver: somatomedin. Bone grows.", "#e2e8f0", False)], 16))
+    p.append(_box(416, 378, 390, 98, "#a78bfa", [("ORAL SIGNS OF RASHES (TOP p747)", "#c4b5fd", True), ("Koplik: measles. Forchheimer: rubella.", "#e2e8f0", False), ("Strawberry tongue: scarlet fever", "#e2e8f0", False)], 16))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch89_levels():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LEVELS OF PREVENTION BY THE DENTIST (TOP p740, p746)")]
+    p.append(_lines(14, 70, ["Each level also has services by the", "individual and by the community"], 15, 21, "#94a3b8"))
+    s = [("HEALTH", "PROMOTION", "#34d399", ["Education,", "diet advice"], ["Education,", "plaque control"]), ("SPECIFIC", "PROTECTION", "#22d3ee", ["Fluoride,", "sealants"], ["Prophylaxis,", "alignment"]), ("EARLY", "TREATMENT", "#fbbf24", ["PRR, filling,", "pulp capping"], ["Scaling,", "curettage"]), ("DISABILITY", "LIMITATION", "#fb923c", ["Pulpotomy,", "RCT, extraction"], ["Root planing,", "surgery, splints"]), ("REHABILI-", "TATION", "#fb7185", ["RPD, FPD,", "implants"], ["RPD, minor", "movement"])]
+    for i, (a, b, c, k, g) in enumerate(s):
+        x, y, m = 14 + i * 160, 176 - i * 32, 91 + i * 160
+        p.append(f'<rect x="{x}" y="{y}" width="154" height="{402 - y}" rx="8" fill="#16213e" stroke="{c}" stroke-width="2"/>' + _lines(m, y + 24, [a, b], 15.5, 19, c, "middle"))
+        p.append(_lines(m, 262, ["Caries"], 14.5, 18, "#fde68a", "middle") + _lines(m, 284, k, 15, 21, "#e2e8f0", "middle") + _lines(m, 340, ["Periodontal"], 14.5, 18, "#c4b5fd", "middle") + _lines(m, 362, g, 15, 21, "#e2e8f0", "middle"))
+    p.append(_box(14, 420, 314, 56, "#34d399", [("PRIMARY", "#6ee7b7", True)], 17) + _box(334, 420, 154, 56, "#fbbf24", [("SECONDARY", "#fde68a", True)], 17) + _box(494, 420, 314, 56, "#fb7185", [("TERTIARY", "#fda4af", True)], 17))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "adv_ch89_index_basics" in ch_id:
+        return _svg_ch89_tree()
+    if "adv_ch89_hygiene_periodontal" in ch_id:
+        return _svg_ch89_periodontal()
+    if "adv_ch89_caries_indices" in ch_id:
+        return _svg_ch89_caries()
+    if "adv_ch89_reference_diagnosis" in ch_id:
+        return _svg_ch89_spots()
+    if "adv_ch89_reference_management" in ch_id:
+        return _svg_ch89_levels()
     if "adv_ch88_foundations" in ch_id:
         return _svg_ch88_reasoning()
     if "adv_ch88_protocol" in ch_id:
@@ -9738,6 +9843,26 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "adv_ch89_index_basics": {
+        "title": "The Exam Marking Scheme",
+        "analogy": "Two teachers with the same marking scheme give nearly the same marks. An index is that scheme for the mouth: fixed limits, clear rules, comparable scores."
+    },
+    "adv_ch89_hygiene_periodontal": {
+        "title": "Inspecting a Garden",
+        "analogy": "The plaque index counts the weeds, the gingival index sees how sore the plants look, and the CPITN probe pushes into the soil to see how deep the damage goes."
+    },
+    "adv_ch89_caries_indices": {
+        "title": "Counting Potholes",
+        "analogy": "DMFT counts potholes, patched ones and missing road. DMFS counts every damaged slab. PUFA counts the accidents caused by potholes nobody repaired."
+    },
+    "adv_ch89_reference_diagnosis": {
+        "title": "Three Marks on a Wall",
+        "analogy": "Frost creeping from the edge is fluorosis, a neat round paint blob is a non-fluoride opacity, and damp at the skirting board that shows when it dries is early caries."
+    },
+    "adv_ch89_reference_management": {
+        "title": "Looking After a Bicycle",
+        "analogy": "Learning to care for it, oiling it, fixing a small squeak at once, replacing a bent wheel, and finally fitting new parts: the five modes of prevention."
+    },
     "adv_ch88_foundations": {
         "title": "The Detective and the Rule Book",
         "analogy": "Deduction is the referee who applies the rule book to one foul. Induction is the detective who builds a theory from many small clues, and may still be wrong."
@@ -11433,6 +11558,96 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "adv_ch89_index_basics": [
+        {
+            "q": "Irreversible index?",
+            "a": "Caries (TPD4 p1095)."
+        },
+        {
+            "q": "Cumulative index?",
+            "a": "DMFT (TPD4 p1095)."
+        },
+        {
+            "q": "Validity?",
+            "a": "Measures what it should (TPD4 p1095)."
+        },
+        {
+            "q": "F of DMFT is?",
+            "a": "Treatment index (TPD4 p1095)."
+        }
+    ],
+    "adv_ch89_hygiene_periodontal": [
+        {
+            "q": "OHI-S teeth?",
+            "a": "16, 11, 26, 36, 31, 46 (TPD4 p1097)."
+        },
+        {
+            "q": "Bleeding on probing in GI?",
+            "a": "Score 2 (TPD4 p1099)."
+        },
+        {
+            "q": "Russell's scores?",
+            "a": "0, 1, 2, 4, 6, 8 (TPD4 p1099)."
+        },
+        {
+            "q": "CPITN ball?",
+            "a": "0.5 mm (TPD4 p1100)."
+        }
+    ],
+    "adv_ch89_caries_indices": [
+        {
+            "q": "DMF year?",
+            "a": "1938 (TPD4 p1101)."
+        },
+        {
+            "q": "dmf by?",
+            "a": "Gruebbel, 1944 (TPD4 p1102)."
+        },
+        {
+            "q": "FMI?",
+            "a": "(Filled + sound) / 28 (TPD4 p1103)."
+        },
+        {
+            "q": "PUFA?",
+            "a": "Pulp, ulceration, fistula, abscess (TPD4 p1104)."
+        }
+    ],
+    "adv_ch89_reference_diagnosis": [
+        {
+            "q": "Snow cap?",
+            "a": "Mild fluorosis (TOP p729)."
+        },
+        {
+            "q": "Pink tooth?",
+            "a": "Internal resorption (TOP p730)."
+        },
+        {
+            "q": "Koplik spots?",
+            "a": "Measles (TOP p747)."
+        },
+        {
+            "q": "Child's hemoglobin?",
+            "a": "11-16 g/dl (TOP p733)."
+        }
+    ],
+    "adv_ch89_reference_management": [
+        {
+            "q": "Sealant?",
+            "a": "Specific protection (TOP p740)."
+        },
+        {
+            "q": "Pulpotomy?",
+            "a": "Disability limitation (TOP p740)."
+        },
+        {
+            "q": "Amalgam survival?",
+            "a": "10-15 years (TOP p745)."
+        },
+        {
+            "q": "Measles vaccine?",
+            "a": "9 months (TOP p741)."
+        }
+    ],
     "adv_ch88_foundations": [
         {
             "q": "Induction moves?",

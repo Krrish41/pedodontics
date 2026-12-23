@@ -2,6 +2,199 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "adv_ch89_index_basics": {
+        "title": "Classification of Indices (TPD4 p1095)",
+        "types": [
+            {
+                "name": "Irreversible",
+                "badge": "Direction",
+                "hemodynamics": "Cannot fall",
+                "summary": "Caries index."
+            },
+            {
+                "name": "Reversible",
+                "badge": "Direction",
+                "hemodynamics": "Can rise or fall",
+                "summary": "Periodontal index."
+            },
+            {
+                "name": "Full-mouth",
+                "badge": "Extent",
+                "hemodynamics": "Whole dentition",
+                "summary": "Russell's index."
+            },
+            {
+                "name": "Simplified",
+                "badge": "Extent",
+                "hemodynamics": "Sample teeth",
+                "summary": "OHI-S."
+            },
+            {
+                "name": "Simple",
+                "badge": "General",
+                "hemodynamics": "Present or absent",
+                "summary": "Plaque index."
+            },
+            {
+                "name": "Cumulative",
+                "badge": "General",
+                "hemodynamics": "Past and present",
+                "summary": "DMFT."
+            }
+        ]
+    },
+    "adv_ch89_hygiene_periodontal": {
+        "title": "CPITN Codes (TPD4 p1100-1101)",
+        "types": [
+            {
+                "name": "Code 0",
+                "badge": "Need 0",
+                "hemodynamics": "Healthy",
+                "summary": "No treatment."
+            },
+            {
+                "name": "Code 1",
+                "badge": "Need I",
+                "hemodynamics": "Bleeding",
+                "summary": "Oral hygiene instruction."
+            },
+            {
+                "name": "Code 2",
+                "badge": "Need II",
+                "hemodynamics": "Calculus, defective margin",
+                "summary": "Add scaling and root planing."
+            },
+            {
+                "name": "Code 3",
+                "badge": "Need II",
+                "hemodynamics": "4 or 5 mm pocket",
+                "summary": "Scaling and root planing."
+            },
+            {
+                "name": "Code 4",
+                "badge": "Need III",
+                "hemodynamics": "6 mm or deeper",
+                "summary": "Complex therapy."
+            }
+        ]
+    },
+    "adv_ch89_caries_indices": {
+        "title": "Caries Indices (TPD4 p1101-1104)",
+        "types": [
+            {
+                "name": "DMFT",
+                "badge": "1938",
+                "hemodynamics": "28 permanent teeth",
+                "summary": "Klein, Palmer, Knutson."
+            },
+            {
+                "name": "DMFS",
+                "badge": "Surfaces",
+                "hemodynamics": "5 posterior, 4 anterior",
+                "summary": "More sensitive."
+            },
+            {
+                "name": "dmf",
+                "badge": "1944",
+                "hemodynamics": "Primary teeth",
+                "summary": "Gruebbel."
+            },
+            {
+                "name": "Stone's",
+                "badge": "1949",
+                "hemodynamics": "Three scores",
+                "summary": "Enamel, dentin, quarter of crown."
+            },
+            {
+                "name": "FMI",
+                "badge": "1987",
+                "hemodynamics": "(Filled + sound) / 28",
+                "summary": "Counts working teeth."
+            },
+            {
+                "name": "PUFA",
+                "badge": "Consequences",
+                "hemodynamics": "No instrument",
+                "summary": "Pulp, ulcer, fistula, abscess."
+            }
+        ]
+    },
+    "adv_ch89_reference_diagnosis": {
+        "title": "Exanthemas (TOP p747)",
+        "types": [
+            {
+                "name": "Measles",
+                "badge": "Virus",
+                "hemodynamics": "Coalescent, face down",
+                "summary": "Koplik spots."
+            },
+            {
+                "name": "Rubella",
+                "badge": "Virus",
+                "hemodynamics": "Discrete, rapid spread",
+                "summary": "Forchheimer spots."
+            },
+            {
+                "name": "Roseola",
+                "badge": "Virus",
+                "hemodynamics": "Rash as fever falls",
+                "summary": "Child seems well."
+            },
+            {
+                "name": "Erythema infectiosum",
+                "badge": "Parvovirus",
+                "hemodynamics": "Lacy rash",
+                "summary": "Slapped cheeks."
+            },
+            {
+                "name": "Varicella",
+                "badge": "Herpes virus",
+                "hemodynamics": "Different stages",
+                "summary": "Itchy vesicles."
+            },
+            {
+                "name": "Scarlet fever",
+                "badge": "Streptococcus",
+                "hemodynamics": "Sandpaper rash",
+                "summary": "Strawberry tongue."
+            }
+        ]
+    },
+    "adv_ch89_reference_management": {
+        "title": "Levels of Prevention for Caries (TOP p740)",
+        "types": [
+            {
+                "name": "Health promotion",
+                "badge": "Primary",
+                "hemodynamics": "Education, diet",
+                "summary": "Caries activity tests."
+            },
+            {
+                "name": "Specific protection",
+                "badge": "Primary",
+                "hemodynamics": "Fluoride, sealants",
+                "summary": "Water fluoridation."
+            },
+            {
+                "name": "Early diagnosis",
+                "badge": "Secondary",
+                "hemodynamics": "Prompt treatment",
+                "summary": "PRR, pulp capping."
+            },
+            {
+                "name": "Disability limitation",
+                "badge": "Tertiary",
+                "hemodynamics": "Pulpotomy, RCT",
+                "summary": "Extractions."
+            },
+            {
+                "name": "Rehabilitation",
+                "badge": "Tertiary",
+                "hemodynamics": "Replace teeth",
+                "summary": "RPD, FPD, implants."
+            }
+        ]
+    },
     "adv_ch88_foundations": {
         "title": "Mill's Canons and Categories (TPD4 p1086-1087)",
         "types": [
@@ -4314,6 +4507,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch89_cpitn",
+        "title": "Probe with a Ball",
+        "clue": "A thin probe has a 0.5 mm ball at its tip and a colored band from 3.5 to 5.5 mm.",
+        "diagnosis": "CPITN probe",
+        "viva_pearl": "Band partly hidden: 4 or 5 mm pocket, code 3 (TPD4 p1100)."
+    },
+    {
+        "id": "spot_ch89_pufa",
+        "title": "More than a Cavity",
+        "clue": "A primary molar is reduced to roots, with a pus-releasing sinus on the gum.",
+        "diagnosis": "pufa index: p and f",
+        "viva_pearl": "The index is visual, no instrument is used (TPD4 p1104)."
+    },
+    {
+        "id": "spot_ch89_snowcap",
+        "title": "White Tips",
+        "clue": "Several matching teeth have paper-white cusp tips fading into normal enamel.",
+        "diagnosis": "Milder form of fluorosis",
+        "viva_pearl": "A non-fluoride opacity is round and sharply outlined (TOP p729)."
+    },
+    {
         "id": "spot_ch88_casecontrol",
         "title": "Asking About Bottles",
         "clue": "Mothers of 50 children with early caries and 50 without are asked about past night bottles.",
@@ -6164,6 +6378,58 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch89_dmft_dmfs",
+        "title": "DMFT versus DMFS",
+        "table": [
+            [
+                "Feature",
+                "A: DMFT",
+                "B: DMFS"
+            ],
+            [
+                "Unit",
+                "Tooth",
+                "Surface"
+            ],
+            [
+                "Three-surface filling",
+                "Scores 1",
+                "Scores 3"
+            ],
+            [
+                "Source",
+                "TPD4 p1101",
+                "TPD4 p1101"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch89_whitespots",
+        "title": "Fluorosis versus Incipient Caries",
+        "table": [
+            [
+                "Feature",
+                "A: Fluorosis",
+                "B: Incipient caries"
+            ],
+            [
+                "Site",
+                "Cusp tips, incisal edges",
+                "Cervical, proximal"
+            ],
+            [
+                "Margin",
+                "Fades away",
+                "Circumscribed"
+            ],
+            [
+                "Source",
+                "TOP p729",
+                "TOP p729"
+            ]
+        ]
+    },
     {
         "id": "comp_ch88_cc_cohort",
         "title": "Case-Control versus Cohort",

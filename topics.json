@@ -8037,18 +8037,113 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 106,
-    "readingTime": "106 min read",
+    "id": "dental-indices-definition-uses-classification-and-requisites",
+    "title": "Dental Indices: Definition, Uses, Classification and Requisites",
+    "category": "Advances and Research",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 424,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/dental-indices-definition-uses-classification-and-requisites",
+    "order": 424,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "dental-indices-definition-uses-classification-and-requisites"
+    ]
+  },
+  {
+    "id": "oral-hygiene-plaque-gingival-and-periodontal-indices",
+    "title": "Oral Hygiene, Plaque, Gingival and Periodontal Indices",
+    "category": "Advances and Research",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 425,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/oral-hygiene-plaque-gingival-and-periodontal-indices",
+    "order": 425,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "oral-hygiene-plaque-gingival-and-periodontal-indices"
+    ]
+  },
+  {
+    "id": "caries-indices",
+    "title": "Caries Indices",
+    "category": "Advances and Research",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 426,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/caries-indices",
+    "order": 426,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "caries-indices"
+    ]
+  },
+  {
+    "id": "reference-tables-diagnosis-opacities-stains-bleeding-normal-values-exanthemas",
+    "title": "Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)",
+    "category": "Advances and Research",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 427,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/reference-tables-diagnosis-opacities-stains-bleeding-normal-values-exanthemas",
+    "order": 427,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "reference-tables-diagnosis-opacities-stains-bleeding-normal-values-exanthemas"
+    ]
+  },
+  {
+    "id": "reference-tables-prevention-and-treatment-protocols-vaccines-materials-bite-problems",
+    "title": "Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)",
+    "category": "Advances and Research",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 428,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/reference-tables-prevention-and-treatment-protocols-vaccines-materials-bite-problems",
+    "order": 428,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "reference-tables-prevention-and-treatment-protocols-vaccines-materials-bite-problems"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 107,
+    "readingTime": "107 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 429,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "order": 424,
+    "order": 429,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",
