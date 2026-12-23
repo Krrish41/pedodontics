@@ -2,6 +2,38 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "surg_ch61_agents": {
+        "title": "Local Anesthetic Explorer (TPD p712-717)",
+        "types": [
+            {"name": "Lidocaine", "badge": "4.4 or 7 mg/kg", "hemodynamics": "2-3 Minutes", "summary": "TOP limit is 4 mg/kg. Allergy virtually nonexistent."},
+            {"name": "Mepivacaine 3%", "badge": "4.4 mg/kg", "hemodynamics": "1.5-2 Minutes", "summary": "Most used in pediatric patients; no methylparaben."},
+            {"name": "Articaine", "badge": "Child 5 mg/kg", "hemodynamics": "Thiophene Ring", "summary": "Contraindicated in sulfur allergy."},
+            {"name": "Prilocaine", "badge": "6 mg/kg", "hemodynamics": "Orthotoluidine", "summary": "Methemoglobinemia; part of EMLA."},
+            {"name": "Bupivacaine", "badge": "1.3 mg/kg", "hemodynamics": "Soft Tissue 12 Hours", "summary": "Not recommended in younger patients."},
+            {"name": "Dyclonine", "badge": "Ketone", "hemodynamics": "Topical Only", "summary": "For patients allergic to the other groups."}
+        ]
+    },
+    "surg_ch61_theories": {
+        "title": "Theory Explorer (TPD p710-711)",
+        "types": [
+            {"name": "Acetylcholine", "badge": "Dettbarn 1967", "hemodynamics": "Discarded", "summary": "No role along the nerve."},
+            {"name": "Calcium Displacement", "badge": "Goldman 1966", "hemodynamics": "Discarded", "summary": "Calcium level does not change potency."},
+            {"name": "Surface Charge", "badge": "Wei 1969", "hemodynamics": "Weak", "summary": "Cannot explain benzocaine."},
+            {"name": "Membrane Expansion", "badge": "Lee 1976", "hemodynamics": "Benzocaine", "summary": "Lipid soluble drug swells the membrane."},
+            {"name": "Specific Receptor", "badge": "Strichartz 1987", "hemodynamics": "Accepted", "summary": "Drug binds inside the sodium channel."}
+        ]
+    },
+    "surg_ch61_blocks": {
+        "title": "Nerve Block Explorer (TPD p718-723)",
+        "types": [
+            {"name": "Infraorbital", "badge": "Five Anterior Teeth", "hemodynamics": "0.5 cm Below the Notch", "summary": "Also the mesiobuccal root of the first molar."},
+            {"name": "Posterior Superior Alveolar", "badge": "Molars", "hemodynamics": "1/2 to 3/4 Inch", "summary": "Up, in and back."},
+            {"name": "Nasopalatine", "badge": "Anterior Palate", "hemodynamics": "0.25-0.5 mL", "summary": "Preparatory injection first."},
+            {"name": "Greater Palatine", "badge": "Posterior Palate", "hemodynamics": "1 cm From Margin", "summary": "From the opposite side."},
+            {"name": "Inferior Alveolar", "badge": "Teeth to Midline", "hemodynamics": "Height by Age", "summary": "Lower in a young child."},
+            {"name": "Mental", "badge": "Lip and Chin", "hemodynamics": "5-6 mm", "summary": "Enter at the canine or first premolar."}
+        ]
+    },
     "surg_ch60_sterilizers": {
         "title": "Sterilizer Explorer (TPD p703-704)",
         "types": [
@@ -2636,6 +2668,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch61_lip",
+        "title": "The Chewed Lip",
+        "clue": "A child returns the next day with a swollen ulcer of the lower lip after a mandibular block.",
+        "diagnosis": "Lip biting while numb.",
+        "viva_pearl": "Warn the child and the parent twice (TOP p476)."
+    },
+    {
+        "id": "spot_ch61_blue",
+        "title": "Blue After the Injection",
+        "clue": "A child becomes cyanotic after a large dose of prilocaine.",
+        "diagnosis": "Methemoglobinemia from orthotoluidine.",
+        "viva_pearl": "Methylene blue 1 to 2 mg/kg IV over 5 minutes (TPD p715)."
+    },
+    {
+        "id": "spot_ch61_face",
+        "title": "Eye That Will Not Close",
+        "clue": "Minutes after an inferior alveolar block the child cannot close one eye.",
+        "diagnosis": "Temporary facial paralysis; solution in the parotid.",
+        "viva_pearl": "Reassure and protect the eye until it wears off (TOP p476)."
+    },
+    {
+        "id": "spot_ch61_low",
+        "title": "Block That Failed at Three",
+        "clue": "An inferior alveolar block given above the occlusal plane fails in a 3 year old.",
+        "diagnosis": "Needle too high; the foramen is below the plane.",
+        "viva_pearl": "About 0.5 cm below before 5 years (TOP p474)."
+    },
+    {
         "id": "spot_ch60_wet_mask",
         "title": "The Damp Mask",
         "clue": "After a long ultrasonic scaling the inner surface of the dentist's mask is wet.",
@@ -3716,6 +3776,39 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch61_ester_amide",
+        "title": "Ester versus Amide (TOP p468-471)",
+        "table": [
+            ["Breakdown", "Ester: plasma", "Amide: liver"],
+            ["Allergy", "Ester: PABA", "Amide: very rare"],
+            ["Example", "Ester: procaine", "Amide: lidocaine"]
+        ]
+    },
+    {
+        "id": "comp_ch61_books_dose",
+        "title": "Lidocaine Limit: TPD versus TOP",
+        "table": [
+            ["Plain", "TPD: 4.4 mg/kg (p713)", "TOP: 4 mg/kg (p477)"],
+            ["With vasoconstrictor", "TPD: 7 mg/kg (p713)", "TOP: 4 mg/kg (p477)"]
+        ]
+    },
+    {
+        "id": "comp_ch61_field_block",
+        "title": "Field Block versus Nerve Block (TOP p471)",
+        "table": [
+            ["Site", "Field: large terminal branches", "Nerve: main trunk"],
+            ["Example", "Field: above a maxillary apex", "Nerve: inferior alveolar"]
+        ]
+    },
+    {
+        "id": "comp_ch61_child_adult",
+        "title": "Inferior Alveolar Block: Child versus Adult",
+        "table": [
+            ["Foramen", "Child under 5: 0.5 cm below the plane (TOP p474)", "Adult: above the plane"],
+            ["Needle", "Child: lower, posterior (TPD p722)", "Adult: 6-10 mm above (TPD p722)"]
+        ]
+    },
     {
         "id": "comp_ch60_steril_disinfect",
         "title": "Sterilization versus Disinfection (TPD p696)",

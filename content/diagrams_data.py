@@ -5889,8 +5889,116 @@ def _svg_ch60_waste():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch61_molecule():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="LOCAL ANESTHETIC MOLECULE AND THE SODIUM CHANNEL (TPD p709-711; TOP p470)")]
+    p.append(_panel(20, 48, 780, 148, "THREE PARTS OF THE MOLECULE"))
+    p.append('<path d="M120 90 L150 106 V140 L120 156 L90 140 V106 Z" fill="none" stroke="#fbbf24" stroke-width="4"/><circle cx="120" cy="123" r="17" fill="none" stroke="#fbbf24" stroke-width="2.5"/><path d="M152 123 H296 M500 123 H610 M640 108 L672 90 M640 138 L672 156" stroke="#e2e8f0" stroke-width="4"/>')
+    p.append(_box(298, 100, 202, 46, "#38bdf8", [("COO  or  NHCO", "#ffffff", True)], 19) + '<circle cx="626" cy="123" r="21" fill="#34d399"/><text x="626" y="131" fill="#0b1329" font-size="22" font-weight="700" text-anchor="middle">N</text>')
+    p.append(_lines(120, 182, ["Aromatic: lipophilic"], 16, 18, "#fde68a", "middle") + _lines(399, 172, ["Chain: ester or amide"], 16, 18, "#bae6fd", "middle") + _lines(650, 182, ["Amine: hydrophilic"], 16, 18, "#6ee7b7", "middle"))
+    for i, (t, c) in enumerate((("OPEN: sodium enters, impulse travels", "#38bdf8"), ("BLOCKED: drug sits on its receptor", "#f43f5e"))):
+        x = 20 + i * 396
+        p.append(_panel(x, 208, 384, 226, t, c))
+        for a, b in ((x + 20, x + 146), (x + 238, x + 364)):
+            for k in range(a + 10, b, 20):
+                p.append(f'<circle cx="{k}" cy="306" r="8" fill="#f5cfae"/><circle cx="{k}" cy="358" r="8" fill="#f5cfae"/><path d="M{k - 3} 315 v14 M{k + 3} 315 v14 M{k - 3} 349 v-14 M{k + 3} 349 v-14" stroke="#b4805a" stroke-width="2"/>')
+        p.append(f'<rect x="{x + 150}" y="292" width="26" height="80" rx="11" fill="#7c3aed"/><rect x="{x + 208}" y="292" width="26" height="80" rx="11" fill="#7c3aed"/>')
+        p.append("".join(f'<circle cx="{x + 192 + dx}" cy="{y}" r="13" fill="#38bdf8"/><text x="{x + 192 + dx}" y="{y + 5}" fill="#0b1329" font-size="13" font-weight="700" text-anchor="middle">Na</text>' for dx, y in (((0, 262), (0, 330), (0, 398)) if i == 0 else ((-34, 262), (0, 262), (34, 262)))))
+        if i == 0:
+            p.append(_arrow(x + 192, 278, x + 192, 314, "#ffffff") + _arrow(x + 192, 346, x + 192, 382, "#ffffff"))
+        else:
+            p.append(f'<rect x="{x + 176}" y="336" width="32" height="26" rx="6" fill="#f43f5e" stroke="#ffffff" stroke-width="2"/><text x="{x + 192}" y="355" fill="#ffffff" font-size="15" font-weight="700" text-anchor="middle">LA</text>')
+            p.append(_lines(x + 192, 424, ["Strichartz 1987: most accepted theory"], 15.5, 18, "#fecdd3", "middle"))
+        p.append(_lines(x + 24, 268, ["outside"], 15, 18, "#94a3b8") + _lines(x + 24, 390, ["axoplasm"], 15, 18, "#94a3b8"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch61_doses():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="MAXIMUM DOSE IN mg/kg (TPD p713-716; TOP p477)")]
+    rows = [("Bupivacaine", 1.3, "90 mg", 1.2, "#94a3b8"), ("Lidocaine, plain", 4.4, "300 mg", 4, "#38bdf8"), ("Mepivacaine", 4.4, "300 mg", None, "#a78bfa"), ("Articaine, child", 5, "500 mg", None, "#34d399"), ("Prilocaine", 6, "400 mg", 6, "#fbbf24"), ("Lidocaine + adrenaline", 7, "500 mg", 4, "#f43f5e")]
+    X = lambda v: 226 + v * 60
+    p.append("".join(f'<line x1="{X(v)}" y1="66" x2="{X(v)}" y2="354" stroke="#26375c" stroke-width="1.5"/><text x="{X(v)}" y="374" fill="#94a3b8" font-size="15" text-anchor="middle">{v}</text>' for v in range(8)))
+    for i, (n, v, cap, top, c) in enumerate(rows):
+        y = 72 + i * 47
+        p.append(_lines(214, y + 21, [n], 16.5, 18, "#e2e8f0", "end") + f'<rect x="{X(0)}" y="{y}" width="{v * 60}" height="31" rx="5" fill="{c}"/><text x="{X(0) + 10}" y="{y + 22}" fill="#0b1329" font-size="17" font-weight="700">{v}</text>')
+        p.append(_lines(692, y + 21, ["limit " + cap], 16, 18, "#e2e8f0"))
+        if top:
+            p.append(f'<path d="M{X(top)} {y - 5} v41" stroke="#ffffff" stroke-width="4"/>')
+    p.append('<path d="M226 396 v20" stroke="#ffffff" stroke-width="4"/>' + _lines(238, 412, ["White line: limit in TOP Reference"], 16, 18, "#ffffff"))
+    p.append(_lines(238, 436, ["Bupivacaine is not recommended in young children"], 16, 18, "#fde68a"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch61_palate():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="MAXILLARY INJECTION SITES AND AREAS (TPD p718-720)")]
+    p.append('<path d="M232 66 Q350 66 372 210 Q386 330 368 442 L96 442 Q78 330 92 210 Q114 66 232 66 Z" fill="#fda4af" stroke="#9f1239" stroke-width="2.5"/>')
+    p.append('<path d="M232 118 Q292 118 312 196 L232 214 L152 196 Q172 118 232 118 Z" fill="#fbbf24" fill-opacity=".85"/><path d="M152 200 L230 218 V430 H138 Q128 310 152 200 Z" fill="#34d399" fill-opacity=".8"/><path d="M312 200 L234 218 V430 H326 Q336 310 312 200 Z" fill="#34d399" fill-opacity=".8"/>')
+    for s in (1, -1):
+        for dx, y, rx, ry in ((18, 92, 16, 12), (50, 101, 14, 12), (78, 124, 13, 13), (98, 160, 14, 15), (109, 198, 15, 16), (117, 248, 19, 25), (119, 306, 19, 25), (116, 360, 17, 22)):
+            p.append(f'<ellipse cx="{232 + s * dx}" cy="{y}" rx="{rx}" ry="{ry}" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>')
+    p.append('<ellipse cx="232" cy="130" rx="8" ry="13" fill="#be123c" stroke="#ffffff" stroke-width="2"/><circle cx="284" cy="336" r="9" fill="#0b1329" stroke="#ffffff" stroke-width="2.5"/><circle cx="180" cy="336" r="9" fill="#0b1329" stroke="#ffffff" stroke-width="2.5"/><path d="M286 352 H330" stroke="#0b1329" stroke-width="2.5"/>')
+    p.append(_lines(306, 372, ["1 cm"], 15.5, 18, "#0b1329", "middle"))
+    for y, h, t, r, c, tx, ty in ((52, 92, "NASOPALATINE", ["Incisive papilla; 0.25 mL labially first,", "then 0.25 to 0.5 mL, 0.5 cm deep"], "#fbbf24", 242, 128), (156, 92, "INFRAORBITAL (ASA, MSA)", ["Incisors to bicuspids, and the", "mesiobuccal root of the first molar"], "#38bdf8", 348, 186), (260, 92, "POSTERIOR SUPERIOR ALVEOLAR", ["Molars except that root; needle up,", "in and back, 1/2 to 3/4 inch"], "#a78bfa", 368, 306), (364, 92, "GREATER PALATINE", ["Between 2nd and 3rd molars, from the", "opposite side; numbs to the 1st bicuspid"], "#34d399", 294, 340)):
+        p.append(_box(440, y, 364, h, c, [(t, "#ffffff", True), (r[0], "#e2e8f0", False), (r[1], "#e2e8f0", False)], 16.5) + f'<line x1="440" y1="{y + h / 2}" x2="{tx}" y2="{ty}" stroke="{c}" stroke-width="2.5"/>')
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch61_foramen():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="MANDIBULAR FORAMEN AND NEEDLE LEVEL BY AGE (TOP p472, p474)")]
+    for i, (age, t, sub, c, top, fy) in enumerate((("3 YEARS", "BELOW", "about 0.5 cm lower", "#f43f5e", 128, 262), ("6 YEARS", "AT", "same level", "#fbbf24", 108, 226), ("12 YEARS", "ABOVE", "needle higher", "#34d399", 84, 184))):
+        x = 20 + i * 264
+        p.append(_panel(x, 48, 252, 330, age, c))
+        p.append(f'<path d="M{x + 16} 236 H{x + 128} Q{x + 146} 232 {x + 150} 200 L{x + 154} {top + 14} Q{x + 160} {top} {x + 170} {top + 14} Q{x + 184} {top + 40} {x + 202} {top + 14} Q{x + 210} {top - 6} {x + 224} {top + 8} L{x + 218} 296 Q{x + 212} 326 {x + 180} 328 H{x + 16} Z" fill="#e8dcc0" stroke="#a8936a" stroke-width="3"/>')
+        n = (3, 4, 5)[i]
+        w = 104 / n
+        p.append("".join(f'<rect x="{x + 20 + k * w:.0f}" y="226" width="{w - 3:.0f}" height="24" rx="5" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>' for k in range(n)))
+        p.append(f'<line x1="{x + 8}" y1="226" x2="{x + 244}" y2="226" stroke="#0369a1" stroke-width="3" stroke-dasharray="8,6"/>')
+        p.append(f'<ellipse cx="{x + 188}" cy="{fy}" rx="8" ry="10" fill="#4c0519"/><path d="M{x + 14} {fy} H{x + 178}" stroke="{c}" stroke-width="3.5"/><rect x="{x + 10}" y="{fy - 9}" width="58" height="18" rx="4" fill="#bae6fd" stroke="#0b1329" stroke-width="1.5"/>')
+        p.append(_lines(x + 126, 352, [f"{t} the occlusal plane"], 16.5, 20, "#ffffff", "middle") + _lines(x + 126, 371, [sub], 15, 20, "#cbd5e1", "middle"))
+    p.append(_lines(410, 402, ["Dashed line: occlusal plane. Touch bone, withdraw 1 mm, deposit 1 to 1.8 mL slowly."], 16, 22, "#fde68a", "middle") + _lines(410, 426, ["Add lingual and long buccal for molar surgery (TPD p722)."], 16, 22, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch61_wand():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="THE WAND AND THE EMLA TIME LINE (TPD p724-725; TOP p474)")]
+    p.append(_panel(20, 48, 780, 226, "COMPUTER CONTROLLED DELIVERY, 1997"))
+    p.append('<rect x="54" y="104" width="180" height="104" rx="12" fill="#e2e8f0" stroke="#64748b" stroke-width="3"/><rect x="72" y="122" width="82" height="32" rx="4" fill="#0f766e"/><text x="113" y="144" fill="#ffffff" font-size="15" font-weight="700" text-anchor="middle">1.8 mL</text><circle cx="86" cy="182" r="8" fill="#34d399"/><circle cx="112" cy="182" r="8" fill="#fbbf24"/><rect x="180" y="84" width="24" height="86" rx="5" fill="#bae6fd" stroke="#0369a1" stroke-width="2.5"/><rect x="180" y="84" width="24" height="12" rx="4" fill="#94a3b8"/>')
+    p.append('<path d="M192 84 Q196 66 250 82 Q320 108 350 150 Q374 184 424 172" fill="none" stroke="#7dd3fc" stroke-width="4"/><path d="M424 172 L538 128" stroke="#f8fafc" stroke-width="16" stroke-linecap="round"/><path d="M546 125 L614 98" stroke="#cbd5e1" stroke-width="3"/><path d="M110 210 Q120 250 268 238" fill="none" stroke="#64748b" stroke-width="4"/><path d="M262 226 h70 l10 24 h-90 Z" fill="#475569" stroke="#e2e8f0" stroke-width="2"/>')
+    p.append(_lines(108, 88, ["cartridge"], 15, 18, "#bae6fd") + _lines(400, 116, ["microtubing"], 15, 18, "#bae6fd", "middle") + _lines(486, 194, ["pen-like handpiece, can be rotated"], 15, 18, "#e2e8f0", "middle") + _lines(356, 246, ["foot control"], 15, 18, "#cbd5e1"))
+    p.append(_box(632, 90, 150, 68, "#34d399", [("SLOW", "#ffffff", True), ("0.5 mL/min", "#6ee7b7", False)], 18) + _box(632, 176, 150, 68, "#fbbf24", [("FAST", "#ffffff", True), ("1.8 mL/min", "#fde68a", False)], 18))
+    p.append(_panel(20, 288, 780, 138, "EMLA: LIDOCAINE AND PRILOCAINE 1:1, FOR INTACT SKIN", "#38bdf8"))
+    p.append('<rect x="60" y="342" width="270" height="22" fill="#38bdf8"/><rect x="330" y="342" width="400" height="22" fill="#34d399"/><path d="M60 334 v38 M330 334 v38 M730 334 v38" stroke="#ffffff" stroke-width="3"/>')
+    p.append(_lines(195, 359, ["1 hour under dressing"], 15.5, 18, "#0b1329", "middle") + _lines(530, 359, ["numb for 1 to 2 hours after removal"], 15.5, 18, "#0b1329", "middle"))
+    p.append(_lines(60, 394, ["apply"], 15.5, 18, "#e2e8f0", "middle") + _lines(330, 394, ["remove, begin"], 15.5, 18, "#e2e8f0", "middle") + _lines(410, 416, ["Not under 6 months; not in amide sensitivity"], 15.5, 18, "#fecdd3", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch61_toxicity():
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="LOCAL ANESTHETIC TOXICITY LADDER (TOP p476-477)")]
+    st = [("Light headed, numb tongue", "4", "#34d399"), ("Vision and hearing disturbed", "4-8", "#a3e635"), ("Muscular twitching", "8-12", "#fbbf24"), ("Unconsciousness", "12", "#fb923c"), ("Convulsions", "12-16", "#f97316"), ("Coma", "16-20", "#ef4444"), ("Cardiovascular depression", "20-24", "#be123c")]
+    for i, (t, v, c) in enumerate(st):
+        y = 366 - i * 50
+        x = 84 + i * 26
+        p.append(f'<rect x="{x}" y="{y}" width="272" height="42" rx="6" fill="{c}"/>' + _lines(x + 136, y + 27, [t], 16.5, 18, "#ffffff" if i > 4 else "#0b1329", "middle") + _lines(x - 10, y + 27, [v], 16, 18, "#e2e8f0", "end"))
+    p.append(_lines(20, 436, ["Plasma level, mcg/mL (approximate positions)"], 15.5, 18, "#94a3b8"))
+    p.append(_panel(544, 52, 256, 176, "FOUR CAUSES", "#fbbf24") + _lines(560, 106, ["1. Dose too large", "2. Injected into a vessel", "3. Slow breakdown", "4. Slow elimination"], 16.5, 32, "#e2e8f0"))
+    p.append(_panel(544, 244, 256, 176, "PREVENT", "#34d399") + _lines(560, 298, ["Weigh the child", "Aspirate", "Inject slowly", "Stop at the first sign"], 16.5, 32, "#e2e8f0"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "surg_ch61_basics_mechanism" in ch_id:
+        return _svg_ch61_molecule()
+    if "surg_ch61_agents_doses" in ch_id:
+        return _svg_ch61_doses()
+    if "surg_ch61_infiltration_maxillary" in ch_id:
+        return _svg_ch61_palate()
+    if "surg_ch61_mandibular_blocks" in ch_id:
+        return _svg_ch61_foramen()
+    if "surg_ch61_topical_recent_trends" in ch_id:
+        return _svg_ch61_wand()
+    if "surg_ch61_complications" in ch_id:
+        return _svg_ch61_toxicity()
     if "surg_ch60_ppe_hand_hygiene" in ch_id:
         return _svg_ch60_ppe()
     if "surg_ch60_sterilization_disinfection" in ch_id:
@@ -6419,6 +6527,30 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "surg_ch61_basics_mechanism": {
+        "title": "A Plug in the Keyhole",
+        "analogy": "The nerve message needs sodium to pass through a gate. The drug sits in the gate like a plug in a keyhole, so the message stops there."
+    },
+    "surg_ch61_agents_doses": {
+        "title": "Sugar in a Small Cup",
+        "analogy": "Two spoons of sugar are fine in a jug and far too much in a small cup. A child is the small cup, so count by weight."
+    },
+    "surg_ch61_infiltration_maxillary": {
+        "title": "Watering a Flower Pot",
+        "analogy": "Water poured on loose soil reaches the roots. A child's thin bone lets the solution soak down to the root in the same way."
+    },
+    "surg_ch61_mandibular_blocks": {
+        "title": "A Window That Rises",
+        "analogy": "Picture a window that moves up the wall as the house grows. You must aim lower for the young house and higher for the old one."
+    },
+    "surg_ch61_topical_recent_trends": {
+        "title": "A Slow Tap",
+        "analogy": "A balloon filled slowly does not strain. The Wand is a tap that opens slowly every time, so the tissue does not hurt."
+    },
+    "surg_ch61_complications": {
+        "title": "A Sleeping Foot",
+        "analogy": "You can stub a sleeping foot and not notice. A child can chew a sleeping lip in the same way."
+    },
     "surg_ch60_ppe_hand_hygiene": {
         "title": "Raincoat for Every Trip",
         "analogy": "You cannot tell which cloud will burst, so you wear the raincoat every time. You cannot tell which patient carries a virus either."
@@ -7470,6 +7602,36 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "surg_ch61_basics_mechanism": [
+        {"q": "Reducing agent?", "a": "Sodium metabisulfite, 0.05 to 0.1 percent (TPD p710)."},
+        {"q": "Most accepted theory?", "a": "Specific receptor, Strichartz 1987 (TOP p470)."},
+        {"q": "Amides are broken down in?", "a": "The liver (TOP p471)."}
+    ],
+    "surg_ch61_agents_doses": [
+        {"q": "Lidocaine with vasoconstrictor?", "a": "7 mg/kg (TPD p713); 4 mg/kg (TOP p477)."},
+        {"q": "Articaine in a child?", "a": "5 mg/kg (TPD p716)."},
+        {"q": "Antidote for methemoglobinemia?", "a": "Methylene blue 1 to 2 mg/kg IV (TPD p715)."}
+    ],
+    "surg_ch61_infiltration_maxillary": [
+        {"q": "Infiltration needle?", "a": "1 inch, 25 gauge (TOP p471)."},
+        {"q": "Root missed by the PSA block?", "a": "Mesiobuccal root of the first molar (TPD p719)."},
+        {"q": "Greater palatine foramen?", "a": "1 cm from the gingival margin, between second and third molars (TPD p720)."}
+    ],
+    "surg_ch61_mandibular_blocks": [
+        {"q": "Foramen below 5 years?", "a": "0.5 cm below the occlusal plane (TOP p474)."},
+        {"q": "Vazirani-Akinosi depth?", "a": "25 mm (TPD p723)."},
+        {"q": "Mental block depth?", "a": "5 to 6 mm (TPD p723)."}
+    ],
+    "surg_ch61_topical_recent_trends": [
+        {"q": "Wand flow rates?", "a": "0.5 and 1.8 mL/min (TPD p724)."},
+        {"q": "EMLA contents?", "a": "Lidocaine and prilocaine 1:1 (TPD p724)."},
+        {"q": "Spray onset?", "a": "About 1 minute (TOP p475)."}
+    ],
+    "surg_ch61_complications": [
+        {"q": "First sign of toxicity?", "a": "Light headedness, numb tongue (TOP p477)."},
+        {"q": "Facial paralysis cause?", "a": "Solution in the parotid (TOP p476)."},
+        {"q": "Why is syncope rare in children?", "a": "They move and cry (TOP p476)."}
+    ],
     "surg_ch60_ppe_hand_hygiene": [
         {"q": "First protective item worn?", "a": "Gown (TPD p697)."},
         {"q": "Strike through?", "a": "Liquid passing through the mask (TPD p697)."},

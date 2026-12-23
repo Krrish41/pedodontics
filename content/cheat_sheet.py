@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 12, Chapter 60 (Infection Control); Section 3, Chapter 13 (Principles, Assessment and Factors Influencing Growth); Section 3, Chapter 12 (Prenatal and Postnatal Development of Head and Face); Section 3, Chapter 11 (Theories of Growth); Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 12, Chapter 61 (Local Anesthesia); Section 12, Chapter 60 (Infection Control); Section 3, Chapter 13 (Principles, Assessment and Factors Influencing Growth); Section 3, Chapter 12 (Prenatal and Postnatal Development of Head and Face); Section 3, Chapter 11 (Theories of Growth); Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -1004,6 +1004,25 @@ CHAPTERS = [
 | **Water lines** | Under 500 CFU/mL; flush 20 to 30 seconds between patients | TPD p705 |
 | **Waste bags** | Yellow incinerate; red autoclave; blue shred; black landfill | TPD p706 |
 | **Sharps** | Three fourths full; one hand scoop | TPD p706 |"""
+            },
+            {
+                "title": "52. Master Matrix: Local Anesthesia (Chapter 61)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Definition** | Loss of sensation in a circumscribed area; no loss of consciousness | TPD p709; TOP p468 |
+| **Solution** | Agent, vasoconstrictor, metabisulfite 0.05-0.1%, preservative, thymol, Ringer's | TPD p710 |
+| **Theory** | Specific receptor, Strichartz 1987 | TPD p711; TOP p470 |
+| **Lidocaine** | 4.4 plain, 7 with vasoconstrictor (TPD); 4 mg/kg both (TOP) | TPD p713; TOP p477 |
+| **Articaine** | Child 5, adult 7 mg/kg; no sulfur allergy | TPD p716 |
+| **Prilocaine** | 6 mg/kg; methemoglobinemia; methylene blue 1-2 mg/kg | TPD p715; TOP p477 |
+| **Bupivacaine** | 1.3 (TPD), 1.2 mg/kg (TOP); avoid in young children | TPD p714; TOP p477 |
+| **Needles** | Infiltration 1 inch, block 1 5/8 inch, both 25 gauge | TOP p471 |
+| **Mandibular foramen** | Below at 3, level at 6, above at 12 years | TOP p472 |
+| **PSA block** | Misses the mesiobuccal root of the first molar | TPD p719 |
+| **Nasopalatine** | 0.25 mL labially, then 0.25-0.5 mL | TPD p720 |
+| **Wand** | 1997; 0.5 and 1.8 mL/min | TPD p724 |
+| **EMLA** | 1:1 lidocaine and prilocaine; 1 hour; not under 6 months | TPD p724-725 |
+| **Toxicity** | Numb tongue, twitching, convulsions, coma, collapse | TOP p477 |"""
             }
         ]
     }
