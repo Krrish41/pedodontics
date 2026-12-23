@@ -5140,8 +5140,140 @@ def _svg_ch15_hebling():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch16_gumpads():
+    from math import cos, sin, pi
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="GUM PADS AT BIRTH (TPD p160-161; TOP p60-61)")]
+    p.append(_panel(20, 48, 440, 386, "UPPER PAD, SEEN FROM BELOW", "#f43f5e") + _panel(476, 48, 324, 386, "SIDE VIEW: INFANTILE OPEN BITE", "#38bdf8"))
+    cx, cy, rx, ry = 240, 290, 130, 170
+    pt = lambda a, k: (cx + rx * k * cos(a), cy - ry * k * sin(a))
+    arc = lambda k, a0=0.0, a1=pi: "M" + " L".join("%.1f %.1f" % pt(a0 + (a1 - a0) * i / 40, k) for i in range(41))
+    p.append(f'<path d="{arc(0.8)}" fill="none" stroke="#e07a8d" stroke-width="64" stroke-linecap="round"/>')
+    p.append(f'<path d="{arc(0.86)}" fill="none" stroke="#7f1d1d" stroke-width="3" stroke-dasharray="6,4"/><path d="{arc(0.565)}" fill="none" stroke="#38bdf8" stroke-width="3.5"/>')
+    for i in range(1, 10):
+        a = pi * i / 10
+        (x1, y1), (x2, y2) = pt(a, 0.62), pt(a, 1.0)
+        s = i in (2, 8)
+        p.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{"#fbbf24" if s else "#9f1239"}" stroke-width="{7 if s else 2}"/>')
+    for i, n in enumerate("EDCBAABCDE"):
+        x, y = pt(pi - pi * (i + 0.5) / 10, 0.95)
+        p.append(f'<text x="{x:.0f}" y="{y + 5:.0f}" fill="#0b1329" font-size="15" font-weight="700" text-anchor="middle">{n}</text>')
+    p.append(_lines(240, 268, ["PALATE"], 15, 18, "#94a3b8", "middle"))
+    for y, c, t in ((348, "#fbbf24", "Lateral sulcus: between C and D segments"), (376, "#38bdf8", "Gingival groove: pad meets palate"), (404, "#fca5a5", "Dental groove (dashed): splits the pad in two")):
+        p.append(f'<line x1="44" y1="{y - 5}" x2="70" y2="{y - 5}" stroke="{c}" stroke-width="5"/>' + _lines(80, y, [t], 15, 18, "#e2e8f0"))
+    p.append('<path d="M520 122 H770 V206 Q740 214 700 202 Q650 172 600 176 Q548 184 520 150 Z" fill="#e07a8d" stroke="#fda4af" stroke-width="2"/><path d="M560 262 Q590 240 640 230 Q700 208 770 210 V290 H560 Z" fill="#c75a70" stroke="#fda4af" stroke-width="2"/>')
+    p.append(_lines(648, 156, ["UPPER"], 15, 18, "#0b1329", "middle") + _lines(690, 264, ["LOWER"], 15, 18, "#0b1329", "middle") + _lines(496, 226, ["space"], 15, 18, "#7dd3fc") + _arrow(540, 221, 574, 212, "#38bdf8"))
+    p.append(_lines(638, 330, ["Contact only in the molar region", "Upper pad wider and longer", "Lower lateral sulcus lies distal", "Normal: helps suckling"], 15, 26, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch16_spaces():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="PRIMATE SPACES AND ARCH DIMENSIONS (TPD p161-164; TOP p118)")]
+    p.append(_panel(20, 48, 460, 376, "PRIMATE SPACES, SIDE VIEW", "#fbbf24") + _panel(496, 48, 304, 376, "ARCH DIMENSIONS", "#38bdf8"))
+    p.append(_gum(34, 140, 432, 46, True) + _gum(34, 262, 432, 46))
+    for x, w, n in ((66, 40, "A"), (108, 34, "B"), (178, 38, "C"), (240, 58, "D"), (314, 70, "E")):
+        p.append(_tooth_side(x + 30, 141, w, n, True, crown=48, root=26, two=n in "DE"))
+    for x, w, n in ((62, 30, "A"), (96, 30, "B"), (132, 34, "C"), (216, 62, "D"), (294, 76, "E")):
+        p.append(_tooth_side(x + 30, 261, w, n, False, crown=48, root=26, two=n in "DE"))
+    p.append('<rect x="158" y="142" width="28" height="52" fill="#fbbf24" opacity="0.85"/><rect x="182" y="210" width="30" height="52" fill="#fbbf24" opacity="0.85"/>')
+    p.append(_lines(250, 340, ["Upper: between B and C (mesial to the canine)", "Lower: between C and D (distal to the canine)", "Physiologic space: average 4 mm upper, 3 mm lower"], 15, 28, "#e2e8f0", "middle"))
+    p.append(_palate(648, 210, 1.35))
+    p.append('<line x1="648" y1="92" x2="648" y2="280" stroke="#fbbf24" stroke-width="3"/><line x1="580" y1="138" x2="716" y2="138" stroke="#38bdf8" stroke-width="3"/><line x1="550" y1="262" x2="746" y2="262" stroke="#34d399" stroke-width="3"/>')
+    for y, c, t in ((326, "#fbbf24", "Arch length"), (352, "#38bdf8", "Bicanine width"), (378, "#34d399", "Bimolar width"), (404, "#f8fafc", "Perimeter: along the edges, E to E")):
+        p.append(f'<line x1="514" y1="{y - 5}" x2="538" y2="{y - 5}" stroke="{c}" stroke-width="5"/>' + _lines(548, y, [t], 15, 18, "#e2e8f0"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch16_planes():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="TERMINAL PLANES AND THEIR FATE (TPD p162-166)")]
+    for i, (t, c, d, pc, r) in enumerate((("FLUSH", "#fbbf24", 0, "74 percent", ["Molars erupt end to end", "Shift 2 to 3 mm: Class I (56%)", "No shift: Class II (44%)"]), ("MESIAL STEP", "#34d399", -26, "14 percent", ["Lower molar is ahead", "Straight into Class I", "More growth: Class III"]), ("DISTAL STEP", "#f43f5e", 26, "10 percent", ["Lower molar is behind", "Class II", "Does not improve with age"]))):
+        x = 20 + i * 265
+        m = x + 112
+        p.append(_panel(x, 48, 250, 366, t, c) + _tooth_side(m, 138, 84, "E", True, crown=54, root=46) + _tooth_side(m + d, 252, 84, "E", False, crown=54, root=46))
+        u, l = m + 45, m + d + 45
+        p.append(f'<path d="M{u} 92 V195 H{l} V298" fill="none" stroke="{c}" stroke-width="4"/>')
+        p.append(_lines(x + 16, 110, ["front"], 13, 18, "#94a3b8") + _lines(x + 125, 324, [pc], 16, 20, c, "middle") + _lines(x + 125, 352, r, 14.5, 23, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch16_leeway():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="LEEWAY SPACE AND INCISOR LIABILITY (TPD p166-167)")]
+    p.append(_panel(20, 48, 420, 376, "LEEWAY SPACE OF NANCE, ONE SIDE", "#34d399") + _panel(456, 48, 344, 376, "INCISOR LIABILITY", "#f43f5e"))
+    x = 46
+    for n, w in (("C", 72), ("D", 108), ("E", 130)):
+        p.append(f'<rect x="{x}" y="92" width="{w}" height="66" rx="14" fill="#f8fafc" stroke="#475569" stroke-width="2"/><text x="{x + w / 2}" y="132" fill="#0b1329" font-size="20" font-weight="700" text-anchor="middle">{n}</text>')
+        x += w
+    x = 46
+    for n, w in (("3", 90), ("4", 88), ("5", 88)):
+        p.append(f'<rect x="{x}" y="172" width="{w}" height="66" rx="14" fill="#fde68a" stroke="#475569" stroke-width="2"/><text x="{x + w / 2}" y="212" fill="#0b1329" font-size="20" font-weight="700" text-anchor="middle">{n}</text>')
+        x += w
+    p.append('<rect x="314" y="172" width="42" height="66" fill="#34d399" opacity="0.8"/>' + _arrow(400, 268, 340, 240, "#34d399") + _lines(424, 288, ["spare space"], 15.5, 18, "#6ee7b7", "end"))
+    p.append(_lines(230, 324, ["Maxilla 1.8 mm (0.9 mm each side)", "Mandible 3.4 mm (1.7 mm each side)", "E wider than 5: E-space"], 16, 28, "#e2e8f0", "middle") + _lines(230, 408, ["Teeth not to scale"], 13, 18, "#94a3b8", "middle"))
+    p.append(_box(474, 86, 148, 64, "#f43f5e", [("MAXILLA", "#fda4af", True), ("short by 7 mm", "#ffffff", True)], 16) + _box(634, 86, 148, 64, "#f43f5e", [("MANDIBLE", "#fda4af", True), ("short by 5 mm", "#ffffff", True)], 16))
+    p.append(_lines(628, 184, ["MADE UP BY"], 15, 18, "#6ee7b7", "middle"))
+    for i, (a, b) in enumerate((("1. Spaces between primary incisors", "4 mm upper, 3 mm lower"), ("2. Wider intercanine distance", "boys 6 and 4 mm, girls 4.5 and 4 mm"), ("3. Longer anterior arch", "incisors erupt further forward"), ("4. Proclination", "interincisal angle 150 to 123 degrees"))):
+        p.append(_lines(474, 214 + i * 54, [a, b], 15, 21, "#e2e8f0"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch16_duckling():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="UGLY DUCKLING STAGE, BROADBENT 1937 (TPD p168)")]
+    for i, (t, c, n) in enumerate((("8 TO 11 YEARS", "#f43f5e", ["Canines press on the lateral roots", "Roots go mesially, crowns flare", "Midline space opens"]), ("AFTER THE CANINES ERUPT", "#34d399", ["Canines press on the crowns", "Incisors straighten", "Space closes without treatment"]))):
+        x = 20 + i * 397
+        m = x + 191
+        p.append(_panel(x, 48, 383, 376, t, c) + _gum(x + 14, 222, 355, 134, True))
+        for s in (-1, 1):
+            if i == 0:
+                p.append(_tooth_side(m + s * 28, 220, 46, "1", True, -s * 7, crown=62, root=92, two=False) + _tooth_side(m + s * 86, 218, 36, "2", True, -s * 15, crown=52, root=86, two=False))
+                p.append(_tooth_side(m + s * 118, 126, 42, "3", True, s * 8, "#fde68a", 44, 28, False) + _arrow(m + s * 104, 178, m + s * 84, 180, "#f43f5e"))
+            else:
+                p.append(_tooth_side(m + s * 23, 220, 46, "1", True, 0, crown=62, root=92, two=False) + _tooth_side(m + s * 64, 220, 36, "2", True, 0, crown=54, root=86, two=False) + _tooth_side(m + s * 104, 220, 42, "3", True, 0, "#fde68a", 60, 96, False) + _arrow(m + s * 150, 252, m + s * 128, 252, "#34d399"))
+        if i == 0:
+            p.append(_arrow(m, 322, m, 288, "#fbbf24") + _lines(m, 340, ["gap"], 15, 18, "#fde68a", "middle"))
+        p.append(_lines(m, 364, n, 15.5, 23, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch16_keys():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="ANDREWS' SIX KEYS OF OCCLUSION (TPD p169-171)")]
+    K = (("1. MOLAR RELATION", "Upper MB cusp in the", "groove of the lower 6"), ("2. ANGULATION (TIP)", "Gingival part of the", "crown axis is distal"), ("3. INCLINATION", "Upper incisor positive,", "lower incisor negative"), ("4. NO ROTATION", "A rotated molar", "takes more space"), ("5. TIGHT CONTACTS", "No gaps between", "neighbouring teeth"), ("6. CURVE OF SPEE", "Nearly flat, not more", "than 1.5 mm"))
+    for i, (t, a, b) in enumerate(K):
+        x, y = 20 + (i % 3) * 265, 48 + (i // 3) * 218
+        c = ("#38bdf8", "#34d399", "#fbbf24", "#f43f5e", "#a78bfa", "#22d3ee")[i]
+        m, h = x + 125, y + 100
+        p.append(_panel(x, y, 250, 208, t, c))
+        if i == 0:
+            p.append(_tooth_side(m + 12, y + 58, 74, "6", True, crown=42, root=16) + f'<path d="M{m - 44} {y + 146} L{m - 42} {y + 110} L{m - 26} {y + 100} L{m - 12} {y + 114} L{m + 4} {y + 102} L{m + 18} {y + 113} L{m + 32} {y + 104} L{m + 44} {y + 114} L{m + 44} {y + 146} Z" fill="#f8fafc" stroke="#475569" stroke-width="2"/><path d="M{m - 12} {y + 114} V{y + 134} M{m + 18} {y + 113} V{y + 130}" stroke="#475569" stroke-width="2"/>' + _lines(m + 3, y + 143, ["6"], 13, 14, "#0b1329", "middle"))
+        elif i == 1:
+            p.append(_tooth_side(m, y + 88, 46, "", True, 10, crown=48, root=40, two=False) + f'<line x1="{m + 10}" y1="{y + 34}" x2="{m - 12}" y2="{y + 150}" stroke="#34d399" stroke-width="3"/><line x1="{m}" y1="{y + 34}" x2="{m}" y2="{y + 150}" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,4"/>' + _lines(m - 88, y + 98, ["mesial"], 14, 18, "#94a3b8", "middle") + _lines(m + 84, y + 98, ["distal"], 14, 18, "#94a3b8", "middle"))
+        elif i == 2:
+            p.append(f'<g transform="translate({m - 58},{y + 48}) rotate(16)"><path d="M-12 0 Q-16 54 -8 88 L2 88 Q14 44 13 0 Z" fill="#f8fafc" stroke="#475569" stroke-width="2"/></g><g transform="translate({m + 52},{y + 142}) rotate(7)"><path d="M-12 0 Q-13 -46 -5 -84 L3 -84 Q13 -46 12 0 Z" fill="#f8fafc" stroke="#475569" stroke-width="2"/></g>')
+            p.append(_lines(m - 58, y + 154, ["upper +"], 14, 18, "#fde68a", "middle") + _lines(m + 86, y + 100, ["lower -"], 14, 18, "#fde68a", "middle") + _lines(m - 108, y + 100, ["lip"], 13, 18, "#94a3b8", "middle"))
+        elif i == 3:
+            for k, (dx, r) in enumerate(((-62, 0), (50, 45))):
+                p.append(f'<g transform="translate({m + dx},{h - 6}) rotate({r})"><rect x="-26" y="-34" width="52" height="68" rx="12" fill="#f8fafc" stroke="#475569" stroke-width="2"/><path d="M-12 0 H12 M0 -16 V16" stroke="#475569" stroke-width="2.5"/></g>')
+            p.append(f'<path d="M{m - 88} {y + 148} H{m - 36}" stroke="#34d399" stroke-width="5"/><path d="M{m + 11} {y + 148} H{m + 89}" stroke="#f43f5e" stroke-width="5"/>')
+        elif i == 4:
+            p.append("".join(_tooth_side(m + dx, y + 104, w, "", False, crown=50, root=34, two=w > 42) for dx, w in ((-76, 34), (-42, 34), (-6, 38), (36, 46), (88, 58))))
+        else:
+            p.append(f'<path d="M{m - 96} {h - 16} Q{m} {h + 8} {m + 96} {h - 16}" fill="none" stroke="#22d3ee" stroke-width="5"/><path d="M{m - 96} {h - 16} H{m + 96}" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,4"/>' + _arrow(m, h - 48, m, h - 18, "#fbbf24") + _arrow(m, h + 34, m, h, "#fbbf24") + _lines(m + 44, h + 34, ["1.5 mm"], 15, 18, "#fde68a", "middle"))
+        p.append(_lines(m, y + 176, [a, b], 14.5, 20, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "dent_ch16_gum_pads" in ch_id:
+        return _svg_ch16_gumpads()
+    if "dent_ch16_primary_dentition" in ch_id:
+        return _svg_ch16_spaces()
+    if "dent_ch16_terminal_planes" in ch_id:
+        return _svg_ch16_planes()
+    if "dent_ch16_mixed_dentition" in ch_id:
+        return _svg_ch16_leeway()
+    if "dent_ch16_self_correcting" in ch_id:
+        return _svg_ch16_duckling()
+    if "dent_ch16_permanent_andrews" in ch_id:
+        return _svg_ch16_keys()
     if "dent_ch15_teething_signs" in ch_id:
         return _svg_ch15_signs()
     if "dent_ch15_teething_management" in ch_id:
@@ -5596,6 +5728,30 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "dent_ch16_gum_pads": {
+        "title": "Egg Tray before the Eggs",
+        "analogy": "Ten shallow hollows wait in each pad, one for every tooth to come."
+    },
+    "dent_ch16_primary_dentition": {
+        "title": "Seats for Bigger Guests",
+        "analogy": "The gaps between small teeth are like spare chairs set out before larger guests arrive."
+    },
+    "dent_ch16_terminal_planes": {
+        "title": "Buffers at the End of the Line",
+        "analogy": "The back walls of the last baby molars are the buffers. Where they stand decides where the next train stops."
+    },
+    "dent_ch16_mixed_dentition": {
+        "title": "A Loan and a Refund",
+        "analogy": "The large incisors borrow space in front; the smaller premolars pay some of it back behind."
+    },
+    "dent_ch16_self_correcting": {
+        "title": "Scaffolding on a New House",
+        "analogy": "It looks untidy halfway through and comes down by itself when the work is finished."
+    },
+    "dent_ch16_permanent_andrews": {
+        "title": "Six Checks before Take-Off",
+        "analogy": "A pilot ticks six boxes; if one fails, the flight is not ready, however good the rest look."
+    },
     "dent_ch15_teething_signs": {
         "title": "Blaming the Doorbell",
         "analogy": "A guest rings while the kettle boils over. The bell did not cause the spill; they only happened together, as many illnesses do with teething."
@@ -6499,6 +6655,36 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "dent_ch16_gum_pads": [
+        {"q": "Segments in a gum pad?", "a": "Ten (TPD p160)."},
+        {"q": "Lateral sulcus?", "a": "Between canine and first molar segments (TPD p160)."},
+        {"q": "Where do the pads touch?", "a": "Molar region (TPD p161)."}
+    ],
+    "dent_ch16_primary_dentition": [
+        {"q": "Upper primate space?", "a": "Mesial to the canine (TPD p161)."},
+        {"q": "Lower primate space?", "a": "Distal to the canine (TPD p161)."},
+        {"q": "Average physiologic space?", "a": "4 mm upper, 3 mm lower (TPD p162)."}
+    ],
+    "dent_ch16_terminal_planes": [
+        {"q": "Commonest terminal plane?", "a": "Flush, 74 percent (TPD p162)."},
+        {"q": "Late mesial shift uses?", "a": "Leeway space (TPD p166)."},
+        {"q": "Distal step leads to?", "a": "Class II (TPD p166)."}
+    ],
+    "dent_ch16_mixed_dentition": [
+        {"q": "Incisor liability?", "a": "7 mm upper, 5 mm lower (TPD p166)."},
+        {"q": "Leeway space?", "a": "1.8 mm upper, 3.4 mm lower (TPD p167)."},
+        {"q": "E-space?", "a": "E wider than the second premolar (TPD p167)."}
+    ],
+    "dent_ch16_self_correcting": [
+        {"q": "Ugly duckling stage, who?", "a": "Broadbent, 1937 (TPD p168)."},
+        {"q": "What closes the gap?", "a": "Canine eruption (TPD p168)."},
+        {"q": "Predentate anomalies?", "a": "Retrognathic mandible, open bite, infantile swallow (TPD p172)."}
+    ],
+    "dent_ch16_permanent_andrews": [
+        {"q": "Andrews' sample?", "a": "120 patients (TPD p169)."},
+        {"q": "Curve of Spee limit?", "a": "1.5 mm (TPD p171)."},
+        {"q": "Upper incisor inclination?", "a": "Positive (TPD p170)."}
+    ],
     "dent_ch15_teething_signs": [
         {"q": "First treatise on teething?", "a": "Hippocrates (TPD p159)."},
         {"q": "Who began gum lancing?", "a": "Ambroise Pare, 1575 (TPD p151)."},

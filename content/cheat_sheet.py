@@ -879,6 +879,22 @@ CHAPTERS = [
 | **Natal, neonatal** | At birth; first 30 days; 3:1; 85 percent lower incisors | TPD p155-156 |
 | **Hebling 1997** | Shell, solid crown, incisal edge, swelling | TPD p156 |
 | **Riga-Fede** | Traumatic ulcer under the tongue | TPD p158 |"""
+            },
+            {
+                "title": "45. Master Matrix: Development of Occlusion (Chapter 16)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Gum pads** | 10 segments; dental groove; lateral sulcus between C and D | TPD p160 |
+| **Primate spaces** | Mesial to upper C, distal to lower C | TPD p161 |
+| **Physiologic space** | Average 4 mm upper, 3 mm lower | TPD p162 |
+| **Flush, mesial, distal** | 74, 14, 10 percent; Class I or II, Class I or III, Class II | TPD p162-166 |
+| **Early, late shift** | Primate space; leeway space | TPD p165-166 |
+| **Incisor liability** | 7 mm upper, 5 mm lower | TPD p166 |
+| **Interincisal angle** | 150 primary, 123 permanent | TPD p167 |
+| **Leeway of Nance** | 1.8 mm upper, 3.4 mm lower (0.9 and 1.7 a side) | TPD p167 |
+| **Ugly duckling** | Broadbent 1937; 8 to 11 years; canines; do not treat | TPD p168 |
+| **Sequence** | Upper 6-1-2-4-5-3-7-8; lower 6-1-2-3-4-5-7-8 | TPD p169 |
+| **Andrews** | 120 patients; relation, tip, inclination, no rotation, tight contacts, Spee 1.5 mm | TPD p169-171 |"""
             }
         ]
     }

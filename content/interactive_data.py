@@ -2,6 +2,65 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "dent_ch16_gum_pads": {
+        "title": "Gum Pad Landmark Explorer (TPD p160; TOP p60-61)",
+        "types": [
+            {"name": "Dental Groove", "badge": "Labial and Lingual", "hemodynamics": "Dental Lamina", "summary": "Separates the two parts of the pad."},
+            {"name": "Gingival Groove", "badge": "Palatal Limit", "hemodynamics": "Inner Border", "summary": "Separates the upper pad from the palate."},
+            {"name": "Transverse Grooves", "badge": "10 Segments", "hemodynamics": "Tooth Sacs", "summary": "One developing tooth in each segment."},
+            {"name": "Lateral Sulcus", "badge": "C to D", "hemodynamics": "Inter-Arch Clue", "summary": "The lower lies distal to the upper."}
+        ]
+    },
+    "dent_ch16_primary_dentition": {
+        "title": "Primary Spacing Explorer (TPD p161-162)",
+        "types": [
+            {"name": "Upper Primate Space", "badge": "Mesial to C", "hemodynamics": "Between B and C", "summary": "Also called simian or anthropoid."},
+            {"name": "Lower Primate Space", "badge": "Distal to C", "hemodynamics": "Between C and D", "summary": "Closed by the early mesial shift."},
+            {"name": "Physiologic, Maxilla", "badge": "0-8 mm", "hemodynamics": "Average 4 mm", "summary": "Between all primary teeth."},
+            {"name": "Physiologic, Mandible", "badge": "1-7 mm", "hemodynamics": "Average 3 mm", "summary": "Between all primary teeth."},
+            {"name": "Nonspaced", "badge": "No Gaps", "hemodynamics": "Crowding Likely", "summary": "Small jaw or large teeth."}
+        ]
+    },
+    "dent_ch16_terminal_planes": {
+        "title": "Terminal Plane Explorer (TPD p162-166)",
+        "types": [
+            {"name": "Flush", "badge": "74 Percent", "hemodynamics": "End to End First", "summary": "Class I in 56 percent."},
+            {"name": "Mesial Step", "badge": "14 Percent", "hemodynamics": "Class I", "summary": "Class III possible with growth."},
+            {"name": "Distal Step", "badge": "10 Percent", "hemodynamics": "Class II", "summary": "Does not improve with age (TOP p121)."},
+            {"name": "Early Shift", "badge": "Primate Space", "hemodynamics": "Spaced Arch", "summary": "At eruption of the first molar."},
+            {"name": "Late Shift", "badge": "Leeway Space", "hemodynamics": "Nonspaced Arch", "summary": "After the primary molars are shed."}
+        ]
+    },
+    "dent_ch16_mixed_dentition": {
+        "title": "Mixed Dentition Explorer (TPD p165-167)",
+        "types": [
+            {"name": "First Transitional", "badge": "6 to 8 1/2 Years", "hemodynamics": "Molars, Incisors", "summary": "Incisor liability 7 and 5 mm."},
+            {"name": "Intertransitional", "badge": "1 1/2 Years", "hemodynamics": "Stable", "summary": "Only attrition of primary teeth."},
+            {"name": "Second Transitional", "badge": "9 to 11 Years", "hemodynamics": "Canine, Premolars", "summary": "Leeway space is used."},
+            {"name": "Leeway Space", "badge": "1.8 and 3.4 mm", "hemodynamics": "Nance", "summary": "0.9 and 1.7 mm on each side."},
+            {"name": "E-Space", "badge": "E minus 5", "hemodynamics": "Second Molar", "summary": "E is wider than the second premolar."}
+        ]
+    },
+    "dent_ch16_self_correcting": {
+        "title": "Self-Correcting Anomaly Explorer (TPD p172; TOP p125)",
+        "types": [
+            {"name": "Predentate", "badge": "Open Bite", "hemodynamics": "Primary Incisors", "summary": "Also retrognathic mandible, infantile swallow."},
+            {"name": "Primary", "badge": "Deep Bite", "hemodynamics": "Molars Erupt", "summary": "Also flush plane and spacing."},
+            {"name": "Mixed", "badge": "Ugly Duckling", "hemodynamics": "Canines Erupt", "summary": "Also deep bite, crowding, end-on molars."},
+            {"name": "Permanent", "badge": "Overjet, Overbite", "hemodynamics": "Mandible Grows", "summary": "Decrease with the permanent molars."}
+        ]
+    },
+    "dent_ch16_permanent_andrews": {
+        "title": "Andrews' Key Explorer (TPD p169-171)",
+        "types": [
+            {"name": "Key 1", "badge": "Molar Relation", "hemodynamics": "MB Cusp in Groove", "summary": "Distobuccal cusp meets the lower second molar."},
+            {"name": "Key 2", "badge": "Angulation", "hemodynamics": "Gingival Part Distal", "summary": "Mesiodistal tip of the crown."},
+            {"name": "Key 3", "badge": "Inclination", "hemodynamics": "Upper Incisors Positive", "summary": "Lower incisors and posteriors negative."},
+            {"name": "Key 4", "badge": "No Rotation", "hemodynamics": "Molars Take Space", "summary": "Rotated incisors take less."},
+            {"name": "Key 5", "badge": "Tight Contacts", "hemodynamics": "No Gaps", "summary": "Unless tooth sizes disagree."},
+            {"name": "Key 6", "badge": "Curve of Spee", "hemodynamics": "Up to 1.5 mm", "summary": "Nearly flat plane."}
+        ]
+    },
     "dent_ch15_teething_signs": {
         "title": "Teething History Explorer (TPD p151-152)",
         "types": [
@@ -2305,6 +2364,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch16_open_bite",
+        "title": "Toothless Baby, Pads Apart in Front",
+        "clue": "A newborn's gum pads touch only at the back.",
+        "diagnosis": "Infantile open bite of the predentate period.",
+        "viva_pearl": "Normal; helps suckling (TPD p161)."
+    },
+    {
+        "id": "spot_ch16_simian",
+        "title": "One Gap on Each Side",
+        "clue": "A 4-year-old has a gap in front of the upper canine and behind the lower canine.",
+        "diagnosis": "Primate (simian) spaces.",
+        "viva_pearl": "Used in the early mesial shift (TPD p161, p165)."
+    },
+    {
+        "id": "spot_ch16_distal",
+        "title": "Step to the Back",
+        "clue": "At 5 years the distal surface of the lower second primary molar lies behind the upper.",
+        "diagnosis": "Distal step terminal plane.",
+        "viva_pearl": "Leads to a Class II molar relation (TPD p166)."
+    },
+    {
+        "id": "spot_ch16_duckling",
+        "title": "Fan of Incisors at 9 Years",
+        "clue": "The upper incisors flare with a midline gap and canine bulges are felt high up.",
+        "diagnosis": "Ugly duckling stage (Broadbent phenomenon).",
+        "viva_pearl": "Closes when the canines erupt; do not treat (TPD p168)."
+    },
+    {
         "id": "spot_ch15_hematoma",
         "title": "Blue Dome behind the Primary Molars",
         "clue": "A 6-year-old has a bluish purple swelling over the site of the erupting first permanent molar.",
@@ -3196,6 +3283,39 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch16_shifts",
+        "title": "Early versus Late Mesial Shift (TPD p165-166)",
+        "table": [
+            ["Space used", "Early: primate spaces", "Late: leeway space"],
+            ["Dentition", "Early: spaced", "Late: nonspaced"],
+            ["Time", "Early: first molar erupts", "Late: primary molars shed"]
+        ]
+    },
+    {
+        "id": "comp_ch16_liability_leeway",
+        "title": "Incisor Liability versus Leeway Space (TPD p166-167)",
+        "table": [
+            ["Maxilla", "Liability: 7 mm short", "Leeway: 1.8 mm spare"],
+            ["Mandible", "Liability: 5 mm short", "Leeway: 3.4 mm spare"]
+        ]
+    },
+    {
+        "id": "comp_ch16_steps",
+        "title": "Mesial versus Distal Step (TPD p162-163)",
+        "table": [
+            ["Lower second primary molar", "Mesial step: ahead of the upper", "Distal step: behind the upper"],
+            ["Result", "Mesial step: Class I or III", "Distal step: Class II"]
+        ]
+    },
+    {
+        "id": "comp_ch16_tip_torque",
+        "title": "Crown Angulation versus Inclination (TPD p169-170)",
+        "table": [
+            ["Direction", "Angulation: mesiodistal", "Inclination: labiolingual"],
+            ["Key number", "Angulation: Key 2", "Inclination: Key 3"]
+        ]
+    },
     {
         "id": "comp_ch15_hema_seq",
         "title": "Eruption Hematoma versus Sequestrum (TPD p154-155)",
