@@ -5624,18 +5624,265 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 76,
-    "readingTime": "76 min read",
+    "id": "the-handicapped-child-definitions-classification-and-attitudes",
+    "title": "The Handicapped Child: Definitions, Classification and Attitudes",
+    "category": "Special Child",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 297,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/the-handicapped-child-definitions-classification-and-attitudes",
+    "order": 297,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "the-handicapped-child-definitions-classification-and-attitudes"
+    ]
+  },
+  {
+    "id": "barriers-to-care-accessibility-guidelines-role-of-the-dental-assistant-and-preventive-care",
+    "title": "Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care",
+    "category": "Special Child",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 298,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/barriers-to-care-accessibility-guidelines-role-of-the-dental-assistant-and-preventive-care",
+    "order": 298,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "barriers-to-care-accessibility-guidelines-role-of-the-dental-assistant-and-preventive-care"
+    ]
+  },
+  {
+    "id": "mental-retardation-down-s-syndrome-and-learning-disability",
+    "title": "Mental Retardation, Down's Syndrome and Learning Disability",
+    "category": "Special Child",
+    "readMinutes": 12,
+    "readingTime": "12 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 299,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/mental-retardation-down-s-syndrome-and-learning-disability",
+    "order": 299,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "mental-retardation-down-s-syndrome-and-learning-disability"
+    ]
+  },
+  {
+    "id": "cerebral-palsy-types-oral-features-and-dental-management",
+    "title": "Cerebral Palsy: Types, Oral Features and Dental Management",
+    "category": "Special Child",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 300,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/cerebral-palsy-types-oral-features-and-dental-management",
+    "order": 300,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "cerebral-palsy-types-oral-features-and-dental-management"
+    ]
+  },
+  {
+    "id": "epilepsy-seizure-types-oral-features-and-office-management",
+    "title": "Epilepsy: Seizure Types, Oral Features and Office Management",
+    "category": "Special Child",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 301,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/epilepsy-seizure-types-oral-features-and-office-management",
+    "order": 301,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "epilepsy-seizure-types-oral-features-and-office-management"
+    ]
+  },
+  {
+    "id": "childhood-autism-theories-features-and-dental-management",
+    "title": "Childhood Autism: Theories, Features and Dental Management",
+    "category": "Special Child",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 302,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/childhood-autism-theories-features-and-dental-management",
+    "order": 302,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "childhood-autism-theories-features-and-dental-management"
+    ]
+  },
+  {
+    "id": "visual-impairment-and-hearing-loss-etiology-classification-and-dental-management",
+    "title": "Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management",
+    "category": "Special Child",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 303,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/visual-impairment-and-hearing-loss-etiology-classification-and-dental-management",
+    "order": 303,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "visual-impairment-and-hearing-loss-etiology-classification-and-dental-management"
+    ]
+  },
+  {
+    "id": "heart-disease-in-children-and-antibiotic-prophylaxis-for-infective-endocarditis",
+    "title": "Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis",
+    "category": "Special Child",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 304,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/heart-disease-in-children-and-antibiotic-prophylaxis-for-infective-endocarditis",
+    "order": 304,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "heart-disease-in-children-and-antibiotic-prophylaxis-for-infective-endocarditis"
+    ]
+  },
+  {
+    "id": "diabetes-mellitus-in-children-oral-features-dental-management-and-emergencies",
+    "title": "Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies",
+    "category": "Special Child",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 305,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/diabetes-mellitus-in-children-oral-features-dental-management-and-emergencies",
+    "order": 305,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "diabetes-mellitus-in-children-oral-features-dental-management-and-emergencies"
+    ]
+  },
+  {
+    "id": "cystic-fibrosis-asthma-and-chronic-renal-failure-oral-features-and-dental-management",
+    "title": "Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management",
+    "category": "Special Child",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 306,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/cystic-fibrosis-asthma-and-chronic-renal-failure-oral-features-and-dental-management",
+    "order": 306,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "cystic-fibrosis-asthma-and-chronic-renal-failure-oral-features-and-dental-management"
+    ]
+  },
+  {
+    "id": "leukemia-and-anemias-in-children-oral-manifestations-and-dental-management",
+    "title": "Leukemia and Anemias in Children: Oral Manifestations and Dental Management",
+    "category": "Special Child",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 307,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/leukemia-and-anemias-in-children-oral-manifestations-and-dental-management",
+    "order": 307,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "leukemia-and-anemias-in-children-oral-manifestations-and-dental-management"
+    ]
+  },
+  {
+    "id": "hemophilia-von-willebrand-s-disease-and-platelet-disorders-dental-management",
+    "title": "Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management",
+    "category": "Special Child",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 308,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/hemophilia-von-willebrand-s-disease-and-platelet-disorders-dental-management",
+    "order": 308,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "hemophilia-von-willebrand-s-disease-and-platelet-disorders-dental-management"
+    ]
+  },
+  {
+    "id": "hiv-infection-and-aids-in-children-oral-manifestations-treatment-and-prevention",
+    "title": "HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention",
+    "category": "Special Child",
+    "readMinutes": 11,
+    "readingTime": "11 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 309,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/hiv-infection-and-aids-in-children-oral-manifestations-treatment-and-prevention",
+    "order": 309,
+    "tags": [
+      "Special Child",
+      "pedo",
+      "hiv-infection-and-aids-in-children-oral-manifestations-treatment-and-prevention"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 78,
+    "readingTime": "78 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 310,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "order": 297,
+    "order": 310,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",

@@ -2,6 +2,39 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "special_ch70_cerebral_palsy_types": {
+        "title": "Cerebral Palsy by Neuromuscular Type (TPD p834-835; TOP p549)",
+        "types": [
+            {"name": "Spastic", "badge": "60-70% (TPD); 70% (TOP)", "hemodynamics": "Lesion: cerebral cortex. Increased tone, flexion deformity.", "summary": "Cigar-shaped tongue, tongue thrust, constricted arches, Class II division 2 in 75% with unilateral crossbite."},
+            {"name": "Athetosis", "badge": "25% (TPD); 15% (TOP)", "hemodynamics": "Lesion: basal ganglion. Slow, writhing involuntary movement.", "summary": "Hypotonic perioral muscles, mouth breathing, bruxism, high narrow palate, Class II division 1."},
+            {"name": "Ataxia", "badge": "10% (TPD); 5% (TOP)", "hemodynamics": "Lesion: cerebellum. Loss of balance, staggering gait.", "summary": "Hypotonic orbicular muscles, drooling, slow tremor-like head movement."},
+            {"name": "Rigidity", "badge": "5% (TPD)", "hemodynamics": "Lesion: basal ganglion. Resistance to flexion and extension.", "summary": "Voluntary movements slow and stiff."},
+            {"name": "Tremors", "badge": "About 5% (TPD)", "hemodynamics": "Lesion: cerebellum (TPD); basal ganglia (TOP).", "summary": "Repetitive, rhythmic involuntary contractions."},
+            {"name": "Mixed", "badge": "About 10%", "hemodynamics": "More than one site.", "summary": "For example mixed spastic-athetoid quadriplegia."}
+        ]
+    },
+    "special_ch70_hemophilia_severity": {
+        "title": "Severity of Hemophilia A and B (TOP p568)",
+        "types": [
+            {"name": "Severe", "badge": "Below 1%", "hemodynamics": "Bleeds 2-4 times a month without a history of trauma.", "summary": "Hemarthrosis, jaw pseudotumors, deep hematomas, hematuria."},
+            {"name": "Moderate", "badge": "1-5%", "hemodynamics": "Occasional spontaneous joint bleeding.", "summary": "Minor trauma may start hemorrhage; target joints."},
+            {"name": "Mild", "badge": "5-35%", "hemodynamics": "No spontaneous bleeding expected.", "summary": "Significant hemorrhage only after a major insult."}
+        ]
+    },
+    "special_ch70_nowak_groups": {
+        "title": "Nowak's Classification, 1976 (TPD p830; TOP p543)",
+        "types": [
+            {"name": "Physically handicapped", "badge": "Group 1", "hemodynamics": "Poliomyelitis, scoliosis", "summary": "Transfer and stabilization matter."},
+            {"name": "Mentally handicapped", "badge": "Group 2", "hemodynamics": "Mental retardation", "summary": "One instruction at a time."},
+            {"name": "Congenital defects", "badge": "Group 3", "hemodynamics": "Cleft palate, congenital heart disease", "summary": "Check the need for antibiotic cover."},
+            {"name": "Convulsive disorders", "badge": "Group 4", "hemodynamics": "Epilepsy", "summary": "Prefer fixed appliances."},
+            {"name": "Communication disorders", "badge": "Group 5", "hemodynamics": "Deafness, blindness", "summary": "Use the channels that work."},
+            {"name": "Systemic disorders", "badge": "Group 6", "hemodynamics": "Hypothyroidism, hemophilia", "summary": "Consult the physician."},
+            {"name": "Metabolic disorders", "badge": "Group 7", "hemodynamics": "Juvenile diabetes", "summary": "Morning visit after breakfast."},
+            {"name": "Osseous disorders", "badge": "Group 8", "hemodynamics": "Rickets, osteopetrosis", "summary": "Handle gently."},
+            {"name": "Malignant disorders", "badge": "Group 9", "hemodynamics": "Leukemia", "summary": "Blood count before treatment."}
+        ]
+    },
     "hosp_ch69_formulas": {
         "title": "Dose Formula Explorer (TPD p821-822)",
         "types": [
@@ -2821,6 +2854,41 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch70_down",
+        "title": "Round Face with Slanting Eyes",
+        "clue": "Child with a flat nasal bridge, epicanthic folds, spots in a ring on the iris and a protruding fissured tongue; hardly any caries but loose lower incisors.",
+        "diagnosis": "Down's syndrome (trisomy 21)",
+        "viva_pearl": "Ask about the heart: lesions in up to 50% (TOP p547)."
+    },
+    {
+        "id": "spot_ch70_leukemia",
+        "title": "Boggy Bleeding Gingiva and a Numb Chin",
+        "clue": "Pale child with deep red swollen gingiva, petechiae, numbness of the chin and an abscess on a sound tooth.",
+        "diagnosis": "Leukemia",
+        "viva_pearl": "Blood count first. No treatment below 20,000 platelets/mm3 without transfusion (TPD p845)."
+    },
+    {
+        "id": "spot_ch70_lge",
+        "title": "Red Band That Ignores the Scaler",
+        "clue": "Intensely red band, 2 to 3 mm wide, along the free gingival margin; no change after plaque removal; firm painless parotid swelling.",
+        "diagnosis": "HIV-associated linear gingival erythema",
+        "viva_pearl": "Lack of response to good hygiene is the hallmark (TOP p577)."
+    },
+    {
+        "id": "spot_ch70_renal",
+        "title": "Jaws Without Lamina Dura",
+        "clue": "Radiograph with loss of lamina dura, narrow pulps and a localized radiolucency; breath smells of urea.",
+        "diagnosis": "Chronic renal failure with brown tumor",
+        "viva_pearl": "Treat 1 day after dialysis and check the bleeding time (TOP p572-573)."
+    },
+    {
+        "id": "spot_ch70_thalassemia",
+        "title": "Chipmunk Face",
+        "clue": "Child with an enlarged maxilla, spaced protruding teeth, chicken wire alveolar bone and a hair-on-end skull.",
+        "diagnosis": "Beta thalassemia major",
+        "viva_pearl": "Avoid general anesthesia in chronic severe anemia (TOP p565-566)."
+    },
+    {
         "id": "spot_ch69_sinus",
         "title": "Sinus on the Gum, No Fever",
         "clue": "A 6 year old has a draining sinus over a primary molar and is otherwise well.",
@@ -4062,6 +4130,50 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch70_comas",
+        "title": "Hypoglycemia versus Hyperglycemia (TOP p558-559)",
+        "table": [
+            ["Feature", "A: Hypoglycemia", "B: Hyperglycemia"],
+            ["Glucose", "40 mg/dl or below", "Coma at 300-600 mg/dl"],
+            ["Onset", "Quick", "Slow"],
+            ["Skin", "Sweaty", "Dry"],
+            ["Pulse", "Strong, bounding", "Weak"],
+            ["First treatment", "Oral sugar; glucagon 1 mg IM", "Oxygen, IV fluids, insulin in hospital"]
+        ]
+    },
+    {
+        "id": "comp_ch70_spastic_athetoid",
+        "title": "Spastic versus Athetoid Cerebral Palsy (TPD p834-836)",
+        "table": [
+            ["Feature", "A: Spastic", "B: Athetoid"],
+            ["Lesion", "Cerebral cortex", "Basal ganglion"],
+            ["Movement", "Stiff, flexed", "Slow, writhing"],
+            ["Tongue", "Cigar-shaped", "Wave-like"],
+            ["Occlusion", "Class II division 2", "Class II division 1"]
+        ]
+    },
+    {
+        "id": "comp_ch70_hemophilia_vwd",
+        "title": "Hemophilia A versus Von Willebrand's Disease (TOP p567-568)",
+        "table": [
+            ["Feature", "A: Hemophilia A", "B: Von Willebrand's"],
+            ["Inheritance", "X-linked recessive", "Autosomal dominant"],
+            ["Bleeding time", "Normal", "Prolonged"],
+            ["PTT", "Prolonged", "Possibly prolonged"],
+            ["Bleeds into", "Joints and muscles", "Skin and mucosa"]
+        ]
+    },
+    {
+        "id": "comp_ch70_blind_deaf",
+        "title": "Blind Child versus Deaf Child (TPD p839-842)",
+        "table": [
+            ["Feature", "A: Blind", "B: Deaf"],
+            ["Channel", "Voice, touch, taste, smell", "Face, gestures, writing"],
+            ["Device", "Keep eyeglasses on", "Adjust the hearing aid"],
+            ["Avoid", "Sudden touch", "Mask while talking, shouting"]
+        ]
+    },
     {
         "id": "comp_ch69_rules",
         "title": "Clark versus Fried: Both Divide by 150 (TPD p821-822)",

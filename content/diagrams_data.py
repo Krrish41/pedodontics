@@ -6431,8 +6431,230 @@ def _svg_ch69_sites():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch70_tree():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="THE HANDICAPPED CHILD: CLASSIFICATION (TPD p830; TOP p542-543)")]
+    p.append(_box(290, 48, 240, 44, "#f43f5e", [("HANDICAPPED CHILD", "#ffffff", True)], 16))
+    p.append(_arrow(340, 92, 210, 122, "#38bdf8") + _arrow(480, 92, 610, 122, "#fbbf24"))
+    p.append(_box(30, 124, 370, 118, "#38bdf8", [("DEVELOPMENTALLY DISABLED", "#ffffff", True), ("mental retardation, Down's syndrome", "#e2e8f0", False), ("cerebral palsy, epilepsy, autism", "#e2e8f0", False), ("blindness, deafness", "#e2e8f0", False)], 16))
+    p.append(_box(420, 124, 370, 118, "#fbbf24", [("MEDICALLY COMPROMISED", "#ffffff", True), ("heart disease, diabetes, asthma", "#e2e8f0", False), ("leukemia, anemia, hemophilia", "#e2e8f0", False), ("renal failure, AIDS", "#e2e8f0", False)], 16))
+    for x, a, b, rows, c in ((30, "FRANK AND WINTER", "1974", ["8 groups:", "blind, deaf, epileptic,", "maladjusted, senile ..."], "#34d399"), (290, "AGERHOLM", "1975", ["Intrinsic: stays with", "the person", "Extrinsic: removable"], "#a78bfa"), (550, "NOWAK", "1976", ["9 groups:", "physical, mental,", "congenital, systemic ..."], "#f43f5e")):
+        p.append(_box(x, 262, 240, 134, c, [(a, "#ffffff", True), (b, "#fde68a", True)] + [(r, "#e2e8f0", False) for r in rows], 16))
+    p.append(_lines(410, 428, ["Disability: departure from the norm in performance", "Handicap: its social and environmental consequence (TPD p827)"], 15.5, 23, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch70_route():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="ACCESSIBLE ROUTE FROM CAR TO CHAIR (TPD p829)")]
+    p.append('<path d="M20 250 H190 L320 200 H470 L590 180 H800 V262 H20 Z" fill="#334155"/><path d="M20 250 H190 L320 200 H470 L590 180 H800" fill="none" stroke="#e2e8f0" stroke-width="3"/>')
+    p.append('<rect x="34" y="206" width="124" height="28" rx="10" fill="#38bdf8"/><path d="M58 206 L76 184 H120 L136 206 Z" fill="#7dd3fc"/><circle cx="62" cy="238" r="12" fill="#0b1329" stroke="#e2e8f0" stroke-width="3"/><circle cx="130" cy="238" r="12" fill="#0b1329" stroke="#e2e8f0" stroke-width="3"/>')
+    p.append('<g transform="translate(246,176)"><circle cx="0" cy="30" r="19" fill="none" stroke="#fbbf24" stroke-width="4"/><path d="M-14 -22 V8 H16 L24 34 H36" fill="none" stroke="#fbbf24" stroke-width="5"/><circle cx="0" cy="-34" r="10" fill="#fcd5b5"/><path d="M0 -22 V6 H20" fill="none" stroke="#fcd5b5" stroke-width="8" stroke-linecap="round"/></g>')
+    p.append('<rect x="372" y="98" width="56" height="102" fill="#7c2d12" stroke="#fbbf24" stroke-width="3"/><circle cx="418" cy="152" r="4" fill="#fde68a"/>')
+    p.append('<path d="M650 166 L716 156 L772 118" fill="none" stroke="#34d399" stroke-width="16" stroke-linecap="round"/><path d="M704 164 V180" stroke="#94a3b8" stroke-width="12"/><path d="M628 96 H676 L686 118" fill="none" stroke="#e2e8f0" stroke-width="4"/><circle cx="688" cy="124" r="10" fill="#fde68a"/>')
+    for x, a, b, c in ((92, "PARKING", ["slope 1:50", "car 90 inches", "van 144 inches"], "#38bdf8"), (252, "WALKWAY", ["slope 1:12", "36 inches wide", "nonskid"], "#fbbf24"), (404, "DOOR", ["32 inches", "lever handle", "5 foot platform"], "#f43f5e"), (552, "INTERIOR RAMP", ["slope 1:20", "72 inches long", "hand rails"], "#a78bfa"), (716, "OPERATORY", ["8 x 10 feet", "door 32-36 inches", "movable chair"], "#34d399")):
+        p.append(_lines(x, 290, [a], 15.5, 20, c, "middle") + _lines(x, 314, b, 15, 21, "#e2e8f0", "middle"))
+    p.append(_lines(410, 404, ["Transfer: by self, partially assisted, or fully assisted (TPD p830)"], 15.5, 20, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch70_iq_down():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="IQ LEVELS AND THE FACE IN DOWN'S SYNDROME (TPD p834; TOP p545-547)")]
+    p.append(_panel(20, 48, 370, 416, "IQ LEVELS", "#38bdf8"))
+    p.append(_lines(196, 102, ["TPD"], 15.5, 18, "#7dd3fc", "middle") + _lines(268, 102, ["TOP"], 15.5, 18, "#fde68a", "middle"))
+    for i, (a, b, c, d, col) in enumerate((("Borderline", "70-80", "70-79", "slow", "#34d399"), ("Mild", "55-70", "52-68", "educable", "#a3e635"), ("Moderate", "40-55", "36-51", "trainable", "#fbbf24"), ("Severe", "25-40", "20-35", "habits", "#fb923c"), ("Profound", "25", "19 down", "custody", "#f43f5e"))):
+        y = 114 + i * 54
+        p.append(f'<rect x="34" y="{y}" width="342" height="46" rx="7" fill="{col}" fill-opacity=".16" stroke="{col}" stroke-width="1.4"/>' + _lines(46, y + 29, [a], 16, 18, "#ffffff") + _lines(196, y + 29, [b], 16, 18, "#e2e8f0", "middle") + _lines(268, y + 29, [c], 16, 18, "#e2e8f0", "middle") + _lines(368, y + 29, [d], 14.5, 18, "#e2e8f0", "end"))
+    p.append(_lines(205, 412, ["IQ = mental age / actual age x 100", "Down's: 95% trisomy 21,", "3% translocation, 2% mosaicism"], 15.5, 21, "#fde68a", "middle"))
+    p.append(_panel(406, 48, 394, 416, "FACE IN DOWN'S SYNDROME", "#f43f5e"))
+    p.append('<path d="M506 210 Q504 122 602 120 Q700 122 698 210 Q698 296 660 326 Q602 352 544 326 Q506 296 506 210 Z" fill="#fcd5b5" stroke="#b45309" stroke-width="2"/><path d="M506 210 Q504 112 602 110 Q700 112 698 210 Q684 156 602 154 Q520 156 506 210 Z" fill="#78350f"/><path d="M504 206 q-16 2 -10 24 q4 14 14 12 M700 206 q16 2 10 24 q-4 14 -14 12" fill="#fcd5b5" stroke="#b45309" stroke-width="2"/>')
+    p.append('<path d="M534 212 Q556 188 582 218 Q556 226 534 212 Z M670 212 Q648 188 622 218 Q648 226 670 212 Z" fill="#ffffff" stroke="#78350f" stroke-width="2"/><circle cx="558" cy="211" r="9" fill="#0369a1"/><circle cx="646" cy="211" r="9" fill="#0369a1"/><circle cx="558" cy="211" r="4" fill="#0b1329"/><circle cx="646" cy="211" r="4" fill="#0b1329"/>' + "".join(f'<circle cx="{cx + dx}" cy="{211 + dy}" r="1.5" fill="#ffffff"/>' for cx in (558, 646) for dx, dy in ((6, 0), (-6, 0), (0, 6), (0, -6))) + '<path d="M584 226 q6 -14 -4 -22 M620 226 q-6 -14 4 -22" fill="none" stroke="#b45309" stroke-width="3"/>')
+    p.append('<path d="M590 254 Q602 264 614 254" fill="none" stroke="#b45309" stroke-width="3"/><path d="M572 284 Q602 276 632 284 Q602 300 572 284 Z" fill="#7f1d1d"/><path d="M584 288 Q602 284 620 288 Q622 318 602 320 Q582 318 584 288 Z" fill="#fb7185" stroke="#9f1239" stroke-width="1.5"/><path d="M602 292 V312 M594 298 L602 302 L610 298" stroke="#9f1239" stroke-width="1.5" fill="none"/>')
+    p.append('<path d="M486 178 L536 206 M722 174 L654 206 M724 248 L614 240 M488 304 L584 304" stroke="#e2e8f0" stroke-width="1.6" stroke-dasharray="4,3"/>')
+    p.append(_lines(414, 132, ["oblique", "eyes,", "epicanthic", "fold"], 14.5, 17, "#e2e8f0") + _lines(792, 144, ["Brushfield's", "spots"], 14.5, 17, "#e2e8f0", "end") + _lines(792, 252, ["flat nasal", "bridge"], 14.5, 17, "#e2e8f0", "end") + _lines(416, 292, ["fissured", "protruding", "tongue"], 14.5, 17, "#e2e8f0"))
+    p.append(_lines(603, 376, ["Small maxilla, class III tendency, open bite", "Missing 3rd molars, upper lateral incisors", "Low caries, severe periodontal disease", "Heart lesion in up to 50%"], 15.5, 23, "#fecdd3", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch70_palsy():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CEREBRAL PALSY: SITE OF LESION AND TYPE (TPD p834-836; TOP p549-550)")]
+    p.append('<path d="M258 224 Q236 118 344 84 Q440 54 524 100 Q596 144 566 236 Q546 276 480 272 Q440 290 404 272 Q340 292 300 262 Q264 252 258 224 Z" fill="#fda4af" stroke="#9f1239" stroke-width="3"/><path d="M290 150 q24 -26 46 0 q22 24 44 -2 q22 -24 44 2 q24 24 46 -2 q20 -20 44 4 M284 198 q22 -18 42 2 M500 196 q22 -20 46 0" fill="none" stroke="#9f1239" stroke-width="3"/>')
+    p.append('<ellipse cx="416" cy="212" rx="44" ry="25" fill="#fbbf24" stroke="#92400e" stroke-width="2.5"/><path d="M474 272 Q554 256 562 306 Q540 348 482 332 Q458 302 474 272 Z" fill="#38bdf8" stroke="#075985" stroke-width="2.5"/><path d="M488 288 q30 -10 60 6 M484 304 q34 -8 66 6 M490 320 q26 -4 46 4" fill="none" stroke="#075985" stroke-width="2"/><path d="M418 278 Q438 330 430 382 H462 Q466 324 466 280 Z" fill="#fda4af" stroke="#9f1239" stroke-width="2.5"/>')
+    p.append(_lines(416, 209, ["basal", "ganglia"], 14.5, 15, "#0b1329", "middle") + _lines(398, 114, ["CORTEX"], 16, 18, "#4c0519", "middle"))
+    p.append(_box(16, 52, 222, 172, "#f43f5e", [("SPASTIC", "#ffffff", True), ("60-70% (TPD)", "#fecdd3", False), ("stiff, flexed limbs", "#e2e8f0", False), ("cigar-shaped tongue", "#e2e8f0", False), ("Class II division 2", "#ffffff", True), ("unilateral crossbite", "#e2e8f0", False)], 16) + '<path d="M238 126 L292 134" stroke="#f43f5e" stroke-width="3"/>')
+    p.append(_box(16, 250, 222, 172, "#fbbf24", [("ATHETOID", "#ffffff", True), ("25% (TPD), 15% (TOP)", "#fde68a", False), ("slow writhing", "#e2e8f0", False), ("bruxism, open bite", "#e2e8f0", False), ("Class II division 1", "#ffffff", True), ("high narrow palate", "#e2e8f0", False)], 16) + '<path d="M238 316 L384 228" stroke="#fbbf24" stroke-width="3"/>')
+    p.append(_box(606, 250, 198, 132, "#38bdf8", [("ATAXIC", "#ffffff", True), ("10% (TPD), 5% (TOP)", "#bae6fd", False), ("loss of balance", "#e2e8f0", False), ("staggering gait", "#e2e8f0", False)], 15.5) + '<path d="M606 310 L562 306" stroke="#38bdf8" stroke-width="3"/>')
+    p.append(_box(606, 52, 198, 172, "#a78bfa", [("IN THE CHAIR", "#ffffff", True), ("treat in wheelchair", "#e2e8f0", False), ("hold the head", "#e2e8f0", False), ("back slightly raised", "#e2e8f0", False), ("no sudden stimulus", "#e2e8f0", False), ("rubber dam", "#e2e8f0", False)], 15.5))
+    p.append(_lines(352, 400, ["cerebellum is blue"], 15, 18, "#7dd3fc", "middle") + _lines(410, 450, ["Reflexes that persist: asymmetric tonic neck, tonic labyrinthine, startle"], 15.5, 18, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch70_seizure():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="TONIC-CLONIC SEIZURE: TIME LINE AND RESPONSE (TOP p551-552)")]
+    for x, w, a, b, c in ((20, 226, "TONIC", "10 to 30 seconds", "#f43f5e"), (256, 306, "CLONIC", "several minutes", "#fbbf24"), (572, 228, "AFTER", "deep sleep", "#34d399")):
+        p.append(f'<rect x="{x}" y="50" width="{w}" height="190" rx="8" fill="{c}" fill-opacity=".12" stroke="{c}" stroke-width="1.6"/>' + _lines(x + w / 2, 76, [a, b], 16, 21, "#ffffff", "middle"))
+    p.append('<path d="M30 148 q3 -26 6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0" fill="none" stroke="#fb7185" stroke-width="2.5"/><path d="M266 148 l10 -36 l10 72 l10 -36 h16 l10 -36 l10 72 l10 -36 h22 l10 -34 l10 68 l10 -34 h30 l10 -30 l10 60 l10 -30 h36 l8 -20 l8 40 l8 -20 h28" fill="none" stroke="#fbbf24" stroke-width="2.5"/><path d="M582 148 q30 -10 56 0 t56 0 t56 0 h38" fill="none" stroke="#34d399" stroke-width="2.5"/>')
+    p.append(_lines(133, 200, ["rigid, breath stops,", "blue, pupils wide"], 15.5, 21, "#fecdd3", "middle") + _lines(409, 200, ["jerks, saliva, sweat,", "bladder and bowel empty"], 15.5, 21, "#fde68a", "middle") + _lines(686, 200, ["stupor,", "then sleep"], 15.5, 21, "#a7f3d0", "middle"))
+    for i, (x, a, b, c) in enumerate(((20, "1. LAY FLAT", ["chair supine", "sharp things away"], "#f43f5e"), (220, "2. AIRWAY", ["suction, or turn", "head to the side"], "#fbbf24"), (420, "3. NOT STOPPING", ["diazepam slow IV,", "up to 10 mg; oxygen"], "#fbbf24"), (620, "4. STILL GOING", ["admit to", "hospital"], "#34d399"))):
+        p.append(_box(x, 262, 180, 96, c, [(a, "#ffffff", True)] + [(r, "#e2e8f0", False) for r in b], 15.5))
+        if i: p.append(_arrow(x - 20, 310, x - 1, 310, "#e2e8f0"))
+    p.append(_lines(410, 390, ["Avoid phenothiazines and IV local anesthetics. Prefer fixed appliances.", "Dilantin sodium: fibrous gingival hyperplasia"], 15.5, 24, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch70_autism():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="AUTISM: RED FLAGS AND CHAIRSIDE LADDER (TPD p838-839; TOP p561)")]
+    p.append(_panel(20, 48, 780, 176, "RED FLAGS BY AGE", "#f43f5e"))
+    p.append('<path d="M60 116 H770" stroke="#94a3b8" stroke-width="4"/>')
+    for x, a, b in ((130, "ANY TIME", ["resists cuddling,", "seems deaf,", "ignores own name"]), (330, "12 MONTHS", ["no babble,", "no gesture,", "no eye contact"]), (530, "16 MONTHS", ["no single", "word"]), (700, "24 MONTHS", ["no 2-word", "phrase"])):
+        p.append(f'<circle cx="{x}" cy="116" r="10" fill="#f43f5e" stroke="#ffffff" stroke-width="2"/>' + _lines(x, 100, [a], 15.5, 18, "#ffffff", "middle") + _lines(x, 152, b, 15.5, 21, "#e2e8f0", "middle"))
+    steps = (("Tour, toy from home", "#34d399"), ("Sits alone in the chair", "#34d399"), ("Exam with fingers only", "#a3e635"), ("Praise: sweet, then hug", "#fbbf24"), ("Papoose board", "#fb923c"), ("Sedation or GA", "#f43f5e"))
+    for i, (t, c) in enumerate(steps):
+        x, y = 20 + i * 98, 394 - i * 30
+        p.append(_box(x, y, 262, 28, c, [(t, "#ffffff", True)], 15.5))
+    p.append(_lines(26, 256, ["LADDER OF CARE"], 16, 20, "#fda4af") + _lines(26, 280, ["same room, same staff,", "same order each time"], 15.5, 21, "#e2e8f0"))
+    p.append(_lines(796, 350, ["No autism-specific oral lesion.", "Look for caries, bruxism,", "pouching and self-injury."], 15.5, 23, "#fde68a", "end"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch70_ear():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="HEARING LOSS: SITE AND LEVEL (TPD p841-842)")]
+    p.append(_panel(20, 48, 470, 406, "WHERE IS THE FAULT?", "#38bdf8"))
+    p.append('<rect x="34" y="84" width="264" height="232" rx="8" fill="#fbbf24" fill-opacity=".12"/><rect x="302" y="84" width="174" height="232" rx="8" fill="#a78bfa" fill-opacity=".14"/>')
+    p.append('<path d="M92 136 Q46 140 50 206 Q54 262 92 276 Q112 272 104 250 Q98 238 116 224 H214 V188 H116 Q104 176 112 158 Q112 138 92 136 Z" fill="#fcd5b5" stroke="#b45309" stroke-width="2.5"/><path d="M84 160 Q68 172 70 206 Q72 232 86 246" fill="none" stroke="#b45309" stroke-width="2.5"/>')
+    p.append('<path d="M216 178 Q206 206 218 236" fill="none" stroke="#f43f5e" stroke-width="6"/><path d="M220 206 L240 180 L252 206 L270 194 L294 206" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>')
+    p.append('<path d="M306 214 Q304 180 340 178 Q380 180 378 216 Q374 246 344 244 Q322 240 324 216 Q328 200 344 202 Q358 206 352 220" fill="none" stroke="#c4b5fd" stroke-width="13" stroke-linecap="round"/><path d="M322 176 q-10 -44 18 -44 q26 4 12 44" fill="none" stroke="#c4b5fd" stroke-width="7"/><path d="M380 214 Q420 220 466 196" fill="none" stroke="#fde68a" stroke-width="8"/>')
+    p.append(_lines(80, 304, ["outer ear"], 15, 18, "#fde68a", "middle") + _lines(206, 262, ["eardrum"], 15, 18, "#fecdd3", "middle") + _lines(256, 166, ["ossicles"], 15, 18, "#ffffff", "middle") + _lines(346, 278, ["cochlea"], 15, 18, "#ddd6fe", "middle") + _lines(432, 236, ["to brain"], 15, 18, "#fde68a", "middle"))
+    p.append(_lines(166, 112, ["CONDUCTIVE"], 16, 20, "#fbbf24", "middle") + _lines(389, 112, ["SENSORINEURAL"], 16, 20, "#c4b5fd", "middle"))
+    p.append(_lines(255, 348, ["Blind child: voice before touch; feel, taste, smell", "Blindness: 20/200 or a 20 degree field (TPD p839)", "Deaf child: face, no mask, no shouting", "Hearing aid adjusted before the handpiece"], 15.5, 25, "#e2e8f0", "middle"))
+    p.append(_panel(506, 48, 294, 406, "ISO LEVEL (dB)", "#f43f5e"))
+    for i, (a, b, c, col) in enumerate((("> 90", "Extreme", "no speech understood", "#f43f5e"), ("> 70", "Severe", "shouts at 1 foot", "#fb923c"), ("> 55", "Marked", "loud speech hard, 3 feet", "#fbbf24"), ("> 40", "Mild-moderate", "normal speech, 3 feet", "#a3e635"), ("> 25", "Slight", "faint speech is hard", "#34d399"), ("0", "Insignificant", "little or no difficulty", "#38bdf8"))):
+        y = 84 + i * 60
+        p.append(f'<rect x="518" y="{y}" width="270" height="53" rx="7" fill="{col}" fill-opacity=".15" stroke="{col}" stroke-width="1.4"/>' + _lines(550, y + 33, [a], 16, 18, "#ffffff", "middle") + _lines(586, y + 22, [b], 16, 18, "#ffffff") + _lines(586, y + 43, [c], 15, 18, "#e2e8f0"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch70_heart():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="TWO SHUNTS AND THE PROPHYLAXIS DOSE (TOP p554; TPD p843)")]
+    for x, t, c, rows, a in ((20, "ACYANOTIC: LEFT TO RIGHT", "#f43f5e", ["septal defects", "failure, murmur, large heart"], 0), (416, "CYANOTIC: RIGHT TO LEFT", "#38bdf8", ["tetralogy of Fallot", "blue, clubbed fingers"], 1)):
+        p.append(_panel(x, 48, 384, 236, t, c))
+        cx = x + 192
+        p.append(f'<path d="M{cx} 238 Q{cx - 108} 192 {cx - 92} 128 Q{cx - 72} 88 {cx - 6} 104 V238 Z" fill="#1d4ed8" stroke="#93c5fd" stroke-width="2"/><path d="M{cx} 238 Q{cx + 108} 192 {cx + 92} 128 Q{cx + 72} 88 {cx + 6} 104 V238 Z" fill="#b91c1c" stroke="#fca5a5" stroke-width="2"/><path d="M{cx} 104 V158 M{cx} 188 V238" stroke="#fde68a" stroke-width="9"/>')
+        p.append(_arrow(cx + 50, 173, cx - 50, 173, "#ffffff") if not a else _arrow(cx - 50, 173, cx + 50, 173, "#ffffff"))
+        p.append(_lines(cx - 54, 140, ["RIGHT"], 15, 18, "#ffffff", "middle") + _lines(cx + 54, 140, ["LEFT"], 15, 18, "#ffffff", "middle") + _lines(cx, 258, rows, 15.5, 19, "#e2e8f0", "middle"))
+    p.append(_panel(20, 298, 460, 166, "ONE DOSE, 30 TO 60 MINUTES BEFORE", "#fbbf24"))
+    for i, (a, b, c) in enumerate((("Amoxicillin", "50 mg/kg", "2 g"), ("Clindamycin", "20 mg/kg", "600 mg"), ("Azithromycin", "15 mg/kg", "500 mg"))):
+        p.append(_lines(40, 380 + i * 30, [a], 16.5, 20, "#ffffff") + _lines(250, 380 + i * 30, [b], 16.5, 20, "#a7f3d0", "middle") + _lines(400, 380 + i * 30, [c], 16.5, 20, "#e2e8f0", "middle"))
+    p.append(_lines(250, 350, ["CHILD"], 15, 20, "#34d399", "middle") + _lines(400, 350, ["ADULT"], 15, 20, "#94a3b8", "middle"))
+    p.append(_box(496, 298, 304, 166, "#34d399", [("COVER", "#ffffff", True), ("extraction, scaling, implant,", "#e2e8f0", False), ("intraligamentary injection", "#e2e8f0", False), ("NO COVER", "#ffffff", True), ("rubber dam, impression,", "#e2e8f0", False), ("radiograph, filling", "#e2e8f0", False)], 15.5))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch70_comas():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="TOO LITTLE OR TOO MUCH SUGAR? (TOP p558-559)")]
+    for x, t, c, col, rows in ((20, "HYPOGLYCEMIA", "#fbbf24", "#fde2c8", [("Glucose", "40 mg/dl or less"), ("Onset", "quick"), ("Skin", "sweaty"), ("Pulse", "strong, bounding"), ("First", "juice, candy"), ("Then", "glucagon 1 mg IM")]), (416, "HYPERGLYCEMIA", "#38bdf8", "#f3b8a5", [("Glucose", "300-600 mg/dl"), ("Onset", "slow"), ("Skin", "dry"), ("Pulse", "weak"), ("Breath", "Kussmaul, acetone"), ("First", "oxygen, IV fluid")])):
+        p.append(_panel(x, 48, 384, 330, t, c))
+        cx = x + 74
+        p.append(f'<circle cx="{cx}" cy="146" r="42" fill="{col}"/><path d="M{cx - 42} 138 Q{cx} 82 {cx + 42} 138 Q{cx} 112 {cx - 42} 138 Z" fill="#78350f"/><path d="M{cx - 38} 206 Q{cx} 184 {cx + 38} 206 L{cx + 42} 330 H{cx - 42} Z" fill="{c}" fill-opacity=".7"/><path d="M{cx - 22} 146 h14 M{cx + 8} 146 h14" stroke="#0b1329" stroke-width="3.5"/>')
+        p.append((f'<path d="M{cx - 8} 170 h16" stroke="#0b1329" stroke-width="3"/>' + "".join(f'<path d="M{cx + dx} {y} q-5 9 0 12 q5 -3 0 -12 Z" fill="#38bdf8"/>' for dx, y in ((-30, 156), (30, 158), (-14, 120), (16, 122), (38, 132)))) if x == 20 else f'<ellipse cx="{cx}" cy="170" rx="9" ry="7" fill="#7f1d1d"/><path d="M{cx + 14} 176 q18 4 30 -4 M{cx + 12} 184 q20 8 34 2" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>')
+        for i, (a, b) in enumerate(rows):
+            p.append(_lines(x + 140, 112 + i * 45, [a], 15.5, 18, "#fda4af") + _lines(x + 214, 112 + i * 45, [b], 16, 18, "#ffffff"))
+    p.append(_box(20, 394, 780, 58, "#34d399", [("IN DOUBT: TREAT AS HYPOGLYCEMIA", "#ffffff", True), ("A little sugar does no harm in hyperglycemia. Low sugar can kill.", "#e2e8f0", False)], 16))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch70_renal():
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="RENAL JAW AND THREE CHAIR RULES (TOP p560, p572-573)")]
+    p.append(_panel(20, 48, 470, 396, "RADIOGRAPH: NORMAL AND RENAL FAILURE", "#38bdf8"))
+    p.append('<rect x="36" y="180" width="210" height="200" fill="#64748b"/><rect x="264" y="180" width="210" height="200" fill="#334155"/>')
+    p.append("".join(f'<path d="M{x} {y} l9 7" stroke="#94a3b8" stroke-width="2"/>' for x in range(44, 240, 24) for y in range(196, 376, 28)))
+    tooth = 'M{a} 170 Q{b} 92 {c} 96 Q{d} 92 {e} 170 Q{f} 280 {c} 346 Q{g} 280 {a} 170 Z'
+    for c, renal in ((141, 0), (340, 1)):
+        path = tooth.format(a=c - 42, b=c - 42, c=c, d=c + 42, e=c + 42, f=c + 34, g=c - 34)
+        if not renal: p.append(f'<path d="{path}" fill="none" stroke="#ffffff" stroke-width="18"/><path d="{path}" fill="none" stroke="#0b1329" stroke-width="11"/><rect x="{c - 60}" y="80" width="120" height="98" fill="#101a33"/>')
+        p.append(f'<path d="{path}" fill="#e2e8f0"/><path d="M{c} {126 if not renal else 134} Q{c - (14 if not renal else 4)} 170 {c} 332 Q{c + (14 if not renal else 4)} 170 {c} {126 if not renal else 134} Z" fill="#475569"/>')
+    p.append('<ellipse cx="424" cy="306" rx="38" ry="44" fill="#0b1329" stroke="#fb923c" stroke-width="2" stroke-dasharray="5,4"/>')
+    p.append(_lines(141, 404, ["white lamina dura", "wide pulp"], 15.5, 21, "#e2e8f0", "middle") + _lines(369, 404, ["lamina dura lost, narrow pulp", "brown tumor (dashed)"], 15.5, 21, "#fdba74", "middle"))
+    for y, a, rows, c in ((48, "CYSTIC FIBROSIS", ["Sit upright", "Low caries, tetracycline stain", "Sedation is risky"], "#34d399"), (182, "ASTHMA", ["Upright, inhaler on the tray", "No aspirin or NSAID", "Nitrous oxide suits best"], "#fbbf24"), (316, "RENAL FAILURE", ["1 day after dialysis", "Check bleeding time", "Antibiotic, hepatitis care"], "#f43f5e")):
+        p.append(_box(506, y, 294, 128, c, [(a, "#ffffff", True)] + [(r, "#e2e8f0", False) for r in rows], 16))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch70_blood():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PLATELET LADDER AND RED CELLS (TPD p845; TOP p557, p562-566)")]
+    p.append(_panel(20, 48, 430, 406, "PLATELETS PER mm3", "#f43f5e"))
+    for i, (n, a, b, w, c) in enumerate((("100,000", "Most dental", "procedures", 390, "#34d399"), ("50,000", "Routine care,", "injections", 330, "#fbbf24"), ("20,000", "Below this: transfuse", "before treatment", 330, "#fb923c"), ("10,000", "Below this: transfuse", "even without treatment", 330, "#f43f5e"))):
+        y = 84 + i * 72
+        p.append(f'<rect x="36" y="{y}" width="398" height="62" rx="8" fill="{c}" fill-opacity=".15" stroke="{c}" stroke-width="1.6"/>' + _lines(88, y + 38, [n], 18, 20, "#ffffff", "middle") + _lines(156, y + 27, [a, b], 16, 21, "#e2e8f0"))
+    p.append(_lines(235, 396, ["Granulocytes under 1000: delay elective work", "Leukemia: infection causes 80% of deaths", "No pulp therapy in primary teeth"], 15.5, 23, "#fde68a", "middle"))
+    p.append(_panel(466, 48, 334, 406, "RED CELLS", "#38bdf8"))
+    p.append('<circle cx="522" cy="112" r="17" fill="#fda4af" stroke="#e11d48" stroke-width="2"/><circle cx="522" cy="112" r="9" fill="#fecdd3"/><ellipse cx="522" cy="188" rx="34" ry="30" fill="#e11d48" stroke="#fda4af" stroke-width="2"/><path d="M492 280 Q520 226 554 270 Q520 252 492 280 Z" fill="#e11d48" stroke="#fda4af" stroke-width="2"/>')
+    p.append('<path d="M488 380 Q486 330 526 328 Q566 330 562 380 Z" fill="#e2e8f0"/>' + "".join(f'<path d="M{526 + 38 * a:.0f} {372 - 42 * b:.0f} l{14 * a:.0f} {-14 * b:.0f}" stroke="#e2e8f0" stroke-width="2.5"/>' for a, b in ((-0.94, 0.34), (-0.77, 0.64), (-0.5, 0.87), (-0.17, 0.98), (0.17, 0.98), (0.5, 0.87), (0.77, 0.64), (0.94, 0.34))))
+    for y, a, b in ((104, "Small, pale", ["iron deficiency"]), (178, "Large", ["vitamin B12, folate", "beefy red tongue"]), (258, "Sickle", ["low oxygen crisis", "dense lamina dura"]), (346, "Hair-on-end skull", ["thalassemia:", "chipmunk facies"])):
+        p.append(_lines(584, y, [a], 16, 20, "#ffffff") + _lines(584, y + 21, b, 15.5, 20, "#e2e8f0"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch70_factor():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="HEMOPHILIA: FACTOR LEVEL AND THE SOCKET (TPD p846; TOP p566-568)")]
+    p.append(_panel(20, 48, 400, 406, "FACTOR LEVEL (PERCENT)", "#38bdf8"))
+    p.append('<rect x="118" y="88" width="34" height="330" rx="6" fill="#0b1329" stroke="#94a3b8" stroke-width="2"/>')
+    for y, h, c in ((388, 30, "#f43f5e"), (356, 32, "#fb923c"), (270, 86, "#fbbf24"), (238, 32, "#a3e635"), (170, 68, "#34d399"), (88, 82, "#10b981")):
+        p.append(f'<rect x="120" y="{y}" width="30" height="{h}" fill="{c}" fill-opacity=".8"/>')
+    for y, a in ((96, "100"), (175, "80"), (243, "40"), (275, "35"), (361, "5"), (393, "1")):
+        p.append(_lines(108, y, [a], 16, 18, "#ffffff", "end"))
+    for y, a, b in ((116, "80 to 100", "major surgery"), (224, "40: block injection", "and minor bleeding"), (290, "30 to 40", "simple extraction"), (346, "5 to 35: mild", ""), (378, "1 to 5: moderate", ""), (408, "below 1: severe", "")):
+        p.append(_lines(166, y, [a], 16, 18, "#ffffff") + (_lines(166, y + 20, [b], 15.5, 18, "#e2e8f0") if b else ""))
+    p.append(_lines(220, 440, ["PDL and infiltration: no factor needed"], 15.5, 18, "#fde68a", "middle"))
+    p.append(_panel(436, 48, 364, 262, "PACKED SOCKET", "#f43f5e"))
+    p.append('<path d="M450 196 Q500 172 540 186 V292 H450 Z M660 186 Q724 172 786 196 V292 H660 Z" fill="#fda4af"/><path d="M450 214 Q500 196 526 204 L548 292 H450 Z M674 204 Q724 196 786 214 V292 H652 Z" fill="#fde68a"/><path d="M536 192 Q550 292 600 294 Q650 292 664 192 Z" fill="#f5f5f4" stroke="#94a3b8" stroke-width="2"/>' + "".join(f'<circle cx="{x}" cy="{y}" r="5" fill="#d6d3d1"/>' for x, y in ((570, 224), (596, 214), (624, 226), (580, 252), (610, 250), (600, 274))) + '<path d="M528 180 Q600 194 672 180 V190 Q600 204 528 190 Z" fill="#f59e0b"/><path d="M516 158 Q600 172 684 158 V174 Q600 190 516 174 Z" fill="#c4b5fd"/><rect x="540" y="112" width="120" height="44" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>')
+    p.append(_lines(600, 140, ["gauze"], 15.5, 18, "#0b1329", "middle") + _lines(500, 128, ["pressure"], 15, 18, "#e2e8f0", "middle") + _lines(692, 142, ["Stomadhesive"], 15, 18, "#ddd6fe") + _lines(498, 240, ["bone"], 15, 18, "#78350f", "middle") + _lines(724, 248, ["bone"], 15, 18, "#78350f", "middle") + _lines(600, 240, ["Gelfoam"], 15.5, 18, "#0b1329", "middle") + _lines(694, 172, ["thrombin"], 15, 18, "#fcd34d"))
+    p.append(_box(436, 324, 364, 130, "#34d399", [("AMINOCAPROIC ACID (CHILD)", "#ffffff", True), ("100-200 mg/kg first", "#e2e8f0", False), ("then 50-100 mg/kg every 6 hours", "#e2e8f0", False), ("for 5 to 7 days", "#e2e8f0", False), ("Pulpotomy rather than extraction", "#fde68a", False)], 16))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch70_hiv():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="HIV: ENTRY INTO THE CELL AND MOUTH MAP (TOP p574-577)")]
+    p.append(_panel(20, 48, 420, 416, "ENTRY", "#38bdf8"))
+    p.append("".join(f'<path d="M{110 + 40 * a:.0f} {150 + 40 * b:.0f} L{110 + 58 * a:.0f} {150 + 58 * b:.0f}" stroke="#fbbf24" stroke-width="5"/><circle cx="{110 + 60 * a:.0f}" cy="{150 + 60 * b:.0f}" r="6" fill="#fbbf24"/>' for a, b in ((1, 0), (.71, .71), (0, 1), (-.71, .71), (-1, 0), (-.71, -.71), (0, -1), (.71, -.71))) + '<circle cx="110" cy="150" r="42" fill="#7f1d1d" stroke="#fca5a5" stroke-width="2.5"/><path d="M86 142 q8 -14 16 0 t16 0 t16 0 M86 162 q8 -14 16 0 t16 0 t16 0" fill="none" stroke="#fde68a" stroke-width="3"/>')
+    p.append('<path d="M206 94 Q430 74 426 240 Q426 400 226 392 Q188 384 192 240 Q186 110 206 94 Z" fill="#1e3a5f" stroke="#7dd3fc" stroke-width="3"/><path d="M178 142 h16 M178 158 h16 M180 142 v16" stroke="#34d399" stroke-width="5" fill="none"/><ellipse cx="318" cy="316" rx="76" ry="50" fill="#312e81" stroke="#a78bfa" stroke-width="2.5"/>')
+    p.append(_lines(110, 236, ["GP120"], 15.5, 18, "#fde68a", "middle") + _lines(216, 156, ["CD4"], 16, 18, "#34d399") + _lines(288, 124, ["T4 lymphocyte"], 16, 18, "#bae6fd", "middle"))
+    p.append(_lines(310, 176, ["viral RNA"], 16, 18, "#ffffff", "middle") + _arrow(310, 184, 310, 212, "#fbbf24") + _lines(310, 230, ["RNA-DNA hybrid"], 16, 18, "#ffffff", "middle") + _arrow(310, 238, 310, 280, "#fbbf24") + _lines(318, 312, ["provirus", "in the nucleus"], 15.5, 20, "#ffffff", "middle") + _lines(220, 206, ["reverse", ], 14.5, 18, "#fde68a") + _lines(326, 206, ["transcriptase"], 14.5, 18, "#fde68a"))
+    p.append(_lines(100, 276, ["1. dock", "2. fuse", "3. copy", "4. bud", "5. cell dies"], 16, 24, "#e2e8f0", "middle") + _lines(230, 420, ["Child: B cells fail first, faster course", "Kills HIV: 121 C for 15 minutes"], 15.5, 23, "#fde68a", "middle"))
+    p.append(_panel(456, 48, 344, 416, "MOUTH MAP", "#f43f5e"))
+    p.append('<path d="M508 214 Q560 160 628 178 Q696 160 748 214 Q700 304 628 306 Q556 304 508 214 Z" fill="#e11d48"/><path d="M528 214 Q628 180 728 214 Q690 284 628 286 Q566 284 528 214 Z" fill="#4c0519"/>' + "".join(f'<rect x="{x}" y="{200 - abs(628 - x - 11) * -0.06:.0f}" width="21" height="20" rx="4" fill="#f8fafc"/>' for x in range(562, 692, 22)) + '<path d="M560 201 Q628 184 696 201" fill="none" stroke="#ff2d55" stroke-width="6"/><path d="M570 262 Q572 232 628 232 Q684 232 686 262 Q664 284 628 284 Q592 284 570 262 Z" fill="#fb7185"/><path d="M576 266 l3 -20 M583 272 l3 -24 M680 266 l-3 -20 M673 272 l-3 -24" stroke="#ffffff" stroke-width="3"/><path d="M506 214 l-12 -6 M506 214 l-12 8" stroke="#fde68a" stroke-width="4"/>')
+    p.append('<path d="M604 118 L616 192 M500 126 L500 208 M700 330 L682 268 M536 330 L528 246" stroke="#e2e8f0" stroke-width="1.6" stroke-dasharray="4,3"/><circle cx="522" cy="240" r="5" fill="#fef08a"/><circle cx="531" cy="246" r="4" fill="#fef08a"/>')
+    p.append(_lines(468, 98, ["angular", "cheilitis"], 15, 18, "#fde68a") + _lines(570, 98, ["red gingival band, 2-3 mm,", "no response to scaling"], 15, 18, "#fecdd3") + _lines(520, 350, ["herpes", "simplex"], 15, 18, "#e2e8f0", "middle") + _lines(696, 350, ["hairy leukoplakia (EBV),", "tongue border"], 15, 18, "#e2e8f0", "middle"))
+    p.append(_lines(628, 402, ["Parotid: firm, painless swelling", "Candidiasis: nystatin, fluconazole", "Rapid bone loss without pockets: NUP"], 15.5, 23, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "special_ch70_definition_classification" in ch_id:
+        return _svg_ch70_tree()
+    if "special_ch70_barriers_accessibility_prevention" in ch_id:
+        return _svg_ch70_route()
+    if "special_ch70_mental_retardation_down_learning" in ch_id:
+        return _svg_ch70_iq_down()
+    if "special_ch70_cerebral_palsy" in ch_id:
+        return _svg_ch70_palsy()
+    if "special_ch70_epilepsy" in ch_id:
+        return _svg_ch70_seizure()
+    if "special_ch70_childhood_autism" in ch_id:
+        return _svg_ch70_autism()
+    if "special_ch70_visual_hearing_impairment" in ch_id:
+        return _svg_ch70_ear()
+    if "special_ch70_heart_disease_prophylaxis" in ch_id:
+        return _svg_ch70_heart()
+    if "special_ch70_diabetes_mellitus" in ch_id:
+        return _svg_ch70_comas()
+    if "special_ch70_respiratory_renal" in ch_id:
+        return _svg_ch70_renal()
+    if "special_ch70_leukemia_anemias" in ch_id:
+        return _svg_ch70_blood()
+    if "special_ch70_hemophilia_bleeding_disorders" in ch_id:
+        return _svg_ch70_factor()
+    if "special_ch70_hiv_aids" in ch_id:
+        return _svg_ch70_hiv()
     if "hosp_ch69_principles_pediatric_pharmacology" in ch_id:
         return _svg_ch69_infant()
     if "hosp_ch69_drug_dosage_formulas" in ch_id:
@@ -7029,6 +7251,58 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "special_ch70_definition_classification": {
+        "title": "The Stairs and the Wheelchair",
+        "analogy": "A person who cannot walk has a disability. The building with only stairs turns it into a handicap. Put in a ramp and the disability is the same, but the handicap is gone."
+    },
+    "special_ch70_barriers_accessibility_prevention": {
+        "title": "A Chain of Doors",
+        "analogy": "Reaching the dental chair is like passing through a row of doors: the car park, the ramp, the entrance, the cost, the talking, the staff. One locked door stops the child, however good the dentist is."
+    },
+    "special_ch70_mental_retardation_down_learning": {
+        "title": "One Step of the Recipe at a Time",
+        "analogy": "Read a whole recipe aloud and a beginner is lost. Say 'break the egg', wait, praise, then say the next step, and the cake gets made. The same holds in the dental chair."
+    },
+    "special_ch70_cerebral_palsy": {
+        "title": "Faulty Wiring at the Control Desk",
+        "analogy": "The muscles are sound lamps; the fault is in the control desk. A fault in one panel jams the lights on (spastic), another makes them flicker (athetoid), a third makes them badly timed (ataxic). The fault does not spread."
+    },
+    "special_ch70_epilepsy": {
+        "title": "A Short Circuit",
+        "analogy": "The brain is a house with quiet, orderly wiring. A seizure is a sudden short circuit: in one room (partial) or in the whole house (generalized). You keep people safe, and then the lights come back."
+    },
+    "special_ch70_childhood_autism": {
+        "title": "The Same Train, the Same Seat",
+        "analogy": "Think of a traveller who is calm only on the same train, in the same seat, at the same hour. Change the platform and the day falls apart. Keep the dental visit the same each time."
+    },
+    "special_ch70_visual_hearing_impairment": {
+        "title": "Radio and Silent Film",
+        "analogy": "For the blind child you are a radio: everything must be told, touched or tasted. For the deaf child you are a silent film: everything must be seen on your face and hands."
+    },
+    "special_ch70_heart_disease_prophylaxis": {
+        "title": "Rough Spot in a Pipe",
+        "analogy": "Dirt slides past a smooth pipe but settles on a rough spot. A damaged valve is the rough spot, and bacteria from bleeding gums are the dirt. The single dose of antibiotic cleans the water before it reaches the spot."
+    },
+    "special_ch70_diabetes_mellitus": {
+        "title": "The Locked Pantry",
+        "analogy": "Food fills the pantry but the key, insulin, is missing. In type I nobody makes the key; in type II the lock is stiff. The house starves although the pantry is full."
+    },
+    "special_ch70_respiratory_renal": {
+        "title": "Three Blocked Household Systems",
+        "analogy": "Cystic fibrosis is glue in the drains, asthma is a window that slams shut now and then, and renal failure is a filter that lets the waste stay in the water."
+    },
+    "special_ch70_leukemia_anemias": {
+        "title": "Weeds in the Nursery",
+        "analogy": "The marrow is a plant nursery. In leukemia weeds fill every bed, so no room is left for red cells (pallor), platelets (bleeding) or good white cells (infection)."
+    },
+    "special_ch70_hemophilia_bleeding_disorders": {
+        "title": "Bricks Without Cement",
+        "analogy": "Platelets are the bricks that close a hole quickly; clotting factors are the cement. In hemophilia the bricks are laid but the cement is missing, so the wall gives way later."
+    },
+    "special_ch70_hiv_aids": {
+        "title": "The Thief Who Copies the Key",
+        "analogy": "GP120 is a key that fits the CD4 lock of the guard's own room. The thief enters, writes its plans into the house records, and makes the guard produce more thieves until the guard dies."
+    },
     "hosp_ch69_principles_pediatric_pharmacology": {
         "title": "A New Kitchen",
         "analogy": "The drain is slow, the stove is small and the bin is emptied late. Cook a full adult meal there and the plates pile up. The infant's gut, liver and kidney are that kitchen."
@@ -8216,6 +8490,71 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "special_ch70_definition_classification": [
+        {"q": "Handicap versus disability?", "a": "Disability: departure from the norm in performance. Handicap: its social and environmental consequence (TPD p827)."},
+        {"q": "Agerholm, 1975?", "a": "Intrinsic handicap cannot be separated from the person; extrinsic can (TPD p830)."},
+        {"q": "Nowak, 1976: number of groups?", "a": "Nine (TOP p543)."}
+    ],
+    "special_ch70_barriers_accessibility_prevention": [
+        {"q": "Slope: walkway and interior ramp?", "a": "1:12 and 1:20 (TPD p829)."},
+        {"q": "Three wheelchair transfers?", "a": "Self, partially assisted, fully assisted (TPD p830)."},
+        {"q": "Brushing method advised?", "a": "Horizontal scrub (TOP p544)."}
+    ],
+    "special_ch70_mental_retardation_down_learning": [
+        {"q": "IQ formula?", "a": "Mental age / chronological age x 100 (TPD p832)."},
+        {"q": "Causes of Down's syndrome in percent?", "a": "Trisomy 21 95, translocation 3, mosaicism 2 (TOP p546)."},
+        {"q": "Caries and periodontal disease in Down's?", "a": "Low caries, severe early periodontal disease (TOP p547)."}
+    ],
+    "special_ch70_cerebral_palsy": [
+        {"q": "Lesion: spastic, athetoid, ataxic?", "a": "Cortex, basal ganglion, cerebellum (TPD p834-835)."},
+        {"q": "Occlusion: spastic and athetoid?", "a": "Class II division 2; Class II division 1 (TPD p834-835)."},
+        {"q": "Three persistent reflexes?", "a": "Asymmetric tonic neck, tonic labyrinthine, startle (TPD p835)."}
+    ],
+    "special_ch70_epilepsy": [
+        {"q": "Length of the tonic phase?", "a": "10 to 30 seconds (TOP p551)."},
+        {"q": "Sedative of choice?", "a": "Diazepam, an anticonvulsant (TOP p552)."},
+        {"q": "Drugs to avoid?", "a": "Phenothiazines and IV local anesthetics (TOP p552)."}
+    ],
+    "special_ch70_childhood_autism": [
+        {"q": "Discarded theory?", "a": "Refrigerator mother (TPD p837)."},
+        {"q": "Flags at 12, 16 and 24 months?", "a": "No babble or gesture; no single word; no 2-word phrase (TPD p838)."},
+        {"q": "Key to behavior modification?", "a": "Positive reinforcement (TPD p839)."}
+    ],
+    "special_ch70_visual_hearing_impairment": [
+        {"q": "Definition of blindness in numbers?", "a": "20/200 in the better eye, or a field of 20 degrees (TPD p839)."},
+        {"q": "Conductive or sensorineural: cochlea?", "a": "Sensorineural (TPD p841)."},
+        {"q": "Before using the handpiece on a deaf child?", "a": "Adjust the hearing aid (TPD p842)."}
+    ],
+    "special_ch70_heart_disease_prophylaxis": [
+        {"q": "Child dose of amoxicillin?", "a": "50 mg/kg, once, 30 to 60 minutes before (TPD p843)."},
+        {"q": "Which LA injection needs cover?", "a": "Intraligamentary (TPD p843)."},
+        {"q": "Space maintainer to avoid?", "a": "Distal shoe (TOP p555)."}
+    ],
+    "special_ch70_diabetes_mellitus": [
+        {"q": "Skin and pulse in hypoglycemia?", "a": "Sweaty; strong and bounding (TOP p559)."},
+        {"q": "Best appointment?", "a": "Early morning after a normal breakfast (TPD p844)."},
+        {"q": "In doubt between the comas?", "a": "Treat as hypoglycemia (TOP p559)."}
+    ],
+    "special_ch70_respiratory_renal": [
+        {"q": "Dialysis and dental visit?", "a": "1 day after dialysis (TOP p573)."},
+        {"q": "Sedation of choice in asthma?", "a": "Nitrous oxide-oxygen (TOP p560)."},
+        {"q": "Lamina dura in renal failure?", "a": "Partly or totally lost (TOP p572)."}
+    ],
+    "special_ch70_leukemia_anemias": [
+        {"q": "Platelets for routine care?", "a": "At least 50,000/mm3 (TPD p845)."},
+        {"q": "Numb chin syndrome?", "a": "Mental neuropathy in leukemia (TPD p845)."},
+        {"q": "Skull in thalassemia?", "a": "Hair-on-end (TOP p566)."}
+    ],
+    "special_ch70_hemophilia_bleeding_disorders": [
+        {"q": "Factors in A, B, C?", "a": "VIII, IX, XI (TPD p845; TOP p567)."},
+        {"q": "Factor level for a block?", "a": "At least 40 percent (TPD p846)."},
+        {"q": "Bleeding time: hemophilia and Von Willebrand's?", "a": "Normal; prolonged (TOP p567-568)."}
+    ],
+    "special_ch70_hiv_aids": [
+        {"q": "Virus protein and receptor?", "a": "GP120 and CD4 (TOP p574)."},
+        {"q": "Linear gingival erythema?", "a": "Red band 2 to 3 mm, no response to plaque removal (TOP p577)."},
+        {"q": "Autoclave for HIV?", "a": "121 C, 15 minutes (TPD p846)."}
+    ],
     "hosp_ch69_principles_pediatric_pharmacology": [
         {"q": "Drugs favored by low gut acidity?", "a": "Weakly acidic, e.g. penicillin (TPD p820)."},
         {"q": "Drugs avoided in porphyria?", "a": "Barbiturates (TPD p821)."},

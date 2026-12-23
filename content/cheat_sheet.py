@@ -2,7 +2,7 @@
 """
 Pedodontics Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (TPD Reference merged with TOP Reference).
-Current coverage: Section 13, Chapter 69 (Pharmacological Considerations in Pediatric Dentistry); Section 13, Chapter 68 (General Anesthesia in Pediatric Dentistry); Section 13, Chapter 67 (Cardiopulmonary Resuscitation); Section 13, Chapter 66 (Medical Emergencies in Dental Practice); Section 12, Chapter 64 (Pediatric Minor Oral Surgery); Section 12, Chapter 62 (Pediatric Exodontia); Section 12, Chapter 61 (Local Anesthesia); Section 12, Chapter 60 (Infection Control); Section 3, Chapter 13 (Principles, Assessment and Factors Influencing Growth); Section 3, Chapter 12 (Prenatal and Postnatal Development of Head and Face); Section 3, Chapter 11 (Theories of Growth); Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
+Current coverage: Section 14, Chapter 70 (Dental Consideration of Handicapped Child); Section 13, Chapter 69 (Pharmacological Considerations in Pediatric Dentistry); Section 13, Chapter 68 (General Anesthesia in Pediatric Dentistry); Section 13, Chapter 67 (Cardiopulmonary Resuscitation); Section 13, Chapter 66 (Medical Emergencies in Dental Practice); Section 12, Chapter 64 (Pediatric Minor Oral Surgery); Section 12, Chapter 62 (Pediatric Exodontia); Section 12, Chapter 61 (Local Anesthesia); Section 12, Chapter 60 (Infection Control); Section 3, Chapter 13 (Principles, Assessment and Factors Influencing Growth); Section 3, Chapter 12 (Prenatal and Postnatal Development of Head and Face); Section 3, Chapter 11 (Theories of Growth); Section 3, Chapter 10 (Developmental Milestones); Section 5, Chapters 18 to 23 (Child Psychology; Fear and Anxiety; Psychometric Assessment; Nonpharmacologic Behavior Management; Conscious Sedation; Handicapped Child and Adolescents); Section 6, Chapter 24 (Diet and Nutrition); Section 6, Chapter 25 (Diet Counseling); Section 6, Chapter 27 (Plaque Control in Children); Section 6, Chapter 28 (Plaque Control for the Disabled Child); Section 6, Infant Oral Health Care and Parent Counselling (TOP 6.1, 6.2; stands in for Chapter 3); Section 6, Chapters 26 (Pit and Fissure Sealants) and 29 (Fluorides); Section 8, Chapter 38 (Dental Caries); Section 8, Chapter 39 (Caries Risk Assessment); Section 8, Chapter 40 (Diagnostic Aids in Dental Caries); Section 8, Chapter 41 (Early Childhood Caries); Section 8, Chapter 42 (Rampant Caries); Section 8, Chapter 43 (Chemomechanical Caries Removal); Section 9, Chapter 44 (Pediatric Operative Dentistry); Section 9, Chapter 45 (Restorative Materials); Section 9, Chapter 46 (Minimal Intervention); Section 9, Chapter 47 (Atraumatic Restorative Treatment); Section 9, Chapter 48 (Stainless Steel Crowns); Section 9, Chapter 49 (Anterior Crowns); Section 10, Chapter 50 (Primary Root Canal Morphology); Section 10, Chapter 51 (Pulp and Periapical Diseases); Section 10, Chapter 52 (Diagnostic Pulp Testing); Section 10, Chapter 53 (Endodontic Armamentarium); Section 10, Chapter 56 (Rotary Endodontics in Primary Molars); Section 10, Chapters 54 and 55 (Pulp Therapy for Vital and Nonvital Teeth); Section 12, Chapters 63 and 65 (Traumatic Injuries to Anterior Teeth; Maxillofacial Trauma in Children).
 """
 
 CHAPTERS = [
@@ -1136,6 +1136,31 @@ CHAPTERS = [
 | **No antibiotic** | Pulpitis, localized swelling, sinus tract, viral disease | TPD p824 |
 | **Facial swelling** | Seven days | TPD p824 |
 | **Prophylaxis (TOP)** | Amoxicillin 50 mg/kg before, 25 mg/kg after 6 hours; now a single dose (extra) | TOP p537 |"""
+            },
+            {
+                "title": "59. Master Matrix: Handicapped and Medically Compromised Child (Chapter 70)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Handicap** | Social and environmental consequence of impairment and disability | TPD p827 |
+| **Classifications** | Frank and Winter 1974 (8), Agerholm 1975 (intrinsic, extrinsic), Nowak 1976 (9) | TPD p830; TOP p542-543 |
+| **Access** | Walkway 1:12, interior ramp 1:20, door 32 inches, operatory 8 x 10 feet | TPD p829 |
+| **Mental retardation** | IQ below 70; mild 55-70 (TPD) or 52-68 (TOP) | TPD p831, p834; TOP p545 |
+| **Down's syndrome** | Trisomy 21 in 95%; heart lesion in up to 50%; low caries, severe periodontal disease | TOP p546-547 |
+| **Cerebral palsy** | Cortex spastic, basal ganglion athetoid, cerebellum ataxic | TPD p834-835; TOP p549 |
+| **Occlusion in cerebral palsy** | Spastic Class II division 2; athetoid Class II division 1 | TPD p834-835; TOP p550 |
+| **Seizure in the chair** | Supine, airway, suction, slow IV diazepam up to 10 mg, oxygen | TOP p552 |
+| **Autism** | Consistency, short phrases, positive reinforcement; no specific oral lesion | TPD p838-839 |
+| **Blindness** | 20/200 in the better eye, or a field of 20 degrees | TPD p839; TOP p553 |
+| **Hearing levels** | Above 25, 40, 55, 70 and 90 dB | TPD p842 |
+| **Prophylaxis, child** | Amoxicillin 50, clindamycin 20, azithromycin 15 mg/kg, 30 to 60 minutes before | TPD p843 |
+| **Heart disease, primary tooth** | Extract, not pulp therapy; space maintainer, never a distal shoe | TOP p555 |
+| **Diabetes** | Morning visit after breakfast; in doubt treat as hypoglycemia | TPD p844; TOP p558-559 |
+| **Asthma** | Upright, inhaler, no aspirin or NSAID, nitrous oxide preferred | TOP p560 |
+| **Renal failure** | 1 day after dialysis; bleeding time; lost lamina dura, brown tumor | TOP p572-573 |
+| **Platelets** | 100,000 most work; 50,000 routine; below 20,000 transfuse first | TPD p845 |
+| **Hemophilia** | A VIII, B IX, C XI; block 40%, extraction 30 to 40% | TPD p845-846; TOP p567 |
+| **Aminocaproic acid** | 100-200 mg/kg, then 50-100 mg/kg every 6 hours for 5 to 7 days | TPD p846 |
+| **HIV** | GP120 binds CD4; red gingival band does not respond to scaling; autoclave 121 C, 15 minutes | TPD p846; TOP p574-578 |"""
             }
         ]
     }
