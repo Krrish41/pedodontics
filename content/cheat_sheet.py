@@ -1146,19 +1146,24 @@ CHAPTERS = [
                 "title": "52. Master Matrix: Local Anesthesia (Chapter 61)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Definition** | Loss of sensation in a circumscribed area; no loss of consciousness | TPD p709; TOP p468 |
-| **Solution** | Agent, vasoconstrictor, metabisulfite 0.05-0.1%, preservative, thymol, Ringer's | TPD p710 |
-| **Theory** | Specific receptor, Strichartz 1987 | TPD p711; TOP p470 |
-| **Lidocaine** | 4.4 plain, 7 with vasoconstrictor (TPD); 4 mg/kg both (TOP) | TPD p713; TOP p477 |
-| **Articaine** | Child 5, adult 7 mg/kg; no sulfur allergy | TPD p716 |
-| **Prilocaine** | 6 mg/kg; methemoglobinemia; methylene blue 1-2 mg/kg | TPD p715; TOP p477 |
-| **Bupivacaine** | 1.3 (TPD), 1.2 mg/kg (TOP); avoid in young children | TPD p714; TOP p477 |
+| **Definition** | Loss of sensation in a circumscribed area; no loss of consciousness | TPD4 p770; TOP p468 |
+| **Solution** | Agent, vasoconstrictor, metabisulfite 0.05-0.1%, preservative, thymol, Ringer's | TPD4 p771 |
+| **Theory** | Specific receptor, Strichartz 1987 | TPD4 p772; TOP p470 |
+| **Lidocaine** | 4.4 plain, 7 with vasoconstrictor (TPD4); 4 mg/kg both (TOP) | TPD4 p774; TOP p477 |
+| **Articaine** | Child 5, adult 7 mg/kg; no sulfur allergy | TPD4 p777 |
+| **Prilocaine** | 6 mg/kg; methemoglobinemia; methylene blue 1-2 mg/kg | TPD4 p776; TOP p477 |
+| **Bupivacaine** | 1.3 (TPD4), 1.2 mg/kg (TOP); avoid in young children | TPD4 p775; TOP p477 |
 | **Needles** | Infiltration 1 inch, block 1 5/8 inch, both 25 gauge | TOP p471 |
-| **Mandibular foramen** | Below at 3, level at 6, above at 12 years | TOP p472 |
-| **PSA block** | Misses the mesiobuccal root of the first molar | TPD p719 |
-| **Nasopalatine** | 0.25 mL labially, then 0.25-0.5 mL | TPD p720 |
-| **Wand** | 1997; 0.5 and 1.8 mL/min | TPD p724 |
-| **EMLA** | 1:1 lidocaine and prilocaine; 1 hour; not under 6 months | TPD p724-725 |
+| **Mandibular foramen** | Below at 3, level at 6, above at 12 years (TOP); inject below 0-6, at 6-12, above from 12 (TPD4) | TOP p472; TPD4 p784 |
+| **PSA block** | Misses the mesiobuccal root of the first molar | TPD4 p780 |
+| **Nasopalatine** | 0.25 mL labially, then 0.25-0.5 mL | TPD4 p781 |
+| **Wand** | 1997; 0.5 and 1.8 mL/min | TPD4 p785 |
+| **EMLA** | 1:1 lidocaine and prilocaine; 1 hour; not under 6 months | TPD4 p785-786 |
+| **Pain gate devices** | VibraJect 1995, DentalVibe, Accupal, Buzzy (cold + vibration, 18 g ice) | TPD4 p786-788 |
+| **Jet injectors** | Syrijet 0-0.2 mL, Med-Jet H III 2011, Injex | TPD4 p786-787 |
+| **Intraosseous** | Stabident two steps, 88%; IntraFlow one step, 13 of 15 | TPD4 p787-789 |
+| **AMSA and P-ASA** | AMSA: incisor to premolars, one side; P-ASA: canine to canine | TPD4 p787 |
+| **STA** | 2006; dynamic pressure-sensing | TPD4 p788 |
 | **Toxicity** | Numb tongue, twitching, convulsions, coma, collapse | TOP p477 |"""
             },
             {

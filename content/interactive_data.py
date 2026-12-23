@@ -2244,7 +2244,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "surg_ch61_agents": {
-        "title": "Local Anesthetic Explorer (TPD p712-717)",
+        "title": "Local Anesthetic Explorer (TPD4 p773-778)",
         "types": [
             {"name": "Lidocaine", "badge": "4.4 or 7 mg/kg", "hemodynamics": "2-3 Minutes", "summary": "TOP limit is 4 mg/kg. Allergy virtually nonexistent."},
             {"name": "Mepivacaine 3%", "badge": "4.4 mg/kg", "hemodynamics": "1.5-2 Minutes", "summary": "Most used in pediatric patients; no methylparaben."},
@@ -2255,7 +2255,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "surg_ch61_theories": {
-        "title": "Theory Explorer (TPD p710-711)",
+        "title": "Theory Explorer (TPD4 p772)",
         "types": [
             {"name": "Acetylcholine", "badge": "Dettbarn 1967", "hemodynamics": "Discarded", "summary": "No role along the nerve."},
             {"name": "Calcium Displacement", "badge": "Goldman 1966", "hemodynamics": "Discarded", "summary": "Calcium level does not change potency."},
@@ -2264,8 +2264,19 @@ CLASSIFICATION_PRESETS = {
             {"name": "Specific Receptor", "badge": "Strichartz 1987", "hemodynamics": "Accepted", "summary": "Drug binds inside the sodium channel."}
         ]
     },
+    "surg_ch61_newer_devices": {
+        "title": "Gentler Injection Explorer (TPD4 p786-788)",
+        "types": [
+            {"name": "VibraJect", "badge": "1995", "hemodynamics": "Clip-on Motor", "summary": "Studies divided: two found no benefit, one recommends it."},
+            {"name": "DentalVibe", "badge": "Cordless", "hemodynamics": "Micro-oscillations", "summary": "Closes the pain gate, lights and retracts."},
+            {"name": "Buzzy", "badge": "Plastic Bee", "hemodynamics": "Cold and Vibration", "summary": "8 x 5 x 2.5 cm with an 18 g ice pack."},
+            {"name": "Jet Injector", "badge": "No Needle", "hemodynamics": "Very Small Orifice", "summary": "Syrijet, Med-Jet H III and Injex."},
+            {"name": "Intraosseous", "badge": "Cancellous Bone", "hemodynamics": "Stabident, IntraFlow", "summary": "Perforate attached gingiva distal to the tooth."},
+            {"name": "Single Tooth Anesthesia", "badge": "2006", "hemodynamics": "Dynamic Pressure-Sensing", "summary": "Regulated pressure for PDL, AMSA and P-ASA injections."}
+        ]
+    },
     "surg_ch61_blocks": {
-        "title": "Nerve Block Explorer (TPD p718-723)",
+        "title": "Nerve Block Explorer (TPD4 p779-784)",
         "types": [
             {"name": "Infraorbital", "badge": "Five Anterior Teeth", "hemodynamics": "0.5 cm Below the Notch", "summary": "Also the mesiobuccal root of the first molar."},
             {"name": "Posterior Superior Alveolar", "badge": "Molars", "hemodynamics": "1/2 to 3/4 Inch", "summary": "Up, in and back."},
@@ -5799,7 +5810,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Blue After the Injection",
         "clue": "A child becomes cyanotic after a large dose of prilocaine.",
         "diagnosis": "Methemoglobinemia from orthotoluidine.",
-        "viva_pearl": "Methylene blue 1 to 2 mg/kg IV over 5 minutes (TPD p715)."
+        "viva_pearl": "Methylene blue 1 to 2 mg/kg IV over 5 minutes (TPD4 p776)."
     },
     {
         "id": "spot_ch61_face",
@@ -5807,6 +5818,13 @@ SPOTTER_HOTSPOTS = [
         "clue": "Minutes after an inferior alveolar block the child cannot close one eye.",
         "diagnosis": "Temporary facial paralysis; solution in the parotid.",
         "viva_pearl": "Reassure and protect the eye until it wears off (TOP p476)."
+    },
+    {
+        "id": "spot_ch61_bee",
+        "title": "The Bee on the Tray",
+        "clue": "A small plastic bee with a motor and frozen wings lies beside the syringe.",
+        "diagnosis": "Buzzy: cold and vibration for pain control in children.",
+        "viva_pearl": "8 x 5 x 2.5 cm, 18 g ice pack; it also distracts the child (TPD4 p788)."
     },
     {
         "id": "spot_ch61_low",
@@ -8066,10 +8084,10 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch61_books_dose",
-        "title": "Lidocaine Limit: TPD versus TOP",
+        "title": "Lidocaine Limit: TPD4 versus TOP",
         "table": [
-            ["Plain", "TPD: 4.4 mg/kg (p713)", "TOP: 4 mg/kg (p477)"],
-            ["With vasoconstrictor", "TPD: 7 mg/kg (p713)", "TOP: 4 mg/kg (p477)"]
+            ["Plain", "TPD4: 4.4 mg/kg (p774)", "TOP: 4 mg/kg (p477)"],
+            ["With vasoconstrictor", "TPD4: 7 mg/kg (p774)", "TOP: 4 mg/kg (p477)"]
         ]
     },
     {
@@ -8085,7 +8103,24 @@ COMPARISON_PAIRS = [
         "title": "Inferior Alveolar Block: Child versus Adult",
         "table": [
             ["Foramen", "Child under 5: 0.5 cm below the plane (TOP p474)", "Adult: above the plane"],
-            ["Needle", "Child: lower, posterior (TPD p722)", "Adult: 6-10 mm above (TPD p722)"]
+            ["Needle", "Child: lower, posterior (TPD4 p784)", "Adult: 6-10 mm above (TPD4 p783)"]
+        ]
+    },
+    {
+        "id": "comp_ch61_age_level",
+        "title": "Mandibular Injection Level: TPD4 versus TOP",
+        "table": [
+            ["Below the plane", "TPD4: 0 to 6 years (p784)", "TOP: under 5 years (p474)"],
+            ["At the plane", "TPD4: 6 to 12 years (p784)", "TOP: about 6 years (p474)"],
+            ["Above the plane", "TPD4: 12 years and above (p784)", "TOP: over 6 years (p474)"]
+        ]
+    },
+    {
+        "id": "comp_ch61_intraosseous",
+        "title": "Stabident versus IntraFlow (TPD4 p787-789)",
+        "table": [
+            ["Steps", "Stabident: perforate, then inject", "IntraFlow: one continuous step"],
+            ["Study", "Stabident: 88 percent, Nusstein 1998", "IntraFlow: 13 of 15, Remmers 2008"]
         ]
     },
     {

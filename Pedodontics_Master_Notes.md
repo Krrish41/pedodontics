@@ -315,138 +315,139 @@
 310. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
 311. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
 312. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
-313. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
-314. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
-315. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
-316. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
-317. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
-318. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-319. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-320. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-321. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-322. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-323. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-324. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-325. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
-326. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
-327. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
-328. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
-329. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
-330. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
-331. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-332. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-333. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-334. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-335. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
-336. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
-337. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
-338. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
-339. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
-340. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
-341. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
-342. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
-343. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
-344. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
-345. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
-346. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
-347. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
-348. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
-349. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
-350. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
-351. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
-352. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
-353. [Dental Care under General Anesthesia: Indications, ASA Status, Outpatient or Inpatient, Decision Making](#hosp_ch85_ga_decision) - *Hospital Dentistry and Drugs*
-354. [Full Mouth Rehabilitation under General Anesthesia: Step by Step and Operative Protocol](#hosp_ch85_ga_step_by_step) - *Hospital Dentistry and Drugs*
-355. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
-356. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
-357. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
-358. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
-359. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
-360. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
-361. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
-362. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
-363. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
-364. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
-365. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
-366. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
-367. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
-368. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
-369. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
-370. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
-371. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
-372. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
-373. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
-374. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
-375. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
-376. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
-377. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
-378. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
-379. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
-380. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
-381. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
-382. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
-383. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
-384. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
-385. [Presurgical Nasoalveolar Molding (PNAM): Deformity, History, Rationale, Objectives and Advantages](#special_ch86_pnam_rationale) - *Special Child*
-386. [PNAM Procedure: Preparation, Impression, Molding Plate, Taping and Activation](#special_ch86_pnam_plate_taping) - *Special Child*
-387. [PNAM Procedure: Nasal Stent, Bilateral Case, Follow-up, Complications and Modifications](#special_ch86_pnam_stent_followup) - *Special Child*
-388. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
-389. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
-390. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
-391. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
-392. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
-393. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
-394. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
-395. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
-396. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
-397. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
-398. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
-399. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
-400. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
-401. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
-402. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
-403. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
-404. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
-405. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
-406. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
-407. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
-408. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
-409. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
-410. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
-411. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
-412. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
-413. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
-414. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
-415. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
-416. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
-417. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
-418. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
-419. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
-420. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
-421. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
-422. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
-423. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
-424. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
-425. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
-426. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
-427. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
-428. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
-429. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
-430. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
-431. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
-432. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
-433. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
-434. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
-435. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
-436. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
-437. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
-438. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
-439. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
-440. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
-441. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
-442. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
-443. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
-444. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+313. [Newer Injection Devices and Nonconventional Techniques for Pain Control](#surg_ch61_newer_devices) - *Oral Surgery and Trauma*
+314. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
+315. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
+316. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
+317. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
+318. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
+319. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+320. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+321. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+322. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+323. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+324. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+325. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+326. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
+327. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
+328. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
+329. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
+330. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
+331. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
+332. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+333. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+334. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+335. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+336. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
+337. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
+338. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
+339. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
+340. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
+341. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
+342. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
+343. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
+344. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
+345. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
+346. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
+347. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
+348. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
+349. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
+350. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
+351. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
+352. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
+353. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
+354. [Dental Care under General Anesthesia: Indications, ASA Status, Outpatient or Inpatient, Decision Making](#hosp_ch85_ga_decision) - *Hospital Dentistry and Drugs*
+355. [Full Mouth Rehabilitation under General Anesthesia: Step by Step and Operative Protocol](#hosp_ch85_ga_step_by_step) - *Hospital Dentistry and Drugs*
+356. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
+357. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
+358. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
+359. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
+360. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
+361. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
+362. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
+363. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
+364. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
+365. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
+366. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
+367. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
+368. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
+369. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
+370. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
+371. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
+372. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
+373. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
+374. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
+375. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
+376. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
+377. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
+378. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
+379. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
+380. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
+381. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
+382. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
+383. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
+384. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
+385. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
+386. [Presurgical Nasoalveolar Molding (PNAM): Deformity, History, Rationale, Objectives and Advantages](#special_ch86_pnam_rationale) - *Special Child*
+387. [PNAM Procedure: Preparation, Impression, Molding Plate, Taping and Activation](#special_ch86_pnam_plate_taping) - *Special Child*
+388. [PNAM Procedure: Nasal Stent, Bilateral Case, Follow-up, Complications and Modifications](#special_ch86_pnam_stent_followup) - *Special Child*
+389. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
+390. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
+391. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
+392. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
+393. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
+394. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
+395. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
+396. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
+397. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
+398. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
+399. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
+400. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
+401. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
+402. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
+403. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
+404. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
+405. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
+406. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
+407. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
+408. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
+409. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
+410. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
+411. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
+412. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
+413. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
+414. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
+415. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
+416. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
+417. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
+418. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
+419. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
+420. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
+421. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
+422. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
+423. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
+424. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
+425. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
+426. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
+427. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
+428. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
+429. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
+430. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
+431. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
+432. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
+433. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
+434. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
+435. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
+436. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
+437. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
+438. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
+439. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
+440. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
+441. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
+442. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
+443. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
+444. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
+445. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -55534,12 +55535,12 @@ Draw **four containers** in yellow, red, blue or white and black. Write two or t
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
 
 ### High-Yield Key Points
-- Local anesthesia is loss of sensation in a circumscribed area without loss of consciousness (TPD Reference, p709; TOP Reference, p468).
-- Structure: lipophilic aromatic part, intermediate chain (ester or amide) and hydrophilic amine (TPD Reference, p709).
-- Three chemical groups: esters, amides and quinoline (centbucridine) (TPD Reference, p710; TOP Reference, p468-469).
-- Solution: agent, vasoconstrictor, sodium metabisulfite, preservative, thymol, modified Ringer's solution (TPD Reference, p710).
-- Sodium metabisulfite is added at 0.05 to 0.1 percent to protect the vasoconstrictor from oxidation (TPD Reference, p710).
-- The specific receptor theory (Strichartz, 1987) is the most accepted: the drug binds a receptor on the sodium channel (TPD Reference, p711; TOP Reference, p470).
+- Local anesthesia is loss of sensation in a circumscribed area without loss of consciousness (TPD4 Reference, p770; TOP Reference, p468).
+- Structure: lipophilic aromatic part, intermediate chain (ester or amide) and hydrophilic amine (TPD4 Reference, p770).
+- Three chemical groups: esters, amides and quinoline (centbucridine) (TPD4 Reference, p771; TOP Reference, p468-469).
+- Solution: agent, vasoconstrictor, sodium metabisulfite, preservative, thymol, modified Ringer's solution (TPD4 Reference, p771).
+- Sodium metabisulfite is added at 0.05 to 0.1 percent to protect the vasoconstrictor from oxidation (TPD4 Reference, p771).
+- The specific receptor theory (Strichartz, 1987) is the most accepted: the drug binds a receptor on the sodium channel (TPD4 Reference, p772; TOP Reference, p470).
 - Esters are hydrolyzed in plasma by pseudocholinesterase; amides are metabolized mainly in the liver (TOP Reference, p470-471).
 
 > [!TIP]
@@ -55554,18 +55555,18 @@ Draw **four containers** in yellow, red, blue or white and black. Write two or t
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define and classify local anesthetics (questionnaire item 1, *TPD Reference, p726*). Add composition and mechanism of action.
+* **Long Essay (15 Marks):** Define and classify local anesthetics (questionnaire item 1, *TPD4 Reference, p789*). Add composition and mechanism of action.
 * **Short Notes (5 Marks each):** (a) What are the ideal requirements of LA solution? (item 2); (b) What is the mechanism of action of local anesthesia? (item 3); (c) What is the role of vasoconstrictor when given with a local anesthetic agent? (*TOP p477*); (d) What are the constituents and their concentrations in a local anesthetic solution? (*TOP p477*).
 * **Brief Answers (2 Marks each):** (1) Role of sodium metabisulfite; (2) Fungicide used; (3) Which theory explains benzocaine? (4) Enzyme that breaks down esters; (5) Name a quinoline anesthetic.
 
 ### Formal Verbatim Definitions
-> **Local anesthesia (TPD):** "It is defined as a loss of sensation in a circumscribed area of the body caused by a depression of excitation in nerve endings or an inhibition of the conduction process in peripheral nerves." *(TPD Reference, p709)*
+> **Local anesthesia (TPD4):** "Local anesthesia is defined as a loss of sensation in a circumscribed area of the body caused by a depression of excitation in nerve endings or an inhibition of the conduction process in peripheral nerves." *(TPD4 Reference, p770)*
 
 TOP gives the same definition and credits it to **Malamed (1980)** *(TOP Reference, p468)*.
 
-> **Local anesthetics (TPD):** "Local anesthetics are drugs which upon topical application or local injection cause reversible loss of sensory perception especially of pain, in a restricted area of the body." *(TPD Reference, p709)*
+> **Local anesthetics (TPD4):** "Local anesthetics (LAs) are drugs which upon topical application or local injection cause reversible loss of sensory perception especially of pain, in a restricted area of the body." *(TPD4 Reference, p770)*
 
-* On a **mixed nerve** motor impulses are interrupted too, giving muscular paralysis and loss of autonomic control *(TPD p709)*.
+* On a **mixed nerve** motor impulses are interrupted too, giving muscular paralysis and loss of autonomic control *(TPD4 p770)*.
 * Difference from general anesthesia: loss of sensation **without loss of consciousness** *(TOP p468)*.
 
 > **Biotransformation (TOP):** "Biotransformation essentially means the alteration of a drug within a living organism." *(TOP Reference, p470)*
@@ -55573,13 +55574,13 @@ TOP gives the same definition and credits it to **Malamed (1980)** *(TOP Referen
 
 #### 2. Classification of Local Anesthetics
 
-### I. By Chemical Structure *(TPD Reference, p710)*
+### I. By Chemical Structure *(TPD4 Reference, p771)*
 | Group | Agents |
 | :--- | :--- |
 | **Esters of benzoic acid** | Cocaine, butacaine, ethyl aminobenzoate (benzocaine), piperocaine, isobucaine, meprylcaine |
 | **Esters of PABA** | Chloroprocaine, procaine, propoxycaine, butethamine, tetracaine |
 | **Esters of meta-aminobenzoic acid** | Metabutethamine, primacaine |
-| **Amides** | Lidocaine, bupivacaine, mepivacaine, dibucaine, etidocaine, articaine, prilocaine, ropivacaine, parethoxycaine, pyrrocaine |
+| **Amides** | Lidocaine, bupivacaine, mepivacaine, dibucaine, etidocaine (printed "etiodocaine"), articaine, prilocaine, ropivacaine, parethoxycaine, pyrrocaine |
 | **Quinoline** | Centbucridine |
 
 ### TOP Reference *(TOP Reference, p468-469)*
@@ -55588,32 +55589,32 @@ TOP gives the same definition and credits it to **Malamed (1980)** *(TOP Referen
 * **Amides:** articaine, bupivacaine, dibucaine, etidocaine, lidocaine, mepivacaine, prilocaine. The newest and most popular group.
 * **Quinolone (as printed):** centbucridine.
 
-[NOTE] **Tetracaine** is a PABA ester in TPD and a benzoic acid ester in TOP. Keep both.
+[NOTE] **Tetracaine** is a PABA ester in TPD4 and a benzoic acid ester in TOP. Keep both.
 
-### II. By Potency and Duration (Injectable) *(TPD Reference, p710)*
+### II. By Potency and Duration (Injectable) *(TPD4 Reference, p771)*
 | Class | Agents |
 | :--- | :--- |
 | Low potency, short duration | Procaine, chloroprocaine |
 | Intermediate potency and duration | Lidocaine, prilocaine |
 | High potency, long duration | Tetracaine, bupivacaine, ropivacaine, dibucaine |
 
-### III. Surface Anesthetics *(TPD Reference, p710)*
+### III. Surface Anesthetics *(TPD4 Reference, p771)*
 | Class | Agents |
 | :--- | :--- |
 | Soluble | Cocaine, lidocaine, tetracaine |
-| Insoluble | Benzocaine, butyl amino benzoate (butamben), oxethazine |
+| Insoluble | Benzocaine, butyl aminobenzoate (butamben), oxethazaine |
 
 
 #### 3. Structure and Ideal Requirements
 
-### Structure (Fig. 61.1) *(TPD Reference, p709-710; TOP Reference, p468-469)*
+### Structure (Fig. 61.1) *(TPD4 Reference, p770-771; TOP Reference, p468-469)*
 | Part | What it is | Why it matters |
 | :--- | :--- | :--- |
 | **Aromatic ring** | Lipophilic | Carries the drug into the lipid of the nerve membrane |
 | **Intermediate chain** | Hydrocarbon with an ester (COO) or amide (NHCO) link | Decides the group and how the drug is broken down |
 | **Amine** | Hydrophilic, secondary or tertiary | Forms water soluble salts with acids, so it can be injected |
 
-### Ideal Requirements *(TPD Reference, p709)*
+### Ideal Requirements *(TPD4 Reference, p770)*
 1. Potency sufficient to give complete anesthesia.
 2. Relatively free from allergic reactions.
 3. Stable in solution; readily undergoes biotransformation.
@@ -55626,18 +55627,18 @@ TOP gives the same definition and credits it to **Malamed (1980)** *(TOP Referen
 
 #### 4. Composition of the Solution
 
-*(TPD Reference, p710; TOP Reference, p469-470)*
+*(TPD4 Reference, p771; TOP Reference, p469-470)*
 
 | Constituent | Example | Purpose |
 | :--- | :--- | :--- |
 | **Local anesthetic agent** | Lignocaine | Blocks conduction |
-| **Vasoconstrictor** | Adrenaline (TPD Points to Remember) | See below |
-| **Reducing agent** | Sodium metabisulfite, **0.05 to 0.1 percent** (TPD) | Competes for oxygen; is oxidized before the vasoconstrictor, especially in sunlight |
-| **Preservative** | Caprylhydrocuprienotoxin (in Xylotox, TOP); methylparaben | Stability. Methylparaben can cause allergy in sensitized subjects (TOP) |
+| **Vasoconstrictor** | Adrenaline (TPD4 Points to Remember) | See below |
+| **Reducing agent** | Sodium metabisulfite, **0.05 to 0.1 percent** (TPD4) | Competes for oxygen; is oxidized before the vasoconstrictor, especially in sunlight |
+| **Preservative** | Caprylhydrocuprienotoxin (printed "caprylhydrocupreino toxin" on p789; in Xylotox, TOP); methylparaben | Stability. Methylparaben can cause allergy in sensitized subjects (TOP) |
 | **Fungicide** | Thymol | Prevents fungal growth |
 | **Vehicle** | Modified Ringer's solution | Isotonic; less discomfort |
 
-### Why Add a Vasoconstrictor? *(TPD Reference, p710; TOP Reference, p469)*
+### Why Add a Vasoconstrictor? *(TPD4 Reference, p771; TOP Reference, p469)*
 All local anesthetics **except cocaine** dilate vessels. The vasoconstrictor:
 
 1. Decreases blood flow to the site.
@@ -55653,26 +55654,26 @@ All local anesthetics **except cocaine** dilate vessels. The vasoconstrictor:
 | Benzol derivative | Levonordefrin |
 | Phenol derivative | Phenylephrine |
 
-* TOP names **phenylephrine** as the most commonly used: **1:2500**, limited to **4 mg** at a time; **one-fourth** of that in cardiac patients. TPD names **adrenaline** *(TPD p725)*.
+* TOP names **phenylephrine** as the most commonly used: **1:2500**, limited to **4 mg** at a time; **one-fourth** of that in cardiac patients. TPD4 names **adrenaline** *(TPD4 p789)*.
 * Contraindicated in **thyrotoxicosis** *(TOP p470)*.
 
 
 #### 5. Mechanism of Action and Theories
 
-### How the Block Is Produced *(TPD Reference, p709)*
+### How the Block Is Produced *(TPD4 Reference, p770)*
 1. Altering the basic **resting potential** of the nerve membrane.
 2. Altering the **threshold potential** (firing level).
 3. Decreasing the rate of **depolarization**.
 4. Prolonging the rate of **repolarization**.
 
-### Theories *(TPD Reference, p710-711; TOP Reference, p470)*
+### Theories *(TPD4 Reference, p772; TOP Reference, p470)*
 | Theory | Idea | Status |
 | :--- | :--- | :--- |
 | **Acetylcholine** (Dettbarn, 1967) | Acetylcholine takes part in nerve conduction as well as at synapses | Discarded: no evidence that it conducts along the nerve (TOP) |
 | **Calcium displacement** (Goldman, 1966) | Displacement of calcium from a site that controls sodium permeability | Discarded: changing calcium does not alter potency |
 | **Surface charge or repulsion** (Wei, 1969) | Cationic RNH+ molecules make the membrane surface more positive and raise the threshold | Weak: resting potential is unaltered; drugs act within channels; cannot explain uncharged benzocaine |
 | **Membrane expansion** (Lee, 1976) | Lipid soluble molecules expand critical regions and prevent sodium entry | Explains **benzocaine**; no direct evidence that expansion alone blocks conduction |
-| **Specific receptor** (Strichartz, 1987) | Drug binds receptors on the sodium channel, outer or inner surface; sodium permeability falls or stops | **Most accepted** (TOP); at least four sites in the channel (TPD) |
+| **Specific receptor** (Strichartz, 1987) | Drug binds receptors on the sodium channel, outer or inner surface; sodium permeability falls or stops | **Most accepted** (TOP); at least four sites in the channel (TPD4) |
 
 ### Biotransformation *(TOP Reference, p470-471)*
 | | Esters | Amides |
@@ -55680,15 +55681,15 @@ All local anesthetics **except cocaine** dilate vessels. The vasoconstrictor:
 | Site | Plasma | **Liver** |
 | Agent | **Pseudocholinesterase** | Depends on liver function and perfusion |
 | Toxicity | Fastest hydrolyzed is least toxic | Lidocaine, mepivacaine, articaine, etidocaine, bupivacaine similar; **prilocaine faster** |
-| Allergy | Due to **para-aminobenzoic acid**, the main metabolite | Virtually nonexistent (TPD p713) |
+| Allergy | Due to **para-aminobenzoic acid**, the main metabolite | Virtually nonexistent (TPD4 p774) |
 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Cocaine** is the only vasoconstrictor local anesthetic *(TPD p717; TOP p469)*.
-* **0.05 to 0.1 percent** sodium metabisulfite *(TPD p710)*.
-* **Thymol** is the fungicide *(TPD p710)*.
-* **Catch question:** which theory explains benzocaine? Membrane expansion, because benzocaine has no charged form *(TPD p711)*.
+* **Cocaine** is the only vasoconstrictor local anesthetic *(TPD4 p778; TOP p469)*.
+* **0.05 to 0.1 percent** sodium metabisulfite *(TPD4 p771)*.
+* **Thymol** is the fungicide *(TPD4 p771)*.
+* **Catch question:** which theory explains benzocaine? Membrane expansion, because benzocaine has no charged form *(TPD4 p772)*.
 * **Catch question:** where are amides broken down? In the liver; esters in plasma *(TOP p471)*.
 * **Catch question:** allergy to an ester is really allergy to what? PABA *(TOP p471)*.
 
@@ -55707,7 +55708,7 @@ Draw the **three-part molecule** (aromatic ring, ester or amide chain, amine) an
 | Link | COO | NHCO |
 | Examples | Procaine, benzocaine, cocaine | Lidocaine, prilocaine, mepivacaine |
 | Metabolism (TOP p470-471) | Plasma pseudocholinesterase | Liver |
-| Allergy | To PABA | Virtually nonexistent (TPD p713) |
+| Allergy | To PABA | Virtually nonexistent (TPD4 p774) |
 
 
 > [!IMPORTANT]
@@ -55715,21 +55716,21 @@ Draw the **three-part molecule** (aromatic ring, ester or amide chain, amine) an
 
 
 ### High-Yield Viva Voce Pearls
-- Define local anesthesia. (Answer: Loss of sensation in a circumscribed area of the body caused by depression of excitation in nerve endings or inhibition of the conduction process in peripheral nerves [TPD p709].)
+- Define local anesthesia. (Answer: Loss of sensation in a circumscribed area of the body caused by depression of excitation in nerve endings or inhibition of the conduction process in peripheral nerves [TPD4 p770].)
 - Whose definition is it? (Answer: Malamed, 1980 [TOP p468].)
 - How does it differ from general anesthesia? (Answer: No loss of consciousness [TOP p468].)
-- Three parts of the molecule? (Answer: Lipophilic aromatic part, intermediate chain, hydrophilic amine [TPD p709].)
-- Name a quinoline local anesthetic. (Answer: Centbucridine [TPD p710].)
-- Name four constituents besides the drug. (Answer: Vasoconstrictor, sodium metabisulfite, preservative, thymol, in modified Ringer's solution [TPD p710].)
-- Why is sodium metabisulfite added? (Answer: It is oxidized before the vasoconstrictor and protects it [TPD p710; TOP p470].)
-- Give three functions of the vasoconstrictor. (Answer: Longer duration, less toxicity, less bleeding [TPD p710].)
+- Three parts of the molecule? (Answer: Lipophilic aromatic part, intermediate chain, hydrophilic amine [TPD4 p770].)
+- Name a quinoline local anesthetic. (Answer: Centbucridine [TPD4 p771].)
+- Name four constituents besides the drug. (Answer: Vasoconstrictor, sodium metabisulfite, preservative, thymol, in modified Ringer's solution [TPD4 p771].)
+- Why is sodium metabisulfite added? (Answer: It is oxidized before the vasoconstrictor and protects it [TPD4 p771; TOP p470].)
+- Give three functions of the vasoconstrictor. (Answer: Longer duration, less toxicity, less bleeding [TPD4 p771].)
 - In which disease are vasoconstrictors contraindicated? (Answer: Thyrotoxicosis [TOP p470].)
 - Which theory is most accepted? (Answer: Specific receptor theory, Strichartz 1987 [TOP p470].)
-- Who gave the membrane expansion theory? (Answer: Lee, 1976 [TPD p711].)
-- Why was the calcium theory rejected? (Answer: Varying calcium did not alter potency [TPD p711; TOP p470].)
+- Who gave the membrane expansion theory? (Answer: Lee, 1976 [TPD4 p772].)
+- Why was the calcium theory rejected? (Answer: Varying calcium did not alter potency [TPD4 p772; TOP p470].)
 - Which enzyme hydrolyzes esters? (Answer: Pseudocholinesterase in plasma [TOP p470].)
 - Which amide is metabolized fastest? (Answer: Prilocaine [TOP p471].)
-- How is tetracaine classified? (Answer: PABA ester in TPD [p710]; benzoic acid ester in TOP [p468].)
+- How is tetracaine classified? (Answer: PABA ester in TPD4 [p771]; benzoic acid ester in TOP [p468].)
 
 
 ---
@@ -55739,13 +55740,13 @@ Draw the **three-part molecule** (aromatic ring, ester or amide chain, amine) an
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
 
 ### High-Yield Key Points
-- Lidocaine maximum: 4.4 mg/kg plain (300 mg) and 7 mg/kg with vasoconstrictor (500 mg) in TPD (p713); 4 mg/kg for both in TOP (p477).
-- Articaine: 5 mg/kg in a child, 7 mg/kg in an adult, 500 mg limit (TPD Reference, p716).
-- Prilocaine: 6 mg/kg in both books; its metabolite orthotoluidine causes methemoglobinemia (TPD Reference, p715; TOP Reference, p476-477).
-- Bupivacaine: 1.3 mg/kg (TPD p714) or 1.2 mg/kg (TOP p477); not recommended in younger patients because of self-mutilation (TPD Reference, p714).
-- Mepivacaine 3 percent plain: the most used local anesthetic in pediatric patients; 4.4 mg/kg, 300 mg (TPD Reference, p714).
-- Etidocaine is not given to children (TPD Reference, p715).
-- Methylene blue 1 to 2 mg/kg IV over 5 minutes reverses methemoglobinemia within 15 minutes (TPD Reference, p715).
+- Lidocaine maximum: 4.4 mg/kg plain (300 mg) and 7 mg/kg with vasoconstrictor (500 mg) in TPD4 (p774); 4 mg/kg for both in TOP (p477).
+- Articaine: 5 mg/kg in a child, 7 mg/kg in an adult, 500 mg limit (TPD4 Reference, p777).
+- Prilocaine: 6 mg/kg in both books; its metabolite orthotoluidine causes methemoglobinemia (TPD4 Reference, p776; TOP Reference, p476-477).
+- Bupivacaine: 1.3 mg/kg (TPD4 p775) or 1.2 mg/kg (TOP p477); not recommended in younger patients because of self-mutilation (TPD4 Reference, p775).
+- Mepivacaine 3 percent plain: the most used local anesthetic in pediatric patients; 4.4 mg/kg, 300 mg (TPD4 Reference, p775-776).
+- Etidocaine is not given to children (TPD4 Reference, p777).
+- Methylene blue 1 to 2 mg/kg IV over 5 minutes reverses methemoglobinemia within 15 minutes (TPD4 Reference, p776).
 
 > [!TIP]
 > **Clinical Pearl:** In a child the dose is set by weight, not by the number of teeth. Weigh the child, work out the milligrams before loading the syringe, and use the lower of two published limits.
@@ -55760,26 +55761,26 @@ Draw the **three-part molecule** (aromatic ring, ester or amide chain, amine) an
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the local anesthetic agents used in children with their maximum doses.
-* **Short Notes (5 Marks each):** (a) Write a short note on lignocaine (questionnaire item 4, *TPD Reference, p726*); (b) Articaine; (c) Prilocaine and methemoglobinemia; (d) Mepivacaine in children.
+* **Short Notes (5 Marks each):** (a) Write a short note on lignocaine (questionnaire item 4, *TPD4 Reference, p789*); (b) Articaine; (c) Prilocaine and methemoglobinemia; (d) Mepivacaine in children.
 * **Brief Answers (2 Marks each):** (1) Maximum dose of lidocaine with adrenaline; (2) Treatment of methemoglobinemia; (3) Why is bupivacaine avoided in children? (4) Drug allergy that contraindicates articaine; (5) Agent with a thiophene ring.
 
 
 #### 2. Maximum Doses: Both Books
 
 ### Injectable Agents
-| Agent | TPD Reference | Absolute limit (TPD) | TOP Reference, Table 10.2, p477 |
+| Agent | TPD4 Reference | Absolute limit (TPD4) | TOP Reference, Table 10.2, p477 |
 | :--- | :--- | :--- | :--- |
-| **Lidocaine 2%, plain** | **4.4 mg/kg** (p713) | 300 mg | 4 mg/kg |
-| **Lidocaine 2% with vasoconstrictor** | **7 mg/kg** (p713) | 500 mg | **4 mg/kg** (with epinephrine printed "1:100,00") |
-| **Mepivacaine 3%** | 4.4 mg/kg (p714) | 300 mg | "4-8 mg/kg" (as printed) |
-| **Mepivacaine 2% with vasoconstrictor** | 4.4 mg/kg (p714) | 300 mg | 4 mg/kg |
-| **Prilocaine 4%** | 6 mg/kg (p715) | 400 mg | 6 mg/kg, plain or with epinephrine |
-| **Articaine 4%** | **Child 5 mg/kg**, adult 7 mg/kg (p716) | 500 mg | Not given |
-| **Bupivacaine 0.5%** | 1.3 mg/kg (p714) | 90 mg | 1.2 mg/kg |
-| **Etidocaine** | Adult 4 mg/kg plain, 4.4 mg/kg with vasoconstrictor (p715); **not for children** | 300 mg; 400 mg | 5 mg/kg (1.5%) |
-| **Procaine + propoxycaine** | 6.6 mg/kg (p712) | 400 mg | Not given |
-| **Chloroprocaine 2%** | 11 mg/kg (p712) | Not given | Not given |
-| **Procaine** | 15-20 mg/kg (p712) | Not given | Not given |
+| **Lidocaine 2%, plain** | **4.4 mg/kg** (p774) | 300 mg | 4 mg/kg |
+| **Lidocaine 2% with vasoconstrictor** | **7 mg/kg** (p774) | 500 mg | **4 mg/kg** (with epinephrine printed "1:100,00") |
+| **Mepivacaine 3%** | 4.4 mg/kg (p775-776) | 300 mg | "4-8 mg/kg" (as printed) |
+| **Mepivacaine 2% with vasoconstrictor** | 4.4 mg/kg (p775) | 300 mg | 4 mg/kg |
+| **Prilocaine 4%** | 6 mg/kg (p776) | 400 mg | 6 mg/kg, plain or with epinephrine |
+| **Articaine 4%** | **Child 5 mg/kg**, adult 7 mg/kg (p777) | 500 mg | Not given |
+| **Bupivacaine 0.5%** | 1.3 mg/kg (p775) | 90 mg | 1.2 mg/kg |
+| **Etidocaine** | Adult 4 mg/kg plain, 4.4 mg/kg with vasoconstrictor (p777); **not for children** | 300 mg; 400 mg | 5 mg/kg (1.5%) |
+| **Procaine + propoxycaine** | 6.6 mg/kg (p773) | 400 mg | Not given |
+| **Chloroprocaine 2%** | 11 mg/kg (p773) | Not given | Not given |
+| **Procaine** | 15-20 mg/kg (p773) | Not given | Not given |
 
 [NOTE] The books differ most for lidocaine with adrenaline: 7 mg/kg against 4 mg/kg. In the exam quote both with their source. TOP prints "4-8 mg/kg" for mepivacaine 3%; the page image is clear, but the range is unusually wide and may be a misprint.
 
@@ -55787,13 +55788,13 @@ Draw the **three-part molecule** (aromatic ring, ester or amide chain, amine) an
 A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
 
 * TOP limit: 4 x 20 = 80 mg = **4 mL**.
-* TPD limit with vasoconstrictor: 7 x 20 = 140 mg = **7 mL**.
+* TPD4 limit with vasoconstrictor: 7 x 20 = 140 mg = **7 mL**.
 * Safer choice: stay within the lower figure.
 
 
 #### 3. Lidocaine (Lignocaine)
 
-*(TPD Reference, p713)*
+*(TPD4 Reference, p774)*
 
 * Metabolized in the liver to monoethyl glycine and **xylidide**; xylidide is a local anesthetic and potentially toxic.
 * **Allergy to lidocaine and other amides is virtually nonexistent.**
@@ -55812,12 +55813,12 @@ A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
 
 #### 4. Other Amides
 
-### Mepivacaine *(TPD Reference, p714)*
+### Mepivacaine *(TPD4 Reference, p775)*
 * Onset fast, **1.5 to 2 minutes**; pulpal anesthesia 20 to 40 minutes without vasoconstrictor.
 * 3% plain is the only dental cartridge **without methylparaben**.
 * For patients who cannot have a vasoconstrictor and for minor procedures; **most used local anesthetic in the pediatric patient**; suits geriatric patients.
 
-### Prilocaine *(TPD Reference, p715)*
+### Prilocaine *(TPD4 Reference, p776)*
 * A secondary amine; metabolized to **orthotoluidine** and n-propylalanine. Onset 2 to 4 minutes, 4%.
 * Orthotoluidine forms **methemoglobin**, which lowers oxygen carrying capacity and can cause cyanosis. Levels below **20 percent** give no signs. Keeping the total dose under **600 mg** avoids symptomatic cyanosis (but the table's limit is 400 mg).
 * **Reversal:** methylene blue **1 to 2 mg/kg IV over 5 minutes**, works within **15 minutes**.
@@ -55826,7 +55827,7 @@ A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
 * **Relative contraindications:** methemoglobinemia (idiopathic or congenital), sickle cell anemia, cardiac or respiratory failure, patients on acetaminophen or phenacetin.
 * A component of **EMLA**.
 
-### Articaine *(TPD Reference, p716)*
+### Articaine *(TPD4 Reference, p777)*
 * Once called carticaine. The first and only amide with a **thiophene ring**. Potency **1.5 times** lidocaine. 4%.
 * Diffuses through soft and hard tissue more reliably.
 * Methemoglobinemia is a potential side effect. **Contraindicated in allergy to sulfur-containing drugs.**
@@ -55836,19 +55837,19 @@ A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
 | 1:100,000 | 1-2 minutes | 2-2.5 minutes | 75 minutes |
 | 1:200,000 | 1-2 minutes | 2-3 minutes | 45 minutes |
 
-### Bupivacaine *(TPD Reference, p714)*
+### Bupivacaine *(TPD4 Reference, p775)*
 * Four times as potent as lidocaine, mepivacaine and prilocaine; less than four times as toxic. Onset **6 to 10 minutes**; pulpal 3 hours; soft tissue after a block **12 hours**.
 * **Indications:** pulpal anesthesia over 90 minutes (full mouth reconstruction, implants, extensive periodontal work); postoperative pain, reducing opioid need.
 * **Not recommended in younger patients** or where soft tissue self-mutilation is likely. Relieves labor pain at 0.125%.
 
-### Etidocaine and Ropivacaine *(TPD Reference, p715-716)*
+### Etidocaine and Ropivacaine *(TPD4 Reference, p777)*
 * **Etidocaine:** indications as bupivacaine; twice as toxic as lidocaine; blocks motor more than sensory; onset 1.5 to 3 minutes; 0.5 to 1% (TOP lists 1.5%); **not administered to children**.
 * **Ropivacaine:** slightly less potent, needs a higher concentration; long acting; less cardiotoxic than bupivacaine.
 
 
 #### 5. Esters and Topical Agents
 
-*(TPD Reference, p712, p716-717)*
+*(TPD4 Reference, p773, p777-778)*
 
 | Agent | Remember |
 | :--- | :--- |
@@ -55857,11 +55858,13 @@ A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
 | **Procaine + propoxycaine** | When amides are absolutely contraindicated; pulpal 30-60 minutes, soft tissue 2-3 hours |
 | **Chloroprocaine** | More potent, less toxic than procaine; very short, useful in **children who may bite the lip, tongue or cheek**; used in obstetrics |
 | **Butethamine** | Twice as potent as procaine without greatly increased toxicity; limited use without a vasoconstrictor |
-| **Tetracaine** | Injectable 0.15%, topical 2% (maximum 20 mg topical); spinal anesthesia; topical onset 5 minutes, lasts 45 minutes; more toxic and potent than procaine and cocaine; extreme caution |
-| **Benzocaine** | Topical only, 10, 15 and 20%; insoluble in water, poorly absorbed; localized allergy after repeated use; methemoglobinemia only in very large doses |
-| **Dyclonine** | A **ketone**; no cross sensitization, so used in patients allergic to other groups; 0.5%, 10 minutes onset, 1 hour; 200 mg; irritates if injected |
-| **Cocaine** | Only **vasoconstrictor** local anesthetic; absorbed fast, eliminated slowly; not above 4% on oral mucosa; never with epinephrine (ventricular dysrhythmias); abuse potential; topical only; 2 hours |
+| **Tetracaine** | Injectable 0.15%, topical 2% (maximum 20 mg topical); spinal anesthesia; topical onset 5 minutes, lasts 45 minutes; more toxic and potent than procaine and cocaine; extreme caution; inhibits the action of sulfonamides |
+| **Benzocaine** | Topical only, 10, 15 and 20%; insoluble in water, poorly absorbed; inhibits the antibacterial action of sulfonamides; localized allergy after repeated use; methemoglobinemia only in very large doses |
+| **Dyclonine** (printed "Dicyclomine HCl" in TPD4) | A **ketone**; slow; no cross sensitization, so used in patients allergic to other groups; 0.5%, 10 minutes onset, 1 hour; 200 mg; irritates if injected |
+| **Cocaine** | Only **vasoconstrictor** local anesthetic; absorbed fast, eliminated slowly; not above 4% on oral mucosa; never with epinephrine (ventricular dysrhythmias); abuse potential; topical only; onset 1 minute, 2 hours; anticonvulsive properties |
 | **Butacaine sulfate** | 4%, 5 mL; cocaine substitute for eye, ear, nose and throat; twice the effect and 3 times the toxicity of cocaine; not for injection |
+
+[NOTE] "Dicyclomine" is a misprint of the 4th edition: dicyclomine is an antispasmodic, not a local anesthetic (extra); the ketone anesthetic is dyclonine.
 
 [NOTE] In the printed table some values for ropivacaine, benzocaine and cocaine stand one column out of place. They are given here under the heading they clearly belong to.
 
@@ -55877,18 +55880,18 @@ A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
 | Etidocaine 1.5% with epinephrine (1:200,000) | 2-4 | 4-9 | 8.1 |
 | Bupivacaine with epinephrine (1:200,000) | 5-8 | 4-9 | 8.2 |
 
-[NOTE] TOP prints the dilutions as "1:100,00", "1:150,00" and "1:200,00"; a zero is missing. It also prints bupivacaine as 4%; its own Table 10.2 and TPD give 0.5%.
+[NOTE] TOP prints the dilutions as "1:100,00", "1:150,00" and "1:200,00"; a zero is missing. It also prints bupivacaine as 4%; its own Table 10.2 and TPD4 give 0.5%.
 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Lidocaine:** 4.4 and 7 mg/kg (TPD); 4 mg/kg (TOP).
-* **Articaine in a child:** 5 mg/kg *(TPD p716)*.
-* **Methylene blue:** 1 to 2 mg/kg IV *(TPD p715)*.
-* **Catch question:** which agent has no methylparaben? 3% mepivacaine *(TPD p714)*.
-* **Catch question:** which agent is unsafe in sulfur allergy? Articaine *(TPD p716)*.
-* **Catch question:** patient allergic to both esters and amides? Dyclonine, topically *(TPD p717)*.
-* **Catch question:** why not bupivacaine in a small child? 12 hours of numb lip *(TPD p714)*.
+* **Lidocaine:** 4.4 and 7 mg/kg (TPD4); 4 mg/kg (TOP).
+* **Articaine in a child:** 5 mg/kg *(TPD4 p777)*.
+* **Methylene blue:** 1 to 2 mg/kg IV *(TPD4 p776)*.
+* **Catch question:** which agent has no methylparaben? 3% mepivacaine *(TPD4 p775)*.
+* **Catch question:** which agent is unsafe in sulfur allergy? Articaine *(TPD4 p777)*.
+* **Catch question:** patient allergic to both esters and amides? Dyclonine, topically *(TPD4 p778, printed "dicyclomine")*.
+* **Catch question:** why not bupivacaine in a small child? 12 hours of numb lip *(TPD4 p775)*.
 
 
 #### 7. Must-Draw Diagram: Dose Chart by Weight
@@ -55898,7 +55901,7 @@ Draw a **bar chart** of maximum dose in mg/kg: bupivacaine 1.3, lidocaine plain 
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Lidocaine versus Articaine versus Bupivacaine (TPD p713-716)
+##### Lidocaine versus Articaine versus Bupivacaine (TPD4 p774-777)
 
 | Feature | Lidocaine 2% | Articaine 4% | Bupivacaine 0.5% |
 | --- | --- | --- | --- |
@@ -55914,22 +55917,22 @@ Draw a **bar chart** of maximum dose in mg/kg: bupivacaine 1.3, lidocaine plain 
 
 
 ### High-Yield Viva Voce Pearls
-- Maximum dose of lidocaine with vasoconstrictor? (Answer: 7 mg/kg, not over 500 mg [TPD p713]; 4 mg/kg [TOP p477].)
-- Maximum dose of plain lidocaine? (Answer: 4.4 mg/kg, not over 300 mg [TPD p713]; 4 mg/kg [TOP p477].)
-- Articaine dose in a child? (Answer: 5 mg/kg [TPD p716].)
-- Prilocaine dose? (Answer: 6 mg/kg in both books [TPD p715; TOP p477].)
-- Bupivacaine dose? (Answer: 1.3 mg/kg, 90 mg [TPD p714]; 1.2 mg/kg [TOP p477].)
-- Most used local anesthetic in pediatric patients? (Answer: 3 percent mepivacaine without vasoconstrictor [TPD p714].)
-- Which metabolite causes methemoglobinemia? (Answer: Orthotoluidine from prilocaine [TPD p715].)
-- Treatment of methemoglobinemia? (Answer: Methylene blue 1 to 2 mg/kg IV over 5 minutes [TPD p715].)
-- Why is bupivacaine avoided in young children? (Answer: Long soft tissue numbness, risk of self-mutilation [TPD p714].)
-- Which amide has a thiophene ring? (Answer: Articaine [TPD p716].)
-- Which allergy contraindicates articaine? (Answer: Sulfur-containing drugs [TPD p716].)
-- Only indication for 1:50,000 epinephrine? (Answer: Hemostasis [TPD p713].)
-- Why was propoxycaine added to procaine? (Answer: Procaine has a slow onset [TPD p712].)
-- Which local anesthetic is a ketone? (Answer: Dyclonine [TPD p717].)
-- Why is cocaine never given with epinephrine? (Answer: Risk of ventricular dysrhythmias [TPD p717].)
-- How long does 2 percent plain lidocaine numb the pulp? (Answer: 5 to 10 minutes [TPD p713].)
+- Maximum dose of lidocaine with vasoconstrictor? (Answer: 7 mg/kg, not over 500 mg [TPD4 p774]; 4 mg/kg [TOP p477].)
+- Maximum dose of plain lidocaine? (Answer: 4.4 mg/kg, not over 300 mg [TPD4 p774]; 4 mg/kg [TOP p477].)
+- Articaine dose in a child? (Answer: 5 mg/kg [TPD4 p777].)
+- Prilocaine dose? (Answer: 6 mg/kg in both books [TPD4 p776; TOP p477].)
+- Bupivacaine dose? (Answer: 1.3 mg/kg, 90 mg [TPD4 p775]; 1.2 mg/kg [TOP p477].)
+- Most used local anesthetic in pediatric patients? (Answer: 3 percent mepivacaine without vasoconstrictor [TPD4 p775-776].)
+- Which metabolite causes methemoglobinemia? (Answer: Orthotoluidine from prilocaine [TPD4 p776].)
+- Treatment of methemoglobinemia? (Answer: Methylene blue 1 to 2 mg/kg IV over 5 minutes [TPD4 p776].)
+- Why is bupivacaine avoided in young children? (Answer: Long soft tissue numbness, risk of self-mutilation [TPD4 p775].)
+- Which amide has a thiophene ring? (Answer: Articaine [TPD4 p777].)
+- Which allergy contraindicates articaine? (Answer: Sulfur-containing drugs [TPD4 p777].)
+- Only indication for 1:50,000 epinephrine? (Answer: Hemostasis [TPD4 p774].)
+- Why was propoxycaine added to procaine? (Answer: Procaine has a slow onset [TPD4 p773].)
+- Which local anesthetic is a ketone? (Answer: Dyclonine [TPD4 p778].)
+- Why is cocaine never given with epinephrine? (Answer: Risk of ventricular dysrhythmias [TPD4 p778].)
+- How long does 2 percent plain lidocaine numb the pulp? (Answer: 5 to 10 minutes [TPD4 p774].)
 
 
 ---
@@ -55942,10 +55945,10 @@ Draw a **bar chart** of maximum dose in mg/kg: bupivacaine 1.3, lidocaine plain 
 - Local infiltration floods small terminal endings; a field block is near large terminal branches; a nerve block is close to a main trunk (TOP Reference, p471).
 - Infiltration needle: 1 inch, 25 gauge, 0.6 to 1 mL; block needle: 1 5/8 inch, 25 gauge, 1.8 to 2 mL (TOP Reference, p471).
 - Infiltration often works for primary molars because the cortical plate is less dense in children (TOP Reference, p471).
-- Supraperiosteal injection: height of the mucobuccal fold above the apex (TPD Reference, p723).
-- Posterior superior alveolar block spares the mesiobuccal root of the first molar (TPD Reference, p719).
-- Nasopalatine block is very painful: give 0.25 mL labially first (TPD Reference, p720).
-- Greater palatine foramen: between the second and third molars, about 1 cm from the palatal gingival margin (TPD Reference, p720).
+- Supraperiosteal injection: height of the mucobuccal fold above the apex (TPD4 Reference, p784).
+- Posterior superior alveolar block spares the mesiobuccal root of the first molar (TPD4 Reference, p780).
+- Nasopalatine block is very painful: give 0.25 mL labially first (TPD4 Reference, p781).
+- Greater palatine foramen: between the second and third molars, about 1 cm from the palatal gingival margin (TPD4 Reference, p782).
 
 > [!TIP]
 > **Clinical Pearl:** Thin, porous bone is the child's gift to the dentist: a slow buccal infiltration does most of the work in the upper jaw, and palatal needles can often follow an intrapapillary injection into tissue that is already numb.
@@ -55959,7 +55962,7 @@ Draw a **bar chart** of maximum dose in mg/kg: bupivacaine 1.3, lidocaine plain 
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain anterior, middle and posterior superior alveolar nerve blocks (questionnaire item 5, *TPD Reference, p726*).
+* **Long Essay (15 Marks):** Explain anterior, middle and posterior superior alveolar nerve blocks (questionnaire item 5, *TPD4 Reference, p789*).
 * **Short Notes (5 Marks each):** (a) Write a note on infiltration anesthesia (item 6); (b) Nasopalatine nerve block; (c) Greater palatine nerve block; (d) Intraligamentary injection.
 * **Brief Answers (2 Marks each):** (1) Needle gauge and length for block and infiltration (*TOP p477*); (2) Tooth root spared by the posterior superior alveolar block; (3) Volume for a nasopalatine block; (4) Define field block; (5) Intraseptal injection.
 
@@ -55975,7 +55978,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 
 #### 2. Classification of Techniques
 
-### Maxillary Techniques *(TPD Reference, p718)*
+### Maxillary Techniques *(TPD4 Reference, p779)*
 | Intraoral | Extraoral |
 | :--- | :--- |
 | Anterior, middle superior alveolar and infraorbital nerve block | Anterior and middle superior alveolar nerve block (infraorbital) |
@@ -56001,7 +56004,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 
 #### 3. Infiltration and Supplementary Injections
 
-### Supraperiosteal Infiltration *(TPD Reference, p723)*
+### Supraperiosteal Infiltration *(TPD4 Reference, p784)*
 * **Nerves:** large terminal branches of the dental plexus.
 * **Areas:** pulp and root of the tooth, buccal periosteum, connective tissue, mucous membrane.
 * **Indications:** pulpal anesthesia of one or two maxillary teeth; soft tissue surgery in a circumscribed area.
@@ -56022,7 +56025,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 
 #### 4. Superior Alveolar and Infraorbital Blocks
 
-### Anterior, Middle Superior Alveolar and Infraorbital Block *(TPD Reference, p718-719)*
+### Anterior, Middle Superior Alveolar and Infraorbital Block *(TPD4 Reference, p779-780)*
 * **Nerves:** infraorbital; anterior and middle superior alveolar; inferior palpebral, lateral nasal, superior labial.
 * **Areas:** incisors, canine, bicuspids and **mesiobuccal root of the first molar**, with bone and soft tissue; upper lip and part of the nose on that side.
 * **Indication:** five anterior maxillary teeth on one side.
@@ -56036,7 +56039,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 5. Insert the needle parallel with the line of the supraorbital notch, pupil, infraorbital notch and second bicuspid.
 6. Pass over the canine fossa; the thumb guides the needle to touch bone at the entrance of the foramen.
 
-### Posterior Superior Alveolar Block *(TPD Reference, p719)*
+### Posterior Superior Alveolar Block *(TPD4 Reference, p780)*
 * **Areas:** maxillary molars **except the mesiobuccal root of the first molar**; buccal alveolar process, periosteum, mucosa.
 * **Indication:** operative work on molars. Combine with a **palatal injection** for extraction.
 
@@ -56052,7 +56055,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 
 #### 5. Palatal and Maxillary Nerve Blocks
 
-### Nasopalatine Block *(TPD Reference, p719-720)*
+### Nasopalatine Block *(TPD4 Reference, p780-781)*
 * **Nerve:** nasopalatine, leaving the anterior palatine foramen. **Area:** anterior hard palate back to the bicuspid.
 * **Indications:** palatal anesthesia; supplement to the anterior and middle superior alveolar blocks; to augment the six incisors (as printed); to complete anesthesia of the nasal septum.
 
@@ -56062,7 +56065,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 2. Insert into the **incisive papilla**, in line with the labial alveolar plate.
 3. Advance slowly about **0.5 cm** into the canal; inject **0.25 to 0.5 mL** very slowly.
 
-### Greater Palatine Block *(TPD Reference, p720)*
+### Greater Palatine Block *(TPD4 Reference, p781-782)*
 * **Nerve:** anterior palatine, leaving the greater palatine foramen. **Area:** posterior hard palate up to the first bicuspid on that side.
 * **Indications:** with a posterior or middle superior alveolar block; surgery of the posterior hard palate.
 
@@ -56073,12 +56076,12 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 3. Advance to bone; inject very slowly. The nerve can be blocked anywhere along its course.
 4. The bicuspid area has **dual supply** (anterior palatine and nasopalatine), so deposit solution opposite the bicuspids too.
 
-### Maxillary Nerve Block *(TPD Reference, p720-721)*
+### Maxillary Nerve Block *(TPD4 Reference, p782)*
 * **Nerves:** the entire maxillary nerve beyond the injection.
 * **Areas:** maxillary teeth on that side; alveolar bone; hard palate and part of the soft palate; upper lip, cheek, side of nose, lower eyelid.
 * **Indications:** extensive surgery; when terminal blocks are not feasible; diagnosis or treatment of tics and neuralgias of the maxillary division.
 
-**Greater palatine canal approach** *(p720)*:
+**Greater palatine canal approach** *(p782)*:
 
 1. Palpate the depression of the greater palatine foramen.
 2. Anesthetize the overlying tissue by infiltration.
@@ -56090,11 +56093,11 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 
 * **1 inch 25 gauge** infiltration; **1 5/8 inch 25 gauge** block *(TOP p471)*.
 * **0.2 mL** intraligamentary; **0.1 mL** intraseptal *(TOP p471)*.
-* **0.5 cm** below the infraorbital notch *(TPD p718)*.
-* **1.5 inches, 2 mL:** greater palatine canal *(TPD p720)*.
-* **Catch question:** which root is spared by the posterior superior alveolar block? Mesiobuccal root of the first molar *(TPD p719)*.
+* **0.5 cm** below the infraorbital notch *(TPD4 p779)*.
+* **1.5 inches, 2 mL:** greater palatine canal *(TPD4 p782)*.
+* **Catch question:** which root is spared by the posterior superior alveolar block? Mesiobuccal root of the first molar *(TPD4 p780)*.
 * **Catch question:** why does infiltration work better in children? Less dense cortical plate *(TOP p471)*.
-* **Catch question:** which palatal region has a double nerve supply? The bicuspid area *(TPD p720)*.
+* **Catch question:** which palatal region has a double nerve supply? The bicuspid area *(TPD4 p782)*.
 
 
 #### 7. Must-Draw Diagram: Palatal and Buccal Injection Map
@@ -56114,7 +56117,7 @@ Draw the **maxillary arch from below** with the incisive papilla, the greater pa
 | Volume | 0.6-1 mL | Not given | 1.8-2 mL |
 
 
-##### Nasopalatine versus Greater Palatine Block (TPD p719-720)
+##### Nasopalatine versus Greater Palatine Block (TPD4 p780-782)
 
 | Feature | Nasopalatine | Greater palatine |
 | --- | --- | --- |
@@ -56132,15 +56135,15 @@ Draw the **maxillary arch from below** with the incisive papilla, the greater pa
 - Needle for a nerve block? (Answer: 1 5/8 inch, 25 gauge [TOP p471].)
 - Volume for infiltration? (Answer: 0.6 to 1 mL buccally; enough to blanch palatally [TOP p471].)
 - Difference between a field block and a nerve block? (Answer: Large terminal branches versus a main nerve trunk [TOP p471].)
-- Site of a supraperiosteal injection? (Answer: Height of the mucobuccal fold above the apex [TPD p723].)
-- Teeth covered by the infraorbital block? (Answer: Incisors, canine, bicuspids and mesiobuccal root of the first molar [TPD p719].)
-- How is the infraorbital foramen found? (Answer: About 0.5 cm below the infraorbital notch, in a shallow depression [TPD p718].)
-- Direction of the needle in a posterior superior alveolar block? (Answer: Upward, inward and backward, 1/2 to 3/4 inch [TPD p719].)
-- What does the posterior superior alveolar block miss? (Answer: Mesiobuccal root of the first molar and the palatal tissue [TPD p719].)
-- How is the nasopalatine block made less painful? (Answer: 0.25 mL labially between the central incisors first [TPD p720].)
-- Volume and depth of a nasopalatine block? (Answer: 0.25 to 0.5 mL, about 0.5 cm into the canal [TPD p720].)
-- Where is the greater palatine foramen? (Answer: Between second and third molars, about 1 cm from the palatal gingival margin [TPD p720].)
-- Depth limit in the greater palatine canal approach? (Answer: 1.5 inches, with 2 mL [TPD p720].)
+- Site of a supraperiosteal injection? (Answer: Height of the mucobuccal fold above the apex [TPD4 p784].)
+- Teeth covered by the infraorbital block? (Answer: Incisors, canine, bicuspids and mesiobuccal root of the first molar [TPD4 p779].)
+- How is the infraorbital foramen found? (Answer: About 0.5 cm below the infraorbital notch, in a shallow depression [TPD4 p779].)
+- Direction of the needle in a posterior superior alveolar block? (Answer: Upward, inward and backward, 1/2 to 3/4 inch [TPD4 p780].)
+- What does the posterior superior alveolar block miss? (Answer: Mesiobuccal root of the first molar and the palatal tissue [TPD4 p780].)
+- How is the nasopalatine block made less painful? (Answer: 0.25 mL labially between the central incisors first [TPD4 p781].)
+- Volume and depth of a nasopalatine block? (Answer: 0.25 to 0.5 mL, about 0.5 cm into the canal [TPD4 p781].)
+- Where is the greater palatine foramen? (Answer: Between second and third molars, about 1 cm from the palatal gingival margin [TPD4 p782].)
+- Depth limit in the greater palatine canal approach? (Answer: 1.5 inches, with 2 mL [TPD4 p782].)
 - When is an intraligamentary injection useful? (Answer: Single tooth, bleeding disorders, handicapped children who may bite the lip [TOP p471].)
 - How long does it last? (Answer: 30 to 45 minutes [TOP p471].)
 
@@ -56152,13 +56155,14 @@ Draw the **maxillary arch from below** with the incisive papilla, the greater pa
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
+- Injection level: 0 to 6 years below, 6 to 12 years at, 12 years and above over the occlusal plane (TPD4 Reference, p784).
 - Below 5 years the mandibular foramen is about 0.5 cm below the occlusal plane; at about 6 years it is level; after 6 years it is above (TOP Reference, p474).
-- In children the injection is therefore made lower and more posteriorly than in adults (TPD Reference, p722).
+- In children the injection is therefore made lower and more posteriorly than in adults (TPD4 Reference, p784).
 - Needle: 1 5/8 inch, 25 gauge, parallel to the occlusal plane from the opposite side (TOP Reference, p474).
 - Touch bone, withdraw about 1 mm, deposit 1 to 1.8 mL slowly (TOP Reference, p474).
-- The inferior alveolar block numbs mandibular teeth to the midline; molar surgery also needs lingual and long buccal anesthesia (TPD Reference, p721-722).
-- Vazirani-Akinosi is the closed mouth technique: 25 mm depth from the tuberosity (TPD Reference, p723).
-- Mental block: enter between the canine and first premolar, 5 to 6 mm deep (TPD Reference, p723).
+- The inferior alveolar block numbs mandibular teeth to the midline; molar surgery also needs lingual and long buccal anesthesia (TPD4 Reference, p783).
+- Vazirani-Akinosi is the closed mouth technique: 25 mm depth from the tuberosity (TPD4 Reference, p784).
+- Mental block: enter between the canine and first premolar, 5 to 6 mm deep (TPD4 Reference, p784).
 
 > [!TIP]
 > **Clinical Pearl:** The needle follows the foramen, and the foramen climbs with age: aim below the chewing surface in a toddler, at it in a six year old, above it in a twelve year old.
@@ -56172,11 +56176,11 @@ Draw the **maxillary arch from below** with the incisive papilla, the greater pa
 #### 1. Likely Exam Questions & Classification
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe in details the indications, area of activity, technique of injection of inferior alveolar nerve block in children (questionnaire item 7, *TPD Reference, p726*).
+* **Long Essay (15 Marks):** Describe in details the indications, area of activity, technique of injection of inferior alveolar nerve block in children (questionnaire item 7, *TPD4 Reference, p789*).
 * **Short Notes (5 Marks each):** (a) What are the considerations for an inferior alveolar nerve block in a child? (*TOP p477*); (b) Vazirani-Akinosi technique; (c) Mental nerve block; (d) Long buccal nerve block.
 * **Brief Answers (2 Marks each):** (1) Level of the mandibular foramen at 3, 6 and 12 years; (2) Four landmarks of the inferior alveolar block; (3) Depth of the long buccal injection; (4) Name the open mouth technique for a mandibular nerve block; (5) Area numbed by the mental block.
 
-### Mandibular Techniques *(TPD Reference, p721)*
+### Mandibular Techniques *(TPD4 Reference, p782)*
 | Intraoral | Extraoral |
 | :--- | :--- |
 | **Inferior alveolar nerve block:** open mouth (indirect approach, direct approach); closed mouth (Vazirani-Akinosi) | Inferior alveolar nerve block |
@@ -56185,7 +56189,7 @@ Draw the **maxillary arch from below** with the incisive papilla, the greater pa
 | **Local infiltration** | |
 | **Mandibular nerve block:** Gow-Gates technique | |
 
-[NOTE] TPD names the Gow-Gates technique and the incisive block but does not describe their steps.
+[NOTE] TPD4 names the Gow-Gates technique and the incisive block but does not describe their steps.
 
 
 #### 2. Applied Anatomy: The Foramen Moves with Age
@@ -56193,13 +56197,18 @@ Draw the **maxillary arch from below** with the incisive papilla, the greater pa
 ### Level of the Mandibular Foramen
 | Age | Level | Needle | Source |
 | :--- | :--- | :--- | :--- |
+| **0 to 6 years** | **Below** the occlusal plane | Below | TPD4 p784 |
+| **6 to 12 years** | **At** the occlusal plane | At | TPD4 p784 |
+| **12 years and above** | **Above** the occlusal plane | Above | TPD4 p784 |
 | Below 5 years (figure: 3 years) | About **0.5 cm below** the occlusal plane, because the ramus is underdeveloped | Below | TOP p472, p474 |
 | About 6 years | **At** the occlusal plane | At | TOP p472, p474 |
 | Over 6 years (figure: 12 years) | **Above** | Above | TOP p472, p474 |
 
-> **TPD:** "In children mandibular foramen is situated at a level lower than the occlusal plane of primary teeth. So injection is made at a lower level and posteriorly." *(TPD Reference, p722)*
+[NOTE] The books differ between 6 and 12 years: TPD4 injects **at** the plane for the whole period, TOP goes **above** it after 6 years. The age table of TPD4 is new in the 4th edition. Quote both.
 
-### Landmarks *(TPD Reference, p722)*
+> **TPD4:** "In children mandibular foramen is situated at a level lower than the occlusal plane of primary teeth. So, injection is made at a lower level and posteriorly." *(TPD4 Reference, p784)*
+
+### Landmarks *(TPD4 Reference, p783)*
 | Landmark | Why it matters |
 | :--- | :--- |
 | **Mucobuccal fold** | Finger starts here and slides back |
@@ -56213,12 +56222,12 @@ Draw the **maxillary arch from below** with the incisive papilla, the greater pa
 
 #### 3. Inferior Alveolar Nerve Block
 
-### Nerves, Areas, Indications *(TPD Reference, p721-722)*
+### Nerves, Areas, Indications *(TPD4 Reference, p782-783)*
 * **Nerves:** inferior alveolar, mental, incisive; occasionally lingual and buccinator.
 * **Areas:** mandibular teeth to the midline; body of the mandible; inferior ramus; mucosa and buccal periosteum anterior to the first molar; anterior two-thirds of the tongue; floor of the mouth; lingual soft tissue and periosteum.
 * **Indications:** operative dentistry on all mandibular teeth; with the **lingual** nerve, surgery anterior to the first molar; with **lingual and long buccal**, surgery posterior to the second bicuspid; diagnosis and therapy.
 
-### Open Mouth Technique *(TPD Reference, p722)*
+### Open Mouth Technique *(TPD4 Reference, p783-784)*
 1. Position the head so that the body of the mandible is **parallel to the floor** with the mouth open.
 2. Palpate the mucobuccal fold; move back to the **external oblique ridge**.
 3. Move up and down to find the **coronoid notch**, which is in line with the mandibular sulcus.
@@ -56235,7 +56244,7 @@ Draw the **maxillary arch from below** with the incisive papilla, the greater pa
 3. **Withdraw about 1 mm**; deposit **1 to 1.8 mL slowly**.
 4. Set the height by age, as in the table above.
 
-### Closed Mouth, Vazirani-Akinosi *(TPD Reference, p723)*
+### Closed Mouth, Vazirani-Akinosi *(TPD4 Reference, p784)*
 1. **Insertion:** soft tissue over the medial border of the ramus, next to the maxillary tuberosity, at the height of the mucogingival junction of the maxillary third molar.
 2. **Bevel away** from the ramus.
 3. Finger on the coronoid notch; reflect the tissue on the medial ramus.
@@ -56246,7 +56255,7 @@ Draw the **maxillary arch from below** with the incisive papilla, the greater pa
 
 #### 4. Buccinator (Long Buccal) and Mental Blocks
 
-### Buccinator Nerve Block *(TPD Reference, p723)*
+### Buccinator Nerve Block *(TPD4 Reference, p784)*
 * **Area:** soft tissue and periosteum buccal to the mandibular molars.
 1. Insert in the mucosa **distal and buccal to the most distal molar**.
 2. Pull the buccal tissue taut.
@@ -56255,7 +56264,7 @@ Draw the **maxillary arch from below** with the incisive papilla, the greater pa
 
 TOP describes the same site: distal and buccal to the last tooth *(TOP Reference, p473)*.
 
-### Mental Nerve Block *(TPD Reference, p723)*
+### Mental Nerve Block *(TPD4 Reference, p784)*
 * **Area:** lower lip, chin, buccal soft tissue anterior to the mental foramen.
 1. Thumb in the mucobuccal fold against the body of the mandible in the first molar area.
 2. Move forward until the bone feels irregular and somewhat concave.
@@ -56280,12 +56289,12 @@ Usually successful for primary canines and incisors and often for primary molars
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **3 years below, 6 years at, 12 years above** the occlusal plane *(TOP p472)*.
+* **3 years below, 6 years at, 12 years above** the occlusal plane *(TOP p472)*; **0-6 below, 6-12 at, 12 and over above** *(TPD4 p784)*.
 * **0.5 cm** below before 5 years *(TOP p474)*.
 * **1 mm** withdrawal; **1 to 1.8 mL** *(TOP p474)*.
-* **25 mm** Vazirani-Akinosi; **1 to 2 mm** long buccal; **5 to 6 mm** mental *(TPD p723)*.
-* **Catch question:** which nerve must be added to extract a lower molar? Long buccal, with lingual *(TPD p722)*.
-* **Catch question:** which technique suits a child who cannot open? Vazirani-Akinosi, closed mouth *(TPD p723)*.
+* **25 mm** Vazirani-Akinosi; **1 to 2 mm** long buccal; **5 to 6 mm** mental *(TPD4 p784)*.
+* **Catch question:** which nerve must be added to extract a lower molar? Long buccal, with lingual *(TPD4 p783)*.
+* **Catch question:** which technique suits a child who cannot open? Vazirani-Akinosi, closed mouth *(TPD4 p784)*.
 
 
 #### 7. Must-Draw Diagram: Mandibular Foramen at 3, 6 and 12 Years
@@ -56300,11 +56309,11 @@ Draw **three rami** side by side with the occlusal plane as a dotted line. Put t
 | Feature | Child under 5 years | Adult |
 | --- | --- | --- |
 | Foramen | About 0.5 cm below the occlusal plane (TOP p474) | Above the occlusal plane |
-| Height of needle | Lower and more posterior (TPD p722) | 6-10 mm above (TPD p722) |
+| Height of needle | Lower and more posterior (TPD4 p784) | 6-10 mm above (TPD4 p783) |
 | Alternative | Infiltration often works for primary molars (TOP p471) | Dense cortex, block preferred |
 
 
-##### Conventional versus Vazirani-Akinosi (TPD p722-723)
+##### Conventional versus Vazirani-Akinosi (TPD4 p783-784)
 
 | Feature | Conventional | Vazirani-Akinosi |
 | --- | --- | --- |
@@ -56319,20 +56328,20 @@ Draw **three rami** side by side with the occlusal plane as a dotted line. Put t
 
 ### High-Yield Viva Voce Pearls
 - Where is the mandibular foramen below 5 years? (Answer: About 0.5 cm below the occlusal plane [TOP p474].)
-- At what age is it level with the occlusal plane? (Answer: About 6 years [TOP p474].)
+- At what age is it level with the occlusal plane? (Answer: About 6 years [TOP p474]; injection at the plane from 6 to 12 years [TPD4 p784].)
 - Why is it low in a young child? (Answer: Underdeveloped ramus [TOP p474].)
-- Name five landmarks of the inferior alveolar block. (Answer: Mucobuccal fold, external oblique ridge, coronoid notch, internal oblique ridge, pterygomandibular ligament [TPD p722].)
-- What sets the height of the injection? (Answer: The coronoid notch [TPD p722].)
+- Name five landmarks of the inferior alveolar block. (Answer: Mucobuccal fold, external oblique ridge, coronoid notch, internal oblique ridge, pterygomandibular ligament [TPD4 p783].)
+- What sets the height of the injection? (Answer: The coronoid notch [TPD4 p783].)
 - How much solution is deposited in a child? (Answer: 1 to 1.8 mL slowly [TOP p474].)
 - What is done after touching bone? (Answer: Withdraw about 1 mm [TOP p474].)
-- Which teeth are numbed? (Answer: Mandibular teeth to the midline [TPD p721].)
-- Which extra nerves are needed for molar surgery? (Answer: Lingual and long buccal [TPD p722].)
-- What is the closed mouth technique called? (Answer: Vazirani-Akinosi [TPD p723].)
-- Depth in Vazirani-Akinosi? (Answer: 25 mm from the tuberosity [TPD p723].)
-- Where is the long buccal injection given? (Answer: Distal and buccal to the last molar, 1 to 2 mm deep [TPD p723; TOP p473].)
-- Depth of the mental block? (Answer: 5 to 6 mm [TPD p723].)
-- Area numbed by the mental block? (Answer: Lower lip, chin and buccal soft tissue anterior to the foramen [TPD p723].)
-- Which side does the syringe come from? (Answer: The opposite side, between the premolars [TPD p722].)
+- Which teeth are numbed? (Answer: Mandibular teeth to the midline [TPD4 p783].)
+- Which extra nerves are needed for molar surgery? (Answer: Lingual and long buccal [TPD4 p783].)
+- What is the closed mouth technique called? (Answer: Vazirani-Akinosi [TPD4 p784].)
+- Depth in Vazirani-Akinosi? (Answer: 25 mm from the tuberosity [TPD4 p784].)
+- Where is the long buccal injection given? (Answer: Distal and buccal to the last molar, 1 to 2 mm deep [TPD4 p784; TOP p473].)
+- Depth of the mental block? (Answer: 5 to 6 mm [TPD4 p784].)
+- Area numbed by the mental block? (Answer: Lower lip, chin and buccal soft tissue anterior to the foramen [TPD4 p784].)
+- Which side does the syringe come from? (Answer: The opposite side, between the premolars [TPD4 p784].)
 
 
 ---
@@ -56343,12 +56352,12 @@ Draw **three rami** side by side with the occlusal plane as a dotted line. Put t
 
 ### High-Yield Key Points
 - Lignocaine 10 percent spray acts in about 1 minute and lasts about 10; 5 percent ointment needs 3 to 4 minutes (TOP Reference, p475).
-- The Wand (1997) delivers 0.5 mL/min slow and 1.8 mL/min fast (TPD Reference, p724).
-- EMLA is a 1:1 mixture of lidocaine and prilocaine, 25 mg/g each; applied 1 hour before under an occlusive dressing (TPD Reference, p724-725).
-- EMLA is contraindicated under 6 months and in amide sensitivity (TPD Reference, p725).
-- Electronic dental anesthesia uses the TENS principle and can reverse numbness in 10 to 15 minutes at low frequency (TPD Reference, p725; TOP Reference, p475).
+- The Wand (1997) delivers 0.5 mL/min slow and 1.8 mL/min fast (TPD4 Reference, p785).
+- EMLA is a 1:1 mixture of lidocaine and prilocaine, 25 mg/g each; applied 1 hour before under an occlusive dressing (TPD4 Reference, p785-786).
+- EMLA is contraindicated under 6 months and in amide sensitivity (TPD4 Reference, p786).
+- Electronic dental anesthesia uses the TENS principle and can reverse numbness in 10 to 15 minutes at low frequency (TPD4 Reference, p786; TOP Reference, p475).
 - Jet injection forces a fine jet through mucosa without a needle, useful before palatal injections (TOP Reference, p474).
-- Comfort control syringe starts very slowly and speeds up after 10 seconds (TPD Reference, p724).
+- Comfort control syringe starts very slowly and speeds up after 10 seconds (TPD4 Reference, p785).
 
 > [!TIP]
 > **Clinical Pearl:** Children fear the sight and the speed of the injection. Dry the mucosa, give the topical its full minute, and inject slowly: a machine such as the Wand is simply a reliable way of being slow.
@@ -56362,7 +56371,7 @@ Draw **three rami** side by side with the occlusal plane as a dotted line. Put t
 #### 1. Likely Exam Questions & Definition
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What are the recent modifications in the field of local anesthesia? (questionnaire item 8, *TPD Reference, p726*).
+* **Long Essay (15 Marks):** What are the recent modifications in the field of local anesthesia? (questionnaire item 8, *TPD4 Reference, p789*).
 * **Short Notes (5 Marks each):** (a) What is Wand? (item 9); (b) EMLA; (c) Electronic dental anesthesia; (d) Topical anesthetics in children.
 * **Brief Answers (2 Marks each):** (1) Two flow rates of the Wand; (2) Composition of EMLA; (3) Two contraindications to electronic dental anesthesia; (4) Jet injection; (5) Iontophoresis.
 
@@ -56384,7 +56393,7 @@ It is most commonly used to numb mucosa **before an injection**.
 | **Ethyl chloride** | Volatile spray | Very quick, by **refrigeration** | Aim at a limited area until **snow** appears; limited value; before incising a fluctuant abscess |
 | **Benzocaine** | Ethyl ester of para-aminobenzoic acid; white crystalline powder | Absorbed very slowly | In use since **1903**; one of the safest topicals |
 
-### EMLA: Eutectic Mixture of Local Anesthetics *(TPD Reference, p724-725; TOP Reference, p475-476)*
+### EMLA: Eutectic Mixture of Local Anesthetics *(TPD4 Reference, p785-786; TOP Reference, p475-476)*
 * **Oil in water emulsion**; the oil phase is lidocaine and prilocaine **1:1 by weight**. 5% cream: **25 mg/g of each**.
 * Suggested by **Clark et al (1986)** to numb skin before a needle; designed to pass through **intact skin** (TOP).
 * Apply **1 hour before**, under an **occlusive dressing**. Numbness begins after 1 hour and lasts **1 to 2 hours** after removal.
@@ -56394,13 +56403,14 @@ It is most commonly used to numb mucosa **before an injection**.
 
 #### 3. New Delivery Systems
 
-### Safety Syringes *(TPD Reference, p724)*
+### Safety Syringes *(TPD4 Reference, p785)*
 A sheath locks over the needle on withdrawal, preventing needle stick injury.
 
 * **Advantages:** disposable, single use, sterile until opened, lightweight.
 * **Disadvantages:** costly; difficult (printed "different") for first timers.
+* **Examples:** UltraSafe, Ultra Safety Plus XL, Hypo Safety, Safety Wand and Rev Vac safety syringes.
 
-### Computer Controlled Delivery: the Wand *(TPD Reference, p724; TOP Reference, p474)*
+### Computer Controlled Delivery: the Wand *(TPD4 Reference, p785; TOP Reference, p474)*
 * Introduced in **1997**. Size of a paperback book; holds a conventional cartridge joined by **microtubing** to a light, disposable, pen-like handle with a **Luer-Lok needle**; worked by a **foot control** (TOP).
 * The pen grasp lets the operator **rotate** the handpiece during insertion.
 * **Rates: slow 0.5 mL/min, fast 1.8 mL/min.**
@@ -56408,8 +56418,11 @@ A sheath locks over the needle on withdrawal, preventing needle stick injury.
 * **Disadvantages:** extra equipment, cost.
 * Patients report an almost imperceptible needle, then mild pressure. Advance very slowly so that anesthetic goes ahead of the needle (TOP).
 
-### Comfort Control Syringe *(TPD Reference, p724)*
+### Comfort Control Syringe *(TPD4 Reference, p785)*
 Introduced after the Wand. Electronic, preprogrammed, **two stage**: begins extremely slowly, then after **10 seconds** rises to the preset rate.
+
+### Vibration, Jet and Intraosseous Devices *(TPD4 Reference, p786-788)*
+VibraJect, DentalVibe, Accupal, Buzzy, Syrijet, Med-Jet, Injex, Stabident, IntraFlow and Single Tooth Anesthesia are new in the 4th edition and have their own topic, **Newer Injection Devices and Nonconventional Techniques**.
 
 ### Jet Injection *(TOP Reference, p474)*
 Air pressure released by a knob drives a fine jet of solution through the mucosa, without a needle, to give surface anesthesia. Particularly effective **before palatal injections**.
@@ -56420,19 +56433,19 @@ Tharian and Tandon (1993) found it a suitable, painless way to achieve surface a
 ### Intraoral Lignocaine Patch *(TOP Reference, p474)*
 Hersh et al (1996): dry the mucosa; place a **10% or 20%** patch for **15 minutes** in the premolar region, **2 mm apical to the mucogingival junction**.
 
-### New Agents *(TPD Reference, p724)*
+### New Agents *(TPD4 Reference, p785)*
 Centbucridine, ropivacaine, tetrodotoxin.
 
 
 #### 4. Electronic Dental Anesthesia (EDA)
 
 * Works by **Transcutaneous Electrical Nerve Stimulation (TENS)** *(TOP Reference, p475)*.
-* **Uses** *(TPD Reference, p725)*: pain control while giving local anesthesia; excellent soft tissue anesthesia; needle phobics; acute and chronic pain.
-* **Reverses anesthesia:** low frequency for **10 to 15 minutes** removes much of the residual solution *(TPD p725)*.
+* **Uses** *(TPD4 Reference, p786)*: pain control while giving local anesthesia; excellent soft tissue anesthesia; needle phobics; acute and chronic pain.
+* **Reverses anesthesia:** low frequency for **10 to 15 minutes** removes much of the residual solution *(TPD4 p786)*.
 * **Advantages:** no needle, no drug, no residual numbness.
 * **Disadvantages:** cost, extensive training, intraoral electrodes; increased saliva; metal instruments cannot be used freely *(TOP p475)*.
 
-| Contraindications, TPD p725 | Contraindications, TOP p475 (Croll, 1994) |
+| Contraindications, TPD4 p786 | Contraindications, TOP p475 (Croll, 1994) |
 | :--- | :--- |
 | ASA IV patients | Heart disease |
 | Cardiac pacemaker | Pacemaker |
@@ -56443,11 +56456,11 @@ Centbucridine, ropivacaine, tetrodotoxin.
 
 #### 5. High-Yield Viva Pearls & Rapid Review
 
-* **0.5 and 1.8 mL/min:** the Wand *(TPD p724)*.
-* **1 hour, occlusive dressing:** EMLA *(TPD p725)*.
-* **Under 6 months:** no EMLA *(TPD p725)*.
-* **10 seconds:** comfort control syringe speeds up *(TPD p724)*.
-* **Catch question:** which method can also reverse numbness? Electronic dental anesthesia *(TPD p725)*.
+* **0.5 and 1.8 mL/min:** the Wand *(TPD4 p785)*.
+* **1 hour, occlusive dressing:** EMLA *(TPD4 p786)*.
+* **Under 6 months:** no EMLA *(TPD4 p786)*.
+* **10 seconds:** comfort control syringe speeds up *(TPD4 p785)*.
+* **Catch question:** which method can also reverse numbness? Electronic dental anesthesia *(TPD4 p786)*.
 * **Catch question:** how does ethyl chloride work? Cooling, not nerve block *(TOP p475)*.
 
 
@@ -56458,7 +56471,7 @@ Draw the **Wand**: computer unit with cartridge, microtubing, pen-like handpiece
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Wand versus Comfort Control Syringe (TPD p724)
+##### Wand versus Comfort Control Syringe (TPD4 p785)
 
 | Feature | Wand | Comfort control syringe |
 | --- | --- | --- |
@@ -56481,21 +56494,227 @@ Draw the **Wand**: computer unit with cartridge, microtubing, pen-like handpiece
 
 
 ### High-Yield Viva Voce Pearls
-- What is the Wand? (Answer: Computer controlled local anesthetic delivery system, 1997 [TPD p724].)
-- Its two flow rates? (Answer: 0.5 and 1.8 mL per minute [TPD p724].)
-- Two advantages of the Wand? (Answer: Precise control of flow and pressure; automatic aspiration [TPD p724].)
-- What is EMLA? (Answer: Eutectic mixture of lidocaine and prilocaine, 1:1 by weight [TPD p724].)
-- How long before the procedure is EMLA applied? (Answer: 1 hour, under an occlusive dressing [TPD p725].)
-- Why is EMLA avoided under 6 months? (Answer: Prilocaine metabolite may cause methemoglobinemia [TPD p725].)
+- What is the Wand? (Answer: Computer controlled local anesthetic delivery system, 1997 [TPD4 p785].)
+- Its two flow rates? (Answer: 0.5 and 1.8 mL per minute [TPD4 p785].)
+- Two advantages of the Wand? (Answer: Precise control of flow and pressure; automatic aspiration [TPD4 p785].)
+- What is EMLA? (Answer: Eutectic mixture of lidocaine and prilocaine, 1:1 by weight [TPD4 p785].)
+- How long before the procedure is EMLA applied? (Answer: 1 hour, under an occlusive dressing [TPD4 p786].)
+- Why is EMLA avoided under 6 months? (Answer: Prilocaine metabolite may cause methemoglobinemia [TPD4 p786].)
 - How quickly does lignocaine spray act? (Answer: About 1 minute, lasting about 10 [TOP p475].)
 - How long does 5 percent ointment take? (Answer: 3 to 4 minutes [TOP p475].)
 - How does ethyl chloride numb? (Answer: By refrigeration [TOP p475].)
 - Principle of electronic dental anesthesia? (Answer: Transcutaneous electrical nerve stimulation [TOP p475].)
-- Name three contraindications to it. (Answer: Pacemaker, neurological disorder, pregnancy [TPD p725].)
-- How can numbness be reversed electronically? (Answer: Low frequency EDA for 10 to 15 minutes [TPD p725].)
+- Name three contraindications to it. (Answer: Pacemaker, neurological disorder, pregnancy [TPD4 p786].)
+- How can numbness be reversed electronically? (Answer: Low frequency EDA for 10 to 15 minutes [TPD4 p786].)
 - What is jet injection best for? (Answer: Surface anesthesia before palatal injections [TOP p474].)
 - How long is the intraoral patch left? (Answer: 15 minutes [TOP p474].)
-- How does a safety syringe work? (Answer: A sheath locks over the needle on withdrawal [TPD p724].)
+- How does a safety syringe work? (Answer: A sheath locks over the needle on withdrawal [TPD4 p785].)
+
+
+---
+
+<a id='surg_ch61_newer_devices'></a>
+## Newer Injection Devices and Nonconventional Techniques for Pain Control
+**Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Vibration devices close the pain gate: VibraJect (1995), DentalVibe, Accupal and Buzzy (TPD4 Reference, p786, p788).
+- Jet injectors push solution through a very small orifice without a needle: Syrijet Mark II, Med-Jet H III, Injex (TPD4 Reference, p786-787).
+- Intraosseous systems inject into cancellous bone near the apex: Stabident needs two steps, IntraFlow one continuous step (TPD4 Reference, p787).
+- AMSA block: maxillary incisors, canine and premolars on one side; P-ASA block: six anterior teeth, canine to canine (TPD4 Reference, p787).
+- Periodontal ligament injection numbs a single mandibular tooth without a numb lip or tongue (TPD4 Reference, p787).
+- Single Tooth Anesthesia (STA, 2006) monitors exit pressure in real time by dynamic pressure-sensing (TPD4 Reference, p788).
+- Buzzy is a reusable 8 x 5 x 2.5 cm plastic bee that combines cold and vibration (TPD4 Reference, p788).
+
+> [!TIP]
+> **Clinical Pearl:** Most of these devices do one of three things: distract the nerve with vibration or cold, remove the needle, or numb only the tooth. Choose by what the child fears: the pain, the needle, or the fat lip.
+
+> [!NOTE]
+> **Layman's Intuition — Rubbing a Bumped Elbow:**
+> You rub a bumped elbow and it hurts less, because the rubbing reaches the brain first. Vibration and cold do the same for a needle.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** What are the recent modifications in the field of local anesthesia? (questionnaire item 8, *TPD4 Reference, p789*). Use this topic together with the Wand, EMLA and electronic dental anesthesia.
+* **Short Notes (5 Marks each):** (a) Vibrating devices for painless injection; (b) Jet injectors; (c) Intraosseous anesthesia; (d) Single Tooth Anesthesia; (e) Buzzy system; (f) Periodontal ligament injection.
+* **Brief Answers (2 Marks each):** (1) Principle of jet injection; (2) Teeth covered by the AMSA block; (3) What does DPS stand for? (4) Disadvantage of Stabident; (5) Calibration of an insulin syringe.
+
+
+#### 2. Classification of Newer Methods
+
+The chapter lists these methods one after another *(TPD4 Reference, p785-788)*. The grouping below is added for revision (extra).
+
+| Group | Methods |
+| :--- | :--- |
+| **Computer controlled delivery** | Wand, comfort control syringe, Single Tooth Anesthesia (STA) |
+| **Vibration, pressure or cold** | VibraJect, DentalVibe, Accupal, Buzzy |
+| **Needle-free jet injection** | Syrijet Mark II, Med-Jet H III, Injex |
+| **Intraosseous systems** | Stabident, IntraFlow |
+| **Nonconventional techniques** | AMSA block, palatal approach-anterior superior alveolar (P-ASA) block, periodontal ligament injection |
+| **Less frightening syringes** | Insulin syringe, safety syringes |
+| **Without injection** | EMLA, electronic dental anesthesia |
+| **New agents** | Centbucridine, ropivacaine, tetrodotoxin |
+
+
+#### 3. Vibration, Pressure and Cold: Closing the Pain Gate
+
+### Devices *(TPD4 Reference, p786, p788)*
+| Device | What it is | How it works |
+| :--- | :--- | :--- |
+| **VibraJect** (VibraJect LLC, USA) | First introduced in **1995**. A small vibrating attachment for a dental injection | A **clip bracket with a small motor** attaches easily to most dental syringes. The bracket is **autoclavable**, which prevents cross-contamination |
+| **DentalVibe** | Cordless, rechargeable, hand-held | A **U-shaped vibrating tip** on a microprocessor-controlled Vibra-Pulse motor gives soothing, pulsed, percussive **micro-oscillations** at the injection site. They stimulate the sensory receptors, close the neural **pain gate** and block the sensation. It also **lights the area** and **retracts the lip or cheek** |
+| **Accupal** (Hot Springs, AR, USA) | Cordless; uses **both vibration and pressure** to precondition the mucosa | Presses and vibrates **360 degrees** proximal to the needle penetration, which shuts the pain gate, according to the manufacturer |
+| **Buzzy** | Reusable **8 x 5 x 2.5 cm** plastic bee with a battery powered vibrating motor and an **18 g** solidly frozen ice pack underneath | Combines **coldness and vibration**. The wings contain freezeable gel packs. Designed for children, so it is fun and **distracts** from the pain |
+
+### Using the Accupal *(TPD4 Reference, p786)*
+1. Place the device at the injection site and apply **moderate pressure**.
+2. The unit lights up the area and begins to vibrate.
+3. Pass the needle through a **hole in the head of the disposable tip**, which is attached to the motor.
+
+
+#### 4. Jet Injectors
+
+### Principle *(TPD4 Reference, p786)*
+> "Jet-injection technology is based on the principle of using a mechanical energy source to create a release of pressure sufficient to push a dose of liquid medication through a very small orifice, creating a thin column of fluid with enough force that it can penetrate soft tissue into the subcutaneous tissue without a needle."
+
+**Believed advantages over needles:** fast and easy to use; little or no pain; less tissue damage; faster drug absorption at the injection site.
+
+### Systems *(TPD4 Reference, p786-787)*
+| System | Facts |
+| :--- | :--- |
+| **Syrijet Mark II** (also called Mizzy; Cherry Hill, NJ, USA) | On the market for nearly **40 years**. Accepts standard **1.8 mL** cartridges, so the solution stays sterile. Variable volume **0 to 0.2 mL**. Completely **autoclavable** |
+| **Med-Jet H III** (Medical International Technologies, Montreal, Canada) | Launched in **2011**. The maker claims an orifice **seven times smaller** than the smallest available needle. The fine stream pierces under pressure, then the rest of the dose spreads into the desired layer. **Low pressure** delivery without loss of accuracy, convenience or ease of use; comfortable, safe for the environment, affordable |
+| **Injex** | The jet penetrates mucosa painlessly or with only slight pain. Depth depends on the **volume** of anesthetic and the **nozzle pressure**. The shorter onset lowers treatment-induced **stress for children** |
+
+*TOP Reference* describes the same method in general terms and finds it most useful before palatal injections *(TOP Reference, p474)*.
+
+
+#### 5. Intraosseous Anesthesia
+
+*(TPD4 Reference, p787)*
+
+**Aim of every system:** to inject local anesthetic into the **cancellous bone adjacent to the apex** of the tooth.
+
+| Point | Stabident | IntraFlow |
+| :--- | :--- | :--- |
+| **Steps** | Perforate, withdraw, then find the hole with the needle | **Single step:** entry into the penetration zone, injection and withdrawal in one continuous step |
+| **Equipment** | Slow-speed handpiece with a latch contra-angle for the perforator; standard dental anesthetic syringe for the needle | Not described |
+| **Advantage** | Relatively inexpensive; uses equipment already in the office | No need to relocate the perforation site |
+| **Disadvantage** | The hole must be in an **accessible, visible place in the attached gingiva distal to the tooth**. In mobile alveolar mucosa it can be extremely difficult to find again once the perforator is withdrawn | Not given |
+
+
+#### 6. Nonconventional Techniques and Single Tooth Anesthesia
+
+### Two Palatal Approaches *(TPD4 Reference, p787)*
+| | AMSA nerve block | P-ASA nerve block |
+| :--- | :--- | :--- |
+| **Name** | Anterior middle superior alveolar | Palatal approach-anterior superior alveolar |
+| **Pulpal anesthesia** | Maxillary incisors, canine and premolars **on the side of injection** | **Six anterior teeth**, canine to canine, both sides |
+| **Soft tissue** | Entire hard palate on that side and the intraoral mucosa of the five teeth | Palatal and labial gingiva, mucoperiosteum and bone over these teeth |
+| **Extraoral numbness** | None | None |
+
+### Periodontal Ligament Injection (PDL) *(TPD4 Reference, p787)*
+Also called the **intraligamentary injection (ILI)**.
+
+* **Use:** anesthesia of a **single tooth in the mandible**. Gives pulpal anesthesia with only localized soft tissue anesthesia.
+* **Advantage:** no extraoral or lingual numbness, unlike the inferior alveolar nerve block.
+* **Disadvantages:** hard to find the precise site for the needle (within or at the entrance to the ligament); **bitter-tasting** solution may leak into the mouth.
+* Syringe, gauge and volume (30 gauge, about 0.2 mL) come from *TOP Reference, p471*; see the infiltration topic.
+
+### Single Tooth Anesthesia (STA) *(TPD4 Reference, p788)*
+1. Introduced in **2006** by the manufacturers of the Wand, the original computer controlled system (CCLAD).
+2. **Dynamic pressure-sensing (DPS)** monitors the exit pressure of the solution constantly, in real time, during all phases of delivery.
+3. Overcomes the problems of the PDL injection and simplifies **AMSA and P-ASA** injections.
+4. Can be used for all traditional intraoral techniques.
+5. New features: a **training mode** that explains the device verbally; **multicartridge** and **autocartridge retraction**.
+6. Because the pressure is strictly regulated, a **greater volume** can be given with more comfort and less tissue damage than with traditional syringes or PDL pressure devices.
+
+### Insulin Syringe *(TPD4 Reference, p788)*
+* Miniature needle, bright color and slim look: it appears **like a toy** and looks less menacing.
+* Less time is needed to convince the child, so appointments are shorter.
+* Marked at **0.025 mL** intervals: controlled, fractionated delivery without excessive force on the plunger.
+
+
+#### 7. Research on Pain Control
+
+*(TPD4 Reference, p788-789)*
+
+| Study | Method | Finding |
+| :--- | :--- | :--- |
+| **Yoshikawa et al (2003)** | VibraJect with a conventional syringe | **No significant** pain reduction |
+| **Saijo et al (2005)** | VibraJect with an electrical injection device | **No significant** decrease in pain at needle insertion or injection |
+| **Nanitsos et al (2009)** | VibraJect | **Recommended** for painless injection |
+| **Dabarakis et al** | Needle-less jet injection (Injex, from its reference title) | **17.6 percent** had pain during injection; **32.3 percent** felt dread or fear from the explosion of the injector |
+| **Nusstein et al (1998)** | Supplemental mandibular intraosseous injection, Stabident, 1.8 mL of 2% lidocaine with 1:100,000 epinephrine | **88 percent** success in total pulpal anesthesia of posterior teeth with irreversible pulpitis |
+| **Remmers et al (2008)** | IntraFlow as the primary technique against the inferior alveolar block | **13 of 15** subjects against **9 of 15** in posterior mandibular teeth |
+| **Ghasemi et al (2014)** | 27 and 30 gauge needles, inferior alveolar block in children | **Significant difference** in pain |
+| **Asokan et al (2014)** | Needle gauge | Pain of penetration may be controlled with **thinner** needles |
+| **Baxter et al (2011)** | Buzzy: external cold and vibration | **Quick-acting** option for pain reduction |
+
+[NOTE] The evidence for VibraJect is divided: two studies against, one for. The Baxter study is dated 2011 in the text and 2009 in the reference list, where its title concerns adult venipuncture.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **1995 VibraJect; 1997 Wand; 2006 STA; 2011 Med-Jet H III** *(TPD4 p785-788)*.
+* **0 to 0.2 mL:** Syrijet volume *(TPD4 p787)*.
+* **88 percent:** Stabident in irreversible pulpitis, Nusstein 1998 *(TPD4 p788)*.
+* **13 of 15 against 9 of 15:** IntraFlow and inferior alveolar block *(TPD4 p788-789)*.
+* **Catch question:** which intraosseous system is a single step? IntraFlow *(TPD4 p787)*.
+* **Catch question:** which block numbs canine to canine from the palate? P-ASA *(TPD4 p787)*.
+* **Catch question:** is a jet injector free of fear? No, 32.3 percent feared the explosion *(TPD4 p788)*.
+
+
+#### 9. Must-Draw Diagram: Three Ways to a Gentler Injection
+
+Draw **three panels**: a bee and vibrating tip closing the pain gate; a jet stream entering mucosa without a needle; and a lower tooth with the **intraosseous perforation in attached gingiva distal to it** and the needle in cancellous bone near the apex. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Stabident versus IntraFlow (TPD4 p787)
+
+| Feature | Stabident | IntraFlow |
+| --- | --- | --- |
+| Steps | Perforate, then inject | One continuous step |
+| Perforation site | Must be found again | Not relocated |
+| Equipment | Slow-speed handpiece and standard syringe | Not described |
+| Study result | 88 percent, irreversible pulpitis (p788) | 13 of 15 subjects (p788-789) |
+
+
+##### Periodontal Ligament Injection versus Inferior Alveolar Block (TPD4 p783, p787)
+
+| Feature | Periodontal ligament injection | Inferior alveolar block |
+| --- | --- | --- |
+| Teeth | One tooth | Mandibular teeth to the midline |
+| Lip and tongue | Not numb | Lip numb; anterior two-thirds of tongue |
+| Difficulty | Precise site; bitter leak | Landmarks and age level |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three panels: vibration and cold closing the pain gate, a needle-free jet entering mucosa, and an intraosseous perforation in attached gingiva distal to a lower tooth with solution in the cancellous bone near the apex.
+
+
+### High-Yield Viva Voce Pearls
+- What is VibraJect? (Answer: A small vibrating attachment, introduced in 1995, that clips to a dental syringe [TPD4 p786].)
+- How does DentalVibe reduce pain? (Answer: Pulsed micro-oscillations stimulate sensory receptors and close the pain gate [TPD4 p786].)
+- What else does DentalVibe do? (Answer: Lights the area and retracts the lip or cheek [TPD4 p786].)
+- What two things does the Accupal use? (Answer: Vibration and pressure [TPD4 p786].)
+- What is the principle of jet injection? (Answer: Mechanical energy pushes liquid through a very small orifice so that it enters soft tissue without a needle [TPD4 p786].)
+- Volume range of the Syrijet? (Answer: 0 to 0.2 mL [TPD4 p787].)
+- What sets the depth of penetration of the Injex jet? (Answer: Volume of anesthetic and nozzle pressure [TPD4 p787].)
+- Where does intraosseous anesthesia deposit solution? (Answer: In cancellous bone adjacent to the apex [TPD4 p787].)
+- Main drawback of Stabident? (Answer: The perforation must be accessible, in attached gingiva distal to the tooth; it is hard to find again in mobile mucosa [TPD4 p787].)
+- Which teeth does the AMSA block cover? (Answer: Maxillary incisors, canine and premolars on one side [TPD4 p787].)
+- Which teeth does the P-ASA block cover? (Answer: Six anterior teeth, canine to canine [TPD4 p787].)
+- Advantage of the PDL injection in the mandible? (Answer: No extraoral or lingual anesthesia [TPD4 p787].)
+- What is DPS? (Answer: Dynamic pressure-sensing, constant real time monitoring of exit pressure in the STA system [TPD4 p788].)
+- Describe Buzzy. (Answer: Reusable plastic bee, 8 x 5 x 2.5 cm, with a vibrating motor and an 18 g ice pack [TPD4 p788].)
+- Why use an insulin syringe in a child? (Answer: Toy-like look, miniature needle, 0.025 mL markings, little force [TPD4 p788].)
+- Success of the Stabident in irreversible pulpitis? (Answer: 88 percent, Nusstein 1998 [TPD4 p788].)
 
 
 ---
@@ -56505,7 +56724,7 @@ Draw the **Wand**: computer unit with cartridge, microtubing, pen-like handpiece
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- Complications are local or systemic, primary or secondary, mild or severe, transient or permanent, from solution or from needle (TPD Reference, p725).
+- Complications are local or systemic, primary or secondary, mild or severe, transient or permanent, from solution or from needle (TPD4 Reference, p788).
 - Problems special to children: fear of numbness, lip biting, pulling and rubbing (TOP Reference, p476).
 - Warn against lip biting right after the injection and again before leaving, in front of the parent (TOP Reference, p476).
 - Syncope is rare in children: crying and moving limbs prevent pooling of blood (TOP Reference, p476).
@@ -56529,7 +56748,7 @@ Draw the **Wand**: computer unit with cartridge, microtubing, pen-like handpiece
 * **Short Notes (5 Marks each):** (a) Local anesthetic toxicity; (b) Lip biting; (c) Facial paralysis after an inferior alveolar block; (d) Allergy to local anesthetics.
 * **Brief Answers (2 Marks each):** (1) Four causes of toxicity; (2) Why is syncope rare in children? (3) Cause of trismus; (4) Primary versus secondary complication; (5) Which preservative causes allergy?
 
-### Classification *(TPD Reference, p725)*
+### Classification *(TPD4 Reference, p788)*
 | Basis | First | Second |
 | :--- | :--- | :--- |
 | **Site** | **Local:** in the region of injection | **Systemic:** affecting general bodily health |
@@ -56537,7 +56756,7 @@ Draw the **Wand**: computer unit with cartridge, microtubing, pen-like handpiece
 | **Severity** | **Mild:** slight changes that reverse without specific treatment | **Severe:** pronounced deviation, needs a definite plan of treatment |
 | **Outcome** | **Transient:** may be severe but leaves no residual effect | **Permanent:** may be mild but leaves a residual effect |
 
-### By Cause *(TPD Reference, p725-726)*
+### By Cause *(TPD4 Reference, p788-789)*
 | Due to the solution | Due to insertion of the needle |
 | :--- | :--- |
 | Toxicity | Syncope |
@@ -56547,7 +56766,7 @@ Draw the **Wand**: computer unit with cartridge, microtubing, pen-like handpiece
 | Infection from contaminated solution | Infection |
 | Local irritation or tissue reaction | Broken needle; hematoma and sloughing; facial nerve paralysis; burning on injection |
 
-[NOTE] The table on p725 lists **syncope** under the solution; Points to Remember (p726) puts it under the **needle**. The needle column follows Points to Remember.
+[NOTE] The 4th edition lists **syncope** under the **needle** both in the table (p788) and in Points to Remember (p789). The 3rd edition table put it under the solution *(TPD Reference, p725)*.
 
 
 #### 2. Problems Special to Children
@@ -56560,7 +56779,7 @@ Draw the **Wand**: computer unit with cartridge, microtubing, pen-like handpiece
 | **Lip biting** | Numb lip is chewed | Warn right after injection; repeat before the child leaves the chair, with the parent present; the parent must know what the child is told |
 | **Pulling and rubbing** | Child pulls the lip or rubs hard; bruised, inflamed tissue | Watch and discourage |
 
-Short-acting agents (chloroprocaine) help a child likely to bite; bupivacaine is avoided *(TPD p712, p714)*.
+Short-acting agents (chloroprocaine) help a child likely to bite; bupivacaine is avoided *(TPD4 p773, p775)*.
 
 
 #### 3. Complications of Injection
@@ -56611,7 +56830,7 @@ Few cases reported. Suspect it with **urticaria, facial edema or breathlessness*
 
 * Most toxic reactions are **mild, immediate and transient** and need no treatment *(TOP Reference, p477)*.
 * **Prevention:** monitor closely; **aspirate**; inject slowly; stay within toxic limits; withdraw the needle at the first sign of an adverse response *(TOP p476-477)*.
-* **Methemoglobinemia:** methylene blue 1 to 2 mg/kg IV over 5 minutes *(TPD Reference, p715)*.
+* **Methemoglobinemia:** methylene blue 1 to 2 mg/kg IV over 5 minutes *(TPD4 Reference, p776)*.
 * TOP refers to general textbooks for the full management, which is similar to that of adults. Emergency care in the clinic belongs to Chapter 66.
 
 
@@ -56620,7 +56839,7 @@ Few cases reported. Suspect it with **urticaria, facial edema or breathlessness*
 * **First sign of toxicity:** light headedness and a numb tongue *(TOP p477)*.
 * **Four causes** of toxicity *(TOP p477)*.
 * **Catch question:** why do children rarely faint? They move and cry *(TOP p476)*.
-* **Catch question:** severe but transient? It leaves no residual effect *(TPD p725)*.
+* **Catch question:** severe but transient? It leaves no residual effect *(TPD4 p788)*.
 * **Catch question:** which gland is entered in facial paralysis? Parotid *(TOP p476)*.
 
 
@@ -56645,8 +56864,8 @@ Draw a **rising ladder** with plasma level from 0 to 24 mcg/mL on the side and t
 
 
 ### High-Yield Viva Voce Pearls
-- Classify complications of local anesthesia. (Answer: Local or systemic, primary or secondary, mild or severe, transient or permanent, due to solution or needle [TPD p725].)
-- What is a secondary complication? (Answer: Manifested later although caused at the time of injection [TPD p725].)
+- Classify complications of local anesthesia. (Answer: Local or systemic, primary or secondary, mild or severe, transient or permanent, due to solution or needle [TPD4 p788].)
+- What is a secondary complication? (Answer: Manifested later although caused at the time of injection [TPD4 p788].)
 - Commonest preventable problem in children after a block? (Answer: Lip biting; warn child and parent [TOP p476].)
 - When is the lip biting warning given? (Answer: Immediately after injection and again before leaving the chair [TOP p476].)
 - Why is syncope rare in children? (Answer: Limb movement and crying prevent pooling of blood [TOP p476].)
@@ -81718,19 +81937,24 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Definition** | Loss of sensation in a circumscribed area; no loss of consciousness | TPD p709; TOP p468 |
-| **Solution** | Agent, vasoconstrictor, metabisulfite 0.05-0.1%, preservative, thymol, Ringer's | TPD p710 |
-| **Theory** | Specific receptor, Strichartz 1987 | TPD p711; TOP p470 |
-| **Lidocaine** | 4.4 plain, 7 with vasoconstrictor (TPD); 4 mg/kg both (TOP) | TPD p713; TOP p477 |
-| **Articaine** | Child 5, adult 7 mg/kg; no sulfur allergy | TPD p716 |
-| **Prilocaine** | 6 mg/kg; methemoglobinemia; methylene blue 1-2 mg/kg | TPD p715; TOP p477 |
-| **Bupivacaine** | 1.3 (TPD), 1.2 mg/kg (TOP); avoid in young children | TPD p714; TOP p477 |
+| **Definition** | Loss of sensation in a circumscribed area; no loss of consciousness | TPD4 p770; TOP p468 |
+| **Solution** | Agent, vasoconstrictor, metabisulfite 0.05-0.1%, preservative, thymol, Ringer's | TPD4 p771 |
+| **Theory** | Specific receptor, Strichartz 1987 | TPD4 p772; TOP p470 |
+| **Lidocaine** | 4.4 plain, 7 with vasoconstrictor (TPD4); 4 mg/kg both (TOP) | TPD4 p774; TOP p477 |
+| **Articaine** | Child 5, adult 7 mg/kg; no sulfur allergy | TPD4 p777 |
+| **Prilocaine** | 6 mg/kg; methemoglobinemia; methylene blue 1-2 mg/kg | TPD4 p776; TOP p477 |
+| **Bupivacaine** | 1.3 (TPD4), 1.2 mg/kg (TOP); avoid in young children | TPD4 p775; TOP p477 |
 | **Needles** | Infiltration 1 inch, block 1 5/8 inch, both 25 gauge | TOP p471 |
-| **Mandibular foramen** | Below at 3, level at 6, above at 12 years | TOP p472 |
-| **PSA block** | Misses the mesiobuccal root of the first molar | TPD p719 |
-| **Nasopalatine** | 0.25 mL labially, then 0.25-0.5 mL | TPD p720 |
-| **Wand** | 1997; 0.5 and 1.8 mL/min | TPD p724 |
-| **EMLA** | 1:1 lidocaine and prilocaine; 1 hour; not under 6 months | TPD p724-725 |
+| **Mandibular foramen** | Below at 3, level at 6, above at 12 years (TOP); inject below 0-6, at 6-12, above from 12 (TPD4) | TOP p472; TPD4 p784 |
+| **PSA block** | Misses the mesiobuccal root of the first molar | TPD4 p780 |
+| **Nasopalatine** | 0.25 mL labially, then 0.25-0.5 mL | TPD4 p781 |
+| **Wand** | 1997; 0.5 and 1.8 mL/min | TPD4 p785 |
+| **EMLA** | 1:1 lidocaine and prilocaine; 1 hour; not under 6 months | TPD4 p785-786 |
+| **Pain gate devices** | VibraJect 1995, DentalVibe, Accupal, Buzzy (cold + vibration, 18 g ice) | TPD4 p786-788 |
+| **Jet injectors** | Syrijet 0-0.2 mL, Med-Jet H III 2011, Injex | TPD4 p786-787 |
+| **Intraosseous** | Stabident two steps, 88%; IntraFlow one step, 13 of 15 | TPD4 p787-789 |
+| **AMSA and P-ASA** | AMSA: incisor to premolars, one side; P-ASA: canine to canine | TPD4 p787 |
+| **STA** | 2006; dynamic pressure-sensing | TPD4 p788 |
 | **Toxicity** | Numb tongue, twitching, convulsions, coma, collapse | TOP p477 |
 
 
