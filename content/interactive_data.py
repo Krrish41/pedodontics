@@ -2,6 +2,74 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "ortho_ch32_incipient_diagnosis": {
+        "title": "Swallowing Type Explorer (TOP p379)",
+        "types": [
+            {"name": "Infantile", "badge": "Teeth Apart", "hemodynamics": "Normal in Neonate", "summary": "Tongue between the gum pads, facial muscles contract."},
+            {"name": "Mature", "badge": "Teeth Together", "hemodynamics": "Normal", "summary": "No facial or lip contraction."},
+            {"name": "Simple thrust", "badge": "Teeth Together", "hemodynamics": "Lips Contract", "summary": "Tongue between the teeth."},
+            {"name": "Complex thrust", "badge": "Teeth Apart", "hemodynamics": "Facial Muscles", "summary": "Mandible held by facial contraction."},
+            {"name": "Retained infantile", "badge": "Teeth Apart", "hemodynamics": "Low Gag Threshold", "summary": "Enlarged tonsils or adenoids."}
+        ]
+    },
+    "ortho_ch32_incipient_stages": {
+        "title": "Leighton Spacing Explorer (TOP p382)",
+        "types": [
+            {"name": "Crowded", "badge": "10 in 10", "hemodynamics": "Primary Crowding", "summary": "Permanent crowding is almost certain."},
+            {"name": "No spaces", "badge": "7 in 10", "hemodynamics": "Closed Dentition", "summary": "High chance of crowding."},
+            {"name": "Under 3 mm", "badge": "5 in 10", "hemodynamics": "Total Spacing", "summary": "Even chance."},
+            {"name": "3 to 6 mm", "badge": "2 in 10", "hemodynamics": "Total Spacing", "summary": "Low chance."},
+            {"name": "Over 6 mm", "badge": "None", "hemodynamics": "Total Spacing", "summary": "No crowding expected."}
+        ]
+    },
+    "ortho_ch32_preventive_procedures": {
+        "title": "Parent Education by Age (TPD p384-385)",
+        "types": [
+            {"name": "Prenatal", "badge": "Before Birth", "hemodynamics": "Mother", "summary": "Nutrition, calcium and phosphorus, oral hygiene."},
+            {"name": "Birth to 1", "badge": "Most Important", "hemodynamics": "Feeding", "summary": "Breastfeeding, physiologic nipple, cloth and warm saline."},
+            {"name": "1 to 3", "badge": "Weaning", "hemodynamics": "Bottle Stops", "summary": "By 18 to 24 months; brush twice a day."},
+            {"name": "3 to 6", "badge": "Habits", "hemodynamics": "Self Brushing", "summary": "Explain the effects of oral habits."},
+            {"name": "6 onwards", "badge": "Eruption", "hemodynamics": "Recall", "summary": "Exfoliation, eruption and space maintainers."}
+        ]
+    },
+    "ortho_ch32_interceptive_procedures": {
+        "title": "Muscle Exercise Explorer (TPD p394)",
+        "types": [
+            {"name": "Masseter", "badge": "Count to 10", "hemodynamics": "Clench", "summary": "Relax ten seconds, repeat until fatigued."},
+            {"name": "Upper lip", "badge": "15-20 min", "hemodynamics": "Stretch", "summary": "Daily for 4 to 5 months."},
+            {"name": "Button pull", "badge": "1 1/2 inch", "hemodynamics": "Lip Strength", "summary": "Pull the thread against lip pressure."},
+            {"name": "One elastic swallow", "badge": "5/16 inch", "hemodynamics": "Tongue", "summary": "Hold the elastic on the rugae and swallow."},
+            {"name": "Hold pull", "badge": "Frenum", "hemodynamics": "Tongue", "summary": "Stretches the lingual frenum."}
+        ]
+    },
+    "ortho_ch32_space_crowding": {
+        "title": "Space Regainer Explorer (TOP p413-415)",
+        "types": [
+            {"name": "Open coil", "badge": "Fixed", "hemodynamics": "Reciprocal", "summary": "Lower arch with the first premolar erupted."},
+            {"name": "Sectional arch", "badge": "Fixed", "hemodynamics": "Up to 4 mm", "summary": "Second molar may be erupted."},
+            {"name": "Lip bumper", "badge": "Fixed", "hemodynamics": "Lip Pressure", "summary": "Usually bilateral molar movement."},
+            {"name": "Split saddle", "badge": "Removable", "hemodynamics": "0.025 Wire", "summary": "Spread the loops to activate."},
+            {"name": "Sling shot", "badge": "Removable", "hemodynamics": "Elastic", "summary": "Change the elastic once a day."}
+        ]
+    },
+    "ortho_ch32_crossbite": {
+        "title": "Anterior Crossbite Type Explorer (TPD p391-392)",
+        "types": [
+            {"name": "Dentoalveolar", "badge": "One Tooth", "hemodynamics": "Retained Tooth", "summary": "Tongue blade, Catalan or springs."},
+            {"name": "Functional", "badge": "Pseudo III", "hemodynamics": "Forward Shift", "summary": "Remove occlusal prematurities."},
+            {"name": "Skeletal", "badge": "Segment", "hemodynamics": "Jaw Growth", "summary": "Myofunctional or orthopedic appliances."}
+        ]
+    },
+    "ortho_ch32_midline_diastema": {
+        "title": "Diastema Cause Explorer (TOP p425)",
+        "types": [
+            {"name": "Ugly duckling", "badge": "Normal", "hemodynamics": "Wait", "summary": "Closes with the permanent canines."},
+            {"name": "Habit", "badge": "Thumb, Tongue", "hemodynamics": "Stop Habit", "summary": "May close within limits."},
+            {"name": "Frenum", "badge": "Low Attached", "hemodynamics": "Close First", "summary": "Frenectomy after closure."},
+            {"name": "Mesiodens", "badge": "Extra Tooth", "hemodynamics": "Extract", "summary": "Then close the space."},
+            {"name": "Missing laterals", "badge": "Absent", "hemodynamics": "Two Options", "summary": "Hold for a prosthesis, or move the canines."}
+        ]
+    },
     "ortho_ch31_cephalometric_technique": {
         "title": "Cephalometrics History Explorer (TPD p371)",
         "types": [
@@ -1946,6 +2014,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch32_catalan",
+        "title": "Sloping Acrylic on the Lower Incisors",
+        "clue": "An acrylic plane is cemented on the lower incisors at 45 degrees; one upper incisor bites behind the lower teeth.",
+        "diagnosis": "Lower inclined plane (Catalan's appliance) for anterior crossbite.",
+        "viva_pearl": "Opens the bite if worn beyond two or three weeks (TOP p420)."
+    },
+    {
+        "id": "spot_ch32_locked_molar",
+        "title": "Molar Caught under a Bulge",
+        "clue": "A radiograph shows the first permanent molar under the distal bulge of the deciduous second molar.",
+        "diagnosis": "Deeply locked (ectopic) first permanent molar.",
+        "viva_pearl": "Slice the distal surface of the deciduous molar (TPD p388)."
+    },
+    {
+        "id": "spot_ch32_lip_bumper",
+        "title": "Acrylic Shield before the Lower Incisors",
+        "clue": "A heavy labial wire carries an acrylic flange that stands clear of the lower incisors and enters the molar tubes.",
+        "diagnosis": "Lip bumper (plumper).",
+        "viva_pearl": "Relieves lip pressure and distalizes the molars (TOP p414-415)."
+    },
+    {
         "id": "spot_ch31_convexity",
         "title": "Positive Angle at Point A",
         "clue": "On a lateral tracing, N-A and A-Pog meet at a positive angle of 14 degrees.",
@@ -2704,6 +2793,30 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch32_prev_inter",
+        "title": "Preventive versus Interceptive Orthodontics (TPD p384)",
+        "table": [
+            ["Timing", "Preventive: occlusion still normal", "Interceptive: signs have appeared"],
+            ["Supernumerary tooth", "Preventive: extract before displacement", "Interceptive: extract after displacement"]
+        ]
+    },
+    {
+        "id": "comp_ch32_steps",
+        "title": "Mesial Step versus Distal Step (TOP p384)",
+        "table": [
+            ["Leads to", "Mesial step: Class I if mild, or Class III", "Distal step: Class II"],
+            ["Share of children", "Mesial step: 49 percent", "Distal step: 14 percent"]
+        ]
+    },
+    {
+        "id": "comp_ch32_functional_skeletal",
+        "title": "Functional versus Skeletal Anterior Crossbite (TPD p392)",
+        "table": [
+            ["Cause", "Functional: occlusal prematurities", "Skeletal: jaw growth discrepancy"],
+            ["Treatment", "Functional: eliminate prematurities", "Skeletal: growth modification"]
+        ]
+    },
     {
         "id": "comp_ch31_downs_steiner",
         "title": "Downs versus Steiner (TPD p376-381)",

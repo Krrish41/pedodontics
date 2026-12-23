@@ -781,6 +781,22 @@ CHAPTERS = [
 | **S-line** | Chin to middle of the S below the nose; lips should touch it | TPD p381 |
 | **Tweed 1946** | FMA 25; IMPA 90; FMIA 65 | TPD p381 |
 | **Wits** | Class II: BO behind AO; Class III: BO ahead | TPD p382 |"""
+            },
+            {
+                "title": "39. Master Matrix: Preventive and Interceptive Orthodontics (Chapter 32)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Incipient malocclusion** | A condition with a tendency to develop into a deviation; dental, skeletal, dento-skeletal | TOP p371-372 |
+| **Leighton 1971** | Crowded 10, no spaces 7, under 3 mm 5, 3 to 6 mm 2 in 10; over 6 mm none | TOP p382 |
+| **Terminal planes** | Mesial 49, flush 37, distal 14 percent | TOP p384 |
+| **Preventive** | Graber 1966: preserve the integrity of normal occlusion | TPD p384 |
+| **Shedding** | Not more than 3 months difference between quadrants | TPD p387 |
+| **Interceptive** | Seven procedures; secondary prevention | TPD p389; TOP p412 |
+| **Crowding** | Under 2 mm observe; up to 3 to 4 mm disk; then extraction | TOP p416 |
+| **Tongue blade** | 45 degrees, 1 to 2 hours a day, 10 to 14 days | TPD p391; TOP p420 |
+| **Catalan** | 45 degree lower inclined plane, not beyond 2 or 3 weeks | TOP p420 |
+| **Posterior crossbite** | W-arch bilateral; cross elastics unilateral; screw 1/4 turn a week | TOP p423 |
+| **Diastema** | Over 0.5 mm; close before frenectomy; long term retention | TOP p425-428 |"""
             }
         ]
     }

@@ -83,114 +83,121 @@
 78. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
 79. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
 80. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
-81. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
-82. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
-83. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
-84. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
-85. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
-86. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
-87. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
-88. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
-89. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
-90. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
-91. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
-92. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
-93. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
-94. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
-95. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
-96. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
-97. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
-98. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
-99. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
-100. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
-101. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
-102. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
-103. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-104. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
-105. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
-106. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
-107. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
-108. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
-109. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
-110. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
-111. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
-112. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
-113. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
-114. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
-115. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
-116. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
-117. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
-118. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-119. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
-120. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
-121. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
-122. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
-123. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
-124. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
-125. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
-126. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
-127. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
-128. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
-129. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
-130. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
-131. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
-132. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
-133. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
-134. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
-135. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
-136. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
-137. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
-138. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
-139. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
-140. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
-141. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
-142. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
-143. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
-144. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
-145. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
-146. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
-147. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
-148. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
-149. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
-150. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
-151. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
-152. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
-153. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
-154. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
-155. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-156. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
-157. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
-158. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
-159. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
-160. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
-161. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
-162. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
-163. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-164. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-165. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-166. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-167. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-168. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-169. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-170. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-171. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-172. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-173. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-174. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-175. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-176. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-177. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-178. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-179. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-180. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-181. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-182. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-183. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-184. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-185. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-186. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-187. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-188. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+81. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
+82. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
+83. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
+84. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
+85. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
+86. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
+87. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
+88. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
+89. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
+90. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
+91. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
+92. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
+93. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
+94. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
+95. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
+96. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
+97. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
+98. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
+99. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
+100. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
+101. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
+102. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
+103. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
+104. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
+105. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
+106. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
+107. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
+108. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
+109. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
+110. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
+111. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+112. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+113. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+114. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+115. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+116. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+117. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
+118. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
+119. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
+120. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
+121. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
+122. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
+123. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
+124. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
+125. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
+126. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+127. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+128. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
+129. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
+130. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
+131. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
+132. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
+133. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
+134. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
+135. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
+136. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
+137. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
+138. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
+139. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
+140. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
+141. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
+142. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
+143. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
+144. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
+145. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
+146. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
+147. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
+148. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
+149. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
+150. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
+151. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
+152. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
+153. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
+154. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
+155. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
+156. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
+157. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
+158. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
+159. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
+160. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
+161. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
+162. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
+163. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+164. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+165. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+166. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+167. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
+168. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
+169. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
+170. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
+171. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+172. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+173. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+174. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+175. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+176. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+177. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+178. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+179. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+180. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+181. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+182. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+183. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+184. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+185. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+186. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+187. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+188. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+189. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+190. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+191. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+192. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+193. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+194. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+195. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -14798,6 +14805,1372 @@ Draw three sketches: **(1)** S, N, A and B with SNA 82, SNB 80 and ANB 2; **(2)*
 - Give the three Tweed angles. (Answer: FMA 25, IMPA 90 and FMIA 65 degrees [TPD p381].)
 - When is the Wits appraisal used? (Answer: When ANB is not reliable [TPD p382].)
 - What is the Wits finding in Class III? (Answer: BO lies ahead of AO [TPD p382].)
+
+
+---
+
+<a id='ortho_ch32_incipient_diagnosis'></a>
+## Incipient Malocclusion: Definition, Types and Essentials of Diagnosis
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Incipient means beginning to exist or coming to existence (TOP Reference, p371).
+- Three types: dental, skeletal and dento-skeletal (TOP p372).
+- It is the result of a developmental process, not a pathologic one (TOP p372).
+- Essentials of diagnosis: general evaluation, structural assessment, functional assessment (TOP p372-379).
+- Normal nasolabial angle is 110 degrees; less in a prognathic, more in a retrognathic maxilla (TOP p376).
+- Retained infantile swallow is the only type linked with enlarged tonsils and a low gag threshold (TOP p379).
+
+> [!TIP]
+> **Clinical Pearl:** Open the first interview with the question "What problem concerns you the most?" The dentist's own judgement comes later (TOP p372).
+
+> [!NOTE]
+> **Layman's Intuition — Clouds before Rain:**
+> An incipient malocclusion is a dark cloud, not yet a storm. History, structure and function are the three windows you look through.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** What are the important steps in early diagnosis of incipient malocclusion problems? (*TOP self-assessment, p387*)
+* **Short Notes (5 Marks each):** (a) Types of incipient malocclusion; (b) Tests for mouth breathing; (c) Differential diagnosis of swallowing types; (d) Rationale of incipient malocclusion (*TOP self-assessment, p387*).
+* **Brief Answers (2 Marks each):** (1) What does the word incipient indicate? (*TOP p387*); (2) Different facial forms (*TOP p387*); (3) Nasolabial angle; (4) Butterfly test; (5) Speech sounds that indicate dental problems.
+
+
+#### 2. Definitions
+
+*(TOP Reference, p371; read from the page image)*
+
+* **Incipient:** "Beginning to exist or coming to existence."
+* **Malocclusion:** "Such malposition and contact of maxillary and mandibular teeth as to interfere with the highest efficiency during excursive movements of jaws which are essential for mastication and normal functions."
+* **Incipient malocclusion:** "A incipient malocclusion may be defined as a condition which shows a tendency to develop into a deviation from the normal dentofacial or occlusal relationship."
+* **Diagnosis:** "Diagnosis is the study and interpretation of data concerning a clinical problem in order to determine the presence or absence of an abnormality."
+* **Graber (1994):** "the goal of the diagnostic process is to produce a list of all the patient's problems and to state them clearly and concisely" *(p372)*.
+
+
+#### 3. Types of Incipient Malocclusion
+
+*(TOP Reference, Table 9.1, p372)*
+
+| Dental | Skeletal | Dento-skeletal |
+| :--- | :--- | :--- |
+| Involves a tooth or a group of teeth | Mandible or maxilla in abnormal relation to each other or to the anterior cranial base; occurs during growth | Combination of both |
+| Crowding in the deciduous dentition | Developing mandibular growth in Class III relation | Deficient mandibular growth with lower anterior crowding |
+| Rotation interfering with mastication | Maxilla developing in Class II relation | |
+| Dental caries causing mesiodistal space loss | | |
+| Space loss with premature loss of deciduous teeth | | |
+| Anterior and posterior crossbite | | |
+
+
+#### 4. Concept and Rationale
+
+*(TOP Reference, p371-372)*
+
+* The pedodontist sees the child at a very young age and at intervals (preschool, school, teenage), so early detection **rests with the pedodontist**.
+* It may be present as early as the **predentate period, deciduous dentition or mixed dentition**.
+* Early recognition needs knowledge of what is normal and a classification of normal and abnormal.
+* **Traditional approach:** normal occlusion is favourable, functional and esthetically acceptable. **Modern concept:** prevention oriented **early detection** of problems.
+* It is a **developmental**, not a pathologic, process. The signs measured are **morphologic**, but diagnosis rests on symptoms of **impaired function and/or psychological acceptance** that made the patient seek treatment.
+* Growth is dynamic from birth until the early teenage. Build rapport and explain to the parent that a normal occlusion may not always develop, and that it is easier to prevent and intercept than to correct later.
+
+
+#### 5. General Evaluation (History)
+
+*(TOP Reference, p372-373)*
+
+| Item | What to look for, and why |
+| :--- | :--- |
+| **Initial contact** | May be by telephone: age, source of referral, parents' awareness; is the concern cosmetic, or function and oral health? |
+| **Chief complaint** | Two logical reasons: **impaired dentofacial esthetics** and **impaired function**. Find their relative importance to the patient |
+| **Medical history** | Background to the patient's overall situation; orthodontic problems are almost always the culmination of a developmental process |
+| **Dental history** | Attitude to treatment; parents' own orthodontic treatment (hereditary component) |
+| **Genetic history** | Siblings, parents or close relatives with orthodontic treatment; facial characteristics of a craniofacial syndrome |
+| **Social-behavioural history** | Progress in school; feelings of self worth; names used by other children. In a slow or learning disabled child, reduce the patient's responsibility: prefer a **fixed** to a removable appliance |
+| **Age** | Growth modification with functional and orthopedic appliances is done **during growth**; surgery **after growth ceases** |
+| **Sex** | **Females precede males** in the onset of the pubertal growth spurt and in termination of growth |
+| **Prenatal history** | Drugs like **thalidomide**, and **German measles**, can cause congenital deformities. **Forceps delivery** predisposes to TMJ injuries, with marked mandibular growth retardation |
+| **Family history** | Skeletal Class II and III malocclusions are **inherited** |
+
+
+#### 6. Structural Assessment
+
+*(TOP Reference, p373-378)*
+
+**Extraoral**
+
+* **Physical growth status:** record height and weight; compare growth that has occurred with what remains.
+* **Body type:** ectomorphic, mesomorphic, endomorphic.
+* **Facial type:** mesofacial, brachyfacial, dolichofacial.
+* **Shape of head:** dolichocephalic, mesocephalic, brachycephalic.
+* **Profile analysis**, anteroposterior and vertical: protruded or retruded mandible or maxilla; relation to cranial structures.
+* **Lip posture at rest**, color, size, mentolabial sulcus.
+* **Relative symmetry:** size and shape of nose; chin button size and contour.
+
+| Sign | Reading *(TOP p375-378)* |
+| :--- | :--- |
+| **Straight profile** | Normal |
+| **Convex profile** | Class II malocclusion, usually a mandible placed too far posteriorly |
+| **Concave profile** | Class III malocclusion: maxilla too far back or mandible too far forward |
+| **Mentolabial sulcus** | Normal: no contraction of muscle. Hyperactive: **puckering of the chin** |
+| **Nasolabial angle** | Normal **110 degrees**; prognathic maxilla **less than 110**; retrognathic maxilla **more than 110** |
+| **Normal proportions** | Thirds of the face roughly equal; intercanthal distance about equal to alar nasal base width; mouth as wide as the distance between the medial limbus of the two eyes |
+| **Two-finger test at points A and B** | Normal: hand at an even level. **Prognathism:** middle finger ahead of index finger, hand points **downward**. **Retrognathism:** index finger ahead, hand points **upward** |
+| **Vertical facial height** | Angle between the lower border of the mandible and the Frankfort horizontal plane |
+
+**Intraoral**
+
+* **Jaw relationship:** anteroposterior (overjet), vertical (overbite), lateral (crossbite).
+* **Teeth:** number present and absent; identification; abnormality of size, shape or position; restorative status; tooth to bone ratio; oral hygiene; centric occlusion, molar and canine relationship; overjet and overbite; midline.
+* **Soft tissue:** gingiva (color, texture, hypertrophy); upper and lower labial frenum; tongue size, shape and posture; palate, tonsils, adenoids; vestibular mucosa; lip morphology, color, texture and tissue character (hypotonic, flaccid, hypertonic, functionless, redundant, short, long).
+* **TMJ:** clicking, crepitus or popping. Excessive mobility of individual teeth.
+* **Function:** lip position relative to the incisors, and tongue position and pressure, during mastication, deglutition, respiration and speech.
+
+
+#### 7. Functional Assessment: Respiration and Speech
+
+**Tests for mouth breathing** *(TOP Reference, p374, p379)*
+
+| Test | Nasal breather | Mouth breather |
+| :--- | :--- | :--- |
+| **Observe unnoticed** | Lips touch lightly | Lips kept apart |
+| **Deep breath through the nose, lips closed** | Good reflex control of alar muscles; **nares dilate** on inspiration | Nares do not change size or shape, and occasionally **contract** |
+| **Mirror test** (double sided mirror between nose and mouth) | Fogging on the **nasal** side | Fogging on the **oral** side |
+| **Cotton (butterfly) test**, cotton over the upper lip below the nostrils | Cotton **flutters down**; also detects unilateral nasal blocking | No flutter |
+| **Water test**, mouth filled with water | Retained with ease | Finds it difficult |
+
+**Speech difficulties indicating dental problems (Bell 1980)** *(Table 9.2, p379; read from the page image)*
+
+| Speech sound | Type | Dental problem |
+| :--- | :--- | :--- |
+| **/s/ /z/** | Sibilant | Lisp: large gap between incisors, missing incisors, open bite |
+| **/t/ /d/** | Linguo-alveolar stop *(print partly damaged: "Li..o", with "alveolar stop" run into the next column)* | Irregular incisors, especially lingual position of maxillary incisors; supernumerary teeth; tongue tie |
+| **/f/ /v/** | Linguodental *(as printed)* | Excessive protrusion of the mandible |
+| **/th/ /ch/ /sh/** voiced or voiceless | Linguodental fricative | Severe open bite, missing incisors |
+| **/l/** | Linguo-alveolar continuant | Tongue tie |
+
+**Print point:** /f/ and /v/ are printed as linguodental; phonetically they are labiodental *(extra)*.
+
+
+#### 8. Functional Assessment: Swallowing and Occlusal Interference
+
+**Differential diagnosis of swallowing types** *(TOP Reference, Table 9.3, p379; read from the page image)*
+
+| Signs and symptoms | Infantile | Mature | Simple tongue thrust | Complex tongue thrust | Retained infantile |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Tongue between teeth** | Yes | No | Yes | Yes | Yes |
+| **Endogenous** | Yes | No | No | No | Yes |
+| **Mandibular stabilization by facial contractions** | Yes | No | No | Yes | Yes |
+| **Teeth-together swallow** | No | Yes | Yes | No | No |
+| **Lip and mentalis contractions** | Yes | No | Yes | Yes | Yes |
+| **Enlarged tonsils and adenoids, or history of low gag reflex threshold** | No | No | No | No | Yes |
+
+**Occlusal interference** *(p379-380)*: interferences in centric or eccentric positions lead to a **deviated path of closure**, muscle imbalance, and possible distortion of the craniofacial skeleton and alveolar arches. Examples: **pseudo Class III** from functional disturbance; a **bilateral crossbite appearing unilateral**. It may also affect TMJ growth and function.
+
+**Recent methods of orthodontic evaluation** *(p380)*: (1) RMO's Jiffy orthodontic evaluation; (2) PorDios (purpose on request digitizer input-output system), IBM compatible; (3) Dentofacial planner; (4) Quick ceph image; (5) Digigraph, which combines imaging, computer technology and 3-D sonic digitizing.
+
+
+#### 9. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** simple or complex tongue thrust? Simple is a **teeth-together** swallow; complex is **teeth-apart** *(TOP p379)*.
+* **Catch question:** which swallow needs facial muscles? Infantile, complex thrust and retained infantile *(TOP p379)*.
+* **Catch question:** a fixed or removable appliance for a slow child? **Fixed** *(TOP p373)*.
+* **Catch question:** hand points upward in the two-finger test? **Retrognathism** *(TOP p378)*.
+
+
+#### 10. Must-Draw Diagram: Profiles and Nasolabial Angle
+
+Draw three profiles, **straight, convex and concave**, with points A and B, and label the malocclusion of each and the nasolabial angle of **110 degrees**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Nasal versus Mouth Breather (TOP p374, p379)
+
+| Feature | Nasal breather | Mouth breather |
+| --- | --- | --- |
+| Lips at rest | Touch lightly | Parted |
+| Nares on deep inspiration | Dilate | Unchanged or contract |
+| Mirror | Fogs on the nasal side | Fogs on the oral side |
+| Water test | Easy | Difficult |
+
+
+##### Simple versus Complex Tongue Thrust (TOP p379)
+
+| Feature | Simple | Complex |
+| --- | --- | --- |
+| Teeth together in swallow | Yes | No |
+| Stabilized by facial muscles | No | Yes |
+| Lip and mentalis contraction | Yes | Yes |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Straight, convex and concave profiles with points A and B, and the nasolabial angle.
+
+
+### High-Yield Viva Voce Pearls
+- What does incipient mean? (Answer: Beginning to exist or coming to existence [TOP p371].)
+- Define incipient malocclusion. (Answer: A condition which shows a tendency to develop into a deviation from the normal dentofacial or occlusal relationship [TOP p371].)
+- Name its three types. (Answer: Dental, skeletal and dento-skeletal [TOP p372].)
+- Give an example of a dento-skeletal type. (Answer: Deficient mandibular growth with lower anterior crowding [TOP p372].)
+- What are the three essentials of diagnosis? (Answer: General evaluation, structural assessment and functional assessment [TOP p372-374].)
+- What is the normal nasolabial angle? (Answer: 110 degrees [TOP p376].)
+- What does a convex profile indicate? (Answer: Class II malocclusion, usually from a posteriorly placed mandible [TOP p375].)
+- What does puckering of the chin show? (Answer: A hyperactive mentalis region at the mentolabial sulcus [TOP p376].)
+- Which delivery predisposes to TMJ injury? (Answer: Forceps delivery [TOP p373].)
+- What is the butterfly test? (Answer: Butterfly-shaped cotton below the nostrils; flutter shows nasal breathing [TOP p374].)
+- Which test detects unilateral nasal blocking? (Answer: The cotton test [TOP p374].)
+- Which sounds are affected by a gap between the incisors? (Answer: /s/ and /z/, a lisp [TOP p379].)
+- Which sound is distorted by tongue tie? (Answer: /l/ [TOP p379].)
+- How do simple and complex tongue thrusts differ? (Answer: Teeth are together in the simple type and apart in the complex type [TOP p379].)
+
+
+---
+
+<a id='ortho_ch32_incipient_stages'></a>
+## Incipient Malocclusion: Problems by Stage of Development
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Predentate period: delivery, preterm birth, neonatal jaw relation, infantile swallow and feeding (TOP Reference, p380-381).
+- Palatal groove formation reaches 87.5 percent when intubation lasts 15 days or more (TOP p380).
+- Leighton 1971: crowded primary teeth mean crowding in 10 of 10; over 6 mm spacing, none (TOP p382).
+- Diagnostic records at 5, 6.5 and 7.5 to 8 years (TOP p382).
+- A mild mesial step gives the best chance of Class I; a distal step virtually none (TOP p384).
+- Loss of the second primary molar gives most mesial drift; loss of the canine most distal drift (TOP p386).
+
+> [!TIP]
+> **Clinical Pearl:** In a unilateral crossbite with a midline shift, guide the mandible into centric relation first: most turn out to be bilateral with a functional shift (TOP p382).
+
+> [!NOTE]
+> **Layman's Intuition — A Growing Tree and Its Stake:**
+> Each stage bends the tree a little: birth, feeding, habits, lost teeth. A small stake early does more than a strong rope later.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** List out the various anomalies in predentate, primary dentition and mixed dentition (*TOP self-assessment, p387*).
+* **Short Notes (5 Marks each):** (a) What is retained infantile swallow and what will happen if it is not checked on time? (*TOP p387*); (b) What is ectopic eruption and how does it lead to malocclusion? (*TOP p387*); (c) Terminal planes and developing occlusion; (d) Factors influencing mesial and distal drift.
+* **Brief Answers (2 Marks each):** (1) Leighton's prediction; (2) Ankylosed primary molar; (3) Hypophosphatasia; (4) Effects of orotracheal intubation.
+
+
+#### 2. Predentate Period: Delivery and Preterm Birth
+
+**Type of delivery** *(TOP Reference, p380)*
+
+* **Forceps:** high incidence of **crossbite**; abnormal arch dimension (larger maxillary height, greater mandibular arch length); narrower arch; fewer bilaterally stable occlusions and more asymmetric molar and canine occlusion.
+* **Traumatic breach delivery:** increased **asymmetric molar occlusion**.
+
+**Preterm birth** (gestational age under **37 weeks**) *(p380-381)*
+
+| Finding | Details |
+| :--- | :--- |
+| **Palatal grooves and cleft formation** | Prolonged **orotracheal intubation**: airway damage, palatal groove, defective primary incisors, acquired cleft palate |
+| **Primary incisor defects** | **Fourfold** increase in intubated infants, in approximately **85 percent** of cases; nearly **two-thirds** of affected maxillary incisors lie to the **left** of the midline (right handed intubation technique) |
+| **Alveolar ridge groove** (Greenberg and Nowak, 1984) | **47.6 percent** with intubation for 1 to 62 days; palatal groove **87.5 percent** when intubated **15 days or more** |
+| **Prevention** | An **intraoral device** that stops the endotracheal tube pressing directly on the palate |
+| **Delayed eruption** | Fadavi (1992): delayed in premature infants. Viscardi (1994): first primary teeth erupt at the usual chronologic age in **healthy** premature infants, but late with prolonged mechanical ventilation or inadequate nutrition |
+
+
+#### 3. Predentate Period: Jaw Relation, Swallow and Feeding
+
+*(TOP Reference, p381)*
+
+**Neonatal jaw relationship**
+
+* Gum pads touch over much of the arch, but no precise bite is seen yet. The **forward maxillary gum pad** corrects itself as the mandible grows.
+* **Anterior open bite** may not be transient: seen in **2 percent** of neonates. An oral habit raises its incidence by **4 months**; it may persist later with tongue thrust.
+
+**Infantile swallowing**
+
+* The tongue lies **between the gum pads**; the mandible is stabilized by obvious contraction of the facial muscles. The **buccinator** is particularly strong, as in nursing.
+* Disappears gradually with **eruption of the incisors**. The change is not sudden: a **transitional swallow** may cause an open bite.
+
+**Retained infantile swallowing:** persistence of the reflex even after permanent teeth arrive. Signs:
+
+* Very strong contraction of the lips, facial muscles and buccinator; tongue thrust strongly between the teeth in front and on both sides.
+* **Inexpressive face**, as the seventh nerve muscles are used to stabilize the mandible.
+* Serious **difficulty in mastication**: teeth occlude on only **one molar in each quadrant**; chewing between tongue tip and palate.
+* **Low gag threshold**; restriction to a soft diet; does not enjoy eating.
+* Prognosis for conditioning is sometimes **very poor**; may accompany craniofacial syndromes or neural deficits, which the dentist may be first to recognize and refer.
+
+**Inadequate breastfeeding:** early weaning and very short breastfeeding give low impact muscular activity, which interferes with the alveolar ridges and hard palate and leads to **posterior crossbite** in the primary dentition. Karjalainen (1999): early bottle feeding indicates low muscular activity.
+
+
+#### 4. Deciduous Dentition: Records and Spacing
+
+**Aim of observing:** to prevent and intercept malocclusion. Serial examinations, cephalograms, lateral jaw and intraoral radiographs and casts are taken *(TOP Reference, p382)*.
+
+**When to obtain diagnostic records**
+
+1. Before the permanent **mandibular incisors** begin to erupt: **age 5**.
+2. After the permanent **maxillary incisors** begin to erupt: **age 6.5**.
+3. After the permanent **maxillary lateral incisors** begin to erupt: **age 7.5 to 8**.
+
+**Leighton's prediction (1971)** *(p382; read from the page image)*
+
+| Spacing in deciduous dentition | Chance of crowding in permanent dentition |
+| :--- | :--- |
+| **Crowding** | 10 in 10 |
+| **No spaces** | 7 in 10 |
+| **Below 3 mm total** | 5 in 10 |
+| **3 to 6 mm** | 2 in 10 |
+| **Over 6 mm** | None |
+
+* A primary dentition without spacing gives crowding in almost **40 percent** *(p382)*. **Conflict on the same page:** Leighton's table gives 7 in 10 for no spaces.
+* Primate and developmental spaces do not guarantee freedom from crowding but usually alleviate some.
+* True crowding in the primary dentition is rare, and almost always means a crowded permanent dentition.
+* Crowding of isolated teeth may indicate a **sucking habit**: finger pressure tips lower anteriors lingually.
+
+
+#### 5. Deciduous Dentition: Transverse, Vertical, Overjet and Eruption
+
+*(TOP Reference, p382-383)*
+
+| Relation | Points |
+| :--- | :--- |
+| **Transverse** | A large midline discrepancy is unusual: suspect a **mandibular shift**, often a posterior crossbite. Check in **centric relation**, because a bilateral crossbite appears unilateral if the mandible shifts. True unilateral crossbite is rare |
+| **Causes** | Active thumb sucking (maxillary constriction); interference by **primary canines** (selective enamel removal eliminates the shift); over retained primary teeth (anterior crossbite) |
+| **Outcome** | A primary crossbite usually passes to the permanent dentition; if corrected it may not reappear. Untreated functional posterior crossbite causes compensatory change in the mandible and sometimes the **condyle** |
+| **Overbite** | About **2 mm** in the primary dentition |
+| **Anterior open bite** | Usually a sucking habit. If denied, investigate skeletal malocclusion, **condylar fracture** and **juvenile rheumatoid arthritis** |
+| **Overjet** | Excessive: non-nutritive sucking habit or skeletal mismatch |
+
+**Delay of eruption**
+
+* Compare with the normal sequence, and the right side with the left.
+* Sequence appropriate: dental development is probably slow.
+* Sequence deviates or sides differ: investigate for **missing or impeded** teeth, often maxillary lateral incisors.
+* A missing or impacted primary molar can cause arch length discrepancy when the first permanent molar erupts.
+
+**Habits:** thumb and finger sucking, pacifier, lip habits, tongue thrust, mouth breathing, nail biting, bruxism, self-mutilation. Thumb sucking for **4 to 6 hours a day** can cause anterior open bite, facial movement of upper and lingual movement of lower incisors, and maxillary constriction. Changes are acceptable if the habit **stops before the permanent teeth erupt**.
+
+
+#### 6. Terminal Planes and Developing Occlusion
+
+By **3 years** the occlusion of the 20 primary teeth is usually established *(TOP Reference, p383)*.
+
+**Second primary molar relationship** *(Table 9.4, p384; read from the page image)*
+
+| Primary terminal plane | Initial permanent first molar occlusion | Final occlusion |
+| :--- | :--- | :--- |
+| **Mesial step, 49 percent** | 1 percent Class III; 27 percent Class I | 3 percent Class III |
+| **Flush terminal, 37 percent** | 49 percent end on | 59 percent Class I |
+| **Distal step, 14 percent** | 23 percent Class II | 39 percent Class II |
+
+Each column is a share of all children, so read the columns down; the final column adds up to 101 as printed.
+
+**Non-spaced dentition**
+
+* **Mesial step** (distal surface of the mandibular second molar is mesial to the maxillary): may develop into **Class III**, depending on the magnitude of leeway space, the magnitude of the step and differential growth of the jaws.
+* **Distal step:** **Class II** permanent molars; not changed even by leeway space or differential mandibular growth.
+
+**Non-spaced mandibular with spaced maxillary arch**
+
+* With a distal step: a poor combination, giving distoocclusion as soon as the first permanent molar erupts.
+* With a flush plane, if the **maxillary** first permanent molar erupts first, it closes the maxillary spaces and develops distoocclusion.
+
+**Chance of Class I:** greatest with a **mild mesial step**; very good but less predictable with a **flush** plane; virtually non existent with a **distal** step.
+
+
+#### 7. Problems of Individual Teeth
+
+*(TOP Reference, p384-387)*
+
+| Condition | Effect and action |
+| :--- | :--- |
+| **Impacted primary teeth** | Prolonged impaction of incisors is unusual; seen after trauma but they usually re-erupt. Can delay the permanent tooth |
+| **Congenital absence** | Hypodontia of a primary incisor usually goes with **agenesis of the permanent incisor**, whose bud develops lingual to the primary bud |
+| **Infected primary teeth** | Follicular irritation may **ankylose the unerupted permanent tooth**: enamel epithelium disintegrates, enamel resorbs, bone or coronal cementum is deposited. Chewing on one side can also start malocclusion |
+| **Retained primary teeth** | Mandibular incisors: permanent incisors erupt **lingually**. Maxillary incisors: laterals erupt in **crossbite**. Check with a radiograph and extract. Maxillary canine: labial or lingual eruption, or impaction, of the permanent canine |
+| **Ankylosis** | Molars mostly; **twice as often in the lower arch**. Henderson (1979): an interruption in the rhythm of eruption. Nagan (1990): if submerged well below the occlusal plane, **extract and place a space maintainer**, as opposing supraeruption and tipping cause space loss |
+| **Loss of a primary tooth** | Successor crown complete (**Nolla stage 6**) and root begun: eruption **accelerated**. Crown incomplete: eruption **delayed** |
+| **Supernumerary teeth** | About **0.3 percent** of children in the primary dentition |
+| **Ectopic eruption** | See definition below. Commonest at the **upper first permanent molar**, resorbing the deciduous second molar roots; also mandibular anteriors |
+
+**Ectopic eruption, definition:** "The situation where the erupting permanent tooth causes resorption of primary tooth due to improper direction of eruption can be termed as ectopic eruption." *(p387)*
+
+**Functional malocclusion** *(p386-387)*: interferences prompt a reflex shift of the mandible to a position dictated by the cusps. Important because it can affect future growth and distort the alveolar arches.
+
+
+#### 8. Premature Loss and Drift
+
+**Effects of early loss** *(TOP Reference, p386)*: shortening of arch length; tipping of adjacent permanent teeth; supraeruption of the opposite tooth.
+
+**Factors influencing drift**
+
+* **Crowding:** directly related to the rate and extent of drift. Little or none in an uncrowded arch; quick in a crowded arch.
+* **Tooth extracted** *(table, p386; read from the page image)*
+
+| Primary tooth extracted | Mesial drift | Distal drift |
+| :--- | :--- | :--- |
+| **Second molar** | +++ | + |
+| **First molar** | ++ | ++ |
+| **Canine** | + | +++ |
+
+* Loss of the second primary molar lets the first permanent molar drift mesially, especially if unerupted; **centre line shift** only in very crowded arches. Loss of the canine lets the permanent incisors drift distally.
+* **Age:** the earlier the extraction, the greater the drift, though overeruption of opposing teeth may limit it. If a primary molar is lost **before the first permanent molar erupts, mesial drift is inevitable**, even in an uncrowded arch.
+* **Rule:** never extract a primary tooth before assessing the likely effects.
+
+
+#### 9. Gingival Conditions
+
+*(TOP Reference, p386)*
+
+* **Generalized prepubertal periodontitis:** root resorption with clefting and inflammation, rapid destruction of alveolar bone and premature loss of primary teeth.
+* **Hypophosphatasia:** premature exfoliation from failure of **anchorage of periodontal fibers**.
+* **Loss of attachment, mobility and premature loss** may occur in: dentin dysplasia, juvenile periodontitis, Papillon-Lefevre syndrome, leukemia, neutropenia, scurvy, diabetes, hypophosphatasia, mercury toxicity and radiation.
+
+
+#### 10. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which side do intubation defects favour? The **left** *(TOP p380)*.
+* **Catch question:** does a primary tooth lost early always speed the successor? No. Only when its crown is complete, **Nolla stage 6** *(TOP p385)*.
+* **Catch question:** best terminal plane? **Mild mesial step** *(TOP p384)*.
+* **Catch question:** which arch has more ankylosed primary teeth? The **lower**, twice as often *(TOP p385)*.
+
+
+#### 11. Must-Draw Diagram: Terminal Planes
+
+Draw the second primary molars in **mesial step, flush terminal plane and distal step**, with the permanent molar relation each leads to. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Infantile versus Retained Infantile Swallow (TOP p379, p381)
+
+| Feature | Infantile | Retained infantile |
+| --- | --- | --- |
+| When | Neonate, until incisors erupt | After permanent teeth arrive |
+| Significance | Normal | Abnormal; prognosis sometimes very poor |
+| Gag threshold | Not lowered | Typically low |
+
+
+##### Mesial Step versus Distal Step (TOP p384)
+
+| Feature | Mesial step | Distal step |
+| --- | --- | --- |
+| Lower second primary molar | Distal surface mesial to the upper | Distal surface distal to the upper |
+| Tends towards | Class I if mild; Class III | Class II |
+| Can growth change it? | Depends on leeway space and jaw growth | No |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Mesial step, flush terminal plane and distal step of the second primary molars with the permanent molar relation of each.
+
+
+### High-Yield Viva Voce Pearls
+- What problems follow forceps delivery? (Answer: High incidence of crossbite, asymmetric occlusion and a narrower arch [TOP p380].)
+- Define preterm birth. (Answer: Gestational age under 37 weeks [TOP p380].)
+- What is the incidence of palatal grooves after 15 days of intubation? (Answer: 87.5 percent [TOP p380].)
+- How are palatal grooves prevented? (Answer: An intraoral device keeps the endotracheal tube off the palate [TOP p380].)
+- What percentage of neonates have an anterior open bite? (Answer: 2 percent [TOP p381].)
+- When does the infantile swallow disappear? (Answer: Gradually, with eruption of the primary incisors [TOP p381].)
+- Why is the face inexpressive in retained infantile swallow? (Answer: The seventh nerve muscles are used to stabilize the mandible [TOP p381].)
+- At what ages are diagnostic records taken? (Answer: 5, 6.5 and 7.5 to 8 years [TOP p382].)
+- State Leighton's figure for no spacing. (Answer: 7 in 10 chance of crowding [TOP p382].)
+- What is the usual overbite in the primary dentition? (Answer: About 2 mm [TOP p383].)
+- Which terminal plane is most common? (Answer: Mesial step, 49 percent [TOP p384].)
+- Which condition causes premature exfoliation through failure of fiber anchorage? (Answer: Hypophosphatasia [TOP p386].)
+- Where is ectopic eruption commonest? (Answer: The upper first permanent molar [TOP p387].)
+- Loss of which primary tooth allows most distal drift? (Answer: The canine [TOP p386].)
+- When does early loss accelerate the successor? (Answer: When its crown is complete, Nolla stage 6, and root formation has begun [TOP p385].)
+
+
+---
+
+<a id='ortho_ch32_preventive_procedures'></a>
+## Preventive Orthodontics: Procedures
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Preventive procedures are done while dentition and occlusion are perfectly normal; interceptive ones once signs have appeared (TPD Reference, p384).
+- Twelve procedures, from parent education to space maintenance (TPD p384).
+- Bottle feeding is withdrawn completely by 18 to 24 months (TPD p385).
+- Not more than 3 months difference in shedding between quadrants (TPD p387).
+- Bitewing radiograph is the most effective tool to detect proximal caries (TPD p386).
+- Deciduous teeth are the best natural space maintainers (TPD p386).
+
+> [!TIP]
+> **Clinical Pearl:** At each recall compare the four quadrants. If one is more than 3 months behind, look for a retained root, supernumerary, cyst or ankylosed tooth (TPD p387).
+
+> [!NOTE]
+> **Layman's Intuition — Keeping the Road Clear:**
+> Nothing is wrong with the traffic yet. You only remove fallen branches, keep the lanes open and teach the drivers.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define preventive orthodontics and enumerate the procedures involved (*TPD questionnaire, p396*).
+* **Short Notes (5 Marks each):** (a) Explain postnatal dental education for parents (*TPD p396*); (b) Explain the consequences of premature loss of deciduous teeth (*TPD p396*); (c) Management of a deeply locked first permanent molar.
+* **Brief Answers (2 Marks each):** (1) Enumerate the factors affecting planning for space maintainers (*TPD p396*); (2) Milwaukee brace; (3) Occlusal equilibration; (4) Ankylosis; (5) Physiologic nipple.
+
+
+#### 2. Definitions
+
+*(TPD Reference, p384)*
+
+* **Graber (1966):** "the action taken to preserve the integrity of what appears to be normal occlusion at a specific time."
+* **Proffit and Ackerman (1980):** "the prevention of potential interference with occlusal development."
+
+**Preventive or interceptive?** The same procedure can be either; the **timing** differs. Extracting a supernumerary tooth **before** it displaces others is preventive; extracting it **after** signs of malocclusion appear is interceptive. The definitions of `TOP Reference` are in the Chapter 35 topic on preventive and interceptive orthodontics.
+
+**Procedures** *(p384)*
+
+1. Parent education
+2. Caries control
+3. Care of deciduous dentition
+4. Extraction of supernumerary teeth
+5. Occlusal equilibration
+6. Maintenance of quadrant wise tooth shedding time table
+7. Management of ankylosed tooth
+8. Management of abnormal frenal attachments
+9. Checkup for oral habits
+10. Prevention of damage to occlusion, e.g. Milwaukee braces
+11. Management of deeply locked first permanent molar
+12. Space maintenance
+
+
+#### 3. Parent Education
+
+Should ideally begin in the **prenatal period** and continue till at least **6 years**, after which the focus shifts to child dental education *(TPD Reference, p384)*.
+
+**Prenatal** *(p384)*
+
+* Nutrition, to give an ideal environment for the developing fetus.
+* The mother's **oral hygiene**: recent studies indicate a possible link between poor oral hygiene and **premature births**.
+* Natural foods with **calcium and phosphorus** (milk, milk products, egg), especially in the **third trimester**, for proper formation of deciduous crowns.
+
+**Postnatal** *(p385)*
+
+| Age | Advice |
+| :--- | :--- |
+| **Birth to 1 year** | **Most important period of counseling.** Stress breastfeeding. Avoid bottle feeding with high sugar exposure. If bottle fed, use the **physiologic nipple**, which permits suckling much as in breastfeeding. Clean gum pads and new teeth with soft cotton cloth dipped in **warm saline**; progress to a **finger brush without dentifrice** |
+| **1 to 3 years** | Importance of weaning. Withdraw the bottle completely by **18 to 24 months**. Brush **twice a day**; parents do the brushing and must learn the correct method |
+| **3 to 6 years** | Inform about the effects of **oral habits** on occlusion. Child begins brushing on their own at least **once a day** |
+| **6 years onwards** | Inform about exfoliation and the eruptive pattern. Constant review and recall. Explain **space maintainers** if deciduous teeth are extracted |
+
+
+#### 4. Caries Control and Care of Deciduous Teeth
+
+*(TPD Reference, p385-386)*
+
+* Unrestored **proximal caries** loses arch length as adjacent teeth move into the space.
+* Prevent by diet counseling, topical fluoride and pit and fissure sealants.
+* **Bitewing radiograph** is the most effective tool to detect proximal caries.
+* Restore at once to the proper **mesiodistal dimension**.
+* Deciduous teeth are the **best natural space maintainers**: they hold space **and guide** the permanent teeth.
+
+**Consequences of premature loss of deciduous teeth** *(p386)*
+
+1. Migration of adjacent teeth into the space.
+2. Noneruption or altered path of eruption of the succedaneous tooth.
+3. Tongue thrusting may develop.
+4. Hampered phonation, in anterior tooth loss.
+5. Unesthetic appearance, in anterior tooth loss, with a psychological effect on the child.
+
+
+#### 5. Supernumerary Teeth, Equilibration and Shedding Time Table
+
+**Supernumerary teeth** *(TPD Reference, p386-387)*
+
+* Additional to the normal series; any region of the arch.
+* Prevalence **0.3 to 0.8 percent** in the primary and **0.1 to 3.8 percent** in the permanent dentition; more in **males** and the **anterior region**. TOP gives about 0.3 percent in the primary dentition *(TOP Reference, p386)*.
+* **Complications:** delayed eruption, ectopic eruption, crowding, incomplete space closure during orthodontic treatment, root resorption of adjacent teeth. Extract **before** these occur.
+
+**Occlusal equilibration** *(p387)*: "the systematic reshaping of the occlusal anatomy of teeth to minimize or eliminate the role of occlusal interferences in reflexly determined mandibular positions." Done in the preventive, interceptive and corrective phases; more during **active growth**.
+
+**Quadrant wise shedding** *(p387)*
+
+* Difference between quadrants should be **not more than 3 months**.
+* **Causes of delay:** over retained deciduous teeth or roots; supernumerary tooth; cysts and tumors of the jaw; overhanging restoration; fibrosis of gingiva; ankylosis; absence of the permanent tooth bud.
+* **Rule of thumb:** when a tooth is lost naturally on one side, extract its fellow on the other side.
+* Give space maintainers until the successors erupt.
+
+
+#### 6. Ankylosed Teeth, Frenum and Oral Habits
+
+**Ankylosis** *(TPD Reference, p387)*: "a condition characterized by absence of the periodontal membrane in a small area or the whole of the root surface." Such teeth are **not resorbed**; they prevent permanent teeth from erupting or deflect them. Diagnose and remove surgically at the appropriate time.
+
+**Abnormal frenal attachment** *(p387)*: a thick, fleshy, low maxillary labial frenum keeps the central incisors apart and causes a **diastema**, which may leave no room for the succedaneous teeth. Frenectomy is covered in the topic on midline diastema.
+
+**Tongue tie (ankyloglossia)** *(p388)*: the tongue lies low, with abnormal speech and swallowing; **correct surgically**.
+
+**Oral habits** *(p388)*: identify finger and thumb sucking, nail biting, tongue thrusting and lip biting; educate patient and parents on ill effects; motivate them to stop.
+
+
+#### 7. Milwaukee Brace and Locked First Permanent Molar
+
+**Milwaukee brace** *(TPD Reference, p388)*
+
+* An **orthopedic appliance for scoliosis**.
+* Exerts tremendous force on the mandible and developing occlusion: **retards mandibular growth**, with possible deformities.
+* **Prevention:** specially designed intraoral splints, activators, positioners and dentofacial orthopedic appliances.
+
+**Deeply locked first permanent molar** *(p388)*: locked under the **crest of contour** of the distal surface of the deciduous second molar.
+
+| Degree | Management |
+| :--- | :--- |
+| **Slight lock** | Usually erupts without treatment; a **ligature wire or separator** passed interdentally frees it |
+| **Deep lock** | **Slice the distal surface** of the deciduous second molar to guide eruption |
+| **Severe root resorption** of the deciduous second molar | **Extract** it and maintain space for the second premolar |
+
+
+#### 8. Space Maintenance
+
+**Definition** *(TPD Reference, p389)*: "Space maintainer is a device used to maintain the space created by the loss of a deciduous tooth." Loss leads to drifting, abnormal axial inclination, spacing and midline shift. Full details are in Chapter 35.
+
+**Factors affecting planning** *(p389)*: time elapsed since tooth loss; dental age; thickness of bone covering the unerupted teeth; sequence of eruption; delayed eruption of permanent teeth; congenital absence of a permanent tooth.
+
+**Pre-requisites of a space maintainer** *(p389)*
+
+1. Maintains the mesiodistal dimension of the space.
+2. Functional if possible, at least preventing over-eruption of the opposing tooth.
+3. Simple in construction.
+4. Strong enough to withstand occlusal forces.
+5. Does not endanger remaining teeth by excessive stress.
+6. Does not interfere with vertical eruption of adjacent teeth.
+7. Easily adjustable.
+8. Does not restrict normal growth and development.
+9. Does not interfere with mastication, speech or deglutition.
+10. Easily cleansable; no food traps.
+11. Durable and corrosion resistant.
+12. Reasonable in cost.
+
+**Types shown** *(Fig. 32.14, p390)*: removable non-functional, removable functional, band and loop, crown and loop, band and bar, crown and bar, lingual arch, Nance palatal arch, transpalatal arch, distal shoe.
+
+
+#### 9. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** what decides whether a procedure is preventive or interceptive? **Timing** *(TPD p384)*.
+* **Catch question:** Milwaukee brace is used for what? **Scoliosis**, not teeth *(TPD p388)*.
+* **Catch question:** most important period of counseling? **Birth to 1 year** *(TPD p385)*.
+* **Catch question:** dentifrice with a finger brush? **No** *(TPD p385)*.
+
+
+#### 10. Must-Draw Diagram: Locked First Permanent Molar
+
+Draw the first permanent molar caught under the **distal bulge** of the deciduous second molar, and the three steps: **separator, distal slicing, extraction with space maintenance**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Preventive versus Interceptive Orthodontics (TPD p384)
+
+| Feature | Preventive | Interceptive |
+| --- | --- | --- |
+| When | Dentition and occlusion perfectly normal | Signs and symptoms have appeared |
+| Aim | Eliminate factors that may lead to malocclusion | Restore normal function |
+| Supernumerary tooth | Extracted before displacement | Extracted after displacement |
+| Procedures | Parent education to space maintenance | Serial extraction to removal of barriers |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** First permanent molar locked under the distal bulge of the deciduous second molar, with the three levels of management.
+
+
+### High-Yield Viva Voce Pearls
+- Define preventive orthodontics (Graber). (Answer: The action taken to preserve the integrity of what appears to be normal occlusion at a specific time [TPD p384].)
+- How do Proffit and Ackerman define it? (Answer: The prevention of potential interference with occlusal development [TPD p384].)
+- Until what age should parent education continue? (Answer: At least 6 years [TPD p384].)
+- Which trimester needs extra calcium and phosphorus? (Answer: The third [TPD p384].)
+- When should bottle feeding stop? (Answer: By 18 to 24 months [TPD p385].)
+- How are gum pads cleaned? (Answer: With soft cotton cloth dipped in warm saline [TPD p385].)
+- What is the best tool for detecting proximal caries? (Answer: The bitewing radiograph [TPD p386].)
+- What is the prevalence of supernumerary teeth in the primary dentition? (Answer: 0.3 to 0.8 percent [TPD p386]; about 0.3 percent in TOP [p386].)
+- What is the acceptable difference in shedding between quadrants? (Answer: Not more than 3 months [TPD p387].)
+- Give four causes of delayed eruption. (Answer: Retained deciduous tooth or root, supernumerary tooth, cyst or tumor, ankylosis [TPD p387].)
+- Define ankylosis. (Answer: Absence of the periodontal membrane in a small area or the whole of the root surface [TPD p387].)
+- What does a Milwaukee brace do to the jaws? (Answer: Retards mandibular growth [TPD p388].)
+- How is a slightly locked first molar freed? (Answer: With a ligature wire or separator [TPD p388].)
+- Name five factors in planning space maintenance. (Answer: Time elapsed, dental age, bone cover, eruption sequence, delayed eruption or absence of the permanent tooth [TPD p389].)
+
+
+---
+
+<a id='ortho_ch32_interceptive_procedures'></a>
+## Early Intervention and Interceptive Orthodontics
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- AAO: recognize and eliminate potential irregularities and malpositions in the developing dentofacial complex (TPD Reference, p389).
+- Seven procedures: serial extraction, crossbite correction, habit control, space regaining, muscle exercises, skeletal interception, removal of barriers (TPD p389).
+- Interceptive orthodontics is the secondary level of prevention (TOP Reference, p412).
+- The mixed dentition is the time of greatest opportunity (TOP p411).
+- Lip exercise: 15 to 20 minutes a day for 4 to 5 months (TPD p394).
+- To help an obstructed tooth erupt, expose the greatest diameter of its crown (TPD p395).
+
+> [!TIP]
+> **Clinical Pearl:** Exposing only the tip of an unerupted crown is not enough: remove soft tissue and bone until its greatest diameter is free (TPD p395).
+
+> [!NOTE]
+> **Layman's Intuition — Turning the Wheel Early:**
+> The car has begun to drift. A small turn now brings it back; wait, and you need a tow truck.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define interceptive orthodontics and explain its components (*TPD questionnaire, p396*).
+* **Short Notes (5 Marks each):** (a) Explain common exercises for orofacial musculature (*TPD p396*); (b) Rationale for interceptive orthodontics (*TOP self-assessment, p433*); (c) Reasons for early intervention.
+* **Brief Answers (2 Marks each):** (1) Button pull exercise; (2) One elastic swallow; (3) Interception of Class III; (4) Contraindications to early intervention.
+
+
+#### 2. Definitions
+
+*(TPD Reference, p389)*
+
+* **American Association of Orthodontists:** "That phase of the science and art of orthodontics employed to recognize and eliminate potential irregularities and malpositions in the developing dentofacial complex."
+* **Graber:** "Measures undertaken to intercept a malocclusion that has already developed or is developing, and the goal is to restore a normal function."
+* **Ackerman and Proffit (1980):** "Elimination of existing interferences with the key factors involved in the development of the dentition."
+
+**TOP's concept** *(TOP Reference, p412)*: it revolves around **minor problems** during development of the dentition which, if untreated, may increase in complexity. Procedures start once the problem is detected, at an early stage, so it is the **secondary level of prevention**. Common problems: space regaining, crowding, crossbites, midline diastemas and orthopedic guidance.
+
+
+#### 3. Early Intervention: Reasons and Benefits
+
+**Reasons** *(TOP Reference, p409)*
+
+1. Does not impede normal growth; helps guide the developing occlusion.
+2. Crowding gets progressively worse, and secondary effects are more complicated than the primary problem.
+3. Premature loss of primary teeth can cause **asymmetry of the arch form**.
+4. Rotated teeth left for long are less **stable** after later correction.
+5. Favourable **condylar position and growth** by unloading the mandible in developing Class III, for example with a **utility arch wire**.
+6. Early occlusal guidance trains the **tongue** to act like a functional appliance.
+7. The majority of Class II problems are **3.5 mm or less** in molar relation and can be corrected within **6 to 8 months** if treated early.
+8. **Andrews six keys** are attained more consistently.
+9. Fewer permanent teeth extracted, with a more accepted profile.
+10. Avoids the **non compliance of adolescence**.
+11. Patient support is overwhelming, as results come before the usual starting time.
+
+Carpezza (1997) calls it **supervised neglect** if incipient malocclusions are not resolved as soon as they are seen.
+
+**Benefits** *(p409, p411)*: possibly better results; some treatment is possible **only** at an early age; deleterious habits are easier to treat; psychologic advantage in some children.
+
+
+#### 4. Early Intervention: Difficulties, Indications and Contraindications
+
+**Difficulties** *(TOP Reference, p411)*: misperceptions about goals; improper early treatment can be harmful; **diphasic treatment** may lengthen chronological treatment time; diagnosis is more tentative during active growth.
+
+**In the primary dentition** *(p411)*
+
+* Anterior and posterior crossbite.
+* Teeth lost to caries with possible space loss.
+* Unduly retained primary incisors.
+* Malpositioned teeth that interfere with function or induce a faulty closure pattern.
+* Habits or malfunctions that may distort growth.
+
+**Contraindications** *(p411)*: no assurance that results will be sustained; a better result with less effort at another time; social immaturity; patient unwilling to cooperate.
+
+**In the mixed dentition: time of greatest opportunity** *(p411-412)*
+
+1. Loss of primary teeth endangering space.
+2. Closure of space, which must be regained.
+3. Malpositions interfering with occlusal function, eruption, mandibular closure or the health of teeth.
+4. Supernumerary teeth.
+5. Crossbites of permanent teeth.
+6. Malocclusions from deleterious habits.
+7. Oligodontia, if closing space is preferable to prosthesis.
+8. Localized spacing between the maxillary central incisors.
+9. Neutroocclusion with extreme labioversion of maxillary teeth.
+10. Class II (distoocclusion): functional, dental and skeletal types.
+11. Space supervision problems.
+12. Extremely large teeth; serial extraction must begin in the mixed dentition.
+13. Gross disharmonies of the apical bases.
+
+
+#### 5. Procedures in Interceptive Orthodontics
+
+*(TPD Reference, p389)*
+
+1. **Serial extraction**
+2. Correction of **developing crossbite**
+3. Control of **abnormal habits**
+4. **Space regaining**
+5. **Muscle exercises**
+6. Interception of **skeletal malrelation**
+7. Removal of **soft tissue or bony barrier** to enable eruption of teeth
+
+**Serial extraction as given here** *(p389, p391; full account in Chapter 36)*: extracting certain deciduous and later specific permanent teeth in an orderly sequence and predetermined pattern to guide erupting teeth into a more favorable position. Starts in the **early mixed dentition**.
+
+* **History:** Kjellgren (1929, Sweden) coined the term; Nance (1940) "Planned progressive extraction", the Father; Rudolf Hotz (1970, Switzerland) "Active supervision of teeth by extraction".
+* **Indications:** Class I with skeletal and muscular harmony; arch length deficiency; growth not enough to overcome the discrepancy; straight profile and pleasing appearance.
+* **Methods:** Dewel **CD4**; Tweed **D4C**; Nance **D4C**.
+
+**Conflict inside TPD:** this chapter gives Tweed as **D4C** *(p391)*, the same as Nance. Chapter 36 gives Tweed as **D-C-4**, the canine being removed with the premolar *(p451-454)*. Use Chapter 36 and mention both. Hotz's phrase is also different: "Guidance of eruption" in Chapter 36 *(p449)*.
+
+
+#### 6. Control of Habits and Space Regaining
+
+**Habits** *(TPD Reference, p392)*: actions involving the teeth and other oral or perioral structures, "repeated often enough to have a profound and deleterious effect on the dentofacial structures." Details in Chapter 30.
+
+**Chart of common habits** *(Fig. 32.20, p393; read from the page image)*
+
+| Habit | Clinical features | Management shown |
+| :--- | :--- | :--- |
+| **Thumb sucking** | Posterior crossbite, dishpan thumb, hypotonic upper lip, high palatal vault, protruded maxillary incisors, localised open bite, keratotic lesions on thumb | Modified bluegrass appliance, bitter solutions, thumb home concept |
+| **Tongue thrusting** | Proclination of anterior teeth, midline diastema, anterior or lateral open bite | Palatal crib; palatal crib with spikes |
+| **Mouth breathing** | Long narrow face, narrow maxillary arch, mouth breathing gingivitis, increased caries | Oral screen, lip exercises, monobloc activator |
+| **Bruxism** | Worn occlusal surfaces, muscle soreness, TMJ pain, periodontal trauma | Bite guard |
+| **Lip biting** | Red ulcer formation | Appliance for localized lip biting, lip exercises, oral screen |
+| **Masochistic habits** | Picking gingiva with fingernail, broken fingernail in gingiva, chewing inner cheek | Full mouth guard, psychiatric approach, oral screen |
+
+**Space regaining** *(p393-395)*: space lost by mesial movement of the first molar is regained by **distalizing** it, preferably **before the second molar erupts**. Regainers shown: Gerber, jack screws, cantilever spring.
+
+
+#### 7. Muscle Exercises
+
+Normal development depends on normal orofacial muscle function; exercises improve aberrant activity *(TPD Reference, p395; Table 32.1, p394)*.
+
+| Muscle | Exercise |
+| :--- | :--- |
+| **Masseter** | Clench the teeth while counting to **ten**, relax for **ten seconds**; repeat until the masseter feels fatigued |
+| **Lips: hypotonic upper lip** | Extend the upper lip as far as possible, curving the vermilion border under and behind the maxillary incisors; **15 to 20 minutes a day for 4 to 5 months** |
+| **Lips: seal** | Hold a thin piece of **paper** between the lips |
+| **Lips: protruded incisors** | Upper lip extended as above, lower lip pressed hard against its outside. Strong retracting influence on maxillary incisors; raises tonicity of both lips. Valuable in **mouth breathers**, at least **30 minutes a day** |
+| **Lips: massage** | Massaging of the lips |
+| **Lips: button pull** | Button of **1 1/2 inch** diameter behind the lips; pull the thread against lip pressure |
+| **Lips: tug of war** | Two buttons, one behind the lips, the other pulled by another person |
+| **Lips: water** | Hold and pump water back and forth behind the lips until tired |
+| **Lips: wind instrument** | May intercept a developing **Class II division 1** |
+| **Tongue: one elastic swallow** | **5/16 inch** elastic on the tongue tip, held against the **rugae** while swallowing; corrects tongue position |
+| **Tongue: hold** | 5/16 inch elastic held on a designated spot for a prescribed time with lips closed; then swallow with elastic in place and lips apart |
+| **Tongue: two elastic swallow** | Two 5/16 inch elastics, one in the midline and one at the tip; swallow with both in position |
+| **Tongue: hold pull** | Tip and midpoint of the tongue touch the palate while the mandible is gradually opened; stretches the **lingual frenum** |
+
+
+#### 8. Skeletal Malrelation and Barriers to Eruption
+
+**Skeletal malrelation** *(TPD Reference, p394-395)*: early interception reduces later severity.
+
+| Malocclusion | Cause | Interception |
+| :--- | :--- | :--- |
+| **Class II** | Excess maxillary growth | **Face bow with headgear** |
+| | Deficient mandibular growth | Myofunctional appliance, e.g. **FR-II** |
+| **Class III** | Mandibular prognathism | **Chin cup with headgear** |
+| | Maxillary retrognathism | **Face mask**, or **FR-III** |
+
+**Removal of soft tissue and bony barriers** *(p395)*
+
+* **Causes of noneruption:** over retained primary teeth, fibrous or bony obstructions, ankylosed primary teeth, supernumerary teeth.
+* **Procedure:** excise the soft tissue and remove any bone over the crown, until the **greatest diameter of the crown** is exposed.
+
+
+#### 9. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** level of prevention? **Secondary** *(TOP p412)*.
+* **Catch question:** elastic size in tongue exercises? **5/16 inch** *(TPD p394)*.
+* **Catch question:** which exercise stretches the lingual frenum? **Hold pull** *(TPD p394)*.
+* **Catch question:** FR-II or FR-III for a deficient maxilla? **FR-III** *(TPD p395)*.
+
+
+#### 10. Must-Draw Diagram: Interceptive Procedures
+
+Draw a flowchart from **developing malocclusion** to the seven interceptive procedures, with one example under each. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Intercepting Class II versus Class III (TPD p395)
+
+| Feature | Class II | Class III |
+| --- | --- | --- |
+| Restrain growth | Maxilla: face bow with headgear | Mandible: chin cup with headgear |
+| Encourage growth | Mandible: FR-II | Maxilla: face mask or FR-III |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Flowchart of the seven interceptive procedures with one example under each.
+
+
+### High-Yield Viva Voce Pearls
+- Define interceptive orthodontics (AAO). (Answer: That phase of the science and art of orthodontics employed to recognize and eliminate potential irregularities and malpositions in the developing dentofacial complex [TPD p389].)
+- How does Graber define it? (Answer: Measures undertaken to intercept a malocclusion that has already developed or is developing, to restore a normal function [TPD p389].)
+- Enumerate the interceptive procedures. (Answer: Serial extraction, crossbite correction, habit control, space regaining, muscle exercises, skeletal interception and removal of barriers [TPD p389].)
+- Which level of prevention is it? (Answer: Secondary [TOP p412].)
+- Which dentition gives the greatest opportunity? (Answer: The mixed dentition [TOP p411].)
+- How soon can early Class II problems of 3.5 mm or less be corrected? (Answer: Within 6 to 8 months [TOP p409].)
+- Give two contraindications to early intervention. (Answer: Social immaturity and unwillingness to cooperate [TOP p411].)
+- What is the drawback of diphasic treatment? (Answer: It may lengthen the chronological treatment time [TOP p411].)
+- What size is the button in the button pull exercise? (Answer: 1 1/2 inch [TPD p394].)
+- What size elastic is used for the tongue? (Answer: 5/16 inch [TPD p394].)
+- How long is the upper lip exercise done? (Answer: 15 to 20 minutes a day for 4 to 5 months [TPD p394].)
+- Which instrument may intercept Class II division 1? (Answer: A wind instrument [TPD p394].)
+- How is maxillary overgrowth restrained? (Answer: Face bow with headgear [TPD p395].)
+- How much of an unerupted crown is exposed? (Answer: Its greatest diameter [TPD p395].)
+
+
+---
+
+<a id='ortho_ch32_space_crowding'></a>
+## Regaining Space and Managing Crowding
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Attention limited to the segment with the missing tooth is a frequent cause of failure in regaining space (TOP Reference, p412).
+- Open coil spring is cut 2 to 3 mm longer than the distance from stop to tube (TOP p413).
+- Do Moyer's analysis and at least one more, such as Tanaka and Johnson (TOP p413).
+- Incisor liability: permanent incisors are larger than the deciduous ones (TOP p415).
+- Intercanine distance of 28 mm or more: little risk; less than 26 mm: some crowding (TOP p416).
+- Four options for crowding: observe, disk, extract, refer (TOP p416).
+
+> [!TIP]
+> **Clinical Pearl:** Crowding under 2 mm in a spaced arch is watched; 3 to 4 mm is disked from the mesial surface of the deciduous canines, followed by fluoride (TOP p416).
+
+> [!NOTE]
+> **Layman's Intuition — Seats on a Bench:**
+> Slight squeeze: wait, people settle. A little more: ask one person to move in. Far too many: someone has to leave the bench.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the management of crowding in the mixed dentition.
+* **Short Notes (5 Marks each):** (a) Space regainer (*TOP self-assessment, p433*); (b) Mixed dentition analysis (*TOP p433*); (c) Disking of primary teeth; (d) Lip bumper.
+* **Brief Answers (2 Marks each):** (1) Incisor liability; (2) Sling shot regainer; (3) Split saddle regainer; (4) Hagberg's intercanine prediction.
+
+
+#### 2. Diagnosis before Regaining Space
+
+*(TOP Reference, p412-413; the TPD account is in Chapter 35)*
+
+**Consider:** alignment and space needs of the other teeth; relation of teeth to the denture base; transverse and sagittal dental relationships; vertical relationships; soft tissue profile.
+
+**Aids:** study models, periapical radiographs, clinical assessment of facial symmetry and proportions, possibly cephalometric analysis.
+
+* Rule out dental or skeletal **Class II, Class III, open bite or closed bite**. In some Class I variations, simple space regaining should not be the only consideration.
+* **Alignment factors:** rotation, slipped contacts, faciolingual displacement from the arch.
+* **Soft tissue profile** shows protrusion or retrusion of the central alveolar structures.
+* **Tipped or bodily moved?** Tipping back is easier.
+* Look at erupting neighbours, especially **second molars**.
+* **Mixed dentition analysis:** Moyer's gives the space to be regained; do at least one more (Tanaka and Johnson) to confirm. Sometimes space only needs maintaining.
+* **Anchorage:** repositioning first molars puts a reciprocal force on teeth in front, with undesirable **flaring of the anteriors**. Distal movement beyond minimal tipping is best done with **headgear**.
+
+
+#### 3. Fixed Space Regainers
+
+*(TOP Reference, p413-415)*
+
+| Appliance | Details |
+| :--- | :--- |
+| **Open coil** | Reciprocal active regainer; good in the **mandibular arch when the first premolar has erupted**. Band on the first permanent molar with buccal and lingual horizontal tubes; alginate impression; steel wire slightly smaller than the tube, bent into a **U** with a reverse bend at its base touching the distal surface of the first premolar, aimed just below its greatest distal convexity; a stop on both arms; coil spring **2 to 3 mm longer** than stop to tube; cement with springs compressed |
+| **Gerber** | Made directly in the mouth in one short visit, **no lab work**. U assembly welded or soldered with **silver solder and fluoride flux**. Spring length = stop to end of tube + space needed + **1 to 2 mm** |
+| **Hotz lingual arch** | Looped arch; lower first molar drifted mesially but premolar or cuspid not drifted distally. Needs **radiographic evidence of space** between the first molar and developing second molar. Posts about **1 mm distal** to their passive position. Anchorage from all teeth; spurs across the canines help. The **removable type** of arch is easier to activate |
+| **Sectional arch** | Regains up to **4 mm**; can be used when the **second molar is erupted** |
+| **Lip bumper (plumper)** | Heavy labial arch wire with an anterior acrylic flange that does not touch the lower anteriors; **relieves lip pressure**. Distalizes molars, usually bilaterally, by **loops** before the buccal tube or a **coil spring**; can be unilateral |
+| **Anterior regainer (Bayardo, 1986)** | Direct bonding: labial tubes on the lateral incisors, **0.014 inch** round wire inside an open coil spring |
+
+**Conflicts with TPD (Chapter 35):** in Bayardo's regainer TPD bonds the tubes to the **left central and right lateral** incisors *(TPD p447)*; TOP says the **lateral incisors** *(TOP p415)*. For the open coil, TOP's allowance is 2 to 3 mm; for Gerber, both books give 1 to 2 mm plus the space needed.
+
+
+#### 4. Removable Space Regainers
+
+Selection depends on the case, particularly the patient's **compliance** *(TOP Reference, p415)*.
+
+| Appliance | Details |
+| :--- | :--- |
+| **Free end loop** | Labial archwire for stability and retention; back-action loop spring of **0.025** wire; acrylic base. Activate the free end of the loop at intervals |
+| **Split saddle (split block)** | Acrylic block split buccolingually and joined by **0.025** wire as buccal and lingual loops. Activate by periodic **spreading of the loops**. The block is split with a disk after processing |
+| **Sling shot** | Wire elastic holder with hooks instead of a spring; elastic stretched on the middle of the lingual and buccal surfaces of the molar. Elastic changed **once each day** |
+| **Jack screw** | Expansion screw in the edentulous space; opens space by expanding the plates **anteroposteriorly** |
+
+
+#### 5. Crowding: Nature and Prediction
+
+*(TOP Reference, p415-416)*
+
+* Mandibular crowding in the early mixed dentition is an important finding.
+* **Incisor liability:** the permanent incisors are **larger** than their deciduous counterparts. In the maxilla the laterals lie more **palatally**; in the mandible the teeth lie **lingually** with some rotation.
+
+**Will crowding resolve on its own?**
+
+| Factor | Effect |
+| :--- | :--- |
+| **Interdental spacing** | Erupting incisors shift the deciduous canines laterally; without spacing this is not possible. Leighton's prediction is a good guide |
+| **Intercanine width** | Increases about **6 mm in the maxilla and 4 mm in the mandible** from 2 years to maturity. Hagberg (1994): **28 mm or more**, little risk; **less than 26 mm**, some crowding up to 10 years at least |
+| **Inclination of permanent incisors** | More forward inclination increases arch circumference |
+| **Size ratio of permanent to primary teeth** | Shows whether space will be adequate |
+
+
+#### 6. Crowding: Four Options
+
+*(TOP Reference, p416)*
+
+1. **Observe.** Primary spacing present, incisor position helping, crowding **less than 2 mm**: mostly corrects itself (apart from **late incisor crowding**). Keep under observation if space analysis and intercanine width are favourable.
+2. **Disk primary teeth.** Space required **not more than 3 to 4 mm**. Disk the **mesial surfaces of the deciduous canines**.
+ * Use a **169L bur** or a **disking strip**; the strip gives better control where minimal disking is needed.
+ * Protect the surfaces with a **fluoride application**.
+ * Teeth may then align by **tongue pressure**. If laterals are locked behind the centrals, use a modified lingual arch with auxiliary springs.
+ * If the space is still inadequate, disk the **primary molars** later.
+3. **Extraction.** Serial, timely and Wilkinson's extractions: see Chapter 36.
+4. **Referral.**
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which surface is disked first? **Mesial of the deciduous canine** *(TOP p416)*.
+* **Catch question:** what is always applied after disking? **Fluoride** *(TOP p416)*.
+* **Catch question:** which regainer uses elastics? **Sling shot** *(TOP p415)*.
+* **Catch question:** how does a lip bumper align lower incisors? It relieves **lip pressure**, so the tongue guides them *(TOP p414)*.
+
+
+#### 8. Must-Draw Diagram: Crowding Decision
+
+Draw a scale of crowding: **under 2 mm observe, up to 3 to 4 mm disk, 4 to 9 mm timely extraction, 10 mm or more serial extraction**, with a sketch of disking the deciduous canines. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Free End Loop versus Split Saddle Regainer (TOP p415)
+
+| Feature | Free end loop | Split saddle |
+| --- | --- | --- |
+| Working part | Back-action wire loop | Acrylic block split buccolingually |
+| Wire | 0.025 | 0.025 |
+| Activation | Free end of the loop | Spreading the buccal and lingual loops |
+
+
+##### Crowding by Amount (TOP p416-419)
+
+| Feature | Mild | Severe |
+| --- | --- | --- |
+| Amount | Under 2 mm; up to 3 to 4 mm | 4 to 9 mm; 10 mm or more |
+| Management | Observe; disk | Timely extraction; serial extraction |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Scale of crowding in millimetres with the management at each level, and disking of the deciduous canines.
+
+
+### High-Yield Viva Voce Pearls
+- What is a frequent cause of failure in regaining space? (Answer: Attention limited to the segment in which the tooth is missing [TOP p412].)
+- Why do two mixed dentition analyses? (Answer: To confirm the exact amount of space lost [TOP p413].)
+- What unwanted effect follows distalizing molars? (Answer: Flaring of the anterior teeth [TOP p413].)
+- How long is the coil spring in the open coil regainer? (Answer: 2 to 3 mm longer than the distance from the stop to the tube [TOP p413].)
+- What must the radiograph show before using a Hotz arch? (Answer: Space between the first molar and developing second molar [TOP p414].)
+- How much space can a sectional arch regain? (Answer: Up to 4 mm [TOP p414].)
+- How does a lip bumper work? (Answer: An acrylic flange relieves lip pressure, and the force distalizes the molars [TOP p414-415].)
+- How often is the sling shot elastic changed? (Answer: Once each day [TOP p415].)
+- Define incisor liability. (Answer: The permanent incisors are larger than their deciduous counterparts [TOP p415].)
+- What does an intercanine distance of 28 mm or more mean? (Answer: Little risk of crowding [TOP p416].)
+- How much does intercanine width increase? (Answer: About 6 mm in the maxilla and 4 mm in the mandible [TOP p416].)
+- Name the four options for crowding. (Answer: Observe, disk, extract, refer [TOP p416].)
+- When are primary teeth disked? (Answer: When the space required is not more than 3 to 4 mm [TOP p416].)
+- Which bur is used for disking? (Answer: 169L [TOP p416].)
+
+
+---
+
+<a id='ortho_ch32_crossbite'></a>
+## Crossbite: Anterior and Posterior
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Anterior crossbite: abnormal labiolingual relation; posterior: abnormal buccolingual relation (TOP Reference, p419).
+- Anterior crossbite is self-perpetuating, so treat it early (TPD Reference, p391).
+- Three types of anterior crossbite: dentoalveolar, functional, skeletal (TPD p391).
+- Tongue blade: 1 to 2 hours a day for 10 to 14 days, at 45 degrees (TPD p391; TOP p420).
+- Catalan's appliance is a lower inclined plane at 45 degrees; it opens the bite if worn beyond 2 or 3 weeks (TOP p420).
+- Pseudo Class III is treated by removing occlusal prematurities (TPD p392; TOP p420).
+
+> [!TIP]
+> **Clinical Pearl:** Guide the child back into centric relation. If the incisors meet edge to edge and then slide forward, the crossbite is functional: remove the interference, not the teeth (principle TPD p392; the edge-to-edge check is extra).
+
+> [!NOTE]
+> **Layman's Intuition — A Door Caught behind Its Frame:**
+> Closing harder never frees it. Slip a wedge behind the door and push it to the right side of the frame.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define and classify crossbite. Discuss the management of developing crossbite (*TOP self-assessment, p433*).
+* **Short Notes (5 Marks each):** (a) What are the treatment options for anterior tooth crossbite? (*TPD questionnaire, p396*); (b) Catalan's appliance; (c) Posterior crossbite.
+* **Brief Answers (2 Marks each):** (1) Tongue blade therapy; (2) Functional anterior crossbite; (3) Reverse stainless steel crown; (4) W-arch; (5) 2 x 4 appliance.
+
+
+#### 2. Definitions and Classification
+
+**TPD:** "Anterior cross bite is a condition in which one or more maxillary anterior teeth are in lingual relation to the mandibular teeth." *(TPD Reference, p391)*
+
+**TOP:** "An anterior crossbite is an abnormal labiolingual relationship between one or more maxillary and mandibular anterior teeth while a posterior crossbite is an abnormal buccolingual relationship of a tooth or teeth in the maxilla or mandible, or both, when the two dental arches are brought into a centric occlusion." *(TOP Reference, p419)*
+
+**Classification**
+
+* **TPD** *(p391)*, anterior: **dentoalveolar, functional, skeletal**.
+* **TOP** *(p419, chart read from the page image)*: anterior or posterior; unilateral or bilateral; true or functional; combination of the above.
+
+
+#### 3. Etiology
+
+May be dental, skeletal or a combination *(TOP Reference, Table 9.6, p420; read from the page image)*
+
+| Anterior crossbite | Posterior crossbite |
+| :--- | :--- |
+| Trauma to primary teeth, displacing the permanent bud lingually | Ectopic eruption of the permanent first molar |
+| Supernumerary tooth | Prolonged thumb or finger sucking |
+| Inadequate arch length, deflecting the tooth lingually | Prolonged retention of primary teeth |
+| Habit of biting the upper lip | Occlusal interferences |
+| Repaired cleft lip | **Skeletal:** deficient lateral growth of the maxilla (cleft palate repair) |
+| Functional: premature contact during centric closure | **Skeletal:** increased growth of the mandible |
+| **Skeletal:** excessive mandibular growth, true Class III, genetic background | **Skeletal:** combination of both |
+
+
+#### 4. Types of Anterior Crossbite
+
+Intercept early: it is a **self-perpetuating condition** that may grow into a skeletal malocclusion needing major orthodontic treatment with surgery *(TPD Reference, p391)*.
+
+| Type | Features | Treatment |
+| :--- | :--- | :--- |
+| **Dentoalveolar** *(p391)* | Often a **single tooth**; usually from over retained deciduous teeth | Tongue blade if space is adequate; Catalan's appliance; double cantilever springs with posterior bite plate |
+| **Functional** *(p392)* | Occlusal prematurities deflect the mandible **forward**; **pseudo Class III** | Eliminate the prematurities |
+| **Skeletal** *(p392)* | **Whole segment**; maxillary retrognathism, mandibular prognathism or both | Growth modification: myofunctional or orthopedic appliances |
+
+**Factors to evaluate before treatment** *(TOP Reference, p419-420)*
+
+* Skeletal or dental origin; the prognosis is much better if purely dental.
+* Axial inclination of the upper and lower incisors.
+* Absolute size of the jaws, and their relation to each other and to the cranial base.
+* Profile. Molar and cuspid occlusion.
+* Extent of root formation: **lighter forces** if incomplete.
+* Adequate **mesiodistal space**.
+* Sufficient **overbite for retention**.
+
+
+#### 5. Correction of Anterior Crossbite
+
+| Method | Details |
+| :--- | :--- |
+| **Occlusal equilibration** | Pseudo Class III may need only incisal grinding of premature contacts *(TOP Reference, p420)* |
+| **Tongue blade** | One tooth, early eruption, adequate space. Blade rests on the mandibular incisor as **fulcrum**, **45 degrees** behind the locked tooth *(TOP p420)*; child bites with constant pressure *(TPD Reference, p391)*. **1 to 2 hours daily, 10 to 14 days** *(both)* |
+| **Lower inclined plane (Catalan)** | One or two teeth. Cemented lower acrylic plane at **45 degrees** to the long axis of the lower incisors; steeper angle, greater force. **Disadvantages:** opens the bite if worn longer than **2 or 3 weeks**; amount of labial movement unpredictable and uncontrollable *(TOP p420)* |
+| **Reverse stainless steel crown** | Single tooth, where the lower incisor has been displaced **labially** *(TOP p420)* |
+| **Composite inclines** | Composite slope on the lower teeth. Croll (1999): bonded **compomer** slope, weaker and so easily removed *(TOP p423)* |
+| **Hawley appliance with Z springs** | One or more teeth; ball, Adams or C clasps. Activate **1.5 to 2 mm every 1 or 2 weeks**; wear **24 hours a day**; bite plane if the bite is deep or progress slow *(TOP p423)* |
+| **Double cantilever springs with posterior bite plate** | Removable; needs nearly **fulltime wear** *(TPD p391-392)* |
+| **Lingual or palatal arch with auxiliary springs** | Where space control is also needed *(TOP p423)* |
+| **2 x 4 appliance** | **2 molar bands, 4 bonded incisor brackets**; tips incisors forward. Best for an older mixed dentition with crowding, rotations and more permanent teeth in crossbite *(TPD p392)* |
+
+
+#### 6. Diagnosis of Posterior Crossbite
+
+Decide whether it is **unilateral or bilateral**, and whether it has a **functional** component *(TOP Reference, p423)*.
+
+* **Study models** with a wax bite: abnormal inclination, arch symmetry, to some extent the growth pattern.
+* **Cephalometric analysis:** gross skeletal abnormalities.
+* **Occlusal radiograph** before treatment, to compare with the post-operative film.
+* **Midline** check for unilateral mandibular shift.
+* **Facebow transfer** may confirm a functional shift; watching closure from rest to centric occlusion often shows a lateral deviation.
+
+
+#### 7. Correction of Posterior Crossbite
+
+*(TOP Reference, p423, p426)*
+
+| Method | Use and details |
+| :--- | :--- |
+| **Occlusal equilibration** | Dental **bilateral lingual** crossbite in the primary or mixed dentition: remove interferences, usually in the **cuspid** areas; sometimes with an appliance |
+| **W-arch** (printed as "removable W-arch") | **Bilateral dental** crossbite only, because of reciprocal action; precise force control is difficult |
+| **Cross elastics** | **Unilateral dental**, one or two teeth. Bands with hook or button; elastic between them; **reciprocal** movement of both. Needs cooperation and more armamentarium |
+| **Hawley with offset jackscrew** | Two teeth, unilateral dental. Good control. Screw **1/4 turn every week**. After correction wear passively **3 to 6 months** |
+| **Skeletal correction** | **Slow** or **rapid palatal expansion**: Minnesota expander, Hyrax jackscrew, fixed split palate acrylic appliance |
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** Catalan's appliance is worn how long? Not beyond **2 or 3 weeks**, or the bite opens *(TOP p420)*.
+* **Catch question:** fulcrum in tongue blade therapy? The **lower incisor** *(TOP p420)*.
+* **Catch question:** W-arch in unilateral crossbite? **No**, its action is reciprocal *(TOP p423)*.
+* **Catch question:** one tooth or a whole segment? One tooth suggests **dentoalveolar**; a segment suggests **skeletal** *(TPD p391-392)*.
+
+
+#### 9. Must-Draw Diagram: Tongue Blade and Inclined Plane
+
+Draw side views of an incisor in crossbite with a **tongue blade at 45 degrees** and with **Catalan's inclined plane**, arrows showing the upper tooth moving labially. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Dentoalveolar, Functional and Skeletal Anterior Crossbite (TPD p391-392)
+
+| Feature | Dentoalveolar | Functional | Skeletal |
+| --- | --- | --- | --- |
+| Teeth | Often one | Several, on forward shift | Whole segment |
+| Cause | Over retained deciduous tooth | Occlusal prematurity | Jaw growth discrepancy |
+| Treatment | Tongue blade, Catalan, springs | Remove prematurities | Growth modification |
+
+
+##### Tongue Blade versus Catalan's Appliance (TOP p420)
+
+| Feature | Tongue blade | Inclined plane |
+| --- | --- | --- |
+| Fixed or not | Held by the child | Cemented |
+| Teeth | One, early eruption | One or two |
+| Time | 1 to 2 hours a day, 10 to 14 days | Not beyond 2 or 3 weeks |
+| Drawback | Needs cooperation (extra) | Opens the bite; uncontrolled movement |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Tongue blade therapy at 45 degrees and Catalan's lower inclined plane correcting an anterior crossbite.
+
+
+### High-Yield Viva Voce Pearls
+- Define anterior crossbite. (Answer: One or more maxillary anterior teeth are in lingual relation to the mandibular teeth [TPD p391].)
+- Define posterior crossbite. (Answer: An abnormal buccolingual relationship of a tooth or teeth in the maxilla or mandible, or both, in centric occlusion [TOP p419].)
+- Why treat anterior crossbite early? (Answer: It is self-perpetuating and may grow into a skeletal malocclusion [TPD p391].)
+- Name the three types of anterior crossbite. (Answer: Dentoalveolar, functional and skeletal [TPD p391].)
+- How long is a tongue blade used? (Answer: 1 to 2 hours a day for 10 to 14 days [TPD p391; TOP p420].)
+- What is the angle of a lower inclined plane? (Answer: 45 degrees to the long axis of the lower incisors [TOP p420].)
+- What is the chief danger of Catalan's appliance? (Answer: Opening the bite if worn longer than 2 or 3 weeks [TOP p420].)
+- When is a reverse stainless steel crown used? (Answer: In a single tooth crossbite with the lower incisor displaced labially [TOP p420].)
+- How much are Z springs activated? (Answer: 1.5 to 2 mm every one or two weeks [TOP p423].)
+- What is a 2 x 4 appliance? (Answer: Two molar bands and four bonded incisor brackets [TPD p392].)
+- Why compomer for an incline? (Answer: It is weaker than composite and easily removed [TOP p423].)
+- How is pseudo Class III treated? (Answer: By eliminating occlusal prematurities [TPD p392].)
+- How often is the jackscrew turned in posterior crossbite? (Answer: 1/4 turn every week [TOP p423].)
+- How long is passive retention after correction? (Answer: 3 to 6 months [TOP p423].)
+- Name three palatal expanders. (Answer: Minnesota expander, Hyrax jackscrew and fixed split palate acrylic appliance [TOP p426].)
+
+
+---
+
+<a id='ortho_ch32_midline_diastema'></a>
+## Midline Diastema and Frenectomy
+**Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Diastema: a space greater than 0.5 mm between the proximal surfaces of adjacent teeth (TOP Reference, p426).
+- In the ugly duckling stage it closes when the permanent canines erupt (TOP p425).
+- Spontaneous closure is less frequent with generalized spacing or a gap over 3 mm (TOP p425).
+- Close the space first, then do the frenectomy (TPD Reference, p387; TOP p425).
+- Remove the interdental fibrous tissue; do not excise a large part of the frenum (TPD p387).
+- Removable appliances only tip teeth; long term retention prevents relapse (TOP p426, p428).
+
+> [!TIP]
+> **Clinical Pearl:** Do not cut the frenum at 8 years for a gap that the canines will close. If it must be done later, bring the teeth together at least partly first, so that the scar holds them closed (TPD p387; TOP p425).
+
+> [!NOTE]
+> **Layman's Intuition — A Rope between Two Boats:**
+> Bring the boats together before you cut and tie the rope. The new knot then holds them side by side instead of apart.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the etiology and management of maxillary midline diastema.
+* **Short Notes (5 Marks each):** (a) Describe the procedure of frenectomy (*TPD questionnaire, p396*); (b) Ugly duckling stage; (c) Appliances for closing a diastema.
+* **Brief Answers (2 Marks each):** (1) Define diastema; (2) When is frenectomy done?; (3) Retention after diastema closure; (4) Split labial bow.
+
+
+#### 2. Definition
+
+**Maxillary midline diastema:** "a space greater than 0.5 mm between the proximal surfaces of adjacent teeth." *(TOP Reference, p426)*
+
+A common complaint. Incidence varies culturally, racially and with age.
+
+
+#### 3. Etiology and Treatment Plan
+
+*(TOP Reference, Table 9.7, p425; read from the page image)*
+
+| Etiology | Treatment plan |
+| :--- | :--- |
+| **1. Normal developing dentition** (ugly duckling stage) | Resolves with eruption of the **permanent canines**. Less often with (a) generalized spacing, (b) initial diastema of **more than 3 mm** |
+| **2. Familial incidence** | Appliance therapy |
+| **3. Parafunctional habits:** flaccid lips and poor muscle tone; simple tongue thrust (open bite and diastema); prolonged thumb or digit sucking | Correcting the habit may close it within limits. If excessive, close it at the same time as using the **habit breaking appliance** |
+| **4. Tooth size discrepancies:** excessive anterior vertical overlap; excessive vertical maxillary alveolar growth, retrognathic or prognathic mandible | First **intrude** the maxillary incisors, then **retract** them. If the cephalogram shows an excessively long lower face or a Class III growth trend, **functional therapy** may be the treatment of choice |
+| **5. Frenum attachments** | Close as far as possible **before** frenectomy; scar tissue from earlier surgery **maintains** the diastema |
+| **6. Mesiodistal angulation of teeth** | Correct the crown angulation (tipping) |
+| **7. Tooth anomalies:** supernumerary | Remove it, then close the space |
+| **Peg shaped laterals** | Close orthodontically, then restore the laterals esthetically |
+| **Absence of laterals** | (i) Maintain the space and later replace with a **fixed prosthesis**; or (ii) move the **canines** into the space and recontour the cuspid and, if required, the first bicuspid |
+| **8. Pathological** (juvenile periodontitis) | Systemic phase if required, then appliance therapy |
+
+
+#### 4. Appliance Therapy
+
+*(TOP Reference, p426, p428)*. Principle: **reciprocal anchorage** (fixed). Movement is bodily or, more commonly, tipping.
+
+**Removable** (only **tipping**; further correction is needed for the best angulation)
+
+* **Active plate** with **palatal finger springs** between the central and lateral, the loop opposite to the direction of movement; or a modified cantilever spring.
+* **Split labial bow:** its drawback is that "space may be created between the laterals".
+* **Hawley's plate with an active labial bow:** where there is also an **increased overjet**.
+
+**Fixed**
+
+* Band with a bracket, or a bonded **bracket**, and **elastics**; tubes and an **archwire** let the teeth slide with more control.
+* **Lingual button** with an elastic: more esthetic, but still tipping.
+* **Bodily movement:** Edgewise brackets with a simple looped partial archwire of **rectangular wire** tied under tension.
+
+**Retention:** **long term**. A small **multistranded wire** bonded lingually with composite.
+
+
+#### 5. Frenum and Frenectomy
+
+*(TPD Reference, p387)*
+
+* A thick, fleshy, **low attached** maxillary labial frenum prevents the central incisors from approximating.
+* Frenectomy is done **along with** orthodontic treatment and **not before** it.
+
+**Sequence**
+
+1. Close the space at least **partially**.
+2. Do the frenectomy: "The key to successful surgery is removal of the **interdental fibrous tissue**." It is unnecessary, and undesirable, to excise a large portion of the frenum.
+3. Remove the fibrous connection to the bone; **suture the frenum at a higher level**.
+4. Resume orthodontic movement **immediately**, so the teeth come together quickly.
+5. Healing with the teeth together lets the scar tissue **stabilize** them instead of obstructing closure.
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** frenectomy first or closure first? **Closure**, at least partly *(TPD p387; TOP p425)*.
+* **Catch question:** which teeth close the ugly duckling gap? **Permanent canines** *(TOP p425)*.
+* **Catch question:** which appliance gives bodily movement? **Edgewise with rectangular wire** *(TOP p428)*.
+
+
+#### 7. Must-Draw Diagram: Diastema and Frenum
+
+Draw the central incisors with a **low frenum** and a gap, then the same teeth together with the **frenum sutured higher** and a **bonded lingual retainer**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Removable versus Fixed Closure of a Diastema (TOP p426, p428)
+
+| Feature | Removable | Fixed |
+| --- | --- | --- |
+| Movement | Tipping only | Tipping or bodily |
+| Examples | Finger springs, split labial bow, Hawley | Bracket and elastic, archwire, Edgewise |
+| Control | Less | More |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Midline diastema with a low frenum, and the result after closure, frenectomy and a bonded retainer.
+
+
+### High-Yield Viva Voce Pearls
+- Define midline diastema. (Answer: A space greater than 0.5 mm between the proximal surfaces of adjacent teeth [TOP p426].)
+- Which stage shows a normal diastema? (Answer: The ugly duckling stage [TOP p425].)
+- When does it close? (Answer: With the eruption of the permanent canines [TOP p425].)
+- When is spontaneous closure less likely? (Answer: With generalized spacing or an initial gap of more than 3 mm [TOP p425].)
+- Why close the space before frenectomy? (Answer: Otherwise the surgical scar maintains the diastema [TOP p425].)
+- What is the key to successful frenectomy? (Answer: Removal of the interdental fibrous tissue [TPD p387].)
+- Where is the frenum sutured? (Answer: At a higher level [TPD p387].)
+- How is a diastema due to deep overlap treated? (Answer: Intrusion of the maxillary incisors, then retraction [TOP p425].)
+- What are the two options for missing laterals? (Answer: Hold space for a fixed prosthesis, or move and recontour the canines [TOP p425].)
+- What anchorage is used in fixed closure? (Answer: Reciprocal [TOP p426].)
+- What is the drawback of a split labial bow? (Answer: Space may be created between the laterals [TOP p426].)
+- Which appliance suits diastema with increased overjet? (Answer: Hawley's plate with an active labial bow [TOP p426].)
+- How is relapse prevented? (Answer: Long term retention with a bonded multistranded lingual wire [TOP p428].)
 
 
 ---
@@ -36059,6 +37432,23 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 | **S-line** | Chin to middle of the S below the nose; lips should touch it | TPD p381 |
 | **Tweed 1946** | FMA 25; IMPA 90; FMIA 65 | TPD p381 |
 | **Wits** | Class II: BO behind AO; Class III: BO ahead | TPD p382 |
+
+
+#### 39. Master Matrix: Preventive and Interceptive Orthodontics (Chapter 32)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Incipient malocclusion** | A condition with a tendency to develop into a deviation; dental, skeletal, dento-skeletal | TOP p371-372 |
+| **Leighton 1971** | Crowded 10, no spaces 7, under 3 mm 5, 3 to 6 mm 2 in 10; over 6 mm none | TOP p382 |
+| **Terminal planes** | Mesial 49, flush 37, distal 14 percent | TOP p384 |
+| **Preventive** | Graber 1966: preserve the integrity of normal occlusion | TPD p384 |
+| **Shedding** | Not more than 3 months difference between quadrants | TPD p387 |
+| **Interceptive** | Seven procedures; secondary prevention | TPD p389; TOP p412 |
+| **Crowding** | Under 2 mm observe; up to 3 to 4 mm disk; then extraction | TOP p416 |
+| **Tongue blade** | 45 degrees, 1 to 2 hours a day, 10 to 14 days | TPD p391; TOP p420 |
+| **Catalan** | 45 degree lower inclined plane, not beyond 2 or 3 weeks | TOP p420 |
+| **Posterior crossbite** | W-arch bilateral; cross elastics unilateral; screw 1/4 turn a week | TOP p423 |
+| **Diastema** | Over 0.5 mm; close before frenectomy; long term retention | TOP p425-428 |
 
 
 ### High-Yield Viva Voce Pearls

@@ -4446,8 +4446,134 @@ def _svg_ch31_steiner():
     return "".join(p)
 
 
+def _svg_ch32_profiles():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="THREE FACIAL PROFILES (TOP p375-376)")]
+    rows = ((20, "STRAIGHT", "#34d399", 0, 0, ["Normal profile", "Nasolabial angle 110", "Hand is level"]),
+            (285, "CONVEX", "#fbbf24", 6, -26, ["Class II, usually from a", "mandible set back", "Hand points upward"]),
+            (550, "CONCAVE", "#f43f5e", -12, 14, ["Class III: maxilla back", "or mandible forward", "Hand points downward"]))
+    for x, t, c, a, b, tx in rows:
+        p.append(_panel(x, 48, 250, 376, t, c))
+        ox = x + 128
+        p.append(f'<path d="M{ox - 78} 90 Q{ox - 6} 84 {ox - 2} 122 Q{ox - 8} 138 {ox} 148 Q{ox + 24} 178 {ox + 34 + a / 2} 196 Q{ox + 34 + a / 2} 206 {ox + 6 + a} 208 Q{ox + 22 + a} 222 {ox + 16 + a} 234 L{ox + 4 + a} 238 Q{ox + 16 + b} 246 {ox + 10 + b} 258 Q{ox - 4 + b} 266 {ox + 6 + b} 284 Q{ox + 8 + b} 304 {ox - 22 + b} 308 L{ox - 72} 296" fill="#13223e" stroke="#e0a98f" stroke-width="3"/>')
+        ax, bx = ox + 2 + a, ox - 2 + b
+        p.append(f'<path d="M{ox - 2} 124 L{ax} 212 L{bx} 288" fill="none" stroke="{c}" stroke-width="2.5" stroke-dasharray="6,4"/>')
+        p.append(f'<circle cx="{ax}" cy="212" r="5" fill="#fde68a"/><circle cx="{bx - 2}" cy="266" r="5" fill="#fde68a"/>' + _lines(ax - 12, 217, ["A"], 16, 18, "#fde68a", "end") + _lines(bx - 14, 271, ["B"], 16, 18, "#fde68a", "end"))
+        p.append(_lines(x + 125, 346, tx, 16, 26, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch32_planes():
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="TERMINAL PLANES OF THE SECOND PRIMARY MOLARS (TOP p384)")]
+    rows = ((20, "MESIAL STEP 49%", "#34d399", -20, ["Mild step: best chance", "of Class I", "Large step: Class III"]),
+            (285, "FLUSH PLANE 37%", "#38bdf8", 0, ["Starts end on", "Very good chance", "of Class I later"]),
+            (550, "DISTAL STEP 14%", "#f43f5e", 22, ["Class II molars", "Growth and leeway space", "do not correct it"]))
+    for x, t, c, s, tx in rows:
+        p.append(_panel(x, 48, 250, 356, t, c) + _lines(x + 14, 96, ["front"], 14, 18, "#94a3b8") + _lines(x + 236, 96, ["back"], 14, 18, "#94a3b8", "end"))
+        p.append(_tooth_side(x + 110, 152, 74, "E", True, crown=44, root=40) + _tooth_side(x + 110 + s, 246, 74, "E", False, crown=44, root=40, fill="#e2e8f0"))
+        u, l = x + 147, x + 147 + s
+        p.append(f'<path d="M{u} 108 V199 M{l} 199 V288" stroke="{c}" stroke-width="3.5"/><path d="M{u} 199 H{l}" stroke="{c}" stroke-width="3.5"/>')
+        p.append(_lines(x + 236, 160, ["upper"], 14, 18, "#cbd5e1", "end") + _lines(x + 236, 262, ["lower"], 14, 18, "#cbd5e1", "end"))
+        p.append(_lines(x + 125, 328, tx, 16, 25, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch32_locked():
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="LOCKED FIRST PERMANENT MOLAR (TPD p388)")]
+    rows = ((20, "SLIGHT LOCK", "#34d399", ["Often frees itself", "Pass a ligature wire", "or a separator"]),
+            (285, "DEEP LOCK", "#fbbf24", ["Slice the distal", "surface of E", "to guide 6"]),
+            (550, "E ROOT RESORBED", "#f43f5e", ["Extract E", "Hold the space for", "the second premolar"]))
+    for i, (x, t, c, tx) in enumerate(rows):
+        p.append(_panel(x, 48, 250, 356, t, c) + _gum(x + 12, 190, 226, 110))
+        if i < 2:
+            p.append(_tooth_side(x + 84, 190, 76, "E", root=62))
+        else:
+            p.append(_tooth_side(x + 84, 190, 76, "E", root=40, op=0.45) + f'<path d="M{x + 56} 140 L{x + 112} 196 M{x + 112} 140 L{x + 56} 196" stroke="#f43f5e" stroke-width="5"/>')
+        dy = (206, 226, 232)[i]
+        p.append(_tooth_side(x + 172, dy, 84, "6", False, -16, "#fde68a", 46, 40))
+        if i == 0:
+            p.append(f'<circle cx="{x + 129}" cy="172" r="7" fill="none" stroke="#38bdf8" stroke-width="4"/>' + _lines(x + 150, 116, ["separator"], 15, 18, "#7dd3fc", "middle") + _arrow(x + 142, 124, x + 131, 160, "#38bdf8"))
+        if i == 1:
+            p.append(f'<path d="M{x + 113} 128 L{x + 109} 196" stroke="#f43f5e" stroke-width="4"/>' + _lines(x + 156, 112, ["slice here"], 15, 18, "#fda4af", "middle") + _arrow(x + 140, 118, x + 117, 138, "#f43f5e"))
+        p.append(_lines(x + 125, 332, tx, 16, 25, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch32_flow():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="INTERCEPTIVE ORTHODONTICS: SEVEN PROCEDURES (TPD p389-395)")]
+    p.append(_box(250, 48, 320, 52, "#fbbf24", [("DEVELOPING MALOCCLUSION", "#fde68a", True), ("secondary level of prevention", "#e2e8f0", False)], 16))
+    cells = [("Serial extraction", "C, D, then 4", "#38bdf8"), ("Developing crossbite", "tongue blade, Catalan", "#38bdf8"), ("Abnormal habits", "thumb, tongue, mouth", "#38bdf8"), ("Space regaining", "distalize the first molar", "#38bdf8"),
+             ("Muscle exercises", "lips, tongue, masseter", "#34d399"), ("Skeletal malrelation", "headgear, FR, chin cup", "#34d399"), ("Remove barriers", "soft tissue or bone", "#34d399")]
+    p.append('<path d="M410 100 V122 M114 122 H707 M114 122 V144 M311 122 V144 M509 122 V144 M707 122 V144" stroke="#94a3b8" stroke-width="2" fill="none"/>')
+    for i, (a, b, c) in enumerate(cells[:4]):
+        p.append(_box(20 + i * 197.5, 146, 188, 84, c, [(a, "#ffffff", True), (b, "#cbd5e1", False)], 15))
+    p.append('<path d="M410 122 V262 M158 262 H662 M158 262 V282 M410 262 V282 M662 262 V282" stroke="#94a3b8" stroke-width="2" fill="none"/>')
+    for i, (a, b, c) in enumerate(cells[4:]):
+        p.append(_box(40 + i * 252, 284, 236, 78, c, [(a, "#ffffff", True), (b, "#cbd5e1", False)], 16))
+    p.append(_box(40, 384, 740, 48, "#f43f5e", [("Goal (Graber): restore a normal function", "#fecdd3", True)], 17) + '</svg>')
+    return "".join(p)
+
+
+def _svg_ch32_crowding():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="CROWDING: HOW MUCH, WHAT TO DO (TOP p416-419)")]
+    for i, (a, b, d, c) in enumerate((("UNDER 2 mm", "Observe", "spaced arch", "#34d399"), ("UP TO 3-4 mm", "Disk canines", "then fluoride", "#38bdf8"), ("4 TO 9 mm", "Timely extraction", "deciduous only", "#fbbf24"), ("10 mm OR MORE", "Serial extraction", "C, D, then 4", "#f43f5e"))):
+        x = 20 + i * 197.5
+        p.append(_box(x, 50, 188, 92, c, [(a, c, True), (b, "#ffffff", True), (d, "#cbd5e1", False)], 16))
+    p.append(_panel(20, 160, 485, 274, "DISKING THE MESIAL SURFACE OF THE DECIDUOUS CANINES", "#38bdf8") + _gum(36, 312, 453, 74))
+    for x, l, w, f in ((82, "C", 46, "#fde68a"), (140, "2", 48, "#f8fafc"), (190, "1", 44, "#f8fafc"), (238, "1", 44, "#f8fafc"), (288, "2", 48, "#f8fafc"), (346, "C", 46, "#fde68a")):
+        p.append(_tooth_side(x, 312 + (8 if l == "2" else 0), w, l, False, {140: 12, 288: -12}.get(x, 0), f, 58, 40, False))
+    p.append('<path d="M108 250 V312 M320 250 V312" stroke="#f43f5e" stroke-width="5"/>')
+    p.append(_lines(40, 214, ["Cut the mesial side only"], 15, 18, "#fda4af") + _arrow(112, 222, 109, 246, "#f43f5e") + _arrow(210, 222, 316, 248, "#f43f5e"))
+    p.append(_lines(262, 412, ["169L bur or disking strip; the tongue aligns the incisors"], 15, 18, "#e2e8f0", "middle"))
+    p.append(_panel(520, 160, 280, 274, "WILL IT CORRECT ITSELF?", "#34d399") + _lines(536, 218, ["Spacing between primary teeth", "Intercanine width", "  28 mm or more: little risk", "  under 26 mm: crowding", "Forward incisor inclination", "Permanent to primary size ratio"], 15.5, 34) + '</svg>')
+    return "".join(p)
+
+
+def _svg_ch32_crossbite():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CORRECTING AN ANTERIOR CROSSBITE (TPD p391; TOP p420)")]
+    for x, t, c in ((20, "CROSSBITE", "#f43f5e"), (285, "TONGUE BLADE", "#34d399"), (550, "INCLINED PLANE", "#fbbf24")):
+        p.append(_panel(x, 48, 250, 406, t, c) + _lines(x + 14, 98, ["lip"], 14, 18, "#94a3b8") + _lines(x + 236, 98, ["tongue"], 14, 18, "#94a3b8", "end"))
+    p.append(_tooth_side(166, 160, 36, "", True, 0, crown=62, root=56, two=False) + _tooth_side(120, 280, 34, "", False, 0, "#e2e8f0", 66, 50, False))
+    p.append(_lines(202, 190, ["upper"], 15, 18) + _lines(96, 262, ["lower"], 15, 18, "#e2e8f0", "end") + _lines(145, 368, ["Upper incisor bites", "behind the lower one", "Often a single tooth"], 16, 26, "#e2e8f0", "middle"))
+    p.append(_tooth_side(434, 160, 36, "", True, 0, crown=62, root=56, two=False) + _tooth_side(386, 292, 34, "", False, 0, "#e2e8f0", 66, 50, False))
+    p.append('<path d="M330 286 L470 170" stroke="#d6a56a" stroke-width="11" stroke-linecap="round"/>' + _arrow(418, 130, 372, 130, "#34d399"))
+    p.append(_lines(410, 368, ["Blade at 45 degrees", "Lower incisor is the fulcrum", "1-2 h a day, 10-14 days"], 16, 26, "#e2e8f0", "middle"))
+    p.append(_tooth_side(684, 160, 36, "", True, 0, crown=62, root=56, two=False) + _tooth_side(652, 300, 34, "", False, 0, "#e2e8f0", 66, 44, False))
+    p.append('<path d="M626 290 L626 262 Q628 252 640 248 L712 176 L720 184 L716 290 Q710 296 704 288 L676 262 L670 228 L634 238 L632 290 Z" fill="#f9a8d4" fill-opacity="0.75" stroke="#f472b6" stroke-width="2"/>' + _arrow(664, 130, 618, 130, "#fbbf24"))
+    p.append(_lines(675, 368, ["Cemented acrylic, 45 degrees", "Not beyond 2 or 3 weeks:", "it opens the bite"], 16, 26, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch32_diastema():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="LOW FRENUM AND MIDLINE DIASTEMA (TPD p387; TOP p425-428)")]
+    p.append(_panel(20, 48, 385, 366, "BEFORE", "#f43f5e") + _panel(415, 48, 385, 366, "AFTER", "#34d399"))
+    for x, g in ((212, 22), (607, 0)):
+        p.append(f'<rect x="{x - 170}" y="86" width="340" height="118" fill="#e07a8d"/>')
+        for s in (-1, 1):
+            p.append(f'<path d="M{x + s * (g + 1)} 206 Q{x + s * (g + 32)} 188 {x + s * (g + 64)} 206 L{x + s * (g + 68)} 288 Q{x + s * (g + 34)} 298 {x + s * (g + 1)} 288 Z" fill="#f8fafc" stroke="#475569" stroke-width="2"/>')
+            p.append(f'<path d="M{x + s * (g + 72)} 206 Q{x + s * (g + 94)} 192 {x + s * (g + 116)} 206 L{x + s * (g + 118)} 274 Q{x + s * (g + 96)} 284 {x + s * (g + 73)} 274 Z" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>')
+    p.append('<path d="M194 86 L230 86 L218 210 Q212 216 206 210 Z" fill="#9f1239" stroke="#fecdd3" stroke-width="1.5"/><path d="M590 86 L624 86 L611 134 Q607 138 603 134 Z" fill="#9f1239" stroke="#fecdd3" stroke-width="1.5"/><path d="M607 140 V194" stroke="#0b1329" stroke-width="2.5" stroke-dasharray="4,5"/>')
+    p.append('<path d="M552 262 H662" stroke="#38bdf8" stroke-width="5" stroke-dasharray="9,3"/>')
+    p.append(_lines(212, 330, ["Fibrous frenum reaches between the teeth", "Gap over 0.5 mm is a diastema", "Close it partly before surgery"], 16, 28, "#e2e8f0", "middle"))
+    p.append(_lines(607, 330, ["Interdental fibrous tissue removed", "Frenum sutured at a higher level", "Blue: bonded lingual wire holds the teeth"], 16, 28, "#e2e8f0", "middle") + '</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "ortho_ch32_incipient_diagnosis" in ch_id:
+        return _svg_ch32_profiles()
+    if "ortho_ch32_incipient_stages" in ch_id:
+        return _svg_ch32_planes()
+    if "ortho_ch32_preventive_procedures" in ch_id:
+        return _svg_ch32_locked()
+    if "ortho_ch32_interceptive_procedures" in ch_id:
+        return _svg_ch32_flow()
+    if "ortho_ch32_space_crowding" in ch_id:
+        return _svg_ch32_crowding()
+    if "ortho_ch32_crossbite" in ch_id:
+        return _svg_ch32_crossbite()
+    if "ortho_ch32_midline_diastema" in ch_id:
+        return _svg_ch32_diastema()
     if "ortho_ch31_cephalometric_technique" in ch_id:
         return _svg_ch31_cephalostat()
     if "ortho_ch31_landmarks_planes" in ch_id:
@@ -4826,6 +4952,34 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "ortho_ch32_incipient_diagnosis": {
+        "title": "Clouds before Rain",
+        "analogy": "An incipient malocclusion is a dark cloud, not yet a storm. History, structure and function are the three windows you look through."
+    },
+    "ortho_ch32_incipient_stages": {
+        "title": "A Growing Tree and Its Stake",
+        "analogy": "Each stage bends the tree a little: birth, feeding, habits, lost teeth. A small stake early does more than a strong rope later."
+    },
+    "ortho_ch32_preventive_procedures": {
+        "title": "Keeping the Road Clear",
+        "analogy": "Nothing is wrong with the traffic yet. You only remove fallen branches, keep the lanes open and teach the drivers."
+    },
+    "ortho_ch32_interceptive_procedures": {
+        "title": "Turning the Wheel Early",
+        "analogy": "The car has begun to drift. A small turn now brings it back; wait, and you need a tow truck."
+    },
+    "ortho_ch32_space_crowding": {
+        "title": "Seats on a Bench",
+        "analogy": "Slight squeeze: wait, people settle. A little more: ask one person to move in. Far too many: someone has to leave the bench."
+    },
+    "ortho_ch32_crossbite": {
+        "title": "A Door Caught behind Its Frame",
+        "analogy": "Closing harder never frees it. Slip a wedge behind the door and push it to the right side of the frame."
+    },
+    "ortho_ch32_midline_diastema": {
+        "title": "A Rope between Two Boats",
+        "analogy": "Bring the boats together before you cut and tie the rope. The new knot then holds them side by side instead of apart."
+    },
     "ortho_ch31_cephalometric_technique": {
         "title": "The Passport Photo Booth",
         "analogy": "Same seat, same distance, same head position every time. Only then can this year's picture be compared with last year's."
@@ -5577,6 +5731,41 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "ortho_ch32_incipient_diagnosis": [
+        {"q": "Incipient means?", "a": "Beginning to exist (TOP p371)."},
+        {"q": "Normal nasolabial angle?", "a": "110 degrees (TOP p376)."},
+        {"q": "Simple tongue thrust swallow?", "a": "Teeth together (TOP p379)."}
+    ],
+    "ortho_ch32_incipient_stages": [
+        {"q": "Crowding chance with no primary spaces?", "a": "7 in 10 (TOP p382)."},
+        {"q": "Best terminal plane for Class I?", "a": "Mild mesial step (TOP p384)."},
+        {"q": "Most mesial drift follows loss of?", "a": "Second primary molar (TOP p386)."}
+    ],
+    "ortho_ch32_preventive_procedures": [
+        {"q": "Shedding difference between quadrants?", "a": "Not more than 3 months (TPD p387)."},
+        {"q": "Stop the bottle by?", "a": "18 to 24 months (TPD p385)."},
+        {"q": "Milwaukee brace treats?", "a": "Scoliosis (TPD p388)."}
+    ],
+    "ortho_ch32_interceptive_procedures": [
+        {"q": "Level of prevention?", "a": "Secondary (TOP p412)."},
+        {"q": "Tongue elastic size?", "a": "5/16 inch (TPD p394)."},
+        {"q": "Face mask is for?", "a": "Maxillary deficiency in Class III (TPD p395)."}
+    ],
+    "ortho_ch32_space_crowding": [
+        {"q": "Crowding under 2 mm?", "a": "Observe (TOP p416)."},
+        {"q": "Surface disked first?", "a": "Mesial of deciduous canine (TOP p416)."},
+        {"q": "Intercanine width with little risk?", "a": "28 mm or more (TOP p416)."}
+    ],
+    "ortho_ch32_crossbite": [
+        {"q": "Tongue blade time?", "a": "1 to 2 hours a day, 10 to 14 days (TOP p420)."},
+        {"q": "Inclined plane angle?", "a": "45 degrees (TOP p420)."},
+        {"q": "Jackscrew activation?", "a": "1/4 turn a week (TOP p423)."}
+    ],
+    "ortho_ch32_midline_diastema": [
+        {"q": "Diastema size?", "a": "More than 0.5 mm (TOP p426)."},
+        {"q": "Frenectomy when?", "a": "After at least partial closure (TPD p387)."},
+        {"q": "Retention?", "a": "Bonded multistranded wire (TOP p428)."}
+    ],
     "ortho_ch31_cephalometric_technique": [
         {"q": "Pioneer of cephalometrics?", "a": "B Holly Broadbent (TPD p383)."},
         {"q": "First cephalometer?", "a": "TW Todd (TPD p383)."},
