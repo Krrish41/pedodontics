@@ -2,6 +2,36 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "hosp_ch69_formulas": {
+        "title": "Dose Formula Explorer (TPD p821-822)",
+        "types": [
+            {"name": "Clark", "badge": "Weight (lb) / 150", "hemodynamics": "Weight", "summary": "Adult taken as 150 pounds."},
+            {"name": "Young", "badge": "Age / (Age + 12)", "hemodynamics": "Age", "summary": "Accurate up to the 11th year."},
+            {"name": "Cowling", "badge": "Next Birthday / 24", "hemodynamics": "Age", "summary": "Accurate until the 15th year."},
+            {"name": "Dilling", "badge": "Age / 20", "hemodynamics": "Age", "summary": "From weight statistics."},
+            {"name": "Fried", "badge": "Months / 150", "hemodynamics": "Under 1 Year", "summary": "Infants only."},
+            {"name": "BSA", "badge": "BSA / 1.7", "hemodynamics": "Surface Area", "summary": "Nomogram or DuBois formula."}
+        ]
+    },
+    "hosp_ch69_antibiotics": {
+        "title": "Child Antibiotic Dose Explorer (TPD p823)",
+        "types": [
+            {"name": "Amoxicillin", "badge": "20-40 mg/kg/day", "hemodynamics": "Every 8 Hours", "summary": "Same in TOP p538."},
+            {"name": "Co-amoxiclav", "badge": "25-45 mg/kg/day", "hemodynamics": "Every 12 Hours", "summary": "TOP p538: 20-40, 8 hourly."},
+            {"name": "Azithromycin", "badge": "5-12 mg/kg", "hemodynamics": "Once a Day", "summary": "Maximum 500 mg/day."},
+            {"name": "Erythromycin", "badge": "30-50 mg/kg/day", "hemodynamics": "Every 6 Hours", "summary": "Same in TOP p539."},
+            {"name": "Doxycycline", "badge": "4.4, Then 2.2 mg/kg", "hemodynamics": "8 Years or Older", "summary": "Stains younger teeth."}
+        ]
+    },
+    "hosp_ch69_analgesics": {
+        "title": "Child Analgesic Dose Explorer (TPD p823)",
+        "types": [
+            {"name": "Paracetamol", "badge": "10-15 mg/kg/dose", "hemodynamics": "Every 4-6 Hours", "summary": "Maximum 2.6 g in 24 hours."},
+            {"name": "Ibuprofen", "badge": "4-10 mg/kg/dose", "hemodynamics": "Every 6-8 Hours", "summary": "Maximum 40 mg/kg in 24 hours."},
+            {"name": "Diclofenac", "badge": "2-3 mg/kg/day", "hemodynamics": "2-4 Doses", "summary": "TOP p534: 1-3 mg/kg/day."},
+            {"name": "Mefenamic Acid", "badge": "10-25 mg/kg/day", "hemodynamics": "Every 6 Hours", "summary": "Antipyretic 3 mg/kg/dose."}
+        ]
+    },
     "hosp_ch68_stages": {
         "title": "Guedel Stage Explorer (TPD p815-816)",
         "types": [
@@ -2791,6 +2821,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch69_sinus",
+        "title": "Sinus on the Gum, No Fever",
+        "clue": "A 6 year old has a draining sinus over a primary molar and is otherwise well.",
+        "diagnosis": "Localized dental infection.",
+        "viva_pearl": "Treat the tooth; an antibiotic is usually not indicated (TPD p824)."
+    },
+    {
+        "id": "spot_ch69_swelling",
+        "title": "Swollen Cheek",
+        "clue": "A child has a facial swelling from a carious molar.",
+        "diagnosis": "Acute facial swelling of dental origin.",
+        "viva_pearl": "Immediate treatment and seven days of antibiotic (TPD p824)."
+    },
+    {
+        "id": "spot_ch69_bands",
+        "title": "Bands of Color on Permanent Incisors",
+        "clue": "The permanent incisors, canines and first premolars are stained after a medicine taken in early childhood.",
+        "diagnosis": "Tetracycline staining.",
+        "viva_pearl": "Give it only from 8 years (TPD p821, p823)."
+    },
+    {
         "id": "spot_ch68_stare",
         "title": "Hard Stare Under the Mask",
         "clue": "During nitrous oxide sedation the eyes become fixed in a hard stare and the pupils widen.",
@@ -4011,6 +4062,29 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch69_rules",
+        "title": "Clark versus Fried: Both Divide by 150 (TPD p821-822)",
+        "table": [
+            ["Top figure", "Clark: weight in pounds", "Fried: age in months"],
+            ["Used for", "Clark: any child", "Fried: under one year"]
+        ]
+    },
+    {
+        "id": "comp_ch69_pain",
+        "title": "Pain Perception versus Pain Reaction (TOP p533)",
+        "table": [
+            ["Nature", "Perception: objective, measurable", "Reaction: depends on the person"],
+            ["Between patients", "Perception: may be similar", "Reaction: differs"]
+        ]
+    },
+    {
+        "id": "comp_ch69_mvp",
+        "title": "Mitral Valve Prolapse (TOP p537)",
+        "table": [
+            ["Murmur", "With: high risk, prophylaxis", "Without: low risk, usually none"]
+        ]
+    },
     {
         "id": "comp_ch68_iv",
         "title": "Thiopentone versus Propofol (TPD p817-818)",

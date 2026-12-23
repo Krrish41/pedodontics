@@ -6364,8 +6364,85 @@ def _svg_ch68_drugs():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch69_infant():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="PATH OF A DRUG IN AN INFANT (TPD p820)")]
+    p.append('<circle cx="410" cy="104" r="46" fill="#fcd5b5"/><circle cx="394" cy="100" r="4" fill="#0b1329"/><circle cx="426" cy="100" r="4" fill="#0b1329"/><path d="M398 120 Q410 130 422 120" fill="none" stroke="#0b1329" stroke-width="3"/><path d="M364 154 Q410 140 456 154 Q486 250 460 334 Q410 352 360 334 Q334 250 364 154 Z" fill="#fcd5b5"/><path d="M362 172 Q322 206 312 250 M458 172 Q498 206 508 250 M384 340 Q372 376 380 408 M436 340 Q448 376 440 408" fill="none" stroke="#fcd5b5" stroke-width="26" stroke-linecap="round"/>')
+    p.append('<path d="M372 196 Q410 176 448 200 Q440 226 404 220 Q376 218 372 196 Z" fill="#9f1239"/><path d="M426 236 Q450 238 444 262 Q432 280 408 270 Q398 254 412 250 Q424 250 426 236 Z" fill="#f59e0b"/><path d="M376 290 h62 q10 10 0 18 h-58 q-10 8 0 16 h50" fill="none" stroke="#f59e0b" stroke-width="8" stroke-linecap="round"/><path d="M372 238 q-18 14 0 30 q12 -4 6 -15 q6 -11 -6 -15 Z" fill="#0369a1"/>')
+    p.append(_box(20, 60, 262, 116, "#f43f5e", [("LIVER", "#ffffff", True), ("few enzymes", "#e2e8f0", False), ("drug broken down slowly", "#e2e8f0", False), ("high risk of toxicity", "#fecdd3", False)], 16))
+    p.append(_box(20, 238, 262, 96, "#38bdf8", [("KIDNEY", "#ffffff", True), ("immature", "#e2e8f0", False), ("drug leaves slowly", "#bae6fd", False)], 16))
+    p.append(_box(540, 60, 262, 136, "#fbbf24", [("STOMACH AND GUT", "#ffffff", True), ("low acid, slow emptying", "#e2e8f0", False), ("acidic drugs favored (penicillin)", "#e2e8f0", False), ("basic drugs delayed", "#e2e8f0", False), ("(benzodiazepines)", "#e2e8f0", False)], 15.5))
+    p.append(_box(540, 238, 262, 96, "#fbbf24", [("LOW BILE ACIDS AND LIPASE", "#ffffff", True), ("less lipid soluble drug", "#e2e8f0", False), ("is absorbed", "#e2e8f0", False)], 15.5))
+    p.append('<path d="M282 140 L376 200 M282 268 L364 254 M540 150 L446 248 M540 292 L444 300" stroke="#e2e8f0" stroke-width="1.8" stroke-dasharray="5,4" fill="none"/>')
+    p.append(_box(20, 366, 262, 64, "#a78bfa", [("RESULT", "#ffffff", True), ("drug level stays high longer", "#e2e8f0", False)], 16) + _box(540, 366, 262, 64, "#34d399", [("NEONATE (TOP p535)", "#ffffff", True), ("lower antibiotic dose", "#e2e8f0", False)], 16))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch69_formulas():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="CHILD DOSE FORMULAS (TPD p821-822)")]
+    p.append(_panel(20, 48, 400, 436, "FRACTION OF THE ADULT DOSE", "#38bdf8"))
+    for i, (a, n, d, c) in enumerate((("Clark", "weight (lb)", "150", "#34d399"), ("Young", "age", "age + 12", "#fbbf24"), ("Cowling", "next birthday", "24", "#fbbf24"), ("Dilling", "age", "20", "#fbbf24"), ("Bastedo", "age + 3", "30", "#fbbf24"), ("Fried", "months", "150", "#fbbf24"), ("Surface area", "child BSA", "1.7", "#f43f5e"))):
+        y = 108 + i * 50
+        p.append(f'<circle cx="46" cy="{y - 5}" r="7" fill="{c}"/>' + _lines(64, y, [a], 16.5, 20, "#ffffff") + _lines(270, y - 10, [n], 16, 20, "#e2e8f0", "middle") + f'<path d="M206 {y - 4} H334" stroke="#94a3b8" stroke-width="1.8"/>' + _lines(270, y + 13, [d], 16, 20, "#e2e8f0", "middle"))
+    p.append('<circle cx="46" cy="457" r="6" fill="#34d399"/><circle cx="146" cy="457" r="6" fill="#fbbf24"/><circle cx="226" cy="457" r="6" fill="#f43f5e"/>' + _lines(58, 462, ["weight"], 15, 18, "#cbd5e1") + _lines(158, 462, ["age"], 15, 18, "#cbd5e1") + _lines(238, 462, ["surface area"], 15, 18, "#cbd5e1"))
+    p.append(_panel(436, 48, 364, 436, "ONE CHILD, ADULT DOSE 500 mg", "#fbbf24"))
+    p.append(_lines(618, 98, ["6 years, 20 kg, 115 cm (example, extra)"], 15, 18, "#fde68a", "middle"))
+    for i, (a, v, c) in enumerate((("Cowling", 146, "#fbbf24"), ("Clark", 147, "#34d399"), ("Dilling", 150, "#fbbf24"), ("Young", 167, "#fbbf24"), ("Augsberger", 200, "#34d399"), ("BSA", 235, "#f43f5e"))):
+        y = 116 + i * 48
+        p.append(_lines(452, y + 21, [a], 16, 18, "#ffffff") + f'<rect x="544" y="{y}" width="{v * 0.76:.0f}" height="30" rx="4" fill="{c}" fill-opacity=".75"/>' + _lines(552 + v * 0.76, y + 21, [f"{v} mg"], 15.5, 18, "#e2e8f0"))
+    p.append(_lines(618, 432, ["BSA = kg^0.425 x cm^0.725 x 0.007184", "Surface rules give the larger dose"], 15.5, 26, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch69_pain():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="WHERE ANALGESICS ACT, AND THREE STEPS (TOP p533-534; TPD p822)")]
+    p.append(_panel(20, 48, 440, 386, "FROM TOOTH TO BRAIN", "#38bdf8"))
+    p.append('<path d="M74 300 Q70 262 104 268 Q122 276 140 268 Q174 262 170 300 Q168 330 158 344 Q152 396 142 396 Q132 394 128 356 Q122 346 116 356 Q112 394 102 396 Q92 396 86 344 Q76 330 74 300 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><path d="M106 296 Q122 304 138 296 Q144 324 134 336 Q130 366 136 386 M106 296 Q100 324 110 336 Q114 366 108 386" fill="none" stroke="#f43f5e" stroke-width="5"/><circle cx="104" cy="272" r="13" fill="#7c2d12"/>')
+    p.append('<path d="M138 392 Q240 420 262 300 Q272 220 316 178" fill="none" stroke="#fbbf24" stroke-width="5"/><path d="M270 150 Q262 96 318 88 Q342 72 372 88 Q424 90 424 138 Q428 172 384 176 Q350 190 318 178 Q280 180 270 150 Z" fill="#fda4af" stroke="#e11d48" stroke-width="2"/><path d="M296 130 q16 -20 32 0 q16 20 32 0 q16 -20 34 0 M306 158 q18 -12 34 0 q18 10 38 -4" fill="none" stroke="#9f1239" stroke-width="2.5"/>')
+    p.append(_box(36, 90, 212, 98, "#a78bfa", [("CENTRAL: narcotic", "#ffffff", True), ("morphine, codeine,", "#e2e8f0", False), ("pethidine", "#e2e8f0", False), ("severe pain", "#ddd6fe", False)], 15.5) + _arrow(248, 138, 268, 138, "#a78bfa"))
+    p.append(_box(276, 268, 174, 118, "#34d399", [("PERIPHERAL", "#ffffff", True), ("NSAID, paracetamol", "#e2e8f0", False), ("block cyclooxygenase", "#e2e8f0", False), ("mild, moderate", "#a7f3d0", False), ("pain", "#a7f3d0", False)], 15.5) + _arrow(276, 326, 178, 326, "#34d399"))
+    p.append(_lines(122, 250, ["inflamed tooth"], 15.5, 18, "#ffffff", "middle") + _lines(360, 418, ["yellow line: nerve"], 15, 18, "#fde68a", "middle"))
+    p.append(_panel(476, 48, 324, 386, "THREE STEPS", "#fbbf24"))
+    for i, (x, y, w, a, b, c) in enumerate(((492, 292, 292, "1. NSAID or paracetamol", "mild to moderate pain", "#34d399"), (532, 206, 252, "2. Both together", "greater effect than one", "#fbbf24"), (572, 120, 212, "3. Opioid added", "never alone as routine", "#f43f5e"))):
+        p.append(_box(x, y, w, 76, c, [(a, "#ffffff", True), (b, "#e2e8f0", False)], 15.5))
+    p.append(_lines(638, 398, ["By the clock for 36 to 48 hours", "No aspirin below 12 years"], 15.5, 23, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch69_need():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="DOES THIS CHILD NEED AN ANTIBIOTIC? (TPD p822, p824; TOP p536)")]
+    p.append(_box(250, 46, 320, 58, "#94a3b8", [("CHILD WITH A DENTAL PROBLEM", "#ffffff", True), ("first: drain, open or extract", "#e2e8f0", False)], 16))
+    for x, t, c, rows in ((20, "USUALLY NO", "#34d399", ["Pulpitis", "Apical periodontitis", "Draining sinus tract", "Localized swelling", "in the mouth", "Viral: herpetic", "gingivostomatitis"]), (286, "YES", "#f43f5e", ["Acute facial swelling:", "seven days", "Open fracture, joint injury:", "five days beyond", "improvement", "Heart at risk: dose", "before treatment"]), (552, "LOCAL, OR TEST FIRST", "#fbbf24", ["Avulsed tooth, open apex,", "dry under 60 minutes:", "on the root surface", "Facial laceration:", "topical agent", "Periodontal disease:", "culture first"])):
+        p.append(_arrow(410 + (x - 286) * 0.35, 104, x + 124, 134, c) + _panel(x, 138, 248, 226, t, c) + _lines(x + 124, 186, rows, 16, 26, "#e2e8f0", "middle"))
+    p.append(_box(20, 380, 780, 54, "#a78bfa", [("Antibiotics give the host defenses time. They do not replace drainage.", "#ffffff", True), ("Neonates need a lower dose. Wrong use, dose or duration breeds resistance.", "#e2e8f0", False)], 15.5))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch69_sites():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="WHERE ANTIBIOTICS ACT ON A BACTERIUM (TOP p538-539)")]
+    p.append('<rect x="262" y="120" width="296" height="220" rx="106" fill="#1e3a5f" stroke="#f43f5e" stroke-width="10"/><rect x="274" y="132" width="272" height="196" rx="95" fill="none" stroke="#7dd3fc" stroke-width="2"/>')
+    p.append('<path d="M340 268 q18 -30 36 0 q18 30 36 0 q18 -30 36 0 q18 30 36 0" fill="none" stroke="#a78bfa" stroke-width="5"/><path d="M340 268 q18 30 36 0 q18 -30 36 0 q18 30 36 0 q18 -30 36 0" fill="none" stroke="#c4b5fd" stroke-width="3"/>')
+    p.append("".join(f'<circle cx="{x}" cy="{y}" r="11" fill="#fbbf24"/><circle cx="{x}" cy="{y + 13}" r="7" fill="#fde68a"/>' for x, y in ((456, 172), (490, 192), (440, 206))))
+    p.append(_lines(322, 176, ["PABA", "to folic", "acid"], 15, 20, "#a7f3d0", "middle") + _lines(412, 312, ["DNA"], 15, 18, "#ddd6fe", "middle") + _lines(410, 100, ["CELL WALL"], 15.5, 18, "#fecdd3", "middle"))
+    p.append(_box(20, 60, 224, 136, "#f43f5e", [("PENICILLINS, CEPHALEXIN", "#ffffff", True), ("wall fails, cell bursts", "#e2e8f0", False), ("amoxicillin 20-40", "#e2e8f0", False), ("cephalexin 50-100", "#e2e8f0", False), ("mg/kg/day", "#e2e8f0", False)], 15) + '<path d="M244 128 L298 146" stroke="#f43f5e" stroke-width="2.5"/>')
+    p.append(_box(20, 262, 224, 116, "#34d399", [("COTRIMOXAZOLE", "#ffffff", True), ("blocks two steps", "#e2e8f0", False), ("8 mg TMP + 40 mg SMZ", "#e2e8f0", False), ("per kg, 2 doses", "#e2e8f0", False)], 15) + '<path d="M244 290 L300 224" stroke="#34d399" stroke-width="2.5"/>')
+    p.append(_box(576, 60, 224, 116, "#fbbf24", [("ERYTHROMYCIN", "#ffffff", True), ("50S ribosome:", "#e2e8f0", False), ("no protein", "#e2e8f0", False), ("30-50 mg/kg/day", "#e2e8f0", False)], 15) + '<path d="M576 140 L504 184" stroke="#fbbf24" stroke-width="2.5"/>')
+    p.append(_box(576, 262, 224, 116, "#a78bfa", [("METRONIDAZOLE", "#ffffff", True), ("anaerobes reduce it,", "#e2e8f0", False), ("it binds DNA", "#e2e8f0", False), ("5 mg/kg, 3 times a day", "#e2e8f0", False)], 15) + '<path d="M576 306 L488 272" stroke="#a78bfa" stroke-width="2.5"/>')
+    p.append(_lines(410, 408, ["Tetracyclines only from 8 years; ciprofloxacin avoided below 18 years (TPD p823)", "Doses in the boxes are from TOP p538-539"], 15.5, 24, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "hosp_ch69_principles_pediatric_pharmacology" in ch_id:
+        return _svg_ch69_infant()
+    if "hosp_ch69_drug_dosage_formulas" in ch_id:
+        return _svg_ch69_formulas()
+    if "hosp_ch69_analgesics" in ch_id:
+        return _svg_ch69_pain()
+    if "hosp_ch69_antibiotic_therapy_prophylaxis" in ch_id:
+        return _svg_ch69_need()
+    if "hosp_ch69_common_antibiotics" in ch_id:
+        return _svg_ch69_sites()
     if "hosp_ch68_definition_indications_premedication" in ch_id:
         return _svg_ch68_pillars()
     if "hosp_ch68_procedure_monitoring_discharge" in ch_id:
@@ -6952,6 +7029,26 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "hosp_ch69_principles_pediatric_pharmacology": {
+        "title": "A New Kitchen",
+        "analogy": "The drain is slow, the stove is small and the bin is emptied late. Cook a full adult meal there and the plates pile up. The infant's gut, liver and kidney are that kitchen."
+    },
+    "hosp_ch69_drug_dosage_formulas": {
+        "title": "Cutting a Cake",
+        "analogy": "Age and weight rules guess the slice by birthday or by belt size. Surface area measures the plate."
+    },
+    "hosp_ch69_analgesics": {
+        "title": "Rain and the Umbrella",
+        "analogy": "Open the umbrella before the rain and keep it open. Analgesics by the clock for 36 to 48 hours keep pain from soaking through."
+    },
+    "hosp_ch69_antibiotic_therapy_prophylaxis": {
+        "title": "Calling Extra Guards",
+        "analogy": "Guards hold the door while the owner repairs the lock. Antibiotics hold the infection while the dentist drains or treats the tooth."
+    },
+    "hosp_ch69_common_antibiotics": {
+        "title": "Four Ways to Stop a Factory",
+        "analogy": "Break the wall, stop the machines, cut the supplies, or tear up the plans: penicillin, erythromycin, cotrimoxazole and metronidazole."
+    },
     "hosp_ch68_definition_indications_premedication": {
         "title": "Switching Off the House",
         "analogy": "Sedation dims the lights. General anesthesia turns off the main switch, so somebody must stand at the door: the airway."
@@ -8119,6 +8216,31 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "hosp_ch69_principles_pediatric_pharmacology": [
+        {"q": "Drugs favored by low gut acidity?", "a": "Weakly acidic, e.g. penicillin (TPD p820)."},
+        {"q": "Drugs avoided in porphyria?", "a": "Barbiturates (TPD p821)."},
+        {"q": "Least oxygen in anesthesia?", "a": "20 percent (TPD p821)."}
+    ],
+    "hosp_ch69_drug_dosage_formulas": [
+        {"q": "Young's rule?", "a": "Age / (age + 12) (TPD p821)."},
+        {"q": "Fried's rule?", "a": "Months / 150 (TPD p822)."},
+        {"q": "BSA rule?", "a": "Child's BSA / 1.7 (TPD p822)."}
+    ],
+    "hosp_ch69_analgesics": [
+        {"q": "Paracetamol for a child?", "a": "10-15 mg/kg/dose (TPD p823)."},
+        {"q": "Analgesics by the clock for?", "a": "36 to 48 hours (TPD p822)."},
+        {"q": "Aspirin is contraindicated below?", "a": "12 years (TOP p534)."}
+    ],
+    "hosp_ch69_antibiotic_therapy_prophylaxis": [
+        {"q": "Facial swelling: how many days?", "a": "Seven (TPD p824)."},
+        {"q": "First oral streptococcus?", "a": "S. salivarius (TOP p535)."},
+        {"q": "Avulsion: alternative to tetracycline?", "a": "Penicillin V (TPD p824)."}
+    ],
+    "hosp_ch69_common_antibiotics": [
+        {"q": "Amoxicillin for a child?", "a": "20-40 mg/kg/day, 8 hourly (TPD p823)."},
+        {"q": "Tetracycline from what age?", "a": "8 years (TPD p823)."},
+        {"q": "Erythromycin binds to?", "a": "50S ribosome (TOP p539)."}
+    ],
     "hosp_ch68_definition_indications_premedication": [
         {"q": "Ether, 1846?", "a": "Morton (TPD p811)."},
         {"q": "Cardinal features?", "a": "No pain, sleep, immobility, no reflexes (TPD p811)."},

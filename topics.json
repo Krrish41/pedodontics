@@ -5529,18 +5529,113 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 75,
-    "readingTime": "75 min read",
+    "id": "principles-of-pediatric-pharmacology-how-the-growing-body-handles-drugs",
+    "title": "Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs",
+    "category": "Hospital Dentistry and Drugs",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 292,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/principles-of-pediatric-pharmacology-how-the-growing-body-handles-drugs",
+    "order": 292,
+    "tags": [
+      "Hospital Dentistry and Drugs",
+      "pedo",
+      "principles-of-pediatric-pharmacology-how-the-growing-body-handles-drugs"
+    ]
+  },
+  {
+    "id": "drug-dosage-formulas-and-calculation-in-children",
+    "title": "Drug Dosage Formulas and Calculation in Children",
+    "category": "Hospital Dentistry and Drugs",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 293,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/drug-dosage-formulas-and-calculation-in-children",
+    "order": 293,
+    "tags": [
+      "Hospital Dentistry and Drugs",
+      "pedo",
+      "drug-dosage-formulas-and-calculation-in-children"
+    ]
+  },
+  {
+    "id": "pain-and-analgesics-in-children",
+    "title": "Pain and Analgesics in Children",
+    "category": "Hospital Dentistry and Drugs",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 294,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/pain-and-analgesics-in-children",
+    "order": 294,
+    "tags": [
+      "Hospital Dentistry and Drugs",
+      "pedo",
+      "pain-and-analgesics-in-children"
+    ]
+  },
+  {
+    "id": "antibiotic-therapy-resistance-and-prophylaxis-in-children",
+    "title": "Antibiotic Therapy, Resistance and Prophylaxis in Children",
+    "category": "Hospital Dentistry and Drugs",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 295,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/antibiotic-therapy-resistance-and-prophylaxis-in-children",
+    "order": 295,
+    "tags": [
+      "Hospital Dentistry and Drugs",
+      "pedo",
+      "antibiotic-therapy-resistance-and-prophylaxis-in-children"
+    ]
+  },
+  {
+    "id": "commonly-used-antibiotics-in-children-doses-actions-forms-and-side-effects",
+    "title": "Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects",
+    "category": "Hospital Dentistry and Drugs",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 296,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/commonly-used-antibiotics-in-children-doses-actions-forms-and-side-effects",
+    "order": 296,
+    "tags": [
+      "Hospital Dentistry and Drugs",
+      "pedo",
+      "commonly-used-antibiotics-in-children-doses-actions-forms-and-side-effects"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 76,
+    "readingTime": "76 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 297,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "order": 292,
+    "order": 297,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",
