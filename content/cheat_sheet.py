@@ -731,6 +731,26 @@ CHAPTERS = [
 | **Lip habit** | Not self-correcting; lip bumper, oral screen, lip protector | TPD p367; TOP p462-463 |
 | **Nail biting** | 43 percent of adolescents; absent before 3 years | TPD p367; TOP p463 |
 | **Self-injury** | Organic (Lesch-Nyhan, De Lange) or functional A, B, C | TPD p368; TOP p465 |"""
+            },
+            {
+                "title": "36. Master Matrix: Pediatric Space Management (Chapter 35)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Preventive orthodontics** | Preserve the integrity of what appears to be normal occlusion at a specific time (Graber 1966) | TPD p418 |
+| **Space maintainer** | Fixed or removable appliance to preserve space after premature loss (Boucher) | TPD p419 |
+| **Coined by** | Space maintenance: Brauer 1941. Space control: Gainsforth 1955 | TPD p419 |
+| **Space loss** | Maximum in 6 months; most immediate within 76 hours; maxillary E 8.0 mm by year 3 | TPD p422 |
+| **Root and bone** | Eruption after 2/3 root; 1 mm bone in 4 to 5 months | TPD p423 |
+| **Tanaka and Johnson** | Half of four lower incisors + 10.5 (lower) or + 11.0 (upper) | TOP p395 |
+| **Contraindications** | Successor absent or about to erupt; excess space; no closure | TPD p421 |
+| **Band sizes** | 0.003, 0.004, 0.005, 0.006 inch | TPD p425 |
+| **Band and loop** | Unilateral, nonfunctional, passive; wire 0.030 to 0.035 inch | TPD p430; TOP p401 |
+| **Lingual arch** | Bilateral; after lower laterals erupt; 2 mm below gingival margin | TPD p433 |
+| **Nance arch** | Button 0.5 inch, 1 to 2 mm below the incisive papilla | TPD p433 |
+| **Transpalatal arch** | No button; best when one side is intact | TPD p435 |
+| **Distal shoe** | E lost before 6 erupts; 1 mm below the mesial marginal ridge; Willet bar, Roche V | TPD p436-437; TOP p403 |
+| **Removable** | Brauer eight classes; mental age 2 1/2 years | TPD p443 |
+| **Regainers** | Jaffe 1963, Gerber, Hotz, King 1977, Hawley, Bayardo 1986 | TPD p446-447 |"""
             }
         ]
     }
