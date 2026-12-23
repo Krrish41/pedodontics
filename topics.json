@@ -7714,18 +7714,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 102,
-    "readingTime": "102 min read",
+    "id": "lasers-in-dental-caries-detection-prevention-removal-and-curing",
+    "title": "Lasers in Dental Caries: Detection, Prevention, Removal and Curing",
+    "category": "Advances and Research",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 407,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/lasers-in-dental-caries-detection-prevention-removal-and-curing",
+    "order": 407,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "lasers-in-dental-caries-detection-prevention-removal-and-curing"
+    ]
+  },
+  {
+    "id": "lasers-in-soft-tissue-surgery-and-analgesia",
+    "title": "Lasers in Soft Tissue Surgery and Analgesia",
+    "category": "Advances and Research",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 408,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/lasers-in-soft-tissue-surgery-and-analgesia",
+    "order": 408,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "lasers-in-soft-tissue-surgery-and-analgesia"
+    ]
+  },
+  {
+    "id": "lasers-in-pulp-therapy-and-endodontics",
+    "title": "Lasers in Pulp Therapy and Endodontics",
+    "category": "Advances and Research",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 409,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/lasers-in-pulp-therapy-and-endodontics",
+    "order": 409,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "lasers-in-pulp-therapy-and-endodontics"
+    ]
+  },
+  {
+    "id": "advantages-limitations-and-hazards-of-lasers",
+    "title": "Advantages, Limitations and Hazards of Lasers",
+    "category": "Advances and Research",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 410,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/advantages-limitations-and-hazards-of-lasers",
+    "order": 410,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "advantages-limitations-and-hazards-of-lasers"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 103,
+    "readingTime": "103 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 411,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "order": 407,
+    "order": 411,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",

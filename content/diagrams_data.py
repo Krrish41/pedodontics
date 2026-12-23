@@ -8551,8 +8551,80 @@ def _svg_ch78_scale():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch79_caries():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LASER AGAINST CARIES: DETECT, PREVENT, REMOVE (TPD4 p1012-1013)")]
+    p.append(_panel(14, 48, 380, 260, "DIAGNOdent ON A FISSURE", "#ef4444"))
+    p.append('<path d="M60 290 V206 Q62 162 104 160 Q132 160 146 190 L152 214 L158 190 Q172 160 202 160 Q244 162 246 206 V290 Z" fill="#e2e8f0" stroke="#475569" stroke-width="2"/><path d="M82 290 V228 Q88 196 118 206 L152 232 L188 206 Q218 196 224 228 V290 Z" fill="#fcd9a5" stroke="#b45309" stroke-width="1.5"/><path d="M143 196 L152 214 L161 196 L166 222 L152 238 L138 222 Z" fill="#7c2d12"/>')
+    p.append('<path d="M146 176 L158 176 L168 118 L136 118 Z" fill="#94a3b8"/><rect x="132" y="82" width="40" height="38" rx="5" fill="#475569"/><path d="M147 176 L157 176 L160 214 L144 214 Z" fill="#ef4444" opacity=".55"/>')
+    p.append('<path d="M172 98 H270 V116" fill="none" stroke="#64748b" stroke-width="4"/><rect x="262" y="116" width="112" height="58" rx="8" fill="#020617" stroke="#ef4444" stroke-width="2"/><text x="318" y="156" fill="#f87171" font-size="28" font-weight="700" text-anchor="middle">0-99</text>')
+    p.append(_lines(262, 204, ["655 nm red light", "Hibst and Gall", "Caries fluoresces", "Best instrument"], 14.5, 21))
+    p.append(_panel(406, 48, 400, 260, "HOW LASER MAKES ENAMEL LESS SOLUBLE", "#38bdf8"))
+    s = ["CO2 pulse meets phosphate groups", "Absorbed, turned into heat", "Surface heated above 400 C", "Carbonate decomposes and is lost", "Less soluble, hydroxyapatite-like mineral"]
+    for i, t in enumerate(s):
+        y = 82 + i * 45
+        p.append(_box(424, y, 364, 32, "#fbbf24" if i < 4 else "#34d399", [(t, "#fde68a" if i < 4 else "#6ee7b7", True)], 14.5) + (_arrow(606, y + 32, 606, y + 45, "#94a3b8") if i < 4 else ""))
+    b = [("DETECT", "#ef4444", ["Argon: caries orange-red", "QLF 488 nm, blue", "Terahertz; OCT"]), ("PREVENT", "#38bdf8", ["Argon is best", "APF after the laser", "Microspaces trap ions"]), ("REMOVE", "#fbbf24", ["Er:YAG is best", "Ruby was tried first", "Water spray"]), ("CURE", "#a78bfa", ["Argon 488 nm", "Deeper, stronger", "Faster"])]
+    for i, (t, c, n) in enumerate(b):
+        p.append(_box(14 + i * 201, 322, 189, 98, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 14.5))
+    p.append(_box(14, 432, 792, 44, "#34d399", [("Bleaching: heat speeds the peroxide.  Desensitizing: tubules narrowed or closed.", "#e2e8f0", False)], 15))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch79_soft():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="SOFT TISSUE USES OF LASER IN THE CHILD (TPD4 p1013-1015)")]
+    p.append('<ellipse cx="410" cy="232" rx="196" ry="168" fill="#c2566b"/><ellipse cx="410" cy="232" rx="166" ry="138" fill="#5b1526"/>')
+    p.append('<path d="M264 192 Q280 96 410 94 Q540 96 556 192 Q536 150 410 148 Q284 150 264 192 Z" fill="#f49aa9"/><path d="M264 272 Q280 368 410 370 Q540 368 556 272 Q536 314 410 316 Q284 314 264 272 Z" fill="#f49aa9"/>')
+    p.append("".join(f'<rect x="{x}" y="{y}" width="{w}" height="32" rx="7" fill="#f8fafc" stroke="#94a3b8"/>' for x, y, w in ((378, 142, 30), (412, 142, 30), (350, 146, 25), (445, 146, 25))) + "".join(f'<rect x="{x}" y="{y}" width="22" height="28" rx="7" fill="#f8fafc" stroke="#94a3b8"/>' for x, y in ((386, 294), (411, 294), (362, 290), (435, 290))))
+    p.append('<ellipse cx="410" cy="254" rx="72" ry="34" fill="#e06a7f"/><path d="M405 270 L415 270 L412 306 L408 306 Z" fill="#fecdd3" stroke="#be123c"/><path d="M402 96 L418 96 L412 142 L408 142 Z" fill="#fecdd3" stroke="#be123c"/>')
+    p.append('<path d="M476 122 Q490 104 502 124 L496 152 L484 152 Z" fill="#f8fafc" opacity=".55" stroke="#94a3b8" stroke-dasharray="3 3"/><ellipse cx="294" cy="318" rx="13" ry="9" fill="#fef9c3" stroke="#dc2626" stroke-width="3"/><circle cx="500" cy="382" r="13" fill="#93c5fd" stroke="#1d4ed8"/><rect x="528" y="286" width="24" height="26" rx="6" fill="#f8fafc"/><path d="M524 288 Q540 268 558 288 V298 H524 Z" fill="#dc2626"/><path d="M322 158 q10 26 24 6 q-2 -18 -20 -16 Z" fill="#dc2626"/>')
+    d = [(14, 60, "#fbbf24", "FRENUM", ["Any wavelength", "Tongue tie: diode 1.5 W"], (194, 100, 402, 112)), (14, 196, "#ef4444", "HYPERPLASTIC GINGIVA", ["Drugs or poor hygiene", "Reshape or remove"], (194, 232, 324, 168)), (14, 332, "#a78bfa", "ULCER, HERPES", ["Low power, defocused", "Immediate relief"], (194, 366, 281, 322)), (626, 60, "#38bdf8", "TOOTH EXPOSURE", ["Diode 0.5 W, no LA", "Erbium off the tooth"], (626, 100, 504, 124)), (626, 196, "#fb923c", "PERICORONAL FLAP", ["Erupting first molar", "Expose the crown"], (626, 236, 558, 282)), (626, 332, "#34d399", "MUCOCELE, BIOPSY", ["1 W continuous", "Little bleeding"], (626, 372, 514, 382))]
+    for x, y, c, t, n, a in d:
+        p.append(_box(x, y, 180, 82, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 14) + _arrow(*a, c))
+    p.append(_box(14, 428, 792, 50, "#38bdf8", [("Bleeding disorder: diode, CO2 or Nd:YAG", "#7dd3fc", True), ("Analgesia: blocks C and A fibers; pulsed Nd:YAG most studied", "#e2e8f0", False)], 15))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch79_pulp():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LASER SETTINGS IN PULP THERAPY (TPD4 p1015-1017)")]
+    p.append('<path d="M286 130 Q290 78 340 80 Q376 82 410 98 Q444 82 480 80 Q530 78 534 130 L526 218 Q560 330 512 432 Q494 440 490 424 Q500 320 452 254 L368 254 Q320 320 330 424 Q326 440 308 432 Q260 330 294 218 Z" fill="#fcd9a5" stroke="#b45309" stroke-width="2"/>')
+    p.append('<path d="M286 130 Q290 78 340 80 Q376 82 410 98 Q444 82 480 80 Q530 78 534 130 L526 218 L506 210 L510 138 Q500 112 476 112 Q444 114 410 130 Q376 114 344 112 Q320 112 310 138 L314 210 L294 218 Z" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>')
+    p.append('<path d="M336 170 Q344 144 362 164 Q410 184 458 164 Q476 144 484 170 L486 222 Q534 330 503 424 Q512 320 462 238 L358 238 Q308 320 317 424 Q286 330 334 222 Z" fill="#be123c"/><path d="M326 92 L356 94 L352 146 L336 150 Z" fill="#78350f"/><path d="M462 94 L492 92 L484 162 L470 162 Z" fill="#78350f"/><path d="M358 224 H462" stroke="#fef08a" stroke-width="4" stroke-dasharray="7 5"/>')
+    d = [(14, 60, "#38bdf8", "INDIRECT CAPPING", ["Pulsed Nd:YAG", "2 W, 20 pps, under 1 s", "Black ink, air spray"], (246, 110, 338, 142)), (574, 60, "#fbbf24", "DIRECT CAPPING", ["CO2, 1 or 2 W", "8% NaOCl, 3% H2O2 first", "Calcium hydroxide after"], (574, 110, 480, 160)), (14, 190, "#fb923c", "PULPOTOMY", ["CO2, 1-4 W, intermittent", "Best only for hemostasis", "after amputation"], (246, 240, 356, 226)), (574, 190, "#34d399", "PULPECTOMY", ["Er:YAG, 8 Hz, 2 W", "Tip: apical to coronal", "Water spray"], (574, 240, 510, 310)), (14, 320, "#a78bfa", "DISINFECTION", ["Nd:YAG or Er:YAG", "5.25% NaOCl or", "14% EDTA"], (246, 370, 306, 380)), (574, 320, "#ef4444", "SINUS TRACT", ["Pulsed Nd:YAG", "Apex to exit", "3-4 passes, one visit"], (574, 370, 508, 426))]
+    for x, y, c, t, n, a in d:
+        p.append(_box(x, y, 232, 100, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 15) + _arrow(*a, c))
+    p.append(_box(14, 444, 792, 36, "#38bdf8", [("Vitality: laser Doppler flowmetry reads red blood cell flux.  Direct capping: 89%; Moritz 93% at 2 years", "#e2e8f0", False)], 14.5))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch79_hazards():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="LASER HAZARDS AND THEIR CONTROL (TPD4 p1019-1021)")]
+    p.append(_panel(14, 48, 396, 226, "WHERE THE EYE IS HURT", "#38bdf8"))
+    p.append('<circle cx="230" cy="166" r="76" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/><path d="M168 124 Q128 166 168 208 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><ellipse cx="184" cy="166" rx="11" ry="28" fill="#fde68a" stroke="#b45309"/><path d="M254 98 A72 72 0 0 1 254 234" fill="none" stroke="#dc2626" stroke-width="8"/>')
+    p.append('<line x1="30" y1="140" x2="146" y2="150" stroke="#fb923c" stroke-width="5"/><circle cx="150" cy="151" r="7" fill="#dc2626"/><line x1="30" y1="190" x2="298" y2="168" stroke="#34d399" stroke-width="4"/><circle cx="302" cy="167" r="7" fill="#dc2626"/>')
+    p.append(_lines(28, 128, ["CO2: cornea"], 14.5, 18, "#fdba74") + _lines(28, 216, ["Nd:YAG:", "retina"], 14.5, 18, "#6ee7b7") + _lines(318, 150, ["Retinal", "burn"], 14.5, 18, "#fca5a5") + _lines(210, 264, ["Glasses: CO2 clear, Nd:YAG green, argon orange"], 14, 18, "#fcd34d", "middle"))
+    p.append(_panel(422, 48, 384, 226, "ANSI AND OSHA CLASSES", "#fbbf24"))
+    k = [("I", "Safe to view", "#34d399"), ("IIa", "Hazard after 1,000 s", "#84cc16"), ("II", "Hazard after 0.25 s", "#fbbf24"), ("IIIb", "Up to 0.5 W, direct viewing", "#fb923c"), ("IV", "Above 0.5 W: eye, skin, fire", "#ef4444")]
+    for i, (a, t, c) in enumerate(k):
+        y = 82 + i * 37
+        p.append(f'<rect x="438" y="{y}" width="352" height="31" rx="6" fill="#13223e" stroke="{c}"/><text x="466" y="{y + 21}" fill="{c}" font-size="15.5" font-weight="700" text-anchor="middle">{a}</text><text x="506" y="{y + 21}" fill="#e2e8f0" font-size="14.5">{t}</text>')
+    b = [("PLUME", "#a78bfa", ["Suction, ventilation", "Mask: 0.3 microns"]), ("FIRE", "#ef4444", ["Wet, retardant drapes", "Aluminum tape on tube", "No ether"]), ("ELECTRIC", "#fbbf24", ["Insulate, shield,", "ground, house"]), ("EQUIPMENT", "#38bdf8", ["Shutters closed", "Pedals on different", "sides"])]
+    for i, (t, c, n) in enumerate(b):
+        p.append(_box(14 + i * 201, 288, 189, 98, c, [(t, c, True)] + [(q, "#e2e8f0", False) for q in n], 14.5))
+    p.append(_box(14, 400, 390, 86, "#34d399", [("GAINS", "#6ee7b7", True), ("Seals vessels, lymphatics, nerve endings", "#e2e8f0", False), ("No sutures, no vibration", "#e2e8f0", False), ("CO2 best hemostasis; erbium heals fastest", "#e2e8f0", False)], 14.5))
+    p.append(_box(416, 400, 390, 86, "#fb923c", [("LIMITS", "#fdba74", True), ("Training, high cost, access", "#e2e8f0", False), ("End-cutting; no tactile sense", "#e2e8f0", False), ("No one wavelength does everything", "#e2e8f0", False)], 14.5))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "adv_ch79_caries" in ch_id:
+        return _svg_ch79_caries()
+    if "adv_ch79_soft_tissue" in ch_id:
+        return _svg_ch79_soft()
+    if "adv_ch79_pulp" in ch_id:
+        return _svg_ch79_pulp()
+    if "adv_ch79_hazards" in ch_id:
+        return _svg_ch79_hazards()
     if "adv_ch78_principle_components" in ch_id:
         return _svg_ch78_chamber()
     if "adv_ch78_tissue_interaction" in ch_id:
@@ -9369,6 +9441,22 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "adv_ch79_caries": {
+        "title": "Banknote under Ultraviolet",
+        "analogy": "A fake note looks fine until special light makes it glow. Caries under a fissure shows itself the same way under laser light."
+    },
+    "adv_ch79_soft_tissue": {
+        "title": "Cutting and Ironing Together",
+        "analogy": "A laser is like scissors that seal the cloth edge as they cut: nothing frays, so nothing needs stitching."
+    },
+    "adv_ch79_pulp": {
+        "title": "Hot Iron on a Leak",
+        "analogy": "In pulpotomy the bur does the cutting and the laser only seals the leaking vessels, quickly and lightly."
+    },
+    "adv_ch79_hazards": {
+        "title": "Welding Workshop",
+        "analogy": "Laser rules are welding rules: the right mask, no fuel nearby, fumes sucked away, and wires earthed."
+    },
     "adv_ch78_principle_components": {
         "title": "Marching Band",
         "analogy": "Ordinary light is a crowd leaving a stadium. Laser light is a marching band: one uniform (one color), in step (coherent), in a narrow column (collimated)."
@@ -10996,6 +11084,78 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "adv_ch79_caries": [
+        {
+            "q": "DIAGNOdent?",
+            "a": "655 nm, 0-99 (TPD4 p1012)."
+        },
+        {
+            "q": "QLF?",
+            "a": "488 nm argon (TPD4 p1012)."
+        },
+        {
+            "q": "Best for prevention?",
+            "a": "Argon (TPD4 p1021)."
+        },
+        {
+            "q": "APF when?",
+            "a": "After the laser (TPD4 p1013)."
+        }
+    ],
+    "adv_ch79_soft_tissue": [
+        {
+            "q": "Tongue tie setting?",
+            "a": "Diode 810 nm, 1.5 W (TPD4 p1014)."
+        },
+        {
+            "q": "Canine exposure?",
+            "a": "0.5 W, no LA (TPD4 p1015)."
+        },
+        {
+            "q": "Ulcer mode?",
+            "a": "Low power, defocused (TPD4 p1015)."
+        },
+        {
+            "q": "Analgesia laser?",
+            "a": "Pulsed Nd:YAG (TPD4 p1015)."
+        }
+    ],
+    "adv_ch79_pulp": [
+        {
+            "q": "Indirect capping?",
+            "a": "Nd:YAG 2 W, 20 pps, under 1 s (TPD4 p1016)."
+        },
+        {
+            "q": "Direct capping?",
+            "a": "CO2 1-2 W, 89% (TPD4 p1016)."
+        },
+        {
+            "q": "Canals?",
+            "a": "Er:YAG 8 Hz, 2 W (TPD4 p1017)."
+        },
+        {
+            "q": "Sinus tract?",
+            "a": "Nd:YAG, 3-4 passes (TPD4 p1017)."
+        }
+    ],
+    "adv_ch79_hazards": [
+        {
+            "q": "Class IV?",
+            "a": "Above 0.5 W (TPD4 p1019)."
+        },
+        {
+            "q": "Nd:YAG glasses?",
+            "a": "Green (TPD4 p1020)."
+        },
+        {
+            "q": "Mask?",
+            "a": "0.3 microns (TPD4 p1020)."
+        },
+        {
+            "q": "Fastest healing?",
+            "a": "Erbium (TPD4 p1018)."
+        }
+    ],
     "adv_ch78_principle_components": [
         {
             "q": "LASER 1960?",

@@ -409,7 +409,11 @@
 404. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
 405. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
 406. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
-407. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+407. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
+408. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
+409. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
+410. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
+411. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -73417,6 +73421,680 @@ Draw a **horizontal scale from 400 nm to 10,600 nm** with each laser marked, the
 
 ---
 
+<a id='adv_ch79_caries'></a>
+## Lasers in Dental Caries: Detection, Prevention, Removal and Curing
+**Category:** Advances and Research | **Standard:** Long Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Five laser methods of caries detection; the best instrument is DIAGNOdent (TPD4 Reference, p1012, p1021).
+- Under argon light, caries looks dark, fiery, orange-red (Kutsch, 1992; TPD4 p1012).
+- DIAGNOdent: 655 nm red diode laser, scale 0-99 (Hibst and Gall; TPD4 p1012).
+- QLF: argon excitation at 488 nm (TPD4 p1012).
+- Argon is best for prevention, Er:YAG for removal (TPD4 p1021).
+- APF after laser irradiation gives more acid resistance and fluoride uptake than before it (Tagomori and Morioka, 1989; TPD4 p1013).
+- Argon curing: greater depth of cure and strength, less time (TPD4 p1013).
+
+> [!TIP]
+> **Clinical Pearl:** Laser first, fluoride second: APF applied after irradiation gives the remarkable rise in acid resistance (TPD4 p1013).
+
+> [!NOTE]
+> **Layman's Intuition — Banknote under Ultraviolet:**
+> A fake note looks fine until special light makes it glow. Caries under a fissure shows itself the same way under laser light.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** (a) Describe the applications of laser in pediatric dentistry; (b) Explain the role of lasers in dental caries *(TPD4 questionnaire, p1021)*.
+* **Short Notes (5 Marks each):** (a) Laser diagnosis of caries; (b) Lasers in caries prevention; (c) Argon laser curing of composite; (d) Classify lasers according to their uses *(p1021)*.
+* **Brief Answers (2 Marks each):** (1) DIAGNOdent; (2) Quantitative laser fluorescence; (3) Optical coherence tomography; (4) Laser bleaching; (5) Dentin desensitization.
+
+
+#### 2. Applications in Pediatric Dentistry
+
+**The chapter's list** *(TPD4 p1012)*
+
+1. Caries detection by laser-induced fluorescence
+2. Caries removal
+3. Prevention of enamel and dental caries; pit and fissure sealants
+4. Bleaching of vital and nonvital teeth; etching and bonding agents
+5. Curing light activated resins; cavity preparation
+6. Pulp therapy
+
+**Laser specific uses** *(table, p1017)*
+
+| Use | Lasers |
+| :--- | :--- |
+| Soft tissue surgery | CO2, diode, argon, Ho:YAG, Er:YAG |
+| Aphthous ulcers | Nd:YAG, diode, CO2, argon |
+| Caries removal and cavity preparation | Er:YAG, Er:YSGG, Nd:YAG |
+| Composite polymerization | Argon |
+| Tooth whitening | Argon, pulsed Nd:YAG |
+| Sulcular debridement | Nd:YAG, diode |
+| Pulpotomy | Diode |
+| Welding dental prostheses | Nd:YAG |
+| Desensitization | Argon, Nd:YAG, Ho:YAG, CO2 |
+
+
+#### 3. Applicability of Laser Devices (Table)
+
+*(TPD4 p1018, read from the page image)*
+
+| Device | Used for |
+| :--- | :--- |
+| **Argon** | Caries prevention; soft tissue surgery |
+| **CO2** | Caries prevention; hemostasis during pulpotomy; soft tissue surgery |
+| **Er:YAG, Er:YSGG** | Pit-fissure and cavity preparation; soft tissue surgery; biostimulation and pain control |
+| **Nd:YAG** | Hemostasis during pulpotomy; soft tissue surgery |
+| **KTP** | Soft tissue surgery; bleaching |
+| **Laser diode DIAGNOdent** | Caries diagnosis |
+| **Laser diode** | Soft tissue surgery |
+| **Laser Doppler flowmetry** | Tooth vitality |
+| **Low level laser** | Biostimulation and pain control |
+
+
+#### 4. Diagnosis of Caries
+
+*(TPD4 p1012-1013)*
+
+| Method | How it works |
+| :--- | :--- |
+| **Laser-induced fluorescence** | **Kutsch, 1992:** argon laser light with dark-field photography. Carious tissue looks **dark, fiery, orange-red**, easily told from sound tooth |
+| **Terahertz pulse imaging** (printed "Tetrahertz") | Terahertz or millimeter waves lie just below the infrared band; generated by lasing semiconductors with ultrafast pulses of visible laser light |
+| **Quantitative laser fluorescence (QLF)** | Developed in the Netherlands and Sweden. Argon excitation at **488 nm**; blue light from a special handpiece; a computer captures the fluorescent image |
+| **Fluorescence from red light (DIAGNOdent, KaVo)** | **Hibst and Gall**, **655 nm** diode source, fluorescence read at higher wavelengths. Special probe tip on the occlusal surface; the signal is filtered from the incident light and shown on a scale of **0-99** |
+| **Optical coherence tomography (OCT)** | Two- or three-dimensional images of subsurface tissue, from differences in **scattering or polarization** between sound and carious enamel |
+
+
+#### 5. Prevention of Caries
+
+Explored since the **1960s**. Lasers raise resistance by **reducing the rate of subsurface demineralization** of enamel and dentin *(TPD4 p1013)*.
+
+| Study | Finding |
+| :--- | :--- |
+| **Argon laser** | Alters surface characteristics and makes enamel more caries resistant; also **facilitates fluoride uptake** |
+| **Westerman et al, 1991** | Lased enamel has high positive birefringence: **microspaces** that trap ions formed during acid demineralization |
+| **Stern and Sognnaes, 1972** | Super-pulsed **CO2** laser at **10-15 J/cm2**: lased enamel much more resistant than unlased control |
+| **Tagomori and Morioka, 1989** | Pulsed Nd:YAG with APF: **APF after irradiation** gave a remarkable increase in acid resistance and greater fluoride uptake than APF before |
+
+**How laser makes enamel less soluble** *(flowchart, p1013, read from the page image)*
+
+1. Carbonate is lost from the carbonated apatite mineral during specific laser irradiation.
+2. Pulsed CO2 laser irradiation interacts with the **phosphate groups** of the mineral.
+3. It is preferentially absorbed and transformed efficiently to heat.
+4. Carbonated hydroxyapatite in the surface and immediate subsurface is heated to **more than 400 C**.
+5. Carbonate is decomposed, leaving a **hydroxyapatite-like mineral that is much less soluble** than the original.
+
+
+#### 6. Removal of Caries
+
+*(TPD4 p1013)*
+
+* **Goldman, Sognnaes, Stern and Gordon** were the first to investigate lasers for caries removal: **pulsed ruby laser** at high densities. Extensive deep destruction with sharply demarcated areas of affected enamel and dentin.
+* **Melcu et al, 1984** (CO2 laser, 400 patients, after conventional cavity preparation): dentin walls were lased to sterilize the surface and stimulate dentinogenesis. **4-5 W**, printed energy density **925 kW/cm2**, gave sterilization and healing of dentin.
+* **TO Myers and WO Myers, 1985** (about 30 extracted teeth with incipient pit and fissure lesions): Nd:YAG, pulse **30 ps**, removed organic and inorganic debris without pulpal or enamel injury.
+* **Er:YAG** is the best for caries and hard tissue removal *(p1021)*.
+
+**[NOTE]** The Myers study prints a wavelength of "1600 A". That does not fit Nd:YAG, which the previous chapter gives as 1,064 nm *(p1010)*; treat it as a misprint.
+
+
+#### 7. Curing, Bleaching and Desensitization
+
+**Argon curing of camphorquinone-activated composite** *(TPD4 p1013)*
+
+| Increases | Decreases |
+| :--- | :--- |
+| Depth of cure | Acid solubility of the surrounding enamel |
+| Diametric tensile strength | Time of activation, significantly |
+| Adhesive bond strength | |
+| Degree of polymerization | |
+
+**Bleaching** *(p1015)*: a **thermal** action. Laser light becomes heat as it strikes the gel and accelerates oxidation by the **peroxide**.
+
+**Dentin desensitization** *(p1015)*: **narrowing or occlusion of dentinal tubules**, and nerve analgesia by depressing nerve transmission.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** DIAGNOdent light is blue or red? Red, 655 nm. QLF is blue, 488 nm *(TPD4 p1012)*.
+* **Catch question:** APF before or after the laser? After *(p1013)*.
+* **Catch question:** best laser to prevent caries, and best to remove it? Argon; Er:YAG *(p1021)*.
+
+
+#### 9. Must-Draw Diagram: Laser against Caries
+
+Draw the **DIAGNOdent probe on an occlusal fissure** with the 0-99 display, and beside it the **five-step flowchart** of how laser makes enamel less soluble. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### QLF versus DIAGNOdent (TPD4 p1012)
+
+| Feature | QLF | DIAGNOdent |
+| --- | --- | --- |
+| Source | Argon laser | Diode laser |
+| Wavelength | 488 nm, blue | 655 nm, red |
+| Output | Computer image | Number, 0-99 |
+| Origin | Netherlands, Sweden | Hibst and Gall; KaVo, Germany |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** DIAGNOdent probe on a fissure, and the flowchart of laser action on carbonated apatite.
+
+
+### High-Yield Viva Voce Pearls
+- Name laser methods of caries detection. (Answer: Laser-induced fluorescence, terahertz imaging, QLF, red light fluorescence, OCT [TPD4 p1012].)
+- How does caries look under argon light? (Answer: Dark, fiery, orange-red [TPD4 p1012].)
+- Wavelength of DIAGNOdent? (Answer: 655 nm [TPD4 p1012].)
+- Scale of DIAGNOdent? (Answer: 0 to 99 [TPD4 p1012].)
+- Who developed it? (Answer: Work of Hibst and Gall; made by KaVo, Germany [TPD4 p1012].)
+- Excitation in QLF? (Answer: 488 nm argon laser [TPD4 p1012].)
+- Principle of OCT? (Answer: Differences in scattering or polarization between sound and carious enamel [TPD4 p1013].)
+- Best laser for caries prevention? (Answer: Argon [TPD4 p1021].)
+- What are microspaces for? (Answer: They trap ions released during acid demineralization [TPD4 p1013].)
+- When should APF be applied? (Answer: After laser irradiation [TPD4 p1013].)
+- To what temperature is enamel heated by the CO2 laser? (Answer: More than 400 C [TPD4 p1013].)
+- Who first tried lasers for caries removal? (Answer: Goldman, Sognnaes, Stern and Gordon, with a pulsed ruby laser [TPD4 p1013].)
+- Best laser for caries removal? (Answer: Er:YAG [TPD4 p1021].)
+- Benefits of argon curing? (Answer: More depth, strength, bond and polymerization in less time [TPD4 p1013].)
+- How does laser bleaching work? (Answer: Heat accelerates peroxide oxidation [TPD4 p1015].)
+- How does a laser desensitize dentin? (Answer: It occludes tubules and depresses nerve transmission [TPD4 p1015].)
+
+
+---
+
+<a id='adv_ch79_soft_tissue'></a>
+## Lasers in Soft Tissue Surgery and Analgesia
+**Category:** Advances and Research | **Standard:** Short Note Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Uses: frenum revision, pericoronal tissue, tooth exposure, hyperplastic gingiva, ulcers, biopsy (TPD4 Reference, p1013).
+- All wavelengths can be used for frenectomy (TPD4 p1014).
+- Bleeding or clotting disorder: diode, CO2 or Nd:YAG (TPD4 p1014).
+- Lingual frenectomy: 810 nm diode, continuous wave, 1.5 W, local anesthesia (TPD4 p1014).
+- Canine exposure: 810 nm diode, 0.5 W, no local anesthesia (TPD4 p1015).
+- Aphthous ulcer and herpes labialis: low power, defocused (TPD4 p1015).
+- Analgesia: sodium pump and C and A fibers; pulsed Nd:YAG most studied (TPD4 p1015).
+
+> [!TIP]
+> **Clinical Pearl:** Do not expose an unerupted tooth by holding an erbium laser directly on it: direct contact could ablate tooth structure (TPD4 p1015).
+
+> [!NOTE]
+> **Layman's Intuition — Cutting and Ironing Together:**
+> A laser is like scissors that seal the cloth edge as they cut: nothing frays, so nothing needs stitching.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** What are the uses of lasers in soft tissue treatments? *(TPD4 questionnaire, p1021)*
+* **Short Notes (5 Marks each):** (a) Laser frenectomy; (b) Laser exposure of unerupted teeth; (c) Laser-induced analgesia.
+* **Brief Answers (2 Marks each):** (1) Laser for a child with a bleeding disorder; (2) Laser in herpes labialis; (3) Power used for canine exposure; (4) Mode for aphthous ulcers.
+
+
+#### 2. Indications
+
+Lasers have been surgical tools in medicine for nearly two decades. In dentistry they are used mainly for **soft tissue incision** and **controlled destruction of oral pathogens**. The source named is the Pfizer model O-C surgical laser *(TPD4 p1013)*.
+
+**Soft tissue procedures** *(table, p1013)*
+
+* Frenum revisions
+* Pericoronal problems in erupting teeth
+* Aphthous ulcers and herpes labialis
+* Exposure of teeth for orthodontic care
+* Removal of hyperplastic tissue caused by drugs or poor oral care in orthodontic patients
+* Exposure of unerupted teeth
+* Removal of lesions and biopsies
+* Pulp capping
+* Pulpotomies
+
+
+#### 3. Procedure by Procedure
+
+*(TPD4 p1014-1015)*
+
+| Procedure | Details |
+| :--- | :--- |
+| **Frenum revision** | Infant: inability to nurse. Child: speech pathology. Preadolescent and adolescent: orthodontic problems. All wavelengths work for maxillary and mandibular frenectomy. **Bleeding and clotting disorders** (printed "clothing"): diode, CO2 or Nd:YAG |
+| **Pericoronal problems** | Erupting first permanent molars cause discomfort, swelling or infection (printed "injection") of overlying tissue. Laser ablates it and exposes the crown |
+| **Hyperplastic gingiva** | From medication, or poor oral care with orthodontic appliances. Laser reshapes or removes the excess |
+| **Tooth exposure** | Soft tissue over an unerupted permanent tooth; **usually no local anesthetic**. Direct contact of an erbium laser could ablate tooth |
+| **Herpes labialis, aphthous ulcer** | **Immediate relief** of aphthous symptoms; often stops or reduces herpes lesions. **Low power, defocused** |
+| **Lesion removal, biopsy** | Fibrotic lesions, gingival growths, mucoceles: quick and safe, minimal bleeding, little or no postoperative discomfort |
+
+
+#### 4. Settings in the Illustrated Cases
+
+| Case | Laser and power | Anesthesia | Page |
+| :--- | :--- | :--- | :--- |
+| Lingual frenectomy for tongue tie | 810 nm diode, continuous wave, **1.5 W** | Local anesthesia | p1014 |
+| Exposure of canines for banding, 13 years | 810 nm diode, continuous wave, **0.5 W** | None | p1015 |
+| Excisional biopsy of a lobulated, pedunculated soft lesion near 11 and 12 | **1 W**, continuous wave | None | p1015 |
+
+A 12-year-old with hyperfunctional upper and lower labial frenum is also shown *(p1014)*. The figures of the third case are captioned as excision of a **mucocele** *(p1016)*.
+
+
+#### 5. Laser-Induced Analgesia
+
+The rationale is not well understood. Certain wavelengths are thought to *(TPD4 p1015)*:
+
+1. interfere with the **sodium-pump** mechanism,
+2. change cell membrane permeability,
+3. temporarily alter the endings of sensory neurons,
+4. **block the depolarization of C and A fibers**.
+
+The **pulsed Nd:YAG** laser has commanded the most attention.
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which laser for frenectomy? Any wavelength; choose diode, CO2 or Nd:YAG when bleeding is the worry *(TPD4 p1014)*.
+* **Catch question:** focused or defocused on an ulcer? Defocused, at low power *(p1015)*.
+
+
+#### 7. Must-Draw Diagram: Soft Tissue Map
+
+Draw a **child's anterior mouth** and mark the six soft tissue uses with the laser and power for each. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Laser versus Scalpel Frenectomy (TPD4 p1017-1018)
+
+| Feature | Laser | Scalpel |
+| --- | --- | --- |
+| Bleeding | Vessels sealed | Needs hemostasis (extra) |
+| Sutures | Not needed | Usually needed (extra) |
+| Local anesthetic | Reduced | Full dose (extra) |
+| Scar | Little | More |
+| Tactile sense | Lost | Present (extra) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Child's mouth with frenum, erupting molar, unerupted canine, ulcer, hyperplastic gingiva and mucocele marked.
+
+
+### High-Yield Viva Voce Pearls
+- List soft tissue uses of lasers. (Answer: Frenum revision, pericoronal tissue, exposure of teeth, hyperplastic tissue, ulcers, biopsy [TPD4 p1013].)
+- Why revise a frenum in a newborn? (Answer: Inability to nurse [TPD4 p1014].)
+- Why revise it in a child? (Answer: Speech pathology [TPD4 p1014].)
+- Laser for a child with a bleeding disorder? (Answer: Diode, CO2 or Nd:YAG [TPD4 p1014].)
+- Settings for a tongue tie case? (Answer: 810 nm diode, continuous wave, 1.5 W, local anesthesia [TPD4 p1014].)
+- Settings for canine exposure? (Answer: 810 nm diode, 0.5 W, no local anesthesia [TPD4 p1015].)
+- Risk of an erbium laser in tooth exposure? (Answer: Direct contact could ablate tooth structure [TPD4 p1015].)
+- How are aphthous ulcers lased? (Answer: Low power, defocused mode [TPD4 p1015].)
+- Effect on herpes labialis? (Answer: Often stops or reduces the lesion [TPD4 p1015].)
+- Two causes of hyperplastic gingiva treated by laser? (Answer: Medication and poor oral care with orthodontic appliances [TPD4 p1015].)
+- How might laser analgesia work? (Answer: Interferes with the sodium pump and blocks depolarization of C and A fibers [TPD4 p1015].)
+- Laser most studied for analgesia? (Answer: Pulsed Nd:YAG [TPD4 p1015].)
+- Power for the excisional biopsy case? (Answer: 1 W, continuous wave, without local anesthesia [TPD4 p1015].)
+
+
+---
+
+<a id='adv_ch79_pulp'></a>
+## Lasers in Pulp Therapy and Endodontics
+**Category:** Advances and Research | **Standard:** Long Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Laser Doppler flowmetry reads red blood cell flux: a test of vitality (TPD4 Reference, p1015).
+- Indirect capping: pulsed Nd:YAG, 2 W, 20 pps, under 1 s, black ink and air spray (TPD4 p1016).
+- Direct capping: CO2, 1 or 2 W, after 8% NaOCl and 3% H2O2 for over 5 min; 89% success (TPD4 p1016).
+- Moritz: super-pulsed CO2, 93% vital after 2 years (TPD4 p1016).
+- Pulpotomy: CO2 1-4 W, intermittent; best kept for hemostasis after amputation (TPD4 p1016-1017).
+- Pulpectomy: Er:YAG, 8 Hz, 2 W, apical to coronal, water spray (TPD4 p1017).
+- Sinus tract: pulsed Nd:YAG, 3-4 passes in one visit (TPD4 p1017).
+
+> [!TIP]
+> **Clinical Pearl:** After amputation with a bur or excavator, use the CO2 laser only to stop bleeding. Using it for the whole pulpotomy takes long and may damage the pulp (TPD4 p1017).
+
+> [!NOTE]
+> **Layman's Intuition — Hot Iron on a Leak:**
+> In pulpotomy the bur does the cutting and the laser only seals the leaking vessels, quickly and lightly.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Uses of lasers in endodontics *(TPD4 questionnaire, p1021)*.
+* **Short Notes (5 Marks each):** (a) Laser pulpotomy; (b) Laser in direct and indirect pulp capping; (c) Laser root canal preparation and disinfection.
+* **Brief Answers (2 Marks each):** (1) Laser Doppler flowmetry; (2) Why black ink with Nd:YAG; (3) Er:YAG settings for canals; (4) 38% silver ammonium solution; (5) Laser in a sinus tract.
+
+
+#### 2. Diagnosis of Pulp Vitality
+
+**Laser Doppler flowmetry** tells vital from nonvital pulp by **changes in red blood cell flux** in the pulp tissue *(TPD4 p1015)*. Conventional tests are in the pulp testing chapter of this portal.
+
+
+#### 3. Indirect Pulp Capping
+
+*(TPD4 p1016)*
+
+* **Why:** lasers help **close dentinal tubules** and have a **sedative effect on pulpitis**.
+* **Indications:** deep cavities, hypersensitive cavities, cavities that need sedative treatment.
+* **Technique (pulsed Nd:YAG):** apply **black ink** to the tooth surface and use **air spray cooling** to prevent pulp damage. **2 W, 20 pps, less than 1 second** on the area.
+
+
+#### 4. Direct Pulp Capping
+
+**Why:** control of hemorrhage and sterilization *(TPD4 p1016)*.
+
+**Steps (CO2 laser)**
+
+1. Irrigate alternately with **8% sodium hypochlorite and 3% hydrogen peroxide for more than 5 min**.
+2. Lase the exposed pulp at **1 or 2 W** to stop bleeding and sterilize around the exposure.
+3. Dress with **calcium hydroxide paste**.
+4. Seal the cavity tightly with cement such as **carboxylate**.
+
+| Evidence | Result |
+| :--- | :--- |
+| Reported success | **89%** |
+| **Moritz et al, 1996 and 1998**, continuous and pulsed CO2 added to calcium hydroxide | **93%** vital after **2 years** with the super-pulsed laser; pulsed CO2 a valuable aid |
+
+
+#### 5. Pulpotomy
+
+*(TPD4 p1016-1017)*
+
+1. CO2 laser at **1-4 W**, as **intermittently** as possible to avoid excessive exposure.
+2. Ablating down to the apical portion needs several exposures.
+3. A **carbonization layer** forms on the pulp; remove it by irrigating alternately with **3% hydrogen peroxide and 5.25% sodium hypochlorite**.
+4. **Recommended:** amputate with an excavator or bur and use the CO2 laser **only for pulpal hemostasis**. Laser alone takes significant time and may damage the pulp.
+
+| Study | Result |
+| :--- | :--- |
+| **Ebihara, 1989** (printed "Ehihara"), Nd:YAG on amputated pulps | Better healing in the 1st week; dentinal bridge facilitated in the **4th and 12th** weeks |
+| **Jeng-fen Liu et al, 1999** (printed "Jeng-Icn"), primary teeth | All clinically successful; **one** tooth had internal resorption at **6 months** |
+
+**[NOTE]** Pages 1016-1017 print "5.25% sodium **chloride**" as the irrigant. The chemistry and the direct capping steps on p1016 point to sodium **hypochlorite**. The two author spellings are corrected from general knowledge (extra).
+
+
+#### 6. Pulpectomy and Canal Disinfection
+
+**Pulpectomy** *(TPD4 p1017)*
+
+* Fine optical fibers let a laser remove pulp and prepare **straight and slightly curved** canals.
+* **Er:YAG, 8 Hz, 2 W** (KaVo).
+* Slide the tip gently **from the apical to the coronal portion**, pressed to the canal wall, under **water spray**.
+* If the fiber cannot enter, prepare the canal first with reamers and files.
+
+**Irrigation, sterilization or disinfection of infected canals** *(p1017)*
+
+* **Indications:** straight, slightly curved and wide canals.
+* **Lasers:** pulsed Nd:YAG and Er:YAG.
+* **With:** 5.25% sodium hypochlorite (printed "chloride") or **14% EDTA**.
+
+
+#### 7. Other Endodontic Uses
+
+*(TPD4 p1017)*
+
+| Problem | Laser method |
+| :--- | :--- |
+| **Fracture of pulpless teeth** | Pulsed Nd:YAG or CO2 with **38% silver ammonium solution**: more resistant to fracture |
+| **Microleakage of retrograde filling** (a cause of failed apicectomy) | Same lasers and solution close exposed tubules at the cut root end, seen on SEM |
+| **Persistent sinus tract** | Most close with standard endodontics. For the few that do not: pulsed Nd:YAG; fiber into the tract, drawn slowly **from the root apex to the exit**, **three or four times in one visit** |
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which laser for pulp capping, which for pulpectomy? CO2; Er:YAG *(TPD4 p1021)*.
+* **Catch question:** why black ink? Nd:YAG is absorbed by pigment *(p1007, p1016; link extra)*.
+* **Catch question:** direction of the canal tip? Apical to coronal *(p1017)*.
+
+
+#### 9. Must-Draw Diagram: Laser Settings on a Molar
+
+Draw a **primary molar in section** with four callouts: indirect capping, direct capping, pulpotomy, pulpectomy, each with its laser and power. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Laser Settings in Pulp Therapy (TPD4 p1016-1017)
+
+| Step | Laser | Setting | With |
+| --- | --- | --- | --- |
+| Indirect capping | Pulsed Nd:YAG | 2 W, 20 pps, under 1 s | Black ink, air spray |
+| Direct capping | CO2 | 1 or 2 W | 8% NaOCl, 3% H2O2, calcium hydroxide |
+| Pulpotomy | CO2 | 1-4 W, intermittent | 3% H2O2, 5.25% NaOCl |
+| Pulpectomy | Er:YAG | 2 W, 8 Hz | Water spray |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Primary molar section with laser and power for indirect capping, direct capping, pulpotomy and pulpectomy.
+
+
+### High-Yield Viva Voce Pearls
+- Principle of laser Doppler flowmetry? (Answer: Changes in red blood cell flux in the pulp [TPD4 p1015].)
+- Why use a laser in indirect capping? (Answer: It closes tubules and sedates pulpitis [TPD4 p1016].)
+- Nd:YAG setting for indirect capping? (Answer: 2 W, 20 pps, less than 1 second [TPD4 p1016].)
+- How is the pulp protected? (Answer: Black ink on the surface and air spray cooling [TPD4 p1016].)
+- CO2 power for direct capping? (Answer: 1 or 2 W [TPD4 p1016].)
+- Irrigants before direct capping? (Answer: 8% sodium hypochlorite and 3% hydrogen peroxide, over 5 min [TPD4 p1016].)
+- Success of laser direct capping? (Answer: 89%; Moritz 93% vital at 2 years [TPD4 p1016].)
+- CO2 power for pulpotomy? (Answer: 1-4 W, intermittently [TPD4 p1016].)
+- Recommended role of CO2 in pulpotomy? (Answer: Only hemostasis after mechanical amputation [TPD4 p1017].)
+- Er:YAG setting for canals? (Answer: 8 Hz and 2 W [TPD4 p1017].)
+- Direction of the tip? (Answer: Apical to coronal under water spray [TPD4 p1017].)
+- Lasers for canal disinfection? (Answer: Pulsed Nd:YAG and Er:YAG [TPD4 p1017].)
+- What makes a pulpless tooth more fracture resistant? (Answer: Nd:YAG or CO2 with 38% silver ammonium solution [TPD4 p1017].)
+- How is a sinus tract lased? (Answer: Fiber drawn from apex to exit, 3-4 times in one visit [TPD4 p1017].)
+
+
+---
+
+<a id='adv_ch79_hazards'></a>
+## Advantages, Limitations and Hazards of Lasers
+**Category:** Advances and Research | **Standard:** Long Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Laser seals blood vessels, lymphatics and nerve endings: less bleeding, edema and pain (TPD4 Reference, p1017).
+- CO2 gives the best control of bleeding; erbium heals fastest (TPD4 p1018).
+- Defocused CO2 at the lesion base shrinks the wound 30-40% (TPD4 p1018).
+- Five hazards: ocular, tissue, respiratory, fire and explosion, electrical (TPD4 p1019).
+- Classes I, IIa, II, IIIb, IV: class IV is above 0.5 W (TPD4 p1019).
+- CO2 injures the cornea; visible lasers and Nd:YAG the retina (TPD4 p1008, p1019).
+- Glasses: clear for CO2, green for Nd:YAG, orange for argon (TPD4 p1020).
+- Masks must filter 0.3 microns; drapes wet and fire retardant (TPD4 p1020).
+
+> [!TIP]
+> **Clinical Pearl:** Eye protection is wavelength specific. The argon goggles do not protect against Nd:YAG (TPD4 p1020; example extra).
+
+> [!NOTE]
+> **Layman's Intuition — Welding Workshop:**
+> Laser rules are welding rules: the right mask, no fuel nearby, fumes sucked away, and wires earthed.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** (a) Describe the hazards of dental laser; (b) Enumerate the advantages and disadvantages of laser *(TPD4 questionnaire, p1021)*.
+* **Short Notes (5 Marks each):** (a) Classify lasers according to OSHA standards *(p1021)*; (b) Laser safety; (c) Limitations of lasers.
+* **Brief Answers (2 Marks each):** (1) Class IV laser; (2) Laser plume; (3) Eye protection for Nd:YAG; (4) Protecting the endotracheal tube; (5) Surgical embolism.
+
+
+#### 2. Conventional Advantages
+
+*(TPD4 p1017-1018)*
+
+* Minimal damage to surrounding tissues
+* **Hemostasis:** blood vessels sealed
+* **Precision:** tissue planes well seen with an operating microscope
+* Less inflammation and edema: **lymphatic vessels sealed**
+* Little scarring
+* Less pain: **nerve endings sealed and closed**
+* No dressing or suturing
+* Shorter operating time
+* Wound sterilized; excellent healing
+* Enamel exposed to laser has less caries activity
+
+
+#### 3. Advantages over Conventional Surgery
+
+*(TPD4 p1018)*
+
+| Property | Detail |
+| :--- | :--- |
+| **Analgesia** | Less local anesthetic (printed "analgesia") needed; less pain in some cases |
+| **Hemostatic** | Useful in vascular lesions and the sublingual region. **CO2 is best**; erbium has less effect than CO2 and Nd:YAG |
+| **Sutures** | Not needed; heals by secondary intention |
+| **Cicatrizant** | Faster healing, less scar; good for ulcers and mucositis. **Fastest with erbium** (low thermal effect). Defocused CO2 at the base contracts the site at once: **30-40% smaller wound** |
+| **Antibacterial** | Better recovery, less antibiotic **(Turkun et al, 2006)**; very useful in developing countries **(Kato et al, 2007)** |
+| **Anti-inflammatory** | CO2 and Er,Cr:YSGG: less edema and pain, fewer drugs. Low level lasers: muscle contractures and trauma |
+| **Operating time** | Reduced |
+| **Vibration** | None, and no pressure or contact on the tooth, so the child cooperates |
+| **Postoperative care** | More comfort; very useful in young patients **(Fornaini et al, 2007)** |
+
+The page prints "CO" for CO2 in several of these lines.
+
+
+#### 4. Disadvantages and Limitations
+
+**General disadvantages** *(TPD4 p1019)*
+
+* Direct or reflected beam can injure patient or operator: **retinal burn**
+* "General anesthesia is usually required for patient undergoing laser treatment in the mouth." The cases on p1014-1015 were done under local or no anesthesia, so both statements are kept
+* Combustion hazards
+* Loss of tactile feedback
+* Removing soft tissue over bone can damage the bone
+* Available only in hospitals; specially trained person; high cost
+
+**Limitations** *(p1019)*
+
+| Limitation | Meaning |
+| :--- | :--- |
+| Requires training | Principles, clinical experience and proper laser training |
+| No single wavelength treats all dental disease | Each wavelength has its own treatment objective |
+| High cost | Equipment |
+| **End-cutting** instrument | Most dental instruments are side and end-cutting; technique must change |
+| Access | Can be a problem with existing delivery systems |
+| Overheating and **surgical embolism** | From excessive pressure of air and water spray |
+
+**The ideal laser**, able to do hard tissue procedures consistently without pulpal damage, does not yet exist. Variables: dentin thickness, wavelength, absorption peak, pulse power, pulse width, repetition rate, spot size, exposure duration *(p1021)*.
+
+
+#### 5. Classification of Laser Hazards
+
+**ANSI and OSHA classes** *(TPD4 p1019)*
+
+| Class | Description |
+| :--- | :--- |
+| **I** | Low-powered lasers, safe to view |
+| **IIa** | Low-powered visible lasers, hazardous only when viewed directly for longer than **1,000 s** |
+| **II** | Low-powered visible lasers, hazardous when viewed for longer than **0.25 s** |
+| **IIIb** | Medium-powered lasers (**0.5 W max**), can be hazardous if viewed directly |
+| **IV** | High-powered lasers (**> 0.5 W**) that produce ocular, skin and fire hazards |
+
+**By type** *(p1019)*: ocular hazard, tissue damage, respiratory hazard, fire and explosion, electrical shock.
+
+**The hazard figure** *(Fig. 79.5, p1019, read from the page image)*
+
+| Hazard | Source and effect |
+| :--- | :--- |
+| Laser radiation | Eye: corneal and/or retinal burns, lens damage, cataracts. Skin: burns, accelerated aging, cancer |
+| Electrical | High current: power supplies (large capacitors) |
+| Chemical | Particulate and gaseous materials (vaporized targets, reaction products) |
+| Secondary | Explosion: high gas pressure arc lamps. Fire: combustible material near the beam |
+
+
+#### 6. Ocular and Tissue Hazard
+
+**Eye** *(TPD4 p1019-1020)*
+
+* From direct emission or reflection off a mirror-like surface; dental instruments can reflect enough to harm.
+* Even low intensity reflections can damage the **retina**, because the lens and cornea focus them.
+* **CO2** is absorbed in the **cornea**: denaturation and coagulation of epithelial proteins, corneal calcification, permanent blindness.
+* **Maximum permissible exposure** for visible lasers: less than **0.003 W/cm for 0.25 s** (unit as printed; an area unit, W/cm2, is expected, extra).
+
+| Laser | Protection |
+| :--- | :--- |
+| CO2 | Clear safety glasses (printed "clean") |
+| Nd:YAG | **Green** safety glasses for doctor and staff |
+| Argon | **Orange** safety glasses |
+| Patient | Eyes covered with **moist swabs taped in place** |
+
+**Tissue** *(p1020)*: heat above the normal 37 C denatures cellular enzymes and structural proteins and interrupts basic metabolism.
+
+
+#### 7. Environmental, Combustion, Electrical and Equipment Hazards
+
+*(TPD4 p1020-1021)*
+
+| Hazard | How it arises | Prevention |
+| :--- | :--- | :--- |
+| **Environmental** | Smoke or **plume** from thermal action; escape of toxic chemicals and gases from the laser. Harm after long or short exposure | Suction to collect the whole carbon plume; ventilation, evacuation; masks that remove particles of **0.3 microns** |
+| **Combustion** | Flammable solids, liquids, gases; endotracheal tube in the field; drapes | **Aluminum tape** over the tube; no **cyclopropane or ether** with the argon laser; drapes fire retardant and **wet** |
+| **Electrical** | Very high currents and voltages: shock, fire, explosion. Pain, burns, ventricular fibrillation, death | Insulated circuits, shielding, grounding, housing |
+| **Equipment** | Rigid arm striking room lights; unintended activation | **Shutters closed** until ready (aiming beam shutter open during use); lights out of the way; **pedals on different sides** of the table |
+
+**Flammable materials** *(p1020)*
+
+* **Solids:** clothing, paper products, plastics, waxes, resins
+* **Liquids:** ethanol, acetone, methylmethacrylate, solvents
+* **Gases:** O2, N2O, general anesthetics, aromatic vapors
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which eye tissue does CO2 injure? The cornea, not the retina *(TPD4 p1019)*.
+* **Catch question:** which laser stops bleeding best and which heals fastest? CO2; erbium *(p1018)*.
+* **Catch question:** most dental surgical lasers fall in which class? Class IV if above 0.5 W *(p1019; inference extra)*.
+
+
+#### 9. Must-Draw Diagram: Laser Safety Room
+
+Draw a **table of hazards with the control for each** and an eye showing where CO2 and Nd:YAG are absorbed. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Class II versus Class IV Laser (TPD4 p1019)
+
+| Feature | Class II | Class IV |
+| --- | --- | --- |
+| Power | Low, visible | Above 0.5 W |
+| Hazard | Viewing longer than 0.25 s | Eye, skin and fire |
+| Example | Aiming beam (extra) | Surgical laser (extra) |
+
+
+##### Eye Damage: CO2 versus Nd:YAG (TPD4 p1008, p1019-1020)
+
+| Feature | CO2 | Nd:YAG |
+| --- | --- | --- |
+| Absorbed in | Cornea | Retina |
+| Damage | Calcification, blindness | Retinal burn |
+| Glasses | Clear | Green |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Eye with corneal and retinal absorption, and a panel of five hazards with their controls.
+
+
+### High-Yield Viva Voce Pearls
+- Why is there less bleeding with a laser? (Answer: It seals blood vessels [TPD4 p1017].)
+- Why less edema and pain? (Answer: Lymphatics and nerve endings are sealed [TPD4 p1017].)
+- Laser with the best hemostasis? (Answer: CO2 [TPD4 p1018].)
+- Laser with the fastest healing? (Answer: Erbium, because of its low thermal effect [TPD4 p1018].)
+- Effect of defocused CO2 on the wound? (Answer: 30-40% reduction in size [TPD4 p1018].)
+- Why do children accept lasers? (Answer: No vibration, pressure or contact [TPD4 p1018].)
+- Name four limitations. (Answer: Training, cost, end-cutting only, no single wavelength for all uses [TPD4 p1019].)
+- Five laser hazards? (Answer: Ocular, tissue, respiratory, fire and explosion, electrical [TPD4 p1019].)
+- What is a class IV laser? (Answer: Above 0.5 W; eye, skin and fire hazard [TPD4 p1019].)
+- Class IIa? (Answer: Hazardous only if viewed directly for over 1,000 seconds [TPD4 p1019].)
+- What does CO2 do to the eye? (Answer: Coagulates corneal proteins, causing calcification and blindness [TPD4 p1019].)
+- Glasses for Nd:YAG and argon? (Answer: Green; orange [TPD4 p1020].)
+- How are the patient's eyes protected? (Answer: Moist swabs taped in place [TPD4 p1020].)
+- How is the endotracheal tube protected? (Answer: Covered with aluminum tape [TPD4 p1020].)
+- Filter size of the mask? (Answer: 0.3 microns [TPD4 p1020].)
+- Agents contraindicated with the argon laser? (Answer: Cyclopropane and ether [TPD4 p1020].)
+
+
+---
+
 <a id='chap_rapid_revision_cheat_sheet'></a>
 ## Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma
 **Category:** Rapid Revision & Cheat Sheet | **Standard:** Rapid Revision Master Cheat Sheet | **Reading Time:** 6 min read
@@ -73495,6 +74173,8 @@ Draw a **horizontal scale from 400 nm to 10,600 nm** with each laser marked, the
 - Gene therapy: retrovirus needs dividing cells, adenovirus does not; candidates ADA, HPRT, PNP (TOP p655-657).
 - Laser: Einstein 1916, Schawlow and Townes 1958, Maiman 1960 (ruby); monochromatic, coherent; population inversion; medium, pump, chamber (TPD4 p1003-1006).
 - Laser wavelengths: argon 488/514, KTP 532, diode 800-980, Nd:YAG 1,064, Ho:YAG 2,120, Er:YAG 2,940, CO2 10,600 nm (TPD4 p1009-1011).
+- Laser uses: DIAGNOdent 655 nm (0-99), argon prevents caries and cures resin, Er:YAG removes caries, CO2 caps pulp 1-2 W, Er:YAG canals 8 Hz 2 W (TPD4 p1012-1021).
+- Laser safety: class IV above 0.5 W; CO2 cornea, Nd:YAG retina; green glasses Nd:YAG, orange argon; mask 0.3 microns; aluminum tape on the tube (TPD4 p1019-1020).
 
 > [!TIP]
 > **Clinical Pearl:** Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.
@@ -74981,6 +75661,22 @@ Draw a **horizontal scale from 400 nm to 10,600 nm** with each laser marked, the
 | **Diode** | Gingiva, curettage; portable, cheapest | TPD4 p1011 |
 
 
+#### 82. Master Matrix: Laser Applications and Hazards (Chapter 79)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Caries detection** | Argon fluorescence, terahertz, QLF 488 nm, DIAGNOdent 655 nm, OCT | TPD4 p1012-1013 |
+| **Prevention** | Argon; CO2 10-15 J/cm2; APF after laser | TPD4 p1013 |
+| **Removal** | Er:YAG best; first tried with ruby | TPD4 p1013, p1021 |
+| **Frenectomy** | 810 nm diode, 1.5 W, continuous wave | TPD4 p1014 |
+| **Ulcers** | Low power, defocused | TPD4 p1015 |
+| **Indirect capping** | Nd:YAG 2 W, 20 pps, under 1 s, black ink, air spray | TPD4 p1016 |
+| **Direct capping** | CO2 1-2 W; 89%; Moritz 93% at 2 years | TPD4 p1016 |
+| **Pulpectomy** | Er:YAG 8 Hz, 2 W, apical to coronal | TPD4 p1017 |
+| **Classes** | I, IIa 1,000 s, II 0.25 s, IIIb up to 0.5 W, IV above 0.5 W | TPD4 p1019 |
+| **Protection** | Clear CO2, green Nd:YAG, orange argon; mask 0.3 microns | TPD4 p1020 |
+
+
 ### High-Yield Viva Voce Pearls
 - Who gave the objectives of IPC? (Answer: Eidelman, 1965 [TPD p639].)
 - Who described histological changes after pulp capping? (Answer: Glass and Zander, 1949 [TPD p642].)
@@ -75090,6 +75786,8 @@ Draw a **horizontal scale from 400 nm to 10,600 nm** with each laser marked, the
 - Which vector needs a dividing cell? (Answer: Retrovirus [TOP p655].)
 - Four laser tissue interactions? (Answer: Absorption, transmission, scattering, reflection [TPD4 p1007].)
 - First laser made only for dentistry? (Answer: Nd:YAG, 1,064 nm [TPD4 p1010].)
+- DIAGNOdent wavelength and scale? (Answer: 655 nm, 0-99 [TPD4 p1012].)
+- Five laser hazards? (Answer: Ocular, tissue, respiratory, fire and explosion, electrical [TPD4 p1019].)
 
 
 ---

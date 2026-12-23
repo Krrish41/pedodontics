@@ -2,6 +2,158 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "adv_ch79_caries": {
+        "title": "Laser Methods of Caries Detection (TPD4 p1012)",
+        "types": [
+            {
+                "name": "Laser-induced fluorescence",
+                "badge": "Argon",
+                "hemodynamics": "Kutsch, 1992",
+                "summary": "Caries glows orange-red."
+            },
+            {
+                "name": "Terahertz imaging",
+                "badge": "Below infrared",
+                "hemodynamics": "Millimeter waves",
+                "summary": "Lasing semiconductors."
+            },
+            {
+                "name": "QLF",
+                "badge": "488 nm",
+                "hemodynamics": "Blue light",
+                "summary": "Computer image."
+            },
+            {
+                "name": "DIAGNOdent",
+                "badge": "655 nm",
+                "hemodynamics": "Red diode light",
+                "summary": "Number 0-99; best instrument."
+            },
+            {
+                "name": "OCT",
+                "badge": "2D or 3D",
+                "hemodynamics": "Scattering, polarization",
+                "summary": "Subsurface images."
+            }
+        ]
+    },
+    "adv_ch79_soft_tissue": {
+        "title": "Soft Tissue Uses (TPD4 p1014-1015)",
+        "types": [
+            {
+                "name": "Frenum revision",
+                "badge": "All wavelengths",
+                "hemodynamics": "1.5 W diode for tongue tie",
+                "summary": "Nursing, speech, orthodontic reasons."
+            },
+            {
+                "name": "Pericoronal tissue",
+                "badge": "Erupting molar",
+                "hemodynamics": "Ablate",
+                "summary": "Exposes the crown."
+            },
+            {
+                "name": "Tooth exposure",
+                "badge": "0.5 W diode",
+                "hemodynamics": "No local anesthetic",
+                "summary": "Keep erbium off the tooth."
+            },
+            {
+                "name": "Hyperplastic gingiva",
+                "badge": "Drug or plaque",
+                "hemodynamics": "Reshape",
+                "summary": "Orthodontic patients."
+            },
+            {
+                "name": "Aphthous, herpes",
+                "badge": "Low power",
+                "hemodynamics": "Defocused",
+                "summary": "Immediate relief."
+            },
+            {
+                "name": "Biopsy, mucocele",
+                "badge": "1 W",
+                "hemodynamics": "Continuous wave",
+                "summary": "Minimal bleeding."
+            }
+        ]
+    },
+    "adv_ch79_pulp": {
+        "title": "Lasers in Pulp Therapy (TPD4 p1015-1017)",
+        "types": [
+            {
+                "name": "Vitality",
+                "badge": "Doppler",
+                "hemodynamics": "Red cell flux",
+                "summary": "Vital or nonvital."
+            },
+            {
+                "name": "Indirect capping",
+                "badge": "Nd:YAG",
+                "hemodynamics": "2 W, 20 pps, under 1 s",
+                "summary": "Black ink, air spray."
+            },
+            {
+                "name": "Direct capping",
+                "badge": "CO2",
+                "hemodynamics": "1 or 2 W",
+                "summary": "89% success."
+            },
+            {
+                "name": "Pulpotomy",
+                "badge": "CO2",
+                "hemodynamics": "1-4 W",
+                "summary": "Hemostasis after amputation."
+            },
+            {
+                "name": "Pulpectomy",
+                "badge": "Er:YAG",
+                "hemodynamics": "8 Hz, 2 W",
+                "summary": "Apical to coronal."
+            },
+            {
+                "name": "Sinus tract",
+                "badge": "Nd:YAG",
+                "hemodynamics": "3-4 passes",
+                "summary": "Apex to exit."
+            }
+        ]
+    },
+    "adv_ch79_hazards": {
+        "title": "ANSI and OSHA Laser Classes (TPD4 p1019)",
+        "types": [
+            {
+                "name": "Class I",
+                "badge": "Safe",
+                "hemodynamics": "Low power",
+                "summary": "Safe to view."
+            },
+            {
+                "name": "Class IIa",
+                "badge": "1,000 s",
+                "hemodynamics": "Low power, visible",
+                "summary": "Hazard on long direct viewing."
+            },
+            {
+                "name": "Class II",
+                "badge": "0.25 s",
+                "hemodynamics": "Low power, visible",
+                "summary": "Hazard beyond a quarter second."
+            },
+            {
+                "name": "Class IIIb",
+                "badge": "Up to 0.5 W",
+                "hemodynamics": "Medium power",
+                "summary": "Hazard if viewed directly."
+            },
+            {
+                "name": "Class IV",
+                "badge": "Above 0.5 W",
+                "hemodynamics": "High power",
+                "summary": "Eye, skin and fire."
+            }
+        ]
+    },
     "adv_ch78_principle_components": {
         "title": "Parts, Modes and Delivery (TPD4 p1006)",
         "types": [
@@ -3689,6 +3841,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch79_diagnodent",
+        "title": "Pen Probe with a Number",
+        "clue": "A probe tip shines red light into a fissure and the unit shows a number between 0 and 99.",
+        "diagnosis": "DIAGNOdent",
+        "viva_pearl": "655 nm diode laser (TPD4 p1012)."
+    },
+    {
+        "id": "spot_ch79_green",
+        "title": "Green Glasses",
+        "clue": "The operator and staff wear green safety glasses before switching on the unit.",
+        "diagnosis": "Eye protection for an Nd:YAG laser",
+        "viva_pearl": "Argon needs orange glasses (TPD4 p1020)."
+    },
+    {
+        "id": "spot_ch79_tape",
+        "title": "Foil on the Tube",
+        "clue": "An endotracheal tube is wrapped in aluminum tape before oral laser surgery.",
+        "diagnosis": "Protection against combustion",
+        "viva_pearl": "The tape reflects the beam away from the tube (TPD4 p1020)."
+    },
+    {
         "id": "spot_ch78_waveguide",
         "title": "Hollow Arm Laser",
         "clue": "A laser beam leaves a tube with a mirror finish inside and cuts a fibrous growth without touching it.",
@@ -5448,6 +5621,58 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch79_qlf_diag",
+        "title": "QLF versus DIAGNOdent",
+        "table": [
+            [
+                "Feature",
+                "A: QLF",
+                "B: DIAGNOdent"
+            ],
+            [
+                "Light",
+                "488 nm blue",
+                "655 nm red"
+            ],
+            [
+                "Output",
+                "Image",
+                "Number 0-99"
+            ],
+            [
+                "Source",
+                "TPD4 p1012",
+                "TPD4 p1012"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ch79_eye",
+        "title": "Eye Injury: CO2 versus Nd:YAG",
+        "table": [
+            [
+                "Feature",
+                "A: CO2",
+                "B: Nd:YAG"
+            ],
+            [
+                "Site",
+                "Cornea",
+                "Retina"
+            ],
+            [
+                "Glasses",
+                "Clear",
+                "Green"
+            ],
+            [
+                "Source",
+                "TPD4 p1019-1020",
+                "TPD4 p1008, p1020"
+            ]
+        ]
+    },
     {
         "id": "comp_ch78_delivery",
         "title": "Hollow Waveguide versus Fiberoptic Cable",
