@@ -3914,8 +3914,209 @@ def _svg_ch56_technique():
     return "".join(p)
 
 
+_SIDE_INC = "M-8 0 Q-9 -32 0 -56 Q9 -32 9 0 Q11 16 2 34 Q-7 18 -8 0 Z"
+
+
+def _side_inc(x, y, rot=0, lower=False, s=1.0):
+    """Original side view of an incisor, facial side on the left; lower teeth are flipped."""
+    f = f"scale({s},{-s})" if lower else f"scale({s})"
+    return f'<g transform="translate({x},{y}) rotate({rot}) {f}"><path d="{_SIDE_INC}" fill="#f8fafc" stroke="#475569" stroke-width="2"/></g>'
+
+
+_ARCH_PTS = [(12, -80, 10, 6), (33, -72, 9, 6), (51, -55, 9, 7), (62, -30, 10, 10), (69, 0, 12, 12), (74, 36, 14, 14)]
+
+
+def _palate(cx, cy, s=1.0, narrow=1.0, extra="", teeth="#f8fafc"):
+    """Original occlusal view of an upper arch, incisors at the top; narrow squeezes the canine region."""
+    pts = []
+    for i, (x, y, a, b) in enumerate(_ARCH_PTS):
+        k = 1 - (1 - narrow) * (1.0, 1.0, 1.0, 0.8, 0.5, 0.25)[i]
+        pts.append((x * k, y - (1 - narrow) * (60, 34, 8, 0, 0, 0)[i], a, b))
+    d = "M" + " L".join(f"{-x:.0f} {y:.0f}" for x, y, _, _ in reversed(pts)) + " L" + " L".join(f"{x:.0f} {y:.0f}" for x, y, _, _ in pts) + " L74 60 H-74 Z"
+    g = f'<path d="{d}" fill="#9f4456" stroke="#fda4af" stroke-width="1.5"/>'
+    for x, y, a, b in pts:
+        for sx in (-1, 1):
+            g += f'<ellipse cx="{sx * x:.0f}" cy="{y:.0f}" rx="{a}" ry="{b}" fill="{teeth}" stroke="#475569" stroke-width="1.5"/>'
+    return f'<g transform="translate({cx},{cy}) scale({s})">{g}{extra}</g>'
+
+
+def _svg_ch30_interplay():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="HOW THREE HABITS FEED EACH OTHER (TPD p369)")]
+    w, k = "#ffffff", "#fde68a"
+    p.append(_box(310, 54, 200, 48, "#f43f5e", [("THUMB SUCKING", k, True)], 15))
+    p.append(_box(310, 134, 200, 44, "#64748b", [("Loss of muscle balance", w, False)], 14))
+    p.append(_box(60, 214, 210, 48, "#64748b", [("Tongue posture changes,", w, False), ("palate narrows", w, False)], 13.5))
+    p.append(_box(310, 214, 200, 48, "#64748b", [("Upper incisors procline", w, False)], 14))
+    p.append(_box(550, 214, 210, 48, "#64748b", [("Lips incompetent,", w, False), ("lip seal lost", w, False)], 13.5))
+    p.append(_box(60, 322, 210, 48, "#38bdf8", [("TONGUE THRUSTING", k, True)], 15))
+    p.append(_box(310, 322, 200, 48, "#64748b", [("Anterior open bite", w, False)], 14))
+    p.append(_box(550, 322, 210, 48, "#64748b", [("Enlarged adenoids", w, False), ("or tonsils", w, False)], 13.5))
+    p.append(_box(550, 416, 210, 48, "#34d399", [("MOUTH BREATHING", k, True)], 15))
+    p.append(_box(60, 416, 400, 48, "#475569", [("Nasal obstruction starts the chain from the other end", w, False)], 14))
+    for a in ((410, 102, 410, 132), (330, 178, 200, 212), (410, 178, 410, 212), (510, 238, 548, 238), (165, 262, 165, 320), (655, 262, 655, 320), (550, 262, 272, 326), (270, 338, 308, 338), (310, 356, 272, 356), (510, 346, 548, 346), (640, 370, 640, 414), (672, 416, 672, 372), (440, 416, 552, 368)):
+        p.append(_arrow(*a))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch30_forces():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="WHAT THE THUMB DOES (TPD p353-354; TOP p442)")]
+    p.append(_panel(20, 48, 385, 330, "SIDE VIEW", "#f43f5e"))
+    p.append('<path d="M150 128 Q200 116 240 150 Q300 176 380 172" fill="none" stroke="#fda4af" stroke-width="7"/>')
+    p.append(_side_inc(172, 178, 24) + _side_inc(200, 288, 22, True))
+    p.append('<path d="M34 262 L160 236 Q222 206 262 186 Q286 182 284 204 Q262 236 214 262 L60 318 Z" fill="#e8b38a" stroke="#7c4a2a" stroke-width="2.5"/><path d="M252 190 Q274 182 280 196 Q270 204 256 204 Z" fill="#fde7d6"/>')
+    p.append(_arrow(142, 190, 108, 172, "#fbbf24") + _lines(34, 132, ["Upper incisors", "pushed out"], 13.5, 17, "#fde68a"))
+    p.append(_arrow(224, 288, 274, 300, "#7dd3fc") + _lines(282, 300, ["Lower incisors", "pushed in"], 13.5, 17, "#7dd3fc"))
+    p.append(_lines(212, 366, ["Thumb blocks eruption: anterior open bite"], 13.5, 16, "#e2e8f0", "middle"))
+    p.append(_panel(415, 48, 385, 330, "UPPER ARCH BECOMES V-SHAPED", "#38bdf8"))
+    p.append(_palate(607, 222, 1.12, 0.62, '<path d="M-34 62 Q-38 -6 0 -16 Q38 -6 34 62 Z" fill="#be123c" opacity="0.85"/>'))
+    p.append(_arrow(476, 170, 546, 184, "#fbbf24") + _arrow(738, 170, 668, 184, "#fbbf24"))
+    p.append(_lines(430, 148, ["Buccinator"], 13.5, 16, "#fde68a") + _lines(785, 148, ["Buccinator"], 13.5, 16, "#fde68a", "end"))
+    p.append(_lines(607, 268, ["Tongue low"], 13, 16, "#ffffff", "middle"))
+    p.append(_lines(607, 340, ["Narrowest across the canines", "Posterior crossbite follows"], 13.5, 19, "#e2e8f0", "middle"))
+    p.append(_box(20, 392, 780, 62, "#fbbf24", [("1 mm of molar over-eruption opens the bite about 2 mm in front (TOP p442)", "#fde68a", True), ("6 hours or more a day does more harm than short vigorous sucking", "#e2e8f0", False)], 14))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch30_appliances():
+    p = [_SVG_OPEN.format(w=820, h=580), _TITLE.format(x=410, t="FOUR APPLIANCES FOR THUMB SUCKING (TPD p357-358; TOP p446)")]
+    ring = "".join(f'<circle cx="{x}" cy="36" r="17" fill="none" stroke="#cbd5e1" stroke-width="5"/>' for x in (-74, 74))
+    wire = 'fill="none" stroke="#e2e8f0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"'
+    base = f'<path d="M-60 28 Q-50 -48 0 -52 Q50 -48 60 28" {wire}/>'
+    crib = base + f'<path d="M-30 -42 V-14 H-16 V-48 M-7 -50 V-14 H7 V-50 M16 -48 V-14 H30 V-42" {wire}/>'
+    rake = base + "".join(f'<path d="M{x} {y} V{y + 26}" {wire}/><circle cx="{x}" cy="{y + 27}" r="3.5" fill="#fbbf24"/>' for x, y in ((-32, -42), (-16, -49), (0, -52), (16, -49), (32, -42)))
+    blue = f'<path d="M-60 28 Q-52 -30 -30 -34 H30 Q52 -30 60 28" {wire}/><path d="M-16 -46 H16 L22 -34 L16 -22 H-16 L-22 -34 Z" fill="#38bdf8" stroke="#0b1329" stroke-width="2"/>'
+    quad = f'<path d="M-60 34 V-24 Q-58 -38 -44 -38 M60 34 V-24 Q58 -38 44 -38 M-36 -34 H36 M-36 -30 V28 M36 -30 V28 M-36 34 H36" {wire}/>' + "".join(f'<circle cx="{x}" cy="{y}" r="8" {wire}/>' for x in (-38, 38) for y in (-36, 34))
+    d = [("PALATAL CRIB", crib, ["Interlacing wires", "Breaks suction, removes pleasure"], "#f43f5e"), ("HAY RAKE", rake, ["Fence-like wires, Mack 1951", "Over 3 1/2 years"], "#fbbf24"),
+         ("BLUE GRASS", blue, ["Six sided Teflon roller, Haskell 1991", "7 to 13 years, 3 to 6 months"], "#38bdf8"), ("QUAD HELIX", quad, ["Four helices expand the arch", "and remind the child"], "#34d399")]
+    for i, (a, g, t, c) in enumerate(d):
+        x, y = 20 + (i % 2) * 395, 48 + (i // 2) * 264
+        p.append(_panel(x, y, 385, 254, a, c) + _palate(x + 192, y + 130, 0.95, 1.0, ring + g) + _lines(x + 192, y + 220, t, 14, 19, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch30_swallow():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="SIMPLE AND COMPLEX TONGUE THRUST (TPD p361-362)")]
+    def molars(x, y, gap):
+        g = ""
+        for i in range(3):
+            g += f'<path d="M{x + i * 38} {y - 30} H{x + 34 + i * 38} V{y - 6} Q{x + 26 + i * 38} {y + 2} {x + 17 + i * 38} {y - 6} Q{x + 8 + i * 38} {y + 2} {x + i * 38} {y - 6} Z" fill="#f8fafc" stroke="#475569" stroke-width="2"/>'
+            g += f'<path d="M{x + i * 38} {y + 30 + gap} H{x + 34 + i * 38} V{y + 4 + gap} Q{x + 26 + i * 38} {y - 3 + gap} {x + 17 + i * 38} {y + 4 + gap} Q{x + 8 + i * 38} {y - 3 + gap} {x + i * 38} {y + 4 + gap} Z" fill="#f8fafc" stroke="#475569" stroke-width="2"/>'
+        return g
+    for x, a, gap, c, t in ((20, "SIMPLE: TEETH TOGETHER", 0, "#34d399", ["Lips, mentalis and elevators contract", "Open bite has a clear start and end", "Good molar fit. Prognosis excellent"]), (415, "COMPLEX: TEETH APART", 34, "#f43f5e", ["Lips, face and mentalis contract", "Temporalis is silent", "Poor molar fit. Prognosis good"])):
+        p.append(_panel(x, 48, 385, 384, a, c))
+        ty = 190 + gap / 2
+        p.append(molars(x + 230, 190, gap))
+        p.append(f'<path d="M{x + 76} {ty} Q{x + 100} {ty - 20} {x + 160} {ty - 22} L{x + 222} {ty - 16} V{ty + 18} L{x + 160} {ty + 24} Q{x + 100} {ty + 20} {x + 76} {ty} Z" fill="#e11d48" stroke="#fda4af" stroke-width="2"/>')
+        if gap:
+            p.append(f'<rect x="{x + 222}" y="198" width="124" height="18" fill="#e11d48"/>')
+        p.append(_side_inc(x + 128, 134, 24, False, 0.95) + _side_inc(x + 132, 248 + gap, -16, True, 0.95))
+        p.append(f'<path d="M{x + 70} 112 Q{x + 44} 140 {x + 66} 170" fill="none" stroke="#fda4af" stroke-width="9" stroke-linecap="round"/><path d="M{x + 72} {272 + gap} Q{x + 44} {244 + gap} {x + 66} {212 + gap}" fill="none" stroke="#fda4af" stroke-width="9" stroke-linecap="round"/>')
+        p.append(_lines(x + 170, ty + 5, ["Tongue"], 13.5, 16, "#ffffff", "middle"))
+        p.append(_lines(x + 192, 370, t, 14, 21, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch30_foursteps():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="4S EXERCISE AND TONGUE CRIB (TPD p363; TOP p450-452)")]
+    pal = '<path d="M-74 -20 Q-70 -46 -48 -46 Q0 -52 70 -34" fill="none" stroke="#fda4af" stroke-width="7"/><circle cx="-46" cy="-42" r="6" fill="#fbbf24"/>'
+    t0 = '<path d="M-54 {a} Q-30 {b} 10 {b} Q60 {b} 72 30 L-20 34 Q-52 28 -54 {a} Z" fill="#e11d48" stroke="#fda4af" stroke-width="2"/>'
+    tip = '<path d="M-52 -34 Q-40 -34 -28 -18 Q10 -8 72 6 V34 H-20 Q-50 16 -52 -34 Z" fill="#e11d48" stroke="#fda4af" stroke-width="2"/>'
+    d = [("1. SPOT", "Tip on the papilla", pal + tip), ("2. SALIVATE", "Gather saliva", pal + tip + '<path d="M-10 -26 q5 8 0 11 q-5 -3 0 -11 M14 -24 q5 8 0 11 q-5 -3 0 -11 M36 -20 q5 8 0 11 q-5 -3 0 -11" fill="#7dd3fc"/>'),
+         ("3. SQUEEZE", "Press, teeth closed", pal + '<path d="M-54 -36 Q0 -44 70 -26 V34 H-20 Q-52 16 -54 -36 Z" fill="#e11d48" stroke="#fda4af" stroke-width="2"/>' + _arrow(-20, 22, -28, -30, "#fde68a")), ("4. SWALLOW", "Tip stays on the spot", pal + '<path d="M-54 -36 Q0 -44 70 -26 V34 H-20 Q-52 16 -54 -36 Z" fill="#e11d48" stroke="#fda4af" stroke-width="2"/>' + _arrow(-10, 8, 60, 16, "#fde68a"))]
+    for i, (a, b, g) in enumerate(d):
+        x = 20 + i * 197
+        p.append(_panel(x, 48, 188, 170, a, "#38bdf8") + f'<g transform="translate({x + 94},142)">{g}</g>' + _lines(x + 94, 206, [b], 14, 16, "#e2e8f0", "middle"))
+    p.append(_panel(20, 230, 400, 254, "FIXED TONGUE CRIB, SIDE VIEW", "#f43f5e"))
+    p.append('<path d="M96 292 Q120 274 150 300 Q220 310 390 304" fill="none" stroke="#fda4af" stroke-width="8"/>')
+    p.append(_side_inc(112, 338, 16, False, 0.95) + _side_inc(112, 418, -8, True, 0.95))
+    p.append('<path d="M360 330 V318 H186 Q160 318 156 330 L148 408 L166 334" fill="none" stroke="#e2e8f0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>')
+    p.append('<path d="M330 328 H392 V368 Q376 380 361 368 Q346 380 330 368 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="2"/>')
+    p.append('<path d="M186 384 Q200 346 260 344 Q304 346 316 396 L306 432 H214 Q184 420 186 384 Z" fill="#e11d48" stroke="#fda4af" stroke-width="2"/>')
+    p.append(_lines(252, 396, ["Tongue held back"], 13.5, 16, "#ffffff", "middle") + _lines(361, 398, ["Crown on 6"], 13, 16, "#e2e8f0", "middle") + _lines(276, 468, ["Ends just behind the lower cingulum"], 13.5, 16, "#fde68a", "middle"))
+    p.append(_panel(430, 230, 370, 254, "NUMBERS TO KNOW", "#fbbf24"))
+    p.append(_lines(450, 284, ["Tongue tip on rugae: 5 minutes", "Elastic: 5/16 inch", "Auto suggestion: 6 times, 10 nights", "Crib base: 0.040 inch, U-shaped", "3 or 4 V-shaped projections", "Fixed crib: 4 to 9 months", "Speech therapy: not before 8 years"], 14.5, 27))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch30_mouth_breathing():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="MOUTH BREATHER: FACE AND TESTS (TPD p365; TOP p454-455)")]
+    p.append(_panel(20, 48, 385, 436, "ADENOID FACIES", "#f43f5e"))
+    p.append('<path d="M212 92 Q286 92 284 190 Q284 300 262 366 Q240 426 212 426 Q184 426 162 366 Q140 300 140 190 Q138 92 212 92 Z" fill="#e8b38a" stroke="#7c4a2a" stroke-width="2.5"/>')
+    p.append('<path d="M138 190 Q136 92 212 86 Q290 92 286 190 Q276 128 212 126 Q148 128 138 190 Z" fill="#3b2417"/>')
+    p.append('<g fill="#ffffff" stroke="#7c4a2a" stroke-width="2"><ellipse cx="182" cy="208" rx="15" ry="7"/><ellipse cx="242" cy="208" rx="15" ry="7"/></g><circle cx="182" cy="208" r="5" fill="#1e293b"/><circle cx="242" cy="208" r="5" fill="#1e293b"/>')
+    p.append('<path d="M207 220 L201 276 Q212 284 223 276 L217 220" fill="none" stroke="#7c4a2a" stroke-width="2.5"/><ellipse cx="206" cy="275" rx="2.5" ry="6" fill="#3b2417"/><ellipse cx="218" cy="275" rx="2.5" ry="6" fill="#3b2417"/>')
+    p.append('<ellipse cx="212" cy="336" rx="28" ry="17" fill="#3b0a12"/><path d="M194 325 H230 V334 H194 Z" fill="#f8fafc"/><path d="M182 330 Q212 306 242 330 Q212 318 182 330 Z" fill="#be123c"/><path d="M182 340 Q212 382 242 340 Q212 356 182 340 Z" fill="#be123c"/>')
+    for x1, y1, x2, y2, lab, anc in ((112, 160, 138, 172, ["Long", "narrow face"], "s"), (94, 266, 196, 272, ["Slit-like", "nostrils"], "s"), (94, 356, 184, 328, ["Short", "upper lip"], "s"), (340, 202, 260, 208, ["No", "expression"], "e"), (340, 300, 238, 326, ["Lips apart,", "gums seen"], "e"), (340, 392, 236, 356, ["Lower lip", "curled over"], "e")):
+        p.append(_arrow(x1, y1, x2, y2, "#7dd3fc") + (_lines(32, y1 - 14, lab, 13, 16, "#fde68a") if anc == "s" else _lines(393, y1 - 22, lab, 13, 16, "#fde68a", "end")))
+    p.append(_lines(212, 456, ["Palate is high and V-shaped; tongue lies low"], 13.5, 16, "#e2e8f0", "middle"))
+    nose = '<path d="M-10 -36 Q-34 -6 -30 6 Q-14 16 -2 8 L6 8 V-36 Z" fill="#e8b38a" stroke="#7c4a2a" stroke-width="2"/>'
+    d = [("MIRROR TEST", nose + '<rect x="-56" y="22" width="74" height="8" fill="#cbd5e1"/><path d="M-50 18 q8 -8 16 0 t16 0 t16 0" fill="none" stroke="#7dd3fc" stroke-width="3"/>', ["Fog on top: nasal", "Fog below: mouth breather"], "#38bdf8"),
+         ("BUTTERFLY TEST", nose + '<path d="M-44 24 q10 -9 20 0 q10 -9 20 0" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>' + _arrow(-24, 28, -24, 48, "#6ee7b7"), ["Cotton falls: nasal", "Cotton rises: mouth breather"], "#34d399"),
+         ("WATER TEST", '<path d="M-52 -4 Q-20 -30 14 -4 Q-20 30 -52 -4 Z" fill="#be123c"/><path d="M-42 -2 Q-20 6 4 -2 Q-20 20 -42 -2 Z" fill="#7dd3fc"/>', ["Water held: nasal", "Cannot hold: mouth breather"], "#fbbf24")]
+    for i, (a, g, t, c) in enumerate(d):
+        y = 48 + i * 147
+        p.append(_panel(415, y, 385, 142, a, c) + f'<g transform="translate(500,{y + 80})">{g}</g>' + _lines(560, y + 76, t, 14.5, 26))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch30_bruxism():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="BRUXISM: WHERE THE FORCE GOES (TPD p366; TOP p459-460)")]
+    p.append('<g transform="translate(410,212)"><path d="M-48 -52 H48 V-10 L30 -2 L12 -10 L-8 -2 L-28 -10 L-48 -4 Z" fill="#f8fafc" stroke="#475569" stroke-width="2.5"/><path d="M-48 52 H48 V4 L30 8 L12 2 L-8 10 L-28 2 L-48 6 Z" fill="#f8fafc" stroke="#475569" stroke-width="2.5"/></g>')
+    p.append(_arrow(370, 142, 450, 142, "#fbbf24") + _arrow(450, 284, 370, 284, "#fbbf24") + _lines(410, 128, ["Grinding"], 14.5, 16, "#fde68a", "middle"))
+    d = [(20, 58, "TEETH", ["Shiny wear facets", "Sensitive to cold"], "#f43f5e", (352, 180, 252, 114)), (20, 164, "PERIODONTIUM", ["Mobile teeth,", "worse in the morning"], "#fbbf24", (352, 212, 252, 212)), (20, 270, "CHEEK MUCOSA", ["Ridge or ulcer", "opposite the molars"], "#a78bfa", (352, 244, 252, 314)),
+         (570, 58, "MUSCLES", ["Tender, tired on waking", "Large masseter"], "#38bdf8", (468, 180, 568, 114)), (570, 164, "TMJ", ["Dull pain on one side", "Clicking, stiffness"], "#34d399", (468, 212, 568, 212)), (570, 270, "HEAD", ["Muscle contraction", "headache"], "#fb7185", (468, 244, 568, 314))]
+    for x, y, a, b, c, ar in d:
+        p.append(_box(x, y, 230, 94, c, [(a, "#fde68a", True)] + [(t, "#e2e8f0", False) for t in b], 14.5) + _arrow(*ar))
+    p.append(_panel(20, 378, 780, 78, "CHILD PATIENT", "#fbbf24"))
+    p.append(_lines(410, 426, ["Relax muscles first, soft splint on the lower model, counselling.", "Wear close to the pulp: pulp therapy and steel crowns."], 14, 20, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch30_lip():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="LIP TRAP AND LIP BUMPER (TPD p367; TOP p461-463)")]
+    for x, a, c in ((20, "LIP TRAP", "#f43f5e"), (415, "WITH A LIP BUMPER", "#34d399")):
+        p.append(_panel(x, 48, 385, 376, a, c))
+        p.append(f'<path d="M{x + 126} 118 Q{x + 170} 104 {x + 200} 130 Q{x + 270} 142 {x + 360} 138" fill="none" stroke="#fda4af" stroke-width="8"/>')
+        p.append(f'<path d="M{x + 86} 112 Q{x + 58} 140 {x + 78} 172 Q{x + 98} 160 {x + 100} 128 Z" fill="#e8b38a" stroke="#7c4a2a" stroke-width="2"/>')
+    p.append(_side_inc(158, 172, 28) + _side_inc(236, 296, 24, True))
+    p.append('<path d="M96 352 Q82 300 112 268 Q146 246 176 224 Q202 206 212 226 Q214 250 186 274 Q166 302 178 352 Z" fill="#e8b38a" stroke="#7c4a2a" stroke-width="2.5"/><path d="M176 224 Q202 206 212 226 Q210 240 198 248 Q180 244 176 224 Z" fill="#be123c"/>')
+    p.append(_arrow(204, 212, 176, 194, "#fbbf24") + _arrow(216, 246, 254, 258, "#7dd3fc"))
+    p.append(_lines(262, 196, ["Upper incisors", "pushed out"], 13.5, 17, "#fde68a") + _lines(290, 252, ["Lower incisors", "pushed in"], 13.5, 17, "#7dd3fc"))
+    p.append(_lines(212, 390, ["Lower lip wedged behind upper incisors", "Skin below the lip is red and chapped"], 14, 20, "#e2e8f0", "middle"))
+    p.append(_side_inc(546, 172, 12) + _side_inc(568, 288, -4, True))
+    p.append('<path d="M448 352 Q432 300 456 262 Q474 236 494 230 Q514 236 510 262 Q506 304 512 352 Z" fill="#e8b38a" stroke="#7c4a2a" stroke-width="2.5"/><path d="M462 252 Q476 234 494 230 Q510 234 511 252 Q490 262 462 252 Z" fill="#be123c"/>')
+    p.append('<rect x="518" y="270" width="14" height="52" rx="6" fill="#38bdf8" stroke="#e2e8f0" stroke-width="1.5"/><path d="M526 300 Q600 340 706 316" fill="none" stroke="#e2e8f0" stroke-width="4"/><path d="M690 284 H752 V326 Q736 338 721 326 Q706 338 690 326 Z" fill="#f8fafc" stroke="#475569" stroke-width="2"/><rect x="688" y="298" width="66" height="18" fill="#94a3b8" stroke="#e2e8f0"/>')
+    p.append(_arrow(640, 262, 586, 262, "#fbbf24") + _lines(646, 254, ["Tongue moves", "incisors forward"], 13.5, 17, "#fde68a"))
+    p.append(_lines(607, 390, ["Shield holds the lip away from the incisors", "Arch length increases, crowding falls"], 14, 20, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "ortho_ch30_habit_classification" in ch_id:
+        return _svg_ch30_interplay()
+    if "ortho_ch30_thumb_sucking_etiology" in ch_id:
+        return _svg_ch30_forces()
+    if "ortho_ch30_thumb_sucking_management" in ch_id:
+        return _svg_ch30_appliances()
+    if "ortho_ch30_tongue_thrust_management" in ch_id:
+        return _svg_ch30_foursteps()
+    if "ortho_ch30_tongue_thrusting" in ch_id:
+        return _svg_ch30_swallow()
+    if "ortho_ch30_mouth_breathing" in ch_id:
+        return _svg_ch30_mouth_breathing()
+    if "ortho_ch30_bruxism" in ch_id:
+        return _svg_ch30_bruxism()
+    if "ortho_ch30_lip_nail_self_injurious" in ch_id:
+        return _svg_ch30_lip()
     if "pulp_ch56_rotary_systems" in ch_id:
         return _svg_ch56_systems()
     if "pulp_ch56_rotary_technique" in ch_id:
@@ -4242,6 +4443,38 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "ortho_ch30_habit_classification": {
+        "title": "A Path across a Lawn",
+        "analogy": "Walk the same line across a lawn every day and a path appears; soon the feet follow it without thinking. A habit is such a path, worn into the muscles by repetition."
+    },
+    "ortho_ch30_thumb_sucking_etiology": {
+        "title": "A Lever and a Clamp",
+        "analogy": "The thumb is a lever that tips the front teeth, while the sucking cheeks act like a clamp that squeezes the arch into a V."
+    },
+    "ortho_ch30_thumb_sucking_management": {
+        "title": "Swap the Toy, Do Not Snatch It",
+        "analogy": "Snatch a toy and the child holds tighter. Offer another one, like the roller of the blue grass appliance, and the first is forgotten."
+    },
+    "ortho_ch30_tongue_thrusting": {
+        "title": "A Door That Does Not Shut",
+        "analogy": "The tongue is like a cat at an open door: it slips through any gap. In simple thrust only the front door is open; in complex thrust the whole house is."
+    },
+    "ortho_ch30_tongue_thrust_management": {
+        "title": "Learning a New Golf Swing",
+        "analogy": "First practise the new movement slowly and on purpose, then do it so often that it works even when you are asleep."
+    },
+    "ortho_ch30_mouth_breathing": {
+        "title": "A Tent with a Missing Pole",
+        "analogy": "The tongue is the pole that holds the palate wide. Mouth breathing drops the pole, and the cheeks push the tent walls inwards."
+    },
+    "ortho_ch30_bruxism": {
+        "title": "Driving with the Brake On",
+        "analogy": "The engine runs all night against a locked brake: the pads (teeth), the hinges (joints) and the engine (muscles) all wear out."
+    },
+    "ortho_ch30_lip_nail_self_injurious": {
+        "title": "A Wedge in a Door",
+        "analogy": "The trapped lower lip is a wedge: every swallow drives it deeper, pushing the upper teeth out and the lower teeth in."
+    },
     "pulp_ch56_rotary_systems": {
         "title": "From Hand Saw to Power Saw",
         "analogy": "Each new system is a better power tool: first one that shakes, then one that hums, then one that turns fully round with a flexible blade."
@@ -4889,6 +5122,46 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "ortho_ch30_habit_classification": [
+        {"q": "Who gave useful and harmful habits?", "a": "James, 1923 (TPD p351)."},
+        {"q": "Who gave empty and meaningful habits?", "a": "Klein, 1971 (TPD p351)."},
+        {"q": "A nonpressure habit?", "a": "Mouth breathing (TPD p352)."}
+    ],
+    "ortho_ch30_thumb_sucking_etiology": [
+        {"q": "Most common Subtelny type?", "a": "Type A, almost 50 percent (TPD p352)."},
+        {"q": "Sucking reflex first seen?", "a": "29 weeks of intrauterine life (TPD p353)."},
+        {"q": "Oral drive theory: authors?", "a": "Sears and Wise, 1982 (TPD p353)."}
+    ],
+    "ortho_ch30_thumb_sucking_management": [
+        {"q": "Best age for an appliance?", "a": "3 to 4 1/2 years (TPD p356)."},
+        {"q": "Blue grass appliance: inventor?", "a": "Haskell, 1991 (TPD p357)."},
+        {"q": "Three alarm system: authors?", "a": "Norton and Gellin, 1968 (TPD p356)."}
+    ],
+    "ortho_ch30_tongue_thrusting": [
+        {"q": "Teeth in complex thrust swallow?", "a": "Apart (TPD p361)."},
+        {"q": "Muscle silent in complex thrust?", "a": "Temporalis (TPD p361)."},
+        {"q": "Prognosis of simple thrust?", "a": "Excellent (TPD p362)."}
+    ],
+    "ortho_ch30_tongue_thrust_management": [
+        {"q": "What are the 4S?", "a": "Spot, salivate, squeeze, swallow (TOP p450)."},
+        {"q": "Speech therapy not before?", "a": "8 years (TOP p450)."},
+        {"q": "Fixed crib base wire?", "a": "0.040 inch (TOP p451)."}
+    ],
+    "ortho_ch30_mouth_breathing": [
+        {"q": "Fog on top of the mirror?", "a": "Nasal breather (TPD p365)."},
+        {"q": "Change in blood gases?", "a": "20 percent more CO2, 20 percent less O2 (TOP p453)."},
+        {"q": "Lip exercise dose?", "a": "15 to 30 minutes a day, 4 to 5 months (TPD p365)."}
+    ],
+    "ortho_ch30_bruxism": [
+        {"q": "What is bruxomania?", "a": "Daytime bruxism (TPD p365)."},
+        {"q": "Most damaging sleep stage?", "a": "Rapid eye movement (TOP p458)."},
+        {"q": "Splint for a child?", "a": "Soft, on the mandibular model (TOP p460)."}
+    ],
+    "ortho_ch30_lip_nail_self_injurious": [
+        {"q": "Does lip habit self-correct?", "a": "No (TPD p367)."},
+        {"q": "Nail biting absent before?", "a": "3 years (TOP p463)."},
+        {"q": "Type A self-injury?", "a": "Superimposed on a pre-existing lesion (TPD p368)."}
+    ],
     "pulp_ch56_rotary_systems": [
         {"q": "First rotary Ni-Ti?", "a": "ProFile, 1994 (TPD p668)."},
         {"q": "First endodontic handpiece?", "a": "Rollins, 1889 (TPD p668)."},

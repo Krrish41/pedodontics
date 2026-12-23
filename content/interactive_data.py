@@ -2,6 +2,86 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "ortho_ch30_habit_classification": {
+        "title": "Habit Classification Explorer (TPD p351-352; TOP p435)",
+        "types": [
+            {"name": "James 1923", "badge": "Useful, Harmful", "hemodynamics": "By Effect", "summary": "Normal function versus perverted stress."},
+            {"name": "Kingsley 1958", "badge": "Three Groups", "hemodynamics": "Functional, Muscular", "summary": "The third group is combined."},
+            {"name": "Morris and Bohanna 1969", "badge": "Pressure", "hemodynamics": "Nonpressure: Mouth Breathing", "summary": "Sucking, biting, postural, miscellaneous."},
+            {"name": "Klein 1971", "badge": "Meaningful, Empty", "hemodynamics": "By Psychology", "summary": "Empty habits need only reminders."},
+            {"name": "Finn 1987", "badge": "Compulsive", "hemodynamics": "Primary, Secondary", "summary": "Compulsive: retreat when security is threatened."}
+        ]
+    },
+    "ortho_ch30_thumb_sucking_etiology": {
+        "title": "Subtelny Type Explorer (TPD p352-353; TOP p436)",
+        "types": [
+            {"name": "Type A", "badge": "50%", "hemodynamics": "Pad on Palate", "summary": "Whole digit in; incisor contact present."},
+            {"name": "Type B", "badge": "13-24%", "hemodynamics": "Vault Not Touched", "summary": "Incisor contact maintained."},
+            {"name": "Type C", "badge": "18%", "hemodynamics": "Just Past First Joint", "summary": "Touches palate and upper incisors only."},
+            {"name": "Type D", "badge": "6%", "hemodynamics": "Little Portion", "summary": "Only the tip enters the mouth."}
+        ]
+    },
+    "ortho_ch30_thumb_sucking_management": {
+        "title": "Thumb Sucking Appliance Explorer (TPD p356-358; TOP p445-446)",
+        "types": [
+            {"name": "Thumb Guard", "badge": "Extraoral", "hemodynamics": "Most Effective Outside", "summary": "Worn on the digit."},
+            {"name": "Palatal Crib", "badge": "Fixed or Removable", "hemodynamics": "Breaks Suction", "summary": "Robs the pleasure of sucking."},
+            {"name": "Hay Rake", "badge": "Mack 1951", "hemodynamics": "Over 3 1/2 Years", "summary": "Fence-like lines."},
+            {"name": "Blue Grass", "badge": "Haskell 1991", "hemodynamics": "7-13 Years", "summary": "Six sided Teflon roller."},
+            {"name": "Quad Helix", "badge": "Fixed Expander", "hemodynamics": "Narrow Arch", "summary": "Expands and reminds."},
+            {"name": "Oral Screen", "badge": "Newell 1912", "hemodynamics": "Night Wear", "summary": "Redirects lip and cheek pressure."}
+        ]
+    },
+    "ortho_ch30_tongue_thrusting": {
+        "title": "Swallow Explorer (Moyers, TPD p361)",
+        "types": [
+            {"name": "Infantile", "badge": "Gum Pads", "hemodynamics": "Buccinator", "summary": "Tongue lies between the pads."},
+            {"name": "Transitional", "badge": "Mixed Pattern", "hemodynamics": "Early Mixed Dentition", "summary": "Infantile and mature together."},
+            {"name": "Mature", "badge": "Teeth Together", "hemodynamics": "Elevators", "summary": "Little lip and cheek activity."},
+            {"name": "Simple Thrust", "badge": "Teeth Together", "hemodynamics": "Lips, Mentalis, Elevators", "summary": "Open bite with clear limits."},
+            {"name": "Complex Thrust", "badge": "Teeth Apart", "hemodynamics": "No Temporalis", "summary": "Marked lip and facial contraction."}
+        ]
+    },
+    "ortho_ch30_tongue_thrust_management": {
+        "title": "Tongue Therapy Explorer (TPD p363-364; TOP p449-452)",
+        "types": [
+            {"name": "4S Exercise", "badge": "Spot First", "hemodynamics": "Salivate, Squeeze", "summary": "Ends with swallowing."},
+            {"name": "Elastic", "badge": "5/16 Inch", "hemodynamics": "With Fruit Drop", "summary": "Held against the palate."},
+            {"name": "Subconscious Therapy", "badge": "6 Times", "hemodynamics": "10 Nights", "summary": "Auto suggestion at bedtime."},
+            {"name": "Fixed Crib", "badge": "0.040 Inch", "hemodynamics": "4-9 Months", "summary": "Ends behind lower cingulum."},
+            {"name": "Galella Appliance", "badge": "Coffin Loop", "hemodynamics": "Bead on Papilla", "summary": "Retrains tip and heel of tongue."}
+        ]
+    },
+    "ortho_ch30_mouth_breathing": {
+        "title": "Mouth Breathing Explorer (TPD p364-365; TOP p453-455)",
+        "types": [
+            {"name": "Obstructive", "badge": "Blocked Nose", "hemodynamics": "Necessity", "summary": "Remove the obstruction first."},
+            {"name": "Habitual", "badge": "Nose Now Clear", "hemodynamics": "Force of Habit", "summary": "Exercises and oral screen."},
+            {"name": "Anatomic", "badge": "Short Upper Lip", "hemodynamics": "Poor Closure", "summary": "Lip exercises."},
+            {"name": "Mirror Test", "badge": "Fog on Top", "hemodynamics": "Nasal Breather", "summary": "Fog below means mouth breather."},
+            {"name": "Butterfly Test", "badge": "Cotton Falls", "hemodynamics": "Nasal Breather", "summary": "Flutters up in a mouth breather."}
+        ]
+    },
+    "ortho_ch30_bruxism": {
+        "title": "Bruxism Explorer (TPD p365-366; TOP p457-460)",
+        "types": [
+            {"name": "Diurnal", "badge": "Bruxomania", "hemodynamics": "Usually Silent", "summary": "With pencil, nail or cheek chewing."},
+            {"name": "Nocturnal", "badge": "Subconscious", "hemodynamics": "Masseter Rhythm", "summary": "Most damaging in REM sleep."},
+            {"name": "Teeth", "badge": "Wear Facets", "hemodynamics": "Sensitivity", "summary": "Pulp may be exposed."},
+            {"name": "Muscles", "badge": "Tender", "hemodynamics": "Morning Fatigue", "summary": "Masseter hypertrophy."},
+            {"name": "Splint", "badge": "Soft in Children", "hemodynamics": "Lower Model", "summary": "Reduces muscle tone."}
+        ]
+    },
+    "ortho_ch30_lip_nail_self_injurious": {
+        "title": "Minor Habit Explorer (TPD p366-368; TOP p461-465)",
+        "types": [
+            {"name": "Lip Sucking", "badge": "Whole Lip In", "hemodynamics": "Chapped Skin", "summary": "Not self-correcting."},
+            {"name": "Mentalis Habit", "badge": "Vermilion Everted", "hemodynamics": "Contracture Line", "summary": "Variant of lip sucking."},
+            {"name": "Cheek Biting", "badge": "Ulcer", "hemodynamics": "Occlusal Level", "summary": "Crib or vestibular screen."},
+            {"name": "Nail Biting", "badge": "43%", "hemodynamics": "Adolescents", "summary": "Successor of thumb sucking."},
+            {"name": "Self-Injury", "badge": "10-20%", "hemodynamics": "Lesch-Nyhan", "summary": "Psychotherapy first."}
+        ]
+    },
     "pulp_ch56_rotary_systems": {
         "title": "Rotary System Explorer (TPD p668-669)",
         "types": [
@@ -1689,6 +1769,62 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch30_dishpan",
+        "title": "One Very Clean Thumb",
+        "clue": "A 5 year old has one reddened, chapped, exceptionally clean thumb with a short nail and callus.",
+        "diagnosis": "Clean dishpan thumb of chronic thumb sucking.",
+        "viva_pearl": "Look at the hands before the teeth (TPD p354; TOP p440)."
+    },
+    {
+        "id": "spot_ch30_roller",
+        "title": "Roller in the Palate",
+        "clue": "A six sided Teflon roller turns on a wire soldered to molar bands across the palate.",
+        "diagnosis": "Blue grass appliance.",
+        "viva_pearl": "Haskell 1991; 7 to 13 years; worn 3 to 6 months (TPD p357; TOP p446)."
+    },
+    {
+        "id": "spot_ch30_crib",
+        "title": "Picket Fence behind the Incisors",
+        "clue": "Three V-shaped wire projections run down from a palatal bar to just behind the lower incisor cingulum.",
+        "diagnosis": "Fixed tongue crib.",
+        "viva_pearl": "0.040 inch base; 4 to 9 months (TOP p451-452)."
+    },
+    {
+        "id": "spot_ch30_simple_thrust",
+        "title": "Open Bite with Sharp Limits",
+        "clue": "On swallowing, the molars meet, and the tongue fills an anterior open bite with a definite beginning and ending.",
+        "diagnosis": "Simple tongue thrust.",
+        "viva_pearl": "Prognosis is excellent (TPD p361-362)."
+    },
+    {
+        "id": "spot_ch30_adenoid",
+        "title": "Long Expressionless Face",
+        "clue": "A child has a long narrow face, tipped nose, short upper lip and lips held apart.",
+        "diagnosis": "Adenoid facies of a mouth breather.",
+        "viva_pearl": "Confirm with mirror, butterfly and water tests (TPD p365)."
+    },
+    {
+        "id": "spot_ch30_butterfly",
+        "title": "Cotton below the Nose",
+        "clue": "Cotton fibers held under the nostrils flutter upward on breathing out.",
+        "diagnosis": "Positive butterfly test: mouth breather.",
+        "viva_pearl": "They flutter downward in a nasal breather (TPD p365)."
+    },
+    {
+        "id": "spot_ch30_facets",
+        "title": "Shiny Flat Facets",
+        "clue": "A child with morning jaw fatigue shows shiny uneven wear facets with sharp edges.",
+        "diagnosis": "Bruxism.",
+        "viva_pearl": "Soft splint on the lower model for a child (TOP p459-460)."
+    },
+    {
+        "id": "spot_ch30_lip_bumper",
+        "title": "Shield in the Lower Vestibule",
+        "clue": "A labial shield on a wire runs from tubes on banded lower molars and stands clear of the incisors.",
+        "diagnosis": "Lip bumper.",
+        "viva_pearl": "The tongue then moves lower incisors labially (TOP p463)."
+    },
+    {
         "id": "spot_ch56_protaper",
         "title": "File with a Changing Taper",
         "clue": "A nickel-titanium file for a low-speed handpiece has a triangular section and a taper that changes along its length; S2 is marked on it.",
@@ -2335,6 +2471,71 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch30_meaningful_empty",
+        "title": "Meaningful versus Empty Habits (TPD p351; TOP p435)",
+        "table": [
+            ["Cause", "Meaningful: deep-rooted psychological problem", "Empty: none"],
+            ["Group", "Meaningful: obsessive", "Empty: non-obsessive"],
+            ["Treatment", "Meaningful: psychological help first", "Empty: reminder therapy"]
+        ]
+    },
+    {
+        "id": "comp_ch30_crib_bluegrass",
+        "title": "Palatal Crib versus Blue Grass Appliance (TPD p357; TOP p446)",
+        "table": [
+            ["Part", "Crib: interlacing wires", "Blue grass: Teflon roller"],
+            ["Principle", "Crib: removes pleasure", "Blue grass: gives a substitute"],
+            ["Support", "Crib: removable or fixed", "Blue grass: fixed"]
+        ]
+    },
+    {
+        "id": "comp_ch30_simple_complex",
+        "title": "Simple versus Complex Tongue Thrust (TPD p361-362)",
+        "table": [
+            ["Teeth", "Simple: together", "Complex: apart"],
+            ["Temporalis", "Simple: contracts", "Complex: silent"],
+            ["Open bite", "Simple: definite limits", "Complex: diffuse or absent"],
+            ["Prognosis", "Simple: excellent", "Complex: good"]
+        ]
+    },
+    {
+        "id": "comp_ch30_infantile_mature",
+        "title": "Infantile versus Mature Swallow (TPD p361; TOP p446)",
+        "table": [
+            ["Tongue", "Infantile: between gum pads", "Mature: retracted"],
+            ["Stabilizer", "Infantile: facial muscles", "Mature: elevators"],
+            ["Lips", "Infantile: active", "Mature: little activity"]
+        ]
+    },
+    {
+        "id": "comp_ch30_mouth_nasal",
+        "title": "Mouth versus Nasal Breather (TPD p365)",
+        "table": [
+            ["Lips", "Mouth: apart", "Nasal: touching"],
+            ["Mirror", "Mouth: fog on the oral side", "Nasal: fog on top"],
+            ["Cotton", "Mouth: up", "Nasal: down"],
+            ["Nostrils", "Mouth: no change", "Nasal: dilate"]
+        ]
+    },
+    {
+        "id": "comp_ch30_diurnal_nocturnal",
+        "title": "Diurnal versus Nocturnal Bruxism (TPD p365; TOP p458)",
+        "table": [
+            ["Awareness", "Diurnal: conscious or subconscious", "Nocturnal: subconscious"],
+            ["Name", "Diurnal: bruxomania", "Nocturnal: night time bruxism"],
+            ["Feature", "Diurnal: usually silent", "Nocturnal: rhythmic masseter activity"]
+        ]
+    },
+    {
+        "id": "comp_ch30_lip_mentalis",
+        "title": "Lip Sucking versus Mentalis Habit (TOP p461)",
+        "table": [
+            ["Lip", "Sucking: whole lip pulled in", "Mentalis: lingual aspect elevated"],
+            ["Vermilion", "Sucking: inside", "Mentalis: everted"],
+            ["Sign", "Sucking: chapped skin (p462)", "Mentalis: contracture line above the chin"]
+        ]
+    },
     {
         "id": "comp_ch56_rotary_manual",
         "title": "Rotary versus Manual Preparation (TPD p670-671)",

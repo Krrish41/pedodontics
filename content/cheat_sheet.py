@@ -707,6 +707,30 @@ CHAPTERS = [
 | **Limits** | Two entries for each file; discard after five primary teeth | TPD p670-671 |
 | **Cleaning** | 0.2 percent chlorhexidine, enzyme 30 min, ultrasonic 15 min, rinse 20 s | TPD p671 |
 | **Reciprocation** | Yared 2007 with F2; Wave-One and Reciproc in M-Wire | TPD p671 |"""
+            },
+            {
+                "title": "35. Master Matrix: Oral Habits (Chapter 30)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Habit (Boucher)** | Repeated performance, relatively fixed, consistent, easy, almost automatic | TPD p351 |
+| **Classifications** | James 1923; Kingsley 1958; Morris and Bohanna 1969; Klein 1971; Finn 1987 | TPD p351-352; TOP p435 |
+| **Subtelny 1973** | A 50; B 13 to 24; C 18; D 6 percent | TPD p352-353 |
+| **Theories** | Freud; Davidson 1967; Sears and Wise 1982; Benjamin 1962; Johnson and Larson 1993 | TPD p353; TOP p437-439 |
+| **Thumb sucking signs** | Dishpan thumb, proclined upper incisors, open bite, V arch, crossbite | TPD p354; TOP p440-442 |
+| **Psychological** | Dunlop's beta hypothesis; six steps; three alarm system | TPD p355-356 |
+| **Appliances** | Crib; hay rake 1951; blue grass 1991; quad helix; oral screen 1912 | TPD p357-358 |
+| **Appliance age** | 3 to 4 1/2 years; blue grass 7 to 13 years | TPD p356-357 |
+| **Pacifier** | Nipple confusion, N-nitrosamines, latex allergy; curtail from 2 years | TPD p360 |
+| **Tongue thrust types** | Physiologic, habitual, functional, anatomic | TPD p360 |
+| **Simple; complex** | Teeth together; teeth apart with silent temporalis | TPD p361-362 |
+| **4S exercise** | Spot, salivate, squeeze, swallow | TPD p363; TOP p450 |
+| **Fixed tongue crib** | 0.040 inch bar; behind the lower cingulum; 4 to 9 months | TOP p451-452 |
+| **Mouth breathing** | Obstructive, habitual, anatomic (Finn 1987) | TPD p364; TOP p453 |
+| **Tests** | Mirror, butterfly, Massler's water, plethysmography, cephalometrics | TPD p365 |
+| **Bruxism** | Grinding when not chewing or swallowing; 7 to 88 percent of children | TPD p365; TOP p458 |
+| **Lip habit** | Not self-correcting; lip bumper, oral screen, lip protector | TPD p367; TOP p462-463 |
+| **Nail biting** | 43 percent of adolescents; absent before 3 years | TPD p367; TOP p463 |
+| **Self-injury** | Organic (Lesch-Nyhan, De Lange) or functional A, B, C | TPD p368; TOP p465 |"""
             }
         ]
     }
