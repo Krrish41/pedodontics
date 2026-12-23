@@ -4959,8 +4959,134 @@ def _svg_ch37_screen():
     return "".join(p)
 
 
+def _germ14(x, y, k, s=1.0):
+    """Original drawing of a developing premolar at Nolla stage k (1 to 10), crown up, neck at (x, y)."""
+    g = ""
+    if k <= 6:
+        g += '<ellipse cx="0" cy="-20" rx="27" ry="32" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,3"/>'
+    crown = "M-18 0 Q-23 -22 -15 -36 L0 -46 L15 -36 Q23 -22 18 0 Z"
+    if k >= 2:
+        f = {2: 0.16, 3: 0.33, 4: 0.67, 5: 0.88}.get(k, 1)
+        i = f"cp14{k}{int(x)}"
+        g += f'<clipPath id="{i}"><rect x="-30" y="-48" width="60" height="{48 * f:.0f}"/></clipPath><path d="{crown}" fill="#f8fafc" stroke="#38bdf8" stroke-width="2" clip-path="url(#{i})"/>'
+    if k >= 7:
+        h, w = {7: (22, 12), 8: (42, 9), 9: (58, 5), 10: (66, 0)}[k]
+        g += f'<path d="M-17 0 L{-w} {h} {"L" + str(w) + " " + str(h) if w else ""} L17 0 Z" fill="#fde68a" stroke="#fbbf24" stroke-width="2"/>'
+    return f'<g transform="translate({x},{y}) scale({s})">{g}</g>'
+
+
+def _svg_ch14_nolla():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="NOLLA'S STAGES OF TOOTH DEVELOPMENT, 1952 (TOP p96)")]
+    names = [("Crypt", "(printed absent)"), ("Calcification", "begins"), ("1/3 crown", ""), ("2/3 crown", ""), ("Crown almost", "complete"), ("CROWN", "COMPLETE"), ("1/3 root", ""), ("2/3 root", ""), ("Root almost", "complete"), ("APEX", "COMPLETE")]
+    for i, (a, b) in enumerate(names):
+        x, y = 20 + (i % 5) * 158, 50 + (i // 5) * 206
+        c = "#f43f5e" if i in (5, 9) else "#38bdf8" if i < 6 else "#fbbf24"
+        p.append(f'<rect x="{x}" y="{y}" width="148" height="196" rx="8" fill="#101a33" stroke="{c}" stroke-width="{2.6 if i in (5, 9) else 1.4}"/>')
+        p.append(f'<text x="{x + 14}" y="{y + 28}" fill="{c}" font-size="20" font-weight="700">{i + 1}</text>')
+        p.append(_germ14(x + 78, y + 76 if i > 5 else y + 100, i + 1, 1.0) + _lines(x + 74, y + 168, [a, b], 14, 18, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch14_phases():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="PATH OF AN ERUPTING TOOTH (TPD p140-143)")]
+    cols = [("PRE-ERUPTIVE", "#38bdf8", ["Germ in its crypt,", "no root yet"]), ("ERUPTIVE", "#fbbf24", ["Root forming, cord", "guides the tooth"]), ("EMERGENCE", "#34d399", ["Stage III: tip cuts", "the fused epithelium"]), ("POSTERUPTIVE", "#f43f5e", ["Occlusal contact,", "slow movement goes on"])]
+    for i, (t, c, n) in enumerate(cols):
+        x = 20 + i * 198
+        m = x + 93
+        p.append(_panel(x, 48, 186, 384, t, c) + _gum(x + 8, 170, 170, 190))
+        if i == 0:
+            p.append(f'<ellipse cx="{m}" cy="280" rx="40" ry="44" fill="#0b1329" stroke="#94a3b8" stroke-width="2"/>' + _tooth_side(m, 304, 46, "", crown=40, root=6, two=False))
+        elif i == 1:
+            p.append(f'<path d="M{m - 24} 171 L{m + 24} 171 L{m + 8} 212 L{m - 8} 212 Z" fill="#fda4af" opacity="0.8"/><ellipse cx="{m}" cy="272" rx="36" ry="62" fill="#0b1329" stroke="#94a3b8" stroke-width="2"/>')
+            p.append(_tooth_side(m, 258, 46, "", crown=40, root=36, two=False) + "".join(f'<line x1="{m - 20}" y1="{y}" x2="{m + 20}" y2="{y}" stroke="#cbd5e1" stroke-width="3"/>' for y in (306, 315, 324)))
+            p.append(_lines(m, 156, ["gubernacular cord"], 13.5, 18, "#fda4af", "middle") + _lines(m, 351, ["bony ladder"], 13.5, 18, "#e2e8f0", "middle"))
+        elif i == 2:
+            p.append(_tooth_side(m, 200, 46, "", crown=42, root=62, two=False) + _arrow(m + 50, 158, m + 50, 112, "#34d399"))
+        else:
+            p.append(_tooth_side(m, 170, 46, "", crown=42, root=92, two=False) + _tooth_side(m, 80, 46, "", True, crown=38, root=0.1, two=False))
+        p.append(_lines(m, 390, n, 14, 20, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch14_follicle():
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="THE DENTAL FOLLICLE MAKES THE PATHWAY (TPD p144)")]
+    for i, (t, c, r, n) in enumerate([("TOOTH OUT, FOLLICLE LEFT", "#34d399", "PATHWAY FORMS", "Bone opens without a tooth"), ("FOLLICLE REMOVED", "#f43f5e", "NO PATHWAY", "Bone stays closed"), ("REPLICA + FOLLICLE", "#fbbf24", "REPLICA ERUPTS", "Metal or silicone tooth moves")]):
+        x = 20 + i * 265
+        m = x + 125
+        p.append(_panel(x, 48, 250, 356, t, c) + _gum(x + 12, 116, 226, 190))
+        if i != 1:
+            p.append(f'<path d="M{m - 32} 125 L{m + 32} 125 L{m + 20} 210 L{m - 20} 210 Z" fill="#0b1329" stroke="{c}" stroke-width="1.5" stroke-dasharray="5,4"/>')
+        p.append(f'<ellipse cx="{m}" cy="240" rx="42" ry="48" fill="#0b1329" stroke="{"#94a3b8" if i == 1 else "#fda4af"}" stroke-width="{2 if i == 1 else 7}"/>')
+        if i == 1:
+            p.append(_tooth_side(m, 262, 48, "", crown=42, root=12, two=False))
+        if i == 2:
+            p.append(_tooth_side(m, 246, 48, "", crown=42, root=26, two=False, fill="#94a3b8") + _arrow(m, 196, m, 138, "#fbbf24"))
+        p.append(_lines(m, 342, [r], 17, 20, c, "middle") + _lines(m, 374, [n], 14.5, 20, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch14_shedding():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="PATTERN OF ROOT RESORPTION (TPD p145; TOP p101)")]
+    p.append(_panel(20, 48, 385, 366, "ANTERIOR TOOTH, SIDE VIEW", "#38bdf8") + _gum(34, 170, 357, 170))
+    p.append(_tooth_side(110, 170, 44, "", crown=50, root=110, two=False) + _tooth_side(152, 268, 44, "", False, -12, "#fde68a", 44, 16, False))
+    p.append('<path d="M126 224 Q112 240 114 262" fill="none" stroke="#f43f5e" stroke-width="5"/>' + _lines(70, 110, ["1"], 20, 20, "#7dd3fc", "middle"))
+    p.append(_tooth_side(300, 170, 44, "", crown=50, root=34, two=False) + _tooth_side(300, 272, 44, "", False, 0, "#fde68a", 44, 40, False) + '<path d="M282 208 H318" stroke="#f43f5e" stroke-width="5"/>' + _lines(256, 110, ["2"], 20, 20, "#7dd3fc", "middle") + _arrow(194, 200, 250, 200, "#94a3b8"))
+    p.append(_lines(118, 366, ["Germ lingual to", "the apical third"], 14.5, 20, "#e2e8f0", "middle") + _lines(300, 366, ["Germ directly apical:", "horizontal resorption"], 14.5, 20, "#e2e8f0", "middle"))
+    p.append(_panel(417, 48, 383, 366, "PRIMARY MOLAR", "#fbbf24") + _gum(431, 170, 355, 170))
+    p.append(_tooth_side(520, 170, 96, "", crown=48, root=112) + _tooth_side(520, 266, 40, "", False, 0, "#fde68a", 38, 12, False) + _lines(456, 110, ["1"], 20, 20, "#fde68a", "middle"))
+    p.append('<path d="M508 208 H532" stroke="#f43f5e" stroke-width="5"/>')
+    p.append(_tooth_side(700, 170, 96, "", crown=48, root=30) + _tooth_side(700, 262, 40, "", False, 0, "#fde68a", 40, 46, False) + '<path d="M672 204 H728" stroke="#f43f5e" stroke-width="5"/>' + _lines(636, 110, ["2"], 20, 20, "#fde68a", "middle") + _arrow(592, 200, 634, 200, "#94a3b8"))
+    p.append(_lines(520, 366, ["Bone between the", "roots goes first"], 14.5, 20, "#e2e8f0", "middle") + _lines(700, 366, ["Then the inner", "root surfaces"], 14.5, 20, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch14_timeline():
+    p = [_SVG_OPEN.format(w=820, h=400), _TITLE.format(x=410, t="ERUPTION OF THE PRIMARY TEETH IN MONTHS (TPD p147)")]
+    X = lambda m: 70 + (m - 5) * 36
+    p.append(f'<line x1="{X(5)}" y1="205" x2="{X(25)}" y2="205" stroke="#94a3b8" stroke-width="4"/>')
+    for m in range(6, 25, 2):
+        p.append(f'<line x1="{X(m)}" y1="197" x2="{X(m)}" y2="213" stroke="#e2e8f0" stroke-width="2"/>')
+    n = {"A": "central", "B": "lateral", "C": "canine", "D": "1st molar", "E": "2nd molar"}
+    for t, m, d in (("A", 7.5, "7 1/2"), ("B", 9, "9"), ("D", 14, "14"), ("C", 18, "18"), ("E", 24, "24")):
+        x, b = X(m) + (-8 if t == "A" else 14 if t == "B" else 0), 60 if t in "DE" else 34
+        p.append(_tooth_side(x, 130, b, t, True, crown=40, root=36, two=t in "DE") + _arrow(x, 176, X(m), 199, "#38bdf8") + _lines(x, 86, [d], 17, 18, "#7dd3fc", "middle"))
+    for t, m, d in (("A", 6, "6"), ("B", 7, "7"), ("D", 12, "12"), ("C", 16, "16"), ("E", 20, "20")):
+        x, b = X(m) + (-14 if t == "A" else 14 if t == "B" else 0), 60 if t in "DE" else 34
+        p.append(_tooth_side(x, 282, b, t, False, crown=40, root=36, two=t in "DE") + _arrow(x, 236, X(m), 212, "#fbbf24") + _lines(x, 340, [d], 17, 18, "#fde68a", "middle"))
+    p.append(_lines(24, 66, ["UPPER"], 15, 18, "#7dd3fc") + _lines(24, 366, ["LOWER"], 15, 18, "#fde68a"))
+    p.append(_lines(430, 384, ["A central | B lateral | C canine | D first molar | E second molar. Order: A, B, D, C, E"], 14.5, 18, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch14_dental_age():
+    p = [_SVG_OPEN.format(w=820, h=400), _TITLE.format(x=410, t="ESTIMATING DENTAL AGE FROM FOUR TEETH (TOP p102)")]
+    for x, t, c, up, lo in ((20, "BIRTH TO 9 YEARS", "#38bdf8", ("11", 40), ("46", "44", "43")), (417, "10 YEARS ONWARDS", "#fbbf24", ("13", 36), ("47", "44", "43"))):
+        p.append(_panel(x, 48, 383, 220, t, c))
+        p.append(_tooth_side(x + 300, 128, up[1], up[0], True, crown=42, root=36, two=False) + _lines(x + 230, 124, ["UPPER"], 14, 18, "#94a3b8", "middle") + _lines(x + 340, 214, ["LOWER"], 14, 18, "#94a3b8", "middle"))
+        for k, n in enumerate(lo):
+            p.append(_tooth_side(x + 70 + k * 88, 214, 70 if k == 0 else 42, n, False, crown=42, root=40, two=k == 0))
+    for i, (a, b) in enumerate((("1. STAGE", "Read each tooth on the OPG"), ("2. AGE", "Look up the age for each stage"), ("3. MEAN", "Average the four ages"))):
+        p.append(_box(20 + i * 265, 286, 250, 58, "#34d399", [(a, "#6ee7b7", True), (b, "#e2e8f0", False)], 15))
+        if i:
+            p.append(_arrow(4 + i * 265, 315, 19 + i * 265, 315, "#34d399"))
+    p.append(_lines(410, 376, ["Leave out any tooth with a closed apex. Left or right side makes no difference."], 15, 18, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "dent_ch14_evolution_development" in ch_id:
+        return _svg_ch14_nolla()
+    if "dent_ch14_eruption_phases" in ch_id:
+        return _svg_ch14_phases()
+    if "dent_ch14_eruption_theories" in ch_id:
+        return _svg_ch14_follicle()
+    if "dent_ch14_shedding" in ch_id:
+        return _svg_ch14_shedding()
+    if "dent_ch14_chronology" in ch_id:
+        return _svg_ch14_timeline()
+    if "dent_ch14_dental_age_factors" in ch_id:
+        return _svg_ch14_dental_age()
     if "ortho_ch37_removable_basics" in ch_id:
         return _svg_ch37_parts()
     if "ortho_ch37_clasps" in ch_id:
@@ -5395,6 +5521,30 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "dent_ch14_evolution_development": {
+        "title": "From One Spike to a Grinding Stone",
+        "analogy": "A single spike can only stab. Add more points and a flat top, and the same tool can grind."
+    },
+    "dent_ch14_eruption_phases": {
+        "title": "A Lift with a Guide Rail",
+        "analogy": "The tooth is the lift, the gubernacular cord is the rail, and the bony ladder fills in the floor beneath as it rises."
+    },
+    "dent_ch14_eruption_theories": {
+        "title": "The Road Crew Goes First",
+        "analogy": "The follicle is the road crew. Send the crew and the road opens, even if the vehicle that follows is a dummy."
+    },
+    "dent_ch14_shedding": {
+        "title": "A Tenant Asked to Leave",
+        "analogy": "The new tenant pushes at the door and the old walls are taken down in stages, with pauses for repair."
+    },
+    "dent_ch14_chronology": {
+        "title": "A Railway Timetable",
+        "analogy": "Each tooth has a scheduled arrival. A few minutes late is normal; a missing train needs an inquiry."
+    },
+    "dent_ch14_dental_age_factors": {
+        "title": "Reading Tree Rings",
+        "analogy": "The teeth keep a record of growth that illness and poor diet disturb less than height or weight."
+    },
     "ortho_ch37_removable_basics": {
         "title": "A Backpack",
         "analogy": "Straps hold it on (clasps), the bag carries everything (base plate), and what is inside does the work (springs and bows)."
@@ -6258,6 +6408,36 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "dent_ch14_evolution_development": [
+        {"q": "Human tooth attachment?", "a": "Thecodont (TOP p93)."},
+        {"q": "Nolla's stage for crown complete?", "a": "6 (TOP p96)."},
+        {"q": "Original mammalian teeth?", "a": "44 (TOP p93)."}
+    ],
+    "dent_ch14_eruption_phases": [
+        {"q": "Latin root of eruption?", "a": "Erumpere, to break out (TPD p140)."},
+        {"q": "Stage of clinical emergence?", "a": "Stage III (TPD p141)."},
+        {"q": "What guides the tooth?", "a": "Gubernacular cord (TPD p141)."}
+    ],
+    "dent_ch14_eruption_theories": [
+        {"q": "Two most comprehensive theories?", "a": "Bony remodeling and PDL traction (TPD p150)."},
+        {"q": "Vascularity theory?", "a": "Constant, 1896 (TPD p144)."},
+        {"q": "When do teeth erupt most?", "a": "At night (TOP p100)."}
+    ],
+    "dent_ch14_shedding": [
+        {"q": "Where do osteoclasts sit?", "a": "Howship's lacunae (TPD p145)."},
+        {"q": "Most often retained primary tooth?", "a": "Upper lateral incisor (TPD p146)."},
+        {"q": "First sign of resorption?", "a": "4 to 5 years (TOP p101)."}
+    ],
+    "dent_ch14_chronology": [
+        {"q": "First primary tooth?", "a": "Mandibular central incisor, 6 months (TPD p147)."},
+        {"q": "Teeth in the jaws at 6 years?", "a": "48 (TPD p146)."},
+        {"q": "Upper permanent canine?", "a": "11 to 12 years (TPD p147)."}
+    ],
+    "dent_ch14_dental_age_factors": [
+        {"q": "Teeth used up to 9 years?", "a": "46, 44, 43, 11 (TOP p102)."},
+        {"q": "Teeth used from 10 years?", "a": "47, 44, 43, 13 (TOP p102)."},
+        {"q": "Syndrome with early eruption?", "a": "Turner's (TOP p102)."}
+    ],
     "ortho_ch37_removable_basics": [
         {"q": "First removable appliance?", "a": "Charles Hawley, 1908 (TPD p455)."},
         {"q": "Three parts?", "a": "Retentive, active, base plate (TPD p455-456)."},

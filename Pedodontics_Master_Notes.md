@@ -3,222 +3,1373 @@
 *Comprehensive Clinical Pedodontics Study Guide for Final-Year BDS (Year IV) Examinations based on primary references & Year IV University Blueprints*
 
 ## Curriculum Table of Contents
-1. [Child Psychology: Definitions, Aims, Classification of Theories and Approaches](#behav_ch18_definitions_theories) - *Behaviour Management*
-2. [Freud's Psychoanalytic (Psychosexual) Theory](#behav_ch18_freud) - *Behaviour Management*
-3. [Erikson's Psychosocial Theory (Theory of Developmental Tasks)](#behav_ch18_erikson) - *Behaviour Management*
-4. [Piaget's Theory of Cognitive Development](#behav_ch18_piaget) - *Behaviour Management*
-5. [Learning Theories: Classical Conditioning, Operant Conditioning and Social Learning](#behav_ch18_learning_theories) - *Behaviour Management*
-6. [Maslow's Hierarchy of Needs, Mahler's Theory and Comparison of Psychological Theories](#behav_ch18_maslow_mahler) - *Behaviour Management*
-7. [Emotional Development in Children: Emotions, Types of Cry and Anger](#behav_ch19_emotions) - *Behaviour Management*
-8. [Fear, Anxiety and Phobia: Definitions, Fear-related Patterns, Types and Development](#behav_ch19_fear_anxiety_phobia) - *Behaviour Management*
-9. [Dental Fear: Etiology, Determinants, Prevalence and Management](#behav_ch19_dental_fear) - *Behaviour Management*
-10. [Self-report Dental Anxiety Scales: DAS, MDAS, DFS, CFSS-DS, DAQ and STAI](#behav_ch20_self_report_scales) - *Behaviour Management*
-11. [Observational and Picture Scales: Venham, Facial Image Scale, Smiley Faces, Anxiety Thermometer and Dental Fear Picture Test](#behav_ch20_observational_picture_scales) - *Behaviour Management*
-12. [Behaviour Management: Definitions, Objectives and Word Pictures of the Preschool Child](#behav_ch21_definitions_word_pictures) - *Behaviour Management*
-13. [Factors Influencing Child Behaviour in the Dental Office and the Role of the Dentist](#behav_ch21_factors_dentist_role) - *Behaviour Management*
-14. [Maternal Influence, Parental Presence and Parent-Child Separation](#behav_ch21_maternal_influence) - *Behaviour Management*
-15. [Classification of Child Behaviour in the Dental Office: Frankl, Wright, Lampshire, Wilson and Pinkham](#behav_ch21_classification_behaviour) - *Behaviour Management*
-16. [Behaviour Management Techniques: Classification, Preappointment Modification, Communication and Tell-Show-Do](#behav_ch21_communication_tsd) - *Behaviour Management*
-17. [Behaviour Modification: Desensitization, Modeling, Behaviour Shaping, Contingency Management and Retraining](#behav_ch21_behaviour_modification) - *Behaviour Management*
-18. [Distraction, Coping, Audio Analgesia, Biofeedback, Humor and Hypnosis](#behav_ch21_distraction_coping_hypnosis) - *Behaviour Management*
-19. [Voice Control, Hand Over Mouth Exercise and Protective Stabilization](#behav_ch21_voice_control_home_restraint) - *Behaviour Management*
-20. [Conscious Sedation: Definitions, Objectives, Patient Selection and Clinical Guidelines](#behav_ch22_definitions_guidelines) - *Behaviour Management*
-21. [Routes of Conscious Sedation and Table of Oral, Intramuscular and Intravenous Agents](#behav_ch22_routes_sedation) - *Behaviour Management*
-22. [Nitrous Oxide-Oxygen Inhalation Sedation (Relative Analgesia)](#behav_ch22_nitrous_oxide) - *Behaviour Management*
-23. [Drugs Used for Conscious Sedation: Opioids, Benzodiazepines, Barbiturates, Chloral Hydrate, Propofol and Ketamine](#behav_ch22_sedative_drugs) - *Behaviour Management*
-24. [Reversal Agents and Complications of Moderate and Deep Sedation](#behav_ch22_reversal_complications) - *Behaviour Management*
-25. [General Anesthesia and Premedication for the Child Dental Patient](#behav_ch22_general_anesthesia) - *Behaviour Management*
-26. [The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations](#behav_ch23_dentally_handicapped_shcn) - *Behaviour Management*
-27. [Behavior Management of the Child with Mental Retardation and Cerebral Palsy](#behav_ch23_mental_retardation_cerebral_palsy) - *Behaviour Management*
-28. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
-29. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
-30. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
-31. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
-32. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
-33. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
-34. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
-35. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
-36. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
-37. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
-38. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
-39. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
-40. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
-41. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
-42. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
-43. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
-44. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
-45. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
-46. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
-47. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
-48. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
-49. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
-50. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
-51. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
-52. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
-53. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
-54. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
-55. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
-56. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
-57. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
-58. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
-59. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
-60. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
-61. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
-62. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
-63. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
-64. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
-65. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
-66. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
-67. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
-68. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
-69. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
-70. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
-71. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
-72. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
-73. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
-74. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
-75. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
-76. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
-77. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
-78. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
-79. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
-80. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
-81. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
-82. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
-83. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
-84. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
-85. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
-86. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
-87. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
-88. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
-89. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
-90. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
-91. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
-92. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
-93. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
-94. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
-95. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
-96. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
-97. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
-98. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
-99. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
-100. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
-101. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
-102. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
-103. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
-104. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
-105. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
-106. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
-107. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
-108. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
-109. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
-110. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
-111. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
-112. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
-113. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
-114. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
-115. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
-116. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
-117. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
-118. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
-119. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
-120. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
-121. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
-122. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
-123. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
-124. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
-125. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
-126. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
-127. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
-128. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
-129. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
-130. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
-131. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-132. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
-133. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
-134. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
-135. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
-136. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
-137. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
-138. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
-139. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
-140. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
-141. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
-142. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
-143. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
-144. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
-145. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
-146. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-147. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
-148. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
-149. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
-150. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
-151. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
-152. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
-153. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
-154. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
-155. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
-156. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
-157. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
-158. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
-159. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
-160. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
-161. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
-162. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
-163. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
-164. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
-165. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
-166. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
-167. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
-168. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
-169. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
-170. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
-171. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
-172. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
-173. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
-174. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
-175. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
-176. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
-177. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
-178. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
-179. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
-180. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
-181. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
-182. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
-183. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-184. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
-185. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
-186. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
-187. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
-188. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
-189. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
-190. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
-191. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-192. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-193. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-194. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-195. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-196. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-197. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-198. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-199. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-200. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-201. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-202. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-203. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-204. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-205. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-206. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-207. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-208. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-209. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-210. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-211. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-212. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-213. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-214. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-215. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-216. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+1. [Evolution of Dentition and Development of Teeth](#dent_ch14_evolution_development) - *Developing Dentition*
+2. [Tooth Eruption: Definitions, Phases and Tissue Changes](#dent_ch14_eruption_phases) - *Developing Dentition*
+3. [Theories of Tooth Eruption and Eruption Rhythm](#dent_ch14_eruption_theories) - *Developing Dentition*
+4. [Shedding of Deciduous Teeth](#dent_ch14_shedding) - *Developing Dentition*
+5. [Chronology of the Human Dentition](#dent_ch14_chronology) - *Developing Dentition*
+6. [Dental Age and Factors Affecting Development of the Dentition](#dent_ch14_dental_age_factors) - *Developing Dentition*
+7. [Child Psychology: Definitions, Aims, Classification of Theories and Approaches](#behav_ch18_definitions_theories) - *Behaviour Management*
+8. [Freud's Psychoanalytic (Psychosexual) Theory](#behav_ch18_freud) - *Behaviour Management*
+9. [Erikson's Psychosocial Theory (Theory of Developmental Tasks)](#behav_ch18_erikson) - *Behaviour Management*
+10. [Piaget's Theory of Cognitive Development](#behav_ch18_piaget) - *Behaviour Management*
+11. [Learning Theories: Classical Conditioning, Operant Conditioning and Social Learning](#behav_ch18_learning_theories) - *Behaviour Management*
+12. [Maslow's Hierarchy of Needs, Mahler's Theory and Comparison of Psychological Theories](#behav_ch18_maslow_mahler) - *Behaviour Management*
+13. [Emotional Development in Children: Emotions, Types of Cry and Anger](#behav_ch19_emotions) - *Behaviour Management*
+14. [Fear, Anxiety and Phobia: Definitions, Fear-related Patterns, Types and Development](#behav_ch19_fear_anxiety_phobia) - *Behaviour Management*
+15. [Dental Fear: Etiology, Determinants, Prevalence and Management](#behav_ch19_dental_fear) - *Behaviour Management*
+16. [Self-report Dental Anxiety Scales: DAS, MDAS, DFS, CFSS-DS, DAQ and STAI](#behav_ch20_self_report_scales) - *Behaviour Management*
+17. [Observational and Picture Scales: Venham, Facial Image Scale, Smiley Faces, Anxiety Thermometer and Dental Fear Picture Test](#behav_ch20_observational_picture_scales) - *Behaviour Management*
+18. [Behaviour Management: Definitions, Objectives and Word Pictures of the Preschool Child](#behav_ch21_definitions_word_pictures) - *Behaviour Management*
+19. [Factors Influencing Child Behaviour in the Dental Office and the Role of the Dentist](#behav_ch21_factors_dentist_role) - *Behaviour Management*
+20. [Maternal Influence, Parental Presence and Parent-Child Separation](#behav_ch21_maternal_influence) - *Behaviour Management*
+21. [Classification of Child Behaviour in the Dental Office: Frankl, Wright, Lampshire, Wilson and Pinkham](#behav_ch21_classification_behaviour) - *Behaviour Management*
+22. [Behaviour Management Techniques: Classification, Preappointment Modification, Communication and Tell-Show-Do](#behav_ch21_communication_tsd) - *Behaviour Management*
+23. [Behaviour Modification: Desensitization, Modeling, Behaviour Shaping, Contingency Management and Retraining](#behav_ch21_behaviour_modification) - *Behaviour Management*
+24. [Distraction, Coping, Audio Analgesia, Biofeedback, Humor and Hypnosis](#behav_ch21_distraction_coping_hypnosis) - *Behaviour Management*
+25. [Voice Control, Hand Over Mouth Exercise and Protective Stabilization](#behav_ch21_voice_control_home_restraint) - *Behaviour Management*
+26. [Conscious Sedation: Definitions, Objectives, Patient Selection and Clinical Guidelines](#behav_ch22_definitions_guidelines) - *Behaviour Management*
+27. [Routes of Conscious Sedation and Table of Oral, Intramuscular and Intravenous Agents](#behav_ch22_routes_sedation) - *Behaviour Management*
+28. [Nitrous Oxide-Oxygen Inhalation Sedation (Relative Analgesia)](#behav_ch22_nitrous_oxide) - *Behaviour Management*
+29. [Drugs Used for Conscious Sedation: Opioids, Benzodiazepines, Barbiturates, Chloral Hydrate, Propofol and Ketamine](#behav_ch22_sedative_drugs) - *Behaviour Management*
+30. [Reversal Agents and Complications of Moderate and Deep Sedation](#behav_ch22_reversal_complications) - *Behaviour Management*
+31. [General Anesthesia and Premedication for the Child Dental Patient](#behav_ch22_general_anesthesia) - *Behaviour Management*
+32. [The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations](#behav_ch23_dentally_handicapped_shcn) - *Behaviour Management*
+33. [Behavior Management of the Child with Mental Retardation and Cerebral Palsy](#behav_ch23_mental_retardation_cerebral_palsy) - *Behaviour Management*
+34. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
+35. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
+36. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
+37. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
+38. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
+39. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
+40. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
+41. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
+42. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
+43. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
+44. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
+45. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
+46. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
+47. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
+48. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
+49. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
+50. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
+51. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
+52. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
+53. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
+54. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
+55. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
+56. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
+57. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
+58. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
+59. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
+60. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
+61. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
+62. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
+63. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
+64. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
+65. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
+66. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
+67. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
+68. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
+69. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
+70. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
+71. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
+72. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
+73. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
+74. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
+75. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
+76. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
+77. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
+78. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
+79. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
+80. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
+81. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
+82. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
+83. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
+84. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
+85. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
+86. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
+87. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
+88. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
+89. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
+90. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
+91. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
+92. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
+93. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
+94. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
+95. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
+96. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
+97. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
+98. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
+99. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
+100. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
+101. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
+102. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
+103. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
+104. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
+105. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
+106. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
+107. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
+108. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
+109. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
+110. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
+111. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
+112. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
+113. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
+114. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
+115. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
+116. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
+117. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
+118. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
+119. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
+120. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
+121. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
+122. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
+123. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
+124. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
+125. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
+126. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
+127. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
+128. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
+129. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
+130. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
+131. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
+132. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
+133. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
+134. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
+135. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
+136. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
+137. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
+138. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+139. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+140. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+141. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+142. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+143. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+144. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
+145. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
+146. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
+147. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
+148. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
+149. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
+150. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
+151. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
+152. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
+153. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+154. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+155. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
+156. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
+157. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
+158. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
+159. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
+160. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
+161. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
+162. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
+163. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
+164. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
+165. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
+166. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
+167. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
+168. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
+169. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
+170. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
+171. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
+172. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
+173. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
+174. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
+175. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
+176. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
+177. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
+178. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
+179. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
+180. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
+181. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
+182. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
+183. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
+184. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
+185. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
+186. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
+187. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
+188. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
+189. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
+190. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+191. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+192. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+193. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+194. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
+195. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
+196. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
+197. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
+198. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+199. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+200. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+201. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+202. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+203. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+204. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+205. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+206. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+207. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+208. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+209. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+210. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+211. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+212. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+213. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+214. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+215. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+216. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+217. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+218. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+219. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+220. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+221. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+222. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+
+---
+
+<a id='dent_ch14_evolution_development'></a>
+## Evolution of Dentition and Development of Teeth
+**Category:** Developing Dentition | **Standard:** Short Notes Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Dentition means a set of teeth (TOP Reference, p92).
+- Four stages of tooth evolution: haplodont, triconodont, tritubercular, quadritubercular (TOP p92).
+- Human teeth are thecodont, diphyodont and heterodont (TOP p93).
+- Dental formula: original mammal 44 teeth; man 32 permanent and 20 deciduous (TOP p93-94).
+- The theory of trituberculy is the widely accepted theory of the origin of teeth (TOP p94).
+- Odontogenic epithelium can be identified in the 28 to 30 day embryo (TOP p94).
+- Nolla (1952) grades tooth development from 1 to 10; stage 6 is crown completed (TOP p96).
+
+> [!TIP]
+> **Clinical Pearl:** Nolla's stages are read on a radiograph: crown complete is stage 6, and one-third and two-thirds of the root are stages 7 and 8 (TOP p96).
+
+> [!NOTE]
+> **Layman's Intuition — From One Spike to a Grinding Stone:**
+> A single spike can only stab. Add more points and a flat top, and the same tool can grind.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the evolution of the human dentition and the stages of development of a tooth.
+* **Short Notes (5 Marks each):** (a) Stages of tooth evolution; (b) Nolla's stages; (c) Theories of origin of teeth.
+* **Brief Answers (2 Marks each):** (1) Define dentition; (2) Thecodont; (3) Diphyodont; (4) Dental formula of man; (5) Parts of a tooth germ.
+
+
+#### 2. Definitions and Terms
+
+* **Dentition:** "Dentition means a set of teeth" *(TOP Reference, p92)*.
+* **Teeth in the dental arch:** "used to designate the natural teeth in position in their alveoli" *(TOP p92)*.
+
+| Basis | Term | Meaning | Example given | Source |
+| :--- | :--- | :--- | :--- | :--- |
+| **Attachment to the jaw** | Acrodont | Attached by a connective tissue | | TOP p93 |
+| | Pleurodont | Set inside the jaws | | TOP p93 |
+| | **Thecodont** | Inserted in a bony socket | | TOP p93 |
+| **Successive sets** | Polyphyodont | Replaced throughout life | Shark | TOP p93 |
+| | **Diphyodont** | Two sets of teeth | Human being | TOP p93 |
+| | Monophyodont | One set of teeth | Sheep, goat | TOP p93 |
+| **Shape** | Homodont | A single type of teeth | | TOP p93 |
+| | **Heterodont** | Various types of teeth | Human being | TOP p93 |
+
+
+#### 3. Evolutionary Concept
+
+*(TOP Reference, p92)*
+
+From reptile to mammal the dentition went from **polyphyodont to diphyodont**, and from **homodont to heterodont** (incisors, canines, premolars and molars). Teeth and bones had to develop somewhat synchronously so that occlusion could function. The number of cranial and facial bones was reduced by loss or fusion, and the dental formula changed.
+
+| Stage | Tooth form | Jaw action | Source |
+| :--- | :--- | :--- | :--- |
+| **1. Reptilian (haplodont)** | Simplest form: single cone; many teeth in both jaws | Limited to a **single hinge** movement | TOP p92 |
+| **2. Early mammalian (triconodont)** | Three cusps **in line**: the larger, anthropologically original cusp in the center, a smaller one in front and one behind | | TOP p92 |
+| **3. Triangular (tritubercular)** | Three cusps rearranged to a three-cornered shape | Teeth still **by-pass** each other when the jaw opens or closes; dogs and other carnivores | TOP p92 |
+| **4. Quadritubercular** | A **projection** on the triangular form that finally occludes with the antagonist of the opposing jaw | Articulation of the jaws changed to suit the new tooth form | TOP p92-93 |
+
+**Closest to man:** the anthropoid apes, that is chimpanzee, gibbon, gorilla and orangutan. Individual tooth shapes are very close to human; development of the **canines, arch form and jaws** is quite different *(TOP p93)*.
+
+
+#### 4. Evolutionary Trends in Primates and Modern Man
+
+*(TOP Reference, p93)*
+
+1. **Shortening of the jaw**, due to smaller olfactory organs, upright body position and the wide angle of the head to the body.
+2. **Decrease in tooth size** to fit these jaws, with later elimination of some teeth.
+3. Progressive **shortening of the arch in front** with relative **widening**.
+4. **Canines** reduced in size.
+5. **Lower premolar** crowns became more symmetrical, from oval.
+6. **First molars** became the dominant cheek teeth.
+7. In the upper second and third molars the **distolingual cusp** reduced and often disappeared.
+8. **Third molars**, once larger than the first molars, were reduced and often eliminated.
+
+**In modern man**
+
+* The **tooth-bearing portion of the face** is smaller, partly because teeth are smaller.
+* In some primitive and prehistoric skulls the second permanent molar is described as usually succeeding the first molar *(wording as printed)*.
+* The occlusal length of the lower molars is reduced, and the **ramus width** is reduced even more, to less than the occlusal length of the lower molars.
+
+
+#### 5. Dental Formula
+
+| Dentition | Incisors | Canine | Premolars | Molars | Total | Source |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Original mammal, permanent** | 3/3 | 1/1 | 4/4 | 3/3 | 11/11 x 2 = **44** | TOP p93 |
+| **Original mammal, deciduous** | 2/2 | 1/1 | none | 2/2 | 5/5 x 2 = **20** | TOP p93 |
+| **Man, permanent** | 2/2 | 1/1 | 2/2 | 3/3 | 8/8 x 2 = **32** | TOP p94 |
+| **Man, deciduous** | 2/2 | 1/1 | none | 2/2 | 5/5 x 2 = **20** | TOP p94 |
+
+
+#### 6. Theories of the Origin of Teeth
+
+Each tooth, primary or permanent, is believed to develop from the epithelial primary germ cell *(TOP Reference, p94)*.
+
+| Theory | Statement |
+| :--- | :--- |
+| **Concrescence** | Mammalian teeth were produced by **fusion of two or more primitive conical teeth**; each tubercle with its root was once a single tooth |
+| **Trituberculy** | Each mammalian tooth came from **a single reptilian tooth** by secondary differentiation of tubercles and roots. **Widely accepted** |
+| **Multituberculy** | The mammalian dentition is the result of **reduction and condensation** of primitive tuberculate teeth |
+
+
+#### 7. Prenatal Development of Teeth
+
+The primitive oral cavity (**stomatodeum**) and perforation of the buccopharyngeal membrane depend on contact between the oral ectoderm and the pharyngeal ectoderm *(as printed)*. The odontogenic epithelium comes from this ectoderm. Ectoderm, ectomesenchyme and mesoderm all take part, through **ectodermal-ectomesenchymal** and **ectomesenchymal-mesodermal** interactions *(TOP Reference, p94)*.
+
+| Age | Event | Source |
+| :--- | :--- | :--- |
+| **28 to 30 days** (ovulation age) | Epithelium proliferates and thickens on the inferior border of the maxillary process and the superior borders of the mandibular arches, forming the lateral margins of the stomatodeum | TOP p94 |
+| **30 to 32 days** | Odontogenic epithelium 3 to 4 cells thick; cells ovoid to cuboid with little cytoplasm | TOP p94 |
+| **32 to 34 days** | Mesenchyme beneath becomes distinct; the epithelium invaginates into a **dental lamina**, from which tooth buds arise | TOP p94 |
+| **4th week** | Dental lamina formation commences; buds of the deciduous teeth begin about **two weeks later**. The lamina marks out the future dental arches | TOP p95 |
+| **14th intrauterine week** | Mineralization of the deciduous teeth begins, with the **central incisors** | TOP p95 |
+| **4th and 5th intrauterine months** | Permanent tooth buds appear | TOP p95 |
+| **Around birth** | Mineralization of the permanent teeth begins, with the **first permanent molar** | TOP p95 |
+
+
+#### 8. Stages of Tooth Bud Development
+
+**Life cycle of a tooth** *(TOP Reference, p95, Fig. 3.1)*
+
+| Developmental stage | Histological stage | Period |
+| :--- | :--- | :--- |
+| **Initiation** | Bud stage | Growth |
+| **Proliferation** | Cap stage | Growth |
+| **Histodifferentiation and morphodifferentiation** | Bell stage | Growth |
+| **Apposition** | | Calcification |
+| **Before and after emergence** | | Eruption |
+
+**Timing of initiation, as printed** *(TOP p95)*: deciduous teeth, 5th month in utero; permanent teeth, 6th month; accessional teeth, from the 4th month in utero to 4 to 5 years.
+
+**Internal conflict in TOP:** the same page puts the deciduous buds about two weeks after the 4th week, and the permanent buds in the 4th and 5th intrauterine months. The "5th month" for deciduous initiation is therefore a probable misprint.
+
+**Tooth germ: three parts** *(TOP p95)*
+
+| Part | Derived from | Produces |
+| :--- | :--- | :--- |
+| **Enamel organ** | Oral ectoderm | Enamel |
+| **Dental papilla** | Mesenchyme | Dentin and pulp |
+| **Dental sac** | Mesenchyme | Cementum and periodontal ligament |
+
+* The basic shape of the crown is fixed at the **morphodifferentiation** stage.
+* Enamel formation stops when the crown is complete; dentin formation continues with the root.
+* Cementum on the root dentin holds the periodontal fibers that attach the tooth to its socket.
+* Mineralization starts once histodifferentiation has gone far enough.
+
+
+#### 9. Nolla's Stages (1952)
+
+| Stage | Finding | Stage | Finding |
+| :--- | :--- | :--- | :--- |
+| **1** | Absence of crypt *(as printed)* | **6** | **Crown completed** |
+| **2** | Initial calcification | **7** | One-third of root completed |
+| **3** | One-third of crown completed | **8** | Two-thirds of root completed |
+| **4** | Two-thirds of crown completed | **9** | Root almost completed |
+| **5** | Crown almost completed | **10** | **Apical end of root completed** |
+
+*(TOP Reference, p96, Fig. 3.2)*
+
+**Extra, not in the source:** Nolla's scale is usually quoted with stage **0** as absence of crypt and stage **1** as presence of crypt. TOP prints "1 - Abscence of crypt", yet draws a crypt beside it.
+
+
+#### 10. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** man is thecodont, diphyodont and heterodont *(TOP p93)*.
+* **Catch question:** which part of the tooth germ is ectodermal? The **enamel organ** *(TOP p95)*.
+* **Catch question:** which stage fixes crown shape? **Morphodifferentiation** *(TOP p95)*.
+* **Catch question:** which permanent tooth mineralizes first? The **first molar**, around birth *(TOP p95)*.
+
+
+#### 11. Must-Draw Diagram: Nolla's Stages
+
+Draw a row of teeth from crypt to closed apex and number them 1 to 10. Mark stage 6 (crown complete) and stage 10 (apex closed). View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three Theories of the Origin of Teeth (TOP p94)
+
+| Feature | Concrescence | Trituberculy | Multituberculy |
+| --- | --- | --- | --- |
+| Starting point | Several conical teeth | One reptilian tooth | Tuberculate teeth |
+| Process | Fusion | Secondary differentiation | Reduction and condensation |
+| Status | Reported | Widely accepted | Reported |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Row of teeth showing Nolla's ten stages with stage 6 (crown completed) and stage 10 (apex completed) marked.
+
+
+### High-Yield Viva Voce Pearls
+- Define dentition. (Answer: A set of teeth [TOP p92].)
+- Name the four stages of tooth evolution. (Answer: Haplodont, triconodont, tritubercular, quadritubercular [TOP p92].)
+- What does thecodont mean? (Answer: Teeth inserted in a bony socket [TOP p93].)
+- What does diphyodont mean? (Answer: Two sets of teeth, as in man [TOP p93].)
+- Give an example of a polyphyodont animal. (Answer: Shark [TOP p93].)
+- How many teeth had the original mammal? (Answer: 44 [TOP p93].)
+- Which theory of origin is widely accepted? (Answer: Trituberculy [TOP p94].)
+- When can odontogenic epithelium first be identified? (Answer: In the 28 to 30 day embryo [TOP p94].)
+- What does the dental sac produce? (Answer: Cementum and periodontal ligament [TOP p95].)
+- When do deciduous teeth begin to mineralize? (Answer: 14th intrauterine week, central incisors first [TOP p95].)
+- What is Nolla's stage 6? (Answer: Crown completed [TOP p96].)
+- What is Nolla's stage 8? (Answer: Two-thirds of root completed [TOP p96].)
+- Which cusp of the upper second and third molars tends to disappear? (Answer: Distolingual [TOP p93].)
+
+
+---
+
+<a id='dent_ch14_eruption_phases'></a>
+## Tooth Eruption: Definitions, Phases and Tissue Changes
+**Category:** Developing Dentition | **Standard:** Long Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Eruption comes from the Latin erumpere, to break out (TPD Reference, p140; TOP Reference, p98).
+- Three phases: pre-eruptive, eruptive (prefunctional) and posteruptive (functional) (TPD p140).
+- Eruptive movement begins with the onset of root formation (TPD p140).
+- Pre-eruptive movement is bodily or eccentric (TPD p140).
+- Noyes and Schour give six anatomic stages (TPD p141).
+- The gubernacular cord guides the tooth to the mucosa (TPD p141).
+- TOP divides eruption into pre-emergent and post-emergent stages with six phases (TOP p98-99).
+
+> [!TIP]
+> **Clinical Pearl:** At clinical emergence the root is only about three quarters formed (TOP p102), and root completion takes another 1 to 1.5 years in deciduous and 2 to 3 years in permanent teeth (TPD p143).
+
+> [!NOTE]
+> **Layman's Intuition — A Lift with a Guide Rail:**
+> The tooth is the lift, the gubernacular cord is the rail, and the bony ladder fills in the floor beneath as it rises.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define eruption. Explain the pattern of tooth movements and discuss the changes that take place in the tissues during eruption of a tooth (*TPD questionnaire, p150*).
+* **Short Notes (5 Marks each):** (a) Anatomic stages of tooth eruption (*TPD questionnaire, p150*); (b) Gubernacular cord; (c) Posteruptive tooth movement.
+* **Brief Answers (2 Marks each):** (1) Define eruption; (2) Eccentric movement; (3) Bony ladder; (4) Mesial drift; (5) Continuously invested teeth.
+
+
+#### 2. Definitions
+
+| Author | Definition | Source |
+| :--- | :--- | :--- |
+| **Word meaning** | "The word eruption properly refers to the cutting of the tooth through the gum. It is derived from the Latin word erumpere, meaning 'to break out'." | TPD Reference, p140 |
+| **Maury Massler and Schour (1941)** | "a process whereby the forming tooth migrates from its intraosseous location in the jaw to its functional position within the oral cavity." | TPD p140 |
+| **Osborne** | "the axial movement of the tooth which brings the crown of the tooth from its developmental position within the bone of the jaw to its functional position in the occlusal plane." | TPD p140 |
+| **James K Avery** | "the movement of the teeth through the bone of the jaws and the overlying mucosa to appear and function in the oral cavity." | TPD p140 |
+| **TOP** | "the movement of the tooth from its position within the jaws to its functional position in an occlusal plane, in vertical/axial direction." | TOP Reference, p98 |
+
+* **Emergence** through the gingiva is the first clinical sign of eruption.
+* Eruption is only part of physiologic tooth movement: teeth also move to hold their place in the growing jaws and to compensate for masticatory wear *(TPD p140)*.
+
+
+#### 3. Types of Eruption in Animals and Man
+
+*(TOP Reference, p98)*
+
+| Type | Features | Example |
+| :--- | :--- | :--- |
+| **Continuously growing** | Formation and eruption throughout life from a proliferative base; crown and root look alike; extensive wear. Eruption is rapid and speeds up if wear increases or the antagonist is removed | Incisors of rodents and lagomorphs *(printed "lyomorphs")* |
+| **Continuously extruding** | Teeth stop forming when the root is complete; moderate wear. Clinical crown height is kept by eruption and **apical migration of the attachment, without alveolar bone deposition**; the tooth finally loosens and exfoliates | Cheek teeth of cattle and sheep |
+| **Continuously invested** | Formation stops after a set amount of root; the **alveolar bone remodels with eruption**. With normal attrition and no periodontal disease the clinical crown shortens and the tooth brings the bone with it | **Human teeth** |
+
+
+#### 4. Phase 1: Pre-eruptive Phase
+
+*(TPD Reference, p140)*
+
+* Preparatory to the eruptive phase: movement of the developing tooth germs within the alveolar processes **before root formation**.
+* The tooth moves in two ways to keep its position in the expanding jaws:
+
+| Movement | What happens |
+| :--- | :--- |
+| **Bodily** | The **entire germ** moves continuously as the jaw grows; bone resorbs in front of it and is laid down behind it |
+| **Eccentric** | Relative growth of **one part** while the rest stays constant, for example the root elongates but the crown does not enlarge. The crown keeps a constant relation to the bone while alveolar height compensates for root growth |
+
+**Relation of the permanent germs**
+
+* **Early:** permanent successors lie **lingual and near the occlusal level** of the primary teeth.
+* **End of the phase:** lingual and near the **apical third** of the primary anterior teeth.
+* The change is mainly due to eruption of the primary teeth with increase in height of the supporting tissues.
+* **Permanent molars** have no primary predecessors and so no such relationship.
+
+
+#### 5. Phase 2: Eruptive (Prefunctional) Phase
+
+Begins with the **initiation of root formation** and ends when the teeth reach **occlusal contact** *(TPD Reference, p141)*.
+
+**Anatomic stages (Noyes and Schour)** *(TPD p141)*
+
+| Stage | Event |
+| :--- | :--- |
+| **I** | Preparatory stage: opening of the bone crypt |
+| **II** | Migration of the tooth toward the oral epithelium |
+| **III** | Emergence of the crown tip: beginning of clinical eruption |
+| **IV** | First occlusal contact |
+| **V** | Full occlusal contact |
+| **VI** | Continuous eruption |
+
+**Steps of eruption** *(TPD flow chart 14.1, p141)*
+
+1. Roots begin to form by proliferation of the epithelial root sheath and the mesenchyme of the dental papilla and follicle.
+2. The tooth moves through the bone of the crypt and the connective tissue of the oral mucosa.
+3. The **reduced enamel epithelium** over the crown contacts the oral epithelium.
+4. The reduced enamel epithelium proliferates and forms a thin attachment with the oral epithelium.
+5. The crown tip enters the mouth by degenerating the membrane and breaking through the center of the **double-layered epithelium**.
+6. The crown erupts further; the lateral border of the oral mucosa becomes the **dentogingival junction**.
+7. The reduced enamel epithelium, now a cuff, is called the **junctional or attachment epithelium**.
+8. Active eruption exposes more of the clinical crown.
+9. The attachment epithelium separates from the crown and shifts apically.
+
+
+#### 6. Changes in the Tissues Overlying the Tooth
+
+*(TPD Reference, p141-142)*
+
+* The connective tissue of the **dental follicle** alters first, to form a pathway.
+* Histologically the pathway is a zone of **decreased and degenerated** fibers, cells, blood vessels and terminal nerves, probably from loss of blood supply and release of enzymes.
+* It becomes an **inverted funnel-shaped** area with follicle fibers directed towards the mucosa: the **gubernacular cord**, which guides the tooth.
+* **Osteoclasts** resorb part of the overlying bony crypt. The pathway starts small and widens.
+* Near the mucosa, the reduced enamel epithelium meets the oral epithelium; the two **proliferate and fuse** into one membrane.
+* Further movement stretches and thins the membrane, and the mucosa **blanches** from lack of blood supply.
+* The erupting tooth may stay still for a few days and then move again, so the supporting tissues can adjust.
+* Each movement exposes more crown and separates more attachment epithelium from the enamel.
+
+
+#### 7. Changes in the Tissues around the Tooth
+
+*(TPD Reference, p142)*
+
+* The follicle is at first delicate connective tissue; **collagen fibers** become prominent between the forming root *(printed "knot")* and the alveolar bone.
+* The first periodontal bundles appear at the **cervical area of the root**, angled coronally to the alveolar process. Bone fills in to fit the smaller root diameter.
+* More bundles form along the root and are populated by **fibroblasts and myofibroblasts**, which can contract.
+* Fibers attach to root and bone as **cementogenesis** proceeds; some release as the tooth moves and then **reattach**, so the same fibers stabilize the tooth throughout.
+* Alveolar bone grows in height and changes shape to accommodate the crown.
+
+
+#### 8. Changes in the Tissues Underlying the Tooth
+
+*(TPD Reference, p143)*
+
+* Changes occur in the soft tissue and **fundic bone** (bone around the root apex).
+* Space for the root comes mainly from occlusal movement of the crown and increase in alveolar height, so fundic changes are largely **compensatory** to root lengthening.
+* In the pre-eruptive and early eruptive phase, follicular fibroblasts and fibers lie **parallel to the base of the root**.
+* The tooth moves **faster in prefunctional eruption** than at any other time. Fine trabeculae in the fundic area support the apex: the **bony ladder**, which becomes denser as plates of bone and connective tissue alternate.
+* When the tooth reaches occlusion, about **one-third of the enamel** is still covered by gingiva and the root is incomplete. The ladder is resorbed one plate at a time to make room for the root tip.
+* **Root completion after function begins:** 1 to 1.5 years in deciduous teeth, 2 to 3 years in permanent teeth.
+
+
+#### 9. Phase 3: Posteruptive (Functional) Phase
+
+Begins when the teeth reach occlusion and lasts as long as the tooth is in the mouth *(TPD Reference, p143)*.
+
+* The alveolar process gains height and the roots continue to grow; teeth keep moving occlusally.
+* The most marked changes come as occlusion is established: bone density rises and the **principal fibers** separate into groups around the gingival third, alveolar crest and root surface.
+* Fiber bundles thicken from delicate, five groups of fibers to heavy, stable bundles.
+* **Attrition:** teeth erupt slightly to make up for lost tooth and prevent overclosure. With excessive wear, **cementum** is deposited on the apical third and in the furcation, with some bone at the crests.
+* **Mesial drift:** teeth also move anteriorly, with bone **resorption on the mesial** wall and **apposition on the distal** wall of the socket.
+
+**Three purposes:** to accommodate the growing jaws, to compensate for occlusal wear, and to accommodate interproximal wear.
+
+
+#### 10. TOP's Two Stages and Six Phases
+
+*(TOP Reference, p98-99)*
+
+| Stage | Phase | Features |
+| :--- | :--- | :--- |
+| **Pre-emergent** | 1. Follicular phase | Follicle enlarges concentrically, may move slightly facially; little or no eruptive movement |
+| | 2. Pre-emergent spurt | Starts when the crown is complete and the root begins |
+| **Post-emergent** | 3. Prefunctional eruptive spurt | Tooth emerges and moves to occlusal contact, about **4 mm in 14 weeks** |
+| | 4. Juvenile occlusal equilibrium | Slower |
+| | 5. Circumpubertal eruptive spurt | Slower than the prefunctional spurt |
+| | 6. Adult occlusal equilibrium | Slower |
+
+In function, teeth erupt at the **same rate as vertical growth of the jaws**, unless occlusal wear or loss of the opposing tooth allows more.
+
+
+#### 11. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** when does eruption begin? With the **onset of root formation**, not with emergence *(TPD p140)*.
+* **Catch question:** which stage of Noyes and Schour is clinical eruption? **Stage III** *(TPD p141)*.
+* **Catch question:** what is seen on the mesial wall in mesial drift? **Resorption** *(TPD p143)*.
+* **Conflict:** root completion after eruption is 1 to 1.5 years (deciduous) and 2 to 3 years (permanent) in TPD *(p143)*; 1 year and 3 years in TOP *(p98)*.
+
+
+#### 12. Must-Draw Diagram: Path of an Erupting Tooth
+
+Draw the tooth in its crypt, under the mucosa with the gubernacular cord, emerging, and in occlusion. Label the phases and the bony ladder. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three Phases of Tooth Movement (TPD p140-143)
+
+| Feature | Pre-eruptive | Eruptive | Posteruptive |
+| --- | --- | --- | --- |
+| Begins | Developing tooth germ | Root formation begins | Occlusal contact |
+| Ends | Start of root formation | Occlusal contact | Loss of the tooth |
+| Movement | Bodily and eccentric | Occlusal, fastest | Slow occlusal and mesial drift |
+| Key tissue change | Crypt resorbs in front, forms behind | Gubernacular cord, bony ladder | Principal fibers mature |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four positions of an erupting tooth with the gubernacular cord, fused epithelium, bony ladder and occlusal contact labelled.
+
+
+### High-Yield Viva Voce Pearls
+- What does erumpere mean? (Answer: To break out [TPD p140].)
+- Define eruption as given by Massler and Schour. (Answer: A process whereby the forming tooth migrates from its intraosseous location in the jaw to its functional position within the oral cavity [TPD p140].)
+- Name the three phases of tooth movement. (Answer: Pre-eruptive, eruptive and posteruptive [TPD p140].)
+- What is eccentric movement? (Answer: Relative growth of one part of the tooth while the rest stays constant [TPD p140].)
+- Who gave the anatomic stages of eruption? (Answer: Noyes and Schour [TPD p141].)
+- What is the gubernacular cord? (Answer: Inverted funnel-shaped altered tissue over the tooth, with follicle fibers directed to the mucosa, that guides eruption [TPD p141].)
+- Why does the mucosa blanch before emergence? (Answer: Lack of blood supply as it is stretched and thinned [TPD p142].)
+- What is the bony ladder? (Answer: Alternate plates of bone and connective tissue in the fundic area under an erupting tooth [TPD p143].)
+- How much enamel is covered when the tooth reaches occlusion? (Answer: About one-third [TPD p143].)
+- What is mesial drift? (Answer: Anterior movement of teeth with resorption on the mesial and apposition on the distal socket wall [TPD p143].)
+- What type of eruption do human teeth show? (Answer: Continuously invested [TOP p98].)
+- How fast is prefunctional eruption? (Answer: About 4 mm in 14 weeks [TOP p99].)
+- What does reduced enamel epithelium become? (Answer: The junctional or attachment epithelium [TPD p141].)
+
+
+---
+
+<a id='dent_ch14_eruption_theories'></a>
+## Theories of Tooth Eruption and Eruption Rhythm
+**Category:** Developing Dentition | **Standard:** Long Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Hunter in 1778 attributed eruption to root elongation (TPD Reference, p143).
+- TPD tabulates thirteen theories, each with evidence for or against (TPD p144).
+- Most comprehensive: bony remodeling and periodontal ligament traction (TPD p150).
+- The dental follicle is essential: without it no eruptive pathway forms (TPD p144).
+- A metal or silicone replica erupts if the follicle is kept (TPD p144).
+- TGF beta 1 and EGF may regulate resorption by attracting monocytes (TOP Reference, p99).
+- Teeth erupt mostly at night; mean velocity 71 micrometres a day (TOP p100).
+
+> [!TIP]
+> **Clinical Pearl:** Because eruption is most active at night and in the early morning, night wear of functional appliances, bite blocks or high pull headgear may be sufficient (TOP p100).
+
+> [!NOTE]
+> **Layman's Intuition — The Road Crew Goes First:**
+> The follicle is the road crew. Send the crew and the road opens, even if the vehicle that follows is a dummy.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Enumerate the theories of tooth eruption with special reference to periodontal traction and bony remodeling theory (*TPD questionnaire, p150*).
+* **Short Notes (5 Marks each):** (a) Bony remodeling theory; (b) Periodontal ligament contraction theory; (c) Eruption rhythm and its clinical significance.
+* **Brief Answers (2 Marks each):** (1) Evidence against the root elongation theory; (2) Role of the dental follicle; (3) Foreign body theory; (4) Vascularity theory.
+
+
+#### 2. Overview
+
+* The mechanism of eruption is an **enigma**, studied since **1778**, when Hunter attributed it to root elongation. Most teeth erupt while the face is actively growing, so eruption is best seen as part of a **multifactorial** event *(TPD Reference, p143)*.
+* Work on cytokines, membrane receptors, signal transduction and postactivation intercellular events has renewed interest in bone remodeling and eruption *(TPD p143)*.
+* **Most comprehensive theories:** bony remodeling and periodontal ligament traction *(TPD p150)*.
+* **TOP's list:** root growth, constriction of pulp, pulp growth, bone growth, tissue fluid pressure, shrinkage of collagen *(TOP Reference, p99)*.
+
+
+#### 3. Theories with Evidence (Part 1)
+
+*(TPD Reference, p144)*
+
+| Theory | Explanation | Evidence |
+| :--- | :--- | :--- |
+| **Root elongation** | Crowns are pushed into the mouth by growth of the roots; the simplest and most obvious mechanism | **For:** the root elongates as the crown erupts. **Against:** rootless teeth erupt; submerged teeth form roots but do not erupt |
+| **Pulpal constriction** | Growth of root dentin constricts the pulp and creates pressure | **For:** the pulp is progressively constricted. **Against:** pulpless teeth erupt at the same rate; a premolar often "jumps" into occlusion after early extraction of the deciduous molar without appreciable dentin growth |
+| **Pull by connective tissue (Underwood)** | Tissue around the tooth pulls it into the mouth | **Against:** histology shows the fibers are **pulled by the tooth**, not the reverse |
+| **Alveolar bone growth (Herman)** | Bone growth pushes or squeezes the tooth out | **Against:** bone does not touch the tooth; could only work on single conical roots |
+| **Muscular pressure (Berten)** | Cheeks and lips squeeze the crown out "like a pumpkin seed from between the fingers", until halted by the antagonist | **Against:** teeth erupt in unilateral facial paralysis |
+| **Resorption of the alveolar crest** | Crest resorption exposes the crown | **Against:** the crest is the site of the most rapid and continuous bone **growth** |
+
+
+#### 4. Theories with Evidence (Part 2)
+
+*(TPD Reference, p144)*
+
+| Theory | Explanation | Comment |
+| :--- | :--- | :--- |
+| **Hormonal (Sir Arthur Keith)** | Thyroid and pituitary hormones might govern eruption | Shows that hormones **affect** eruption; does not explain the mechanism |
+| **Foreign body (Gottlieb)** | A calcified body such as a tooth is exfoliated by the tissues like any foreign body | |
+| **Cellular proliferation (Noyes)** | Osmotic pressure and forces of cell proliferation in the pulp and around it, as a growing plant breaks through hard obstacles | |
+| **Vascularity (Constant, 1896)** | Blood pressure in the rich vascular tissue between the tooth and bone is the active mechanical factor | **For:** submerged teeth often erupt under hyperemia; hyperemia in periodontitis causes supraeruption |
+| **Blood vessel thrust** | Hydrodynamic and hydrostatic forces within the vessels | Similar to the vascularity theory |
+
+
+#### 5. Periodontal Ligament Contraction (Traction) Theory
+
+*(TPD Reference, p144)*
+
+* The **contractile element of the periodontal ligament** is responsible: collagen constriction and constriction by **fibroblasts**. The force needed is linked to fibroblast contractility.
+* **Evidence 1:** fibroblasts plated on **silicone rubber** crawl about and wrinkle it, so traction forces go with locomotion.
+* **Evidence 2:** in a model well lined by a perforated mesh (the cryptal bone) with a gel of fibroblasts and a slice of root dentin, a three-dimensional network forms and generates enough force to **raise the root slice from the bottom to the top of the well**.
+
+**TOP** *(p99)*
+
+* In the **post-emergent** stage the PDL seems to be the major contributor: its principal fibers are well oriented and firmly attached.
+* The mechanism is thought to be **contraction of collagen as it matures** or, less likely, traction from contractile fibroblasts. Vascular effects may contribute.
+* In the **pre-emergent** stage the PDL is an unlikely source, because most principal fibers are sparse and not fully linked to bone.
+
+
+#### 6. Dental Follicle and Bony Remodeling Theory
+
+*(TPD Reference, p144)*
+
+* **Dental follicle theory:** the follicle is essential for the bony remodeling that lets the tooth move; **osteoblasts** differentiate from it.
+* **Bony remodeling theory:** the inherent growth pattern of the jaws moves teeth by **selective deposition and resorption** of bone around them.
+
+| Experiment | Result |
+| :--- | :--- |
+| Premolar removed, follicle left | An eruptive pathway **still forms** |
+| Follicle removed | **No** pathway forms |
+| Germ replaced by a metal or silicone **replica**, follicle kept | The replica **erupts** with a pathway |
+
+**Conclusions:** programmed bony remodeling can occur without a developing tooth; the follicle is involved, perhaps only indirectly.
+
+**TOP: two needs for intraosseous eruption** *(p99)*
+
+1. The overlying tissue (bone, primary tooth root and gingiva) must **resorb**. This seems to depend only on the **coronal portion of the dental follicle**, and is independent of eruption pressure or even of a developing tooth.
+2. A **force** must move the tooth vertically.
+
+* **TGF beta 1** and **EGF**, made in or around the follicle, seem to attract **monocytes** from nearby vessels; these coalesce into **osteoclasts**.
+* Bone deposition beneath the tooth seems a **result** of eruption rather than its cause.
+* Vascular pressure is a leading possibility, but the pre-emergent mechanism remains an enigma.
+
+
+#### 7. Control of Post-emergent Eruption
+
+*(TOP Reference, p99)*
+
+Forces **opposing** eruption probably control post-emergent eruption, as resorption controls pre-emergent eruption. Two points of evidence:
+
+1. In continuously erupting rodent incisors, eruption **slows as the tooth comes into function**.
+2. In all types of teeth, eruption is **faster when the opposing tooth is removed**; human teeth erupt beyond their normal position if the antagonist is removed.
+
+
+#### 8. Eruption Rhythm
+
+*(TOP Reference, p100)*
+
+* A **circadian rhythm** exists in the prefunctional stage. Teeth **intrude transiently with mastication** and **erupt significantly overnight**.
+* Mean daily eruption velocity: **71 micrometres a day**.
+* The effect of lying down versus upright may come from changed intraoral pressure, from resting soft tissue (cheek and tongue) or from function such as swallowing.
+
+**Clinical significance**
+
+| Point | Meaning for treatment |
+| :--- | :--- |
+| **Timing of eruption** | Excessive posterior eruption marks the **long face**; controlling eruption is the key. Force, its direction and hours of wear matter most. If teeth erupt mainly at night, wear at **night and early morning** may be sufficient (functional appliance, bite blocks, high pull headgear) |
+| **Daily rhythm in skeletal growth** | Growth needs **human growth hormone**, which rises at night soon after sleep, so growth modification may work better at night |
+| **Tooth movement generally** | PDL fibroblast activity has a similar periodicity; use it when planning control of **pain and hyalinization** or undermining resorption |
+
+
+#### 9. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which experiment supports the follicle? A **replica** erupts if the follicle is kept *(TPD p144)*.
+* **Catch question:** what disproves the muscular theory? Eruption in **facial paralysis** *(TPD p144)*.
+* **Catch question:** what disproves root elongation? **Rootless teeth** erupt *(TPD p144)*.
+* **Catch question:** which portion of the follicle is needed? The **coronal** portion *(TOP p99)*.
+
+
+#### 10. Must-Draw Diagram: Follicle Experiment
+
+Draw three crypts: tooth removed with follicle kept (pathway forms), follicle removed (no pathway), and replica with follicle (replica erupts). View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Bony Remodeling versus Periodontal Ligament Traction Theory (TPD p144; TOP p99)
+
+| Feature | Bony remodeling | PDL traction |
+| --- | --- | --- |
+| Active tissue | Bone, directed by the dental follicle | Collagen and fibroblasts of the PDL |
+| Key evidence | Replica erupts if the follicle is retained | Fibroblast gel lifts a root slice |
+| Stage it explains best | Pathway through bone, pre-emergent | Post-emergent eruption |
+| Weak point | Follicle perhaps only indirectly involved | Fibers sparse before emergence |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three crypts comparing follicle kept, follicle removed and replica with follicle, showing when an eruptive pathway forms.
+
+
+### High-Yield Viva Voce Pearls
+- Who first attributed eruption to root elongation, and when? (Answer: Hunter, 1778 [TPD p143].)
+- Which two theories are the most comprehensive? (Answer: Bony remodeling and periodontal ligament traction [TPD p150].)
+- Give the evidence against root elongation. (Answer: Rootless teeth erupt; submerged teeth form roots but do not erupt [TPD p144].)
+- Who suggested the muscular theory? (Answer: Berten [TPD p144].)
+- What contradicts the muscular theory? (Answer: Eruption in unilateral facial paralysis [TPD p144].)
+- Who gave the foreign body theory? (Answer: Gottlieb [TPD p144].)
+- Who gave the vascularity theory? (Answer: Constant, 1896 [TPD p144].)
+- What happens if the dental follicle is removed? (Answer: No eruptive pathway forms [TPD p144].)
+- What did the silicone rubber experiment show? (Answer: Fibroblasts wrinkle it, so they exert traction [TPD p144].)
+- Name two growth factors in eruption. (Answer: TGF beta 1 and EGF [TOP p99].)
+- When do teeth erupt most? (Answer: At night [TOP p100].)
+- Mean daily eruption velocity? (Answer: 71 micrometres a day [TOP p100].)
+- What is the major source of force after emergence? (Answer: The periodontal ligament [TOP p99].)
+
+
+---
+
+<a id='dent_ch14_shedding'></a>
+## Shedding of Deciduous Teeth
+**Category:** Developing Dentition | **Standard:** Short Notes Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Shedding is the physiologic elimination of the deciduous dentition (TPD Reference, p145; TOP Reference, p101).
+- It follows progressive resorption of the roots and supporting tissues (TPD p145).
+- Pressure of the erupting permanent tooth dictates the pattern, but a successor is not a prerequisite (TPD p145-146).
+- Anterior roots resorb first on the lingual side of the apical third, then horizontally (TPD p145; TOP p101).
+- Molar roots resorb from their inner, inter-radicular surfaces (TPD p145).
+- Cells: odontoclasts and osteoclasts in Howship's lacunae (TPD p145).
+- Resorption is intermittent, with rest and repair, which explains changing mobility (TOP p101).
+
+> [!TIP]
+> **Clinical Pearl:** Early loss 1 to 2 years before the normal time speeds up the successor; very early loss 2 to 5 years before may slow it, because dense fibrous tissue forms over it (TOP p101).
+
+> [!NOTE]
+> **Layman's Intuition — A Tenant Asked to Leave:**
+> The new tenant pushes at the door and the old walls are taken down in stages, with pauses for repair.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** What is the mechanism of shedding of the primary teeth? Describe the pattern of resorption of anterior and posterior teeth (*TPD questionnaire, p150*).
+* **Short Notes (5 Marks each):** (a) Exfoliation (*TOP self-assessment, p103*); (b) Retained deciduous teeth; (c) Remnants of deciduous teeth.
+* **Brief Answers (2 Marks each):** (1) Define shedding; (2) Howship's lacunae; (3) RANK; (4) Why two dentitions are needed.
+
+
+#### 2. Definition and Need for Two Dentitions
+
+* **Shedding (TPD):** "The physiologic process resulting in the elimination of the deciduous dentition is called shedding or exfoliation." *(TPD Reference, p145; the same wording in TOP Reference, p101)*
+* **Two generations:** deciduous, then permanent. Infant jaws are small and carry limited teeth; teeth cannot grow once formed, so a second set of **larger and more numerous** teeth is needed for adult jaws *(TPD p143)*.
+
+
+#### 3. Pattern of Shedding
+
+Result of **progressive resorption** of the roots and their supporting tissue, the periodontal ligament *(TPD Reference, p145; TOP Reference, p101)*.
+
+| Teeth | Starting relation | Direction of resorption | Source |
+| :--- | :--- | :--- | :--- |
+| **Anterior** | Permanent germ lingual to the **apical third** of the primary root | Occluso-labial, following the germ; later the crown lies directly apical and resorption is **horizontal**, so the tooth erupts into the primary tooth's position | TPD p145 |
+| **Posterior** | Premolar crowns **between the roots** of the primary molars | Inter-radicular **bone first**, then the adjacent root surfaces | TPD p145 |
+
+* As premolar roots lengthen, the alveolar process grows and the primary molars move occlusally, so the premolar crowns come to lie more apically. Premolars erupt until the primary roots are entirely resorbed *(TPD p145)*.
+* **TOP:** incisors resorb first on the **lingual** side, with horizontal resorption of the apical part later; in molars resorption starts on the inner surfaces, facing the permanent germ *(p101)*.
+
+
+#### 4. Timing
+
+*(TOP Reference, p101)*
+
+| Event | Time |
+| :--- | :--- |
+| First sign of root resorption: central *(printed medial)* incisors and first molars | **4 to 5 years** |
+| Resorption of incisors lasts | 1.5 to 2 years on average |
+| Resorption of canines and molars lasts | 2.5 to 5.7 years |
+| Gap before the successor appears | None, or a latent period of 0.1 to 0.5 year |
+
+**Premature loss of a deciduous tooth**
+
+* **1 to 2 years** before normal exfoliation: eruption of the successor is **accelerated**.
+* **2 to 5 years** before: evidence both for and against **retardation**. Dense fibrous connective tissue formed in the gap may hinder the successor.
+
+
+#### 5. Mechanism of Resorption
+
+**Three main reasons:** loss of root, loss of bone and increased force *(TPD Reference, p145)*.
+
+1. **Kronfield** was one of the first to suggest a role for the **stellate reticulum and dental follicle**.
+2. The growing permanent tooth presses and induces differentiation of **osteoclasts and odontoclasts**.
+3. **Osteoclasts** come from the monocyte-macrophage lineage: giant cells with **4 to 20 nuclei** and a striated border, housed in **Howship's lacunae**.
+4. They attach to the resorbing front and release **acid phosphatase**, which disrupts the collagen network and frees crystals; the crystals are digested in the osteoclast's vacuoles.
+5. **Fibroclasts** destroy the disrupted collagen.
+6. Resorption occurs at the **ruffled border**, which greatly increases the contact area with bone.
+7. Pressure acts first on the **bone**, then on the **primary tooth**.
+
+**Contributing factors** *(TPD p146)*
+
+* **Successor's pressure** has a key role, as odontoclasts appear at predicted pressure sites. It is a **contributor, not a prerequisite**.
+* **Masticatory force:** with growth and loading, forces exceed what the primary periodontal ligament can withstand; trauma to the ligament initiates resorption.
+* **RANK (Evlambia HH, 2007):** shedding is regulated like bone remodeling, through the receptor-ligand system RANK (receptor activator of nuclear factor kappa B), which stimulates osteoclast formation.
+
+**Intermittent process** *(TOP p101)*: periods of resorption alternate with **rest and repair**, which explains the variation in mobility before exfoliation.
+
+
+#### 6. Remnants and Retained Deciduous Teeth
+
+*(TPD Reference, p146)*
+
+| Feature | Remnants | Retained teeth |
+| :--- | :--- | :--- |
+| **What it is** | Parts of deciduous roots outside the path of eruption, left in the jaw for a considerable time | Deciduous teeth kept long beyond the usual shedding time |
+| **Where** | Mostly beside the **permanent premolars** | Most often the **upper lateral incisor**, less often the **mandibular second primary molar**, rarely the **lower central incisors** |
+| **Why** | Roots of the lower second deciduous molars are strongly curved or divergent | Successor **absent or impacted** |
+| **Fate** | Deep: surrounded by bone and ankylosed. Near the surface: exfoliated. Some are resorbed and replaced by bone | |
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** can a primary tooth shed without a successor? Yes; the successor is a **contributor, not a prerequisite** *(TPD p146)*.
+* **Catch question:** which teeth resorb fastest? **Incisors**, 1.5 to 2 years *(TOP p101)*.
+* **Catch question:** what are retained root pieces usually near? The **premolars** *(TPD p146)*.
+
+
+#### 8. Must-Draw Diagram: Resorption Pattern
+
+Draw an anterior tooth with the permanent germ lingual to the apical third, and a primary molar with the premolar crown between its roots. Mark the resorbing surfaces. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Resorption of Anterior versus Posterior Primary Teeth (TPD p145; TOP p101)
+
+| Feature | Anterior teeth | Posterior teeth |
+| --- | --- | --- |
+| Position of the germ | Lingual to the apical third of the root | Between the roots |
+| First tissue lost | Lingual surface near the apex | Inter-radicular bone |
+| Later stage | Horizontal resorption | Inner surfaces of the roots |
+| Duration | Incisors 1.5 to 2 years | Canines and molars 2.5 to 5.7 years |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Primary incisor with lingual germ and primary molar with premolar crown between the roots, resorbing surfaces marked.
+
+
+### High-Yield Viva Voce Pearls
+- Define shedding. (Answer: The physiologic process resulting in the elimination of the deciduous dentition [TPD p145].)
+- Why are two dentitions needed? (Answer: Infant jaws are small and teeth cannot enlarge once formed [TPD p143].)
+- Where is the permanent anterior germ? (Answer: Lingual to the apical third of the primary root [TPD p145].)
+- Where does resorption of primary molars begin? (Answer: Inter-radicular bone, then the inner root surfaces [TPD p145].)
+- How many nuclei has an osteoclast? (Answer: 4 to 20 [TPD p145].)
+- Where do osteoclasts lie? (Answer: In Howship's lacunae [TPD p145].)
+- What enzyme do they release? (Answer: Acid phosphatase [TPD p145].)
+- Which cells destroy the freed collagen? (Answer: Fibroclasts [TPD p145].)
+- Is a successor essential for shedding? (Answer: No, it is a contributor, not a prerequisite [TPD p146].)
+- What does RANK stand for? (Answer: Receptor activator of nuclear factor kappa B [TPD p146].)
+- Which deciduous tooth is most often retained? (Answer: Upper lateral incisor [TPD p146].)
+- When is root resorption first seen? (Answer: 4 to 5 years, in central incisors and first molars [TOP p101].)
+- Why does mobility come and go? (Answer: Resorption alternates with rest and repair [TOP p101].)
+
+
+---
+
+<a id='dent_ch14_chronology'></a>
+## Chronology of the Human Dentition
+**Category:** Developing Dentition | **Standard:** Long Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Chronology is the study of the timing of the stages of tooth development (TOP Reference, p97).
+- Deciduous eruption begins at about 7 1/2 months and ends at about 29 months (TPD Reference, p146).
+- First tooth to erupt: mandibular primary central incisor (TPD p150).
+- First permanent tooth: mandibular first molar (TPD p150).
+- At 6 years the jaws hold the most teeth: 48 (TPD p146).
+- Mixed dentition runs from 6 to 12 years (TPD p146).
+- Indian children erupt their primary incisors later than Western children in most groups (TOP p97, Table 3.1).
+
+> [!TIP]
+> **Clinical Pearl:** Give the Logan and Kronfeld eruption ages first, then add the Lunt and Law (1974) means, which are later for most primary teeth (TOP p734-735).
+
+> [!NOTE]
+> **Layman's Intuition — A Railway Timetable:**
+> Each tooth has a scheduled arrival. A few minutes late is normal; a missing train needs an inquiry.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define chronology. Write the chronology of the deciduous and permanent dentition (*TPD questionnaire, p150; TOP self-assessment, p103*).
+* **Short Notes (5 Marks each):** (a) Chronology of eruption of primary teeth; (b) Eruption status of deciduous teeth in Indian children; (c) Mineralization of the permanent teeth.
+* **Brief Answers (2 Marks each):** (1) At what age is the maximum number of teeth present (*TOP p103*)?; (2) First permanent tooth to erupt; (3) First primary tooth to erupt; (4) Calcification of the first permanent molar.
+
+
+#### 2. Definition and Sources of Data
+
+* **Chronology (TOP):** Chronos, time; logos, study. "chronology may be defined as the study which deals with the timings of the various stages of tooth development, starting with the initiation of the first dental tissue laid down to the emergence of tooth into the oral cavity and its completion of calcification (completion of root formation)." *(TOP Reference, p97)*
+* **Stages of development:** growth, calcification, eruption, attrition, resorption and exfoliation *(TOP p97)*.
+* **Original data:** Logan and Kronfeld, 1933. Later reviews: Massler and Schour 1941; Moorrees, Fanning and Hunt 1963; Kraus and Jordan 1965; Nystrom 1977 *(TOP p97)*.
+* The regular sequence suggests **genetic control**, but nutrition, hormones and disease affect it. Disturbed sequence or age contributes to **malocclusion** *(TPD Reference, p146)*.
+
+
+#### 3. Timeline of the Dentition
+
+*(TPD Reference, p146)*
+
+| Age | Event |
+| :--- | :--- |
+| **Birth** | Partly calcified crowns of 20 deciduous teeth; first permanent molars begin to calcify |
+| **7 1/2 months** | Deciduous eruption begins, on average |
+| **29 months** | Deciduous eruption ends, on average |
+| **Next, nearly 4 years** | Quiescent period |
+| **6 years** | Jaws contain more teeth than at any other time: **48** *(TPD prints "filling the body of mandible"; the sense is both jaws)* |
+| **Next 2 1/2 years, until 10 1/2 years** | Quiet period |
+| **Next 18 months** | The remaining **12 deciduous teeth are lost and 16 permanent teeth erupt** |
+| **6 to 12 years** | **Mixed dentition:** the most complicated period, when malocclusion is most likely to develop |
+| **3 to 7 years after** | Quiescence before the lower third molars |
+| **9 years** | Third molars begin to calcify |
+| **16 years onwards** | Third molars erupt: completion of dentofacial growth |
+
+**Teeth in the jaws, by drawn stage** *(TPD Fig. 14.10 and 14.11, p148-149)*: prenatal 5 and 7 months; infancy birth, 6 and 9 months (plus or minus 2 months), 1 year and 18 months (plus or minus 3 months); early childhood 2 to 5 years (plus or minus 9 months) and 6 years (plus or minus 3 months, as printed); late childhood 7 to 10 years (plus or minus 9 months); then 11 (plus or minus 9 months), 12 and 15 years (plus or minus 6 months), 21 and 35 years.
+
+
+#### 4. Chronology of the Primary Dentition (TPD)
+
+*(TPD Reference, p147)*
+
+| Tooth | Hard tissue begins (in utero) | Crown completed | Eruption | Root completed |
+| :--- | :--- | :--- | :--- | :--- |
+| **Maxilla** | | | | |
+| Central incisor | 4 months | 4 months | **7 1/2 months** | 1 1/2 years |
+| Lateral incisor | 4 1/2 months | 5 months | **9 months** | 2 years |
+| Canine | 5 months | 9 months | **18 months** | 3 1/4 years |
+| First molar | 5 months | 6 months | **14 months** | 2 1/2 years |
+| Second molar | 6 months | 11 months | **24 months** | 3 years |
+| **Mandible** | | | | |
+| Central incisor | 4 1/2 months | 4 1/2 months | **6 months** | 1 1/2 years |
+| Lateral incisor | 4 1/2 months | 4 months | **7 months** | 1 1/2 years |
+| Canine | 5 months | 9 months | **16 months** | 3 years |
+| First molar | 5 months | 5 1/2 months | **12 months** | 2 1/4 years |
+| Second molar | 6 months | 10 months | **20 months** | 3 years |
+
+
+#### 5. Primary Dentition: Logan and Kronfeld 1933, Lunt and Law 1974 (TOP)
+
+*(TOP Reference, appendix 6a p734 and 6b p735)*
+
+| Tooth | Enamel at birth | Enamel completed | Eruption: Logan and Kronfeld | Eruption: Lunt and Law, months (range) | Root completed (6a) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Maxillary** | | | | | |
+| Central incisor | Five-sixths | 1 1/2 mo | 7 1/2 mo | 10 (8-12) | 1 1/2 yr |
+| Lateral incisor | Two-thirds | 2 1/2 mo | 9 mo | 11 (9-13) | 2 yr |
+| Canine | One-third | 9 mo | 18 mo | 19 (16-22) | 3 1/4 yr |
+| First molar | Cusps united | 6 mo | 14 mo | 16 (13-19) boys, (14-18) girls | 2 1/2 yr |
+| Second molar | Cusp tips still isolated | 11 mo | 24 mo | 29 (25-33) | 3 yr |
+| **Mandibular** | | | | | |
+| Central incisor | Three-fifths | 2 1/2 mo | 6 mo | 8 (6-10) | 1 1/2 yr |
+| Lateral incisor | Three-fifths | 3 mo | 7 mo | 13 (10-16) | 1 1/2 yr |
+| Canine | One-third | 9 mo | 16 mo | 20 (17-23) | 3 1/4 yr |
+| First molar | Cusps united | 5 1/2 mo | 12 mo | 16 (14-18) | 2 1/2 yr |
+| Second molar | Cusp tips still isolated | 10 mo | 20 mo | 27 (23-31) boys, (24-30) girls | 3 yr |
+
+**Start of hard tissue in utero, Lunt and Law, weeks** *(TOP p735)*
+
+| Tooth | Maxillary | Mandibular |
+| :--- | :--- | :--- |
+| Central incisor | 14 (13-16) | 14 (13-16) |
+| Lateral incisor | 16 (14 2/3 - 16 1/2) | 16 (14 2/3 -) |
+| Canine | 17 (15-18) | 16 (16-) |
+| First molar | 15 1/2 (14 1/2 - 17) | 15 1/2 (14 1/2 - 17) |
+| Second molar | 19 (16-23 1/2) | 18 (17-19 1/2) |
+
+The upper limits for the mandibular lateral incisor and canine are missing in the printed table.
+
+**Molar enamel at birth, Lunt and Law** *(TOP p735)*: maxillary first molar, cusps united, occlusal surface completely calcified plus a half to three-fourths of crown height; maxillary second molar, cusps united, occlusal incompletely calcified, covering a fifth to a fourth of crown height; mandibular first molar, cusps united, occlusal completely calcified; mandibular second molar, cusps united, occlusal incompletely calcified. Lunt and Law give the mandibular first molar root as **2 1/4** years.
+
+
+#### 6. Chronology of the Permanent Dentition
+
+*(TPD Reference, p147; differences from TOP appendix 6a, p734, marked in the last column)*
+
+| Tooth | Hard tissue begins | Crown completed | Eruption | Root completed | TOP differs |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Maxilla** | | | | | |
+| Central incisor | 3-4 months | 4-5 years | **7-8 years** | 10 years | |
+| Lateral incisor | 10-12 months | 4-5 years | **8-9 years** | 11 years | |
+| Canine | 4-5 months | 6-7 years | **11-12 years** | 13-15 years | |
+| First premolar | 1 1/2 - 1 3/4 years | 5-6 years | **10-11 years** | 12-13 years | |
+| Second premolar | 2 - 2 1/4 years | 6-7 years | **10-12 years** | 12-14 years | |
+| First molar | Birth | 2 1/2 - 3 years | **6-7 years** | 9-10 years | |
+| Second molar | 2 1/2 - 3 years | 7-8 years | **12-15 years** | 14-16 years | Eruption 12-13 |
+| Third molar | 7-9 years | 12-16 years | **17-24 years** | 18-25 years | Eruption 17-21 |
+| **Mandible** | | | | | |
+| Central incisor | 3-4 months | 4-5 years | **6-7 years** | 9 years | |
+| Lateral incisor | 3-4 months | 4-5 years | **7-8 years** | 10 years | |
+| Canine | 4-5 months | 6-7 years | **9-10 years** | 12-14 years | |
+| First premolar | 1 3/4 - 2 years | 5-6 years | **10-11 years** | 12-13 years | Eruption 10-12 |
+| Second premolar | 2 1/4 - 2 1/2 years | 6-7 years | **11-12 years** | 13-14 years | |
+| First molar | Birth | 2 1/2 - 3 years | **6-7 years** | 9-10 years | |
+| Second molar | 2 1/2 - 3 years | 7-8 years | **11-13 years** | 14-15 years | |
+| Third molar | 8-10 years | 12-16 years | **17-21 years** | 18-25 years | |
+
+TOP adds that the first permanent molars sometimes show a **trace of enamel at birth** *(p734)*.
+
+
+#### 7. Eruption of Deciduous Teeth in Indian and Western Children
+
+Age in months, boys / girls *(TOP Reference, Table 3.1, p97)*
+
+| Tooth | South India (Tandon 1998) | Central India (Kharbanda 1988) | North India (Narinder 2000) | West Bengal (Mukerji 1973) | Western country (1964-84) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Maxillary** | | | | | |
+| Central incisor | 11-14 / 10-14 | 10-14 / 10-14 | 9-11 / 9-11 | 10-12 / 10-13 | 7-9 / 9-12 |
+| Lateral incisor | 12-15 / 14-16 | 12-16 / 14-18 | 11-14 / 11-14 | 11-14 / 12-15 | 8-11 / 12-14 |
+| Canine | 19-24 / 22-24 | 20-24 / 24-26 | 20-24 / 20-24 | 19-24 / 19-24 | 17-20 / 20-24 |
+| First molar | 18-20 / 16-20 | 18-21 / 18-24 | 13-19 / 13-19 | 16-18 / 16-19 | 15-20 / 16-28 |
+| Second molar | 28-36 / 26-32 | 26-32 / 20-36 | 20-30 / 20-30 | 29-32 / 29-32 | 23-36 / 30-32 |
+| **Mandibular** | | | | | |
+| Central incisor | 10-12 / 10-12 | 10-12 / 10-13 | 7-9 / 7-9 | 10-12 / 10-13 | 7-9 / 6-8 |
+| Lateral incisor | 12-14 / 11-14 | 10-14 / 12-16 | 10-14 / 10-14 | 14-18 / 15-20 | 8-11 / 14-15 |
+| Canine | 20-24 / 20-24 | 18-24 / 24-26 | 20-24 / 20-24 | 20-24 / 20-24 | 16-19 / 20-24 |
+| First molar | 18-20 / 18-20 | 16-18 / 18-12 *(as printed)* | 15-19 / 15-19 | 10-18 / 16-18 | 15-20 / 15-16 |
+| Second molar | 26-30 / 26-32 | 26-32 / 26-32 | 20-30 / 20-30 | 29-32 / 29-32 | 20-26 / 30-32 |
+
+The "18-12" for girls of Central India cannot be right as a range; it is kept as printed.
+
+
+#### 8. Rates and General Rules
+
+**Deciduous teeth** *(TOP Reference, p97-98)*
+
+* Hard tissue of all deciduous teeth starts between **3.5 and 4.5** intrauterine months.
+* Crowns are about **half mineralized at birth** and fully formed during the first 12 months.
+* Roots are completed after eruption, between **1.5 and 3 years** of age.
+
+| Interval *(TOP Fig. 3.3, p98)* | Primary teeth | Permanent teeth |
+| :--- | :--- | :--- |
+| Crown completion to eruption | Incisors 4 to 6 months; canines and (molars not labelled) 6 to 12 months | 3 years |
+| Eruption to root completion | 1 year | 3 years |
+
+**Permanent teeth** *(TOP p101-102)*
+
+* The first molar starts to mineralize at birth; the others, except third molars, follow in order in the first **3.5 years**.
+* Crowns are complete at about **7 years**; mineralization ends at **15 to 16 years** with the roots of the second molars.
+* **Third molar:** starts at about 9 years, crown at about 13 years, root at about 20 years.
+* From the start of crown mineralization to apical closure takes **8 to 14 years**; root development alone takes **6 to 7 years**.
+* **Central incisors** develop fastest; **canines and second molars** slowest.
+* **Mandibular teeth** develop earlier than maxillary.
+* **Girls** are ahead by about **half a year**, except for third molars; the difference grows with age and in later stages.
+* Eruption begins on completion of the crown and/or the beginning of the root; at clinical eruption the root is about **three quarters** formed.
+
+
+#### 9. Conflicts between the Books
+
+| Item | TPD Reference | TOP Reference |
+| :--- | :--- | :--- |
+| Primary crown completed, upper central | 4 months *(p147)* | 1 1/2 months *(p734)* |
+| Upper lateral | 5 months | 2 1/2 months |
+| Lower central | 4 1/2 months | 2 1/2 months |
+| Lower lateral | 4 months | 3 months |
+| Root of lower primary canine | 3 years | 3 1/4 years |
+| Root of lower primary first molar | 2 1/4 years | 2 1/2 years (6a), 2 1/4 (6b) |
+| Upper second permanent molar erupts | 12-15 years | 12-13 years |
+| Upper third molar erupts | 17-24 years | 17-21 years |
+| Lower first premolar erupts | 10-11 years | 10-12 years |
+| Start of primary eruption | Average 7 1/2 months *(p146)*, though its table gives 6 months for the lower central *(p147)* | Fifth or sixth month *(p100)* |
+| End of primary eruption | About 29 months *(p146)*, though its table gives 24 months for the last tooth *(p147)* | 24 months (6a), 29 months (6b) |
+
+
+#### 10. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which primary tooth erupts out of order? The **first molar before the canine** *(TPD p147)*.
+* **Catch question:** maximum teeth in the jaws? **48 at 6 years** *(TPD p146)*.
+* **Catch question:** the crowns of which teeth calcify at birth? The **first permanent molars** begin *(TPD p146)*.
+* **Catch question:** who is ahead, boys or girls? **Girls**, by about half a year *(TOP p102)*.
+
+
+#### 11. Must-Draw Diagram: Eruption Timeline
+
+Draw a time axis from 6 to 24 months with the upper primary teeth above and the lower primary teeth below, in the order A, B, D, C, E. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Chronology: Primary versus Permanent Teeth (TPD p146-147; TOP p95-102)
+
+| Feature | Primary | Permanent |
+| --- | --- | --- |
+| Mineralization starts | 14th intrauterine week | Birth, first molar |
+| First to erupt | Mandibular central incisor | Mandibular first molar |
+| Eruption period | 6 to 24 months (table) | 6 years to third molars |
+| Eruption to root completion | 1 to 1.5 years | 2 to 3 years |
+| Number | 20 | 32 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Time axis of eruption of the ten upper and lower primary tooth types from 6 to 24 months.
+
+
+### High-Yield Viva Voce Pearls
+- Define chronology. (Answer: The study which deals with the timings of the various stages of tooth development, from initiation of the first dental tissue to emergence and completion of calcification [TOP p97].)
+- Whose data is the original chronology based on? (Answer: Logan and Kronfeld, 1933 [TOP p97].)
+- First primary tooth to erupt? (Answer: Mandibular central incisor [TPD p150].)
+- First permanent tooth to erupt? (Answer: Mandibular first molar [TPD p150].)
+- When does the upper primary canine erupt? (Answer: 18 months [TPD p147].)
+- When does the lower primary second molar erupt? (Answer: 20 months [TPD p147].)
+- When does the upper permanent canine erupt? (Answer: 11 to 12 years [TPD p147].)
+- When does the lower permanent canine erupt? (Answer: 9 to 10 years [TPD p147].)
+- How many teeth are in the jaws at 6 years? (Answer: 48 [TPD p146].)
+- When does the first permanent molar begin to calcify? (Answer: At birth [TPD p147].)
+- When does its root complete? (Answer: 9 to 10 years [TPD p147].)
+- When do third molars begin to calcify? (Answer: 9th year [TPD p146]; upper 7 to 9, lower 8 to 10 in the table [TPD p147].)
+- What is the span of the mixed dentition? (Answer: 6 to 12 years [TPD p146].)
+- Which jaw develops teeth earlier? (Answer: The mandible [TOP p102].)
+
+
+---
+
+<a id='dent_ch14_dental_age_factors'></a>
+## Dental Age and Factors Affecting Development of the Dentition
+**Category:** Developing Dentition | **Standard:** Short Notes Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Dental age expresses biological maturity from the state of the teeth (TOP Reference, p102).
+- Two methods: teeth erupted, and tooth formation stage on a radiograph (TOP p102).
+- Birth to 9 years: teeth 46, 44, 43 and 11 (TOP p102).
+- 10 years onwards: teeth 47, 44, 43 and 13 (TOP p102).
+- A tooth with a closed apex cannot be used (TOP p102).
+- Acceleration of the whole dentition is very rare: hyperthyroidism, hyperpituitarism, Turner's syndrome (TOP p102).
+- Delay: hypothyroidism, hypopituitarism, Down syndrome, cleidocranial dysostosis and others (TOP p103).
+
+> [!TIP]
+> **Clinical Pearl:** For delayed eruption, look first for a local cause such as an ankylosed predecessor, supernumerary tooth, cyst or lack of space, then for a systemic one (lists in TOP p103).
+
+> [!NOTE]
+> **Layman's Intuition — Reading Tree Rings:**
+> The teeth keep a record of growth that illness and poor diet disturb less than height or weight.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** What do you understand by dental age and how will you assess it (*TOP self-assessment, p103*)? Add the factors affecting development of the dentition.
+* **Short Notes (5 Marks each):** (a) Causes of delayed eruption (*TOP self-assessment, p103*); (b) Methods of estimating dental age.
+* **Brief Answers (2 Marks each):** (1) Teeth used for dental age before 9 years; (2) Syndrome with accelerated eruption; (3) Four systemic causes of delayed eruption.
+
+
+#### 2. Dental Age: Meaning and Uses
+
+*(TOP Reference, p102)*
+
+* A parameter expressing **biological maturity**, used for centuries. It is estimated by **comparing the dental development of a person of unknown age with published dental developmental surveys**.
+* **Uses:** planning treatment of malocclusion in relation to maxillofacial growth; **forensic odontology**; **pediatric endocrinopathies**.
+* Read from radiographic mineralization stages, it is a good index of biological age. It can be defined from birth to adolescence, and tooth formation responds **less to nutrition and hormones** than many other tissues.
+* **Krogman:** tooth formation age and **menarche** *(printed "menarch")* are best suited to determine biological developmental stage, as they vary the least.
+
+
+#### 3. Estimation of Dental Age
+
+*(TOP Reference, p102)*
+
+| Method | How | Comment |
+| :--- | :--- | :--- |
+| **1. Teeth erupted** | Number of teeth in the mouth, or the last tooth erupted | **Rough:** eruption age varies widely; endogenic and local factors affect it |
+| **2. Tooth formation stage** | Stage of every tooth, or of only 4 to 5 selected teeth, on a radiograph, preferably an **orthopantomograph**; take the age for each and calculate the **mean** | Preferred detail |
+
+**Four teeth recommended**
+
+* **Birth to 9 years:** 46, 44, 43, 11.
+* **10 years onwards:** 47, 44, 43, 13.
+
+**Rules**
+
+* A tooth at full maturity (**apex closed**) cannot be used; it gives no more developmental information.
+* Left or right side makes no difference.
+
+Dental age assessment for forensic use has its own chapter (15.4) in TOP Reference.
+
+
+#### 4. Systemic Factors
+
+| Accelerating (very rare for the whole dentition) | Retarding (delayed eruption, more in the permanent dentition) |
+| :--- | :--- |
+| Hyperthyroidism | Hypopituitarism |
+| Hyperpituitarism | Hypothyroidism |
+| Turner's syndrome | Cleidocranial dysostosis |
+| | Down syndrome |
+| | Achondroplasia |
+| | Hypovitaminosis A and D |
+| | Amelogenesis imperfecta |
+| | Osteopetrosis |
+
+*(TOP Reference, p102-103)*
+
+
+#### 5. Local Factors
+
+*(TOP Reference, p103)*
+
+* Aberrant tooth position.
+* Lack of space in the arch.
+* Very early loss of the predecessor.
+* Ectopic eruption.
+* Congenital absence of teeth.
+* Ankylosis of the predecessor.
+* Retained tooth or persisting deciduous root remnants.
+* Arrested tooth formation (trauma).
+* Supernumerary tooth.
+* Tumor.
+* Cyst.
+* Abnormal habit exerting muscular forces.
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** why does tooth 13 replace 11 after 10 years? *(Extra, reasoning from the tables:)* the upper central incisor's root is complete at 10 years *(TPD p147)*, so it no longer gives information.
+* **Catch question:** which method is rough? Counting **erupted teeth** *(TOP p102)*.
+* **Catch question:** which vitamins, when deficient, delay eruption? **A and D** *(TOP p103)*.
+
+
+#### 7. Must-Draw Diagram: Teeth Used for Dental Age
+
+Draw two charts of selected teeth: 46, 44, 43, 11 (birth to 9 years) and 47, 44, 43, 13 (10 years onwards), with the steps stage, age, mean. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Accelerated versus Delayed Eruption: Systemic Causes (TOP p102-103)
+
+| Feature | Accelerated | Delayed |
+| --- | --- | --- |
+| Frequency | Very rare for the whole dentition | Attributed to many conditions |
+| Thyroid | Hyperthyroidism | Hypothyroidism |
+| Pituitary | Hyperpituitarism | Hypopituitarism |
+| Syndrome | Turner's | Down, cleidocranial dysostosis |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two sets of selected teeth for dental age (46, 44, 43, 11 and 47, 44, 43, 13) with the three estimation steps.
+
+
+### High-Yield Viva Voce Pearls
+- How is dental age estimated? (Answer: By comparing dental development with published developmental surveys [TOP p102].)
+- Name three uses. (Answer: Malocclusion planning, forensic odontology, pediatric endocrinopathies [TOP p102].)
+- Which two indicators did Krogman prefer? (Answer: Tooth formation age and menarche [TOP p102].)
+- Why is the erupted-tooth method rough? (Answer: Eruption age varies and local factors affect it [TOP p102].)
+- Which radiograph is preferred? (Answer: Orthopantomograph [TOP p102].)
+- Teeth used from birth to 9 years? (Answer: 46, 44, 43, 11 [TOP p102].)
+- Teeth used from 10 years? (Answer: 47, 44, 43, 13 [TOP p102].)
+- When can a tooth no longer be used? (Answer: When its apex is closed [TOP p102].)
+- Does the side matter? (Answer: No [TOP p102].)
+- Name a syndrome with accelerated eruption. (Answer: Turner's [TOP p102].)
+- Name four systemic causes of delay. (Answer: Hypothyroidism, hypopituitarism, Down syndrome, cleidocranial dysostosis [TOP p103].)
+- Name four local causes of delay. (Answer: Lack of space, ankylosed predecessor, supernumerary tooth, cyst [TOP p103].)
+
 
 ---
 
@@ -40468,6 +41619,24 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 | **Labial bows** | Split: diastema; Robert's: severe proclination; long: distal to canine | TPD p461 |
 | **Hawley's** | Anterior bite plane: deep bite; posterior: crossbite | TPD p462 |
 | **Oral screen** | Newell 1912; ENT clearance; 50 holes, close 10 a week | TPD p460, p462 |
+
+
+#### 43. Master Matrix: Tooth Eruption and Shedding (Chapter 14)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Human teeth** | Thecodont, diphyodont, heterodont; 32 and 20 | TOP p93-94 |
+| **Nolla 1952** | 2 calcification starts, 6 crown complete, 10 apex complete | TOP p96 |
+| **Eruption** | Forming tooth migrates from the jaw to its functional position | TPD p140 |
+| **Phases** | Pre-eruptive, eruptive, posteruptive | TPD p140 |
+| **Gubernacular cord** | Inverted funnel of altered tissue; guides eruption | TPD p141 |
+| **Best theories** | Bony remodeling, PDL traction | TPD p150 |
+| **Rhythm** | Mostly at night; 71 micrometres a day; prefunctional 4 mm in 14 weeks | TOP p99-100 |
+| **Shedding** | Anterior lingual then horizontal; molars between the roots | TPD p145 |
+| **Primary eruption** | Lower A 6 mo; upper A 7 1/2; B 7 and 9; D 12 and 14; C 16 and 18; E 20 and 24 (lower, upper) | TPD p147 |
+| **Permanent eruption** | 6 at 6-7 yr; lower 1 at 6-7; upper 1 at 7-8; lower 3 at 9-10; upper 3 at 11-12 | TPD p147 |
+| **6 years** | 48 teeth in the jaws | TPD p146 |
+| **Dental age** | 46, 44, 43, 11 to 9 years; 47, 44, 43, 13 from 10 years | TOP p102 |
 
 
 ### High-Yield Viva Voce Pearls

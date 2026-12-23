@@ -2,6 +2,67 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "dent_ch14_evolution_development": {
+        "title": "Tooth Evolution Explorer (TOP p92)",
+        "types": [
+            {"name": "Haplodont", "badge": "Reptilian", "hemodynamics": "Single Cone", "summary": "Many teeth; jaw works as a single hinge."},
+            {"name": "Triconodont", "badge": "Early Mammal", "hemodynamics": "Three Cusps in Line", "summary": "Large original cusp in the center."},
+            {"name": "Tritubercular", "badge": "Triangular", "hemodynamics": "Three-Cornered", "summary": "Teeth by-pass each other; dogs and carnivores."},
+            {"name": "Quadritubercular", "badge": "Projection Added", "hemodynamics": "Occludes", "summary": "Extra projection meets the antagonist."}
+        ]
+    },
+    "dent_ch14_eruption_phases": {
+        "title": "Stages of Eruption Explorer, Noyes and Schour (TPD p141)",
+        "types": [
+            {"name": "Stage I", "badge": "Preparatory", "hemodynamics": "Crypt Opens", "summary": "Bone crypt opens."},
+            {"name": "Stage II", "badge": "Migration", "hemodynamics": "Toward Epithelium", "summary": "Tooth moves to the oral epithelium."},
+            {"name": "Stage III", "badge": "Emergence", "hemodynamics": "Clinical Eruption", "summary": "Crown tip enters the mouth."},
+            {"name": "Stage IV", "badge": "First Contact", "hemodynamics": "Occlusal", "summary": "First occlusal contact."},
+            {"name": "Stage V", "badge": "Full Contact", "hemodynamics": "Occlusal", "summary": "Full occlusal contact."},
+            {"name": "Stage VI", "badge": "Continuous", "hemodynamics": "Lifelong", "summary": "Continuous eruption."}
+        ]
+    },
+    "dent_ch14_eruption_theories": {
+        "title": "Theories of Eruption Explorer (TPD p144)",
+        "types": [
+            {"name": "Root Elongation", "badge": "Hunter 1778", "hemodynamics": "Push from Below", "summary": "Rootless teeth still erupt."},
+            {"name": "Muscular Pressure", "badge": "Berten", "hemodynamics": "Cheeks and Lips", "summary": "Fails in facial paralysis."},
+            {"name": "Foreign Body", "badge": "Gottlieb", "hemodynamics": "Tissue Rejection", "summary": "Tooth exfoliated like a foreign body."},
+            {"name": "Vascularity", "badge": "Constant 1896", "hemodynamics": "Blood Pressure", "summary": "Submerged teeth erupt under hyperemia."},
+            {"name": "PDL Traction", "badge": "Fibroblasts", "hemodynamics": "Contraction", "summary": "Root slice lifted in a gel model."},
+            {"name": "Bony Remodeling", "badge": "Follicle", "hemodynamics": "Programmed Path", "summary": "Replica erupts if the follicle is kept."}
+        ]
+    },
+    "dent_ch14_shedding": {
+        "title": "Shedding Explorer (TPD p145-146; TOP p101)",
+        "types": [
+            {"name": "Anterior Teeth", "badge": "Lingual Apex", "hemodynamics": "Then Horizontal", "summary": "Germ lies lingual to the apical third."},
+            {"name": "Posterior Teeth", "badge": "Between Roots", "hemodynamics": "Bone First", "summary": "Premolar crown sits between the roots."},
+            {"name": "Osteoclast", "badge": "4 to 20 Nuclei", "hemodynamics": "Howship's Lacunae", "summary": "Releases acid phosphatase."},
+            {"name": "Remnants", "badge": "Near Premolars", "hemodynamics": "Curved Roots", "summary": "May ankylose, resorb or exfoliate."},
+            {"name": "Retained Tooth", "badge": "Upper Lateral", "hemodynamics": "No Successor", "summary": "Or the successor is impacted."}
+        ]
+    },
+    "dent_ch14_chronology": {
+        "title": "Eruption Age Explorer (TPD p146-150)",
+        "types": [
+            {"name": "Lower A", "badge": "6 Months", "hemodynamics": "First Primary Tooth", "summary": "Root complete at 1 1/2 years."},
+            {"name": "Upper E", "badge": "24 Months", "hemodynamics": "Last Primary Tooth", "summary": "Root complete at 3 years."},
+            {"name": "Lower 6", "badge": "6-7 Years", "hemodynamics": "First Permanent Tooth", "summary": "Calcifies from birth."},
+            {"name": "Upper 3", "badge": "11-12 Years", "hemodynamics": "Late Eruption", "summary": "Root complete at 13 to 15 years."},
+            {"name": "Jaws at 6 Years", "badge": "48 Teeth", "hemodynamics": "Maximum", "summary": "More teeth than at any other time."}
+        ]
+    },
+    "dent_ch14_dental_age_factors": {
+        "title": "Dental Age and Eruption Factors Explorer (TOP p102-103)",
+        "types": [
+            {"name": "Birth to 9 Years", "badge": "46 44 43 11", "hemodynamics": "Selected Teeth", "summary": "Take the mean of the four ages."},
+            {"name": "10 Years Onwards", "badge": "47 44 43 13", "hemodynamics": "Selected Teeth", "summary": "Closed apices cannot be used."},
+            {"name": "Accelerating", "badge": "Turner's", "hemodynamics": "Very Rare", "summary": "Also hyperthyroidism and hyperpituitarism."},
+            {"name": "Retarding", "badge": "Down, Cleidocranial", "hemodynamics": "Systemic", "summary": "Also hypothyroidism, hypovitaminosis A and D."},
+            {"name": "Local", "badge": "Ankylosis, Cyst", "hemodynamics": "One Region", "summary": "Also supernumerary tooth and lack of space."}
+        ]
+    },
     "ortho_ch37_removable_basics": {
         "title": "Removable Appliance Part Explorer (TPD p455-456)",
         "types": [
@@ -2206,6 +2267,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch14_blanched",
+        "title": "Pale Gum over a Cusp",
+        "clue": "The mucosa over an erupting molar looks stretched, thin and white.",
+        "diagnosis": "Blanching from loss of blood supply before emergence.",
+        "viva_pearl": "The reduced enamel epithelium has fused with the oral epithelium (TPD p142)."
+    },
+    {
+        "id": "spot_ch14_nolla",
+        "title": "Crown without a Root",
+        "clue": "A radiograph shows a premolar with the whole crown formed and no root yet.",
+        "diagnosis": "Nolla's stage 6.",
+        "viva_pearl": "Eruption begins about now, as the root starts (TOP p96, p102)."
+    },
+    {
+        "id": "spot_ch14_remnant",
+        "title": "Root Chip beside a Premolar",
+        "clue": "A film shows a small root fragment in bone next to an erupted lower second premolar.",
+        "diagnosis": "Remnant of the deciduous second molar root.",
+        "viva_pearl": "The strongly curved roots lie outside the path of eruption (TPD p146)."
+    },
+    {
+        "id": "spot_ch14_retained",
+        "title": "Small Lateral in an Adult Arch",
+        "clue": "A 16-year-old still has a primary upper lateral incisor; the permanent one is not visible on the film.",
+        "diagnosis": "Retained deciduous tooth without a successor.",
+        "viva_pearl": "The upper lateral incisor is the one most often retained (TPD p146)."
+    },
+    {
         "id": "spot_ch37_adams_clasp",
         "title": "Two Arrowheads and a Bridge",
         "clue": "A wire on a molar has a straight buccal bridge with an arrowhead at each end, dipping into the mesial and distal undercuts.",
@@ -3041,6 +3130,38 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch14_bodily_eccentric",
+        "title": "Bodily versus Eccentric Movement (TPD p140)",
+        "table": [
+            ["What moves", "Bodily: the entire germ", "Eccentric: one part grows, the rest is constant"],
+            ["Bone", "Bodily: resorbs in front, forms behind", "Eccentric: alveolar height compensates for root growth"]
+        ]
+    },
+    {
+        "id": "comp_ch14_ant_post",
+        "title": "Anterior versus Posterior Resorption (TPD p145)",
+        "table": [
+            ["Germ position", "Anterior: lingual to the apical third", "Posterior: between the roots"],
+            ["First loss", "Anterior: lingual root surface", "Posterior: inter-radicular bone"]
+        ]
+    },
+    {
+        "id": "comp_ch14_remnant_retained",
+        "title": "Root Remnant versus Retained Tooth (TPD p146)",
+        "table": [
+            ["What", "Remnant: part of a root in bone", "Retained: whole tooth in the arch"],
+            ["Common site", "Remnant: near premolars", "Retained: upper lateral incisor"]
+        ]
+    },
+    {
+        "id": "comp_ch14_logan_lunt",
+        "title": "Logan and Kronfeld versus Lunt and Law (TOP p734-735)",
+        "table": [
+            ["Lower central incisor", "Logan and Kronfeld: 6 months", "Lunt and Law: 8 (6-10) months"],
+            ["Upper second molar", "Logan and Kronfeld: 24 months", "Lunt and Law: 29 (25-33) months"]
+        ]
+    },
     {
         "id": "comp_ch37_adams_schwarz",
         "title": "Adam's versus Schwarz Clasp (TPD p457-458)",
