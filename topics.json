@@ -7524,18 +7524,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 99,
-    "readingTime": "99 min read",
+    "id": "basic-concepts-in-genetics-phenotype-genotype-chromosome-and-gene",
+    "title": "Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 397,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/basic-concepts-in-genetics-phenotype-genotype-chromosome-and-gene",
+    "order": 397,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "basic-concepts-in-genetics-phenotype-genotype-chromosome-and-gene"
+    ]
+  },
+  {
+    "id": "chromosomal-abnormalities-structural-and-numerical",
+    "title": "Chromosomal Abnormalities: Structural and Numerical",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 398,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/chromosomal-abnormalities-structural-and-numerical",
+    "order": 398,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "chromosomal-abnormalities-structural-and-numerical"
+    ]
+  },
+  {
+    "id": "genetic-basis-of-dental-disorders",
+    "title": "Genetic Basis of Dental Disorders",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 399,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/genetic-basis-of-dental-disorders",
+    "order": 399,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "genetic-basis-of-dental-disorders"
+    ]
+  },
+  {
+    "id": "single-gene-multifactorial-and-cancer-genetics",
+    "title": "Single Gene, Multifactorial and Cancer Genetics",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 400,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/single-gene-multifactorial-and-cancer-genetics",
+    "order": 400,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "single-gene-multifactorial-and-cancer-genetics"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 100,
+    "readingTime": "100 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 401,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "order": 397,
+    "order": 401,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",

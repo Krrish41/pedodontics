@@ -2,6 +2,51 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "path_top12_basic_concepts": {
+        "title": "Types of Genes (TOP p627-628)",
+        "types": [
+            {"name": "Housekeeping", "badge": "All cells", "hemodynamics": "Basic function", "summary": "Always expressed."},
+            {"name": "Luxury", "badge": "One cell type", "hemodynamics": "Abundant", "summary": "Ovalbumin in eggs."},
+            {"name": "Proto-oncogene", "badge": "Normal", "hemodynamics": "Slight change", "summary": "Becomes an oncogene."},
+            {"name": "Oncogene", "badge": "Activated", "hemodynamics": "Tumor cells", "summary": "Drives cancer."},
+            {"name": "Tumor suppressor", "badge": "Inactivated", "hemodynamics": "Growth control lost", "summary": "Leads to cancer."},
+            {"name": "Leaky", "badge": "Partial", "hemodynamics": "Mutant protein", "summary": "Some enzyme activity."},
+            {"name": "Silent", "badge": "No effect", "hemodynamics": "Mutant", "summary": "Not detectable."}
+        ]
+    },
+    "path_top12_chromosomal": {
+        "title": "Chromosomal Abnormalities (TOP p629-631)",
+        "types": [
+            {"name": "Deletion", "badge": "Structural", "hemodynamics": "Piece lost", "summary": "Cri-du-chat; ring chromosome."},
+            {"name": "Inversion", "badge": "Structural", "hemodynamics": "Reversed", "summary": "More miscarriages."},
+            {"name": "Translocation", "badge": "Structural", "hemodynamics": "Exchange or fusion", "summary": "Leukemia, lymphoma."},
+            {"name": "Duplication", "badge": "Structural", "hemodynamics": "Extra copy", "summary": "Abnormal segregation."},
+            {"name": "Isochromosome", "badge": "Structural", "hemodynamics": "Transverse split", "summary": "One arm doubled, one lost."},
+            {"name": "Aneuploidy", "badge": "Numerical", "hemodynamics": "45, 47", "summary": "Turner; Down, Edwards, Klinefelter."},
+            {"name": "Polyploidy", "badge": "Numerical", "hemodynamics": "69, 92", "summary": "Embryo usually aborts."}
+        ]
+    },
+    "path_top12_dental_disorders": {
+        "title": "Dental Disorders and Genes (TOP p637-639)",
+        "types": [
+            {"name": "Malocclusion", "badge": "Multifactorial", "hemodynamics": "Genes and environment", "summary": "XXY prognathic, XO retrognathic."},
+            {"name": "Periodontal disease", "badge": "HLA I and II", "hemodynamics": "Early onset", "summary": "Plaque needed, not sufficient."},
+            {"name": "Caries", "badge": "50% in rats", "hemodynamics": "Proline-rich proteins", "summary": "Yu et al, 1988."},
+            {"name": "Amelogenesis imperfecta", "badge": "Three patterns", "hemodynamics": "Amelogenin", "summary": "Dominant, recessive, X-linked."},
+            {"name": "Dentinogenesis imperfecta", "badge": "Types I-III", "hemodynamics": "Shields", "summary": "I with osteogenesis imperfecta."}
+        ]
+    },
+    "path_top12_single_gene": {
+        "title": "Patterns of Inheritance (TOP p641-648)",
+        "types": [
+            {"name": "Autosomal dominant", "badge": "50%", "hemodynamics": "Structural protein", "summary": "Each generation."},
+            {"name": "Autosomal recessive", "badge": "25%", "hemodynamics": "Enzyme", "summary": "Consanguinity."},
+            {"name": "X-linked dominant", "badge": "All daughters", "hemodynamics": "Of an affected father", "summary": "Vitamin D resistant rickets."},
+            {"name": "X-linked recessive", "badge": "Males", "hemodynamics": "Carrier mothers", "summary": "Hemophilia."},
+            {"name": "Multifactorial", "badge": "Threshold", "hemodynamics": "Genes plus environment", "summary": "Cleft lip and palate."},
+            {"name": "Imprinting", "badge": "15q11-q13", "hemodynamics": "Parent of origin", "summary": "Angelman, Prader-Willi."}
+        ]
+    },
     "path_ch77_classification": {
         "title": "Classification of Bite Marks (TPD4 p995; TOP p718)",
         "types": [
@@ -3471,6 +3516,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_top12_ring",
+        "title": "Circle on the Metaphase Plate",
+        "clue": "A metaphase spread shows one chromosome joined into a circle.",
+        "diagnosis": "Ring chromosome",
+        "viva_pearl": "Two terminal deletions, then fusion of the ends (TOP p629)."
+    },
+    {
+        "id": "spot_top12_pedigree",
+        "title": "Boys Bleed, Mothers Do Not",
+        "clue": "In a pedigree only males are affected, and they are linked through healthy mothers.",
+        "diagnosis": "X-linked recessive inheritance",
+        "viva_pearl": "No father to son transmission; hemophilia (TOP p647)."
+    },
+    {
+        "id": "spot_top12_cousins",
+        "title": "Healthy Cousins, Sick Child",
+        "clue": "Two healthy first cousins have a child with an enzyme defect.",
+        "diagnosis": "Autosomal recessive inheritance",
+        "viva_pearl": "25% risk with carrier parents (TOP p643, p652)."
+    },
+    {
         "id": "spot_ch77_suck",
         "title": "Sunburst on the Skin",
         "clue": "An oval mark on a child's arm has a bruised center with lines radiating outward.",
@@ -5167,6 +5233,28 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_top12_ad_ar",
+        "title": "Autosomal Dominant versus Recessive",
+        "table": [
+            ["Feature", "A: Dominant", "B: Recessive"],
+            ["Risk", "50%", "25%"],
+            ["Family", "Every generation", "Sudden"],
+            ["Protein", "Structural", "Enzyme"],
+            ["Source", "TOP p641, p652", "TOP p643, p652"]
+        ]
+    },
+    {
+        "id": "comp_top12_aneu_poly",
+        "title": "Aneuploidy versus Polyploidy",
+        "table": [
+            ["Feature", "A: Aneuploidy", "B: Polyploidy"],
+            ["Number", "45, 47", "69, 92"],
+            ["Exact multiple", "No", "Yes"],
+            ["Outcome", "Syndrome", "Abortion"],
+            ["Source", "TOP p630-631", "TOP p630-631"]
+        ]
+    },
     {
         "id": "comp_ch77_human_animal",
         "title": "Human versus Animal Bite",

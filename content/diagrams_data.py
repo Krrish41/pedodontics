@@ -8304,8 +8304,128 @@ def _svg_ch77_age():
     return "".join(p) + '</svg>'
 
 
+def _chromo(x, y, p, q, w=16, c1="#38bdf8", c2="#fb923c"):
+    """Original metaphase chromosome; (x, y) is the centromere, p and q are the arm lengths."""
+    o = []
+    for s in (-1, 1):
+        o.append(f'<path d="M{x} {y} Q{x + s * w * .5} {y - p * .4:.1f} {x + s * w} {y - p}" stroke="{c1}" stroke-width="{w}" stroke-linecap="round" fill="none"/><path d="M{x} {y} Q{x + s * w * .5} {y + q * .4:.1f} {x + s * w} {y + q}" stroke="{c2}" stroke-width="{w}" stroke-linecap="round" fill="none"/>')
+    return "".join(o) + f'<circle cx="{x}" cy="{y}" r="{w * .55:.1f}" fill="#fbbf24"/>'
+
+
+def _svg_top12_basics():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="CHROMOSOME, GENE AND PACKING OF DNA (TOP p625-627)")]
+    p.append(_panel(14, 48, 270, 270, "METAPHASE CHROMOSOME", "#38bdf8") + _chromo(92, 170, 66, 104, 22))
+    for y, t, tx in ((102, "Telomere", 118), (138, "p arm (short)", 112), (171, "Centromere", 106), (230, "q arm (long)", 118)):
+        p.append(_arrow(166, y, tx + 6, y, "#e2e8f0") + f'<text x="172" y="{y + 5}" fill="#e2e8f0" font-size="14.5">{t}</text>')
+    p.append('<text x="149" y="308" fill="#fcd34d" font-size="14" text-anchor="middle">46 in a human diploid cell</text>')
+    p.append(_panel(296, 48, 510, 126, "THREE SHAPES", "#fbbf24"))
+    for x, a, b, t in ((372, 24, 26, "Metacentric"), (550, 16, 34, "Submetacentric"), (728, 8, 40, "Acrocentric")):
+        p.append(_chromo(x, 102 + (0 if a > 20 else -6 if a > 10 else -12), a, b, 9) + f'<text x="{x}" y="165" fill="#e2e8f0" font-size="14.5" text-anchor="middle">{t}</text>')
+    p.append(_panel(296, 186, 510, 132, "ONE GENE", "#34d399"))
+    x = 316
+    for w, t, c in ((74, "Promoter", "#a78bfa"), (78, "Exon", "#34d399"), (78, "Intron", "#475569"), (78, "Exon", "#34d399"), (78, "Intron", "#475569"), (78, "Exon", "#34d399")):
+        p.append(f'<rect x="{x}" y="222" width="{w}" height="30" fill="{c}" stroke="#0b1329" stroke-width="2"/><text x="{x + w / 2}" y="242" fill="{"#ffffff" if c == "#475569" else "#0b1329"}" font-size="14" font-weight="700" text-anchor="middle">{t}</text>')
+        x += w
+    p.append(_arrow(551, 254, 551, 273, "#94a3b8") + "".join(f'<rect x="{452 + i * 66}" y="274" width="66" height="24" fill="#34d399" stroke="#0b1329" stroke-width="2"/>' for i in range(3)) + '<text x="664" y="291" fill="#e2e8f0" font-size="14">Mature RNA</text><text x="438" y="291" fill="#e2e8f0" font-size="14" text-anchor="end">Introns out</text>')
+    s = [("DNA HELIX", "2 nm wide", "#38bdf8"), ("NUCLEOSOME", "10-11 nm; 146 bp", "#34d399"), ("SOLENOID", "25-30 nm", "#fbbf24"), ("CHROMOSOME", "800-1200 nm", "#fb923c")]
+    for i, (t, n, c) in enumerate(s):
+        x = 14 + i * 201
+        p.append(_box(x, 332, 186, 60, c, [(t, c, True), (n, "#e2e8f0", False)], 15) + (_arrow(x + 186, 362, x + 201, 362, "#94a3b8") if i < 3 else ""))
+    p.append(_box(14, 404, 390, 84, "#a78bfa", [("TELOMERE: THE MITOTIC CLOCK", "#c4b5fd", True), ("Shortens at each division", "#e2e8f0", False), ("Telomerase stops this in cancer cells", "#e2e8f0", False)], 15))
+    p.append(_box(416, 404, 390, 84, "#fb7185", [("PHENOTYPE AND GENOTYPE", "#fda4af", True), ("Phenotype: seen, changed by environment", "#e2e8f0", False), ("Genotype: inherited, not changed", "#e2e8f0", False)], 15))
+    return "".join(p) + '</svg>'
+
+
+def _svg_top12_chromosomal():
+    p = [_SVG_OPEN.format(w=820, h=510), _TITLE.format(x=410, t="CHROMOSOMAL ABNORMALITIES (TOP p629-631)")]
+    p.append(_panel(14, 48, 792, 224, "STRUCTURAL", "#fb923c"))
+    def bar(x, y, seg):
+        o = ""
+        for h, c in seg:
+            o += f'<rect x="{x - 9}" y="{y}" width="18" height="{h}" rx="3" fill="{c}" stroke="#0b1329" stroke-width="1.2"/>'
+            y += h
+        return o
+    A, B, C, D, R = "#38bdf8", "#34d399", "#fbbf24", "#a78bfa", "#fb7185"
+    n = [("DELETION", "Cri-du-chat", [[(26, A), (26, B), (26, C), (26, D)]], [[(26, A), (26, B), (26, C)]]),
+         ("INVERSION", "Miscarriages", [[(26, A), (26, B), (26, C), (26, D)]], [[(26, A), (26, C), (26, B), (26, D)]]),
+         ("DUPLICATION", "Region doubled", [[(26, A), (26, B), (26, C)]], [[(26, A), (26, B), (26, B), (26, C)]]),
+         ("TRANSLOCATION", "Leukemia", [[(52, A), (26, B)], [(52, D), (26, R)]], [[(52, A), (26, R)], [(52, D), (26, B)]]),
+         ("ISOCHROMOSOME", "Transverse split", [[(30, A), (8, "#f8fafc"), (56, C)]], [[(50, C), (8, "#f8fafc"), (50, C)]])]
+    for i, (t, s, a, b) in enumerate(n):
+        x = 14 + i * 158.4
+        cx = x + 79
+        off = 26 if len(a) == 2 else 0
+        for k, seg in enumerate(a):
+            p.append(bar(cx - 34 - (13 if off else 0) + k * 24, 92, seg))
+        for k, seg in enumerate(b):
+            p.append(bar(cx + 34 - (9 if off else 0) + k * 24, 92, seg))
+        p.append(_arrow(cx - 14, 146, cx + 14, 146, "#e2e8f0") + f'<text x="{cx}" y="232" fill="#fdba74" font-size="14" font-weight="700" text-anchor="middle">{t}</text><text x="{cx}" y="254" fill="#e2e8f0" font-size="14" text-anchor="middle">{s}</text>')
+    p.append(_panel(14, 284, 390, 214, "NUMERICAL", "#38bdf8"))
+    r = [("Monosomy, 45", "Turner", "#a78bfa"), ("Trisomy, 47", "Down, Edwards, Klinefelter", "#34d399"), ("Triploidy, 69", "Embryo usually aborts", "#ef4444"), ("Tetraploidy, 92", "Embryo usually aborts", "#ef4444")]
+    for i, (a, b, c) in enumerate(r):
+        y = 322 + i * 43
+        p.append(f'<rect x="28" y="{y}" width="362" height="36" rx="7" fill="#13223e" stroke="{c}" stroke-width="1.5"/><text x="40" y="{y + 23}" fill="{c}" font-size="14.5" font-weight="700">{a}</text><text x="180" y="{y + 23}" fill="#e2e8f0" font-size="14.5">{b}</text>')
+    p.append(_panel(416, 284, 390, 214, "HOW THE NUMBER GOES WRONG", "#fbbf24"))
+    for i, (t, a, b) in enumerate((("NONDISJUNCTION", 47, 45), ("ANAPHASE LAG", 46, 45))):
+        y = 322 + i * 60
+        p.append(f'<text x="430" y="{y + 30}" fill="#fcd34d" font-size="14.5" font-weight="700">{t}</text><circle cx="600" cy="{y + 25}" r="21" fill="#13223e" stroke="#94a3b8" stroke-width="2"/><text x="600" y="{y + 30}" fill="#e2e8f0" font-size="14" text-anchor="middle">46</text>' + _arrow(624, y + 25, 676, y + 25, "#94a3b8") + "".join(f'<circle cx="{700 + k * 52}" cy="{y + 25}" r="21" fill="#13223e" stroke="{"#34d399" if v == 46 else "#ef4444"}" stroke-width="2.5"/><text x="{700 + k * 52}" y="{y + 30}" fill="#e2e8f0" font-size="14" text-anchor="middle">{v}</text>' for k, v in enumerate((a, b))))
+    p.append(_lines(611, 458, ["Dispermy: 2 sperms + 1 ovum = 69", "Failed cytokinesis: polyploidy"], 14.5, 22, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_top12_dental():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="GENES AND THE MOUTH (TOP p637-639)")]
+    p.append(_panel(14, 48, 392, 270, "SEX CHROMOSOMES AND THE TEETH", "#38bdf8"))
+    p.append(_chromo(76, 170, 60, 84, 17, "#38bdf8", "#38bdf8") + _chromo(76, 372 - 72, 0.1, 0.1, 0.1) + '<text x="76" y="296" fill="#7dd3fc" font-size="16" font-weight="700" text-anchor="middle">X</text>')
+    p.append(_chromo(196, 170, 26, 48, 15, "#a78bfa", "#a78bfa") + '<text x="196" y="258" fill="#c4b5fd" font-size="16" font-weight="700" text-anchor="middle">Y</text>')
+    p.append('<circle cx="58" cy="112" r="8" fill="#ef4444"/><circle cx="196" cy="184" r="8" fill="#ef4444"/><circle cx="246" cy="300" r="8" fill="#ef4444"/><text x="262" y="305" fill="#fca5a5" font-size="14">Amelogenin gene</text>')
+    p.append(_lines(238, 100, ["X: enamel thickness", "Y: enamel and dentin"], 14.5, 22) + '<text x="238" y="164" fill="#fcd34d" font-size="14.5" font-weight="700">47,XXY</text><text x="238" y="184" fill="#e2e8f0" font-size="14.5">prognathic face</text><text x="238" y="216" fill="#fcd34d" font-size="14.5" font-weight="700">45,X</text><text x="238" y="236" fill="#e2e8f0" font-size="14.5">retrognathic face,</text><text x="238" y="255" fill="#e2e8f0" font-size="14.5">short mandible</text>')
+    p.append(_panel(418, 48, 388, 270, "THREE COMMON DISEASES", "#34d399"))
+    for i, (t, a, b, c) in enumerate((("MALOCCLUSION", "Multifactorial: many genes", "and the environment", "#fbbf24"), ("PERIODONTAL DISEASE", "HLA I and II in early onset", "Plaque needed, not sufficient", "#fb923c"), ("DENTAL CARIES", "About 50% genetic in rats", "Proline-rich proteins of saliva", "#a78bfa"))):
+        p.append(_box(432, 84 + i * 76, 360, 68, c, [(t, c, True), (a, "#e2e8f0", False), (b, "#e2e8f0", False)], 14.5))
+    s = [("1. LYSE", "Pathogen DNA out", "#38bdf8"), ("2. SPLIT", "Single strands", "#34d399"), ("3. LABEL", "Radioactive isotope", "#fbbf24"), ("4. EXPOSE", "Plaque DNA on filter", "#fb923c"), ("5. MATCH", "Species identified", "#a78bfa")]
+    p.append('<text x="410" y="346" fill="#fda4af" font-size="15" font-weight="700" text-anchor="middle">DNA PROBE</text>')
+    for i, (t, n, c) in enumerate(s):
+        x = 14 + i * 160
+        p.append(_box(x, 358, 150, 60, c, [(t, c, True), (n, "#e2e8f0", False)], 14) + (_arrow(x + 150, 388, x + 160, 388, "#94a3b8") if i < 4 else ""))
+    p.append(_box(14, 430, 792, 58, "#ef4444", [("Dentinogenesis imperfecta: I with osteogenesis imperfecta, II without, III brandywine", "#fca5a5", False), ("Probe drawbacks: few pathogens, no antibiotic sensitivity", "#e2e8f0", False)], 14.5))
+    return "".join(p) + '</svg>'
+
+
+def _ped(x, y, sex, st):
+    """Pedigree symbol: st is n normal, a affected, c carrier."""
+    f = "#ef4444" if st == "a" else "#e2e8f0"
+    g = f'<rect x="{x - 11}" y="{y - 11}" width="22" height="22" fill="{f}" stroke="#0f172a" stroke-width="2"/>' if sex == "m" else f'<circle cx="{x}" cy="{y}" r="12" fill="{f}" stroke="#0f172a" stroke-width="2"/>'
+    return g + (f'<circle cx="{x}" cy="{y}" r="4.5" fill="#ef4444"/>' if st == "c" else "")
+
+
+def _svg_top12_pedigree():
+    p = [_SVG_OPEN.format(w=820, h=530), _TITLE.format(x=410, t="FOUR PATTERNS OF INHERITANCE (TOP p641-647)")]
+    d = [("AUTOSOMAL DOMINANT", "#38bdf8", ("a", "n"), [("m", "a"), ("f", "n"), ("f", "a"), ("m", "n")], ["50% risk; every generation", "Structural proteins"]),
+         ("AUTOSOMAL RECESSIVE", "#34d399", ("c", "c"), [("m", "n"), ("f", "a"), ("m", "c"), ("f", "c")], ["25% risk; consanguinity", "Defective enzymes"]),
+         ("X-LINKED DOMINANT", "#fbbf24", ("a", "n"), [("m", "n"), ("f", "a"), ("m", "n"), ("f", "a")], ["All daughters of an affected father", "Vitamin D resistant rickets"]),
+         ("X-LINKED RECESSIVE", "#fb923c", ("n", "c"), [("m", "a"), ("f", "c"), ("m", "n"), ("f", "n")], ["Sons of a carrier mother", "Hemophilia, Duchenne dystrophy"])]
+    for i, (t, c, par, kids, n) in enumerate(d):
+        x, y = 14 + (i % 2) * 402, 48 + (i // 2) * 206
+        cx = x + 195
+        p.append(_panel(x, y, 390, 196, t, c) + f'<path d="M{cx - 45} {y + 50} H{cx + 45} M{cx} {y + 50} V{y + 80} M{cx - 105} {y + 80} H{cx + 105}' + "".join(f' M{cx - 105 + k * 70} {y + 80} V{y + 100}' for k in range(4)) + '" stroke="#94a3b8" stroke-width="2" fill="none"/>')
+        p.append(_ped(cx - 45, y + 50, "m", par[0]) + _ped(cx + 45, y + 50, "f", par[1]) + "".join(_ped(cx - 105 + k * 70, y + 108, s, v) for k, (s, v) in enumerate(kids)))
+        p.append(_lines(cx, y + 154, n, 14.5, 22, "#e2e8f0", "middle"))
+    p.append('<rect x="14" y="464" width="792" height="54" rx="8" fill="#13223e" stroke="#94a3b8" stroke-width="1.5"/>' + _ped(48, 491, "m", "n") + _ped(140, 491, "f", "n") + _ped(250, 491, "m", "a") + _ped(362, 491, "f", "c"))
+    p.append('<g fill="#e2e8f0" font-size="14.5"><text x="66" y="496">Male</text><text x="158" y="496">Female</text><text x="268" y="496">Affected</text><text x="380" y="496">Carrier</text></g><text x="620" y="496" fill="#fcd34d" font-size="14.5" text-anchor="middle">Father to son? Then it is not X-linked</text>')
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "path_top12_basic_concepts" in ch_id:
+        return _svg_top12_basics()
+    if "path_top12_chromosomal" in ch_id:
+        return _svg_top12_chromosomal()
+    if "path_top12_dental_disorders" in ch_id:
+        return _svg_top12_dental()
+    if "path_top12_single_gene" in ch_id:
+        return _svg_top12_pedigree()
     if "path_ch77_classification" in ch_id:
         return _svg_ch77_mechanisms()
     if "path_ch77_identification_analysis" in ch_id:
@@ -9102,6 +9222,22 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "path_top12_basic_concepts": {
+        "title": "Recipe and Cake",
+        "analogy": "The genotype is the recipe and the phenotype is the cake. A hot oven may burn the cake, but the recipe stays the same."
+    },
+    "path_top12_chromosomal": {
+        "title": "Pages of a Book",
+        "analogy": "Tear out a page (deletion), bind it upside down (inversion), copy it twice (duplication) or swap it with another book (translocation)."
+    },
+    "path_top12_dental_disorders": {
+        "title": "Seed and Soil",
+        "analogy": "Genes are the soil and plaque is the seed. The same seed grows badly in one mouth and wildly in another."
+    },
+    "path_top12_single_gene": {
+        "title": "Two Light Bulbs",
+        "analogy": "In dominant disease one faulty bulb spoils the room. In recessive disease the room goes dark only when both bulbs fail."
+    },
     "path_ch77_classification": {
         "title": "Stamp, Suction Cup, Rake",
         "analogy": "Tooth pressure is a stamp, tongue pressure a suction cup, and a scrape is a rake pulled across sand."
@@ -10689,6 +10825,30 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "path_top12_basic_concepts": [
+        {"q": "Short arm?", "a": "p arm (TOP p625)."},
+        {"q": "Left-handed DNA?", "a": "Z-DNA (TOP p625)."},
+        {"q": "Codon?", "a": "Three bases for one amino acid (TOP p623)."},
+        {"q": "Phenocopy?", "a": "Environmental mimic (TOP p624)."}
+    ],
+    "path_top12_chromosomal": [
+        {"q": "Monosomy?", "a": "Turner (TOP p631)."},
+        {"q": "Triploid count?", "a": "69 (TOP p630)."},
+        {"q": "Robertsonian?", "a": "Two acrocentrics fuse (TOP p629)."},
+        {"q": "Cri-du-chat?", "a": "Deletion (TOP p631)."}
+    ],
+    "path_top12_dental_disorders": [
+        {"q": "X acts on?", "a": "Enamel thickness (TOP p637)."},
+        {"q": "Caries, genetic share?", "a": "50% in rats (TOP p639)."},
+        {"q": "Brandywine type?", "a": "Dentinogenesis imperfecta III (TOP p639)."},
+        {"q": "XXY face?", "a": "Prognathic (TOP p637)."}
+    ],
+    "path_top12_single_gene": [
+        {"q": "Dominant risk?", "a": "50% (TOP p641)."},
+        {"q": "Recessive risk?", "a": "25% (TOP p652)."},
+        {"q": "Prader-Willi?", "a": "Paternal 15 deletion (TOP p647-648)."},
+        {"q": "CML?", "a": "9q34 and 22q11 (TOP p648)."}
+    ],
     "path_ch77_classification": [
         {"q": "First analysis?", "a": "Sorup, 1924 (TPD4 p995)."},
         {"q": "Suck mark means?", "a": "Tongue pressure (TPD4 p996)."},
