@@ -7803,8 +7803,103 @@ def _svg_ch59_bpe():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch73_number():
+    import math
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="ANOMALIES OF NUMBER, SIZE AND POSITION (TPD4 p945-948)")]
+    p.append(_panel(16, 48, 392, 406, "SUPERNUMERARY TEETH BY SITE", "#fbbf24"))
+    p.append('<path d="M88 400 Q80 100 212 98 Q344 100 336 400 Q300 420 280 400 Q290 190 212 186 Q134 190 144 400 Q120 420 88 400 Z" fill="#9f1239" fill-opacity="0.6"/>')
+    pos = [(194, 122, 15), (162, 136, 13), (138, 158, 13), (124, 186, 14), (117, 216, 14), (113, 254, 20), (112, 298, 20), (112, 340, 18)]
+    for x, y, r in pos:
+        for xx in (x, 424 - x):
+            p.append(f'<ellipse cx="{xx}" cy="{y}" rx="{r}" ry="{r * 0.92:.0f}" fill="#e2e8f0" stroke="#475569" stroke-width="1.6"/>')
+    for x, y, r in ((212, 144, 9), (76, 276, 10), (112, 378, 13)):
+        p.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fbbf24" stroke="#78350f" stroke-width="2"/>')
+    p.append(_arrow(212, 214, 212, 156, "#fbbf24") + '<text x="212" y="232" fill="#fcd34d" font-size="15" font-weight="700" text-anchor="middle">Mesiodens</text>')
+    p.append('<text x="24" y="250" fill="#fcd34d" font-size="14" font-weight="700">Paramolar</text><text x="146" y="386" fill="#fcd34d" font-size="14" font-weight="700">Distomolar</text>')
+    p.append('<text x="212" y="440" fill="#e2e8f0" font-size="14" text-anchor="middle">1-3%, males, 80% single</text>')
+    p.append(_panel(424, 48, 380, 118, "FORMS", "#fb923c"))
+    f = ['<path d="M-14 26 Q-10 -20 0 -26 Q10 -20 14 26 Z"/>', '<path d="M-18 26 V-14 Q-12 -26 -6 -14 Q0 -26 6 -14 Q12 -26 18 -14 V26 Z"/>', '<path d="M-16 26 L-20 -24 H20 L16 26 Z"/>', '<g><circle cx="-10" cy="-10" r="9"/><circle cx="9" cy="-12" r="8"/><circle cx="0" cy="6" r="10"/><circle cx="-13" cy="14" r="7"/><circle cx="14" cy="12" r="7"/></g>']
+    for i, (s, t) in enumerate(zip(f, ("Conical", "Tuberculate", "Supplemental", "Odontoma"))):
+        x = 474 + i * 94
+        p.append(f'<g transform="translate({x},112)" fill="#e2e8f0" stroke="#475569" stroke-width="1.6">{s}</g><text x="{x}" y="156" fill="#e2e8f0" font-size="13.5" text-anchor="middle">{t}</text>')
+    r = [("ANODONTIA", "All missing; ectodermal dysplasia", "#ef4444"), ("HYPODONTIA 3-8%", "M3, then PM2, then I2; females", "#fb7185"), ("OLIGODONTIA", "More than 6 missing", "#f43f5e"), ("MICRODONTIA 0.8-8%", "Peg lateral incisor", "#38bdf8"), ("MACRODONTIA", "Incisors; crowding", "#a78bfa"), ("TRANSPOSITION", "Upper canine and premolars", "#34d399")]
+    for i, (a, b, c) in enumerate(r):
+        p.append(f'<rect x="424" y="{176 + i * 47}" width="380" height="41" rx="7" fill="#13223e" stroke="{c}" stroke-width="1.6"/><text x="436" y="{201 + i * 47}" fill="{c}" font-size="13.5" font-weight="700">{a}</text><text x="794" y="{201 + i * 47}" fill="#e2e8f0" font-size="14" text-anchor="end">{b}</text>')
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch73_shape():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="ANOMALIES OF SHAPE (TPD4 p949-952)")]
+    st = 'stroke="#475569" stroke-width="2"'
+    a = [("FUSION", "#fb7185", ["Two buds, two canals", "Enamel or dentin"], f'<path d="M-46 -52 Q-24 -62 0 -46 Q24 -62 46 -52 L40 0 L28 66 L10 66 L4 14 L-4 14 L-10 66 L-28 66 L-40 0 Z" fill="#e2e8f0" {st}/><path d="M-26 -30 Q-18 -34 -12 -28 L-16 56 H-22 Z M12 -28 Q18 -34 26 -30 L22 56 H16 Z" fill="#e11d48"/>'),
+         ("GEMINATION", "#fbbf24", ["One bud, one canal", "Bifid crown"], f'<path d="M-42 -54 Q-20 -62 0 -38 Q20 -62 42 -54 L32 0 L10 68 H-10 L-32 0 Z" fill="#e2e8f0" {st}/><path d="M-22 -34 L0 -10 L22 -34 L14 6 L4 58 H-4 L-14 6 Z" fill="#e11d48"/>'),
+         ("CONCRESCENCE", "#34d399", ["Two teeth", "Cementum only"], f'<path d="M-56 -50 Q-34 -60 -12 -50 L-16 0 L-26 66 H-42 L-52 0 Z" fill="#e2e8f0" {st}/><path d="M56 -50 Q34 -60 12 -50 L16 0 L26 66 H42 L52 0 Z" fill="#e2e8f0" {st}/><path d="M-22 24 Q0 12 22 24 L26 60 Q0 74 -26 60 Z" fill="#fbbf24"/><path d="M-38 -28 L-30 -28 L-33 56 H-36 Z M38 -28 L30 -28 L33 56 H36 Z" fill="#e11d48"/>'),
+         ("TALON CUSP", "#38bdf8", ["Claw on the cingulum", "Pulp horn inside"], f'<path d="M-8 -58 Q8 -40 14 -10 Q40 -34 44 -40 Q42 -8 22 8 L6 66 H-6 L-20 6 Q-18 -30 -8 -58 Z" fill="#e2e8f0" {st}/><path d="M-6 -30 Q4 -10 8 0 L28 -18 L14 10 L2 56 H-2 L-10 6 Z" fill="#e11d48"/>'),
+         ("DENS IN DENTE", "#a78bfa", ["Lateral incisor first", "Types 1, 2, 3"], f'<path d="M-26 -56 H26 L22 0 L8 66 H-8 L-22 0 Z" fill="#e2e8f0" {st}/><path d="M-16 -30 Q0 -40 16 -30 L12 6 L3 58 H-3 L-12 6 Z" fill="#e11d48"/><path d="M-5 -56 H5 Q14 -14 8 10 Q0 24 -8 10 Q-14 -14 -5 -56 Z" fill="#0b1329" stroke="#f8fafc" stroke-width="4"/>')]
+    for i, (t, c, n, s) in enumerate(a):
+        x = 12 + i * 160
+        p.append(_panel(x, 48, 154, 226, t, c) + f'<g transform="translate({x + 77},150)">{s}</g>' + _lines(x + 77, 244, n, 13.5, 17, "#e2e8f0", "middle"))
+    m = lambda fl, rl: f'<path d="M-46 -50 Q-22 -60 0 -48 Q22 -60 46 -50 Q50 -20 40 0 L{36} {fl} L30 {rl} H16 L4 {fl + 12} H-4 L-16 {rl} H-30 L-36 {fl} L-40 0 Q-50 -20 -46 -50 Z" fill="#e2e8f0" {st}/><path d="M-26 -26 Q0 -34 26 -26 L24 {fl - 6} L22 {rl - 8} H18 L10 {fl} H-10 L-18 {rl - 8} H-22 L-24 {fl - 6} Z" fill="#e11d48"/>'
+    b = [("NORMAL MOLAR", "#94a3b8", ["Floor at the neck"], m(4, 66)), ("TAURODONT", "#ef4444", ["Bull tooth: low floor", "Hypo, meso, hyper"], m(38, 66)),
+         ("DILACERATION", "#fb923c", ["Injury to the germ", "Upper incisors"], f'<path d="M-24 -56 H24 L20 -4 Q18 26 52 42 L46 56 Q-2 46 -20 0 Z" fill="#e2e8f0" {st}/><path d="M-10 -34 H10 L8 0 Q10 26 44 46 Q0 36 -8 4 Z" fill="#e11d48"/>'),
+         ("ENAMEL PEARL", "#fbbf24", ["Upper molar furcation", "Traps plaque"], m(4, 66) + '<circle cx="0" cy="26" r="11" fill="#f8fafc" stroke="#fbbf24" stroke-width="3"/>'),
+         ("HYPERCEMENTOSIS", "#38bdf8", ["Paget's disease,", "acromegaly"], f'<path d="M-26 -56 H26 L20 0 Q34 30 26 56 Q0 78 -26 56 Q-34 30 -20 0 Z" fill="#fbbf24" {st}/><path d="M-26 -56 H26 L18 0 L8 56 H-8 L-18 0 Z" fill="#e2e8f0"/><path d="M-10 -32 H10 L3 48 H-3 Z" fill="#e11d48"/>')]
+    for i, (t, c, n, s) in enumerate(b):
+        x = 12 + i * 160
+        p.append(_panel(x, 284, 154, 222, t, c) + f'<g transform="translate({x + 77},384)">{s}</g>' + _lines(x + 77, 476, n, 13.5, 17, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch73_dentin():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="PULP AND ROOT IN DISORDERS OF DENTIN (TPD4 p954-955)")]
+    root = '<path d="M-58 -62 Q-28 -74 0 -60 Q28 -74 58 -62 Q62 -24 48 0 L38 84 H22 L8 22 H-8 L-22 84 H-38 L-48 0 Q-62 -24 -58 -62 Z" fill="{f}" stroke="{s}" stroke-width="{w}"/>'
+    enam = '<path d="M-58 -62 Q-28 -74 0 -60 Q28 -74 58 -62 Q62 -24 48 0 L38 -6 Q46 -28 42 -46 Q20 -54 0 -44 Q-20 -54 -42 -46 Q-46 -28 -38 -6 L-48 0 Q-62 -24 -58 -62 Z" fill="#f8fafc"/>'
+    a = [("NORMAL", "#94a3b8", root.format(f="#fde68a", s="#475569", w=2) + enam + '<path d="M-26 -24 Q0 -34 26 -24 L22 6 L30 74 H26 L10 10 H-10 L-26 74 H-30 L-22 6 Z" fill="#e11d48"/>', ["Pulp with canals"]),
+         ("DENTINOGENESIS", "#a78bfa", '<path d="M-50 -40 Q0 -48 50 -40 Q56 -20 44 0 L36 84 H24 L8 22 H-8 L-24 84 H-36 L-44 0 Q-56 -20 -50 -40 Z" fill="#8b7bb8" stroke="#475569" stroke-width="2"/><path d="M-30 6 L-31 76 M30 6 L31 76" stroke="#e11d48" stroke-width="1.6"/>', ["Worn, blue to brown", "Pulp obliterated"]),
+         ("DENTIN DYSPLASIA", "#fb923c", '<path d="M-58 -62 Q-28 -74 0 -60 Q28 -74 58 -62 Q62 -24 48 0 L34 18 Q0 28 -34 18 L-48 0 Q-62 -24 -58 -62 Z" fill="#fde68a" stroke="#475569" stroke-width="2"/>' + enam + '<path d="M-20 -8 Q0 4 20 -8 Q0 12 -20 -8 Z" fill="#e11d48"/><ellipse cx="0" cy="42" rx="26" ry="14" fill="#020617" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>', ["Rootless, crescent pulp", "Radiolucency below"]),
+         ("GHOST TOOTH", "#38bdf8", root.format(f="#e11d48", s="#cbd5e1", w=5), ["Thin shell", "Very large pulp"])]
+    for i, (t, c, s, n) in enumerate(a):
+        x = 14 + i * 201
+        p.append(_panel(x, 48, 189, 254, t, c) + f'<g transform="translate({x + 94},160)">{s}</g>' + _lines(x + 94, 272, n, 14, 18, "#e2e8f0", "middle"))
+    b = [("SHIELDS (DI)", "#a78bfa", ["I: osteogenesis imperfecta", "II: isolated, opalescent", "III: Brandywine isolate"]), ("GENES", "#34d399", ["OI: COL1A1, COL1A2", "DI and DD type II: DSPP", "DI and DD: dominant"]), ("DYSPLASIA TYPE I", "#fb923c", ["a none; b one crescent", "c two crescents", "d pulp stones, long root"]), ("TREATMENT", "#fbbf24", ["DI: full crowns", "DD: prevention", "Ghost: retain teeth"])]
+    for i, (t, c, n) in enumerate(b):
+        p.append(_box(14 + i * 201, 316, 189, 108, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 14))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch73_enamel():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="AMELOGENESIS IMPERFECTA: WHICH STEP FAILS? (TPD4 p956-957)")]
+    s = [("1. DEPOSITION", "Matrix is laid down", "HYPOPLASTIC", "Types IA to IG", ["Thin or pitted, but hard", "Open contacts", "Smooth, rough or pitted"], "#38bdf8"),
+         ("2. MINERALIZATION", "Mineral is added", "HYPOCALCIFIED", "Types IIIA and IIIB", ["Normal shape, very soft", "Yellow to orange", "Cervical enamel remains"], "#fb923c"),
+         ("3. MATURATION", "Crystals mature", "HYPOMATURATION", "Types IIA to IID", ["Mottled, chips away", "Pigmented or white", "Snow-capped incisal third"], "#a78bfa")]
+    for i, (a, b, t, y, n, c) in enumerate(s):
+        x = 16 + i * 266
+        p.append(_box(x, 48, 240, 54, "#34d399", [(a, "#6ee7b7", True), (b, "#e2e8f0", False)], 15) + (_arrow(x + 240, 75, x + 266, 75, "#cbd5e1") if i < 2 else ""))
+        p.append(f'<text x="{x + 134}" y="124" fill="#fca5a5" font-size="14.5" font-weight="700">fails</text>' + _arrow(x + 120, 102, x + 120, 136, "#ef4444"))
+        p.append(_panel(x, 136, 256, 228, t, c) + f'<text x="{x + 128}" y="180" fill="#cbd5e1" font-size="14" text-anchor="middle">{y}</text>')
+        g = f'<g transform="translate({x + 128},244)">'
+        if i == 0:
+            g += '<path d="M-34 -44 H34 L28 44 H-28 Z" fill="#fde68a" stroke="#f8fafc" stroke-width="3"/>' + "".join(f'<circle cx="{q}" cy="{r}" r="3" fill="#92400e"/>' for q, r in ((-18, -26), (0, -30), (16, -20), (-8, -8), (12, 4), (-16, 14), (4, 24)))
+        elif i == 1:
+            g += '<path d="M-34 -44 L-14 -36 L0 -46 L18 -34 L34 -44 L28 44 H-28 Z" fill="#b45309"/><path d="M-32 14 H32 L28 44 H-28 Z" fill="#fdba74" stroke="#fff7ed" stroke-width="2"/>'
+        else:
+            g += '<path d="M-38 -44 H38 L30 44 H-30 Z" fill="#d6b98c"/><path d="M-38 -44 H38 L35 -14 Q0 -6 -35 -14 Z" fill="#ffffff"/><path d="M-18 6 q10 -8 16 2 M4 20 q10 -8 16 2" stroke="#92400e" stroke-width="4" fill="none"/>'
+        p.append(g + '</g>' + _lines(x + 128, 312, n, 14.5, 19, "#e2e8f0", "middle"))
+    p.append(_box(16, 378, 380, 58, "#fbbf24", [("TYPE IV: mixed, with TAURODONTISM", "#fcd34d", True), ("Autosomal dominant, gene DLX3", "#e2e8f0", False)], 14.5))
+    p.append(_box(410, 378, 394, 58, "#34d399", [("GENES", "#6ee7b7", True), ("ENAM, AMELX (X-linked), MMP20, KLK4", "#e2e8f0", False)], 14.5) + '</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "path_ch73_number_size_position" in ch_id:
+        return _svg_ch73_number()
+    if "path_ch73_shape" in ch_id:
+        return _svg_ch73_shape()
+    if "path_ch73_dentin" in ch_id:
+        return _svg_ch73_dentin()
+    if "path_ch73_amelogenesis" in ch_id:
+        return _svg_ch73_enamel()
     if "ging_ch59_classification" in ch_id:
         return _svg_ch59_flow()
     if "ging_ch59_early_onset" in ch_id:
@@ -8553,6 +8648,22 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "path_ch73_number_size_position": {
+        "title": "Printing Run",
+        "analogy": "The dental lamina is a printing press. It may stop too early and leave pages out, or run on and print extra copies."
+    },
+    "path_ch73_shape": {
+        "title": "Twins and Glued Books",
+        "analogy": "Fusion is two books bound into one. Gemination is one book that began to split. Concrescence is two finished books stuck by glue on the spine."
+    },
+    "path_ch73_dentin": {
+        "title": "House with a Bad Foundation",
+        "analogy": "In dentin dysplasia the house looks fine but has no foundation. In dentinogenesis imperfecta the walls crumble. A ghost tooth is only wallpaper round an empty room."
+    },
+    "path_ch73_amelogenesis": {
+        "title": "Building a Wall",
+        "analogy": "Hypoplastic: too few bricks. Hypocalcified: bricks but no cement. Hypomaturation: the cement never set hard."
+    },
     "ging_ch59_classification": {
         "title": "Slow Leak and Burst Pipe",
         "analogy": "Chronic periodontitis is a slow leak that rots the floor over decades. Aggressive periodontitis is a burst pipe in a new house."
@@ -10044,6 +10155,30 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "path_ch73_number_size_position": [
+        {"q": "Hypodontia?", "a": "3-8%, females (TPD4 p946)."},
+        {"q": "Hyperdontia?", "a": "1-3%, males (TPD4 p946)."},
+        {"q": "Oligodontia?", "a": "More than 6 missing (TPD4 p946)."},
+        {"q": "Peg tooth?", "a": "Maxillary lateral incisor (TPD4 p948)."}
+    ],
+    "path_ch73_shape": [
+        {"q": "Concrescence joins by?", "a": "Cementum (TPD4 p949)."},
+        {"q": "Dens invaginatus tooth?", "a": "Lateral incisor (TPD4 p951)."},
+        {"q": "Enamel pearl site?", "a": "Furcation of maxillary molars (TPD4 p951)."},
+        {"q": "Severe taurodontism?", "a": "Hypertaurodontism (TPD4 p951)."}
+    ],
+    "path_ch73_dentin": [
+        {"q": "Shields III?", "a": "Brandywine isolate (TPD4 p954)."},
+        {"q": "Rootless teeth?", "a": "Dentin dysplasia (TPD4 p954)."},
+        {"q": "Ghost teeth peaks?", "a": "2-4 and 7-11 years (TPD4 p954)."},
+        {"q": "DI gene?", "a": "DSPP (TPD4 p954)."}
+    ],
+    "path_ch73_amelogenesis": [
+        {"q": "IG?", "a": "Enamel agenesis (TPD4 p957)."},
+        {"q": "With taurodontism?", "a": "Type IV, DLX3 (TPD4 p957)."},
+        {"q": "X-linked gene?", "a": "AMELX (TPD4 p957)."},
+        {"q": "Snow capped site?", "a": "Incisal third (TPD4 p956)."}
+    ],
     "ging_ch59_classification": [
         {"q": "Groups in 1999?", "a": "Eight (TPD4 p745)."},
         {"q": "Generalized?", "a": "Over 30% of sites (TPD4 p745)."},

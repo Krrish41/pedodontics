@@ -2,6 +2,48 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "path_ch73_number_size_position": {
+        "title": "Anomalies of Number, Size, Position (TPD4 p946-948)",
+        "types": [
+            {"name": "Anodontia", "badge": "All missing", "hemodynamics": "Genetic", "summary": "Ectodermal dysplasia."},
+            {"name": "Hypodontia", "badge": "3-8%", "hemodynamics": "Females", "summary": "Third molar, second premolar, lateral incisor."},
+            {"name": "Oligodontia", "badge": "Over 6 missing", "hemodynamics": "Genetic", "summary": "Arch collapse and drifting."},
+            {"name": "Hyperdontia", "badge": "1-3%", "hemodynamics": "Males", "summary": "Mesiodens, paramolar, distomolar."},
+            {"name": "Microdontia", "badge": "0.8-8%", "hemodynamics": "Peg lateral", "summary": "With Down's syndrome."},
+            {"name": "Transposition", "badge": "Position", "hemodynamics": "Canine and premolars", "summary": "Orthodontic treatment."}
+        ]
+    },
+    "path_ch73_shape": {
+        "title": "Anomalies of Shape (TPD4 p949-952)",
+        "types": [
+            {"name": "Fusion", "badge": "0.5-2.5%", "hemodynamics": "Two buds", "summary": "Separate canals."},
+            {"name": "Gemination", "badge": "1%", "hemodynamics": "One bud", "summary": "Single canal, bifid crown."},
+            {"name": "Concrescence", "badge": "Cementum", "hemodynamics": "Posterior maxilla", "summary": "Two formed teeth."},
+            {"name": "Talon cusp", "badge": "0.06-7.7%", "hemodynamics": "Cingulum", "summary": "Pulp horn may be inside."},
+            {"name": "Dens invaginatus", "badge": "1-10%", "hemodynamics": "Lateral incisor", "summary": "Types 1, 2 and 3."},
+            {"name": "Taurodontism", "badge": "Bull tooth", "hemodynamics": "Low pulpal floor", "summary": "Hypo, meso, hyper."},
+            {"name": "Dilaceration", "badge": "Bend", "hemodynamics": "Injury", "summary": "Maxillary incisors."}
+        ]
+    },
+    "path_ch73_dentin": {
+        "title": "Dentin Disorders (TPD4 p954-955)",
+        "types": [
+            {"name": "Shields I", "badge": "COL1A1, COL1A2", "hemodynamics": "With osteogenesis imperfecta", "summary": "Opalescent teeth."},
+            {"name": "Shields II", "badge": "DSPP", "hemodynamics": "Isolated", "summary": "Hereditary opalescent teeth."},
+            {"name": "Shields III", "badge": "Brandywine", "hemodynamics": "Isolated", "summary": "Opalescent teeth."},
+            {"name": "Dentin dysplasia", "badge": "Rootless", "hemodynamics": "Autosomal dominant", "summary": "Normal crown, loose tooth."},
+            {"name": "Ghost teeth", "badge": "Localized", "hemodynamics": "Neural crest, circulation", "summary": "Large pulp, thin shell."}
+        ]
+    },
+    "path_ch73_amelogenesis": {
+        "title": "Amelogenesis Imperfecta (TPD4 p956-957)",
+        "types": [
+            {"name": "I Hypoplastic", "badge": "IA-IG", "hemodynamics": "Deposition fails", "summary": "Thin or pitted, hard."},
+            {"name": "II Hypomaturation", "badge": "IIA-IID", "hemodynamics": "Maturation fails", "summary": "Soft, mottled, snow capped."},
+            {"name": "III Hypocalcified", "badge": "IIIA, IIIB", "hemodynamics": "Mineralization fails", "summary": "Yellow-orange, only cervical enamel stays."},
+            {"name": "IV Mixed", "badge": "IVA, IVB", "hemodynamics": "DLX3", "summary": "With taurodontism."}
+        ]
+    },
     "ging_ch59_classification": {
         "title": "International Workshop, 1999 (TPD4 p745)",
         "types": [
@@ -3217,6 +3259,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch73_mesiodens",
+        "title": "A Cone between the Incisors",
+        "clue": "An 8-year-old boy has a small conical tooth between the upper central incisors, which are pushed apart.",
+        "diagnosis": "Mesiodens (supernumerary tooth)",
+        "viva_pearl": "Hyperdontia 1-3%, males, 80% single; extract, then align (TPD4 p946)."
+    },
+    {
+        "id": "spot_ch73_talon",
+        "title": "Claw behind the Incisor",
+        "clue": "A sharp cusp projects from the cingulum of an upper lateral incisor and irritates the tongue.",
+        "diagnosis": "Talon's cusp",
+        "viva_pearl": "A pulp horn may be inside: reduce gradually with fluoride (TPD4 p951)."
+    },
+    {
+        "id": "spot_ch73_ghost",
+        "title": "Ghost on the Film",
+        "clue": "A group of upper anterior teeth on one side shows thin outlines with huge pulps.",
+        "diagnosis": "Regional odontodysplasia",
+        "viva_pearl": "Peaks at 2-4 and 7-11 years; retain the teeth (TPD4 p954)."
+    },
+    {
+        "id": "spot_ch73_di",
+        "title": "Amber Teeth, No Pulp",
+        "clue": "A child has worn, translucent blue-brown primary teeth. The radiograph shows no pulp chambers.",
+        "diagnosis": "Dentinogenesis imperfecta",
+        "viva_pearl": "Autosomal dominant, DSPP; full coverage crowns (TPD4 p954)."
+    },
+    {
         "id": "spot_ch59_jp",
         "title": "Clean Mouth, Loose Molars",
         "clue": "A healthy 15-year-old has drifting upper incisors, loose first molars and almost no plaque. The radiograph shows an arc of bone loss.",
@@ -4752,6 +4822,29 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch73_fusion_gemination",
+        "title": "Fusion versus Gemination",
+        "table": [
+            ["Feature", "A: Fusion", "B: Gemination"],
+            ["Buds", "Two", "One"],
+            ["Canals", "Separate", "Single"],
+            ["Prevalence", "0.5-2.5%", "1%"],
+            ["Source", "TPD4 p949", "TPD4 p949"]
+        ]
+    },
+    {
+        "id": "comp_ch73_ai_di",
+        "title": "Amelogenesis versus Dentinogenesis Imperfecta",
+        "table": [
+            ["Feature", "A: Amelogenesis", "B: Dentinogenesis"],
+            ["Tissue", "Enamel", "Dentin"],
+            ["Color", "White, yellow, brown", "Blue to brown, translucent"],
+            ["Inheritance", "AD, AR, X-linked", "AD"],
+            ["Gene", "ENAM, AMELX and others", "DSPP"],
+            ["Source", "TPD4 p956-957", "TPD4 p954"]
+        ]
+    },
     {
         "id": "comp_ch59_local_general",
         "title": "Localized versus Generalized Early-Onset Periodontitis",

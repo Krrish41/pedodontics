@@ -7068,18 +7068,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 94,
-    "readingTime": "94 min read",
+    "id": "developmental-anomalies-classification-number-size-and-position",
+    "title": "Developmental Anomalies: Classification, Number, Size and Position",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 373,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/developmental-anomalies-classification-number-size-and-position",
+    "order": 373,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "developmental-anomalies-classification-number-size-and-position"
+    ]
+  },
+  {
+    "id": "developmental-anomalies-shape-of-teeth-and-roots",
+    "title": "Developmental Anomalies: Shape of Teeth and Roots",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 374,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/developmental-anomalies-shape-of-teeth-and-roots",
+    "order": 374,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "developmental-anomalies-shape-of-teeth-and-roots"
+    ]
+  },
+  {
+    "id": "developmental-anomalies-of-dentin-and-regional-odontodysplasia",
+    "title": "Developmental Anomalies of Dentin and Regional Odontodysplasia",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 375,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/developmental-anomalies-of-dentin-and-regional-odontodysplasia",
+    "order": 375,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "developmental-anomalies-of-dentin-and-regional-odontodysplasia"
+    ]
+  },
+  {
+    "id": "amelogenesis-imperfecta",
+    "title": "Amelogenesis Imperfecta",
+    "category": "Oral Pathology and Forensics",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 376,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/amelogenesis-imperfecta",
+    "order": 376,
+    "tags": [
+      "Oral Pathology and Forensics",
+      "pedo",
+      "amelogenesis-imperfecta"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 95,
+    "readingTime": "95 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 377,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "order": 373,
+    "order": 377,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",
