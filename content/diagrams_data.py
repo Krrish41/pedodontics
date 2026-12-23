@@ -11,7 +11,7 @@ _TITLE = '<text x="{x}" y="32" fill="#fb7185" font-size="15" font-weight="700" t
 
 
 def _svg_ch54_ipc_layers():
-    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="INDIRECT PULP CAPPING: LAYERS OF CARIOUS DENTIN (TPD p639-641)") + '''
+    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="INDIRECT PULP CAPPING: LAYERS OF CARIOUS DENTIN (TPD4 p683-685)") + '''
             <rect x="24" y="50" width="420" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
             <path d="M70 140 Q60 90 110 80 Q170 70 234 80 Q300 70 360 80 Q410 90 400 140 L392 250 Q360 280 320 262 L330 420 L290 420 L262 290 L210 290 L182 420 L142 420 L152 262 Q112 280 80 250 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>
             <path d="M150 200 Q160 150 234 145 Q310 150 322 200 L300 250 L172 250 Z" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.5"/>
@@ -36,7 +36,7 @@ def _svg_ch54_ipc_layers():
             <text x="504" y="206" fill="#94a3b8" font-size="10">bacteria - RETAIN (affected dentin)</text>
             <line x1="478" y1="226" x2="500" y2="226" stroke="#34d399" stroke-width="3" stroke-dasharray="5,3"/>
             <text x="504" y="230" fill="#34d399" font-size="11">Reparative (tertiary) dentin forming</text>
-            <text x="628" y="268" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">SEQUELAE (TPD p642)</text>
+            <text x="628" y="268" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">SEQUELAE (TPD4 p686)</text>
             <text x="478" y="292" fill="#e2e8f0" font-size="10.5">1. Cellular fibrillar dentin - first 2 months</text>
             <text x="478" y="312" fill="#e2e8f0" font-size="10.5">2. Globular dentin - 3 months</text>
             <text x="478" y="332" fill="#e2e8f0" font-size="10.5">3. Tubular (uniform mineralized) dentin</text>
@@ -51,7 +51,7 @@ def _svg_ch54_ipc_layers():
 def _svg_ch54_dpc():
     zones = [("Necrotic zone", "#7f1d1d"), ("Calcified bridge (osteodentin)", "#e2e8f0"),
              ("Odontoblasts", "#fbbf24"), ("Normal fibroblasts", "#fb7185"), ("Normal pulp", "#9f1239")]
-    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="DIRECT PULP CAPPING AND HEALING ZONES (TPD p642-643)"), '''
+    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="DIRECT PULP CAPPING AND HEALING ZONES (TPD4 p686-687)"), '''
             <rect x="24" y="50" width="360" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
             <path d="M60 130 Q52 80 100 72 Q150 64 204 72 Q260 64 310 72 Q352 80 344 130 L336 230 Q306 256 270 240 L280 420 L244 420 L222 270 L182 270 L160 420 L124 420 L134 240 Q98 256 68 230 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>
             <path d="M130 190 Q140 140 204 136 Q270 140 280 190 L262 236 L146 236 Z" fill="#9f1239" stroke="#fda4af" stroke-width="1.5"/>
@@ -66,7 +66,7 @@ def _svg_ch54_dpc():
             <text x="300" y="176" fill="#fbbf24" font-size="10">Pin point exposure</text>
             <text x="300" y="190" fill="#fbbf24" font-size="10">(less than 1 mm)</text>
             <rect x="400" y="50" width="396" height="230" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
-            <text x="598" y="74" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">ZONES FROM MATERIAL INWARD (Fig. 54.2)</text>''']
+            <text x="598" y="74" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">ZONES FROM MATERIAL INWARD (Fig. 54.3)</text>''']
     for i, (name, col) in enumerate(zones):
         y = 90 + i * 36
         parts.append(f'''
@@ -97,7 +97,7 @@ def _svg_ch54_dpc():
 
 
 def _svg_ch54_formocresol():
-    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="FORMOCRESOL PULPOTOMY AND FIXATION ZONES (TPD p646-648)") + '''
+    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="FORMOCRESOL PULPOTOMY AND FIXATION ZONES (TPD4 p690-692)") + '''
             <rect x="24" y="50" width="400" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
             <path d="M70 120 L80 80 Q224 56 368 80 L378 120 L372 168 Q340 190 300 178 L310 420 L270 420 L246 208 L202 208 L178 420 L138 420 L148 178 Q108 190 76 168 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>
             <path d="M66 118 L76 70 Q224 44 372 70 L382 118 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.5"/>
@@ -111,7 +111,7 @@ def _svg_ch54_formocresol():
             <text x="224" y="240" fill="#fbbf24" font-size="10.5" text-anchor="middle">Brown fixed stumps</text>
             <text x="224" y="256" fill="#fbbf24" font-size="10.5" text-anchor="middle">(sign of fixation)</text>
             <text x="224" y="300" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Vital radicular pulp</text>
-            <text x="224" y="440" fill="#94a3b8" font-size="10" text-anchor="middle">1/5 Buckley's formocresol: 4 min (TPD) / 5 min (TOP)</text>
+            <text x="224" y="440" fill="#94a3b8" font-size="10" text-anchor="middle">1/5 Buckley's formocresol: 4 min (TPD4) / 5 min (TOP)</text>
 
             <rect x="440" y="50" width="356" height="250" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
             <text x="618" y="74" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">ZONES AT 7 TO 14 DAYS</text>
@@ -141,12 +141,12 @@ def _svg_ch54_formocresol():
 
 def _svg_ch54_agent_map():
     cats = [
-        ("DEVITALIZATION", "#be123c", ["Formocresol: 1/5 Buckley, 4-5 min", "Electrosurgery: 40%, 1 s arc, 5 s cool", "Laser: Nd:YAG 20 Hz", "Two stage: Gysi, Easlick's, paraform", "  - sealed 1 to 2 weeks"]),
+        ("DEVITALIZATION", "#be123c", ["Formocresol: 1/5 Buckley, 4-5 min", "Electrosurgery: 40%, 1 s arc, 5 s cool", "Laser: diode 810 nm 3 W; Nd:YAG 20 Hz", "Two stage: Gysi, Easlick's, paraform", "  - sealed 1 to 2 weeks"]),
         ("PRESERVATION", "#0e7490", ["Glutaraldehyde 2-5% (Kopel 1979)", "  - 90 percent gone in 3 days", "Ferric sulfate 15.5%", "  - metal-protein clot (Ranly)", "ZOE"]),
-        ("REGENERATION", "#15803d", ["Ca(OH)2 - dentin bridge", "MTA - pH 10.2 to 12.5, 70 MPa", "BMP (Urist 1965), osteogenic protein", "Enriched collagen, freeze dried bone", "Lyophilized platelet, EMD"]),
+        ("REGENERATION", "#15803d", ["Ca(OH)2 - dentin bridge", "MTA - pH 12.5; Biodentine - 10 min set", "BMP (Urist 1965), osteogenic protein", "Enriched collagen, freeze dried bone", "Lyophilized platelet, EMD"]),
         ("MORTAL (NONVITAL)", "#6d28d9", ["Beechwood cresol / formocresol", "Sealed 1 to 2 weeks", "Antiseptic paste in chamber", "Stainless steel crown", "Now: pulpectomy preferred"]),
     ]
-    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PULPOTOMY AGENTS BY TREATMENT OBJECTIVE (TPD p645; TOP p348-349)"), '''
+    parts = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PULPOTOMY AGENTS BY TREATMENT OBJECTIVE (TPD4 p690; TOP p348-349)"), '''
             <rect x="300" y="48" width="220" height="40" rx="8" fill="#4c0519" stroke="#f43f5e" stroke-width="1.5"/>
             <text x="410" y="66" fill="#fff" font-size="11.5" font-weight="700" text-anchor="middle">CORONAL PULP AMPUTATED</text>
             <text x="410" y="81" fill="#fecdd3" font-size="10" text-anchor="middle">Bleeding stops within 5 minutes?</text>''']
@@ -170,7 +170,7 @@ def _svg_ch54_agent_map():
 
 
 def _svg_ch54_cvek_apexogenesis():
-    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="CVEK PARTIAL PULPOTOMY AND APEXOGENESIS (TPD p651, p654; AAPD p6)") + '''
+    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="CVEK PARTIAL PULPOTOMY AND APEXOGENESIS (TPD4 p695, p701; AAPD p6)") + '''
             <rect x="24" y="50" width="380" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
             <text x="214" y="74" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">AT TREATMENT</text>
             <path d="M150 110 L170 96 L262 96 L276 120 L270 200 L262 420 L250 430 L178 430 L166 420 L158 200 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>
@@ -198,6 +198,24 @@ def _svg_ch54_cvek_apexogenesis():
             <line x1="640" y1="406" x2="696" y2="406" stroke="#34d399"/>
             <text x="606" y="446" fill="#94a3b8" font-size="10" text-anchor="middle">RCT only after root development completes</text>
         </svg>''')
+
+
+def _svg_ch54_biodentine():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="BIODENTINE PULPOTOMY AND SETTING TIME AGAINST MTA (TPD4 p701)")]
+    p.append(_panel(20, 48, 340, 426, "AFTER THE PULPOTOMY"))
+    p.append('<path d="M70 176 Q64 132 100 122 Q190 104 280 122 Q316 132 310 176 L304 226 Q278 244 250 234 L268 440 Q256 450 244 440 L214 262 L166 262 L136 440 Q124 450 112 440 L130 234 Q102 244 76 226 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>')
+    p.append('<path d="M64 176 L74 118 Q190 88 306 118 L316 176 Z" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.5"/>')
+    p.append('<rect x="122" y="150" width="136" height="88" rx="8" fill="#fde68a"/><path d="M140 238 L125 428" stroke="#e11d48" stroke-width="9" stroke-linecap="round"/><path d="M240 238 L255 428" stroke="#e11d48" stroke-width="9" stroke-linecap="round"/>')
+    p.append(_lines(190, 138, ["Stainless steel crown"], 13, 16, "#0f172a", "middle") + _lines(190, 192, ["BIODENTINE", "on the stumps", "and in the chamber"], 13, 18, "#0f172a", "middle"))
+    p.append(_lines(190, 318, ["Vital", "radicular", "pulp"], 13.5, 18, "#fecdd3", "middle"))
+    p.append(_panel(376, 48, 424, 190, "FINAL SETTING TIME (TABLE 54.1)", "#fbbf24"))
+    p.append(_lines(396, 112, ["Biodentine"], 14, 16, "#fde68a") + '<rect x="484" y="97" width="14" height="22" rx="3" fill="#34d399"/>' + _lines(508, 113, ["10.1 minutes (initial 6)"], 14, 16))
+    p.append(_lines(396, 158, ["MTA"], 14, 16, "#fde68a") + '<rect x="484" y="143" width="236" height="22" rx="3" fill="#fb7185"/>' + _lines(602, 159, ["175 minutes (initial 70)"], 14, 16, "#0f172a", "middle"))
+    p.append(_lines(588, 202, ["Tricalcium silicate 80.1%, calcium carbonate 14.9%,", "zirconium oxide 5%; liquid has calcium chloride"], 13, 19, "#e2e8f0", "middle"))
+    p.append(_panel(376, 250, 424, 224, "MIXING AND PLACEMENT", "#38bdf8"))
+    p.append(_lines(396, 304, ["1. Hemostasis of the stumps", "2. Strike the capsule on a solid surface", "3. Add 5 drops, triturate 30 seconds", "4. Condense: amalgam carrier, moist pellet", "5. Fill the cavity; wait 9 to 12 minutes", "6. Steel crown with glass ionomer cement"], 14.5, 29))
+    p.append('</svg>')
+    return "".join(p)
 
 
 def _svg_ch55_pulpectomy():
@@ -10139,6 +10157,8 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch63_primary()
     if "pulp_ch54_indirect_pulp_capping" in ch_id:
         return _svg_ch54_ipc_layers()
+    if "pulp_ch54_newer_pulpotomy_agents" in ch_id:
+        return _svg_ch54_biodentine()
     if "pulp_ch54_direct_pulp_capping" in ch_id:
         return _svg_ch54_dpc()
     if "pulp_ch54_pulpotomy_formocresol" in ch_id:
@@ -11844,6 +11864,10 @@ LAYMAN_ANALOGIES = {
     "pulp_ch54_indirect_pulp_capping": {
         "title": "Scraping Rot Off a Wooden Beam",
         "analogy": "Think of a beam with surface rot: you scrape away the soft, crumbling, rotten outer layer, but stop when the wood is merely stained yet firm, because digging further would go straight through. Seal it with varnish and the sound wood underneath hardens and strengthens itself over the following weeks."
+    },
+    "pulp_ch54_newer_pulpotomy_agents": {
+        "title": "Quick-Set Plaster for a Cut Stump",
+        "analogy": "Older sealers work but take hours to harden, like slow cement. Biodentine is the quick-set version: the same family, ready before the child leaves the chair."
     },
     "pulp_ch54_direct_pulp_capping": {
         "title": "A Plaster Over a Pin Prick",
@@ -14561,38 +14585,47 @@ FLASHCARDS = {
         {"q": "Characteristic anxiety of differentiation?", "a": "Stranger anxiety (TOP p133)."}
     ],
     "pulp_ch54_indirect_pulp_capping": [
-        {"q": "Define indirect pulp capping (Ingle).", "a": "A procedure where a small amount of carious dentin is retained in deep areas of the cavity to avoid pulp exposure, followed by a suitable medicament and restorative material that seals off the carious dentin and encourages pulp recovery (TPD p639)."},
-        {"q": "Eidelman's (1965) objectives of IPC?", "a": "Arrest the carious process, promote dentin sclerosis, stimulate tertiary dentin, remineralize carious dentin (TPD p639)."},
-        {"q": "Re-entry interval in two-appointment IPC?", "a": "6 to 8 weeks (TPD p641; TOP p345)."},
-        {"q": "Three dentin types formed after IPC?", "a": "Cellular fibrillar (first 2 months), globular (3 months), tubular dentin; 0.1 mm at 3 months (TPD p642)."},
-        {"q": "Stain for infected dentin?", "a": "0.5% fuschin or 1.0% acid red in 0.2% propylene glycol (TOP p345)."}
+        {"q": "Define indirect pulp capping (Ingle).", "a": "A procedure where a small amount of carious dentin is retained in deep areas of the cavity to avoid pulp exposure, followed by a suitable medicament and restorative material that seals off the carious dentin and encourages pulp recovery (TPD4 p683)."},
+        {"q": "Eidelman's (1965) objectives of IPC?", "a": "Arrest the carious process, promote dentin sclerosis, stimulate tertiary dentin, remineralize carious dentin (TPD4 p683)."},
+        {"q": "Re-entry interval in two-appointment IPC?", "a": "6 to 8 weeks (TPD4 p685; TOP p345)."},
+        {"q": "Three dentin types formed after IPC?", "a": "Cellular fibrillar (first 2 months), globular (3 months), tubular dentin; 0.1 mm at 3 months (TPD4 p686)."},
+        {"q": "Stain for infected dentin?", "a": "0.5% fuschin or 1.0% acid red in 0.2% propylene glycol (TOP p345)."},
+        {"q": "Stepwise excavation interval?", "a": "6 to 8 months; re-entry is always attempted (TPD4 p686)."}
+    ],
+    "pulp_ch54_newer_pulpotomy_agents": [
+        {"q": "Biodentine powder?", "a": "Tricalcium silicate 80.1%, calcium carbonate 14.9%, zirconium oxide 5% (TPD4 p701)."},
+        {"q": "Biodentine final set?", "a": "10.1 minutes; MTA 175 minutes (TPD4 p701)."},
+        {"q": "Portland cement lacks?", "a": "Bismuth oxide (TPD4 p696-697)."},
+        {"q": "PRP introduced by?", "a": "Marx, 1998 (TPD4 p700)."},
+        {"q": "Pulpotec acts by?", "a": "Cicatrization of the stump (TPD4 p700)."}
     ],
     "pulp_ch54_direct_pulp_capping": [
-        {"q": "Define direct pulp capping (Kopel 1992).", "a": "Placement of a medicament or nonmedicated material on a pulp exposed while excavating the last portions of deep dentinal caries or as a result of trauma (TPD p642)."},
-        {"q": "Dycal base and catalyst composition?", "a": "Base (brown): titanium dioxide in glycol salicylate. Catalyst (white): calcium hydroxide and zinc oxide in ethyl toluene sulfonamide (TPD p642)."},
-        {"q": "Glass and Zander (1949) - 28 days?", "a": "Zone of new dentin (TPD p642)."},
-        {"q": "Why is DPC contraindicated in primary teeth?", "a": "More odontoclasts than odontoblasts; capping triggers internal resorption; abundant blood supply and poor localization of infection (TPD p645)."},
+        {"q": "Define direct pulp capping (Kopel 1992).", "a": "Placement of a medicament or nonmedicated material on a pulp exposed while excavating the last portions of deep dentinal caries or as a result of trauma (TPD4 p686)."},
+        {"q": "Dycal base and catalyst composition?", "a": "Base (brown): titanium dioxide in glycol salicylate. Catalyst (white): calcium hydroxide and zinc oxide in ethyl toluene sulfonamide (TPD4 p686)."},
+        {"q": "Glass and Zander (1949) - 28 days?", "a": "Zone of new dentin (TPD4 p688)."},
+        {"q": "Why is DPC contraindicated in primary teeth?", "a": "More odontoclasts than odontoblasts; capping triggers internal resorption; abundant blood supply and poor localization of infection (TPD4 p689)."},
         {"q": "Source of calcium in the dentin bridge?", "a": "The blood stream, not the calcium hydroxide (TOP p348)."}
     ],
     "pulp_ch54_pulpotomy_formocresol": [
-        {"q": "Define pulpotomy (Finn 1995).", "a": "Complete removal of the coronal portion of the dental pulp, followed by a suitable dressing or medicament that will promote healing and preserve vitality (TPD p645)."},
-        {"q": "Buckley's formula?", "a": "Cresol 35%, glycerol 15%, formaldehyde 19%, water 31% (TPD p647)."},
-        {"q": "Current formocresol application time?", "a": "4 minutes (TPD p646); 5 minutes in TOP (p351); 1 minute suggested by Garcia Godoy (TOP p352)."},
-        {"q": "Sign of adequate fixation?", "a": "Brownish discoloration of the pellet and pulp stump (TPD p647)."},
-        {"q": "Bleeding must stop within?", "a": "Five minutes (Heilig 1984, Waterhouse 2000) (TPD p646)."}
+        {"q": "Define pulpotomy (Finn 1995).", "a": "Complete removal of the coronal portion of the dental pulp, followed by a suitable dressing or medicament that will promote healing and preserve vitality (TPD4 p689)."},
+        {"q": "Buckley's formula?", "a": "Cresol 35%, glycerol 15%, formaldehyde 19%, water 31% (TPD4 p690)."},
+        {"q": "Current formocresol application time?", "a": "4 minutes (TPD4 p690); 5 minutes in TOP (p351); 1 minute suggested by Garcia Godoy (TOP p352)."},
+        {"q": "Sign of adequate fixation?", "a": "Brownish discoloration of the pellet and pulp stump (TPD4 p692)."},
+        {"q": "Bleeding must stop within?", "a": "Five minutes (Heilig 1984, Waterhouse 2000) (TPD4 p690)."}
     ],
     "pulp_ch54_other_pulpotomy_techniques": [
-        {"q": "Three two-visit devitalizing pastes?", "a": "Gysi Triopaste, Easlick's paraformaldehyde paste, paraform devitalizing paste (TPD p649)."},
-        {"q": "Glutaraldehyde concentration and elimination?", "a": "2 to 5% (TOP p354); 90 percent gone in 3 days (TPD p650)."},
-        {"q": "Ferric sulfate concentration and action?", "a": "15.5%; agglutinated blood proteins plug capillary orifices, metal-protein clot (TPD p650)."},
-        {"q": "Electrosurgery settings?", "a": "Hyfrecator 40% power, 705A electrode 1-2 mm above stump, 1 s arc, 5 s cool-down (TPD p650)."},
-        {"q": "Mortal pulpotomy medicament?", "a": "Beechwood cresol sealed 1 to 2 weeks (TPD p651; TOP p352)."}
+        {"q": "Three two-visit devitalizing pastes?", "a": "Gysi Triopaste, Easlick's paraformaldehyde paste, paraform devitalizing paste (TPD4 p693)."},
+        {"q": "Glutaraldehyde concentration and elimination?", "a": "2 to 5% (TOP p354); 90 percent gone in 3 days (TPD4 p694)."},
+        {"q": "Ferric sulfate concentration and action?", "a": "15.5%; agglutinated blood proteins plug capillary orifices, metal-protein clot (TPD4 p694)."},
+        {"q": "Electrosurgery settings?", "a": "Hyfrecator 40% power, 705A electrode 1-2 mm above stump, 1 s arc, 5 s cool-down (TPD4 p695)."},
+        {"q": "Mortal pulpotomy medicament?", "a": "Beechwood cresol sealed 1 to 2 weeks (TPD4 p696; TOP p352)."},
+        {"q": "Diode laser settings?", "a": "810 nm, 3 W, continuous, 400 micron fiber, 2 to 3 minutes at most (TPD4 p695)."}
     ],
     "pulp_ch54_current_concepts_cvek_apexogenesis": [
-        {"q": "MTA pH and strength?", "a": "Initial pH 10.2, set 12.5; compressive strength 70 MPa (TPD p652)."},
-        {"q": "Growth factors in lyophilized platelet?", "a": "TGF, PDGF, BMPs, IGF (TPD p652)."},
-        {"q": "Who proposed Cvek's pulpotomy?", "a": "Mejare and Cvek in 1978 (TPD p651)."},
-        {"q": "Define apexogenesis.", "a": "Treatment of a vital pulp by capping or pulpotomy to permit continued root growth and closure of the open apex (TPD p654)."},
+        {"q": "MTA pH and strength?", "a": "Initial pH 10.2, set 12.5; compressive strength 70 MPa (TPD4 p697)."},
+        {"q": "Growth factors in lyophilized platelet?", "a": "TGF, PDGF, BMPs, IGF (TPD4 p698)."},
+        {"q": "Who proposed Cvek's pulpotomy?", "a": "Mejare and Cvek in 1978 (TPD4 p695)."},
+        {"q": "Define apexogenesis.", "a": "Treatment of a vital pulp by capping or pulpotomy to permit continued root growth and closure of the open apex (TPD4 p701)."},
         {"q": "AAPD partial pulpotomy depth?", "a": "1 mm to 3 mm or deeper; calcium silicate at least 1.5 mm thick (AAPD p6)."}
     ],
     "pulp_ch55_pulpectomy_primary_teeth": [

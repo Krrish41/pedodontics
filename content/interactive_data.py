@@ -4360,7 +4360,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch54_pulpotomy_formocresol": {
-        "title": "Pulpotomy Classification Explorer (TPD p645; TOP p348-349)",
+        "title": "Pulpotomy Classification Explorer (TPD4 p690; TOP p348-349)",
         "types": [
             {
                 "name": "Devitalization",
@@ -4372,7 +4372,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Preservation",
                 "badge": "Minimal Devitalization, Noninductive",
                 "hemodynamics": "Maximum Vital Tissue | No Reparative Dentin",
-                "summary": "ZnO eugenol, glutaraldehyde, ferric sulfate (TPD); glutaraldehyde and ferric sulphate (TOP)."
+                "summary": "ZnO eugenol, glutaraldehyde, ferric sulfate (TPD4); glutaraldehyde and ferric sulphate (TOP)."
             },
             {
                 "name": "Regeneration",
@@ -4388,8 +4388,19 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "pulp_ch54_newer_pulpotomy_agents": {
+        "title": "Newer Pulpotomy Agents Explorer (TPD4 p696-703)",
+        "types": [
+            {"name": "Biodentine", "badge": "Dentin Substitute", "hemodynamics": "Sets in 10.1 min", "summary": "Tricalcium silicate 80.1%; capsule, 5 drops, 30 seconds."},
+            {"name": "Portland Cement", "badge": "Conti", "hemodynamics": "No Bismuth Oxide", "summary": "Otherwise the same as MTA."},
+            {"name": "Platelet-Rich Plasma", "badge": "Marx 1998", "hemodynamics": "Growth Factors", "summary": "Autologous platelets in a fibrin clot."},
+            {"name": "Pulpotec", "badge": "Radiopaque Paste", "hemodynamics": "Cicatrization", "summary": "Polyoxymethylene and iodoform; liquid has formaldehyde."},
+            {"name": "Propolis", "badge": "Bee Product", "hemodynamics": "Flavonoids", "summary": "10% tincture as effective as formocresol."},
+            {"name": "Ankaferd Blood Stopper", "badge": "Five Plants", "hemodynamics": "Protein Network", "summary": "Erythrocytes aggregate; bleeding stops."}
+        ]
+    },
     "pulp_ch54_direct_pulp_capping": {
-        "title": "Pulp Capping Agents Explorer (TPD p644-645)",
+        "title": "Pulp Capping Agents Explorer (TPD4 p688-689)",
         "types": [
             {
                 "name": "Calcium Hydroxide",
@@ -6775,28 +6786,35 @@ SPOTTER_HOTSPOTS = [
         "title": "Firm Leathery Discolored Dentin Over a Pulp Horn",
         "clue": "Deep cavity in a vital asymptomatic molar: soft brown dentin removed, a firm discolored layer remains close to the pulp with no exposure.",
         "diagnosis": "Affected dentin retained in indirect pulp capping.",
-        "viva_pearl": "Covered with Ca(OH)2 and reinforced ZOE; re-entry, if done, after 6 to 8 weeks (TPD p641)."
+        "viva_pearl": "Covered with Ca(OH)2 and reinforced ZOE; re-entry, if done, after 6 to 8 weeks (TPD4 p685)."
     },
     {
         "id": "spot_ch54_brown_stumps",
         "title": "Brown Discolored Pulp Stumps and Pellet",
         "clue": "After a 4 minute application of a diluted medicament on amputated stumps of a primary molar, the pellet and stumps look brownish.",
         "diagnosis": "Adequate fixation in formocresol pulpotomy.",
-        "viva_pearl": "Buckley's formocresol at 1/5 strength; ZOE placed next, stainless steel crown after one week (TPD p647)."
+        "viva_pearl": "Buckley's formocresol at 1/5 strength; ZOE placed next, stainless steel crown after one week (TPD4 p692)."
     },
     {
         "id": "spot_ch54_black_stumps",
         "title": "Dry, Completely Blackened Pulp Stumps",
         "clue": "Electrode held 1 to 2 mm above the stumps, 1 second arc then 5 second cool-down.",
         "diagnosis": "Correctly performed electrosurgical pulpotomy.",
-        "viva_pearl": "Hyfrecator plus 7-797 at 40% power with 705A electrode; ZOE directly against stumps (TPD p650)."
+        "viva_pearl": "Hyfrecator plus 7-797 at 40% power with 705A electrode; ZOE directly against stumps (TPD4 p695)."
     },
     {
         "id": "spot_ch54_dentin_bridge",
         "title": "Radiopaque Bridge Below a Fracture in an Open-Apex Incisor",
         "clue": "Young permanent incisor treated after a complicated crown fracture shows a hard tissue bridge and continued root growth at recall.",
         "diagnosis": "Successful Cvek partial pulpotomy (apexogenesis).",
-        "viva_pearl": "Mejare and Cvek 1978; permanent restoration with amalgam after the bridge is seen (TPD p651)."
+        "viva_pearl": "Mejare and Cvek 1978; permanent restoration with amalgam after the bridge is seen (TPD4 p695)."
+    },
+    {
+        "id": "spot_ch54_biodentine_capsule",
+        "title": "Capsule, Five Drops of Liquid and a Triturator",
+        "clue": "A capsule is struck on a hard surface, five drops of liquid are added, it is triturated for 30 seconds and the mix is carried to pulp stumps with an amalgam carrier.",
+        "diagnosis": "Biodentine being used for a pulpotomy.",
+        "viva_pearl": "Final set 10.1 minutes; wait 9 to 12 minutes, then a stainless steel crown (TPD4 p701)."
     },
     {
         "id": "spot_ch55_dark_oozing",
@@ -9199,7 +9217,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ipc_dpc",
-        "title": "Indirect versus Direct Pulp Capping (TPD p639-645; TOP p343)",
+        "title": "Indirect versus Direct Pulp Capping (TPD4 p683-689; TOP p343)",
         "table": [
             ["Exposure", "IPC: none, carious dentin retained", "DPC: pin point / less than 1 mm exposure"],
             ["Material on", "IPC: affected dentin", "DPC: exposed pulp"],
@@ -9207,8 +9225,26 @@ COMPARISON_PAIRS = [
         ]
     },
     {
+        "id": "comp_ch54_biodentine_mta",
+        "title": "Biodentine versus MTA (TPD4 p701)",
+        "table": [
+            ["Final set", "Biodentine: 10.1 minutes", "MTA: 175 minutes"],
+            ["Radiopacifier", "Biodentine: zirconium oxide", "MTA: bismuth oxide"],
+            ["Success at 12 months (Togaru)", "Biodentine: 95.5%", "MTA: 95.5%"]
+        ]
+    },
+    {
+        "id": "comp_ch54_ipt_stepwise",
+        "title": "Indirect Pulp Treatment versus Stepwise Excavation (TPD4 p684-686)",
+        "table": [
+            ["Re-entry", "IPT: may or may not be done", "Stepwise: always, at intervals"],
+            ["First step", "IPT: all infected dentin removed", "Stepwise: less invasive"],
+            ["Interval", "IPT: 6 to 8 weeks", "Stepwise: 6 to 8 months"]
+        ]
+    },
+    {
         "id": "comp_fc_glutaraldehyde",
-        "title": "Formocresol versus Glutaraldehyde (TPD p650; TOP p353-355)",
+        "title": "Formocresol versus Glutaraldehyde (TPD4 p694; TOP p353-355)",
         "table": [
             ["Fixation", "Formocresol: reversible, zones migrate apically", "Glutaraldehyde: cross-linking, fixed zone superficial"],
             ["Elimination", "Formocresol: systemic distribution", "Glutaraldehyde: 90 percent gone in 3 days"],
@@ -9217,7 +9253,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_apexogenesis_apexification",
-        "title": "Apexogenesis versus Apexification (TOP Table 8.13; TPD p654, p664)",
+        "title": "Apexogenesis versus Apexification (TOP Table 8.13; TPD4 p701, p715)",
         "table": [
             ["Pulp", "Apexogenesis: vital, minimal inflammation", "Apexification: necrotic (pulpless)"],
             ["Procedure", "Apexogenesis: capping or pulpotomy with Ca(OH)2", "Apexification: canal filled with Ca(OH)2 or MTA plug"],
