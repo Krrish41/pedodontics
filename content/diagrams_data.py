@@ -574,7 +574,7 @@ def _svg_ch63_primary():
 
 
 def _svg_ch65_skull():
-    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="CHILD VERSUS ADULT SKULL PROPORTIONS (TPD p780-783; TOP p518)") + '''
+    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="CHILD VERSUS ADULT SKULL PROPORTIONS (TPD4 p844-847; TOP p518)") + '''
             <rect x="24" y="50" width="380" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
             <text x="214" y="76" fill="#fda4af" font-size="12.5" font-weight="700" text-anchor="middle">CHILD: SKULL-TO-FACE RATIO HIGH</text>
             <ellipse cx="214" cy="190" rx="150" ry="104" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>
@@ -599,7 +599,7 @@ def _svg_ch65_skull():
             <text x="606" y="230" fill="#fbbf24" font-size="11.5" font-weight="700" text-anchor="middle">2. Symphysis / parasymphysis</text>
             <text x="606" y="246" fill="#94a3b8" font-size="10" text-anchor="middle">More than adults; often greenstick</text>
             <text x="606" y="300" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">3. Angle, then body</text>
-            <text x="606" y="420" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Nasal bones commonest overall; mandible second (TPD)</text>
+            <text x="606" y="420" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Nasal bones commonest overall; mandible second (TPD4)</text>
             <text x="606" y="438" fill="#94a3b8" font-size="10" text-anchor="middle">TOP: mandible commonest in hospitalized children</text>
         </svg>''')
 
@@ -624,7 +624,7 @@ def _svg_ch65_lip_closure():
         parts.append(f'<text x="618" y="{y + 24}" fill="#e2e8f0" font-size="11.5" text-anchor="middle">{i + 1}. {txt}</text>')
     parts.append('''
             <text x="618" y="330" fill="#94a3b8" font-size="10.5" text-anchor="middle">Debride, irrigate, remove grit (tattooing)</text>
-            <text x="618" y="350" fill="#94a3b8" font-size="10.5" text-anchor="middle">Close within 12 hours (TPD p783)</text>
+            <text x="618" y="350" fill="#94a3b8" font-size="10.5" text-anchor="middle">Close within 12 hours (TPD4 p847)</text>
             <text x="618" y="370" fill="#94a3b8" font-size="10.5" text-anchor="middle">Tetanus prophylaxis in all wounds</text>
             <text x="618" y="390" fill="#94a3b8" font-size="10.5" text-anchor="middle">Steristrips 48 h; sutures out at 5 days</text>
             <text x="618" y="410" fill="#94a3b8" font-size="10.5" text-anchor="middle">Soft tissue radiograph if fragments missing</text>
@@ -633,7 +633,7 @@ def _svg_ch65_lip_closure():
 
 
 def _svg_ch65_mandible():
-    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="CAP SPLINT WITH CIRCUMMANDIBULAR WIRES AND DISLOCATION REDUCTION (TPD p784, p791)") + '''
+    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="CAP SPLINT WITH CIRCUMMANDIBULAR WIRES AND DISLOCATION REDUCTION (TPD4 p848, p855)") + '''
             <rect x="24" y="50" width="420" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
             <text x="234" y="76" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">A. OPEN CAP SPLINT (INFANCY - 2 YEARS)</text>
             <path d="M60 140 L60 260 Q70 360 234 380 Q398 360 408 260 L408 140" fill="#13223e" stroke="#e2e8f0" stroke-width="3"/>
@@ -666,7 +666,7 @@ def _svg_ch65_mandible():
 
 
 def _svg_ch65_lefort():
-    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="LE FORT LINES AND THE ZYGOMATIC COMPLEX (TPD p787-790; TOP p519)") + '''
+    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="LE FORT LINES AND THE ZYGOMATIC COMPLEX (TPD4 p851-854; TOP p519)") + '''
             <rect x="24" y="50" width="460" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
             <path d="M254 70 Q380 74 410 170 Q420 260 380 320 L360 410 Q254 440 148 410 L128 320 Q88 260 98 170 Q128 74 254 70 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>
             <ellipse cx="190" cy="190" rx="44" ry="36" fill="#0b1329" stroke="#94a3b8"/>
@@ -14803,11 +14803,11 @@ FLASHCARDS = {
         {"q": "Primary prevention of dental injuries?", "a": "General safety measures, early treatment of large overjet, mouthguards (Welbury and Murray 1990, TOP p532)."}
     ],
     "surg_ch65_maxillofacial_evaluation": [
-        {"q": "Incidence of facial fractures in children?", "a": "1.3-4.9 percent under 11 years, 4.1-9.2 percent under 16 years (TPD p780); 4-6 percent of all facial fractures (TOP p497)."},
-        {"q": "Commonest mandibular fracture site in children?", "a": "Condyle, bilateral in about 20 percent; male:female 8:1 (TPD p781)."},
-        {"q": "Shock signs and fluid bolus in a child?", "a": "Tachycardia, cool extremities, systolic BP below 70 mm Hg; 20 mL/kg warm crystalloid (TPD p783)."},
+        {"q": "Incidence of facial fractures in children?", "a": "1.3-4.9 percent under 11 years, 4.1-9.2 percent under 16 years (TPD4 p844); 4-6 percent of all facial fractures (TOP p497)."},
+        {"q": "Commonest mandibular fracture site in children?", "a": "Condyle, bilateral in about 20 percent; male:female 8:1 (TPD4 p845)."},
+        {"q": "Shock signs and fluid bolus in a child?", "a": "Tachycardia, cool extremities, systolic BP below 70 mm Hg; 20 mL/kg warm crystalloid (TPD4 p847)."},
         {"q": "Intraosseous infusion site?", "a": "Proximal tibia under 5 years, distal tibia over 5 years (TOP p510)."},
-        {"q": "Radiograph of choice for mandible fractures?", "a": "OPG; CT for TMJ, midface and NOE (TPD p782)."}
+        {"q": "Radiograph of choice for mandible fractures?", "a": "OPG; CT for TMJ, midface and NOE (TPD4 p846)."}
     ],
     "surg_ch65_soft_tissue_injuries": [
         {"q": "Define abrasion (TOP).", "a": "Friction injury peeling off superficial skin layers, leaving a raw, exposed or bleeding surface (TOP p498)."},
@@ -14817,17 +14817,17 @@ FLASHCARDS = {
         {"q": "ABA minor burn in a child under 6?", "a": "First and second degree burns covering less than 10 percent BSA (TOP p517)."}
     ],
     "surg_ch65_mandibular_fractures": [
-        {"q": "Fixation in a child under 2 years?", "a": "Acrylic open cap splint with two circumferential wires for 2-3 weeks (TPD p784)."},
-        {"q": "Fixation at 5-8 years?", "a": "Gunning-type splints with occlusal blocks; circumferential and prenasal wires (TPD p784)."},
-        {"q": "Condylar fracture features?", "a": "Shortened ramus, chin deviated to the affected side, open bite on the unaffected side (TPD p787)."},
-        {"q": "Condylar fracture treatment in children?", "a": "Closed treatment; MMF 6-9 days only for extracapsular; exercise 3 months (TPD p787)."},
-        {"q": "Reduction of anterior dislocation?", "a": "Thumbs on mandibular molars, press down and back until the condyle passes the eminence (TPD p791)."}
+        {"q": "Fixation in a child under 2 years?", "a": "Acrylic open cap splint with two circumferential wires for 2-3 weeks (TPD4 p848)."},
+        {"q": "Fixation at 5-8 years?", "a": "Gunning-type splints with occlusal blocks; circumferential and prenasal wires (TPD4 p848)."},
+        {"q": "Condylar fracture features?", "a": "Shortened ramus, chin deviated to the affected side, open bite on the unaffected side (TPD4 p851)."},
+        {"q": "Condylar fracture treatment in children?", "a": "Closed treatment; MMF 6-9 days only for extracapsular; exercise 3 months (TPD4 p851)."},
+        {"q": "Reduction of anterior dislocation?", "a": "Thumbs on mandibular molars, press down and back until the condyle passes the eminence (TPD4 p855)."}
     ],
     "surg_ch65_midface_fractures": [
-        {"q": "Le Fort I other names?", "a": "Guerin fracture, floating palate (TPD p787)."},
-        {"q": "Le Fort III features?", "a": "Dish face, epistaxis and CSF rhinorrhea, mobile midface, airway obstruction (TPD p788-789)."},
-        {"q": "Zygomatic arch view?", "a": "Submental (jug handle) view (TPD p790)."},
-        {"q": "Orbital blowout radiographic sign?", "a": "Hanging tear drop sign; open trap door appearance (TPD p790)."},
-        {"q": "Characteristic pediatric nasal fracture?", "a": "Open book fracture; drain septal hematoma with a number 11 blade (TPD p790-791)."}
+        {"q": "Le Fort I other names?", "a": "Guerin fracture, floating palate (TPD4 p851)."},
+        {"q": "Le Fort III features?", "a": "Dish face, epistaxis and CSF rhinorrhea, mobile midface, airway obstruction (TPD4 p852-853)."},
+        {"q": "Zygomatic arch view?", "a": "Submental (jug handle) view (TPD4 p853)."},
+        {"q": "Orbital blowout radiographic sign?", "a": "Hanging tear drop sign; open trap door appearance (TPD4 p854)."},
+        {"q": "Characteristic pediatric nasal fracture?", "a": "Open book fracture; drain septal hematoma with a number 11 blade (TPD4 p854)."}
     ],
 }

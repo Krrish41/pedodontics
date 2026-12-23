@@ -60350,13 +60350,13 @@ Draw four incisors in sequence: **lesion and filled canal**, **flap and bony win
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
 
 ### High-Yield Key Points
-- Facial fractures in children are infrequent: 1.3 to 4.9 percent under 11 years and 4.1 to 9.2 percent under 16 years (TPD Reference, p780); pediatric injuries are 4-6 percent of all facial fractures, 0.6 to 1.2 percent below age 5 (TOP Reference, p497).
-- Rowe: fractures of the middle third in children comprise only 0.5 percent of the total (TPD Reference, p780; TOP Reference, p497).
-- Nasal bone and mandible account for the great majority; mandibular fractures are the commonest after nasal fractures, and the condyle is the most frequently fractured site, bilateral in about 20 percent (TPD Reference, p780-781).
-- Low incidence is explained by elastic bones, poor sinus pneumatization, protective prominent calvaria, thick soft tissue and supervised environment (TPD Reference, p780; TOP Reference, p497).
+- Facial fractures in children are infrequent: 1.3 to 4.9 percent under 11 years and 4.1 to 9.2 percent under 16 years (TPD4 Reference, p844); pediatric injuries are 4-6 percent of all facial fractures, 0.6 to 1.2 percent below age 5 (TOP Reference, p497).
+- Rowe: fractures of the middle third in children comprise only 0.5 percent of the total (TPD4 Reference, p844; TOP Reference, p497).
+- Nasal bone and mandible account for the great majority; mandibular fractures are the commonest after nasal fractures, and the condyle is the most frequently fractured site, bilateral in about 20 percent (TPD4 Reference, p845).
+- Low incidence is explained by elastic bones, poor sinus pneumatization, protective prominent calvaria, thick soft tissue and supervised environment (TPD4 Reference, p844-845; TOP Reference, p497).
 - Children: larger surface area to mass ratio (hypothermia), air swallowing (gastric dilatation), obligate nose breathers in infancy, pliable chest wall, blood pressure maintained despite hypovolemia (TOP Reference, p510).
-- Shock: tachycardia, cool extremities, systolic BP below 70 mm Hg; give a 20 mL/kg bolus of warm crystalloid (TPD Reference, p783).
-- OPG is the choice for mandibular fractures; CT for TMJ, midface and nasoethmoid fractures; Waters view for midface (TPD Reference, p782; TOP Reference, p513).
+- Shock: tachycardia, cool extremities, systolic BP below 70 mm Hg; give a 20 mL/kg bolus of warm crystalloid (TPD4 Reference, p847).
+- OPG is the choice for mandibular fractures; CT for TMJ, midface and nasoethmoid fractures; Waters view for midface (TPD4 Reference, p846; TOP Reference, p513).
 
 > [!TIP]
 > **Clinical Pearl:** A child's face breaks differently because it is still a growing, springy, tooth-filled structure under a large skull: expect head injury first, greenstick and condylar fractures rather than Le Fort lines, and remember that every treatment decision is also a decision about future growth.
@@ -60370,7 +60370,7 @@ Draw four incisors in sequence: **lesion and filled canal**, **flap and bony win
 #### 1. Likely Exam Questions, Definitions & Epidemiology
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Give the incidence and site prevalence of maxillofacial trauma in children. (Textbook questionnaire item 1, *TPD Reference, p792*.)
+* **Long Essay (15 Marks):** Give the incidence and site prevalence of maxillofacial trauma in children. (Textbook questionnaire item 1, *TPD4 Reference, p856*.)
 * **Long Essay (15 Marks):** Provide a brief narration on the history, clinical evaluation and emergent care in a pediatric trauma patient with maxillofacial injuries. (*TOP Reference, p532*.)
 * **Short Notes (5 Marks each):** (a) Radiographic examination in trauma patients (item 2); (b) Why are children less prone to midfacial fractures? (*TOP p532*); (c) Glasgow coma scale in children; (d) Differences between pediatric and adult trauma patients.
 * **Brief Answers (2 Marks each):** (1) Percentage of midface fractures in children (Rowe); (2) Most commonly fractured facial bone in children; (3) Fluid bolus for shock in a child; (4) Who designed the Gunning splint? (5) Size of the endotracheal tube in a child.
@@ -60378,13 +60378,13 @@ Draw four incisors in sequence: **lesion and filled canal**, **flap and bony win
 ### Definition
 > **Fracture (TOP):** "A fracture can be defined as a sudden violent breach of continuity of bone, which may be complete or incomplete in character." *(TOP Reference, p498)*
 
-### Why Facial Injuries in Children are Considered Separately *(TPD Reference, p780)*
+### Why Facial Injuries in Children are Considered Separately *(TPD4 Reference, p844)*
 * Children's capacity to heal in the shortest time with minimum complications and their ability to adapt differ from adults; facial injuries are much less common, particularly in the **first five years**; only from **puberty** do frequency and pattern parallel adults.
 * Treatment principles are the same as adults, but techniques are modified by **anatomical, physiological and psychological** factors; trust with the child is transferred to the parents.
 * Young bone has unique properties; with the space-occupying developing dentition it gives fracture patterns not seen in adults and needs different fixation for a shorter time.
 * A post-traumatic facial deformity results from displacement of bones by the fracture and from faulty or arrested development due to injury.
 
-### Incidence *(TPD Reference, p780-781)*
+### Incidence *(TPD4 Reference, p844-845)*
 * Fracture of facial bones in children: **1.3 to 4.9 percent** in those younger than 11 years and **4.1 to 9.2 percent** in those younger than 16 years.
 * Middle third rarely involved; **Rowe (1969)**: only **0.5 percent** of the total fractures.
 * Protected environment, resilient bone, **thick overlying soft tissue**; tooth to bone ratio comparatively high and the bone has more elastic resistance.
@@ -60429,7 +60429,7 @@ Draw four incisors in sequence: **lesion and filled canal**, **flap and bony win
 
 C condyle, B body, A alveolar, R ramus, S&P symphysis and parasymphysis (mandibular columns); DA dentoalveolar.
 
-### Site and Pattern *(TPD Reference, p781)*
+### Site and Pattern *(TPD4 Reference, p845)*
 * Depend on etiology, force and the child's stage of development.
 * **Infants (below 2 years):** injuries of the **frontal region**; older children: **chin / lip region**.
 * **Below 3 years:** isolated, nondisplaced fractures from low-impact / low-velocity forces.
@@ -60438,7 +60438,7 @@ C condyle, B body, A alveolar, R ramus, S&P symphysis and parasymphysis (mandibu
 * Midface fractures are rare; **zygomatic complex** fractures are the most frequent after maxillary alveolar and nasal injuries; **Le Fort fractures almost never before age 2**; highest midface incidence at **13 to 15 years**.
 * **Orbital injuries** about **20 percent** of pediatric facial fractures; **roof** fractures in young children (undeveloped frontal sinus); **floor** fractures in older children (maxillary sinus expanded beyond the globe's equator).
 
-### Associated Injuries *(TPD Reference, p782)*
+### Associated Injuries *(TPD4 Reference, p846)*
 * A higher percentage of associated injuries in children; facial lacerations commonest in both, but children have a relatively high percentage of **cranial injuries**.
 * **Morgan et al. (1972):** 94 cases - **23 percent** soft tissue and dental injuries, **55 percent** associated cranial injuries.
 
@@ -60459,7 +60459,7 @@ Kaban et al (Boston Children's Hospital, 1966-1984, **262 cases**): commonest ca
 | Tooth-to-bone ratio | Low in the first years; **high in the mixed dentition** | Fractures run through developing tooth crypts |
 | Paranasal sinus development in adolescence | Creates areas of weakness | Shift toward zygomatic complex and Le Fort fractures |
 
-### Pediatric Dental and Skeletal Anatomy *(TPD Reference, p783)*
+### Pediatric Dental and Skeletal Anatomy *(TPD4 Reference, p847)*
 * Pediatric teeth have **poor retentive qualities**: short, narrow roots and crowns with reduced retentive contours - poor candidates for **circumdental wire fixation**.
 * The **condyle is the growth centre** of the mandible: trauma or iatrogenic injury may cause **growth retardation, malocclusion and facial asymmetry**.
 * Children have higher **surface-to-body volume ratio, metabolic rate, oxygen demand and cardiac output**, but lower **total blood and stroke volumes**: greater risk of **hypothermia, hypotension and hypoxia** after blood loss; mild airway swelling can quickly compromise the airway.
@@ -60475,7 +60475,7 @@ Kaban et al (Boston Children's Hospital, 1966-1984, **262 cases**): commonest ca
 
 #### 3. Clinical Presentation and Examination
 
-### Clinical Examination *(TPD Reference, p782)*
+### Clinical Examination *(TPD4 Reference, p846)*
 * History indicates the mechanism and direction of force; symptoms include swelling, pain, numbness in a cranial nerve distribution.
 * Nasal or oral bleeding, tooth displacement, difficulty in eating, malocclusion, decreased jaw excursion and ecchymosis point to a **skeletal injury**.
 * **CSF leak** may indicate cranial base involvement; **subcutaneous emphysema** periorbitally when air enters from fractures of the nose, orbit or sinuses.
@@ -60500,7 +60500,7 @@ Kaban et al (Boston Children's Hospital, 1966-1984, **262 cases**): commonest ca
 ### Neurological Signs to Address Immediately *(TOP Reference, p510)*
 H/O loss of consciousness, altered mental status, dilated and unreactive pupil, blurring of vision, severe headache, dizziness, drowsiness, seizures, vomiting, loss of smell, taste, hearing or sight, discharge from the nose and ears. Airway may be hampered by pooled blood or **posterior displacement of the tongue with a bilateral parasymphysis fracture** in an unconscious patient.
 
-### Glasgow Coma Scale in Children *(TPD Reference, p782)*
+### Glasgow Coma Scale in Children *(TPD4 Reference, p846)*
 | Score | Infant | 1-4 years | Age 4 - adult |
 | :--- | :--- | :--- | :--- |
 | **Eyes 4** | Open | Open | Open |
@@ -60527,7 +60527,7 @@ History from the parent or witness; medico-legal importance - accidents, crimina
 
 #### 4. Diagnostic Workup: Radiology
 
-### Radiologic Examination *(TPD Reference, p782)*
+### Radiologic Examination *(TPD4 Reference, p846)*
 * Standard evaluation: plain films - **PNS view, submentovertex, Towne and lateral skull** views with **OPG**. Failure to confirm a suspected fracture should not always delay treatment; **clinical judgment overrules**.
 * CT has improved diagnosis of midfacial and upper facial fractures.
 
@@ -60540,7 +60540,7 @@ History from the parent or witness; medico-legal importance - accidents, crimina
 | **CT scanning** | Especially **TMJ**, midface and nasoethmoid fractures |
 | Occlusal views | Symphyseal displacement |
 
-OPG combined with Towne's view generally gives excellent imaging of mandibular fractures *(TPD Reference, p784)*.
+OPG combined with Towne's view generally gives excellent imaging of mandibular fractures *(TPD4 Reference, p848)*.
 
 ### Radiographic Views *(TOP Reference, p513-514)*
 1. **Waters view (occipitomental, OMV) 30/45 degrees:** midface - zygoma, maxilla, orbital floors, nasal pyramid.
@@ -60556,7 +60556,7 @@ OPG combined with Towne's view generally gives excellent imaging of mandibular f
 
 #### 5. Emergency Management
 
-### Emergency Care *(TPD Reference, p782-783)*
+### Emergency Care *(TPD4 Reference, p846-847)*
 1. **Adequate airway, prevention of aspiration, control of hemorrhage** and baseline vital signs; in multiple injuries **stabilize the cervical spine** during airway assessment.
 2. Clean the mouth and pharynx of blood, food and broken teeth; ventilate and intubate; laryngeal edema or retroposition of the tongue base may need **emergency tracheostomy** (small airway).
 3. Control bleeding and establish **venous access**; direct pressure on accessible bleeding points.
@@ -60571,7 +60571,7 @@ OPG combined with Towne's view generally gives excellent imaging of mandibular f
 * **Order of evaluation:** head, cervical spine and systemic injuries first; if stable, soft tissue injuries and facial fractures along with dental injuries.
 * **Anesthesia for evaluation:** local anesthesia allows thorough evaluation without further trauma; sedation helps but not with suspected head injury (chloral hydrate or meperidine HCl, chlorpromazine and promethazine HCl); extensive injuries may need general anesthesia *(TOP Reference, p511)*.
 
-### History of Oral and Maxillofacial Surgery *(TPD Reference, p781)*
+### History of Oral and Maxillofacial Surgery *(TPD4 Reference, p845)*
 | Era | Landmark |
 | :--- | :--- |
 | Ancient Egypt | **Edwin Smith treatise**, written about **3000 BC** in hieroglyphics; bought by Edwin Smith about **1862** |
@@ -60582,12 +60582,12 @@ OPG combined with Towne's view generally gives excellent imaging of mandibular f
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **0.5 percent** midface (Rowe); **1.3-4.9 / 4.1-9.2 percent** under 11 / under 16 *(TPD p780)*.
-* **Condyle** commonest mandibular site, **20 percent bilateral**; **8:1** male ratio for condylar fractures *(TPD p781)*.
-* **Le Fort almost never before 2 years**; midface peak **13-15 years** *(TPD p781)*.
-* **20 mL/kg warm crystalloid** for shock; systolic below **70 mm Hg** *(TPD p783)*.
+* **0.5 percent** midface (Rowe); **1.3-4.9 / 4.1-9.2 percent** under 11 / under 16 *(TPD4 p844)*.
+* **Condyle** commonest mandibular site, **20 percent bilateral**; **8:1** male ratio for condylar fractures *(TPD4 p845)*.
+* **Le Fort almost never before 2 years**; midface peak **13-15 years** *(TPD4 p845)*.
+* **20 mL/kg warm crystalloid** for shock; systolic below **70 mm Hg** *(TPD4 p847)*.
 * **Tube size** = external nares or little finger; **intraosseous** proximal tibia under 5, distal tibia over 5 *(TOP p510)*.
-* **OPG** for mandible; **CT** for TMJ, midface, NOE *(TPD p782)*.
+* **OPG** for mandible; **CT** for TMJ, midface, NOE *(TPD4 p846)*.
 * **Catch question:** why can't lap belts protect a child? Undeveloped anterosuperior iliac spine lets the belt ride up *(TOP p497)*.
 * **Catch question:** sublingual hematoma is diagnostic of? Mandible fracture *(TOP p512)*.
 
@@ -60615,22 +60615,22 @@ Draw a **child's skull beside an adult skull** showing the **large cranium and s
 
 
 ### High-Yield Viva Voce Pearls
-- Incidence of facial fractures in children under 11 and under 16 years? (Answer: 1.3-4.9 and 4.1-9.2 percent [TPD p780].)
-- What did Rowe conclude about midface fractures in children? (Answer: Only 0.5 percent of total fractures [TPD p780].)
-- Why are facial fractures uncommon in children? (Answer: Elastic bones, prominent calvaria, thick soft tissue, poor sinus pneumatization, protected environment [TPD p780; TOP p497].)
-- Most common site of mandibular fracture in children? (Answer: Condyle, bilateral in about 20 percent [TPD p781].)
-- Male to female ratio for condylar fractures? (Answer: 8:1 [TPD p781].)
-- Before what age are Le Fort fractures almost never seen? (Answer: 2 years [TPD p781].)
-- Why are orbital roof fractures commoner in young children? (Answer: The frontal sinus is still underdeveloped [TPD p781].)
-- What did Morgan et al (1972) report? (Answer: 94 cases - 23 percent soft tissue and dental, 55 percent cranial injuries [TPD p782].)
-- Signs of shock in a child and treatment? (Answer: Tachycardia, cool extremities, systolic BP below 70 mm Hg; 20 mL/kg warm crystalloid [TPD p783].)
+- Incidence of facial fractures in children under 11 and under 16 years? (Answer: 1.3-4.9 and 4.1-9.2 percent [TPD4 p844].)
+- What did Rowe conclude about midface fractures in children? (Answer: Only 0.5 percent of total fractures [TPD4 p844].)
+- Why are facial fractures uncommon in children? (Answer: Elastic bones, prominent calvaria, thick soft tissue, poor sinus pneumatization, protected environment [TPD4 p844-845; TOP p497].)
+- Most common site of mandibular fracture in children? (Answer: Condyle, bilateral in about 20 percent [TPD4 p845].)
+- Male to female ratio for condylar fractures? (Answer: 8:1 [TPD4 p845].)
+- Before what age are Le Fort fractures almost never seen? (Answer: 2 years [TPD4 p845].)
+- Why are orbital roof fractures commoner in young children? (Answer: The frontal sinus is still underdeveloped [TPD4 p845].)
+- What did Morgan et al (1972) report? (Answer: 94 cases - 23 percent soft tissue and dental, 55 percent cranial injuries [TPD4 p846].)
+- Signs of shock in a child and treatment? (Answer: Tachycardia, cool extremities, systolic BP below 70 mm Hg; 20 mL/kg warm crystalloid [TPD4 p847].)
 - Why are children prone to hypothermia after trauma? (Answer: Larger body surface area to mass ratio [TOP p510].)
 - How is endotracheal tube size estimated in a child? (Answer: Diameter of the external nares or fifth finger [TOP p510].)
 - Where is intraosseous infusion given? (Answer: Proximal tibia under 5 years, distal tibia over 5 years [TOP p510].)
-- Radiograph of choice for mandible fractures? (Answer: OPG [TPD p782].)
-- What does the reverse Towne view show? (Answer: Medial or lateral displacement of condylar fractures [TPD p782].)
+- Radiograph of choice for mandible fractures? (Answer: OPG [TPD4 p846].)
+- What does the reverse Towne view show? (Answer: Medial or lateral displacement of condylar fractures [TPD4 p846].)
 - What CT section thickness is used for facial trauma? (Answer: 3 mm axial and coronal [TOP p514].)
-- Who designed the Gunning splint and for whom? (Answer: Thomas Gunning, for William Seward [TPD p781].)
+- Who designed the Gunning splint and for whom? (Answer: Thomas Gunning, for William Seward [TPD4 p845].)
 
 
 ---
@@ -60641,7 +60641,7 @@ Draw a **child's skull beside an adult skull** showing the **large cranium and s
 
 ### High-Yield Key Points
 - Soft tissue injuries are the most common facial injuries; the chin is most frequently involved, followed by the lip, and laceration is the commonest type (TOP Reference, p498-499).
-- Soft tissue wounds in children heal rapidly and need early primary suturing, closed within 12 hours of injury if required (TPD Reference, p783).
+- Soft tissue wounds in children heal rapidly and need early primary suturing, closed within 12 hours of injury if required (TPD4 Reference, p847).
 - Basic principles: debridement, hemostasis, management of contamination (tetanus prophylaxis mandatory), primary closure, drains, post-operative wound care (TOP Reference, p516-517).
 - Delayed primary closure for contaminated wounds or significant edema; secondary closure for infected wounds or more than five days after injury (TOP Reference, p517).
 - Bite wounds: avulsion tears, punctures, scratches; meticulous debridement without tight closure, broad spectrum antibiotics for 7 days (TOP Reference, p512).
@@ -60696,7 +60696,7 @@ All injuries to the face may be divided into two basic groups: **injuries to sof
 * **Avulsive injuries:** minimal loss - undermine margins for primary closure; severe - skin grafts, local and / or regional flaps.
 * **Bite wounds** (dogs, cats): avulsion tears, punctures, scratches; highly susceptible to infection - meticulous debridement and repair **without a tight closure**; **prophylactic broad spectrum antibiotics** pre-op and for **7 days**; follow up **every other day**.
 
-### TPD Reference *(TPD Reference, p783)*
+### TPD4 Reference *(TPD4 Reference, p847)*
 * Range from contusions and abrasions to massive avulsive injuries; heal rapidly, so **early primary sutures**.
 * Seek **tetanus** vaccination history; give tetanus immune globulin or toxoid; with an **animal bite**, assess need for **rabies prophylaxis**.
 * Clean and irrigate to remove dirt and foreign bodies; close **within 12 hours** of injury if required.
@@ -60734,7 +60734,7 @@ All injuries to the face may be divided into two basic groups: **injuries to sof
 
 * **Chin** most injured, then lip; **laceration** commonest *(TOP p499)*.
 * **Accidental tattoo** = small foreign particles in the dermis *(TOP p505)*.
-* **12 hours:** primary closure window *(TPD p783)*; **5 days:** suture removal and the limit after which edges epithelialize *(TOP p517)*.
+* **12 hours:** primary closure window *(TPD4 p847)*; **5 days:** suture removal and the limit after which edges epithelialize *(TOP p517)*.
 * **Drains:** remove within 48 hours or under 25 mL per 24 hours *(TOP p517)*.
 * **Bite wounds:** no tight closure, antibiotics 7 days *(TOP p512)*.
 * **Catch question:** why avoid hydrogen peroxide in wound cleaning? It kills native cells *(TOP p516)*.
@@ -60752,7 +60752,7 @@ Draw a **through-and-through lip laceration** in cross-section with the **order 
 
 | Feature | Primary | Delayed primary | Secondary |
 | --- | --- | --- | --- |
-| Wound | Clean, early (within 12 h, TPD) | Contaminated or very edematous | Infected or over 5 days old |
+| Wound | Clean, early (within 12 h, TPD4) | Contaminated or very edematous | Infected or over 5 days old |
 | Method | Layered closure at once | Open dressing then layered closure | Excise margins, undermine, close |
 | Aim | Best esthetics | Control infection / swelling first | Healthy granulating wound first |
 
@@ -60768,14 +60768,14 @@ Draw a **through-and-through lip laceration** in cross-section with the **order 
 - What is accidental tattoo? (Answer: Numerous small foreign particles embedded in the dermis [TOP p505].)
 - Most frequently injured facial soft tissue site in children? (Answer: Chin, then lip [TOP p499].)
 - Commonest laceration in 1-4 year olds? (Answer: Small burst type lacerations from falls [TOP p512].)
-- Within how many hours should a child's facial wound be closed? (Answer: Within 12 hours if required [TPD p783].)
-- How is a gelatinous hematoma managed? (Answer: Incised and evacuated; aspirated after liquefaction [TPD p783].)
-- Why suture the tongue in several layers? (Answer: To lessen the chance of hematoma formation [TPD p783].)
+- Within how many hours should a child's facial wound be closed? (Answer: Within 12 hours if required [TPD4 p847].)
+- How is a gelatinous hematoma managed? (Answer: Incised and evacuated; aspirated after liquefaction [TPD4 p847].)
+- Why suture the tongue in several layers? (Answer: To lessen the chance of hematoma formation [TPD4 p847].)
 - Which layer is closed first in a through-and-through wound? (Answer: Oral mucosa, to stop oral fluids contaminating it [TOP p516].)
 - When is secondary closure needed? (Answer: Infected wounds or more than five days after injury [TOP p517].)
 - When are drains removed? (Answer: Within 48 hours or when 24-hour drainage is under 25 mL [TOP p517].)
 - When are facial sutures removed? (Answer: After 5 days [TOP p517].)
-- Management of dog bite wounds? (Answer: Meticulous debridement, no tight closure, broad spectrum antibiotics for 7 days, review every other day; rabies prophylaxis [TOP p512; TPD p783].)
+- Management of dog bite wounds? (Answer: Meticulous debridement, no tight closure, broad spectrum antibiotics for 7 days, review every other day; rabies prophylaxis [TOP p512; TPD4 p847].)
 - Define a major burn in a child by ABA. (Answer: Second degree over 20 percent BSA, third degree of at least 10 percent, inhalation, electrical, all infant burns, poor-risk patients [TOP p517].)
 
 
@@ -60786,13 +60786,13 @@ Draw a **through-and-through lip laceration** in cross-section with the **order 
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
 
 ### High-Yield Key Points
-- Mandibular fractures are the second most common facial fractures in children after nasal bones; OPG with Towne's view gives excellent imaging (TPD Reference, p784).
-- Fixation is planned by dental age: infancy-2 years open cap splint with circumferential wires for 2-3 weeks; 2-4 years eyelet wiring or arch bar; 5-8 years Gunning-type splints; 9-11 years cap splints, arch bars, plating (TPD Reference, p784).
-- Dentoalveolar injuries are 8 to 50 percent of pediatric mandibular fractures (10 to 50 percent in the points to remember); a small mobile fragment with only primary teeth is removed (TPD Reference, p783, p792).
-- Condylar fractures: shortened ramus, chin deviated to the affected side, open bite on the unaffected side; closed treatment is the standard; no MMF for intracapsular fractures (TPD Reference, p787).
+- Mandibular fractures are the second most common facial fractures in children after nasal bones; OPG with Towne's view gives excellent imaging (TPD4 Reference, p847-848).
+- Fixation is planned by dental age: infancy-2 years open cap splint with circumferential wires for 2-3 weeks; 2-4 years eyelet wiring or arch bar; 5-8 years Gunning-type splints; 9-11 years cap splints, arch bars, plating (TPD4 Reference, p848).
+- Dentoalveolar injuries are 8 to 50 percent of pediatric mandibular fractures (10 to 50 percent in the points to remember); a small mobile fragment with only primary teeth is removed (TPD4 Reference, p847, p855).
+- Condylar fractures: shortened ramus, chin deviated to the affected side, open bite on the unaffected side; closed treatment is the standard; no MMF for intracapsular fractures (TPD4 Reference, p851).
 - Condylar injury before 3 years can distort mandibular growth significantly; after 12 years it has little effect (TOP Reference, p522).
 - Fixation lasts 4-6 weeks in children versus 6-8 weeks in adults; monocortical screws avoid the developing teeth (TOP Reference, p518, p520).
-- Anterior dislocation is the commonest; reduce by downward and backward thumb pressure on the mandibular molars (TPD Reference, p791).
+- Anterior dislocation is the commonest; reduce by downward and backward thumb pressure on the mandibular molars (TPD4 Reference, p854-855).
 
 > [!TIP]
 > **Clinical Pearl:** A child's mandible is a box of developing teeth with a growth centre at each condyle: fix it gently and briefly (splints, circummandibular wires, monocortical screws), move the jaw early, and follow every condylar fracture until growth is complete because ankylosis and asymmetry show up years later.
@@ -60806,7 +60806,7 @@ Draw a **through-and-through lip laceration** in cross-section with the **order 
 #### 1. Likely Exam Questions, Definitions & Classification
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe the etiology, clinical features and management of mandibular fractures in children. (Questionnaire item 3, *TPD Reference, p792*.)
+* **Long Essay (15 Marks):** Describe the etiology, clinical features and management of mandibular fractures in children. (Questionnaire item 3, *TPD4 Reference, p856*.)
 * **Short Notes (5 Marks each):** (a) What are dentoalveolar fractures? (item 4); (b) Write a note on mandibular dislocation (item 7); (c) How does the treatment of condylar fractures differ in children? (*TOP p532*); (d) How does fixation of facial fractures in children differ from adults? (*TOP p532*).
 * **Brief Answers (2 Marks each):** (1) Splint used in a 1-year-old with a body fracture; (2) Why are monocortical screws used? (3) Duration of MMF in condylar fractures; (4) Commonest type of TMJ dislocation; (5) Which screws give no risk to tooth germs?
 
@@ -60820,7 +60820,7 @@ Draw a **through-and-through lip laceration** in cross-section with the **order 
 
 #### 2. Applied Anatomy and Growth Considerations
 
-### The Child's Mandible *(TOP Reference, p520-522; TPD Reference, p783, p786)*
+### The Child's Mandible *(TOP Reference, p520-522; TPD4 Reference, p847, p850-851)*
 | Feature | What it is | Why it matters |
 | :--- | :--- | :--- |
 | Teeth at various stages in the mandible | Fracture patterns change with age | Injury to tooth buds from the fracture and from rough surgery |
@@ -60839,17 +60839,17 @@ Draw a **through-and-through lip laceration** in cross-section with the **order 
 
 #### 3. Clinical Presentation
 
-### Clinical Features *(TOP Reference, p512; TPD Reference, p787)*
+### Clinical Features *(TOP Reference, p512; TPD4 Reference, p851)*
 * Ecchymosis and edema of the lower face; **sublingual hematoma** is diagnostic in most cases; mobility of fragments; **positive compression test**; open bite or cross bite.
 * **Condylar fracture:** **shortening of the ramus** on the affected side with **deviation of the chin to the affected side**; on the **unaffected side open bite** and flattening of the body; **preauricular tenderness** and reduced mouth opening; deviation on opening suggests condylar injury.
 * **Bilateral parasymphysis fracture** in an unconscious patient: posterior displacement of the tongue may obstruct the airway *(TOP p510)*.
 
-### Dentoalveolar Fractures *(TPD Reference, p783)*
-* Common in children; **8 to 50 percent** of pediatric mandibular fractures (Fig. 65.1) (Points to remember: **10 to 50 percent**, p792).
+### Dentoalveolar Fractures *(TPD4 Reference, p847)*
+* Common in children; **8 to 50 percent** of pediatric mandibular fractures (Fig. 65.1) (Points to remember: **10 to 50 percent**, p855).
 * Principles differ little from adults.
 * May lead to dental growth disturbances from **dilaceration to ankylosis** with an altered eruption sequence.
 
-### Mandibular Dislocation *(TPD Reference, p791)*
+### Mandibular Dislocation *(TPD4 Reference, p854-855)*
 * **Cause:** direct blow to the chin with the mouth open; more commonly after a **vigorous yawn** in predisposed individuals; opening wide while eating or laughing; seizures; dystonic reaction to neuroleptics.
 * **Directions:** anterior, posterior, lateral, superior; **anterior** is the most common - condyle forced in front of the **articular eminence**; occurs in up to **70 percent** of normal individuals but is spontaneously reduced; muscle spasm (**temporalis and lateral pterygoid**) then prevents reduction. Most frequently **bilateral**.
 * **Risk factors:** weakness of the temporomandibular ligament; overstretched capsule; **shallow articular eminence**; neurologic diseases.
@@ -60859,9 +60859,9 @@ Draw a **through-and-through lip laceration** in cross-section with the **order 
 
 #### 4. Diagnostic Workup
 
-* **OPG combined with Towne's view** generally gives excellent imaging of mandibular fractures *(TPD Reference, p784)*.
-* Lateral oblique (condyle to mental foramen), PA (ramus, angle, body), **reverse Towne** (condylar displacement), occlusal (symphyseal displacement), **CT** for the TMJ *(TPD Reference, p782)*.
-* Post-reduction films after dislocation are not usually required unless reduction was difficult or traumatic *(TPD Reference, p791)*.
+* **OPG combined with Towne's view** generally gives excellent imaging of mandibular fractures *(TPD4 Reference, p848)*.
+* Lateral oblique (condyle to mental foramen), PA (ramus, angle, body), **reverse Towne** (condylar displacement), occlusal (symphyseal displacement), **CT** for the TMJ *(TPD4 Reference, p846)*.
+* Post-reduction films after dislocation are not usually required unless reduction was difficult or traumatic *(TPD4 Reference, p855)*.
 
 
 #### 5. Management of Mandibular Fractures
@@ -60872,12 +60872,12 @@ Draw a **through-and-through lip laceration** in cross-section with the **order 
 * Arch bars can be placed even in **2-year-olds**; obstacles overcome with **circummandibular wires and a splint**; internal fixation with direct interosseous wires, microplates or resorbable plates and screws; **monocortical screws** avoid developing teeth.
 * Aim: reduction and stabilization in the pre-injury pattern with the teeth in premorbid occlusion until union.
 
-### Dentoalveolar Fracture *(TPD Reference, p783)*
+### Dentoalveolar Fracture *(TPD4 Reference, p847)*
 * Small, mobile fragment with **only deciduous teeth** - **removed**.
 * Fragment with **permanent teeth** - repositioned out of occlusion and fixed with a **wire and composite splint**.
 * **Short-term (1-2 weeks) MMF** is sometimes needed; prognosis of bone healing better than adults (vascularity, speed of healing).
 
-### Fixation by Stage of Dentition *(TPD Reference, p784)*
+### Fixation by Stage of Dentition *(TPD4 Reference, p848)*
 | Age | Method |
 | :--- | :--- |
 | **Infancy to 2 years** - tooth-bearing area | Treat as **edentulous**: prefabricated acrylic **open cap splint** pressed over the lower teeth and alveolus after disimpaction and reduction, retained by **two circumferential wires** placed with a small **awl**, one on either side; **2 or 3 weeks** is sufficient |
@@ -60886,28 +60886,28 @@ Draw a **through-and-through lip laceration** in cross-section with the **order 
 | **5-8 years** | Greatest problems: anterior roots resorbing (primary) or incomplete (permanent); partial maxillary and mandibular **Gunning-type splints with occlusal blocks**; mandibular splint by circumferential wires; maxillary by **prenasal wires** resting on the nasal floor either side of the septum |
 | **9-11 years** | Permanent incisors and first molars can be used: **cap splints or arch bars**, plating or transosseous wiring, arch bar elastics |
 
-### Symphyseal and Parasymphyseal Fractures *(TPD Reference, p785)*
+### Symphyseal and Parasymphyseal Fractures *(TPD4 Reference, p849-850)*
 * Most pediatric mandible fractures are amenable to **closed reduction with MMF** and splints with skeletal fixation (Figs 65.5A to D).
 * Bilateral anterior fractures are common; frequently **greenstick** and need no active treatment; if mobile, **acrylic splint and circummandibular wires** (Figs 65.6A to D).
 * Undisplaced, immobile: **soft diet** and follow-up.
 * Displaced: closed manipulation with a wired acrylic splint, or **open reduction with miniplate** and screws; the splint stays only **2 to 3 weeks**.
-* Points to remember: these are the most complex and are managed by miniplates, acrylic splint and circummandibular wires *(p792)*.
+* Points to remember: these are the most complex and are managed by miniplates, acrylic splint and circummandibular wires *(p855)*.
 
-### Angle Fractures *(TPD Reference, p785)*
+### Angle Fractures *(TPD4 Reference, p850)*
 * Undisplaced fractures are common - soft diet alone if occlusion is undisturbed.
 * **Bilateral:** MMF (Fig. 65.8).
 * **Displaced:** open reduction - the proximal fragment cannot be controlled by MMF or splint; developing teeth require **transosseous wiring close to the lower border**, transoral or extraoral; then **MMF for 2 to 3 weeks**.
 
-### Condylar Fractures *(TPD Reference, p785-787)*
+### Condylar Fractures *(TPD4 Reference, p850-851)*
 * Treatment differs from adults owing to increased healing and regeneration; the **younger the patient, the greater the condylar remodeling**.
 * **Closed treatment remains the standard** today.
 * Aim: normal function and pain-free movement as early as possible - rest and analgesics for the first days, or **MMF (6-9 days)** then active movement; the younger the patient the shorter the MMF.
 * **No MMF in intracapsular fractures** (risk of **ankylosis**).
 * **Exercise for 3 months**, review every **2 to 3 months for one year**.
-* Both condyles fractured with other facial fractures: **open reduction and plating** of facial fractures may allow earlier mobilization.
+* Condylar fracture together with other facial fractures: **open reduction and plating** of facial fractures may allow earlier mobilization.
 * **TOP (p520):** most clinicians advocate a conservative approach; **Kent et al** indications for open reduction: bilateral condylar fractures with displacement and **shortened ramus height**, **open** condylar fracture, **foreign body** in the condylar fossa, **upward displacement into the middle cranial fossa**. Mandible is the last facial bone to complete growth.
 
-### Treatment of Mandibular Dislocation *(TPD Reference, p791, flowchart)*
+### Treatment of Mandibular Dislocation *(TPD4 Reference, p855, flowchart)*
 1. **Closed reduction** in the emergency room.
 2. Reduction may be attempted in dislocations **without fracture**.
 3. A **short acting muscle relaxant** helps decrease muscle spasm; an **analgesic** may also be considered.
@@ -60918,7 +60918,7 @@ Draw a **through-and-through lip laceration** in cross-section with the **order 
 8. Post-reduction films are not usually required unless difficult or traumatic.
 9. Complications are unusual and include **iatrogenic fracture or avulsion of the articular cartilage**.
 
-### Recent Advances *(TPD Reference, p792)*
+### Recent Advances *(TPD4 Reference, p855)*
 * **Rapid IMF:** an adjustable flexible plastic band around a tooth creating an anchorage point for temporary maxillo-mandibular fixation.
 * **Resorbable plates:** initial fixation strength for direct bone healing, then disappear leaving no foreign body; blunt screw tips and resorption give **essentially no risk to developing teeth**, nerves or growth.
 * **SonicWeld Rx:** uses polymer characteristics instead of titanium screw designs.
@@ -60926,14 +60926,14 @@ Draw a **through-and-through lip laceration** in cross-section with the **order 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Open cap splint + 2 circumferential wires, 2-3 weeks** in infants *(TPD p784)*.
-* **Eyelet wiring** 2-4 years; **Gunning-type splints with prenasal wires** 5-8 years; **arch bars** 9-11 years *(TPD p784)*.
-* **Condyle:** closed treatment; MMF 6-9 days; never MMF in intracapsular; exercise 3 months *(TPD p787)*.
+* **Open cap splint + 2 circumferential wires, 2-3 weeks** in infants *(TPD4 p848)*.
+* **Eyelet wiring** 2-4 years; **Gunning-type splints with prenasal wires** 5-8 years; **arch bars** 9-11 years *(TPD4 p848)*.
+* **Condyle:** closed treatment; MMF 6-9 days; never MMF in intracapsular; exercise 3 months *(TPD4 p851)*.
 * **Kent et al:** four indications for open reduction of condylar fractures *(TOP p520)*.
 * **Before 3 years** condylar injury distorts growth; **after 12 years** little effect *(TOP p522)*.
 * **4-6 weeks** fixation in children versus 6-8 in adults *(TOP p518)*.
-* **Catch question:** chin deviates to which side in a unilateral condylar fracture? The affected side *(TPD p787)*.
-* **Catch question:** in dislocation, which way does the jaw deviate? Away from the dislocated side *(TPD p791)*.
+* **Catch question:** chin deviates to which side in a unilateral condylar fracture? The affected side *(TPD4 p851)*.
+* **Catch question:** in dislocation, which way does the jaw deviate? Away from the dislocated side *(TPD4 p855)*.
 
 
 #### 7. Must-Draw Diagram: Fixation by Age and Reduction of Dislocation
@@ -60943,7 +60943,7 @@ Draw (A) a **child mandible with an acrylic open cap splint held by two circumfe
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Fixation Methods by Dental Age (TPD p784)
+##### Fixation Methods by Dental Age (TPD4 p848)
 
 | Age | Method | Reason |
 | --- | --- | --- |
@@ -60967,24 +60967,24 @@ Draw (A) a **child mandible with an acrylic open cap splint held by two circumfe
 
 
 ### High-Yield Viva Voce Pearls
-- Which facial fracture is the commonest in children after nasal fractures? (Answer: Mandibular fracture [TPD p784].)
-- Best radiographic combination for mandibular fractures? (Answer: OPG with Towne's view [TPD p784].)
-- What percentage of pediatric mandibular fractures are dentoalveolar? (Answer: 8 to 50 percent [TPD p783]; 10 to 50 percent in points to remember [p792].)
-- Management of a small mobile dentoalveolar fragment with only primary teeth? (Answer: Remove the fragment [TPD p783].)
-- How is a body fracture fixed in a 1-year-old? (Answer: Acrylic open cap splint with two circumferential wires for 2-3 weeks [TPD p784].)
-- What is nasomandibular fixation? (Answer: Wires from the piriform aperture margins passing beneath the circumferential wires of the lower splint [TPD p784].)
-- Why is the 5-8 year age group most difficult to fix? (Answer: Anterior primary roots resorbing and permanent roots incomplete [TPD p784].)
-- How long does the splint stay for a displaced anterior mandibular fracture? (Answer: 2 to 3 weeks [TPD p785].)
-- How are transosseous wires placed in an angle fracture in a child? (Answer: Close to the lower border to avoid developing teeth; MMF 2-3 weeks [TPD p785].)
-- Clinical features of a unilateral condylar fracture? (Answer: Shortened ramus and chin deviated to the affected side, open bite on the unaffected side, preauricular tenderness [TPD p787].)
-- Duration of MMF in pediatric condylar fractures? (Answer: 6-9 days, shorter the younger the patient [TPD p787].)
-- Why avoid MMF in intracapsular fractures? (Answer: Increased potential for ankylosis [TPD p787].)
+- Which facial fracture is the commonest in children after nasal fractures? (Answer: Mandibular fracture [TPD4 p847].)
+- Best radiographic combination for mandibular fractures? (Answer: OPG with Towne's view [TPD4 p848].)
+- What percentage of pediatric mandibular fractures are dentoalveolar? (Answer: 8 to 50 percent [TPD4 p847]; 10 to 50 percent in points to remember [p855].)
+- Management of a small mobile dentoalveolar fragment with only primary teeth? (Answer: Remove the fragment [TPD4 p847].)
+- How is a body fracture fixed in a 1-year-old? (Answer: Acrylic open cap splint with two circumferential wires for 2-3 weeks [TPD4 p848].)
+- What is nasomandibular fixation? (Answer: Wires from the piriform aperture margins passing beneath the circumferential wires of the lower splint [TPD4 p848].)
+- Why is the 5-8 year age group most difficult to fix? (Answer: Anterior primary roots resorbing and permanent roots incomplete [TPD4 p848].)
+- How long does the splint stay for a displaced anterior mandibular fracture? (Answer: 2 to 3 weeks [TPD4 p850].)
+- How are transosseous wires placed in an angle fracture in a child? (Answer: Close to the lower border to avoid developing teeth; MMF 2-3 weeks [TPD4 p850].)
+- Clinical features of a unilateral condylar fracture? (Answer: Shortened ramus and chin deviated to the affected side, open bite on the unaffected side, preauricular tenderness [TPD4 p851].)
+- Duration of MMF in pediatric condylar fractures? (Answer: 6-9 days, shorter the younger the patient [TPD4 p851].)
+- Why avoid MMF in intracapsular fractures? (Answer: Increased potential for ankylosis [TPD4 p851].)
 - Give Kent's indications for open reduction of condylar fractures. (Answer: Bilateral displaced with shortened ramus, open fracture, foreign body in fossa, displacement into middle cranial fossa [TOP p520].)
 - Why are monocortical screws used in children? (Answer: To avoid trauma to developing teeth [TOP p520].)
 - Fixation period in children versus adults? (Answer: 4-6 weeks versus 6-8 weeks [TOP p518].)
-- Commonest type of mandibular dislocation? (Answer: Anterior, condyle in front of the articular eminence [TPD p791].)
-- Which muscles resist reduction of a dislocation? (Answer: Temporalis and lateral pterygoid [TPD p791].)
-- What is Rapid IMF? (Answer: Adjustable flexible plastic band around a tooth giving anchorage for temporary MMF [TPD p792].)
+- Commonest type of mandibular dislocation? (Answer: Anterior, condyle in front of the articular eminence [TPD4 p854].)
+- Which muscles resist reduction of a dislocation? (Answer: Temporalis and lateral pterygoid [TPD4 p854].)
+- What is Rapid IMF? (Answer: Adjustable flexible plastic band around a tooth giving anchorage for temporary MMF [TPD4 p855].)
 
 
 ---
@@ -60994,13 +60994,13 @@ Draw (A) a **child mandible with an acrylic open cap splint held by two circumfe
 **Category:** Oral Surgery and Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
 
 ### High-Yield Key Points
-- Midfacial fractures up to 12 years are less than 0.5 percent of all facial fractures (Rowe, 1968) because of elastic bones, poor sinus pneumatization, less developed midface, cartilaginous attachments and facial fat (TPD Reference, p787).
-- Le Fort I is not common until 10 years; pyramidal Le Fort II is seen more often, sometimes unilaterally (TPD Reference, p787).
-- Le Fort I (Guerin, floating palate), Le Fort II (pyramidal), Le Fort III (transverse, dish face, CSF rhinorrhea) (TPD Reference, p787-789).
-- In a child 2 weeks of MMF is adequate; the zygomatic buttress is used with caution under 12 years (TPD Reference, p789).
-- Displaced zygomatic fractures rarely occur before 8 years; antimongoloid slant, flat cheek, infraorbital hypoesthesia (TPD Reference, p789).
-- Orbital fractures under 7 years involve the roof more than the floor; blowout by an object smaller than 5 to 6 cm; hanging tear drop sign; antral packing is contraindicated in children (TPD Reference, p790).
-- Nasal fractures are the commonest facial fractures in children; the open book fracture is characteristic; drain a septal hematoma to prevent septal necrosis (TPD Reference, p790-791; TOP Reference, p520).
+- Midfacial fractures up to 12 years are less than 0.5 percent of all facial fractures (Rowe, 1968) because of elastic bones, poor sinus pneumatization, less developed midface, cartilaginous attachments and facial fat (TPD4 Reference, p851).
+- Le Fort I is not common until 10 years; pyramidal Le Fort II is seen more often, sometimes unilaterally (TPD4 Reference, p851).
+- Le Fort I (Guerin, floating palate), Le Fort II (pyramidal), Le Fort III (transverse, dish face, CSF rhinorrhea) (TPD4 Reference, p851-852).
+- In a child 2 weeks of MMF is adequate; the zygomatic buttress is used with caution under 12 years (TPD4 Reference, p853).
+- Displaced zygomatic fractures rarely occur before 8 years; antimongoloid slant, flat cheek, infraorbital hypoesthesia (TPD4 Reference, p853).
+- Orbital fractures under 7 years involve the roof more than the floor; blowout by an object smaller than 5 to 6 cm; hanging tear drop sign; antral packing is contraindicated in children (TPD4 Reference, p853-854).
+- Nasal fractures are the commonest facial fractures in children; the open book fracture is characteristic; drain a septal hematoma to prevent septal necrosis (TPD4 Reference, p854; TOP Reference, p520).
 
 > [!TIP]
 > **Clinical Pearl:** In the growing midface the danger is not the fracture you see but the growth you cannot: minimally displaced fractures need little or no treatment, exposure must strip as little periosteum as possible, and every screw and wire must keep clear of the unerupted teeth sitting just under the orbit and nose.
@@ -61014,11 +61014,11 @@ Draw (A) a **child mandible with an acrylic open cap splint held by two circumfe
 #### 1. Likely Exam Questions, Definitions & Classification
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain the Le Fort fractures. (Questionnaire item 5, *TPD Reference, p792*.)
+* **Long Essay (15 Marks):** Explain the Le Fort fractures. (Questionnaire item 5, *TPD4 Reference, p856*.)
 * **Short Notes (5 Marks each):** (a) Clinical features and management of orbital fracture (item 6); (b) Classify and describe zygomatic fracture (item 8); (c) What is the impact of nasal and condylar injuries in children? (*TOP p532*); (d) Why are children less prone to midfacial fractures? (*TOP p532*).
 * **Brief Answers (2 Marks each):** (1) Other name of Le Fort I; (2) Radiographic sign of blowout fracture; (3) Jug handle view is for? (4) Why is antral packing avoided in children? (5) Characteristic nasal fracture in children.
 
-### Definitions *(TPD Reference, p787-790)*
+### Definitions *(TPD4 Reference, p851-853)*
 > **Le Fort I fracture:** "Horizontal fracture of the maxilla at the level of the nasal fossa." It is also known as a **Guerin fracture** or **'floating palate'**.
 
 > **Le Fort II fracture:** "Pyramidal fracture through maxilla, nasal bones and medial aspect of the orbits."
@@ -61029,21 +61029,21 @@ Draw (A) a **child mandible with an acrylic open cap splint held by two circumfe
 
 > **Zygomatic complex fracture (TOP):** "A zygomatic complex fracture (ZMC) denotes a fracture through the frontozygomatic suture, zygomatic buttress, infraorbital rim, and zygomatic arch." *(TOP Reference, p519)*
 
-### Epidemiology *(TPD Reference, p781, p787)*
+### Epidemiology *(TPD4 Reference, p845, p851)*
 * Midfacial fractures in children up to **12 years** are **less than 0.5 percent** of all facial fractures (**Rowe, 1968**); highest incidence **13 to 15 years**.
 * **Zygomatic complex** fractures most frequent after maxillary alveolar and nasal injuries; **Le Fort almost never before 2 years**; **Le Fort I** not common until **10 years**; **Le Fort II** seen more commonly, sometimes **unilaterally**.
 * **Orbital** injuries about **20 percent**; **nasal** area the **most frequently fractured** part of the face in children *(TOP p520)*.
 * Nasofrontoethmoid fractures are more frequent in adolescents and adults but occur at any age from direct trauma at the **frontonasal suture** *(TOP p519)*.
 
 ### Classification
-* Zygomatic fractures: **zygomatic arch type** and **zygomatic tripod** fracture (TPD p790); **Henderson's classification** for ZMC (TOP p519).
-* Nasal fractures: **depressed, laterally displaced, non-displaced** (TPD p790).
-* Orbital fractures: **true blowout** (energy to the globe) and **buckling** (energy to the infraorbital rim) mechanisms (TPD p790).
+* Zygomatic fractures: **zygomatic arch type** and **zygomatic tripod** fracture (TPD4 p853); **Henderson's classification** for ZMC (TOP p519).
+* Nasal fractures: **depressed, laterally displaced, non-displaced** (TPD4 p854).
+* Orbital fractures: **true blowout** (energy to the globe) and **buckling** (energy to the infraorbital rim) mechanisms (TPD4 p854).
 
 
 #### 2. Applied Anatomy: Why the Child's Midface Resists Fracture
 
-### Reasons for Rare Midfacial Fractures *(TPD Reference, p786-787)*
+### Reasons for Rare Midfacial Fractures *(TPD4 Reference, p851)*
 1. **Higher degree of elasticity** of the facial bones.
 2. **Poor pneumatization** of the paranasal sinuses.
 3. **Lesser development of the midfacial skeleton** relative to the cranium.
@@ -61055,13 +61055,13 @@ Draw (A) a **child mandible with an acrylic open cap splint held by two circumfe
 * **Frontal sinus** development is minimal before **5 years**; **maxillary and ethmoid** aeration precede Le Fort fractures in older children.
 * **Nasal septum** development is considered a major factor in midface growth; yet extensive midface growth retardation after nasal fracture is rarely documented *(TOP p520)*.
 
-### Diagnostic Difficulty *(TPD Reference, p787)*
+### Diagnostic Difficulty *(TPD4 Reference, p851)*
 Fat and edema mask contour deformities, cooperation is poor and plain radiographs are difficult; **axial and coronal CT** is the choice. The typical Le Fort lines are rarely encountered in children.
 
 
 #### 3. Clinical Presentation and Fracture Lines
 
-### Le Fort Fractures *(TPD Reference, p787-789)*
+### Le Fort Fractures *(TPD4 Reference, p851-853)*
 | Feature | Le Fort I | Le Fort II | Le Fort III |
 | :--- | :--- | :--- | :--- |
 | Type | Horizontal, at the level of the nasal fossa (Guerin, floating palate) | Pyramidal | Transverse (craniofacial dysjunction) |
@@ -61069,22 +61069,22 @@ Fat and edema mask contour deformities, cooperation is poor and plain radiograph
 | Clinical | Maxilla moves while the **nasal bridge stays stable**; facial edema; malocclusion | Marked facial edema; **nasal flattening**; **traumatic telecanthus**; epistaxis | **Dish faced deformity**; epistaxis and **CSF rhinorrhea**; motion of maxilla, nasal bones and zygoma; **severe airway obstruction** |
 | Bones involved | Nasal aperture, inferior maxilla, lateral wall of maxilla (Figs 65.9A and B) | Nasal bones, medial orbit, maxillary sinus, frontal process of maxilla (Figs 65.10A and B) | Zygomatic-frontal suture, zygoma, medial orbital wall, nasal bone (Figs 65.11A and B) |
 
-### Zygomatic Fractures *(TPD Reference, p789-790; TOP Reference, p519-520)*
+### Zygomatic Fractures *(TPD4 Reference, p853; TOP Reference, p519-520)*
 * Displacement is due to the weak, easily disrupted **frontozygomatic (FZ) suture**; depressed malunited fractures vary in severity.
 * **Clinical features:** residual hypoesthesia of the upper eye, nose and cheek; **flatness of the cheek**; lateral canthus displaced inferiorly giving an **antimongoloid slant** of the palpebral fissure; inferior displacement may impinge on the **coronoid process**, giving an open bite. TOP: periorbital and subconjunctival ecchymosis, anesthesia or paresthesia of the infraorbital nerve; trismus with a depressed arch fracture.
 * **Zygomatic arch type:** palpable bony defect; depressed, tender cheek; pain on cheek and jaw movement; **submental (jug handle) view**.
 * **Zygomatic tripod:** zygomatic arch, zygomaticofrontal suture and inferior orbital rim and floor; periorbital edema and ecchymosis; hyperesthesia of the infraorbital nerve; **step deformity**; concomitant globe injuries common.
 
-### Naso-Ethmoidal-Orbital Fracture *(TPD Reference, p790)*
+### Naso-Ethmoidal-Orbital Fracture *(TPD4 Reference, p853)*
 Lacrimal disruption and dural tears; suspect with trauma to the nose or medial orbit; pain on eye movement; **flattened nasal bridge or saddle nose**; **widening of the nasal bridge (pseudo-telecanthus)**; CSF rhinorrhea or epistaxis; tenderness, crepitus and mobility of the nasal complex; **intranasal palpation moves the medial canthus**. TOP: nasal and nasopharyngeal bleeding with upper airway obstruction may need early intubation *(TOP p519)*.
 
-### Orbital Fractures *(TPD Reference, p790)*
+### Orbital Fractures *(TPD4 Reference, p853-854)*
 * **Under 7 years** the **roof** is involved more than the floor, with anterior cranial base injury.
 * After automobile accidents: separation of the **FZ junction** with downward displacement of the floor.
 * **Blowout fractures** are the commonest: (1) **true blowout** - energy to the globe, which is stronger than the thin floor, so the floor or the medial ethmoid wall breaks; the object must be **smaller than 5 to 6 cm** (fists, small balls); (2) energy to the **infraorbital rim buckles the floor** - entrapment and globe injury less likely.
 * **Clinical:** periorbital and subconjunctival hematomas; extraocular muscle dysfunction with **diplopia**; periorbital tenderness, swelling, ecchymosis; **enophthalmos**; impaired ocular motility; **infraorbital anesthesia**; step deformity.
 
-### Nasal Fractures *(TPD Reference, p790; TOP Reference, p520)*
+### Nasal Fractures *(TPD4 Reference, p854; TOP Reference, p520)*
 * The nose is the most projecting part; nasal fractures more frequent than maxillary and zygomatic; in early childhood the nasal skeleton is more **cartilaginous**, making diagnosis harder.
 * **Types:** depressed; laterally displaced; non-displaced.
 * **Clinical:** the **'open book' fracture** (nasal bones overriding the frontal processes of the maxilla) is characteristic in children; deformity; edema and tenderness; epistaxis; crepitus and mobility.
@@ -61095,17 +61095,17 @@ Lacrimal disruption and dural tears; suspect with trauma to the nose or medial o
 
 | Fracture | Imaging |
 | :--- | :--- |
-| Midface / Le Fort | Axial and coronal CT (TPD p787); Waters view 30/45 degrees (TOP p513) |
-| Zygomatic complex | Waters and Caldwell views for displacement; **submentovertex** or axial CT for posterior displacement of the malar eminence and arch (TPD p789); CT axial and coronal or spiral 3-D with ophthalmologic consultation is the standard of care (TOP p519) |
-| Zygomatic arch | **Submental (jug handle) view** (TPD p790) |
-| Zygomatic tripod | Waters, submental and Caldwell views (TPD p790) |
-| Orbital | **Hanging tear drop sign**; **open trap door** appearance with change in air fluid levels (TPD p790) |
+| Midface / Le Fort | Axial and coronal CT (TPD4 p851); Waters view 30/45 degrees (TOP p513) |
+| Zygomatic complex | Waters and Caldwell views for displacement; **submentovertex** or axial CT for posterior displacement of the malar eminence and arch (TPD4 p853); CT axial and coronal or spiral 3-D with ophthalmologic consultation is the standard of care (TOP p519) |
+| Zygomatic arch | **Submental (jug handle) view** (TPD4 p853) |
+| Zygomatic tripod | Waters, submental and Caldwell views (TPD4 p853) |
+| Orbital | **Hanging tear drop sign**; **open trap door** appearance with change in air fluid levels (TPD4 p854) |
 | Cranial vault / supraorbital | CT of brain and craniofacial skeleton; neurosurgical and ophthalmologic consultation (TOP p519) |
 
 
 #### 5. Management of Midface and Upper Facial Fractures
 
-### Le Fort Fractures *(TPD Reference, p789)*
+### Le Fort Fractures *(TPD4 Reference, p853)*
 * Treatment depends on anatomic location, mobility and displacement.
 * **Minimally displaced** fractures during tooth development and eruption need **no treatment or a short period of MMF**; in a child **2 weeks of MMF** is adequate.
 * Closed reduction with wiring and external fixators has given way to **wide exposure, anatomic reduction and plate and screw fixation** through coronal, superior lid or subciliary or transconjunctival and maxillary vestibular incisions.
@@ -61113,7 +61113,7 @@ Lacrimal disruption and dural tears; suspect with trauma to the nose or medial o
 * The **zygomatic buttress** is used with caution **under 12 years** (thin bone, underlying teeth); plates and screws often obviate MMF.
 * **TOP (p519):** Le Fort fractures in older children and adolescents (after sinus aeration) are treated by **ORIF** as in adults; **closed reduction may be preferred in the very young** to avoid injuring unerupted teeth; **maxillary circumvestibular incision** exposes the buttress, anterior maxilla and piriform aperture; add a **subciliary** incision for orbital floor and medial wall; strip periosteum judiciously.
 
-### Zygomatic Fractures *(TPD Reference, p789-790; TOP Reference, p519-520)*
+### Zygomatic Fractures *(TPD4 Reference, p853; TOP Reference, p519-520)*
 * **Undisplaced:** no treatment.
 * **Displaced:** open reduction and **interfragmentary wiring at the FZ suture and infraorbital rim**; exposure through a **subciliary incision** with a skin-muscle flap; comminuted body or arch - **coronal flap**.
 * Unlike adults, the **zygomatic buttress** is not useful for plates in children (thin bone, unerupted teeth).
@@ -61121,12 +61121,12 @@ Lacrimal disruption and dural tears; suspect with trauma to the nose or medial o
 * **Arch fracture:** possible open elevation. **Tripod fracture:** admission for **open reduction and internal fixation**.
 * TOP: comminuted arch with displaced ZMC - **coronal incision combined with intraoral and subciliary incisions**.
 
-### Orbital Fractures *(TPD Reference, p790)*
+### Orbital Fractures *(TPD4 Reference, p854)*
 * Approached as in adults except that **transantral techniques cannot be used until the premolars are fully erupted** with roots clear of the field.
 * Despite the small antrum, orbital contents can escape through the floor, giving enophthalmos and diplopia.
 * **Antral packing is contraindicated in children**: **open exploration of the orbital floor** is the treatment of choice; conserve comminuted fragments - they consolidate rapidly when realigned.
 
-### Nasal Fractures *(TPD Reference, p791; TOP Reference, p520)*
+### Nasal Fractures *(TPD4 Reference, p854; TOP Reference, p520)*
 * Direct pressure; topical vasoconstrictor such as **phenylephrine 1 percent or cocaine**; cauterize with **silver nitrate**; nasal packing.
 * **Draining a septal hematoma:** anesthetize, incise the **inferior portion** with a **number 11 blade**, let it drain, pack with **vaseline gauze** to prevent reaccumulation; if no epistaxis or deformity, ice and analgesics.
 * TOP: in closed reduction, **complete the fracture by manipulation** to avoid incomplete reduction; drain septal hematoma promptly to prevent **septal necrosis and perforation**.
@@ -61141,16 +61141,16 @@ Assessment and incisions as for cranial vault fractures; internal fixation with 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Guerin fracture / floating palate** = Le Fort I *(TPD p787)*.
-* **Traumatic telecanthus** = Le Fort II; **dish face + CSF rhinorrhea** = Le Fort III *(TPD p787-788)*.
-* **2 weeks MMF** in children; buttress avoided under 12 years *(TPD p789)*.
-* **Antimongoloid slant** = zygomatic fracture *(TPD p789)*.
-* **Jug handle view** = zygomatic arch *(TPD p790)*.
-* **Hanging tear drop / open trap door** = orbital floor blowout *(TPD p790)*.
-* **Object smaller than 5-6 cm** for a true blowout *(TPD p790)*.
-* **Open book fracture** = pediatric nasal fracture *(TPD p790)*.
-* **Catch question:** why no antral packing in a child? Unerupted teeth and small antrum - open exploration of the floor instead *(TPD p790)*.
-* **Catch question:** which midface rim readily takes plates in children? The piriform rim *(TPD p789)*.
+* **Guerin fracture / floating palate** = Le Fort I *(TPD4 p851)*.
+* **Traumatic telecanthus** = Le Fort II; **dish face + CSF rhinorrhea** = Le Fort III *(TPD4 p852)*.
+* **2 weeks MMF** in children; buttress avoided under 12 years *(TPD4 p853)*.
+* **Antimongoloid slant** = zygomatic fracture *(TPD4 p853)*.
+* **Jug handle view** = zygomatic arch *(TPD4 p853)*.
+* **Hanging tear drop / open trap door** = orbital floor blowout *(TPD4 p854)*.
+* **Object smaller than 5-6 cm** for a true blowout *(TPD4 p854)*.
+* **Open book fracture** = pediatric nasal fracture *(TPD4 p854)*.
+* **Catch question:** why no antral packing in a child? Unerupted teeth and small antrum - open exploration of the floor instead *(TPD4 p854)*.
+* **Catch question:** which midface rim readily takes plates in children? The piriform rim *(TPD4 p853)*.
 
 
 #### 7. Must-Draw Diagram: Le Fort Lines and Zygomatic Complex
@@ -61170,7 +61170,7 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 | In children | Uncommon before 10 years | Commoner, may be unilateral | Rare |
 
 
-##### Zygomatic Arch versus Tripod Fracture (TPD p790)
+##### Zygomatic Arch versus Tripod Fracture (TPD4 p853)
 
 | Feature | Arch | Tripod |
 | --- | --- | --- |
@@ -61185,23 +61185,23 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 
 
 ### High-Yield Viva Voce Pearls
-- Why are midface fractures rare in children? (Answer: Elastic bones, poor sinus pneumatization, small midface, cartilaginous attachments, facial fat [TPD p787].)
-- What percentage of facial fractures under 12 years are midfacial (Rowe 1968)? (Answer: Less than 0.5 percent [TPD p787].)
-- Define Le Fort I fracture. (Answer: Horizontal fracture of the maxilla at the level of the nasal fossa; Guerin fracture, floating palate [TPD p787].)
-- Which Le Fort type is commoner in children? (Answer: Le Fort II, sometimes unilateral [TPD p787].)
-- Clinical features of Le Fort II? (Answer: Marked facial edema, nasal flattening, traumatic telecanthus, epistaxis [TPD p788].)
-- Clinical features of Le Fort III? (Answer: Dish face, epistaxis and CSF rhinorrhea, mobile maxilla, nose and zygoma, airway obstruction [TPD p788-789].)
-- How long is MMF for a child's Le Fort fracture? (Answer: 2 weeks [TPD p789].)
-- Why avoid the zygomatic buttress for plates under 12 years? (Answer: Thin bone and underlying teeth [TPD p789].)
-- Cause of the antimongoloid slant in zygomatic fracture? (Answer: Inferior displacement of the lateral canthus [TPD p789].)
-- Indications for open reduction of zygomatic fractures? (Answer: Deformity, enophthalmos, vertical globe malposition, malar retrusion, persistent diplopia, infraorbital anesthesia [TPD p790].)
-- Which view shows the zygomatic arch? (Answer: Submental (jug handle) view [TPD p790].)
-- Which orbital wall breaks in children under 7? (Answer: The roof, more than the floor [TPD p790].)
-- Size of object causing a true blowout fracture? (Answer: Smaller than 5 to 6 cm, e.g. fists or small balls [TPD p790].)
-- Radiographic signs of orbital blowout? (Answer: Hanging tear drop sign, open trap door appearance with air fluid changes [TPD p790].)
-- Why is antral packing contraindicated in children? (Answer: Unerupted premolars; open exploration of the floor is preferred [TPD p790].)
-- Characteristic pediatric nasal fracture? (Answer: Open book fracture [TPD p790].)
-- How is a septal hematoma drained? (Answer: Incise its inferior portion with a number 11 blade, drain, pack with vaseline gauze [TPD p791].)
+- Why are midface fractures rare in children? (Answer: Elastic bones, poor sinus pneumatization, small midface, cartilaginous attachments, facial fat [TPD4 p851].)
+- What percentage of facial fractures under 12 years are midfacial (Rowe 1968)? (Answer: Less than 0.5 percent [TPD4 p851].)
+- Define Le Fort I fracture. (Answer: Horizontal fracture of the maxilla at the level of the nasal fossa; Guerin fracture, floating palate [TPD4 p851].)
+- Which Le Fort type is commoner in children? (Answer: Le Fort II, sometimes unilateral [TPD4 p851].)
+- Clinical features of Le Fort II? (Answer: Marked facial edema, nasal flattening, traumatic telecanthus, epistaxis [TPD4 p852].)
+- Clinical features of Le Fort III? (Answer: Dish face, epistaxis and CSF rhinorrhea, mobile maxilla, nose and zygoma, airway obstruction [TPD4 p852-853].)
+- How long is MMF for a child's Le Fort fracture? (Answer: 2 weeks [TPD4 p853].)
+- Why avoid the zygomatic buttress for plates under 12 years? (Answer: Thin bone and underlying teeth [TPD4 p853].)
+- Cause of the antimongoloid slant in zygomatic fracture? (Answer: Inferior displacement of the lateral canthus [TPD4 p853].)
+- Indications for open reduction of zygomatic fractures? (Answer: Deformity, enophthalmos, vertical globe malposition, malar retrusion, persistent diplopia, infraorbital anesthesia [TPD4 p853].)
+- Which view shows the zygomatic arch? (Answer: Submental (jug handle) view [TPD4 p853].)
+- Which orbital wall breaks in children under 7? (Answer: The roof, more than the floor [TPD4 p853].)
+- Size of object causing a true blowout fracture? (Answer: Smaller than 5 to 6 cm, e.g. fists or small balls [TPD4 p854].)
+- Radiographic signs of orbital blowout? (Answer: Hanging tear drop sign, open trap door appearance with air fluid changes [TPD4 p854].)
+- Why is antral packing contraindicated in children? (Answer: Unerupted premolars; open exploration of the floor is preferred [TPD4 p854].)
+- Characteristic pediatric nasal fracture? (Answer: Open book fracture [TPD4 p854].)
+- How is a septal hematoma drained? (Answer: Incise its inferior portion with a number 11 blade, drain, pack with vaseline gauze [TPD4 p854].)
 - Classification used for ZMC fractures? (Answer: Henderson's classification [TOP p519].)
 
 
@@ -81154,14 +81154,14 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | Author / source | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **Incidence** | TPD p780; TOP p497 | Rare; nasal and mandible most | 1.3-4.9% under 11; 4.1-9.2% under 16; midface 0.5% (Rowe) |
-| **Condyle** | TPD p781, p787 | Commonest mandibular site; closed treatment | 20% bilateral; 8:1 male; MMF 6-9 days; exercise 3 months |
-| **Emergency** | TPD p783; TOP p510 | Airway, C-spine, hemorrhage | Shock: SBP below 70; 20 mL/kg warm crystalloid |
-| **Soft tissue** | TOP p516-517 | Debride, hemostasis, tetanus, layered closure | Close within 12 h (TPD); sutures out 5 days; drains out 48 h |
-| **Mandible by age** | TPD p784 | Cap splint, eyelet, Gunning, arch bar | 0-2, 2-4, 5-8, 9-11 years; splint 2-3 weeks |
+| **Incidence** | TPD4 p844; TOP p497 | Rare; nasal and mandible most | 1.3-4.9% under 11; 4.1-9.2% under 16; midface 0.5% (Rowe) |
+| **Condyle** | TPD4 p845, p851 | Commonest mandibular site; closed treatment | 20% bilateral; 8:1 male; MMF 6-9 days; exercise 3 months |
+| **Emergency** | TPD4 p847; TOP p510 | Airway, C-spine, hemorrhage | Shock: SBP below 70; 20 mL/kg warm crystalloid |
+| **Soft tissue** | TOP p516-517 | Debride, hemostasis, tetanus, layered closure | Close within 12 h (TPD4 p847); sutures out 5 days; drains out 48 h |
+| **Mandible by age** | TPD4 p848 | Cap splint, eyelet, Gunning, arch bar | 0-2, 2-4, 5-8, 9-11 years; splint 2-3 weeks |
 | **Fixation period** | TOP p518 | Children heal faster | 4-6 weeks vs 6-8 adults |
-| **Le Fort** | TPD p787-789 | I Guerin; II pyramidal; III transverse | MMF 2 weeks; avoid buttress under 12 |
-| **Orbit / nose** | TPD p790-791 | Roof under 7; no antral packing; open book nose | Blowout object under 5-6 cm; drain septal hematoma |
+| **Le Fort** | TPD4 p851-853 | I Guerin; II pyramidal; III transverse | MMF 2 weeks; avoid buttress under 12 |
+| **Orbit / nose** | TPD4 p853-854 | Roof under 7; no antral packing; open book nose | Blowout object under 5-6 cm; drain septal hematoma |
 
 
 #### 5. Master Matrix: Child Psychology (Chapter 18)
@@ -82782,8 +82782,8 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Root preparation for an avulsed tooth dry more than 60 minutes? (Answer: Citric acid, 2 percent stannous fluoride and doxycycline, 5 minutes each [TPD4 p824].)
 - Are avulsed primary teeth replanted? (Answer: No [TPD4 p830; IADT 3 p13].)
 - Pulp necrosis after intrusion of a permanent incisor? (Answer: 100 percent with closed apices, 62.5 percent with open apices; Andreasen [TPD4 p832].)
-- Commonest mandibular fracture site in children? (Answer: Condyle, bilateral in about 20 percent [TPD p781].)
-- Fluid bolus for shock in a traumatized child? (Answer: 20 mL/kg warm crystalloid [TPD p783].)
+- Commonest mandibular fracture site in children? (Answer: Condyle, bilateral in about 20 percent [TPD4 p845].)
+- Fluid bolus for shock in a traumatized child? (Answer: 20 mL/kg warm crystalloid [TPD4 p847].)
 - Psychodynamic theories with years? (Answer: Freud 1905, Piaget 1952, Erikson 1963 [TPD p183].)
 - Four types of operant conditioning? (Answer: Positive reinforcement, negative reinforcement, omission, punishment [TPD p196].)
 - Five factors of dental fear? (Answer: Pain or its anticipation, betrayal, loss of control, the unknown, intrusion [TPD p202-204].)

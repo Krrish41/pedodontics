@@ -126,8 +126,8 @@ CHAPTERS = [
             "Root preparation for an avulsed tooth dry more than 60 minutes? (Answer: Citric acid, 2 percent stannous fluoride and doxycycline, 5 minutes each [TPD4 p824].)",
             "Are avulsed primary teeth replanted? (Answer: No [TPD4 p830; IADT 3 p13].)",
             "Pulp necrosis after intrusion of a permanent incisor? (Answer: 100 percent with closed apices, 62.5 percent with open apices; Andreasen [TPD4 p832].)",
-            "Commonest mandibular fracture site in children? (Answer: Condyle, bilateral in about 20 percent [TPD p781].)",
-            "Fluid bolus for shock in a traumatized child? (Answer: 20 mL/kg warm crystalloid [TPD p783].)",
+            "Commonest mandibular fracture site in children? (Answer: Condyle, bilateral in about 20 percent [TPD4 p845].)",
+            "Fluid bolus for shock in a traumatized child? (Answer: 20 mL/kg warm crystalloid [TPD4 p847].)",
             "Psychodynamic theories with years? (Answer: Freud 1905, Piaget 1952, Erikson 1963 [TPD p183].)",
             "Four types of operant conditioning? (Answer: Positive reinforcement, negative reinforcement, omission, punishment [TPD p196].)",
             "Five factors of dental fear? (Answer: Pain or its anticipation, betrayal, loss of control, the unknown, intrusion [TPD p202-204].)",
@@ -298,14 +298,14 @@ CHAPTERS = [
                 "title": "4. Master Matrix: Maxillofacial Trauma in Children (Chapter 65)",
                 "content": """| Item | Author / source | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **Incidence** | TPD p780; TOP p497 | Rare; nasal and mandible most | 1.3-4.9% under 11; 4.1-9.2% under 16; midface 0.5% (Rowe) |
-| **Condyle** | TPD p781, p787 | Commonest mandibular site; closed treatment | 20% bilateral; 8:1 male; MMF 6-9 days; exercise 3 months |
-| **Emergency** | TPD p783; TOP p510 | Airway, C-spine, hemorrhage | Shock: SBP below 70; 20 mL/kg warm crystalloid |
-| **Soft tissue** | TOP p516-517 | Debride, hemostasis, tetanus, layered closure | Close within 12 h (TPD); sutures out 5 days; drains out 48 h |
-| **Mandible by age** | TPD p784 | Cap splint, eyelet, Gunning, arch bar | 0-2, 2-4, 5-8, 9-11 years; splint 2-3 weeks |
+| **Incidence** | TPD4 p844; TOP p497 | Rare; nasal and mandible most | 1.3-4.9% under 11; 4.1-9.2% under 16; midface 0.5% (Rowe) |
+| **Condyle** | TPD4 p845, p851 | Commonest mandibular site; closed treatment | 20% bilateral; 8:1 male; MMF 6-9 days; exercise 3 months |
+| **Emergency** | TPD4 p847; TOP p510 | Airway, C-spine, hemorrhage | Shock: SBP below 70; 20 mL/kg warm crystalloid |
+| **Soft tissue** | TOP p516-517 | Debride, hemostasis, tetanus, layered closure | Close within 12 h (TPD4 p847); sutures out 5 days; drains out 48 h |
+| **Mandible by age** | TPD4 p848 | Cap splint, eyelet, Gunning, arch bar | 0-2, 2-4, 5-8, 9-11 years; splint 2-3 weeks |
 | **Fixation period** | TOP p518 | Children heal faster | 4-6 weeks vs 6-8 adults |
-| **Le Fort** | TPD p787-789 | I Guerin; II pyramidal; III transverse | MMF 2 weeks; avoid buttress under 12 |
-| **Orbit / nose** | TPD p790-791 | Roof under 7; no antral packing; open book nose | Blowout object under 5-6 cm; drain septal hematoma |"""
+| **Le Fort** | TPD4 p851-853 | I Guerin; II pyramidal; III transverse | MMF 2 weeks; avoid buttress under 12 |
+| **Orbit / nose** | TPD4 p853-854 | Roof under 7; no antral packing; open book nose | Blowout object under 5-6 cm; drain septal hematoma |"""
             },
             {
                 "title": "5. Master Matrix: Child Psychology (Chapter 18)",

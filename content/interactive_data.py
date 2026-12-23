@@ -4548,7 +4548,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "surg_ch65_mandibular_fractures": {
-        "title": "Mandibular Fixation by Dental Age Explorer (TPD p784)",
+        "title": "Mandibular Fixation by Dental Age Explorer (TPD4 p848)",
         "types": [
             {
                 "name": "Infancy to 2 Years",
@@ -6916,21 +6916,21 @@ SPOTTER_HOTSPOTS = [
         "title": "Chin Deviated to One Side With Contralateral Open Bite",
         "clue": "Child fell on the chin; preauricular tenderness, ramus shortened on the left, chin deviates left, open bite on the right.",
         "diagnosis": "Unilateral (left) condylar fracture.",
-        "viva_pearl": "Closed treatment is standard; MMF 6-9 days only if extracapsular; exercise 3 months (TPD p787)."
+        "viva_pearl": "Closed treatment is standard; MMF 6-9 days only if extracapsular; exercise 3 months (TPD4 p851)."
     },
     {
         "id": "spot_ch65_antimongoloid",
         "title": "Flat Cheek and Antimongoloid Slant of the Eye",
         "clue": "Adolescent with periorbital ecchymosis, infraorbital numbness and a step at the orbital rim.",
         "diagnosis": "Displaced zygomatic complex (tripod) fracture.",
-        "viva_pearl": "Open reduction with wiring at the FZ suture and infraorbital rim; avoid the buttress in children (TPD p789-790)."
+        "viva_pearl": "Open reduction with wiring at the FZ suture and infraorbital rim; avoid the buttress in children (TPD4 p853)."
     },
     {
         "id": "spot_ch65_tear_drop",
         "title": "Hanging Tear Drop in the Maxillary Antrum Roof",
         "clue": "Child hit in the eye by a small ball; diplopia, enophthalmos, infraorbital anesthesia.",
         "diagnosis": "Orbital floor blowout fracture.",
-        "viva_pearl": "Object smaller than 5-6 cm; antral packing contraindicated in children - open exploration of the floor (TPD p790)."
+        "viva_pearl": "Object smaller than 5-6 cm; antral packing contraindicated in children - open exploration of the floor (TPD4 p854)."
     },
 ]
 
@@ -9385,7 +9385,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_child_adult_facial_fracture",
-        "title": "Facial Fractures: Child versus Adult (TPD p780-783; TOP p518)",
+        "title": "Facial Fractures: Child versus Adult (TPD4 p844-847; TOP p518)",
         "table": [
             ["Bone", "Child: elastic, greenstick, osteogenic periosteum", "Adult: brittle, displaced"],
             ["Midface", "Child: rare (0.5 percent)", "Adult: Le Fort and zygomatic common"],
@@ -9394,7 +9394,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_lefort_types",
-        "title": "Le Fort I versus II versus III (TPD p787-789)",
+        "title": "Le Fort I versus II versus III (TPD4 p851-853)",
         "table": [
             ["Shape", "I: horizontal (floating palate); II: pyramidal", "III: transverse"],
             ["Key sign", "I: malocclusion; II: telecanthus, nasal flattening", "III: dish face, CSF rhinorrhea"],
