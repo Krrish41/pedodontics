@@ -5840,8 +5840,63 @@ def _svg_ch13_forecast():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch60_ppe():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PROTECTIVE EQUIPMENT AND HANDWASH SEQUENCE (TPD p697-699)")]
+    p.append(_panel(20, 48, 400, 406, "GOWN FIRST, THEN MASK AND EYEWEAR"))
+    p.append('<path d="M142 446 Q134 300 160 250 Q186 226 220 226 Q254 226 280 250 Q306 300 298 446 Z" fill="#0f766e" stroke="#5eead4" stroke-width="2.5"/><path d="M160 256 L104 344 L160 374 L176 344 L150 334 L176 296 Z M280 256 L336 344 L280 374 L264 344 L290 334 L264 296 Z" fill="#0f766e" stroke="#5eead4" stroke-width="2.5"/>')
+    p.append('<rect x="200" y="196" width="40" height="38" fill="#e8b890"/><ellipse cx="220" cy="150" rx="46" ry="56" fill="#f5cfae" stroke="#b4805a" stroke-width="2"/><path d="M172 140 Q174 84 220 84 Q266 84 268 140 Q246 108 220 110 Q194 108 172 140 Z" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/>')
+    p.append('<rect x="178" y="132" width="38" height="24" rx="8" fill="#bae6fd" fill-opacity=".75" stroke="#0b1329" stroke-width="2.5"/><rect x="224" y="132" width="38" height="24" rx="8" fill="#bae6fd" fill-opacity=".75" stroke="#0b1329" stroke-width="2.5"/><path d="M216 142 h8" stroke="#0b1329" stroke-width="2.5"/>')
+    p.append('<path d="M182 164 Q220 154 258 164 L250 198 Q220 214 190 198 Z" fill="#f8fafc" stroke="#64748b" stroke-width="2"/><path d="M188 176 Q220 168 252 176 M190 187 Q220 181 250 187" stroke="#94a3b8" stroke-width="1.5" fill="none"/>')
+    p.append('<circle cx="170" cy="366" r="19" fill="#c4b5fd" stroke="#6d28d9" stroke-width="2"/><circle cx="270" cy="366" r="19" fill="#c4b5fd" stroke="#6d28d9" stroke-width="2"/>')
+    for x, y, a, r, x1, y1, x2, y2, c in ((34, 104, "start", ["EYEWEAR", "side-shields"], 126, 108, 178, 138, "#bae6fd"), (406, 176, "end", ["MASK", "3 layers"], 334, 178, 256, 182, "#f8fafc"), (34, 256, "start", ["GOWN", "long sleeves"], 122, 262, 156, 284, "#5eead4"), (406, 408, "end", ["GLOVES", "over the cuffs"], 322, 398, 286, 376, "#ddd6fe")):
+        p.append(_lines(x, y, r, 16, 20, c, a) + f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{c}" stroke-width="1.8"/>')
+    p.append(_panel(434, 48, 366, 406, "HANDWASH", "#38bdf8"))
+    st = [("1. Remove jewelry, inspect hands", "#94a3b8"), ("2. Warm water and soap", "#38bdf8"), ("3. Rub 30 to 60 seconds", "#fbbf24"), ("4. Rinse, dry with paper towel", "#38bdf8"), ("5. Look for cuts, treat them", "#94a3b8"), ("6. Put on disposable gloves", "#34d399")]
+    for i, (t, c) in enumerate(st):
+        p.append(_box(456, 82 + i * 52, 322, 38, c, [(t, "#e2e8f0", i == 2)], 16) + (_arrow(617, 120 + i * 52, 617, 134 + i * 52) if i < 5 else ""))
+    p.append(_lines(617, 418, ["Surgical scrub: to the elbow,", "2 to 6 minutes"], 16, 21, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch60_cycle():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="INSTRUMENT PROCESSING CYCLE AND STERILIZER SETTINGS (TPD p701-704)")]
+    st = [("1. RECEIVE", "sort in one area", "#94a3b8"), ("2. CLEAN", "ultrasonic 8-10 min", "#38bdf8"), ("3. INSPECT", "dry, no debris", "#38bdf8"), ("4. PACK", "hinges open, indicator", "#fbbf24"), ("5. STERILIZE", "full cycle", "#f43f5e"), ("6. DRY, STORE", "date on the pack", "#34d399")]
+    for i, (a, b, c) in enumerate(st):
+        x = 24 + (i if i < 3 else 5 - i) * 262
+        y = 56 if i < 3 else 160
+        p.append(_box(x, y, 224, 66, c, [(a, "#ffffff", True), (b, "#e2e8f0", False)], 17))
+    p.append(_arrow(250, 89, 284, 89) + _arrow(512, 89, 546, 89) + _arrow(660, 124, 660, 158) + _arrow(546, 193, 512, 193) + _arrow(284, 193, 250, 193) + _arrow(136, 158, 136, 124))
+    p.append(_lines(150, 146, ["next patient"], 14.5, 18, "#94a3b8"))
+    for i, (t, r, c) in enumerate((("AUTOCLAVE", ["121 C, 15 psi", "15 to 20 min", "Fast: 134 C, 3 to 5 min", "Corrodes carbon steel"], "#f43f5e"), ("CHEMICLAVE", ["131 C, 20 psi", "30 min", "Under 15% water", "No corrosion"], "#a78bfa"), ("DRY HEAT", ["160 C, 120 min", "170 C, 60 min", "190 C, 6 to 12 min", "No corrosion"], "#fbbf24"))):
+        x = 24 + i * 262
+        p.append(_panel(x, 246, 248, 142, t, c) + _lines(x + 124, 296, r, 16.5, 25, "#e2e8f0", "middle"))
+    p.append(_lines(410, 420, ["Gauge: first sign of trouble.  Tape: pack was exposed."], 16.5, 24, "#e2e8f0", "middle") + _lines(410, 448, ["Spore test: the most accepted proof."], 16.5, 24, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch60_waste():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="COLOR CODED DENTAL WASTE (TPD p706-707)")]
+    bins = [("YELLOW", "#facc15", "#1c1917", ["Extracted teeth", "Biopsy tissue", "Bloody gauze", "Gutta-percha"], ["Incinerate,", "deep burial"]), ("RED", "#dc2626", "#ffffff", ["Towels, aprons", "OT gown", "Surgical", "instruments"], ["Autoclave;", "never incinerate"]), ("BLUE / WHITE", "#3b82f6", "#ffffff", ["Burs", "LA cartridges", "Endo files", "Gloves, syringes"], ["Autoclave,", "then shred"]), ("BLACK", "#1f2937", "#f8fafc", ["Alginate", "Old casts", "Acrylic", "Old medicines"], ["Secured", "landfill"])]
+    for i, (n, c, tc, items, tr) in enumerate(bins):
+        x = 20 + i * 158
+        p.append(f'<path d="M{x + 4} 92 H{x + 142} L{x + 130} 300 H{x + 16} Z" fill="{c}" stroke="#e2e8f0" stroke-width="2"/><rect x="{x}" y="78" width="146" height="16" rx="5" fill="{c}" stroke="#e2e8f0" stroke-width="2"/>')
+        p.append(f'<text x="{x + 73}" y="124" fill="{tc}" font-size="17" font-weight="700" text-anchor="middle">{n}</text>' + _lines(x + 73, 166, items, 15, 30, tc, "middle"))
+        p.append(_arrow(x + 73, 306, x + 73, 334, "#e2e8f0") + _lines(x + 73, 356, tr, 15.5, 21, "#fde68a", "middle"))
+    p.append('<path d="M668 130 H792 V300 H668 Z" fill="#f8fafc" stroke="#dc2626" stroke-width="3"/><rect x="662" y="112" width="136" height="20" rx="4" fill="#dc2626"/><rect x="668" y="173" width="124" height="127" fill="#fecaca"/><path d="M668 173 H792" stroke="#dc2626" stroke-width="3" stroke-dasharray="8,5"/>')
+    p.append('<path d="M690 286 L738 206 M706 290 L770 226 M740 290 L776 270 M684 236 L722 270" stroke="#475569" stroke-width="3.5"/>')
+    p.append(_lines(730, 98, ["SHARPS BOX"], 16, 18, "#fca5a5", "middle") + _lines(730, 160, ["stop at 3/4"], 16, 18, "#991b1b", "middle") + _lines(730, 336, ["Never recap", "with two hands:", "one hand scoop"], 15.5, 21, "#fde68a", "middle"))
+    p.append(_lines(410, 428, ["Hepatitis B vaccine for all staff. Water line limit: under 500 CFU/mL."], 16.5, 20, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "surg_ch60_ppe_hand_hygiene" in ch_id:
+        return _svg_ch60_ppe()
+    if "surg_ch60_sterilization_disinfection" in ch_id:
+        return _svg_ch60_cycle()
+    if "surg_ch60_biowaste_osha" in ch_id:
+        return _svg_ch60_waste()
     if "growth_ch13_factors" in ch_id:
         return _svg_ch13_factors()
     if "growth_ch13_pattern_scammon" in ch_id:
@@ -6364,6 +6419,18 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "surg_ch60_ppe_hand_hygiene": {
+        "title": "Raincoat for Every Trip",
+        "analogy": "You cannot tell which cloud will burst, so you wear the raincoat every time. You cannot tell which patient carries a virus either."
+    },
+    "surg_ch60_sterilization_disinfection": {
+        "title": "Washing Up Before the Oven",
+        "analogy": "Baking a dirty plate only bakes the dirt on. Clean the instrument first, then let heat finish the job."
+    },
+    "surg_ch60_biowaste_osha": {
+        "title": "Sorting the Household Bins",
+        "analogy": "Broken glass is not thrown in with old newspapers. Each kind of waste has its own bin because each has its own danger."
+    },
     "growth_ch13_factors": {
         "title": "Seed and Soil",
         "analogy": "The seed sets how tall the plant can be. Soil, water and season decide how close it gets."
@@ -7403,6 +7470,21 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "surg_ch60_ppe_hand_hygiene": [
+        {"q": "First protective item worn?", "a": "Gown (TPD p697)."},
+        {"q": "Strike through?", "a": "Liquid passing through the mask (TPD p697)."},
+        {"q": "Handwash rub time?", "a": "30 to 60 seconds (TPD p699)."}
+    ],
+    "surg_ch60_sterilization_disinfection": [
+        {"q": "Autoclave standard cycle?", "a": "121 C, 15 psi, 15 to 20 minutes (TPD p703)."},
+        {"q": "Chemiclave?", "a": "131 C, 20 psi, 30 minutes (TPD p703)."},
+        {"q": "Most accepted indicator?", "a": "Biological spore test (TPD p704)."}
+    ],
+    "surg_ch60_biowaste_osha": [
+        {"q": "Extracted teeth: which bag?", "a": "Yellow (TPD p706)."},
+        {"q": "Sharps box limit?", "a": "Three fourths full (TPD p706)."},
+        {"q": "Water line limit?", "a": "Less than 500 CFU/mL (TPD p705)."}
+    ],
     "growth_ch13_factors": [
         {"q": "Group II hormone?", "a": "Parathormone (TPD p122)."},
         {"q": "Exercise and height?", "a": "No relation with linear growth (TPD p123)."},

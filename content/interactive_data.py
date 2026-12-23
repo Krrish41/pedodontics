@@ -2,6 +2,26 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "surg_ch60_sterilizers": {
+        "title": "Sterilizer Explorer (TPD p703-704)",
+        "types": [
+            {"name": "Autoclave", "badge": "121 C, 15 psi", "hemodynamics": "15-20 Minutes", "summary": "Most common and reliable; corrodes carbon steel."},
+            {"name": "Fast Autoclave", "badge": "134 C, 30 psi", "hemodynamics": "3-5 Minutes", "summary": "Same steam, shorter time."},
+            {"name": "Chemiclave", "badge": "131 C, 20 psi", "hemodynamics": "30 Minutes", "summary": "Chemical vapor with under 15 percent water."},
+            {"name": "Dry Heat", "badge": "160 C", "hemodynamics": "120 Minutes", "summary": "No corrosion, long cycle."},
+            {"name": "Ethylene Oxide", "badge": "Low Temperature", "hemodynamics": "10-48 Hours", "summary": "Hospital use for heat-sensitive items."},
+            {"name": "Flash", "badge": "Unwrapped", "hemodynamics": "Limited Use", "summary": "Only with cleaning, monitoring and aseptic transport."}
+        ]
+    },
+    "surg_ch60_waste": {
+        "title": "Waste Bag Explorer (TPD p706)",
+        "types": [
+            {"name": "Yellow", "badge": "Tissue, Teeth", "hemodynamics": "Incineration", "summary": "Also deep burial."},
+            {"name": "Red", "badge": "Linen, Instruments", "hemodynamics": "Autoclave", "summary": "Never incinerated."},
+            {"name": "Blue or White", "badge": "Sharps, Plastics", "hemodynamics": "Shredding", "summary": "Puncture proof container."},
+            {"name": "Black", "badge": "Casts, Alginate", "hemodynamics": "Landfill", "summary": "Points to Remember: municipal solid waste."}
+        ]
+    },
     "growth_ch13_hormones": {
         "title": "Growth Hormone Group Explorer (TPD p122)",
         "types": [
@@ -2616,6 +2636,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch60_wet_mask",
+        "title": "The Damp Mask",
+        "clue": "After a long ultrasonic scaling the inner surface of the dentist's mask is wet.",
+        "diagnosis": "Strike through.",
+        "viva_pearl": "Use a mask impervious to liquid. Air leaking at the edge is blow-by (TPD p697)."
+    },
+    {
+        "id": "spot_ch60_tape",
+        "title": "Stripes on the Pouch",
+        "clue": "The tape on a pouch has changed color. The assistant says the instruments are sterile.",
+        "diagnosis": "External chemical indicator; it proves exposure only.",
+        "viva_pearl": "Spore testing assesses killing directly (TPD p704)."
+    },
+    {
+        "id": "spot_ch60_yellow",
+        "title": "Where Does the Tooth Go?",
+        "clue": "An extracted primary molar and bloody gauze lie on the tray.",
+        "diagnosis": "Yellow bag, for incineration and deep burial.",
+        "viva_pearl": "Burs and LA cartridges go to the blue or white container (TPD p706)."
+    },
+    {
         "id": "spot_ch13_sesamoid",
         "title": "The Tiny Bone by the Thumb",
         "clue": "A hand-wrist film of an 11 year old girl shows a small round bone near the thumb joint that was absent last year.",
@@ -3675,6 +3716,31 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch60_steril_disinfect",
+        "title": "Sterilization versus Disinfection (TPD p696)",
+        "table": [
+            ["Organisms", "Sterilization: all, with spores", "Disinfection: virtually all pathogens"],
+            ["Spores", "Sterilization: killed", "Disinfection: many survive"]
+        ]
+    },
+    {
+        "id": "comp_ch60_autoclave_dry",
+        "title": "Autoclave versus Dry Heat (TPD p703-705)",
+        "table": [
+            ["Cycle", "Autoclave: 121 C, 15-20 min", "Dry heat: 160 C, 120 min"],
+            ["Corrosion", "Autoclave: carbon steel", "Dry heat: none"],
+            ["Closed container", "Autoclave: no", "Dry heat: yes"]
+        ]
+    },
+    {
+        "id": "comp_ch60_blowby_strike",
+        "title": "Blow-by versus Strike Through (TPD p697)",
+        "table": [
+            ["What passes", "Blow-by: air", "Strike through: liquid"],
+            ["Where", "Blow-by: mask edge", "Strike through: mask layers"]
+        ]
+    },
     {
         "id": "comp_ch13_design",
         "title": "Longitudinal versus Cross-sectional Study (TOP p82)",
