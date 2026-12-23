@@ -2,6 +2,47 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "growth_ch11_theories": {
+        "title": "Growth Theory Explorer (TPD p105-108)",
+        "types": [
+            {"name": "Genetic", "badge": "Brodie 1941", "hemodynamics": "Genes", "summary": "Class III predisposition is polygenic."},
+            {"name": "Cartilaginous", "badge": "Scott 1953", "hemodynamics": "Nasal Septum", "summary": "Pushes the midface downward and forward."},
+            {"name": "Sutural", "badge": "Sicher 1955", "hemodynamics": "Connective Tissue", "summary": "Fails on transplantation."},
+            {"name": "Functional Matrix", "badge": "Moss 1962", "hemodynamics": "Soft Tissue", "summary": "Bone responds secondarily."},
+            {"name": "Multifactorial", "badge": "Van Limborgh 1970", "hemodynamics": "Five Factors", "summary": "Genome and environment."},
+            {"name": "Cybernetics", "badge": "Petrovic 1974", "hemodynamics": "Feedback", "summary": "Explains functional appliances."},
+            {"name": "Neurotrophism", "badge": "Behrents 1976", "hemodynamics": "Axoplasm", "summary": "Reported negligible in TOP."}
+        ]
+    },
+    "growth_ch11_matrix": {
+        "title": "Functional Matrix Explorer (TPD p106)",
+        "types": [
+            {"name": "Periosteal Matrix", "badge": "Direct, Active", "hemodynamics": "Transformation", "summary": "Nonskeletal units next to bone."},
+            {"name": "Neurocranial Capsule", "badge": "Skin to Dura", "hemodynamics": "Translation", "summary": "Expands with the brain."},
+            {"name": "Orofacial Capsule", "badge": "Oronasopharynx", "hemodynamics": "Translation", "summary": "Space growth is the primary event."},
+            {"name": "Microskeletal Unit", "badge": "Mandible", "hemodynamics": "Small Units", "summary": "One bone, several units."},
+            {"name": "Macroskeletal Unit", "badge": "Maxilla", "hemodynamics": "Adjacent Bones", "summary": "Several bones, one unit."}
+        ]
+    },
+    "growth_ch11_limborgh": {
+        "title": "Van Limborgh Factor Explorer (TPD p107)",
+        "types": [
+            {"name": "Intrinsic Genetic", "badge": "Local", "hemodynamics": "Skeletal Unit", "summary": "Genes of the bone itself."},
+            {"name": "Local Epigenetic", "badge": "Adjacent", "hemodynamics": "Brain, Eyes", "summary": "Genetic control from neighbors."},
+            {"name": "General Epigenetic", "badge": "Distant", "hemodynamics": "Hormones", "summary": "Growth and sex hormones."},
+            {"name": "Local Environmental", "badge": "Outside", "hemodynamics": "Habits, Muscles", "summary": "Nongenetic, nearby."},
+            {"name": "General Environmental", "badge": "Outside", "hemodynamics": "Nutrition, Oxygen", "summary": "Nongenetic, general."}
+        ]
+    },
+    "growth_ch11_enlow": {
+        "title": "Enlow Counterpart Explorer (TPD p108)",
+        "types": [
+            {"name": "Nasomaxillary Complex", "badge": "Counterpart", "hemodynamics": "Anterior Cranial Fossa", "summary": "Grow in relation."},
+            {"name": "Maxillary Arch", "badge": "Counterpart", "hemodynamics": "Mandibular Arch", "summary": "Arch to arch."},
+            {"name": "Bony Maxilla", "badge": "Counterpart", "hemodynamics": "Corpus of Mandible", "summary": "Body to body."},
+            {"name": "Maxillary Tuberosity", "badge": "Counterpart", "hemodynamics": "Lingual Tuberosity", "summary": "Posterior growth sites."}
+        ]
+    },
     "growth_ch10_motor": {
         "title": "Gross Motor Milestone Explorer (TPD p87)",
         "types": [
@@ -2467,6 +2508,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch11_v",
+        "title": "Plus Inside, Minus Outside",
+        "clue": "A diagram shows two V shapes with plus signs on the inner side and minus signs on the outer side.",
+        "diagnosis": "Enlow's expanding V principle.",
+        "viva_pearl": "Bone moves toward the wide end (TPD p108)."
+    },
+    {
+        "id": "spot_ch11_cleft",
+        "title": "Growth without a Suture",
+        "clue": "A child with an untreated cleft palate shows forward growth of the midface.",
+        "diagnosis": "Evidence against the sutural dominance theory.",
+        "viva_pearl": "Sutures are growth sites only (TPD p106)."
+    },
+    {
+        "id": "spot_ch11_orbit",
+        "title": "Small Eye, Small Orbit",
+        "clue": "The orbit of a child with a congenitally small eye is also small.",
+        "diagnosis": "Supports the functional matrix concept.",
+        "viva_pearl": "Bone responds to soft tissue (TPD p107)."
+    },
+    {
+        "id": "spot_ch11_stairs",
+        "title": "The Man on the Moving Stairs",
+        "clue": "A figure walks down a staircase that is itself moving downward.",
+        "diagnosis": "Drift and displacement.",
+        "viva_pearl": "Steps are drift; the staircase is displacement (TOP p75)."
+    },
+    {
         "id": "spot_ch10_fencer",
         "title": "The Little Fencer",
         "clue": "A 2 month old lies with the head turned right, right arm and leg straight, left limbs bent.",
@@ -3442,6 +3511,38 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch11_growth_development",
+        "title": "Growth versus Development (TPD p104)",
+        "table": [
+            ["Todd", "Growth: increase in size", "Development: increase in complexity"],
+            ["Nature", "Growth: quantitative", "Development: differentiation"]
+        ]
+    },
+    {
+        "id": "comp_ch11_matrices",
+        "title": "Periosteal versus Capsular Matrix (TPD p106)",
+        "table": [
+            ["Action", "Periosteal: direct, active", "Capsular: indirect, passive"],
+            ["Result", "Periosteal: transformation", "Capsular: translation"]
+        ]
+    },
+    {
+        "id": "comp_ch11_drift",
+        "title": "Drift versus Displacement (TOP p75)",
+        "table": [
+            ["Meaning", "Drift: migration by remodelling", "Displacement: whole bone moves"],
+            ["Orthopedic force", "Drift: may continue or increase", "Displacement: may be prevented"]
+        ]
+    },
+    {
+        "id": "comp_ch11_septum_condyle",
+        "title": "Nasal Septum versus Condylar Cartilage (TPD p105)",
+        "table": [
+            ["In culture", "Septum: grows", "Condyle: does not grow"],
+            ["Status", "Septum: innate potential", "Condyle: growth site"]
+        ]
+    },
     {
         "id": "comp_ch10_gross_fine",
         "title": "Gross versus Fine Motor (TPD p87-89)",

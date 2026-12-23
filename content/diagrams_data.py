@@ -5474,8 +5474,82 @@ def _svg_ch10_velocity():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch11_enlow_v():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="ENLOW'S EXPANDING V, AND DRIFT VERSUS DISPLACEMENT")]
+    p.append(_panel(20, 48, 440, 366, "V PRINCIPLE (TPD p108)"))
+    p.append('<path d="M112 196 L240 372 L368 196" fill="none" stroke="#475569" stroke-width="20" stroke-linejoin="round" stroke-dasharray="9,6"/>')
+    p.append('<path d="M92 128 L240 322 L388 128" fill="none" stroke="#fde68a" stroke-width="22" stroke-linejoin="round"/>')
+    for x, y in ((136, 156), (168, 198), (200, 240), (344, 156), (312, 198), (280, 240)):
+        p.append(f'<text x="{x + (12 if x < 240 else -12)}" y="{y}" fill="#34d399" font-size="28" font-weight="700" text-anchor="middle">+</text>')
+    for x, y in ((104, 196), (138, 240), (172, 284), (376, 196), (342, 240), (308, 284)):
+        p.append(f'<rect x="{x - 9 + (-8 if x < 240 else 8)}" y="{y - 3}" width="18" height="5" fill="#f87171"/>')
+    p.append(_arrow(240, 226, 240, 108, "#7dd3fc") + _lines(240, 96, ["moves toward the wide end"], 15, 18, "#bae6fd", "middle"))
+    p.append(_lines(34, 372, ["+ deposition,", "inner side"], 15, 19, "#6ee7b7") + _lines(446, 372, ["- resorption,", "outer side"], 15, 19, "#fca5a5", "end"))
+    p.append(_panel(474, 48, 326, 176, "DRIFT (TOP p75)", "#34d399"))
+    p.append('<path d="M500 128 Q637 104 774 128 L774 150 Q637 126 500 150 Z" fill="#fde68a"/><path d="M500 128 Q637 104 774 128" fill="none" stroke="#f87171" stroke-width="4" stroke-dasharray="6,5"/><path d="M500 152 Q637 128 774 152" fill="none" stroke="#34d399" stroke-width="6"/>')
+    p.append(_lines(637, 98, ["nasal side: resorption"], 15, 18, "#fca5a5", "middle") + _lines(637, 172, ["oral side: deposition"], 15, 18, "#6ee7b7", "middle") + _lines(637, 206, ["The palate migrates downward"], 15, 18, "#e2e8f0", "middle"))
+    p.append(_panel(474, 236, 326, 178, "DISPLACEMENT (TOP p75)", "#38bdf8"))
+    p.append('<rect x="512" y="284" width="84" height="44" rx="8" fill="#fde68a" opacity="0.35"/><rect x="668" y="316" width="84" height="44" rx="8" fill="#fde68a"/>' + _arrow(600, 308, 662, 334, "#38bdf8"))
+    p.append(_lines(637, 394, ["The whole bone is carried along"], 15, 18, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch11_septum():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="THREE VIEWS OF MIDFACE GROWTH (TPD p105-106)")]
+    p.append('<path d="M62 176 Q70 74 210 66 Q356 62 384 176 Q390 226 352 250 L318 262 L300 226 L214 206 L118 206 Q84 206 62 176 Z" fill="#e8dcc0" stroke="#a8936a" stroke-width="2.5"/>')
+    p.append('<path d="M118 206 L300 226" stroke="#7c6a45" stroke-width="3"/><circle cx="168" cy="226" r="22" fill="#0b1329" stroke="#a8936a" stroke-width="3"/>')
+    p.append('<path d="M110 214 L126 216 L138 246 L196 256 L262 232 L270 262 L254 318 L128 318 L108 292 Z" fill="#fde68a" stroke="#a8936a" stroke-width="2.5"/>')
+    p.append('<path d="M118 214 L240 226 L222 286 L112 286 L96 262 Z" fill="#38bdf8" opacity="0.62" stroke="#7dd3fc" stroke-width="2"/>')
+    for i in range(6):
+        p.append(f'<rect x="{128 + i * 20}" y="318" width="17" height="21" rx="4" fill="#f8fafc" stroke="#94a3b8"/>')
+    p.append('<path d="M272 236 L286 262 M266 256 L280 284" stroke="#f43f5e" stroke-width="5"/>')
+    p.append(_arrow(116, 284, 58, 374, "#7dd3fc") + _lines(40, 394, ["downward and forward"], 15.5, 18, "#bae6fd"))
+    p.append(_lines(126, 274, ["nasal septum"], 15, 18, "#ffffff", "start") + f'<line x1="288" y1="264" x2="330" y2="318" stroke="#fda4af" stroke-width="2"/>' + _lines(300, 338, ["suture: bone", "fills behind"], 15, 19, "#fda4af"))
+    for i, (t, c, r) in enumerate((("GENETIC: Brodie 1941", "#a78bfa", ["Genes control all growth", "Against: similar karyotypes, different species"]), ("CARTILAGE: Scott 1953", "#38bdf8", ["Septum pushes the midface", "Against: condyle does not grow in culture"]), ("SUTURE: Sicher 1955", "#f43f5e", ["Sutural tissue pushes bones apart", "Against: transplant does not grow; cleft palate"]))):
+        p.append(_box(430, 58 + i * 120, 372, 106, c, [(t, c, True), (r[0], "#e2e8f0", False), (r[1], "#fde68a", False)], 16))
+    p.append(_lines(616, 428, ["Sutures are growth sites, not determinants."], 15.5, 18, "#6ee7b7", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch11_matrix_tree():
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="FUNCTIONAL CRANIAL COMPONENT, MOSS 1962 (TPD p106-107)")]
+    ln = lambda d: f'<path d="{d}" fill="none" stroke="#64748b" stroke-width="2.5"/>'
+    p.append(ln("M410 100 V122 M248 142 V122 H686 V142 M248 184 V206 M116 226 V206 H396 V226 M396 294 V316 M290 336 V316 H476 V336 M686 184 V206 M606 226 V206 H742 V226"))
+    p.append(_box(260, 54, 300, 46, "#fda4af", [("Functional cranial component", "#ffffff", True)], 17))
+    p.append(_box(128, 142, 240, 42, "#38bdf8", [("Functional matrix", "#7dd3fc", True)], 17) + _box(590, 142, 192, 42, "#fbbf24", [("Skeletal unit", "#fde68a", True)], 17))
+    p.append(_box(20, 226, 200, 104, "#34d399", [("Periosteal matrix", "#6ee7b7", True), ("direct, active", "#e2e8f0", False), ("TRANSFORMATION", "#ffffff", True)], 16))
+    p.append(_box(296, 226, 200, 68, "#38bdf8", [("Capsular matrix", "#7dd3fc", True), ("indirect, passive", "#e2e8f0", False)], 16))
+    p.append(_box(530, 226, 134, 78, "#fbbf24", [("Micro", "#fde68a", True), ("mandible", "#e2e8f0", False)], 16) + _box(674, 226, 134, 78, "#fbbf24", [("Macro", "#fde68a", True), ("maxilla", "#e2e8f0", False)], 16))
+    p.append(_box(200, 336, 178, 72, "#38bdf8", [("Neurocranial", "#7dd3fc", True), ("skin to dura mater", "#e2e8f0", False)], 15.5) + _box(388, 336, 178, 72, "#38bdf8", [("Orofacial", "#7dd3fc", True), ("oronasopharynx", "#e2e8f0", False)], 15.5))
+    p.append(_lines(584, 366, ["TRANSLATION: bone moves", "with the expanding capsule"], 15.5, 21, "#bae6fd"))
+    p.append(_lines(410, 438, ["Bone, cartilage and tendon respond; soft tissue and functioning spaces lead."], 15.5, 18, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch11_limborgh():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="VAN LIMBORGH'S FIVE FACTORS, 1970 (TPD p107)")]
+    p.append(_box(20, 128, 134, 60, "#a78bfa", [("GENOME", "#ddd6fe", True)], 17) + _box(20, 318, 134, 60, "#fb923c", [("ENVIRONMENT", "#fed7aa", True)], 16))
+    rows = (("Intrinsic genetic", "the bone's own genes", "#a78bfa"), ("Local epigenetic", "brain, eyes", "#a78bfa"), ("General epigenetic", "growth and sex hormones", "#a78bfa"), ("Local environmental", "habits, muscle forces", "#fb923c"), ("General environmental", "nutrition, oxygen", "#fb923c"))
+    for i, (a, b, c) in enumerate(rows):
+        y = 54 + i * 73
+        p.append(_box(228, y, 262, 60, c, [(a, "#ffffff", True), (b, "#e2e8f0", False)], 16))
+        p.append(_arrow(154, 158 if i < 3 else 348, 226, y + 30, c) + _arrow(490, y + 30, 566, 176 + i * 16, c))
+    p.append('<path d="M574 196 Q574 82 686 80 Q800 82 800 186 Q800 236 764 252 L758 280 L700 288 L686 262 L636 262 Q574 246 574 196 Z" fill="#e8dcc0" stroke="#a8936a" stroke-width="2.5" transform="translate(1374 0) scale(-1 1)"/>')
+    p.append('<circle cx="628" cy="222" r="19" fill="#0b1329" stroke="#a8936a" stroke-width="3"/><path d="M618 296 L690 292 L736 262 L750 282 L716 322 L628 336 L612 318 Z" fill="#e8dcc0" stroke="#a8936a" stroke-width="2.5"/>')
+    p.append(_lines(690, 150, ["growing", "skull"], 16, 20, "#4c0519", "middle") + _lines(686, 372, ["Cartilage: intrinsic genes", "Sutures, periosteum: environment"], 15, 21, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "growth_ch11_definitions_principles" in ch_id:
+        return _svg_ch11_enlow_v()
+    if "growth_ch11_genetic_scott_sicher" in ch_id:
+        return _svg_ch11_septum()
+    if "growth_ch11_functional_matrix" in ch_id:
+        return _svg_ch11_matrix_tree()
+    if "growth_ch11_limborgh_cybernetics" in ch_id:
+        return _svg_ch11_limborgh()
     if "growth_ch10_motor_milestones" in ch_id:
         return _svg_ch10_ladder()
     if "growth_ch10_language_social" in ch_id:
@@ -5962,6 +6036,22 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "growth_ch11_definitions_principles": {
+        "title": "A Bigger House or a Better One",
+        "analogy": "Growth adds floor space. Development adds wiring, plumbing and rooms with different jobs."
+    },
+    "growth_ch11_genetic_scott_sicher": {
+        "title": "Who Pushes the Car?",
+        "analogy": "The blueprint, the engine at the front, or the people at the doors: each theory names a different one."
+    },
+    "growth_ch11_functional_matrix": {
+        "title": "A Tent around a Growing Crowd",
+        "analogy": "The tent does not decide its size. The crowd inside grows and the cloth has to follow."
+    },
+    "growth_ch11_limborgh_cybernetics": {
+        "title": "A Room Thermostat",
+        "analogy": "Set a temperature, compare, correct, compare again. The lower jaw keeps correcting itself to match the upper."
+    },
     "growth_ch10_motor_milestones": {
         "title": "Lights Coming On Down a Street",
         "analogy": "The lights come on one by one from the top of the street to the bottom: head first, then the back, then the legs."
@@ -6929,6 +7019,26 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "growth_ch11_definitions_principles": [
+        {"q": "Todd: growth?", "a": "Increase in size (TPD p104)."},
+        {"q": "Todd: development?", "a": "Increase in complexity (TPD p104)."},
+        {"q": "Deposition in Enlow's V?", "a": "Inner side and wide ends (TPD p108)."}
+    ],
+    "growth_ch11_genetic_scott_sicher": [
+        {"q": "Nasal septum theory?", "a": "Scott, 1953 (TPD p105)."},
+        {"q": "Cartilage that fails in culture?", "a": "Condylar (TPD p105)."},
+        {"q": "Suture in an abdominal pouch?", "a": "Does not grow (TPD p106)."}
+    ],
+    "growth_ch11_functional_matrix": [
+        {"q": "Periosteal matrix gives?", "a": "Transformation (TPD p106)."},
+        {"q": "Capsular matrix gives?", "a": "Translation (TPD p106)."},
+        {"q": "Neurocranial capsule lies between?", "a": "Skin and dura mater (TPD p106)."}
+    ],
+    "growth_ch11_limborgh_cybernetics": [
+        {"q": "Hormones are which factor?", "a": "General epigenetic (TPD p107)."},
+        {"q": "Gain?", "a": "Output divided by input (TPD p108)."},
+        {"q": "Theory behind functional appliances?", "a": "Petrovic's cybernetics (TOP p78)."}
+    ],
     "growth_ch10_motor_milestones": [
         {"q": "Neck holding?", "a": "3 months (TPD p87)."},
         {"q": "Pincer grasp?", "a": "9 months (TPD p89)."},

@@ -8,243 +8,247 @@
 3. [Neonatal Reflexes and Developmental Red Flags](#growth_ch10_reflexes_red_flags) - *Growth and Development*
 4. [Age-wise Developmental Chart: Birth to 6 Years](#growth_ch10_age_chart) - *Growth and Development*
 5. [School Period, Puberty and Prediction of Adult Size](#growth_ch10_puberty_prediction) - *Growth and Development*
-6. [Evolution of Dentition and Development of Teeth](#dent_ch14_evolution_development) - *Developing Dentition*
-7. [Tooth Eruption: Definitions, Phases and Tissue Changes](#dent_ch14_eruption_phases) - *Developing Dentition*
-8. [Theories of Tooth Eruption and Eruption Rhythm](#dent_ch14_eruption_theories) - *Developing Dentition*
-9. [Shedding of Deciduous Teeth](#dent_ch14_shedding) - *Developing Dentition*
-10. [Chronology of the Human Dentition](#dent_ch14_chronology) - *Developing Dentition*
-11. [Dental Age and Factors Affecting Development of the Dentition](#dent_ch14_dental_age_factors) - *Developing Dentition*
-12. [Teething: History, Signs and Symptoms](#dent_ch15_teething_signs) - *Developing Dentition*
-13. [Management of Teething](#dent_ch15_teething_management) - *Developing Dentition*
-14. [Eruption Hematoma, Eruption Sequestrum and Other Teething Problems](#dent_ch15_eruption_problems) - *Developing Dentition*
-15. [Natal and Neonatal Teeth](#dent_ch15_natal_neonatal) - *Developing Dentition*
-16. [Predentate Period and Gum Pads](#dent_ch16_gum_pads) - *Developing Dentition*
-17. [Primary Dentition: Features, Spacing and Arch Dimensions](#dent_ch16_primary_dentition) - *Developing Dentition*
-18. [Terminal Planes and Establishment of the First Permanent Molar Relation](#dent_ch16_terminal_planes) - *Developing Dentition*
-19. [Mixed Dentition: Transitional Periods, Incisor Liability and Leeway Space](#dent_ch16_mixed_dentition) - *Developing Dentition*
-20. [Ugly Duckling Stage and Self-Correcting Anomalies](#dent_ch16_self_correcting) - *Developing Dentition*
-21. [Permanent Dentition and Andrews' Six Keys of Occlusion](#dent_ch16_permanent_andrews) - *Developing Dentition*
-22. [Morphology of Primary Incisors and Canines](#dent_ch17_anterior_morphology) - *Developing Dentition*
-23. [Morphology of Primary Molars](#dent_ch17_molar_morphology) - *Developing Dentition*
-24. [Developmental Disturbances: Number and Size of Teeth](#dent_ch17_number_size) - *Developing Dentition*
-25. [Developmental Disturbances: Shape of Teeth](#dent_ch17_shape) - *Developing Dentition*
-26. [Developmental Disturbances: Structure of Teeth](#dent_ch17_structure) - *Developing Dentition*
-27. [Child Psychology: Definitions, Aims, Classification of Theories and Approaches](#behav_ch18_definitions_theories) - *Behaviour Management*
-28. [Freud's Psychoanalytic (Psychosexual) Theory](#behav_ch18_freud) - *Behaviour Management*
-29. [Erikson's Psychosocial Theory (Theory of Developmental Tasks)](#behav_ch18_erikson) - *Behaviour Management*
-30. [Piaget's Theory of Cognitive Development](#behav_ch18_piaget) - *Behaviour Management*
-31. [Learning Theories: Classical Conditioning, Operant Conditioning and Social Learning](#behav_ch18_learning_theories) - *Behaviour Management*
-32. [Maslow's Hierarchy of Needs, Mahler's Theory and Comparison of Psychological Theories](#behav_ch18_maslow_mahler) - *Behaviour Management*
-33. [Emotional Development in Children: Emotions, Types of Cry and Anger](#behav_ch19_emotions) - *Behaviour Management*
-34. [Fear, Anxiety and Phobia: Definitions, Fear-related Patterns, Types and Development](#behav_ch19_fear_anxiety_phobia) - *Behaviour Management*
-35. [Dental Fear: Etiology, Determinants, Prevalence and Management](#behav_ch19_dental_fear) - *Behaviour Management*
-36. [Self-report Dental Anxiety Scales: DAS, MDAS, DFS, CFSS-DS, DAQ and STAI](#behav_ch20_self_report_scales) - *Behaviour Management*
-37. [Observational and Picture Scales: Venham, Facial Image Scale, Smiley Faces, Anxiety Thermometer and Dental Fear Picture Test](#behav_ch20_observational_picture_scales) - *Behaviour Management*
-38. [Behaviour Management: Definitions, Objectives and Word Pictures of the Preschool Child](#behav_ch21_definitions_word_pictures) - *Behaviour Management*
-39. [Factors Influencing Child Behaviour in the Dental Office and the Role of the Dentist](#behav_ch21_factors_dentist_role) - *Behaviour Management*
-40. [Maternal Influence, Parental Presence and Parent-Child Separation](#behav_ch21_maternal_influence) - *Behaviour Management*
-41. [Classification of Child Behaviour in the Dental Office: Frankl, Wright, Lampshire, Wilson and Pinkham](#behav_ch21_classification_behaviour) - *Behaviour Management*
-42. [Behaviour Management Techniques: Classification, Preappointment Modification, Communication and Tell-Show-Do](#behav_ch21_communication_tsd) - *Behaviour Management*
-43. [Behaviour Modification: Desensitization, Modeling, Behaviour Shaping, Contingency Management and Retraining](#behav_ch21_behaviour_modification) - *Behaviour Management*
-44. [Distraction, Coping, Audio Analgesia, Biofeedback, Humor and Hypnosis](#behav_ch21_distraction_coping_hypnosis) - *Behaviour Management*
-45. [Voice Control, Hand Over Mouth Exercise and Protective Stabilization](#behav_ch21_voice_control_home_restraint) - *Behaviour Management*
-46. [Conscious Sedation: Definitions, Objectives, Patient Selection and Clinical Guidelines](#behav_ch22_definitions_guidelines) - *Behaviour Management*
-47. [Routes of Conscious Sedation and Table of Oral, Intramuscular and Intravenous Agents](#behav_ch22_routes_sedation) - *Behaviour Management*
-48. [Nitrous Oxide-Oxygen Inhalation Sedation (Relative Analgesia)](#behav_ch22_nitrous_oxide) - *Behaviour Management*
-49. [Drugs Used for Conscious Sedation: Opioids, Benzodiazepines, Barbiturates, Chloral Hydrate, Propofol and Ketamine](#behav_ch22_sedative_drugs) - *Behaviour Management*
-50. [Reversal Agents and Complications of Moderate and Deep Sedation](#behav_ch22_reversal_complications) - *Behaviour Management*
-51. [General Anesthesia and Premedication for the Child Dental Patient](#behav_ch22_general_anesthesia) - *Behaviour Management*
-52. [The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations](#behav_ch23_dentally_handicapped_shcn) - *Behaviour Management*
-53. [Behavior Management of the Child with Mental Retardation and Cerebral Palsy](#behav_ch23_mental_retardation_cerebral_palsy) - *Behaviour Management*
-54. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
-55. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
-56. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
-57. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
-58. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
-59. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
-60. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
-61. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
-62. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
-63. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
-64. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
-65. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
-66. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
-67. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
-68. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
-69. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
-70. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
-71. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
-72. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
-73. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
-74. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
-75. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
-76. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
-77. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
-78. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
-79. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
-80. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
-81. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
-82. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
-83. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
-84. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
-85. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
-86. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
-87. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
-88. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
-89. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
-90. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
-91. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
-92. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
-93. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
-94. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
-95. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
-96. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
-97. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
-98. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
-99. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
-100. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
-101. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
-102. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
-103. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
-104. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
-105. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
-106. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
-107. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
-108. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
-109. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
-110. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
-111. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
-112. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
-113. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
-114. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
-115. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
-116. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
-117. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
-118. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
-119. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
-120. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
-121. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
-122. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
-123. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
-124. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
-125. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
-126. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
-127. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
-128. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
-129. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
-130. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
-131. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
-132. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
-133. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
-134. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
-135. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
-136. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
-137. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
-138. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
-139. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
-140. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
-141. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
-142. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
-143. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
-144. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
-145. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
-146. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
-147. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
-148. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
-149. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
-150. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
-151. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
-152. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
-153. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
-154. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
-155. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
-156. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
-157. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-158. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
-159. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
-160. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
-161. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
-162. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
-163. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
-164. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
-165. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
-166. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
-167. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
-168. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
-169. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
-170. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
-171. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
-172. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-173. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
-174. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
-175. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
-176. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
-177. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
-178. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
-179. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
-180. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
-181. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
-182. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
-183. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
-184. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
-185. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
-186. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
-187. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
-188. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
-189. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
-190. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
-191. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
-192. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
-193. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
-194. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
-195. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
-196. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
-197. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
-198. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
-199. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
-200. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
-201. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
-202. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
-203. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
-204. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
-205. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
-206. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
-207. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
-208. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
-209. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-210. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
-211. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
-212. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
-213. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
-214. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
-215. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
-216. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
-217. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-218. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-219. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-220. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-221. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-222. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-223. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-224. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-225. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-226. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-227. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-228. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-229. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-230. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-231. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-232. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-233. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-234. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-235. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-236. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-237. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-238. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-239. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-240. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-241. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-242. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+6. [Growth and Development: Definitions, Bone Growth and Enlow's Principles](#growth_ch11_definitions_principles) - *Growth and Development*
+7. [Genetic, Cartilaginous and Sutural Theories of Growth](#growth_ch11_genetic_scott_sicher) - *Growth and Development*
+8. [Functional Matrix Concept (Moss Hypothesis)](#growth_ch11_functional_matrix) - *Growth and Development*
+9. [Van Limborgh's Concept, Cybernetics and Neurotrophism](#growth_ch11_limborgh_cybernetics) - *Growth and Development*
+10. [Evolution of Dentition and Development of Teeth](#dent_ch14_evolution_development) - *Developing Dentition*
+11. [Tooth Eruption: Definitions, Phases and Tissue Changes](#dent_ch14_eruption_phases) - *Developing Dentition*
+12. [Theories of Tooth Eruption and Eruption Rhythm](#dent_ch14_eruption_theories) - *Developing Dentition*
+13. [Shedding of Deciduous Teeth](#dent_ch14_shedding) - *Developing Dentition*
+14. [Chronology of the Human Dentition](#dent_ch14_chronology) - *Developing Dentition*
+15. [Dental Age and Factors Affecting Development of the Dentition](#dent_ch14_dental_age_factors) - *Developing Dentition*
+16. [Teething: History, Signs and Symptoms](#dent_ch15_teething_signs) - *Developing Dentition*
+17. [Management of Teething](#dent_ch15_teething_management) - *Developing Dentition*
+18. [Eruption Hematoma, Eruption Sequestrum and Other Teething Problems](#dent_ch15_eruption_problems) - *Developing Dentition*
+19. [Natal and Neonatal Teeth](#dent_ch15_natal_neonatal) - *Developing Dentition*
+20. [Predentate Period and Gum Pads](#dent_ch16_gum_pads) - *Developing Dentition*
+21. [Primary Dentition: Features, Spacing and Arch Dimensions](#dent_ch16_primary_dentition) - *Developing Dentition*
+22. [Terminal Planes and Establishment of the First Permanent Molar Relation](#dent_ch16_terminal_planes) - *Developing Dentition*
+23. [Mixed Dentition: Transitional Periods, Incisor Liability and Leeway Space](#dent_ch16_mixed_dentition) - *Developing Dentition*
+24. [Ugly Duckling Stage and Self-Correcting Anomalies](#dent_ch16_self_correcting) - *Developing Dentition*
+25. [Permanent Dentition and Andrews' Six Keys of Occlusion](#dent_ch16_permanent_andrews) - *Developing Dentition*
+26. [Morphology of Primary Incisors and Canines](#dent_ch17_anterior_morphology) - *Developing Dentition*
+27. [Morphology of Primary Molars](#dent_ch17_molar_morphology) - *Developing Dentition*
+28. [Developmental Disturbances: Number and Size of Teeth](#dent_ch17_number_size) - *Developing Dentition*
+29. [Developmental Disturbances: Shape of Teeth](#dent_ch17_shape) - *Developing Dentition*
+30. [Developmental Disturbances: Structure of Teeth](#dent_ch17_structure) - *Developing Dentition*
+31. [Child Psychology: Definitions, Aims, Classification of Theories and Approaches](#behav_ch18_definitions_theories) - *Behaviour Management*
+32. [Freud's Psychoanalytic (Psychosexual) Theory](#behav_ch18_freud) - *Behaviour Management*
+33. [Erikson's Psychosocial Theory (Theory of Developmental Tasks)](#behav_ch18_erikson) - *Behaviour Management*
+34. [Piaget's Theory of Cognitive Development](#behav_ch18_piaget) - *Behaviour Management*
+35. [Learning Theories: Classical Conditioning, Operant Conditioning and Social Learning](#behav_ch18_learning_theories) - *Behaviour Management*
+36. [Maslow's Hierarchy of Needs, Mahler's Theory and Comparison of Psychological Theories](#behav_ch18_maslow_mahler) - *Behaviour Management*
+37. [Emotional Development in Children: Emotions, Types of Cry and Anger](#behav_ch19_emotions) - *Behaviour Management*
+38. [Fear, Anxiety and Phobia: Definitions, Fear-related Patterns, Types and Development](#behav_ch19_fear_anxiety_phobia) - *Behaviour Management*
+39. [Dental Fear: Etiology, Determinants, Prevalence and Management](#behav_ch19_dental_fear) - *Behaviour Management*
+40. [Self-report Dental Anxiety Scales: DAS, MDAS, DFS, CFSS-DS, DAQ and STAI](#behav_ch20_self_report_scales) - *Behaviour Management*
+41. [Observational and Picture Scales: Venham, Facial Image Scale, Smiley Faces, Anxiety Thermometer and Dental Fear Picture Test](#behav_ch20_observational_picture_scales) - *Behaviour Management*
+42. [Behaviour Management: Definitions, Objectives and Word Pictures of the Preschool Child](#behav_ch21_definitions_word_pictures) - *Behaviour Management*
+43. [Factors Influencing Child Behaviour in the Dental Office and the Role of the Dentist](#behav_ch21_factors_dentist_role) - *Behaviour Management*
+44. [Maternal Influence, Parental Presence and Parent-Child Separation](#behav_ch21_maternal_influence) - *Behaviour Management*
+45. [Classification of Child Behaviour in the Dental Office: Frankl, Wright, Lampshire, Wilson and Pinkham](#behav_ch21_classification_behaviour) - *Behaviour Management*
+46. [Behaviour Management Techniques: Classification, Preappointment Modification, Communication and Tell-Show-Do](#behav_ch21_communication_tsd) - *Behaviour Management*
+47. [Behaviour Modification: Desensitization, Modeling, Behaviour Shaping, Contingency Management and Retraining](#behav_ch21_behaviour_modification) - *Behaviour Management*
+48. [Distraction, Coping, Audio Analgesia, Biofeedback, Humor and Hypnosis](#behav_ch21_distraction_coping_hypnosis) - *Behaviour Management*
+49. [Voice Control, Hand Over Mouth Exercise and Protective Stabilization](#behav_ch21_voice_control_home_restraint) - *Behaviour Management*
+50. [Conscious Sedation: Definitions, Objectives, Patient Selection and Clinical Guidelines](#behav_ch22_definitions_guidelines) - *Behaviour Management*
+51. [Routes of Conscious Sedation and Table of Oral, Intramuscular and Intravenous Agents](#behav_ch22_routes_sedation) - *Behaviour Management*
+52. [Nitrous Oxide-Oxygen Inhalation Sedation (Relative Analgesia)](#behav_ch22_nitrous_oxide) - *Behaviour Management*
+53. [Drugs Used for Conscious Sedation: Opioids, Benzodiazepines, Barbiturates, Chloral Hydrate, Propofol and Ketamine](#behav_ch22_sedative_drugs) - *Behaviour Management*
+54. [Reversal Agents and Complications of Moderate and Deep Sedation](#behav_ch22_reversal_complications) - *Behaviour Management*
+55. [General Anesthesia and Premedication for the Child Dental Patient](#behav_ch22_general_anesthesia) - *Behaviour Management*
+56. [The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations](#behav_ch23_dentally_handicapped_shcn) - *Behaviour Management*
+57. [Behavior Management of the Child with Mental Retardation and Cerebral Palsy](#behav_ch23_mental_retardation_cerebral_palsy) - *Behaviour Management*
+58. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
+59. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
+60. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
+61. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
+62. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
+63. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
+64. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
+65. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
+66. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
+67. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
+68. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
+69. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
+70. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
+71. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
+72. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
+73. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
+74. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
+75. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
+76. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
+77. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
+78. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
+79. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
+80. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
+81. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
+82. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
+83. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
+84. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
+85. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
+86. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
+87. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
+88. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
+89. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
+90. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
+91. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
+92. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
+93. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
+94. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
+95. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
+96. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
+97. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
+98. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
+99. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
+100. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
+101. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
+102. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
+103. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
+104. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
+105. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
+106. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
+107. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
+108. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
+109. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
+110. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
+111. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
+112. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
+113. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
+114. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
+115. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
+116. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
+117. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
+118. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
+119. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
+120. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
+121. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
+122. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
+123. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
+124. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
+125. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
+126. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
+127. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
+128. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
+129. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
+130. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
+131. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
+132. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
+133. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
+134. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
+135. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
+136. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
+137. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
+138. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
+139. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
+140. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
+141. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
+142. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
+143. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
+144. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
+145. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
+146. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
+147. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
+148. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
+149. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
+150. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
+151. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
+152. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
+153. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
+154. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
+155. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
+156. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
+157. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
+158. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
+159. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
+160. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
+161. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
+162. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+163. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+164. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+165. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+166. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+167. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+168. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
+169. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
+170. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
+171. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
+172. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
+173. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
+174. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
+175. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
+176. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
+177. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+178. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+179. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
+180. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
+181. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
+182. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
+183. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
+184. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
+185. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
+186. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
+187. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
+188. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
+189. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
+190. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
+191. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
+192. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
+193. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
+194. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
+195. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
+196. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
+197. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
+198. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
+199. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
+200. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
+201. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
+202. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
+203. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
+204. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
+205. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
+206. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
+207. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
+208. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
+209. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
+210. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
+211. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
+212. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
+213. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
+214. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+215. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+216. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+217. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+218. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
+219. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
+220. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
+221. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
+222. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+223. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+224. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+225. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+226. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+227. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+228. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+229. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+230. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+231. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+232. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+233. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+234. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+235. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+236. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+237. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+238. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+239. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+240. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+241. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+242. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+243. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+244. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+245. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+246. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -1179,6 +1183,657 @@ Draw a velocity curve with age on the base line: the girls' peak at 10 to 12 yea
 - When is birth weight doubled? (Answer: 4 months [TOP p73].)
 - What is the weight at 5 years? (Answer: 5 x birth weight [TOP p73].)
 - What is the best index of nutrition and growth? (Answer: Body weight [TOP p73].)
+
+
+---
+
+<a id='growth_ch11_definitions_principles'></a>
+## Growth and Development: Definitions, Bone Growth and Enlow's Principles
+**Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Growth is an increase in size; development is an increase in complexity (Todd 1931, TPD Reference, p104).
+- Moyers (1988): development is naturally occurring unidirectional change from a single cell to death (TPD p104).
+- Bone grows only by apposition at its surfaces; cartilage can grow interstitially (TOP Reference, p75).
+- Drift is migration by remodelling; displacement (translation) is movement of the whole bone (TOP p75).
+- Enlow's V: deposition on the inner side and wide ends, resorption on the outer side (TPD p108).
+- Counterpart principle: each facial part relates to a structural and geometric counterpart (TPD p108).
+
+> [!TIP]
+> **Clinical Pearl:** An orthopedic force may stop growth by displacement while drift continues or even increases to compensate (TOP p75), so appliance effects can be partly masked by remodelling.
+
+> [!NOTE]
+> **Layman's Intuition — A Bigger House or a Better One:**
+> Growth adds floor space. Development adds wiring, plumbing and rooms with different jobs.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define growth and development. Describe the principles of bone growth and Enlow's principles.
+* **Short Notes (5 Marks each):** (a) Enlow's V principle; (b) Counterpart principle; (c) Drift and displacement.
+* **Brief Answers (2 Marks each):** (1) Growth, Moss; (2) Development, Enlow; (3) Theory versus hypothesis; (4) Interstitial growth.
+
+*The chapter's own questionnaire (TPD Reference, p109) asks: define growth and development; the cartilaginous theory with experiments; the functional matrix concept; cybernetics; the growth principle of the mandible.*
+
+
+#### 2. Definitions of Growth
+
+> **Growth:** "It is a dynamic process with stable pattern of changes resulting in the increase in physical change of mass during the course of development." *(TPD Reference, p104)*
+
+| Author | Definition, word for word (TPD p104) |
+| :--- | :--- |
+| **Stewart (1982)** | "Defined as developmental increase in mass" |
+| **Proffit (1986)** | "Growth refers to increase in size or number" |
+| **Moyers (1988)** (printed "Moyer") | "Changes in amount of living substance" |
+| **Moss** | "Change in any morphological parameter which is measurable" |
+| **Todd (1931)** | "Growth refers to increase in size" |
+| **JS Huxley** | "Self multiplication of living substance." |
+
+**TOP Reference wording** *(TOP p43)*
+
+| Author | Definition, word for word |
+| :--- | :--- |
+| **Stewart (1982)** | "Growth may be defined as a developmental increase in mass, in other words it is a process that leads to an increase in the physical size of cells, tissues, organs or organisms as a whole" |
+| **Proffit (1986)** | "Growth refers to an increase in size or number" |
+| **Moyers (1988)** | "Growth may be defined as the normal changes in the amount of a living substance" |
+| **Stedman (1990)** | "Growth is an increase in the size of a living being or any of its parts, occurring in the process of development" |
+| **Pinkham (1994)** | "Growth signifies an increase, expansion or extension of any given tissue" |
+
+Growth is **not a random process**; it is dynamic, has a stable pattern and can be predicted with reasonable certainty *(TOP p43)*.
+
+**Three aspects** *(TOP p43)*
+
+1. **We grow:** increase in size, through the first two decades of life.
+2. **We grow up:** changes in proportion; different areas grow at different rates at different times.
+3. **We grow older:** maturation.
+
+
+#### 3. Definitions of Development
+
+| Author | Definition, word for word (TPD Reference, p104) |
+| :--- | :--- |
+| **Todd (1931)** | "Increase in complexity." |
+| **Moyers (1988)** | "Naturally occurring unidirectional changes in the life of an individual from its existence as a single cell to its elaboration as a multifunctional unit terminating in death." |
+| **Pinkham (1994)** | "Development addressess the progressive development of a tissue." *(spelling as printed)* |
+| **Enlow** | "A maturational process involving progressive differentiation at the cellular and tissue levels." |
+
+**TOP Reference wording** *(TOP p43-44)*
+
+| Author | Definition, word for word |
+| :--- | :--- |
+| **Todd (1931)** | "Development is an increase in complexity" |
+| **Lowrey (1951)** | "Development is used to indicate an increase in the skill and complexity of functions" |
+| **Proffit (1986)** | "Development is in complexity" *(as printed)* |
+| **Vaughan (1987)** (printed "Vaugham") | "Development embraces other aspects of differentiation of form, but principally involves changes of function, including those largely shaped by interaction with the structural, emotional or social environment" |
+| **Moyers (1988)** | "Development refers to all the naturally occurring unidirectional changes in the life of an individual from its existence as a single cell to its elaboration as a multifunctional unit terminating in death" |
+| **Stedman (1990)** | "The act or process of natural progression from a previous, lower or embryonic stage to a later, more-complex, or adult stage" |
+| **Pinkham (1994)** | "Development addresses the progressive evolution of a tissue" |
+
+> **Summary definition:** "Therefore, development comprises all the normal sequential series of events which result in the increased complexity or maturity in the course of natural progression from a single cell to the multi-functional organism ending at death." *(TOP p44)*
+
+**Pinkham differs between the books:** "progressive development of a tissue" in TPD, "progressive **evolution** of a tissue" in TOP.
+
+**Facial growth and development** is a morphogenic process working towards a composite state of aggregate structural and functional balance among the regional growth centers and the changing hard and soft tissue parts. The same process continues through adulthood to keep equilibrium as internal and external conditions change. From fertilization to maturation and then **senescence**, many functions are orchestrated together to give the harmonious pattern of normal development *(TPD p104)*.
+
+
+#### 4. Theory, Concept, Hypothesis, Principle
+
+| Term | Meaning, word for word | Source |
+| :--- | :--- | :--- |
+| **Theory** | "A set of ideas formulated to explain something; an opinion; a supposition." | TPD Reference, p104 |
+| **Concept** | "An idea; a general notion." | TPD p105 |
+| **Hypothesis** | "A supposition put forward as a basis for reasoning or investigation." | TPD p105 |
+| **Principle** | "General truth used as a basis of action." | TPD p105 |
+
+
+#### 5. Principles of Bone Growth
+
+*(TOP Reference, p75)*
+
+1. Any dimensional change in **bone** is restricted to **appositional growth** on the external surface (periosteum) and internal surface (endosteal).
+2. **Cartilage** has the capacity for **interstitial growth**.
+3. Continuous **remodelling**, that is deposition on one surface and selective resorption on the other, maintains the shape and proportion of bone.
+4. Remodelling leads to **migration, known as drift**, and **movement, known as translation or displacement**.
+
+| Feature | Drift | Displacement (translation) |
+| :--- | :--- | :--- |
+| **What happens** | The bone surface migrates by deposition on one side and resorption on the other | The whole bone moves |
+| **Example in TOP** | Palate: resorption on the nasal side, deposition on the oral side (Fig. 2.16a, Enlow 1966) | A man going down a moving staircase: his steps are drift, the staircase is displacement (Fig. 2.16b) |
+
+**Clinical meaning:** an orthopedic force may prevent growth through displacement, but need not prevent drift, which may continue or even increase to compensate.
+
+
+#### 6. Enlow's Expanding V Principle
+
+This is "the most basic and useful concept of growth" *(TPD Reference, p108)*.
+
+* Many facial and cranial bones have a **V-shaped pattern** of growth.
+* **Deposition** occurs along the **inner side and wide ends** of the V, **resorption** on the **outer** aspect *(TPD p108; TOP Reference, p75-76)*.
+* The bone enlarges and moves **toward the wide end** of the V, yet keeps its characteristic shape *(TOP p75-76: deposition on the internal surface "in the direction of growth")*.
+* **Examples:** ends of long bones, base of mandible, mandibular body and palate *(TPD p108)*; the head of the mandible *(TOP p76)*.
+
+
+#### 7. Enlow's Counterpart Principle
+
+> "This principle states that growth of any facial or cranial part relates specifically to other structural and geometric counterparts in face and cranium." *(TPD Reference, p108)*
+
+| Part | Geometric counterpart (TPD p108) |
+| :--- | :--- |
+| **Nasomaxillary complex** | Anterior cranial fossa |
+| **Maxillary arch** | Mandibular arch |
+| **Bony maxilla** | Corpus of mandible |
+| **Maxillary tuberosity** | Lingual tuberosity |
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** can bone grow interstitially? **No.** Only cartilage (and soft tissue) can; bone grows by apposition *(TOP p75)*.
+* **Catch question:** in the V principle, which side is deposition on? The **inner** side *(TPD p108)*.
+* **Catch question:** which definition ends in death? **Moyers'** definition of development *(TPD p104)*.
+* **Catch question:** growth without numbers? **Moss**: any *measurable* morphological change *(TPD p104)*.
+
+
+#### 9. Must-Draw Diagram: Enlow's V Principle
+
+Draw two Vs, one inside and above the other, with plus signs on the inner surface, minus signs on the outer surface and an arrow toward the wide end. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Growth versus Development (TPD p104)
+
+| Feature | Growth | Development |
+| --- | --- | --- |
+| Todd (1931) | Increase in size | Increase in complexity |
+| Moyers (1988) | Changes in amount of living substance | Unidirectional changes from a single cell to death |
+| Nature | Quantitative: mass, size, number | Qualitative: progressive differentiation |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Enlow's V: deposition on the inner side and wide ends, resorption on the outer side, movement toward the wide end.
+
+
+### High-Yield Viva Voce Pearls
+- Define growth after Todd. (Answer: Growth refers to increase in size [TPD p104].)
+- Define development after Todd. (Answer: Increase in complexity [TPD p104].)
+- Define growth after Moss. (Answer: Change in any morphological parameter which is measurable [TPD p104].)
+- Who defined growth as self multiplication of living substance? (Answer: JS Huxley [TPD p104].)
+- What is Enlow's definition of development? (Answer: A maturational process involving progressive differentiation at the cellular and tissue levels [TPD p104].)
+- What is a hypothesis? (Answer: A supposition put forward as a basis for reasoning or investigation [TPD p105].)
+- How does bone grow? (Answer: By apposition on periosteal and endosteal surfaces [TOP p75].)
+- Which tissue can grow interstitially? (Answer: Cartilage [TOP p75].)
+- What is drift? (Answer: Migration of bone produced by remodelling [TOP p75].)
+- What is displacement? (Answer: Movement of the bone, also called translation [TOP p75].)
+- Where is bone deposited in Enlow's V? (Answer: Inner side and wide ends [TPD p108].)
+- Name bones that follow the V principle. (Answer: Ends of long bones, base and body of mandible, palate [TPD p108].)
+- What is the counterpart of the maxillary tuberosity? (Answer: Lingual tuberosity [TPD p108].)
+
+
+---
+
+<a id='growth_ch11_genetic_scott_sicher'></a>
+## Genetic, Cartilaginous and Sutural Theories of Growth
+**Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Genetic theory: Brodie 1941, genes control all growth (TPD Reference, p105).
+- Cartilaginous or nasal septum theory: Scott 1953 (TPD p105).
+- Sutural dominance theory: Sicher 1955 (TPD p106).
+- Septal and epiphyseal cartilage grow in culture; condylar cartilage does not (TPD p105).
+- Sutures transplanted to an abdominal pouch do not grow (TPD p106).
+- Conclusion: sutures are growth sites, not primary determinants (TPD p106).
+
+> [!TIP]
+> **Clinical Pearl:** The untreated cleft palate patient still shows midfacial growth without the suture (TPD p106): the best clinical argument against the sutural theory.
+
+> [!NOTE]
+> **Layman's Intuition — Who Pushes the Car?:**
+> The blueprint, the engine at the front, or the people at the doors: each theory names a different one.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Enumerate the theories of growth. Explain the cartilaginous theory with experiments.
+* **Short Notes (5 Marks each):** (a) Genetic theory; (b) Nasal septum theory; (c) Sutural dominance theory.
+* **Brief Answers (2 Marks each):** (1) Growth center versus growth site; (2) Evidence against sutural theory; (3) Author and year of each theory.
+
+
+#### 2. List of Theories with Authors and Years
+
+Explanations were first at a simple genetic level; the role of environment must not be forgotten. The theories help in understanding the cause of **malocclusion and dentofacial deformities** *(TPD Reference, p105)*.
+
+| Theory | Author, year | Controlling factor |
+| :--- | :--- | :--- |
+| **Genetic theory (blue print)** | Brodie, 1941 | Genes |
+| **Cartilaginous (nasal septum) theory** | Scott, 1953 | Cartilage |
+| **Sutural dominance theory** | Sicher, 1955 | Sutural connective tissue |
+| **Functional matrix concept** | Moss, 1962 | Soft tissues and functioning spaces |
+| **Multifactorial concept** | Van Limborgh, 1970 (printed "Limborg" in TPD) | Five genetic and environmental factors |
+| **Cybernetics (servo-system)** | Petrovic, Stutzman, 1974 | Feedback signals |
+
+**Other theories** *(TPD p105)*: Enlow's expanding V principle; Enlow's counterpart principle; neurotrophic process in orofacial growth (Behrents, Moss, 1976).
+
+
+#### 3. Genetic Theory / Genetic Blue Print (Brodie, 1941)
+
+* Genes control **all** the functions of growth and development.
+* Genetic programming was long presumed to have a fundamental and perhaps overriding influence on the basic facial pattern.
+* **Epigenetic regulation** can determine the behavioral growth activities of certain tissues *(TPD Reference, p105)*.
+
+| For | Against |
+| :--- | :--- |
+| Some tissues do not entirely govern their own differentiation; their growth is controlled by genetic influence | Relationship between genotype and phenotype of man and apes |
+| Inheritance is **polygenic**, as in predisposition to **class III malocclusion** | Large biological differences between 2 species with similar karyotypes |
+
+**TOP adds:** external factors have a significant modifying effect, reducing the genetic effect vastly *(TOP Reference, p77)*.
+
+
+#### 4. Cartilaginous / Nasal Septum Theory (Scott, 1953)
+
+* James Scott, an Irish anatomist, proposed that the **cartilaginous nasal septum**, not the sutures, displaces the midface *(TPD Reference, p105)*.
+* Cartilage is more **pressure tolerant**, so it can push the nasomaxillary complex **downward and forward**.
+* The determinant of craniofacial growth is the growth of cartilages.
+* Cartilage grows actively and bone later replaces it, so cartilage has innate growth potential *(TOP Reference, p77)*.
+
+**Probable misprint in TPD:** "cartilage does not grow while bone merely replaces it" *(p105)*. The theory, and TOP, say cartilage **does** grow.
+
+| For (TPD p105) | Against (TPD p105) |
+| :--- | :--- |
+| The maxilla has no cartilage, but the nasal septum has, and the nasomaxillary complex grows as a unit | **Mandibular condylar cartilage does not grow in culture**: some cartilages are only growth **sites**, not centers |
+| Nasal septum and epiphyseal cartilages continue to grow **in culture**: innate potential | After injury the condyle resorbs; a true growth stimulator should grow back |
+| **Removal of the nasal septum** leads to midfacial deformities | |
+
+**Applications in TOP** *(p77)*: transplantation and extirpation experiments show some innate potential, though results are **equivocal**. The mandible was explained as a long bone with a condyle at each end (TOP prints "diaphysis"; growth at the ends of a long bone is epiphyseal), but condylar growth is now shown to be **mostly reactive, not primary**. Maxillary growth is explained by translation of the nasomaxillary complex as a unit.
+
+
+#### 5. Sutural Dominance Theory (Sicher, 1955)
+
+* Sutures cause **most** of craniofacial growth; Sicher supported this with **vital dye** experiments *(TPD Reference, p106)*.
+* The primary event is **proliferation of connective tissue** between two bones, leading to appositional growth.
+* Connective tissue in the sutures of the vault and nasomaxillary complex produces **forces that separate the bones** and cause expansion.
+* TOP: genetic factor was accepted; membranous bones were considered growth centers; maxillary growth is the result of pressure created at the sutures *(TOP Reference, p77)*.
+
+| For | Against |
+| :--- | :--- |
+| If sutures are pulled apart, bone fills in; if compressed, growth is impeded *(TPD p106)* | Sutures **transplanted to an abdominal pouch** do not grow *(TPD p106; TOP p77)* |
+| | Forces trigger bone **resorption**, not deposition *(TPD p106)* |
+| | Growth is seen in **untreated cleft palate** even without sutures *(TPD p106; TOP p77)* |
+| | Sutures respond to external influences *(TOP p77)* |
+
+**Conclusion:** "sutures are not primary determinants of growth and are just the growth sites" *(TPD p106)*.
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Order by year:** Brodie 41, Scott 53, Sicher 55, Moss 62, Van Limborgh 70, Petrovic 74, Behrents 76 *(TPD p105, p108)*.
+* **Catch question:** is the condyle a growth center? **No**, its cartilage does not grow in culture; it is a growth site *(TPD p105; TOP p77)*.
+* **Catch question:** which two experiments support Scott? **Culture** of septal cartilage and **removal** of the septum *(TPD p105)*.
+* **Catch question:** which malocclusion shows polygenic inheritance? **Class III** *(TPD p105)*.
+
+
+#### 7. Must-Draw Diagram: Nasal Septum Thrust
+
+Draw a midface in side view with the nasal septum cartilage shaded, an arrow pushing the maxilla downward and forward, and the opened suture behind with new bone. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Genetic, Cartilaginous and Sutural Theories (TPD p105-106)
+
+| Feature | Genetic | Cartilaginous | Sutural |
+| --- | --- | --- | --- |
+| Author, year | Brodie, 1941 | Scott, 1953 | Sicher, 1955 |
+| Primary determinant | Genes | Cartilage, mainly nasal septum | Sutural connective tissue |
+| Best support | Class III runs polygenically | Septum grows in culture | Bone fills a suture pulled apart |
+| Best objection | Similar karyotypes, different species | Condylar cartilage does not grow in culture | Transplanted suture does not grow |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Midface with the nasal septum pushing the maxilla downward and forward and bone filling the opened suture.
+
+
+### High-Yield Viva Voce Pearls
+- Who gave the genetic theory and when? (Answer: Brodie, 1941 [TPD p105].)
+- Who gave the nasal septum theory? (Answer: James Scott, 1953 [TPD p105].)
+- Who gave the sutural dominance theory? (Answer: Sicher, 1955 [TPD p106].)
+- Why can cartilage push the midface? (Answer: It is more pressure tolerant [TPD p105].)
+- In which direction does the septum push the nasomaxillary complex? (Answer: Downward and forward [TPD p105].)
+- Which cartilages grow in culture? (Answer: Nasal septum and epiphyseal cartilages [TPD p105].)
+- Which cartilage does not grow in culture? (Answer: Mandibular condylar cartilage [TPD p105].)
+- What does removal of the nasal septum cause? (Answer: Midfacial deformity [TPD p105].)
+- What did Sicher use in his experiments? (Answer: Vital dyes [TPD p106].)
+- What happens to a suture in an abdominal pouch? (Answer: It does not grow [TPD p106].)
+- What does cleft palate prove about sutures? (Answer: Growth occurs even without them [TPD p106].)
+- Are sutures growth centers or sites? (Answer: Sites [TPD p106].)
+- What does TOP say of condylar growth? (Answer: Mostly reactive and not of primary nature [TOP p77].)
+
+
+---
+
+<a id='growth_ch11_functional_matrix'></a>
+## Functional Matrix Concept (Moss Hypothesis)
+**Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Introduced by Melvin Moss, 1962, from the functional cranial component of Van der Klaauw (printed Van Der Klaaus) (TPD Reference, p106).
+- Control of growth lies in adjacent soft tissues, not in cartilage or bone (TPD p106).
+- Functional cranial component = functional matrix + skeletal unit (TPD p106).
+- Periosteal matrix acts directly and actively: transformation (TPD p106).
+- Capsular matrix acts indirectly and passively: translation (TPD p106).
+- Orofacial capsule: volumetric growth of the oronasopharyngeal space is the primary morphogenic event (TPD p106).
+
+> [!TIP]
+> **Clinical Pearl:** The orbit follows the eye: an enlarged or small eye changes the size of the orbit (TPD p107). Extra, not in the source: this is why a growing child who loses an eye needs a prosthesis enlarged in steps.
+
+> [!NOTE]
+> **Layman's Intuition — A Tent around a Growing Crowd:**
+> The tent does not decide its size. The crowd inside grows and the cloth has to follow.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the functional matrix concept of growth.
+* **Short Notes (5 Marks each):** (a) Capsular matrix; (b) Periosteal matrix; (c) Functional cranial component; (d) Skeletal unit.
+* **Brief Answers (2 Marks each):** (1) Transformation versus translation; (2) Neurocranial capsule; (3) Microskeletal unit; (4) Evidence for Moss's theory.
+
+
+#### 2. Statement of the Hypothesis
+
+> "The functional matrix hypothesis claims that the origin, form, position, growth and maintenance of all skeletal tissues and organs are always secondary, compensatory and necessary response to chronologically and morphologically prior events or processes that occur in specifically related non-skeletal tissues, organs or functioning spaces." *(TPD Reference, p106)*
+
+* **Melvin Moss, 1962**, built it on the **functional cranial component** of Van der Klaauw (printed "Van Der Klaaus").
+* Control for growth is **not in cartilage or bone** but in adjacent **soft tissues**: neither the nasal septum nor the mandibular condyle is a determinant of growth.
+* The face grows as a response to **functional needs**, mediated by the soft tissues in which the jaws are embedded.
+* TOP: bone responds **passively** and has no primary growth potential *(TOP Reference, p77)*.
+
+
+#### 3. Functional Cranial Component
+
+Functions such as **respiration, olfaction, hearing and chewing** are carried out independently, each by a functional cranial component *(TPD Reference, p106; Flow chart 11.1, p107)*.
+
+```
+FUNCTIONAL CRANIAL COMPONENT
+ |-- FUNCTIONAL MATRIX
+ | |-- Periosteal matrix: all nonskeletal units adjacent to the skeletal unit
+ | |-- Capsular matrix
+ | |-- Neurocranial capsule
+ | |-- Orofacial capsule
+ |-- SKELETAL UNIT
+ |-- Microskeletal unit: mandible
+ |-- Macroskeletal unit: maxilla
+```
+
+**Functional matrix:** teeth, organs, glands, muscles, nerves and vessels as well as **nonskeletal cartilages**.
+
+
+#### 4. Periosteal and Capsular Matrices
+
+| Feature | Periosteal matrix | Capsular matrix |
+| :--- | :--- | :--- |
+| **What it is** | All nonskeletal units adjacent to skeletal units | Neurocranial and orofacial capsules |
+| **Action** | **Directly and actively** | **Indirectly and passively** |
+| **Result** | Secondary compensatory **transformation** | Secondary compensatory **translation** |
+| **Bone change** | *Extra, not in the source: size and shape change by deposition and resorption* | Moves in the expanded capsule **without deposition and resorption** |
+
+*(TPD Reference, p106)*
+
+* **Neurocranial capsule:** sandwiched between **skin and dura mater**. As it expands, the skeletal units move within it (translative growth).
+* **Orofacial capsule:** surrounds and protects the **oronasopharyngeal space**. Volumetric growth of these spaces is the **primary morphogenic event** in facial growth.
+
+
+#### 5. Skeletal Unit
+
+May be **bone, cartilage or tendon**. Every skeletal tissue is related to a specific functional matrix, that is, to a single function *(TPD Reference, p106)*.
+
+| Unit | TPD wording | Example |
+| :--- | :--- | :--- |
+| **Microskeletal** | Bones consisting of a number of small skeletal units | Mandible |
+| **Macroskeletal** | Contribution of parts of many adjacent bones | Maxilla |
+
+**Extra, not in the source:** in the mandible the usual microskeletal units are the coronoid process (temporalis), the angle (masseter and medial pterygoid) and the alveolar part (teeth).
+
+
+#### 6. Evidence For and Against
+
+| For | Against |
+| :--- | :--- |
+| Growth of the cranial vault is directly a response to growth of the **brain** *(TPD Reference, p107)* | In hydrocephalus "the size of brain is small but the cranial vault is bigger" *(TPD p107)* |
+| Enlarged or small **eye** changes the size of the **orbit** *(TPD p107)* | |
+| **Hydrocephalus**: excessive growth of the cranial vault *(TOP Reference, p77)* | |
+
+**Conflict between the books:** hydrocephalus is **against** the theory in TPD (small brain, big vault) and **for** it in TOP (vault responds to the raised volume within the capsule). Give both.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Memory line:** Periosteal is **direct, active, transformation**; capsular is **indirect, passive, translation** *(TPD p106)*.
+* **Catch question:** where does the neurocranial capsule lie? Between **skin and dura mater** *(TPD p106)*.
+* **Catch question:** is the condyle a growth determinant for Moss? **No** *(TPD p106)*.
+* **Catch question:** is any cartilage part of the functional matrix? Yes, **nonskeletal cartilages** *(TPD p106)*.
+
+
+#### 8. Must-Draw Diagram: Functional Cranial Component
+
+Draw the tree: functional cranial component, functional matrix (periosteal, capsular with neurocranial and orofacial capsules), skeletal unit (micro, macro). View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Periosteal versus Capsular Matrix (TPD p106)
+
+| Feature | Periosteal | Capsular |
+| --- | --- | --- |
+| Mode | Direct and active | Indirect and passive |
+| Effect | Transformation | Translation |
+| Subtypes | None | Neurocranial, orofacial |
+
+
+##### Scott versus Moss (TPD p105-106)
+
+| Feature | Scott | Moss |
+| --- | --- | --- |
+| Primary tissue | Cartilage | Soft tissue and functioning spaces |
+| Role of the nasal septum | Pushes the midface | Not a determinant |
+| Bone | Replaces cartilage | Responds secondarily |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Tree of the functional cranial component: functional matrix (periosteal, capsular) and skeletal unit (micro, macro).
+
+
+### High-Yield Viva Voce Pearls
+- Who introduced the functional matrix concept? (Answer: Melvin Moss, 1962 [TPD p106].)
+- On whose idea was it based? (Answer: Van der Klaauw's functional cranial component [TPD p106].)
+- Where does control of growth lie for Moss? (Answer: Adjacent soft tissues [TPD p106].)
+- What are the two parts of a functional cranial component? (Answer: Functional matrix and skeletal unit [TPD p106].)
+- What does the functional matrix consist of? (Answer: Teeth, organs, glands, muscles, nerves, vessels and nonskeletal cartilages [TPD p106].)
+- How does the periosteal matrix act? (Answer: Directly and actively, producing transformation [TPD p106].)
+- How does the capsular matrix act? (Answer: Indirectly and passively, producing translation [TPD p106].)
+- What lies in the neurocranial capsule's walls? (Answer: It is between skin and dura mater [TPD p106].)
+- What does the orofacial capsule surround? (Answer: The oronasopharyngeal space [TPD p106].)
+- What is the primary morphogenic event in facial growth? (Answer: Volumetric growth of the oronasopharyngeal spaces [TPD p106].)
+- Give an example of a macroskeletal unit. (Answer: Maxilla [TPD p106].)
+- What may a skeletal unit be made of? (Answer: Bone, cartilage or tendon [TPD p106].)
+- Give an example supporting Moss. (Answer: The cranial vault follows the brain; the orbit follows the eye [TPD p107].)
+
+
+---
+
+<a id='growth_ch11_limborgh_cybernetics'></a>
+## Van Limborgh's Concept, Cybernetics and Neurotrophism
+**Category:** Growth and Development | **Standard:** Short Notes Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Van Limborgh (1970) proposed a multifactorial theory with five controlling factors (TPD Reference, p107).
+- Intrinsic genetic, local and general epigenetic, local and general environmental factors (TPD p107; TOP Reference, p77).
+- Petrovic and Stutzman (1974): growth is decided by feedback (servo-system) (TPD p108).
+- Primary cartilage takes a command; secondary cartilage responds by direct and indirect effects (TPD p108).
+- Gain = output divided by input (TPD p108).
+- Neurotrophism (1976): nerve control of skeletal growth by a substance carried through axons (TPD p108).
+
+> [!TIP]
+> **Clinical Pearl:** Cybernetics explains the mode of action of functional appliances directed at the condyle: the upper arch acts as a mould into which the lower arch adjusts itself (TOP p78).
+
+> [!NOTE]
+> **Layman's Intuition — A Room Thermostat:**
+> Set a temperature, compare, correct, compare again. The lower jaw keeps correcting itself to match the upper.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe Van Limborgh's multifactorial concept and the servo-system theory of growth.
+* **Short Notes (5 Marks each):** (a) Van Limborgh's concept; (b) Cybernetics; (c) Neurotrophism.
+* **Brief Answers (2 Marks each):** (1) Epigenetic factor; (2) Command; (3) Gain; (4) Peripheral comparator; (5) Types of neurotrophism.
+
+
+#### 2. Van Limborgh's Concept (1970)
+
+All previous theories were incomplete, but each had elements that cannot be denied, so he postulated the **multifactorial theory** *(TPD Reference, p107)*.
+
+| Factor | Meaning | Example |
+| :--- | :--- | :--- |
+| **1. Intrinsic genetic** | Genetic control of the skeletal units themselves | |
+| **2. Local epigenetic** | Genetic control originating from **adjacent** structures | Brain, eyes |
+| **3. General epigenetic** | Genetic factors from **distant** structures | Growth hormone, sex hormones |
+| **4. Local environmental** | Nongenetic factors from the external environment | Habits, muscle forces |
+| **5. General environmental** | General nongenetic factors | Nutrition, oxygen |
+
+**Flow chart** *(TPD p107)*: genome gives intrinsic genetic factors (local) and epigenetic factors (local, general); environment gives environmental factors (local, general).
+
+**Key points** *(TPD p107)*
+
+1. Chondrocranial growth is mainly controlled by **intrinsic genetic** factors.
+2. Desmocranial growth is controlled by intrinsic genetic factors *(as printed)*.
+3. The cartilaginous part of the skull is the **growth center**.
+4. Sutural growth is controlled by influence from the skull cartilages.
+5. Periosteal growth depends upon growth of **adjacent structures**.
+6. Sutural and periosteal growth is governed by **nongenetic environmental** factors.
+
+**Note:** point 2 sits awkwardly with points 4 to 6, since the desmocranium grows at sutures and periosteum. Quote it as printed.
+
+**Application in TOP** *(TOP Reference, p77)*: it explains the **interaction** of genetic and environmental factors. What is environment for the bone (muscle and soft tissue) itself has a genetic component. The disposition is polygenic and multifactorial, so a child's facial dimensions **cannot be predicted** from the parents.
+
+
+#### 3. Cybernetics / Servo-System Theory (Petrovic, Stutzman, 1974)
+
+> **Cybernetics:** "Science dealing with comparative study of operations of complex computers of human nervous system." *(TPD Reference, p108)*
+
+* A series of causal changes (printed "casual") and **feedback mechanisms** determine the growth of craniofacial regions.
+* Control of **primary cartilage** takes the form of a **command**.
+* Control of **secondary cartilage** has **direct and indirect** effects on cell multiplication.
+* TOP: in primary cartilage outside factors change only the **direction**, not the **amount**, of growth; in secondary cartilage indirect effects are the more important *(TOP Reference, p78)*.
+
+
+#### 4. Components of the Servo-System
+
+*(TPD Reference, p108)*
+
+| Component | Meaning |
+| :--- | :--- |
+| **Command** | Signal established **independent of the feedback system**; affects the control system without being affected by the result. Example: growth hormone or testosterone secretion is not modulated by craniofacial growth |
+| **Reference input elements** | Relate the command (growth hormone) to the reference input; septal cartilage, septopremaxillary frenum and maxillary bones |
+| **Reference input** | Signal established as a standard of comparison: **sagittal position of the maxillary arch** |
+| **Peripheral comparator** | Compares reference input and output, e.g. **position of jaws** |
+| **Controller** | Located between deviation and actuating signal |
+| **Actuating signal** | Output signal of the controller |
+| **Controlled system** | Between actuating signal and directly controlled variable |
+| **Controlled variable** | Output signal of the system |
+| **Gain** | Output divided by input |
+| **Feedback signal** | Function of the controlled variable that is comparable to the reference input |
+| **Disturbance** | Any input other than the reference responsible for deviation of the output signal |
+
+**Extra, not in the source:** in the usual account the maxillary arch is the changing reference, occlusion is the peripheral comparator, the lateral pterygoid gives the actuating signal and the mandibular position is the controlled variable.
+
+
+#### 5. Neurotrophism (Behrents, Moss, 1976)
+
+> "Nerve control of skeletal growth by transmission of a substance through its axons is called as neurotrophism." *(TPD Reference, p108)*
+
+Besides conducting efferents and afferents, the nervous system is concerned with the **integrity of body structures**.
+
+| Type | Points (TPD p108) |
+| :--- | :--- |
+| **Neuroepithelial** | Epithelial mitosis and synthesis are neurotrophically controlled; normal epithelial growth depends on neurotrophic substances from the nerve synapse; **taste buds** depend on intact innervation |
+| **Neurovisceral** | Salivary glands and fat tissue are partly trophically regulated |
+| **Neuromuscular** | Innervation is required at the **myoblast** stage of differentiation |
+
+**TOP** *(TOP Reference, p78)*: axoplasmic transport has direct growth potential and an indirect effect on osteogenic growth through soft tissue; the effect has been reported to be **negligible**. TOP spells it "neurotropism".
+
+
+#### 6. All Theories at a Glance
+
+| Theory | Assumption | Clinical application or limit |
+| :--- | :--- | :--- |
+| **Brodie 1941** | Genes control all growth | Modified by external factors; class III |
+| **Scott 1953** | Cartilage has innate potential | Condyle is mostly reactive; maxilla moves as a unit |
+| **Sicher 1955** | Sutures push bones apart | Cannot explain transplants or cleft palate |
+| **Moss 1962** | Matrices control, bone is passive | Hydrocephalus |
+| **Van Limborgh 1970** | Five factors interact | Parents' faces do not predict the child's |
+| **Petrovic 1974** | Feedback system | Functional appliances |
+| **Behrents 1976** | Axoplasmic transport | Reported negligible |
+
+*(TOP Reference, Table 2.4, p77-78)*
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** a hormone is which of Van Limborgh's factors? **General epigenetic** *(TPD p107)*.
+* **Catch question:** thumb sucking is which factor? **Local environmental** (habits) *(TPD p107)*.
+* **Catch question:** which theory explains the interaction between genetic and environmental factors? **Van Limborgh's** *(TOP p77)*.
+* **Catch question:** which theory explains functional appliances? **Petrovic's** *(TOP p78)*.
+
+
+#### 8. Must-Draw Diagram: Van Limborgh's Five Factors
+
+Draw genome and environment on the left, their arrows to the five factors in the middle, and the growing skull on the right. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Epigenetic versus Environmental Factors (TPD p107)
+
+| Feature | Epigenetic | Environmental |
+| --- | --- | --- |
+| Source | Genome, acting from other tissues | Outside, nongenetic |
+| Local | Brain, eyes | Habits, muscle forces |
+| General | Growth and sex hormones | Nutrition, oxygen |
+
+
+##### Primary versus Secondary Cartilage in Cybernetics (TPD p108; TOP p78)
+
+| Feature | Primary cartilage | Secondary cartilage |
+| --- | --- | --- |
+| Growth by | Differentiation of chondroblasts | Direct cell multiplication and indirect effects |
+| Control | Command | Feedback; indirect effects more important |
+| Appliance can change | Direction only | Extra: amount as well |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Van Limborgh's scheme: genome and environment leading to five factors acting on the growing skull.
+
+
+### High-Yield Viva Voce Pearls
+- What is Van Limborgh's theory called? (Answer: Multifactorial theory, 1970 [TPD p107].)
+- Name the five factors. (Answer: Intrinsic genetic, local epigenetic, general epigenetic, local environmental, general environmental [TPD p107].)
+- Give examples of local epigenetic factors. (Answer: Brain and eyes [TPD p107].)
+- Give examples of general environmental factors. (Answer: Nutrition, oxygen [TPD p107].)
+- Which part of the skull is the growth center for Van Limborgh? (Answer: The cartilaginous part [TPD p107].)
+- Who gave the servo-system theory? (Answer: Petrovic and Stutzman, 1974 [TPD p108].)
+- Define cybernetics as printed in TPD. (Answer: Science dealing with comparative study of operations of complex computers of human nervous system [TPD p108].)
+- What is the command? (Answer: A signal independent of feedback, e.g. growth hormone [TPD p108].)
+- What is the gain? (Answer: Output divided by input [TPD p108].)
+- What is the peripheral comparator? (Answer: It compares reference input and output, e.g. position of jaws [TPD p108].)
+- Define neurotrophism. (Answer: Nerve control of skeletal growth by transmission of a substance through its axons [TPD p108].)
+- Name its three types. (Answer: Neuroepithelial, neurovisceral, neuromuscular [TPD p108].)
+- What does TOP say of the neurotrophic effect? (Answer: Reported to be negligible [TOP p78].)
 
 
 ---
@@ -44990,6 +45645,24 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 | **Premature newborn** | 28 to 37 weeks; 2500 g; 47 cm; head circumference below 33 cm | TOP p67 |
 | **Peak height velocity** | Girls 10 to 12, boys 13 to 14 years | TOP p71 |
 | **Weight** | x2 at 4 months, x5 at 5 years; adult = 5 x weight at 2 years (boys), 1 1/2 (girls) | TOP p73 |
+
+
+#### 48. Master Matrix: Theories of Growth (Chapter 11)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Growth, development** | Todd: increase in size; increase in complexity | TPD p104 |
+| **Bone, cartilage** | Bone by apposition only; cartilage also interstitially | TOP p75 |
+| **Drift, displacement** | Migration by remodelling; movement of the whole bone | TOP p75 |
+| **Enlow's V** | Deposition inside, resorption outside, moves to the wide end | TPD p108 |
+| **Counterparts** | Nasomaxilla: anterior cranial fossa; tuberosity: lingual tuberosity | TPD p108 |
+| **Genetic** | Brodie 1941 | TPD p105 |
+| **Nasal septum** | Scott 1953; septum grows in culture, condyle does not | TPD p105 |
+| **Sutural** | Sicher 1955; fails on transplantation and in cleft palate | TPD p106 |
+| **Functional matrix** | Moss 1962; periosteal: transformation; capsular: translation | TPD p106 |
+| **Multifactorial** | Van Limborgh 1970; intrinsic, 2 epigenetic, 2 environmental | TPD p107 |
+| **Cybernetics** | Petrovic 1974; command, comparator, gain; functional appliances | TPD p108; TOP p78 |
+| **Neurotrophism** | Behrents, Moss 1976; epithelial, visceral, muscular | TPD p108 |
 
 
 ### High-Yield Viva Voce Pearls
