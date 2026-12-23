@@ -2,6 +2,44 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "dent_ch15_teething_signs": {
+        "title": "Teething History Explorer (TPD p151-152)",
+        "types": [
+            {"name": "Hippocrates", "badge": "4th Century BC", "hemodynamics": "First Treatise", "summary": "Itching gums, fever, convulsions, diarrhea."},
+            {"name": "Soranus", "badge": "117 AD", "hemodynamics": "Hare's Brain", "summary": "Remedy used until the 17th century."},
+            {"name": "Ambroise Pare", "badge": "1575", "hemodynamics": "Gum Lancing", "summary": "Began after examining a dead child."},
+            {"name": "Joseph Hurlock", "badge": "1742", "hemodynamics": "Lanced Often", "summary": "Up to ten times in one baby."},
+            {"name": "WC Barrett", "badge": "1900", "hemodynamics": "Slaughter of the Innocents", "summary": "Attacked the only teething diagnosis."}
+        ]
+    },
+    "dent_ch15_teething_management": {
+        "title": "Teething Remedy Explorer (TPD p153-154)",
+        "types": [
+            {"name": "Teething Ring", "badge": "Chilled, Solid", "hemodynamics": "Pressure", "summary": "Tie to clothing, never the neck."},
+            {"name": "Lignocaine Gel", "badge": "7.5 mm", "hemodynamics": "Six a Day", "summary": "20 minutes between applications."},
+            {"name": "Choline Salicylate", "badge": "Over 4 Months", "hemodynamics": "3 Hourly", "summary": "Also anti-inflammatory; see the safety note."},
+            {"name": "Paracetamol", "badge": "60-120 mg", "hemodynamics": "3-12 Months", "summary": "120 to 250 mg at 1 to 5 years; four doses a day."},
+            {"name": "Holistic", "badge": "Acupressure", "hemodynamics": "Chamomile", "summary": "Aromatherapy, massage, homeopathy."}
+        ]
+    },
+    "dent_ch15_eruption_problems": {
+        "title": "Teething Problem Explorer (TPD p154-158)",
+        "types": [
+            {"name": "Eruption Hematoma", "badge": "Bluish Purple", "hemodynamics": "Self-Limited", "summary": "Primary second molar and first permanent molar."},
+            {"name": "Eruption Sequestrum", "badge": "Cementum-Like", "hemodynamics": "Central Fossa", "summary": "First permanent molar."},
+            {"name": "Ectopic Eruption", "badge": "Wrong Place", "hemodynamics": "Arch Length", "summary": "Or local factors."},
+            {"name": "Noneruption", "badge": "Minor Incision", "hemodynamics": "No Pathology", "summary": "Only when not impacted."}
+        ]
+    },
+    "dent_ch15_natal_neonatal": {
+        "title": "Hebling's Category Explorer, 1997 (TPD p156)",
+        "types": [
+            {"name": "Category 1", "badge": "Shell Crown", "hemodynamics": "No Root", "summary": "Held loosely by a rim of mucosa."},
+            {"name": "Category 2", "badge": "Solid Crown", "hemodynamics": "Little or No Root", "summary": "Held loosely by mucosa."},
+            {"name": "Category 3", "badge": "Incisal Edge", "hemodynamics": "Just Erupted", "summary": "Edge shows through the mucosa."},
+            {"name": "Category 4", "badge": "Swelling", "hemodynamics": "Unerupted", "summary": "Tooth can be palpated."}
+        ]
+    },
     "dent_ch14_evolution_development": {
         "title": "Tooth Evolution Explorer (TOP p92)",
         "types": [
@@ -2267,6 +2305,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch15_hematoma",
+        "title": "Blue Dome behind the Primary Molars",
+        "clue": "A 6-year-old has a bluish purple swelling over the site of the erupting first permanent molar.",
+        "diagnosis": "Eruption hematoma (eruption cyst).",
+        "viva_pearl": "Self-limited; the tooth breaks through in a few days (TPD p155)."
+    },
+    {
+        "id": "spot_ch15_sequestrum",
+        "title": "White Speck over a New Molar",
+        "clue": "A small hard fragment lies in the gum over the central fossa of an erupting first permanent molar.",
+        "diagnosis": "Eruption sequestrum.",
+        "viva_pearl": "Cementum-like material from the follicle; remove only if it irritates (TPD p155)."
+    },
+    {
+        "id": "spot_ch15_natal",
+        "title": "Baby Born with a Tooth",
+        "clue": "A newborn has a small, yellowish, mobile lower incisor.",
+        "diagnosis": "Natal tooth.",
+        "viva_pearl": "Radiograph first; extract only if it may be aspirated (TPD p157)."
+    },
+    {
+        "id": "spot_ch15_riga_fede",
+        "title": "Ulcer under a Baby's Tongue",
+        "clue": "A 3-week-old with a lower incisor has an ulcer on the ventral surface of the tongue.",
+        "diagnosis": "Riga-Fede disease.",
+        "viva_pearl": "Neonatal sublingual traumatic ulceration; smooth the edge (TPD p157-158)."
+    },
+    {
         "id": "spot_ch14_blanched",
         "title": "Pale Gum over a Cusp",
         "clue": "The mucosa over an erupting molar looks stretched, thin and white.",
@@ -3130,6 +3196,30 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch15_hema_seq",
+        "title": "Eruption Hematoma versus Sequestrum (TPD p154-155)",
+        "table": [
+            ["Content", "Hematoma: blood", "Sequestrum: cementum-like fragment"],
+            ["Tooth", "Hematoma: primary second or first permanent molar", "Sequestrum: first permanent molar"]
+        ]
+    },
+    {
+        "id": "comp_ch15_natal_neo",
+        "title": "Natal versus Neonatal Teeth (TPD p155-156)",
+        "table": [
+            ["Time", "Natal: at birth", "Neonatal: first 30 days"],
+            ["Frequency", "Natal: three times commoner", "Neonatal: less common"]
+        ]
+    },
+    {
+        "id": "comp_ch15_gels",
+        "title": "Lignocaine versus Choline Salicylate Gel (TPD p153)",
+        "table": [
+            ["Interval", "Lignocaine: 20 minutes", "Choline salicylate: 3 hours"],
+            ["Action", "Lignocaine: anesthetic only", "Choline salicylate: analgesic and anti-inflammatory"]
+        ]
+    },
     {
         "id": "comp_ch14_bodily_eccentric",
         "title": "Bodily versus Eccentric Movement (TPD p140)",

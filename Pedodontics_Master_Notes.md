@@ -9,222 +9,226 @@
 4. [Shedding of Deciduous Teeth](#dent_ch14_shedding) - *Developing Dentition*
 5. [Chronology of the Human Dentition](#dent_ch14_chronology) - *Developing Dentition*
 6. [Dental Age and Factors Affecting Development of the Dentition](#dent_ch14_dental_age_factors) - *Developing Dentition*
-7. [Child Psychology: Definitions, Aims, Classification of Theories and Approaches](#behav_ch18_definitions_theories) - *Behaviour Management*
-8. [Freud's Psychoanalytic (Psychosexual) Theory](#behav_ch18_freud) - *Behaviour Management*
-9. [Erikson's Psychosocial Theory (Theory of Developmental Tasks)](#behav_ch18_erikson) - *Behaviour Management*
-10. [Piaget's Theory of Cognitive Development](#behav_ch18_piaget) - *Behaviour Management*
-11. [Learning Theories: Classical Conditioning, Operant Conditioning and Social Learning](#behav_ch18_learning_theories) - *Behaviour Management*
-12. [Maslow's Hierarchy of Needs, Mahler's Theory and Comparison of Psychological Theories](#behav_ch18_maslow_mahler) - *Behaviour Management*
-13. [Emotional Development in Children: Emotions, Types of Cry and Anger](#behav_ch19_emotions) - *Behaviour Management*
-14. [Fear, Anxiety and Phobia: Definitions, Fear-related Patterns, Types and Development](#behav_ch19_fear_anxiety_phobia) - *Behaviour Management*
-15. [Dental Fear: Etiology, Determinants, Prevalence and Management](#behav_ch19_dental_fear) - *Behaviour Management*
-16. [Self-report Dental Anxiety Scales: DAS, MDAS, DFS, CFSS-DS, DAQ and STAI](#behav_ch20_self_report_scales) - *Behaviour Management*
-17. [Observational and Picture Scales: Venham, Facial Image Scale, Smiley Faces, Anxiety Thermometer and Dental Fear Picture Test](#behav_ch20_observational_picture_scales) - *Behaviour Management*
-18. [Behaviour Management: Definitions, Objectives and Word Pictures of the Preschool Child](#behav_ch21_definitions_word_pictures) - *Behaviour Management*
-19. [Factors Influencing Child Behaviour in the Dental Office and the Role of the Dentist](#behav_ch21_factors_dentist_role) - *Behaviour Management*
-20. [Maternal Influence, Parental Presence and Parent-Child Separation](#behav_ch21_maternal_influence) - *Behaviour Management*
-21. [Classification of Child Behaviour in the Dental Office: Frankl, Wright, Lampshire, Wilson and Pinkham](#behav_ch21_classification_behaviour) - *Behaviour Management*
-22. [Behaviour Management Techniques: Classification, Preappointment Modification, Communication and Tell-Show-Do](#behav_ch21_communication_tsd) - *Behaviour Management*
-23. [Behaviour Modification: Desensitization, Modeling, Behaviour Shaping, Contingency Management and Retraining](#behav_ch21_behaviour_modification) - *Behaviour Management*
-24. [Distraction, Coping, Audio Analgesia, Biofeedback, Humor and Hypnosis](#behav_ch21_distraction_coping_hypnosis) - *Behaviour Management*
-25. [Voice Control, Hand Over Mouth Exercise and Protective Stabilization](#behav_ch21_voice_control_home_restraint) - *Behaviour Management*
-26. [Conscious Sedation: Definitions, Objectives, Patient Selection and Clinical Guidelines](#behav_ch22_definitions_guidelines) - *Behaviour Management*
-27. [Routes of Conscious Sedation and Table of Oral, Intramuscular and Intravenous Agents](#behav_ch22_routes_sedation) - *Behaviour Management*
-28. [Nitrous Oxide-Oxygen Inhalation Sedation (Relative Analgesia)](#behav_ch22_nitrous_oxide) - *Behaviour Management*
-29. [Drugs Used for Conscious Sedation: Opioids, Benzodiazepines, Barbiturates, Chloral Hydrate, Propofol and Ketamine](#behav_ch22_sedative_drugs) - *Behaviour Management*
-30. [Reversal Agents and Complications of Moderate and Deep Sedation](#behav_ch22_reversal_complications) - *Behaviour Management*
-31. [General Anesthesia and Premedication for the Child Dental Patient](#behav_ch22_general_anesthesia) - *Behaviour Management*
-32. [The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations](#behav_ch23_dentally_handicapped_shcn) - *Behaviour Management*
-33. [Behavior Management of the Child with Mental Retardation and Cerebral Palsy](#behav_ch23_mental_retardation_cerebral_palsy) - *Behaviour Management*
-34. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
-35. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
-36. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
-37. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
-38. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
-39. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
-40. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
-41. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
-42. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
-43. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
-44. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
-45. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
-46. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
-47. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
-48. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
-49. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
-50. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
-51. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
-52. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
-53. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
-54. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
-55. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
-56. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
-57. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
-58. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
-59. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
-60. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
-61. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
-62. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
-63. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
-64. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
-65. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
-66. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
-67. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
-68. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
-69. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
-70. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
-71. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
-72. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
-73. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
-74. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
-75. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
-76. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
-77. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
-78. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
-79. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
-80. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
-81. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
-82. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
-83. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
-84. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
-85. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
-86. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
-87. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
-88. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
-89. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
-90. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
-91. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
-92. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
-93. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
-94. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
-95. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
-96. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
-97. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
-98. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
-99. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
-100. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
-101. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
-102. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
-103. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
-104. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
-105. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
-106. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
-107. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
-108. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
-109. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
-110. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
-111. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
-112. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
-113. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
-114. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
-115. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
-116. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
-117. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
-118. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
-119. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
-120. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
-121. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
-122. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
-123. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
-124. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
-125. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
-126. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
-127. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
-128. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
-129. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
-130. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
-131. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
-132. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
-133. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
-134. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
-135. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
-136. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
-137. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-138. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
-139. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
-140. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
-141. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
-142. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
-143. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
-144. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
-145. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
-146. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
-147. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
-148. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
-149. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
-150. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
-151. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
-152. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-153. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
-154. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
-155. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
-156. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
-157. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
-158. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
-159. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
-160. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
-161. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
-162. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
-163. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
-164. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
-165. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
-166. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
-167. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
-168. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
-169. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
-170. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
-171. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
-172. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
-173. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
-174. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
-175. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
-176. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
-177. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
-178. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
-179. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
-180. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
-181. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
-182. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
-183. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
-184. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
-185. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
-186. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
-187. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
-188. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
-189. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-190. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
-191. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
-192. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
-193. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
-194. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
-195. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
-196. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
-197. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-198. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-199. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-200. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-201. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-202. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-203. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-204. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-205. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-206. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-207. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-208. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-209. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-210. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-211. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-212. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-213. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-214. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-215. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-216. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-217. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-218. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-219. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-220. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-221. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-222. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+7. [Teething: History, Signs and Symptoms](#dent_ch15_teething_signs) - *Developing Dentition*
+8. [Management of Teething](#dent_ch15_teething_management) - *Developing Dentition*
+9. [Eruption Hematoma, Eruption Sequestrum and Other Teething Problems](#dent_ch15_eruption_problems) - *Developing Dentition*
+10. [Natal and Neonatal Teeth](#dent_ch15_natal_neonatal) - *Developing Dentition*
+11. [Child Psychology: Definitions, Aims, Classification of Theories and Approaches](#behav_ch18_definitions_theories) - *Behaviour Management*
+12. [Freud's Psychoanalytic (Psychosexual) Theory](#behav_ch18_freud) - *Behaviour Management*
+13. [Erikson's Psychosocial Theory (Theory of Developmental Tasks)](#behav_ch18_erikson) - *Behaviour Management*
+14. [Piaget's Theory of Cognitive Development](#behav_ch18_piaget) - *Behaviour Management*
+15. [Learning Theories: Classical Conditioning, Operant Conditioning and Social Learning](#behav_ch18_learning_theories) - *Behaviour Management*
+16. [Maslow's Hierarchy of Needs, Mahler's Theory and Comparison of Psychological Theories](#behav_ch18_maslow_mahler) - *Behaviour Management*
+17. [Emotional Development in Children: Emotions, Types of Cry and Anger](#behav_ch19_emotions) - *Behaviour Management*
+18. [Fear, Anxiety and Phobia: Definitions, Fear-related Patterns, Types and Development](#behav_ch19_fear_anxiety_phobia) - *Behaviour Management*
+19. [Dental Fear: Etiology, Determinants, Prevalence and Management](#behav_ch19_dental_fear) - *Behaviour Management*
+20. [Self-report Dental Anxiety Scales: DAS, MDAS, DFS, CFSS-DS, DAQ and STAI](#behav_ch20_self_report_scales) - *Behaviour Management*
+21. [Observational and Picture Scales: Venham, Facial Image Scale, Smiley Faces, Anxiety Thermometer and Dental Fear Picture Test](#behav_ch20_observational_picture_scales) - *Behaviour Management*
+22. [Behaviour Management: Definitions, Objectives and Word Pictures of the Preschool Child](#behav_ch21_definitions_word_pictures) - *Behaviour Management*
+23. [Factors Influencing Child Behaviour in the Dental Office and the Role of the Dentist](#behav_ch21_factors_dentist_role) - *Behaviour Management*
+24. [Maternal Influence, Parental Presence and Parent-Child Separation](#behav_ch21_maternal_influence) - *Behaviour Management*
+25. [Classification of Child Behaviour in the Dental Office: Frankl, Wright, Lampshire, Wilson and Pinkham](#behav_ch21_classification_behaviour) - *Behaviour Management*
+26. [Behaviour Management Techniques: Classification, Preappointment Modification, Communication and Tell-Show-Do](#behav_ch21_communication_tsd) - *Behaviour Management*
+27. [Behaviour Modification: Desensitization, Modeling, Behaviour Shaping, Contingency Management and Retraining](#behav_ch21_behaviour_modification) - *Behaviour Management*
+28. [Distraction, Coping, Audio Analgesia, Biofeedback, Humor and Hypnosis](#behav_ch21_distraction_coping_hypnosis) - *Behaviour Management*
+29. [Voice Control, Hand Over Mouth Exercise and Protective Stabilization](#behav_ch21_voice_control_home_restraint) - *Behaviour Management*
+30. [Conscious Sedation: Definitions, Objectives, Patient Selection and Clinical Guidelines](#behav_ch22_definitions_guidelines) - *Behaviour Management*
+31. [Routes of Conscious Sedation and Table of Oral, Intramuscular and Intravenous Agents](#behav_ch22_routes_sedation) - *Behaviour Management*
+32. [Nitrous Oxide-Oxygen Inhalation Sedation (Relative Analgesia)](#behav_ch22_nitrous_oxide) - *Behaviour Management*
+33. [Drugs Used for Conscious Sedation: Opioids, Benzodiazepines, Barbiturates, Chloral Hydrate, Propofol and Ketamine](#behav_ch22_sedative_drugs) - *Behaviour Management*
+34. [Reversal Agents and Complications of Moderate and Deep Sedation](#behav_ch22_reversal_complications) - *Behaviour Management*
+35. [General Anesthesia and Premedication for the Child Dental Patient](#behav_ch22_general_anesthesia) - *Behaviour Management*
+36. [The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations](#behav_ch23_dentally_handicapped_shcn) - *Behaviour Management*
+37. [Behavior Management of the Child with Mental Retardation and Cerebral Palsy](#behav_ch23_mental_retardation_cerebral_palsy) - *Behaviour Management*
+38. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
+39. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
+40. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
+41. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
+42. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
+43. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
+44. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
+45. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
+46. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
+47. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
+48. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
+49. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
+50. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
+51. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
+52. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
+53. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
+54. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
+55. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
+56. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
+57. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
+58. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
+59. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
+60. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
+61. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
+62. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
+63. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
+64. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
+65. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
+66. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
+67. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
+68. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
+69. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
+70. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
+71. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
+72. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
+73. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
+74. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
+75. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
+76. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
+77. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
+78. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
+79. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
+80. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
+81. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
+82. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
+83. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
+84. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
+85. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
+86. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
+87. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
+88. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
+89. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
+90. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
+91. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
+92. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
+93. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
+94. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
+95. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
+96. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
+97. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
+98. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
+99. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
+100. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
+101. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
+102. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
+103. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
+104. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
+105. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
+106. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
+107. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
+108. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
+109. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
+110. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
+111. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
+112. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
+113. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
+114. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
+115. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
+116. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
+117. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
+118. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
+119. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
+120. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
+121. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
+122. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
+123. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
+124. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
+125. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
+126. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
+127. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
+128. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
+129. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
+130. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
+131. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
+132. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
+133. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
+134. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
+135. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
+136. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
+137. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
+138. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
+139. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
+140. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
+141. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
+142. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+143. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+144. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+145. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+146. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+147. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+148. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
+149. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
+150. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
+151. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
+152. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
+153. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
+154. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
+155. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
+156. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
+157. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+158. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+159. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
+160. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
+161. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
+162. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
+163. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
+164. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
+165. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
+166. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
+167. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
+168. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
+169. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
+170. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
+171. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
+172. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
+173. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
+174. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
+175. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
+176. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
+177. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
+178. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
+179. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
+180. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
+181. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
+182. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
+183. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
+184. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
+185. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
+186. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
+187. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
+188. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
+189. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
+190. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
+191. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
+192. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
+193. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
+194. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+195. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+196. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+197. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+198. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
+199. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
+200. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
+201. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
+202. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+203. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+204. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+205. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+206. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+207. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+208. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+209. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+210. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+211. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+212. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+213. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+214. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+215. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+216. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+217. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+218. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+219. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+220. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+221. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+222. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+223. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+224. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+225. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+226. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -1369,6 +1373,640 @@ Draw two charts of selected teeth: 46, 44, 43, 11 (birth to 9 years) and 47, 44,
 - Name a syndrome with accelerated eruption. (Answer: Turner's [TOP p102].)
 - Name four systemic causes of delay. (Answer: Hypothyroidism, hypopituitarism, Down syndrome, cleidocranial dysostosis [TOP p103].)
 - Name four local causes of delay. (Answer: Lack of space, ankylosed predecessor, supernumerary tooth, cyst [TOP p103].)
+
+
+---
+
+<a id='dent_ch15_teething_signs'></a>
+## Teething: History, Signs and Symptoms
+**Category:** Developing Dentition | **Standard:** Short Notes Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Teething is a term limited by common usage to eruption of the primary dentition (TOP Reference, p100).
+- Hippocrates wrote the first treatise on dentition, 4th century BC (TPD Reference, p151, p159).
+- Symptoms now accepted are relatively minor and temporary (TPD p152).
+- Carpenter (1978), 120 subjects: symptoms in 39 percent with anterior and 78 percent with posterior teeth (TPD p152).
+- Symptoms disappear on the day of eruption or the day after (TPD p152).
+- Serious illness must not be put down to teething; the link is often a coincidence (TOP p100).
+
+> [!TIP]
+> **Clinical Pearl:** An infant with severe systemic upset is referred to a physician for diagnosis; do not label it teething (TPD p153).
+
+> [!NOTE]
+> **Layman's Intuition — Blaming the Doorbell:**
+> A guest rings while the kettle boils over. The bell did not cause the spill; they only happened together, as many illnesses do with teething.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** What is teething (*TOP self-assessment, p103*)? Describe its signs and symptoms and its management.
+* **Short Notes (5 Marks each):** (a) Historical perspectives of teething (*TPD questionnaire, p159*); (b) Signs and symptoms of teething.
+* **Brief Answers (2 Marks each):** (1) Define teething; (2) Who first wrote on teething?; (3) Name local problems associated with teething (*TOP p103*); (4) Carpenter's finding.
+
+
+#### 2. Definition and Onset
+
+* **Teething (TOP):** "Teething is a term limited by common usage to eruption of primary dentition." *(TOP Reference, p100)*
+* Primary eruption usually begins in the **fifth or sixth month** *(TOP p100)*.
+* The first tooth is a developmental landmark that parents await eagerly. In most cases it causes no distress; sometimes there is minor local irritation, enough to disturb sleep *(TOP p100; TPD Reference, p151)*.
+* The enigma of teething is partly historical, and many myths persist in child health *(TPD p151)*.
+
+
+#### 3. Historical Perspectives
+
+*(TPD Reference, p151-152)*
+
+| Date | Name | Contribution |
+| :--- | :--- | :--- |
+| **1200 BC** | Homeric Hymns | Explained the teething difficulties |
+| **4th century BC** | **Hippocrates** | Short treatise on dentition: itching of the gums, fevers, convulsions and diarrhea, especially with the **eye teeth** and in corpulent, costive children |
+| **117 AD** | Soranus of Ephesus | First to suggest **hare's brain**, a favored remedy until the 17th century; also dog's milk, and Cyperas with butter and oil of lilies |
+| **6th century AD** | Aetius of Amida | Root of colocynth in a gold or silver case, bramble root, or a **viper's tooth** hung on the neck |
+| **1429** | Von Louffenberg | Rub the gums with chicken fat and hare's brain; honey, salt and oil for ulcers; oil of violet salve; bathe the head with chamomile water |
+| **1545** | Thomas Phaire | First cast tooth of a **colt** set in silver and bone, or **red coral** |
+| **1575** | **Ambroise Pare** *(printed "Ambriose")* | Developed **gum lancing** after examining a dead child whose teeth were all present under hard gums; used it on his own children |
+| **1668** | Francois Mauriceau | Lancet rather than a knife, or a thin groat (coin). Rejected charms as superstition; the silver coral stick only soothes by its smoothness |
+| **1742** | Joseph Hurlock | "Treatise Upon Dentition": believed many children died of teething; lanced a baby's gums up to **ten times** |
+| **1850** | Condie | "Diseases of Children": the case of M Robert, in which M Lemonnier's gum incision revived a child laid out for burial |
+| **1896** | Dr SS Foster | Dental Cosmos: said more deaths occur in the teething period than in any similar period of life |
+| **1900** | **Dr WC Barrett** | "The Slaughter of the Innocents": attacked colleagues who hid poor diagnosis behind "only teething" |
+
+* **Hippocrates** was the first to advocate a treatise; **Barrett** was the first to change the line of treatment from lancing *(TPD p159)*.
+* **TOP** *(p100)*: since Hippocrates (460-377 BC), teething was blamed for fever, convulsions, bronchitis, otitis media and diarrhea, and for **12 percent** of deaths in children under four years. The opposite view is that these diseases only **coincide** with teething.
+
+
+#### 4. Signs and Symptoms
+
+**TPD list** *(p152)*
+
+* Pain.
+* Inflammation of the mucosa over the tooth, possibly with small hemorrhages.
+* General irritability, malaise.
+* Disturbed sleep, wakefulness.
+* Facial flushing, circumoral rash.
+* Drooling, sialorrhea.
+* Gum rubbing, biting, sucking.
+* Bowel upset, from constipation to loose stools and diarrhea.
+* Loss of appetite, change in fluid intake.
+* **Ear rubbing on the same side** as the erupting tooth.
+
+**TOP list** *(p100-101)*
+
+| Local signs | Systemic signs |
+| :--- | :--- |
+| Hyperemia or swelling of the mucosa over the tooth | General irritability and crying |
+| Patches of erythema on the cheeks | Loss of appetite |
+| Flushing of the skin of the adjacent cheek | Sleeplessness, restlessness |
+| | Increased salivation and drooling |
+| | Increased thirst |
+| | Circumoral rash, cough |
+| | *Insanity and meningitis (as printed; historical claims, not accepted signs)* |
+
+**Associated problems in TOP** *(p101)*
+
+* **Systemic:** fever, convulsions, diarrhea, vomiting, bronchitis, cholera, tetanus, infantile paralysis. TOP itself says such diseases appear with teething **just as a coincidence** *(p100)*.
+* **Local:** eruption hematoma, eruption sequestrum, ectopic eruption, transmigration, transposition.
+
+
+#### 5. Evidence
+
+*(TPD Reference, p152)*
+
+| Study | Finding |
+| :--- | :--- |
+| **Macknin et al. (2000)** | Temporally related to teething: irritability, disturbed sleep, gum inflammation, drooling, loss of appetite, diarrhea, circumoral rash, intraoral ulcers, raised body temperature, increased biting, gum rubbing, sucking, wakefulness and ear rubbing |
+| **Survey of parents** | Only one parent thought teething was not a problem. **70 to 85 percent** blamed it for fever, pain, irritability, disturbed sleep, biting, drooling and red cheeks. **One-third to one-half** added nappy rash, ear pulling, feeding difficulty, runny nose, loose stools and infections. A few added smelly urine, constipation, colic and convulsions |
+| **Carpenter (1978)**, 120 subjects | At least one symptom in **39 percent** with anterior teeth and **78 percent** with posterior teeth (fever, vomiting, diarrhea, drooling, irritability, facial rash, rhinorrhea). Symptoms went on the day of eruption or the day after |
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** who developed gum lancing? **Ambroise Pare**, 1575 *(TPD p151)*.
+* **Catch question:** who turned the profession away from it? **WC Barrett** *(TPD p159)*.
+* **Catch question:** which teeth give more symptoms? **Posterior** teeth, 78 percent *(TPD p152)*.
+
+
+#### 7. Must-Draw Diagram: Signs of Teething
+
+Draw an infant's face and label the red cheek, circumoral rash, drooling, swollen gum and ear rubbing on the same side. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Accepted Signs versus Coincidental Illness (TPD p152-153; TOP p100-101)
+
+| Feature | Teething | Illness wrongly blamed on teething |
+| --- | --- | --- |
+| Severity | Relatively minor | Severe systemic upset |
+| Examples | Drooling, irritability, gum inflammation | Convulsions, bronchitis, meningitis |
+| Course | Ends on the day of eruption or the next | Follows the disease |
+| Action | Local measures, paracetamol | Refer to a physician |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Infant face with the red cheek, circumoral rash, drooling, swollen gum and ear rubbing labelled.
+
+
+### High-Yield Viva Voce Pearls
+- Define teething. (Answer: A term limited by common usage to eruption of the primary dentition [TOP p100].)
+- Who wrote the first treatise on teething? (Answer: Hippocrates [TPD p159].)
+- What remedy did Soranus suggest? (Answer: Hare's brain [TPD p151].)
+- Who developed gum lancing? (Answer: Ambroise Pare, 1575 [TPD p151].)
+- Who lanced gums up to ten times? (Answer: Joseph Hurlock, 1742 [TPD p152].)
+- Who wrote The Slaughter of the Innocents? (Answer: Dr WC Barrett, 1900 [TPD p152].)
+- Which symptoms did Macknin list? (Answer: Irritability, disturbed sleep, drooling, loss of appetite, rash and others, all temporary [TPD p152].)
+- Carpenter's figure for anterior teeth? (Answer: 39 percent [TPD p152].)
+- Carpenter's figure for posterior teeth? (Answer: 78 percent [TPD p152].)
+- When do symptoms stop? (Answer: On the day of eruption or the day after [TPD p152].)
+- Which ear is rubbed? (Answer: The side of the erupting tooth [TPD p152].)
+- Name five local problems. (Answer: Eruption hematoma, eruption sequestrum, ectopic eruption, transmigration, transposition [TOP p101].)
+- When does primary eruption begin? (Answer: Fifth or sixth month [TOP p100].)
+
+
+---
+
+<a id='dent_ch15_teething_management'></a>
+## Management of Teething
+**Category:** Developing Dentition | **Standard:** Long Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Start with reassurance and chilled teething rings (TPD Reference, p153).
+- Solid silicone rings are better than liquid-filled ones (TPD p153).
+- Never tie a ring around the neck: strangulation risk (TPD p153).
+- Lignocaine gel: about 7.5 mm, 20 minutes apart, at most six applications a day (TPD p153).
+- Sugar-free paracetamol elixir is the systemic drug of choice (TPD p153).
+- Paracetamol: 60 to 120 mg at 3 to 12 months, 120 to 250 mg at 1 to 5 years, 4 to 6 hourly, maximum four doses in 24 hours (TPD p154).
+- Never add honey, sugar, alcohol or medicine to the bottle (TPD p154).
+
+> [!TIP]
+> **Clinical Pearl:** Steward's order is easy to recall: something cold to bite, then sugar-free paracetamol, then a lignocaine gel (TPD p154).
+
+> [!NOTE]
+> **Layman's Intuition — Ice on a Bruise First:**
+> Try cold and comfort before the medicine cupboard, and open the cupboard one shelf at a time.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Explain the management of teething (*TPD questionnaire, p159*).
+* **Short Notes (5 Marks each):** (a) Pharmacological management of teething; (b) Steward's approach; (c) Advice to the parents of a teething child.
+* **Brief Answers (2 Marks each):** (1) Dose of paracetamol at 3 to 12 months; (2) Why solid rings are preferred; (3) Harm of alcohol on the gums; (4) Choline salicylate.
+
+
+#### 2. Principles
+
+* Little research has looked at treatment of teething pain; most studies only confirm or deny symptoms *(TPD Reference, p153)*.
+* Severe systemic upset: **refer promptly to a physician** *(TPD p153)*.
+* **Summary box** *(TPD p153)*: chilled teething rings; hard sugar-free rusks; peeled cucumber; frozen items (ice cubes, frozen bagels, banana, sliced fruit, pretzels, vegetables); pacifier, even frozen; rubbing the gums with a clean finger or wet gauze; reassurance; analgesics and antipyretics; topical anesthetics; alternative holistic medicine.
+
+
+#### 3. Nonpharmacological Management
+
+*(TPD Reference, p153)*
+
+| Measure | Details |
+| :--- | :--- |
+| **Teething rings** | Relief comes from the pressure of chewing and is greatest when **chilled**. **Solid silicone** is superior: liquid-filled rings may leak irritant contents and usually cannot be sterilized. Check the packaging for harmful substances. Attach to the **clothing**, never around the neck |
+| **Rusks** | Hard, **nonsweetened**, wheat flour; may be attached to the clothing |
+| **Fruit and vegetables** | Fresh or frozen, from peeled cucumber to frozen banana |
+| **Pacifier** | Comforts many children; chewing the teat gives temporary relief |
+| **Reassurance** | Often one of the most effective methods |
+
+
+#### 4. Pharmacological Management: Topical
+
+For use when local measures fail. Parents must **wash their hands** before applying any agent *(TPD Reference, p153)*.
+
+| Agent | Action | Dose as printed |
+| :--- | :--- | :--- |
+| **Lignocaine hydrochloride gel** | Local anesthetic; rapidly absorbed through mucosa; prompt, temporary relief | About **7.5 mm** of gel on a clean finger or cotton bud, rubbed on the painful area. **20 minutes** between applications *(printed "approaches")*; no more than **six a day**, to prevent systemic toxicity |
+| **Choline salicylate gel** | Minor analgesic; also **anti-inflammatory and antipyretic**, so it reduces swelling, its advantage over lignocaine | Over **4 months** of age: **0.5 inch (7.5 mm)** massaged on, not more than **3 hourly**, maximum **six a day** |
+
+**Print point:** 0.5 inch is 12.7 mm, not 7.5 mm; the two figures are given together in the book.
+
+**Extra, not in the source (current safety advice):** drug regulators now advise against salicylate oral gels in children, because of the link of salicylates with Reye's syndrome, and warn about toxicity of lignocaine gels in infants. For the exam give the textbook answer and add this caution; check current local guidance before use.
+
+
+#### 5. Pharmacological Management: Systemic
+
+**Sugar-free paracetamol elixir** is the systemic medicament of choice: it reduces both **pain and pyrexia** *(TPD Reference, p153-154)*.
+
+| Age | Dose |
+| :--- | :--- |
+| **3 to 12 months** | 60 to 120 mg |
+| **1 to 5 years** | 120 to 250 mg |
+
+Repeat at **4 to 6 hourly** intervals; maximum **four doses in 24 hours**.
+
+
+#### 6. Alternative Holistic Medicine
+
+*(TPD Reference, p154)*
+
+| Method | Details |
+| :--- | :--- |
+| **Acupressure** | Parent presses key skin points; immediate, temporary relief |
+| **Aromatherapy** | Essential oils (clove, tea tree, olive), often with massage, to neutralize inflammatory mediators; or chamomile oil in a diffuser in the bedroom |
+| **Massage** | Used with the above |
+| **Homeopathy** | Treats the whole person. Ashton and Parsons Infant Powders: **matricaria tincture 4 mg**, a carminative related to chamomile. Teetha and Boots granules: **6C Chamomilla**, one sachet every **2 hours**, maximum **six doses in 24 hours** |
+
+
+#### 7. Advice to Parents
+
+*(TPD Reference, p154)*
+
+* **No sugar, honey or jam** on or in the bottle: no pain relief and highly cariogenic.
+* **No alcohol** on the mucosa: ineffective as an anesthetic and, with a small body weight, may cause **hypoglycemia**.
+* Keep remedies **out of reach**: the flavoring tempts children to overdose.
+* **Never add medicines** to food or bottles: the dose taken cannot be controlled.
+
+
+#### 8. Steward's Approach
+
+*(TPD Reference, p154)*
+
+1. Give the child **teething objects to bite**. Cold gives most relief, so keep rings in the fridge.
+2. If pain is troublesome, give the appropriate dose of **paracetamol elixir, preferably sugar-free**, regularly every 4 to 6 hours if needed.
+3. If more analgesia is needed, use a **lignocaine-based teething gel**.
+
+
+#### 9. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** advantage of choline salicylate over lignocaine? **Anti-inflammatory and antipyretic** *(TPD p153)*.
+* **Catch question:** ring in the fridge or on a string? Fridge yes; string around the neck **never** *(TPD p153)*.
+* **Catch question:** why sugar-free? To avoid caries; sweetened comforters are highly cariogenic *(TPD p154)*.
+
+
+#### 10. Must-Draw Diagram: Management Ladder
+
+Draw a three-step ladder: cold objects to bite, sugar-free paracetamol, lignocaine gel, with the don'ts at the side. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Lignocaine Gel versus Choline Salicylate Gel (TPD p153)
+
+| Feature | Lignocaine | Choline salicylate |
+| --- | --- | --- |
+| Class | Local anesthetic | Minor analgesic |
+| Extra action | None | Anti-inflammatory, antipyretic |
+| Interval | 20 minutes | 3 hours |
+| Daily maximum | Six applications | Six applications |
+| Age limit in the text | Not stated | Over 4 months |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three-step ladder of teething management with the four warnings for parents.
+
+
+### High-Yield Viva Voce Pearls
+- First step in managing teething? (Answer: Reassurance and a chilled object to bite [TPD p153-154].)
+- Why solid silicone rings? (Answer: Liquid-filled rings may leak and usually cannot be sterilized [TPD p153].)
+- Where is the ring attached? (Answer: To the clothing, not around the neck [TPD p153].)
+- Topical anesthetic used? (Answer: Lignocaine hydrochloride gel [TPD p153].)
+- Minimum gap between lignocaine applications? (Answer: 20 minutes [TPD p153].)
+- Maximum lignocaine applications a day? (Answer: Six [TPD p153].)
+- Advantage of choline salicylate? (Answer: Also anti-inflammatory and antipyretic [TPD p153].)
+- Systemic drug of choice? (Answer: Sugar-free paracetamol elixir [TPD p153].)
+- Dose at 3 to 12 months? (Answer: 60 to 120 mg [TPD p154].)
+- Dose at 1 to 5 years? (Answer: 120 to 250 mg [TPD p154].)
+- Maximum doses in 24 hours? (Answer: Four [TPD p154].)
+- Danger of alcohol on the gums? (Answer: Hypoglycemia [TPD p154].)
+- What is in Ashton and Parsons powders? (Answer: Matricaria tincture, 4 mg [TPD p154].)
+- Third step in Steward's approach? (Answer: Lignocaine-based gel [TPD p154].)
+
+
+---
+
+<a id='dent_ch15_eruption_problems'></a>
+## Eruption Hematoma, Eruption Sequestrum and Other Teething Problems
+**Category:** Developing Dentition | **Standard:** Short Notes Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Eruption hematoma is a bluish purple, elevated, blood-filled cyst (TPD Reference, p154-155).
+- Common sites: primary second molar and first permanent molar (TPD p155).
+- It is almost always self-limited (TPD p155).
+- Eruption sequestrum: a cementum-like fragment over the central fossa of the first permanent molar (TPD p155).
+- Ectopic eruption: arch length inadequacy or local factors (TPD p155).
+- Delayed tooth without impaction or pathology: a minor incision may help (TPD p158).
+
+> [!TIP]
+> **Clinical Pearl:** A blue swelling over an erupting molar needs reassurance and observation, not the scalpel; the tooth usually breaks through within a few days (TPD p155).
+
+> [!NOTE]
+> **Layman's Intuition — A Blister over a New Shoe:**
+> The blue blister settles once the tooth has worked its way through; there is no need to cut it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Enumerate teething complications with a note on eruption hematoma (*TPD questionnaire, p159*).
+* **Short Notes (5 Marks each):** (a) Eruption hematoma; (b) Eruption sequestrum; (c) Ectopic eruption.
+* **Brief Answers (2 Marks each):** (1) Color of an eruption cyst; (2) Tooth associated with eruption sequestrum; (3) Management of noneruption.
+
+
+#### 2. Classification
+
+* **TPD:** eruption hematoma (eruption cyst), eruption sequestrum, ectopic eruption, natal and neonatal teeth *(TPD Reference, p154-155, p159)*; noneruption of teeth is described last *(p158)*.
+* **TOP (local problems):** eruption hematoma, eruption sequestrum, ectopic eruption, **transmigration** and **transposition** *(TOP Reference, p101)*.
+
+Natal and neonatal teeth have their own topic.
+
+
+#### 3. Eruption Hematoma (Eruption Cyst)
+
+*(TPD Reference, p154-155)*
+
+| Aspect | Details |
+| :--- | :--- |
+| **What it is** | **Bluish purple, elevated** area of tissue; a blood-filled cyst |
+| **When** | A few weeks before eruption of a primary or permanent tooth |
+| **Where** | Most often the **primary second molar** or **first permanent molar** region |
+| **Cause** | Trauma to the soft tissue during function; the common sites support this |
+| **Course** | The tooth usually breaks through within a few days and the hematoma subsides |
+| **Treatment** | Almost always self-limited; treatment only **occasionally** justified |
+
+
+#### 4. Eruption Sequestrum
+
+*(TPD Reference, p155)*
+
+* Seen occasionally at eruption of the **first permanent molar**.
+* Composed of **cementum-like material** formed within the dental follicle.
+* The hard fragment overlies the **central fossa**, embedded and contoured in the soft tissue. As the cusps emerge, it sequestrates.
+* Little or no clinical significance; may resolve without noticeable symptoms.
+* If it irritates and has surfaced through the mucosa, it may **easily be removed**.
+
+
+#### 5. Ectopic Eruption
+
+**Arch length inadequacy** or a variety of **local factors** may make a tooth erupt in a position other than normal *(TPD Reference, p155)*. Its management is covered with space management and interceptive orthodontics (Chapters 32 and 35).
+
+
+#### 6. Noneruption of Teeth
+
+If teeth fail to erupt beyond the usual schedule and there is **no impaction or pathology**, a **minor incision** may be given to facilitate eruption *(TPD Reference, p158)*. The figures show a nonerupting central incisor erupting after incision.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** should an eruption cyst be opened? Usually **no**; it is self-limited *(TPD p155)*.
+* **Catch question:** where does the sequestrum lie? Over the **central fossa** *(TPD p155)*.
+* **Catch question:** material of the sequestrum? **Cementum-like** *(TPD p155)*.
+
+
+#### 8. Must-Draw Diagram: Hematoma versus Sequestrum
+
+Draw two molars under the gum: one with a blood-filled dome above it, the other with a small hard fragment over its central fossa. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Eruption Hematoma versus Eruption Sequestrum (TPD p154-155)
+
+| Feature | Eruption hematoma | Eruption sequestrum |
+| --- | --- | --- |
+| Content | Blood | Cementum-like hard fragment |
+| Appearance | Bluish purple swelling | Small fragment over the central fossa |
+| Teeth | Primary second molar, first permanent molar | First permanent molar |
+| Cause | Trauma to soft tissue in function | Formed within the dental follicle |
+| Treatment | Observe; rarely treat | Observe; remove if irritating |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two erupting molars: blood-filled dome of an eruption hematoma and hard fragment of an eruption sequestrum.
+
+
+### High-Yield Viva Voce Pearls
+- Another name for eruption hematoma? (Answer: Eruption cyst [TPD p154].)
+- Its color? (Answer: Bluish purple [TPD p154].)
+- Common sites? (Answer: Primary second molar and first permanent molar [TPD p155].)
+- Its cause? (Answer: Trauma to the soft tissue during function [TPD p155].)
+- Its treatment? (Answer: Usually none; self-limited [TPD p155].)
+- When does it appear? (Answer: A few weeks before eruption [TPD p154].)
+- What is an eruption sequestrum made of? (Answer: Cementum-like material [TPD p155].)
+- Which tooth is associated with it? (Answer: First permanent molar [TPD p155].)
+- Where does it lie? (Answer: Over the central fossa [TPD p155].)
+- When is it removed? (Answer: When it irritates and has surfaced [TPD p155].)
+- Causes of ectopic eruption? (Answer: Arch length inadequacy and local factors [TPD p155].)
+- What helps a delayed tooth with no pathology? (Answer: A minor incision [TPD p158].)
+
+
+---
+
+<a id='dent_ch15_natal_neonatal'></a>
+## Natal and Neonatal Teeth
+**Category:** Developing Dentition | **Standard:** Long Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Natal: present at birth; neonatal: erupts within the first 30 days (Massler and Savara, 1950) (TPD Reference, p155).
+- Natal to neonatal ratio about 3:1, more in females (TPD p156).
+- 85 percent are mandibular incisors (Bodenhoff) (TPD p156; TOP Reference, p114).
+- Accepted cause: superficial position of the tooth germ (TPD p156).
+- Hebling (1997) gives four clinical categories (TPD p156).
+- Preferred approach: leave the tooth in place; extract if there is danger of aspiration (TPD p157).
+- Riga-Fede disease: traumatic ulcer under the tongue (TPD p158).
+
+> [!TIP]
+> **Clinical Pearl:** Take a radiograph first: most of these teeth are the normal primary incisors, so keep a stable one, and curette the socket if you must extract (TPD p157; TOP p114).
+
+> [!NOTE]
+> **Layman's Intuition — An Early Guest:**
+> A guest who comes a few months early is still the right guest. Send them away only if they are about to fall down the stairs.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the history, prevalence, appearance, management and complications of natal teeth (*TPD questionnaire, p159*).
+* **Short Notes (5 Marks each):** (a) What are natal and neonatal teeth (*TOP self-assessment, p103*)?; (b) Riga-Fede disease; (c) Considerations while removing natal teeth (*TOP p103*).
+* **Brief Answers (2 Marks each):** (1) Define neonatal teeth; (2) Hebling's categories; (3) Syndromes with natal teeth; (4) Predeciduous teeth.
+
+
+#### 2. Definitions and Terms
+
+| Term | Meaning | Source |
+| :--- | :--- | :--- |
+| **Natal teeth** | Present at birth (Massler and Savara, 1950) | TPD Reference, p155 |
+| **Neonatal teeth** | Erupt during the **first thirty days** of life (Massler and Savara, 1950) | TPD p155 |
+| **Older names** | "congenital teeth", "fetal teeth", "dentition praecox" | TPD p155 |
+| **Mature** | Normal development; relatively good prognosis | TPD p155 |
+| **Immature** | Defective development; poor prognosis for retention | TPD p155 |
+| **Premature teeth** | Emerge before the first three months of life | TOP Reference, p114 |
+| **Predeciduous teeth** | Supernumerary calcified structures, 10 percent | TOP p114 |
+
+
+#### 3. History and Beliefs
+
+*(TPD Reference, p155-156)*
+
+* Reports go back to **59 BC**, with cuneiform inscriptions found in the 19th century.
+* **Titus Livius (59 BC):** a prediction of disastrous events.
+* **Caius Plinius Secundus, the Elder (23 BC):** splendid future for boys, bad omen for girls.
+* **Poland, India and Africa:** superstition prevailed for a long time; in many African tribes such children were murdered soon after birth.
+* **England:** famous soldiers. **France and Italy:** conquest of the world.
+* **Said to have had them:** Zoroaster, Hannibal, Louis XIV *(printed "Luis")*, Mazarin, Richelieu, Mirabeau, Richard III and Napoleon.
+
+
+#### 4. Prevalence
+
+* **TPD:** from 1 in 11.25 to 1 in 30,000 births; natal more than neonatal, about **3:1**; more in **females** *(p156)*.
+* **TOP:** 1:1000 to 1:30000 *(p114)*.
+
+| Study | Prevalence | Sample | Study | Prevalence | Sample |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Magitot, 1876 | 1:6000 | 17,578 | Chow, 1980 | 1:2000 to 3500 | Not given |
+| Puech, 1876 | 1:30000 | 60,000 | Anderson, 1982 | 1:800 | Not given |
+| Ballantyne, 1897 | 1:6000 | 17,578 | Kates et al., 1984 | 1:3667 | 7,155 |
+| Massler and Savara, 1950 | 1:2000 | 6,000 | Leung, 1986 | 1:3392 | 50,892 |
+| Allwright, 1958 | 1:3408 | 6,817 | Bedi and Yan, 1990 | 1:1442 | Not given |
+| Bodenhoff, 1959 | 1:3000 | Not given | Rusmah, 1991 | 1:2325 | 9,600 |
+| Wong, 1962 | 1:3000 | Not given | To, 1991 | 1:1118 | 53,678 |
+| Bodenhoff and Gorlin, 1963 | 1:3000 | Not given | Almeida and Gomide, 1996 | 1:21.6 | 1,019 |
+| Mayhall, 1967 | 1:1125 | 90 | | | |
+
+*(TPD Table 15.1, p156)*
+
+**Print point:** Mayhall's 1:1125 cannot come from a sample of 90, and the text gives 1 in 11.25 as the highest rate, so the table has probably lost a decimal point.
+
+
+#### 5. Teeth Affected
+
+Most often the **lower primary central incisors** *(TPD Reference, p156)*.
+
+| Teeth (Bodenhoff) | Share |
+| :--- | :--- |
+| **Mandibular incisors** | 85 percent |
+| **Maxillary incisors** | 11 percent |
+| **Mandibular canines and molars** | 3 percent |
+| **Maxillary canines or molars** | 1 percent |
+
+*(TPD p156; same figures in TOP Reference, p114)*
+
+**TOP adds** *(p114)*: almost **90 percent** of precociously erupted teeth are true primary teeth and **10 percent** are supernumerary calcified structures (predeciduous teeth).
+
+
+#### 6. Etiology
+
+* **Current concept:** **superficial position of the developing germ**. The tooth lies not in an alveolus but slightly below the surface of the alveolar bone, far above the germ of its successor; shown by **Boyd and Miles** in sections and radiographs of the fetal mandible *(TPD Reference, p156)*.
+* **Heredity:** Holt and McIntosh, one family over **3 successive generations**; Hyatt, **five siblings** *(TPD p156)*.
+* **Proposed, not proven:** hypovitaminosis, hormonal stimulation, trauma, febrile states, syphilis *(TPD p156)*.
+* **TOP:** superficial germ, faster eruption with febrile incidents, hormonal stimulation, heredity; eruption may depend on **osteoclastic activity** around the germ *(p114)*.
+* **Syndromes (TOP p114):** chondroectodermal dysplasia, Hallermann-Streiff syndrome, pachyonychia congenita, Ellis-van Creveld, and "Rigafede syndrome".
+
+**Notes on the TOP list, extra:** chondroectodermal dysplasia and Ellis-van Creveld are two names for the same condition. Riga-Fede disease is a complication of these teeth *(TPD p158)*, not a cause.
+
+
+#### 7. Clinical Appearance: Hebling's Categories (1997)
+
+May look like normal primary teeth, but are often poorly developed, small, conical and yellowish, with white hypoplastic enamel and dentin and little or no root *(TPD Reference, p156)*.
+
+| Category | Appearance |
+| :--- | :--- |
+| **1** | **Shell-like** crown loosely attached to the alveolus by a rim of oral mucosa; **no root** |
+| **2** | **Solid crown** loosely attached by oral mucosa; little or no root |
+| **3** | Incisal edge **just erupted** through the mucosa |
+| **4** | **Mucosal swelling**; tooth unerupted but palpable |
+
+
+#### 8. Histology
+
+*(TPD Reference, p156-157)*
+
+* Hypoplastic enamel of varying severity.
+* No root formation.
+* Ample, vascular pulp.
+* Irregular dentin.
+* No cementum.
+* **Friend et al. (1991)**, upper natal molar: early exposure to the mouth caused **metaplasia of the columnar enamel epithelium to a stratified squamous** form.
+
+
+#### 9. Management
+
+*(TPD Reference, p157)*
+
+1. **Radiograph:** root development and relation to adjacent teeth.
+2. **Inflamed gingiva:** chlorhexidine gluconate gel **3 times a day** (King and Lee).
+3. **Sharp incisal edge** cutting the tongue: selective **grinding**.
+4. **Preferred approach: leave the tooth.** Explain to the parents its importance in growth; adjacent teeth erupt soon and it becomes stable.
+5. **Extraction:** when the tooth is so mobile that there is **danger of aspiration**.
+6. **After extraction:** careful **curettage** of the socket to remove odontogenic remnants, which could form a tooth-like structure (Medley, Stanley and Cohen).
+7. **Bleeding risk:** surgery was once delayed until after the **10th postpartum day** because of poor clotting; this is no longer considered, as **vitamin K** is given routinely.
+8. **Breastfeeding pain:** breast pump and bottled milk at first. If the mother persists, the infant soon learns not to bite.
+
+
+#### 10. Complications: Riga-Fede Disease
+
+*(TPD Reference, p158)*
+
+* Most common complication: **traumatic ulceration** of the ventral surface of the tongue, frenulum or lip.
+* **Cardarelli, 1857:** first described sublingual ulceration in infants.
+* **Riga, 1881 and Fede, 1890:** described it histologically, hence **Riga-Fede disease**.
+* Better descriptive term: **neonatal sublingual traumatic ulceration**.
+
+
+#### 11. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** extract every natal tooth? **No**; leave it unless aspiration is a danger *(TPD p157)*.
+* **Catch question:** why curette the socket? Remnants may form a tooth-like structure *(TPD p157)*.
+* **Catch question:** natal or neonatal, which is commoner? **Natal**, 3:1 *(TPD p156)*.
+* **Catch question:** normal or extra tooth? Usually the **normal primary** tooth, about 90 percent *(TOP p114)*.
+
+
+#### 12. Must-Draw Diagram: Hebling's Four Categories
+
+Draw four small ridges: shell crown, solid crown, incisal edge showing, and swelling with a buried tooth. Number them 1 to 4. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Natal versus Neonatal Teeth (TPD p155-156)
+
+| Feature | Natal | Neonatal |
+| --- | --- | --- |
+| Time | Present at birth | First 30 days of life |
+| Frequency | About three times commoner | Less common |
+| Commonest tooth | Lower primary central incisor | Lower primary central incisor |
+| Management | Leave unless aspiration risk | The same |
+
+
+##### Keep or Extract? (TPD p157)
+
+| Finding | Decision |
+| --- | --- |
+| Stable tooth, no symptoms | Leave; explain to parents |
+| Sharp edge, tongue ulcer | Selective grinding |
+| Inflamed gingiva | Chlorhexidine gel 3 times a day |
+| Hypermobile, may be aspirated | Extract and curette the socket |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Hebling's four categories: shell crown, solid crown, incisal edge erupted, and submucosal swelling with a palpable tooth.
+
+
+### High-Yield Viva Voce Pearls
+- Define natal teeth. (Answer: Teeth present at birth [TPD p155].)
+- Define neonatal teeth. (Answer: Teeth that erupt during the first thirty days of life [TPD p155].)
+- Who defined them? (Answer: Massler and Savara, 1950 [TPD p155].)
+- Ratio of natal to neonatal? (Answer: About 3:1 [TPD p156].)
+- Which teeth are most affected? (Answer: Lower primary central incisors [TPD p156].)
+- What share are mandibular incisors? (Answer: 85 percent [TPD p156].)
+- Accepted cause? (Answer: Superficial position of the tooth germ [TPD p156].)
+- Name syndromes with natal teeth. (Answer: Chondroectodermal dysplasia (Ellis-van Creveld), Hallermann-Streiff, pachyonychia congenita [TOP p114].)
+- Who classified the appearance? (Answer: Hebling, 1997 [TPD p156].)
+- What is Hebling's category 1? (Answer: Shell-like crown loosely attached by mucosa, no root [TPD p156].)
+- Main indication for extraction? (Answer: Danger of aspiration [TPD p157].)
+- Why curette after extraction? (Answer: To remove odontogenic remnants that may form a tooth-like structure [TPD p157].)
+- Why was extraction delayed to the 10th day? (Answer: Poor clotting; now vitamin K is given routinely [TPD p157].)
+- What is Riga-Fede disease? (Answer: Neonatal sublingual traumatic ulceration from these teeth [TPD p158].)
+- Who first described the ulcer? (Answer: Cardarelli, 1857 [TPD p158].)
 
 
 ---
@@ -41637,6 +42275,24 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 | **Permanent eruption** | 6 at 6-7 yr; lower 1 at 6-7; upper 1 at 7-8; lower 3 at 9-10; upper 3 at 11-12 | TPD p147 |
 | **6 years** | 48 teeth in the jaws | TPD p146 |
 | **Dental age** | 46, 44, 43, 11 to 9 years; 47, 44, 43, 13 from 10 years | TOP p102 |
+
+
+#### 44. Master Matrix: Teething and Natal Teeth (Chapter 15)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Teething** | Term limited by common usage to eruption of the primary dentition | TOP p100 |
+| **Names** | Hippocrates treatise; Pare lancing 1575; Barrett 1900 against it | TPD p151-152 |
+| **Carpenter 1978** | Symptoms: anterior 39, posterior 78 percent | TPD p152 |
+| **Steward** | Cold object, then paracetamol, then lignocaine gel | TPD p154 |
+| **Paracetamol** | 60-120 mg at 3-12 months; 120-250 mg at 1-5 years; 4-6 hourly, maximum four doses | TPD p154 |
+| **Lignocaine gel** | 7.5 mm, 20 minutes apart, six a day | TPD p153 |
+| **Never** | Ring around the neck; honey, alcohol or medicine in the bottle | TPD p153-154 |
+| **Eruption hematoma** | Bluish purple, self-limited; E and 6 | TPD p154-155 |
+| **Eruption sequestrum** | Cementum-like, central fossa of 6 | TPD p155 |
+| **Natal, neonatal** | At birth; first 30 days; 3:1; 85 percent lower incisors | TPD p155-156 |
+| **Hebling 1997** | Shell, solid crown, incisal edge, swelling | TPD p156 |
+| **Riga-Fede** | Traumatic ulcer under the tongue | TPD p158 |
 
 
 ### High-Yield Viva Voce Pearls

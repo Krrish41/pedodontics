@@ -5073,8 +5073,83 @@ def _svg_ch14_dental_age():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch15_signs():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="SIGNS OF TEETHING (TPD p152; TOP p100-101)")]
+    p.append('<ellipse cx="410" cy="232" rx="118" ry="140" fill="#f5cfae" stroke="#b4805a" stroke-width="2.5"/>')
+    p.append('<ellipse cx="290" cy="232" rx="17" ry="30" fill="#f5cfae" stroke="#b4805a" stroke-width="2.5"/><ellipse cx="530" cy="232" rx="17" ry="30" fill="#fb7185" stroke="#b4805a" stroke-width="2.5"/>')
+    p.append('<path d="M396 98 Q410 74 428 94" fill="none" stroke="#7c5a3a" stroke-width="5"/>')
+    for x in (362, 458):
+        p.append(f'<path d="M{x - 18} 208 Q{x} 192 {x + 18} 208" fill="none" stroke="#5b3a22" stroke-width="4"/><path d="M{x - 18} 184 L{x + 18} {190 if x < 410 else 178}" stroke="#7c5a3a" stroke-width="3"/>')
+    p.append('<circle cx="470" cy="262" r="26" fill="#f43f5e" opacity="0.55"/><ellipse cx="410" cy="306" rx="52" ry="33" fill="#fb7185" opacity="0.45"/>')
+    p.append('<ellipse cx="410" cy="302" rx="36" ry="21" fill="#4c0519" stroke="#9f1239" stroke-width="3"/><path d="M380 309 Q410 296 440 309 Q410 330 380 309 Z" fill="#fb7185"/><path d="M419 303 q8 -9 16 1 l-2 6 h-13 Z" fill="#fecdd3"/>')
+    p.append('<path d="M388 322 q-7 24 0 33 q9 -7 5 -33 Z" fill="#7dd3fc" opacity="0.9"/><path d="M405 236 Q410 252 416 236" fill="none" stroke="#b4805a" stroke-width="3"/>')
+    def tag(x, y, x2, y2, a, b, c, anc):
+        return f'<line x1="{x}" y1="{y}" x2="{x2}" y2="{y2}" stroke="{c}" stroke-width="2"/>' + _lines(x + (8 if anc == "start" else -8), y - 2, [a, b], 15, 19, "#e2e8f0", anc)
+    p.append(tag(600, 150, 542, 214, "Ear rubbed on the", "side of the tooth", "#fda4af", "start") + tag(600, 262, 496, 262, "Red, flushed cheek", "", "#fda4af", "start") + tag(600, 352, 432, 308, "Swollen, red gum", "over the tooth", "#fda4af", "start"))
+    p.append(tag(220, 150, 350, 188, "Irritable, crying,", "poor sleep", "#7dd3fc", "end") + tag(220, 272, 362, 298, "Circumoral rash", "", "#7dd3fc", "end") + tag(220, 360, 386, 345, "Drooling", "", "#7dd3fc", "end"))
+    p.append(_lines(410, 422, ["Symptoms pass on the day of eruption or the day after. Severe illness: refer to a physician."], 15, 18, "#fde68a", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch15_ladder():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="MANAGEMENT OF TEETHING, STEWARD'S STEPS (TPD p153-154)")]
+    for i, (t, a, b, c) in enumerate((("1. COLD OBJECT TO BITE", "Chilled solid ring, cucumber,", "sugar-free rusk; reassure", "#38bdf8"), ("2. PARACETAMOL ELIXIR", "Sugar-free, every 4 to 6 hours,", "maximum four doses in 24 hours", "#fbbf24"), ("3. LIGNOCAINE GEL", "7.5 mm, 20 minutes apart,", "maximum six times a day", "#f43f5e"))):
+        x, y = 20 + i * 90, 296 - i * 118
+        p.append(_box(x, y, 316, 96, c, [(t, c, True), (a, "#e2e8f0", False), (b, "#e2e8f0", False)], 16.5))
+        if i:
+            p.append(_arrow(x + 30, y + 116, x + 30, y + 98, c))
+    p.append(_box(20, 60, 160, 104, "#94a3b8", [("PARACETAMOL", "#fde68a", True), ("3-12 mo: 60-120 mg", "#e2e8f0", False), ("1-5 yr: 120-250 mg", "#e2e8f0", False)], 14.5))
+    p.append(_panel(560, 60, 240, 332, "NEVER", "#f43f5e"))
+    for i, (a, b) in enumerate((("Ring tied to the neck", "strangulation"), ("Honey, sugar or jam", "caries"), ("Alcohol on the gums", "hypoglycemia"), ("Medicine in the bottle", "unknown dose"))):
+        y = 118 + i * 70
+        p.append(f'<path d="M578 {y - 12} l16 16 M594 {y - 12} l-16 16" stroke="#f43f5e" stroke-width="4"/>' + _lines(606, y, [a, b], 15, 21, "#e2e8f0"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch15_problems():
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="ERUPTION HEMATOMA AND ERUPTION SEQUESTRUM (TPD p154-155)")]
+    for i, (t, c, n) in enumerate((("ERUPTION HEMATOMA", "#a78bfa", ["Bluish purple, blood-filled", "Primary second or first permanent molar", "Self-limited: observe"]), ("ERUPTION SEQUESTRUM", "#fbbf24", ["Cementum-like hard fragment", "First permanent molar, central fossa", "Remove only if it irritates"]))):
+        x = 20 + i * 397
+        m = x + 191
+        p.append(_panel(x, 48, 383, 356, t, c) + _gum(x + 14, 170, 355, 130))
+        if i == 0:
+            p.append(f'<path d="M{m - 74} 176 Q{m - 60} 98 {m} 98 Q{m + 60} 98 {m + 74} 176 Z" fill="#6d28d9" stroke="#c4b5fd" stroke-width="3"/>' + _tooth_side(m, 222, 96, "", crown=50, root=56) + _lines(m, 134, ["blood"], 16, 18, "#ffffff", "middle"))
+        else:
+            p.append(_tooth_side(m, 216, 96, "", crown=54, root=60) + f'<path d="M{m - 60} 171 Q{m} 140 {m + 60} 171 Z" fill="#e07a8d"/><path d="M{m - 13} 166 l5 -9 l13 -1 l8 8 l-10 5 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.8"/>' + _arrow(m + 96, 118, m + 18, 156, "#fbbf24") + _lines(m + 100, 110, ["fragment"], 16, 18, "#fde68a", "middle"))
+        p.append(_lines(m, 334, n, 15, 24, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch15_hebling():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="NATAL AND NEONATAL TEETH: HEBLING'S CATEGORIES, 1997 (TPD p156)")]
+    for i, (t, n) in enumerate((("CATEGORY 1", ["Shell-like crown,", "no root"]), ("CATEGORY 2", ["Solid crown, little", "or no root"]), ("CATEGORY 3", ["Incisal edge", "just erupted"]), ("CATEGORY 4", ["Swelling, tooth", "felt beneath"]))):
+        x = 20 + i * 198
+        m = x + 93
+        c = ("#38bdf8", "#34d399", "#fbbf24", "#f43f5e")[i]
+        p.append(_panel(x, 48, 186, 266, t, c) + _gum(x + 8, 160, 170, 84))
+        if i < 2:
+            p.append(f'<path d="M{m - 24} 168 L{m - 27} 112 Q{m} 104 {m + 27} 112 L{m + 24} 168 Z" fill="{"none" if i == 0 else "#f8fafc"}" stroke="#f8fafc" stroke-width="{6 if i == 0 else 2}"/><path d="M{m - 42} 168 Q{m - 32} 152 {m - 25} 164 M{m + 42} 168 Q{m + 32} 152 {m + 25} 164" stroke="#e07a8d" stroke-width="8" fill="none"/>')
+            if i == 1:
+                p.append(f'<path d="M{m - 20} 170 L{m - 12} 186 H{m + 12} L{m + 20} 170 Z" fill="#fde68a"/>')
+        elif i == 2:
+            p.append(f'<path d="M{m - 24} 214 L{m - 27} 148 Q{m} 140 {m + 27} 148 L{m + 24} 214 Z" fill="#f8fafc"/><rect x="{m - 40}" y="160" width="80" height="9" fill="#e07a8d"/><path d="M{m - 27} 159 L{m - 27} 148 Q{m} 140 {m + 27} 148 L{m + 27} 159 Z" fill="#f8fafc"/>')
+        else:
+            p.append(f'<path d="M{m - 56} 169 Q{m} 92 {m + 56} 169 Z" fill="#e07a8d"/><path d="M{m - 22} 204 L{m - 25} 146 Q{m} 138 {m + 25} 146 L{m + 22} 204 Z" fill="#f8fafc" opacity="0.8" stroke="#475569" stroke-dasharray="4,3" stroke-width="2"/>')
+        p.append(_lines(m, 274, n, 15, 21, "#e2e8f0", "middle"))
+    p.append(_box(20, 330, 383, 84, "#34d399", [("STABLE: LEAVE IT", "#6ee7b7", True), ("Grind a sharp edge; explain to the parents", "#e2e8f0", False)], 15.5) + _box(417, 330, 383, 84, "#f43f5e", [("MAY BE ASPIRATED: EXTRACT", "#fda4af", True), ("Then curette the socket", "#e2e8f0", False)], 15.5))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "dent_ch15_teething_signs" in ch_id:
+        return _svg_ch15_signs()
+    if "dent_ch15_teething_management" in ch_id:
+        return _svg_ch15_ladder()
+    if "dent_ch15_eruption_problems" in ch_id:
+        return _svg_ch15_problems()
+    if "dent_ch15_natal_neonatal" in ch_id:
+        return _svg_ch15_hebling()
     if "dent_ch14_evolution_development" in ch_id:
         return _svg_ch14_nolla()
     if "dent_ch14_eruption_phases" in ch_id:
@@ -5521,6 +5596,22 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "dent_ch15_teething_signs": {
+        "title": "Blaming the Doorbell",
+        "analogy": "A guest rings while the kettle boils over. The bell did not cause the spill; they only happened together, as many illnesses do with teething."
+    },
+    "dent_ch15_teething_management": {
+        "title": "Ice on a Bruise First",
+        "analogy": "Try cold and comfort before the medicine cupboard, and open the cupboard one shelf at a time."
+    },
+    "dent_ch15_eruption_problems": {
+        "title": "A Blister over a New Shoe",
+        "analogy": "The blue blister settles once the tooth has worked its way through; there is no need to cut it."
+    },
+    "dent_ch15_natal_neonatal": {
+        "title": "An Early Guest",
+        "analogy": "A guest who comes a few months early is still the right guest. Send them away only if they are about to fall down the stairs."
+    },
     "dent_ch14_evolution_development": {
         "title": "From One Spike to a Grinding Stone",
         "analogy": "A single spike can only stab. Add more points and a flat top, and the same tool can grind."
@@ -6408,6 +6499,26 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "dent_ch15_teething_signs": [
+        {"q": "First treatise on teething?", "a": "Hippocrates (TPD p159)."},
+        {"q": "Who began gum lancing?", "a": "Ambroise Pare, 1575 (TPD p151)."},
+        {"q": "Carpenter: posterior teeth?", "a": "78 percent had symptoms (TPD p152)."}
+    ],
+    "dent_ch15_teething_management": [
+        {"q": "Systemic drug of choice?", "a": "Sugar-free paracetamol elixir (TPD p153)."},
+        {"q": "Dose at 3 to 12 months?", "a": "60 to 120 mg (TPD p154)."},
+        {"q": "Risk of alcohol on gums?", "a": "Hypoglycemia (TPD p154)."}
+    ],
+    "dent_ch15_eruption_problems": [
+        {"q": "Color of an eruption hematoma?", "a": "Bluish purple (TPD p154)."},
+        {"q": "Site of the sequestrum?", "a": "Central fossa of the first permanent molar (TPD p155)."},
+        {"q": "Treatment of the hematoma?", "a": "Usually none (TPD p155)."}
+    ],
+    "dent_ch15_natal_neonatal": [
+        {"q": "Neonatal period?", "a": "First 30 days (TPD p155)."},
+        {"q": "Commonest natal tooth?", "a": "Lower primary central incisor (TPD p156)."},
+        {"q": "When to extract?", "a": "Danger of aspiration (TPD p157)."}
+    ],
     "dent_ch14_evolution_development": [
         {"q": "Human tooth attachment?", "a": "Thecodont (TOP p93)."},
         {"q": "Nolla's stage for crown complete?", "a": "6 (TOP p96)."},

@@ -862,6 +862,23 @@ CHAPTERS = [
 | **Permanent eruption** | 6 at 6-7 yr; lower 1 at 6-7; upper 1 at 7-8; lower 3 at 9-10; upper 3 at 11-12 | TPD p147 |
 | **6 years** | 48 teeth in the jaws | TPD p146 |
 | **Dental age** | 46, 44, 43, 11 to 9 years; 47, 44, 43, 13 from 10 years | TOP p102 |"""
+            },
+            {
+                "title": "44. Master Matrix: Teething and Natal Teeth (Chapter 15)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Teething** | Term limited by common usage to eruption of the primary dentition | TOP p100 |
+| **Names** | Hippocrates treatise; Pare lancing 1575; Barrett 1900 against it | TPD p151-152 |
+| **Carpenter 1978** | Symptoms: anterior 39, posterior 78 percent | TPD p152 |
+| **Steward** | Cold object, then paracetamol, then lignocaine gel | TPD p154 |
+| **Paracetamol** | 60-120 mg at 3-12 months; 120-250 mg at 1-5 years; 4-6 hourly, maximum four doses | TPD p154 |
+| **Lignocaine gel** | 7.5 mm, 20 minutes apart, six a day | TPD p153 |
+| **Never** | Ring around the neck; honey, alcohol or medicine in the bottle | TPD p153-154 |
+| **Eruption hematoma** | Bluish purple, self-limited; E and 6 | TPD p154-155 |
+| **Eruption sequestrum** | Cementum-like, central fossa of 6 | TPD p155 |
+| **Natal, neonatal** | At birth; first 30 days; 3:1; 85 percent lower incisors | TPD p155-156 |
+| **Hebling 1997** | Shell, solid crown, incisal edge, swelling | TPD p156 |
+| **Riga-Fede** | Traumatic ulcer under the tongue | TPD p158 |"""
             }
         ]
     }
