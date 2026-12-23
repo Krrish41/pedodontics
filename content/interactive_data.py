@@ -2,6 +2,24 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "dx_ch07_traits_formula": {
+        "title": "Trait Categories (TPD4 p92-93)",
+        "types": [
+            {"name": "Set trait", "badge": "Dentition", "hemodynamics": "Primary versus permanent", "summary": "Premolars have none."},
+            {"name": "Arch trait", "badge": "Arch", "hemodynamics": "Maxillary versus mandibular", "summary": "Molar width differs."},
+            {"name": "Class trait", "badge": "Class", "hemodynamics": "Incisor, canine, premolar, molar", "summary": "Edge or cusp form."},
+            {"name": "Type trait", "badge": "Type", "hemodynamics": "Within one class", "summary": "Canines have none."}
+        ]
+    },
+    "dx_ch07_numbering_systems": {
+        "title": "Tooth Numbering Systems (TPD4 p93-96)",
+        "types": [
+            {"name": "Zsigmondy-Palmer", "badge": "1861, 1870", "hemodynamics": "1-8 and A-E with an L mark", "summary": "Easy to sketch, hard to type."},
+            {"name": "Haderup", "badge": "Danish", "hemodynamics": "Plus and minus signs", "summary": "Designates the jaws."},
+            {"name": "Universal", "badge": "1882", "hemodynamics": "1-32 and A-T", "summary": "Used only in the USA."},
+            {"name": "FDI", "badge": "1970", "hemodynamics": "Two digits", "summary": "Quadrant, then position."}
+        ]
+    },
     "dx_ch06_case_history": {
         "title": "Heads of History (TPD4 p81)",
         "types": [
@@ -3002,6 +3020,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch07_h",
+        "title": "A Chart from America",
+        "clue": "The referral letter asks you to restore tooth H in a 6-year-old.",
+        "diagnosis": "Primary upper left canine, FDI 63",
+        "viva_pearl": "Universal letters run A to T from the upper right second molar (TPD4 p96-97)."
+    },
+    {
+        "id": "spot_ch07_elephant",
+        "title": "Two Giant Teeth",
+        "clue": "Each of these teeth weighs about 440 lb and belongs to an animal without premolars.",
+        "diagnosis": "Elephant tusks, which are central incisors",
+        "viva_pearl": "Elephant formula: I 1/0, C 0/0, DM 3/3, M 3/3 (TPD4 p93)."
+    },
+    {
         "id": "spot_ch06_lids",
         "title": "Swollen Eyelid",
         "clue": "A 6-year-old with a deeply carious maxillary molar has a puffy lower eyelid and no eye disease.",
@@ -4418,6 +4450,18 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch07_fdi_universal",
+        "title": "FDI versus Universal System",
+        "table": [
+            ["Feature", "A: FDI", "B: Universal"],
+            ["Author", "Viohl, 1970", "Parreidt, 1882"],
+            ["Permanent", "11-48", "1-32"],
+            ["Primary", "51-85", "A-T"],
+            ["Used in", "Worldwide", "United States"],
+            ["Source", "TPD4 p95", "TPD4 p96"]
+        ]
+    },
     {
         "id": "comp_ch06_phases",
         "title": "Treatment Phases: TPD4 versus TOP",

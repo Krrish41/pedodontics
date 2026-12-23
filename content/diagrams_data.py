@@ -7353,8 +7353,53 @@ def _svg_ch06_phases():
     return "".join(p)
 
 
+def _svg_ch07_traits():
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="TRAIT CATEGORIES AND DENTAL FORMULA (TPD4 p92-93)")]
+    rows = [("SET TRAIT", "Primary or permanent?", "Primary incisor: wider than tall", "Not in premolars", "#f43f5e"),
+            ("ARCH TRAIT", "Upper or lower?", "Upper molar: wider buccolingually", "", "#fbbf24"),
+            ("CLASS TRAIT", "Incisor, canine, premolar, molar?", "Edge, point or flat cusps", "", "#38bdf8"),
+            ("TYPE TRAIT", "First or second? Central or lateral?", "Teeth inside one class", "Not in canines", "#34d399")]
+    for i, (t, q, e, n, c) in enumerate(rows):
+        y, w = 52 + i * 76, 480 - i * 44
+        x = 24 + i * 22
+        p.append(f'<path d="M{x} {y} H{x + w} L{x + w - 22} {y + 66} H{x + 22} Z" fill="{c}" fill-opacity="0.16" stroke="{c}" stroke-width="2"/><text x="264" y="{y + 28}" fill="{c}" font-size="15" font-weight="700" text-anchor="middle">{t}</text><text x="264" y="{y + 49}" fill="#e2e8f0" font-size="13.5" text-anchor="middle">{q}</text>')
+        p.append(f'<text x="528" y="{y + (28 if n else 38)}" fill="#e2e8f0" font-size="14">{e}</text>' + (f'<text x="528" y="{y + 50}" fill="{c}" font-size="14" font-weight="700">{n}</text>' if n else ''))
+    p.append(_box(24, 372, 378, 86, "#fb7185", [("HUMAN PRIMARY: 20", "#fda4af", True), ("I 2/2   C 1/1   M 2/2", "#f8fafc", True), ("one side; double it", "#94a3b8", False)], 15))
+    p.append(_box(418, 372, 378, 86, "#fb7185", [("HUMAN PERMANENT: 32", "#fda4af", True), ("I 2/2   C 1/1   P 2/2   M 3/3", "#f8fafc", True), ("one side; double it", "#94a3b8", False)], 15))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch07_grids():
+    p = [_SVG_OPEN.format(w=820, h=560), _TITLE.format(x=410, t="TOOTH NUMBERING SYSTEMS (TPD4 p94-98)")]
+    p.append('<text x="300" y="60" fill="#cbd5e1" font-size="13" font-weight="700" text-anchor="middle">PERMANENT</text><text x="655" y="60" fill="#cbd5e1" font-size="13" font-weight="700" text-anchor="middle">PRIMARY</text>')
+    def grid(cx, y, step, ur, ul, lr, ll, col):
+        n = len(ur)
+        o = f'<path d="M{cx - n * step - 6} {y} H{cx + n * step + 6} M{cx} {y - 34} V{y + 34}" stroke="{col}" stroke-width="2.5"/>'
+        for i in range(n):
+            xl, xr = cx - (n - i - 0.5) * step, cx + (i + 0.5) * step
+            for x, yy, t in ((xl, y - 11, ur[i]), (xr, y - 11, ul[i]), (xl, y + 24, lr[i]), (xr, y + 24, ll[i])):
+                o += f'<text x="{x}" y="{yy}" fill="#f8fafc" font-size="14.5" font-weight="700" text-anchor="middle">{t}</text>'
+        return o
+    s = lambda a: [str(i) for i in a]
+    sysm = [("PALMER", "1861, 1870", "#fbbf24", (s(range(8, 0, -1)), s(range(1, 9)), s(range(8, 0, -1)), s(range(1, 9))), (list("EDCBA"), list("ABCDE"), list("EDCBA"), list("ABCDE")), "Same numbers in all quadrants; the L-shaped mark shows which one"),
+            ("FDI", "1970", "#38bdf8", (s(range(18, 10, -1)), s(range(21, 29)), s(range(48, 40, -1)), s(range(31, 39))), (s(range(55, 50, -1)), s(range(61, 66)), s(range(85, 80, -1)), s(range(71, 76))), "First digit: quadrant, clockwise from upper right. Second digit: position"),
+            ("UNIVERSAL", "1882, USA", "#34d399", (s(range(1, 9)), s(range(9, 17)), s(range(32, 24, -1)), s(range(24, 16, -1))), (list("ABCDE"), list("FGHIJ"), list("TSRQP"), list("ONMLK")), "One continuous count: upper right to upper left, lower left to lower right")]
+    for i, (n, yr, c, a, b, note) in enumerate(sysm):
+        y = 122 + i * 152
+        p.append(f'<text x="16" y="{y - 4}" fill="{c}" font-size="14" font-weight="700">{n}</text><text x="16" y="{y + 15}" fill="#94a3b8" font-size="12.5">{yr}</text>')
+        p.append(grid(314, y, 25, *a, c) + grid(665, y, 27, *b, c))
+        p.append(f'<text x="410" y="{y + 62}" fill="#cbd5e1" font-size="13" text-anchor="middle">{note}</text>')
+    p.append('<text x="410" y="530" fill="#94a3b8" font-size="13" text-anchor="middle">The patient faces you: the right side is on the left of each cross. The horizontal line is the occlusal plane.</text></svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "dx_ch07_traits_formula" in ch_id:
+        return _svg_ch07_traits()
+    if "dx_ch07_numbering_systems" in ch_id:
+        return _svg_ch07_grids()
     if "dx_ch06_case_history" in ch_id:
         return _svg_ch06_history()
     if "dx_ch06_clinical_examination" in ch_id:
@@ -8057,6 +8102,14 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "dx_ch07_traits_formula": {
+        "title": "Sorting Letters",
+        "analogy": "A sorter reads the country, then the city, the street and the house. Set, arch, class and type traits narrow down a tooth in the same way."
+    },
+    "dx_ch07_numbering_systems": {
+        "title": "Hotel Rooms",
+        "analogy": "Room 36 is floor 3, room 6: that is FDI. Numbering every room from 1 to 32 through the whole hotel is the Universal system."
+    },
     "dx_ch06_case_history": {
         "title": "A Detective's Notebook",
         "analogy": "A detective writes the witness's exact words first and draws conclusions later. The chief complaint is recorded in the same way."
@@ -9456,6 +9509,17 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "dx_ch07_traits_formula": [
+        {"q": "Four trait categories?", "a": "Set, arch, class, type (TPD4 p92-93)."},
+        {"q": "Tooth without a set trait?", "a": "Premolar (TPD4 p92)."},
+        {"q": "Primary dental formula?", "a": "I 2/2 C 1/1 M 2/2 (TPD4 p93)."}
+    ],
+    "dx_ch07_numbering_systems": [
+        {"q": "FDI: who and when?", "a": "Dr Jochen Viohl, Berlin; introduced 1970 (TPD4 p93)."},
+        {"q": "FDI code, primary lower left first molar?", "a": "74 (TPD4 p97)."},
+        {"q": "Universal E, F, O, P?", "a": "Primary central incisors (TPD4 p96)."},
+        {"q": "Palmer notation's drawback?", "a": "Tedious to type or verbalize (TPD4 p94)."}
+    ],
     "dx_ch06_case_history": [
         {"q": "Who is asked first for the complaint?", "a": "The child, then the parent (TPD4 p82)."},
         {"q": "Forceps delivery and dentistry?", "a": "Predisposes to TMJ disorder (TPD4 p83)."},

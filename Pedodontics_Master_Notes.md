@@ -26,333 +26,335 @@
 21. [Clinical Examination of the Child: General, Extraoral and Intraoral](#dx_ch06_clinical_examination) - *Diagnosis and Radiology*
 22. [Indices and Advanced Diagnostic Aids in the Case Record](#dx_ch06_indices_advanced_aids) - *Diagnosis and Radiology*
 23. [Diagnosis and Comprehensive Treatment Planning](#dx_ch06_diagnosis_treatment_plan) - *Diagnosis and Radiology*
-24. [Developmental Milestones: Gross and Fine Motor](#growth_ch10_motor_milestones) - *Growth and Development*
-25. [Language, Social and Emotional Milestones](#growth_ch10_language_social) - *Growth and Development*
-26. [Neonatal Reflexes and Developmental Red Flags](#growth_ch10_reflexes_red_flags) - *Growth and Development*
-27. [Age-wise Developmental Chart: Birth to 6 Years](#growth_ch10_age_chart) - *Growth and Development*
-28. [School Period, Puberty and Prediction of Adult Size](#growth_ch10_puberty_prediction) - *Growth and Development*
-29. [Growth and Development: Definitions, Bone Growth and Enlow's Principles](#growth_ch11_definitions_principles) - *Growth and Development*
-30. [Genetic, Cartilaginous and Sutural Theories of Growth](#growth_ch11_genetic_scott_sicher) - *Growth and Development*
-31. [Functional Matrix Concept (Moss Hypothesis)](#growth_ch11_functional_matrix) - *Growth and Development*
-32. [Van Limborgh's Concept, Cybernetics and Neurotrophism](#growth_ch11_limborgh_cybernetics) - *Growth and Development*
-33. [Prenatal Growth: Periods of Ovum, Embryo and Fetus](#growth_ch12_prenatal_periods) - *Growth and Development*
-34. [Development of the Face, Lips, Eyes, Tongue and Palate](#growth_ch12_face_palate) - *Growth and Development*
-35. [Prenatal and Postnatal Growth of the Maxilla](#growth_ch12_maxilla) - *Growth and Development*
-36. [Prenatal and Postnatal Growth of the Mandible and TMJ](#growth_ch12_mandible) - *Growth and Development*
-37. [Neonatal Skeleton, Skull, Fontanelles and Body Proportions](#growth_ch12_neonatal_skull) - *Growth and Development*
-38. [The Newborn: Face, Mouth, External Features and Reflexes](#growth_ch12_newborn_features) - *Growth and Development*
-39. [Factors Affecting Growth and Development](#growth_ch13_factors) - *Growth and Development*
-40. [Growth Pattern, Variability, Timing and Scammon's Curves](#growth_ch13_pattern_scammon) - *Growth and Development*
-41. [Growth Spurts and Tweed's Growth Trends](#growth_ch13_spurts_trends) - *Growth and Development*
-42. [Methods of Studying Growth](#growth_ch13_methods) - *Growth and Development*
-43. [Growth Assessment: Chronologic, Somatotypic, Height, Sexual and Facial Age](#growth_ch13_assessment_ages) - *Growth and Development*
-44. [Skeletal Age and Hand-Wrist Radiographs](#growth_ch13_skeletal_age) - *Growth and Development*
-45. [Dental Age: Nolla, Gron and Moorrees, and Demirjian Methods](#growth_ch13_dental_age) - *Growth and Development*
-46. [Growth Prediction, Computerized Forecasting and VTO](#growth_ch13_forecasting) - *Growth and Development*
-47. [Evolution of Dentition and Development of Teeth](#dent_ch14_evolution_development) - *Developing Dentition*
-48. [Tooth Eruption: Definitions, Phases and Tissue Changes](#dent_ch14_eruption_phases) - *Developing Dentition*
-49. [Theories of Tooth Eruption and Eruption Rhythm](#dent_ch14_eruption_theories) - *Developing Dentition*
-50. [Shedding of Deciduous Teeth](#dent_ch14_shedding) - *Developing Dentition*
-51. [Chronology of the Human Dentition](#dent_ch14_chronology) - *Developing Dentition*
-52. [Dental Age and Factors Affecting Development of the Dentition](#dent_ch14_dental_age_factors) - *Developing Dentition*
-53. [Teething: History, Signs and Symptoms](#dent_ch15_teething_signs) - *Developing Dentition*
-54. [Management of Teething](#dent_ch15_teething_management) - *Developing Dentition*
-55. [Eruption Hematoma, Eruption Sequestrum and Other Teething Problems](#dent_ch15_eruption_problems) - *Developing Dentition*
-56. [Natal and Neonatal Teeth](#dent_ch15_natal_neonatal) - *Developing Dentition*
-57. [Predentate Period and Gum Pads](#dent_ch16_gum_pads) - *Developing Dentition*
-58. [Primary Dentition: Features, Spacing and Arch Dimensions](#dent_ch16_primary_dentition) - *Developing Dentition*
-59. [Terminal Planes and Establishment of the First Permanent Molar Relation](#dent_ch16_terminal_planes) - *Developing Dentition*
-60. [Mixed Dentition: Transitional Periods, Incisor Liability and Leeway Space](#dent_ch16_mixed_dentition) - *Developing Dentition*
-61. [Ugly Duckling Stage and Self-Correcting Anomalies](#dent_ch16_self_correcting) - *Developing Dentition*
-62. [Permanent Dentition and Andrews' Six Keys of Occlusion](#dent_ch16_permanent_andrews) - *Developing Dentition*
-63. [Morphology of Primary Incisors and Canines](#dent_ch17_anterior_morphology) - *Developing Dentition*
-64. [Morphology of Primary Molars](#dent_ch17_molar_morphology) - *Developing Dentition*
-65. [Developmental Disturbances: Number and Size of Teeth](#dent_ch17_number_size) - *Developing Dentition*
-66. [Developmental Disturbances: Shape of Teeth](#dent_ch17_shape) - *Developing Dentition*
-67. [Developmental Disturbances: Structure of Teeth](#dent_ch17_structure) - *Developing Dentition*
-68. [Child Psychology: Definitions, Aims, Classification of Theories and Approaches](#behav_ch18_definitions_theories) - *Behaviour Management*
-69. [Freud's Psychoanalytic (Psychosexual) Theory](#behav_ch18_freud) - *Behaviour Management*
-70. [Erikson's Psychosocial Theory (Theory of Developmental Tasks)](#behav_ch18_erikson) - *Behaviour Management*
-71. [Piaget's Theory of Cognitive Development](#behav_ch18_piaget) - *Behaviour Management*
-72. [Learning Theories: Classical Conditioning, Operant Conditioning and Social Learning](#behav_ch18_learning_theories) - *Behaviour Management*
-73. [Maslow's Hierarchy of Needs, Mahler's Theory and Comparison of Psychological Theories](#behav_ch18_maslow_mahler) - *Behaviour Management*
-74. [Emotional Development in Children: Emotions, Types of Cry and Anger](#behav_ch19_emotions) - *Behaviour Management*
-75. [Fear, Anxiety and Phobia: Definitions, Fear-related Patterns, Types and Development](#behav_ch19_fear_anxiety_phobia) - *Behaviour Management*
-76. [Dental Fear: Etiology, Determinants, Prevalence and Management](#behav_ch19_dental_fear) - *Behaviour Management*
-77. [Self-report Dental Anxiety Scales: DAS, MDAS, DFS, CFSS-DS, DAQ and STAI](#behav_ch20_self_report_scales) - *Behaviour Management*
-78. [Observational and Picture Scales: Venham, Facial Image Scale, Smiley Faces, Anxiety Thermometer and Dental Fear Picture Test](#behav_ch20_observational_picture_scales) - *Behaviour Management*
-79. [Behaviour Management: Definitions, Objectives and Word Pictures of the Preschool Child](#behav_ch21_definitions_word_pictures) - *Behaviour Management*
-80. [Factors Influencing Child Behaviour in the Dental Office and the Role of the Dentist](#behav_ch21_factors_dentist_role) - *Behaviour Management*
-81. [Maternal Influence, Parental Presence and Parent-Child Separation](#behav_ch21_maternal_influence) - *Behaviour Management*
-82. [Classification of Child Behaviour in the Dental Office: Frankl, Wright, Lampshire, Wilson and Pinkham](#behav_ch21_classification_behaviour) - *Behaviour Management*
-83. [Behaviour Management Techniques: Classification, Preappointment Modification, Communication and Tell-Show-Do](#behav_ch21_communication_tsd) - *Behaviour Management*
-84. [Behaviour Modification: Desensitization, Modeling, Behaviour Shaping, Contingency Management and Retraining](#behav_ch21_behaviour_modification) - *Behaviour Management*
-85. [Distraction, Coping, Audio Analgesia, Biofeedback, Humor and Hypnosis](#behav_ch21_distraction_coping_hypnosis) - *Behaviour Management*
-86. [Voice Control, Hand Over Mouth Exercise and Protective Stabilization](#behav_ch21_voice_control_home_restraint) - *Behaviour Management*
-87. [Conscious Sedation: Definitions, Objectives, Patient Selection and Clinical Guidelines](#behav_ch22_definitions_guidelines) - *Behaviour Management*
-88. [Routes of Conscious Sedation and Table of Oral, Intramuscular and Intravenous Agents](#behav_ch22_routes_sedation) - *Behaviour Management*
-89. [Nitrous Oxide-Oxygen Inhalation Sedation (Relative Analgesia)](#behav_ch22_nitrous_oxide) - *Behaviour Management*
-90. [Drugs Used for Conscious Sedation: Opioids, Benzodiazepines, Barbiturates, Chloral Hydrate, Propofol and Ketamine](#behav_ch22_sedative_drugs) - *Behaviour Management*
-91. [Reversal Agents and Complications of Moderate and Deep Sedation](#behav_ch22_reversal_complications) - *Behaviour Management*
-92. [General Anesthesia and Premedication for the Child Dental Patient](#behav_ch22_general_anesthesia) - *Behaviour Management*
-93. [The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations](#behav_ch23_dentally_handicapped_shcn) - *Behaviour Management*
-94. [Behavior Management of the Child with Mental Retardation and Cerebral Palsy](#behav_ch23_mental_retardation_cerebral_palsy) - *Behaviour Management*
-95. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
-96. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
-97. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
-98. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
-99. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
-100. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
-101. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
-102. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
-103. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
-104. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
-105. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
-106. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
-107. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
-108. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
-109. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
-110. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
-111. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
-112. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
-113. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
-114. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
-115. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
-116. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
-117. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
-118. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
-119. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
-120. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
-121. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
-122. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
-123. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
-124. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
-125. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
-126. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
-127. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
-128. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
-129. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
-130. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
-131. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
-132. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
-133. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
-134. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
-135. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
-136. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
-137. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
-138. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
-139. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
-140. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
-141. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
-142. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
-143. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
-144. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
-145. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
-146. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
-147. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
-148. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
-149. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
-150. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
-151. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
-152. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
-153. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
-154. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
-155. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
-156. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
-157. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
-158. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
-159. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
-160. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
-161. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
-162. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
-163. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
-164. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
-165. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
-166. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
-167. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
-168. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
-169. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
-170. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
-171. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
-172. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
-173. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
-174. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
-175. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
-176. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
-177. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
-178. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
-179. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
-180. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
-181. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
-182. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
-183. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
-184. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
-185. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
-186. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
-187. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
-188. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
-189. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
-190. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
-191. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
-192. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
-193. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
-194. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
-195. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
-196. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
-197. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
-198. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-199. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
-200. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
-201. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
-202. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
-203. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
-204. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
-205. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
-206. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
-207. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
-208. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
-209. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
-210. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
-211. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
-212. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
-213. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-214. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
-215. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
-216. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
-217. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
-218. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
-219. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
-220. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
-221. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
-222. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
-223. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
-224. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
-225. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
-226. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
-227. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
-228. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
-229. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
-230. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
-231. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
-232. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
-233. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
-234. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
-235. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
-236. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
-237. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
-238. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
-239. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
-240. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
-241. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
-242. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
-243. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
-244. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
-245. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
-246. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
-247. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
-248. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
-249. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
-250. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-251. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
-252. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
-253. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
-254. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
-255. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
-256. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
-257. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
-258. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-259. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-260. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-261. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-262. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-263. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-264. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-265. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-266. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-267. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-268. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-269. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-270. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-271. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-272. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
-273. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
-274. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
-275. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
-276. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
-277. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
-278. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
-279. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
-280. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
-281. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
-282. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
-283. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
-284. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
-285. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-286. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-287. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-288. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-289. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-290. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-291. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-292. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
-293. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
-294. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
-295. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
-296. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
-297. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
-298. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-299. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-300. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-301. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-302. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
-303. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
-304. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
-305. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
-306. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
-307. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
-308. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
-309. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
-310. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
-311. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
-312. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
-313. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
-314. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
-315. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
-316. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
-317. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
-318. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
-319. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
-320. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
-321. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
-322. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
-323. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
-324. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
-325. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
-326. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
-327. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
-328. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
-329. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
-330. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
-331. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
-332. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
-333. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
-334. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
-335. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
-336. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
-337. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
-338. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
-339. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
-340. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
-341. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
-342. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
-343. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
-344. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
-345. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
-346. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
-347. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
-348. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
-349. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
-350. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+24. [Tooth Identification: Names, Traits and Dental Formula](#dx_ch07_traits_formula) - *Diagnosis and Radiology*
+25. [Tooth Numbering Systems](#dx_ch07_numbering_systems) - *Diagnosis and Radiology*
+26. [Developmental Milestones: Gross and Fine Motor](#growth_ch10_motor_milestones) - *Growth and Development*
+27. [Language, Social and Emotional Milestones](#growth_ch10_language_social) - *Growth and Development*
+28. [Neonatal Reflexes and Developmental Red Flags](#growth_ch10_reflexes_red_flags) - *Growth and Development*
+29. [Age-wise Developmental Chart: Birth to 6 Years](#growth_ch10_age_chart) - *Growth and Development*
+30. [School Period, Puberty and Prediction of Adult Size](#growth_ch10_puberty_prediction) - *Growth and Development*
+31. [Growth and Development: Definitions, Bone Growth and Enlow's Principles](#growth_ch11_definitions_principles) - *Growth and Development*
+32. [Genetic, Cartilaginous and Sutural Theories of Growth](#growth_ch11_genetic_scott_sicher) - *Growth and Development*
+33. [Functional Matrix Concept (Moss Hypothesis)](#growth_ch11_functional_matrix) - *Growth and Development*
+34. [Van Limborgh's Concept, Cybernetics and Neurotrophism](#growth_ch11_limborgh_cybernetics) - *Growth and Development*
+35. [Prenatal Growth: Periods of Ovum, Embryo and Fetus](#growth_ch12_prenatal_periods) - *Growth and Development*
+36. [Development of the Face, Lips, Eyes, Tongue and Palate](#growth_ch12_face_palate) - *Growth and Development*
+37. [Prenatal and Postnatal Growth of the Maxilla](#growth_ch12_maxilla) - *Growth and Development*
+38. [Prenatal and Postnatal Growth of the Mandible and TMJ](#growth_ch12_mandible) - *Growth and Development*
+39. [Neonatal Skeleton, Skull, Fontanelles and Body Proportions](#growth_ch12_neonatal_skull) - *Growth and Development*
+40. [The Newborn: Face, Mouth, External Features and Reflexes](#growth_ch12_newborn_features) - *Growth and Development*
+41. [Factors Affecting Growth and Development](#growth_ch13_factors) - *Growth and Development*
+42. [Growth Pattern, Variability, Timing and Scammon's Curves](#growth_ch13_pattern_scammon) - *Growth and Development*
+43. [Growth Spurts and Tweed's Growth Trends](#growth_ch13_spurts_trends) - *Growth and Development*
+44. [Methods of Studying Growth](#growth_ch13_methods) - *Growth and Development*
+45. [Growth Assessment: Chronologic, Somatotypic, Height, Sexual and Facial Age](#growth_ch13_assessment_ages) - *Growth and Development*
+46. [Skeletal Age and Hand-Wrist Radiographs](#growth_ch13_skeletal_age) - *Growth and Development*
+47. [Dental Age: Nolla, Gron and Moorrees, and Demirjian Methods](#growth_ch13_dental_age) - *Growth and Development*
+48. [Growth Prediction, Computerized Forecasting and VTO](#growth_ch13_forecasting) - *Growth and Development*
+49. [Evolution of Dentition and Development of Teeth](#dent_ch14_evolution_development) - *Developing Dentition*
+50. [Tooth Eruption: Definitions, Phases and Tissue Changes](#dent_ch14_eruption_phases) - *Developing Dentition*
+51. [Theories of Tooth Eruption and Eruption Rhythm](#dent_ch14_eruption_theories) - *Developing Dentition*
+52. [Shedding of Deciduous Teeth](#dent_ch14_shedding) - *Developing Dentition*
+53. [Chronology of the Human Dentition](#dent_ch14_chronology) - *Developing Dentition*
+54. [Dental Age and Factors Affecting Development of the Dentition](#dent_ch14_dental_age_factors) - *Developing Dentition*
+55. [Teething: History, Signs and Symptoms](#dent_ch15_teething_signs) - *Developing Dentition*
+56. [Management of Teething](#dent_ch15_teething_management) - *Developing Dentition*
+57. [Eruption Hematoma, Eruption Sequestrum and Other Teething Problems](#dent_ch15_eruption_problems) - *Developing Dentition*
+58. [Natal and Neonatal Teeth](#dent_ch15_natal_neonatal) - *Developing Dentition*
+59. [Predentate Period and Gum Pads](#dent_ch16_gum_pads) - *Developing Dentition*
+60. [Primary Dentition: Features, Spacing and Arch Dimensions](#dent_ch16_primary_dentition) - *Developing Dentition*
+61. [Terminal Planes and Establishment of the First Permanent Molar Relation](#dent_ch16_terminal_planes) - *Developing Dentition*
+62. [Mixed Dentition: Transitional Periods, Incisor Liability and Leeway Space](#dent_ch16_mixed_dentition) - *Developing Dentition*
+63. [Ugly Duckling Stage and Self-Correcting Anomalies](#dent_ch16_self_correcting) - *Developing Dentition*
+64. [Permanent Dentition and Andrews' Six Keys of Occlusion](#dent_ch16_permanent_andrews) - *Developing Dentition*
+65. [Morphology of Primary Incisors and Canines](#dent_ch17_anterior_morphology) - *Developing Dentition*
+66. [Morphology of Primary Molars](#dent_ch17_molar_morphology) - *Developing Dentition*
+67. [Developmental Disturbances: Number and Size of Teeth](#dent_ch17_number_size) - *Developing Dentition*
+68. [Developmental Disturbances: Shape of Teeth](#dent_ch17_shape) - *Developing Dentition*
+69. [Developmental Disturbances: Structure of Teeth](#dent_ch17_structure) - *Developing Dentition*
+70. [Child Psychology: Definitions, Aims, Classification of Theories and Approaches](#behav_ch18_definitions_theories) - *Behaviour Management*
+71. [Freud's Psychoanalytic (Psychosexual) Theory](#behav_ch18_freud) - *Behaviour Management*
+72. [Erikson's Psychosocial Theory (Theory of Developmental Tasks)](#behav_ch18_erikson) - *Behaviour Management*
+73. [Piaget's Theory of Cognitive Development](#behav_ch18_piaget) - *Behaviour Management*
+74. [Learning Theories: Classical Conditioning, Operant Conditioning and Social Learning](#behav_ch18_learning_theories) - *Behaviour Management*
+75. [Maslow's Hierarchy of Needs, Mahler's Theory and Comparison of Psychological Theories](#behav_ch18_maslow_mahler) - *Behaviour Management*
+76. [Emotional Development in Children: Emotions, Types of Cry and Anger](#behav_ch19_emotions) - *Behaviour Management*
+77. [Fear, Anxiety and Phobia: Definitions, Fear-related Patterns, Types and Development](#behav_ch19_fear_anxiety_phobia) - *Behaviour Management*
+78. [Dental Fear: Etiology, Determinants, Prevalence and Management](#behav_ch19_dental_fear) - *Behaviour Management*
+79. [Self-report Dental Anxiety Scales: DAS, MDAS, DFS, CFSS-DS, DAQ and STAI](#behav_ch20_self_report_scales) - *Behaviour Management*
+80. [Observational and Picture Scales: Venham, Facial Image Scale, Smiley Faces, Anxiety Thermometer and Dental Fear Picture Test](#behav_ch20_observational_picture_scales) - *Behaviour Management*
+81. [Behaviour Management: Definitions, Objectives and Word Pictures of the Preschool Child](#behav_ch21_definitions_word_pictures) - *Behaviour Management*
+82. [Factors Influencing Child Behaviour in the Dental Office and the Role of the Dentist](#behav_ch21_factors_dentist_role) - *Behaviour Management*
+83. [Maternal Influence, Parental Presence and Parent-Child Separation](#behav_ch21_maternal_influence) - *Behaviour Management*
+84. [Classification of Child Behaviour in the Dental Office: Frankl, Wright, Lampshire, Wilson and Pinkham](#behav_ch21_classification_behaviour) - *Behaviour Management*
+85. [Behaviour Management Techniques: Classification, Preappointment Modification, Communication and Tell-Show-Do](#behav_ch21_communication_tsd) - *Behaviour Management*
+86. [Behaviour Modification: Desensitization, Modeling, Behaviour Shaping, Contingency Management and Retraining](#behav_ch21_behaviour_modification) - *Behaviour Management*
+87. [Distraction, Coping, Audio Analgesia, Biofeedback, Humor and Hypnosis](#behav_ch21_distraction_coping_hypnosis) - *Behaviour Management*
+88. [Voice Control, Hand Over Mouth Exercise and Protective Stabilization](#behav_ch21_voice_control_home_restraint) - *Behaviour Management*
+89. [Conscious Sedation: Definitions, Objectives, Patient Selection and Clinical Guidelines](#behav_ch22_definitions_guidelines) - *Behaviour Management*
+90. [Routes of Conscious Sedation and Table of Oral, Intramuscular and Intravenous Agents](#behav_ch22_routes_sedation) - *Behaviour Management*
+91. [Nitrous Oxide-Oxygen Inhalation Sedation (Relative Analgesia)](#behav_ch22_nitrous_oxide) - *Behaviour Management*
+92. [Drugs Used for Conscious Sedation: Opioids, Benzodiazepines, Barbiturates, Chloral Hydrate, Propofol and Ketamine](#behav_ch22_sedative_drugs) - *Behaviour Management*
+93. [Reversal Agents and Complications of Moderate and Deep Sedation](#behav_ch22_reversal_complications) - *Behaviour Management*
+94. [General Anesthesia and Premedication for the Child Dental Patient](#behav_ch22_general_anesthesia) - *Behaviour Management*
+95. [The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations](#behav_ch23_dentally_handicapped_shcn) - *Behaviour Management*
+96. [Behavior Management of the Child with Mental Retardation and Cerebral Palsy](#behav_ch23_mental_retardation_cerebral_palsy) - *Behaviour Management*
+97. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
+98. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
+99. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
+100. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
+101. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
+102. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
+103. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
+104. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
+105. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
+106. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
+107. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
+108. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
+109. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
+110. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
+111. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
+112. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
+113. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
+114. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
+115. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
+116. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
+117. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
+118. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
+119. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
+120. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
+121. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
+122. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
+123. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
+124. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
+125. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
+126. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
+127. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
+128. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
+129. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
+130. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
+131. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
+132. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
+133. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
+134. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
+135. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
+136. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
+137. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
+138. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
+139. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
+140. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
+141. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
+142. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
+143. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
+144. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
+145. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
+146. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
+147. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
+148. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
+149. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
+150. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
+151. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
+152. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
+153. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
+154. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
+155. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
+156. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
+157. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
+158. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
+159. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
+160. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
+161. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
+162. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
+163. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
+164. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
+165. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
+166. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
+167. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
+168. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
+169. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
+170. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
+171. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
+172. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
+173. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
+174. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
+175. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
+176. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
+177. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
+178. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
+179. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
+180. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
+181. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
+182. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
+183. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
+184. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
+185. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
+186. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
+187. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
+188. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
+189. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
+190. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
+191. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
+192. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
+193. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
+194. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
+195. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
+196. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
+197. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
+198. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
+199. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
+200. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
+201. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+202. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+203. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+204. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+205. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+206. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+207. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
+208. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
+209. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
+210. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
+211. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
+212. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
+213. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
+214. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
+215. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
+216. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+217. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+218. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
+219. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
+220. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
+221. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
+222. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
+223. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
+224. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
+225. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
+226. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
+227. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
+228. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
+229. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
+230. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
+231. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
+232. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
+233. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
+234. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
+235. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
+236. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
+237. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
+238. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
+239. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
+240. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
+241. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
+242. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
+243. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
+244. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
+245. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
+246. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
+247. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
+248. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
+249. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
+250. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
+251. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
+252. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
+253. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+254. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+255. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+256. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+257. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
+258. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
+259. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
+260. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
+261. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+262. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+263. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+264. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+265. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+266. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+267. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+268. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+269. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+270. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+271. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+272. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+273. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+274. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
+275. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
+276. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
+277. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
+278. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
+279. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
+280. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
+281. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
+282. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
+283. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
+284. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
+285. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
+286. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
+287. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+288. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+289. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+290. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+291. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+292. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+293. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+294. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
+295. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
+296. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
+297. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
+298. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
+299. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
+300. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+301. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+302. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+303. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+304. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
+305. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
+306. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
+307. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
+308. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
+309. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
+310. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
+311. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
+312. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
+313. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
+314. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
+315. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
+316. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
+317. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
+318. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
+319. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
+320. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
+321. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
+322. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
+323. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
+324. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
+325. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
+326. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
+327. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
+328. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
+329. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
+330. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
+331. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
+332. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
+333. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
+334. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
+335. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
+336. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
+337. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
+338. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
+339. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
+340. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
+341. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
+342. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
+343. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
+344. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
+345. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
+346. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
+347. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
+348. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
+349. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
+350. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
+351. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
+352. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -4112,6 +4114,354 @@ Draw a **staircase of six phases** from emergency to maintenance, with one examp
 - Who agrees to premedication in a medically ill child? (Answer: The pediatrician or physician [TOP p19].)
 - What is assessed after the plan is complete? (Answer: Prevention, restorations, tooth guidance, behavior management, follow-up [TOP p23-25].)
 - What are therapeutic and surgical diagnosis? (Answer: Diagnosis reached through initial clinical management [TOP p24].)
+
+
+---
+
+<a id='dx_ch07_traits_formula'></a>
+## Tooth Identification: Names, Traits and Dental Formula
+**Category:** Diagnosis and Radiology | **Standard:** Short Notes Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Name a tooth in this order: dentition, arch, quadrant, tooth name (TPD4 Reference, p92).
+- Trait: a distinguishing feature, characteristic, or an attribute (TPD4 p92).
+- Four traits: set, arch, class, type (TPD4 p92-93).
+- Premolars have no set trait; canines have no type trait (TPD4 p92-93).
+- Primary formula I 2/2 C 1/1 M 2/2; permanent I 2/2 C 1/1 P 2/2 M 3/3 (TPD4 p93).
+- The formula shows one side only; double it for the total (TPD4 p93).
+
+> [!TIP]
+> **Clinical Pearl:** Premolars lack a set trait because the primary dentition has none; canines lack a type trait because each quadrant has only one (TPD4 p92-93).
+
+> [!NOTE]
+> **Layman's Intuition — Sorting Letters:**
+> A sorter reads the country, then the city, the street and the house. Set, arch, class and type traits narrow down a tooth in the same way.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Trait categories (*TPD4 questionnaire, p99*); (b) Mammalian dental formula (*TPD4 questionnaire, p99*).
+* **Brief Answers (2 Marks each):** (1) Define trait; (2) Set trait; (3) Type trait; (4) Dental formula of the primary dentition; (5) Order for naming a tooth; (6) Origin of the word "molar".
+
+
+#### 2. Naming a Tooth
+
+**Order to follow** *(TPD4 p92)*
+
+1. **Dentition:** deciduous or permanent.
+2. **Arch:** maxillary or mandibular.
+3. **Quadrant:** right or left.
+4. **Tooth name:** incisor and so on.
+
+Example: permanent mandibular right second premolar *(TPD4 p97)*.
+
+**Origin of the names, all from Latin** *(TPD4 p92)*
+
+| Name | Latin word | Meaning and function |
+| :--- | :--- | :--- |
+| **Incisor** | *incidere* | To cut into: incising and nipping |
+| **Canine** | *canis* | Dog, hound: prominent teeth of the family Canidae |
+| **Premolar** | - | Position in relation to the molars; **bicuspid**, as it commonly has two cusps |
+| **Molar** | *molaris* | Millstone: triturating by substantial occlusal surfaces |
+
+
+#### 3. Trait Categories
+
+> **Trait:** "A trait can be defined as a distinguishing feature, characteristic, or an attribute." *(TPD4 p92)*
+
+| Trait | Distinguishes | Example *(TPD4 p92-93)* | Exception |
+| :--- | :--- | :--- | :--- |
+| **Set (dentition) trait** | Primary from permanent dentition | Primary central incisors are wider mesiodistally than cervicoincisally | **Premolars** have none: they do not appear in the primary dentition |
+| **Arch trait** | Maxillary from mandibular arch | Maxillary incisors are larger; maxillary molars are wider buccolingually, mandibular molars wider mesiodistally | - |
+| **Class trait** | Incisors, canines, premolars, molars | Incisors have cutting edges; canines pointed cusps for tearing; premolar cusps for grinding; molars flat cusps for chewing | - |
+| **Type trait** | Teeth **within** a class | Central from lateral incisor; first, second and third molars | **Canine** has none: single in each quadrant (printed "each arch") |
+
+TPD4 prints that type traits are for "interclass" differentiation; the examples are within one class, so read intraclass *(extra)*.
+
+
+#### 4. Dental Formula
+
+The **denomination and number of teeth** of mammals are expressed by a formula. Each tooth is an initial letter; the **maxillary** teeth stand above the line and the **mandibular** below. It gives **one side** only, so the total is **doubled** *(TPD4 p93)*.
+
+*(TPD4 Table 7.1, p93; read from page image. Totals are worked out here, extra.)*
+
+| Mammal | I | C | P | M | Total (extra) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Human, primary** | 2/2 | 1/1 | - | 2/2 | **20** |
+| **Human, permanent** | 2/2 | 1/1 | 2/2 | 3/3 | **32** |
+| Apes | 2/2 | 1/1 | 2/2 | 3/3 | 32 |
+| Monkeys | 2/2 | 1/1 | 3/3 | 3/3 | 36 |
+| Dogs | 3/3 | 1/1 | 4/4 | 2/3 | 42 |
+| Cats | 3/3 | 1/1 | 3/2 | 1/1 | 30 |
+| Cows | 0/3 | 0/1 | 3/3 | 3/3 | 32 |
+| Horses | 3/3 | 1/1 | 4/4 | 3/3 | 44 |
+| Rabbits | 2/1 | 0/0 | 3/2 | 3/3 | 28 |
+| Elephants | 1/0 | 0/0 | DM 3/3 | 3/3 | 26 |
+| Rats | 1/1 | 0/0 | 0/0 | 3/3 | 16 |
+
+**Facts in the box** *(TPD4 p93)*
+
+* Elephants have **deciduous molars** (DM) and **no premolars**. Tusks are **central incisors**, about 440 lb.
+* Teeth of **shrews** wear out earliest: they feed every 1-2 h.
+* **Whales** have no teeth (as printed; this is true of baleen whales only, *extra*).
+
+
+#### 5. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which tooth has no set trait? Premolar. No type trait? Canine *(TPD4 p92-93)*.
+* **Catch question:** why is P missing from the primary formula? There are no primary premolars; primary molars are replaced by premolars *(second part extra)*.
+* **Catch question:** another name for the set trait? Dentition trait *(TPD4 p92)*.
+
+
+#### 6. Must-Draw Diagram: Four Traits
+
+Draw a **narrowing funnel**: set, arch, class, type, with the question each answers and one example. Write both human formulas below. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Class Trait versus Type Trait (TPD4 p92-93)
+
+| Feature | Class trait | Type trait |
+| --- | --- | --- |
+| Separates | Incisor, canine, premolar, molar | Teeth inside one class |
+| Example | Cutting edge versus pointed cusp | Central versus lateral incisor |
+| Not applicable to | - | Canine |
+
+
+##### Primary versus Permanent Formula (TPD4 p93)
+
+| Feature | Primary | Permanent |
+| --- | --- | --- |
+| Formula | I 2/2 C 1/1 M 2/2 | I 2/2 C 1/1 P 2/2 M 3/3 |
+| Premolars | None | Two in each quadrant |
+| Total | 20 | 32 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Funnel of set, arch, class and type traits with examples, and the two human dental formulas.
+
+
+### High-Yield Viva Voce Pearls
+- In what order is a tooth named? (Answer: Dentition, arch, quadrant, tooth name [TPD4 p92].)
+- Define trait. (Answer: A distinguishing feature, characteristic, or an attribute [TPD4 p92].)
+- Name the trait categories. (Answer: Set, arch, class, type [TPD4 p92-93].)
+- What is a set trait? (Answer: It distinguishes primary from permanent dentition [TPD4 p92].)
+- Give an example of a set trait. (Answer: Primary central incisors are wider mesiodistally than cervicoincisally [TPD4 p92].)
+- Which teeth have no set trait? (Answer: Premolars [TPD4 p92].)
+- Give an arch trait of molars. (Answer: Maxillary wider buccolingually, mandibular wider mesiodistally [TPD4 p92].)
+- Which tooth has no type trait? (Answer: Canine [TPD4 p93].)
+- Primary dental formula? (Answer: I 2/2 C 1/1 M 2/2 [TPD4 p93].)
+- Permanent dental formula? (Answer: I 2/2 C 1/1 P 2/2 M 3/3 [TPD4 p93].)
+- Why is the formula doubled? (Answer: It shows one side only [TPD4 p93].)
+- What are elephant tusks? (Answer: Central incisors [TPD4 p93].)
+- Meaning of molaris? (Answer: Millstone [TPD4 p92].)
+- Why are premolars called bicuspids? (Answer: They commonly possess two cusps [TPD4 p92].)
+
+
+---
+
+<a id='dx_ch07_numbering_systems'></a>
+## Tooth Numbering Systems
+**Category:** Diagnosis and Radiology | **Standard:** Long Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Zsigmondy, Vienna, 1861: first comprehensive system; permanent 1-8, primary A-E, with quadrant lines (TPD4 Reference, p93-94).
+- Corydon Palmer, Ohio, presented the same system in 1870 (TPD4 p93).
+- Viktor Haderup, Denmark: plus for one jaw and minus for the other (TPD4 p93).
+- Universal: Julius Parreidt, 1882; permanent 1-32, primary A-T (TPD4 p93, p96).
+- FDI two-digit: Dr Jochen Viohl, Berlin; introduced in 1970 (TPD4 p93, p95).
+- FDI quadrants: permanent 1-4, primary 5-8, clockwise from the upper right (TPD4 p95; TOP Reference, p16).
+- Universal A, J, K, T are second molars; E, F, O, P are central incisors (TPD4 p96).
+
+> [!TIP]
+> **Clinical Pearl:** Say FDI digits separately: the permanent canines are one-three, two-three, three-three and four-three (TPD4 p95).
+
+> [!NOTE]
+> **Layman's Intuition — Hotel Rooms:**
+> Room 36 is floor 3, room 6: that is FDI. Numbering every room from 1 to 32 through the whole hotel is the Universal system.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the tooth numbering systems with their advantages and disadvantages.
+* **Short Notes (5 Marks each):** (a) Zsigmondy-Palmer system; (b) Universal system; (c) FDI system (*all in the TPD4 questionnaire, p99*).
+* **Brief Answers (2 Marks each):** (1) FDI code of the primary upper left canine; (2) Haderup system; (3) Universal letters of primary central incisors; (4) Disadvantage of the Palmer notation; (5) Who proposed the two-digit system?
+
+
+#### 2. Need for a Coding System
+
+*(TPD4 p92, p97)*
+
+* Full names are precise but **lengthy and cumbersome** in a busy clinic.
+* Two motives: **conserve energy** and communicate briefly; **computerize** growing masses of data.
+* Example: "permanent mandibular right second premolar" is simply **no. 29** (Universal) or **no. 45** (FDI).
+* Globalization needs **standardization**: everyone uses the same rules.
+
+
+#### 3. History
+
+*(TPD4 p93, p95-96)*
+
+| Year | Event |
+| :--- | :--- |
+| **1861** | **Adolf Zsigmondy**, Vienna: first comprehensive system, eight teeth in each quadrant |
+| **1870** | **Corydon Palmer**, Ohio, presents the same system to the ADA as his own. Zsigmondy's article then appears in the British Journal of Dental Science |
+| **1882** | **Julius Parreidt**, Germany: consecutive counting, the Universal system |
+| **1889** | Zsigmondy's work presented at the International Dental Congress, Paris |
+| **1891** | Palmer writes a complete article for recognition; it is never made official |
+| **1947** | Committee on nomenclature recommends the 1-8 quadrant system, primary teeth A-E |
+| **1968** | FDI two-digit system developed by **Dr Jochen Viohl**, Berlin |
+| **1970** | Passed as a resolution of the FDI General Assembly, **Bucharest, Romania** |
+| **1975** | ADA Council on Dental Care Programs adopts the Universal system, April 18 |
+
+**Viktor Haderup**, a Danish dentist, added **"+" and "-"** beside the tooth number to designate the jaws. (Plus for the upper and minus for the lower jaw, *extra*.) None of the modifications lasted.
+
+**Dates that do not agree in the book:** ADA endorsement is 1968 in one line and April 18, 1975 in another *(both p96)*. The reference list dates Zsigmondy's British article 1874, while the text says 1870 *(p93, p99)*.
+
+
+#### 4. Zsigmondy-Palmer System
+
+*(TPD4 p93-95; Figs 7.1 and 7.2 read from page image)*
+
+* The most popular system for much of the 20th century. Also called the **angular, grid or quadrant system**.
+* An **L-shaped mark** shows the quadrant: the **vertical line is the midline**, the **horizontal line the occlusal plane**.
+* **Permanent:** 1 central incisor, 2 lateral incisor, 3 canine, 4 first premolar, 5 second premolar, 6 first molar, 7 second molar, 8 third molar (*dens sapientiae*, wisdom tooth).
+* **Primary:** A central incisor, B lateral incisor, C canine, D first molar, E second molar.
+
+| | Right | Left |
+| :--- | :--- | :--- |
+| **Upper permanent** | 8 7 6 5 4 3 2 1 | 1 2 3 4 5 6 7 8 |
+| **Lower permanent** | 8 7 6 5 4 3 2 1 | 1 2 3 4 5 6 7 8 |
+| **Upper primary** | E D C B A | A B C D E |
+| **Lower primary** | E D C B A | A B C D E |
+
+* Some systems use lower-case letters or **Roman numerals I-V** for primary teeth. Roman numerals confuse, as they have also been used for permanent quadrants.
+
+**Advantage:** easy to sketch. **Disadvantage:** tedious to **type or verbalize**.
+
+
+#### 5. FDI Two-Digit System
+
+*(TPD4 p95-96; TOP p16)*
+
+* By **Dr Jochen Viohl** of Berlin, through a "Special Committee on Uniform Dental Recording". Used all over the world except by dentists of the United States.
+* **First digit = quadrant. Second digit = position**, counted from the front to the back.
+* Quadrants run **clockwise from the upper right**, viewing the subject from the front. Most dentists are right handed, so quadrant 1 is closest to them.
+
+| Quadrant | Permanent | Primary |
+| :--- | :--- | :--- |
+| **Upper right** | 1: 18 17 16 15 14 13 12 11 | 5: 55 54 53 52 51 |
+| **Upper left** | 2: 21 22 23 24 25 26 27 28 | 6: 61 62 63 64 65 |
+| **Lower left** | 3: 31 32 33 34 35 36 37 38 | 7: 71 72 73 74 75 |
+| **Lower right** | 4: 48 47 46 45 44 43 42 41 | 8: 85 84 83 82 81 |
+
+**Pronounce the digits separately:** "one-three", not "thirteen".
+
+**Advantages** *(TPD4 p95)*
+
+1. Simple to understand and to teach.
+2. Easy to pronounce in conversation and dictation.
+3. Readily communicable in print.
+4. Easy to translate into computer output.
+5. Easily adapted to standard charts used in general practice.
+
+**Why primary teeth got 5-8 although they develop first:** they function for a short time, so most dental data would concern permanent teeth *(TPD4 p95)*.
+
+
+#### 6. Universal System
+
+*(TPD4 p96; Figs 7.5 and 7.6 read from page image)*
+
+* Proposed by **Julius Parreidt** (also printed "Perreidt") in 1882, who disliked the repetition of 1-8 in all four quadrants. It did not cover primary teeth and he abandoned it in **2 months** *(p93)*.
+* A **misnomer**: it is used only in the United States.
+* **Permanent 1-32:** start at the upper right third molar (1), go to the upper left third molar (16), drop to the lower left third molar (17), end at the lower right third molar (32).
+* **Primary A-T:** same path.
+
+| | Right | Left |
+| :--- | :--- | :--- |
+| **Upper permanent** | 1 2 3 4 5 6 7 8 | 9 10 11 12 13 14 15 16 |
+| **Lower permanent** | 32 31 30 29 28 27 26 25 | 24 23 22 21 20 19 18 17 |
+| **Upper primary** | A B C D E | F G H I J |
+| **Lower primary** | T S R Q P | O N M L K |
+
+**Memory aid:** **A, J, K, T** are the second molars; **E, F, O, P** the central incisors.
+
+**Alternative for primary teeth:** 1d to 20d along the same path *(TPD4 Fig. 7.7, p97)*.
+
+**Advantage:** ease of computerization. **Disadvantage:** no anatomic parallel *(TPD4 p96)*.
+
+
+#### 7. All Systems Side by Side
+
+*(TPD4 Figs 7.7 and 7.8, p97-98; read from page image)*
+
+| Tooth | FDI | Palmer | Universal |
+| :--- | :--- | :--- | :--- |
+| Permanent upper right first molar | 16 | 6, upper right | 3 |
+| Permanent upper left central incisor | 21 | 1, upper left | 9 |
+| Permanent lower left first molar | 36 | 6, lower left | 19 |
+| Permanent lower right second premolar | 45 | 5, lower right | 29 |
+| Primary upper right second molar | 55 | E, upper right | A (1d) |
+| Primary upper left canine | 63 | C, upper left | H (8d) |
+| Primary lower left first molar | 74 | D, lower left | L (12d) |
+| Primary lower right central incisor | 81 | A, lower right | P (16d) |
+
+**Conclusion** *(TPD4 p97)*: FDI seems to be the solution. The Universal system remains as a US parallel. More journals require FDI.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** is the Universal system universal? No, only the USA *(TPD4 p96)*.
+* **Catch question:** tooth E? Palmer: any primary second molar, by its quadrant. Universal: upper right primary central incisor *(TPD4 p94, p96)*.
+* **Catch question:** tooth 28? FDI: upper left third molar. Universal: lower right first premolar *(TPD4 p98)*.
+
+
+#### 9. Must-Draw Diagram: Numbering Grids
+
+Draw a **cross for each system** (Palmer, FDI, Universal), permanent and primary, with an arrow for the direction of counting. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Zsigmondy-Palmer versus FDI versus Universal (TPD4 p93-97)
+
+| Feature | Zsigmondy-Palmer | FDI | Universal |
+| --- | --- | --- | --- |
+| Author | Zsigmondy 1861; Palmer 1870 | Viohl; introduced 1970 | Parreidt 1882 |
+| Permanent | 1-8 with quadrant mark | 11-48 | 1-32 |
+| Primary | A-E with quadrant mark | 51-85 | A-T |
+| Advantage | Easy to sketch | Simple, spoken, printed, computerized | Computerized |
+| Disadvantage | Hard to type or say | Primary quadrants numbered 5-8, an oddity | No anatomic parallel |
+| Use | Popular for much of the 20th century | Worldwide | United States |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Quadrant crosses for the Palmer, FDI and Universal systems, permanent and primary, with the direction of counting.
+
+
+### High-Yield Viva Voce Pearls
+- Who gave the first comprehensive tooth numbering system? (Answer: Adolf Zsigmondy of Vienna, 1861 [TPD4 p93].)
+- Who claimed the same system in America? (Answer: Corydon Palmer, 1870 [TPD4 p93].)
+- What do the lines of the Palmer mark mean? (Answer: Vertical is the midline, horizontal the occlusal plane [TPD4 p94].)
+- Other names of the Palmer system? (Answer: Angular, grid or quadrant system [TPD4 p94].)
+- Disadvantage of the Palmer notation? (Answer: Tedious to type or verbalize [TPD4 p94].)
+- What did Haderup add? (Answer: Plus and minus signs to designate the jaws [TPD4 p93].)
+- Who developed the FDI system? (Answer: Dr Jochen Viohl of Berlin; introduced in 1970 [TPD4 p93, p95].)
+- What do the two digits mean? (Answer: First the quadrant, second the position of the tooth from front to back [TPD4 p95].)
+- Quadrant numbers for primary teeth? (Answer: 5 upper right, 6 upper left, 7 lower left, 8 lower right [TPD4 p95; TOP p16].)
+- Why were primary quadrants given 5 to 8? (Answer: Primary teeth function for a short time, so most data would concern permanent teeth [TPD4 p95].)
+- Give the advantages of FDI. (Answer: Simple, easy to pronounce, communicable in print, computer friendly, fits standard charts [TPD4 p95].)
+- Who proposed the Universal system? (Answer: Julius Parreidt, 1882 [TPD4 p96].)
+- Universal number of the lower left third molar? (Answer: 17 [TPD4 p96].)
+- Universal letters of the primary second molars? (Answer: A, J, K, T [TPD4 p96].)
+- Universal letters of the primary central incisors? (Answer: E, F, O, P [TPD4 p96].)
+- FDI and Universal codes of the primary upper left canine? (Answer: 63 and H [TPD4 p97].)
+- How do you say 13 in FDI? (Answer: One-three [TPD4 p95].)
 
 
 ---
@@ -63346,6 +63696,7 @@ Draw a **face with labels**: ocular, orbital, nasal, auricular, midfacial, skull
 - Pedodontic clinic: 4-5 compartments, horse-shoe traffic, operatory last; bright colors (TPD4) or neutral walls (TOP); 1-2 mirrors; I messages; knob 5 ft; supine, feet up; never bribe (TPD4 p57-62; TOP p36-41).
 - Practice management: MQFD; SWOT; NP = TO - OE; Blake-Mouton grid; Theory X and Y; Porter's five forces; four interaction models; morning visit under 30 min; five treatment steps; consent in local language (TPD4 p63-76; TOP p36-40).
 - Oral examination: child asked first, own words; forceps and TMJ; three heads, faces, profiles; opening 40-45 mm; Plaque Index 1964 and Gingival Index 0-3; six phases (TPD4) or five (TOP); recall 3-6 months (TPD4 p81-91; TOP p13-25).
+- Tooth numbering: Zsigmondy 1861, Palmer 1870, Parreidt 1882 Universal 1-32 and A-T, Viohl FDI 1970 with quadrants 1-4 and 5-8; traits: set, arch, class, type (TPD4 p92-98).
 
 > [!TIP]
 > **Clinical Pearl:** Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.
@@ -64610,6 +64961,21 @@ Draw a **face with labels**: ocular, orbital, nasal, auricular, midfacial, skull
 | **Recall** | 1 week to 6 months or 1 year (TPD4); 3-6 months (TOP) | TPD4 p90; TOP p19 |
 
 
+#### 68. Master Matrix: Teeth Identification and Numbering Systems (Chapter 7)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Order of naming** | Dentition, arch, quadrant, tooth | TPD4 p92 |
+| **Traits** | Set (not premolar), arch, class, type (not canine) | TPD4 p92-93 |
+| **Primary formula** | I 2/2 C 1/1 M 2/2 | TPD4 p93 |
+| **Permanent formula** | I 2/2 C 1/1 P 2/2 M 3/3 | TPD4 p93 |
+| **Zsigmondy-Palmer** | 1861 and 1870; 1-8, A-E with an L-shaped mark; hard to type | TPD4 p93-94 |
+| **Haderup** | Plus and minus signs for the jaws | TPD4 p93 |
+| **FDI** | Viohl, 1970; permanent 1-4, primary 5-8, clockwise from upper right | TPD4 p95; TOP p16 |
+| **Universal** | Parreidt 1882; 1-32, A-T; only in the USA | TPD4 p96 |
+| **Universal memory aid** | A, J, K, T second molars; E, F, O, P central incisors | TPD4 p96 |
+
+
 ### High-Yield Viva Voce Pearls
 - Who gave the objectives of IPC? (Answer: Eidelman, 1965 [TPD p639].)
 - Who described histological changes after pulp capping? (Answer: Glass and Zander, 1949 [TPD p642].)
@@ -64682,6 +65048,8 @@ Draw a **face with labels**: ocular, orbital, nasal, auricular, midfacial, skull
 - Exceptions to consent? (Answer: Life threatening emergency, court order, request of the police [TOP p39].)
 - Normal mouth opening? (Answer: 40-45 mm [TPD4 p86].)
 - Phases of a treatment plan? (Answer: Emergency, medical, preventive, preparatory, corrective, maintenance [TPD4 p90].)
+- Who developed the FDI two-digit system? (Answer: Dr Jochen Viohl of Berlin, introduced in 1970 [TPD4 p93, p95].)
+- Universal letters of primary second molars? (Answer: A, J, K, T [TPD4 p96].)
 
 
 ---
