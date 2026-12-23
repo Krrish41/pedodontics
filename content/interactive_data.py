@@ -2,6 +2,64 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "adv_ch81_growth": {
+        "title": "Growth and its Effect on Implants (TPD4 p1031)",
+        "types": [
+            {
+                "name": "Vertical",
+                "badge": "Worst",
+                "hemodynamics": "1.2-1.5 mm a year",
+                "summary": "Crown submerged, infraocclusion."
+            },
+            {
+                "name": "Transverse, maxilla",
+                "badge": "Suture",
+                "hemodynamics": "Greater posteriorly",
+                "summary": "Diastema, crossbite, implants carried apart."
+            },
+            {
+                "name": "Transverse, arch",
+                "badge": "Crowding",
+                "hemodynamics": "Arch length falls",
+                "summary": "Implant out of alignment."
+            },
+            {
+                "name": "Sagittal, mandible",
+                "badge": "No impact",
+                "hemodynamics": "Only rotation matters",
+                "summary": "Watch facial type."
+            }
+        ]
+    },
+    "adv_ch81_timing": {
+        "title": "Implants by Quadrant (TPD4 p1032-1033)",
+        "types": [
+            {
+                "name": "Mandibular anterior",
+                "badge": "Best",
+                "hemodynamics": "Symphysis closed by 2 years",
+                "summary": "From 5 years in special cases."
+            },
+            {
+                "name": "Maxillary posterior",
+                "badge": "Delay",
+                "hemodynamics": "Midpalatal suture",
+                "summary": "15 females, 17 males."
+            },
+            {
+                "name": "Mandibular posterior",
+                "badge": "Few reports",
+                "hemodynamics": "Growth continues longer",
+                "summary": "May shift lingually."
+            },
+            {
+                "name": "Maxillary anterior",
+                "badge": "Least indicated",
+                "hemodynamics": "Vertical growth",
+                "summary": "Poor implant-prosthesis ratio."
+            }
+        ]
+    },
     "adv_ch80_basics": {
         "title": "Size-Dependent Properties (TPD4 p1026)",
         "types": [
@@ -3958,6 +4016,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch81_infra",
+        "title": "Short Front Crown",
+        "clue": "A 17-year-old had an implant for a lost incisor at 12. The crown now sits higher than its neighbors and does not meet the lower teeth.",
+        "diagnosis": "Implant in infraocclusion",
+        "viva_pearl": "It behaves like an ankylosed tooth (TPD4 p1032)."
+    },
+    {
+        "id": "spot_ch81_ed",
+        "title": "Two Implants in a Five-Year-Old",
+        "clue": "A child with ectodermal dysplasia has implants in the anterior mandible.",
+        "diagnosis": "Accepted exception to waiting for growth",
+        "viva_pearl": "The symphysis closes in the first 2 years (TPD4 p1033)."
+    },
+    {
         "id": "spot_ch80_settle",
         "title": "Sediment in the Bottle",
         "clue": "Filler has settled at the bottom of a stored bonding agent; a second bottle with 5-7 nm filler is clear.",
@@ -5752,6 +5824,32 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch81_sites",
+        "title": "Anterior Maxilla versus Anterior Mandible",
+        "table": [
+            [
+                "Feature",
+                "A: Maxilla",
+                "B: Mandible"
+            ],
+            [
+                "Growth",
+                "Vertical, large",
+                "Few variables"
+            ],
+            [
+                "Early implant",
+                "Least indicated",
+                "Best site"
+            ],
+            [
+                "Source",
+                "TPD4 p1032-1033",
+                "TPD4 p1033"
+            ]
+        ]
+    },
     {
         "id": "comp_ch80_synthesis",
         "title": "Bottom-up versus Top-down",

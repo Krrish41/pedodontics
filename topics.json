@@ -7847,18 +7847,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 103,
-    "readingTime": "103 min read",
+    "id": "dental-implants-in-children-rationale-and-effect-of-growth",
+    "title": "Dental Implants in Children: Rationale and Effect of Growth",
+    "category": "Advances and Research",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "pedo",
     "portalName": "Pedodontics Pro",
     "paper": "Year IV \u00b7 Pedodontics",
     "chapter": 414,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/dental-implants-in-children-rationale-and-effect-of-growth",
+    "order": 414,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "dental-implants-in-children-rationale-and-effect-of-growth"
+    ]
+  },
+  {
+    "id": "timing-factors-and-quadrant-wise-recommendations-for-implants-in-children",
+    "title": "Timing, Factors and Quadrant-wise Recommendations for Implants in Children",
+    "category": "Advances and Research",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 415,
+    "type": "essay",
+    "url": "https://krrish41.github.io/pedodontics/#/topic/timing-factors-and-quadrant-wise-recommendations-for-implants-in-children",
+    "order": 415,
+    "tags": [
+      "Advances and Research",
+      "pedo",
+      "timing-factors-and-quadrant-wise-recommendations-for-implants-in-children"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+    "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 104,
+    "readingTime": "104 min read",
+    "portal": "pedo",
+    "portalName": "Pedodontics Pro",
+    "paper": "Year IV \u00b7 Pedodontics",
+    "chapter": 416,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/pedodontics/#/topic/rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
-    "order": 414,
+    "order": 416,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "pedo",

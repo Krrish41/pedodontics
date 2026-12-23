@@ -8669,7 +8669,7 @@ def _svg_ch80_implant():
         p.append(f'<path d="M{x - 40} 232 Q{x - 30} 184 {x} 182 Q{x + 32} 184 {x + 40} 232 Z" fill="#34d399" stroke="#065f46" stroke-width="2"/><circle cx="{x}" cy="210" r="10" fill="#065f46"/>')
     p.append('<path d="M340 226 Q390 196 452 226 Q390 238 340 226 Z" fill="#fb923c" stroke="#9a3412" stroke-width="2"/><ellipse cx="394" cy="220" rx="11" ry="6" fill="#9a3412"/>')
     p.append(_lines(180, 108, ["OSTEOBLASTS: 3"], 16, 20, "#6ee7b7", "middle") + _lines(394, 108, ["FIBROBLAST: 1"], 16, 20, "#fdba74", "middle") + _arrow(180, 116, 180, 178, "#34d399") + _arrow(394, 116, 394, 206, "#fb923c"))
-    p.append(_lines(34, 160, ["Protein layer:", "fibronectin,"], 14, 18, "#fcd34d") + _arrow(46, 182, 46, 238, "#fbbf24"))
+    p.append(_lines(34, 160, ["Protein layer:", "fibronectin"], 14, 18, "#fcd34d") + _arrow(46, 182, 46, 238, "#fbbf24"))
     p.append(_box(486, 48, 320, 88, "#a78bfa", [("COPIES NATURE", "#c4b5fd", True), ("Bone roughness: 32 nm", "#e2e8f0", False), ("Basement membrane pores: 70-100 nm", "#e2e8f0", False)], 15.5))
     p.append(_panel(486, 148, 320, 200, "SIX MECHANISMS", "#fbbf24") + _lines(504, 200, ["1. Plasma protein interaction", "2. Contact angle, wettability", "3. Adhesion and motility (integrins)", "4. Proliferation", "5. Differentiation: ALP, calcium up", "6. Selectivity 3:1 (old: 1:1)"], 15.5, 26))
     b = [("BACTERIA", "#34d399", ["Less adhesion and colonies", "Helps against peri-implantitis"]), ("NANOBOTS (IN DESIGN)", "#38bdf8", ["Hypersensitivity, caries,", "tooth movement, anesthesia"]), ("RESEARCH", "#fb923c", ["Cancer nanodiagnostics", "Polymer encapsulation"])]
@@ -8678,8 +8678,63 @@ def _svg_ch80_implant():
     return "".join(p) + '</svg>'
 
 
+def _ch81_incisor(x, y, w=46, col="#f8fafc"):
+    return f'<path d="M{x} {y} Q{x + 4} {y - 60} {x + w / 2} {y - 92} Q{x + w - 4} {y - 60} {x + w} {y} Z" fill="#fcd9a5" stroke="#b45309"/><path d="M{x} {y} Q{x + w / 2} {y - 12} {x + w} {y} L{x + w - 2} {y + 50} Q{x + w / 2} {y + 56} {x + 2} {y + 50} Z" fill="{col}" stroke="#64748b"/>'
+
+
+def _svg_ch81_growth():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="AN IMPLANT DOES NOT GROW WITH THE JAW (TPD4 p1030-1032)")]
+    for i, (px, t, c, d) in enumerate(((14, "AT PLACEMENT, 12 YEARS", "#34d399", 0), (286, "AFTER GROWTH", "#ef4444", 34))):
+        p.append(_panel(px, 48, 260, 266, t, c))
+        p.append(f'<rect x="{px + 12}" y="84" width="236" height="{74 + d}" fill="#d6b98c"/><rect x="{px + 12}" y="{158 + d}" width="236" height="18" fill="#f49aa9"/>')
+        for x in (24, 74, 188):
+            p.append(_ch81_incisor(px + x, 178 + d))
+        sx = px + 131
+        p.append(f'<path d="M{sx} 100 h36 l-4 62 h-28 Z" fill="#64748b" stroke="#e2e8f0"/>' + "".join(f'<line x1="{sx + 2}" y1="{110 + k * 10}" x2="{sx + 34}" y2="{110 + k * 10}" stroke="#e2e8f0" stroke-width="2"/>' for k in range(5)))
+        p.append(f'<path d="M{sx - 5} 176 L{sx + 41} 176 L{sx + 39} 228 Q{sx + 18} 234 {sx - 3} 228 Z" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/>')
+        p.append(f'<line x1="{px + 14}" y1="{230 + d}" x2="{px + 246}" y2="{230 + d}" stroke="#fbbf24" stroke-width="2" stroke-dasharray="6 4"/>')
+    p.append(_lines(144, 262, ["Crown level with neighbors", "Blue: implant crown"], 14.5, 22, "#e2e8f0", "middle") + _lines(416, 290, ["Neighbors erupt; implant left behind"], 14.5, 20, "#fca5a5", "middle"))
+    p.append(_panel(558, 48, 248, 266, "MIDPALATAL SUTURE", "#fbbf24"))
+    p.append('<path d="M588 270 V174 Q592 92 682 90 Q772 92 776 174 V270 Q730 246 682 246 Q634 246 588 270 Z" fill="#f49aa9" stroke="#be123c" stroke-width="2"/><path d="M682 92 V246" stroke="#7f1d1d" stroke-width="4" stroke-dasharray="8 5"/><circle cx="650" cy="118" r="11" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/><circle cx="714" cy="118" r="11" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/>')
+    p.append(_arrow(638, 118, 606, 130, "#1d4ed8") + _arrow(726, 118, 758, 130, "#1d4ed8") + _arrow(670, 186, 610, 186, "#7f1d1d") + _arrow(694, 186, 754, 186, "#7f1d1d"))
+    p.append(_lines(682, 298, ["Implants are carried apart"], 14.5, 20, "#fcd34d", "middle"))
+    b = [("VERTICAL: WORST", "#ef4444", ["Incisors erupt 1.2-1.5 mm/year;", "0.1-0.2 mm after 17-18"]), ("TRANSVERSE", "#fbbf24", ["Bridge across the suture:", "growth held, crossbite"]), ("SAGITTAL (MANDIBLE)", "#34d399", ["No impact;", "watch rotation only"])]
+    for i, (t, c, n) in enumerate(b):
+        p.append(_box(14 + i * 268, 328, 256, 86, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 15))
+    p.append(_box(14, 426, 792, 50, "#38bdf8", [("Why implant at all: conserves bone; good blood supply and healing in children", "#7dd3fc", True)], 15.5))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch81_map():
+    import math
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="WHERE AND WHEN: IMPLANTS IN A GROWING CHILD (TPD4 p1032-1033)")]
+    def arch(cx, cy, rx, ry, up, ant, post):
+        o = []
+        for k in range(12):
+            a = math.radians(4 + k * (172 / 11))
+            x, y = cx + rx * math.cos(a), cy + (-1 if up else 1) * ry * math.sin(a)
+            f = ant if 3 <= k <= 8 else post
+            o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{13 if 3 <= k <= 8 else 17}" fill="{f}" stroke="#f8fafc" stroke-width="2"/>')
+        return "".join(o)
+    p.append('<rect x="262" y="48" width="296" height="330" rx="10" fill="#101a33" stroke="#64748b"/>')
+    p.append(arch(410, 196, 100, 112, True, "#ef4444", "#fbbf24") + arch(410, 228, 94, 108, False, "#22c55e", "#fbbf24"))
+    p.append(_lines(410, 160, ["MAXILLA"], 15, 18, "#e2e8f0", "middle") + _lines(410, 272, ["MANDIBLE"], 15, 18, "#e2e8f0", "middle") + _lines(410, 368, ["Red avoid, amber delay, green best"], 14, 18, "#94a3b8", "middle"))
+    d = [(14, 50, "#ef4444", "ANTERIOR MAXILLA", ["Least indicated", "Vertical growth;", "bad implant ratio"], (248, 96, 336, 104)), (572, 50, "#fbbf24", "POSTERIOR MAXILLA", ["Midpalatal suture", "15 females,", "17 males"], (572, 110, 526, 160)), (14, 216, "#22c55e", "ANTERIOR MANDIBLE", ["Best site; symphysis", "closed by 2 years;", "from 5 years if needed"], (248, 270, 344, 318)), (572, 216, "#fbbf24", "POSTERIOR MANDIBLE", ["Grows longer; may", "shift lingually;", "few reports"], (572, 268, 521, 256))]
+    for x, y, c, t, n, a in d:
+        p.append(_box(x, y, 234, 114, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 16) + _arrow(*a, c))
+    p.append(_box(14, 344, 234, 34, "#38bdf8", [("Girls 15, boys 18 years", "#7dd3fc", True)], 16) + _box(572, 344, 234, 34, "#38bdf8", [("2 yearly cephalograms same", "#7dd3fc", True)], 15.5))
+    b = [("FACTORS", "#a78bfa", ["Skeletal maturity, age, sex", "Number and site of teeth"]), ("EXCEPTIONS", "#34d399", ["Anodontia, oligodontia,", "ectodermal dysplasia"]), ("CONSENSUS", "#fb923c", ["NIH, Bethesda, 1988", "Jonkoping, Sweden"])]
+    for i, (t, c, n) in enumerate(b):
+        p.append(_box(14 + i * 268, 392, 256, 94, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 15.5))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "adv_ch81_growth" in ch_id:
+        return _svg_ch81_growth()
+    if "adv_ch81_timing" in ch_id:
+        return _svg_ch81_map()
     if "adv_ch80_basics" in ch_id:
         return _svg_ch80_basics()
     if "adv_ch80_materials" in ch_id:
@@ -9510,6 +9565,14 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "adv_ch81_growth": {
+        "title": "Fence Post by a Growing Tree",
+        "analogy": "Nail a mark at child height on a post and watch the tree beside it grow. The post stays where it was put; the implant does the same while the teeth beside it move on."
+    },
+    "adv_ch81_timing": {
+        "title": "School Uniform",
+        "analogy": "You do not buy the wedding suit at twelve. Wait till growth stops, unless the child has nothing to wear at all: that is anodontia."
+    },
     "adv_ch80_basics": {
         "title": "Sugar Cube and Caster Sugar",
         "analogy": "Same sugar, but crushed fine it dissolves at once. Smaller pieces have more surface, and surface is where things happen."
@@ -11165,6 +11228,42 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "adv_ch81_growth": [
+        {
+            "q": "Implant behaves like?",
+            "a": "Ankylosed tooth (TPD4 p1032)."
+        },
+        {
+            "q": "Ledermann?",
+            "a": "90%, 42 implants (TPD4 p1030)."
+        },
+        {
+            "q": "Incisor eruption?",
+            "a": "1.2-1.5 mm a year (TPD4 p1031)."
+        },
+        {
+            "q": "Bridge across the suture?",
+            "a": "Restricts growth (TPD4 p1031)."
+        }
+    ],
+    "adv_ch81_timing": [
+        {
+            "q": "Age?",
+            "a": "Girls 15, boys 18 (TPD4 p1033)."
+        },
+        {
+            "q": "Best site?",
+            "a": "Anterior mandible (TPD4 p1033)."
+        },
+        {
+            "q": "Anodontia from?",
+            "a": "7 years (TPD4 p1032)."
+        },
+        {
+            "q": "Symphysis closes?",
+            "a": "First 2 years (TPD4 p1033)."
+        }
+    ],
     "adv_ch80_basics": [
         {
             "q": "Nanoscale?",
