@@ -2,6 +2,70 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "ortho_ch37_removable_basics": {
+        "title": "Removable Appliance Part Explorer (TPD p455-456)",
+        "types": [
+            {"name": "Retentive", "badge": "Clasp", "hemodynamics": "Anchor Unit", "summary": "Holds the appliance in position."},
+            {"name": "Active", "badge": "Bow, Spring, Screw", "hemodynamics": "Tooth Movement", "summary": "Moves the teeth."},
+            {"name": "Base plate", "badge": "Self-cure Acrylic", "hemodynamics": "Carrier", "summary": "Carries all parts; may have bite planes."}
+        ]
+    },
+    "ortho_ch37_clasps": {
+        "title": "Clasp Explorer (TPD p458)",
+        "types": [
+            {"name": "Circumferential", "badge": "0.7 mm", "hemodynamics": "Buccal Cervical", "summary": "Simplest; not on partially erupted teeth."},
+            {"name": "Jackson's", "badge": "1906", "hemodynamics": "Full, U-Clasp", "summary": "Not on partially erupted teeth."},
+            {"name": "Southend", "badge": "Anterior", "hemodynamics": "Central Incisors", "summary": "When incisors are not proclined."},
+            {"name": "Schwarz", "badge": "Arrowhead", "hemodynamics": "Special Pliers", "summary": "Fills the buccal vestibule."},
+            {"name": "Delta", "badge": "0.8 mm", "hemodynamics": "Twin Block", "summary": "Excellent on lower premolars."}
+        ]
+    },
+    "ortho_ch37_adams_clasp": {
+        "title": "Adam's Modification Explorer (TPD p457)",
+        "types": [
+            {"name": "Single arrowhead", "badge": "Partly Erupted", "hemodynamics": "Mesial Undercut", "summary": "Bridge encircles the tooth distally."},
+            {"name": "Extra arrowhead", "badge": "More Retention", "hemodynamics": "Soldered", "summary": "Placed on the adjacent tooth."},
+            {"name": "J-hook, helix", "badge": "Elastics", "hemodynamics": "Traction", "summary": "Also the distal extension."},
+            {"name": "Buccal tube", "badge": "Extraoral", "hemodynamics": "Attachment", "summary": "For extraoral attachment."}
+        ]
+    },
+    "ortho_ch37_springs_retractors": {
+        "title": "Canine Retractor Explorer (TPD p460)",
+        "types": [
+            {"name": "Palatal", "badge": "0.6 mm", "hemodynamics": "Palatal Canine", "summary": "3 mm helix; open 2 mm at a time."},
+            {"name": "Buccal self-supported", "badge": "0.7 mm", "hemodynamics": "Buccal Canine", "summary": "Active arm away from the tissue."},
+            {"name": "U-loop", "badge": "1 to 2 mm", "hemodynamics": "Least Effective", "summary": "Compress the loop to activate."},
+            {"name": "Helical", "badge": "0.6 mm", "hemodynamics": "3 mm Helix", "summary": "Base 3 to 4 mm below the margin."}
+        ]
+    },
+    "ortho_ch37_labial_bow": {
+        "title": "Labial Bow Explorer (TPD p461)",
+        "types": [
+            {"name": "Short", "badge": "Minor Overjet", "hemodynamics": "Space Closure", "summary": "Also for retention."},
+            {"name": "Long", "badge": "Distal to Canine", "hemodynamics": "Guides Canine", "summary": "Closes space distal to the canine."},
+            {"name": "Split", "badge": "Diastema", "hemodynamics": "Midline", "summary": "Corrects a midline diastema."},
+            {"name": "Robert's", "badge": "Light Force", "hemodynamics": "Severe Proclination", "summary": "Overjet of 4 mm."},
+            {"name": "High with apron", "badge": "Flexible", "hemodynamics": "Large Overjet", "summary": "Also in adults."}
+        ]
+    },
+    "ortho_ch37_hawley": {
+        "title": "Hawley's Modification Explorer (TPD p462)",
+        "types": [
+            {"name": "Plain", "badge": "Retainer", "hemodynamics": "Passive or Active", "summary": "Base, Adam's clasps, labial bow."},
+            {"name": "Anterior bite plane", "badge": "Deep Bite", "hemodynamics": "1 to 2 mm Gap", "summary": "Lower posterior teeth erupt."},
+            {"name": "Posterior bite plane", "badge": "Crossbite", "hemodynamics": "With Springs", "summary": "Front teeth are kept apart."},
+            {"name": "Tongue crib", "badge": "Habit Breaker", "hemodynamics": "Passive", "summary": "Thumb sucking and tongue thrusting."}
+        ]
+    },
+    "ortho_ch37_oral_screen": {
+        "title": "Oral Screen Step Explorer (TPD p462)",
+        "types": [
+            {"name": "ENT clearance", "badge": "First", "hemodynamics": "Nose Clear", "summary": "Rule out adenoids, polyp, deviated septum."},
+            {"name": "50 holes", "badge": "Start", "hemodynamics": "Acclimatize", "summary": "Air still passes through the mouth."},
+            {"name": "Close 10", "badge": "Weekly", "hemodynamics": "Gradual", "summary": "At each visit."},
+            {"name": "Sealed", "badge": "End", "hemodynamics": "Nasal Breathing", "summary": "Habit corrected."}
+        ]
+    },
     "ortho_ch34_arch_width": {
         "title": "Arch Width Index Explorer (TPD p408-409)",
         "types": [
@@ -2142,6 +2206,27 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch37_adams_clasp",
+        "title": "Two Arrowheads and a Bridge",
+        "clue": "A wire on a molar has a straight buccal bridge with an arrowhead at each end, dipping into the mesial and distal undercuts.",
+        "diagnosis": "Adam's clasp.",
+        "viva_pearl": "0.7 mm wire; the bridge stands 2 mm from the tooth (TPD p457)."
+    },
+    {
+        "id": "spot_ch37_anterior_bite_plane",
+        "title": "Ledge behind the Upper Incisors",
+        "clue": "An upper plate has a thick acrylic ledge on the rugae from canine to canine. The back teeth do not touch.",
+        "diagnosis": "Hawley's appliance with anterior bite plane, for deep bite.",
+        "viva_pearl": "The posterior gap is 1 to 2 mm (TPD p462)."
+    },
+    {
+        "id": "spot_ch37_holes",
+        "title": "Acrylic Shield Full of Holes",
+        "clue": "A curved acrylic shield for the labial vestibule has many small holes. Ten are closed every week.",
+        "diagnosis": "Oral screen for mouth breathing.",
+        "viva_pearl": "ENT clearance is mandatory first (TPD p462)."
+    },
+    {
         "id": "spot_ch34_brass_wire",
         "title": "Brass Wire on a Cast",
         "clue": "A soft brass wire is laid on a cast from the first molar of one side to the other, along the premolar contacts.",
@@ -2956,6 +3041,30 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch37_adams_schwarz",
+        "title": "Adam's versus Schwarz Clasp (TPD p457-458)",
+        "table": [
+            ["Name", "Adam's: modified arrowhead", "Schwarz: arrowhead"],
+            ["Comfort", "Adam's: comfortable", "Schwarz: irritates soft tissue"]
+        ]
+    },
+    {
+        "id": "comp_ch37_coils",
+        "title": "Open versus Closed Coil Spring (TPD p459)",
+        "table": [
+            ["Placed", "Open: compressed", "Closed: stretched"],
+            ["Effect", "Open: opens space", "Closed: closes space"]
+        ]
+    },
+    {
+        "id": "comp_ch37_bite_planes",
+        "title": "Anterior versus Posterior Bite Plane (TPD p462)",
+        "table": [
+            ["Corrects", "Anterior: deep bite", "Posterior: anterior crossbite"],
+            ["Extent", "Anterior: canine to canine", "Posterior: premolar to last molar"]
+        ]
+    },
     {
         "id": "comp_ch34_pont_linder",
         "title": "Pont versus Linder Harth (TPD p409)",

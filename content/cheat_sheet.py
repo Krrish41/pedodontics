@@ -830,6 +830,21 @@ CHAPTERS = [
 | **Tanaka-Johnston** | Half the lower incisors + 10.5 or 11.0 | TPD p416 |
 | **Moyers** | Lower incisors, chart at 75 percent | TPD p413-414 |
 | **Total space** | Anterior, middle, posterior; TMIA x 0.8; 3 mm a year | TPD p413-415 |"""
+            },
+            {
+                "title": "42. Master Matrix: Removable Orthodontic Appliances (Chapter 37)",
+                "content": """| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Parts** | Clasp (retentive), bow, spring, screw (active), base plate | TPD p455-456 |
+| **First appliance** | Charles Hawley, 1908 | TPD p455 |
+| **Adam's clasp** | 1948; 0.7 mm; bridge 2 mm away at 45 degrees | TPD p457 |
+| **C and Jackson's clasps** | 0.7 mm; not on partially erupted teeth | TPD p458 |
+| **Southend, delta** | Front teeth; twin block, 0.8 mm | TPD p458 |
+| **Springs** | Z labial, T buccal, coffin expansion, open coil opens space | TPD p459 |
+| **Canine retractors** | Palatal 0.6, buccal 0.7, U-loop 1 to 2 mm, helical 0.6 | TPD p460 |
+| **Labial bows** | Split: diastema; Robert's: severe proclination; long: distal to canine | TPD p461 |
+| **Hawley's** | Anterior bite plane: deep bite; posterior: crossbite | TPD p462 |
+| **Oral screen** | Newell 1912; ENT clearance; 50 holes, close 10 a week | TPD p460, p462 |"""
             }
         ]
     }

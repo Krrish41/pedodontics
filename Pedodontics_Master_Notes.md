@@ -118,100 +118,107 @@
 113. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
 114. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
 115. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
-116. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
-117. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
-118. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
-119. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
-120. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
-121. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
-122. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
-123. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
-124. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-125. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
-126. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
-127. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
-128. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
-129. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
-130. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
-131. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
-132. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
-133. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
-134. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
-135. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
-136. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
-137. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
-138. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
-139. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-140. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
-141. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
-142. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
-143. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
-144. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
-145. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
-146. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
-147. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
-148. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
-149. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
-150. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
-151. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
-152. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
-153. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
-154. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
-155. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
-156. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
-157. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
-158. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
-159. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
-160. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
-161. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
-162. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
-163. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
-164. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
-165. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
-166. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
-167. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
-168. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
-169. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
-170. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
-171. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
-172. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
-173. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
-174. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
-175. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
-176. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-177. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
-178. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
-179. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
-180. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
-181. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
-182. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
-183. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
-184. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-185. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-186. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-187. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-188. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-189. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-190. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-191. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-192. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-193. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-194. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-195. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-196. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-197. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-198. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-199. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-200. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-201. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-202. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-203. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-204. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-205. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-206. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-207. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-208. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-209. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+116. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
+117. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
+118. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
+119. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
+120. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
+121. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
+122. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
+123. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
+124. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
+125. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
+126. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
+127. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
+128. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
+129. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
+130. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
+131. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
+132. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+133. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+134. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+135. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+136. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+137. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+138. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
+139. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
+140. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
+141. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
+142. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
+143. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
+144. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
+145. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
+146. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
+147. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+148. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+149. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
+150. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
+151. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
+152. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
+153. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
+154. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
+155. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
+156. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
+157. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
+158. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
+159. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
+160. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
+161. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
+162. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
+163. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
+164. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
+165. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
+166. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
+167. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
+168. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
+169. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
+170. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
+171. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
+172. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
+173. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
+174. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
+175. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
+176. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
+177. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
+178. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
+179. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
+180. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
+181. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
+182. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
+183. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
+184. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+185. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+186. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+187. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+188. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
+189. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
+190. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
+191. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
+192. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+193. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+194. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+195. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+196. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+197. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+198. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+199. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+200. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+201. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+202. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+203. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+204. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+205. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+206. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+207. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+208. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+209. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+210. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+211. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+212. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+213. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+214. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+215. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+216. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -20702,6 +20709,863 @@ Draw three lower quadrants: **serial** (C, D and 4 removed), **timely** (deciduo
 
 ---
 
+<a id='ortho_ch37_removable_basics'></a>
+## Removable Orthodontic Appliances: Definition, Types, Requirements and Parts
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Lischer: a mechanism for applying force to teeth and supporting tissues (TPD Reference, p455).
+- Graber: delivers an optimal force to a tooth or group of teeth in a predetermined direction (TPD p455).
+- First removable appliance: Charles Hawley, 1908 (TPD p455).
+- Graber and Neumann: active and functional appliances (TPD p455).
+- Three parts: retentive, active and base plate (TPD p455-456).
+- Removable appliances tip teeth; they cannot move them bodily (TPD p456).
+
+> [!TIP]
+> **Clinical Pearl:** Ask what movement is needed. Tipping: removable is fine. Bodily movement: choose a fixed appliance (TPD p456).
+
+> [!NOTE]
+> **Layman's Intuition — A Backpack:**
+> Straps hold it on (clasps), the bag carries everything (base plate), and what is inside does the work (springs and bows).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define, classify and give indications of removable orthodontic appliances (*TPD questionnaire, p463*).
+* **Short Notes (5 Marks each):** (a) Ideal requirements of an appliance; (b) Advantages and disadvantages of removable appliances; (c) Base plate.
+* **Brief Answers (2 Marks each):** (1) Lischer's definition; (2) Active versus functional appliance; (3) Parts of a removable appliance; (4) Who introduced the first one?
+
+
+#### 2. Definitions and Types
+
+* **Lischer** *(TPD Reference, p455)*: orthodontic appliance is "a mechanism for the application of force to the teeth and their supporting tissues, to produce changes in their relations and to control the growth and development of this structure."
+* **Graber** *(p455)*: "a removable orthodontic appliance is a device through which an optimal force is delivered to a tooth or a group of teeth in a predetermined direction."
+* **First one:** **Charles Hawley, 1908**, the Hawley's appliance *(p455)*.
+
+**Types (Graber and Neumann)** *(p455)*
+
+* **Active:** exert force from **within** the appliance.
+* **Functional:** use **muscular** forces.
+
+
+#### 3. Indications
+
+*(TPD Reference, p455)*
+
+1. Simple **tipping** movements.
+2. **Overbite** reduction.
+3. Elimination of **occlusal interferences**.
+4. **Space maintenance.**
+5. Minor **derotation** of incisors.
+
+In children it is also used to modulate growth and to intercept and correct dentofacial anomalies.
+
+
+#### 4. Ideal Requirements
+
+*(TPD Reference, p455)*
+
+| Group | Requirements |
+| :--- | :--- |
+| **Biologic** | No interference with normal growth; free from qualities harmful to oral tissues; no interference with mastication or speech; no damage to tooth, bone or soft tissue; moves teeth efficiently |
+| **Mechanical** | Less bulky; adequate retention; sufficient force in the desired direction; easy to construct and repair; easy to remove and wear; light and inconspicuous |
+| **Esthetic** | Color matches the mucosa; well trimmed, finished and polished |
+| **Hygienic** | Easy to clean daily; no deposits of food and calculus; no interference with oral hygiene |
+
+
+#### 5. Parts
+
+| Part | What it is | Function |
+| :--- | :--- | :--- |
+| **Retentive component** | **Clasp**, also the anchor unit | Holds the appliance in position *(TPD Reference, p455-456)* |
+| **Active component** | Labial bows, springs, expansion screws | Brings about the tooth movement *(p456)* |
+| **Base plate** | Usually **self-curing** acrylic; sometimes heat curing | Carries all other components *(p456)* |
+
+The base plate can carry **bite planes**, for reducing overbite and reinforcing anchorage *(p456)*.
+
+
+#### 6. Advantages and Disadvantages
+
+*(TPD Reference, p456)*
+
+| Advantages | Disadvantages |
+| :--- | :--- |
+| Routine oral hygiene continues | Treatment may be prolonged, depending on compliance |
+| Most tipping movements are possible | No **bodily** movement |
+| Less conspicuous than fixed appliances | May hamper **phonation** |
+| More acceptable to patients | Patient needs dexterity to remove and replace it |
+| General dentist can deliver and monitor it | More chance of loss or breakage |
+| Less chairside time; limited inventory; relatively cheap | |
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which part is the anchor unit? The **clasp** *(TPD p456)*.
+* **Catch question:** self or heat cure base plate? Generally **self-cure** *(TPD p456)*.
+* **Catch question:** is a labial bow retentive or active? **Active** *(TPD p456)*.
+
+
+#### 8. Must-Draw Diagram: Parts of a Removable Appliance
+
+Draw an upper plate with the **acrylic base**, **Adam's clasps** on the first molars, a **labial bow** and a **spring**, and label retentive, active and base plate. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Active versus Functional Appliance (TPD p455)
+
+| Feature | Active | Functional |
+| --- | --- | --- |
+| Source of force | Within the appliance | Muscles |
+| Example | Hawley's with spring | Vestibular screen |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Upper removable plate with clasps, labial bow, spring and base plate labelled.
+
+
+### High-Yield Viva Voce Pearls
+- Give Lischer's definition. (Answer: A mechanism for the application of force to the teeth and their supporting tissues, to produce changes in their relations and to control the growth and development of this structure [TPD p455].)
+- Who introduced the first removable appliance? (Answer: Charles Hawley, 1908 [TPD p455].)
+- Who classified them as active and functional? (Answer: Graber and Neumann [TPD p455].)
+- What is an active appliance? (Answer: One that exerts force from within itself [TPD p455].)
+- Name five indications. (Answer: Tipping, overbite reduction, occlusal interferences, space maintenance and minor incisor derotation [TPD p455].)
+- Name the four groups of ideal requirements. (Answer: Biologic, mechanical, esthetic and hygienic [TPD p455].)
+- What are the three parts? (Answer: Retentive component, active component and base plate [TPD p455-456].)
+- What is the retentive component called? (Answer: Clasp [TPD p456].)
+- Name three active components. (Answer: Labial bows, springs and expansion screws [TPD p456].)
+- What is the base plate made of? (Answer: Self-curing acrylic, sometimes heat curing [TPD p456].)
+- Why are bite planes added? (Answer: To reduce overbite and reinforce anchorage [TPD p456].)
+- Which movement is not possible? (Answer: Bodily movement [TPD p456].)
+- Give three disadvantages. (Answer: Depends on compliance, may affect speech, and may be lost or broken [TPD p456].)
+
+
+---
+
+<a id='ortho_ch37_clasps'></a>
+## Clasps: Definition, Requirements and Types
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- A clasp retains and stabilizes the appliance by contacting teeth or engaging interproximal embrasures (TPD Reference, p456).
+- It works by engaging undercuts between the maximum circumference and the anatomical neck (TPD p456).
+- An ideal clasp applies no active force (TPD p456).
+- Circumferential (C) and Jackson's (U) clasps cannot be used on partially erupted teeth (TPD p458).
+- Southend clasp: anterior retention (TPD p458).
+- Delta clasp: Clark, 0.8 mm wire, used in the twin block (TPD p458).
+
+> [!TIP]
+> **Clinical Pearl:** In a child with half-erupted molars avoid C and Jackson's clasps; use an Adam's clasp with a single arrowhead (TPD p457-458).
+
+> [!NOTE]
+> **Layman's Intuition — Belt below the Belly:**
+> A belt stays up when it grips below the widest part. A clasp grips the tooth below its widest part, in the undercut.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe various types of clasps (*TPD questionnaire, p463*).
+* **Short Notes (5 Marks each):** (a) Requirements of an ideal clasp; (b) Circumferential and Jackson's clasps; (c) Accessory clasps.
+* **Brief Answers (2 Marks each):** (1) Mode of action of clasps; (2) Southend clasp; (3) Delta clasp; (4) Ball end clasp.
+
+
+#### 2. Definition, Action and Requirements
+
+**Definition** *(TPD Reference, p456)*: "Clasp can be defined as a component of removable orthodontic appliance that retains and stabilizes an orthodontic appliance in the oral cavity by contacting the surface of the teeth or by engaging the interproximal embrasures."
+
+**Mode of action** *(p456)*: between the maximum circumference of a tooth and its anatomical neck lie sloped surfaces, the **undercuts**. Clasps engage them.
+
+**Ideal clasp** *(p456)*
+
+1. Easy to fabricate.
+2. Adequate retention.
+3. No interference with occlusion.
+4. **No active force.**
+5. Usable on fully and partially erupted teeth.
+6. No impingement on soft tissue.
+
+
+#### 3. Types
+
+*(TPD Reference, p456, p458)*
+
+* **Adam's clasp** and its modifications (see the next topic).
+* C clasp or three-quarter clasp.
+* Full clasp or **Jackson's** clasp.
+* Triangular; ball end; **Southend**; Duyzing; Schwarz; eyelet.
+* **Delta** clasp: described in the table on p458, though missing from the list on p456.
+
+
+#### 4. Single Tooth Clasps
+
+*(TPD Reference, p458)*
+
+| Clasp | Wire | Design | Remarks |
+| :--- | :--- | :--- | :--- |
+| **Circumferential** (three-quarter, **C**) | 0.7 mm | Engages the **buccal cervical undercut** | Simplest to make; not on partially erupted teeth |
+| **Jackson's, 1906** (full, **U**) | 0.7 mm | Full clasp | Adequate retention on fully erupted teeth; not on partially erupted teeth |
+| **Duyzing's** | 21 gauge | Two wires from the mesial and distal cross the maximum contour, then curve back below it, ends sprung | One half can be used alone; does not irritate gingiva; **limited** retention |
+| **Southend** | Not stated | Along the gingival margin of **both maxillary central incisors** | **Anterior** retention; when incisors are not proclined and undercut is limited |
+| **Delta** (WJ Clark, Scotland) | **0.8 mm** | | Excellent retention on **lower premolars**; minimal adjustment; **twin block** |
+
+
+#### 5. Interdental and Accessory Clasps
+
+*(TPD Reference, p458)*
+
+| Clasp | Wire | Design | Remarks |
+| :--- | :--- | :--- | :--- |
+| **Triangular** | Not stated | Small triangle in the **proximal undercut** between two posterior teeth | **Accessory**, additional retention |
+| **Ball end** | 0.7 mm | A sphere at one end, made with **silver solder** | Mesial and distal undercuts between two posterior teeth; additional retention |
+| **Eyelet** | 21 gauge | Perpendicular to the long axis into the interdental space; arm projects **1.5 to 2 mm** buccally | Multiple eyelets increase retention for **extraoral traction** |
+| **Schwarz** (arrowhead) | Not stated | Arrowheads between posterior teeth *(from the figure)* | Takes much space in the buccal vestibule; irritates soft tissue; needs **special pliers** |
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** should a clasp move the tooth? **No active force** *(TPD p456)*.
+* **Catch question:** simplest clasp? **Circumferential** *(TPD p458)*.
+* **Catch question:** arrowhead or modified arrowhead? **Schwarz** is the arrowhead; **Adam's** the modified arrowhead *(TPD p457-458)*.
+* **Catch question:** clasp for front teeth? **Southend** *(TPD p458)*.
+
+
+#### 7. Must-Draw Diagram: Types of Clasps
+
+Draw buccal views of posterior teeth with the **C clasp, Jackson's, triangular, ball end** and **Schwarz** clasps, and two central incisors with the **Southend** clasp. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Circumferential, Jackson's and Adam's Clasps (TPD p457-458)
+
+| Feature | Circumferential | Jackson's | Adam's |
+| --- | --- | --- | --- |
+| Other name | C or three-quarter | U or full | Modified arrowhead, Universal, Liverpool |
+| Wire | 0.7 mm | 0.7 mm | 0.7 mm; 0.6 mm on deciduous molars |
+| Undercut | Buccal cervical | Not stated | Mesial and distal |
+| Partially erupted tooth | No | No | Yes |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Buccal views of five posterior clasps and the Southend clasp.
+
+
+### High-Yield Viva Voce Pearls
+- Define a clasp. (Answer: A component of a removable orthodontic appliance that retains and stabilizes it by contacting the tooth surface or engaging the interproximal embrasures [TPD p456].)
+- How does a clasp retain? (Answer: It engages undercuts between the maximum circumference and the neck [TPD p456].)
+- Name three requirements of an ideal clasp. (Answer: Adequate retention, no active force and no soft tissue impingement [TPD p456].)
+- What is the other name of the C clasp? (Answer: Circumferential or three-quarter clasp [TPD p458].)
+- Who introduced the full clasp? (Answer: Jackson, 1906 [TPD p458].)
+- Which clasps cannot be used on partially erupted teeth? (Answer: Circumferential and Jackson's [TPD p458].)
+- Which clasp uses two wires? (Answer: Duyzing's [TPD p458].)
+- What is its disadvantage? (Answer: Limited retention [TPD p458].)
+- Which clasp is used in the twin block? (Answer: Delta clasp [TPD p458].)
+- What wire is used for the delta clasp? (Answer: 0.8 mm [TPD p458].)
+- When is a Southend clasp used? (Answer: Anterior retention when incisors are not proclined and undercut is limited [TPD p458].)
+- How is the ball end made? (Answer: With silver solder on a 0.7 mm wire [TPD p458].)
+- What are the drawbacks of the Schwarz clasp? (Answer: Takes vestibular space, irritates soft tissue and needs special pliers [TPD p458].)
+- Which clasp helps extraoral traction? (Answer: Multiple eyelets [TPD p458].)
+
+
+---
+
+<a id='ortho_ch37_adams_clasp'></a>
+## Adam's Clasp and its Modifications
+**Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Devised by Professor C Philip Adams in 1948 (TPD Reference, p457).
+- Also called modified arrowhead, Universal and Liverpool clasp (TPD p457).
+- 0.7 mm round steel wire; 0.6 mm for deciduous molars (TPD p457).
+- Parts: bridge, two arrowheads, two retentive arms (TPD p457).
+- Bridge: 2 mm from the tooth, midway between occlusal surface and gingival margin, at 45 degrees (TPD p457).
+- Arrowheads sit in the mesial and distal undercuts (TPD p457).
+
+> [!TIP]
+> **Clinical Pearl:** If the plate is loose, look at the arrowheads first: only they enter the undercuts, so only they retain (undercuts TPD p457; the advice is extra).
+
+> [!NOTE]
+> **Layman's Intuition — Two Fingers and a Handle:**
+> The arrowheads are two fingertips gripping the corners of the tooth. The bridge is the handle joining them, free of the tooth.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Write a note on Adam's clasps (*TPD questionnaire, p463*); (b) Modifications of Adam's clasp; (c) Advantages of Adam's clasp.
+* **Brief Answers (2 Marks each):** (1) Other names; (2) Position of the bridge; (3) Wire for deciduous molars; (4) Single arrowhead clasp.
+
+
+#### 2. Introduction and Parts
+
+Devised by **Professor C Philip Adams, 1948**. Also **modified arrowhead, Universal, Liverpool** clasp. Offers **maximum retention**. **0.7 mm** round stainless steel wire, for premolars and permanent molars; **0.6 mm** for deciduous molars *(TPD Reference, p457)*.
+
+| Part | Position | Why |
+| :--- | :--- | :--- |
+| **Bridge** | Straight; midway between occlusal surface and gingival margin; **2 mm** from the tooth and parallel to it; at **45 degrees** to the tooth from the side | Place for attachments such as hooks and tubes |
+| **Arrowheads** | Parallel to each other; in the **mesial and distal undercuts** | Retention |
+| **Retentive arms** | From the outer ends of the arrowheads, over the mesial and distal embrasures, ending lingually | Hold the clasp in the acrylic *(extra)* |
+
+
+#### 3. Advantages
+
+*(TPD Reference, p457)*
+
+* Simple, strong and easily constructed.
+* **Excellent retention.**
+* On any tooth: incisor, canine, premolar or molar.
+* On **partially or fully** erupted teeth; deciduous or permanent.
+* Comfortable, resists breakage: good compliance.
+* Many modifications for a wide variety of appliances.
+
+
+#### 4. Modifications
+
+*(TPD Reference, p457)*
+
+| Modification | Design | Use |
+| :--- | :--- | :--- |
+| **Single arrowhead** | Arrowhead in the **mesial** undercut; bridge encircles the tooth distally and ends in a retentive arm | **Partially erupted** tooth |
+| **Additional arrowhead** | Accessory arrowhead on the adjacent tooth, soldered to the bridge | More retention |
+| **Distal extension** | Extension in the distal arrowhead | Traction hook for **elastics** |
+| **J-hook** (soldered hook) | Hook soldered to the bridge | **Elastics** |
+| **Helix** | Helix in the bridge *(from the figure)* | **Elastics** |
+| **Soldered buccal tube** | Tube on the bridge *(from the figure)* | **Extraoral** attachment |
+| **On incisors and premolars** (double clasp) | One clasp over two teeth *(from the figure)* | More retention |
+
+
+#### 5. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** distance of the bridge from the tooth? **2 mm** *(TPD p457)*.
+* **Catch question:** which arrowhead stays in the single arrowhead clasp? The **mesial** *(TPD p457)*.
+* **Catch question:** three ways to hook elastics? **Distal extension, J-hook, helix** *(TPD p457)*.
+* **Catch question:** modification for headgear? **Buccal tube** *(TPD p457, "extraoral attachment")*.
+
+
+#### 6. Must-Draw Diagram: Adam's Clasp
+
+Draw a molar in buccal view with the **bridge**, two **arrowheads** at the mesial and distal undercuts and the **retentive arms** crossing the embrasures; then a side view with the bridge **2 mm away at 45 degrees**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Adam's versus Schwarz Clasp (TPD p457-458)
+
+| Feature | Adam's | Schwarz |
+| --- | --- | --- |
+| Name | Modified arrowhead | Arrowhead |
+| Making | Easily constructed | Special pliers needed |
+| Soft tissue | Comfortable | Can irritate; fills the vestibule |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Adam's clasp in buccal and side view with the bridge, arrowheads and retentive arms.
+
+
+### High-Yield Viva Voce Pearls
+- Who devised Adam's clasp and when? (Answer: Professor C Philip Adams, 1948 [TPD p457].)
+- Give its other names. (Answer: Modified arrowhead, Universal and Liverpool clasp [TPD p457].)
+- What wire is used? (Answer: 0.7 mm round stainless steel; 0.6 mm on deciduous molars [TPD p457].)
+- Name its parts. (Answer: Bridge, arrowheads and retentive arms [TPD p457].)
+- Where should the bridge lie? (Answer: Midway between the occlusal surface and the gingival margin, 2 mm from the tooth [TPD p457].)
+- At what angle is the bridge seen from the side? (Answer: 45 degrees to the tooth surface [TPD p457].)
+- Where do the arrowheads sit? (Answer: In the mesial and distal undercuts, parallel to each other [TPD p457].)
+- Can it be used on a partially erupted tooth? (Answer: Yes, especially with a single arrowhead [TPD p457].)
+- What is the buccal tube modification for? (Answer: Extraoral attachment [TPD p457].)
+- Name three modifications for elastics. (Answer: Distal extension, J-hook and helix [TPD p457].)
+- How is an additional arrowhead attached? (Answer: Soldered to the bridge of the main clasp [TPD p457].)
+- Give four advantages. (Answer: Simple, strong, excellent retention and usable on any tooth [TPD p457].)
+
+
+---
+
+<a id='ortho_ch37_springs_retractors'></a>
+## Springs and Canine Retractors
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- A spring is the active component that brings about the desired movement (TPD Reference, p456).
+- Simple or compound; helical or looped; self-supported or supported (TPD p456, p459).
+- Z-spring: labial movement of incisors and rotation. T spring: buccal movement (TPD p459).
+- Coffin spring: dentoalveolar expansion of the maxillary arch (TPD p459).
+- Canine retractors move canines distally (TPD p459).
+- Helix 3 mm in palatal, buccal self-supported and helical retractors; open it 2 mm at a time (TPD p460).
+
+> [!TIP]
+> **Clinical Pearl:** Canine high on the buccal side, overlapping the lateral incisor: choose the buccal self-supported retractor in 0.7 mm wire (TPD p460).
+
+> [!NOTE]
+> **Layman's Intuition — Safety Pin:**
+> The coil of a safety pin makes it springy. Open the coil a little and the arm presses: this is how a helical retractor is activated.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Explain springs in appliances (*TPD questionnaire, p463*). Add canine retractors.
+* **Short Notes (5 Marks each):** (a) Classification of springs; (b) U-loop canine retractor; (c) Buccal self-supported canine retractor.
+* **Brief Answers (2 Marks each):** (1) Z-spring; (2) Coffin spring; (3) Open versus closed coil spring; (4) Activation of the helical retractor.
+
+
+#### 2. Springs: Definition and Classification
+
+**Definition** *(TPD Reference, p456)*: "Spring is an active component of removable orthodontic appliances which brings about the desired tooth movement."
+
+| Basis *(p456, p459)* | Types |
+| :--- | :--- |
+| **Presence of helix** | **Simple:** no helix. **Compound:** helix incorporated |
+| **Helix or loop** | **Helical**, **looped** |
+| **Nature and stability** | **Self-supported**, **supported** |
+
+
+#### 3. Springs and Their Functions
+
+*(TPD Reference, p459)*
+
+| Spring | Function |
+| :--- | :--- |
+| **Single cantilever (Z-spring)** | Moves incisor **labially**; corrects **rotation** |
+| **T spring** | Moves premolar and canine **buccally** |
+| **Finger spring** | Movement labiolingually when the tooth is in the line of the arch *(as printed)* |
+| **Flapper spring** | Corrects **minor rotation** |
+| **Coffin spring** | Dentoalveolar **expansion** of the maxillary arch |
+| **Uprighting spring** | Moves the **root** mesially or distally |
+| **Torquing spring** | Moves the **root** lingually or palatally |
+| **Open coil spring** | **Compressed** between two teeth to **open** space |
+| **Closed coil spring** | **Stretched** between teeth to **close** space |
+
+**Print point:** the finger spring is generally used for **mesiodistal** movement of a tooth in the line of the arch *(extra; the Orthodontics textbook also needs the tooth to be in line of the arch, OAS Reference, p308)*. TPD prints "labio-lingually".
+
+
+#### 4. Canine Retractors: Classification
+
+**Definition** *(TPD Reference, p459)*: "Springs that bring about distal movement of canines are called as canine retractors."
+
+* **Location:** buccal, palatal.
+* **Design:** helical, looped.
+* **Mode of action:** push type, pull type.
+
+
+#### 5. Four Canine Retractors
+
+*(TPD Reference, p460)*
+
+| Retractor | Wire | Design | Indication | Activation |
+| :--- | :--- | :--- | :--- | :--- |
+| **Palatal** | 0.6 mm | Active arm **mesial** to the canine; 3 mm helix along the long axis of the canine; guide arm | **Palatally** placed canine | Open the helix **2 mm** at a time |
+| **Buccal self-supported** | **0.7 mm**, resists deformation | 3 mm helix **distal** to the long axis; active arm **away from tissue** | **Buccally** placed canine, especially overlapping the lateral incisor and not reachable from the lingual side | Not stated |
+| **U-loop** | 0.6 or 0.7 mm | Active arm, U-loop, retentive arm. Loop base **2 to 3 mm** below the cervical margin. Active arm bent at right angles from the **mesial** leg; **distal** leg becomes the retentive arm | Minimal retraction, **1 to 2 mm** | Compress the loop, or cut 2 mm off the active arm and readapt |
+| **Helical** | 0.6 mm | Active arm **towards the tissue**; 3 mm helix; loop base **3 to 4 mm** below the gingival margin. **Distal** arm forms the active arm; **mesial** arm passes between the premolars as retentive tag *(as printed)* | Not stated | Open the helix **2 mm**, or cut 2 mm off the active arm and readapt |
+
+* The U-loop is **mechanically less effective** than the others.
+* **Conflict in the chapter:** the summary calls the buccal self-supported "the only canine retractor made of 0.7 mm wire" *(p463)*, but the U-loop may be 0.6 **or 0.7 mm** *(p460)*.
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which coil spring opens space? **Open**, and it is compressed *(TPD p459)*.
+* **Catch question:** which springs move roots? **Uprighting and torquing** *(TPD p459)*.
+* **Catch question:** weakest canine retractor? **U-loop** *(TPD p460)*.
+* **Catch question:** which retractor's active arm is away from the tissue? **Buccal self-supported** *(TPD p460)*.
+
+
+#### 7. Must-Draw Diagram: Springs and Retractors
+
+Draw a palatal view with a **Z-spring, finger spring, T spring and coffin spring**, and buccal views of the **U-loop, helical and self-supported** retractors on the canine. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### U-Loop versus Helical Canine Retractor (TPD p460)
+
+| Feature | U-loop | Helical |
+| --- | --- | --- |
+| Wire | 0.6 or 0.7 mm | 0.6 mm |
+| Loop base below margin | 2 to 3 mm | 3 to 4 mm |
+| Helix | None | 3 mm |
+| Activation | Compress the loop | Open the helix 2 mm |
+
+
+##### Open versus Closed Coil Spring (TPD p459)
+
+| Feature | Open | Closed |
+| --- | --- | --- |
+| Placed | Compressed | Stretched |
+| Effect | Opens space | Closes space |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Palatal springs, and three canine retractors in buccal view.
+
+
+### High-Yield Viva Voce Pearls
+- Define a spring. (Answer: An active component of removable orthodontic appliances which brings about the desired tooth movement [TPD p456].)
+- What is a compound spring? (Answer: A spring with a helix [TPD p456].)
+- What does a Z-spring do? (Answer: Moves an incisor labially and corrects rotation [TPD p459].)
+- What is a T spring for? (Answer: Buccal movement of premolar and canine [TPD p459].)
+- What does a coffin spring do? (Answer: Dentoalveolar expansion of the maxillary arch [TPD p459].)
+- Which spring moves the root mesially or distally? (Answer: Uprighting spring [TPD p459].)
+- How does an open coil spring work? (Answer: It is compressed between two teeth and opens space [TPD p459].)
+- What is a canine retractor? (Answer: A spring that brings about distal movement of the canine [TPD p459].)
+- Classify canine retractors. (Answer: By location, design and mode of action [TPD p459].)
+- What is the helix diameter? (Answer: 3 mm [TPD p460].)
+- Why is 0.7 mm wire used in the buccal self-supported retractor? (Answer: To resist deformation [TPD p460].)
+- How much retraction does the U-loop give? (Answer: 1 to 2 mm [TPD p460].)
+- How is the helical retractor activated? (Answer: Open the helix 2 mm, or cut 2 mm from the active arm and readapt [TPD p460].)
+- Which retractor suits a palatally placed canine? (Answer: Palatal canine retractor [TPD p460].)
+
+
+---
+
+<a id='ortho_ch37_labial_bow'></a>
+## Labial Bows: Types and Uses
+**Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Labial bows are active components for overjet reduction and space closure (TPD Reference, p460).
+- Short bow: minor overjet. Long bow: also closes space distal to the canine (TPD p461).
+- Split bow: midline diastema (TPD p461).
+- Robert's retractor: severe proclination, light force over a longer time (TPD p461).
+- Mills and high labial bow with apron spring: large overjet (TPD p461).
+- Reverse loop and fitted bows: retention (TPD p461).
+
+> [!TIP]
+> **Clinical Pearl:** The larger the overjet, the more flexible the bow: short bow, then Robert's, then Mills or a high bow with apron spring (order made from TPD p461).
+
+> [!NOTE]
+> **Layman's Intuition — Curtain Rod across the Front:**
+> One rod runs across the front teeth. Change the loops at its ends and you change how stiff it is and what it can do.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Give various modifications of labial bow and their uses (*TPD questionnaire, p463*); (b) Robert's retractor; (c) Short versus long labial bow.
+* **Brief Answers (2 Marks each):** (1) Split labial bow; (2) Apron spring; (3) Reverse loop labial bow; (4) Fitted labial bow.
+
+
+#### 2. Introduction and Uses
+
+Active components for **overjet reduction**, **anterior space closure** and closing space **distal to canines** *(TPD Reference, p460)*.
+
+**Uses** *(p460)*
+
+1. Retraction of anterior teeth.
+2. **Retention** after active treatment.
+3. Reinforcement.
+4. Attachment of auxiliary springs.
+5. Carrying soldered attachments.
+
+
+#### 3. Types and Functions
+
+*(TPD Reference, Table 37.1, p461)*
+
+| Bow | Function |
+| :--- | :--- |
+| **Short** | Minor overjet reduction; anterior space closure; retention |
+| **Long** | Anterior space closure; closure of space **distal to canine**; guides the canine during retraction |
+| **Split** | Correction of **midline diastema** |
+| **Robert's retractor** | **Severe proclination** with an overjet of 4 mm; lighter forces over a longer time |
+| **Mills retractor** (extended labial bow) | Severe proclination or **large overjet** |
+| **High labial bow with apron spring** | Large overjet; **highly flexible**; also in **adults** |
+| **Reverse loop** | **Retains** anterior teeth after treatment |
+| **Fitted** | **Retention** |
+
+**Difference between books:** TPD says "an overjet of 4 mm" for Robert's retractor *(p461)*; the Orthodontics textbook says **over 4 mm** *(OAS Reference, p306)*.
+
+
+#### 4. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** space distal to the canine: short or long bow? **Long** *(TPD p461)*.
+* **Catch question:** which two are only for retention? **Reverse loop and fitted** *(TPD p461)*.
+* **Catch question:** bow for adults? **High labial bow with apron spring** *(TPD p461)*.
+* **Catch question:** active or retentive component? **Active** *(TPD p460)*.
+
+
+#### 5. Must-Draw Diagram: Labial Bows
+
+Draw the upper front teeth with the **short, long, split, Robert's, Mills** and **high bow with apron spring**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Short versus Long Labial Bow (TPD p461)
+
+| Feature | Short | Long |
+| --- | --- | --- |
+| Overjet | Minor reduction | Not listed |
+| Space distal to canine | No | Closes it |
+| Guides canine | No | Yes |
+| Retention | Yes | Not listed |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Front views of six labial bows.
+
+
+### High-Yield Viva Voce Pearls
+- What is a labial bow? (Answer: An active component for overjet reduction and space closure [TPD p460].)
+- Give five uses. (Answer: Retraction, retention, reinforcement, auxiliary springs and soldered attachments [TPD p460].)
+- When is a short labial bow used? (Answer: Minor overjet reduction, anterior space closure and retention [TPD p461].)
+- What extra does a long bow do? (Answer: Closes space distal to the canine and guides the canine [TPD p461].)
+- Which bow corrects a midline diastema? (Answer: Split labial bow [TPD p461].)
+- Why is Robert's retractor good for severe proclination? (Answer: It gives lighter forces over a longer time [TPD p461].)
+- What is the other name of Mills retractor? (Answer: Extended labial bow [TPD p461].)
+- Which bow has an apron spring? (Answer: High labial bow [TPD p461].)
+- Why can it be used in adults? (Answer: It is highly flexible [TPD p461].)
+- What is the reverse loop bow used for? (Answer: Retention of anterior teeth [TPD p461].)
+- What is a fitted labial bow used for? (Answer: Retention [TPD p461].)
+- How do the books differ on Robert's retractor? (Answer: TPD says an overjet of 4 mm; the Orthodontics textbook says over 4 mm [TPD p461; OAS p306].)
+
+
+---
+
+<a id='ortho_ch37_hawley'></a>
+## Hawley's Appliance
+**Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- A removable wire and acrylic palatal appliance; Charles Hawley, 1908 (TPD Reference, p455, p462).
+- Passive as a retainer, active for minor tooth movement (TPD p462).
+- Parts: acrylic base, Adam's clasp, labial bow (TPD p462).
+- Anterior bite plane: deep bite; leave 1 to 2 mm posterior gap (TPD p462).
+- Posterior bite plane with springs: anterior crossbite (TPD p462).
+- Recall every 4 to 6 weeks (TPD p462).
+
+> [!TIP]
+> **Clinical Pearl:** Teach the child to pull at the back clasps with a fingernail. Pulling the labial bow bends it and moves teeth the wrong way (TPD p462).
+
+> [!NOTE]
+> **Layman's Intuition — Plaster after a Fracture:**
+> After the bone is set, plaster holds it until it heals. After teeth are moved, a Hawley's holds them until bone fills in.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Summarize Hawley's appliance (*TPD questionnaire, p463*).
+* **Short Notes (5 Marks each):** (a) Modifications of Hawley's appliance; (b) Instructions to a patient with a removable appliance.
+* **Brief Answers (2 Marks each):** (1) Components; (2) Anterior bite plane; (3) Posterior bite plane; (4) Recall schedule.
+
+
+#### 2. Purpose, Components and Indications
+
+**Purpose** *(TPD Reference, p462)*: "A Hawley appliance can be used both as a passive retainer (for retaining or stabilizing teeth in their new position following orthodontic treatment) and as an active appliance in order to achieve minor tooth movements."
+
+| Component *(p462)* | Function |
+| :--- | :--- |
+| **Acrylic base** | Supports the elements |
+| **Adam's clasp** | Retention |
+| **Labial bow** | Retraction and stabilization |
+
+**Indications** *(p462)*
+
+* Hold teeth after correction and prevent **relapse** until bone fills around them.
+* Minor **tipping**, mesiodistal and buccal; simple **anterior crossbite**.
+
+
+#### 3. Advantages and Disadvantages
+
+*(TPD Reference, p462)*
+
+| Advantages | Disadvantages |
+| :--- | :--- |
+| Removed for brushing, flossing and social occasions | Success depends entirely on compliance |
+| Palatal acrylic gives significant **anchorage** | Speech may be affected |
+| | Only **tipping** |
+| | Rotated teeth are extremely difficult to correct |
+
+
+#### 4. Modifications
+
+*(TPD Reference, p462)*
+
+| Modification | Use | Design | How it works |
+| :--- | :--- | :--- | :--- |
+| **Anterior bite plane** | Anterior **deep bite** | Base extended behind the upper incisors on the rugae, **canine to canine** | Leaves a **1 to 2 mm** posterior gap; lower posterior teeth supra-erupt |
+| **Posterior bite plane** | **Anterior crossbite**, with springs | From the **premolars to the last erupted molar** | Keeps the front teeth from closing, so the crossbite can be corrected |
+| **Tongue crib** | **Thumb sucking, tongue thrusting** | Crib added; passive habit breaker | Depends on the type and placement of the crib |
+
+
+#### 5. Insertion and Instructions
+
+*(TPD Reference, p462-463)*
+
+1. Insert the **posterior** part first, then the anterior.
+2. Seat it by pressing on the occlusal surfaces.
+3. Remove by pulling the **back clasps** with a fingernail. **Never pull the labial bow.**
+4. Wear **day and night**.
+5. Remove while **eating**.
+6. After each meal and before bedtime, clean the teeth and the appliance.
+7. Do not rinse in **hot water**.
+8. Avoid chewing gum, candy and hard food such as crusty bread or nuts.
+9. If broken or uncomfortable, make an appointment for a replacement.
+
+**Recall:** every **4 to 6 weeks**, for tooth movement and adjustment *(p462)*.
+
+
+#### 6. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** deep bite: anterior or posterior bite plane? **Anterior** *(TPD p462)*.
+* **Catch question:** crossbite: which bite plane? **Posterior** *(TPD p462)*.
+* **Catch question:** which teeth erupt with the anterior bite plane? **Lower posterior** *(TPD p462)*.
+* **Catch question:** worn at meals? **No** *(TPD p462)*.
+
+
+#### 7. Must-Draw Diagram: Hawley's Appliance and Bite Planes
+
+Draw the palatal view of the plain **Hawley's**, one with an **anterior bite plane**, one with a **posterior bite plane** and one with a **tongue crib**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Anterior versus Posterior Bite Plane (TPD p462)
+
+| Feature | Anterior | Posterior |
+| --- | --- | --- |
+| Used for | Deep bite | Anterior crossbite |
+| Extent | Canine to canine | Premolar to last erupted molar |
+| Teeth out of contact | Posterior, 1 to 2 mm | Anterior |
+| Springs | Not stated | Yes |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Palatal views of the Hawley's appliance and its three modifications.
+
+
+### High-Yield Viva Voce Pearls
+- What is a Hawley's appliance? (Answer: A removable wire and acrylic palatal appliance [TPD p462].)
+- Is it active or passive? (Answer: Both: a passive retainer and an active appliance for minor movements [TPD p462].)
+- Name its components. (Answer: Acrylic base, Adam's clasps and labial bow [TPD p462].)
+- Why is retention needed after treatment? (Answer: To prevent relapse until bone fills around the moved teeth [TPD p462].)
+- What gives its anchorage? (Answer: The palatal acrylic [TPD p462].)
+- Which movement can it produce? (Answer: Only tipping [TPD p462].)
+- What is the anterior bite plane for? (Answer: Anterior deep bite [TPD p462].)
+- How large is the posterior gap? (Answer: 1 to 2 mm [TPD p462].)
+- What does the posterior bite plane do? (Answer: Keeps the anterior teeth apart so that a crossbite can be corrected [TPD p462].)
+- What is the tongue crib version for? (Answer: Thumb sucking and tongue thrusting [TPD p462].)
+- How should it be removed? (Answer: By the back clasps, never the labial bow [TPD p462].)
+- What is the recall interval? (Answer: 4 to 6 weeks [TPD p462].)
+- What food is avoided? (Answer: Chewing gum, candy, crusty bread and nuts [TPD p463].)
+
+
+---
+
+<a id='ortho_ch37_oral_screen'></a>
+## Vestibular (Oral) Screen in Mouth Breathing
+**Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- A curved acrylic shield in the labial vestibule; Newell, 1912 (TPD Reference, p460).
+- Works by force application and force elimination (TPD p460).
+- Mostly used to intercept mouth breathing (TPD p460).
+- ENT clearance is mandatory first (TPD p462).
+- Start with about 50 holes; close 10 at each weekly visit (TPD p462).
+- Also used for thumb sucking, tongue thrusting, lip and cheek biting (TPD p462).
+
+> [!TIP]
+> **Clinical Pearl:** Never seal the mouth of a child who cannot breathe through the nose. ENT clearance comes first (TPD p462).
+
+> [!NOTE]
+> **Layman's Intuition — Closing a Window Slowly:**
+> Shut a window in one go and people protest. Close it a little each week and nobody notices: the child learns to use the nose.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Management of mouth breathing habit through oral screen (*TPD questionnaire, p463*); (b) Principle of the vestibular screen.
+* **Brief Answers (2 Marks each):** (1) Who introduced the oral screen?; (2) Why is ENT clearance needed?; (3) Why are holes made?; (4) Other uses.
+
+
+#### 2. Definition and Principle
+
+**Definition** *(TPD Reference, p460)*: "It is a simple functional appliance that takes the form of a curved shield of acrylic placed in labial vestibule." Introduced by **Newell, 1912**.
+
+**Principle** *(p460)*
+
+* **Force application:** applies the circumoral muscle force to certain teeth.
+* **Force elimination:** relieves teeth of those forces, so that the **tongue** can move them.
+
+
+#### 3. Indications
+
+*(TPD Reference, p460, p462)*
+
+1. **Mouth breathing**, the main use.
+2. Thumb sucking, tongue thrusting, lip biting, cheek biting.
+3. Mild disto-occlusion.
+4. **Muscle exercises.**
+5. Mild anterior proclination.
+
+
+#### 4. Management of Mouth Breathing
+
+*(TPD Reference, p462)*
+
+1. **ENT clearance** is mandatory: the mouth passage will be closed. Rule out **adenoids, nasal polyp, deviated nasal septum**.
+2. Make about **50 holes** in the appliance.
+3. After a few days, once comfortable, recall **every week** and close **10 holes** at each visit.
+4. In time all holes are sealed, and the patient breathes through the **nose**.
+
+At 10 holes a week, 50 holes take about **5 weekly visits** *(extra: arithmetic)*.
+
+Fabrication and modifications are in Chapter 33 *(TPD p398-399)*.
+
+
+#### 5. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** first step before an oral screen? **ENT clearance** *(TPD p462)*.
+* **Catch question:** why not seal it on day one? The patient needs time to **acclimatize** *(TPD p462)*.
+* **Catch question:** which force moves teeth when lips are held off? The **tongue** *(TPD p460)*.
+
+
+#### 6. Must-Draw Diagram: Closing the Holes
+
+Draw the oral screen in front view with **50 holes**, then half closed, then sealed, with the weekly steps below. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Two Principles of the Oral Screen (TPD p460)
+
+| Feature | Force application | Force elimination |
+| --- | --- | --- |
+| What it does | Passes lip force to the teeth | Holds lip force off the teeth |
+| Moving force | Circumoral muscles | Tongue |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Oral screen with 50 holes being closed in stages.
+
+
+### High-Yield Viva Voce Pearls
+- What is an oral screen? (Answer: A simple functional appliance, a curved acrylic shield in the labial vestibule [TPD p460].)
+- Who introduced it? (Answer: Newell, 1912 [TPD p460].)
+- What are its two principles? (Answer: Force application and force elimination [TPD p460].)
+- What is its main use? (Answer: Intercepting mouth breathing [TPD p460].)
+- Name other habits it treats. (Answer: Thumb sucking, tongue thrusting, lip biting and cheek biting [TPD p462].)
+- What must be done first in a mouth breather? (Answer: ENT clearance [TPD p462].)
+- Which nasal problems are ruled out? (Answer: Adenoids, nasal polyp and deviated nasal septum [TPD p462].)
+- How many holes are made? (Answer: Around 50 [TPD p462].)
+- How many are closed at each visit? (Answer: 10 [TPD p462].)
+- How often is the patient recalled? (Answer: Every week [TPD p462].)
+- What is the end point? (Answer: All holes sealed and the patient breathes through the nose [TPD p462].)
+- Can it correct proclination? (Answer: Yes, mild anterior proclination [TPD p462].)
+
+
+---
+
 <a id='caries_ch38_definition_classification'></a>
 ## Dental Caries: Definitions and Classification
 **Category:** Dental Caries | **Standard:** Long Essay Model | **Reading Time:** 11 min read
@@ -39588,6 +40452,22 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 | **Tanaka-Johnston** | Half the lower incisors + 10.5 or 11.0 | TPD p416 |
 | **Moyers** | Lower incisors, chart at 75 percent | TPD p413-414 |
 | **Total space** | Anterior, middle, posterior; TMIA x 0.8; 3 mm a year | TPD p413-415 |
+
+
+#### 42. Master Matrix: Removable Orthodontic Appliances (Chapter 37)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Parts** | Clasp (retentive), bow, spring, screw (active), base plate | TPD p455-456 |
+| **First appliance** | Charles Hawley, 1908 | TPD p455 |
+| **Adam's clasp** | 1948; 0.7 mm; bridge 2 mm away at 45 degrees | TPD p457 |
+| **C and Jackson's clasps** | 0.7 mm; not on partially erupted teeth | TPD p458 |
+| **Southend, delta** | Front teeth; twin block, 0.8 mm | TPD p458 |
+| **Springs** | Z labial, T buccal, coffin expansion, open coil opens space | TPD p459 |
+| **Canine retractors** | Palatal 0.6, buccal 0.7, U-loop 1 to 2 mm, helical 0.6 | TPD p460 |
+| **Labial bows** | Split: diastema; Robert's: severe proclination; long: distal to canine | TPD p461 |
+| **Hawley's** | Anterior bite plane: deep bite; posterior: crossbite | TPD p462 |
+| **Oral screen** | Newell 1912; ENT clearance; 50 holes, close 10 a week | TPD p460, p462 |
 
 
 ### High-Yield Viva Voce Pearls

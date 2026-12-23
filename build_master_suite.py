@@ -56,6 +56,7 @@ from content.ortho_myofunctional_therapy import CHAPTERS as c_ortho33
 from content.ortho_model_analysis import CHAPTERS as c_ortho34
 from content.ortho_space_management import CHAPTERS as c_ortho35
 from content.ortho_serial_extraction import CHAPTERS as c_ortho36
+from content.ortho_removable_appliances import CHAPTERS as c_ortho37
 from content.caries_dental_caries import CHAPTERS as c_caries38
 from content.caries_risk_assessment import CHAPTERS as c_caries39
 from content.caries_diagnostic_aids import CHAPTERS as c_caries40
@@ -82,7 +83,7 @@ from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_behav18 + c_behav19 + c_behav20 + c_behav21 + c_behav22 + c_behav23 + c_prev03 + c_prev24 + c_prev25 + c_prev26 + c_prev27 + c_prev28 + c_prev29 + c_ortho30 + c_ortho31 + c_ortho32 + c_ortho33 + c_ortho34 + c_ortho35 + c_ortho36 + c_caries38 + c_caries39 + c_caries40 + c_caries41 + c_caries42 + c_caries43 + c_resto44 + c_resto45 + c_resto46 + c_resto47 + c_resto48 + c_resto49 + c_pulp50 + c_pulp51 + c_pulp52 + c_pulp53 + c_pulp54 + c_pulp55 + c_pulp56 + c_surg63 + c_surg65 + c_cheat
+ALL_CHAPTERS = c1 + c_behav18 + c_behav19 + c_behav20 + c_behav21 + c_behav22 + c_behav23 + c_prev03 + c_prev24 + c_prev25 + c_prev26 + c_prev27 + c_prev28 + c_prev29 + c_ortho30 + c_ortho31 + c_ortho32 + c_ortho33 + c_ortho34 + c_ortho35 + c_ortho36 + c_ortho37 + c_caries38 + c_caries39 + c_caries40 + c_caries41 + c_caries42 + c_caries43 + c_resto44 + c_resto45 + c_resto46 + c_resto47 + c_resto48 + c_resto49 + c_pulp50 + c_pulp51 + c_pulp52 + c_pulp53 + c_pulp54 + c_pulp55 + c_pulp56 + c_surg63 + c_surg65 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

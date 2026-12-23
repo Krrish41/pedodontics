@@ -4805,8 +4805,176 @@ def _svg_ch34_total():
     return "".join(p) + '</svg>'
 
 
+def _plate37(cx, oy, k=1.0, bow=True):
+    """Upper plate from the palatal side: acrylic, teeth, molar clasps, labial bow."""
+    f = lambda dx, dy: f"{cx + dx * k:.1f} {oy + dy * k:.1f}"
+    p = [f'<path d="M{f(-66, 150)} L{f(-68, 90)} Q{f(-56, 14)} {f(0, 12)} Q{f(56, 14)} {f(68, 90)} L{f(66, 150)} Q{f(0, 190)} {f(-66, 150)} Z" fill="#f472b6" fill-opacity="0.45" stroke="#f472b6" stroke-width="2"/>']
+    for dx, dy, r in _ARCH34:
+        for s in (-1, 1):
+            p.append(f'<circle cx="{cx + s * dx * k:.1f}" cy="{oy + dy * k:.1f}" r="{r * k:.1f}" fill="#f8fafc" stroke="#475569" stroke-width="2"/>')
+    if bow:
+        p.append(f'<path d="M{f(-60, 54)} L{f(-84, 46)} Q{f(-94, 26)} {f(-72, 14)} Q{f(0, -48)} {f(72, 14)} Q{f(94, 26)} {f(84, 46)} L{f(60, 54)}" fill="none" stroke="#38bdf8" stroke-width="3.5"/>')
+    for s in (-1, 1):
+        p.append(f'<path d="M{f(s * 60, 120)} H{cx + s * 106 * k:.1f} L{f(s * 112, 128)} V{oy + 152 * k:.1f} L{f(s * 106, 161)} H{cx + s * 60 * k:.1f}" fill="none" stroke="#fbbf24" stroke-width="3.5"/>')
+    return "".join(p)
+
+
+def _svg_ch37_parts():
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="PARTS OF A REMOVABLE APPLIANCE (TPD p455-456)")]
+    p.append(_panel(20, 48, 400, 356, "UPPER PLATE", "#38bdf8") + _plate37(220, 126, 1.25))
+    p.append('<path d="M178 152 L200 204" fill="none" stroke="#34d399" stroke-width="4" stroke-linecap="round"/><circle cx="206" cy="212" r="9" fill="none" stroke="#34d399" stroke-width="4"/><path d="M212 219 L222 246" fill="none" stroke="#34d399" stroke-width="4" stroke-linecap="round"/>')
+    p.append(_lines(220, 300, ["base plate"], 16, 18, "#ffffff", "middle") + _lines(40, 104, ["labial bow"], 15.5, 18, "#7dd3fc") + _lines(226, 208, ["spring"], 15.5, 18, "#6ee7b7") + _lines(36, 268, ["clasp"], 15.5, 18, "#fde68a"))
+    for y, t, c, rows in ((48, "RETENTIVE: CLASP", "#fbbf24", ["Holds the appliance", "Engages undercuts, no active force"]), (170, "ACTIVE: BOW, SPRING, SCREW", "#38bdf8", ["Moves the teeth", "Tipping only, not bodily"]), (292, "BASE PLATE: ACRYLIC", "#f472b6", ["Usually self-curing", "Carries all parts and bite planes"])):
+        p.append(_panel(435, y, 365, 112, t, c) + _lines(451, y + 58, rows, 16, 28))
+    return "".join(p) + '</svg>'
+
+
+def _pair37(x, y):
+    """Two lower posterior teeth, buccal view."""
+    return f'<rect x="{x - 66}" y="{y + 32}" width="132" height="40" rx="8" fill="#5b2636"/>' + _tooth_side(x - 31, y + 34, 58, "", False, 0, "#f8fafc", 40, 34) + _tooth_side(x + 31, y + 34, 58, "", False, 0, "#f8fafc", 40, 34)
+
+
+def _svg_ch37_clasps():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="TYPES OF CLASPS (TPD p458)")]
+    w = 'fill="none" stroke="#fbbf24" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"'
+    cells = (("CIRCUMFERENTIAL (C)", ["0.7 mm wire", "Buccal cervical undercut"], "M{a} {t} Q{b} {m} {c} {l} Q{d} {n} {e} {k}"),
+             ("JACKSON'S (U), 1906", ["0.7 mm wire", "Fully erupted teeth only"], "U"),
+             ("TRIANGULAR", ["Between two back teeth", "Accessory clasp"], "T"),
+             ("BALL END", ["0.7 mm, silver solder", "Extra retention"], "B"),
+             ("SCHWARZ (ARROWHEAD)", ["Fills the vestibule", "Special pliers"], "S"),
+             ("SOUTHEND", ["Front teeth", "Incisors not proclined"], "E"))
+    for i, (t, rows, k) in enumerate(cells):
+        x, y = 20 + (i % 3) * 265, 48 + (i // 3) * 216
+        cx, ty = x + 125, y + 62
+        p.append(_panel(x, y, 250, 204, t, "#38bdf8"))
+        if k == "E":
+            p.append(f'<rect x="{cx - 70}" y="{ty - 22}" width="140" height="40" rx="8" fill="#5b2636"/>' + "".join(_tooth_side(cx + s * 23, ty + 16, 44, "", True, crown=52, root=36, two=False) for s in (-1, 1)))
+            p.append(f'<path d="M{cx - 46} {ty + 50} Q{cx - 48} {ty + 14} {cx - 24} {ty + 14} Q{cx - 6} {ty + 14} {cx} {ty + 32} Q{cx + 6} {ty + 14} {cx + 24} {ty + 14} Q{cx + 48} {ty + 14} {cx + 46} {ty + 50}" {w}/>')
+        else:
+            p.append(_pair37(cx, ty))
+            if i == 0:
+                p.append(f'<path d="M{cx + 1} {ty - 6} Q{cx + 2} {ty + 28} {cx + 30} {ty + 31} Q{cx + 48} {ty + 32} {cx + 54} {ty + 22}" {w}/>')
+            elif i == 1:
+                p.append(f'<path d="M{cx + 1} {ty - 6} Q{cx} {ty + 32} {cx + 31} {ty + 33} Q{cx + 62} {ty + 32} {cx + 61} {ty - 6}" {w}/>')
+            elif i == 2:
+                p.append(f'<path d="M{cx} {ty - 8} V{ty + 10} L{cx - 11} {ty + 32} H{cx + 11} L{cx} {ty + 10}" {w}/>')
+            elif i == 3:
+                p.append(f'<path d="M{cx} {ty - 8} V{ty + 22}" {w}/><circle cx="{cx}" cy="{ty + 27}" r="8" fill="#fbbf24"/>')
+            else:
+                p.append(f'<path d="M{cx - 66} {ty + 2} V{ty + 44} Q{cx - 64} {ty + 58} {cx - 40} {ty + 56} Q{cx - 14} {ty + 56} {cx - 12} {ty + 36} L{cx} {ty + 20} L{cx + 12} {ty + 36} Q{cx + 14} {ty + 56} {cx + 40} {ty + 56} Q{cx + 64} {ty + 58} {cx + 66} {ty + 2}" {w}/>')
+        p.append(_lines(cx, y + 162, rows, 15.5, 25, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch37_adams():
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="ADAM'S CLASP (TPD p457)")]
+    p.append(_panel(20, 48, 385, 366, "FROM THE CHEEK SIDE", "#38bdf8") + '<rect x="50" y="252" width="324" height="70" rx="10" fill="#5b2636"/>' + _tooth_side(212, 256, 170, "", False, 0, "#f8fafc", 122, 60))
+    p.append('<path d="M118 128 Q112 190 118 224 Q124 246 138 236 L150 200 H274 L286 236 Q300 246 306 224 Q312 190 306 128" fill="none" stroke="#fbbf24" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>')
+    p.append(_lines(212, 190, ["bridge"], 17, 18, "#0b1329", "middle") + _lines(32, 276, ["arrowhead"], 15.5, 18, "#fde68a") + _arrow(92, 262, 122, 242, "#fde68a") + _lines(32, 112, ["retentive arm"], 15.5, 18, "#fde68a") + _arrow(80, 118, 112, 140, "#fde68a"))
+    p.append(_lines(212, 352, ["Arrowheads in mesial and distal undercuts", "0.7 mm wire; 0.6 mm on deciduous molars"], 15.5, 28, "#e2e8f0", "middle"))
+    p.append(_panel(415, 48, 385, 366, "FROM THE SIDE", "#34d399") + '<path d="M480 252 H590 V322 H480 Z" fill="#5b2636"/>' + _tooth_side(560, 256, 110, "", False, 0, "#f8fafc", 122, 56))
+    p.append('<path d="M664 172 L632 204" stroke="#fbbf24" stroke-width="8" stroke-linecap="round"/><path d="M632 204 Q618 222 612 236" fill="none" stroke="#fbbf24" stroke-width="5"/><path d="M617 182 H646" stroke="#f472b6" stroke-width="3"/>')
+    p.append(_lines(672, 160, ["bridge", "at 45 degrees"], 15.5, 20, "#fde68a") + _lines(660, 212, ["2 mm from", "the tooth"], 15.5, 20, "#f9a8d4"))
+    p.append(_lines(607, 352, ["Midway between occlusal surface", "and gingival margin"], 15.5, 28, "#e2e8f0", "middle") + '</svg>')
+    return "".join(p)
+
+
+def _svg_ch37_springs():
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="SPRINGS AND CANINE RETRACTORS (TPD p459-460)")]
+    w = 'fill="none" stroke="#fbbf24" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"'
+    circ = lambda x, y, r=20: f'<circle cx="{x}" cy="{y}" r="{r}" fill="#f8fafc" stroke="#475569" stroke-width="2"/>'
+    p.append(_panel(20, 48, 185, 200, "Z-SPRING", "#38bdf8") + circ(92, 118) + circ(134, 118) + f'<path d="M76 142 H112 L78 160 H112 V186" {w}/>' + _arrow(92, 97, 92, 80, "#34d399") + _lines(112, 212, ["incisor labially,", "rotation"], 15, 21, "#e2e8f0", "middle"))
+    p.append(_panel(218, 48, 185, 200, "FINGER SPRING", "#38bdf8") + circ(278, 108) + circ(340, 108) + f'<path d="M256 92 V160" {w}/><circle cx="264" cy="164" r="9" fill="none" stroke="#fbbf24" stroke-width="4"/><path d="M272 168 V190" {w}/>' + _arrow(300, 108, 318, 108, "#34d399") + _lines(310, 212, ["tooth in line", "of the arch"], 15, 21, "#e2e8f0", "middle"))
+    p.append(_panel(416, 48, 185, 200, "T SPRING", "#38bdf8") + circ(470, 128, 24) + f'<path d="M500 104 V152 M500 118 H530 V138 H500 M530 128 H566" {w}/>' + _arrow(446, 128, 428, 128, "#34d399") + _lines(508, 212, ["premolar, canine", "buccally"], 15, 21, "#e2e8f0", "middle"))
+    p.append(_panel(614, 48, 186, 200, "COFFIN SPRING", "#38bdf8") + f'<path d="M640 88 H696 V188 H640 Z M718 88 H774 V188 H718 Z" fill="#f472b6" fill-opacity="0.45"/><path d="M680 116 Q694 104 694 124 Q664 180 707 182 Q750 180 720 124 Q720 104 734 116" {w}/>' + _arrow(660, 100, 634, 100, "#34d399") + _arrow(754, 100, 780, 100, "#34d399") + _lines(707, 212, ["expands the", "upper arch"], 15, 21, "#e2e8f0", "middle"))
+    for x, t, rows, d in ((20, "U-LOOP", ["0.6 or 0.7 mm; 1 to 2 mm only", "Compress the loop"], 0), (285, "HELICAL", ["0.6 mm; 3 mm helix", "Open the helix 2 mm"], 1), (550, "BUCCAL SELF-SUPPORTED", ["0.7 mm; 3 mm helix", "Canine high on the cheek side"], 2)):
+        p.append(_panel(x, 262, 250, 242, t, "#34d399") + f'<rect x="{x + 22}" y="296" width="206" height="76" rx="8" fill="#5b2636"/>')
+        for dx, ww, h in ((52, 34, 46), (96, 40, 54), (152, 38, 44), (198, 38, 44)):
+            p.append(_tooth_side(x + dx, 370, ww, "", True, crown=h, root=56, two=False))
+        a = x + 96
+        if d == 0:
+            p.append(f'<path d="M{a - 20} 398 H{a + 20} V350 Q{a + 28} 334 {a + 37} 350 V414" {w}/>')
+        elif d == 1:
+            p.append(f'<path d="M{a - 20} 398 H{a + 20} V340" {w}/><circle cx="{a + 27}" cy="332" r="9" fill="none" stroke="#fbbf24" stroke-width="4"/><path d="M{a + 35} 336 V414" {w}/>')
+        else:
+            p.append(f'<path d="M{a - 20} 390 L{a + 16} 336" {w}/><circle cx="{a + 22}" cy="328" r="9" fill="none" stroke="#fbbf24" stroke-width="5"/><path d="M{a + 30} 334 Q{a + 76} 350 {a + 80} 414" {w}/>')
+        p.append(_arrow(a - 6, 434, a + 34, 434, "#fde68a") + _lines(x + 125, 462, rows, 15.5, 26, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch37_bows():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LABIAL BOWS, FRONT VIEW (TPD p461)")]
+    w = 'fill="none" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"'
+    data = (("SHORT", ["Minor overjet, retention"], 0), ("LONG", ["Space distal to canine"], 1), ("SPLIT", ["Midline diastema"], 2), ("ROBERT'S", ["Severe proclination"], 3), ("MILLS", ["Large overjet"], 4), ("HIGH WITH APRON SPRING", ["Large overjet, adults"], 5))
+    for i, (t, rows, d) in enumerate(data):
+        x, y = 20 + (i % 3) * 265, 48 + (i // 3) * 216
+        c, g = x + 125, y + 104
+        p.append(_panel(x, y, 250, 204, t, "#38bdf8") + f'<rect x="{x + 12}" y="{y + 42}" width="226" height="{62}" rx="8" fill="#5b2636"/>')
+        for s in (-1, 1):
+            for dx, ww, h in ((16, 31, 46), (45, 26, 40), (73, 28, 45), (100, 25, 38)):
+                p.append(_tooth_side(c + s * dx, g, ww, "", True, crown=h, root=42, two=False))
+        b = g + 20
+        L, R = c - 73, c + 73
+        if d == 0:
+            p.append(f'<path d="M{L - 14} {g + 40} V{g - 14} Q{L - 6} {g - 32} {L + 4} {g - 14} V{b} H{R - 4} V{g - 14} Q{R + 6} {g - 32} {R + 14} {g - 14} V{g + 40}" {w}/>')
+        elif d == 1:
+            p.append(f'<path d="M{L - 41} {g + 36} V{g - 14} Q{L - 31} {g - 32} {L - 20} {g - 14} V{b} H{R + 20} V{g - 14} Q{R + 31} {g - 32} {R + 41} {g - 14} V{g + 36}" {w}/>')
+        elif d == 2:
+            p.append(f'<path d="M{L - 14} {g + 40} V{g - 14} Q{L - 6} {g - 32} {L + 4} {g - 14} V{b - 4} H{c + 30}" {w}/><path d="M{R + 14} {g + 40} V{g - 14} Q{R + 6} {g - 32} {R - 4} {g - 14} V{b + 6} H{c - 30}" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>')
+        elif d == 3:
+            p.append(f'<path d="M{L - 14} {g + 40} V{g - 20} M{L - 2} {g - 20} V{b} H{R + 2} V{g - 20} M{R + 14} {g - 20} V{g + 40}" {w}/>' + "".join(f'<circle cx="{q}" cy="{g - 27}" r="8" fill="none" stroke="#fbbf24" stroke-width="4"/>' for q in (L - 8, R + 8)))
+        elif d == 4:
+            p.append(f'<path d="M{L - 14} {g + 40} V{g - 20} Q{L - 12} {g - 38} {L + 10} {g - 38} H{c - 22} Q{c - 8} {g - 24} {c - 22} {g - 12} H{L + 12} Q{L - 6} {g + 6} {L + 12} {b} H{R - 12} Q{R + 6} {g + 6} {R - 12} {g - 12} H{c + 22} Q{c + 8} {g - 24} {c + 22} {g - 38} H{R - 10} Q{R + 12} {g - 38} {R + 14} {g - 20} V{g + 40}" {w}/>')
+        else:
+            p.append(f'<path d="M{L - 14} {g + 40} V{g - 20} Q{L - 8} {g - 42} {L + 14} {g - 42} H{R - 14} Q{R + 8} {g - 42} {R + 14} {g - 20} V{g + 40}" {w}/><path d="M{c - 38} {g - 42} V{b} H{c + 38} V{g - 42}" fill="none" stroke="#34d399" stroke-width="3.5"/>')
+        p.append(_lines(c, y + 184, rows, 16, 25, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch37_hawley():
+    p = [_SVG_OPEN.format(w=820, h=390), _TITLE.format(x=410, t="HAWLEY'S APPLIANCE AND MODIFICATIONS (TPD p462)")]
+    for i, (t, c, rows) in enumerate((("PLAIN", "#38bdf8", ["Retainer, or", "minor tipping"]), ("ANTERIOR BITE PLANE", "#fbbf24", ["Deep bite", "1 to 2 mm gap behind"]), ("POSTERIOR BITE PLANE", "#34d399", ["Anterior crossbite", "with springs"]), ("TONGUE CRIB", "#f43f5e", ["Thumb sucking,", "tongue thrusting"]))):
+        x = 15 + i * 200
+        cx = x + 95
+        p.append(_panel(x, 48, 190, 326, t, c) + _plate37(cx, 122, 0.76))
+        if i == 1:
+            p.append(f'<path d="M{cx - 40} 156 Q{cx - 32} 132 {cx} 130 Q{cx + 32} 132 {cx + 40} 156 Q{cx} 176 {cx - 40} 156 Z" fill="#fbbf24"/>')
+        elif i == 2:
+            p.append("".join(f'<rect x="{cx + s * 66 - 16}" y="166" width="32" height="112" rx="10" fill="#34d399" fill-opacity="0.85"/>' for s in (-1, 1)) + f'<path d="M{cx - 26} 142 H{cx - 8} L{cx - 24} 156 H{cx - 8} V176 M{cx + 26} 142 H{cx + 8} L{cx + 24} 156 H{cx + 8} V176" fill="none" stroke="#fde68a" stroke-width="3"/>')
+        elif i == 3:
+            p.append(f'<path d="M{cx - 30} 172 V146 Q{cx - 24} 136 {cx - 18} 146 V164 Q{cx - 12} 172 {cx - 6} 164 V146 Q{cx} 136 {cx + 6} 146 V164 Q{cx + 12} 172 {cx + 18} 164 V146 Q{cx + 24} 136 {cx + 30} 146 V172" fill="none" stroke="#fde68a" stroke-width="4"/>')
+        p.append(_lines(cx, 322, rows, 15.5, 25, "#e2e8f0", "middle"))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch37_screen():
+    p = [_SVG_OPEN.format(w=820, h=400), _TITLE.format(x=410, t="ORAL SCREEN FOR MOUTH BREATHING (TPD p462)")]
+    for i, (t, n, c, rows) in enumerate((("START: ABOUT 50 HOLES", 50, "#38bdf8", ["ENT clearance first", "Child gets used to it"]), ("EVERY WEEK: CLOSE 10", 20, "#fbbf24", ["Example: 20 left", "after three visits"]), ("END: ALL SEALED", 0, "#34d399", ["Breathes through", "the nose"]))):
+        x = 20 + i * 265
+        p.append(_panel(x, 48, 250, 226, t, c) + f'<path d="M{x + 20} 118 Q{x + 125} 84 {x + 230} 118 Q{x + 240} 150 {x + 230} 182 Q{x + 125} 216 {x + 20} 182 Q{x + 10} 150 {x + 20} 118 Z" fill="#f472b6" fill-opacity="0.75" stroke="#f9a8d4" stroke-width="2"/>')
+        for k in range(n):
+            p.append(f'<circle cx="{x + 35 + (k % 10) * 20}" cy="{(124 if n == 50 else 138) + (k // 10) * (13 if n == 50 else 24)}" r="4.2" fill="#0b1329"/>')
+        p.append(_lines(x + 125, 236, rows, 15.5, 23, "#e2e8f0", "middle"))
+    p.append(_panel(20, 288, 780, 96, "HOW IT WORKS (TPD p460)", "#a78bfa") + _lines(410, 340, ["Force application: lip pressure reaches the front teeth", "Force elimination: lip is held off, so the tongue moves the teeth"], 16, 26, "#e2e8f0", "middle") + '</svg>')
+    return "".join(p)
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "ortho_ch37_removable_basics" in ch_id:
+        return _svg_ch37_parts()
+    if "ortho_ch37_clasps" in ch_id:
+        return _svg_ch37_clasps()
+    if "ortho_ch37_adams_clasp" in ch_id:
+        return _svg_ch37_adams()
+    if "ortho_ch37_springs_retractors" in ch_id:
+        return _svg_ch37_springs()
+    if "ortho_ch37_labial_bow" in ch_id:
+        return _svg_ch37_bows()
+    if "ortho_ch37_hawley" in ch_id:
+        return _svg_ch37_hawley()
+    if "ortho_ch37_oral_screen" in ch_id:
+        return _svg_ch37_screen()
     if "ortho_ch34_arch_width" in ch_id:
         return _svg_ch34_pont()
     if "ortho_ch34_carey_howe" in ch_id:
@@ -5227,6 +5395,34 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "ortho_ch37_removable_basics": {
+        "title": "A Backpack",
+        "analogy": "Straps hold it on (clasps), the bag carries everything (base plate), and what is inside does the work (springs and bows)."
+    },
+    "ortho_ch37_clasps": {
+        "title": "Belt below the Belly",
+        "analogy": "A belt stays up when it grips below the widest part. A clasp grips the tooth below its widest part, in the undercut."
+    },
+    "ortho_ch37_adams_clasp": {
+        "title": "Two Fingers and a Handle",
+        "analogy": "The arrowheads are two fingertips gripping the corners of the tooth. The bridge is the handle joining them, free of the tooth."
+    },
+    "ortho_ch37_springs_retractors": {
+        "title": "Safety Pin",
+        "analogy": "The coil of a safety pin makes it springy. Open the coil a little and the arm presses: this is how a helical retractor is activated."
+    },
+    "ortho_ch37_labial_bow": {
+        "title": "Curtain Rod across the Front",
+        "analogy": "One rod runs across the front teeth. Change the loops at its ends and you change how stiff it is and what it can do."
+    },
+    "ortho_ch37_hawley": {
+        "title": "Plaster after a Fracture",
+        "analogy": "After the bone is set, plaster holds it until it heals. After teeth are moved, a Hawley's holds them until bone fills in."
+    },
+    "ortho_ch37_oral_screen": {
+        "title": "Closing a Window Slowly",
+        "analogy": "Shut a window in one go and people protest. Close it a little each week and nobody notices: the child learns to use the nose."
+    },
     "ortho_ch34_arch_width": {
         "title": "Curtain and Window",
         "analogy": "Measure the curtain (four incisors) and you can tell how wide the window (the arch) should be. If the real window is smaller, widen it."
@@ -6062,6 +6258,41 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "ortho_ch37_removable_basics": [
+        {"q": "First removable appliance?", "a": "Charles Hawley, 1908 (TPD p455)."},
+        {"q": "Three parts?", "a": "Retentive, active, base plate (TPD p455-456)."},
+        {"q": "Movement not possible?", "a": "Bodily movement (TPD p456)."}
+    ],
+    "ortho_ch37_clasps": [
+        {"q": "Simplest clasp?", "a": "Circumferential (TPD p458)."},
+        {"q": "Clasp for front teeth?", "a": "Southend (TPD p458)."},
+        {"q": "Clasp of the twin block?", "a": "Delta, 0.8 mm (TPD p458)."}
+    ],
+    "ortho_ch37_adams_clasp": [
+        {"q": "Year of Adam's clasp?", "a": "1948 (TPD p457)."},
+        {"q": "Bridge to tooth distance?", "a": "2 mm (TPD p457)."},
+        {"q": "Wire on deciduous molars?", "a": "0.6 mm (TPD p457)."}
+    ],
+    "ortho_ch37_springs_retractors": [
+        {"q": "Coffin spring?", "a": "Expands the maxillary arch (TPD p459)."},
+        {"q": "Helix diameter of retractors?", "a": "3 mm (TPD p460)."},
+        {"q": "Buccal self-supported wire?", "a": "0.7 mm (TPD p460)."}
+    ],
+    "ortho_ch37_labial_bow": [
+        {"q": "Bow for diastema?", "a": "Split labial bow (TPD p461)."},
+        {"q": "Mills retractor is also called?", "a": "Extended labial bow (TPD p461)."},
+        {"q": "Bows for retention only?", "a": "Reverse loop and fitted (TPD p461)."}
+    ],
+    "ortho_ch37_hawley": [
+        {"q": "Deep bite modification?", "a": "Anterior bite plane (TPD p462)."},
+        {"q": "Crossbite modification?", "a": "Posterior bite plane with springs (TPD p462)."},
+        {"q": "Recall?", "a": "4 to 6 weeks (TPD p462)."}
+    ],
+    "ortho_ch37_oral_screen": [
+        {"q": "Oral screen introduced by?", "a": "Newell, 1912 (TPD p460)."},
+        {"q": "Before use in mouth breathers?", "a": "ENT clearance (TPD p462)."},
+        {"q": "Holes closed at each visit?", "a": "10 of about 50 (TPD p462)."}
+    ],
     "ortho_ch34_arch_width": [
         {"q": "Pont's premolar formula?", "a": "SI x 100 / 80 (TPD p409)."},
         {"q": "Linder Harth premolar divisor?", "a": "85 (TPD p409)."},
