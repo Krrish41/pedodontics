@@ -150,293 +150,295 @@
 145. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
 146. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
 147. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
-148. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
-149. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
-150. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
-151. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
-152. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
-153. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
-154. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
-155. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
-156. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
-157. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
-158. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
-159. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
-160. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
-161. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
-162. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
-163. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
-164. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
-165. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
-166. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
-167. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
-168. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
-169. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
-170. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
-171. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
-172. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
-173. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
-174. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
-175. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
-176. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
-177. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
-178. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
-179. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
-180. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
-181. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
-182. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
-183. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
-184. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
-185. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
-186. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
-187. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
-188. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
-189. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
-190. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
-191. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
-192. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
-193. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
-194. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
-195. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
-196. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
-197. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
-198. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
-199. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
-200. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
-201. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
-202. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
-203. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
-204. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
-205. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
-206. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
-207. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
-208. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
-209. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
-210. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-211. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
-212. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
-213. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
-214. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
-215. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
-216. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
-217. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
-218. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
-219. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
-220. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
-221. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
-222. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
-223. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
-224. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
-225. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-226. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
-227. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
-228. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
-229. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
-230. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
-231. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
-232. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
-233. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
-234. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
-235. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
-236. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
-237. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
-238. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
-239. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
-240. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
-241. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
-242. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
-243. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
-244. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
-245. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
-246. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
-247. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
-248. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
-249. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
-250. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
-251. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
-252. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
-253. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
-254. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
-255. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
-256. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
-257. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
-258. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
-259. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
-260. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
-261. [Zirconia Crowns: History, Properties, Indications and Crown Systems](#resto_ch82_zirconia_material) - *Restorative Dentistry*
-262. [Zirconia Crowns: Tooth Preparation, Cementation, Modification and Limits](#resto_ch82_zirconia_technique) - *Restorative Dentistry*
-263. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
-264. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-265. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
-266. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
-267. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
-268. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
-269. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
-270. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
-271. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
-272. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-273. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-274. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-275. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-276. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-277. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-278. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-279. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-280. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-281. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-282. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-283. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-284. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-285. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-286. [Revascularization and Pulp Regeneration: Concepts, Stem Cells, Scaffolds and Growth Factors](#pulp_ch83_concepts_triad) - *Pulp Therapy*
-287. [Revascularization: Case Selection, Two-Appointment Protocol and Follow-up](#pulp_ch83_clinical_protocol) - *Pulp Therapy*
-288. [Revascularization: Histology of the New Tissue, Problems, Merits and Limitations](#pulp_ch83_outcomes_problems) - *Pulp Therapy*
-289. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
-290. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
-291. [Gingivitis in Children: Stages and Types](#ging_ch58_stages_types) - *Gingiva and Periodontium*
-292. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
-293. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
-294. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
-295. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
-296. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
-297. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
-298. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
-299. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
-300. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
-301. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
-302. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
-303. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
-304. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
-305. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
-306. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
-307. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
-308. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
-309. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
-310. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
-311. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
-312. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
-313. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-314. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-315. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-316. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-317. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-318. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-319. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-320. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
-321. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
-322. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
-323. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
-324. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
-325. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
-326. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-327. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-328. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-329. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-330. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
-331. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
-332. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
-333. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
-334. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
-335. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
-336. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
-337. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
-338. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
-339. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
-340. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
-341. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
-342. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
-343. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
-344. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
-345. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
-346. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
-347. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
-348. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
-349. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
-350. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
-351. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
-352. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
-353. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
-354. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
-355. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
-356. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
-357. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
-358. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
-359. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
-360. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
-361. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
-362. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
-363. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
-364. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
-365. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
-366. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
-367. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
-368. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
-369. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
-370. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
-371. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
-372. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
-373. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
-374. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
-375. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
-376. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
-377. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
-378. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
-379. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
-380. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
-381. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
-382. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
-383. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
-384. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
-385. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
-386. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
-387. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
-388. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
-389. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
-390. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
-391. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
-392. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
-393. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
-394. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
-395. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
-396. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
-397. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
-398. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
-399. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
-400. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
-401. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
-402. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
-403. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
-404. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
-405. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
-406. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
-407. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
-408. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
-409. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
-410. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
-411. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
-412. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
-413. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
-414. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
-415. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
-416. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
-417. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
-418. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
-419. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
-420. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
-421. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
-422. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
-423. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
-424. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
-425. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
-426. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
-427. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
-428. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
-429. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
-430. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
-431. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
-432. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
-433. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
-434. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+148. [Silver Diamine Fluoride: History, Chemistry and Mechanism of Action](#prev_ch84_sdf_history_mechanism) - *Preventive Dentistry*
+149. [Silver Diamine Fluoride: Indications, Contraindications, Application, SMART and Products](#prev_ch84_sdf_clinical_use) - *Preventive Dentistry*
+150. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
+151. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
+152. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
+153. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
+154. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
+155. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
+156. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
+157. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
+158. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
+159. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
+160. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
+161. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
+162. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
+163. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
+164. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
+165. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
+166. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
+167. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
+168. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
+169. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
+170. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
+171. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
+172. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
+173. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
+174. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
+175. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
+176. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
+177. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
+178. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
+179. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
+180. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
+181. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
+182. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
+183. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
+184. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
+185. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
+186. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
+187. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
+188. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
+189. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
+190. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
+191. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
+192. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
+193. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
+194. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
+195. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
+196. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
+197. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
+198. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
+199. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
+200. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
+201. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
+202. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
+203. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
+204. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
+205. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
+206. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
+207. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
+208. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
+209. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
+210. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
+211. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
+212. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
+213. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+214. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+215. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+216. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+217. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+218. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+219. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
+220. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
+221. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
+222. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
+223. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
+224. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
+225. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
+226. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
+227. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
+228. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+229. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+230. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
+231. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
+232. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
+233. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
+234. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
+235. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
+236. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
+237. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
+238. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
+239. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
+240. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
+241. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
+242. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
+243. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
+244. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
+245. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
+246. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
+247. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
+248. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
+249. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
+250. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
+251. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
+252. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
+253. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
+254. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
+255. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
+256. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
+257. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
+258. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
+259. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
+260. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
+261. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
+262. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
+263. [Zirconia Crowns: History, Properties, Indications and Crown Systems](#resto_ch82_zirconia_material) - *Restorative Dentistry*
+264. [Zirconia Crowns: Tooth Preparation, Cementation, Modification and Limits](#resto_ch82_zirconia_technique) - *Restorative Dentistry*
+265. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
+266. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
+267. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+268. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+269. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+270. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+271. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
+272. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
+273. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
+274. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
+275. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+276. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+277. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+278. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+279. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+280. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+281. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+282. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+283. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+284. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+285. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+286. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+287. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+288. [Revascularization and Pulp Regeneration: Concepts, Stem Cells, Scaffolds and Growth Factors](#pulp_ch83_concepts_triad) - *Pulp Therapy*
+289. [Revascularization: Case Selection, Two-Appointment Protocol and Follow-up](#pulp_ch83_clinical_protocol) - *Pulp Therapy*
+290. [Revascularization: Histology of the New Tissue, Problems, Merits and Limitations](#pulp_ch83_outcomes_problems) - *Pulp Therapy*
+291. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
+292. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
+293. [Gingivitis in Children: Stages and Types](#ging_ch58_stages_types) - *Gingiva and Periodontium*
+294. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
+295. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
+296. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
+297. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
+298. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
+299. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
+300. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
+301. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
+302. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
+303. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
+304. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
+305. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
+306. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
+307. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
+308. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
+309. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
+310. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
+311. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
+312. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
+313. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
+314. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
+315. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+316. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+317. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+318. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+319. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+320. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+321. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+322. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
+323. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
+324. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
+325. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
+326. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
+327. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
+328. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+329. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+330. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+331. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+332. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
+333. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
+334. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
+335. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
+336. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
+337. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
+338. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
+339. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
+340. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
+341. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
+342. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
+343. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
+344. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
+345. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
+346. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
+347. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
+348. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
+349. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
+350. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
+351. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
+352. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
+353. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
+354. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
+355. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
+356. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
+357. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
+358. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
+359. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
+360. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
+361. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
+362. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
+363. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
+364. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
+365. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
+366. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
+367. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
+368. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
+369. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
+370. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
+371. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
+372. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
+373. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
+374. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
+375. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
+376. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
+377. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
+378. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
+379. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
+380. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
+381. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
+382. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
+383. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
+384. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
+385. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
+386. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
+387. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
+388. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
+389. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
+390. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
+391. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
+392. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
+393. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
+394. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
+395. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
+396. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
+397. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
+398. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
+399. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
+400. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
+401. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
+402. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
+403. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
+404. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
+405. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
+406. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
+407. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
+408. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
+409. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
+410. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
+411. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
+412. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
+413. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
+414. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
+415. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
+416. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
+417. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
+418. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
+419. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
+420. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
+421. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
+422. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
+423. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
+424. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
+425. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
+426. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
+427. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
+428. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
+429. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
+430. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
+431. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
+432. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
+433. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
+434. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
+435. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
+436. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -26060,6 +26062,362 @@ Draw **three columns** (microorganism, tooth, diet) with the methods under each,
 - How do systemic antibodies reach the mouth? (Answer: Through gingival crevicular fluid [TOP p276].)
 - Antigen used for monoclonal antibodies? (Answer: Cell surface antigen I/II [TOP p277].)
 - Who introduced egg-yolk antibodies? (Answer: Hamada, 1990 [TOP p277].)
+
+
+---
+
+<a id='prev_ch84_sdf_history_mechanism'></a>
+## Silver Diamine Fluoride: History, Chemistry and Mechanism of Action
+**Category:** Preventive Dentistry | **Standard:** Long Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Stebbins, 1891: silver nitrate arrested 87 of 142 carious lesions over three years (TPD4 Reference, p1050).
+- Percy Howe added ammonia to silver nitrate; its use ended about 1950 (TPD4 p1050).
+- First SDF research: Osaka University, Japan, 1969; marketed as Saforide (TPD4 p1051).
+- Correct name: silver diammine fluoride, with two ammine (NH3) groups (TPD4 p1051).
+- 38 percent arrests caries better than 10 or 12 percent (TPD4 p1051).
+- FDA: Class II device for dentin hypersensitivity, August 2014; breakthrough therapy, October 2016 (TPD4 p1051).
+- Three actions: silver kills bacteria, a barrier precipitates, a high dose of fluoride remineralizes (TPD4 p1052).
+- Zombie effect: dead bacteria carry silver ions that kill living ones (TPD4 p1052).
+
+> [!TIP]
+> **Clinical Pearl:** The black color is reduced silver in the lesion. Potassium iodide lessens it only a little, so consent for the stain comes first (TPD4 p1052).
+
+> [!NOTE]
+> **Layman's Intuition — Guard, Wall and Repairman:**
+> Silver is the guard who kills the burglars, the precipitate is the new wall, and fluoride is the repairman who hardens the broken bricks.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Mechanism of action of silver diamine fluoride (*TPD4 questionnaire, p1054*). Add its history and chemistry.
+* **Short Notes (5 Marks each):** (a) Silver diamine fluoride (*TPD4 questionnaire, p1054*); (b) History of silver compounds in dentistry; (c) Ohaguro.
+* **Brief Answers (2 Marks each):** (1) Zombie effect; (2) Diamine or diammine?; (3) Why does the lesion turn black?; (4) Saforide; (5) Breakthrough therapy.
+
+
+#### 2. What It Is
+
+*(TPD4 Reference, p1050-1051)*
+
+* **Silver diamine fluoride (SDF):** a "metal ion-based topical fluoride preparation" that arrests the progression of dental caries. It is not new, but interest has revived with **minimal invasive dentistry**.
+* **Idea:** it joins the powerful antimicrobial property of **silver** with a high dose of **fluoride**, combining the properties of **silver nitrate and sodium fluoride**.
+* **Name:** "the correct terminology is silver diammine fluoride as it contains two ammine groups (NH3), not two amine groups (NH2)." The term diamine is in wide use and is accepted in scientific and marketing literature.
+* **Formula:** **Ag(NH3)2F** *(p1053)*.
+
+**Print point:** p1051 prints the formula as "AgF(NH3)", with one ammine group; two are correct by the text itself and by p1053.
+
+
+#### 3. History of Silver in Dentistry
+
+*(TPD4 Reference, p1050-1051)*
+
+| Date | Event |
+| :--- | :--- |
+| **1840s** | **Nitrate of silver** (AgNO3), extremely caustic, used by early American dentists to cauterize lesions; imitates the hard dark crust of naturally arrested decay |
+| **1891** | **Stebbins:** first documented use; arrested **87 of 142** lesions over three years |
+| (no date) | **Percy Howe**, Forsyth Institute, Boston: added **ammonia** to silver nitrate, more stable and effective from early lesions to infected canals |
+| **1950** | Silver nitrate given up, perhaps because of local anesthetics and fluorides |
+| **Mid 20th century** | **Yamaga:** low caries progression in **Ohaguro** communities, Japan |
+| **1969** | First research on SDF, **Osaka University** |
+| **1970s** | **Silver fluoride (AgF)** then **stannous fluoride**, Western Australia School Dental Service: **74 percent** of lesions unchanged, only **35 percent** needed surgical treatment |
+| **2001** | NIH consensus: shift from surgical to medical management by caries risk |
+| **August 2014** | **FDA clearance**, Class II medical device |
+| **October 2016** | FDA **breakthrough therapy**: first for an oral health therapy |
+
+* **Ohaguro:** a Japanese matrimonial custom of staining the teeth with a dye from **gall nut powder**. Caries rose sharply when it was abolished.
+* **Two-step metal fluoride approach:** SnF2 acts as a **reducing agent** for AgF and prevents new lesions.
+
+**Print points:** the text credits the low caries of Ohaguro to "an active ingredient, SDF", although the dye is described as gall nut powder; it also places the Western Australia service in New South Wales. Both are kept as printed.
+
+
+#### 4. Early Japanese Findings
+
+*(TPD4 Reference, p1051)*
+
+* Uses tested: caries in children, **dentinal hypersensitivity**, pulpless and infected root canals.
+* **Sealant** adheres to SDF-treated pit and fissure caries.
+* **No recurrent caries** when SDF was applied beneath silver amalgam.
+
+| Effect on *Streptococcus mutans* | Concentration |
+| :--- | :--- |
+| Minimal inhibitory concentration | **0.12 micromole/mL** |
+| Inhibits **sucrase** activity | **0.2 micromole/mL** |
+| Completely inhibits **dextran-induced agglutination** | **0.59 micromole/mL** |
+
+* **Clinical effect:** **52 percent** reduction in caries severity; **42 percent** reduction in new caries.
+
+
+#### 5. Mechanism of Action
+
+*(TPD4 Reference, p1052)*
+
+**Ammonia** keeps silver and fluoride soluble in water. Three actions follow.
+
+### A. Silver: Antibacterial
+
+1. Metallic silver is inert; **silver ions** are broad-spectrum antimicrobials with high biocompatibility and low toxicity.
+2. They act as "silver bullets": damage **cell walls**, disrupt **DNA synthesis and replication**, disrupt **intracellular metabolism**. The cell dies.
+3. **Zombie effect:** slain bacteria act as a carrier of silver ions and kill living bacteria nearby.
+
+### B. Precipitated Barrier
+
+| Product | Role |
+| :--- | :--- |
+| **Silver phosphate (Ag3PO4)** | Reservoir of **phosphate** ions |
+| **Calcium fluoride (CaF2)** | pH-regulated **fluoride** supply during cariogenic challenge |
+| **Silver in the microtubules** | Seals the tooth further (hypothesis); basis of the desensitizing action |
+
+### C. Fluoride: Remineralization
+
+* Penetrates **deeper** than other fluoride solutions and forms a **reservoir**.
+* Forms **fluorapatite** and **fluorohydroxyapatite**, less soluble and more caries resistant.
+
+
+#### 6. Fluoride Strength and Safety
+
+*(TPD4 Reference, p1052)*
+
+* **Highest** fluoride ion concentration on the market: **44,800 ppm**, almost twice that of 5 percent sodium fluoride varnish, **22,600 ppm**.
+* Only a small amount is needed, so it is well within the margin of safety.
+
+**Probable misprint:** p1052 gives 44,800 ppm to a "5% SDF solution". The chapter's own product list gives 11,809 ppm for 10 percent and 45,283 ppm for 38.3 percent *(p1053)*, and the AAPD guideline gives 44,800 ppm to **38 percent** SDF *(Fluoride Therapy p3)*. In the exam say **38 percent**.
+
+
+#### 7. Black Stain
+
+*(TPD4 Reference, p1052)*
+
+* **Cause:** free silver ions in the lesion, demineralized crevices or craze lines are **reduced by environmental oxygen** (as printed) and turn black. It is the **major side effect**.
+* **Potassium iodide** binds free silver ions: small decrease only.
+
+| Choice given to parents | Acceptance |
+| :--- | :--- |
+| Black stain on **anterior** teeth | **29.7 percent** |
+| SDF against treatment under **general anesthesia** | **60.3 percent** |
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **1891, 1969, 2014, 2016:** Stebbins, Osaka, FDA device, breakthrough *(TPD4 p1050-1051)*.
+* **Catch question:** why did the FDA call it a device? It **blocks dentin tubules** *(TPD4 p1051)*.
+* **Catch question:** cleared for caries? No, for **dentin hypersensitivity in adults of 21 and older**; caries arrest earned the breakthrough designation *(TPD4 p1051)*.
+* **Catch question:** what makes the ions soluble? **Ammonia** *(TPD4 p1052)*.
+
+
+#### 9. Must-Draw Diagram: Three Actions of SDF
+
+Draw a **cavitated lesion** with a drop of SDF and three arrows: **silver ions** on bacteria (with the zombie effect), the **precipitated barrier** in the tubules, and **fluoride** in the deeper tooth. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Silver Nitrate, SDF and Fluoride Varnish (TPD4 p1050-1052)
+
+| Feature | Silver nitrate | SDF | 5 percent NaF varnish |
+| --- | --- | --- | --- |
+| Kills bacteria | Yes | Yes | Not described |
+| Fluoride | None | 44,800 ppm (38 percent) | 22,600 ppm |
+| Era | 1840s to 1950 | 1969 onwards | In use |
+| Arrest of caries | 87 of 142 lesions | Superior to varnish alone | Less than SDF |
+| FDA use | Not described | Dentin hypersensitivity | Dentin hypersensitivity |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Cavitated lesion with SDF: silver ions killing bacteria (zombie effect), silver phosphate and calcium fluoride barrier plugging tubules, fluoride reservoir forming fluorapatite.
+
+
+### High-Yield Viva Voce Pearls
+- What is SDF? (Answer: A metal ion-based topical fluoride that arrests caries [TPD4 p1050].)
+- Correct chemical name? (Answer: Silver diammine fluoride [TPD4 p1051].)
+- Difference between ammine and amine? (Answer: NH3 and NH2 [TPD4 p1051].)
+- Who first documented silver in dentistry? (Answer: Stebbins, 1891 [TPD4 p1050].)
+- His result? (Answer: 87 of 142 lesions arrested over three years [TPD4 p1050].)
+- What did Percy Howe add? (Answer: Ammonia to silver nitrate [TPD4 p1050].)
+- What is Ohaguro? (Answer: Japanese custom of staining teeth with gall nut dye [TPD4 p1051].)
+- Where and when was SDF first studied? (Answer: Osaka University, 1969 [TPD4 p1051].)
+- Best concentration? (Answer: 38 percent [TPD4 p1051].)
+- FDA class and year? (Answer: Class II medical device, August 2014 [TPD4 p1051].)
+- What happened in October 2016? (Answer: Breakthrough therapy designation [TPD4 p1051].)
+- MIC against S. mutans? (Answer: 0.12 micromole/mL [TPD4 p1051].)
+- Three actions? (Answer: Antibacterial, barrier, remineralization [TPD4 p1052].)
+- What is the zombie effect? (Answer: Slain bacteria carry silver ions that kill living bacteria [TPD4 p1052].)
+- Two precipitated products? (Answer: Silver phosphate and calcium fluoride [TPD4 p1052].)
+- Fluoride content of 38 percent SDF? (Answer: About 44,800 ppm [TPD4 p1052; AAPD Guideline, Fluoride Therapy p3].)
+- What reduces the stain slightly? (Answer: Potassium iodide [TPD4 p1052].)
+- Parents accepting black anterior teeth? (Answer: 29.7 percent [TPD4 p1052].)
+
+
+---
+
+<a id='prev_ch84_sdf_clinical_use'></a>
+## Silver Diamine Fluoride: Indications, Contraindications, Application, SMART and Products
+**Category:** Preventive Dentistry | **Standard:** Long Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Best for children who cannot cooperate, special needs and medically complex patients (TPD4 Reference, p1052).
+- Contraindicated in silver allergy, open oral lesions and irreversible pulpitis (TPD4 p1052).
+- Isolate, paint onto the clean lesion, dry; no anesthesia or excavation (TPD4 p1052).
+- Repeat every 6 to 12 months; no data on the optimal interval (TPD4 p1051).
+- SMART: glass ionomer placed over an SDF-treated lesion (TPD4 p1053).
+- Wait several hours or days before glass ionomer: ammonia corrodes glass (TPD4 p1053).
+- As a fissure sealant it was no better than glass ionomer or resin (TPD4 p1051).
+- ADA code D1354: caries-arresting medicament (TPD4 p1052).
+
+> [!TIP]
+> **Clinical Pearl:** SDF arrests the lesion but does not restore form or function: plan the glass ionomer or composite as well (TPD4 p1052).
+
+> [!NOTE]
+> **Layman's Intuition — Rust Stopper before the Putty:**
+> You first paint the rust stopper and let it dry. Fill it with putty too soon and the putty spoils.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Indications and contraindications of SDF (*TPD4 questionnaire, p1054*). Describe its application.
+* **Short Notes (5 Marks each):** (a) Medical management of dental caries (*TPD4 questionnaire, p1054*); (b) SMART technique; (c) Minimal intervention dentistry (*TPD4 questionnaire, p1054*; full answer in the Chapter 46 topic).
+* **Brief Answers (2 Marks each):** (1) Expand SMART; (2) Three contraindications of SDF; (3) How often is SDF applied?; (4) Two products and their strength; (5) Advantages of SDF.
+
+
+#### 2. SDF in the Medical Management of Caries
+
+*(TPD4 Reference, p1051-1052)*
+
+* Until the late 20th century dentistry was concerned mainly with **tertiary** prevention. Surgical treatment alone is **not a cure**, so a **medical model** was adopted.
+* **NIH consensus, 2001:** assess the **caries risk** and give preventive measures based on it.
+* **Primary prevention:** oral hygiene instruction, dietary counseling, fluoride supplementation.
+* **Pharmacological agents:** high concentration fluorides, chlorhexidine, silver-based compounds, as supplementary choices to surgical treatment.
+* **ADA code D1354:** a caries-arresting medicament to treat an existing **asymptomatic** lesion topically **without removal of tooth structure**, by any properly trained dental professional.
+
+### Advantages
+
+1. Kills cariogenic bacteria.
+2. Arrests caries **without local anesthesia or excavation**.
+3. Promotes **remineralization**.
+4. Simple, little equipment, **low cost**: suits large populations, field use and children with short cooperation.
+5. No sedation needed.
+
+
+#### 3. Indications and Contraindications
+
+*(TPD4 Reference, p1052)*
+
+| Indications | Contraindications |
+| :--- | :--- |
+| **Dentin hypersensitivity** (US approval), including gastroesophageal reflux disease and severe bruxism | **Silver allergy** (rare) |
+| **Challenging behavior** | **Open oral lesions**, for example herpetic gingivostomatitis, ulcerative gingivitis: irritation |
+| **Medically complex** patients whose dental treatment is not safe | Teeth with **irreversible pulpitis** |
+| Lack of cooperation from **age or special health care needs** | |
+| **Interim** treatment until definitive care is possible | |
+
+* **At risk of silver allergy:** previous sensitization from **silver sulfadiazine** for burns, or industrial exposure such as metallurgical processing.
+* **Open lesions:** use with caution until the symptoms subside; treat the mucosa symptomatically.
+* The AAPD list of indications is in the Chapter 29 topic *(AAPD Guideline, SDF p8)*.
+
+
+#### 4. Application
+
+*(TPD4 Reference, p1051-1053)*
+
+1. **Isolate** the lesion.
+2. **Paint** the solution onto the **clean** caries lesion.
+3. **Dry**.
+4. **Repeat:** several applications are better than one. **Every 6 to 12 months** is recommended, though there are no data on the optimal frequency.
+5. **Restore** large lesions near the pulp with **glass ionomer or composite**, as SDF does not restore form and function.
+
+* The guideline's detailed steps (plastic dish, 1 minute of air, 3 minutes of isolation) are in the Chapter 29 topic *(AAPD Guideline, SDF p8)*.
+
+
+#### 5. SMART and Pulp Protection
+
+*(TPD4 Reference, p1052-1053)*
+
+* **Definition:** "Placement of GIC over the SDF-treated lesion is termed as silver modified atraumatic restorative technique (SMART)."
+* **Timing:** place the glass ionomer **several hours or days** after SDF, because the **ammonia** in the wet medicament can be **corrosive to glass**.
+* **Composite over SDF:** silver particles in the tubules may cause **bonding problems**.
+* **Indirect pulp capping:** in one **in vivo** study SDF remineralized as well as glass ionomer and calcium hydroxide; an **in vitro** study reported the opposite. More research is needed.
+
+
+#### 6. How It Compares with Other Agents
+
+*(TPD4 Reference, p1051)*
+
+| Compared with | Result |
+| :--- | :--- |
+| **10 or 12 percent SDF** | 38 percent is superior |
+| **Fluoride varnish** alone | SDF superior in arresting and preventing caries |
+| **Interim therapeutic restoration** with fluoride-releasing glass ionomer | SDF superior |
+| **Chlorhexidine**, oral hygiene instruction | SDF superior |
+| **Glass ionomer or resin sealant** on noncavitated molars | SDF **not** better or equal |
+| **Single application** | Multiple applications are better |
+
+
+#### 7. Commercial Products
+
+*(TPD4 Reference, p1053)*
+
+| Product | SDF | Expected fluoride | Maker |
+| :--- | :--- | :--- | :--- |
+| **Advantage Arrest** | 38.3 to 43.2 percent w/v | 45,283 to 51,013 ppm | Elevate Oral Care, USA |
+| **Saforide** | 38 percent | Not stated | Toyo Seiyaku Kasei, Japan |
+| **Riva Star** | 30 to 35 percent | Not stated | SDI, Australia |
+| **FAgamin** | 38 percent | Not stated | Tedequim, Argentina |
+| **Cariostasul** | 10 percent | 11,809 ppm | Iodontosul, Brazil |
+| **Ancarie 12** | 12 percent | 14,170 ppm | Maquira, Brazil |
+| **Ancarie 30** | 30 percent | 35,426 ppm | Maquira, Brazil |
+| **Cariestop 12** | 12 percent | 14,170 ppm | Biodinamica, Brazil |
+| **Cariestop 30** | 30 percent | 35,426 ppm | Biodinamica, Brazil |
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **SMART** = **S**ilver **M**odified **A**traumatic **R**estorative **T**echnique *(TPD4 p1053)*.
+* **Catch question:** why not put glass ionomer on wet SDF? **Ammonia corrodes glass** *(TPD4 p1053)*.
+* **Catch question:** burn patient treated with silver sulfadiazine? Ask about **silver allergy** *(TPD4 p1052)*.
+* **Catch question:** tooth with spontaneous night pain, can SDF be painted? No, **irreversible pulpitis** *(TPD4 p1052)*.
+
+
+#### 9. Must-Draw Diagram: SMART and the Decision to Use SDF
+
+Draw a **yes or no ladder** (silver allergy, open lesion, irreversible pulpitis) that leads to **isolate, paint, dry**, then **wait** and **glass ionomer**. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### SMART versus ART
+
+| Feature | SMART (TPD4 p1053) | ART (Chapter 47 topic) |
+| --- | --- | --- |
+| First step | SDF on the clean lesion | Hand excavation of soft caries |
+| Material | Glass ionomer over SDF | Glass ionomer |
+| Visits | GIC after several hours or days | Same visit |
+| Color | Black lesion beneath | Tooth colored |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Decision ladder for SDF (silver allergy, open lesions, irreversible pulpitis) leading to isolate, paint, dry, wait, and glass ionomer (SMART).
+
+
+### High-Yield Viva Voce Pearls
+- Three contraindications of SDF? (Answer: Silver allergy, open oral lesions, irreversible pulpitis [TPD4 p1052].)
+- Who is at risk of silver allergy? (Answer: Those treated with silver sulfadiazine or exposed in metal work [TPD4 p1052].)
+- Which children benefit most? (Answer: Uncooperative, very young, special needs, medically complex [TPD4 p1052].)
+- Is anesthesia needed? (Answer: No, nor excavation [TPD4 p1052].)
+- How often is it applied? (Answer: Every 6-12 months [TPD4 p1051].)
+- Expand SMART. (Answer: Silver modified atraumatic restorative technique [TPD4 p1053].)
+- Why is GIC delayed? (Answer: Ammonia is corrosive to glass [TPD4 p1053].)
+- Problem of composite over SDF? (Answer: Silver particles in the tubules may hinder bonding [TPD4 p1052-1053].)
+- Is SDF a good fissure sealant? (Answer: Not better than or equal to GIC or resin sealants [TPD4 p1051].)
+- ADA code for SDF? (Answer: D1354 [TPD4 p1052].)
+- What does SDF not do? (Answer: Restore form and function [TPD4 p1052].)
+- SDF as an indirect pulp capping agent? (Answer: In vivo as good as GIC and Ca(OH)2; in vitro opposite [TPD4 p1053].)
+- Fluoride in Advantage Arrest? (Answer: 45,283-51,013 ppm [TPD4 p1053].)
+- Strength of Saforide? (Answer: 38 percent [TPD4 p1053].)
+- Fluoride in 30 percent SDF? (Answer: 35,426 ppm [TPD4 p1053].)
+- What did the 2001 NIH consensus advise? (Answer: Prevention based on caries risk [TPD4 p1051].)
 
 
 ---
@@ -78467,6 +78825,7 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - DMF: Klein, Palmer, Knutson 1938, 28 teeth; dmf: Gruebbel 1944; e of deft = extracted or indicated; PUFA = pulp, ulcer, fistula, abscess (TPD4 p1101-1104).
 - Zirconia crowns: EZPEDO 2006 (fitted 2008), Kids-e-Crown India 2017; reduce 1.5-2 mm occlusal, 0.5-1 mm chamfer, 1-2 mm subgingival feather edge; passive fit, finger pressure (TPD4 p1035-1039).
 - Revascularization: visit 1 NaOCl 20 mL 2.5-3%, 3 MIX below CEJ, Cavit 3-4 mm; 21 days; visit 2 plain mepivacaine 3%, EDTA 20 mL, clot 15 min, MTA 3-4 mm; bone 8 and root 16 months (TPD4 p1043-1044).
+- SDF: Stebbins 1891, Osaka 1969, FDA 2014 and 2016; 38% = about 44,800 ppm; antibacterial (zombie effect), barrier, remineralization; every 6-12 months; SMART = GIC over SDF (TPD4 p1050-1053).
 
 > [!TIP]
 > **Clinical Pearl:** Chapter 54 numbers to keep sharp: 6-8 weeks (IPC re-entry), 0.1 mm at 3 months, 1 mm exposure, 24 h trauma window, pH 11, 35/15/19/31 Buckley, 1/5 dilution, 4 min, 5 min hemostasis, 2/3 root, 15.5% ferric sulfate, 2-5% glutaraldehyde, 40% hyfrecator, pH 10.2/12.5 and 70 MPa MTA.
@@ -80078,6 +80437,20 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 | **Outcomes** | PCO; cementum, PDL; with bone; bone and marrow | TPD4 p1046 |
 
 
+#### 90. Master Matrix: Silver Diamine Fluoride (Chapter 84)
+
+| Item | What to say | Source |
+| :--- | :--- | :--- |
+| **Name** | Silver diammine fluoride, Ag(NH3)2F | TPD4 p1051, p1053 |
+| **History** | Stebbins 1891 (87 of 142); Howe; Osaka 1969; FDA 2014, 2016 | TPD4 p1050-1051 |
+| **Strength** | 38% best; about 44,800 ppm F | TPD4 p1051-1052 |
+| **Action** | Silver kills; Ag3PO4 and CaF2 barrier; fluorapatite | TPD4 p1052 |
+| **Stain** | Black; potassium iodide helps a little; 29.7% accept anterior | TPD4 p1052 |
+| **Indications** | Behavior, special needs, medical risk, hypersensitivity | TPD4 p1052 |
+| **Contraindications** | Silver allergy, open lesions, irreversible pulpitis | TPD4 p1052 |
+| **SMART** | GIC over SDF, several hours or days later | TPD4 p1053 |
+
+
 ### High-Yield Viva Voce Pearls
 - Who gave the objectives of IPC? (Answer: Eidelman, 1965 [TPD p639].)
 - Who described histological changes after pulp capping? (Answer: Glass and Zander, 1949 [TPD p642].)
@@ -80204,6 +80577,8 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Triad of tissue regeneration? (Answer: Stem cells, scaffolds, growth factors [TPD4 p1041-1042].)
 - Which drug in 3 MIX stains dentin? (Answer: Minocycline [TPD4 p1043].)
 - Anesthetic for evoking bleeding? (Answer: 3 percent mepivacaine without vasoconstrictor [TPD4 p1043].)
+- What is the zombie effect? (Answer: Slain bacteria carry silver ions that kill living ones [TPD4 p1052].)
+- Expand SMART. (Answer: Silver modified atraumatic restorative technique [TPD4 p1053].)
 
 
 ---

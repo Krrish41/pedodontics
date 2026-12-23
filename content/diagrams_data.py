@@ -9115,8 +9115,59 @@ def _svg_ch83_outcomes():
     return "".join(p) + '</svg>'
 
 
+def _svg_ch84_action():
+    p = [_SVG_OPEN.format(w=820, h=510), _TITLE.format(x=410, t="SILVER DIAMINE FLUORIDE: THREE ACTIONS IN ONE LESION (TPD4 p1052)")]
+    p.append('<rect x="14" y="48" width="792" height="286" rx="8" fill="#101a33" stroke="#38bdf8" stroke-width="1.5"/>')
+    p.append('<path d="M270 330 V150 Q300 116 340 120 L366 128 Q376 196 410 200 Q444 196 454 128 L480 120 Q520 116 550 150 V330 Z" fill="#e0f2fe" stroke="#64748b"/><path d="M290 330 V188 Q320 158 356 170 Q376 216 410 220 Q444 216 464 170 Q500 158 530 188 V330 Z" fill="#fcd9a5" stroke="#b45309"/>')
+    p.append('<path d="M364 126 Q374 200 410 204 Q446 200 456 126 L470 160 Q448 226 410 230 Q372 226 350 160 Z" fill="#0f172a"/>')
+    p.append("".join(f'<path d="M{382 + k * 11} 230 L{372 + k * 15} 318" stroke="#94a3b8" stroke-width="4"/>' for k in range(6)))
+    p.append('<path d="M410 58 Q396 84 396 94 A14 14 0 0 0 424 94 Q424 84 410 58 Z" fill="#7dd3fc" stroke="#0369a1" stroke-width="2"/>' + _lines(434, 82, ["38% SDF"], 15.5, 18, "#7dd3fc"))
+    p.append("".join(f'<rect x="{x}" y="{y}" width="20" height="10" rx="5" fill="{c}" stroke="#e2e8f0"/>' for x, y, c in ((376, 134, "#64748b"), (400, 126, "#34d399"), (424, 140, "#64748b"), (390, 158, "#34d399"), (414, 164, "#64748b"))))
+    p.append(_lines(28, 84, ["1. SILVER IONS KILL"], 16, 18, "#cbd5e1") + _lines(28, 108, ["Cell wall, DNA, metabolism", "Zombie effect: gray dead", "bacteria kill green ones"], 15, 19) + _arrow(222, 112, 370, 138, "#cbd5e1"))
+    p.append(_lines(572, 84, ["2. BARRIER"], 16, 18, "#fbbf24") + _lines(572, 108, ["Ag3PO4: phosphate store", "CaF2: fluoride store", "Silver plugs the tubules"], 15, 19) + _arrow(566, 118, 466, 176, "#fbbf24"))
+    p.append(_lines(572, 214, ["3. FLUORIDE"], 16, 18, "#34d399") + _lines(572, 238, ["44,800 ppm in 38% SDF", "Goes deeper, reservoir", "Fluorapatite: harder tooth"], 15, 19) + _arrow(566, 238, 452, 286, "#34d399"))
+    p.append(_lines(28, 214, ["BLACK COLOR"], 16, 18, "#fda4af") + _lines(28, 238, ["Free silver is reduced", "Potassium iodide helps", "only a little"], 15, 19) + _arrow(196, 234, 356, 186, "#fda4af"))
+    p.append('<line x1="40" y1="372" x2="780" y2="372" stroke="#fbbf24" stroke-width="3"/>')
+    for i, (y, t) in enumerate((("1840s", ["Silver", "nitrate"]), ("1891", ["Stebbins:", "87 of 142"]), ("1950", ["Silver nitrate", "given up"]), ("1969", ["Osaka:", "SDF studied"]), ("2014", ["FDA: Class II", "device"]), ("2016", ["Breakthrough", "therapy"]))):
+        x = 74 + i * 134
+        p.append(f'<circle cx="{x}" cy="372" r="8" fill="#fbbf24"/><text x="{x}" y="400" fill="#fcd34d" font-size="16" font-weight="700" text-anchor="middle">{y}</text>' + _lines(x, 420, t, 14.5, 18, "#e2e8f0", "middle"))
+    p.append(_box(14, 454, 792, 42, "#a78bfa", [("Correct name: silver diammine fluoride, Ag(NH3)2F. Two ammine groups; ammonia keeps it in solution", "#c4b5fd", True)], 15))
+    return "".join(p) + '</svg>'
+
+
+def _svg_ch84_smart():
+    p = [_SVG_OPEN.format(w=820, h=510), _TITLE.format(x=410, t="SDF: CHECK, PAINT, THEN SMART (TPD4 p1051-1053)")]
+    for i, (t, n) in enumerate((("SILVER ALLERGY?", "Silver sulfadiazine, metal work"), ("OPEN ORAL LESION?", "Herpetic or ulcerative gingivitis"), ("IRREVERSIBLE PULPITIS?", "Needs pulp treatment"))):
+        p.append(_box(14 + i * 268, 48, 256, 62, "#ef4444", [(t, "#fca5a5", True), (n, "#e2e8f0", False)], 15))
+    p.append(_lines(410, 136, ["Any YES: do not use. All NO: go on"], 16, 18, "#fcd34d", "middle") + _arrow(410, 144, 410, 166, "#fbbf24"))
+    st = [("1. ISOLATE", "#38bdf8", "Clean lesion, no cutting"), ("2. PAINT AND DRY", "#fbbf24", "38% SDF, no anesthesia"), ("3. WAIT", "#a78bfa", "Several hours or days"), ("4. GLASS IONOMER", "#34d399", "Form and function: SMART")]
+    for i, (t, c, n) in enumerate(st):
+        px = 14 + i * 200; x = px + 95
+        p.append(f'<rect x="{px}" y="172" width="190" height="196" rx="8" fill="#101a33" stroke="{c}" stroke-width="1.6"/><text x="{x}" y="196" fill="{c}" font-size="16" font-weight="700" text-anchor="middle">{t}</text>')
+        p.append(f'<path d="M{x - 48} 226 Q{x - 26} 210 {x} 222 Q{x + 26} 210 {x + 48} 226 Q{x + 58} 262 {x + 40} 290 L{x + 34} 340 H{x + 14} Q{x} 296 {x - 14} 340 H{x - 34} L{x - 40} 290 Q{x - 58} 262 {x - 48} 226 Z" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>')
+        p.append(f'<path d="M{x - 22} 219 Q{x - 24} 256 {x} 260 Q{x + 24} 256 {x + 22} 219 Q{x} 222 {x - 22} 219 Z" fill="{["#a16207", "#0f172a", "#0f172a", "#fde68a"][i]}" stroke="#334155"/>')
+        if i == 0:
+            p.append(f'<rect x="{x - 88}" y="262" width="26" height="60" rx="12" fill="#e2e8f0"/><rect x="{x + 62}" y="262" width="26" height="60" rx="12" fill="#e2e8f0"/>')
+        if i == 1:
+            p.append(f'<path d="M{x + 62} 204 L{x + 12} 234" stroke="#fbbf24" stroke-width="5"/><circle cx="{x + 10}" cy="236" r="7" fill="#7dd3fc"/>')
+        if i == 2:
+            p.append(f'<circle cx="{x + 70}" cy="232" r="17" fill="none" stroke="#c4b5fd" stroke-width="3"/><path d="M{x + 70} 220 V232 H{x + 79}" fill="none" stroke="#c4b5fd" stroke-width="3"/>')
+        if i == 3:
+            p.append(f'<path d="M{x - 23} 246 Q{x - 14} 262 {x} 262 Q{x + 14} 262 {x + 23} 246 Q{x} 254 {x - 23} 246 Z" fill="#0f172a"/>')
+        p.append(_lines(x, 360, [n], 14.5, 18, "#e2e8f0", "middle"))
+    b = [("REPEAT", "#fbbf24", ["Every 6-12 months;", "many are better than one"]), ("WHY WAIT?", "#a78bfa", ["Ammonia in wet SDF", "corrodes glass"]), ("BETTER THAN", "#34d399", ["Varnish alone, ITR,", "chlorhexidine; not sealants"])]
+    for i, (t, c, n) in enumerate(b):
+        p.append(_box(14 + i * 268, 382, 256, 72, c, [(t, c, True)] + [(k, "#e2e8f0", False) for k in n], 15))
+    p.append(_box(14, 464, 792, 36, "#f43f5e", [("Parents accept the black stain: 29.7% on front teeth, 60.3% if the choice is general anesthesia", "#fda4af", True)], 15.5))
+    return "".join(p) + '</svg>'
+
+
 def generate_svg_schematic(ch_id, title=""):
     """Return an original inline SVG schematic by topic ID, or an empty string if unknown."""
+    if "prev_ch84_sdf_history_mechanism" in ch_id:
+        return _svg_ch84_action()
+    if "prev_ch84_sdf_clinical_use" in ch_id:
+        return _svg_ch84_smart()
     if "pulp_ch83_concepts_triad" in ch_id:
         return _svg_ch83_triad()
     if "pulp_ch83_clinical_protocol" in ch_id:
@@ -9987,6 +10038,14 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "prev_ch84_sdf_history_mechanism": {
+        "title": "Guard, Wall and Repairman",
+        "analogy": "Silver is the guard who kills the burglars, the precipitate is the new wall, and fluoride is the repairman who hardens the broken bricks."
+    },
+    "prev_ch84_sdf_clinical_use": {
+        "title": "Rust Stopper before the Putty",
+        "analogy": "You first paint the rust stopper and let it dry. Fill it with putty too soon and the putty spoils."
+    },
     "pulp_ch83_concepts_triad": {
         "title": "Replanting a Garden",
         "analogy": "Seeds are the stem cells, soil is the scaffold, fertilizer is the growth factor. Miss any one and nothing grows."
@@ -11722,6 +11781,42 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "prev_ch84_sdf_history_mechanism": [
+        {
+            "q": "First to document silver?",
+            "a": "Stebbins, 1891 (TPD4 p1050)."
+        },
+        {
+            "q": "First SDF research?",
+            "a": "Osaka, 1969 (TPD4 p1051)."
+        },
+        {
+            "q": "Zombie effect?",
+            "a": "Dead bacteria carry silver that kills others (TPD4 p1052)."
+        },
+        {
+            "q": "FDA 2014?",
+            "a": "Class II device, hypersensitivity (TPD4 p1051)."
+        }
+    ],
+    "prev_ch84_sdf_clinical_use": [
+        {
+            "q": "SMART?",
+            "a": "Silver modified atraumatic restorative technique (TPD4 p1053)."
+        },
+        {
+            "q": "Contraindications?",
+            "a": "Silver allergy, open lesions, irreversible pulpitis (TPD4 p1052)."
+        },
+        {
+            "q": "Interval?",
+            "a": "6-12 months (TPD4 p1051)."
+        },
+        {
+            "q": "Why delay GIC?",
+            "a": "Ammonia corrodes glass (TPD4 p1053)."
+        }
+    ],
     "pulp_ch83_concepts_triad": [
         {
             "q": "Triad?",

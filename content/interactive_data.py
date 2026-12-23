@@ -2,6 +2,64 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "prev_ch84_sdf_history_mechanism": {
+        "title": "Three Actions of SDF (TPD4 p1052)",
+        "types": [
+            {
+                "name": "Silver",
+                "badge": "Antibacterial",
+                "hemodynamics": "Cell wall, DNA, metabolism",
+                "summary": "Zombie effect: dead bacteria kill living ones."
+            },
+            {
+                "name": "Barrier",
+                "badge": "Precipitate",
+                "hemodynamics": "Ag3PO4 and CaF2",
+                "summary": "Phosphate and fluoride reservoirs; tubules sealed."
+            },
+            {
+                "name": "Fluoride",
+                "badge": "Remineralizes",
+                "hemodynamics": "44,800 ppm",
+                "summary": "Fluorapatite; penetrates deeper than other fluorides."
+            }
+        ]
+    },
+    "prev_ch84_sdf_clinical_use": {
+        "title": "SDF Products (TPD4 p1053)",
+        "types": [
+            {
+                "name": "Advantage Arrest",
+                "badge": "38.3-43.2%",
+                "hemodynamics": "45,283-51,013 ppm F",
+                "summary": "Elevate Oral Care, USA."
+            },
+            {
+                "name": "Saforide",
+                "badge": "38%",
+                "hemodynamics": "Fluoride not stated",
+                "summary": "Toyo Seiyaku Kasei, Japan."
+            },
+            {
+                "name": "Ancarie 30, Cariestop 30",
+                "badge": "30%",
+                "hemodynamics": "35,426 ppm F",
+                "summary": "Brazil."
+            },
+            {
+                "name": "Ancarie 12, Cariestop 12",
+                "badge": "12%",
+                "hemodynamics": "14,170 ppm F",
+                "summary": "Brazil."
+            },
+            {
+                "name": "Cariostasul",
+                "badge": "10%",
+                "hemodynamics": "11,809 ppm F",
+                "summary": "Brazil."
+            }
+        ]
+    },
     "pulp_ch83_concepts_triad": {
         "title": "Scaffolds for Regenerative Endodontics (TPD4 p1041-1042)",
         "types": [
@@ -4670,6 +4728,20 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_ch84_black",
+        "title": "Hard Black Molars",
+        "clue": "A 3-year-old with autism had a solution painted on open lesions six months ago. They are now black, hard and painless.",
+        "diagnosis": "Caries arrested with silver diamine fluoride",
+        "viva_pearl": "The black color is reduced silver (TPD4 p1052)."
+    },
+    {
+        "id": "spot_ch84_burn",
+        "title": "The Burn Scar",
+        "clue": "SDF is planned for a child once treated for burns with a silver cream that caused a rash.",
+        "diagnosis": "Silver allergy: SDF contraindicated",
+        "viva_pearl": "Ask about silver sulfadiazine (TPD4 p1052)."
+    },
+    {
         "id": "spot_ch83_blue",
         "title": "Blue Crown after a Good Result",
         "clue": "An immature incisor treated with antibiotic paste heals well, but the crown turns bluish.",
@@ -6576,6 +6648,37 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_ch84_smart",
+        "title": "SDF Alone versus SMART",
+        "table": [
+            [
+                "Feature",
+                "A: SDF alone",
+                "B: SMART"
+            ],
+            [
+                "Material",
+                "SDF",
+                "SDF, then glass ionomer"
+            ],
+            [
+                "Form and function",
+                "Not restored",
+                "Restored"
+            ],
+            [
+                "Timing",
+                "Repeat every 6-12 months",
+                "GIC after several hours or days"
+            ],
+            [
+                "Source",
+                "TPD4 p1051-1052",
+                "TPD4 p1052-1053"
+            ]
+        ]
+    },
     {
         "id": "comp_ch83_apexif",
         "title": "Revascularization versus Apexification",
