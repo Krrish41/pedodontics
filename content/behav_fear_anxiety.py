@@ -8,6 +8,7 @@ Emotional Development (PDF p137-144; the anxiety rating scales and the
 children's dental fear picture test on p141-145 are in the Chapter 20 module).
 
 Essay topics:
+
 1. Emotional Development in Children: Emotions, Types of Cry and Anger
 2. Fear, Anxiety and Phobia: Definitions, Fear-related Patterns, Types and Development
 3. Dental Fear: Etiology, Determinants, Prevalence and Management
@@ -311,6 +312,7 @@ Despite revolutionary techniques, anxiety and fear towards dentistry have stayed
 | **Endogenous** | No warning or detectable stress - "to be produced from within" | More severe: light headedness or dizziness, difficulty in breathing, paresthesia, hyperventilation, chest pain, losing control |
 
 **By causative factor:**
+
 1. **Simple phobia** - isolated fear of a single object or situation, irrational and excessive but not always disabling: acrophobia (height), agoraphobia (open space), arachnophobia (spider), anthropophobia (people), aquaphobia / hydrophobia (water), astraphobia (lightning), claustrophobia (closed space), cynophobia (dog), zoophobia (animals), nyctophobia (darkness), pyrophobia (fire), xenophobia (stranger).
 2. **Situational phobia** - popularly fear of open space but a cluster: crowded places, public transport, bridges, tunnels, being alone at home or away; dizziness, loss of bladder or bowel control, cardiac distress.
 3. **Social phobia** - fear of being looked at and appearing shameful or stupid: public speaking, eating, blushing.

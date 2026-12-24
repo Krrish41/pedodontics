@@ -29,7 +29,7 @@ CHAPTERS = [
             "Avulsion: DCNA 1995 cut-offs 20 and 60 minutes; HBSS pH 7.2, 320 mOsm/kg; IADT storage order milk, HBSS, saliva, saline (TPD4 p824-826; IADT 2 p2).",
             "Behavior management: Wright 1975; Frankl scale 1962 with Wright's symbols; tell-show-do, Addleston 1959; HOME, Jordan 1920, 3-6 years, not more than 20-30 s (TPD4 p247-264; TOP p146-159).",
             "Sedation: nitrous oxide 30% with 70% oxygen, 100% oxygen 5 min after; oral midazolam 0.5-0.75 mg/kg; chloral hydrate 50 mg/kg; flumazenil 0.01 mg/kg; naloxone 0.1 mg/kg (TPD4 p276-286).",
-            "Special child: mental retardation - one instruction at a time; cerebral palsy - stabilize the head; autism - consistency; blind - feel-show-do; deaf - face the patient (TPD p255-259). Third molars erupt at 17-21, roots by 25 (TOP p176-177).",
+            "Special child: mental retardation - one instruction at a time; cerebral palsy - stabilize the head; autism - consistency; blind - feel-show-do; deaf - face the patient (TPD4 p288-292). Third molars erupt at 17-21, roots by 25 (TOP p176-177).",
             "Caries: Newbrun 1989, Shafer 1993; Keyes and Jordan 1960; Orland 1954; Stephan and Miller 1944, critical pH 5.5, recovery 30-60 min; Miller 1889; Hopewood DMF 1.6 vs 10.7; Vipeholm 436 patients; Turku xylitol (TPD p466-479).",
             "Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD p490-497; TOP p194-202).",
             "Caries diagnosis: visual 25-50%, radiograph 40-65%; DIAGNOdent 655 nm with cut-offs 4, 10, 18; QLF 370 nm; caries meter 600, 250, 15 K = green, yellow, orange, red; DSR above zero = progression (TPD p499-506).",
@@ -140,8 +140,8 @@ CHAPTERS = [
             "Ideal nitrous oxide concentration? (Answer: 30% with 70% oxygen [TPD4 p286].)",
             "Dose of oral midazolam? (Answer: 0.5 to 0.75 mg/kg [TPD4 p280].)",
             "Reversal agent for benzodiazepines? (Answer: Flumazenil 0.01 mg/kg [TPD4 p282].)",
-            "Who is a dentally handicapped person? (Answer: One in whom pain, infection or lack of functional dentition affects diet, growth or a major life activity [TPD p255].)",
-            "Rewards used in autism? (Answer: Sweet foods early, social rewards later [TPD p256].)",
+            "Who is a dentally handicapped person? (Answer: One in whom pain, infection or lack of functional dentition affects diet, growth or a major life activity [TPD4 p288].)",
+            "Rewards used in autism? (Answer: Sweet foods early, social rewards later [TPD4 p289].)",
             "Emotional disorder specific to adolescence? (Answer: Acute identity confusion [TOP p178].)",
             "Critical pH of enamel? (Answer: About 5.5 [TPD p472].)",
             "Four zones of enamel caries? (Answer: Translucent, dark, body, surface [TPD p473].)",
@@ -384,13 +384,13 @@ CHAPTERS = [
                 "title": "10. Master Matrix: Handicapped Child and Adolescents (Chapter 23)",
                 "content": """| Item | Key point | Key numbers | Source |
 | :--- | :--- | :--- | :--- |
-| **Dentally handicapped** | Diet, growth, major life activity | AAPD 1996 | TPD p255 |
-| **Reasons for neglect** | Plummer: profession, information, planners, parents, home care | 5 | TPD p255 |
-| **Mental retardation** | Tell-show-do, one instruction, favorite toy, early in the day | AAMD definition | TPD p255-259 |
-| **Cerebral palsy** | Wheelchair, head stable, rubber dam, warn before stimuli | Two person lift | TPD p256 |
-| **Autism** | Consistency, positive reinforcement | Printed Kanmer 1944 | TPD p256 |
-| **Visual impairment** | Feel-show-do, Braille | 20/200; 20 degrees | TPD p256-259 |
-| **Hearing loss** | Face him, no shouting, adjust the hearing aid | - | TPD p257 |
+| **Dentally handicapped** | Diet, growth, major life activity | AAPD 1996 | TPD4 p288 |
+| **Reasons for neglect** | Plummer: profession, information, planners, parents, home care | 5 | TPD4 p288 |
+| **Mental retardation** | Tell-show-do, one instruction, favorite toy, early in the day | AAMD definition | TPD4 p288-292 |
+| **Cerebral palsy** | Wheelchair, head stable, rubber dam, warn before stimuli | Two person lift | TPD4 p289 |
+| **Autism** | Consistency, positive reinforcement | Printed Kanmer 1944 | TPD4 p289 |
+| **Visual impairment** | Feel-show-do, Braille | 20/200; 20 degrees | TPD4 p289-292 |
+| **Hearing loss** | Face him, no shouting, adjust the hearing aid | - | TPD4 p290 |
 | **Ephebodontics** | Dentistry for adolescents | 12 dental problems | TOP p175-176 |
 | **Dental ages** | Erupted; roots; third molars erupt; third molar roots | 12-13; 16; 17-21; 25 | TOP p176-177 |
 | **Personality types** | Self-directed, adaptive, submissive, defiant, unadjusted | 5 | TOP p178-179 |

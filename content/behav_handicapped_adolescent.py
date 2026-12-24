@@ -3,9 +3,11 @@
 Pedodontics Pro - Section 5: Behavioral Pedodontics
 Chapter 23: Behavior Management of Handicapped Child, with Dentistry for
 Adolescents (Ephebodontics)
-Sources: TPD Reference Ch 23 (PDF p255-259), merged with TOP Reference 4.5
-Ephebodontics - Dentistry for Adolescents (PDF p175-183; definitions, tables
-and numbers read from the page images).
+Sources: TPD4 Reference (4th edition) Ch 23, "Behavior Management of
+Differently-abled Child" (PDF p288-292; the 3rd edition, TPD Reference
+p255-259, "Handicapped Child", has the same clinical content), merged with TOP
+Reference 4.5 Ephebodontics - Dentistry for Adolescents (PDF p175-183;
+definitions, tables and numbers read from the page images).
 
 Essay topics:
 1. The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations
@@ -26,12 +28,12 @@ CHAPTERS = [
         "category": "Behaviour Management",
         "reading_time": "8 min read",
         "key_points": [
-            "Dentally handicapped (AAPD, 1996): pain, infection or lack of functional dentition that affects diet, growth or a major life activity (TPD p255).",
-            "Plummer gave five reasons for inadequate dental care of this group (TPD p255).",
-            "SHCN = Special Health Care Needs; AAPD guideline (TPD p257).",
-            "A dental home gives individualized prevention and lowers the risk of preventable disease (TPD p257).",
-            "Most patients can be managed in the dental office with the parent's or caregiver's assistance (TPD p258).",
-            "If protective stabilization is not feasible or effective: sedation or general anesthesia (TPD p258)."
+            "Dentally handicapped (AAPD, 1996): pain, infection or lack of functional dentition that affects diet, growth or a major life activity (TPD4 p288).",
+            "Plummer gave five reasons for inadequate dental care of this group (TPD4 p288).",
+            "SHCN = Special Health Care Needs; AAPD guideline (TPD4 p290).",
+            "A dental home gives individualized prevention and lowers the risk of preventable disease (TPD4 p291).",
+            "Most patients can be managed in the dental office with the parent's or caregiver's assistance (TPD4 p291).",
+            "If protective stabilization is not feasible or effective: sedation or general anesthesia (TPD4 p291)."
         ],
         "clinical_pearl": "Speak to the patient, not over the patient: a child who does not communicate verbally may still communicate in other, nontraditional ways.",
         "sections": [
@@ -39,30 +41,32 @@ CHAPTERS = [
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define a dentally handicapped person. Discuss the management of a child with special health care needs in the dental office.
-* **Short Notes (5 Marks each):** (a) Reasons for lack of dental care in handicapped children (*TPD questionnaire, p259*); (b) AAPD recommendations for SHCN; (c) Preventive strategies for the handicapped child.
+* **Short Notes (5 Marks each):** (a) Reasons for lack of dental care in differently-abled children (*TPD4 questionnaire, p292*); (b) AAPD recommendations for SHCN; (c) Preventive strategies for the handicapped child.
 * **Brief Answers (2 Marks each):** (1) Dental home; (2) SHCN; (3) Informed consent in the handicapped; (4) Barriers to care.
 
 ### Definition (quote word for word)
-> **Dentally handicapped person, American academy of pediatric dentistry (1996) (TPD):** "A person should be considered dentally handicapped if pain, infection or lack of functional dentition which affects the following: Restricts consumption of diet adequate to support normal growth and developmental needs. Delays or alters growth and development. Inhibits performance of any major life activity including work, learning communication and recreation." *(TPD Reference, p255)*
+> **Dentally handicapped person, American academy of pediatric dentistry (1996) (TPD4):** "A person should be considered dentally handicapped if he has pain, infection, or lack of functional dentition which affects the following: Restricts consumption of diet adequate to support normal growth and developmental needs. Delays or alters growth and development. Inhibits performance of any major life activity including work, learning communication, and recreation." *(TPD4 Reference, p288)*
 
-### Principle: Normalizing Life *(TPD p255)*
+[NOTE] The 4th edition prints **"differently-abled"** where the 3rd printed "handicapped" (chapter title, Plummer's reasons, questionnaire). The definition itself still says "dentally handicapped" *(TPD4 p288; TPD Reference, p255)*.
+
+### Principle: Normalizing Life *(TPD4 p288)*
 Individuals with a disability, developmental or acquired, are entitled to appropriate rehabilitation, to **realize their maximal level of functioning** and to be assisted in "normalizing" their lives."""
             },
             {
                 "title": "2. Five Reasons for Inadequate Dental Care (Plummer)",
-                "content": """*(TPD p255)*
+                "content": """*(TPD4 p288)*
 
-1. **Profession:** lack of knowledge, understanding and actual experience in treating the handicapped patient.
+1. **Profession:** lack of knowledge, understanding and actual experience in treating the differently-abled patient.
 2. **Information:** inadequate information on the oral hygiene status and dental needs of this population.
 3. **Planners:** importance of dental care overlooked by health planners and administrators for the noninstitutionalized population.
 4. **Parents:** not made aware of the importance of oral health; may lack knowledge of the health care system and financial resources.
-5. **Home care:** so neglected that most handicapped patients need extensive dental treatment.
+5. **Home care:** so neglected that most differently-abled patients need extensive dental treatment.
 
 Memory aid (extra): **Profession, Information, Planners, Parents, Home care**."""
             },
             {
                 "title": "3. AAPD Recommendations for Special Health Care Needs",
-                "content": """Intended to educate health care providers, parents and ancillary organizations about oral health care of individuals with **SHCN** *(TPD p257-258)*.
+                "content": """Intended to educate health care providers, parents and ancillary organizations about oral health care of individuals with **SHCN** *(TPD4 p290-291)*.
 
 | Heading | What to do | Why it matters |
 | :--- | :--- | :--- |
@@ -76,9 +80,9 @@ Memory aid (extra): **Profession, Information, Planners, Parents, Home care**.""
 | **Preventive strategies** | See the list below | Increased risk of oral disease further jeopardizes health |
 | **Barriers** | Know community-based resources: local hospitals, public health facilities, rehabilitation services, advocacy groups | Language, cultural, financial and transportation barriers |
 
-**History should cover** *(TPD p258)*: chief complaint, history of present illness, medical conditions, medical care providers, hospitalizations and surgeries, anesthetic experiences, current medications, allergies or sensitivities, immunization status, review of systems, family and social histories, dental history. Mark significant conditions in a **conspicuous yet confidential** manner.
+**History should cover** *(TPD4 p291)*: chief complaint, history of present illness, medical conditions, medical care providers, hospitalizations and surgeries, anesthetic experiences, current medications, allergies or sensitivities, immunization status, review of systems, family and social histories, dental history. Mark significant conditions in a **conspicuous yet confidential** manner.
 
-### Preventive Strategies *(TPD p258)*
+### Preventive Strategies *(TPD4 p291)*
 1. Educate parents and caregivers for regular supervision of daily oral hygiene.
 2. **Modified toothbrushes**; electric toothbrushes and floss holders improve compliance.
 3. Caregiver provides oral care when the patient cannot.
@@ -88,11 +92,11 @@ Memory aid (extra): **Profession, Information, Planners, Parents, Home care**.""
             },
             {
                 "title": "4. High-Yield Viva Pearls & Rapid Review",
-                "content": """* Definition = **diet, growth, major life activity** *(TPD p255)*.
-* **Plummer** - five reasons *(TPD p255)*.
-* Order of guidance: **traditional techniques, protective stabilization, sedation or general anesthesia** *(TPD p258)*.
-* **Catch question:** who signs consent for a patient who cannot? A person who legally can provide it, on a signed and witnessed form *(TPD p258)*.
-* **Catch question:** how often is the medical history updated? At each visit, with a written update at each recall *(TPD p258)*."""
+                "content": """* Definition = **diet, growth, major life activity** *(TPD4 p288)*.
+* **Plummer** - five reasons *(TPD4 p288)*.
+* Order of guidance: **traditional techniques, protective stabilization, sedation or general anesthesia** *(TPD4 p291)*.
+* **Catch question:** who signs consent for a patient who cannot? A person who legally can provide it, on a signed and witnessed form *(TPD4 p291)*.
+* **Catch question:** how often is the medical history updated? At each visit, with a written update at each recall *(TPD4 p291)*."""
             },
             {
                 "title": "5. Must-Draw Diagram: Behavior Guidance Ladder and Dental Home",
@@ -112,18 +116,18 @@ Memory aid (extra): **Profession, Information, Planners, Parents, Home care**.""
         ],
         "must_draw": "Dental home in the center with AAPD headings around it, and the ladder: traditional guidance, protective stabilization, sedation or general anesthesia.",
         "viva_questions": [
-            "Who defined the dentally handicapped person and when? (Answer: American Academy of Pediatric Dentistry, 1996 [TPD p255].)",
-            "Three effects in the definition? (Answer: Restricts diet, delays or alters growth, inhibits a major life activity [TPD p255].)",
-            "Who gave five reasons for inadequate care? (Answer: Plummer [TPD p255].)",
-            "List the five reasons. (Answer: Profession lacks experience, poor information, planners overlook, parents unaware, home care neglected [TPD p255].)",
-            "Expand SHCN. (Answer: Special Health Care Needs [TPD p257].)",
-            "Benefit of a dental home? (Answer: Appropriate preventive and routine care and less risk of preventable disease [TPD p257].)",
-            "What should the receptionist record? (Answer: Name, age, chief complaint, nature of SHCN and medical providers [TPD p257].)",
-            "When is the history updated? (Answer: At each visit, written update at each recall [TPD p258].)",
-            "For what is the physician consulted? (Answer: Medications, sedation, general anesthesia, special restrictions or preparations [TPD p258].)",
-            "What if protective stabilization fails? (Answer: Sedation or general anesthesia [TPD p258].)",
-            "Aids to improve brushing? (Answer: Modified toothbrushes, electric toothbrushes, floss holders [TPD p258].)",
-            "Name two barriers to care. (Answer: Language and cultural barriers; financial and transportation barriers [TPD p258].)"
+            "Who defined the dentally handicapped person and when? (Answer: American Academy of Pediatric Dentistry, 1996 [TPD4 p288].)",
+            "Three effects in the definition? (Answer: Restricts diet, delays or alters growth, inhibits a major life activity [TPD4 p288].)",
+            "Who gave five reasons for inadequate care? (Answer: Plummer [TPD4 p288].)",
+            "List the five reasons. (Answer: Profession lacks experience, poor information, planners overlook, parents unaware, home care neglected [TPD4 p288].)",
+            "Expand SHCN. (Answer: Special Health Care Needs [TPD4 p290].)",
+            "Benefit of a dental home? (Answer: Appropriate preventive and routine care and less risk of preventable disease [TPD4 p291].)",
+            "What should the receptionist record? (Answer: Name, age, chief complaint, nature of SHCN and medical providers [TPD4 p290].)",
+            "When is the history updated? (Answer: At each visit, written update at each recall [TPD4 p291].)",
+            "For what is the physician consulted? (Answer: Medications, sedation, general anesthesia, special restrictions or preparations [TPD4 p291].)",
+            "What if protective stabilization fails? (Answer: Sedation or general anesthesia [TPD4 p291].)",
+            "Aids to improve brushing? (Answer: Modified toothbrushes, electric toothbrushes, floss holders [TPD4 p291].)",
+            "Name two barriers to care. (Answer: Language and cultural barriers; financial and transportation barriers [TPD4 p291].)"
         ]
     },
     # ------------------------------------------------------------------
@@ -136,34 +140,34 @@ Memory aid (extra): **Profession, Information, Planners, Parents, Home care**.""
         "category": "Behaviour Management",
         "reading_time": "9 min read",
         "key_points": [
-            "Mental retardation (AAMD): sub-average general intellectual functioning, developmental period, impairment in adaptive behavior (TPD p255).",
-            "Mental retardation: tell-show-do, short appointments, favorite toy (TPD p259).",
-            "Give only one instruction at a time; be repetitive, slow and simple (TPD p255).",
-            "Cerebral palsy (Nelson): nonprogressive disorders from malfunctioning motor centers and pathways of the brain (TPD p256).",
-            "Cerebral palsy: treat in the wheelchair, stabilize the head, keep the back slightly elevated (TPD p256).",
-            "Startle reflex: avoid abrupt movements, noises and lights without warning (TPD p256)."
+            "Mental retardation (AAMD): sub-average general intellectual functioning, developmental period, impairment in adaptive behavior (TPD4 p288).",
+            "Mental retardation: tell-show-do, short appointments, favorite toy (TPD4 p292).",
+            "Give only one instruction at a time; be repetitive, slow and simple (TPD4 p289).",
+            "Cerebral palsy (Nelson): nonprogressive disorders from malfunctioning motor centers and pathways of the brain (TPD4 p289).",
+            "Cerebral palsy: treat in the wheelchair, stabilize the head, keep the back slightly elevated (TPD4 p289).",
+            "Startle reflex: avoid abrupt movements, noises and lights without warning (TPD4 p289)."
         ],
         "clinical_pearl": "In cerebral palsy the sudden jaw or limb movement is involuntary, not disobedience: warn before every stimulus and support the head, and never force a limb straight.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe the management of a child with mental retardation. (*TPD questionnaire, p259*) How will you manage a child with cerebral palsy in the dental operatory? (*TPD p259*)
+* **Long Essay (15 Marks):** Describe the management of a child with mental retardation. (*TPD4 questionnaire, p292*) How will you manage a child with cerebral palsy in the dental operatory? (*TPD4 p292*)
 * **Short Notes (5 Marks each):** (a) First visit of a child with mental retardation; (b) Positioning and stabilization in cerebral palsy; (c) Control of the gag and startle reflex.
 * **Brief Answers (2 Marks each):** (1) Two-person lift; (2) Definition of mental retardation; (3) Definition of cerebral palsy.
 
 ### Definitions (quote word for word)
-> **Mental retardation, American Association of Mental Deficiency (AAMD) (TPD):** "Sub-average general intellectual functioning which originates during the developmental period and is associated with impairment in adaptive behavior." *(TPD Reference, p255)*
+> **Mental retardation, American Association of Mental Deficiency (AAMD) (TPD4):** "Sub-average general intellectual functioning which originates during the developmental period and is associated with impairment in adaptive behavior." *(TPD4 Reference, p288)*
 
-> **Cerebral palsy, Nelson (TPD):** "a group of nonprogressive disorders resulting from malfunctioning of the motor centers and pathways of the brain." *(TPD Reference, p256)*
+> **Cerebral palsy, Nelson (TPD4):** "a group of nonprogressive disorders resulting from malfunctioning of the motor centers and pathways of the brain." *(TPD4 Reference, p289)*
 
 [NOTE] The term "mental retardation" is used as printed. The current term is intellectual disability (extra). Full medical detail of these conditions belongs to the special-child chapters of this portal; this topic covers behavior management."""
             },
             {
                 "title": "2. Mental Retardation: Management",
-                "content": """**Expected behavior:** short attention span, restlessness, hyperactivity, erratic emotional behavior. Adjust to social, intellectual and emotional delays *(TPD p255)*.
+                "content": """**Expected behavior:** short attention span, restlessness, hyperactivity, erratic emotional behavior. Adjust to social, intellectual and emotional delays *(TPD4 p288)*.
 
-### Procedures That Help *(TPD p255-256)*
+### Procedures That Help *(TPD4 p288-289)*
 | Stage | Step |
 | :--- | :--- |
 | **Before treatment** | 1. Brief tour of the office. 2. Introduce the patient and family to the staff - less fear of the unknown. 3. Allow a favorite item (stuffed animal, blanket, toy) |
@@ -171,13 +175,15 @@ Memory aid (extra): **Profession, Information, Planners, Parents, Home care**.""
 | **During treatment** | 9. Reward with compliments after each procedure. 10. Keep the appointment short. 11. Progress gradually to difficult procedures (anesthesia, restorative dentistry) after the patient is accustomed |
 | **Scheduling** | 12. **Early in the day**, when dentist, staff and patient are not fatigued |
 
-**Best approaches in short** *(TPD p259)*: tell-show-do, short appointment, favorite toy in the operatory."""
+**Best approaches in short** *(TPD4 p292)*: tell-show-do, short appointment, favorite toy in the operatory.
+
+[NOTE] The list closes with: "There is no mention of general anesthesia" *(TPD4 p289; new line in the 4th edition)*. For any patient with special needs, the AAPD part of the same chapter allows sedation or general anesthesia only when protective stabilization is not feasible or effective *(TPD4 p291)*."""
             },
             {
                 "title": "3. Cerebral Palsy: Management",
-                "content": """An uninformed dentist may see the patient as uncooperative and unmanageable and may refuse treatment *(TPD p256)*.
+                "content": """An uninformed dentist may see the patient as uncooperative and unmanageable and may refuse treatment *(TPD4 p289)*.
 
-| Problem | Practical suggestion *(TPD p256)* |
+| Problem | Practical suggestion *(TPD4 p289)* |
 | :--- | :--- |
 | **Transfer** | Consider treating in the **wheelchair** itself. If moving, ask the preferred mode; if none, the **two person lift** |
 | **Head** | Stabilize the head through all phases of treatment |
@@ -190,15 +196,15 @@ Memory aid (extra): **Profession, Information, Planners, Parents, Home care**.""
 | **Restorations** | **Rubber dam** highly recommended |
 | **Fatigue** | Work efficiently; minimize chair time |
 
-**In short** *(TPD p259)*: treatment in the wheelchair and immobilization for the extremities."""
+**In short** *(TPD4 p292)*: treatment in the wheelchair and immobilization for the extremities."""
             },
             {
                 "title": "4. High-Yield Viva Pearls & Rapid Review",
-                "content": """* Mental retardation: **one instruction at a time, early in the day, favorite toy** *(TPD p255-256)*.
-* Cerebral palsy: **wheelchair, midline, head stable, rubber dam** *(TPD p256)*.
-* **Catch question:** is cerebral palsy progressive? No - nonprogressive *(TPD p256)*.
-* **Catch question:** which reflexes must you guard against? Startle and gag *(TPD p256)*.
-* **Catch question:** which chair transfer if the patient has no preference? Two person lift *(TPD p256)*."""
+                "content": """* Mental retardation: **one instruction at a time, early in the day, favorite toy** *(TPD4 p288-289)*.
+* Cerebral palsy: **wheelchair, midline, head stable, rubber dam** *(TPD4 p289)*.
+* **Catch question:** is cerebral palsy progressive? No - nonprogressive *(TPD4 p289)*.
+* **Catch question:** which reflexes must you guard against? Startle and gag *(TPD4 p289)*.
+* **Catch question:** which chair transfer if the patient has no preference? Two person lift *(TPD4 p289)*."""
             },
             {
                 "title": "5. Must-Draw Diagram: Chair Position in Cerebral Palsy",
@@ -219,18 +225,19 @@ Memory aid (extra): **Profession, Information, Planners, Parents, Home care**.""
         ],
         "must_draw": "Patient with cerebral palsy in a slightly elevated chair with head stabilized, limbs close to the body and rubber dam, with a side list of steps for mental retardation.",
         "viva_questions": [
-            "Define mental retardation (AAMD). (Answer: Sub-average general intellectual functioning which originates during the developmental period and is associated with impairment in adaptive behavior [TPD p255].)",
-            "Who defined cerebral palsy in TPD? (Answer: Nelson [TPD p256].)",
-            "Define cerebral palsy. (Answer: Nonprogressive disorders resulting from malfunctioning of the motor centers and pathways of the brain [TPD p256].)",
-            "Best time of day for a child with mental retardation? (Answer: Early in the day [TPD p256].)",
-            "How many instructions at a time? (Answer: Only one [TPD p255].)",
-            "What may the child bring to the visit? (Answer: A favorite item such as a toy, blanket or stuffed animal [TPD p255].)",
-            "Where can a wheelchair patient be treated? (Answer: In the wheelchair itself [TPD p256].)",
-            "Why keep the back slightly elevated? (Answer: To minimize swallowing [TPD p256].)",
-            "How are involuntary jaw movements controlled? (Answer: Mouth props and finger splint, by patient preference [TPD p256].)",
-            "How is the startle reflex avoided? (Answer: No abrupt movements, noises or lights without forewarning [TPD p256].)",
-            "Is rubber dam advised in cerebral palsy? (Answer: Yes, highly recommended for restorative procedures [TPD p256].)",
-            "Why minimize chair time in cerebral palsy? (Answer: To decrease fatigue of the involved muscles [TPD p256].)"
+            "Define mental retardation (AAMD). (Answer: Sub-average general intellectual functioning which originates during the developmental period and is associated with impairment in adaptive behavior [TPD4 p288].)",
+            "Who defined cerebral palsy in TPD4? (Answer: Nelson [TPD4 p289].)",
+            "Define cerebral palsy. (Answer: Nonprogressive disorders resulting from malfunctioning of the motor centers and pathways of the brain [TPD4 p289].)",
+            "Best time of day for a child with mental retardation? (Answer: Early in the day [TPD4 p289].)",
+            "How many instructions at a time? (Answer: Only one [TPD4 p289].)",
+            "Is general anesthesia listed among the steps for a child with mental retardation? (Answer: No, the chapter notes there is no mention of it [TPD4 p289].)",
+            "What may the child bring to the visit? (Answer: A favorite item such as a toy, blanket or stuffed animal [TPD4 p289].)",
+            "Where can a wheelchair patient be treated? (Answer: In the wheelchair itself [TPD4 p289].)",
+            "Why keep the back slightly elevated? (Answer: To minimize swallowing [TPD4 p289].)",
+            "How are involuntary jaw movements controlled? (Answer: Mouth props and finger splint, by patient preference [TPD4 p289].)",
+            "How is the startle reflex avoided? (Answer: No abrupt movements, noises or lights without forewarning [TPD4 p289].)",
+            "Is rubber dam advised in cerebral palsy? (Answer: Yes, highly recommended for restorative procedures [TPD4 p289].)",
+            "Why minimize chair time in cerebral palsy? (Answer: To decrease fatigue of the involved muscles [TPD4 p289].)"
         ]
     },
     # ------------------------------------------------------------------
@@ -243,46 +250,46 @@ Memory aid (extra): **Profession, Information, Planners, Parents, Home care**.""
         "category": "Behaviour Management",
         "reading_time": "9 min read",
         "key_points": [
-            "Autism described by Kanmer (as printed), 1944: inability to relate appropriately to people and situations (TPD p256).",
-            "Autism: maintain consistency; positive reinforcement is the key (TPD p256, p259).",
-            "Rewards in autism: sweet foods first, later social rewards such as a pat or hug (TPD p256).",
-            "Blindness: acuity not above 20/200 in the better eye with correcting lenses, or visual field no greater than 20 degrees (TPD p256).",
-            "Blind child: feel-show-do, touch, taste, smell; Braille; same office setting (TPD p257, p259).",
-            "Hearing loss: face the patient, speak slowly, no shouting; adjust the hearing aid before the handpiece (TPD p257)."
+            "Autism described by Kanmer (as printed), 1944: inability to relate appropriately to people and situations (TPD4 p289).",
+            "Autism: maintain consistency; positive reinforcement is the key (TPD4 p289, p292).",
+            "Rewards in autism: sweet foods first, later social rewards such as a pat or hug (TPD4 p289).",
+            "Blindness: acuity not above 20/200 in the better eye with correcting lenses, or visual field no greater than 20 degrees (TPD4 p289).",
+            "Blind child: feel-show-do, touch, taste, smell; Braille; same office setting (TPD4 p290, p292).",
+            "Hearing loss: face the patient, speak slowly, no shouting; adjust the hearing aid before the handpiece (TPD4 p290)."
         ],
         "clinical_pearl": "Adjust the hearing aid before the handpiece starts, because the aid amplifies every sound; and never touch or leave a blind child without speaking first.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What are the dental management strategies in a child with vision or hearing loss? (*TPD questionnaire, p259*)
-* **Short Notes (5 Marks each):** (a) Dental management of the autistic child (*TPD p259*); (b) Management of a blind child; (c) Communication with a deaf child.
+* **Long Essay (15 Marks):** What are the dental management strategies in a child with vision or hearing loss? (*TPD4 questionnaire, p292*)
+* **Short Notes (5 Marks each):** (a) Dental management of the autistic child (*TPD4 p292*); (b) Management of a blind child; (c) Communication with a deaf child.
 * **Brief Answers (2 Marks each):** (1) Definition of blindness; (2) Rewards in autism; (3) Hearing aid and handpiece; (4) Feel-show-do.
 
 ### Definitions
-> **Childhood autism, Kanmer (1944) (TPD):** "a clinical syndrome in children with inability to relate appropriately to people and situations." *(TPD Reference, p256)*
+> **Childhood autism, Kanmer (1944) (TPD4):** "a clinical syndrome in children with inability to relate appropriately to people and situations." *(TPD4 Reference, p289)*
 
-> **Blindness (TPD):** "A person is considered to be affected by blindness if the visual acuity does not exceed 20/200 in the better eye, with correcting lenses or if the acuity is greater than 20/200 but accompanied by a visual field of no greater than 20 degrees." *(TPD Reference, p256)*
+> **Blindness (TPD4):** "A person is considered to be affected by blindness if the visual acuity does not exceed 20/200 in the better eye, with correcting lenses, or if the acuity is >20/200 but accompanied by a visual field of no >20°." *(TPD4 Reference, p289; ">" is read as "greater than")*
 
-[NOTE] TPD prints "Kanmer (1944)". The name usually given is Leo Kanner, 1943 (extra)."""
+[NOTE] TPD4 prints "Kanmer (1944)" *(p289)*, as the 3rd edition did. The name usually given is Leo Kanner, 1943 (extra)."""
             },
             {
                 "title": "2. Childhood Autism",
-                "content": """### Behavior to Expect *(TPD p256)*
+                "content": """### Behavior to Expect *(TPD4 p289)*
 * Intense desire to **maintain consistency** in the environment; minor changes may elicit extreme anxiety.
 * Extreme resistance on being held; inappropriate reaction to fearful situations.
 * Eye contact difficult; prone to tantrums and aggressive or destructive behavior.
 * Oral hygiene often very poor because of finicky dietary habits.
 
-### Management *(TPD p256, p259)*
-1. **Behavior modification** (Lovoos, as printed) is effective in producing behavioral changes.
+### Management *(TPD4 p289, p292)*
+1. **Behavior modification** techniques by **Lovaas** are effective in producing behavioral changes (the 3rd edition printed "Lovoos", *TPD Reference, p256*).
 2. The key is **positive reinforcement** to promote desirable behavior.
 3. An appropriate reward is often difficult to find: **early** - sweet foods; **later** - change to **social rewards** (pat on the back, hug).
 4. Avoid **sudden movements**; keep the environment consistent."""
             },
             {
                 "title": "3. Visual Impairment",
-                "content": """*(TPD p256-257)*
+                "content": """*(TPD4 p289-290)*
 
 | Stage | Steps |
 | :--- | :--- |
@@ -297,13 +304,13 @@ Memory aid (extra): **Profession, Information, Planners, Parents, Home care**.""
 | **Tastes** | Smaller quantities of strong-tasting materials |
 | **Oral hygiene** | Patient's hand over yours while you guide the brush |
 | **Aids** | Audiocassette tapes, **Braille** pamphlets |
-| **Environment** | Announce exits and entrances cheerfully; few distractions, no unexpected loud noises; one dentist whenever possible; relaxed atmosphere - the patient cannot see your smile |
+| **Environment** | Announce exits and entrances cheerfully; few distractions, no unexpected loud noises; other office personnel introduced very informally; one dentist whenever possible; relaxed atmosphere - the patient cannot see your smile |
 
-Summary in Points to Remember: Braille signs and **feel-show-do** are most effective *(TPD p259)*."""
+Summary in Points to Remember: Braille signs and **feel-show-do** are most effective *(TPD4 p292)*."""
             },
             {
                 "title": "4. Hearing Loss",
-                "content": """*(TPD p257)*
+                "content": """*(TPD4 p290)*
 
 1. **Welcome letter** before the first visit: what is to be done, with a medical history form.
 2. Let the patient and parent decide **how to communicate**: interpreter, lip reading, sign language, writing notes, or a combination.
@@ -315,15 +322,17 @@ Summary in Points to Remember: Braille signs and **feel-show-do** are most effec
 8. Child may be **startled without visual contact** - explain if you must leave the room.
 9. Visual aids; let the patient see the instruments and how they work.
 10. Display confidence; smiles and reassuring gestures.
-11. **Adjust the hearing aid before the handpiece is in operation** - it amplifies all sounds."""
+11. **Adjust the hearing aid before the handpiece is in operation** - it amplifies all sounds.
+
+**In short** *(TPD4 p292)*: lip reading and sign language are good tools."""
             },
             {
                 "title": "5. High-Yield Viva Pearls & Rapid Review",
-                "content": """* Autism = **consistency**; blind = **touch**; deaf = **sight** *(TPD p256-257)*.
-* Blindness: **20/200** and **20 degrees** *(TPD p256)*.
-* **Catch question:** first reward and later reward in autism? Sweet food, then social reward *(TPD p256)*.
-* **Catch question:** should a blind child remove eyeglasses? No - protection and security *(TPD p257)*.
-* **Catch question:** should you raise your voice for a deaf child? No - face him and speak slowly *(TPD p257)*."""
+                "content": """* Autism = **consistency**; blind = **touch**; deaf = **sight** *(TPD4 p289-290)*.
+* Blindness: **20/200** and **20 degrees** *(TPD4 p289)*.
+* **Catch question:** first reward and later reward in autism? Sweet food, then social reward *(TPD4 p289)*.
+* **Catch question:** should a blind child remove eyeglasses? No - protection and security *(TPD4 p290)*.
+* **Catch question:** should you raise your voice for a deaf child? No - face him and speak slowly *(TPD4 p290)*."""
             },
             {
                 "title": "6. Must-Draw Diagram: Which Sense to Use",
@@ -344,19 +353,20 @@ Summary in Points to Remember: Braille signs and **feel-show-do** are most effec
         ],
         "must_draw": "Three columns for autism, visual impairment and hearing loss, each with the communication channel, what to do and what to avoid.",
         "viva_questions": [
-            "Who described autism according to TPD? (Answer: Printed as Kanmer, 1944 [TPD p256].)",
-            "Prominent symptom of infantile autism? (Answer: Intense desire to maintain consistency in the environment [TPD p256].)",
-            "Key to behavior modification in autism? (Answer: Positive reinforcement [TPD p256].)",
-            "Which rewards are used in autism? (Answer: Sweet foods early, social rewards later [TPD p256].)",
-            "Why is oral hygiene poor in autism? (Answer: Finicky dietary habits [TPD p256].)",
-            "Define blindness by acuity. (Answer: Not exceeding 20/200 in the better eye with correcting lenses [TPD p256].)",
-            "Define blindness by field. (Answer: Visual field no greater than 20 degrees [TPD p256].)",
-            "Best technique for a blind child? (Answer: Feel-show-do with Braille signs [TPD p259].)",
-            "Where is the rubber cup demonstrated? (Answer: On the patient's fingernail [TPD p257].)",
-            "Why keep the same office setting? (Answer: To allay anxiety [TPD p257].)",
-            "How do you speak to a deaf child? (Answer: Face him, slowly, natural pace, without shouting [TPD p257].)",
-            "Why adjust the hearing aid? (Answer: It amplifies all sounds, including the handpiece [TPD p257].)",
-            "What is sent before the first visit of a deaf child? (Answer: A welcome letter with a medical history form [TPD p257].)"
+            "Who described autism according to TPD4? (Answer: Printed as Kanmer, 1944 [TPD4 p289].)",
+            "Prominent symptom of infantile autism? (Answer: Intense desire to maintain consistency in the environment [TPD4 p289].)",
+            "Key to behavior modification in autism? (Answer: Positive reinforcement [TPD4 p289].)",
+            "Whose behavior modification techniques are used in autism? (Answer: Lovaas [TPD4 p289].)",
+            "Which rewards are used in autism? (Answer: Sweet foods early, social rewards later [TPD4 p289].)",
+            "Why is oral hygiene poor in autism? (Answer: Finicky dietary habits [TPD4 p289].)",
+            "Define blindness by acuity. (Answer: Not exceeding 20/200 in the better eye with correcting lenses [TPD4 p289].)",
+            "Define blindness by field. (Answer: Visual field no greater than 20 degrees [TPD4 p289].)",
+            "Best technique for a blind child? (Answer: Feel-show-do with Braille signs [TPD4 p292].)",
+            "Where is the rubber cup demonstrated? (Answer: On the patient's fingernail [TPD4 p290].)",
+            "Why keep the same office setting? (Answer: To allay anxiety [TPD4 p290].)",
+            "How do you speak to a deaf child? (Answer: Face him, slowly, natural pace, without shouting [TPD4 p290].)",
+            "Why adjust the hearing aid? (Answer: It amplifies all sounds, including the handpiece [TPD4 p290].)",
+            "What is sent before the first visit of a deaf child? (Answer: A welcome letter with a medical history form [TPD4 p290].)"
         ]
     },
     # ------------------------------------------------------------------

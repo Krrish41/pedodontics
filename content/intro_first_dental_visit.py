@@ -132,7 +132,7 @@ CHAPTERS = [
                 "content": """* **Catch question:** AAPD position year? 1986 *(TPD4 p47)*. Nowak's statement? 1997.
 * **Catch question:** is "the dentist will not hurt" good preparation? No, it plants the idea of hurt (the reason is extra; the error is from TPD4 p48).
 * **Catch question:** parent or sibling as the model? Sibling, preferably older and of the same sex *(TPD4 p49)*.
-* **Catch question:** Bandura's year here is 1967 *(TPD4 p48)*; social learning theory is dated 1963 in the child psychology chapter *(TPD p196-197)*."""
+* **Catch question:** Bandura's year here is 1967 *(TPD4 p48)*; social learning theory is dated 1963 in the child psychology chapter *(TPD4 p218, p230)*."""
             },
             {
                 "title": "9. Must-Draw Diagram: Road to the First Visit",

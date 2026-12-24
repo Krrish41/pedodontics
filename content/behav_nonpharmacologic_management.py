@@ -9,6 +9,7 @@ Dentistry (PDF p146-160, definitions, classifications and numbers read from the
 page images).
 
 Essay topics:
+
 1. Behaviour: Definitions, Objectives and Word Pictures of the Preschool Child
 2. Factors Influencing Child Behaviour and the Role of the Dentist
 3. Maternal Influence, Parental Presence and Parent-Child Separation
@@ -1426,6 +1427,7 @@ Tell and show every step and instrument continuously and **in grades from the le
                 "title": "3. Talking With the Child: Nonverbal Communication, Praise and Signaling",
                 "content": """### Nonverbal Communication *(TPD4 p254)*
 **Objectives:**
+
 1. Enhances the effectiveness of other communicative management techniques.
 2. Gains patient attention and compliance and motivates him.
 

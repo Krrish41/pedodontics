@@ -7,6 +7,7 @@ Sources: TPD4 Reference (4th edition) Ch 18 (PDF p217-232), merged with TOP Refe
 The 3rd edition (TPD Reference, PDF p182-199) has the same clinical content.
 
 Essay topics:
+
 1. Child Psychology: Definitions, Aims, Classification of Theories and Approaches
 2. Freud's Psychoanalytic (Psychosexual) Theory
 3. Erikson's Psychosocial Theory (Theory of Developmental Tasks)
@@ -75,6 +76,7 @@ CHAPTERS = [
                 "title": "2. Aims and Importance of Child Psychology",
                 "content": """### Aims of Child Psychology *(TPD4 Reference, p217)*
 Knowledge of child psychology will help us to:
+
 1. Understand the child better and therefore deal with him more effectively and efficiently.
 2. Better planning and interaction between treatment plan.
 3. Identify the problems of psychosomatic origin.
@@ -745,6 +747,7 @@ Developing good habits; breaking habits and elimination of conditioned fear; psy
 
 ### TOP Reference *(TOP p136)*
 Social learning theory is "the most complete, clinically useful and theoretically a sophisticated form of behaviour therapy"; compared with operant and classical conditioning it is **less reductionistic**, provides **more explanatory concepts**, encompasses a **broader range** of phenomena. Four principle elements:
+
 1. **Antecedent determinants** - conditioning affected if the person is aware of what is occurring.
 2. **Consequent determinants** - perception and expectancy (cognitive factors) determine behaviour.
 3. **Modelling** - learning through observation eliminates trial-and-error; involves attentional, retention, reproduction and motivational processes.

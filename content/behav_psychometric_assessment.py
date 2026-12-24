@@ -7,6 +7,7 @@ p207-213, has the same clinical content), merged with TOP Reference 4.2
 (anxiety rating scales and the children's dental fear picture test, PDF p141-145).
 
 Essay topics:
+
 1. Self-report Dental Anxiety Scales: DAS, MDAS, DFS, CFSS-DS, DAQ and STAI
 2. Observational and Picture Scales: Venham, Facial Image Scale, Smiley Faces, Anxiety Thermometer, Dental Fear Picture Test
 """
@@ -98,6 +99,7 @@ Options for 2-4: (a) relaxed; (b) a little uneasy; (c) tense; (d) anxious; (e) s
 
 ### Table 20.3: MDAS *(TPD4 Reference, p242)*
 "Can you tell us how anxious you get, if at all, with your dental visit?"
+
 1. If you went to your dentist for treatment tomorrow, how would you feel?
 2. If you were sitting in the waiting room (waiting for treatment), how would you feel?
 3. If you were about to have a tooth drilled, how would you feel?

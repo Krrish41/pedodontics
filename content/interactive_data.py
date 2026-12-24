@@ -4942,7 +4942,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch23_mental_retardation_cerebral_palsy": {
-        "title": "Special Child Management Explorer (TPD p255-259)",
+        "title": "Special Child Management Explorer (TPD4 p288-292)",
         "types": [
             {
                 "name": "Mental Retardation",
@@ -6825,7 +6825,7 @@ SPOTTER_HOTSPOTS = [
         "title": "The Chair Was Moved and the Child Screamed",
         "clue": "A child with no eye contact settles only when the same room, the same nurse and the same order are kept, and becomes extremely anxious when the chair is moved.",
         "diagnosis": "Childhood autism: intense desire for consistency.",
-        "viva_pearl": "Keep the environment the same and use positive reinforcement (TPD p256)."
+        "viva_pearl": "Keep the environment the same and use positive reinforcement (TPD4 p289)."
     },
     {
         "id": "spot_ch23_erosion",
@@ -9580,7 +9580,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_mr_cp",
-        "title": "Mental Retardation versus Cerebral Palsy (TPD p255-256)",
+        "title": "Mental Retardation versus Cerebral Palsy (TPD4 p288-289)",
         "table": [
             ["Problem", "MR: intellectual functioning", "CP: motor centers of the brain"],
             ["In the chair", "MR: short attention span", "CP: involuntary movements"],

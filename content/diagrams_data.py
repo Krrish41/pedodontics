@@ -1362,7 +1362,7 @@ def _svg_ch22_ga():
 
 
 def _svg_ch23_dental_home():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="SPECIAL HEALTH CARE NEEDS: AAPD HEADINGS AND GUIDANCE LADDER (TPD p255-258)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="SPECIAL HEALTH CARE NEEDS: AAPD HEADINGS AND GUIDANCE LADDER (TPD4 p288-291)")]
     p.append('<path d="M250 190 L322 140 L394 190 L394 256 L250 256 Z" fill="#13223e" stroke="#fbbf24" stroke-width="2.5"/>')
     p.append('<text x="322" y="212" fill="#fbbf24" font-size="15" font-weight="700" text-anchor="middle">DENTAL HOME</text><text x="322" y="234" fill="#e2e8f0" font-size="10.5" text-anchor="middle">individualized care</text>')
     items = [(30, 60, "Scheduling", "SHCN, longer visit"), (240, 60, "Assessment", "history, caries risk"), (450, 60, "Consultation", "physician"), (30, 172, "Communication", "directly to patient"), (450, 172, "Informed consent", "signed, witnessed"), (30, 284, "Behavior guidance", "see ladder"), (240, 284, "Prevention", "sealants, fluoride"), (450, 284, "Barriers", "community resources")]
@@ -1390,7 +1390,7 @@ def _svg_ch23_dental_home():
 
 
 def _svg_ch23_cp_position():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CHAIR POSITION IN CEREBRAL PALSY; STEPS IN MENTAL RETARDATION (TPD p255-256)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CHAIR POSITION IN CEREBRAL PALSY; STEPS IN MENTAL RETARDATION (TPD4 p288-289)")]
     p.append(_panel(24, 50, 500, 400, "CEREBRAL PALSY"))
     p.append('<path d="M112 190 L238 306 L420 306 L420 324 L230 324 L98 204 Z" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/><path d="M296 324 L296 384 M250 384 L342 384" stroke="#38bdf8" stroke-width="7" stroke-linecap="round"/>')
     p.append('<path d="M158 208 L252 286 L402 290" fill="none" stroke="#e2e8f0" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/><path d="M158 208 L252 286 L402 290" fill="none" stroke="#13223e" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/><path d="M178 214 L250 268" stroke="#fb7185" stroke-width="7" stroke-linecap="round"/>')
@@ -1406,7 +1406,7 @@ def _svg_ch23_cp_position():
 
 
 def _svg_ch23_senses():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="AUTISM, VISUAL IMPAIRMENT AND HEARING LOSS: WHICH CHANNEL TO USE (TPD p256-259)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="AUTISM, VISUAL IMPAIRMENT AND HEARING LOSS: WHICH CHANNEL TO USE (TPD4 p289-292)")]
     cols = [("AUTISM", "#a78bfa", "ROUTINE AND REWARD", ["Keep surroundings the same", "Positive reinforcement", "Early: sweet foods", "Later: pat or hug"], ["Sudden movements", "Changes in routine"]),
             ("VISUAL IMPAIRMENT", "#38bdf8", "TOUCH, TASTE, SMELL", ["Feel-show-do, Braille", "Describe before each step", "Rubber cup on fingernail", "Keep eyeglasses on"], ["Touching without warning", "Sight references, loud noise"]),
             ("HEARING LOSS", "#34d399", "SIGHT", ["Face him, speak slowly", "Lip reading, sign, writing", "Welcome letter before visit", "Adjust hearing aid first"], ["Shouting", "Leaving without explaining"])]
@@ -14633,19 +14633,19 @@ FLASHCARDS = {
         {"q": "Protection by plant S-IgA?", "a": "At least 4 months (TPD p484)."}
     ],
     "behav_ch23_dentally_handicapped_shcn": [
-        {"q": "Three effects that make a person dentally handicapped?", "a": "Restricts diet, delays or alters growth, inhibits a major life activity (TPD p255)."},
-        {"q": "Who gave five reasons for inadequate care?", "a": "Plummer (TPD p255)."},
-        {"q": "Next step if stabilization fails?", "a": "Sedation or general anesthesia (TPD p258)."}
+        {"q": "Three effects that make a person dentally handicapped?", "a": "Restricts diet, delays or alters growth, inhibits a major life activity (TPD4 p288)."},
+        {"q": "Who gave five reasons for inadequate care?", "a": "Plummer (TPD4 p288)."},
+        {"q": "Next step if stabilization fails?", "a": "Sedation or general anesthesia (TPD4 p291)."}
     ],
     "behav_ch23_mental_retardation_cerebral_palsy": [
-        {"q": "Best time for a child with mental retardation?", "a": "Early in the day, short appointment (TPD p256)."},
-        {"q": "Transfer from the wheelchair if no preference?", "a": "Two person lift (TPD p256)."},
-        {"q": "Two reflexes to guard against in cerebral palsy?", "a": "Startle and gag (TPD p256)."}
+        {"q": "Best time for a child with mental retardation?", "a": "Early in the day, short appointment (TPD4 p289)."},
+        {"q": "Transfer from the wheelchair if no preference?", "a": "Two person lift (TPD4 p289)."},
+        {"q": "Two reflexes to guard against in cerebral palsy?", "a": "Startle and gag (TPD4 p289)."}
     ],
     "behav_ch23_autism_vision_hearing": [
-        {"q": "Rewards in autism?", "a": "Sweet foods early, social rewards later (TPD p256)."},
-        {"q": "Blindness limits?", "a": "20/200 in the better eye with lenses; field 20 degrees (TPD p256)."},
-        {"q": "What is done before the handpiece runs in a deaf child?", "a": "Adjust the hearing aid (TPD p257)."}
+        {"q": "Rewards in autism?", "a": "Sweet foods early, social rewards later (TPD4 p289)."},
+        {"q": "Blindness limits?", "a": "20/200 in the better eye with lenses; field 20 degrees (TPD4 p289)."},
+        {"q": "What is done before the handpiece runs in a deaf child?", "a": "Adjust the hearing aid (TPD4 p290)."}
     ],
     "behav_ch23_adolescent_changes": [
         {"q": "When do third molars erupt and complete?", "a": "17 to 21 years; roots as late as 25 (TOP p176-177)."},
