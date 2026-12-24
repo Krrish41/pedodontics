@@ -1063,17 +1063,18 @@ CHAPTERS = [
                 "title": "45. Master Matrix: Development of Occlusion (Chapter 16)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Gum pads** | 10 segments; dental groove; lateral sulcus between C and D | TPD p160 |
-| **Primate spaces** | Mesial to upper C, distal to lower C | TPD p161 |
-| **Physiologic space** | Average 4 mm upper, 3 mm lower | TPD p162 |
-| **Flush, mesial, distal** | 74, 14, 10 percent; Class I or II, Class I or III, Class II | TPD p162-166 |
-| **Early, late shift** | Primate space; leeway space | TPD p165-166 |
-| **Incisor liability** | 7 mm upper, 5 mm lower | TPD p166 |
-| **Interincisal angle** | 150 primary, 123 permanent | TPD p167 |
-| **Leeway of Nance** | 1.8 mm upper, 3.4 mm lower (0.9 and 1.7 a side) | TPD p167 |
-| **Ugly duckling** | Broadbent 1937; 8 to 11 years; canines; do not treat | TPD p168 |
-| **Sequence** | Upper 6-1-2-4-5-3-7-8; lower 6-1-2-3-4-5-7-8 | TPD p169 |
-| **Andrews** | 120 patients; relation, tip, inclination, no rotation, tight contacts, Spee 1.5 mm | TPD p169-171 |"""
+| **Gum pads** | 10 segments; dental groove; lateral sulcus between C and D | TPD4 p197 |
+| **Primate spaces** | Mesial to upper C, distal to lower C | TPD4 p198 |
+| **Physiologic space** | Average 4 mm upper, 3 mm lower | TPD4 p199 |
+| **Flush, mesial, distal** | 74, 14, 10 percent; Class I or II, Class I or III, Class II | TPD4 p199-203 |
+| **Early, late shift** | Primate space; leeway space | TPD4 p202 |
+| **Incisor liability** | 7 mm upper, 5 mm lower | TPD4 p203 |
+| **Interincisal angle** | 150 primary, 123 permanent | TPD4 p203 |
+| **Leeway of Nance** | 1.8 mm upper, 3.4 mm lower (0.9 and 1.7 a side) | TPD4 p204 |
+| **Ugly duckling** | Broadbent 1937; 8 to 11 years; canines; do not treat | TPD4 p204 |
+| **Self-correction** | Swallow: teeth and solid food; mixed deep bite: molar supraeruption; crowding: intercanine width; end-on: leeway | TPD4 p208-209 |
+| **Sequence** | Upper 6-1-2-4-5-3-7-8; lower 6-1-2-3-4-5-7-8 | TPD4 p206 |
+| **Andrews** | 120 patients; relation, tip, inclination, no rotation, tight contacts, Spee 1.5 mm | TPD4 p206-207 |"""
             },
             {
                 "title": "46. Master Matrix: Morphology of Primary Dentition (Chapter 17)",

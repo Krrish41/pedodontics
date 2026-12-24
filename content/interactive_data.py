@@ -2560,7 +2560,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch16_gum_pads": {
-        "title": "Gum Pad Landmark Explorer (TPD p160; TOP p60-61)",
+        "title": "Gum Pad Landmark Explorer (TPD4 p197; TOP p60-61)",
         "types": [
             {"name": "Dental Groove", "badge": "Labial and Lingual", "hemodynamics": "Dental Lamina", "summary": "Separates the two parts of the pad."},
             {"name": "Gingival Groove", "badge": "Palatal Limit", "hemodynamics": "Inner Border", "summary": "Separates the upper pad from the palate."},
@@ -2569,7 +2569,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch16_primary_dentition": {
-        "title": "Primary Spacing Explorer (TPD p161-162)",
+        "title": "Primary Spacing Explorer (TPD4 p198-199)",
         "types": [
             {"name": "Upper Primate Space", "badge": "Mesial to C", "hemodynamics": "Between B and C", "summary": "Also called simian or anthropoid."},
             {"name": "Lower Primate Space", "badge": "Distal to C", "hemodynamics": "Between C and D", "summary": "Closed by the early mesial shift."},
@@ -2579,7 +2579,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch16_terminal_planes": {
-        "title": "Terminal Plane Explorer (TPD p162-166)",
+        "title": "Terminal Plane Explorer (TPD4 p199-203)",
         "types": [
             {"name": "Flush", "badge": "74 Percent", "hemodynamics": "End to End First", "summary": "Class I in 56 percent."},
             {"name": "Mesial Step", "badge": "14 Percent", "hemodynamics": "Class I", "summary": "Class III possible with growth."},
@@ -2589,7 +2589,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch16_mixed_dentition": {
-        "title": "Mixed Dentition Explorer (TPD p165-167)",
+        "title": "Mixed Dentition Explorer (TPD4 p201-204)",
         "types": [
             {"name": "First Transitional", "badge": "6 to 8 1/2 Years", "hemodynamics": "Molars, Incisors", "summary": "Incisor liability 7 and 5 mm."},
             {"name": "Intertransitional", "badge": "1 1/2 Years", "hemodynamics": "Stable", "summary": "Only attrition of primary teeth."},
@@ -2599,7 +2599,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch16_self_correcting": {
-        "title": "Self-Correcting Anomaly Explorer (TPD p172; TOP p125)",
+        "title": "Self-Correcting Anomaly Explorer (TPD4 p208-209; TOP p125)",
         "types": [
             {"name": "Predentate", "badge": "Open Bite", "hemodynamics": "Primary Incisors", "summary": "Also retrognathic mandible, infantile swallow."},
             {"name": "Primary", "badge": "Deep Bite", "hemodynamics": "Molars Erupt", "summary": "Also flush plane and spacing."},
@@ -2608,7 +2608,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch16_permanent_andrews": {
-        "title": "Andrews' Key Explorer (TPD p169-171)",
+        "title": "Andrews' Key Explorer (TPD4 p206-207)",
         "types": [
             {"name": "Key 1", "badge": "Molar Relation", "hemodynamics": "MB Cusp in Groove", "summary": "Distobuccal cusp meets the lower second molar."},
             {"name": "Key 2", "badge": "Angulation", "hemodynamics": "Gingival Part Distal", "summary": "Mesiodistal tip of the crown."},
@@ -6140,28 +6140,28 @@ SPOTTER_HOTSPOTS = [
         "title": "Toothless Baby, Pads Apart in Front",
         "clue": "A newborn's gum pads touch only at the back.",
         "diagnosis": "Infantile open bite of the predentate period.",
-        "viva_pearl": "Normal; helps suckling (TPD p161)."
+        "viva_pearl": "Normal; helps suckling (TPD4 p198)."
     },
     {
         "id": "spot_ch16_simian",
         "title": "One Gap on Each Side",
         "clue": "A 4-year-old has a gap in front of the upper canine and behind the lower canine.",
         "diagnosis": "Primate (simian) spaces.",
-        "viva_pearl": "Used in the early mesial shift (TPD p161, p165)."
+        "viva_pearl": "Used in the early mesial shift (TPD4 p198, p202)."
     },
     {
         "id": "spot_ch16_distal",
         "title": "Step to the Back",
         "clue": "At 5 years the distal surface of the lower second primary molar lies behind the upper.",
         "diagnosis": "Distal step terminal plane.",
-        "viva_pearl": "Leads to a Class II molar relation (TPD p166)."
+        "viva_pearl": "Leads to a Class II molar relation (TPD4 p203)."
     },
     {
         "id": "spot_ch16_duckling",
         "title": "Fan of Incisors at 9 Years",
         "clue": "The upper incisors flare with a midline gap and canine bulges are felt high up.",
         "diagnosis": "Ugly duckling stage (Broadbent phenomenon).",
-        "viva_pearl": "Closes when the canines erupt; do not treat (TPD p168)."
+        "viva_pearl": "Closes when the canines erupt; do not treat (TPD4 p204)."
     },
     {
         "id": "spot_ch15_hematoma",
@@ -8484,7 +8484,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch16_shifts",
-        "title": "Early versus Late Mesial Shift (TPD p165-166)",
+        "title": "Early versus Late Mesial Shift (TPD4 p202)",
         "table": [
             ["Space used", "Early: primate spaces", "Late: leeway space"],
             ["Dentition", "Early: spaced", "Late: nonspaced"],
@@ -8493,7 +8493,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch16_liability_leeway",
-        "title": "Incisor Liability versus Leeway Space (TPD p166-167)",
+        "title": "Incisor Liability versus Leeway Space (TPD4 p203-204)",
         "table": [
             ["Maxilla", "Liability: 7 mm short", "Leeway: 1.8 mm spare"],
             ["Mandible", "Liability: 5 mm short", "Leeway: 3.4 mm spare"]
@@ -8501,7 +8501,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch16_steps",
-        "title": "Mesial versus Distal Step (TPD p162-163)",
+        "title": "Mesial versus Distal Step (TPD4 p199-200)",
         "table": [
             ["Lower second primary molar", "Mesial step: ahead of the upper", "Distal step: behind the upper"],
             ["Result", "Mesial step: Class I or III", "Distal step: Class II"]
@@ -8509,7 +8509,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch16_tip_torque",
-        "title": "Crown Angulation versus Inclination (TPD p169-170)",
+        "title": "Crown Angulation versus Inclination (TPD4 p206-207)",
         "table": [
             ["Direction", "Angulation: mesiodistal", "Inclination: labiolingual"],
             ["Key number", "Angulation: Key 2", "Inclination: Key 3"]

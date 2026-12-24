@@ -5329,7 +5329,7 @@ def _svg_ch15_hebling():
 
 def _svg_ch16_gumpads():
     from math import cos, sin, pi
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="GUM PADS AT BIRTH (TPD p160-161; TOP p60-61)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="GUM PADS AT BIRTH (TPD4 p197-198; TOP p60-61)")]
     p.append(_panel(20, 48, 440, 386, "UPPER PAD, SEEN FROM BELOW", "#f43f5e") + _panel(476, 48, 324, 386, "SIDE VIEW: INFANTILE OPEN BITE", "#38bdf8"))
     cx, cy, rx, ry = 240, 290, 130, 170
     pt = lambda a, k: (cx + rx * k * cos(a), cy - ry * k * sin(a))
@@ -5354,7 +5354,7 @@ def _svg_ch16_gumpads():
 
 
 def _svg_ch16_spaces():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="PRIMATE SPACES AND ARCH DIMENSIONS (TPD p161-164; TOP p118)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="PRIMATE SPACES AND ARCH DIMENSIONS (TPD4 p198-201; TOP p118)")]
     p.append(_panel(20, 48, 460, 376, "PRIMATE SPACES, SIDE VIEW", "#fbbf24") + _panel(496, 48, 304, 376, "ARCH DIMENSIONS", "#38bdf8"))
     p.append(_gum(34, 140, 432, 46, True) + _gum(34, 262, 432, 46))
     for x, w, n in ((66, 40, "A"), (108, 34, "B"), (178, 38, "C"), (240, 58, "D"), (314, 70, "E")):
@@ -5371,7 +5371,7 @@ def _svg_ch16_spaces():
 
 
 def _svg_ch16_planes():
-    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="TERMINAL PLANES AND THEIR FATE (TPD p162-166)")]
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="TERMINAL PLANES AND THEIR FATE (TPD4 p199-203)")]
     for i, (t, c, d, pc, r) in enumerate((("FLUSH", "#fbbf24", 0, "74 percent", ["Molars erupt end to end", "Shift 2 to 3 mm: Class I (56%)", "No shift: Class II (44%)"]), ("MESIAL STEP", "#34d399", -26, "14 percent", ["Lower molar is ahead", "Straight into Class I", "More growth: Class III"]), ("DISTAL STEP", "#f43f5e", 26, "10 percent", ["Lower molar is behind", "Class II", "Does not improve with age"]))):
         x = 20 + i * 265
         m = x + 112
@@ -5383,7 +5383,7 @@ def _svg_ch16_planes():
 
 
 def _svg_ch16_leeway():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="LEEWAY SPACE AND INCISOR LIABILITY (TPD p166-167)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="LEEWAY SPACE AND INCISOR LIABILITY (TPD4 p203-204)")]
     p.append(_panel(20, 48, 420, 376, "LEEWAY SPACE OF NANCE, ONE SIDE", "#34d399") + _panel(456, 48, 344, 376, "INCISOR LIABILITY", "#f43f5e"))
     x = 46
     for n, w in (("C", 72), ("D", 108), ("E", 130)):
@@ -5403,7 +5403,7 @@ def _svg_ch16_leeway():
 
 
 def _svg_ch16_duckling():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="UGLY DUCKLING STAGE, BROADBENT 1937 (TPD p168)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="UGLY DUCKLING STAGE, BROADBENT 1937 (TPD4 p204)")]
     for i, (t, c, n) in enumerate((("8 TO 11 YEARS", "#f43f5e", ["Canines press on the lateral roots", "Roots go mesially, crowns flare", "Midline space opens"]), ("AFTER THE CANINES ERUPT", "#34d399", ["Canines press on the crowns", "Incisors straighten", "Space closes without treatment"]))):
         x = 20 + i * 397
         m = x + 191
@@ -5421,7 +5421,7 @@ def _svg_ch16_duckling():
 
 
 def _svg_ch16_keys():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="ANDREWS' SIX KEYS OF OCCLUSION (TPD p169-171)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="ANDREWS' SIX KEYS OF OCCLUSION (TPD4 p206-207)")]
     K = (("1. MOLAR RELATION", "Upper MB cusp in the", "groove of the lower 6"), ("2. ANGULATION (TIP)", "Gingival part of the", "crown axis is distal"), ("3. INCLINATION", "Upper incisor positive,", "lower incisor negative"), ("4. NO ROTATION", "A rotated molar", "takes more space"), ("5. TIGHT CONTACTS", "No gaps between", "neighbouring teeth"), ("6. CURVE OF SPEE", "Nearly flat, not more", "than 1.5 mm"))
     for i, (t, a, b) in enumerate(K):
         x, y = 20 + (i % 3) * 265, 48 + (i // 3) * 218
@@ -13765,34 +13765,34 @@ FLASHCARDS = {
         {"q": "Ghost teeth?", "a": "Regional odontodysplasia (TOP p112)."}
     ],
     "dent_ch16_gum_pads": [
-        {"q": "Segments in a gum pad?", "a": "Ten (TPD p160)."},
-        {"q": "Lateral sulcus?", "a": "Between canine and first molar segments (TPD p160)."},
-        {"q": "Where do the pads touch?", "a": "Molar region (TPD p161)."}
+        {"q": "Segments in a gum pad?", "a": "Ten (TPD4 p197)."},
+        {"q": "Lateral sulcus?", "a": "Between canine and first molar segments (TPD4 p197)."},
+        {"q": "Where do the pads touch?", "a": "Molar region (TPD4 p198)."}
     ],
     "dent_ch16_primary_dentition": [
-        {"q": "Upper primate space?", "a": "Mesial to the canine (TPD p161)."},
-        {"q": "Lower primate space?", "a": "Distal to the canine (TPD p161)."},
-        {"q": "Average physiologic space?", "a": "4 mm upper, 3 mm lower (TPD p162)."}
+        {"q": "Upper primate space?", "a": "Mesial to the canine (TPD4 p198)."},
+        {"q": "Lower primate space?", "a": "Distal to the canine (TPD4 p198)."},
+        {"q": "Average physiologic space?", "a": "4 mm upper, 3 mm lower (TPD4 p199)."}
     ],
     "dent_ch16_terminal_planes": [
-        {"q": "Commonest terminal plane?", "a": "Flush, 74 percent (TPD p162)."},
-        {"q": "Late mesial shift uses?", "a": "Leeway space (TPD p166)."},
-        {"q": "Distal step leads to?", "a": "Class II (TPD p166)."}
+        {"q": "Commonest terminal plane?", "a": "Flush, 74 percent (TPD4 p199)."},
+        {"q": "Late mesial shift uses?", "a": "Leeway space (TPD4 p202)."},
+        {"q": "Distal step leads to?", "a": "Class II (TPD4 p202)."}
     ],
     "dent_ch16_mixed_dentition": [
-        {"q": "Incisor liability?", "a": "7 mm upper, 5 mm lower (TPD p166)."},
-        {"q": "Leeway space?", "a": "1.8 mm upper, 3.4 mm lower (TPD p167)."},
-        {"q": "E-space?", "a": "E wider than the second premolar (TPD p167)."}
+        {"q": "Incisor liability?", "a": "7 mm upper, 5 mm lower (TPD4 p203)."},
+        {"q": "Leeway space?", "a": "1.8 mm upper, 3.4 mm lower (TPD4 p204)."},
+        {"q": "E-space?", "a": "E wider than the second premolar (TPD4 p204)."}
     ],
     "dent_ch16_self_correcting": [
-        {"q": "Ugly duckling stage, who?", "a": "Broadbent, 1937 (TPD p168)."},
-        {"q": "What closes the gap?", "a": "Canine eruption (TPD p168)."},
-        {"q": "Predentate anomalies?", "a": "Retrognathic mandible, open bite, infantile swallow (TPD p172)."}
+        {"q": "Ugly duckling stage, who?", "a": "Broadbent, 1937 (TPD4 p204)."},
+        {"q": "What closes the gap?", "a": "Canine eruption (TPD4 p204)."},
+        {"q": "Predentate anomalies?", "a": "Retrognathic mandible, open bite, infantile swallow (TPD4 p208)."}
     ],
     "dent_ch16_permanent_andrews": [
-        {"q": "Andrews' sample?", "a": "120 patients (TPD p169)."},
-        {"q": "Curve of Spee limit?", "a": "1.5 mm (TPD p171)."},
-        {"q": "Upper incisor inclination?", "a": "Positive (TPD p170)."}
+        {"q": "Andrews' sample?", "a": "120 patients (TPD4 p206)."},
+        {"q": "Curve of Spee limit?", "a": "1.5 mm (TPD4 p207)."},
+        {"q": "Upper incisor inclination?", "a": "Positive (TPD4 p207)."}
     ],
     "dent_ch15_teething_signs": [
         {"q": "First treatise on teething?", "a": "Hippocrates (TPD4 p196)."},
