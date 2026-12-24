@@ -48,7 +48,7 @@ CHAPTERS = [
             "Minimal intervention: control, remineralize, minimal surgery, repair; Knight and Hunt 1984, Mount and Hume 1997, 3 sites and sizes 0-4; tunnel 2-2.5 mm below ridge, slot in deciduous teeth, proximal approach radiopaque; laminate etch 15 s; partial excavation 80% vs stepwise 56% (TPD4 p609-613; TOP p313-320; AAPD Restorative p2-3).",
             "ART: hand instruments alone plus adhesive material; Zimbabwe and Thailand, WHO 1994; eye to tooth 30-35 cm, assistant 10-15 cm higher; liquid on a wet pellet conditions; finger press; no biting for half an hour; life two years, one surface only (TPD4 p614-619; TOP p314-315).",
             "Stainless steel crowns: 1947 Rocky Mountain, Humphrey 1950, Mink and Bennett; 18-8 steel, Inconel 600; occlusal 1.0-1.5 mm (TPD4) or 1.5-2.0 mm (TOP), taper 2-5 or 10 degrees, feather edge; cut 1 mm below scratch line; pliers 114 contour, 417 crimp; two-thirds cement; Hall: separators, GIC, 2-3 min bite (TPD4 p621-636; TOP p321-332).",
-            "Anterior crowns: open face for maxillary canines, facial 1 mm and lingual 0.5 mm; Cheng 1987; polycarbonate 0.5 mm labiolingual, 1-2 mm incisal, not in bruxism; strip crown etch 1 min, bond 15 s, cure 1 min, vent holes, 80% at 3 years; Artglass 55+20=75% filler; zirconia 1.5-2 mm, 93/85/76% (TPD p596-604; TOP p321; AAPD Restorative p8-9).",
+            "Anterior crowns: open face for maxillary canines, facial 1 mm and lingual 0.5 mm; Cheng 1987; polycarbonate 0.5 mm labiolingual, 1-2 mm incisal, not in bruxism; strip crown etch 1 min, bond 15 s, cure 1 min, vent holes, 80% at 3 years; Artglass 55+20=75% filler; zirconia 1.5-2 mm, 93/85/76% (TPD4 p638-647; TOP p321; AAPD Restorative p8-9).",
             "Primary canals: roots complete 16-20 months after eruption; no clear canal entrances; incisor chamber fan-shaped, no apical constriction; mandibular central has a constriction, lateral none; canine longest, curves distally; molar horn 2 mm from surface; horns 3, one per cusp, 4, 5 (TPD4 p651-656).",
             "Pulp and periapex: primary pulp lives 8.3 years (1, 3, 3-6), foramen 0.4 and 0.3 mm, pressure 10 mm Hg, zone of Weil cell free; lingering or spontaneous pain = irreversible; pink tooth; condensing osteitis is radiopaque; mobility 0.2, 1, 2 mm; light red blood = coronal pulp only (TPD4 p657-663; TOP p336-339).",
             "Pulp testing: vitality = blood, sensibility = nerve; Jack 1899 thermal, Magitot 1867 electric; ice 5 s, heat 5 s at most; probe labial, incisal two-thirds; laser Doppler Gazelius 1986, 632.8 nm; oximeter Aoyagi, 640 and 940 nm; test cavity 1975, anesthetic test 1978, hemogram 1966; unreliable below 10 years; recent tests: Goho oximetry, xenon 133 washout (TPD4 p664-673; TOP p339-341).",
@@ -759,16 +759,18 @@ CHAPTERS = [
                 "title": "29. Master Matrix: Anterior Crowns (Chapter 49)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Open face crown** | Maxillary canines; facial 1 mm, lingual 0.5 mm; window cut after cementation | TPD p597-598 |
-| **Preveneered** | Composite and thermoplastic bonded to metal; facing breaks on crimping | TPD p598-599 |
-| **Cheng, Kinder, Pedo Pearls** | 1987, mesh-based; IncisaLock, Pedo 1 and 2; coated aluminum | TPD p599-600 |
-| **Polycarbonate** | Aromatic linear polyester of carbonic acid; not in bruxism or deep bite | TPD p600; TOP p321 |
-| **Its reduction** | 0.5 mm labiolingual, 1 to 2 mm incisal; 2 mm in TPD | TOP p321; TPD p601 |
-| **Strip crown** | Celluloid form, composite, vent holes at incisal corners | TPD p601, p603 |
-| **Strip crown times** | Etch 1 minute, bond 15 seconds, cure 1 minute each side | TPD p603 |
-| **Shell crown** | Indirect composite, silicone positioner | TPD p602 |
-| **Pedo Jacket** | Copolyester left on the tooth; one size | TPD p604 |
-| **Artglass** | 75 percent filler: 55 microglass, 20 silica | TPD p604 |
+| **Open face crown** | Maxillary canines; facial 1 mm, lingual 0.5 mm; window cut after cementation | TPD4 p639-640 |
+| **Luted or bonded** | Luted: faced steel, Cheng, Kinder, NuSmile, Dura, Pedo Pearls. Bonded: polycarbonate, strip, Pedo Jacket, New Millenium | TPD4 p639 |
+| **Severe loss, build-up** | Direct: short post, wires as alpha, omega, theta. Indirect: fiber glass post, biological post and crown | TPD4 p639 |
+| **Preveneered** | Composite and thermoplastic bonded to metal; facing breaks on crimping | TPD4 p640 |
+| **Cheng, Kinder, Pedo Pearls** | 1987, mesh-based; IncisaLock, Pedo 1 and 2; coated aluminum | TPD4 p641-642 |
+| **Polycarbonate** | Aromatic linear polyester of carbonic acid; not in bruxism or deep bite | TPD4 p642; TOP p321 |
+| **Its reduction** | 0.5 mm labiolingual, 1 to 2 mm incisal; 2 mm in TPD4 | TOP p321; TPD4 p643 |
+| **Strip crown** | Celluloid form, composite, vent holes at incisal corners | TPD4 p644, p645 |
+| **Strip crown times** | Etch 1 minute, bond 15 seconds, cure 1 minute each side | TPD4 p645 |
+| **Shell crown** | Indirect composite, silicone positioner | TPD4 p646 |
+| **Pedo Jacket** | Copolyester left on the tooth; one size | TPD4 p647 |
+| **Artglass** | 75 percent filler: 55 microglass, 20 silica | TPD4 p647 |
 | **Zirconia** | 2010; reduce 1.5 to 2 mm; 93, 85, 76 percent at 1, 2, 3 years | AAPD Restorative p9 |"""
             },
             {

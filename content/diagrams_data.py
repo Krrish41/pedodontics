@@ -3630,7 +3630,7 @@ def _inc_front(x, y, s=1.0, fill="#f8fafc", extra="", stroke="#cbd5e1"):
 
 
 def _svg_ch49_steel():
-    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="STEEL CROWNS FOR PRIMARY ANTERIOR TEETH (TPD p596-600)")]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="STEEL CROWNS FOR PRIMARY ANTERIOR TEETH (TPD4 p639-642)")]
     win = '<path d="M34 20 Q60 12 86 20 Q94 54 86 86 Q60 98 34 86 Q26 54 34 20 Z" fill="#f8fafc" stroke="#475569" stroke-width="2"/>'
     r = [("PLAIN", "#94a3b8", "", ["Strongest, cheapest", "Silver look"], "#38bdf8"), ("OPEN FACE", "#94a3b8", win, ["Window cut after cementing", "Maxillary canines"], "#fbbf24"), ("PREVENEERED", "#f1f5f9", '<path d="M38 122 H82 L88 114 H32 Z" fill="#94a3b8"/>', ["Facing bonded in factory", "Breaks if crimped"], "#34d399")]
     for i, (a, f, ex, b, c) in enumerate(r):
@@ -3651,7 +3651,7 @@ def _svg_ch49_steel():
 
 
 def _svg_ch49_strip():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="STRIP CROWN IN SIX FRAMES (TPD p603)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="STRIP CROWN IN SIX FRAMES (TPD4 p645)")]
     stump = '<path d="M36 34 Q60 26 84 34 L92 92 Q88 116 82 122 H38 Q32 116 28 92 Z" fill="#fbbf24"/>'
     vent = '<circle cx="32" cy="16" r="5" fill="#0b1329" stroke="#fb7185" stroke-width="2"/><circle cx="88" cy="16" r="5" fill="#0b1329" stroke="#fb7185" stroke-width="2"/>'
     form = f'<path d="{_INC}" fill="#7dd3fc" fill-opacity="0.18" stroke="#7dd3fc" stroke-width="3"/>'
@@ -3673,7 +3673,7 @@ def _svg_ch49_strip():
 
 
 def _svg_ch49_new():
-    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="SHELL CROWNS AND NEWER MATERIALS (TPD p602-604; AAPD p9)")]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="SHELL CROWNS AND NEWER MATERIALS (TPD4 p646-647; AAPD p9)")]
     p.append(_panel(20, 48, 780, 200, "SHELL CROWN: MADE ON A CAST"))
     cast = '<path d="M-54 60 H54 V38 H-54 Z" fill="#a8a29e"/>'
     teeth = "".join(f'<path d="M{x} 38 L{x + 4} 6 Q{x + 11} 0 {x + 18} 6 L{x + 22} 38 Z" fill="{{c}}" stroke="#475569"/>' for x in (-48, -23, 2, 27))
@@ -14182,18 +14182,19 @@ FLASHCARDS = {
         {"q": "Why does the furcation perforate?", "a": "It lies close to the cementoenamel junction (TPD4 p654)."}
     ],
     "resto_ch49_anterior_ssc_preveneered": [
-        {"q": "Tooth for a facial cut out crown?", "a": "Maxillary canine (TPD p597)."},
-        {"q": "Facial and lingual reduction?", "a": "1 mm and 0.5 mm (TPD p598)."},
-        {"q": "Year of Cheng crowns?", "a": "1987 (TPD p599)."}
+        {"q": "Tooth for a facial cut out crown?", "a": "Maxillary canine (TPD4 p639)."},
+        {"q": "Facial and lingual reduction?", "a": "1 mm and 0.5 mm (TPD4 p640)."},
+        {"q": "Is a strip crown luted or bonded?", "a": "Bonded (TPD4 p639)."},
+        {"q": "Year of Cheng crowns?", "a": "1987 (TPD4 p641)."}
     ],
     "resto_ch49_polycarbonate_strip": [
-        {"q": "Form used for strip crowns?", "a": "Celluloid (TPD p601)."},
-        {"q": "Where are vent holes?", "a": "Mesial and distal incisal corners (TPD p603)."},
-        {"q": "Contraindication of polycarbonate crowns?", "a": "Bruxism, deep bite (TPD p600; TOP p321)."}
+        {"q": "Form used for strip crowns?", "a": "Celluloid (TPD4 p644)."},
+        {"q": "Where are vent holes?", "a": "Mesial and distal incisal corners (TPD4 p645)."},
+        {"q": "Contraindication of polycarbonate crowns?", "a": "Bruxism, deep bite (TPD4 p642; TOP p321)."}
     ],
     "resto_ch49_shell_recent_zirconia": [
-        {"q": "Filler in Artglass?", "a": "75 percent (TPD p604)."},
-        {"q": "Form left on the tooth?", "a": "Pedo Jacket (TPD p604)."},
+        {"q": "Filler in Artglass?", "a": "75 percent (TPD4 p647)."},
+        {"q": "Form left on the tooth?", "a": "Pedo Jacket (TPD4 p647)."},
         {"q": "Reduction for zirconia?", "a": "1.5 to 2 mm (AAPD Restorative p9)."}
     ],
     "resto_ch48_ssc_definition_classification": [

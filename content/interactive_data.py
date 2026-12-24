@@ -3424,7 +3424,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch49_anterior_ssc_preveneered": {
-        "title": "Steel Crown Explorer (TPD p596-600)",
+        "title": "Steel Crown Explorer (TPD4 p639-642)",
         "types": [
             {"name": "Plain Steel", "badge": "Durable", "hemodynamics": "Silver Look", "summary": "Stays until exfoliation."},
             {"name": "Open Face", "badge": "Maxillary Canine", "hemodynamics": "Composite Window", "summary": "Facial 1 mm, lingual 0.5 mm."},
@@ -3434,7 +3434,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch49_polycarbonate_strip": {
-        "title": "Resin Crown Explorer (TPD p600-603; TOP p321)",
+        "title": "Resin Crown Explorer (TPD4 p642-645; TOP p321)",
         "types": [
             {"name": "Polycarbonate", "badge": "Thermoplastic", "hemodynamics": "Poor Abrasion Resistance", "summary": "Not in bruxism or deep bite."},
             {"name": "Reduction", "badge": "0.5 mm", "hemodynamics": "Incisal 1-2 mm", "summary": "Labiolingual figure first."},
@@ -3444,7 +3444,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch49_shell_recent_zirconia": {
-        "title": "New Crown Explorer (TPD p602-604; AAPD Restorative p9)",
+        "title": "New Crown Explorer (TPD4 p646-647; AAPD Restorative p9)",
         "types": [
             {"name": "Shell Crown", "badge": "Indirect", "hemodynamics": "Silicone Positioner", "summary": "Made on a cast."},
             {"name": "Pedo Jacket", "badge": "Copolyester", "hemodynamics": "Left On", "summary": "One size only."},
@@ -6497,14 +6497,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Clear Shell on an Incisor",
         "clue": "A transparent form with two small holes at its incisal corners is filled with composite and seated on a prepared primary incisor.",
         "diagnosis": "Strip crown (celluloid form).",
-        "viva_pearl": "The holes let out air and excess resin; the form is stripped off after curing (TPD p603)."
+        "viva_pearl": "The holes let out air and excess resin; the form is stripped off after curing (TPD4 p645)."
     },
     {
         "id": "spot_ch49_openface",
         "title": "White Window, Metal Rim",
         "clue": "A maxillary primary canine shows a composite face with a thin metal border.",
         "diagnosis": "Facial cut out (open face) stainless steel crown.",
-        "viva_pearl": "Used in maxillary canines where strength matters most (TPD p597)."
+        "viva_pearl": "Used in maxillary canines where strength matters most (TPD4 p639)."
     },
     {
         "id": "spot_ch48_ledge",
@@ -8865,7 +8865,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch49_strip_poly",
-        "title": "Strip versus Polycarbonate Crown (TPD p600-603; TOP p321)",
+        "title": "Strip versus Polycarbonate Crown (TPD4 p642-645; TOP p321)",
         "table": [
             ["Form", "Strip: celluloid, removed", "Polycarbonate: stays"],
             ["Held by", "Strip: etch and bond", "Polycarbonate: lining and cement"],

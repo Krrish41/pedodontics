@@ -46203,16 +46203,16 @@ Draw an **oversized crown** cut and overlapped, an **undersized crown** with a w
 **Category:** Restorative Dentistry | **Standard:** Long Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Maxillary primary incisors are the most severely affected teeth in early childhood caries (TPD Reference, p596).
-- Early loss harms chewing, vertical dimension, speech, space, looks and personality (TPD p596).
-- Anterior stainless steel crown: most durable, economical and reliable, but unsightly (TPD p596).
-- Facial cut out crown: for maxillary canines, where strength matters more than looks (TPD p597).
-- Reduction for the faced crown: facial 1 mm, lingual 0.5 mm, feather edge (TPD p598).
-- Preveneered: composite and thermoplastic bonded to metal; crimping may break the facing (TPD p598-599).
-- Brands: Cheng (1987), Dura, Kinder Krowns, NuSmile, Whiter Biter, Pedo Compu (TPD p599).
+- Maxillary primary incisors are the most severely affected teeth in early childhood caries (TPD4 Reference, p638).
+- Early loss harms chewing, vertical dimension, speech, space, looks and personality (TPD4 p638).
+- Anterior stainless steel crown: most durable, economical and reliable, but unsightly (TPD4 p639).
+- Facial cut out crown: for maxillary canines, where strength matters more than looks (TPD4 p639).
+- Reduction for the faced crown: facial 1 mm, lingual 0.5 mm, feather edge (TPD4 p640).
+- Preveneered: composite and thermoplastic bonded to metal; crimping may break the facing (TPD4 p640).
+- Brands: Cheng (1987), Dura, Kinder Krowns, NuSmile, Whiter Biter, Pedo Compu (TPD4 p640-641).
 
 > [!TIP]
-> **Clinical Pearl:** Crimp a preveneered crown on the metal side: crimping near the facing weakens it, and its shape cannot be altered, so the tooth must be cut to fit the crown (TPD p599; AAPD Restorative p9).
+> **Clinical Pearl:** Crimp a preveneered crown on the metal side: crimping near the facing weakens it, and its shape cannot be altered, so the tooth must be cut to fit the crown (TPD4 p640; AAPD Restorative p9).
 
 > [!NOTE]
 > **Layman's Intuition — Armour with a Painted Front:**
@@ -46223,14 +46223,14 @@ Draw an **oversized crown** cut and overlapped, an **undersized crown** with a w
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What are the options for restoring primary anterior teeth (*TPD questionnaire, p605*)?
-* **Short Notes (5 Marks each):** (a) Stainless steel crowns for anterior teeth and their modifications (*TPD questionnaire, p605*); (b) Preveneered stainless steel crowns; (c) Cheng crowns; (d) Open faced stainless steel crowns.
+* **Long Essay (15 Marks):** What are the options for restoring primary anterior teeth (*TPD4 questionnaire, p648*)?
+* **Short Notes (5 Marks each):** (a) Stainless steel crowns for anterior teeth and their modifications (*TPD4 questionnaire, p648*); (b) Preveneered stainless steel crowns; (c) Cheng crowns; (d) Open faced stainless steel crowns.
 * **Brief Answers (2 Marks each):** (1) Facial cut out crown; (2) Two drawbacks of preveneered crowns; (3) IncisaLock; (4) Pedo Pearls; (5) Effects of early loss of primary incisors.
 
 
 #### 2. The Problem in Primary Anterior Teeth
 
-*(TPD Reference, p596)*
+*(TPD4 Reference, p638)*
 
 * Dental caries is the most common chronic disease of childhood, though largely preventable.
 * **Pattern in early childhood caries:** maxillary central and lateral incisors, and maxillary and mandibular first primary molars. **Maxillary incisors** are worst, with deep lesions usually involving the pulp; the whole crown may be lost.
@@ -46266,7 +46266,7 @@ Small teeth, pulp close to the surface, thin enamel, little surface for bonding,
 5. Minor caries but **very poor oral hygiene**.
 6. Behaviour makes **moisture control** very difficult.
 
-### Classification of Anterior Crowns (TPD Reference, p596 to 604)
+### Classification of Anterior Crowns (TPD4 Reference, p638 to 647)
 
 | Group | Members |
 | :--- | :--- |
@@ -46278,13 +46278,23 @@ Small teeth, pulp close to the surface, thin enamel, little surface for bonding,
 | **Shell crowns** | Custom made composite, indirect |
 | **Recent** | Pedo Jacket, New Millenium, Artglass, zirconia |
 
-* Restorative options may be **biological** or **resin composite** (direct or indirect), or a **prefabricated crown** *(TPD p596)*.
-* **Print point:** p596 lists "Zirconia crowns (Cheng crowns, Kinder krowns)", but p599 describes both under composite faced steel crowns.
+* Restorative options may be **biological** or **resin composite** (direct or indirect), or a **prefabricated crown** *(TPD4 p638)*.
+* **Print point:** p638 lists "Zirconia crowns (Cheng crowns, Kinder krowns)", but p641 describes both under composite faced steel crowns. Both names are also sold as zirconia crowns: see the zirconia topics of Chapter 82.
+
+### Treatment Flowchart for Restoring Primary Anterior Teeth (TPD4 p639, Read from Page Image)
+
+| Branch | Type | Members |
+| :--- | :--- | :--- |
+| **Intracoronal restoration** | Direct or indirect | - |
+| **Full coronal, luted** | Cemented crowns | Stainless steel with facing, Cheng, Kinder Krowns, NuSmile, Dura, Whiter Biter, Pedo Pearls, ceramic on base metal (printed "Ceromo-basemetal-childers") |
+| **Full coronal, bonded** | Bonded crowns | Polycarbonate, strip crowns, Pedo Jacket (printed "Pedro jacket"), New Millenium, Glastech |
+| **Bonded: crown build-up**, severely decayed tooth | **Direct** | Resin composite **short post** technique; **orthodontic wires** shaped like the Greek letters **alpha, omega, theta** as intracanal retainers |
+| | **Indirect** | Indirect composite resin crowns reinforced with a **fiber glass post**; **biological** posts and crowns |
 
 
 #### 4. Anterior Stainless Steel Crowns
 
-*(TPD Reference, p596-597)*
+*(TPD4 Reference, p639)*
 
 | Advantages | Disadvantages |
 | :--- | :--- |
@@ -46298,17 +46308,17 @@ Small teeth, pulp close to the surface, thin enamel, little surface for bonding,
 
 #### 5. Facial Cut Out (Open Face) Crown
 
-* **What:** the labial part of the anterior steel crown is removed and **composite** is placed in the labial fenestration as a facing *(TPD Reference, p597)*.
+* **What:** the labial part of the anterior steel crown is removed and **composite** is placed in the labial fenestration as a facing *(TPD4 Reference, p639)*.
 * **TOP Reference (p332):** "simply a stainless steel crown with the labial surface trimmed away to leave a crown perimeter which is then restored with a resin veneering."
-* **Indication:** **maxillary canines**, where strength is a major requirement as compared to esthetics *(TPD p597)*.
+* **Indication:** **maxillary canines**, where strength is a major requirement as compared to esthetics *(TPD4 p639)*.
 
 | Advantages | Disadvantages |
 | :--- | :--- |
-| Adequate strength, acceptable esthetics *(TPD p597)* | Time consuming *(TPD p597)* |
-| Tooth can be **pulp tested** *(TOP p332)* | Metal margins still visible *(TPD p597)* |
+| Adequate strength, acceptable esthetics *(TPD4 p639)* | Time consuming *(TPD4 p639)* |
+| Tooth can be **pulp tested** *(TOP p332)* | Metal margins still visible *(TPD4 p639)* |
 | | Plaque and gingivitis if margins are discrepant *(TOP p332)* |
 
-### Technique (TPD p598, Figs 49.2A to I)
+### Technique (TPD4 p640, Figs 49.2A to I)
 
 1. Remove decay with a **slow speed** handpiece.
 2. After restoration or root canal treatment, reduce the **facial by 1 mm** and the **lingual by 0.5 mm**, with a **feather edge** gingival margin.
@@ -46323,17 +46333,17 @@ Small teeth, pulp close to the surface, thin enamel, little surface for bonding,
 
 #### 6. Preveneered Stainless Steel Crowns
 
-* **Definition (TPD Reference, p598):** "In these crowns the composite resins and thermoplastics are bonded to the metal."
-* **Purpose (p598):** a convenient, durable, reliable and esthetic solution to severely carious primary incisors.
+* **Definition (TPD4 Reference, p640):** "In these crowns, the composite resins and thermoplastics are bonded to the metal."
+* **Purpose (p640):** a convenient, durable, reliable and esthetic solution to severely carious primary incisors.
 
-| Advantages (TPD p599) | Drawbacks (TPD p599) |
+| Advantages (TPD4 p640) | Drawbacks (TPD4 p640) |
 | :--- | :--- |
 | Esthetic | **Limited crimpability**: crimping weakens the facing and may lead to premature failure |
 | Full coverage | More aggressive tooth reduction |
 | Easy to place | Shape cannot be altered |
 | Child and parent satisfied | Veneer fracture during crimping; **expensive** |
 
-### Technique (TPD p598, Figs 49.3A to G)
+### Technique (TPD4 p640, Figs 49.3A to G)
 
 Select the crown, prepare the tooth, refine the preparation, trim, crimp, cement, check the crowns in place.
 
@@ -46346,7 +46356,7 @@ Select the crown, prepare the tooth, refine the preparation, trim, crimp, cement
 
 #### 7. Commercial Crowns
 
-*(TPD Reference, p599-600)*
+*(TPD4 Reference, p641-642)*
 
 | Crown | Make | Points to remember |
 | :--- | :--- | :--- |
@@ -46359,10 +46369,10 @@ Select the crown, prepare the tooth, refine the preparation, trim, crimp, cement
 
 #### 8. High-Yield Viva Pearls & Rapid Review
 
-* **1 mm facial, 0.5 mm lingual**: reduction for a faced crown *(TPD p598)*.
-* **Catch question:** is Pedo Pearls a steel crown? No, **aluminum** *(TPD p600)*.
+* **1 mm facial, 0.5 mm lingual**: reduction for a faced crown *(TPD4 p640)*.
+* **Catch question:** is Pedo Pearls a steel crown? No, **aluminum** *(TPD4 p642)*.
 * **Catch question:** which part fails in a preveneered crown? The **facing**, not the retention *(AAPD Restorative p9)*.
-* **Catch question:** when is the window of an open face crown cut? **After cementation** *(TPD p598, Fig 49.2)*.
+* **Catch question:** when is the window of an open face crown cut? **After cementation** *(TPD4 p640, Fig 49.2)*.
 
 
 #### 9. Must-Draw Diagram: Three Steel Crowns for Incisors
@@ -46372,7 +46382,7 @@ Draw the **plain**, **open face** and **preveneered** crowns from the front and 
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Plain, Open Face and Preveneered Crowns (TPD p596-599)
+##### Plain, Open Face and Preveneered Crowns (TPD4 p639-640)
 
 | Feature | Plain steel | Open face | Preveneered |
 | --- | --- | --- | --- |
@@ -46388,22 +46398,26 @@ Draw the **plain**, **open face** and **preveneered** crowns from the front and 
 
 
 ### High-Yield Viva Voce Pearls
-- Which teeth suffer most in early childhood caries? (Answer: Maxillary primary incisors [TPD p596].)
-- Three effects of early loss of primary incisors? (Answer: Less chewing, tongue thrust and speech problems, space loss [TPD p596].)
-- Options for primary anterior crowns? (Answer: Stainless steel, open face, preveneered, polycarbonate, strip, shell, Artglass, zirconia [TPD p596-604].)
-- Main advantage of the anterior steel crown? (Answer: Most durable, economical and reliable [TPD p596].)
-- Its main disadvantage? (Answer: Unsightly metallic look [TPD p596].)
-- Where is the facial cut out crown indicated? (Answer: Maxillary canines [TPD p597].)
-- Reduction for it? (Answer: Facial 1 mm, lingual 0.5 mm [TPD p598].)
-- Finish line? (Answer: Feather edge [TPD p598].)
-- When is the window cut? (Answer: After cementation [TPD p598].)
-- What is a preveneered crown? (Answer: Composite resin and thermoplastic bonded to the metal [TPD p598].)
-- Why is its crimpability limited? (Answer: Crimping weakens the facing [TPD p599].)
-- When did Cheng crowns appear? (Answer: 1987 [TPD p599].)
-- Effect of heat sterilization on Cheng crowns? (Answer: No significant effect on bond strength and color [TPD p599].)
-- What is IncisaLock? (Answer: Bonding plus mechanical retention in Kinder Krowns [TPD p599].)
-- Difference between Pedo 1 and Pedo 2? (Answer: Pedo 1 is bleached white, Pedo 2 the most natural [TPD p599].)
-- What are Pedo Pearls made of? (Answer: Aluminum coated with powder coating and epoxy resin [TPD p600].)
+- Which teeth suffer most in early childhood caries? (Answer: Maxillary primary incisors [TPD4 p638].)
+- Three effects of early loss of primary incisors? (Answer: Less chewing, tongue thrust and speech problems, space loss [TPD4 p638].)
+- Options for primary anterior crowns? (Answer: Stainless steel, open face, preveneered, polycarbonate, strip, shell, Artglass, zirconia [TPD4 p638-647].)
+- Which anterior crowns are luted? (Answer: Faced steel, Cheng, Kinder Krowns, NuSmile, Dura, Whiter Biter, Pedo Pearls [TPD4 p639].)
+- Which are bonded? (Answer: Polycarbonate, strip, Pedo Jacket, New Millenium, Glastech [TPD4 p639].)
+- Intracanal retainers for a direct build-up? (Answer: Orthodontic wires shaped as alpha, omega or theta, or a composite short post [TPD4 p639].)
+- Indirect build-up of a severely decayed incisor? (Answer: Composite crown with fiber glass post, or biological post and crown [TPD4 p639].)
+- Main advantage of the anterior steel crown? (Answer: Most durable, economical and reliable [TPD4 p639].)
+- Its main disadvantage? (Answer: Unsightly metallic look [TPD4 p639].)
+- Where is the facial cut out crown indicated? (Answer: Maxillary canines [TPD4 p639].)
+- Reduction for it? (Answer: Facial 1 mm, lingual 0.5 mm [TPD4 p640].)
+- Finish line? (Answer: Feather edge [TPD4 p640].)
+- When is the window cut? (Answer: After cementation [TPD4 p640].)
+- What is a preveneered crown? (Answer: Composite resin and thermoplastic bonded to the metal [TPD4 p640].)
+- Why is its crimpability limited? (Answer: Crimping weakens the facing [TPD4 p640].)
+- When did Cheng crowns appear? (Answer: 1987 [TPD4 p641].)
+- Effect of heat sterilization on Cheng crowns? (Answer: No significant effect on bond strength and color [TPD4 p641].)
+- What is IncisaLock? (Answer: Bonding plus mechanical retention in Kinder Krowns [TPD4 p642].)
+- Difference between Pedo 1 and Pedo 2? (Answer: Pedo 1 is bleached white, Pedo 2 the most natural [TPD4 p642].)
+- What are Pedo Pearls made of? (Answer: Aluminum coated with powder coating and epoxy resin [TPD4 p642].)
 - Give four indications for full coverage of incisors. (Answer: Multiple surfaces, incisal edge, cervical decalcification, pulp therapy [AAPD Restorative p8].)
 
 
@@ -46414,13 +46428,13 @@ Draw the **plain**, **open face** and **preveneered** crowns from the front and 
 **Category:** Restorative Dentistry | **Standard:** Long Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Polycarbonates: aromatic linear polyesters of carbonic acid, thermoplastic (TPD Reference, p600).
-- Contraindicated in severe bruxism, deep bite and excessive abrasion (TPD p600; TOP Reference, p321).
-- TOP reduction: 0.5 mm labiolingually, 1 to 2 mm incisally (TOP p321); TPD figure: 2 mm (TPD p601).
-- Modified polycarbonate has microglass fibers (TPD p601).
-- Strip crown: celluloid form filled with composite and bonded to the tooth (TPD p601).
-- Vent holes at mesial and distal incisal corners (TPD p603).
-- Etch 1 minute, bond cured 15 seconds, composite cured 1 minute labially and palatally (TPD p603).
+- Polycarbonates: aromatic linear polyesters of carbonic acid, thermoplastic (TPD4 Reference, p642).
+- Contraindicated in severe bruxism, deep bite and excessive abrasion (TPD4 p642; TOP Reference, p321).
+- TOP reduction: 0.5 mm labiolingually, 1 to 2 mm incisally (TOP p321); TPD4 figure: 2 mm (TPD4 p643).
+- Modified polycarbonate has microglass fibers (TPD4 p644).
+- Strip crown: celluloid form filled with composite and bonded to the tooth (TPD4 p644).
+- Vent holes at mesial and distal incisal corners (TPD4 p645).
+- Etch 1 minute, bond cured 15 seconds, composite cured 1 minute labially and palatally (TPD4 p645).
 - 80 percent of strip crowns are retained after 3 years (AAPD Restorative p8).
 
 > [!TIP]
@@ -46435,31 +46449,31 @@ Draw the **plain**, **open face** and **preveneered** crowns from the front and 
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe the indications, advantages and technique for placement of strip crowns (*TPD questionnaire, p605*).
-* **Short Notes (5 Marks each):** (a) Polycarbonate crowns (*TPD questionnaire, p605*); (b) Technique of polycarbonate crowns; (c) Modified polycarbonate crowns.
+* **Long Essay (15 Marks):** Describe the indications, advantages and technique for placement of strip crowns (*TPD4 questionnaire, p648*).
+* **Short Notes (5 Marks each):** (a) Polycarbonate crowns (*TPD4 questionnaire, p648*); (b) Technique of polycarbonate crowns; (c) Modified polycarbonate crowns.
 * **Brief Answers (2 Marks each):** (1) Use of polycarbonate crowns (*TOP self-assessment, p332, printed "polycarboxylate"*); (2) Two contraindications; (3) Vent holes; (4) Why is the crown removed and reseated as acrylic sets?; (5) Composition of polycarbonate.
 
 
 #### 2. Polycarbonate Crowns: Definition and Properties
 
-* **Material (TPD Reference, p600):** "Polycarbonates are aromatic linear polyesters of carbonic acid."
+* **Material (TPD4 Reference, p642):** "Polycarbonates are aromatic linear polyesters of carbonic acid."
 * **Clinical definition (TOP Reference, p321):** "Polycarbonate crowns are temporary crowns which can be given as fixed prosthesis to deciduous anterior teeth which will get exfoliated in future." (printed "anteerior")
-* **Thermoplastic:** molded as solids by heat and pressure. High **impact strength** and rigidity *(TPD p600)*.
+* **Thermoplastic:** molded as solids by heat and pressure. High **impact strength** and rigidity *(TPD4 p642)*.
 
 | Advantages | Disadvantages |
 | :--- | :--- |
-| More esthetic than steel crowns *(TPD p600)* | **Poor abrasion resistance** *(TPD p600)* |
-| Save time, easy to trim, adjusted with pliers *(both)* | Occasional fracture under strong abrasive forces *(TPD p600)* |
-| Dimensionally very stable; unaffected by acids, ether and alcohol *(TPD p600)* | Temporary *(TOP p321)* |
+| More esthetic than steel crowns *(TPD4 p642)* | **Poor abrasion resistance** *(TPD4 p642)* |
+| Save time, easy to trim, adjusted with pliers *(both)* | Occasional fracture under strong abrasive forces *(TPD4 p642)* |
+| Dimensionally very stable; unaffected by acids, ether and alcohol *(TPD4 p642)* | Temporary *(TOP p321)* |
 
 
 #### 3. Polycarbonate Crowns: Indications and Contraindications
 
-| Indications (TPD Reference, p600) | Contraindications |
+| Indications (TPD4 Reference, p642) | Contraindications |
 | :--- | :--- |
-| Full coverage of primary maxillary anterior teeth with extensive caries | **Deep bite** *(TPD p600; TOP p321)* |
+| Full coverage of primary maxillary anterior teeth with extensive caries | **Deep bite** *(TPD4 p642; TOP p321)* |
 | Early childhood caries | **Bruxism**, severe *(both)* |
-| Deformities in tooth structure | High functionality of teeth *(TPD p600)* |
+| Deformities in tooth structure | High functionality of teeth *(TPD4 p642)* |
 | Discolored teeth | Excessive **abrasion** *(TOP p321)* |
 
 ### First Stabilize the Lesion (TOP Reference, p321)
@@ -46482,7 +46496,7 @@ Draw the **plain**, **open face** and **preveneered** crowns from the front and 
 7. Lubricate the preparation and gingiva with **water or saliva** and seat. As the acrylic starts to set, **remove and reseat** several times: this lets out the **heat** of polymerization and prevents locking into **undercuts**.
 8. Trim and finish the margins. Cement with **luting acrylic cement**. Check **blanching** to avoid overextension into the sulcus.
 
-### TPD Reference, p601 (Figs 49.9A to F)
+### TPD4 Reference, p643 (Figs 49.9A to F)
 
 1. After reduction of **2 mm**, try the crown.
 2. Trim the crown.
@@ -46491,12 +46505,12 @@ Draw the **plain**, **open face** and **preveneered** crowns from the front and 
 5. Cement.
 6. Check the final fit.
 
-**Conflict:** TPD gives a single figure of 2 mm without naming the surface; TOP separates 0.5 mm labiolingual and 1 to 2 mm incisal.
+**Conflict:** TPD4 gives a single figure of 2 mm without naming the surface; TOP separates 0.5 mm labiolingual and 1 to 2 mm incisal.
 
 
 #### 5. Modified Polycarbonate Crowns
 
-*(TPD Reference, p601)*
+*(TPD4 Reference, p644)*
 
 * **3M ESPE** prefabricated crowns: polycarbonate resin with **microglass fibers**.
 * The fibers allow adjustment with pliers and give good **durability and strength**.
@@ -46508,10 +46522,10 @@ Draw the **plain**, **open face** and **preveneered** crowns from the front and 
 
 #### 6. Strip Crowns: Definition and Advantages
 
-* **Definition (TPD Reference, p601):** "These are celluloid crown forms that are the most effective for use in pediatric patients with extensive caries in anterior teeth."
+* **Definition (TPD4 Reference, p644):** "These are celluloid crown forms that are the most effective for use in pediatric patients with extensive caries in anterior teeth."
 * Forms are filled with **composite** and **bonded** on the tooth.
 
-### Advantages (TPD p601-602)
+### Advantages (TPD4 p644)
 
 1. Easy to place, fit and trim.
 2. Removal is fast and easy.
@@ -46532,7 +46546,7 @@ Draw the **plain**, **open face** and **preveneered** crowns from the front and 
 
 #### 7. Strip Crowns: Technique Step by Step
 
-*(TPD Reference, p603, Figs 49.11A to R)*
+*(TPD4 Reference, p645, Figs 49.11A to R)*
 
 1. **Anesthetize** and isolate.
 2. **Select** the celluloid form by the mesiodistal diameter.
@@ -46559,7 +46573,7 @@ Draw the **plain**, **open face** and **preveneered** crowns from the front and 
 #### 8. High-Yield Viva Pearls & Rapid Review
 
 * **Poly-carbonate** is the crown, **poly-carboxylate** is the cement. TOP's own question paper mixes them *(p332)*.
-* **Catch question:** what stays on the tooth in a strip crown? Only the **composite**; the form is stripped off *(TPD p603)*. In a **Pedo Jacket** the form stays *(TPD p604)*.
+* **Catch question:** what stays on the tooth in a strip crown? Only the **composite**; the form is stripped off *(TPD4 p645)*. In a **Pedo Jacket** the form stays *(TPD4 p647)*.
 * **Catch question:** why reseat the polycarbonate crown again and again? Heat and undercuts *(TOP p321)*.
 
 
@@ -46576,13 +46590,13 @@ Draw **six frames**: prepare, trim and vent, fill, etch and bond, seat and cure,
 | --- | --- | --- |
 | Form | Celluloid, removed | Polycarbonate, stays |
 | Final surface | Composite | Polycarbonate |
-| Held by | Etching and bonding (TPD p603) | Lining and luting cement (TOP p321) |
-| Shade | By composite | Universal shade, changed by lining (modified type, TPD p601) |
-| Weak point | Moisture (AAPD Restorative p8) | Abrasion (TPD p600) |
+| Held by | Etching and bonding (TPD4 p645) | Lining and luting cement (TOP p321) |
+| Shade | By composite | Universal shade, changed by lining (modified type, TPD4 p644) |
+| Weak point | Moisture (AAPD Restorative p8) | Abrasion (TPD4 p642) |
 | Avoid in | Poor isolation, little tooth left | Bruxism, deep bite |
 
 
-##### Polycarbonate versus Modified Polycarbonate (TPD p600-601)
+##### Polycarbonate versus Modified Polycarbonate (TPD4 p642-644)
 
 | Feature | Polycarbonate | Modified |
 | --- | --- | --- |
@@ -46596,24 +46610,24 @@ Draw **six frames**: prepare, trim and vent, fill, etch and bond, seat and cure,
 
 
 ### High-Yield Viva Voce Pearls
-- What are polycarbonates? (Answer: Aromatic linear polyesters of carbonic acid [TPD p600].)
-- Why are they called thermoplastic? (Answer: Molded as solids by heat and pressure [TPD p600].)
+- What are polycarbonates? (Answer: Aromatic linear polyesters of carbonic acid [TPD4 p642].)
+- Why are they called thermoplastic? (Answer: Molded as solids by heat and pressure [TPD4 p642].)
 - Three contraindications of polycarbonate crowns? (Answer: Severe bruxism, deep bite, excessive abrasion [TOP p321].)
-- Main disadvantage? (Answer: Poor abrasion resistance [TPD p600].)
+- Main disadvantage? (Answer: Poor abrasion resistance [TPD4 p642].)
 - Labiolingual reduction? (Answer: About 0.5 mm [TOP p321].)
 - Incisal reduction? (Answer: 1 to 2 mm [TOP p321].)
 - Why remove and reseat the crown during setting? (Answer: To dissipate heat and avoid locking into undercuts [TOP p321].)
 - Cement for polycarbonate crowns? (Answer: Luting acrylic cement [TOP p321].)
-- What is added in modified crowns? (Answer: Microglass fibers [TPD p601].)
-- What is a strip crown? (Answer: Celluloid form filled with composite and bonded to the tooth [TPD p601].)
-- How is its size selected? (Answer: Mesiodistal diameter [TPD p603].)
-- Where are vent holes made and why? (Answer: Mesial and distal incisal corners, to let out air and excess resin [TPD p603].)
-- Etching time given? (Answer: 1 minute [TPD p603].)
-- Curing time of composite? (Answer: 1 minute labially and palatally [TPD p603].)
-- How is the form removed? (Answer: Excavator or probe under its edge [TPD p603].)
+- What is added in modified crowns? (Answer: Microglass fibers [TPD4 p644].)
+- What is a strip crown? (Answer: Celluloid form filled with composite and bonded to the tooth [TPD4 p644].)
+- How is its size selected? (Answer: Mesiodistal diameter [TPD4 p645].)
+- Where are vent holes made and why? (Answer: Mesial and distal incisal corners, to let out air and excess resin [TPD4 p645].)
+- Etching time given? (Answer: 1 minute [TPD4 p645].)
+- Curing time of composite? (Answer: 1 minute labially and palatally [TPD4 p645].)
+- How is the form removed? (Answer: Excavator or probe under its edge [TPD4 p645].)
 - Retention of strip crowns? (Answer: 80 percent after 3 years [AAPD Restorative p8].)
 - Effect of hemorrhage? (Answer: Weak bond and altered color [AAPD Restorative p8].)
-- Special use of strip crowns? (Answer: Build-up of ankylosed teeth [TPD p601].)
+- Special use of strip crowns? (Answer: Build-up of ankylosed teeth [TPD4 p644].)
 
 
 ---
@@ -46623,11 +46637,11 @@ Draw **six frames**: prepare, trim and vent, fill, etch and bond, seat and cure,
 **Category:** Restorative Dentistry | **Standard:** Short Notes Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- Shell crowns: custom made composite, indirect approach, silicone positioner (TPD Reference, p602).
-- Pedo Jacket: copolyester form filled with resin and left on the tooth; one size only (TPD p604).
-- New Millenium: laboratory enhanced composite or zirconia; no long-term studies (TPD p604).
-- Artglass: 75 percent filler, 55 microglass and 20 silica (TPD p604).
-- Artglass flexural strength is over 50 percent higher than porcelain (TPD p604).
+- Shell crowns: custom made composite, indirect approach, silicone positioner (TPD4 Reference, p646).
+- Pedo Jacket: copolyester form filled with resin and left on the tooth; one size only (TPD4 p647).
+- New Millenium: laboratory enhanced composite or zirconia; no long-term studies (TPD4 p647).
+- Artglass: 75 percent filler, 55 microglass and 20 silica (TPD4 p647).
+- Artglass flexural strength is over 50 percent higher than porcelain (TPD4 p647).
 - Zirconia survival: 93, 85 and 76 percent at 12, 24 and 36 months (AAPD Restorative p9).
 - Zirconia cannot be adjusted: reduce the tooth 1.5 to 2 mm (AAPD Restorative p9).
 
@@ -46643,13 +46657,13 @@ Draw **six frames**: prepare, trim and vent, fill, etch and bond, seat and cure,
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Short Notes (5 Marks each):** (a) What are Artglass crowns (*TPD questionnaire, p605*); (b) Explain the fabrication of shell crowns (*TPD questionnaire, p605*); (c) Recent developments in anterior crowns; (d) Zirconia crowns in primary teeth.
+* **Short Notes (5 Marks each):** (a) What are Artglass crowns (*TPD4 questionnaire, p648*); (b) Explain the fabrication of shell crowns (*TPD4 questionnaire, p648*); (c) Recent developments in anterior crowns; (d) Zirconia crowns in primary teeth.
 * **Brief Answers (2 Marks each):** (1) Pedo Jacket; (2) New Millenium crowns; (3) Silicone positioner; (4) Filler content of Artglass; (5) Reduction for zirconia crowns.
 
 
 #### 2. Shell Crowns
 
-*(TPD Reference, p602, p604)*
+*(TPD4 Reference, p646)*
 
 * **What:** a novel technique for esthetic rehabilitation of maxillary anterior teeth with **custom made composite shell crowns**, by an **indirect** approach.
 * **Silicone positioner:** gives perfection of the restoration.
@@ -46667,7 +46681,7 @@ Draw **six frames**: prepare, trim and vent, fill, etch and bond, seat and cure,
 
 #### 3. Pedo Jacket and New Millenium
 
-*(TPD Reference, p604)*
+*(TPD4 Reference, p647)*
 
 | Crown | Material | Merits | Limits |
 | :--- | :--- | :--- | :--- |
@@ -46677,7 +46691,7 @@ Draw **six frames**: prepare, trim and vent, fill, etch and bond, seat and cure,
 
 #### 4. Artglass Crowns
 
-*(TPD Reference, p604)*
+*(TPD4 Reference, p647)*
 
 * The only **patented, preformed** crowns for pediatric use.
 * **Matrix:** multifunctional **methacrylate** (multiple reaction sites) that forms three-dimensional, highly **cross-linked** networks.
@@ -46695,7 +46709,9 @@ Draw **six frames**: prepare, trim and vent, fill, etch and bond, seat and cure,
 
 #### 5. Zirconia Crowns: Anterior
 
-*TPD only names zirconia (p596, p604). The details are from the guideline (AAPD Restorative, p9).*
+*In this chapter TPD4 only names zirconia (p638, p647); its full account is **Chapter 82** (p1035 onward), covered in the two zirconia topics. The points below are from the guideline (AAPD Restorative, p9) unless marked.*
+
+* **From TPD4 Chapter 82:** prefabricated crowns are monolith and **yttrium-stabilized**, milled or injection molded *(p1035)*. Chosen in **nickel allergy**; need at least **2 mm** of supragingival healthy tooth; not for crowding, uncooperative children, subgingival soft caries or a crown that needs soldering *(p1036)*. Incisal or occlusal reduction **1.5 to 2 mm** *(p1037)*.
 
 * Preformed pediatric zirconia crowns have been available since **2010**.
 * **Merits:** strong, esthetic, biocompatible. Parents were more satisfied with their looks than with strip or preveneered crowns.
@@ -46727,10 +46743,10 @@ Draw **six frames**: prepare, trim and vent, fill, etch and bond, seat and cure,
 
 #### 8. High-Yield Viva Pearls & Rapid Review
 
-* **Artglass sum:** 55 + 20 = 75 percent *(TPD p604)*.
+* **Artglass sum:** 55 + 20 = 75 percent *(TPD4 p647)*.
 * **Zirconia sum:** 93, 85, 76 percent at 1, 2 and 3 years *(AAPD Restorative p9)*.
-* **Catch question:** strip crown or Pedo Jacket, which form is left on? **Pedo Jacket** *(TPD p604)*.
-* **Catch question:** which anterior crown is made on a cast? **Shell crown** *(TPD p602)*.
+* **Catch question:** strip crown or Pedo Jacket, which form is left on? **Pedo Jacket** *(TPD4 p647)*.
+* **Catch question:** which anterior crown is made on a cast? **Shell crown** *(TPD4 p646)*.
 
 
 #### 9. Must-Draw Diagram: Shell Crown and Material Chart
@@ -46751,7 +46767,7 @@ Draw the **shell crown sequence** (cast, build-up, positioner, seating) and a **
 | Gingival health | Better | Lower |
 
 
-##### Strip Crown, Pedo Jacket and Shell Crown (TPD p601-604)
+##### Strip Crown, Pedo Jacket and Shell Crown (TPD4 p644-647)
 
 | Feature | Strip crown | Pedo Jacket | Shell crown |
 | --- | --- | --- | --- |
@@ -46766,16 +46782,17 @@ Draw the **shell crown sequence** (cast, build-up, positioner, seating) and a **
 
 
 ### High-Yield Viva Voce Pearls
-- What is a shell crown? (Answer: Custom made composite crown by an indirect approach [TPD p602].)
-- Why is chair side time less? (Answer: Most work is done on the cast [TPD p602].)
-- Role of the silicone positioner? (Answer: Carries the shells to position for cementation [TPD p602, p604].)
-- What is a Pedo Jacket? (Answer: Copolyester form filled with resin and left on the tooth [TPD p604].)
-- Its disadvantage? (Answer: Only one size [TPD p604].)
-- Material of New Millenium crowns? (Answer: Laboratory enhanced composite or zirconia [TPD p604].)
-- What is Artglass? (Answer: Patented preformed crown of highly cross-linked polymer glass [TPD p604].)
-- Filler content of Artglass? (Answer: 75 percent: 55 microglass, 20 silica [TPD p604].)
-- Strength compared with porcelain? (Answer: Flexural strength over 50 percent higher [TPD p604].)
-- Which shade guide does it match? (Answer: Vita [TPD p604].)
+- What is a shell crown? (Answer: Custom made composite crown by an indirect approach [TPD4 p646].)
+- Why is chair side time less? (Answer: Most work is done on the cast [TPD4 p646].)
+- Role of the silicone positioner? (Answer: Carries the shells to position for cementation [TPD4 p646].)
+- What is a Pedo Jacket? (Answer: Copolyester form filled with resin and left on the tooth [TPD4 p647].)
+- Its disadvantage? (Answer: Only one size [TPD4 p647].)
+- Material of New Millenium crowns? (Answer: Laboratory enhanced composite or zirconia [TPD4 p647].)
+- What is Artglass? (Answer: Patented preformed crown of highly cross-linked polymer glass [TPD4 p647].)
+- Filler content of Artglass? (Answer: 75 percent: 55 microglass, 20 silica [TPD4 p647].)
+- Strength compared with porcelain? (Answer: Flexural strength over 50 percent higher [TPD4 p647].)
+- Which shade guide does it match? (Answer: Vita [TPD4 p647].)
+- Which allergy makes zirconia the choice? (Answer: Nickel [TPD4 p1036].)
 - Since when are pediatric zirconia crowns available? (Answer: 2010 [AAPD Restorative p9].)
 - Three year survival of zirconia? (Answer: 76 percent [AAPD Restorative p9].)
 - Reduction for zirconia? (Answer: 1.5 to 2 mm with a feather margin [AAPD Restorative p9].)
@@ -82212,7 +82229,7 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Minimal intervention: control, remineralize, minimal surgery, repair; Knight and Hunt 1984, Mount and Hume 1997, 3 sites and sizes 0-4; tunnel 2-2.5 mm below ridge, slot in deciduous teeth, proximal approach radiopaque; laminate etch 15 s; partial excavation 80% vs stepwise 56% (TPD4 p609-613; TOP p313-320; AAPD Restorative p2-3).
 - ART: hand instruments alone plus adhesive material; Zimbabwe and Thailand, WHO 1994; eye to tooth 30-35 cm, assistant 10-15 cm higher; liquid on a wet pellet conditions; finger press; no biting for half an hour; life two years, one surface only (TPD4 p614-619; TOP p314-315).
 - Stainless steel crowns: 1947 Rocky Mountain, Humphrey 1950, Mink and Bennett; 18-8 steel, Inconel 600; occlusal 1.0-1.5 mm (TPD4) or 1.5-2.0 mm (TOP), taper 2-5 or 10 degrees, feather edge; cut 1 mm below scratch line; pliers 114 contour, 417 crimp; two-thirds cement; Hall: separators, GIC, 2-3 min bite (TPD4 p621-636; TOP p321-332).
-- Anterior crowns: open face for maxillary canines, facial 1 mm and lingual 0.5 mm; Cheng 1987; polycarbonate 0.5 mm labiolingual, 1-2 mm incisal, not in bruxism; strip crown etch 1 min, bond 15 s, cure 1 min, vent holes, 80% at 3 years; Artglass 55+20=75% filler; zirconia 1.5-2 mm, 93/85/76% (TPD p596-604; TOP p321; AAPD Restorative p8-9).
+- Anterior crowns: open face for maxillary canines, facial 1 mm and lingual 0.5 mm; Cheng 1987; polycarbonate 0.5 mm labiolingual, 1-2 mm incisal, not in bruxism; strip crown etch 1 min, bond 15 s, cure 1 min, vent holes, 80% at 3 years; Artglass 55+20=75% filler; zirconia 1.5-2 mm, 93/85/76% (TPD4 p638-647; TOP p321; AAPD Restorative p8-9).
 - Primary canals: roots complete 16-20 months after eruption; no clear canal entrances; incisor chamber fan-shaped, no apical constriction; mandibular central has a constriction, lateral none; canine longest, curves distally; molar horn 2 mm from surface; horns 3, one per cusp, 4, 5 (TPD4 p651-656).
 - Pulp and periapex: primary pulp lives 8.3 years (1, 3, 3-6), foramen 0.4 and 0.3 mm, pressure 10 mm Hg, zone of Weil cell free; lingering or spontaneous pain = irreversible; pink tooth; condensing osteitis is radiopaque; mobility 0.2, 1, 2 mm; light red blood = coronal pulp only (TPD4 p657-663; TOP p336-339).
 - Pulp testing: vitality = blood, sensibility = nerve; Jack 1899 thermal, Magitot 1867 electric; ice 5 s, heat 5 s at most; probe labial, incisal two-thirds; laser Doppler Gazelius 1986, 632.8 nm; oximeter Aoyagi, 640 and 940 nm; test cavity 1975, anesthetic test 1978, hemogram 1966; unreliable below 10 years; recent tests: Goho oximetry, xenon 133 washout (TPD4 p664-673; TOP p339-341).
@@ -82820,16 +82837,18 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Open face crown** | Maxillary canines; facial 1 mm, lingual 0.5 mm; window cut after cementation | TPD p597-598 |
-| **Preveneered** | Composite and thermoplastic bonded to metal; facing breaks on crimping | TPD p598-599 |
-| **Cheng, Kinder, Pedo Pearls** | 1987, mesh-based; IncisaLock, Pedo 1 and 2; coated aluminum | TPD p599-600 |
-| **Polycarbonate** | Aromatic linear polyester of carbonic acid; not in bruxism or deep bite | TPD p600; TOP p321 |
-| **Its reduction** | 0.5 mm labiolingual, 1 to 2 mm incisal; 2 mm in TPD | TOP p321; TPD p601 |
-| **Strip crown** | Celluloid form, composite, vent holes at incisal corners | TPD p601, p603 |
-| **Strip crown times** | Etch 1 minute, bond 15 seconds, cure 1 minute each side | TPD p603 |
-| **Shell crown** | Indirect composite, silicone positioner | TPD p602 |
-| **Pedo Jacket** | Copolyester left on the tooth; one size | TPD p604 |
-| **Artglass** | 75 percent filler: 55 microglass, 20 silica | TPD p604 |
+| **Open face crown** | Maxillary canines; facial 1 mm, lingual 0.5 mm; window cut after cementation | TPD4 p639-640 |
+| **Luted or bonded** | Luted: faced steel, Cheng, Kinder, NuSmile, Dura, Pedo Pearls. Bonded: polycarbonate, strip, Pedo Jacket, New Millenium | TPD4 p639 |
+| **Severe loss, build-up** | Direct: short post, wires as alpha, omega, theta. Indirect: fiber glass post, biological post and crown | TPD4 p639 |
+| **Preveneered** | Composite and thermoplastic bonded to metal; facing breaks on crimping | TPD4 p640 |
+| **Cheng, Kinder, Pedo Pearls** | 1987, mesh-based; IncisaLock, Pedo 1 and 2; coated aluminum | TPD4 p641-642 |
+| **Polycarbonate** | Aromatic linear polyester of carbonic acid; not in bruxism or deep bite | TPD4 p642; TOP p321 |
+| **Its reduction** | 0.5 mm labiolingual, 1 to 2 mm incisal; 2 mm in TPD4 | TOP p321; TPD4 p643 |
+| **Strip crown** | Celluloid form, composite, vent holes at incisal corners | TPD4 p644, p645 |
+| **Strip crown times** | Etch 1 minute, bond 15 seconds, cure 1 minute each side | TPD4 p645 |
+| **Shell crown** | Indirect composite, silicone positioner | TPD4 p646 |
+| **Pedo Jacket** | Copolyester left on the tooth; one size | TPD4 p647 |
+| **Artglass** | 75 percent filler: 55 microglass, 20 silica | TPD4 p647 |
 | **Zirconia** | 2010; reduce 1.5 to 2 mm; 93, 85, 76 percent at 1, 2, 3 years | AAPD Restorative p9 |
 
 
