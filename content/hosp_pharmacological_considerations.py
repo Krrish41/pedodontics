@@ -2,7 +2,8 @@
 """
 Pedodontics Pro - Section 13: Hospital Dentistry
 Chapter 69: Pharmacological Considerations in Pediatric Dentistry
-Source: TPD Reference Ch 69 (PDF p820-824); TOP Reference 10.5, Commonly used Drugs in Children
+Source: TPD4 Reference Ch 69 (PDF p883-885); TPD Reference Ch 69 (3rd edition, PDF p822 to 824) for the
+AAPD analgesic and antibiotic guidelines, which the 4th edition dropped; TOP Reference 10.5, Commonly used Drugs in Children
 (PDF p533-539). TOP p540-541 is the reading list of its Section 10.
 Dose formulas and tables were read from the page images, not from the text layer.
 
@@ -26,12 +27,12 @@ CHAPTERS = [
         "category": "Hospital Dentistry and Drugs",
         "reading_time": "7 min read",
         "key_points": [
-            "Absorption, distribution, metabolism and excretion are modified throughout infancy and childhood (TPD Reference, p820).",
-            "Low gastric acidity in infants favors weakly acidic drugs such as penicillin and delays weakly basic drugs such as benzodiazepines (TPD Reference, p820).",
-            "Low bile acids and lipase reduce the absorption of lipid soluble drugs (TPD Reference, p820).",
-            "Infants are relatively deficient in hepatic enzymes, so the risk of toxicity is high (TPD Reference, p820).",
-            "The young kidney is less competent to excrete drugs (TPD Reference, p820).",
-            "The younger the patient, the more atypical the response to drugs and the signs of disease (TPD Reference, p820).",
+            "Absorption, distribution, metabolism and excretion are modified throughout infancy and childhood (TPD4 Reference, p883).",
+            "Low gastric acidity in infants favors weakly acidic drugs such as penicillin and delays weakly basic drugs such as benzodiazepines (TPD4 Reference, p883).",
+            "Low bile acids and lipase reduce the absorption of lipid soluble drugs (TPD4 Reference, p883).",
+            "Infants are relatively deficient in hepatic enzymes, so the risk of toxicity is high (TPD4 Reference, p883).",
+            "The young kidney is less competent to excrete drugs (TPD4 Reference, p883).",
+            "The younger the patient, the more atypical the response to drugs and the signs of disease (TPD4 Reference, p883).",
             "Neonates need a lower antibiotic dose (TOP Reference, p535)."
         ],
         "clinical_pearl": "Fever, vomiting and diarrhea change the water content of a small child quickly, so a dose that was safe last week can give a dangerously high level today. Ask about them before prescribing (last sentence is extra).",
@@ -39,23 +40,23 @@ CHAPTERS = [
             {
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What are the principles of pediatric pharmacology? (questionnaire item 1, *TPD Reference, p824*).
+* **Long Essay (15 Marks):** What are the principles of pediatric pharmacology? (questionnaire item 1, *TPD4 Reference, p885*).
 * **Short Notes (5 Marks each):** (a) Drug absorption in infants; (b) Hepatic and renal immaturity and drug toxicity; (c) Why neonates need lower antibiotic doses.
 * **Brief Answers (2 Marks each):** (1) Why are syrups avoided at night? (2) Minimum oxygen concentration during anesthesia; (3) Barbiturates and porphyria; (4) Effect of long steroid therapy on growth.
 
-### Verbatim Lines *(TPD Reference, p820)*
+### Verbatim Lines *(TPD4 Reference, p883)*
 > **The child and drugs:** "The body of the pediatric patient is not simply a miniaturized version of his adult counterpart but significantly differs from those of adults."
 
-> **Drug disposition:** "The physiologic processes that determine drug disposition undergo radical changes during biological maturation. Thus, the process of drug absorption, distribution, metabolism and excretion are modified throughout infancy and childhood."
+> **Drug disposition:** "The physiologic processes that determine drug disposition undergo radical changes during biological maturation. Thus, the process of drug absorption, distribution, metabolism, and excretion are modified throughout infancy and childhood."
 
 The chapter gives no one-line definition of pediatric pharmacology.
 
-### What the Physiology of Childhood Influences *(TPD Reference, p820)*
+### What the Physiology of Childhood Influences *(TPD4 Reference, p883)*
 Route and rate of administration; dosage; onset and duration of action; possibility of toxicity."""
             },
             {
                 "title": "2. Body Systems Most Affected",
-                "content": """*(TPD Reference, p820)*
+                "content": """*(TPD4 Reference, p883)*
 
 | System | What is different | Result |
 | :--- | :--- | :--- |
@@ -65,7 +66,7 @@ Route and rate of administration; dosage; onset and duration of action; possibil
 | **Hepatic metabolism** | Relative deficiency of the enzymes that detoxify a drug or alter it into a more potent metabolite | **High risk of toxicity** if not dosed correctly |
 | **Renal system** | Immature capacity; the vast majority of drugs undergo renal excretion (sweat, bile and feces are other routes) | The young kidney is **less competent** to excrete the drug |
 
-The GIT undergoes continuous developmental change from birth to old age, and many drugs are absorbed and metabolized by the gut.
+The GIT undergoes continuous developmental change from birth to old age (the 4th edition prints "develop-system mental", a line-setting slip), and many drugs are absorbed and metabolized by the gut.
 
 [NOTE] Basic pharmacology books explain acid drugs differently: a weak acid is less ionized, and so better absorbed, in an acid stomach. Penicillin does better in the infant mainly because less of it is destroyed by acid (extra). In the examination give the book's line first.
 
@@ -79,7 +80,7 @@ Hence a **lower antibiotic dosing** is required in neonates."""
             },
             {
                 "title": "3. General Principles of Pediatric Pharmacology",
-                "content": """*(TPD Reference, p820-821)*
+                "content": """*(TPD4 Reference, p883-884)*
 
 1. Use the **metric** rather than the Apothecary system to determine dosage.
 2. The younger the patient, the more **atypical** is the therapeutic and toxicological response to drug therapy.
@@ -95,10 +96,10 @@ Hence a **lower antibiotic dosing** is required in neonates."""
             },
             {
                 "title": "4. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Three weak points of the infant:** gut, liver, kidney *(TPD p820)*.
-* **Catch question:** is a child a small adult? No, the book says the body "is not simply a miniaturized version" *(TPD p820)*.
-* **Catch question:** which drugs are absorbed less because of low lipase and bile acids? Lipid soluble drugs *(TPD p820)*.
-* **Catch question:** which antibiotic stains permanent teeth? Tetracycline *(TPD p821)*.
+                "content": """* **Three weak points of the infant:** gut, liver, kidney *(TPD4 p883)*.
+* **Catch question:** is a child a small adult? No, the book says the body "is not simply a miniaturized version" *(TPD4 p883)*.
+* **Catch question:** which drugs are absorbed less because of low lipase and bile acids? Lipid soluble drugs *(TPD4 p883)*.
+* **Catch question:** which antibiotic stains permanent teeth? Tetracycline *(TPD4 p884)*.
 * **Catch question:** which body fluid is increased in the neonate? Extracellular fluid *(TOP p535)*."""
             },
             {
@@ -108,7 +109,7 @@ Hence a **lower antibiotic dosing** is required in neonates."""
         ],
         "comparisons": [
             {
-                "title": "Infant versus Adult Drug Handling (TPD p820; TOP p535)",
+                "title": "Infant versus Adult Drug Handling (TPD4 p883; TOP p535)",
                 "headers": ["Feature", "Infant", "Effect on the drug"],
                 "rows": [
                     ["Gastric acid", "Low", "Acidic drugs favored, basic drugs delayed"],
@@ -123,20 +124,20 @@ Hence a **lower antibiotic dosing** is required in neonates."""
         ],
         "must_draw": "Infant outline with gut, liver and kidney labelled with what is immature in each, and arrows showing the path of a drug.",
         "viva_questions": [
-            "Which four processes change with maturation? (Answer: Absorption, distribution, metabolism and excretion [TPD p820].)",
-            "Which drugs are favored by the low acidity of the infant gut? (Answer: Weakly acidic drugs, e.g. penicillin and cephalosporin [TPD p820].)",
-            "Which drugs are delayed? (Answer: Weakly basic drugs such as benzodiazepines [TPD p820].)",
-            "Why are lipid soluble drugs poorly absorbed in infants? (Answer: Low bile acids and lipase [TPD p820].)",
-            "Why are infants at high risk of toxicity? (Answer: Relative deficiency of hepatic enzymes [TPD p820].)",
-            "By which route are most drugs excreted? (Answer: Renal [TPD p820].)",
-            "Which system of measurement is used for dosage? (Answer: The metric system, not the Apothecary system [TPD p820].)",
-            "How do motor seizures appear in infancy? (Answer: Limited tonic stiffening or partial movement of the face and limbs [TPD p820].)",
-            "Effect of large doses of corticosteroids in a child? (Answer: Impaired skeletal growth [TPD p820].)",
-            "Why do drug levels vary in a sick child? (Answer: High water turnover with fever, vomiting and diarrhea [TPD p820].)",
-            "Why avoid syrups at night? (Answer: High sugar content, highly cariogenic [TPD p821].)",
-            "Minimum oxygen concentration during anesthesia? (Answer: 20 percent; less can cause cerebral hypoxia [TPD p821].)",
-            "Which teeth does the book name in tetracycline staining? (Answer: Permanent incisors, canines and first premolars [TPD p821].)",
-            "Which drugs are contraindicated in hepatic porphyria and why? (Answer: Barbiturates; they increase porphyrin synthesis and provoke acute attacks [TPD p821].)",
+            "Which four processes change with maturation? (Answer: Absorption, distribution, metabolism and excretion [TPD4 p883].)",
+            "Which drugs are favored by the low acidity of the infant gut? (Answer: Weakly acidic drugs, e.g. penicillin and cephalosporin [TPD4 p883].)",
+            "Which drugs are delayed? (Answer: Weakly basic drugs such as benzodiazepines [TPD4 p883].)",
+            "Why are lipid soluble drugs poorly absorbed in infants? (Answer: Low bile acids and lipase [TPD4 p883].)",
+            "Why are infants at high risk of toxicity? (Answer: Relative deficiency of hepatic enzymes [TPD4 p883].)",
+            "By which route are most drugs excreted? (Answer: Renal [TPD4 p883].)",
+            "Which system of measurement is used for dosage? (Answer: The metric system, not the Apothecary system [TPD4 p883].)",
+            "How do motor seizures appear in infancy? (Answer: Limited tonic stiffening or partial movement of the face and limbs [TPD4 p884].)",
+            "Effect of large doses of corticosteroids in a child? (Answer: Impaired skeletal growth [TPD4 p884].)",
+            "Why do drug levels vary in a sick child? (Answer: High water turnover with fever, vomiting and diarrhea [TPD4 p884].)",
+            "Why avoid syrups at night? (Answer: High sugar content, highly cariogenic [TPD4 p884].)",
+            "Minimum oxygen concentration during anesthesia? (Answer: 20 percent; less can cause cerebral hypoxia [TPD4 p884].)",
+            "Which teeth does the book name in tetracycline staining? (Answer: Permanent incisors, canines and first premolars [TPD4 p884].)",
+            "Which drugs are contraindicated in hepatic porphyria and why? (Answer: Barbiturates; they increase porphyrin synthesis and provoke acute attacks [TPD4 p884].)",
             "What is reduced in the neonate? (Answer: Gastric acid, protein binding, muscle blood flow, renal and hepatic activity, body fat [TOP p535].)"
         ]
     },
@@ -151,12 +152,12 @@ Hence a **lower antibiotic dosing** is required in neonates."""
         "category": "Hospital Dentistry and Drugs",
         "reading_time": "9 min read",
         "key_points": [
-            "No rules guarantee efficacy and safety of drugs in children, especially the newborn (TPD Reference, p821).",
-            "Clark's rule uses weight in pounds over 150 (TPD Reference, p821; TOP Reference, p536).",
-            "Young's rule is age over age plus 12 (TPD Reference, p821; TOP Reference, p536).",
-            "Cowling's rule is age at next birthday over 24; Dilling's rule is age over 20 (TPD Reference, p821).",
-            "Fried's rule, age in months over 150, is for infants under one year (TPD Reference, p822).",
-            "Body surface area method: child's BSA over 1.7 times the adult dose (TPD Reference, p822).",
+            "No rules guarantee efficacy and safety of drugs in children, especially the newborn (TPD4 Reference, p884).",
+            "Clark's rule uses weight in pounds over 150 (TPD4 Reference, p884; TOP Reference, p536).",
+            "Young's rule is age over age plus 12 (TPD4 Reference, p884; TOP Reference, p536).",
+            "Cowling's rule is age at next birthday over 24; Dilling's rule is age over 20 (TPD4 Reference, p884).",
+            "Fried's rule, age in months over 150, is for infants under one year (TPD4 Reference, p884).",
+            "Body surface area method: child's BSA over 1.7 times the adult dose (TPD4 Reference, p884).",
             "The surface rule is better than weight alone (Anders 1992, TOP Reference, p536)."
         ],
         "clinical_pearl": "For the same child the age and weight rules usually give a smaller dose than the surface area rule. Use the formulary dose per kilogram for real prescriptions, and never exceed the adult dose (extra).",
@@ -164,18 +165,18 @@ Hence a **lower antibiotic dosing** is required in neonates."""
             {
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Enumerate the various drug dosage formulas and explain in detail about dosage calculation using body surface area (questionnaire item 2, *TPD Reference, p824*).
+* **Long Essay (15 Marks):** Enumerate the various drug dosage formulas and explain in detail about dosage calculation using body surface area (questionnaire item 2, *TPD4 Reference, p885*).
 * **Short Notes (5 Marks each):** (a) Clark's and Young's rules; (b) Body surface area method; (c) Gabius' and Catzel's fractions.
 * **Brief Answers (2 Marks each):** (1) Fried's rule; (2) Dilling's rule; (3) DuBois formula; (4) Augsberger's rule.
 
-### Verbatim Lines *(TPD Reference, p821)*
+### Verbatim Lines *(TPD4 Reference, p884)*
 > **Clark's rule:** "The rule is to divide the weight of the child in pounds, by the average weight of the adult, 150, and to take this fraction of the adult dose."
 
 > **Young's rule:** "It is to divide the age of the child by the age plus 12, and the resulting fraction is the portion of the adult dose, which is to be used."
 
 > **Dilling's rule:** "It consists of dividing the age by 20, to obtain the fraction of the adult dose, which is required."
 
-### Basis of Dosage *(TPD Reference, p821)*
+### Basis of Dosage *(TPD4 Reference, p884)*
 * No rules guarantee efficacy and safety of drugs in children, especially the newborn.
 * The **most rational approach**: dosages based on pharmacokinetic data for a given age group, adjusted to the desired response and each person's drug-handling capability.
 * Dosage requirements constantly change as a function of age.
@@ -184,7 +185,7 @@ Hence a **lower antibiotic dosing** is required in neonates."""
             },
             {
                 "title": "2. Rules Based on Weight or Age",
-                "content": """*(TPD Reference, p821-822; formulas read from the page image)*
+                "content": """*(TPD4 Reference, p884; formulas read from the page image)*
 
 | Rule | Formula (fraction x adult dose = child dose) | Based on | Remark |
 | :--- | :--- | :--- | :--- |
@@ -199,12 +200,12 @@ Hence a **lower antibiotic dosing** is required in neonates."""
 
 *TOP Reference (p536)* gives only **Clark's and Young's** rules, with the same formulas.
 
-### Gabius' Rule: Fractions of the Adult Dose *(TPD Reference, p821)*
+### Gabius' Rule: Fractions of the Adult Dose *(TPD4 Reference, p884)*
 | Age | 1 year | 2 years | 3 years | 4 years | 7 years | 14 years | 20 years | 21 years |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Fraction** | 1/12 | 1/8 | 1/6 | 1/4 | 1/3 | 1/2 | 2/3 | Adult dose |
 
-### Catzel's Rule: Percentage of the Adult Dose *(TPD Reference, p822)*
+### Catzel's Rule: Percentage of the Adult Dose *(TPD4 Reference, p884)*
 A safe guide **based on surface area**, expressed as a percentage of the adult dose.
 
 | Age (years) | 1 | 3 | 7 | 12 |
@@ -213,7 +214,7 @@ A safe guide **based on surface area**, expressed as a percentage of the adult d
             },
             {
                 "title": "3. Body Surface Area (BSA) Method",
-                "content": """### Steps *(TPD Reference, p822)*
+                "content": """### Steps *(TPD4 Reference, p884)*
 1. Find the child's BSA from a **nomogram** using height and weight, or calculate it with the **DuBois formula**:
 
 > **DuBois formula:** BSA (square meters) = body weight (kg) to the power 0.425 x height (cm) to the power 0.725 x 0.007184
@@ -266,11 +267,11 @@ A small child has a large surface for the weight, and metabolism, water loss and
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Denominators to remember:** Clark 150, Young age + 12, Cowling 24, Dilling 20, Bastedo 30, Fried 150 *(TPD p821-822)*.
-* **Catch question:** Clark and Fried both have 150. What is the difference? Clark uses pounds of weight; Fried uses months of age *(TPD p821-822)*.
-* **Catch question:** which list is based on surface area, Gabius or Catzel? Catzel *(TPD p822)*.
-* **Catch question:** at 7 years, how do Gabius and Catzel differ? One third against 50 percent *(TPD p821-822)*.
-* **Catch question:** which rule ignores weight completely? Young's *(TPD p821)*."""
+                "content": """* **Denominators to remember:** Clark 150, Young age + 12, Cowling 24, Dilling 20, Bastedo 30, Fried 150 *(TPD4 p884)*.
+* **Catch question:** Clark and Fried both have 150. What is the difference? Clark uses pounds of weight; Fried uses months of age *(TPD4 p884)*.
+* **Catch question:** which list is based on surface area, Gabius or Catzel? Catzel *(TPD4 p884)*.
+* **Catch question:** at 7 years, how do Gabius and Catzel differ? One third against 50 percent *(TPD4 p884)*.
+* **Catch question:** which rule ignores weight completely? Young's *(TPD4 p884)*."""
             },
             {
                 "title": "7. Must-Draw Diagram: Dose Formula Board",
@@ -279,7 +280,7 @@ A small child has a large surface for the weight, and metabolism, water loss and
         ],
         "comparisons": [
             {
-                "title": "Clark versus Young versus BSA (TPD p821-822)",
+                "title": "Clark versus Young versus BSA (TPD4 p884)",
                 "headers": ["Feature", "Clark", "Young", "Body surface area"],
                 "rows": [
                     ["Needs", "Weight in pounds", "Age in years", "Height and weight"],
@@ -288,7 +289,7 @@ A small child has a large surface for the weight, and metabolism, water loss and
                 ]
             },
             {
-                "title": "Gabius versus Catzel (TPD p821-822)",
+                "title": "Gabius versus Catzel (TPD4 p884)",
                 "headers": ["Age", "Gabius", "Catzel"],
                 "rows": [
                     ["1 year", "1/12 (8 percent)", "25 percent"],
@@ -300,21 +301,21 @@ A small child has a large surface for the weight, and metabolism, water loss and
         ],
         "must_draw": "Board of dose formulas grouped into weight or age rules and surface area rules, with bars comparing the result of each rule for one child.",
         "viva_questions": [
-            "State Clark's rule. (Answer: Weight in pounds divided by 150, times the adult dose [TPD p821].)",
-            "State Young's rule. (Answer: Age divided by age plus 12, times the adult dose [TPD p821].)",
-            "State Cowling's rule. (Answer: Age at next birthday divided by 24, times the adult dose [TPD p821].)",
-            "State Dilling's rule. (Answer: Age divided by 20, times the adult dose [TPD p821].)",
-            "State Bastedo's rule. (Answer: Age plus 3, divided by 30, of the adult dose [TPD p821].)",
-            "Which rule is for infants under one year? (Answer: Fried's rule, age in months divided by 150 [TPD p822].)",
-            "State Augsberger's rule by weight. (Answer: 1.5 times weight in kg plus 10, divided by 100, times the adult dose [TPD p822].)",
-            "State Augsberger's rule by age. (Answer: 4 times age plus 20, divided by 100, times the adult dose [TPD p822].)",
-            "Give the DuBois formula. (Answer: Weight in kg to the power 0.425, times height in cm to the power 0.725, times 0.007184 [TPD p822].)",
-            "How is the child dose found from BSA? (Answer: Child's BSA divided by 1.7, times the adult dose [TPD p822].)",
-            "Up to what ages are Young's and Cowling's rules accurate? (Answer: The 11th and the 15th year, according to Dilling [TPD p821].)",
-            "Gabius fraction at 7 and at 14 years? (Answer: One third and one half [TPD p821].)",
-            "Catzel percentages at 1, 3, 7 and 12 years? (Answer: 25, 35, 50 and 75 [TPD p822].)",
+            "State Clark's rule. (Answer: Weight in pounds divided by 150, times the adult dose [TPD4 p884].)",
+            "State Young's rule. (Answer: Age divided by age plus 12, times the adult dose [TPD4 p884].)",
+            "State Cowling's rule. (Answer: Age at next birthday divided by 24, times the adult dose [TPD4 p884].)",
+            "State Dilling's rule. (Answer: Age divided by 20, times the adult dose [TPD4 p884].)",
+            "State Bastedo's rule. (Answer: Age plus 3, divided by 30, of the adult dose [TPD4 p884].)",
+            "Which rule is for infants under one year? (Answer: Fried's rule, age in months divided by 150 [TPD4 p884].)",
+            "State Augsberger's rule by weight. (Answer: 1.5 times weight in kg plus 10, divided by 100, times the adult dose [TPD4 p884].)",
+            "State Augsberger's rule by age. (Answer: 4 times age plus 20, divided by 100, times the adult dose [TPD4 p884].)",
+            "Give the DuBois formula. (Answer: Weight in kg to the power 0.425, times height in cm to the power 0.725, times 0.007184 [TPD4 p884].)",
+            "How is the child dose found from BSA? (Answer: Child's BSA divided by 1.7, times the adult dose [TPD4 p884].)",
+            "Up to what ages are Young's and Cowling's rules accurate? (Answer: The 11th and the 15th year, according to Dilling [TPD4 p884].)",
+            "Gabius fraction at 7 and at 14 years? (Answer: One third and one half [TPD4 p884].)",
+            "Catzel percentages at 1, 3, 7 and 12 years? (Answer: 25, 35, 50 and 75 [TPD4 p884].)",
             "What is the surface rule of Anders? (Answer: Adult dose times the weight ratio to the power 0.7 [TOP p536].)",
-            "What is the most rational basis of dosage? (Answer: Pharmacokinetic data for the age group, adjusted to response and the person's drug handling [TPD p821].)",
+            "What is the most rational basis of dosage? (Answer: Pharmacokinetic data for the age group, adjusted to response and the person's drug handling [TPD4 p884].)",
             "What is used to titrate a dose? (Answer: Creatinine clearance, peak and trough levels, and the patient's response [TOP p535].)"
         ]
     },
@@ -334,7 +335,7 @@ A small child has a large surface for the weight, and metabolism, water loss and
             "For likely moderate to severe pain give analgesics by the clock for the first 36 to 48 hours, not as needed (TPD Reference, p822).",
             "NSAIDs are first line for acute mild to moderate postoperative pain (TPD Reference, p822).",
             "Opioids are added to nonopioids rather than given alone (TPD Reference, p822).",
-            "Paracetamol 10-15 mg/kg/dose every 4-6 hours, maximum 2.6 g in 24 hours (TPD Reference, p823).",
+            "Paracetamol 10-15 mg/kg/dose every 4-6 hours, maximum 2.6 g in 24 hours (TPD4 Reference, p885).",
             "Aspirin is contraindicated in children below 12 years (TOP Reference, p534)."
         ],
         "clinical_pearl": "Check whether a printed dose is per dose or per day before calculating. Ibuprofen is given per dose in one book and per day in the other, and mixing them up gives a three to four times error (extra).",
@@ -376,7 +377,7 @@ Most dental pain is **inflammatory** in origin and hence responds well to drugs 
             },
             {
                 "title": "3. AAPD Guidelines on Analgesics",
-                "content": """*(TPD Reference, p822)*
+                "content": """*(TPD Reference, p822; the 4th edition no longer prints this section)*
 
 * Pain assessment should account for the intensity and duration of pain from the procedure and also the **psychological status** of the patient.
 * If moderate to severe pain is likely, give analgesics on a **regular schedule for the first 36 to 48 hours**, not "as needed". This keeps plasma levels stable and reduces breakthrough pain.
@@ -417,7 +418,7 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
             },
             {
                 "title": "5. Doses: Both Books",
-                "content": """| Drug | Adult dose *(TPD Reference, p823)* | Child dose *(TPD Reference, p823)* | Child dose *(TOP Reference, p534)* |
+                "content": """| Drug | Adult dose *(TPD4 Reference, p885)* | Child dose *(TPD4 Reference, p885)* | Child dose *(TOP Reference, p534)* |
 | :--- | :--- | :--- | :--- |
 | **Paracetamol** | 0.5-1 g every 4-6 hours; maximum 4 g/day | Below 12 years: **10-15 mg/kg/dose** every 4-6 hours as needed; maximum 90 mg/kg/24 hours but not above 2.6 g/24 hours. 12 years and above: 325-650 mg every 4-6 hours or 1000 mg 3-4 times a day | **14 mg/kg/dose**, 6 hourly |
 | **Ibuprofen** | 400-600 mg/dose every 6-8 hours; maximum 2400 mg/day | Below 12 years: **4-10 mg/kg/dose** every 6-8 hours as needed; maximum 40 mg/kg/24 hours. "Children 12 years": 200 mg every 4-6 hours, maximum 1.2 g/24 hours | **10-15 mg/kg/day** in divided doses |
@@ -426,7 +427,7 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
 | **Mefenamic acid** | 500 mg three times a day | Analgesic 10-25 mg/kg/day in 6 hourly doses; antipyretic 3 mg/kg/dose every 6 hours | Only named in a combination (p535) |
 | **Aspirin** | Not in the table | Not in the table | **30-65 mg/kg** at 4 to 6 hour interval; contraindicated below 12 years |
 
-[WARNING] The two ibuprofen figures use different units: TPD is **per dose**, TOP is **per day**.
+[WARNING] The two ibuprofen figures use different units: TPD4 is **per dose**, TOP is **per day**.
 
 [NOTE] "Children 12 years: 200 mg" probably means 12 years and above (unsure; the sign is missing in print). TOP does not say whether its aspirin figure is per dose or per day (unsure).
 
@@ -448,8 +449,8 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
                 "title": "7. Model Prescription: Seven Year Old after Extraction of an Infected Tooth",
                 "content": """TOP asks for this in its self-assessment *(item 3, p536)* but prints no answer. **The answer below is extra**; the doses come from the tables, and the weight of 22 kg is an example.
 
-* **Analgesic:** paracetamol 10-15 mg/kg/dose *(TPD p823)* = 220 to 330 mg. Write 250 mg by mouth every 6 hours, regularly for the first 36 to 48 hours *(TPD p822)*.
-* **Antibiotic, only if infection is spreading** (swelling, fever): amoxicillin 20-40 mg/kg/day in 3 doses *(TPD p823)* = 440 to 880 mg/day. Write 250 mg by mouth every 8 hours, which is 34 mg/kg/day.
+* **Analgesic:** paracetamol 10-15 mg/kg/dose *(TPD4 p885)* = 220 to 330 mg. Write 250 mg by mouth every 6 hours, regularly for the first 36 to 48 hours *(TPD p822)*.
+* **Antibiotic, only if infection is spreading** (swelling, fever): amoxicillin 20-40 mg/kg/day in 3 doses *(TPD4 p885)* = 440 to 880 mg/day. Write 250 mg by mouth every 8 hours, which is 34 mg/kg/day.
 * **Ask first:** penicillin allergy, asthma, liver or kidney disease, other medicines.
 * **Write on the paper:** name, age, **weight**, date, drug, strength, dose, frequency, days, instructions, signature.
 * Infection limited to the pulp or the tissue just around it usually needs no antibiotic *(TPD p824)*."""
@@ -480,7 +481,7 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
                 ]
             },
             {
-                "title": "Paracetamol versus Ibuprofen in Children (TPD p823; TOP p534)",
+                "title": "Paracetamol versus Ibuprofen in Children (TPD4 p885; TOP p534)",
                 "headers": ["Feature", "Paracetamol", "Ibuprofen"],
                 "rows": [
                     ["Child dose", "10-15 mg/kg/dose", "4-10 mg/kg/dose"],
@@ -503,13 +504,13 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
             "First line drugs for mild to moderate postoperative pain? (Answer: NSAIDs [TPD p822].)",
             "Two side effects of opioids? (Answer: Sedation and respiratory depression [TPD p822].)",
             "Which combination does the AAPD advise? (Answer: An NSAID with acetaminophen [TPD p822].)",
-            "Child dose of paracetamol? (Answer: 10-15 mg/kg/dose every 4-6 hours [TPD p823]; 14 mg/kg/dose 6 hourly [TOP p534].)",
-            "Child dose of ibuprofen? (Answer: 4-10 mg/kg/dose every 6-8 hours, maximum 40 mg/kg/24 hours [TPD p823]; 10-15 mg/kg/day in divided doses [TOP p534].)",
-            "Child dose of diclofenac? (Answer: 2-3 mg/kg/day [TPD p823]; 1-3 mg/kg/day [TOP p534].)",
+            "Child dose of paracetamol? (Answer: 10-15 mg/kg/dose every 4-6 hours [TPD4 p885]; 14 mg/kg/dose 6 hourly [TOP p534].)",
+            "Child dose of ibuprofen? (Answer: 4-10 mg/kg/dose every 6-8 hours, maximum 40 mg/kg/24 hours [TPD4 p885]; 10-15 mg/kg/day in divided doses [TOP p534].)",
+            "Child dose of diclofenac? (Answer: 2-3 mg/kg/day [TPD4 p885]; 1-3 mg/kg/day [TOP p534].)",
             "How do NSAIDs act? (Answer: They inhibit prostaglandin synthesis by interfering with cyclooxygenase [TOP p534].)",
             "Which other mediators does nimesulide inhibit? (Answer: Platelet activating factor, tumor necrosis factor, metalloprotease and histamine release [TOP p534].)",
             "Below what age is aspirin contraindicated? (Answer: 12 years [TOP p534].)",
-            "Antipyretic dose of mefenamic acid? (Answer: 3 mg/kg/dose every 6 hours [TPD p823].)"
+            "Antipyretic dose of mefenamic acid? (Answer: 3 mg/kg/dose every 6 hours [TPD4 p885].)"
         ]
     },
 
@@ -583,7 +584,7 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
             },
             {
                 "title": "4. AAPD Guidelines by Dental Condition",
-                "content": """*(TPD Reference, p822 and p824)*
+                "content": """*(TPD Reference, p822 and p824; the 4th edition no longer prints this section)*
 
 | Condition | Antibiotic? | Details |
 | :--- | :--- | :--- |
@@ -613,7 +614,7 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
 
 [NOTE] In practice the change is made for **allergy** to penicillin, not resistance (extra).
 
-[WARNING] Extra, not in either book's text: this is an old regimen. The American Heart Association guideline of **2007**, which TPD lists in its bibliography (p824), uses a **single** dose 30 to 60 minutes before the procedure (amoxicillin 50 mg/kg, not above 2 g), has no second dose and no erythromycin, and limits prophylaxis to the highest risk heart conditions. The 2021 update no longer recommends clindamycin. In an examination give the table and add this line.
+[WARNING] Extra, not in either book's text: this is an old regimen. The American Heart Association guideline of **2007**, which the textbook lists in its bibliography (TPD4 p885), uses a **single** dose 30 to 60 minutes before the procedure (amoxicillin 50 mg/kg, not above 2 g), has no second dose and no erythromycin, and limits prophylaxis to the highest risk heart conditions. The 2021 update no longer recommends clindamycin. In an examination give the table and add this line.
 
 ### Table 10.14: Patients at Risk from Bacteremia Induced Infections *(TOP Reference, p537)*
 **Prophylaxis indicated**
@@ -696,11 +697,11 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
         "category": "Hospital Dentistry and Drugs",
         "reading_time": "9 min read",
         "key_points": [
-            "Amoxicillin 20-40 mg/kg/day in divided doses every 8 hours, in both books (TPD Reference, p823; TOP Reference, p538).",
-            "Erythromycin 30-50 mg/kg/day every 6 hours, in both books (TPD Reference, p823; TOP Reference, p539).",
-            "Azithromycin 5-12 mg/kg once a day, maximum 500 mg/day (TPD Reference, p823).",
-            "Doxycycline and tetracycline are only for age 8 years or older (TPD Reference, p823).",
-            "Ciprofloxacin is to be avoided below 18 years (TPD Reference, p823).",
+            "Amoxicillin 20-40 mg/kg/day in divided doses every 8 hours, in both books (TPD4 Reference, p885; TOP Reference, p538).",
+            "Erythromycin 30-50 mg/kg/day every 6 hours, in both books (TPD4 Reference, p885; TOP Reference, p539).",
+            "Azithromycin 5-12 mg/kg once a day, maximum 500 mg/day (TPD Reference, p823; the 4th edition prints this line in the ciprofloxacin row by mistake, p885).",
+            "Doxycycline and tetracycline are only for age 8 years or older (TPD4 Reference, p885).",
+            "Ciprofloxacin is to be avoided below 18 years (TPD4 Reference, p885).",
             "Penicillins and cephalexin attack the cell wall; erythromycin the ribosome; metronidazole the DNA (TOP Reference, p538-539).",
             "Metronidazole gives a disulfiram like reaction with alcohol (TOP Reference, p539)."
         ],
@@ -722,14 +723,14 @@ The chapters give a mode of action, not a one-line definition, for each drug."""
             },
             {
                 "title": "2. Doses in Children: Both Books",
-                "content": """| Drug | Adult dose *(TPD Reference, p823)* | Child dose *(TPD Reference, p823)* | Child dose, oral *(TOP Reference, p538-539)* |
+                "content": """| Drug | Adult dose *(TPD4 Reference, p885)* | Child dose *(TPD4 Reference, p885)* | Child dose, oral *(TOP Reference, p538-539)* |
 | :--- | :--- | :--- | :--- |
 | **Amoxicillin** | 250-500 mg 3 times a day | Above 3 months, up to 40 kg: **20-40 mg/kg/day** every 8 hours. Above 40 kg: 250-500 mg every 8 hours | **20-40 mg/kg/day** in 3 doses |
 | **Amoxicillin + clavulanic acid** | 250-500 mg + 125-250 mg, 3 times a day | Above 3 months, up to 40 kg: **25-45 mg/kg/day** every **12** hours. Above 40 kg: 500-875 mg every 12 hours | **20-40 mg/kg/day** in 3 doses, **8** hourly |
 | **Amoxicillin + cloxacillin** | Not in the table | Not in the table | 50-100 mg/kg of the combination daily in 3 doses |
 | **Ampicillin** | Not in the table | Not in the table | 50-100 mg/kg/day in 4 doses |
 | **Ciprofloxacin** | 250-500 mg every 12 hours | 25 mg/kg/day in 2 doses; **to be avoided below 18 years** | Not in the table |
-| **Azithromycin** | 500 mg once a day | 6 months to 16 years: **5-12 mg/kg once a day** (maximum 500 mg/day) or 30 mg/kg as a single dose (maximum 1500 mg). 16 years and above: 250-600 mg once a day or 1-2 g as a single dose | Not in the table |
+| **Azithromycin** | 500 mg once a day | 6 months to 16 years: **5-12 mg/kg once a day** (maximum 500 mg/day) or 30 mg/kg as a single dose (maximum 1500 mg) *(TPD Reference, p823)*. 16 years and above *(both editions)*: 250-600 mg once a day or 1-2 g as a single dose | Not in the table |
 | **Cephalexin** | 250-1000 mg every 6 hours (maximum 4 g/day) | Above 1 year: **25-100 mg/kg/day** every 6-8 hours (maximum 4 g/day) | **50-100 mg/kg/day** in 4 doses |
 | **Cefixime** | 200 mg twice a day for 7-10 days | 8 mg/kg/day in 2 doses | Not in the table |
 | **Erythromycin** | 250-500 mg (stearate or estolate) or 400 mg ethylsuccinate every 6 hours | **30-50 mg/kg/day** every 6 hours | **30-50 mg/kg/day** in 4 doses |
@@ -738,12 +739,14 @@ The chapters give a mode of action, not a one-line definition, for each drug."""
 | **Cotrimoxazole** | Not in the table | Not in the table | 8 mg/kg TMP with 40 mg/kg SMZ in 2 doses, 12 hourly |
 | **Metronidazole** | 250-750 mg every 8 hours, not above 4 g in 24 hours | See below | **5 mg/kg** three times a day |
 
-### Metronidazole in Detail *(TPD Reference, p823)*
+### Metronidazole in Detail *(TPD4 Reference, p885)*
 * **Anaerobic skin and bone infections:** children "30/mg/day" in divided doses every 6 hours; adolescents and adults 7.5 mg/kg every 6 hours.
 * **Periodontal disease, including necrotizing ulcerative gingivitis:** adolescents and adults 250 mg every 6-8 hours for 10 days.
 * **Aggressive oral infections:** 250 mg 3 times a day **with amoxicillin** (250-375 mg 3 times a day) for 7-10 days.
 
-[NOTE] "30/mg/day" is a misprint. It is probably 30 mg/kg/day (unsure); TOP gives 5 mg/kg three times a day, which is 15 mg/kg/day."""
+[WARNING] **Row slip in the 4th edition (p885).** The line "Children 6 months up to 16 years: 5-12 mg/kg one time/day (maximum 500 mg/day) or 30 mg/kg as a single dose (maximum 1,500 mg)" is printed at the end of the **ciprofloxacin** row. In the 3rd edition *(TPD Reference, p823)* it is the first line of the **azithromycin** row, and that is where it belongs: ciprofloxacin is "to be avoided in children below 18 years" in the same box. Do not quote it as a ciprofloxacin dose.
+
+[NOTE] "30/mg/day" is a misprint in both editions. It is probably 30 mg/kg/day (unsure); TOP gives 5 mg/kg three times a day, which is 15 mg/kg/day."""
             },
             {
                 "title": "3. Table 10.15: Actions",
@@ -783,13 +786,13 @@ The chapters give a mode of action, not a one-line definition, for each drug."""
 3. **Superinfection:** candidiasis.
 4. **Organ toxicity:** liver (erythromycin), kidney (cephalexin, metronidazole), blood (cotrimoxazole, metronidazole).
 5. **Electrolytes:** hyperkalemia with amoxicillin and clavulanate potassium.
-6. **Teeth:** staining by tetracycline *(TPD Reference, p821)*.
+6. **Teeth:** staining by tetracycline *(TPD4 Reference, p884)*.
 7. **Resistance** *(TOP p536; TPD p822)*."""
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Every 8 hours:** amoxicillin. **Every 6 hours:** erythromycin. **Once a day:** azithromycin *(TPD p823)*.
-* **Catch question:** co-amoxiclav 8 hourly or 12 hourly? TPD gives 12 hours at 25-45 mg/kg/day, TOP gives 8 hours at 20-40 *(TPD p823; TOP p538)*.
+                "content": """* **Every 8 hours:** amoxicillin. **Every 6 hours:** erythromycin. **Once a day:** azithromycin *(TPD4 p885; child line TPD p823)*.
+* **Catch question:** co-amoxiclav 8 hourly or 12 hourly? TPD4 gives 12 hours at 25-45 mg/kg/day, TOP gives 8 hours at 20-40 *(TPD4 p885; TOP p538)*.
 * **Catch question:** why does metronidazole act only on anaerobes? They reduce its nitro group to the active form *(TOP p539)*.
 * **Catch question:** which antibiotic is dangerous with alcohol? Metronidazole *(TOP p539)*.
 * **Catch question:** cephalexin in a penicillin allergic child? TOP lists it as a contraindication *(TOP p539)*."""
@@ -801,7 +804,7 @@ The chapters give a mode of action, not a one-line definition, for each drug."""
         ],
         "comparisons": [
             {
-                "title": "Amoxicillin versus Erythromycin versus Metronidazole (TPD p823; TOP p538-539)",
+                "title": "Amoxicillin versus Erythromycin versus Metronidazole (TPD4 p885; TOP p538-539)",
                 "headers": ["Feature", "Amoxicillin", "Erythromycin", "Metronidazole"],
                 "rows": [
                     ["Acts on", "Cell wall", "50S ribosome", "DNA of anaerobes"],
@@ -811,8 +814,8 @@ The chapters give a mode of action, not a one-line definition, for each drug."""
                 ]
             },
             {
-                "title": "Where the Two Books Differ on Doses (TPD p823; TOP p538-539)",
-                "headers": ["Drug", "TPD Reference", "TOP Reference"],
+                "title": "Where the Two Books Differ on Doses (TPD4 p885; TOP p538-539)",
+                "headers": ["Drug", "TPD4 Reference", "TOP Reference"],
                 "rows": [
                     ["Amoxicillin + clavulanate", "25-45 mg/kg/day, 12 hourly", "20-40 mg/kg/day, 8 hourly"],
                     ["Cephalexin", "25-100 mg/kg/day, 6-8 hourly", "50-100 mg/kg/day, 6 hourly"],
@@ -822,14 +825,14 @@ The chapters give a mode of action, not a one-line definition, for each drug."""
         ],
         "must_draw": "One bacterial cell with arrows for the site of action of penicillins and cephalexin, erythromycin, cotrimoxazole and metronidazole, with the child dose of each.",
         "viva_questions": [
-            "Child dose of amoxicillin? (Answer: 20-40 mg/kg/day in divided doses every 8 hours [TPD p823; TOP p538].)",
-            "Child dose of co-amoxiclav? (Answer: 25-45 mg/kg/day every 12 hours [TPD p823]; 20-40 mg/kg/day every 8 hours [TOP p538].)",
-            "Child dose of azithromycin? (Answer: 5-12 mg/kg once a day, maximum 500 mg/day [TPD p823].)",
-            "Child dose of erythromycin? (Answer: 30-50 mg/kg/day every 6 hours [TPD p823; TOP p539].)",
-            "Child dose of cefixime? (Answer: 8 mg/kg/day in 2 divided doses [TPD p823].)",
-            "From what age may doxycycline be given? (Answer: 8 years or older [TPD p823].)",
-            "Below what age is ciprofloxacin avoided? (Answer: 18 years [TPD p823].)",
-            "Dose of metronidazole with amoxicillin in aggressive oral infections? (Answer: 250 mg three times a day for 7-10 days [TPD p823].)",
+            "Child dose of amoxicillin? (Answer: 20-40 mg/kg/day in divided doses every 8 hours [TPD4 p885; TOP p538].)",
+            "Child dose of co-amoxiclav? (Answer: 25-45 mg/kg/day every 12 hours [TPD4 p885]; 20-40 mg/kg/day every 8 hours [TOP p538].)",
+            "Child dose of azithromycin? (Answer: 5-12 mg/kg once a day, maximum 500 mg/day [TPD p823]; the 4th edition prints this line in the ciprofloxacin row [TPD4 p885].)",
+            "Child dose of erythromycin? (Answer: 30-50 mg/kg/day every 6 hours [TPD4 p885; TOP p539].)",
+            "Child dose of cefixime? (Answer: 8 mg/kg/day in 2 divided doses [TPD4 p885].)",
+            "From what age may doxycycline be given? (Answer: 8 years or older [TPD4 p885].)",
+            "Below what age is ciprofloxacin avoided? (Answer: 18 years [TPD4 p885].)",
+            "Dose of metronidazole with amoxicillin in aggressive oral infections? (Answer: 250 mg three times a day for 7-10 days [TPD4 p885].)",
             "How do penicillins act? (Answer: They interfere with cell wall replication, so the cell swells and bursts [TOP p538].)",
             "How does erythromycin act? (Answer: It binds to the 50S ribosomal subunit and suppresses protein synthesis [TOP p539].)",
             "How does cotrimoxazole act? (Answer: It blocks two consecutive steps of folic acid dependent synthesis: PABA antagonism and tetrahydrofolic acid [TOP p539].)",
