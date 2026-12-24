@@ -128,8 +128,8 @@ CHAPTERS = [
             "Pulp necrosis after intrusion of a permanent incisor? (Answer: 100 percent with closed apices, 62.5 percent with open apices; Andreasen [TPD4 p832].)",
             "Commonest mandibular fracture site in children? (Answer: Condyle, bilateral in about 20 percent [TPD4 p845].)",
             "Fluid bolus for shock in a traumatized child? (Answer: 20 mL/kg warm crystalloid [TPD4 p847].)",
-            "Psychodynamic theories with years? (Answer: Freud 1905, Piaget 1952, Erikson 1963 [TPD p183].)",
-            "Four types of operant conditioning? (Answer: Positive reinforcement, negative reinforcement, omission, punishment [TPD p196].)",
+            "Psychodynamic theories with years? (Answer: Freud 1905, Piaget 1952, Erikson 1963 [TPD4 p218].)",
+            "Four types of operant conditioning? (Answer: Positive reinforcement, negative reinforcement, omission, punishment [TPD4 p230].)",
             "Five factors of dental fear? (Answer: Pain or its anticipation, betrayal, loss of control, the unknown, intrusion [TPD p202-204].)",
             "Four types of cry (Elsbach 1963)? (Answer: Obstinate, frightened, hurt, compensatory [TOP p137-138].)",
             "MDAS range and cut off? (Answer: 5-25; 19 or above [TPD p210].)",
@@ -311,13 +311,13 @@ CHAPTERS = [
                 "title": "5. Master Matrix: Child Psychology (Chapter 18)",
                 "content": """| Theory | Author (year) | Core idea | Numbers / stages |
 | :--- | :--- | :--- | :--- |
-| **Psychosexual** | Freud 1905; triad 1923 | Id (pleasure), ego (reality), superego (conscience) | Oral 0-1.5, anal 1.5-3, urethral 3-4, phallic 4-5, latency 5-puberty, genital (TPD p185-187) |
-| **Psychosocial** | Erikson 1950 (book) / 1963 | Eight crises of developmental tasks | Trust 0-1, autonomy 1-2, initiative 2-6, industry 6-12, identity 12-18 (TPD p188-190) |
-| **Cognitive** | Piaget 1952 | Assimilation, accommodation, equilibration | Sensorimotor 0-2, preoperational 2-7, concrete 7-11, formal 11+ (TPD); 2-6, 6-12, 11-15 (TOP) |
-| **Classical conditioning** | Pavlov 1927 | Learning by association | Acquisition, generalization, extinction, discrimination (TPD p195) |
-| **Operant conditioning** | Skinner 1938 | Consequence shapes behavior | +R, -R increase; omission, punishment decrease (TPD p196) |
-| **Social learning** | Bandura 1963 | Modeling and reinforcement | Attention, retention, reproduction, motivation (TPD p197) |
-| **Hierarchy of needs** | Maslow 1943 paper / 1954 | Five-level pyramid | Physiologic, safety, belonging, esteem, self-actualization (TPD p197-198) |
+| **Psychosexual** | Freud 1905; triad 1923 | Id (pleasure), ego (reality), superego (conscience) | Oral 0-1.5, anal 1.5-3, urethral 3-4, phallic 4-5, latency 5-puberty, genital (TPD4 p220-222) |
+| **Psychosocial** | Erikson 1950 (book) / 1963 | Eight crises of developmental tasks | Trust 0-1, autonomy 1-2, initiative 2-6, industry 6-12, identity 12-18 (TPD4 p223-224) |
+| **Cognitive** | Piaget 1952 | Assimilation, accommodation, equilibration | Sensorimotor 0-2, preoperational 2-7, concrete 7-11, formal 11+ (TPD4); 2-6, 6-12, 11-15 (TOP) |
+| **Classical conditioning** | Pavlov 1927 | Learning by association | Acquisition, generalization, extinction, discrimination (TPD4 p229) |
+| **Operant conditioning** | Skinner 1938 | Consequence shapes behavior | +R, -R increase; omission, punishment decrease (TPD4 p230) |
+| **Social learning** | Bandura 1963 | Modeling and reinforcement | Attention, retention, reproduction, motivation (TPD4 p231) |
+| **Hierarchy of needs** | Maslow 1943 paper / 1954 | Five-level pyramid | Physiologic, safety, belonging, esteem, self-actualization (TPD4 p231-232) |
 | **Object relations** | Mahler 1933 (TOP) | Separation-individualisation | 5-10, 10-16, 16-24, 24-36 months (TOP p132-133) |"""
             },
             {

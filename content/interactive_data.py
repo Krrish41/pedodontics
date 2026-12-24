@@ -4599,7 +4599,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch18_piaget": {
-        "title": "Piaget's Stages of Cognitive Development Explorer (TPD p192-194; TOP p134)",
+        "title": "Piaget's Stages of Cognitive Development Explorer (TPD4 p226-228; TOP p134)",
         "types": [
             {
                 "name": "Sensorimotor",
@@ -4628,7 +4628,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch18_learning_theories": {
-        "title": "Operant Conditioning Types Explorer (TPD p196; TOP p133)",
+        "title": "Operant Conditioning Types Explorer (TPD4 p230; TOP p133)",
         "types": [
             {
                 "name": "Positive Reinforcement",
@@ -6854,14 +6854,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Child Cries at the Sight of Any White Coat",
         "clue": "A 4-year-old who had painful injections in hospital starts crying the moment the dentist in a white coat walks in, before anything is done.",
         "diagnosis": "Classical conditioning with generalization (Pavlov).",
-        "viva_pearl": "Extinguished by subsequent visits without unpleasant experience; discrimination follows (TPD p195-196)."
+        "viva_pearl": "Extinguished by subsequent visits without unpleasant experience; discrimination follows (TPD4 p229-230)."
     },
     {
         "id": "spot_ch18_glass_water",
         "title": "Says the Tall Glass Holds More Water",
         "clue": "A 5-year-old watches equal water poured into a tall narrow glass and insists the tall glass now has more.",
         "diagnosis": "Preoperational stage (Piaget) - no conservation, dominated by sensory impressions.",
-        "viva_pearl": "Explain simply: 'brushing makes your teeth white and smooth'; use animism such as 'Whistling Willie' (TPD p193)."
+        "viva_pearl": "Explain simply: 'brushing makes your teeth white and smooth'; use animism such as 'Whistling Willie' (TPD4 p227)."
     },
     {
         "id": "spot_ch54_leathery_dentin",
@@ -9457,7 +9457,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_freud_erikson",
-        "title": "Freud versus Erikson (TPD p184-191; TOP p135)",
+        "title": "Freud versus Erikson (TPD4 p219-224; TOP p135)",
         "table": [
             ["Basis", "Freud: psychosexual, libido, erogenous zones", "Erikson: psychosocial, developmental tasks"],
             ["Stages", "Freud: five (urethral added in TPD)", "Erikson: eight, whole life"],
@@ -9466,7 +9466,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_classical_operant",
-        "title": "Classical versus Operant Conditioning (TPD p194-196)",
+        "title": "Classical versus Operant Conditioning (TPD4 p228-230)",
         "table": [
             ["Author", "Classical: Pavlov 1927", "Operant: Skinner 1938"],
             ["Learning", "Classical: association of stimuli", "Operant: consequences of behavior"],

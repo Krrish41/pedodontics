@@ -710,7 +710,7 @@ def _box(x, y, w, h, col, lines, size=11):
 
 
 def _svg_ch18_theory_tree():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CLASSIFICATION OF THEORIES OF CHILD PSYCHOLOGY (TPD p183; TOP p129, p132)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CLASSIFICATION OF THEORIES OF CHILD PSYCHOLOGY (TPD4 p218; TOP p129, p132)")]
     p.append(_box(310, 56, 200, 46, "#f43f5e", [("THEORIES OF", "#fda4af", True), ("CHILD PSYCHOLOGY", "#fda4af", True)], 12))
     p.append('<path d="M410 102 L410 126 L210 126 L210 148 M410 126 L610 126 L610 148" fill="none" stroke="#94a3b8" stroke-width="2"/>')
     p.append(_box(90, 148, 240, 44, "#fbbf24", [("1. PSYCHODYNAMIC", "#fbbf24", True), ("theories", "#e2e8f0", False)], 12))
@@ -726,12 +726,12 @@ def _svg_ch18_theory_tree():
         p.append(f'<line x1="610" y1="{y - 20}" x2="610" y2="{y}" stroke="#94a3b8"/>')
         p.append(_box(510, y, 200, 44, "#38bdf8", [(a, "#e2e8f0", True), (b, "#94a3b8", False)]))
     p.append(_box(110, 392, 200, 44, "#34d399", [("Object relations (TOP only)", "#e2e8f0", True), ("Mahler 1933", "#94a3b8", False)]))
-    p.append('<text x="410" y="456" fill="#94a3b8" font-size="10" text-anchor="middle">TOP calls group 2 "Behavioural theories"; Erikson dated 1950 by his book, Maslow 1943 by his paper (TPD p188, p197)</text></svg>')
+    p.append('<text x="410" y="456" fill="#94a3b8" font-size="10" text-anchor="middle">TOP calls group 2 "Behavioural theories"; Erikson dated 1950 by his book, Maslow 1943 by his paper (TPD4 p223, p231)</text></svg>')
     return "".join(p)
 
 
 def _svg_ch18_iceberg():
-    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="FREUD: THE ICEBERG AND THE PSYCHIC TRIAD (TPD p184-185; TOP p129)") + '''
+    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="FREUD: THE ICEBERG AND THE PSYCHIC TRIAD (TPD4 p219-220; TOP p129)") + '''
             <rect x="24" y="150" width="500" height="300" fill="#0c2a4a" opacity="0.7"/>
             <line x1="24" y1="150" x2="524" y2="150" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6,4"/>
             <text x="500" y="144" fill="#38bdf8" font-size="10" text-anchor="end">Water line</text>
@@ -772,7 +772,7 @@ def _svg_ch18_erikson():
              ("Initiative vs Guilt", "2-6 (TOP 4-5)", "Exploratory first visit"), ("Industry vs Inferiority", "6-12", "Attainable goals"),
              ("Identity vs Role confusion", "12-18 (TOP 13-18)", "For him, not to him"), ("Intimacy vs Isolation", "19-40 (TOP 19-25)", "Esthetic, ortho"),
              ("Generativity vs Stagnation", "40-65 (TOP 26-50)", ""), ("Integrity vs Despair", "65+ (TOP 50+)", "")]
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="ERIKSON: EIGHT PSYCHOSOCIAL CRISES (TPD p188-191; TOP p135)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="ERIKSON: EIGHT PSYCHOSOCIAL CRISES (TPD4 p223-224; TOP p135)")]
     for i, (c, a, d) in enumerate(steps):
         x = 24 + i * 98
         y = 400 - i * 42
@@ -785,14 +785,14 @@ def _svg_ch18_erikson():
         p.append(f'<text x="{x + 48}" y="{y - 6}" fill="#fbbf24" font-size="9" text-anchor="middle">{a}</text>')
         if d:
             p.append(f'<text x="{x + 48}" y="{y + 32}" fill="#94a3b8" font-size="8.5" text-anchor="middle">{d}</text>')
-    p.append('<text x="410" y="464" fill="#94a3b8" font-size="10" text-anchor="middle">Ages in years from the TPD text; TOP Table 4.4 in brackets. Red steps carry the dental applications.</text></svg>')
+    p.append('<text x="410" y="464" fill="#94a3b8" font-size="10" text-anchor="middle">Ages in years from the TPD4 text; TOP Table 4.4 in brackets. Red steps carry the dental applications.</text></svg>')
     return "".join(p)
 
 
 def _svg_ch18_piaget():
     stages = [("SENSORIMOTOR", "0-2 y (TOP 0-2)", "Object permanence", "#34d399"), ("PREOPERATIONAL", "2-7 y (TOP 2-6)", "Animism, no conservation", "#fbbf24"),
               ("CONCRETE OPERATIONAL", "7-11 y (TOP 6-12)", "Conservation, reversibility", "#38bdf8"), ("FORMAL OPERATIONAL", "11+ y (TOP 11-15)", "Abstract reasoning", "#f43f5e")]
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PIAGET: STAGES AND THE GLASS WATER EXPERIMENT (TPD p192-194; TOP p134)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PIAGET: STAGES AND THE GLASS WATER EXPERIMENT (TPD4 p226-228; TOP p134)")]
     for i, (n, a, f, col) in enumerate(stages):
         x = 24 + i * 194
         p.append(_box(x, 56, 186, 78, col, [(n, col, True), (a, "#e2e8f0", False), (f, "#94a3b8", False)], 11))
@@ -815,7 +815,7 @@ def _svg_ch18_piaget():
 
 
 def _svg_ch18_conditioning():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CLASSICAL CONDITIONING AND OPERANT TYPES (TPD p195-196; TOP p132-133)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CLASSICAL CONDITIONING AND OPERANT TYPES (TPD4 p229-230; TOP p132-133)")]
     p.append('<rect x="24" y="50" width="420" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>')
     p.append('<text x="234" y="76" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">A. PAVLOV (1927): BELL-DOG</text>')
     rows = [("Food (US)", "Salivation (UR)"), ("Bell alone (NS)", "No response"), ("Bell + food", "Salivation (UR)"), ("Bell alone (CS)", "Salivation (CR)")]
@@ -847,7 +847,7 @@ def _svg_ch18_maslow():
     tiers = [("SELF-ACTUALIZATION", "passion or mission; very few reach it", "#f43f5e"), ("ESTEEM", "self-respect, competence, appreciation", "#fb7185"),
              ("LOVE AND BELONGING", "affection of parents, peers; inclusion", "#fbbf24"), ("SAFETY", "protection, stability, pain avoidance", "#38bdf8"),
              ("PHYSIOLOGIC", "food, water, air, sleep, clothing", "#34d399")]
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="MASLOW: HIERARCHY OF NEEDS (TPD p197-198; TOP p135)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="MASLOW: HIERARCHY OF NEEDS (TPD4 p231-232; TOP p135)")]
     for i, (n, d, col) in enumerate(tiers):
         y = 60 + i * 76
         half_top = 30 + i * 62
@@ -14721,32 +14721,32 @@ FLASHCARDS = {
         {"q": "Steps of the reality approach?", "a": "Grant reality of symptoms; explore thoroughly; positive assurance; admit not knowing all answers; search for psychological treatment (TPD p204-205)."}
     ],
     "behav_ch18_definitions_theories": [
-        {"q": "Define child psychology.", "a": "The science that deals with the mental power or an interaction through (TPD) / between (TOP) the conscious and subconscious element in a child (TPD p182; TOP p128)."},
+        {"q": "Define child psychology.", "a": "The science that deals with the mental power or an interaction through (TPD4) / between (TOP) the conscious and subconscious element in a child (TPD4 p217; TOP p128)."},
         {"q": "Define behaviour management (Wright 1975).", "a": "The means by which the dental health team effectively and efficiently performs treatment for a child and simultaneously instills a positive dental attitude in the child (TOP p128)."},
-        {"q": "Two groups of child psychology theories?", "a": "Psychodynamic (Freud, Piaget, Erikson) and learning / behavioural (Pavlov, Skinner, Maslow, Bandura) (TPD p183)."}
+        {"q": "Two groups of child psychology theories?", "a": "Psychodynamic (Freud, Piaget, Erikson) and learning / behavioural (Pavlov, Skinner, Maslow, Bandura) (TPD4 p218)."}
     ],
     "behav_ch18_freud": [
-        {"q": "Psychic triad and governing principles?", "a": "Id - pleasure; ego - reality; superego - conscience (TPD p185)."},
-        {"q": "Freud's stages with TPD ages?", "a": "Oral 0-1.5, anal 1.5-3, urethral 3-4, phallic 4-5, latency 5-puberty, genital puberty on (TPD p185-187)."},
-        {"q": "Symptoms of oral fixation?", "a": "Smoking, nail biting, drinking, sarcasm (TPD p185)."}
+        {"q": "Psychic triad and governing principles?", "a": "Id - pleasure; ego - reality; superego - conscience (TPD4 p220)."},
+        {"q": "Freud's stages with TPD4 ages?", "a": "Oral 0-1.5, anal 1.5-3, urethral 3-4, phallic 4-5, latency 5-puberty, genital puberty on (TPD4 p220-222)."},
+        {"q": "Symptoms of oral fixation?", "a": "Smoking, nail biting, drinking, sarcasm (TPD4 p220)."}
     ],
     "behav_ch18_erikson": [
-        {"q": "Erikson's first four crises?", "a": "Trust vs mistrust, autonomy vs doubt, initiative vs guilt, industry vs inferiority (TPD p188-189)."},
-        {"q": "Stage of the first dental visit?", "a": "Initiative vs guilt - exploratory visit with little work (TPD p189)."},
-        {"q": "Adolescent rule for orthodontics?", "a": "Treat if the child wants it; done for him, not to him (TPD p190)."}
+        {"q": "Erikson's first four crises?", "a": "Trust vs mistrust, autonomy vs doubt, initiative vs guilt, industry vs inferiority (TPD4 p223-224)."},
+        {"q": "Stage of the first dental visit?", "a": "Initiative vs guilt - exploratory visit with little work (TPD4 p224)."},
+        {"q": "Adolescent rule for orthodontics?", "a": "Treat if the child wants it; done for him, not to him (TPD4 p224)."}
     ],
     "behav_ch18_piaget": [
-        {"q": "Piaget's stages (TPD)?", "a": "Sensorimotor 0-2, preoperational 2-7, concrete 7-11, formal beyond 11 (TPD p192)."},
-        {"q": "Assimilation vs accommodation?", "a": "Fitting new information into existing schemas vs altering schemas (TPD p191-192)."},
-        {"q": "Three areas of focus in the preoperational stage?", "a": "Constructivism, cognitive equilibrium, animism (TPD p193)."}
+        {"q": "Piaget's stages (TPD4)?", "a": "Sensorimotor 0-2, preoperational 2-7, concrete 7-11, formal beyond 11 (TPD4 p226)."},
+        {"q": "Assimilation vs accommodation?", "a": "Fitting new information into existing schemas vs altering schemas (TPD4 p225-226)."},
+        {"q": "Three areas of focus in the preoperational stage?", "a": "Constructivism, cognitive equilibrium, animism (TPD4 p227)."}
     ],
     "behav_ch18_learning_theories": [
-        {"q": "Principles of classical conditioning?", "a": "Acquisition, generalization, extinction, discrimination (TPD p195)."},
-        {"q": "Four types of operant conditioning?", "a": "Positive reinforcement, negative reinforcement, omission (time out), punishment (TPD p196)."},
-        {"q": "Processes of modeling (Bandura)?", "a": "Attentional, retention, motoric reproduction, reinforcement and motivation (TPD p197)."}
+        {"q": "Principles of classical conditioning?", "a": "Acquisition, generalization, extinction, discrimination (TPD4 p229)."},
+        {"q": "Four types of operant conditioning?", "a": "Positive reinforcement, negative reinforcement, omission (time out), punishment (TPD4 p230)."},
+        {"q": "Processes of modeling (Bandura)?", "a": "Attentional, retention, motoric reproduction, reinforcement and motivation (TPD4 p231)."}
     ],
     "behav_ch18_maslow_mahler": [
-        {"q": "Maslow's five levels?", "a": "Physiologic, safety, love and belonging, esteem, self-actualization (TPD p197-198)."},
+        {"q": "Maslow's five levels?", "a": "Physiologic, safety, love and belonging, esteem, self-actualization (TPD4 p231-232)."},
         {"q": "Mahler's separation-individualisation subphases?", "a": "Differentiation 5-10, practicing 10-16, rapprochement 16-24, consolidation 24-36 months (TOP p132-133)."},
         {"q": "Characteristic anxiety of differentiation?", "a": "Stranger anxiety (TOP p133)."}
     ],
