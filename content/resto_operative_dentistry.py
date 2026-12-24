@@ -2,7 +2,7 @@
 """
 Pedodontics Pro - Section 9: Restorative Dentistry
 Chapter 44: Pediatric Operative Dentistry
-Sources: TPD Reference Ch 44 (PDF p536-552) merged with TOP Reference 7.1 to 7.3 (PDF p280-298).
+Sources: TPD4 Reference Ch 44 (PDF p575-591) merged with TOP Reference 7.1 to 7.3 (PDF p280-298).
 
 Essay topics:
 1. Operative Dentistry, Importance of Primary Teeth and Differences from Permanent Teeth
@@ -22,12 +22,12 @@ CHAPTERS = [
         "category": "Restorative Dentistry",
         "reading_time": "11 min read",
         "key_points": [
-            "Operative dentistry deals with defects of teeth that do not require full coverage restorations for correction (TPD Reference, p536).",
-            "GV Black outlined the cavity preparation steps for permanent teeth in 1924, as printed in TPD (p536).",
-            "Primary enamel is thin and even, about 1 mm; permanent enamel is about 2 to 3 mm (TPD p537; TOP Reference p281).",
-            "Cervical enamel rods slope occlusally in primary teeth and gingivally in permanent teeth (TPD p537; TOP p281).",
-            "Pulp chamber is large and pulp horns are high, especially the mesial horn of the primary first molar (TPD p537).",
-            "Accessory canals open in the furcation in primary teeth and at the root apices in permanent teeth (TPD p537).",
+            "Operative dentistry deals with defects of teeth that do not require full coverage restorations for correction (TPD4 Reference, p575).",
+            "GV Black outlined the cavity preparation steps for permanent teeth in 1924, as printed in TPD4 (p575).",
+            "Primary enamel is thin and even, about 1 mm; permanent enamel is about 2 to 3 mm (TPD4 p576; TOP Reference p281).",
+            "Cervical enamel rods slope occlusally in primary teeth and gingivally in permanent teeth (TPD4 p576; TOP p281).",
+            "Pulp chamber is large and pulp horns are high, especially the mesial horn of the primary first molar (TPD4 p576).",
+            "Accessory canals open in the furcation in primary teeth and at the root apices in permanent teeth (TPD4 p576).",
             "Mandibular first primary molar does not resemble any other tooth (TOP p281)."
         ],
         "clinical_pearl": "Every change in primary cavity design comes from four facts: thin enamel, large pulp with high horns, broad flat contacts and a narrow occlusal table (TOP p295).",
@@ -35,29 +35,29 @@ CHAPTERS = [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Differentiate between primary and permanent teeth (*TPD questionnaire, p552*). Add the clinical importance of each difference.
-* **Short Notes (5 Marks each):** (a) Define operative dentistry and give the importance of primary teeth (*TPD questionnaire, p552*); (b) Functions of deciduous teeth (*TOP self-assessment, p284*); (c) Pulpal differences between primary and permanent teeth.
+* **Long Essay (15 Marks):** Differentiate between primary and permanent teeth (*TPD4 questionnaire, p591*). Add the clinical importance of each difference.
+* **Short Notes (5 Marks each):** (a) Define operative dentistry and give the importance of primary teeth (*TPD4 questionnaire, p591*); (b) Functions of deciduous teeth (*TOP self-assessment, p284*); (c) Pulpal differences between primary and permanent teeth.
 * **Brief Answers (2 Marks each):** (1) Enamel rod direction at the cervix; (2) Neonatal line; (3) Why primary teeth are called milk teeth; (4) Localization of infection in primary teeth (*TOP self-assessment, p284*); (5) Site of accessory canals."""
             },
             {
                 "title": "2. Definition",
-                "content": """* **Operative dentistry (TPD Reference, p536):** "Operative dentistry is the art and science of the diagnosis, treatment and prognosis of defects of teeth that do not require full coverage restorations for correction. Such treatment should result in the restoration of proper tooth form, function and esthetics while maintaining the physiologic integrity of the teeth in harmonious relationship with the adjacent hard and soft tissues, all of which should enhance the general health and welfare of the patient."
-* **Pediatric operative dentistry** is "a dynamic combination of ever improving materials and new techniques" *(TPD p536)*.
-* **GV Black, 1924:** outlined several steps for preparing carious permanent teeth for amalgam. The same steps are used in primary teeth, slightly modified *(TPD p536)*."""
+                "content": """* **Operative dentistry (TPD4 Reference, p575):** "Operative dentistry is the art and science of the diagnosis, treatment, and prognosis of defects of teeth that do not require full coverage restorations for correction. Such treatment should result in the restoration of proper tooth form, function, and esthetics while maintaining the physiologic integrity of the teeth in harmonious relationship with the adjacent hard and soft tissues, all of which should enhance the general health and welfare of the patient."
+* **Pediatric operative dentistry** is "a dynamic combination of ever improving materials and new techniques" *(TPD4 p575)*.
+* **GV Black, 1924:** outlined several steps for preparing carious permanent teeth for amalgam. The same steps are used in primary teeth, slightly modified *(TPD4 p575)*."""
             },
             {
                 "title": "3. Importance of Primary Teeth",
                 "content": """| Function | Detail | Source |
 | :--- | :--- | :--- |
-| **Mastication** | Help in mastication | TPD p536; TOP p280 |
-| **Speech** | Loss of maxillary primary anteriors **before 3 years** impairs speech, and this may last into later life | TPD p536 |
-| **Appearance** | Maintain and improve esthetics | TPD p536; TOP p280 |
-| **Arch length** | Maintained | TPD p536; TOP p280 |
-| **Habits** | Prevent abnormal habits such as tongue thrusting | TPD p536 |
-| **Psychology** | Prevent the effects of premature tooth loss | TPD p536 |
+| **Mastication** | Help in mastication | TPD4 p577; TOP p280 |
+| **Speech** | Loss of maxillary primary anteriors **before 3 years** impairs speech, and this may last into later life | TPD4 p577 |
+| **Appearance** | Maintain and improve esthetics | TPD4 p577; TOP p280 |
+| **Arch length** | Maintained | TPD4 p577; TOP p280 |
+| **Habits** | Prevent abnormal habits such as tongue thrusting | TPD4 p577 |
+| **Psychology** | Prevent the effects of premature tooth loss | TPD4 p577 |
 | **Oral health** | Healthy oral environment, free of pain | TOP p280 |
 
-* Substandard care on the ground that primary teeth will exfoliate is **not excusable**: it ignores how long the restoration must serve and the value of the teeth in arch integrity. Neglect also sends the wrong message that teeth are not important *(TPD p536)*.
+* Substandard care on the ground that primary teeth will exfoliate is **not excusable**: it ignores how long the restoration must serve and the value of the teeth in arch integrity. Neglect also sends the wrong message that teeth are not important *(TPD4 p575)*.
 * Primary teeth are restored and preserved until **normal exfoliation** *(TOP p280)*.
 * In children the problems multiply rapidly and crowns are small, so treat at the **earliest possible moment** *(TOP p280)*.
 
@@ -68,73 +68,74 @@ CHAPTERS = [
             },
             {
                 "title": "4. General and Crown Differences",
-                "content": """TPD rows are from Table 44.1 *(p537)*; TOP rows are from Table 7.1 *(p281-282, read from page images)*.
+                "content": """TPD4 rows are from Table 44.1 *(p576-577)*; TOP rows are from Table 7.1 *(p281-282, read from page images)*.
 
 | Feature | Primary | Permanent | Source |
 | :--- | :--- | :--- | :--- |
-| **Number** | 20: 2 incisors, 1 canine, 2 molars per quadrant | 32: 2 incisors, 1 canine, 2 premolars, 3 molars per quadrant | TPD; TOP |
-| **Premolars, third molar** | Absent; only two molars | 8 premolars; third molar present | TPD |
+| **Number** | 20: 2 incisors, 1 canine, 2 molars per quadrant | 32: 2 incisors, 1 canine, 2 premolars, 3 molars per quadrant | TPD4; TOP |
+| **Premolars, third molar** | Absent; only two molars | 8 premolars; third molar present | TPD4 |
 | **Duration** | 6 months to 5 1/2 years | 6 years onwards | TOP |
-| **Colour** | White; bluish or milky white | Less white; grayish or yellowish white | TPD; TOP |
+| **Colour** | White; bluish or milky white | Less white; grayish or yellowish white | TPD4; TOP |
 | **Size** | Smaller in all dimensions; exposed area about **one-half** | Larger | TOP |
-| **Crown shape** | More bulbous; bell shaped molars | Less bulbous | TPD; TOP |
-| **Proportion** | Wider mesiodistally than cervico-occlusally: cup shaped anteriors, squat molars | Longer cervico-occlusally | TPD; TOP |
+| **Crown shape** | More bulbous; bell shaped molars | Less bulbous | TPD4; TOP |
+| **Proportion** | Wider mesiodistally than cervico-occlusally: cup shaped anteriors, squat molars | Longer cervico-occlusally | TPD4; TOP |
 | **Cuspids** | Slender, more conical | Less conical | TOP |
 | **Cervical ridges** | More pronounced, especially buccal of first primary molar | Flatter | TOP |
-| **Neck** | Marked constriction | Less constriction | TPD; TOP |
-| **Contact** | Broad, flat **area**, situated gingivally | Contact **point**, situated occlusally | TPD; TOP |
-| **Buccal and lingual surfaces** | Flat; converge occlusally, most in the first molar | Rounded; little convergence | TPD; TOP |
-| **Occlusal table** | Narrow | Wider | TPD; TOP |
+| **Neck** | Marked constriction | Less constriction | TPD4; TOP |
+| **Contact** | Broad, flat **area**, situated gingivally | Contact **point**, situated occlusally | TPD4; TOP |
+| **Buccal and lingual surfaces** | Flat; converge occlusally, most in the first molar | Rounded; little convergence | TPD4; TOP |
+| **Occlusal table** | Narrow | Wider | TPD4; TOP |
 | **Occlusal plane** | Relatively flat | More curved | TOP |
 | **Supplemental grooves** | More | Less | TOP |
-| **Mamelons** | Absent | Present on newly erupted incisors | TPD; TOP |
+| **Mamelons** | Absent | Present on newly erupted incisors | TPD4; TOP |
 | **First and second molar** | First molar smaller than second | First molar larger than second | TOP |
-| **Attrition** | More | Less | TPD |
-| **Enamel** | Thin, consistent depth, about **1 mm** | Thicker, varying depth; about **2 to 3 mm** | TPD; TOP |
-| **Enamel cap** | Ends in a marked ridge | Ends in a feather-edge | TPD |
-| **Cervical enamel rods** | Slope **occlusally** | Slope **gingivally** | TPD; TOP |
-| **Dentinoenamel junction** | Flat (row 19) | Scalloped | TPD |
-| **Covering of pulp** | Less tooth structure | More enamel and dentin | TPD; TOP |
+| **Attrition** | More | Less | TPD4 |
+| **Enamel** | Thin, consistent depth, about **1 mm** | Thicker, varying depth; about **2 to 3 mm** | TPD4; TOP |
+| **Enamel cap** | Ends in a marked ridge | Ends in a feather-edge | TPD4 |
+| **Cervical enamel rods** | Slope **occlusally** | Slope **gingivally** | TPD4; TOP |
+| **Dentinoenamel junction** | Flat (row 19) | Scalloped | TPD4 |
+| **Covering of pulp** | Less tooth structure | More enamel and dentin | TPD4; TOP |
 
-* **Print point:** TPD row 7 calls the primary enamel-dentin junction "more sinuous" with an abrupt end, while row 19 calls it flat. Both are printed on p537.
+* **Print point:** TPD4 row 7 calls the primary enamel-dentin junction "more sinuous" with an abrupt end, while row 19 calls it flat. Both are printed on p576.
 * **Print point:** TOP p281 says primary teeth are called milk teeth because their refractive index is the same as milk, "i.e. 1". The value is kept as printed.
+* **Print point:** row 29 of the permanent column reads "Accessory canals in the primary teeth are located in the root apices" *(TPD4 p576)*. The column shows that permanent teeth are meant.
 * **Only exception to resemblance:** the **mandibular first primary molar** does not resemble any other tooth *(TOP p281)*."""
             },
             {
                 "title": "5. Root and Pulp Differences",
                 "content": """| Feature | Primary | Permanent | Source |
 | :--- | :--- | :--- | :--- |
-| **Roots** | Long and slender for the crown | Short, robust, bulbous | TPD p537; TOP p282 |
+| **Roots** | Long and slender for the crown | Short, robust, bulbous | TPD4 p576; TOP p282 |
 | **Root width** | Narrower mesiodistally | Broader mesiodistally | TOP p282 |
-| **Root trunk** | Short; furcation near the cervix | Larger; furcation more apical | TPD p537; TOP p282 |
-| **Flare** | Divergent, flaring towards the apices to hold the permanent tooth bud | Less divergent, no marked flare | TPD p537; TOP p282 |
-| **Resorption** | Physiologic | Not physiologic; only pathologic | TPD p537; TOP p282 |
-| **Dentin over pulpal wall at occlusal fossa** | Greater | Less | TPD p537; TOP p283 |
-| **Pulp chamber** | Large for the crown | Small | TPD p537; TOP p282 |
+| **Root trunk** | Short; furcation near the cervix | Larger; furcation more apical | TPD4 p576; TOP p282 |
+| **Flare** | Divergent, flaring towards the apices to hold the permanent tooth bud | Less divergent, no marked flare | TPD4 p576; TOP p282 |
+| **Resorption** | Physiologic | Not physiologic; only pathologic | TPD4 p576; TOP p282 |
+| **Dentin over pulpal wall at occlusal fossa** | Greater | Less | TPD4 p576; TOP p283 |
+| **Pulp chamber** | Large for the crown | Small | TPD4 p576; TOP p282 |
 | **Pulp outline** | Follows the DEJ more closely | Less closely | TOP p282 |
-| **Pulp horns** | High, near the surface; mesial nearer than distal | Low, away from the surface | TPD p537; TOP p282 |
+| **Pulp horns** | High, near the surface; mesial nearer than distal | Low, away from the surface | TPD4 p576; TOP p282 |
 | **Cells and vessels** | High, until advanced root resorption | Less | TOP p282 |
 | **Potential for repair** | High | Less | TOP p282 |
-| **Accessory canals** | In the **furcation**; pulp floor porous | At the **root apices**; pulp floor has none | TPD p537; TOP p283 |
-| **Regressive changes** | None seen | Calcifications and pulp stones | TPD p538 |
-| **Root canals** | Ribbon like (Hibbard and Ireland 1957) | See the conflict below | TPD p538; TOP p283 |
+| **Accessory canals** | In the **furcation**; pulp floor porous | At the **root apices**; pulp floor has none | TPD4 p576; TOP p283 |
+| **Regressive changes** | None seen | Calcifications and pulp stones | TPD4 p576 |
+| **Root canals** | Ribbon like (Hibbard and Ireland 1957) | See the conflict below | TPD4 p576; TOP p283 |
 
 * The pulp chamber in both dentitions closely follows the surface shape of the crown *(TOP p282)*.
-* **Books differ on canals:** TPD p538 says permanent canals are "more tortuous and curved". TOP p283 says the primary radicular pulp follows a "thin, tortuous and branching path" and permanent canals are well defined with less branching."""
+* **Books differ on canals:** TPD4 p576 says permanent canals are "more tortuous and curved". TOP p283 says the primary radicular pulp follows a "thin, tortuous and branching path" and permanent canals are well defined with less branching."""
             },
             {
                 "title": "6. Histological and Mineral Differences",
                 "content": """| Feature | Primary | Permanent | Source |
 | :--- | :--- | :--- | :--- |
-| **Cap like zone** of reticular and collagenous fibers | Present | Absent | TPD p538 |
-| **Apical foramen** | Enlarged | Constricted | TPD p538; TOP p283 |
-| **Blood supply and response** | Abundant; typical **inflammatory** reaction | Less; **calcific** response and scarring | TPD p538; TOP p283 |
-| **Nerve endings** | Free nerve endings in the odontoblastic region | Among odontoblasts and beyond predentin | TPD p538; TOP p283 |
-| **Innervation** | Less dense, so less sensitive to operative procedures | Denser, more sensitive | TPD p538; TOP p283 |
-| **Reparative dentin** | More extensive and more irregular | Less | TPD p538; TOP p283 |
-| **Localization of infection** | Poor | Better | TPD p538; TOP p283 |
-| **Mineral content** | Less mineralized; enamel more organic | More mineralized | TPD p537; TOP p283 |
-| **Neonatal line** | All teeth, in enamel and dentin | Only **first permanent molars** | TPD p537; TOP p283 |
+| **Cap like zone** of reticular and collagenous fibers | Present | Absent | TPD4 p576 |
+| **Apical foramen** | Enlarged | Constricted | TPD4 p577; TOP p283 |
+| **Blood supply and response** | Abundant; typical **inflammatory** reaction | Less; **calcific** response and scarring | TPD4 p577; TOP p283 |
+| **Nerve endings** | Free nerve endings in the odontoblastic region | Among odontoblasts and beyond predentin | TPD4 p577; TOP p283 |
+| **Innervation** | Less dense, so less sensitive to operative procedures | Denser, more sensitive | TPD4 p577; TOP p283 |
+| **Reparative dentin** | More extensive and more irregular | Less | TPD4 p577; TOP p283 |
+| **Localization of infection** | Poor | Better | TPD4 p577; TOP p283 |
+| **Mineral content** | Less mineralized; enamel more organic | More mineralized | TPD4 p576; TOP p283 |
+| **Neonatal line** | All teeth, in enamel and dentin | Only **first permanent molars** | TPD4 p576; TOP p283 |
 | **Bands of Retzius** | Less common; may partly explain bluish white enamel | More common | TOP p283 |
 | **Dentinal tubules** | Less regular | More regular | TOP p283 |
 | **Dentin thickness** | Half that of permanent teeth | Full | TOP p283 |
@@ -154,7 +155,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Why no gingival bevel in a primary Class II?** Cervical enamel rods run horizontally or occlusally *(TPD p540)*.
+                "content": """* **Why no gingival bevel in a primary Class II?** Cervical enamel rods run horizontally or occlusally *(TPD4 p579)*.
 * **Why a wide gingival floor?** Contacts are broad and flat *(TOP p295)*.
 * **Why does furcation radiolucency come first in primary molars?** Accessory canals lead directly from the porous pulp floor to the furcation *(TOP p283; the clinical link is extra)*.
 * **Catch question:** which permanent tooth has a neonatal line? The first molar, which mineralizes at birth *(TOP p283)*."""
@@ -189,22 +190,22 @@ CHAPTERS = [
         ],
         "must_draw": "Primary and permanent molar side by side with enamel thickness, cervical rod direction, pulp horns, contact, furcation level, root flare and accessory canals labelled.",
         "viva_questions": [
-            "Define operative dentistry. (Answer: Art and science of diagnosis, treatment and prognosis of defects of teeth that do not require full coverage restorations for correction, restoring form, function and esthetics while maintaining the physiologic integrity of the teeth [TPD p536].)",
-            "Who outlined the steps of cavity preparation? (Answer: GV Black, 1924 [TPD p536].)",
-            "Why does loss of upper primary anteriors before 3 years matter? (Answer: It impairs speech, and this may last [TPD p536].)",
-            "Thickness of primary enamel? (Answer: About 1 mm and consistent [TPD p537; TOP p281].)",
+            "Define operative dentistry. (Answer: Art and science of diagnosis, treatment, and prognosis of defects of teeth that do not require full coverage restorations for correction, restoring form, function and esthetics while maintaining the physiologic integrity of the teeth [TPD4 p575].)",
+            "Who outlined the steps of cavity preparation? (Answer: GV Black, 1924 [TPD4 p575].)",
+            "Why does loss of upper primary anteriors before 3 years matter? (Answer: It impairs speech, and this may last [TPD4 p577].)",
+            "Thickness of primary enamel? (Answer: About 1 mm and consistent [TPD4 p576; TOP p281].)",
             "Thickness of permanent enamel? (Answer: About 2 to 3 mm [TOP p281].)",
-            "Direction of cervical enamel rods in primary teeth? (Answer: Occlusal [TPD p537].)",
+            "Direction of cervical enamel rods in primary teeth? (Answer: Occlusal [TPD4 p576].)",
             "Which primary tooth resembles no other tooth? (Answer: Mandibular first molar [TOP p281].)",
-            "Which pulp horn is highest? (Answer: The mesial horn of the primary first molar [TPD p537].)",
-            "Where are accessory canals in primary teeth? (Answer: In the furcation area [TPD p537].)",
-            "Why are primary teeth less sensitive to cutting? (Answer: Density of innervation is less [TPD p538; TOP p283].)",
-            "How does the primary pulp respond to stimuli? (Answer: By typical inflammation, because of the enlarged foramen and abundant blood supply [TPD p538; TOP p283].)",
-            "Neonatal line in permanent teeth? (Answer: Only in the first molar [TPD p537; TOP p283].)",
+            "Which pulp horn is highest? (Answer: The mesial horn of the primary first molar [TPD4 p576].)",
+            "Where are accessory canals in primary teeth? (Answer: In the furcation area [TPD4 p576].)",
+            "Why are primary teeth less sensitive to cutting? (Answer: Density of innervation is less [TPD4 p577; TOP p283].)",
+            "How does the primary pulp respond to stimuli? (Answer: By typical inflammation, because of the enlarged foramen and abundant blood supply [TPD4 p577; TOP p283].)",
+            "Neonatal line in permanent teeth? (Answer: Only in the first molar [TPD4 p576; TOP p283].)",
             "Who called primary canals ribbon like? (Answer: Hibbard and Ireland, 1957 [TOP p283].)",
             "How long are dentin forming cells active? (Answer: About 360 days in primary and 700 days in permanent teeth [TOP p283].)",
             "Is secondary cementum present in primary teeth? (Answer: No, it is characteristically absent [TOP p284].)",
-            "Why do primary roots flare? (Answer: To accommodate the permanent tooth bud [TPD p537].)"
+            "Why do primary roots flare? (Answer: To accommodate the permanent tooth bud [TPD4 p576].)"
         ]
     },
     {
@@ -214,9 +215,9 @@ CHAPTERS = [
         "category": "Restorative Dentistry",
         "reading_time": "7 min read",
         "key_points": [
-            "Black gave five classes; Class VI is Simon's modification (TPD Reference, p538, p551; TOP Reference, p285).",
-            "Finn modified Black's classes for primary teeth (TPD p538; TOP p286).",
-            "Finn Class II requires access from the occlusal surface (TPD p538).",
+            "Black gave five classes; Class VI is Simon's modification (TPD4 Reference, p577, p590; TOP Reference, p285).",
+            "Finn modified Black's classes for primary teeth (TPD4 p577; TOP p286).",
+            "Finn Class II requires access from the occlusal surface (TPD4 p577).",
             "Sturdevant: simple 1, compound 2, complex more than 2 surfaces (TOP p286).",
             "Baume: pit and fissure, and smooth surface cavities (TOP p286).",
             "Mount and Hume 1998: three sites by four sizes, written as 1.1 to 3.4 (TOP p286)."
@@ -226,13 +227,13 @@ CHAPTERS = [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Classify cavity preparation and give the principles of cavity preparation (*TPD questionnaire, p552*).
+* **Long Essay (15 Marks):** Classify cavity preparation and give the principles of cavity preparation (*TPD4 questionnaire, p591*).
 * **Short Notes (5 Marks each):** (a) Finn's classification of cavities (*TOP self-assessment, p298*); (b) Newer classification based on site and size (*TOP self-assessment, p289*); (c) Components of Black's classification (*TOP self-assessment, p289*).
 * **Brief Answers (2 Marks each):** (1) Class VI cavity; (2) Compound cavity; (3) Baume's classification; (4) What is size 3? (5) Charbeneu's Class VI."""
             },
             {
                 "title": "2. Black's Classification with Simon's Modification",
-                "content": """*(TPD Reference, p536, p538; TOP Reference, p285)*
+                "content": """*(TPD4 Reference, p577; TOP Reference, p285)*
 
 | Class | Lesions |
 | :--- | :--- |
@@ -245,7 +246,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Finn's Modification for Primary Teeth",
-                "content": """*(TPD Reference, p538; TOP Reference, p286)*
+                "content": """*(TPD4 Reference, p577-578; TOP Reference, p286)*
 
 | Class | Cavities |
 | :--- | :--- |
@@ -285,9 +286,9 @@ CHAPTERS = [
 
 | Site | Description |
 | :--- | :--- |
-| **1** | Pits, fissures and enamel defects on occlusal surfaces of posterior teeth or other smooth surfaces *(TOP p286)*; pits and fissures on occlusal surfaces *(TPD p538)* |
-| **2** | Proximal enamel immediately below the contact *(TPD p538; TOP p286)* |
-| **3** | Cervical one-third of the crown *(TPD p538)* or, after gingival recession, the **exposed root** *(TOP p286)* |
+| **1** | Pits, fissures and enamel defects on occlusal surfaces of posterior teeth or other smooth surfaces *(TOP p286)*; pits and fissures on occlusal surfaces *(TPD4 p578)* |
+| **2** | Proximal enamel immediately below the contact *(TPD4 p578; TOP p286)* |
+| **3** | Cervical one-third of the crown *(TPD4 p578)* or, after gingival recession, the **exposed root** *(TOP p286)* |
 
 | Size | Description |
 | :--- | :--- |
@@ -306,9 +307,9 @@ CHAPTERS = [
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** who added Class VI? **Simon** *(TPD p538, p551)*. Charbeneu used Class VI for a different cavity, the mesio-occluso-distal type *(TOP p285; the name is extra)*.
+                "content": """* **Catch question:** who added Class VI? **Simon** *(TPD4 p577, p590)*. Charbeneu used Class VI for a different cavity, the mesio-occluso-distal type *(TOP p285; the name is extra)*.
 * **Size 2 or size 3?** In size 2 the tooth supports the restoration; in size 3 the restoration supports the tooth *(TOP p286)*.
-* **Which classification is used in pediatric dentistry?** Finn's *(TPD p551)*."""
+* **Which classification is used in pediatric dentistry?** Finn's *(TPD4 p590)*."""
             },
             {
                 "title": "7. Must-Draw Diagram: Class I to VI and the Site-Size Grid",
@@ -317,7 +318,7 @@ CHAPTERS = [
         ],
         "comparisons": [
             {
-                "title": "Black versus Finn (TPD p536-538)",
+                "title": "Black versus Finn (TPD4 p577-578)",
                 "headers": ["Class", "Black", "Finn"],
                 "rows": [
                     ["I", "Includes lingual pits of maxillary incisors only among anteriors", "Buccal and lingual pits of all teeth"],
@@ -338,12 +339,12 @@ CHAPTERS = [
         ],
         "must_draw": "Six teeth showing Class I to VI lesions, with the Mount and Hume 3 by 4 site-size grid.",
         "viva_questions": [
-            "Define a Class II lesion of Black. (Answer: Lesion on the proximal surface of posterior teeth [TPD p538].)",
-            "Difference between Class III and Class IV? (Answer: Class IV involves the incisal angle [TPD p538].)",
-            "Who added Class VI? (Answer: Simon [TPD p538; TOP p285].)",
-            "What is Class VI? (Answer: Lesion on the incisal edge of anterior teeth or cusp tips of posterior teeth [TPD p538].)",
-            "Finn's Class I? (Answer: Pit and fissure cavities of molar occlusal surfaces and buccal and lingual pits of all teeth [TPD p538].)",
-            "Finn's Class V includes which proximal surfaces? (Answer: Those where the marginal ridge is not included [TPD p538].)",
+            "Define a Class II lesion of Black. (Answer: Lesion on the proximal surface of posterior teeth [TPD4 p577].)",
+            "Difference between Class III and Class IV? (Answer: Class IV involves the incisal angle [TPD4 p577].)",
+            "Who added Class VI? (Answer: Simon [TPD4 p577; TOP p285].)",
+            "What is Class VI? (Answer: Lesion on the incisal edge of anterior teeth or cusp tips of posterior teeth [TPD4 p577].)",
+            "Finn's Class I? (Answer: Pit and fissure cavities of molar occlusal surfaces and buccal and lingual pits of all teeth [TPD4 p577].)",
+            "Finn's Class V includes which proximal surfaces? (Answer: Those where the marginal ridge is not included [TPD4 p578].)",
             "What is a complex cavity? (Answer: One involving more than two surfaces [TOP p286].)",
             "Who gave simple, compound and complex? (Answer: Sturdevant [TOP p286].)",
             "Baume's classification? (Answer: Pit and fissure, and smooth surface cavities [TOP p286].)",
@@ -361,7 +362,7 @@ CHAPTERS = [
         "category": "Restorative Dentistry",
         "reading_time": "11 min read",
         "key_points": [
-            "Initial preparation has 4 steps and final preparation has 5 steps (TPD Reference, p539).",
+            "Initial preparation has 4 steps and final preparation has 5 steps (TPD4 Reference, p578).",
             "Black's concept is extension for prevention (TOP Reference, p287).",
             "The recent concept is constriction with conservation (TOP p288).",
             "Pulpal floor and axial wall: average 0.5 mm into dentin (TOP p287).",
@@ -369,29 +370,29 @@ CHAPTERS = [
             "At least 2 mm remaining dentin protects the pulp (TOP p289).",
             "Heat above 46 degrees C gives stasis and thrombosis; above 55 degrees C gives necrosis (TOP p289)."
         ],
-        "clinical_pearl": "Resistance keeps the tooth and filling from breaking. Retention keeps the filling from coming out (TPD p539; TOP p287-288).",
+        "clinical_pearl": "Resistance keeps the tooth and filling from breaking. Retention keeps the filling from coming out (TPD4 p578; TOP p287-288).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe the principles of cavity preparation (*TPD questionnaire, p552*). How does the recent concept differ from Black's? (*TOP self-assessment, p289*)
+* **Long Essay (15 Marks):** Describe the principles of cavity preparation (*TPD4 questionnaire, p591*). How does the recent concept differ from Black's? (*TOP self-assessment, p289*)
 * **Short Notes (5 Marks each):** (a) Difference between resistance and retention (*TOP self-assessment, p298*); (b) Outline form; (c) Iatrogenic factors affecting the pulp; (d) Extension for prevention.
 * **Brief Answers (2 Marks each):** (1) Convenience form; (2) Kidd and Smith sequence; (3) Critical temperatures for the pulp; (4) Remaining dentin thickness; (5) Pressure during cutting."""
             },
             {
                 "title": "2. Definitions of the Forms",
-                "content": """* **Outline form (TPD Reference, p539):** "the location that the peripheries of the completed tooth preparation will occupy on tooth surfaces."
-* **Primary resistance form (TPD p539):** "That shape and placement of the preparation walls that best enable both the restoration and the tooth to withstand, without fracture, masticatory forces delivered principally in the long axis of the tooth."
+                "content": """* **Outline form (TPD4 Reference, p578):** "the location that the peripheries of the completed tooth preparation will occupy on tooth surfaces."
+* **Primary resistance form (TPD4 p578):** "That shape and placement of the preparation walls that best enable both the restoration and the tooth to withstand, without fracture, masticatory forces delivered principally in the long axis of the tooth."
 * **Resistance form (TOP Reference, p287):** "It is the shape given to the cavity to enable the tooth as well as the restoration to withstand the stresses of mastication to which it is subjected."
-* **Primary retention form (TPD p539):** "It is that shape or form of the conventional preparation that resist displacement or removal of the restoration from tipping or lifting forces."
+* **Primary retention form (TPD4 p578):** "It is that shape or form of the conventional preparation that resist displacement or removal of the restoration from tipping or lifting forces."
 * **Retention form (TOP p288):** "It is comprised of those factors of cavity design that prevent the restoration from being displaced."
-* **Convenience form (TPD p539):** "That shape or form of the preparation that provides for adequate observation, accessibility, and ease of operation in preparing and restoring the tooth."
+* **Convenience form (TPD4 p578):** "That shape or form of the preparation that provides for adequate observation, accessibility, and ease of operation in preparing and restoring the tooth."
 * **Convenience form (TOP p288):** "It includes shaping the cavity to facilitate access for instrumentation, for condensation, adaptation and finishing."
 * **Finishing the enamel walls (TOP p288):** "It is the further development of specific cavosurface design and degree of smoothness that will bring about the maximum effectiveness of the restorative material being used." """
             },
             {
                 "title": "3. Steps of Tooth Preparation",
-                "content": """**Initial preparation** is made at a specific limited depth to give access, reach sound tooth structure, resist fracture and retain the material *(TPD Reference, p539)*.
+                "content": """**Initial preparation** is made at a specific limited depth to give access, reach sound tooth structure, resist fracture and retain the material *(TPD4 Reference, p578)*.
 
 | Stage | Step | Content |
 | :--- | :--- | :--- |
@@ -407,7 +408,7 @@ CHAPTERS = [
 
 **TOP Reference, p287-288** gives the same concept in **seven** steps: outline, resistance, retention, convenience, removal of remaining infected dentin, finishing the enamel walls, cleansing.
 
-### Kidd and Smith Sequence, 1994 (TPD p539-540)
+### Kidd and Smith Sequence, 1994 (TPD4 p578)
 
 1. Gain access to the caries.
 2. Excavate all caries.
@@ -481,7 +482,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Recent Concept: Constriction with Conservation",
-                "content": """*(TOP Reference, p288-289)* TPD p539 prints this principle as "Constriction for Conviction".
+                "content": """*(TOP Reference, p288-289)* TPD4 p578 prints this principle as "Constriction for Conviction".
 
 * Design follows the **site and extent of the lesion**, not a preconceived interlocking pattern.
 * Do **not** extend to a "caries free" area.
@@ -520,7 +521,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Order of steps:** outline, resistance, retention, convenience, then caries, pulp, secondary form, finish, clean *(TPD p539)*.
+                "content": """* **Order of steps:** outline, resistance, retention, convenience, then caries, pulp, secondary form, finish, clean *(TPD4 p578)*.
 * **Catch question:** does the outline still include all fissures? In Black's concept, yes; in the recent concept, only the lesion decides *(TOP p287-288)*.
 * **Catch question:** is softened dentin always removed? No, only irretrievably broken down tooth *(TOP p288)*."""
             },
@@ -534,8 +535,8 @@ CHAPTERS = [
                 "title": "Resistance Form versus Retention Form",
                 "headers": ["Feature", "Resistance", "Retention"],
                 "rows": [
-                    ["Purpose", "Tooth and restoration withstand masticatory force without fracture (TPD p539)", "Restoration resists tipping or lifting forces (TPD p539)"],
-                    ["Force", "Mainly along the long axis (TPD p539)", "Tipping or lifting (TPD p539)"],
+                    ["Purpose", "Tooth and restoration withstand masticatory force without fracture (TPD4 p578)", "Restoration resists tipping or lifting forces (TPD4 p578)"],
+                    ["Force", "Mainly along the long axis (TPD4 p578)", "Tipping or lifting (TPD4 p578)"],
                     ["Features", "Flat floors, box form, rounded line angles, adequate bulk (TOP p287)", "Parallel or inverse taper, dovetail, grooves, pins, etching (TOP p288)"]
                 ]
             },
@@ -552,12 +553,12 @@ CHAPTERS = [
         ],
         "must_draw": "Nine-step flowchart of initial and final tooth preparation with pulp temperature limits.",
         "viva_questions": [
-            "Define outline form. (Answer: The location that the peripheries of the completed tooth preparation will occupy on tooth surfaces [TPD p539].)",
+            "Define outline form. (Answer: The location that the peripheries of the completed tooth preparation will occupy on tooth surfaces [TPD4 p578].)",
             "Define resistance form. (Answer: Shape given to the cavity to enable the tooth and restoration to withstand the stresses of mastication [TOP p287].)",
-            "Define retention form. (Answer: Shape of the preparation that resists displacement or removal of the restoration from tipping or lifting forces [TPD p539].)",
-            "Define convenience form. (Answer: Shape that provides adequate observation, accessibility and ease of operation [TPD p539].)",
-            "Name the steps of initial preparation. (Answer: Outline and initial depth, primary resistance, primary retention, convenience [TPD p539].)",
-            "Example of secondary retention for amalgam? (Answer: Locks [TPD p539].)",
+            "Define retention form. (Answer: Shape of the preparation that resists displacement or removal of the restoration from tipping or lifting forces [TPD4 p578].)",
+            "Define convenience form. (Answer: Shape that provides adequate observation, accessibility and ease of operation [TPD4 p578].)",
+            "Name the steps of initial preparation. (Answer: Outline and initial depth, primary resistance, primary retention, convenience [TPD4 p578].)",
+            "Example of secondary retention for amalgam? (Answer: Locks [TPD4 p578].)",
             "What is extension for prevention? (Answer: Black's idea of placing margins in self-cleansing areas to prevent recurrence [TOP p287].)",
             "What replaced it? (Answer: Constriction with conservation [TOP p288].)",
             "Clearance of the proximal box? (Answer: 0.2 to 0.3 mm from the adjacent tooth [TOP p287].)",
@@ -568,7 +569,7 @@ CHAPTERS = [
             "Safest rotation speed? (Answer: More than 1.5 to 2.5 lakh rpm with coolants [TOP p289].)",
             "What is the rebound response? (Answer: Pulp changes from vibration: edema, fibrosis, ground substance changes and reduced predentin [TOP p289].)",
             "Who coined the term minimal intervention for this concept in TOP? (Answer: Martin et al, 2000 [TOP p289].)",
-            "Which sequence did Kidd and Smith recommend? (Answer: Access, excavate caries, consider design, refine and debride, restore [TPD p539-540].)"
+            "Which sequence did Kidd and Smith recommend? (Answer: Access, excavate caries, consider design, refine and debride, restore [TPD4 p578].)"
         ]
     },
     {
@@ -578,15 +579,15 @@ CHAPTERS = [
         "category": "Restorative Dentistry",
         "reading_time": "9 min read",
         "key_points": [
-            "Class I depth: 0.5 mm into dentin, total 1.5 to 2.0 mm (TPD Reference, p540).",
-            "Isthmus: 1/2 the intercuspal width in TPD (p540), not more than 1/3 in TOP Reference (p295-296).",
-            "No gingival bevel in primary Class II, because rods run horizontally or occlusally (TPD p540; TOP p296).",
-            "Mesial surface to pulp horn in the lower first primary molar is only 1.6 mm; Rodda advised 1 mm depth (TPD p540).",
-            "Kennedy 1997 contraindicated the dovetail lock (TPD p540).",
-            "Retention grooves: not given in TPD (p540); U-shaped groove improves retention in TOP (p296).",
+            "Class I depth: 0.5 mm into dentin, total 1.5 to 2.0 mm (TPD4 Reference, p579).",
+            "Isthmus: 1/2 the intercuspal width in TPD4 (p579), not more than 1/3 in TOP Reference (p295-296).",
+            "No gingival bevel in primary Class II, because rods run horizontally or occlusally (TPD4 p579; TOP p296).",
+            "Mesial surface to pulp horn in the lower first primary molar is only 1.6 mm; Rodda advised 1 mm depth (TPD4 p579).",
+            "Kennedy 1997 contraindicated the dovetail lock (TPD4 p579).",
+            "Retention grooves: not given in TPD4 (p579); U-shaped groove improves retention in TOP (p296).",
             "First permanent molar fissures: 1.5 to 2 mm deep, 100 to 500 micrometres wide (TOP p296)."
         ],
-        "clinical_pearl": "Small, shallow and rounded: small because the table is narrow, shallow because the pulp is near, rounded because line angles concentrate stress (TPD p540; TOP p287).",
+        "clinical_pearl": "Small, shallow and rounded: small because the table is narrow, shallow because the pulp is near, rounded because line angles concentrate stress (TPD4 p579; TOP p287).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
@@ -607,7 +608,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Class I Preparation",
-                "content": """*(TPD Reference, p540 unless tagged)*
+                "content": """*(TPD4 Reference, p579 unless tagged)*
 
 | Feature | Instruction | Reason |
 | :--- | :--- | :--- |
@@ -624,36 +625,36 @@ CHAPTERS = [
             },
             {
                 "title": "4. Class II Preparation: Occlusal Part",
-                "content": """*(TPD Reference, p540)*
+                "content": """*(TPD4 Reference, p579)*
 
 * **All first primary molars:** extend the occlusal box **half way** mesiodistally, dovetail like.
 * **Mandibular second primary molar:** include **all** pits and fissures.
 * **Maxillary second primary molar:** include the **nearest** occlusal pit; leave the **oblique ridge** unless undermined by caries.
 * Sharp cavosurface angle.
 * Axiopulpal line angle **rounded, bevelled or grooved** (TOP p296: rounded, tunneled or grooved): less stress and more bulk.
-* **Isthmus:** **1/2** the intercuspal width in TPD p540 and p551; just adequate, not more than **1/3rd**, in TOP p296.
+* **Isthmus:** **1/2** the intercuspal width in TPD4 p579 and p590; just adequate, not more than **1/3rd**, in TOP p296.
 * Amalgam strength at the isthmus is raised by **adequate depth** *(TOP p296)*.
 
 ### Dovetail: Source Conflict
 
-* **Kennedy (1997):** contraindicated. The prepared fissure is already curved and gives retention, so a dovetail only cuts sound tooth *(TPD p540)*.
-* **TPD summary, p551:** "dovetail lock should be present".
+* **Kennedy (1997):** contraindicated. The prepared fissure is already curved and gives retention, so a dovetail only cuts sound tooth *(TPD4 p579)*.
+* **TPD4 summary, p590:** "dovetail lock should be present".
 * **TOP p288:** occlusal dovetail when only one proximal surface is involved (general principle)."""
             },
             {
                 "title": "5. Class II Preparation: Proximal Box",
                 "content": """| Feature | Instruction | Source |
 | :--- | :--- | :--- |
-| **Width** | Wide box and wide gingival floor, so margins lie in self-cleansing areas | TPD p540; TOP p295 |
-| **Walls** | Converge occlusally; parallel the external surface; meet occlusal walls in a **straight line**; do **not flare**, which leaves unsupported enamel | TPD p540; TOP p296 |
-| **Axial wall** | Follow the **external contour**, most important when the lesion is deep gingivally | TPD p540; TOP p296 |
-| **Gingival seat** | **No bevel**; follow the enamel rods | TPD p540; TOP p296 |
+| **Width** | Wide box and wide gingival floor, so margins lie in self-cleansing areas | TPD4 p579; TOP p295 |
+| **Walls** | Converge occlusally; parallel the external surface; meet occlusal walls in a **straight line**; do **not flare**, which leaves unsupported enamel | TPD4 p579; TOP p296 |
+| **Axial wall** | Follow the **external contour**, most important when the lesion is deep gingivally | TPD4 p579; TOP p296 |
+| **Gingival seat** | **No bevel**; follow the enamel rods | TPD4 p579; TOP p296 |
 | **Clearance** | An explorer tip passes buccally, gingivally and lingually between margins and adjacent tooth | TOP p296 |
-| **Retention groove** | TPD: should **not** be given. TOP: **U-shaped** groove along the DEJ improves retention | TPD p540; TOP p296 |
+| **Retention groove** | TPD4: should **not** be given. TOP: **U-shaped** groove along the DEJ improves retention | TPD4 p579; TOP p296 |
 
 ### First Primary Molar
 
-* The mesial surface of the **lower first primary molar** is only **1.6 mm** from the pulp horn. The 1.5 mm depth may expose the pulp, so **Rodda** recommended **1 mm** *(TPD p540)*.
+* The mesial surface of the **lower first primary molar** is only **1.6 mm** from the pulp horn. The 1.5 mm depth may expose the pulp, so **Rodda** recommended **1 mm** *(TPD4 p579)*.
 * Avoid the **mesiobuccal pulp horn**. Contact with the canine is a point, so box extension and gingival flare can be **minimized** *(TOP p296)*.
 * If margins exceed the ideal, mainly in the mandibular first primary molar, **overlay the distobuccal cusp**: reduce the weak cusp to the level of the pulpal floor, not more than **1/3rd** of the crown's mesiodistal length *(TOP p296)*."""
             },
@@ -681,9 +682,9 @@ CHAPTERS = [
             },
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Four numbers:** 0.5 mm into dentin, 1.5 to 2.0 mm total, 1.6 mm to the pulp horn, 1 mm Rodda *(TPD p540)*.
-* **Catch question:** how wide is the isthmus? Quote both: half *(TPD p540)*, one third *(TOP p296)*.
-* **Catch question:** which ridge is spared in the upper second primary molar? The oblique ridge *(TPD p540)*."""
+                "content": """* **Four numbers:** 0.5 mm into dentin, 1.5 to 2.0 mm total, 1.6 mm to the pulp horn, 1 mm Rodda *(TPD4 p579)*.
+* **Catch question:** how wide is the isthmus? Quote both: half *(TPD4 p579)*, one third *(TOP p296)*.
+* **Catch question:** which ridge is spared in the upper second primary molar? The oblique ridge *(TPD4 p579)*."""
             },
             {
                 "title": "9. Must-Draw Diagram: Class II in a Primary Molar",
@@ -695,14 +696,14 @@ CHAPTERS = [
                 "title": "Class II: Primary versus Permanent Molar",
                 "headers": ["Feature", "Primary", "Permanent"],
                 "rows": [
-                    ["Isthmus", "1/2 (TPD p540) or not more than 1/3 (TOP p296) intercuspal width", "Not more than 1/4 to 1/5 intercuspal distance (TOP p287)"],
-                    ["Gingival bevel", "Not given (TPD p540)", "Given (TOP p287)"],
+                    ["Isthmus", "1/2 (TPD4 p579) or not more than 1/3 (TOP p296) intercuspal width", "Not more than 1/4 to 1/5 intercuspal distance (TOP p287)"],
+                    ["Gingival bevel", "Not given (TPD4 p579)", "Given (TOP p287)"],
                     ["Gingival floor", "Wide, broad contacts (TOP p295)", "Contact point"],
-                    ["Pulpal floor", "Flat or slightly concave (TPD p540)", "Flat (TOP p287)"]
+                    ["Pulpal floor", "Flat or slightly concave (TPD4 p579)", "Flat (TOP p287)"]
                 ]
             },
             {
-                "title": "Occlusal Extension by Tooth (TPD p540)",
+                "title": "Occlusal Extension by Tooth (TPD4 p579)",
                 "headers": ["Tooth", "Extension"],
                 "rows": [
                     ["First primary molars", "Half way mesiodistally"],
@@ -713,16 +714,16 @@ CHAPTERS = [
         ],
         "must_draw": "Section of a primary molar with a Class II cavity showing depths, rounded axiopulpal angle, contoured axial wall and unbevelled gingival seat, beside the occlusal outline.",
         "viva_questions": [
-            "Depth of a Class I cavity in a primary molar? (Answer: 0.5 mm into dentin, total 1.5 to 2.0 mm [TPD p540].)",
-            "Why is the pulpal floor slightly concave? (Answer: The pulpal roof is concave in primary teeth [TPD p540].)",
-            "Isthmus width in primary molars? (Answer: Half the intercuspal width [TPD p540]; not more than one third [TOP p296].)",
-            "Why is the gingival seat not bevelled? (Answer: Cervical enamel rods run horizontally or occlusally [TPD p540].)",
-            "What did Kennedy say about the dovetail? (Answer: It is contraindicated; the curved fissure preparation is itself retentive [TPD p540].)",
-            "What did Rodda recommend? (Answer: 1 mm depth in the lower first primary molar [TPD p540].)",
-            "Distance from mesial surface to pulp horn in the lower first primary molar? (Answer: 1.6 mm [TPD p540].)",
-            "Which pit decays first in the lower first primary molar? (Answer: The central pit [TPD p540].)",
+            "Depth of a Class I cavity in a primary molar? (Answer: 0.5 mm into dentin, total 1.5 to 2.0 mm [TPD4 p579].)",
+            "Why is the pulpal floor slightly concave? (Answer: The pulpal roof is concave in primary teeth [TPD4 p579].)",
+            "Isthmus width in primary molars? (Answer: Half the intercuspal width [TPD4 p579]; not more than one third [TOP p296].)",
+            "Why is the gingival seat not bevelled? (Answer: Cervical enamel rods run horizontally or occlusally [TPD4 p579].)",
+            "What did Kennedy say about the dovetail? (Answer: It is contraindicated; the curved fissure preparation is itself retentive [TPD4 p579].)",
+            "What did Rodda recommend? (Answer: 1 mm depth in the lower first primary molar [TPD4 p579].)",
+            "Distance from mesial surface to pulp horn in the lower first primary molar? (Answer: 1.6 mm [TPD4 p579].)",
+            "Which pit decays first in the lower first primary molar? (Answer: The central pit [TPD4 p579].)",
             "Why keep box walls unflared? (Answer: Flaring leaves unsupported enamel [TOP p296].)",
-            "Why round the axiopulpal line angle? (Answer: To reduce stress and allow greater bulk of material [TPD p540].)",
+            "Why round the axiopulpal line angle? (Answer: To reduce stress and allow greater bulk of material [TPD4 p579].)",
             "Which cusp is overlaid when margins are too wide in the lower first primary molar? (Answer: Distobuccal cusp [TOP p296].)",
             "Outline of a Class III cavity with open contact? (Answer: Triangle with the base towards the gingiva [TOP p296].)",
             "Where is the Class III dovetail placed? (Answer: Middle third of the lingual surface [TOP p296].)",
@@ -738,20 +739,20 @@ CHAPTERS = [
         "category": "Restorative Dentistry",
         "reading_time": "12 min read",
         "key_points": [
-            "Rubber dam: Sanford Christie Barnum, 1864; punch by SS White, 1882; clamps by Delous Palmer, 1882 (TPD Reference, p542).",
-            "Sizes 5 x 5 and 6 x 6 inches; thickness 0.15, 0.20, 0.25, 0.30, 0.35 mm (TPD p543; TOP Reference p292).",
-            "Shiny side to the tissues, dull side occlusal (TPD p543).",
-            "Punch has six holes, 0.7 to 2 mm (TPD p545).",
-            "Child words: raincoat for sheet, hanger for frame, clip for clamp (TPD p543).",
-            "Absolute contraindication: known latex allergy (TPD p543); latex free dam is used (TOP p292).",
-            "Split dam: two holes about 5 mm apart joined, for a badly broken tooth (TPD p549)."
+            "Rubber dam: Sanford Christie Barnum, 1864; punch by SS White, 1882; clamps by Delous Palmer, 1882 (TPD4 Reference, p581).",
+            "Sizes 5 x 5 and 6 x 6 inches; thickness 0.15, 0.20, 0.25, 0.30, 0.35 mm (TPD4 p582; TOP Reference p292).",
+            "Shiny side to the tissues, dull side occlusal (TPD4 p582).",
+            "Punch has six holes, 0.7 to 2 mm (TPD4 p584).",
+            "Child words: raincoat for sheet, hanger for frame, clip for clamp (TPD4 p582).",
+            "Absolute contraindication: known latex allergy (TPD4 p582); latex free dam is used (TOP p292).",
+            "Split dam: two holes about 5 mm apart joined, for a badly broken tooth (TPD4 p588)."
         ],
-        "clinical_pearl": "Always tie floss through both wing holes and around the bow before the clamp enters the mouth, so that it can be pulled back if it slips or breaks (TPD p547; the reason is extra).",
+        "clinical_pearl": "Always tie floss through both wing holes and around the bow before the clamp enters the mouth, so that it can be pulled back if it slips or breaks (TPD4 p586; the reason is extra).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe rubber dam components and its placement techniques (*TPD questionnaire, p552*).
+* **Long Essay (15 Marks):** Describe rubber dam components and its placement techniques (*TPD4 questionnaire, p591*).
 * **Short Notes (5 Marks each):** (a) Need for isolation in pedodontics; (b) Saliva ejectors; (c) Split dam technique; (d) Quick dam (*TOP self-assessment, p298*); (e) Clamps for primary teeth.
 * **Brief Answers (2 Marks each):** (1) Who introduced rubber dam? (2) Thickness of sheets; (3) Euphemisms; (4) Rubber dam napkin; (5) OraSeal; (6) Contraindications."""
             },
@@ -792,9 +793,9 @@ Used for **short periods** when absolute dryness is not needed: examination, pol
             },
             {
                 "title": "3. Rubber Dam: History, Advantages, Limits",
-                "content": """* **1864:** Sanford Christie **Barnum**, New York, isolated the tooth with a rubber sheet. **1882:** SS White introduced the punch; Dr **Delous Palmer** introduced metal clamps *(TPD Reference, p542)*.
+                "content": """* **1864:** Sanford Christie **Barnum**, New York, isolated the tooth with a rubber sheet. **1882:** SS White introduced the punch; Dr **Delous Palmer** introduced metal clamps *(TPD4 Reference, p581)*.
 
-### Advantages (TPD p542-543; TOP p291)
+### Advantages (TPD4 p581; TOP p291)
 
 * Dry, clean, visible field with access; moisture control.
 * Retracts and protects soft tissue from etchant, burs and sharp objects.
@@ -805,13 +806,13 @@ Used for **short periods** when absolute dryness is not needed: examination, pol
 * Quadrant dentistry easier; less mouth breathing.
 * Psychological benefit to the patient *(TOP p291)*.
 
-### Disadvantages (TPD p543)
+### Disadvantages (TPD4 p581)
 
 Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks; latex allergy; saliva build up; partially erupted tooth cannot take a retainer; psychological intolerance.
 
 ### Contraindications
 
-| TPD p543 | TOP p291-292 |
+| TPD4 p582 | TOP p291-292 |
 | :--- | :--- |
 | **Absolute:** known allergy to latex | Allergy to latex |
 | Respiratory problems | Upper respiratory infection, nasal congestion or obstruction |
@@ -826,9 +827,11 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
             },
             {
                 "title": "4. Armamentarium",
-                "content": """**Child words (TPD p543):** raincoat, sheet; hanger, frame; clip, clamp.
+                "content": """**Kit (TPD4 p582):** sold as a package for the permanent or the deciduous dentition: sheets, clamps for all teeth, template, retainer, punch, retraction cord and frame.
 
-### Sheet (TPD p543; TOP p292)
+**Child words (TPD4 p582):** raincoat, sheet; hanger, frame; clip, clamp.
+
+### Sheet (TPD4 p582; TOP p292)
 
 | Grade | Thickness |
 | :--- | :--- |
@@ -839,14 +842,15 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
 | Special heavy | 0.35 mm |
 
 * **Sizes:** 5 x 5 or 6 x 6 inches, or rolls. Nonlatex only **6 x 6** *(TOP p292)*.
-* **Colours:** green, blue, black, pink, burgundy. **Flavors:** mint, banana, strawberry *(TPD p543)*. Dark gives contrast; light illuminates the field and eases film placement *(TOP p292)*.
+* **Colours:** green, blue, black, pink, burgundy. **Flavors:** mint, banana, strawberry *(TPD4 p582)*. Dark gives contrast; light illuminates the field and eases film placement *(TOP p292)*.
+* **Raw material:** sap of the native rubber tree, as with latex gloves; chemically **cis-1,4 polyisoprene**. Alternatives: artificial latex (**Isodam** nonlatex) or latex-free material (**Flexidam** nonlatex) *(TPD4 p582)*.
 * **Shiny side to tissues** (passes easily); **dull side occlusal** (no reflection).
 * **Choice (TOP p294):** heavy and extra heavy for **restorative** work; **medium** for **endodontics**, since it retracts better than thin and is easier to place than heavy.
 
 ### Clamp or Retainer
 
-* **4 prongs, 2 jaws, 1 bow** *(TPD p543)*; shiny or dull stainless steel *(TOP p292)*. Anchors the most posterior tooth and retracts gingiva.
-* **Types:** winged; wingless; serrated; jaws inclined cervically for erupting or broken teeth; endo-illuminator clamps *(TOP p292)*; **cushion** clamps *(TPD p545)*.
+* **4 prongs, 2 jaws, 1 bow** *(TPD4 p582)*; shiny or dull stainless steel *(TOP p292)*. Anchors the most posterior tooth and retracts gingiva.
+* **Types:** winged; wingless; serrated; jaws inclined cervically for erupting or broken teeth; endo-illuminator clamps *(TOP p292)*; **cushion** clamps *(TPD4 p584)*.
 
 | Tooth | Clamp (TOP p294) |
 | :--- | :--- |
@@ -858,15 +862,15 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
 
 ### Other Items
 
-* **Forceps:** place and remove clamps. **Ivory** forceps preferred: direct pressure towards the gum seats the clamp below the crown bulge *(TPD p545)*.
-* **Punch:** rotating table with **six holes**, tapered sharp plunger; holes **0.7 to 2 mm**; largest for molars, smallest for mandibular incisors *(TPD p545)*.
-* **Frame:** keeps tension and holds the border. **Metal:** Young's. **Plastic:** Nygaard Ostby, Starlite Visi, LeCadre Articule *(TPD p545)*; Quick Dam or Handidam has a built-in frame *(TOP p292)*.
-* **Napkin:** prevents allergy and pressure marks, acts as a cushion, wipes the lips on removal *(TPD p545)*.
-* **Lubricant:** soap solution, petroleum jelly, cocoa butter *(TPD p545)*; water soluble, such as shaving cream or soap slurry *(TOP p292)*.
-* **Floss** (waxed in TOP), **template**, scissors *(TPD p546; TOP p292)*."""
+* **Forceps:** place and remove clamps. **Ivory** forceps preferred: direct pressure towards the gum seats the clamp below the crown bulge *(TPD4 p584)*.
+* **Punch:** rotating table with **six holes**, tapered sharp plunger; holes **0.7 to 2 mm**; largest for molars, smallest for mandibular incisors *(TPD4 p584)*.
+* **Frame:** keeps tension and holds the border. **Metal:** Young's. **Plastic:** Nygaard Ostby, Starlite Visi, LeCadre Articule *(TPD4 p585)*; Quick Dam or Handidam has a built-in frame *(TOP p292)*.
+* **Napkin:** prevents allergy and pressure marks, acts as a cushion, wipes the lips on removal *(TPD4 p585)*.
+* **Lubricant:** soap solution, petroleum jelly, cocoa butter *(TPD4 p585)*; water soluble, such as shaving cream or soap slurry *(TOP p292)*.
+* **Floss** (waxed in TOP), **template**, scissors *(TPD4 p585; TOP p292)*."""
             },
             {
-                "title": "5. Clamp Chart (TPD p544, Fig 44.10)",
+                "title": "5. Clamp Chart (TPD4 p583, Fig 44.10)",
                 "content": """*(Read from page image)*
 
 | Clamp | Use |
@@ -907,7 +911,7 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
             },
             {
                 "title": "7. Placement Techniques",
-                "content": """**Common start (TPD Reference, p547-548):** local anesthesia, select clamp, select sheet, mark with template, punch, secure **floss** around the bow and through both wing holes.
+                "content": """**Common start (TPD4 Reference, p586-587):** local anesthesia, select clamp, select sheet, mark with template, punch, secure **floss** around the bow and through both wing holes.
 
 | Method | Next steps |
 | :--- | :--- |
@@ -920,15 +924,20 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
 
 ### Split Dam Technique
 
-* **Use:** badly broken tooth without four-point stable contact *(TPD p549)*; anterior teeth without a clamp, such as horizontal fracture *(TOP p295)*.
-* **Method (TPD p549):** clamp the **neighbouring tooth**; punch two holes about **5 mm** apart; join them by scissors or a third hole; stretch; place frame; **seal** gaps with a caulking agent such as **OraSeal**.
+* **Use:** badly broken tooth without four-point stable contact *(TPD4 p588)*; anterior teeth without a clamp, such as horizontal fracture *(TOP p295)*.
+* **Method (TPD4 p588):** clamp the **neighbouring tooth**; punch two holes about **5 mm** apart; join them by scissors or a third hole; stretch; place frame; **seal** gaps with a caulking agent such as **OraSeal**.
 * **OraSeal:** cellulose based caulking and block-out material delivered by syringe. Seals the dam, blocks undercuts of large embrasures, prevents displacement during intraoral pick-up of attachments."""
             },
             {
                 "title": "8. Recent Modifications",
-                "content": """*(TPD Reference, p548-549)*
+                "content": """*(TPD4 Reference, p587-588)*
 
 * **Quick dam or Insta-dam:** pre-attached frame; easy; quick; radiographs simpler; rectangle or circle.
+* **InstaDam steps (TPD4 p587, Fig 44.20, read from page image; the maker calls it a 9 second system):**
+  1. Preframed dam, bubblegum flavor, choice of colors.
+  2. Punch a hole on the bigger side, which is the working side. Engage the clamp wings in the hole. An autoclavable stick in the prepunched holes of the frame acts as a handle while placing suction or taking radiographs.
+  3. Engage the forceps in the clamp and carry the whole assembly to the mouth.
+  4. Expand and place the clamp on the tooth, release the forceps, and flip the dam over the clamp wings.
 * **Optra dam:** quick dam for the **anterior segment**, fixed **without clamps**. Steps:
   1. Punch the holes.
   2. Place in the mouth with the holder.
@@ -939,7 +948,7 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
             },
             {
                 "title": "9. Misadventures and Complications",
-                "content": """*(TPD Reference, p546)*
+                "content": """*(TPD4 Reference, p585)*
 
 | Problem | Cause or effect |
 | :--- | :--- |
@@ -952,8 +961,8 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
             },
             {
                 "title": "10. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Dates:** 1864 dam, 1882 punch and clamps *(TPD p542)*.
-* **Catch question:** which side faces the operator? The dull side *(TPD p543)*.
+                "content": """* **Dates:** 1864 dam, 1882 punch and clamps *(TPD4 p581)*.
+* **Catch question:** which side faces the operator? The dull side *(TPD4 p582)*.
 * **Catch question:** which thickness for endodontics? Medium *(TOP p294)*.
 * **Catch question:** which absorbent absorbs most? Paper pads *(TOP p291)*."""
             },
@@ -983,24 +992,26 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
         ],
         "must_draw": "Labelled rubber dam clamp with maxillary and mandibular hole patterns (3.5 cm, 4.5 cm, 40 degrees).",
         "viva_questions": [
-            "Who introduced rubber dam? (Answer: Sanford Christie Barnum, 1864 [TPD p542].)",
-            "Who introduced metal clamps? (Answer: Delous Palmer, 1882 [TPD p542].)",
-            "Sizes of the sheet? (Answer: 5 x 5 and 6 x 6 inches [TPD p543].)",
-            "Thickness of medium dam? (Answer: 0.20 mm [TPD p543].)",
-            "Why is the dull side occlusal? (Answer: It does not reflect light [TPD p543].)",
+            "Who introduced rubber dam? (Answer: Sanford Christie Barnum, 1864 [TPD4 p581].)",
+            "Who introduced metal clamps? (Answer: Delous Palmer, 1882 [TPD4 p581].)",
+            "Sizes of the sheet? (Answer: 5 x 5 and 6 x 6 inches [TPD4 p582].)",
+            "Thickness of medium dam? (Answer: 0.20 mm [TPD4 p582].)",
+            "Why is the dull side occlusal? (Answer: It does not reflect light [TPD4 p582].)",
             "Which dam is ideal for endodontics? (Answer: Medium [TOP p294].)",
-            "Parts of a clamp? (Answer: Four prongs, two jaws and a bow [TPD p543].)",
+            "Parts of a clamp? (Answer: Four prongs, two jaws and a bow [TPD4 p582].)",
             "Clamp for the second primary molar? (Answer: 26 or 27 SS White, or 3 Ivory [TOP p294].)",
             "Clamp for primary incisors? (Answer: 0 Ivory [TOP p294].)",
-            "Hole diameters of the punch? (Answer: 0.7 to 2 mm, six holes [TPD p545].)",
-            "Name a metal frame. (Answer: Young's frame [TPD p545].)",
-            "Euphemism for the clamp? (Answer: Clip [TPD p543].)",
-            "Uses of the napkin? (Answer: Prevents allergy and pressure marks, cushions, wipes the lips [TPD p545].)",
+            "Hole diameters of the punch? (Answer: 0.7 to 2 mm, six holes [TPD4 p584].)",
+            "Name a metal frame. (Answer: Young's frame [TPD4 p585].)",
+            "What is rubber dam chemically? (Answer: Cis-1,4 polyisoprene, the sap of the native rubber tree [TPD4 p582].)",
+            "Name two nonlatex dams. (Answer: Isodam and Flexidam [TPD4 p582].)",
+            "Euphemism for the clamp? (Answer: Clip [TPD4 p582].)",
+            "Uses of the napkin? (Answer: Prevents allergy and pressure marks, cushions, wipes the lips [TPD4 p585].)",
             "First maxillary hole? (Answer: For e in the midline, 3.5 cm from the upper border [TOP p294].)",
-            "Absolute contraindication? (Answer: Known allergy to latex [TPD p543].)",
-            "What is a split dam? (Answer: Two holes about 5 mm apart joined together and sealed, with the clamp on the neighbouring tooth [TPD p549].)",
-            "What is OraSeal? (Answer: Cellulose based caulking material that seals the dam [TPD p549].)",
-            "What is Optra dam? (Answer: Quick dam for the anterior segment that needs no clamps [TPD p548].)",
+            "Absolute contraindication? (Answer: Known allergy to latex [TPD4 p582].)",
+            "What is a split dam? (Answer: Two holes about 5 mm apart joined together and sealed, with the clamp on the neighbouring tooth [TPD4 p588].)",
+            "What is OraSeal? (Answer: Cellulose based caulking material that seals the dam [TPD4 p588].)",
+            "What is Optra dam? (Answer: Quick dam for the anterior segment that needs no clamps [TPD4 p587].)",
             "Drug that reduces saliva? (Answer: Atropine [TOP p295].)",
             "Why must a child not close on the ejector? (Answer: Pressure change may cause backflow of contaminated solution [TOP p291].)"
         ]
@@ -1012,32 +1023,32 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
         "category": "Restorative Dentistry",
         "reading_time": "7 min read",
         "key_points": [
-            "Matricing creates a temporary wall opposite the axial wall (TPD Reference, p540; TOP Reference, p297).",
-            "Classified by place, constituents, retainer, form, patent and use (TPD p541).",
-            "S-band and celluloid crown form are used without a retainer or patent (TPD p541).",
+            "Matricing creates a temporary wall opposite the axial wall (TPD4 Reference, p579; TOP Reference, p297).",
+            "Classified by place, constituents, retainer, form, patent and use (TPD4 p580).",
+            "S-band and celluloid crown form are used without a retainer or patent (TPD4 p580).",
             "Class III tooth coloured: transparent celluloid strips (TOP p298).",
             "Sectional matrix with G-rings is used for posterior composites (TOP p298).",
-            "Wedges: described 1883; Ottolengui steel wedge; Messing 1960 (TPD p541-542).",
-            "Wedge selection depends on four variables (TPD p542)."
+            "Wedges: described 1883; Ottolengui steel wedge; Messing 1960 (TPD4 p581).",
+            "Wedge selection depends on four variables (TPD4 p581)."
         ],
-        "clinical_pearl": "The matrix gives the shape, the wedge gives the seal: without a wedge the band gapes at the gingival margin and leaves an overhang (TPD p541-542).",
+        "clinical_pearl": "The matrix gives the shape, the wedge gives the seal: without a wedge the band gapes at the gingival margin and leaves an overhang (TPD4 p581).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What is matricing? Enumerate the new systems (*TPD questionnaire, p552*). Add wedges.
+* **Long Essay (15 Marks):** What is matricing? Enumerate the new systems (*TPD4 questionnaire, p591*). Add wedges.
 * **Short Notes (5 Marks each):** (a) Matrices used in pedodontics (*TOP self-assessment, p298*); (b) Wedges; (c) Sectional matrix; (d) Ideal requirements of a matrix.
 * **Brief Answers (2 Marks each):** (1) Rationale for a matrix; (2) Light reflecting wedge; (3) T-band; (4) Wedge height; (5) Matrix for Class V."""
             },
             {
                 "title": "2. Definitions",
-                "content": """* **Matricing (TPD Reference, p540):** "Matricing is a procedure where by a temporary wall is created opposite the axial wall surrounding the areas of tooth structure lost during preparation. The appliance used for building these walls is called matrix."
+                "content": """* **Matricing (TPD4 Reference, p579):** "Matricing is a procedure whereby a temporary wall is created opposite the axial wall surrounding the areas of tooth structure lost during preparation. The appliance used for building these walls is called matrix."
 * **Matricing (TOP Reference, p297):** "Matricing is the procedure whereby a temporary wall is created opposite to axial walls, surrounding areas of tooth structure that were lost during preparation."
-* **Wedge (TPD p541):** "a piece of wood, metal, etc. one end of which is an acute angled edge formed by two converging planes used to tighten or exert force in various ways." """
+* **Wedge (TPD4 p580-581):** "a piece of wood, metal, etc., one end of which is an acute angled edge formed by two converging planes used to tighten or exert force in various ways." """
             },
             {
                 "title": "3. Rationale, Functions and Requirements",
-                "content": """| Rationale (TPD p540) | Functions (TPD p541) | Ideal requirements (TPD p541) |
+                "content": """| Rationale (TPD4 p579) | Functions (TPD4 p581) | Ideal requirements (TPD4 p581) |
 | :--- | :--- | :--- |
 | Accurate contour | Replaces the missing wall | Rigid for condensation |
 | No interproximal excess | Close adaptation of material | Gives the desired contour |
@@ -1049,7 +1060,7 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
             },
             {
                 "title": "4. Classification of Matrices",
-                "content": """*(TPD Reference, p541; spellings of names as printed)*
+                "content": """*(TPD4 Reference, p580; spellings of names as printed)*
 
 | Basis | Type | Example |
 | :--- | :--- | :--- |
@@ -1081,16 +1092,16 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
             },
             {
                 "title": "5. Recent Matrix Systems",
-                "content": """*(TPD Reference, p541)*
+                "content": """*(TPD4 Reference, p580)*
 
-* **Sectional matrix:** easy to place; large preparation area; less working time; mesial and distal restorations with **one** placement. TPD p551 also names **Palodent plus** here.
+* **Sectional matrix:** easy to place; large preparation area; less working time; mesial and distal restorations with **one** placement. TPD4 p590 also names **Palodent plus** here.
 * **SmartView system:** SmartBands sectional matrices with a nonstick surface, anatomic contour and a reinforced placement tab, plus blue **titanium** instruments that are strong, durable and light. Mostly for **composites**."""
             },
             {
                 "title": "6. Wedges",
-                "content": """*(TPD Reference, p541-542)*
+                "content": """*(TPD4 Reference, p580-581)*
 
-**History:** 1883, boxwood, orangewood and balsam wood; first metal wedge was the **Ottolengui** steel wedge; 1960, **Messing** described the disadvantages of preformed wedges, and "Products Dentaires" introduced anatomical **PD silver** wedges with a hole for floss. Newest: light reflecting wedge (Luci-wedge, Hawe-Neos).
+**History:** 1883, boxwood, orangewood and balsam wood; first metal wedge was the **Ottolenghi** steel wedge (spelt Ottolengui in the TPD4 reference list, p591); 1960, **Messing** described the disadvantages of preformed wedges, and "Produits Dentaires" introduced anatomical **PD silver** wedges with a hole for floss. Newest: light reflecting wedge (Luci-wedge, Hawe-Neos).
 
 | Basis | Types |
 | :--- | :--- |
@@ -1107,15 +1118,17 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
 
 A wedge should press the band to healthy tooth through its entire buccolingual length, apical to the gingival cavosurface line angle.
 
+**Placements of wedging (TPD4 p581):** single, double, wedge wedging and piggyback wedging.
+
 **Functions:** adapts the band; prevents gingival overhang; protects the interdental col; separates teeth; stabilizes the band; absorbs fluid.
 
 **Ideal requirements:** easy to apply and withdraw; shape of embrasure; does not deform the matrix; disposable; radiopaque; rigid; nontoxic and nonirritant; stable in oral fluids."""
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Universal:** Ivory No. 8, Toffelmire. **Unilateral:** Ivory No. 1 *(TPD p541)*.
+                "content": """* **Universal:** Ivory No. 8, Toffelmire. **Unilateral:** Ivory No. 1 *(TPD4 p580)*.
 * **Catch question:** which matrix for light cured Class V? Celluloid strip, because light must pass *(TOP p298; the reason is extra)*.
-* **Catch question:** which part of the wedge decides the contact point? Its height *(TPD p542)*."""
+* **Catch question:** which part of the wedge decides the contact point? Its height *(TPD4 p581)*."""
             },
             {
                 "title": "8. Must-Draw Diagram: Band and Wedge",
@@ -1124,7 +1137,7 @@ A wedge should press the band to healthy tooth through its entire buccolingual l
         ],
         "comparisons": [
             {
-                "title": "Ivory No. 1 versus Ivory No. 8 (TPD p541)",
+                "title": "Ivory No. 1 versus Ivory No. 8 (TPD4 p580)",
                 "headers": ["Feature", "Ivory No. 1", "Ivory No. 8"],
                 "rows": [
                     ["Use", "Unilateral", "Universal"],
@@ -1136,27 +1149,28 @@ A wedge should press the band to healthy tooth through its entire buccolingual l
                 "title": "Wooden versus Light Reflecting Wedge",
                 "headers": ["Feature", "Wooden", "Light reflecting"],
                 "rows": [
-                    ["Use", "General", "Composites (TPD p542)"],
+                    ["Use", "General", "Composites (TPD4 p581)"],
                     ["Material", "Hard or soft wood", "Luci-wedge type"]
                 ]
             }
         ],
         "must_draw": "Proximal section of two molars with matrix band and wedge, against the overhang formed without a wedge, with the four wedge variables labelled.",
         "viva_questions": [
-            "Define matricing. (Answer: Creating a temporary wall opposite the axial wall, surrounding areas of tooth structure lost during preparation [TPD p540].)",
-            "Name a matrix without a retainer. (Answer: S-band [TPD p541].)",
-            "Name a nonmetallic matrix. (Answer: Mylar strip [TPD p541].)",
-            "Name universal matrices. (Answer: Ivory No. 8 and Toffelmire [TPD p541].)",
+            "Define matricing. (Answer: Creating a temporary wall opposite the axial wall, surrounding areas of tooth structure lost during preparation [TPD4 p579].)",
+            "Name a matrix without a retainer. (Answer: S-band [TPD4 p580].)",
+            "Name a nonmetallic matrix. (Answer: Mylar strip [TPD4 p580].)",
+            "Name universal matrices. (Answer: Ivory No. 8 and Toffelmire [TPD4 p580].)",
             "Matrix for a compound Class I cavity? (Answer: Double banded Tofflemire [TOP p297].)",
             "Matrix for Class III tooth coloured restoration? (Answer: Transparent celluloid strip [TOP p298].)",
             "Matrix for Class V amalgam? (Answer: Window matrix or S-shaped matrix [TOP p298].)",
             "What retains the sectional matrix? (Answer: G-rings [TOP p298].)",
-            "Why use a matrix in primary teeth? (Answer: Among others, to maintain arch dimensions [TPD p540].)",
-            "First metal wedge? (Answer: Ottolengui steel wedge [TPD p541].)",
-            "Who described the disadvantages of preformed wedges? (Answer: Messing, 1960 [TPD p542].)",
-            "Four variables of wedge selection? (Answer: Convergence angle, gingival base width, height, concavity of side walls [TPD p542].)",
-            "Base width of the wedge? (Answer: Slightly greater than the interdental space [TPD p542].)",
-            "Functions of a wedge? (Answer: Band adaptation, no overhang, col health, separation, stabilization, fluid absorption [TPD p542].)"
+            "Why use a matrix in primary teeth? (Answer: Among others, to maintain arch dimensions [TPD4 p579].)",
+            "First metal wedge? (Answer: Ottolengui steel wedge [TPD4 p581].)",
+            "Who described the disadvantages of preformed wedges? (Answer: Messing, 1960 [TPD4 p581].)",
+            "Four variables of wedge selection? (Answer: Convergence angle, gingival base width, height, concavity of side walls [TPD4 p581].)",
+            "Name the placements of wedging. (Answer: Single, double, wedge wedging and piggyback wedging [TPD4 p581].)",
+            "Base width of the wedge? (Answer: Slightly greater than the interdental space [TPD4 p581].)",
+            "Functions of a wedge? (Answer: Band adaptation, no overhang, col health, separation, stabilization, fluid absorption [TPD4 p581].)"
         ]
     },
     {
@@ -1166,31 +1180,31 @@ A wedge should press the band to healthy tooth through its entire buccolingual l
         "category": "Restorative Dentistry",
         "reading_time": "6 min read",
         "key_points": [
-            "Pseudomechanical, nonrotary method of cutting and removing dental hard tissue (TPD Reference, p549).",
-            "Robert Black, Corpus Christi, Texas, 1940s; Airdent unit, SS White, 1951 (TPD p549).",
-            "Aluminium oxide particles, 27 or 50 micrometres (TPD p550).",
-            "Pressure 40 to 160 psi: 100 psi for cutting, 80 psi for surface etching (TPD p550).",
-            "Working distance 0.5 to 2 mm (TPD p550); tip 1 to 2 mm away at 45 degrees (TPD p551).",
-            "RONDOflex plus combines air abrasion with water spray (TPD p550).",
-            "Can cause subcutaneous emphysema (TPD p551)."
+            "Pseudomechanical, nonrotary method of cutting and removing dental hard tissue (TPD4 Reference, p589).",
+            "Robert Black, Corpus Christi, Texas, 1940s; Airdent unit, SS White, 1951 (TPD4 p588).",
+            "Aluminium oxide particles, 27 or 50 micrometres (TPD4 p589).",
+            "Pressure 40 to 160 psi: 100 psi for cutting, 80 psi for surface etching (TPD4 p589).",
+            "Working distance 0.5 to 2 mm (TPD4 p589); tip 1 to 2 mm away at 45 degrees (TPD4 p590).",
+            "RONDOflex plus combines air abrasion with water spray (TPD4 p589).",
+            "Can cause subcutaneous emphysema (TPD4 p590)."
         ],
-        "clinical_pearl": "Start with low pressure, keep the tip moving at 45 degrees and stop often: the stream has no feel, so only looking tells you how deep you are (TPD p551; the reason is extra).",
+        "clinical_pearl": "Start with low pressure, keep the tip moving at 45 degrees and stop often: the stream has no feel, so only looking tells you how deep you are (TPD4 p590; the reason is extra).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What is air abrasion technology? (*TPD questionnaire, p552*) Describe its principle, procedure, uses and precautions.
+* **Long Essay (15 Marks):** What is air abrasion technology? (*TPD4 questionnaire, p591*) Describe its principle, procedure, uses and precautions.
 * **Short Notes (5 Marks each):** (a) Kinetic cavity preparation; (b) Operating parameters of air abrasion; (c) Advantages of air abrasion in children.
 * **Brief Answers (2 Marks each):** (1) Particle used; (2) Airdent; (3) RONDOflex plus; (4) Working distance; (5) Complication."""
             },
             {
                 "title": "2. Definition and History",
-                "content": """* **Definition (TPD Reference, p549):** "Air abrasion can be best described as a pseudomechanical, nonrotary method of cutting and removing dental hard tissue."
-* **Synonyms:** micro air-abrasion, kinetic cavity preparation *(TPD p549)*.
+                "content": """* **Definition (TPD4 Reference, p589):** "Air abrasion can be best described as a pseudomechanical, nonrotary method of cutting and removing dental hard tissue."
+* **Synonyms:** micro air-abrasion, kinetic cavity preparation *(TPD4 p589)*.
 * **TOP Reference, p297:** fine particles of powder fired at high speed in a controlled manner instead of high and low speed drills.
-* **History (TPD p549):** Dr **Robert Black**, Corpus Christi, Texas, 1940s; **1951** Airdent unit (SS White).
+* **History (TPD4 p588):** Dr **Robert Black**, Corpus Christi, Texas, 1940s; **1951** Airdent unit (SS White).
 
-### Why It First Failed (TPD p549)
+### Why It First Failed (TPD4 p588)
 
 1. It could not make **well-defined walls and margins**, which amalgam and gold needed before bonding existed.
 2. The **air turbine handpiece** of the late 1950s made conventional preparation faster.
@@ -1200,7 +1214,7 @@ A wedge should press the band to healthy tooth through its entire buccolingual l
             },
             {
                 "title": "3. Principle and Operating Parameters",
-                "content": """*(TPD Reference, p550)*
+                "content": """*(TPD4 Reference, p589)*
 
 * A stream of **aluminium oxide** from compressed air, bottled carbon dioxide or nitrogen strikes the tooth at high velocity and removes small amounts.
 * Efficiency depends on the **hardness** of the target and the device parameters.
@@ -1217,7 +1231,7 @@ A wedge should press the band to healthy tooth through its entire buccolingual l
             },
             {
                 "title": "4. Procedure",
-                "content": """*(TPD Reference, p550 flowchart; read from page image)*
+                "content": """*(TPD4 Reference, p589 flowchart; read from page image)*
 
 1. Preoperative radiograph for interproximal caries.
 2. Isolate, preferably with rubber dam.
@@ -1236,7 +1250,7 @@ A wedge should press the band to healthy tooth through its entire buccolingual l
             },
             {
                 "title": "5. Advantages, Uses and Precautions",
-                "content": """### Advantages (TPD p549-550; TOP p297)
+                "content": """### Advantages (TPD4 p589; TOP p297)
 
 * Painless; local anesthesia rarely needed.
 * Quick; small lesion ready to restore in seconds.
@@ -1246,14 +1260,14 @@ A wedge should press the band to healthy tooth through its entire buccolingual l
 * Less sound tooth removed.
 * **Multiple quadrants** in one visit: fewer visits and better use of time *(TOP p297)*.
 
-### Clinical Uses (TPD p551)
+### Clinical Uses (TPD4 p590)
 
 * Class I, II, III, IV and V preparations.
 * Sealants and preventive restorations.
 * Repair of composite and porcelain, especially veneer margins.
 * Removal of composite and amalgam.
 
-### Precautions (TPD p551)
+### Precautions (TPD4 p590)
 
 * Patient: glasses, and rubber dam if possible. Team: masks and glasses.
 * Stop often to check. Start with **low pressure and power**, then increase.
@@ -1262,15 +1276,15 @@ A wedge should press the band to healthy tooth through its entire buccolingual l
 * Disposable mirrors.
 * May cause **subcutaneous emphysema**, like any air stream.
 
-### Accessories (TPD p551)
+### Accessories (TPD4 p590)
 
 Powder grades; tips of various diameters and angulations; abrasion resistant mirror; **sand trap**; **power plus booster**, up to **135 psi**; disposable handpiece (Airbrator); high volume evacuation (RapidVac); **MicroVibe** tip, whose vibration helps resin enter narrow gaps."""
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Pressures:** 100 cut, 80 etch, 135 booster, 40 to 160 range *(TPD p550-551)*.
-* **Catch question:** Robert Black or GV Black? Air abrasion is **Robert** Black *(TPD p549)*.
-* **Catch question:** which size for a small cavity? 27 micrometres *(TPD p550)*."""
+                "content": """* **Pressures:** 100 cut, 80 etch, 135 booster, 40 to 160 range *(TPD4 p589-590)*.
+* **Catch question:** Robert Black or GV Black? Air abrasion is **Robert** Black *(TPD4 p588)*.
+* **Catch question:** which size for a small cavity? 27 micrometres *(TPD4 p589)*."""
             },
             {
                 "title": "7. Must-Draw Diagram: Nozzle, Distance and Angle",
@@ -1282,15 +1296,15 @@ Powder grades; tips of various diameters and angulations; abrasion resistant mir
                 "title": "Air Abrasion versus Rotary Cutting",
                 "headers": ["Feature", "Air abrasion", "Rotary handpiece"],
                 "rows": [
-                    ["Mechanism", "Particle stream, nonrotary (TPD p549)", "Rotating bur"],
-                    ["Pain and anesthesia", "Painless, rarely needed (TPD p549)", "Often needed (extra)"],
-                    ["Vibration and heat", "None (TPD p549-550)", "Present (TOP p289)"],
-                    ["Walls and margins", "Not well-defined (TPD p549)", "Well-defined"],
-                    ["Best material", "Bonded (TPD p549)", "Any, including amalgam"]
+                    ["Mechanism", "Particle stream, nonrotary (TPD4 p589)", "Rotating bur"],
+                    ["Pain and anesthesia", "Painless, rarely needed (TPD4 p589)", "Often needed (extra)"],
+                    ["Vibration and heat", "None (TPD4 p589)", "Present (TOP p289)"],
+                    ["Walls and margins", "Not well-defined (TPD4 p588)", "Well-defined"],
+                    ["Best material", "Bonded (TPD4 p588)", "Any, including amalgam"]
                 ]
             },
             {
-                "title": "27 versus 50 Micrometre Particles (TPD p550)",
+                "title": "27 versus 50 Micrometre Particles (TPD4 p589)",
                 "headers": ["Feature", "27 micrometres", "50 micrometres"],
                 "rows": [
                     ["Speed", "Slower", "Faster"],
@@ -1300,19 +1314,19 @@ Powder grades; tips of various diameters and angulations; abrasion resistant mir
         ],
         "must_draw": "Air abrasion nozzle at 45 degrees and 1 to 2 mm from the tooth with particle stream and suction, beside a pressure scale (80, 100, 135, 160 psi).",
         "viva_questions": [
-            "Define air abrasion. (Answer: A pseudomechanical, nonrotary method of cutting and removing dental hard tissue [TPD p549].)",
-            "Who introduced it? (Answer: Dr Robert Black in the 1940s [TPD p549].)",
-            "First unit? (Answer: Airdent, SS White, 1951 [TPD p549].)",
-            "Which particles are used? (Answer: Aluminium oxide, 27 or 50 micrometres [TPD p550].)",
-            "Pressure for cutting and for etching? (Answer: 100 psi and 80 psi [TPD p550].)",
-            "Why did it fail in the 1950s? (Answer: No defined margins, arrival of the air turbine, and no high-velocity suction [TPD p549].)",
-            "Working distance? (Answer: 0.5 to 2 mm [TPD p550].)",
-            "Angle of the tip? (Answer: 45 degrees [TPD p551].)",
-            "Which unit uses water spray? (Answer: RONDOflex plus [TPD p550].)",
-            "How is caries removal checked? (Answer: By reapplying caries detecting dye [TPD p550].)",
-            "Etching time after air abrasion? (Answer: 20 seconds [TPD p550].)",
-            "Name a complication. (Answer: Subcutaneous emphysema [TPD p551].)",
-            "What does the power plus booster do? (Answer: Recompresses air up to 135 psi [TPD p551].)",
+            "Define air abrasion. (Answer: A pseudomechanical, nonrotary method of cutting and removing dental hard tissue [TPD4 p589].)",
+            "Who introduced it? (Answer: Dr Robert Black in the 1940s [TPD4 p588].)",
+            "First unit? (Answer: Airdent, SS White, 1951 [TPD4 p588].)",
+            "Which particles are used? (Answer: Aluminium oxide, 27 or 50 micrometres [TPD4 p589].)",
+            "Pressure for cutting and for etching? (Answer: 100 psi and 80 psi [TPD4 p589].)",
+            "Why did it fail in the 1950s? (Answer: No defined margins, arrival of the air turbine, and no high-velocity suction [TPD4 p588].)",
+            "Working distance? (Answer: 0.5 to 2 mm [TPD4 p589].)",
+            "Angle of the tip? (Answer: 45 degrees [TPD4 p590].)",
+            "Which unit uses water spray? (Answer: RONDOflex plus [TPD4 p589].)",
+            "How is caries removal checked? (Answer: By reapplying caries detecting dye [TPD4 p589].)",
+            "Etching time after air abrasion? (Answer: 20 seconds [TPD4 p589].)",
+            "Name a complication. (Answer: Subcutaneous emphysema [TPD4 p590].)",
+            "What does the power plus booster do? (Answer: Recompresses air up to 135 psi [TPD4 p590].)",
             "Why is it suited to children? (Answer: No vibration or pain, anesthesia rarely needed, and several quadrants can be treated in a visit [TOP p297].)"
         ]
     },

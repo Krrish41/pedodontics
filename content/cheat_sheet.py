@@ -43,8 +43,8 @@ CHAPTERS = [
             "Infant and parent: microbes 6-8 h after birth; first visit within 6 months of first tooth; Nowak 1995 guidance, 1997 first visit; gum pads first week, 2 x 2 inch gauze, twice a day; bottle dilution 1/3, 2/3, water; recall 3 months high risk, 6 months low; paste once, twice, thrice by age; injuries 12-30 months (TOP p217-230).",
             "Sealants: Simonsen 1978; Nagano V 34, IK 26, I 19, U 14, inverted Y 7%; Buonocore 1955, Bowen 1965, Nuva-Seal 1971; 37% acid, 30 s primary, 20 s permanent, wash 30, dry 15, re-etch 10; ages 3-4, 6-7, 11-13 (TPD p280-289; TOP p242).",
             "Fluorides: 1 ppm; ppm = 0.34/E; school 4.5 times; NaF 2% x 4, SnF2 8% yearly, APF 1.23% twice a year; Duraphat 22,600 ppm; supplements 0.25, 0.50, 1.00 mg; safe 8-16, toxic 16-32, lethal 32-64 mg/kg; act at 5 and 15 mg/kg; Dean 0-4, TF 0-9; Nalgonda 1974 (TPD p331-343).",
-            "Operative dentistry: Black 1924, Simon VI, Finn, Mount and Hume 1998 (3 x 4); enamel 1 mm; Class I 0.5 mm into dentin, total 1.5-2.0; isthmus 1/2 (TPD) or 1/3 (TOP); 1.6 mm to horn, Rodda 1 mm; pulp 46 and 55 C, 2 mm dentin; Barnum 1864; dam 0.15-0.35 mm; air abrasion 27 or 50 micrometres, 100 psi (TPD p536-551; TOP p280-298).",
-            "Materials: high copper above 12%, creep 0.05-0.09%, condense in 4 min, mercury 50 micrograms per cubic metre; composite Bowen 1962, etch 37%, 20-30 micrometres, 400-500 nm, 1-2 mm layers; Ca(OH)2 pH 12.5-12.8, Hermann; GIC Wilson and Kent 1969, 1.5:1 and 3:1, 10% polyacrylic 10 s, 10 ppm fluoride (TPD p553-564; TOP p299-313).",
+            "Operative dentistry: Black 1924, Simon VI, Finn, Mount and Hume 1998 (3 x 4); enamel 1 mm; Class I 0.5 mm into dentin, total 1.5-2.0; isthmus 1/2 (TPD4) or 1/3 (TOP); 1.6 mm to horn, Rodda 1 mm; pulp 46 and 55 C, 2 mm dentin; Barnum 1864; dam 0.15-0.35 mm; air abrasion 27 or 50 micrometres, 100 psi (TPD4 p575-590; TOP p280-298).",
+            "Materials: high copper above 12%, creep 0.05-0.09%, condense in 4 min, mercury 50 micrograms per cubic metre; composite Bowen 1962, etch 37%, 20-30 micrometres, 400-500 nm, 1-2 mm layers; Ca(OH)2 pH 12.5-12.8, Hermann; GIC Wilson and Kent 1969, 1.5:1 and 3:1, 10% polyacrylic 10 s, 10 ppm fluoride; zirconomer, the white amalgam (TPD4 p592-607; TOP p299-313).",
             "Minimal intervention: control, remineralize, minimal surgery, repair; Knight and Hunt 1984, Mount and Hume 1997, 3 sites and sizes 0-4; tunnel 2-2.5 mm below ridge, slot in deciduous teeth, proximal approach radiopaque; laminate etch 15 s; partial excavation 80% vs stepwise 56% (TPD p566-571; TOP p313-320; AAPD Restorative p2-3).",
             "ART: hand instruments alone plus adhesive material; Zimbabwe and Thailand, WHO 1994; eye to tooth 30-35 cm, assistant 10-15 cm higher; liquid on a wet pellet conditions; finger press; no biting for half an hour; life two years, one surface only (TPD p572-577; TOP p314-315).",
             "Stainless steel crowns: 1947 Rocky Mountain, Humphrey 1950, Mink and Bennett; 18-8 steel, Inconel 600; occlusal 1.0-1.5 mm (TPD) or 1.5-2.0 mm (TOP), taper 2-5 or 10 degrees, feather edge; cut 1 mm below scratch line; pliers 114 contour, 417 crimp; two-thirds cement; Hall: separators, GIC, 2-3 min bite (TPD p579-592; TOP p321-332).",
@@ -657,40 +657,45 @@ CHAPTERS = [
                 "title": "24. Master Matrix: Pediatric Operative Dentistry (Chapter 44)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Primary molar** | Thin enamel, high mesial horn, broad contact, narrow table, furcation canals | TPD p537 |
-| **Classes** | Black I to V; Simon VI; Finn for primary teeth | TPD p536-538 |
+| **Primary molar** | Thin enamel, high mesial horn, broad contact, narrow table, furcation canals | TPD4 p576 |
+| **Classes** | Black I to V; Simon VI; Finn for primary teeth | TPD4 p577-578 |
 | **Mount and Hume** | Sites: fissure, contact, cervical; sizes 1 to 4 | TOP p286 |
-| **Steps** | Outline, resistance, retention, convenience; caries, pulp, secondary form, finish, clean | TPD p539 |
+| **Steps** | Outline, resistance, retention, convenience; caries, pulp, secondary form, finish, clean | TPD4 p578 |
 | **Recent concept** | Constriction with conservation; Martin et al 2000 | TOP p288-289 |
 | **Pulp limits** | 46 C stasis; 55 C necrosis; 2 mm dentin | TOP p289 |
-| **Class I** | 0.5 mm into dentin; total 1.5 to 2.0 mm | TPD p540 |
-| **Isthmus** | 1/2 intercuspal; not more than 1/3 | TPD p540; TOP p296 |
-| **Dovetail** | Contraindicated by Kennedy 1997 | TPD p540 |
-| **Groove** | Not given; U-shaped groove helps | TPD p540; TOP p296 |
-| **Rubber dam** | Barnum 1864; shiny side to tissue; medium for endodontics | TPD p542-543; TOP p294 |
+| **Class I** | 0.5 mm into dentin; total 1.5 to 2.0 mm | TPD4 p579 |
+| **Isthmus** | 1/2 intercuspal; not more than 1/3 | TPD4 p579; TOP p296 |
+| **Dovetail** | Contraindicated by Kennedy 1997 | TPD4 p579 |
+| **Groove** | Not given; U-shaped groove helps | TPD4 p579; TOP p296 |
+| **Rubber dam** | Barnum 1864; shiny side to tissue; medium for endodontics | TPD4 p581-582; TOP p294 |
+| **Dam material** | Cis-1,4 polyisoprene; Isodam and Flexidam are nonlatex | TPD4 p582 |
 | **Holes** | Upper e 3.5 cm, lower c 4.5 cm, 40 degrees | TOP p294 |
 | **Clamps** | Primary molars: second 26, 27 or 3; first 2, 2A; incisors 0 | TOP p294 |
-| **Matrix** | Ivory 1 unilateral; Ivory 8 and Toffelmire universal | TPD p541 |
-| **Wedge** | Base angle, base width, height, concavity | TPD p542 |
-| **Air abrasion** | Robert Black; Airdent 1951; 100 psi cut, 80 psi etch | TPD p549-550 |"""
+| **Matrix** | Ivory 1 unilateral; Ivory 8 and Toffelmire universal | TPD4 p580 |
+| **Wedge** | Base angle, base width, height, concavity; single, double, wedge wedging, piggyback | TPD4 p581 |
+| **Air abrasion** | Robert Black; Airdent 1951; 100 psi cut, 80 psi etch | TPD4 p588-589 |"""
             },
             {
                 "title": "25. Master Matrix: Restorative Materials (Chapter 45)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Amalgam alloys** | High copper above 12 percent, low below 6 percent; zinc limit 0.01 percent | TPD p553 |
-| **1-hour strength** | High-copper above 250 MPa; lathe-cut 45 MPa | TPD p553 |
-| **Phases** | Gamma 1 Ag2Hg3 first, gamma 2 Sn7Hg later | TPD p554 |
-| **Mercury** | 50 micrograms per cubic metre a day; scrap under water | TPD p554-555 |
-| **Bonded amalgam** | Panavia EX, Amalgambond; less leakage and flexure | TPD p555 |
-| **Composite** | Bowen 1962; Buonocore 1954; Lutz and Phillips 1983 | TPD p556; TOP p305 |
-| **Curing** | 400 to 500 nm; 600 and 400 mW/cm2; 1 to 2 mm; below 1 mm away | TPD p557 |
+| **Amalgam alloys** | High copper above 12 percent, low below 6 percent; zinc limit 0.01 percent | TPD4 p592 |
+| **1-hour strength** | High-copper above 250 MPa; lathe-cut 45 MPa | TPD4 p592 |
+| **Phases** | Gamma 1 Ag2Hg3 first, gamma 2 Sn7Hg later | TPD4 p593 |
+| **Mercury** | 50 micrograms per cubic metre a day; scrap under water | TPD4 p594 |
+| **Bonded amalgam** | Panavia EX, Amalgambond; less leakage and flexure | TPD4 p594 |
+| **Composite** | Bowen 1962; Buonocore 1954; Lutz and Phillips 1983 | TPD4 p595; TOP p305 |
+| **Curing** | 400 to 500 nm; 600 and 400 mW/cm2; 1 to 2 mm; below 1 mm away | TPD4 p596 |
 | **Etch and condition** | 37 percent phosphoric; 10 percent polyacrylic for 10 s | TOP p303, p308 |
-| **Compomer** | Light cured composite with ionomer glass; primary teeth | TPD p558; TOP p301 |
-| **Calcium hydroxide** | Nygren 1838, Hermann; alkaline phosphatase; three zones | TPD p559-560 |
-| **Weeping canal** | Calcium hydroxide changes acidic to basic | TPD p560 |
-| **GIC powder** | CaF2 34.2, silica 29, alumina 16.6, AlPO4 9.9, cryolite 5 percent | TPD p561-562 |
-| **GIC types** | I luting, II restorative, III lining, VIII ART, IX pediatric | TPD p561 |
+| **Compomer** | Light cured composite with ionomer glass; primary teeth | TPD4 p597; TOP p301 |
+| **Calcium hydroxide** | Nygren 1838, Hermann; alkaline phosphatase; three zones | TPD4 p598-600 |
+| **Calcium hydroxide liner** | Sets as amorphous calcium disalicylate; radiopaque by calcium tungstate or barium sulfate | TPD4 p599 |
+| **Weeping canal** | Calcium hydroxide changes acidic to basic | TPD4 p600 |
+| **GIC powder** | CaF2 34.2, silica 29, alumina 16.6, AlPO4 9.9, cryolite 5 percent | TPD4 p601-603 |
+| **GIC types** | I luting, II restorative, III lining, VIII ART, IX pediatric | TPD4 p602 |
+| **Nanoionomer** | Nanoparticles fill gaps between glass particles; polish, esthetics, wear resistance | TPD4 p606 |
+| **Zirconomer** | Zirconia filled glass ionomer, white amalgam; load bearing, ART, no mercury | TPD4 p607 |
+| **Smart composite** | Release on command of antimicrobials or fluoride | TPD4 p597 |
 | **GIC set** | Calcium chains first, aluminium later; coat with resin | TOP p303-304 |
 | **Fluoride** | Settles at 10 ppm; rechargeable | TOP p305 |
 | **AAPD choices** | GIC Class I; RMGIC, composite, amalgam, compomer Class I and II in primary teeth | AAPD Restorative p4-6 |"""

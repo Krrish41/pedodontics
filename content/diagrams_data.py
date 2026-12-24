@@ -2972,7 +2972,7 @@ def _svg_ch03_age():
 
 
 def _svg_ch44_teeth():
-    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="PRIMARY VERSUS PERMANENT MOLAR (TPD p537-538; TOP p281-283)")]
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="PRIMARY VERSUS PERMANENT MOLAR (TPD4 p576-577; TOP p281-283)")]
     p.append(_panel(20, 48, 385, 456, "PRIMARY MOLAR", "#f43f5e") + _panel(415, 48, 385, 456, "PERMANENT MOLAR", "#38bdf8"))
     # primary: bulbous crown, narrow table, constricted neck, high furcation, flared roots
     p.append('<path d="M168 112 Q190 104 212 114 Q236 104 258 112 Q300 150 300 186 Q298 214 272 226 L300 300 Q316 350 304 396 Q286 372 268 320 L238 256 L188 256 L158 320 Q140 372 122 396 Q110 350 126 300 L154 226 Q128 214 126 186 Q126 150 168 112 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>')
@@ -3000,7 +3000,7 @@ def _svg_ch44_teeth():
 
 
 def _svg_ch44_classes():
-    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="CAVITY CLASSES AND THE SITE-SIZE GRID (TPD p536-538; TOP p285-286)")]
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="CAVITY CLASSES AND THE SITE-SIZE GRID (TPD4 p577-578; TOP p285-286)")]
     d = [("CLASS I", "Pit and fissure", "m"), ("CLASS II", "Proximal, posterior", "m"), ("CLASS III", "Proximal, angle intact", "a"), ("CLASS IV", "Incisal angle involved", "a"), ("CLASS V", "Gingival third", "a"), ("CLASS VI (Simon)", "Incisal edge or cusp tip", "a")]
     for i, (a, b, k) in enumerate(d):
         x, y = 20 + (i % 3) * 263, 48 + (i // 3) * 142
@@ -3028,7 +3028,7 @@ def _svg_ch44_classes():
 
 
 def _svg_ch44_principles():
-    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="NINE STEPS OF TOOTH PREPARATION (TPD p539; TOP p289)")]
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="NINE STEPS OF TOOTH PREPARATION (TPD4 p578; TOP p289)")]
     p.append(_panel(20, 48, 285, 436, "INITIAL PREPARATION", "#38bdf8") + _panel(320, 48, 285, 436, "FINAL PREPARATION", "#34d399") + _panel(620, 48, 180, 436, "PULP HEAT LIMIT", "#f43f5e"))
     a = [("1. Outline form", "and initial depth"), ("2. Primary resistance", "tooth and filling do not break"), ("3. Primary retention", "filling does not come out"), ("4. Convenience", "see, reach, operate")]
     b = [("5. Remove infected dentin", "and old material"), ("6. Pulp protection", "if indicated"), ("7. Secondary resistance", "and retention: locks, grooves"), ("8. Finish external walls", "seal, smooth, strong"), ("9. Clean, inspect, seal", "remove debris, dry, check")]
@@ -3052,7 +3052,7 @@ def _svg_ch44_principles():
 
 
 def _svg_ch44_class2():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="CLASS II CAVITY IN A PRIMARY MOLAR (TPD p540; TOP p295-296)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="CLASS II CAVITY IN A PRIMARY MOLAR (TPD4 p579; TOP p295-296)")]
     p.append(_panel(20, 48, 480, 426, "MESIODISTAL SECTION") + _panel(515, 48, 285, 426, "OCCLUSAL OUTLINE BY TOOTH", "#38bdf8"))
     p.append('<path d="M130 130 Q170 112 214 130 Q258 112 306 130 Q364 190 350 250 Q338 282 316 292 L330 400 L296 400 L262 324 L176 324 L142 400 L108 400 L122 292 Q98 282 88 250 Q76 190 130 130 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>')
     p.append('<path d="M140 148 Q172 132 214 148 Q258 132 298 148 Q342 196 332 246 Q322 270 304 282 L316 392 L300 392 L268 312 L170 312 L138 392 L122 392 L134 282 Q114 270 106 246 Q96 196 140 148 Z" fill="#fbbf24" opacity="0.8"/>')
@@ -3063,7 +3063,7 @@ def _svg_ch44_class2():
         dx = 5 if anchor == "start" else -5
         return f'<path d="M{x1} {y1} L{x2} {y2}" stroke="#94a3b8" stroke-width="1.5"/>' + _lines(x2 + dx, y2 + 4, rows, 13, 16, "#e2e8f0", anchor)
     p.append(tag(302, 164, 372, 100, ["Rounded", "axiopulpal angle"]) + tag(318, 204, 372, 160, ["Axial wall", "follows contour"]) + tag(338, 238, 372, 224, ["Gingival seat:", "NO bevel"]) + tag(290, 206, 372, 286, ["Mesial pulp horn", "1.6 mm away in", "lower first molar"]))
-    p.append(_lines(260, 430, ["Floor 0.5 mm into dentin; total depth 1.5 to 2.0 mm", "Isthmus: 1/2 (TPD) or not more than 1/3 (TOP) intercuspal width"], 13.5, 22, "#fde68a", "middle"))
+    p.append(_lines(260, 430, ["Floor 0.5 mm into dentin; total depth 1.5 to 2.0 mm", "Isthmus: 1/2 (TPD4) or not more than 1/3 (TOP) intercuspal width"], 13.5, 22, "#fde68a", "middle"))
     t = [("First primary molar", "half way across", "M592 {a} H650 M592 {b} V{c}"), ("Lower second primary molar", "all pits and fissures", ""), ("Upper second primary molar", "nearest pit; spare oblique ridge", "")]
     for i, (a, b, _) in enumerate(t):
         y = 84 + i * 130
@@ -3078,7 +3078,7 @@ def _svg_ch44_class2():
 
 
 def _svg_ch44_dam():
-    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="RUBBER DAM CLAMP AND HOLE POSITIONS (TPD p543-549; TOP p294)")]
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="RUBBER DAM CLAMP AND HOLE POSITIONS (TPD4 p582-588; TOP p294)")]
     p.append(_panel(20, 48, 330, 270, "WINGED CLAMP") + _panel(365, 48, 213, 270, "MAXILLARY ARCH", "#38bdf8") + _panel(588, 48, 212, 270, "MANDIBULAR ARCH", "#34d399"))
     p.append('<path d="M112 210 Q72 96 185 92 Q298 96 258 210" fill="none" stroke="#cbd5e1" stroke-width="15"/>')
     for s in (1, -1):
@@ -3107,7 +3107,7 @@ def _svg_ch44_dam():
 
 
 def _svg_ch44_wedge():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="MATRIX BAND AND WEDGE (TPD p540-542)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="MATRIX BAND AND WEDGE (TPD4 p579-581)")]
     p.append(_panel(20, 48, 385, 300, "BAND WITH WEDGE", "#34d399") + _panel(415, 48, 385, 300, "BAND WITHOUT WEDGE", "#f43f5e"))
     for x0, ok in ((20, True), (415, False)):
         p.append(f'<path d="M{x0 + 40} 120 Q{x0 + 110} 100 {x0 + 184} 120 Q{x0 + 194} 170 {x0 + 160} 236 L{x0 + 156} 330 H{x0 + 60} L{x0 + 52} 236 Q{x0 + 20} 170 {x0 + 40} 120 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>')
@@ -3130,7 +3130,7 @@ def _svg_ch44_wedge():
 
 
 def _svg_ch44_air():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="AIR ABRASION: NOZZLE, DISTANCE AND PRESSURE (TPD p549-551)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="AIR ABRASION: NOZZLE, DISTANCE AND PRESSURE (TPD4 p588-590)")]
     p.append(_panel(20, 48, 500, 386, "AT THE TOOTH") + _panel(535, 48, 265, 386, "PRESSURE (psi)", "#38bdf8"))
     p.append('<path d="M120 300 Q170 270 230 296 Q290 270 340 300 Q360 350 336 420 H126 Q100 350 120 300 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><path d="M212 292 Q230 330 256 288 Z" fill="#7f1d1d"/>')
     p.append('<path d="M376 116 L398 138 L292 244 L270 222 Z" fill="#64748b" stroke="#cbd5e1" stroke-width="2"/><path d="M270 222 L292 244 L276 252 L262 238 Z" fill="#cbd5e1"/>')
@@ -3148,7 +3148,7 @@ def _svg_ch44_air():
 
 
 def _svg_ch45_amalgam():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="AMALGAMATION AND EARLY STRENGTH (TPD p553-554; TOP p311-312)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="AMALGAMATION AND EARLY STRENGTH (TPD4 p592-593; TOP p311-312)")]
     fr = [("1. TRITURATE", "#94a3b8"), ("2. DISSOLVE AND CRYSTALLIZE", "#38bdf8"), ("3. SET MASS", "#34d399")]
     for i, (t, c) in enumerate(fr):
         x = 20 + i * 263
@@ -3173,7 +3173,7 @@ def _svg_ch45_amalgam():
 
 
 def _svg_ch45_bonded():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="BONDED AMALGAM AND MERCURY HYGIENE (TPD p554-555)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="BONDED AMALGAM AND MERCURY HYGIENE (TPD4 p594)")]
     p.append(_panel(20, 48, 385, 386, "BONDED AMALGAM IN SECTION"))
     p.append('<path d="M62 130 Q120 108 210 130 Q300 108 358 130 Q384 200 352 270 L340 330 H80 L68 270 Q36 200 62 130 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/><path d="M84 152 Q140 134 210 152 Q280 134 336 152 Q356 204 330 262 L320 330 H100 L90 262 Q64 204 84 152 Z" fill="#fbbf24" opacity="0.8"/><path d="M160 330 V276 L176 246 L210 260 L244 246 L260 276 V330 Z" fill="#be123c"/>')
     p.append('<path d="M138 119 L142 220 H278 L282 119 Q240 120 210 130 Q180 120 138 119 Z" fill="#64748b"/><path d="M140 196 L141 226 H279 L280 196 L272 212 H148 Z" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1.5"/><path d="M138 119 L140 152 M282 119 L280 152" stroke="#f43f5e" stroke-width="5"/>')
@@ -3190,7 +3190,7 @@ def _svg_ch45_bonded():
 
 
 def _svg_ch45_fillers():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="COMPOSITE FILLER FAMILIES (TPD p556-558; TOP p306)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="COMPOSITE FILLER FAMILIES (TPD4 p595-597; TOP p306)")]
     d = [("MACROFILLED", "strong, radiopaque", "rough, wears", "#f43f5e"), ("MICROFILLED", "smoothest, esthetic", "weak, low filler", "#fbbf24"), ("HYBRID", "strong and polishable", "still shrinks", "#34d399"), ("FLOWABLE", "wets every gap", "high shrinkage", "#38bdf8")]
     for i, (a, g, b, c) in enumerate(d):
         x = 20 + i * 198
@@ -3221,7 +3221,7 @@ def _svg_ch45_fillers():
 
 
 def _svg_ch45_curing():
-    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="INCREMENTS, LIGHT AND BONDING (TPD p557; TOP p303-309)")]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="INCREMENTS, LIGHT AND BONDING (TPD4 p596; TOP p303-309)")]
     p.append(_panel(20, 48, 440, 418, "PLACE IN INCREMENTS"))
     p.append('<path d="M70 190 Q150 168 238 190 Q326 168 406 190 L392 400 H84 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/><path d="M94 212 Q160 194 238 212 Q316 194 382 212 L372 400 H104 Z" fill="#fbbf24" opacity="0.8"/>')
     p.append('<path d="M150 180 V340 H326 V180 Q284 178 238 190 Q192 178 150 180 Z" fill="#0b1329"/><path d="M150 340 V270 L260 340 Z" fill="#93c5fd" stroke="#1d4ed8"/><path d="M326 340 V270 L260 340 Z" fill="#60a5fa" stroke="#1d4ed8"/><path d="M150 270 L260 340 L326 270 V232 L150 206 Z" fill="#bfdbfe" stroke="#1d4ed8"/>')
@@ -3242,7 +3242,7 @@ def _svg_ch45_curing():
 
 
 def _svg_ch45_caoh():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="CALCIUM HYDROXIDE: ZONES AND ACTION (TPD p559-560; TOP p313)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="CALCIUM HYDROXIDE: ZONES AND ACTION (TPD4 p598-600; TOP p313)")]
     p.append(_panel(20, 48, 400, 386, "UNDER THE DRESSING, 4 TO 9 DAYS"))
     z = [("Calcium hydroxide, pH 12.5 to 12.8", "#f8fafc", "#0b1329", 44), ("1. Coagulation necrosis", "#7f1d1d", "#fecaca", 58), ("2. Deep staining, osteodentin", "#a16207", "#fef3c7", 58), ("3. Odontoblast layer", "#fbbf24", "#0b1329", 34), ("Near normal pulp, slightly hyperemic", "#be123c", "#ffe4e6", 104)]
     y = 88
@@ -3263,7 +3263,7 @@ def _svg_ch45_caoh():
 
 
 def _svg_ch45_gicset():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="GLASS IONOMER: SETTING REACTION (TPD p561-563; TOP p301-303)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="GLASS IONOMER: SETTING REACTION (TPD4 p601-604; TOP p301-303)")]
     p.append(_panel(20, 48, 385, 262, "ACID ATTACKS THE GLASS") + _panel(415, 48, 385, 262, "SET CEMENT", "#34d399"))
     p.append('<path d="M90 170 L130 110 L200 100 L240 150 L228 220 L160 246 L104 226 Z" fill="#64748b" stroke="#cbd5e1" stroke-width="3"/>' + _lines(166, 168, ["Calcium", "fluoroalumino-", "silicate glass"], 13.5, 18, "#f8fafc", "middle"))
     for i, (t, x, y, c) in enumerate((("Ca", 292, 112, "#38bdf8"), ("Al", 322, 160, "#fbbf24"), ("Na", 292, 208, "#a78bfa"), ("F", 322, 250, "#34d399"))):
@@ -3293,6 +3293,33 @@ def _svg_ch45_ion():
     p.append('<path d="M460 90 V330 H784" stroke="#cbd5e1" stroke-width="2.5" fill="none"/><path d="M462 104 C480 230 520 282 580 288 L660 290 L668 200 C680 270 700 288 780 290" stroke="#38bdf8" stroke-width="4" fill="none"/><path d="M460 290 H784" stroke="#34d399" stroke-width="2" stroke-dasharray="6,5"/>')
     p.append(_lines(490, 112, ["Generous at first"], 14, 16, "#7dd3fc") + _lines(480, 316, ["about 1 month"], 13.5, 16, "#e2e8f0") + _lines(776, 316, ["steady, 10 ppm"], 13.5, 16, "#6ee7b7", "end") + _arrow(668, 156, 668, 196, "#fbbf24") + _lines(668, 146, ["Topical fluoride recharges"], 13.5, 16, "#fde68a", "middle"))
     p.append(_lines(607, 366, ["Resin coat guards Type II.1 for 1 to 24 hours", "Not for dry mouth patients", "Compomer: low release, not a reservoir"], 14, 24, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch45_newer():
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="NEWER MATERIALS: FILLING THE GAPS (TPD4 p597, p606-607)")]
+    d = [("CONVENTIONAL GIC", "gaps between glass", "10 to 20 micrometres", "#94a3b8"), ("NANOIONOMER", "nanoparticles fill gaps", "polish and wear better", "#38bdf8"), ("ZIRCONOMER", "zirconia reinforces", "the white amalgam", "#34d399")]
+    big = [(60, 122, 25), (126, 112, 22), (190, 128, 25), (90, 182, 24), (160, 186, 26)]
+    for i, (a, b, c, col) in enumerate(d):
+        x = 20 + i * 263
+        p.append(_panel(x, 48, 254, 242, a, col) + f'<rect x="{x + 22}" y="82" width="210" height="136" rx="8" fill="#e0f2fe"/>')
+        for a1, b1, r in big:
+            p.append(f'<circle cx="{x + a1}" cy="{b1}" r="{r}" fill="#64748b" stroke="#334155" stroke-width="1.5"/>')
+        if i == 1:
+            for yy in range(90, 214, 11):
+                for xx in range(30, 230, 11):
+                    if all((xx - a1) ** 2 + (yy - b1) ** 2 > (r + 5) ** 2 for a1, b1, r in big):
+                        p.append(f'<circle cx="{x + xx}" cy="{yy}" r="3.2" fill="#0284c7"/>')
+        if i == 2:
+            for xx, yy in ((92, 140), (158, 146), (40, 160), (126, 156), (212, 168), (126, 206), (40, 92), (158, 92), (216, 94), (46, 206)):
+                p.append(f'<path d="M{x + xx} {yy - 9} L{x + xx + 8} {yy} L{x + xx} {yy + 9} L{x + xx - 8} {yy} Z" fill="#059669"/>')
+        p.append(_lines(x + 127, 246, [b, c], 14, 22, "#e2e8f0", "middle"))
+    p.append(_panel(20, 304, 490, 172, "STIMULI RESPONSIVE COMPOSITE", "#a78bfa"))
+    p.append(_box(36, 346, 140, 100, "#fbbf24", [("TRIGGER", "#fde68a", True), ("heat, stress, pH", "#e2e8f0", False), ("moisture, electric", "#e2e8f0", False), ("or magnetic field", "#e2e8f0", False)], 13))
+    p.append(_arrow(178, 396, 204, 396) + _box(206, 366, 118, 60, "#a78bfa", [("COMPOSITE", "#c4b5fd", True), ("property changes", "#e2e8f0", False)], 13) + _arrow(326, 396, 352, 396))
+    p.append(_box(354, 346, 142, 100, "#34d399", [("RELEASE", "#6ee7b7", True), ("antimicrobials", "#e2e8f0", False), ("or fluoride", "#e2e8f0", False), ("on command", "#e2e8f0", False)], 13))
+    p.append(_panel(522, 304, 278, 172, "ZIRCONOMER: USE IT FOR", "#34d399") + _lines(540, 350, ["Class I and II cavities", "Sandwich base, core build-up", "Pediatric and geriatric teeth", "ART; no mercury", "Fluoride release"], 14, 24))
     p.append('</svg>')
     return "".join(p)
 
@@ -10059,6 +10086,8 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch46_prr()
     if "resto_ch46_when_to_restore_deep_caries" in ch_id:
         return _svg_ch46_deep()
+    if "resto_ch45_newer_materials" in ch_id:
+        return _svg_ch45_newer()
     if "resto_ch45_silver_amalgam" in ch_id:
         return _svg_ch45_amalgam()
     if "resto_ch45_mercury_bonded_amalgam" in ch_id:
@@ -11584,6 +11613,10 @@ LAYMAN_ANALOGIES = {
     "resto_ch46_when_to_restore_deep_caries": {
         "title": "Starving the Garrison",
         "analogy": "You need not kill every bacterium in the fort. Seal the gates well and those inside starve. Digging for the last one may break into the pulp."
+    },
+    "resto_ch45_newer_materials": {
+        "title": "Sand Between the Stones",
+        "analogy": "A wall of stones alone has gaps. Nanoparticles are sand poured into the gaps, and zirconia is steel mixed with the stone. A stimuli responsive filling is a door that opens only when the bell rings."
     },
     "resto_ch45_silver_amalgam": {
         "title": "Sugar Cubes in Syrup",
@@ -14228,75 +14261,80 @@ FLASHCARDS = {
         {"q": "Stepwise at 5 years?", "a": "56 percent (AAPD Restorative p2)."},
         {"q": "Infiltration is for?", "a": "Noncavitated interproximal and white-spot lesions (AAPD Restorative p3)."}
     ],
+    "resto_ch45_newer_materials": [
+        {"q": "White amalgam?", "a": "Zirconomer, a glass ionomer with zirconia fillers (TPD4 p607)."},
+        {"q": "Nanoionomer: where do nanoparticles go?", "a": "Into the spaces between glass particles (TPD4 p606)."},
+        {"q": "Release on command?", "a": "Stimuli responsive composite: antimicrobials or fluoride (TPD4 p597)."}
+    ],
     "resto_ch45_silver_amalgam": [
-        {"q": "Mercury for lathe-cut alloy?", "a": "About 50 percent (TPD p554)."},
-        {"q": "Gamma 2 phase?", "a": "Sn7Hg, in low copper amalgam (TPD p554; TOP p311)."},
+        {"q": "Mercury for lathe-cut alloy?", "a": "About 50 percent (TPD4 p593)."},
+        {"q": "Gamma 2 phase?", "a": "Sn7Hg, in low copper amalgam (TPD4 p593; TOP p311)."},
         {"q": "Condense within?", "a": "4 minutes (TOP p311)."}
     ],
     "resto_ch45_mercury_bonded_amalgam": [
-        {"q": "Safe mercury level?", "a": "50 micrograms per cubic metre of air per day (TPD p554)."},
-        {"q": "Scrap storage?", "a": "Sealed container with water (TPD p555)."},
+        {"q": "Safe mercury level?", "a": "50 micrograms per cubic metre of air per day (TPD4 p594)."},
+        {"q": "Scrap storage?", "a": "Sealed container with water (TPD4 p594)."},
         {"q": "Coats of copal varnish?", "a": "Two (TOP p312)."}
     ],
     "resto_ch45_composite_types": [
-        {"q": "Who classified composites by filler?", "a": "Lutz and Phillips, 1983 (TPD p556)."},
+        {"q": "Who classified composites by filler?", "a": "Lutz and Phillips, 1983 (TPD4 p595)."},
         {"q": "Coupling agent?", "a": "Silane (TOP p306)."},
-        {"q": "Composite for contact point?", "a": "Condensable (TPD p557)."}
+        {"q": "Composite for contact point?", "a": "Condensable (TPD4 p596)."}
     ],
     "resto_ch45_composite_technique": [
         {"q": "Etching depth?", "a": "20 to 30 micrometres (TOP p308)."},
         {"q": "Depth of cure of hybrid?", "a": "4 to 5 mm (TOP p309)."},
-        {"q": "Curing distance?", "a": "Less than 1 mm at 90 degrees (TPD p557)."}
+        {"q": "Curing distance?", "a": "Less than 1 mm at 90 degrees (TPD4 p596)."}
     ],
     "resto_ch45_calcium_hydroxide_liners": [
-        {"q": "Enzyme activated by calcium hydroxide?", "a": "Alkaline phosphatase (TPD p559)."},
-        {"q": "Contact time for enterococci?", "a": "24 hours (TPD p559)."},
+        {"q": "Enzyme activated by calcium hydroxide?", "a": "Alkaline phosphatase (TPD4 p598)."},
+        {"q": "Contact time for enterococci?", "a": "24 hours (TPD4 p600)."},
         {"q": "Lining of choice?", "a": "Glass ionomer (TOP p313)."}
     ],
     "resto_ch45_gic_composition_setting": [
-        {"q": "First marketed GIC?", "a": "ASPA IV, 1973 (TPD p560)."},
-        {"q": "Type VIII GIC?", "a": "For ART (TPD p561)."},
+        {"q": "First marketed GIC?", "a": "ASPA IV, 1973 (TPD4 p601)."},
+        {"q": "Type VIII GIC?", "a": "For ART (TPD4 p602)."},
         {"q": "Strong chain in set GIC?", "a": "Aluminium polyacrylate (TOP p303)."}
     ],
     "resto_ch45_gic_clinical_modifications": [
         {"q": "Conditioner?", "a": "10 percent polyacrylic acid, 10 seconds (TOP p303)."},
         {"q": "Steady fluoride level?", "a": "About 10 ppm (TOP p305)."},
-        {"q": "Cermet by?", "a": "McLean and Gasser (TPD p564)."}
+        {"q": "Cermet by?", "a": "McLean and Gasser (TPD4 p605)."}
     ],
     "resto_ch44_primary_permanent_differences": [
-        {"q": "Enamel thickness: primary and permanent?", "a": "About 1 mm and 2 to 3 mm (TPD p537; TOP p281)."},
-        {"q": "Accessory canals in primary teeth?", "a": "Furcation area (TPD p537)."},
+        {"q": "Enamel thickness: primary and permanent?", "a": "About 1 mm and 2 to 3 mm (TPD4 p576; TOP p281)."},
+        {"q": "Accessory canals in primary teeth?", "a": "Furcation area (TPD4 p576)."},
         {"q": "Dentin forming cells active for?", "a": "360 days primary, 700 days permanent (TOP p283)."}
     ],
     "resto_ch44_cavity_classification": [
-        {"q": "Who added Class VI?", "a": "Simon (TPD p538)."},
+        {"q": "Who added Class VI?", "a": "Simon (TPD4 p577)."},
         {"q": "Compound cavity?", "a": "Two surfaces (TOP p286)."},
         {"q": "Code 3.4?", "a": "Cervical site, extensive size (TOP p286)."}
     ],
     "resto_ch44_cavity_principles": [
-        {"q": "Four initial steps?", "a": "Outline, resistance, retention, convenience (TPD p539)."},
+        {"q": "Four initial steps?", "a": "Outline, resistance, retention, convenience (TPD4 p578)."},
         {"q": "Heat that causes pulp necrosis?", "a": "Above 55 degrees C (TOP p289)."},
         {"q": "Recent concept?", "a": "Constriction with conservation (TOP p288)."}
     ],
     "resto_ch44_primary_modifications": [
-        {"q": "Total depth of primary Class I?", "a": "1.5 to 2.0 mm (TPD p540)."},
-        {"q": "Rodda's depth?", "a": "1 mm (TPD p540)."},
-        {"q": "Why no gingival bevel?", "a": "Rods run horizontally or occlusally (TPD p540)."}
+        {"q": "Total depth of primary Class I?", "a": "1.5 to 2.0 mm (TPD4 p579)."},
+        {"q": "Rodda's depth?", "a": "1 mm (TPD4 p579)."},
+        {"q": "Why no gingival bevel?", "a": "Rods run horizontally or occlusally (TPD4 p579)."}
     ],
     "resto_ch44_rubber_dam": [
-        {"q": "Who introduced rubber dam?", "a": "Barnum, 1864 (TPD p542)."},
+        {"q": "Who introduced rubber dam?", "a": "Barnum, 1864 (TPD4 p581)."},
         {"q": "Dam for endodontics?", "a": "Medium, 0.20 mm (TOP p294)."},
         {"q": "Clamp for primary incisors?", "a": "0 Ivory (TOP p294)."}
     ],
     "resto_ch44_matrix_wedges": [
-        {"q": "Unilateral matrix?", "a": "Ivory No. 1 (TPD p541)."},
-        {"q": "Wedge height decides?", "a": "Contact point (TPD p542)."},
+        {"q": "Unilateral matrix?", "a": "Ivory No. 1 (TPD4 p580)."},
+        {"q": "Wedge height decides?", "a": "Contact point (TPD4 p581)."},
         {"q": "Matrix for posterior composite?", "a": "Sectional with G-rings (TOP p298)."}
     ],
     "resto_ch44_air_abrasion": [
-        {"q": "Particle in air abrasion?", "a": "Aluminium oxide, 27 or 50 micrometres (TPD p550)."},
-        {"q": "Cutting pressure?", "a": "100 psi (TPD p550)."},
-        {"q": "First unit?", "a": "Airdent, 1951 (TPD p549)."}
+        {"q": "Particle in air abrasion?", "a": "Aluminium oxide, 27 or 50 micrometres (TPD4 p589)."},
+        {"q": "Cutting pressure?", "a": "100 psi (TPD4 p589)."},
+        {"q": "First unit?", "a": "Airdent, 1951 (TPD4 p588)."}
     ],
     "prev_ch03_infant_oral_health_care": [
         {"q": "When do microbes settle in the mouth?", "a": "Within 6 to 8 hours of birth (TOP p217)."},

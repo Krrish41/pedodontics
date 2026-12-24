@@ -3582,18 +3582,28 @@ CLASSIFICATION_PRESETS = {
             {"name": "Infiltration", "badge": "Noncavitated", "hemodynamics": "Low Viscosity Resin", "summary": "Also for white spots."}
         ]
     },
+    "resto_ch45_newer_materials": {
+        "title": "Newer Material Explorer (TPD4 p597, p606-607)",
+        "types": [
+            {"name": "Nanocomposite", "badge": "Smaller Filler", "hemodynamics": "Higher Concentration", "summary": "More stable, natural interface with the tooth."},
+            {"name": "Antimicrobial", "badge": "Silver, Titanium", "hemodynamics": "Or Bound Monomer", "summary": "Antibacterial without release of the monomer."},
+            {"name": "Stimuli Responsive", "badge": "Release on Command", "hemodynamics": "Heat, Stress, pH", "summary": "Gives antimicrobials or fluoride when triggered."},
+            {"name": "Nanoionomer", "badge": "Fills the Gaps", "hemodynamics": "Glass 10 to 20 micrometres", "summary": "Superb polish; small Class I, III and V."},
+            {"name": "Zirconomer", "badge": "White Amalgam", "hemodynamics": "Zirconia Fillers", "summary": "Strength without mercury; Class I, II and ART."}
+        ]
+    },
     "resto_ch45_silver_amalgam": {
-        "title": "Amalgam Alloy Explorer (TPD p553-554; TOP p310-311)",
+        "title": "Amalgam Alloy Explorer (TPD4 p592-593; TOP p310-311)",
         "types": [
             {"name": "High Copper", "badge": "Above 12%", "hemodynamics": "Gamma 2 Free", "summary": "Creep 0.05 to 0.09 percent; above 250 MPa at 1 hour."},
             {"name": "Low Copper", "badge": "Below 6%", "hemodynamics": "Gamma 2 Present", "summary": "Creep up to 6.3 percent."},
             {"name": "Lathe-Cut", "badge": "50% Mercury", "hemodynamics": "Irregular Filings", "summary": "45 MPa at 1 hour."},
-            {"name": "Spherical", "badge": "42% Mercury", "hemodynamics": "Atomized", "summary": "Easy to pack."},
+            {"name": "Spherical", "badge": "42% Mercury", "hemodynamics": "Atomized", "summary": "Easy to pack; admixed alloy has both shapes."},
             {"name": "Gallium", "badge": "Mercury Free", "hemodynamics": "Substitute", "summary": "Encouraging results in children (TOP p312)."}
         ]
     },
     "resto_ch45_mercury_bonded_amalgam": {
-        "title": "Mercury and Sealing Explorer (TPD p554-555; TOP p312)",
+        "title": "Mercury and Sealing Explorer (TPD4 p593-594; TOP p312)",
         "types": [
             {"name": "Exposure Limit", "badge": "50 micrograms", "hemodynamics": "Per Cubic Metre a Day", "summary": "Maximum considered safe."},
             {"name": "Scrap", "badge": "Under Water", "hemodynamics": "Sealed Container", "summary": "Never incinerate or heat sterilize."},
@@ -3603,7 +3613,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch45_composite_types": {
-        "title": "Composite Type Explorer (TPD p556-558)",
+        "title": "Composite Type Explorer (TPD4 p595-597)",
         "types": [
             {"name": "Hybrid", "badge": "60% Filler or More", "hemodynamics": "All Classes", "summary": "Most commonly used."},
             {"name": "Flowable", "badge": "Low Filler", "hemodynamics": "Class V, Liner", "summary": "High shrinkage."},
@@ -3613,7 +3623,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch45_composite_technique": {
-        "title": "Curing and Bonding Explorer (TPD p557; TOP p307-309)",
+        "title": "Curing and Bonding Explorer (TPD4 p596; TOP p307-309)",
         "types": [
             {"name": "Wavelength", "badge": "400 to 500 nm", "hemodynamics": "Camphorquinone 470", "summary": "Light in the blue range."},
             {"name": "Power", "badge": "600 at Source", "hemodynamics": "400 at Resin", "summary": "mW per square centimetre."},
@@ -3623,7 +3633,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch45_calcium_hydroxide_liners": {
-        "title": "Lining Material Explorer (TPD p559-560; TOP p312-313)",
+        "title": "Lining Material Explorer (TPD4 p598-600; TOP p312-313)",
         "types": [
             {"name": "Calcium Hydroxide", "badge": "pH 12.5 to 13", "hemodynamics": "Bridge Formation", "summary": "Dissolves after a year."},
             {"name": "Zinc Oxide Eugenol", "badge": "Sedative", "hemodynamics": "Temporary", "summary": "Too weak under amalgam."},
@@ -3632,7 +3642,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch45_gic_composition_setting": {
-        "title": "GIC Type Explorer (TPD p561-562)",
+        "title": "GIC Type Explorer (TPD4 p601-602)",
         "types": [
             {"name": "Type I", "badge": "Luting", "hemodynamics": "Ratio 1.5:1", "summary": "Crowns, bridges, orthodontic devices."},
             {"name": "Type II", "badge": "Restorative", "hemodynamics": "Ratio 3:1", "summary": "II.1 aesthetic, II.2 reinforced."},
@@ -3642,7 +3652,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch45_gic_clinical_modifications": {
-        "title": "GIC Modification Explorer (TPD p564; TOP p301)",
+        "title": "GIC Modification Explorer (TPD4 p605-606; TOP p301)",
         "types": [
             {"name": "Miracle Mix", "badge": "Simmons", "hemodynamics": "Amalgam Alloy", "summary": "Core build-up; poor esthetics."},
             {"name": "Cermet", "badge": "McLean and Gasser", "hemodynamics": "Sintered Silver", "summary": "Better abrasion resistance."},
@@ -3652,7 +3662,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch44_primary_permanent_differences": {
-        "title": "Primary Tooth Feature Explorer (TPD p537-538; TOP p281-283)",
+        "title": "Primary Tooth Feature Explorer (TPD4 p576-577; TOP p281-283)",
         "types": [
             {"name": "Enamel", "badge": "About 1 mm", "hemodynamics": "Permanent 2 to 3 mm", "summary": "Thin and even, so the cavity must be shallow."},
             {"name": "Cervical Rods", "badge": "Slope Occlusally", "hemodynamics": "No Gingival Bevel", "summary": "Permanent rods slope gingivally."},
@@ -3662,7 +3672,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch44_cavity_classification": {
-        "title": "Cavity Classification Explorer (TPD p536-538; TOP p285-286)",
+        "title": "Cavity Classification Explorer (TPD4 p577-578; TOP p285-286)",
         "types": [
             {"name": "Black", "badge": "Five Classes", "hemodynamics": "Site of Lesion", "summary": "Class I to V."},
             {"name": "Simon", "badge": "Class VI", "hemodynamics": "Edge or Cusp Tip", "summary": "Added to Black's classification."},
@@ -3672,7 +3682,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch44_cavity_principles": {
-        "title": "Forms of the Preparation (TPD p539; TOP p287-288)",
+        "title": "Forms of the Preparation (TPD4 p578; TOP p287-288)",
         "types": [
             {"name": "Outline", "badge": "Margins", "hemodynamics": "0.5 mm into Dentin", "summary": "Location the peripheries will occupy."},
             {"name": "Resistance", "badge": "Does Not Break", "hemodynamics": "Flat, Box, Rounded", "summary": "Withstands force along the long axis."},
@@ -3682,19 +3692,19 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch44_primary_modifications": {
-        "title": "Primary Tooth Cavity Explorer (TPD p540; TOP p295-296)",
+        "title": "Primary Tooth Cavity Explorer (TPD4 p579; TOP p295-296)",
         "types": [
             {"name": "Class I", "badge": "0.5 mm into Dentin", "hemodynamics": "Total 1.5 to 2.0 mm", "summary": "Narrow, rounded, slightly concave floor."},
             {"name": "Class II Box", "badge": "Wide Gingival Floor", "hemodynamics": "No Bevel", "summary": "Walls converge occlusally and are not flared."},
-            {"name": "Isthmus", "badge": "1/2 or 1/3", "hemodynamics": "TPD versus TOP", "summary": "Of the intercuspal width; quote both."},
+            {"name": "Isthmus", "badge": "1/2 or 1/3", "hemodynamics": "TPD4 versus TOP", "summary": "Of the intercuspal width; quote both."},
             {"name": "Lower First Molar", "badge": "1.6 mm to Horn", "hemodynamics": "Rodda 1 mm", "summary": "The central pit decays first."},
             {"name": "Class III", "badge": "Triangle", "hemodynamics": "Lingual Dovetail", "summary": "Base of the outline is gingival."}
         ]
     },
     "resto_ch44_rubber_dam": {
-        "title": "Rubber Dam Explorer (TPD p542-549; TOP p291-295)",
+        "title": "Rubber Dam Explorer (TPD4 p581-588; TOP p291-295)",
         "types": [
-            {"name": "Sheet", "badge": "Raincoat", "hemodynamics": "0.15 to 0.35 mm", "summary": "Shiny side to the tissues."},
+            {"name": "Sheet", "badge": "Raincoat", "hemodynamics": "0.15 to 0.35 mm", "summary": "Shiny side to the tissues; cis-1,4 polyisoprene, or Isodam and Flexidam in latex allergy."},
             {"name": "Clamp", "badge": "Clip", "hemodynamics": "4 Prongs, 2 Jaws", "summary": "Tie floss before use."},
             {"name": "Frame", "badge": "Hanger", "hemodynamics": "Young's, Nygaard Ostby", "summary": "Keeps the dam under tension."},
             {"name": "Split Dam", "badge": "Broken Tooth", "hemodynamics": "2 Holes 5 mm Apart", "summary": "Clamp the neighbour and seal."},
@@ -3702,7 +3712,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch44_matrix_wedges": {
-        "title": "Matrix and Wedge Explorer (TPD p541-542; TOP p297-298)",
+        "title": "Matrix and Wedge Explorer (TPD4 p580-581; TOP p297-298)",
         "types": [
             {"name": "Ivory No. 1", "badge": "Unilateral", "hemodynamics": "With Retainer", "summary": "Metallic, patent, nonanatomical."},
             {"name": "Ivory No. 8", "badge": "Universal", "hemodynamics": "With Retainer", "summary": "Metallic."},
@@ -3712,7 +3722,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch44_air_abrasion": {
-        "title": "Air Abrasion Parameter Explorer (TPD p550-551)",
+        "title": "Air Abrasion Parameter Explorer (TPD4 p589-590)",
         "types": [
             {"name": "Cutting", "badge": "100 psi", "hemodynamics": "Range 40 to 160", "summary": "Recommended pressure for cutting."},
             {"name": "Surface Etching", "badge": "80 psi", "hemodynamics": "Lower Pressure", "summary": "Recommended pressure for surface etching."},
@@ -6557,49 +6567,49 @@ SPOTTER_HOTSPOTS = [
         "title": "Gray Filling in a Primary Molar",
         "clue": "A gray metallic restoration fills the distal of a primary first molar; the gingiva nearby has a bluish spot.",
         "diagnosis": "Amalgam restoration with an amalgam tattoo.",
-        "viva_pearl": "Amalgam tattoo is a common pitfall of amalgam (TPD p554)."
+        "viva_pearl": "Amalgam tattoo is a common pitfall of amalgam (TPD4 p594)."
     },
     {
         "id": "spot_ch45_light",
         "title": "Blue Light Over a Molar",
         "clue": "A blue light tip rests just above a tooth while small layers of tooth coloured material are added.",
         "diagnosis": "Incremental curing of composite resin.",
-        "viva_pearl": "400 to 500 nm, within 1 mm at 90 degrees, layers of 1 to 2 mm (TPD p557)."
+        "viva_pearl": "400 to 500 nm, within 1 mm at 90 degrees, layers of 1 to 2 mm (TPD4 p596)."
     },
     {
         "id": "spot_ch45_capsule",
         "title": "Capsule with an Angled Nozzle",
         "clue": "A small capsule with an angled tip sits in an applicator gun.",
         "diagnosis": "Premeasured glass ionomer capsule.",
-        "viva_pearl": "Ensures the correct ratio and acts as a syringe (TPD p563)."
+        "viva_pearl": "Ensures the correct ratio and acts as a syringe (TPD4 p605)."
     },
     {
         "id": "spot_ch45_weep",
         "title": "Canal That Never Dries",
         "clue": "Clear or reddish fluid appears in the canal at every visit; the culture is negative.",
         "diagnosis": "Weeping canal.",
-        "viva_pearl": "Dry with paper points and place calcium hydroxide (TPD p560)."
+        "viva_pearl": "Dry with paper points and place calcium hydroxide (TPD4 p600)."
     },
     {
         "id": "spot_ch44_clamp",
         "title": "Steel Clamp with Holes in Its Wings",
         "clue": "A steel spring with a bow, two jaws and four prongs; dental floss passes through two holes.",
         "diagnosis": "Winged rubber dam clamp (retainer).",
-        "viva_pearl": "Child word is clip; floss is tied before placement (TPD p543, p547)."
+        "viva_pearl": "Child word is clip; floss is tied before placement (TPD4 p582, p586)."
     },
     {
         "id": "spot_ch44_punch",
         "title": "Punch with a Turning Table",
         "clue": "A plier-like instrument has a rotating metal table with six holes of increasing size and a sharp plunger.",
         "diagnosis": "Rubber dam punch.",
-        "viva_pearl": "Holes 0.7 to 2 mm; largest for molars, smallest for lower incisors (TPD p545)."
+        "viva_pearl": "Holes 0.7 to 2 mm; largest for molars, smallest for lower incisors (TPD4 p584)."
     },
     {
         "id": "spot_ch44_optra",
         "title": "Blue Ring Behind the Lips",
         "clue": "A flexible ring with a stretched blue sheet exposes the upper front teeth; no clamp is seen.",
         "diagnosis": "Optra dam.",
-        "viva_pearl": "One layer goes below the lips and one over (TPD p549)."
+        "viva_pearl": "One layer goes below the lips and one over (TPD4 p588)."
     },
     {
         "id": "spot_ch44_gring",
@@ -6613,7 +6623,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Handpiece without a Bur",
         "clue": "A nozzle held at 45 degrees throws white powder at a molar while suction runs beside it.",
         "diagnosis": "Air abrasion (kinetic cavity preparation).",
-        "viva_pearl": "Aluminium oxide, 27 or 50 micrometres; 100 psi for cutting (TPD p550)."
+        "viva_pearl": "Aluminium oxide, 27 or 50 micrometres; 100 psi for cutting (TPD4 p589)."
     },
     {
         "id": "spot_ch03_gauze",
@@ -8907,6 +8917,15 @@ COMPARISON_PAIRS = [
         ]
     },
     {
+        "id": "comp_ch45_zirconomer",
+        "title": "Zirconomer versus Cermet (TPD4 p605-607)",
+        "table": [
+            ["Reinforced by", "Zirconomer: zirconia fillers", "Cermet: sintered metal"],
+            ["Load", "Zirconomer: posterior load bearing areas", "Cermet: low stress cavities only"],
+            ["Nickname", "Zirconomer: white amalgam", "Cermet: none printed"]
+        ]
+    },
+    {
         "id": "comp_ch45_condition_etch",
         "title": "Conditioning versus Etching (TOP p303-304, p308)",
         "table": [
@@ -8917,7 +8936,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch45_gic_composite",
-        "title": "GIC versus Hybrid Composite (TPD p561)",
+        "title": "GIC versus Hybrid Composite (TPD4 p601)",
         "table": [
             ["Compressive strength", "GIC: up to 200 MPa", "Composite: 350 to 500 MPa"],
             ["Tensile strength", "GIC: 15 MPa", "Composite: 34 to 62 MPa"],
@@ -8926,7 +8945,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch45_copper",
-        "title": "High versus Low Copper Amalgam (TPD p553-554; TOP p311)",
+        "title": "High versus Low Copper Amalgam (TPD4 p592-593; TOP p311)",
         "table": [
             ["Copper", "High: above 12 percent", "Low: below 6 percent"],
             ["Gamma 2", "High: free", "Low: present"],
@@ -8935,9 +8954,9 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch44_isthmus",
-        "title": "Class II: Primary versus Permanent Molar (TPD p540; TOP p287, p296)",
+        "title": "Class II: Primary versus Permanent Molar (TPD4 p579; TOP p287, p296)",
         "table": [
-            ["Isthmus", "Primary: 1/2 (TPD) or 1/3 (TOP)", "Permanent: 1/4 to 1/5"],
+            ["Isthmus", "Primary: 1/2 (TPD4) or 1/3 (TOP)", "Permanent: 1/4 to 1/5"],
             ["Gingival bevel", "Primary: not given", "Permanent: given"],
             ["Gingival floor", "Primary: wide", "Permanent: contact point"]
         ]
@@ -8952,7 +8971,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch44_resist",
-        "title": "Resistance versus Retention (TPD p539)",
+        "title": "Resistance versus Retention (TPD4 p578)",
         "table": [
             ["Guards against", "Resistance: fracture", "Retention: displacement"],
             ["Force", "Resistance: along the long axis", "Retention: tipping or lifting"]
