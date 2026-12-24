@@ -34,7 +34,7 @@ CHAPTERS = [
             "Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD4 p525-533; TOP p194-202).",
             "Caries diagnosis: visual 25-50%, radiograph 40-65%; DIAGNOdent 655 nm with cut-offs 4, 10, 18; QLF 370 nm; caries meter 600, 250, 15 K = green, yellow, orange, red; DSR above zero = progression; ICDAS 0-6 (3 enamel breakdown, 4 dentin shadow, 5 visible dentin) (TPD4 p535-542).",
             "ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD4 p546-554; AAPD p1-3).",
-            "Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD p520-522; TOP p214).",
+            "Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD4 p557-559; TOP p214).",
             "Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD p525-533).",
             "Diet and nutrition: BMR kcal/m²/hour; SDA fat 2, carbohydrate 6, protein 12%; B2 magenta tongue, B12 beefy red; basic seven 1943, basic four 1957, five groups 1979, pyramid 1992 (Sweden 1974), My Plate 2011 = 30, 30, 20, 20; juice 0, 4, 4-6, 8 oz; added sugar under 25 g a day (TPD p262-273; AAPD Diet p2-3).",
             "Diet counseling: worst is sticky sucrose between meals; exposures x 20 min; diet score = food (max 96) + nutrient - sweet (x5, x10, x15); 56 or less = modify diet; nondirective approach; 8 steps; follow-up at 2 weeks; awareness, interest, involvement, action, habit (TPD p274-279; TOP p232-238).",
@@ -155,9 +155,9 @@ CHAPTERS = [
             "Severe ECC under 3 years? (Answer: Any smooth-surface caries [TPD4 p546].)",
             "Why are lower incisors spared? (Answer: Tongue and saliva [TOP p212].)",
             "Juice before 1 year? (Answer: None [AAPD p2].)",
-            "Rampant caries in numbers? (Answer: More than 5 new lesions in a year [TPD p520].)",
-            "Radiation caries? (Answer: Rampant caries from low saliva after radiotherapy [TPD p521].)",
-            "When is restoration started? (Answer: Once caries is under control [TPD p522].)",
+            "Rampant caries in numbers? (Answer: More than 5 new lesions in a year [TPD4 p557].)",
+            "Radiation caries? (Answer: Rampant caries from low saliva after radiotherapy [TPD4 p558].)",
+            "When is restoration started? (Answer: Once caries is under control [TPD4 p559].)",
             "Amino acids of Carisolv? (Answer: Glutamic acid, leucine, lysine [TPD p526].)",
             "End point with Carisolv? (Answer: Gel no longer cloudy, surface hard [TPD p530].)",
             "Source of papain? (Answer: Carica papaya latex [TPD p531].)",
@@ -486,16 +486,17 @@ CHAPTERS = [
                 "title": "15. Master Matrix: Rampant Caries (Chapter 42)",
                 "content": """| Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **Rampant caries** | Massler 1945 | Sudden, widespread, burrowing, early pulp | More than 5 lesions a year (TPD p520) |
-| **Rampant caries** | Winter 1966 | Acute onset, areas not usually susceptible | TPD p520 |
+| **Rampant caries** | Massler 1945 | Sudden, widespread, burrowing, early pulp | More than 5 lesions a year (TPD4 p557) |
+| **Rampant caries** | Winter 1966 | Acute onset, areas not usually susceptible | TPD4 p557 |
 | **Nursing caries** | Winter 1966 | Type of rampant caries | Lower incisors spared |
-| **Teenage pattern** | TPD p521 | Buccal, lingual of posteriors; lower incisors | - |
-| **Radiation caries** | TPD p521 | Low salivary flow | - |
-| **Diet** | TPD p521 | Sugar at meals only | 3-day record |
-| **Bottle** | TPD p521 | Dilute, then cup | 2 or 3 weeks |
-| **Brushing** | TPD p521 | Scrub under 8; Bass after 11-12 | 40 seconds; 30 percent |
-| **Fluoride** | TPD p522 | APF, tablets, gel tray, rinse | 1.23 percent x 4; 0.05 percent NaF |
-| **Restoration** | TPD p522 | Composite, strip crown, cermet, steel crown | After control phase |"""
+| **Teenage pattern** | TPD4 p558 | Buccal, lingual of posteriors; lower incisors | - |
+| **Radiation caries** | TPD4 p558 | Low salivary flow | - |
+| **Diet** | TPD4 p559 | Sugar at meals only | 3-day record |
+| **Bottle** | TPD4 p559 | Dilute, then cup | 2 or 3 weeks |
+| **Brushing** | TPD4 p559 | Scrub under 8; Bass after 11-12 | 40 seconds; 30 percent |
+| **Fluoride** | TPD4 p559 | APF, tablets, gel tray, rinse | 1.23 percent x 4; 0.05 percent NaF |
+| **Restoration** | TPD4 p559 | Composite, strip crown, cermet, steel crown | After control phase |
+| **RCCP** | Univ. of Iowa, 2003 | Emergency, operative, chemotherapeutic and preventive | TPD4 p561 |"""
             },
             {
                 "title": "16. Master Matrix: Chemomechanical Caries Removal (Chapter 43)",

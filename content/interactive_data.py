@@ -4143,7 +4143,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch42_treatment_prevention": {
-        "title": "Fluoride by Age in Rampant Caries (TPD p522)",
+        "title": "Fluoride by Age in Rampant Caries (TPD4 p559)",
         "types": [
             {
                 "name": "0-2 years",
@@ -6774,14 +6774,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Lower Front Teeth Decaying in a Teenager",
         "clue": "A 15-year-old who sips sweet drinks all day has eight new cavities this year, including the proximal surfaces of the lower incisors.",
         "diagnosis": "Rampant caries.",
-        "viva_pearl": "More than 5 new lesions in a year, with teeth usually immune affected (TPD p520-521)."
+        "viva_pearl": "More than 5 new lesions in a year, with teeth usually immune affected (TPD4 p557)."
     },
     {
         "id": "spot_ch42_radiation",
         "title": "New Cavities After Neck Radiotherapy",
         "clue": "A boy treated with radiotherapy for a head and neck tumor has a dry mouth and many new lesions.",
         "diagnosis": "Radiation caries.",
-        "viva_pearl": "A specific form of rampant caries from greatly reduced salivary flow (TPD p521)."
+        "viva_pearl": "A specific form of rampant caries from greatly reduced salivary flow (TPD4 p558)."
     },
     {
         "id": "spot_ch41_ecc",
@@ -9177,7 +9177,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_scrub_bass",
-        "title": "Circular Scrub versus Bass Technique (TPD p521)",
+        "title": "Circular Scrub versus Bass Technique (TPD4 p559)",
         "table": [
             [
                 "Age",

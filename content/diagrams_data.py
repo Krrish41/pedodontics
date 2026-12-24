@@ -1985,7 +1985,7 @@ def _svg_ch41_visits():
 
 
 def _svg_ch42_patterns():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="NURSING CARIES VERSUS RAMPANT CARIES (TOP p214; TPD p520-521)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="NURSING CARIES VERSUS RAMPANT CARIES (TOP p214; TPD4 p557-558)")]
     names = ["E", "D", "C", "B", "A", "A", "B", "C", "D", "E"]
     def chart(x0, bad_u, bad_l, title, col, notes):
         s = _panel(x0, 52, 386, 380, title, col)
@@ -2006,7 +2006,7 @@ def _svg_ch42_patterns():
 
 
 def _svg_ch42_ladder():
-    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="TREATMENT OF RAMPANT CARIES (TPD p521-522)")]
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="TREATMENT OF RAMPANT CARIES (TPD4 p558-559)")]
     B = lambda x, y, w, h, col, t: _box(x, y, w, h, col, [(a, "#e2e8f0" if k else col, k == 0) for k, a in enumerate(t)], 12)
     p.append(B(230, 48, 360, 46, "#38bdf8", ["ASSESS", "Motivation, extent, age, cooperation"]))
     p.append(_arrow(320, 94, 200, 122) + _arrow(500, 94, 620, 122))
@@ -14504,14 +14504,15 @@ FLASHCARDS = {
         {"q": "Sign that caries is gone?", "a": "Vitreous cavity (TPD p532)."}
     ],
     "caries_ch42_definition_clinical_features": [
-        {"q": "New lesions per year in rampant caries?", "a": "More than 5 (TPD p520)."},
-        {"q": "Who defined it in 1945?", "a": "Massler (TPD p520)."},
+        {"q": "New lesions per year in rampant caries?", "a": "More than 5 (TPD4 p557)."},
+        {"q": "Who defined it in 1945?", "a": "Massler (TPD4 p557)."},
         {"q": "Lower incisors in rampant caries?", "a": "Affected (TOP p214)."}
     ],
     "caries_ch42_treatment_prevention": [
-        {"q": "Diet record length?", "a": "3 consecutive days (TPD p521)."},
-        {"q": "APF schedule?", "a": "1.23 percent F, four times a year (TPD p522)."},
-        {"q": "Weaning period for the bottle?", "a": "2 or 3 weeks (TPD p521)."}
+        {"q": "Diet record length?", "a": "3 consecutive days (TPD4 p559)."},
+        {"q": "APF schedule?", "a": "1.23 percent F, four times a year (TPD4 p559)."},
+        {"q": "Weaning period for the bottle?", "a": "2 or 3 weeks (TPD4 p559)."},
+        {"q": "RCCP?", "a": "Rampant Caries Control Program, University of Iowa, 2003 (TPD4 p561)."}
     ],
     "caries_ch41_definition_classification_stages": [
         {"q": "Age limit in the AAPD definition of ECC?", "a": "71 months or younger (TPD4 p546)."},

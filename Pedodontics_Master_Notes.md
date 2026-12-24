@@ -39994,12 +39994,12 @@ Draw **three columns** for the visits with their steps and a loop marked recall 
 **Category:** Dental Caries | **Standard:** Long Essay Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- Rampant caries: more than 5 new lesions in a year at any age (TPD Reference, p520).
-- Massler 1945: suddenly appearing, widespread, rapidly spreading, burrowing, early pulp involvement, immune teeth affected (TPD p520).
-- Nursing caries is a type of rampant caries (TPD p520; TOP Reference, p214).
-- First lesion: labial surface of maxillary incisors near the gingival margin (TPD p520).
-- Adolescents: buccal and lingual of premolars and molars, proximal and labial of mandibular incisors (TPD p521).
-- Radiation caries follows reduced saliva after head and neck radiotherapy or tumor surgery (TPD p521).
+- Rampant caries: more than 5 new lesions in a year at any age (TPD4 Reference, p557).
+- Massler 1945: suddenly appearing, widespread, rapidly spreading, burrowing, early pulp involvement, immune teeth affected (TPD4 p557).
+- Nursing caries is a type of rampant caries (TPD4 p557; TOP Reference, p214).
+- First lesion: labial surface of maxillary incisors near the gingival margin (TPD4 p557).
+- Adolescents: buccal and lingual of premolars and molars, proximal and labial of mandibular incisors (TPD4 p558).
+- Radiation caries follows reduced saliva after head and neck radiotherapy or tumor surgery (TPD4 p558).
 - Mandibular incisors: spared in nursing caries, affected in rampant caries (TOP p214).
 
 > [!TIP]
@@ -40014,32 +40014,32 @@ Draw **three columns** for the visits with their steps and a loop marked recall 
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define rampant caries. Give its clinical features and treatment options. (*TPD questionnaire, p524*)
+* **Long Essay (15 Marks):** Define rampant caries. Give its clinical features and treatment options. (*TPD4 questionnaire, p562*)
 * **Short Notes (5 Marks each):** (a) Nursing versus rampant caries (*TOP self-assessment, p215*); (b) Clinical appearance of rampant caries; (c) Radiation caries.
-* **Brief Answers (2 Marks each):** (1) Define rampant caries (*TPD p524; TOP p215*); (2) Massler's definition; (3) Winter's definition; (4) Rampant caries in adolescents.
+* **Brief Answers (2 Marks each):** (1) Define rampant caries (*TPD4 p562; TOP p215*); (2) Massler's definition; (3) Winter's definition; (4) Rampant caries in adolescents.
 
 ### Definitions (quote word for word)
-> **Rampant caries, Massler (1945):** "Suddenly appearing widespread, rapidly spreading, burrowing type of caries, resulting in early involvement of pulp and affecting those teeth, which are usually regarded as immune to decay." *(TPD Reference, p520)*
+> **Rampant caries, Massler (1945):** "Suddenly appearing widespread, rapidly spreading, burrowing type of caries, resulting in early involvement of pulp and affecting those teeth, which are usually regarded as immune to decay." *(TPD4 Reference, p557)*
 
-> **Rampant caries, Winter et al. (1966):** "Caries of acute onset involving many or all the teeth in areas that are usually not susceptible." *(TPD Reference, p520)* They associated it with rapid destruction of crowns and frequent involvement of the pulp.
+> **Rampant caries, Winter et al. (1966):** "Caries of acute onset involving many or all the teeth in areas that are usually not susceptible." *(TPD4 Reference, p557)* They associated it with rapid destruction of crowns and frequent involvement of the pulp. (TPD4 prints the year as 1996; the 3rd edition and the terminology list give 1966.)
 
-> **Rampant caries by number:** "Rampant caries is appearance of more than 5 new lesions in an individual of any age group in a year." *(TPD Reference, p520)*
+> **Rampant caries by number:** "Rampant caries is the appearance of more than five new lesions in an individual of any age group in a year." *(TPD4 Reference, p557)*
 
 > **Rampant caries (TOP):** "Acute, widespread caries with early pulpal involvement of teeth which are usually immune to decay." *(TOP Reference, p214)*
 
 
 #### 2. Nursing Caries as a Type of Rampant Caries
 
-* Nursing caries occurs in children and may be attributed to the **bottle feeding habit**; it is a **type of rampant caries** *(TPD Reference, p520)*.
-* Maxillary anterior teeth are affected first, then posteriors; mandibular anteriors are usually spared. Cause: frequent, prolonged contact with a bottle of sweet beverage or milk *(p520)*.
+* Nursing caries occurs in children and may be attributed to the **bottle feeding habit**; it is a **type of rampant caries** *(TPD4 Reference, p557)*.
+* Maxillary anterior teeth are affected first, then posteriors; mandibular anteriors are usually spared. Cause: frequent, prolonged contact with a bottle of sweet beverage or milk *(p557)*.
 
-### Terminologies for Nursing Caries *(TPD p520)*
+### Terminologies for Nursing Caries *(TPD4 p557)*
 Nursing caries, Winter (1966); nursing bottle mouth, Kroll (1967); nursing bottle syndrome, Shelton (1977); night bottle syndrome, Dilley (1980); nursing bottle caries, Tsamtsouris (1986; printed 'Tsintaosaurus'); baby bottle tooth decay, Min Kelly (1987); milk bottle syndrome, Ripa (1988). The full table with definitions is in the Chapter 41 topic on ECC definitions.
 
 
 #### 3. Clinical Appearance in the Primary Dentition
 
-| Step *(TPD Reference, p520)* | Appearance |
+| Step *(TPD4 Reference, p557-558)* | Appearance |
 | :--- | :--- |
 | **1. Initial** | Whitish decalcification or pitting on the **labial surface of maxillary incisors**, close to the gingival margin, shortly after eruption |
 | **2. Pigmented** | Light yellow; extends **laterally** to proximal surfaces and **downward** to the incisal edge |
@@ -40047,9 +40047,9 @@ Nursing caries, Winter (1966); nursing bottle mouth, Kroll (1967); nursing bottl
 | **3. Advanced** | Extends around the **circumference**; **pathologic fracture** on minimal trauma |
 | **4. Other teeth** | First primary molars, then second primary molars, eventually canines |
 
-* The pattern follows **eruption order, except the mandibular incisors**: they are near the **submandibular** secretions (TOP p212 says sublingual) and cleansed by the **tongue** during suckling *(p520)*.
+* The pattern follows **eruption order, except the mandibular incisors**: they are near the **submandibular** secretions (TOP p212 says sublingual) and cleansed by the **tongue** during suckling *(p557)*.
 
-### Causes *(TPD p520-521)*
+### Causes *(TPD4 p558)*
 * Infant falls asleep with a bottle of milk or sugar-containing fluid: **vitamin C syrup, sweetened fruit juice, carbonated drinks**.
 * Prolonged **breastfeeding**; **pacifiers** dipped in honey, sugar or syrup.
 * **Low salivary flow in sleep** and pooling of sweet fluid make a highly cariogenic environment.
@@ -40057,11 +40057,11 @@ Nursing caries, Winter (1966); nursing bottle mouth, Kroll (1967); nursing bottl
 
 #### 4. Adolescents and Radiation Caries
 
-### Teenagers *(TPD Reference, p521)*
+### Teenagers *(TPD4 Reference, p558)*
 * **Cause:** frequent cariogenic snacks and sweet drinks between meals.
 * **Pattern:** **buccal and lingual** caries of premolars and molars; **proximal and labial** caries of **mandibular incisors**.
 
-### Radiation Caries *(p521)*
+### Radiation Caries *(p558)*
 Rampant caries in children and adolescents with **greatly reduced salivary flow** from **radiotherapy** for head and neck cancer, or **surgical removal of neoplasm** in the oral cavity.
 
 
@@ -40081,10 +40081,10 @@ Rampant caries in children and adolescents with **greatly reduced salivary flow*
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* Number to say: **more than 5 new lesions a year** *(TPD p520)*.
-* Massler's words: **sudden, widespread, rapid, burrowing, early pulp, immune teeth** *(TPD p520)*.
-* **Catch question:** is all nursing caries rampant caries? Yes, a type of it; the reverse is not true *(TPD p520)*.
-* **Catch question:** which lower teeth decay in teenage rampant caries? Mandibular incisors, proximal and labial *(TPD p521)*.
+* Number to say: **more than 5 new lesions a year** *(TPD4 p557)*.
+* Massler's words: **sudden, widespread, rapid, burrowing, early pulp, immune teeth** *(TPD4 p557)*.
+* **Catch question:** is all nursing caries rampant caries? Yes, a type of it; the reverse is not true *(TPD4 p557)*.
+* **Catch question:** which lower teeth decay in teenage rampant caries? Mandibular incisors, proximal and labial *(TPD4 p558)*.
 
 
 #### 7. Must-Draw Diagram: Two Patterns
@@ -40119,16 +40119,16 @@ Draw **two charts of upper and lower teeth**: nursing caries with sound lower in
 
 
 ### High-Yield Viva Voce Pearls
-- Define rampant caries by Massler. (Answer: Suddenly appearing, widespread, rapidly spreading, burrowing caries with early pulp involvement, affecting teeth usually immune [TPD p520].)
-- How many new lesions a year make rampant caries? (Answer: More than 5 [TPD p520].)
-- Winter's definition? (Answer: Caries of acute onset involving many or all teeth in areas usually not susceptible [TPD p520].)
-- Relation of nursing and rampant caries? (Answer: Nursing caries is a type of rampant caries [TPD p520].)
-- Where does the first lesion appear? (Answer: Labial surface of maxillary incisors near the gingival margin [TPD p520].)
-- What color follows the white stage? (Answer: Light yellow [TPD p520].)
-- Order of spread after the incisors? (Answer: First primary molars, second primary molars, canines [TPD p520].)
-- Which glands protect the lower incisors in TPD? (Answer: Submandibular [TPD p520].)
-- Typical rampant caries in teenagers? (Answer: Buccal and lingual of premolars and molars, proximal and labial of mandibular incisors [TPD p521].)
-- What is radiation caries? (Answer: Rampant caries from greatly reduced saliva after radiotherapy or tumor surgery [TPD p521].)
+- Define rampant caries by Massler. (Answer: Suddenly appearing, widespread, rapidly spreading, burrowing caries with early pulp involvement, affecting teeth usually immune [TPD4 p557].)
+- How many new lesions a year make rampant caries? (Answer: More than 5 [TPD4 p557].)
+- Winter's definition? (Answer: Caries of acute onset involving many or all teeth in areas usually not susceptible [TPD4 p557].)
+- Relation of nursing and rampant caries? (Answer: Nursing caries is a type of rampant caries [TPD4 p557].)
+- Where does the first lesion appear? (Answer: Labial surface of maxillary incisors near the gingival margin [TPD4 p557].)
+- What color follows the white stage? (Answer: Light yellow [TPD4 p558].)
+- Order of spread after the incisors? (Answer: First primary molars, second primary molars, canines [TPD4 p558].)
+- Which glands protect the lower incisors in TPD4? (Answer: Submandibular [TPD4 p557].)
+- Typical rampant caries in teenagers? (Answer: Buccal and lingual of premolars and molars, proximal and labial of mandibular incisors [TPD4 p558].)
+- What is radiation caries? (Answer: Rampant caries from greatly reduced saliva after radiotherapy or tumor surgery [TPD4 p558].)
 - Dentition involved in rampant caries? (Answer: Primary and permanent [TOP p214].)
 - Key tooth that separates the two? (Answer: Mandibular incisor [TOP p214].)
 - Etiology of rampant caries in TOP? (Answer: Multifactorial: snacks, sticky refined carbohydrate, low saliva, genetic background [TOP p214].)
@@ -40141,16 +40141,17 @@ Draw **two charts of upper and lower teeth**: nursing caries with sound lower in
 **Category:** Dental Caries | **Standard:** Long Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- Treatment depends on motivation, extent of decay, age and cooperation (TPD Reference, p521).
-- Control first: provisional restorations, diet, hygiene, fluoride; then comprehensive restoration (TPD p521).
-- Diet record: 3 consecutive days (TPD p521).
-- Stop the night bottle by dilution over 2 or 3 weeks, then a feeding cup (TPD p521).
-- Brushing: circular scrub under 8 years, Bass technique after 11 to 12 years (TPD p521).
-- APF 1.23 percent four times a year at all ages (TPD p522).
-- First dental visit before 12 months of age (TPD p524).
+- Treatment depends on motivation, extent of decay, age and cooperation (TPD4 Reference, p558).
+- Control first: provisional restorations, diet, hygiene, fluoride; then comprehensive restoration (TPD4 p558).
+- Diet record: 3 consecutive days (TPD4 p559).
+- Stop the night bottle by dilution over 2 or 3 weeks, then a feeding cup (TPD4 p559).
+- Brushing: circular scrub under 8 years, Bass technique after 11 to 12 years (TPD4 p559).
+- APF 1.23 percent four times a year at all ages (TPD4 p559).
+- First dental visit before 12 months of age (TPD4 p561).
+- Rampant Caries Control Program (RCCP), University of Iowa, January 2003: emergency, operative, and chemotherapeutic with preventive care (TPD4 p561).
 
 > [!TIP]
-> **Clinical Pearl:** Do not start crowns in an active mouth: stabilize with provisional restorations, diet change and fluoride first, unless pain, abscess, sinus or swelling demands immediate care (TPD p521).
+> **Clinical Pearl:** Do not start crowns in an active mouth: stabilize with provisional restorations, diet change and fluoride first, unless pain, abscess, sinus or swelling demands immediate care (TPD4 p558).
 
 > [!NOTE]
 > **Layman's Intuition — Turn Off the Tap Before Mopping:**
@@ -40161,16 +40162,16 @@ Draw **two charts of upper and lower teeth**: nursing caries with sound lower in
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Discuss the treatment and prevention of rampant caries. (*TPD questionnaire, p524*)
-* **Short Notes (5 Marks each):** (a) Fluoride regimen for children with rampant caries (*TPD p524*); (b) Dietary management; (c) Age specific prevention.
+* **Long Essay (15 Marks):** Discuss the treatment and prevention of rampant caries. (*TPD4 questionnaire, p562*)
+* **Short Notes (5 Marks each):** (a) Fluoride regimen for children with rampant caries (*TPD4 p562*); (b) Dietary management; (c) Age specific prevention; (d) Rampant Caries Control Program.
 * **Brief Answers (2 Marks each):** (1) Weaning from the bottle; (2) Tooth brushing by age; (3) Strip crowns; (4) Provisional restorations; (5) Chewing a fluoride tablet.
 
 
 #### 2. Initial Phase
 
-**Decides the plan:** motivation of patient and parents, extent of decay, age and cooperation; assess in the first few visits *(TPD Reference, p521)*.
+**Decides the plan:** motivation of patient and parents, extent of decay, age and cooperation; assess in the first few visits *(TPD4 Reference, p558)*.
 
-| Step *(TPD p521)* | Detail |
+| Step *(TPD4 p558-559)* | Detail |
 | :--- | :--- |
 | **Emergency** | Immediate treatment for gross caries with **pain, abscess, sinus or facial swelling** |
 | **Stabilize** | Provisional restorations in symptom-free teeth with dentinal caries: less risk of pulpal exposure, better function |
@@ -40179,16 +40180,16 @@ Draw **two charts of upper and lower teeth**: nursing caries with sound lower in
 | **Oral hygiene** | See below |
 | **Fluoride** | Home and professional |
 
-### Tooth Brushing *(TPD p521)*
+### Tooth Brushing *(TPD4 p559)*
 * Young adults brush for **less than 40 seconds**, only **30 percent** of it on caries-susceptible surfaces.
 * **Under 8 years:** circular scrub technique, parental supervision. **After 11 to 12 years:** Bass technique.
 
 
 #### 3. Fluoride Regimen
 
-Choice depends on fluoride in drinking water and stage of the dentition *(TPD Reference, p521)*.
+Choice depends on fluoride in drinking water and stage of the dentition *(TPD4 Reference, p559)*.
 
-### Table 42.1: Water Fluoride 0.3 to 0.7 ppm *(TPD p522; read from page image)*
+### Table 42.1: Water Fluoride 0.3 to 0.7 ppm *(TPD4 p559; read from page image)*
 | Type | 0-2 years | 2-3 years | 3-13 years | > 13 years |
 | :--- | :--- | :--- | :--- | :--- |
 | **Dietary supplement** | Not indicated | **0.25 mg F daily** | **0.5 mg F daily** | Not indicated |
@@ -40196,14 +40197,14 @@ Choice depends on fluoride in drinking water and stage of the dentition *(TPD Re
 | **Self-applied** | Not indicated | Not indicated | Gel-tray daily for about **4 weeks**, then daily rinse (**0.05% NaF**) | Same as 3-13 |
 | **Dentifrice** | Fluoride dentifrice | Same | Same | Same |
 
-* **Tablets:** chew or suck, preferably at **bedtime**: a **topical** effect on erupted teeth, then a **systemic** effect on developing enamel after swallowing *(p522)*. Primary dentition benefits from tablets and a small amount of fluoride toothpaste *(p521-522)*.
+* **Tablets:** chew or suck, preferably at **bedtime**: a **topical** effect on erupted teeth, then a **systemic** effect on developing enamel after swallowing *(p559)*. Primary dentition benefits from tablets and a small amount of fluoride toothpaste *(p559)*.
 
 
 #### 4. Comprehensive Restorative Phase
 
-Begins once rampant caries is **under control** *(TPD Reference, p522)*.
+Begins once rampant caries is **under control** *(TPD4 Reference, p559)*.
 
-| Situation *(TPD p522)* | Treatment |
+| Situation *(TPD4 p559)* | Treatment |
 | :--- | :--- |
 | **White spot, surface intact** | Better hygiene, diet change, **weekly** topical fluoride; restorations may be avoided |
 | **Anterior cavities** | Acid-etched **composite resin** |
@@ -40216,7 +40217,7 @@ Begins once rampant caries is **under control** *(TPD Reference, p522)*.
 
 #### 5. Age Specific Prevention
 
-*(TPD Reference, p522; read from page image)*
+*(TPD4 Reference, p561; read from page image)*
 
 | Age | Advice | Therapy | Control |
 | :--- | :--- | :--- | :--- |
@@ -40224,18 +40225,29 @@ Begins once rampant caries is **under control** *(TPD Reference, p522)*.
 | **5-12 years** | Counsel parents and patients | Toothpaste; tablets **up to 8 years**; **mouth rinse**; topical fluoride every 6 months | Instructions to **patient**; brushing **without** supervision; **sealants**; 6-month recall |
 | **12 years onward** | Counsel parents and patients | Toothpaste; mouth rinse; topical fluoride every 6 months | Instructions; brushing; **floss**; sealants |
 
-### Team Approach *(TPD p522, p524)*
+### Team Approach *(TPD4 p561)*
 **Pediatrician, pediatric dentist, parents and child.** The pediatrician, often the first to see the baby, teaches nursing, diet and hygiene and sends the child for screening **before 12 months**. Reinforce education where prevalence is high.
 
 [NOTE: professional fluoride is every 6 months in this table but four times a year in Table 42.1, which is for children who already have rampant caries.]
 
+### Rampant Caries Control Program (RCCP) *(TPD4 p561; read from page image)*
+Established in **January 2003** at the **University of Iowa College of Dentistry** for patients with high caries activity, to help them **control the disease throughout life** (Guzman-Armstrong and Warren 2007).
+
+| Component of disease control | Content |
+| :--- | :--- |
+| **1. Acute or emergency treatment** | Such as root canal therapy, only if necessary for emergency needs; extraction of any tooth that cannot be restored |
+| **2. Operative treatment** | Based on **caries management by individual risk assessment**: risk assessment, caries removal with **transitional restorations**, and **sealants** |
+| **3. Chemotherapeutic agents and preventive treatment** | Individualized prevention at the dental visit and through home care |
+
+[NOTE: the book says the program 'has three phases', but the three items it lists are the three components of Phase I, disease control. Phases II and III are not described.]
+
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **3-day** diet record, **2-3 week** weaning, **4-week** gel tray *(TPD p521-522)*.
-* APF **1.23 percent, four times a year** *(TPD p522)*.
-* **Catch question:** supplement for a 1-year-old at 0.5 ppm? Not indicated *(TPD p522)*.
-* **Catch question:** brushing technique at 6 years? Circular scrub, not Bass *(TPD p521)*.
+* **3-day** diet record, **2-3 week** weaning, **4-week** gel tray *(TPD4 p559)*.
+* APF **1.23 percent, four times a year** *(TPD4 p559)*.
+* **Catch question:** supplement for a 1-year-old at 0.5 ppm? Not indicated *(TPD4 p559)*.
+* **Catch question:** brushing technique at 6 years? Circular scrub, not Bass *(TPD4 p559)*.
 
 
 #### 7. Must-Draw Diagram: Treatment Ladder
@@ -40269,20 +40281,22 @@ Draw a **flowchart**: assess, emergency or stabilize, control phase (diet, hygie
 
 
 ### High-Yield Viva Voce Pearls
-- What decides the treatment of rampant caries? (Answer: Motivation, extent of decay, age and cooperation [TPD p521].)
-- Why place provisional restorations? (Answer: To reduce risk of pulpal exposure and improve function [TPD p521].)
-- How long is the diet record? (Answer: 3 consecutive days [TPD p521].)
-- How is the bottle stopped? (Answer: Dilute with water and reduce sugar over 2 or 3 weeks, then use a feeding cup [TPD p521].)
-- Brushing technique below 8 years? (Answer: Circular scrub with parental supervision [TPD p521].)
-- When is the Bass technique taught? (Answer: After 11 to 12 years [TPD p521].)
-- Strength and frequency of APF? (Answer: 1.23 percent F, four times a year [TPD p522].)
-- Supplement at 2-3 years with 0.3-0.7 ppm water? (Answer: 0.25 mg F daily [TPD p522].)
-- Self-applied fluoride at 3-13 years? (Answer: Gel-tray daily for about 4 weeks, then 0.05 percent NaF rinse [TPD p522].)
-- Why chew the fluoride tablet at bedtime? (Answer: Topical effect on erupted teeth, then systemic effect on developing enamel [TPD p522].)
-- Crown for grossly decayed anteriors? (Answer: Pedo-form strip crown [TPD p522].)
-- Up to what age are tablets given? (Answer: 8 years, where water is not fluoridated [TPD p522].)
-- By what age should the first dental visit be? (Answer: Before 12 months [TPD p524].)
-- Who is in the team? (Answer: Pediatrician, pediatric dentist, parents and child [TPD p524].)
+- What decides the treatment of rampant caries? (Answer: Motivation, extent of decay, age and cooperation [TPD4 p558].)
+- Why place provisional restorations? (Answer: To reduce risk of pulpal exposure and improve function [TPD4 p558].)
+- How long is the diet record? (Answer: 3 consecutive days [TPD4 p559].)
+- How is the bottle stopped? (Answer: Dilute with water and reduce sugar over 2 or 3 weeks, then use a feeding cup [TPD4 p559].)
+- Brushing technique below 8 years? (Answer: Circular scrub with parental supervision [TPD4 p559].)
+- When is the Bass technique taught? (Answer: After 11 to 12 years [TPD4 p559].)
+- Strength and frequency of APF? (Answer: 1.23 percent F, four times a year [TPD4 p559].)
+- Supplement at 2-3 years with 0.3-0.7 ppm water? (Answer: 0.25 mg F daily [TPD4 p559].)
+- Self-applied fluoride at 3-13 years? (Answer: Gel-tray daily for about 4 weeks, then 0.05 percent NaF rinse [TPD4 p559].)
+- Why chew the fluoride tablet at bedtime? (Answer: Topical effect on erupted teeth, then systemic effect on developing enamel [TPD4 p559].)
+- Crown for grossly decayed anteriors? (Answer: Pedo-form strip crown [TPD4 p559].)
+- Up to what age are tablets given? (Answer: 8 years, where water is not fluoridated [TPD4 p561].)
+- By what age should the first dental visit be? (Answer: Before 12 months [TPD4 p561].)
+- Where and when was the RCCP set up? (Answer: University of Iowa College of Dentistry, January 2003 [TPD4 p561].)
+- Three components of RCCP disease control? (Answer: Acute or emergency treatment, operative treatment, chemotherapeutic agents with preventive treatment [TPD4 p561].)
+- Who is in the team? (Answer: Pediatrician, pediatric dentist, parents and child [TPD4 p561].)
 
 
 ---
@@ -81888,7 +81902,7 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD4 p525-533; TOP p194-202).
 - Caries diagnosis: visual 25-50%, radiograph 40-65%; DIAGNOdent 655 nm with cut-offs 4, 10, 18; QLF 370 nm; caries meter 600, 250, 15 K = green, yellow, orange, red; DSR above zero = progression; ICDAS 0-6 (3 enamel breakdown, 4 dentin shadow, 5 visible dentin) (TPD4 p535-542).
 - ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD4 p546-554; AAPD p1-3).
-- Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD p520-522; TOP p214).
+- Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD4 p557-559; TOP p214).
 - Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD p525-533).
 - Diet and nutrition: BMR kcal/m²/hour; SDA fat 2, carbohydrate 6, protein 12%; B2 magenta tongue, B12 beefy red; basic seven 1943, basic four 1957, five groups 1979, pyramid 1992 (Sweden 1974), My Plate 2011 = 30, 30, 20, 20; juice 0, 4, 4-6, 8 oz; added sugar under 25 g a day (TPD p262-273; AAPD Diet p2-3).
 - Diet counseling: worst is sticky sucrose between meals; exposures x 20 min; diet score = food (max 96) + nutrient - sweet (x5, x10, x15); 56 or less = modify diet; nondirective approach; 8 steps; follow-up at 2 weeks; awareness, interest, involvement, action, habit (TPD p274-279; TOP p232-238).
@@ -82223,16 +82237,17 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **Rampant caries** | Massler 1945 | Sudden, widespread, burrowing, early pulp | More than 5 lesions a year (TPD p520) |
-| **Rampant caries** | Winter 1966 | Acute onset, areas not usually susceptible | TPD p520 |
+| **Rampant caries** | Massler 1945 | Sudden, widespread, burrowing, early pulp | More than 5 lesions a year (TPD4 p557) |
+| **Rampant caries** | Winter 1966 | Acute onset, areas not usually susceptible | TPD4 p557 |
 | **Nursing caries** | Winter 1966 | Type of rampant caries | Lower incisors spared |
-| **Teenage pattern** | TPD p521 | Buccal, lingual of posteriors; lower incisors | - |
-| **Radiation caries** | TPD p521 | Low salivary flow | - |
-| **Diet** | TPD p521 | Sugar at meals only | 3-day record |
-| **Bottle** | TPD p521 | Dilute, then cup | 2 or 3 weeks |
-| **Brushing** | TPD p521 | Scrub under 8; Bass after 11-12 | 40 seconds; 30 percent |
-| **Fluoride** | TPD p522 | APF, tablets, gel tray, rinse | 1.23 percent x 4; 0.05 percent NaF |
-| **Restoration** | TPD p522 | Composite, strip crown, cermet, steel crown | After control phase |
+| **Teenage pattern** | TPD4 p558 | Buccal, lingual of posteriors; lower incisors | - |
+| **Radiation caries** | TPD4 p558 | Low salivary flow | - |
+| **Diet** | TPD4 p559 | Sugar at meals only | 3-day record |
+| **Bottle** | TPD4 p559 | Dilute, then cup | 2 or 3 weeks |
+| **Brushing** | TPD4 p559 | Scrub under 8; Bass after 11-12 | 40 seconds; 30 percent |
+| **Fluoride** | TPD4 p559 | APF, tablets, gel tray, rinse | 1.23 percent x 4; 0.05 percent NaF |
+| **Restoration** | TPD4 p559 | Composite, strip crown, cermet, steel crown | After control phase |
+| **RCCP** | Univ. of Iowa, 2003 | Emergency, operative, chemotherapeutic and preventive | TPD4 p561 |
 
 
 #### 16. Master Matrix: Chemomechanical Caries Removal (Chapter 43)
@@ -83698,9 +83713,9 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Severe ECC under 3 years? (Answer: Any smooth-surface caries [TPD4 p546].)
 - Why are lower incisors spared? (Answer: Tongue and saliva [TOP p212].)
 - Juice before 1 year? (Answer: None [AAPD p2].)
-- Rampant caries in numbers? (Answer: More than 5 new lesions in a year [TPD p520].)
-- Radiation caries? (Answer: Rampant caries from low saliva after radiotherapy [TPD p521].)
-- When is restoration started? (Answer: Once caries is under control [TPD p522].)
+- Rampant caries in numbers? (Answer: More than 5 new lesions in a year [TPD4 p557].)
+- Radiation caries? (Answer: Rampant caries from low saliva after radiotherapy [TPD4 p558].)
+- When is restoration started? (Answer: Once caries is under control [TPD4 p559].)
 - Amino acids of Carisolv? (Answer: Glutamic acid, leucine, lysine [TPD p526].)
 - End point with Carisolv? (Answer: Gel no longer cloudy, surface hard [TPD p530].)
 - Source of papain? (Answer: Carica papaya latex [TPD p531].)
