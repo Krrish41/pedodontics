@@ -5572,7 +5572,7 @@ def _limb(d, w=9):
 
 
 def _svg_ch10_ladder():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="GROSS MOTOR LADDER (TPD Table 10.1, p87)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="GROSS MOTOR LADDER (TPD4 Table 10.1, p127)")]
     steps = (("3", "Neck", "holding"), ("5", "Sits with", "support"), ("8", "Sits", "alone"), ("9", "Stands with", "support"), ("12", "Stands", "alone"), ("13", "Walks", "alone"))
     for i, (m, a, b) in enumerate(steps):
         x, y = 20 + i * 131, 318 - i * 34
@@ -5598,7 +5598,7 @@ def _svg_ch10_ladder():
 
 
 def _svg_ch10_language_social():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="LANGUAGE ABOVE, SOCIAL BELOW (TPD Tables 10.3 and 10.4, p92)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="LANGUAGE ABOVE, SOCIAL BELOW (TPD4 Tables 10.3 and 10.4, p132)")]
     p.append('<rect x="30" y="212" width="760" height="22" rx="11" fill="#1e293b" stroke="#64748b" stroke-width="1.6"/>')
     xs = {2: 60, 3: 148, 6: 256, 9: 364, 12: 472, 18: 580, 24: 670, 36: 760}
     for m, x in xs.items():
@@ -5613,7 +5613,7 @@ def _svg_ch10_language_social():
 
 
 def _svg_ch10_reflex_bars():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="NEONATAL REFLEXES: APPEARANCE AND EXIT (TPD p95)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="NEONATAL REFLEXES: APPEARANCE AND EXIT (TPD4 p128)")]
     x0, xb, x1 = 190, 420, 790
     pre, post = (xb - x0) / 40, (x1 - xb) / 12
     p.append(f'<line x1="{xb}" y1="52" x2="{xb}" y2="392" stroke="#fde68a" stroke-width="3"/><text x="{xb}" y="412" fill="#fde68a" font-size="15.5" font-weight="700" text-anchor="middle">BIRTH</text>')
@@ -5633,7 +5633,7 @@ def _svg_ch10_reflex_bars():
 
 
 def _svg_ch10_shapes():
-    p = [_SVG_OPEN.format(w=820, h=390), _TITLE.format(x=410, t="SHAPES A CHILD CAN COPY OR DRAW (TPD p100-102)")]
+    p = [_SVG_OPEN.format(w=820, h=390), _TITLE.format(x=410, t="SHAPES A CHILD CAN COPY OR DRAW (TPD4 p139-140)")]
     shp = ('<circle cx="{m}" cy="150" r="44" {s}/>', '<rect x="{a}" y="108" width="84" height="84" {s}/>', '<path d="M{m} 102 L{b} 194 H{c} Z" {s}/>', '<path d="M{m} 96 L{b} 150 L{m} 204 L{c} 150 Z" {s}/>')
     info = (("3 YEARS", "Circle", ["75% intelligible", "200+ words", "Independent eating"]), ("4 YEARS", "Square", ["100% intelligible", "300 to 1,000 words", "Brushes alone"]), ("5 YEARS", "Triangle", ["Skips", "2,000 words", "Dresses alone"]), ("6 YEARS", "Diamond", ["Reads", "10,000 words", "Ties shoes"]))
     for i, (t, n, r) in enumerate(info):
@@ -13714,24 +13714,24 @@ FLASHCARDS = {
         {"q": "Theory behind functional appliances?", "a": "Petrovic's cybernetics (TOP p78)."}
     ],
     "growth_ch10_motor_milestones": [
-        {"q": "Neck holding?", "a": "3 months (TPD p87)."},
-        {"q": "Pincer grasp?", "a": "9 months (TPD p89)."},
-        {"q": "Walks without support?", "a": "13 months (TPD p87)."},
-        {"q": "Order of development?", "a": "Cephalic to caudal, proximal to distal (TPD p87)."}
+        {"q": "Neck holding?", "a": "3 months (TPD4 p127)."},
+        {"q": "Pincer grasp?", "a": "9 months (TPD4 p130)."},
+        {"q": "Walks without support?", "a": "13 months (TPD4 p127)."},
+        {"q": "Order of development?", "a": "Cephalic to caudal, proximal to distal (TPD4 p127)."}
     ],
     "growth_ch10_language_social": [
-        {"q": "First measurable social milestone?", "a": "The smile (TPD p92)."},
-        {"q": "Emotions present at birth?", "a": "Anger, joy, fear (TPD p93)."},
-        {"q": "Ten words with meaning?", "a": "18 months (TPD p92)."}
+        {"q": "First measurable social milestone?", "a": "The smile (TPD4 p132)."},
+        {"q": "Emotions present at birth?", "a": "Anger, joy, fear (TPD4 p133)."},
+        {"q": "Ten words with meaning?", "a": "18 months (TPD4 p132)."}
     ],
     "growth_ch10_reflexes_red_flags": [
-        {"q": "Sucking reflex onset?", "a": "28 weeks of gestation (TPD p95)."},
-        {"q": "Reflex that appears after birth?", "a": "Landau, 3 months (TPD p95)."},
-        {"q": "Motor red flag at 9 months?", "a": "Inability to sit (TPD p93)."}
+        {"q": "Sucking reflex onset?", "a": "28 weeks of gestation (TPD4 p128)."},
+        {"q": "Reflex that appears after birth?", "a": "Landau, 3 months (TPD4 p128)."},
+        {"q": "Motor red flag at 9 months?", "a": "Inability to sit (TPD4 p133)."}
     ],
     "growth_ch10_age_chart": [
-        {"q": "Shape copied at 4 years?", "a": "Square (TPD p101)."},
-        {"q": "Speech clear at 3 years?", "a": "75 percent (TPD p100)."},
+        {"q": "Shape copied at 4 years?", "a": "Square (TPD4 p139)."},
+        {"q": "Speech clear at 3 years?", "a": "75 percent (TPD4 p139)."},
         {"q": "Premature birth weight?", "a": "2500 g or less (TOP p67)."}
     ],
     "growth_ch10_puberty_prediction": [

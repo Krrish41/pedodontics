@@ -1096,16 +1096,16 @@ CHAPTERS = [
                 "title": "47. Master Matrix: Developmental Milestones (Chapter 10)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Laws** | Cephalic to caudal; proximal to distal; general to specific | TPD p87 |
-| **Gross motor** | Neck 3, sits 8, stands with support 9, stands 12, walks 13, runs 18 months, tricycle 3 years | TPD p87 |
-| **Grasp** | Bidextrous 5, palmar 7, scissors 8, pincer 9 months | TPD p89-90 |
-| **Language** | Coos 3, mama 9, two words 12, ten words 18, sentence 24, story 36 months | TPD p92 |
-| **Social** | Smile 2, mother 3, mirror 6, bye-bye 9 months, gender 3 years | TPD p92 |
-| **Emotions at birth** | Anger, joy, fear; empathy 15 months; masks at 2 years | TPD p93 |
-| **Moro** | 8 to 9 weeks in utero to 16 weeks (6 months in the text) | TPD p88, p95 |
-| **Rooting, sucking** | Birth to 6 to 12 months; from 28 weeks of gestation | TPD p95 |
-| **Motor red flags** | Head 4, sit 9, walk 18 months | TPD p93 |
-| **Copies shapes** | Circle 3, square 4, triangle 5, diamond 6 years | TPD p100-102 |
+| **Laws** | Cephalic to caudal; proximal to distal; general to specific | TPD4 p127 |
+| **Gross motor** | Neck 3, sits 8, stands with support 9, stands 12, walks 13, runs 18 months, tricycle 3 years | TPD4 p127 |
+| **Grasp** | Bidextrous 5, palmar 7, scissors 8, pincer 9 months | TPD4 p130-131 |
+| **Language** | Coos 3, mama 9, two words 12, ten words 18, sentence 24, story 36 months | TPD4 p132 |
+| **Social** | Smile 2, mother 3, mirror 6, bye-bye 9 months, gender 3 years | TPD4 p132 |
+| **Emotions at birth** | Anger, joy, fear; empathy 15 months; masks at 2 years | TPD4 p133 |
+| **Moro** | 8 to 9 weeks in utero to 16 weeks (6 months in the text) | TPD4 p128, p129 |
+| **Rooting, sucking** | Birth to 6 to 12 months; from 28 weeks of gestation | TPD4 p128 |
+| **Motor red flags** | Head 4, sit 9, walk 18 months | TPD4 p133 |
+| **Copies shapes** | Circle 3, square 4, triangle 5, diamond 6 years | TPD4 p139-140 |
 | **Premature newborn** | 28 to 37 weeks; 2500 g; 47 cm; head circumference below 33 cm | TOP p67 |
 | **Peak height velocity** | Girls 10 to 12, boys 13 to 14 years | TOP p71 |
 | **Weight** | x2 at 4 months, x5 at 5 years; adult = 5 x weight at 2 years (boys), 1 1/2 (girls) | TOP p73 |"""

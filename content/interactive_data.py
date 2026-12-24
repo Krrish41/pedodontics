@@ -2456,7 +2456,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch10_motor": {
-        "title": "Gross Motor Milestone Explorer (TPD p87)",
+        "title": "Gross Motor Milestone Explorer (TPD4 p127)",
         "types": [
             {"name": "Neck Holding", "badge": "3 Months", "hemodynamics": "First Control", "summary": "Cephalic part gains control first."},
             {"name": "Sits without Support", "badge": "8 Months", "hemodynamics": "Moro Gone", "summary": "7 months in the age chart; 40 weeks in TOP."},
@@ -2467,7 +2467,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch10_grasp": {
-        "title": "Grasp Explorer (TPD p89-90)",
+        "title": "Grasp Explorer (TPD4 p130-131)",
         "types": [
             {"name": "Primitive Grasp", "badge": "Birth", "hemodynamics": "Reflex", "summary": "No voluntary use of the hands."},
             {"name": "Bidextrous", "badge": "5 Months", "hemodynamics": "Ulnar Palm", "summary": "Both hands; transfer through the mouth."},
@@ -2477,7 +2477,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch10_reflex": {
-        "title": "Neonatal Reflex Explorer (TPD p95)",
+        "title": "Neonatal Reflex Explorer (TPD4 p128)",
         "types": [
             {"name": "Rooting", "badge": "Stroke the Cheek", "hemodynamics": "Birth to 6-12 Months", "summary": "Head turns, mouth opens."},
             {"name": "Moro", "badge": "Loud Noise", "hemodynamics": "To 16 Weeks", "summary": "Limbs thrown out, then pulled in."},
@@ -2490,7 +2490,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch10_red_flags": {
-        "title": "Red Flag Explorer (TPD p93-94)",
+        "title": "Red Flag Explorer (TPD4 p133-134)",
         "types": [
             {"name": "Motor", "badge": "4, 9, 18 Months", "hemodynamics": "Head, Sit, Walk", "summary": "No head control, sitting or walking."},
             {"name": "Cognitive", "badge": "2 to 36 Months", "hemodynamics": "Fixation to Speech", "summary": "No single words by 24 months."},
@@ -6082,28 +6082,28 @@ SPOTTER_HOTSPOTS = [
         "title": "The Little Fencer",
         "clue": "A 2 month old lies with the head turned right, right arm and leg straight, left limbs bent.",
         "diagnosis": "Asymmetric tonic neck reflex.",
-        "viva_pearl": "Normal; disappears by 6 months (TPD p88, p95)."
+        "viva_pearl": "Normal; disappears by 6 months (TPD4 p129, p128)."
     },
     {
         "id": "spot_ch10_startle",
         "title": "Startled in the Waiting Room",
         "clue": "A door bangs and a 6 week old throws both arms out, then brings them to the midline.",
         "diagnosis": "Moro (startle) reflex.",
-        "viva_pearl": "16 weeks in the table, 6 months in the text (TPD p88, p95)."
+        "viva_pearl": "16 weeks in the table, 6 months in the text (TPD4 p128, p129)."
     },
     {
         "id": "spot_ch10_no_walk",
         "title": "Carried at 18 Months",
         "clue": "An 18 month old attending for a first visit cannot walk independently.",
         "diagnosis": "Motor developmental red flag.",
-        "viva_pearl": "Refer for developmental and medical evaluation (TPD p93, p102)."
+        "viva_pearl": "Refer for developmental and medical evaluation (TPD4 p133, p141)."
     },
     {
         "id": "spot_ch10_pellet",
         "title": "Picking Up a Pellet",
         "clue": "A baby picks up a pellet between the index finger and thumb.",
         "diagnosis": "Pincer grasp, about 9 months.",
-        "viva_pearl": "Also the age at which small objects reach the mouth easily: extra, not in the source (TPD p89)."
+        "viva_pearl": "Also the age at which small objects reach the mouth easily: extra, not in the source (TPD4 p130)."
     },
     {
         "id": "spot_ch17_ridge",
@@ -8415,7 +8415,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch10_gross_fine",
-        "title": "Gross versus Fine Motor (TPD p87-89)",
+        "title": "Gross versus Fine Motor (TPD4 p127-130)",
         "table": [
             ["Uses", "Gross: whole body", "Fine: upper extremities"],
             ["Reflex that must fade", "Gross: Moro", "Fine: primitive grasp"],
@@ -8424,7 +8424,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch10_pointing",
-        "title": "Protoimperative versus Protodeclarative Pointing (TPD p97-98)",
+        "title": "Protoimperative versus Protodeclarative Pointing (TPD4 p136-137)",
         "table": [
             ["Purpose", "Imperative: to get an object", "Declarative: to express interest"],
             ["Age", "Imperative: 12 months", "Declarative: 14 months"]
@@ -8432,7 +8432,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch10_anxiety",
-        "title": "Stranger versus Separation Anxiety (TPD p96-100)",
+        "title": "Stranger versus Separation Anxiety (TPD4 p135-138)",
         "table": [
             ["Begins", "Stranger: 6 months", "Separation: 9 months"],
             ["Meaning", "Stranger: tells unfamiliar people apart", "Separation: reduces at 28 months"]

@@ -6325,15 +6325,15 @@ Draw a **fan beam with a detector arc** giving one slice, and a **cone beam with
 **Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- Skills progress from cephalic to caudal, from proximal to distal, and from generalized reflexes to goal-oriented reactions (TPD Reference, p87).
-- Milestone types: gross motor, fine motor, problem-solving, receptive language, expressive language and social-emotional (TPD p87).
-- Gross motor: neck holding 3 months, sits without support 8, stands without support 12, walks without support 13 months (TPD p87).
-- The Moro reflex disappears by 6 months, which allows stable sitting (TPD p88).
-- Fine motor: bidextrous grasp 5 months, palmar grasp 7 months, pincer grasp 9 months (TPD p89).
-- Brushes the teeth well and dresses independently by 5 years (TPD p91).
+- Skills progress from cephalic to caudal, from proximal to distal, and from generalized reflexes to goal-oriented reactions (TPD4 Reference, p127).
+- Milestone types: gross motor, fine motor, problem-solving, receptive language, expressive language and social-emotional (TPD4 p127).
+- Gross motor: neck holding 3 months, sits without support 8, stands without support 12, walks without support 13 months (TPD4 p127).
+- The Moro reflex disappears by 6 months, which allows stable sitting (TPD4 p128).
+- Fine motor: bidextrous grasp 5 months, palmar grasp 7 months, pincer grasp 9 months (TPD4 p130).
+- Brushes the teeth well and dresses independently by 5 years (TPD4 p131).
 
 > [!TIP]
-> **Clinical Pearl:** Fine motor skill decides who brushes: the chart gives brushing with assistance at 30 months (TPD p100), brushing alone at 4 years (TPD p101), and brushing well at 5 years (TPD p91).
+> **Clinical Pearl:** Fine motor skill decides who brushes: the chart gives brushing with assistance at 30 months (TPD4 p138), brushing alone at 4 years (TPD4 p139), and brushing well at 5 years (TPD4 p132).
 
 > [!NOTE]
 > **Layman's Intuition — Lights Coming On Down a Street:**
@@ -6348,16 +6348,16 @@ Draw a **fan beam with a detector arc** giving one slice, and a **cone beam with
 * **Short Notes (5 Marks each):** (a) Gross motor milestones; (b) Development of grasp; (c) Laws of neurodevelopment.
 * **Brief Answers (2 Marks each):** (1) Types of milestones; (2) Pincer grasp; (3) Age of walking without support; (4) Goal of gross motor development; (5) Fencer posture.
 
-*The chapter's own questionnaire (TPD Reference, p103) asks for gross motor, fine motor, and social and emotional milestones from birth to 4 years, and for the red flags.*
+*The chapter's own questionnaire (TPD4 Reference, p141) asks for gross motor, fine motor, and social and emotional milestones from birth to 4 years, and for the red flags.*
 
 
 #### 2. Meaning, Laws and Types of Milestones
 
-> "Infants (and children) are very orderly in their ways; they actually behave (and develop) according to laws that can be explored, discovered, confirmed, reconfirmed, and celebrated." - Lipsitt LP *(quoted in TPD Reference, p87)*
+> "Infants (and children) are very orderly in their ways; they actually behave (and develop) according to laws that can be explored, discovered, confirmed, reconfirmed, and celebrated." - Lipsitt LP *(quoted in TPD4 Reference, p127)*
 
-Infancy and childhood are dynamic periods in which **neural and physical growth** proceed in a **sequential and predictable pattern** under predetermined intrinsic factors *(TPD p87)*.
+Infancy and childhood are dynamic periods in which **neural and physical growth** proceed in a **sequential and predictable pattern** under predetermined intrinsic factors *(TPD4 p127)*.
 
-**Directions of progress** *(TPD p87)*
+**Directions of progress** *(TPD4 p127)*
 
 1. From **cephalic to caudal**.
 2. From **proximal to distal**.
@@ -6365,14 +6365,14 @@ Infancy and childhood are dynamic periods in which **neural and physical growth*
 
 By convention these neurodevelopmental "laws" or sequences are described as the traditional **developmental milestones**.
 
-**Types** *(TPD p87)*: gross motor, fine motor, problem-solving, receptive language, expressive language, and social-emotional.
+**Types** *(TPD4 p127)*: gross motor, fine motor, problem-solving, receptive language, expressive language, and social-emotional.
 
 **Use:** a framework for observing and monitoring a child over time; knowing the normal sequence in every domain gives a correct overall impression of the child's true developmental status.
 
 
 #### 3. Factors that Make Each Child's Path Unique
 
-*(TPD Reference, p87)*
+*(TPD4 Reference, p127)*
 
 | Influence | Includes |
 | :--- | :--- |
@@ -6382,9 +6382,9 @@ By convention these neurodevelopmental "laws" or sequences are described as the 
 
 #### 4. Gross Motor Milestones: Key Table
 
-**Goal:** "The ultimate goal of gross motor development is to gain independent and volitional movement." *(TPD Reference, p87)*
+**Goal:** "The ultimate goal of gross motor development is to gain independent and volitional movement." *(TPD4 Reference, p127)*
 
-| Age | Milestone (Table 10.1, TPD p87) |
+| Age | Milestone (Table 10.1, TPD4 p127) |
 | :--- | :--- |
 | **3 months** | Neck holding |
 | **5 months** | Sitting with support |
@@ -6411,31 +6411,31 @@ By convention these neurodevelopmental "laws" or sequences are described as the 
 
 **Differences to know**
 
-| Milestone | TPD Table 10.1 (p87) | TPD age chart | TOP |
+| Milestone | TPD4 Table 10.1 (p127) | TPD4 age chart | TOP |
 | :--- | :--- | :--- | :--- |
-| **Sits without support** | 8 months | 7 months, steadily (p96) | 40 weeks (p67) |
-| **Creeping or crawling** | 11 months | Begins 9, well at 10 months (p97) | 8 months (p68); "crawls" at 28 weeks (p67) |
-| **Walks without support** | 13 months | Independent steps 12, walks well 14 months (p97-98) | Several steps 52 weeks; walks alone 15 months (p71) |
+| **Sits without support** | 8 months | 7 months, steadily (p136) | 40 weeks (p67) |
+| **Creeping or crawling** | 11 months | Begins 9, well at 10 months (p136) | 8 months (p68); "crawls" at 28 weeks (p67) |
+| **Walks without support** | 13 months | Independent steps 12, walks well 14 months (p136-137) | Several steps 52 weeks; walks alone 15 months (p71) |
 
 
 #### 5. Gross Motor Development: Mechanism
 
-* **Primitive reflexes** develop during gestation and persist for several months after birth to prepare the infant for specific skills. They are **brainstem and spinal reflexes**: stereotypic movements to specific sensory stimuli, for example the **Moro**, **asymmetric tonic neck** and **positive support** reflexes *(TPD Reference, p87)*.
-* As the central nervous system matures these reflexes are **inhibited**, and purposeful movement becomes possible. The Moro reflex interferes with head control and sitting equilibrium; it disappears **by 6 months**, and the infant becomes progressively stable in a seated position *(TPD p88)*.
-* **Higher cortical centers** mediate equilibrium responses: pulls to stand by **9 months**, begins walking by **12 months** *(TPD p88)*.
-* In the **second year** more equilibrium responses allow moving backward, running and jumping *(TPD p88)*.
-* **18 months:** well-coordinated movement with rapid change of direction and speed. Arms and legs are used together only after each limb has been used successfully on its own *(TPD p88)*.
-* **2 years:** kicks a ball, jumps with two feet off the floor, throws a big ball overhand *(TPD p88)*.
-* **School entry:** several complex tasks at once: pedaling, balancing and steering a bicycle *(TPD p89)*.
+* **Primitive reflexes** develop during gestation and persist for several months after birth to prepare the infant for specific skills. They are **brainstem and spinal reflexes**: stereotypic movements to specific sensory stimuli, for example the **Moro**, **asymmetric tonic neck** and **positive support** reflexes *(TPD4 Reference, p128)*.
+* As the central nervous system matures these reflexes are **inhibited**, and purposeful movement becomes possible. The Moro reflex interferes with head control and sitting equilibrium; it disappears **by 6 months**, and the infant becomes progressively stable in a seated position *(TPD4 p128)*.
+* **Higher cortical centers** mediate equilibrium responses: pulls to stand by **9 months**, begins walking by **12 months** *(TPD4 p129)*.
+* In the **second year** more equilibrium responses allow moving backward, running and jumping *(TPD4 p129)*.
+* **18 months:** well-coordinated movement with rapid change of direction and speed. Arms and legs are used together only after each limb has been used successfully on its own *(TPD4 p129)*.
+* **2 years:** kicks a ball, jumps with two feet off the floor, throws a big ball overhand *(TPD4 p130)*.
+* **School entry:** several complex tasks at once: pedaling, balancing and steering a bicycle *(TPD4 p130)*.
 
-**First-year order:** lying prone, rolling over, getting to hands and knees, then sitting up or pulling to stand *(TPD p89)*.
+**First-year order:** lying prone, rolling over, getting to hands and knees, then sitting up or pulling to stand *(TPD4 p130)*.
 
 
 #### 6. Fine Motor Milestones
 
-Fine motor skills use the **upper extremities to engage and manipulate the environment**; they are needed for self-help, play and work *(TPD Reference, p89)*.
+Fine motor skills use the **upper extremities to engage and manipulate the environment**; they are needed for self-help, play and work *(TPD4 Reference, p130)*.
 
-| Age | Milestone (Table 10.2, TPD p89) |
+| Age | Milestone (Table 10.2, TPD4 p130) |
 | :--- | :--- |
 | **4 months** | Grasps a rattle or rings when placed in hand |
 | **5 months** | Reaches out to an object and holds it with both hands (intentional reaching with **bidextrous grasp**; printed "international") |
@@ -6447,37 +6447,37 @@ Fine motor skills use the **upper extremities to engage and manipulate the envir
 
 | Age | What the hand does | Source |
 | :--- | :--- | :--- |
-| **Birth** | No apparent voluntary use; hands open and close to touch; **primitive grasp reflex** dominates | TPD p89 |
-| **5 months** | Voluntary grasp with the entire palm toward the **ulnar** side; transfers objects using the **mouth** as an intermediate stage | TPD p89 |
-| **6 months** | Transfers directly **hand to hand** | TPD p89 |
-| **7 months** | Predominantly the **radial** aspect of the palm | TPD p89 |
-| **8 months** | **Scissors grasp**: all four fingers against the thumb | TPD p90 |
-| **9 months** | **Radial digital grasp**: two fingers and thumb | TPD p90 |
-| **Then** | **Pincer grasp**, as the ulnar fingers are inhibited while the wrist slightly extends and supinates | TPD p90 |
-| **10 months** | Releases a cube into a container or drops things onto the floor; inferior pincer grasp of a pellet | TPD p90, p97 |
-| **12 months** | Fine pincer grasp of a pellet | TPD p97 |
+| **Birth** | No apparent voluntary use; hands open and close to touch; **primitive grasp reflex** dominates | TPD4 p130 |
+| **5 months** | Voluntary grasp with the entire palm toward the **ulnar** side; transfers objects using the **mouth** as an intermediate stage | TPD4 p131 |
+| **6 months** | Transfers directly **hand to hand** | TPD4 p131 |
+| **7 months** | Predominantly the **radial** aspect of the palm | TPD4 p131 |
+| **8 months** | **Scissors grasp**: all four fingers against the thumb | TPD4 p131 |
+| **9 months** | **Radial digital grasp**: two fingers and thumb | TPD4 p131 |
+| **Then** | **Pincer grasp**, as the ulnar fingers are inhibited while the wrist slightly extends and supinates | TPD4 p131 |
+| **10 months** | Releases a cube into a container or drops things onto the floor; inferior pincer grasp of a pellet | TPD4 p131, p136 |
+| **12 months** | Fine pincer grasp of a pellet | TPD4 p136 |
 
-**Conflict inside TPD:** Table 10.2 gives pincer grasp at 9 months; the age chart gives inferior pincer at 10 and fine pincer at 12 months. TOP gives thumb and forefinger grasp at 40 weeks *(TOP p67)*.
+**Conflict inside TPD4:** Table 10.2 gives pincer grasp at 9 months; the age chart gives inferior pincer at 10 and fine pincer at 12 months. TOP gives thumb and forefinger grasp at 40 weeks *(TOP p67)*.
 
 
 #### 8. Fine Motor Skill after the First Year
 
-In the second year, mastery of reach, grasp and release lets the child use **objects as tools**; fine motor development becomes linked with cognitive and adaptive development. Intrinsic muscle refinement allows holding flat objects such as crackers *(TPD Reference, p90-91)*.
+In the second year, mastery of reach, grasp and release lets the child use **objects as tools**; fine motor development becomes linked with cognitive and adaptive development. Intrinsic muscle refinement allows holding flat objects such as crackers *(TPD4 Reference, p131)*.
 
 | Age | Skill | Source |
 | :--- | :--- | :--- |
-| **15 months** | Stacks 3 to 4 blocks; releases small objects into containers | TPD p91 |
-| **18 months** | Picks up and adjusts a crayon; scribbles spontaneously | TPD p91 |
-| **20 months** | Uses a spoon consistently | TPD p91 |
-| **36 months** | Draws a circle, puts on shoes, stacks 10 blocks, snips with scissors, strings small beads, unbuttons clothes, washes hands independently | TPD p91 |
-| **5 years** | Dresses and undresses independently, **brushes the teeth well**, spreads with a knife | TPD p91 |
+| **15 months** | Stacks 3 to 4 blocks; releases small objects into containers | TPD4 p131 |
+| **18 months** | Picks up and adjusts a crayon; scribbles spontaneously | TPD4 p131 |
+| **20 months** | Uses a spoon consistently | TPD4 p131 |
+| **36 months** | Draws a circle, puts on shoes, stacks 10 blocks, snips with scissors, strings small beads, unbuttons clothes, washes hands independently | TPD4 p131 |
+| **5 years** | Dresses and undresses independently, **brushes the teeth well**, spreads with a knife | TPD4 p131 |
 
 
 #### 9. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** which comes first, ulnar or radial grasp? **Ulnar** (5 months), then radial (7 months) *(TPD p89)*.
-* **Catch question:** why can a newborn not sit? The **Moro reflex** interferes with head control and sitting equilibrium *(TPD p88)*.
-* **Catch question:** what is the fencer posture? The **asymmetric tonic neck reflex** *(TPD p88)*.
+* **Catch question:** which comes first, ulnar or radial grasp? **Ulnar** (5 months), then radial (7 months) *(TPD4 p131)*.
+* **Catch question:** why can a newborn not sit? The **Moro reflex** interferes with head control and sitting equilibrium *(TPD4 p128)*.
+* **Catch question:** what is the fencer posture? The **asymmetric tonic neck reflex** *(TPD4 p128)*.
 * **Catch question:** who drew the cephalocaudal milestone chart? **Aldrich, 1972** *(TOP p68)*.
 
 
@@ -6488,7 +6488,7 @@ Draw a rising staircase with age in months along the base and mark neck holding 
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Gross Motor versus Fine Motor Development (TPD p87-89)
+##### Gross Motor versus Fine Motor Development (TPD4 p127-131)
 
 | Feature | Gross motor | Fine motor |
 | --- | --- | --- |
@@ -6503,20 +6503,20 @@ Draw a rising staircase with age in months along the base and mark neck holding 
 
 
 ### High-Yield Viva Voce Pearls
-- In which directions does development progress? (Answer: Cephalic to caudal, proximal to distal, generalized to specific [TPD p87].)
-- Name the types of milestones. (Answer: Gross motor, fine motor, problem-solving, receptive and expressive language, social-emotional [TPD p87].)
-- What is the goal of gross motor development? (Answer: Independent and volitional movement [TPD p87].)
-- When does neck holding occur? (Answer: 3 months [TPD p87].)
-- When does a child sit without support? (Answer: 8 months in Table 10.1 [TPD p87]; 40 weeks [TOP p67].)
-- When does a child walk without support? (Answer: 13 months [TPD p87]; 15 months [TOP p71].)
-- When does a child ride a tricycle? (Answer: 36 months [TPD p87; TOP p71].)
-- When does the Moro reflex disappear in the text of TPD? (Answer: By 6 months [TPD p88].)
-- What is the pincer grasp? (Answer: Holding a small object between index finger and thumb, 9 months [TPD p89].)
-- What is the scissors grasp? (Answer: All four fingers against the thumb, 8 months [TPD p90].)
-- How does a 5 month old transfer objects? (Answer: Through the mouth as an intermediate stage [TPD p89].)
-- When does a child use a spoon consistently? (Answer: 20 months [TPD p91].)
-- At what age does a child brush well? (Answer: 5 years [TPD p91].)
-- When can a child kick a ball? (Answer: 2 years [TPD p88].)
+- In which directions does development progress? (Answer: Cephalic to caudal, proximal to distal, generalized to specific [TPD4 p127].)
+- Name the types of milestones. (Answer: Gross motor, fine motor, problem-solving, receptive and expressive language, social-emotional [TPD4 p127].)
+- What is the goal of gross motor development? (Answer: Independent and volitional movement [TPD4 p127].)
+- When does neck holding occur? (Answer: 3 months [TPD4 p127].)
+- When does a child sit without support? (Answer: 8 months in Table 10.1 [TPD4 p127]; 40 weeks [TOP p67].)
+- When does a child walk without support? (Answer: 13 months [TPD4 p127]; 15 months [TOP p71].)
+- When does a child ride a tricycle? (Answer: 36 months [TPD4 p127; TOP p71].)
+- When does the Moro reflex disappear in the text of TPD4? (Answer: By 6 months [TPD4 p129].)
+- What is the pincer grasp? (Answer: Holding a small object between index finger and thumb, 9 months [TPD4 p130].)
+- What is the scissors grasp? (Answer: All four fingers against the thumb, 8 months [TPD4 p131].)
+- How does a 5 month old transfer objects? (Answer: Through the mouth as an intermediate stage [TPD4 p131].)
+- When does a child use a spoon consistently? (Answer: 20 months [TPD4 p131].)
+- At what age does a child brush well? (Answer: 5 years [TPD4 p131].)
+- When can a child kick a ball? (Answer: 2 years [TPD4 p130].)
 
 
 ---
@@ -6526,16 +6526,16 @@ Draw a rising staircase with age in months along the base and mark neck holding 
 **Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 8 min read
 
 ### High-Yield Key Points
-- Crying is the primary form of communication at birth (TPD Reference, p91).
-- Language: cooing 3 months, monosyllables 6, bisyllables 9, two words with meaning 12, ten words 18, simple sentence 24 months, tells a story 36 months (TPD p92).
-- The first measurable social milestone is the smile (TPD p92).
-- Social: social smile 2 months, recognizes mother 3, waves bye-bye 9, knows gender 36 months (TPD p92).
-- Stranger anxiety emerges by 6 months (TPD p92).
-- Three emotions are present from birth: anger, joy and fear (TPD p93).
-- Empathy appears at 15 months and masking of emotions by 2 years (TPD p93).
+- Crying is the primary form of communication at birth (TPD4 Reference, p132).
+- Language: cooing 3 months, monosyllables 6, bisyllables 9, two words with meaning 12, ten words 18, simple sentence 24 months, tells a story 36 months (TPD4 p132).
+- The first measurable social milestone is the smile (TPD4 p132).
+- Social: social smile 2 months, recognizes mother 3, waves bye-bye 9, knows gender 36 months (TPD4 p132).
+- Stranger anxiety emerges by 6 months (TPD4 p132).
+- Three emotions are present from birth: anger, joy and fear (TPD4 p133).
+- Empathy appears at 15 months and masking of emotions by 2 years (TPD4 p133).
 
 > [!TIP]
-> **Clinical Pearl:** A 4 year old who has mastered real versus imaginary is concerned about being tricked (TPD p93). Extra, not in the source: this is one more reason to be truthful in tell-show-do.
+> **Clinical Pearl:** A 4 year old who has mastered real versus imaginary is concerned about being tricked (TPD4 p133). Extra, not in the source: this is one more reason to be truthful in tell-show-do.
 
 > [!NOTE]
 > **Layman's Intuition — Radio before Microphone:**
@@ -6553,7 +6553,7 @@ Draw a rising staircase with age in months along the base and mark neck holding 
 
 #### 2. Language Milestones: Key Table
 
-| Age | Milestone (Table 10.3, TPD Reference, p92) |
+| Age | Milestone (Table 10.3, TPD4 Reference, p132) |
 | :--- | :--- |
 | **1 month** | Turns head to sound |
 | **3 months** | Cooing |
@@ -6567,7 +6567,7 @@ Draw a rising staircase with age in months along the base and mark neck holding 
 
 #### 3. How Language Develops
 
-*(TPD Reference, p91-92)*
+*(TPD4 Reference, p132)*
 
 * Infants communicate long before their first words. **Crying** at birth is nonspecific but very effective in getting a response.
 * By trial and error the infant joins vowel and consonant sounds into "mama" and "dada" **by 9 months**. The words are not used discriminately, but she keeps using them if caregivers respond.
@@ -6576,12 +6576,12 @@ Draw a rising staircase with age in months along the base and mark neck holding 
 * **18 to 24 months:** starts to use pronouns such as "me"; vocabulary expands to **50 words**; combines them into **two-word phrases** (noun-verb); communicates basic wants ("more drink") and social interest ("bye, mama").
 * **2 to 3 years:** phrases of **3 to 4 words**.
 
-**Difference:** at 24 months TPD's chart gives a **two-word** sentence, noun and verb *(TPD p99)*; TOP gives **three words** together, subject, verb and object *(TOP Reference, p71)*.
+**Difference:** at 24 months TPD4's chart gives a **two-word** sentence, noun and verb *(TPD4 p138)*; TOP gives **three words** together, subject, verb and object *(TOP Reference, p71)*.
 
 
 #### 4. Social Milestones: Key Table
 
-| Age | Milestone (Table 10.4, TPD Reference, p92) |
+| Age | Milestone (Table 10.4, TPD4 Reference, p132) |
 | :--- | :--- |
 | **2 months** | Social smile |
 | **3 months** | Recognizing mother |
@@ -6590,12 +6590,12 @@ Draw a rising staircase with age in months along the base and mark neck holding 
 | **12 months** | Plays a simple ball game |
 | **36 months** | Knows gender |
 
-**Conflict on the social smile:** 2 months in Table 10.4, **6 weeks** in the age chart *(TPD p95)*, 3 months in the caption of Fig. 10.15 *(TPD p92)*; TOP has "beginning to smile" at 4 weeks and "smiles on social contact" at 8 weeks *(TOP p67)*.
+**Conflict on the social smile:** 2 months in Table 10.4, **6 weeks** in the age chart *(TPD4 p135)*, 3 months in the caption of Fig. 10.15 *(TPD4 p132)*; TOP has "beginning to smile" at 4 weeks and "smiles on social contact" at 8 weeks *(TOP p67)*.
 
 
 #### 5. How Social Behavior Develops
 
-*(TPD Reference, p92-93)*
+*(TPD4 Reference, p132-133)*
 
 * Most children are born with an inherent drive to connect with others and share feelings, thoughts and actions.
 * **Earliest social milestone:** the **bonding** of a caregiver with the infant, characterized by the caregiver's feelings for the child. The infant learns to discriminate his mother's voice during the **first month**.
@@ -6618,7 +6618,7 @@ Draw a rising staircase with age in months along the base and mark neck holding 
 
 #### 6. Emotional Milestones
 
-*(TPD Reference, p93)*
+*(TPD4 Reference, p133)*
 
 * **Temperament:** the individual characteristics and patterns of behavior shown as early as birth. It influences how an infant responds to routine activities such as feeding, dressing, playing and going to sleep.
 * **Three elements of emotional development**
@@ -6645,10 +6645,10 @@ Draw a rising staircase with age in months along the base and mark neck holding 
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** earliest social milestone? **Bonding.** First *measurable* one? The **smile** *(TPD p92)*.
-* **Catch question:** which emotions are present at birth? **Anger, joy, fear** *(TPD p93)*.
-* **Catch question:** a child cries out loudly at a painless step to win sympathy. Which strategy? **Amplifying** expression *(TPD p93)*.
-* **Catch question:** ten words with meaning at what age? **18 months** *(TPD p92; TOP p71)*.
+* **Catch question:** earliest social milestone? **Bonding.** First *measurable* one? The **smile** *(TPD4 p132)*.
+* **Catch question:** which emotions are present at birth? **Anger, joy, fear** *(TPD4 p133)*.
+* **Catch question:** a child cries out loudly at a painless step to win sympathy. Which strategy? **Amplifying** expression *(TPD4 p133)*.
+* **Catch question:** ten words with meaning at what age? **18 months** *(TPD4 p132; TOP p71)*.
 
 
 #### 8. Must-Draw Diagram: Language and Social Timeline
@@ -6658,7 +6658,7 @@ Draw one time line from birth to 36 months with language milestones above it and
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Language, Social and Emotional Landmarks by Age (TPD p91-93)
+##### Language, Social and Emotional Landmarks by Age (TPD4 p132-133)
 
 | Age | Language | Social | Emotional |
 | --- | --- | --- | --- |
@@ -6673,20 +6673,20 @@ Draw one time line from birth to 36 months with language milestones above it and
 
 
 ### High-Yield Viva Voce Pearls
-- What is the primary communication at birth? (Answer: Crying [TPD p91].)
-- When does cooing start? (Answer: 3 months in Table 10.3 [TPD p92]; 2 months in the age chart [TPD p95]; 8 weeks [TOP p67].)
-- When does a child say bisyllables? (Answer: 9 months [TPD p92].)
-- How many words with meaning at 12 months? (Answer: Two [TPD p92].)
-- When can a child tell a story? (Answer: 36 months [TPD p92]; 48 months [TOP p71].)
-- What is the earliest social milestone? (Answer: Bonding of a caregiver with the infant [TPD p92].)
-- What is the first measurable social milestone? (Answer: The smile [TPD p92].)
-- When does stranger anxiety emerge? (Answer: By 6 months [TPD p92].)
-- When does a child know its gender? (Answer: 36 months [TPD p92; TOP p71].)
-- What is temperament? (Answer: Individual characteristics and patterns of behavior shown as early as birth [TPD p93].)
-- Name the three elements of emotional development. (Answer: Neural processes, mental processes, motor actions [TPD p93].)
-- When is empathy shown? (Answer: 15 months [TPD p93].)
-- When does a child begin to mask emotions? (Answer: 2 years [TPD p93].)
-- What is neutralizing an expression? (Answer: Putting on a poker face to hide true feelings [TPD p93].)
+- What is the primary communication at birth? (Answer: Crying [TPD4 p132].)
+- When does cooing start? (Answer: 3 months in Table 10.3 [TPD4 p132]; 2 months in the age chart [TPD4 p135]; 8 weeks [TOP p67].)
+- When does a child say bisyllables? (Answer: 9 months [TPD4 p132].)
+- How many words with meaning at 12 months? (Answer: Two [TPD4 p132].)
+- When can a child tell a story? (Answer: 36 months [TPD4 p132]; 48 months [TOP p71].)
+- What is the earliest social milestone? (Answer: Bonding of a caregiver with the infant [TPD4 p132].)
+- What is the first measurable social milestone? (Answer: The smile [TPD4 p132].)
+- When does stranger anxiety emerge? (Answer: By 6 months [TPD4 p132].)
+- When does a child know its gender? (Answer: 36 months [TPD4 p132; TOP p71].)
+- What is temperament? (Answer: Individual characteristics and patterns of behavior shown as early as birth [TPD4 p133].)
+- Name the three elements of emotional development. (Answer: Neural processes, mental processes, motor actions [TPD4 p133].)
+- When is empathy shown? (Answer: 15 months [TPD4 p133].)
+- When does a child begin to mask emotions? (Answer: 2 years [TPD4 p133].)
+- What is neutralizing an expression? (Answer: Putting on a poker face to hide true feelings [TPD4 p133].)
 
 
 ---
@@ -6696,16 +6696,16 @@ Draw one time line from birth to 36 months with language milestones above it and
 **Category:** Growth and Development | **Standard:** Short Notes Model | **Reading Time:** 8 min read
 
 ### High-Yield Key Points
-- Neonatal reflexes are inborn, present at birth, predictable, and inhibited as the child matures (TPD Reference, p95).
-- Rooting: birth to 6 to 12 months; sucking: from 28 weeks of gestation (TPD p95).
-- Moro: emerges 8 to 9 weeks in utero, inhibited by 16 weeks of age (TPD p95).
-- Palmar grasp: 11 weeks in utero to 2 to 3 months (TPD p95).
-- Motor red flags: no steady head control at 4 months, cannot sit at 9, cannot walk at 18 months (TPD p93).
-- Red flag for speech: no single words by 24 months, no three-word sentences by 36 months (TPD p93).
-- A red flag calls for a developmental and medical evaluation (TPD p102).
+- Neonatal reflexes are inborn, present at birth, predictable, and inhibited as the child matures (TPD4 Reference, p128).
+- Rooting: birth to 6 to 12 months; sucking: from 28 weeks of gestation (TPD4 p128).
+- Moro: emerges 8 to 9 weeks in utero, inhibited by 16 weeks of age (TPD4 p128).
+- Palmar grasp: 11 weeks in utero to 2 to 3 months (TPD4 p128).
+- Motor red flags: no steady head control at 4 months, cannot sit at 9, cannot walk at 18 months (TPD4 p133).
+- Red flag for speech: no single words by 24 months, no three-word sentences by 36 months (TPD4 p134).
+- A red flag calls for a developmental and medical evaluation (TPD4 p141).
 
 > [!TIP]
-> **Clinical Pearl:** Loss of previously acquired babbling, speech or social skills is a red flag at any age (TPD p94).
+> **Clinical Pearl:** Loss of previously acquired babbling, speech or social skills is a red flag at any age (TPD4 p134).
 
 > [!NOTE]
 > **Layman's Intuition — Scaffolding on a New Building:**
@@ -6723,14 +6723,14 @@ Draw one time line from birth to 36 months with language milestones above it and
 
 #### 2. Definition
 
-> **Neonatal reflexes:** "Neonatal reflexes are inborn reflexes which are present at birth and occur in a predictable fashion. A normally developing newborn should respond to certain stimuli with these reflexes, which eventually become inhibited as the child matures" *(TPD Reference, p95)*
+> **Neonatal reflexes:** "Neonatal reflexes are inborn reflexes which are present at birth and occur in a predictable fashion. A normally developing newborn should respond to certain stimuli with these reflexes, which eventually become inhibited as the child matures" *(TPD4 Reference, p128)*
 
-> **Developmental red flag:** "The interaction of the child with the caregiver or examiner often is measured against what is expected. In case, this development is lacking in any aspect this is identified as developmental red flag" *(TPD p93)*
+> **Developmental red flag:** "The interaction of the child with the caregiver or examiner often is measured against what is expected. In case this development is lacking in any aspect, this is identified as developmental red flag" *(TPD4 p133)*
 
 
 #### 3. Neonatal Reflexes: Stimulus, Response, Timing
 
-*(TPD Reference, p95)*
+*(TPD4 Reference, p128)*
 
 | Reflex | Stimulus | Response | Appears | Disappears |
 | :--- | :--- | :--- | :--- | :--- |
@@ -6744,16 +6744,16 @@ Draw one time line from birth to 36 months with language milestones above it and
 | **Galant** | Stimulate the neonate's back | Trunk and hips move toward the side of the stimulus | 20 weeks in utero | By 9 months |
 | **Landau** | Place on the stomach | Back arches and the head raises | 3 months after birth | Lasts until 12 months |
 
-**Moro reflex, fuller description:** occurs spontaneously to loud noises; sudden extension and abduction of the upper extremities with hands open, followed by flexion to the midline, the **"startle reflex"** *(Fig. 10.1, TPD p88)*.
+**Moro reflex, fuller description:** occurs spontaneously to loud noises; sudden extension and abduction of the upper extremities with hands open, followed by flexion to the midline, the **"startle reflex"** *(Fig. 10.1, TPD4 p128)*.
 
-**Asymmetric tonic neck reflex:** arm and leg extend on the face side and flex on the opposite side, the **"fencer posture"** *(Fig. 10.2, TPD p88)*.
+**Asymmetric tonic neck reflex:** arm and leg extend on the face side and flex on the opposite side, the **"fencer posture"** *(Fig. 10.2, TPD4 p128)*.
 
-**Conflict inside TPD:** the Moro reflex disappears by **6 months** in the text *(p88)* and by **16 weeks** in the table *(p95)*.
+**Conflict inside TPD4:** the Moro reflex disappears by **6 months** in the text *(p129)* and by **16 weeks** in the table *(p128)*.
 
 
 #### 4. Motor Red Flags
 
-| Age | Red flag (Table 10.5, TPD Reference, p93) |
+| Age | Red flag (Table 10.5, TPD4 Reference, p133) |
 | :--- | :--- |
 | **4 months** | Lack of steady head control while sitting |
 | **9 months** | Inability to sit |
@@ -6762,7 +6762,7 @@ Draw one time line from birth to 36 months with language milestones above it and
 
 #### 5. Cognitive Red Flags
 
-| Age | Red flag (Table 10.6, TPD Reference, p93) |
+| Age | Red flag (Table 10.6, TPD4 Reference, p133) |
 | :--- | :--- |
 | **2 months** | Lack of fixation |
 | **4 months** | Lack of visual tracking |
@@ -6774,7 +6774,7 @@ Draw one time line from birth to 36 months with language milestones above it and
 
 #### 6. Social and Emotional Red Flags
 
-| Age | Red flag (Table 10.7, TPD Reference, p94) |
+| Age | Red flag (Table 10.7, TPD4 Reference, p134) |
 | :--- | :--- |
 | **6 months** | Lack of smiles or other joyful expressions |
 | **9 months** | Lack of reciprocal (back-and-forth sharing of) vocalizations, smiles, or other facial expressions |
@@ -6783,17 +6783,17 @@ Draw one time line from birth to 36 months with language milestones above it and
 | **18 months** | Lack of simple pretend play; lack of spoken language/gesture combinations |
 | **24 months** | Lack of two-word meaningful phrases (without imitating or repeating); **any age**: loss of previously acquired babbling, speech, or social skills |
 
-**Conflict inside TPD:** lack of single words is a red flag at **15 months** in Table 10.7 and at **24 months** in Table 10.6.
+**Conflict inside TPD4:** lack of single words is a red flag at **15 months** in Table 10.7 and at **24 months** in Table 10.6.
 
 
 #### 7. Assessment and Action
 
-* Some form of **developmental surveillance** occurs at every pediatric encounter *(TPD Reference, p93)*.
-* Milestones are assessed by the **activities a child performs at the respective age** *(TPD p94)*.
-* **If a red flag is discovered:** a developmental and medical evaluation is indicated; early developmental intervention services may also be warranted *(TPD p102)*.
-* The age chart is a guide to typical development, **not a substitute for standardized validated screening** *(TPD p102)*.
+* Some form of **developmental surveillance** occurs at every pediatric encounter *(TPD4 Reference, p133)*.
+* Milestones are assessed by the **activities a child performs at the respective age** *(TPD4 p134)*.
+* **If a red flag is discovered:** a developmental and medical evaluation is indicated; early developmental intervention services may also be warranted *(TPD4 p141)*.
+* The age chart is a guide to typical development, **not a substitute for standardized validated screening** *(TPD4 p140)*.
 
-**Milestone checklist** *(www.cdc.gov/ActEarly, TPD p94, Fig. 10.17)*
+**Milestone checklist** *(www.cdc.gov/ActEarly, TPD4 p134, Fig. 10.16)*
 
 | Age | Look for |
 | :--- | :--- |
@@ -6809,9 +6809,9 @@ Draw one time line from birth to 36 months with language milestones above it and
 
 #### 8. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** which reflexes help feeding? **Rooting** (finds the nipple side) and **sucking** *(TPD p95)*.
-* **Catch question:** which reflex appears only **after** birth? **Landau**, at 3 months *(TPD p95)*.
-* **Catch question:** in the asymmetric tonic neck reflex which arm extends? The one on the **face side** *(TPD p88)*.
+* **Catch question:** which reflexes help feeding? **Rooting** (finds the nipple side) and **sucking** *(TPD4 p128)*.
+* **Catch question:** which reflex appears only **after** birth? **Landau**, at 3 months *(TPD4 p128)*.
+* **Catch question:** in the asymmetric tonic neck reflex which arm extends? The one on the **face side** *(TPD4 p128)*.
 * **Extra, not in the source:** a persisting Babinski or Moro reflex beyond its age suggests a neurologic problem and needs referral.
 
 
@@ -6822,7 +6822,7 @@ Draw a time axis from 8 weeks in utero to 12 months after birth with a line at b
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Moro versus Asymmetric Tonic Neck Reflex (TPD p88, p95)
+##### Moro versus Asymmetric Tonic Neck Reflex (TPD4 p128)
 
 | Feature | Moro | Asymmetric tonic neck |
 | --- | --- | --- |
@@ -6833,7 +6833,7 @@ Draw a time axis from 8 weeks in utero to 12 months after birth with a line at b
 | Disappears | 16 weeks (table) or 6 months (text) | By 6 months |
 
 
-##### Rooting versus Sucking Reflex (TPD p95)
+##### Rooting versus Sucking Reflex (TPD4 p128)
 
 | Feature | Rooting | Sucking |
 | --- | --- | --- |
@@ -6847,19 +6847,19 @@ Draw a time axis from 8 weeks in utero to 12 months after birth with a line at b
 
 
 ### High-Yield Viva Voce Pearls
-- Define neonatal reflexes. (Answer: Inborn reflexes present at birth, occurring in a predictable fashion, later inhibited as the child matures [TPD p95].)
-- How is the rooting reflex elicited? (Answer: Stroke from the lips to the cheek; the head turns to that side with the mouth opening [TPD p95].)
-- When does the sucking reflex begin? (Answer: 28 weeks of gestation [TPD p95].)
-- What is the startle reflex? (Answer: The Moro reflex [TPD p88].)
-- When is the palmar reflex inhibited? (Answer: 2 to 3 months after birth [TPD p95].)
-- Describe the Babinski reflex. (Answer: Stroking the sole makes the toes fan out and the foot curl in; gone by 6 months [TPD p95].)
-- Which reflex is the fencer posture? (Answer: Asymmetric tonic neck reflex [TPD p88].)
-- What is the Galant reflex? (Answer: Stimulating the back moves the trunk and hips toward that side [TPD p95].)
-- When does the Landau reflex appear? (Answer: 3 months after birth [TPD p95].)
-- Give the motor red flag at 18 months. (Answer: Inability to walk independently [TPD p93].)
-- Give the cognitive red flag at 2 months. (Answer: Lack of fixation [TPD p93].)
-- What social red flags are seen at 12 months? (Answer: No response to name, no babbling, no reciprocal gestures [TPD p94].)
-- What do you do if a red flag is found? (Answer: Developmental and medical evaluation; consider early intervention [TPD p102].)
+- Define neonatal reflexes. (Answer: Inborn reflexes present at birth, occurring in a predictable fashion, later inhibited as the child matures [TPD4 p128].)
+- How is the rooting reflex elicited? (Answer: Stroke from the lips to the cheek; the head turns to that side with the mouth opening [TPD4 p128].)
+- When does the sucking reflex begin? (Answer: 28 weeks of gestation [TPD4 p128].)
+- What is the startle reflex? (Answer: The Moro reflex [TPD4 p128].)
+- When is the palmar reflex inhibited? (Answer: 2 to 3 months after birth [TPD4 p128].)
+- Describe the Babinski reflex. (Answer: Stroking the sole makes the toes fan out and the foot curl in; gone by 6 months [TPD4 p128].)
+- Which reflex is the fencer posture? (Answer: Asymmetric tonic neck reflex [TPD4 p128].)
+- What is the Galant reflex? (Answer: Stimulating the back moves the trunk and hips toward that side [TPD4 p128].)
+- When does the Landau reflex appear? (Answer: 3 months after birth [TPD4 p128].)
+- Give the motor red flag at 18 months. (Answer: Inability to walk independently [TPD4 p133].)
+- Give the cognitive red flag at 2 months. (Answer: Lack of fixation [TPD4 p134].)
+- What social red flags are seen at 12 months? (Answer: No response to name, no babbling, no reciprocal gestures [TPD4 p134].)
+- What do you do if a red flag is found? (Answer: Developmental and medical evaluation; consider early intervention [TPD4 p141].)
 
 
 ---
@@ -6869,15 +6869,15 @@ Draw a time axis from 8 weeks in utero to 12 months after birth with a line at b
 **Category:** Growth and Development | **Standard:** Reference Chart | **Reading Time:** 15 min read
 
 ### High-Yield Key Points
-- The chart covers gross motor, fine motor, self-help, problem-solving, social-emotional, receptive and expressive language (TPD Reference, p95-102).
+- The chart covers gross motor, fine motor, self-help, problem-solving, social-emotional, receptive and expressive language (TPD4 Reference, p135-140).
 - TOP gives the same ground in weeks: 1 to 4, 4, 8, 12, 16, 28, 40 and 52 weeks (TOP Reference, p67, p71).
 - Premature newborn: 28th to 37th week, 2500 g or less, length 47 cm or less, head length below 11.5 cm, head circumference below 33 cm (TOP p67).
-- Speech intelligibility: 50 percent at 2 years, 75 percent at 3, 100 percent at 4 years (TPD p99-101).
-- Cube tower: two at 12 months, four at 18, eight at 30 months (TPD p97-100).
-- Vocabulary: 200+ words at 3 years, 2,000 at 5, 10,000 at 6 years (TPD p100-102).
+- Speech intelligibility: 50 percent at 2 years, 75 percent at 3, 100 percent at 4 years (TPD4 p138-139).
+- Cube tower: two at 12 months, four at 18, eight at 30 months (TPD4 p136-138).
+- Vocabulary: 200+ words at 3 years, 2,000 at 5, 10,000 at 6 years (TPD4 p139-140).
 
 > [!TIP]
-> **Clinical Pearl:** Receptive language runs ahead of speech: a child follows a one-step command without gesture at 14 months but uses only three to five words at 15 months (TPD p98), so talk to the toddler as well as to the parent.
+> **Clinical Pearl:** Receptive language runs ahead of speech: a child follows a one-step command without gesture at 14 months but uses only three to five words at 15 months (TPD4 p137), so talk to the toddler as well as to the parent.
 
 > [!NOTE]
 > **Layman's Intuition — A Railway Timetable:**
@@ -6915,7 +6915,7 @@ Draw a time axis from 8 weeks in utero to 12 months after birth with a line at b
 
 #### 3. Chart: 1 to 3 Months
 
-*(TPD Reference, p95-96)*
+*(TPD4 Reference, p135)*
 
 | Domain | 1 month | 2 months | 3 months |
 | :--- | :--- | :--- | :--- |
@@ -6930,11 +6930,11 @@ Draw a time axis from 8 weeks in utero to 12 months after birth with a line at b
 
 #### 4. Chart: 4 to 6 Months
 
-*(TPD Reference, p96)*
+*(TPD4 Reference, p135)*
 
 | Domain | 4 months | 5 months | 6 months |
 | :--- | :--- | :--- | :--- |
-| **Gross motor** | Sits with trunk support; no head lag when pulled to sit; props on wrists; rolls front to back | Sits with pelvic support; rolls back to front; anterior protection; sits with arms supporting trunk | Sits momentarily propped on hands; pivots in prone; in prone bears weight on 1 hand |
+| **Gross motor** | Sits with trunk support; no head lag when pulled to sit; props on wrists; rolls front to back | Sits with pelvic support; rolls back to front; anterior protection; sits with arms supporting trunk | Sits momentarily propped on hands; pivots in prone; in prone bears weight on 1 hand; bounces when held |
 | **Fine motor** | Hands held predominately open; clutches at clothes; reaches persistently; plays with rattle | Palmar grasps cube; transfers hand-mouth-hand; holds hands together; reaches/grasps dangling ring | Transfers hand-hand; rakes pellet; takes second cube and holds on to first; reaches with one hand |
 | **Self-help** | Briefly holds onto breast or bottle | Gums/mouths pureed food | Feeds self crackers; places hands on bottle |
 | **Problem-solving** | Mouths objects; stares longer at novel faces; shakes rattle; reaches for ring/rattle | Turns head to look for dropped spoon; regards pellet or small cracker | Touches reflection and vocalizes; removes cloth on face; bangs and shakes toys |
@@ -6945,11 +6945,11 @@ Draw a time axis from 8 weeks in utero to 12 months after birth with a line at b
 
 #### 5. Chart: 7 to 9 Months
 
-*(TPD Reference, p96-97)*
+*(TPD4 Reference, p136)*
 
 | Domain | 7 months | 8 months | 9 months |
 | :--- | :--- | :--- | :--- |
-| **Gross motor** | Bounces when held; sits without support steadily; lateral protection; puts arms out to sides for balance | Gets into sitting position; commando crawls; pulls to sitting/kneeling | "Stands" on feet and hands; begins creeping; pulls to stand; bear walks (all four limbs straight) |
+| **Gross motor** | Sits without support steadily; lateral protection; puts arms out to sides for balance | Gets into sitting position; commando crawls; pulls to sitting/kneeling | "Stands" on feet and hands; begins creeping; pulls to stand; bear walks (all four limbs straight) |
 | **Fine motor** | Radial-palmar grasp | Bangs spoon after demonstration; scissor grasp of cube; takes cube out of cup; pulls out large peg | Radial-digital grasp of cube; bangs two cubes together |
 | **Self-help** | Refuses excess food | Holds own bottle; finger feeds Cheerios or string beans (printed "string bears") | Bites, chews cookie |
 | **Problem-solving** | Explores different aspects of toy; observes cube in each hand; finds partially hidden object | Seeks object after it falls silently to the floor | Inspects bell; rings bell; pulls string to obtain ring |
@@ -6960,11 +6960,11 @@ Draw a time axis from 8 weeks in utero to 12 months after birth with a line at b
 
 #### 6. Chart: 10 to 12 Months
 
-*(TPD Reference, p97)*
+*(TPD4 Reference, p136)*
 
 | Domain | 10 months | 11 months | 12 months |
 | :--- | :--- | :--- | :--- |
-| **Gross motor** | Creeps well; cruises around furniture using two hands; stands with one hand held; walks with two hands held | Pivots in sitting; cruises using one hand; stands for a few seconds; walks with one hand held | Stands well with arms high, legs splayed; posterior protection; **independent steps** |
+| **Gross motor** | Creeps well; cruises around furniture using two hands; stands with one hand held; walks with two hands held; pivots in sitting | Cruises using one hand; stands for a few seconds; walks with one hand held | Stands well with arms high, legs splayed; posterior protection; **independent steps** |
 | **Fine motor** | Clumsy release of cube; inferior pincer grasp of pellet; isolates index finger and pokes | Throws objects; stirs with spoon | Scribbles after demonstration; fine pincer grasp of pellet; holds crayon; attempts tower of two cubes |
 | **Self-help** | Drinks from cup held for child | Cooperates with dressing | Finger feeds part of meal; takes off hat |
 | **Problem-solving** | Uncovers toy under cloth; pokes at pellet in bottle; tries to put cube in cup but may not let go | Finds toy under cup; looks at pictures in book | Rattles spoon in cup; lifts box lid to find toy |
@@ -6975,7 +6975,7 @@ Draw a time axis from 8 weeks in utero to 12 months after birth with a line at b
 
 #### 7. Chart: 13 to 16 Months
 
-*(TPD Reference, p98; TOP Reference, p71)*
+*(TPD4 Reference, p137; TOP Reference, p71)*
 
 | Domain | 13 months | 14 months | 15 months | 16 months |
 | :--- | :--- | :--- | :--- | :--- |
@@ -6992,7 +6992,7 @@ Draw a time axis from 8 weeks in utero to 12 months after birth with a line at b
 
 #### 8. Chart: 18 to 24 Months
 
-*(TPD Reference, p99; TOP Reference, p71)*
+*(TPD4 Reference, p137-138; TOP Reference, p71)*
 
 | Domain | 18 months | 20 months | 22 months | 24 months |
 | :--- | :--- | :--- | :--- | :--- |
@@ -7011,7 +7011,7 @@ Draw a time axis from 8 weeks in utero to 12 months after birth with a line at b
 
 #### 9. Chart: 28 to 33 Months
 
-*(TPD Reference, p100; TOP Reference, p71)*
+*(TPD4 Reference, p138-139; TOP Reference, p71)*
 
 | Domain | 28 months | 30 months | 33 months |
 | :--- | :--- | :--- | :--- |
@@ -7028,7 +7028,7 @@ Draw a time axis from 8 weeks in utero to 12 months after birth with a line at b
 
 #### 10. Chart: 3 to 6 Years
 
-*(TPD Reference, p100-102; TOP Reference, p71)*
+*(TPD4 Reference, p139-140; TOP Reference, p71)*
 
 | Domain | 3 years | 4 years | 5 years | 6 years |
 | :--- | :--- | :--- | :--- | :--- |
@@ -7042,15 +7042,17 @@ Draw a time axis from 8 weeks in utero to 12 months after birth with a line at b
 
 **TOP, 36 months** *(p71)*: rides tricycle; stands momentarily on one foot; imitates a cross, copies a circle; knows age and sex; counts 3 objects correctly. **48 months:** hops on one foot; uses scissors to cut out pictures; tells a story; plays with several children; goes to toilet alone. **60 months:** skips; dresses, undresses; asks questions about meaning of words; domestic role-playing.
 
-**Print points in TPD:** "rate counts" is read as rote counts, "cut of order" as out of order, "closes box with id" as lid.
+**Editions differ:** the 4th edition lists "bounces when held" at **6 months** *(TPD4 p135)* and "pivots in sitting position" at **10 months** *(TPD4 p136)*; the 3rd edition had them at 7 *(TPD Reference, p96)* and 11 months *(TPD p97)*.
+
+**Print points in TPD4:** "rate counts" is read as rote counts, "cut of order" as out of order, "closes box with id" as lid.
 
 
 #### 11. High-Yield Viva Pearls & Rapid Review
 
-* **Shapes to copy:** circle 3, square 4, triangle 5, diamond 6 years *(TPD p100-102)*.
-* **Intelligibility:** 50, 75 and 100 percent at 2, 3 and 4 years *(TPD p99-101)*.
-* **Catch question:** protoimperative versus protodeclarative pointing? To **get** an object (12 months) versus to **express interest** (14 months) *(TPD p97-98)*.
-* **Catch question:** separation anxiety appears at 9 months and reduces at 28 months *(TPD p97, p100)*. Extra, not in the source: this is why the parent stays with the under-3 child.
+* **Shapes to copy:** circle 3, square 4, triangle 5, diamond 6 years *(TPD4 p139-140)*.
+* **Intelligibility:** 50, 75 and 100 percent at 2, 3 and 4 years *(TPD4 p138-139)*.
+* **Catch question:** protoimperative versus protodeclarative pointing? To **get** an object (12 months) versus to **express interest** (14 months) *(TPD4 p136-137)*.
+* **Catch question:** separation anxiety appears at 9 months and reduces at 28 months *(TPD4 p136, p138)*. Extra, not in the source: this is why the parent stays with the under-3 child.
 
 
 #### 12. Must-Draw Diagram: Shapes Copied by Age
@@ -7060,7 +7062,7 @@ Draw four boxes: circle (3 years), square (4), triangle (5), diamond (6), with t
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Play by Age (TPD p98-101)
+##### Play by Age (TPD4 p137-140)
 
 | Age | Type of play |
 | --- | --- |
@@ -7072,9 +7074,9 @@ Draw four boxes: circle (3 years), square (4), triangle (5), diamond (6), with t
 | 6 years | Board games |
 
 
-##### Vocabulary: TPD versus TOP
+##### Vocabulary: TPD4 versus TOP
 
-| Age | TPD chart (p97-102) | TOP (p71) |
+| Age | TPD4 chart (p136-140) | TOP (p71) |
 | --- | --- | --- |
 | 12 months | First word at 11 months | A few words besides mama, dada |
 | 18 months | 10 to 25 words | About 10 words |
@@ -7090,17 +7092,17 @@ Draw four boxes: circle (3 years), square (4), triangle (5), diamond (6), with t
 - What weight defines a premature newborn in TOP? (Answer: 2500 g or less [TOP p67].)
 - What head circumference suggests prematurity? (Answer: Below 33 cm [TOP p67].)
 - What does the neonate's face look like? (Answer: Round, with a small mandible [TOP p67].)
-- When does a child laugh out loud? (Answer: 4 months or 16 weeks [TPD p96; TOP p67].)
-- When does separation anxiety appear? (Answer: 9 months [TPD p97].)
-- When is fear first listed? (Answer: 10 months [TPD p97].)
-- How many cubes in a tower at 18 months? (Answer: Four [TPD p99].)
-- What play is typical at 2 years? (Answer: Parallel play [TPD p99].)
-- When is a child toilet trained? (Answer: 33 months [TPD p100].)
-- Which shape is copied at 4 years? (Answer: Square [TPD p101].)
-- When does a child brush its teeth alone? (Answer: 4 years [TPD p101].)
-- What is speech intelligibility at 3 years? (Answer: 75 percent [TPD p100].)
-- When does a child skip? (Answer: 5 years [TPD p101; TOP p71].)
-- What is the vocabulary at 6 years? (Answer: 10,000 words [TPD p102].)
+- When does a child laugh out loud? (Answer: 4 months or 16 weeks [TPD4 p135; TOP p67].)
+- When does separation anxiety appear? (Answer: 9 months [TPD4 p136].)
+- When is fear first listed? (Answer: 10 months [TPD4 p136].)
+- How many cubes in a tower at 18 months? (Answer: Four [TPD4 p137].)
+- What play is typical at 2 years? (Answer: Parallel play [TPD4 p138].)
+- When is a child toilet trained? (Answer: 33 months [TPD4 p139].)
+- Which shape is copied at 4 years? (Answer: Square [TPD4 p139].)
+- When does a child brush its teeth alone? (Answer: 4 years [TPD4 p139].)
+- What is speech intelligibility at 3 years? (Answer: 75 percent [TPD4 p139].)
+- When does a child skip? (Answer: 5 years [TPD4 p140; TOP p71].)
+- What is the vocabulary at 6 years? (Answer: 10,000 words [TPD4 p140].)
 
 
 ---
@@ -83717,16 +83719,16 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Laws** | Cephalic to caudal; proximal to distal; general to specific | TPD p87 |
-| **Gross motor** | Neck 3, sits 8, stands with support 9, stands 12, walks 13, runs 18 months, tricycle 3 years | TPD p87 |
-| **Grasp** | Bidextrous 5, palmar 7, scissors 8, pincer 9 months | TPD p89-90 |
-| **Language** | Coos 3, mama 9, two words 12, ten words 18, sentence 24, story 36 months | TPD p92 |
-| **Social** | Smile 2, mother 3, mirror 6, bye-bye 9 months, gender 3 years | TPD p92 |
-| **Emotions at birth** | Anger, joy, fear; empathy 15 months; masks at 2 years | TPD p93 |
-| **Moro** | 8 to 9 weeks in utero to 16 weeks (6 months in the text) | TPD p88, p95 |
-| **Rooting, sucking** | Birth to 6 to 12 months; from 28 weeks of gestation | TPD p95 |
-| **Motor red flags** | Head 4, sit 9, walk 18 months | TPD p93 |
-| **Copies shapes** | Circle 3, square 4, triangle 5, diamond 6 years | TPD p100-102 |
+| **Laws** | Cephalic to caudal; proximal to distal; general to specific | TPD4 p127 |
+| **Gross motor** | Neck 3, sits 8, stands with support 9, stands 12, walks 13, runs 18 months, tricycle 3 years | TPD4 p127 |
+| **Grasp** | Bidextrous 5, palmar 7, scissors 8, pincer 9 months | TPD4 p130-131 |
+| **Language** | Coos 3, mama 9, two words 12, ten words 18, sentence 24, story 36 months | TPD4 p132 |
+| **Social** | Smile 2, mother 3, mirror 6, bye-bye 9 months, gender 3 years | TPD4 p132 |
+| **Emotions at birth** | Anger, joy, fear; empathy 15 months; masks at 2 years | TPD4 p133 |
+| **Moro** | 8 to 9 weeks in utero to 16 weeks (6 months in the text) | TPD4 p128, p129 |
+| **Rooting, sucking** | Birth to 6 to 12 months; from 28 weeks of gestation | TPD4 p128 |
+| **Motor red flags** | Head 4, sit 9, walk 18 months | TPD4 p133 |
+| **Copies shapes** | Circle 3, square 4, triangle 5, diamond 6 years | TPD4 p139-140 |
 | **Premature newborn** | 28 to 37 weeks; 2500 g; 47 cm; head circumference below 33 cm | TOP p67 |
 | **Peak height velocity** | Girls 10 to 12, boys 13 to 14 years | TOP p71 |
 | **Weight** | x2 at 4 months, x5 at 5 years; adult = 5 x weight at 2 years (boys), 1 1/2 (girls) | TOP p73 |
