@@ -6637,19 +6637,19 @@ def _svg_ch69_sites():
 
 
 def _svg_ch70_tree():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="THE HANDICAPPED CHILD: CLASSIFICATION (TPD p830; TOP p542-543)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="THE HANDICAPPED CHILD: CLASSIFICATION (TPD4 p893; TOP p542-543)")]
     p.append(_box(290, 48, 240, 44, "#f43f5e", [("HANDICAPPED CHILD", "#ffffff", True)], 16))
     p.append(_arrow(340, 92, 210, 122, "#38bdf8") + _arrow(480, 92, 610, 122, "#fbbf24"))
     p.append(_box(30, 124, 370, 118, "#38bdf8", [("DEVELOPMENTALLY DISABLED", "#ffffff", True), ("mental retardation, Down's syndrome", "#e2e8f0", False), ("cerebral palsy, epilepsy, autism", "#e2e8f0", False), ("blindness, deafness", "#e2e8f0", False)], 16))
     p.append(_box(420, 124, 370, 118, "#fbbf24", [("MEDICALLY COMPROMISED", "#ffffff", True), ("heart disease, diabetes, asthma", "#e2e8f0", False), ("leukemia, anemia, hemophilia", "#e2e8f0", False), ("renal failure, AIDS", "#e2e8f0", False)], 16))
     for x, a, b, rows, c in ((30, "FRANK AND WINTER", "1974", ["8 groups:", "blind, deaf, epileptic,", "maladjusted, senile ..."], "#34d399"), (290, "AGERHOLM", "1975", ["Intrinsic: stays with", "the person", "Extrinsic: removable"], "#a78bfa"), (550, "NOWAK", "1976", ["9 groups:", "physical, mental,", "congenital, systemic ..."], "#f43f5e")):
         p.append(_box(x, 262, 240, 134, c, [(a, "#ffffff", True), (b, "#fde68a", True)] + [(r, "#e2e8f0", False) for r in rows], 16))
-    p.append(_lines(410, 428, ["Disability: departure from the norm in performance", "Handicap: its social and environmental consequence (TPD p827)"], 15.5, 23, "#fde68a", "middle"))
+    p.append(_lines(410, 428, ["Disability: departure from the norm in performance", "Handicap: its social and environmental consequence (TPD4 p890)"], 15.5, 23, "#fde68a", "middle"))
     return "".join(p) + '</svg>'
 
 
 def _svg_ch70_route():
-    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="ACCESSIBLE ROUTE FROM CAR TO CHAIR (TPD p829)")]
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="ACCESSIBLE ROUTE FROM CAR TO CHAIR (TPD4 p892)")]
     p.append('<path d="M20 250 H190 L320 200 H470 L590 180 H800 V262 H20 Z" fill="#334155"/><path d="M20 250 H190 L320 200 H470 L590 180 H800" fill="none" stroke="#e2e8f0" stroke-width="3"/>')
     p.append('<rect x="34" y="206" width="124" height="28" rx="10" fill="#38bdf8"/><path d="M58 206 L76 184 H120 L136 206 Z" fill="#7dd3fc"/><circle cx="62" cy="238" r="12" fill="#0b1329" stroke="#e2e8f0" stroke-width="3"/><circle cx="130" cy="238" r="12" fill="#0b1329" stroke="#e2e8f0" stroke-width="3"/>')
     p.append('<g transform="translate(246,176)"><circle cx="0" cy="30" r="19" fill="none" stroke="#fbbf24" stroke-width="4"/><path d="M-14 -22 V8 H16 L24 34 H36" fill="none" stroke="#fbbf24" stroke-width="5"/><circle cx="0" cy="-34" r="10" fill="#fcd5b5"/><path d="M0 -22 V6 H20" fill="none" stroke="#fcd5b5" stroke-width="8" stroke-linecap="round"/></g>')
@@ -6657,12 +6657,12 @@ def _svg_ch70_route():
     p.append('<path d="M650 166 L716 156 L772 118" fill="none" stroke="#34d399" stroke-width="16" stroke-linecap="round"/><path d="M704 164 V180" stroke="#94a3b8" stroke-width="12"/><path d="M628 96 H676 L686 118" fill="none" stroke="#e2e8f0" stroke-width="4"/><circle cx="688" cy="124" r="10" fill="#fde68a"/>')
     for x, a, b, c in ((92, "PARKING", ["slope 1:50", "car 90 inches", "van 144 inches"], "#38bdf8"), (252, "WALKWAY", ["slope 1:12", "36 inches wide", "nonskid"], "#fbbf24"), (404, "DOOR", ["32 inches", "lever handle", "5 foot platform"], "#f43f5e"), (552, "INTERIOR RAMP", ["slope 1:20", "72 inches long", "hand rails"], "#a78bfa"), (716, "OPERATORY", ["8 x 10 feet", "door 32-36 inches", "movable chair"], "#34d399")):
         p.append(_lines(x, 290, [a], 15.5, 20, c, "middle") + _lines(x, 314, b, 15, 21, "#e2e8f0", "middle"))
-    p.append(_lines(410, 404, ["Transfer: by self, partially assisted, or fully assisted (TPD p830)"], 15.5, 20, "#fde68a", "middle"))
+    p.append(_lines(410, 404, ["Transfer: by self, partially assisted, or fully assisted (TPD4 p892)"], 15.5, 20, "#fde68a", "middle"))
     return "".join(p) + '</svg>'
 
 
 def _svg_ch70_iq_down():
-    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="IQ LEVELS AND THE FACE IN DOWN'S SYNDROME (TPD p834; TOP p545-547)")]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="IQ LEVELS AND THE FACE IN DOWN'S SYNDROME (TPD4 p896; TOP p545-547)")]
     p.append(_panel(20, 48, 370, 416, "IQ LEVELS", "#38bdf8"))
     p.append(_lines(196, 102, ["TPD"], 15.5, 18, "#7dd3fc", "middle") + _lines(268, 102, ["TOP"], 15.5, 18, "#fde68a", "middle"))
     for i, (a, b, c, d, col) in enumerate((("Borderline", "70-80", "70-79", "slow", "#34d399"), ("Mild", "55-70", "52-68", "educable", "#a3e635"), ("Moderate", "40-55", "36-51", "trainable", "#fbbf24"), ("Severe", "25-40", "20-35", "habits", "#fb923c"), ("Profound", "25", "19 down", "custody", "#f43f5e"))):
@@ -6680,7 +6680,7 @@ def _svg_ch70_iq_down():
 
 
 def _svg_ch70_palsy():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CEREBRAL PALSY: SITE OF LESION AND TYPE (TPD p834-836; TOP p549-550)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CEREBRAL PALSY: SITE OF LESION AND TYPE (TPD4 p897-898; TOP p549-550)")]
     p.append('<path d="M258 224 Q236 118 344 84 Q440 54 524 100 Q596 144 566 236 Q546 276 480 272 Q440 290 404 272 Q340 292 300 262 Q264 252 258 224 Z" fill="#fda4af" stroke="#9f1239" stroke-width="3"/><path d="M290 150 q24 -26 46 0 q22 24 44 -2 q22 -24 44 2 q24 24 46 -2 q20 -20 44 4 M284 198 q22 -18 42 2 M500 196 q22 -20 46 0" fill="none" stroke="#9f1239" stroke-width="3"/>')
     p.append('<ellipse cx="416" cy="212" rx="44" ry="25" fill="#fbbf24" stroke="#92400e" stroke-width="2.5"/><path d="M474 272 Q554 256 562 306 Q540 348 482 332 Q458 302 474 272 Z" fill="#38bdf8" stroke="#075985" stroke-width="2.5"/><path d="M488 288 q30 -10 60 6 M484 304 q34 -8 66 6 M490 320 q26 -4 46 4" fill="none" stroke="#075985" stroke-width="2"/><path d="M418 278 Q438 330 430 382 H462 Q466 324 466 280 Z" fill="#fda4af" stroke="#9f1239" stroke-width="2.5"/>')
     p.append(_lines(416, 209, ["basal", "ganglia"], 14.5, 15, "#0b1329", "middle") + _lines(398, 114, ["CORTEX"], 16, 18, "#4c0519", "middle"))
@@ -6706,7 +6706,7 @@ def _svg_ch70_seizure():
 
 
 def _svg_ch70_autism():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="AUTISM: RED FLAGS AND CHAIRSIDE LADDER (TPD p838-839; TOP p561)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="AUTISM: RED FLAGS AND CHAIRSIDE LADDER (TPD4 p901; TOP p561)")]
     p.append(_panel(20, 48, 780, 176, "RED FLAGS BY AGE", "#f43f5e"))
     p.append('<path d="M60 116 H770" stroke="#94a3b8" stroke-width="4"/>')
     for x, a, b in ((130, "ANY TIME", ["resists cuddling,", "seems deaf,", "ignores own name"]), (330, "12 MONTHS", ["no babble,", "no gesture,", "no eye contact"]), (530, "16 MONTHS", ["no single", "word"]), (700, "24 MONTHS", ["no 2-word", "phrase"])):
@@ -6721,7 +6721,7 @@ def _svg_ch70_autism():
 
 
 def _svg_ch70_ear():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="HEARING LOSS: SITE AND LEVEL (TPD p841-842)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="HEARING LOSS: SITE AND LEVEL (TPD4 p903-905)")]
     p.append(_panel(20, 48, 470, 406, "WHERE IS THE FAULT?", "#38bdf8"))
     p.append('<rect x="34" y="84" width="264" height="232" rx="8" fill="#fbbf24" fill-opacity=".12"/><rect x="302" y="84" width="174" height="232" rx="8" fill="#a78bfa" fill-opacity=".14"/>')
     p.append('<path d="M92 136 Q46 140 50 206 Q54 262 92 276 Q112 272 104 250 Q98 238 116 224 H214 V188 H116 Q104 176 112 158 Q112 138 92 136 Z" fill="#fcd5b5" stroke="#b45309" stroke-width="2.5"/><path d="M84 160 Q68 172 70 206 Q72 232 86 246" fill="none" stroke="#b45309" stroke-width="2.5"/>')
@@ -6729,7 +6729,7 @@ def _svg_ch70_ear():
     p.append('<path d="M306 214 Q304 180 340 178 Q380 180 378 216 Q374 246 344 244 Q322 240 324 216 Q328 200 344 202 Q358 206 352 220" fill="none" stroke="#c4b5fd" stroke-width="13" stroke-linecap="round"/><path d="M322 176 q-10 -44 18 -44 q26 4 12 44" fill="none" stroke="#c4b5fd" stroke-width="7"/><path d="M380 214 Q420 220 466 196" fill="none" stroke="#fde68a" stroke-width="8"/>')
     p.append(_lines(80, 304, ["outer ear"], 15, 18, "#fde68a", "middle") + _lines(206, 262, ["eardrum"], 15, 18, "#fecdd3", "middle") + _lines(256, 166, ["ossicles"], 15, 18, "#ffffff", "middle") + _lines(346, 278, ["cochlea"], 15, 18, "#ddd6fe", "middle") + _lines(432, 236, ["to brain"], 15, 18, "#fde68a", "middle"))
     p.append(_lines(166, 112, ["CONDUCTIVE"], 16, 20, "#fbbf24", "middle") + _lines(389, 112, ["SENSORINEURAL"], 16, 20, "#c4b5fd", "middle"))
-    p.append(_lines(255, 348, ["Blind child: voice before touch; feel, taste, smell", "Blindness: 20/200 or a 20 degree field (TPD p839)", "Deaf child: face, no mask, no shouting", "Hearing aid adjusted before the handpiece"], 15.5, 25, "#e2e8f0", "middle"))
+    p.append(_lines(255, 348, ["Blind child: voice before touch; feel, taste, smell", "Blindness: 20/200 or a 20 degree field (TPD4 p901)", "Deaf child: face, no mask, no shouting", "Hearing aid adjusted before the handpiece"], 15.5, 25, "#e2e8f0", "middle"))
     p.append(_panel(506, 48, 294, 406, "ISO LEVEL (dB)", "#f43f5e"))
     for i, (a, b, c, col) in enumerate((("> 90", "Extreme", "no speech understood", "#f43f5e"), ("> 70", "Severe", "shouts at 1 foot", "#fb923c"), ("> 55", "Marked", "loud speech hard, 3 feet", "#fbbf24"), ("> 40", "Mild-moderate", "normal speech, 3 feet", "#a3e635"), ("> 25", "Slight", "faint speech is hard", "#34d399"), ("0", "Insignificant", "little or no difficulty", "#38bdf8"))):
         y = 84 + i * 60
@@ -6738,7 +6738,7 @@ def _svg_ch70_ear():
 
 
 def _svg_ch70_heart():
-    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="TWO SHUNTS AND THE PROPHYLAXIS DOSE (TOP p554; TPD p843)")]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="TWO SHUNTS AND THE PROPHYLAXIS DOSE (TOP p554; TPD4 p906)")]
     for x, t, c, rows, a in ((20, "ACYANOTIC: LEFT TO RIGHT", "#f43f5e", ["septal defects", "failure, murmur, large heart"], 0), (416, "CYANOTIC: RIGHT TO LEFT", "#38bdf8", ["tetralogy of Fallot", "blue, clubbed fingers"], 1)):
         p.append(_panel(x, 48, 384, 236, t, c))
         cx = x + 192
@@ -6784,7 +6784,7 @@ def _svg_ch70_renal():
 
 
 def _svg_ch70_blood():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PLATELET LADDER AND RED CELLS (TPD p845; TOP p557, p562-566)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PLATELET LADDER AND RED CELLS (TPD4 p908; TOP p557, p562-566)")]
     p.append(_panel(20, 48, 430, 406, "PLATELETS PER mm3", "#f43f5e"))
     for i, (n, a, b, w, c) in enumerate((("100,000", "Most dental", "procedures", 390, "#34d399"), ("50,000", "Routine care,", "injections", 330, "#fbbf24"), ("20,000", "Below this: transfuse", "before treatment", 330, "#fb923c"), ("10,000", "Below this: transfuse", "even without treatment", 330, "#f43f5e"))):
         y = 84 + i * 72
@@ -6799,7 +6799,7 @@ def _svg_ch70_blood():
 
 
 def _svg_ch70_factor():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="HEMOPHILIA: FACTOR LEVEL AND THE SOCKET (TPD p846; TOP p566-568)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="HEMOPHILIA: FACTOR LEVEL AND THE SOCKET (TPD4 p908; TOP p566-568)")]
     p.append(_panel(20, 48, 400, 406, "FACTOR LEVEL (PERCENT)", "#38bdf8"))
     p.append('<rect x="118" y="88" width="34" height="330" rx="6" fill="#0b1329" stroke="#94a3b8" stroke-width="2"/>')
     for y, h, c in ((388, 30, "#f43f5e"), (356, 32, "#fb923c"), (270, 86, "#fbbf24"), (238, 32, "#a3e635"), (170, 68, "#34d399"), (88, 82, "#10b981")):
@@ -6833,7 +6833,7 @@ def _svg_ch70_hiv():
 
 
 def _svg_ch71_palate():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="DEVELOPMENT OF THE PALATE, FRONTAL SECTIONS (TPD p852; TOP p581)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="DEVELOPMENT OF THE PALATE, FRONTAL SECTIONS (TPD4 p914; TOP p581)")]
     for i, (t, c, rows) in enumerate((("7TH WEEK", "#f43f5e", ["shelves vertical,", "tongue fills the cavity"]), ("8TH WEEK", "#fbbf24", ["tongue drops,", "shelves horizontal"]), ("12TH WEEK", "#34d399", ["shelves and septum", "fused"]))):
         x = 20 + i * 264
         cx = x + 126
@@ -6853,7 +6853,7 @@ def _svg_ch71_palate():
 
 
 def _svg_ch71_theories():
-    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="TWO THEORIES OF CLEFT LIP (TPD p850-851; TOP p581-582)")]
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="TWO THEORIES OF CLEFT LIP (TPD4 p912-913; TOP p581-582)")]
     p.append(_panel(20, 48, 384, 234, "DURSY-HIS: PROCESSES DO NOT FUSE", "#f43f5e"))
     p.append('<path d="M40 110 Q130 92 182 128 Q196 164 182 200 Q130 222 40 206 Z" fill="#fda4af" stroke="#9f1239" stroke-width="2.5"/><path d="M384 110 Q294 92 242 128 Q228 164 242 200 Q294 222 384 206 Z" fill="#fbbf24" stroke="#92400e" stroke-width="2.5"/>')
     p.append(_lines(112, 156, ["median nasal", "process"], 16, 20, "#4c0519", "middle") + _lines(312, 156, ["maxillary", "process"], 16, 20, "#451a03", "middle") + _lines(212, 170, ["gap"], 15.5, 18, "#ffffff", "middle") + _lines(212, 252, ["the two never meet"], 16, 20, "#e2e8f0", "middle"))
@@ -6863,12 +6863,12 @@ def _svg_ch71_theories():
     p.append(_lines(30, 316, ["Type of cleft (TOP p582)"], 16, 20, "#fda4af"))
     for x, w, t, c in ((30, 190, "lip 25%", "#f43f5e"), (220, 380, "lip and palate 50%", "#a78bfa"), (600, 190, "palate 25%", "#38bdf8")):
         p.append(f'<rect x="{x}" y="328" width="{w}" height="36" fill="{c}" fill-opacity=".45" stroke="{c}" stroke-width="1.5"/>' + _lines(x + w / 2, 352, [t], 16, 20, "#ffffff", "middle"))
-    p.append(_lines(410, 392, ["Lip: boys. Palate alone: girls. Unilateral and left side are commoner.", "Causes: heredity, rubella, thalidomide, low folic acid and vitamin A", "One affected child: next child 2 to 5% (TPD p867)"], 15.5, 23, "#fde68a", "middle"))
+    p.append(_lines(410, 392, ["Lip: boys. Palate alone: girls. Unilateral and left side are commoner.", "Causes: heredity, rubella, thalidomide, low folic acid and vitamin A", "One affected child: next child 2 to 5% (TPD4 p927)"], 15.5, 23, "#fde68a", "middle"))
     return "".join(p) + '</svg>'
 
 
 def _svg_ch71_classes():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="VEAU'S GROUPS AND THE STRIPED Y (TPD p854-855; TOP p583, p586)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="VEAU'S GROUPS AND THE STRIPED Y (TPD4 p915-916; TOP p583, p586)")]
     p.append(_panel(20, 48, 470, 406, "VEAU, 1931 (DARK = CLEFT)", "#f43f5e"))
     for i, (n, t) in enumerate((("I", "soft palate"), ("II", "hard and soft"), ("III", "one side, complete"), ("IV", "both sides, complete"))):
         cx, y = 142 + (i % 2) * 226, 84 + (i // 2) * 186
@@ -6889,7 +6889,7 @@ def _svg_ch71_classes():
 
 
 def _svg_ch71_features():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="LEFT UNILATERAL CLEFT: FACE AND ARCH (TPD p857; TOP p587-588)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="LEFT UNILATERAL CLEFT: FACE AND ARCH (TPD4 p917; TOP p587-588)")]
     p.append(_panel(20, 48, 384, 330, "FACE", "#f43f5e"))
     p.append('<path d="M96 96 Q212 70 328 96 V270 Q300 350 212 356 Q124 350 96 270 Z" fill="#fcd5b5" stroke="#b45309" stroke-width="2"/><ellipse cx="156" cy="140" rx="20" ry="10" fill="#ffffff" stroke="#78350f" stroke-width="2"/><ellipse cx="268" cy="140" rx="20" ry="10" fill="#ffffff" stroke="#78350f" stroke-width="2"/><circle cx="156" cy="140" r="7" fill="#78350f"/><circle cx="268" cy="140" r="7" fill="#78350f"/>')
     p.append('<path d="M206 140 Q196 180 172 208 Q166 226 182 228 Q196 232 204 224 M212 224 Q236 238 262 232 Q274 224 258 208 Q232 188 218 140" fill="none" stroke="#b45309" stroke-width="3.5"/><path d="M182 222 q8 -8 16 0 Z" fill="#451a03"/><path d="M222 228 q18 -10 36 -2 q-14 10 -36 2 Z" fill="#451a03"/>')
@@ -6907,7 +6907,7 @@ def _svg_ch71_features():
 
 def _svg_ch71_team():
     import math
-    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="THE CLEFT PALATE TEAM (TPD p858-859; TOP p589)")]
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="THE CLEFT PALATE TEAM (TPD4 p919-920; TOP p589)")]
     rows = (("PLASTIC SURGEON", "heads team, lip, palate", "#f43f5e"), ("PEDODONTIST", "orthopedics, oral health", "#34d399"), ("ORTHODONTIST", "alignment, records", "#38bdf8"), ("ORAL SURGEON", "bone graft, jaws", "#fbbf24"), ("SPEECH THERAPIST", "closure of palate, sounds", "#a78bfa"), ("ENT, AUDIOLOGIST", "glue ear, hearing", "#fb923c"), ("PEDIATRICIAN", "health, milestones", "#34d399"), ("GENETIC COUNSELOR", "syndrome, recurrence", "#38bdf8"))
     spots = ((410, 84), (672, 130), (690, 250), (672, 370), (410, 416), (148, 370), (130, 250), (148, 130))
     p.append("".join(f'<path d="M410 250 L{x} {y}" stroke="{r[2]}" stroke-width="2.5"/>' for (x, y), r in zip(spots, rows)))
@@ -6920,7 +6920,7 @@ def _svg_ch71_team():
 
 
 def _svg_ch71_feeding():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="WHY SUCTION FAILS, AND THREE FEEDERS (TPD p859-861; TOP p590)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="WHY SUCTION FAILS, AND THREE FEEDERS (TPD4 p921; TOP p590)")]
     for x, t, c, cleft in ((20, "NORMAL PALATE: SEALED", "#34d399", 0), (230, "CLEFT PALATE: LEAK", "#f43f5e", 1)):
         p.append(_panel(x, 48, 200, 236, t, c))
         p.append(f'<path d="M{x + 52} 92 Q{x + 150} 70 {x + 184} 130 Q{x + 192} 214 {x + 142} 250 L{x + 74} 248 Q{x + 50} 236 {x + 54} 214 L{x + 40} 196 L{x + 46} 176 L{x + 32} 160 L{x + 48} 128 Z" fill="#fcd5b5" stroke="#b45309" stroke-width="2"/><path d="M{x + 40} 158 Q{x + 96} 128 {x + 144} 150 L{x + 142} 168 H{x + 44} Z" fill="#0b1329"/><path d="M{x + 42} 184 H{x + 136} L{x + 144} 214 Q{x + 92} 220 {x + 48} 196 Z" fill="#0b1329"/><path d="M{x + 56} 206 Q{x + 92} 182 {x + 134} 204 Q{x + 138} 226 {x + 100} 226 Q{x + 66} 224 {x + 56} 206 Z" fill="#e11d48"/>')
@@ -6940,7 +6940,7 @@ def _svg_ch71_feeding():
 
 
 def _svg_ch71_surgery():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LIP REPAIRS AND THE TIME LINE (TPD p861-863; TOP p591-596)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LIP REPAIRS AND THE TIME LINE (TPD4 p923; TOP p591-596)")]
     for x, t, c, k in ((20, "MILLARD: ROTATE AND ADVANCE", "#f43f5e", 0), (416, "TENNISON-RANDALL: TRIANGLE", "#38bdf8", 1)):
         p.append(_panel(x, 48, 384, 240, t, c))
         p.append(f'<rect x="{x + 40}" y="86" width="304" height="134" rx="10" fill="#fcd5b5"/><path d="M{x + 116} 100 q14 -16 30 0 M{x + 206} 102 q26 -20 48 2" fill="none" stroke="#451a03" stroke-width="5"/><path d="M{x + 40} 190 Q{x + 110} 176 {x + 158} 194 L{x + 178} 160 L{x + 184} 200 Q{x + 110} 232 {x + 40} 216 Z" fill="#e11d48"/><path d="M{x + 344} 190 Q{x + 270} 178 {x + 232} 192 L{x + 214} 158 L{x + 208} 200 Q{x + 270} 230 {x + 344} 216 Z" fill="#e11d48"/><path d="M{x + 180} 98 L{x + 208} 98 L{x + 212} 206 L{x + 182} 206 Z" fill="#0b1329"/>')
@@ -6961,7 +6961,7 @@ def _svg_ch71_surgery():
 
 
 def _svg_ch71_lifeline():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="LIFE LINE OF THE CLEFT CHILD (TPD p864-866; TOP p588-590)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="LIFE LINE OF THE CLEFT CHILD (TPD4 p924-926; TOP p588-590)")]
     p.append('<path d="M30 234 H790" stroke="#94a3b8" stroke-width="5"/>')
     cols = (("BIRTH", "#f43f5e", ["team visit", "genetics"], ["feeding plan", "orthopedics*"]), ("3-5 MONTHS", "#fb923c", ["LIP REPAIR", "ears, glue ear"], ["teach care of", "primary teeth"]), ("12 MONTHS", "#fbbf24", ["PALATE REPAIR", "first speech test"], ["explain", "eruption"]), ("2-6 YEARS", "#34d399", ["speech, VPI", "lip and nose"], ["sealant, fluoride", "yearly review"]), ("6-11 YEARS", "#38bdf8", ["BONE GRAFT", "9 years (TOP)"], ["crossbite,", "extra teeth"]), ("12-21 YEARS", "#a78bfa", ["JAW SURGERY", "rhinoplasty"], ["braces, bridge,", "implant"]))
     for i, (a, c, up, dn) in enumerate(cols):
@@ -6975,7 +6975,7 @@ def _svg_ch71_lifeline():
 
 
 def _svg_ch72_options():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="PROSTHODONTIC OPTIONS FOR A CHILD (TPD p870; TOP p605-606)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="PROSTHODONTIC OPTIONS FOR A CHILD (TPD4 p929; TOP p605-606)")]
     p.append(_box(230, 46, 360, 40, "#fde68a", [("DAMAGED OR MISSING TOOTH", "#ffffff", True)], 16.5))
     p.append(_arrow(410, 88, 410, 108, "#fde68a"))
     p.append(_box(130, 110, 560, 60, "#34d399", [("FIRST CHOICE: RESIN BONDING, LAMINATE VENEER", "#ffffff", True), ("not satisfactory, or tooth missing: go on", "#e2e8f0", False)], 16))
@@ -6990,7 +6990,7 @@ def _svg_ch72_options():
 
 
 def _svg_ch72_crowns():
-    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="CROWN PREPARATIONS AND POST SPACE (TPD p871-873)")]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="CROWN PREPARATIONS AND POST SPACE (TPD4 p930-932)")]
     for x, t, c, d, rows in ((20, "ALL-CERAMIC", "#38bdf8", 13, ["shoulder 0.8 mm", "axial 0.8 mm", "lingual 1.0 mm", "incisal 1.5-2.0 mm"]), (286, "METAL CERAMIC", "#fbbf24", 18, ["labial 1.2 mm, planar", "chamfer 1 mm", "lingual line up to 0.5 mm", "lingual 1.0, incisal 2.0 mm"])):
         cx = x + 126
         p.append(_panel(x, 48, 254, 416, t, c))
@@ -7012,7 +7012,7 @@ def _svg_ch72_crowns():
 
 
 def _svg_ch72_fpd():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="CONVENTIONAL AND RESIN BONDED BRIDGE (TPD p873-875)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="CONVENTIONAL AND RESIN BONDED BRIDGE (TPD4 p934-935)")]
     p.append(_panel(20, 48, 384, 386, "THREE UNIT BRIDGE", "#38bdf8"))
     p.append('<rect x="36" y="222" width="352" height="96" rx="10" fill="#fb7185" fill-opacity=".45"/>')
     for x in (100, 324):
@@ -7032,7 +7032,7 @@ def _svg_ch72_fpd():
 
 
 def _svg_ch72_rpd():
-    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="ACRYLIC PARTIAL DENTURE AND BRAUER'S CLASSES (TPD p876; TOP p609)")]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="ACRYLIC PARTIAL DENTURE AND BRAUER'S CLASSES (TPD4 p936; TOP p609)")]
     p.append(_panel(20, 48, 380, 416, "PARTS (UPPER ARCH)", "#38bdf8"))
     p.append('<path d="M96 360 V210 Q104 96 206 92 Q308 96 316 210 V360 Q206 330 96 360 Z" fill="#fda4af" fill-opacity=".5"/><path d="M122 318 V214 Q128 126 206 122 Q284 126 290 214 V318 Q206 262 122 318 Z" fill="#fb7185" stroke="#ffffff" stroke-width="2"/>')
     teeth = ((186, 104, 34, 20), (226, 104, 34, 20), (150, 120, 26, 22), (262, 120, 26, 22), (124, 152, 24, 26), (288, 152, 24, 26), (112, 194, 30, 36), (300, 194, 30, 36), (108, 240, 34, 42), (304, 240, 34, 42), (106, 296, 40, 50), (306, 296, 40, 50))
@@ -7075,7 +7075,7 @@ def _svg_ch72_steps():
 
 
 def _svg_ch72_ed():
-    p = [_SVG_OPEN.format(w=820, h=510), _TITLE.format(x=410, t="ECTODERMAL DYSPLASIA: FACE, TEETH AND DENTURE CARE (TPD p877-879)")]
+    p = [_SVG_OPEN.format(w=820, h=510), _TITLE.format(x=410, t="ECTODERMAL DYSPLASIA: FACE, TEETH AND DENTURE CARE (TPD4 p937-938)")]
     p.append(_panel(20, 48, 440, 328, "FACE", "#f43f5e"))
     p.append('<path d="M150 170 Q146 92 240 84 Q334 92 330 170 Q336 250 304 306 Q240 366 176 306 Q144 250 150 170 Z" fill="#fcd5b5" stroke="#b45309" stroke-width="2"/><path d="M170 120 Q166 98 178 88 M196 100 Q194 82 206 74 M222 90 Q222 82 230 80 M256 90 Q262 81 272 81 M288 104 Q296 86 306 88 M310 126 Q322 110 328 112" stroke="#a16207" stroke-width="2" fill="none"/>')
     p.append('<path d="M178 148 Q206 130 232 148 M248 148 Q274 130 302 148" stroke="#d97706" stroke-width="3" fill="none"/><ellipse cx="204" cy="186" rx="19" ry="10" fill="#ffffff" stroke="#78350f" stroke-width="2"/><ellipse cx="276" cy="186" rx="19" ry="10" fill="#ffffff" stroke="#78350f" stroke-width="2"/><circle cx="204" cy="186" r="7" fill="#78350f"/><circle cx="276" cy="186" r="7" fill="#78350f"/><path d="M226 178 Q236 206 224 232 Q240 246 256 232 Q244 206 254 178" fill="none" stroke="#b45309" stroke-width="3"/><path d="M202 282 Q222 258 240 268 Q258 258 278 282 Q240 276 202 282 Z M202 282 Q240 318 278 282 Q240 288 202 282 Z" fill="#fb7185" stroke="#9f1239" stroke-width="1.5"/>')
@@ -7095,7 +7095,7 @@ def _svg_ch72_ed():
 
 
 def _svg_ch72_over():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="WHY KEEP THE ROOT? OVERDENTURE IN SECTION (TPD p879; TOP p610, p616)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="WHY KEEP THE ROOT? OVERDENTURE IN SECTION (TPD4 p938; TOP p610, p616)")]
     for x, t, c, k in ((20, "OVERDENTURE", "#34d399", 1), (416, "CONVENTIONAL DENTURE", "#f43f5e", 0)):
         cx = x + 128
         top = 196 if k else 262
@@ -7113,7 +7113,7 @@ def _svg_ch72_over():
 
 
 def _svg_ch72_obturator():
-    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="OBTURATORS IN POSITION (TPD p879-880; TOP p616-618)")]
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="OBTURATORS IN POSITION (TPD4 p939; TOP p616-618)")]
     for x, t, c, k in ((20, "DENTAL TYPE: HARD PALATE", "#38bdf8", 0), (416, "SPEECH BULB: SOFT PALATE", "#a78bfa", 1)):
         p.append(_panel(x, 48, 384, 250, t, c))
         p.append(f'<path d="M{x + 40} 92 H{x + 330} V286 H{x + 40} Z" fill="#0b1329"/><path d="M{x + 330} 92 H{x + 352} V286 H{x + 330} Z" fill="#fda4af"/>')
@@ -7133,7 +7133,7 @@ def _svg_ch72_obturator():
 
 
 def _svg_ch72_face():
-    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="MAP OF MAXILLOFACIAL PROSTHESES (TPD p880-881)")]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="MAP OF MAXILLOFACIAL PROSTHESES (TPD4 p940)")]
     p.append(_panel(20, 48, 470, 416, "FACE AND SKULL", "#38bdf8"))
     p.append('<path d="M160 214 Q156 100 255 92 Q354 100 350 214 Q352 300 318 356 Q255 416 192 356 Q158 300 160 214 Z" fill="#fcd5b5" stroke="#b45309" stroke-width="2"/><path d="M160 210 Q138 200 142 236 Q148 268 164 262 Z M350 210 Q372 200 368 236 Q362 268 346 262 Z" fill="#34d399" stroke="#065f46" stroke-width="2"/>')
     p.append('<path d="M272 102 Q326 112 338 160 Q304 150 280 134 Z" fill="#94a3b8" stroke="#ffffff" stroke-width="2"/><path d="M180 268 H330 Q324 330 255 334 Q186 330 180 268 Z" fill="#fb923c" fill-opacity=".45" stroke="#c2410c" stroke-width="2" stroke-dasharray="5,4"/><ellipse cx="213" cy="214" rx="36" ry="26" fill="#a78bfa" fill-opacity=".6" stroke="#5b21b6" stroke-width="2"/><ellipse cx="213" cy="214" rx="17" ry="10" fill="#ffffff"/><circle cx="213" cy="214" r="7" fill="#78350f"/><ellipse cx="298" cy="214" rx="22" ry="12" fill="#ffffff" stroke="#78350f" stroke-width="2"/><circle cx="298" cy="214" r="11" fill="#f43f5e" stroke="#4c0519" stroke-width="2"/>')
@@ -13284,19 +13284,19 @@ FLASHCARDS = {
         {"q": "Belief of ISPPD?", "a": "Every child in India has a fundamental right to total dental health (TPD4 p43)."}
     ],
     "special_ch72_introduction_planning": [
-        {"q": "First choice for esthetic needs?", "a": "Resin bonding and laminate veneers (TPD p870)."},
-        {"q": "Earliest age for fixed treatment?", "a": "Often 12 to 14 years (TPD p870)."},
+        {"q": "First choice for esthetic needs?", "a": "Resin bonding and laminate veneers (TPD4 p929)."},
+        {"q": "Earliest age for fixed treatment?", "a": "Often 12 to 14 years (TPD4 p929)."},
         {"q": "Child's denture mucosa?", "a": "Thicker and well circulated (TOP p604)."}
     ],
     "special_ch72_crowns_post_core": [
-        {"q": "Shoulder depth, all-ceramic?", "a": "0.8 mm (TPD p871)."},
-        {"q": "Apical seal left for a post?", "a": "3 to 6 mm (TPD p873)."},
-        {"q": "Functional cusp reduction?", "a": "1.5 mm (TPD p872)."}
+        {"q": "Shoulder depth, all-ceramic?", "a": "0.8 mm (TPD4 p930)."},
+        {"q": "Apical seal left for a post?", "a": "3 to 6 mm (TPD4 p932)."},
+        {"q": "Functional cusp reduction?", "a": "1.5 mm (TPD4 p931)."}
     ],
     "special_ch72_fixed_partial_denture": [
-        {"q": "Rochette, 1973?", "a": "Resin bonded retainers (TPD p875)."},
-        {"q": "Three parts of an FPD?", "a": "Retainer, connector, pontic (TPD p875)."},
-        {"q": "Commonest failure of resin bonded?", "a": "Debonding (TPD p875)."}
+        {"q": "Rochette, 1973?", "a": "Resin bonded retainers (TPD4 p934)."},
+        {"q": "Three parts of an FPD?", "a": "Retainer, connector, pontic (TPD4 p934)."},
+        {"q": "Commonest failure of resin bonded?", "a": "Debonding (TPD4 p935)."}
     ],
     "special_ch72_removable_partial_denture": [
         {"q": "Brauer Class 7?", "a": "One or more anterior teeth (TOP p609)."},
@@ -13305,88 +13305,88 @@ FLASHCARDS = {
     ],
     "special_ch72_complete_denture_child": [
         {"q": "Tiny upper tray?", "a": "Dental mirror head (TOP p606)."},
-        {"q": "Which arch first?", "a": "Lower (TOP p606; TPD p878)."},
+        {"q": "Which arch first?", "a": "Lower (TOP p606; TPD4 p938)."},
         {"q": "First recall?", "a": "24 hours (TOP p608)."}
     ],
     "special_ch72_ectodermal_dysplasia": [
-        {"q": "Triad?", "a": "Hypotrichosis, hypodontia or anodontia, hypohidrosis (TPD p877)."},
-        {"q": "Hidrotic type?", "a": "Clouston, 1929 (TPD p877)."},
-        {"q": "Reline and replace?", "a": "2 to 4 years; 4 to 6 years (TPD p878)."}
+        {"q": "Triad?", "a": "Hypotrichosis, hypodontia or anodontia, hypohidrosis (TPD4 p937)."},
+        {"q": "Hidrotic type?", "a": "Clouston, 1929 (TPD4 p937)."},
+        {"q": "Reline and replace?", "a": "2 to 4 years; 4 to 6 years (TPD4 p937)."}
     ],
     "special_ch72_overdentures_immediate": [
         {"q": "Age for a primary overdenture?", "a": "3 years (TOP p610)."},
-        {"q": "Main complication?", "a": "Decay of abutments (TPD p879)."},
+        {"q": "Main complication?", "a": "Decay of abutments (TPD4 p938)."},
         {"q": "Three types?", "a": "Immediate, transitional, remote (TOP p616)."}
     ],
     "special_ch72_obturators_infant_appliance": [
-        {"q": "Obturare?", "a": "To stop up (TPD p879)."},
+        {"q": "Obturare?", "a": "To stop up (TPD4 p939)."},
         {"q": "Soft palate defect?", "a": "Speech bulb obturator (TOP p617)."},
         {"q": "Long-term orotracheal tube?", "a": "Palatal groove, acquired cleft palate (TOP p618)."}
     ],
     "special_ch72_maxillofacial_prosthesis": [
-        {"q": "Skull plate?", "a": "Implant craniofacial prosthesis (TPD p880)."},
-        {"q": "Partly removed tongue?", "a": "Palatal augmentation prosthesis (TPD p881)."},
-        {"q": "Number of objectives?", "a": "Five (TPD p880)."}
+        {"q": "Skull plate?", "a": "Implant craniofacial prosthesis (TPD4 p940)."},
+        {"q": "Partly removed tongue?", "a": "Palatal augmentation prosthesis (TPD4 p940)."},
+        {"q": "Number of objectives?", "a": "Five (TPD4 p940)."}
     ],
     "special_ch71_definitions_history_development": [
-        {"q": "When do the shelves become horizontal?", "a": "8th week (TPD p852)."},
-        {"q": "When is fusion complete?", "a": "12th week (TPD p852; TOP p581)."},
-        {"q": "Define submucous cleft.", "a": "Cleft of the muscle layer of the soft palate with intact mucosa (TPD p850)."}
+        {"q": "When do the shelves become horizontal?", "a": "8th week (TPD4 p914)."},
+        {"q": "When is fusion complete?", "a": "12th week (TPD4 p914; TOP p581)."},
+        {"q": "Define submucous cleft.", "a": "Cleft of the muscle layer of the soft palate with intact mucosa (TPD4 p912)."}
     ],
     "special_ch71_pathogenesis_incidence_etiology": [
-        {"q": "Dursy-His?", "a": "Median nasal and maxillary processes fail to fuse (TPD p851)."},
+        {"q": "Dursy-His?", "a": "Median nasal and maxillary processes fail to fuse (TPD4 p913)."},
         {"q": "Sex and cleft palate alone?", "a": "Female (TOP p582)."},
-        {"q": "Lip pits?", "a": "Van der Woude syndrome (TPD p857)."}
+        {"q": "Lip pits?", "a": "Van der Woude syndrome (TPD4 p917)."}
     ],
     "special_ch71_classification": [
-        {"q": "Veau III?", "a": "Complete unilateral cleft of palate, alveolus and lip (TPD p854)."},
-        {"q": "Millard's addition to the Y?", "a": "Nasal floor (TPD p855)."},
-        {"q": "Tessier's landmark?", "a": "Orbit (TPD p855)."}
+        {"q": "Veau III?", "a": "Complete unilateral cleft of palate, alveolus and lip (TPD4 p915)."},
+        {"q": "Millard's addition to the Y?", "a": "Nasal floor (TPD4 p916)."},
+        {"q": "Tessier's landmark?", "a": "Orbit (TPD4 p916)."}
     ],
     "special_ch71_clinical_features_growth": [
-        {"q": "Tooth usually missing?", "a": "Lateral incisor beside the cleft (TPD p857)."},
-        {"q": "Onset of otitis media?", "a": "1st month of life (TPD p857)."},
+        {"q": "Tooth usually missing?", "a": "Lateral incisor beside the cleft (TPD4 p917)."},
+        {"q": "Onset of otitis media?", "a": "1st month of life (TPD4 p917)."},
         {"q": "Midface in an unrepaired cleft?", "a": "Functionally normal growth (TOP p587)."}
     ],
     "special_ch71_team_parents_counseling": [
-        {"q": "Who proposed the team?", "a": "Copper (TPD p858)."},
-        {"q": "Ten parental attitudes?", "a": "Weachter, 1959 (TPD p858)."},
-        {"q": "Recurrence with one affected child?", "a": "2 to 5 percent (TPD p867)."}
+        {"q": "Who proposed the team?", "a": "Copper (TPD4 p919)."},
+        {"q": "Ten parental attitudes?", "a": "Weachter, 1959 (TPD4 p919)."},
+        {"q": "Recurrence with one affected child?", "a": "2 to 5 percent (TPD4 p927)."}
     ],
     "special_ch71_neonate_feeding": [
-        {"q": "Feeder with a one-way valve and large nipple?", "a": "Haberman (TPD p860)."},
-        {"q": "Feeding time?", "a": "No more than 30 minutes (TPD p861)."},
+        {"q": "Feeder with a one-way valve and large nipple?", "a": "Haberman (TPD4 p921)."},
+        {"q": "Feeding time?", "a": "No more than 30 minutes (TPD4 p921)."},
         {"q": "Head position in TOP?", "a": "Raised about 45 degrees (TOP p590)."}
     ],
     "special_ch71_treatment_stages_surgery": [
-        {"q": "Rule of ten?", "a": "10 weeks, 10 pounds, 10 gm% hemoglobin (TPD p861)."},
-        {"q": "Schweckendiek?", "a": "Soft palate first, hard palate at 4 years or 4-5 years (TPD p863; TOP p593)."},
+        {"q": "Rule of ten?", "a": "10 weeks, 10 pounds, 10 gm% hemoglobin (TPD4 p923)."},
+        {"q": "Schweckendiek?", "a": "Soft palate first, hard palate at 4 years or 4-5 years (TPD4 p923; TOP p593)."},
         {"q": "Alveolar graft timing?", "a": "Just before the canine erupts (TOP p596)."}
     ],
     "special_ch71_age_branch_intervention": [
         {"q": "Palate repair in the TOP protocol?", "a": "12 months (TOP p588)."},
         {"q": "Bone graft in TOP?", "a": "9 years (TOP p590)."},
-        {"q": "Speech check after palate repair?", "a": "Three months later (TPD p866)."}
+        {"q": "Speech check after palate repair?", "a": "Three months later (TPD4 p926)."}
     ],
     "special_ch70_definition_classification": [
-        {"q": "Handicap versus disability?", "a": "Disability: departure from the norm in performance. Handicap: its social and environmental consequence (TPD p827)."},
-        {"q": "Agerholm, 1975?", "a": "Intrinsic handicap cannot be separated from the person; extrinsic can (TPD p830)."},
+        {"q": "Handicap versus disability?", "a": "Disability: departure from the norm in performance. Handicap: its social and environmental consequence (TPD4 p890)."},
+        {"q": "Agerholm, 1975?", "a": "Intrinsic handicap cannot be separated from the person; extrinsic can (TPD4 p893)."},
         {"q": "Nowak, 1976: number of groups?", "a": "Nine (TOP p543)."}
     ],
     "special_ch70_barriers_accessibility_prevention": [
-        {"q": "Slope: walkway and interior ramp?", "a": "1:12 and 1:20 (TPD p829)."},
-        {"q": "Three wheelchair transfers?", "a": "Self, partially assisted, fully assisted (TPD p830)."},
+        {"q": "Slope: walkway and interior ramp?", "a": "1:12 and 1:20 (TPD4 p892)."},
+        {"q": "Three wheelchair transfers?", "a": "Self, partially assisted, fully assisted (TPD4 p892)."},
         {"q": "Brushing method advised?", "a": "Horizontal scrub (TOP p544)."}
     ],
     "special_ch70_mental_retardation_down_learning": [
-        {"q": "IQ formula?", "a": "Mental age / chronological age x 100 (TPD p832)."},
+        {"q": "IQ formula?", "a": "Mental age / chronological age x 100 (TPD4 p894)."},
         {"q": "Causes of Down's syndrome in percent?", "a": "Trisomy 21 95, translocation 3, mosaicism 2 (TOP p546)."},
         {"q": "Caries and periodontal disease in Down's?", "a": "Low caries, severe early periodontal disease (TOP p547)."}
     ],
     "special_ch70_cerebral_palsy": [
-        {"q": "Lesion: spastic, athetoid, ataxic?", "a": "Cortex, basal ganglion, cerebellum (TPD p834-835)."},
-        {"q": "Occlusion: spastic and athetoid?", "a": "Class II division 2; Class II division 1 (TPD p834-835)."},
-        {"q": "Three persistent reflexes?", "a": "Asymmetric tonic neck, tonic labyrinthine, startle (TPD p835)."}
+        {"q": "Lesion: spastic, athetoid, ataxic?", "a": "Cortex, basal ganglion, cerebellum (TPD4 p897-898)."},
+        {"q": "Occlusion: spastic and athetoid?", "a": "Class II division 2; Class II division 1 (TPD4 p897-898)."},
+        {"q": "Three persistent reflexes?", "a": "Asymmetric tonic neck, tonic labyrinthine, startle (TPD4 p898)."}
     ],
     "special_ch70_epilepsy": [
         {"q": "Length of the tonic phase?", "a": "10 to 30 seconds (TOP p551)."},
@@ -13394,23 +13394,23 @@ FLASHCARDS = {
         {"q": "Drugs to avoid?", "a": "Phenothiazines and IV local anesthetics (TOP p552)."}
     ],
     "special_ch70_childhood_autism": [
-        {"q": "Discarded theory?", "a": "Refrigerator mother (TPD p837)."},
-        {"q": "Flags at 12, 16 and 24 months?", "a": "No babble or gesture; no single word; no 2-word phrase (TPD p838)."},
-        {"q": "Key to behavior modification?", "a": "Positive reinforcement (TPD p839)."}
+        {"q": "Discarded theory?", "a": "Refrigerator mother (TPD4 p899)."},
+        {"q": "Flags at 12, 16 and 24 months?", "a": "No babble or gesture; no single word; no 2-word phrase (TPD4 p901)."},
+        {"q": "Key to behavior modification?", "a": "Positive reinforcement (TPD4 p901)."}
     ],
     "special_ch70_visual_hearing_impairment": [
-        {"q": "Definition of blindness in numbers?", "a": "20/200 in the better eye, or a field of 20 degrees (TPD p839)."},
-        {"q": "Conductive or sensorineural: cochlea?", "a": "Sensorineural (TPD p841)."},
-        {"q": "Before using the handpiece on a deaf child?", "a": "Adjust the hearing aid (TPD p842)."}
+        {"q": "Definition of blindness in numbers?", "a": "20/200 in the better eye, or a field of 20 degrees (TPD4 p901)."},
+        {"q": "Conductive or sensorineural: cochlea?", "a": "Sensorineural (TPD4 p903)."},
+        {"q": "Before using the handpiece on a deaf child?", "a": "Adjust the hearing aid (TPD4 p905)."}
     ],
     "special_ch70_heart_disease_prophylaxis": [
-        {"q": "Child dose of amoxicillin?", "a": "50 mg/kg, once, 30 to 60 minutes before (TPD p843)."},
-        {"q": "Which LA injection needs cover?", "a": "Intraligamentary (TPD p843)."},
+        {"q": "Child dose of amoxicillin?", "a": "50 mg/kg, once, 30 to 60 minutes before (TPD4 p906)."},
+        {"q": "Which LA injection needs cover?", "a": "Intraligamentary (TPD4 p906)."},
         {"q": "Space maintainer to avoid?", "a": "Distal shoe (TOP p555)."}
     ],
     "special_ch70_diabetes_mellitus": [
         {"q": "Skin and pulse in hypoglycemia?", "a": "Sweaty; strong and bounding (TOP p559)."},
-        {"q": "Best appointment?", "a": "Early morning after a normal breakfast (TPD p844)."},
+        {"q": "Best appointment?", "a": "Early morning after a normal breakfast (TPD4 p907)."},
         {"q": "In doubt between the comas?", "a": "Treat as hypoglycemia (TOP p559)."}
     ],
     "special_ch70_respiratory_renal": [
@@ -13419,19 +13419,19 @@ FLASHCARDS = {
         {"q": "Lamina dura in renal failure?", "a": "Partly or totally lost (TOP p572)."}
     ],
     "special_ch70_leukemia_anemias": [
-        {"q": "Platelets for routine care?", "a": "At least 50,000/mm3 (TPD p845)."},
-        {"q": "Numb chin syndrome?", "a": "Mental neuropathy in leukemia (TPD p845)."},
+        {"q": "Platelets for routine care?", "a": "At least 50,000/mm3 (TPD4 p908)."},
+        {"q": "Numb chin syndrome?", "a": "Mental neuropathy in leukemia (TPD4 p907)."},
         {"q": "Skull in thalassemia?", "a": "Hair-on-end (TOP p566)."}
     ],
     "special_ch70_hemophilia_bleeding_disorders": [
-        {"q": "Factors in A, B, C?", "a": "VIII, IX, XI (TPD p845; TOP p567)."},
-        {"q": "Factor level for a block?", "a": "At least 40 percent (TPD p846)."},
+        {"q": "Factors in A, B, C?", "a": "VIII, IX, XI (TPD4 p908; TOP p567)."},
+        {"q": "Factor level for a block?", "a": "At least 40 percent (TPD4 p908)."},
         {"q": "Bleeding time: hemophilia and Von Willebrand's?", "a": "Normal; prolonged (TOP p567-568)."}
     ],
     "special_ch70_hiv_aids": [
         {"q": "Virus protein and receptor?", "a": "GP120 and CD4 (TOP p574)."},
         {"q": "Linear gingival erythema?", "a": "Red band 2 to 3 mm, no response to plaque removal (TOP p577)."},
-        {"q": "Autoclave for HIV?", "a": "121 C, 15 minutes (TPD p846)."}
+        {"q": "Autoclave for HIV?", "a": "121 C, 15 minutes (TPD4 p909)."}
     ],
     "hosp_ch69_principles_pediatric_pharmacology": [
         {"q": "Drugs favored by low gut acidity?", "a": "Weakly acidic, e.g. penicillin (TPD4 p883)."},

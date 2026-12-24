@@ -1327,69 +1327,69 @@ CHAPTERS = [
                 "title": "59. Master Matrix: Handicapped and Medically Compromised Child (Chapter 70)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Handicap** | Social and environmental consequence of impairment and disability | TPD p827 |
-| **Classifications** | Frank and Winter 1974 (8), Agerholm 1975 (intrinsic, extrinsic), Nowak 1976 (9) | TPD p830; TOP p542-543 |
-| **Access** | Walkway 1:12, interior ramp 1:20, door 32 inches, operatory 8 x 10 feet | TPD p829 |
-| **Mental retardation** | IQ below 70; mild 55-70 (TPD) or 52-68 (TOP) | TPD p831, p834; TOP p545 |
+| **Handicap** | Social and environmental consequence of impairment and disability; the 4th edition calls the child "differently-abled" | TPD4 p890 |
+| **Classifications** | Frank and Winter 1974 (8), Agerholm 1975 (intrinsic, extrinsic), Nowak 1976 (9) | TPD4 p893; TOP p542-543 |
+| **Access** | Walkway 1:12, interior ramp 1:20, door 32 inches, operatory 8 x 10 feet | TPD4 p892 |
+| **Mental retardation** | IQ below 70; mild 55-70 (TPD4) or 52-68 (TOP) | TPD4 p894, p896; TOP p545 |
 | **Down's syndrome** | Trisomy 21 in 95%; heart lesion in up to 50%; low caries, severe periodontal disease | TOP p546-547 |
-| **Cerebral palsy** | Cortex spastic, basal ganglion athetoid, cerebellum ataxic | TPD p834-835; TOP p549 |
-| **Occlusion in cerebral palsy** | Spastic Class II division 2; athetoid Class II division 1 | TPD p834-835; TOP p550 |
+| **Cerebral palsy** | Cortex spastic, basal ganglion athetoid, cerebellum ataxic | TPD4 p897-898; TOP p549 |
+| **Occlusion in cerebral palsy** | Spastic Class II division 2; athetoid Class II division 1 | TPD4 p897-898; TOP p550 |
 | **Seizure in the chair** | Supine, airway, suction, slow IV diazepam up to 10 mg, oxygen | TOP p552 |
-| **Autism** | Consistency, short phrases, positive reinforcement; no specific oral lesion | TPD p838-839 |
-| **Blindness** | 20/200 in the better eye, or a field of 20 degrees | TPD p839; TOP p553 |
-| **Hearing levels** | Above 25, 40, 55, 70 and 90 dB | TPD p842 |
-| **Prophylaxis, child** | Amoxicillin 50, clindamycin 20, azithromycin 15 mg/kg, 30 to 60 minutes before | TPD p843 |
+| **Autism** | Consistency, short phrases, positive reinforcement; no specific oral lesion | TPD4 p900-901 |
+| **Blindness** | 20/200 in the better eye, or a field of 20 degrees | TPD4 p901; TOP p553 |
+| **Hearing levels** | Above 25, 40, 55, 70 and 90 dB | TPD4 p905 |
+| **Prophylaxis, child** | Amoxicillin 50, clindamycin 20, azithromycin 15 mg/kg, 30 to 60 minutes before | TPD4 p906 |
 | **Heart disease, primary tooth** | Extract, not pulp therapy; space maintainer, never a distal shoe | TOP p555 |
-| **Diabetes** | Morning visit after breakfast; in doubt treat as hypoglycemia | TPD p844; TOP p558-559 |
+| **Diabetes** | Morning visit after breakfast; in doubt treat as hypoglycemia | TPD4 p907; TOP p558-559 |
 | **Asthma** | Upright, inhaler, no aspirin or NSAID, nitrous oxide preferred | TOP p560 |
 | **Renal failure** | 1 day after dialysis; bleeding time; lost lamina dura, brown tumor | TOP p572-573 |
-| **Platelets** | 100,000 most work; 50,000 routine; below 20,000 transfuse first | TPD p845 |
-| **Hemophilia** | A VIII, B IX, C XI; block 40%, extraction 30 to 40% | TPD p845-846; TOP p567 |
-| **Aminocaproic acid** | 100-200 mg/kg, then 50-100 mg/kg every 6 hours for 5 to 7 days | TPD p846 |
-| **HIV** | GP120 binds CD4; red gingival band does not respond to scaling; autoclave 121 C, 15 minutes | TPD p846; TOP p574-578 |"""
+| **Platelets** | 100,000 most work; 50,000 routine; below 20,000 transfuse first | TPD4 p908 |
+| **Hemophilia** | A VIII, B IX, C XI; block 40%, extraction 30 to 40% | TPD4 p908; TOP p567 |
+| **Aminocaproic acid** | 100-200 mg/kg, then 50-100 mg/kg every 6 hours for 5 to 7 days | TPD4 p908 |
+| **HIV** | GP120 binds CD4; red gingival band does not respond to scaling; autoclave 121 C, 15 minutes | TPD4 p909; TOP p574-578 |"""
             },
             {
                 "title": "60. Master Matrix: Cleft Lip and Palate (Chapter 71)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Primary palate** | Philtrum, four incisors, palate before the incisive foramen; 5th week, 4-7 weeks in TOP | TPD p851; TOP p581 |
-| **Secondary palate** | Shelves vertical in the 7th week, horizontal in the 8th, fused by the 12th | TPD p852 |
-| **Theories** | Dursy-His: no fusion; Veau: no mesoderm | TPD p851; TOP p581 |
-| **Incidence** | 0.3-6.5 (TPD) or 0.5-3.63 (TOP) per 1000; left side; lip in males, palate in females | TPD p851; TOP p582 |
+| **Primary palate** | Philtrum, four incisors, palate before the incisive foramen; 5th week, 4-7 weeks in TOP | TPD4 p913; TOP p581 |
+| **Secondary palate** | Shelves vertical in the 7th week, horizontal in the 8th, fused by the 12th | TPD4 p914 |
+| **Theories** | Dursy-His: no fusion; Veau: no mesoderm | TPD4 p913; TOP p581 |
+| **Incidence** | 0.3-6.5 (TPD4) or 0.5-3.63 (TOP) per 1000; left side; lip in males, palate in females | TPD4 p913; TOP p582 |
 | **Types** | Lip 25%, palate 25%, both 50% | TOP p582 |
-| **Veau** | I soft; II hard and soft; III unilateral; IV bilateral | TPD p854; TOP p583, p586 |
-| **Kernahan and Stark** | Primary, secondary, both | TPD p854; TOP p586 |
-| **Striped Y** | Kernahan 9 areas; Millard 11 with the nasal floor | TPD p855; TOP p586 |
-| **Teeth** | Missing lateral, supernumerary, natal, hypoplastic, rotated central, crossbite | TPD p857; TOP p588 |
-| **Speech and ear** | p, b, t, d, k, g; otitis media in the 1st month | TPD p857 |
-| **Feeding** | Upright, squeezable bottle (TPD) or spoon (TOP), burp, 30 minutes at most | TPD p859-861; TOP p590 |
-| **Rule of ten** | 10 weeks, 10 pounds, 10 gm%; TOP adds WBC below 10,000 | TPD p861; TOP p591 |
+| **Veau** | I soft; II hard and soft; III unilateral; IV bilateral | TPD4 p915; TOP p583, p586 |
+| **Kernahan and Stark** | Primary, secondary, both | TPD4 p915; TOP p586 |
+| **Striped Y** | Kernahan 9 areas; Millard 11 with the nasal floor | TPD4 p916; TOP p586 |
+| **Teeth** | Missing lateral, supernumerary, natal, hypoplastic, rotated central, crossbite | TPD4 p917; TOP p588 |
+| **Speech and ear** | p, b, t, d, k, g; otitis media in the 1st month | TPD4 p917 |
+| **Feeding** | Upright, squeezable bottle (TPD4) or spoon (TOP), burp, 30 minutes at most | TPD4 p920-921; TOP p590 |
+| **Rule of ten** | 10 weeks, 10 pounds, 10 gm%; TOP adds WBC below 10,000 | TPD4 p923; TOP p591 |
 | **Lip repair** | Millard: rotation-advancement; Tennison-Randall: triangle | TOP p591 |
-| **Palate repair** | Von Langenbeck, V-Y pushback; two stage Schweckendiek | TPD p863; TOP p591-593 |
+| **Palate repair** | Von Langenbeck, V-Y pushback; two stage Schweckendiek | TPD4 p923; TOP p591-593 |
 | **Bone graft** | Just before the canine erupts; move it after 6 weeks | TOP p596 |
-| **Recurrence** | 2 to 5 percent with one affected child | TPD p867 |"""
+| **Recurrence** | 2 to 5 percent with one affected child | TPD4 p927 |"""
             },
             {
                 "title": "61. Master Matrix: Prosthodontic Management of Pediatric Patient (Chapter 72)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **First choice** | Resin bonding and laminate veneers; fixed work often from 12-14 years | TPD p870 |
+| **First choice** | Resin bonding and laminate veneers; fixed work often from 12-14 years | TPD4 p929 |
 | **Child tissues** | Thick mucosa, porous bone, good saliva, growing arches | TOP p604-605 |
-| **All-ceramic** | Shoulder 0.8, axial 0.8, lingual 1.0, incisal 1.5-2.0 mm; equigingival margin | TPD p871 |
-| **Metal ceramic** | Labial 1.2, chamfer 1, lingual line 0.5 at most, incisal 2.0 mm | TPD p871-872 |
-| **Posterior crown** | 1.5 mm functional, 1.0 mm nonfunctional cusps; bevel | TPD p872 |
-| **Post and core** | Remove up to 2/3rd; keep apical 3-6 mm; fiber in front, metal behind | TPD p872-873 |
-| **FPD in a child** | Interim RPD, finish growth, implant; FPD if no implant | TPD p873 |
-| **Resin bonded** | Rochette 1973; single missing lateral; fails by debonding | TPD p875 |
+| **All-ceramic** | Shoulder 0.8, axial 0.8, lingual 1.0, incisal 1.5-2.0 mm; equigingival margin | TPD4 p930-931 |
+| **Metal ceramic** | Labial 1.2, chamfer 1, lingual line 0.5 at most, incisal 2.0 mm | TPD4 p931 |
+| **Posterior crown** | 1.5 mm functional, 1.0 mm nonfunctional cusps; bevel | TPD4 p931 |
+| **Post and core** | Remove up to 2/3rd; keep apical 3-6 mm; fiber in front, metal behind | TPD4 p932 |
+| **FPD in a child** | Interim RPD, finish growth, implant; FPD if no implant | TPD4 p934 |
+| **Resin bonded** | Rochette 1973; single missing lateral; fails by debonding | TPD4 p934-935 |
 | **RPD classes** | Brauer 1-8 by area; Finn by material | TOP p609 |
 | **Complete denture** | Tray home, lower first, soft wax rims, zero degree teeth, 24 h recall | TOP p606-608 |
-| **Ectodermal dysplasia** | Hair, teeth, sweat; 154 patterns, 11 subgroups | TPD p877 |
-| **Denture timing** | Check yearly, reline 2-4, replace 4-6 years | TPD p878 |
-| **Overdenture** | Bone and proprioception; from 3 years; recall 6 months | TPD p879; TOP p610 |
+| **Ectodermal dysplasia** | Hair, teeth, sweat; 154 patterns, 11 subgroups | TPD4 p937 |
+| **Denture timing** | Check yearly, reline 2-4, replace 4-6 years | TPD4 p937 |
+| **Overdenture** | Bone and proprioception; from 3 years; recall 6 months | TPD4 p938; TOP p610 |
 | **Immediate denture** | Splint, no edentulous period; needs reline and replacement | TOP p616 |
-| **Obturator** | Feeding, surgical, functional, speech; TOP adds interim, hollow, metal base | TPD p880; TOP p616-617 |
+| **Obturator** | Feeding, surgical, functional, speech; TOP adds interim, hollow, metal base | TPD4 p939; TOP p616-617 |
 | **Infant appliance** | Holds orogastric and orotracheal tubes | TOP p618 |
-| **Maxillofacial** | Five objectives; ocular is the eyeball, orbital is the socket | TPD p880-881 |"""
+| **Maxillofacial** | Five objectives; ocular is the eyeball, orbital is the socket | TPD4 p940 |"""
             },
             {
                 "title": "62. Master Matrix: Introduction (Chapter 1)",

@@ -363,7 +363,7 @@
 358. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
 359. [Dental Care under General Anesthesia: Indications, ASA Status, Outpatient or Inpatient, Decision Making](#hosp_ch85_ga_decision) - *Hospital Dentistry and Drugs*
 360. [Full Mouth Rehabilitation under General Anesthesia: Step by Step and Operative Protocol](#hosp_ch85_ga_step_by_step) - *Hospital Dentistry and Drugs*
-361. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
+361. [The Differently-abled (Handicapped) Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
 362. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
 363. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
 364. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
@@ -66726,17 +66726,17 @@ Draw the **child on the table** with nasal tube, throat pack, mouth prop, taped 
 ---
 
 <a id='special_ch70_definition_classification'></a>
-## The Handicapped Child: Definitions, Classification and Attitudes
+## The Differently-abled (Handicapped) Child: Definitions, Classification and Attitudes
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
 
 ### High-Yield Key Points
-- WHO: prevented over an appreciable period by physical or mental conditions from full participation in the normal activities of the age group (TPD p828; TOP p542).
-- Dental handicap (AAPD, 1996): pain, infection or lack of functional dentition that affects diet, growth or a major life activity (TPD p828; TOP p542).
-- Frank and Winter (1974): eight groups. Nowak (1976): nine groups (TPD p830; TOP p542-543).
-- Agerholm (1975): intrinsic handicap cannot be separated from the person; extrinsic can, e.g. social deprivation (TPD p830; TOP p542).
-- Working classification: developmentally disabled and medically compromised (TPD p830; TOP p543).
-- Plummer gave five reasons for inadequate dental care (TPD p827).
-- Parents pass from shock and denial to guilt, rejection, hostility and overprotection (TPD p828).
+- WHO: prevented over an appreciable period by physical or mental conditions from full participation in the normal activities of the age group (TPD4 p890; TOP p542).
+- Dental handicap (AAPD, 1996): pain, infection or lack of functional dentition that affects diet, growth or a major life activity (TPD4 p890; TOP p542).
+- Frank and Winter (1974): eight groups. Nowak (1976): nine groups (TPD4 p893; TOP p542-543).
+- Agerholm (1975): intrinsic handicap cannot be separated from the person; extrinsic can, e.g. social deprivation (TPD4 p893; TOP p542).
+- Working classification: developmentally disabled and medically compromised (TPD4 p893; TOP p543).
+- Plummer gave five reasons for inadequate dental care (TPD4 p889).
+- Parents pass from shock and denial to guilt, rejection, hostility and overprotection (TPD4 p890).
 
 > [!TIP]
 > **Clinical Pearl:** Disability is what the person cannot do; handicap is what society then prevents. The dentist cannot remove most disabilities but can remove the dental handicap.
@@ -66750,40 +66750,42 @@ Draw the **child on the table** with nasal tube, throat pack, mouth prop, taped 
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define handicapped child and list out its classification (questionnaire item 1, *TPD Reference, p848*). Discuss the factors to be considered before treating a handicapped child (*TOP Reference, p544*).
+* **Long Essay (15 Marks):** Define handicapped child and list out its classification (questionnaire item 1, *TPD4 Reference, p910*). Discuss the factors to be considered before treating a handicapped child (*TOP Reference, p544*).
 * **Short Notes (5 Marks each):** (a) Nowak's classification (*TOP p544*); (b) Parental attitudes to handicap (*TOP p553*); (c) Reasons for inadequate dental care.
 * **Brief Answers (2 Marks each):** (1) Dental handicap; (2) Intrinsic handicap (*TOP p544*); (3) Disability versus handicap; (4) WHO definition; (5) Overprotection and underprotection.
 
+[NOTE] The 4th edition replaces "handicapped" with **"differently-abled"** in the chapter title, the definitions and the classifications *(TPD4 p889-893)*. The 3rd edition and TOP print "handicapped"; know both words for the viva.
+
 ### Formal Verbatim Definitions
-> **Disability (TPD):** "Disability represents a departure from the norm in terms of individual performance." *(TPD Reference, p827)*
+> **Disability (TPD4):** "Disability represents a departure from the norm in terms of individual performance." *(TPD4 Reference, p890)*
 
-> **Handicap (TPD):** "Handicap is a social phenomenon, representing the social and environmental consequences for the individual stemming from the presence of impairment and disability." *(TPD Reference, p827)*
+> **Handicap (TPD4):** "Handicap is a social phenomenon, representing the social and environmental consequences for the individual stemming from the presence of impairment and disability." *(TPD4 Reference, p890)*
 
-> **Special health care needs, AAPD 2013 (TPD):** "any physical, developmental, mental, sensory, behavioral, cognitive, or emotional impairment or limiting condition that requires medical management, health care intervention, and/or use of specialized services or programs. The condition may be congenital, developmental, or acquired through disease, trauma, or environmental cause and may impose limitations in performing daily self-maintenance activities or substantial limitations in a major life activity. Health care for individuals with special needs requires specialized knowledge acquired by additional training, as well as increased awareness and attention, adaptation, and accommodative measures beyond what are considered routine." *(TPD Reference, p827-828)*
+> **Special health care needs, AAPD 2013 (TPD4):** "any physical, developmental, mental, sensory, behavioral, cognitive, or emotional impairment or limiting condition that requires medical management, healthcare intervention, and/or use of specialized services or programs. The condition may be congenital, developmental, or acquired through disease, trauma, or environmental cause and may impose limitations in performing daily self-maintenance activities or substantial limitations in a major life activity. Healthcare for individuals with special needs requires specialized knowledge acquired by additional training, as well as increased awareness and attention, adaptation, and accommodative measures beyond what are considered routine." *(TPD4 Reference, p890)*
 
-> **Handicapped child, American public health association (TPD):** "A child who cannot within limits play, learn, work or do things other children of his age can do; he is hindered in achieving his full physical, mental and social potentialities." *(TPD Reference, p828)*
+> **Differently-abled child, American Public Health Association (TPD4):** "A child who cannot within limits play, learn, work, or do things other children of his age can do; he is hindered in achieving his full physical, mental, and social potentialities." *(TPD4 Reference, p890)*
 
-> **Handicapped child, WHO (TPD):** "One who over an appreciable period of time is prevented by physical or mental conditions from full participation in the normal activities of their age group including those of social, recreational, educational and vocational nature." *(TPD Reference, p828)*
+> **Differently-abled child, WHO (TPD4):** "One who over an appreciable period of time is prevented by physical or mental conditions from full participation in the normal activities of their age group including those of social, recreational, educational, and vocational nature." *(TPD4 Reference, p890)*
 
 > **Handicapped person, WHO (TOP):** "one who over an appreciable period is prevented by physical or mental conditions from full participation in the normal activities of their age groups including those of a social, recreational, educational, and vocational nature." *(TOP Reference, p542)*
 
-> **Dental handicap, AAPD 1996 (TPD):** "A person should be considered dentally handicapped if pain, infection or lack of functional dentition which affects the following: Restricts consumption of diet adequate to support normal growth and developmental needs. Delays or alters growth and development. Inhibits performance of any major life activity including work, learning communication and recreation." *(TPD Reference, p828)*. *TOP (p542)* words the first item as "growth and energy needs".
+> **Dental handicap, AAPD 1996 (TPD4):** "A person should be considered dentally differently-abled if pain, infection, or lack of functional dentition which affects the following: Restricts consumption of diet adequate to support normal growth and developmental needs. Delays or alters growth and development. Inhibits performance of any major life activity including work, learning communication, and recreation." *(TPD4 Reference, p890)*. *TOP (p542)* words the first item as "growth and energy needs".
 
-> **Disabled person, Americans Disabilities Act of 1990 (TPD):** "An individual is disabled if the person has a physical or mental impairment that substantially limits one or more major life activities; has a record of such an impairment; is regarded as having such as impairment." *(TPD Reference, p828)*
+> **Disabled person, Americans Disabilities Act of 1990 (TPD4):** "An individual is disabled if the person has a physical or mental impairment that substantially limits one or more major life activities; has a record of such an impairment; is regarded as having such as impairment." *(TPD4 Reference, p890)*
 
 
 #### 2. Why Dental Care Is Inadequate
 
-Disabled children have more poor oral hygiene, gingival and periodontal disease and dental caries than the general population *(TPD p827)*. The aim is rehabilitation: to realize their maximal level of functioning, "normalize" their lives and lengthen their life span *(TPD p827)*.
+Disabled children have more poor oral hygiene, gingival and periodontal disease and dental caries than the general population *(TPD4 p889)*. The aim is rehabilitation: to realize their maximal level of functioning, "normalize" their lives and lengthen their life span *(TPD4 p889)*.
 
-### Five Reasons by Plummer *(TPD Reference, p827)*
+### Five Reasons by Plummer *(TPD4 Reference, p889)*
 1. **Profession:** lack of knowledge, understanding and actual experience.
 2. **Literature:** inadequate on the oral hygiene status and dental needs of this population.
 3. **Planners:** health planners and administrators overlook dental care in programs for the noninstitutionalized population.
 4. **Parents and guardians:** not made aware of the importance of oral health; may lack knowledge of the health care system and financial resources.
 5. **Home care:** so neglected that most need extensive dental treatment.
 
-Also: lack of acceptance, financial pressure, and special equipment and medical care push dental care to a lower priority *(TPD p827)*.
+Also: lack of acceptance, financial pressure, and special equipment and medical care push dental care to a lower priority *(TPD4 p889)*.
 
 ### TOP Reference *(p542)*
 Many dentists are reluctant because of lack of knowledge about the disabilities, fear of patients who cannot develop personal relationships, and unfamiliarity with comprehensive care procedures. **WHO in 1981** first started medical services to handicapped children.
@@ -66791,19 +66793,19 @@ Many dentists are reluctant because of lack of knowledge about the disabilities,
 
 #### 3. Classification
 
-### Frank and Winter (1974) *(TPD p830; TOP p542)*
+### Frank and Winter (1974) *(TPD4 p893; TOP p542)*
 1. Blind or partially sighted
 2. Deaf or partially deaf
 3. Educationally subnormal
 4. Epileptic
 5. Maladjusted
-6. Physically handicapped
+6. Physically handicapped (TPD4: "physically differently-abled")
 7. Defective of speech
 8. Senile
 
-### Nowak (1976) *(TPD p830; TOP p543)*
+### Nowak (1976) *(TPD4 p893; TOP p543)*
 
-| Group | Example in TPD | Examples in TOP |
+| Group | Example in TPD4 | Examples in TOP |
 | :--- | :--- | :--- |
 | **1. Physically handicapped** | Polio | Poliomyelitis, scoliosis |
 | **2. Mentally handicapped** | Retardation | Mental retardation |
@@ -66815,17 +66817,17 @@ Many dentists are reluctant because of lack of knowledge about the disabilities,
 | **8. Osseous disorders** | Rickets | Rickets, osteopetrosis |
 | **9. Malignant disorders** | Leukemia | Leukemia |
 
-### Agerholm (1975) *(TPD p830; TOP p542)*
-> "An intrinsic handicap is one from which the person cannot be separated, while an extrinsic handicap is one from which the person can be removed, for example, social deprivation." *(TPD Reference, p830)*
+### Agerholm (1975) *(TPD4 p893; TOP p542)*
+> "An intrinsic handicap is one from which the person cannot be separated, while an extrinsic handicap is one from which the person can be removed, for example, social deprivation." *(TPD4 Reference, p893)*
 
-### New Classification, for Convenience of Management *(TPD p830; TOP p543)*
+### New Classification, for Convenience of Management *(TPD4 p893; TOP p543)*
 1. **Developmentally disabled** child.
 2. **Medically compromised** child.
 
 
 #### 4. Key Handicaps and Their Components
 
-*(Table on TPD Reference, p831)*
+*(Table on TPD4 Reference, p893)*
 
 | Key handicap | Components |
 | :--- | :--- |
@@ -66842,7 +66844,7 @@ Many dentists are reluctant because of lack of knowledge about the disabilities,
 
 #### 5. Attitudes
 
-### Parental Attitude *(TPD Reference, p828)*
+### Parental Attitude *(TPD4 Reference, p890)*
 * A substantial **barrier** to treatment; the dentist must realize the massive impact on the family.
 * **Stages:** shock and depression, negative feeling in the early postpartum period, denial and refusal to recognize symptoms; then self-pity, depression, guilt, rejection, hostility, overprotection.
 * Social stress: staring, discomfort, inappropriate ignoring or drawing attention. Most parents adjust better after knowing the diagnosis.
@@ -66858,8 +66860,8 @@ Many dentists are reluctant because of lack of knowledge about the disabilities,
 
 Parents have sorrow, guilt, anger and self-pity. **Informed consent** is taken before any treatment; it may include general anesthesia or physical restraints *(TOP p543)*.
 
-### Patient Attitude *(TPD Reference, p828)*
-The patient does not want to be considered abnormal or inferior, nor limited in reaching full potential: "Do not embarass me by asking me to do something that it is obvious I cannot do, yet give me every opportunity to do all that I can." Such children are reluctant to interact and tend to isolate themselves.
+### Patient Attitude *(TPD4 Reference, p891)*
+The patient does not want to be considered abnormal or inferior, nor limited in reaching full potential: "Do not embarrass me by asking me to do something that it is obvious I cannot do, yet give me every opportunity to do all that I can." Such children are reluctant to interact and tend to isolate themselves.
 
 *TOP (p543)*: use **tender loving care**; after harsh words the child will not come to the office at all.
 
@@ -66882,11 +66884,11 @@ It must always be positive. Reasons for a negative attitude: (a) lack of educati
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* Dates: **Frank and Winter 1974, Agerholm 1975, Nowak 1976** *(TPD p830)*.
-* **Catch question:** is handicap the same as disability? No. Disability is about performance; handicap is its social consequence *(TPD p827)*.
-* **Catch question:** give an extrinsic handicap. Social deprivation *(TPD p830)*.
-* **Catch question:** which handicap is "invisible"? Diabetes, epilepsy, hemorrhagic disorders, asthma *(TPD p831)*.
-* **Catch question:** which defect makes a person dentally handicapped? Pain, infection or lack of functional dentition *(TPD p828)*.
+* Dates: **Frank and Winter 1974, Agerholm 1975, Nowak 1976** *(TPD4 p893)*.
+* **Catch question:** is handicap the same as disability? No. Disability is about performance; handicap is its social consequence *(TPD4 p890)*.
+* **Catch question:** give an extrinsic handicap. Social deprivation *(TPD4 p893)*.
+* **Catch question:** which handicap is "invisible"? Diabetes, epilepsy, hemorrhagic disorders, asthma *(TPD4 p893)*.
+* **Catch question:** which defect makes a person dentally handicapped? Pain, infection or lack of functional dentition *(TPD4 p890)*.
 
 
 #### 8. Must-Draw Diagram: Classification Tree
@@ -66896,7 +66898,7 @@ Draw a **tree**: handicapped child, dividing into developmentally disabled and m
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Disability versus Handicap (TPD p827)
+##### Disability versus Handicap (TPD4 p890)
 
 | Feature | Disability | Handicap |
 | --- | --- | --- |
@@ -66905,7 +66907,7 @@ Draw a **tree**: handicapped child, dividing into developmentally disabled and m
 | Relation | Follows impairment | Stems from impairment and disability |
 
 
-##### Intrinsic versus Extrinsic Handicap, Agerholm (TPD p830; TOP p542)
+##### Intrinsic versus Extrinsic Handicap, Agerholm (TPD4 p893; TOP p542)
 
 | Feature | Intrinsic | Extrinsic |
 | --- | --- | --- |
@@ -66918,20 +66920,20 @@ Draw a **tree**: handicapped child, dividing into developmentally disabled and m
 
 
 ### High-Yield Viva Voce Pearls
-- Define handicapped child, WHO. (Answer: One who over an appreciable period of time is prevented by physical or mental conditions from full participation in the normal activities of their age group including those of social, recreational, educational and vocational nature [TPD p828].)
-- What is disability? (Answer: A departure from the norm in terms of individual performance [TPD p827].)
-- What is handicap? (Answer: A social phenomenon, the social and environmental consequences of impairment and disability [TPD p827].)
-- Who is dentally handicapped? (Answer: A person whose pain, infection or lack of functional dentition restricts diet, alters growth or inhibits a major life activity [TPD p828].)
-- Who defined special health care needs, and when? (Answer: AAPD, 2013 [TPD p827].)
-- Name the groups of Frank and Winter. (Answer: Blind, deaf, educationally subnormal, epileptic, maladjusted, physically handicapped, defective of speech, senile [TPD p830].)
+- Define handicapped child, WHO. (Answer: One who over an appreciable period of time is prevented by physical or mental conditions from full participation in the normal activities of their age group including those of social, recreational, educational and vocational nature [TPD4 p890].)
+- What is disability? (Answer: A departure from the norm in terms of individual performance [TPD4 p890].)
+- What is handicap? (Answer: A social phenomenon, the social and environmental consequences of impairment and disability [TPD4 p890].)
+- Who is dentally handicapped? (Answer: A person whose pain, infection or lack of functional dentition restricts diet, alters growth or inhibits a major life activity [TPD4 p890].)
+- Who defined special health care needs, and when? (Answer: AAPD, 2013 [TPD4 p890].)
+- Name the groups of Frank and Winter. (Answer: Blind, deaf, educationally subnormal, epileptic, maladjusted, physically handicapped, defective of speech, senile [TPD4 p893].)
 - How many groups in Nowak's classification? (Answer: Nine [TOP p543].)
 - Nowak: an example of an osseous disorder? (Answer: Rickets or osteopetrosis [TOP p543].)
-- Who described intrinsic and extrinsic handicaps? (Answer: Agerholm, 1975 [TPD p830].)
+- Who described intrinsic and extrinsic handicaps? (Answer: Agerholm, 1975 [TPD4 p893].)
 - What is the simplest classification for management? (Answer: Developmentally disabled and medically compromised [TOP p543].)
-- Who gave five reasons for poor dental care? (Answer: Plummer [TPD p827].)
-- First feeling of the parents? (Answer: Shock and depression [TPD p828].)
+- Who gave five reasons for poor dental care? (Answer: Plummer [TPD4 p889].)
+- First feeling of the parents? (Answer: Shock and depression [TPD4 p890].)
 - Two types of parental behaviour in TOP? (Answer: Overprotection and underprotection [TOP p543].)
-- Name three invisible handicaps. (Answer: Diabetes, epilepsy, hemorrhagic disorders [TPD p831].)
+- Name three invisible handicaps. (Answer: Diabetes, epilepsy, hemorrhagic disorders [TPD4 p893].)
 - When did WHO start medical services for handicapped children? (Answer: 1981 [TOP p542].)
 - Three reasons for a dentist's negative attitude? (Answer: Lack of education, fear of the patient, feeling incompetent [TOP p543].)
 
@@ -66943,11 +66945,11 @@ Draw a **tree**: handicapped child, dividing into developmentally disabled and m
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- Barriers: accessibility, psychosocial, financial, communication, medical, mobility, preventive, planning, continuity, trained personnel (TPD p829).
-- Walkway and curb ramp: maximum slope 1:12; interior ramp 1:20 (TPD p829).
-- Car space 90 inches, van space 144 inches; walkway 36 inches; door 32 inches (TPD p829).
-- Wheelchair transfer: self-transferal, partially assisted, fully assisted (TPD p830).
-- Dentist and assistant together: 'fourhanded and single minded dentistry' (TPD p830).
+- Barriers: accessibility, psychosocial, financial, communication, medical, mobility, preventive, planning, continuity, trained personnel (TPD4 p891).
+- Walkway and curb ramp: maximum slope 1:12; interior ramp 1:20 (TPD4 p892).
+- Car space 90 inches, van space 144 inches; walkway 36 inches; door 32 inches (TPD4 p892).
+- Wheelchair transfer: self-transferal, partially assisted, fully assisted (TPD4 p892).
+- Dentist and assistant together: 'fourhanded and single minded dentistry' (TPD4 p892).
 - Horizontal scrub is the often recommended brushing technique (TOP p544).
 - Sealants, preventive resin restorations and stainless steel crowns are the preventive restorations (TOP p544).
 
@@ -66963,16 +66965,16 @@ Draw a **tree**: handicapped child, dividing into developmentally disabled and m
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What are the barriers in providing care to handicapped children? (questionnaire item 2, *TPD Reference, p848*)
-* **Short Notes (5 Marks each):** (a) Disability accessibility guidelines (item 3, *TPD p848*); (b) Preventive considerations in handicapped children (*TOP p544*); (c) Role of the dental assistant; (d) Wheelchair transfer.
+* **Long Essay (15 Marks):** What are the barriers in providing care to handicapped children? (questionnaire item 2, *TPD4 Reference, p910*)
+* **Short Notes (5 Marks each):** (a) Disability accessibility guidelines (item 3, *TPD4 p910*); (b) Preventive considerations in handicapped children (*TOP p544*); (c) Role of the dental assistant; (d) Wheelchair transfer.
 * **Brief Answers (2 Marks each):** (1) Slope of a ramp; (2) Modified toothbrush handle; (3) Concerns of the pediatric dentist; (4) Three types of transfer; (5) Fluoride for the handicapped child.
 
 
 #### 2. Barriers in Providing Care
 
-**Miller et al. (1965):** treatment was usually restricted to relief of pain and emergency procedures. **Fenton et al. (1993):** predoctoral lecture hours on this subject ranged up to 40; twenty-three dental schools reported 5 or fewer hours. Insufficient education leaves dentists unprepared or unwilling to treat these patients *(TPD Reference, p829)*.
+**Miller et al. (1965):** treatment was usually restricted to relief of pain and emergency procedures. **Fenton et al. (1993):** predoctoral lecture hours on this subject ranged up to 40; twenty-three dental schools reported 5 or fewer hours. Insufficient education leaves dentists unprepared or unwilling to treat these patients *(TPD4 Reference, p891)*.
 
-| Barrier *(TPD p829)* | What it is | What helps |
+| Barrier *(TPD4 p891)* | What it is | What helps |
 | :--- | :--- | :--- |
 | **Accessibility** | Architectural obstacles are the most overt | Wide doorway; wheelchair turning space; movable dental, instrument control and suction units; chair adjustable to match wheelchair designs; free space around the unit |
 | **Psychosocial** | Child grows up with chronic care, painful procedures and emphasis on health other than dentistry | Rapport, patience (extra) |
@@ -66990,7 +66992,7 @@ Draw a **tree**: handicapped child, dividing into developmentally disabled and m
 
 #### 3. Disabled Accessibility Guidelines
 
-*(Table on TPD Reference, p829; read from the page image)*
+*(Table on TPD4 Reference, p892; read from the page image)*
 
 | Building feature | Gradient | Length | Width | Surface, other specifics |
 | :--- | :--- | :--- | :--- | :--- |
@@ -67008,12 +67010,12 @@ Draw a **tree**: handicapped child, dividing into developmentally disabled and m
 | **Elevator** | Flat | Not given | 54 x 68 inches | Nonskid; call and control box 48 inches high, includes incised letters |
 | **Operatory** | Flat, 8 x 10 feet | Standard | 32 to 36 inch door | Nonskid; rotating or movable chair; drill and suction |
 
-[NOTE] TPD prints "Neat latch" for signs; "near" is the probable reading.
+[NOTE] TPD4 prints "Neat latch" for signs; "near" is the probable reading.
 
 
 #### 4. Dental Assistant and Wheelchair Transfer
 
-### Duties of the Dental Assistant *(TPD Reference, p830)*
+### Duties of the Dental Assistant *(TPD4 Reference, p892)*
 Management is never a single person effort; with severely mentally handicapped individuals it extends to parents and guardians.
 
 1. Obtains preliminary information, which the dentist later reviews.
@@ -67024,7 +67026,7 @@ Management is never a single person effort; with severely mentally handicapped i
 
 The result is **"fourhanded and single minded dentistry"**.
 
-### Wheelchair Transfer *(TPD Reference, p830)*
+### Wheelchair Transfer *(TPD4 Reference, p892)*
 
 | Type | Who does the work |
 | :--- | :--- |
@@ -67032,10 +67034,18 @@ The result is **"fourhanded and single minded dentistry"**.
 | **Partially assisted** | Patient, with help to move part of the body, generally the lower half |
 | **Fully assisted** | Others; patient is relatively passive |
 
+### Lifting the Patient, Step by Step *(Flowchart on TPD4 Reference, p892; read from the page image)*
+1. Place the wheelchair **beside the dental chair** with its **wheel locked**.
+2. The person who does the **major part of the lifting stands behind** the patient.
+3. He puts his arms underneath the patient's arms and grasps the patient's **left forearm with his right hand** and the **right forearm with his left hand**.
+4. The **dental assistant faces the patient**, with her hands **under the patient's knees**.
+5. Adjust the **height of the dental chair**, so that the patient is not lifted too high to clear the arms of the chairs.
+6. At a **prearranged signal** the patient is lifted from the wheelchair into the dental chair.
+
 
 #### 5. Concerns of the Pediatric Dentist
 
-*(TPD Reference, p830-831)*
+*(TPD4 Reference, p892-894)*
 
 | Patient | Family | Practitioner |
 | :--- | :--- | :--- |
@@ -67073,9 +67083,9 @@ Pit and fissure sealants, preventive resin restorations, and **stainless steel c
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* Ramps: **1:12 outside, 1:20 inside** *(TPD p829)*.
-* Widths: **36 inch walkway, 32 inch door, 48 inch lift** *(TPD p829)*.
-* **Catch question:** which barrier is the most overt? The architectural barrier *(TPD p829)*.
+* Ramps: **1:12 outside, 1:20 inside** *(TPD4 p892)*.
+* Widths: **36 inch walkway, 32 inch door, 48 inch lift** *(TPD4 p892)*.
+* **Catch question:** which barrier is the most overt? The architectural barrier *(TPD4 p891)*.
 * **Catch question:** which brushing method, although not ideal, suits these children? Horizontal scrub *(TOP p544)*.
 * **Catch question:** why a stainless steel crown for a bruxer? It is a preventive restoration in severe bruxism *(TOP p544)*.
 
@@ -67087,7 +67097,7 @@ Draw the **route**: parking space, ramp, door, corridor and operatory, with one 
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Outdoor Ramp versus Interior Ramp (TPD p829)
+##### Outdoor Ramp versus Interior Ramp (TPD4 p892)
 
 | Feature | Walkway or curb ramp | Interior ramp |
 | --- | --- | --- |
@@ -67102,20 +67112,20 @@ Draw the **route**: parking space, ramp, door, corridor and operatory, with one 
 
 
 ### High-Yield Viva Voce Pearls
-- Most overt barrier to care? (Answer: The architectural barrier [TPD p829].)
-- What did Miller et al. say in 1965? (Answer: Treatment for disabled children was usually restricted to relief of pain and emergency procedures [TPD p829].)
-- Maximum slope of a walkway? (Answer: 1:12 [TPD p829].)
-- Maximum slope of an interior ramp? (Answer: 1:20 [TPD p829].)
-- Width of a van parking space? (Answer: 144 inches [TPD p829].)
-- Size of the accessible operatory? (Answer: 8 x 10 feet, with a 32 to 36 inch door [TPD p829].)
-- Three types of wheelchair transfer? (Answer: Self-transferal, partially assisted, fully assisted [TPD p830].)
-- Two duties of the dental assistant? (Answer: Obtain preliminary information; instruct in oral hygiene [TPD p830].)
-- What is the aim of dentist and assistant working together? (Answer: Fourhanded and single minded dentistry [TPD p830].)
+- Most overt barrier to care? (Answer: The architectural barrier [TPD4 p891].)
+- What did Miller et al. say in 1965? (Answer: Treatment for disabled children was usually restricted to relief of pain and emergency procedures [TPD4 p891].)
+- Maximum slope of a walkway? (Answer: 1:12 [TPD4 p892].)
+- Maximum slope of an interior ramp? (Answer: 1:20 [TPD4 p892].)
+- Width of a van parking space? (Answer: 144 inches [TPD4 p892].)
+- Size of the accessible operatory? (Answer: 8 x 10 feet, with a 32 to 36 inch door [TPD4 p892].)
+- Three types of wheelchair transfer? (Answer: Self-transferal, partially assisted, fully assisted [TPD4 p892].)
+- Two duties of the dental assistant? (Answer: Obtain preliminary information; instruct in oral hygiene [TPD4 p892].)
+- What is the aim of dentist and assistant working together? (Answer: Fourhanded and single minded dentistry [TPD4 p892].)
 - Who should brush the handicapped child's teeth? (Answer: Parents or guardians [TOP p544].)
 - Which brushing technique? (Answer: Horizontal scrub method [TOP p544].)
 - How can a toothbrush grip be modified? (Answer: Custom handle from the patient's hand, or a bicycle handle [TOP p544].)
 - Name preventive restorations. (Answer: Sealants, preventive resin restorations, stainless steel crowns [TOP p544].)
-- Supplements to home care for the special patient? (Answer: Fluoride rinses, antimicrobials, saliva substitutes [TPD p829].)
+- Supplements to home care for the special patient? (Answer: Fluoride rinses, antimicrobials, saliva substitutes [TPD4 p891].)
 
 
 ---
@@ -67125,13 +67135,13 @@ Draw the **route**: parking space, ramp, door, corridor and operatory, with one 
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
 
 ### High-Yield Key Points
-- Mental retardation: IQ below 70 with a deficit in adaptive behavior, arising in the developmental period (TPD p831).
-- IQ = (mental age / chronological age) x 100 (TPD p832; TOP p545).
-- TPD: mild 55-70, moderate 40-55, severe 25-40, profound 25; TOP: mild 52-68, moderate 36-51, severe 20-35, profound 19 and below (TPD p834; TOP p545).
-- Mild is educable; moderate is trainable (TPD p834; TOP p545).
+- Mental retardation: IQ below 70 with a deficit in adaptive behavior, arising in the developmental period (TPD4 p894).
+- IQ = (mental age / chronological age) x 100 (TPD4 p894; TOP p545).
+- TPD4: mild 55-70, moderate 40-55, severe 25-40, profound 25; TOP: mild 52-68, moderate 36-51, severe 20-35, profound 19 and below (TPD4 p896; TOP p545).
+- Mild is educable; moderate is trainable (TPD4 p896; TOP p545).
 - Down's syndrome: trisomy 21 in 95%, translocation 3%, mosaicism 2% (TOP p546).
 - Down's mouth: macroglossia, fissured tongue, small maxilla, class III tendency, hypodontia, low caries, severe early periodontal disease (TOP p547).
-- One instruction at a time, slow and simple, short visits early in the day (TPD p833; TOP p546).
+- One instruction at a time, slow and simple, short visits early in the day (TPD4 p895; TOP p546).
 
 > [!TIP]
 > **Clinical Pearl:** In a child with Down's syndrome ask about the heart before you pick up a probe: heart lesions are found in up to half of them.
@@ -67145,14 +67155,14 @@ Draw the **route**: parking space, ramp, door, corridor and operatory, with one 
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain the features, oral manifestations and treatment implications in case of dental treatment of a child of mental retardation (questionnaire item 4, *TPD Reference, p848*).
+* **Long Essay (15 Marks):** Explain the features, oral manifestations and treatment implications in case of dental treatment of a child of mental retardation (questionnaire item 4, *TPD4 Reference, p910*).
 * **Short Notes (5 Marks each):** (a) Clinical features of Down's syndrome (*TOP p553*); (b) Oral manifestations of Down's syndrome (*TOP p553*); (c) Classification of mental retardation (*TOP p553*); (d) Learning disability; (e) IQ tests.
 * **Brief Answers (2 Marks each):** (1) What is IQ? (*TOP p553*); (2) Causes of mental retardation (*TOP p553*); (3) Brushfield's spots; (4) Omega palate; (5) Idiot, imbecile and moron.
 
 ### Formal Verbatim Definitions
-> **Mental retardation, AAMD (TPD):** "Subaverage general intellectual functioning which originates during the developmental period and is associated with impairment in adaptive behavior." *(TPD Reference, p831)*
+> **Mental retardation, AAMD (TPD4):** "Subaverage general intellectual functioning which originates during the developmental period and is associated with impairment in adaptive behavior." *(TPD4 Reference, p894)*
 
-> **Mental retardation (TPD):** "an overall intelligence quotient lower than 70, associated with functional deficit in adaptive behavior, such as daily-living skills, social skills and communication." *(TPD Reference, p831)*
+> **Mental retardation (TPD4):** "an overall intelligence quotient lower than 70, associated with functional deficit in adaptive behavior, such as daily-living skills, social skills and communication." *(TPD4 Reference, p894)*
 
 > **Mental retardation, American Academy on mental deficiency (TOP):** "significantly subaverage intellectual functioning, existing concurrently with deficit in adaptive behavior and manifested during the developmental period." *(TOP Reference, p545)*
 
@@ -67160,7 +67170,7 @@ Draw the **route**: parking space, ramp, door, corridor and operatory, with one 
 
 > **Learning disability (TOP):** "The term is applied to children who exhibit a disorder in one or more of the basic psychological processes, involved in understanding or using spoken or written language." *(TOP Reference, p548)*
 
-### Terminology *(TPD Reference, p831)*
+### Terminology *(TPD4 Reference, p894)*
 * Mental retardation and **intellectual disability** are synonymous. In **2007** the American Academy of Mental Retardation became the American Association of Intellectual and Developmental Disability.
 * It may be **syndromic** (with dysmorphisms, easily recognized) or **nonsyndromic** (often idiopathic, hard to recognize).
 * In infants and preschoolers without clear evidence, diagnose **developmental delay**. Under **2 years** do not diagnose MR unless the deficits are severe.
@@ -67168,9 +67178,9 @@ Draw the **route**: parking space, ramp, door, corridor and operatory, with one 
 
 #### 2. IQ: Formula, Tests and Levels
 
-**IQ = (Mental age / Chronological age) x 100** *(TPD p832; TOP p545)*. Capute: below 70, two or more standard deviations from a mean of 100 *(TPD p832)*.
+**IQ = (Mental age / Chronological age) x 100** *(TPD4 p894; TOP p545)*. Capute: below 70, two or more standard deviations from a mean of 100 *(TPD4 p894)*.
 
-### Tests *(TPD Reference, p832)*
+### Tests *(TPD4 Reference, p894)*
 
 | Test | Used for |
 | :--- | :--- |
@@ -67179,7 +67189,7 @@ Draw the **route**: parking space, ramp, door, corridor and operatory, with one 
 | **Wechsler intelligence scale** | Chronological age 6 to 17 years |
 | **Wechsler adult intelligence scale** | 16 years and older |
 
-### Old Three Levels *(TPD Reference, p831)*
+### Old Three Levels *(TPD4 Reference, p894)*
 
 | Term as printed | Development equal to |
 | :--- | :--- |
@@ -67191,9 +67201,9 @@ Draw the **route**: parking space, ramp, door, corridor and operatory, with one 
 
 ### Levels in the Two Books
 
-| Level | IQ, TPD p834 | IQ, TOP p545 | Practical description (TOP p545) |
+| Level | IQ, TPD4 p896 | IQ, TOP p545 | Practical description (TOP p545) |
 | :--- | :--- | :--- | :--- |
-| **Borderline** | 70-80 | 70-79 (Table 11.2) | Slow learner (TPD) |
+| **Borderline** | 70-80 | 70-79 (Table 11.2) | Slow learner (TPD4) |
 | **Mild (educable)** | 55-70 | 52-68 | Educable in special classes |
 | **Moderate (trainable)** | 40-55 | 36-51 | Trainable; self help skills; sheltered workshop employment |
 | **Severe** | 25-40 | 20-35 | Ability limited to simple language, self help skills |
@@ -67214,7 +67224,7 @@ Draw the **route**: parking space, ramp, door, corridor and operatory, with one 
 
 #### 3. Level and Clinical Features by Age
 
-*(Table on TPD Reference, p834; read from the page image)*
+*(Table on TPD4 Reference, p896; read from the page image)*
 
 | Level (IQ) | 0-6 years | 6-21 years | 21 years and over |
 | :--- | :--- | :--- | :--- |
@@ -67224,7 +67234,7 @@ Draw the **route**: parking space, ramp, door, corridor and operatory, with one 
 | **Mild (55-70)** | Often not noticed as retarded; slow walking | Educable class; arithmetic and reading till 6th grade level; can be guided towards social conformity | Social and vocational skills; may need support under stress |
 | **Borderline (70-80)** | Not detected as slow until 1st grade; physical stages slightly below average | Slow learners; academic skills till 8th grade level; can conform socially | Social and vocational skills; less guidance |
 
-[NOTE] TPD prints "confirm to daily" and "confirm socially"; "conform" is the probable reading, and "routine" is added.
+[NOTE] TPD4 prints "confirm to daily" and "confirm socially"; "conform" is the probable reading, and "routine" is added.
 
 
 #### 4. Etiology and Clinical Manifestations
@@ -67240,9 +67250,9 @@ MR affects more children than any other congenital disease *(TOP p545)*.
 | Fetal alcohol syndrome | Hypoxia, anoxia | Post immunization encephalopathy (TOP) |
 | Prenatal unknown cause | Hypoglycemia | Malnutrition (TOP) |
 
-*(Table 70.1, TPD p832; Table 11.3, TOP p546)*
+*(Table 70.1, TPD4 p894; Table 11.3, TOP p546)*
 
-### Clinical Manifestations Printed under Mental Retardation *(TPD Reference, p832)*
+### Clinical Manifestations Printed under Mental Retardation *(TPD4 Reference, p894)*
 1. Tensely reclined head, abnormal behavior and poor mobility.
 2. Retained primitive reflexes and delayed milestones.
 3. Increased tone in limbs and persistent fisting.
@@ -67250,12 +67260,12 @@ MR affects more children than any other congenital disease *(TOP p545)*.
 5. A typical picture of abnormal body movement develops as the child grows.
 6. Infants are first hypotonic; those whose tone increases develop **spasticity**, seen in at least 70 to 80 percent of CP children.
 
-[NOTE] These six points describe cerebral palsy, although TPD prints them under mental retardation. Quote them in a cerebral palsy answer.
+[NOTE] These six points describe cerebral palsy, although TPD4 prints them under mental retardation. Quote them in a cerebral palsy answer.
 
 
 #### 5. Oral Manifestations
 
-### TPD Reference *(p832-833)*
+### TPD4 Reference *(p894-895)*
 * **Caries:** advanced baby-bottle tooth decay, medication-induced decay, "placating" tooth decay, altered salivary flow, cariogenic and soft diet.
 * **Loss of tooth structure and extraction:** affect speech; loss of space maintenance causes significant malocclusion, abnormal jaw development, altered mastication, poor esthetics.
 * **Hygiene:** plaque and gingivitis, calculus at early ages, intense halitosis from food remnants.
@@ -67271,19 +67281,19 @@ Anomalies of facial structures, eruption time, sequence and number; malocclusion
 
 #### 6. Dental Management in Mental Retardation
 
-First assess the mental level, to gauge the cooperation to expect *(TOP p545)*. Expect short attention span, restlessness, hyperactivity and erratic emotional behavior *(TPD p833; TOP p546)*.
+First assess the mental level, to gauge the cooperation to expect *(TOP p545)*. Expect short attention span, restlessness, hyperactivity and erratic emotional behavior *(TPD4 p895; TOP p546)*.
 
-1. Brief **tour of the office**; introduce the patient and family to the staff *(TPD p833)*.
-2. Allow a **favorite item** (stuffed animal, blanket, toy) *(TPD p833)*.
-3. Be repetitive; speak slowly in simple terms *(TPD p833)*.
-4. Keep any alternative communication system (picture board, electronic device) at hand *(TPD p833)*.
+1. Brief **tour of the office**; introduce the patient and family to the staff *(TPD4 p895)*.
+2. Allow a **favorite item** (stuffed animal, blanket, toy) *(TPD4 p895)*.
+3. Be repetitive; speak slowly in simple terms *(TPD4 p895)*.
+4. Keep any alternative communication system (picture board, electronic device) at hand *(TPD4 p895)*.
 5. **One instruction at a time** *(both)*.
-6. Reward with compliments after each procedure *(TPD p833)*.
+6. Reward with compliments after each procedure *(TPD4 p895)*.
 7. Listen actively; watch gestures and verbal requests *(both)*.
-8. Invite the parent into the operatory *(TPD p833)*.
+8. Invite the parent into the operatory *(TPD4 p895)*.
 9. **Short** appointments, **early in the day** *(both)*.
-10. Progress gradually to difficult procedures, e.g. anesthesia and restorations *(TPD p833)*.
-11. Give a summary of findings and recommendations to the patient or caregiver, and to the physician when appropriate *(TPD p833)*.
+10. Progress gradually to difficult procedures, e.g. anesthesia and restorations *(TPD4 p896)*.
+11. Give a summary of findings and recommendations to the patient or caregiver, and to the physician when appropriate *(TPD4 p896)*.
 12. **TSD and TLC** in mild cases, **sedation** in moderate cases *(TOP p546)*. TLC is tender loving care.
 13. A blend of **kindness and firmness** *(TOP p546)*.
 14. **General anesthesia** where cooperation cannot be achieved or rehabilitation is extensive *(TOP p546)*.
@@ -67344,11 +67354,11 @@ Excludes learning problems from visual, hearing or motor handicap, mental retard
 
 #### 9. High-Yield Viva Pearls & Rapid Review
 
-* **IQ 70** is the line; **95, 3, 2** are the Down's percentages *(TPD p831; TOP p546)*.
+* **IQ 70** is the line; **95, 3, 2** are the Down's percentages *(TPD4 p894; TOP p546)*.
 * **Catch question:** caries in Down's syndrome? Low; periodontal disease is severe and early *(TOP p547)*.
 * **Catch question:** a child of 8 years with a mental age of 4? IQ 50, moderate (worked example, extra).
-* **Catch question:** can you label a one year old as mentally retarded? Use developmental delay unless deficits are severe *(TPD p831)*.
-* **Catch question:** which syndrome bites the fingers? Lesch-Nyhan *(TPD p833)*.
+* **Catch question:** can you label a one year old as mentally retarded? Use developmental delay unless deficits are severe *(TPD4 p894)*.
+* **Catch question:** which syndrome bites the fingers? Lesch-Nyhan *(TPD4 p895)*.
 
 
 #### 10. Must-Draw Diagram: IQ Scale and the Face in Down's Syndrome
@@ -67358,7 +67368,7 @@ Draw the **IQ scale** with both sets of cut-offs, and a **front face** in Down's
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Mental Retardation versus Learning Disability (TPD p831; TOP p545, p548)
+##### Mental Retardation versus Learning Disability (TPD4 p894; TOP p545, p548)
 
 | Feature | Mental retardation | Learning disability |
 | --- | --- | --- |
@@ -67368,9 +67378,9 @@ Draw the **IQ scale** with both sets of cut-offs, and a **front face** in Down's
 | Cooperation | Depends on mental level | Most accept care willingly |
 
 
-##### IQ Ranges: TPD versus TOP (TPD p834; TOP p545)
+##### IQ Ranges: TPD4 versus TOP (TPD4 p896; TOP p545)
 
-| Level | TPD Reference | TOP Reference |
+| Level | TPD4 Reference | TOP Reference |
 | --- | --- | --- |
 | Mild | 55-70 | 52-68 |
 | Moderate | 40-55 | 36-51 |
@@ -67383,15 +67393,15 @@ Draw the **IQ scale** with both sets of cut-offs, and a **front face** in Down's
 
 
 ### High-Yield Viva Voce Pearls
-- Define mental retardation, AAMD. (Answer: Subaverage general intellectual functioning which originates during the developmental period and is associated with impairment in adaptive behavior [TPD p831].)
-- Formula for IQ? (Answer: Mental age divided by chronological age, times 100 [TPD p832; TOP p545].)
-- Below what IQ is mental retardation diagnosed? (Answer: 70 [TPD p831].)
-- IQ range of mild mental retardation? (Answer: 55-70 in TPD, 52-68 in TOP [TPD p834; TOP p545].)
-- Which level is trainable? (Answer: Moderate [TPD p834; TOP p545].)
-- Which IQ test is for a mental age below two years? (Answer: Cattell infant intelligence scale [TPD p832].)
-- Wechsler scale is for which age? (Answer: Six to seventeen years; the adult scale from sixteen [TPD p832].)
-- Three prenatal causes? (Answer: Genetic disorders, maternal and fetal infections, fetal alcohol syndrome [TPD p832].)
-- Which syndrome shows self-biting of the digits? (Answer: Lesch-Nyhan syndrome [TPD p833].)
+- Define mental retardation, AAMD. (Answer: Subaverage general intellectual functioning which originates during the developmental period and is associated with impairment in adaptive behavior [TPD4 p894].)
+- Formula for IQ? (Answer: Mental age divided by chronological age, times 100 [TPD4 p894; TOP p545].)
+- Below what IQ is mental retardation diagnosed? (Answer: 70 [TPD4 p894].)
+- IQ range of mild mental retardation? (Answer: 55-70 in TPD4, 52-68 in TOP [TPD4 p896; TOP p545].)
+- Which level is trainable? (Answer: Moderate [TPD4 p896; TOP p545].)
+- Which IQ test is for a mental age below two years? (Answer: Cattell infant intelligence scale [TPD4 p894].)
+- Wechsler scale is for which age? (Answer: Six to seventeen years; the adult scale from sixteen [TPD4 p894].)
+- Three prenatal causes? (Answer: Genetic disorders, maternal and fetal infections, fetal alcohol syndrome [TPD4 p894].)
+- Which syndrome shows self-biting of the digits? (Answer: Lesch-Nyhan syndrome [TPD4 p895].)
 - Chromosomal cause of Down's syndrome? (Answer: Trisomy 21 in 95 percent, translocation 3, mosaicism 2 [TOP p546].)
 - What are Brushfield's spots? (Answer: Spots on the iris in a ring concentric with the pupil [TOP p547].)
 - Which teeth are commonly missing in Down's syndrome? (Answer: Third molars and maxillary lateral incisors [TOP p547].)
@@ -67399,7 +67409,7 @@ Draw the **IQ scale** with both sets of cut-offs, and a **front face** in Down's
 - Why is periodontal disease severe in Down's syndrome? (Answer: Poor hygiene and tooth form, with decreased humoral response, reduced chemotaxis and impaired phagocytosis [TOP p547].)
 - Pulp therapy of a primary tooth in Down's syndrome with a heart defect? (Answer: Contraindicated because of the risk of bacteremia [TOP p548].)
 - Incidence of learning disability? (Answer: 3 to 15 percent, four times more in males [TOP p548].)
-- Best time to treat a child with mental retardation? (Answer: Early in the day, in a short visit [TPD p833; TOP p546].)
+- Best time to treat a child with mental retardation? (Answer: Early in the day, in a short visit [TPD4 p895; TOP p546].)
 
 
 ---
@@ -67409,13 +67419,13 @@ Draw the **IQ scale** with both sets of cut-offs, and a **front face** in Down's
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
 
 ### High-Yield Key Points
-- Nonprogressive disorder of the motor centers and pathways of the developing brain (TPD p833; TOP p548).
-- Four P's of etiology: prenatal, perinatal, postnatal, prematurity (TPD p834).
-- Spastic: cerebral cortex, 60 to 70 percent. Athetosis: basal ganglion, 25 percent (TOP 15). Ataxia: cerebellum, 10 percent (TOP 5) (TPD p834-835; TOP p549).
-- Persistent reflexes: asymmetric tonic neck, tonic labyrinthine, startle (TPD p835; TOP p549).
-- Spastic: Class II division 2 in 75%, unilateral crossbite. Athetoid: Class II division 1, high narrow palate, bruxism (TPD p834-835; TOP p550).
-- Treat in the wheelchair, stabilize the head, back slightly elevated, rubber dam (TPD p836; TOP p550).
-- Radiographs: 45 degree oblique head plate and reverse bite wing (TPD p833, p836).
+- Nonprogressive disorder of the motor centers and pathways of the developing brain (TPD4 p896; TOP p548).
+- Four P's of etiology: prenatal, perinatal, postnatal, prematurity (TPD4 p897).
+- Spastic: cerebral cortex, 60 to 70 percent. Athetosis: basal ganglion, 25 percent (TOP 15). Ataxia: cerebellum, 10 percent (TOP 5) (TPD4 p897-898; TOP p549).
+- Persistent reflexes: asymmetric tonic neck, tonic labyrinthine, startle (TPD4 p898; TOP p549).
+- Spastic: Class II division 2 in 75%, unilateral crossbite. Athetoid: Class II division 1, high narrow palate, bruxism (TPD4 p897-898; TOP p550).
+- Treat in the wheelchair, stabilize the head, back slightly elevated, rubber dam (TPD4 p898; TOP p550).
+- Radiographs: 45 degree oblique head plate and reverse bite wing (TPD4 p896, p899).
 
 > [!TIP]
 > **Clinical Pearl:** The movements are involuntary and anxiety makes them worse. Support the head, warn before each stimulus, and tie floss to every small object you place in the mouth.
@@ -67429,23 +67439,23 @@ Draw the **IQ scale** with both sets of cut-offs, and a **front face** in Down's
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What is cerebral palsy? How do you manage the dental treatment for such patients? (questionnaire item 5, *TPD Reference, p848*)
+* **Long Essay (15 Marks):** What is cerebral palsy? How do you manage the dental treatment for such patients? (questionnaire item 5, *TPD4 Reference, p910*)
 * **Short Notes (5 Marks each):** (a) Types of cerebral palsy (*TOP p553*); (b) Oral manifestations of cerebral palsy (*TOP p553*); (c) Home dental care; (d) Persistent neonatal reflexes.
 * **Brief Answers (2 Marks each):** (1) Four P's; (2) Athetosis; (3) Rumination, pouching and pica; (4) Radiographic techniques; (5) Monoplegia and paraplegia.
 
 ### Formal Verbatim Definitions
-> **Cerebral palsy, Nelson (TPD):** "a group of non progressive disorders resulting from malfunctioning of the motor centers and pathways of the brain." *(TPD Reference, p833)*
+> **Cerebral palsy, Nelson (TPD4):** "a group of nonprogressive disorders resulting from malfunctioning of the motor centers and pathways of the brain." *(TPD4 Reference, p896)*
 
-> **Cerebral palsy, American Academy for Cerebral Palsy and Developmental Medicine (TPD):** "a group of disorders of the development of movement and posture, causing activity limitations that are attributed to non-progressive disturbances that occurred in the developing fetal or infant brain. The motor disorders of cerebral palsy are often accompanied by disturbances of sensation, cognition, and communication perception and/or by a seizure disorder." *(TPD Reference, p833)*
+> **Cerebral palsy, American Academy for Cerebral Palsy and Developmental Medicine (TPD4):** "a group of disorders of the development of movement and posture, causing activity limitations that are attributed to nonprogressive disturbances that occurred in the developing fetal or infant brain. The motor disorders of CP are often accompanied by disturbances of sensation, cognition, and communication perception and/or by a seizure disorder." *(TPD4 Reference, p896)*
 
 > **Cerebral palsy (TOP):** "a non-progressive lesion which occurs in the developing brain before, during or after birth, leaving the child with a variety of neurological problems." *(TOP Reference, p548)*
 
-**Course:** generally nonfatal and noncurable, but amenable to education, therapy and training *(TPD p833)*. *TOP (p548)* says 50% of these children die in infancy or require institutional care. **Incidence:** about 1 in 200 live births *(TOP p548)*.
+**Course:** generally nonfatal and noncurable, but amenable to education, therapy and training *(TPD4 p896)*. *TOP (p548)* says 50% of these children die in infancy or require institutional care. **Incidence:** about 1 in 200 live births *(TOP p548)*.
 
 
 #### 2. Etiology
 
-**Four P's** *(TPD Reference, p834)*
+**Four P's** *(TPD4 Reference, p897)*
 
 | Prenatal | Perinatal | Postnatal | Prematurity |
 | :--- | :--- | :--- | :--- |
@@ -67465,17 +67475,17 @@ Draw the **IQ scale** with both sets of cut-offs, and a **front face** in Down's
 | **Paraplegia** | Both legs only |
 | **Quadriplegia** | All four limbs |
 
-*TPD (p835, Fig. 70.2)* groups them as **partial involvement** (hemiplegia, diplegia, both spastic) and **total body involvement** (quadriplegia, dyskinetic - athetoid and dystonic - and ataxic).
+*TPD4 (p898, Fig. 70.2)* groups them as **partial involvement** (hemiplegia, diplegia, both spastic) and **total body involvement** (quadriplegia, dyskinetic - athetoid and dystonic - and ataxic).
 
 ### By Neuromuscular Involvement
 
 | Type | Frequency | Lesion | Hallmark |
 | :--- | :--- | :--- | :--- |
-| **Spastic** | More than 60-70% (TPD p834); 70% (TOP p549) | Cerebral cortex | Increased tone, stiffness, flexion deformity |
-| **Athetosis** | About 25% (TPD p834); 15% (TOP p549) | Basal ganglion | Slow, writhing involuntary movement; choreoathetosis if quick and jerky |
-| **Ataxia** | 10% (TPD p835); 5% (TOP p549) | Cerebellum | Loss of balance, staggering gait |
-| **Rigidity** | 5% (TPD p835) | Basal ganglion | Constant rigidity; resistance to flexor and extensor movements |
-| **Tremors** | About 5% (TPD p835) | **Cerebellum (TPD p835); basal ganglia (TOP p549)** | Repetitive, rhythmic involuntary contractions |
+| **Spastic** | More than 60-70% (TPD4 p897); 70% (TOP p549) | Cerebral cortex | Increased tone, stiffness, flexion deformity |
+| **Athetosis** | About 25% (TPD4 p897); 15% (TOP p549) | Basal ganglion | Slow, writhing involuntary movement; choreoathetosis if quick and jerky |
+| **Ataxia** | 10% (TPD4 p898); 5% (TOP p549) | Cerebellum | Loss of balance, staggering gait |
+| **Rigidity** | 5% (TPD4 p898) | Basal ganglion | Constant rigidity; resistance to flexor and extensor movements |
+| **Tremors** | About 5% (TPD4 p898) | **Cerebellum (TPD4 p898); basal ganglia (TOP p549)** | Repetitive, rhythmic involuntary contractions |
 | **Mixed** | About 10% (both) | More than one | E.g. mixed spastic-athetoid quadriplegia |
 
 [NOTE] The books differ on the frequency of athetosis and ataxia and on the site of tremors. Quote the source you use.
@@ -67483,40 +67493,40 @@ Draw the **IQ scale** with both sets of cut-offs, and a **front face** in Down's
 
 #### 4. Features of Each Type
 
-### Spastic *(TPD p834; TOP p549)*
+### Spastic *(TPD4 p897; TOP p549)*
 * Antigravity muscles stay contracted and antagonists lengthen: **flexion deformities**, particularly in large joints.
 * Limited control of neck muscles, "**head roll**". Trunk and intraoral muscles are also poorly controlled *(TOP)*.
 * Increased deep tendon and stretch reflexes; muscles hyperirritable with exaggerated contraction when stimulated *(TOP)*.
 * Foot and leg flexed and rotated: limping gait with **circumduction** *(TOP)*.
-* Spastic quadriplegia is often associated with convulsions and mental retardation *(TPD)*.
+* Spastic quadriplegia is often associated with convulsions and mental retardation *(TPD4)*.
 * Impaired chewing, swallowing and speech; hypertonic facial and orbicular muscles; slow jaw movement; spastic tongue thrust; drooling.
 * Constricted arches; **Class II, Division II (75%)**, usually with unilateral posterior crossbite.
 
-### Athetosis *(TPD p834-835; TOP p549)*
+### Athetosis *(TPD4 p897-898; TOP p549)*
 * Excessive head movement, or head drawn back with a bull-type neck. TOP: neck hypertonic, mouth open, tongue protruded.
 * Most often **not** associated with convulsions or mental retardation.
 * **Perioral muscles hypotonic** with mouth breathing; bruxism; grimacing and drooling; tongue between teeth and lips.
 * Uncontrolled jaw movements cause abrupt closing of the jaw or severe bruxism *(TOP)*. Generalized delay in motor development; dysphagia, speech difficulty *(TOP)*.
 * High, narrow palatal vault; **Class II, Division I**. Poor swallowing and sucking.
 
-### Ataxia *(TPD p835; TOP p549)*
+### Ataxia *(TPD4 p898; TOP p549)*
 * Lack of positional sensation, poor proprioception; staggering gait; difficulty in grasping objects.
-* No muscular involvement (TPD); involved muscles unable to contract completely (TOP).
+* No muscular involvement (TPD4); involved muscles unable to contract completely (TOP).
 * Visual organs may be involved; slow, tremor-like head movement; hypotonic orbicular muscles; grimacing and drooling.
 
-### Rigidity *(TPD p835; TOP p549)*
+### Rigidity *(TPD4 p898; TOP p549)*
 * Voluntary movements slow and stiff; resistance to passive movement.
 
 
 #### 5. General Clinical Manifestations
 
-**Neonatal reflexes persist** in cerebral palsy. TPD prints the reason as "the subcortical dominance of the infant's behavior is suppressed by higher centers"; normally higher centers do suppress it, and in cerebral palsy this fails (extra). Three to recognize *(TPD p835; TOP p549)*:
+**Neonatal reflexes persist** in cerebral palsy. TPD4 prints the reason as "the subcortical dominance of the infant's behavior is suppressed by higher centers of nervous system"; normally higher centers do suppress it, and in cerebral palsy this fails (extra). Three to recognize *(TPD4 p898; TOP p549)*:
 
 1. **Asymmetric tonic neck reflex**
 2. **Tonic labyrinthine reflex**
 3. **Startle reflex**
 
-Other manifestations *(TPD p835)*: abnormal muscle tone, delayed milestones, no control over movements, muscle weakness, spasticity and loss of coordination, retained primitive reflexes, poor gross and fine motor control, apraxia, impaired cortical sensation, impaired sensation of movement, impaired proprioception, contractual deformities.
+Other manifestations *(TPD4 p898)*: abnormal muscle tone, delayed milestones, no control over movements, muscle weakness, spasticity and loss of coordination, retained primitive reflexes, poor gross and fine motor control, apraxia, impaired cortical sensation, impaired sensation of movement, impaired proprioception, contractual deformities.
 
 Associated defects *(TOP p549)*: mental retardation, seizure disorders, sensory deficits, speech disorders such as dysarthria.
 
@@ -67527,13 +67537,13 @@ Associated defects *(TOP p549)*: mental retardation, seizure disorders, sensory 
 | :--- | :--- |
 | **Caries** | Higher rate: poor hygiene, soft cariogenic food from indulgent parents, enamel hypoplasia *(TOP p549)* |
 | **Periodontal disease** | Great frequency; soft high carbohydrate food; phenytoin hyperplasia *(TOP p550)* |
-| **Erosion** | Gastroesophageal reflux and vomiting *(TPD p836)* |
+| **Erosion** | Gastroesophageal reflux and vomiting *(TPD4 p898)* |
 | **Malocclusion** | Twice as often as average: protruded maxillary anteriors, excessive overjet and overbite, open bite, unilateral crossbite, from disharmony of intraoral and perioral muscles *(TOP p550)* |
 | **Bruxism** | Commonly athetoid: severe attrition, loss of vertical dimension, TMJ disorders *(TOP p550)* |
 | **Trauma** | Especially maxillary anterior teeth *(TOP p550)* |
 | **Saliva** | Excessive drooling, difficulty in swallowing *(TOP p550)* |
 
-### Orofacial Findings by Type *(TPD Reference, p833, p836)*
+### Orofacial Findings by Type *(TPD4 Reference, p895, p898)*
 
 | Spastic | Athetotic | Hypotonic |
 | :--- | :--- | :--- |
@@ -67541,7 +67551,7 @@ Associated defects *(TOP p549)*: mental retardation, seizure disorders, sensory 
 
 *TOP (p550)* adds **anterior open bite** in the athetoid type.
 
-### Damaging Oral Habits *(TPD Reference, p833)*
+### Damaging Oral Habits *(TPD4 Reference, p895)*
 
 | Habit | What it is | Effect |
 | :--- | :--- | :--- |
@@ -67550,39 +67560,39 @@ Associated defects *(TOP p549)*: mental retardation, seizure disorders, sensory 
 | **Pouching** | Food or medicine held between cheek and teeth | Decay |
 | **Pica** | Compulsive eating of nonedible substances: sand, dirt, paint chips | Tooth destruction, soft tissue damage |
 
-Protective oral appliances may combat self-injurious behavior *(TPD p833)*.
+Protective oral appliances may combat self-injurious behavior *(TPD4 p895)*.
 
 
 #### 7. Dental Management
 
-An uninformed dentist may see the patient as uncooperative and refuse treatment *(TPD p836)*. Take a full history and consult the physician; stay calm, friendly and empathetic *(TOP p550)*.
+An uninformed dentist may see the patient as uncooperative and refuse treatment *(TPD4 p898)*. Take a full history and consult the physician; stay calm, friendly and empathetic *(TOP p550)*.
 
-1. **Wheelchair:** treat in it; it may be tipped back into the dentist's lap *(TPD p836; TOP p550)*.
-2. **Transfer:** ask the patient's preference; if none, the **two person lift** *(TPD p836)*.
+1. **Wheelchair:** treat in it; it may be tipped back into the dentist's lap *(TPD4 p898; TOP p550)*.
+2. **Transfer:** ask the patient's preference; if none, the **two person lift** *(TPD4 p898)*.
 3. **Head:** stabilize through all phases *(both)*.
-4. **Body:** midline of the chair, arms and legs close to the body *(TPD)*.
-5. **Back slightly elevated**, to minimize swallowing problems *(both)*. TPD adds "supine position" in brackets.
-6. **Limbs:** check comfort; do not force them into unnatural positions *(TPD)*.
+4. **Body:** midline of the chair, arms and legs close to the body *(TPD4)*.
+5. **Back slightly elevated**, to minimize swallowing problems *(both)*. TPD4 adds "supine position" in brackets.
+6. **Limbs:** check comfort; do not force them into unnatural positions *(TPD4)*.
 7. **Immobilization or restraints** judiciously for flailing extremities *(both)*.
 8. **Jaw:** mouth props and finger splints; patient preference counts; may trigger the gag reflex *(both)*.
 9. **Startle reflex:** no abrupt movement, noise or light without warning *(both)*.
 10. **Gag reflex:** introduce intraoral stimuli slowly *(both)*.
-11. **Radiographs:** **45 degree oblique head plate** and **reverse bite wing** (buccal technique) *(TPD p833, p836)*.
-12. **Rubber dam** highly recommended *(TPD)*; protects from tongue movement; attach **floss** to small objects such as cotton rolls *(TOP)*.
+11. **Radiographs:** **45 degree oblique head plate** and **reverse bite wing** (buccal technique) *(TPD4 p896, p899)*.
+12. **Rubber dam** highly recommended *(TPD4)*; protects from tongue movement; attach **floss** to small objects such as cotton rolls *(TOP)*.
 13. **Local anesthetic** with care and stabilization against sudden movement *(TOP)*.
 14. **Gauze shields** during extraction to avoid aspiration *(TOP)*.
 15. **Premedication** to reduce hypertonicity, involuntary movement and anxiety *(TOP)*.
-16. Work efficiently; less chair time, less muscle fatigue *(TPD)*.
+16. Work efficiently; less chair time, less muscle fatigue *(TPD4)*.
 17. **General anesthesia** as a last resort *(TOP)*.
 18. Permanent restorations and preventive measures *(TOP)*.
 
-### Overall Management Strategy *(TPD Reference, p836)*
+### Overall Management Strategy *(TPD4 Reference, p899)*
 Support growth and nutrition; ophthalmologic therapy by glasses and surgery; dental hygiene; seizure prevention; reflux medication, gastrostomy, antireflux surgery; physical and occupational therapy, adaptive seating, wheeled mobility, orthopedic surgery; oromotor therapy for chewing, swallowing and speech; **botulinum toxin** or **selective dorsal rhizotomy (SDR)** for spasticity and dyskinesia.
 
 
 #### 8. Home Dental Care
 
-*(TPD Reference, p836-837)*
+*(TPD4 Reference, p898-899)*
 
 1. Well-lit location, so that you can look into the mouth.
 2. Always **support the head**, whatever the position.
@@ -67596,11 +67606,11 @@ Support growth and nutrition; ophthalmologic therapy by glasses and surgery; den
 
 #### 9. High-Yield Viva Pearls & Rapid Review
 
-* **Cortex spastic, basal ganglion athetoid, cerebellum ataxic** *(TPD p834-835)*.
-* Spastic **Division 2**, athetoid **Division 1** *(TPD p834-835; TOP p550)*.
-* **Catch question:** which type has a cigar-shaped tongue? Spastic *(TPD p836)*.
-* **Catch question:** which type usually has normal intelligence? Athetoid *(TPD p835; TOP p549)*.
-* **Catch question:** does the brain lesion worsen? No, it is nonprogressive *(TPD p833)*.
+* **Cortex spastic, basal ganglion athetoid, cerebellum ataxic** *(TPD4 p897-898)*.
+* Spastic **Division 2**, athetoid **Division 1** *(TPD4 p897-898; TOP p550)*.
+* **Catch question:** which type has a cigar-shaped tongue? Spastic *(TPD4 p898)*.
+* **Catch question:** which type usually has normal intelligence? Athetoid *(TPD4 p898; TOP p549)*.
+* **Catch question:** does the brain lesion worsen? No, it is nonprogressive *(TPD4 p896)*.
 * **Catch question:** why floss on a cotton roll? So that it can be retrieved if dislodged *(TOP p550)*.
 
 
@@ -67611,12 +67621,12 @@ Draw the **brain** in side view with cortex, basal ganglia and cerebellum shaded
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Spastic versus Athetoid versus Ataxic Cerebral Palsy (TPD p834-836; TOP p549-550)
+##### Spastic versus Athetoid versus Ataxic Cerebral Palsy (TPD4 p897-898; TOP p549-550)
 
 | Feature | Spastic | Athetoid | Ataxic |
 | --- | --- | --- | --- |
 | Lesion | Cerebral cortex | Basal ganglion | Cerebellum |
-| Frequency | 60-70% (TPD); 70% (TOP) | 25% (TPD); 15% (TOP) | 10% (TPD); 5% (TOP) |
+| Frequency | 60-70% (TPD4); 70% (TOP) | 25% (TPD4); 15% (TOP) | 10% (TPD4); 5% (TOP) |
 | Movement | Stiff, flexion deformity | Slow, writhing, involuntary | Staggering, uncoordinated |
 | Perioral muscles | Hypertonic | Hypotonic, mouth breathing | Hypotonic |
 | Tongue | Cigar-shaped, thrust | Wave-like, protruding | Not described |
@@ -67629,24 +67639,24 @@ Draw the **brain** in side view with cortex, basal ganglia and cerebellum shaded
 
 
 ### High-Yield Viva Voce Pearls
-- Define cerebral palsy, Nelson. (Answer: A group of non progressive disorders resulting from malfunctioning of the motor centers and pathways of the brain [TPD p833].)
-- What are the four P's? (Answer: Prenatal, perinatal, postnatal, prematurity [TPD p834].)
-- Commonest type? (Answer: Spastic, more than 60 to 70 percent [TPD p834].)
-- Site of lesion in athetosis? (Answer: Basal ganglion [TPD p834; TOP p549].)
-- Site of lesion in ataxia? (Answer: Cerebellum [TPD p835; TOP p549].)
-- Where do the books place the lesion of tremors? (Answer: Cerebellum in TPD, basal ganglia in TOP [TPD p835; TOP p549].)
+- Define cerebral palsy, Nelson. (Answer: A group of non progressive disorders resulting from malfunctioning of the motor centers and pathways of the brain [TPD4 p896].)
+- What are the four P's? (Answer: Prenatal, perinatal, postnatal, prematurity [TPD4 p897].)
+- Commonest type? (Answer: Spastic, more than 60 to 70 percent [TPD4 p897].)
+- Site of lesion in athetosis? (Answer: Basal ganglion [TPD4 p897; TOP p549].)
+- Site of lesion in ataxia? (Answer: Cerebellum [TPD4 p898; TOP p549].)
+- Where do the books place the lesion of tremors? (Answer: Cerebellum in TPD4, basal ganglia in TOP [TPD4 p898; TOP p549].)
 - What is hemiplegia? (Answer: Involvement of one side of the body [TOP p548].)
-- Three persistent neonatal reflexes? (Answer: Asymmetric tonic neck, tonic labyrinthine, startle [TPD p835].)
-- Malocclusion in spastic cerebral palsy? (Answer: Class II division 2 in 75 percent, usually with unilateral crossbite [TPD p834].)
-- Malocclusion in the athetoid type? (Answer: Class II division 1 with a high narrow palate [TPD p835; TOP p550].)
-- Tongue in spastic cerebral palsy? (Answer: Hypertonic and cigar-shaped [TPD p836].)
-- What is rumination? (Answer: Rechewing, regurgitation and reswallowing of ingested food [TPD p833].)
-- What is pica? (Answer: Compulsive eating of nonedible substances [TPD p833].)
-- Two radiographic techniques for these children? (Answer: 45 degree oblique head plate and reverse bite wing [TPD p836].)
-- Why is the back kept slightly elevated? (Answer: To reduce swallowing problems [TPD p836; TOP p550].)
+- Three persistent neonatal reflexes? (Answer: Asymmetric tonic neck, tonic labyrinthine, startle [TPD4 p898].)
+- Malocclusion in spastic cerebral palsy? (Answer: Class II division 2 in 75 percent, usually with unilateral crossbite [TPD4 p897].)
+- Malocclusion in the athetoid type? (Answer: Class II division 1 with a high narrow palate [TPD4 p897; TOP p550].)
+- Tongue in spastic cerebral palsy? (Answer: Hypertonic and cigar-shaped [TPD4 p898].)
+- What is rumination? (Answer: Rechewing, regurgitation and reswallowing of ingested food [TPD4 p895].)
+- What is pica? (Answer: Compulsive eating of nonedible substances [TPD4 p895].)
+- Two radiographic techniques for these children? (Answer: 45 degree oblique head plate and reverse bite wing [TPD4 p899].)
+- Why is the back kept slightly elevated? (Answer: To reduce swallowing problems [TPD4 p898; TOP p550].)
 - Why gauze shields during extraction? (Answer: To avoid tooth aspiration [TOP p550].)
-- Drug injected for spasticity? (Answer: Botulinum toxin [TPD p836].)
-- When is the first dental evaluation? (Answer: By 12 months, or within 6 months of eruption of the first tooth [TPD p837].)
+- Drug injected for spasticity? (Answer: Botulinum toxin [TPD4 p899].)
+- When is the first dental evaluation? (Answer: By 12 months, or within 6 months of eruption of the first tooth [TPD4 p899].)
 
 
 ---
@@ -67680,7 +67690,7 @@ Draw the **brain** in side view with cortex, basal ganglia and cerebellum shaded
 * **Short Notes (5 Marks each):** (a) Office management of a seizure; (b) Oral manifestations of epilepsy; (c) Tonic-clonic seizure.
 * **Brief Answers (2 Marks each):** (1) Absence seizure; (2) Dilantin hyperplasia; (3) Drug of choice for sedation; (4) Drugs that promote seizures.
 
-*TPD Reference* lists epilepsy only in its classifications (p830-831). This topic is from *TOP Reference, p550-552*.
+*TPD4 Reference* lists epilepsy only in its classifications (p892-894). This topic is from *TOP Reference, p550-552*.
 
 ### Formal Verbatim Definitions
 > **Epilepsy (TOP):** "The epilepsies are a group of disorders characterized by chronic, recurrent, paroxysmal changes in neurolgic function caused by abnormalities in the electrical activity of the brain." *(TOP Reference, p550)*
@@ -67820,13 +67830,13 @@ Draw a **time line** of the tonic-clonic seizure with the dentist's action under
 **Category:** Special Child | **Standard:** Short Note Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- Five subtypes of autism spectrum disorder: autism disorder, Asperger's, Rett's, childhood disintegrative disorder, PDD-NOS (TPD p837).
-- Bleuler used the word autism in 1911; early infantile autism was described in 1944 as printed (TPD p837).
-- Common to all: inability to relate appropriately to people and situations (TPD p837).
+- Five subtypes of autism spectrum disorder: autism disorder, Asperger's, Rett's, childhood disintegrative disorder, PDD-NOS (TPD4 p899).
+- Bleuler used the word autism in 1911; early infantile autism was described in 1944 as printed (TPD4 p899).
+- Common to all: inability to relate appropriately to people and situations (TPD4 p899).
 - TOP: about five in 10,000 births, four times more in boys (TOP p561).
-- Only two-thirds gain some functional speech (TPD p837).
-- No autism-specific oral lesion; caries, bruxism, self-injury and pouching come from behavior (TPD p838).
-- Consistency, short phrases, positive reinforcement, papoose board, sedation or GA (TPD p838-839; TOP p561).
+- Only two-thirds gain some functional speech (TPD4 p900).
+- No autism-specific oral lesion; caries, bruxism, self-injury and pouching come from behavior (TPD4 p900).
+- Consistency, short phrases, positive reinforcement, papoose board, sedation or GA (TPD4 p901; TOP p561).
 
 > [!TIP]
 > **Clinical Pearl:** Change nothing. The same chair, the same nurse and the same order of steps calm an autistic child more than any words.
@@ -67841,46 +67851,46 @@ Draw a **time line** of the tonic-clonic seizure with the dentist's action under
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the features of childhood autism and the dental management of an autistic child.
-* **Short Notes (5 Marks each):** (a) Write a note on autism (questionnaire item 6, *TPD Reference, p848*); (b) Theories of autism; (c) Dental findings of an autistic child.
+* **Short Notes (5 Marks each):** (a) Write a note on autism (questionnaire item 6, *TPD4 Reference, p910*); (b) Theories of autism; (c) Dental findings of an autistic child.
 * **Brief Answers (2 Marks each):** (1) Refrigerator mother theory; (2) Early signs of autism; (3) Rewards in behavior modification; (4) Papoose board; (5) Subtypes of ASD.
 
 ### Formal Verbatim Definitions
-> **Autistic disorder (TPD):** "a pervasive developmental disorder defined behaviorally as a syndrome consisting of abnormal development of social skills (withdrawal, lack of interest in peers), limitations in the use of interactive language (speech as well as nonverbal communication), and sensorimotor deficits (inconsistent responses to environmental stimuli)." *(TPD Reference, p837)*
+> **Autistic disorder (TPD4):** "a pervasive developmental disorder defined behaviorally as a syndrome consisting of abnormal development of social skills (withdrawal, lack of interest in peers), limitations in the use of interactive language (speech as well as nonverbal communication), and sensorimotor deficits (inconsistent responses to environmental stimuli)." *(TPD4 Reference, p899)*
 
 > **Autism (TOP):** "Autism is a severely incapacitating disturbance of mental and emotional development that causes problems in learning, communication and relating to others." *(TOP Reference, p561)*
 
-> **Executive function (TPD):** "the ability to maintain an appropriate problem-solving set for attainment of a future goal." *(TPD Reference, p837)*
+> **Executive function (TPD4):** "the ability to maintain an appropriate problem-solving set for attainment of a future goal." *(TPD4 Reference, p899)*
 
 
 #### 2. Subtypes, History and Incidence
 
-**Autism spectrum disorders (ASD)**, often used synonymously with pervasive developmental disorders (PDD), have five subtypes *(TPD Reference, p837)*: autism disorder (AD), Asperger's syndrome, Rett's disorder, childhood disintegrative disorder (CDD), and PDD not otherwise specified (PDD-NOS).
+**Autism spectrum disorders (ASD)**, often used synonymously with pervasive developmental disorders (PDD), have five subtypes *(TPD4 Reference, p899)*: autism disorder (AD), Asperger's syndrome, Rett's disorder, childhood disintegrative disorder (CDD), and PDD not otherwise specified (PDD-NOS).
 
-| Year | Event *(TPD p837)* |
+| Year | Event *(TPD4 p899)* |
 | :--- | :--- |
 | **1801** | Itard described the "wild boy of Aveyron", a violent child without language who related to people as objects |
 | **1911** | Bleuler first used the word "autism" |
-| **1944** | Leo Kanmer (as printed) described early infantile autism |
+| **1944** | Leo Kanner described early infantile autism |
 
-[NOTE] The usual name and year are Leo Kanner, 1943 (extra).
+[NOTE] The 3rd edition printed "Kanmer" *(TPD p837)*; the 4th corrects it. The usual year is 1943 (extra).
 
 **Incidence** *(TOP p561)*: about five in 10,000 births, four times more common in boys; manifests in the first **three years** of life; no known cure. Current figures are far higher (extra).
 
 
 #### 3. Theories and Etiology
 
-### Theories *(TPD Reference, p837)*
+### Theories *(TPD4 Reference, p899)*
 
 | Theory | Idea |
 | :--- | :--- |
-| **Biological deficit** | Postulated by Kanmer (as printed) |
+| **Biological deficit** | Postulated by Kanner |
 | **Refrigerator mother** | Emotionless parenting; **completely discarded** |
 | **Theory of mind** | Child fails to impute mental states to self and others; supported by the unexpected transfer test of false belief, Wimmer and Perner 1983: 80 percent of autistic children failed |
 | **Executive dysfunction** | Planning, impulse control, inhibition, set maintenance, organized search and flexibility are poor; not well understood |
 | **Weak central coherence** | Processes detail piecemeal, not in totality |
 | **Cognitive complexity and control (CCC)** | Hybrid: executive function and theory of mind are related, as both use higher order rules |
 
-### Etiology *(TPD Reference, p837)*
+### Etiology *(TPD4 Reference, p900)*
 No single cause. Lotter pointed to the parents' personalities, attitudes and behavior; a widely held view is an early manifestation of childhood schizophrenia (both as printed; not accepted today, extra).
 
 * **Genetic:** familial tendency; 3 to 8 percent recurrence if one child is affected. Up to 20 interacting genes; chromosomes 2, 7, 15, 16 and 19 suggested; male preponderance suggests an X-linked disorder.
@@ -67894,15 +67904,15 @@ No single cause. Lotter pointed to the parents' personalities, attitudes and beh
 #### 4. Clinical Features
 
 ### Language
-Only **two-thirds** achieve some functional speech; they speak infrequently *(TPD p837-838)*. Mutism, parrot-like repetitious speech, difficulty with the concept of "yes", confusion of personal pronouns *(TOP p561)*.
+Only **two-thirds** achieve some functional speech; they speak infrequently *(TPD4 p899-901)*. Mutism, parrot-like repetitious speech, difficulty with the concept of "yes", confusion of personal pronouns *(TOP p561)*.
 
-### Behavior *(TPD Reference, p838)*
+### Behavior *(TPD4 Reference, p900)*
 * Self sufficient, introvert, want to be left alone; little or no attachment to parents.
 * Relate well to **objects**, e.g. a string of keys or a spinning top, for hours; affection or anger shown with a toy.
 
 *TOP (p561)*: extreme loneliness; obsessive desire for **sameness**; eating disturbances; poor muscle tone and coordination, drooling, hyperactive knee jerk, strabismus, epilepsy. Mental retardation in one-half to two-thirds; seizures appear as they grow older.
 
-### Signs by Age *(Table on TPD Reference, p838)*
+### Signs by Age *(Table on TPD4 Reference, p901)*
 
 | Age | Signs |
 | :--- | :--- |
@@ -67914,7 +67924,7 @@ Only **two-thirds** achieve some functional speech; they speak infrequently *(TP
 
 #### 5. Dental Findings
 
-No known autism-specific oral manifestation. Problems arise from behavior *(TPD Reference, p838)*.
+No known autism-specific oral manifestation. Problems arise from behavior *(TPD4 Reference, p900)*.
 
 | Finding | Reason |
 | :--- | :--- |
@@ -67928,17 +67938,17 @@ No known autism-specific oral manifestation. Problems arise from behavior *(TPD 
 
 #### 6. Dental Management
 
-1. Offer a **tour** of the office; allow comfort items *(TPD p838)*.
-2. First visit short and positive; quiet, nonthreatening approach *(TPD p838)*.
-3. Keep the environment **consistent**; minor changes cause extreme anxiety. Ask the parent how best to deal with the child *(TPD p838)*.
-4. Expect resistance to being held, and hypersensitivity to loud noise, sudden movement and touch *(TPD p838)*.
-5. Eye contact is difficult; tantrums, aggressive or destructive behavior *(TPD p839)*.
-6. Invite the child to sit **alone** in the chair first *(TPD p839)*.
-7. Direct, short phrases; calm voice *(TPD p839)*.
-8. Begin with the **fingers only**; keep the light out of the eyes *(TPD p839)*.
-9. **Behavior modification** (Lovoos): the key is **positive reinforcement**. Early reward: sweet food. Later: **social reward**, a pat on the back or a hug *(TPD p839)*.
+1. Offer a **tour** of the office; allow comfort items *(TPD4 p901)*.
+2. First visit short and positive; quiet, nonthreatening approach *(TPD4 p901)*.
+3. Keep the environment **consistent**; minor changes cause extreme anxiety. Ask the parent how best to deal with the child *(TPD4 p901)*.
+4. Expect resistance to being held, and hypersensitivity to loud noise, sudden movement and touch *(TPD4 p901)*.
+5. Eye contact is difficult; tantrums, aggressive or destructive behavior *(TPD4 p901)*.
+6. Invite the child to sit **alone** in the chair first *(TPD4 p901)*.
+7. Direct, short phrases; calm voice *(TPD4 p901)*.
+8. Begin with the **fingers only**; keep the light out of the eyes *(TPD4 p901)*.
+9. **Behavior modification** (Lovoos): the key is **positive reinforcement**. Early reward: sweet food. Later: **social reward**, a pat on the back or a hug *(TPD4 p901)*.
 10. **TSD** with a patient, slow approach *(TOP p561)*.
-11. Moderate pressure calms some: **papoose board** *(TPD p839)* or pedi-wrap *(TOP p561)*.
+11. Moderate pressure calms some: **papoose board** *(TPD4 p901)* or pedi-wrap *(TOP p561)*.
 12. Preoperative sedation with muscle relaxants, nitrous oxide-oxygen *(TOP p561)*; **general anesthesia** for extensive treatment *(both)*.
 13. Psychotherapy and **family counselling** *(TOP p561)*.
 14. Phenytoin therapy may lead to gingival changes *(TOP p561)*.
@@ -67946,11 +67956,11 @@ No known autism-specific oral manifestation. Problems arise from behavior *(TPD 
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* Milestones that fail: **12 months babble, 16 months word, 24 months phrase** *(TPD p838)*.
-* **Catch question:** which theory of autism is discarded? Refrigerator mother *(TPD p837)*.
-* **Catch question:** does autism have its own oral lesion? No *(TPD p838)*.
-* **Catch question:** what does the autistic child relate to? Objects, not persons *(TPD p838)*.
-* **Catch question:** what if sweets are the only reward that works? Use them early, then change to social rewards *(TPD p839)*.
+* Milestones that fail: **12 months babble, 16 months word, 24 months phrase** *(TPD4 p901)*.
+* **Catch question:** which theory of autism is discarded? Refrigerator mother *(TPD4 p899)*.
+* **Catch question:** does autism have its own oral lesion? No *(TPD4 p901)*.
+* **Catch question:** what does the autistic child relate to? Objects, not persons *(TPD4 p900)*.
+* **Catch question:** what if sweets are the only reward that works? Use them early, then change to social rewards *(TPD4 p901)*.
 
 
 #### 8. Must-Draw Diagram: Red Flags and Chairside Plan
@@ -67960,7 +67970,7 @@ Draw a **time line** from birth to 24 months with the red flags, and below it th
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Autism versus Mental Retardation in the Chair (TPD p831-833, p837-839)
+##### Autism versus Mental Retardation in the Chair (TPD4 p894-895, p899-901)
 
 | Feature | Autism | Mental retardation |
 | --- | --- | --- |
@@ -67975,20 +67985,20 @@ Draw a **time line** from birth to 24 months with the red flags, and below it th
 
 
 ### High-Yield Viva Voce Pearls
-- Five subtypes of ASD? (Answer: Autism disorder, Asperger's, Rett's, childhood disintegrative disorder, PDD-NOS [TPD p837].)
-- Who first used the word autism? (Answer: Bleuler, 1911 [TPD p837].)
-- Symptom common to all autistic children? (Answer: Inability to relate appropriately to people and situations [TPD p837].)
-- What is the refrigerator mother theory? (Answer: Emotionless parenting causes autism; it is completely discarded [TPD p837].)
-- Which test supports the theory of mind? (Answer: Unexpected transfer test of false belief, Wimmer and Perner 1983 [TPD p837].)
-- Recurrence risk in a family? (Answer: 3 to 8 percent [TPD p837].)
-- How many autistic children gain functional speech? (Answer: About two-thirds [TPD p837].)
+- Five subtypes of ASD? (Answer: Autism disorder, Asperger's, Rett's, childhood disintegrative disorder, PDD-NOS [TPD4 p899].)
+- Who first used the word autism? (Answer: Bleuler, 1911 [TPD4 p899].)
+- Symptom common to all autistic children? (Answer: Inability to relate appropriately to people and situations [TPD4 p899].)
+- What is the refrigerator mother theory? (Answer: Emotionless parenting causes autism; it is completely discarded [TPD4 p899].)
+- Which test supports the theory of mind? (Answer: Unexpected transfer test of false belief, Wimmer and Perner 1983 [TPD4 p899].)
+- Recurrence risk in a family? (Answer: 3 to 8 percent [TPD4 p900].)
+- How many autistic children gain functional speech? (Answer: About two-thirds [TPD4 p900].)
 - Sex ratio in TOP? (Answer: Four times more common in boys [TOP p561].)
-- Speech milestone that alerts you at 24 months? (Answer: No 2-word phrases [TPD p838].)
-- Why is caries high? (Answer: Soft sweet food, pouching and difficult brushing [TPD p838].)
-- Key to behavior modification? (Answer: Positive reinforcement [TPD p839].)
-- Example of a social reward? (Answer: A pat on the back or a hug [TPD p839].)
-- Which device gives calming pressure? (Answer: Papoose board or pedi-wrap [TPD p839; TOP p561].)
-- How do you begin the examination? (Answer: Cursory, with only your fingers, light out of the eyes [TPD p839].)
+- Speech milestone that alerts you at 24 months? (Answer: No 2-word phrases [TPD4 p901].)
+- Why is caries high? (Answer: Soft sweet food, pouching and difficult brushing [TPD4 p900].)
+- Key to behavior modification? (Answer: Positive reinforcement [TPD4 p901].)
+- Example of a social reward? (Answer: A pat on the back or a hug [TPD4 p901].)
+- Which device gives calming pressure? (Answer: Papoose board or pedi-wrap [TPD4 p901; TOP p561].)
+- How do you begin the examination? (Answer: Cursory, with only your fingers, light out of the eyes [TPD4 p901].)
 
 
 ---
@@ -67998,13 +68008,13 @@ Draw a **time line** from birth to 24 months with the red flags, and below it th
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
 
 ### High-Yield Key Points
-- Blindness: acuity not above 20/200 in the better eye with correcting lenses, or a visual field of no more than 20 degrees (TPD p839; TOP p553).
-- Blind child: touch, taste and smell in place of tell-show-do (TPD p840; TOP p553).
-- Print for low vision: 16 to 18 point type, simple font, double-spaced (TPD p840).
-- Bowley and Gardner: mild, partial, severe and profound deafness (TPD p840).
-- Conductive: outer ear, eardrum, middle ear. Sensorineural: inner ear or brain (TPD p841).
-- ISO levels: above 25, 40, 55, 70 and 90 dB (TPD p842).
-- Adjust the hearing aid before the handpiece: it amplifies all sounds (TPD p842; TOP p553).
+- Blindness: acuity not above 20/200 in the better eye with correcting lenses, or a visual field of no more than 20 degrees (TPD4 p901; TOP p553).
+- Blind child: touch, taste and smell in place of tell-show-do (TPD4 p903; TOP p553).
+- Print for low vision: 16 to 18 point type, simple font, double-spaced (TPD4 p902).
+- Bowley and Gardner: mild, partial, severe and profound deafness (TPD4 p903).
+- Conductive: outer ear, eardrum, middle ear. Sensorineural: inner ear or brain (TPD4 p903).
+- ISO levels: above 25, 40, 55, 70 and 90 dB (TPD4 p905).
+- Adjust the hearing aid before the handpiece: it amplifies all sounds (TPD4 p905; TOP p553).
 
 > [!TIP]
 > **Clinical Pearl:** The blind child needs your voice before your hand; the deaf child needs your face before your voice. Take off the mask to speak.
@@ -68023,24 +68033,24 @@ Draw a **time line** from birth to 24 months with the red flags, and below it th
 * **Brief Answers (2 Marks each):** (1) Definition of blindness; (2) Prelingual deafness; (3) Cocktail party effect; (4) Hearing aid and handpiece; (5) Ototoxic drugs.
 
 ### Formal Verbatim Definitions
-> **Blindness (TPD):** "a person is considered to be affected by blindness if the visual acuity does not exceed 20/200 in the better eye, with correcting lenses or if the acuity is greater than 20/200 but accompanied by a visual field of no greater than 20 degrees." *(TPD Reference, p839)*. *TOP (p553)* gives the same limits.
+> **Blindness (TPD4):** "a person is considered to be affected by blindness if the visual acuity does not exceed 20/200 in the better eye, with correcting lenses or if the acuity is greater than 20/200 but accompanied by a visual field of no greater than 20°." *(TPD4 Reference, p901)*. *TOP (p553)* gives the same limits.
 
-> **Hearing impairment (TPD):** "Hearing impairment or hard of hearing or deafness refers to conditions in which individuals are fully or partially unable to detect or perceive at least some frequencies of sound which are generally heard by normal people." *(TPD Reference, p840)*
+> **Hearing impairment (TPD4):** "Hearing impairment or hard of hearing or deafness refers to conditions in which individuals are fully or partially unable to detect or perceive at least some frequencies of sound which are generally heard by normal people." *(TPD4 Reference, p903)*
 
-> **Prelingual deafness (TPD):** "Prelingual deafness is hearing impairment that is sustained prior to the acquisition of language, which can occur as a result of a congenital condition or through hearing loss in early infancy." *(TPD Reference, p841)*
+> **Prelingual deafness (TPD4):** "Prelingual deafness is hearing impairment that is sustained prior to the acquisition of language, which can occur as a result of a congenital condition or through hearing loss in early infancy." *(TPD4 Reference, p903)*
 
-> **Postlingual deafness (TPD):** "Postlingual deafness is hearing impairment that is sustained after the acquisition of language, which can occur as a result of disease, trauma, or as a side-effect of a medicine." *(TPD Reference, p841)*
+> **Postlingual deafness (TPD4):** "Postlingual deafness is hearing impairment that is sustained after the acquisition of language, which can occur as a result of disease, trauma, or as a side effect of a medicine." *(TPD4 Reference, p904)*
 
 
 #### 2. Visual Impairment: Nature, Etiology and Dental Problems
 
-Blindness is **not an all-or-none phenomenon**: some patients distinguish images, light or colors, or read large print. **Low vision** differs from legal blindness and interferes with reading, walking unassisted and cooking *(TPD p839)*.
+Blindness is **not an all-or-none phenomenon**: some patients distinguish images, light or colors, or read large print. **Low vision** differs from legal blindness and interferes with reading, walking unassisted and cooking *(TPD4 p901)*.
 
 | Prenatal causes | Postnatal causes |
 | :--- | :--- |
 | Optic atrophy, microphthalmus, cataracts, dermoid and other tumors, toxoplasmosis, syphilis, rubella, developmental abnormalities of the orbit; TB meningitis (TOP) | Trauma, hypertension, premature birth, polycythemia vera, hemorrhagic disorders, leukemia, diabetes mellitus, glaucoma |
 
-*(TPD p839; TOP p553)*
+*(TPD4 p901; TOP p553)*
 
 ### Dental Problems *(TOP Reference, p553)*
 1. Prolonged **immature swallowing** pattern, from reluctance to eat solid food.
@@ -68051,9 +68061,9 @@ Blindness is **not an all-or-none phenomenon**: some patients distinguish images
 
 #### 3. Dental Management of the Visually Impaired Child
 
-A child who once had sight forms visual concepts; one who never had sight needs **more explanation**, and more affection and love early in life. Explain by touch and hearing; reinforce by smell and taste *(TPD Reference, p840)*.
+A child who once had sight forms visual concepts; one who never had sight needs **more explanation**, and more affection and love early in life. Explain by touch and hearing; reinforce by smell and taste *(TPD4 Reference, p902)*.
 
-### Communication Tips *(TPD Reference, p839-840)*
+### Communication Tips *(TPD4 Reference, p901-902)*
 * Audiocassette tapes and **Braille** pamphlets, which also save chair time.
 * Announce exits from and entrances to the operatory; few distractions, no unexpected loud noise.
 * One dentist whenever possible. The patient **cannot see your smile**, so keep a relaxed atmosphere.
@@ -68062,7 +68072,7 @@ A child who once had sight forms visual concepts; one who never had sight needs 
 * Print: **16 to 18 point** or larger, simple font (not thin, italic or fancy), double-spaced, contrasting; yellow or off-white paper has less glare.
 * Clear, concise instructions, slowly; consider alternative ways of presenting information.
 
-### Treatment Steps *(TPD Reference, p840; TOP p553)*
+### Treatment Steps *(TPD4 Reference, p902; TOP p553)*
 1. Determine the **degree** of impairment, e.g. can the patient tell light from dark.
 2. If the companion is not an interpreter, address the patient.
 3. Rapport by verbal and physical reassurance; **no pity**, no reference to an affliction.
@@ -68081,9 +68091,9 @@ A child who once had sight forms visual concepts; one who never had sight needs 
 
 #### 4. Hearing Loss: Classification and Etiology
 
-Often overlooked because it is not obvious. Mild loss causes misunderstood instructions; severe loss brings psychological and social disturbance. **No abnormal dental findings** are associated with hearing *(TPD p840)*. *TOP (p552)*: poor oral hygiene and **hypoplastic teeth** can occur.
+Often overlooked because it is not obvious. Mild loss causes misunderstood instructions; severe loss brings psychological and social disturbance. **No abnormal dental findings** are associated with hearing *(TPD4 p903)*. *TOP (p552)*: poor oral hygiene and **hypoplastic teeth** can occur.
 
-### 1. Level, Bowley and Gardner *(TPD Reference, p840)*
+### 1. Level, Bowley and Gardner *(TPD4 Reference, p903)*
 
 | Level | Meaning |
 | :--- | :--- |
@@ -68092,20 +68102,20 @@ Often overlooked because it is not obvious. Mild loss causes misunderstood instr
 | **Severe** | Difficulty in learning language |
 | **Profound** | Lip reading and manual method |
 
-### 2. Site *(TPD Reference, p841)*
+### 2. Site *(TPD4 Reference, p903)*
 * **Conductive:** outer ear, eardrum or bones of the middle ear do not conduct sound.
 * **Sensorineural:** inner ear, especially the cochlea, or the part of the brain that processes the signals.
 
-### 3. Age of Onset *(TPD Reference, p841)*
+### 3. Age of Onset *(TPD4 Reference, p904)*
 * **Prelingual**, before language; impairs acquiring a spoken language.
 * **Postlingual**, after language; typically gradual, noticed first by family and friends.
 
-### 4. Side *(TPD Reference, p841)*
+### 4. Side *(TPD4 Reference, p904)*
 * **Unilateral** (single sided deafness, SSD): cannot localize sound or separate it from background noise.
 * **Bilateral**.
 * **King-Kopetzky syndrome:** normal hearing tests but cannot process out background noise; also called the cocktail party effect.
 
-### Etiology *(TPD Reference, p842; TOP p552)*
+### Etiology *(TPD4 Reference, p905; TOP p552)*
 
 | Prenatal | Perinatal | Postnatal |
 | :--- | :--- | :--- |
@@ -68118,7 +68128,7 @@ Often overlooked because it is not obvious. Mild loss causes misunderstood instr
 
 #### 5. Implications of Auditory Loss (ISO)
 
-*(Table on TPD Reference, p842)*
+*(Table on TPD4 Reference, p905)*
 
 | ISO (dB) | Disability | Speech comprehension | Psychologic problems in children |
 | :--- | :--- | :--- | :--- |
@@ -68132,22 +68142,22 @@ Often overlooked because it is not obvious. Mild loss causes misunderstood instr
 
 #### 6. Dental Management of the Child with Hearing Loss
 
-1. **Welcome letter** before the first visit, with what will be done and a medical history form *(TPD p841)*.
-2. Let the patient and parent decide **how to communicate**: interpreter, lip reading, sign language, notes *(TPD p841; TOP p552)*.
-3. Learn some basic **sign language** *(TPD)*.
-4. **Face the patient**; speak slowly, naturally, without shouting *(TPD)*, in a normal tone without slang *(TOP p553)*.
-5. History: speech and language ability; age of onset, type, degree and cause; family members affected *(TPD)*.
+1. **Welcome letter** before the first visit, with what will be done and a medical history form *(TPD4 p904)*.
+2. Let the patient and parent decide **how to communicate**: interpreter, lip reading, sign language, notes *(TPD4 p904; TOP p552)*.
+3. Learn some basic **sign language** *(TPD4)*.
+4. **Face the patient**; speak slowly, naturally, without shouting *(TPD4)*, in a normal tone without slang *(TOP p553)*.
+5. History: speech and language ability; age of onset, type, degree and cause; family members affected *(TPD4)*.
 6. Seat the parent where the child can **see** them *(TOP p553)*.
-7. Enhance visibility; watch the expression; hand gestures; write out information *(TPD)*.
-8. Hold the hand, or place a hand on the shoulder, while visual contact is kept *(TPD p842)*.
-9. Explain before you leave the room: without visual contact the child is startled *(TPD p842)*.
-10. Visual aids; let the patient see the instruments *(TPD p842)*.
+7. Enhance visibility; watch the expression; hand gestures; write out information *(TPD4)*.
+8. Hold the hand, or place a hand on the shoulder, while visual contact is kept *(TPD4 p904)*.
+9. Explain before you leave the room: without visual contact the child is startled *(TPD4 p904)*.
+10. Visual aids; let the patient see the instruments *(TPD4 p904)*.
 11. Smile, show confidence, use reassuring gestures and praise *(both)*.
 12. **Adjust the hearing aid before the handpiece is used** *(both)*.
 13. **TSD**, positive reinforcement and **modelling** *(TOP p553)*.
 14. Sedation or general anesthesia for serious behaviour problems *(TOP p553)*.
 
-### Do's and Don'ts of Conversation *(TPD Reference, p842)*
+### Do's and Don'ts of Conversation *(TPD4 Reference, p905)*
 
 | Do | Don't |
 | :--- | :--- |
@@ -68161,11 +68171,11 @@ Often overlooked because it is not obvious. Mild loss causes misunderstood instr
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* Blind: **20/200, 20 degrees** *(TPD p839)*. Deaf: **25, 40, 55, 70, 90 dB** *(TPD p842)*.
-* **Catch question:** is every blind person totally without sight? No, it is not all-or-none *(TPD p839)*.
+* Blind: **20/200, 20 degrees** *(TPD4 p901)*. Deaf: **25, 40, 55, 70, 90 dB** *(TPD4 p905)*.
+* **Catch question:** is every blind person totally without sight? No, it is not all-or-none *(TPD4 p901)*.
 * **Catch question:** which behavior method fails in the blind? The "show" of tell-show-do; use touch, taste and smell *(TOP p553)*.
-* **Catch question:** which syndrome has a normal audiogram but difficulty in noise? King-Kopetzky *(TPD p841)*.
-* **Catch question:** which common antibiotic group is ototoxic? Aminoglycosides *(TPD p842)*.
+* **Catch question:** which syndrome has a normal audiogram but difficulty in noise? King-Kopetzky *(TPD4 p904)*.
+* **Catch question:** which common antibiotic group is ototoxic? Aminoglycosides *(TPD4 p905)*.
 
 
 #### 8. Must-Draw Diagram: Ear and the Decibel Ladder
@@ -68175,7 +68185,7 @@ Draw the **ear** in section with conductive (outer and middle) and sensorineural
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Conductive versus Sensorineural Hearing Loss (TPD p841)
+##### Conductive versus Sensorineural Hearing Loss (TPD4 p903)
 
 | Feature | Conductive | Sensorineural |
 | --- | --- | --- |
@@ -68183,7 +68193,7 @@ Draw the **ear** in section with conductive (outer and middle) and sensorineural
 | Fault | Sound waves are not conducted | Vibrations not converted or signals not processed |
 
 
-##### Blind Child versus Deaf Child in the Chair (TPD p839-842; TOP p552-553)
+##### Blind Child versus Deaf Child in the Chair (TPD4 p901-905; TOP p552-553)
 
 | Feature | Blind child | Deaf child |
 | --- | --- | --- |
@@ -68199,21 +68209,21 @@ Draw the **ear** in section with conductive (outer and middle) and sensorineural
 
 
 ### High-Yield Viva Voce Pearls
-- Define blindness. (Answer: Visual acuity not above 20/200 in the better eye with correcting lenses, or greater acuity with a visual field of no greater than 20 degrees [TPD p839; TOP p553].)
-- Three prenatal causes of blindness? (Answer: Optic atrophy, cataract, rubella [TPD p839].)
+- Define blindness. (Answer: Visual acuity not above 20/200 in the better eye with correcting lenses, or greater acuity with a visual field of no greater than 20 degrees [TPD4 p901; TOP p553].)
+- Three prenatal causes of blindness? (Answer: Optic atrophy, cataract, rubella [TPD4 p901].)
 - Which teeth are often injured in blind children? (Answer: Anterior teeth [TOP p553].)
-- Why keep the eyeglasses on? (Answer: For protection and security [TPD p840].)
-- What size of print for low vision? (Answer: 16 to 18 point or larger [TPD p840].)
-- What replaces tell-show-do in the blind? (Answer: Touch, taste and smell [TPD p840; TOP p553].)
-- Who described four levels of deafness? (Answer: Bowley and Gardner [TPD p840].)
-- What is conductive loss? (Answer: Dysfunction of the outer ear, eardrum or middle ear bones [TPD p841].)
-- What is prelingual deafness? (Answer: Loss sustained before the acquisition of language [TPD p841].)
-- What is the cocktail party effect? (Answer: Inability to process out background noise despite normal tests, King-Kopetzky syndrome [TPD p841].)
-- Perinatal causes of deafness? (Answer: Birth injury, anoxia, erythroblastosis fetalis [TPD p842].)
-- Name ototoxic drugs. (Answer: Aminoglycosides such as streptomycin and kanamycin, aspirin, diuretics [TPD p842; TOP p552].)
-- Speech is not understood even when amplified at what level? (Answer: Above 90 dB, extreme [TPD p842].)
-- Why adjust the hearing aid? (Answer: The handpiece sound is amplified [TPD p842; TOP p553].)
-- Why remove the mask when talking? (Answer: It is a barrier to lip-reading [TPD p842].)
+- Why keep the eyeglasses on? (Answer: For protection and security [TPD4 p903].)
+- What size of print for low vision? (Answer: 16 to 18 point or larger [TPD4 p902].)
+- What replaces tell-show-do in the blind? (Answer: Touch, taste and smell [TPD4 p903; TOP p553].)
+- Who described four levels of deafness? (Answer: Bowley and Gardner [TPD4 p903].)
+- What is conductive loss? (Answer: Dysfunction of the outer ear, eardrum or middle ear bones [TPD4 p903].)
+- What is prelingual deafness? (Answer: Loss sustained before the acquisition of language [TPD4 p903].)
+- What is the cocktail party effect? (Answer: Inability to process out background noise despite normal tests, King-Kopetzky syndrome [TPD4 p904].)
+- Perinatal causes of deafness? (Answer: Birth injury, anoxia, erythroblastosis fetalis [TPD4 p904].)
+- Name ototoxic drugs. (Answer: Aminoglycosides such as streptomycin and kanamycin, aspirin, diuretics [TPD4 p905; TOP p552].)
+- Speech is not understood even when amplified at what level? (Answer: Above 90 dB, extreme [TPD4 p905].)
+- Why adjust the hearing aid? (Answer: The handpiece sound is amplified [TPD4 p905; TOP p553].)
+- Why remove the mask when talking? (Answer: It is a barrier to lip-reading [TPD4 p905].)
 
 
 ---
@@ -68226,9 +68236,9 @@ Draw the **ear** in section with conductive (outer and middle) and sensorineural
 - Congenital heart disease: acyanotic (left-to-right shunt or obstruction) and cyanotic (right-to-left shunt) (TOP p554).
 - Rheumatic fever: 6 to 15 years; Jones criteria (TOP p554-555).
 - Subacute endocarditis is caused by viridans streptococci of the mouth on a damaged valve (TOP p555).
-- 2007 guideline: only high-risk patients need cover (TPD p843).
-- Amoxicillin 50 mg/kg (adult 2 g), single dose, 30 to 60 minutes before (TPD p843).
-- Extraction, scaling and intraligamentary injection need cover; rubber dam, sealant-type and supragingival work do not (TPD p843; TOP p555).
+- 2007 guideline: only high-risk patients need cover (TPD4 p905).
+- Amoxicillin 50 mg/kg (adult 2 g), single dose, 30 to 60 minutes before (TPD4 p906).
+- Extraction, scaling and intraligamentary injection need cover; rubber dam, sealant-type and supragingival work do not (TPD4 p906; TOP p555).
 - Primary tooth pulp therapy is not recommended; extract and give a space maintainer, not a distal shoe (TOP p555).
 
 > [!TIP]
@@ -68244,7 +68254,7 @@ Draw the **ear** in section with conductive (outer and middle) and sensorineural
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Classify heart disease in children and describe the dental management of a child with congenital heart disease.
-* **Short Notes (5 Marks each):** (a) Explain prophylactic antibiotic regimen (questionnaire item 7, *TPD Reference, p848*); (b) Infective endocarditis; (c) Rheumatic fever; (d) Procedures that need prophylaxis.
+* **Short Notes (5 Marks each):** (a) Explain prophylactic antibiotic regimen (questionnaire item 7, *TPD4 Reference, p910*); (b) Infective endocarditis; (c) Rheumatic fever; (d) Procedures that need prophylaxis.
 * **Brief Answers (2 Marks each):** (1) Tetralogy of Fallot; (2) Jones criteria; (3) Dose of amoxicillin for a child; (4) Drug in penicillin allergy; (5) Distal shoe in heart disease.
 
 ### Formal Verbatim Definitions
@@ -68252,12 +68262,12 @@ Draw the **ear** in section with conductive (outer and middle) and sensorineural
 
 > **Infective bacterial endocarditis (TOP):** "A very serious infection characterized by microbial infection of the heart valves or endocardium." *(TOP Reference, p554)*
 
-> **Rheumatic fever (TPD):** "a serious inflammatory disease that occurs as a sequel to pharyngeal fever and is commonly seen in patients less than 40 years of age." *(TPD Reference, p843)*
+> **Rheumatic fever (TPD4):** "a serious inflammatory disease that occurs as a sequel to pharyngeal fever and is commonly seen in patients less than 40 years of age." *(TPD4 Reference, p905)*
 
 
 #### 2. Congenital Heart Disease
 
-Usually from **aberrant embryonic development** of a normal structure, or its failure to progress beyond an early stage *(TPD p843; TOP p554)*.
+Usually from **aberrant embryonic development** of a normal structure, or its failure to progress beyond an early stage *(TPD4 p905; TOP p554)*.
 
 | Feature | Acyanotic, left-to-right shunt | Acyanotic, obstruction | Cyanotic, right-to-left shunt |
 | :--- | :--- | :--- | :--- |
@@ -68272,7 +68282,7 @@ Usually from **aberrant embryonic development** of a normal structure, or its fa
 
 #### 3. Rheumatic Fever
 
-Any age, rare in infancy; most common between **6 and 15 years**. Fatal in the acute stage, or leads to **chronic rheumatic heart disease** from scarring of the valves *(TOP Reference, p554)*. *TPD (p843)*: commonly seen in patients less than 40 years.
+Any age, rare in infancy; most common between **6 and 15 years**. Fatal in the acute stage, or leads to **chronic rheumatic heart disease** from scarring of the valves *(TOP Reference, p554)*. *TPD4 (p905)*: commonly seen in patients less than 40 years.
 
 ### T. Duckett Jones Criteria *(TOP Reference, p555, Table 11.4)*
 
@@ -68300,7 +68310,7 @@ Any age, rare in infancy; most common between **6 and 15 years**. Fatal in the a
 
 #### 5. Antibiotic Prophylaxis: When
 
-### How the Guideline Changed *(TPD Reference, p843-844)*
+### How the Guideline Changed *(TPD4 Reference, p905-906)*
 
 | Point | 1997 | 2007 |
 | :--- | :--- | :--- |
@@ -68308,9 +68318,9 @@ Any age, rare in infancy; most common between **6 and 15 years**. Fatal in the a
 | **When** | 1 hour before | **30 to 60 minutes before** |
 | **First choice** | Amoxicillin | Amoxicillin |
 
-**AAPD (2011):** minimal use of antibiotics to avoid resistance; consider them in underlying cardiac conditions for all procedures that manipulate **gingival tissue**, involve the **periapical area** or **breach oral mucosa**. Also consider noncardiac patients with a compromised immune system: AIDS and HIV, autoimmune disease, post radiotherapy, prolonged steroids, diabetes *(TPD p843-844)*.
+**AAPD (2011):** minimal use of antibiotics to avoid resistance; consider them in underlying cardiac conditions for all procedures that manipulate **gingival tissue**, involve the **periapical area** or **breach oral mucosa**. Also consider noncardiac patients with a compromised immune system: AIDS and HIV, autoimmune disease, post radiotherapy, prolonged steroids, diabetes *(TPD4 p905-906)*.
 
-### Which Procedures *(Table on TPD Reference, p843)*
+### Which Procedures *(Table on TPD4 Reference, p906)*
 
 | Recommended | Not recommended |
 | :--- | :--- |
@@ -68329,7 +68339,7 @@ Any age, rare in infancy; most common between **6 and 15 years**. Fatal in the a
 
 #### 6. Antibiotic Prophylaxis: Regimen
 
-**Single dose, 30 to 60 minutes before the procedure** *(Table on TPD Reference, p843; read from the page image)*
+**Single dose, 30 to 60 minutes before the procedure** *(Table on TPD4 Reference, p906; read from the page image)*
 
 | Situation | Agent | Adults | Children |
 | :--- | :--- | :--- | :--- |
@@ -68364,9 +68374,9 @@ Any age, rare in infancy; most common between **6 and 15 years**. Fatal in the a
 
 #### 8. High-Yield Viva Pearls & Rapid Review
 
-* **50 mg/kg, one dose, 30 to 60 minutes** *(TPD p843)*.
-* **Catch question:** does shedding of a primary tooth need cover? No *(TPD p843)*.
-* **Catch question:** the same needle, two answers? Infiltration no, intraligamentary yes *(TPD p843)*.
+* **50 mg/kg, one dose, 30 to 60 minutes** *(TPD4 p906)*.
+* **Catch question:** does shedding of a primary tooth need cover? No *(TPD4 p906)*.
+* **Catch question:** the same needle, two answers? Infiltration no, intraligamentary yes *(TPD4 p906)*.
 * **Catch question:** why no distal shoe? It lies in tissue, a path for infection (reason is extra) *(TOP p555)*.
 * **Catch question:** a blue child with clubbed fingers? Right-to-left shunt, e.g. tetralogy of Fallot *(TOP p554)*.
 
@@ -68387,7 +68397,7 @@ Draw **two hearts**: left-to-right shunt (acyanotic) and right-to-left shunt (cy
 | Sign | Breathlessness, cardiomegaly | Cyanosis, clubbing, hypoxic spells |
 
 
-##### 1997 versus 2007 Prophylaxis Guideline (TPD p843)
+##### 1997 versus 2007 Prophylaxis Guideline (TPD4 p905)
 
 | Feature | 1997 | 2007 |
 | --- | --- | --- |
@@ -68406,15 +68416,15 @@ Draw **two hearts**: left-to-right shunt (acyanotic) and right-to-left shunt (cy
 - Usual age of rheumatic fever? (Answer: 6 to 15 years [TOP p554].)
 - Organism of subacute endocarditis? (Answer: Viridans streptococci [TOP p555].)
 - What starts subacute endocarditis? (Answer: Transient bacteremia [TOP p555].)
-- Child dose of amoxicillin for prophylaxis? (Answer: 50 mg/kg, single dose [TPD p843].)
-- When is it given? (Answer: 30 to 60 minutes before the procedure [TPD p843].)
-- Child dose of clindamycin in penicillin allergy? (Answer: 20 mg/kg [TPD p843].)
-- Child dose of azithromycin? (Answer: 15 mg/kg [TPD p843].)
-- When is a cephalosporin not given? (Answer: History of anaphylaxis, angioedema or urticaria with penicillins [TPD p843].)
-- Who needs cover after 2007? (Answer: Only high-risk patients [TPD p843].)
-- Which local anesthetic injection needs cover? (Answer: Intraligamentary [TPD p843].)
+- Child dose of amoxicillin for prophylaxis? (Answer: 50 mg/kg, single dose [TPD4 p906].)
+- When is it given? (Answer: 30 to 60 minutes before the procedure [TPD4 p905].)
+- Child dose of clindamycin in penicillin allergy? (Answer: 20 mg/kg [TPD4 p906].)
+- Child dose of azithromycin? (Answer: 15 mg/kg [TPD4 p906].)
+- When is a cephalosporin not given? (Answer: History of anaphylaxis, angioedema or urticaria with penicillins [TPD4 p906].)
+- Who needs cover after 2007? (Answer: Only high-risk patients [TPD4 p905].)
+- Which local anesthetic injection needs cover? (Answer: Intraligamentary [TPD4 p906].)
 - Pulpally involved primary molar in a cardiac child? (Answer: Extract under cover and give a space maintainer, not a distal shoe [TOP p555].)
-- Three procedures not needing cover? (Answer: Rubber dam, impressions, radiographs [TPD p843].)
+- Three procedures not needing cover? (Answer: Rubber dam, impressions, radiographs [TPD4 p906].)
 
 
 ---
@@ -68425,10 +68435,10 @@ Draw **two hearts**: left-to-right shunt (acyanotic) and right-to-left shunt (cy
 
 ### High-Yield Key Points
 - Most common endocrine disease of childhood (TOP p557).
-- Type I: beta cell destruction; type II: insulin resistance; plus gestational diabetes (TPD p844; TOP p557).
-- Classic triad: polyuria, polydipsia, polyphagia (TPD p844).
-- Oral: dry mouth, candidiasis, burning mouth, sialadenosis, progressive periodontitis, slow healing (TPD p844; TOP p557-558).
-- Short early morning visits after a normal breakfast (TPD p844; TOP p558).
+- Type I: beta cell destruction; type II: insulin resistance; plus gestational diabetes (TPD4 p906; TOP p557).
+- Classic triad: polyuria, polydipsia, polyphagia (TPD4 p906).
+- Oral: dry mouth, candidiasis, burning mouth, sialadenosis, progressive periodontitis, slow healing (TPD4 p906; TOP p557-558).
+- Short early morning visits after a normal breakfast (TPD4 p907; TOP p558).
 - Hypoglycemia: at or below 40 mg/dl; sweaty skin, bounding pulse (TOP p558-559).
 - When in doubt between the two comas, treat as hypoglycemia (TOP p559).
 
@@ -68449,13 +68459,13 @@ Draw **two hearts**: left-to-right shunt (acyanotic) and right-to-left shunt (cy
 * **Brief Answers (2 Marks each):** (1) Diabetic sialadenosis; (2) Kussmaul's respiration; (3) Appointment timing; (4) Adrenaline in a diabetic.
 
 ### Formal Verbatim Definitions
-> **Diabetes mellitus (TPD):** "a condition in which a person has high blood sugar levels because either the body does not produce sufficient amount of insulin or the patient does not respond to the insulin that is produced." *(TPD Reference, p844)*
+> **Diabetes mellitus (TPD4):** "a condition in which a person has high blood sugar levels because either the body does not produce sufficient amount of insulin or the patient does not respond to the insulin that is produced." *(TPD4 Reference, p906)*
 
-> **IDDM, type 1 (TPD):** "Results from the body's failure to produce insulin due to deficient insulin production caused by the destruction of the beta cells of the islets of langerhans (pancreas) and require the person to inject insulin." *(TPD Reference, p844)*
+> **IDDM, type 1 (TPD4):** "Results from the body's failure to produce insulin due to deficient insulin production caused by the destruction of the beta cells of the islets of Langerhans (pancreas) and require the person to inject insulin." *(TPD4 Reference, p906)*
 
-> **NIDDM, type 2 (TPD):** "Results from insulin resistance, a condition in which cells fail to use insulin properly, sometimes combined with an absolute insulin deficiency." *(TPD Reference, p844)*
+> **NIDDM, type 2 (TPD4):** "Results from insulin resistance, a condition in which cells fail to use insulin properly, sometimes combined with an absolute insulin deficiency." *(TPD4 Reference, p906)*
 
-> **GDM (TPD):** "When pregnant women, who have never had diabetes before, have a high blood glucose level during pregnancy. It may precede development of type 2 DM." *(TPD Reference, p844)*
+> **GDM (TPD4):** "When pregnant women, who have never had diabetes before, have a high blood glucose level during pregnancy. It may precede development of type 2 DM." *(TPD4 Reference, p906)*
 
 
 #### 2. Types
@@ -68485,20 +68495,20 @@ Draw **two hearts**: left-to-right shunt (acyanotic) and right-to-left shunt (cy
 
 | Finding | Detail and reason |
 | :--- | :--- |
-| **Xerostomia** | Reduced salivary flow; dry damaged mucosa invites *Candida albicans* *(TPD p844)* |
-| **Parotid enlargement** | Diffuse, nontender, bilateral: **diabetic sialadenosis** *(TPD p844)* |
-| **Taste and tongue** | Altered taste, burning mouth or tongue in poor control *(TPD p844)* |
-| **Caries** | Higher in poor control: glucose in saliva and crevicular fluid *(TPD p844)*. Well controlled child: normal or even reduced, from sugar restriction *(TOP p558)* |
-| **Periodontium** | Progressive periodontitis; pronounced hyperplasia of attached gingiva *(TPD p844)*. Rises after puberty: disturbed neutrophil chemotaxis and phagocytosis, more plaque *(TOP p558)* |
+| **Xerostomia** | Reduced salivary flow; dry damaged mucosa invites *Candida albicans* *(TPD4 p906)* |
+| **Parotid enlargement** | Diffuse, nontender, bilateral: **diabetic sialadenosis** *(TPD4 p906)* |
+| **Taste and tongue** | Altered taste, burning mouth or tongue in poor control *(TPD4 p906)* |
+| **Caries** | Higher in poor control: glucose in saliva and crevicular fluid *(TPD4 p906)*. Well controlled child: normal or even reduced, from sugar restriction *(TOP p558)* |
+| **Periodontium** | Progressive periodontitis; pronounced hyperplasia of attached gingiva *(TPD4 p907)*. Rises after puberty: disturbed neutrophil chemotaxis and phagocytosis, more plaque *(TOP p558)* |
 | **Healing** | Delayed *(both)* |
-| **Pulp** | Pulpitis in a noncarious tooth *(TPD p844)* |
-| **Breath** | Acetone *(TPD p844)* |
+| **Pulp** | Pulpitis in a noncarious tooth *(TPD4 p907)* |
+| **Breath** | Acetone *(TPD4 p907)* |
 | **Nerves** | Oral neuropathies *(TOP p557)* |
 
 
 #### 4. Dental Management
 
-Aim: preventive protocol, symptomatic relief, immediate primary care *(TPD p844; TOP p558)*.
+Aim: preventive protocol, symptomatic relief, immediate primary care *(TPD4 p907; TOP p558)*.
 
 1. Comprehensive history and **screening tests** *(TOP)*.
 2. Appointments **short, stress free, atraumatic** *(both)*.
@@ -68511,7 +68521,7 @@ Aim: preventive protocol, symptomatic relief, immediate primary care *(TPD p844;
 9. **Prophylactic antibiotic** may be recommended for surgery *(both)*.
 10. LA **with vasoconstrictor** for profound anesthesia; **excess adrenaline is contraindicated** as it raises blood glucose. For the same reason avoid **glucocorticosteroids** *(both)*.
 
-[NOTE] In TPD this list is in a box on p844, printed beside idiopathic thrombocytopenic purpura; it belongs to diabetes.
+[NOTE] In TPD4 this list is in a box on p907, printed beside idiopathic thrombocytopenic purpura; it belongs to diabetes.
 
 ### Medical Treatment *(TOP Reference, p558)*
 * **Insulin:** short-acting; intermediate-acting (up to 24 hours); long-acting (up to 36 hours). Given at meal times; glucose measured at least twice a day.
@@ -68552,11 +68562,11 @@ Glucose above **11.1 mmol/l** (fasting 8.0 mmol/l). Slower to develop. Ketoacido
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Three P's:** polyuria, polydipsia, polyphagia *(TPD p844)*.
+* **Three P's:** polyuria, polydipsia, polyphagia *(TPD4 p906)*.
 * **Catch question:** is caries always high? No, normal or reduced in a well controlled child *(TOP p558)*.
-* **Catch question:** should adrenaline be omitted? No, but avoid excess *(TPD p844; TOP p558)*.
+* **Catch question:** should adrenaline be omitted? No, but avoid excess *(TPD4 p906; TOP p558)*.
 * **Catch question:** the child fainted before treatment and missed breakfast? Hypoglycemia; give sugar *(TOP p558-559)*.
-* **Catch question:** sound tooth, pulpitis pain? Think of diabetes *(TPD p844)*.
+* **Catch question:** sound tooth, pulpitis pain? Think of diabetes *(TPD4 p907)*.
 
 
 #### 8. Must-Draw Diagram: Two Comas
@@ -68579,7 +68589,7 @@ Draw **two children** side by side, hypoglycemia and hyperglycemia, with skin, p
 | Recovery | 5 to 10 minutes | Slower |
 
 
-##### Type I versus Type II Diabetes (TPD p844; TOP p557)
+##### Type I versus Type II Diabetes (TPD4 p906; TOP p557)
 
 | Feature | Type I | Type II |
 | --- | --- | --- |
@@ -68594,14 +68604,14 @@ Draw **two children** side by side, hypoglycemia and hyperglycemia, with skin, p
 
 
 ### High-Yield Viva Voce Pearls
-- Define diabetes mellitus. (Answer: High blood sugar because the body does not produce sufficient insulin or does not respond to it [TPD p844].)
-- What are the three P's? (Answer: Polyuria, polydipsia, polyphagia [TPD p844].)
-- What is destroyed in type I? (Answer: Beta cells of the islets of Langerhans [TPD p844; TOP p557].)
+- Define diabetes mellitus. (Answer: High blood sugar because the body does not produce sufficient insulin or does not respond to it [TPD4 p906].)
+- What are the three P's? (Answer: Polyuria, polydipsia, polyphagia [TPD4 p906].)
+- What is destroyed in type I? (Answer: Beta cells of the islets of Langerhans [TPD4 p906; TOP p557].)
 - Share of type I among diabetics? (Answer: 5 to 15 percent [TOP p557].)
-- What is diabetic sialadenosis? (Answer: Diffuse nontender bilateral enlargement of the parotid glands [TPD p844].)
-- Why is caries higher in poor control? (Answer: Glucose in saliva and crevicular fluid with reduced salivary flow [TPD p844; TOP p558].)
-- Best time for an appointment? (Answer: Early morning after a normal breakfast [TPD p844; TOP p558].)
-- Why avoid excess adrenaline? (Answer: It increases blood glucose [TPD p844; TOP p558].)
+- What is diabetic sialadenosis? (Answer: Diffuse nontender bilateral enlargement of the parotid glands [TPD4 p906].)
+- Why is caries higher in poor control? (Answer: Glucose in saliva and crevicular fluid with reduced salivary flow [TPD4 p906; TOP p558].)
+- Best time for an appointment? (Answer: Early morning after a normal breakfast [TPD4 p907; TOP p558].)
+- Why avoid excess adrenaline? (Answer: It increases blood glucose [TPD4 p906; TOP p558].)
 - Infected nonvital tooth in a diabetic child? (Answer: Extraction [TOP p558].)
 - Glucose level of insulin shock? (Answer: At or below 40 mg/dl [TOP p558].)
 - Skin and pulse in hypoglycemia? (Answer: Sweaty skin, strong bounding pulse [TOP p559].)
@@ -68641,7 +68651,7 @@ Draw **two children** side by side, hypoglycemia and hyperglycemia, with skin, p
 * **Short Notes (5 Marks each):** (a) Asthma in the dental office; (b) Cystic fibrosis; (c) Radiographic findings in renal disease.
 * **Brief Answers (2 Marks each):** (1) Why is caries low in cystic fibrosis? (2) Drugs avoided in asthma; (3) Brown tumor; (4) Timing of treatment and dialysis; (5) Steroid cover.
 
-These diseases are described only in *TOP Reference (p559-560, p571-573)*; TPD Chapter 70 does not cover them.
+These diseases are described only in *TOP Reference (p559-560, p571-573)*; TPD4 Chapter 70 does not cover them.
 
 ### Formal Verbatim Definitions
 > **Asthma (TOP):** "Asthma is a disease of airways that is characterized by an increased responsiveness of the tracheobronchial tree to a multiplicity of stimuli. It is manifested by a widespread narrowing of the air passages, and clinically by paroxysms of dyspnea, cough, and wheezing." *(TOP Reference, p560)*
@@ -68809,10 +68819,10 @@ Draw the **renal jaw** (normal tooth with lamina dura beside a tooth without it,
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
 
 ### High-Yield Key Points
-- Leukemia: malignant leukocytes replace the marrow and enter the blood; ALL is the childhood type (TPD p845; TOP p555-556).
+- Leukemia: malignant leukocytes replace the marrow and enter the blood; ALL is the childhood type (TPD4 p907; TOP p555-556).
 - Gingival enlargement and bleeding suggest nonlymphocytic leukemia; petechiae and ecchymoses suggest ALL (TOP p556).
 - Infection causes death in 80% of children with leukemia (TOP p556).
-- Platelets below 20,000: no treatment without transfusion; 50,000: routine care; 100,000: most procedures (TPD p845).
+- Platelets below 20,000: no treatment without transfusion; 50,000: routine care; 100,000: most procedures (TPD4 p908).
 - Granulocyte count below 1000 per cubic mm: delay elective treatment (TOP p557).
 - Iron deficiency is microcytic; vitamin B12 and folate deficiency are macrocytic (TOP p562).
 - Sickle cell: avoid hypoxia. Thalassemia: chipmunk facies, chicken wire bone, hair-on-end skull (TOP p565-566).
@@ -68834,7 +68844,7 @@ Draw the **renal jaw** (normal tooth with lamina dura beside a tooth without it,
 * **Brief Answers (2 Marks each):** (1) Numb chin syndrome; (2) Platelet levels for dental care; (3) Hunter glossitis; (4) Chipmunk facies; (5) Diffusion hypoxia.
 
 ### Formal Verbatim Definitions
-> **Leukemia (TPD):** "a hematopoietic malignancy in which there is a proliferation of abnormal leukocytes in the bone marrow and dissemination of these cells into the peripheral blood." *(TPD Reference, p845)*
+> **Leukemia (TPD4):** "a hematopoietic malignancy in which there is a proliferation of abnormal leukocytes in the bone marrow and dissemination of these cells into the peripheral blood." *(TPD4 Reference, p907)*
 
 > **Leukemias (TOP):** "neoplasms derived from hematopoietic cells that proliferate initially in the bone marrow before disseminating to the peripheral blood, spleen, lymph nodes, and ultimately other tissues." *(TOP Reference, p555)*
 
@@ -68845,7 +68855,7 @@ Draw the **renal jaw** (normal tooth with lamina dura beside a tooth without it,
 
 **Incidence:** 13 per 100,000 people per year; acute lymphocytic leukemia is primarily a disease of children and young adults *(TOP p556)*.
 
-| TPD Reference (p845) | TOP Reference (p556) |
+| TPD4 Reference (p908) | TOP Reference (p556) |
 | :--- | :--- |
 | **Acute:** rapid increase of immature blood cells. **Chronic:** excessive build up of relatively mature, abnormal white cells | By morphology of the abnormal white cell, and by progress as acute or chronic |
 | ALL | Acute lymphocytic leukemia |
@@ -68860,27 +68870,27 @@ Draw the **renal jaw** (normal tooth with lamina dura beside a tooth without it,
 
 #### 3. Leukemia: Oral Manifestations
 
-Seen in **29%** of children *(TOP p556)*. Gingivitis and mucositis are among the **first** signs *(TPD p845)*.
+Seen in **29%** of children *(TOP p556)*. Gingivitis and mucositis are among the **first** signs *(TPD4 p907)*.
 
 | Site | Findings |
 | :--- | :--- |
-| **Gingiva** | Boggy, edematous, deep red, bleeds easily *(TOP p556)*; enlargement from direct **infiltration** by malignant leukocytes *(TPD p845)*. Hypertrophy and bleeding commoner in nonlymphocytic leukemia *(TOP)* |
+| **Gingiva** | Boggy, edematous, deep red, bleeds easily *(TOP p556)*; enlargement from direct **infiltration** by malignant leukocytes *(TPD4 p907)*. Hypertrophy and bleeding commoner in nonlymphocytic leukemia *(TOP)* |
 | **Mucosa** | Pallor, petechiae, ecchymoses (commoner in ALL, TOP), ulcers, gangrenous stomatitis (TOP) |
-| **Nerves** | Mental neuropathy, "**numb chin syndrome**", facial palsy *(TPD)*; cranial nerve palsies, lip paresthesia *(TOP)* |
-| **Muscles** | Trismus, enlarged masticatory muscles *(TPD)* |
-| **Pulp** | Infiltration strangulates the pulp: spontaneous abscess in **sound teeth** *(TPD)* |
+| **Nerves** | Mental neuropathy, "**numb chin syndrome**", facial palsy *(TPD4)*; cranial nerve palsies, lip paresthesia *(TOP)* |
+| **Muscles** | Trismus, enlarged masticatory muscles *(TPD4)* |
+| **Pulp** | Infiltration strangulates the pulp: spontaneous abscess in **sound teeth** *(TPD4)* |
 | **Teeth** | Rapid loosening from necrosis of the periodontal ligament *(TOP)* |
 | **Nodes** | Regional lymphadenopathy *(TOP)* |
-| **Jaws** | Generalized osteoporosis from enlarged haversian and Volkmann's canals *(TPD)*; loss of trabeculation, destroyed crypts, loss of lamina dura, widened ligament space, displaced teeth and buds *(both)* |
+| **Jaws** | Generalized osteoporosis from enlarged haversian and Volkmann's canals *(TPD4)*; loss of trabeculation, destroyed crypts, loss of lamina dura, widened ligament space, displaced teeth and buds *(both)* |
 
-**Causes:** anemia, thrombocytopenia, granulocytopenia, or direct invasion *(both)*. **Chemotherapy:** reactivation of herpes simplex virus; oral mucositis, even without HSV, as the mucosa thins and opportunistic organisms invade *(TPD p845)*.
+**Causes:** anemia, thrombocytopenia, granulocytopenia, or direct invasion *(both)*. **Chemotherapy:** reactivation of herpes simplex virus; oral mucositis, even without HSV, as the mucosa thins and opportunistic organisms invade *(TPD4 p908)*.
 
 
 #### 4. Leukemia: Dental Management
 
 Infection is the primary cause of death in **80%**, followed by bleeding. So prevent, control and remove oral infection, inflammation and hemorrhage *(TOP Reference, p556)*.
 
-### Platelet Levels *(TPD Reference, p845)*
+### Platelet Levels *(TPD4 Reference, p908)*
 
 | Platelets per mm3 | Action |
 | :--- | :--- |
@@ -68897,10 +68907,10 @@ Infection is the primary cause of death in **80%**, followed by bleeding. So pre
 5. Candidiasis: topical antifungals. Painful ulcers: topical obtundents.
 6. Deep, spontaneously bleeding lesions: topical **bovine thrombin**.
 7. **Pulp therapy on primary teeth is contraindicated**; endodontics on permanent teeth is not recommended.
-8. Low platelets: no brushing; moist gauze wipes with **chlorhexidine**. TPD (p845) recommends a **soft nylon toothbrush** for plaque removal.
+8. Low platelets: no brushing; moist gauze wipes with **chlorhexidine**. TPD4 (p908) recommends a **soft nylon toothbrush** for plaque removal.
 9. **Xerostomia:** sugarless sweets, sorbitol gum, artificial saliva, topical fluoride.
 
-[NOTE] TPD prints the platelet box on p845 above the heading "Hemophilia"; it belongs to leukemia.
+[NOTE] TPD4 prints the platelet box on p908 above the heading "Hemophilia"; it belongs to leukemia.
 
 
 #### 5. Deficiency, Pernicious and Hemolytic Anemias
@@ -68966,8 +68976,8 @@ Failure of bone marrow to produce erythrocytes *(TOP Reference, p564, Table 11.1
 
 #### 9. High-Yield Viva Pearls & Rapid Review
 
-* Platelets: **100, 50, 20, 10 thousand** *(TPD p845)*. Granulocytes: **1000** *(TOP p557)*.
-* **Catch question:** abscess on a sound tooth? Leukemic infiltration of the pulp *(TPD p845)*.
+* Platelets: **100, 50, 20, 10 thousand** *(TPD4 p908)*. Granulocytes: **1000** *(TOP p557)*.
+* **Catch question:** abscess on a sound tooth? Leukemic infiltration of the pulp *(TPD4 p908)*.
 * **Catch question:** lamina dura in leukemia and in sickle cell? Lost in leukemia, dense in sickle cell *(TOP p556, p565)*.
 * **Catch question:** which child is anemic from milk? Prolonged bottle feeding with cow's milk: iron deficiency *(TOP p562)*.
 * **Catch question:** why oxygen after nitrous oxide in sickle cell? Diffusion hypoxia would cause sickling *(TOP p565)*.
@@ -69005,13 +69015,13 @@ Draw the **platelet ladder** (100,000, 50,000, 20,000, 10,000) with what is allo
 
 
 ### High-Yield Viva Voce Pearls
-- Define leukemia. (Answer: A hematopoietic malignancy with proliferation of abnormal leukocytes in the bone marrow and dissemination into the peripheral blood [TPD p845].)
+- Define leukemia. (Answer: A hematopoietic malignancy with proliferation of abnormal leukocytes in the bone marrow and dissemination into the peripheral blood [TPD4 p907].)
 - Commonest leukemia of childhood? (Answer: Acute lymphocytic leukemia [TOP p556].)
-- What is numb chin syndrome? (Answer: Mental nerve neuropathy in leukemia [TPD p845].)
+- What is numb chin syndrome? (Answer: Mental nerve neuropathy in leukemia [TPD4 p907].)
 - How often are oral signs seen in leukemic children? (Answer: 29 percent [TOP p556].)
 - Chief cause of death in childhood leukemia? (Answer: Infection, in 80 percent [TOP p556].)
-- Platelet level for routine care? (Answer: At least 50,000/mm3 [TPD p845].)
-- At what level is no treatment done without transfusion? (Answer: Below 20,000/mm3 [TPD p845; TOP p556].)
+- Platelet level for routine care? (Answer: At least 50,000/mm3 [TPD4 p908].)
+- At what level is no treatment done without transfusion? (Answer: Below 20,000/mm3 [TPD4 p908; TOP p556].)
 - Granulocyte count for delaying elective treatment? (Answer: Below 1000 per cubic mm [TOP p557].)
 - Pulp therapy in a leukemic child? (Answer: Contraindicated in primary teeth, not recommended in permanent [TOP p556].)
 - Type of cell in iron deficiency? (Answer: Microcytic hypochromic [TOP p562].)
@@ -69031,13 +69041,13 @@ Draw the **platelet ladder** (100,000, 50,000, 20,000, 10,000) with what is allo
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
 
 ### High-Yield Key Points
-- Hemophilia A: factor VIII; B (Christmas disease): factor IX; C: factor XI (TPD p845; TOP p567).
+- Hemophilia A: factor VIII; B (Christmas disease): factor IX; C: factor XI (TPD4 p908; TOP p567).
 - A and B are X-linked recessive; C is autosomal recessive; Von Willebrand's is autosomal dominant (TOP p567-568).
 - Hemophilia: PTT prolonged; bleeding time, platelet count and PT normal (TOP p567).
 - Severe below 1%, moderate 1-5%, mild 5-35% factor (TOP p568).
-- Block anesthesia needs at least 40 percent factor; simple extraction 30 to 40 percent within 1 hour before (TPD p846).
-- Epsilon-aminocaproic acid 100-200 mg/kg, then 50-100 mg/kg every 6 hours for 5 to 7 days (TPD p846).
-- ITP: elective treatment only above 50,000 platelets/mm3; steroids 1 to 2 mg/kg (TPD p845; TOP p570).
+- Block anesthesia needs at least 40 percent factor; simple extraction 30 to 40 percent within 1 hour before (TPD4 p908).
+- Epsilon-aminocaproic acid 100-200 mg/kg, then 50-100 mg/kg every 6 hours for 5 to 7 days (TPD4 p908).
+- ITP: elective treatment only above 50,000 platelets/mm3; steroids 1 to 2 mg/kg (TPD4 p907; TOP p570).
 
 > [!TIP]
 > **Clinical Pearl:** In hemophilia save the tooth: a pulpotomy bleeds inside a chamber you can fill, an extraction bleeds into a socket you must guard for a week.
@@ -69051,16 +69061,16 @@ Draw the **platelet ladder** (100,000, 50,000, 20,000, 10,000) with what is allo
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Discuss the oral manifestation and management of hemophilic patient in dental operatory (questionnaire item 8, *TPD Reference, p848*).
+* **Long Essay (15 Marks):** Discuss the oral manifestation and management of hemophilic patient in dental operatory (questionnaire item 8, *TPD4 Reference, p910*).
 * **Short Notes (5 Marks each):** (a) Types of hemophilia (*TOP p579*); (b) Oral manifestations of platelet disorders (*TOP p580*); (c) Von Willebrand's disease; (d) Idiopathic thrombocytopenic purpura; (e) Replacement therapy (*TOP p579*).
 * **Brief Answers (2 Marks each):** (1) Antifibrinolytics (*TOP p579*); (2) Christmas disease; (3) DDAVP; (4) Local anesthesia in hemophilia; (5) Factor level for extraction.
 
 ### Formal Verbatim Definitions
-> **Hemophilia (TPD):** "a group of hereditary genetic disorders that impair the body's ability to control blood clotting or coagulation." *(TPD Reference, p845)*
+> **Hemophilia (TPD4):** "a group of hereditary genetic disorders that impair the body's ability to control blood clotting or coagulation." *(TPD4 Reference, p908)*
 
 > **Hemophilia (TOP):** "a heredity blood disorder characterized by a deficiency of the plasma proteins needed for normal clotting." *(TOP Reference, p566)*
 
-> **Von Willebrand's disease (TPD):** "a hereditary bleeding disorder resulting from an abnormality of the Von Willebrand's factor (VWF)." *(TPD Reference, p846)*
+> **Von Willebrand's disease (TPD4):** "a hereditary bleeding disorder resulting from an abnormality of the Von Willebrand's factor (VWF)." *(TPD4 Reference, p908)*
 
 > **Hemostasis (TOP):** "a series of events that culminates in the spontaneous arrest of bleeding from a damaged blood vessel." *(TOP Reference, p566)*
 
@@ -69077,7 +69087,7 @@ Hemostasis depends on platelets, vascular constriction, coagulation and fibrinol
 
 ### Incidence
 
-| Type | TPD Reference (p845) | TOP Reference (p566-567) |
+| Type | TPD4 Reference (p908) | TOP Reference (p566-567) |
 | :--- | :--- | :--- |
 | **Hemophilia A** | 1 in 5,000-10,000 male births | 1:7500 males; 80% of hemophilias |
 | **Hemophilia B** | 1 in 20,000-34,000 male births | 15% of hemophilias |
@@ -69110,12 +69120,12 @@ Hemostasis depends on platelets, vascular constriction, coagulation and fibrinol
 
 #### 4. General and Oral Manifestations
 
-**General** *(TPD Reference, p846)*: frequent bleeding; **hemarthroses** with pain, stiffness and limited motion; debilitating arthritis; pseudotumors (hemorrhagic pseudocysts).
+**General** *(TPD4 Reference, p908)*: frequent bleeding; **hemarthroses** with pain, stiffness and limited motion; debilitating arthritis; pseudotumors (hemorrhagic pseudocysts).
 
 **Oral** *(TOP Reference, p566)*
 
 1. Hemorrhage from many sites; gingival hemorrhage prolonged and massive.
-2. **Mouth lacerations**, a common cause of bleeding in children *(also TPD p846)*.
+2. **Mouth lacerations**, a common cause of bleeding in children *(also TPD4 p908)*.
 3. **Mandibular pseudotumor:** tooth displacement, enlarged bone, delicate trabeculae, radiolucent areas.
 4. High caries and periodontal disease from poor oral hygiene.
 
@@ -69126,9 +69136,9 @@ Hemostasis depends on platelets, vascular constriction, coagulation and fibrinol
 
 | Disease | Treatment |
 | :--- | :--- |
-| **Hemophilia A** | Factor VIII concentrate; DDAVP in mild to moderate disease *(TPD p846; TOP p566)*. Minor hemorrhage: **40%** level. Severe bleeding or major surgery: **80% to 100%**, then maintenance *(TOP p566)* |
+| **Hemophilia A** | Factor VIII concentrate; DDAVP in mild to moderate disease *(TPD4 p908; TOP p566)*. Minor hemorrhage: **40%** level. Severe bleeding or major surgery: **80% to 100%**, then maintenance *(TOP p566)* |
 | **A with inhibitors** | Prothrombin complex concentrates (PCC) or factor IX complex (II, VII, IX, X), which bypass the inhibitor *(TOP p569)* |
-| **Hemophilia B** | Purified factor IX concentrate *(TPD p846)*; plasma product at 40%, PCC; fresh frozen plasma in emergency *(TOP p569)* |
+| **Hemophilia B** | Purified factor IX concentrate *(TPD4 p908)*; plasma product at 40%, PCC; fresh frozen plasma in emergency *(TOP p569)* |
 | **Hemophilia C** | No concentrate ("factor I", as printed; XI is meant): fresh-frozen or lyophilized plasma, with local measures *(TOP p569)* |
 | **Von Willebrand's** | DDAVP *(both)*; fresh frozen plasma or cryoprecipitate; local measures *(TOP p569)* |
 
@@ -69137,7 +69147,7 @@ Hemostasis depends on platelets, vascular constriction, coagulation and fibrinol
 
 #### 6. Dental Management of Hemophilia
 
-### Local Anesthesia *(TPD Reference, p846)*
+### Local Anesthesia *(TPD4 Reference, p908)*
 1. Without factor replacement: **periodontal ligament (PDL) injection**.
 2. **Infiltration** generally without replacement.
 3. **Block:** at least **40 percent** factor correction is mandatory.
@@ -69148,15 +69158,15 @@ Hemostasis depends on platelets, vascular constriction, coagulation and fibrinol
 | :--- | :--- |
 | **Anxiety and pain** | Sedation or nitrous oxide; acetaminophen, propoxyphene, narcotics; **no IM injections** *(TOP p569)* |
 | **General anesthesia** | **Oral** rather than nasal intubation *(TOP p569)* |
-| **Periodontal** | Rubber cup and supragingival scaling without replacement; consider it for subgingival scaling *(TPD p846)*. Deep scaling: supragingival first, repeat after 7-14 days *(TOP p569)*. Factor before frenectomy and periodontal surgery *(TOP)* |
-| **Restorative** | Most procedures on primary teeth succeed; **thin rubber dam**; wedges and matrices as usual *(TPD)*. Avoid 8A or 14A retainers; care with high speed vacuum and saliva ejectors; retraction cord in crown preparation *(TOP)* |
-| **Pulp** | **Pulpotomy or pulpectomy rather than extraction**; do not instrument the periapex; obturate nonvital teeth **2 to 3 mm short** of apex *(TPD)* |
+| **Periodontal** | Rubber cup and supragingival scaling without replacement; consider it for subgingival scaling *(TPD4 p908)*. Deep scaling: supragingival first, repeat after 7-14 days *(TOP p569)*. Factor before frenectomy and periodontal surgery *(TOP)* |
+| **Restorative** | Most procedures on primary teeth succeed; **thin rubber dam**; wedges and matrices as usual *(TPD4)*. Avoid 8A or 14A retainers; care with high speed vacuum and saliva ejectors; retraction cord in crown preparation *(TOP)* |
+| **Pulp** | **Pulpotomy or pulpectomy rather than extraction**; do not instrument the periapex; obturate nonvital teeth **2 to 3 mm short** of apex *(TPD4)* |
 | **Orthodontic** | Fixed rather than removable; preformed bands and brackets; arch wires held with elastic bands *(TOP)* |
 | **Electrosurgery** | "Is done because of the possibility of continued bleeding" *(TOP p569, as printed)* |
 
 [NOTE] TOP prints "8A or 14A retainers are avoided **but** high speed vacuum and saliva ejectors are used". Use them with care, since suction can cause a sublingual hematoma (extra).
 
-### Extraction *(TPD Reference, p846)*
+### Extraction *(TPD4 Reference, p908)*
 1. **30 to 40 percent** factor within **1 hour before**.
 2. **Antifibrinolytic:** epsilon-aminocaproic acid (Amicar) **100 to 200 mg/kg** by mouth immediately before, then **50 to 100 mg/kg every 6 hours for 5 to 7 days**; or tranexamic acid (Cyklokapron).
 3. Topical **bovine thrombin**; pack with absorbable **gelatin sponge** (Gelfoam); sprinkle thrombin; direct pressure with gauze; **Stomadhesive** over the wound.
@@ -69191,21 +69201,21 @@ Hemostasis depends on platelets, vascular constriction, coagulation and fibrinol
 
 4 in 100,000 children per year; peak up to 4 years. **Acute** (self-limiting) in 80 to 90%, **chronic** in 10 to 20% *(TOP Reference, p569)*.
 
-### Causes of Thrombocytopenia *(TPD p844; TOP p570)*
+### Causes of Thrombocytopenia *(TPD4 p907; TOP p570)*
 * **Reversible** (remits 1 to 2 weeks after removal, TOP): marrow suppression by cytotoxic drugs; gold salts, indomethacin, digitoxin, quinidine, quinine, thiazides, alcohol.
 * **Irreversible:** leukemia, lymphoma, aplastic anemia, hypersplenism, immune mediated (HIV).
 
-### Manifestations *(TPD p844; TOP p570)*
+### Manifestations *(TPD4 p907; TOP p570)*
 * Sudden purpura, bruising, conjunctival and retinal hemorrhages, epistaxis; mucosal bullae and vesicles below **20,000**/cu mm.
 * No clinical or surgical bleeding is expected above **50,000**. Spontaneous bleeding: rarely until below 10,000 to 20,000 *(TOP p570)*; the same book says at 30,000 to 50,000 *(TOP p569)*.
 * **Oral:** profuse gingival hemorrhage, ecchymoses; **petechiae** on the palate in tiny clusters, a millimeter or less.
 
-### Management *(TPD p845; TOP p570-571)*
+### Management *(TPD4 p907; TOP p570-571)*
 1. Defer elective treatment until platelets are above **50,000/mm3**.
 2. **Steroids 1 to 2 mg/kg**. Splenectomy (TOP).
 3. Platelet concentrate or whole blood before surgery; one unit raises the count by **6000/mm3** (TOP).
 4. Local hemostasis; improve red cell mass and supply coagulation factors (TOP).
-5. IV immune globulin before extraction: "19 mg/kg/day twice" (TPD), "19 kg/day twice" (TOP).
+5. IV immune globulin before extraction: "19 mg/kg/day twice" (TPD4), "19 kg/day twice" (TOP).
 6. No NSAIDs or aspirin for **7 days** before surgery.
 7. Avoid blocks and extraction in the acute phase (TOP).
 
@@ -69214,9 +69224,9 @@ Hemostasis depends on platelets, vascular constriction, coagulation and fibrinol
 
 #### 9. High-Yield Viva Pearls & Rapid Review
 
-* **VIII, IX, XI = A, B, C** *(TPD p845; TOP p567)*.
+* **VIII, IX, XI = A, B, C** *(TPD4 p908; TOP p567)*.
 * **Catch question:** which test separates hemophilia from Von Willebrand's? Bleeding time: normal in hemophilia, prolonged in Von Willebrand's *(TOP p567-568)*.
-* **Catch question:** which injection needs no factor? PDL, and generally infiltration *(TPD p846)*.
+* **Catch question:** which injection needs no factor? PDL, and generally infiltration *(TPD4 p908)*.
 * **Catch question:** can a girl have a hereditary bleeding disorder? Yes, Von Willebrand's or hemophilia C *(TOP p567-568)*.
 * **Catch question:** normal platelet count, long bleeding time? Qualitative platelet disorder or Von Willebrand's *(TOP p568, p571)*.
 
@@ -69238,7 +69248,7 @@ Draw a **factor scale** (1, 5, 35, 40, 80 to 100 percent) and a **packed socket*
 | With age | Not stated | Milder |
 
 
-##### Local Anesthesia in Hemophilia (TPD p846)
+##### Local Anesthesia in Hemophilia (TPD4 p908)
 
 | Injection | Factor replacement |
 | --- | --- |
@@ -69252,21 +69262,21 @@ Draw a **factor scale** (1, 5, 35, 40, 80 to 100 percent) and a **packed socket*
 
 
 ### High-Yield Viva Voce Pearls
-- Factor deficient in hemophilia A? (Answer: Factor VIII [TPD p845].)
-- Other name of hemophilia B? (Answer: Christmas disease, factor IX deficiency [TPD p845].)
+- Factor deficient in hemophilia A? (Answer: Factor VIII [TPD4 p908].)
+- Other name of hemophilia B? (Answer: Christmas disease, factor IX deficiency [TPD4 p908].)
 - Inheritance of hemophilia A and B? (Answer: X-linked recessive [TOP p567].)
 - Which test is prolonged in hemophilia? (Answer: Partial thromboplastin time [TOP p567].)
 - Factor level in severe hemophilia? (Answer: Less than 1 percent [TOP p568].)
 - Bleeding time in Von Willebrand's disease? (Answer: Prolonged [TOP p568].)
-- Expand DDAVP. (Answer: 1-deamino-8-D-arginine vasopressin [TPD p846].)
-- Factor level for block anesthesia? (Answer: Minimum 40 percent [TPD p846].)
-- Factor level for a simple extraction? (Answer: 30 to 40 percent within 1 hour before [TPD p846].)
-- Dose of epsilon-aminocaproic acid in children? (Answer: 100 to 200 mg/kg loading, then 50 to 100 mg/kg every 6 hours for 5 to 7 days [TPD p846].)
-- Pulpotomy or extraction in hemophilia? (Answer: Pulpotomy or pulpectomy is preferable [TPD p846].)
-- How far short of the apex are nonvital teeth filled? (Answer: 2 to 3 mm [TPD p846].)
+- Expand DDAVP. (Answer: 1-deamino-8-D-arginine vasopressin [TPD4 p908].)
+- Factor level for block anesthesia? (Answer: Minimum 40 percent [TPD4 p908].)
+- Factor level for a simple extraction? (Answer: 30 to 40 percent within 1 hour before [TPD4 p908].)
+- Dose of epsilon-aminocaproic acid in children? (Answer: 100 to 200 mg/kg loading, then 50 to 100 mg/kg every 6 hours for 5 to 7 days [TPD4 p908].)
+- Pulpotomy or extraction in hemophilia? (Answer: Pulpotomy or pulpectomy is preferable [TPD4 p908].)
+- How far short of the apex are nonvital teeth filled? (Answer: 2 to 3 mm [TPD4 p908].)
 - Which intubation is preferred? (Answer: Oral over nasal [TOP p569].)
 - Normal platelet count? (Answer: 150,000 to 400,000 per cu mm [TOP p569].)
-- Platelet level for elective treatment in ITP? (Answer: Above 50,000/mm3 [TPD p845; TOP p570].)
+- Platelet level for elective treatment in ITP? (Answer: Above 50,000/mm3 [TPD4 p907; TOP p570].)
 - How much does one platelet unit raise the count? (Answer: 6000/mm3 [TOP p570-571].)
 - Treatment when factor VIII inhibitors are present? (Answer: Prothrombin complex or factor IX complex concentrates [TOP p569].)
 
@@ -69279,12 +69289,12 @@ Draw a **factor scale** (1, 5, 35, 40, 80 to 100 percent) and a **packed socket*
 
 ### High-Yield Key Points
 - HIV is a human RNA retrovirus; HIV-1 is the commonest cause of AIDS (TOP p573-574).
-- Transmission: parenteral, perinatal, sexual, body fluids; HIV DNA found in dental pulp by Glick, 1989 (TPD p846; TOP p574).
+- Transmission: parenteral, perinatal, sexual, body fluids; HIV DNA found in dental pulp by Glick, 1989 (TPD4 p909; TOP p574).
 - GP120 of the virus binds CD4 of T4 lymphocytes; reverse transcriptase copies the RNA (TOP p574).
 - In children the course is faster, and B cell defects come before the fall in T cells (TOP p575).
 - Oral: candidiasis, herpes, linear gingival erythema, NUP, parotid enlargement, aphthae (TOP p575-577).
 - Hairy leukoplakia (EBV) is rare in children (TOP p577).
-- HIV is killed by autoclaving at 121 C for 15 minutes or dry heat up to 170 C (TPD p846-847; TOP p578).
+- HIV is killed by autoclaving at 121 C for 15 minutes or dry heat up to 170 C (TPD4 p908-909; TOP p578).
 
 > [!TIP]
 > **Clinical Pearl:** Candidiasis that keeps returning and parotid glands that stay swollen without pain should make you think of HIV in a child.
@@ -69303,7 +69313,7 @@ Draw a **factor scale** (1, 5, 35, 40, 80 to 100 percent) and a **packed socket*
 * **Brief Answers (2 Marks each):** (1) Causative factor of herpes zoster (*TOP Reference, p580*); (2) First seropositive infant in India (*TOP p580*); (3) Window period; (4) Hairy leukoplakia; (5) Zidovudine.
 
 ### Formal Verbatim Definitions
-> **AIDS (TPD):** "AIDS is the condition diagnosed when there are a group of related symptoms that are caused by severe HIV infection." *(TPD Reference, p846)*
+> **AIDS (TPD4):** "Acquired immunodeficiency syndrome is the condition diagnosed when there are a group of related symptoms that are caused by severe HIV infection." *(TPD4 Reference, p909)*
 
 > **AIDS (TOP):** "AIDS can be defined as presence of antibodies to HIV and presence of opportunistic infections." *(TOP Reference, p573)*
 
@@ -69315,12 +69325,12 @@ Draw a **factor scale** (1, 5, 35, 40, 80 to 100 percent) and a **packed socket*
 * WHO: **one million** children infected by the end of 1992; an estimate of **10 million** born infected by the year 2000 *(TOP Reference, p573)*.
 * **India:** first seropositive infant in **October 1987**, prenatal transmission. 1995 report: 1094 AIDS cases, 839 males and 255 females; Maharashtra and Tamil Nadu, then Delhi, Rajasthan and Manipur *(TOP p573)*. These figures are historical (extra).
 * **Four human retroviruses** in two groups: HTLV I and HTLV III (as printed); HIV-1 and HIV-2 *(TOP p574)*.
-* **Popovic, 1983**, identified HTLV III as the causative agent *(TPD p846; TOP p574)*.
+* **Popovic, 1983**, identified HTLV III as the causative agent *(TPD4 p909; TOP p574)*.
 
 
 #### 3. Modes of Transmission
 
-*(TPD Reference, p846; TOP Reference, p574)*
+*(TPD4 Reference, p909; TOP Reference, p574)*
 
 | Mode | Examples (TOP) |
 | :--- | :--- |
@@ -69328,7 +69338,7 @@ Draw a **factor scale** (1, 5, 35, 40, 80 to 100 percent) and a **packed socket*
 | **Perinatal** | Before, during or shortly after birth: transfer at 8-12 weeks of gestation reported; mother infected by transfusion, or by a partner in pregnancy or breast feeding; AIDS related illness in pregnancy; cesarean delivery |
 | **Sexual** | Unprotected homosexual and heterosexual intercourse, 75% of transmission; infants of mothers who are prostitutes; frequent foreign travel with sexual contacts |
 | **Body fluids** | Blood, semen, breast milk, tears, sweat, urine, vaginal or cervical secretions (as printed). Transmission by **saliva** has not been proved |
-| **Dental** | Michael Glick et al. (1989) found HIV proviral DNA in the **dental pulp** *(TPD p846)*. Risk if skin is broken by a needle, blade, pulp tissue or blood contact |
+| **Dental** | Michael Glick et al. (1989) found HIV proviral DNA in the **dental pulp** *(TPD4 p909)*. Risk if skin is broken by a needle, blade, pulp tissue or blood contact |
 
 [NOTE] Tears, sweat and urine are not accepted routes of transmission today (extra).
 
@@ -69371,7 +69381,7 @@ Clinical screening with **serologic confirmation**. WHO, as printed: at least a 
 
 #### 6. Oral Manifestations: Overview
 
-### TPD Reference *(p846)*
+### TPD4 Reference *(p909)*
 * **Bacterial:** gingivo-periodontal disease. **Fungal:** candidiasis, others.
 * **Viral:** Epstein-Barr, herpes simplex, varicella-zoster, human papilloma, cytomegalovirus.
 * **Neoplasms:** Kaposi's sarcoma, lymphoma, others. **Other:** oral ulcers, salivary gland enlargement.
@@ -69442,7 +69452,7 @@ Treatment: "fluconomide" ointment 0.5% (as printed; probably fluocinonide, extra
 
 #### 10. Precautions, Sterilization and Disinfection
 
-### In the Dental Office *(TPD p846; TOP p578)*
+### In the Dental Office *(TPD4 p909; TOP p578)*
 1. Proper medical history.
 2. **Barriers:** eye glasses, disposable mask, disposable needles, **double gloves**, change of clothes.
 3. Proper sterilization. Preventive protocol, aggressive treatment of dental infection, antibiotic cover *(TOP p578)*.
@@ -69457,7 +69467,7 @@ Treatment: "fluconomide" ointment 0.5% (as printed; probably fluocinonide, extra
 | **Liquid plasma** | 60 C for 10 hours *(TOP p578)* |
 | **Survival at room temperature** | About 7 days *(TOP p578)* |
 
-### Disinfectants for Inanimate Objects *(TPD p847; TOP p578)*
+### Disinfectants for Inanimate Objects *(TPD4 p909; TOP p578)*
 Printed as "innate objects". Remove dried blood first; **never use chemicals for needles and syringes** *(TOP)*.
 
 * Calcium hypochlorite; **0.2% sodium hypochlorite**; 6% hydrogen peroxide for more than 30 minutes; 2% glutaraldehyde with 6% hydrogen peroxide; sodium dichloroisocyanurate (printed dichloroisocyanate).
@@ -69468,7 +69478,7 @@ Printed as "innate objects". Remove dried blood first; **never use chemicals for
 
 #### 11. Drugs, Vaccine and Global Strategy
 
-### Drugs *(TPD Reference, p847; TOP Reference, p579)*
+### Drugs *(TPD4 Reference, p909; TOP Reference, p579)*
 
 | Group | Drugs |
 | :--- | :--- |
@@ -69477,7 +69487,7 @@ Printed as "innate objects". Remove dried blood first; **never use chemicals for
 | **Protease inhibitors** | Saquinavir, indinavir, ritonavir |
 | **Triple therapy (TOP)** | Indinavir with AZT and 3TC, reduces HIV copies in plasma |
 
-**Vaccine:** not successful. The genetic makeup of the virus keeps changing and varies by region and person (at least 9 subtypes, TOP); a vaccine must match the exact virus *(TPD p847; TOP p579)*. "Prevention is Better Than Cure" *(TPD p847)*.
+**Vaccine:** not successful. The genetic makeup of the virus keeps changing and varies by region and person (at least 9 subtypes, TOP); a vaccine must match the exact virus *(TPD4 p909; TOP p579)*. "Prevention is Better Than Cure" *(TPD4 p909)*.
 
 ### General Prevention *(TOP Reference, p578)*
 Safe sex with a single partner; medical termination may be allowed if the foetus is HIV positive (as printed); screened blood; needles not reused; education.
@@ -69493,7 +69503,7 @@ Safe sex with a single partner; medical termination may be allowed if the foetus
 * **GP120 to CD4**, then reverse transcriptase *(TOP p574)*.
 * **Catch question:** gingivitis that does not improve with scaling? HIV-associated gingivitis *(TOP p577)*.
 * **Catch question:** hairy leukoplakia, virus and site? Epstein-Barr, lateral border of the tongue *(TOP p577)*.
-* **Catch question:** can the pulp carry HIV? Proviral DNA was found there in 1989 *(TPD p846)*.
+* **Catch question:** can the pulp carry HIV? Proviral DNA was found there in 1989 *(TPD4 p909)*.
 * **Catch question:** which cell fails first in a child? B cell function *(TOP p575)*.
 
 
@@ -69528,8 +69538,8 @@ Draw the **virus** with GP120 docking on **CD4**, then RNA, DNA and provirus; be
 
 ### High-Yield Viva Voce Pearls
 - Which virus causes AIDS most often? (Answer: HIV-1, an RNA retrovirus [TOP p574].)
-- Who identified HTLV III, and when? (Answer: Popovic, 1983 [TPD p846; TOP p574].)
-- Who found HIV proviral DNA in the pulp? (Answer: Michael Glick et al., 1989 [TPD p846].)
+- Who identified HTLV III, and when? (Answer: Popovic, 1983 [TPD4 p909; TOP p574].)
+- Who found HIV proviral DNA in the pulp? (Answer: Michael Glick et al., 1989 [TPD4 p909].)
 - First seropositive infant in India? (Answer: October 1987 [TOP p573].)
 - What is the window period? (Answer: The time between contracting the disease and testing positive [TOP p574].)
 - Which viral protein binds which receptor? (Answer: GP120 binds CD4 [TOP p574].)
@@ -69540,10 +69550,10 @@ Draw the **virus** with GP120 docking on **CD4**, then RNA, DNA and provirus; be
 - Cause of hairy leukoplakia? (Answer: Epstein-Barr virus [TOP p577].)
 - Width of the band in linear gingival erythema? (Answer: 2 to 3 mm [TOP p577].)
 - Cause of herpes zoster? (Answer: Varicella zoster virus, reactivated [TOP p576].)
-- Autoclave setting that kills HIV? (Answer: 121 C for 15 minutes [TPD p846; TOP p578].)
+- Autoclave setting that kills HIV? (Answer: 121 C for 15 minutes [TPD4 p909; TOP p578].)
 - How long does HIV survive at room temperature? (Answer: About 7 days [TOP p578].)
-- How does zidovudine act? (Answer: On the enzyme reverse transcriptase [TPD p847].)
-- Name three protease inhibitors. (Answer: Saquinavir, indinavir, ritonavir [TPD p847].)
+- How does zidovudine act? (Answer: On the enzyme reverse transcriptase [TPD4 p909].)
+- Name three protease inhibitors. (Answer: Saquinavir, indinavir, ritonavir [TPD4 p909].)
 
 
 ---
@@ -69553,12 +69563,12 @@ Draw the **virus** with GP120 docking on **CD4**, then RNA, DNA and provirus; be
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Cleft lip: congenital deformity of the upper lip, from a notch to a complete division (TPD p850).
-- Primary palate: philtrum, four incisors with their alveolus, and the triangular palate in front of the incisive foramen (TPD p851; TOP p581).
-- Secondary palate: two lateral palatal shelves of the maxillary process, 6th week (TPD p852).
-- 8th week: tongue drops, shelves turn from vertical to horizontal (TPD p852; TOP p581).
-- Fusion is complete by the 12th week and runs from the incisive foramen to the uvula (TPD p852; TOP p581).
-- Hard palate ossifies from 4 centers, which appear in the 8th week (TPD p853).
+- Cleft lip: congenital deformity of the upper lip, from a notch to a complete division (TPD4 p912).
+- Primary palate: philtrum, four incisors with their alveolus, and the triangular palate in front of the incisive foramen (TPD4 p913; TOP p581).
+- Secondary palate: two lateral palatal shelves of the maxillary process, 6th week (TPD4 p914).
+- 8th week: tongue drops, shelves turn from vertical to horizontal (TPD4 p914; TOP p581).
+- Fusion is complete by the 12th week and runs from the incisive foramen to the uvula (TPD4 p914; TOP p581).
+- Hard palate ossifies from 4 centers, which appear in the 8th week (TPD4 p915).
 
 > [!TIP]
 > **Clinical Pearl:** The incisive foramen is the border between two embryological events. A cleft in front of it belongs to the primary palate, a cleft behind it to the secondary palate.
@@ -69572,12 +69582,12 @@ Draw the **virus** with GP120 docking on **CD4**, then RNA, DNA and provirus; be
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Discuss the development of palate (questionnaire item 1, *TPD Reference, p868*).
+* **Long Essay (15 Marks):** Discuss the development of palate (questionnaire item 1, *TPD4 Reference, p928*).
 * **Short Notes (5 Marks each):** (a) Primary palate; (b) Elevation of the palatal shelves; (c) Historical perspective of cleft surgery.
 * **Brief Answers (2 Marks each):** (1) Submucous cleft palate; (2) Velopharyngeal insufficiency; (3) Obturator; (4) Intermaxillary segment; (5) Cheiloplasty.
 
-### Formal Verbatim Definitions *(TPD Reference, p850)*
-> **Cleft:** "Split or divided; refers to muscle, skin, bone."
+### Formal Verbatim Definitions *(TPD4 Reference, p912)*
+> **Cleft:** "Split or divided; refers to muscle, skin, and bone."
 
 > **Cleft lip:** "Congenital deformity of the upper lip that varies from a notching to a complete division of the lip; any degree of clefting can exist."
 
@@ -69591,16 +69601,16 @@ Draw the **virus** with GP120 docking on **CD4**, then RNA, DNA and provirus; be
 
 > **Cheiloplasty:** "Surgical repair of cleft lip."
 
-> **Maxillary orthopedics:** "The movement of palatal segments by the use of appliances (also called dentofacialorthopedics)."
+> **Maxillary orthopedics:** "The movement of palatal segments by the use of appliances (also called dentofacial orthopedics)."
 
 > **Obturator:** "A plastic (acrylic) appliance, usually removable, used to cover a cleft or a fistula in the hard palate, or to help achieve velopharyngeal closure in order to promote clear speech."
 
-> **Cleft lip and palate (TPD):** "congenital abnormal gap in the palate that may occur alone or in conjunction with lip and alveolus cleft." *(TPD Reference, p849)*
+> **Cleft lip and palate (TPD4):** "congenital abnormal gap in the palate that may occur alone or in conjunction with lip and alveolus cleft." *(TPD4 Reference, p911)*
 
 
 #### 2. Historical Perspective
 
-*(TPD Reference, p849-850)*
+*(TPD4 Reference, p911-912)*
 
 | Year | Person | Contribution |
 | :--- | :--- | :--- |
@@ -69616,14 +69626,14 @@ Draw the **virus** with GP120 docking on **CD4**, then RNA, DNA and provirus; be
 | **1943** | American Cleft Palate Association | Brought the professions together |
 | **1950** | R Millard | Comprehensive cleft lip repair |
 
-**Beliefs:** solar eclipse, a bad omen or the anger of a god; children were killed or banished *(TPD p849)*. *TOP (p581)*: evil powers or an eclipse; in many communities the child was thought to bring good fortune, in other tribes the child was left to die.
+**Beliefs:** solar eclipse, a bad omen or the anger of a god; children were killed or banished *(TPD4 p911)*. *TOP (p581)*: evil powers or an eclipse; in many communities the child was thought to bring good fortune, in other tribes the child was left to die.
 
 
 #### 3. Primary Palate
 
-At the end of the **5th week** of intrauterine life the maxillary process and medial nasal process grow medially and form the **intermaxillary component** (single globular process) *(TPD Reference, p851)*. *TOP (p581)*: develops from the median nasal process and fuses with the maxillary process between **4 and 7 weeks**; then mesodermal reinforcement. Ectoderm proliferates to create the nostril and alveololabial sulcus.
+At the end of the **5th week** of intrauterine life the maxillary process and medial nasal process grow medially and form the **intermaxillary component** (single globular process) *(TPD4 Reference, p913)*. *TOP (p581)*: develops from the median nasal process and fuses with the maxillary process between **4 and 7 weeks**; then mesodermal reinforcement. Ectoderm proliferates to create the nostril and alveololabial sulcus.
 
-| Component *(TPD p851)* | Gives |
+| Component *(TPD4 p913)* | Gives |
 | :--- | :--- |
 | **Labial** | Philtrum of upper lip, tip of nose, columella |
 | **Upper jaw** | Part with four incisors |
@@ -69632,7 +69642,7 @@ At the end of the **5th week** of intrauterine life the maxillary process and me
 
 #### 4. Secondary Palate
 
-| Week | Event *(TPD Reference, p852)* |
+| Week | Event *(TPD4 Reference, p914)* |
 | :--- | :--- |
 | **6th** | Primary palate and primary nasal septum come from the frontonasal process. Stomodeal chamber: small oral cavity below the primary palate, large **oronasal cavity** behind it. Two **lateral palatal shelves** develop from the maxillary process; a secondary nasal septum grows down |
 | **7th** | Tongue fills the oronasal cavity; shelves lie **vertically**. Two peaks of DNA synthesis: during initial outgrowth and during vertical elongation |
@@ -69646,7 +69656,7 @@ At the end of the **5th week** of intrauterine life the maxillary process and me
 
 #### 5. Factors Affecting Development; Ossification
 
-### Why the Shelves Move Quickly from Vertical to Horizontal *(TPD Reference, p853)*
+### Why the Shelves Move Quickly from Vertical to Horizontal *(TPD4 Reference, p915)*
 1. Biochemical change in the consistency of the connective tissue matrix.
 2. Variations in vasculature and blood flow.
 3. Sudden increase in tissue turgor.
@@ -69654,7 +69664,14 @@ At the end of the **5th week** of intrauterine life the maxillary process and me
 5. Muscular and jaw movements; forces from the tongue.
 6. Intrinsic factors: glycosaminoglycans, matrix components, collagen, mesenchymal cells.
 
-### Palatal Ossification *(TPD Reference, p853)*
+### Factors Behind a Cleft *(Flowchart on TPD4 Reference, p915; read from the page image)*
+
+| Group | Factors |
+| :--- | :--- |
+| **Structural** | 1. Tongue position: timing, spatial. 2. Inadequacy of the palatal process: too small or too late. 3. Cranial factor |
+| **Functional** | 4. Secondary rupture: "epithelial pearls" connecting bands of tissue in the line of the cleft. 5. Inadequate shelf force. 6. Failure of epithelial degeneration: epithelial cysts, mesodermal growth failure |
+
+### Palatal Ossification *(TPD4 Reference, p915)*
 **Intramembranous**, from **4 centers**: one in each developing maxilla and one in each palatine bone; all appear in the **8th week**.
 
 | Center | Site |
@@ -69665,11 +69682,11 @@ At the end of the **5th week** of intrauterine life the maxillary process and me
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **5, 6, 7, 8, 12 weeks:** primary palate, shelves, vertical, horizontal, fused *(TPD p851-852)*.
-* **Catch question:** the lip is normal and the palate looks whole, but speech is nasal? Submucous cleft *(TPD p850; clinical link is extra)*.
-* **Catch question:** which teeth lie in the primary palate? Four upper incisors *(TPD p851)*.
-* **Catch question:** which structure must move out of the way? The tongue *(TPD p852; TOP p581)*.
-* **Catch question:** who first operated on a cleft palate? Le Monnier, 1764 *(TPD p849)*.
+* **5, 6, 7, 8, 12 weeks:** primary palate, shelves, vertical, horizontal, fused *(TPD4 p913-914)*.
+* **Catch question:** the lip is normal and the palate looks whole, but speech is nasal? Submucous cleft *(TPD4 p912; clinical link is extra)*.
+* **Catch question:** which teeth lie in the primary palate? Four upper incisors *(TPD4 p913)*.
+* **Catch question:** which structure must move out of the way? The tongue *(TPD4 p914; TOP p581)*.
+* **Catch question:** who first operated on a cleft palate? Le Monnier, 1764 *(TPD4 p911)*.
 
 
 #### 7. Must-Draw Diagram: Shelf Elevation and Fusion
@@ -69679,13 +69696,13 @@ Draw **three frontal sections**: 7th week (shelves vertical beside the tongue), 
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Primary versus Secondary Palate (TPD p851-852; TOP p581)
+##### Primary versus Secondary Palate (TPD4 p913-914; TOP p581)
 
 | Feature | Primary palate | Secondary palate |
 | --- | --- | --- |
 | Origin | Median nasal process with maxillary process | Palatal shelves of the maxillary process |
 | Position | Anterior to the incisive foramen | Behind the incisive foramen |
-| Time | End of 5th week (TPD); 4-7 weeks (TOP) | 6th to 12th week (TPD); 7-12 weeks (TOP) |
+| Time | End of 5th week (TPD4); 4-7 weeks (TOP) | 6th to 12th week (TPD4); 7-12 weeks (TOP) |
 | Cleft results in | Cleft lip and alveolus | Cleft of hard and soft palate |
 
 
@@ -69694,20 +69711,20 @@ Draw **three frontal sections**: 7th week (shelves vertical beside the tongue), 
 
 
 ### High-Yield Viva Voce Pearls
-- Define cleft lip. (Answer: Congenital deformity of the upper lip that varies from a notching to a complete division of the lip [TPD p850].)
-- What is a submucous cleft? (Answer: A cleft of the muscle layer of the soft palate with intact mucosa over it [TPD p850].)
-- What is velopharyngeal insufficiency? (Answer: Inadequate velopharyngeal closure resulting in hypernasality [TPD p850].)
-- What is cheiloplasty? (Answer: Surgical repair of cleft lip [TPD p850].)
-- Who first operated on a cleft palate? (Answer: Le Monnier, 1764 [TPD p849].)
-- Who first made palatal obturators? (Answer: Pare, 1561 [TPD p849].)
-- Three components of the intermaxillary segment? (Answer: Labial, upper jaw, palatal [TPD p851].)
-- From which process do the palatal shelves arise? (Answer: Maxillary process [TPD p852].)
-- When do the shelves become horizontal? (Answer: 8th week [TPD p852].)
-- When is palatal fusion complete? (Answer: 12th week [TPD p852; TOP p581].)
+- Define cleft lip. (Answer: Congenital deformity of the upper lip that varies from a notching to a complete division of the lip [TPD4 p912].)
+- What is a submucous cleft? (Answer: A cleft of the muscle layer of the soft palate with intact mucosa over it [TPD4 p912].)
+- What is velopharyngeal insufficiency? (Answer: Inadequate velopharyngeal closure resulting in hypernasality [TPD4 p912].)
+- What is cheiloplasty? (Answer: Surgical repair of cleft lip [TPD4 p912].)
+- Who first operated on a cleft palate? (Answer: Le Monnier, 1764 [TPD4 p911].)
+- Who first made palatal obturators? (Answer: Pare, 1561 [TPD4 p911].)
+- Three components of the intermaxillary segment? (Answer: Labial, upper jaw, palatal [TPD4 p913].)
+- From which process do the palatal shelves arise? (Answer: Maxillary process [TPD4 p914].)
+- When do the shelves become horizontal? (Answer: 8th week [TPD4 p914].)
+- When is palatal fusion complete? (Answer: 12th week [TPD4 p914; TOP p581].)
 - Direction of fusion? (Answer: From the incisive foramen towards the uvula [TOP p581].)
-- What makes the shelves adhere? (Answer: A sticky glycoprotein on the medial edge epithelia [TPD p852].)
-- Number of ossification centers of the hard palate? (Answer: Four [TPD p853].)
-- Where is the maxillary ossification center? (Answer: Above the developing deciduous canine germ [TPD p853].)
+- What makes the shelves adhere? (Answer: A sticky glycoprotein on the medial edge epithelia [TPD4 p914].)
+- Number of ossification centers of the hard palate? (Answer: Four [TPD4 p915].)
+- Where is the maxillary ossification center? (Answer: Above the developing deciduous canine germ [TPD4 p915].)
 
 
 ---
@@ -69717,13 +69734,13 @@ Draw **three frontal sections**: 7th week (shelves vertical beside the tongue), 
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
 
 ### High-Yield Key Points
-- Dursy-His: failure of fusion of median nasal and maxillary processes. Veau: failure of mesodermal ingrowth (TPD p850-851; TOP p581).
-- Incidence 0.3 to 6.5 per 1000 (TPD p851); 0.5 to 3.63 per 1000 (TOP p582).
-- Lowest in the Negroid race, highest in the Mongoloid (TPD p851).
-- Cleft lip: males. Isolated cleft palate: females. Unilateral and left side are commoner (TPD p851; TOP p582).
+- Dursy-His: failure of fusion of median nasal and maxillary processes. Veau: failure of mesodermal ingrowth (TPD4 p912-913; TOP p581).
+- Incidence 0.3 to 6.5 per 1000 (TPD4 p913); 0.5 to 3.63 per 1000 (TOP p582).
+- Lowest in the Negroid race, highest in the Mongoloid (TPD4 p913).
+- Cleft lip: males. Isolated cleft palate: females. Unilateral and left side are commoner (TPD4 p913; TOP p582).
 - Lip alone 25%, palate alone 25%, both 50% (TOP p582).
-- Most clefts are multifactorial (TPD p851; TOP p583).
-- Recurrence risk with one affected child: 2 to 5 percent (TPD p867); one sibling 4.4% (TOP p582).
+- Most clefts are multifactorial (TPD4 p913; TOP p583).
+- Recurrence risk with one affected child: 2 to 5 percent (TPD4 p927); one sibling 4.4% (TOP p582).
 
 > [!TIP]
 > **Clinical Pearl:** Look at the lower lip of every child with a cleft. Lip pits mean Van der Woude syndrome, and then the family needs a geneticist.
@@ -69737,14 +69754,14 @@ Draw **three frontal sections**: 7th week (shelves vertical beside the tongue), 
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe the etiopathogenesis of clefting (questionnaire item 2, *TPD Reference, p868*).
+* **Long Essay (15 Marks):** Describe the etiopathogenesis of clefting (questionnaire item 2, *TPD4 Reference, p928*).
 * **Short Notes (5 Marks each):** (a) Theories of cleft formation; (b) Incidence of cleft lip and palate; (c) Syndromes associated with clefts.
 * **Brief Answers (2 Marks each):** (1) Dursy-His hypothesis; (2) Van der Woude syndrome; (3) Pierre Robin syndrome; (4) Teratogens causing clefts; (5) Why cleft palate is commoner in girls.
 
 
 #### 2. Pathogenesis and Theories
 
-### Mesodermal Reinforcement *(TPD Reference, p850-851)*
+### Mesodermal Reinforcement *(TPD4 Reference, p912-913)*
 Given by **Victor Veau**, developed by **Stark in 1954**. The upper lip and jaw form when mesoderm penetrates between the layers of an epithelial membrane formed by the invagination of the oral pit. The mesenchyme may come from the **neural crest** and migrates by **three routes**: one over the top of the head into the frontal prominence, two around the sides into the cheeks. A cleft of lip, alveolus or anterior palate is due to **failure of mesoderm** and breakdown of the unsupported membrane, not failure of fusion of separate processes.
 
 ### Theories
@@ -69752,13 +69769,13 @@ Given by **Victor Veau**, developed by **Stark in 1954**. The upper lip and jaw 
 | Theory | Idea |
 | :--- | :--- |
 | **Dursy-His** | Failure of fusion between median nasal and maxillary process *(both)* |
-| **Veau** | Failure of mesodermal ingrowth: between the palatal shelves *(TPD p851)*; between the two layers of the epithelial membrane, Fleischmann, Veau and Stark *(TOP p581)* |
-| **Cyst** | Rupture of a cyst at the site of fusion *(TOP p581)*; inclusion cyst pathology *(TPD p851)* |
+| **Veau** | Failure of mesodermal ingrowth: between the palatal shelves *(TPD4 p913)*; between the two layers of the epithelial membrane, Fleischmann, Veau and Stark *(TOP p581)* |
+| **Cyst** | Rupture of a cyst at the site of fusion *(TOP p581)*; inclusion cyst pathology *(TPD4 p913)* |
 
-### Mechanisms of Cleft Palate *(TPD p851; TOP p581-582)*
+### Mechanisms of Cleft Palate *(TPD4 p913; TOP p581-582)*
 1. Alteration of intrinsic palatal shelf force.
-2. Excessive head width or diminutive shelves (TPD).
-3. Excessive tongue resistance (TPD).
+2. Excessive head width or diminutive shelves (TPD4).
+3. Excessive tongue resistance (TPD4).
 4. Failure of the tongue to drop down, as in **Pierre Robin** syndrome.
 5. Nonfusion of shelves.
 6. Fusion with later breakdown, from inadequate mesodermal migration (TOP).
@@ -69767,7 +69784,7 @@ Given by **Victor Veau**, developed by **Stark in 1954**. The upper lip and jaw 
 
 #### 3. Incidence
 
-| Point | TPD Reference (p851) | TOP Reference (p582) |
+| Point | TPD4 Reference (p913) | TOP Reference (p582) |
 | :--- | :--- | :--- |
 | **Overall** | 0.3 to 6.5 per 1000 live births | 0.5 to 3.63 per 1000 live births |
 | **Race** | 1:1000 Caucasian, 1:500 Asian, 1:2000 African American; Negroid least, Mongoloid most | Per 1000: Negro 0.5, Caucasian 1.0, Japanese 2.34, American 2.91 |
@@ -69778,7 +69795,7 @@ Given by **Victor Veau**, developed by **Stark in 1954**. The upper lip and jaw 
 
 **Type, Fogh-Anderson 1942:** cleft lip alone 25%, cleft palate alone 25%, both 50% *(TOP p582)*.
 
-About **25 percent** have an associated birth defect, chromosomal abnormality or genetic syndrome; more than **400 syndromes** are reported *(TPD p851)*.
+About **25 percent** have an associated birth defect, chromosomal abnormality or genetic syndrome; more than **400 syndromes** are reported *(TPD4 p913)*.
 
 ### India *(TOP Reference, p582, Table 11.18c; read from the page image)*
 
@@ -69802,7 +69819,7 @@ About **25 percent** have an associated birth defect, chromosomal abnormality or
 
 #### 4. Etiology
 
-### TPD Reference *(p851)*
+### TPD4 Reference *(p913)*
 1. **Heredity:** runs in families.
 2. **Environment:** teratogens such as rubella virus and thalidomide.
 3. **Mutant genes:** syndromes with Mendelian inheritance, e.g. lobster defect: cleft with ectodermal dysplasia.
@@ -69823,12 +69840,12 @@ About **25 percent** have an associated birth defect, chromosomal abnormality or
 | **Maternal** | Alcohol, smoking, hypoxia |
 | **Gene-environment (polygenic)** | Multiple genes with small defects plus environment; most human clefts |
 
-[NOTE] The books differ on Van der Woude syndrome: autosomal **dominant** in TPD (p857), recessive in TOP (p583). Dominant is the accepted pattern (extra).
+[NOTE] The books differ on Van der Woude syndrome: autosomal **dominant** in TPD4 (p917), recessive in TOP (p583). Dominant is the accepted pattern (extra).
 
 
 #### 5. Associated Syndromes
 
-### TPD Reference *(p857)*
+### TPD4 Reference *(p917)*
 
 | Inheritance | Syndromes |
 | :--- | :--- |
@@ -69853,11 +69870,11 @@ About **25 percent** have an associated birth defect, chromosomal abnormality or
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Commonest picture:** a boy, left side, unilateral, lip and palate together *(TPD p851; TOP p582)*.
+* **Commonest picture:** a boy, left side, unilateral, lip and palate together *(TPD4 p913; TOP p582)*.
 * **Catch question:** why more cleft palate in girls? Shelves fuse one week later *(TOP p582)*.
-* **Catch question:** which vitamin deficiencies? Folic acid and vitamin A *(TPD p851)*.
+* **Catch question:** which vitamin deficiencies? Folic acid and vitamin A *(TPD4 p913)*.
 * **Catch question:** small jaw, tongue falling back, cleft palate? Pierre Robin *(TOP p583)*.
-* **Catch question:** is most clefting inherited in a Mendelian way? No, it is multifactorial *(TPD p851; TOP p583)*.
+* **Catch question:** is most clefting inherited in a Mendelian way? No, it is multifactorial *(TPD4 p913; TOP p583)*.
 
 
 #### 7. Must-Draw Diagram: Two Theories of Cleft Lip
@@ -69867,7 +69884,7 @@ Draw **two panels**: Dursy-His (two processes that do not meet) and Veau (epithe
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Cleft Lip (with or without Palate) versus Isolated Cleft Palate (TPD p851; TOP p582)
+##### Cleft Lip (with or without Palate) versus Isolated Cleft Palate (TPD4 p913; TOP p582)
 
 | Feature | Cleft lip with or without palate | Isolated cleft palate |
 | --- | --- | --- |
@@ -69881,21 +69898,21 @@ Draw **two panels**: Dursy-His (two processes that do not meet) and Veau (epithe
 
 
 ### High-Yield Viva Voce Pearls
-- State the Dursy-His hypothesis. (Answer: Failure of fusion between the median nasal and maxillary processes [TPD p851; TOP p581].)
-- State Veau's hypothesis. (Answer: Failure of ingrowth of mesoderm [TPD p851; TOP p581].)
-- Who developed the mesodermal theory in 1954? (Answer: Stark [TPD p850].)
-- Overall incidence? (Answer: 0.3 to 6.5 per 1000 in TPD, 0.5 to 3.63 per 1000 in TOP [TPD p851; TOP p582].)
-- Which race has the highest incidence? (Answer: Mongoloid [TPD p851].)
-- Which side is commoner? (Answer: Left [TPD p851; TOP p582].)
-- Sex predilection of cleft palate alone? (Answer: Female [TPD p851; TOP p582].)
+- State the Dursy-His hypothesis. (Answer: Failure of fusion between the median nasal and maxillary processes [TPD4 p913; TOP p581].)
+- State Veau's hypothesis. (Answer: Failure of ingrowth of mesoderm [TPD4 p913; TOP p581].)
+- Who developed the mesodermal theory in 1954? (Answer: Stark [TPD4 p912].)
+- Overall incidence? (Answer: 0.3 to 6.5 per 1000 in TPD4, 0.5 to 3.63 per 1000 in TOP [TPD4 p913; TOP p582].)
+- Which race has the highest incidence? (Answer: Mongoloid [TPD4 p913].)
+- Which side is commoner? (Answer: Left [TPD4 p913; TOP p582].)
+- Sex predilection of cleft palate alone? (Answer: Female [TPD4 p913; TOP p582].)
 - Share of combined cleft lip and palate? (Answer: 50 percent [TOP p582].)
-- Two teratogens named in both books? (Answer: Rubella and thalidomide [TPD p851; TOP p583].)
+- Two teratogens named in both books? (Answer: Rubella and thalidomide [TPD4 p913; TOP p583].)
 - Antiepileptic drug that causes clefts? (Answer: Diphenyl hydantoin [TOP p583].)
-- Syndrome with lip pits? (Answer: Van der Woude [TPD p857; TOP p583].)
+- Syndrome with lip pits? (Answer: Van der Woude [TPD4 p917; TOP p583].)
 - Features of Pierre Robin syndrome? (Answer: Micrognathia and glossoptosis with respiratory obstruction, with cleft palate [TOP p583].)
-- Two trisomies with clefts in TPD's syndrome list? (Answer: 13 and 18 [TPD p857].)
-- Recurrence risk after one affected child? (Answer: 2 to 5 percent [TPD p867].)
-- How many clefts are syndromic or have other defects? (Answer: About 25 percent [TPD p851].)
+- Two trisomies with clefts in TPD4's syndrome list? (Answer: 13 and 18 [TPD4 p917].)
+- Recurrence risk after one affected child? (Answer: 2 to 5 percent [TPD4 p927].)
+- How many clefts are syndromic or have other defects? (Answer: About 25 percent [TPD4 p913].)
 
 
 ---
@@ -69905,12 +69922,12 @@ Draw **two panels**: Dursy-His (two processes that do not meet) and Veau (epithe
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Morphological: Davis and Ritchie 1922, Veau 1931 (TPD p853-854; TOP p583).
-- Veau: I soft palate; II hard and soft; III complete unilateral; IV complete bilateral (TPD p854; TOP p583, p586).
-- Embryological: Fogh-Anderson 1942, Kernahan and Stark 1958, Spina 1974 (TPD p854; TOP p586).
-- Kernahan and Stark: primary palate, secondary palate, both; the incisive foramen is the landmark (TPD p854; TOP p586).
-- Symbolic: Schuchardt and Pfeiffer; Kernahan's striped Y, 9 areas; Millard adds the nasal floor, 11 areas (TPD p854-855; TOP p586).
-- Tessier: 0 to 14, orbit as the landmark (TPD p855).
+- Morphological: Davis and Ritchie 1922, Veau 1931 (TPD4 p915; TOP p583).
+- Veau: I soft palate; II hard and soft; III complete unilateral; IV complete bilateral (TPD4 p915; TOP p583, p586).
+- Embryological: Fogh-Anderson 1942, Kernahan and Stark 1958, Spina 1974 (TPD4 p915; TOP p586).
+- Kernahan and Stark: primary palate, secondary palate, both; the incisive foramen is the landmark (TPD4 p915; TOP p586).
+- Symbolic: Schuchardt and Pfeiffer; Kernahan's striped Y, 9 areas; Millard adds the nasal floor, 11 areas (TPD4 p916; TOP p586).
+- Tessier: 0 to 14, orbit as the landmark (TPD4 p916).
 
 > [!TIP]
 > **Clinical Pearl:** Say Veau in the viva, draw the striped Y on the chart. One is quick to speak and the other records side, site and extent at a glance.
@@ -69924,14 +69941,14 @@ Draw **two panels**: Dursy-His (two processes that do not meet) and Veau (epithe
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Classify the clefts (questionnaire item 3, *TPD Reference, p868*; *TOP Reference, p597*).
+* **Long Essay (15 Marks):** Classify the clefts (questionnaire item 3, *TPD4 Reference, p928*; *TOP Reference, p597*).
 * **Short Notes (5 Marks each):** (a) Veau's classification; (b) Kernahan's striped Y; (c) Tessier's classification.
 * **Brief Answers (2 Marks each):** (1) Davis and Ritchie group 3; (2) Millard's modification; (3) Areas 9 and 11 of the striped Y; (4) Spina's groups; (5) Landmark of Tessier clefts.
 
 
 #### 2. Outline
 
-*(TPD Reference, p853; TOP Reference, p583, p586)*
+*(TPD4 Reference, p915; TOP Reference, p583, p586)*
 
 | Basis | Systems |
 | :--- | :--- |
@@ -69945,7 +69962,7 @@ Draw **two panels**: Dursy-His (two processes that do not meet) and Veau (epithe
 
 #### 3. Morphological Classifications
 
-### Davis and Ritchie (1922) *(TPD Reference, p853)*
+### Davis and Ritchie (1922) *(TPD4 Reference, p915)*
 
 | Group | Cleft |
 | :--- | :--- |
@@ -69953,7 +69970,7 @@ Draw **two panels**: Dursy-His (two processes that do not meet) and Veau (epithe
 | **2. Postalveolar** | Soft and hard palate, in any degree, up to the alveolar ridge; submucous included |
 | **3. Alveolar** | Complete clefts of palate and alveolar ridge; unilateral, medial, bilateral |
 
-### Veau (1931) *(TPD p854; TOP p583, p586)*
+### Veau (1931) *(TPD4 p915; TOP p583, p586)*
 
 | Group | Cleft |
 | :--- | :--- |
@@ -69967,14 +69984,14 @@ Veau leaves out an isolated cleft lip (extra).
 
 #### 4. Embryological Classifications
 
-### Fogh-Anderson (1942) *(TPD Reference, p854)*
+### Fogh-Anderson (1942) *(TPD4 Reference, p915)*
 1. **Hare lip**, including the alveolus as far back as the incisive foramen.
 2. **Hare lip and cleft palate.**
 3. **Isolated cleft of the palate**, as far forward as the incisive foramen.
 
-### Kernahan and Stark (1958) *(TPD p854; TOP p586)*
+### Kernahan and Stark (1958) *(TPD4 p915; TOP p586)*
 
-| Group | Subdivisions in TPD | Subdivisions in TOP |
+| Group | Subdivisions in TPD4 | Subdivisions in TOP |
 | :--- | :--- | :--- |
 | **Primary palate** | Unilateral, median, bilateral; complete or incomplete. Median complete: premaxilla absent; incomplete: premaxilla rudimentary | Unilateral, bilateral; total, subtotal |
 | **Secondary palate only** | Complete, incomplete, submucous | Total, subtotal, submucous |
@@ -69986,7 +70003,7 @@ Veau leaves out an isolated cleft lip (extra).
 * **III. Post-incisive foramen:** total, partial.
 * **IV. Rare facial clefts.**
 
-### American Cleft Palate Association *(TPD Reference, p854)*
+### American Cleft Palate Association *(TPD4 Reference, p916)*
 
 | Division | Parts |
 | :--- | :--- |
@@ -69997,12 +70014,12 @@ Veau leaves out an isolated cleft lip (extra).
 
 #### 5. Symbolic Classifications
 
-**Schuchardt and Pfeiffer** *(TPD Reference, p854)*: a chart with right and left boxes for lip, alveolus and hard palate and a triangle for the soft palate; shaded for **total** or **partial** cleft.
+**Schuchardt and Pfeiffer** *(TPD4 Reference, p916)*: a chart with right and left boxes for lip, alveolus and hard palate and a triangle for the soft palate; shaded for **total** or **partial** cleft.
 
-### Striped Y *(TPD p854-855; TOP p586; numbers read from the page images)*
+### Striped Y *(TPD4 p916; TOP p586; numbers read from the page images)*
 Kernahan proposed it in **1971** for rapid graphic presentation. The shaded area shows the cleft; the **incisive foramen** is where the limbs meet.
 
-| Area | Kernahan, 9 areas (TPD p855) | Millard, 11 areas (TPD p855; TOP p586) |
+| Area | Kernahan, 9 areas (TPD4 p916) | Millard, 11 areas (TPD4 p916; TOP p586) |
 | :--- | :--- | :--- |
 | **Nasal floor** | Not included | 1 right, 5 left |
 | **Lip** | 1, 4 | 2, 6 |
@@ -70016,7 +70033,7 @@ Kernahan proposed it in **1971** for rapid graphic presentation. The shaded area
 
 #### 6. Tessier Classification of Orofacial Clefts
 
-*(TPD Reference, p855; TOP p586 gives 1976 as the date)*
+*(TPD4 Reference, p916; TOP p586 gives 1976 as the date)*
 
 * Clefts are numbered **0 to 14**; the **orbit** is the landmark.
 * Above the upper eyelid: **cranial** clefts. Below the lower eyelid: **facial** clefts.
@@ -70025,11 +70042,11 @@ Kernahan proposed it in **1971** for rapid graphic presentation. The shaded area
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* Veau in one breath: **soft; soft and hard; unilateral; bilateral** *(TPD p854)*.
-* **Catch question:** what did Millard add? The nasal floor *(TPD p855)*.
-* **Catch question:** cleft of the left lip and alveolus on Kernahan's Y? Areas 4 and 5 *(TPD p855)*.
-* **Catch question:** which system uses the orbit? Tessier *(TPD p855)*.
-* **Catch question:** landmark of the embryological systems? Incisive foramen *(TPD p854; TOP p586)*.
+* Veau in one breath: **soft; soft and hard; unilateral; bilateral** *(TPD4 p915)*.
+* **Catch question:** what did Millard add? The nasal floor *(TPD4 p916)*.
+* **Catch question:** cleft of the left lip and alveolus on Kernahan's Y? Areas 4 and 5 *(TPD4 p916)*.
+* **Catch question:** which system uses the orbit? Tessier *(TPD4 p916)*.
+* **Catch question:** landmark of the embryological systems? Incisive foramen *(TPD4 p915; TOP p586)*.
 
 
 #### 8. Must-Draw Diagram: Veau's Groups and the Striped Y
@@ -70039,7 +70056,7 @@ Draw **four palates** for Veau I to IV and the **striped Y** with its numbers an
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Veau versus Kernahan and Stark (TPD p854; TOP p583, p586)
+##### Veau versus Kernahan and Stark (TPD4 p915; TOP p583, p586)
 
 | Feature | Veau | Kernahan and Stark |
 | --- | --- | --- |
@@ -70049,7 +70066,7 @@ Draw **four palates** for Veau I to IV and the **striped Y** with its numbers an
 | Landmark | Extent of cleft | Incisive foramen: primary and secondary palate |
 
 
-##### Kernahan versus Millard Striped Y (TPD p855)
+##### Kernahan versus Millard Striped Y (TPD4 p916)
 
 | Feature | Kernahan | Millard |
 | --- | --- | --- |
@@ -70063,20 +70080,20 @@ Draw **four palates** for Veau I to IV and the **striped Y** with its numbers an
 
 
 ### High-Yield Viva Voce Pearls
-- Veau group I? (Answer: Cleft of the soft palate only [TPD p854; TOP p583].)
-- Veau group IV? (Answer: Complete bilateral cleft of soft and hard palate, alveolar ridge and lip [TPD p854; TOP p586].)
-- Year of Davis and Ritchie's classification? (Answer: 1922 [TPD p853; TOP p583].)
-- Davis and Ritchie group 2? (Answer: Postalveolar clefts of the soft and hard palate, submucous included [TPD p853].)
-- Basis of Kernahan and Stark's classification? (Answer: Embryology: primary and secondary palate [TPD p854; TOP p586].)
+- Veau group I? (Answer: Cleft of the soft palate only [TPD4 p915; TOP p583].)
+- Veau group IV? (Answer: Complete bilateral cleft of soft and hard palate, alveolar ridge and lip [TPD4 p915; TOP p586].)
+- Year of Davis and Ritchie's classification? (Answer: 1922 [TPD4 p915; TOP p583].)
+- Davis and Ritchie group 2? (Answer: Postalveolar clefts of the soft and hard palate, submucous included [TPD4 p915].)
+- Basis of Kernahan and Stark's classification? (Answer: Embryology: primary and secondary palate [TPD4 p915; TOP p586].)
 - Who proposed the striped Y, and when? (Answer: Kernahan, 1971 [TOP p586].)
-- What did Millard add? (Answer: The nasal floor [TPD p855].)
-- Lip areas in Kernahan's Y? (Answer: 1 and 4 [TPD p855].)
-- Soft palate area in Millard's Y? (Answer: 11 [TPD p855; TOP p586].)
-- What does the junction of the Y represent? (Answer: Incisive foramen [TPD p855; TOP p586].)
-- Landmark of Tessier's classification? (Answer: The orbit [TPD p855].)
-- Number of Tessier clefts? (Answer: 0 to 14 [TPD p855].)
+- What did Millard add? (Answer: The nasal floor [TPD4 p916].)
+- Lip areas in Kernahan's Y? (Answer: 1 and 4 [TPD4 p916].)
+- Soft palate area in Millard's Y? (Answer: 11 [TPD4 p916; TOP p586].)
+- What does the junction of the Y represent? (Answer: Incisive foramen [TPD4 p916; TOP p586].)
+- Landmark of Tessier's classification? (Answer: The orbit [TPD4 p916].)
+- Number of Tessier clefts? (Answer: 0 to 14 [TPD4 p916].)
 - Spina's group II? (Answer: Transincisive foramen clefts: lip, alveolus and palate [TOP p586].)
-- How does the Schuchardt and Pfeiffer chart show extent? (Answer: Shading for total or partial cleft [TPD p854].)
+- How does the Schuchardt and Pfeiffer chart show extent? (Answer: Shading for total or partial cleft [TPD4 p916].)
 
 
 ---
@@ -70086,11 +70103,11 @@ Draw **four palates** for Veau I to IV and the **striped Y** with its numbers an
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Complaints: facial deformity, inability to feed, nasal regurgitation (TPD p857; TOP p587).
-- Lateral incisor next to the cleft is often missing; supernumerary, natal and fused teeth are frequent (TPD p857; TOP p588).
-- Hypoplastic, rotated central incisors beside the alveolar cleft; posterior crossbite (TPD p857; TOP p587-588).
-- Otitis media develops within the 1st month in most infants with cleft palate (TPD p857).
-- Consonants p, b, t, d, k, g are retarded (TPD p857).
+- Complaints: facial deformity, inability to feed, nasal regurgitation (TPD4 p919; TOP p587).
+- Lateral incisor next to the cleft is often missing; supernumerary, natal and fused teeth are frequent (TPD4 p917; TOP p588).
+- Hypoplastic, rotated central incisors beside the alveolar cleft; posterior crossbite (TPD4 p917; TOP p587-588).
+- Otitis media develops within the 1st month in most infants with cleft palate (TPD4 p917).
+- Consonants p, b, t, d, k, g are retarded (TPD4 p917).
 - Unrepaired clefts grow a functionally normal face; repair, not the cleft, restricts the midface (TOP p587).
 
 > [!TIP]
@@ -70105,16 +70122,16 @@ Draw **four palates** for Veau I to IV and the **striped Y** with its numbers an
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What are the dental features of cleft patients? (questionnaire item 4, *TPD Reference, p868*). What are the common dental findings in cleft lip and palate patients before and following surgery? (*TOP Reference, p597*)
+* **Long Essay (15 Marks):** What are the dental features of cleft patients? (questionnaire item 4, *TPD4 Reference, p928*). What are the common dental findings in cleft lip and palate patients before and following surgery? (*TOP Reference, p597*)
 * **Short Notes (5 Marks each):** (a) Facial growth after lip and palate repair; (b) Speech and hearing problems in clefts; (c) Examination of the cleft infant.
 * **Brief Answers (2 Marks each):** (1) Natal teeth in clefts; (2) Glue ear; (3) Consonant sounds affected; (4) Premaxilla in bilateral cleft; (5) When is the nose corrected?
 
 
 #### 2. Examination
 
-* **Position:** head gently lowered onto the dentist's lap; the parent sits facing the dentist and controls the arms and legs *(TPD Reference, p855)*.
-* **Mirror:** small, No. 2, **18 mm** diameter *(TPD p855)*.
-* **Note:** type of cleft; number of teeth, eruption pattern, morphology, position, missing teeth, enamel hypoplasia, supernumerary teeth *(TPD p855, p857)*.
+* **Position:** head gently lowered onto the dentist's lap; the parent sits facing the dentist and controls the arms and legs *(TPD4 Reference, p917)*.
+* **Mirror:** small, No. 2, **18 mm** diameter *(TPD4 p917)*.
+* **Note:** type of cleft; number of teeth, eruption pattern, morphology, position, missing teeth, enamel hypoplasia, supernumerary teeth *(TPD4 p917)*.
 
 
 #### 3. Features by Type
@@ -70127,7 +70144,7 @@ Draw **four palates** for Veau I to IV and the **striped Y** with its numbers an
 | **Lip** | Cleft | Small prolabium; shallow gingivolabial sulcus |
 | **Jaw** | Cleft alveolus; hypoplastic, collapsed maxilla on the cleft side; cleft palate | **Protruded premaxilla** |
 
-*TPD (p857)*: if the cleft reaches the floor of the nose, the alar cartilage is flared and the columella is pulled to the **noncleft** side. In complete bilateral cleft the premaxilla is protuberant and **mobile**, and the profile is noticeably convex, more so as the child grows.
+*TPD4 (p917)*: if the cleft reaches the floor of the nose, the alar cartilage is flared and the columella is pulled to the **noncleft** side. In complete bilateral cleft the premaxilla is protuberant and **mobile**, and the profile is noticeably convex, more so as the child grows.
 
 **Older children:** malposed rotated incisors, hypoplastic teeth (lateral incisor and canine of the cleft side), posterior crossbite, supernumerary teeth, crowding *(TOP p587-588)*.
 
@@ -70136,20 +70153,20 @@ Draw **four palates** for Veau I to IV and the **striped Y** with its numbers an
 
 | Problem | Detail |
 | :--- | :--- |
-| **Natal and neonatal teeth** | Maxillary central incisor region, in complete unilateral or bilateral cleft palate *(TPD p857)* |
-| **Missing teeth** | Lateral incisor, primary or permanent, beside the cleft; premolars *(TPD p857)* |
-| **Supernumerary teeth** | Frequent in complete clefts *(TPD p857)*; may replace the lateral incisor and erupt at birth as natal teeth *(TOP p588)* |
-| **Ectopic eruption** | Primary lateral incisor palatal to or within the cleft; permanent canine palatally into the cleft *(TPD p857)* |
-| **Shape** | Microdontia, macrodontia, fused teeth *(TPD)*; T-cingulum, peg-shaped teeth, thick curved incisors, gemination, geminated conical tooth *(TOP p588)* |
+| **Natal and neonatal teeth** | Maxillary central incisor region, in complete unilateral or bilateral cleft palate *(TPD4 p917)* |
+| **Missing teeth** | Lateral incisor, primary or permanent, beside the cleft; premolars *(TPD4 p917)* |
+| **Supernumerary teeth** | Frequent in complete clefts *(TPD4 p917)*; may replace the lateral incisor and erupt at birth as natal teeth *(TOP p588)* |
+| **Ectopic eruption** | Primary lateral incisor palatal to or within the cleft; permanent canine palatally into the cleft *(TPD4 p917)* |
+| **Shape** | Microdontia, macrodontia, fused teeth *(TPD4)*; T-cingulum, peg-shaped teeth, thick curved incisors, gemination, geminated conical tooth *(TOP p588)* |
 | **Enamel** | Hypoplasia, chiefly incisors beside the alveolar defect; also deciduous canines, molars and first permanent molars *(TOP p588)* |
 | **Eruption** | Permanent teeth delayed *(TOP p588)* |
-| **Occlusion** | Traumatic anterior deep bite, which strips the labial gingiva of lower incisors; posterior crossbite; rotated permanent central incisor *(TPD p857)* |
-| **Bone** | Deficient alveolar bone and premature loss of permanent teeth beside the cleft *(TPD p857)* |
+| **Occlusion** | Traumatic anterior deep bite, which strips the labial gingiva of lower incisors; posterior crossbite; rotated permanent central incisor *(TPD4 p917)* |
+| **Bone** | Deficient alveolar bone and premature loss of permanent teeth beside the cleft *(TPD4 p917)* |
 
 
 #### 5. Associated Conditions
 
-| Problem | Detail *(TPD Reference, p857)* |
+| Problem | Detail *(TPD4 Reference, p917)* |
 | :--- | :--- |
 | **Ear** | Middle ear disease with hearing loss; otitis media in most, if not all, within the **1st month** of life. *TOP (p589, p596)*: abnormal eustachian tube; "**glue ear**" |
 | **Speech** | Retarded consonants **p, b, t, d, k, g**; poor early vocabulary; nasal twang, difficulty in articulation |
@@ -70185,11 +70202,11 @@ A **functionally normal** facial skeleton develops, except for the bony defect a
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Missing lateral, extra tooth, hypoplastic central, crossbite:** the four dental signs *(TPD p857)*.
+* **Missing lateral, extra tooth, hypoplastic central, crossbite:** the four dental signs *(TPD4 p917)*.
 * **Catch question:** which way does the nasal tip turn? To the normal side *(TOP p587)*.
-* **Catch question:** why test hearing in a cleft palate? Otitis media from poor eustachian tube function *(TPD p857; TOP p596)*.
+* **Catch question:** why test hearing in a cleft palate? Otitis media from poor eustachian tube function *(TPD4 p917; TOP p596)*.
 * **Catch question:** an adult with an unrepaired cleft: is the midface retruded? Usually not; it is functionally normal *(TOP p587)*.
-* **Catch question:** nose correction first or last? Last *(TPD p857)*.
+* **Catch question:** nose correction first or last? Last *(TPD4 p917)*.
 
 
 #### 8. Must-Draw Diagram: Unilateral Cleft Face and Arch
@@ -70207,7 +70224,7 @@ Draw the **face** with a left cleft (nasal tip to the normal side, flared ala) a
 | Result | Retruded midface | Retroclined teeth |
 
 
-##### Unilateral versus Bilateral Complete Cleft (TPD p857; TOP p587)
+##### Unilateral versus Bilateral Complete Cleft (TPD4 p917; TOP p587)
 
 | Feature | Unilateral | Bilateral |
 | --- | --- | --- |
@@ -70221,18 +70238,18 @@ Draw the **face** with a left cleft (nasal tip to the normal side, flared ala) a
 
 
 ### High-Yield Viva Voce Pearls
-- Three chief complaints in a cleft infant? (Answer: Facial deformity, inability to feed, nasal regurgitation of fluids [TPD p857].)
-- Which tooth is most often missing? (Answer: Lateral incisor adjacent to the cleft [TPD p857].)
-- Where do natal teeth occur in clefts? (Answer: Maxillary central incisor region [TPD p857].)
-- Which permanent tooth may erupt into the cleft? (Answer: Canine [TPD p857].)
-- Which consonants are affected? (Answer: p, b, t, d, k, g [TPD p857].)
-- When does otitis media begin? (Answer: Within the 1st month of life [TPD p857].)
+- Three chief complaints in a cleft infant? (Answer: Facial deformity, inability to feed, nasal regurgitation of fluids [TPD4 p919].)
+- Which tooth is most often missing? (Answer: Lateral incisor adjacent to the cleft [TPD4 p917].)
+- Where do natal teeth occur in clefts? (Answer: Maxillary central incisor region [TPD4 p917].)
+- Which permanent tooth may erupt into the cleft? (Answer: Canine [TPD4 p917].)
+- Which consonants are affected? (Answer: p, b, t, d, k, g [TPD4 p917].)
+- When does otitis media begin? (Answer: Within the 1st month of life [TPD4 p917].)
 - What is glue ear? (Answer: Blockage with a glutinous secretion in the ear, common in clefts [TOP p589].)
-- Premaxilla in complete bilateral cleft? (Answer: Protuberant and mobile [TPD p857].)
-- How is the infant held for examination? (Answer: Head on the dentist's lap, parent facing the dentist and controlling the limbs [TPD p855].)
+- Premaxilla in complete bilateral cleft? (Answer: Protuberant and mobile [TPD4 p917].)
+- How is the infant held for examination? (Answer: Head on the dentist's lap, parent facing the dentist and controlling the limbs [TPD4 p917].)
 - Facial growth in an unrepaired cleft? (Answer: Functionally normal except at the bony defect [TOP p587].)
 - Effect of palate repair on growth? (Answer: May inhibit maxillary growth and narrow the arch by scar contracture [TOP p587].)
-- When are nasal deformities corrected? (Answer: After all cleft deformities and associated problems [TPD p857].)
+- When are nasal deformities corrected? (Answer: After all cleft deformities and associated problems [TPD4 p917].)
 - Two shape anomalies of teeth in clefts? (Answer: T-cingulum and peg-shaped teeth [TOP p588].)
 
 
@@ -70243,13 +70260,13 @@ Draw the **face** with a left cleft (nasal tip to the normal side, flared ala) a
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Copper proposed that all clinicians act as a team; the first clinic was Lancaster, Pennsylvania (TPD p858).
-- Best time for team evaluation: the first few days or weeks of life (TPD p858).
+- Copper proposed that all clinicians act as a team; the first clinic was Lancaster, Pennsylvania (TPD4 p919).
+- Best time for team evaluation: the first few days or weeks of life (TPD4 p920).
 - TOP: the plastic surgeon usually heads the team (TOP p588-589).
-- Pedodontist: presurgical orthopedics, obturator, growth, oral health, motivation (TPD p859; TOP p589).
-- Weachter, 1959: 10 parental attitudes (TPD p858).
-- 2D ultrasound at 18-23 weeks: detection rose from 16 to 75 percent (TPD p866).
-- Recurrence risk with one affected child: 2 to 5 percent (TPD p867).
+- Pedodontist: presurgical orthopedics, obturator, growth, oral health, motivation (TPD4 p920; TOP p589).
+- Weachter, 1959: 10 parental attitudes (TPD4 p919).
+- 2D ultrasound at 18-23 weeks: detection rose from 16 to 75 percent (TPD4 p927).
+- Recurrence risk with one affected child: 2 to 5 percent (TPD4 p927).
 
 > [!TIP]
 > **Clinical Pearl:** Tell the parents early and plainly that nothing they did caused the cleft. A mother free of guilt feeds and brings the child better than any reminder card.
@@ -70263,17 +70280,17 @@ Draw the **face** with a left cleft (nasal tip to the normal side, flared ala) a
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe the cleft management team (questionnaire item 5, *TPD Reference, p868*). What is the role of pedodontist in cleft lip and palate patients? (*TOP Reference, p597*)
-* **Short Notes (5 Marks each):** (a) Prenatal genetic counseling of clefts (item 9, *TPD p868*); (b) Parental attitudes to a cleft child; (c) Fundamentals of the cleft palate team.
+* **Long Essay (15 Marks):** Describe the cleft management team (questionnaire item 5, *TPD4 Reference, p928*). What is the role of pedodontist in cleft lip and palate patients? (*TOP Reference, p597*)
+* **Short Notes (5 Marks each):** (a) Prenatal genetic counseling of clefts (item 9, *TPD4 p928*); (b) Parental attitudes to a cleft child; (c) Fundamentals of the cleft palate team.
 * **Brief Answers (2 Marks each):** (1) Weachter's attitudes; (2) Recurrence risk; (3) Role of the audiologist; (4) Prenatal ultrasound; (5) Role of the nurse.
 
 ### Formal Verbatim Definition
-> **Cleft palate-Craniofacial team (TPD):** "Group of professionals involved in the care and treatment of patients having cleft lip/palate and other craniofacial malformations; consists of representatives from some of the following specialties: pediatrics, plastic surgery, otolaryngology, audiology, speech-language pathology, pedodontics, psychiatry, orthodontics, prosthodontics, psychology, social service, nursing, radiology, genetics and oral surgery." *(TPD Reference, p850)*
+> **Cleft palate-Craniofacial team (TPD4):** "Group of professionals involved in the care and treatment of patients having cleft lip/palate and other craniofacial malformations; consists of representatives from some of the following specialties: pediatrics, plastic surgery, otolaryngology, audiology, speech-language pathology, pedodontics, psychiatry, orthodontics, prosthodontics, psychology, social service, nursing, radiology, genetics, and oral surgery." *(TPD4 Reference, p912)*
 
 
 #### 2. Fundamentals of the Team
 
-Before the **Lancaster Cleft Palate clinic in Pennsylvania** the child went from clinic to clinic. **Copper** suggested the team *(TPD Reference, p858)*.
+Before the **Lancaster Cleft Palate clinic in Pennsylvania** the child went from clinic to clinic. **Copper** suggested the team *(TPD4 Reference, p919)*.
 
 1. Interdisciplinary specialists with experience in clefts.
 2. Enough patients to maintain expertise.
@@ -70285,12 +70302,12 @@ Before the **Lancaster Cleft Palate clinic in Pennsylvania** the child went from
 8. Monitoring of short- and long-term outcomes.
 9. Outcomes include psychosocial well-being and effects on growth, function and appearance.
 
-*(TPD p858)*
+*(TPD4 p920)*
 
 
 #### 3. Members and Roles
 
-| Member | TPD Reference (p859) | TOP Reference (p589) |
+| Member | TPD4 Reference (p920) | TOP Reference (p589) |
 | :--- | :--- | :--- |
 | **Patient care coordinator** | Appointments and records | |
 | **Obstetrician** | First to see the child; refers | Refers; counsels parents |
@@ -70313,9 +70330,9 @@ Before the **Lancaster Cleft Palate clinic in Pennsylvania** the child went from
 
 #### 4. Parental Attitudes
 
-Sadness, guilt, anger, and fear about social acceptance; guilt at being disturbed by a repairable defect; loss of breastfeeding is traumatic. Later: teasing, peer acceptance, speech, learning, money. Adolescents need confidential talks with a professional. Surgery alone is less likely to change self-image if emotional issues are not addressed first *(TPD Reference, p858)*.
+Sadness, guilt, anger, and fear about social acceptance; guilt at being disturbed by a repairable defect; loss of breastfeeding is traumatic. Later: teasing, peer acceptance, speech, learning, money. Adolescents need confidential talks with a professional. Surgery alone is less likely to change self-image if emotional issues are not addressed first *(TPD4 Reference, p919)*.
 
-### Ten Concerns, Weachter (1959) *(TPD Reference, p858)*
+### Ten Concerns, Weachter (1959) *(TPD4 Reference, p919)*
 1. Child's appearance
 2. Request for immediate surgery
 3. Speech development
@@ -70328,13 +70345,13 @@ Sadness, guilt, anger, and fear about social acceptance; guilt at being disturbe
 10. Recurrence in other unborn children
 
 ### Counseling at Birth
-* Support and information; hold and nurse the infant for bonding; remove fear and guilt *(TPD p859)*.
+* Support and information; hold and nurse the infant for bonding; remove fear and guilt *(TPD4 p920)*.
 * Say that nothing is known which definitely results in the cleft, and nothing they could have done to prevent it. Explain the plan for surgery, dentistry and speech therapy, and how they can help *(TOP p590)*.
 
 
 #### 5. Prenatal and Genetic Counseling
 
-*(TPD Reference, p866-867)*
+*(TPD4 Reference, p926-927)*
 
 | Test | What it shows |
 | :--- | :--- |
@@ -70358,11 +70375,11 @@ Sadness, guilt, anger, and fear about social acceptance; guilt at being disturbe
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** who is the head of the team? The plastic surgeon in TOP *(TOP p589)*; TPD names a care coordinator for appointments and records *(TPD p859)*.
-* **Catch question:** can ultrasound exclude a cleft palate? No *(TPD p867)*.
-* **Catch question:** when should the team first see the baby? First few days or weeks *(TPD p858)*.
-* **Catch question:** one normal couple, one affected child: risk for the next? 2 to 5 percent *(TPD p867)*.
-* **Catch question:** which vitamin before conception? Folic acid *(TPD p867)*.
+* **Catch question:** who is the head of the team? The plastic surgeon in TOP *(TOP p589)*; TPD4 names a care coordinator for appointments and records *(TPD4 p920)*.
+* **Catch question:** can ultrasound exclude a cleft palate? No *(TPD4 p927)*.
+* **Catch question:** when should the team first see the baby? First few days or weeks *(TPD4 p920)*.
+* **Catch question:** one normal couple, one affected child: risk for the next? 2 to 5 percent *(TPD4 p927)*.
+* **Catch question:** which vitamin before conception? Folic acid *(TPD4 p927)*.
 
 
 #### 7. Must-Draw Diagram: The Team Wheel
@@ -70372,7 +70389,7 @@ Draw a **wheel** with the child and parents in the center and the members around
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Pedodontist versus Orthodontist in the Team (TPD p859; TOP p589)
+##### Pedodontist versus Orthodontist in the Team (TPD4 p920; TOP p589)
 
 | Feature | Pedodontist | Orthodontist |
 | --- | --- | --- |
@@ -70387,20 +70404,20 @@ Draw a **wheel** with the child and parents in the center and the members around
 
 
 ### High-Yield Viva Voce Pearls
-- Who suggested the team approach? (Answer: Copper [TPD p858].)
-- Where was the first cleft palate clinic? (Answer: Lancaster, Pennsylvania [TPD p858].)
-- Best time for the first team evaluation? (Answer: First few days or weeks of life [TPD p858].)
+- Who suggested the team approach? (Answer: Copper [TPD4 p919].)
+- Where was the first cleft palate clinic? (Answer: Lancaster, Pennsylvania [TPD4 p919].)
+- Best time for the first team evaluation? (Answer: First few days or weeks of life [TPD4 p920].)
 - Who heads the team in TOP? (Answer: Plastic surgeon [TOP p589].)
-- Four roles of the pedodontist? (Answer: Presurgical orthopedics, obturator, growth monitoring, oral health [TPD p859; TOP p589].)
+- Four roles of the pedodontist? (Answer: Presurgical orthopedics, obturator, growth monitoring, oral health [TPD4 p920; TOP p589].)
 - Who tests palatopharyngeal closure? (Answer: Speech pathologist [TOP p589].)
-- Who listed ten parental attitudes? (Answer: Weachter, 1959 [TPD p858].)
-- Name three of the ten. (Answer: Child appearance, feeding, speech development [TPD p858].)
+- Who listed ten parental attitudes? (Answer: Weachter, 1959 [TPD4 p919].)
+- Name three of the ten. (Answer: Child appearance, feeding, speech development [TPD4 p919].)
 - What do you tell guilty parents? (Answer: Nothing is known that definitely causes the cleft, and they could not have prevented it [TOP p590].)
-- When is cleft lip looked for on 2D ultrasound? (Answer: 18 to 23 weeks [TPD p866].)
-- Detection after routine views were added in the UK? (Answer: Rose from 16 to 75 percent [TPD p866].)
-- Recurrence risk with one affected child? (Answer: 2 to 5 percent [TPD p867].)
-- Three environmental risks to avoid? (Answer: Tobacco smoke, alcohol, isotretinoin [TPD p867].)
-- Role of the prosthodontist? (Answer: Appliance fabrication and replacement of missing structures [TPD p859].)
+- When is cleft lip looked for on 2D ultrasound? (Answer: 18 to 23 weeks [TPD4 p927].)
+- Detection after routine views were added in the UK? (Answer: Rose from 16 to 75 percent [TPD4 p926-927].)
+- Recurrence risk with one affected child? (Answer: 2 to 5 percent [TPD4 p927].)
+- Three environmental risks to avoid? (Answer: Tobacco smoke, alcohol, isotretinoin [TPD4 p927].)
+- Role of the prosthodontist? (Answer: Appliance fabrication and replacement of missing structures [TPD4 p920].)
 
 
 ---
@@ -70410,13 +70427,13 @@ Draw a **wheel** with the child and parents in the center and the members around
 **Category:** Special Child | **Standard:** Short Note Model | **Reading Time:** 8 min read
 
 ### High-Yield Key Points
-- Two neonatal problems: respiratory obstruction and difficulty in feeding (TPD p859).
-- Cleft lip only: normal feeding, even breastfeeding (TPD p859-860).
-- Cleft palate: no negative pressure, so no suction (TPD p860; TOP p590).
-- Bottles: Mead-Johnson (squeezed), Haberman (one-way valve), Pigeon (valve and thin side) (TPD p860).
-- Feed upright (TPD p860) or head raised about 45 degrees (TOP p590); burp often.
-- TPD prefers a bottle, TOP prefers a spoon with expressed milk (TPD p859; TOP p590).
-- Feeding time: no more than 30 minutes for 2 to 3 ounces (TPD p861).
+- Two neonatal problems: respiratory obstruction and difficulty in feeding (TPD4 p920).
+- Cleft lip only: normal feeding, even breastfeeding (TPD4 p921).
+- Cleft palate: no negative pressure, so no suction (TPD4 p921; TOP p590).
+- Bottles: Mead-Johnson (squeezed), Haberman (one-way valve), Pigeon (valve and thin side) (TPD4 p921).
+- Feed upright (TPD4 p921) or head raised about 45 degrees (TOP p590); burp often.
+- TPD4 prefers a bottle, TOP prefers a spoon with expressed milk (TPD4 p920; TOP p590).
+- Feeding time: no more than 30 minutes for 2 to 3 ounces (TPD4 p921).
 
 > [!TIP]
 > **Clinical Pearl:** The baby who sucks for an hour and still cries is not greedy: the palate cannot seal, and the work of sucking burns the milk that gets in.
@@ -70431,18 +70448,18 @@ Draw a **wheel** with the child and parents in the center and the members around
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the management of a neonate with cleft lip and palate.
-* **Short Notes (5 Marks each):** (a) Write a note on feeding management of a cleft neonate (questionnaire item 6, *TPD Reference, p868*); (b) Feeding bottles for cleft infants; (c) Care of the feeding obturator.
+* **Short Notes (5 Marks each):** (a) Write a note on feeding management of a cleft neonate (questionnaire item 6, *TPD4 Reference, p928*); (b) Feeding bottles for cleft infants; (c) Care of the feeding obturator.
 * **Brief Answers (2 Marks each):** (1) Haberman feeder; (2) Why a cleft palate infant cannot suck; (3) Position for feeding; (4) Neonatal respiratory obstruction; (5) Prevention of air swallowing.
 
 
 #### 2. Two Problems at Birth
 
-*(TPD Reference, p859)*
+*(TPD4 Reference, p920)*
 
 1. **Respiratory obstruction:** very small, posteriorly displaced mandible; the tongue falls back, e.g. **Pierre Robin syndrome**.
 2. **Difficulty in feeding**, in almost all babies with oral clefts.
 
-### Why Suction Fails *(TPD Reference, p860)*
+### Why Suction Fails *(TPD4 Reference, p921)*
 Normally the soft palate moves up and closes the nose, so that sucking makes **negative pressure**. With a cleft palate there is no closed system: the infant seems to suck but uses up calories without getting milk.
 
 
@@ -70450,15 +70467,15 @@ Normally the soft palate moves up and closes the nose, so that sucking makes **n
 
 | Type | How to feed |
 | :--- | :--- |
-| **Cleft lip only** | Standard techniques, even breastfeeding; get a tight seal around breast or nipple; refer early to infant-feeding specialists *(TPD p859-860)* |
-| **Cleft palate, with or without lip** | Special bottle and technique; breast and regular bottle are rarely possible *(TPD p860)* |
+| **Cleft lip only** | Standard techniques, even breastfeeding; get a tight seal around breast or nipple; refer early to infant-feeding specialists *(TPD4 p921)* |
+| **Cleft palate, with or without lip** | Special bottle and technique; breast and regular bottle are rarely possible *(TPD4 p921)* |
 
-[NOTE] TPD also says "Breastfeeding should be encouraged" for oral clefts in general (p859), and later that direct breastfeeding is not an option in cleft palate (p861). Expressed breast milk satisfies both.
+[NOTE] TPD4 also says "Breastfeeding should be encouraged" for oral clefts in general (p920), and later that direct breastfeeding is not an option in cleft palate (p921). Expressed breast milk satisfies both.
 
 
 #### 4. Bottles and Teats
 
-All work **without intraoral suction** *(TPD Reference, p860)*.
+All work **without intraoral suction** *(TPD4 Reference, p921)*.
 
 | Bottle | How it works |
 | :--- | :--- |
@@ -70473,38 +70490,38 @@ All work **without intraoral suction** *(TPD Reference, p860)*.
 
 | Step | Reason |
 | :--- | :--- |
-| **Upright** position *(TPD p860)*; head end raised about **45 degrees** *(TOP p590)* | Gravity keeps milk out of the nose; less choking, gas and ear infection |
-| **Pump** breast milk, give by bottle *(TPD p860)* | No suction possible |
-| **Squeezable** bottle *(TPD p861)* | Milk is pushed into the mouth |
+| **Upright** position *(TPD4 p921)*; head end raised about **45 degrees** *(TOP p590)* | Gravity keeps milk out of the nose; less choking, gas and ear infection |
+| **Pump** breast milk, give by bottle *(TPD4 p921)* | No suction possible |
+| **Squeezable** bottle *(TPD4 p921)* | Milk is pushed into the mouth |
 | **Burp** often *(both)* | Much air is swallowed |
-| **30 minutes** at most for **2 to 3 ounces** *(TPD p861)* | Saves energy (extra) |
-| **Weekly** pediatric visits until weight gain is good *(TPD p861)* | Growth |
+| **30 minutes** at most for **2 to 3 ounces** *(TPD4 p921)* | Saves energy (extra) |
+| **Weekly** pediatric visits until weight gain is good *(TPD4 p921)* | Growth |
 
 ### Bottle or Spoon?
-* *TPD (p859)*: a bottle is more natural than a spoon and encourages the biting action of the lower lip, jaw function and development.
+* *TPD4 (p920)*: a bottle is more natural than a spoon and encourages the biting action of the lower lip, jaw function and development.
 * *TOP (p590)*: expressed milk by **spoon** is easily learnt and hygienic. Large nipple with a large hole, catheter and syringe, and nasogastric tube are difficult for parents and hard to keep clean.
 
 
 #### 6. Nursing Care and Obturator
 
-*(TPD Reference, p859)*
+*(TPD4 Reference, p920)*
 
 1. Clean the nostrils; lubricate the lips with vaseline.
 2. After a feed give **2 to 3 teaspoonfuls of sterile water** to clean mouth and palate.
 3. Wash and dry the folds of the neck: the baby dribbles.
-4. **Obturator:** after each feed remove, clean with running water; soak once a day for **20 minutes in hibitane**.
+4. **Obturator:** after each feed remove, clean with running water; soak once a day for **20 minutes in hibitane** *(p921)*.
 5. The mother is the nurse as well as the mother; hold the infant for bonding.
 
-*TOP (p593, p596)*: a feeding plate is **rarely required** when feeding advice is good, and its routine use is listed among **abandoned** procedures. *TPD (p861)* fits an initial obturator from birth to 3 months.
+*TOP (p593, p596)*: a feeding plate is **rarely required** when feeding advice is good, and its routine use is listed among **abandoned** procedures. *TPD4 (p922)* fits an initial obturator from birth to 3 months.
 
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Three problems, three answers:** no suction, squeeze bottle or spoon; regurgitation, upright; air, burp *(TPD p860-861; TOP p590)*.
-* **Catch question:** which cleft child can breastfeed? One with cleft lip only *(TPD p859-860)*.
-* **Catch question:** which feeder has the one-way valve? Haberman, and also Pigeon *(TPD p860)*.
-* **Catch question:** what is hibitane? Chlorhexidine (extra), used to soak the plate *(TPD p859)*.
-* **Catch question:** is a feeding plate routine? TPD yes, TOP no *(TPD p861; TOP p596)*.
+* **Three problems, three answers:** no suction, squeeze bottle or spoon; regurgitation, upright; air, burp *(TPD4 p921; TOP p590)*.
+* **Catch question:** which cleft child can breastfeed? One with cleft lip only *(TPD4 p921)*.
+* **Catch question:** which feeder has the one-way valve? Haberman, and also Pigeon *(TPD4 p921)*.
+* **Catch question:** what is hibitane? Chlorhexidine (extra), used to soak the plate *(TPD4 p921)*.
+* **Catch question:** is a feeding plate routine? TPD4 yes, TOP no *(TPD4 p922; TOP p596)*.
 
 
 #### 8. Must-Draw Diagram: Suction Failure and the Three Bottles
@@ -70514,16 +70531,16 @@ Draw **two infant heads** in section, one with the palate closing the nose and o
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Bottle versus Spoon Feeding (TPD p859; TOP p590)
+##### Bottle versus Spoon Feeding (TPD4 p920; TOP p590)
 
-| Feature | Bottle (TPD) | Spoon (TOP) |
+| Feature | Bottle (TPD4) | Spoon (TOP) |
 | --- | --- | --- |
 | Argument | Natural; trains lower lip and jaw | Easy to learn; easy to keep clean |
 | Milk | Expressed milk | Expressed milk |
 | Limit | Needs a special bottle | No sucking exercise (extra) |
 
 
-##### Three Cleft Feeders (TPD p860)
+##### Three Cleft Feeders (TPD4 p921)
 
 | Feature | Mead-Johnson | Haberman | Pigeon |
 | --- | --- | --- | --- |
@@ -70537,18 +70554,18 @@ Draw **two infant heads** in section, one with the palate closing the nose and o
 
 
 ### High-Yield Viva Voce Pearls
-- Two neonatal problems in cleft palate? (Answer: Respiratory obstruction and feeding difficulty [TPD p859].)
-- Why can the infant not suck? (Answer: Intraoral negative pressure is not possible [TPD p860; TOP p590].)
-- Can a baby with cleft lip only be breastfed? (Answer: Yes [TPD p859-860].)
-- Describe the Haberman feeder. (Answer: Large compressible nipple with a one-way valve at its base [TPD p860].)
-- How does the Mead-Johnson bottle work? (Answer: Its soft sides are squeezed in time with sucking [TPD p860].)
-- Position while feeding? (Answer: Upright; TOP says the head end raised about 45 degrees [TPD p860; TOP p590].)
-- Why burp frequently? (Answer: The infant swallows a lot of air [TPD p861; TOP p590].)
-- Maximum feeding time? (Answer: 30 minutes for 2 to 3 ounces [TPD p861].)
-- How is the mouth cleaned after feeding? (Answer: 2 to 3 teaspoonfuls of sterile water [TPD p859].)
-- Care of the obturator? (Answer: Running water after each feed, 20 minutes in hibitane once a day [TPD p859].)
+- Two neonatal problems in cleft palate? (Answer: Respiratory obstruction and feeding difficulty [TPD4 p920].)
+- Why can the infant not suck? (Answer: Intraoral negative pressure is not possible [TPD4 p921; TOP p590].)
+- Can a baby with cleft lip only be breastfed? (Answer: Yes [TPD4 p920-921].)
+- Describe the Haberman feeder. (Answer: Large compressible nipple with a one-way valve at its base [TPD4 p921].)
+- How does the Mead-Johnson bottle work? (Answer: Its soft sides are squeezed in time with sucking [TPD4 p921].)
+- Position while feeding? (Answer: Upright; TOP says the head end raised about 45 degrees [TPD4 p921; TOP p590].)
+- Why burp frequently? (Answer: The infant swallows a lot of air [TPD4 p921; TOP p590].)
+- Maximum feeding time? (Answer: 30 minutes for 2 to 3 ounces [TPD4 p921].)
+- How is the mouth cleaned after feeding? (Answer: 2 to 3 teaspoonfuls of sterile water [TPD4 p920].)
+- Care of the obturator? (Answer: Running water after each feed, 20 minutes in hibitane once a day [TPD4 p921].)
 - Which method does TOP prefer? (Answer: Expressed milk with a spoon [TOP p590].)
-- Why does TPD prefer a bottle to a spoon? (Answer: It encourages biting action of the lower lip and jaw development [TPD p859].)
+- Why does TPD4 prefer a bottle to a spoon? (Answer: It encourages biting action of the lower lip and jaw development [TPD4 p920].)
 - Is presurgical feeding plate routine in TOP? (Answer: No, it is rarely required [TOP p593].)
 
 
@@ -70559,11 +70576,11 @@ Draw **two infant heads** in section, one with the palate closing the nose and o
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
 
 ### High-Yield Key Points
-- Four stages: maxillary orthopedic (birth-18 months), primary, mixed and permanent dentition (TPD p861-864).
-- Rule of ten: 10 weeks, 10 gm% hemoglobin, 10 pounds; TOP adds leukocytes below 10,000 (TPD p861; TOP p591).
-- Lip closure 3 to 9 months; palate 10 to 18 months (TPD p861).
+- Four stages: maxillary orthopedic (birth-18 months), primary, mixed and permanent dentition (TPD4 p922-924).
+- Rule of ten: 10 weeks, 10 gm% hemoglobin, 10 pounds; TOP adds leukocytes below 10,000 (TPD4 p923; TOP p591).
+- Lip closure 3 to 9 months; palate 10 to 18 months (TPD4 p923).
 - Millard: rotation-advancement, can be modified. Tennison-Randall: triangular flap, measured, more scar (TOP p591).
-- Single stage palate: Von Langenbeck, V-Y pushback. Two stage: Schweckendiek (TPD p863; TOP p591-593).
+- Single stage palate: Von Langenbeck, V-Y pushback. Two stage: Schweckendiek (TPD4 p923; TOP p591-593).
 - Early repair favors speech; late repair favors midface growth (TOP p591).
 - Alveolar bone graft just before the canine erupts; canine moved after 6 weeks (TOP p596).
 
@@ -70579,14 +70596,14 @@ Draw **two infant heads** in section, one with the palate closing the nose and o
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain the treatment plan of managing a child with cleft lip and palate with special reference to the cleft lip surgery (questionnaire item 8, *TPD Reference, p868*).
+* **Long Essay (15 Marks):** Explain the treatment plan of managing a child with cleft lip and palate with special reference to the cleft lip surgery (questionnaire item 8, *TPD4 Reference, p928*).
 * **Short Notes (5 Marks each):** (a) Rule of ten; (b) Millard's repair; (c) Different surgical techniques for cleft lip and palate (*TOP Reference, p597*); (d) Presurgical orthopedics; (e) Secondary alveolar bone grafting.
 * **Brief Answers (2 Marks each):** (1) Schweckendiek procedure; (2) Von Langenbeck repair; (3) Appliance for early expansion; (4) Abandoned procedures; (5) Furlow Z-plasty.
 
 
 #### 2. Four Stages
 
-*(TPD Reference, p861-864)*
+*(TPD4 Reference, p922-924)*
 
 | Stage | Age | What is done |
 | :--- | :--- | :--- |
@@ -70595,10 +70612,10 @@ Draw **two infant heads** in section, one with the palate closing the nose and o
 | **III. Mixed dentition** | Not stated; TOP: 7 to 9 years early mixed | Ectopic eruption and malalignment: correct crossbite, expand maxilla, secondary grafting |
 | **IV. Permanent dentition** | After it | Fixed orthodontics for dental and skeletal irregularities; cosmetic repair last |
 
-### Initial Obturator *(TPD Reference, p861)*
+### Initial Obturator *(TPD4 Reference, p922)*
 Acrylic, made from an impression; cleaned before and after each feed.
 
-### Presurgical Orthopedics *(TPD Reference, p861)*
+### Presurgical Orthopedics *(TPD4 Reference, p922-923)*
 Aim: an upper arch form that conforms to the lower arch. A premaxilla far forward makes lip closure difficult: use a **retraction plate** or **premaxillary retraction tape**.
 
 
@@ -70606,14 +70623,14 @@ Aim: an upper arch form that conforms to the lower arch. A premaxilla far forwar
 
 ### Rule of Ten
 
-| Point | TPD Reference (p861) | TOP Reference (p591) |
+| Point | TPD4 Reference (p923) | TOP Reference (p591) |
 | :--- | :--- | :--- |
 | **Age** | Not less than 10 weeks | About 10 weeks |
 | **Hemoglobin** | Not less than 10 gm% | 10 gm percent |
 | **Weight** | At least 10 pounds | 10 lbs (4.54 kg) |
 | **Leukocytes** | Not included | Less than 10,000 per cubic mm |
 
-**Best time:** 3 to 9 months *(TPD p861)*. Reason as printed: at birth the lip is less well developed and the vermilion border is not conspicuous *(both)*.
+**Best time:** 3 to 9 months *(TPD4 p923)*. Reason as printed: at birth the lip is less well developed and the vermilion border is not conspicuous *(both)*.
 
 ### Aims *(TOP Reference, p591)*
 Close in **three layers**: mucosa, muscle, skin. Equal philtral ridges, horizontal Cupid's bow, aligned white line, no vermilion deformity, symmetrical nostril floor, acceptable scar.
@@ -70641,15 +70658,15 @@ Close in **three layers**: mucosa, muscle, skin. Equal philtral ridges, horizont
 | **Late, after full growth** | Very severe problem | Fewer problems |
 | **1 to 1 1/2 years** | Best balanced result | |
 
-*TPD (p861-863)*: 10 to 18 months; repair too early gives good **esthetics** but hampers growth, too late the reverse.
+*TPD4 (p923)*: 10 to 18 months; repair too early gives good **esthetics** but hampers growth, too late the reverse.
 
 ### Techniques
 
 | Type | Procedure | Result |
 | :--- | :--- | :--- |
-| **Single stage, at 1 1/2 years** | Von Langenbeck; V-Y pushback (Veau-Wardill-Kilner) | Normal speech in **50 to 70 percent**; midfacial retardation *(TPD p863; TOP p591-593)* |
+| **Single stage, at 1 1/2 years** | Von Langenbeck; V-Y pushback (Veau-Wardill-Kilner) | Normal speech in **50 to 70 percent**; midfacial retardation *(TPD4 p923; TOP p591-593)* |
 | **Double opposing Z-plasty** | Furlow | Newer, aims at less midfacial retardation *(TOP p593)* |
-| **Two stage, Schweckendiek** | Soft palate at about 18 months (TPD) or before 18 months (TOP), obturator; hard palate at 4 years (TPD), 4-5 years (TOP) | Better midface growth; speech "**unacceptably poor**" *(TOP p593)* |
+| **Two stage, Schweckendiek** | Soft palate at about 18 months (TPD4) or before 18 months (TOP), obturator; hard palate at 4 years (TPD4), 4-5 years (TOP) | Better midface growth; speech "**unacceptably poor**" *(TOP p593)* |
 
 ### V-Y Pushback: Steps *(TOP Reference, p593)*
 1. Raise two **mucoperiosteal flaps** from the hard palate; mobilize nasal layers.
@@ -70688,12 +70705,12 @@ Close in **three layers**: mucosa, muscle, skin. Equal philtral ridges, horizont
 4. Overdenture.
 5. Obturators in asymptomatic fistulae.
 
-[NOTE] TPD still lists obturators, presurgical orthopedics and retraction tape in Stage I (p861). Give both views. TOP itself includes presurgical orthopedics in its birth protocol (p588).
+[NOTE] TPD4 still lists obturators, presurgical orthopedics and retraction tape in Stage I (p922-923). Give both views. TOP itself includes presurgical orthopedics in its birth protocol (p588).
 
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **10 weeks, 10 pounds, 10 gm%** *(TPD p861)*; the fourth ten is a WBC below 10,000 *(TOP p591)*.
+* **10 weeks, 10 pounds, 10 gm%** *(TPD4 p923)*; the fourth ten is a WBC below 10,000 *(TOP p591)*.
 * **Catch question:** which lip repair can be changed on the table? Millard's *(TOP p591)*.
 * **Catch question:** which leaves the more prominent scar? Tennison-Randall *(TOP p591)*.
 * **Catch question:** why long retention after expansion? No midpalatal suture; scar pull *(TOP p596)*.
@@ -70717,11 +70734,11 @@ Draw **Millard's** rotation-advancement flaps (a, b, c) and the **Tennison-Randa
 | Scar | Less prominent | More prominent |
 
 
-##### Single Stage versus Two Stage Palate Repair (TPD p863; TOP p591-593)
+##### Single Stage versus Two Stage Palate Repair (TPD4 p923; TOP p591-593)
 
 | Feature | Single stage | Two stage (Schweckendiek) |
 | --- | --- | --- |
-| Age | 1 1/2 years | Soft palate by 18 months, hard palate at 4 (TPD) or 4-5 years (TOP) |
+| Age | 1 1/2 years | Soft palate by 18 months, hard palate at 4 (TPD4) or 4-5 years (TOP) |
 | Speech | Normal in 50-70% | Unacceptably poor |
 | Midface growth | Retarded | Better |
 
@@ -70731,16 +70748,16 @@ Draw **Millard's** rotation-advancement flaps (a, b, c) and the **Tennison-Randa
 
 
 ### High-Yield Viva Voce Pearls
-- Four stages of cleft treatment? (Answer: Maxillary orthopedic, primary dentition, mixed dentition, permanent dentition [TPD p861-864].)
-- State the rule of ten. (Answer: 10 weeks of age, 10 gm% hemoglobin, 10 pounds weight; TOP adds leukocytes less than 10,000 [TPD p861; TOP p591].)
-- When is the lip closed? (Answer: 3 to 9 months [TPD p861].)
-- When is the palate repaired? (Answer: 10 to 18 months in TPD, 1 to 1 1/2 years in TOP [TPD p861; TOP p591].)
+- Four stages of cleft treatment? (Answer: Maxillary orthopedic, primary dentition, mixed dentition, permanent dentition [TPD4 p922-924].)
+- State the rule of ten. (Answer: 10 weeks of age, 10 gm% hemoglobin, 10 pounds weight; TOP adds leukocytes less than 10,000 [TPD4 p923; TOP p591].)
+- When is the lip closed? (Answer: 3 to 9 months [TPD4 p923].)
+- When is the palate repaired? (Answer: 10 to 18 months in TPD4, 1 to 1 1/2 years in TOP [TPD4 p923; TOP p591].)
 - Which flaps are used in Millard's repair? (Answer: Rotation, advancement and columella flaps [TOP p591].)
 - Disadvantage of Tennison-Randall repair? (Answer: Cannot be modified once cut; more prominent scar [TOP p591].)
 - In how many layers is the lip closed? (Answer: Three: mucosa, muscle, skin [TOP p591].)
-- Name two single stage palate repairs. (Answer: Von Langenbeck and V-Y pushback [TPD p863; TOP p591].)
-- Describe the Schweckendiek procedure. (Answer: Soft palate first at about 18 months, hard palate at 4 years or 4 to 5 years [TPD p863; TOP p593].)
-- Disadvantage of single stage repair? (Answer: Midfacial growth retardation [TPD p863; TOP p593].)
+- Name two single stage palate repairs. (Answer: Von Langenbeck and V-Y pushback [TPD4 p923; TOP p591].)
+- Describe the Schweckendiek procedure. (Answer: Soft palate first at about 18 months, hard palate at 4 years or 4 to 5 years [TPD4 p923; TOP p593].)
+- Disadvantage of single stage repair? (Answer: Midfacial growth retardation [TPD4 p923; TOP p593].)
 - Fixed appliance for expansion in the primary dentition? (Answer: W-arch or Arnold expander [TOP p593].)
 - Why is retention full time after expansion? (Answer: There is no midpalatal suture to consolidate the segments [TOP p596].)
 - When is the alveolar bone graft done? (Answer: Just before the canine erupts [TOP p596].)
@@ -70756,10 +70773,10 @@ Draw **Millard's** rotation-advancement flaps (a, b, c) and the **Tennison-Randa
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Protocol from the Center for Children with Special Health Needs, Seattle (TPD p864).
-- 1-5 months: repair lip. 5-15 months: repair palate, ear tubes if needed (TPD p864).
-- 6-11 years: alveolar bone graft and orthodontics (TPD p864).
-- 12-21 years: jaw surgery, rhinoplasty, bridges, implants, genetic counseling (TPD p864).
+- Protocol from the Center for Children with Special Health Needs, Seattle (TPD4 p924).
+- 1-5 months: repair lip. 5-15 months: repair palate, ear tubes if needed (TPD4 p924).
+- 6-11 years: alveolar bone graft and orthodontics (TPD4 p924).
+- 12-21 years: jaw surgery, rhinoplasty, bridges, implants, genetic counseling (TPD4 p924).
 - TOP: lip at 3-5 months, palate at 12 months, bone graft at 9 years (TOP p588, p590).
 - Pedodontic review yearly from 2 years, with sealants and fluoride (TOP p588).
 
@@ -70775,14 +70792,14 @@ Draw **Millard's** rotation-advancement flaps (a, b, c) and the **Tennison-Randa
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What is the age specific management of cleft child? (questionnaire item 7, *TPD Reference, p868*). What is the treatment protocol for cleft lip and palate patients? (*TOP Reference, p597*)
+* **Long Essay (15 Marks):** What is the age specific management of cleft child? (questionnaire item 7, *TPD4 Reference, p928*). What is the treatment protocol for cleft lip and palate patients? (*TOP Reference, p597*)
 * **Short Notes (5 Marks each):** (a) Dental protocol from birth to 6 years; (b) Orthodontic intervention by age; (c) Speech and language follow-up.
 * **Brief Answers (2 Marks each):** (1) Work at 5 to 15 months; (2) Age of bone graft; (3) Suction myringotomy; (4) Speech evaluation after palate repair.
 
 
-#### 2. Age Specific Intervention (TPD)
+#### 2. Age Specific Intervention (TPD4)
 
-*(TPD Reference, p864; The Center for Children with Special Health Needs, Seattle)*
+*(TPD4 Reference, p924; The Center for Children with Special Health Needs, Seattle)*
 
 | Age | Intervention |
 | :--- | :--- |
@@ -70815,9 +70832,9 @@ Draw **Millard's** rotation-advancement flaps (a, b, c) and the **Tennison-Randa
 [NOTE] Expansion appliances at 3 to 5 months cannot be fitted before teeth erupt; the line probably belongs to the primary dentition (extra).
 
 
-#### 4. Surgical, Dental and Speech Branches (TPD)
+#### 4. Surgical, Dental and Speech Branches (TPD4)
 
-*(TPD Reference, p866; tables read from the page image)*
+*(TPD4 Reference, p925-926; tables read from the page image)*
 
 | Age | Plastic surgery | Orthodontic |
 | :--- | :--- | :--- |
@@ -70843,9 +70860,9 @@ Draw **Millard's** rotation-advancement flaps (a, b, c) and the **Tennison-Randa
 [NOTE] "Violence prevention intervention" is printed where **VPI, velopharyngeal insufficiency**, is meant (extra).
 
 
-#### 5. Psychology and Genetics Branches (TPD)
+#### 5. Psychology and Genetics Branches (TPD4)
 
-*(TPD Reference, p865)*
+*(TPD4 Reference, p925)*
 
 | Age | Psychology | Genetics |
 | :--- | :--- | :--- |
@@ -70857,7 +70874,7 @@ Draw **Millard's** rotation-advancement flaps (a, b, c) and the **Tennison-Randa
 | **6-11 years** | Fears before surgery, especially bone graft; peers; social skills; learning; compliance with treatment | Syndrome, especially if learning problems |
 | **12-21 years** | Child's own role in decisions; unrealistic expectations of surgery; depression, substance abuse; vocational plans | Recurrence risk again; formal consultation |
 
-**Why set stages?** To avoid frequent visits; above all the child is a developing child who should live as normally as possible *(TPD p867)*.
+**Why set stages?** To avoid frequent visits; above all the child is a developing child who should live as normally as possible *(TPD4 p927)*.
 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
@@ -70865,8 +70882,8 @@ Draw **Millard's** rotation-advancement flaps (a, b, c) and the **Tennison-Randa
 * **3, 12, 9, 15:** lip 3 months, palate 12 months, graft 9 years, braces till 15 years *(TOP p588-590)*.
 * **Catch question:** why is a wrist radiograph taken at 8 years? For bone assessment before the graft *(TOP p590; reason is extra)*.
 * **Catch question:** who must be consulted before arch expansion at 12 years? The speech pathologist *(TOP p590)*.
-* **Catch question:** when is the first speech evaluation after surgery? Three months after palate repair *(TPD p866)*.
-* **Catch question:** what is the last surgery? Rhinoplasty and jaw surgery, 12 to 21 years *(TPD p864, p866)*.
+* **Catch question:** when is the first speech evaluation after surgery? Three months after palate repair *(TPD4 p926)*.
+* **Catch question:** what is the last surgery? Rhinoplasty and jaw surgery, 12 to 21 years *(TPD4 p924, p926)*.
 
 
 #### 7. Must-Draw Diagram: Life Line of the Cleft Child
@@ -70876,14 +70893,14 @@ Draw a **life line** from prenatal to 21 years with surgery above the line and d
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Timing in the Two Books (TPD p861-866; TOP p588-593)
+##### Timing in the Two Books (TPD4 p923-926; TOP p588-593)
 
-| Procedure | TPD Reference | TOP Reference |
+| Procedure | TPD4 Reference | TOP Reference |
 | --- | --- | --- |
-| Lip repair | 3-9 months (p861); 3-5 months (p866) | 3-5 months (p588) |
-| Palate repair | 10-18 months (p861); 9-15 months (p866) | 12 months (p588); 1 to 1 1/2 years (p591) |
-| Alveolar bone graft | 6-11 years (p864) | 9 years (p590) |
-| Orthodontics, definitive | 12-21 years (p866) | 12-15 years (p590) |
+| Lip repair | 3-9 months (p923); 3-5 months (p925) | 3-5 months (p588) |
+| Palate repair | 10-18 months (p923); 9-15 months (p925) | 12 months (p588); 1 to 1 1/2 years (p591) |
+| Alveolar bone graft | 6-11 years (p924) | 9 years (p590) |
+| Orthodontics, definitive | 12-21 years (p926) | 12-15 years (p590) |
 
 
 > [!IMPORTANT]
@@ -70891,20 +70908,20 @@ Draw a **life line** from prenatal to 21 years with surgery above the line and d
 
 
 ### High-Yield Viva Voce Pearls
-- What is done prenatally? (Answer: Team referral, diagnosis, genetic counseling, feeding plan [TPD p864].)
-- Work at 1 to 5 months? (Answer: Repair of cleft lip, with hearing and feeding checks [TPD p864].)
-- Work at 5 to 15 months? (Answer: Repair of cleft palate, ear tubes if indicated, oral hygiene instruction [TPD p864].)
-- When is lip and nose revision considered? (Answer: 2 to 5 years, before school [TPD p864].)
-- Age of the alveolar bone graft? (Answer: 6 to 11 years in TPD, 9 years in TOP [TPD p864; TOP p590].)
-- When is rhinoplasty done? (Answer: 12 to 21 years [TPD p864, p866].)
+- What is done prenatally? (Answer: Team referral, diagnosis, genetic counseling, feeding plan [TPD4 p924].)
+- Work at 1 to 5 months? (Answer: Repair of cleft lip, with hearing and feeding checks [TPD4 p924].)
+- Work at 5 to 15 months? (Answer: Repair of cleft palate, ear tubes if indicated, oral hygiene instruction [TPD4 p924].)
+- When is lip and nose revision considered? (Answer: 2 to 5 years, before school [TPD4 p924].)
+- Age of the alveolar bone graft? (Answer: 6 to 11 years in TPD4, 9 years in TOP [TPD4 p924; TOP p590].)
+- When is rhinoplasty done? (Answer: 12 to 21 years [TPD4 p924, p926].)
 - Why suction myringotomy? (Answer: For glue ear [TOP p588].)
 - Preventive care at 2 to 6 years? (Answer: Fissure sealing and fluoride with yearly review [TOP p588].)
 - Work at 6 to 7 years? (Answer: Remove supernumerary teeth and correct crossbite [TOP p588].)
 - Radiographs at 8 years? (Answer: OPG, wrist and lateral cephalogram [TOP p590].)
-- How often is speech evaluated at 2 to 5 years? (Answer: Annually [TPD p866].)
-- First speech evaluation after palate repair? (Answer: Three months later [TPD p866].)
+- How often is speech evaluated at 2 to 5 years? (Answer: Annually [TPD4 p926].)
+- First speech evaluation after palate repair? (Answer: Three months later [TPD4 p926].)
 - Why must the speech pathologist see the child before expansion? (Answer: A fistula may open and increase hypernasality [TOP p590].)
-- Psychological risks in the teenager? (Answer: Depression, substance abuse, unrealistic expectations of surgery [TPD p865].)
+- Psychological risks in the teenager? (Answer: Depression, substance abuse, unrealistic expectations of surgery [TPD4 p925].)
 
 
 ---
@@ -70914,9 +70931,9 @@ Draw a **life line** from prenatal to 21 years with surgery above the line and d
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- Resin bonding and porcelain laminate veneers are the treatment of first choice whenever possible (TPD p870).
-- Fixed treatment is often possible at 12 to 14 years: fully erupted, roots complete, no irreversible pulp damage (TPD p870).
-- Four groups of options: fixed, removable, maxillofacial, special case prostheses (TPD p870).
+- Resin bonding and porcelain laminate veneers are the treatment of first choice whenever possible (TPD4 p929).
+- Fixed treatment is often possible at 12 to 14 years: fully erupted, roots complete, no irreversible pulp damage (TPD4 p929).
+- Four groups of options: fixed, removable, maxillofacial, special case prostheses (TPD4 p929).
 - TOP lists seven replacements, from complete denture to pedodontic implants under trial (TOP p604).
 - A child's denture bearing mucosa is thicker and well circulated, so less prone to trauma (TOP p604).
 - Growth of the arches means a frequent change of denture (TOP p604).
@@ -70943,7 +70960,7 @@ Draw a **life line** from prenatal to 21 years with surgery above the line and d
 
 #### 2. Causes of Tooth Loss and Need for Replacement
 
-| Cause | TPD p870 | TOP p604 |
+| Cause | TPD4 p929 | TOP p604 |
 | :--- | :--- | :--- |
 | **Caries** | May be decreasing all over the world | Yes |
 | **Trauma, infection, neoplasm** | Yes | Yes |
@@ -70960,14 +70977,14 @@ Draw a **life line** from prenatal to 21 years with surgery above the line and d
 6. Prevention of undesirable habits.
 7. Psychological and mental health.
 
-Children are often affected psychologically by diseased, damaged or missing teeth, so **chronologic age should not preclude** the treatment needed for function and esthetics *(TPD p870)*.
+Children are often affected psychologically by diseased, damaged or missing teeth, so **chronologic age should not preclude** the treatment needed for function and esthetics *(TPD4 p929)*.
 
 
 #### 3. Treatment Options
 
-**First choice:** resin bonding procedures and porcelain laminate veneers, whenever possible. Prosthodontic procedures are indicated when these are not satisfactory or when teeth are missing *(TPD Reference, p870)*.
+**First choice:** resin bonding procedures and porcelain laminate veneers, whenever possible. Prosthodontic procedures are indicated when these are not satisfactory or when teeth are missing *(TPD4 Reference, p929)*.
 
-| Group *(TPD p870)* | Contents |
+| Group *(TPD4 p929)* | Contents |
 | :--- | :--- |
 | **A. Fixed prosthesis** | Single crowns (anterior, posterior); fixed partial dentures with full veneer, partial veneer or resin bonded retainers; radicular retained prosthesis (post and core); implant prosthesis |
 | **B. Removable prosthesis** | Overdentures; removable partial dentures; implant retained prosthesis |
@@ -70983,7 +71000,7 @@ Children are often affected psychologically by diseased, damaged or missing teet
 6. Intraoral appliance for infants.
 7. Pedodontic implants (under trial).
 
-### Age for Fixed Treatment *(TPD p870)*
+### Age for Fixed Treatment *(TPD4 p929)*
 Often successful in patients as young as **12 to 14 years**, if the teeth:
 
 * are fully erupted;
@@ -70993,7 +71010,7 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
 
 #### 4. How a Child Differs: Anatomy and Psychology
 
-TPD: more challenging because of anatomy, erupting teeth, growth patterns, cooperation and understanding; more follow-up for relines and refits *(TPD p870)*.
+TPD4: more challenging because of anatomy, erupting teeth, growth patterns, cooperation and understanding; more follow-up for relines and refits *(TPD4 p929)*.
 
 | Tissue *(TOP p604-605)* | In a child | Why it matters |
 | :--- | :--- | :--- |
@@ -71039,7 +71056,7 @@ TPD: more challenging because of anatomy, erupting teeth, growth patterns, coope
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** first choice for an unesthetic anterior tooth? Resin bonding or a laminate veneer, not a crown *(TPD p870)*.
+* **Catch question:** first choice for an unesthetic anterior tooth? Resin bonding or a laminate veneer, not a crown *(TPD4 p929)*.
 * **Catch question:** is a child's denture mucosa thinner than an adult's? No, thicker and well circulated *(TOP p604)*.
 * **Catch question:** what may you do with a badly decayed but restorable tooth? Keep it for an overdenture *(TOP p605)*.
 * **Catch question:** what lies under the ridge during alveolectomy? The permanent tooth bud *(TOP p605)*.
@@ -71052,14 +71069,14 @@ Draw a **tree**: missing or damaged tooth, first bonding or veneer, then the fou
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Child versus Adult Denture Patient (TOP p604-606; TPD p870)
+##### Child versus Adult Denture Patient (TOP p604-606; TPD4 p929)
 
 | Feature | Child | Adult |
 | --- | --- | --- |
 | Mucosa | Thicker, well circulated | Thinner, more prone to trauma (by contrast) |
 | Bone | Porous, heals fast | Denser, heals slower (by contrast) |
 | Saliva | Good flow | More problems (by contrast) |
-| Denture life | Frequent change with growth | Fewer relines and refits (TPD p870) |
+| Denture life | Frequent change with growth | Fewer relines and refits (TPD4 p929) |
 | Neuromuscular skill | Still developing | Developed |
 
 
@@ -71069,10 +71086,10 @@ Draw a **tree**: missing or damaged tooth, first bonding or veneer, then the fou
 
 ### High-Yield Viva Voce Pearls
 - Define prosthodontics for children. (Answer: The division of art and science of dentistry concerned with the replacement of missing primary and permanent teeth by fixed or removable substitutes [TOP p604].)
-- What is the first choice for esthetic needs? (Answer: Resin bonding procedures and porcelain laminate veneers [TPD p870].)
-- From what age is fixed treatment often possible? (Answer: 12 to 14 years [TPD p870].)
-- Three conditions for fixed treatment? (Answer: Full eruption, complete root formation, preparation without irreversible pulp damage [TPD p870].)
-- Name the four groups of options. (Answer: Fixed, removable, maxillofacial, special case prostheses [TPD p870].)
+- What is the first choice for esthetic needs? (Answer: Resin bonding procedures and porcelain laminate veneers [TPD4 p929].)
+- From what age is fixed treatment often possible? (Answer: 12 to 14 years [TPD4 p929].)
+- Three conditions for fixed treatment? (Answer: Full eruption, complete root formation, preparation without irreversible pulp damage [TPD4 p929].)
+- Name the four groups of options. (Answer: Fixed, removable, maxillofacial, special case prostheses [TPD4 p929].)
 - Name a systemic disorder that causes tooth loss. (Answer: Osteopetrosis [TOP p604].)
 - Why do sockets heal faster in a child? (Answer: Bone is more porous with abundant blood supply [TOP p604].)
 - What happens to the tongue after tooth loss? (Answer: It lies between the edentulous ridges [TOP p604].)
@@ -71091,12 +71108,12 @@ Draw a **tree**: missing or damaged tooth, first bonding or veneer, then the fou
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- All-ceramic: shoulder 0.8 mm, axial 0.8 mm, lingual 1.0 mm, incisal 1.5 to 2.0 mm (TPD p871).
-- Margin equigingival; a subgingival margin in an adolescent speeds recession (TPD p871).
-- Heavy occlusal forces and parafunction contraindicate all-ceramic crowns (TPD p871).
-- Metal ceramic: labial 1.2 mm, chamfer 1 mm, lingual finish line not more than 0.5 mm, lingual clearance 1.0 mm, incisal 2 mm (TPD p871-872).
-- Posterior crown: 1.5 mm on functional and 1.0 mm on nonfunctional cusps, chamfer, functional cusp bevel (TPD p872).
-- Post space: remove up to 2/3rd of the obturation, keep apical 3 to 6 mm (TPD p873).
+- All-ceramic: shoulder 0.8 mm, axial 0.8 mm, lingual 1.0 mm, incisal 1.5 to 2.0 mm (TPD4 p931).
+- Margin equigingival; a subgingival margin in an adolescent speeds recession (TPD4 p930).
+- Heavy occlusal forces and parafunction contraindicate all-ceramic crowns (TPD4 p930).
+- Metal ceramic: labial 1.2 mm, chamfer 1 mm, lingual finish line not more than 0.5 mm, lingual clearance 1.0 mm, incisal 2 mm (TPD4 p931).
+- Posterior crown: 1.5 mm on functional and 1.0 mm on nonfunctional cusps, chamfer, functional cusp bevel (TPD4 p931).
+- Post space: remove up to 2/3rd of the obturation, keep apical 3 to 6 mm (TPD4 p932).
 
 > [!TIP]
 > **Clinical Pearl:** Keep the margin level with the gingiva in a teenager. The gingiva is still moving apically, and a buried margin is soon exposed.
@@ -71110,22 +71127,22 @@ Draw a **tree**: missing or damaged tooth, first bonding or veneer, then the fou
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain the crowns used for permanent anterior teeth rehabilitation (questionnaire item 1, *TPD Reference, p881*).
-* **Long Essay (15 Marks):** Describe post and core fabrication in detail (questionnaire item 2, *TPD Reference, p881*).
+* **Long Essay (15 Marks):** Explain the crowns used for permanent anterior teeth rehabilitation (questionnaire item 1, *TPD4 Reference, p941*).
+* **Long Essay (15 Marks):** Describe post and core fabrication in detail (questionnaire item 2, *TPD4 Reference, p941*).
 * **Short Notes (5 Marks each):** (a) All-ceramic crown preparation; (b) Metal ceramic crown; (c) Functional cusp bevel.
 * **Brief Answers (2 Marks each):** (1) Equigingival margin; (2) Apical seal; (3) Glass fiber post; (4) Planar reduction.
 
 ### Descriptions as Printed
-> **All-ceramic crowns:** "These are the most esthetic complete coverage restorations currently available in dentistry." *(TPD Reference, p870)*
+> **All-ceramic crowns:** "These are the most esthetic complete coverage restorations currently available in dentistry." *(TPD4 Reference, p930)*
 
-> **Metal ceramic crown:** "This restoration consists of a ceramic layer bonded to a thin cast metal coping that fits over the tooth preparation." *(TPD Reference, p871)*
+> **Metal ceramic crown:** "This restoration consists of a ceramic layer bonded to a thin cast metal coping that fits over the tooth preparation." *(TPD4 Reference, p931)*
 
-> **Posts:** "The posts are primarily used to retain a core in the tooth with extensive loss of tooth structure." *(TPD Reference, p872)*
+> **Posts:** "The posts are primarily used to retain a core in the tooth with extensive loss of tooth structure." *(TPD4 Reference, p932)*
 
 
 #### 2. All-Ceramic Crown
 
-*(TPD Reference, p870-871)*
+*(TPD4 Reference, p930-931)*
 
 * **Longevity** needs a normal preparation form, because the prepared tooth must support the restoration.
 * If much tooth is missing (trauma, caries, or an old restoration dislodged during reduction), first place a **separate, well-retained restoration** to build the ideal form.
@@ -71145,9 +71162,9 @@ Draw a **tree**: missing or damaged tooth, first bonding or veneer, then the fou
 
 #### 3. Metal Ceramic Crown
 
-**Indication:** ideal preparation form is compromised, or occlusal forces contraindicate an all-ceramic crown *(TPD Reference, p871)*. It joins the strength and accurate fit of a cast crown with the cosmetic effect of ceramic.
+**Indication:** ideal preparation form is compromised, or occlusal forces contraindicate an all-ceramic crown *(TPD4 Reference, p931)*. It joins the strength and accurate fit of a cast crown with the cosmetic effect of ceramic.
 
-| Feature *(TPD p871-872)* | Value |
+| Feature *(TPD4 p931)* | Value |
 | :--- | :--- |
 | **Labial** | 1.2 mm overall, **planar reduction** |
 | **Palatal** | Anatomy maintained; uniform reduction of 1.5 mm, with clearance from the opposing teeth |
@@ -71156,12 +71173,12 @@ Draw a **tree**: missing or damaged tooth, first bonding or veneer, then the fou
 | **Lingual clearance** | 1.0 mm |
 | **Incisal** | 2.0 mm |
 
-> **[NOTE]** Two points differ within the source. The text gives a uniform 1.5 mm reduction, while the list gives 1.0 mm lingual clearance *(p872)*. The text gives a **chamfer**, while the caption of Fig. 72.4 gives a facial **shoulder** and lingual **chamfer** *(p872)*. Quote both.
+> **[NOTE]** Two points differ within the source. The text gives a uniform 1.5 mm reduction, while the list gives 1.0 mm lingual clearance *(p931)*. The text gives a **chamfer**, while the caption of Fig. 72.4 gives a facial **shoulder** and lingual **chamfer** *(p931)*. Quote both.
 
 
 #### 4. Crown on a Single Posterior Tooth
 
-**Indication:** all or most axial surfaces are carious, restored, or the tooth is endodontically treated *(TPD Reference, p872)*.
+**Indication:** all or most axial surfaces are carious, restored, or the tooth is endodontically treated *(TPD4 Reference, p931)*.
 
 1. **Occlusal reduction:** about 1.5 mm on functional cusps, 1.0 mm on nonfunctional cusps.
 2. **Axial reduction** of buccal and lingual walls to a uniform **chamfer**.
@@ -71171,15 +71188,15 @@ Draw a **tree**: missing or damaged tooth, first bonding or veneer, then the fou
 
 #### 5. Post and Core with Crown
 
-**Indication:** pulpally involved teeth whose remaining crown cannot support or retain the final restoration *(TPD Reference, p872)*.
+**Indication:** pulpally involved teeth whose remaining crown cannot support or retain the final restoration *(TPD4 Reference, p932)*.
 
-| Post *(TPD p872-873)* | Used in | Why |
+| Post *(TPD4 p932)* | Used in | Why |
 | :--- | :--- | :--- |
 | **Glass fiber** | Anterior teeth | Esthetics is of prime importance |
 | **Metal** | Posterior teeth | Load bearing capacity |
 | **Fiber, preformed** | As required | Any type can be used anywhere |
 
-### Steps *(TPD p873)*
+### Steps *(TPD4 p932)*
 1. Complete the endodontic treatment.
 2. Remove **up to 2/3rd** of the obturation; keep only the apical **3-6 mm** for the apical seal.
 3. Prepare the canal for a post of appropriate length and width.
@@ -71194,10 +71211,10 @@ Draw a **tree**: missing or damaged tooth, first bonding or veneer, then the fou
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **0.8, 0.8, 1.0, 1.5-2.0:** shoulder, axial, lingual, incisal for all-ceramic *(TPD p871)*.
-* **Catch question:** teenager who grinds the teeth: all-ceramic or metal ceramic? Metal ceramic *(TPD p871)*.
-* **Catch question:** which cusps get the bevel? Mandibular buccal and maxillary lingual *(TPD p872)*.
-* **Catch question:** does a post strengthen the root? The source says it retains the core *(TPD p872)*.
+* **0.8, 0.8, 1.0, 1.5-2.0:** shoulder, axial, lingual, incisal for all-ceramic *(TPD4 p931)*.
+* **Catch question:** teenager who grinds the teeth: all-ceramic or metal ceramic? Metal ceramic *(TPD4 p930)*.
+* **Catch question:** which cusps get the bevel? Mandibular buccal and maxillary lingual *(TPD4 p931)*.
+* **Catch question:** does a post strengthen the root? The source says it retains the core *(TPD4 p932)*.
 * Polycarbonate crowns (*TOP p618*, item 7) are covered with anterior crowns for primary teeth.
 
 
@@ -71208,7 +71225,7 @@ Draw an **all-ceramic preparation** with a shoulder, a **metal ceramic preparati
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### All-Ceramic versus Metal Ceramic Crown (TPD p870-872)
+##### All-Ceramic versus Metal Ceramic Crown (TPD4 p930-931)
 
 | Feature | All-ceramic | Metal ceramic |
 | --- | --- | --- |
@@ -71225,20 +71242,20 @@ Draw an **all-ceramic preparation** with a shoulder, a **metal ceramic preparati
 
 
 ### High-Yield Viva Voce Pearls
-- Most esthetic full coverage restoration? (Answer: All-ceramic crown [TPD p870].)
-- Finish line for an all-ceramic crown? (Answer: Smooth uniform shoulder, 0.8 mm deep [TPD p871].)
-- Incisal reduction for all-ceramic? (Answer: 1.5 to 2.0 mm [TPD p871].)
-- Two contraindications of all-ceramic crowns? (Answer: Heavy occlusal forces and parafunctional habits [TPD p871].)
-- Where should centric contacts lie? (Answer: Over the cingulum concavity [TPD p871].)
-- Why avoid subgingival margins in adolescents? (Answer: Accelerated recession or interference with normal gingival relocation [TPD p871].)
-- What is a metal ceramic crown? (Answer: A ceramic layer bonded to a thin cast metal coping [TPD p871].)
-- Labial reduction for metal ceramic? (Answer: 1.2 mm, planar [TPD p871-872].)
-- Occlusal reduction for a posterior crown? (Answer: 1.5 mm functional, 1.0 mm nonfunctional cusps [TPD p872].)
-- Where is the functional cusp bevel? (Answer: Buccal inclines of mandibular buccal cusps and lingual inclines of maxillary lingual cusps [TPD p872].)
-- Main purpose of a post? (Answer: To retain a core [TPD p872].)
-- How much obturation is left? (Answer: Apical 3 to 6 mm [TPD p873].)
-- Which post in an anterior tooth? (Answer: Glass fiber, for esthetics [TPD p872-873].)
-- Which post in a posterior tooth? (Answer: Metal, for load bearing [TPD p873].)
+- Most esthetic full coverage restoration? (Answer: All-ceramic crown [TPD4 p930].)
+- Finish line for an all-ceramic crown? (Answer: Smooth uniform shoulder, 0.8 mm deep [TPD4 p930].)
+- Incisal reduction for all-ceramic? (Answer: 1.5 to 2.0 mm [TPD4 p930].)
+- Two contraindications of all-ceramic crowns? (Answer: Heavy occlusal forces and parafunctional habits [TPD4 p930].)
+- Where should centric contacts lie? (Answer: Over the cingulum concavity [TPD4 p930].)
+- Why avoid subgingival margins in adolescents? (Answer: Accelerated recession or interference with normal gingival relocation [TPD4 p930].)
+- What is a metal ceramic crown? (Answer: A ceramic layer bonded to a thin cast metal coping [TPD4 p931].)
+- Labial reduction for metal ceramic? (Answer: 1.2 mm, planar [TPD4 p931].)
+- Occlusal reduction for a posterior crown? (Answer: 1.5 mm functional, 1.0 mm nonfunctional cusps [TPD4 p931].)
+- Where is the functional cusp bevel? (Answer: Buccal inclines of mandibular buccal cusps and lingual inclines of maxillary lingual cusps [TPD4 p931].)
+- Main purpose of a post? (Answer: To retain a core [TPD4 p932].)
+- How much obturation is left? (Answer: Apical 3 to 6 mm [TPD4 p932].)
+- Which post in an anterior tooth? (Answer: Glass fiber, for esthetics [TPD4 p932].)
+- Which post in a posterior tooth? (Answer: Metal, for load bearing [TPD4 p932].)
 
 
 ---
@@ -71248,12 +71265,12 @@ Draw an **all-ceramic preparation** with a shoulder, a **metal ceramic preparati
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- FPD: tooth borne partial denture intended to be permanently attached to teeth or roots (TPD p873; TOP p610).
-- Not for teeth with high pulp horns (TPD p873).
-- In children: interim RPD, wait for growth to finish, then implants; FPD if implants cannot be given (TPD p873).
-- Components: retainer, connector, pontic (TPD p875).
-- Resin bonded retainers: Rochette, 1973; best for one missing anterior tooth (TPD p875).
-- Commonest failure of a resin bonded prosthesis is debonding (TPD p875).
+- FPD: tooth borne partial denture intended to be permanently attached to teeth or roots (TPD4 p934; TOP p610).
+- Not for teeth with high pulp horns (TPD4 p934).
+- In children: interim RPD, wait for growth to finish, then implants; FPD if implants cannot be given (TPD4 p934).
+- Components: retainer, connector, pontic (TPD4 p934).
+- Resin bonded retainers: Rochette, 1973; best for one missing anterior tooth (TPD4 p934-935).
+- Commonest failure of a resin bonded prosthesis is debonding (TPD4 p935).
 
 > [!TIP]
 > **Clinical Pearl:** Congenitally missing lateral incisor, sound neighbours, large pulps: think of a resin bonded bridge. It costs almost no enamel and needs no injection.
@@ -71267,27 +71284,27 @@ Draw an **all-ceramic preparation** with a shoulder, a **metal ceramic preparati
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What are the indications, advantages and techniques for fixed partial denture? (questionnaire item 4, *TPD Reference, p881*).
+* **Long Essay (15 Marks):** What are the indications, advantages and techniques for fixed partial denture? (questionnaire item 4, *TPD4 Reference, p941*).
 * **Short Notes (5 Marks each):** (a) Resin bonded retainers; (b) Components of a fixed partial denture; (c) Contraindications of FPD in children (item 6, *TOP Reference, p618*).
 * **Brief Answers (2 Marks each):** (1) Pontic; (2) Connector; (3) Rochette bridge; (4) Bisque trial.
 
 ### Formal Verbatim Definitions
-> **Fixed partial denture (TPD):** "Fixed partial dentures is a tooth borne partial denture that is intended to be permanently attached to teeth or roots that furnish support to the restorations." *(TPD Reference, p873)*
+> **Fixed partial denture (TPD4):** "Fixed partial dentures is a tooth-borne partial denture that is intended to be permanently attached to teeth or roots that furnish support to the restorations." *(TPD4 Reference, p934)*
 
-> **Fixed partial denture (GPT, as printed):** "a partial denture that is lasted or securely retained to natural teeth, roots or dental implant abutment that furnishes primary support for prosthesis (GPT)." *(TPD Reference, p873)*
+> **Fixed partial denture (GPT, as printed):** "a partial denture that is lasted or securely retained to natural teeth, roots, or dental implant abutment that furnishes primary support for prosthesis" *(TPD4 Reference, p934)*
 
 > **Fixed partial denture (Boucher 1982):** "Fixed partial denture is a tooth borne partial denture that is intended to be permanently attached to the teeth or roots that furnish support to the restoration." *(TOP Reference, p610)*
 
-> **Connector:** "It is the portion of a fixed partial prosthesis that unites the retainer and pontic." *(TPD Reference, p875)*
+> **Connector:** "It is the portion of a fixed partial prosthesis that unites the retainer and pontic." *(TPD4 Reference, p934)*
 
-> **Pontic:** "It is an artificial tooth on a fixed dental prosthesis that replaces a missing natural tooth, restores function, and usually fills the space previously occupied by the clinical crown." *(TPD Reference, p875)*
+> **Pontic:** "It is an artificial tooth on a fixed dental prosthesis that replaces a missing natural tooth, restores function, and usually fills the space previously occupied by the clinical crown." *(TPD4 Reference, p934)*
 
 > **[NOTE]** "Lasted" in the printed GPT definition is probably a misprint for "luted" (extra).
 
 
 #### 2. Planning in a Growing Child
 
-*(TPD Reference, p873)*
+*(TPD4 Reference, p934)*
 
 1. Tooth lost: **maintain space immediately**, to prevent tipping or rotation of abutments and eruption of the opposing teeth.
 2. An FPD usually needs complete coronal preparation, so it is **not given in teeth with high pulp horns**.
@@ -71297,7 +71314,7 @@ Draw an **all-ceramic preparation** with a shoulder, a **metal ceramic preparati
 
 #### 3. Indications and Contraindications
 
-| | TPD *(p873, p875)* | TOP *(p610)* |
+| | TPD4 *(p934)* | TOP *(p610)* |
 | :--- | :--- | :--- |
 | **Indications** | Missing teeth; endodontically treated teeth; congenitally malformed or missing teeth; proper function and esthetics | Endodontically treated; congenitally malformed; hypoplastic; fractured; congenitally missing; discolored teeth |
 | **Contraindications** | Age (young or advanced); long edentulous span; excessive bone loss in the area | Large pulp of deciduous and young permanent teeth; partial eruption; mobile or periodontally involved teeth; grossly carious teeth with minimal structure |
@@ -71309,13 +71326,13 @@ Draw an **all-ceramic preparation** with a shoulder, a **metal ceramic preparati
 
 #### 4. Components and Options
 
-| Component *(TPD p875)* | What it is |
+| Component *(TPD4 p934)* | What it is |
 | :--- | :--- |
 | **Retainer** | Full veneer crown or resin bonded retainer on the abutment |
 | **Connector** | Unites retainer and pontic |
 | **Pontic** | Artificial tooth that fills the space |
 
-| Options in TPD *(p875)* | Options in TOP *(p610)* |
+| Options in TPD4 *(p934)* | Options in TOP *(p610)* |
 | :--- | :--- |
 | Porcelain fused to metal FPD | Resin bonded retainers, as an alternative to conventional FPD |
 | All metal FPD | Pin ledge and partial veneer crown retainers |
@@ -71326,7 +71343,7 @@ Draw an **all-ceramic preparation** with a shoulder, a **metal ceramic preparati
 
 #### 5. Clinical and Laboratory Steps
 
-*(TPD Reference, p875)*
+*(TPD4 Reference, p934)*
 
 | | Metal crown | Porcelain fused to metal crown |
 | :--- | :--- | :--- |
@@ -71336,9 +71353,9 @@ Draw an **all-ceramic preparation** with a shoulder, a **metal ceramic preparati
 
 #### 6. Resin Bonded Retainers
 
-Introduced by **Rochette in 1973**. Most ideal in a young patient, as minimal preparation reduces damage to the pulp. They cannot withstand strong occlusal forces or replace many teeth. **Dunne and Millar:** higher success with single pontics than long spans *(TPD Reference, p875)*.
+Introduced by **Rochette in 1973**. Most ideal in a young patient, as minimal preparation reduces damage to the pulp. They cannot withstand strong occlusal forces or replace many teeth. **Dunne and Millar:** higher success with single pontics than long spans *(TPD4 Reference, p934)*.
 
-| Aspect *(TPD p875)* | Points |
+| Aspect *(TPD4 p935)* | Points |
 | :--- | :--- |
 | **Indications** | Congenitally missing single anterior tooth, e.g. lateral incisor (commonest); missing mandibular incisors |
 | **Contraindications** | Affected enamel such as hypoplasia (poor bonding); posterior teeth; parafunction; crowding of abutment teeth |
@@ -71348,9 +71365,9 @@ Introduced by **Rochette in 1973**. Most ideal in a young patient, as minimal pr
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** hypoplastic teeth: FPD or resin bonded? Conventional FPD is indicated *(TOP p610)*; resin bonded is contraindicated because bonding is poor *(TPD p875)*.
-* **Catch question:** TPD lists missing teeth as an indication, yet young age as a contraindication? The large pulp decides *(TPD p873, p875; TOP p610)*.
-* **Catch question:** two trials added for PFM? Coping trial and bisque trial *(TPD p875)*.
+* **Catch question:** hypoplastic teeth: FPD or resin bonded? Conventional FPD is indicated *(TOP p610)*; resin bonded is contraindicated because bonding is poor *(TPD4 p935)*.
+* **Catch question:** TPD4 lists missing teeth as an indication, yet young age as a contraindication? The large pulp decides *(TPD4 p934; TOP p610)*.
+* **Catch question:** two trials added for PFM? Coping trial and bisque trial *(TPD4 p934)*.
 
 
 #### 8. Must-Draw Diagram: Conventional and Resin Bonded Bridge
@@ -71360,7 +71377,7 @@ Draw a **three unit bridge** with retainer, connector and pontic labelled, and b
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Conventional FPD versus Resin Bonded Prosthesis (TPD p873-875)
+##### Conventional FPD versus Resin Bonded Prosthesis (TPD4 p934-935)
 
 | Feature | Conventional FPD | Resin bonded |
 | --- | --- | --- |
@@ -71377,20 +71394,20 @@ Draw a **three unit bridge** with retainer, connector and pontic labelled, and b
 
 
 ### High-Yield Viva Voce Pearls
-- Define fixed partial denture. (Answer: A tooth borne partial denture intended to be permanently attached to teeth or roots that furnish support to the restoration [TPD p873; TOP p610].)
-- Three components of an FPD? (Answer: Retainer, connector, pontic [TPD p875].)
-- Define connector. (Answer: The portion of a fixed partial prosthesis that unites the retainer and pontic [TPD p875].)
-- Define pontic. (Answer: An artificial tooth on a fixed dental prosthesis that replaces a missing natural tooth, restores function and usually fills the space of the clinical crown [TPD p875].)
-- Why is FPD avoided in young teeth? (Answer: High pulp horns and complete coronal preparation [TPD p873].)
-- Advised plan for a missing tooth in a growing child? (Answer: Interim RPD until growth is complete, then an implant [TPD p873].)
-- What happens if the space is not maintained? (Answer: Tipping or rotation of abutments and eruption of opposing teeth [TPD p873].)
-- Three TPD contraindications? (Answer: Age, long edentulous span, excessive bone loss [TPD p875].)
-- Who introduced resin bonded retainers? (Answer: Rochette, 1973 [TPD p875].)
-- Commonest indication of a resin bonded bridge? (Answer: Congenitally missing single anterior tooth such as a lateral incisor [TPD p875].)
-- Why not in enamel hypoplasia? (Answer: Bonding is poor [TPD p875].)
-- Commonest failure? (Answer: Debonding [TPD p875].)
-- What did Dunne and Millar find? (Answer: Higher success with single pontics than long spans [TPD p875].)
-- Extra clinical steps for a PFM bridge? (Answer: Coping trial with shade matching, and bisque trial [TPD p875].)
+- Define fixed partial denture. (Answer: A tooth borne partial denture intended to be permanently attached to teeth or roots that furnish support to the restoration [TPD4 p934; TOP p610].)
+- Three components of an FPD? (Answer: Retainer, connector, pontic [TPD4 p934].)
+- Define connector. (Answer: The portion of a fixed partial prosthesis that unites the retainer and pontic [TPD4 p934].)
+- Define pontic. (Answer: An artificial tooth on a fixed dental prosthesis that replaces a missing natural tooth, restores function and usually fills the space of the clinical crown [TPD4 p934].)
+- Why is FPD avoided in young teeth? (Answer: High pulp horns and complete coronal preparation [TPD4 p934].)
+- Advised plan for a missing tooth in a growing child? (Answer: Interim RPD until growth is complete, then an implant [TPD4 p934].)
+- What happens if the space is not maintained? (Answer: Tipping or rotation of abutments and eruption of opposing teeth [TPD4 p934].)
+- Three TPD4 contraindications? (Answer: Age, long edentulous span, excessive bone loss [TPD4 p934].)
+- Who introduced resin bonded retainers? (Answer: Rochette, 1973 [TPD4 p934].)
+- Commonest indication of a resin bonded bridge? (Answer: Congenitally missing single anterior tooth such as a lateral incisor [TPD4 p935].)
+- Why not in enamel hypoplasia? (Answer: Bonding is poor [TPD4 p935].)
+- Commonest failure? (Answer: Debonding [TPD4 p935].)
+- What did Dunne and Millar find? (Answer: Higher success with single pontics than long spans [TPD4 p934-935].)
+- Extra clinical steps for a PFM bridge? (Answer: Coping trial with shade matching, and bisque trial [TPD4 p934].)
 
 
 ---
@@ -71400,9 +71417,9 @@ Draw a **three unit bridge** with retainer, connector and pontic labelled, and b
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- Three objectives: mastication and speech; esthetics; preservation of remaining teeth and support (TPD p875-876).
-- Acrylic is preferred in a child as it is easy to reline, repair and remake (TPD p876).
-- Parts: denture base, retentive clasps, artificial teeth (TPD p876); base, clasps, occlusal rests (TOP p609).
+- Three objectives: mastication and speech; esthetics; preservation of remaining teeth and support (TPD4 p935-936).
+- Acrylic is preferred in a child as it is easy to reline, repair and remake (TPD4 p936).
+- Parts: denture base, retentive clasps, artificial teeth (TPD4 p936); base, clasps, occlusal rests (TOP p609).
 - Brauer, 1964: eight classes. Finn, 1997: by material (TOP p609).
 - Indicated where more than 1 mm of bone covers the erupting tooth (TOP p609).
 - Rest on the first permanent molar prevents its mesial tipping (TOP p609-610).
@@ -71419,16 +71436,16 @@ Draw a **three unit bridge** with retainer, connector and pontic labelled, and b
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Write a note on removable partial denture (questionnaire item 3, *TPD Reference, p881*).
+* **Long Essay (15 Marks):** Write a note on removable partial denture (questionnaire item 3, *TPD4 Reference, p941*).
 * **Short Notes (5 Marks each):** (a) Classification of removable partial dentures (item 5, *TOP Reference, p618*); (b) Acrylic partial denture design; (c) Steps for construction.
 * **Brief Answers (2 Marks each):** (1) Brauer's Class 7; (2) Occlusal rest; (3) Cross arch stabilization; (4) Three objectives.
 
 ### Formal Verbatim Definitions
-> **Removable partial denture (GPT):** "any prosthesis that replaces some teeth in a partial dentate arch. It can be removed from mouth and replaced at will (GPT)." *(TPD Reference, p875)*
+> **Removable partial denture (GPT):** "any prosthesis that replaces some teeth in a partial dentate arch. It can be removed from mouth and replaced at will (GPT)." *(TPD4 Reference, p935)*
 
 > **Removable partial denture (Boucher 1982):** "Removable partial denture is a partial denture that can be readily placed in the mouth and removed by the wearer." *(TOP Reference, p609)*
 
-### Three Major Objectives in an Adolescent *(TPD Reference, p875-876)*
+### Three Major Objectives in an Adolescent *(TPD4 Reference, p935-936)*
 1. "The restoration of the functions of mastication and speech"
 2. "The restoration of dental and facial esthetics"
 3. "The preservation of the remaining teeth and their supportive tissues."
@@ -71436,7 +71453,7 @@ Draw a **three unit bridge** with retainer, connector and pontic labelled, and b
 
 #### 2. Indications and Contraindications
 
-| TPD indications *(p876)* | TOP indications *(p609)* |
+| TPD4 indications *(p936)* | TOP indications *(p609)* |
 | :--- | :--- |
 | Long span contraindicated for FPD | Restoration of appearance |
 | Distal extension cases | Weak abutments that cannot support a fixed appliance |
@@ -71447,7 +71464,7 @@ Draw a **three unit bridge** with retainer, connector and pontic labelled, and b
 | | Restoration of masticatory efficiency |
 | | Primary or young permanent teeth lost by trauma |
 
-### Contraindications *(TPD p876)*
+### Contraindications *(TPD4 p936)*
 * When an FPD is possible.
 * Esthetics is the primary concern and few anterior teeth are missing.
 * Disabled patients who cannot maintain an RPD.
@@ -71487,7 +71504,7 @@ For longer use, the cast framework and clasps are made in **chrome cobalt** with
 
 #### 4. Design and Components
 
-**Material:** heat cured or self cured acrylic. Easy to fabricate, biocompatible, strong enough for occlusal forces. In a growing child it is easier than a cast partial denture to remake, reline, repair or adjust *(TPD Reference, p876)*.
+**Material:** heat cured or self cured acrylic. Easy to fabricate, biocompatible, strong enough for occlusal forces. In a growing child it is easier than a cast partial denture to remake, reline, repair or adjust *(TPD4 Reference, p936)*.
 
 | Part | What it is | Why it matters |
 | :--- | :--- | :--- |
@@ -71495,12 +71512,12 @@ For longer use, the cast framework and clasps are made in **chrome cobalt** with
 | **Clasps, maxillary** | Cast or wrought *(TOP p609)* | Main function is **retention** |
 | **Clasps, mandibular** | One piece casting with lingual bar; or cast clasps and lingual bar soldered; or wrought clasps and wrought bar soldered *(TOP p609)* | Retention |
 | **Occlusal rests** | On the first permanent molar *(TOP p609-610)* | Prevent its **mesial tipping** as the denture settles in the 2nd deciduous molar area |
-| **Artificial teeth** | Replacement teeth *(TPD p876)* | Function and esthetics |
+| **Artificial teeth** | Replacement teeth *(TPD4 p936)* | Function and esthetics |
 
 
 #### 5. Advantages and Disadvantages
 
-| | TPD *(p876-877)* | TOP *(p609)* |
+| | TPD4 *(p936)* | TOP *(p609)* |
 | :--- | :--- | :--- |
 | **Advantages** | Easily relined and refitted; can be a space maintainer; easy to fabricate and economical; oral hygiene is easy | Easier to fabricate; space maintainer; not very expensive; easy to remodel or reline as the jaw grows |
 | **Disadvantages** | Needs patient cooperation; patient must be motivated; palatal coverage may be uncomfortable; **accidental aspiration** | Caries in adjacent teeth; periodontal disease; untoward effects on growth; loss of alveolar bone; oral mucosal disorders |
@@ -71508,7 +71525,7 @@ For longer use, the cast framework and clasps are made in **chrome cobalt** with
 
 #### 6. Steps for Construction
 
-*(Chart, TPD Reference, p877)*
+*(Chart, TPD4 Reference, p936)*
 
 | Clinical step | Laboratory step |
 | :--- | :--- |
@@ -71526,9 +71543,9 @@ For longer use, the cast framework and clasps are made in **chrome cobalt** with
 #### 7. High-Yield Viva Pearls & Rapid Review
 
 * **Catch question:** clasps or base for retention? Clasps mainly; the base gives stability and retention *(TOP p609)*.
-* **Catch question:** why not cast metal in a small child? It cannot be easily relined or remade *(TPD p876)*.
+* **Catch question:** why not cast metal in a small child? It cannot be easily relined or remade *(TPD4 p936)*.
 * **Catch question:** Brauer 5 versus 7? Class 5 is maxillary anterior and posterior on both sides; Class 7 is anterior teeth only *(TOP p609)*.
-* Hygiene is easy *(TPD p877)*, yet caries of adjacent teeth is a risk *(TOP p609)*: both are true if the child removes and cleans it (extra).
+* Hygiene is easy *(TPD4 p936)*, yet caries of adjacent teeth is a risk *(TOP p609)*: both are true if the child removes and cleans it (extra).
 
 
 #### 8. Must-Draw Diagram: Acrylic RPD and Brauer's Classes
@@ -71538,7 +71555,7 @@ Draw a **maxillary acrylic partial denture** with base, clasp, rest and teeth la
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Removable versus Fixed Partial Denture in a Child (TPD p873-877; TOP p609-610)
+##### Removable versus Fixed Partial Denture in a Child (TPD4 p934-936; TOP p609-610)
 
 | Feature | Removable | Fixed |
 | --- | --- | --- |
@@ -71554,11 +71571,11 @@ Draw a **maxillary acrylic partial denture** with base, clasp, rest and teeth la
 
 
 ### High-Yield Viva Voce Pearls
-- Define removable partial denture, GPT. (Answer: Any prosthesis that replaces some teeth in a partial dentate arch; it can be removed from mouth and replaced at will [TPD p875].)
+- Define removable partial denture, GPT. (Answer: Any prosthesis that replaces some teeth in a partial dentate arch; it can be removed from mouth and replaced at will [TPD4 p935].)
 - Boucher's definition? (Answer: A partial denture that can be readily placed in the mouth and removed by the wearer [TOP p609].)
-- Three objectives of an RPD? (Answer: Mastication and speech, esthetics, preservation of remaining teeth and supportive tissues [TPD p875-876].)
-- Why acrylic for a child? (Answer: Remaking, relining and repair are easy as the child grows [TPD p876].)
-- Three contraindications? (Answer: FPD possible, esthetics with few anterior teeth missing, disabled patient who cannot maintain it [TPD p876].)
+- Three objectives of an RPD? (Answer: Mastication and speech, esthetics, preservation of remaining teeth and supportive tissues [TPD4 p935-936].)
+- Why acrylic for a child? (Answer: Remaking, relining and repair are easy as the child grows [TPD4 p936].)
+- Three contraindications? (Answer: FPD possible, esthetics with few anterior teeth missing, disabled patient who cannot maintain it [TPD4 p936].)
 - How much bone should lie over the erupting tooth? (Answer: More than 1 mm [TOP p609].)
 - Who classified RPDs for children by edentulous area? (Answer: Brauer, 1964 [TOP p609].)
 - Brauer's Class 3? (Answer: Bilateral maxillary posterior [TOP p609].)
@@ -71567,7 +71584,7 @@ Draw a **maxillary acrylic partial denture** with base, clasp, rest and teeth la
 - Main function of clasps? (Answer: Retention [TOP p609].)
 - Why place an occlusal rest on the first permanent molar? (Answer: To prevent its mesial tipping as the denture settles [TOP p609-610].)
 - Which metal is used for a long-term framework? (Answer: Chrome cobalt [TOP p609].)
-- One serious accident with an RPD? (Answer: Aspiration of the prosthesis [TPD p877].)
+- One serious accident with an RPD? (Answer: Aspiration of the prosthesis [TPD4 p936].)
 
 
 ---
@@ -71579,8 +71596,8 @@ Draw a **maxillary acrylic partial denture** with base, clasp, rest and teeth la
 ### High-Yield Key Points
 - Indications: induced anodontia from rampant caries, and hereditary ectodermal dysplasia (TOP p608).
 - Operant conditioning: the child takes the upper tray home to practice (Frank 1989; TOP p606).
-- Take the lower impression first; the upper one causes gagging (TOP p606; TPD p878).
-- Neuromuscular development completes only by 7 years, so jaw relation is hard to record (TOP p606; TPD p878).
+- Take the lower impression first; the upper one causes gagging (TOP p606; TPD4 p938).
+- Neuromuscular development completes only by 7 years, so jaw relation is hard to record (TOP p606; TPD4 p938).
 - Zero degree teeth in a flat plane; set according to age (TOP p606-608).
 - Recall after 24 hours, then 6 monthly at 2-3 years and 3 monthly at about 5 years (TOP p608).
 
@@ -71671,13 +71688,13 @@ The denture resembles the deciduous dentition and gives psychological satisfacti
 * **Relieve** the base over erupting teeth after checking radiographs, then **reline**.
 * **Replace** periodically to avoid restricting skeletal growth.
 
-> **[NOTE]** *TPD (p878)*: examine at least once a year; reline every 2 to 4 years; replace every 4 to 6 years.
+> **[NOTE]** *TPD4 (p937)*: examine at least once a year; reline every 2 to 4 years; replace every 4 to 6 years.
 
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
 * **Ten steps:** tray, primary impression, lower then upper, primary cast, secondary impression, rims, mounting, selection, setting, delivery *(TOP p606-608)*.
-* **Catch question:** why the lower arch first? The upper causes gagging *(TOP p606; TPD p878)*.
+* **Catch question:** why the lower arch first? The upper causes gagging *(TOP p606; TPD4 p938)*.
 * **Catch question:** smallest upper tray? A mirror head *(TOP p606)*.
 * **Catch question:** which rims in osteopetrosis? Upper only *(TOP p606)*.
 
@@ -71689,9 +71706,9 @@ Draw a **flow chart** of the ten steps, with the mirror head and wire tray, and 
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Follow-up of Children's Dentures: TOP versus TPD
+##### Follow-up of Children's Dentures: TOP versus TPD4
 
-| Point | TOP p608 | TPD p878 |
+| Point | TOP p608 | TPD4 p937 |
 | --- | --- | --- |
 | First recall | 24 hours | Not stated |
 | Routine recall | 6 months at 2-3 years; 3 months at about 5 years | At least once a year |
@@ -71709,9 +71726,9 @@ Draw a **flow chart** of the ten steps, with the mirror head and wire tray, and 
 - What is operant conditioning here? (Answer: The child practices with the upper stock tray at home under supervision, Frank 1989 [TOP p606].)
 - Tray for a very small upper jaw? (Answer: Dental mirror head [TOP p606].)
 - Tray for a very small lower jaw? (Answer: 1.6 mm stainless steel wire in tray form [TOP p606].)
-- Which impression is taken first? (Answer: Lower, to avoid gagging [TOP p606; TPD p878].)
+- Which impression is taken first? (Answer: Lower, to avoid gagging [TOP p606; TPD4 p938].)
 - Material if alginate is not tolerated? (Answer: Silicone based material [TOP p606].)
-- By what age is neuromuscular development complete? (Answer: 7 years [TOP p606; TPD p878].)
+- By what age is neuromuscular development complete? (Answer: 7 years [TOP p606; TPD4 p938].)
 - Rims for ectodermal dysplasia? (Answer: Soft wax rims [TOP p606].)
 - Articulator for teenagers? (Answer: Semi-adjustable such as Dentatus ARL [TOP p606].)
 - Which posterior teeth are used? (Answer: Zero degree teeth in a flat plane [TOP p606].)
@@ -71727,13 +71744,13 @@ Draw a **flow chart** of the ten steps, with the mirror head and wire tray, and 
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
 
 ### High-Yield Key Points
-- A heterogeneous group of hereditary diseases involving the epidermis and its appendages (TPD p877).
-- Freire-Maia-Pinheiro: 154 patterns, 11 subgroups (TPD p877).
-- Triad: hypotrichosis, hypodontia or anodontia, hypohidrosis (TPD p877).
-- Hypohidrotic: Christ-Siemens-Touraine, Thurman 1848. Hidrotic: Clouston 1929 (TPD p877).
-- Yearly check, reline every 2 to 4 years, replace every 4 to 6 years (TPD p878).
-- Mandibular dentures fracture at the midline: keep the acrylic thick there (TPD p878).
-- Use monoplane occlusion (TPD p879).
+- A heterogeneous group of hereditary diseases involving the epidermis and its appendages (TPD4 p937).
+- Freire-Maia-Pinheiro: 154 patterns, 11 subgroups (TPD4 p937).
+- Triad: hypotrichosis, hypodontia or anodontia, hypohidrosis (TPD4 p937).
+- Hypohidrotic: Christ-Siemens-Touraine, Thurman 1848. Hidrotic: Clouston 1929 (TPD4 p937).
+- Yearly check, reline every 2 to 4 years, replace every 4 to 6 years (TPD4 p937).
+- Mandibular dentures fracture at the midline: keep the acrylic thick there (TPD4 p937-938).
+- Use monoplane occlusion (TPD4 p938).
 
 > [!TIP]
 > **Clinical Pearl:** A child with fine sparse hair, cone shaped incisors and unexplained fevers: ask about sweating. The dentist may be the first to name the syndrome.
@@ -71747,11 +71764,11 @@ Draw a **flow chart** of the ten steps, with the mirror head and wire tray, and 
 #### 1. Likely Exam Questions & Definition
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain the dental rehabilitation of a child with ectodermal dysplasia (questionnaire item 6, *TPD Reference, p881*).
+* **Long Essay (15 Marks):** Explain the dental rehabilitation of a child with ectodermal dysplasia (questionnaire item 6, *TPD4 Reference, p941*).
 * **Short Notes (5 Marks each):** (a) Dental features of ectodermal dysplasia; (b) Factors in denture construction for a growing child; (c) Hypohidrotic versus hidrotic type.
 * **Brief Answers (2 Marks each):** (1) Triad; (2) EDA gene; (3) Monoplane occlusion; (4) Clouston syndrome.
 
-### Formal Verbatim Definition *(TPD Reference, p877)*
+### Formal Verbatim Definition *(TPD4 Reference, p937)*
 > The term "ectodermal dysplasias" "indicates a heterogeneous group of hereditary diseases involving the epidermis and its appendages."
 
 It is the most important and commonly encountered condition that causes anodontia and calls for complete dentures in pedodontics.
@@ -71759,7 +71776,7 @@ It is the most important and commonly encountered condition that causes anodonti
 
 #### 2. Classification and Types
 
-**Freire-Maia-Pinheiro:** 154 patterns in 11 subgroups, classified by the structures involved: hair, teeth, some or all of the sweat glands *(TPD Reference, p877)*.
+**Freire-Maia-Pinheiro:** 154 patterns in 11 subgroups, classified by the structures involved: hair, teeth, some or all of the sweat glands *(TPD4 Reference, p937)*.
 
 | | Hypohidrotic-anhidrotic | Hidrotic |
 | :--- | :--- | :--- |
@@ -71774,7 +71791,7 @@ It is the most important and commonly encountered condition that causes anodonti
 
 #### 3. Etiology and Genetics
 
-*(TPD Reference, p877)*
+*(TPD4 Reference, p937)*
 
 * Printed as unknown, yet linked to mutation of the **EDA** gene (ectodermal dysplasias anhidrotic).
 * **Site:** q12 to q13 of **chromosome X**.
@@ -71786,7 +71803,7 @@ It is the most important and commonly encountered condition that causes anodonti
 
 #### 4. Clinical Signs and Manifestations
 
-### Four Clinical Signs *(TPD Reference, p877)*
+### Four Clinical Signs *(TPD4 Reference, p937)*
 
 | Term | Meaning |
 | :--- | :--- |
@@ -71795,7 +71812,7 @@ It is the most important and commonly encountered condition that causes anodonti
 | **Onchondysplasia** | Abnormal nails |
 | **Dyshidrosis** | Abnormal or missing sweat glands |
 
-### Manifestations *(TPD Reference, p877-878)*
+### Manifestations *(TPD4 Reference, p937)*
 
 | Site | Findings |
 | :--- | :--- |
@@ -71807,7 +71824,7 @@ It is the most important and commonly encountered condition that causes anodonti
 | **Face** | Supraorbital ridges, frontal bossing, saddle nose; pinched nose with hypoplastic alae |
 | **Others** | Diminished resistance to respiratory infections; extramedullary hematopoiesis of cranial dura; nasopharyngeal rhabdomyosarcoma |
 
-### Dental Features *(TPD Reference, p878)*
+### Dental Features *(TPD4 Reference, p937)*
 * Complete or partial anodontia of both dentitions; malformed teeth.
 * **Peg-shaped incisors and canines.**
 * Primary second molar, if present, mostly shows **taurodontism**.
@@ -71817,9 +71834,9 @@ It is the most important and commonly encountered condition that causes anodonti
 
 #### 5. Denture Rehabilitation: Growth and Strength
 
-**Team:** pediatric dentistry, orthodontics, prosthodontics, oral-maxillofacial surgery. **Plan depends on** age, pattern of dysplasia and morphology of the ridges *(TPD Reference, p878)*.
+**Team:** pediatric dentistry, orthodontics, prosthodontics, oral-maxillofacial surgery. **Plan depends on** age, pattern of dysplasia and morphology of the ridges *(TPD4 Reference, p937)*.
 
-| Factor *(TPD p878)* | Rule |
+| Factor *(TPD4 p937)* | Rule |
 | :--- | :--- |
 | **Examination** | At least once a year during growth |
 | **Reline** | Every **2 to 4 years**; number depends on growth |
@@ -71831,7 +71848,7 @@ It is the most important and commonly encountered condition that causes anodonti
 
 #### 6. Denture Rehabilitation: Impressions to Teeth
 
-*(TPD Reference, p878-879)*
+*(TPD4 Reference, p938)*
 
 * **Impressions** are hard because of limited mouth opening and developing swallowing.
  * **Mandible before maxilla**, to decrease anxiety and avoid gagging.
@@ -71846,11 +71863,11 @@ It is the most important and commonly encountered condition that causes anodonti
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Numbers:** 154 patterns, 11 subgroups, 1848, 1929; 1, 2-4, 4-6 and 10 years *(TPD p877-878)*.
-* **Catch question:** which type sweats normally? Hidrotic, Clouston *(TPD p877; meaning is extra)*.
-* **Catch question:** why does the child get fevers? Too few sweat glands *(TPD p878)*.
-* **Catch question:** which primary tooth shows taurodontism? Second molar *(TPD p878)*.
-* **Catch question:** why put an arch wire in a denture? To look like other children *(TPD p879)*.
+* **Numbers:** 154 patterns, 11 subgroups, 1848, 1929; 1, 2-4, 4-6 and 10 years *(TPD4 p937)*.
+* **Catch question:** which type sweats normally? Hidrotic, Clouston *(TPD4 p937; meaning is extra)*.
+* **Catch question:** why does the child get fevers? Too few sweat glands *(TPD4 p937)*.
+* **Catch question:** which primary tooth shows taurodontism? Second molar *(TPD4 p937)*.
+* **Catch question:** why put an arch wire in a denture? To look like other children *(TPD4 p938)*.
 
 
 #### 8. Must-Draw Diagram: Face and Denture Timeline
@@ -71860,7 +71877,7 @@ Draw the **face** (sparse hair, frontal bossing, saddle nose, everted lips), the
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Hypohidrotic versus Hidrotic Ectodermal Dysplasia (TPD p877)
+##### Hypohidrotic versus Hidrotic Ectodermal Dysplasia (TPD4 p937)
 
 | Feature | Hypohidrotic-anhidrotic | Hidrotic |
 | --- | --- | --- |
@@ -71876,21 +71893,21 @@ Draw the **face** (sparse hair, frontal bossing, saddle nose, everted lips), the
 
 
 ### High-Yield Viva Voce Pearls
-- Define ectodermal dysplasias. (Answer: A heterogeneous group of hereditary diseases involving the epidermis and its appendages [TPD p877].)
-- Triad of the hypohidrotic type? (Answer: Hypotrichosis, hypodontia or anodontia, hypohidrosis [TPD p877].)
-- How many patterns and subgroups? (Answer: 154 patterns, 11 subgroups, Freire-Maia-Pinheiro [TPD p877].)
-- Eponym of the commonest form? (Answer: Christ-Siemens-Touraine syndrome [TPD p877].)
-- Who first described it? (Answer: Thurman, 1848 [TPD p877].)
-- Who defined the hidrotic type? (Answer: Clouston, 1929 [TPD p877].)
-- Where is the EDA gene? (Answer: Xq12 to q13 [TPD p877].)
-- Why does body temperature rise? (Answer: Sweat glands are absent, few or nonfunctioning [TPD p878].)
-- Shape of the incisors and canines? (Answer: Peg-shaped [TPD p878].)
-- Which tooth shows taurodontism? (Answer: Primary second molar [TPD p878].)
-- How often are dentures relined and replaced? (Answer: Relined every 2 to 4 years, replaced every 4 to 6 years [TPD p878].)
-- Where does the lower denture fracture, and how is this prevented? (Answer: At the midline; thick acrylic in that region [TPD p878].)
-- Why use fast setting, high viscosity alginate? (Answer: To prevent aspiration of the material [TPD p878].)
-- Which occlusion is recommended? (Answer: Monoplane, for simplicity and freedom of movement [TPD p879].)
-- Why avoid green stick border molding? (Answer: Time, discomfort and risk of thermal injury [TPD p878].)
+- Define ectodermal dysplasias. (Answer: A heterogeneous group of hereditary diseases involving the epidermis and its appendages [TPD4 p937].)
+- Triad of the hypohidrotic type? (Answer: Hypotrichosis, hypodontia or anodontia, hypohidrosis [TPD4 p937].)
+- How many patterns and subgroups? (Answer: 154 patterns, 11 subgroups, Freire-Maia-Pinheiro [TPD4 p937].)
+- Eponym of the commonest form? (Answer: Christ-Siemens-Touraine syndrome [TPD4 p937].)
+- Who first described it? (Answer: Thurman, 1848 [TPD4 p937].)
+- Who defined the hidrotic type? (Answer: Clouston, 1929 [TPD4 p937].)
+- Where is the EDA gene? (Answer: Xq12 to q13 [TPD4 p937].)
+- Why does body temperature rise? (Answer: Sweat glands are absent, few or nonfunctioning [TPD4 p937].)
+- Shape of the incisors and canines? (Answer: Peg-shaped [TPD4 p937].)
+- Which tooth shows taurodontism? (Answer: Primary second molar [TPD4 p937].)
+- How often are dentures relined and replaced? (Answer: Relined every 2 to 4 years, replaced every 4 to 6 years [TPD4 p937].)
+- Where does the lower denture fracture, and how is this prevented? (Answer: At the midline; thick acrylic in that region [TPD4 p937-938].)
+- Why use fast setting, high viscosity alginate? (Answer: To prevent aspiration of the material [TPD4 p938].)
+- Which occlusion is recommended? (Answer: Monoplane, for simplicity and freedom of movement [TPD4 p938].)
+- Why avoid green stick border molding? (Answer: Time, discomfort and risk of thermal injury [TPD4 p938].)
 
 
 ---
@@ -71900,9 +71917,9 @@ Draw the **face** (sparse hair, frontal bossing, saddle nose, everted lips), the
 **Category:** Special Child | **Standard:** 10-Mark Essay Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- Overdenture covers and rests on remaining teeth, roots and/or implants (TPD p879).
-- Abutments usually need intentional endodontics, as the crown is reduced (TPD p879).
-- Main rationale: bone and proprioception are preserved (TPD p879; TOP p610, p616).
+- Overdenture covers and rests on remaining teeth, roots and/or implants (TPD4 p938).
+- Abutments usually need intentional endodontics, as the crown is reduced (TPD4 p938).
+- Main rationale: bone and proprioception are preserved (TPD4 p938; TOP p610, p616).
 - A primary overdenture can be made at 3 years (TOP p610).
 - Types: immediate, transitional, remote (TOP p616).
 - Immediate denture: made before, and inserted immediately after, the last teeth are removed (TOP p616).
@@ -71919,12 +71936,12 @@ Draw the **face** (sparse hair, frontal bossing, saddle nose, everted lips), the
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (10 Marks):** What is the rationale for use of overdentures in children? (questionnaire item 5, *TPD Reference, p881*).
+* **Long Essay (10 Marks):** What is the rationale for use of overdentures in children? (questionnaire item 5, *TPD4 Reference, p941*).
 * **Short Notes (5 Marks each):** (a) Overdentures and their advantage over complete dentures (item 8, *TOP Reference, p618*); (b) Immediate dentures.
 * **Brief Answers (2 Marks each):** (1) Types of overdentures; (2) Magnets; (3) Overdenture abutment; (4) Age for a primary overdenture.
 
 ### Formal Verbatim Definitions
-> **Overdenture (TPD):** "any removable dental prosthesis that covers and rests on one or more remaining natural teeth, roots of natural teeth and/or implants." *(TPD Reference, p879)*
+> **Overdenture (TPD4):** "any removable dental prosthesis that covers and rests on one or more remaining natural teeth, roots of natural teeth, and/or implants." *(TPD4 Reference, p938)*
 
 > **Overdenture (Boucher, 1982):** "Over denture is a complete or partial removable denture supported by retained roots to provide support, stability, tactile and proprioceptive sensation to reduce ridge resorption." *(TOP Reference, p610)*
 
@@ -71933,7 +71950,7 @@ Draw the **face** (sparse hair, frontal bossing, saddle nose, everted lips), the
 
 #### 2. Principle, Abutments and Timing
 
-* Retained roots or teeth are called **abutments** and are treated to receive the overdenture. They usually need **intentional endodontics**, as the crown is reduced *(TPD Reference, p879)*.
+* Retained roots or teeth are called **abutments** and are treated to receive the overdenture. They usually need **intentional endodontics**, as the crown is reduced *(TPD4 Reference, p938)*.
 * A **primary overdenture** can be made at **3 years**, as growth of the maxillary arch anterior to the intercanine line is reduced by then *(TOP Reference, p610)*.
 * As the jaw grows posteriorly, the patient **"grows out"** of the denture distally *(TOP p610)*.
 * Keep in mind growth of the **palatal vault from the 5th to the 11th years** *(TOP p610)*.
@@ -71953,7 +71970,7 @@ Draw the **face** (sparse hair, frontal bossing, saddle nose, everted lips), the
 
 #### 4. Advantages, Disadvantages, Complications
 
-| Advantages in TPD *(p879)* | Advantages in TOP *(p616)* |
+| Advantages in TPD4 *(p938)* | Advantages in TOP *(p616)* |
 | :--- | :--- |
 | Abutments preserve bone and improve proprioception | Superior when few teeth remain: broader distribution of functional and parafunctional forces |
 | Better stability and retention than conventional dentures | Conserves alveolar ridges |
@@ -71964,12 +71981,12 @@ Draw the **face** (sparse hair, frontal bossing, saddle nose, everted lips), the
 | | Fewer denture adjustments |
 | | Easily modified to complete dentures |
 
-| Disadvantages in TPD *(p879)* | Disadvantages in TOP *(p616)* |
+| Disadvantages in TPD4 *(p938)* | Disadvantages in TOP *(p616)* |
 | :--- | :--- |
 | More clinical sittings, so more cooperation | May be bulkier than a complete denture |
 | More expensive, as abutments need treatment | Increased risk of caries with poor oral hygiene |
 
-**Complications and care** *(TPD p879)*: abutments are prone to decay; compliance is a must; **6 month recall** to check for reline or refit.
+**Complications and care** *(TPD4 p938)*: abutments are prone to decay; compliance is a must; **6 month recall** to check for reline or refit.
 
 
 #### 5. Types of Overdentures
@@ -71997,8 +72014,8 @@ The source names the types without defining them. In general use (extra): immedi
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** one word for the greatest benefit? Proprioception, with bone preservation *(TPD p879)*.
-* **Catch question:** what kills an overdenture? Caries of the abutments *(TPD p879; TOP p616)*.
+* **Catch question:** one word for the greatest benefit? Proprioception, with bone preservation *(TPD4 p938)*.
+* **Catch question:** what kills an overdenture? Caries of the abutments *(TPD4 p938; TOP p616)*.
 * **Catch question:** is an immediate denture final? No, it is relined and later replaced *(TOP p616)*.
 
 
@@ -72009,7 +72026,7 @@ Draw **two ridges in section**: a retained root filled and domed under the dentu
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Overdenture versus Conventional Complete Denture (TPD p879; TOP p616)
+##### Overdenture versus Conventional Complete Denture (TPD4 p938; TOP p616)
 
 | Feature | Overdenture | Conventional denture |
 | --- | --- | --- |
@@ -72026,17 +72043,17 @@ Draw **two ridges in section**: a retained root filled and domed under the dentu
 
 
 ### High-Yield Viva Voce Pearls
-- Define overdenture. (Answer: Any removable dental prosthesis that covers and rests on one or more remaining natural teeth, roots of natural teeth and/or implants [TPD p879].)
-- What are retained roots under an overdenture called? (Answer: Abutments [TPD p879].)
-- Why is endodontic treatment needed? (Answer: The coronal structure is reduced to receive the denture [TPD p879].)
+- Define overdenture. (Answer: Any removable dental prosthesis that covers and rests on one or more remaining natural teeth, roots of natural teeth and/or implants [TPD4 p938].)
+- What are retained roots under an overdenture called? (Answer: Abutments [TPD4 p938].)
+- Why is endodontic treatment needed? (Answer: The coronal structure is reduced to receive the denture [TPD4 p938].)
 - Earliest age for a primary overdenture? (Answer: 3 years [TOP p610].)
 - Why 3 years? (Answer: Growth of the maxillary arch anterior to the intercanine line is reduced by then [TOP p610].)
 - When does the palatal vault grow? (Answer: From the 5th to the 11th years [TOP p610].)
-- Rationale for overdentures? (Answer: Preserve bone and proprioception with better support and stability [TPD p879].)
+- Rationale for overdentures? (Answer: Preserve bone and proprioception with better support and stability [TPD4 p938].)
 - Three types? (Answer: Immediate, transitional, remote [TOP p616].)
 - Three contraindications? (Answer: Another prosthesis gives a better result, poor oral hygiene, psychological factors [TOP p610].)
-- Main complication? (Answer: Decay of abutment teeth [TPD p879].)
-- Recall interval? (Answer: 6 months [TPD p879].)
+- Main complication? (Answer: Decay of abutment teeth [TPD4 p938].)
+- Recall interval? (Answer: 6 months [TPD4 p938].)
 - How are magnets used? (Answer: Fitted into cavities prepared in endodontically treated teeth [TOP p616].)
 - Define immediate denture. (Answer: Constructed before all remaining teeth are removed and inserted immediately after their removal [TOP p616].)
 - Why must an immediate denture be relined? (Answer: Bone resorbs after extraction [TOP p616].)
@@ -72049,9 +72066,9 @@ Draw **two ridges in section**: a retained root filled and domed under the dentu
 **Category:** Special Child | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Obturator: a disc or plate that closes an opening or defect of the maxilla (Chalian 1971; TPD p879).
-- From the Latin obturare, to stop up (TPD p879).
-- TPD types: feeding, surgical, functional, speech (TPD p880).
+- Obturator: a disc or plate that closes an opening or defect of the maxilla (Chalian 1971; TPD4 p939).
+- From the Latin obturare, to stop up (TPD4 p939).
+- TPD4 types: feeding, surgical, functional, speech (TPD4 p939).
 - TOP types: feeding, surgical, interim, hollow, metal base, palatal (TOP p616-617).
 - Cleft obturators in three stages: 0-18 months, 18 months-5 years, 6-10 or 11 years (TOP p617-618).
 - The infant appliance holds orogastric and orotracheal tubes and spares the nares and palate (TOP p618).
@@ -72068,23 +72085,23 @@ Draw **two ridges in section**: a retained root filled and domed under the dentu
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe obturators (questionnaire item 7, *TPD Reference, p881*). How is an obturator fabricated for cleft lip-palate patients? (item 9, *TOP Reference, p618*).
+* **Long Essay (15 Marks):** Describe obturators (questionnaire item 7, *TPD4 Reference, p941*). How is an obturator fabricated for cleft lip-palate patients? (item 9, *TOP Reference, p618*).
 * **Short Notes (5 Marks each):** (a) Types of obturators; (b) Prosthetic speech appliances; (c) Intraoral appliance for infants (item 10, *TOP p618*).
 * **Brief Answers (2 Marks each):** (1) Feeding obturator; (2) Speech bulb; (3) Hollow obturator; (4) Obturare.
 
 ### Formal Verbatim Definitions
-> **Obturator (Chalian 1971):** "An obturator is a disc or plate, natural or artificial, which closes an opening or defect of the maxilla as a result of a cleft palate or partial or total removal of maxilla for a tumor mass." *(TPD Reference, p879)*
+> **Obturator (Chalian 1971):** "An obturator is a disk or plate, natural or artificial, which closes an opening or defect of the maxilla as a result of a cleft palate or partial or total removal of maxilla for a tumor mass." *(TPD4 Reference, p939)*
 
 > **Obturator (Boucher 1982):** "Obturator is prosthesis used to close a congenital or acquired opening in the palate." *(TOP Reference, p616)*
 
-> **Speech obturator:** "A temporary or interim prosthesis used to close a defect in the hard and/or soft palate to replace tissue lost due to developmental or surgical alterations which is necessary for the production of intelligible speech." *(TPD Reference, p880)*
+> **Speech obturator:** "A temporary or interim prosthesis used to close a defect in the hard and/or soft palate to replace tissue lost due to developmental or surgical alterations, which is necessary for the production of intelligible speech." *(TPD4 Reference, p939)*
 
-**History:** "Ambioise" (as printed) was one of the first to close a palatal defect by artificial means, "as early as 1500" *(TOP p616)*. This is Ambroise Pare (extra); Chapter 71 dates Pare's obturators to 1561 *(TPD p849)*.
+**History:** "Ambioise" (as printed) was one of the first to close a palatal defect by artificial means, "as early as 1500" *(TOP p616)*. This is Ambroise Pare (extra); Chapter 71 dates Pare's obturators to 1561 *(TPD4 p911)*.
 
 
 #### 2. Indications
 
-| TPD *(p879-880)* | TOP *(p616)* |
+| TPD4 *(p939)* | TOP *(p616)* |
 | :--- | :--- |
 | Framework over which the surgeon may shape tissues | Congenital oral defects, e.g. cleft lip and palate |
 | Temporary prosthesis during surgical correction | Acquired defects of maxillary carcinomas |
@@ -72096,7 +72113,7 @@ Draw **two ridges in section**: a retained root filled and domed under the dentu
 
 #### 3. Uses and Advantages
 
-### Uses *(TPD Reference, p880)*
+### Uses *(TPD4 Reference, p939)*
 1. Feeding.
 2. Keeps the wound or defect clean; may enhance healing of traumatic or postsurgical defects.
 3. Helps reshape and reconstruct the palatal contour and/or soft palate.
@@ -72113,7 +72130,7 @@ Restores mastication, deglutition and speech; restores esthetics; improves psych
 
 #### 4. Types of Obturator
 
-| Type | TPD *(p880)* | TOP *(p616-617)* |
+| Type | TPD4 *(p939)* | TOP *(p616-617)* |
 | :--- | :--- | :--- |
 | **Feeding** | Covers maxillary defects in newborns; aids feeding and suckling | For the newborn or infant with congenital maxillary defects |
 | **Surgical** | After surgery: wound healing, holds dressings, pressure on split thickness grafts | Immediately after surgery: feeding and wound healing |
@@ -72179,7 +72196,7 @@ Draw a **sagittal section** with a dental obturator closing a hard palate defect
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Surgical versus Interim versus Metal Base Obturator (TPD p880; TOP p616)
+##### Surgical versus Interim versus Metal Base Obturator (TPD4 p939; TOP p616)
 
 | Feature | Surgical | Interim | Metal base |
 | --- | --- | --- | --- |
@@ -72193,12 +72210,12 @@ Draw a **sagittal section** with a dental obturator closing a hard palate defect
 
 
 ### High-Yield Viva Voce Pearls
-- Define obturator, Chalian 1971. (Answer: A disc or plate, natural or artificial, which closes an opening or defect of the maxilla as a result of a cleft palate or partial or total removal of maxilla for a tumor mass [TPD p879].)
-- Origin of the word? (Answer: Latin obturare, to stop up [TPD p879].)
-- Four types in TPD? (Answer: Feeding, surgical, functional, speech [TPD p880].)
-- What is a feeding obturator for? (Answer: Covers maxillary defects in newborns to aid feeding and suckling [TPD p880].)
-- How does an obturator save a skin graft? (Answer: Pressure adapts the graft to the wound and prevents hematoma [TPD p880].)
-- Other names of the speech obturator? (Answer: Speech aid prosthesis, nasopharyngeal obturator, speech bulb [TPD p880].)
+- Define obturator, Chalian 1971. (Answer: A disc or plate, natural or artificial, which closes an opening or defect of the maxilla as a result of a cleft palate or partial or total removal of maxilla for a tumor mass [TPD4 p939].)
+- Origin of the word? (Answer: Latin obturare, to stop up [TPD4 p939].)
+- Four types in TPD4? (Answer: Feeding, surgical, functional, speech [TPD4 p939].)
+- What is a feeding obturator for? (Answer: Covers maxillary defects in newborns to aid feeding and suckling [TPD4 p939].)
+- How does an obturator save a skin graft? (Answer: Pressure adapts the graft to the wound and prevents hematoma [TPD4 p939].)
+- Other names of the speech obturator? (Answer: Speech aid prosthesis, nasopharyngeal obturator, speech bulb [TPD4 p939].)
 - Why is an obturator made hollow? (Answer: To reduce bulk and improve retention and stability [TOP p616].)
 - When is a metal base obturator placed? (Answer: After complete healing and growth completion [TOP p616].)
 - Which obturator for a soft palate defect? (Answer: Speech bulb type [TOP p617].)
@@ -72216,12 +72233,12 @@ Draw a **sagittal section** with a dental obturator closing a hard palate defect
 **Category:** Special Child | **Standard:** 10-Mark Essay Model | **Reading Time:** 8 min read
 
 ### High-Yield Key Points
-- Reconstruction by nonliving substitutes of missing or defective regions of maxilla, mandible and face (TPD p880).
-- Five objectives: esthetics, function, tissue protection, healing, psychologic therapy (TPD p880).
-- Facial types: nasal, orbital, ocular, auricular, midfacial, somato, implant craniofacial (TPD p880).
-- Oral types: obturator, mandibular resection, cleft palate, palatal augmentation, speech aid, trismus appliance (TPD p881).
-- Tycho Brahe wore a nose of silver and gold in the 16th century (TPD p880).
-- Main advantage: little or no surgery. Main drawback: daily fastening to the skin (TPD p881).
+- Reconstruction by nonliving substitutes of missing or defective regions of maxilla, mandible and face (TPD4 p940).
+- Five objectives: esthetics, function, tissue protection, healing, psychologic therapy (TPD4 p940).
+- Facial types: nasal, orbital, ocular, auricular, midfacial, somato, implant craniofacial (TPD4 p940).
+- Oral types: obturator, mandibular resection, cleft palate, palatal augmentation, speech aid, trismus appliance (TPD4 p940).
+- Tycho Brahe wore a nose of silver and gold in the 16th century (TPD4 p940).
+- Main advantage: little or no surgery. Main drawback: daily fastening to the skin (TPD4 p940).
 
 > [!TIP]
 > **Clinical Pearl:** Orbital and ocular are not the same. Ocular replaces the eyeball only; orbital replaces the contents of the socket and the structures around it.
@@ -72235,29 +72252,29 @@ Draw a **sagittal section** with a dental obturator closing a hard palate defect
 #### 1. Likely Exam Questions & Definition
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (10 Marks):** Classify the various types of maxillofacial prosthesis (questionnaire item 8, *TPD Reference, p881*).
+* **Long Essay (10 Marks):** Classify the various types of maxillofacial prosthesis (questionnaire item 8, *TPD4 Reference, p941*).
 * **Short Notes (5 Marks each):** (a) Objectives of maxillofacial prosthetics; (b) History; (c) Advantages and disadvantages.
 * **Brief Answers (2 Marks each):** (1) Somato prosthesis; (2) Trismus appliance; (3) Palatal augmentation prosthesis; (4) Ocular versus orbital prosthesis.
 
-### Formal Verbatim Definition *(TPD Reference, p880)*
-> "Maxillofacial prosthetics is the art and science of anatomic, functional or cosmetic reconstruction by means of nonliving substitutes of those regions in the maxilla, mandible and face that are missing or defective because of surgical intervention, trauma, pathology or development or congenital malformation."
+### Formal Verbatim Definition *(TPD4 Reference, p940)*
+> "Maxillofacial prosthetics is the art and science of anatomic, functional, or cosmetic reconstruction by means of nonliving substitutes of those regions in the maxilla, mandible, and face that are missing or defective because of surgical intervention, trauma, pathology, or development or congenital malformation."
 
-**Need:** surgery has advanced, but plastic surgery alone cannot satisfactorily repair every facial defect, so demand for these devices has grown *(TPD p880)*.
+**Need:** surgery has advanced, but plastic surgery alone cannot satisfactorily repair every facial defect, so demand for these devices has grown *(TPD4 p940)*.
 
 
 #### 2. History
 
-| Time *(TPD p880)* | Event |
+| Time *(TPD4 p940)* | Event |
 | :--- | :--- |
 | **Ancient Egypt** | Artificial eyes, ears and nose found on mummies |
 | **Ancient China** | Facial restorations with waxes and resins |
-| **16th century** | **Tycho Brahe** (printed "Tycho-Brache"), Danish astronomer, lost his nose in a duel and wore one of silver and gold |
+| **16th century** | **Tycho Brahe** (the 3rd edition printed "Tycho-Brache", TPD p880), Danish astronomer, lost his nose in a duel and wore one of silver and gold |
 | **1832** | London Medical Gazette: the "Gunner with silver mask", a French soldier with a serious face injury |
 
 
 #### 3. Objectives
 
-*(TPD Reference, p880)*
+*(TPD4 Reference, p940)*
 
 1. Restoration of esthetics or cosmetic appearance.
 2. Restoration of function.
@@ -72268,7 +72285,7 @@ Draw a **sagittal section** with a dental obturator closing a hard palate defect
 
 #### 4. Types: Facial and Body Prostheses
 
-| Prosthesis *(TPD p880)* | What it replaces |
+| Prosthesis *(TPD4 p940)* | What it replaces |
 | :--- | :--- |
 | **Nasal** | Missing nose; removable |
 | **Orbital** | Contents and surrounding structures of the eye socket; removable |
@@ -72281,7 +72298,7 @@ Draw a **sagittal section** with a dental obturator closing a hard palate defect
 
 #### 5. Types: Oral Prostheses
 
-| Prosthesis *(TPD p881)* | Purpose |
+| Prosthesis *(TPD4 p940)* | Purpose |
 | :--- | :--- |
 | **Obturators for hard and soft palate defects** | Replace a missing portion of the hard or soft palate |
 | **Mandibular resection** | Replaces a missing portion of the jaw and teeth |
@@ -72295,7 +72312,7 @@ The division into facial and oral groups is an arrangement for study (extra); th
 
 #### 6. Advantages and Disadvantages
 
-| Advantages *(TPD p881)* | Disadvantages *(TPD p881)* |
+| Advantages *(TPD4 p940)* | Disadvantages *(TPD4 p940)* |
 | :--- | :--- |
 | Little or no surgery | Must be fastened to the skin and removed every day |
 | Less time away from home and job | Occasional need to construct a new prosthesis |
@@ -72304,9 +72321,9 @@ The division into facial and oral groups is an arrangement for study (extra); th
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** the only permanently implanted type in the list? Implant craniofacial, the skull plate *(TPD p880)*.
-* **Catch question:** tongue partly removed, speech poor: which prosthesis? Palatal augmentation *(TPD p881)*.
-* **Catch question:** cleft palate or neurologic impairment: which needs the speech aid prosthesis? In this list, neurologic impairment *(TPD p881)*; the speech obturator closes a palatal defect *(TPD p880)*.
+* **Catch question:** the only permanently implanted type in the list? Implant craniofacial, the skull plate *(TPD4 p940)*.
+* **Catch question:** tongue partly removed, speech poor: which prosthesis? Palatal augmentation *(TPD4 p940)*.
+* **Catch question:** cleft palate or neurologic impairment: which needs the speech aid prosthesis? In this list, neurologic impairment *(TPD4 p940)*; the speech obturator closes a palatal defect *(TPD4 p939)*.
 
 
 #### 8. Must-Draw Diagram: Map of Prostheses
@@ -72316,7 +72333,7 @@ Draw a **face with labels**: ocular, orbital, nasal, auricular, midfacial, skull
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Orbital versus Ocular Prosthesis (TPD p880)
+##### Orbital versus Ocular Prosthesis (TPD4 p940)
 
 | Feature | Orbital | Ocular |
 | --- | --- | --- |
@@ -72330,20 +72347,20 @@ Draw a **face with labels**: ocular, orbital, nasal, auricular, midfacial, skull
 
 
 ### High-Yield Viva Voce Pearls
-- Define maxillofacial prosthetics. (Answer: Art and science of anatomic, functional or cosmetic reconstruction by nonliving substitutes of regions in the maxilla, mandible and face that are missing or defective [TPD p880].)
-- Name four causes in the definition. (Answer: Surgical intervention, trauma, pathology, developmental or congenital malformation [TPD p880].)
-- Five objectives? (Answer: Esthetics, function, protection of tissues, healing effect, psychologic therapy [TPD p880].)
-- Who wore a silver and gold nose? (Answer: Tycho Brahe, 16th century [TPD p880].)
-- What was the Gunner with silver mask? (Answer: A French soldier with a severe facial injury, London Medical Gazette, 1832 [TPD p880].)
-- Orbital prosthesis? (Answer: Replaces the contents and surrounding structures of the eye socket [TPD p880].)
-- Ocular prosthesis? (Answer: Replaces a missing or damaged eyeball [TPD p880].)
-- Somato prosthesis? (Answer: Replaces external body parts such as fingers and breasts [TPD p880].)
-- Another name for implant craniofacial prosthesis? (Answer: Skull plate [TPD p880].)
-- Midfacial prosthesis may include what? (Answer: Upper jaw, lip, nose and orbit [TPD p880].)
-- Use of a palatal augmentation prosthesis? (Answer: For a partially removed tongue or lower jaw when the tongue cannot be lifted [TPD p881].)
-- What does a trismus appliance do? (Answer: Assists in increasing mouth opening [TPD p881].)
-- Three advantages? (Answer: Little or no surgery, less time away from home and job, more natural look [TPD p881].)
-- Two disadvantages? (Answer: Daily fastening and removal; occasional need for a new prosthesis [TPD p881].)
+- Define maxillofacial prosthetics. (Answer: Art and science of anatomic, functional or cosmetic reconstruction by nonliving substitutes of regions in the maxilla, mandible and face that are missing or defective [TPD4 p940].)
+- Name four causes in the definition. (Answer: Surgical intervention, trauma, pathology, developmental or congenital malformation [TPD4 p940].)
+- Five objectives? (Answer: Esthetics, function, protection of tissues, healing effect, psychologic therapy [TPD4 p940].)
+- Who wore a silver and gold nose? (Answer: Tycho Brahe, 16th century [TPD4 p940].)
+- What was the Gunner with silver mask? (Answer: A French soldier with a severe facial injury, London Medical Gazette, 1832 [TPD4 p940].)
+- Orbital prosthesis? (Answer: Replaces the contents and surrounding structures of the eye socket [TPD4 p940].)
+- Ocular prosthesis? (Answer: Replaces a missing or damaged eyeball [TPD4 p940].)
+- Somato prosthesis? (Answer: Replaces external body parts such as fingers and breasts [TPD4 p940].)
+- Another name for implant craniofacial prosthesis? (Answer: Skull plate [TPD4 p940].)
+- Midfacial prosthesis may include what? (Answer: Upper jaw, lip, nose and orbit [TPD4 p940].)
+- Use of a palatal augmentation prosthesis? (Answer: For a partially removed tongue or lower jaw when the tongue cannot be lifted [TPD4 p940].)
+- What does a trismus appliance do? (Answer: Assists in increasing mouth opening [TPD4 p940].)
+- Three advantages? (Answer: Little or no surgery, less time away from home and job, more natural look [TPD4 p940].)
+- Two disadvantages? (Answer: Daily fastening and removal; occasional need for a new prosthesis [TPD4 p940].)
 
 
 ---
@@ -72810,7 +72827,7 @@ Draw the **molding plate** from above with its airway hole and retention button,
 * **Preformed silicone nasal conformers** or stent, placed at once, **preferably on the OT table**: prevent collapse of nose and columella from soft tissue contraction.
 * **Customized standalone nasal stent**, supported from the **forehead**: economical; kept ready on the day; used for a **month** in consultation with the surgeon.
 
-**Difference between sources:** the older edition gives lip repair at 3 to 9 months *(TPD Reference, p861)*; TPD4 gives 3 to 4 months here *(p1068)*.
+**Difference between sources:** the cleft chapter gives lip repair at 3 to 9 months *(TPD4 Reference, p923)*; the nasoalveolar molding chapter gives 3 to 4 months *(p1068)*.
 
 
 #### 6. Complications
@@ -84137,71 +84154,71 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Handicap** | Social and environmental consequence of impairment and disability | TPD p827 |
-| **Classifications** | Frank and Winter 1974 (8), Agerholm 1975 (intrinsic, extrinsic), Nowak 1976 (9) | TPD p830; TOP p542-543 |
-| **Access** | Walkway 1:12, interior ramp 1:20, door 32 inches, operatory 8 x 10 feet | TPD p829 |
-| **Mental retardation** | IQ below 70; mild 55-70 (TPD) or 52-68 (TOP) | TPD p831, p834; TOP p545 |
+| **Handicap** | Social and environmental consequence of impairment and disability; the 4th edition calls the child "differently-abled" | TPD4 p890 |
+| **Classifications** | Frank and Winter 1974 (8), Agerholm 1975 (intrinsic, extrinsic), Nowak 1976 (9) | TPD4 p893; TOP p542-543 |
+| **Access** | Walkway 1:12, interior ramp 1:20, door 32 inches, operatory 8 x 10 feet | TPD4 p892 |
+| **Mental retardation** | IQ below 70; mild 55-70 (TPD4) or 52-68 (TOP) | TPD4 p894, p896; TOP p545 |
 | **Down's syndrome** | Trisomy 21 in 95%; heart lesion in up to 50%; low caries, severe periodontal disease | TOP p546-547 |
-| **Cerebral palsy** | Cortex spastic, basal ganglion athetoid, cerebellum ataxic | TPD p834-835; TOP p549 |
-| **Occlusion in cerebral palsy** | Spastic Class II division 2; athetoid Class II division 1 | TPD p834-835; TOP p550 |
+| **Cerebral palsy** | Cortex spastic, basal ganglion athetoid, cerebellum ataxic | TPD4 p897-898; TOP p549 |
+| **Occlusion in cerebral palsy** | Spastic Class II division 2; athetoid Class II division 1 | TPD4 p897-898; TOP p550 |
 | **Seizure in the chair** | Supine, airway, suction, slow IV diazepam up to 10 mg, oxygen | TOP p552 |
-| **Autism** | Consistency, short phrases, positive reinforcement; no specific oral lesion | TPD p838-839 |
-| **Blindness** | 20/200 in the better eye, or a field of 20 degrees | TPD p839; TOP p553 |
-| **Hearing levels** | Above 25, 40, 55, 70 and 90 dB | TPD p842 |
-| **Prophylaxis, child** | Amoxicillin 50, clindamycin 20, azithromycin 15 mg/kg, 30 to 60 minutes before | TPD p843 |
+| **Autism** | Consistency, short phrases, positive reinforcement; no specific oral lesion | TPD4 p900-901 |
+| **Blindness** | 20/200 in the better eye, or a field of 20 degrees | TPD4 p901; TOP p553 |
+| **Hearing levels** | Above 25, 40, 55, 70 and 90 dB | TPD4 p905 |
+| **Prophylaxis, child** | Amoxicillin 50, clindamycin 20, azithromycin 15 mg/kg, 30 to 60 minutes before | TPD4 p906 |
 | **Heart disease, primary tooth** | Extract, not pulp therapy; space maintainer, never a distal shoe | TOP p555 |
-| **Diabetes** | Morning visit after breakfast; in doubt treat as hypoglycemia | TPD p844; TOP p558-559 |
+| **Diabetes** | Morning visit after breakfast; in doubt treat as hypoglycemia | TPD4 p907; TOP p558-559 |
 | **Asthma** | Upright, inhaler, no aspirin or NSAID, nitrous oxide preferred | TOP p560 |
 | **Renal failure** | 1 day after dialysis; bleeding time; lost lamina dura, brown tumor | TOP p572-573 |
-| **Platelets** | 100,000 most work; 50,000 routine; below 20,000 transfuse first | TPD p845 |
-| **Hemophilia** | A VIII, B IX, C XI; block 40%, extraction 30 to 40% | TPD p845-846; TOP p567 |
-| **Aminocaproic acid** | 100-200 mg/kg, then 50-100 mg/kg every 6 hours for 5 to 7 days | TPD p846 |
-| **HIV** | GP120 binds CD4; red gingival band does not respond to scaling; autoclave 121 C, 15 minutes | TPD p846; TOP p574-578 |
+| **Platelets** | 100,000 most work; 50,000 routine; below 20,000 transfuse first | TPD4 p908 |
+| **Hemophilia** | A VIII, B IX, C XI; block 40%, extraction 30 to 40% | TPD4 p908; TOP p567 |
+| **Aminocaproic acid** | 100-200 mg/kg, then 50-100 mg/kg every 6 hours for 5 to 7 days | TPD4 p908 |
+| **HIV** | GP120 binds CD4; red gingival band does not respond to scaling; autoclave 121 C, 15 minutes | TPD4 p909; TOP p574-578 |
 
 
 #### 60. Master Matrix: Cleft Lip and Palate (Chapter 71)
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Primary palate** | Philtrum, four incisors, palate before the incisive foramen; 5th week, 4-7 weeks in TOP | TPD p851; TOP p581 |
-| **Secondary palate** | Shelves vertical in the 7th week, horizontal in the 8th, fused by the 12th | TPD p852 |
-| **Theories** | Dursy-His: no fusion; Veau: no mesoderm | TPD p851; TOP p581 |
-| **Incidence** | 0.3-6.5 (TPD) or 0.5-3.63 (TOP) per 1000; left side; lip in males, palate in females | TPD p851; TOP p582 |
+| **Primary palate** | Philtrum, four incisors, palate before the incisive foramen; 5th week, 4-7 weeks in TOP | TPD4 p913; TOP p581 |
+| **Secondary palate** | Shelves vertical in the 7th week, horizontal in the 8th, fused by the 12th | TPD4 p914 |
+| **Theories** | Dursy-His: no fusion; Veau: no mesoderm | TPD4 p913; TOP p581 |
+| **Incidence** | 0.3-6.5 (TPD4) or 0.5-3.63 (TOP) per 1000; left side; lip in males, palate in females | TPD4 p913; TOP p582 |
 | **Types** | Lip 25%, palate 25%, both 50% | TOP p582 |
-| **Veau** | I soft; II hard and soft; III unilateral; IV bilateral | TPD p854; TOP p583, p586 |
-| **Kernahan and Stark** | Primary, secondary, both | TPD p854; TOP p586 |
-| **Striped Y** | Kernahan 9 areas; Millard 11 with the nasal floor | TPD p855; TOP p586 |
-| **Teeth** | Missing lateral, supernumerary, natal, hypoplastic, rotated central, crossbite | TPD p857; TOP p588 |
-| **Speech and ear** | p, b, t, d, k, g; otitis media in the 1st month | TPD p857 |
-| **Feeding** | Upright, squeezable bottle (TPD) or spoon (TOP), burp, 30 minutes at most | TPD p859-861; TOP p590 |
-| **Rule of ten** | 10 weeks, 10 pounds, 10 gm%; TOP adds WBC below 10,000 | TPD p861; TOP p591 |
+| **Veau** | I soft; II hard and soft; III unilateral; IV bilateral | TPD4 p915; TOP p583, p586 |
+| **Kernahan and Stark** | Primary, secondary, both | TPD4 p915; TOP p586 |
+| **Striped Y** | Kernahan 9 areas; Millard 11 with the nasal floor | TPD4 p916; TOP p586 |
+| **Teeth** | Missing lateral, supernumerary, natal, hypoplastic, rotated central, crossbite | TPD4 p917; TOP p588 |
+| **Speech and ear** | p, b, t, d, k, g; otitis media in the 1st month | TPD4 p917 |
+| **Feeding** | Upright, squeezable bottle (TPD4) or spoon (TOP), burp, 30 minutes at most | TPD4 p920-921; TOP p590 |
+| **Rule of ten** | 10 weeks, 10 pounds, 10 gm%; TOP adds WBC below 10,000 | TPD4 p923; TOP p591 |
 | **Lip repair** | Millard: rotation-advancement; Tennison-Randall: triangle | TOP p591 |
-| **Palate repair** | Von Langenbeck, V-Y pushback; two stage Schweckendiek | TPD p863; TOP p591-593 |
+| **Palate repair** | Von Langenbeck, V-Y pushback; two stage Schweckendiek | TPD4 p923; TOP p591-593 |
 | **Bone graft** | Just before the canine erupts; move it after 6 weeks | TOP p596 |
-| **Recurrence** | 2 to 5 percent with one affected child | TPD p867 |
+| **Recurrence** | 2 to 5 percent with one affected child | TPD4 p927 |
 
 
 #### 61. Master Matrix: Prosthodontic Management of Pediatric Patient (Chapter 72)
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **First choice** | Resin bonding and laminate veneers; fixed work often from 12-14 years | TPD p870 |
+| **First choice** | Resin bonding and laminate veneers; fixed work often from 12-14 years | TPD4 p929 |
 | **Child tissues** | Thick mucosa, porous bone, good saliva, growing arches | TOP p604-605 |
-| **All-ceramic** | Shoulder 0.8, axial 0.8, lingual 1.0, incisal 1.5-2.0 mm; equigingival margin | TPD p871 |
-| **Metal ceramic** | Labial 1.2, chamfer 1, lingual line 0.5 at most, incisal 2.0 mm | TPD p871-872 |
-| **Posterior crown** | 1.5 mm functional, 1.0 mm nonfunctional cusps; bevel | TPD p872 |
-| **Post and core** | Remove up to 2/3rd; keep apical 3-6 mm; fiber in front, metal behind | TPD p872-873 |
-| **FPD in a child** | Interim RPD, finish growth, implant; FPD if no implant | TPD p873 |
-| **Resin bonded** | Rochette 1973; single missing lateral; fails by debonding | TPD p875 |
+| **All-ceramic** | Shoulder 0.8, axial 0.8, lingual 1.0, incisal 1.5-2.0 mm; equigingival margin | TPD4 p930-931 |
+| **Metal ceramic** | Labial 1.2, chamfer 1, lingual line 0.5 at most, incisal 2.0 mm | TPD4 p931 |
+| **Posterior crown** | 1.5 mm functional, 1.0 mm nonfunctional cusps; bevel | TPD4 p931 |
+| **Post and core** | Remove up to 2/3rd; keep apical 3-6 mm; fiber in front, metal behind | TPD4 p932 |
+| **FPD in a child** | Interim RPD, finish growth, implant; FPD if no implant | TPD4 p934 |
+| **Resin bonded** | Rochette 1973; single missing lateral; fails by debonding | TPD4 p934-935 |
 | **RPD classes** | Brauer 1-8 by area; Finn by material | TOP p609 |
 | **Complete denture** | Tray home, lower first, soft wax rims, zero degree teeth, 24 h recall | TOP p606-608 |
-| **Ectodermal dysplasia** | Hair, teeth, sweat; 154 patterns, 11 subgroups | TPD p877 |
-| **Denture timing** | Check yearly, reline 2-4, replace 4-6 years | TPD p878 |
-| **Overdenture** | Bone and proprioception; from 3 years; recall 6 months | TPD p879; TOP p610 |
+| **Ectodermal dysplasia** | Hair, teeth, sweat; 154 patterns, 11 subgroups | TPD4 p937 |
+| **Denture timing** | Check yearly, reline 2-4, replace 4-6 years | TPD4 p937 |
+| **Overdenture** | Bone and proprioception; from 3 years; recall 6 months | TPD4 p938; TOP p610 |
 | **Immediate denture** | Splint, no edentulous period; needs reline and replacement | TOP p616 |
-| **Obturator** | Feeding, surgical, functional, speech; TOP adds interim, hollow, metal base | TPD p880; TOP p616-617 |
+| **Obturator** | Feeding, surgical, functional, speech; TOP adds interim, hollow, metal base | TPD4 p939; TOP p616-617 |
 | **Infant appliance** | Holds orogastric and orotracheal tubes | TOP p618 |
-| **Maxillofacial** | Five objectives; ocular is the eyeball, orbital is the socket | TPD p880-881 |
+| **Maxillofacial** | Five objectives; ocular is the eyeball, orbital is the socket | TPD4 p940 |
 
 
 #### 62. Master Matrix: Introduction (Chapter 1)

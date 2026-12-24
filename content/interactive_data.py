@@ -2040,16 +2040,16 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "special_ch71_veau_groups": {
-        "title": "Veau's Classification, 1931 (TPD p854; TOP p583, p586)",
+        "title": "Veau's Classification, 1931 (TPD4 p915; TOP p583, p586)",
         "types": [
             {"name": "Group I", "badge": "Soft palate", "hemodynamics": "Cleft of the soft palate only", "summary": "Speech is the main problem (extra)."},
             {"name": "Group II", "badge": "Hard and soft", "hemodynamics": "Up to the incisive foramen", "summary": "Lip and alveolus are normal."},
             {"name": "Group III", "badge": "Unilateral", "hemodynamics": "Soft and hard palate, alveolus and lip on one side", "summary": "Nasal tip turns to the normal side (TOP p587)."},
-            {"name": "Group IV", "badge": "Bilateral", "hemodynamics": "Soft and hard palate, alveolus and lip on both sides", "summary": "Premaxilla protuberant and mobile (TPD p857)."}
+            {"name": "Group IV", "badge": "Bilateral", "hemodynamics": "Soft and hard palate, alveolus and lip on both sides", "summary": "Premaxilla protuberant and mobile (TPD4 p917)."}
         ]
     },
     "special_ch71_treatment_stages": {
-        "title": "Four Stages of Cleft Treatment (TPD p861-864)",
+        "title": "Four Stages of Cleft Treatment (TPD4 p922-924)",
         "types": [
             {"name": "Stage I: maxillary orthopedic", "badge": "Birth-18 months", "hemodynamics": "Feeding, obturator, presurgical orthopedics", "summary": "Lip closure at 3-9 months, palate at 10-18 months."},
             {"name": "Stage II: primary dentition", "badge": "18 months-5 years", "hemodynamics": "Obturator adjustment, restorations", "summary": "Oral hygiene and watching eruption."},
@@ -2058,7 +2058,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "special_ch70_cerebral_palsy_types": {
-        "title": "Cerebral Palsy by Neuromuscular Type (TPD p834-835; TOP p549)",
+        "title": "Cerebral Palsy by Neuromuscular Type (TPD4 p897-898; TOP p549)",
         "types": [
             {"name": "Spastic", "badge": "60-70% (TPD); 70% (TOP)", "hemodynamics": "Lesion: cerebral cortex. Increased tone, flexion deformity.", "summary": "Cigar-shaped tongue, tongue thrust, constricted arches, Class II division 2 in 75% with unilateral crossbite."},
             {"name": "Athetosis", "badge": "25% (TPD); 15% (TOP)", "hemodynamics": "Lesion: basal ganglion. Slow, writhing involuntary movement.", "summary": "Hypotonic perioral muscles, mouth breathing, bruxism, high narrow palate, Class II division 1."},
@@ -2077,7 +2077,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "special_ch70_nowak_groups": {
-        "title": "Nowak's Classification, 1976 (TPD p830; TOP p543)",
+        "title": "Nowak's Classification, 1976 (TPD4 p893; TOP p543)",
         "types": [
             {"name": "Physically handicapped", "badge": "Group 1", "hemodynamics": "Poliomyelitis, scoliosis", "summary": "Transfer and stabilization matter."},
             {"name": "Mentally handicapped", "badge": "Group 2", "hemodynamics": "Mental retardation", "summary": "One instruction at a time."},
@@ -5720,14 +5720,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Sparse Hair and Cone Shaped Teeth",
         "clue": "Boy with fine sparse hair, frontal bossing, saddle nose, everted lips and two peg-shaped upper incisors; he feels feverish in summer.",
         "diagnosis": "Hypohidrotic ectodermal dysplasia (Christ-Siemens-Touraine syndrome)",
-        "viva_pearl": "Hypotrichosis, hypodontia and hypohidrosis (TPD p877)."
+        "viva_pearl": "Hypotrichosis, hypodontia and hypohidrosis (TPD4 p937)."
     },
     {
         "id": "spot_ch72_resin_bonded",
         "title": "A Tooth with Two Metal Wings",
         "clue": "Bridge with one pontic and two thin perforated metal wings that fit the lingual surfaces of the abutments.",
         "diagnosis": "Resin bonded prosthesis (Rochette)",
-        "viva_pearl": "Best for one missing anterior tooth; debonding is the common failure (TPD p875). Perforated wings: extra."
+        "viva_pearl": "Best for one missing anterior tooth; debonding is the common failure (TPD4 p935). Perforated wings: extra."
     },
     {
         "id": "spot_ch72_speech_bulb",
@@ -5748,28 +5748,28 @@ SPOTTER_HOTSPOTS = [
         "title": "Mobile Forward Premaxilla",
         "clue": "Infant with clefts on both sides of the lip, a small prolabium, almost no columella and a premaxilla that moves.",
         "diagnosis": "Complete bilateral cleft lip and palate (Veau IV)",
-        "viva_pearl": "Convex profile that increases with growth (TPD p857)."
+        "viva_pearl": "Convex profile that increases with growth (TPD4 p917)."
     },
     {
         "id": "spot_ch71_vdw",
         "title": "Pits on the Lower Lip",
         "clue": "Child with a repaired cleft and two small pits on the lower lip; a parent has the same pits.",
         "diagnosis": "Van der Woude syndrome",
-        "viva_pearl": "Autosomal dominant in TPD p857; TOP p583 prints recessive."
+        "viva_pearl": "Autosomal dominant in TPD4 p917; TOP p583 prints recessive."
     },
     {
         "id": "spot_ch71_robin",
         "title": "Small Jaw, Noisy Breathing",
         "clue": "Newborn with a very small mandible, tongue falling back and a cleft palate.",
         "diagnosis": "Pierre Robin syndrome",
-        "viva_pearl": "Airway first, then feeding (TPD p859)."
+        "viva_pearl": "Airway first, then feeding (TPD4 p920)."
     },
     {
         "id": "spot_ch71_submucous",
         "title": "Whole Palate, Nasal Voice",
         "clue": "Child with hypernasal speech; the mucosa of the soft palate is intact but the muscle is divided.",
         "diagnosis": "Submucous cleft palate",
-        "viva_pearl": "Look beneath the mucosa for the split muscle (TPD p850)."
+        "viva_pearl": "Look beneath the mucosa for the split muscle (TPD4 p912)."
     },
     {
         "id": "spot_ch70_down",
@@ -5783,7 +5783,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Boggy Bleeding Gingiva and a Numb Chin",
         "clue": "Pale child with deep red swollen gingiva, petechiae, numbness of the chin and an abscess on a sound tooth.",
         "diagnosis": "Leukemia",
-        "viva_pearl": "Blood count first. No treatment below 20,000 platelets/mm3 without transfusion (TPD p845)."
+        "viva_pearl": "Blood count first. No treatment below 20,000 platelets/mm3 without transfusion (TPD4 p908)."
     },
     {
         "id": "spot_ch70_lge",
@@ -7985,7 +7985,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch72_ceramic",
-        "title": "All-Ceramic versus Metal Ceramic Crown (TPD p871-872)",
+        "title": "All-Ceramic versus Metal Ceramic Crown (TPD4 p930-931)",
         "table": [
             ["Feature", "A: All-ceramic", "B: Metal ceramic"],
             ["Finish line", "Shoulder 0.8 mm", "Chamfer 1 mm"],
@@ -7995,7 +7995,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch72_ed_types",
-        "title": "Hypohidrotic versus Hidrotic Ectodermal Dysplasia (TPD p877)",
+        "title": "Hypohidrotic versus Hidrotic Ectodermal Dysplasia (TPD4 p937)",
         "table": [
             ["Feature", "A: Hypohidrotic", "B: Hidrotic"],
             ["Eponym", "Christ-Siemens-Touraine", "Clouston"],
@@ -8005,7 +8005,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch72_over_conventional",
-        "title": "Overdenture versus Conventional Denture (TPD p879; TOP p616)",
+        "title": "Overdenture versus Conventional Denture (TPD4 p938; TOP p616)",
         "table": [
             ["Feature", "A: Overdenture", "B: Conventional"],
             ["Ridge", "Conserved", "Resorbs more"],
@@ -8025,7 +8025,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch71_primary_secondary",
-        "title": "Primary versus Secondary Palate (TPD p851-852; TOP p581)",
+        "title": "Primary versus Secondary Palate (TPD4 p913-914; TOP p581)",
         "table": [
             ["Feature", "A: Primary", "B: Secondary"],
             ["Site", "In front of the incisive foramen", "Behind it"],
@@ -8035,7 +8035,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch71_one_two_stage",
-        "title": "Single versus Two Stage Palate Repair (TPD p863; TOP p593)",
+        "title": "Single versus Two Stage Palate Repair (TPD4 p923; TOP p593)",
         "table": [
             ["Feature", "A: Single stage", "B: Two stage"],
             ["Procedure", "Von Langenbeck, V-Y pushback", "Schweckendiek"],
@@ -8057,7 +8057,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch70_spastic_athetoid",
-        "title": "Spastic versus Athetoid Cerebral Palsy (TPD p834-836)",
+        "title": "Spastic versus Athetoid Cerebral Palsy (TPD4 p897-898)",
         "table": [
             ["Feature", "A: Spastic", "B: Athetoid"],
             ["Lesion", "Cerebral cortex", "Basal ganglion"],
@@ -8079,7 +8079,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch70_blind_deaf",
-        "title": "Blind Child versus Deaf Child (TPD p839-842)",
+        "title": "Blind Child versus Deaf Child (TPD4 p901-905)",
         "table": [
             ["Feature", "A: Blind", "B: Deaf"],
             ["Channel", "Voice, touch, taste, smell", "Face, gestures, writing"],
