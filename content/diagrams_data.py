@@ -899,7 +899,7 @@ def _svg_ch19_cries():
 
 
 def _svg_ch19_fear_quadrant():
-    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="FEAR, ANXIETY, WORRY AND PHOBIA (TPD p200-202; TOP p139-144)") + '''
+    return (_SVG_OPEN.format(w=820, h=470) + _TITLE.format(x=410, t="FEAR, ANXIETY, WORRY AND PHOBIA (TPD4 p233-235; TOP p139-144)") + '''
             <rect x="24" y="50" width="480" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
             <text x="210" y="74" fill="#94a3b8" font-size="10.5" text-anchor="middle">KNOWN stimulus</text>
             <text x="400" y="74" fill="#94a3b8" font-size="10.5" text-anchor="middle">UNKNOWN / anticipated</text>
@@ -925,7 +925,7 @@ def _svg_ch19_fear_quadrant():
             <text x="400" y="348" fill="#94a3b8" font-size="10" text-anchor="middle">Compelling avoidance</text>
             <text x="70" y="166" fill="#94a3b8" font-size="10.5" text-anchor="middle">GENERAL</text>
             <text x="70" y="326" fill="#94a3b8" font-size="10.5" text-anchor="middle">SPECIFIC</text>
-            <text x="264" y="432" fill="#94a3b8" font-size="10" text-anchor="middle">TPD p200 one-line distinctions</text>
+            <text x="264" y="432" fill="#94a3b8" font-size="10" text-anchor="middle">TPD4 p233 one-line distinctions</text>
             <rect x="520" y="50" width="276" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
             <text x="658" y="78" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">TYPES OF FEAR</text>
             <text x="658" y="106" fill="#f43f5e" font-size="11.5" font-weight="700" text-anchor="middle">Objective (real)</text>
@@ -941,12 +941,12 @@ def _svg_ch19_fear_quadrant():
             <text x="658" y="344" fill="#e2e8f0" font-size="10" text-anchor="middle">Embarrassment (after 5-6 years)</text>
             <text x="658" y="362" fill="#e2e8f0" font-size="10" text-anchor="middle">Worry, anxiety</text>
             <text x="658" y="400" fill="#94a3b8" font-size="10" text-anchor="middle">Fear lowers the pain threshold</text>
-            <text x="658" y="416" fill="#94a3b8" font-size="10" text-anchor="middle">(TPD p202)</text>
+            <text x="658" y="416" fill="#94a3b8" font-size="10" text-anchor="middle">(TPD4 p235)</text>
         </svg>''')
 
 
 def _svg_ch19_five_factors():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="FIVE FACTORS OF DENTAL FEAR AND AGE-GRADED CONTROL (TPD p202-204)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="FIVE FACTORS OF DENTAL FEAR AND AGE-GRADED CONTROL (TPD4 p235-236)")]
     p.append('<circle cx="250" cy="250" r="62" fill="#4c0519" stroke="#f43f5e" stroke-width="2.5"/>')
     p.append('<text x="250" y="246" fill="#fecdd3" font-size="13" font-weight="700" text-anchor="middle">DENTAL</text><text x="250" y="264" fill="#fecdd3" font-size="13" font-weight="700" text-anchor="middle">FEAR</text>')
     spokes = [("1. Pain or its", "anticipation", 250, 90), ("2. Betrayal", "(lack of trust)", 420, 190), ("3. Loss of", "control", 380, 390),
@@ -14711,14 +14711,14 @@ FLASHCARDS = {
         {"q": "How does a two-year-old express anger?", "a": "Attacks other children with an intention to hurt (TOP p138)."}
     ],
     "behav_ch19_fear_anxiety_phobia": [
-        {"q": "Fear vs anxiety vs worry vs phobia?", "a": "Known danger; unknown anticipated stimuli; thinking about a known stimulus; anxiety about a specific thing (TPD p200)."},
-        {"q": "Define dental anxiety.", "a": "A state of apprehension that something dreadful is going to happen in relation to dental treatment, coupled with a sense of losing control (TPD p200)."},
-        {"q": "Objective vs subjective fear?", "a": "Direct sense-organ stimulation, generally not parental vs suggested by others without personal experience (TPD p202)."}
+        {"q": "Fear vs anxiety vs worry vs phobia?", "a": "Known danger; unknown anticipated stimuli; thinking about a known stimulus; anxiety about a specific thing (TPD4 p233)."},
+        {"q": "Define dental anxiety.", "a": "A state of apprehension that something dreadful is going to happen in relation to dental treatment, coupled with a sense of losing control (TPD4 p233)."},
+        {"q": "Objective vs subjective fear?", "a": "Direct sense-organ stimulation, generally not parental vs suggested by others without personal experience (TPD4 p235)."}
     ],
     "behav_ch19_dental_fear": [
-        {"q": "Five factors of dental fear?", "a": "Pain or its anticipation, betrayal, loss of control, the unknown, intrusion (TPD p202-204)."},
-        {"q": "Prevalence of dental fear in children?", "a": "5-20 percent across countries (TPD p204); 3-21 percent (TOP p139)."},
-        {"q": "Steps of the reality approach?", "a": "Grant reality of symptoms; explore thoroughly; positive assurance; admit not knowing all answers; search for psychological treatment (TPD p204-205)."}
+        {"q": "Five factors of dental fear?", "a": "Pain or its anticipation, betrayal, loss of control, the unknown, intrusion (TPD4 p235-236)."},
+        {"q": "Prevalence of dental fear in children?", "a": "5-20 percent across countries (TPD4 p237); 3-21 percent (TOP p139)."},
+        {"q": "Steps of the reality approach?", "a": "Grant reality of symptoms; explore thoroughly; positive assurance; admit not knowing all answers; search for psychological treatment (TPD4 p237-238)."}
     ],
     "behav_ch18_definitions_theories": [
         {"q": "Define child psychology.", "a": "The science that deals with the mental power or an interaction through (TPD4) / between (TOP) the conscious and subconscious element in a child (TPD4 p217; TOP p128)."},

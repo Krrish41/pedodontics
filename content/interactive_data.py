@@ -6847,7 +6847,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Terrified Before the First Ever Dental Visit",
         "clue": "A 6-year-old with no previous dental treatment trembles in the waiting room; the mother says she herself has always dreaded dentists and the child has heard her stories.",
         "diagnosis": "Subjective (imagined, suggested / imitative) fear.",
-        "viva_pearl": "Shoben and Borland: dental fear rests more on what is heard from parents than anything else (TPD p202)."
+        "viva_pearl": "Shoben and Borland: dental fear rests more on what is heard from parents than anything else (TPD4 p235)."
     },
     {
         "id": "spot_ch18_white_coat",
@@ -9475,7 +9475,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_objective_subjective_fear",
-        "title": "Objective versus Subjective Fear (TPD p202; TOP p139-140)",
+        "title": "Objective versus Subjective Fear (TPD4 p235; TOP p139-140)",
         "table": [
             ["Source", "Objective: direct stimulation of sense organs", "Subjective: suggested by others or imitated"],
             ["Parental origin", "Objective: generally not", "Subjective: parents, peers, media"],

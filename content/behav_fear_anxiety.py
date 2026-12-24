@@ -2,7 +2,8 @@
 """
 Pedodontics Pro - Section 5: Behavioral Pedodontics
 Chapter 19: Fear and Anxiety
-Sources: TPD Reference Ch 19 (PDF p200-206), merged with TOP Reference 4.2
+Sources: TPD4 Reference (4th edition) Ch 19 (PDF p233-238; the 3rd edition, TPD Reference
+p200-206, has the same clinical content), merged with TOP Reference 4.2
 Emotional Development (PDF p137-144; the anxiety rating scales and the
 children's dental fear picture test on p141-145 are in the Chapter 20 module).
 
@@ -24,12 +25,12 @@ CHAPTERS = [
         "reading_time": "10 min read",
         "key_points": [
             "Emotion (TOP): a state of mental excitement characterised by physiological, behavioural changes and alterations of feelings (TOP Reference, p137).",
-            "Emotion (TPD): an expression of readiness to establish, maintain or change one's relation to the environment on a matter of personal importance (TPD Reference, p200).",
+            "Emotion (TPD4): an expression of readiness to establish, maintain or change one's relation to the environment on a matter of personal importance (TPD4 Reference, p233).",
             "Development of emotions depends on maturation of the nervous and endocrine systems; at 2-5 and 11-12 years the adrenals gain weight rapidly (TOP Reference, p137).",
             "Distress or cry is the primary emotion present at birth (TOP Reference, p137).",
             "Four types of cry (Elsbach, 1963): obstinate, frightened, hurt, compensatory (TOP Reference, p137-138).",
             "Anger: 15 months throw objects, 2 years attack to hurt, 12 years verbal, 14 years displaced on someone else (TOP Reference, p138-139).",
-            "Eleven effects of emotions on children, e.g. emotions prepare the body for action and repeated responses develop as habits (TPD Reference, p201)."
+            "Eleven effects of emotions on children, e.g. emotions prepare the body for action and repeated responses develop as habits (TPD4 Reference, p234)."
         ],
         "clinical_pearl": "Listen to the cry before you react: a loud siren-like obstinate cry asks for firm control, a frightened sobbing cry asks for reassurance, a single silent tear means real discomfort, and a slow monotone hum is the child coping with the drill.",
         "sections": [
@@ -40,7 +41,7 @@ CHAPTERS = [
 * **Brief Answers (2 Marks each):** (1) What is the emotion present at birth? (*TOP p145*); (2) What are the different types of cries? (*TOP p145*); (3) How does a two year old boy express his anger? (*TOP p145*); (4) What is a compensatory cry? (5) Name four effects of emotions on children.
 
 ### Definitions (quote word for word)
-> **Emotion (TPD):** "Defined as an expression of readiness to establish, maintain or change one's relation to the environment on a matter of personal importance. It is a conscious mental reaction subjectively experienced as a strong feeling usually directed towards a specific object and typically accompanied by physiological and behavioral changes in the body." *(TPD Reference, p200)*
+> **Emotion (TPD4):** "Defined as an expression of readiness to establish, maintain, or change one's relation to the environment on a matter of personal importance. It is a conscious mental reaction subjectively experienced as a strong feeling usually directed toward a specific object and typically accompanied by physiological and behavioral changes in the body." *(TPD4 Reference, p233)*
 
 > **Emotion (TOP):** "Emotion is a state of mental excitement characterised by physiological, behavioural changes and alterations of feelings." *(TOP Reference, p137)*
 
@@ -62,7 +63,7 @@ Emotional expressiveness through bodily movements, facial expressions and vocali
 | Startle response | Fear, shame, anger, disgust, jealousy, disappointment, restlessness, joy | Sensitivity and control; minimum differentiation of response of esthetic feeling | Worry, self pity, guilty feeling, depression, irritability, boredom |
 | Delight | Elation, hopeful anticipation, affection, sex | - | Mystical, ecstasy, possessive, satisfaction, benevolence, sensuousness |
 
-### Effects of Emotions on Children *(TPD Reference, p201)*
+### Effects of Emotions on Children *(TPD4 Reference, p234)*
 1. Emotions add pleasure to everyday experiences.
 2. Emotions prepare the body for action.
 3. Emotional tension disrupts motor skills.
@@ -96,7 +97,7 @@ The different cries can be an asset in diagnosing the behaviour of a child.
 | **3. Hurt cry** | May be loud; frequently a small whimper; initially a **single tear** from the corner of the eye running down the cheek without sound or resistance | Child is in **discomfort** |
 | **4. Compensatory cry** | Not a cry at all; sound made to drown out noise such as a drill; slow, monotone | **Coping mechanism** to unpleasant auditory stimuli |
 
-[NOTE - extra: how each cry is managed is taught in the behaviour management chapter (TPD Ch 21), which is a later batch of this portal.]
+[NOTE - extra: how each cry is managed is taught in the behaviour management topics of this portal (TPD4 Ch 21).]
 
 ### II. Anger *(TOP Reference, p138-139)*
 Outburst caused by the child's **lack of skill in handling the situation**; infants respond directly and primitively, later responses become violent and more symbolic.
@@ -143,7 +144,7 @@ Outburst caused by the child's **lack of skill in handling the situation**; infa
         "must_draw": "Four panels for the obstinate, frightened, hurt and compensatory cries (Elsbach 1963) with sound, tears and meaning, plus an age strip of anger expression.",
         "viva_questions": [
             "Define emotion (TOP). (Answer: A state of mental excitement characterised by physiological, behavioural changes and alterations of feelings [TOP p137].)",
-            "Define emotion (TPD). (Answer: An expression of readiness to establish, maintain or change one's relation to the environment on a matter of personal importance [TPD p200].)",
+            "Define emotion (TPD4). (Answer: An expression of readiness to establish, maintain or change one's relation to the environment on a matter of personal importance [TPD4 p233].)",
             "Which emotion is present at birth? (Answer: Distress or cry [TOP p137].)",
             "Why are a child's emotions quickly aroused but short lived? (Answer: Immature frontal lobe has little influence on lower brain [TOP p137].)",
             "At what ages do the adrenals gain weight rapidly? (Answer: 2 to 5 years and 11-12 years [TOP p137].)",
@@ -154,7 +155,7 @@ Outburst caused by the child's **lack of skill in handling the situation**; infa
             "What is the compensatory cry? (Answer: Not a cry; slow monotone sound to drown out the drill - coping [TOP p138].)",
             "How does a 15-month-old express anger? (Answer: Throwing objects [TOP p138].)",
             "How does a 12-year-old express anger? (Answer: Verbally [TOP p139].)",
-            "Name four effects of emotions on children. (Answer: Prepare body for action; disrupt motor skills; communication; repeated responses become habits [TPD p201].)",
+            "Name four effects of emotions on children. (Answer: Prepare body for action; disrupt motor skills; communication; repeated responses become habits [TPD4 p234].)",
             "Emotions of old age per Table 4.5? (Answer: Grief, worry, self pity, guilt, depression, irritability, boredom and others [TOP p138].)"
         ]
     },
@@ -169,76 +170,76 @@ Outburst caused by the child's **lack of skill in handling the situation**; infa
         "category": "Behaviour Management",
         "reading_time": "15 min read",
         "key_points": [
-            "Fear is a reaction to known danger; anxiety to unknown anticipated stimuli; worry is thinking about a known stimulus; phobia is anxiety about a specific thing (TPD Reference, p200).",
-            "Dental fear is ranked fourth among common fears and ninth among intense fears; first normal fear study by Hall in 1897 (TPD Reference, p200).",
-            "Fear-related emotional patterns: shyness, embarrassment, worry, anxiety (TPD Reference, p200-201).",
-            "Objective (real) fears come from direct stimulation of sense organs; subjective (imagined) fears are suggested by others; Shoben and Borland found adult dental fear rests on what parents said (TPD Reference, p202).",
+            "Fear is a reaction to known danger; anxiety to unknown anticipated stimuli; worry is thinking about a known stimulus; phobia is anxiety about a specific thing (TPD4 Reference, p233).",
+            "Dental fear is ranked fourth among common fears and ninth among intense fears; first normal fear study by Hall in 1897 (TPD4 Reference, p233).",
+            "Fear-related emotional patterns: shyness, embarrassment, worry, anxiety (TPD4 Reference, p233-234).",
+            "Objective (real) fears come from direct stimulation of sense organs; subjective (imagined) fears are suggested by others; Shoben and Borland found adult dental fear rests on what parents said (TPD4 Reference, p235).",
             "TOP types in the clinic: innate, subjective, objective fear (TOP Reference, p139-140).",
             "About 70 percent of children acquire dental fear at an early age; responses at intellectual, emotional and hedonic levels (TOP Reference, p140).",
             "Phobia types (Shelhan 1982): exogenous and endogenous; by cause: simple, situational, social (TOP Reference, p143-144)."
         ],
-        "clinical_pearl": "Fear lowers the pain threshold (TPD p202): a frightened child really does feel more pain, which deepens the fear - break the loop by painless, predictable first visits and by keeping fearful parents' stories out of the operatory.",
+        "clinical_pearl": "Fear lowers the pain threshold (TPD4 p235): a frightened child really does feel more pain, which deepens the fear - break the loop by painless, predictable first visits and by keeping fearful parents' stories out of the operatory.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define fear, anxiety and phobia. Describe the types of fear and their significance in pediatric dentistry. (Questionnaire items 1-2, *TPD Reference, p205*.)
+* **Long Essay (15 Marks):** Define fear, anxiety and phobia. Describe the types of fear and their significance in pediatric dentistry. (Questionnaire items 1-2, *TPD4 Reference, p238*.)
 * **Short Notes (5 Marks each):** (a) Objective and subjective fear; (b) Fear-related emotional patterns; (c) Types of anxiety; (d) Phobia in childhood.
 * **Brief Answers (2 Marks each):** (1) Define fear (TOP p145); (2) What is imitative fear? (TOP p145); (3) Difference between anxiety and phobia (TOP p145); (4) Define dental phobia; (5) What is free-floating anxiety?
 
 ### Definitions (quote word for word)
-> **Fear (Dorland Medical Dictionary):** "The unpleasant emotional state consisting of psychological and psychophysiological responses to a real external threat or danger including agitation, alertness, tension and mobilization of the alarmed reaction." *(TPD Reference, p200)*
+> **Fear (Dorland Medical Dictionary):** "The unpleasant emotional state consisting of psychological and psychophysiological responses to a real external threat or danger including agitation, alertness, tension, and mobilization of the alarmed reaction." *(TPD4 Reference, p233)*
 
-> **Fear (Delbridge):** "It is defined as a painful feeling of impending danger, evil, trouble, etc." *(TPD Reference, p200)*
+> **Fear (Delbridge):** "It is defined as a painful feeling of impending danger, evil, trouble, etc." *(TPD4 Reference, p233)*
 
-> **Fear (Rubin):** "Defined as a reaction to a known danger." *(TPD Reference, p200)*
+> **Fear (Rubin):** "Defined as a reaction to a known danger." *(TPD4 Reference, p233)*
 
 > **Fear (TOP):** "Fear is a reaction to a known danger (augmenting the fight or flight response). Its source is the consciousness. It may be defined as an unpleasant emotion or effect consisting of psychophysiological changes in response to realistic threat or danger to one's own experience." *(TOP Reference, p139)*
 
-> **Dental anxiety:** "Denotes a state of apprehension that something dreadful is going to happen in relation to dental treatment and it is coupled with a sense of losing control." *(TPD Reference, p200)*
+> **Dental anxiety:** "Denotes a state of apprehension that something dreadful is going to happen in relation to dental treatment and it is coupled with a sense of losing control." *(TPD4 Reference, p233)*
 
-> **Dental phobia:** "It represents a severe type of dental anxiety and is characterized by marked and persistent anxiety in relation either to clearly discernible situations/objects (e.g. drilling, injections) or to the dental situation in general." *(TPD Reference, p200)*
+> **Dental phobia:** "It represents a severe type of dental anxiety and is characterized by marked and persistent anxiety in relation either to clearly discernible situations/objects (e.g. drilling, injections) or to the dental situation in general." *(TPD4 Reference, p233)*
 
-> **Anxiety (TPD):** "Anxiety is an uneasy mental state concerning impending or anticipated ill." *(TPD Reference, p201)*
+> **Anxiety (TPD4):** "Anxiety is an uneasy mental state concerning impending or anticipated ill." *(TPD4 Reference, p234)*
 
 > **Anxiety (TOP):** "Is an emotion similar to fear but arising without any objective source of danger. Is a reaction to unknown danger. It is often been defined as a state of unpleasant feeling combined with an associated feeling of impending doom or danger from within rather than from without." *(TOP Reference, p141)*
 
 > **Phobia (TOP):** "Is an irrational fear resulting in the conscious avoidance of a specific feared object, activity or situation. It may be defined as a persistent, excessive, unreasonable fear of a specific object, activity or situation that results in a compelling desire to avoid the dreaded object." *(TOP Reference, p143)*
 
-### One-line Distinctions *(TPD Reference, p200)*
+### One-line Distinctions *(TPD4 Reference, p233)*
 * **Fear** is a reaction to known danger.
 * **Anxiety** is reaction to unknown anticipated stimuli.
 * **Worry** is thinking about a known stimulus.
 * **Phobia** is anxiety about a specific thing.
 
-### Background *(TPD Reference, p200)*
+### Background *(TPD4 Reference, p233)*
 Despite revolutionary techniques, anxiety and fear towards dentistry have stayed relatively constant. Dental fear is a normal emotional reaction to threatening stimuli, **ranked fourth among common fears and ninth among intense fears**; the first investigation into normal fear was published by **Hall in 1897**."""
             },
             {
                 "title": "2. Fear-related Emotional Patterns",
-                "content": """*(TPD Reference, p200-201)*
+                "content": """*(TPD4 Reference, p233-234)*
 
 | Pattern | What it is | Features | Why it matters |
 | :--- | :--- | :--- | :--- |
 | **Shyness** | Fear characterized by shrinking from contact with strange, unfamiliar people | Always aroused by people, never objects; "**strange age**" or "**period of infantile fearfulness**" at about six months - recognizes unfamiliar people but not that they pose no threat; babies cry, turn away, cling; older children blush, stutter, talk little, pull ears or clothing | Intense, frequent shyness becomes generalized timidity - "shy children" |
 | **Embarrassment** | Fear reaction to people, from uncertainty about how people will judge one | A state of **self-conscious distress**; usually **not present below 5 or 6 years**; heightened by memories of falling below social expectations | Older child fears judgment, not strangers |
-| **Worry** | "**Imaginary fear**" or "**borrowing trouble**" | Product of the child's own mind; centres on home, family, peers, school; inferior children internalize, better-adjusted discuss; extroverts verbalize more; shown on the face | Some children look worried to win attention |
+| **Worry** | "**Imaginary fear**" or "**borrowing trouble**" | Product of the child's own mind; centres on home, family, peers, school; inferior children internalize, better-adjusted discuss; insecure and rejected children verbalize to win sympathy; extroverts verbalize more; younger children show it on the face, older ones conceal it | Some children look worried to win attention |
 | **Anxiety** | Uneasy mental state concerning impending or anticipated ill | Apprehension, uneasiness, foreboding, helplessness; may become generalized "**free-floating**" anxiety; vaguer than fear; from an anticipated, not existing, situation | Generalized and subjective, unlike worry (specific and objective) |
 
-### Anxiety versus Fear versus Worry *(TPD Reference, p201)*
+### Anxiety versus Fear versus Worry *(TPD4 Reference, p234)*
 * Anxiety develops from fear and worry; it is **vaguer than fear** and comes from an **anticipated** situation.
 * Like worry, it has **imaginary** causes; but worry is **specific** (parties, examinations, money) whereas anxiety is **generalized**; worry is from an **objective** problem, anxiety from a **subjective** one."""
             },
             {
                 "title": "3. Types of Fear",
-                "content": """### Objective Fear ("Real" Fear) *(TPD Reference, p202)*
+                "content": """### Objective Fear ("Real" Fear) *(TPD4 Reference, p235)*
 * Produced by **direct physical stimulation of the sense organs**; generally **not of parental origin**; stimuli felt, seen, heard, smelled or tasted.
 * A child managed poorly with undue pain develops fear of future treatment; the dentist must proceed slowly to re-establish confidence.
 * Hospital pain from people in **white uniforms** gives fear of similar uniforms on dentists.
 * The **smell of drugs or chemicals** associated with unpleasantness may arouse fear.
 * **Fear lowers the threshold of pain**, so dental pain is magnified, giving greater apprehension.
 
-### Subjective Fear ("Imagined" Fear) *(TPD Reference, p202)*
+### Subjective Fear ("Imagined" Fear) *(TPD4 Reference, p235)*
 * Based on feelings and attitudes **suggested to the child by others** without personal experience; magnified by childhood imagination.
 * **Shoben and Borland:** adult dental fear rested more on what they heard from their **parents** than anything else; the greatest producer of fear is hearing unpleasant dental experiences from parents or friends.
 * Parents should inform children what to expect before the first appointment.
@@ -265,7 +266,7 @@ Despite revolutionary techniques, anxiety and fear towards dentistry have stayed
 | Late schooler | By 9, bodily injury; failure, not being liked, competition, punishment; crowds, heights |
 | Adolescent | Social rejection, performance (peer pressure, academics) |
 
-### Table 19.1: Fears Corresponding to Age *(TPD Reference, p204; read from page image)*
+### Table 19.1: Fears Corresponding to Age *(TPD4 Reference, p237; read from page image)*
 | 0-2 years | 2-4 years | 4-7 years | 8-10 years | 11-13 years |
 | :--- | :--- | :--- | :--- | :--- |
 | Strangers, loud noises, loss of support, strange objects | Being alone, darkness, animals | Environmental threats, imaginary creatures, animals, frightening movies | Animals, burglar, personal harm / harm others | Animals, personal harm / harm others, separation from parents |
@@ -323,11 +324,11 @@ Despite revolutionary techniques, anxiety and fear towards dentistry have stayed
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
-                "content": """* Dental fear **4th** among common fears, **9th** among intense; **Hall 1897** *(TPD p200)*.
-* Three fear definitions: **Dorland, Delbridge, Rubin** *(TPD p200)*.
-* "Strange age" - about **6 months** *(TPD p200)*.
-* Embarrassment not present below **5-6 years** *(TPD p201)*.
-* **Shoben and Borland** - parents are the main source of adult dental fear *(TPD p202)*.
+                "content": """* Dental fear **4th** among common fears, **9th** among intense; **Hall 1897** *(TPD4 p233)*.
+* Three fear definitions: **Dorland, Delbridge, Rubin** *(TPD4 p233)*.
+* "Strange age" - about **6 months** *(TPD4 p233)*.
+* Embarrassment not present below **5-6 years** *(TPD4 p234)*.
+* **Shoben and Borland** - parents are the main source of adult dental fear *(TPD4 p235)*.
 * TOP prevalence **3-21 percent**; **70 percent** acquire fear early *(TOP p139-140)*.
 * **Catch question:** which fear symptom is very common in children? Urge to urinate *(TOP p140)*.
 * **Catch question:** commonest childhood phobia? Animals, 2-4 years, gone before 10 *(TOP p144)*."""
@@ -359,17 +360,17 @@ Despite revolutionary techniques, anxiety and fear towards dentistry have stayed
         ],
         "must_draw": "Four-quadrant chart separating fear, anxiety, worry and phobia by known or unknown and general or specific stimulus, with objective, subjective and innate fear beneath.",
         "viva_questions": [
-            "Define fear (Dorland). (Answer: Unpleasant emotional state of psychological and psychophysiological responses to a real external threat or danger [TPD p200].)",
-            "Define fear (Rubin). (Answer: A reaction to a known danger [TPD p200].)",
-            "Define dental anxiety. (Answer: A state of apprehension that something dreadful is going to happen in relation to dental treatment, coupled with a sense of losing control [TPD p200].)",
-            "Define dental phobia. (Answer: A severe type of dental anxiety with marked and persistent anxiety to discernible situations or to the dental situation in general [TPD p200].)",
-            "Fear vs anxiety vs worry vs phobia in one line each? (Answer: Known danger; unknown anticipated stimuli; thinking about a known stimulus; anxiety about a specific thing [TPD p200].)",
-            "Where does dental fear rank among fears? (Answer: Fourth among common, ninth among intense [TPD p200].)",
-            "What is the 'strange age'? (Answer: Infantile fearfulness around six months - shyness of strangers [TPD p200].)",
-            "What is worry called? (Answer: Imaginary fear or borrowing trouble [TPD p201].)",
-            "What are objective fears? (Answer: Fears from direct physical stimulation of sense organs, generally not parental [TPD p202].)",
-            "What did Shoben and Borland report? (Answer: Adult dental fear based more on what they heard from parents [TPD p202].)",
-            "What is imitative fear? (Answer: Fear acquired by imitating fear seen in others, especially parents; deep-seated, recurrent [TPD p202].)",
+            "Define fear (Dorland). (Answer: Unpleasant emotional state of psychological and psychophysiological responses to a real external threat or danger [TPD4 p233].)",
+            "Define fear (Rubin). (Answer: A reaction to a known danger [TPD4 p233].)",
+            "Define dental anxiety. (Answer: A state of apprehension that something dreadful is going to happen in relation to dental treatment, coupled with a sense of losing control [TPD4 p233].)",
+            "Define dental phobia. (Answer: A severe type of dental anxiety with marked and persistent anxiety to discernible situations or to the dental situation in general [TPD4 p233].)",
+            "Fear vs anxiety vs worry vs phobia in one line each? (Answer: Known danger; unknown anticipated stimuli; thinking about a known stimulus; anxiety about a specific thing [TPD4 p233].)",
+            "Where does dental fear rank among fears? (Answer: Fourth among common, ninth among intense [TPD4 p233].)",
+            "What is the 'strange age'? (Answer: Infantile fearfulness around six months - shyness of strangers [TPD4 p233].)",
+            "What is worry called? (Answer: Imaginary fear or borrowing trouble [TPD4 p234].)",
+            "What are objective fears? (Answer: Fears from direct physical stimulation of sense organs, generally not parental [TPD4 p235].)",
+            "What did Shoben and Borland report? (Answer: Adult dental fear based more on what they heard from parents [TPD4 p235].)",
+            "What is imitative fear? (Answer: Fear acquired by imitating fear seen in others, especially parents; deep-seated, recurrent [TPD4 p235].)",
             "TOP types of fear in the clinic? (Answer: Innate, subjective, objective [TOP p139-140].)",
             "Most feared dental stimuli in order? (Answer: LA injection, extraction, sound of drill [TOP p140].)",
             "Three levels of response to fear? (Answer: Intellectual, emotional, hedonic [TOP p140].)",
@@ -389,26 +390,26 @@ Despite revolutionary techniques, anxiety and fear towards dentistry have stayed
         "category": "Behaviour Management",
         "reading_time": "11 min read",
         "key_points": [
-            "Five factors in the etiology and perpetuation of dental fear: pain or its anticipation, betrayal, loss of control, the unknown, intrusion (TPD Reference, p202-204; TOP Reference, p140).",
-            "Control by age: a 4-year-old chooses which tooth to polish first, a 6-year-old whether to have local anesthetic, a 10-year-old which treatment to do on a given day (TPD Reference, p203).",
-            "Thirteen determinants of fear (Flow chart 19.1), from mother-child relation and temperament to the dentist and genetics (TPD Reference, p203).",
-            "Prevalence 5-20 percent across countries (TPD Reference, p204); 3-21 percent (TOP Reference, p139).",
-            "Indian studies: Rao 1997 51 percent; Pramila and Murthy 2010 23.4 percent; Ekta and Ajithkrishnan 2011 41 percent; Marya 2012 anxiety 50.2 percent, phobia 4.38 percent (TPD Reference, p204).",
-            "Table 19.2 groups management into primary prevention, secondary prevention, tertiary behavioral and pharmacologic strategies (TPD Reference, p204).",
-            "Reality approach: grant reality of symptoms, explore them thoroughly, positive statement of assurance, admit not knowing all answers, search for psychological treatment (TPD Reference, p204-205)."
+            "Five factors in the etiology and perpetuation of dental fear: pain or its anticipation, betrayal, loss of control, the unknown, intrusion (TPD4 Reference, p235-236; TOP Reference, p140).",
+            "Control by age: a 4-year-old chooses which tooth to polish first, a 6-year-old whether to have local anesthetic, a 10-year-old which treatment to do on a given day (TPD4 Reference, p236).",
+            "Thirteen determinants of fear (Flow chart 19.1), from mother-child relation and temperament to the dentist and genetics (TPD4 Reference, p236).",
+            "Prevalence 5-20 percent across countries (TPD4 Reference, p237); 3-21 percent (TOP Reference, p139).",
+            "Indian studies: Rao 1997 51 percent; Pramila and Murthy 2010 23.4 percent; Ekta and Ajithkrishnan 2011 41 percent; Marya 2012 anxiety 50.2 percent, phobia 4.38 percent (TPD4 Reference, p237).",
+            "Table 19.2 groups management into primary prevention, secondary prevention, tertiary behavioral and pharmacologic strategies (TPD4 Reference, p237).",
+            "Reality approach: grant reality of symptoms, explore them thoroughly, positive statement of assurance, admit not knowing all answers, search for psychological treatment (TPD4 Reference, p237-238)."
         ],
         "clinical_pearl": "Give the child control in small, age-sized pieces - which tooth to polish first at 4, whether to have the anaesthetic at 6 - but never control over whether the needed treatment is done.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Discuss the etiology of dental fear and outline the approach for management of fear and anxiety in children. (Questionnaire items 3-4, *TPD Reference, p205*.)
+* **Long Essay (15 Marks):** Discuss the etiology of dental fear and outline the approach for management of fear and anxiety in children. (Questionnaire items 3-4, *TPD4 Reference, p238*.)
 * **Short Notes (5 Marks each):** (a) Enumerate the determinants of fear (item 3); (b) Reality approach for the anxious child; (c) Fear of loss of control.
 * **Brief Answers (2 Marks each):** (1) Prevalence of dental fear in children; (2) Five factors of dental fear; (3) Explaining LA to a five year old; (4) What is vicarious learning of distrust? (5) Name pharmacologic strategies in Table 19.2."""
             },
             {
                 "title": "2. Etiology: Five Factors of Dental Fear",
-                "content": """*(TPD Reference, p202-204; TOP Reference, p140)*
+                "content": """*(TPD4 Reference, p235-236; TOP Reference, p140)*
 
 | Factor | What it is | Why it matters / what to do |
 | :--- | :--- | :--- |
@@ -418,7 +419,7 @@ Despite revolutionary techniques, anxiety and fear towards dentistry have stayed
 | **4. Fear of the unknown** | A dental visit is potentially threatening | "It won't hurt" from the mother raises the idea of hurt; give accurate information about discomfort **immediately before**, not long in advance; poor information from the dentist makes misinformation from others more important; developmentally appropriate information reduces fear and fosters control - usually **tell-show-do** |
 | **5. Fear of intrusion** | Most dental procedures are invasive - personal space and a bodily cavity | Younger children withdraw; older ones comment ("that thing squirting up inside my tooth"); may threaten the **persona** - repeated criticism of diet and cleaning demoralizes |
 
-### Determinants of Fear (Flow chart 19.1) *(TPD Reference, p203)*
+### Determinants of Fear (Flow chart 19.1) *(TPD4 Reference, p236)*
 1. Dental behavior management problem
 2. Mother-child relation
 3. Temperament
@@ -435,8 +436,9 @@ Despite revolutionary techniques, anxiety and fear towards dentistry have stayed
             },
             {
                 "title": "3. Prevalence of Dental Fear and Anxiety",
-                "content": """*(TPD Reference, p204)*
+                "content": """*(TPD4 Reference, p237)*
 * Prevalence among children ranges **5 to 20 percent** across countries (Table 19.1). TOP: **3-21 percent**, depending on age *(TOP p139)*.
+* **Print point:** the book refers to Table 19.1 for these figures, but that table lists fears by age, not prevalence.
 * Few Indian epidemiological studies:
 
 | Study | Finding |
@@ -448,34 +450,34 @@ Despite revolutionary techniques, anxiety and fear towards dentistry have stayed
             },
             {
                 "title": "4. Management of Fear and Anxiety",
-                "content": """### Approaches *(TPD Reference, p204)*
+                "content": """### Approaches *(TPD4 Reference, p237)*
 Informative, psychotherapeutic, modeling, behavioral, cognitive and hypnotic approaches. Procedures that enhance **control**: giving choices, helping within treatment or manipulating dental objects, acknowledging the child's experience; many small choices make the child believe his thoughts matter, enhancing coping. Detailed in Chapter 21.
 
-### Table 19.2: Behavior Management Strategies *(TPD Reference, p204; read from page image)*
+### Table 19.2: Behavior Management Strategies *(TPD4 Reference, p237; read from page image)*
 | Primary prevention | Secondary prevention | Tertiary behavioral treatment strategies | Pharmacologic management strategies |
 | :--- | :--- | :--- | :--- |
 | *Based on environment* | *Behavioral treatment of fearful children* | *Behavioral treatment of anxious children* | *Behavioral treatment of uncooperative / handicapped children* |
 | Home and child rearing; preappointment approaches; a safe, controlled environment; sense of control to the child; introduction of the child to the dental office | Communication; euphemisms; the guidance-cooperation model; time-structuring; distraction; guided imagery; behavior modification; parent in the operatory | Desensitization; modeling; tell show do; combined behavioral treatments | Nitrous oxide sedation; oral sedation; rectal sedation; parenteral sedation; aversive techniques; general anesthesia |
 
-### The Reality Approach *(TPD Reference, p204-205)*
+### The Reality Approach *(TPD4 Reference, p237-238)*
 1. **The patient is granted the reality of his symptoms or complaints** - discomfort or pain confirmed as a real problem; must be apparent in attitude and demeanor; internally motivated, not mechanical.
 2. **Thorough exploration of the symptoms and complaints** - examination not cursory; assure that everything possible is being done.
 3. **A positive statement of assurance is mandatory** - silent examinations with grunts produce anxiety; reassure that the problem is understandable and he is not alone; a warm human relationship.
 4. **The dentist states that he or she does not know all the answers** - removes the aura of omnipotence the patient may try to use as magic.
 5. **The search for effective psychological treatment** - behavioral and pharmacologic research; in severe multiphobias a **joint approach** may work best.
 
-### Conclusion *(TPD Reference, p205)*
+### Conclusion *(TPD4 Reference, p238)*
 Behavior management is "as much an art form as it is a science"; a comprehensive methodology to build a relationship that builds trust and allays fear; prevention starts from the **first call made to the clinic**, parent education and a friendly dental team."""
             },
             {
                 "title": "5. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Five** factors: pain, betrayal, loss of control, unknown, intrusion *(TPD p202-204)*.
-* **13** determinants in Flow chart 19.1 *(TPD p203)*.
-* **5-20 percent** prevalence (TPD); **3-21 percent** (TOP) *(TPD p204; TOP p139)*.
-* Marya 2012: **50.2 percent** anxiety vs **4.38 percent** phobia *(TPD p204)*.
-* Information about discomfort - **immediately before**, not long in advance *(TPD p203)*.
-* **Catch question:** what may a 6-year-old decide? Whether to have LA for a restoration, not whether to have the restoration *(TPD p203)*.
-* **Catch question:** why say "I don't know all the answers"? To remove the aura of omnipotence *(TPD p205)*."""
+                "content": """* **Five** factors: pain, betrayal, loss of control, unknown, intrusion *(TPD4 p235-236)*.
+* **13** determinants in Flow chart 19.1 *(TPD4 p236)*.
+* **5-20 percent** prevalence (TPD4); **3-21 percent** (TOP) *(TPD4 p237; TOP p139)*.
+* Marya 2012: **50.2 percent** anxiety vs **4.38 percent** phobia *(TPD4 p237)*.
+* Information about discomfort - **immediately before**, not long in advance *(TPD4 p236)*.
+* **Catch question:** what may a 6-year-old decide? Whether to have LA for a restoration, not whether to have the restoration *(TPD4 p236)*.
+* **Catch question:** why say "I don't know all the answers"? To remove the aura of omnipotence *(TPD4 p238)*."""
             },
             {
                 "title": "6. Must-Draw Diagram: Five Factors of Dental Fear and Age-graded Control",
@@ -495,21 +497,21 @@ Behavior management is "as much an art form as it is a science"; a comprehensive
         ],
         "must_draw": "Five-spoke diagram of the factors of dental fear (pain, betrayal, loss of control, unknown, intrusion) with an age ladder of decisional control at 4, 6 and 10 years.",
         "viva_questions": [
-            "Five factors in the etiology of dental fear? (Answer: Pain or its anticipation, betrayal, loss of control, the unknown, intrusion [TPD p202-204].)",
-            "How do you explain LA to a five year old? (Answer: Nerves are telephone wires; the sleeping potion stops only the ouch messages [TPD p202].)",
-            "What is vicarious learning of distrust? (Answer: Learning to distrust dental staff from parents before any contact [TPD p203].)",
-            "What control is a 4-year-old given? (Answer: Which tooth to polish first, not whether [TPD p203].)",
-            "When should information about discomfort be given? (Answer: Immediately before the event, not long in advance [TPD p203].)",
-            "Usual way the dentist provides information? (Answer: Tell-show-do [TPD p203].)",
-            "How can intrusion threaten the persona? (Answer: Repeated criticism about diet and cleaning demoralizes the child [TPD p204].)",
-            "Name four determinants of fear. (Answer: Mother-child relation, temperament, gender and age, determinants related to dentist [TPD p203].)",
-            "Prevalence of dental fear in children? (Answer: 5-20 percent across countries [TPD p204]; 3-21 percent [TOP p139].)",
-            "What did Marya et al 2012 report? (Answer: Anxiety 50.2 percent vs phobia 4.38 percent, mostly 20-30 years [TPD p204].)",
-            "Name the four groups of Table 19.2. (Answer: Primary prevention, secondary prevention, tertiary behavioral, pharmacologic [TPD p204].)",
-            "Tertiary behavioral strategies for anxious children? (Answer: Desensitization, modeling, tell show do, combined treatments [TPD p204].)",
-            "First step of the reality approach? (Answer: Grant the reality of the patient's symptoms or complaints [TPD p204].)",
-            "Why must a statement of assurance be given? (Answer: Silent examinations with grunts are anxiety producing [TPD p205].)",
-            "Where does prevention of dental fear start? (Answer: From the first call made to the clinic [TPD p205].)"
+            "Five factors in the etiology of dental fear? (Answer: Pain or its anticipation, betrayal, loss of control, the unknown, intrusion [TPD4 p235-236].)",
+            "How do you explain LA to a five year old? (Answer: Nerves are telephone wires; the sleeping potion stops only the ouch messages [TPD4 p235].)",
+            "What is vicarious learning of distrust? (Answer: Learning to distrust dental staff from parents before any contact [TPD4 p235].)",
+            "What control is a 4-year-old given? (Answer: Which tooth to polish first, not whether [TPD4 p236].)",
+            "When should information about discomfort be given? (Answer: Immediately before the event, not long in advance [TPD4 p236].)",
+            "Usual way the dentist provides information? (Answer: Tell-show-do [TPD4 p236].)",
+            "How can intrusion threaten the persona? (Answer: Repeated criticism about diet and cleaning demoralizes the child [TPD4 p236].)",
+            "Name four determinants of fear. (Answer: Mother-child relation, temperament, gender and age, determinants related to dentist [TPD4 p236].)",
+            "Prevalence of dental fear in children? (Answer: 5-20 percent across countries [TPD4 p237]; 3-21 percent [TOP p139].)",
+            "What did Marya et al 2012 report? (Answer: Anxiety 50.2 percent vs phobia 4.38 percent, mostly 20-30 years [TPD4 p237].)",
+            "Name the four groups of Table 19.2. (Answer: Primary prevention, secondary prevention, tertiary behavioral, pharmacologic [TPD4 p237].)",
+            "Tertiary behavioral strategies for anxious children? (Answer: Desensitization, modeling, tell show do, combined treatments [TPD4 p237].)",
+            "First step of the reality approach? (Answer: Grant the reality of the patient's symptoms or complaints [TPD4 p237].)",
+            "Why must a statement of assurance be given? (Answer: Silent examinations with grunts are anxiety producing [TPD4 p237].)",
+            "Where does prevention of dental fear start? (Answer: From the first call made to the clinic [TPD4 p238].)"
         ]
     }
 ]

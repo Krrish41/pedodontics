@@ -130,7 +130,7 @@ CHAPTERS = [
             "Fluid bolus for shock in a traumatized child? (Answer: 20 mL/kg warm crystalloid [TPD4 p847].)",
             "Psychodynamic theories with years? (Answer: Freud 1905, Piaget 1952, Erikson 1963 [TPD4 p218].)",
             "Four types of operant conditioning? (Answer: Positive reinforcement, negative reinforcement, omission, punishment [TPD4 p230].)",
-            "Five factors of dental fear? (Answer: Pain or its anticipation, betrayal, loss of control, the unknown, intrusion [TPD p202-204].)",
+            "Five factors of dental fear? (Answer: Pain or its anticipation, betrayal, loss of control, the unknown, intrusion [TPD4 p235-236].)",
             "Four types of cry (Elsbach 1963)? (Answer: Obstinate, frightened, hurt, compensatory [TOP p137-138].)",
             "MDAS range and cut off? (Answer: 5-25; 19 or above [TPD p210].)",
             "CFSS-DS clinical dental fear score? (Answer: 38 or more, range 15-75 [TPD p209].)",
@@ -324,13 +324,13 @@ CHAPTERS = [
                 "title": "6. Master Matrix: Fear and Anxiety (Chapter 19)",
                 "content": """| Item | Source | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **Fear / anxiety / worry / phobia** | TPD p200 | Known danger / unknown anticipated / thinking about known / specific thing | Dental fear 4th common, 9th intense; Hall 1897 |
-| **Fear definitions** | TPD p200; TOP p139 | Dorland, Delbridge, Rubin; TOP | Rubin: reaction to a known danger |
-| **Fear-related patterns** | TPD p200-201 | Shyness, embarrassment, worry, anxiety | Strange age 6 months; embarrassment after 5-6 years |
-| **Types of fear** | TPD p202; TOP p139-140 | Objective, subjective (Shoben and Borland); innate | 70% acquire fear early (TOP) |
+| **Fear / anxiety / worry / phobia** | TPD4 p233 | Known danger / unknown anticipated / thinking about known / specific thing | Dental fear 4th common, 9th intense; Hall 1897 |
+| **Fear definitions** | TPD4 p233; TOP p139 | Dorland, Delbridge, Rubin; TOP | Rubin: reaction to a known danger |
+| **Fear-related patterns** | TPD4 p233-234 | Shyness, embarrassment, worry, anxiety | Strange age 6 months; embarrassment after 5-6 years |
+| **Types of fear** | TPD4 p235; TOP p139-140 | Objective, subjective (Shoben and Borland); innate | 70% acquire fear early (TOP) |
 | **Types of cry** | TOP p137-138 | Elsbach 1963: obstinate, frightened, hurt, compensatory | Distress present at birth |
-| **Five factors** | TPD p202-204 | Pain, betrayal, loss of control, unknown, intrusion | Control at 4, 6, 10 years |
-| **Prevalence** | TPD p204; TOP p139 | Children across countries | 5-20% (TPD); 3-21% (TOP); Marya 50.2% vs 4.38% |
+| **Five factors** | TPD4 p235-236 | Pain, betrayal, loss of control, unknown, intrusion | Control at 4, 6, 10 years |
+| **Prevalence** | TPD4 p237; TOP p139 | Children across countries | 5-20% (TPD4); 3-21% (TOP); Marya 50.2% vs 4.38% |
 | **Phobia** | TOP p143-144 | Shelhan 1982: exogenous, endogenous; simple, situational, social | Animals 2-4 y; darkness 4-6 y; school 11-12 y |"""
             },
             {
