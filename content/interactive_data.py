@@ -2091,7 +2091,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "hosp_ch69_formulas": {
-        "title": "Dose Formula Explorer (TPD p821-822)",
+        "title": "Dose Formula Explorer (TPD4 p884)",
         "types": [
             {"name": "Clark", "badge": "Weight (lb) / 150", "hemodynamics": "Weight", "summary": "Adult taken as 150 pounds."},
             {"name": "Young", "badge": "Age / (Age + 12)", "hemodynamics": "Age", "summary": "Accurate up to the 11th year."},
@@ -2102,17 +2102,17 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "hosp_ch69_antibiotics": {
-        "title": "Child Antibiotic Dose Explorer (TPD p823)",
+        "title": "Child Antibiotic Dose Explorer (TPD4 p885)",
         "types": [
             {"name": "Amoxicillin", "badge": "20-40 mg/kg/day", "hemodynamics": "Every 8 Hours", "summary": "Same in TOP p538."},
             {"name": "Co-amoxiclav", "badge": "25-45 mg/kg/day", "hemodynamics": "Every 12 Hours", "summary": "TOP p538: 20-40, 8 hourly."},
-            {"name": "Azithromycin", "badge": "5-12 mg/kg", "hemodynamics": "Once a Day", "summary": "Maximum 500 mg/day."},
+            {"name": "Azithromycin", "badge": "5-12 mg/kg", "hemodynamics": "Once a Day", "summary": "Maximum 500 mg/day (TPD p823)."},
             {"name": "Erythromycin", "badge": "30-50 mg/kg/day", "hemodynamics": "Every 6 Hours", "summary": "Same in TOP p539."},
             {"name": "Doxycycline", "badge": "4.4, Then 2.2 mg/kg", "hemodynamics": "8 Years or Older", "summary": "Stains younger teeth."}
         ]
     },
     "hosp_ch69_analgesics": {
-        "title": "Child Analgesic Dose Explorer (TPD p823)",
+        "title": "Child Analgesic Dose Explorer (TPD4 p885)",
         "types": [
             {"name": "Paracetamol", "badge": "10-15 mg/kg/dose", "hemodynamics": "Every 4-6 Hours", "summary": "Maximum 2.6 g in 24 hours."},
             {"name": "Ibuprofen", "badge": "4-10 mg/kg/dose", "hemodynamics": "Every 6-8 Hours", "summary": "Maximum 40 mg/kg in 24 hours."},
@@ -2121,7 +2121,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "hosp_ch68_stages": {
-        "title": "Guedel Stage Explorer (TPD p815-816)",
+        "title": "Guedel Stage Explorer (TPD4 p878-879)",
         "types": [
             {"name": "Stage 1", "badge": "Analgesia", "hemodynamics": "Conscious", "summary": "Dream like; short procedures only."},
             {"name": "Stage 2", "badge": "Delirium", "hemodynamics": "Jerky Breathing", "summary": "Struggles, vomits; no stimulus."},
@@ -2130,7 +2130,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "hosp_ch68_agents": {
-        "title": "Anesthetic Agent Explorer (TPD p816-818)",
+        "title": "Anesthetic Agent Explorer (TPD4 p879-881)",
         "types": [
             {"name": "Nitrous Oxide", "badge": "Gas", "hemodynamics": "MAC 105 Percent", "summary": "Carrier and adjuvant."},
             {"name": "Halothane", "badge": "Volatile", "hemodynamics": "2-4 Percent, Then 0.5-1", "summary": "Depresses the heart."},
@@ -2141,7 +2141,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "hosp_ch68_premedication": {
-        "title": "Premedication Explorer (TPD p812)",
+        "title": "Premedication Explorer (TPD4 p875)",
         "types": [
             {"name": "Morphine", "badge": "10 mg IM", "hemodynamics": "Opioid", "summary": "Calm and analgesia."},
             {"name": "Diazepam", "badge": "5-10 mg Oral", "hemodynamics": "Antianxiety", "summary": "Smooth induction."},
@@ -5825,28 +5825,28 @@ SPOTTER_HOTSPOTS = [
         "title": "Bands of Color on Permanent Incisors",
         "clue": "The permanent incisors, canines and first premolars are stained after a medicine taken in early childhood.",
         "diagnosis": "Tetracycline staining.",
-        "viva_pearl": "Give it only from 8 years (TPD p821, p823)."
+        "viva_pearl": "Give it only from 8 years (TPD4 p884-885)."
     },
     {
         "id": "spot_ch68_stare",
         "title": "Hard Stare Under the Mask",
         "clue": "During nitrous oxide sedation the eyes become fixed in a hard stare and the pupils widen.",
         "diagnosis": "Sedation too deep, approaching excitation.",
-        "viva_pearl": "Reduce the N2O to O2 ratio; talk to and touch the patient (TPD p816)."
+        "viva_pearl": "Reduce the N2O to O2 ratio; talk to and touch the patient (TPD4 p879)."
     },
     {
         "id": "spot_ch68_ketamine",
         "title": "Eyes Open, No Pain",
         "clue": "A child lies with open eyes and moving limbs, breathes well, and feels nothing.",
         "diagnosis": "Dissociative anesthesia by ketamine.",
-        "viva_pearl": "1 to 3 mg/kg IV or 5 mg/kg IM (TPD p818)."
+        "viva_pearl": "1 to 3 mg/kg IV or 5 mg/kg IM (TPD4 p881)."
     },
     {
         "id": "spot_ch68_struggle",
         "title": "Shouting on the Table",
         "clue": "After losing consciousness on ether the patient shouts, clenches the jaws and holds the breath.",
         "diagnosis": "Stage of delirium.",
-        "viva_pearl": "No stimulus; deepen quickly (TPD p815-816)."
+        "viva_pearl": "No stimulus; deepen quickly (TPD4 p878-879)."
     },
     {
         "id": "spot_ch67_infant",
@@ -8089,7 +8089,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch69_rules",
-        "title": "Clark versus Fried: Both Divide by 150 (TPD p821-822)",
+        "title": "Clark versus Fried: Both Divide by 150 (TPD4 p884)",
         "table": [
             ["Top figure", "Clark: weight in pounds", "Fried: age in months"],
             ["Used for", "Clark: any child", "Fried: under one year"]
@@ -8112,7 +8112,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch68_iv",
-        "title": "Thiopentone versus Propofol (TPD p817-818)",
+        "title": "Thiopentone versus Propofol (TPD4 p880-881)",
         "table": [
             ["Dose", "Thiopentone: 3-5 mg/kg", "Propofol: 2 mg/kg"],
             ["Strength", "Thiopentone: 2.5 percent", "Propofol: 1 percent"],
@@ -8121,7 +8121,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch68_stage",
-        "title": "Stage 1 versus Stage 2 (TPD p815)",
+        "title": "Stage 1 versus Stage 2 (TPD4 p879)",
         "table": [
             ["Mind", "Stage 1: conscious", "Stage 2: unconscious"],
             ["Breathing", "Stage 1: normal", "Stage 2: jerky"]
@@ -8129,7 +8129,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch68_consent",
-        "title": "Specific versus Blanket Consent (TPD p813)",
+        "title": "Specific versus Blanket Consent (TPD4 p877)",
         "table": [
             ["Names teeth", "Specific: yes", "Blanket: no"],
             ["Accepted", "Specific: always", "Blanket: only for agreed EUA"]

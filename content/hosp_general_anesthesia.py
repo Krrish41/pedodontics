@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """
 Pedodontics Pro - Section 13: Hospital Dentistry
-Chapter 68: General Anesthesia in Pediatric Dentistry
-Source: TPD Reference Ch 68 (PDF p811-819). TOP Reference covers general anesthesia inside its
+Chapter 68: Principles of General Anesthesia
+Source: TPD4 Reference Ch 68 (PDF p874-882). TOP Reference covers general anesthesia inside its
 sedation chapter 4.4 (PDF p167-174); that text is in the Chapter 22 module of this portal
 (behav_ch22_general_anesthesia), so only the points where the two books differ are repeated here.
 
@@ -25,12 +25,12 @@ CHAPTERS = [
         "category": "Hospital Dentistry and Drugs",
         "reading_time": "11 min read",
         "key_points": [
-            "General anesthesia is a controlled state of unconsciousness with loss of protective reflexes, including the ability to maintain an airway independently (TPD Reference, p811).",
-            "Four cardinal features: loss of all sensations, sleep and amnesia, immobility and muscle relaxation, abolition of reflexes (TPD Reference, p811).",
-            "Wells picked up nitrous oxide in 1844; Morton used ether in 1846; thiopentone came in 1935 (TPD Reference, p811).",
-            "Contraindicated in a healthy, cooperative patient with minimal dental needs (TPD Reference, p812).",
-            "Preanesthetic medication makes anesthesia more pleasant and safe (TPD Reference, p811).",
-            "Atropine 0.6 mg reduces secretions; ranitidine 150 mg raises the safety of the stomach contents (TPD Reference, p812).",
+            "General anesthesia is a controlled state of unconsciousness with loss of protective reflexes, including the ability to maintain an airway independently (TPD4 Reference, p874).",
+            "Four cardinal features: loss of all sensations, sleep and amnesia, immobility and muscle relaxation, abolition of reflexes (TPD4 Reference, p874).",
+            "Wells picked up nitrous oxide in 1844; Morton used ether in 1846; thiopentone came in 1935 (TPD4 Reference, p874).",
+            "Contraindicated in a healthy, cooperative patient with minimal dental needs (TPD4 Reference, p875).",
+            "Preanesthetic medication makes anesthesia more pleasant and safe (TPD4 Reference, p874).",
+            "Atropine 0.6 mg reduces secretions; ranitidine 150 mg raises the safety of the stomach contents (TPD4 Reference, p875).",
             "TOP uses weight based atropine for children, 0.02 mg/kg (TOP Reference, p170)."
         ],
         "clinical_pearl": "General anesthesia treats the behavior for one morning only. It is justified by the amount of treatment and the child's inability to accept it awake, never by convenience (last clause is extra).",
@@ -38,24 +38,24 @@ CHAPTERS = [
             {
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define general anesthesia and give its indications, contraindications and goals (questionnaire item 2, *TPD Reference, p819*).
+* **Long Essay (15 Marks):** Define general anesthesia and give its indications, contraindications and goals (questionnaire item 2, *TPD4 Reference, p882*).
 * **Short Notes (5 Marks each):** (a) What is preanesthetic medication? (item 1); (b) Properties of an ideal anesthetic; (c) History of general anesthesia.
 * **Brief Answers (2 Marks each):** (1) Four cardinal features; (2) Two contraindications; (3) Atropine in premedication; (4) Who first used ether? (5) Use of H2 blockers before anesthesia.
 
-### Formal Verbatim Definitions *(TPD Reference, p811)*
+### Formal Verbatim Definitions *(TPD4 Reference, p874)*
 > **General anesthesia:** "General anesthesia is defined as a controlled state of unconsciousness accompanied by a loss of protective reflexes, including the ability to maintain an airway independently and respond purposefully to physical stimulation or verbal command."
 
 > **Preanesthetic medication:** "It refers to the use of drugs before anesthesia to make it more pleasant and safe."
 
-### Four Overlapping Categories of Pain Control *(TPD Reference, p811)*
+### Four Overlapping Categories of Pain Control *(TPD4 Reference, p874)*
 Behavioral techniques; local anesthesia (LA); conscious sedation; general anesthesia (GA).
 
 ### Setting
-GA is sometimes necessary to provide quality dental care for the child. Depending on the patient it can be done in a hospital or an ambulatory setting, including the dental office *(TPD p811)*. The procedure section of the same chapter says it must be in a **hospital setting with critical care facilities** *(TPD p814)*."""
+GA is sometimes necessary to provide quality dental care for the child. Depending on the patient it can be done in a hospital or an ambulatory setting, including the dental office *(TPD4 p874)*. The procedure section of the same chapter says it must be in a **hospital setting with critical care facilities** *(TPD4 p877)*."""
             },
             {
                 "title": "2. History",
-                "content": """*(TPD Reference, p811)*
+                "content": """*(TPD4 Reference, p874)*
 
 | Time | Event |
 | :--- | :--- |
@@ -66,20 +66,20 @@ GA is sometimes necessary to provide quality dental care for the child. Dependin
             },
             {
                 "title": "3. Cardinal Features, Ideal Properties and Objectives",
-                "content": """### Cardinal Features *(TPD Reference, p811)*
+                "content": """### Cardinal Features *(TPD4 Reference, p874)*
 1. Loss of all sensations, especially **pain**.
 2. **Sleep** (unconsciousness) and **amnesia**.
 3. **Immobility** and muscle relaxation.
 4. Abolition of somatic and autonomic **reflexes**.
 
-### Properties of an Ideal Anesthetic *(TPD Reference, p811-812)*
+### Properties of an Ideal Anesthetic *(TPD4 Reference, p874-875)*
 | For | Properties |
 | :--- | :--- |
 | **Patient** | Pleasant; nonirritating; no nausea or vomiting; fast induction and recovery with no after effects |
 | **Surgeon** | Adequate analgesia, immobility and muscle relaxation; noninflammable and nonexplosive, so that electric cautery may be used |
 | **Anesthetist** | Easy, controllable and versatile administration; wide margin of safety, no effect on heart, liver and other organs; potent, so that low concentrations are needed and oxygenation does not suffer; rapid adjustments in depth; cheap, stable and easily stored |
 
-### Objectives *(TPD Reference, p811)*
+### Objectives *(TPD4 Reference, p875)*
 1. Provide safe, efficient and effective dental care.
 2. Eliminate anxiety.
 3. Reduce untoward movement and reaction to dental treatment.
@@ -88,9 +88,9 @@ GA is sometimes necessary to provide quality dental care for the child. Dependin
             },
             {
                 "title": "4. Indications and Contraindications",
-                "content": """Consider the need to diagnose and treat, and the safety of the patient, practitioner and staff. Weigh alternative behavioral guidance modalities, the dental needs, and the emotional and medical status *(TPD Reference, p812)*.
+                "content": """Consider the need to diagnose and treat, and the safety of the patient, practitioner and staff. Weigh alternative behavioral guidance modalities, the dental needs, and the emotional and medical status *(TPD4 Reference, p875)*.
 
-### Indications *(TPD Reference, p812)*
+### Indications *(TPD4 Reference, p875)*
 1. Patients who cannot cooperate due to lack of psychological or emotional maturity, or mental, physical or medical disability.
 2. Local anesthesia is **ineffective** because of acute infection, anatomic variations or allergy.
 3. The extremely uncooperative, fearful, anxious or uncommunicative child or adolescent.
@@ -98,7 +98,7 @@ GA is sometimes necessary to provide quality dental care for the child. Dependin
 5. GA may protect the developing **psyche** or reduce medical risk.
 6. Immediate, comprehensive oral or dental care is required.
 
-### Contraindications *(TPD Reference, p812)*
+### Contraindications *(TPD4 Reference, p875)*
 1. A **healthy, cooperative** patient with minimal dental needs.
 2. Predisposing medical conditions which make GA inadvisable.
 
@@ -106,7 +106,7 @@ GA is sometimes necessary to provide quality dental care for the child. Dependin
             },
             {
                 "title": "5. Preanesthetic Medication",
-                "content": """### Aims and Objectives *(TPD Reference, p811)*
+                "content": """### Aims and Objectives *(TPD4 Reference, p874)*
 1. Relieve anxiety and apprehension; facilitate smooth induction.
 2. **Amnesia** for pre- and postoperative events.
 3. Supplement the analgesic action of anesthetics.
@@ -114,7 +114,7 @@ GA is sometimes necessary to provide quality dental care for the child. Dependin
 5. **Antiemetic** effect extending into the postoperative period.
 6. Decrease **acidity and volume of gastric juice**, so it is less damaging if aspirated.
 
-### Table 68.1: Drugs *(TPD Reference, p812; read from the page image)*
+### Table 68.1: Drugs *(TPD4 Reference, p875; read from the page image)*
 | Drug | Dosage | Route | Uses | Disadvantages |
 | :--- | :--- | :--- | :--- | :--- |
 | **Opioids** | Morphine 10 mg; pethidine 50-100 mg | Intramuscular | Allay anxiety; pre- and postoperative analgesia; smoothen induction; reduce the dose of anesthetic; supplement poor analgesics; reduce postoperative restlessness | Depressed respiration; fall in blood pressure during anesthesia; lack of amnesia; flushing; delayed gastric emptying; biliary spasm |
@@ -130,11 +130,11 @@ GA is sometimes necessary to provide quality dental care for the child. Dependin
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **1844 Wells, 1846 Morton, 1935 thiopentone** *(TPD p811)*.
-* **Catch question:** were they physicians? Both Wells and Morton were dentists *(TPD p811)*.
-* **Catch question:** which single phrase separates GA from sedation? Loss of the ability to maintain an airway independently *(TPD p811)*.
-* **Catch question:** why ranitidine before surgery? Aspirated juice does less damage *(TPD p811-812)*.
-* **Catch question:** is a fearful child with one small cavity a case for GA? Minimal needs in a cooperative child are a contraindication; try behavior guidance first *(TPD p812)*."""
+                "content": """* **1844 Wells, 1846 Morton, 1935 thiopentone** *(TPD4 p874)*.
+* **Catch question:** were they physicians? Both Wells and Morton were dentists *(TPD4 p874)*.
+* **Catch question:** which single phrase separates GA from sedation? Loss of the ability to maintain an airway independently *(TPD4 p874)*.
+* **Catch question:** why ranitidine before surgery? Aspirated juice does less damage *(TPD4 p874-875)*.
+* **Catch question:** is a fearful child with one small cavity a case for GA? Minimal needs in a cooperative child are a contraindication; try behavior guidance first *(TPD4 p875)*."""
             },
             {
                 "title": "7. Must-Draw Diagram: Four Pillars and Six Premedicants",
@@ -143,8 +143,8 @@ GA is sometimes necessary to provide quality dental care for the child. Dependin
         ],
         "comparisons": [
             {
-                "title": "Indications in the Two Books (TPD p812; TOP p167)",
-                "headers": ["Feature", "TPD Reference", "TOP Reference"],
+                "title": "Indications in the Two Books (TPD4 p875; TOP p167)",
+                "headers": ["Feature", "TPD4 Reference", "TOP Reference"],
                 "rows": [
                     ["Cannot cooperate, disabled", "Yes", "Yes"],
                     ["LA not effective or allergy", "Yes, also anatomic variations", "Yes"],
@@ -154,7 +154,7 @@ GA is sometimes necessary to provide quality dental care for the child. Dependin
                 ]
             },
             {
-                "title": "Opioids versus Anticholinergics versus H2 Blockers in Premedication (TPD p812)",
+                "title": "Opioids versus Anticholinergics versus H2 Blockers in Premedication (TPD4 p875)",
                 "headers": ["Feature", "Opioids", "Anticholinergics", "H2 blockers"],
                 "rows": [
                     ["Example", "Morphine 10 mg", "Atropine 0.6 mg", "Ranitidine 150 mg"],
@@ -165,21 +165,21 @@ GA is sometimes necessary to provide quality dental care for the child. Dependin
         ],
         "must_draw": "Four pillars of general anesthesia (no pain, sleep and amnesia, no movement, no reflexes) with a table of the six premedicant groups, one drug and one purpose each.",
         "viva_questions": [
-            "Define general anesthesia. (Answer: A controlled state of unconsciousness accompanied by a loss of protective reflexes, including the ability to maintain an airway independently and respond purposefully to physical stimulation or verbal command [TPD p811].)",
-            "Four cardinal features? (Answer: Loss of sensation, sleep and amnesia, immobility and relaxation, abolition of reflexes [TPD p811].)",
-            "Who first thought of nitrous oxide for dental pain? (Answer: Horace Wells, 1844 [TPD p811].)",
-            "First dentist to use ether? (Answer: Morton, 1846 [TPD p811].)",
-            "First IV anesthetic? (Answer: Thiopentone, 1935 [TPD p811].)",
-            "Define preanesthetic medication. (Answer: Use of drugs before anesthesia to make it more pleasant and safe [TPD p811].)",
-            "Why should an anesthetic be noninflammable? (Answer: So that electric cautery may be used [TPD p812].)",
-            "Why should it be potent? (Answer: Low concentrations are enough, so oxygenation does not suffer [TPD p812].)",
-            "Three reasons local anesthesia may be ineffective? (Answer: Acute infection, anatomic variations, allergy [TPD p812].)",
-            "Two contraindications of GA? (Answer: Healthy cooperative patient with minimal needs; medical conditions that make it inadvisable [TPD p812].)",
-            "Purpose of atropine? (Answer: To reduce salivary and bronchial secretions [TPD p812].)",
+            "Define general anesthesia. (Answer: A controlled state of unconsciousness accompanied by a loss of protective reflexes, including the ability to maintain an airway independently and respond purposefully to physical stimulation or verbal command [TPD4 p874].)",
+            "Four cardinal features? (Answer: Loss of sensation, sleep and amnesia, immobility and relaxation, abolition of reflexes [TPD4 p874].)",
+            "Who first thought of nitrous oxide for dental pain? (Answer: Horace Wells, 1844 [TPD4 p874].)",
+            "First dentist to use ether? (Answer: Morton, 1846 [TPD4 p874].)",
+            "First IV anesthetic? (Answer: Thiopentone, 1935 [TPD4 p874].)",
+            "Define preanesthetic medication. (Answer: Use of drugs before anesthesia to make it more pleasant and safe [TPD4 p874].)",
+            "Why should an anesthetic be noninflammable? (Answer: So that electric cautery may be used [TPD4 p875].)",
+            "Why should it be potent? (Answer: Low concentrations are enough, so oxygenation does not suffer [TPD4 p875].)",
+            "Three reasons local anesthesia may be ineffective? (Answer: Acute infection, anatomic variations, allergy [TPD4 p875].)",
+            "Two contraindications of GA? (Answer: Healthy cooperative patient with minimal needs; medical conditions that make it inadvisable [TPD4 p875].)",
+            "Purpose of atropine? (Answer: To reduce salivary and bronchial secretions [TPD4 p875].)",
             "Child dose of atropine? (Answer: 0.02 mg/kg [TOP p170].)",
-            "Disadvantage of opioid premedication? (Answer: Depressed respiration, fall in blood pressure, delayed gastric emptying [TPD p812].)",
-            "Side effect of metoclopramide? (Answer: Extrapyramidal effects and motor restlessness [TPD p812].)",
-            "Which drug lowers gastric acidity? (Answer: Ranitidine 150 mg [TPD p812].)"
+            "Disadvantage of opioid premedication? (Answer: Depressed respiration, fall in blood pressure, delayed gastric emptying [TPD4 p875].)",
+            "Side effect of metoclopramide? (Answer: Extrapyramidal effects and motor restlessness [TPD4 p875].)",
+            "Which drug lowers gastric acidity? (Answer: Ranitidine 150 mg [TPD4 p875].)"
         ]
     },
 
@@ -193,28 +193,28 @@ GA is sometimes necessary to provide quality dental care for the child. Dependin
         "category": "Hospital Dentistry and Drugs",
         "reading_time": "12 min read",
         "key_points": [
-            "Order: explain risk, plan treatment, consent, assess, set up, anesthetize, work, monitor, discharge (TPD Reference, p819).",
-            "All treatment is completed under a single general anesthetic (TPD Reference, p813).",
-            "Specific written consent at planning, updated on the day of operation; blanket consent is inadequate (TPD Reference, p813).",
-            "A minimum of three individuals must be present (TPD Reference, p814).",
-            "Monitor oxygenation, ventilation, circulation and temperature (TPD Reference, p814).",
-            "End-tidal CO2 is monitored continuously in the intubated patient (TPD Reference, p815).",
-            "For 24 hours the child does nothing potentially dangerous (TPD Reference, p815)."
+            "Order: explain risk, plan treatment, consent, assess, set up, anesthetize, work, monitor, discharge (TPD4 Reference, p882).",
+            "All treatment is completed under a single general anesthetic (TPD4 Reference, p876).",
+            "Specific written consent at planning, updated on the day of operation; blanket consent is inadequate (TPD4 Reference, p877).",
+            "A minimum of three individuals must be present (TPD4 Reference, p877).",
+            "Monitor oxygenation, ventilation, circulation and temperature (TPD4 Reference, p878).",
+            "End-tidal CO2 is monitored continuously in the intubated patient (TPD4 Reference, p878).",
+            "For 24 hours the child does nothing potentially dangerous (TPD4 Reference, p878)."
         ],
         "clinical_pearl": "Plan as if there will never be a second anesthetic: every extraction, restoration and pulp therapy the child needs goes on one list, and the parent signs for that list.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain in detail the procedure for general anesthesia (questionnaire item 3, *TPD Reference, p819*).
+* **Long Essay (15 Marks):** Explain in detail the procedure for general anesthesia (questionnaire item 3, *TPD4 Reference, p882*).
 * **Short Notes (5 Marks each):** (a) Consent for general anesthesia; (b) Monitoring during general anesthesia; (c) Discharge advice to parents; (d) Care pathway for a child who needs extractions under GA.
 * **Brief Answers (2 Marks each):** (1) Minimum number of persons; (2) What is EUA? (3) Four parameters monitored; (4) When may fluids be given? (5) What is 4-handed dentistry used for here?
 
-The procedure follows the **American Dental Association, October 2012** guidelines *(TPD Reference, p812)*."""
+The procedure follows the **American Dental Association, October 2012** guidelines *(TPD4 Reference, p876)*."""
             },
             {
                 "title": "2. A Suggested Care Pathway",
-                "content": """*(Flowchart on TPD Reference, p813; read from the page image)*
+                "content": """*(Flowchart on TPD4 Reference, p876; read from the page image)*
 
 | Step | Who and where | What is done |
 | :--- | :--- | :--- |
@@ -227,22 +227,22 @@ The procedure follows the **American Dental Association, October 2012** guidelin
             },
             {
                 "title": "3. Before the Operation",
-                "content": """### Explanation of Risk *(TPD Reference, p812-813)*
+                "content": """### Explanation of Risk *(TPD4 Reference, p875-876)*
 * Tell the parents that the anesthetic is given **not by a dentist but by an anesthetic consultant** with specialist training in pediatric anesthesia.
 * Explain the potentially serious nature to the parents and, where appropriate, the patient.
 * There is a small but real risk of a catastrophe. The dental and anesthetic teams agree how and when risk is explained and documented.
 
-### Treatment Planning *(TPD Reference, p813)*
+### Treatment Planning *(TPD4 Reference, p876)*
 * **All the treatment under a single GA:** extraction, restoration and pulp therapies in one go.
 * Extracting only the most grossly carious or symptomatic teeth, and leaving restorable teeth for later visits under LA, is to be **deprecated**.
 
-### Consent *(TPD Reference, p813-814)*
+### Consent *(TPD4 Reference, p876-877)*
 * **Specific written consent** at treatment planning, **updated on the day** of operation; this gives a period of reflection.
 * Make sure the parent understands whether **primary teeth, permanent teeth or both** are included.
 * A **blanket consent** such as "restorations and extractions as necessary" is inadequate.
 * **Exception:** an examination under anesthesia (**EUA**) is needed before planning can be completed. Explain that the number of fillings and extractions can then be decided only when the child is anesthetized, by the operating clinician.
 
-### Preoperative Assessment *(TPD Reference, p814)*
+### Preoperative Assessment *(TPD4 Reference, p877)*
 * Ideally on a **separate day** from the GA: time to explain, to assess the parents' understanding, and for them to think and ask questions.
 * **Baseline vital signs**, unless behavior prohibits.
 * Focused physical evaluation.
@@ -252,7 +252,7 @@ The procedure follows the **American Dental Association, October 2012** guidelin
             },
             {
                 "title": "4. Setting, Team and Anesthetic Procedure",
-                "content": """*(TPD Reference, p814)*
+                "content": """*(TPD4 Reference, p877)*
 
 * **Setting:** a hospital setting with adequate critical care facilities, monitoring devices and postoperative care. Figures 68.1 and 68.2 show a modular operation theater and an anesthesia work station.
 * **Teamwork:** airway management, pain control, medical conditions, blood loss and duration are a **shared responsibility**. Communication with the anesthetist is the key.
@@ -263,7 +263,7 @@ The procedure follows the **American Dental Association, October 2012** guidelin
 
 * If the same person gives the anesthetic and does the dental procedure, one additional trained member must be designated for **patient monitoring**.
 
-[NOTE] Page 812 tells parents that a consultant anesthetist, not a dentist, gives the anesthetic; page 814 (ADA text) allows a qualified dentist. The first follows British guidance and the second American (reading added).
+[NOTE] Page 876 tells parents that a consultant anesthetist, not a dentist, gives the anesthetic; page 877 (ADA text) allows a qualified dentist. The first follows British guidance and the second American (reading added).
 
 ### Anesthetic Procedure and Clinical Effectiveness
 * Follow the prescribed standards for dental general anesthesia; check the equipment and monitors beforehand.
@@ -271,9 +271,9 @@ The procedure follows the **American Dental Association, October 2012** guidelin
             },
             {
                 "title": "5. Monitoring",
-                "content": """The qualified dentist giving the anesthetic stays in the operatory until the **recovery** criteria are met, and in the facility until the patient is **discharged** *(TPD Reference, p814)*.
+                "content": """The qualified dentist giving the anesthetic stays in the operatory until the **recovery** criteria are met, and in the facility until the patient is **discharged** *(TPD4 Reference, p878)*.
 
-| Parameter | How it is monitored *(TPD Reference, p814-815)* |
+| Parameter | How it is monitored *(TPD4 Reference, p877-878)* |
 | :--- | :--- |
 | **Oxygenation** | Color of mucosa, skin or blood continually; oxygen saturation continuously by **pulse oximetry** |
 | **Ventilation, intubated** | **End-tidal CO2** continuously |
@@ -284,14 +284,14 @@ The procedure follows the **American Dental Association, October 2012** guidelin
             },
             {
                 "title": "6. Discharge and Advice to Parents",
-                "content": """### Discharge *(TPD Reference, p815)*
+                "content": """### Discharge *(TPD4 Reference, p878)*
 * Shared responsibility of the dentist, the anesthetist and the recovery nursing staff.
 * After **five hours**: small sips of plain water, then sweet drinks. **No aerated drinks for 24 hours.** (*TOP Reference, p173:* clear fluids at least 3 hours after the procedure.)
 * Analgesics and antibiotics of choice; IV fluid maintenance.
 * Monitor pulse, blood pressure, respiration and saturation.
 * Verbal and written postoperative instructions.
 
-### Table 68.2: Discharge Advice for Parents *(TPD Reference, p815)*
+### Table 68.2: Discharge Advice for Parents *(TPD4 Reference, p878)*
 **Ready to go home** when the child can walk steadily around the ward, is reasonably comfortable, is not feeling sick, and is drinking water or juice and holding it down.
 
 | Heading | Advice |
@@ -306,12 +306,12 @@ The procedure follows the **American Dental Association, October 2012** guidelin
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Three persons, four parameters** *(TPD p814)*.
-* **5 hours** for water, **24 hours** without aerated drinks *(TPD p815)*.
-* **10 and 30 minutes:** pressure, then call for help *(TPD p815)*.
-* **Catch question:** when is blanket consent acceptable? Only for an agreed examination under anesthesia *(TPD p813)*.
-* **Catch question:** which machine shows that the tube is in the lungs and air is moving? End-tidal CO2 *(TPD p815; reason added)*.
-* **Catch question:** why watch temperature? Malignant hyperthermia *(TPD p815)*."""
+                "content": """* **Three persons, four parameters** *(TPD4 p877-878)*.
+* **5 hours** for water, **24 hours** without aerated drinks *(TPD4 p878)*.
+* **10 and 30 minutes:** pressure, then call for help *(TPD4 p878)*.
+* **Catch question:** when is blanket consent acceptable? Only for an agreed examination under anesthesia *(TPD4 p877)*.
+* **Catch question:** which machine shows that the tube is in the lungs and air is moving? End-tidal CO2 *(TPD4 p878; reason added)*.
+* **Catch question:** why watch temperature? Malignant hyperthermia *(TPD4 p878)*."""
             },
             {
                 "title": "8. Must-Draw Diagram: Care Pathway",
@@ -320,7 +320,7 @@ The procedure follows the **American Dental Association, October 2012** guidelin
         ],
         "comparisons": [
             {
-                "title": "Specific Consent versus Blanket Consent (TPD p813)",
+                "title": "Specific Consent versus Blanket Consent (TPD4 p877)",
                 "headers": ["Feature", "Specific written consent", "Blanket consent"],
                 "rows": [
                     ["Wording", "Names the treatment and the teeth", "Restorations and extractions as necessary"],
@@ -329,8 +329,8 @@ The procedure follows the **American Dental Association, October 2012** guidelin
                 ]
             },
             {
-                "title": "Fluids after General Anesthesia in the Two Books (TPD p815; TOP p173)",
-                "headers": ["Feature", "TPD Reference", "TOP Reference"],
+                "title": "Fluids after General Anesthesia in the Two Books (TPD4 p878; TOP p173)",
+                "headers": ["Feature", "TPD4 Reference", "TOP Reference"],
                 "rows": [
                     ["First fluid", "Sips of plain water", "Clear fluids"],
                     ["Time", "Usually after 5 hours", "At least 3 hours"],
@@ -340,21 +340,21 @@ The procedure follows the **American Dental Association, October 2012** guidelin
         ],
         "must_draw": "Care pathway from referring dentist to assessment to hospital with its three outcomes, and a child on the table with oximeter, end-tidal CO2, ECG with blood pressure, and thermometer.",
         "viva_questions": [
-            "Which guidelines does the procedure follow? (Answer: American Dental Association, October 2012 [TPD p812].)",
-            "How many general anesthetics should complete the treatment? (Answer: One [TPD p813].)",
-            "When is consent obtained? (Answer: At treatment planning, and updated on the day of operation [TPD p813].)",
-            "Why is a blanket consent inadequate? (Answer: The parent must know what is planned and which teeth, unless an EUA has been agreed [TPD p813].)",
-            "What is EUA? (Answer: Examination under anesthesia [TPD p813].)",
-            "Why is assessment done on a separate day? (Answer: Time to explain, assess understanding and answer questions [TPD p814].)",
-            "Minimum personnel? (Answer: Three: one qualified to give the anesthetic and two BLS certified [TPD p814].)",
-            "Four parameters monitored? (Answer: Oxygenation, ventilation, circulation, temperature [TPD p814].)",
-            "How is oxygenation monitored? (Answer: Color of mucosa, skin or blood, and pulse oximetry [TPD p814].)",
-            "How is ventilation monitored in an intubated patient? (Answer: End-tidal CO2 continuously [TPD p815].)",
-            "Why must temperature be monitored? (Answer: Risk of malignant hyperthermia with triggering agents [TPD p815].)",
-            "When are fluids started? (Answer: Usually after five hours [TPD p815]; at least 3 hours in TOP [p173].)",
-            "Which drinks are avoided for 24 hours? (Answer: Aerated drinks [TPD p815].)",
-            "When can the child go home? (Answer: Walks steadily, is comfortable, not sick, and keeps drinks down [TPD p815].)",
-            "Advice for bleeding at home? (Answer: Bite on moist gauze for 10 minutes; seek help if not controlled after about 30 minutes [TPD p815].)"
+            "Which guidelines does the procedure follow? (Answer: American Dental Association, October 2012 [TPD4 p876].)",
+            "How many general anesthetics should complete the treatment? (Answer: One [TPD4 p876].)",
+            "When is consent obtained? (Answer: At treatment planning, and updated on the day of operation [TPD4 p877].)",
+            "Why is a blanket consent inadequate? (Answer: The parent must know what is planned and which teeth, unless an EUA has been agreed [TPD4 p877].)",
+            "What is EUA? (Answer: Examination under anesthesia [TPD4 p877].)",
+            "Why is assessment done on a separate day? (Answer: Time to explain, assess understanding and answer questions [TPD4 p877].)",
+            "Minimum personnel? (Answer: Three: one qualified to give the anesthetic and two BLS certified [TPD4 p877].)",
+            "Four parameters monitored? (Answer: Oxygenation, ventilation, circulation, temperature [TPD4 p878].)",
+            "How is oxygenation monitored? (Answer: Color of mucosa, skin or blood, and pulse oximetry [TPD4 p878].)",
+            "How is ventilation monitored in an intubated patient? (Answer: End-tidal CO2 continuously [TPD4 p878].)",
+            "Why must temperature be monitored? (Answer: Risk of malignant hyperthermia with triggering agents [TPD4 p878].)",
+            "When are fluids started? (Answer: Usually after five hours [TPD4 p878]; at least 3 hours in TOP [p173].)",
+            "Which drinks are avoided for 24 hours? (Answer: Aerated drinks [TPD4 p878].)",
+            "When can the child go home? (Answer: Walks steadily, is comfortable, not sick, and keeps drinks down [TPD4 p878].)",
+            "Advice for bleeding at home? (Answer: Bite on moist gauze for 10 minutes; seek help if not controlled after about 30 minutes [TPD4 p878].)"
         ]
     },
 
@@ -368,28 +368,28 @@ The procedure follows the **American Dental Association, October 2012** guidelin
         "category": "Hospital Dentistry and Drugs",
         "reading_time": "7 min read",
         "key_points": [
-            "Guedel (1920) described four stages with ether (TPD Reference, p815).",
-            "Stage 1 analgesia; stage 2 delirium; stage 3 surgical anesthesia with four planes; stage 4 medullary paralysis (TPD Reference, p815-816).",
-            "No stimulus or operation in the stage of delirium (TPD Reference, p816).",
-            "Planes: roving eyeballs; loss of corneal and laryngeal reflexes; pupils dilate; intercostal paralysis (TPD Reference, p816).",
-            "Depression of the CNS is irregularly descending: higher functions are lost first (TPD Reference, p815).",
-            "During anesthesia: respiratory depression, arrhythmia, aspiration, laryngospasm. After: vomiting, sedation, pneumonia, organ toxicity (TPD Reference, p818)."
+            "Guedel (1920) described four stages with ether (TPD4 Reference, p878).",
+            "Stage 1 analgesia; stage 2 delirium; stage 3 surgical anesthesia with four planes; stage 4 medullary paralysis (TPD4 Reference, p878-879).",
+            "No stimulus or operation in the stage of delirium (TPD4 Reference, p879).",
+            "Planes: roving eyeballs; loss of corneal and laryngeal reflexes; pupils dilate; intercostal paralysis (TPD4 Reference, p879).",
+            "Depression of the CNS is irregularly descending: higher functions are lost first (TPD4 Reference, p878).",
+            "During anesthesia: respiratory depression, arrhythmia, aspiration, laryngospasm. After: vomiting, sedation, pneumonia, organ toxicity (TPD4 Reference, p881)."
         ],
         "clinical_pearl": "Watch the eyes: they rove, then fix, then the pupil widens. A wide pupil with belly breathing means the patient is too deep.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Principle",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Short Notes (5 Marks each):** (a) What are the stages of anesthesia? (questionnaire item 4, *TPD Reference, p819*); (b) Describe the complications of general anesthesia (item 6); (c) Planes of surgical anesthesia.
+* **Short Notes (5 Marks each):** (a) What are the stages of anesthesia? (questionnaire item 4, *TPD4 Reference, p882*); (b) Describe the complications of general anesthesia (item 6); (c) Planes of surgical anesthesia.
 * **Brief Answers (2 Marks each):** (1) Guedel; (2) Stage of delirium; (3) Sign that plane 1 has ended; (4) Medullary paralysis; (5) Acid pneumonitis.
 
-### Principle *(TPD Reference, p815)*
+### Principle *(TPD4 Reference, p878)*
 * General anesthetics cause an **irregularly descending depression of the CNS**: higher functions are lost first, then progressively lower areas of the brain.
 * **Guedel (1920)** described four stages with **ether**; the precise sequence differs with each anesthetic."""
             },
             {
                 "title": "2. The Four Stages",
-                "content": """*(TPD Reference, p815-816)*
+                "content": """*(TPD4 Reference, p878-879)*
 
 | Stage | From and to | Features | Use |
 | :--- | :--- | :--- | :--- |
@@ -398,7 +398,7 @@ The procedure follows the **American Dental Association, October 2012** guidelin
 | **3. Surgical anesthesia** | Onset of regular respiration to cessation of spontaneous breathing | Four planes, below | Operations |
 | **4. Medullary paralysis** | Cessation of breathing to failure of circulation and death | Pupil widely dilated, muscles totally flabby, pulse imperceptible, blood pressure very low | Never entered |
 
-### Planes of Stage 3 *(TPD Reference, p816)*
+### Planes of Stage 3 *(TPD4 Reference, p879)*
 | Plane | Sign |
 | :--- | :--- |
 | **1** | Roving eyeballs; ends when the eyes become **fixed** |
@@ -408,7 +408,7 @@ The procedure follows the **American Dental Association, October 2012** guidelin
             },
             {
                 "title": "3. Complications of General Anesthesia",
-                "content": """*(TPD Reference, p818)*
+                "content": """*(TPD4 Reference, p881)*
 
 | During anesthesia | After anesthesia |
 | :--- | :--- |
@@ -422,18 +422,18 @@ The procedure follows the **American Dental Association, October 2012** guidelin
 | Fire and explosion: rare now, because gases are noninflammable | |
 
 ### How Each Is Reduced *(linked from other parts of the chapter)*
-* **Secretions and aspiration:** atropine, ranitidine and fasting *(TPD p811-812, p814)*.
-* **Hypercarbia:** end-tidal CO2 monitoring *(TPD p815)*.
-* **Vomiting:** metoclopramide *(TPD p812)*.
-* **Persisting sedation:** the 24 hour safety advice *(TPD p815)*."""
+* **Secretions and aspiration:** atropine, ranitidine and fasting *(TPD4 p874-875, p877)*.
+* **Hypercarbia:** end-tidal CO2 monitoring *(TPD4 p878)*.
+* **Vomiting:** metoclopramide *(TPD4 p875)*.
+* **Persisting sedation:** the 24 hour safety advice *(TPD4 p878)*."""
             },
             {
                 "title": "4. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **1920, Guedel, ether, four stages, four planes** *(TPD p815-816)*.
-* **Catch question:** what divides stage 2 from stage 3? Regular respiration *(TPD p815-816)*.
-* **Catch question:** what divides stage 3 from stage 4? Breathing stops *(TPD p816)*.
-* **Catch question:** the pupil is dilated in which two stages? Delirium, by sympathetic stimulation, and deep anesthesia, by depression *(TPD p816)*.
-* **Catch question:** which stage did nitrous oxide sedation use? Stage 1, analgesia *(TPD p815-816)*."""
+                "content": """* **1920, Guedel, ether, four stages, four planes** *(TPD4 p878-879)*.
+* **Catch question:** what divides stage 2 from stage 3? Regular respiration *(TPD4 p878-879)*.
+* **Catch question:** what divides stage 3 from stage 4? Breathing stops *(TPD4 p879)*.
+* **Catch question:** the pupil is dilated in which two stages? Delirium, by sympathetic stimulation, and deep anesthesia, by depression *(TPD4 p879)*.
+* **Catch question:** which stage did nitrous oxide sedation use? Stage 1, analgesia *(TPD4 p878-879)*."""
             },
             {
                 "title": "5. Must-Draw Diagram: Guedel's Stages Chart",
@@ -442,7 +442,7 @@ The procedure follows the **American Dental Association, October 2012** guidelin
         ],
         "comparisons": [
             {
-                "title": "Stage of Analgesia versus Stage of Delirium (TPD p815-816)",
+                "title": "Stage of Analgesia versus Stage of Delirium (TPD4 p878-879)",
                 "headers": ["Feature", "Stage 1: analgesia", "Stage 2: delirium"],
                 "rows": [
                     ["Consciousness", "Present", "Lost"],
@@ -452,7 +452,7 @@ The procedure follows the **American Dental Association, October 2012** guidelin
                 ]
             },
             {
-                "title": "Complications During versus After Anesthesia (TPD p818)",
+                "title": "Complications During versus After Anesthesia (TPD4 p881)",
                 "headers": ["Feature", "During", "After"],
                 "rows": [
                     ["Lungs", "Depression, laryngospasm, aspiration", "Pneumonia, atelectasis"],
@@ -463,21 +463,21 @@ The procedure follows the **American Dental Association, October 2012** guidelin
         ],
         "must_draw": "Guedel's chart: four stages with stage 3 split into four planes; rows for breathing, eyeballs, pupil size and reflexes lost.",
         "viva_questions": [
-            "Who described the stages of anesthesia? (Answer: Guedel, 1920, with ether [TPD p815].)",
-            "Name the four stages. (Answer: Analgesia, delirium, surgical anesthesia, medullary paralysis [TPD p815-816].)",
-            "Which functions are lost first? (Answer: The higher functions [TPD p815].)",
-            "When does stage 1 end? (Answer: At loss of consciousness [TPD p815].)",
-            "What is stage 2? (Answer: From loss of consciousness to regular respiration, with excitement [TPD p815].)",
-            "Why is nothing done in stage 2? (Answer: Struggling, vomiting, breath holding and sympathetic stimulation [TPD p815-816].)",
-            "How is stage 2 shortened? (Answer: Rapid induction and appropriate premedication [TPD p816].)",
-            "Sign of plane 1? (Answer: Roving eyeballs, until they become fixed [TPD p816].)",
-            "Sign of plane 2? (Answer: Loss of corneal and laryngeal reflexes [TPD p816].)",
-            "Sign of plane 3? (Answer: Pupils start dilating and light reflex is lost [TPD p816].)",
-            "Sign of plane 4? (Answer: Intercostal paralysis with shallow abdominal respiration [TPD p816].)",
-            "Signs of medullary paralysis? (Answer: No breathing, wide pupil, flabby muscles, imperceptible pulse [TPD p816].)",
-            "What is acid pneumonitis? (Answer: Lung damage from aspiration of gastric contents [TPD p818].)",
-            "Two complications after anesthesia? (Answer: Nausea and vomiting; persisting sedation [TPD p818].)",
-            "Why are fires rare now? (Answer: Noninflammable gases are used [TPD p818].)"
+            "Who described the stages of anesthesia? (Answer: Guedel, 1920, with ether [TPD4 p878].)",
+            "Name the four stages. (Answer: Analgesia, delirium, surgical anesthesia, medullary paralysis [TPD4 p878-879].)",
+            "Which functions are lost first? (Answer: The higher functions [TPD4 p878].)",
+            "When does stage 1 end? (Answer: At loss of consciousness [TPD4 p879].)",
+            "What is stage 2? (Answer: From loss of consciousness to regular respiration, with excitement [TPD4 p879].)",
+            "Why is nothing done in stage 2? (Answer: Struggling, vomiting, breath holding and sympathetic stimulation [TPD4 p878-879].)",
+            "How is stage 2 shortened? (Answer: Rapid induction and appropriate premedication [TPD4 p879].)",
+            "Sign of plane 1? (Answer: Roving eyeballs, until they become fixed [TPD4 p879].)",
+            "Sign of plane 2? (Answer: Loss of corneal and laryngeal reflexes [TPD4 p879].)",
+            "Sign of plane 3? (Answer: Pupils start dilating and light reflex is lost [TPD4 p879].)",
+            "Sign of plane 4? (Answer: Intercostal paralysis with shallow abdominal respiration [TPD4 p879].)",
+            "Signs of medullary paralysis? (Answer: No breathing, wide pupil, flabby muscles, imperceptible pulse [TPD4 p879].)",
+            "What is acid pneumonitis? (Answer: Lung damage from aspiration of gastric contents [TPD4 p881].)",
+            "Two complications after anesthesia? (Answer: Nausea and vomiting; persisting sedation [TPD4 p881].)",
+            "Why are fires rare now? (Answer: Noninflammable gases are used [TPD4 p881].)"
         ]
     },
 
@@ -491,24 +491,24 @@ The procedure follows the **American Dental Association, October 2012** guidelin
         "category": "Hospital Dentistry and Drugs",
         "reading_time": "15 min read",
         "key_points": [
-            "Nitrous oxide: MAC 105 percent, so it cannot anesthetize alone at 1 atmosphere (TPD Reference, p816).",
-            "Usual mixture: 70 percent N2O, 25 to 30 percent O2 and 0.2 to 2 percent of a potent agent (TPD Reference, p817).",
-            "Halothane: induction 2 to 4 percent, maintenance 0.5 to 1 percent (TPD Reference, p817).",
-            "Thiopentone: 3 to 5 mg/kg IV as a 2.5 percent solution; unconscious in 15 to 20 seconds, awake in 6 to 10 minutes (TPD Reference, p817).",
-            "Propofol: 2 mg/kg bolus, 9 mg/kg/hr maintenance; it has superseded thiopentone (TPD Reference, p818).",
-            "Ketamine: dissociative anesthesia, 1 to 3 mg/kg IV or 5 mg/kg IM (TPD Reference, p818).",
-            "Inducing agents act in one arm-brain circulation time, about 11 seconds (TPD Reference, p817)."
+            "Nitrous oxide: MAC 105 percent, so it cannot anesthetize alone at 1 atmosphere (TPD4 Reference, p879).",
+            "Usual mixture: 70 percent N2O, 25 to 30 percent O2 and 0.2 to 2 percent of a potent agent (TPD4 Reference, p880).",
+            "Halothane: induction 2 to 4 percent, maintenance 0.5 to 1 percent (TPD4 Reference, p880).",
+            "Thiopentone: 3 to 5 mg/kg IV as a 2.5 percent solution; unconscious in 15 to 20 seconds, awake in 6 to 10 minutes (TPD4 Reference, p880).",
+            "Propofol: 2 mg/kg bolus, 9 mg/kg/hr maintenance; it has superseded thiopentone (TPD4 Reference, p881).",
+            "Ketamine: dissociative anesthesia, 1 to 3 mg/kg IV or 5 mg/kg IM (TPD4 Reference, p881).",
+            "Inducing agents act in one arm-brain circulation time, about 11 seconds (TPD4 Reference, p880)."
         ],
         "clinical_pearl": "Intravenous agents put the child to sleep, the vapor keeps the child asleep, the opioid takes the pain away, and nitrous oxide lets you use less of all of them.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Classification",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Write a note on drugs used for general anesthesia (questionnaire item 5, *TPD Reference, p819*).
+* **Long Essay (15 Marks):** Write a note on drugs used for general anesthesia (questionnaire item 5, *TPD4 Reference, p882*).
 * **Short Notes (5 Marks each):** (a) Propofol; (b) Ketamine and dissociative anesthesia; (c) Thiopentone sodium; (d) Clinical signs during nitrous oxide sedation; (e) Halothane.
 * **Brief Answers (2 Marks each):** (1) MAC of nitrous oxide; (2) Inducing agents; (3) Dose of propofol; (4) Why is recovery from thiopentone quick? (5) Desflurane vaporizer.
 
-### Classification *(TPD Reference, p816)*
+### Classification *(TPD4 Reference, p879)*
 | Inhalation | Intravenous |
 | :--- | :--- |
 | **Gas:** nitrous oxide | **Inducing agents:** thiopentone sodium, methohexitone sodium, propofol, etomidate |
@@ -516,21 +516,21 @@ The procedure follows the **American Dental Association, October 2012** guidelin
 | | **Dissociative anesthesia:** ketamine |
 | | **Opioid analgesia:** fentanyl |
 
-### Verbatim Definition of Inducing Agents *(TPD Reference, p817)*
-> **Inducing agents:** "These are drugs which on IV injection produce loss of consciousness in one arm-brain circulation time (~11 sec); are generally used for induction because of rapidity of onset of action."
+### Verbatim Definition of Inducing Agents *(TPD4 Reference, p880)*
+> **Inducing agents:** "These are drugs which on IV injection produce loss of consciousness in one arm-brain circulation time (approximately 11 s); are generally used for induction because of rapidity of onset of action."
 
-Anesthesia is then usually maintained by an inhalational agent. They reduce the amount of maintenance anesthetic. With analgesics and muscle relaxants they can be the sole anesthetic *(TPD Reference, p817)*."""
+Anesthesia is then usually maintained by an inhalational agent. They reduce the amount of maintenance anesthetic. With analgesics and muscle relaxants they can be the sole anesthetic *(TPD4 Reference, p880)*."""
             },
             {
                 "title": "2. Nitrous Oxide",
-                "content": """### Properties *(TPD Reference, p816-817)*
+                "content": """### Properties *(TPD4 Reference, p879-880)*
 * Colorless, odorless, **heavier than air**, noninflammable gas supplied under pressure in steel cylinders. Nonirritating.
 * **Low potency:** MAC is **105 percent**, so even pure N2O cannot produce adequate anesthesia at 1 atmosphere; unconsciousness cannot be produced in all without hypoxia.
 * On 70 percent N2O + 30 percent O2 with muscle relaxants patients often **recall** events; some lose awareness completely.
 * Onset quick and smooth, recovery rapid: **low blood solubility**. Thiopentone is often used for induction.
 * Used as a **carrier and adjuvant:** 70 percent N2O + 25-30 percent O2 + 0.2-2 percent of another potent anesthetic. The other agent can be reduced to **one third**.
 
-### Clinical Findings During Nitrous Oxide Sedation *(Langa 1976, TPD Reference, p816; read from the page image)*
+### Clinical Findings During Nitrous Oxide Sedation *(Langa 1976, TPD4 Reference, p879; read from the page image)*
 | Finding | Meaning | What to do |
 | :--- | :--- | :--- |
 | Reduced activity of the eyes (closed, or comfortably fixed toward the ceiling) | Good sedation | No change |
@@ -548,19 +548,19 @@ The full technique of nitrous oxide sedation is in the Chapter 22 topic of this 
             },
             {
                 "title": "3. Volatile Liquids",
-                "content": """### Diethyl Ether *(TPD Reference, p817)*
+                "content": """### Diethyl Ether *(TPD4 Reference, p880)*
 * Potent; good analgesia; marked muscle relaxation by reducing **acetylcholine output** from motor nerve endings.
 * Highly soluble in blood: **induction prolonged and unpleasant**, with struggling, breath holding, salivation and respiratory secretions. **Atropine must be given.**
 * Recovery slow; nausea, vomiting and retching marked.
 * Inflammable; not used now in developed countries. Still used in peripheral areas: cheap, **open drop method** without equipment, relatively safe even in inexperienced hands.
 
-### Halothane (Fluothane) *(TPD Reference, p817)*
+### Halothane (Fluothane) *(TPD4 Reference, p880)*
 * Volatile liquid, sweet odor, nonirritant, noninflammable. Intermediate blood solubility; induction reasonably quick and pleasant.
 * Potent: precise control through a **special vaporizer**. **Induction 2-4 percent; maintenance 0.5-1 percent.**
 * Direct **myocardial depression** by reducing intracellular calcium. Relatively greater respiratory depression; ventilatory support with added oxygen is frequently required.
 * Inhibits **intestinal and uterine contractions:** helps external or internal version in late pregnancy, but in labor it prolongs delivery and increases blood loss.
 
-### Desflurane *(TPD Reference, p817)*
+### Desflurane *(TPD4 Reference, p880)*
 * Newer, all fluorinated congener of isoflurane; popular for **outpatient surgery**.
 * Highly volatile; a **thermostatically heated special vaporizer** delivers a precise concentration in N2O + O2.
 * Lower oil:gas partition coefficient and **very low solubility** in blood and tissues: very fast induction and recovery. Cognitive and motor impairment short lived; discharge a few hours after surgery.
@@ -571,18 +571,18 @@ The full technique of nitrous oxide sedation is in the Chapter 22 topic of this 
             },
             {
                 "title": "4. Intravenous Inducing Agents",
-                "content": """### Thiopentone Sodium *(TPD Reference, p817)*
+                "content": """### Thiopentone Sodium *(TPD4 Reference, p880)*
 * Ultrashort acting **thiobarbiturate**; highly soluble in water; very **alkaline** solution, prepared freshly.
 * **3-5 mg/kg IV as a 2.5 percent solution:** unconscious in **15-20 seconds**.
 * High lipid solubility: enters the brain almost instantaneously. Muscle and fat then take up the drug, blood level falls and it diffuses back out of the brain (**redistribution**). Conscious in **6-10 minutes** (distribution t½ 3 minutes).
 * Final disposal by hepatic metabolism (elimination t½ **7-12 hours**), which does not matter for a single dose.
 * Residual CNS depression may persist for **more than 12 hours**: do not leave hospital without an attendant before this.
 
-### Methohexitone Sodium *(TPD Reference, p817-818)*
+### Methohexitone Sodium *(TPD4 Reference, p880-881)*
 * Like thiopentone but **three times more potent**, quicker and briefer (5-8 minutes); more rapidly metabolized (t½ 4 hours).
 * Excitement during induction and recovery is more common.
 
-### Propofol *(TPD Reference, p818)*
+### Propofol *(TPD4 Reference, p881)*
 * Has **superseded thiopentone** for induction as well as maintenance.
 * Oily liquid, **1 percent emulsion**. Unconscious in **15-45 seconds** for **5-10 minutes** (distribution t½ 4 minutes; elimination t½ 1-2 hours).
 * With fentanyl, used for **total IV anesthesia**.
@@ -592,7 +592,7 @@ The full technique of nitrous oxide sedation is in the Chapter 22 topic of this 
             },
             {
                 "title": "5. Other Intravenous Drugs",
-                "content": """### Benzodiazepines *(TPD Reference, p818)*
+                "content": """### Benzodiazepines *(TPD4 Reference, p881)*
 * Induce, maintain and supplement anesthesia; also for conscious sedation. Poor analgesics: add an opioid or N2O if painful.
 
 | Drug | Dose and action |
@@ -601,34 +601,34 @@ The full technique of nitrous oxide sedation is in the Chapter 22 topic of this 
 | **Lorazepam** | 2-4 mg (0.04 mg/kg); three times more potent, slower acting, less irritating than diazepam |
 | **Midazolam** | 1-2.5 mg IV, then one fourth supplemental doses; water soluble, nonirritating to veins, faster and shorter; preferred over diazepam |
 
-### Ketamine *(TPD Reference, p818)*
+### Ketamine *(TPD4 Reference, p881)*
 * Related to the hallucinogen **phencyclidine**.
 * **Dissociative anesthesia:** "characterized by profound analgesia, immobility, amnesia with light sleep and feeling of dissociation from one's own body and the surroundings."
 * Respiration **not depressed**; airway reflexes maintained; muscle tone increases; limb movements occur; eyes may remain open.
 * **1-3 (average 1.5) mg/kg IV or 5 mg/kg IM:** effect within a minute; recovery starts after 10-15 minutes; amnesia 1-2 hours.
 * Metabolized in the liver; elimination t½ 3-4 hours.
 
-### Fentanyl *(TPD Reference, p818)*
+### Fentanyl *(TPD4 Reference, p881)*
 * Short acting (**30-50 minutes**) potent opioid related to pethidine; IV at the beginning of painful procedures.
 * Used in **balanced anesthesia:** lower anesthetic concentrations with better hemodynamic stability.
 * After **2-4 microgram/kg IV** (printed "pg/kg") the patient is drowsy but conscious and cooperates on command.
 * Marked but predictable respiratory depression; heart rate falls; nausea, vomiting and itching in recovery.
 * Also an adjunct to spinal and nerve block anesthesia, and for postoperative pain.
 
-### Dexmedetomidine *(TPD Reference, p818)*
+### Dexmedetomidine *(TPD4 Reference, p881)*
 * Centrally active **selective alpha 2 agonist**; sedates critically ill or ventilated patients in intensive care.
 * Clonidine, another alpha 2 agonist, given before surgery reduces the anesthetic requirement.
 * Side effects: hypotension, bradycardia, dry mouth."""
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **105 percent:** MAC of nitrous oxide *(TPD p816)*.
-* **2.5 percent** thiopentone, **1 percent** propofol *(TPD p817-818)*.
-* **2 mg/kg and 9 mg/kg/hr:** propofol *(TPD p818)*.
-* **11 seconds:** arm-brain circulation time *(TPD p817)*.
-* **Catch question:** thiopentone lasts minutes though its half-life is hours. Why? Redistribution *(TPD p817)*.
-* **Catch question:** which agent keeps the airway reflexes and breathing? Ketamine *(TPD p818)*.
-* **Catch question:** numb lips during nitrous oxide sedation mean? Analgesia; give the local anesthetic *(TPD p816)*."""
+                "content": """* **105 percent:** MAC of nitrous oxide *(TPD4 p879)*.
+* **2.5 percent** thiopentone, **1 percent** propofol *(TPD4 p880-881)*.
+* **2 mg/kg and 9 mg/kg/hr:** propofol *(TPD4 p881)*.
+* **11 seconds:** arm-brain circulation time *(TPD4 p880)*.
+* **Catch question:** thiopentone lasts minutes though its half-life is hours. Why? Redistribution *(TPD4 p880)*.
+* **Catch question:** which agent keeps the airway reflexes and breathing? Ketamine *(TPD4 p881)*.
+* **Catch question:** numb lips during nitrous oxide sedation mean? Analgesia; give the local anesthetic *(TPD4 p879)*."""
             },
             {
                 "title": "7. Must-Draw Diagram: Agents and Redistribution",
@@ -637,7 +637,7 @@ The full technique of nitrous oxide sedation is in the Chapter 22 topic of this 
         ],
         "comparisons": [
             {
-                "title": "Thiopentone versus Propofol versus Ketamine (TPD p817-818)",
+                "title": "Thiopentone versus Propofol versus Ketamine (TPD4 p880-881)",
                 "headers": ["Feature", "Thiopentone", "Propofol", "Ketamine"],
                 "rows": [
                     ["Type", "Thiobarbiturate", "Oily liquid, emulsion", "Phencyclidine related"],
@@ -650,7 +650,7 @@ The full technique of nitrous oxide sedation is in the Chapter 22 topic of this 
                 ]
             },
             {
-                "title": "Ether versus Halothane versus Desflurane (TPD p817)",
+                "title": "Ether versus Halothane versus Desflurane (TPD4 p880)",
                 "headers": ["Feature", "Ether", "Halothane", "Desflurane"],
                 "rows": [
                     ["Blood solubility", "High", "Intermediate", "Very low"],
@@ -663,24 +663,24 @@ The full technique of nitrous oxide sedation is in the Chapter 22 topic of this 
         ],
         "must_draw": "Classification tree of anesthetic drugs, and a graph of thiopentone level against time: blood and brain falling, muscle and fat rising, awakening at 6 to 10 minutes.",
         "viva_questions": [
-            "MAC of nitrous oxide? (Answer: 105 percent [TPD p816].)",
-            "What does that mean? (Answer: Even pure nitrous oxide cannot give adequate anesthesia at 1 atmosphere [TPD p816].)",
-            "Usual anesthetic gas mixture? (Answer: 70 percent N2O, 25 to 30 percent O2, 0.2 to 2 percent of a potent agent [TPD p817].)",
-            "Sign of over sedation with nitrous oxide? (Answer: Fixed, hard stare, possibly with dilated pupils [TPD p816].)",
-            "When do you inject local anesthetic during nitrous oxide sedation? (Answer: When the lips, tongue or oral tissues tingle [TPD p816].)",
-            "Why is atropine a must before ether? (Answer: Marked salivation and respiratory secretions [TPD p817].)",
-            "Halothane concentrations? (Answer: Induction 2 to 4 percent, maintenance 0.5 to 1 percent [TPD p817].)",
-            "Effect of halothane on the uterus? (Answer: Inhibits contractions; prolongs labor and increases blood loss [TPD p817].)",
-            "Why is desflurane good for day surgery? (Answer: Very low solubility, so induction and recovery are very fast [TPD p817].)",
-            "What is an inducing agent? (Answer: An IV drug that produces loss of consciousness in one arm-brain circulation time, about 11 seconds [TPD p817].)",
-            "Dose of thiopentone? (Answer: 3 to 5 mg/kg IV as a 2.5 percent solution [TPD p817].)",
-            "Why does the patient wake after thiopentone? (Answer: Redistribution from brain to muscle and fat [TPD p817].)",
-            "Dose of propofol? (Answer: 2 mg/kg bolus; 9 mg/kg/hr for maintenance [TPD p818].)",
-            "Two disadvantages of propofol? (Answer: Induction apnea of 1 minute and bradycardia [TPD p818].)",
-            "What is dissociative anesthesia? (Answer: Profound analgesia, immobility and amnesia with light sleep and a feeling of dissociation, produced by ketamine [TPD p818].)",
-            "Dose of ketamine? (Answer: 1 to 3 mg/kg IV or 5 mg/kg IM [TPD p818].)",
-            "Action time of fentanyl? (Answer: 30 to 50 minutes [TPD p818].)",
-            "What is dexmedetomidine? (Answer: A centrally active selective alpha 2 agonist used for ICU sedation [TPD p818].)"
+            "MAC of nitrous oxide? (Answer: 105 percent [TPD4 p879].)",
+            "What does that mean? (Answer: Even pure nitrous oxide cannot give adequate anesthesia at 1 atmosphere [TPD4 p879].)",
+            "Usual anesthetic gas mixture? (Answer: 70 percent N2O, 25 to 30 percent O2, 0.2 to 2 percent of a potent agent [TPD4 p880].)",
+            "Sign of over sedation with nitrous oxide? (Answer: Fixed, hard stare, possibly with dilated pupils [TPD4 p879].)",
+            "When do you inject local anesthetic during nitrous oxide sedation? (Answer: When the lips, tongue or oral tissues tingle [TPD4 p879].)",
+            "Why is atropine a must before ether? (Answer: Marked salivation and respiratory secretions [TPD4 p880].)",
+            "Halothane concentrations? (Answer: Induction 2 to 4 percent, maintenance 0.5 to 1 percent [TPD4 p880].)",
+            "Effect of halothane on the uterus? (Answer: Inhibits contractions; prolongs labor and increases blood loss [TPD4 p880].)",
+            "Why is desflurane good for day surgery? (Answer: Very low solubility, so induction and recovery are very fast [TPD4 p880].)",
+            "What is an inducing agent? (Answer: An IV drug that produces loss of consciousness in one arm-brain circulation time, about 11 seconds [TPD4 p880].)",
+            "Dose of thiopentone? (Answer: 3 to 5 mg/kg IV as a 2.5 percent solution [TPD4 p880].)",
+            "Why does the patient wake after thiopentone? (Answer: Redistribution from brain to muscle and fat [TPD4 p880].)",
+            "Dose of propofol? (Answer: 2 mg/kg bolus; 9 mg/kg/hr for maintenance [TPD4 p881].)",
+            "Two disadvantages of propofol? (Answer: Induction apnea of 1 minute and bradycardia [TPD4 p881].)",
+            "What is dissociative anesthesia? (Answer: Profound analgesia, immobility and amnesia with light sleep and a feeling of dissociation, produced by ketamine [TPD4 p881].)",
+            "Dose of ketamine? (Answer: 1 to 3 mg/kg IV or 5 mg/kg IM [TPD4 p881].)",
+            "Action time of fentanyl? (Answer: 30 to 50 minutes [TPD4 p881].)",
+            "What is dexmedetomidine? (Answer: A centrally active selective alpha 2 agonist used for ICU sedation [TPD4 p881].)"
         ]
     }
 ]

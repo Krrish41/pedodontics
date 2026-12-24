@@ -64716,12 +64716,12 @@ Draw **three chests in a row**: adult with two hands, child with one hand, infan
 **Category:** Hospital Dentistry and Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- General anesthesia is a controlled state of unconsciousness with loss of protective reflexes, including the ability to maintain an airway independently (TPD Reference, p811).
-- Four cardinal features: loss of all sensations, sleep and amnesia, immobility and muscle relaxation, abolition of reflexes (TPD Reference, p811).
-- Wells picked up nitrous oxide in 1844; Morton used ether in 1846; thiopentone came in 1935 (TPD Reference, p811).
-- Contraindicated in a healthy, cooperative patient with minimal dental needs (TPD Reference, p812).
-- Preanesthetic medication makes anesthesia more pleasant and safe (TPD Reference, p811).
-- Atropine 0.6 mg reduces secretions; ranitidine 150 mg raises the safety of the stomach contents (TPD Reference, p812).
+- General anesthesia is a controlled state of unconsciousness with loss of protective reflexes, including the ability to maintain an airway independently (TPD4 Reference, p874).
+- Four cardinal features: loss of all sensations, sleep and amnesia, immobility and muscle relaxation, abolition of reflexes (TPD4 Reference, p874).
+- Wells picked up nitrous oxide in 1844; Morton used ether in 1846; thiopentone came in 1935 (TPD4 Reference, p874).
+- Contraindicated in a healthy, cooperative patient with minimal dental needs (TPD4 Reference, p875).
+- Preanesthetic medication makes anesthesia more pleasant and safe (TPD4 Reference, p874).
+- Atropine 0.6 mg reduces secretions; ranitidine 150 mg raises the safety of the stomach contents (TPD4 Reference, p875).
 - TOP uses weight based atropine for children, 0.02 mg/kg (TOP Reference, p170).
 
 > [!TIP]
@@ -64736,25 +64736,25 @@ Draw **three chests in a row**: adult with two hands, child with one hand, infan
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define general anesthesia and give its indications, contraindications and goals (questionnaire item 2, *TPD Reference, p819*).
+* **Long Essay (15 Marks):** Define general anesthesia and give its indications, contraindications and goals (questionnaire item 2, *TPD4 Reference, p882*).
 * **Short Notes (5 Marks each):** (a) What is preanesthetic medication? (item 1); (b) Properties of an ideal anesthetic; (c) History of general anesthesia.
 * **Brief Answers (2 Marks each):** (1) Four cardinal features; (2) Two contraindications; (3) Atropine in premedication; (4) Who first used ether? (5) Use of H2 blockers before anesthesia.
 
-### Formal Verbatim Definitions *(TPD Reference, p811)*
+### Formal Verbatim Definitions *(TPD4 Reference, p874)*
 > **General anesthesia:** "General anesthesia is defined as a controlled state of unconsciousness accompanied by a loss of protective reflexes, including the ability to maintain an airway independently and respond purposefully to physical stimulation or verbal command."
 
 > **Preanesthetic medication:** "It refers to the use of drugs before anesthesia to make it more pleasant and safe."
 
-### Four Overlapping Categories of Pain Control *(TPD Reference, p811)*
+### Four Overlapping Categories of Pain Control *(TPD4 Reference, p874)*
 Behavioral techniques; local anesthesia (LA); conscious sedation; general anesthesia (GA).
 
 ### Setting
-GA is sometimes necessary to provide quality dental care for the child. Depending on the patient it can be done in a hospital or an ambulatory setting, including the dental office *(TPD p811)*. The procedure section of the same chapter says it must be in a **hospital setting with critical care facilities** *(TPD p814)*.
+GA is sometimes necessary to provide quality dental care for the child. Depending on the patient it can be done in a hospital or an ambulatory setting, including the dental office *(TPD4 p874)*. The procedure section of the same chapter says it must be in a **hospital setting with critical care facilities** *(TPD4 p877)*.
 
 
 #### 2. History
 
-*(TPD Reference, p811)*
+*(TPD4 Reference, p874)*
 
 | Time | Event |
 | :--- | :--- |
@@ -64766,20 +64766,20 @@ GA is sometimes necessary to provide quality dental care for the child. Dependin
 
 #### 3. Cardinal Features, Ideal Properties and Objectives
 
-### Cardinal Features *(TPD Reference, p811)*
+### Cardinal Features *(TPD4 Reference, p874)*
 1. Loss of all sensations, especially **pain**.
 2. **Sleep** (unconsciousness) and **amnesia**.
 3. **Immobility** and muscle relaxation.
 4. Abolition of somatic and autonomic **reflexes**.
 
-### Properties of an Ideal Anesthetic *(TPD Reference, p811-812)*
+### Properties of an Ideal Anesthetic *(TPD4 Reference, p874-875)*
 | For | Properties |
 | :--- | :--- |
 | **Patient** | Pleasant; nonirritating; no nausea or vomiting; fast induction and recovery with no after effects |
 | **Surgeon** | Adequate analgesia, immobility and muscle relaxation; noninflammable and nonexplosive, so that electric cautery may be used |
 | **Anesthetist** | Easy, controllable and versatile administration; wide margin of safety, no effect on heart, liver and other organs; potent, so that low concentrations are needed and oxygenation does not suffer; rapid adjustments in depth; cheap, stable and easily stored |
 
-### Objectives *(TPD Reference, p811)*
+### Objectives *(TPD4 Reference, p875)*
 1. Provide safe, efficient and effective dental care.
 2. Eliminate anxiety.
 3. Reduce untoward movement and reaction to dental treatment.
@@ -64789,9 +64789,9 @@ GA is sometimes necessary to provide quality dental care for the child. Dependin
 
 #### 4. Indications and Contraindications
 
-Consider the need to diagnose and treat, and the safety of the patient, practitioner and staff. Weigh alternative behavioral guidance modalities, the dental needs, and the emotional and medical status *(TPD Reference, p812)*.
+Consider the need to diagnose and treat, and the safety of the patient, practitioner and staff. Weigh alternative behavioral guidance modalities, the dental needs, and the emotional and medical status *(TPD4 Reference, p875)*.
 
-### Indications *(TPD Reference, p812)*
+### Indications *(TPD4 Reference, p875)*
 1. Patients who cannot cooperate due to lack of psychological or emotional maturity, or mental, physical or medical disability.
 2. Local anesthesia is **ineffective** because of acute infection, anatomic variations or allergy.
 3. The extremely uncooperative, fearful, anxious or uncommunicative child or adolescent.
@@ -64799,7 +64799,7 @@ Consider the need to diagnose and treat, and the safety of the patient, practiti
 5. GA may protect the developing **psyche** or reduce medical risk.
 6. Immediate, comprehensive oral or dental care is required.
 
-### Contraindications *(TPD Reference, p812)*
+### Contraindications *(TPD4 Reference, p875)*
 1. A **healthy, cooperative** patient with minimal dental needs.
 2. Predisposing medical conditions which make GA inadvisable.
 
@@ -64808,7 +64808,7 @@ Consider the need to diagnose and treat, and the safety of the patient, practiti
 
 #### 5. Preanesthetic Medication
 
-### Aims and Objectives *(TPD Reference, p811)*
+### Aims and Objectives *(TPD4 Reference, p874)*
 1. Relieve anxiety and apprehension; facilitate smooth induction.
 2. **Amnesia** for pre- and postoperative events.
 3. Supplement the analgesic action of anesthetics.
@@ -64816,7 +64816,7 @@ Consider the need to diagnose and treat, and the safety of the patient, practiti
 5. **Antiemetic** effect extending into the postoperative period.
 6. Decrease **acidity and volume of gastric juice**, so it is less damaging if aspirated.
 
-### Table 68.1: Drugs *(TPD Reference, p812; read from the page image)*
+### Table 68.1: Drugs *(TPD4 Reference, p875; read from the page image)*
 | Drug | Dosage | Route | Uses | Disadvantages |
 | :--- | :--- | :--- | :--- | :--- |
 | **Opioids** | Morphine 10 mg; pethidine 50-100 mg | Intramuscular | Allay anxiety; pre- and postoperative analgesia; smoothen induction; reduce the dose of anesthetic; supplement poor analgesics; reduce postoperative restlessness | Depressed respiration; fall in blood pressure during anesthesia; lack of amnesia; flushing; delayed gastric emptying; biliary spasm |
@@ -64833,11 +64833,11 @@ Consider the need to diagnose and treat, and the safety of the patient, practiti
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **1844 Wells, 1846 Morton, 1935 thiopentone** *(TPD p811)*.
-* **Catch question:** were they physicians? Both Wells and Morton were dentists *(TPD p811)*.
-* **Catch question:** which single phrase separates GA from sedation? Loss of the ability to maintain an airway independently *(TPD p811)*.
-* **Catch question:** why ranitidine before surgery? Aspirated juice does less damage *(TPD p811-812)*.
-* **Catch question:** is a fearful child with one small cavity a case for GA? Minimal needs in a cooperative child are a contraindication; try behavior guidance first *(TPD p812)*.
+* **1844 Wells, 1846 Morton, 1935 thiopentone** *(TPD4 p874)*.
+* **Catch question:** were they physicians? Both Wells and Morton were dentists *(TPD4 p874)*.
+* **Catch question:** which single phrase separates GA from sedation? Loss of the ability to maintain an airway independently *(TPD4 p874)*.
+* **Catch question:** why ranitidine before surgery? Aspirated juice does less damage *(TPD4 p874-875)*.
+* **Catch question:** is a fearful child with one small cavity a case for GA? Minimal needs in a cooperative child are a contraindication; try behavior guidance first *(TPD4 p875)*.
 
 
 #### 7. Must-Draw Diagram: Four Pillars and Six Premedicants
@@ -64847,9 +64847,9 @@ Draw **four pillars** under a roof "General anesthesia": no pain, sleep and amne
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Indications in the Two Books (TPD p812; TOP p167)
+##### Indications in the Two Books (TPD4 p875; TOP p167)
 
-| Feature | TPD Reference | TOP Reference |
+| Feature | TPD4 Reference | TOP Reference |
 | --- | --- | --- |
 | Cannot cooperate, disabled | Yes | Yes |
 | LA not effective or allergy | Yes, also anatomic variations | Yes |
@@ -64858,7 +64858,7 @@ Draw **four pillars** under a roof "General anesthesia": no pain, sleep and amne
 | Distance from the clinic | Not listed | Yes, rural areas |
 
 
-##### Opioids versus Anticholinergics versus H2 Blockers in Premedication (TPD p812)
+##### Opioids versus Anticholinergics versus H2 Blockers in Premedication (TPD4 p875)
 
 | Feature | Opioids | Anticholinergics | H2 blockers |
 | --- | --- | --- | --- |
@@ -64872,21 +64872,21 @@ Draw **four pillars** under a roof "General anesthesia": no pain, sleep and amne
 
 
 ### High-Yield Viva Voce Pearls
-- Define general anesthesia. (Answer: A controlled state of unconsciousness accompanied by a loss of protective reflexes, including the ability to maintain an airway independently and respond purposefully to physical stimulation or verbal command [TPD p811].)
-- Four cardinal features? (Answer: Loss of sensation, sleep and amnesia, immobility and relaxation, abolition of reflexes [TPD p811].)
-- Who first thought of nitrous oxide for dental pain? (Answer: Horace Wells, 1844 [TPD p811].)
-- First dentist to use ether? (Answer: Morton, 1846 [TPD p811].)
-- First IV anesthetic? (Answer: Thiopentone, 1935 [TPD p811].)
-- Define preanesthetic medication. (Answer: Use of drugs before anesthesia to make it more pleasant and safe [TPD p811].)
-- Why should an anesthetic be noninflammable? (Answer: So that electric cautery may be used [TPD p812].)
-- Why should it be potent? (Answer: Low concentrations are enough, so oxygenation does not suffer [TPD p812].)
-- Three reasons local anesthesia may be ineffective? (Answer: Acute infection, anatomic variations, allergy [TPD p812].)
-- Two contraindications of GA? (Answer: Healthy cooperative patient with minimal needs; medical conditions that make it inadvisable [TPD p812].)
-- Purpose of atropine? (Answer: To reduce salivary and bronchial secretions [TPD p812].)
+- Define general anesthesia. (Answer: A controlled state of unconsciousness accompanied by a loss of protective reflexes, including the ability to maintain an airway independently and respond purposefully to physical stimulation or verbal command [TPD4 p874].)
+- Four cardinal features? (Answer: Loss of sensation, sleep and amnesia, immobility and relaxation, abolition of reflexes [TPD4 p874].)
+- Who first thought of nitrous oxide for dental pain? (Answer: Horace Wells, 1844 [TPD4 p874].)
+- First dentist to use ether? (Answer: Morton, 1846 [TPD4 p874].)
+- First IV anesthetic? (Answer: Thiopentone, 1935 [TPD4 p874].)
+- Define preanesthetic medication. (Answer: Use of drugs before anesthesia to make it more pleasant and safe [TPD4 p874].)
+- Why should an anesthetic be noninflammable? (Answer: So that electric cautery may be used [TPD4 p875].)
+- Why should it be potent? (Answer: Low concentrations are enough, so oxygenation does not suffer [TPD4 p875].)
+- Three reasons local anesthesia may be ineffective? (Answer: Acute infection, anatomic variations, allergy [TPD4 p875].)
+- Two contraindications of GA? (Answer: Healthy cooperative patient with minimal needs; medical conditions that make it inadvisable [TPD4 p875].)
+- Purpose of atropine? (Answer: To reduce salivary and bronchial secretions [TPD4 p875].)
 - Child dose of atropine? (Answer: 0.02 mg/kg [TOP p170].)
-- Disadvantage of opioid premedication? (Answer: Depressed respiration, fall in blood pressure, delayed gastric emptying [TPD p812].)
-- Side effect of metoclopramide? (Answer: Extrapyramidal effects and motor restlessness [TPD p812].)
-- Which drug lowers gastric acidity? (Answer: Ranitidine 150 mg [TPD p812].)
+- Disadvantage of opioid premedication? (Answer: Depressed respiration, fall in blood pressure, delayed gastric emptying [TPD4 p875].)
+- Side effect of metoclopramide? (Answer: Extrapyramidal effects and motor restlessness [TPD4 p875].)
+- Which drug lowers gastric acidity? (Answer: Ranitidine 150 mg [TPD4 p875].)
 
 
 ---
@@ -64896,13 +64896,13 @@ Draw **four pillars** under a roof "General anesthesia": no pain, sleep and amne
 **Category:** Hospital Dentistry and Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
 
 ### High-Yield Key Points
-- Order: explain risk, plan treatment, consent, assess, set up, anesthetize, work, monitor, discharge (TPD Reference, p819).
-- All treatment is completed under a single general anesthetic (TPD Reference, p813).
-- Specific written consent at planning, updated on the day of operation; blanket consent is inadequate (TPD Reference, p813).
-- A minimum of three individuals must be present (TPD Reference, p814).
-- Monitor oxygenation, ventilation, circulation and temperature (TPD Reference, p814).
-- End-tidal CO2 is monitored continuously in the intubated patient (TPD Reference, p815).
-- For 24 hours the child does nothing potentially dangerous (TPD Reference, p815).
+- Order: explain risk, plan treatment, consent, assess, set up, anesthetize, work, monitor, discharge (TPD4 Reference, p882).
+- All treatment is completed under a single general anesthetic (TPD4 Reference, p876).
+- Specific written consent at planning, updated on the day of operation; blanket consent is inadequate (TPD4 Reference, p877).
+- A minimum of three individuals must be present (TPD4 Reference, p877).
+- Monitor oxygenation, ventilation, circulation and temperature (TPD4 Reference, p878).
+- End-tidal CO2 is monitored continuously in the intubated patient (TPD4 Reference, p878).
+- For 24 hours the child does nothing potentially dangerous (TPD4 Reference, p878).
 
 > [!TIP]
 > **Clinical Pearl:** Plan as if there will never be a second anesthetic: every extraction, restoration and pulp therapy the child needs goes on one list, and the parent signs for that list.
@@ -64916,16 +64916,16 @@ Draw **four pillars** under a roof "General anesthesia": no pain, sleep and amne
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain in detail the procedure for general anesthesia (questionnaire item 3, *TPD Reference, p819*).
+* **Long Essay (15 Marks):** Explain in detail the procedure for general anesthesia (questionnaire item 3, *TPD4 Reference, p882*).
 * **Short Notes (5 Marks each):** (a) Consent for general anesthesia; (b) Monitoring during general anesthesia; (c) Discharge advice to parents; (d) Care pathway for a child who needs extractions under GA.
 * **Brief Answers (2 Marks each):** (1) Minimum number of persons; (2) What is EUA? (3) Four parameters monitored; (4) When may fluids be given? (5) What is 4-handed dentistry used for here?
 
-The procedure follows the **American Dental Association, October 2012** guidelines *(TPD Reference, p812)*.
+The procedure follows the **American Dental Association, October 2012** guidelines *(TPD4 Reference, p876)*.
 
 
 #### 2. A Suggested Care Pathway
 
-*(Flowchart on TPD Reference, p813; read from the page image)*
+*(Flowchart on TPD4 Reference, p876; read from the page image)*
 
 | Step | Who and where | What is done |
 | :--- | :--- | :--- |
@@ -64939,22 +64939,22 @@ The procedure follows the **American Dental Association, October 2012** guidelin
 
 #### 3. Before the Operation
 
-### Explanation of Risk *(TPD Reference, p812-813)*
+### Explanation of Risk *(TPD4 Reference, p875-876)*
 * Tell the parents that the anesthetic is given **not by a dentist but by an anesthetic consultant** with specialist training in pediatric anesthesia.
 * Explain the potentially serious nature to the parents and, where appropriate, the patient.
 * There is a small but real risk of a catastrophe. The dental and anesthetic teams agree how and when risk is explained and documented.
 
-### Treatment Planning *(TPD Reference, p813)*
+### Treatment Planning *(TPD4 Reference, p876)*
 * **All the treatment under a single GA:** extraction, restoration and pulp therapies in one go.
 * Extracting only the most grossly carious or symptomatic teeth, and leaving restorable teeth for later visits under LA, is to be **deprecated**.
 
-### Consent *(TPD Reference, p813-814)*
+### Consent *(TPD4 Reference, p876-877)*
 * **Specific written consent** at treatment planning, **updated on the day** of operation; this gives a period of reflection.
 * Make sure the parent understands whether **primary teeth, permanent teeth or both** are included.
 * A **blanket consent** such as "restorations and extractions as necessary" is inadequate.
 * **Exception:** an examination under anesthesia (**EUA**) is needed before planning can be completed. Explain that the number of fillings and extractions can then be decided only when the child is anesthetized, by the operating clinician.
 
-### Preoperative Assessment *(TPD Reference, p814)*
+### Preoperative Assessment *(TPD4 Reference, p877)*
 * Ideally on a **separate day** from the GA: time to explain, to assess the parents' understanding, and for them to think and ask questions.
 * **Baseline vital signs**, unless behavior prohibits.
 * Focused physical evaluation.
@@ -64965,7 +64965,7 @@ The procedure follows the **American Dental Association, October 2012** guidelin
 
 #### 4. Setting, Team and Anesthetic Procedure
 
-*(TPD Reference, p814)*
+*(TPD4 Reference, p877)*
 
 * **Setting:** a hospital setting with adequate critical care facilities, monitoring devices and postoperative care. Figures 68.1 and 68.2 show a modular operation theater and an anesthesia work station.
 * **Teamwork:** airway management, pain control, medical conditions, blood loss and duration are a **shared responsibility**. Communication with the anesthetist is the key.
@@ -64976,7 +64976,7 @@ The procedure follows the **American Dental Association, October 2012** guidelin
 
 * If the same person gives the anesthetic and does the dental procedure, one additional trained member must be designated for **patient monitoring**.
 
-[NOTE] Page 812 tells parents that a consultant anesthetist, not a dentist, gives the anesthetic; page 814 (ADA text) allows a qualified dentist. The first follows British guidance and the second American (reading added).
+[NOTE] Page 876 tells parents that a consultant anesthetist, not a dentist, gives the anesthetic; page 877 (ADA text) allows a qualified dentist. The first follows British guidance and the second American (reading added).
 
 ### Anesthetic Procedure and Clinical Effectiveness
 * Follow the prescribed standards for dental general anesthesia; check the equipment and monitors beforehand.
@@ -64985,9 +64985,9 @@ The procedure follows the **American Dental Association, October 2012** guidelin
 
 #### 5. Monitoring
 
-The qualified dentist giving the anesthetic stays in the operatory until the **recovery** criteria are met, and in the facility until the patient is **discharged** *(TPD Reference, p814)*.
+The qualified dentist giving the anesthetic stays in the operatory until the **recovery** criteria are met, and in the facility until the patient is **discharged** *(TPD4 Reference, p878)*.
 
-| Parameter | How it is monitored *(TPD Reference, p814-815)* |
+| Parameter | How it is monitored *(TPD4 Reference, p877-878)* |
 | :--- | :--- |
 | **Oxygenation** | Color of mucosa, skin or blood continually; oxygen saturation continuously by **pulse oximetry** |
 | **Ventilation, intubated** | **End-tidal CO2** continuously |
@@ -64999,14 +64999,14 @@ The qualified dentist giving the anesthetic stays in the operatory until the **r
 
 #### 6. Discharge and Advice to Parents
 
-### Discharge *(TPD Reference, p815)*
+### Discharge *(TPD4 Reference, p878)*
 * Shared responsibility of the dentist, the anesthetist and the recovery nursing staff.
 * After **five hours**: small sips of plain water, then sweet drinks. **No aerated drinks for 24 hours.** (*TOP Reference, p173:* clear fluids at least 3 hours after the procedure.)
 * Analgesics and antibiotics of choice; IV fluid maintenance.
 * Monitor pulse, blood pressure, respiration and saturation.
 * Verbal and written postoperative instructions.
 
-### Table 68.2: Discharge Advice for Parents *(TPD Reference, p815)*
+### Table 68.2: Discharge Advice for Parents *(TPD4 Reference, p878)*
 **Ready to go home** when the child can walk steadily around the ward, is reasonably comfortable, is not feeling sick, and is drinking water or juice and holding it down.
 
 | Heading | Advice |
@@ -65022,12 +65022,12 @@ The qualified dentist giving the anesthetic stays in the operatory until the **r
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Three persons, four parameters** *(TPD p814)*.
-* **5 hours** for water, **24 hours** without aerated drinks *(TPD p815)*.
-* **10 and 30 minutes:** pressure, then call for help *(TPD p815)*.
-* **Catch question:** when is blanket consent acceptable? Only for an agreed examination under anesthesia *(TPD p813)*.
-* **Catch question:** which machine shows that the tube is in the lungs and air is moving? End-tidal CO2 *(TPD p815; reason added)*.
-* **Catch question:** why watch temperature? Malignant hyperthermia *(TPD p815)*.
+* **Three persons, four parameters** *(TPD4 p877-878)*.
+* **5 hours** for water, **24 hours** without aerated drinks *(TPD4 p878)*.
+* **10 and 30 minutes:** pressure, then call for help *(TPD4 p878)*.
+* **Catch question:** when is blanket consent acceptable? Only for an agreed examination under anesthesia *(TPD4 p877)*.
+* **Catch question:** which machine shows that the tube is in the lungs and air is moving? End-tidal CO2 *(TPD4 p878; reason added)*.
+* **Catch question:** why watch temperature? Malignant hyperthermia *(TPD4 p878)*.
 
 
 #### 8. Must-Draw Diagram: Care Pathway
@@ -65037,7 +65037,7 @@ Draw the **care pathway** from referring dentist to assessment to hospital, with
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Specific Consent versus Blanket Consent (TPD p813)
+##### Specific Consent versus Blanket Consent (TPD4 p877)
 
 | Feature | Specific written consent | Blanket consent |
 | --- | --- | --- |
@@ -65046,9 +65046,9 @@ Draw the **care pathway** from referring dentist to assessment to hospital, with
 | Time | At planning, updated on the day | Not adequate at any time otherwise |
 
 
-##### Fluids after General Anesthesia in the Two Books (TPD p815; TOP p173)
+##### Fluids after General Anesthesia in the Two Books (TPD4 p878; TOP p173)
 
-| Feature | TPD Reference | TOP Reference |
+| Feature | TPD4 Reference | TOP Reference |
 | --- | --- | --- |
 | First fluid | Sips of plain water | Clear fluids |
 | Time | Usually after 5 hours | At least 3 hours |
@@ -65060,21 +65060,21 @@ Draw the **care pathway** from referring dentist to assessment to hospital, with
 
 
 ### High-Yield Viva Voce Pearls
-- Which guidelines does the procedure follow? (Answer: American Dental Association, October 2012 [TPD p812].)
-- How many general anesthetics should complete the treatment? (Answer: One [TPD p813].)
-- When is consent obtained? (Answer: At treatment planning, and updated on the day of operation [TPD p813].)
-- Why is a blanket consent inadequate? (Answer: The parent must know what is planned and which teeth, unless an EUA has been agreed [TPD p813].)
-- What is EUA? (Answer: Examination under anesthesia [TPD p813].)
-- Why is assessment done on a separate day? (Answer: Time to explain, assess understanding and answer questions [TPD p814].)
-- Minimum personnel? (Answer: Three: one qualified to give the anesthetic and two BLS certified [TPD p814].)
-- Four parameters monitored? (Answer: Oxygenation, ventilation, circulation, temperature [TPD p814].)
-- How is oxygenation monitored? (Answer: Color of mucosa, skin or blood, and pulse oximetry [TPD p814].)
-- How is ventilation monitored in an intubated patient? (Answer: End-tidal CO2 continuously [TPD p815].)
-- Why must temperature be monitored? (Answer: Risk of malignant hyperthermia with triggering agents [TPD p815].)
-- When are fluids started? (Answer: Usually after five hours [TPD p815]; at least 3 hours in TOP [p173].)
-- Which drinks are avoided for 24 hours? (Answer: Aerated drinks [TPD p815].)
-- When can the child go home? (Answer: Walks steadily, is comfortable, not sick, and keeps drinks down [TPD p815].)
-- Advice for bleeding at home? (Answer: Bite on moist gauze for 10 minutes; seek help if not controlled after about 30 minutes [TPD p815].)
+- Which guidelines does the procedure follow? (Answer: American Dental Association, October 2012 [TPD4 p876].)
+- How many general anesthetics should complete the treatment? (Answer: One [TPD4 p876].)
+- When is consent obtained? (Answer: At treatment planning, and updated on the day of operation [TPD4 p877].)
+- Why is a blanket consent inadequate? (Answer: The parent must know what is planned and which teeth, unless an EUA has been agreed [TPD4 p877].)
+- What is EUA? (Answer: Examination under anesthesia [TPD4 p877].)
+- Why is assessment done on a separate day? (Answer: Time to explain, assess understanding and answer questions [TPD4 p877].)
+- Minimum personnel? (Answer: Three: one qualified to give the anesthetic and two BLS certified [TPD4 p877].)
+- Four parameters monitored? (Answer: Oxygenation, ventilation, circulation, temperature [TPD4 p878].)
+- How is oxygenation monitored? (Answer: Color of mucosa, skin or blood, and pulse oximetry [TPD4 p878].)
+- How is ventilation monitored in an intubated patient? (Answer: End-tidal CO2 continuously [TPD4 p878].)
+- Why must temperature be monitored? (Answer: Risk of malignant hyperthermia with triggering agents [TPD4 p878].)
+- When are fluids started? (Answer: Usually after five hours [TPD4 p878]; at least 3 hours in TOP [p173].)
+- Which drinks are avoided for 24 hours? (Answer: Aerated drinks [TPD4 p878].)
+- When can the child go home? (Answer: Walks steadily, is comfortable, not sick, and keeps drinks down [TPD4 p878].)
+- Advice for bleeding at home? (Answer: Bite on moist gauze for 10 minutes; seek help if not controlled after about 30 minutes [TPD4 p878].)
 
 
 ---
@@ -65084,12 +65084,12 @@ Draw the **care pathway** from referring dentist to assessment to hospital, with
 **Category:** Hospital Dentistry and Drugs | **Standard:** Short Note Model | **Reading Time:** 7 min read
 
 ### High-Yield Key Points
-- Guedel (1920) described four stages with ether (TPD Reference, p815).
-- Stage 1 analgesia; stage 2 delirium; stage 3 surgical anesthesia with four planes; stage 4 medullary paralysis (TPD Reference, p815-816).
-- No stimulus or operation in the stage of delirium (TPD Reference, p816).
-- Planes: roving eyeballs; loss of corneal and laryngeal reflexes; pupils dilate; intercostal paralysis (TPD Reference, p816).
-- Depression of the CNS is irregularly descending: higher functions are lost first (TPD Reference, p815).
-- During anesthesia: respiratory depression, arrhythmia, aspiration, laryngospasm. After: vomiting, sedation, pneumonia, organ toxicity (TPD Reference, p818).
+- Guedel (1920) described four stages with ether (TPD4 Reference, p878).
+- Stage 1 analgesia; stage 2 delirium; stage 3 surgical anesthesia with four planes; stage 4 medullary paralysis (TPD4 Reference, p878-879).
+- No stimulus or operation in the stage of delirium (TPD4 Reference, p879).
+- Planes: roving eyeballs; loss of corneal and laryngeal reflexes; pupils dilate; intercostal paralysis (TPD4 Reference, p879).
+- Depression of the CNS is irregularly descending: higher functions are lost first (TPD4 Reference, p878).
+- During anesthesia: respiratory depression, arrhythmia, aspiration, laryngospasm. After: vomiting, sedation, pneumonia, organ toxicity (TPD4 Reference, p881).
 
 > [!TIP]
 > **Clinical Pearl:** Watch the eyes: they rove, then fix, then the pupil widens. A wide pupil with belly breathing means the patient is too deep.
@@ -65103,17 +65103,17 @@ Draw the **care pathway** from referring dentist to assessment to hospital, with
 #### 1. Likely Exam Questions & Principle
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Short Notes (5 Marks each):** (a) What are the stages of anesthesia? (questionnaire item 4, *TPD Reference, p819*); (b) Describe the complications of general anesthesia (item 6); (c) Planes of surgical anesthesia.
+* **Short Notes (5 Marks each):** (a) What are the stages of anesthesia? (questionnaire item 4, *TPD4 Reference, p882*); (b) Describe the complications of general anesthesia (item 6); (c) Planes of surgical anesthesia.
 * **Brief Answers (2 Marks each):** (1) Guedel; (2) Stage of delirium; (3) Sign that plane 1 has ended; (4) Medullary paralysis; (5) Acid pneumonitis.
 
-### Principle *(TPD Reference, p815)*
+### Principle *(TPD4 Reference, p878)*
 * General anesthetics cause an **irregularly descending depression of the CNS**: higher functions are lost first, then progressively lower areas of the brain.
 * **Guedel (1920)** described four stages with **ether**; the precise sequence differs with each anesthetic.
 
 
 #### 2. The Four Stages
 
-*(TPD Reference, p815-816)*
+*(TPD4 Reference, p878-879)*
 
 | Stage | From and to | Features | Use |
 | :--- | :--- | :--- | :--- |
@@ -65122,7 +65122,7 @@ Draw the **care pathway** from referring dentist to assessment to hospital, with
 | **3. Surgical anesthesia** | Onset of regular respiration to cessation of spontaneous breathing | Four planes, below | Operations |
 | **4. Medullary paralysis** | Cessation of breathing to failure of circulation and death | Pupil widely dilated, muscles totally flabby, pulse imperceptible, blood pressure very low | Never entered |
 
-### Planes of Stage 3 *(TPD Reference, p816)*
+### Planes of Stage 3 *(TPD4 Reference, p879)*
 | Plane | Sign |
 | :--- | :--- |
 | **1** | Roving eyeballs; ends when the eyes become **fixed** |
@@ -65133,7 +65133,7 @@ Draw the **care pathway** from referring dentist to assessment to hospital, with
 
 #### 3. Complications of General Anesthesia
 
-*(TPD Reference, p818)*
+*(TPD4 Reference, p881)*
 
 | During anesthesia | After anesthesia |
 | :--- | :--- |
@@ -65147,19 +65147,19 @@ Draw the **care pathway** from referring dentist to assessment to hospital, with
 | Fire and explosion: rare now, because gases are noninflammable | |
 
 ### How Each Is Reduced *(linked from other parts of the chapter)*
-* **Secretions and aspiration:** atropine, ranitidine and fasting *(TPD p811-812, p814)*.
-* **Hypercarbia:** end-tidal CO2 monitoring *(TPD p815)*.
-* **Vomiting:** metoclopramide *(TPD p812)*.
-* **Persisting sedation:** the 24 hour safety advice *(TPD p815)*.
+* **Secretions and aspiration:** atropine, ranitidine and fasting *(TPD4 p874-875, p877)*.
+* **Hypercarbia:** end-tidal CO2 monitoring *(TPD4 p878)*.
+* **Vomiting:** metoclopramide *(TPD4 p875)*.
+* **Persisting sedation:** the 24 hour safety advice *(TPD4 p878)*.
 
 
 #### 4. High-Yield Viva Pearls & Rapid Review
 
-* **1920, Guedel, ether, four stages, four planes** *(TPD p815-816)*.
-* **Catch question:** what divides stage 2 from stage 3? Regular respiration *(TPD p815-816)*.
-* **Catch question:** what divides stage 3 from stage 4? Breathing stops *(TPD p816)*.
-* **Catch question:** the pupil is dilated in which two stages? Delirium, by sympathetic stimulation, and deep anesthesia, by depression *(TPD p816)*.
-* **Catch question:** which stage did nitrous oxide sedation use? Stage 1, analgesia *(TPD p815-816)*.
+* **1920, Guedel, ether, four stages, four planes** *(TPD4 p878-879)*.
+* **Catch question:** what divides stage 2 from stage 3? Regular respiration *(TPD4 p878-879)*.
+* **Catch question:** what divides stage 3 from stage 4? Breathing stops *(TPD4 p879)*.
+* **Catch question:** the pupil is dilated in which two stages? Delirium, by sympathetic stimulation, and deep anesthesia, by depression *(TPD4 p879)*.
+* **Catch question:** which stage did nitrous oxide sedation use? Stage 1, analgesia *(TPD4 p878-879)*.
 
 
 #### 5. Must-Draw Diagram: Guedel's Stages Chart
@@ -65169,7 +65169,7 @@ Draw a **chart with four columns** (stages 1 to 4) and split stage 3 into four p
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Stage of Analgesia versus Stage of Delirium (TPD p815-816)
+##### Stage of Analgesia versus Stage of Delirium (TPD4 p878-879)
 
 | Feature | Stage 1: analgesia | Stage 2: delirium |
 | --- | --- | --- |
@@ -65179,7 +65179,7 @@ Draw a **chart with four columns** (stages 1 to 4) and split stage 3 into four p
 | Procedures | Short ones | None |
 
 
-##### Complications During versus After Anesthesia (TPD p818)
+##### Complications During versus After Anesthesia (TPD4 p881)
 
 | Feature | During | After |
 | --- | --- | --- |
@@ -65193,21 +65193,21 @@ Draw a **chart with four columns** (stages 1 to 4) and split stage 3 into four p
 
 
 ### High-Yield Viva Voce Pearls
-- Who described the stages of anesthesia? (Answer: Guedel, 1920, with ether [TPD p815].)
-- Name the four stages. (Answer: Analgesia, delirium, surgical anesthesia, medullary paralysis [TPD p815-816].)
-- Which functions are lost first? (Answer: The higher functions [TPD p815].)
-- When does stage 1 end? (Answer: At loss of consciousness [TPD p815].)
-- What is stage 2? (Answer: From loss of consciousness to regular respiration, with excitement [TPD p815].)
-- Why is nothing done in stage 2? (Answer: Struggling, vomiting, breath holding and sympathetic stimulation [TPD p815-816].)
-- How is stage 2 shortened? (Answer: Rapid induction and appropriate premedication [TPD p816].)
-- Sign of plane 1? (Answer: Roving eyeballs, until they become fixed [TPD p816].)
-- Sign of plane 2? (Answer: Loss of corneal and laryngeal reflexes [TPD p816].)
-- Sign of plane 3? (Answer: Pupils start dilating and light reflex is lost [TPD p816].)
-- Sign of plane 4? (Answer: Intercostal paralysis with shallow abdominal respiration [TPD p816].)
-- Signs of medullary paralysis? (Answer: No breathing, wide pupil, flabby muscles, imperceptible pulse [TPD p816].)
-- What is acid pneumonitis? (Answer: Lung damage from aspiration of gastric contents [TPD p818].)
-- Two complications after anesthesia? (Answer: Nausea and vomiting; persisting sedation [TPD p818].)
-- Why are fires rare now? (Answer: Noninflammable gases are used [TPD p818].)
+- Who described the stages of anesthesia? (Answer: Guedel, 1920, with ether [TPD4 p878].)
+- Name the four stages. (Answer: Analgesia, delirium, surgical anesthesia, medullary paralysis [TPD4 p878-879].)
+- Which functions are lost first? (Answer: The higher functions [TPD4 p878].)
+- When does stage 1 end? (Answer: At loss of consciousness [TPD4 p879].)
+- What is stage 2? (Answer: From loss of consciousness to regular respiration, with excitement [TPD4 p879].)
+- Why is nothing done in stage 2? (Answer: Struggling, vomiting, breath holding and sympathetic stimulation [TPD4 p878-879].)
+- How is stage 2 shortened? (Answer: Rapid induction and appropriate premedication [TPD4 p879].)
+- Sign of plane 1? (Answer: Roving eyeballs, until they become fixed [TPD4 p879].)
+- Sign of plane 2? (Answer: Loss of corneal and laryngeal reflexes [TPD4 p879].)
+- Sign of plane 3? (Answer: Pupils start dilating and light reflex is lost [TPD4 p879].)
+- Sign of plane 4? (Answer: Intercostal paralysis with shallow abdominal respiration [TPD4 p879].)
+- Signs of medullary paralysis? (Answer: No breathing, wide pupil, flabby muscles, imperceptible pulse [TPD4 p879].)
+- What is acid pneumonitis? (Answer: Lung damage from aspiration of gastric contents [TPD4 p881].)
+- Two complications after anesthesia? (Answer: Nausea and vomiting; persisting sedation [TPD4 p881].)
+- Why are fires rare now? (Answer: Noninflammable gases are used [TPD4 p881].)
 
 
 ---
@@ -65217,13 +65217,13 @@ Draw a **chart with four columns** (stages 1 to 4) and split stage 3 into four p
 **Category:** Hospital Dentistry and Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
 
 ### High-Yield Key Points
-- Nitrous oxide: MAC 105 percent, so it cannot anesthetize alone at 1 atmosphere (TPD Reference, p816).
-- Usual mixture: 70 percent N2O, 25 to 30 percent O2 and 0.2 to 2 percent of a potent agent (TPD Reference, p817).
-- Halothane: induction 2 to 4 percent, maintenance 0.5 to 1 percent (TPD Reference, p817).
-- Thiopentone: 3 to 5 mg/kg IV as a 2.5 percent solution; unconscious in 15 to 20 seconds, awake in 6 to 10 minutes (TPD Reference, p817).
-- Propofol: 2 mg/kg bolus, 9 mg/kg/hr maintenance; it has superseded thiopentone (TPD Reference, p818).
-- Ketamine: dissociative anesthesia, 1 to 3 mg/kg IV or 5 mg/kg IM (TPD Reference, p818).
-- Inducing agents act in one arm-brain circulation time, about 11 seconds (TPD Reference, p817).
+- Nitrous oxide: MAC 105 percent, so it cannot anesthetize alone at 1 atmosphere (TPD4 Reference, p879).
+- Usual mixture: 70 percent N2O, 25 to 30 percent O2 and 0.2 to 2 percent of a potent agent (TPD4 Reference, p880).
+- Halothane: induction 2 to 4 percent, maintenance 0.5 to 1 percent (TPD4 Reference, p880).
+- Thiopentone: 3 to 5 mg/kg IV as a 2.5 percent solution; unconscious in 15 to 20 seconds, awake in 6 to 10 minutes (TPD4 Reference, p880).
+- Propofol: 2 mg/kg bolus, 9 mg/kg/hr maintenance; it has superseded thiopentone (TPD4 Reference, p881).
+- Ketamine: dissociative anesthesia, 1 to 3 mg/kg IV or 5 mg/kg IM (TPD4 Reference, p881).
+- Inducing agents act in one arm-brain circulation time, about 11 seconds (TPD4 Reference, p880).
 
 > [!TIP]
 > **Clinical Pearl:** Intravenous agents put the child to sleep, the vapor keeps the child asleep, the opioid takes the pain away, and nitrous oxide lets you use less of all of them.
@@ -65237,11 +65237,11 @@ Draw a **chart with four columns** (stages 1 to 4) and split stage 3 into four p
 #### 1. Likely Exam Questions & Classification
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Write a note on drugs used for general anesthesia (questionnaire item 5, *TPD Reference, p819*).
+* **Long Essay (15 Marks):** Write a note on drugs used for general anesthesia (questionnaire item 5, *TPD4 Reference, p882*).
 * **Short Notes (5 Marks each):** (a) Propofol; (b) Ketamine and dissociative anesthesia; (c) Thiopentone sodium; (d) Clinical signs during nitrous oxide sedation; (e) Halothane.
 * **Brief Answers (2 Marks each):** (1) MAC of nitrous oxide; (2) Inducing agents; (3) Dose of propofol; (4) Why is recovery from thiopentone quick? (5) Desflurane vaporizer.
 
-### Classification *(TPD Reference, p816)*
+### Classification *(TPD4 Reference, p879)*
 | Inhalation | Intravenous |
 | :--- | :--- |
 | **Gas:** nitrous oxide | **Inducing agents:** thiopentone sodium, methohexitone sodium, propofol, etomidate |
@@ -65249,22 +65249,22 @@ Draw a **chart with four columns** (stages 1 to 4) and split stage 3 into four p
 | | **Dissociative anesthesia:** ketamine |
 | | **Opioid analgesia:** fentanyl |
 
-### Verbatim Definition of Inducing Agents *(TPD Reference, p817)*
-> **Inducing agents:** "These are drugs which on IV injection produce loss of consciousness in one arm-brain circulation time (~11 sec); are generally used for induction because of rapidity of onset of action."
+### Verbatim Definition of Inducing Agents *(TPD4 Reference, p880)*
+> **Inducing agents:** "These are drugs which on IV injection produce loss of consciousness in one arm-brain circulation time (approximately 11 s); are generally used for induction because of rapidity of onset of action."
 
-Anesthesia is then usually maintained by an inhalational agent. They reduce the amount of maintenance anesthetic. With analgesics and muscle relaxants they can be the sole anesthetic *(TPD Reference, p817)*.
+Anesthesia is then usually maintained by an inhalational agent. They reduce the amount of maintenance anesthetic. With analgesics and muscle relaxants they can be the sole anesthetic *(TPD4 Reference, p880)*.
 
 
 #### 2. Nitrous Oxide
 
-### Properties *(TPD Reference, p816-817)*
+### Properties *(TPD4 Reference, p879-880)*
 * Colorless, odorless, **heavier than air**, noninflammable gas supplied under pressure in steel cylinders. Nonirritating.
 * **Low potency:** MAC is **105 percent**, so even pure N2O cannot produce adequate anesthesia at 1 atmosphere; unconsciousness cannot be produced in all without hypoxia.
 * On 70 percent N2O + 30 percent O2 with muscle relaxants patients often **recall** events; some lose awareness completely.
 * Onset quick and smooth, recovery rapid: **low blood solubility**. Thiopentone is often used for induction.
 * Used as a **carrier and adjuvant:** 70 percent N2O + 25-30 percent O2 + 0.2-2 percent of another potent anesthetic. The other agent can be reduced to **one third**.
 
-### Clinical Findings During Nitrous Oxide Sedation *(Langa 1976, TPD Reference, p816; read from the page image)*
+### Clinical Findings During Nitrous Oxide Sedation *(Langa 1976, TPD4 Reference, p879; read from the page image)*
 | Finding | Meaning | What to do |
 | :--- | :--- | :--- |
 | Reduced activity of the eyes (closed, or comfortably fixed toward the ceiling) | Good sedation | No change |
@@ -65283,19 +65283,19 @@ The full technique of nitrous oxide sedation is in the Chapter 22 topic of this 
 
 #### 3. Volatile Liquids
 
-### Diethyl Ether *(TPD Reference, p817)*
+### Diethyl Ether *(TPD4 Reference, p880)*
 * Potent; good analgesia; marked muscle relaxation by reducing **acetylcholine output** from motor nerve endings.
 * Highly soluble in blood: **induction prolonged and unpleasant**, with struggling, breath holding, salivation and respiratory secretions. **Atropine must be given.**
 * Recovery slow; nausea, vomiting and retching marked.
 * Inflammable; not used now in developed countries. Still used in peripheral areas: cheap, **open drop method** without equipment, relatively safe even in inexperienced hands.
 
-### Halothane (Fluothane) *(TPD Reference, p817)*
+### Halothane (Fluothane) *(TPD4 Reference, p880)*
 * Volatile liquid, sweet odor, nonirritant, noninflammable. Intermediate blood solubility; induction reasonably quick and pleasant.
 * Potent: precise control through a **special vaporizer**. **Induction 2-4 percent; maintenance 0.5-1 percent.**
 * Direct **myocardial depression** by reducing intracellular calcium. Relatively greater respiratory depression; ventilatory support with added oxygen is frequently required.
 * Inhibits **intestinal and uterine contractions:** helps external or internal version in late pregnancy, but in labor it prolongs delivery and increases blood loss.
 
-### Desflurane *(TPD Reference, p817)*
+### Desflurane *(TPD4 Reference, p880)*
 * Newer, all fluorinated congener of isoflurane; popular for **outpatient surgery**.
 * Highly volatile; a **thermostatically heated special vaporizer** delivers a precise concentration in N2O + O2.
 * Lower oil:gas partition coefficient and **very low solubility** in blood and tissues: very fast induction and recovery. Cognitive and motor impairment short lived; discharge a few hours after surgery.
@@ -65307,18 +65307,18 @@ The full technique of nitrous oxide sedation is in the Chapter 22 topic of this 
 
 #### 4. Intravenous Inducing Agents
 
-### Thiopentone Sodium *(TPD Reference, p817)*
+### Thiopentone Sodium *(TPD4 Reference, p880)*
 * Ultrashort acting **thiobarbiturate**; highly soluble in water; very **alkaline** solution, prepared freshly.
 * **3-5 mg/kg IV as a 2.5 percent solution:** unconscious in **15-20 seconds**.
 * High lipid solubility: enters the brain almost instantaneously. Muscle and fat then take up the drug, blood level falls and it diffuses back out of the brain (**redistribution**). Conscious in **6-10 minutes** (distribution t½ 3 minutes).
 * Final disposal by hepatic metabolism (elimination t½ **7-12 hours**), which does not matter for a single dose.
 * Residual CNS depression may persist for **more than 12 hours**: do not leave hospital without an attendant before this.
 
-### Methohexitone Sodium *(TPD Reference, p817-818)*
+### Methohexitone Sodium *(TPD4 Reference, p880-881)*
 * Like thiopentone but **three times more potent**, quicker and briefer (5-8 minutes); more rapidly metabolized (t½ 4 hours).
 * Excitement during induction and recovery is more common.
 
-### Propofol *(TPD Reference, p818)*
+### Propofol *(TPD4 Reference, p881)*
 * Has **superseded thiopentone** for induction as well as maintenance.
 * Oily liquid, **1 percent emulsion**. Unconscious in **15-45 seconds** for **5-10 minutes** (distribution t½ 4 minutes; elimination t½ 1-2 hours).
 * With fentanyl, used for **total IV anesthesia**.
@@ -65329,7 +65329,7 @@ The full technique of nitrous oxide sedation is in the Chapter 22 topic of this 
 
 #### 5. Other Intravenous Drugs
 
-### Benzodiazepines *(TPD Reference, p818)*
+### Benzodiazepines *(TPD4 Reference, p881)*
 * Induce, maintain and supplement anesthesia; also for conscious sedation. Poor analgesics: add an opioid or N2O if painful.
 
 | Drug | Dose and action |
@@ -65338,21 +65338,21 @@ The full technique of nitrous oxide sedation is in the Chapter 22 topic of this 
 | **Lorazepam** | 2-4 mg (0.04 mg/kg); three times more potent, slower acting, less irritating than diazepam |
 | **Midazolam** | 1-2.5 mg IV, then one fourth supplemental doses; water soluble, nonirritating to veins, faster and shorter; preferred over diazepam |
 
-### Ketamine *(TPD Reference, p818)*
+### Ketamine *(TPD4 Reference, p881)*
 * Related to the hallucinogen **phencyclidine**.
 * **Dissociative anesthesia:** "characterized by profound analgesia, immobility, amnesia with light sleep and feeling of dissociation from one's own body and the surroundings."
 * Respiration **not depressed**; airway reflexes maintained; muscle tone increases; limb movements occur; eyes may remain open.
 * **1-3 (average 1.5) mg/kg IV or 5 mg/kg IM:** effect within a minute; recovery starts after 10-15 minutes; amnesia 1-2 hours.
 * Metabolized in the liver; elimination t½ 3-4 hours.
 
-### Fentanyl *(TPD Reference, p818)*
+### Fentanyl *(TPD4 Reference, p881)*
 * Short acting (**30-50 minutes**) potent opioid related to pethidine; IV at the beginning of painful procedures.
 * Used in **balanced anesthesia:** lower anesthetic concentrations with better hemodynamic stability.
 * After **2-4 microgram/kg IV** (printed "pg/kg") the patient is drowsy but conscious and cooperates on command.
 * Marked but predictable respiratory depression; heart rate falls; nausea, vomiting and itching in recovery.
 * Also an adjunct to spinal and nerve block anesthesia, and for postoperative pain.
 
-### Dexmedetomidine *(TPD Reference, p818)*
+### Dexmedetomidine *(TPD4 Reference, p881)*
 * Centrally active **selective alpha 2 agonist**; sedates critically ill or ventilated patients in intensive care.
 * Clonidine, another alpha 2 agonist, given before surgery reduces the anesthetic requirement.
 * Side effects: hypotension, bradycardia, dry mouth.
@@ -65360,13 +65360,13 @@ The full technique of nitrous oxide sedation is in the Chapter 22 topic of this 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **105 percent:** MAC of nitrous oxide *(TPD p816)*.
-* **2.5 percent** thiopentone, **1 percent** propofol *(TPD p817-818)*.
-* **2 mg/kg and 9 mg/kg/hr:** propofol *(TPD p818)*.
-* **11 seconds:** arm-brain circulation time *(TPD p817)*.
-* **Catch question:** thiopentone lasts minutes though its half-life is hours. Why? Redistribution *(TPD p817)*.
-* **Catch question:** which agent keeps the airway reflexes and breathing? Ketamine *(TPD p818)*.
-* **Catch question:** numb lips during nitrous oxide sedation mean? Analgesia; give the local anesthetic *(TPD p816)*.
+* **105 percent:** MAC of nitrous oxide *(TPD4 p879)*.
+* **2.5 percent** thiopentone, **1 percent** propofol *(TPD4 p880-881)*.
+* **2 mg/kg and 9 mg/kg/hr:** propofol *(TPD4 p881)*.
+* **11 seconds:** arm-brain circulation time *(TPD4 p880)*.
+* **Catch question:** thiopentone lasts minutes though its half-life is hours. Why? Redistribution *(TPD4 p880)*.
+* **Catch question:** which agent keeps the airway reflexes and breathing? Ketamine *(TPD4 p881)*.
+* **Catch question:** numb lips during nitrous oxide sedation mean? Analgesia; give the local anesthetic *(TPD4 p879)*.
 
 
 #### 7. Must-Draw Diagram: Agents and Redistribution
@@ -65376,7 +65376,7 @@ Draw the **classification tree** (inhalation: gas, volatile liquids; intravenous
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Thiopentone versus Propofol versus Ketamine (TPD p817-818)
+##### Thiopentone versus Propofol versus Ketamine (TPD4 p880-881)
 
 | Feature | Thiopentone | Propofol | Ketamine |
 | --- | --- | --- | --- |
@@ -65389,7 +65389,7 @@ Draw the **classification tree** (inhalation: gas, volatile liquids; intravenous
 | Analgesia | None stated | Add fentanyl | Profound |
 
 
-##### Ether versus Halothane versus Desflurane (TPD p817)
+##### Ether versus Halothane versus Desflurane (TPD4 p880)
 
 | Feature | Ether | Halothane | Desflurane |
 | --- | --- | --- | --- |
@@ -65405,24 +65405,24 @@ Draw the **classification tree** (inhalation: gas, volatile liquids; intravenous
 
 
 ### High-Yield Viva Voce Pearls
-- MAC of nitrous oxide? (Answer: 105 percent [TPD p816].)
-- What does that mean? (Answer: Even pure nitrous oxide cannot give adequate anesthesia at 1 atmosphere [TPD p816].)
-- Usual anesthetic gas mixture? (Answer: 70 percent N2O, 25 to 30 percent O2, 0.2 to 2 percent of a potent agent [TPD p817].)
-- Sign of over sedation with nitrous oxide? (Answer: Fixed, hard stare, possibly with dilated pupils [TPD p816].)
-- When do you inject local anesthetic during nitrous oxide sedation? (Answer: When the lips, tongue or oral tissues tingle [TPD p816].)
-- Why is atropine a must before ether? (Answer: Marked salivation and respiratory secretions [TPD p817].)
-- Halothane concentrations? (Answer: Induction 2 to 4 percent, maintenance 0.5 to 1 percent [TPD p817].)
-- Effect of halothane on the uterus? (Answer: Inhibits contractions; prolongs labor and increases blood loss [TPD p817].)
-- Why is desflurane good for day surgery? (Answer: Very low solubility, so induction and recovery are very fast [TPD p817].)
-- What is an inducing agent? (Answer: An IV drug that produces loss of consciousness in one arm-brain circulation time, about 11 seconds [TPD p817].)
-- Dose of thiopentone? (Answer: 3 to 5 mg/kg IV as a 2.5 percent solution [TPD p817].)
-- Why does the patient wake after thiopentone? (Answer: Redistribution from brain to muscle and fat [TPD p817].)
-- Dose of propofol? (Answer: 2 mg/kg bolus; 9 mg/kg/hr for maintenance [TPD p818].)
-- Two disadvantages of propofol? (Answer: Induction apnea of 1 minute and bradycardia [TPD p818].)
-- What is dissociative anesthesia? (Answer: Profound analgesia, immobility and amnesia with light sleep and a feeling of dissociation, produced by ketamine [TPD p818].)
-- Dose of ketamine? (Answer: 1 to 3 mg/kg IV or 5 mg/kg IM [TPD p818].)
-- Action time of fentanyl? (Answer: 30 to 50 minutes [TPD p818].)
-- What is dexmedetomidine? (Answer: A centrally active selective alpha 2 agonist used for ICU sedation [TPD p818].)
+- MAC of nitrous oxide? (Answer: 105 percent [TPD4 p879].)
+- What does that mean? (Answer: Even pure nitrous oxide cannot give adequate anesthesia at 1 atmosphere [TPD4 p879].)
+- Usual anesthetic gas mixture? (Answer: 70 percent N2O, 25 to 30 percent O2, 0.2 to 2 percent of a potent agent [TPD4 p880].)
+- Sign of over sedation with nitrous oxide? (Answer: Fixed, hard stare, possibly with dilated pupils [TPD4 p879].)
+- When do you inject local anesthetic during nitrous oxide sedation? (Answer: When the lips, tongue or oral tissues tingle [TPD4 p879].)
+- Why is atropine a must before ether? (Answer: Marked salivation and respiratory secretions [TPD4 p880].)
+- Halothane concentrations? (Answer: Induction 2 to 4 percent, maintenance 0.5 to 1 percent [TPD4 p880].)
+- Effect of halothane on the uterus? (Answer: Inhibits contractions; prolongs labor and increases blood loss [TPD4 p880].)
+- Why is desflurane good for day surgery? (Answer: Very low solubility, so induction and recovery are very fast [TPD4 p880].)
+- What is an inducing agent? (Answer: An IV drug that produces loss of consciousness in one arm-brain circulation time, about 11 seconds [TPD4 p880].)
+- Dose of thiopentone? (Answer: 3 to 5 mg/kg IV as a 2.5 percent solution [TPD4 p880].)
+- Why does the patient wake after thiopentone? (Answer: Redistribution from brain to muscle and fat [TPD4 p880].)
+- Dose of propofol? (Answer: 2 mg/kg bolus; 9 mg/kg/hr for maintenance [TPD4 p881].)
+- Two disadvantages of propofol? (Answer: Induction apnea of 1 minute and bradycardia [TPD4 p881].)
+- What is dissociative anesthesia? (Answer: Profound analgesia, immobility and amnesia with light sleep and a feeling of dissociation, produced by ketamine [TPD4 p881].)
+- Dose of ketamine? (Answer: 1 to 3 mg/kg IV or 5 mg/kg IM [TPD4 p881].)
+- Action time of fentanyl? (Answer: 30 to 50 minutes [TPD4 p881].)
+- What is dexmedetomidine? (Answer: A centrally active selective alpha 2 agonist used for ICU sedation [TPD4 p881].)
 
 
 ---
@@ -65432,12 +65432,12 @@ Draw the **classification tree** (inhalation: gas, volatile liquids; intravenous
 **Category:** Hospital Dentistry and Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
 
 ### High-Yield Key Points
-- Absorption, distribution, metabolism and excretion are modified throughout infancy and childhood (TPD Reference, p820).
-- Low gastric acidity in infants favors weakly acidic drugs such as penicillin and delays weakly basic drugs such as benzodiazepines (TPD Reference, p820).
-- Low bile acids and lipase reduce the absorption of lipid soluble drugs (TPD Reference, p820).
-- Infants are relatively deficient in hepatic enzymes, so the risk of toxicity is high (TPD Reference, p820).
-- The young kidney is less competent to excrete drugs (TPD Reference, p820).
-- The younger the patient, the more atypical the response to drugs and the signs of disease (TPD Reference, p820).
+- Absorption, distribution, metabolism and excretion are modified throughout infancy and childhood (TPD4 Reference, p883).
+- Low gastric acidity in infants favors weakly acidic drugs such as penicillin and delays weakly basic drugs such as benzodiazepines (TPD4 Reference, p883).
+- Low bile acids and lipase reduce the absorption of lipid soluble drugs (TPD4 Reference, p883).
+- Infants are relatively deficient in hepatic enzymes, so the risk of toxicity is high (TPD4 Reference, p883).
+- The young kidney is less competent to excrete drugs (TPD4 Reference, p883).
+- The younger the patient, the more atypical the response to drugs and the signs of disease (TPD4 Reference, p883).
 - Neonates need a lower antibiotic dose (TOP Reference, p535).
 
 > [!TIP]
@@ -65452,24 +65452,24 @@ Draw the **classification tree** (inhalation: gas, volatile liquids; intravenous
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What are the principles of pediatric pharmacology? (questionnaire item 1, *TPD Reference, p824*).
+* **Long Essay (15 Marks):** What are the principles of pediatric pharmacology? (questionnaire item 1, *TPD4 Reference, p885*).
 * **Short Notes (5 Marks each):** (a) Drug absorption in infants; (b) Hepatic and renal immaturity and drug toxicity; (c) Why neonates need lower antibiotic doses.
 * **Brief Answers (2 Marks each):** (1) Why are syrups avoided at night? (2) Minimum oxygen concentration during anesthesia; (3) Barbiturates and porphyria; (4) Effect of long steroid therapy on growth.
 
-### Verbatim Lines *(TPD Reference, p820)*
+### Verbatim Lines *(TPD4 Reference, p883)*
 > **The child and drugs:** "The body of the pediatric patient is not simply a miniaturized version of his adult counterpart but significantly differs from those of adults."
 
-> **Drug disposition:** "The physiologic processes that determine drug disposition undergo radical changes during biological maturation. Thus, the process of drug absorption, distribution, metabolism and excretion are modified throughout infancy and childhood."
+> **Drug disposition:** "The physiologic processes that determine drug disposition undergo radical changes during biological maturation. Thus, the process of drug absorption, distribution, metabolism, and excretion are modified throughout infancy and childhood."
 
 The chapter gives no one-line definition of pediatric pharmacology.
 
-### What the Physiology of Childhood Influences *(TPD Reference, p820)*
+### What the Physiology of Childhood Influences *(TPD4 Reference, p883)*
 Route and rate of administration; dosage; onset and duration of action; possibility of toxicity.
 
 
 #### 2. Body Systems Most Affected
 
-*(TPD Reference, p820)*
+*(TPD4 Reference, p883)*
 
 | System | What is different | Result |
 | :--- | :--- | :--- |
@@ -65479,7 +65479,7 @@ Route and rate of administration; dosage; onset and duration of action; possibil
 | **Hepatic metabolism** | Relative deficiency of the enzymes that detoxify a drug or alter it into a more potent metabolite | **High risk of toxicity** if not dosed correctly |
 | **Renal system** | Immature capacity; the vast majority of drugs undergo renal excretion (sweat, bile and feces are other routes) | The young kidney is **less competent** to excrete the drug |
 
-The GIT undergoes continuous developmental change from birth to old age, and many drugs are absorbed and metabolized by the gut.
+The GIT undergoes continuous developmental change from birth to old age (the 4th edition prints "develop-system mental", a line-setting slip), and many drugs are absorbed and metabolized by the gut.
 
 [NOTE] Basic pharmacology books explain acid drugs differently: a weak acid is less ionized, and so better absorbed, in an acid stomach. Penicillin does better in the infant mainly because less of it is destroyed by acid (extra). In the examination give the book's line first.
 
@@ -65494,7 +65494,7 @@ Hence a **lower antibiotic dosing** is required in neonates.
 
 #### 3. General Principles of Pediatric Pharmacology
 
-*(TPD Reference, p820-821)*
+*(TPD4 Reference, p883-884)*
 
 1. Use the **metric** rather than the Apothecary system to determine dosage.
 2. The younger the patient, the more **atypical** is the therapeutic and toxicological response to drug therapy.
@@ -65511,10 +65511,10 @@ Hence a **lower antibiotic dosing** is required in neonates.
 
 #### 4. High-Yield Viva Pearls & Rapid Review
 
-* **Three weak points of the infant:** gut, liver, kidney *(TPD p820)*.
-* **Catch question:** is a child a small adult? No, the book says the body "is not simply a miniaturized version" *(TPD p820)*.
-* **Catch question:** which drugs are absorbed less because of low lipase and bile acids? Lipid soluble drugs *(TPD p820)*.
-* **Catch question:** which antibiotic stains permanent teeth? Tetracycline *(TPD p821)*.
+* **Three weak points of the infant:** gut, liver, kidney *(TPD4 p883)*.
+* **Catch question:** is a child a small adult? No, the book says the body "is not simply a miniaturized version" *(TPD4 p883)*.
+* **Catch question:** which drugs are absorbed less because of low lipase and bile acids? Lipid soluble drugs *(TPD4 p883)*.
+* **Catch question:** which antibiotic stains permanent teeth? Tetracycline *(TPD4 p884)*.
 * **Catch question:** which body fluid is increased in the neonate? Extracellular fluid *(TOP p535)*.
 
 
@@ -65525,7 +65525,7 @@ Draw an **infant outline** with three labelled organs: **gut** (low acid, slow e
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Infant versus Adult Drug Handling (TPD p820; TOP p535)
+##### Infant versus Adult Drug Handling (TPD4 p883; TOP p535)
 
 | Feature | Infant | Effect on the drug |
 | --- | --- | --- |
@@ -65543,20 +65543,20 @@ Draw an **infant outline** with three labelled organs: **gut** (low acid, slow e
 
 
 ### High-Yield Viva Voce Pearls
-- Which four processes change with maturation? (Answer: Absorption, distribution, metabolism and excretion [TPD p820].)
-- Which drugs are favored by the low acidity of the infant gut? (Answer: Weakly acidic drugs, e.g. penicillin and cephalosporin [TPD p820].)
-- Which drugs are delayed? (Answer: Weakly basic drugs such as benzodiazepines [TPD p820].)
-- Why are lipid soluble drugs poorly absorbed in infants? (Answer: Low bile acids and lipase [TPD p820].)
-- Why are infants at high risk of toxicity? (Answer: Relative deficiency of hepatic enzymes [TPD p820].)
-- By which route are most drugs excreted? (Answer: Renal [TPD p820].)
-- Which system of measurement is used for dosage? (Answer: The metric system, not the Apothecary system [TPD p820].)
-- How do motor seizures appear in infancy? (Answer: Limited tonic stiffening or partial movement of the face and limbs [TPD p820].)
-- Effect of large doses of corticosteroids in a child? (Answer: Impaired skeletal growth [TPD p820].)
-- Why do drug levels vary in a sick child? (Answer: High water turnover with fever, vomiting and diarrhea [TPD p820].)
-- Why avoid syrups at night? (Answer: High sugar content, highly cariogenic [TPD p821].)
-- Minimum oxygen concentration during anesthesia? (Answer: 20 percent; less can cause cerebral hypoxia [TPD p821].)
-- Which teeth does the book name in tetracycline staining? (Answer: Permanent incisors, canines and first premolars [TPD p821].)
-- Which drugs are contraindicated in hepatic porphyria and why? (Answer: Barbiturates; they increase porphyrin synthesis and provoke acute attacks [TPD p821].)
+- Which four processes change with maturation? (Answer: Absorption, distribution, metabolism and excretion [TPD4 p883].)
+- Which drugs are favored by the low acidity of the infant gut? (Answer: Weakly acidic drugs, e.g. penicillin and cephalosporin [TPD4 p883].)
+- Which drugs are delayed? (Answer: Weakly basic drugs such as benzodiazepines [TPD4 p883].)
+- Why are lipid soluble drugs poorly absorbed in infants? (Answer: Low bile acids and lipase [TPD4 p883].)
+- Why are infants at high risk of toxicity? (Answer: Relative deficiency of hepatic enzymes [TPD4 p883].)
+- By which route are most drugs excreted? (Answer: Renal [TPD4 p883].)
+- Which system of measurement is used for dosage? (Answer: The metric system, not the Apothecary system [TPD4 p883].)
+- How do motor seizures appear in infancy? (Answer: Limited tonic stiffening or partial movement of the face and limbs [TPD4 p884].)
+- Effect of large doses of corticosteroids in a child? (Answer: Impaired skeletal growth [TPD4 p884].)
+- Why do drug levels vary in a sick child? (Answer: High water turnover with fever, vomiting and diarrhea [TPD4 p884].)
+- Why avoid syrups at night? (Answer: High sugar content, highly cariogenic [TPD4 p884].)
+- Minimum oxygen concentration during anesthesia? (Answer: 20 percent; less can cause cerebral hypoxia [TPD4 p884].)
+- Which teeth does the book name in tetracycline staining? (Answer: Permanent incisors, canines and first premolars [TPD4 p884].)
+- Which drugs are contraindicated in hepatic porphyria and why? (Answer: Barbiturates; they increase porphyrin synthesis and provoke acute attacks [TPD4 p884].)
 - What is reduced in the neonate? (Answer: Gastric acid, protein binding, muscle blood flow, renal and hepatic activity, body fat [TOP p535].)
 
 
@@ -65567,12 +65567,12 @@ Draw an **infant outline** with three labelled organs: **gut** (low acid, slow e
 **Category:** Hospital Dentistry and Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- No rules guarantee efficacy and safety of drugs in children, especially the newborn (TPD Reference, p821).
-- Clark's rule uses weight in pounds over 150 (TPD Reference, p821; TOP Reference, p536).
-- Young's rule is age over age plus 12 (TPD Reference, p821; TOP Reference, p536).
-- Cowling's rule is age at next birthday over 24; Dilling's rule is age over 20 (TPD Reference, p821).
-- Fried's rule, age in months over 150, is for infants under one year (TPD Reference, p822).
-- Body surface area method: child's BSA over 1.7 times the adult dose (TPD Reference, p822).
+- No rules guarantee efficacy and safety of drugs in children, especially the newborn (TPD4 Reference, p884).
+- Clark's rule uses weight in pounds over 150 (TPD4 Reference, p884; TOP Reference, p536).
+- Young's rule is age over age plus 12 (TPD4 Reference, p884; TOP Reference, p536).
+- Cowling's rule is age at next birthday over 24; Dilling's rule is age over 20 (TPD4 Reference, p884).
+- Fried's rule, age in months over 150, is for infants under one year (TPD4 Reference, p884).
+- Body surface area method: child's BSA over 1.7 times the adult dose (TPD4 Reference, p884).
 - The surface rule is better than weight alone (Anders 1992, TOP Reference, p536).
 
 > [!TIP]
@@ -65587,18 +65587,18 @@ Draw an **infant outline** with three labelled organs: **gut** (low acid, slow e
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Enumerate the various drug dosage formulas and explain in detail about dosage calculation using body surface area (questionnaire item 2, *TPD Reference, p824*).
+* **Long Essay (15 Marks):** Enumerate the various drug dosage formulas and explain in detail about dosage calculation using body surface area (questionnaire item 2, *TPD4 Reference, p885*).
 * **Short Notes (5 Marks each):** (a) Clark's and Young's rules; (b) Body surface area method; (c) Gabius' and Catzel's fractions.
 * **Brief Answers (2 Marks each):** (1) Fried's rule; (2) Dilling's rule; (3) DuBois formula; (4) Augsberger's rule.
 
-### Verbatim Lines *(TPD Reference, p821)*
+### Verbatim Lines *(TPD4 Reference, p884)*
 > **Clark's rule:** "The rule is to divide the weight of the child in pounds, by the average weight of the adult, 150, and to take this fraction of the adult dose."
 
 > **Young's rule:** "It is to divide the age of the child by the age plus 12, and the resulting fraction is the portion of the adult dose, which is to be used."
 
 > **Dilling's rule:** "It consists of dividing the age by 20, to obtain the fraction of the adult dose, which is required."
 
-### Basis of Dosage *(TPD Reference, p821)*
+### Basis of Dosage *(TPD4 Reference, p884)*
 * No rules guarantee efficacy and safety of drugs in children, especially the newborn.
 * The **most rational approach**: dosages based on pharmacokinetic data for a given age group, adjusted to the desired response and each person's drug-handling capability.
 * Dosage requirements constantly change as a function of age.
@@ -65608,7 +65608,7 @@ Draw an **infant outline** with three labelled organs: **gut** (low acid, slow e
 
 #### 2. Rules Based on Weight or Age
 
-*(TPD Reference, p821-822; formulas read from the page image)*
+*(TPD4 Reference, p884; formulas read from the page image)*
 
 | Rule | Formula (fraction x adult dose = child dose) | Based on | Remark |
 | :--- | :--- | :--- | :--- |
@@ -65623,12 +65623,12 @@ Draw an **infant outline** with three labelled organs: **gut** (low acid, slow e
 
 *TOP Reference (p536)* gives only **Clark's and Young's** rules, with the same formulas.
 
-### Gabius' Rule: Fractions of the Adult Dose *(TPD Reference, p821)*
+### Gabius' Rule: Fractions of the Adult Dose *(TPD4 Reference, p884)*
 | Age | 1 year | 2 years | 3 years | 4 years | 7 years | 14 years | 20 years | 21 years |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Fraction** | 1/12 | 1/8 | 1/6 | 1/4 | 1/3 | 1/2 | 2/3 | Adult dose |
 
-### Catzel's Rule: Percentage of the Adult Dose *(TPD Reference, p822)*
+### Catzel's Rule: Percentage of the Adult Dose *(TPD4 Reference, p884)*
 A safe guide **based on surface area**, expressed as a percentage of the adult dose.
 
 | Age (years) | 1 | 3 | 7 | 12 |
@@ -65638,7 +65638,7 @@ A safe guide **based on surface area**, expressed as a percentage of the adult d
 
 #### 3. Body Surface Area (BSA) Method
 
-### Steps *(TPD Reference, p822)*
+### Steps *(TPD4 Reference, p884)*
 1. Find the child's BSA from a **nomogram** using height and weight, or calculate it with the **DuBois formula**:
 
 > **DuBois formula:** BSA (square meters) = body weight (kg) to the power 0.425 x height (cm) to the power 0.725 x 0.007184
@@ -65694,11 +65694,11 @@ A small child has a large surface for the weight, and metabolism, water loss and
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Denominators to remember:** Clark 150, Young age + 12, Cowling 24, Dilling 20, Bastedo 30, Fried 150 *(TPD p821-822)*.
-* **Catch question:** Clark and Fried both have 150. What is the difference? Clark uses pounds of weight; Fried uses months of age *(TPD p821-822)*.
-* **Catch question:** which list is based on surface area, Gabius or Catzel? Catzel *(TPD p822)*.
-* **Catch question:** at 7 years, how do Gabius and Catzel differ? One third against 50 percent *(TPD p821-822)*.
-* **Catch question:** which rule ignores weight completely? Young's *(TPD p821)*.
+* **Denominators to remember:** Clark 150, Young age + 12, Cowling 24, Dilling 20, Bastedo 30, Fried 150 *(TPD4 p884)*.
+* **Catch question:** Clark and Fried both have 150. What is the difference? Clark uses pounds of weight; Fried uses months of age *(TPD4 p884)*.
+* **Catch question:** which list is based on surface area, Gabius or Catzel? Catzel *(TPD4 p884)*.
+* **Catch question:** at 7 years, how do Gabius and Catzel differ? One third against 50 percent *(TPD4 p884)*.
+* **Catch question:** which rule ignores weight completely? Young's *(TPD4 p884)*.
 
 
 #### 7. Must-Draw Diagram: Dose Formula Board
@@ -65708,7 +65708,7 @@ Draw a **board of formulas** in two groups: weight or age rules (Clark, Young, C
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Clark versus Young versus BSA (TPD p821-822)
+##### Clark versus Young versus BSA (TPD4 p884)
 
 | Feature | Clark | Young | Body surface area |
 | --- | --- | --- | --- |
@@ -65717,7 +65717,7 @@ Draw a **board of formulas** in two groups: weight or age rules (Clark, Young, C
 | Limit | Assumes a 150 pound adult | Ignores weight; accurate up to the 11th year | Needs a nomogram or a calculation |
 
 
-##### Gabius versus Catzel (TPD p821-822)
+##### Gabius versus Catzel (TPD4 p884)
 
 | Age | Gabius | Catzel |
 | --- | --- | --- |
@@ -65732,21 +65732,21 @@ Draw a **board of formulas** in two groups: weight or age rules (Clark, Young, C
 
 
 ### High-Yield Viva Voce Pearls
-- State Clark's rule. (Answer: Weight in pounds divided by 150, times the adult dose [TPD p821].)
-- State Young's rule. (Answer: Age divided by age plus 12, times the adult dose [TPD p821].)
-- State Cowling's rule. (Answer: Age at next birthday divided by 24, times the adult dose [TPD p821].)
-- State Dilling's rule. (Answer: Age divided by 20, times the adult dose [TPD p821].)
-- State Bastedo's rule. (Answer: Age plus 3, divided by 30, of the adult dose [TPD p821].)
-- Which rule is for infants under one year? (Answer: Fried's rule, age in months divided by 150 [TPD p822].)
-- State Augsberger's rule by weight. (Answer: 1.5 times weight in kg plus 10, divided by 100, times the adult dose [TPD p822].)
-- State Augsberger's rule by age. (Answer: 4 times age plus 20, divided by 100, times the adult dose [TPD p822].)
-- Give the DuBois formula. (Answer: Weight in kg to the power 0.425, times height in cm to the power 0.725, times 0.007184 [TPD p822].)
-- How is the child dose found from BSA? (Answer: Child's BSA divided by 1.7, times the adult dose [TPD p822].)
-- Up to what ages are Young's and Cowling's rules accurate? (Answer: The 11th and the 15th year, according to Dilling [TPD p821].)
-- Gabius fraction at 7 and at 14 years? (Answer: One third and one half [TPD p821].)
-- Catzel percentages at 1, 3, 7 and 12 years? (Answer: 25, 35, 50 and 75 [TPD p822].)
+- State Clark's rule. (Answer: Weight in pounds divided by 150, times the adult dose [TPD4 p884].)
+- State Young's rule. (Answer: Age divided by age plus 12, times the adult dose [TPD4 p884].)
+- State Cowling's rule. (Answer: Age at next birthday divided by 24, times the adult dose [TPD4 p884].)
+- State Dilling's rule. (Answer: Age divided by 20, times the adult dose [TPD4 p884].)
+- State Bastedo's rule. (Answer: Age plus 3, divided by 30, of the adult dose [TPD4 p884].)
+- Which rule is for infants under one year? (Answer: Fried's rule, age in months divided by 150 [TPD4 p884].)
+- State Augsberger's rule by weight. (Answer: 1.5 times weight in kg plus 10, divided by 100, times the adult dose [TPD4 p884].)
+- State Augsberger's rule by age. (Answer: 4 times age plus 20, divided by 100, times the adult dose [TPD4 p884].)
+- Give the DuBois formula. (Answer: Weight in kg to the power 0.425, times height in cm to the power 0.725, times 0.007184 [TPD4 p884].)
+- How is the child dose found from BSA? (Answer: Child's BSA divided by 1.7, times the adult dose [TPD4 p884].)
+- Up to what ages are Young's and Cowling's rules accurate? (Answer: The 11th and the 15th year, according to Dilling [TPD4 p884].)
+- Gabius fraction at 7 and at 14 years? (Answer: One third and one half [TPD4 p884].)
+- Catzel percentages at 1, 3, 7 and 12 years? (Answer: 25, 35, 50 and 75 [TPD4 p884].)
 - What is the surface rule of Anders? (Answer: Adult dose times the weight ratio to the power 0.7 [TOP p536].)
-- What is the most rational basis of dosage? (Answer: Pharmacokinetic data for the age group, adjusted to response and the person's drug handling [TPD p821].)
+- What is the most rational basis of dosage? (Answer: Pharmacokinetic data for the age group, adjusted to response and the person's drug handling [TPD4 p884].)
 - What is used to titrate a dose? (Answer: Creatinine clearance, peak and trough levels, and the patient's response [TOP p535].)
 
 
@@ -65762,7 +65762,7 @@ Draw a **board of formulas** in two groups: weight or age rules (Clark, Young, C
 - For likely moderate to severe pain give analgesics by the clock for the first 36 to 48 hours, not as needed (TPD Reference, p822).
 - NSAIDs are first line for acute mild to moderate postoperative pain (TPD Reference, p822).
 - Opioids are added to nonopioids rather than given alone (TPD Reference, p822).
-- Paracetamol 10-15 mg/kg/dose every 4-6 hours, maximum 2.6 g in 24 hours (TPD Reference, p823).
+- Paracetamol 10-15 mg/kg/dose every 4-6 hours, maximum 2.6 g in 24 hours (TPD4 Reference, p885).
 - Aspirin is contraindicated in children below 12 years (TOP Reference, p534).
 
 > [!TIP]
@@ -65813,7 +65813,7 @@ Most dental pain is **inflammatory** in origin and hence responds well to drugs 
 
 #### 3. AAPD Guidelines on Analgesics
 
-*(TPD Reference, p822)*
+*(TPD Reference, p822; the 4th edition no longer prints this section)*
 
 * Pain assessment should account for the intensity and duration of pain from the procedure and also the **psychological status** of the patient.
 * If moderate to severe pain is likely, give analgesics on a **regular schedule for the first 36 to 48 hours**, not "as needed". This keeps plasma levels stable and reduces breakthrough pain.
@@ -65856,7 +65856,7 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
 
 #### 5. Doses: Both Books
 
-| Drug | Adult dose *(TPD Reference, p823)* | Child dose *(TPD Reference, p823)* | Child dose *(TOP Reference, p534)* |
+| Drug | Adult dose *(TPD4 Reference, p885)* | Child dose *(TPD4 Reference, p885)* | Child dose *(TOP Reference, p534)* |
 | :--- | :--- | :--- | :--- |
 | **Paracetamol** | 0.5-1 g every 4-6 hours; maximum 4 g/day | Below 12 years: **10-15 mg/kg/dose** every 4-6 hours as needed; maximum 90 mg/kg/24 hours but not above 2.6 g/24 hours. 12 years and above: 325-650 mg every 4-6 hours or 1000 mg 3-4 times a day | **14 mg/kg/dose**, 6 hourly |
 | **Ibuprofen** | 400-600 mg/dose every 6-8 hours; maximum 2400 mg/day | Below 12 years: **4-10 mg/kg/dose** every 6-8 hours as needed; maximum 40 mg/kg/24 hours. "Children 12 years": 200 mg every 4-6 hours, maximum 1.2 g/24 hours | **10-15 mg/kg/day** in divided doses |
@@ -65865,7 +65865,7 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
 | **Mefenamic acid** | 500 mg three times a day | Analgesic 10-25 mg/kg/day in 6 hourly doses; antipyretic 3 mg/kg/dose every 6 hours | Only named in a combination (p535) |
 | **Aspirin** | Not in the table | Not in the table | **30-65 mg/kg** at 4 to 6 hour interval; contraindicated below 12 years |
 
-[WARNING] The two ibuprofen figures use different units: TPD is **per dose**, TOP is **per day**.
+[WARNING] The two ibuprofen figures use different units: TPD4 is **per dose**, TOP is **per day**.
 
 [NOTE] "Children 12 years: 200 mg" probably means 12 years and above (unsure; the sign is missing in print). TOP does not say whether its aspirin figure is per dose or per day (unsure).
 
@@ -65889,8 +65889,8 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
 
 TOP asks for this in its self-assessment *(item 3, p536)* but prints no answer. **The answer below is extra**; the doses come from the tables, and the weight of 22 kg is an example.
 
-* **Analgesic:** paracetamol 10-15 mg/kg/dose *(TPD p823)* = 220 to 330 mg. Write 250 mg by mouth every 6 hours, regularly for the first 36 to 48 hours *(TPD p822)*.
-* **Antibiotic, only if infection is spreading** (swelling, fever): amoxicillin 20-40 mg/kg/day in 3 doses *(TPD p823)* = 440 to 880 mg/day. Write 250 mg by mouth every 8 hours, which is 34 mg/kg/day.
+* **Analgesic:** paracetamol 10-15 mg/kg/dose *(TPD4 p885)* = 220 to 330 mg. Write 250 mg by mouth every 6 hours, regularly for the first 36 to 48 hours *(TPD p822)*.
+* **Antibiotic, only if infection is spreading** (swelling, fever): amoxicillin 20-40 mg/kg/day in 3 doses *(TPD4 p885)* = 440 to 880 mg/day. Write 250 mg by mouth every 8 hours, which is 34 mg/kg/day.
 * **Ask first:** penicillin allergy, asthma, liver or kidney disease, other medicines.
 * **Write on the paper:** name, age, **weight**, date, drug, strength, dose, frequency, days, instructions, signature.
 * Infection limited to the pulp or the tissue just around it usually needs no antibiotic *(TPD p824)*.
@@ -65923,7 +65923,7 @@ Draw a **tooth, nerve and brain**. Mark where **peripheral** drugs act (at the i
 | Dependence | Serious | Low |
 
 
-##### Paracetamol versus Ibuprofen in Children (TPD p823; TOP p534)
+##### Paracetamol versus Ibuprofen in Children (TPD4 p885; TOP p534)
 
 | Feature | Paracetamol | Ibuprofen |
 | --- | --- | --- |
@@ -65949,13 +65949,13 @@ Draw a **tooth, nerve and brain**. Mark where **peripheral** drugs act (at the i
 - First line drugs for mild to moderate postoperative pain? (Answer: NSAIDs [TPD p822].)
 - Two side effects of opioids? (Answer: Sedation and respiratory depression [TPD p822].)
 - Which combination does the AAPD advise? (Answer: An NSAID with acetaminophen [TPD p822].)
-- Child dose of paracetamol? (Answer: 10-15 mg/kg/dose every 4-6 hours [TPD p823]; 14 mg/kg/dose 6 hourly [TOP p534].)
-- Child dose of ibuprofen? (Answer: 4-10 mg/kg/dose every 6-8 hours, maximum 40 mg/kg/24 hours [TPD p823]; 10-15 mg/kg/day in divided doses [TOP p534].)
-- Child dose of diclofenac? (Answer: 2-3 mg/kg/day [TPD p823]; 1-3 mg/kg/day [TOP p534].)
+- Child dose of paracetamol? (Answer: 10-15 mg/kg/dose every 4-6 hours [TPD4 p885]; 14 mg/kg/dose 6 hourly [TOP p534].)
+- Child dose of ibuprofen? (Answer: 4-10 mg/kg/dose every 6-8 hours, maximum 40 mg/kg/24 hours [TPD4 p885]; 10-15 mg/kg/day in divided doses [TOP p534].)
+- Child dose of diclofenac? (Answer: 2-3 mg/kg/day [TPD4 p885]; 1-3 mg/kg/day [TOP p534].)
 - How do NSAIDs act? (Answer: They inhibit prostaglandin synthesis by interfering with cyclooxygenase [TOP p534].)
 - Which other mediators does nimesulide inhibit? (Answer: Platelet activating factor, tumor necrosis factor, metalloprotease and histamine release [TOP p534].)
 - Below what age is aspirin contraindicated? (Answer: 12 years [TOP p534].)
-- Antipyretic dose of mefenamic acid? (Answer: 3 mg/kg/dose every 6 hours [TPD p823].)
+- Antipyretic dose of mefenamic acid? (Answer: 3 mg/kg/dose every 6 hours [TPD4 p885].)
 
 
 ---
@@ -66035,7 +66035,7 @@ The choice of antibiotic begins with the likely microorganisms *(TOP Reference, 
 
 #### 4. AAPD Guidelines by Dental Condition
 
-*(TPD Reference, p822 and p824)*
+*(TPD Reference, p822 and p824; the 4th edition no longer prints this section)*
 
 | Condition | Antibiotic? | Details |
 | :--- | :--- | :--- |
@@ -66066,7 +66066,7 @@ The choice of antibiotic begins with the likely microorganisms *(TOP Reference, 
 
 [NOTE] In practice the change is made for **allergy** to penicillin, not resistance (extra).
 
-[WARNING] Extra, not in either book's text: this is an old regimen. The American Heart Association guideline of **2007**, which TPD lists in its bibliography (p824), uses a **single** dose 30 to 60 minutes before the procedure (amoxicillin 50 mg/kg, not above 2 g), has no second dose and no erythromycin, and limits prophylaxis to the highest risk heart conditions. The 2021 update no longer recommends clindamycin. In an examination give the table and add this line.
+[WARNING] Extra, not in either book's text: this is an old regimen. The American Heart Association guideline of **2007**, which the textbook lists in its bibliography (TPD4 p885), uses a **single** dose 30 to 60 minutes before the procedure (amoxicillin 50 mg/kg, not above 2 g), has no second dose and no erythromycin, and limits prophylaxis to the highest risk heart conditions. The 2021 update no longer recommends clindamycin. In an examination give the table and add this line.
 
 ### Table 10.14: Patients at Risk from Bacteremia Induced Infections *(TOP Reference, p537)*
 **Prophylaxis indicated**
@@ -66150,11 +66150,11 @@ Draw a **flow chart** from "child with a dental problem" to three columns: **No*
 **Category:** Hospital Dentistry and Drugs | **Standard:** Short Note Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- Amoxicillin 20-40 mg/kg/day in divided doses every 8 hours, in both books (TPD Reference, p823; TOP Reference, p538).
-- Erythromycin 30-50 mg/kg/day every 6 hours, in both books (TPD Reference, p823; TOP Reference, p539).
-- Azithromycin 5-12 mg/kg once a day, maximum 500 mg/day (TPD Reference, p823).
-- Doxycycline and tetracycline are only for age 8 years or older (TPD Reference, p823).
-- Ciprofloxacin is to be avoided below 18 years (TPD Reference, p823).
+- Amoxicillin 20-40 mg/kg/day in divided doses every 8 hours, in both books (TPD4 Reference, p885; TOP Reference, p538).
+- Erythromycin 30-50 mg/kg/day every 6 hours, in both books (TPD4 Reference, p885; TOP Reference, p539).
+- Azithromycin 5-12 mg/kg once a day, maximum 500 mg/day (TPD Reference, p823; the 4th edition prints this line in the ciprofloxacin row by mistake, p885).
+- Doxycycline and tetracycline are only for age 8 years or older (TPD4 Reference, p885).
+- Ciprofloxacin is to be avoided below 18 years (TPD4 Reference, p885).
 - Penicillins and cephalexin attack the cell wall; erythromycin the ribosome; metronidazole the DNA (TOP Reference, p538-539).
 - Metronidazole gives a disulfiram like reaction with alcohol (TOP Reference, p539).
 
@@ -66184,14 +66184,14 @@ The chapters give a mode of action, not a one-line definition, for each drug.
 
 #### 2. Doses in Children: Both Books
 
-| Drug | Adult dose *(TPD Reference, p823)* | Child dose *(TPD Reference, p823)* | Child dose, oral *(TOP Reference, p538-539)* |
+| Drug | Adult dose *(TPD4 Reference, p885)* | Child dose *(TPD4 Reference, p885)* | Child dose, oral *(TOP Reference, p538-539)* |
 | :--- | :--- | :--- | :--- |
 | **Amoxicillin** | 250-500 mg 3 times a day | Above 3 months, up to 40 kg: **20-40 mg/kg/day** every 8 hours. Above 40 kg: 250-500 mg every 8 hours | **20-40 mg/kg/day** in 3 doses |
 | **Amoxicillin + clavulanic acid** | 250-500 mg + 125-250 mg, 3 times a day | Above 3 months, up to 40 kg: **25-45 mg/kg/day** every **12** hours. Above 40 kg: 500-875 mg every 12 hours | **20-40 mg/kg/day** in 3 doses, **8** hourly |
 | **Amoxicillin + cloxacillin** | Not in the table | Not in the table | 50-100 mg/kg of the combination daily in 3 doses |
 | **Ampicillin** | Not in the table | Not in the table | 50-100 mg/kg/day in 4 doses |
 | **Ciprofloxacin** | 250-500 mg every 12 hours | 25 mg/kg/day in 2 doses; **to be avoided below 18 years** | Not in the table |
-| **Azithromycin** | 500 mg once a day | 6 months to 16 years: **5-12 mg/kg once a day** (maximum 500 mg/day) or 30 mg/kg as a single dose (maximum 1500 mg). 16 years and above: 250-600 mg once a day or 1-2 g as a single dose | Not in the table |
+| **Azithromycin** | 500 mg once a day | 6 months to 16 years: **5-12 mg/kg once a day** (maximum 500 mg/day) or 30 mg/kg as a single dose (maximum 1500 mg) *(TPD Reference, p823)*. 16 years and above *(both editions)*: 250-600 mg once a day or 1-2 g as a single dose | Not in the table |
 | **Cephalexin** | 250-1000 mg every 6 hours (maximum 4 g/day) | Above 1 year: **25-100 mg/kg/day** every 6-8 hours (maximum 4 g/day) | **50-100 mg/kg/day** in 4 doses |
 | **Cefixime** | 200 mg twice a day for 7-10 days | 8 mg/kg/day in 2 doses | Not in the table |
 | **Erythromycin** | 250-500 mg (stearate or estolate) or 400 mg ethylsuccinate every 6 hours | **30-50 mg/kg/day** every 6 hours | **30-50 mg/kg/day** in 4 doses |
@@ -66200,12 +66200,14 @@ The chapters give a mode of action, not a one-line definition, for each drug.
 | **Cotrimoxazole** | Not in the table | Not in the table | 8 mg/kg TMP with 40 mg/kg SMZ in 2 doses, 12 hourly |
 | **Metronidazole** | 250-750 mg every 8 hours, not above 4 g in 24 hours | See below | **5 mg/kg** three times a day |
 
-### Metronidazole in Detail *(TPD Reference, p823)*
+### Metronidazole in Detail *(TPD4 Reference, p885)*
 * **Anaerobic skin and bone infections:** children "30/mg/day" in divided doses every 6 hours; adolescents and adults 7.5 mg/kg every 6 hours.
 * **Periodontal disease, including necrotizing ulcerative gingivitis:** adolescents and adults 250 mg every 6-8 hours for 10 days.
 * **Aggressive oral infections:** 250 mg 3 times a day **with amoxicillin** (250-375 mg 3 times a day) for 7-10 days.
 
-[NOTE] "30/mg/day" is a misprint. It is probably 30 mg/kg/day (unsure); TOP gives 5 mg/kg three times a day, which is 15 mg/kg/day.
+[WARNING] **Row slip in the 4th edition (p885).** The line "Children 6 months up to 16 years: 5-12 mg/kg one time/day (maximum 500 mg/day) or 30 mg/kg as a single dose (maximum 1,500 mg)" is printed at the end of the **ciprofloxacin** row. In the 3rd edition *(TPD Reference, p823)* it is the first line of the **azithromycin** row, and that is where it belongs: ciprofloxacin is "to be avoided in children below 18 years" in the same box. Do not quote it as a ciprofloxacin dose.
+
+[NOTE] "30/mg/day" is a misprint in both editions. It is probably 30 mg/kg/day (unsure); TOP gives 5 mg/kg three times a day, which is 15 mg/kg/day.
 
 
 #### 3. Table 10.15: Actions
@@ -66248,14 +66250,14 @@ TOP asks this in its self-assessment *(item 5, p536)*. This answer groups the re
 3. **Superinfection:** candidiasis.
 4. **Organ toxicity:** liver (erythromycin), kidney (cephalexin, metronidazole), blood (cotrimoxazole, metronidazole).
 5. **Electrolytes:** hyperkalemia with amoxicillin and clavulanate potassium.
-6. **Teeth:** staining by tetracycline *(TPD Reference, p821)*.
+6. **Teeth:** staining by tetracycline *(TPD4 Reference, p884)*.
 7. **Resistance** *(TOP p536; TPD p822)*.
 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Every 8 hours:** amoxicillin. **Every 6 hours:** erythromycin. **Once a day:** azithromycin *(TPD p823)*.
-* **Catch question:** co-amoxiclav 8 hourly or 12 hourly? TPD gives 12 hours at 25-45 mg/kg/day, TOP gives 8 hours at 20-40 *(TPD p823; TOP p538)*.
+* **Every 8 hours:** amoxicillin. **Every 6 hours:** erythromycin. **Once a day:** azithromycin *(TPD4 p885; child line TPD p823)*.
+* **Catch question:** co-amoxiclav 8 hourly or 12 hourly? TPD4 gives 12 hours at 25-45 mg/kg/day, TOP gives 8 hours at 20-40 *(TPD4 p885; TOP p538)*.
 * **Catch question:** why does metronidazole act only on anaerobes? They reduce its nitro group to the active form *(TOP p539)*.
 * **Catch question:** which antibiotic is dangerous with alcohol? Metronidazole *(TOP p539)*.
 * **Catch question:** cephalexin in a penicillin allergic child? TOP lists it as a contraindication *(TOP p539)*.
@@ -66268,7 +66270,7 @@ Draw **one bacterial cell** with a wall, ribosomes, folic acid pathway and DNA. 
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Amoxicillin versus Erythromycin versus Metronidazole (TPD p823; TOP p538-539)
+##### Amoxicillin versus Erythromycin versus Metronidazole (TPD4 p885; TOP p538-539)
 
 | Feature | Amoxicillin | Erythromycin | Metronidazole |
 | --- | --- | --- | --- |
@@ -66278,9 +66280,9 @@ Draw **one bacterial cell** with a wall, ribosomes, folic acid pathway and DNA. 
 | Avoid in | Penicillin allergy | Liver disease | Liver or kidney disease, alcohol |
 
 
-##### Where the Two Books Differ on Doses (TPD p823; TOP p538-539)
+##### Where the Two Books Differ on Doses (TPD4 p885; TOP p538-539)
 
-| Drug | TPD Reference | TOP Reference |
+| Drug | TPD4 Reference | TOP Reference |
 | --- | --- | --- |
 | Amoxicillin + clavulanate | 25-45 mg/kg/day, 12 hourly | 20-40 mg/kg/day, 8 hourly |
 | Cephalexin | 25-100 mg/kg/day, 6-8 hourly | 50-100 mg/kg/day, 6 hourly |
@@ -66292,14 +66294,14 @@ Draw **one bacterial cell** with a wall, ribosomes, folic acid pathway and DNA. 
 
 
 ### High-Yield Viva Voce Pearls
-- Child dose of amoxicillin? (Answer: 20-40 mg/kg/day in divided doses every 8 hours [TPD p823; TOP p538].)
-- Child dose of co-amoxiclav? (Answer: 25-45 mg/kg/day every 12 hours [TPD p823]; 20-40 mg/kg/day every 8 hours [TOP p538].)
-- Child dose of azithromycin? (Answer: 5-12 mg/kg once a day, maximum 500 mg/day [TPD p823].)
-- Child dose of erythromycin? (Answer: 30-50 mg/kg/day every 6 hours [TPD p823; TOP p539].)
-- Child dose of cefixime? (Answer: 8 mg/kg/day in 2 divided doses [TPD p823].)
-- From what age may doxycycline be given? (Answer: 8 years or older [TPD p823].)
-- Below what age is ciprofloxacin avoided? (Answer: 18 years [TPD p823].)
-- Dose of metronidazole with amoxicillin in aggressive oral infections? (Answer: 250 mg three times a day for 7-10 days [TPD p823].)
+- Child dose of amoxicillin? (Answer: 20-40 mg/kg/day in divided doses every 8 hours [TPD4 p885; TOP p538].)
+- Child dose of co-amoxiclav? (Answer: 25-45 mg/kg/day every 12 hours [TPD4 p885]; 20-40 mg/kg/day every 8 hours [TOP p538].)
+- Child dose of azithromycin? (Answer: 5-12 mg/kg once a day, maximum 500 mg/day [TPD p823]; the 4th edition prints this line in the ciprofloxacin row [TPD4 p885].)
+- Child dose of erythromycin? (Answer: 30-50 mg/kg/day every 6 hours [TPD4 p885; TOP p539].)
+- Child dose of cefixime? (Answer: 8 mg/kg/day in 2 divided doses [TPD4 p885].)
+- From what age may doxycycline be given? (Answer: 8 years or older [TPD4 p885].)
+- Below what age is ciprofloxacin avoided? (Answer: 18 years [TPD4 p885].)
+- Dose of metronidazole with amoxicillin in aggressive oral infections? (Answer: 250 mg three times a day for 7-10 days [TPD4 p885].)
 - How do penicillins act? (Answer: They interfere with cell wall replication, so the cell swells and bursts [TOP p538].)
 - How does erythromycin act? (Answer: It binds to the 50S ribosomal subunit and suppresses protein synthesis [TOP p539].)
 - How does cotrimoxazole act? (Answer: It blocks two consecutive steps of folic acid dependent synthesis: PABA antagonism and tetrahydrofolic acid [TOP p539].)
@@ -84093,39 +84095,39 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **History** | Wells 1844 N2O; Morton 1846 ether; thiopentone 1935 | TPD p811 |
-| **Cardinal features** | No pain, sleep and amnesia, immobility, no reflexes | TPD p811 |
-| **Contraindication** | Healthy, cooperative child with minimal needs | TPD p812 |
-| **Premedication** | Atropine 0.6 mg, child 0.02 mg/kg; ranitidine 150 mg; metoclopramide | TPD p812; TOP p170 |
-| **Consent** | Specific, written, updated on the day; blanket only for EUA | TPD p813 |
-| **Team** | Minimum three; two with BLS | TPD p814 |
-| **Monitoring** | Oximeter, end-tidal CO2, ECG and BP, temperature | TPD p814-815 |
-| **Home** | Water after 5 hours (3 in TOP); 24 hours of safety | TPD p815; TOP p173 |
-| **Guedel 1920** | Analgesia, delirium, surgical (4 planes), medullary paralysis | TPD p815-816 |
-| **Nitrous oxide** | MAC 105 percent; numb lips means inject LA | TPD p816 |
-| **Halothane** | 2-4 percent, then 0.5-1 percent; depresses the heart | TPD p817 |
-| **Thiopentone** | 3-5 mg/kg of 2.5 percent; ends by redistribution | TPD p817 |
-| **Propofol** | 2 mg/kg, then 9 mg/kg/hr; apnea 1 minute | TPD p818 |
-| **Ketamine** | 1-3 mg/kg IV, 5 IM; dissociative; breathing kept | TPD p818 |
+| **History** | Wells 1844 N2O; Morton 1846 ether; thiopentone 1935 | TPD4 p874 |
+| **Cardinal features** | No pain, sleep and amnesia, immobility, no reflexes | TPD4 p874 |
+| **Contraindication** | Healthy, cooperative child with minimal needs | TPD4 p875 |
+| **Premedication** | Atropine 0.6 mg, child 0.02 mg/kg; ranitidine 150 mg; metoclopramide | TPD4 p875; TOP p170 |
+| **Consent** | Specific, written, updated on the day; blanket only for EUA | TPD4 p877 |
+| **Team** | Minimum three; two with BLS | TPD4 p877 |
+| **Monitoring** | Oximeter, end-tidal CO2, ECG and BP, temperature | TPD4 p877-878 |
+| **Home** | Water after 5 hours (3 in TOP); 24 hours of safety | TPD4 p878; TOP p173 |
+| **Guedel 1920** | Analgesia, delirium, surgical (4 planes), medullary paralysis | TPD4 p878-879 |
+| **Nitrous oxide** | MAC 105 percent; numb lips means inject LA | TPD4 p879 |
+| **Halothane** | 2-4 percent, then 0.5-1 percent; depresses the heart | TPD4 p880 |
+| **Thiopentone** | 3-5 mg/kg of 2.5 percent; ends by redistribution | TPD4 p880 |
+| **Propofol** | 2 mg/kg, then 9 mg/kg/hr; apnea 1 minute | TPD4 p881 |
+| **Ketamine** | 1-3 mg/kg IV, 5 IM; dissociative; breathing kept | TPD4 p881 |
 
 
 #### 58. Master Matrix: Pharmacological Considerations in Pediatric Dentistry (Chapter 69)
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Infant's gut** | Low acid: penicillin favored, benzodiazepines delayed; less lipid soluble drug | TPD p820 |
-| **Liver and kidney** | Few enzymes, slow excretion: toxicity | TPD p820 |
-| **Clark** | Weight in pounds / 150 | TPD p821 |
-| **Young; Cowling; Dilling** | Age / (age + 12); next birthday / 24; age / 20 | TPD p821 |
-| **Bastedo; Fried** | (Age + 3) / 30; months / 150 | TPD p821-822 |
-| **BSA** | Child's BSA / 1.7; surface rule power 0.7 | TPD p822; TOP p536 |
+| **Infant's gut** | Low acid: penicillin favored, benzodiazepines delayed; less lipid soluble drug | TPD4 p883 |
+| **Liver and kidney** | Few enzymes, slow excretion: toxicity | TPD4 p883 |
+| **Clark** | Weight in pounds / 150 | TPD4 p884 |
+| **Young; Cowling; Dilling** | Age / (age + 12); next birthday / 24; age / 20 | TPD4 p884 |
+| **Bastedo; Fried** | (Age + 3) / 30; months / 150 | TPD4 p884 |
+| **BSA** | Child's BSA / 1.7; surface rule power 0.7 | TPD4 p884; TOP p536 |
 | **Analgesic schedule** | By the clock for 36 to 48 hours; NSAID first | TPD p822 |
-| **Paracetamol** | 10-15 mg/kg/dose; TOP 14 mg/kg/dose | TPD p823; TOP p534 |
-| **Ibuprofen** | 4-10 mg/kg/dose; TOP 10-15 mg/kg/**day** | TPD p823; TOP p534 |
-| **Amoxicillin** | 20-40 mg/kg/day, 8 hourly | TPD p823; TOP p538 |
-| **Erythromycin; azithromycin** | 30-50 mg/kg/day; 5-12 mg/kg once a day | TPD p823 |
+| **Paracetamol** | 10-15 mg/kg/dose; TOP 14 mg/kg/dose | TPD4 p885; TOP p534 |
+| **Ibuprofen** | 4-10 mg/kg/dose; TOP 10-15 mg/kg/**day** | TPD4 p885; TOP p534 |
+| **Amoxicillin** | 20-40 mg/kg/day, 8 hourly | TPD4 p885; TOP p538 |
+| **Erythromycin; azithromycin** | 30-50 mg/kg/day; 5-12 mg/kg once a day | TPD4 p885; TPD p823 for azithromycin |
 | **Metronidazole** | 5 mg/kg three times a day; no alcohol | TOP p539 |
-| **Tetracyclines** | Only from 8 years | TPD p823 |
+| **Tetracyclines** | Only from 8 years | TPD4 p885 |
 | **No antibiotic** | Pulpitis, localized swelling, sinus tract, viral disease | TPD p824 |
 | **Facial swelling** | Seven days | TPD p824 |
 | **Prophylaxis (TOP)** | Amoxicillin 50 mg/kg before, 25 mg/kg after 6 hours; now a single dose (extra) | TOP p537 |

@@ -6508,7 +6508,7 @@ def _svg_ch67_ages():
 
 
 def _svg_ch68_pillars():
-    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="GENERAL ANESTHESIA: FOUR PILLARS AND SIX PREMEDICANTS (TPD p811-812)")]
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="GENERAL ANESTHESIA: FOUR PILLARS AND SIX PREMEDICANTS (TPD4 p874-875)")]
     p.append('<path d="M60 104 L410 46 L760 104 Z" fill="#13223e" stroke="#f43f5e" stroke-width="2.5"/><rect x="60" y="204" width="700" height="14" fill="#f43f5e" fill-opacity=".6"/>' + _lines(410, 92, ["GENERAL ANESTHESIA"], 17, 18, "#ffffff", "middle"))
     for i, (a, b, c) in enumerate((("No pain", "all sensation lost", "#f43f5e"), ("Sleep", "and amnesia", "#fbbf24"), ("No movement", "muscles relaxed", "#38bdf8"), ("No reflexes", "airway unprotected", "#34d399"))):
         x = 76 + i * 174
@@ -6520,7 +6520,7 @@ def _svg_ch68_pillars():
 
 
 def _svg_ch68_pathway():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CARE PATHWAY AND MONITORING (TPD p813-815)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CARE PATHWAY AND MONITORING (TPD4 p876-878)")]
     p.append(_box(20, 50, 400, 58, "#94a3b8", [("1. REFERRING DENTIST", "#ffffff", True), ("cannot be managed in general practice", "#e2e8f0", False)], 16))
     p.append(_arrow(220, 108, 220, 126, "#e2e8f0") + _box(20, 128, 400, 78, "#fbbf24", [("2. ASSESSMENT (separate day)", "#ffffff", True), ("history, examination, radiographs", "#e2e8f0", False), ("one complete treatment plan", "#e2e8f0", False)], 16))
     for i, (a, b, d, c) in enumerate((("NO GA", "LA with or", "without sedation", "#34d399"), ("GA", "outpatient:", "written consent", "#38bdf8"), ("GA, HIGH RISK", "inpatient and", "pediatric team", "#f43f5e"))):
@@ -6538,7 +6538,7 @@ def _svg_ch68_pathway():
 
 
 def _svg_ch68_guedel():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="GUEDEL'S STAGES OF ETHER ANESTHESIA, 1920 (TPD p815-816)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="GUEDEL'S STAGES OF ETHER ANESTHESIA, 1920 (TPD4 p878-879)")]
     cols = ((110, 108, "1. ANALGESIA", "#34d399"), (222, 108, "2. DELIRIUM", "#fbbf24"), (334, 356, "3. SURGICAL ANESTHESIA", "#38bdf8"), (694, 112, "4. PARALYSIS", "#f43f5e"))
     for x, w, t, c in cols:
         p.append(f'<rect x="{x}" y="48" width="{w}" height="386" rx="6" fill="{c}" fill-opacity=".1" stroke="{c}" stroke-width="1.8"/>' + _lines(x + w / 2, 72, [t], 14.5, 18, c, "middle"))
@@ -6556,7 +6556,7 @@ def _svg_ch68_guedel():
 
 
 def _svg_ch68_drugs():
-    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="ANESTHETIC DRUGS AND WHY THIOPENTONE IS SHORT ACTING (TPD p816-818)")]
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="ANESTHETIC DRUGS AND WHY THIOPENTONE IS SHORT ACTING (TPD4 p879-881)")]
     p.append(_panel(20, 48, 400, 396, "CLASSIFICATION", "#38bdf8"))
     p.append(_box(36, 84, 368, 36, "#38bdf8", [("INHALATION", "#ffffff", True)], 16) + _lines(48, 146, ["Gas: nitrous oxide (MAC 105%)", "Liquids: ether, halothane, isoflurane,", "desflurane, sevoflurane"], 16, 25, "#e2e8f0"))
     p.append(_box(36, 214, 368, 36, "#f43f5e", [("INTRAVENOUS", "#ffffff", True)], 16))
@@ -6570,7 +6570,7 @@ def _svg_ch68_drugs():
 
 
 def _svg_ch69_infant():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="PATH OF A DRUG IN AN INFANT (TPD p820)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="PATH OF A DRUG IN AN INFANT (TPD4 p883)")]
     p.append('<circle cx="410" cy="104" r="46" fill="#fcd5b5"/><circle cx="394" cy="100" r="4" fill="#0b1329"/><circle cx="426" cy="100" r="4" fill="#0b1329"/><path d="M398 120 Q410 130 422 120" fill="none" stroke="#0b1329" stroke-width="3"/><path d="M364 154 Q410 140 456 154 Q486 250 460 334 Q410 352 360 334 Q334 250 364 154 Z" fill="#fcd5b5"/><path d="M362 172 Q322 206 312 250 M458 172 Q498 206 508 250 M384 340 Q372 376 380 408 M436 340 Q448 376 440 408" fill="none" stroke="#fcd5b5" stroke-width="26" stroke-linecap="round"/>')
     p.append('<path d="M372 196 Q410 176 448 200 Q440 226 404 220 Q376 218 372 196 Z" fill="#9f1239"/><path d="M426 236 Q450 238 444 262 Q432 280 408 270 Q398 254 412 250 Q424 250 426 236 Z" fill="#f59e0b"/><path d="M376 290 h62 q10 10 0 18 h-58 q-10 8 0 16 h50" fill="none" stroke="#f59e0b" stroke-width="8" stroke-linecap="round"/><path d="M372 238 q-18 14 0 30 q12 -4 6 -15 q6 -11 -6 -15 Z" fill="#0369a1"/>')
     p.append(_box(20, 60, 262, 116, "#f43f5e", [("LIVER", "#ffffff", True), ("few enzymes", "#e2e8f0", False), ("drug broken down slowly", "#e2e8f0", False), ("high risk of toxicity", "#fecdd3", False)], 16))
@@ -6583,7 +6583,7 @@ def _svg_ch69_infant():
 
 
 def _svg_ch69_formulas():
-    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="CHILD DOSE FORMULAS (TPD p821-822)")]
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="CHILD DOSE FORMULAS (TPD4 p884)")]
     p.append(_panel(20, 48, 400, 436, "FRACTION OF THE ADULT DOSE", "#38bdf8"))
     for i, (a, n, d, c) in enumerate((("Clark", "weight (lb)", "150", "#34d399"), ("Young", "age", "age + 12", "#fbbf24"), ("Cowling", "next birthday", "24", "#fbbf24"), ("Dilling", "age", "20", "#fbbf24"), ("Bastedo", "age + 3", "30", "#fbbf24"), ("Fried", "months", "150", "#fbbf24"), ("Surface area", "child BSA", "1.7", "#f43f5e"))):
         y = 108 + i * 50
@@ -6632,7 +6632,7 @@ def _svg_ch69_sites():
     p.append(_box(20, 262, 224, 116, "#34d399", [("COTRIMOXAZOLE", "#ffffff", True), ("blocks two steps", "#e2e8f0", False), ("8 mg TMP + 40 mg SMZ", "#e2e8f0", False), ("per kg, 2 doses", "#e2e8f0", False)], 15) + '<path d="M244 290 L300 224" stroke="#34d399" stroke-width="2.5"/>')
     p.append(_box(576, 60, 224, 116, "#fbbf24", [("ERYTHROMYCIN", "#ffffff", True), ("50S ribosome:", "#e2e8f0", False), ("no protein", "#e2e8f0", False), ("30-50 mg/kg/day", "#e2e8f0", False)], 15) + '<path d="M576 140 L504 184" stroke="#fbbf24" stroke-width="2.5"/>')
     p.append(_box(576, 262, 224, 116, "#a78bfa", [("METRONIDAZOLE", "#ffffff", True), ("anaerobes reduce it,", "#e2e8f0", False), ("it binds DNA", "#e2e8f0", False), ("5 mg/kg, 3 times a day", "#e2e8f0", False)], 15) + '<path d="M576 306 L488 272" stroke="#a78bfa" stroke-width="2.5"/>')
-    p.append(_lines(410, 408, ["Tetracyclines only from 8 years; ciprofloxacin avoided below 18 years (TPD p823)", "Doses in the boxes are from TOP p538-539"], 15.5, 24, "#fde68a", "middle"))
+    p.append(_lines(410, 408, ["Tetracyclines only from 8 years; ciprofloxacin avoided below 18 years (TPD4 p885)", "Doses in the boxes are from TOP p538-539"], 15.5, 24, "#fde68a", "middle"))
     return "".join(p) + '</svg>'
 
 
@@ -13434,17 +13434,17 @@ FLASHCARDS = {
         {"q": "Autoclave for HIV?", "a": "121 C, 15 minutes (TPD p846)."}
     ],
     "hosp_ch69_principles_pediatric_pharmacology": [
-        {"q": "Drugs favored by low gut acidity?", "a": "Weakly acidic, e.g. penicillin (TPD p820)."},
-        {"q": "Drugs avoided in porphyria?", "a": "Barbiturates (TPD p821)."},
-        {"q": "Least oxygen in anesthesia?", "a": "20 percent (TPD p821)."}
+        {"q": "Drugs favored by low gut acidity?", "a": "Weakly acidic, e.g. penicillin (TPD4 p883)."},
+        {"q": "Drugs avoided in porphyria?", "a": "Barbiturates (TPD4 p884)."},
+        {"q": "Least oxygen in anesthesia?", "a": "20 percent (TPD4 p884)."}
     ],
     "hosp_ch69_drug_dosage_formulas": [
-        {"q": "Young's rule?", "a": "Age / (age + 12) (TPD p821)."},
-        {"q": "Fried's rule?", "a": "Months / 150 (TPD p822)."},
-        {"q": "BSA rule?", "a": "Child's BSA / 1.7 (TPD p822)."}
+        {"q": "Young's rule?", "a": "Age / (age + 12) (TPD4 p884)."},
+        {"q": "Fried's rule?", "a": "Months / 150 (TPD4 p884)."},
+        {"q": "BSA rule?", "a": "Child's BSA / 1.7 (TPD4 p884)."}
     ],
     "hosp_ch69_analgesics": [
-        {"q": "Paracetamol for a child?", "a": "10-15 mg/kg/dose (TPD p823)."},
+        {"q": "Paracetamol for a child?", "a": "10-15 mg/kg/dose (TPD4 p885)."},
         {"q": "Analgesics by the clock for?", "a": "36 to 48 hours (TPD p822)."},
         {"q": "Aspirin is contraindicated below?", "a": "12 years (TOP p534)."}
     ],
@@ -13454,29 +13454,29 @@ FLASHCARDS = {
         {"q": "Avulsion: alternative to tetracycline?", "a": "Penicillin V (TPD p824)."}
     ],
     "hosp_ch69_common_antibiotics": [
-        {"q": "Amoxicillin for a child?", "a": "20-40 mg/kg/day, 8 hourly (TPD p823)."},
-        {"q": "Tetracycline from what age?", "a": "8 years (TPD p823)."},
+        {"q": "Amoxicillin for a child?", "a": "20-40 mg/kg/day, 8 hourly (TPD4 p885)."},
+        {"q": "Tetracycline from what age?", "a": "8 years (TPD4 p885)."},
         {"q": "Erythromycin binds to?", "a": "50S ribosome (TOP p539)."}
     ],
     "hosp_ch68_definition_indications_premedication": [
-        {"q": "Ether, 1846?", "a": "Morton (TPD p811)."},
-        {"q": "Cardinal features?", "a": "No pain, sleep, immobility, no reflexes (TPD p811)."},
-        {"q": "Atropine is for?", "a": "Less secretion (TPD p812)."}
+        {"q": "Ether, 1846?", "a": "Morton (TPD4 p874)."},
+        {"q": "Cardinal features?", "a": "No pain, sleep, immobility, no reflexes (TPD4 p874)."},
+        {"q": "Atropine is for?", "a": "Less secretion (TPD4 p875)."}
     ],
     "hosp_ch68_procedure_monitoring_discharge": [
-        {"q": "Minimum team?", "a": "Three (TPD p814)."},
-        {"q": "Monitor in an intubated patient?", "a": "End-tidal CO2 (TPD p815)."},
-        {"q": "Water after GA?", "a": "Usually after 5 hours (TPD p815)."}
+        {"q": "Minimum team?", "a": "Three (TPD4 p877)."},
+        {"q": "Monitor in an intubated patient?", "a": "End-tidal CO2 (TPD4 p878)."},
+        {"q": "Water after GA?", "a": "Usually after 5 hours (TPD4 p878)."}
     ],
     "hosp_ch68_stages_complications": [
-        {"q": "Guedel's year?", "a": "1920 (TPD p815)."},
-        {"q": "Plane 1 sign?", "a": "Roving eyeballs (TPD p816)."},
-        {"q": "Stage 4?", "a": "Medullary paralysis (TPD p816)."}
+        {"q": "Guedel's year?", "a": "1920 (TPD4 p878)."},
+        {"q": "Plane 1 sign?", "a": "Roving eyeballs (TPD4 p879)."},
+        {"q": "Stage 4?", "a": "Medullary paralysis (TPD4 p879)."}
     ],
     "hosp_ch68_anesthetic_drugs": [
-        {"q": "Propofol dose?", "a": "2 mg/kg, then 9 mg/kg/hr (TPD p818)."},
-        {"q": "Why is thiopentone short?", "a": "Redistribution (TPD p817)."},
-        {"q": "MAC of N2O?", "a": "105 percent (TPD p816)."}
+        {"q": "Propofol dose?", "a": "2 mg/kg, then 9 mg/kg/hr (TPD4 p881)."},
+        {"q": "Why is thiopentone short?", "a": "Redistribution (TPD4 p880)."},
+        {"q": "MAC of N2O?", "a": "105 percent (TPD4 p879)."}
     ],
     "hosp_ch67_cpr_principles_adult": [
         {"q": "C-A-B?", "a": "Compressions, Airway, Breathing (TPD4 p869)."},

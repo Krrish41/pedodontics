@@ -1287,38 +1287,38 @@ CHAPTERS = [
                 "title": "57. Master Matrix: General Anesthesia in Pediatric Dentistry (Chapter 68)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **History** | Wells 1844 N2O; Morton 1846 ether; thiopentone 1935 | TPD p811 |
-| **Cardinal features** | No pain, sleep and amnesia, immobility, no reflexes | TPD p811 |
-| **Contraindication** | Healthy, cooperative child with minimal needs | TPD p812 |
-| **Premedication** | Atropine 0.6 mg, child 0.02 mg/kg; ranitidine 150 mg; metoclopramide | TPD p812; TOP p170 |
-| **Consent** | Specific, written, updated on the day; blanket only for EUA | TPD p813 |
-| **Team** | Minimum three; two with BLS | TPD p814 |
-| **Monitoring** | Oximeter, end-tidal CO2, ECG and BP, temperature | TPD p814-815 |
-| **Home** | Water after 5 hours (3 in TOP); 24 hours of safety | TPD p815; TOP p173 |
-| **Guedel 1920** | Analgesia, delirium, surgical (4 planes), medullary paralysis | TPD p815-816 |
-| **Nitrous oxide** | MAC 105 percent; numb lips means inject LA | TPD p816 |
-| **Halothane** | 2-4 percent, then 0.5-1 percent; depresses the heart | TPD p817 |
-| **Thiopentone** | 3-5 mg/kg of 2.5 percent; ends by redistribution | TPD p817 |
-| **Propofol** | 2 mg/kg, then 9 mg/kg/hr; apnea 1 minute | TPD p818 |
-| **Ketamine** | 1-3 mg/kg IV, 5 IM; dissociative; breathing kept | TPD p818 |"""
+| **History** | Wells 1844 N2O; Morton 1846 ether; thiopentone 1935 | TPD4 p874 |
+| **Cardinal features** | No pain, sleep and amnesia, immobility, no reflexes | TPD4 p874 |
+| **Contraindication** | Healthy, cooperative child with minimal needs | TPD4 p875 |
+| **Premedication** | Atropine 0.6 mg, child 0.02 mg/kg; ranitidine 150 mg; metoclopramide | TPD4 p875; TOP p170 |
+| **Consent** | Specific, written, updated on the day; blanket only for EUA | TPD4 p877 |
+| **Team** | Minimum three; two with BLS | TPD4 p877 |
+| **Monitoring** | Oximeter, end-tidal CO2, ECG and BP, temperature | TPD4 p877-878 |
+| **Home** | Water after 5 hours (3 in TOP); 24 hours of safety | TPD4 p878; TOP p173 |
+| **Guedel 1920** | Analgesia, delirium, surgical (4 planes), medullary paralysis | TPD4 p878-879 |
+| **Nitrous oxide** | MAC 105 percent; numb lips means inject LA | TPD4 p879 |
+| **Halothane** | 2-4 percent, then 0.5-1 percent; depresses the heart | TPD4 p880 |
+| **Thiopentone** | 3-5 mg/kg of 2.5 percent; ends by redistribution | TPD4 p880 |
+| **Propofol** | 2 mg/kg, then 9 mg/kg/hr; apnea 1 minute | TPD4 p881 |
+| **Ketamine** | 1-3 mg/kg IV, 5 IM; dissociative; breathing kept | TPD4 p881 |"""
             },
             {
                 "title": "58. Master Matrix: Pharmacological Considerations in Pediatric Dentistry (Chapter 69)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Infant's gut** | Low acid: penicillin favored, benzodiazepines delayed; less lipid soluble drug | TPD p820 |
-| **Liver and kidney** | Few enzymes, slow excretion: toxicity | TPD p820 |
-| **Clark** | Weight in pounds / 150 | TPD p821 |
-| **Young; Cowling; Dilling** | Age / (age + 12); next birthday / 24; age / 20 | TPD p821 |
-| **Bastedo; Fried** | (Age + 3) / 30; months / 150 | TPD p821-822 |
-| **BSA** | Child's BSA / 1.7; surface rule power 0.7 | TPD p822; TOP p536 |
+| **Infant's gut** | Low acid: penicillin favored, benzodiazepines delayed; less lipid soluble drug | TPD4 p883 |
+| **Liver and kidney** | Few enzymes, slow excretion: toxicity | TPD4 p883 |
+| **Clark** | Weight in pounds / 150 | TPD4 p884 |
+| **Young; Cowling; Dilling** | Age / (age + 12); next birthday / 24; age / 20 | TPD4 p884 |
+| **Bastedo; Fried** | (Age + 3) / 30; months / 150 | TPD4 p884 |
+| **BSA** | Child's BSA / 1.7; surface rule power 0.7 | TPD4 p884; TOP p536 |
 | **Analgesic schedule** | By the clock for 36 to 48 hours; NSAID first | TPD p822 |
-| **Paracetamol** | 10-15 mg/kg/dose; TOP 14 mg/kg/dose | TPD p823; TOP p534 |
-| **Ibuprofen** | 4-10 mg/kg/dose; TOP 10-15 mg/kg/**day** | TPD p823; TOP p534 |
-| **Amoxicillin** | 20-40 mg/kg/day, 8 hourly | TPD p823; TOP p538 |
-| **Erythromycin; azithromycin** | 30-50 mg/kg/day; 5-12 mg/kg once a day | TPD p823 |
+| **Paracetamol** | 10-15 mg/kg/dose; TOP 14 mg/kg/dose | TPD4 p885; TOP p534 |
+| **Ibuprofen** | 4-10 mg/kg/dose; TOP 10-15 mg/kg/**day** | TPD4 p885; TOP p534 |
+| **Amoxicillin** | 20-40 mg/kg/day, 8 hourly | TPD4 p885; TOP p538 |
+| **Erythromycin; azithromycin** | 30-50 mg/kg/day; 5-12 mg/kg once a day | TPD4 p885; TPD p823 for azithromycin |
 | **Metronidazole** | 5 mg/kg three times a day; no alcohol | TOP p539 |
-| **Tetracyclines** | Only from 8 years | TPD p823 |
+| **Tetracyclines** | Only from 8 years | TPD4 p885 |
 | **No antibiotic** | Pulpitis, localized swelling, sinus tract, viral disease | TPD p824 |
 | **Facial swelling** | Seven days | TPD p824 |
 | **Prophylaxis (TOP)** | Amoxicillin 50 mg/kg before, 25 mg/kg after 6 hours; now a single dose (extra) | TOP p537 |"""
