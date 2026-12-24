@@ -3964,7 +3964,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch29_environment_foods_metabolism": {
-        "title": "Fluoride Belt Explorer: India (TPD p325)",
+        "title": "Fluoride Belt Explorer: India (TPD4 p353)",
         "types": [
             {"name": "70 to 100 Percent", "badge": "Most Affected", "hemodynamics": "3 States", "summary": "Rajasthan, Gujarat and Andhra Pradesh."},
             {"name": "40 to 70 Percent", "badge": "Widely Affected", "hemodynamics": "North, Center, South", "summary": "Haryana reaches 48.0 ppm and Punjab 42.5 ppm."},
@@ -3982,7 +3982,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch29_mechanism_of_action": {
-        "title": "Mechanism Explorer (TPD p329)",
+        "title": "Mechanism Explorer (TPD4 p356)",
         "types": [
             {"name": "Acts on the Crystal", "badge": "Tooth", "hemodynamics": "Less Soluble", "summary": "Improved crystallinity, void theory and fluorapatite formation."},
             {"name": "Acts on Bacteria", "badge": "Plaque", "hemodynamics": "Less Acid", "summary": "Enolase inhibition, thiol oxidation by SnF2, less glucose uptake above 2 ppm."},
@@ -3991,7 +3991,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch29_water_school_fluoridation": {
-        "title": "Fluoridation Equipment Explorer (TPD p331)",
+        "title": "Fluoridation Equipment Explorer (TPD4 p359)",
         "types": [
             {"name": "Saturator", "badge": "4 Percent NaF", "hemodynamics": "Below 3.8 Million L/day", "summary": "Solution injected by a pump; the gravel bed needs cleaning."},
             {"name": "Dry Feeder", "badge": "Powder", "hemodynamics": "3.8 to 19 Million L/day", "summary": "Powder goes into a dissolving basin; pipes may block."},
@@ -3999,7 +3999,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch29_salt_milk_supplements": {
-        "title": "Supplement Dose Explorer, Water Below 0.3 ppm (TPD p333)",
+        "title": "Supplement Dose Explorer, Water Below 0.3 ppm (TPD4 p360)",
         "types": [
             {"name": "Birth to 6 Months", "badge": "None", "hemodynamics": "0 mg", "summary": "No supplement at any water level."},
             {"name": "6 Months to 3 Years", "badge": "Drops", "hemodynamics": "0.25 mg", "summary": "None if water has 0.3 ppm or more."},
@@ -4008,7 +4008,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch29_topical_naf_snf2_apf": {
-        "title": "Topical Agent Explorer (TPD p333-336)",
+        "title": "Topical Agent Explorer (TPD4 p361-363)",
         "types": [
             {"name": "Sodium Fluoride", "badge": "2 Percent", "hemodynamics": "4 Weekly Visits", "summary": "Neutral, stable, no stain; choking off effect."},
             {"name": "Stannous Fluoride", "badge": "8 Percent", "hemodynamics": "Once a Year", "summary": "Fresh mix; metallic taste; stains teeth."},
@@ -4019,14 +4019,14 @@ CLASSIFICATION_PRESETS = {
     "prev_ch29_varnish_foam_sdf": {
         "title": "Varnish, Foam and SDF Explorer",
         "types": [
-            {"name": "Duraphat", "badge": "22,600 ppm", "hemodynamics": "Sodium Fluoride", "summary": "Most effective varnish (TPD p336, p346)."},
-            {"name": "Fluor Protector", "badge": "7000 ppm", "hemodynamics": "Difluorosilane", "summary": "Twice the deposit, less caries inhibition (TPD p337)."},
+            {"name": "Duraphat", "badge": "22,600 ppm", "hemodynamics": "Sodium Fluoride", "summary": "Most effective varnish (TPD4 p364, p373)."},
+            {"name": "Fluor Protector", "badge": "7000 ppm", "hemodynamics": "Difluorosilane", "summary": "Twice the deposit, less caries inhibition (TPD4 p364)."},
             {"name": "Foam", "badge": "9200 ppm", "hemodynamics": "pH 4.5", "summary": "Light and flows well, but poor retention (TOP p265)."},
             {"name": "SDF", "badge": "38 Percent", "hemodynamics": "44,800 ppm", "summary": "Arrests cavitated lesions; stains them black (AAPD Guideline)."}
         ]
     },
     "prev_ch29_self_applied_slow_release": {
-        "title": "Slow-Release Device Explorer (TPD p344-346)",
+        "title": "Slow-Release Device Explorer (TPD4 p372-373)",
         "types": [
             {"name": "Copolymer Membrane", "badge": "Cowsar 1976", "hemodynamics": "Up to 180 Days", "summary": "HEMA/MMA core and membrane, 0.02 to 1.0 mg F a day."},
             {"name": "Fluoride Glass", "badge": "Leeds", "hemodynamics": "Up to 2 Years", "summary": "Dome, then kidney, then disk in a plastic bracket."},
@@ -4034,7 +4034,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch29_toxicity_fluorosis": {
-        "title": "Dean's Index Explorer (TPD p341)",
+        "title": "Dean's Index Explorer (TPD4 p369)",
         "types": [
             {"name": "Questionable", "badge": "0.5", "hemodynamics": "Few Flecks", "summary": "A few white flecks to occasional white spots."},
             {"name": "Very Mild", "badge": "1", "hemodynamics": "Up to 25 Percent", "summary": "Small, opaque, paper white areas."},
@@ -4044,7 +4044,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch29_defluoridation_nalgonda": {
-        "title": "Defluoridation Method Explorer (TPD p342-343)",
+        "title": "Defluoridation Method Explorer (TPD4 p369-371)",
         "types": [
             {"name": "Adsorption", "badge": "Activated Alumina", "hemodynamics": "Bone Char, Brick", "summary": "Fluoride is held on the surface of the agent."},
             {"name": "Ion Exchange", "badge": "Defluoron-2", "hemodynamics": "Resins", "summary": "Sulphonated coal on the aluminum cycle, 1968."},
@@ -6761,7 +6761,7 @@ SPOTTER_HOTSPOTS = [
         "title": "White Tips and Fine Lines",
         "clue": "A child from an endemic village has fine white lines along the perikymata, best seen when dried, and opaque white cusp tips.",
         "diagnosis": "Early dental fluorosis with the snow cap phenomenon.",
-        "viva_pearl": "Grade by enamel change and not by brown color, which is posteruptive (TPD p340-341)."
+        "viva_pearl": "Grade by enamel change and not by brown color, which is posteruptive (TPD4 p367)."
     },
     {
         "id": "spot_ch29_black",
@@ -6775,7 +6775,7 @@ SPOTTER_HOTSPOTS = [
         "title": "A Bucket with a Raised Tap",
         "clue": "A 25 L bucket has a tap 4 cm above its base. Lime, bleaching powder and alum are added, stirred for 10 minutes and left for 1 hour.",
         "diagnosis": "Nalgonda technique of defluoridation.",
-        "viva_pearl": "Lime settles, bleach disinfects, alum coagulates (TPD p343)."
+        "viva_pearl": "Lime settles, bleach disinfects, alum coagulates (TPD4 p371)."
     },
     {
         "id": "spot_ch26_frosted",
@@ -9121,7 +9121,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_naf_snf2",
-        "title": "Sodium versus Stannous Fluoride (TPD p333-335)",
+        "title": "Sodium versus Stannous Fluoride (TPD4 p361-362)",
         "table": [
             ["Strength", "NaF: 2 percent, pH 7", "SnF2: 8 percent, pH 2.1-2.3"],
             ["Visits", "NaF: 4 weekly at 3, 7, 11, 13 years", "SnF2: once a year"],
@@ -9131,7 +9131,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_duraphat_fluorprotector",
-        "title": "Duraphat versus Fluor Protector (TPD p336-337)",
+        "title": "Duraphat versus Fluor Protector (TPD4 p364)",
         "table": [
             ["Compound", "Duraphat: sodium fluoride", "Fluor Protector: difluorosilane"],
             ["Fluoride", "Duraphat: 22,600 ppm", "Fluor Protector: 7000 ppm"],

@@ -394,7 +394,7 @@ At **10 months** the child is assertive and parents may give in. Dilute graduall
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** clean before teeth erupt? Yes, from the first week *(TOP p222)*. TPD starts by the first tooth *(TPD p314)*.
+                "content": """* **Catch question:** clean before teeth erupt? Yes, from the first week *(TOP p222)*. TPD4 starts by the first tooth *(TPD4 p342)*.
 * **Catch question:** who sees the infant first, dentist or pediatrician? Pediatrician *(TOP p223)*.
 * **Nowak twice:** 1995 anticipatory guidance, 1997 goal of the first visit *(TOP p218, p221)*."""
             },
@@ -416,7 +416,7 @@ At **10 months** the child is assertive and parents may give in. Dilute graduall
                 "title": "Gum Pad versus Tooth Cleaning in Infancy",
                 "headers": ["Feature", "Gum pads", "Teeth"],
                 "rows": [
-                    ["Start", "First week of birth (TOP p222)", "As they erupt (TOP p221; TPD p314)"],
+                    ["Start", "First week of birth (TOP p222)", "As they erupt (TOP p221; TPD4 p342)"],
                     ["Tool", "2 x 2 inch gauze, finger cot, wipes (TOP p222)", "Cloth or soft brush (TOP p224)"]
                 ]
             }
@@ -680,7 +680,7 @@ Many children have dental disease **before 3 years**; nursing caries is a partic
                 "content": """* **Fluoride paste once, twice, thrice:** 3 to 6 years, 6 to 12 years, adolescent *(TOP p228-229)*.
 * **Catch question:** total sugar or number of exposures? Exposures *(TOP p228)*.
 * **Catch question:** is fruit juice a safe snack? No, it is on the avoid list *(TOP p226)*.
-* **Age of skill:** TOP says **10** years *(p229)*; TPD says **10 or 11** *(TPD p315)*."""
+* **Age of skill:** TOP says **10** years *(p229)*; TPD4 says **10 or 11** *(TPD4 p343)*."""
             },
             {
                 "title": "7. Must-Draw Diagram: Ladder of Advice",

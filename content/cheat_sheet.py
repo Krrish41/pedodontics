@@ -42,7 +42,7 @@ CHAPTERS = [
             "Disabled child: same goals, modified means; hygienist leads, checklist monitors; 5 support levels; 5 positions; grasp: velcro, closure: thick grip, manipulation: Superbrush or powered, reach: long handle; chlorhexidine by spray or swab; fluoride gel by brush, trays usually contraindicated (TPD4 p345-349).",
             "Infant and parent: microbes 6-8 h after birth; first visit within 6 months of first tooth; Nowak 1995 guidance, 1997 first visit; gum pads first week, 2 x 2 inch gauze, twice a day; bottle dilution 1/3, 2/3, water; recall 3 months high risk, 6 months low; paste once, twice, thrice by age; injuries 12-30 months (TOP p217-230).",
             "Sealants: Simonsen 1978; Nagano V 34, IK 26, I 19, U 14, inverted Y 7%; Buonocore 1955, Bowen 1965, Nuva-Seal 1971; 37% acid, 30 s primary, 20 s permanent, wash 30, dry 15, re-etch 10; ages 3-4, 6-7, 11-13 (TPD4 p311-319; TOP p242).",
-            "Fluorides: 1 ppm; ppm = 0.34/E; school 4.5 times; NaF 2% x 4, SnF2 8% yearly, APF 1.23% twice a year; Duraphat 22,600 ppm; supplements 0.25, 0.50, 1.00 mg; safe 8-16, toxic 16-32, lethal 32-64 mg/kg; act at 5 and 15 mg/kg; Dean 0-4, TF 0-9; Nalgonda 1974 (TPD p331-343).",
+            "Fluorides: 1 ppm; ppm = 0.34/E; school 4.5 times; NaF 2% x 4, SnF2 8% yearly, APF 1.23% twice a year; Duraphat 22,600 ppm; supplements 0.25, 0.50, 1.00 mg; safe 8-16, toxic 16-32, lethal 32-64 mg/kg; act at 5 and 15 mg/kg; Dean 0-4, TF 0-9; Nalgonda 1974 (TPD4 p357-371).",
             "Operative dentistry: Black 1924, Simon VI, Finn, Mount and Hume 1998 (3 x 4); enamel 1 mm; Class I 0.5 mm into dentin, total 1.5-2.0; isthmus 1/2 (TPD4) or 1/3 (TOP); 1.6 mm to horn, Rodda 1 mm; pulp 46 and 55 C, 2 mm dentin; Barnum 1864; dam 0.15-0.35 mm; air abrasion 27 or 50 micrometres, 100 psi (TPD4 p575-590; TOP p280-298).",
             "Materials: high copper above 12%, creep 0.05-0.09%, condense in 4 min, mercury 50 micrograms per cubic metre; composite Bowen 1962, etch 37%, 20-30 micrometres, 400-500 nm, 1-2 mm layers; Ca(OH)2 pH 12.5-12.8, Hermann; GIC Wilson and Kent 1969, 1.5:1 and 3:1, 10% polyacrylic 10 s, 10 ppm fluoride; zirconomer, the white amalgam (TPD4 p592-607; TOP p299-313).",
             "Minimal intervention: control, remineralize, minimal surgery, repair; Knight and Hunt 1984, Mount and Hume 1997, 3 sites and sizes 0-4; tunnel 2-2.5 mm below ridge, slot in deciduous teeth, proximal approach radiopaque; laminate etch 15 s; partial excavation 80% vs stepwise 56% (TPD4 p609-613; TOP p313-320; AAPD Restorative p2-3).",
@@ -163,11 +163,11 @@ CHAPTERS = [
             "Source of papain? (Answer: Carica papaya latex [TPD4 p569].)",
             "Who introduced acid etching? (Answer: Buonocore, 1955 [TPD4 p312].)",
             "Etching time, primary and permanent? (Answer: 30 and 20 seconds [TPD4 p318].)",
-            "Most caries-prone fissure? (Answer: Inverted Y [TPD4 p324].)",
-            "What is the choking off effect? (Answer: The first CaF2 layer blocks further fluoride uptake [TPD p334].)",
-            "Fluoride level in school water? (Answer: 4.5 times normal [TPD p332].)",
-            "Lethal dose of fluoride? (Answer: 32 to 64 mg/kg [TPD p339].)",
-            "Three chemicals of the Nalgonda technique? (Answer: Lime, bleaching powder, alum [TPD p343].)",
+            "Most caries-prone fissure? (Answer: Inverted Y [TPD4 p352].)",
+            "What is the choking off effect? (Answer: The first CaF2 layer blocks further fluoride uptake [TPD4 p361].)",
+            "Fluoride level in school water? (Answer: 4.5 times normal [TPD4 p359].)",
+            "Lethal dose of fluoride? (Answer: 32 to 64 mg/kg [TPD4 p366].)",
+            "Three chemicals of the Nalgonda technique? (Answer: Lime, bleaching powder, alum [TPD4 p371].)",
             "Who gave the pedodontic triangle? (Answer: Wright, 1975; modified by McDonald et al., 2004 [TPD4 p40].)",
             "Father of Pedodontics, and in India? (Answer: Robert Bunon; Dr BR Vacher [TPD4 p44].)",
             "AAPD position on the first dental visit? (Answer: Within 6 months of eruption of the first primary tooth, 1986 [TPD4 p47].)",
@@ -537,20 +537,20 @@ CHAPTERS = [
                 "title": "18. Master Matrix: Fluorides (Chapter 29)",
                 "content": """| Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **Metabolism** | TPD p326 | Stomach, passive diffusion; kidney excretes | Half-life 4-10 h; 40-60 percent in 24 h |
+| **Metabolism** | TPD4 p354 | Stomach, passive diffusion; kidney excretes | Half-life 4-10 h (TPD p326); 40-60 percent in 24 h |
 | **Mottled enamel** | McKay 1901; Churchill 1931 | Colorado stains; Bauxite water | 13.7 ppm |
 | **Shoe Leather Survey** | Dean 1934 | Pitting at 4 ppm or more | 1197, 632, 97 |
 | **First fluoridation** | Grand Rapids 1945 | Control Muskegon | DMF 12.48 to 6.22 |
 | **Optimum level** | USPH 1986; WHO 1994; US 2015 | Falls in hot climates | 0.7-1.2; 0.5-1.0; 0.7 ppm |
 | **Formula** | Galagan, Vermillion 1957 | ppm = 0.34/E | E = -0.038 + 0.0062 x t |
 | **Salt, milk** | Wespi 1955; Ziegler 1956 | Salt viable in India, milk not | 200-350 mgF/kg; 0.625 mg in 250 mL |
-| **Supplements** | TPD p333 | None before 6 months or above 0.6 ppm | 0.25, 0.50, 1.00 mg |
+| **Supplements** | TPD4 p360 | None before 6 months or above 0.6 ppm | 0.25, 0.50, 1.00 mg |
 | **NaF** | Knutson, Feldman 1948 | Choking off | 2 percent; 3, 7, 11, 13 years |
 | **SnF2** | Dudding, Muhler 1957 | Fresh mix, stains | 8 percent, yearly |
 | **APF** | Brudevold 1963 | DCPD | 1.23 percent F, twice a year |
 | **Varnish** | Schmidt 1964 | Lower arch first, no cotton rolls | 22,600 and 7000 ppm |
 | **SDF** | AAPD 2017 | Arrests cavitated primary lesions, stains black | 38 percent; 68 percent arrested |
-| **Toxicity** | TPD p339 | Milk, vomiting, calcium gluconate | 8-16, 16-32, 32-64 mg/kg |
+| **Toxicity** | TPD4 p366-367 | Milk, vomiting, calcium gluconate | 8-16, 16-32, 32-64 mg/kg |
 | **Indices** | Dean 1934; TF; FDI 1989 | Grade enamel, not stain | 0-4; 0-9; 1-5 |
 | **Skeletal fluorosis** | Teotia | Marble white bone | Over 4 mild, over 8 ppm severe |
 | **Nalgonda** | Nawalakhe 1974 | Lime, bleaching powder, alum | Stir 10 min, settle 1 h |"""
