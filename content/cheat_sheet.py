@@ -880,25 +880,26 @@ CHAPTERS = [
                 "title": "35. Master Matrix: Oral Habits (Chapter 30)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Habit (Boucher)** | Repeated performance, relatively fixed, consistent, easy, almost automatic | TPD p351 |
-| **Classifications** | James 1923; Kingsley 1958; Morris and Bohanna 1969; Klein 1971; Finn 1987 | TPD p351-352; TOP p435 |
-| **Subtelny 1973** | A 50; B 13 to 24; C 18; D 6 percent | TPD p352-353 |
-| **Theories** | Freud; Davidson 1967; Sears and Wise 1982; Benjamin 1962; Johnson and Larson 1993 | TPD p353; TOP p437-439 |
-| **Thumb sucking signs** | Dishpan thumb, proclined upper incisors, open bite, V arch, crossbite | TPD p354; TOP p440-442 |
-| **Psychological** | Dunlop's beta hypothesis; six steps; three alarm system | TPD p355-356 |
-| **Appliances** | Crib; hay rake 1951; blue grass 1991; quad helix; oral screen 1912 | TPD p357-358 |
-| **Appliance age** | 3 to 4 1/2 years; blue grass 7 to 13 years | TPD p356-357 |
-| **Pacifier** | Nipple confusion, N-nitrosamines, latex allergy; curtail from 2 years | TPD p360 |
-| **Tongue thrust types** | Physiologic, habitual, functional, anatomic | TPD p360 |
-| **Simple; complex** | Teeth together; teeth apart with silent temporalis | TPD p361-362 |
-| **4S exercise** | Spot, salivate, squeeze, swallow | TPD p363; TOP p450 |
+| **Habit (Boucher)** | Repeated performance, relatively fixed, consistent, easy, almost automatic | TPD4 p379 |
+| **Classifications** | James 1923; Kingsley 1958; Morris and Bohanna 1969; Klein 1971; Finn 1987 | TPD4 p379-380; TOP p435 |
+| **Subtelny 1973** | A 50; B 13 to 24; C 18; D 6 percent | TPD4 p381 |
+| **Theories** | Freud; Davidson 1967; Sears and Wise 1982; Benjamin 1962; Johnson and Larson 1993 | TPD4 p381; TOP p437-439 |
+| **Thumb sucking signs** | Dishpan thumb, proclined upper incisors, open bite, V arch, crossbite | TPD4 p382-383; TOP p440-442 |
+| **Psychological** | Dunlop's beta hypothesis; six steps; three alarm system | TPD4 p384 |
+| **Appliances** | Crib; hay rake 1951; blue grass 1991; quad helix; oral screen 1912 | TPD4 p384-385 |
+| **Appliance age** | 3 to 4 1/2 years; blue grass 7 to 13 years | TPD4 p384-385 |
+| **Elbow guard** | RURS' guard keeps the thumb from the mouth; revised three alarm system 2015 adds a musical chip | TPD4 p387-388 |
+| **Pacifier** | Nipple confusion, N-nitrosamines, latex allergy; curtail from 2 years | TPD4 p388 |
+| **Tongue thrust types** | Physiologic, habitual, functional, anatomic | TPD4 p388 |
+| **Simple; complex** | Teeth together; teeth apart with silent temporalis | TPD4 p389-390 |
+| **4S exercise** | Spot, salivate, squeeze, swallow | TPD4 p391; TOP p450 |
 | **Fixed tongue crib** | 0.040 inch bar; behind the lower cingulum; 4 to 9 months | TOP p451-452 |
-| **Mouth breathing** | Obstructive, habitual, anatomic (Finn 1987) | TPD p364; TOP p453 |
-| **Tests** | Mirror, butterfly, Massler's water, plethysmography, cephalometrics | TPD p365 |
-| **Bruxism** | Grinding when not chewing or swallowing; 7 to 88 percent of children | TPD p365; TOP p458 |
-| **Lip habit** | Not self-correcting; lip bumper, oral screen, lip protector | TPD p367; TOP p462-463 |
-| **Nail biting** | 43 percent of adolescents; absent before 3 years | TPD p367; TOP p463 |
-| **Self-injury** | Organic (Lesch-Nyhan, De Lange) or functional A, B, C | TPD p368; TOP p465 |"""
+| **Mouth breathing** | Obstructive, habitual, anatomic (Finn 1987) | TPD4 p392; TOP p453 |
+| **Tests** | Mirror, butterfly, Massler's water, plethysmography, cephalometrics | TPD4 p392 |
+| **Bruxism** | Grinding when not chewing or swallowing; 7 to 88 percent of children | TPD4 p394; TOP p458 |
+| **Lip habit** | Not self-correcting; lip bumper, oral screen, lip protector | TPD4 p395; TOP p462-463 |
+| **Nail biting** | 43 percent of adolescents; absent before 3 years | TPD4 p395; TOP p463 |
+| **Self-injury** | Organic (Lesch-Nyhan, De Lange) or functional A, B, C | TPD4 p396; TOP p465 |"""
             },
             {
                 "title": "36. Master Matrix: Pediatric Space Management (Chapter 35)",

@@ -4108,7 +4108,7 @@ def _palate(cx, cy, s=1.0, narrow=1.0, extra="", teeth="#f8fafc"):
 
 
 def _svg_ch30_interplay():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="HOW THREE HABITS FEED EACH OTHER (TPD p369)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="HOW THREE HABITS FEED EACH OTHER (TPD4 p397)")]
     w, k = "#ffffff", "#fde68a"
     p.append(_box(310, 54, 200, 48, "#f43f5e", [("THUMB SUCKING", k, True)], 15))
     p.append(_box(310, 134, 200, 44, "#64748b", [("Loss of muscle balance", w, False)], 14))
@@ -4127,7 +4127,7 @@ def _svg_ch30_interplay():
 
 
 def _svg_ch30_forces():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="WHAT THE THUMB DOES (TPD p353-354; TOP p442)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="WHAT THE THUMB DOES (TPD4 p381-383; TOP p442)")]
     p.append(_panel(20, 48, 385, 330, "SIDE VIEW", "#f43f5e"))
     p.append('<path d="M150 128 Q200 116 240 150 Q300 176 380 172" fill="none" stroke="#fda4af" stroke-width="7"/>')
     p.append(_side_inc(172, 178, 24) + _side_inc(200, 288, 22, True))
@@ -4147,7 +4147,7 @@ def _svg_ch30_forces():
 
 
 def _svg_ch30_appliances():
-    p = [_SVG_OPEN.format(w=820, h=580), _TITLE.format(x=410, t="FOUR APPLIANCES FOR THUMB SUCKING (TPD p357-358; TOP p446)")]
+    p = [_SVG_OPEN.format(w=820, h=580), _TITLE.format(x=410, t="FOUR APPLIANCES FOR THUMB SUCKING (TPD4 p384-386; TOP p446)")]
     ring = "".join(f'<circle cx="{x}" cy="36" r="17" fill="none" stroke="#cbd5e1" stroke-width="5"/>' for x in (-74, 74))
     wire = 'fill="none" stroke="#e2e8f0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"'
     base = f'<path d="M-60 28 Q-50 -48 0 -52 Q50 -48 60 28" {wire}/>'
@@ -4165,7 +4165,7 @@ def _svg_ch30_appliances():
 
 
 def _svg_ch30_swallow():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="SIMPLE AND COMPLEX TONGUE THRUST (TPD p361-362)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="SIMPLE AND COMPLEX TONGUE THRUST (TPD4 p389-390)")]
     def molars(x, y, gap):
         g = ""
         for i in range(3):
@@ -4188,7 +4188,7 @@ def _svg_ch30_swallow():
 
 
 def _svg_ch30_foursteps():
-    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="4S EXERCISE AND TONGUE CRIB (TPD p363; TOP p450-452)")]
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="4S EXERCISE AND TONGUE CRIB (TPD4 p391-392; TOP p450-452)")]
     pal = '<path d="M-74 -20 Q-70 -46 -48 -46 Q0 -52 70 -34" fill="none" stroke="#fda4af" stroke-width="7"/><circle cx="-46" cy="-42" r="6" fill="#fbbf24"/>'
     t0 = '<path d="M-54 {a} Q-30 {b} 10 {b} Q60 {b} 72 30 L-20 34 Q-52 28 -54 {a} Z" fill="#e11d48" stroke="#fda4af" stroke-width="2"/>'
     tip = '<path d="M-52 -34 Q-40 -34 -28 -18 Q10 -8 72 6 V34 H-20 Q-50 16 -52 -34 Z" fill="#e11d48" stroke="#fda4af" stroke-width="2"/>'
@@ -4211,7 +4211,7 @@ def _svg_ch30_foursteps():
 
 
 def _svg_ch30_mouth_breathing():
-    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="MOUTH BREATHER: FACE AND TESTS (TPD p365; TOP p454-455)")]
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="MOUTH BREATHER: FACE AND TESTS (TPD4 p392-393; TOP p454-455)")]
     p.append(_panel(20, 48, 385, 436, "ADENOID FACIES", "#f43f5e"))
     p.append('<path d="M212 92 Q286 92 284 190 Q284 300 262 366 Q240 426 212 426 Q184 426 162 366 Q140 300 140 190 Q138 92 212 92 Z" fill="#e8b38a" stroke="#7c4a2a" stroke-width="2.5"/>')
     p.append('<path d="M138 190 Q136 92 212 86 Q290 92 286 190 Q276 128 212 126 Q148 128 138 190 Z" fill="#3b2417"/>')
@@ -4233,7 +4233,7 @@ def _svg_ch30_mouth_breathing():
 
 
 def _svg_ch30_bruxism():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="BRUXISM: WHERE THE FORCE GOES (TPD p366; TOP p459-460)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="BRUXISM: WHERE THE FORCE GOES (TPD4 p394; TOP p459-460)")]
     p.append('<g transform="translate(410,212)"><path d="M-48 -52 H48 V-10 L30 -2 L12 -10 L-8 -2 L-28 -10 L-48 -4 Z" fill="#f8fafc" stroke="#475569" stroke-width="2.5"/><path d="M-48 52 H48 V4 L30 8 L12 2 L-8 10 L-28 2 L-48 6 Z" fill="#f8fafc" stroke="#475569" stroke-width="2.5"/></g>')
     p.append(_arrow(370, 142, 450, 142, "#fbbf24") + _arrow(450, 284, 370, 284, "#fbbf24") + _lines(410, 128, ["Grinding"], 14.5, 16, "#fde68a", "middle"))
     d = [(20, 58, "TEETH", ["Shiny wear facets", "Sensitive to cold"], "#f43f5e", (352, 180, 252, 114)), (20, 164, "PERIODONTIUM", ["Mobile teeth,", "worse in the morning"], "#fbbf24", (352, 212, 252, 212)), (20, 270, "CHEEK MUCOSA", ["Ridge or ulcer", "opposite the molars"], "#a78bfa", (352, 244, 252, 314)),
@@ -4247,7 +4247,7 @@ def _svg_ch30_bruxism():
 
 
 def _svg_ch30_lip():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="LIP TRAP AND LIP BUMPER (TPD p367; TOP p461-463)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="LIP TRAP AND LIP BUMPER (TPD4 p394-395; TOP p461-463)")]
     for x, a, c in ((20, "LIP TRAP", "#f43f5e"), (415, "WITH A LIP BUMPER", "#34d399")):
         p.append(_panel(x, 48, 385, 376, a, c))
         p.append(f'<path d="M{x + 126} 118 Q{x + 170} 104 {x + 200} 130 Q{x + 270} 142 {x + 360} 138" fill="none" stroke="#fda4af" stroke-width="8"/>')
@@ -14081,24 +14081,24 @@ FLASHCARDS = {
         {"q": "Part that marks the tube and loop?", "a": "A helix in the wire (TPD4 p471)."}
     ],
     "ortho_ch30_habit_classification": [
-        {"q": "Who gave useful and harmful habits?", "a": "James, 1923 (TPD p351)."},
-        {"q": "Who gave empty and meaningful habits?", "a": "Klein, 1971 (TPD p351)."},
-        {"q": "A nonpressure habit?", "a": "Mouth breathing (TPD p352)."}
+        {"q": "Who gave useful and harmful habits?", "a": "James, 1923 (TPD4 p379)."},
+        {"q": "Who gave empty and meaningful habits?", "a": "Klein, 1971 (TPD4 p380)."},
+        {"q": "A nonpressure habit?", "a": "Mouth breathing (TPD4 p380)."}
     ],
     "ortho_ch30_thumb_sucking_etiology": [
-        {"q": "Most common Subtelny type?", "a": "Type A, almost 50 percent (TPD p352)."},
-        {"q": "Sucking reflex first seen?", "a": "29 weeks of intrauterine life (TPD p353)."},
-        {"q": "Oral drive theory: authors?", "a": "Sears and Wise, 1982 (TPD p353)."}
+        {"q": "Most common Subtelny type?", "a": "Type A, almost 50 percent (TPD4 p381)."},
+        {"q": "Sucking reflex first seen?", "a": "29 weeks of intrauterine life (TPD4 p381)."},
+        {"q": "Oral drive theory: authors?", "a": "Sears and Wise, 1982 (TPD4 p381)."}
     ],
     "ortho_ch30_thumb_sucking_management": [
-        {"q": "Best age for an appliance?", "a": "3 to 4 1/2 years (TPD p356)."},
-        {"q": "Blue grass appliance: inventor?", "a": "Haskell, 1991 (TPD p357)."},
-        {"q": "Three alarm system: authors?", "a": "Norton and Gellin, 1968 (TPD p356)."}
+        {"q": "Best age for an appliance?", "a": "3 to 4 1/2 years (TPD4 p384)."},
+        {"q": "Blue grass appliance: inventor?", "a": "Haskell, 1991 (TPD4 p385)."},
+        {"q": "Three alarm system: authors?", "a": "Norton and Gellin, 1968 (TPD4 p384)."}
     ],
     "ortho_ch30_tongue_thrusting": [
-        {"q": "Teeth in complex thrust swallow?", "a": "Apart (TPD p361)."},
-        {"q": "Muscle silent in complex thrust?", "a": "Temporalis (TPD p361)."},
-        {"q": "Prognosis of simple thrust?", "a": "Excellent (TPD p362)."}
+        {"q": "Teeth in complex thrust swallow?", "a": "Apart (TPD4 p390)."},
+        {"q": "Muscle silent in complex thrust?", "a": "Temporalis (TPD4 p390)."},
+        {"q": "Prognosis of simple thrust?", "a": "Excellent (TPD4 p390)."}
     ],
     "ortho_ch30_tongue_thrust_management": [
         {"q": "What are the 4S?", "a": "Spot, salivate, squeeze, swallow (TOP p450)."},
@@ -14106,19 +14106,19 @@ FLASHCARDS = {
         {"q": "Fixed crib base wire?", "a": "0.040 inch (TOP p451)."}
     ],
     "ortho_ch30_mouth_breathing": [
-        {"q": "Fog on top of the mirror?", "a": "Nasal breather (TPD p365)."},
+        {"q": "Fog on top of the mirror?", "a": "Nasal breather (TPD4 p392)."},
         {"q": "Change in blood gases?", "a": "20 percent more CO2, 20 percent less O2 (TOP p453)."},
-        {"q": "Lip exercise dose?", "a": "15 to 30 minutes a day, 4 to 5 months (TPD p365)."}
+        {"q": "Lip exercise dose?", "a": "15 to 30 minutes a day, 4 to 5 months (TPD4 p393)."}
     ],
     "ortho_ch30_bruxism": [
-        {"q": "What is bruxomania?", "a": "Daytime bruxism (TPD p365)."},
+        {"q": "What is bruxomania?", "a": "Daytime bruxism (TPD4 p394)."},
         {"q": "Most damaging sleep stage?", "a": "Rapid eye movement (TOP p458)."},
         {"q": "Splint for a child?", "a": "Soft, on the mandibular model (TOP p460)."}
     ],
     "ortho_ch30_lip_nail_self_injurious": [
-        {"q": "Does lip habit self-correct?", "a": "No (TPD p367)."},
+        {"q": "Does lip habit self-correct?", "a": "No (TPD4 p395)."},
         {"q": "Nail biting absent before?", "a": "3 years (TOP p463)."},
-        {"q": "Type A self-injury?", "a": "Superimposed on a pre-existing lesion (TPD p368)."}
+        {"q": "Type A self-injury?", "a": "Superimposed on a pre-existing lesion (TPD4 p396)."}
     ],
     "pulp_ch56_rotary_systems": [
         {"q": "First rotary Ni-Ti?", "a": "ProFile, 1994 (TPD4 p721)."},
