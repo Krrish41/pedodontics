@@ -35,7 +35,7 @@ CHAPTERS = [
             "Caries diagnosis: visual 25-50%, radiograph 40-65%; DIAGNOdent 655 nm with cut-offs 4, 10, 18; QLF 370 nm; caries meter 600, 250, 15 K = green, yellow, orange, red; DSR above zero = progression; ICDAS 0-6 (3 enamel breakdown, 4 dentin shadow, 5 visible dentin) (TPD4 p535-542).",
             "ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD4 p546-554; AAPD p1-3).",
             "Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD4 p557-559; TOP p214).",
-            "Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD p525-533).",
+            "Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD4 p563-571).",
             "Diet and nutrition: BMR kcal/m²/hour; SDA fat 2, carbohydrate 6, protein 12%; B2 magenta tongue, B12 beefy red; basic seven 1943, basic four 1957, five groups 1979, pyramid 1992 (Sweden 1974), My Plate 2011 = 30, 30, 20, 20; juice 0, 4, 4-6, 8 oz; added sugar under 25 g a day (TPD p262-273; AAPD Diet p2-3).",
             "Diet counseling: worst is sticky sucrose between meals; exposures x 20 min; diet score = food (max 96) + nutrient - sweet (x5, x10, x15); 56 or less = modify diet; nondirective approach; 8 steps; follow-up at 2 weeks; awareness, interest, involvement, action, habit (TPD p274-279; TOP p232-238).",
             "Plaque control: WHO 1978; two-tone, Block 1975, old blue and new red; SLS 1.2%; NaF 0.24% = 1100 ppm; Addis 1780, DuPont 1938, Woog 1954; head 15, 19, 22, 25 mm; scrub then Bass (45 degrees); Jenkins: brush before meals; Parmly 1819, 18 inches; chlorhexidine 0.12-0.2%, 5 h saliva, 12 h surfaces (TPD p296-315).",
@@ -158,9 +158,9 @@ CHAPTERS = [
             "Rampant caries in numbers? (Answer: More than 5 new lesions in a year [TPD4 p557].)",
             "Radiation caries? (Answer: Rampant caries from low saliva after radiotherapy [TPD4 p558].)",
             "When is restoration started? (Answer: Once caries is under control [TPD4 p559].)",
-            "Amino acids of Carisolv? (Answer: Glutamic acid, leucine, lysine [TPD p526].)",
-            "End point with Carisolv? (Answer: Gel no longer cloudy, surface hard [TPD p530].)",
-            "Source of papain? (Answer: Carica papaya latex [TPD p531].)",
+            "Amino acids of Carisolv? (Answer: Glutamic acid, leucine, lysine [TPD4 p565].)",
+            "End point with Carisolv? (Answer: Gel no longer cloudy, surface hard [TPD4 p568].)",
+            "Source of papain? (Answer: Carica papaya latex [TPD4 p569].)",
             "Who introduced acid etching? (Answer: Buonocore, 1955 [TPD p281].)",
             "Etching time, primary and permanent? (Answer: 30 and 20 seconds [TPD p287].)",
             "Most caries-prone fissure? (Answer: Inverted Y [TPD p294].)",
@@ -502,15 +502,17 @@ CHAPTERS = [
                 "title": "16. Master Matrix: Chemomechanical Caries Removal (Chapter 43)",
                 "content": """| Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **NaOCl** | Habib 1975 | Toxic to healthy tissue | 5 percent (TPD p525) |
+| **NaOCl** | Habib 1975 | Toxic to healthy tissue | 5 percent (TPD4 p563) |
 | **GK-101** | - | N-monochloroglycine; first agent | Very slow |
 | **Caridex** | Habib; FDA 1984 | GK-101E; heated liquid and pump | 1% NaOCl; 100-500 mL; 30-45 min |
 | **Carisolv** | Hedwards, Strid, Ericson, Bornstein 1998 | Glutamic acid, leucine, lysine; chloramines | 0.5% NaOCl; pH 11; 0.2-1.0 mL; 5-15 min |
-| **Carisolv procedure** | TPD p530 | Soak, wait, scrape, no flushing | 30 seconds |
-| **Instruments** | TPD p528-529 | Star, multistar, flat | 1 margins, 2 basic, 3 small, 4 pulp, 5 DEJ |
-| **Papacarie** | Brazil 2003 | Papain, chloramines, toluidine blue | 30-40 seconds (TPD p532) |
-| **Papain healing** | Mandelbaum | Debridement, granulation, tensile strength | TPD p531 |
-| **Papain antimicrobial** | Pereira | Streptococcus, Lactobacillus | TPD p531 |"""
+| **Carisolv procedure** | TPD4 p568 | Soak, wait, scrape, no flushing | 30 seconds |
+| **Instruments** | TPD4 p567 | Star, multistar, flat | 1 margins, 2 basic, 3 small, 4 pulp, 5 DEJ |
+| **Papacarie** | Brazil 2003 | Papain, chloramines, toluidine blue | 30-40 seconds (TPD4 p569) |
+| **Papain healing** | Mandelbaum | Debridement, granulation, tensile strength | TPD4 p569 |
+| **Papain antimicrobial** | Pereira | Streptococcus, Lactobacillus | TPD4 p569 |
+| **Papain selectivity** | Flindt | Damaged tissue lacks alpha-1-antitrypsin | Not cytotoxic at 2-10 percent (TPD4 p570) |
+| **Pain and time** | Pandit 2007 | Carisolv least painful, slowest | 534.8 seconds (TPD4 p569) |"""
             },
             {
                 "title": "17. Master Matrix: Pit and Fissure Sealants (Chapter 26)",

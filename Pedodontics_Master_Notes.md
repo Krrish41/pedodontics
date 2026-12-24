@@ -40306,16 +40306,16 @@ Draw a **flowchart**: assess, emergency or stabilize, control phase (diet, hygie
 **Category:** Dental Caries | **Standard:** Long Essay Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- An active ingredient softens predegraded collagen of the lesion, sparing healthy tissue (TPD Reference, p525).
-- Habib et al. 1975: 5 percent sodium hypochlorite, toxic to healthy tissue (TPD p525).
-- GK-101: N-monochloroglycine; first chemomechanical agent, but very slow (TPD p525, p533).
-- Caridex = GK-101E: N-monochloroglycine and aminobutyric acid (TPD p525).
-- FDA approval 1984; US market 1985 (TPD p525).
-- Mechanism: chlorination of degraded collagen; hydroxyproline to pyrrole-2-carboxylic acid (TPD p525-526).
-- Failed through expense, extra time and a bulky delivery system (TPD p526).
+- An active ingredient softens predegraded collagen of the lesion, sparing healthy tissue (TPD4 Reference, p563).
+- Habib et al. 1975: 5 percent sodium hypochlorite, toxic to healthy tissue (TPD4 p563).
+- GK-101: N-monochloroglycine; first chemomechanical agent, but very slow (TPD4 p563, p570).
+- Caridex = GK-101E: N-monochloroglycine and aminobutyric acid (TPD4 p563-564).
+- FDA approval 1984; US market 1985 (TPD4 p564).
+- Mechanism: chlorination of degraded collagen; hydroxyproline to pyrrole-2-carboxylic acid (TPD4 p564).
+- Failed through expense, extra time and a bulky delivery system (TPD4 p564).
 
 > [!TIP]
-> **Clinical Pearl:** The method removes only demineralized dentin with denatured collagen, so most cases need no bur and no local anesthesia: useful in an anxious child (TPD p525).
+> **Clinical Pearl:** The method removes only demineralized dentin with denatured collagen, so most cases need no bur and no local anesthesia: useful in an anxious child (TPD4 p563).
 
 > [!NOTE]
 > **Layman's Intuition — Soaking a Burnt Pan:**
@@ -40326,25 +40326,25 @@ Draw a **flowchart**: assess, emergency or stabilize, control phase (diet, hygie
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What are the indications and advantages of chemomechanical caries removal? (*TPD questionnaire, p533*)
-* **Short Notes (5 Marks each):** (a) Caridex (*TPD p533*); (b) Evolution of chemomechanical agents; (c) Disadvantages of conventional caries removal.
+* **Long Essay (15 Marks):** What are the indications and advantages of chemomechanical caries removal? (*TPD4 questionnaire, p570*)
+* **Short Notes (5 Marks each):** (a) Caridex (*TPD4 p570*); (b) Evolution of chemomechanical agents; (c) Disadvantages of conventional caries removal.
 * **Brief Answers (2 Marks each):** (1) GK-101; (2) GK-101E; (3) Mechanism of Caridex; (4) Why did Caridex fail? (5) Habib's method.
 
 
 #### 2. Why an Alternative to the Bur
 
-### Disadvantages of Drilling *(TPD Reference, p525)*
+### Disadvantages of Drilling *(TPD4 Reference, p563)*
 1. Patients find drilling **unpleasant**.
 2. **Local anesthesia** is frequently required.
 3. Deleterious **thermal** effects.
 4. **Pressure** effects on the pulp.
 5. Removal of softened but **uninfected dentin**: excessive loss of sound tissue.
 
-### Principle *(p525)*
+### Principle *(p563)*
 * An active ingredient softens the **predegraded collagen** of the lesion without pain or undesirable effects on adjacent healthy tissue.
 * **Banerjee et al.:** effective, since it joins **atraumatic** character with **bactericidal/bacteriostatic** action.
 
-### Advantages *(p525)*
+### Advantages *(p563)*
 1. Proven effectiveness.
 2. Safety.
 3. Eliminates local anesthesia and bur.
@@ -40356,7 +40356,7 @@ Draw a **flowchart**: assess, emergency or stabilize, control phase (diet, hygie
 
 #### 3. Evolution of the Agents
 
-| Agent *(TPD Reference, p525-526, p531)* | Composition | Comment |
+| Agent *(TPD4 Reference, p563-564, p569)* | Composition | Comment |
 | :--- | :--- | :--- |
 | **5 percent sodium hypochlorite** (Habib et al., 1975) | NaOCl alone | Toxic and aggressive to adjacent healthy tissue |
 | **GK-101** | 5 percent NaOCl with sodium hydroxide, sodium chloride and **glycine**, forming **N-monochloroglycine** | More effective, but **very slow**. Adhesive materials were uncommon, so Black's cavities still needed drilling for retention |
@@ -40364,36 +40364,36 @@ Draw a **flowchart**: assess, emergency or stabilize, control phase (diet, hygie
 | **Carisolv** (1998) | 0.5 percent NaOCl with **three amino acids**, gel | Successor to Caridex |
 | **Papacarie** (2003) | **Papain**, chloramines, toluidine blue | Developed in Brazil for public health |
 
-GK-101 is named the **first chemomechanical agent** *(p533)*.
+GK-101 is named the **first chemomechanical agent** *(p570)*.
 
 
 #### 4. Caridex
 
-* **Maker:** National Patent Medical Products Inc; developed by **CM Habib** *(TPD Reference, p525)*.
-* First report by **Krogman and Goldman, 1975** (as printed; the bibliography lists Goldman and Kronman, 1976). **FDA approval 1984; US market 1985** *(p525, p533)*.
-* **Use:** intermittent application of **preheated N-monochloro-DL-2-aminobutyric acid** to the lesion *(p525)*.
+* **Maker:** National Patent Medical Products Inc; developed by **CM Habib** *(TPD4 Reference, p563)*.
+* First report by **Krogman and Goldman, 1975** (as printed; the bibliography lists Goldman and Kronman, 1976). **FDA approval 1984; US market 1985** *(p564, p571)*.
+* **Use:** intermittent application of **preheated N-monochloro-DL-2-aminobutyric acid** to the lesion *(p564)*.
 
-### Mechanism *(p525-526)*
+### Mechanism *(p564)*
 1. **Chlorination** of the remaining partially degraded dentinal collagen.
 2. Conversion of **hydroxyproline to pyrrole-2-carboxylic acid**.
 3. **Disruption** of altered collagen fibers in the caries, easing removal.
 
-### Delivery System *(p526)*
+### Delivery System *(p564)*
 Reservoir, heater, pump, and handpiece with an applicator tip.
 
-### Why It Was Not Widely Adopted *(p526)*
+### Why It Was Not Widely Adopted *(p564)*
 * Expense; additional clinical time; **bulky** delivery system.
 * Conventional preparation was **significantly faster**.
 
-**Its value:** it showed the potential of the method and laid the foundation for further research *(p526)*.
+**Its value:** it showed the potential of the method and laid the foundation for further research *(p564)*.
 
 
 #### 5. High-Yield Viva Pearls & Rapid Review
 
-* Dates: **1975 Habib, 1984 FDA, 1985 market, 1998 Carisolv, 2003 papain** *(TPD p525-531)*.
-* E in GK-101E goes with **aminobutyric acid** *(TPD p525)*.
-* **Catch question:** first chemomechanical agent? GK-101, not Caridex *(TPD p533)*.
-* **Catch question:** does the agent dissolve sound dentin? No, only denatured collagen *(TPD p525)*.
+* Dates: **1975 Habib, 1984 FDA, 1985 market, 1998 Carisolv, 2003 papain** *(TPD4 p563-569)*.
+* E in GK-101E goes with **aminobutyric acid** *(TPD4 p563-564)*.
+* **Catch question:** first chemomechanical agent? GK-101, not Caridex *(TPD4 p570)*.
+* **Catch question:** does the agent dissolve sound dentin? No, only denatured collagen *(TPD4 p563)*.
 
 
 #### 6. Must-Draw Diagram: Evolution Timeline
@@ -40427,18 +40427,18 @@ Draw a **timeline** from hypochlorite to papain with the active ingredient of ea
 
 
 ### High-Yield Viva Voce Pearls
-- What does a chemomechanical agent act on? (Answer: Predegraded, denatured collagen of the carious lesion [TPD p525].)
-- Who introduced hypochlorite for caries removal? (Answer: Habib et al., 1975 [TPD p525].)
-- Why was 5 percent hypochlorite alone unsuitable? (Answer: Toxic and aggressive to healthy tissue [TPD p525].)
-- What is GK-101? (Answer: N-monochloroglycine, the first chemomechanical agent [TPD p525, p533].)
-- What is GK-101E? (Answer: Caridex, containing aminobutyric acid [TPD p525].)
-- When did Caridex get FDA approval? (Answer: 1984 [TPD p525].)
-- What is hydroxyproline converted to? (Answer: Pyrrole-2-carboxylic acid [TPD p526].)
-- Parts of the Caridex system? (Answer: Reservoir, heater, pump and handpiece with applicator tip [TPD p526].)
-- Why did Caridex fail? (Answer: Expense, extra time and bulky delivery system [TPD p526].)
-- Name three disadvantages of drilling. (Answer: Unpleasant, needs local anesthesia, thermal and pressure effects [TPD p525].)
-- What did Banerjee et al. say? (Answer: It combines atraumatic character with bactericidal or bacteriostatic action [TPD p525].)
-- Advantage of a gel? (Answer: Easier control and less risk of spillage [TPD p525].)
+- What does a chemomechanical agent act on? (Answer: Predegraded, denatured collagen of the carious lesion [TPD4 p563].)
+- Who introduced hypochlorite for caries removal? (Answer: Habib et al., 1975 [TPD4 p563].)
+- Why was 5 percent hypochlorite alone unsuitable? (Answer: Toxic and aggressive to healthy tissue [TPD4 p563].)
+- What is GK-101? (Answer: N-monochloroglycine, the first chemomechanical agent [TPD4 p563, p570].)
+- What is GK-101E? (Answer: Caridex, containing aminobutyric acid [TPD4 p563-564].)
+- When did Caridex get FDA approval? (Answer: 1984 [TPD4 p564].)
+- What is hydroxyproline converted to? (Answer: Pyrrole-2-carboxylic acid [TPD4 p564].)
+- Parts of the Caridex system? (Answer: Reservoir, heater, pump and handpiece with applicator tip [TPD4 p564].)
+- Why did Caridex fail? (Answer: Expense, extra time and bulky delivery system [TPD4 p564].)
+- Name three disadvantages of drilling. (Answer: Unpleasant, needs local anesthesia, thermal and pressure effects [TPD4 p563].)
+- What did Banerjee et al. say? (Answer: It combines atraumatic character with bactericidal or bacteriostatic action [TPD4 p563].)
+- Advantage of a gel? (Answer: Easier control and less risk of spillage [TPD4 p563].)
 
 
 ---
@@ -40448,16 +40448,17 @@ Draw a **timeline** from hypochlorite to papain with the active ingredient of ea
 **Category:** Dental Caries | **Standard:** Long Essay Model | **Reading Time:** 13 min read
 
 ### High-Yield Key Points
-- Developed in Sweden, January 1998, by Hedwards and Strid (MediTeam) with Ericson and Bornstein (TPD Reference, p526).
-- Syringe one: 0.5 percent NaOCl. Syringe two: glutamic acid, leucine, lysine (TPD p526).
-- Gel is carboxymethylcellulose; coloring indicator red (TPD p526).
-- Amino acids bind chlorine to form chloramines at high pH (11) (TPD p528, p531).
-- Wait at least 30 seconds; repeat until the gel no longer turns cloudy and the surface is hard (TPD p530).
-- Volume 0.2-1.0 mL and 5-15 minutes, against 100-500 mL and 30-45 minutes for Caridex (TPD p531).
-- In children use speed, not pressure (TPD p531).
+- Developed in Sweden, January 1998, by Hedwards and Strid (MediTeam) with Ericson and Bornstein (TPD4 Reference, p564).
+- Syringe one: 0.5 percent NaOCl. Syringe two: glutamic acid, leucine, lysine (TPD4 p565).
+- Gel is carboxymethylcellulose; coloring indicator red (TPD4 p565).
+- Amino acids bind chlorine to form chloramines at high pH (11) (TPD4 p566, p569).
+- Wait at least 30 seconds; repeat until the gel no longer turns cloudy and the surface is hard (TPD4 p568).
+- Volume 0.2-1.0 mL and 5-15 minutes, against 100-500 mL and 30-45 minutes for Caridex (TPD4 p569).
+- In children use speed, not pressure (TPD4 p567).
+- Pandit et al. 2007: Carisolv least painful but slowest, 534.8 seconds; Airotor most efficient (TPD4 p569).
 
 > [!TIP]
-> **Clinical Pearl:** Let the gel tell you: cloudy means caries is still dissolving, clear gel with a hard surface means stop (TPD p530).
+> **Clinical Pearl:** Let the gel tell you: cloudy means caries is still dissolving, clear gel with a hard surface means stop (TPD4 p568).
 
 > [!NOTE]
 > **Layman's Intuition — Three Keys for One Lock:**
@@ -40468,20 +40469,20 @@ Draw a **timeline** from hypochlorite to papain with the active ingredient of ea
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe the composition, instrumentation, mode of action and clinical procedure of Carisolv. (*TPD questionnaire, p533*)
+* **Long Essay (15 Marks):** Describe the composition, instrumentation, mode of action and clinical procedure of Carisolv. (*TPD4 questionnaire, p570*)
 * **Short Notes (5 Marks each):** (a) Mode of action of Carisolv; (b) Caridex versus Carisolv; (c) Carisolv hand instruments; (d) Indications of Carisolv.
-* **Brief Answers (2 Marks each):** (1) Constituents; (2) Role of the three amino acids; (3) Power Drive; (4) Use in children; (5) End point of excavation.
+* **Brief Answers (2 Marks each):** (1) Constituents; (2) Role of the three amino acids; (3) Power Drive; (4) Use in children; (5) End point of excavation; (6) Studies on Carisolv.
 
 
 #### 2. Development and Constituents
 
-### Development *(TPD Reference, p526)*
+### Development *(TPD4 Reference, p564)*
 * 1980s research at Malmo, Huddinge and Chalmers Technical University, Goteborg.
 * **Chriser Hedwards and Lars Strid** (MediTeam) with **Dan Ericson and Rolf Bornstein**, Sweden, **January 1998**.
 * Key difference: three amino acids, **lysine, leucine and glutamic acid**, instead of aminobutyric acid; they counteract the aggressive behavior of hypochlorite on healthy tissue.
 * **Limits to spread:** extensive training and registration of professionals; customized instruments raised the cost.
 
-### Constituents (isotonic) *(p526)*
+### Constituents (isotonic) *(p564-565)*
 | Part | Content |
 | :--- | :--- |
 | **Syringe one** | Sodium hypochlorite **0.5 percent** |
@@ -40489,14 +40490,14 @@ Draw a **timeline** from hypochlorite to papain with the active ingredient of ea
 | **Gel substance** | Carboxymethylcellulose |
 | **Adjunct** | Sodium chloride, sodium hydroxide |
 | **Vehicle** | Saline solution |
-| **Coloring indicator** | Red (table on p531: **erythrocin, pink**) |
+| **Coloring indicator** | Red (table on p569: **erythrocin, pink**) |
 
 Available as **single mix or multi mix** syringes.
 
 
 #### 3. Indications and Advantages
 
-### Indications *(TPD Reference, p526)*
+### Indications *(TPD4 Reference, p564)*
 1. Where preservation of tooth structure is important.
 2. Root or cervical caries.
 3. Coronal caries with cavitation.
@@ -40508,7 +40509,7 @@ Available as **single mix or multi mix** syringes.
 9. Atraumatic restorative technique.
 10. Patients with special needs.
 
-### Advantages over Caridex *(p527)*
+### Advantages over Caridex *(p565)*
 * **Three amino acids** instead of one: better interaction with degraded collagen.
 * **Higher viscosity:** higher concentrations in a smaller volume, and precise placement.
 * **No heating or pump.**
@@ -40517,7 +40518,7 @@ Available as **single mix or multi mix** syringes.
 
 #### 4. Mode of Action
 
-### Flow Chart 43.1 *(TPD Reference, p528; read from page image)*
+### Flow Chart 43.1 *(TPD4 Reference, p566; read from page image)*
 1. On mixing, amino acids **bind chlorine and form chloramines at high pH**.
 2. Several reactions act together to disrupt the fiber structure of collagen.
 3. The three amino acids are **differently charged**: electrostatic attraction to different areas of the proteins in carious dentin.
@@ -40530,11 +40531,11 @@ Available as **single mix or multi mix** syringes.
 
 #### 5. Instruments
 
-Atraumatic; preserve tissue; speed up treatment *(TPD Reference, p527-529)*.
+Atraumatic; preserve tissue; speed up treatment *(TPD4 Reference, p566-567)*.
 
 **By tip:** *permanent* tips, paired in double-ended instruments; *interchangeable* tips, one handle with a range of tips.
 
-| Instrument *(p528-529)* | Tips | Use |
+| Instrument *(p567)* | Tips | Use |
 | :--- | :--- | :--- |
 | **1** | Extra bend; star 3, flat 0 | Crown margins, areas difficult to access |
 | **2** | Multistar, star 3 | **Basic**: apply gel, start removal. Multistar promotes penetration; near healthy dentin use the four-pronged star, scraping in all directions |
@@ -40542,13 +40543,13 @@ Atraumatic; preserve tissue; speed up treatment *(TPD Reference, p527-529)*.
 | **4** | Flat 3, flat 2 | Close to the pulp; removing softened dentin |
 | **5** | Flat 1, flat 0 | Caries at the **dentino-enamel junction** |
 
-### Power Drive *(p529)*
+### Power Drive *(p567)*
 Combined electronic instrument for power-operated, minimally invasive removal with Carisolv and for **endodontic treatment**. Selective and precise; fast and simple; high tissue control at **low sound**; patients can operate the control unit themselves; useful in **dental phobia**.
 
 
 #### 6. Clinical Procedure
 
-*(TPD Reference, p530; read from page image)*
+*(TPD4 Reference, p568; read from page image)*
 1. **Mix** the two components thoroughly; put the required amount in a container.
 2. Pick up gel with a Carisolv instrument and apply to carious dentin.
 3. **Soak** the caries generously.
@@ -40564,13 +40565,13 @@ Combined electronic instrument for power-operated, minimally invasive removal wi
 13. Adjust the periphery with hand instruments or drill if necessary.
 14. **Restore** with a suitable material.
 
-### In Children *(p531)*
+### In Children *(p567)*
 Do not rush; give the gel **30 seconds**; keep the child informed; if there is pain, check that the cavity is **completely covered with gel** and consider local anesthesia; use **speed, not pressure**; massage the gel into the lesion.
 
 
 #### 7. Caridex versus Carisolv
 
-| Characteristic *(TPD Reference, p531; read from page image)* | Caridex | Carisolv |
+| Characteristic *(TPD4 Reference, p569; read from page image)* | Caridex | Carisolv |
 | :--- | :--- | :--- |
 | **Solution 1** | 1% NaOCl | 0.5% NaOCl |
 | **Solution 2** | 0.1 M aminobutyric acid, glycine, NaCl, 0.1 M NaOH | 0.1 M glutamic acid, leucine, lysine, NaCl, NaOH |
@@ -40582,13 +40583,23 @@ Do not rush; give the gel **30 seconds**; keep the child informed; if there is p
 | **Equipment** | Applicator unit | Basic hand instruments |
 | **Active time after mixing** | 1 hour | 20 minutes |
 
+### Research Studies on Carisolv *(TPD4 p569; read from page image)*
+| Study | Compared | Finding |
+| :--- | :--- | :--- |
+| **Kumar J et al. 2012** | Carisolv and Papacarie | Time **11.67 +/- 3.25** and **10.48 +/- 2.96 minutes**. Papacarie removed a higher mean volume of carious tissue; difference not significant |
+| **El-Tekeya et al. 2012** | Residual bacteria, dentin of primary teeth | Papacarie significantly better at reducing cariogenic bacteria than Carisolv and hand excavation |
+| **Pires Correa FN et al. 2007** | Chemical and conventional removal, primary teeth | **Microhardness** of remaining dentin similar after rotary cutting and after Carisolv or Papacarie |
+| **Bohari MR et al. 2012** | Conventional, chemomechanical, laser | Airotor and laser more efficient and faster; chemomechanical and laser **less painful** for young children |
+| **Pandit IK et al. 2007** | Hand instruments, Airotor, Carisolv; children of **6-9 years**, in vivo | **Airotor most efficient** (mean 0.38). **Carisolv least painful** (mean 0.080) but **most time consuming (534.8 seconds)** |
+
 
 #### 8. High-Yield Viva Pearls & Rapid Review
 
-* Amino acids: **G-L-L** (glutamic acid, leucine, lysine) *(TPD p526)*.
-* Wait **30 seconds**; stop when gel is **clear** and dentin **hard** *(TPD p530)*.
-* **Catch question:** which lasts longer after mixing? Caridex, 1 hour; Carisolv 20 minutes *(TPD p531)*.
-* **Catch question:** rinse the cavity between applications? No, avoid flushing or drying *(TPD p530)*.
+* Amino acids: **G-L-L** (glutamic acid, leucine, lysine) *(TPD4 p565)*.
+* Wait **30 seconds**; stop when gel is **clear** and dentin **hard** *(TPD4 p568)*.
+* Trade-off to quote: **least pain, most time** (Pandit et al. 2007) *(TPD4 p569)*.
+* **Catch question:** which lasts longer after mixing? Caridex, 1 hour; Carisolv 20 minutes *(TPD4 p569)*.
+* **Catch question:** rinse the cavity between applications? No, avoid flushing or drying *(TPD4 p568)*.
 
 
 #### 9. Must-Draw Diagram: Carisolv Action and Steps
@@ -40625,22 +40636,24 @@ Draw the **two syringes**, the mixed gel on carious dentin, the star instrument 
 
 
 ### High-Yield Viva Voce Pearls
-- Who developed Carisolv? (Answer: Hedwards and Strid of MediTeam with Ericson and Bornstein, Sweden, 1998 [TPD p526].)
-- Name the three amino acids. (Answer: Glutamic acid, leucine and lysine [TPD p526].)
-- Strength of hypochlorite in Carisolv? (Answer: 0.5 percent [TPD p526].)
-- Gel substance? (Answer: Carboxymethylcellulose [TPD p526].)
-- What forms when the gel is mixed? (Answer: Chloramines, at high pH [TPD p528].)
-- Why three amino acids? (Answer: Different charges attract different areas of collagen along its full length [TPD p528].)
-- Why is sound dentin safe? (Answer: Its unaffected collagen resists; degraded collagen has an open structure [TPD p528].)
-- Waiting time after application? (Answer: At least 30 seconds [TPD p530].)
-- End point of excavation? (Answer: Gel no longer turns cloudy and the surface feels hard [TPD p530].)
-- Which instrument is for the dentino-enamel junction? (Answer: Number 5, flat 1 and flat 0 [TPD p529].)
-- Which instrument is used near the pulp? (Answer: Number 4, flat 3 and flat 2 [TPD p529].)
-- Volume needed? (Answer: 0.2-1.0 mL [TPD p531].)
-- pH of Carisolv? (Answer: 11 [TPD p531].)
-- What if the child feels pain? (Answer: Check that gel covers the cavity and consider local anesthesia [TPD p531].)
-- Why was Carisolv not widely used? (Answer: Training, registration and customized instruments raised the cost [TPD p526].)
-- Give four indications. (Answer: Root caries, deciduous teeth, needle phobia, contraindicated local anesthesia [TPD p526].)
+- Who developed Carisolv? (Answer: Hedwards and Strid of MediTeam with Ericson and Bornstein, Sweden, 1998 [TPD4 p564].)
+- Name the three amino acids. (Answer: Glutamic acid, leucine and lysine [TPD4 p565].)
+- Strength of hypochlorite in Carisolv? (Answer: 0.5 percent [TPD4 p565].)
+- Gel substance? (Answer: Carboxymethylcellulose [TPD4 p565].)
+- What forms when the gel is mixed? (Answer: Chloramines, at high pH [TPD4 p566].)
+- Why three amino acids? (Answer: Different charges attract different areas of collagen along its full length [TPD4 p566].)
+- Why is sound dentin safe? (Answer: Its unaffected collagen resists; degraded collagen has an open structure [TPD4 p566].)
+- Waiting time after application? (Answer: At least 30 seconds [TPD4 p568].)
+- End point of excavation? (Answer: Gel no longer turns cloudy and the surface feels hard [TPD4 p568].)
+- Which instrument is for the dentino-enamel junction? (Answer: Number 5, flat 1 and flat 0 [TPD4 p567].)
+- Which instrument is used near the pulp? (Answer: Number 4, flat 3 and flat 2 [TPD4 p567].)
+- Volume needed? (Answer: 0.2-1.0 mL [TPD4 p569].)
+- pH of Carisolv? (Answer: 11 [TPD4 p569].)
+- What if the child feels pain? (Answer: Check that gel covers the cavity and consider local anesthesia [TPD4 p567].)
+- Why was Carisolv not widely used? (Answer: Training, registration and customized instruments raised the cost [TPD4 p564].)
+- What did Pandit et al. find for Carisolv? (Answer: Least painful but most time consuming, 534.8 seconds [TPD4 p569].)
+- Is dentin left after Carisolv softer than after a bur? (Answer: No, microhardness was similar, Pires Correa et al. 2007 [TPD4 p569].)
+- Give four indications. (Answer: Root caries, deciduous teeth, needle phobia, contraindicated local anesthesia [TPD4 p564].)
 
 
 ---
@@ -40650,16 +40663,17 @@ Draw the **two syringes**, the mixed gel on carious dentin, the star instrument 
 **Category:** Dental Caries | **Standard:** Short Note Model | **Reading Time:** 6 min read
 
 ### High-Yield Key Points
-- Developed in Brazil in 2003 for public health use; trade name Papacarie (TPD Reference, p531).
-- Contains papain, chloramines, toluidine blue, salts and a thickening vehicle (TPD p531).
-- Papain comes from the latex of leaves and fruits of the green adult papaya, Carica papaya (TPD p531).
-- Bactericidal, bacteriostatic and anti-inflammatory (TPD p531).
-- Greatest activity against Streptococcus and Lactobacillus (Pereira et al.) (TPD p531).
-- Work time 30 to 40 seconds; scrape, do not cut (TPD p532).
-- End point: vitreous appearance of the cavity (TPD p532).
+- Developed in Brazil in 2003 for public health use; trade name Papacarie (TPD4 Reference, p569).
+- Contains papain, chloramines, toluidine blue, salts and a thickening vehicle (TPD4 p569).
+- Papain comes from the latex of leaves and fruits of the green adult papaya, Carica papaya (TPD4 p569).
+- Bactericidal, bacteriostatic and anti-inflammatory (TPD4 p569).
+- Greatest activity against Streptococcus and Lactobacillus (Pereira et al.) (TPD4 p569).
+- Work time 30 to 40 seconds; scrape, do not cut (TPD4 p569).
+- End point: vitreous appearance of the cavity (TPD4 p569).
+- Acts only on damaged tissue, which lacks the antiprotease alpha-1-antitrypsin (Flindt); not cytotoxic at 2 to 10 percent papain (TPD4 p570).
 
 > [!TIP]
-> **Clinical Pearl:** Use the back of the excavator in a pendulum movement: softened tissue is scraped, never cut (TPD p532).
+> **Clinical Pearl:** Use the back of the excavator in a pendulum movement: softened tissue is scraped, never cut (TPD4 p569).
 
 > [!NOTE]
 > **Layman's Intuition — Raw Papaya and Tough Meat:**
@@ -40672,15 +40686,15 @@ Draw the **two syringes**, the mixed gel on carious dentin, the star instrument 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss papain based chemomechanical caries removal and compare it with Carisolv.
 * **Short Notes (5 Marks each):** (a) Papacarie; (b) Clinical procedure with papain gel; (c) Properties of papain.
-* **Brief Answers (2 Marks each):** (1) Composition of Papacarie; (2) Source of papain; (3) End point of caries removal; (4) Antimicrobial action.
+* **Brief Answers (2 Marks each):** (1) Composition of Papacarie; (2) Source of papain; (3) End point of caries removal; (4) Antimicrobial action; (5) Why does papain spare normal tissue? (6) Studies on Papacarie.
 
 
 #### 2. Composition and Properties
 
-* **2003, Brazil:** to universalize the chemomechanical method and promote its use in **public health** *(TPD Reference, p531)*.
-* **Contents:** papain, chloramines, toluidine blue, salts, thickening vehicle; together **bactericidal, bacteriostatic and anti-inflammatory** *(p531)*.
+* **2003, Brazil:** to universalize the chemomechanical method and promote its use in **public health** *(TPD4 Reference, p569)*.
+* **Contents:** papain, chloramines, toluidine blue, salts, thickening vehicle; together **bactericidal, bacteriostatic and anti-inflammatory** *(p569)*.
 
-### Papain *(p531)*
+### Papain *(p569)*
 | Property | Detail |
 | :--- | :--- |
 | **Source** | Latex of leaves and fruits of the green adult papaya; **Carica papaya** grows in Brazil, India, South Africa and Hawaii |
@@ -40688,11 +40702,21 @@ Draw the **two syringes**, the mixed gel on carious dentin, the star instrument 
 | **Healing** (Mandelbaum) | All phases of the cicatricial process: chemical debridement; granulation and epithelialization; tensile strength of scars |
 | **Antimicrobial** (Dawkins) | Inhibits gram-positive and gram-negative organisms |
 | **On infected dentin** (Pereira et al., BHI broth) | Largest activity against **Streptococcus and Lactobacillus** |
+| **Selectivity** (Flindt) *(p570)* | Acts only on **damaged tissue**, which lacks the antiplasmatic protease **alpha-1-antitrypsin** (printed 'alpha-l-antitrypsin') that hinders its proteolytic action in normal tissue |
+
+### Research Studies on Papacarie *(TPD4 p570)*
+| Study | Finding |
+| :--- | :--- |
+| **Jawa D et al. 2010**, in vitro | Caries removed completely by both Papacarie and the conventional method; **less marked destruction of dentinal tubules** with Papacarie. Recommended as efficient, easy, comfortable and less destructive |
+| **Bussadori**, scanning electron microscope, permanent teeth | Diamond points and burs left a **residual smear layer**; Papacarie preserved more dentin structure and removed bacteria |
+| **Bussadori and Martins**, fibroblast culture | Papain at **2, 4, 6, 8 and 10 percent** was **not cytotoxic**: safe in pediatric patients |
+
+Papacarie is compared with Carisolv in the studies of Kumar, El-Tekeya, Pires Correa and Bohari in the Carisolv topic *(TPD4 p569)*.
 
 
 #### 3. Clinical Procedure
 
-*(TPD Reference, p532; read from page image)*
+*(TPD4 Reference, p569; read from page image)*
 1. **Radiograph** of the target tooth.
 2. **Prophylaxis** with rubber cup and pumice slurry.
 3. Rinse with air/water spray or a wet cotton pellet.
@@ -40709,10 +40733,10 @@ Draw the **two syringes**, the mixed gel on carious dentin, the star instrument 
 
 #### 4. High-Yield Viva Pearls & Rapid Review
 
-* **Papaya, Brazil, 2003, toluidine blue** *(TPD p531)*.
-* **30-40 seconds**, pendulum scraping, glassy cavity *(TPD p532)*.
-* **Catch question:** which chemomechanical agent is an enzyme? Papain; Caridex and Carisolv are chlorinated amino acids *(TPD p525-531)*.
-* **Catch question:** what do bubbles mean? Oxygen is freed as collagen breaks down *(TPD p532)*.
+* **Papaya, Brazil, 2003, toluidine blue** *(TPD4 p569)*.
+* **30-40 seconds**, pendulum scraping, glassy cavity *(TPD4 p569)*.
+* **Catch question:** which chemomechanical agent is an enzyme? Papain; Caridex and Carisolv are chlorinated amino acids *(TPD4 p563-569)*.
+* **Catch question:** what do bubbles mean? Oxygen is freed as collagen breaks down *(TPD4 p569)*.
 
 
 #### 5. Must-Draw Diagram: Papain Gel Steps
@@ -40748,19 +40772,22 @@ Draw **six steps**: clean, isolate, gel for 30-40 seconds with bubbles, back of 
 
 
 ### High-Yield Viva Voce Pearls
-- Where and when was Papacarie developed? (Answer: Brazil, 2003 [TPD p531].)
-- Name its constituents. (Answer: Papain, chloramines, toluidine blue, salts and thickening vehicle [TPD p531].)
-- Source of papain? (Answer: Latex of leaves and fruits of green adult papaya, Carica papaya [TPD p531].)
-- Three properties of Papacarie? (Answer: Bactericidal, bacteriostatic and anti-inflammatory [TPD p531].)
-- Against which organisms is it most active? (Answer: Streptococcus and Lactobacillus [TPD p531].)
-- Who studied healing with papain? (Answer: Mandelbaum [TPD p531].)
-- How long is the gel left? (Answer: 30 to 40 seconds [TPD p532].)
-- What does papain break? (Answer: Partially degraded collagen molecules, and it helps remove the fibrin mantle [TPD p532].)
-- Why do bubbles appear? (Answer: Oxygen is freed [TPD p532].)
-- How is softened dentin removed? (Answer: With the opposite side of the excavator in a pendulum movement [TPD p532].)
-- Sign of a caries-free cavity? (Answer: Vitreous aspect [TPD p532].)
-- Rinse used after removal? (Answer: 0.12, 1 or 2 percent chlorhexidine, or water spray [TPD p532].)
-- First step before applying the gel? (Answer: Radiograph of the target tooth [TPD p532].)
+- Where and when was Papacarie developed? (Answer: Brazil, 2003 [TPD4 p569].)
+- Name its constituents. (Answer: Papain, chloramines, toluidine blue, salts and thickening vehicle [TPD4 p569].)
+- Source of papain? (Answer: Latex of leaves and fruits of green adult papaya, Carica papaya [TPD4 p569].)
+- Three properties of Papacarie? (Answer: Bactericidal, bacteriostatic and anti-inflammatory [TPD4 p569].)
+- Against which organisms is it most active? (Answer: Streptococcus and Lactobacillus [TPD4 p569].)
+- Who studied healing with papain? (Answer: Mandelbaum [TPD4 p569].)
+- How long is the gel left? (Answer: 30 to 40 seconds [TPD4 p569].)
+- What does papain break? (Answer: Partially degraded collagen molecules, and it helps remove the fibrin mantle [TPD4 p569].)
+- Why do bubbles appear? (Answer: Oxygen is freed [TPD4 p569].)
+- How is softened dentin removed? (Answer: With the opposite side of the excavator in a pendulum movement [TPD4 p569].)
+- Sign of a caries-free cavity? (Answer: Vitreous aspect [TPD4 p569].)
+- Rinse used after removal? (Answer: 0.12, 1 or 2 percent chlorhexidine, or water spray [TPD4 p569].)
+- Why does papain spare normal tissue? (Answer: Normal tissue has alpha-1-antitrypsin, which hinders its proteolytic action [TPD4 p570].)
+- Is Papacarie cytotoxic? (Answer: No, at 2 to 10 percent papain in fibroblast culture, Bussadori and Martins [TPD4 p570].)
+- Papacarie or Carisolv: which left fewer bacteria? (Answer: Papacarie, El-Tekeya et al. 2012 [TPD4 p569].)
+- First step before applying the gel? (Answer: Radiograph of the target tooth [TPD4 p569].)
 
 
 ---
@@ -81903,7 +81930,7 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Caries diagnosis: visual 25-50%, radiograph 40-65%; DIAGNOdent 655 nm with cut-offs 4, 10, 18; QLF 370 nm; caries meter 600, 250, 15 K = green, yellow, orange, red; DSR above zero = progression; ICDAS 0-6 (3 enamel breakdown, 4 dentin shadow, 5 visible dentin) (TPD4 p535-542).
 - ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD4 p546-554; AAPD p1-3).
 - Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD4 p557-559; TOP p214).
-- Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD p525-533).
+- Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD4 p563-571).
 - Diet and nutrition: BMR kcal/m²/hour; SDA fat 2, carbohydrate 6, protein 12%; B2 magenta tongue, B12 beefy red; basic seven 1943, basic four 1957, five groups 1979, pyramid 1992 (Sweden 1974), My Plate 2011 = 30, 30, 20, 20; juice 0, 4, 4-6, 8 oz; added sugar under 25 g a day (TPD p262-273; AAPD Diet p2-3).
 - Diet counseling: worst is sticky sucrose between meals; exposures x 20 min; diet score = food (max 96) + nutrient - sweet (x5, x10, x15); 56 or less = modify diet; nondirective approach; 8 steps; follow-up at 2 weeks; awareness, interest, involvement, action, habit (TPD p274-279; TOP p232-238).
 - Plaque control: WHO 1978; two-tone, Block 1975, old blue and new red; SLS 1.2%; NaF 0.24% = 1100 ppm; Addis 1780, DuPont 1938, Woog 1954; head 15, 19, 22, 25 mm; scrub then Bass (45 degrees); Jenkins: brush before meals; Parmly 1819, 18 inches; chlorhexidine 0.12-0.2%, 5 h saliva, 12 h surfaces (TPD p296-315).
@@ -82254,15 +82281,17 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **NaOCl** | Habib 1975 | Toxic to healthy tissue | 5 percent (TPD p525) |
+| **NaOCl** | Habib 1975 | Toxic to healthy tissue | 5 percent (TPD4 p563) |
 | **GK-101** | - | N-monochloroglycine; first agent | Very slow |
 | **Caridex** | Habib; FDA 1984 | GK-101E; heated liquid and pump | 1% NaOCl; 100-500 mL; 30-45 min |
 | **Carisolv** | Hedwards, Strid, Ericson, Bornstein 1998 | Glutamic acid, leucine, lysine; chloramines | 0.5% NaOCl; pH 11; 0.2-1.0 mL; 5-15 min |
-| **Carisolv procedure** | TPD p530 | Soak, wait, scrape, no flushing | 30 seconds |
-| **Instruments** | TPD p528-529 | Star, multistar, flat | 1 margins, 2 basic, 3 small, 4 pulp, 5 DEJ |
-| **Papacarie** | Brazil 2003 | Papain, chloramines, toluidine blue | 30-40 seconds (TPD p532) |
-| **Papain healing** | Mandelbaum | Debridement, granulation, tensile strength | TPD p531 |
-| **Papain antimicrobial** | Pereira | Streptococcus, Lactobacillus | TPD p531 |
+| **Carisolv procedure** | TPD4 p568 | Soak, wait, scrape, no flushing | 30 seconds |
+| **Instruments** | TPD4 p567 | Star, multistar, flat | 1 margins, 2 basic, 3 small, 4 pulp, 5 DEJ |
+| **Papacarie** | Brazil 2003 | Papain, chloramines, toluidine blue | 30-40 seconds (TPD4 p569) |
+| **Papain healing** | Mandelbaum | Debridement, granulation, tensile strength | TPD4 p569 |
+| **Papain antimicrobial** | Pereira | Streptococcus, Lactobacillus | TPD4 p569 |
+| **Papain selectivity** | Flindt | Damaged tissue lacks alpha-1-antitrypsin | Not cytotoxic at 2-10 percent (TPD4 p570) |
+| **Pain and time** | Pandit 2007 | Carisolv least painful, slowest | 534.8 seconds (TPD4 p569) |
 
 
 #### 17. Master Matrix: Pit and Fissure Sealants (Chapter 26)
@@ -83716,9 +83745,9 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Rampant caries in numbers? (Answer: More than 5 new lesions in a year [TPD4 p557].)
 - Radiation caries? (Answer: Rampant caries from low saliva after radiotherapy [TPD4 p558].)
 - When is restoration started? (Answer: Once caries is under control [TPD4 p559].)
-- Amino acids of Carisolv? (Answer: Glutamic acid, leucine, lysine [TPD p526].)
-- End point with Carisolv? (Answer: Gel no longer cloudy, surface hard [TPD p530].)
-- Source of papain? (Answer: Carica papaya latex [TPD p531].)
+- Amino acids of Carisolv? (Answer: Glutamic acid, leucine, lysine [TPD4 p565].)
+- End point with Carisolv? (Answer: Gel no longer cloudy, surface hard [TPD4 p568].)
+- Source of papain? (Answer: Carica papaya latex [TPD4 p569].)
 - Who introduced acid etching? (Answer: Buonocore, 1955 [TPD p281].)
 - Etching time, primary and permanent? (Answer: 30 and 20 seconds [TPD p287].)
 - Most caries-prone fissure? (Answer: Inverted Y [TPD p294].)

@@ -4079,7 +4079,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch43_carisolv": {
-        "title": "Carisolv Hand Instrument Explorer (TPD p528-529)",
+        "title": "Carisolv Hand Instrument Explorer (TPD4 p567)",
         "types": [
             {
                 "name": "1",
@@ -4114,7 +4114,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch43_principle_caridex": {
-        "title": "Chemomechanical Agent Explorer (TPD p525-531)",
+        "title": "Chemomechanical Agent Explorer (TPD4 p563-569)",
         "types": [
             {
                 "name": "GK-101",
@@ -6760,14 +6760,14 @@ SPOTTER_HOTSPOTS = [
         "title": "The Pink Gel in a Twin Syringe",
         "clue": "A twin syringe gives a pink gel that is left on carious dentin for 30 seconds and scraped with a star-shaped tip.",
         "diagnosis": "Carisolv chemomechanical caries removal.",
-        "viva_pearl": "0.5 percent NaOCl with glutamic acid, leucine and lysine; stop when gel no longer turns cloudy (TPD p526, p530)."
+        "viva_pearl": "0.5 percent NaOCl with glutamic acid, leucine and lysine; stop when gel no longer turns cloudy (TPD4 p565, p568)."
     },
     {
         "id": "spot_ch43_papain",
         "title": "The Blue Gel That Bubbles",
         "clue": "A blue gel placed in a cavity forms bubbles after half a minute. The dentist scrapes with the back of an excavator.",
         "diagnosis": "Papain gel (Papacarie).",
-        "viva_pearl": "Toluidine blue colors it; the end point is a vitreous cavity (TPD p531-532)."
+        "viva_pearl": "Toluidine blue colors it; the end point is a vitreous cavity (TPD4 p569)."
     },
     {
         "id": "spot_ch42_teen",
@@ -9114,7 +9114,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_caridex_carisolv",
-        "title": "Caridex versus Carisolv (TPD p531)",
+        "title": "Caridex versus Carisolv (TPD4 p569)",
         "table": [
             [
                 "Form",
@@ -9135,7 +9135,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_carisolv_papain",
-        "title": "Carisolv versus Papain Gel (TPD p526-532)",
+        "title": "Carisolv versus Papain Gel (TPD4 p564-569)",
         "table": [
             [
                 "Active agent",
