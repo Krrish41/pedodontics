@@ -429,7 +429,7 @@ The incidence figures of the older books and all classifications are in the Chap
 * **Preformed silicone nasal conformers** or stent, placed at once, **preferably on the OT table**: prevent collapse of nose and columella from soft tissue contraction.
 * **Customized standalone nasal stent**, supported from the **forehead**: economical; kept ready on the day; used for a **month** in consultation with the surgeon.
 
-**Difference between sources:** the older edition gives lip repair at 3 to 9 months *(TPD Reference, p861)*; TPD4 gives 3 to 4 months here *(p1068)*."""
+**Difference between sources:** the cleft chapter gives lip repair at 3 to 9 months *(TPD4 Reference, p923)*; the nasoalveolar molding chapter gives 3 to 4 months *(p1068)*."""
             },
             {
                 "title": "6. Complications",
