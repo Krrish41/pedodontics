@@ -2509,7 +2509,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch17_anterior_morphology": {
-        "title": "Primary Anterior Tooth Identifier (TPD p175-177)",
+        "title": "Primary Anterior Tooth Identifier (TPD4 p211-212)",
         "types": [
             {"name": "Upper Central", "badge": "Wider than Tall", "hemodynamics": "Conical Root", "summary": "Smooth labial surface, strong cingulum."},
             {"name": "Upper Lateral", "badge": "Rounded DI Angle", "hemodynamics": "Longer Root Ratio", "summary": "Smaller than the central."},
@@ -2520,7 +2520,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch17_molar_morphology": {
-        "title": "Primary Molar Identifier (TPD p177-179)",
+        "title": "Primary Molar Identifier (TPD4 p213-214)",
         "types": [
             {"name": "Upper First", "badge": "Triangular", "hemodynamics": "ML Cusp Largest", "summary": "Three slender, divergent roots."},
             {"name": "Upper Second", "badge": "Like Upper 6", "hemodynamics": "Four Cusps", "summary": "Roots thinner and wider apart."},
@@ -6112,7 +6112,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Rhomboid Molar with a Bridge",
         "clue": "A small rhomboid lower molar has a heavy ridge joining its mesiobuccal and mesiolingual cusps.",
         "diagnosis": "Primary mandibular first molar.",
-        "viva_pearl": "The transverse ridge distinguishes it (TPD p178)."
+        "viva_pearl": "The transverse ridge distinguishes it (TPD4 p213)."
     },
     {
         "id": "spot_ch17_double",
@@ -8450,7 +8450,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch17_canines",
-        "title": "Primary Upper versus Lower Canine (TPD p176-177)",
+        "title": "Primary Upper versus Lower Canine (TPD4 p212)",
         "table": [
             ["Longer incisal edge", "Upper: mesial", "Lower: distal"],
             ["Build", "Upper: bulky", "Lower: slender"]
@@ -8458,7 +8458,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch17_first_molars",
-        "title": "Primary Upper versus Lower First Molar (TPD p177-178)",
+        "title": "Primary Upper versus Lower First Molar (TPD4 p213)",
         "table": [
             ["Occlusal outline", "Upper: triangular", "Lower: rhomboid"],
             ["Roots", "Upper: three", "Lower: two"],

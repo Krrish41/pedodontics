@@ -2,8 +2,8 @@
 """
 Pedodontics Pro - Section 4: Developmental Aspects of Dentition
 Chapter 17: Morphology of Primary Dentition, with Common Developmental Disturbances of Teeth
-Sources: TPD Reference Ch 17 (PDF p175-179) and TOP Reference 3.2 (PDF p104-112).
-TOP Reference has no section on the morphology of individual primary teeth, so topics 1 and 2 are TPD only;
+Sources: TPD4 Reference Ch 17 (PDF p211-214), TPD Reference (3rd edition) Ch 17 (PDF p175-179) only where marked, and TOP Reference 3.2 (PDF p104-112).
+TOP Reference has no section on the morphology of individual primary teeth, so topics 1 and 2 are TPD4 only;
 topics 3 to 5 are TOP only.
 
 Essay topics:
@@ -22,14 +22,15 @@ CHAPTERS = [
         "category": "Developing Dentition",
         "reading_time": "7 min read",
         "key_points": [
-            "Primary upper central incisor: mesiodistal width greater than inciso-cervical height (TPD Reference, p175).",
-            "Upper lateral incisor: smaller, with a more rounded distoincisal angle (TPD p175).",
-            "Upper canine: mesioincisal edge is the longer (TPD p176).",
-            "Lower canine: distoincisal edge is the longer (TPD p177).",
-            "Lower central incisor: symmetric, both angles almost right angles (TPD p176).",
-            "Lower lateral incisor: incisal edge slopes down distally; root tip inclines distally (TPD p177)."
+            "Primary upper central incisor: mesiodistal width greater than inciso-cervical height (TPD4 Reference, p211).",
+            "Upper lateral incisor: smaller, with a more rounded distoincisal angle (TPD4 p211).",
+            "Upper canine: mesioincisal edge is the longer (TPD4 p212).",
+            "Lower canine: distoincisal edge is the longer (TPD4 p212).",
+            "Lower central incisor: symmetric, both angles almost right angles (TPD4 p212).",
+            "Lower lateral incisor: incisal edge slopes down distally; root tip inclines distally (TPD4 p212).",
+            "Upper central crown: 6.5 wide and 6.0 high in Fig. 17.1 (TPD4 p211)."
         ],
-        "clinical_pearl": "To side a primary canine, compare its two incisal slopes: the longer is mesial above and distal below (TPD p176-177).",
+        "clinical_pearl": "To side a primary canine, compare its two incisal slopes: the longer is mesial above and distal below (TPD4 p212).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
@@ -38,11 +39,11 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Primary maxillary central incisor; (b) Primary maxillary and mandibular canines compared; (c) Primary mandibular incisors.
 * **Brief Answers (2 Marks each):** (1) Crown proportion of the upper central incisor; (2) Longer incisal edge of the upper canine; (3) Root of the lower lateral incisor.
 
-TPD gives no questionnaire for this chapter. Knowing external form and dimensions helps in **identifying and treating** primary teeth *(TPD Reference, p175)*; the chapter prints no measurements."""
+TPD4 gives no questionnaire for this chapter. Knowing external form and dimensions helps in **identifying and treating** primary teeth *(TPD Reference, p175; the line is dropped in TPD4)*. The measurements are printed on the figures (section 5)."""
             },
             {
                 "title": "2. Maxillary Incisors",
-                "content": """**Central incisor** *(TPD Reference, p175)*
+                "content": """**Central incisor** *(TPD4 Reference, p211)*
 
 * **Crown:** mesiodistal measurement **greater** than the inciso-cervical, the first notable difference from its permanent successor.
 * **Labial surface:** slightly convex, relatively smooth, little evidence of developmental lines or grooves.
@@ -50,15 +51,15 @@ TPD gives no questionnaire for this chapter. Knowing external form and dimension
 * **Lingual surface:** well-developed cingulum and marginal ridges; pits and grooves usually missing.
 * **Root:** conical, tapered toward the apex.
 
-**Lateral incisor** *(TPD p175)*
+**Lateral incisor** *(TPD4 p211)*
 
 * Smaller than the central in most dimensions.
 * **Distoincisal angle** more rounded; lingual anatomy usually less prominent.
-* **Root:** essentially the same as the central's, but **longer in proportion to the crown**. *(TPD prints this line at the top of the chapter; it belongs here.)*"""
+* **Root:** essentially the same as the central's, but **longer in proportion to the crown**."""
             },
             {
                 "title": "3. Mandibular Incisors",
-                "content": """**Central incisor** *(TPD Reference, p176)*
+                "content": """**Central incisor** *(TPD4 Reference, p212)*
 
 * Smaller in all dimensions than the upper central.
 * **Symmetric** from the labial: both incisal angles are almost **right angles**; incisal edge perfectly straight in the horizontal plane.
@@ -66,7 +67,7 @@ TPD gives no questionnaire for this chapter. Knowing external form and dimension
 * Lingual surface smooth, with a poorly defined fossa and marginal ridges.
 * **Root:** long, evenly tapered, at times slightly compressed mesially and distally.
 
-**Lateral incisor** *(TPD p177)*
+**Lateral incisor** *(TPD4 p212)*
 
 * Similar to the central, but the incisal edge **slopes downward distally**, giving a more obtuse distoincisal angle.
 * Crown slightly larger incisocervically and mesiodistally.
@@ -74,7 +75,7 @@ TPD gives no questionnaire for this chapter. Knowing external form and dimension
             },
             {
                 "title": "4. Canines",
-                "content": """**Maxillary canine** *(TPD Reference, p176)*
+                "content": """**Maxillary canine** *(TPD4 Reference, p212)*
 
 * Larger than the upper incisors in **all** dimensions.
 * All crown surfaces are convex, so the **cervical constriction** is more pronounced.
@@ -82,7 +83,7 @@ TPD gives no questionnaire for this chapter. Knowing external form and dimension
 * Lingual: prominent lingual ridge, lingual fossae and marginal ridges.
 * **Root:** long and tapered, with a characteristic **increase in diameter** just apical to the cervical line.
 
-**Mandibular canine** *(TPD p177)*
+**Mandibular canine** *(TPD4 p212)*
 
 * **More slender:** smaller mesiodistal diameter in relation to crown height.
 * The **distoincisal** edge is the longer.
@@ -90,19 +91,39 @@ TPD gives no questionnaire for this chapter. Knowing external form and dimension
 * **Root:** smoothly tapered from the cervical line to the apex."""
             },
             {
-                "title": "5. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** which primary tooth is wider than it is tall? The **maxillary central incisor** *(TPD p175)*.
-* **Catch question:** which lower incisor is symmetric? The **central** *(TPD p176)*.
-* **Catch question:** which way does the lower lateral's root tip point? **Distally** *(TPD p177)*."""
+                "title": "5. Measurements on the Figures",
+                "content": """*(TPD4 Reference, Figs. 17.1 to 17.6, p211-212)*
+
+| Tooth | Crown height | Crown width (mesiodistal) | Neck width (mesiodistal) | Root length | Crown depth (labiolingual) | Neck depth (labiolingual) | Whole length |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Upper central** | 6.0 | 6.5 | 4.6 | 10.3 | 5.0 | 4.1 | 16.4 |
+| **Upper lateral** | 5.6 | 5.1 | 3.7 | 10.2 | 4.8 | 3.6 | 15.0 |
+| **Upper canine** | 6.0 | 6.8 | 4.9 | 12.8 | 6.9 | 5.4 | 15.9 |
+| **Lower central** | 4.9 | 4.3 | 3.1 | 8.9 | 4.2 | 3.6 | 13.9 |
+| **Lower lateral** | 5.2 | 4.1 | 3.1 | 9.9 | 4.1 | 2.7 | 15.2 |
+| **Lower canine** | 5.0 | 1.2 *(as printed)* | 3.0 | 10.9 | 5.0 | 4.7 | 10.7 *(as printed)* |
+
+The figures print **no unit**; **Extra:** the values fit millimeters. The row and column names are read from where each arrow lies.
+
+* The numbers support the text: the upper central is **wider (6.5) than high (6.0)**.
+* **Probable misprints:** the lower canine's crown width of 1.2 is less than its own neck (3.0). Whole lengths of the upper canine (15.9) and lower canine (10.7) are well below crown plus root (18.8 and 15.9).
+* **Text and figure disagree:** the text calls the lower lateral slightly larger mesiodistally than the central, but the figures give 4.1 against 4.3.
+* In Fig. 17.4 the labels "Labial view" and "Mesial view" are **interchanged**."""
             },
             {
-                "title": "6. Must-Draw Diagram: Primary Anterior Teeth",
+                "title": "6. High-Yield Viva Pearls & Rapid Review",
+                "content": """* **Catch question:** which primary tooth is wider than it is tall? The **maxillary central incisor** *(TPD4 p211)*.
+* **Catch question:** which lower incisor is symmetric? The **central** *(TPD4 p212)*.
+* **Catch question:** which way does the lower lateral's root tip point? **Distally** *(TPD4 p212)*."""
+            },
+            {
+                "title": "7. Must-Draw Diagram: Primary Anterior Teeth",
                 "content": """Draw the six anterior teeth of one side from the labial. Mark the wide upper central, the longer mesial slope of the upper canine and the longer distal slope of the lower canine. View the vector diagram in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
             {
-                "title": "Primary Maxillary versus Mandibular Canine (TPD p176-177)",
+                "title": "Primary Maxillary versus Mandibular Canine (TPD4 p212)",
                 "headers": ["Feature", "Maxillary", "Mandibular"],
                 "rows": [
                     ["Longer incisal edge", "Mesioincisal", "Distoincisal"],
@@ -112,7 +133,7 @@ TPD gives no questionnaire for this chapter. Knowing external form and dimension
                 ]
             },
             {
-                "title": "Primary Mandibular Central versus Lateral Incisor (TPD p176-177)",
+                "title": "Primary Mandibular Central versus Lateral Incisor (TPD4 p212)",
                 "headers": ["Feature", "Central", "Lateral"],
                 "rows": [
                     ["Incisal edge", "Straight", "Slopes down distally"],
@@ -124,19 +145,21 @@ TPD gives no questionnaire for this chapter. Knowing external form and dimension
         ],
         "must_draw": "Labial outlines of the primary anterior teeth with the longer incisal slope of each canine marked.",
         "viva_questions": [
-            "First difference between the primary and permanent upper central incisor? (Answer: The primary one is wider mesiodistally than it is high incisocervically [TPD p175].)",
-            "Labial surface of the primary upper central? (Answer: Slightly convex and smooth, few developmental lines [TPD p175].)",
-            "Its incisal angles? (Answer: Acute mesially, more obtuse distally [TPD p175].)",
-            "Which lingual features does it usually lack? (Answer: Pits and grooves [TPD p175].)",
-            "Distoincisal angle of the upper lateral? (Answer: More rounded than the central's [TPD p175].)",
-            "Longer incisal edge of the upper canine? (Answer: Mesioincisal [TPD p176].)",
-            "Characteristic of the upper canine root? (Answer: Increase in diameter just apical to the cervical line [TPD p176].)",
-            "Why is the upper canine constricted at the cervix? (Answer: All its crown surfaces are convex [TPD p176].)",
-            "Which primary incisor is symmetric? (Answer: Mandibular central [TPD p176].)",
-            "How does the lower lateral differ from the central? (Answer: Its incisal edge slopes down distally [TPD p177].)",
-            "Where is the groove on the lower lateral root? (Answer: On the distal surface [TPD p177].)",
-            "Longer incisal edge of the lower canine? (Answer: Distoincisal [TPD p177].)",
-            "Why does the lower canine look slender? (Answer: Its mesiodistal diameter is small in relation to crown height [TPD p177].)"
+            "First difference between the primary and permanent upper central incisor? (Answer: The primary one is wider mesiodistally than it is high incisocervically [TPD4 p211].)",
+            "Labial surface of the primary upper central? (Answer: Slightly convex and smooth, few developmental lines [TPD4 p211].)",
+            "Its incisal angles? (Answer: Acute mesially, more obtuse distally [TPD4 p211].)",
+            "Which lingual features does it usually lack? (Answer: Pits and grooves [TPD4 p211].)",
+            "Distoincisal angle of the upper lateral? (Answer: More rounded than the central's [TPD4 p211].)",
+            "Longer incisal edge of the upper canine? (Answer: Mesioincisal [TPD4 p212].)",
+            "Characteristic of the upper canine root? (Answer: Increase in diameter just apical to the cervical line [TPD4 p212].)",
+            "Why is the upper canine constricted at the cervix? (Answer: All its crown surfaces are convex [TPD4 p212].)",
+            "Which primary incisor is symmetric? (Answer: Mandibular central [TPD4 p212].)",
+            "How does the lower lateral differ from the central? (Answer: Its incisal edge slopes down distally [TPD4 p212].)",
+            "Where is the groove on the lower lateral root? (Answer: On the distal surface [TPD4 p212].)",
+            "Longer incisal edge of the lower canine? (Answer: Distoincisal [TPD4 p212].)",
+            "Why does the lower canine look slender? (Answer: Its mesiodistal diameter is small in relation to crown height [TPD4 p212].)",
+            "Crown width and height of the primary upper central in the figure? (Answer: 6.5 and 6.0, so it is wider than high [TPD4 p211].)",
+            "Which upper anterior primary tooth has the longest root? (Answer: The canine, 12.8 in the figure [TPD4 p212].)"
         ]
     },
     {
@@ -146,14 +169,14 @@ TPD gives no questionnaire for this chapter. Knowing external form and dimension
         "category": "Developing Dentition",
         "reading_time": "8 min read",
         "key_points": [
-            "Upper first molar: triangular from the occlusal; mesiolingual cusp largest (TPD Reference, p177-178).",
-            "Upper second molar resembles the upper first permanent molar (TPD p178).",
-            "Lower first molar: rhomboid, with a heavy transverse ridge (TPD p178).",
-            "Lower second molar: smaller replica of the lower first permanent molar (TPD p179).",
-            "Three buccal cusps on the lower second molar; distobuccal largest (TPD p179).",
-            "Common to all: buccocervical ridge and flared roots from a short root base (TPD p178-179)."
+            "Upper first molar: triangular from the occlusal; mesiolingual cusp largest (TPD4 Reference, p213).",
+            "Upper second molar resembles the upper first permanent molar (TPD4 p213).",
+            "Lower first molar: rhomboid, with a heavy transverse ridge (TPD4 p213).",
+            "Lower second molar: smaller replica of the lower first permanent molar (TPD4 p213).",
+            "Three buccal cusps on the lower second molar; distobuccal largest (TPD4 p214).",
+            "Common to all: buccocervical ridge and flared roots from a short root base (TPD4 p213-214)."
         ],
-        "clinical_pearl": "The second primary molars mimic the first permanent molars behind them, so check the thinner, more divergent roots before calling a tooth permanent (TPD p178-179).",
+        "clinical_pearl": "The second primary molars mimic the first permanent molars behind them, so check the thinner, more divergent roots before calling a tooth permanent (TPD4 p213-214).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
@@ -164,7 +187,7 @@ TPD gives no questionnaire for this chapter. Knowing external form and dimension
             },
             {
                 "title": "2. Maxillary First Molar",
-                "content": """*(TPD Reference, p177-178)*
+                "content": """*(TPD4 Reference, p213)*
 
 * **Outline:** **triangular** from the occlusal; proximal surfaces converge lingually, so the crown is wider at the buccal.
 * **Cusps by size:** mesiolingual, then mesiobuccal, then distobuccal.
@@ -174,7 +197,7 @@ TPD gives no questionnaire for this chapter. Knowing external form and dimension
             },
             {
                 "title": "3. Maxillary Second Molar",
-                "content": """*(TPD Reference, p178)*
+                "content": """*(TPD4 Reference, p213)*
 
 * Similar to the **maxillary first permanent molar** in crown form, pits, grooves and cusps.
 * **Four major cusps:** mesiolingual largest, distolingual smallest, mesiobuccal and distobuccal nearly equal.
@@ -183,7 +206,7 @@ TPD gives no questionnaire for this chapter. Knowing external form and dimension
             },
             {
                 "title": "4. Mandibular First Molar",
-                "content": """*(TPD Reference, p178)*
+                "content": """*(TPD4 Reference, p213)*
 
 * **Outline:** **rhomboid** from the occlusal.
 * **Cusps:** usually two buccal and two lingual; the **mesiobuccal** is clearly larger mesiodistally and incisocervically.
@@ -194,7 +217,7 @@ TPD gives no questionnaire for this chapter. Knowing external form and dimension
             },
             {
                 "title": "5. Mandibular Second Molar",
-                "content": """*(TPD Reference, p179)*
+                "content": """*(TPD4 Reference, p213-214)*
 
 * Smaller replica of the **mandibular first permanent molar**.
 * **Three buccal cusps:** distobuccal largest, then mesiobuccal, then distal.
@@ -204,19 +227,45 @@ TPD gives no questionnaire for this chapter. Knowing external form and dimension
 * **Roots:** two, narrow mesiodistally and broad buccolingually; **more divergent** than those of the first molar."""
             },
             {
-                "title": "6. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** largest cusp of both upper molars? **Mesiolingual** *(TPD p178)*.
-* **Catch question:** largest buccal cusp of the lower second molar? **Distobuccal** *(TPD p179)*; in the lower first it is the mesiobuccal *(TPD p178)*.
-* **Catch question:** which primary molars look like permanent molars? The **second** molars *(TPD p178-179)*."""
+                "title": "6. Measurements on the Figures",
+                "content": """*(TPD4 Reference, Figs. 17.7 to 17.10, p213-214)*
+
+| Measurement | Upper first | Upper second | Lower first | Lower second |
+| :--- | :--- | :--- | :--- | :--- |
+| **Greatest crown width, buccal view** | 7.0 | 9.1 | 8.3 | 8.9 |
+| **Crown width near the cusps** | 6.0 | 9.4 | 7.5 | 8.6 |
+| **Between buccal cusp tips** | Not marked | 3.5 | 3.5 | 3.0 and 3.5 |
+| **Neck width, buccal view** | 4.9 | 6.3 | 6.3 | 7.6 |
+| **Neck to root division, buccal view** | 1.5 | 1.5 | 1.7 | 1.7 |
+| **Greatest root spread, buccal view** | 7.6 | 9.0 | 8.3 | 9.8 |
+| **Between root tips, buccal view** | 5.6 | 7.5 | 7.6 | 8.5 |
+| **Crown depth (buccolingual), occlusal view** | 8.6 | 10.0 | 7.3 | 6.4 |
+| **Crown heights, mesial view (left; center; right)** | 5.1; 3.3; 5.1 | 6.4; 4.4; 5.5 | 4.7; 3.3; 6.0 | 5.5; 4.4; 5.5 |
+| **Between cusp tips, mesial view** | Not marked | 4.6 | 7.4 | 3.6 |
+| **Neck depth, mesial view** | 7.9 | 9.3 | 5.6 | 6.4 |
+| **Neck to root division, mesial view** | 1.4 | 1.9 | Not marked | Not marked |
+| **Root length, mesial view** | 7.7 and 8.8 | 10.7 and 10.8 | 10.5 | 11.4 |
+| **Root width, mesial view** | Not marked | 12.6 (spread) | 5.5 | 6.5 |
+
+The figures print **no unit**; **Extra:** the values fit millimeters. The row and column names are read from where each arrow lies.
+
+* At the root tips of the upper molars the buccal view also prints **7.3 and 8.2** (first) and **16.6 and 11.2** (second); the figure does not say what they measure.
+* **Probable misprint:** 7.4 between the cusp tips of the lower first molar is more than its neck depth (5.6), though its arrow is shorter."""
             },
             {
-                "title": "7. Must-Draw Diagram: Occlusal Outlines",
+                "title": "7. High-Yield Viva Pearls & Rapid Review",
+                "content": """* **Catch question:** largest cusp of both upper molars? **Mesiolingual** *(TPD4 p213)*.
+* **Catch question:** largest buccal cusp of the lower second molar? **Distobuccal** *(TPD4 p214)*; in the lower first it is the mesiobuccal *(TPD4 p213)*.
+* **Catch question:** which primary molars look like permanent molars? The **second** molars *(TPD4 p213)*."""
+            },
+            {
+                "title": "8. Must-Draw Diagram: Occlusal Outlines",
                 "content": """Draw the four molars from the occlusal: triangle, four-cusped second molar, rhomboid with its transverse ridge, and five-cusped second molar. View the vector diagram in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
             {
-                "title": "The Four Primary Molars (TPD p177-179)",
+                "title": "The Four Primary Molars (TPD4 p213-214)",
                 "headers": ["Feature", "Upper first", "Upper second", "Lower first", "Lower second"],
                 "rows": [
                     ["Outline or likeness", "Triangular", "Upper first permanent molar", "Rhomboid", "Lower first permanent molar"],
@@ -229,20 +278,21 @@ TPD gives no questionnaire for this chapter. Knowing external form and dimension
         ],
         "must_draw": "Occlusal outlines of the four primary molars with cusps named and the transverse ridge of the lower first molar marked.",
         "viva_questions": [
-            "Occlusal outline of the primary upper first molar? (Answer: Triangular [TPD p177].)",
-            "Its largest cusp? (Answer: Mesiolingual [TPD p178].)",
-            "How much of its buccal surface is the mesiobuccal cusp? (Answer: Two-thirds [TPD p178].)",
-            "Its longest root? (Answer: Lingual [TPD p178].)",
-            "What is typical of primary molar roots? (Answer: They diverge from an extremely short root base [TPD p178].)",
-            "Which tooth does the upper second molar resemble? (Answer: The maxillary first permanent molar [TPD p178].)",
-            "Its smallest cusp? (Answer: Distolingual [TPD p178].)",
-            "How do its roots differ from the permanent molar's? (Answer: Thinner and more divergent [TPD p178].)",
-            "Outline of the lower first molar? (Answer: Rhomboid [TPD p178].)",
-            "Its distinguishing feature? (Answer: Heavy transverse ridge between the mesiobuccal and mesiolingual cusps [TPD p178].)",
-            "Its most prominent pit? (Answer: Central [TPD p178].)",
-            "How many cusps has the lower second molar? (Answer: Three buccal and two lingual [TPD p179].)",
-            "Largest of its buccal cusps? (Answer: Distobuccal [TPD p179].)",
-            "Shape of the lower second molar roots? (Answer: Narrow mesiodistally, broad buccolingually [TPD p179].)"
+            "Occlusal outline of the primary upper first molar? (Answer: Triangular [TPD4 p213].)",
+            "Its largest cusp? (Answer: Mesiolingual [TPD4 p213].)",
+            "How much of its buccal surface is the mesiobuccal cusp? (Answer: Two-thirds [TPD4 p213].)",
+            "Its longest root? (Answer: Lingual [TPD4 p213].)",
+            "What is typical of primary molar roots? (Answer: They diverge from an extremely short root base [TPD4 p213].)",
+            "Which tooth does the upper second molar resemble? (Answer: The maxillary first permanent molar [TPD4 p213].)",
+            "Its smallest cusp? (Answer: Distolingual [TPD4 p213].)",
+            "How do its roots differ from the permanent molar's? (Answer: Thinner and more divergent [TPD4 p213].)",
+            "Outline of the lower first molar? (Answer: Rhomboid [TPD4 p213].)",
+            "Its distinguishing feature? (Answer: Heavy transverse ridge between the mesiobuccal and mesiolingual cusps [TPD4 p213].)",
+            "Its most prominent pit? (Answer: Central [TPD4 p213].)",
+            "How many cusps has the lower second molar? (Answer: Three buccal and two lingual [TPD4 p214].)",
+            "Largest of its buccal cusps? (Answer: Distobuccal [TPD4 p214].)",
+            "Shape of the lower second molar roots? (Answer: Narrow mesiodistally, broad buccolingually [TPD4 p214].)",
+            "Which primary molar has the widest root spread in the buccal view? (Answer: The lower second, 9.8 in the figure [TPD4 p214].)"
         ]
     },
     {

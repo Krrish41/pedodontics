@@ -5448,7 +5448,7 @@ def _svg_ch16_keys():
 
 
 def _svg_ch17_anterior():
-    p = [_SVG_OPEN.format(w=820, h=560), _TITLE.format(x=410, t="PRIMARY ANTERIOR TEETH, LABIAL VIEW (TPD p175-177)")]
+    p = [_SVG_OPEN.format(w=820, h=560), _TITLE.format(x=410, t="PRIMARY ANTERIOR TEETH, LABIAL VIEW (TPD4 p211-212)")]
     st = 'fill="#f8fafc" stroke="#475569" stroke-width="2.5" stroke-linejoin="round"'
     rt = 'fill="#fde68a" stroke="#475569" stroke-width="2.5" stroke-linejoin="round"'
     # crowns drawn with the cervical line at y=0 and the incisal edge at positive y; mesial is to the left
@@ -5474,7 +5474,7 @@ def _svg_ch17_anterior():
 
 
 def _svg_ch17_molars():
-    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="PRIMARY MOLARS, OCCLUSAL VIEW (TPD p177-179)")]
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="PRIMARY MOLARS, OCCLUSAL VIEW (TPD4 p213-214)")]
     # buccal at the top, mesial to the left
     T = (("UPPER FIRST: TRIANGULAR", "#38bdf8", "M-62 -46 Q0 -60 62 -44 Q66 -10 34 36 Q0 60 -30 40 Q-66 0 -62 -46 Z", (("MB", -26, -24, 25), ("DB", 40, -24, 14), ("ML", -4, 20, 28)), ["Mesiolingual cusp largest", "MB cusp: 2/3 of buccal surface"]),
          ("UPPER SECOND: LIKE UPPER 6", "#34d399", "M-60 -50 Q0 -62 60 -48 Q70 0 56 46 Q0 60 -52 50 Q-72 0 -60 -50 Z", (("MB", -32, -26, 21), ("DB", 30, -26, 21), ("ML", -22, 22, 27), ("DL", 38, 24, 14)), ["Four cusps, three pits", "Distolingual cusp smallest"]),
@@ -13740,14 +13740,14 @@ FLASHCARDS = {
         {"q": "Best index of nutrition?", "a": "Body weight (TOP p73)."}
     ],
     "dent_ch17_anterior_morphology": [
-        {"q": "Primary tooth wider than tall?", "a": "Maxillary central incisor (TPD p175)."},
-        {"q": "Upper canine, longer edge?", "a": "Mesioincisal (TPD p176)."},
-        {"q": "Lower canine, longer edge?", "a": "Distoincisal (TPD p177)."}
+        {"q": "Primary tooth wider than tall?", "a": "Maxillary central incisor (TPD4 p211)."},
+        {"q": "Upper canine, longer edge?", "a": "Mesioincisal (TPD4 p212)."},
+        {"q": "Lower canine, longer edge?", "a": "Distoincisal (TPD4 p212)."}
     ],
     "dent_ch17_molar_morphology": [
-        {"q": "Outline of the upper first molar?", "a": "Triangular (TPD p177)."},
-        {"q": "Key feature of the lower first molar?", "a": "Heavy transverse ridge (TPD p178)."},
-        {"q": "Lower second molar resembles?", "a": "Mandibular first permanent molar (TPD p179)."}
+        {"q": "Outline of the upper first molar?", "a": "Triangular (TPD4 p213)."},
+        {"q": "Key feature of the lower first molar?", "a": "Heavy transverse ridge (TPD4 p213)."},
+        {"q": "Lower second molar resembles?", "a": "Mandibular first permanent molar (TPD4 p213)."}
     ],
     "dent_ch17_number_size": [
         {"q": "Syndrome of hypodontia?", "a": "Hereditary ectodermal dysplasia (TOP p104)."},

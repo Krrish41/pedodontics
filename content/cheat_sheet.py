@@ -1080,12 +1080,12 @@ CHAPTERS = [
                 "title": "46. Master Matrix: Morphology of Primary Dentition (Chapter 17)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Upper A** | Wider mesiodistally than tall | TPD p175 |
-| **Upper C, lower C** | Longer edge mesial above, distal below | TPD p176-177 |
-| **Lower B** | Edge slopes distally; root apex bends distally | TPD p177 |
-| **Upper D** | Triangular; mesiolingual cusp largest | TPD p177-178 |
-| **Upper E, lower E** | Like the first permanent molars; roots more divergent | TPD p178-179 |
-| **Lower D** | Rhomboid; heavy transverse ridge | TPD p178 |
+| **Upper A** | Wider mesiodistally (6.5) than tall (6.0) | TPD4 p211 |
+| **Upper C, lower C** | Longer edge mesial above, distal below | TPD4 p212 |
+| **Lower B** | Edge slopes distally; root apex bends distally | TPD4 p212 |
+| **Upper D** | Triangular; mesiolingual cusp largest | TPD4 p213 |
+| **Upper E, lower E** | Like the first permanent molars; roots more divergent | TPD4 p213-214 |
+| **Lower D** | Rhomboid; heavy transverse ridge | TPD4 p213 |
 | **Hypodontia, hyperdontia** | Ectodermal dysplasia; cleidocranial dysplasia, Gardner, cleft | TOP p104 |
 | **Gemination, fusion, concrescence** | One bud; two buds with dentin; cementum only | TOP p106-107 |
 | **Talon cusp** | At least half way from the cementoenamel junction to the edge | TOP p107 |
