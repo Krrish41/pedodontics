@@ -2,7 +2,7 @@
 """
 Pedodontics Pro - Section 6: Preventive Pedodontics
 Chapter 25: Diet Counseling for the Prevention of Dental Caries
-Sources: TPD Reference Ch 25 (PDF p274-279) merged with TOP Reference 6.3
+Sources: TPD4 Reference Ch 25 (PDF p305-310), read in full, merged with TOP Reference 6.3
 (PDF p231-239); the food group tables of TOP 6.3 are in the Chapter 24 module.
 
 Essay topics:
@@ -22,29 +22,29 @@ CHAPTERS = [
         "category": "Preventive Dentistry",
         "reading_time": "8 min read",
         "key_points": [
-            "Before eruption food acts nutritionally on matrix and mineralization; after eruption it acts topically (TPD Reference, p274).",
-            "Watch three things: frequency of between-meal snacks, physical form and retentiveness, and sugar added to food and drink (TPD p274).",
-            "Four rules of diet management: adequacy, least change, essential nutrients, likes and dislikes (TPD p274).",
+            "Before eruption food acts nutritionally on matrix and mineralization; after eruption it acts topically (TPD4 Reference, p305).",
+            "Watch three things: frequency of between-meal snacks, physical form and retentiveness, and sugar added to food and drink (TPD4 p305).",
+            "Four rules of diet management: adequacy, least change, essential nutrients, likes and dislikes (TPD4 p305).",
             "Worst food: adherent, sucrose-containing, eaten often between meals (TOP Reference, p232).",
-            "The patient, not the counselor, is responsible for the change (TPD p274).",
-            "Counsel in a consultation room, never in the operatory (TOP p235; TPD p277)."
+            "The patient, not the counselor, is responsible for the change (TPD4 p305).",
+            "Counsel in a consultation room, never in the operatory (TOP p235; TPD4 p308)."
         ],
         "clinical_pearl": "Do not ask for a sugar-free child. Move sugar to mealtime and follow it with oral hygiene: going from very cariogenic to less cariogenic is better than obtaining nothing (TOP p238).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain the diet counseling of a child for caries prevention (*TPD questionnaire, p279*).
-* **Short Notes (5 Marks each):** (a) What are the principles of diet management? (*TPD questionnaire, p279*); (b) Cariogenicity of foods; (c) Objectives of a diet counseling program.
+* **Long Essay (15 Marks):** Explain the diet counseling of a child for caries prevention (*TPD4 questionnaire, p310*).
+* **Short Notes (5 Marks each):** (a) What are the principles of diet management? (*TPD4 questionnaire, p310*); (b) Cariogenicity of foods; (c) Objectives of a diet counseling program.
 * **Brief Answers (2 Marks each):** (1) Topical effect of food; (2) Who should give counseling? (3) Where should counseling take place? (4) Intelligent use of sugar; (5) Order of cariogenicity."""
             },
             {
                 "title": "2. How Diet Acts on the Teeth",
-                "content": """* **Pre-eruptive period:** foods have a **nutritional effect** on the formation of dental matrix and mineralization *(TPD p274)*.
-* **Post-eruptive period:** foods have a **dietary and topical effect** *(TPD p274)*.
+                "content": """* **Pre-eruptive period:** foods have a **nutritional effect** on the formation of dental matrix and mineralization *(TPD4 p305)*.
+* **Post-eruptive period:** foods have a **dietary and topical effect** *(TPD4 p305)*.
 * Diet counseling is called the **most neglected** of all preventive measures *(TOP p231)*.
 
-**Choices and habits that merit attention** *(TPD p274)*:
+**Choices and habits that merit attention** *(TPD4 p305)*:
 
 1. Frequency of **between-meal snacking**
 2. **Physical form and retentiveness** of sugar-sweetened snacks
@@ -65,14 +65,14 @@ CHAPTERS = [
             },
             {
                 "title": "3. Principles of Diet Management",
-                "content": """**Four rules when modifying a diet** *(TPD Reference, p274)*:
+                "content": """**Four rules when modifying a diet** *(TPD4 Reference, p305)*:
 
 1. Maintain **overall nutritional adequacy**: conform to the USDA daily food guide for at least the recommended servings of each group.
 2. The prescribed diet should **vary from the normal pattern as little as possible**.
 3. It should meet the body's requirement for the **essential nutrients**.
 4. It should accommodate the patient's **likes and dislikes, food habits** and other environmental factors, as long as they do not interfere with the objectives.
 
-**Conclusions from effective counseling** *(TPD p274)*:
+**Conclusions from effective counseling** *(TPD4 p305)*:
 
 * The guidance improves general as well as dental health.
 * Personalized counseling added to other preventive measures should reduce caries recurrence significantly.
@@ -86,7 +86,7 @@ CHAPTERS = [
 1. Correct **diet imbalances** that could affect general health and may show in oral health.
 2. Modify **dietary habits**, particularly sucrose foods in forms, amounts and circumstances that promote caries.
 
-### Prerequisite and Minimal Requirements *(TPD p274)*
+### Prerequisite and Minimal Requirements *(TPD4 p305)*
 * **Prerequisite:** the patient, **not the counselor**, bears the responsibility for change.
 * **Minimal requirements:** enrolling, active patient involvement in planning, implementing and evaluating the diet before and after counseling, and insisting on **follow-up visits**."""
             },
@@ -94,10 +94,10 @@ CHAPTERS = [
                 "title": "5. Who, Where and for Whom",
                 "content": """| Question | Answer | Source |
 | :--- | :--- | :--- |
-| **Where?** | A **consultation room or office**, not the operatory: distractions and anxiety-producing instruments break communication. TPD: a separate room with a small conference table, few chairs, blackboard and visual aids | TOP p235; TPD p277 |
+| **Where?** | A **consultation room or office**, not the operatory: distractions and anxiety-producing instruments break communication. TPD4: a separate room with a small conference table, few chairs, blackboard and visual aids | TOP p235; TPD4 p308 |
 | **By whom?** | Someone with dental and nutrition knowledge: **dentist, dental hygienist, nutritionist** | TOP p235 |
 | **For whom?** | Ideally **all children** brought for dental care | TOP p235 |
-| **Good candidates** | Give high priority to prevention, willing to make long-term efforts, and have a **demonstrable need** on their current food intake. Counseling will **not succeed with every patient** | TPD p274-275 |
+| **Good candidates** | Give high priority to prevention, willing to make long-term efforts, and have a **demonstrable need** on their current food intake. Counseling will **not succeed with every patient** | TPD4 p306 |
 
 ### By Age *(TOP p235)*
 | Child | Approach |
@@ -119,10 +119,10 @@ CHAPTERS = [
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Form and frequency beat amount** *(TPD p278; TOP p232)*.
+                "content": """* **Form and frequency beat amount** *(TPD4 p309; TOP p232)*.
 * **Catch question:** which is worse, a toffee at lunch or a cola between meals? By the TOP order, the **adherent** food even at meals ranks above the liquid between meals *(TOP p232)*.
 * **Catch question:** should all sugar be cut? No; use it at mealtime and follow with oral hygiene *(TOP p238)*.
-* **Catch question:** who is responsible for the change? The patient *(TPD p274, p277)*."""
+* **Catch question:** who is responsible for the change? The patient *(TPD4 p305, p308)*."""
             },
             {
                 "title": "8. Must-Draw Diagram: Ladder of Cariogenicity",
@@ -131,7 +131,7 @@ CHAPTERS = [
         ],
         "comparisons": [
             {
-                "title": "Nutritional versus Topical Effect of Food (TPD p274)",
+                "title": "Nutritional versus Topical Effect of Food (TPD4 p305)",
                 "headers": ["Feature", "Nutritional", "Topical"],
                 "rows": [
                     ["Period", "Pre-eruptive", "Post-eruptive"],
@@ -151,21 +151,21 @@ CHAPTERS = [
         ],
         "must_draw": "Four-step ladder of cariogenicity by form and time of eating, with a side box of the four rules of diet management.",
         "viva_questions": [
-            "What effect do foods have before eruption? (Answer: Nutritional, on dental matrix formation and mineralization [TPD p274].)",
-            "What effect do they have after eruption? (Answer: Dietary and topical [TPD p274].)",
-            "State the four rules of diet management. (Answer: Nutritional adequacy, least change from the normal diet, essential nutrients met, and likes, dislikes and habits accommodated [TPD p274].)",
+            "What effect do foods have before eruption? (Answer: Nutritional, on dental matrix formation and mineralization [TPD4 p305].)",
+            "What effect do they have after eruption? (Answer: Dietary and topical [TPD4 p305].)",
+            "State the four rules of diet management. (Answer: Nutritional adequacy, least change from the normal diet, essential nutrients met, and likes, dislikes and habits accommodated [TPD4 p305].)",
             "Which carbohydrate is most linked with caries? (Answer: Sucrose [TOP p232].)",
             "What decides the cariogenic potential of a food? (Answer: Its ability to be retained, form acid, dissolve enamel and buffer acid [TOP p232].)",
             "Most cariogenic food pattern? (Answer: Adherent sucrose foods eaten frequently between meals [TOP p232].)",
             "Least cariogenic of the four groups? (Answer: Liquid sucrose foods during meals [TOP p232].)",
             "Two objectives of a diet counseling program? (Answer: Correct diet imbalances and modify dietary habits [TOP p232].)",
             "Who should give counseling? (Answer: Dentist, dental hygienist or nutritionist [TOP p235].)",
-            "Where should it take place? (Answer: In a consultation room, not in the operatory [TOP p235; TPD p277].)",
+            "Where should it take place? (Answer: In a consultation room, not in the operatory [TOP p235; TPD4 p308].)",
             "Whom do you counsel for a child under 6? (Answer: The mother [TOP p235].)",
             "Maximum length of a session? (Answer: 45 minutes; several 20-minute sessions may be better [TOP p235].)",
             "What is intelligent use of sugar? (Answer: Sugared food at mealtime, followed by oral hygiene [TOP p238].)",
             "What temporary restoration is used in high caries activity? (Answer: Zinc oxide eugenol after removing all carious tissue [TOP p238].)",
-            "Who bears responsibility for dietary change? (Answer: The patient, not the counselor [TPD p274].)"
+            "Who bears responsibility for dietary change? (Answer: The patient, not the counselor [TPD4 p305].)"
         ]
     },
     # ------------------------------------------------------------------
@@ -178,12 +178,12 @@ CHAPTERS = [
         "category": "Preventive Dentistry",
         "reading_time": "10 min read",
         "key_points": [
-            "Food diary: a record of all food and beverages consumed during a specific period (TPD Reference, p275).",
-            "Length: 24 hours or one week (TPD p275), 5 days in the workbook and follow-up (TPD p276, p278), 6 consecutive days (TOP Reference, p232, p235).",
-            "Each sugar exposure = 20 minutes of acid, from Stephan's curve (TOP p237; TPD p276).",
-            "Dental Health Diet Score = food score + nutrient score - sweet score; highest food score 96 (TPD p275).",
-            "Sweet multipliers: liquid 5, solid and sticky 10, slowly dissolving 15 (TPD p275).",
-            "72-96 excellent; 64-72 adequate; 56-64 barely adequate; 56 or less not adequate (TPD p275)."
+            "Food diary: a record of all food and beverages consumed during a specific period (TPD4 Reference, p306).",
+            "Length: 24 hours or one week (TPD4 p306), 5 days in the workbook and follow-up (TPD4 p307, p309), 6 consecutive days (TOP Reference, p232, p235).",
+            "Each sugar exposure = 20 minutes of acid, from Stephan's curve (TOP p237; TPD4 p307).",
+            "Dental Health Diet Score = food score + nutrient score - sweet score; highest food score 96 (TPD4 p306).",
+            "Sweet multipliers: liquid 5, solid and sticky 10, slowly dissolving 15 (TPD4 p306).",
+            "72-96 excellent; 64-72 adequate; 56-64 barely adequate; 56 or less not adequate (TPD4 p306)."
         ],
         "clinical_pearl": "Hand out the diary before you mention sugar. Once a family knows what you are looking for, they record an ideal diet instead of the real one (TOP p235).",
         "sections": [
@@ -191,24 +191,24 @@ CHAPTERS = [
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the assessment of a child's diet by food diary and Dental Health Diet Score.
-* **Short Notes (5 Marks each):** (a) Explain the concept of food diary (*TPD questionnaire, p279*); (b) What is dental health score? (*TPD questionnaire, p279*); (c) Prepare a diet chart that highlights the sugar exposures (*TOP self-assessment, p239*).
+* **Short Notes (5 Marks each):** (a) Explain the concept of food diary (*TPD4 questionnaire, p310*); (b) What is dental health score? (*TPD4 questionnaire, p310*); (c) Prepare a diet chart that highlights the sugar exposures (*TOP self-assessment, p239*).
 * **Brief Answers (2 Marks each):** (1) Define exposure; (2) 24-hour recall; (3) Sweet score; (4) Total acid time; (5) Red and blue Xs."""
             },
             {
                 "title": "2. The Food Diary",
-                "content": """> "A food diary is, as the name implies, a record of all food and beverages consumed during a specific period." *(TPD Reference, p275)*
+                "content": """> "A food diary is, as the name implies, a record of all food and beverages consumed during a specific period." *(TPD4 Reference, p306)*
 
-* **Who writes it:** for a young child the **mother**, at home, **after** foods are eaten *(TPD p275)*.
+* **Who writes it:** for a young child the **mother**, at home, **after** foods are eaten *(TPD4 p306)*.
 * **What to record:**
   * Every solid and liquid at meals and between meals, at the soda fountain, or while watching a film or television; also candies, chewing gum, cough drops and syrups *(TOP p235)*.
   * Amount in **household measures**: 1 cup, 2 tablespoons (T), 1 teaspoon (t) *(TOP p235)*.
   * Kind of food and how it was prepared: baked chicken, raw apple, cooked cereal *(TOP p235)*.
-  * **Additions** at the table or in cooking: butter, sugar, cream, milk, syrups *(TPD p275; TOP p235)*.
+  * **Additions** at the table or in cooking: butter, sugar, cream, milk, syrups *(TPD4 p306; TOP p235)*.
 
 | Length | Source |
 | :--- | :--- |
-| **24 hours or one week**; the 24-hour recall gives only a sketchy picture | TPD p275 |
-| **5 days:** sample workbook and the follow-up diary | TPD p276, p278 |
+| **24 hours or one week**; the 24-hour recall gives only a sketchy picture | TPD4 p306 |
+| **5 days:** sample workbook and the follow-up diary | TPD4 p307, p309 |
 | 24-hour record first, then **6 consecutive days** | TOP p232, p235 |
 
 **Form** *(TOP Table 6.7a, p236)*: six rows for days; columns for **breakfast, lunch, dinner and between meals**, each with amount and food.
@@ -232,13 +232,13 @@ CHAPTERS = [
 
 ### Coding the Diary
 * **TOP** *(p236)*: patient and interviewer together mark **red Xs** for harmful choices and times, and **blue Xs** for good choices and meal pattern. Make it a game: count the red Xs, choose which to eliminate, write them in the workbook, and praise a lower count next time.
-* **TPD** *(p278)*: **circle** each sugar exposure, including sugar or syrup added to food, and dried fruit."""
+* **TPD4** *(p309)*: **circle** each sugar exposure, including sugar or syrup added to food, and dried fruit."""
             },
             {
                 "title": "4. Counting Exposures and Acid Time",
                 "content": """> "Exposure is defined as eating the food at one time and is not related to the amount of food sucrose ingested." *(TOP Reference, p237)*
 
-**Total acid time = total exposures x 20 minutes** *(TOP p237; TPD p276)*
+**Total acid time = total exposures x 20 minutes** *(TOP p237; TPD4 p307)*
 
 The 20 minutes come from **Stephan's curve**: plaque pH stays below the critical level for an average of 20 minutes after sucrose enters the mouth *(TOP p237)*. It gives the patient only a **rough idea** of the risk *(TOP p238)*.
 
@@ -260,11 +260,11 @@ The 20 minutes come from **Stephan's curve**: plaque pH stays below the critical
 
 **Total 9 exposures.** 9 x 20 = **180 minutes, or 3 hours of acid in one day** *(the multiplication is extra; the total of 9 is printed)*.
 
-**Equation shown to the child:** sugar (in food) + bacteria (germs) = acid; tooth + acid = decay *(TPD p276; TOP p237)*."""
+**Equation shown to the child:** sugar (in food) + bacteria (germs) = acid; tooth + acid = decay *(TPD4 p307; TOP p237)*."""
             },
             {
                 "title": "5. Dental Health Diet Score",
-                "content": """*(TPD Reference, p275; table read from page image)*
+                "content": """*(TPD4 Reference, p306; table read from page image)*
 
 A simple scoring procedure that can disclose a potential dietary problem likely to affect dental health.
 
@@ -311,7 +311,7 @@ A simple scoring procedure that can disclose a potential dietary problem likely 
             },
             {
                 "title": "6. Checking Adequacy: The Diet Workbook",
-                "content": """Count servings in each food group and compare with the recommended number *(TOP p238)*. The sample workbook does this over 5 days *(TPD Fig. 25.1, p276; read from page image)*:
+                "content": """Count servings in each food group and compare with the recommended number *(TOP p238)*. The sample workbook does this over 5 days *(TPD4 Fig. 25.1, p307; read from page image)*:
 
 | Group | Day 1 | Day 2 | Day 3 | Day 4 | Day 5 | Average | Should have | Difference |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -324,11 +324,11 @@ A simple scoring procedure that can disclose a potential dietary problem likely 
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **5, 10, 15:** liquid, sticky, slowly dissolving *(TPD p275)*.
-* **Catch question:** why is a cough drop worse than a cake? It dissolves slowly, so its multiplier is 15 against 10 *(TPD p275)*.
+                "content": """* **5, 10, 15:** liquid, sticky, slowly dissolving *(TPD4 p306)*.
+* **Catch question:** why is a cough drop worse than a cake? It dissolves slowly, so its multiplier is 15 against 10 *(TPD4 p306)*.
 * **Catch question:** five toffees eaten together or five through the day? One exposure against five *(applies the definition on TOP p237)*.
 * **Catch question:** can medicine cause exposures? Yes: cough syrups and antacids *(TOP p236)*.
-* **Source conflict kept:** diary of 24 hours, 5 days or one week (TPD) against 6 consecutive days (TOP)."""
+* **Source conflict kept:** diary of 24 hours, 5 days or one week (TPD4) against 6 consecutive days (TOP)."""
             },
             {
                 "title": "8. Must-Draw Diagram: One Day of Sugar",
@@ -340,13 +340,13 @@ A simple scoring procedure that can disclose a potential dietary problem likely 
                 "title": "24-Hour Recall versus Diet Diary",
                 "headers": ["Feature", "24-hour recall", "Diet diary"],
                 "rows": [
-                    ["Picture (TPD p275)", "Sketchy", "Detailed"],
-                    ["Length", "One day", "5 days (TPD), 6 days (TOP), one week (TPD)"],
+                    ["Picture (TPD4 p306)", "Sketchy", "Detailed"],
+                    ["Length", "One day", "5 days (TPD4), 6 days (TOP), one week (TPD4)"],
                     ["Use (TOP p232)", "First idea of the food consumed", "Analysis of balance and sugar factors"]
                 ]
             },
             {
-                "title": "Types of Sweets in the Sweet Score (TPD p275)",
+                "title": "Types of Sweets in the Sweet Score (TPD4 p306)",
                 "headers": ["Feature", "Liquid", "Solid and sticky", "Slowly dissolving"],
                 "rows": [
                     ["Multiplier", "5", "10", "15"],
@@ -356,18 +356,18 @@ A simple scoring procedure that can disclose a potential dietary problem likely 
         ],
         "must_draw": "Twenty-four-hour line with nine sugar exposures shown as 20-minute acid blocks, and the Dental Health Diet Score formula with its four bands.",
         "viva_questions": [
-            "Define a food diary. (Answer: A record of all food and beverages consumed during a specific period [TPD p275].)",
-            "Who fills it for a young child? (Answer: Usually the mother, at home, after foods are eaten [TPD p275].)",
+            "Define a food diary. (Answer: A record of all food and beverages consumed during a specific period [TPD4 p306].)",
+            "Who fills it for a young child? (Answer: Usually the mother, at home, after foods are eaten [TPD4 p306].)",
             "How many days does TOP advise? (Answer: Six consecutive days [TOP p235].)",
-            "Value of a 24-hour recall? (Answer: It gives a sketchy picture of food intake [TPD p275].)",
+            "Value of a 24-hour recall? (Answer: It gives a sketchy picture of food intake [TPD4 p306].)",
             "Define exposure. (Answer: Eating the food at one time; it is not related to the amount of sucrose [TOP p237].)",
             "Why multiply exposures by 20? (Answer: Plaque pH stays below critical for an average of 20 minutes, from Stephan's curve [TOP p237].)",
-            "Formula of the Dental Health Diet Score? (Answer: Food score plus nutrient score minus sweet score [TPD p275].)",
-            "Highest food score? (Answer: 96 [TPD p275].)",
-            "Multiplier for solid sticky sweets? (Answer: 10 [TPD p275].)",
-            "Multiplier for slowly dissolving sweets? (Answer: 15 [TPD p275].)",
-            "Score needing diet modification? (Answer: 56 or less [TPD p275].)",
-            "Meaning of 72 to 96? (Answer: Excellent, counseling not required [TPD p275].)",
+            "Formula of the Dental Health Diet Score? (Answer: Food score plus nutrient score minus sweet score [TPD4 p306].)",
+            "Highest food score? (Answer: 96 [TPD4 p306].)",
+            "Multiplier for solid sticky sweets? (Answer: 10 [TPD4 p306].)",
+            "Multiplier for slowly dissolving sweets? (Answer: 15 [TPD4 p306].)",
+            "Score needing diet modification? (Answer: 56 or less [TPD4 p306].)",
+            "Meaning of 72 to 96? (Answer: Excellent, counseling not required [TPD4 p306].)",
             "What do red and blue Xs mean? (Answer: Red marks harmful choices and times, blue marks good ones [TOP p236].)",
             "Name hidden sources of sucrose. (Answer: Cough syrups and antacids [TOP p236].)",
             "Why not stress sugar before the diary is complete? (Answer: The patient may record an ideal rather than a real diet [TOP p235].)"
@@ -383,26 +383,26 @@ A simple scoring procedure that can disclose a potential dietary problem likely 
         "category": "Preventive Dentistry",
         "reading_time": "10 min read",
         "key_points": [
-            "Communication combines interviewing, teaching, counseling and motivation (TPD Reference, p277).",
-            "Nondirective counseling is recommended: the patient makes the final decision (TPD p277).",
-            "Before counseling: elicit true responses, phrase questions correctly, listen and wait (TPD p278).",
-            "Eight steps of the counseling visit, from pursuing the diary to follow-up (TPD p278).",
-            "Follow-up 2 weeks later with a second 5-day diary; no dentistry on the counseling day (TPD p278).",
-            "Five decision stages: awareness, interest, involvement, action, habit (TPD p279).",
+            "Communication combines interviewing, teaching, counseling and motivation (TPD4 Reference, p308).",
+            "Nondirective counseling is recommended: the patient makes the final decision (TPD4 p308).",
+            "Before counseling: elicit true responses, phrase questions correctly, listen and wait (TPD4 p309).",
+            "Eight steps of the counseling visit, from pursuing the diary to follow-up (TPD4 p309).",
+            "Follow-up 2 weeks later with a second 5-day diary; no dentistry on the counseling day (TPD4 p309).",
+            "Five decision stages: awareness, interest, involvement, action, habit (TPD4 p309-310).",
             "Recall is judged by comments, new diaries, Snyder test and clinical judgement (TOP Reference, p238)."
         ],
-        "clinical_pearl": "Keep a straight face. Shock at ice cream for breakfast teaches the child to invent a dinner of meat and spinach (TPD p278).",
+        "clinical_pearl": "Keep a straight face. Shock at ice cream for breakfast teaches the child to invent a dinner of meat and spinach (TPD4 p309).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe counseling of a dental patient (*TPD questionnaire, p279*). What are the steps in conducting diet counseling for a high risk caries child? (*TOP self-assessment, p239*)
+* **Long Essay (15 Marks):** Describe counseling of a dental patient (*TPD4 questionnaire, p310*). What are the steps in conducting diet counseling for a high risk caries child? (*TOP self-assessment, p239*)
 * **Short Notes (5 Marks each):** (a) Directive and nondirective counseling; (b) Stages in changing a dietary pattern; (c) Sugar substitutes for snacks.
 * **Brief Answers (2 Marks each):** (1) Open-ended question; (2) Goal of the interview; (3) Diet prescription; (4) When is the follow-up visit? (5) Define motivation."""
             },
             {
                 "title": "2. Communication Techniques",
-                "content": """*(TPD Reference, p277)*
+                "content": """*(TPD4 Reference, p308)*
 
 * **Communication** is the giving and receiving of information; it involves the knowledge, thoughts and opinions of both counselor and patient.
 * **Verbal:** words transmit information. **Nonverbal:** tone of voice, facial expression and gestures convey sincerity, enthusiasm and empathy. **Eye contact** face to face is a powerful motivator.
@@ -411,7 +411,7 @@ A simple scoring procedure that can disclose a potential dietary problem likely 
             },
             {
                 "title": "3. Interviewing",
-                "content": """*(TPD Reference, p277)*
+                "content": """*(TPD4 Reference, p308)*
 
 | Heading | Point |
 | :--- | :--- |
@@ -433,7 +433,7 @@ A simple scoring procedure that can disclose a potential dietary problem likely 
             },
             {
                 "title": "4. Counseling: Approaches and Guidelines",
-                "content": """*(TPD Reference, p277)*
+                "content": """*(TPD4 Reference, p308-309)*
 
 * **Directive:** patient passive, counselor decides.
 * **Nondirective:** counselor helps the patient clarify and understand the situation; the **patient makes the final decision**. **Recommended for diet counseling.**
@@ -446,7 +446,7 @@ A simple scoring procedure that can disclose a potential dietary problem likely 
 4. **Seek active participation of the family** in all aspects.
 5. **Follow up** to assess progress.
 
-### Pre-Requirements of Counseling *(TPD p278)*
+### Pre-Requirements of Counseling *(TPD4 p309)*
 | Rule | Right | Wrong |
 | :--- | :--- | :--- |
 | **Elicit a true response** | No positive or negative feedback during recall | "An ice cream???" with shock; then "That's great" when the patient invents a dinner |
@@ -455,7 +455,7 @@ A simple scoring procedure that can disclose a potential dietary problem likely 
             },
             {
                 "title": "5. The Counseling Visit: Eight Steps",
-                "content": """*(TPD Reference, p278)*
+                "content": """*(TPD4 Reference, p309)*
 
 1. **Pursue the diary for completion.** Diaries are often inaccurate. If the patient walks in chewing gum that is not in the diary, ask "How often do you chew gum?"
 2. **Determine the daily routine.** Understand not only what but **why** the patient eats it.
@@ -480,7 +480,7 @@ A simple scoring procedure that can disclose a potential dietary problem likely 
             },
             {
                 "title": "6. Diet Prescription, Menu and Substitutes",
-                "content": """### Sample Prescription *(TPD Fig. 25.1, p276; read from page image)*
+                "content": """### Sample Prescription *(TPD4 Fig. 25.1, p307; read from page image)*
 * **Continue eating:** milk group, bread-cereal group. **Eat more of:** meat group (eggs, cheeseburger, bologna, tuna fish); vegetable-fruit group (apples, peaches, tomato juice, raw carrot).
 
 | Time | Suggested menu |
@@ -491,7 +491,7 @@ A simple scoring procedure that can disclose a potential dietary problem likely 
 | **Supper** | Meat, fish or poultry; vegetables; rice, milk; Jell-O |
 | **Before bed** | Toast with cream cheese; milk |
 
-**Snack ideas** *(TPD p276)*:
+**Snack ideas** *(TPD4 p307)*:
 
 * **Raw vegetables** kept in water in the refrigerator: celery, lettuce, carrot, cucumber, cauliflower, radish, green pepper, tomato; fill celery with cream cheese, meat or cheese spread, or peanut butter.
 * **Fruit** chunks on toothpicks, or blended with milk: orange, melon, plum, grapes, peach, apple, pear, grapefruit, pineapple, tangerine, strawberry.
@@ -509,9 +509,9 @@ Peanuts, walnuts, pecans, almonds and other nuts; popcorn, corn chips, potato ch
             },
             {
                 "title": "7. Motivation and Recall",
-                "content": """**Motivation** "is an incentive for action." The counselor's positive attitude and conviction can start an improved dietary pattern *(TPD p278-279)*.
+                "content": """**Motivation** "is an incentive for action." The counselor's positive attitude and conviction can start an improved dietary pattern *(TPD4 p309)*.
 
-### Five Decision Stages *(TPD p279)*
+### Five Decision Stages *(TPD4 p309-310)*
 | Stage | Meaning | Example |
 | :--- | :--- | :--- |
 | **1. Awareness** | Problem recognized, no inclination to solve it | "Hard candies produce acid, which can cause my teeth to decay." |
@@ -527,10 +527,10 @@ Peanuts, walnuts, pecans, almonds and other nuts; popcorn, corn chips, potato ch
             },
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Order of the visit:** diary, routine, cause, sugar, sweets, adequacy, prescription, follow-up *(TPD p278)*.
-* **Catch question:** who writes the diet prescription? The patient *(TPD p278)*.
-* **Catch question:** involvement or action? Involvement is intention; action is a trial *(TPD p279)*.
-* **Catch question:** can you do a filling on the same day? No dentistry on the counseling day *(TPD p278)*.
+                "content": """* **Order of the visit:** diary, routine, cause, sugar, sweets, adequacy, prescription, follow-up *(TPD4 p309)*.
+* **Catch question:** who writes the diet prescription? The patient *(TPD4 p309)*.
+* **Catch question:** involvement or action? Involvement is intention; action is a trial *(TPD4 p310)*.
+* **Catch question:** can you do a filling on the same day? No dentistry on the counseling day *(TPD4 p309)*.
 * **Conflict kept:** both books accept unsweetened juice and sugarless gum or sugar-free drinks; the AAPD policy limits juice and does not recommend nonsugar sweeteners for children *(AAPD Guideline, Diet p2)*."""
             },
             {
@@ -540,7 +540,7 @@ Peanuts, walnuts, pecans, almonds and other nuts; popcorn, corn chips, potato ch
         ],
         "comparisons": [
             {
-                "title": "Directive versus Nondirective Counseling (TPD p277)",
+                "title": "Directive versus Nondirective Counseling (TPD4 p308)",
                 "headers": ["Feature", "Directive", "Nondirective"],
                 "rows": [
                     ["Patient's role", "Passive", "Makes the final decision"],
@@ -549,8 +549,8 @@ Peanuts, walnuts, pecans, almonds and other nuts; popcorn, corn chips, potato ch
                 ]
             },
             {
-                "title": "Counseling Program: TPD versus TOP",
-                "headers": ["Feature", "TPD p278", "TOP p232-238"],
+                "title": "Counseling Program: TPD4 versus TOP",
+                "headers": ["Feature", "TPD4 p309", "TOP p232-238"],
                 "rows": [
                     ["Diary", "5 days in the workbook and follow-up", "24-hour record, then 6 days"],
                     ["Sugar marking", "Circles", "Red and blue Xs"],
@@ -561,17 +561,17 @@ Peanuts, walnuts, pecans, almonds and other nuts; popcorn, corn chips, potato ch
         ],
         "must_draw": "Flowchart of the eight-step counseling visit with a two-week loop back to a new diary, and a staircase of the five stages of dietary change.",
         "viva_questions": [
-            "Which four skills make up communication with a patient? (Answer: Interviewing, teaching, counseling and motivation [TPD p277].)",
-            "Goal of the interview? (Answer: To understand the problem, the contributing factors and the patient's personality [TPD p277].)",
-            "Which counseling approach is recommended? (Answer: Nondirective [TPD p277].)",
-            "What is directive counseling? (Answer: The patient is passive and the counselor decides [TPD p277].)",
-            "Three pre-requirements of counseling? (Answer: Elicit a true response, phrase questions correctly, listen and wait [TPD p278].)",
-            "Give an open-ended diet question. (Answer: What did you put in your cereal? [TPD p278].)",
-            "List the eight steps of the counseling visit. (Answer: Pursue diary, daily routine, cause of decay, isolate sugar, analyze sweets, adequacy, prescription and menu, follow-up [TPD p278].)",
-            "When is the follow-up? (Answer: Two weeks later, with a second 5-day diary [TPD p278].)",
-            "Why no dentistry on that day? (Answer: So that counseling is given due importance [TPD p278].)",
-            "What is motivation? (Answer: An incentive for action [TPD p278].)",
-            "Five stages of dietary change? (Answer: Awareness, interest, involvement, action, habit [TPD p279].)",
+            "Which four skills make up communication with a patient? (Answer: Interviewing, teaching, counseling and motivation [TPD4 p308].)",
+            "Goal of the interview? (Answer: To understand the problem, the contributing factors and the patient's personality [TPD4 p308].)",
+            "Which counseling approach is recommended? (Answer: Nondirective [TPD4 p308].)",
+            "What is directive counseling? (Answer: The patient is passive and the counselor decides [TPD4 p308].)",
+            "Three pre-requirements of counseling? (Answer: Elicit a true response, phrase questions correctly, listen and wait [TPD4 p309].)",
+            "Give an open-ended diet question. (Answer: What did you put in your cereal? [TPD4 p309].)",
+            "List the eight steps of the counseling visit. (Answer: Pursue diary, daily routine, cause of decay, isolate sugar, analyze sweets, adequacy, prescription and menu, follow-up [TPD4 p309].)",
+            "When is the follow-up? (Answer: Two weeks later, with a second 5-day diary [TPD4 p309].)",
+            "Why no dentistry on that day? (Answer: So that counseling is given due importance [TPD4 p309].)",
+            "What is motivation? (Answer: An incentive for action [TPD4 p309].)",
+            "Five stages of dietary change? (Answer: Awareness, interest, involvement, action, habit [TPD4 p309-310].)",
             "How long is the first appointment in TOP? (Answer: 15 to 20 minutes [TOP p235].)",
             "Name four good substitutes for sweets. (Answer: Nuts, cheese cubes, popcorn, fresh fruit [TOP p238].)",
             "Which foods did Katz link with plaque pH in 1981? (Answer: Nuts and cheese [TOP p238].)",

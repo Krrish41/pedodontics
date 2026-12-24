@@ -20247,15 +20247,15 @@ Draw a **three-column chart** (3 to 6, 6 to 12, adolescent) with rows for hygien
 **Category:** Preventive Dentistry | **Standard:** Short Notes Model | **Reading Time:** 7 min read
 
 ### High-Yield Key Points
-- Balanced diet: nutrients from each food group in recommended servings for optimal functioning (TPD Reference, p262); Chauliac 1984 (TOP Reference, p231).
-- Energy need = basal metabolism + physical activity + specific dynamic action (TPD p262).
-- BMR is in kcal per square meter per hour; men 1600 to 1800, women 1200 to 1450 kcal daily (TPD p262).
-- Specific dynamic action: fat 2, carbohydrate 6, protein 12 percent (TPD p262).
-- RDA: published since 1943 by the Food and Nutrition Board, revised about every 5 years; meant for groups, not individuals (TPD p262-263).
+- Balanced diet: nutrients from each food group in recommended servings for optimal functioning (TPD4 Reference, p295); Chauliac 1984 (TOP Reference, p231).
+- Energy need = basal metabolism + physical activity + specific dynamic action (TPD4 p295-296).
+- BMR is in kcal per square meter per hour; men 1600 to 1800, women 1200 to 1450 kcal daily (TPD4 p295).
+- Specific dynamic action: fat 2, carbohydrate 6, protein 12 percent (TPD4 p296).
+- RDA: published since 1943 by the Food and Nutrition Board, revised about every 5 years; meant for groups, not individuals (TPD4 p296).
 - Child needs: toddler 1200-1500 kcal and 18-20 g protein; preschool 1500 and 22; school 1800 and 33; adolescent 2500 and 50 (TOP p234).
 
 > [!TIP]
-> **Clinical Pearl:** The RDA is a yardstick for populations. A child who falls below it is not automatically deficient, but one who meets it is very unlikely to be (TPD p263).
+> **Clinical Pearl:** The RDA is a yardstick for populations. A child who falls below it is not automatically deficient, but one who meets it is very unlikely to be (TPD4 p296).
 
 > [!NOTE]
 > **Layman's Intuition — Rent, Travel and Bank Charges:**
@@ -20267,8 +20267,8 @@ Draw a **three-column chart** (3 to 6, 6 to 12, adolescent) with rows for hygien
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define nutrition, diet and balanced diet. Describe the energy needs of the body and the recommended dietary allowances.
-* **Short Notes (5 Marks each):** (a) Recommended dietary allowance (*TPD questionnaire, p273*); (b) Basal metabolic rate; (c) Classes of nutrients.
-* **Brief Answers (2 Marks each):** (1) What is specific dynamic action? (*TPD questionnaire, p273*); (2) Define food, nutrition, diet and balanced diet (*TOP self-assessment, p239*); (3) Local effect of food; (4) Three factors of energy need; (5) Caloric need of a preschool child.
+* **Short Notes (5 Marks each):** (a) Recommended dietary allowance (*TPD4 questionnaire, p304*); (b) Basal metabolic rate; (c) Classes of nutrients.
+* **Brief Answers (2 Marks each):** (1) What is specific dynamic action? (*TPD4 questionnaire, p304*); (2) Define food, nutrition, diet and balanced diet (*TOP self-assessment, p239*); (3) Local effect of food; (4) Three factors of energy need; (5) Caloric need of a preschool child.
 
 
 #### 2. Definitions
@@ -20281,12 +20281,12 @@ Draw a **three-column chart** (3 to 6, 6 to 12, adolescent) with rows for hygien
 | **Food** (Nizel 1989) | "Anything that is eaten, drunk or absorbed for maintenance of life, growth and repair of the tissues." | TOP p231 |
 | **Diet** (Oxford Dental Dictionary) | "referred to as food and drink regularly consumed." | TOP p231 |
 | **Diet** (Nizel 1989) | "Total oral intake of a substance that provides nourishment and energy." | TOP p231 |
-| **Balanced diet** | "A balanced diet is one in which nutrients from each food group in recommended servings is present for the optimal functioning of the human." | TPD p262, p272 |
+| **Balanced diet** | "A balanced diet is one in which nutrients from each food group in recommended servings is present for the optimal functioning of the human." | TPD4 p295, p304 |
 | **Balanced diet** (Chauliac 1984) | "one which contains varieties of foods in such quantities and proportion that the need for energy, amino acids, vitamins, fats, carbohydrates and other nutrients is adequately met for maintaining health, vitality and general well-being and also makes provision for a short duration of leanness." | TOP p231 |
-| **Basal metabolism** | "Basal metabolism is the minimum amount of energy needed to regulate and maintain the involuntary essential life processes, such as breathing, circulation of the blood, cellular activity, keeping muscles in good tone, and maintaining body temperature." | TPD p262 |
-| **Basal metabolic rate (BMR)** | "The basal metabolic rate (BMR) is defined as the number of kilocalories expended by the organism per square meter of body surface per hour (kcal/m²/hour)." | TPD p262 |
-| **Specific dynamic action (SDA)** | "Specific dynamic action (SDA) is the term used to describe the expenditure of calories during the digestion and absorption of food." | TPD p262 |
-| **RDA** | "The RDAs are sets of values for levels of intake of the nutrients currently considered essential and which meet the physiological needs of nearly all individuals." | TPD p263 |
+| **Basal metabolism** | "Basal metabolism is the minimum amount of energy needed to regulate and maintain the involuntary essential life processes, such as breathing, circulation of the blood, cellular activity, keeping muscles in good tone, and maintaining body temperature." | TPD4 p295 |
+| **Basal metabolic rate (BMR)** | "The basal metabolic rate (BMR) is defined as the number of kilocalories expended by the organism per square meter of body surface per hour (kcal/m²/h)." | TPD4 p295 |
+| **Specific dynamic action (SDA)** | "SDA is the term used to describe the expenditure of calories during the digestion and absorption of food." | TPD4 p296 |
+| **RDA** | "The RDAs are sets of values for levels of intake of the nutrients currently considered essential and which meet the physiological needs of nearly all individuals." | TPD4 p296 |
 
 
 #### 3. How Food Affects Health
@@ -20307,7 +20307,7 @@ Draw a **three-column chart** (3 to 6, 6 to 12, adolescent) with rows for hygien
 
 #### 4. Energy Needs of the Body
 
-*(TPD Reference, p262)*
+*(TPD4 Reference, p295-296)*
 
 Energy has such high priority that **protein**, whose primary function is to build tissue, is burned for energy when carbohydrate and fat are not eaten in adequate amounts.
 
@@ -20334,11 +20334,11 @@ Energy has such high priority that **protein**, whose primary function is to bui
 
 #### 5. Recommended Dietary Allowance (RDA)
 
-* Published **since 1943** by the **Food and Nutrition Board**, a group of nutrition scientists; revised at about **5-year intervals** *(TPD p262-263)*.
-* Designed for planning and procuring adequate food for **population groups rather than individuals** *(TPD p263)*.
-* Recommendations for the **average daily amounts** that meet the needs of most people. If intake meets the RDA, the probability of deficiency is **negligible** *(TPD p263)*.
+* Published **since 1943** by the **Food and Nutrition Board**, a group of nutrition scientists; revised at about **5-year intervals** *(TPD4 p296)*.
+* Designed for planning and procuring adequate food for **population groups rather than individuals** *(TPD4 p296)*.
+* Recommendations for the **average daily amounts** that meet the needs of most people. If intake meets the RDA, the probability of deficiency is **negligible** *(TPD4 p296)*.
 
-**The RDA is the basis for** *(TPD p263)*:
+**The RDA is the basis for** *(TPD4 p296)*:
 
 1. Standards for USRDA nutritional labeling
 2. The food guides
@@ -20355,10 +20355,10 @@ Energy has such high priority that **protein**, whose primary function is to bui
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **SDA order:** fat 2, carbohydrate 6, protein 12 *(TPD p262)*. Protein costs most to digest.
-* **Catch question:** is the RDA a target for one patient? No, it is designed mainly for population groups *(TPD p263)*.
-* **Catch question:** can protein supply energy? Yes, when carbohydrate and fat are lacking *(TPD p262)*.
-* **Catch question:** what is a nutritional effect and what is a dietary effect? Before eruption food acts **nutritionally** on matrix and mineralization; after eruption it acts **topically** *(TPD p274)*.
+* **SDA order:** fat 2, carbohydrate 6, protein 12 *(TPD4 p296)*. Protein costs most to digest.
+* **Catch question:** is the RDA a target for one patient? No, it is designed mainly for population groups *(TPD4 p296)*.
+* **Catch question:** can protein supply energy? Yes, when carbohydrate and fat are lacking *(TPD4 p295)*.
+* **Catch question:** what is a nutritional effect and what is a dietary effect? Before eruption food acts **nutritionally** on matrix and mineralization; after eruption it acts **topically** *(TPD4 p305)*.
 
 
 #### 7. Must-Draw Diagram: The Energy Stack
@@ -20374,10 +20374,10 @@ Draw a **stacked bar** of basal metabolism, physical activity and specific dynam
 | --- | --- | --- |
 | Depends on (TOP p231) | Nutrient content | Presence of food in the mouth |
 | Acts on (TOP p231) | Growth, repair, resistance to disease | Plaque, then hard and soft oral tissues |
-| Dental period (TPD p274) | Pre-eruptive: matrix and mineralization | Posteruptive: topical effect |
+| Dental period (TPD4 p305) | Pre-eruptive: matrix and mineralization | Posteruptive: topical effect |
 
 
-##### Basal Metabolism versus Specific Dynamic Action (TPD p262)
+##### Basal Metabolism versus Specific Dynamic Action (TPD4 p295-296)
 
 | Feature | Basal metabolism | Specific dynamic action |
 | --- | --- | --- |
@@ -20393,16 +20393,16 @@ Draw a **stacked bar** of basal metabolism, physical activity and specific dynam
 ### High-Yield Viva Voce Pearls
 - Define nutrition as given by WHO in 1971. (Answer: Science of food and its relationships to health, concerned primarily with the part played by nutrients in body growth, development and maintenance [TOP p231].)
 - Define diet (Nizel). (Answer: Total oral intake of a substance that provides nourishment and energy [TOP p231].)
-- Define a balanced diet. (Answer: One in which nutrients from each food group in recommended servings is present for optimal functioning of the human [TPD p262].)
-- Define BMR. (Answer: Kilocalories expended per square meter of body surface per hour [TPD p262].)
-- Basal need of a healthy man? (Answer: About 1600 to 1800 kcal daily [TPD p262].)
-- Basal need of a woman? (Answer: About 1200 to 1450 kcal daily [TPD p262].)
-- What is specific dynamic action? (Answer: Calories expended during digestion and absorption of food [TPD p262].)
-- SDA of fat, carbohydrate and protein? (Answer: 2, 6 and 12 percent [TPD p262].)
-- Name the three components of energy need. (Answer: Basal metabolism, physical activity and specific dynamic action [TPD p262].)
-- Four forms in which food energy is used? (Answer: Chemical, mechanical, electrical and thermal [TPD p262].)
-- Who publishes the RDA, and since when? (Answer: The Food and Nutrition Board, since 1943 [TPD p262].)
-- Is the RDA for individuals or groups? (Answer: Primarily for population groups [TPD p263].)
+- Define a balanced diet. (Answer: One in which nutrients from each food group in recommended servings is present for optimal functioning of the human [TPD4 p295].)
+- Define BMR. (Answer: Kilocalories expended per square meter of body surface per hour [TPD4 p295].)
+- Basal need of a healthy man? (Answer: About 1600 to 1800 kcal daily [TPD4 p295].)
+- Basal need of a woman? (Answer: About 1200 to 1450 kcal daily [TPD4 p295].)
+- What is specific dynamic action? (Answer: Calories expended during digestion and absorption of food [TPD4 p296].)
+- SDA of fat, carbohydrate and protein? (Answer: 2, 6 and 12 percent [TPD4 p296].)
+- Name the three components of energy need. (Answer: Basal metabolism, physical activity and specific dynamic action [TPD4 p295].)
+- Four forms in which food energy is used? (Answer: Chemical, mechanical, electrical and thermal [TPD4 p295].)
+- Who publishes the RDA, and since when? (Answer: The Food and Nutrition Board, since 1943 [TPD4 p296].)
+- Is the RDA for individuals or groups? (Answer: Primarily for population groups [TPD4 p296].)
 - Give the classes of nutrients. (Answer: Energy providing, tissue building, regulator, and water [TOP p232].)
 - Water as a share of body weight? (Answer: 55 to 65 percent [TOP p232].)
 - Daily protein RDA of a school child? (Answer: 33 g, with 1800 calories [TOP p234].)
@@ -20415,13 +20415,13 @@ Draw a **stacked bar** of basal metabolism, physical activity and specific dynam
 **Category:** Preventive Dentistry | **Standard:** Long Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- B group deficiency shows as angular cheilosis and glossitis; B2 gives a magenta tongue, B12 a beefy red smooth tongue (TPD Reference, p263).
-- Vitamin C, 60 mg/day: collagen formation; scurvy with red swollen, friable gingivae (TPD p263).
-- Vitamin A, 5000 IU: disturbed enamel development, irregular tubular dentin, increased caries risk (TPD p263).
-- Vitamin D, 400 IU: incomplete mineralization of teeth and alveolar bone, enamel hypoplasia (TPD p263).
-- Vitamin K, 70-140 micrograms/day: prothrombin synthesis; bleeding (TPD p263).
-- No oral manifestations listed for thiamine or vitamin E (TPD p263).
-- Fluorine is built into tooth structure and resists caries; excess phytic or oxalic acid binds minerals in food (TPD p264).
+- B group deficiency shows as angular cheilosis and glossitis; B2 gives a magenta tongue, B12 a beefy red smooth tongue (TPD4 Reference, p296-297).
+- Vitamin C, 60 mg/day: collagen formation; scurvy with red swollen, friable gingivae (TPD4 p297).
+- Vitamin A, 5000 IU: disturbed enamel development, irregular tubular dentin, increased caries risk (TPD4 p297).
+- Vitamin D, 400 IU: incomplete mineralization of teeth and alveolar bone, enamel hypoplasia (TPD4 p297).
+- Vitamin K, 70-140 micrograms/day: prothrombin synthesis; bleeding (TPD4 p297).
+- No oral manifestations listed for thiamine or vitamin E (TPD4 p296-297).
+- Fluorine is built into tooth structure and resists caries; excess phytic or oxalic acid binds minerals in food (TPD4 p298).
 
 > [!TIP]
 > **Clinical Pearl:** A child with bleeding, swollen gums and little plaque needs a diet history: gingival erythema, edema and bleeding have been reported in vitamin deficiency, especially in selective eaters (AAPD Guideline, Diet p2).
@@ -20442,26 +20442,26 @@ Draw a **stacked bar** of basal metabolism, physical activity and specific dynam
 
 #### 2. Water-Soluble Vitamins
 
-*(TPD Table 24.1, p263; read from page image)*
+*(TPD4 Table 24.1, p296-297; read from page image)*
 
 | Vitamin | Functions | Deficiency | RDA | Food sources | Oral manifestations |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **B1 Thiamine** | Co-enzyme; helps in DNA, RNA formation; metabolism of fats, proteins; neurophysiology | Wet, dry and infantile **beriberi** | 1 mg/day | Cereals, meat, liver, peas, beef, nuts, milk, leafy vegetables, legumes, pork | **No oral manifestations** |
 | **B2 Riboflavin** | Co-enzyme; ATP generation; metabolism | Dermatitis, glossitis, angular stomatitis | 1.5 mg/day | Milk, liver, cheese, eggs, cereals, whole grains, vegetables | Angular cheilosis, atrophy of filiform papillae, enlarged fungiform papillae, shiny red lips, **magenta tongue**, sore tongue |
-| **Niacin** (printed "B4") | Co-enzyme; tissue respiration; CNS functioning | **Pellagra** | 16-33 niacin equivalents | Liver, yeast, meat, legumes, cereals | Angular cheilosis, mucositis, stomatitis, oral pain, ulceration, ulcerative gingivitis, denuded tongue, glossitis, glossodynia; **tip of tongue red and swollen, dorsum dry and smooth** |
+| **Niacin** (printed "B4") | Co-enzyme; tissue respiration; CNS functioning | **Pellagra** | 16-33 mg/day niacin equivalents (TPD: "16-33 niacin equivalents", p263) | Liver, yeast, meat, legumes, cereals | Angular cheilosis, mucositis, stomatitis, oral pain, ulceration, ulcerative gingivitis, denuded tongue, glossitis, glossodynia; **tip of tongue red and swollen, dorsum dry and smooth** |
 | **B5 Pantothenic acid** | Kreb's cycle; component of sterols | Paresthesia, fatigue, abdominal stress | 4-7 mg/day | Eggs, cereals, legumes, milk, potatoes | None listed |
 | **Biotin** | Stimulates growth of yeast; constituent of DNA | Dermatitis, paresthesia, glossitis | 100-200 µg/day | Liver, milk, egg yolk, yeast | None listed |
 | **B6 Pyridoxine** | Co-factor for enzymes; synthesis of amino acids | Dermatitis, glossitis, convulsions | 0.3-2 mg/day | Meat, liver, yeast, legumes, wheat bran, cereals | Angular cheilosis, sore or burning mouth, glossitis, glossodynia |
-| **B12 Cyanocobalamin** | Co-enzyme; maintenance of myelin sheath | Atrophic glossitis, combined system disease | 3 µ/day (as printed) | Meat, egg, milk, cheese, fish | Angular cheilosis, mucositis, stomatitis, sore or burning mouth, hemorrhagic gingiva, halitosis, **epithelial dysplasia** of oral mucosa, loss or distortion of taste, ulceration, denuded tongue, glossitis (**"beefy" red, smooth and glossy**), delayed wound healing, xerostomia, bone loss, aphthous ulcers |
+| **B12 Cyanocobalamin** | Co-enzyme; maintenance of myelin sheath | Atrophic glossitis, combined system disease | 3 µg/day | Meat, egg, milk, cheese, fish | Angular cheilosis, mucositis, stomatitis, sore or burning mouth, hemorrhagic gingiva, halitosis, **epithelial dysplasia** of oral mucosa, loss or distortion of taste, ulceration, denuded tongue, glossitis (**"beefy" red, smooth and glossy**), delayed wound healing, xerostomia, bone loss, aphthous ulcers |
 | **Folic acid** | Maturation of blood cells; co-enzyme; DNA synthesis | Malabsorption, anemia, angular cheilosis | 0.4 mg/day | Liver, dark green leafy vegetables, nuts, orange, asparagus, soya | None listed in that column; angular cheilosis is given under deficiency |
 | **C Ascorbic acid** | Formation of **collagen**; wound healing; hematology; phagocytosis; metabolism of amino acids | **Scurvy**, hemorrhagic skin follicles, swollen and bleeding gums | 60 mg/day | Pepper, turnip, citrus fruits, cabbage, beans, tomatoes, carrot, tamarind | Scurvy: red swollen gingivae, gingival friability, periodontal destruction, sore burning mouth, soft tissue ulceration, increased risk of candidiasis, **malformed teeth (inadequate dentine)** |
 
-**Print note:** the table labels niacin **B4**; it is usually called **B3** *(extra: not in the source)*. The B12 unit is printed only as "µ/day"; micrograms are meant *(extra)*.
+**Print note:** the table labels niacin **B4**; it is usually called **B3** *(extra: not in the source)*. The B12 unit is printed as µg/day in the 4th edition; the 3rd printed only "µ/day" *(TPD p263)*.
 
 
 #### 3. Fat-Soluble Vitamins
 
-*(TPD Table 24.1, p263; read from page image)*
+*(TPD4 Table 24.1, p297; read from page image)*
 
 | Vitamin | Functions | Deficiency | RDA | Food sources | Oral manifestations |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -20470,17 +20470,17 @@ Draw a **stacked bar** of basal metabolism, physical activity and specific dynam
 | **E Tocopherol** | Antioxidant; stabilizes cell membrane; prevents fats from decay | Anemia | 10-20 IU | Cereals, soybean, corn, meat, milk, egg | **No oral manifestation** |
 | **K Menadione** | Synthesis of prothrombin and other clotting factors | Clotting disorders | 70-140 µg/day | Lettuce, spinach, cauliflower, cabbage | Increased risk of **bleeding** and candidiasis |
 
-**Unsure wording:** the vitamin D cell prints "alveolar bone excess- Pulp calcification, enamel hypoplasia". It is read here as deficiency giving incomplete mineralization and hypoplasia, and excess giving pulp calcification; the print does not say to which side hypoplasia belongs.
+**Unsure wording:** the vitamin D cell prints "alveolar bone excess—Pulp calcification, enamel hypoplasia". It is read here as deficiency giving incomplete mineralization and hypoplasia, and excess giving pulp calcification; the print does not say to which side hypoplasia belongs.
 
 
 #### 4. Major Minerals
 
-*(TPD Table 24.2, p264; read from page image)*
+*(TPD4 Table 24.2, p298; read from page image)*
 
 | Mineral | Functions | Sources | Deficiency |
 | :--- | :--- | :--- | :--- |
 | **Calcium** | Rigidity of bones and teeth; transmission of impulses across the neuromuscular junction; chemical trigger in muscle contraction; essential in clotting | Milk and milk products; leafy greens (kale, mustard greens, broccoli). **Spinach contains oxalic acid, which binds calcium so that it cannot be absorbed** | Hypocalcemia, tetany |
-| **Phosphorus** | Skeletal structure; storage and release of energy in carbohydrate metabolism; component of RNA, DNA and cell membranes | Meat, poultry, fish, eggs, milk, dried peas and beans; whole grain is rich, but much is **bound by phytic acid** | Irritability, weakness, blood cell disorders, GIT dysfunction |
+| **Phosphorus** | Skeletal structure; storage and release of energy in carbohydrate metabolism; component of RNA, DNA and cell membranes | Meat, poultry, fish, eggs, milk, dried peas and beans; whole grain is rich, but much is **bound by phytic acid** | Irritability, weakness, blood cell disorders, gait dysfunction (TPD p264 prints "GIT dysfunction") |
 | **Sodium and chlorine** | Major components of extracellular fluid (osmotic pressure); acid-base balance | Salt in processing, cooking and at the table | Sodium: hyponatremia, coma, confusion. Chlorine: alkalosis, failure to thrive |
 | **Potassium** | Osmotic pressure and acid-base balance | Bran, brewer's yeast, dried peas and beans, oranges | Hypokalemia, paralysis, cardiac problems |
 | **Magnesium** | Anabolic and catabolic processes | Leafy green vegetables, nuts, soybeans, snails | Neuromuscular irritability |
@@ -20489,7 +20489,7 @@ Draw a **stacked bar** of basal metabolism, physical activity and specific dynam
 
 #### 5. Trace Minerals
 
-*(TPD Table 24.2, p264; read from page image)*
+*(TPD4 Table 24.2, p298; read from page image)*
 
 | Mineral | Functions | Sources | Deficiency |
 | :--- | :--- | :--- | :--- |
@@ -20507,11 +20507,11 @@ Draw a **stacked bar** of basal metabolism, physical activity and specific dynam
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Tongue code** *(TPD p263)*: B2 magenta; niacin red swollen tip with dry smooth dorsum; B12 beefy red, smooth and glossy.
-* **Teeth code** *(TPD p263)*: A enamel development and tubular dentin; C dentin; D mineralization.
-* **Candidiasis risk** rises with lack of **A, C and K** *(TPD p263)*.
-* **Catch question:** which B vitamin has no oral signs in the table? Thiamine *(TPD p263)*.
-* **Catch question:** is spinach a good source of calcium? No, oxalic acid binds it *(TPD p264)*.
+* **Tongue code** *(TPD4 p296-297)*: B2 magenta; niacin red swollen tip with dry smooth dorsum; B12 beefy red, smooth and glossy.
+* **Teeth code** *(TPD4 p297)*: A enamel development and tubular dentin; C dentin; D mineralization.
+* **Candidiasis risk** rises with lack of **A, C and K** *(TPD4 p297)*.
+* **Catch question:** which B vitamin has no oral signs in the table? Thiamine *(TPD4 p296)*.
+* **Catch question:** is spinach a good source of calcium? No, oxalic acid binds it *(TPD4 p298)*.
 
 
 #### 7. Must-Draw Diagram: Vitamins and the Mouth
@@ -20521,7 +20521,7 @@ Draw a **tooth and gingiva** with vitamins A, C, D and K pointing to enamel, den
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Tongue in Vitamin B Deficiency (TPD p263)
+##### Tongue in Vitamin B Deficiency (TPD4 p296-297)
 
 | Feature | Riboflavin (B2) | Niacin | Cyanocobalamin (B12) |
 | --- | --- | --- | --- |
@@ -20530,7 +20530,7 @@ Draw a **tooth and gingiva** with vitamins A, C, D and K pointing to enamel, den
 | Other clue | Shiny red lips, angular cheilosis | Ulcerative gingivitis; pellagra | Epithelial dysplasia, taste loss, xerostomia |
 
 
-##### Vitamins That Shape the Teeth (TPD p263)
+##### Vitamins That Shape the Teeth (TPD4 p297)
 
 | Feature | Vitamin A | Vitamin C | Vitamin D |
 | --- | --- | --- | --- |
@@ -20545,23 +20545,23 @@ Draw a **tooth and gingiva** with vitamins A, C, D and K pointing to enamel, den
 
 
 ### High-Yield Viva Voce Pearls
-- Which vitamin deficiency gives a magenta tongue? (Answer: Riboflavin, B2 [TPD p263].)
-- Tongue in B12 deficiency? (Answer: Beefy red, smooth and glossy [TPD p263].)
-- Tongue in niacin deficiency? (Answer: Tip red and swollen, dorsum dry and smooth [TPD p263].)
-- Disease due to niacin deficiency? (Answer: Pellagra [TPD p263].)
-- Forms of beriberi? (Answer: Wet, dry and infantile [TPD p263].)
-- Main function of vitamin C? (Answer: Formation of collagen [TPD p263].)
-- RDA of vitamin C? (Answer: 60 mg/day [TPD p263].)
-- Dental effect of vitamin A deficiency? (Answer: Disturbed or arrested enamel development, irregular tubular dentin and increased caries risk [TPD p263].)
-- Dental effect of vitamin D deficiency? (Answer: Incomplete mineralization of teeth and alveolar bone [TPD p263].)
-- RDA of vitamin D? (Answer: 400 IU [TPD p263].)
-- Function of vitamin K? (Answer: Synthesis of prothrombin and other clotting factors [TPD p263].)
-- Which vitamins have no oral manifestations in the table? (Answer: Thiamine and vitamin E [TPD p263].)
-- Why is spinach a poor calcium source? (Answer: Its oxalic acid binds calcium [TPD p264].)
-- What binds phosphorus in whole grain? (Answer: Phytic acid [TPD p264].)
-- Which mineral is a constituent of vitamin B12? (Answer: Cobalt [TPD p264].)
-- Menkes syndrome is due to lack of? (Answer: Copper [TPD p264].)
-- Dental role of fluorine? (Answer: Incorporated into tooth structure and aids resistance to caries [TPD p264].)
+- Which vitamin deficiency gives a magenta tongue? (Answer: Riboflavin, B2 [TPD4 p296].)
+- Tongue in B12 deficiency? (Answer: Beefy red, smooth and glossy [TPD4 p297].)
+- Tongue in niacin deficiency? (Answer: Tip red and swollen, dorsum dry and smooth [TPD4 p296].)
+- Disease due to niacin deficiency? (Answer: Pellagra [TPD4 p296].)
+- Forms of beriberi? (Answer: Wet, dry and infantile [TPD4 p296].)
+- Main function of vitamin C? (Answer: Formation of collagen [TPD4 p297].)
+- RDA of vitamin C? (Answer: 60 mg/day [TPD4 p297].)
+- Dental effect of vitamin A deficiency? (Answer: Disturbed or arrested enamel development, irregular tubular dentin and increased caries risk [TPD4 p297].)
+- Dental effect of vitamin D deficiency? (Answer: Incomplete mineralization of teeth and alveolar bone [TPD4 p297].)
+- RDA of vitamin D? (Answer: 400 IU [TPD4 p297].)
+- Function of vitamin K? (Answer: Synthesis of prothrombin and other clotting factors [TPD4 p297].)
+- Which vitamins have no oral manifestations in the table? (Answer: Thiamine and vitamin E [TPD4 p296-297].)
+- Why is spinach a poor calcium source? (Answer: Its oxalic acid binds calcium [TPD4 p298].)
+- What binds phosphorus in whole grain? (Answer: Phytic acid [TPD4 p298].)
+- Which mineral is a constituent of vitamin B12? (Answer: Cobalt [TPD4 p298].)
+- Menkes syndrome is due to lack of? (Answer: Copper [TPD4 p298].)
+- Dental role of fluorine? (Answer: Incorporated into tooth structure and aids resistance to caries [TPD4 p298].)
 
 
 ---
@@ -20571,10 +20571,10 @@ Draw a **tooth and gingiva** with vitamins A, C, D and K pointing to enamel, den
 **Category:** Preventive Dentistry | **Standard:** Long Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- USDA five groups: vegetable-fruit; bread-cereal; milk-cheese; meat, poultry, fish and beans; fats, sweets and alcohol (TPD Reference, p264).
-- Servings: vegetable-fruit 4, bread-cereal 4, milk 3 to 4 for children, meat 2 or more, fats none defined (TPD p265-267).
-- Milk gives two-thirds of the calcium, one half of the riboflavin and one-fourth of the protein eaten (TPD p265).
-- Only animal foods provide vitamin B12 (TPD p265).
+- USDA five groups: vegetable-fruit; bread-cereal; milk-cheese; meat, poultry, fish and beans; fats, sweets and alcohol (TPD4 Reference, p298-299).
+- Servings: vegetable-fruit 4, bread-cereal 4, milk 3 to 4 for children, meat 2 or more, fats none defined (TPD4 p299-300).
+- Milk gives two-thirds of the calcium, one half of the riboflavin and one-fourth of the protein eaten (TPD4 p299).
+- Only animal foods provide vitamin B12 (TPD4 p299).
 - Foundation foods supply 75 to 100 percent of the RDA but are low in calories (TOP Reference, p232).
 - Child's food guide: cereals 4-6, vegetables 1-5, fruit 1-2, milk 1 1/2-2, meat 1-2 servings; fats and sweets minimal (TOP p239).
 
@@ -20590,22 +20590,22 @@ Draw a **tooth and gingiva** with vitamins A, C, D and K pointing to enamel, den
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe the food group guides (*TPD questionnaire, p273*), with the servings and nutrients of each group.
+* **Long Essay (15 Marks):** Describe the food group guides (*TPD4 questionnaire, p304*), with the servings and nutrients of each group.
 * **Short Notes (5 Marks each):** (a) Basic food groups and their recommended allowance in children (*TOP self-assessment, p239*); (b) Milk-cheese group; (c) Daily food plan of a preschool child.
 * **Brief Answers (2 Marks each):** (1) Foundation foods; (2) One serving of the bread-cereal group; (3) Source of vitamin B12; (4) Fats, sweets and alcohol group; (5) Objective of food guides.
 
 
 #### 2. Purpose of Food Guides
 
-* **Objective:** to translate dietary standards into **simple and reliable devices** for nutrition education of the layperson *(TPD p264)*.
-* **Factors considered:** customary food patterns, availability of food, food economics, nutritive value of foods in a locale *(TPD p264)*.
-* **Use:** a practical plan that helps the homemaker choose the type and amount of food in each day's meals for a balanced diet *(TPD p264)*.
+* **Objective:** to translate dietary standards into **simple and reliable devices** for nutrition education of the layperson *(TPD4 p298)*.
+* **Factors considered:** customary food patterns, availability of food, food economics, nutritive value of foods in a locale *(TPD4 p298)*.
+* **Use:** a practical plan that helps the homemaker choose the type and amount of food in each day's meals for a balanced diet *(TPD4 p298)*.
 * **Foundation foods:** the basic **five food groups**. Eaten in the recommended quantity they give **75 to 100 percent of the RDA**. They are **low in calories**, so fats and oils (butter, vegetable oil) and sugars are added *(TOP p232)*.
 
 
 #### 3. The Five USDA Food Groups
 
-*(TPD Reference, p264-267)*
+*(TPD4 Reference, p298-300)*
 
 | Group | Servings a day | One serving | Main nutrients | Points |
 | :--- | :--- | :--- | :--- | :--- |
@@ -20615,9 +20615,9 @@ Draw a **tooth and gingiva** with vitamins A, C, D and K pointing to enamel, den
 | **4. Meat, poultry, fish and beans** | **2 or more** | 3 to 4 oz lean cooked meat or fish. Equal to 1 oz: 1/2 to 3/4 cup cooked beans, dry peas, soybeans or lentils; 2 tablespoons peanut butter; 1/4 to 1/2 cup nuts or seeds | Protein, phosphorus, niacin, vitamin B12, iron | Usually the **most expensive** items |
 | **5. Fats, sweets and alcohol** | **None defined** | - | Mostly calories | Butter, margarine, mayonnaise, dressings, oils, candy, sugar, jams, jellies, syrups, soft drinks, wine, beer, liquor, unenriched refined flour products. Best members: vegetable oils (vitamin E, essential fatty acids); margarine and butter (some vitamin A) |
 
-**Fortified cereals:** adding vitamins not normally present in cereal, especially **A and D**, is not desirable. Fiber and trace minerals are not replaced when refined cereal is restored, so natural whole grain is strongly recommended *(TPD p265)*.
+**Fortified cereals:** adding vitamins not normally present in cereal, especially **A and D**, is not desirable. Fiber and trace minerals are not replaced when refined cereal is restored, so natural whole grain is strongly recommended *(TPD4 p299)*.
 
-### Choosing Within the Meat Group *(TPD p265)*
+### Choosing Within the Meat Group *(TPD4 p299)*
 * **Organ meats** (liver, heart, kidneys): high nutritional value for cost.
 * Beef, veal, lamb and pork differ little in protein and iron; **pork is richer in thiamine**.
 * Fish, poultry and eggs are **complete protein** foods and equal to meat; nuts and peanut butter add variety.
@@ -20629,7 +20629,7 @@ Draw a **tooth and gingiva** with vitamins A, C, D and K pointing to enamel, den
 
 #### 4. Servings by Age and Sex
 
-*(TPD p266; uncaptioned chart, read from page image)*
+*(TPD Reference, p266; uncaptioned chart of the 3rd edition, read from page image. The 4th edition leaves it out)*
 
 | Group | 2-3 y | 4-8 y | 9-13 y | Teen F 14-18 | Teen M 14-18 | F 19-50 | M 19-50 | F 51+ | M 51+ |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -20700,10 +20700,10 @@ Draw a **tooth and gingiva** with vitamins A, C, D and K pointing to enamel, den
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **4, 4, 3 to 4, 2, 0:** vegetable-fruit, bread-cereal, milk (child), meat, fats *(TPD p265-267)*.
-* **Superlatives:** bread-cereal is the most economical group; meat usually the most expensive *(TPD p265)*.
-* **Catch question:** can a strict vegetarian get B12 from plants? No, only animal foods provide it *(TPD p265)*.
-* **Source conflict kept:** a child's milk is 3 to 4 servings *(TPD p265)*, 2 servings at 2-8 years *(TPD p266 chart)*, or 1 1/2 to 2 servings *(TOP p239)*. Serving sizes differ: TPD uses a cup, TOP uses 100 mL.
+* **4, 4, 3 to 4, 2, 0:** vegetable-fruit, bread-cereal, milk (child), meat, fats *(TPD4 p299-300)*.
+* **Superlatives:** bread-cereal is the most economical group; meat usually the most expensive *(TPD4 p299)*.
+* **Catch question:** can a strict vegetarian get B12 from plants? No, only animal foods provide it *(TPD4 p299)*.
+* **Source conflict kept:** a child's milk is 3 to 4 servings *(TPD4 p299)*, 2 servings at 2-8 years *(TPD p266 chart)*, or 1 1/2 to 2 servings *(TOP p239)*. Serving sizes differ: TPD4 uses a cup, TOP uses 100 mL.
 
 
 #### 8. Must-Draw Diagram: Child's Food Guide
@@ -20713,7 +20713,7 @@ Draw a **four-step pyramid** with cereals at the base and fats at the tip, servi
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Bread-Cereal versus Meat Group (TPD p265)
+##### Bread-Cereal versus Meat Group (TPD4 p299)
 
 | Feature | Bread-cereal | Meat, poultry, fish and beans |
 | --- | --- | --- |
@@ -20723,9 +20723,9 @@ Draw a **four-step pyramid** with cereals at the base and fats at the tip, servi
 | Vitamin B12 | None naturally | From animal foods only |
 
 
-##### Child's Servings: TPD Text versus TOP Food Guide
+##### Child's Servings: TPD4 Text versus TOP Food Guide
 
-| Group | TPD p265-267 | TOP p239 |
+| Group | TPD4 p299-300 | TOP p239 |
 | --- | --- | --- |
 | Cereal and bread | 4 | 4-6 (with pulses) |
 | Vegetables and fruit | 4 together | 1-5 and 1-2, separate |
@@ -20739,19 +20739,19 @@ Draw a **four-step pyramid** with cereals at the base and fats at the tip, servi
 
 
 ### High-Yield Viva Voce Pearls
-- Name the five USDA food groups. (Answer: Vegetable-fruit; bread-cereal; milk-cheese; meat, poultry, fish and beans; fats, sweets and alcohol [TPD p264].)
-- Objective of food guides? (Answer: To translate dietary standards into simple, reliable devices for educating the layperson [TPD p264].)
+- Name the five USDA food groups. (Answer: Vegetable-fruit; bread-cereal; milk-cheese; meat, poultry, fish and beans; fats, sweets and alcohol [TPD4 p298-299].)
+- Objective of food guides? (Answer: To translate dietary standards into simple, reliable devices for educating the layperson [TPD4 p298].)
 - What are foundation foods? (Answer: The basic five food groups, giving 75 to 100 percent of the RDA [TOP p232].)
 - Why must fats and sugars be added to foundation foods? (Answer: The five groups are low in calories [TOP p232].)
-- Servings of vegetable-fruit daily? (Answer: Four, with one good vitamin C source [TPD p265].)
-- Most economical group? (Answer: Bread and cereal [TPD p265].)
-- One bread-cereal serving? (Answer: One slice of bread, 1 oz ready-to-eat cereal or 1/2 to 3/4 cup cooked cereal [TPD p265].)
-- Share of calcium from milk products? (Answer: About two-thirds [TPD p265].)
-- What does milk lack? (Answer: It is low in vitamin C and iron [TPD p265].)
-- Milk servings for children and adolescents? (Answer: 3 to 4 daily [TPD p265].)
-- Which foods provide vitamin B12? (Answer: Only foods of animal origin [TPD p265].)
-- Which meat is richer in thiamine? (Answer: Pork [TPD p265].)
-- Servings of fats, sweets and alcohol? (Answer: None are defined [TPD p267].)
+- Servings of vegetable-fruit daily? (Answer: Four, with one good vitamin C source [TPD4 p299].)
+- Most economical group? (Answer: Bread and cereal [TPD4 p299].)
+- One bread-cereal serving? (Answer: One slice of bread, 1 oz ready-to-eat cereal or 1/2 to 3/4 cup cooked cereal [TPD4 p299].)
+- Share of calcium from milk products? (Answer: About two-thirds [TPD4 p299].)
+- What does milk lack? (Answer: It is low in vitamin C and iron [TPD4 p299].)
+- Milk servings for children and adolescents? (Answer: 3 to 4 daily [TPD4 p299].)
+- Which foods provide vitamin B12? (Answer: Only foods of animal origin [TPD4 p299].)
+- Which meat is richer in thiamine? (Answer: Pork [TPD4 p299].)
+- Servings of fats, sweets and alcohol? (Answer: None are defined [TPD4 p300].)
 - Base of the child's food guide? (Answer: Cereal, wheat, pulses, rice and rava, 4 to 6 servings [TOP p239].)
 - Calories in one 90 g cereal serving? (Answer: 325, with 10 g protein [TOP p233].)
 
@@ -20763,15 +20763,15 @@ Draw a **four-step pyramid** with cereals at the base and fats at the tip, servi
 **Category:** Preventive Dentistry | **Standard:** Long Essay Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- Atwater 1894: first USDA dietary guidelines (TPD Reference, p267).
-- Basic seven 1943; basic four 1957; five groups 1979; pyramid 1992; My Pyramid 2005; My Plate 2011 (TPD p267-273).
-- First food pyramid: Sweden, 1974 (TPD p269).
-- 1992 pyramid: bread 6-11, vegetable 3-5, fruit 2-4, milk 2-3, meat 2-3 servings (TPD p269).
-- My Plate: 30 percent grains, 30 vegetables, 20 fruits, 20 protein, with a dairy circle (TPD p269).
-- Goals: complex carbohydrate 28 to 48 percent, fat 40 to 30 percent, cholesterol 300 mg, salt 5 g/day (TPD p269).
+- Atwater 1894: first USDA dietary guidelines (TPD4 Reference, p300).
+- Basic seven 1943; basic four 1957; five groups 1979; pyramid 1992; My Pyramid 2005; My Plate 2011 (TPD4 p300-304).
+- First food pyramid: Sweden, 1974 (TPD4 p301).
+- 1992 pyramid: bread 6-11, vegetable 3-5, fruit 2-4, milk 2-3, meat 2-3 servings (TPD4 p302).
+- My Plate: 30 percent grains, 30 vegetables, 20 fruits, 20 protein, with a dairy circle (TPD4 p303).
+- Goals: complex carbohydrate 28 to 48 percent, fat 40 to 30 percent, cholesterol 300 mg, salt 5 g/day (TPD4 p303).
 
 > [!TIP]
-> **Clinical Pearl:** Teach the plate, not the pyramid: half of it fruits and vegetables, a cup of dairy beside it. A child can see at once what is missing (TPD p269).
+> **Clinical Pearl:** Teach the plate, not the pyramid: half of it fruits and vegetables, a cup of dairy beside it. A child can see at once what is missing (TPD4 p303).
 
 > [!NOTE]
 > **Layman's Intuition — From a Map to a Photograph:**
@@ -20782,23 +20782,23 @@ Draw a **four-step pyramid** with cereals at the base and fats at the tip, servi
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain the historical evolution of the food guide pyramid (*TPD questionnaire, p273*).
-* **Short Notes (5 Marks each):** (a) What is the My Plate concept? (*TPD questionnaire, p273*); (b) Dietary goals; (c) Basic seven and basic four.
+* **Long Essay (15 Marks):** Explain the historical evolution of the food guide pyramid (*TPD4 questionnaire, p304*).
+* **Short Notes (5 Marks each):** (a) What is the My Plate concept? (*TPD4 questionnaire, p304*); (b) Dietary goals; (c) Basic seven and basic four.
 * **Brief Answers (2 Marks each):** (1) Define food guide pyramid; (2) Atwater; (3) Food wheel; (4) Meaning of the stairs in My Pyramid; (5) Vegetarian pyramid.
 
 
 #### 2. Definition and Early Work
 
-> "A food guide pyramid is a pyramid shaped guide of healthy foods divided into sections to show the recommended intake for each food group." *(TPD Reference, p267)*
+> "A food guide pyramid is a pyramid-shaped guide of healthy foods divided into sections to show the recommended intake for each food group." *(TPD4 Reference, p300)*
 
 * **1894:** first USDA dietary guidelines, by **Dr Wilbur Olin Atwater**.
 * **1904:** Atwater's *Principles of Nutrition and Nutritive Value of Food* advocated **variety, proportionality and moderation**, measuring calories, and an efficient, affordable diet with less fat, sugar and starch.
-* **1992:** history of food guides explained by **Welsh S and Shaw** *(TPD p267)*.
+* **1992:** history of food guides explained by **Welsh S and Shaw** *(TPD4 p300)*.
 
 
 #### 3. Evolution of Food Guides
 
-*(TPD Reference, p267-273)*
+*(TPD4 Reference, p300-304)*
 
 | Year | Guide | Features |
 | :--- | :--- | :--- |
@@ -20811,7 +20811,7 @@ Draw a **four-step pyramid** with cereals at the base and fats at the tip, servi
 | **15 April 2005** | **My Pyramid** | Vertical colored wedges, stairs for exercise, based on BMR; versions for adults, children, vegetarians |
 | **2 June 2011** | **My Plate** | Pyramids discontinued |
 
-### Basic Seven *(TPD p267-268)*
+### Basic Seven *(TPD4 p300)*
 1. Green and yellow vegetables (some raw; some cooked, frozen or canned)
 2. Oranges, tomatoes, grapefruit (or raw cabbage or salad greens)
 3. Potatoes and other vegetables and fruits
@@ -20820,7 +20820,7 @@ Draw a **four-step pyramid** with cereals at the base and fats at the tip, servi
 6. Bread, flour and cereals (whole grain, enriched or restored)
 7. Butter and fortified margarine (with added vitamin A)
 
-### Basic Four *(TPD p268)*
+### Basic Four *(TPD4 p300-301)*
 | Group | Why recommended |
 | :--- | :--- |
 | **Vegetables and fruits** | Vitamins C and A, fiber; a dark-green or deep-yellow one every other day |
@@ -20828,12 +20828,14 @@ Draw a **four-step pyramid** with cereals at the base and fats at the tip, servi
 | **Meat** | Protein, iron, certain B vitamins; includes eggs, dry beans and peas, peanut butter |
 | **Cereals and breads** | Iron, B vitamins, carbohydrate, protein, fiber |
 
+**Amounts on the basic four chart** *(TPD4 Fig. 24.2, p301; read from page image)*: milk 2 to 3 cups under 9 years, 3 or more at 9 to 12, 4 or more for teenagers, 2 or more for adults; meat 2 or more servings; vegetable-fruit 4 or more; bread-cereal 4 or more.
+
 **"Other foods"** (extra servings, butter, margarine, salad dressing, oil, sauces, jellies, syrups) round out meals and satisfy appetite.
 
 
 #### 4. The Pyramids
 
-### Food Wheel and 1992 Pyramid *(TPD Fig. 24.4 and 24.5, p269; read from page image)*
+### Food Wheel and 1992 Pyramid *(TPD4 Fig. 24.4 and 24.5, p301-302; read from page image)*
 | Level | Group | Servings |
 | :--- | :--- | :--- |
 | **Base** | Bread, cereal, rice and pasta | **6-11** |
@@ -20843,10 +20845,12 @@ Draw a **four-step pyramid** with cereals at the base and fats at the tip, servi
 
 On the food wheel the milk segment is marked **2** servings.
 
-### My Pyramid, 2005 *(TPD p269-271)*
+### My Pyramid, 2005 *(TPD4 p302-303)*
 * Horizontal levels replaced by **vertical wedges**, often without food images; **stairs** with a climbing figure stand for exercise.
 * Grains only narrowly exceed vegetables and milk, which are equal; then fruits, a narrower wedge for protein and a **sliver for oils**.
 * The **unmarked white tip** is discretionary calories: candy, alcohol, extra food from any group.
+
+**Amounts by age** *(TPD Reference, p270-271; the 4th edition pictures are too small to give them)*
 
 | Group and message | Adult, 2,000 kcal | Child 2-5 years | Older child (printed "4-11") |
 | :--- | :--- | :--- | :--- |
@@ -20856,13 +20860,13 @@ On the food wheel the milk segment is marked **2** servings.
 | **Milk:** calcium-rich foods | 3 cups (2 cups at 2-8 years) | 2 cups | 2-3 cups |
 | **Meat and beans:** go lean with protein | 5 1/2 oz | 2-5 oz | 4-5 1/2 oz |
 
-* **Choices** *(p270)*: at least 3 oz whole grain daily; more dark-green and orange vegetables, dry beans and peas; varied fruit but go easy on juice; low-fat or fat-free milk, or lactose-free and fortified foods; lean meat baked, broiled or grilled, with more fish, beans, peas, nuts and seeds.
-* **Activity** *(p270-271)*: adults at least 30 minutes on most days, about 60 minutes to prevent weight gain, 60 to 90 minutes to sustain weight loss; children and teenagers **60 minutes** every day or most days.
-* **Limits** *(p270-271)*: fat mostly from fish, nuts and vegetable oils; limit butter, stick margarine, shortening and lard; keep saturated fat, trans fat, sodium and added sugar low.
+* **Choices** *(TPD p270)*: at least 3 oz whole grain daily; more dark-green and orange vegetables, dry beans and peas; varied fruit but go easy on juice; low-fat or fat-free milk, or lactose-free and fortified foods; lean meat baked, broiled or grilled, with more fish, beans, peas, nuts and seeds.
+* **Activity** *(TPD p270-271)*: adults at least 30 minutes on most days, about 60 minutes to prevent weight gain, 60 to 90 minutes to sustain weight loss; children and teenagers **60 minutes** every day or most days.
+* **Limits** *(TPD p270-271)*: fat mostly from fish, nuts and vegetable oils; limit butter, stick margarine, shortening and lard; keep saturated fat, trans fat, sodium and added sugar low.
 
 **Print note:** the child chart gives ages "2-5" and "4 - II"; the ranges overlap, so the second is probably 6-11.
 
-### Vegetarian Pyramid, Loma Linda University, 2008 *(TPD Fig. 24.8, p272; read from page image)*
+### Vegetarian Pyramid, Loma Linda University, 2008 *(TPD4 Fig. 24.8, p303; read from page image)*
 | Level | Group | Servings |
 | :--- | :--- | :--- |
 | **Base** | Whole grains / Legumes and soy | 5-12 / 1-3 |
@@ -20878,7 +20882,7 @@ On the food wheel the milk segment is marked **2** servings.
 
 #### 5. My Plate, 2011
 
-*(TPD Reference, p269, p272)*
+*(TPD4 Reference, p303, p303)*
 
 * Four slightly different sections: **vegetables 30, grains 30, fruits 20, protein 20 percent**. Fruits and vegetables fill **half**; grains and protein the other half.
 * A smaller **circle for dairy**: a glass of low-fat or nonfat milk, or a yogurt cup.
@@ -20888,7 +20892,7 @@ On the food wheel the milk segment is marked **2** servings.
 
 #### 6. Dietary Goals
 
-*(TPD Reference, p269, p272)*
+*(TPD4 Reference, p303, p303)*
 
 | Item | Goal |
 | :--- | :--- |
@@ -20913,10 +20917,10 @@ Eat a variety of foods; adequate starch and fiber (whole-grain bread, cereals, r
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Count the groups:** 7 (1943), 4 (1957), 5 (1979), pyramid (1992), plate (2011) *(TPD p273)*.
-* **Catch question:** first food pyramid? **Sweden, 1974**, not the USDA *(TPD p269)*.
-* **Catch question:** what is the white tip of My Pyramid? Discretionary calories *(TPD p269)*.
-* **Catch question:** does the whole plate include dairy? No, dairy is a separate circle *(TPD p269)*.
+* **Count the groups:** 7 (1943), 4 (1957), 5 (1979), pyramid (1992), plate (2011) *(TPD4 p304)*.
+* **Catch question:** first food pyramid? **Sweden, 1974**, not the USDA *(TPD4 p301)*.
+* **Catch question:** what is the white tip of My Pyramid? Discretionary calories *(TPD4 p303)*.
+* **Catch question:** does the whole plate include dairy? No, dairy is a separate circle *(TPD4 p303)*.
 * **Newer advice kept separately:** the AAPD policy cites the 2025-2030 Dietary Guidelines for Americans, which are revised every 5 years *(AAPD Guideline, Diet p3)*.
 
 
@@ -20927,7 +20931,7 @@ Draw the **1992 pyramid with servings** next to **My Plate with percentages**, a
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Food Guide Pyramid versus My Pyramid versus My Plate (TPD p269)
+##### Food Guide Pyramid versus My Pyramid versus My Plate (TPD4 p301-303)
 
 | Feature | Pyramid 1992 | My Pyramid 2005 | My Plate 2011 |
 | --- | --- | --- | --- |
@@ -20937,7 +20941,7 @@ Draw the **1992 pyramid with servings** next to **My Plate with percentages**, a
 | Sweets and fats | Tip, sparingly | Oil sliver; white tip | Not on the plate |
 
 
-##### Basic Seven versus Basic Four (TPD p267-268)
+##### Basic Seven versus Basic Four (TPD4 p300-301)
 
 | Feature | Basic seven | Basic four |
 | --- | --- | --- |
@@ -20952,22 +20956,22 @@ Draw the **1992 pyramid with servings** next to **My Plate with percentages**, a
 
 
 ### High-Yield Viva Voce Pearls
-- Define a food guide pyramid. (Answer: A pyramid shaped guide of healthy foods divided into sections to show the recommended intake for each food group [TPD p267].)
-- Who wrote the first USDA dietary guidelines? (Answer: Dr Wilbur Olin Atwater, 1894 [TPD p267].)
-- Atwater's three principles? (Answer: Variety, proportionality and moderation [TPD p267].)
-- First food guide? (Answer: Basic seven, 1943 [TPD p267].)
-- What was group seven? (Answer: Butter and fortified margarine [TPD p268].)
-- When did the basic four replace it? (Answer: 1957 [TPD p268].)
-- What did the 1979 guide add? (Answer: Fats, sweets and alcohol [TPD p268].)
-- Where was the first food pyramid published? (Answer: Sweden, 1974 [TPD p269].)
-- Bread servings in the 1992 pyramid? (Answer: 6 to 11 [TPD p269].)
-- What do the stairs in My Pyramid represent? (Answer: Exercise [TPD p269].)
-- When did My Plate start? (Answer: 2 June 2011 [TPD p269].)
-- Percentages in My Plate? (Answer: Grains 30, vegetables 30, fruits 20, protein 20 [TPD p269].)
-- Goal for total fat? (Answer: From about 40 to about 30 percent [TPD p269].)
-- Goals for cholesterol and salt? (Answer: About 300 mg and about 5 g a day [TPD p269].)
+- Define a food guide pyramid. (Answer: A pyramid shaped guide of healthy foods divided into sections to show the recommended intake for each food group [TPD4 p300].)
+- Who wrote the first USDA dietary guidelines? (Answer: Dr Wilbur Olin Atwater, 1894 [TPD4 p300].)
+- Atwater's three principles? (Answer: Variety, proportionality and moderation [TPD4 p300].)
+- First food guide? (Answer: Basic seven, 1943 [TPD4 p300].)
+- What was group seven? (Answer: Butter and fortified margarine [TPD4 p300].)
+- When did the basic four replace it? (Answer: 1957 [TPD4 p300].)
+- What did the 1979 guide add? (Answer: Fats, sweets and alcohol [TPD4 p301].)
+- Where was the first food pyramid published? (Answer: Sweden, 1974 [TPD4 p301].)
+- Bread servings in the 1992 pyramid? (Answer: 6 to 11 [TPD4 p302].)
+- What do the stairs in My Pyramid represent? (Answer: Exercise [TPD4 p302].)
+- When did My Plate start? (Answer: 2 June 2011 [TPD4 p303].)
+- Percentages in My Plate? (Answer: Grains 30, vegetables 30, fruits 20, protein 20 [TPD4 p303].)
+- Goal for total fat? (Answer: From about 40 to about 30 percent [TPD4 p303].)
+- Goals for cholesterol and salt? (Answer: About 300 mg and about 5 g a day [TPD4 p303].)
 - Physical activity for children? (Answer: 60 minutes every day or most days [TPD p270-271].)
-- Special caution in the vegetarian pyramid? (Answer: A reliable source of vitamin B12 if no dairy or eggs are eaten [TPD p272].)
+- Special caution in the vegetarian pyramid? (Answer: A reliable source of vitamin B12 if no dairy or eggs are eaten [TPD4 p303].)
 
 
 ---
@@ -21095,8 +21099,8 @@ No juice in containers that make sipping easy, none at **bedtime**. These are ma
 
 * **Juice ladder:** 0, 4, 4-6, 8 oz *(AAPD Diet p2)*.
 * **Catch question:** is 100 percent juice an SSB? No, it is a sugar-**containing** beverage *(AAPD Diet p2)*.
-* **Conflict kept:** TOP lists **unsweetened and freshly squeezed fruit juice** as an acceptable substitute *(TOP p238)*, and TPD suggests unsweetened juice as a snack drink *(TPD p276)*; the AAPD limits even 100 percent juice.
-* **Conflict kept:** TPD advises **1 percent or skim milk** *(p269)* and TOP lists **sugarless gum** as a substitute *(p238)*; the AAPD policy does not recommend nonsugar sweeteners for children *(Diet p2)*.
+* **Conflict kept:** TOP lists **unsweetened and freshly squeezed fruit juice** as an acceptable substitute *(TOP p238)*, and TPD4 suggests unsweetened juice as a snack drink *(TPD4 p307)*; the AAPD limits even 100 percent juice.
+* **Conflict kept:** TPD4 advises **1 percent or skim milk** *(p303)* and TOP lists **sugarless gum** as a substitute *(p238)*; the AAPD policy does not recommend nonsugar sweeteners for children *(Diet p2)*.
 
 
 #### 8. Must-Draw Diagram: Drinks by Age
@@ -21152,12 +21156,12 @@ Draw an **age line from birth to 18 years** with milk, water, juice limits and t
 **Category:** Preventive Dentistry | **Standard:** Long Essay Model | **Reading Time:** 8 min read
 
 ### High-Yield Key Points
-- Before eruption food acts nutritionally on matrix and mineralization; after eruption it acts topically (TPD Reference, p274).
-- Watch three things: frequency of between-meal snacks, physical form and retentiveness, and sugar added to food and drink (TPD p274).
-- Four rules of diet management: adequacy, least change, essential nutrients, likes and dislikes (TPD p274).
+- Before eruption food acts nutritionally on matrix and mineralization; after eruption it acts topically (TPD4 Reference, p305).
+- Watch three things: frequency of between-meal snacks, physical form and retentiveness, and sugar added to food and drink (TPD4 p305).
+- Four rules of diet management: adequacy, least change, essential nutrients, likes and dislikes (TPD4 p305).
 - Worst food: adherent, sucrose-containing, eaten often between meals (TOP Reference, p232).
-- The patient, not the counselor, is responsible for the change (TPD p274).
-- Counsel in a consultation room, never in the operatory (TOP p235; TPD p277).
+- The patient, not the counselor, is responsible for the change (TPD4 p305).
+- Counsel in a consultation room, never in the operatory (TOP p235; TPD4 p308).
 
 > [!TIP]
 > **Clinical Pearl:** Do not ask for a sugar-free child. Move sugar to mealtime and follow it with oral hygiene: going from very cariogenic to less cariogenic is better than obtaining nothing (TOP p238).
@@ -21171,18 +21175,18 @@ Draw an **age line from birth to 18 years** with milk, water, juice limits and t
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain the diet counseling of a child for caries prevention (*TPD questionnaire, p279*).
-* **Short Notes (5 Marks each):** (a) What are the principles of diet management? (*TPD questionnaire, p279*); (b) Cariogenicity of foods; (c) Objectives of a diet counseling program.
+* **Long Essay (15 Marks):** Explain the diet counseling of a child for caries prevention (*TPD4 questionnaire, p310*).
+* **Short Notes (5 Marks each):** (a) What are the principles of diet management? (*TPD4 questionnaire, p310*); (b) Cariogenicity of foods; (c) Objectives of a diet counseling program.
 * **Brief Answers (2 Marks each):** (1) Topical effect of food; (2) Who should give counseling? (3) Where should counseling take place? (4) Intelligent use of sugar; (5) Order of cariogenicity.
 
 
 #### 2. How Diet Acts on the Teeth
 
-* **Pre-eruptive period:** foods have a **nutritional effect** on the formation of dental matrix and mineralization *(TPD p274)*.
-* **Post-eruptive period:** foods have a **dietary and topical effect** *(TPD p274)*.
+* **Pre-eruptive period:** foods have a **nutritional effect** on the formation of dental matrix and mineralization *(TPD4 p305)*.
+* **Post-eruptive period:** foods have a **dietary and topical effect** *(TPD4 p305)*.
 * Diet counseling is called the **most neglected** of all preventive measures *(TOP p231)*.
 
-**Choices and habits that merit attention** *(TPD p274)*:
+**Choices and habits that merit attention** *(TPD4 p305)*:
 
 1. Frequency of **between-meal snacking**
 2. **Physical form and retentiveness** of sugar-sweetened snacks
@@ -21204,14 +21208,14 @@ Draw an **age line from birth to 18 years** with milk, water, juice limits and t
 
 #### 3. Principles of Diet Management
 
-**Four rules when modifying a diet** *(TPD Reference, p274)*:
+**Four rules when modifying a diet** *(TPD4 Reference, p305)*:
 
 1. Maintain **overall nutritional adequacy**: conform to the USDA daily food guide for at least the recommended servings of each group.
 2. The prescribed diet should **vary from the normal pattern as little as possible**.
 3. It should meet the body's requirement for the **essential nutrients**.
 4. It should accommodate the patient's **likes and dislikes, food habits** and other environmental factors, as long as they do not interfere with the objectives.
 
-**Conclusions from effective counseling** *(TPD p274)*:
+**Conclusions from effective counseling** *(TPD4 p305)*:
 
 * The guidance improves general as well as dental health.
 * Personalized counseling added to other preventive measures should reduce caries recurrence significantly.
@@ -21226,7 +21230,7 @@ Draw an **age line from birth to 18 years** with milk, water, juice limits and t
 1. Correct **diet imbalances** that could affect general health and may show in oral health.
 2. Modify **dietary habits**, particularly sucrose foods in forms, amounts and circumstances that promote caries.
 
-### Prerequisite and Minimal Requirements *(TPD p274)*
+### Prerequisite and Minimal Requirements *(TPD4 p305)*
 * **Prerequisite:** the patient, **not the counselor**, bears the responsibility for change.
 * **Minimal requirements:** enrolling, active patient involvement in planning, implementing and evaluating the diet before and after counseling, and insisting on **follow-up visits**.
 
@@ -21235,10 +21239,10 @@ Draw an **age line from birth to 18 years** with milk, water, juice limits and t
 
 | Question | Answer | Source |
 | :--- | :--- | :--- |
-| **Where?** | A **consultation room or office**, not the operatory: distractions and anxiety-producing instruments break communication. TPD: a separate room with a small conference table, few chairs, blackboard and visual aids | TOP p235; TPD p277 |
+| **Where?** | A **consultation room or office**, not the operatory: distractions and anxiety-producing instruments break communication. TPD4: a separate room with a small conference table, few chairs, blackboard and visual aids | TOP p235; TPD4 p308 |
 | **By whom?** | Someone with dental and nutrition knowledge: **dentist, dental hygienist, nutritionist** | TOP p235 |
 | **For whom?** | Ideally **all children** brought for dental care | TOP p235 |
-| **Good candidates** | Give high priority to prevention, willing to make long-term efforts, and have a **demonstrable need** on their current food intake. Counseling will **not succeed with every patient** | TPD p274-275 |
+| **Good candidates** | Give high priority to prevention, willing to make long-term efforts, and have a **demonstrable need** on their current food intake. Counseling will **not succeed with every patient** | TPD4 p306 |
 
 ### By Age *(TOP p235)*
 | Child | Approach |
@@ -21262,10 +21266,10 @@ Counseling is part of a preventive procedure that includes *(TOP Reference, p238
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Form and frequency beat amount** *(TPD p278; TOP p232)*.
+* **Form and frequency beat amount** *(TPD4 p309; TOP p232)*.
 * **Catch question:** which is worse, a toffee at lunch or a cola between meals? By the TOP order, the **adherent** food even at meals ranks above the liquid between meals *(TOP p232)*.
 * **Catch question:** should all sugar be cut? No; use it at mealtime and follow with oral hygiene *(TOP p238)*.
-* **Catch question:** who is responsible for the change? The patient *(TPD p274, p277)*.
+* **Catch question:** who is responsible for the change? The patient *(TPD4 p305, p308)*.
 
 
 #### 8. Must-Draw Diagram: Ladder of Cariogenicity
@@ -21275,7 +21279,7 @@ Draw a **four-step ladder** of cariogenicity from liquid at meals up to sticky b
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Nutritional versus Topical Effect of Food (TPD p274)
+##### Nutritional versus Topical Effect of Food (TPD4 p305)
 
 | Feature | Nutritional | Topical |
 | --- | --- | --- |
@@ -21298,21 +21302,21 @@ Draw a **four-step ladder** of cariogenicity from liquid at meals up to sticky b
 
 
 ### High-Yield Viva Voce Pearls
-- What effect do foods have before eruption? (Answer: Nutritional, on dental matrix formation and mineralization [TPD p274].)
-- What effect do they have after eruption? (Answer: Dietary and topical [TPD p274].)
-- State the four rules of diet management. (Answer: Nutritional adequacy, least change from the normal diet, essential nutrients met, and likes, dislikes and habits accommodated [TPD p274].)
+- What effect do foods have before eruption? (Answer: Nutritional, on dental matrix formation and mineralization [TPD4 p305].)
+- What effect do they have after eruption? (Answer: Dietary and topical [TPD4 p305].)
+- State the four rules of diet management. (Answer: Nutritional adequacy, least change from the normal diet, essential nutrients met, and likes, dislikes and habits accommodated [TPD4 p305].)
 - Which carbohydrate is most linked with caries? (Answer: Sucrose [TOP p232].)
 - What decides the cariogenic potential of a food? (Answer: Its ability to be retained, form acid, dissolve enamel and buffer acid [TOP p232].)
 - Most cariogenic food pattern? (Answer: Adherent sucrose foods eaten frequently between meals [TOP p232].)
 - Least cariogenic of the four groups? (Answer: Liquid sucrose foods during meals [TOP p232].)
 - Two objectives of a diet counseling program? (Answer: Correct diet imbalances and modify dietary habits [TOP p232].)
 - Who should give counseling? (Answer: Dentist, dental hygienist or nutritionist [TOP p235].)
-- Where should it take place? (Answer: In a consultation room, not in the operatory [TOP p235; TPD p277].)
+- Where should it take place? (Answer: In a consultation room, not in the operatory [TOP p235; TPD4 p308].)
 - Whom do you counsel for a child under 6? (Answer: The mother [TOP p235].)
 - Maximum length of a session? (Answer: 45 minutes; several 20-minute sessions may be better [TOP p235].)
 - What is intelligent use of sugar? (Answer: Sugared food at mealtime, followed by oral hygiene [TOP p238].)
 - What temporary restoration is used in high caries activity? (Answer: Zinc oxide eugenol after removing all carious tissue [TOP p238].)
-- Who bears responsibility for dietary change? (Answer: The patient, not the counselor [TPD p274].)
+- Who bears responsibility for dietary change? (Answer: The patient, not the counselor [TPD4 p305].)
 
 
 ---
@@ -21322,12 +21326,12 @@ Draw a **four-step ladder** of cariogenicity from liquid at meals up to sticky b
 **Category:** Preventive Dentistry | **Standard:** Long Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- Food diary: a record of all food and beverages consumed during a specific period (TPD Reference, p275).
-- Length: 24 hours or one week (TPD p275), 5 days in the workbook and follow-up (TPD p276, p278), 6 consecutive days (TOP Reference, p232, p235).
-- Each sugar exposure = 20 minutes of acid, from Stephan's curve (TOP p237; TPD p276).
-- Dental Health Diet Score = food score + nutrient score - sweet score; highest food score 96 (TPD p275).
-- Sweet multipliers: liquid 5, solid and sticky 10, slowly dissolving 15 (TPD p275).
-- 72-96 excellent; 64-72 adequate; 56-64 barely adequate; 56 or less not adequate (TPD p275).
+- Food diary: a record of all food and beverages consumed during a specific period (TPD4 Reference, p306).
+- Length: 24 hours or one week (TPD4 p306), 5 days in the workbook and follow-up (TPD4 p307, p309), 6 consecutive days (TOP Reference, p232, p235).
+- Each sugar exposure = 20 minutes of acid, from Stephan's curve (TOP p237; TPD4 p307).
+- Dental Health Diet Score = food score + nutrient score - sweet score; highest food score 96 (TPD4 p306).
+- Sweet multipliers: liquid 5, solid and sticky 10, slowly dissolving 15 (TPD4 p306).
+- 72-96 excellent; 64-72 adequate; 56-64 barely adequate; 56 or less not adequate (TPD4 p306).
 
 > [!TIP]
 > **Clinical Pearl:** Hand out the diary before you mention sugar. Once a family knows what you are looking for, they record an ideal diet instead of the real one (TOP p235).
@@ -21342,25 +21346,25 @@ Draw a **four-step ladder** of cariogenicity from liquid at meals up to sticky b
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the assessment of a child's diet by food diary and Dental Health Diet Score.
-* **Short Notes (5 Marks each):** (a) Explain the concept of food diary (*TPD questionnaire, p279*); (b) What is dental health score? (*TPD questionnaire, p279*); (c) Prepare a diet chart that highlights the sugar exposures (*TOP self-assessment, p239*).
+* **Short Notes (5 Marks each):** (a) Explain the concept of food diary (*TPD4 questionnaire, p310*); (b) What is dental health score? (*TPD4 questionnaire, p310*); (c) Prepare a diet chart that highlights the sugar exposures (*TOP self-assessment, p239*).
 * **Brief Answers (2 Marks each):** (1) Define exposure; (2) 24-hour recall; (3) Sweet score; (4) Total acid time; (5) Red and blue Xs.
 
 
 #### 2. The Food Diary
 
-> "A food diary is, as the name implies, a record of all food and beverages consumed during a specific period." *(TPD Reference, p275)*
+> "A food diary is, as the name implies, a record of all food and beverages consumed during a specific period." *(TPD4 Reference, p306)*
 
-* **Who writes it:** for a young child the **mother**, at home, **after** foods are eaten *(TPD p275)*.
+* **Who writes it:** for a young child the **mother**, at home, **after** foods are eaten *(TPD4 p306)*.
 * **What to record:**
  * Every solid and liquid at meals and between meals, at the soda fountain, or while watching a film or television; also candies, chewing gum, cough drops and syrups *(TOP p235)*.
  * Amount in **household measures**: 1 cup, 2 tablespoons (T), 1 teaspoon (t) *(TOP p235)*.
  * Kind of food and how it was prepared: baked chicken, raw apple, cooked cereal *(TOP p235)*.
- * **Additions** at the table or in cooking: butter, sugar, cream, milk, syrups *(TPD p275; TOP p235)*.
+ * **Additions** at the table or in cooking: butter, sugar, cream, milk, syrups *(TPD4 p306; TOP p235)*.
 
 | Length | Source |
 | :--- | :--- |
-| **24 hours or one week**; the 24-hour recall gives only a sketchy picture | TPD p275 |
-| **5 days:** sample workbook and the follow-up diary | TPD p276, p278 |
+| **24 hours or one week**; the 24-hour recall gives only a sketchy picture | TPD4 p306 |
+| **5 days:** sample workbook and the follow-up diary | TPD4 p307, p309 |
 | 24-hour record first, then **6 consecutive days** | TOP p232, p235 |
 
 **Form** *(TOP Table 6.7a, p236)*: six rows for days; columns for **breakfast, lunch, dinner and between meals**, each with amount and food.
@@ -21385,14 +21389,14 @@ Draw a **four-step ladder** of cariogenicity from liquid at meals up to sticky b
 
 ### Coding the Diary
 * **TOP** *(p236)*: patient and interviewer together mark **red Xs** for harmful choices and times, and **blue Xs** for good choices and meal pattern. Make it a game: count the red Xs, choose which to eliminate, write them in the workbook, and praise a lower count next time.
-* **TPD** *(p278)*: **circle** each sugar exposure, including sugar or syrup added to food, and dried fruit.
+* **TPD4** *(p309)*: **circle** each sugar exposure, including sugar or syrup added to food, and dried fruit.
 
 
 #### 4. Counting Exposures and Acid Time
 
 > "Exposure is defined as eating the food at one time and is not related to the amount of food sucrose ingested." *(TOP Reference, p237)*
 
-**Total acid time = total exposures x 20 minutes** *(TOP p237; TPD p276)*
+**Total acid time = total exposures x 20 minutes** *(TOP p237; TPD4 p307)*
 
 The 20 minutes come from **Stephan's curve**: plaque pH stays below the critical level for an average of 20 minutes after sucrose enters the mouth *(TOP p237)*. It gives the patient only a **rough idea** of the risk *(TOP p238)*.
 
@@ -21414,12 +21418,12 @@ The 20 minutes come from **Stephan's curve**: plaque pH stays below the critical
 
 **Total 9 exposures.** 9 x 20 = **180 minutes, or 3 hours of acid in one day** *(the multiplication is extra; the total of 9 is printed)*.
 
-**Equation shown to the child:** sugar (in food) + bacteria (germs) = acid; tooth + acid = decay *(TPD p276; TOP p237)*.
+**Equation shown to the child:** sugar (in food) + bacteria (germs) = acid; tooth + acid = decay *(TPD4 p307; TOP p237)*.
 
 
 #### 5. Dental Health Diet Score
 
-*(TPD Reference, p275; table read from page image)*
+*(TPD4 Reference, p306; table read from page image)*
 
 A simple scoring procedure that can disclose a potential dietary problem likely to affect dental health.
 
@@ -21467,7 +21471,7 @@ A simple scoring procedure that can disclose a potential dietary problem likely 
 
 #### 6. Checking Adequacy: The Diet Workbook
 
-Count servings in each food group and compare with the recommended number *(TOP p238)*. The sample workbook does this over 5 days *(TPD Fig. 25.1, p276; read from page image)*:
+Count servings in each food group and compare with the recommended number *(TOP p238)*. The sample workbook does this over 5 days *(TPD4 Fig. 25.1, p307; read from page image)*:
 
 | Group | Day 1 | Day 2 | Day 3 | Day 4 | Day 5 | Average | Should have | Difference |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -21481,11 +21485,11 @@ Count servings in each food group and compare with the recommended number *(TOP 
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **5, 10, 15:** liquid, sticky, slowly dissolving *(TPD p275)*.
-* **Catch question:** why is a cough drop worse than a cake? It dissolves slowly, so its multiplier is 15 against 10 *(TPD p275)*.
+* **5, 10, 15:** liquid, sticky, slowly dissolving *(TPD4 p306)*.
+* **Catch question:** why is a cough drop worse than a cake? It dissolves slowly, so its multiplier is 15 against 10 *(TPD4 p306)*.
 * **Catch question:** five toffees eaten together or five through the day? One exposure against five *(applies the definition on TOP p237)*.
 * **Catch question:** can medicine cause exposures? Yes: cough syrups and antacids *(TOP p236)*.
-* **Source conflict kept:** diary of 24 hours, 5 days or one week (TPD) against 6 consecutive days (TOP).
+* **Source conflict kept:** diary of 24 hours, 5 days or one week (TPD4) against 6 consecutive days (TOP).
 
 
 #### 8. Must-Draw Diagram: One Day of Sugar
@@ -21499,12 +21503,12 @@ Draw a **24-hour line** with the nine exposures of the sample day as 20-minute a
 
 | Feature | 24-hour recall | Diet diary |
 | --- | --- | --- |
-| Picture (TPD p275) | Sketchy | Detailed |
-| Length | One day | 5 days (TPD), 6 days (TOP), one week (TPD) |
+| Picture (TPD4 p306) | Sketchy | Detailed |
+| Length | One day | 5 days (TPD4), 6 days (TOP), one week (TPD4) |
 | Use (TOP p232) | First idea of the food consumed | Analysis of balance and sugar factors |
 
 
-##### Types of Sweets in the Sweet Score (TPD p275)
+##### Types of Sweets in the Sweet Score (TPD4 p306)
 
 | Feature | Liquid | Solid and sticky | Slowly dissolving |
 | --- | --- | --- | --- |
@@ -21517,18 +21521,18 @@ Draw a **24-hour line** with the nine exposures of the sample day as 20-minute a
 
 
 ### High-Yield Viva Voce Pearls
-- Define a food diary. (Answer: A record of all food and beverages consumed during a specific period [TPD p275].)
-- Who fills it for a young child? (Answer: Usually the mother, at home, after foods are eaten [TPD p275].)
+- Define a food diary. (Answer: A record of all food and beverages consumed during a specific period [TPD4 p306].)
+- Who fills it for a young child? (Answer: Usually the mother, at home, after foods are eaten [TPD4 p306].)
 - How many days does TOP advise? (Answer: Six consecutive days [TOP p235].)
-- Value of a 24-hour recall? (Answer: It gives a sketchy picture of food intake [TPD p275].)
+- Value of a 24-hour recall? (Answer: It gives a sketchy picture of food intake [TPD4 p306].)
 - Define exposure. (Answer: Eating the food at one time; it is not related to the amount of sucrose [TOP p237].)
 - Why multiply exposures by 20? (Answer: Plaque pH stays below critical for an average of 20 minutes, from Stephan's curve [TOP p237].)
-- Formula of the Dental Health Diet Score? (Answer: Food score plus nutrient score minus sweet score [TPD p275].)
-- Highest food score? (Answer: 96 [TPD p275].)
-- Multiplier for solid sticky sweets? (Answer: 10 [TPD p275].)
-- Multiplier for slowly dissolving sweets? (Answer: 15 [TPD p275].)
-- Score needing diet modification? (Answer: 56 or less [TPD p275].)
-- Meaning of 72 to 96? (Answer: Excellent, counseling not required [TPD p275].)
+- Formula of the Dental Health Diet Score? (Answer: Food score plus nutrient score minus sweet score [TPD4 p306].)
+- Highest food score? (Answer: 96 [TPD4 p306].)
+- Multiplier for solid sticky sweets? (Answer: 10 [TPD4 p306].)
+- Multiplier for slowly dissolving sweets? (Answer: 15 [TPD4 p306].)
+- Score needing diet modification? (Answer: 56 or less [TPD4 p306].)
+- Meaning of 72 to 96? (Answer: Excellent, counseling not required [TPD4 p306].)
 - What do red and blue Xs mean? (Answer: Red marks harmful choices and times, blue marks good ones [TOP p236].)
 - Name hidden sources of sucrose. (Answer: Cough syrups and antacids [TOP p236].)
 - Why not stress sugar before the diary is complete? (Answer: The patient may record an ideal rather than a real diet [TOP p235].)
@@ -21541,16 +21545,16 @@ Draw a **24-hour line** with the nine exposures of the sample day as 20-minute a
 **Category:** Preventive Dentistry | **Standard:** Long Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- Communication combines interviewing, teaching, counseling and motivation (TPD Reference, p277).
-- Nondirective counseling is recommended: the patient makes the final decision (TPD p277).
-- Before counseling: elicit true responses, phrase questions correctly, listen and wait (TPD p278).
-- Eight steps of the counseling visit, from pursuing the diary to follow-up (TPD p278).
-- Follow-up 2 weeks later with a second 5-day diary; no dentistry on the counseling day (TPD p278).
-- Five decision stages: awareness, interest, involvement, action, habit (TPD p279).
+- Communication combines interviewing, teaching, counseling and motivation (TPD4 Reference, p308).
+- Nondirective counseling is recommended: the patient makes the final decision (TPD4 p308).
+- Before counseling: elicit true responses, phrase questions correctly, listen and wait (TPD4 p309).
+- Eight steps of the counseling visit, from pursuing the diary to follow-up (TPD4 p309).
+- Follow-up 2 weeks later with a second 5-day diary; no dentistry on the counseling day (TPD4 p309).
+- Five decision stages: awareness, interest, involvement, action, habit (TPD4 p309-310).
 - Recall is judged by comments, new diaries, Snyder test and clinical judgement (TOP Reference, p238).
 
 > [!TIP]
-> **Clinical Pearl:** Keep a straight face. Shock at ice cream for breakfast teaches the child to invent a dinner of meat and spinach (TPD p278).
+> **Clinical Pearl:** Keep a straight face. Shock at ice cream for breakfast teaches the child to invent a dinner of meat and spinach (TPD4 p309).
 
 > [!NOTE]
 > **Layman's Intuition — A Guide, Not a Driver:**
@@ -21561,14 +21565,14 @@ Draw a **24-hour line** with the nine exposures of the sample day as 20-minute a
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe counseling of a dental patient (*TPD questionnaire, p279*). What are the steps in conducting diet counseling for a high risk caries child? (*TOP self-assessment, p239*)
+* **Long Essay (15 Marks):** Describe counseling of a dental patient (*TPD4 questionnaire, p310*). What are the steps in conducting diet counseling for a high risk caries child? (*TOP self-assessment, p239*)
 * **Short Notes (5 Marks each):** (a) Directive and nondirective counseling; (b) Stages in changing a dietary pattern; (c) Sugar substitutes for snacks.
 * **Brief Answers (2 Marks each):** (1) Open-ended question; (2) Goal of the interview; (3) Diet prescription; (4) When is the follow-up visit? (5) Define motivation.
 
 
 #### 2. Communication Techniques
 
-*(TPD Reference, p277)*
+*(TPD4 Reference, p308)*
 
 * **Communication** is the giving and receiving of information; it involves the knowledge, thoughts and opinions of both counselor and patient.
 * **Verbal:** words transmit information. **Nonverbal:** tone of voice, facial expression and gestures convey sincerity, enthusiasm and empathy. **Eye contact** face to face is a powerful motivator.
@@ -21578,7 +21582,7 @@ Draw a **24-hour line** with the nine exposures of the sample day as 20-minute a
 
 #### 3. Interviewing
 
-*(TPD Reference, p277)*
+*(TPD4 Reference, p308)*
 
 | Heading | Point |
 | :--- | :--- |
@@ -21601,7 +21605,7 @@ Draw a **24-hour line** with the nine exposures of the sample day as 20-minute a
 
 #### 4. Counseling: Approaches and Guidelines
 
-*(TPD Reference, p277)*
+*(TPD4 Reference, p308-309)*
 
 * **Directive:** patient passive, counselor decides.
 * **Nondirective:** counselor helps the patient clarify and understand the situation; the **patient makes the final decision**. **Recommended for diet counseling.**
@@ -21614,7 +21618,7 @@ Draw a **24-hour line** with the nine exposures of the sample day as 20-minute a
 4. **Seek active participation of the family** in all aspects.
 5. **Follow up** to assess progress.
 
-### Pre-Requirements of Counseling *(TPD p278)*
+### Pre-Requirements of Counseling *(TPD4 p309)*
 | Rule | Right | Wrong |
 | :--- | :--- | :--- |
 | **Elicit a true response** | No positive or negative feedback during recall | "An ice cream???" with shock; then "That's great" when the patient invents a dinner |
@@ -21624,7 +21628,7 @@ Draw a **24-hour line** with the nine exposures of the sample day as 20-minute a
 
 #### 5. The Counseling Visit: Eight Steps
 
-*(TPD Reference, p278)*
+*(TPD4 Reference, p309)*
 
 1. **Pursue the diary for completion.** Diaries are often inaccurate. If the patient walks in chewing gum that is not in the diary, ask "How often do you chew gum?"
 2. **Determine the daily routine.** Understand not only what but **why** the patient eats it.
@@ -21650,7 +21654,7 @@ Draw a **24-hour line** with the nine exposures of the sample day as 20-minute a
 
 #### 6. Diet Prescription, Menu and Substitutes
 
-### Sample Prescription *(TPD Fig. 25.1, p276; read from page image)*
+### Sample Prescription *(TPD4 Fig. 25.1, p307; read from page image)*
 * **Continue eating:** milk group, bread-cereal group. **Eat more of:** meat group (eggs, cheeseburger, bologna, tuna fish); vegetable-fruit group (apples, peaches, tomato juice, raw carrot).
 
 | Time | Suggested menu |
@@ -21661,7 +21665,7 @@ Draw a **24-hour line** with the nine exposures of the sample day as 20-minute a
 | **Supper** | Meat, fish or poultry; vegetables; rice, milk; Jell-O |
 | **Before bed** | Toast with cream cheese; milk |
 
-**Snack ideas** *(TPD p276)*:
+**Snack ideas** *(TPD4 p307)*:
 
 * **Raw vegetables** kept in water in the refrigerator: celery, lettuce, carrot, cucumber, cauliflower, radish, green pepper, tomato; fill celery with cream cheese, meat or cheese spread, or peanut butter.
 * **Fruit** chunks on toothpicks, or blended with milk: orange, melon, plum, grapes, peach, apple, pear, grapefruit, pineapple, tangerine, strawberry.
@@ -21680,9 +21684,9 @@ Peanuts, walnuts, pecans, almonds and other nuts; popcorn, corn chips, potato ch
 
 #### 7. Motivation and Recall
 
-**Motivation** "is an incentive for action." The counselor's positive attitude and conviction can start an improved dietary pattern *(TPD p278-279)*.
+**Motivation** "is an incentive for action." The counselor's positive attitude and conviction can start an improved dietary pattern *(TPD4 p309)*.
 
-### Five Decision Stages *(TPD p279)*
+### Five Decision Stages *(TPD4 p309-310)*
 | Stage | Meaning | Example |
 | :--- | :--- | :--- |
 | **1. Awareness** | Problem recognized, no inclination to solve it | "Hard candies produce acid, which can cause my teeth to decay." |
@@ -21699,10 +21703,10 @@ Peanuts, walnuts, pecans, almonds and other nuts; popcorn, corn chips, potato ch
 
 #### 8. High-Yield Viva Pearls & Rapid Review
 
-* **Order of the visit:** diary, routine, cause, sugar, sweets, adequacy, prescription, follow-up *(TPD p278)*.
-* **Catch question:** who writes the diet prescription? The patient *(TPD p278)*.
-* **Catch question:** involvement or action? Involvement is intention; action is a trial *(TPD p279)*.
-* **Catch question:** can you do a filling on the same day? No dentistry on the counseling day *(TPD p278)*.
+* **Order of the visit:** diary, routine, cause, sugar, sweets, adequacy, prescription, follow-up *(TPD4 p309)*.
+* **Catch question:** who writes the diet prescription? The patient *(TPD4 p309)*.
+* **Catch question:** involvement or action? Involvement is intention; action is a trial *(TPD4 p310)*.
+* **Catch question:** can you do a filling on the same day? No dentistry on the counseling day *(TPD4 p309)*.
 * **Conflict kept:** both books accept unsweetened juice and sugarless gum or sugar-free drinks; the AAPD policy limits juice and does not recommend nonsugar sweeteners for children *(AAPD Guideline, Diet p2)*.
 
 
@@ -21713,7 +21717,7 @@ Draw the **eight-step visit** as a flowchart returning to the diary at 2 weeks, 
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Directive versus Nondirective Counseling (TPD p277)
+##### Directive versus Nondirective Counseling (TPD4 p308)
 
 | Feature | Directive | Nondirective |
 | --- | --- | --- |
@@ -21722,9 +21726,9 @@ Draw the **eight-step visit** as a flowchart returning to the diary at 2 weeks, 
 | For diet counseling | Not the recommended approach | Recommended |
 
 
-##### Counseling Program: TPD versus TOP
+##### Counseling Program: TPD4 versus TOP
 
-| Feature | TPD p278 | TOP p232-238 |
+| Feature | TPD4 p309 | TOP p232-238 |
 | --- | --- | --- |
 | Diary | 5 days in the workbook and follow-up | 24-hour record, then 6 days |
 | Sugar marking | Circles | Red and blue Xs |
@@ -21737,17 +21741,17 @@ Draw the **eight-step visit** as a flowchart returning to the diary at 2 weeks, 
 
 
 ### High-Yield Viva Voce Pearls
-- Which four skills make up communication with a patient? (Answer: Interviewing, teaching, counseling and motivation [TPD p277].)
-- Goal of the interview? (Answer: To understand the problem, the contributing factors and the patient's personality [TPD p277].)
-- Which counseling approach is recommended? (Answer: Nondirective [TPD p277].)
-- What is directive counseling? (Answer: The patient is passive and the counselor decides [TPD p277].)
-- Three pre-requirements of counseling? (Answer: Elicit a true response, phrase questions correctly, listen and wait [TPD p278].)
-- Give an open-ended diet question. (Answer: What did you put in your cereal? [TPD p278].)
-- List the eight steps of the counseling visit. (Answer: Pursue diary, daily routine, cause of decay, isolate sugar, analyze sweets, adequacy, prescription and menu, follow-up [TPD p278].)
-- When is the follow-up? (Answer: Two weeks later, with a second 5-day diary [TPD p278].)
-- Why no dentistry on that day? (Answer: So that counseling is given due importance [TPD p278].)
-- What is motivation? (Answer: An incentive for action [TPD p278].)
-- Five stages of dietary change? (Answer: Awareness, interest, involvement, action, habit [TPD p279].)
+- Which four skills make up communication with a patient? (Answer: Interviewing, teaching, counseling and motivation [TPD4 p308].)
+- Goal of the interview? (Answer: To understand the problem, the contributing factors and the patient's personality [TPD4 p308].)
+- Which counseling approach is recommended? (Answer: Nondirective [TPD4 p308].)
+- What is directive counseling? (Answer: The patient is passive and the counselor decides [TPD4 p308].)
+- Three pre-requirements of counseling? (Answer: Elicit a true response, phrase questions correctly, listen and wait [TPD4 p309].)
+- Give an open-ended diet question. (Answer: What did you put in your cereal? [TPD4 p309].)
+- List the eight steps of the counseling visit. (Answer: Pursue diary, daily routine, cause of decay, isolate sugar, analyze sweets, adequacy, prescription and menu, follow-up [TPD4 p309].)
+- When is the follow-up? (Answer: Two weeks later, with a second 5-day diary [TPD4 p309].)
+- Why no dentistry on that day? (Answer: So that counseling is given due importance [TPD4 p309].)
+- What is motivation? (Answer: An incentive for action [TPD4 p309].)
+- Five stages of dietary change? (Answer: Awareness, interest, involvement, action, habit [TPD4 p309-310].)
 - How long is the first appointment in TOP? (Answer: 15 to 20 minutes [TOP p235].)
 - Name four good substitutes for sweets. (Answer: Nuts, cheese cubes, popcorn, fresh fruit [TOP p238].)
 - Which foods did Katz link with plaque pH in 1981? (Answer: Nuts and cheese [TOP p238].)
@@ -82735,8 +82739,8 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD4 p546-554; AAPD p1-3).
 - Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD4 p557-559; TOP p214).
 - Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD4 p563-571).
-- Diet and nutrition: BMR kcal/m²/hour; SDA fat 2, carbohydrate 6, protein 12%; B2 magenta tongue, B12 beefy red; basic seven 1943, basic four 1957, five groups 1979, pyramid 1992 (Sweden 1974), My Plate 2011 = 30, 30, 20, 20; juice 0, 4, 4-6, 8 oz; added sugar under 25 g a day (TPD p262-273; AAPD Diet p2-3).
-- Diet counseling: worst is sticky sucrose between meals; exposures x 20 min; diet score = food (max 96) + nutrient - sweet (x5, x10, x15); 56 or less = modify diet; nondirective approach; 8 steps; follow-up at 2 weeks; awareness, interest, involvement, action, habit (TPD p274-279; TOP p232-238).
+- Diet and nutrition: BMR kcal/m²/h; SDA fat 2, carbohydrate 6, protein 12%; B2 magenta tongue, B12 beefy red; basic seven 1943, basic four 1957, five groups 1979, pyramid 1992 (Sweden 1974), My Plate 2011 = 30, 30, 20, 20; juice 0, 4, 4-6, 8 oz; added sugar under 25 g a day (TPD4 p295-304; AAPD Diet p2-3).
+- Diet counseling: worst is sticky sucrose between meals; exposures x 20 min; diet score = food (max 96) + nutrient - sweet (x5, x10, x15); 56 or less = modify diet; nondirective approach; 8 steps; follow-up at 2 weeks; awareness, interest, involvement, action, habit (TPD4 p305-310; TOP p232-238).
 - Plaque control: WHO 1978; two-tone, Block 1975, old blue and new red; SLS 1.2%; NaF 0.24% = 1100 ppm; Addis 1780, DuPont 1938, Woog 1954; head 15, 19, 22, 25 mm; scrub then Bass (45 degrees); Jenkins: brush before meals; Parmly 1819, 18 inches; chlorhexidine 0.12-0.2%, 5 h saliva, 12 h surfaces (TPD p296-315).
 - Disabled child: same goals, modified means; hygienist leads, checklist monitors; 5 support levels; 5 positions; grasp: velcro, closure: thick grip, manipulation: Superbrush or powered, reach: long handle; chlorhexidine by spray or swab; fluoride gel by brush, trays usually contraindicated (TPD p317-321).
 - Infant and parent: microbes 6-8 h after birth; first visit within 6 months of first tooth; Nowak 1995 guidance, 1997 first visit; gum pads first week, 2 x 2 inch gauze, twice a day; bottle dilution 1/3, 2/3, water; recall 3 months high risk, 6 months low; paste once, twice, thrice by age; injuries 12-30 months (TOP p217-230).
@@ -83146,18 +83150,18 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 | Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **Nutrition** | WHO 1971 | Science of food and its relationships to health | TOP p231 |
-| **Balanced diet** | TPD p262; Chauliac 1984 | Each food group in recommended servings | - |
-| **BMR** | TPD p262 | kcal/m²/hour | Men 1600-1800, women 1200-1450 kcal/day |
-| **SDA** | TPD p262 | Calories used in digestion | Fat 2, carbohydrate 6, protein 12 percent |
+| **Balanced diet** | TPD4 p295; Chauliac 1984 | Each food group in recommended servings | - |
+| **BMR** | TPD4 p295 | kcal/m²/h | Men 1600-1800, women 1200-1450 kcal/day |
+| **SDA** | TPD4 p296 | Calories used in digestion | Fat 2, carbohydrate 6, protein 12 percent |
 | **RDA** | Food and Nutrition Board 1943 | For groups, not individuals | Revised about every 5 years |
 | **Child needs** | TOP p234 | Toddler, preschool, school, adolescent | 1200-1500, 1500, 1800, 2500 kcal |
-| **Tongue signs** | TPD p263 | B2 magenta; niacin red tip; B12 beefy red | - |
-| **Teeth and vitamins** | TPD p263 | A enamel; C dentin; D mineralization | 5000 IU; 60 mg; 400 IU |
+| **Tongue signs** | TPD4 p296-297 | B2 magenta; niacin red tip; B12 beefy red | - |
+| **Teeth and vitamins** | TPD4 p297 | A enamel; C dentin; D mineralization | 5000 IU; 60 mg; 400 IU |
 | **Food groups** | USDA | Vegetable-fruit, bread, milk, meat, fats | 4, 4, 3-4, 2 or more, none |
 | **Food guides** | USDA | Seven, four, five, pyramid, plate | 1943, 1957, 1979, 1992, 2011 |
-| **1992 pyramid** | TPD p269 | Bread, vegetable, fruit, milk, meat | 6-11, 3-5, 2-4, 2-3, 2-3 |
+| **1992 pyramid** | TPD4 p302 | Bread, vegetable, fruit, milk, meat | 6-11, 3-5, 2-4, 2-3, 2-3 |
 | **My Plate** | USDA 2011 | Grains, vegetables, fruits, protein | 30, 30, 20, 20 percent |
-| **Dietary goals** | TPD p269 | Fat 40 to 30; complex carbohydrate 28 to 48 percent | Cholesterol 300 mg, salt 5 g |
+| **Dietary goals** | TPD4 p303 | Fat 40 to 30; complex carbohydrate 28 to 48 percent | Cholesterol 300 mg, salt 5 g |
 | **Juice limits** | AAP 2017 | Under 1, 1-3, 4-6, 7-18 years | None, 4, 4-6, 8 oz |
 | **Added sugar** | AHA | None under 2 years | Under 25 g a day |
 
@@ -83166,17 +83170,17 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | Source | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **Effect of food** | TPD p274 | Nutritional before eruption, topical after | - |
+| **Effect of food** | TPD4 p305 | Nutritional before eruption, topical after | - |
 | **Cariogenicity order** | TOP p232 | Sticky between, sticky at, liquid between, liquid at meals | 4 groups |
-| **Rules of diet** | TPD p274 | Adequate, least change, nutrients, likes | 4 rules |
+| **Rules of diet** | TPD4 p305 | Adequate, least change, nutrients, likes | 4 rules |
 | **Session** | TOP p235 | Consultation room, not the operatory | Max 45 min; several of 20 |
-| **Diary** | TPD p275-278; TOP p235 | Mother writes for a young child | 24 h, 5 days, week; TOP 6 days |
+| **Diary** | TPD4 p306-309; TOP p235 | Mother writes for a young child | 24 h, 5 days, week; TOP 6 days |
 | **Exposure** | TOP p237 | One time of eating, whatever the amount | x 20 minutes |
-| **Food score** | TPD p275 | Milk x8, meat x12, others x6 | Highest 96 |
-| **Sweet score** | TPD p275 | Liquid, sticky, slowly dissolving | x5, x10, x15 |
-| **Bands** | TPD p275 | Excellent, adequate, barely, not adequate | 72-96, 64-72, 56-64, 56 or less |
-| **Counseling visit** | TPD p278 | No dentistry on that day | 8 steps; recall 2 weeks |
-| **Stages of change** | TPD p279 | Awareness to habit | 5 stages |
+| **Food score** | TPD4 p306 | Milk x8, meat x12, others x6 | Highest 96 |
+| **Sweet score** | TPD4 p306 | Liquid, sticky, slowly dissolving | x5, x10, x15 |
+| **Bands** | TPD4 p306 | Excellent, adequate, barely, not adequate | 72-96, 64-72, 56-64, 56 or less |
+| **Counseling visit** | TPD4 p309 | No dentistry on that day | 8 steps; recall 2 weeks |
+| **Stages of change** | TPD4 p309-310 | Awareness to habit | 5 stages |
 | **Substitutes** | TOP p238; Katz 1981 | Nuts and cheese | - |
 | **Recall** | TOP p238 | Comments, diaries, Snyder test, judgement | - |
 
