@@ -4849,7 +4849,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch22_definitions_guidelines": {
-        "title": "Levels of Sedation Explorer (TPD p237-238)",
+        "title": "Levels of Sedation Explorer (TPD4 p270-271)",
         "types": [
             {
                 "name": "Minimal Sedation",
@@ -4907,7 +4907,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch22_sedative_drugs": {
-        "title": "Sedative Drug Explorer (TPD p246-249)",
+        "title": "Sedative Drug Explorer (TPD4 p279-282)",
         "types": [
             {
                 "name": "Midazolam",
@@ -6839,21 +6839,21 @@ SPOTTER_HOTSPOTS = [
         "title": "Eyes Open, Flickering, Staring at Nothing",
         "clue": "Two minutes after an IV injection a child lies with open eyes, nystagmus and a blank stare, does not react to pain, yet breathes and swallows normally.",
         "diagnosis": "Dissociative anesthesia with ketamine.",
-        "viva_pearl": "1 mg/kg IV acts in 2 minutes and lasts 15 to 30 minutes (TPD p249)."
+        "viva_pearl": "1 mg/kg IV acts in 2 minutes and lasts 15 to 30 minutes (TPD4 p282)."
     },
     {
         "id": "spot_ch22_snoring",
         "title": "Snoring With a Rocking Chest During Sedation",
         "clue": "A sedated child snores, the chest and abdomen rock and the pulse oximeter falls to 88 percent.",
         "diagnosis": "Airway obstruction with hypoxemia.",
-        "viva_pearl": "Head tilt, chin lift or jaw thrust first; stop further drug (TPD p249-253)."
+        "viva_pearl": "Head tilt, chin lift or jaw thrust first; stop further drug (TPD4 p282-286)."
     },
     {
         "id": "spot_ch22_end_gas",
         "title": "Headgear Removed Straight After Nitrous Oxide",
         "clue": "The mask is taken off as soon as the filling is finished, without a period on oxygen, and saturation drops for a short time.",
         "diagnosis": "Diffusion hypoxia.",
-        "viva_pearl": "Give 100% oxygen for 3 to 5 minutes at the end (TPD p245)."
+        "viva_pearl": "Give 100% oxygen for 3 to 5 minutes at the end (TPD4 p278)."
     },
     {
         "id": "spot_ch21_stoic",
@@ -9571,7 +9571,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_flumazenil_naloxone",
-        "title": "Flumazenil versus Naloxone (TPD p249)",
+        "title": "Flumazenil versus Naloxone (TPD4 p282)",
         "table": [
             ["Reverses", "Flumazenil: benzodiazepines", "Naloxone: opioids"],
             ["Dose", "Flumazenil: 0.01 mg/kg, up to 4 repeats", "Naloxone: 0.1 mg/kg under 20 kg"],

@@ -28,7 +28,7 @@ CHAPTERS = [
             "Trauma, new in the 4th edition: Fried and Erickson 1995 (primary teeth, Classes I to VI); Spinas 2002 (crown lesions A to D, with b1, c1, d1 for pulp exposure) (TPD4 p810).",
             "Avulsion: DCNA 1995 cut-offs 20 and 60 minutes; HBSS pH 7.2, 320 mOsm/kg; IADT storage order milk, HBSS, saliva, saline (TPD4 p824-826; IADT 2 p2).",
             "Behavior management: Wright 1975; Frankl scale 1962 with Wright's symbols; tell-show-do, Addleston 1959; HOME, Jordan 1920, 3-6 years, not more than 20-30 s (TPD4 p247-264; TOP p146-159).",
-            "Sedation: nitrous oxide 30% with 70% oxygen, 100% oxygen 5 min after; oral midazolam 0.5-0.75 mg/kg; chloral hydrate 50 mg/kg; flumazenil 0.01 mg/kg; naloxone 0.1 mg/kg (TPD p243-253).",
+            "Sedation: nitrous oxide 30% with 70% oxygen, 100% oxygen 5 min after; oral midazolam 0.5-0.75 mg/kg; chloral hydrate 50 mg/kg; flumazenil 0.01 mg/kg; naloxone 0.1 mg/kg (TPD4 p276-286).",
             "Special child: mental retardation - one instruction at a time; cerebral palsy - stabilize the head; autism - consistency; blind - feel-show-do; deaf - face the patient (TPD p255-259). Third molars erupt at 17-21, roots by 25 (TOP p176-177).",
             "Caries: Newbrun 1989, Shafer 1993; Keyes and Jordan 1960; Orland 1954; Stephan and Miller 1944, critical pH 5.5, recovery 30-60 min; Miller 1889; Hopewood DMF 1.6 vs 10.7; Vipeholm 436 patients; Turku xylitol (TPD p466-479).",
             "Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD p490-497; TOP p194-202).",
@@ -137,9 +137,9 @@ CHAPTERS = [
             "Who gave tell-show-do? (Answer: Addleston, 1959 [TPD4 p255; TOP p155].)",
             "Frankl's four ratings? (Answer: Definitely negative, negative, positive, definitely positive [TPD4 p253].)",
             "Longest duration of HOME? (Answer: 20-30 seconds [TOP p159].)",
-            "Ideal nitrous oxide concentration? (Answer: 30% with 70% oxygen [TPD p253].)",
-            "Dose of oral midazolam? (Answer: 0.5 to 0.75 mg/kg [TPD p247].)",
-            "Reversal agent for benzodiazepines? (Answer: Flumazenil 0.01 mg/kg [TPD p249].)",
+            "Ideal nitrous oxide concentration? (Answer: 30% with 70% oxygen [TPD4 p286].)",
+            "Dose of oral midazolam? (Answer: 0.5 to 0.75 mg/kg [TPD4 p280].)",
+            "Reversal agent for benzodiazepines? (Answer: Flumazenil 0.01 mg/kg [TPD4 p282].)",
             "Who is a dentally handicapped person? (Answer: One in whom pain, infection or lack of functional dentition affects diet, growth or a major life activity [TPD p255].)",
             "Rewards used in autism? (Answer: Sweet foods early, social rewards later [TPD p256].)",
             "Emotional disorder specific to adolescence? (Answer: Acute identity confusion [TOP p178].)",
@@ -368,16 +368,16 @@ CHAPTERS = [
                 "title": "9. Master Matrix: Conscious Sedation (Chapter 22)",
                 "content": """| Item | Key point | Key numbers | Source |
 | :--- | :--- | :--- | :--- |
-| **Levels** | Minimal, conscious, deep, general anesthesia | ADA 1993 (TOP), ADA 2012 (TPD) | TPD p237-238; TOP p161 |
+| **Levels** | Minimal, conscious, deep, general anesthesia | ADA 1993 (TOP), ADA 2012 (TPD4) | TPD4 p270-271; TOP p161 |
 | **Objectives** | Benett 1978 | 7 | TOP p164 |
-| **Fasting** | Clear liquids, breast milk, formula and light meal | 2, 4, 6 h | TPD p239 |
-| **Checklists** | SOAPME (sedation), STATICS (anesthesia) | - | TPD p239; TOP p171 |
-| **Nitrous oxide** | Blood gas coefficient 0.47, 750 psi, MAC above 1 atmosphere | 30:70; oxygen 2-3 min before, 5 min after | TPD p243 |
+| **Fasting** | Clear liquids, breast milk, formula and light meal | 2, 4, 6 h | TPD4 p272 |
+| **Checklists** | SOAPME (sedation), STATICS (anesthesia) | - | TPD4 p272; TOP p171 |
+| **Nitrous oxide** | Blood gas coefficient 0.47, 750 psi, MAC above 1 atmosphere | 30:70; oxygen 2-3 min before, 5 min after | TPD4 p276 |
 | **Planes** | I, II, III, IV | 5-25, 25-45, 45-65, 65-85% | TOP p165-166 |
-| **Midazolam** | Oral, intranasal, rectal | 0.5-0.75, 0.2-0.4, 0.3-0.4 mg/kg | TPD p247-248 |
-| **Chloral hydrate** | Not in heart, renal, hepatic disease | 50 mg/kg; max 1500 mg (TOP) | TPD p248; TOP p162 |
-| **Ketamine / fentanyl / propofol** | Dissociative / stiff chest / milk of amnesia | 1 mg/kg IV / 100 x morphine / egg allergy | TPD p246-251 |
-| **Reversal** | Flumazenil, naloxone | 0.01 mg/kg x 4; 0.1 mg/kg | TPD p249 |
+| **Midazolam** | Oral, intranasal, rectal | 0.5-0.75, 0.2-0.4, 0.3-0.4 mg/kg | TPD4 p280-281 |
+| **Chloral hydrate** | Not in heart, renal, hepatic disease | 50 mg/kg; max 1500 mg (TOP) | TPD4 p281; TOP p162 |
+| **Ketamine / fentanyl / propofol** | Dissociative / stiff chest / milk of amnesia | 1 mg/kg IV / 100 x morphine / egg allergy | TPD4 p279-284 |
+| **Reversal** | Flumazenil, naloxone | 0.01 mg/kg x 4; 0.1 mg/kg | TPD4 p282 |
 | **Premedication** | Atropine, glycopyrrolate | 0.02; 0.01 mg/kg | TOP p170 |"""
             },
             {

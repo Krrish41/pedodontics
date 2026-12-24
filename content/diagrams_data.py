@@ -1243,7 +1243,7 @@ def _svg_ch21_home():
 
 
 def _svg_ch22_continuum():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CONTINUUM OF SEDATION (TPD p237-240; TOP p161)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CONTINUUM OF SEDATION (TPD4 p270-273; TOP p161)")]
     lv = [("MINIMAL", "(anxiolysis)", "#34d399", ["Normal response", "to verbal command", "Airway unaffected", "Ventilation normal"]), ("CONSCIOUS", "sedation", "#38bdf8", ["Appropriate response", "Keeps own airway", "Reflexes intact", "Vital signs stable"]),
           ("DEEP", "sedation", "#fbbf24", ["Responds to repeated", "or painful stimulus", "Airway may need help", "Partial reflex loss"]), ("GENERAL", "anesthesia", "#f43f5e", ["Not arousable", "even by pain", "Airway help needed", "Ventilation impaired"])]
     for i, (a, b, col, rows) in enumerate(lv):
@@ -1259,7 +1259,7 @@ def _svg_ch22_continuum():
         p.append(_box(x, 290, 85, 58, "#38bdf8", [(a, "#e2e8f0", True), (b, "#94a3b8", False)], 11))
         if i < 7:
             p.append(f'<path d="M{x + 86} 314 L{x + 96} 319 L{x + 86} 324 Z" fill="#fbbf24"/>')
-    p.append(_panel(26, 364, 768, 88, "FASTING BEFORE ELECTIVE SEDATION (TPD p239)"))
+    p.append(_panel(26, 364, 768, 88, "FASTING BEFORE ELECTIVE SEDATION (TPD4 p272)"))
     for i, (a, b) in enumerate([("Clear liquids", "2 h"), ("Breast milk", "4 h"), ("Infant formula", "6 h"), ("Nonhuman milk", "6 h"), ("Light meal", "6 h")]):
         p.append(f'<text x="{110 + i * 150}" y="412" fill="#e2e8f0" font-size="11" text-anchor="middle">{a}</text><text x="{110 + i * 150}" y="436" fill="#fbbf24" font-size="16" font-weight="700" text-anchor="middle">{b}</text>')
     p.append('</svg>')
@@ -1267,7 +1267,7 @@ def _svg_ch22_continuum():
 
 
 def _svg_ch22_routes():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="SIX ROUTES OF CONSCIOUS SEDATION (TPD p241-243; TOP p162-163)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="SIX ROUTES OF CONSCIOUS SEDATION (TPD4 p274-276; TOP p162-163)")]
     p.append('<circle cx="410" cy="120" r="38" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/><path d="M398 137 Q410 144 422 137" fill="none" stroke="#fb7185" stroke-width="2.5"/><path d="M410 114 L405 126 L413 126" fill="none" stroke="#e2e8f0" stroke-width="1.6"/>')
     p.append('<path d="M374 172 Q410 156 446 172 L450 300 Q410 316 370 300 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>')
     p.append('<path d="M374 178 L334 276 M446 178 L486 276 M390 308 L382 430 M430 308 L438 430" stroke="#e2e8f0" stroke-width="18" stroke-linecap="round"/><path d="M374 178 L334 276 M446 178 L486 276 M390 308 L382 430 M430 308 L438 430" stroke="#13223e" stroke-width="13" stroke-linecap="round"/>')
@@ -1282,7 +1282,7 @@ def _svg_ch22_routes():
 
 
 def _svg_ch22_nitrous():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="NITROUS OXIDE: PLANES AND ADMINISTRATION CURVE (TOP p165-166; TPD p243)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="NITROUS OXIDE: PLANES AND ADMINISTRATION CURVE (TOP p165-166; TPD4 p276)")]
     x0, w = 60, 700
     bands = [(5, 25, "#34d399", "PLANE I", ["Tingling, relaxed,", "pain threshold raised"]), (25, 45, "#38bdf8", "PLANE II", ["Floaty, detached,", "euphoric"]), (45, 65, "#fbbf24", "PLANE III", ["Complete analgesia,", "marked amnesia"]), (65, 85, "#f43f5e", "PLANE IV", ["Light anesthesia,", "contact lost"])]
     f = lambda v: x0 + v / 90 * w
@@ -1305,7 +1305,7 @@ def _svg_ch22_nitrous():
 
 
 def _svg_ch22_drugs():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="MIDAZOLAM DOSE CARD AND DURATION OF SEDATIVES (TPD p246-252)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="MIDAZOLAM DOSE CARD AND DURATION OF SEDATIVES (TPD4 p279-285)")]
     p.append(_panel(24, 50, 300, 400, "MIDAZOLAM IN CHILDREN"))
     for i, (r, d, t, col) in enumerate([("ORAL", "0.5-0.75 mg/kg", "Mixture 20-30 min before", "#38bdf8"), ("INTRANASAL", "0.2-0.4 mg/kg", "Onset 10-15 min", "#a78bfa"), ("RECTAL", "0.3-0.4 mg/kg", "Max 10 mg, 10 min before", "#fb923c")]):
         y = 92 + i * 100
@@ -1322,7 +1322,7 @@ def _svg_ch22_drugs():
 
 
 def _svg_ch22_rescue():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="AIRWAY OBSTRUCTION LADDER AND REVERSAL AGENTS (TPD p249-253)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="AIRWAY OBSTRUCTION LADDER AND REVERSAL AGENTS (TPD4 p282-286)")]
     st = [("1. Reposition", "Head tilt, chin lift, jaw thrust", "#34d399"), ("2. Airway adjuncts", "If obstruction persists", "#38bdf8"), ("3. Suspend drug", "No further administration", "#fbbf24"), ("4. Bag-mask", "Positive ventilation", "#fb923c"), ("5. Intubation", "If not corrected", "#f43f5e")]
     for i, (a, b, col) in enumerate(st):
         x, y = 30 + i * 46, 372 - i * 72
@@ -14658,29 +14658,29 @@ FLASHCARDS = {
         {"q": "Three sub-stages?", "a": "Early, middle, late (TOP p180)."}
     ],
     "behav_ch22_definitions_guidelines": [
-        {"q": "Fasting for clear liquids, breast milk and formula?", "a": "2, 4 and 6 hours (TPD p239)."},
-        {"q": "Expand SOAPME.", "a": "Suction, oxygen, airway, pharmacy, monitors, special equipment (TPD p239)."},
+        {"q": "Fasting for clear liquids, breast milk and formula?", "a": "2, 4 and 6 hours (TPD4 p272)."},
+        {"q": "Expand SOAPME.", "a": "Suction, oxygen, airway, pharmacy, monitors, special equipment (TPD4 p272)."},
         {"q": "Who gave the objectives of relative analgesia?", "a": "Benett, 1978 (TOP p164)."}
     ],
     "behav_ch22_routes_sedation": [
-        {"q": "Recommended route in pediatric dentistry?", "a": "Inhalation (TPD p241)."},
-        {"q": "IM site in small children?", "a": "Anterior thigh, vastus lateralis (TPD p242)."},
-        {"q": "Onset of IV sedation?", "a": "Within 30 seconds (TPD p243)."}
+        {"q": "Recommended route in pediatric dentistry?", "a": "Inhalation (TPD4 p274)."},
+        {"q": "IM site in small children?", "a": "Anterior thigh, vastus lateralis (TPD4 p275)."},
+        {"q": "Onset of IV sedation?", "a": "Within 30 seconds (TPD4 p275)."}
     ],
     "behav_ch22_nitrous_oxide": [
-        {"q": "Working concentration of nitrous oxide?", "a": "30% with 70% oxygen (TPD p253)."},
+        {"q": "Working concentration of nitrous oxide?", "a": "30% with 70% oxygen (TPD4 p286)."},
         {"q": "Concentrations of planes I to IV?", "a": "5-25, 25-45, 45-65, beyond 65-85% (TOP p165-166)."},
-        {"q": "How is diffusion hypoxia prevented?", "a": "Oxygen for 3 to 5 minutes at the end (TPD p245)."}
+        {"q": "How is diffusion hypoxia prevented?", "a": "Oxygen for 3 to 5 minutes at the end (TPD4 p278)."}
     ],
     "behav_ch22_sedative_drugs": [
-        {"q": "Midazolam doses?", "a": "Oral 0.5-0.75, intranasal 0.2-0.4, rectal 0.3-0.4 mg/kg (TPD p247-248)."},
-        {"q": "Chloral hydrate dose?", "a": "50 mg/kg, range 40-60 (TPD p248)."},
-        {"q": "What is dissociative anesthesia?", "a": "Dissociation of cortical and limbic systems by ketamine (TPD p249)."}
+        {"q": "Midazolam doses?", "a": "Oral 0.5-0.75, intranasal 0.2-0.4, rectal 0.3-0.4 mg/kg (TPD4 p280-281)."},
+        {"q": "Chloral hydrate dose?", "a": "50 mg/kg, range 40-60 (TPD4 p281)."},
+        {"q": "What is dissociative anesthesia?", "a": "Dissociation of cortical and limbic systems by ketamine (TPD4 p282)."}
     ],
     "behav_ch22_reversal_complications": [
-        {"q": "Flumazenil dose?", "a": "0.01 mg/kg, repeated up to 4 times (TPD p249)."},
-        {"q": "Naloxone dose in children?", "a": "0.1 mg/kg under 20 kg; 2 mg over 20 kg (TPD p249)."},
-        {"q": "Commonest complication of moderate sedation?", "a": "Airway obstruction (TPD p249)."}
+        {"q": "Flumazenil dose?", "a": "0.01 mg/kg, repeated up to 4 times (TPD4 p282)."},
+        {"q": "Naloxone dose in children?", "a": "0.1 mg/kg under 20 kg; 2 mg over 20 kg (TPD4 p282)."},
+        {"q": "Commonest complication of moderate sedation?", "a": "Airway obstruction (TPD4 p282)."}
     ],
     "behav_ch22_general_anesthesia": [
         {"q": "Atropine premedication dose?", "a": "0.02 mg/kg IV at anesthesia or IM 30 minutes before (TOP p170)."},

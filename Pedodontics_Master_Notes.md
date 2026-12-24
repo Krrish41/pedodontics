@@ -17539,13 +17539,13 @@ Draw the **HOME decision flow** (healthy child 3-6 years, consent, hand over mou
 **Category:** Behaviour Management | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
 
 ### High-Yield Key Points
-- Conscious sedation: minimally depressed consciousness; patient keeps the airway and responds appropriately to physical stimulation or verbal command (TPD p237; TOP p161).
-- Sedation is a continuum: a patient may slip from light to deep sedation and lose protective reflexes (TPD p237).
+- Conscious sedation: minimally depressed consciousness; patient keeps the airway and responds appropriately to physical stimulation or verbal command (TPD4 p270; TOP p161).
+- Sedation is a continuum: a patient may slip from light to deep sedation and lose protective reflexes (TPD4 p270).
 - Objectives of relative analgesia: Benett, 1978 - seven (TOP p164).
-- ASA I and II suit office sedation; ASA III and IV need medical consultation (TPD p238).
-- Fasting: clear liquids 2 h, breast milk 4 h, infant formula, nonhuman milk and light meal 6 h (TPD p239).
-- SOAPME: suction, oxygen, airway, pharmacy, monitors, special equipment (TPD p239).
-- Equipment must not deliver less than 30 percent oxygen (TPD p239).
+- ASA I and II suit office sedation; ASA III and IV need medical consultation (TPD4 p271).
+- Fasting: clear liquids 2 h, breast milk 4 h, infant formula, nonhuman milk and light meal 6 h (TPD4 p272).
+- SOAPME: suction, oxygen, airway, pharmacy, monitors, special equipment (TPD4 p272).
+- Equipment must not deliver less than 30 percent oxygen (TPD4 p272).
 
 > [!TIP]
 > **Clinical Pearl:** If the child drifts deeper than planned, stop the dentistry first: the procedure does not resume until the child is back at the intended level of sedation.
@@ -17559,33 +17559,33 @@ Draw the **HOME decision flow** (healthy child 3-6 years, consent, hand over mou
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define conscious sedation, deep sedation and general anesthesia. Enumerate the indications and objectives of conscious sedation. (*TPD questionnaire, p254; TOP p174*)
-* **Short Notes (5 Marks each):** (a) ASA classification for patient selection (*TPD p254*); (b) Monitoring during sedation; (c) Instructions to parents before sedation; (d) Objectives of relative analgesia (*TOP p174*).
+* **Long Essay (15 Marks):** Define conscious sedation, deep sedation and general anesthesia. Enumerate the indications and objectives of conscious sedation. (*TPD4 questionnaire, p287; TOP p174*)
+* **Short Notes (5 Marks each):** (a) ASA classification for patient selection (*TPD4 p287*); (b) Monitoring during sedation; (c) Instructions to parents before sedation; (d) Objectives of relative analgesia (*TOP p174*).
 * **Brief Answers (2 Marks each):** (1) SOAPME; (2) Fasting before sedation; (3) Discharge criteria; (4) Capnography; (5) Day care anesthesia.
 
 ### Definitions (quote word for word)
-> **Conscious sedation (TPD):** "A minimally depressed level of consciousness that retains the patient's ability to independently and continuously maintain an airway and respond appropriately to physical stimulation or verbal command and that is produced by a pharmacological or nonpharmacological method or a combination thereof." *(TPD Reference, p237)*
+> **Conscious sedation (TPD4):** "A minimally depressed level of consciousness that retains the patient's ability to independently and continuously maintain an airway and respond appropriately to physical stimulation or verbal command and that is produced by a pharmacological or nonpharmacological method or a combination thereof." *(TPD4 Reference, p270)*
 
 > **Conscious sedation (American Dental Association 1993) (TOP):** "a minimally depressed level of consciousness, that retains the patient's ability to maintain an airway independently and respond appropriately to physical stimulation and verbal command." *(TOP Reference, p161)*
 
-> **Deep sedation (TPD):** "A drug-induced depression of consciousness during which patients cannot be easily aroused but respond purposefully following repeated or painful stimulation. The ability to independently maintain ventilatory function may be impaired. Patients may require assistance in maintaining a patent airway, and spontaneous ventilation may be inadequate. Cardiovascular function is usually maintained." *(TPD Reference, p237-238)*
+> **Deep sedation (TPD4):** "A drug-induced depression of consciousness during which patients cannot be easily aroused but respond purposefully following repeated or painful stimulation. The ability to independently maintain ventilatory function may be impaired. Patients may require assistance in maintaining a patent airway, and spontaneous ventilation may be inadequate. Cardiovascular function is usually maintained." *(TPD4 Reference, p270-271)*
 
 > **Deep sedation (ADA 1993) (TOP):** "a controlled state of depressed consciousness, accompanied by a partial loss of protective reflexes, including inability to respond purposefully to a verbal command." *(TOP Reference, p161)*
 
-> **General anesthesia (TPD):** "A drug-induced loss of consciousness during which patients are not arousable, even by painful stimulation. The ability to independently maintain ventilatory function is often impaired. Patients often require assistance in maintaining a patent airway, and positive pressure ventilation may be required because of depressed spontaneous ventilation or drug-induced depression of neuromuscular function. Cardiovascular function may be impaired." *(TPD Reference, p238)*
+> **General anesthesia (TPD4):** "A drug-induced loss of consciousness during which patients are not arousable, even by painful stimulation. The ability to independently maintain ventilatory function is often impaired. Patients often require assistance in maintaining a patent airway, and positive pressure ventilation may be required because of depressed spontaneous ventilation or drug-induced depression of neuromuscular function. Cardiovascular function may be impaired." *(TPD4 Reference, p271)*
 
 > **General anesthesia (ADA 1993) (TOP):** "a controlled state of unconsciousness, accompanied by partial or complete loss of protective reflexes, including inability to maintain an airway independently and respond purposefully to physical stimulation or verbal command." *(TOP Reference, p161)*
 
-> **Minimal sedation (old terminology "Anxiolysis") (TPD):** "A drug-induced state during which patients respond normally to verbal commands. Although cognitive function and coordination may be impaired, ventilatory and cardiovascular functions are unaffected." *(TPD Reference, p238)*
+> **Minimal sedation (old terminology "Anxiolysis") (TPD4):** "A drug-induced state during which patients respond normally to verbal commands. Although cognitive function and coordination may be impaired, ventilatory and cardiovascular functions are unaffected." *(TPD4 Reference, p271)*
 
 > **Ambulatory, outpatient or day care anesthesia (TOP):** "refers to the delivery of anesthetic care in which patients are discharged home on the day of treatment." *(TOP Reference, p161)*
 
 
 #### 2. Objectives, Goals, Indications and Contraindications
 
-Basic behavior guidance is the foundation; sedation is for children who cannot cooperate due to lack of psychological or emotional maturity or mental, physical or medical disability *(TPD p237)*. The conscious/deep distinction describes the **level of monitoring needed and the dentist's responsibility** *(TPD p237)*. It does not teach the child to accept dentistry, so use it **with** psychologic management *(TOP p164)*. Pharmacological methods come only after all other modalities have proved unsuccessful *(TPD p253)*.
+Basic behavior guidance is the foundation; sedation is for children who cannot cooperate due to lack of psychological or emotional maturity or mental, physical or medical disability *(TPD4 p270)*. The conscious/deep distinction describes the **level of monitoring needed and the dentist's responsibility** *(TPD4 p270)*. It does not teach the child to accept dentistry, so use it **with** psychologic management *(TOP p164)*. Pharmacological methods come only after all other modalities have proved unsuccessful *(TPD4 p286)*.
 
-### Objectives of Sedation in Pediatric Dentistry *(TPD p237)*
+### Objectives of Sedation in Pediatric Dentistry *(TPD4 p270)*
 | For the child | For the dentist |
 | :--- | :--- |
 | Reduce fear and perception of pain during the treatment | Facilitate accomplishment of dental procedures |
@@ -17595,7 +17595,7 @@ Basic behavior guidance is the foundation; sedation is for children who cannot c
 | Control behavior and/or movement for safe completion | - |
 | Minimize psychological trauma, maximize potential for amnesia | - |
 
-### Objectives and Goals of Conscious Sedation *(TPD p238)*
+### Objectives and Goals of Conscious Sedation *(TPD4 p271)*
 | Objectives | Goals |
 | :--- | :--- |
 | Reduce or eliminate anxiety | Provide the most comfortable, efficient and high quality dental service |
@@ -17617,7 +17617,7 @@ Basic behavior guidance is the foundation; sedation is for children who cannot c
 7. Amnesia should occur.
 
 ### Indications and Contraindications
-| Indications (TPD p238) | Indications (TOP p164) | Contraindications (TOP p164) |
+| Indications (TPD4 p271) | Indications (TOP p164) | Contraindications (TOP p164) |
 | :--- | :--- | :--- |
 | Lack of psychological or emotional maturity | Cannot cooperate or understand for definitive treatment | COPD, pregnancy, myasthenia, epilepsy, obesity, bleeding disorders |
 | Medical, physical, cognitive disability | Lack of psychological or emotional maturity | Uncooperative, unwilling, unaccompanied patients |
@@ -17630,7 +17630,7 @@ Basic behavior guidance is the foundation; sedation is for children who cannot c
 
 #### 3. Patient Selection: ASA Physical Status
 
-| Class | TPD (p238) | TOP, ASA 1963 (p169) |
+| Class | TPD4 (p271) | TOP, ASA 1963 (p169) |
 | :--- | :--- | :--- |
 | **I** | A normal healthy patient | No organic, physiologic, biochemical or psychiatric disturbance; pathology localized, not a systemic disturbance |
 | **II** | A patient with mild systemic disease | Mild to moderate systemic disturbance caused by the condition itself or other pathophysiological processes |
@@ -17640,12 +17640,12 @@ Basic behavior guidance is the foundation; sedation is for children who cannot c
 | **VI** | Declared brain-dead patient whose organs are being removed for donor purposes | Brain dead |
 | **E** | Emergency operation of any variety (modifies the class) | Any class operated as an emergency, e.g. II E |
 
-**Evaluation (ADA, October 2012):** ASA I, II - review of current medical history and medication use; **ASA III, IV** - may require consultation with primary care physician or specialist *(TPD p238)*.
+**Evaluation (ADA, October 2012):** ASA I, II - review of current medical history and medication use; **ASA III, IV** - may require consultation with primary care physician or specialist *(TPD4 p271)*.
 
 
 #### 4. Clinical Guidelines, Step by Step (ADA, October 2012)
 
-*(TPD p238-240)*
+*(TPD4 p271-273)*
 
 ### A. Documentation Before Sedation
 1. Informed consent according to local, state and institutional requirements.
@@ -17657,7 +17657,7 @@ Basic behavior guidance is the foundation; sedation is for children who cannot c
 ### B. Preoperative Preparation
 Advise patient and parent, obtain consent; check oxygen supply and positive pressure equipment; baseline vital signs unless behavior prohibits; focused physical evaluation; dietary restrictions; verbal and written instructions.
 
-### Table 22.1: Fasting Before Elective Sedation *(TPD p239)*
+### Table 22.1: Fasting Before Elective Sedation *(TPD4 p272)*
 | Ingested material | Minimum fasting (h) |
 | :--- | :--- |
 | Clear liquids: water, fruit juice without pulp, carbonated beverages, clear tea, black coffee | **2** |
@@ -17693,6 +17693,7 @@ A dentist or trained individual stays in the operatory until discharge to the re
 
 ### E. Recovery and Discharge Criteria
 Oxygen and suction immediately available in the recovery area. Discharge when:
+
 1. Cardiovascular function and airway patency satisfactory and stable.
 2. Patient easily arousable.
 3. Can talk (if age appropriate).
@@ -17703,13 +17704,13 @@ Oxygen and suction immediately available in the recovery area. Discharge when:
 ### F. Emergency Management
 If the patient enters a deeper level than the dentist is qualified for, **stop the dental procedure** until he returns to the intended level. Reversal agents and emergency drugs always available. The dentist is responsible for sedation, facility, staff, emergencies and rescue protocols.
 
-### Summary Flow *(TPD p240)*
+### Summary Flow *(TPD4 p273)*
 Selection of patient - informed consent - instructions to parents - patient preparation - administration of agent - monitoring - treatment completion - discharge.
 
 
 #### 5. Instructions to Parents
 
-*(TPD p241)*
+*(TPD4 p273-274)*
 
 | Heading | Instruction |
 | :--- | :--- |
@@ -17723,19 +17724,37 @@ Selection of patient - informed consent - instructions to parents - patient prep
 | **Temperature** | May be elevated for the first 24 h; acetaminophen every 3-4 hours and fluids |
 | **Seek advice** | Vomiting beyond **4 h**; temperature beyond 24 h or above **101 degrees F**; difficulty in breathing; any other concern |
 
-[NOTE] TPD gives two fasting schedules: Table 22.1 allows clear liquids up to 2 hours before (ASA), while its parent sheet uses 4, 6 and 8 hours by age. Quote the page with the number. TOP p170 (for anesthesia): solids 6-8 h, clear liquids 2-3 h in healthy patients.
+[NOTE] TPD4 gives two fasting schedules: Table 22.1 allows clear liquids up to 2 hours before (ASA), while its parent sheet uses 4, 6 and 8 hours by age. Quote the page with the number. TOP p170 (for anesthesia): solids 6-8 h, clear liquids 2-3 h in healthy patients.
 
 
-#### 6. High-Yield Viva Pearls & Rapid Review
+#### 6. Research Regarding Conscious Sedation
 
-* Four levels in order: **minimal, conscious, deep sedation, general anesthesia** *(TPD p237-238)*.
-* **2-4-6 rule** for fasting: clear liquids, breast milk, formula *(TPD p239)*.
-* Capnograph = CO2 by **infrared**; pulse oximeter = oxygen saturation *(TPD p240)*.
+*(TPD4 Reference, p286; new in the 4th edition)*
+
+| Author | Finding |
+| :--- | :--- |
+| Beirne | With **local anesthesia for pain control**, conscious sedation can be an effective treatment method for anxious patients without making them unconscious |
+| Damle et al. | **Oral midazolam** was better tolerated and accepted by child and parents, with negligible side effects, than **oral ketamine** |
+| Barbosa et al. | Nitrous oxide-oxygen sedation is recommended **along with behavior control techniques**: more safety and comfort during treatment |
+| Tavassoli-Hojjati et al. | **Buccal midazolam** may be safely and efficiently used when compared with oral midazolam |
+| Silva et al. | Recommended for anxious patients with **dental and needle phobia**, with an **increased vomiting reflex**, and with **special needs but capable of communicating** |
+| Krishna Priya et al. | Safe method with a **wide safety margin**; manages dental fear and anxiety and can **reduce the need for general anesthesia** |
+| Galeotti et al. | Inhalation conscious sedation is effective and safe **even in very young patients**; could reduce referrals to hospitals for general anesthesia (survey of 688 working sessions, *TPD4 p287*) |
+| Attri et al. | Safe and adequate sedative and analgesic medication makes painful and anxiety provoking situations tolerable |
+
+[NOTE] Galeotti's finding in very young patients differs from the chapter's own contraindications of nitrous oxide, "poor attenders and very young children" and precooperative children *(TPD4 p276)*. Give both with the page.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* Four levels in order: **minimal, conscious, deep sedation, general anesthesia** *(TPD4 p270-271)*.
+* **2-4-6 rule** for fasting: clear liquids, breast milk, formula *(TPD4 p272)*.
+* Capnograph = CO2 by **infrared**; pulse oximeter = oxygen saturation *(TPD4 p272-273)*.
 * **Catch question:** which reflexes are lost in conscious sedation? None - all protective reflexes stay intact *(TOP p164)*.
 * **Catch question:** is an unaccompanied child fit for sedation? No *(TOP p164)*.
 
 
-#### 7. Must-Draw Diagram: Continuum of Sedation
+#### 8. Must-Draw Diagram: Continuum of Sedation
 
 Draw a **horizontal continuum** from minimal sedation to general anesthesia with response, airway, ventilation and cardiovascular function under each level, and the eight-step flow. View the vector diagram in the **Diagrams & Spotters** tab.
 
@@ -17757,20 +17776,22 @@ Draw a **horizontal continuum** from minimal sedation to general anesthesia with
 
 
 ### High-Yield Viva Voce Pearls
-- Define conscious sedation. (Answer: Minimally depressed consciousness that retains the ability to maintain an airway and respond appropriately to physical stimulation or verbal command [TPD p237; TOP p161].)
-- Old name of minimal sedation? (Answer: Anxiolysis [TPD p238].)
+- Define conscious sedation. (Answer: Minimally depressed consciousness that retains the ability to maintain an airway and respond appropriately to physical stimulation or verbal command [TPD4 p270; TOP p161].)
+- Old name of minimal sedation? (Answer: Anxiolysis [TPD4 p271].)
 - Who stated the objectives of relative analgesia? (Answer: Benett, 1978 [TOP p164].)
-- List four indications of conscious sedation. (Answer: Lack of maturity, disability, fearful or anxious patient, gag reflex, lengthy procedure, profound LA not obtained [TPD p238].)
+- List four indications of conscious sedation. (Answer: Lack of maturity, disability, fearful or anxious patient, gag reflex, lengthy procedure, profound LA not obtained [TPD4 p271].)
 - Contraindications in TOP? (Answer: COPD, pregnancy, myasthenia, epilepsy, obesity, bleeding disorders, uncooperative or unaccompanied patients [TOP p164].)
-- What is ASA III? (Answer: Severe systemic disease [TPD p238].)
-- Fasting for breast milk and formula? (Answer: 4 hours and 6 hours [TPD p239].)
-- Expand SOAPME. (Answer: Suction, oxygen, airway, pharmacy, monitors, equipment (special) [TPD p239].)
-- Minimum oxygen the machine must deliver? (Answer: Not less than 30 percent [TPD p239].)
-- Principle of capnography? (Answer: CO2 absorbs infrared light; measures ETCO2 [TPD p240].)
-- Give the discharge criteria. (Answer: Stable cardiovascular function and airway, easily arousable, can talk, sits unaided, presedation responsiveness, adequate hydration [TPD p240].)
-- What if sedation becomes too deep? (Answer: Stop the dental procedure until the patient returns to the intended level [TPD p240].)
-- When should parents seek advice? (Answer: Vomiting beyond 4 h, temperature beyond 24 h or above 101 F, breathing difficulty [TPD p241].)
-- First drink after sedation? (Answer: Plain water [TPD p241].)
+- What is ASA III? (Answer: Severe systemic disease [TPD4 p271].)
+- Fasting for breast milk and formula? (Answer: 4 hours and 6 hours [TPD4 p272].)
+- Expand SOAPME. (Answer: Suction, oxygen, airway, pharmacy, monitors, equipment (special) [TPD4 p272].)
+- Minimum oxygen the machine must deliver? (Answer: Not less than 30 percent [TPD4 p272].)
+- Principle of capnography? (Answer: CO2 absorbs infrared light; measures ETCO2 [TPD4 p273].)
+- Give the discharge criteria. (Answer: Stable cardiovascular function and airway, easily arousable, can talk, sits unaided, presedation responsiveness, adequate hydration [TPD4 p273].)
+- What if sedation becomes too deep? (Answer: Stop the dental procedure until the patient returns to the intended level [TPD4 p273].)
+- When should parents seek advice? (Answer: Vomiting beyond 4 h, temperature beyond 24 h or above 101 F, breathing difficulty [TPD4 p274].)
+- First drink after sedation? (Answer: Plain water [TPD4 p274].)
+- Can conscious sedation reduce the need for general anesthesia? (Answer: Yes - Krishna Priya et al. and Galeotti et al. [TPD4 p286].)
+- For whom did Silva et al. recommend conscious sedation? (Answer: Dental and needle phobia, increased vomiting reflex, special needs but capable of communicating [TPD4 p286].)
 
 
 ---
@@ -17780,16 +17801,16 @@ Draw a **horizontal continuum** from minimal sedation to general anesthesia with
 **Category:** Behaviour Management | **Standard:** Short Note Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- Routes: inhalation, oral, intramuscular, submucosal (intranasal), intravenous, rectal (TPD p241-243).
-- Inhalation is the recommended route for pediatric dentistry and most reliable in onset and recovery (TPD p241).
-- Oral is the most universally accepted and easiest route (TPD p241).
-- IV acts within 30 seconds; below 14 years only in a hospital facility (TPD p243).
-- IM site: upper outer gluteal quadrant; in small children the vastus lateralis (TPD p242).
+- Routes: inhalation, oral, intramuscular, submucosal (intranasal), intravenous, rectal (TPD4 p274-276).
+- Inhalation is the recommended route for pediatric dentistry and most reliable in onset and recovery (TPD4 p274).
+- Oral is the most universally accepted and easiest route (TPD4 p274).
+- IV acts within 30 seconds; below 14 years only in a hospital facility (TPD4 p275-276).
+- IM site: upper outer gluteal quadrant; in small children the vastus lateralis (TPD4 p275).
 - Chloral hydrate maximum 1500 mg; not recommended below 6 years (TOP p162).
 - Rectal, submucosal and subcutaneous routes are rarely used (TOP p163).
 
 > [!TIP]
-> **Clinical Pearl:** Rubber dam and nitrous oxide are partners: the dam improves the effect of the sedation and cuts pollution of the operatory (TPD p241).
+> **Clinical Pearl:** Rubber dam and nitrous oxide are partners: the dam improves the effect of the sedation and cuts pollution of the operatory (TPD4 p274).
 
 > [!NOTE]
 > **Layman's Intuition — Six Roads to the Same Town:**
@@ -17804,13 +17825,13 @@ Draw a **horizontal continuum** from minimal sedation to general anesthesia with
 * **Short Notes (5 Marks each):** (a) Oral sedation; (b) Intravenous sedation; (c) Intranasal sedation.
 * **Brief Answers (2 Marks each):** (1) IM injection sites in children; (2) Lytic cocktail; (3) Maximum dose of chloral hydrate; (4) Why is inhalation recommended?
 
-### Objective *(TPD p241)*
+### Objective *(TPD4 p274)*
 Produce a **quiescent patient** to ensure the best quality of care and help train the child to willingly accept dental care; also to complete a more complex or lengthy plan in fewer visits. Combinations of drugs and routes are common. TOP: advocated for children lacking cooperation, for **short duration procedures**, and as premedication for general anesthesia *(TOP p161)*.
 
 
 #### 2. Routes in Detail
 
-### Routes *(TPD p241-243)*
+### Routes *(TPD4 p274-276)*
 | Route | Features and advantages | Limitations |
 | :--- | :--- | :--- |
 | **Inhalation** | Recommended for pediatric dentistry; most reliable onset and recovery; rubber dam improves effect and reduces pollution | Less effective if the child objects to the nasal hood or cannot breathe through the nose |
@@ -17820,15 +17841,15 @@ Produce a **quiescent patient** to ensure the best quality of care and help trai
 | **Intravenous** | Easiest, most efficient and safest parenteral method next to inhalation; onset within **30 seconds** | Frequent monitoring, phlebitis, hematoma; not in precooperative children |
 | **Rectal** | - | Not socially acceptable in the UK; hospital facility and qualified anesthetist needed |
 
-### IM Sites *(TPD p242)*
+### IM Sites *(TPD4 p275)*
 **Upper outer quadrant of the gluteal region** is safest for most; in **small children the anterior thigh (vastus lateralis)** is preferred.
 
-### IV Rules *(TPD p243)*
+### IV Rules *(TPD4 p275-276)*
 1. Single drug, e.g. midazolam, for adolescents who are psychologically and emotionally suitable.
 2. Only by an experienced dental sedationist with a trained dental nurse in an appropriate facility.
 3. At least a pulse oximeter.
 4. Below **14 years** in a hospital facility.
-5. Patient-controlled sedation may be of value for anxious adolescents.
+5. "Controlled sedation" may be of value for anxious adolescents (3rd edition: patient-controlled sedation, TPD Reference, p243).
 
 
 #### 3. Table 4.8: Routes and Agents
@@ -17856,11 +17877,11 @@ Rectal, submucosal or subcutaneous routes are rarely used *(TOP p163)*.
 
 #### 4. High-Yield Viva Pearls & Rapid Review
 
-* Recommended: **inhalation**; easiest: **oral**; fastest: **intravenous** *(TPD p241-243; TOP p163)*.
+* Recommended: **inhalation**; easiest: **oral**; fastest: **intravenous** *(TPD4 p274-276; TOP p163)*.
 * **Lytic cocktail** = chlorpromazine with meperidine or promethazine *(TOP p163)*.
-* **Catch question:** intramuscular site in a toddler? Vastus lateralis, not gluteal *(TPD p242)*.
-* **Catch question:** can parents give the oral sedative at home? No - only by the operating dentist within the facility *(TPD p242)*.
-* **Books differ:** TPD does not recommend the IM route in children; TOP lists it as reliable where compliance is poor, with limits *(TPD p242; TOP p163)*.
+* **Catch question:** intramuscular site in a toddler? Vastus lateralis, not gluteal *(TPD4 p275)*.
+* **Catch question:** can parents give the oral sedative at home? No - only by the operating dentist within the facility *(TPD4 p274)*.
+* **Books differ:** TPD4 does not recommend the IM route in children; TOP lists it as reliable where compliance is poor, with limits *(TPD4 p275; TOP p163)*.
 
 
 #### 5. Must-Draw Diagram: Six Routes Around the Child
@@ -17885,20 +17906,20 @@ Draw a **child outline with six labelled routes**, each with its key fact (30 se
 
 
 ### High-Yield Viva Voce Pearls
-- Recommended route for pediatric dentistry? (Answer: Inhalation [TPD p241].)
-- Easiest and most accepted route? (Answer: Oral [TPD p241].)
-- Disadvantages of oral route? (Answer: Objectionable taste, variable results, difficult reversal, slow recovery [TPD p242].)
-- Preferred IM site in small children? (Answer: Anterior thigh, vastus lateralis [TPD p242].)
-- Best submucosal method? (Answer: Intranasal; oral site is the buccal vestibule [TPD p242].)
-- Onset of IV sedation? (Answer: Within 30 seconds [TPD p243].)
-- Where is IV sedation below 14 years done? (Answer: In a hospital facility [TPD p243].)
-- Two local complications of IV sedation? (Answer: Phlebitis and hematoma [TPD p243].)
+- Recommended route for pediatric dentistry? (Answer: Inhalation [TPD4 p274].)
+- Easiest and most accepted route? (Answer: Oral [TPD4 p274].)
+- Disadvantages of oral route? (Answer: Objectionable taste, variable results, difficult reversal, slow recovery [TPD4 p274].)
+- Preferred IM site in small children? (Answer: Anterior thigh, vastus lateralis [TPD4 p275].)
+- Best submucosal method? (Answer: Intranasal; oral site is the buccal vestibule [TPD4 p275].)
+- Onset of IV sedation? (Answer: Within 30 seconds [TPD4 p275].)
+- Where is IV sedation below 14 years done? (Answer: In a hospital facility [TPD4 p276].)
+- Two local complications of IV sedation? (Answer: Phlebitis and hematoma [TPD4 p275].)
 - Maximum dose of chloral hydrate in TOP? (Answer: 1500 mg [TOP p162].)
 - What is a lytic cocktail? (Answer: Chlorpromazine combined with meperidine or promethazine [TOP p163].)
 - Why combine hydroxyzine? (Answer: It potentiates narcotics and CNS depressants and is antiemetic [TOP p162].)
 - Contraindications of meperidine? (Answer: COPD, hypothyroid or liver dysfunction [TOP p162].)
 - Which agent suits a child with cerebral palsy? (Answer: Diazepam for mild to moderate anxiety [TOP p163].)
-- How does rubber dam help inhalation sedation? (Answer: Improves the effect and reduces atmospheric pollution [TPD p241].)
+- How does rubber dam help inhalation sedation? (Answer: Improves the effect and reduces atmospheric pollution [TPD4 p274].)
 
 
 ---
@@ -17908,13 +17929,13 @@ Draw a **child outline with six labelled routes**, each with its key fact (30 se
 **Category:** Behaviour Management | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
 
 ### High-Yield Key Points
-- Only inhalation agent that meets the requirement of conscious sedation; most frequently used by pediatric dentists (TPD p243).
-- Colorless, non-inflammable, inert; cylinders at 750 psi; blood gas coefficient 0.47; MAC above one atmosphere (TPD p243).
-- Working concentration 30% nitrous oxide and 70% oxygen (TPD p243, p253).
-- Procedure: 100% oxygen for 2-3 minutes, titrate, treat, then 100% oxygen for 5 minutes (TPD p243).
+- Only inhalation agent that meets the requirement of conscious sedation; most frequently used by pediatric dentists (TPD4 p276).
+- Colorless, non-inflammable, inert; cylinders at 750 psi; blood gas coefficient 0.47; MAC above one atmosphere (TPD4 p276).
+- Working concentration 30% nitrous oxide and 70% oxygen (TPD4 p276, p286).
+- Procedure: 100% oxygen for 2-3 minutes, titrate, treat, then 100% oxygen for 5 minutes (TPD4 p276).
 - Planes: I 5-25%, II 25-45%, III 45-65%, IV beyond 65-85% (TOP p165-166).
 - Roberts' triad, 1990: titrated low to moderate gas, reassuring semi-hypnotic suggestion, equipment that cannot give 100% nitrous oxide (TOP p165).
-- Diffusion hypoxia is prevented by oxygen for 3 to 5 minutes (TPD p245).
+- Diffusion hypoxia is prevented by oxygen for 3 to 5 minutes (TPD4 p278).
 
 > [!TIP]
 > **Clinical Pearl:** Never use a mouth prop in relative analgesia: the open mouth sign - the child keeping the mouth open himself - is your safety monitor, and a prop hides its loss.
@@ -17928,8 +17949,8 @@ Draw a **child outline with six labelled routes**, each with its key fact (30 se
 #### 1. Likely Exam Questions & Properties
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Write about the importance of nitrous oxide in pediatric dentistry; describe the procedure of administration. (*TPD questionnaire, p254*)
-* **Short Notes (5 Marks each):** (a) Diffusion hypoxia (*TPD p254*); (b) Stages of relative analgesia (*TOP p174*); (c) Hazards of nitrous oxide; (d) Clinical signs of sedation.
+* **Long Essay (15 Marks):** Write about the importance of nitrous oxide in pediatric dentistry; describe the procedure of administration. (*TPD4 questionnaire, p287*)
+* **Short Notes (5 Marks each):** (a) Diffusion hypoxia (*TPD4 p287*); (b) Stages of relative analgesia (*TOP p174*); (c) Hazards of nitrous oxide; (d) Clinical signs of sedation.
 * **Brief Answers (2 Marks each):** (1) Ideal concentration; (2) Blood gas coefficient; (3) Roberts' triad; (4) Open mouth sign; (5) Scavenging.
 
 ### What Relative Analgesia Does *(TOP p164)*
@@ -17938,13 +17959,13 @@ The patient's **threshold to pain, cold, warmth and light touch is raised**. Spe
 ### Properties
 | Property | Detail |
 | :--- | :--- |
-| Appearance | Sweet smelling, colorless, non-inflammable, inert gas *(TPD p243)*; TPD p245 says the gas itself does not have an odor, though tubing and hood may |
-| Storage | Compressed at **750 psi** as a liquid that vaporizes on release *(TPD p243)* |
-| Blood gas coefficient | **0.47**; low blood solubility - rapid onset and recovery *(TPD p243)* |
-| MAC | In excess of one atmosphere: full anesthesia without hypoxemia impossible at normal pressure *(TPD p243)* |
+| Appearance | Sweet smelling, colorless, non-inflammable, inert gas *(TPD4 p276)*; TPD4 p278 says the gas itself does not have an odor, though tubing and hood may |
+| Storage | Compressed at **750 psi** as a liquid that vaporizes on release *(TPD4 p276)* |
+| Blood gas coefficient | **0.47**; low blood solubility - rapid onset and recovery *(TPD4 p276)* |
+| MAC | In excess of one atmosphere: full anesthesia without hypoxemia impossible at normal pressure *(TPD4 p276)* |
 | Carriage | Simple solution, no chemical combination; rapid equilibrium between alveolar and arterial tension; onset and elimination in a few minutes *(TOP p165)* |
-| Analgesia | **Weak analgesic**, influenced by psychological preparation *(TPD p243)*; **weak general anesthetic but an excellent analgesic** *(TOP p165)* |
-| Density | Heavier than air; descends to the floor *(TPD p245)* |
+| Analgesia | **Weak analgesic**, influenced by psychological preparation *(TPD4 p276)*; **weak general anesthetic but an excellent analgesic** *(TOP p165)* |
+| Density | Heavier than air; descends to the floor *(TPD4 p278)* |
 
 ### Capacity of the Lungs *(TOP p165)*
 | Patient | Rate / minute | Tidal volume | Average volume / minute |
@@ -17960,16 +17981,16 @@ Set the flow rate to the patient's volume, which increases with anxiety (TOP pri
 
 | Indications | Contraindications |
 | :--- | :--- |
-| Children with **mild-to-moderate anxiety**, to accept treatment better and cope across sequential visits *(TPD p243)* | Poor attenders and very young children; precooperative children *(TPD p243)* |
-| Cardiovascular disease - can minimize the risk of myocardial infarction *(TPD p246)* | Common cold, tonsillitis, nasal blockage *(TPD p243)*; upper respiratory tract infection *(TOP p166)* |
-| Cerebrovascular disease - stress reduction *(TPD p246)* | First trimester of pregnancy *(TPD p243)*; Table 22.2: avoid in pregnancy, especially the first two trimesters *(TPD p252)*; spontaneous abortion *(TOP p166)* |
-| Bronchial asthma - non-irritating to bronchial and pulmonary tissues *(TPD p246)* | Enclosed spaces such as **pneumothorax** *(TOP p166)* |
-| Hepatic disease - not bio-transformed anywhere in the body *(TPD p246)* | Respiration on CO2 drive; bleomycin therapy - pulmonary fibrosis *(TOP p166)* |
-| Epilepsy and other seizures - avoids stress *(TPD p246)* | Claustrophobia; severe behavior problems *(TOP p162)* |
+| Children with **mild-to-moderate anxiety**, to accept treatment better and cope across sequential visits *(TPD4 p276)* | Poor attenders and very young children; precooperative children *(TPD4 p276)* |
+| Cardiovascular disease - can minimize the risk of myocardial infarction *(TPD4 p279)* | Common cold, tonsillitis, nasal blockage *(TPD4 p276)*; upper respiratory tract infection *(TOP p166)* |
+| Cerebrovascular disease - stress reduction *(TPD4 p279)* | First trimester of pregnancy *(TPD4 p276)*; Table 22.2: avoid in pregnancy, especially the first two trimesters *(TPD4 p285)*; spontaneous abortion *(TOP p166)* |
+| Bronchial asthma - non-irritating to bronchial and pulmonary tissues *(TPD4 p279)* | Enclosed spaces such as **pneumothorax** *(TOP p166)* |
+| Hepatic disease - not bio-transformed anywhere in the body *(TPD4 p279)* | Respiration on CO2 drive; bleomycin therapy - pulmonary fibrosis *(TOP p166)* |
+| Epilepsy and other seizures - avoids stress *(TPD4 p279)* | Claustrophobia; severe behavior problems *(TOP p162)* |
 
-[NOTE] TPD lists epilepsy as a special **indication**; TOP p164 lists epilepsy among the **contraindications** of conscious sedation. Keep both with the tag.
+[NOTE] TPD4 lists epilepsy as a special **indication**; TOP p164 lists epilepsy among the **contraindications** of conscious sedation. Keep both with the tag.
 
-| Advantages (TPD p245) | Disadvantages (TPD p245) |
+| Advantages (TPD4 p277-278) | Disadvantages (TPD4 p278) |
 | :--- | :--- |
 | Viable and cost effective alternative to general anesthesia | Acute: nausea |
 | Minimal effect on cardiovascular and respiratory function and the laryngeal reflex | Chronic: impotence, liver toxicity, recreational abuse |
@@ -17978,7 +17999,7 @@ Set the flow rate to the patient's volume, which increases with anxiety (TOP pri
 
 #### 3. Procedure of Administration, Step by Step
 
-### Steps *(TPD p243, flow chart read from page image)*
+### Steps *(TPD4 p276, flow chart read from page image)*
 1. Thorough inspection of equipment.
 2. Place the mask over the nose.
 3. Fill the bag with **100% oxygen** and deliver to the patient for **2-3 minutes**.
@@ -17989,14 +18010,14 @@ Set the flow rate to the patient's volume, which increases with anxiety (TOP pri
 8. Carry out the procedure with continuous monitoring.
 9. After completion give **100% oxygen for 5 minutes**.
 
-Table 22.2 gives 25-50% nitrous oxide with oxygen for sedation and analgesia in adults; onset 2-5 minutes; never without oxygen, and not after eating a meal *(TPD p252)*. TOP Table 4.9 says NPO is not required for conscious sedation *(p166)*; keep both with the tag.
+Table 22.2 gives 25-50% nitrous oxide with oxygen for sedation and analgesia in adults; onset 2-5 minutes; never without oxygen, and not after eating a meal *(TPD4 p285)*. TOP Table 4.9 says NPO is not required for conscious sedation *(p166)*; keep both with the tag.
 
 ### Roberts' Triad (1990) *(TOP p165)*
 1. Low to moderate concentrations of nitrous oxide, carefully **titrated** to the patient's need.
 2. A steady flow of **reassuring and semi-hypnotic suggestion**.
 3. Equipment such that it is **not possible to administer 100% nitrous oxide** accidentally or deliberately.
 
-Equipment: Quantiflex machine *(TOP p164)*; colored fragrant nose tips *(TOP p173)*. Flavor the inside of the hood with fluoride foam or flavored liquid *(TPD p245)*.
+Equipment: Quantiflex machine *(TOP p164)*; colored fragrant nose tips *(TOP p173)*. Flavor the inside of the hood with fluoride foam or flavored liquid *(TPD4 p278)*.
 
 
 #### 4. Planes of Sedation and Clinical Signs
@@ -18015,12 +18036,12 @@ Equipment: Quantiflex machine *(TOP p164)*; colored fragrant nose tips *(TOP p17
 * **Deepest plane:** carries out only the simplest commands after repetition.
 * If too deep: remove the nasal hood (printed "nasal air") and let the patient breathe ambient air - returns to a lighter plane in **15-20 seconds**; or reduce to **10-15% N2O** for slower regression.
 
-### Clinical Signs in Children *(TPD p244)*
+### Clinical Signs in Children *(TPD4 p276-277)*
 * **Objective signs** (before and 5 minutes after): (1) open or closed eyes, (2) tears, (3) trance-like expression, (4) smile, (5) speaking, (6) laughing, (7) open or closed hands, (8) limp legs, (9) abducted feet.
 * **Subjective symptoms** (head, abdomen, fingers, toes, overall): How do you feel? Do you feel different? How does your head feel? How do your fingers feel?
-* **Psychomotor effects** *(TPD p245)*: child draws four figures of the **Bender Visual Motor Gestalt Test** before and 5 minutes after; shows visiomotor capacity.
+* **Psychomotor effects** *(TPD4 p277)*: child draws four figures of the **Bender Visual Motor Gestalt Test** before and 5 minutes after; shows visiomotor capacity.
 
-### Beery Criteria for the Figures *(TPD p244, Fig. 22.7 read from page image)*
+### Beery Criteria for the Figures *(TPD4 p277, Fig. 22.7 read from page image)*
 | Figure | Correct if |
 | :--- | :--- |
 | Triangle | Three clearly defined sides; one corner higher than others |
@@ -18031,7 +18052,7 @@ Equipment: Quantiflex machine *(TOP p164)*; colored fragrant nose tips *(TOP p17
 
 #### 5. Precautions, Hazards and Exposure Control
 
-### Diffusion Hypoxia *(TPD p245)*
+### Diffusion Hypoxia *(TPD4 p278)*
 At the end, nitrous oxide escapes into the alveoli so rapidly that the oxygen present becomes diluted; oxygen-carbon dioxide exchange is disrupted and hypoxia is created. Reported not to occur in healthy pediatric patients, but **oxygenate for 3 to 5 minutes**. TOP: keep on 100% oxygen *(p166)*.
 
 ### Hazards *(TOP p166)*
@@ -18039,11 +18060,11 @@ At the end, nitrous oxide escapes into the alveoli so rapidly that the oxygen pr
 | :--- | :--- |
 | Enclosed spaces (pneumothorax) | DNA synthesis affected - vitamin B12 oxidation; exposures of at least **6 hours** |
 | Upper respiratory tract infection | Altered hematopoiesis, pernicious anaemia |
-| Respiratory depression on CO2 drive | Table 22.2: bone-marrow suppression, neurologic dysfunction on prolonged use *(TPD p252)* |
+| Respiratory depression on CO2 drive | Table 22.2: bone-marrow suppression, neurologic dysfunction on prolonged use *(TPD4 p285)* |
 | Pregnancy - spontaneous abortion | - |
 | Diffusion hypoxia | - |
 
-### Controlling Exposure in the Office (ADA councils) *(TPD p245)*
+### Controlling Exposure in the Office (ADA councils) *(TPD4 p278)*
 | Area | Recommendation |
 | :--- | :--- |
 | **Equipment** | Properly installed delivery system; scavenging with visible accurate flowmeter; vacuum pump up to **45 liters of air per minute** per work station; variety of mask sizes |
@@ -18057,12 +18078,12 @@ At the end, nitrous oxide escapes into the alveoli so rapidly that the oxygen pr
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **0.47** blood gas coefficient; **750 psi**; **30:70** *(TPD p243)*.
-* Oxygen **2-3 minutes before, 5 minutes after** *(TPD p243)*.
+* **0.47** blood gas coefficient; **750 psi**; **30:70** *(TPD4 p276)*.
+* Oxygen **2-3 minutes before, 5 minutes after** *(TPD4 p276)*.
 * Planes: **5-25, 25-45, 45-65, 65-85%** *(TOP p165-166)*.
-* **Catch question:** why can nitrous oxide not give full anesthesia alone? MAC is above one atmosphere *(TPD p243)*.
+* **Catch question:** why can nitrous oxide not give full anesthesia alone? MAC is above one atmosphere *(TPD4 p276)*.
 * **Catch question:** why no mouth prop? It masks the open mouth sign *(TOP p166)*.
-* **Catch question:** why is it safe in liver disease? It is not biotransformed in the body *(TPD p246)*.
+* **Catch question:** why is it safe in liver disease? It is not biotransformed in the body *(TPD4 p279)*.
 
 
 #### 7. Must-Draw Diagram: Concentration Scale and Administration Curve
@@ -18101,22 +18122,22 @@ Draw a **vertical or horizontal scale of nitrous oxide concentration** with the 
 
 
 ### High-Yield Viva Voce Pearls
-- Ideal concentration of nitrous oxide? (Answer: 30% nitrous oxide and 70% oxygen [TPD p253].)
-- Blood gas coefficient of nitrous oxide? (Answer: 0.47 [TPD p243].)
-- At what pressure is it stored? (Answer: 750 psi [TPD p243].)
-- Why is full anesthesia impossible with it? (Answer: MAC exceeds one atmosphere [TPD p243].)
-- Contraindications in TPD? (Answer: Poor attenders, very young or precooperative children, cold, tonsillitis, nasal blockage, first trimester of pregnancy [TPD p243].)
-- What is diffusion hypoxia? (Answer: Rapid escape of nitrous oxide into the alveoli dilutes oxygen at the end of sedation [TPD p245].)
-- How is it prevented? (Answer: Oxygen for 3 to 5 minutes [TPD p245].)
+- Ideal concentration of nitrous oxide? (Answer: 30% nitrous oxide and 70% oxygen [TPD4 p286].)
+- Blood gas coefficient of nitrous oxide? (Answer: 0.47 [TPD4 p276].)
+- At what pressure is it stored? (Answer: 750 psi [TPD4 p276].)
+- Why is full anesthesia impossible with it? (Answer: MAC exceeds one atmosphere [TPD4 p276].)
+- Contraindications in TPD4? (Answer: Poor attenders, very young or precooperative children, cold, tonsillitis, nasal blockage, first trimester of pregnancy [TPD4 p276].)
+- What is diffusion hypoxia? (Answer: Rapid escape of nitrous oxide into the alveoli dilutes oxygen at the end of sedation [TPD4 p278].)
+- How is it prevented? (Answer: Oxygen for 3 to 5 minutes [TPD4 p278].)
 - Give Roberts' triad. (Answer: Titrated low to moderate nitrous oxide, semi-hypnotic suggestion, equipment that cannot deliver 100% nitrous oxide [TOP p165].)
 - Concentration in plane II? (Answer: 25-45% [TOP p165].)
 - What is the open mouth sign? (Answer: The patient keeps his mouth open by himself; so no mouth props [TOP p166].)
 - Who subdivided plane III? (Answer: Federmesser, into three planes [TOP p166].)
 - What to do if the plane is too deep? (Answer: Let him breathe room air, lighter in 15-20 seconds, or reduce to 10-15% N2O [TOP p166].)
-- Effect on vitamin B12? (Answer: Activity depressed, impairing nucleic acid synthesis: RNA in TPD p245, DNA in TOP p166.)
-- Which test shows psychomotor effect? (Answer: Bender Visual Motor Gestalt Test [TPD p245].)
-- Vacuum pump capacity for scavenging? (Answer: Up to 45 liters of air per minute per work station [TPD p245].)
-- Why is it safe in hepatic disease? (Answer: Not biotransformed anywhere in the body [TPD p246].)
+- Effect on vitamin B12? (Answer: Activity depressed, impairing nucleic acid synthesis: RNA in TPD4 p278, DNA in TOP p166.)
+- Which test shows psychomotor effect? (Answer: Bender Visual Motor Gestalt Test [TPD4 p277].)
+- Vacuum pump capacity for scavenging? (Answer: Up to 45 liters of air per minute per work station [TPD4 p278].)
+- Why is it safe in hepatic disease? (Answer: Not biotransformed anywhere in the body [TPD4 p279].)
 
 
 ---
@@ -18126,13 +18147,13 @@ Draw a **vertical or horizontal scale of nitrous oxide concentration** with the 
 **Category:** Behaviour Management | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
 
 ### High-Yield Key Points
-- Midazolam is the drug of choice in children; oral route most preferred, intranasal most effective (TPD p253).
-- Oral midazolam 0.5 to 0.75 mg/kg, 20 to 30 min before as mixture; intranasal 0.2 to 0.4 mg/kg; rectal 0.3 to 0.4 mg/kg, maximum 10 mg (TPD p247-248).
-- Chloral hydrate 50 mg/kg (range 40 to 60), onset 30 to 45 min, duration 2 to 5 h (TPD p248).
-- Fentanyl is 100 times more potent than morphine; meperidine one-tenth as potent (TPD p246).
-- Ketamine IV 1 mg/kg: dissociative anesthesia in 2 minutes for 15 to 30 minutes (TPD p249).
-- Propofol: 2,6 di-isopropophenol, 'milk of amnesia', narrow margin of safety (TPD p248).
-- Dexmedetomidine: highly selective alpha-2 agonist, 0.2 to 0.7 mcg/kg/h IV (TPD p248-249).
+- Midazolam is the drug of choice in children; oral route most preferred, intranasal most effective (TPD4 p286).
+- Oral midazolam 0.5 to 0.75 mg/kg, 20 to 30 min before as mixture; intranasal 0.2 to 0.4 mg/kg; rectal 0.3 to 0.4 mg/kg, maximum 10 mg (TPD4 p280-281).
+- Chloral hydrate 50 mg/kg (range 40 to 60), onset 30 to 45 min, duration 2 to 5 h (TPD4 p281).
+- Fentanyl is 100 times more potent than morphine; meperidine one-tenth as potent (TPD4 p279).
+- Ketamine IV 1 mg/kg: dissociative anesthesia in 2 minutes for 15 to 30 minutes (TPD4 p282).
+- Propofol: 2,6 di-isopropophenol, 'milk of amnesia', narrow margin of safety (TPD4 p281).
+- Dexmedetomidine: highly selective alpha-2 agonist, 0.2 to 0.7 mcg/kg/h IV (TPD4 p281-282).
 
 > [!TIP]
 > **Clinical Pearl:** Midazolam gives sedation and amnesia but no pain relief; the angry, restless child after midazolam is a paradoxical reaction (Angry Child Syndrome), not misbehavior.
@@ -18146,11 +18167,11 @@ Draw a **vertical or horizontal scale of nitrous oxide concentration** with the 
 #### 1. Likely Exam Questions & Classification
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe the drugs used for conscious sedation. (*TPD questionnaire, p254*)
-* **Short Notes (5 Marks each):** (a) Midazolam sedation (*TPD p254*); (b) Ketamine (*TPD p254*); (c) Chloral hydrate; (d) Propofol.
+* **Long Essay (15 Marks):** Describe the drugs used for conscious sedation. (*TPD4 questionnaire, p287*)
+* **Short Notes (5 Marks each):** (a) Midazolam sedation (*TPD4 p287*); (b) Ketamine (*TPD4 p287*); (c) Chloral hydrate; (d) Propofol.
 * **Brief Answers (2 Marks each):** (1) Dissociative anesthesia; (2) Stiff chest syndrome; (3) Angry Child Syndrome; (4) Milk of amnesia; (5) Dose of oral midazolam.
 
-### Classification *(TPD p246-249)*
+### Classification *(TPD4 p279-282)*
 | Group | Drugs |
 | :--- | :--- |
 | **Opioids** | Morphine, meperidine, fentanyl |
@@ -18163,7 +18184,7 @@ Draw a **vertical or horizontal scale of nitrous oxide concentration** with the 
 
 #### 2. Opioids
 
-All opioids produce **sedation and analgesia** and can cause **respiratory depression** *(TPD p246)*.
+All opioids produce **sedation and analgesia** and can cause **respiratory depression** *(TPD4 p279)*.
 
 | Drug | Onset | Peak | Duration | Points |
 | :--- | :--- | :--- | :--- | :--- |
@@ -18171,19 +18192,19 @@ All opioids produce **sedation and analgesia** and can cause **respiratory depre
 | **Meperidine (Demerol)** | 3 to 4 min IV; 10 to 15 min IM | 15 min IV; 45 min IM | 2 to 4 h | One-tenth as potent as morphine; synthetic, atropine-like; large doses - tachycardia, tremors, twitching, seizures |
 | **Fentanyl (Sublimaze)** | 30 s IV; 5 to 10 min IM | 10 min IV; 30 to 45 min IM | 30 to 60 min | 100 times more potent than morphine; no histamine release; suppresses stress response; **stiff chest syndrome** at 2 to 10 microgram/kg or higher given rapidly IV; blunts response to hypoxia and hypercarbia |
 
-*(TPD p246; the text and Table 22.2 give slightly different onset and peak times - see the table in section 6.)*
+*(TPD4 p279; the text and Table 22.2 give slightly different onset and peak times - see the table in section 6.)*
 
 
 #### 3. Benzodiazepines
 
-Most commonly used for moderate sedation; amnesic, anxiolytic, anticonvulsive and hypnotic *(TPD p246)*.
+Most commonly used for moderate sedation; amnesic, anxiolytic, anticonvulsive and hypnotic *(TPD4 p279)*.
 
-### Diazepam and Lorazepam *(TPD p246-247)*
+### Diazepam and Lorazepam *(TPD4 p279-280)*
 * Similar profiles; lorazepam is about **5 times as potent** as diazepam.
 * Diazepam: mild reductions in blood pressure, cardiac output and peripheral resistance. Prolonged action - may not suit outpatient procedures.
 
-### Midazolam (Versed) *(TPD p247)*
-* Generally reserved for anxious adolescents or adults in the general description; may cause **disinhibition** rather than sedation in children. Points to remember, however, call it the **best drug of choice for children** *(TPD p253)*.
+### Midazolam (Versed) *(TPD4 p280)*
+* Generally reserved for anxious adolescents or adults in the general description; may cause **disinhibition** rather than sedation in children. Points to remember, however, call it the **best drug of choice for children** *(TPD4 p286)*.
 * High lipophilicity at physiological pH, very high clearance: rapid onset and speedy recovery. Oral peak plasma level within 20 min, rectal about 10 min; effect wears off after 45 min; elimination half time 2 h (1.75 h in the oral section).
 * Short acting anxiolytic for **short procedures only**; enhances **anterograde amnesia**.
 
@@ -18197,14 +18218,14 @@ Most commonly used for moderate sedation; amnesic, anxiolytic, anticonvulsive an
 
 #### 4. Barbiturates and Chloral Hydrate
 
-**Barbiturates** depress the CNS at the **GABA receptor**; primarily for deep sedation; hypotension and dose-related respiratory depression; paradoxical excitation at low doses *(TPD p248)*.
+**Barbiturates** depress the CNS at the **GABA receptor**; primarily for deep sedation; hypotension and dose-related respiratory depression; paradoxical excitation at low doses *(TPD4 p281)*.
 
 | Drug | Dose | Action | Points |
 | :--- | :--- | :--- | :--- |
 | **Methohexital** | IV 0.75 to 1 mg/kg | Sleep-like state within 1 min; wakes within 10 min | Ultra-short acting; IM, oral, rectal possible; **not reversible**; no analgesia, may potentiate pain; heightened airway reflexes, myocardial depression |
 | **Pentobarbital** | 2.5 mg/kg | Deep sedation within 5 min, lasts 30 to 60 min | Short acting; nonpainful diagnostic studies; hypoxia, hypotension |
 
-### Chloral Hydrate *(TPD p248)*
+### Chloral Hydrate *(TPD4 p281)*
 * Chlorinated derivative of **ethyl alcohol**; anesthetic at high doses; easy oral administration, low incidence of adverse effects.
 * **Dose 50 mg/kg (40 to 60 mg/kg)**; TOP: maximum 1500 mg, not below 6 years *(TOP p162)*.
 * Onset **30 to 45 min**, duration 2 to 5 h, elimination half-life about 8 h; weak analgesic (TOP: no analgesia).
@@ -18218,21 +18239,21 @@ Most commonly used for moderate sedation; amnesic, anxiolytic, anticonvulsive an
 | Drug | Nature | Dose and action | Points |
 | :--- | :--- | :--- | :--- |
 | **Propofol (Diprivan)** | 2,6 di-isopropophenol; "milk of amnesia" | See section 6 | Sedative dose close to anesthetic dose; Veerkamp et al. 1997 - extractions in nursing bottle caries, given by an anesthetist; further evidence needed; overdose deaths reported |
-| **Dexmedetomidine (Precedex)** | S-enantiomer of medetomidine; selective, potent alpha-2 adrenergic agonist | IV **0.2 to 0.7 mcg/kg/h** | Sedative, analgesic, anxiolytic; patient arousable, talks, then returns to sleep; respiration maintained |
+| **Dexmedetomidine (Precedex)** | S-enantiomer of medetomidine; selective, potent alpha-2 adrenergic agonist with a short duration of action | IV **0.2 to 0.7 mcg/kg/h** | Sedative, analgesic, anxiolytic; patient arousable, talks, then returns to sleep; respiration maintained |
 | **Ketamine** | Phencyclidine derivative; first synthesized by Calvin Stevens (Parke-Davis); FDA approval 1970 | IV **1 mg/kg**: sedation in 2 min, lasts 15 to 30 min | **Dissociative anesthesia** between cortical and limbic systems; nystagmus, blank stare; cardiovascular stability, muscle tone and airway reflexes kept |
 
-*(TPD p248-249)*
+*(TPD4 p281-282)*
 
-**Disadvantages of ketamine:** raised intracranial and intraocular pressure, hypertension, tachycardia, postemergence delirium (vivid nightmares); chronic use - cognitive and memory problems; recreational abuse *(TPD p249)*.
+**Disadvantages of ketamine:** raised intracranial and intraocular pressure, hypertension, tachycardia, postemergence delirium (vivid nightmares); chronic use - cognitive and memory problems; recreational abuse *(TPD4 p282)*.
 
 
 #### 6. Table 22.2: Summary of IV Drugs
 
-*(TPD Reference, p250-252; IV doses for adults 16-64 years, with the elderly/debilitated dose after it)*
+*(TPD4 Reference, p283-285; IV doses for adults 16-64 years, with the elderly/debilitated dose after it)*
 
 | Drug and mechanism | Dose | Onset / peak / duration | Adverse reactions and comments |
 | :--- | :--- | :--- | :--- |
-| **Midazolam** - GABA receptor | 0.05 mg/kg every 2-3 min to effect, printed max 2 mg/kg (1-3 mg increments, average total 5 mg). Elderly, COPD, CHF: 0.02 mg/kg every 2-3 min, max 0.2 mg/kg (0.5-1 mg increments) | 1-3 min / 5-7 min / 20-30 min | Respiratory and cardiovascular depression, ataxia, dizziness, hypotension, bradycardia, blurred vision, paradoxical agitation. Often the most satisfactory benzodiazepine for periprocedure sedation; with an opioid reduce dose by 25-50% |
+| **Midazolam** - GABA receptor | 0.05 mg/kg every 2-3 min to effect, printed max 2 mg/kg (1-3 mg increments, average total 5 mg). Elderly, COPD, CHF: 0.02 mg/kg every 2-3 min, max 0.2 mg/kg (0.5-1 mg increments) | 1-3 min / 5-7 min / 20-30 min | Respiratory and cardiovascular depression, ataxia, dizziness, hypotension, bradycardia, blurred vision, paradoxical agitation. Often the most satisfactory benzodiazepine for preprocedural sedation; with an opioid reduce dose by 25-50% |
 | **Lorazepam** - GABA | 0.02-0.05 mg/kg every 3-4 min, max 4 mg (1-2 mg increments). Elderly: 0.02 mg/kg, max 4 mg (0.5-1 mg) | 3-7 min / 10-20 min / 6-8 h | As midazolam; dysphoria and confusion at upper doses; limited utility for procedures |
 | **Diazepam** - GABA | 5 mg every 5 min, max 20 mg. Elderly, COPD: 2.5 mg every 5 min, max 10 mg | 1-5 min / - / 1-8 h | Long half-life, active metabolites; useful for longer procedures; caution in elderly |
 | **Fentanyl** - opioid receptor | 0.5-1 mcg/kg in 25-50 mcg increments, max 250 mcg. Elderly: 25 mcg increments, max 100 mcg | 1-2 min / 10-15 min / 30-60 min | Hypotension, bradycardia, respiratory depression, nausea, vomiting, constipation, biliary spasm, rash; often the most satisfactory opioid; less histamine release |
@@ -18245,7 +18266,8 @@ Most commonly used for moderate sedation; amnesic, anxiolytic, anticonvulsive an
 | **Methohexital** - barbiturate, GABA | 1 mg/kg, max 2 mg/kg. Elderly: 0.5-1 mg/kg, max 2 mg/kg | 1-3 min / - / 10-15 min | As thiopental; ultra-short for short procedures; no analgesia |
 | **Nitrous oxide** - general CNS depressant, opioid receptors | 25-50% with oxygen by nasal mask | 2-5 min | Avoid in pregnancy; marrow suppression, neurologic dysfunction with prolonged use; care in vitamin B12 deficiency |
 
-**More comments from the table** *(TPD p250-252)*
+**More comments from the table** *(TPD4 p283-285)*
+
 * All benzodiazepines: combine with an opioid for painful procedures, but **reduce the dose by 25-50%**; opioids with benzodiazepines - reduced initial doses of each.
 * Lorazepam: slower onset and longer action than midazolam. Diazepam: highly variable duration; useful for longer procedures such as HBO treatment.
 * Fentanyl: less hypotension and rash than morphine. Meperidine: metabolite accumulation when renal function is reduced.
@@ -18257,17 +18279,25 @@ Most commonly used for moderate sedation; amnesic, anxiolytic, anticonvulsive an
 **Reversal column:** benzodiazepines - flumazenil 0.2 mg over 15 seconds, may repeat at 1 min; opioids - naloxone 0.4 mg, then 0.1-0.2 mg every 2-3 min. None is given for the others.
 
 
-#### 7. High-Yield Viva Pearls & Rapid Review
+#### 7. Research on Midazolam
 
-* Midazolam: oral **0.5-0.75**, nasal **0.2-0.4**, rectal **0.3-0.4 mg/kg** *(TPD p247-248)*.
-* Chloral hydrate **50 mg/kg**; avoid in heart, renal, hepatic disease *(TPD p248)*.
-* **Angry Child Syndrome** - IV midazolam; **stiff chest syndrome** - fentanyl; **milk of amnesia** - propofol *(TPD p246-248)*.
-* **Catch question:** which sedative drug gives analgesia as well and keeps airway reflexes? Ketamine *(TPD p249, p251)*.
-* **Catch question:** which barbiturate wears off in 10 minutes? Methohexital *(TPD p248)*.
-* **Catch question:** which drug needs a check for egg allergy? Propofol *(TPD p251)*.
+*(TPD4 Reference, p286; new in the 4th edition)*
+
+* **Oral midazolam versus oral ketamine** (Damle et al.): midazolam was better tolerated and accepted by both child and parents, with negligible side effects.
+* **Buccal versus oral midazolam** (Tavassoli-Hojjati et al.): the buccal route may be safely and efficiently used in pediatric dental patients. The chapter gives **no separate buccal dose**.
 
 
-#### 8. Must-Draw Diagram: Midazolam Dose Card
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* Midazolam: oral **0.5-0.75**, nasal **0.2-0.4**, rectal **0.3-0.4 mg/kg** *(TPD4 p280-281)*.
+* Chloral hydrate **50 mg/kg**; avoid in heart, renal, hepatic disease *(TPD4 p281)*.
+* **Angry Child Syndrome** - IV midazolam; **stiff chest syndrome** - fentanyl; **milk of amnesia** - propofol *(TPD4 p279-281)*.
+* **Catch question:** which sedative drug gives analgesia as well and keeps airway reflexes? Ketamine *(TPD4 p282, p284)*.
+* **Catch question:** which barbiturate wears off in 10 minutes? Methohexital *(TPD4 p281)*.
+* **Catch question:** which drug needs a check for egg allergy? Propofol *(TPD4 p284)*.
+
+
+#### 9. Must-Draw Diagram: Midazolam Dose Card
 
 Draw a **dose card**: three routes of midazolam with dose and timing, and a bar chart of the durations of the main drugs. View the vector diagram in the **Diagrams & Spotters** tab.
 
@@ -18300,21 +18330,23 @@ Draw a **dose card**: three routes of midazolam with dose and timing, and a bar 
 
 
 ### High-Yield Viva Voce Pearls
-- Drug of choice for sedation in children? (Answer: Midazolam [TPD p253].)
-- Dose of oral midazolam? (Answer: 0.5 to 0.75 mg/kg [TPD p247].)
-- Dose of intranasal midazolam? (Answer: 0.2 to 0.4 mg/kg [TPD p247].)
-- Rectal midazolam dose and maximum? (Answer: 0.3 to 0.4 mg/kg, maximum 10 mg, for children under 25 kg [TPD p248].)
-- What is Angry Child Syndrome? (Answer: Paradoxical excitement after IV midazolam [TPD p247].)
-- Dose of chloral hydrate? (Answer: 50 mg/kg, range 40 to 60 mg/kg [TPD p248].)
-- Contraindications of chloral hydrate? (Answer: Heart disease, renal or hepatic impairment [TPD p248].)
-- What is stiff chest syndrome? (Answer: Skeletal muscle rigidity after rapid IV fentanyl [TPD p246].)
-- How potent is fentanyl? (Answer: 100 times morphine [TPD p246].)
-- What is dissociative anesthesia? (Answer: Dissociation between the cortical and limbic systems, produced by ketamine [TPD p249].)
-- Eye sign of ketamine? (Answer: Nystagmus with a blank stare [TPD p249].)
-- Chemical name of propofol? (Answer: 2,6 di-isopropophenol [TPD p248].)
-- Mechanism of dexmedetomidine? (Answer: Highly selective alpha-2 adrenergic agonist [TPD p248].)
-- Lorazepam versus diazepam potency? (Answer: Lorazepam about 5 times as potent [TPD p246].)
-- Which barbiturate is ultra-short acting? (Answer: Methohexital [TPD p248].)
+- Drug of choice for sedation in children? (Answer: Midazolam [TPD4 p286].)
+- Dose of oral midazolam? (Answer: 0.5 to 0.75 mg/kg [TPD4 p280].)
+- Dose of intranasal midazolam? (Answer: 0.2 to 0.4 mg/kg [TPD4 p280].)
+- Rectal midazolam dose and maximum? (Answer: 0.3 to 0.4 mg/kg, maximum 10 mg, for children under 25 kg [TPD4 p281].)
+- What is Angry Child Syndrome? (Answer: Paradoxical excitement after IV midazolam [TPD4 p280].)
+- Dose of chloral hydrate? (Answer: 50 mg/kg, range 40 to 60 mg/kg [TPD4 p281].)
+- Contraindications of chloral hydrate? (Answer: Heart disease, renal or hepatic impairment [TPD4 p281].)
+- What is stiff chest syndrome? (Answer: Skeletal muscle rigidity after rapid IV fentanyl [TPD4 p279].)
+- How potent is fentanyl? (Answer: 100 times morphine [TPD4 p279].)
+- What is dissociative anesthesia? (Answer: Dissociation between the cortical and limbic systems, produced by ketamine [TPD4 p282].)
+- Eye sign of ketamine? (Answer: Nystagmus with a blank stare [TPD4 p282].)
+- Chemical name of propofol? (Answer: 2,6 di-isopropophenol [TPD4 p281].)
+- Mechanism of dexmedetomidine? (Answer: Highly selective alpha-2 adrenergic agonist [TPD4 p281].)
+- Lorazepam versus diazepam potency? (Answer: Lorazepam about 5 times as potent [TPD4 p279].)
+- Which barbiturate is ultra-short acting? (Answer: Methohexital [TPD4 p281].)
+- Oral midazolam or oral ketamine: which was better accepted? (Answer: Midazolam, with negligible side effects - Damle et al. [TPD4 p286].)
+- Which midazolam route was found comparable to oral? (Answer: Buccal - safe and efficient, Tavassoli-Hojjati et al. [TPD4 p286].)
 
 
 ---
@@ -18324,12 +18356,12 @@ Draw a **dose card**: three routes of midazolam with dose and timing, and a bar 
 **Category:** Behaviour Management | **Standard:** Short Note Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- Flumazenil reverses benzodiazepines: 0.01 mg/kg, may be repeated 4 times (TPD p249).
-- Naloxone reverses opioids: 0.1 mg/kg under 20 kg, 2 mg over 20 kg; IV preferred (TPD p249).
-- Airway obstruction is the most common complication of moderate sedation (TPD p249).
-- Hypercarbia: PaCO2 above 44 mm Hg; hypoxemia: PaO2 below 60 mm Hg or SpO2 below 90 percent (TPD p249).
-- Anaphylaxis: stop the drug, 100 percent oxygen, secure airway, fluids, epinephrine, antihistamines (TPD p253).
-- Nausea and vomiting is the leading cause of unexpected hospital admission (TPD p253).
+- Flumazenil reverses benzodiazepines: 0.01 mg/kg, may be repeated 4 times (TPD4 p282).
+- Naloxone reverses opioids: 0.1 mg/kg under 20 kg, 2 mg over 20 kg; IV preferred (TPD4 p282).
+- Airway obstruction is the most common complication of moderate sedation (TPD4 p282).
+- Hypercarbia: PaCO2 above 44 mm Hg; hypoxemia: PaO2 below 60 mm Hg or SpO2 below 90 percent (TPD4 p282).
+- Anaphylaxis: stop the drug, 100 percent oxygen, secure airway, fluids, epinephrine, antihistamines (TPD4 p286).
+- Nausea and vomiting is the leading cause of unexpected hospital admission (TPD4 p286).
 
 > [!TIP]
 > **Clinical Pearl:** Snoring in a sedated child is not sleep, it is airway obstruction: head tilt, chin lift or jaw thrust first, and no more drug.
@@ -18343,28 +18375,28 @@ Draw a **dose card**: three routes of midazolam with dose and timing, and a bar 
 #### 1. Likely Exam Questions & Reversal Agents
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What are the complications of sedation? Describe their management. (*TPD questionnaire, p254*)
-* **Short Notes (5 Marks each):** (a) Reversal agents for benzodiazepines and opioids (*TPD p254*); (b) Airway obstruction during sedation; (c) Aspiration.
+* **Long Essay (15 Marks):** What are the complications of sedation? Describe their management. (*TPD4 questionnaire, p287*)
+* **Short Notes (5 Marks each):** (a) Reversal agents for benzodiazepines and opioids (*TPD4 p287*); (b) Airway obstruction during sedation; (c) Aspiration.
 * **Brief Answers (2 Marks each):** (1) Flumazenil; (2) Naloxone; (3) Hypercarbia; (4) Resedation.
 
-### Reversal Agents *(TPD p249)*
+### Reversal Agents *(TPD4 p282)*
 | Point | Flumazenil | Naloxone (Narcan) |
 | :--- | :--- | :--- |
 | Reverses | **Benzodiazepines** | **Opioids** |
 | Child dose | **0.01 mg/kg**, may be repeated 4 times | **0.1 mg/kg under 20 kg; 2 mg over 20 kg** |
-| Dose in Table 22.2 | 0.2 mg over 15 seconds, repeat at 1 min as needed *(TPD p250)* | 0.4 mg, then 0.1-0.2 mg every 2-3 min *(TPD p250)* |
+| Dose in Table 22.2 | 0.2 mg over 15 seconds, repeat at 1 min as needed *(TPD4 p283)* | 0.4 mg, then 0.1-0.2 mg every 2-3 min *(TPD4 p283)* |
 | Route | IV (Table 22.2) | IV preferred; IM, SC possible; titrate slowly |
 | Preparation | - | 0.4 mg/cc; the neonatal preparation (0.02 mg, unit printed "mg/kg") is not recommended |
 | Caution | **Resedation** is rare; more doses may be needed | Abrupt effect, child disturbed on waking; nausea most common |
 
-Keep flumazenil immediately available whenever a benzodiazepine is used *(TPD p249)*.
+Keep flumazenil immediately available whenever a benzodiazepine is used *(TPD4 p282)*.
 
 
 #### 2. Complications: List and Recognition
 
-Every practitioner must be able to **recognize a patient in respiratory distress and rescue** that patient *(TPD p249)*.
+Every practitioner must be able to **recognize a patient in respiratory distress and rescue** that patient *(TPD4 p282)*.
 
-### Major Complications *(TPD p249)*
+### Major Complications *(TPD4 p282)*
 1. Ineffective ventilation from respiratory depression - hypoxia and hypercarbia.
 2. Cardiovascular problems, including hypotension.
 3. Drug overdose or reaction (anaphylaxis or anaphylactoid reactions).
@@ -18381,7 +18413,7 @@ Every practitioner must be able to **recognize a patient in respiratory distress
 
 #### 3. Management of Each Complication
 
-*(TPD p249-253)*
+*(TPD4 p282-286)*
 
 | Complication | Signs / risk factors | Management |
 | :--- | :--- | :--- |
@@ -18393,11 +18425,11 @@ Every practitioner must be able to **recognize a patient in respiratory distress
 
 #### 4. High-Yield Viva Pearls & Rapid Review
 
-* **Flumazenil 0.01 mg/kg x 4; naloxone 0.1 mg/kg** *(TPD p249)*.
-* **44, 60, 90**: PaCO2 above 44, PaO2 below 60, SpO2 below 90 *(TPD p249)*.
-* **Catch question:** reversal of methohexital? None - it is not reversible *(TPD p248)*.
-* **Catch question:** child asleep again after flumazenil? Resedation - repeat the dose *(TPD p249)*.
-* **Catch question:** commonest reason for unexpected admission? Nausea and vomiting *(TPD p253)*.
+* **Flumazenil 0.01 mg/kg x 4; naloxone 0.1 mg/kg** *(TPD4 p282)*.
+* **44, 60, 90**: PaCO2 above 44, PaO2 below 60, SpO2 below 90 *(TPD4 p282)*.
+* **Catch question:** reversal of methohexital? None - it is not reversible *(TPD4 p281)*.
+* **Catch question:** child asleep again after flumazenil? Resedation - repeat the dose *(TPD4 p282)*.
+* **Catch question:** commonest reason for unexpected admission? Nausea and vomiting *(TPD4 p286)*.
 
 
 #### 5. Must-Draw Diagram: Airway Obstruction Ladder
@@ -18421,19 +18453,19 @@ Draw a **five-step rescue ladder** from repositioning to intubation, with the re
 
 
 ### High-Yield Viva Voce Pearls
-- Reversal agent for midazolam? (Answer: Flumazenil [TPD p249].)
-- Dose of flumazenil? (Answer: 0.01 mg/kg, may be repeated 4 times [TPD p249].)
-- Reversal agent for opioids? (Answer: Naloxone [TPD p249].)
-- Naloxone dose in children? (Answer: 0.1 mg/kg under 20 kg, 2 mg over 20 kg [TPD p249].)
-- Most common side effect of naloxone? (Answer: Nausea [TPD p249].)
-- Commonest complication of moderate sedation? (Answer: Airway obstruction [TPD p249].)
-- Signs of airway obstruction? (Answer: Stridor or snoring, rocking chest movements, absent breath sounds, hypoxemia, hypercarbia [TPD p249].)
-- Define hypercarbia. (Answer: PaCO2 greater than 44 mm Hg [TPD p249].)
-- Define hypoxemia. (Answer: PaO2 less than 60 mm Hg or SpO2 less than 90 percent [TPD p249].)
-- First step in airway obstruction? (Answer: Reposition with head tilt, chin lift or jaw thrust [TPD p249-253].)
-- Treatment of anaphylaxis? (Answer: Stop drug, 100 percent oxygen, secure airway, fluids, epinephrine, antihistamines [TPD p253].)
-- Risk factors for aspiration? (Answer: Inadequate fasting, diabetes, pregnancy, obesity, altered consciousness [TPD p253].)
-- Pediatric metoclopramide dose? (Answer: 0.15 mg/kg IV [TPD p253].)
+- Reversal agent for midazolam? (Answer: Flumazenil [TPD4 p282].)
+- Dose of flumazenil? (Answer: 0.01 mg/kg, may be repeated 4 times [TPD4 p282].)
+- Reversal agent for opioids? (Answer: Naloxone [TPD4 p282].)
+- Naloxone dose in children? (Answer: 0.1 mg/kg under 20 kg, 2 mg over 20 kg [TPD4 p282].)
+- Most common side effect of naloxone? (Answer: Nausea [TPD4 p282].)
+- Commonest complication of moderate sedation? (Answer: Airway obstruction [TPD4 p282].)
+- Signs of airway obstruction? (Answer: Stridor or snoring, rocking chest movements, absent breath sounds, hypoxemia, hypercarbia [TPD4 p282].)
+- Define hypercarbia. (Answer: PaCO2 greater than 44 mm Hg [TPD4 p282].)
+- Define hypoxemia. (Answer: PaO2 less than 60 mm Hg or SpO2 less than 90 percent [TPD4 p282].)
+- First step in airway obstruction? (Answer: Reposition with head tilt, chin lift or jaw thrust [TPD4 p282-286].)
+- Treatment of anaphylaxis? (Answer: Stop drug, 100 percent oxygen, secure airway, fluids, epinephrine, antihistamines [TPD4 p286].)
+- Risk factors for aspiration? (Answer: Inadequate fasting, diabetes, pregnancy, obesity, altered consciousness [TPD4 p286].)
+- Pediatric metoclopramide dose? (Answer: 0.15 mg/kg IV [TPD4 p286].)
 
 
 ---
@@ -18444,7 +18476,7 @@ Draw a **five-step rescue ladder** from repositioning to intubation, with the re
 
 ### High-Yield Key Points
 - General anesthesia is a last resort, in a single sitting (TOP p167).
-- Chairside (day care) anesthesia: ASA I or II only (TOP p167; TPD p253).
+- Chairside (day care) anesthesia: ASA I or II only (TOP p167; TPD4 p286).
 - Reasons for GA (1995 study): handicapped 39.14%, far or no repeat visits 37.40%, uncooperative 23.48% (TOP p167).
 - Health assessment within 2 weeks before the procedure (TOP p168).
 - Premedication: atropine 0.02 mg/kg IV at anesthesia or IM 30 minutes before (Steward 1983, TOP p170).
@@ -18464,10 +18496,10 @@ Draw a **five-step rescue ladder** from repositioning to intubation, with the re
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Enumerate the indications for general anesthesia in children. Describe preanesthetic evaluation and premedication. (*TOP p174*)
-* **Short Notes (5 Marks each):** (a) Drugs used for premedication (*TPD p254; TOP p174*); (b) Pediatric considerations for general anesthesia (*TOP p174*); (c) Day care anesthesia; (d) Conscious sedation versus general anesthesia.
+* **Short Notes (5 Marks each):** (a) Drugs used for premedication (*TPD4 p287; TOP p174*); (b) Pediatric considerations for general anesthesia (*TOP p174*); (c) Day care anesthesia; (d) Conscious sedation versus general anesthesia.
 * **Brief Answers (2 Marks each):** (1) Absolute contraindications of thiopental (*TOP p174*); (2) STATICS; (3) Preoxygenation; (4) NPO instructions; (5) Mallampati classification.
 
-[NOTE] This topic is from TOP Reference 4.4. TPD Reference has a separate chapter on general anesthesia (Ch 68), covered in a later batch of this portal.
+[NOTE] This topic is from TOP Reference 4.4. TPD4 Reference has a separate chapter on general anesthesia (Ch 68), covered in a later batch of this portal.
 
 ### Indications *(TOP p167)*
 1. Patients with certain physical, mental or medically compromising condition.
@@ -18540,6 +18572,7 @@ Documentation guidelines: American Association of Pediatric Dentistry, 1985 (nam
 * **With a systemic background:** subacute bacterial endocarditis - antibiotic prophylaxis; abscess - antibiotic therapy *(TOP p170)*.
 
 **Objectives in a normal child** *(TOP p170)*
+
 1. Block unwanted autonomic reflexes.
 2. Prevent excessive secretions.
 3. Produce sedation and allay anxiety.
@@ -81654,7 +81687,7 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Trauma, new in the 4th edition: Fried and Erickson 1995 (primary teeth, Classes I to VI); Spinas 2002 (crown lesions A to D, with b1, c1, d1 for pulp exposure) (TPD4 p810).
 - Avulsion: DCNA 1995 cut-offs 20 and 60 minutes; HBSS pH 7.2, 320 mOsm/kg; IADT storage order milk, HBSS, saliva, saline (TPD4 p824-826; IADT 2 p2).
 - Behavior management: Wright 1975; Frankl scale 1962 with Wright's symbols; tell-show-do, Addleston 1959; HOME, Jordan 1920, 3-6 years, not more than 20-30 s (TPD4 p247-264; TOP p146-159).
-- Sedation: nitrous oxide 30% with 70% oxygen, 100% oxygen 5 min after; oral midazolam 0.5-0.75 mg/kg; chloral hydrate 50 mg/kg; flumazenil 0.01 mg/kg; naloxone 0.1 mg/kg (TPD p243-253).
+- Sedation: nitrous oxide 30% with 70% oxygen, 100% oxygen 5 min after; oral midazolam 0.5-0.75 mg/kg; chloral hydrate 50 mg/kg; flumazenil 0.01 mg/kg; naloxone 0.1 mg/kg (TPD4 p276-286).
 - Special child: mental retardation - one instruction at a time; cerebral palsy - stabilize the head; autism - consistency; blind - feel-show-do; deaf - face the patient (TPD p255-259). Third molars erupt at 17-21, roots by 25 (TOP p176-177).
 - Caries: Newbrun 1989, Shafer 1993; Keyes and Jordan 1960; Orland 1954; Stephan and Miller 1944, critical pH 5.5, recovery 30-60 min; Miller 1889; Hopewood DMF 1.6 vs 10.7; Vipeholm 436 patients; Turku xylitol (TPD p466-479).
 - Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD p490-497; TOP p194-202).
@@ -81871,16 +81904,16 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | Key point | Key numbers | Source |
 | :--- | :--- | :--- | :--- |
-| **Levels** | Minimal, conscious, deep, general anesthesia | ADA 1993 (TOP), ADA 2012 (TPD) | TPD p237-238; TOP p161 |
+| **Levels** | Minimal, conscious, deep, general anesthesia | ADA 1993 (TOP), ADA 2012 (TPD4) | TPD4 p270-271; TOP p161 |
 | **Objectives** | Benett 1978 | 7 | TOP p164 |
-| **Fasting** | Clear liquids, breast milk, formula and light meal | 2, 4, 6 h | TPD p239 |
-| **Checklists** | SOAPME (sedation), STATICS (anesthesia) | - | TPD p239; TOP p171 |
-| **Nitrous oxide** | Blood gas coefficient 0.47, 750 psi, MAC above 1 atmosphere | 30:70; oxygen 2-3 min before, 5 min after | TPD p243 |
+| **Fasting** | Clear liquids, breast milk, formula and light meal | 2, 4, 6 h | TPD4 p272 |
+| **Checklists** | SOAPME (sedation), STATICS (anesthesia) | - | TPD4 p272; TOP p171 |
+| **Nitrous oxide** | Blood gas coefficient 0.47, 750 psi, MAC above 1 atmosphere | 30:70; oxygen 2-3 min before, 5 min after | TPD4 p276 |
 | **Planes** | I, II, III, IV | 5-25, 25-45, 45-65, 65-85% | TOP p165-166 |
-| **Midazolam** | Oral, intranasal, rectal | 0.5-0.75, 0.2-0.4, 0.3-0.4 mg/kg | TPD p247-248 |
-| **Chloral hydrate** | Not in heart, renal, hepatic disease | 50 mg/kg; max 1500 mg (TOP) | TPD p248; TOP p162 |
-| **Ketamine / fentanyl / propofol** | Dissociative / stiff chest / milk of amnesia | 1 mg/kg IV / 100 x morphine / egg allergy | TPD p246-251 |
-| **Reversal** | Flumazenil, naloxone | 0.01 mg/kg x 4; 0.1 mg/kg | TPD p249 |
+| **Midazolam** | Oral, intranasal, rectal | 0.5-0.75, 0.2-0.4, 0.3-0.4 mg/kg | TPD4 p280-281 |
+| **Chloral hydrate** | Not in heart, renal, hepatic disease | 50 mg/kg; max 1500 mg (TOP) | TPD4 p281; TOP p162 |
+| **Ketamine / fentanyl / propofol** | Dissociative / stiff chest / milk of amnesia | 1 mg/kg IV / 100 x morphine / egg allergy | TPD4 p279-284 |
+| **Reversal** | Flumazenil, naloxone | 0.01 mg/kg x 4; 0.1 mg/kg | TPD4 p282 |
 | **Premedication** | Atropine, glycopyrrolate | 0.02; 0.01 mg/kg | TOP p170 |
 
 
@@ -83446,9 +83479,9 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Who gave tell-show-do? (Answer: Addleston, 1959 [TPD4 p255; TOP p155].)
 - Frankl's four ratings? (Answer: Definitely negative, negative, positive, definitely positive [TPD4 p253].)
 - Longest duration of HOME? (Answer: 20-30 seconds [TOP p159].)
-- Ideal nitrous oxide concentration? (Answer: 30% with 70% oxygen [TPD p253].)
-- Dose of oral midazolam? (Answer: 0.5 to 0.75 mg/kg [TPD p247].)
-- Reversal agent for benzodiazepines? (Answer: Flumazenil 0.01 mg/kg [TPD p249].)
+- Ideal nitrous oxide concentration? (Answer: 30% with 70% oxygen [TPD4 p286].)
+- Dose of oral midazolam? (Answer: 0.5 to 0.75 mg/kg [TPD4 p280].)
+- Reversal agent for benzodiazepines? (Answer: Flumazenil 0.01 mg/kg [TPD4 p282].)
 - Who is a dentally handicapped person? (Answer: One in whom pain, infection or lack of functional dentition affects diet, growth or a major life activity [TPD p255].)
 - Rewards used in autism? (Answer: Sweet foods early, social rewards later [TPD p256].)
 - Emotional disorder specific to adolescence? (Answer: Acute identity confusion [TOP p178].)
