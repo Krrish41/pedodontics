@@ -3334,7 +3334,7 @@ def _ch46_molar(x, y, s=1.0, cut="", uid="a"):
 
 
 def _svg_ch46_principles():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="MINIMAL INTERVENTION: FOUR PRINCIPLES (TPD p566-567)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="MINIMAL INTERVENTION: FOUR PRINCIPLES (TPD4 p609-610)")]
     st = [("1. CONTROL", "reduce cariogenic flora", "chlorhexidine", "#f43f5e"), ("2. REMINERALIZE", "early lesions", "white spots heal", "#fbbf24"), ("3. MINIMAL SURGERY", "only if cavitated", "lesion decides shape", "#38bdf8"), ("4. REPAIR", "do not replace", "save the crown", "#34d399")]
     p.append(_panel(20, 48, 780, 176, "CLIMB IN THIS ORDER"))
     for i, (a, b, c, col) in enumerate(st):
@@ -3349,7 +3349,7 @@ def _svg_ch46_principles():
 
 
 def _svg_ch46_sites():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="SITES AND SIZES: MOUNT AND HUME (TPD p567-568)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="SITES AND SIZES: MOUNT AND HUME (TPD4 p610-611)")]
     p.append(_panel(20, 48, 780, 206, "THREE SITES"))
     p.append(_ch46_molar(150, 80, 0.8, "", "s1") + _ch46_molar(312, 80, 0.8, "", "s2"))
     p.append('<circle cx="230" cy="110" r="12" fill="#38bdf8"/><circle cx="311" cy="152" r="12" fill="#f43f5e"/><circle cx="172" cy="220" r="12" fill="#34d399"/>')
@@ -3368,7 +3368,7 @@ def _svg_ch46_sites():
 
 
 def _svg_ch46_proximal():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="THREE CONSERVATIVE PROXIMAL CAVITIES (TPD p569-570; TOP p318-320)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="THREE CONSERVATIVE PROXIMAL CAVITIES (TPD4 p612-613; TOP p318-320)")]
     d = [("TUNNEL", "#38bdf8", '<path d="M124 22 L150 26 L196 96 L186 116 L158 104 Z" fill="#38bdf8"/>', ["Ridge kept intact", "2 to 2.5 mm below ridge", "Enter from the fossa", "Glass ionomer"]),
          ("SLOT OR MINIBOX", "#fbbf24", '<path d="M150 10 H210 V122 H158 Q150 80 150 10 Z" fill="#38bdf8"/>', ["Through the ridge", "Deciduous teeth", "Leave the axial wall", "Glass ionomer or laminate"]),
          ("PROXIMAL APPROACH", "#34d399", '<path d="M206 74 H172 Q158 92 170 114 H206 Z" fill="#38bdf8"/>', ["Ridge not touched", "Adjacent tooth cut or missing", "Leave demineralized ring", "Radiopaque material"])]
@@ -3420,7 +3420,7 @@ def _svg_ch46_deep():
 
 
 def _svg_ch47_positions():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="ART: POSITIONS AND INSTRUMENTS (TPD p572-574)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="ART: POSITIONS AND INSTRUMENTS (TPD4 p614-616)")]
     p.append(_panel(20, 48, 385, 262, "SEEN FROM ABOVE, RIGHT-HANDED OPERATOR"))
     p.append('<circle cx="212" cy="196" r="82" fill="#13223e" stroke="#475569" stroke-width="2"/><path d="M212 196 L141 155 A82 82 0 0 1 253 125 Z" fill="#fbbf24" opacity="0.45"/>')
     p.append('<rect x="186" y="206" width="52" height="66" rx="16" fill="#38bdf8"/><circle cx="212" cy="190" r="20" fill="#fcd9b6"/><circle cx="198" cy="98" r="15" fill="#fbbf24"/><circle cx="312" cy="190" r="15" fill="#34d399"/>')
@@ -3447,7 +3447,7 @@ def _svg_ch47_positions():
 
 
 def _svg_ch47_steps():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="ART IN SIX FRAMES (TPD p575; TOP p315)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="ART IN SIX FRAMES (TPD4 p617; TOP p315)")]
     car = '<path d="M78 0 H122 V34 L140 66 Q100 100 60 66 L78 34 Z" fill="#7c2d12"/>'
     hole = '<path d="M66 0 H134 V34 L142 66 Q100 96 58 66 L66 34 Z" fill="#0b1329"/>'
     soft = '<path d="M58 62 Q100 92 142 62 L142 66 Q100 100 58 66 Z" fill="#a16207"/>'
@@ -14227,29 +14227,29 @@ FLASHCARDS = {
         {"q": "Swallowed crown passes in?", "a": "5 to 10 days (TOP p332)."}
     ],
     "resto_ch47_art_concept_armamentarium": [
-        {"q": "ART began in?", "a": "Zimbabwe and Thailand (TPD p572)."},
-        {"q": "Eye to tooth distance?", "a": "30 to 35 cm (TPD p572)."},
-        {"q": "Head tilt for lower teeth?", "a": "Forwards (TPD p574)."}
+        {"q": "ART began in?", "a": "Zimbabwe and Thailand (TPD4 p614)."},
+        {"q": "Eye to tooth distance?", "a": "30 to 35 cm (TPD4 p615)."},
+        {"q": "Head tilt for lower teeth?", "a": "Forwards (TPD4 p616)."}
     ],
     "resto_ch47_art_procedure_evidence": [
         {"q": "Matrix in ART?", "a": "Gloved finger (TOP p315)."},
-        {"q": "Average life?", "a": "Two years (TPD p577)."},
-        {"q": "Avoid biting for?", "a": "At least half an hour (TPD p575)."}
+        {"q": "Average life?", "a": "Two years (TPD4 p619)."},
+        {"q": "Avoid biting for?", "a": "At least half an hour (TPD4 p617)."}
     ],
     "resto_ch46_concept_principles": [
-        {"q": "How many principles?", "a": "Four (TPD p566)."},
-        {"q": "First principle?", "a": "Control the disease (TPD p566)."},
-        {"q": "Pioneers?", "a": "Knight and Hunt, 1984 (TPD p571)."}
+        {"q": "How many principles?", "a": "Four (TPD4 p609)."},
+        {"q": "First principle?", "a": "Control the disease (TPD4 p610)."},
+        {"q": "Pioneers?", "a": "Knight and Hunt, 1984 (TPD4 p613)."}
     ],
     "resto_ch46_site_size_management": [
-        {"q": "Site 2?", "a": "Contact areas (TPD p567)."},
-        {"q": "Size 0?", "a": "No cavitation, may heal (TPD p567)."},
-        {"q": "Glass ionomer in a fissure is called?", "a": "Fissure protection (TPD p568)."}
+        {"q": "Site 2?", "a": "Contact areas (TPD4 p610)."},
+        {"q": "Size 0?", "a": "No cavitation, may heal (TPD4 p610)."},
+        {"q": "Glass ionomer in a fissure is called?", "a": "Fissure protection (TPD4 p611)."}
     ],
     "resto_ch46_tunnel_slot_proximal": [
-        {"q": "Depth for a tunnel?", "a": "2 to 2.5 mm below the ridge (TPD p569)."},
-        {"q": "Teeth for a slot?", "a": "Deciduous (TPD p569)."},
-        {"q": "Material for proximal approach?", "a": "Radiopaque glass ionomer (TPD p570)."}
+        {"q": "Depth for a tunnel?", "a": "2 to 2.5 mm below the ridge (TPD4 p612)."},
+        {"q": "Teeth for a slot?", "a": "Deciduous (TPD4 p612)."},
+        {"q": "Material for proximal approach?", "a": "Radiopaque glass ionomer (TPD4 p613)."}
     ],
     "resto_ch46_prr_lamination_smart": [
         {"q": "Group C needs?", "a": "Bevel, unfilled then filled resin (TOP p313)."},

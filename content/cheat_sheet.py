@@ -45,8 +45,8 @@ CHAPTERS = [
             "Fluorides: 1 ppm; ppm = 0.34/E; school 4.5 times; NaF 2% x 4, SnF2 8% yearly, APF 1.23% twice a year; Duraphat 22,600 ppm; supplements 0.25, 0.50, 1.00 mg; safe 8-16, toxic 16-32, lethal 32-64 mg/kg; act at 5 and 15 mg/kg; Dean 0-4, TF 0-9; Nalgonda 1974 (TPD p331-343).",
             "Operative dentistry: Black 1924, Simon VI, Finn, Mount and Hume 1998 (3 x 4); enamel 1 mm; Class I 0.5 mm into dentin, total 1.5-2.0; isthmus 1/2 (TPD4) or 1/3 (TOP); 1.6 mm to horn, Rodda 1 mm; pulp 46 and 55 C, 2 mm dentin; Barnum 1864; dam 0.15-0.35 mm; air abrasion 27 or 50 micrometres, 100 psi (TPD4 p575-590; TOP p280-298).",
             "Materials: high copper above 12%, creep 0.05-0.09%, condense in 4 min, mercury 50 micrograms per cubic metre; composite Bowen 1962, etch 37%, 20-30 micrometres, 400-500 nm, 1-2 mm layers; Ca(OH)2 pH 12.5-12.8, Hermann; GIC Wilson and Kent 1969, 1.5:1 and 3:1, 10% polyacrylic 10 s, 10 ppm fluoride; zirconomer, the white amalgam (TPD4 p592-607; TOP p299-313).",
-            "Minimal intervention: control, remineralize, minimal surgery, repair; Knight and Hunt 1984, Mount and Hume 1997, 3 sites and sizes 0-4; tunnel 2-2.5 mm below ridge, slot in deciduous teeth, proximal approach radiopaque; laminate etch 15 s; partial excavation 80% vs stepwise 56% (TPD p566-571; TOP p313-320; AAPD Restorative p2-3).",
-            "ART: hand instruments alone plus adhesive material; Zimbabwe and Thailand, WHO 1994; eye to tooth 30-35 cm, assistant 10-15 cm higher; liquid on a wet pellet conditions; finger press; no biting for half an hour; life two years, one surface only (TPD p572-577; TOP p314-315).",
+            "Minimal intervention: control, remineralize, minimal surgery, repair; Knight and Hunt 1984, Mount and Hume 1997, 3 sites and sizes 0-4; tunnel 2-2.5 mm below ridge, slot in deciduous teeth, proximal approach radiopaque; laminate etch 15 s; partial excavation 80% vs stepwise 56% (TPD4 p609-613; TOP p313-320; AAPD Restorative p2-3).",
+            "ART: hand instruments alone plus adhesive material; Zimbabwe and Thailand, WHO 1994; eye to tooth 30-35 cm, assistant 10-15 cm higher; liquid on a wet pellet conditions; finger press; no biting for half an hour; life two years, one surface only (TPD4 p614-619; TOP p314-315).",
             "Stainless steel crowns: 1947 Rocky Mountain, Humphrey 1950, Mink and Bennett; 18-8 steel, Inconel 600; occlusal 1.0-1.5 mm (TPD) or 1.5-2.0 mm (TOP), taper 2-5 or 10 degrees, feather edge; cut 1 mm below scratch line; pliers 114 contour, 417 crimp; two-thirds cement; Hall: separators, GIC, 2-3 min bite (TPD p579-592; TOP p321-332).",
             "Anterior crowns: open face for maxillary canines, facial 1 mm and lingual 0.5 mm; Cheng 1987; polycarbonate 0.5 mm labiolingual, 1-2 mm incisal, not in bruxism; strip crown etch 1 min, bond 15 s, cure 1 min, vent holes, 80% at 3 years; Artglass 55+20=75% filler; zirconia 1.5-2 mm, 93/85/76% (TPD p596-604; TOP p321; AAPD Restorative p8-9).",
             "Primary canals: roots complete 16-20 months after eruption; no clear canal entrances; incisor chamber fan-shaped, no apical constriction; mandibular central has a constriction, lateral none; canine longest, curves distally; molar horn 2 mm from surface; horns 3, one per cusp, 4, 5 (TPD4 p651-656).",
@@ -704,15 +704,15 @@ CHAPTERS = [
                 "title": "26. Master Matrix: Minimal Intervention (Chapter 46)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Four principles** | Control, remineralize, minimal surgery, repair | TPD p566-567 |
-| **Pioneers** | Knight and Hunt 1984; Mount and Hume 1997 (TOP 1998) | TPD p567; TOP p286 |
-| **Sites** | 1 pits and fissures, 2 contact, 3 cervical | TPD p567 |
-| **Sizes** | 0 no cavity, 1 smallest, 2 moderate, 3 cusp at risk, 4 cusp lost | TPD p567 |
-| **Proximal caries speed** | Up to 4 years in enamel and 4 more in dentin | TPD p568 |
-| **Transitional GIC** | Replace after 3 months or more | TPD p568 |
-| **Tunnel** | 2 to 2.5 mm below ridge; triangular entry from the fossa | TPD p569; TOP p318 |
-| **Slot** | Deciduous teeth; through the ridge; leave the axial wall | TPD p569; TOP p320 |
-| **Proximal approach** | Adjacent tooth cut or missing; radiopaque material | TPD p570; TOP p320 |
+| **Four principles** | Control, remineralize, minimal surgery, repair | TPD4 p609-610 |
+| **Pioneers** | Knight and Hunt 1984; Mount and Hume 1997 (TOP 1998) | TPD4 p610; TOP p286 |
+| **Sites** | 1 pits and fissures, 2 contact, 3 cervical | TPD4 p610 |
+| **Sizes** | 0 no cavity, 1 smallest, 2 moderate, 3 cusp at risk, 4 cusp lost | TPD4 p610 |
+| **Proximal caries speed** | Up to 4 years in enamel and 4 more in dentin | TPD4 p611 |
+| **Transitional GIC** | Replace after 3 months or more | TPD4 p611 |
+| **Tunnel** | 2 to 2.5 mm below ridge; triangular entry from the fossa | TPD4 p612; TOP p318 |
+| **Slot** | Deciduous teeth; through the ridge; leave the axial wall | TPD4 p612; TOP p320 |
+| **Proximal approach** | Adjacent tooth cut or missing; radiopaque material | TPD4 p613; TOP p320 |
 | **PRR** | A unfilled, B some filler, C bevel and composite | TOP p313 |
 | **Lamination** | Etch 15 s; 2.0 mm deep; increments 3.0 mm; 40 s | TOP p318 |
 | **Deep caries** | Partial 80 percent, stepwise 56 percent at 5 years | AAPD Restorative p2 |
@@ -722,15 +722,15 @@ CHAPTERS = [
                 "title": "27. Master Matrix: Atraumatic Restorative Treatment (Chapter 47)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Definition** | Hand instruments alone, adhesive restorative material | TPD p572 |
-| **Origin** | Zimbabwe, Thailand; WHO, Geneva, 1994 | TPD p572; TOP p314 |
-| **Positions** | Eye to tooth 30 to 35 cm; assistant 10 to 15 cm higher | TPD p572-573 |
-| **Head tilt** | Back for upper, forward for lower teeth | TPD p573-574 |
-| **Hatchet and excavator** | Hatchet opens enamel; excavator removes soft dentin | TPD p574 |
+| **Definition** | Hand instruments alone, adhesive restorative material | TPD4 p614 |
+| **Origin** | Zimbabwe, Thailand; WHO, Geneva, 1994 | TPD4 p614; TOP p314 |
+| **Positions** | Eye to tooth 30 to 35 cm; assistant 10 to 15 cm higher | TPD4 p615 |
+| **Head tilt** | Back for upper, forward for lower teeth | TPD4 p615-616 |
+| **Hatchet and excavator** | Hatchet opens enamel; excavator removes soft dentin | TPD4 p616 |
 | **Conditioner** | Drop of cement liquid on a wet pellet, washed out at once | TOP p315 |
-| **Press finger** | Jelly on the glove; finger is the matrix | TPD p575; TOP p315 |
-| **After care** | Jelly or varnish; no biting for half an hour | TPD p575 |
-| **Limits** | Two years average; small and medium one surface | TPD p577 |
+| **Press finger** | Jelly on the glove; finger is the matrix | TPD4 p617; TOP p315 |
+| **After care** | Jelly or varnish; no biting for half an hour | TPD4 p617 |
+| **Limits** | Two years average; small and medium one surface | TPD4 p619 |
 | **Evidence** | Single surface: 3 years primary, 5 years permanent | AAPD Restorative p5 |"""
             },
             {

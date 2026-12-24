@@ -43805,16 +43805,16 @@ Draw **conventional glass ionomer, nanoionomer and zirconomer** as three squares
 **Category:** Restorative Dentistry | **Standard:** Long Essay Model | **Reading Time:** 6 min read
 
 ### High-Yield Key Points
-- Aim: reduce carious damage in the simplest and least invasive manner possible (TPD Reference, p566).
-- Combines prevention, remineralization, ion exchange, healing and adhesion (TPD p566).
-- Cavitation is a symptom of a bacterial disease (TPD p566).
-- Four principles from a World Dental Federation policy document (TPD p566).
-- Control, remineralize, minimal surgery, repair rather than replace (TPD p566-567).
-- Chlorhexidine is probably the most effective oral lavage (TPD p566).
-- Extension for prevention is no longer a valid concept (TPD p571).
+- Aim: reduce carious damage in the simplest and least invasive manner possible (TPD4 Reference, p609).
+- Combines prevention, remineralization, ion exchange, healing and adhesion (TPD4 p609).
+- Cavitation is a symptom of a bacterial disease (TPD4 p609).
+- Four principles from a World Dental Federation policy document (TPD4 p609).
+- Control, remineralize, minimal surgery, repair rather than replace (TPD4 p609-610).
+- Chlorhexidine is probably the most effective oral lavage (TPD4 p610).
+- Extension for prevention is no longer a valid concept (TPD4 p613).
 
 > [!TIP]
-> **Clinical Pearl:** Once tooth structure is cut away it cannot be remineralized: form, anatomy, esthetics and strength are lost forever (TPD p566).
+> **Clinical Pearl:** Once tooth structure is cut away it cannot be remineralized: form, anatomy, esthetics and strength are lost forever (TPD4 p609).
 
 > [!NOTE]
 > **Layman's Intuition — Fire in the House:**
@@ -43825,14 +43825,14 @@ Draw **conventional glass ionomer, nanoionomer and zirconomer** as three squares
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define, classify and explain the concept of minimal intervention (*TPD questionnaire, p571*).
+* **Long Essay (15 Marks):** Define, classify and explain the concept of minimal intervention (*TPD4 questionnaire, p613*).
 * **Short Notes (5 Marks each):** (a) Principles of minimal intervention; (b) Faults of the surgical approach; (c) Repair versus replacement of restorations.
 * **Brief Answers (2 Marks each):** (1) White-spot lesion; (2) Extension for prevention; (3) Role of chlorhexidine; (4) Who began the concept?
 
 
 #### 2. The Old Surgical Approach
 
-*(TPD Reference, p566)*
+*(TPD4 Reference, p609)*
 
 * Caries was treated only by surgery: remove **all** demineralized tooth, then fill the cavity with an **inert** restoration.
 * Margins were placed on a so-called **caries-free surface** to avoid plaque and recurrence.
@@ -43848,15 +43848,15 @@ Draw **conventional glass ionomer, nanoionomer and zirconomer** as three squares
 
 #### 3. Concept
 
-* **Meaning (TPD Reference, p566):** "The philosophy of minimal intervention dentistry has now arisen in an attempt to combine all the present knowledge of prevention, remineralization, ion exchange, healing, and adhesion with the object of reducing carious damage in the simplest and least invasive manner possible."
+* **Meaning (TPD4 Reference, p609):** "The philosophy of minimal intervention dentistry has now arisen in an attempt to combine all the present knowledge of prevention, remineralization, ion exchange, healing, and adhesion with the object of reducing carious damage in the simplest and least invasive manner possible."
 * The surgical approach is "inefficient and destructive" and "maximally interventionist".
-* **Started by** Knight and Hunt, **1984**; classification by Mount and Hume, **1997** *(TPD p567, p571)*.
-* **Closing message (p570):** natural tooth cannot really be imitated on a long-term basis, so retain it. Therapy for the disease is the **first line of defence**. An early lesion does not justify cutting tooth for theoretic resistance or mechanical retention.
+* **Started by** Knight and Hunt, **1984**; classification by Mount and Hume, **1997** *(TPD4 p610, p613)*.
+* **Closing message (p613):** natural tooth cannot really be imitated on a long-term basis, so retain it. Therapy for the disease is the **first line of defence**. An early lesion does not justify cutting tooth for theoretic resistance or mechanical retention.
 
 
 #### 4. The Four Principles
 
-*(TPD Reference, p566-567; from a World Dental Federation policy document)*
+*(TPD4 Reference, p609-610; from a World Dental Federation policy document)*
 
 | Principle | How | Why |
 | :--- | :--- | :--- |
@@ -43877,8 +43877,8 @@ Draw **conventional glass ionomer, nanoionomer and zirconomer** as three squares
 #### 6. High-Yield Viva Pearls & Rapid Review
 
 * **Memory line (extra):** **C-R-M-R** = Control, Remineralize, Minimal surgery, Repair.
-* **Catch question:** which principle comes first? Control of the disease *(TPD p566)*.
-* **Print point:** "cryogenic flora" on p566 and p571 is a misprint for **cariogenic** flora.
+* **Catch question:** which principle comes first? Control of the disease *(TPD4 p610)*.
+* **Print point:** "cryogenic flora" on p609 and p613 is a misprint for **cariogenic** flora.
 
 
 #### 7. Must-Draw Diagram: Four Steps of Minimal Intervention
@@ -43888,7 +43888,7 @@ Draw a **staircase of four steps**, control, remineralize, minimal surgery and r
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Surgical Approach versus Minimal Intervention (TPD p566-567)
+##### Surgical Approach versus Minimal Intervention (TPD4 p609-610)
 
 | Feature | Surgical approach | Minimal intervention |
 | --- | --- | --- |
@@ -43904,18 +43904,18 @@ Draw a **staircase of four steps**, control, remineralize, minimal surgery and r
 
 
 ### High-Yield Viva Voce Pearls
-- What is the aim of minimal intervention? (Answer: To reduce carious damage in the simplest and least invasive manner [TPD p566].)
-- How many principles are there? (Answer: Four [TPD p566].)
-- Name them. (Answer: Control the disease, remineralize early lesions, minimal surgical procedures, repair rather than replace [TPD p566-567].)
-- Which body's document gave them? (Answer: World Dental Federation [TPD p566].)
-- Two faults of the surgical approach? (Answer: It ignores that cavitation is a symptom of bacterial disease and denies remineralization [TPD p566].)
-- Most effective oral lavage? (Answer: Probably chlorhexidine [TPD p566].)
-- Can white-spot lesions heal? (Answer: Yes, they can be remineralized and repaired [TPD p566].)
-- When is surgery needed? (Answer: When the surface is cavitated, as plaque cannot then be controlled [TPD p567].)
-- Why repair and not replace? (Answer: Each replacement loses more tooth and weakens the crown [TPD p567].)
-- Who began the concept? (Answer: Knight and Hunt, 1984 [TPD p571].)
-- Is extension for prevention valid today? (Answer: No [TPD p571].)
-- What does successful remineralization need? (Answer: Intensive patient education and cooperation [TPD p566].)
+- What is the aim of minimal intervention? (Answer: To reduce carious damage in the simplest and least invasive manner [TPD4 p609].)
+- How many principles are there? (Answer: Four [TPD4 p609].)
+- Name them. (Answer: Control the disease, remineralize early lesions, minimal surgical procedures, repair rather than replace [TPD4 p609-610].)
+- Which body's document gave them? (Answer: World Dental Federation [TPD4 p609].)
+- Two faults of the surgical approach? (Answer: It ignores that cavitation is a symptom of bacterial disease and denies remineralization [TPD4 p609].)
+- Most effective oral lavage? (Answer: Probably chlorhexidine [TPD4 p610].)
+- Can white-spot lesions heal? (Answer: Yes, they can be remineralized and repaired [TPD4 p610].)
+- When is surgery needed? (Answer: When the surface is cavitated, as plaque cannot then be controlled [TPD4 p610].)
+- Why repair and not replace? (Answer: Each replacement loses more tooth and weakens the crown [TPD4 p610].)
+- Who began the concept? (Answer: Knight and Hunt, 1984 [TPD4 p613].)
+- Is extension for prevention valid today? (Answer: No [TPD4 p613].)
+- What does successful remineralization need? (Answer: Intensive patient education and cooperation [TPD4 p610].)
 - Does a filling stop caries? (Answer: No, restoration alone does not stop the disease process [AAPD Restorative p1].)
 
 
@@ -43926,16 +43926,16 @@ Draw a **staircase of four steps**, control, remineralize, minimal surgery and r
 **Category:** Restorative Dentistry | **Standard:** Long Essay Model | **Reading Time:** 8 min read
 
 ### High-Yield Key Points
-- Three sites: pits and fissures, contact areas, cervical areas (TPD Reference, p567).
-- Five sizes, 0 to 4 (TPD p567).
-- Size 0: no cavitation, may heal; Size 1: smallest lesion needing operation (TPD p567).
-- Site 1 Size 0: fissure seal, or fissure protection with glass ionomer (TPD p568).
-- Site 1 Size 2: laminate with composite if load is in doubt (TPD p568).
-- Site 2 Size 0: up to 4 years through enamel and 4 more through dentin (TPD p568).
-- Site 2 Size 3 and 4: transitional glass ionomer, replaced after 3 months or more (TPD p568).
+- Three sites: pits and fissures, contact areas, cervical areas (TPD4 Reference, p610).
+- Five sizes, 0 to 4 (TPD4 p610).
+- Size 0: no cavitation, may heal; Size 1: smallest lesion needing operation (TPD4 p610).
+- Site 1 Size 0: fissure seal, or fissure protection with glass ionomer (TPD4 p611).
+- Site 1 Size 2: laminate with composite if load is in doubt (TPD4 p611).
+- Site 2 Size 0: up to 4 years through enamel and 4 more through dentin (TPD4 p611).
+- Site 2 Size 3 and 4: transitional glass ionomer, replaced after 3 months or more (TPD4 p611).
 
 > [!TIP]
-> **Clinical Pearl:** A proximal radiolucency does not always mean a cavity: without cavitation it can often be healed (TPD p568).
+> **Clinical Pearl:** A proximal radiolucency does not always mean a cavity: without cavitation it can often be healed (TPD4 p611).
 
 > [!NOTE]
 > **Layman's Intuition — Address and Size:**
@@ -43946,14 +43946,14 @@ Draw a **staircase of four steps**, control, remineralize, minimal surgery and r
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What is Mount and Hume's classification? (*TPD questionnaire, p571*) Add the management of each lesion.
+* **Long Essay (15 Marks):** What is Mount and Hume's classification? (*TPD4 questionnaire, p613*) Add the management of each lesion.
 * **Short Notes (5 Marks each):** (a) Size 0 lesion; (b) Fissure protection; (c) Transitional restoration.
 * **Brief Answers (2 Marks each):** (1) Site 2; (2) Size 3; (3) Speed of proximal caries; (4) Fissure seal versus fissure protection.
 
 
 #### 2. Why a New Classification
 
-*(TPD Reference, p567)*
+*(TPD4 Reference, p610)*
 
 * Minimal cavity designs have been discussed since Knight 1984 and Hunt 1984. **GV Black's** classification does not address the new philosophy.
 * **Mount and Hume, 1997:** only **three surfaces** of the crown can be attacked by caries. TOP Reference p286 prints **1998**.
@@ -43961,7 +43961,7 @@ Draw a **staircase of four steps**, control, remineralize, minimal surgery and r
 
 #### 3. Sites and Sizes
 
-*(TPD Reference, p567)*
+*(TPD4 Reference, p610)*
 
 | Site | Area |
 | :--- | :--- |
@@ -43980,7 +43980,7 @@ Draw a **staircase of four steps**, control, remineralize, minimal surgery and r
 
 #### 4. Management at Site 1
 
-*(TPD Reference, p568)*
+*(TPD4 Reference, p611)*
 
 ### Size 0
 
@@ -44008,7 +44008,7 @@ Draw a **staircase of four steps**, control, remineralize, minimal surgery and r
 
 #### 5. Management at Site 2
 
-*(TPD Reference, p568)*
+*(TPD4 Reference, p611)*
 
 ### Size 0
 
@@ -44024,14 +44024,14 @@ Draw a **staircase of four steps**, control, remineralize, minimal surgery and r
 5. **Overfill**, let it set, adjust occlusion.
 6. Active caries: long-term **transitional** restoration, replaced after **3 months or more**. Otherwise let it set, cut back and **laminate** with composite at the same visit.
 
-The table on p568 does not print entries for Site 2 Size 1 and 2 or for Site 3; the small Site 2 designs are the tunnel, slot and proximal approach that follow.
+The table on p611 does not print entries for Site 2 Size 1 and 2 or for Site 3; the small Site 2 designs are the tunnel, slot and proximal approach that follow.
 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Four and four:** 4 years for enamel, 4 for dentin at a contact area *(TPD p568)*.
-* **Catch question:** which wall must be clean and which may stay soft? Clean the surrounding walls; leave the axial and pulpal walls *(TPD p568)*.
-* **Catch question:** which size has a cusp already lost? Size 4 *(TPD p567)*.
+* **Four and four:** 4 years for enamel, 4 for dentin at a contact area *(TPD4 p611)*.
+* **Catch question:** which wall must be clean and which may stay soft? Clean the surrounding walls; leave the axial and pulpal walls *(TPD4 p611)*.
+* **Catch question:** which size has a cusp already lost? Size 4 *(TPD4 p610)*.
 
 
 #### 7. Must-Draw Diagram: Sites and Sizes
@@ -44041,7 +44041,7 @@ Draw a **molar with three sites** marked, and a **row of five teeth** with lesio
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Fissure Seal versus Fissure Protection (TPD p568)
+##### Fissure Seal versus Fissure Protection (TPD4 p611)
 
 | Feature | Fissure seal | Fissure protection |
 | --- | --- | --- |
@@ -44050,7 +44050,7 @@ Draw a **molar with three sites** marked, and a **row of five teeth** with lesio
 | Reference | Simonsen, 1989 | Wilson and McLean, 1988 |
 
 
-##### Occlusal versus Proximal Lesion (TPD p568; TOP p318)
+##### Occlusal versus Proximal Lesion (TPD4 p611; TOP p318)
 
 | Feature | Site 1 occlusal | Site 2 proximal |
 | --- | --- | --- |
@@ -44064,20 +44064,20 @@ Draw a **molar with three sites** marked, and a **row of five teeth** with lesio
 
 
 ### High-Yield Viva Voce Pearls
-- Who gave the site and size classification? (Answer: Mount and Hume, 1997 [TPD p567]; 1998 in TOP p286.)
-- What is Site 1? (Answer: Pits and fissures of posterior teeth and other smooth enamel defects [TPD p567].)
-- What is Site 2? (Answer: Contact areas [TPD p567].)
-- What is Site 3? (Answer: Cervical areas, including exposed roots [TPD p567].)
-- What is Size 0? (Answer: Initial lesion without cavitation, which may heal [TPD p567].)
-- What is Size 3? (Answer: Cavity that must be enlarged to protect the remaining crown from occlusal load [TPD p567].)
-- Treatment of Site 1 Size 0? (Answer: Fissure seal or fissure protection [TPD p568].)
-- What is fissure protection? (Answer: Closing a fissure with glass ionomer [TPD p568].)
-- Why is Site 1 Size 1 dangerous? (Answer: Dentin can be advanced before symptoms, and it is hard to diagnose [TPD p568].)
-- When is a Size 2 filling laminated? (Answer: When glass ionomer may not withstand occlusal load [TPD p568].)
-- Material for a transitional restoration? (Answer: Glass ionomer [TPD p568].)
-- How long does proximal caries take to cross enamel? (Answer: Up to four years [TPD p568].)
-- How is the first increment placed? (Answer: Tamped with a small dry plastic sponge [TPD p568].)
-- When is the transitional filling replaced? (Answer: After 3 months or more [TPD p568].)
+- Who gave the site and size classification? (Answer: Mount and Hume, 1997 [TPD4 p610]; 1998 in TOP p286.)
+- What is Site 1? (Answer: Pits and fissures of posterior teeth and other smooth enamel defects [TPD4 p610].)
+- What is Site 2? (Answer: Contact areas [TPD4 p610].)
+- What is Site 3? (Answer: Cervical areas, including exposed roots [TPD4 p610].)
+- What is Size 0? (Answer: Initial lesion without cavitation, which may heal [TPD4 p610].)
+- What is Size 3? (Answer: Cavity that must be enlarged to protect the remaining crown from occlusal load [TPD4 p610].)
+- Treatment of Site 1 Size 0? (Answer: Fissure seal or fissure protection [TPD4 p611].)
+- What is fissure protection? (Answer: Closing a fissure with glass ionomer [TPD4 p611].)
+- Why is Site 1 Size 1 dangerous? (Answer: Dentin can be advanced before symptoms, and it is hard to diagnose [TPD4 p611].)
+- When is a Size 2 filling laminated? (Answer: When glass ionomer may not withstand occlusal load [TPD4 p611].)
+- Material for a transitional restoration? (Answer: Glass ionomer [TPD4 p611].)
+- How long does proximal caries take to cross enamel? (Answer: Up to four years [TPD4 p611].)
+- How is the first increment placed? (Answer: Tamped with a small dry plastic sponge [TPD4 p611].)
+- When is the transitional filling replaced? (Answer: After 3 months or more [TPD4 p611].)
 
 
 ---
@@ -44087,13 +44087,13 @@ Draw a **molar with three sites** marked, and a **row of five teeth** with lesio
 **Category:** Restorative Dentistry | **Standard:** Long Essay Model | **Reading Time:** 8 min read
 
 ### High-Yield Key Points
-- Tunnel: small lesion 2 to 2.5 mm below the marginal ridge (TPD Reference, p569); more than 2.5 mm in TOP Reference (p318).
-- Tunnel entry: occlusal fossa just next to the marginal ridge, free of direct load (TPD p569; TOP p318).
-- Slot: small lesion at or below the marginal ridge, only in deciduous teeth (TPD p569).
+- Tunnel: small lesion 2 to 2.5 mm below the marginal ridge (TPD4 Reference, p612); more than 2.5 mm in TOP Reference (p318).
+- Tunnel entry: occlusal fossa just next to the marginal ridge, free of direct load (TPD4 p612; TOP p318).
+- Slot: small lesion at or below the marginal ridge, only in deciduous teeth (TPD4 p612).
 - TOP p320 prefers the slot for small proximal lesions in all deciduous teeth.
-- Proximal approach: possible when the adjacent tooth is missing or being cut (TPD p570; TOP p320).
-- Use a radiopaque material in the proximal approach (TPD p570; TOP p320).
-- Glass ionomer is the material of choice for all three (TPD p569-570).
+- Proximal approach: possible when the adjacent tooth is missing or being cut (TPD4 p613; TOP p320).
+- Use a radiopaque material in the proximal approach (TPD4 p613; TOP p320).
+- Glass ionomer is the material of choice for all three (TPD4 p612-613).
 
 > [!TIP]
 > **Clinical Pearl:** In a tunnel, if the inner wall of proximal enamel is intact, do not break through it: it will heal (TOP p318).
@@ -44108,15 +44108,15 @@ Draw a **molar with three sites** marked, and a **row of five teeth** with lesio
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe conservative cavity designs for proximal lesions in children.
-* **Short Notes (5 Marks each):** (a) Design of tunnel cavity preparation (*TPD questionnaire, p571*); (b) Slot cavity design (*TPD questionnaire, p571; TOP self-assessment, p320*); (c) Proximal approach (*TPD questionnaire, p571*); (d) Merits and demerits of tunnel cavity preparation (*TOP self-assessment, p320*).
+* **Short Notes (5 Marks each):** (a) Design of tunnel cavity preparation (*TPD4 questionnaire, p613*); (b) Slot cavity design (*TPD4 questionnaire, p613; TOP self-assessment, p320*); (c) Proximal approach (*TPD4 questionnaire, p613*); (d) Merits and demerits of tunnel cavity preparation (*TOP self-assessment, p320*).
 * **Brief Answers (2 Marks each):** (1) Minibox; (2) Blind tunnel; (3) Critical pH; (4) Why a radiopaque material?
 
 
 #### 2. The Proximal Lesion
 
-* Starts in enamel **immediately below the contact area**, where plaque gathers and matures *(TPD Reference, p569)*.
-* Cavitation stays below the contact until quite advanced. Around it is demineralized enamel that can **remineralize** with fluoride while the surface is smooth *(TPD p569)*.
-* Contact and marginal ridge may stay strong if the lesion is more than **2.5 mm** below the ridge crest (Wilson and McLean 1988) *(TPD p569)*.
+* Starts in enamel **immediately below the contact area**, where plaque gathers and matures *(TPD4 Reference, p612)*.
+* Cavitation stays below the contact until quite advanced. Around it is demineralized enamel that can **remineralize** with fluoride while the surface is smooth *(TPD4 p612)*.
+* Contact and marginal ridge may stay strong if the lesion is more than **2.5 mm** below the ridge crest (Wilson and McLean 1988) *(TPD4 p612)*.
 * With poor plaque control and refined carbohydrate, pH falls below **5.5** again and again. There is no occlusal load, so progress is slow: keep an early lesion under **careful observation** *(TOP Reference, p318)*.
 
 ### In Deciduous Teeth (TOP p318)
@@ -44127,9 +44127,9 @@ Draw a **molar with three sites** marked, and a **row of five teeth** with lesio
 
 #### 3. Tunnel Cavity
 
-**Aim:** reach the lesion through the occlusal surface so as to keep the marginal ridge strong *(TPD Reference, p569)*.
+**Aim:** reach the lesion through the occlusal surface so as to keep the marginal ridge strong *(TPD4 Reference, p612)*.
 
-### TPD Flowchart (p569, read from page image)
+### TPD4 Flowchart (p612, read from page image)
 
 1. Start the cavity in the direction of the lesion.
 2. After the lesion is spotted, use a **slow speed round bur** to remove remaining caries.
@@ -44146,29 +44146,29 @@ Draw a **molar with three sites** marked, and a **row of five teeth** with lesio
 5. Syringe and tamp glass ionomer.
 
 * **Internal preparation (partial or blind tunnel):** enamel is demineralized but not cavitated, so it is **not** broken through; it can remineralize with good preventive follow up *(TOP p320)*.
-* **Material:** glass ionomer flows into a small cavity and remineralizes enamel margins and axial dentin *(TPD p569)*.
+* **Material:** glass ionomer flows into a small cavity and remineralizes enamel margins and axial dentin *(TPD4 p612)*.
 
 
 #### 4. Slot Cavity or Minibox
 
-*(TPD Reference, p569-570; TOP Reference, p320)*
+*(TPD4 Reference, p612-613; TOP Reference, p320)*
 
 * A small slot on the **proximal aspect** of a posterior tooth, entered through the **marginal ridge**.
-* **Indication:** small lesion at or below the marginal ridge, **only in deciduous teeth** *(TPD)*. TOP: preferred design for the small proximal lesion in **all deciduous teeth**.
+* **Indication:** small lesion at or below the marginal ridge, **only in deciduous teeth** *(TPD4)*. TOP: preferred design for the small proximal lesion in **all deciduous teeth**.
 * **Outline:** decided entirely by the breakdown of enamel; remove only friable enamel without undue pressure.
 * **Retention:** adhesion. Clean the walls around the full circumference and **leave the axial wall**, which is only affected dentin.
-* **Material:** glass ionomer. Composite may be useful as there is often enamel all round *(TPD)*. More occlusal load than a tunnel, so consider **lamination** *(TOP)*. Mylar strip and a gentle wooden wedge shape the wall *(TOP p319, Fig 7.25)*.
+* **Material:** glass ionomer. Composite may be useful as there is often enamel all round *(TPD4)*. More occlusal load than a tunnel, so consider **lamination** *(TOP)*. Mylar strip and a gentle wooden wedge shape the wall *(TOP p319, Fig 7.25)*.
 
 
 #### 5. Proximal Approach
 
-*(TPD Reference, p570; TOP Reference, p320)*
+*(TPD4 Reference, p613; TOP Reference, p320)*
 
-* Very conservative. Used when the proximal surface becomes accessible during cavity preparation in the **adjacent tooth** *(TPD)*, or when that tooth is **missing** *(TOP)*.
+* Very conservative. Used when the proximal surface becomes accessible during cavity preparation in the **adjacent tooth** *(TPD4)*, or when that tooth is **missing** *(TOP)*.
 * Lesion may be known from a radiograph or seen only at that time. The adjacent cavity must be **generous** enough to allow room.
-* Remove only broken down enamel; use a small round bur on the walls; **leave the axial wall** *(TOP)*. Keep the demineralized ring: it can remineralize *(TPD)*.
+* Remove only broken down enamel; use a small round bur on the walls; **leave the axial wall** *(TOP)*. Keep the demineralized ring: it can remineralize *(TPD4)*.
 * No involvement of the **marginal ridge** *(TOP)*.
-* **Radiopaque** material is essential: hidden by the adjacent tooth *(TPD)*, or another operator may mistake it for caries *(TOP)*. Glass ionomer is preferred, since light cannot fully cure resin with limited access *(TPD)*.
+* **Radiopaque** material is essential: hidden by the adjacent tooth *(TPD4)*, or another operator may mistake it for caries *(TOP)*. Glass ionomer is preferred, since light cannot fully cure resin with limited access *(TPD4)*.
 
 
 #### 6. Merits Compared with Class II
@@ -44184,8 +44184,8 @@ Draw a **molar with three sites** marked, and a **row of five teeth** with lesio
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Two depths:** 2 to 2.5 mm *(TPD p569)*; more than 2.5 mm *(TPD p569 quoting Wilson and McLean; TOP p318)*.
-* **Catch question:** which wall is never cleaned in these designs? The axial or pulpal wall *(TPD p569; TOP p318, p320)*.
+* **Two depths:** 2 to 2.5 mm *(TPD4 p612)*; more than 2.5 mm *(TPD4 p612 quoting Wilson and McLean; TOP p318)*.
+* **Catch question:** which wall is never cleaned in these designs? The axial or pulpal wall *(TPD4 p612; TOP p318, p320)*.
 * **Catch question:** which design keeps the ridge fully untouched? The proximal approach *(TOP p320)*.
 
 
@@ -44200,7 +44200,7 @@ Draw **three molars in section**: a tunnel under an intact ridge, a slot through
 
 | Feature | Tunnel | Slot | Proximal approach |
 | --- | --- | --- | --- |
-| Entry | Occlusal fossa (TPD p569) | Marginal ridge (TPD p569) | Direct from the side (TOP p320) |
+| Entry | Occlusal fossa (TPD4 p612) | Marginal ridge (TPD4 p612) | Direct from the side (TOP p320) |
 | Marginal ridge | Preserved | Opened | Not involved |
 | Indication | Small lesion 2 to 2.5 mm below ridge | Small lesion at or below ridge, deciduous | Adjacent tooth cut or missing |
 | Material | Glass ionomer | Glass ionomer, laminated if needed | Radiopaque glass ionomer |
@@ -44211,19 +44211,19 @@ Draw **three molars in section**: a tunnel under an intact ridge, a slot through
 
 
 ### High-Yield Viva Voce Pearls
-- Where does a proximal lesion start? (Answer: Immediately below the contact area [TPD p569].)
-- Indication of a tunnel cavity? (Answer: Small cavity 2 to 2.5 mm below the marginal ridge [TPD p569].)
-- Best entry point for a tunnel? (Answer: Fossa immediately next to the marginal ridge [TPD p569].)
-- Main advantage of a tunnel? (Answer: Strength of the marginal ridge is preserved [TPD p569].)
+- Where does a proximal lesion start? (Answer: Immediately below the contact area [TPD4 p612].)
+- Indication of a tunnel cavity? (Answer: Small cavity 2 to 2.5 mm below the marginal ridge [TPD4 p612].)
+- Best entry point for a tunnel? (Answer: Fossa immediately next to the marginal ridge [TPD4 p612].)
+- Main advantage of a tunnel? (Answer: Strength of the marginal ridge is preserved [TPD4 p612].)
 - Shape of the tunnel entry? (Answer: Triangular [TOP p318].)
-- Which bur cleans the tunnel? (Answer: Small round bur at low speed [TOP p318; TPD p569].)
+- Which bur cleans the tunnel? (Answer: Small round bur at low speed [TOP p318; TPD4 p612].)
 - What is a blind tunnel? (Answer: Internal preparation that does not break through uncavitated proximal enamel [TOP p320].)
-- In which teeth is a slot used? (Answer: Deciduous teeth [TPD p569].)
+- In which teeth is a slot used? (Answer: Deciduous teeth [TPD4 p612].)
 - Other name of slot cavity? (Answer: Minibox or box cavity [TOP p320].)
-- How is a slot restoration retained? (Answer: By adhesion [TPD p569].)
-- When is the proximal approach possible? (Answer: When the adjacent tooth is being cut or is missing [TPD p570; TOP p320].)
-- Why a radiopaque material there? (Answer: It is hidden by the adjacent tooth and may be mistaken for caries [TPD p570; TOP p320].)
-- Why is glass ionomer better than resin there? (Answer: Limited access prevents full light polymerization [TPD p570].)
+- How is a slot restoration retained? (Answer: By adhesion [TPD4 p612].)
+- When is the proximal approach possible? (Answer: When the adjacent tooth is being cut or is missing [TPD4 p613; TOP p320].)
+- Why a radiopaque material there? (Answer: It is hidden by the adjacent tooth and may be mistaken for caries [TPD4 p613; TOP p320].)
+- Why is glass ionomer better than resin there? (Answer: Limited access prevents full light polymerization [TPD4 p613].)
 - Which pulp horn is at risk in proximal cavities? (Answer: Mesiobuccal [TOP p318].)
 - Critical pH for demineralization? (Answer: Below 5.5 [TOP p318].)
 
@@ -44315,7 +44315,7 @@ Draw **three molars in section**: a tunnel under an intact ridge, a slot through
 9. Composite in increments of not more than **3.0 mm**, each lit for at least **40 seconds**. **Overbuild** a little.
 10. Contour, then a final light activation of at least **40 seconds**.
 
-* **Conflict:** increments up to 3.0 mm here; **1 to 2 mm** is the optimum in TPD Reference p557.
+* **Conflict:** increments up to 3.0 mm here; **1 to 2 mm** is the optimum in TPD4 Reference p596.
 
 
 #### 5. Smart Materials
@@ -44376,7 +44376,7 @@ Draw **three fissures** for Groups A, B and C with their burs and fillings, and 
 - Why laminate in deciduous teeth? (Answer: Composite bonds poorly to dentin long term, and glass ionomer lacks fracture strength [TOP p315].)
 - Etching time in lamination? (Answer: 15 seconds [TOP p318].)
 - Minimum depth for the composite? (Answer: 2.0 mm [TOP p318].)
-- Maximum increment? (Answer: 3.0 mm [TOP p318]; 1 to 2 mm optimum in TPD p557.)
+- Maximum increment? (Answer: 3.0 mm [TOP p318]; 1 to 2 mm optimum in TPD4 p596.)
 - Curing time per increment? (Answer: At least 40 seconds [TOP p318].)
 - What is a biomimetic material? (Answer: One that mimics natural enamel or dentin [TOP p320].)
 - What is BRAX-1? (Answer: A gene thought to control enamel growth [TOP p320].)
@@ -44395,7 +44395,7 @@ Draw **three fissures** for Groups A, B and C with their burs and fillings, and 
 - 5-year trial: partial 80 percent, stepwise 56 percent (AAPD Restorative p2).
 - Restoration failure is no higher after incomplete excavation (AAPD Restorative p3).
 - Resin infiltration: small, noncavitated interproximal lesions and white spots (AAPD Restorative p3).
-- Deep caries may be left on axial and pulpal walls under glass ionomer (TPD Reference, p568).
+- Deep caries may be left on axial and pulpal walls under glass ionomer (TPD4 Reference, p611).
 
 > [!TIP]
 > **Clinical Pearl:** The seal matters more than the last bit of soft dentin: caries can arrest under a restoration as long as a good seal is kept (AAPD Restorative p2).
@@ -44484,7 +44484,7 @@ This topic is based on the **AAPD guideline** and adds to the textbooks. *(AAPD 
 
 * **Catch question:** 1-step or 2-step, which keeps the pulp vital more often? **1-step** partial excavation *(AAPD Restorative p2-3)*.
 * **Catch question:** can infiltration be used in a cavity? No, only in noncavitated lesions *(AAPD Restorative p3)*.
-* **Link with the textbook:** TPD Reference p568 also leaves demineralized dentin on the axial and pulpal walls.
+* **Link with the textbook:** TPD4 Reference p611 also leaves demineralized dentin on the axial and pulpal walls.
 
 
 #### 7. Must-Draw Diagram: Four Ways to Treat Deep Caries
@@ -44530,16 +44530,16 @@ Draw **four molars in section**: complete, stepwise, partial and no removal, sho
 **Category:** Restorative Dentistry | **Standard:** Long Essay Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- ART: carious tissue removed with hand instruments alone, cavity restored with an adhesive material (TPD Reference, p572).
-- Also called Alternate Restorative Treatment (TPD p572).
-- Began with groups in Zimbabwe and Thailand; adopted by WHO (TPD p572; TOP Reference, p314).
-- Presented at WHO, Geneva, on World Health Day, printed as April 8th, 1994 (TPD p572).
-- Eye to tooth distance 30 to 35 cm; operator behind the head (TPD p572).
-- Assistant on the left of a right-handed operator, head 10 to 15 cm higher (TPD p573).
-- Hatchet widens the entrance, spoon excavator removes soft dentin, carver inserts and shapes (TPD p574).
+- ART: carious tissue removed with hand instruments alone, cavity restored with an adhesive material (TPD4 Reference, p614).
+- Also called Alternate Restorative Treatment (TPD4 p614).
+- Began with groups in Zimbabwe and Thailand; adopted by WHO (TPD4 p614; TOP Reference, p314).
+- Presented at WHO, Geneva, on World Health Day, printed as April 8, 1994 (TPD4 p614).
+- Eye to tooth distance 30 to 35 cm; operator behind the head (TPD4 p615).
+- Assistant on the left of a right-handed operator, head 10 to 15 cm higher (TPD4 p615).
+- Hatchet widens the entrance, spoon excavator removes soft dentin, carver inserts and shapes (TPD4 p616).
 
 > [!TIP]
-> **Clinical Pearl:** Saliva control decides success in ART: cotton rolls work only for a short time, so an assistant who mixes the cement is a great advantage (TPD p572, p574).
+> **Clinical Pearl:** Saliva control decides success in ART: cotton rolls work only for a short time, so an assistant who mixes the cement is a great advantage (TPD4 p615, p616).
 
 > [!NOTE]
 > **Layman's Intuition — A Workshop Without Electricity:**
@@ -44550,17 +44550,17 @@ Draw **four molars in section**: complete, stepwise, partial and no removal, sho
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define ART and explain the working positions of the operator (*TPD questionnaire, p577*).
-* **Short Notes (5 Marks each):** (a) Instruments and materials of ART (*TPD questionnaire, p577*); (b) Assistance and patient position; (c) Saliva control in ART; (d) Origin of ART.
+* **Long Essay (15 Marks):** Define ART and explain the working positions of the operator (*TPD4 questionnaire, p620*).
+* **Short Notes (5 Marks each):** (a) Instruments and materials of ART (*TPD4 questionnaire, p620*); (b) Assistance and patient position; (c) Saliva control in ART; (d) Origin of ART.
 * **Brief Answers (2 Marks each):** (1) Indication of ART (*TOP self-assessment, p320*); (2) Dental hatchet; (3) Use of petroleum jelly; (4) Eye to tooth distance; (5) Expand ART.
 
 
 #### 2. Definition and Origin
 
-* **ART (TPD Reference, p572):** "The Atraumatic Restorative Treatment (ART) is a procedure based on removing carious tooth tissues using hand instruments alone and restoring the cavity with an adhesive restorative material."
+* **ART (TPD4 Reference, p614):** "The atraumatic restorative treatment (ART) is a procedure based on removing carious tooth tissues using hand instruments alone and restoring the cavity with an adhesive restorative material."
 * **Other name:** Alternate Restorative Treatment.
 
-### Why It Was Needed (TPD p572)
+### Why It Was Needed (TPD4 p614)
 
 * Caries is often untreated in children of underprivileged communities because of money and lack of awareness.
 * It has fallen in a few industrialized countries, but is still widespread globally.
@@ -44568,15 +44568,15 @@ Draw **four molars in section**: complete, stepwise, partial and no removal, sho
 
 ### History
 
-* Groups in **Zimbabwe** and **Thailand** tested its longevity and efficiency; results were so encouraging that the **WHO** adopted it for communities without regular dental facilities *(TPD p572; TOP Reference, p314)*.
-* Presented at WHO headquarters, **Geneva**, on World Health Day, **1994**, as a method needing no drill, water or electricity *(TPD p572)*.
-* **Print point:** TPD prints "April 8th, 1994"; World Health Day is kept on 7 April (extra).
+* Groups in **Zimbabwe** and **Thailand** tested its longevity and efficiency; results were so encouraging that the **WHO** adopted it for communities without regular dental facilities *(TPD4 p614; TOP Reference, p314)*.
+* Presented at WHO headquarters, **Geneva**, on World Health Day, **1994**, as a method needing no drill, water or electricity *(TPD4 p614)*.
+* **Print point:** TPD4 prints "April 8, 1994" (p614, p619); World Health Day is kept on 7 April (extra).
 * **Biological basis (TOP p314):** once bacteria are eliminated and further entry is prevented, tooth can heal. **Zinc oxide eugenol** was used before, but it was too weak, took up water and degenerated. Glass ionomer does the same work and lasts longer.
 
 
 #### 3. Operator, Assistant and Patient
 
-*(TPD Reference, p572-573, Figs 47.1 to 47.4)*
+*(TPD4 Reference, p614-616, Figs 47.1 to 47.4)*
 
 | Person | Position | Why |
 | :--- | :--- | :--- |
@@ -44585,12 +44585,12 @@ Draw **four molars in section**: complete, stepwise, partial and no removal, sho
 | **Assistant** | **Left** side of a right-handed operator, does not change position; close to the patient support, facing the mouth; head **10 to 15 cm higher** than the operator | Sees the field and passes instruments; mixes cement so the operator can keep saliva control |
 | **Patient** | Lying on the back on a **flat surface** | Safe, comfortable and stable for long periods |
 
-* Fig 47.4 shows a right-handed operator working in the **10 to 1 o'clock** range (read from the drawing).
+* Figs 47.4A and B (p616) show a **right-handed** operator working in the **10 to 1 o'clock** range and a **left-handed** operator in the **11 to 2 o'clock** range (read from the drawings).
 
 
 #### 4. Operating Positions for Each Region
 
-*(TPD Reference, p573-574)*
+*(TPD4 Reference, p615-616)*
 
 | Region | Operator | Head of patient | Vision and mouth |
 | :--- | :--- | :--- | :--- |
@@ -44606,7 +44606,7 @@ Draw **four molars in section**: complete, stepwise, partial and no removal, sho
 
 #### 5. Light and Saliva Control
 
-*(TPD Reference, p574)*
+*(TPD4 Reference, p616)*
 
 * **Light:** the sun or artificial. Artificial is more reliable, constant and can be focused. In the field use a **portable** source: headlamp, light on glasses, or light on the mouth mirror.
 * **Cotton wool rolls:** absorb saliva and protect for a **short term**. Bought, or made from bulk cotton.
@@ -44616,7 +44616,7 @@ Draw **four molars in section**: complete, stepwise, partial and no removal, sho
 
 #### 6. Instruments and Materials
 
-*(TPD Reference, p574)*
+*(TPD4 Reference, p616)*
 
 | Instrument | Function |
 | :--- | :--- |
@@ -44641,9 +44641,9 @@ Draw **four molars in section**: complete, stepwise, partial and no removal, sho
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Three nos:** no drill, no water supply, no electricity *(TPD p572)*.
-* **Catch question:** which hand instrument opens the cavity? The **hatchet**, not the excavator *(TPD p574)*.
-* **Catch question:** where does the assistant sit? On the left of a right-handed operator, with the head higher *(TPD p573)*.
+* **Three nos:** no drill, no water supply, no electricity *(TPD4 p614)*.
+* **Catch question:** which hand instrument opens the cavity? The **hatchet**, not the excavator *(TPD4 p616)*.
+* **Catch question:** where does the assistant sit? On the left of a right-handed operator, with the head higher *(TPD4 p615)*.
 
 
 #### 8. Must-Draw Diagram: ART Positions and Tray
@@ -44653,7 +44653,7 @@ Draw a **clock around the patient's head** with operator and assistant, the **he
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Upper versus Lower Posterior Teeth in ART (TPD p573-574)
+##### Upper versus Lower Posterior Teeth in ART (TPD4 p615-616)
 
 | Feature | Upper posterior | Lower posterior |
 | --- | --- | --- |
@@ -44662,7 +44662,7 @@ Draw a **clock around the patient's head** with operator and assistant, the **he
 | Vision | Mirror on the right; direct for upper left palatal | Mostly direct |
 
 
-##### Hatchet versus Spoon Excavator (TPD p574)
+##### Hatchet versus Spoon Excavator (TPD4 p616)
 
 | Feature | Dental hatchet | Spoon excavator |
 | --- | --- | --- |
@@ -44675,20 +44675,20 @@ Draw a **clock around the patient's head** with operator and assistant, the **he
 
 
 ### High-Yield Viva Voce Pearls
-- Define ART. (Answer: Removal of carious tissue with hand instruments alone and restoration with an adhesive material [TPD p572].)
-- Other name of ART? (Answer: Alternate Restorative Treatment [TPD p572].)
-- Where did ART begin? (Answer: Zimbabwe and Thailand [TPD p572; TOP p314].)
-- Which organization promotes it? (Answer: WHO [TPD p572].)
-- When and where was it presented? (Answer: World Health Day 1994, WHO, Geneva [TPD p572].)
-- Eye to tooth distance? (Answer: 30 to 35 cm [TPD p572].)
-- Where is the operator placed? (Answer: Behind the head of the patient [TPD p572].)
-- How much higher is the assistant's head? (Answer: 10 to 15 cm [TPD p573].)
-- Head position for lower anterior teeth? (Answer: Tilted forwards, central [TPD p574].)
-- Vision used for upper right posterior teeth? (Answer: Mirror vision [TPD p573].)
-- Function of the dental hatchet? (Answer: Widens the entrance and slices thin unsupported enamel [TPD p574].)
-- Two ends of the carver? (Answer: Blunt to insert cement, sharp to remove excess and shape [TPD p574].)
-- Two uses of petroleum jelly? (Answer: Keeps moisture away and stops the glove sticking [TPD p574].)
-- Use of the wedge? (Answer: Holds the strip against the tooth so that cement is not forced into the gum [TPD p574].)
+- Define ART. (Answer: Removal of carious tissue with hand instruments alone and restoration with an adhesive material [TPD4 p614].)
+- Other name of ART? (Answer: Alternate Restorative Treatment [TPD4 p614].)
+- Where did ART begin? (Answer: Zimbabwe and Thailand [TPD4 p614; TOP p314].)
+- Which organization promotes it? (Answer: WHO [TPD4 p614].)
+- When and where was it presented? (Answer: World Health Day 1994, WHO, Geneva [TPD4 p614].)
+- Eye to tooth distance? (Answer: 30 to 35 cm [TPD4 p615].)
+- Where is the operator placed? (Answer: Behind the head of the patient [TPD4 p614].)
+- How much higher is the assistant's head? (Answer: 10 to 15 cm [TPD4 p615].)
+- Head position for lower anterior teeth? (Answer: Tilted forwards, central [TPD4 p616].)
+- Vision used for upper right posterior teeth? (Answer: Mirror vision [TPD4 p615].)
+- Function of the dental hatchet? (Answer: Widens the entrance and slices thin unsupported enamel [TPD4 p616].)
+- Two ends of the carver? (Answer: Blunt to insert cement, sharp to remove excess and shape [TPD4 p616].)
+- Two uses of petroleum jelly? (Answer: Keeps moisture away and stops the glove sticking [TPD4 p616].)
+- Use of the wedge? (Answer: Holds the strip against the tooth so that cement is not forced into the gum [TPD4 p616].)
 - What was used before glass ionomer? (Answer: Zinc oxide eugenol paste [TOP p314].)
 
 
@@ -44699,12 +44699,12 @@ Draw a **clock around the patient's head** with operator and assistant, the **he
 **Category:** Restorative Dentistry | **Standard:** Long Essay Model | **Reading Time:** 8 min read
 
 ### High-Yield Key Points
-- Steps: isolate, clean, widen, excavate, protect pulp if needed, etch or condition, mix, overfill, press, check bite, coat (TPD Reference, p575).
-- Finger press: gloved finger with petroleum jelly over the whole occlusal surface (TPD p575).
-- No biting on the tooth for at least half an hour (TPD p575).
+- Steps: isolate, clean, widen, excavate, protect pulp if needed, etch or condition, mix, overfill, press, check bite, coat (TPD4 Reference, p617).
+- Finger press: gloved finger with petroleum jelly over the whole occlusal surface (TPD4 p617).
+- No biting on the tooth for at least half an hour (TPD4 p617).
 - Conditioner: a drop of cement liquid on a wet pellet (TOP Reference, p315).
-- Average life two years; one-surface small and medium cavities only (TPD p577).
-- Glass ionomer: chemical bond, fluoride, biocompatible (TPD p577).
+- Average life two years; one-surface small and medium cavities only (TPD4 p619).
+- Glass ionomer: chemical bond, fluoride, biocompatible (TPD4 p619).
 - AAPD: high viscosity glass ionomer for single surface temporary restorations (AAPD Restorative p5).
 
 > [!TIP]
@@ -44719,14 +44719,14 @@ Draw a **clock around the patient's head** with operator and assistant, the **he
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe the procedure of ART (*TPD questionnaire, p577*) with its advantages and disadvantages.
+* **Long Essay (15 Marks):** Describe the procedure of ART (*TPD4 questionnaire, p619*) with its advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Reasons for hand instruments in ART; (b) Why glass ionomer in ART; (c) ART versus interim therapeutic restoration; (d) Press finger technique.
 * **Brief Answers (2 Marks each):** (1) Average life of ART; (2) Conditioner in ART; (3) Special groups for ART; (4) Postoperative instruction.
 
 
 #### 2. Procedure
 
-*(TPD Reference, p575 flowchart, read from page image; Figs 47.5A to H)*
+*(TPD4 Reference, p617 flowchart, read from page image; Figs 47.5A to H)*
 
 1. Isolate the tooth with **cotton rolls**.
 2. Clean the surface with a **wet cotton pellet**.
@@ -44753,14 +44753,14 @@ Draw a **clock around the patient's head** with operator and assistant, the **he
 * Make enough room for a **substantial thickness** of cement to bear the load.
 * **Conditioner:** an extra drop of the liquid (polyacrylic acid) is picked up on a **wet pellet**, wiped round the cavity and **immediately washed out** with wet pellets. Dry with more pellets.
 * **Mix:** thick. The **gloved finger is the matrix** and stays until the initial set, so the filling remains dry.
-* Cover with **varnish**. Adjust occlusion with **spoon excavators** (TPD uses the sharp carver).
+* Cover with **varnish**. Adjust occlusion with **spoon excavators** (TPD4 uses the sharp carver).
 
-**Conflict:** TPD says the cavity is acid-etched and speaks of micro tags (p575-576). For glass ionomer TOP is firm: always **condition**, not etch (p304).
+**Conflict:** TPD4 says the cavity is acid-etched and speaks of micro tags (p617, p619). For glass ionomer TOP is firm: always **condition**, not etch (p304).
 
 
 #### 4. Advantages and Disadvantages
 
-### Advantages (TPD Reference, p576)
+### Advantages (TPD4 Reference, p619)
 
 1. Cheap, easily available hand instruments.
 2. Almost painless; local anesthesia eliminated or minimized.
@@ -44773,7 +44773,7 @@ Draw a **clock around the patient's head** with operator and assistant, the **he
 9. Less expensive and less time consuming; several fillings in one sitting.
 10. Reaches people who would never have had oral care.
 
-### Disadvantages (TPD p577)
+### Disadvantages (TPD4 p619)
 
 1. Not long lasting: average life **two years**, depending on caries activity.
 2. Not accepted by all workers, as principles of cavity preparation are not followed.
@@ -44784,7 +44784,7 @@ Draw a **clock around the patient's head** with operator and assistant, the **he
 
 #### 5. Why Hand Instruments and Why Glass Ionomer
 
-*(TPD Reference, p577)*
+*(TPD4 Reference, p619)*
 
 | Hand instruments rather than handpiece | Glass ionomer |
 | :--- | :--- |
@@ -44798,7 +44798,7 @@ Draw a **clock around the patient's head** with operator and assistant, the **he
 
 * **Special groups** in industrialized countries: physically and mentally handicapped, and the elderly.
 * In **2000** a public oral health division began a training, research and service program in ART for public and private services, training institutions and **refugee** communities.
-* **Grossman, quoted on p577:** "It is minimally invasive by saving tooth and maximally preventive by preventing further decay. It is a wonderful way of introducing a nervous patient to dental care thereby laying the foundation for a lifetime of good oral health care."
+* **Grossman, quoted on p619:** "It is minimally invasive by saving tooth and maximally preventive by preventing further decay. It is a wonderful way of introducing a nervous patient to dental care, thereby laying the foundation for a lifetime of good oral health care."
 
 
 #### 6. ART versus Interim Therapeutic Restoration, and Evidence
@@ -44820,9 +44820,9 @@ Draw a **clock around the patient's head** with operator and assistant, the **he
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** which materials coat the restoration? Petroleum jelly or varnish *(TPD p575)*.
+* **Catch question:** which materials coat the restoration? Petroleum jelly or varnish *(TPD4 p617)*.
 * **Catch question:** is ART a temporary filling? In ART programs it is **definitive**; ITR is interim. The AAPD recommendation itself says single surface **temporary** *(AAPD Restorative p5)*.
-* **Number:** two years average life *(TPD p577)*; three and five year survival is quoted for single surfaces *(AAPD Restorative p5)*.
+* **Number:** two years average life *(TPD4 p619)*; three and five year survival is quoted for single surfaces *(AAPD Restorative p5)*.
 
 
 #### 8. Must-Draw Diagram: Steps of ART
@@ -44845,10 +44845,10 @@ Draw **six frames**: open with hatchet, excavate, condition, fill, finger press,
 
 | Feature | ART | Conventional |
 | --- | --- | --- |
-| Cutting | Hand instruments (TPD p572) | Rotary handpiece |
-| Anesthesia | Eliminated or minimized (TPD p576) | Often needed (extra) |
-| Needs | No electricity or piped water (TPD p572) | Both |
-| Cavity | Small, one surface (TPD p577) | Any class |
+| Cutting | Hand instruments (TPD4 p614) | Rotary handpiece |
+| Anesthesia | Eliminated or minimized (TPD4 p619) | Often needed (extra) |
+| Needs | No electricity or piped water (TPD4 p614) | Both |
+| Cavity | Small, one surface (TPD4 p619) | Any class |
 
 
 > [!IMPORTANT]
@@ -44856,21 +44856,21 @@ Draw **six frames**: open with hatchet, excavate, condition, fill, finger press,
 
 
 ### High-Yield Viva Voce Pearls
-- First step of ART? (Answer: Isolation with cotton rolls [TPD p575].)
-- How is caries removed? (Answer: With a small or medium spoon excavator [TPD p575].)
-- Pulp protection in ART? (Answer: Calcium hydroxide paste, if necessary [TPD p575].)
+- First step of ART? (Answer: Isolation with cotton rolls [TPD4 p617].)
+- How is caries removed? (Answer: With a small or medium spoon excavator [TPD4 p617].)
+- Pulp protection in ART? (Answer: Calcium hydroxide paste, if necessary [TPD4 p617].)
 - What is the conditioner? (Answer: A drop of the cement liquid on a wet pellet [TOP p315].)
 - What serves as the matrix? (Answer: The gloved finger [TOP p315].)
-- Why is jelly put on the finger? (Answer: So that cement does not stick to the glove [TPD p574-575].)
+- Why is jelly put on the finger? (Answer: So that cement does not stick to the glove [TPD4 p616-617].)
 - Consistency of the mix? (Answer: Thick [TOP p315].)
-- Postoperative instruction? (Answer: Do not bite on the tooth for at least half an hour [TPD p575].)
-- Average life of an ART filling? (Answer: Two years [TPD p577].)
-- For which cavities is ART limited? (Answer: Small and medium one surface cavities [TPD p577].)
-- Three reasons for glass ionomer? (Answer: Chemical bond, fluoride release, biocompatibility [TPD p577].)
-- Main operator problem in ART? (Answer: Hand fatigue [TPD p577].)
+- Postoperative instruction? (Answer: Do not bite on the tooth for at least half an hour [TPD4 p617].)
+- Average life of an ART filling? (Answer: Two years [TPD4 p619].)
+- For which cavities is ART limited? (Answer: Small and medium one surface cavities [TPD4 p619].)
+- Three reasons for glass ionomer? (Answer: Chemical bond, fluoride release, biocompatibility [TPD4 p619].)
+- Main operator problem in ART? (Answer: Hand fatigue [TPD4 p619].)
 - How does ART differ from ITR? (Answer: Same technique, but ART is definitive and ITR is interim [AAPD Restorative p5].)
 - Failure of modified ART at 12 months against metal crowns? (Answer: 34 percent major failures [AAPD Restorative p5].)
-- Who is ART useful for in rich countries? (Answer: The handicapped and the elderly [TPD p577].)
+- Who is ART useful for in rich countries? (Answer: The handicapped and the elderly [TPD4 p619].)
 
 
 ---
@@ -82153,8 +82153,8 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Fluorides: 1 ppm; ppm = 0.34/E; school 4.5 times; NaF 2% x 4, SnF2 8% yearly, APF 1.23% twice a year; Duraphat 22,600 ppm; supplements 0.25, 0.50, 1.00 mg; safe 8-16, toxic 16-32, lethal 32-64 mg/kg; act at 5 and 15 mg/kg; Dean 0-4, TF 0-9; Nalgonda 1974 (TPD p331-343).
 - Operative dentistry: Black 1924, Simon VI, Finn, Mount and Hume 1998 (3 x 4); enamel 1 mm; Class I 0.5 mm into dentin, total 1.5-2.0; isthmus 1/2 (TPD4) or 1/3 (TOP); 1.6 mm to horn, Rodda 1 mm; pulp 46 and 55 C, 2 mm dentin; Barnum 1864; dam 0.15-0.35 mm; air abrasion 27 or 50 micrometres, 100 psi (TPD4 p575-590; TOP p280-298).
 - Materials: high copper above 12%, creep 0.05-0.09%, condense in 4 min, mercury 50 micrograms per cubic metre; composite Bowen 1962, etch 37%, 20-30 micrometres, 400-500 nm, 1-2 mm layers; Ca(OH)2 pH 12.5-12.8, Hermann; GIC Wilson and Kent 1969, 1.5:1 and 3:1, 10% polyacrylic 10 s, 10 ppm fluoride; zirconomer, the white amalgam (TPD4 p592-607; TOP p299-313).
-- Minimal intervention: control, remineralize, minimal surgery, repair; Knight and Hunt 1984, Mount and Hume 1997, 3 sites and sizes 0-4; tunnel 2-2.5 mm below ridge, slot in deciduous teeth, proximal approach radiopaque; laminate etch 15 s; partial excavation 80% vs stepwise 56% (TPD p566-571; TOP p313-320; AAPD Restorative p2-3).
-- ART: hand instruments alone plus adhesive material; Zimbabwe and Thailand, WHO 1994; eye to tooth 30-35 cm, assistant 10-15 cm higher; liquid on a wet pellet conditions; finger press; no biting for half an hour; life two years, one surface only (TPD p572-577; TOP p314-315).
+- Minimal intervention: control, remineralize, minimal surgery, repair; Knight and Hunt 1984, Mount and Hume 1997, 3 sites and sizes 0-4; tunnel 2-2.5 mm below ridge, slot in deciduous teeth, proximal approach radiopaque; laminate etch 15 s; partial excavation 80% vs stepwise 56% (TPD4 p609-613; TOP p313-320; AAPD Restorative p2-3).
+- ART: hand instruments alone plus adhesive material; Zimbabwe and Thailand, WHO 1994; eye to tooth 30-35 cm, assistant 10-15 cm higher; liquid on a wet pellet conditions; finger press; no biting for half an hour; life two years, one surface only (TPD4 p614-619; TOP p314-315).
 - Stainless steel crowns: 1947 Rocky Mountain, Humphrey 1950, Mink and Bennett; 18-8 steel, Inconel 600; occlusal 1.0-1.5 mm (TPD) or 1.5-2.0 mm (TOP), taper 2-5 or 10 degrees, feather edge; cut 1 mm below scratch line; pliers 114 contour, 417 crimp; two-thirds cement; Hall: separators, GIC, 2-3 min bite (TPD p579-592; TOP p321-332).
 - Anterior crowns: open face for maxillary canines, facial 1 mm and lingual 0.5 mm; Cheng 1987; polycarbonate 0.5 mm labiolingual, 1-2 mm incisal, not in bruxism; strip crown etch 1 min, bond 15 s, cure 1 min, vent holes, 80% at 3 years; Artglass 55+20=75% filler; zirconia 1.5-2 mm, 93/85/76% (TPD p596-604; TOP p321; AAPD Restorative p8-9).
 - Primary canals: roots complete 16-20 months after eruption; no clear canal entrances; incisor chamber fan-shaped, no apical constriction; mandibular central has a constriction, lateral none; canine longest, curves distally; molar horn 2 mm from surface; horns 3, one per cusp, 4, 5 (TPD4 p651-656).
@@ -82706,15 +82706,15 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Four principles** | Control, remineralize, minimal surgery, repair | TPD p566-567 |
-| **Pioneers** | Knight and Hunt 1984; Mount and Hume 1997 (TOP 1998) | TPD p567; TOP p286 |
-| **Sites** | 1 pits and fissures, 2 contact, 3 cervical | TPD p567 |
-| **Sizes** | 0 no cavity, 1 smallest, 2 moderate, 3 cusp at risk, 4 cusp lost | TPD p567 |
-| **Proximal caries speed** | Up to 4 years in enamel and 4 more in dentin | TPD p568 |
-| **Transitional GIC** | Replace after 3 months or more | TPD p568 |
-| **Tunnel** | 2 to 2.5 mm below ridge; triangular entry from the fossa | TPD p569; TOP p318 |
-| **Slot** | Deciduous teeth; through the ridge; leave the axial wall | TPD p569; TOP p320 |
-| **Proximal approach** | Adjacent tooth cut or missing; radiopaque material | TPD p570; TOP p320 |
+| **Four principles** | Control, remineralize, minimal surgery, repair | TPD4 p609-610 |
+| **Pioneers** | Knight and Hunt 1984; Mount and Hume 1997 (TOP 1998) | TPD4 p610; TOP p286 |
+| **Sites** | 1 pits and fissures, 2 contact, 3 cervical | TPD4 p610 |
+| **Sizes** | 0 no cavity, 1 smallest, 2 moderate, 3 cusp at risk, 4 cusp lost | TPD4 p610 |
+| **Proximal caries speed** | Up to 4 years in enamel and 4 more in dentin | TPD4 p611 |
+| **Transitional GIC** | Replace after 3 months or more | TPD4 p611 |
+| **Tunnel** | 2 to 2.5 mm below ridge; triangular entry from the fossa | TPD4 p612; TOP p318 |
+| **Slot** | Deciduous teeth; through the ridge; leave the axial wall | TPD4 p612; TOP p320 |
+| **Proximal approach** | Adjacent tooth cut or missing; radiopaque material | TPD4 p613; TOP p320 |
 | **PRR** | A unfilled, B some filler, C bevel and composite | TOP p313 |
 | **Lamination** | Etch 15 s; 2.0 mm deep; increments 3.0 mm; 40 s | TOP p318 |
 | **Deep caries** | Partial 80 percent, stepwise 56 percent at 5 years | AAPD Restorative p2 |
@@ -82725,15 +82725,15 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Definition** | Hand instruments alone, adhesive restorative material | TPD p572 |
-| **Origin** | Zimbabwe, Thailand; WHO, Geneva, 1994 | TPD p572; TOP p314 |
-| **Positions** | Eye to tooth 30 to 35 cm; assistant 10 to 15 cm higher | TPD p572-573 |
-| **Head tilt** | Back for upper, forward for lower teeth | TPD p573-574 |
-| **Hatchet and excavator** | Hatchet opens enamel; excavator removes soft dentin | TPD p574 |
+| **Definition** | Hand instruments alone, adhesive restorative material | TPD4 p614 |
+| **Origin** | Zimbabwe, Thailand; WHO, Geneva, 1994 | TPD4 p614; TOP p314 |
+| **Positions** | Eye to tooth 30 to 35 cm; assistant 10 to 15 cm higher | TPD4 p615 |
+| **Head tilt** | Back for upper, forward for lower teeth | TPD4 p615-616 |
+| **Hatchet and excavator** | Hatchet opens enamel; excavator removes soft dentin | TPD4 p616 |
 | **Conditioner** | Drop of cement liquid on a wet pellet, washed out at once | TOP p315 |
-| **Press finger** | Jelly on the glove; finger is the matrix | TPD p575; TOP p315 |
-| **After care** | Jelly or varnish; no biting for half an hour | TPD p575 |
-| **Limits** | Two years average; small and medium one surface | TPD p577 |
+| **Press finger** | Jelly on the glove; finger is the matrix | TPD4 p617; TOP p315 |
+| **After care** | Jelly or varnish; no biting for half an hour | TPD4 p617 |
+| **Limits** | Two years average; small and medium one surface | TPD4 p619 |
 | **Evidence** | Single surface: 3 years primary, 5 years permanent | AAPD Restorative p5 |
 
 

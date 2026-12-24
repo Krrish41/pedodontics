@@ -3514,7 +3514,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch47_art_concept_armamentarium": {
-        "title": "ART Instrument Explorer (TPD p574)",
+        "title": "ART Instrument Explorer (TPD4 p616)",
         "types": [
             {"name": "Hatchet", "badge": "Enamel", "hemodynamics": "Widens Entrance", "summary": "Slices thin unsupported enamel."},
             {"name": "Spoon Excavator", "badge": "Dentin", "hemodynamics": "Soft Caries", "summary": "Small or medium size."},
@@ -3524,7 +3524,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch47_art_procedure_evidence": {
-        "title": "ART Fact Explorer (TPD p575-577; AAPD Restorative p5)",
+        "title": "ART Fact Explorer (TPD4 p617-619; AAPD Restorative p5)",
         "types": [
             {"name": "Conditioner", "badge": "Cement Liquid", "hemodynamics": "Wet Pellet", "summary": "Washed out at once."},
             {"name": "Finger Press", "badge": "Matrix", "hemodynamics": "Until Initial Set", "summary": "Keeps the filling dry."},
@@ -3534,7 +3534,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch46_concept_principles": {
-        "title": "Principle Explorer (TPD p566-567)",
+        "title": "Principle Explorer (TPD4 p609-610)",
         "types": [
             {"name": "Control", "badge": "Step 1", "hemodynamics": "Cariogenic Flora", "summary": "Chlorhexidine is probably the best lavage."},
             {"name": "Remineralize", "badge": "Step 2", "hemodynamics": "White Spots", "summary": "Needs patient education and cooperation."},
@@ -3544,7 +3544,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch46_site_size_management": {
-        "title": "Size Explorer (TPD p567-568)",
+        "title": "Size Explorer (TPD4 p610-611)",
         "types": [
             {"name": "Size 0", "badge": "No Cavity", "hemodynamics": "May Heal", "summary": "Seal the fissure; watch the contact area."},
             {"name": "Size 1", "badge": "Smallest", "hemodynamics": "Just into Dentin", "summary": "Instrument only the defect."},
@@ -3554,7 +3554,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch46_tunnel_slot_proximal": {
-        "title": "Proximal Design Explorer (TPD p569-570; TOP p318-320)",
+        "title": "Proximal Design Explorer (TPD4 p612-613; TOP p318-320)",
         "types": [
             {"name": "Tunnel", "badge": "2 to 2.5 mm Below", "hemodynamics": "Ridge Kept", "summary": "Entry from the occlusal fossa."},
             {"name": "Blind Tunnel", "badge": "Not Cavitated", "hemodynamics": "Wall Left", "summary": "Enamel remineralizes."},
@@ -6532,21 +6532,21 @@ SPOTTER_HOTSPOTS = [
         "title": "Finger on a Molar",
         "clue": "A gloved finger smeared with jelly presses over a molar in a school camp; no handpiece is in sight.",
         "diagnosis": "Press finger step of atraumatic restorative treatment.",
-        "viva_pearl": "The gloved finger acts as the matrix until the initial set (TPD p575; TOP p315)."
+        "viva_pearl": "The gloved finger acts as the matrix until the initial set (TPD4 p617; TOP p315)."
     },
     {
         "id": "spot_ch47_hatchet",
         "title": "Hand Instrument at a Cavity Mouth",
         "clue": "A bladed hand instrument is turned at a small opening in enamel before an excavator is used.",
         "diagnosis": "Dental hatchet widening the entrance in ART.",
-        "viva_pearl": "It also slices away thin unsupported carious enamel (TPD p574)."
+        "viva_pearl": "It also slices away thin unsupported carious enamel (TPD4 p616)."
     },
     {
         "id": "spot_ch46_tunnel",
         "title": "Small Occlusal Hole, Ridge Intact",
         "clue": "A small triangular opening lies in the fossa beside an unbroken marginal ridge; it leads towards the proximal surface.",
         "diagnosis": "Tunnel cavity preparation.",
-        "viva_pearl": "Used when the lesion is 2 to 2.5 mm below the marginal ridge (TPD p569)."
+        "viva_pearl": "Used when the lesion is 2 to 2.5 mm below the marginal ridge (TPD4 p612)."
     },
     {
         "id": "spot_ch46_slot",
@@ -8901,7 +8901,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch46_designs",
-        "title": "Tunnel versus Slot (TPD p569; TOP p318-320)",
+        "title": "Tunnel versus Slot (TPD4 p612; TOP p318-320)",
         "table": [
             ["Entry", "Tunnel: occlusal fossa", "Slot: marginal ridge"],
             ["Marginal ridge", "Tunnel: preserved", "Slot: opened"],
