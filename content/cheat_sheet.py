@@ -904,21 +904,24 @@ CHAPTERS = [
                 "title": "36. Master Matrix: Pediatric Space Management (Chapter 35)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Preventive orthodontics** | Preserve the integrity of what appears to be normal occlusion at a specific time (Graber 1966) | TPD p418 |
-| **Space maintainer** | Fixed or removable appliance to preserve space after premature loss (Boucher) | TPD p419 |
-| **Coined by** | Space maintenance: Brauer 1941. Space control: Gainsforth 1955 | TPD p419 |
-| **Space loss** | Maximum in 6 months; most immediate within 76 hours; maxillary E 8.0 mm by year 3 | TPD p422 |
-| **Root and bone** | Eruption after 2/3 root; 1 mm bone in 4 to 5 months | TPD p423 |
+| **Preventive orthodontics** | Preserve the integrity of what appears to be normal occlusion at a specific time (Graber 1966) | TPD4 p446 |
+| **Space maintainer** | Fixed or removable appliance to preserve space after premature loss (Boucher) | TPD4 p447 |
+| **Coined by** | Space maintenance: Brauer 1941. Space control: Gainsforth 1955. Space supervision: Moyers | TPD4 p447 |
+| **Space loss** | Maximum in 6 months; most immediate within 76 hours, peak in the first 24; maxillary E 8.0 mm by year 3 | TPD4 p451 |
+| **Root and bone** | Eruption after 2/3 root; 1 mm bone in 4 to 5 months | TPD4 p451 |
 | **Tanaka and Johnson** | Half of four lower incisors + 10.5 (lower) or + 11.0 (upper) | TOP p395 |
-| **Contraindications** | Successor absent or about to erupt; excess space; no closure | TPD p421 |
-| **Band sizes** | 0.003, 0.004, 0.005, 0.006 inch | TPD p425 |
-| **Band and loop** | Unilateral, nonfunctional, passive; wire 0.030 to 0.035 inch | TPD p430; TOP p401 |
-| **Lingual arch** | Bilateral; after lower laterals erupt; 2 mm below gingival margin | TPD p433 |
-| **Nance arch** | Button 0.5 inch, 1 to 2 mm below the incisive papilla | TPD p433 |
-| **Transpalatal arch** | No button; best when one side is intact | TPD p435 |
-| **Distal shoe** | E lost before 6 erupts; 1 mm below the mesial marginal ridge; Willet bar, Roche V | TPD p436-437; TOP p403 |
-| **Removable** | Brauer eight classes; mental age 2 1/2 years | TPD p443 |
-| **Regainers** | Jaffe 1963, Gerber, Hotz, King 1977, Hawley, Bayardo 1986 | TPD p446-447 |"""
+| **Contraindications** | Successor absent or about to erupt; excess space; no closure | TPD4 p449 |
+| **Band sizes** | 0.003, 0.004, 0.005, 0.006 inch | TPD4 p454 |
+| **Band and loop** | Unilateral, nonfunctional, passive; wire 0.030 to 0.035 inch | TPD4 p460; TOP p401 |
+| **Lingual arch** | Bilateral; after lower laterals erupt; 2 mm below gingival margin | TPD4 p463 |
+| **Nance arch** | Button 0.5 inch, 1 to 2 mm below the incisive papilla | TPD4 p465 |
+| **Transpalatal arch** | No button; best when one side is intact | TPD4 p465 |
+| **Distal shoe** | E lost before 6 erupts; 1 mm below the mesial marginal ridge; Willet bar, Roche V | TPD4 p467-468; TOP p403 |
+| **Removable** | Brauer eight classes; mental age 2 1/2 years | TPD4 p476-477 |
+| **Regainers** | Jaffe 1963, lip bumper, open coil (Herbst), Gerber, Hotz, King 1977, Hawley, Bayardo 1986, NiTi bonded | TPD4 p478-481 |
+| **Band stabilization** | Sticky wax, wires, stapler or bobby pins, cyanoacrylate (easiest), green stick (most retentive) | TPD4 p457 |
+| **Newer maintainers** | E Z 2008 (bonded, adjustable), prefabricated, tube and loop (helix) | TPD4 p471 |
+| **Survival** | Band and loop 19.9 or 13 months; lower lingual arch 4; Fathian: 63 percent lasted | TPD4 p463, p477-478 |"""
             },
             {
                 "title": "37. Master Matrix: Serial Extraction (Chapter 36)",

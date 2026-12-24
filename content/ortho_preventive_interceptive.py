@@ -889,7 +889,7 @@ Carpezza (1997) calls it **supervised neglect** if incipient malocclusions are n
 | **Lip bumper (plumper)** | Heavy labial arch wire with an anterior acrylic flange that does not touch the lower anteriors; **relieves lip pressure**. Distalizes molars, usually bilaterally, by **loops** before the buccal tube or a **coil spring**; can be unilateral |
 | **Anterior regainer (Bayardo, 1986)** | Direct bonding: labial tubes on the lateral incisors, **0.014 inch** round wire inside an open coil spring |
 
-**Conflicts with TPD (Chapter 35):** in Bayardo's regainer TPD bonds the tubes to the **left central and right lateral** incisors *(TPD p447)*; TOP says the **lateral incisors** *(TOP p415)*. For the open coil, TOP's allowance is 2 to 3 mm; for Gerber, both books give 1 to 2 mm plus the space needed."""
+**Conflicts with TPD4 (Chapter 35):** in Bayardo's regainer TPD4 bonds the tubes to the **left central and right lateral** incisors *(TPD4 p481)*; TOP says the **lateral incisors** *(TOP p415)*. For the open coil, TOP and TPD4 *(p478)* both allow 2 to 3 mm; for Gerber, TOP and the 3rd edition *(TPD p446)* give 1 to 2 mm plus the space needed."""
             },
             {
                 "title": "4. Removable Space Regainers",

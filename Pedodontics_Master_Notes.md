@@ -197,261 +197,262 @@
 192. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
 193. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
 194. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
-195. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
-196. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
-197. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
-198. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
-199. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
-200. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
-201. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
-202. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
-203. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
-204. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
-205. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
-206. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
-207. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
-208. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
-209. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
-210. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
-211. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
-212. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
-213. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-214. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
-215. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
-216. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
-217. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
-218. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
-219. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
-220. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
-221. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
-222. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
-223. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
-224. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
-225. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
-226. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
-227. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
-228. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-229. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
-230. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
-231. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
-232. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
-233. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
-234. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
-235. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
-236. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
-237. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
-238. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
-239. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
-240. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
-241. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
-242. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
-243. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
-244. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
-245. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
-246. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
-247. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
-248. [Newer Restorative Materials: Nanocomposite, Smart Composites, Nanoionomer and Zirconomer](#resto_ch45_newer_materials) - *Restorative Dentistry*
-249. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
-250. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
-251. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
-252. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
-253. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
-254. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
-255. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
-256. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
-257. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
-258. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
-259. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
-260. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
-261. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
-262. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
-263. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
-264. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
-265. [Zirconia Crowns: History, Properties, Indications and Crown Systems](#resto_ch82_zirconia_material) - *Restorative Dentistry*
-266. [Zirconia Crowns: Tooth Preparation, Cementation, Modification and Limits](#resto_ch82_zirconia_technique) - *Restorative Dentistry*
-267. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
-268. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-269. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
-270. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
-271. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
-272. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
-273. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
-274. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
-275. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
-276. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-277. [Recent Developments in Pulp Testing](#pulp_ch52_recent_developments) - *Pulp Therapy*
-278. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-279. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-280. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-281. [Irrigation: Solutions, Syringes, Needles and Devices](#pulp_ch53_irrigation) - *Pulp Therapy*
-282. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-283. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-284. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-285. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-286. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-287. [Newer Pulpotomy Agents: Biodentine, Portland Cement, Calcium-Enriched Mixture, Platelet-Rich Plasma, Pulpotec and Natural Agents](#pulp_ch54_newer_pulpotomy_agents) - *Pulp Therapy*
-288. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-289. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-290. [Lesion Sterilization and Tissue Repair, and Newer Obturating Pastes](#pulp_ch55_lstr_newer_pastes) - *Pulp Therapy*
-291. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-292. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-293. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-294. [Rotary Files Made for Primary Teeth: Kedo, PrimePedo and Pro-AF-Baby](#pulp_ch56_pediatric_rotary_files) - *Pulp Therapy*
-295. [Revascularization and Pulp Regeneration: Concepts, Stem Cells, Scaffolds and Growth Factors](#pulp_ch83_concepts_triad) - *Pulp Therapy*
-296. [Revascularization: Case Selection, Two-Appointment Protocol and Follow-up](#pulp_ch83_clinical_protocol) - *Pulp Therapy*
-297. [Revascularization: Histology of the New Tissue, Problems, Merits and Limitations](#pulp_ch83_outcomes_problems) - *Pulp Therapy*
-298. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
-299. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
-300. [Gingivitis in Children: Stages and Types](#ging_ch58_stages_types) - *Gingiva and Periodontium*
-301. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
-302. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
-303. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
-304. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
-305. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
-306. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
-307. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
-308. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
-309. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
-310. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
-311. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
-312. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
-313. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
-314. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
-315. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
-316. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
-317. [Newer Injection Devices and Nonconventional Techniques for Pain Control](#surg_ch61_newer_devices) - *Oral Surgery and Trauma*
-318. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
-319. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
-320. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
-321. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
-322. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
-323. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-324. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-325. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-326. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-327. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-328. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-329. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-330. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
-331. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
-332. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
-333. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
-334. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
-335. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
-336. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-337. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-338. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-339. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-340. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
-341. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
-342. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
-343. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
-344. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
-345. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
-346. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
-347. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
-348. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
-349. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
-350. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
-351. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
-352. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
-353. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
-354. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
-355. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
-356. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
-357. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
-358. [Dental Care under General Anesthesia: Indications, ASA Status, Outpatient or Inpatient, Decision Making](#hosp_ch85_ga_decision) - *Hospital Dentistry and Drugs*
-359. [Full Mouth Rehabilitation under General Anesthesia: Step by Step and Operative Protocol](#hosp_ch85_ga_step_by_step) - *Hospital Dentistry and Drugs*
-360. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
-361. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
-362. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
-363. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
-364. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
-365. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
-366. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
-367. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
-368. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
-369. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
-370. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
-371. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
-372. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
-373. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
-374. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
-375. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
-376. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
-377. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
-378. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
-379. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
-380. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
-381. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
-382. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
-383. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
-384. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
-385. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
-386. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
-387. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
-388. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
-389. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
-390. [Presurgical Nasoalveolar Molding (PNAM): Deformity, History, Rationale, Objectives and Advantages](#special_ch86_pnam_rationale) - *Special Child*
-391. [PNAM Procedure: Preparation, Impression, Molding Plate, Taping and Activation](#special_ch86_pnam_plate_taping) - *Special Child*
-392. [PNAM Procedure: Nasal Stent, Bilateral Case, Follow-up, Complications and Modifications](#special_ch86_pnam_stent_followup) - *Special Child*
-393. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
-394. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
-395. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
-396. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
-397. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
-398. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
-399. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
-400. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
-401. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
-402. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
-403. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
-404. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
-405. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
-406. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
-407. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
-408. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
-409. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
-410. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
-411. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
-412. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
-413. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
-414. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
-415. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
-416. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
-417. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
-418. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
-419. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
-420. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
-421. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
-422. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
-423. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
-424. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
-425. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
-426. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
-427. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
-428. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
-429. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
-430. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
-431. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
-432. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
-433. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
-434. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
-435. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
-436. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
-437. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
-438. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
-439. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
-440. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
-441. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
-442. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
-443. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
-444. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
-445. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
-446. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
-447. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
-448. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
-449. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+195. [Newer Space Maintainers and Research on Space Maintainers](#ortho_ch35_newer_maintainers_research) - *Habits and Space Management*
+196. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
+197. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
+198. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
+199. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
+200. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
+201. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
+202. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
+203. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
+204. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
+205. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
+206. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
+207. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
+208. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
+209. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
+210. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
+211. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
+212. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
+213. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
+214. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
+215. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+216. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+217. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+218. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+219. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+220. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+221. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
+222. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
+223. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
+224. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
+225. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
+226. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
+227. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
+228. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
+229. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
+230. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+231. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+232. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
+233. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
+234. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
+235. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
+236. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
+237. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
+238. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
+239. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
+240. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
+241. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
+242. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
+243. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
+244. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
+245. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
+246. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
+247. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
+248. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
+249. [Newer Restorative Materials: Nanocomposite, Smart Composites, Nanoionomer and Zirconomer](#resto_ch45_newer_materials) - *Restorative Dentistry*
+250. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
+251. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
+252. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
+253. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
+254. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
+255. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
+256. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
+257. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
+258. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
+259. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
+260. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
+261. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
+262. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
+263. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
+264. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
+265. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
+266. [Zirconia Crowns: History, Properties, Indications and Crown Systems](#resto_ch82_zirconia_material) - *Restorative Dentistry*
+267. [Zirconia Crowns: Tooth Preparation, Cementation, Modification and Limits](#resto_ch82_zirconia_technique) - *Restorative Dentistry*
+268. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
+269. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
+270. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+271. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+272. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+273. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+274. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
+275. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
+276. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
+277. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
+278. [Recent Developments in Pulp Testing](#pulp_ch52_recent_developments) - *Pulp Therapy*
+279. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+280. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+281. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+282. [Irrigation: Solutions, Syringes, Needles and Devices](#pulp_ch53_irrigation) - *Pulp Therapy*
+283. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+284. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+285. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+286. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+287. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+288. [Newer Pulpotomy Agents: Biodentine, Portland Cement, Calcium-Enriched Mixture, Platelet-Rich Plasma, Pulpotec and Natural Agents](#pulp_ch54_newer_pulpotomy_agents) - *Pulp Therapy*
+289. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+290. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+291. [Lesion Sterilization and Tissue Repair, and Newer Obturating Pastes](#pulp_ch55_lstr_newer_pastes) - *Pulp Therapy*
+292. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+293. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+294. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+295. [Rotary Files Made for Primary Teeth: Kedo, PrimePedo and Pro-AF-Baby](#pulp_ch56_pediatric_rotary_files) - *Pulp Therapy*
+296. [Revascularization and Pulp Regeneration: Concepts, Stem Cells, Scaffolds and Growth Factors](#pulp_ch83_concepts_triad) - *Pulp Therapy*
+297. [Revascularization: Case Selection, Two-Appointment Protocol and Follow-up](#pulp_ch83_clinical_protocol) - *Pulp Therapy*
+298. [Revascularization: Histology of the New Tissue, Problems, Merits and Limitations](#pulp_ch83_outcomes_problems) - *Pulp Therapy*
+299. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
+300. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
+301. [Gingivitis in Children: Stages and Types](#ging_ch58_stages_types) - *Gingiva and Periodontium*
+302. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
+303. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
+304. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
+305. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
+306. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
+307. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
+308. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
+309. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
+310. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
+311. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
+312. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
+313. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
+314. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
+315. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
+316. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
+317. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
+318. [Newer Injection Devices and Nonconventional Techniques for Pain Control](#surg_ch61_newer_devices) - *Oral Surgery and Trauma*
+319. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
+320. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
+321. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
+322. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
+323. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
+324. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+325. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+326. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+327. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+328. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+329. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+330. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+331. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
+332. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
+333. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
+334. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
+335. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
+336. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
+337. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+338. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+339. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+340. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+341. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
+342. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
+343. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
+344. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
+345. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
+346. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
+347. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
+348. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
+349. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
+350. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
+351. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
+352. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
+353. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
+354. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
+355. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
+356. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
+357. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
+358. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
+359. [Dental Care under General Anesthesia: Indications, ASA Status, Outpatient or Inpatient, Decision Making](#hosp_ch85_ga_decision) - *Hospital Dentistry and Drugs*
+360. [Full Mouth Rehabilitation under General Anesthesia: Step by Step and Operative Protocol](#hosp_ch85_ga_step_by_step) - *Hospital Dentistry and Drugs*
+361. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
+362. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
+363. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
+364. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
+365. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
+366. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
+367. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
+368. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
+369. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
+370. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
+371. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
+372. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
+373. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
+374. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
+375. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
+376. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
+377. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
+378. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
+379. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
+380. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
+381. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
+382. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
+383. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
+384. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
+385. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
+386. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
+387. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
+388. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
+389. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
+390. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
+391. [Presurgical Nasoalveolar Molding (PNAM): Deformity, History, Rationale, Objectives and Advantages](#special_ch86_pnam_rationale) - *Special Child*
+392. [PNAM Procedure: Preparation, Impression, Molding Plate, Taping and Activation](#special_ch86_pnam_plate_taping) - *Special Child*
+393. [PNAM Procedure: Nasal Stent, Bilateral Case, Follow-up, Complications and Modifications](#special_ch86_pnam_stent_followup) - *Special Child*
+394. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
+395. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
+396. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
+397. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
+398. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
+399. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
+400. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
+401. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
+402. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
+403. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
+404. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
+405. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
+406. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
+407. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
+408. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
+409. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
+410. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
+411. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
+412. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
+413. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
+414. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
+415. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
+416. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
+417. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
+418. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
+419. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
+420. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
+421. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
+422. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
+423. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
+424. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
+425. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
+426. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
+427. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
+428. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
+429. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
+430. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
+431. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
+432. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
+433. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
+434. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
+435. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
+436. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
+437. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
+438. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
+439. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
+440. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
+441. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
+442. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
+443. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
+444. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
+445. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
+446. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
+447. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
+448. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
+449. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
+450. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -29994,7 +29995,7 @@ Draw a flowchart from **developing malocclusion** to the seven interceptive proc
 | **Lip bumper (plumper)** | Heavy labial arch wire with an anterior acrylic flange that does not touch the lower anteriors; **relieves lip pressure**. Distalizes molars, usually bilaterally, by **loops** before the buccal tube or a **coil spring**; can be unilateral |
 | **Anterior regainer (Bayardo, 1986)** | Direct bonding: labial tubes on the lateral incisors, **0.014 inch** round wire inside an open coil spring |
 
-**Conflicts with TPD (Chapter 35):** in Bayardo's regainer TPD bonds the tubes to the **left central and right lateral** incisors *(TPD p447)*; TOP says the **lateral incisors** *(TOP p415)*. For the open coil, TOP's allowance is 2 to 3 mm; for Gerber, both books give 1 to 2 mm plus the space needed.
+**Conflicts with TPD4 (Chapter 35):** in Bayardo's regainer TPD4 bonds the tubes to the **left central and right lateral** incisors *(TPD4 p481)*; TOP says the **lateral incisors** *(TOP p415)*. For the open coil, TOP and TPD4 *(p478)* both allow 2 to 3 mm; for Gerber, TOP and the 3rd edition *(TPD p446)* give 1 to 2 mm plus the space needed.
 
 
 #### 4. Removable Space Regainers
@@ -32539,10 +32540,10 @@ Draw a lower arch coloured in **three areas**, with what is measured in each: in
 **Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 7 min read
 
 ### High-Yield Key Points
-- Preventive orthodontics preserves what appears to be normal occlusion (Graber 1966; TPD Reference, p418; TOP Reference, p388).
-- Interceptive orthodontics recognizes and eliminates potential irregularities (AAO 1969; TPD p418; TOP p388).
-- The key difference between the two is timing (TPD p418; TOP p388).
-- Deciduous teeth act as a mould for the growth of the jaws (TPD p419-420; TOP p388).
+- Preventive orthodontics preserves what appears to be normal occlusion (Graber 1966; TPD4 Reference, p446; TOP Reference, p388).
+- Interceptive orthodontics recognizes and eliminates potential irregularities (AAO 1969; TPD4 p446; TOP p388).
+- The key difference between the two is timing (TPD4 p446; TOP p388).
+- Deciduous teeth act as a mould for the growth of the jaws (TPD4 p448; TOP p388).
 - Premature loss affects space, speech, esthetics, psychology, mastication and growth (TOP p389).
 - Shedding or eruption that differs by more than 3 months between quadrants needs investigation (TOP p390).
 
@@ -32567,32 +32568,32 @@ Draw a lower arch coloured in **three areas**, with what is measured in each: in
 
 | Term | Definition | Source |
 | :--- | :--- | :--- |
-| **Preventive orthodontics (Graber, 1966)** | "the action taken to preserve the integrity of what appears to be normal occlusion at a specific time." | TPD Reference, p418; TOP Reference, p388 |
+| **Preventive orthodontics (Graber, 1966)** | "the action taken to preserve the integrity of what appears to be normal occlusion at a specific time." | TPD4 Reference, p446; TOP Reference, p388 |
 | **Preventive orthodontics (Profitt and Ackerman, 1980)** | "prevention of potential interference with occlusal development." | TOP p388 |
 | **Preventive orthodontics (TOP's own)** | "a comprehensive monitoring of the developing dentition in a child and applying suitable measures to guide it to normal occlusion." | TOP p388 |
-| **Interceptive orthodontics (American Association of Orthodontists, 1969)** | "that phase of science and art of orthodontics employed to recognize and eliminate the potential irregularities and malpositions in the developing dentofacial complex." | TPD p418; TOP p388 |
+| **Interceptive orthodontics (American Association of Orthodontists, 1969)** | "that phase of science and art of orthodontics employed to recognize and eliminate the potential irregularities and malpositions in the developing dentofacial complex." | TPD4 p446; TOP p388 |
 | **Interceptive orthodontics (Profitt and Ackerman, 1980)** | "the elimination of existing interferences with the key factors involved in development of dentition." | TOP p388 |
 | **Interceptive orthodontics (TOP's own)** | "an early intervention in the developing dentition to minimize the developing malocclusion or eliminate the potential factors interfering with normal occlusion." | TOP p388 |
 
 
 #### 3. Prevention versus Interception
 
-*(TPD Reference, p418; TOP Reference, p388)*
+*(TPD4 Reference, p446; TOP Reference, p388)*
 
 * For the preventive approach to be truly effective it must be applied at its earliest, at the **primary prevention level**.
 * The key difference between prevention and interception lies primarily in **timing**.
 * **Preventive** procedures eliminate factors that may lead to malocclusion.
 * **Interceptive** procedures are undertaken when malocclusion is already developing, to stop a potential malocclusion becoming more severe.
 * Treatment given early may limit the damage, or sometimes even revert it to normal *(TOP p388)*.
-* Guiding the eruption and development of the primary and permanent dentitions is an integral part of pediatric dentistry. It should lead to a permanent dentition in harmonious, functional and esthetically acceptable occlusion *(TPD p418)*.
+* Guiding the eruption and development of the primary and permanent dentitions is an integral part of pediatric dentistry. It should lead to a permanent dentition in harmonious, functional and esthetically acceptable occlusion *(TPD4 p446)*.
 
 
 #### 4. Importance of the Deciduous Dentition
 
-*(TPD Reference, p419-420; TOP Reference, p388)*
+*(TPD4 Reference, p448; TOP Reference, p388)*
 
 * No other factor plays a more significant role in preventive and interceptive orthodontics than **preserving the deciduous dentition till its normal time of exfoliation**.
-* The deciduous teeth provide a **mould for the proper growth of the jaws**, so that permanent teeth have adequate space to align.
+* The deciduous teeth provide a **mould for the proper growth of the jaws** (printed "mold" in TPD4), so that permanent teeth have adequate space to align.
 
 **Implications of premature loss** *(TOP p389)*
 
@@ -32624,7 +32625,7 @@ Draw a lower arch coloured in **three areas**, with what is measured in each: in
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** what separates prevention from interception? **Timing** *(TPD p418)*.
+* **Catch question:** what separates prevention from interception? **Timing** *(TPD4 p446)*.
 * **Catch question:** principal cause of malocclusion of the permanent dentition? Neglected caries of deciduous teeth *(TOP p389)*.
 * **Catch question:** is pulpectomy preventive orthodontics? Yes, a tertiary preventive measure that prevents space loss *(TOP p390)*.
 * **Memory line for effects of early loss:** space, speech, smile, psyche, chewing, growth *(TOP p389)*.
@@ -32641,7 +32642,7 @@ Draw a time line from **normal occlusion** to **developing malocclusion**, with 
 
 | Feature | Preventive | Interceptive |
 | --- | --- | --- |
-| Timing | Before malocclusion develops (TPD p418) | While malocclusion is developing (TPD p418) |
+| Timing | Before malocclusion develops (TPD4 p446) | While malocclusion is developing (TPD4 p446) |
 | Aim | Preserve normal occlusion (Graber 1966) | Recognize and eliminate irregularities (AAO 1969) |
 | Profitt and Ackerman 1980 | Potential interference (TOP p388) | Existing interference (TOP p388) |
 
@@ -32651,10 +32652,10 @@ Draw a time line from **normal occlusion** to **developing malocclusion**, with 
 
 
 ### High-Yield Viva Voce Pearls
-- Define preventive orthodontics according to Graber. (Answer: The action taken to preserve the integrity of what appears to be normal occlusion at a specific time [TPD p418].)
-- Who defined interceptive orthodontics in 1969? (Answer: The American Association of Orthodontists [TPD p418].)
-- What is the key difference between prevention and interception? (Answer: Timing [TPD p418; TOP p388].)
-- Why is a deciduous tooth called a mould? (Answer: It guides proper growth of the jaws so permanent teeth have space to align [TPD p420].)
+- Define preventive orthodontics according to Graber. (Answer: The action taken to preserve the integrity of what appears to be normal occlusion at a specific time [TPD4 p446].)
+- Who defined interceptive orthodontics in 1969? (Answer: The American Association of Orthodontists [TPD4 p446].)
+- What is the key difference between prevention and interception? (Answer: Timing [TPD4 p446; TOP p388].)
+- Why is a deciduous tooth called a mould? (Answer: It guides proper growth of the jaws so permanent teeth have space to align [TPD4 p448].)
 - Name four effects of premature loss given by Rao (1998). (Answer: Arch length and occlusion changes, misarticulation of consonants, oral habits, psychological trauma [TOP p389].)
 - Which jaw follows a genetic growth trend in particular? (Answer: The mandible [TOP p389].)
 - What difference in shedding between quadrants is suspicious? (Answer: More than 3 months [TOP p390].)
@@ -32668,15 +32669,15 @@ Draw a time line from **normal occlusion** to **developing malocclusion**, with 
 **Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Occlusal, muscular and eruptive forces contribute to space closure (TPD Reference, p419).
-- Early loss of the second primary molar causes the greatest space loss (TPD p419, p422; TOP Reference, p392).
-- Most space is lost in the first 6 months; the most immediate loss is within 76 hours (TPD p422).
-- Maxillary spaces close faster than mandibular spaces (TPD p422).
-- Loss of one primary canine shifts the midline to the side of loss (TPD p419; TOP p393).
-- Loss of primary incisors after canine eruption rarely causes space loss (TOP p393; TPD p420).
+- Occlusal, muscular and eruptive forces contribute to space closure (TPD4 Reference, p447).
+- Early loss of the second primary molar causes the greatest space loss (TPD4 p447, p451; TOP Reference, p392).
+- Most space is lost in the first 6 months; the most immediate loss is within 76 hours, with maximum impact in the first 24 (TPD4 p451).
+- Maxillary spaces close faster than mandibular spaces (TPD4 p451).
+- Loss of one primary canine shifts the midline to the side of loss (TPD4 p447; TOP p393).
+- Loss of primary incisors after canine eruption rarely causes space loss (TOP p393; TPD4 p448).
 
 > [!TIP]
-> **Clinical Pearl:** If one primary canine is lost early because the arch is too short, remove the opposite canine as well and support with a space maintainer, so the incisors align symmetrically (TPD p419).
+> **Clinical Pearl:** If one primary canine is lost early because the arch is too short, remove the opposite canine as well and support with a space maintainer, so the incisors align symmetrically (TPD4 p447).
 
 > [!NOTE]
 > **Layman's Intuition — A Book Missing from the Shelf:**
@@ -32696,9 +32697,9 @@ Draw a time line from **normal occlusion** to **developing malocclusion**, with 
 
 **Principle:** every tooth is a unit held in place by the sum of forces on it, and it in turn maintains the integrity of the arch. When a proximal contact is lost through caries or loss of the tooth, the unopposed force moves the teeth. The mesial component of force is generally the unbalanced one, more so while the first permanent molar is erupting *(TOP Reference, p390)*.
 
-**Three forces of closure:** occlusal, muscular and eruptive *(TPD Reference, p419)*.
+**Three forces of closure:** occlusal, muscular and eruptive *(TPD4 Reference, p447)*.
 
-**Factors contributing to space closure** *(TPD p422)*
+**Factors contributing to space closure** *(TPD4 p450)*
 
 * **Inclination of the long axis of permanent molars:** it is mesially inclined, so the molar tends to shift mesially.
 * **Premature loss of deciduous teeth.**
@@ -32716,7 +32717,7 @@ Draw a time line from **normal occlusion** to **developing malocclusion**, with 
 
 #### 3. Buccal Segment
 
-*(TPD Reference, p419)*
+*(TPD4 Reference, p447)*
 
 **First primary molar area**
 
@@ -32734,7 +32735,7 @@ Draw a time line from **normal occlusion** to **developing malocclusion**, with 
 
 #### 4. Anterior Segment
 
-**Primary canine area** *(TPD Reference, p419)*
+**Primary canine area** *(TPD4 Reference, p447)*
 
 * Early loss is more often due to **erupting lateral incisors** than to caries.
 * **Unilateral loss:** larger permanent incisors migrate into the space; the **midline deviates to the side of space loss**.
@@ -32742,7 +32743,7 @@ Draw a time line from **normal occlusion** to **developing malocclusion**, with 
 * When the canine is lost because arch length is insufficient, it is best to **remove the opposite primary canine** to permit symmetrical alignment, and reinforce with a space maintainer.
 * Linguo-distal inclination collapses the anteriors lingually, with closure of space and midline shift *(Barber, 1987; TOP Reference, p393)*.
 
-**Primary incisor area** *(TPD p419)*
+**Primary incisor area** *(TPD4 p447-448)*
 
 * Lost through early childhood caries or trauma at any age.
 * **Close to normal exfoliation:** space maintenance is not needed.
@@ -32752,14 +32753,14 @@ Draw a time line from **normal occlusion** to **developing malocclusion**, with 
 
 #### 5. Loss of Individual Teeth
 
-*(TPD Table 35.1, p420; TOP Reference, p392-393)*
+*(TPD4 Table 35.1, p448; TOP Reference, p392-393)*
 
 | Tooth lost | What follows |
 | :--- | :--- |
 | **Maxillary first primary molar** | Primary canine shifts distally in the **first year only**, if at all. First permanent and second deciduous molars shift mesially, depending on duration of absence and age at loss. The erupting first premolar is guided along the mesial surface of the migrating second deciduous molar and lies close to the lateral incisor. The **permanent canine is blocked out** of the arch *(TOP p392)* |
 | **Maxillary second primary molar** | Permanent molar shifts mesially; canine and first deciduous molar shift distally. The first premolar erupts first, often with distal drift. **The second premolar is generally impacted** |
 | **Maxillary first and second molars** | Many factors interact and decide the outcome *(TOP p392)* |
-| **Mandibular molars** | Effect is similar for loss of D, E or both, explained by timing differences between canine and premolars *(TPD p420)* and by the orientation of premolar tooth buds and the sequence of eruption *(TOP p393)* |
+| **Mandibular molars** | Effect is similar for loss of D, E or both, explained by timing differences between canine and premolars *(TPD4 p448)* and by the orientation of premolar tooth buds and the sequence of eruption *(TOP p393)* |
 | **Mandibular D** | Permanent molar and second primary molar both tip forward |
 | **Mandibular E** | Permanent molar tips forward |
 | **Mandibular D and E** | Permanent molar tips forward, primary canine tips distally; premolars impacted and midline shifts |
@@ -32771,7 +32772,7 @@ Draw a time line from **normal occlusion** to **developing malocclusion**, with 
 
 #### 6. Amount of Space Loss
 
-**Space loss by year** *(TPD Reference, p422)*
+**Space loss by year** *(TPD4 Reference, p451)*
 
 | | Maxilla D | Maxilla E | Mandible D | Mandible E |
 | :--- | :--- | :--- | :--- | :--- |
@@ -32790,11 +32791,13 @@ Draw a time line from **normal occlusion** to **developing malocclusion**, with 
 | **Ronnerman and Thilander (1977)** | 0.5-1.4 | 3.7-4.5 | 1.7 | 6.8-3.1 (as printed) | 2.1 | - |
 | **Rao and Sarkar (1999)** | 1.11 | 2.05 | 2.58 | 0.40 | 1.23 | 1.38 |
 
-* **Pederson et al. (1978):** 50 percent of the population underwent changes owing to premature extraction *(TPD p422)*.
-* **Cohen (1941), Seipel (1949), Richardson (1965):** loss of the second deciduous molar causes greater space loss *(TPD p422)*.
+* **Pederson et al. (1978):** 50 percent of the population underwent changes owing to premature extraction *(TPD4 p451)*.
+* **Cohen (1941), Seipel (1949), Richardson (1965):** loss of the second deciduous molar causes greater space loss *(TPD4 p451)*.
 * **Severe caries** alone: about 1 mm loss in both arches; 1.5 to 2.5 mm in TOP's own patients *(TOP p392)*.
 
-**Conflict (which jaw loses more):** TPD says maxillary spaces close faster, yet quotes **Olsen (1959)**: greater loss in the mandible owing to the mesial axial orientation of the first molar *(p422)*. TOP says several studies found the maximum in the maxilla after loss of E, but its own patients lost most in the **mandible**, total more than 2.5 mm *(p392)*.
+**Conflict (which jaw loses more):** TPD4 says maxillary spaces close faster, yet quotes **Olsen (1959)**: greater loss in the mandible owing to the mesial axial orientation of the first molar *(p451)*. TOP says several studies found the maximum in the maxilla after loss of E, but its own patients lost most in the **mandible**, total more than 2.5 mm *(p392)*. TPD4 adds two more opposite views: **Helm (1970)**, closure more common in the mandible; **Ronnerman and Thilander (1978)**, more common in the maxilla *(p451)*.
+
+**Stewart settles it for the clinic:** the loss in millimetres is worse in the **maxilla**, but the clinical management is worse in the **lower arch**, because molar space is harder to regain there *(TPD4 p451)*.
 
 
 #### 7. Rate and Time of Closure
@@ -32802,27 +32805,39 @@ Draw a time line from **normal occlusion** to **developing malocclusion**, with 
 | Author | Finding | Source |
 | :--- | :--- | :--- |
 | **Unger (1938)** | The earlier a tooth is lost, the greater the initial rate of space loss | TOP p390 |
-| **Breakspear** | Maxillary D 0.8 mm; mandibular D 0.9 mm; maxillary E 2.2 mm; mandibular E 1.7 mm | TPD p422 |
-| **Clinch and Healy** | 6.1 mm lost before eruption of the permanent molar; 3.7 mm after | TPD p422 |
+| **Breakspear** | Maxillary D 0.8 mm; mandibular D 0.9 mm; maxillary E 2.2 mm; mandibular E 1.7 mm | TPD4 p451 |
+| **Clinch and Healy** | 6.1 mm lost before eruption of the permanent molar; 3.7 mm after | TPD4 p451 |
 | **Seward (1965)** | Maxilla: continual closure of 1.5 mm per year in all individuals. Mandible: mean 1.0 mm per year, widely varying | TOP p390 |
 | **Northway (1984)** | More space lost in the first year than in successive years. Maxilla is age related: 4.1 mm at 6 years, 2.1 mm at 7 years, less than 1.5 mm when older. Mandible unrelated to age: 2.6 to 3.2 mm in 4 years | TOP p390 |
-| **Padma Kumari and Retnakumari (2006)** | 40 children of 6 to 9 years, lower D extracted on one side, casts at 2, 4, 6 and 8 months: significant loss on the extraction side, none on the control side; rate greatest in the **first four months** | TPD p423 |
+| **Padma Kumari and Retnakumari (2006)** | 40 children of 6 to 9 years, lower D extracted on one side, casts at 2, 4, 6 and 8 months: significant loss on the extraction side, none on the control side | TPD Reference, p423 |
+| **The same study in the 4th edition** | D space, intermolar arch width, arch length and perimeter measured on casts. D space fell by **0.64, 1.3, 1.64 and 1.75 mm** at 2, 4, 6 and 8 months; maximum loss in the **first 4 months** | TPD4 p451 |
+| **Tunison et al (2008)** | Immediate loss of **1.5 mm per side in the mandible and 1 mm in the maxilla**. Rarely of clinical significance, except where there is already a severe predisposition to arch length deficiency | TPD4 p451 |
 
-* The **younger** the patient, the more the space loss *(TPD p422)*.
-* Maximum loss in the **first 6 months**; most immediate loss within **76 hours** *(TPD p422)*.
+* The **younger** the patient, the more the space loss *(TPD4 p451)*.
+* Maximum loss in the **first 6 months**; most immediate loss within **76 hours**, with the maximum impact in the **first 24 hours**, because the bony trabeculae collapse and adjacent teeth move easily *(TPD4 p451)*.
+* **Incidence of closure rises with time since extraction** *(TPD4 p450)*:
 
-**Conflict:** Breakspear's mandibular D value is 0.9 mm in TPD *(p422)* and 0.7 mm in TOP *(Table 4c, p391)*.
+| Author | Closure | Time since loss |
+| :--- | :--- | :--- |
+| **Seipel (1946)** | 98 percent | More than 14 months |
+| **Weber (1949)** | 87 percent | Average of 6 months |
+| **Seward (1965)** | 99 percent | More than a year |
+| **Breakspear (1961)** | 98 percent | More than a year |
+
+**Print point:** TPD4 gives the ages in the Padma Kumari study as "46-49-year olds" *(p451)*. The 3rd edition says 6 to 9 years *(TPD p423)*, which is the sensible reading.
+
+**Conflict:** Breakspear's mandibular D value is 0.9 mm in TPD4 *(p451)* and 0.7 mm in TOP *(Table 4c, p391)*.
 
 
 #### 8. Direction of Closure
 
 | Author | Maxilla | Mandible |
 | :--- | :--- | :--- |
-| **Stewart FS (1965)** *(TPD p422)* | All except one of 12 extraction spaces closed by **mesial migration** of teeth distal to the space | All losses greater than 2 mm came mainly from **distal movement** of teeth mesial to the space |
+| **Stewart FS (1965)** *(TPD4 p451)* | All except one of 12 extraction spaces closed by **mesial migration** of teeth distal to the space | All losses greater than 2 mm came mainly from **distal movement** of teeth mesial to the space |
 | **Earlier studies** *(TOP p392)* | Mesial movement of posterior teeth | Distal migration of anterior teeth |
 | **Northway et al (1984)** *(TOP p392)* | Greatest loss from the molar moving **mesially** | The same: molar moving mesially |
 
-* **Rose JS (1966):** closure occurs by forward migration or by rotation of teeth distal to the site *(TPD p422)*.
+* **Rose JS (1966):** closure occurs by forward migration or by rotation of teeth distal to the site *(TPD4 p451)*.
 * **Kronfeld's theory:** neutral areas lie **between the bicuspids in the maxilla** and **just mesial to the first molar in the mandible**. Teeth anterior to the neutral area erupt to the distal; the distal teeth migrate forward *(TOP p392)*.
 
 
@@ -32842,20 +32857,45 @@ Draw a time line from **normal occlusion** to **developing malocclusion**, with 
 | Pedersen | 8 years | 50 | 1978 |
 | Tandon et al | 7-8 years | 48 | 1987 |
 
-* **Cavalcanti AL (Campina Grande, Brazil):** 24.9 percent had lost primary molars, no difference between genders (P > 0.05); highest in 9 year-olds (27.2 percent); lower primary molars most often missing (74.3 percent) *(TPD p420)*.
+* **Cavalcanti AL (Campina Grande, Brazil):** 24.9 percent had lost primary molars, no difference between genders (P > 0.05); highest in 9 year-olds (27.2 percent); lower primary molars most often missing (74.3 percent) *(TPD4 p448-449)*.
 * By 7 to 8 years almost **50 to 60 percent** of children start to show mutilated occlusion from early loss of primary teeth, mostly through caries of deciduous molars *(TOP p390)*.
 * Extraction of deciduous molars causes crowding by space loss with rotation, tipping or bodily movement *(TOP p390)*.
 
+**Which primary molar is lost early most often?** *(TPD4 p448)*
 
-#### 10. High-Yield Viva Pearls & Rapid Review
+| Study | Finding |
+| :--- | :--- |
+| **Ronnerman (1974)** | Maxillary second molar (72 percent) > mandibular second (61) > mandibular first (38) > maxillary first (30) |
+| **SS Ahmed (2012)** | Boys 9.28 percent, girls 7.22 percent; highest at 8 years; **lower first** molars most affected, then upper first; more teeth lost on the right side |
 
-* **Catch question:** which single tooth loss needs the most attention? The **second primary molar**, the buttress of the first permanent molar *(TPD p419)*.
-* **Catch question:** which tooth is impacted after early loss of the maxillary E? The **second premolar** *(TPD p420)*. After loss of the maxillary D? The **canine** is blocked out *(TOP p392)*.
-* **Catch question:** the midline moves which way? Towards the side of loss *(TPD p419)*.
-* **Catch question:** usual cause of early primary canine loss? Erupting lateral incisors, not caries *(TPD p419)*.
+**Conflict:** Ronnerman puts the **second** molars on top, SS Ahmed the **first** molars. Both are on the same page.
 
 
-#### 11. Must-Draw Diagram: Drift after Loss of D and of E
+#### 10. Which Losses Need Space Holding: Expert Views
+
+*(TPD4 Reference, p451)*
+
+| Author | Advice |
+| :--- | :--- |
+| **MacGregor (review), incisors** | Hold maxillary and mandibular incisor space **only if lost before the primary canines erupt**, because the canines "may push the deciduous laterals mesially" |
+| **MacGregor, primary canine** | Hold the space after premature loss, to prevent midline shift |
+| **MacGregor, mandibular incisors lost after the canines erupt** | Not necessary: "because the lower arch is inside the upper arch space loss ensues; space reopens when the permanent teeth erupt" |
+| **Kisling** | After **7.5 to 8 years**, that is after the first permanent molars erupt, no maintainer is needed when a **first** primary molar is lost |
+| **Laing et al (2009) and Northway (2000)** | Loss of the maxillary **first** primary molar leads to **impaction of the permanent canine**, although loss of the second primary molar costs more space |
+
+**Conflict:** Kisling's advice differs from the general rule in the same chapter that a maintainer should **always** be placed after loss of the first deciduous molar *(TPD4 p447)*.
+
+
+#### 11. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which single tooth loss needs the most attention? The **second primary molar**, the buttress of the first permanent molar *(TPD4 p447)*.
+* **Catch question:** which tooth is impacted after early loss of the maxillary E? The **second premolar** *(TPD4 p448)*. After loss of the maxillary D? The **canine** is blocked out *(TOP p392)*.
+* **Catch question:** the midline moves which way? Towards the side of loss *(TPD4 p447)*.
+* **Catch question:** usual cause of early primary canine loss? Erupting lateral incisors, not caries *(TPD4 p447)*.
+* **Catch question:** why is most space lost in the first 24 hours? The bony trabeculae collapse *(TPD4 p451)*.
+
+
+#### 12. Must-Draw Diagram: Drift after Loss of D and of E
 
 Draw two maxillary quadrants: with **D lost**, 6 and E move mesially and the canine is blocked out; with **E lost**, 6 swings mesially, C and D drift distally and the second premolar is impacted. View the vector diagram in the **Diagrams & Spotters** tab.
 
@@ -32866,10 +32906,10 @@ Draw two maxillary quadrants: with **D lost**, 6 and E move mesially and the can
 
 | Feature | First primary molar | Second primary molar |
 | --- | --- | --- |
-| Teeth moving mesially | 6 and E (TPD p420) | 6 (TPD p420) |
+| Teeth moving mesially | 6 and E (TPD4 p448) | 6 (TPD4 p448) |
 | Teeth moving distally | C, first year only if at all | C and D |
-| Tooth without space | Permanent canine (TOP p392) | Second premolar (TPD p420) |
-| Loss in the third year | 3.2 mm (TPD p422) | 8.0 mm (TPD p422) |
+| Tooth without space | Permanent canine (TOP p392) | Second premolar (TPD4 p448) |
+| Loss in the third year | 3.2 mm (TPD4 p451) | 8.0 mm (TPD4 p451) |
 
 
 > [!IMPORTANT]
@@ -32877,20 +32917,25 @@ Draw two maxillary quadrants: with **D lost**, 6 and E move mesially and the can
 
 
 ### High-Yield Viva Voce Pearls
-- Which three forces contribute to space closure? (Answer: Occlusal, muscular and eruptive [TPD p419].)
-- Why is the second primary molar called a buttress? (Answer: It guides and supports eruption of the first permanent molar [TPD p419].)
-- Which tooth is impacted after early loss of the maxillary second primary molar? (Answer: The second premolar [TPD p420].)
+- Which three forces contribute to space closure? (Answer: Occlusal, muscular and eruptive [TPD4 p447].)
+- Why is the second primary molar called a buttress? (Answer: It guides and supports eruption of the first permanent molar [TPD4 p447].)
+- Which tooth is impacted after early loss of the maxillary second primary molar? (Answer: The second premolar [TPD4 p448].)
 - Which tooth is blocked out after loss of the maxillary first primary molar? (Answer: The permanent canine [TOP p392].)
-- When is maximum space lost? (Answer: In the first 6 months; most immediate loss is within 76 hours [TPD p422].)
-- Space lost in the third year after loss of the maxillary E? (Answer: 8.0 mm [TPD p422].)
-- How does the midline move after loss of one primary canine? (Answer: Towards the side of loss [TPD p419].)
-- What did Smyd point out? (Answer: The lower the axis of mandibular rotation relative to the occlusal plane, the less horizontal thrust on teeth in occlusion [TPD p422].)
-- State Clinch and Healy's figures. (Answer: 6.1 mm before and 3.7 mm after eruption of the permanent molar [TPD p422].)
+- When is maximum space lost? (Answer: In the first 6 months; most immediate loss is within 76 hours [TPD4 p451].)
+- Space lost in the third year after loss of the maxillary E? (Answer: 8.0 mm [TPD4 p451].)
+- How does the midline move after loss of one primary canine? (Answer: Towards the side of loss [TPD4 p447].)
+- What did Smyd point out? (Answer: The lower the axis of mandibular rotation relative to the occlusal plane, the less horizontal thrust on teeth in occlusion [TPD4 p450].)
+- State Clinch and Healy's figures. (Answer: 6.1 mm before and 3.7 mm after eruption of the permanent molar [TPD4 p451].)
 - Where are Kronfeld's neutral areas? (Answer: Between the bicuspids in the maxilla and just mesial to the first molar in the mandible [TOP p392].)
-- How do mandibular spaces close according to Stewart? (Answer: Mainly by distal movement of teeth mesial to the space [TPD p422].)
-- How do the maxillary spaces close? (Answer: By mesial migration of teeth distal to the space [TPD p422].)
+- How do mandibular spaces close according to Stewart? (Answer: Mainly by distal movement of teeth mesial to the space [TPD4 p451].)
+- How do the maxillary spaces close? (Answer: By mesial migration of teeth distal to the space [TPD4 p451].)
 - Space loss from severe caries alone? (Answer: About 1 mm in both arches [TOP p392].)
 - Is space lost after early loss of primary incisors? (Answer: Rarely, especially if the primary canines have erupted [TOP p393].)
+- Why is the first 24 hours after extraction important? (Answer: Bony trabeculae collapse, so adjacent teeth move easily [TPD4 p451].)
+- Which primary molar is lost early most often according to Ronnerman? (Answer: The maxillary second molar, 72 percent [TPD4 p448].)
+- What did Tunison et al find in 2008? (Answer: Immediate loss of 1.5 mm per side in the mandible and 1 mm in the maxilla [TPD4 p451].)
+- When does Kisling say no maintainer is needed after loss of D? (Answer: After 7.5 to 8 years, once the first permanent molars have erupted [TPD4 p451].)
+- When should incisor space be held according to MacGregor? (Answer: Only if the incisor is lost before the primary canines erupt [TPD4 p451].)
 
 
 ---
@@ -32900,15 +32945,15 @@ Draw two maxillary quadrants: with **D lost**, 6 and E move mesially and the can
 **Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Place the appliance as soon as possible after extraction, as closure occurs within six months (TPD Reference, p422).
-- About 1 mm of bone resorbs in 4 to 5 months, so bone over the successor is an indication (TPD p423).
-- A tooth erupts after about two-thirds root formation (TPD p423).
-- 1 mm of space is gained per 1 mm depth of the curve of Spee (TPD p423).
+- Place the appliance as soon as possible after extraction, as closure occurs within six months (TPD4 Reference, p450).
+- About 1 mm of bone resorbs in 4 to 5 months, so bone over the successor is an indication (TPD4 p451).
+- A tooth erupts after about two-thirds root formation (TPD4 p451).
+- 1 mm of space is gained per 1 mm depth of the curve of Spee (TPD4 p452).
 - Perform at least two space analyses rather than rely on one (TOP Reference, p395).
 - Tanaka and Johnson: half the width of 4 lower incisors plus 10.5 (mandible) or 11.0 (maxilla) (TOP p395).
 
 > [!TIP]
-> **Clinical Pearl:** Judge by dental age and root formation of the successor, not by the birthday (TPD p423; TOP p393).
+> **Clinical Pearl:** Judge by dental age and root formation of the successor, not by the birthday (TPD4 p451-452; TOP p393).
 
 > [!NOTE]
 > **Layman's Intuition — Measure before Buying the Sofa:**
@@ -32919,14 +32964,14 @@ Draw two maxillary quadrants: with **D lost**, 6 and E move mesially and the can
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define space maintenance and explain the factors influencing the placement of space maintainers (*TPD questionnaire, p447*). What factors are considered before instituting a space maintainer program? (*TOP self-assessment, p408*)
+* **Long Essay (15 Marks):** Define space maintenance and explain the factors influencing the placement of space maintainers (*TPD4 questionnaire, p482*). What factors are considered before instituting a space maintainer program? (*TOP self-assessment, p408*)
 * **Short Notes (5 Marks each):** (a) Indications and contraindications of space maintainers; (b) Determinants of appliance selection; (c) Space discrepancy analysis.
 * **Brief Answers (2 Marks each):** (1) Tanaka and Johnson prediction; (2) Bone covering as a guide; (3) Curve of Spee and space; (4) Adverse effects of space maintainers.
 
 
 #### 2. Indications of Space Maintainers
 
-*(TPD Reference, p420)*
+*(TPD4 Reference, p449)*
 
 * Space after premature loss of deciduous teeth shows **signs of closing**.
 * Use will aid, or make less complicated, future orthodontic treatment.
@@ -32938,7 +32983,7 @@ Draw two maxillary quadrants: with **D lost**, 6 and E move mesially and the can
 
 #### 3. Contraindications of Space Maintainers
 
-*(TPD Reference, p421)*
+*(TPD4 Reference, p449)*
 
 * Radiograph shows that the succedaneous tooth will **erupt soon**.
 * Radiograph shows **one third of the root** of the succedaneous tooth already calcified.
@@ -32946,28 +32991,29 @@ Draw two maxillary quadrants: with **D lost**, 6 and E move mesially and the can
 * Space shows **no signs of closing**.
 * Succedaneous tooth is **absent**.
 
-**Conflict (root formation):** TPD lists one third root calcified as a contraindication *(p421)* but says a tooth erupts after two-thirds root formation *(p423)*. TOP indicates a band and loop while root length is **less than half** and the premolar is more than 2 years from eruption *(p407)*, and uses **three quarters** root development as the guide when bone was lost to infection *(p393)*.
+**Conflict (root formation):** TPD4 lists one third root calcified as a contraindication *(p449)* but says a tooth erupts after two-thirds root formation *(p451)*. TOP indicates a band and loop while root length is **less than half** and the premolar is more than 2 years from eruption *(p407)*, and uses **three quarters** root development as the guide when bone was lost to infection *(p393)*.
 
 
-#### 4. Factors Affecting Planning (TPD)
+#### 4. Factors Affecting Planning (TPD4)
 
-*(TPD Reference, p422-423)*
+*(TPD4 Reference, p450-452)*
 
 | Factor | Why it matters |
 | :--- | :--- |
-| **Time elapsed since tooth loss** | McDonald and Avery: closure usually takes place within **six months**, so place the appliance as soon as possible |
+| **Time elapsed since tooth loss** | McDonald and Avery: closure usually takes place within **six months**, so place the appliance as soon as possible. The longer the time, the greater the incidence of closure |
 | **Amount, rate and direction of space loss** | See the topic on space loss |
 | **Eruption status of adjacent teeth** | Shows mesial shift of molars and distal tipping of canines |
-| **Bone coverage over the tooth** | McDonald: **1 mm of bone resorbs in 4 to 5 months**; bone present over the successor is an indication |
+| **Bone coverage over the tooth** | McDonald: **1 mm of bone resorbs in 4 to 5 months**; 1 mm or more of bone over the successor is an indication. "If the space is > 2 mm, fixed appliance, and if less < 2 mm, removable appliance" *(p451)* |
 | **Eruption status of the succedaneous tooth** | Judged by root completion; eruption after **two-thirds** root formation |
-| **Dental age** | Calculated from the last tooth erupted in normal sequence, by comparison with eruption charts, or by the methods of Gustafson and Koch or Gron and Moorees |
+| **Dental age** | Calculated from the last tooth erupted in normal sequence, by comparison with eruption charts, or by the methods of Gustafson and Koch or Gron and Moorrees (see Chapter 13) |
 | **Sequence of eruption** | If the mandibular E is lost and the second permanent molar erupts before the second premolar, mesial force on the first molar causes arch length loss |
 | **Delayed eruption** | Over-retained or ankylosed primary teeth or impacted permanent teeth; after their removal an appliance may hold the space |
 | **Available space** | Shows whether the deficiency is developmental or from a pre-existing condition; mixed dentition analysis predicts the space |
 | **Arch length adequacy** | Position of incisors, leeway space, incisor liability |
 | **Curve of Spee** | Andrews: ideal occlusion has a near flat curve. **1 mm of space gained per 1 mm depth** |
-| **Abnormal oral habits** | Abnormal pressure on the arches influences type and planning |
-| **Miscellaneous** | Growth of jaws, proximal caries, wear and attrition |
+| **Abnormal oral habits** | Abnormal pressure on the arches influences type and planning. **Strong mentalis:** collapse of the arch and distal drift of the anterior segment after loss of mandibular molars or canines. **Thumb or digit sucking:** may start collapse of the arches. **Tongue thrust:** goes with hyperactive mentalis and inferior orbicularis oris |
+| **Interdigitation** | Cuspal height is believed to stabilize the dentition. **Gould (1965):** cuspal interlocking is a physical barrier to migration. **Davey (1967, also printed "Devey"):** high cusps inhibit drifting |
+| **Miscellaneous** | Growth of jaws, proximal caries, wear and attrition: each may gain or lose space |
 
 
 #### 5. Variables Influencing Space Control (TOP)
@@ -33028,7 +33074,7 @@ Compare **space required** with **space available**, by radiographs, study model
 
 #### 8. Determinants of Appliance Selection
 
-| Factor | TPD Reference, p421-422 (according to DCNA 1978) | TOP Reference, p396 |
+| Factor | TPD4 Reference, p450 (according to DCNA 1978) | TOP Reference, p396 |
 | :--- | :--- | :--- |
 | **Patient cooperation** | More needed for removable appliances, which must be worn for a given time | Same |
 | **Integrity** | Consider how often the appliance breaks or is lost in long-term wear | All types break; the **mandibular removable** appliance is most susceptible, fixed are better (Wright and Kennedy, printed 1968) |
@@ -33055,8 +33101,8 @@ Compare **space required** with **space available**, by radiographs, study model
 
 #### 10. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** when is a space maintainer *not* needed although a tooth is lost early? Successor about to erupt, successor absent, extra space, or no sign of closing *(TPD p421)*.
-* **Catch question:** 3 mm of bone over the premolar means how long? About 12 to 15 months, from 1 mm in 4 to 5 months *(calculated from TPD p423)*.
+* **Catch question:** when is a space maintainer *not* needed although a tooth is lost early? Successor about to erupt, successor absent, extra space, or no sign of closing *(TPD4 p449)*.
+* **Catch question:** 3 mm of bone over the premolar means how long? About 12 to 15 months, from 1 mm in 4 to 5 months *(calculated from TPD4 p451)*.
 * **Catch question:** which analysis needs only the lower incisors? Tanaka and Johnson *(TOP p395)*.
 * **Worked example (extra):** four lower incisors total 23 mm. Half is 11.5; mandibular 3+4+5 = 22.0 mm, maxillary = 22.5 mm per quadrant.
 
@@ -33083,12 +33129,12 @@ Draw the decision path: **successor present**, **eruption not near**, **space ad
 
 
 ### High-Yield Viva Voce Pearls
-- Give three contraindications of space maintainers. (Answer: Successor about to erupt, successor absent, space greater than needed [TPD p421].)
-- How long must space be held to indicate a maintainer? (Answer: Two years or longer [TPD p420].)
-- How fast does bone over a successor resorb? (Answer: 1 mm in 4 to 5 months [TPD p423].)
-- At what root stage does a tooth erupt? (Answer: After two-thirds root formation [TPD p423].)
-- How much space is gained from the curve of Spee? (Answer: 1 mm per 1 mm of depth [TPD p423].)
-- What is dental age? (Answer: Age calculated from the last tooth erupted in normal eruption sequence [TPD p423].)
+- Give three contraindications of space maintainers. (Answer: Successor about to erupt, successor absent, space greater than needed [TPD4 p449].)
+- How long must space be held to indicate a maintainer? (Answer: Two years or longer [TPD4 p449].)
+- How fast does bone over a successor resorb? (Answer: 1 mm in 4 to 5 months [TPD4 p451].)
+- At what root stage does a tooth erupt? (Answer: After two-thirds root formation [TPD4 p451].)
+- How much space is gained from the curve of Spee? (Answer: 1 mm per 1 mm of depth [TPD4 p452].)
+- What is dental age? (Answer: Age calculated from the last tooth erupted in normal eruption sequence [TPD4 p451-452].)
 - State the Tanaka and Johnson formula. (Answer: Half the width of four lower incisors plus 10.5 for the mandibular and 11.0 for the maxillary canine and premolars of one quadrant [TOP p395].)
 - Which analysis is stated to be the most accurate? (Answer: Hixon and Oldfather [TOP p395].)
 - Which analysis is most commonly used? (Answer: Moyer's [TOP p395].)
@@ -33096,7 +33142,9 @@ Draw the decision path: **successor present**, **eruption not near**, **space ad
 - When is bone covering a poor guide? (Answer: When the tooth was lost to infection; use root formation [TOP p393].)
 - Which removable appliance breaks most? (Answer: The mandibular removable appliance [TOP p396].)
 - State the AAPD objective of space maintenance. (Answer: To prevent loss of arch length, width and perimeter by maintaining the relative position of the existing dentition [TPD p424].)
-- Why should fixed appliances be removed periodically? (Answer: To check decalcification, polish the tooth and recement [TPD p421].)
+- Why should fixed appliances be removed periodically? (Answer: To check decalcification, polish the tooth and recement [TPD4 p450].)
+- What did Gould and Davey say about interdigitation? (Answer: Gould 1965, cuspal interlocking is a physical barrier; Davey 1967, high cusps inhibit drifting [TPD4 p452].)
+- Fixed or removable according to the amount of space? (Answer: More than 2 mm, fixed; less than 2 mm, removable [TPD4 p451].)
 
 
 ---
@@ -33106,15 +33154,15 @@ Draw the decision path: **successor present**, **eruption not near**, **space ad
 **Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- JC Brauer coined the term space maintenance in 1941 (TPD Reference, p419).
-- Boucher: a space maintainer is a fixed or removable appliance that preserves space after premature loss of primary teeth (TPD p419).
-- Gainsforth 1955 defined space control (TPD p419).
-- Classifications: Hitchcock, Raymond C Thourow, Hinrichsen (TPD p422).
-- In the primary dentition a lost second molar needs a distal shoe; a lost first molar needs a band or crown and loop (TPD p420).
-- In the mixed dentition, eruption of the permanent lateral incisors changes the choice of appliance (TPD p421).
+- JC Brauer coined the term space maintenance in 1941 (TPD4 Reference, p447).
+- Boucher: a space maintainer is a fixed or removable appliance that preserves space after premature loss of primary teeth (TPD4 p447).
+- Gainsforth 1955 defined space control (TPD4 p447).
+- Classifications: Hitchcock, Raymond C Thourow, Hinrichsen (TPD4 p450).
+- In the primary dentition a lost second molar needs a distal shoe; a lost first molar needs a band or crown and loop (TPD4 p448).
+- In the mixed dentition, eruption of the permanent lateral incisors changes the choice of appliance (TPD4 p449).
 
 > [!TIP]
-> **Clinical Pearl:** Before choosing a lower lingual arch, look for the permanent lateral incisors: until they erupt, use a band or crown and loop (TPD p421, p433).
+> **Clinical Pearl:** Before choosing a lower lingual arch, look for the permanent lateral incisors: until they erupt, use a band or crown and loop (TPD4 p449, p463).
 
 > [!NOTE]
 > **Layman's Intuition — Reserving a Seat:**
@@ -33125,7 +33173,7 @@ Draw the decision path: **successor present**, **eruption not near**, **space ad
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Classify space maintainers and give their indications and contraindications (*TPD questionnaire, p447; TOP self-assessment, p408*).
+* **Long Essay (15 Marks):** Classify space maintainers and give their indications and contraindications (*TPD4 questionnaire, p482; TOP self-assessment, p408*).
 * **Short Notes (5 Marks each):** (a) Ideal requirements of space maintainers; (b) Space maintenance in the primary dentition; (c) Fixed space maintainers.
 * **Brief Answers (2 Marks each):** (1) Define space maintainer, space maintenance and space management (*TOP p408*); (2) Hinrichsen's classification; (3) Objectives of space maintenance.
 
@@ -33134,24 +33182,25 @@ Draw the decision path: **successor present**, **eruption not near**, **space ad
 
 | Term | Definition | Source |
 | :--- | :--- | :--- |
-| **Space maintenance (JC Brauer, 1941)** | "the process of maintaining a space in a given arch previously occupied by a tooth or a group of teeth." | TPD Reference, p419 |
+| **Space maintenance (JC Brauer, 1941)** | "the process of maintaining a space in a given arch previously occupied by a tooth or a group of teeth." | TPD4 Reference, p447 |
 | **Space maintenance (TOP)** | "the provision of an appliance (active or passive) which is concerned only with the control of space loss without taking into consideration, measures to supervise the development of dentition." | TOP Reference, p396 |
-| **Space control (Gainsforth, 1955)** | "careful supervision of the developing dentition; it reflects an understanding of the dynamic nature of occlusal development." | TPD p419 |
+| **Space control (Gainsforth, 1955)** | "careful supervision of the developing dentition; it reflects an understanding of the dynamic nature of occlusal development." | TPD4 p447 |
+| **Space supervision (Moyers)** | "when the judgment of the dentist determines that the individual patient's occlusion will have a better chance of obtaining optimum development through supervised intervention of the transitional dentition than without clinician directed supervision." | TPD4 p447 |
 | **Space management (control)** | "includes measures that diagnose and prevent/intercept situations, so as to guide the development of dentition and occlusion." | TOP p396 |
-| **Space maintainer (Boucher)** | "a fixed or removable appliance designed to preserve the space created by the premature loss of a primary tooth or a group of teeth." | TPD p419 |
+| **Space maintainer (Boucher)** | "a fixed or removable appliance designed to preserve the space created by the premature loss of a primary tooth or a group of teeth." | TPD4 p447 |
 | **Space maintainers (TOP)** | "appliances used to maintain space or regain minor amounts of space lost, so as to guide the unerupted tooth into a proper position in the arch." | TOP p396 |
 
 
 #### 3. Objectives and Requirements
 
-**Objectives of space maintenance** *(TPD Reference, p419)*
+**Objectives of space maintenance** *(TPD4 Reference, p447)*
 
 * Preservation of the primate space.
 * Preservation of the integrity of the dental arches.
 * Preservation of normal occlusal planes.
 * In anterior space maintenance, aid in esthetics and phonetics.
 
-| Requirements, TPD p421 | Ideal requirements, TOP p396 |
+| Requirements, TPD4 p450 | Ideal requirements, TOP p396 |
 | :--- | :--- |
 | Maintain the entire space created by the lost tooth | Maintain the desired mesiodistal dimension of the space (**intra-arch** space maintenance) |
 | Restore function | Maintain individual functional movement of teeth |
@@ -33163,9 +33212,9 @@ Draw the decision path: **successor present**, **eruption not near**, **space ad
 | Not exert undue forces of its own | |
 
 
-#### 4. Classification (TPD)
+#### 4. Classification (TPD4)
 
-*(TPD Reference, p422, table read from page image)*
+*(TPD4 Reference, p450, table read from page image)*
 
 | Hitchcock | Raymond C Thourow | Hinrichsen |
 | :--- | :--- | :--- |
@@ -33190,7 +33239,7 @@ Draw the decision path: **successor present**, **eruption not near**, **space ad
 
 #### 6. Space Maintenance in the Primary Dentition
 
-*(TPD Table 35.2, p420)*
+*(TPD4 Table 35.2, p448)*
 
 | Missing tooth | Suggested treatment | Reason |
 | :--- | :--- | :--- |
@@ -33208,7 +33257,7 @@ Draw the decision path: **successor present**, **eruption not near**, **space ad
 
 #### 7. Space Maintenance in the Mixed Dentition
 
-*(TPD Table 35.3, p421)*
+*(TPD4 Table 35.3, p449)*
 
 | Missing primary tooth | Before eruption of permanent lateral incisors | After eruption of permanent lateral incisors |
 | :--- | :--- | :--- |
@@ -33226,9 +33275,9 @@ Draw the decision path: **successor present**, **eruption not near**, **space ad
 
 #### 8. Fixed Space Maintainers: General Points
 
-"Fixed space maintainers are the appliances, which are fixed onto the teeth and utilize bands or crowns for their construction." *(TPD Reference, p424)*
+"Fixed space maintainers are the appliances, which are fixed onto the teeth and utilize bands or crowns for their construction." *(TPD4 Reference, p452)*
 
-| Advantages (TPD p424) | Disadvantages (TPD p424) |
+| Advantages (TPD4 p452) | Disadvantages (TPD4 p452) |
 | :--- | :--- |
 | Bands require no tooth preparation | Elaborate instrumentation and skills required |
 | Do not interfere with eruption of abutment teeth | Banded tooth is more prone to caries and decalcification |
@@ -33241,18 +33290,23 @@ Draw the decision path: **successor present**, **eruption not near**, **space ad
 
 #### 9. Longevity Studies
 
-*(TPD Reference, p443)*
+*(TPD4 Reference, p477)*
 
-* **Sasa, Hasan and Qudeimat (2009):** 40 band and loops luted with glass ionomer in 40 children (22 females, 18 males) of 3.4 to 7.3 years, followed every 4 to 6 months for 40 months. **40 percent successful, 57.5 percent failed.** Commonest failure: **decementation (82 percent)**. Median survival **19.9 months**. Left side survived better than right.
-* **Qudeimat and Fayle (1998):** 301 space maintainers in 141 patients of 3.4 to 22.1 years, Leeds, 1991 to 1995. **63 percent failed** (190): cement loss 36, breakage 24, design problems 10, lost 9 percent. Median survival **7 months** overall: band and loop 13, lower lingual holding arch 4; unilateral 13, bilateral 5; left band and loop 16, right 4. Gender, age, arch, operator, fixed or removable type and adequacy of assessment had no significant effect.
+* **Sasa, Hasan and Qudeimat (2009):** band and loops luted with glass ionomer in 40 children (22 females, 18 males) of 3.4 to 7.3 years, followed every 4 to 6 months for 40 months. **40 percent successful, 57.5 percent failed.** Commonest failure: **decementation (82 percent)**. Median survival **19.9 months**. Left side survived better than right.
+* **Qudeimat and Fayle (1998):** 301 space maintainers in 141 patients of 3.4 to 22.1 years. **63 percent failed** (190): cement loss 36, breakage 24, design problems 10, lost 9 percent of the failures. Median survival **7 months** overall: band and loop 13, lower lingual holding arch 4; unilateral 13, bilateral 5.
+* **Only in the 3rd edition** *(TPD Reference, p443)*: the Qudeimat and Fayle study was done in Leeds, 1991 to 1995; left band and loop 16 months, right 4; gender, age, arch, operator, fixed or removable type and adequacy of assessment had no significant effect.
+
+**Conflict inside TPD4:** the band and loop box gives Sasa's median survival as **13 months** *(p463)*; the research box gives **19.9 months** *(p477)*, as the 3rd edition does *(TPD p443)*. Thirteen months is the band and loop figure of Qudeimat and Fayle.
+
+More survival studies are in the topic on newer space maintainers and research.
 
 
 #### 10. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** who coined space maintenance? JC Brauer, 1941. Space control? Gainsforth, 1955 *(TPD p419)*.
-* **Catch question:** commonest cause of failure of a band and loop? **Decementation** *(TPD p443)*.
-* **Catch question:** is the distal shoe a cantilever in Hinrichsen's scheme? Yes, Class II *(TPD p422)*.
-* **Catch question:** which appliance survives longest? Band and loop, 13 months; shortest, lower lingual arch, 4 months *(TPD p443)*.
+* **Catch question:** who coined space maintenance? JC Brauer, 1941. Space control? Gainsforth, 1955 *(TPD4 p447)*.
+* **Catch question:** commonest cause of failure of a band and loop? **Decementation** *(TPD4 p477)*.
+* **Catch question:** is the distal shoe a cantilever in Hinrichsen's scheme? Yes, Class II *(TPD4 p450)*.
+* **Catch question:** which appliance survives longest? Band and loop, 13 months; shortest, lower lingual arch, 4 months *(TPD4 p477)*.
 
 
 #### 11. Must-Draw Diagram: Classification Tree of Space Maintainers
@@ -33262,7 +33316,7 @@ Draw **space maintainers** dividing into removable and fixed, each split by cons
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Fixed versus Removable Space Maintainers (TPD p424, p443)
+##### Fixed versus Removable Space Maintainers (TPD4 p452, p477)
 
 | Feature | Fixed | Removable |
 | --- | --- | --- |
@@ -33286,18 +33340,19 @@ Draw **space maintainers** dividing into removable and fixed, each split by cons
 
 
 ### High-Yield Viva Voce Pearls
-- Define space maintainer according to Boucher. (Answer: A fixed or removable appliance designed to preserve the space created by the premature loss of a primary tooth or a group of teeth [TPD p419].)
-- Who coined the term space maintenance? (Answer: JC Brauer in 1941 [TPD p419].)
-- Who defined space control? (Answer: Gainsforth in 1955 [TPD p419].)
-- State Hinrichsen's Class II. (Answer: Cantilever type, distal shoe and band and loop [TPD p422].)
-- Give Thourow's classes. (Answer: Removable, complete arch and individual tooth [TPD p422].)
-- Treatment for a lost mandibular canine after the permanent laterals erupt? (Answer: Stopped lingual arch [TPD p421].)
-- Which appliance for a maxillary D lost before the permanent laterals erupt? (Answer: Nance appliance [TPD p421].)
-- What if the second primary molar socket has healed? (Answer: Defer until bony eruption of the first permanent molar, then use a reverse band and loop or regain space [TPD p420].)
-- When does loss of a primary incisor cause space closure? (Answer: When it is lost before the primary canine erupts [TPD p420].)
-- Median survival of band and loop luted with glass ionomer? (Answer: 19.9 months [TPD p443].)
+- Define space maintainer according to Boucher. (Answer: A fixed or removable appliance designed to preserve the space created by the premature loss of a primary tooth or a group of teeth [TPD4 p447].)
+- Who coined the term space maintenance? (Answer: JC Brauer in 1941 [TPD4 p447].)
+- Who defined space control? (Answer: Gainsforth in 1955 [TPD4 p447].)
+- State Hinrichsen's Class II. (Answer: Cantilever type, distal shoe and band and loop [TPD4 p450].)
+- Give Thourow's classes. (Answer: Removable, complete arch and individual tooth [TPD4 p450].)
+- Treatment for a lost mandibular canine after the permanent laterals erupt? (Answer: Stopped lingual arch [TPD4 p449].)
+- Which appliance for a maxillary D lost before the permanent laterals erupt? (Answer: Nance appliance [TPD4 p449].)
+- What if the second primary molar socket has healed? (Answer: Defer until bony eruption of the first permanent molar, then use a reverse band and loop or regain space [TPD4 p448].)
+- When does loss of a primary incisor cause space closure? (Answer: When it is lost before the primary canine erupts [TPD4 p448].)
+- Median survival of band and loop luted with glass ionomer? (Answer: 19.9 months [TPD4 p477].)
 - Which fixed appliance fails most? (Answer: The lingual arch [TOP p406].)
-- Name four objectives of space maintenance. (Answer: Preserve primate space, arch integrity and occlusal planes; aid esthetics and phonetics anteriorly [TPD p419].)
+- Name four objectives of space maintenance. (Answer: Preserve primate space, arch integrity and occlusal planes; aid esthetics and phonetics anteriorly [TPD4 p447].)
+- Who defined space supervision? (Answer: Moyers [TPD4 p447].)
 
 
 ---
@@ -33307,12 +33362,13 @@ Draw **space maintainers** dividing into removable and fixed, each split by cons
 **Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- Six fabrication steps: band, impression and cast, loop, soldering, polishing, cementation (TPD Reference, p425).
-- Band material: 0.003, 0.004, 0.005 and 0.006 inch for anteriors, bicuspids, primary and permanent molars (TPD p425; TOP Reference, p397).
-- The dull side of the band goes next to the tooth (TPD p426).
-- Seam is placed opposite a cusp, not a groove (TPD p426; TOP p399).
+- Six fabrication steps: band, impression and cast, loop, soldering, polishing, cementation (TPD4 Reference, p452).
+- Band material: 0.003, 0.004, 0.005 and 0.006 inch for anteriors, bicuspids, primary and permanent molars (TPD4 p454; TOP Reference, p397).
+- The dull side of the band goes next to the tooth (TPD4 p454).
+- Seam is placed opposite a cusp, not a groove (TPD4 p454; TOP p399).
 - Welding melts the metals themselves; soldering uses an intermediary metal of lower fusion temperature (TOP p399-401).
-- The reducing zone of the flame is used for soldering (TPD p425).
+- The reducing zone of the flame is used for soldering (TPD4 p459).
+- The band is stabilized in the impression before pouring; cyanoacrylate is the easiest method, green stick compound the most retentive (TPD4 p457).
 
 > [!TIP]
 > **Clinical Pearl:** Blanching of the gingiva is a better guide than any millimetre rule: relieve the band wherever it is seen (TOP p399).
@@ -33335,12 +33391,14 @@ Draw **space maintainers** dividing into removable and fixed, each split by cons
 
 **Components of a fixed space maintainer** *(TOP Reference, p397)*: band, loop or archwire, solder joint, auxiliaries.
 
-**Fabrication sequence** *(TPD Reference, p425)*: band construction; impression and cast preparation; loop fabrication; soldering; polishing; cementation.
+**Fabrication sequence** *(TPD4 Reference, p452)*: band construction; impression and cast preparation; loop fabrication; soldering; polishing; cementation.
 
-**Armamentarium** *(TPD p425)*
+**Armamentarium** *(TPD4 p452-453)*
 
 * Stainless steel band material or preformed bands.
 * **Pliers:** contouring, band forming, band seater or pusher, band adapter, hoe pliers (straight and curved), band cutting scissors, bird beak, crimping, three pronged, universal.
+* **Band forming set** *(Fig. 35.1A, p453)*: band pusher or adapter, contouring plier, straight hoe, curved hoe, peak pliers (right and left), universal peak plier, universal bird beak plier, band seater.
+* **Loop forming set** *(Fig. 35.1B, p453)*: Adams plier, three-pronged plier, universal plier, optic plier.
 * Round stainless steel wires; wire cutter.
 * Spot welding unit, soldering unit, silver solder, flux.
 * Finishing burs, polishing stones.
@@ -33348,7 +33406,7 @@ Draw **space maintainers** dividing into removable and fixed, each split by cons
 
 #### 3. Types of Band and Band Material
 
-*(TPD Reference, p425; TOP Reference, p397)*
+*(TPD4 Reference, p453-454; TOP Reference, p397)*
 
 | Type | Material |
 | :--- | :--- |
@@ -33379,7 +33437,7 @@ Draw **space maintainers** dividing into removable and fixed, each split by cons
 
 | Margin | Position |
 | :--- | :--- |
-| **Occlusal, proximally** | Slightly below the proximal ridges, 1 mm *(TOP p399)*; just below the crest of the marginal ridge and just above the contact area *(TPD p426)* |
+| **Occlusal, proximally** | Slightly below the proximal ridges, 1 mm *(TOP p399)*; just below the crest of the marginal ridge and just above the contact area *(TPD4 p454)* |
 | **Gingival** | 0.5 to 1.0 mm into the gingival sulcus (Owen et al 1984); better, check for **blanching** and relieve *(TOP p399)* |
 | **Buccal** | Just below the level where opposing cusps touch the grooves *(TOP p399)* |
 | **Lingual** | Just below the deepest part of the lingual developmental groove *(TOP p399)* |
@@ -33397,7 +33455,7 @@ Draw **space maintainers** dividing into removable and fixed, each split by cons
 
 #### 6. Direct Band Construction Step by Step
 
-*(TPD Reference, p426, flowchart read from page image; figures p427-428)*
+*(TPD4 Reference, p454, flowchart read from page image; figures p454-456)*
 
 1. **Place separators** interdentally.
 2. **Select** the band material.
@@ -33409,7 +33467,7 @@ Draw **space maintainers** dividing into removable and fixed, each split by cons
 8. **Trim** and retry. Mesially and distally the occlusal edge is just below the crest of the marginal ridge and just above the contact area.
 9. Carry the band down with **hoe pliers** and thumb pressure, then squeeze the pliers against the crease formed by the tails.
 10. Spot weld the closer seam with **3 or 4 welds**. **Festoon** with curved scissors: remove crescents cervically on mesial and distal, blended into the buccal and lingual margins with trimming burs.
-11. Final seating: pull the band from the lingual aspect, hold with finger pressure from the buccal and pinch with **beak pliers**.
+11. Final seating: pull the band from the lingual aspect, hold with finger pressure from the buccal and pinch with **peak pliers** (printed "beak" in the 3rd edition).
 12. Remove, spot weld at the new contact, cut off the excess.
 13. Refit and **fold the seam in the distal direction**.
 14. Remove and **solder the seam**. Trim sharp points and polish before refitting.
@@ -33428,26 +33486,43 @@ Draw **space maintainers** dividing into removable and fixed, each split by cons
 * **Trimming:** reduces the buccal and lingual sides; adjusts occluso-cervical length.
 * **Folded flap method:** cut off the excess leaving a small remnant, fold it against the lingual surface **directly on the tooth** (otherwise the band becomes smaller) and spot weld. Crimping may give a rolled retentive edge.
 
-**Difference:** TPD folds the seam **distally** and pulls the band from the lingual aspect *(p426)*; TOP places the seam on the **mesial** line angles, with the side of pull depending on the arch *(p399)*.
+**Difference:** TPD4 folds the seam **distally** and pulls the band from the lingual aspect *(p454)*; TOP places the seam on the **mesial** line angles, with the side of pull depending on the arch *(p399)*.
 
 
 #### 8. Impression, Cast and Loop
 
-*(TPD Reference, p425)*
+*(TPD4 Reference, p456-457)*
 
 * **Alginate** impression of the banded tooth and abutment. **Full arch** for lingual arch and Nance; **sectional** is enough for a band and loop.
 * Remove the band with **band remover pliers** and place it in the impression in the position it had on the tooth. Stabilize and pour.
-* The loop is formed in **round stainless steel wire**; thickness and design differ for each appliance. Figures show a curve with three prong pliers, adaptation to the mucosa, marginal adaptation and complete placement *(p429)*.
+* The loop is formed in **round stainless steel wire**; thickness and design differ for each appliance. Figures show a curve with three prong pliers, adaptation to the mucosa, marginal adaptation and complete placement *(p457-458)*.
 
 
-#### 9. Welding and Soldering
+#### 9. Band Stabilization in the Impression
+
+*(TPD4 Reference, p457, from Balaji et al, 2016)*
+
+After pinching, the band is transferred to the impression. It is held there so that it does not move while the cast is poured.
+
+| Material | Method | Limitation |
+| :--- | :--- | :--- |
+| **Sticky wax** | Heated and dripped over the mesial and distal surfaces of the band seated in the alginate | Adheres poorly to alginate; the band moves if stone is over vibrated |
+| **Orthodontic wires** | Short sections of **0.020** stainless steel wire; stone poured; wires at the base of the band trimmed on the cast | If not passive, the wire pushes the band deeper and spoils the fit |
+| **L-shape wire** | **0.032 inch** wire from buccal to lingual across the band. Stone is **painted with a brush**, final fill with a spatula; a disc cuts the ends flush | None stated |
+| **Stapler pins** | **Two per band**, buccolingually with tweezers over the exposed band edges; ends trimmed after casting | Not sturdy; vibration may displace them |
+| **Bobby pins** | **Two, diagonally**, through the tray perforations, bisecting the band as an **"X"**; removed before the final set | If active, they push the band gingivally; if left in, the cast fractures |
+| **Cyanoacrylate** | A drop at the mesial and distal margins; sets rapidly with moisture. **Easiest and quickest** | Excess left on the model contaminates the solder joint |
+| **Green stick compound** | Softened and flowed round the band, spread with a hot wax spatula, glistened with a blow torch, hardened in running water. After the set, softened in hot water and pried off with a **Lecron carver**. **Very efficient, adds retention** | Elaborate and slow |
+
+
+#### 10. Welding and Soldering
 
 | Feature | Welding | Soldering |
 | :--- | :--- | :--- |
 | **Meaning** | "the process during which a portion of the metal being joined is melted and flowed together" *(TOP p399)* | "the process by which the two metals are joined together by an intermediary metal of a lower fusion temperature" *(TOP p401)* |
 | **How** | Electric current forced through a limited area; resistance generates intense localized heat and fuses the surfaces | Silver solder: silver, zinc, copper and tin; **flux** increases flow and prevents oxidation |
 
-**Soldering steps** *(TPD Reference, p425)*
+**Soldering steps** *(TPD4 Reference, p459)*
 
 1. Position the adapted wire on the model with **quick set plaster**.
 2. Apply a **generous amount of flux** above and below the point where wire contacts band.
@@ -33455,18 +33530,18 @@ Draw **space maintainers** dividing into removable and fixed, each split by cons
 4. Redirect the flame to the cast and heat till the joint is **red hot** and solder flows evenly.
 5. **Immediately dip in water** and remove the appliance.
 
-**Finishing:** a finished joint is **smooth and free of porosity**. Contour with a **green stone**, smooth with **rubber wheels**, final polish with **gold rouge or a rag wheel** *(TPD p425, p430)*.
+**Finishing:** a finished joint is **smooth and free of porosity**. Contour with a **green stone**, smooth with **rubber wheels**, final polish with **gold rouge or a rag wheel** *(TPD4 p459)*.
 
 
-#### 10. High-Yield Viva Pearls & Rapid Review
+#### 11. High-Yield Viva Pearls & Rapid Review
 
-* **Number ladder:** 0.003, 0.004, 0.005, 0.006 inch, from anterior to permanent molar *(TPD p425)*.
-* **Catch question:** why dull side in? It holds the cement *(TPD p426)*.
+* **Number ladder:** 0.003, 0.004, 0.005, 0.006 inch, from anterior to permanent molar *(TPD4 p454)*.
+* **Catch question:** why dull side in? It holds the cement *(TPD4 p454)*.
 * **Catch question:** why must the flap be folded on the tooth? Folding off the tooth makes the band smaller *(TOP p399)*.
-* **Catch question:** who introduced precious metal loop bands? Johnson *(TPD p425)*.
+* **Catch question:** who introduced precious metal loop bands? Johnson *(TPD4 p453)*.
 
 
-#### 11. Must-Draw Diagram: A Correctly Seated Molar Band
+#### 12. Must-Draw Diagram: A Correctly Seated Molar Band
 
 Draw a molar with a band: occlusal margin **1 mm below the marginal ridge**, gingival margin **0.5 to 1 mm** in the sulcus, seam opposite a cusp, and the four thickness values beside it. View the vector diagram in the **Diagrams & Spotters** tab.
 
@@ -33486,18 +33561,21 @@ Draw a molar with a band: occlusal margin **1 mm below the marginal ridge**, gin
 
 
 ### High-Yield Viva Voce Pearls
-- Size of band material for primary molars? (Answer: 0.005 x 0.180 x 2 inches [TPD p425].)
-- Size of band material for permanent molars? (Answer: 0.006 x 0.180 x 2 inches [TPD p425].)
-- Which side of the band faces the tooth? (Answer: The dull side, which holds cement [TPD p426].)
-- Where should the seam lie? (Answer: Opposite a cusp rather than a groove [TPD p426].)
+- Size of band material for primary molars? (Answer: 0.005 x 0.180 x 2 inches [TPD4 p454].)
+- Size of band material for permanent molars? (Answer: 0.006 x 0.180 x 2 inches [TPD4 p454].)
+- Which side of the band faces the tooth? (Answer: The dull side, which holds cement [TPD4 p454].)
+- Where should the seam lie? (Answer: Opposite a cusp rather than a groove [TPD4 p454].)
 - What is festooning? (Answer: Contouring the band to follow the gingival margin proximally [TOP p399].)
 - How far does the band go into the sulcus? (Answer: 0.5 to 1.0 mm, Owen et al 1984 [TOP p399].)
 - Composition of silver solder? (Answer: Silver, zinc, copper and tin [TOP p401].)
 - Function of flux? (Answer: Increases flow and prevents oxidation [TOP p401].)
-- Which zone of the flame is used for soldering? (Answer: The reducing zone [TPD p425].)
+- Which zone of the flame is used for soldering? (Answer: The reducing zone [TPD4 p459].)
 - Difference between welding and soldering? (Answer: Welding melts the metal being joined; soldering joins with an intermediary metal of lower fusion temperature [TOP p399-401].)
 - Where is the seam of a lower molar band? (Answer: Mesiobuccal line angle [TOP p399].)
 - Two methods of separation? (Answer: Soft brass wire and elastic threads [TOP p397].)
+- Name four ways to stabilize a band in the impression. (Answer: Sticky wax, wires, stapler or bobby pins, cyanoacrylate, green stick compound [TPD4 p457].)
+- Easiest and quickest method of band stabilization? (Answer: A drop of cyanoacrylate at the mesial and distal margins [TPD4 p457].)
+- Why must bobby pins be removed before the final set? (Answer: The cast fractures if they are left in [TPD4 p457].)
 
 
 ---
@@ -33507,15 +33585,16 @@ Draw a molar with a band: occlusal margin **1 mm below the marginal ridge**, gin
 **Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 7 min read
 
 ### High-Yield Key Points
-- Unilateral, nonfunctional, passive, fixed appliance for loss of a single posterior tooth (TPD Reference, p430).
+- Unilateral, nonfunctional, passive, fixed appliance for loss of a single posterior tooth (TPD4 Reference, p460).
 - Loop wire is 0.030 to 0.035 inch (TOP Reference, p401).
-- The loop must be wide enough for the premolar to erupt through it (TPD p431; TOP p401).
-- Used bilaterally before the permanent incisors erupt, when a lingual arch would obstruct them (TPD p430).
-- Reverse band and loop: first primary molar is banded (TPD p431; TOP p401).
-- Cannot be used for multiple loss and does not prevent supraeruption (TPD p424, p431).
+- The loop must be wide enough for the premolar to erupt through it (TPD4 p460; TOP p401).
+- Used bilaterally before the permanent incisors erupt, when a lingual arch would obstruct them (TPD4 p460).
+- Reverse band and loop: first primary molar is banded (TPD4 p461; TOP p401).
+- Cannot be used for multiple loss and does not prevent supraeruption (TPD4 p452, p461).
+- Crown and loop is no longer advised by Christensen and Fields: band the crowned tooth instead (TPD4 p463).
 
 > [!TIP]
-> **Clinical Pearl:** Two band and loops, one on each side, are the answer for bilateral loss of a single molar before the permanent incisors erupt; their buds lie lingually, in the way of a lingual arch (TPD p430).
+> **Clinical Pearl:** Two band and loops, one on each side, are the answer for bilateral loss of a single molar before the permanent incisors erupt; their buds lie lingually, in the way of a lingual arch (TPD4 p460).
 
 > [!NOTE]
 > **Layman's Intuition — A Doorstop with a Window:**
@@ -33527,19 +33606,30 @@ Draw a molar with a band: occlusal margin **1 mm below the marginal ridge**, gin
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the band and loop space maintainer: indications, construction, advantages, disadvantages and modifications.
-* **Short Notes (5 Marks each):** (a) Band and loop space maintainer (*TOP self-assessment, p408*); (b) Modifications of band and loop (*TPD questionnaire, p447*).
-* **Brief Answers (2 Marks each):** (1) Reverse band and loop; (2) Crown and loop; (3) Size of loop wire; (4) Meyne's space maintainer.
+* **Short Notes (5 Marks each):** (a) Band and loop space maintainer (*TOP self-assessment, p408*); (b) Modifications of band and loop (*TPD4 questionnaire, p482*).
+* **Brief Answers (2 Marks each):** (1) Reverse band and loop; (2) Crown and loop; (3) Size of loop wire; (4) Mayne's space maintainer; (5) NIMS modification.
 
 
 #### 2. Definition and Indications
 
-**Definition:** "It is a unilateral, nonfunctional, passive, fixed appliance indicated for space maintenance in the posterior segments when single tooth is lost." *(TPD Reference, p430)*
+**Definition:** "It is a unilateral, nonfunctional, passive, fixed appliance indicated for space maintenance in the posterior segments when single tooth is lost." *(TPD4 Reference, p460)*
 
-**Indications** *(TPD p430)*
+**Indications** *(TPD4 p460)*
 
 * Premature loss of a **single primary molar**.
 * **Bilateral** loss of a single primary molar **before eruption of the permanent incisors**: their tooth buds lie lingually, so a lingual arch could obstruct them.
 * Second primary molar lost **after eruption of the first permanent molar**.
+
+**Table in TPD4** *(p460)*
+
+| Indications (Moyers, 1988) | Contraindications (Mathewson) |
+| :--- | :--- |
+| Premature loss of any primary molar in the primary dentition, or a primary **maxillary** molar in the transitional dentition, when the successor will not erupt for **2 years** and its root is **less than one third** mature | Extremely crowded occlusion, or marked space loss already |
+| Premature loss of E as the first permanent molar has erupted clinically | High dental caries activity |
+| Bilateral loss of a single primary molar before the permanent incisors erupt | Replacement of primary anterior teeth |
+| Sometimes, premature loss of a primary canine | Replacement of E in the primary dentition **without partial eruption** of the first permanent molar |
+| Short period of space maintenance with an intact abutment tooth | Replacement of E in the transitional dentition **with the permanent molar banded** |
+| | Cases that need **guidance of eruption** |
 
 **TOP Table 9.5** *(TOP Reference, p407)*
 
@@ -33547,10 +33637,12 @@ Draw a molar with a band: occlusal margin **1 mm below the marginal ridge**, gin
 * Unerupted premolar more than **2 years** from clinical eruption and root length **less than half**.
 * **Contraindications:** extreme crowding or space loss; high caries activity.
 
+**Conflict (root length of the successor):** less than **one third** mature in TPD4 *(p460)*; less than **half** in TOP *(p407)*.
+
 
 #### 3. Design of the Wire Loop
 
-| Point | TPD Reference, p431 | TOP Reference, p401 |
+| Point | TPD4 Reference, p460 | TOP Reference, p401 |
 | :--- | :--- | :--- |
 | **Wire** | Round stainless steel | **0.030 to 0.035 inch** |
 | **Anchor tooth** | Banded abutment | The larger tooth, the second deciduous molar |
@@ -33565,9 +33657,9 @@ Draw a molar with a band: occlusal margin **1 mm below the marginal ridge**, gin
 #### 4. Construction Summary
 
 1. Separate, adapt and contour the band on the abutment.
-2. Alginate impression (sectional is enough); transfer the band; pour the cast *(TPD p425)*.
-3. Bend the loop to the design above with three prong pliers *(TPD p429)*.
-4. Stabilize the loop with plaster; flux, solder, quench *(TPD p425)*.
+2. Alginate impression (sectional is enough); transfer the band; pour the cast *(TPD4 p456)*.
+3. Bend the loop to the design above with three prong pliers *(TPD4 p457-458)*.
+4. Stabilize the loop with plaster; flux, solder, quench *(TPD4 p459)*.
 5. Finish with green stone, rubber wheel and rouge.
 6. Try in, check that it is passive and clear of occlusion, then cement.
 
@@ -33576,7 +33668,7 @@ Full steps are in the topic on band construction.
 
 #### 5. Advantages and Disadvantages
 
-| Advantages (TPD p431) | Disadvantages (TPD p431) |
+| Advantages (TPD4 p461) | Disadvantages (TPD4 p461) |
 | :--- | :--- |
 | Construction is easy and faster | Cannot stabilize the arch |
 | Few appointments | Nonfunctional |
@@ -33591,28 +33683,50 @@ Full steps are in the topic on band construction.
 
 | Modification | Detail | Source |
 | :--- | :--- | :--- |
-| **Robert Rapp and Isik Demiroz (1983)** | Stoppers prevent gingival and buccal movement of the loop | TPD p431 |
+| **Rapp and Demiroz (1983)** | Stoppers prevent gingival and buccal movement of the loop | TPD4 p461 |
 | **Occlusal rest** | Overcomes gingival slipping but may hamper eruption of the tooth to its occlusal plane (Wright and Kennedy, 1978) | TOP p401 |
-| **Crown and loop** | Stainless steel crown instead of a band; loop attached to the crown | TPD p431; TOP p401 |
-| **Crown-band and loop** | Crown first, then banded; loop soldered to the band | TPD p431; TOP p401 |
-| **Meyne's (TOP: Meyers)** | Loop halved, on one side only; less stable | TPD p431; TOP p401 |
-| **Reverse band and loop** | E lost and the permanent molar not erupted enough for a band: **D is banded** and the loop touches just below the marginal ridge of the permanent molar. TOP credits Gellin (1990) | TPD p431; TOP p401 |
-| **Band and bar** | Prevents eruption of the premolar (its drawback) | TPD p431 |
-| **Bonded band and loop** | Named only | TPD p431 |
-| **Long band and loop** | Named, figure only | TPD p431-432 |
+| **Crown and loop** | Stainless steel crown instead of a band; loop attached to the crown | TPD4 p461; TOP p401 |
+| **Crown-band and loop** | Crown first, then banded; loop soldered to the band | TPD4 p461; TOP p401 |
+| **Mayne's (3rd edition: Meyne's; TOP: Meyers)** | Loop halved: the **buccal loop is eliminated** and only the lingual extension is given; less stable *(TOP)* | TPD4 p461; TOP p401 |
+| **Reverse band and loop** | E lost and the permanent molar not erupted enough for a band: **D is banded** and the loop touches just below the marginal ridge of the permanent molar. TOP credits Gellin (1990) | TPD4 p461; TOP p401 |
+| **Band and bar** | Prevents eruption of the premolar (its drawback); used in earlier times | TPD4 p462 |
+| **Long band and loop** | **Multiple loss in one segment**, when a lingual arch cannot be given because of eruption status or a removable appliance is contraindicated | TPD4 p462 |
+| **Bonded band and loop** | Acid etch with light cured composite. Easy adhesion to the dental contours, fast, good strength. **Gerald Z Wright (1976):** preformed loop of 0.81 mm wire. **Simonsen (1978, printed "Simsonsen"):** metal bar (3M) | TPD4 p462 |
+| **NIMS modification (Prajapati et al, 2013)** | Long-standing loss of the upper D: the primary canine meets the opposing primary molar, whose cusps enter the space. **One arm of the loop is removed** to allow proper occlusion | TPD4 p462 |
+| **Unilateral band and bent wire (Pushpalatha et al, 2016)** | For cases **with space loss** | TPD4 p463 |
 | **Tube and post** | Cast crown with a tube on the canine; cast crown with bar and post on the molar | TOP p401 |
 | **Functional variant** | Built by a direct or indirect technique | TOP p401 |
 
 
-#### 7. High-Yield Viva Pearls & Rapid Review
+#### 7. Research on Band and Loop
 
-* **Four words:** unilateral, nonfunctional, passive, fixed *(TPD p430)*.
-* **Catch question:** why not a lingual arch in a 5 year old with both first molars lost? Permanent incisors erupt lingually and would be obstructed *(TPD p430)*.
-* **Catch question:** ordinary versus reverse? Ordinary bands the tooth **behind** the space; reverse bands the first primary molar **in front** of it *(TPD p431)*.
+*(TPD4 Reference, p463)*
+
+| Author | Finding |
+| :--- | :--- |
+| **Christensen and Fields** | **Crown and loop is not recommended**: it prevents simple removal and replacement. Band a tooth with a steel crown like a natural tooth |
+| **McDonald et al** | A steel crown on the first primary molar gives a desirable retentive contour for a band. **Scoring** the inside of the band and the outside of the crown lightly with a **diamond bur** before cementation gave significantly superior retention |
+| **Sasa et al** | Median survival 13 months with glass ionomer (but **19.9 months** on p477) |
+| **Emine Sen Tunc et al** | Low failure rate; only one failure, after 9 months |
+| **Wright and Kennedy** | One of the most frequently used appliances |
+| **Baroni et al, Rajab (2002), Fathian et al** | Long in use, with good high success rates |
+| **Kirzioglu et al (2004)** | Drawbacks despite good compliance: cement disintegration, solder failure, caries along the band margins, long construction time |
+| **Croll (1983)** | Cement with **zinc phosphate or polycarboxylate** |
+| **Garg et al; Subramanium et al (2008)** | Fiber reinforced composite type fails by debonding of the enamel composite, because primary teeth have **prismless enamel** |
+| **Setia et al** | Band and loop, Ribbond and Super splint compared: **Super splint was least successful** in long-term retention and gingival health |
+
+**Conflict:** both books describe the crown and loop as a modification *(TPD4 p461; TOP p401)*, but Christensen and Fields advise against it.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Four words:** unilateral, nonfunctional, passive, fixed *(TPD4 p460)*.
+* **Catch question:** why not a lingual arch in a 5 year old with both first molars lost? Permanent incisors erupt lingually and would be obstructed *(TPD4 p460)*.
+* **Catch question:** ordinary versus reverse? Ordinary bands the tooth **behind** the space; reverse bands the first primary molar **in front** of it *(TPD4 p461)*.
 * **Catch question:** when to change to another appliance? When the E is lost before the first premolar erupts *(TOP p407)*.
 
 
-#### 8. Must-Draw Diagram: Band and Loop, Side and Top View
+#### 9. Must-Draw Diagram: Band and Loop, Side and Top View
 
 Draw the banded second primary molar, the loop resting on the ridge and touching the canine at the contact area, and the premolar erupting through it. Add the **reverse band and loop**. View the vector diagram in the **Diagrams & Spotters** tab.
 
@@ -33623,8 +33737,8 @@ Draw the banded second primary molar, the loop resting on the ridge and touching
 
 | Feature | Band and loop | Crown and loop |
 | --- | --- | --- |
-| Abutment | Sound tooth, band only (TPD p424) | Tooth that needs a crown (TOP p401) |
-| Tooth preparation | None (TPD p424) | Prepared for a stainless steel crown |
+| Abutment | Sound tooth, band only (TPD4 p452) | Tooth that needs a crown (TOP p401) |
+| Tooth preparation | None (TPD4 p452) | Prepared for a stainless steel crown |
 | Loop | Soldered to the band | Welded to the crown, or soldered to a band over it (TOP p401) |
 
 
@@ -33633,17 +33747,22 @@ Draw the banded second primary molar, the loop resting on the ridge and touching
 
 
 ### High-Yield Viva Voce Pearls
-- Define band and loop space maintainer. (Answer: A unilateral, nonfunctional, passive, fixed appliance for space maintenance in posterior segments when a single tooth is lost [TPD p430].)
+- Define band and loop space maintainer. (Answer: A unilateral, nonfunctional, passive, fixed appliance for space maintenance in posterior segments when a single tooth is lost [TPD4 p460].)
 - What wire is used for the loop? (Answer: 0.030 to 0.035 inch [TOP p401].)
-- Where should the arms of the loop lie? (Answer: At the junction of middle and cervical third, clear of occlusion [TPD p431].)
-- How wide should the loop be? (Answer: Wide enough for the premolar to erupt inside it [TPD p431].)
-- Who added stoppers to the loop? (Answer: Rapp and Demiroz, 1983 [TPD p431].)
-- Which tooth is banded in a reverse band and loop? (Answer: The first primary molar [TPD p431].)
-- What is the drawback of a band and bar? (Answer: It prevents eruption of the premolar [TPD p431].)
-- What is Meyne's space maintainer? (Answer: Band and loop with the loop halved [TPD p431].)
+- Where should the arms of the loop lie? (Answer: At the junction of middle and cervical third, clear of occlusion [TPD4 p460].)
+- How wide should the loop be? (Answer: Wide enough for the premolar to erupt inside it [TPD4 p460].)
+- Who added stoppers to the loop? (Answer: Rapp and Demiroz, 1983 [TPD4 p461].)
+- Which tooth is banded in a reverse band and loop? (Answer: The first primary molar [TPD4 p461].)
+- What is the drawback of a band and bar? (Answer: It prevents eruption of the premolar [TPD4 p462].)
+- What is Mayne's space maintainer? (Answer: Band and loop with the loop halved; the buccal loop is eliminated and only the lingual extension is given [TPD4 p461].)
 - Drawback of an occlusal rest? (Answer: It may hamper eruption of the abutment to its occlusal plane [TOP p401].)
 - Two contraindications of band and loop? (Answer: Extreme crowding or space loss, and high caries activity [TOP p407].)
-- Why use it before permanent incisors erupt? (Answer: The incisor buds lie lingually and a lingual arch may obstruct them [TPD p430].)
+- Why use it before permanent incisors erupt? (Answer: The incisor buds lie lingually and a lingual arch may obstruct them [TPD4 p460].)
+- Why is the crown and loop not recommended by Christensen and Fields? (Answer: It prevents simple removal and replacement of the appliance [TPD4 p463].)
+- When is a long band and loop used? (Answer: Multiple loss in one segment when a lingual arch or a removable appliance cannot be given [TPD4 p462].)
+- What is the NIMS modification? (Answer: One arm of the loop is removed when opposing cusps enter the space after long-standing loss of the upper D [TPD4 p462].)
+- Why do bonded maintainers fail on primary teeth? (Answer: Prismless enamel weakens the resin bond [TPD4 p463].)
+- State three of Mathewson's contraindications. (Answer: Marked space loss, high caries activity, replacement of primary anterior teeth [TPD4 p460].)
 
 
 ---
@@ -33653,15 +33772,15 @@ Draw the banded second primary molar, the loop resting on the ridge and touching
 **Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- Lingual arch: bilateral, nonfunctional, passive or active, mandibular fixed appliance (TPD Reference, p431).
-- Give the lingual arch only after the lower lateral incisors erupt (TPD p433).
-- Hotz lingual arch has a U-loop for space regaining (TPD p433; TOP Reference, p403).
-- Nance arch has an acrylic button of 0.5 inch diameter on the palate (TPD p433).
-- Transpalatal arch crosses the palate directly without touching it and without a button (TPD p435; TOP p405).
+- Lingual arch: bilateral, nonfunctional, passive or active, mandibular fixed appliance (TPD4 Reference, p463).
+- Give the lingual arch only after the lower lateral incisors erupt (TPD4 p463).
+- Hotz lingual arch has a U-loop for space regaining (TPD4 p464; TOP Reference, p403).
+- Nance arch has an acrylic button of 0.5 inch diameter on the palate (TPD4 p465).
+- Transpalatal arch crosses the palate directly without touching it and without a button (TPD4 p466; TOP p405).
 - The lingual archwire must be completely passive (TOP p403).
 
 > [!TIP]
-> **Clinical Pearl:** A solder joint that lies too low or a wire that touches the ridge is the usual start of trouble: keep the wire clear of tissue and the joint in the middle third of the band (TPD p433).
+> **Clinical Pearl:** A solder joint that lies too low or a wire that touches the ridge is the usual start of trouble: keep the wire clear of tissue and the joint in the middle third of the band (TPD4 p464).
 
 > [!NOTE]
 > **Layman's Intuition — The Hoop of a Barrel:**
@@ -33672,31 +33791,33 @@ Draw the banded second primary molar, the loop resting on the ridge and touching
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Write a note on arch holding space maintainers (*TPD questionnaire, p447*).
+* **Long Essay (15 Marks):** Write a note on arch holding space maintainers (*TPD4 questionnaire, p482*).
 * **Short Notes (5 Marks each):** (a) Lingual arch space maintainer; (b) Nance palatal arch; (c) Transpalatal arch.
 * **Brief Answers (2 Marks each):** (1) Hotz lingual arch; (2) Omega bends; (3) Passivation; (4) Nance button size and position.
 
 
 #### 2. Lingual Arch: Description and Indications
 
-**Description:** "It is a bilateral, nonfunctional, passive/active, mandibular fixed appliance. It is the most effective appliance of space maintenance and minor tooth movement in lower arch." *(TPD Reference, p431)*
+**Description:** "It is a bilateral, nonfunctional, passive/active, mandibular fixed appliance. It is the most effective appliance of space maintenance and minor tooth movement in lower arch." *(TPD4 Reference, p463)*
 
 * TOP: fixed, nonfunctional, passive. It controls anteroposterior movement and prevents distortion of arch perimeter by controlling lingual collapse *(TOP Reference, p401)*.
 * A round stainless steel or precious alloy wire adapted to the lingual surfaces and anchored to bands on the **first permanent molars**; rarely the second deciduous molars *(TOP p401)*.
 
-**Indications** *(TPD p433)*
+**Indications** *(TPD4 p463)*
 
 * **Multiple loss** of primary molars with no loss of space in the arch.
 * **Bilateral** or **unilateral** loss of primary molars **after eruption of the lower lateral incisors**.
 * Minor space regaining.
-* It prevents mesial drift and lingual movement of molars and lingual collapse of the anteriors.
+* It **maintains the arch perimeter** by preventing mesial drift and lingual movement of molars and lingual collapse of the anteriors.
+
+**Contraindication** *(TPD4 p463)*: not used **before the permanent incisors erupt**. Their tooth buds develop and erupt somewhat lingual to the primary incisors, so the arch might interfere.
 
 **TOP Table 9.5** *(p407)*: bilateral loss of posterior teeth (rarely in the primary dentition); minor movement of anterior teeth; maintenance of **leeway space**; space regaining. **Contraindication:** before eruption of the mandibular incisors (can be modified).
 
 
 #### 3. Lingual Arch: Design
 
-| Part | TPD Reference, p433 | TOP Reference, p401-403 |
+| Part | TPD4 Reference, p463-464 | TOP Reference, p401-403 |
 | :--- | :--- | :--- |
 | **Wire size** | Not stated | Printed "0.32 to 0.40 inches" |
 | **Incisors** | Contacts erupted permanent incisors at the **cingulum** | Contacts the cingula slightly **above the gingival papillae** |
@@ -33713,7 +33834,12 @@ Draw the banded second primary molar, the loop resting on the ridge and touching
 
 #### 4. Lingual Arch: Types and Modifications
 
-* **Hotz lingual arch:** U-loop for space regaining. **Removable lingual arch.** **Omega bends** in the canine region *(TPD Reference, p433)*.
+*(TPD4 Reference, p464)*
+
+* **Hotz lingual arch:** U-loop for space regaining.
+* **Removable lingual arch:** precision fitting **shafts** fit into sheaths on the molar bands. Used as an active appliance or to maintain the arch perimeter.
+* **Omega bends** in the canine region prevent interference.
+* **Weldable lingual arch (Chawla et al, 1984):** wire soldered on the lingual side of the band, with **canine spurs**.
 
 **Removable lingual arch** *(TOP Reference, p401-403)*
 
@@ -33733,7 +33859,7 @@ Draw the banded second primary molar, the loop resting on the ridge and touching
 
 #### 5. Lingual Arch: Advantages and Disadvantages
 
-| Advantages (TPD p433) | Disadvantages (TPD p433) |
+| Advantages (TPD4 p464) | Disadvantages (TPD4 p464) |
 | :--- | :--- |
 | Many modifications possible | Construction is difficult |
 | Can also regain space | Distortion by tongue pressure |
@@ -33744,45 +33870,47 @@ Draw the banded second primary molar, the loop resting on the ridge and touching
 
 #### 6. Nance Palatal Arch
 
-**Definition:** "Bilateral, nonfunctional, passive, maxillary fixed appliance that does not contact the anterior teeth, but approximates the anterior palate via an acrylic button that contacts the palatal tissue, which provides resistance to the anterior movement of posterior teeth in a horizontal direction." *(TPD Reference, p433)*
+**Definition:** "Bilateral, nonfunctional, passive, maxillary fixed appliance that does not contact the anterior teeth but approximates the anterior palate via an acrylic button that contacts the palatal tissue, which provides resistance to the anterior movement of posterior teeth in a horizontal direction." *(TPD4 Reference, p464)*
 
-* **History:** Nance (1947) described the "preventive lingual wire" *(TOP Reference, p405)*.
-* **Indications:** holds the maxillary first permanent molars after **bilateral** premature loss of primary teeth, with no loss of space and a favorable mixed dentition analysis *(TPD p433)*; may be combined with a **habit breaking appliance** on the button *(TOP p407)*.
-* **Contraindications:** palatal lesions; either molar not erupted *(TOP p407)*; allergy to acrylic *(TPD p433)*.
+* **History:** developed by Nance in **1947**, who first named it the "Preventive lingual wire" *(TPD4 p464; TOP Reference, p405)*.
+* **Indications:** holds the maxillary first permanent molars after **bilateral** premature loss of primary teeth, with no loss of space and a favorable mixed dentition analysis *(TPD4 p465)*; may be combined with a **habit breaking appliance** on the button *(TOP p407)*.
+* **Contraindications:** palatal lesions; either molar not erupted *(TOP p407)*; allergy to acrylic *(TPD4 p465)*.
 
-**Design** *(TPD p433; TOP p405)*
+**Design** *(TPD4 p465; TOP p405)*
 
 * Wire runs from the lingual of the bands forward **without touching the primary molars**, because premolars are broader buccolingually and could be deflected.
 * It ends at the deepest and most anterior point in the middle of the hard palate *(TOP p405)*.
 * A small **U-shaped bend** at the rugae, **1 to 2 mm** away from soft tissue, retains the acrylic.
-* **Acrylic button: 0.5 inch** in diameter, on the descending portion of the palatal vault, **1 to 2 mm below the incisive papilla** *(TPD p433)*.
+* **Acrylic button: 0.5 inch** in diameter, on the descending portion of the palatal vault, **1 to 2 mm below the incisive papilla** *(TPD4 p465)*.
 
-**Advantage:** arch stabilizing. **Disadvantages:** tissue hyperplasia, irritation of palatal tissue, pressure effects, unusable in acrylic allergy *(TPD p433)*; infection due to poor oral hygiene *(TOP p407)*. **Modification:** modified Nance for unilateral molar distalization *(TPD p435)*.
+**Advantage:** arch stabilizing. **Disadvantages:** tissue hyperplasia, irritation of palatal tissue, pressure effects, unusable in acrylic allergy *(TPD4 p465)*; infection due to poor oral hygiene *(TOP p407)*. **Modifications** *(TPD4 p465)*: modified Nance for unilateral molar distalization; **esthetic Nance palatal arch**, with teeth attached in the anterior region for space and esthetics.
 
 
 #### 7. Transpalatal Arch
 
-**Description:** "Unilateral, nonfunctional, passive, maxillary fixed appliance that has been recommended for stabilizing the maxillary 1st permanent molars when primary molars require extraction." *(TPD Reference, p435)*
+**Description:** "Unilateral, nonfunctional, passive, maxillary fixed appliance that has been recommended for stabilizing the maxillary first permanent molars when primary molars require extraction." *(TPD4 Reference, p465)*
+
+**History:** first reported by **Goshgarian (1972)**; construction described by Hill et al (1975) and Tsamtsouries and White (1977) *(TPD4 p465)*.
 
 **Basis:** migration and rotation of the molar occur by **rotation around the lingual root**. Preventing this prevents space loss. One molar also gives some stability to its antimere *(TOP Reference, p405)*.
 
-**Indications** *(TPD p435)*: one side of the arch intact and **several primary teeth missing on the other** (best indication); bilateral loss of primary molars; prevention of molar rotation; arch expansion.
+**Indications** *(TPD4 p465-466)*: one side of the arch intact and **several primary teeth missing on the other** (best indication); bilateral loss of primary molars; prevention of molar rotation; arch expansion.
 
-**Design:** runs **directly across the palatal vault without touching soft tissue**. Add a **U-bend in the middle** if any manipulation is needed. Near the mesial part of the palatal surface of the band, bend the wire to the distal part for a better joint *(TPD p435)*. Straight, with no button *(TOP p405)*.
+**Design:** runs **directly across the palatal vault without touching soft tissue**. Add a **U-bend in the middle**, facing mesially or distally, if any manipulation is needed. Near the mesial part of the palatal surface of the band, bend the wire to the distal part for a better joint *(TPD4 p466)*. Straight, with no button *(TOP p405)*.
 
-**Advantages:** multiple unilateral loss; expansion. **Disadvantages:** rotation of molars; both molars may tip together *(TPD p435)*.
+**Advantages:** multiple unilateral loss; expansion. **Disadvantages:** rotation of molars; both molars may tip together *(TPD4 p466)*.
 
 **Conflicts**
 
-* TPD calls it a **unilateral** appliance *(p435)*; TOP's figure labels it an upper fixed **bilateral** space maintainer *(p404)*. The wire is bilateral; the usual loss is unilateral.
-* TPD also indicates it when primary molars are lost **bilaterally** *(p435)*; TOP lists **bilateral loss as the contraindication** *(p407)*.
+* TPD4 calls it a **unilateral** appliance *(p465)*; TOP's figure labels it an upper fixed **bilateral** space maintainer *(p404)*. The wire is bilateral; the usual loss is unilateral.
+* TPD4 also indicates it when primary molars are lost **bilaterally** *(p466)*; TOP lists **bilateral loss as the contraindication** *(p407)*.
 
 
 #### 8. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** lingual arch or band and loop? Look at the lower laterals: erupted, lingual arch; not erupted, band and loop *(TPD p421, p433)*.
+* **Catch question:** lingual arch or band and loop? Look at the lower laterals: erupted, lingual arch; not erupted, band and loop *(TPD4 p449, p463)*.
 * **Catch question:** Nance or transpalatal? Nance has a **button**; transpalatal does not touch the palate *(TOP p405)*.
-* **Catch question:** which appliance is both a maintainer and a regainer? The **Hotz** lingual arch *(TPD p433, p446)*.
+* **Catch question:** which appliance is both a maintainer and a regainer? The **Hotz** lingual arch *(TPD4 p464, p480)*.
 * **Catch question:** why omega bends? So the canine can move distally into the primate space *(TOP p403)*.
 
 
@@ -33808,20 +33936,23 @@ Draw three occlusal views: the **lingual arch** on the lower incisor cingula wit
 
 
 ### High-Yield Viva Voce Pearls
-- Describe the lingual arch in one line. (Answer: Bilateral, nonfunctional, passive or active, mandibular fixed appliance [TPD p431].)
+- Describe the lingual arch in one line. (Answer: Bilateral, nonfunctional, passive or active, mandibular fixed appliance [TPD4 p463].)
 - When is a lingual arch contraindicated? (Answer: Before eruption of the mandibular incisors [TOP p407].)
-- Where does the archwire touch the incisors? (Answer: At the cingulum [TPD p433].)
-- How far below the gingival margin is the wire posteriorly? (Answer: 2 mm [TPD p433].)
-- What is a Hotz lingual arch? (Answer: A lingual arch with a U-loop for space regaining [TPD p433].)
+- Where does the archwire touch the incisors? (Answer: At the cingulum [TPD4 p463].)
+- How far below the gingival margin is the wire posteriorly? (Answer: 2 mm [TPD4 p463].)
+- What is a Hotz lingual arch? (Answer: A lingual arch with a U-loop for space regaining [TPD4 p464].)
 - Why are omega bends given? (Answer: To avoid interference with canines migrating distally into the primate spaces [TOP p403].)
 - How is the lingual archwire made passive? (Answer: Heated to a dull brownish appearance while held on the cingula [TOP p403].)
-- Diameter of the Nance button? (Answer: 0.5 inch [TPD p433].)
-- Where does the Nance button sit? (Answer: On the descending palatal vault, 1 to 2 mm below the incisive papilla [TPD p433].)
+- Diameter of the Nance button? (Answer: 0.5 inch [TPD4 p465].)
+- Where does the Nance button sit? (Answer: On the descending palatal vault, 1 to 2 mm below the incisive papilla [TPD4 p465].)
 - When did Nance describe the preventive lingual wire? (Answer: 1947 [TOP p405].)
-- Best indication for a transpalatal arch? (Answer: One side intact and several primary teeth missing on the other [TPD p435].)
+- Best indication for a transpalatal arch? (Answer: One side intact and several primary teeth missing on the other [TPD4 p465].)
 - What is the basis of the transpalatal arch? (Answer: It prevents molar rotation around the lingual root [TOP p405].)
 - Advantage of Ellis loop archwires? (Answer: Preformed, so they save time and reduce fracture points [TOP p403].)
 - Which appliance has most loss of cement and solder? (Answer: The lingual arch [TOP p407].)
+- Who first reported the transpalatal arch? (Answer: Goshgarian, 1972 [TPD4 p465].)
+- What is the esthetic Nance palatal arch? (Answer: A Nance arch with teeth attached in the anterior region [TPD4 p465].)
+- Who advocated the weldable lingual arch with canine spurs? (Answer: Chawla et al, 1984 [TPD4 p464].)
 
 
 ---
@@ -33831,15 +33962,15 @@ Draw three occlusal views: the **lingual arch** on the lower incisor cingula wit
 **Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- Also called the intra-alveolar or eruption guidance appliance (TPD Reference, p435; TOP Reference, p403).
-- Used when the second primary molar is lost before eruption of the first permanent molar (TPD p436).
-- Willet's shoe has a bar type extension; Roche's has a V-shaped one (TOP p403; TPD p436).
-- The gingival extension goes about 1 mm below the mesial marginal ridge of the first permanent molar (TPD p437; TOP p405).
-- Lower extension lies slightly lingual, upper slightly facial to the ridge crest (TPD p436; TOP p405).
-- Contraindicated in heart disease, rheumatic fever, diabetes, debilitation and bleeding disorders (TPD p436; TOP p407).
+- Also called the intra-alveolar or eruption guidance appliance (TPD4 Reference, p466; TOP Reference, p403).
+- Used when the second primary molar is lost before eruption of the first permanent molar (TPD4 p467).
+- Willet's shoe has a bar type extension; Roche's has a V-shaped one (TOP p403; TPD4 p466).
+- The gingival extension goes about 1 mm below the mesial marginal ridge of the first permanent molar (TPD4 p468; TOP p405).
+- Lower extension lies slightly lingual, upper slightly facial to the ridge crest (TPD4 p467-468; TOP p405).
+- Contraindicated in heart disease, rheumatic fever, diabetes, debilitation and bleeding disorders (TPD4 p467; TOP p407).
 
 > [!TIP]
-> **Clinical Pearl:** Always take a radiograph before final cementation to check the tissue extension against the unerupted molar, and cement immediately after the extraction (TPD p437).
+> **Clinical Pearl:** Always take a radiograph before final cementation to check the tissue extension against the unerupted molar, and cement immediately after the extraction (TPD4 p468).
 
 > [!NOTE]
 > **Layman's Intuition — A Railway Buffer:**
@@ -33850,7 +33981,7 @@ Draw three occlusal views: the **lingual arch** on the lower incisor cingula wit
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe in detail the distal shoe space maintainer (*TPD questionnaire, p447*).
+* **Long Essay (15 Marks):** Describe in detail the distal shoe space maintainer (*TPD4 questionnaire, p482*).
 * **Short Notes (5 Marks each):** (a) Willet's appliance (*TOP self-assessment, p408*); (b) Contraindications of the distal shoe; (c) Controversy over the distal shoe.
 * **Brief Answers (2 Marks each):** (1) Roche's appliance; (2) Depth of the gingival extension; (3) Gingival saddle appliance.
 
@@ -33861,17 +33992,17 @@ Draw three occlusal views: the **lingual arch** on the lower incisor cingula wit
 | :--- | :--- | :--- |
 | **Year** | 1932 *(printed "Willets", TOP Reference, p403)* | 1942 *(TOP p403)* |
 | **Material** | Cast gold | Crown or band and bar |
-| **Extension** | **Bar** type | **V-shaped**: broader surface, helps prevent rotations and works better if the tooth is buccal or lingual *(TPD Reference, p436)* |
-| **Status** | Rarely used: cost, difficult tooth preparation, complicated fabrication *(TPD p435)* | In practice today, or its modifications *(TPD p435)* |
+| **Extension** | **Bar** type | **V-shaped**: broader surface, helps prevent rotations and works better if the tooth is buccal or lingual *(TPD4 Reference, p466)* |
+| **Status** | Rarely used: cost, difficult tooth preparation, complicated fabrication *(TPD4 p466)* | In practice today, or its modifications *(TPD4 p466)* |
 
-**Principle:** the distal surface of the second primary molar guides the unerupted first permanent molar. When this tooth is removed early, the intra-alveolar appliance controls the path of eruption and prevents mesial migration *(TPD p436)*.
+**Principle:** the distal surface of the second primary molar guides the unerupted first permanent molar. When this tooth is removed early, the intra-alveolar appliance controls the path of eruption and prevents mesial migration *(TPD4 p466)*.
 
 
 #### 3. Indications and Contraindications
 
-**Indication:** second primary molar extracted or lost **before eruption of the first permanent molar** *(TPD Reference, p436)*. In the maxilla with bilateral loss, **two appliances** may be used *(TOP Reference, p407)*.
+**Indication:** second primary molar extracted or lost **before eruption of the first permanent molar** *(TPD4 Reference, p467)*. In the maxilla with bilateral loss, **two appliances** may be used *(TOP Reference, p407)*.
 
-**Contraindications** *(TPD p436; TOP p407)*
+**Contraindications** *(TPD4 p467; TOP p407)*
 
 * Inadequate abutments due to multiple loss of teeth.
 * Poor oral hygiene.
@@ -33896,7 +34027,7 @@ Draw three occlusal views: the **lingual arch** on the lower incisor cingula wit
 
 #### 5. Design and Construction
 
-*(TPD Reference, p436-437; TOP Reference, p405)*
+*(TPD4 Reference, p467-468; TOP Reference, p405)*
 
 1. **Abutment:** band on the **first primary molar**. If its shape does not permit a band, prepare it for a stainless steel crown and fit the band on that.
 2. Alginate impression; transfer the band; pour a stone model.
@@ -33912,7 +34043,7 @@ Draw three occlusal views: the **lingual arch** on the lower incisor cingula wit
 | **Depth (vertical bar)** | About **1 mm below the mesial marginal ridge** of the first permanent molar, just enough to capture its mesial surface |
 
 * **Length by TOP:** the radiographic measure may **over-extend** the appliance, especially in the maxilla, as the molar erupts from a more distal direction. The **best way** is the mesiodistal width of the second primary molar of the **opposite side** *(TOP p405)*.
-* Use a slightly **under-exposed** preoperative radiograph to show soft tissue thickness and plan the depth of the groove in the model *(TPD p437)*.
+* Use a slightly **under-exposed** preoperative radiograph to show soft tissue thickness and plan the depth of the groove in the model *(TPD4 p468)*.
 
 **Print point:** 0.0040 inch is far too thin for this wire; 0.040 inch is probably meant *(inference, not in the book)*.
 
@@ -33921,20 +34052,21 @@ Draw three occlusal views: the **lingual arch** on the lower incisor cingula wit
 
 | Error | Result |
 | :--- | :--- |
-| **Too long** | Harm to the developing **second molar** *(as printed, TPD p437)*; injury to the bud of the **second premolar** *(TOP p407)* |
-| **Too short** | First permanent molar erupts **underneath** the appliance *(TPD p437)*, or tips into the space or over the band *(TOP p407)* |
+| **Too long** | Harm to the developing **second molar** *(as printed, TPD4 p468)*; injury to the bud of the **second premolar** *(TOP p407)* |
+| **Too short** | First permanent molar erupts **underneath** the appliance *(TPD4 p468)*, or tips into the space or over the band *(TOP p407)* |
 
 **Conflict:** the two books name different teeth at risk from over-extension.
 
 
 #### 7. Advantages, Disadvantages and Controversy
 
-**Advantage:** the **only** space maintainer usable when the second primary molar is lost before the permanent molar erupts *(TPD Reference, p437)*.
+**Advantage:** the **only** space maintainer usable when the second primary molar is lost before the permanent molar erupts *(TPD4 Reference, p468)*.
 
-**Disadvantages** *(TPD p437)*: deviation of the permanent tooth bud; tipping if not placed properly; interferes with **epithelialization** of the socket; infection; only for specific patients; poor retention; difficult construction.
+**Disadvantages** *(TPD4 p468)*: deviation of the permanent tooth bud; tipping if not placed properly; interferes with **epithelialization** of the socket; infection; only for specific patients; poor retention; difficult construction.
 
-**Controversy** *(TPD p437)*
+**Controversy** *(TPD4 p468)*
 
+* The appliance "has fallen into disfavor in recent years".
 * Reports of trauma and damage to the unerupted permanent tooth.
 * The lower first permanent molar rarely contacts the **root** of the second deciduous molar. It erupts occlusally, contacts the **distal crown surface** and uses it as a buttress for uprighting. So an appliance need only replace the crown surface; insertion into tissue is not necessary.
 * **Ronnermann and Thilander (1979):** drifting takes place only **after** eruption through the bony covering; isolated cases should be considered ectopic eruption *(TOP Reference, p407)*.
@@ -33942,23 +34074,50 @@ Draw three occlusal views: the **lingual arch** on the lower incisor cingula wit
 
 #### 8. Modifications
 
-*(TPD Reference, p437-438)*
+*(TPD4 Reference, p468-469)*
 
-* **Lingual arch with distal shoe:** for loss of both primary molars on one side with a strong gag reflex that rules out a removable appliance. The second primary molar of one side is banded and the canine of the other side crowned; the wire runs as a passive lingual arch, then back to the unerupted molar on both sides of the ridge. A **double bar** supports the long extension.
+* **Lingual arch with distal shoe:** for loss of both primary molars with a strong gag reflex that rules out a removable appliance *(TPD4 p468)*. Construction, only in the 3rd edition *(TPD Reference, p437)*: both molars lost on one side. The second primary molar of one side is banded and the canine of the other side crowned; the wire runs as a passive lingual arch, then back to the unerupted molar on both sides of the ridge. A **double bar** supports the long extension.
 * **Loops in the horizontal arm:** allow precise adjustment.
 * **Short vertical extension:** placed after signs of eruption, not intra-alveolar; it just touches the mesial surface of the erupting molar.
-* **Gingival saddle appliance (saddle distal shoe):** Fig. 35.18 shows a missing 55 with 16 erupting at the 8 month follow-up.
+* **Gingival saddle appliance (saddle distal shoe):** a combination of the **reverse band and loop** and the distal shoe. The loop is placed **on the gingiva**, and the molar contacts it on eruption *(p468)*. Fig. 35.18A shows a missing 55 with 16 erupting at the 8 month follow-up *(p469)*.
+* **Levit's construction (1971):** the E is extracted and its **mesial root ground off**; the tooth is placed on an impression taken earlier. After the stone sets, the tooth is removed and the shoe is bent straight down the distal surface of the **artificial distal socket**. This saves some adjustment in the mouth and some X-ray exposure *(p468)*.
+
+**Newer designs** *(TPD4 p470)*
+
+| Author | Situation | Design |
+| :--- | :--- | :--- |
+| **Bhat et al (2014)** | Early loss of D and E on **one side** | Distal shoe **fused with a lingual arch** |
+| **Chanchala et al (2014)** | **Bilateral** loss of molars | **Circular** distal extension, bands on the canines, added **functional** component |
+| **Somwanshi et al (2016)** | **Multiple bilateral** loss | Bands, lingual component, **rectangular** distal extensions |
+
+**Print point:** the heading over this list in TPD4 reads "Modifications in Design of Lingual Arch" *(p468)*; the items are distal shoe modifications.
 
 
-#### 9. High-Yield Viva Pearls & Rapid Review
+#### 9. Research on the Distal Shoe
 
-* **Catch question:** can it be used in a child with congenital heart disease? No, it is a **contraindication** in both books *(TPD p436; TOP p407)*. The appliance also prevents complete epithelialization of the socket *(TOP p407)*.
+*(TPD4 Reference, p471)*
+
+| Author | Finding |
+| :--- | :--- |
+| **Patil et al (2013)** | The lower first permanent molar erupts **lingually and mesially**, with the distal surface of E as its buttress, so the extension lies slightly lingual to the ridge crest |
+| **Barber et al (1982)** | **No need** for an intra-alveolar appliance in the **maxillary** arch |
+| **Mayhew** | Histology: **complete epithelialization does not occur** after placement of a distal shoe |
+| **Carroll and Jones** | Three cases in which a **pressure appliance**, removable or fixed, guided the molar as it erupted |
+| **Gegenheimer and Donly** | Gingival extension **plus a distal loop** |
+| **Psaltis and Fischer (1982)** | "an appliance for space maintenance and molar guidance": lingual arch with distal shoe when both primary molars are lost |
+
+**Conflict:** Barber sees no need for the appliance in the maxilla; Table 35.2 suggests a distal shoe for a lost maxillary E *(TPD4 p448)*.
+
+
+#### 10. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** can it be used in a child with congenital heart disease? No, it is a **contraindication** in both books *(TPD4 p467; TOP p407)*. The appliance also prevents complete epithelialization of the socket *(TOP p407)*.
 * **Catch question:** Willet versus Roche? **Bar** versus **V** *(TOP p403)*.
-* **Memory line:** **lower lingual, upper facial** *(TPD p436)*.
-* **Catch question:** alternative once the socket has healed? Wait for bony eruption, then a reverse band and loop *(TPD p420)*.
+* **Memory line:** **lower lingual, upper facial** *(TPD4 p467-468)*.
+* **Catch question:** alternative once the socket has healed? Wait for bony eruption, then a reverse band and loop *(TPD4 p448)*.
 
 
-#### 10. Must-Draw Diagram: Distal Shoe in Position
+#### 11. Must-Draw Diagram: Distal Shoe in Position
 
 Draw a side view: band on D, **horizontal bar** over the socket of E, **vertical extension** 1 mm below the mesial marginal ridge of the unerupted 6, with the second premolar bud below. View the vector diagram in the **Diagrams & Spotters** tab.
 
@@ -33972,7 +34131,7 @@ Draw a side view: band on D, **horizontal bar** over the socket of E, **vertical
 | Year (TOP p403) | 1932 | 1942 |
 | Make | Cast gold | Crown or band and bar |
 | Gingival extension | Bar type | V-shaped, broader |
-| Use today (TPD p435) | Rare | In practice |
+| Use today (TPD4 p466) | Rare | In practice |
 
 
 > [!IMPORTANT]
@@ -33980,19 +34139,23 @@ Draw a side view: band on D, **horizontal bar** over the socket of E, **vertical
 
 
 ### High-Yield Viva Voce Pearls
-- Two other names for the distal shoe? (Answer: Intra-alveolar appliance and eruption guidance appliance [TPD p435; TOP p403].)
-- Single indication for the distal shoe? (Answer: Loss of the second primary molar before eruption of the first permanent molar [TPD p436].)
+- Two other names for the distal shoe? (Answer: Intra-alveolar appliance and eruption guidance appliance [TPD4 p466; TOP p403].)
+- Single indication for the distal shoe? (Answer: Loss of the second primary molar before eruption of the first permanent molar [TPD4 p467].)
 - Difference between Willet's and Roche's appliances? (Answer: Willet's extension is a bar, Roche's is V-shaped [TOP p403].)
-- How deep is the gingival extension? (Answer: About 1 mm below the mesial marginal ridge of the first permanent molar [TPD p437].)
-- Position of the extension in the lower arch? (Answer: Slightly lingual to the crest of the ridge [TPD p436].)
-- Position in the upper arch? (Answer: Slightly facial to the crest [TPD p436].)
+- How deep is the gingival extension? (Answer: About 1 mm below the mesial marginal ridge of the first permanent molar [TPD4 p468].)
+- Position of the extension in the lower arch? (Answer: Slightly lingual to the crest of the ridge [TPD4 p467].)
+- Position in the upper arch? (Answer: Slightly facial to the crest [TPD4 p467-468].)
 - Best way to measure the length if E is missing? (Answer: Mesiodistal width of the opposite second primary molar [TOP p405].)
-- What if the extension is too short? (Answer: The molar erupts underneath the appliance [TPD p437].)
-- Name four medical contraindications. (Answer: Congenital heart disease, rheumatic fever, juvenile diabetes, hemophilia [TPD p436].)
+- What if the extension is too short? (Answer: The molar erupts underneath the appliance [TPD4 p468].)
+- Name four medical contraindications. (Answer: Congenital heart disease, rheumatic fever, juvenile diabetes, hemophilia [TPD4 p467].)
 - Which bur makes the retentive groove for the cast type? (Answer: 691 bur [TOP p405].)
-- Why is the appliance controversial? (Answer: It may damage the unerupted tooth, and the lower molar uses the crown, not the root, for guidance [TPD p437].)
-- What must be done before final cementation? (Answer: A radiograph to check the tissue extension [TPD p437].)
-- Which tooth is the abutment? (Answer: The first primary molar [TPD p436].)
+- Why is the appliance controversial? (Answer: It may damage the unerupted tooth, and the lower molar uses the crown, not the root, for guidance [TPD4 p468].)
+- What must be done before final cementation? (Answer: A radiograph to check the tissue extension [TPD4 p468].)
+- Which tooth is the abutment? (Answer: The first primary molar [TPD4 p467].)
+- What is a gingival saddle appliance? (Answer: A combination of reverse band and loop and distal shoe, with the loop placed on the gingiva [TPD4 p468].)
+- What is the advantage of Levit's method? (Answer: Less adjustment in the mouth and less X-ray exposure [TPD4 p468].)
+- What did Mayhew show? (Answer: Complete epithelialization does not occur after a distal shoe is placed [TPD4 p471].)
+- Who said the maxilla does not need an intra-alveolar appliance? (Answer: Barber et al, 1982 [TPD4 p471].)
 
 
 ---
@@ -34002,15 +34165,15 @@ Draw a side view: band on D, **horizontal bar** over the socket of E, **vertical
 **Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- Fauchard reported tooth migration after premature loss in the 18th century (TPD Reference, p437).
-- Fixed functional maintainers are made by an indirect or a direct technique; direct may be double abutment or cantilever (TPD p437-441).
-- 0.030 Blue elgiloy wire is used in the direct technique (TPD p440-441).
-- Anterior esthetic maintainer: fiber reinforced composite strip with an acrylic tooth (TPD p441-442).
+- Fauchard reported tooth migration after premature loss in the 18th century (TPD4 Reference, p472).
+- Fixed functional maintainers are made by an indirect or a direct technique; direct may be double abutment or cantilever (TPD4 p472-474).
+- 0.030 Blue elgiloy wire is used in the direct technique (TPD4 p473-474).
+- Anterior esthetic maintainer: fiber reinforced composite strip with an acrylic tooth (TPD4 p474-475).
 - Bonded space maintainers were suggested by Palmer in 1979 (TOP Reference, p405).
 - 3D instant space maintainer: Wilson and Wilson, 1984 (TOP p406).
 
 > [!TIP]
-> **Clinical Pearl:** In the front of the mouth the reason for replacing a lost primary tooth is esthetics, speech and biting; adjacent teeth rarely drift there (TPD p441).
+> **Clinical Pearl:** In the front of the mouth the reason for replacing a lost primary tooth is esthetics, speech and biting; adjacent teeth rarely drift there (TPD4 p474).
 
 > [!NOTE]
 > **Layman's Intuition — A Bridge That Carries Traffic:**
@@ -34028,7 +34191,7 @@ Draw a side view: band on D, **horizontal bar** over the socket of E, **vertical
 
 #### 2. Functional Space Maintainer: Basis
 
-*(TPD Reference, p437)*
+*(TPD4 Reference, p472)*
 
 * Loss of arch length is mainly related to tooth migration after premature loss, reported by **Fauchard** in the 18th century.
 * Do a careful clinical and radiographic examination when a primary tooth, especially a molar, is lost.
@@ -34038,7 +34201,7 @@ Draw a side view: band on D, **horizontal bar** over the socket of E, **vertical
 
 #### 3. Indirect Technique
 
-*(TPD Reference, p439, flowchart read from page image)*
+*(TPD4 Reference, p472, flowchart read from page image)*
 
 1. Examine the patient and check the occlusion.
 2. Prepare the abutment teeth for steel crowns.
@@ -34051,7 +34214,7 @@ Draw a side view: band on D, **horizontal bar** over the socket of E, **vertical
 
 #### 4. Direct Technique: Double Abutment
 
-*(TPD Reference, p440, flowchart read from page image)*
+*(TPD4 Reference, p473, flowchart read from page image)*
 
 1. Examine the patient and check the occlusion.
 2. Prepare the abutments and adapt steel crowns.
@@ -34067,7 +34230,7 @@ Draw a side view: band on D, **horizontal bar** over the socket of E, **vertical
 
 #### 5. Direct Technique: Cantilever
 
-*(TPD Reference, p441, flowchart read from page image)*
+*(TPD4 Reference, p474, flowchart read from page image)*
 
 1. Examine the patient and check the occlusion.
 2. **No preparation** is required because a first permanent molar is used. Adapt a stainless steel crown and crimp.
@@ -34081,7 +34244,7 @@ Draw a side view: band on D, **horizontal bar** over the socket of E, **vertical
 
 #### 6. Anterior Esthetic Functional Space Maintainer
 
-*(TPD Reference, p441-442)*
+*(TPD4 Reference, p474-475)*
 
 **Why:** after early anterior loss drifting rarely occurs, but the smile is unesthetic and biting is difficult.
 
@@ -34097,7 +34260,7 @@ Draw a side view: band on D, **horizontal bar** over the socket of E, **vertical
 
 #### 7. Space Maintenance in the Primary Anterior Region
 
-*(TPD Reference, p442-443)*
+*(TPD4 Reference, p475-476)*
 
 * Artificial teeth (**polycarbonate or acrylic**) processed onto a **lingual arch** attached to molar bands.
 * Bands or crowns on the deciduous second molars. The arch rests at the **base of the cingulum**.
@@ -34105,6 +34268,7 @@ Draw a side view: band on D, **horizontal bar** over the socket of E, **vertical
 * Protect adjoining teeth with **clay and double thickness aluminum foil** during soldering.
 * Bend the post incisally to follow the curve of the arch. Remove, polish, contour the tooth to the gingiva and position it.
 * Cut the crown on this tooth and build it up with **composite resin**.
+* It is also called **Groper's appliance** *(p476)*.
 
 
 #### 8. Bonded Space Maintainers
@@ -34134,10 +34298,10 @@ Draw a side view: band on D, **horizontal bar** over the socket of E, **vertical
 
 #### 10. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** why no preparation in the cantilever technique? The abutment is a **first permanent molar** *(TPD p441)*.
-* **Catch question:** wire of the direct functional maintainer? **0.030 Blue elgiloy** *(TPD p440)*.
+* **Catch question:** why no preparation in the cantilever technique? The abutment is a **first permanent molar** *(TPD4 p474)*.
+* **Catch question:** wire of the direct functional maintainer? **0.030 Blue elgiloy** *(TPD4 p473)*.
 * **Catch question:** first bonded space maintainer? **Palmer, 1979** *(TOP p405)*.
-* **Print point:** the FRC span on TPD p441 is described first from the right **lateral** incisor and later from the "right primary left incisor"; the first is correct for a missing right central incisor *(inference)*.
+* **Print point:** the FRC span on TPD4 p474-475 is described first from the right **lateral** incisor and later from the "right primary left incisor"; the first is correct for a missing right central incisor *(inference)*.
 
 
 #### 11. Must-Draw Diagram: Double Abutment and Cantilever
@@ -34147,7 +34311,7 @@ Draw the **double abutment** design (crown on canine, pontic, crown on molar) be
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Double Abutment versus Cantilever (TPD p440-441)
+##### Double Abutment versus Cantilever (TPD4 p473-474)
 
 | Feature | Double abutment | Cantilever |
 | --- | --- | --- |
@@ -34162,18 +34326,19 @@ Draw the **double abutment** design (crown on canine, pontic, crown on molar) be
 
 
 ### High-Yield Viva Voce Pearls
-- Who first reported loss of arch length by tooth migration? (Answer: Fauchard, in the 18th century [TPD p437].)
-- Two methods for a fixed functional space maintainer? (Answer: Indirect and direct [TPD p437-440].)
-- Which wire is used in the direct technique? (Answer: 0.030 Blue elgiloy [TPD p440].)
-- Why does the cantilever technique need no preparation? (Answer: A first permanent molar is the abutment [TPD p441].)
-- Where is the occlusal rest in the cantilever design? (Answer: On the first primary molar [TPD p441].)
-- What holds the acrylic tooth in the anterior esthetic maintainer? (Answer: A fiber reinforced composite strip with flowable composite [TPD p441-442].)
-- Wire for the attachment post of an anterior lingual arch? (Answer: 0.028 inch [TPD p442].)
-- How are adjacent teeth protected while soldering the post? (Answer: Clay and double thickness aluminum foil [TPD p442].)
+- Who first reported loss of arch length by tooth migration? (Answer: Fauchard, in the 18th century [TPD4 p472].)
+- Two methods for a fixed functional space maintainer? (Answer: Indirect and direct [TPD4 p472-473].)
+- Which wire is used in the direct technique? (Answer: 0.030 Blue elgiloy [TPD4 p473].)
+- Why does the cantilever technique need no preparation? (Answer: A first permanent molar is the abutment [TPD4 p474].)
+- Where is the occlusal rest in the cantilever design? (Answer: On the first primary molar [TPD4 p474].)
+- What holds the acrylic tooth in the anterior esthetic maintainer? (Answer: A fiber reinforced composite strip with flowable composite [TPD4 p474-475].)
+- Wire for the attachment post of an anterior lingual arch? (Answer: 0.028 inch [TPD4 p476].)
+- How are adjacent teeth protected while soldering the post? (Answer: Clay and double thickness aluminum foil [TPD4 p476].)
 - Who suggested bonded space maintainers? (Answer: Palmer, 1979 [TOP p405].)
 - Which wire did Artun and Marstander prefer? (Answer: Multistrand round wire of 0.032 inch [TOP p406].)
 - Three advantages of the 3D maintainer? (Answer: No bands or impressions, one appointment, less decalcification [TOP p406].)
 - Who used a sanitary pontic with a bonded design? (Answer: Liegeois et al, 1999 [TOP p406].)
+- What is Groper's appliance? (Answer: Artificial anterior teeth on a lingual arch attached to molar bands or crowns [TPD4 p475-476].)
 
 
 ---
@@ -34183,15 +34348,15 @@ Draw the **double abutment** design (crown on canine, pontic, crown on molar) be
 **Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 5 min read
 
 ### High-Yield Key Points
-- They can be removed and reinserted by the patient (TPD Reference, p443).
-- Brauer's classification has eight classes (TPD p443).
-- Child should have reached a mental age of 2 1/2 years (TPD p443).
-- They restore vertical dimension and help mastication (TPD p443).
+- They can be removed and reinserted by the patient (TPD4 Reference, p476).
+- Brauer's classification has eight classes (TPD4 p476-477).
+- Child should have reached a mental age of 2 1/2 years (TPD4 p477).
+- They restore vertical dimension and help mastication (TPD4 p477).
 - The key disadvantage is heavy dependence on patient compliance (TOP Reference, p408).
-- Clasps may restrict lateral jaw growth (TPD p443; TOP p408).
+- Clasps may restrict lateral jaw growth (TPD4 p477; TOP p408).
 
 > [!TIP]
-> **Clinical Pearl:** Multiple loss with unerupted permanent molars is the typical case for a removable maintainer: there is nothing to band, and the child needs to chew (TPD p443; TOP p408).
+> **Clinical Pearl:** Multiple loss with unerupted permanent molars is the typical case for a removable maintainer: there is nothing to band, and the child needs to chew (TPD4 p477; TOP p408).
 
 > [!NOTE]
 > **Layman's Intuition — Spectacles:**
@@ -34209,16 +34374,16 @@ Draw the **double abutment** design (crown on canine, pontic, crown on molar) be
 
 #### 2. Definition and Construction
 
-**Definition:** "They are space maintainers that can be removed and reinserted into the oral cavity by the patients." *(TPD Reference, p443)*
+**Definition:** "They are space maintainers that can be removed and reinserted into the oral cavity by the patients." *(TPD4 Reference, p476)*
 
 * In most cases a **removable partial denture** with acrylic base, wrought wire clasp and artificial teeth serves the purpose *(TOP Reference, p408)*.
 * Rarely, for prolonged use, a **cast chrome-cobalt framework** may be considered *(TOP p408)*.
-* Types shown: bilateral nonfunctional, unilateral nonfunctional, unilateral functional, bilateral functional *(TPD p444)*.
+* Types shown in Fig. 35.20: bilateral nonfunctional, unilateral nonfunctional, unilateral functional, bilateral functional *(TPD4 p476-477)*.
 
 
 #### 3. Classification (Brauer)
 
-*(TPD Reference, p443; the same list is unnamed in TOP Reference, p408)*
+*(TPD4 Reference, p476-477; the same list is unnamed in TOP Reference, p408)*
 
 | Class | Situation |
 | :--- | :--- |
@@ -34234,7 +34399,7 @@ Draw the **double abutment** design (crown on canine, pontic, crown on molar) be
 
 #### 4. Indications
 
-| TPD Reference, p443 | TOP Reference, p408 |
+| TPD4 Reference, p477 | TOP Reference, p408 |
 | :--- | :--- |
 | Esthetics is important | Premature loss of primary molars where **mastication** must be restored |
 | Abutment teeth cannot support a fixed appliance | Supraeruption already present: a **non-functional** one may be used |
@@ -34246,7 +34411,7 @@ Draw the **double abutment** design (crown on canine, pontic, crown on molar) be
 
 #### 5. Contraindications
 
-*(TPD Reference, p443)*
+*(TPD4 Reference, p477)*
 
 * Lack of patient or parent cooperation.
 * Mental age of 2 1/2 years not attained.
@@ -34254,12 +34419,12 @@ Draw the **double abutment** design (crown on canine, pontic, crown on molar) be
 * **Epileptic** patients.
 * Children with possible caries activity.
 
-**Conflict:** TPD lists caries activity as a **contraindication** *(p443)*; TOP lists the high-risk caries child under **indications**, because maintenance is poor and fixed appliances are contraindicated *(p408)*.
+**Conflict:** TPD4 lists caries activity as a **contraindication** *(p477)*; TOP lists the high-risk caries child under **indications**, because maintenance is poor and fixed appliances are contraindicated *(p408)*.
 
 
 #### 6. Advantages and Disadvantages
 
-| Advantages (TPD p443) | Disadvantages (TPD p443; TOP p408) |
+| Advantages (TPD4 p477) | Disadvantages (TPD4 p477; TOP p408) |
 | :--- | :--- |
 | Easy to clean, permit proper oral hygiene | May be lost or broken |
 | Restore vertical dimension | Cannot be used in uncooperative patients |
@@ -34272,7 +34437,7 @@ Draw the **double abutment** design (crown on canine, pontic, crown on molar) be
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Class memory:** 1 and 2 unilateral, 3 and 4 bilateral posterior, 5 and 6 anterior with posterior, 7 anterior, 8 complete. **Odd numbers up to 5 are maxillary** *(TPD p443)*.
+* **Class memory:** 1 and 2 unilateral, 3 and 4 bilateral posterior, 5 and 6 anterior with posterior, 7 anterior, 8 complete. **Odd numbers up to 5 are maxillary** *(TPD4 p477)*.
 * **Catch question:** why not in an epileptic child? The book lists it without a reason; the usual reason is the danger of breakage and inhalation in a fit *(extra)*.
 * **Catch question:** which removable maintainer replaces a distal shoe? The removable guiding plane *(TOP p408)*.
 
@@ -34298,13 +34463,13 @@ Draw eight small arches and shade the missing segments for each class. View the 
 
 
 ### High-Yield Viva Voce Pearls
-- Who classified removable dentures for children? (Answer: Brauer, eight classes [TPD p443].)
-- What is Brauer Class 5? (Answer: Bilateral maxillary anterior posterior [TPD p443].)
-- What is Class 8? (Answer: Complete primary [TPD p443].)
-- What is Class 2? (Answer: Unilateral mandibular posterior [TPD p443].)
-- Minimum mental age for a removable appliance? (Answer: 2 1/2 years [TPD p443].)
-- Three contraindications? (Answer: Poor cooperation, acrylic allergy, epilepsy [TPD p443].)
-- How may it affect growth? (Answer: Lateral jaw growth may be hampered [TPD p443].)
+- Who classified removable dentures for children? (Answer: Brauer, eight classes [TPD4 p476].)
+- What is Brauer Class 5? (Answer: Bilateral maxillary anterior posterior [TPD4 p477].)
+- What is Class 8? (Answer: Complete primary [TPD4 p477].)
+- What is Class 2? (Answer: Unilateral mandibular posterior [TPD4 p476].)
+- Minimum mental age for a removable appliance? (Answer: 2 1/2 years [TPD4 p477].)
+- Three contraindications? (Answer: Poor cooperation, acrylic allergy, epilepsy [TPD4 p477].)
+- How may it affect growth? (Answer: Lateral jaw growth may be hampered [TPD4 p477].)
 - When is a cast framework considered? (Answer: Rarely, for prolonged use [TOP p408].)
 - Key disadvantage? (Answer: Heavy dependence on patient compliance [TOP p408].)
 
@@ -34317,14 +34482,15 @@ Draw eight small arches and shade the missing segments for each class. View the 
 
 ### High-Yield Key Points
 - Goal: recover lost arch width and perimeter or improve eruptive position of successors (TPD Reference, p424).
-- Tipped teeth are easier to correct than bodily moved teeth (TPD p445).
-- Regaining by tipping the first permanent molar is easier in the maxilla (TPD p445).
-- Gerber's appliance is made directly in the mouth with no laboratory work (TPD p446).
-- Hotz lingual arch: lower molar drifted mesially, premolar or canine not drifted distally (TPD p446).
-- Hold the regained space until adjacent permanent teeth have erupted completely (TPD p424).
+- Tipped teeth are easier to correct than bodily moved teeth (TPD4 p478).
+- Regaining by tipping the first permanent molar is easier in the maxilla (TPD4 p478).
+- Gerber's appliance is made directly in the mouth with no laboratory work (TPD4 p479).
+- Hotz lingual arch: lower molar drifted mesially, premolar or canine not drifted distally (TPD4 p480).
+- Hold the regained space until adjacent permanent teeth have erupted completely (TPD4 p481).
+- Open coil (Herbst) regainer: used when the first premolar has erupted; spring 2 to 3 mm longer than stop to tube (TPD4 p478).
 
 > [!TIP]
-> **Clinical Pearl:** First decide whether the molar has tipped or moved bodily; only the tipped molar with small space loss suits a simple regainer (TPD p445).
+> **Clinical Pearl:** First decide whether the molar has tipped or moved bodily; only the tipped molar with small space loss suits a simple regainer (TPD4 p478).
 
 > [!NOTE]
 > **Layman's Intuition — Opening a Closed Curtain:**
@@ -34335,9 +34501,9 @@ Draw eight small arches and shade the missing segments for each class. View the 
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Write a note on space regaining (*TPD questionnaire, p447*) with diagnosis and appliances.
+* **Long Essay (15 Marks):** Write a note on space regaining (*TPD4 questionnaire, p482*) with diagnosis and appliances.
 * **Short Notes (5 Marks each):** (a) Gerber's space regainer; (b) Hotz lingual arch; (c) Removable space regainers.
-* **Brief Answers (2 Marks each):** (1) Objectives of space regaining; (2) Causes of space loss; (3) Jaffe's appliance; (4) Anterior space regainer.
+* **Brief Answers (2 Marks each):** (1) Objectives of space regaining; (2) Causes of space loss; (3) Jaffe's appliance; (4) Anterior space regainer; (5) Lip bumper; (6) Open coil space regainer; (7) NiTi bonded space regainer.
 
 
 #### 2. AAPD 2012 Guidelines on Space Regaining
@@ -34356,7 +34522,7 @@ Draw eight small arches and shade the missing segments for each class. View the 
 
 #### 3. Diagnosis
 
-*(TPD Reference, p443, p445)*
+*(TPD4 Reference, p478)*
 
 * **Diagnosis is the most important procedure**, and is not limited to the segment with the missing tooth.
 * **Consider:** alignment and space needs of other teeth; relation of teeth to denture base; transverse and sagittal dental relationships; vertical relationships; skeletal relation of denture bases to the cranium; soft tissue profile.
@@ -34368,22 +34534,33 @@ Draw eight small arches and shade the missing segments for each class. View the 
 
 #### 4. Appliances
 
-*(TPD Reference, p446-447)*
+**Lists in TPD4** *(p478)*
+
+* **Fixed:** Jaffe's appliance, lip bumper, open coil, lingual arch with coil spring, Gerber, King's appliance, Hotz lingual arch.
+* **Removable:** Hawley with jack screw, split saddle or dumbbell spring, sling shot, Hawley with finger spring.
+
+*(TPD4 Reference, p478-481)*
 
 | Appliance | Points |
 | :--- | :--- |
 | **Jaffe's (Paul E Jaffe, 1963)** | Minor tooth movement where an ankylosed tooth, early loss of a deciduous molar or an extraction let adjacent segments fill the space. **Light spring pressure against a sliding section or arch** |
+| **Open coil (Herbst) regainer** | See the next section |
 | **Gerber's** | Made directly in the mouth in a relatively short appointment; **no laboratory work** |
-| **Hotz lingual arch** | Distalizes molars. Suits a lower first permanent molar that has **drifted mesially while the premolar or canine has not drifted distally** |
+| **Hotz lingual arch** | A **U loop** makes the wire active: it distalizes the molar and **proclines collapsed incisors**. Suits a lower first permanent molar that has **drifted mesially while the premolar or canine has not drifted distally** |
 | **King's (1977)** | Regains space in both maxillary and mandibular arches |
+| **Lip bumper** | **Semifixed myofunctional** appliance for both arches. Passes the force of the lip muscles to the molars; for **bilateral** movement |
+| **Lingual arch with coil spring** | Open coil spring built into a lingual arch with **buccal tubes** |
+| **Removable: Hawley with jack screw** | Expansion screw in the edentulous space; expands the plates anteroposteriorly |
 | **Removable: Hawley's appliance** | With **dumbbell spring**, with **split acrylic**, or with **elastics** |
 | **Anterior space regainer (Bayardo, 1986)** | Direct bond technique: labial enamel of the left central and right lateral incisors etched with **35 percent phosphoric acid**, a labial tube bonded to each abutment |
-| **Miscellaneous** | Screws, quad helix, expansion appliances |
+| **Miscellaneous** | Screws, quad helix, expansion appliances *(only in TPD Reference, p446)* |
 
 
 #### 5. Gerber's Appliance Step by Step
 
-*(TPD Reference, p446, flowchart read from page image)*
+**In short** *(TPD4 Reference, p479)*: a U assembly is fitted in a tube. The band, tube and wire are placed in the mouth to find the length of the push coil springs, which are compressed enough for the assembly to fit the space.
+
+**Full steps** *(TPD Reference, p446, flowchart read from page image; not in the 4th edition)*
 
 1. Select and fit a **seamless orthodontic band or crown** on the abutment.
 2. Mark the **mesial surface** for the **U assembly**, which may be welded or soldered.
@@ -34394,20 +34571,45 @@ Draw eight small arches and shade the missing segments for each class. View the 
 7. Compress the springs enough to let the assembly fit the edentulous area.
 
 
-#### 6. Case in the Book
+#### 6. Open Coil (Herbst) Space Regainer
 
-*(TPD Fig. 35.21, p445)* An **open coil space regainer** opened the space for **35**. Radiographs run from October 2004 to July 2005: the regainer is in place in April and May, and 35 has come into occlusion at the end.
+*(TPD4 Reference, p478)*
+
+* Also called the **Herbst space regainer**. A **reciprocal active fixed** regainer.
+* **Used when the first premolar has erupted.**
+
+1. Fit a band to the first permanent molar and solder **molar tubes** to it.
+2. Take stainless steel wire **slightly smaller than the tube** and bend it into a **"U"**, aimed at the first premolar just **below its greatest distal convexity**.
+3. Cut spaced coil spring about **2 to 3 mm longer** than the distance from the anterior stop to the molar tube.
+4. Cement the band **with the springs compressed**.
 
 
-#### 7. High-Yield Viva Pearls & Rapid Review
+#### 7. Case in the Book
 
-* **Catch question:** first step in regaining? **Diagnosis**, of the whole arch and face *(TPD p443-445)*.
-* **Catch question:** what next after space is regained? **Maintain it** *(TPD p424)*.
-* **Catch question:** which regainers are fixed? Jaffe, Gerber, Hotz and King are listed apart from the removable Hawley group *(TPD p446)*.
+*(TPD4 Fig. 35.21, p479)* An **open coil space regainer** opened the space for **35**. Radiographs run from October 2004 to July 2005: the regainer is in place in April and May, and 35 has come into occlusion at the end.
+
+
+#### 8. New Types of Space Regainer
+
+*(TPD4 Reference, p481)*
+
+| Regainer | Points |
+| :--- | :--- |
+| **Nickel titanium wire bonded regainer (Negi, 2010)** | Chairside, **single visit**. A **composite dimple** is bonded on the buccal side of the first permanent molar and a tunnel is made in its mesial side with an explorer. **0.016 inch NiTi** wire is bonded to the buccal side of the primary molar, extended beyond the dimple. When the composite has set, the free end is led into the tunnel, giving an activated loop. The loop returns to its shape and **distalizes and uprights** the molar |
+| **Lingual arch crossbow (Chalakkal et al, 2012)** | Lower arch, when the **first premolar erupts before the canine** and must be distalized to keep it out of the canine space |
+| **Double banded space regainer (Chalakkal et al, 2012)** | Conventional cases; coil springs; **both teeth banded** |
+
+
+#### 9. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** first step in regaining? **Diagnosis**, of the whole arch and face *(TPD4 p478)*.
+* **Catch question:** what next after space is regained? **Maintain it** *(TPD4 p481)*.
+* **Catch question:** which regainers are fixed? Jaffe, lip bumper, open coil, lingual arch with coil spring, Gerber, King and Hotz *(TPD4 p478)*.
 * **Worked example (extra):** distance from stop to tube 6 mm, space needed 3 mm: spring length 6 + 3 + 1 to 2 = 10 to 11 mm.
+* **Catch question:** open coil versus Gerber spring? Open coil: stop to tube **+ 2 to 3 mm** *(TPD4 p478)*. Gerber: stop to tube **+ space needed + 1 to 2 mm** *(TPD p446)*.
 
 
-#### 8. Must-Draw Diagram: Gerber Space Regainer
+#### 10. Must-Draw Diagram: Gerber Space Regainer
 
 Draw a banded molar with a **U tube**, a sliding **U wire**, soldered **stops** and compressed **open coil springs**, with arrows showing the molar pushed distally. View the vector diagram in the **Diagrams & Spotters** tab.
 
@@ -34419,7 +34621,7 @@ Draw a banded molar with a **U tube**, a sliding **U wire**, soldered **stops** 
 | Feature | Space maintainer | Space regainer |
 | --- | --- | --- |
 | Space | Still adequate | Already lost |
-| Action | Passive in most designs (TPD p430-435) | Active: spring, screw or elastic (TPD p446) |
+| Action | Passive in most designs (TPD4 p460-465) | Active: spring, screw or elastic (TPD4 p480) |
 | Goal (AAPD, TPD p424) | Prevent loss of arch length, width and perimeter | Recover lost arch width and perimeter |
 | Afterwards | Remove when the successor erupts | Hold the regained space |
 
@@ -34430,16 +34632,161 @@ Draw a banded molar with a **U tube**, a sliding **U wire**, soldered **stops** 
 
 ### High-Yield Viva Voce Pearls
 - Goal of space regaining? (Answer: Recovery of lost arch width and perimeter and/or improved eruptive position of succedaneous teeth [TPD p424].)
-- How long is regained space maintained? (Answer: Until adjacent permanent teeth have erupted completely or comprehensive treatment starts [TPD p424].)
-- Which movement is easier to correct? (Answer: Tipping, rather than bodily movement [TPD p445].)
-- In which arch is tipping the first molar back easier? (Answer: The maxillary arch [TPD p445].)
-- Which regainer needs no laboratory work? (Answer: Gerber's appliance [TPD p446].)
+- How long is regained space maintained? (Answer: Until adjacent permanent teeth have erupted completely or comprehensive treatment starts [TPD4 p481].)
+- Which movement is easier to correct? (Answer: Tipping, rather than bodily movement [TPD4 p478].)
+- In which arch is tipping the first molar back easier? (Answer: The maxillary arch [TPD4 p478].)
+- Which regainer needs no laboratory work? (Answer: Gerber's appliance [TPD4 p479].)
 - How is Gerber spring length calculated? (Answer: Distance from stop to tube plus the space needed plus 1 to 2 mm [TPD p446].)
-- When is a Hotz lingual arch suitable? (Answer: When the lower first permanent molar has drifted mesially but the premolar or canine has not drifted distally [TPD p446].)
-- Three removable regainers? (Answer: Hawley's appliance with dumbbell spring, split acrylic or elastics [TPD p446].)
-- Who described the anterior space regainer? (Answer: Bayardo, 1986 [TPD p447].)
-- When did Jaffe describe his appliance? (Answer: 1963 [TPD p446].)
-- Which appliance did King describe in 1977? (Answer: A space regainer for both arches [TPD p446].)
+- When is a Hotz lingual arch suitable? (Answer: When the lower first permanent molar has drifted mesially but the premolar or canine has not drifted distally [TPD4 p480].)
+- Name three removable regainers. (Answer: Hawley's appliance with jack screw, dumbbell spring or split acrylic [TPD4 p480].)
+- Who described the anterior space regainer? (Answer: Bayardo, 1986 [TPD4 p481].)
+- When did Jaffe describe his appliance? (Answer: 1963 [TPD4 p478].)
+- Which appliance did King describe in 1977? (Answer: A space regainer for both arches [TPD4 p480].)
+- What is another name for the open coil space regainer? (Answer: Herbst space regainer [TPD4 p478].)
+- When is the open coil regainer used? (Answer: When the first premolar has erupted [TPD4 p478].)
+- How does a lip bumper regain space? (Answer: It passes lip muscle forces to the molars; bilateral movement [TPD4 p480].)
+- Wire of the NiTi bonded regainer? (Answer: 0.016 inch NiTi led into a tunnel in a composite dimple [TPD4 p481].)
+- When is the lingual arch crossbow used? (Answer: Lower first premolar erupted before the canine and needs distalizing [TPD4 p481].)
+
+
+---
+
+<a id='ortho_ch35_newer_maintainers_research'></a>
+## Newer Space Maintainers and Research on Space Maintainers
+**Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- E Z space maintainer: adjustable, bonded directly in a single visit; a NiTi coil lets it regain space (TPD4 Reference, p471).
+- Prefabricated maintainers save chairside and laboratory time but fit less well and cost more (TPD4 p471).
+- Tube and loop: a wire with a helix fitted into buccal tubes, single sitting, for single unilateral loss (TPD4 p471).
+- Fixed and removable maintainers both raise oral microorganisms and periodontal index scores (TPD4 p478).
+- Nickel and chromium release stays far below the average dietary intake (TPD4 p478).
+- In a 7 year study 63 percent of maintainers lasted as planned or were still in use (TPD4 p478).
+
+> [!TIP]
+> **Clinical Pearl:** Every appliance raises plaque and can lose its cement, so the recall visit matters as much as the choice of design (TPD4 p450, p478).
+
+> [!NOTE]
+> **Layman's Intuition — Off the Peg or Made to Measure:**
+> A prefabricated maintainer is a shirt off the peg: quick to get, but it may not fit. The laboratory one is tailored and takes longer.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Recent advances in space maintainers; (b) Prefabricated space maintainers; (c) Longevity of space maintainers.
+* **Brief Answers (2 Marks each):** (1) E Z space maintainer; (2) Tube and loop space maintainer; (3) Nickel release from space maintainers; (4) Effect of space maintainers on oral microflora.
+
+
+#### 2. E Z Space Maintainer
+
+*(TPD4 Reference, p471)*
+
+* Developed by **Enis Guray** in **2008**.
+* **Adjustable, bondable** space maintainer, bonded directly during a **single office visit**.
+* Can be modified with a **NiTi coil to regain space**.
+
+
+#### 3. Prefabricated Space Maintainer
+
+*(TPD4 Reference, p471)*
+
+| Advantages | Limitations |
+| :--- | :--- |
+| Less chairside time | Limited fit in the patient |
+| No laboratory time | High cost |
+
+* Manufactured by De Novo.
+* The 3D instant space maintainer of TOP Reference *(p406)* is another prefabricated type; see the topic on functional, anterior and bonded space maintainers.
+
+
+#### 4. Tube and Loop Space Maintainer
+
+*(TPD4 Reference, p471)*
+
+* Designed by **Srivastava et al** and termed the "Nikhil appliance". The text gives **2017**; the reference list gives **2016** *(p482)*.
+* Given in a **single sitting without any laboratory work**.
+* A **wire with a helix** is fitted into the **buccal tubes** on the molars.
+* A modification of the band and loop for **single, unilateral** tooth loss.
+
+
+#### 5. How Long Do They Last?
+
+**Median survival time (MST)**
+
+| Study | Finding | Source |
+| :--- | :--- | :--- |
+| **Sasa et al (2009), band and loop** | 19.9 months; 40 percent successful, 57.5 percent failed | TPD4 Reference, p477 |
+| **Qudeimat and Fayle (1998), 301 appliances** | 7 months overall; band and loop 13; lower lingual holding arch 4; unilateral 13, bilateral 5 | TPD4 p477 |
+| **Tulunoglu et al, fixed and removable** | Maxilla **7.17** months; mandible **6.69**; appliances in both arches **5.25** | TPD4 p478 |
+| **Fathian et al, 7 years** | **63 percent** lasted their expected lifetime or were still in use; mean pooled survival 26 to 27 months | TPD4 p478 |
+
+**Do not mix the two 63 percents:** in Qudeimat and Fayle 63 percent **failed**; in Fathian 63 percent **lasted**.
+
+
+#### 6. Effect on Oral Health
+
+| Study | Finding | Source |
+| :--- | :--- | :--- |
+| **Kundu et al** | Saliva in the first 6 months: *Streptococcus mutans* highest, then *Lactobacillus*, then *Candida albicans* | TPD4 Reference, p477 |
+| **Arikan et al (2014)** | **Fixed and removable** maintainers both increased microorganisms and periodontal index scores | TPD4 p478 |
+| **Dincer et al** | Removable maintainers may **cease the increase in intercanine arch width** | TPD4 p478 |
+
+
+#### 7. Metal Release and Mechanics
+
+*(TPD4 Reference, p478)*
+
+| Study | Finding |
+| :--- | :--- |
+| **Bhaskar and Subba Reddy (2010)** | Nickel and chromium release was **minimum on the 28th day**; it rose in proportion to the number of appliances |
+| **Mohammad et al (2013)** | More salivary nickel and chromium after a space maintainer than after stainless steel crowns |
+| **Ashish Anand et al (2015)** | Release far below the average dietary intake, printed as nickel **300 to 500 ppm/day** and chromium **50 to 200 ppm/day**; no toxic effect |
+| **Uddanwadiker et al (2016), finite element analysis** | The **Nance appliance** deformed the jaw bone less than the band and loop and the transpalatal arch |
+
+**Print point:** the dietary intake is printed in "ppm/day"; intake per day is normally given as a mass, such as micrograms *(extra)*.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** which new maintainer can also regain space? The **E Z** type, with a NiTi coil *(TPD4 p471)*.
+* **Catch question:** two drawbacks of a prefabricated maintainer? Limited fit and high cost *(TPD4 p471)*.
+* **Catch question:** is nickel release dangerous? No, it is far below dietary intake *(TPD4 p478)*.
+* **Memory line:** **upper lasts longer than lower, one arch longer than both** (7.17, 6.69, 5.25 months) *(TPD4 p478)*.
+
+
+#### 9. Must-Draw Diagram: Tube and Loop, and E Z Space Maintainer
+
+Draw two gaps side by side. In one, a wire with a **central helix** joins **buccal tubes** on two banded teeth. In the other, two **bonded pads** carry a telescoping, adjustable bar. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three Newer Space Maintainers (TPD4 p471)
+
+| Feature | E Z | Prefabricated | Tube and loop |
+| --- | --- | --- | --- |
+| Attachment | Bonded directly | Ready-made kit (figure) | Wire in buccal tubes |
+| Laboratory work | None: single visit | None | None: single sitting |
+| Point to remember | NiTi coil can regain space | Limited fit, high cost | Helix; single unilateral loss |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Tube and loop space maintainer with its helix between two banded teeth, and an E Z space maintainer with bonded pads and an adjustable bar.
+
+
+### High-Yield Viva Voce Pearls
+- Who developed the E Z space maintainer? (Answer: Enis Guray, 2008 [TPD4 p471].)
+- How can an E Z space maintainer regain space? (Answer: By adding a NiTi coil [TPD4 p471].)
+- Limitations of prefabricated space maintainers? (Answer: Limited fit and high cost [TPD4 p471].)
+- What is the tube and loop space maintainer? (Answer: A wire with a helix fitted into buccal tubes on the molars, given in a single sitting for single unilateral loss [TPD4 p471].)
+- Which organism was highest in saliva after appliances were fitted? (Answer: Streptococcus mutans [TPD4 p477].)
+- What did Arikan et al find? (Answer: Fixed and removable maintainers both raise microorganisms and periodontal index scores [TPD4 p478].)
+- When was nickel and chromium release minimum? (Answer: On the 28th day [TPD4 p478].)
+- Which appliance deformed the jaw bone least? (Answer: The Nance appliance, by finite element analysis [TPD4 p478].)
+- State Tulunoglu's survival times. (Answer: Maxilla 7.17, mandible 6.69, both arches 5.25 months [TPD4 p478].)
+- What did Fathian et al find over 7 years? (Answer: 63 percent lasted their expected lifetime or were still in use [TPD4 p478].)
 
 
 ---
@@ -83030,21 +83377,24 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Preventive orthodontics** | Preserve the integrity of what appears to be normal occlusion at a specific time (Graber 1966) | TPD p418 |
-| **Space maintainer** | Fixed or removable appliance to preserve space after premature loss (Boucher) | TPD p419 |
-| **Coined by** | Space maintenance: Brauer 1941. Space control: Gainsforth 1955 | TPD p419 |
-| **Space loss** | Maximum in 6 months; most immediate within 76 hours; maxillary E 8.0 mm by year 3 | TPD p422 |
-| **Root and bone** | Eruption after 2/3 root; 1 mm bone in 4 to 5 months | TPD p423 |
+| **Preventive orthodontics** | Preserve the integrity of what appears to be normal occlusion at a specific time (Graber 1966) | TPD4 p446 |
+| **Space maintainer** | Fixed or removable appliance to preserve space after premature loss (Boucher) | TPD4 p447 |
+| **Coined by** | Space maintenance: Brauer 1941. Space control: Gainsforth 1955. Space supervision: Moyers | TPD4 p447 |
+| **Space loss** | Maximum in 6 months; most immediate within 76 hours, peak in the first 24; maxillary E 8.0 mm by year 3 | TPD4 p451 |
+| **Root and bone** | Eruption after 2/3 root; 1 mm bone in 4 to 5 months | TPD4 p451 |
 | **Tanaka and Johnson** | Half of four lower incisors + 10.5 (lower) or + 11.0 (upper) | TOP p395 |
-| **Contraindications** | Successor absent or about to erupt; excess space; no closure | TPD p421 |
-| **Band sizes** | 0.003, 0.004, 0.005, 0.006 inch | TPD p425 |
-| **Band and loop** | Unilateral, nonfunctional, passive; wire 0.030 to 0.035 inch | TPD p430; TOP p401 |
-| **Lingual arch** | Bilateral; after lower laterals erupt; 2 mm below gingival margin | TPD p433 |
-| **Nance arch** | Button 0.5 inch, 1 to 2 mm below the incisive papilla | TPD p433 |
-| **Transpalatal arch** | No button; best when one side is intact | TPD p435 |
-| **Distal shoe** | E lost before 6 erupts; 1 mm below the mesial marginal ridge; Willet bar, Roche V | TPD p436-437; TOP p403 |
-| **Removable** | Brauer eight classes; mental age 2 1/2 years | TPD p443 |
-| **Regainers** | Jaffe 1963, Gerber, Hotz, King 1977, Hawley, Bayardo 1986 | TPD p446-447 |
+| **Contraindications** | Successor absent or about to erupt; excess space; no closure | TPD4 p449 |
+| **Band sizes** | 0.003, 0.004, 0.005, 0.006 inch | TPD4 p454 |
+| **Band and loop** | Unilateral, nonfunctional, passive; wire 0.030 to 0.035 inch | TPD4 p460; TOP p401 |
+| **Lingual arch** | Bilateral; after lower laterals erupt; 2 mm below gingival margin | TPD4 p463 |
+| **Nance arch** | Button 0.5 inch, 1 to 2 mm below the incisive papilla | TPD4 p465 |
+| **Transpalatal arch** | No button; best when one side is intact | TPD4 p465 |
+| **Distal shoe** | E lost before 6 erupts; 1 mm below the mesial marginal ridge; Willet bar, Roche V | TPD4 p467-468; TOP p403 |
+| **Removable** | Brauer eight classes; mental age 2 1/2 years | TPD4 p476-477 |
+| **Regainers** | Jaffe 1963, lip bumper, open coil (Herbst), Gerber, Hotz, King 1977, Hawley, Bayardo 1986, NiTi bonded | TPD4 p478-481 |
+| **Band stabilization** | Sticky wax, wires, stapler or bobby pins, cyanoacrylate (easiest), green stick (most retentive) | TPD4 p457 |
+| **Newer maintainers** | E Z 2008 (bonded, adjustable), prefabricated, tube and loop (helix) | TPD4 p471 |
+| **Survival** | Band and loop 19.9 or 13 months; lower lingual arch 4; Fathian: 63 percent lasted | TPD4 p463, p477-478 |
 
 
 #### 37. Master Matrix: Serial Extraction (Chapter 36)

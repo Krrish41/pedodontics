@@ -4287,7 +4287,7 @@ def _gum(x, y, w, h, up=False):
 
 
 def _svg_ch35_timeline():
-    p = [_SVG_OPEN.format(w=820, h=400), _TITLE.format(x=410, t="PREVENTION AND INTERCEPTION DIFFER IN TIMING (TPD p418; TOP p388-390)")]
+    p = [_SVG_OPEN.format(w=820, h=400), _TITLE.format(x=410, t="PREVENTION AND INTERCEPTION DIFFER IN TIMING (TPD4 p446; TOP p388-390)")]
     for x, t, u, c in ((30, "NORMAL", "OCCLUSION", "#34d399"), (300, "DEVELOPING", "MALOCCLUSION", "#fbbf24"), (570, "ESTABLISHED", "MALOCCLUSION", "#f43f5e")):
         p.append(_box(x, 64, 220, 62, c, [(t, c, True), (u, c, True)], 16))
     p.append(_arrow(252, 95, 298, 95) + _arrow(522, 95, 568, 95))
@@ -4300,7 +4300,7 @@ def _svg_ch35_timeline():
 
 
 def _svg_ch35_drift():
-    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="DRIFT AFTER EARLY LOSS IN THE UPPER ARCH (TPD p419-420; TOP p392)")]
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="DRIFT AFTER EARLY LOSS IN THE UPPER ARCH (TPD4 p448; TOP p392)")]
     p.append(_panel(20, 48, 385, 392, "FIRST PRIMARY MOLAR (D) LOST", "#38bdf8") + _panel(415, 48, 385, 392, "SECOND PRIMARY MOLAR (E) LOST", "#f43f5e"))
     p.append(_gum(36, 236, 353, 140, True) + _gum(431, 236, 353, 140, True))
     p.append(_tooth_side(66, 236, 34, "2", True, two=False) + _tooth_side(172, 236, 34, "4", True, two=False) + _tooth_side(242, 236, 56, "E", True) + _tooth_side(330, 236, 68, "6", True))
@@ -4316,7 +4316,7 @@ def _svg_ch35_drift():
 
 
 def _svg_ch35_decision():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="SHOULD I PLACE A SPACE MAINTAINER? (TPD p420-424)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="SHOULD I PLACE A SPACE MAINTAINER? (TPD4 p449-452)")]
     q = [("Is the successor present?", "NO", "Contraindicated"), ("Is it far from eruption?", "NO", "Erupts soon: no appliance"), ("Is the space still adequate?", "NO", "Regain space first, then hold"), ("Is the space closing or needed 2 years?", "NO", "Observe")]
     for i, (a, n, b) in enumerate(q):
         y = 54 + i * 84
@@ -4343,7 +4343,7 @@ def _svg_ch35_tree():
 
 
 def _svg_ch35_band():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="A CORRECTLY SEATED MOLAR BAND (TOP p397-399; TPD p425-426)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="A CORRECTLY SEATED MOLAR BAND (TOP p397-399; TPD4 p454)")]
     p.append(_panel(20, 48, 450, 376, "SIDE VIEW", "#38bdf8") + _panel(485, 48, 315, 376, "BAND MATERIAL (inches)", "#fbbf24"))
     p.append(_gum(40, 280, 410, 118) + _tooth_side(210, 280, 170, "", False, crown=150, root=104))
     p.append('<path d="M130 158 Q210 178 290 158 Q300 230 280 288 Q210 270 140 288 Q120 230 130 158 Z" fill="#94a3b8" fill-opacity="0.85" stroke="#e2e8f0" stroke-width="2.5"/><path d="M158 164 V282" stroke="#0b1329" stroke-width="2.5" stroke-dasharray="6,4"/>')
@@ -4360,7 +4360,7 @@ def _svg_ch35_band():
 
 
 def _svg_ch35_loop():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="BAND AND LOOP, AND ITS REVERSE (TPD p430-431; TOP p401)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="BAND AND LOOP, AND ITS REVERSE (TPD4 p460-461; TOP p401)")]
     p.append(_panel(20, 46, 385, 236, "SIDE VIEW (lower arch, mesial to the left)", "#38bdf8") + _panel(415, 46, 385, 236, "VIEW FROM ABOVE", "#38bdf8"))
     p.append(_gum(34, 180, 357, 90))
     p.append(_tooth_side(80, 180, 36, "C", two=False) + _tooth_side(272, 180, 62, "E") + _tooth_side(352, 180, 66, "6"))
@@ -4379,7 +4379,7 @@ def _svg_ch35_loop():
 
 
 def _svg_ch35_arches():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="THREE ARCH HOLDING APPLIANCES (TPD p431-435; TOP p401-405)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="THREE ARCH HOLDING APPLIANCES (TPD4 p463-466; TOP p401-405)")]
     gone = lambda pts: "".join(f'<ellipse cx="{x}" cy="{y}" rx="14" ry="14" fill="#7a3142" stroke="#fda4af" stroke-width="1.2" stroke-dasharray="3,3"/>' for x, y in pts)
     bands = '<circle cx="-74" cy="36" r="16" fill="none" stroke="#cbd5e1" stroke-width="5"/><circle cx="74" cy="36" r="16" fill="none" stroke="#cbd5e1" stroke-width="5"/>'
     both = [(-62, -30), (-69, 0), (62, -30), (69, 0)]
@@ -4395,7 +4395,7 @@ def _svg_ch35_arches():
 
 
 def _svg_ch35_distal_shoe():
-    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="DISTAL SHOE IN THE LOWER ARCH (TPD p436-437; TOP p403-407)")]
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="DISTAL SHOE IN THE LOWER ARCH (TPD4 p467-468; TOP p403-407)")]
     p.append(_panel(20, 48, 520, 396, "SIDE VIEW (mesial to the left)", "#38bdf8") + _gum(36, 180, 488, 250))
     p.append(_tooth_side(76, 180, 44, "C", two=False, root=90) + _tooth_side(158, 180, 70, "D", crown=54, root=88))
     p.append(_tooth_side(420, 322, 104, "6", False, -6, "#fde68a", 76, 44) + _tooth_side(272, 356, 52, "5", False, 0, "#fef3c7", 46, 0, False))
@@ -4411,7 +4411,7 @@ def _svg_ch35_distal_shoe():
 
 
 def _svg_ch35_functional():
-    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="FIXED FUNCTIONAL SPACE MAINTAINERS (TPD p439-441)")]
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="FIXED FUNCTIONAL SPACE MAINTAINERS (TPD4 p472-474)")]
     p.append(_panel(20, 48, 385, 356, "DOUBLE ABUTMENT", "#38bdf8") + _panel(415, 48, 385, 356, "CANTILEVER", "#34d399") + _gum(34, 210, 357, 82) + _gum(429, 210, 357, 82))
     m = "#94a3b8"
     p.append(_tooth_side(66, 210, 32, "B", two=False) + _tooth_side(120, 210, 44, "C", fill=m, two=False) + _tooth_side(308, 210, 84, "E", fill=m, crown=52))
@@ -4426,7 +4426,7 @@ def _svg_ch35_functional():
 
 
 def _svg_ch35_brauer():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="BRAUER'S CLASSES OF REMOVABLE SPACE MAINTAINERS (TPD p443)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="BRAUER'S CLASSES OF REMOVABLE SPACE MAINTAINERS (TPD4 p476-477)")]
     R, L = [(62, -30), (69, 0)], [(-62, -30), (-69, 0)]
     F = [(-33, -72), (-12, -80), (12, -80), (33, -72)]
     ALL = R + L + F + [(-51, -55), (51, -55)]
@@ -4447,7 +4447,7 @@ def _svg_ch35_brauer():
 
 
 def _svg_ch35_gerber():
-    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="GERBER SPACE REGAINER, SEEN FROM ABOVE (TPD p446)")]
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="GERBER SPACE REGAINER, SEEN FROM ABOVE (TPD4 p479; TPD p446)")]
     p.append(_panel(20, 48, 780, 240, "OPEN COIL SPRINGS PUSH THE MOLAR DISTALLY", "#38bdf8"))
     p.append('<path d="M40 110 Q400 92 780 110 V250 Q400 232 40 250 Z" fill="#9f4456" stroke="#fda4af"/><ellipse cx="120" cy="176" rx="48" ry="42" fill="#f8fafc" stroke="#475569" stroke-width="2"/><rect x="560" y="116" width="140" height="120" rx="34" fill="#f8fafc" stroke="#94a3b8" stroke-width="10"/>')
     p.append('<text x="120" y="182" font-size="18" font-weight="700" text-anchor="middle" fill="#0b1329">4</text><text x="630" y="183" font-size="20" font-weight="700" text-anchor="middle" fill="#0b1329">6</text><ellipse cx="300" cy="176" rx="38" ry="24" fill="#fde68a" stroke="#a16207" stroke-width="2"/><text x="300" y="182" font-size="16" font-weight="700" text-anchor="middle" fill="#0b1329">5</text>')
@@ -4459,6 +4459,25 @@ def _svg_ch35_gerber():
     p.append(_lines(225, 92, ["U wire touches the mesial tooth"], 14, 18, "#e2e8f0", "middle") + _lines(505, 92, ["U tube on the band"], 14, 18, "#cbd5e1", "middle"))
     p.append(_lines(339, 268, ["Stop"], 14, 18, "#fda4af", "middle") + _lines(400, 268, ["Coil spring"], 14, 18, "#fde68a"))
     p.append(_box(60, 306, 700, 100, "#fbbf24", [("SPRING LENGTH", "#fbbf24", True), ("distance from stop to end of tube + space to regain + 1 to 2 mm", "#e2e8f0", False), ("then compress the spring to seat the appliance", "#e2e8f0", False)], 17) + '</svg>')
+    return "".join(p)
+
+
+def _svg_ch35_newer():
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="NEWER SPACE MAINTAINERS (TPD4 p471)")]
+    p.append(_panel(20, 48, 385, 376, "TUBE AND LOOP", "#38bdf8") + _panel(415, 48, 385, 376, "E Z SPACE MAINTAINER", "#34d399") + _gum(34, 210, 357, 100) + _gum(429, 210, 357, 100))
+    p.append(_tooth_side(92, 210, 62, "", root=60) + _tooth_side(330, 210, 76, "", root=66))
+    p.append('<rect x="58" y="164" width="68" height="26" rx="5" fill="#94a3b8" stroke="#e2e8f0" stroke-width="2"/><rect x="289" y="164" width="82" height="26" rx="5" fill="#94a3b8" stroke="#e2e8f0" stroke-width="2"/>')
+    p.append('<path d="M104 177 H146 L200 220 M218 220 L272 177 H312" fill="none" stroke="#fbbf24" stroke-width="4.5"/><circle cx="209" cy="229" r="12" fill="none" stroke="#fbbf24" stroke-width="4.5"/><rect x="80" y="170" width="32" height="14" rx="3" fill="#0b1329" stroke="#7dd3fc" stroke-width="2.5"/><rect x="304" y="170" width="36" height="14" rx="3" fill="#0b1329" stroke="#7dd3fc" stroke-width="2.5"/>')
+    p.append(_lines(209, 104, ["Buccal tube on each band"], 15, 18, "#7dd3fc", "middle") + _arrow(150, 112, 104, 164, "#7dd3fc") + _arrow(268, 112, 318, 164, "#7dd3fc"))
+    p.append(_lines(209, 282, ["Wire with a helix"], 15, 18, "#fde68a", "middle"))
+    p.append(_lines(212, 344, ["Single sitting, no laboratory work", "Modified band and loop", "Single, unilateral tooth loss"], 15, 26, "#e2e8f0", "middle"))
+    p.append(_tooth_side(484, 210, 60, "", root=60) + _tooth_side(726, 210, 78, "", root=66))
+    p.append('<rect x="466" y="166" width="36" height="24" rx="5" fill="#94a3b8" stroke="#6ee7b7" stroke-width="2.5"/><rect x="704" y="166" width="44" height="24" rx="5" fill="#94a3b8" stroke="#6ee7b7" stroke-width="2.5"/>')
+    p.append('<path d="M502 180 H532 V198 H610" fill="none" stroke="#e2e8f0" stroke-width="5"/><path d="M704 180 H676 V198 H640" fill="none" stroke="#e2e8f0" stroke-width="5"/><rect x="566" y="189" width="80" height="18" rx="4" fill="#64748b" stroke="#e2e8f0" stroke-width="2"/>')
+    p.append(_lines(607, 104, ["Pads bonded to the teeth"], 15, 18, "#6ee7b7", "middle") + _arrow(546, 112, 494, 162, "#34d399") + _arrow(668, 112, 718, 162, "#34d399"))
+    p.append(_lines(607, 240, ["Adjustable bar"], 15, 18, "#fde68a", "middle"))
+    p.append("".join(_lines(x, 300, [t], 16, 18, "#e2e8f0", "middle") for x, t in ((92, "D"), (330, "6"), (484, "D"), (726, "6"))))
+    p.append(_lines(607, 344, ["Guray 2008: single office visit", "Adjustable and bondable", "Add a NiTi coil to regain space"], 15, 26, "#e2e8f0", "middle") + '</svg>')
     return "".join(p)
 
 
@@ -10003,6 +10022,8 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch35_brauer()
     if "ortho_ch35_space_regainers" in ch_id:
         return _svg_ch35_gerber()
+    if "ortho_ch35_newer_maintainers_research" in ch_id:
+        return _svg_ch35_newer()
     if "ortho_ch30_habit_classification" in ch_id:
         return _svg_ch30_interplay()
     if "ortho_ch30_thumb_sucking_etiology" in ch_id:
@@ -11446,6 +11467,10 @@ LAYMAN_ANALOGIES = {
     "ortho_ch35_space_regainers": {
         "title": "Opening a Closed Curtain",
         "analogy": "A spring rod placed between two curtains pushes them apart a little each day; once open, a hook must hold them there."
+    },
+    "ortho_ch35_newer_maintainers_research": {
+        "title": "Off the Peg or Made to Measure",
+        "analogy": "A prefabricated maintainer is a shirt off the peg: quick to get, but it may not fit. The laboratory one is tailored and takes longer."
     },
     "ortho_ch30_habit_classification": {
         "title": "A Path across a Lawn",
@@ -13996,59 +14021,64 @@ FLASHCARDS = {
         {"q": "Crowding for timed extraction?", "a": "4 to 9 mm (TOP p419)."}
     ],
     "ortho_ch35_preventive_interceptive": [
-        {"q": "Graber's preventive orthodontics: year?", "a": "1966 (TPD p418)."},
-        {"q": "Prevention versus interception?", "a": "Timing (TPD p418)."},
+        {"q": "Graber's preventive orthodontics: year?", "a": "1966 (TPD4 p446)."},
+        {"q": "Prevention versus interception?", "a": "Timing (TPD4 p446)."},
         {"q": "Suspicious shedding difference?", "a": "More than 3 months (TOP p390)."}
     ],
     "ortho_ch35_space_loss": [
-        {"q": "Third year loss after maxillary E?", "a": "8.0 mm (TPD p422)."},
-        {"q": "Most immediate loss?", "a": "Within 76 hours (TPD p422)."},
-        {"q": "Tooth impacted after maxillary E loss?", "a": "Second premolar (TPD p420)."}
+        {"q": "Third year loss after maxillary E?", "a": "8.0 mm (TPD4 p451)."},
+        {"q": "Most immediate loss?", "a": "Within 76 hours (TPD4 p451)."},
+        {"q": "Tooth impacted after maxillary E loss?", "a": "Second premolar (TPD4 p448)."}
     ],
     "ortho_ch35_space_planning": [
-        {"q": "Bone resorption over a successor?", "a": "1 mm in 4 to 5 months (TPD p423)."},
+        {"q": "Bone resorption over a successor?", "a": "1 mm in 4 to 5 months (TPD4 p451)."},
         {"q": "Tanaka and Johnson constants?", "a": "10.5 mandible, 11.0 maxilla (TOP p395)."},
         {"q": "Most accurate analysis?", "a": "Hixon and Oldfather (TOP p395)."}
     ],
     "ortho_ch35_space_maintainer_classification": [
-        {"q": "Who coined space maintenance?", "a": "JC Brauer, 1941 (TPD p419)."},
-        {"q": "Hinrichsen Class II?", "a": "Cantilever type (TPD p422)."},
-        {"q": "Commonest failure of band and loop?", "a": "Decementation (TPD p443)."}
+        {"q": "Who coined space maintenance?", "a": "JC Brauer, 1941 (TPD4 p447)."},
+        {"q": "Hinrichsen Class II?", "a": "Cantilever type (TPD4 p450)."},
+        {"q": "Commonest failure of band and loop?", "a": "Decementation (TPD4 p477)."}
     ],
     "ortho_ch35_band_construction": [
-        {"q": "Primary molar band thickness?", "a": "0.005 inch (TPD p425)."},
-        {"q": "Flame zone for soldering?", "a": "Reducing zone (TPD p425)."},
-        {"q": "Side of band next to the tooth?", "a": "Dull side (TPD p426)."}
+        {"q": "Primary molar band thickness?", "a": "0.005 inch (TPD4 p454)."},
+        {"q": "Flame zone for soldering?", "a": "Reducing zone (TPD4 p459)."},
+        {"q": "Side of band next to the tooth?", "a": "Dull side (TPD4 p454)."}
     ],
     "ortho_ch35_band_and_loop": [
         {"q": "Loop wire size?", "a": "0.030 to 0.035 inch (TOP p401)."},
-        {"q": "Reverse band and loop: banded tooth?", "a": "First primary molar (TPD p431)."},
-        {"q": "Meyne's maintainer?", "a": "Half loop (TPD p431)."}
+        {"q": "Reverse band and loop: banded tooth?", "a": "First primary molar (TPD4 p461)."},
+        {"q": "Mayne's maintainer?", "a": "Half loop, lingual side only (TPD4 p461)."}
     ],
     "ortho_ch35_arch_holding_appliances": [
-        {"q": "Nance button diameter?", "a": "0.5 inch (TPD p433)."},
-        {"q": "Lingual arch: when?", "a": "After the lower laterals erupt (TPD p433)."},
-        {"q": "Hotz arch loop?", "a": "U-loop for regaining (TPD p433)."}
+        {"q": "Nance button diameter?", "a": "0.5 inch (TPD4 p465)."},
+        {"q": "Lingual arch: when?", "a": "After the lower laterals erupt (TPD4 p463)."},
+        {"q": "Hotz arch loop?", "a": "U-loop for regaining (TPD4 p464)."}
     ],
     "ortho_ch35_distal_shoe": [
-        {"q": "Indication?", "a": "E lost before 6 erupts (TPD p436)."},
+        {"q": "Indication?", "a": "E lost before 6 erupts (TPD4 p467)."},
         {"q": "Roche's extension?", "a": "V-shaped (TOP p403)."},
-        {"q": "Depth?", "a": "1 mm below the mesial marginal ridge (TPD p437)."}
+        {"q": "Depth?", "a": "1 mm below the mesial marginal ridge (TPD4 p468)."}
     ],
     "ortho_ch35_functional_anterior_bonded": [
-        {"q": "Wire of the direct technique?", "a": "0.030 Blue elgiloy (TPD p440)."},
-        {"q": "Abutment of the cantilever?", "a": "First permanent molar (TPD p441)."},
+        {"q": "Wire of the direct technique?", "a": "0.030 Blue elgiloy (TPD4 p473)."},
+        {"q": "Abutment of the cantilever?", "a": "First permanent molar (TPD4 p474)."},
         {"q": "First bonded maintainer?", "a": "Palmer, 1979 (TOP p405)."}
     ],
     "ortho_ch35_removable_space_maintainers": [
-        {"q": "Brauer Class 8?", "a": "Complete primary (TPD p443)."},
-        {"q": "Minimum mental age?", "a": "2 1/2 years (TPD p443)."},
-        {"q": "Medical contraindication?", "a": "Epilepsy (TPD p443)."}
+        {"q": "Brauer Class 8?", "a": "Complete primary (TPD4 p477)."},
+        {"q": "Minimum mental age?", "a": "2 1/2 years (TPD4 p477)."},
+        {"q": "Medical contraindication?", "a": "Epilepsy (TPD4 p477)."}
     ],
     "ortho_ch35_space_regainers": [
-        {"q": "Regainer without laboratory work?", "a": "Gerber's (TPD p446)."},
-        {"q": "Easier movement?", "a": "Tipping (TPD p445)."},
-        {"q": "Anterior regainer?", "a": "Bayardo, 1986 (TPD p447)."}
+        {"q": "Regainer without laboratory work?", "a": "Gerber's (TPD4 p479)."},
+        {"q": "Easier movement?", "a": "Tipping (TPD4 p478)."},
+        {"q": "Anterior regainer?", "a": "Bayardo, 1986 (TPD4 p481)."}
+    ],
+    "ortho_ch35_newer_maintainers_research": [
+        {"q": "E Z space maintainer: who and when?", "a": "Enis Guray, 2008 (TPD4 p471)."},
+        {"q": "Drawbacks of a prefabricated type?", "a": "Limited fit, high cost (TPD4 p471)."},
+        {"q": "Part that marks the tube and loop?", "a": "A helix in the wire (TPD4 p471)."}
     ],
     "ortho_ch30_habit_classification": [
         {"q": "Who gave useful and harmful habits?", "a": "James, 1923 (TPD p351)."},

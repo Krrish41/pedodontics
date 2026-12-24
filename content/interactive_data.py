@@ -3056,7 +3056,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_space_loss": {
-        "title": "Tooth Loss Explorer (TPD p419-420; TOP p392-393)",
+        "title": "Tooth Loss Explorer (TPD4 p447-448; TOP p392-393)",
         "types": [
             {"name": "Maxillary D", "badge": "Canine Blocked Out", "hemodynamics": "6 and E Move Mesially", "summary": "3.2 mm lost by the third year."},
             {"name": "Maxillary E", "badge": "Second Premolar Impacted", "hemodynamics": "6 Swings Mesially", "summary": "8.0 mm lost by the third year."},
@@ -3075,7 +3075,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_space_maintainer_classification": {
-        "title": "Appliance Choice Explorer (TPD p420-421)",
+        "title": "Appliance Choice Explorer (TPD4 p448-449)",
         "types": [
             {"name": "D Lost, Primary Dentition", "badge": "Band or Crown and Loop", "hemodynamics": "Both Arches", "summary": "Prevents loss in arch dimension."},
             {"name": "E Lost, 6 Unerupted", "badge": "Distal Shoe", "hemodynamics": "Both Arches", "summary": "Guides the first permanent molar."},
@@ -3085,7 +3085,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_band_construction": {
-        "title": "Band Material Explorer (TPD p425; TOP p397)",
+        "title": "Band Material Explorer (TPD4 p454; TOP p397)",
         "types": [
             {"name": "Anterior", "badge": "0.003 Inch", "hemodynamics": "0.125 Wide", "summary": "2 inches long."},
             {"name": "Bicuspid", "badge": "0.004 Inch", "hemodynamics": "0.150 Wide", "summary": "2 inches long."},
@@ -3094,18 +3094,19 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_band_and_loop": {
-        "title": "Band and Loop Variant Explorer (TPD p431; TOP p401)",
+        "title": "Band and Loop Variant Explorer (TPD4 p461-462; TOP p401)",
         "types": [
             {"name": "Standard", "badge": "Band behind Space", "hemodynamics": "0.030-0.035 Inch", "summary": "Loop rests on the tooth in front."},
             {"name": "Crown and Loop", "badge": "Steel Crown", "hemodynamics": "Broken-down Abutment", "summary": "Loop joined to the crown."},
             {"name": "Reverse", "badge": "D Is Banded", "hemodynamics": "6 Partly Erupted", "summary": "Loop below the marginal ridge of 6."},
             {"name": "Rapp and Demiroz", "badge": "Stoppers", "hemodynamics": "1983", "summary": "Stops gingival and buccal movement."},
-            {"name": "Meyne", "badge": "Half Loop", "hemodynamics": "Less Stable", "summary": "Loop on one side only."},
-            {"name": "Band and Bar", "badge": "Straight Bar", "hemodynamics": "Drawback", "summary": "Prevents eruption of the premolar."}
+            {"name": "Mayne", "badge": "Half Loop", "hemodynamics": "Less Stable", "summary": "Buccal loop eliminated, lingual kept."},
+            {"name": "Band and Bar", "badge": "Straight Bar", "hemodynamics": "Drawback", "summary": "Prevents eruption of the premolar."},
+            {"name": "NIMS", "badge": "One Arm Removed", "hemodynamics": "2013", "summary": "Room for the opposing cusps."}
         ]
     },
     "ortho_ch35_arch_holding_appliances": {
-        "title": "Arch Holding Explorer (TPD p431-435; TOP p401-405)",
+        "title": "Arch Holding Explorer (TPD4 p463-466; TOP p401-405)",
         "types": [
             {"name": "Lingual Arch", "badge": "Mandible", "hemodynamics": "On Incisor Cingula", "summary": "Only after the lower laterals erupt."},
             {"name": "Hotz Arch", "badge": "U-Loop", "hemodynamics": "Regains Space", "summary": "Loops allow adjustment."},
@@ -3114,17 +3115,17 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_distal_shoe": {
-        "title": "Distal Shoe Explorer (TPD p435-438; TOP p403-405)",
+        "title": "Distal Shoe Explorer (TPD4 p466-471; TOP p403-405)",
         "types": [
             {"name": "Willet", "badge": "1932", "hemodynamics": "Bar Type", "summary": "Cast gold, now rarely used."},
             {"name": "Roche", "badge": "1942", "hemodynamics": "V-Shaped", "summary": "Crown or band and bar."},
             {"name": "Lower Arch", "badge": "Slightly Lingual", "hemodynamics": "Ridge Crest", "summary": "Molar moves mesially and lingually."},
             {"name": "Upper Arch", "badge": "Slightly Facial", "hemodynamics": "Ridge Crest", "summary": "Prevents slipping of the molar."},
-            {"name": "Saddle Appliance", "badge": "Not in Tissue Depth", "hemodynamics": "Modification", "summary": "Fig. 35.18."}
+            {"name": "Saddle Appliance", "badge": "Not in Tissue Depth", "hemodynamics": "Loop on Gingiva", "summary": "Reverse loop plus distal shoe."}
         ]
     },
     "ortho_ch35_functional_anterior_bonded": {
-        "title": "Functional and Bonded Explorer (TPD p437-443; TOP p405-406)",
+        "title": "Functional and Bonded Explorer (TPD4 p472-476; TOP p405-406)",
         "types": [
             {"name": "Double Abutment", "badge": "Two Crowns", "hemodynamics": "0.030 Blue Elgiloy", "summary": "Pontic between crowns."},
             {"name": "Cantilever", "badge": "One Crown", "hemodynamics": "Occlusal Rest on D", "summary": "No tooth preparation."},
@@ -3134,7 +3135,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_removable_space_maintainers": {
-        "title": "Brauer Class Explorer (TPD p443)",
+        "title": "Brauer Class Explorer (TPD4 p476-477)",
         "types": [
             {"name": "Classes 1 and 2", "badge": "Unilateral", "hemodynamics": "Posterior", "summary": "1 maxillary, 2 mandibular."},
             {"name": "Classes 3 and 4", "badge": "Bilateral", "hemodynamics": "Posterior", "summary": "3 maxillary, 4 mandibular."},
@@ -3144,14 +3145,27 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_space_regainers": {
-        "title": "Space Regainer Explorer (TPD p446-447)",
+        "title": "Space Regainer Explorer (TPD4 p478-481)",
         "types": [
             {"name": "Jaffe 1963", "badge": "Sliding Section", "hemodynamics": "Light Spring", "summary": "Minor tooth movement."},
             {"name": "Gerber", "badge": "Open Coil Spring", "hemodynamics": "No Laboratory Work", "summary": "U tube and U wire."},
             {"name": "Hotz", "badge": "Lingual Arch", "hemodynamics": "U-Loop", "summary": "Lower molar drifted mesially only."},
             {"name": "King 1977", "badge": "Both Arches", "hemodynamics": "Fixed", "summary": "Regains space."},
             {"name": "Hawley", "badge": "Removable", "hemodynamics": "Dumbbell, Split, Elastic", "summary": "Three variants."},
-            {"name": "Bayardo 1986", "badge": "Anterior", "hemodynamics": "Bonded Tubes", "summary": "35 percent phosphoric acid."}
+            {"name": "Bayardo 1986", "badge": "Anterior", "hemodynamics": "Bonded Tubes", "summary": "35 percent phosphoric acid."},
+            {"name": "Open Coil (Herbst)", "badge": "4 Has Erupted", "hemodynamics": "Spring + 2 to 3 mm", "summary": "Tubes soldered on the molar band."},
+            {"name": "Lip Bumper", "badge": "Semifixed", "hemodynamics": "Lip Muscle Force", "summary": "Bilateral molar movement."},
+            {"name": "NiTi Bonded", "badge": "0.016 Inch", "hemodynamics": "Composite Dimple", "summary": "Single visit, uprights the molar."}
+        ]
+    },
+    "ortho_ch35_newer_maintainers_research": {
+        "title": "Newer Maintainer Explorer (TPD4 p471, p478)",
+        "types": [
+            {"name": "E Z Maintainer", "badge": "Guray 2008", "hemodynamics": "Bonded, Adjustable", "summary": "NiTi coil can regain space."},
+            {"name": "Prefabricated", "badge": "Saves Time", "hemodynamics": "No Laboratory", "summary": "Limited fit and high cost."},
+            {"name": "Tube and Loop", "badge": "Helix", "hemodynamics": "Buccal Tubes", "summary": "Single unilateral loss, one sitting."},
+            {"name": "Survival", "badge": "63 Percent Lasted", "hemodynamics": "Fathian, 7 Years", "summary": "Mean 26 to 27 months."},
+            {"name": "Metal Release", "badge": "Not Toxic", "hemodynamics": "Nickel, Chromium", "summary": "Minimum on the 28th day."}
         ]
     },
     "ortho_ch30_habit_classification": {
@@ -6309,28 +6323,35 @@ SPOTTER_HOTSPOTS = [
         "title": "Metal Bar into the Gum",
         "clue": "A radiograph shows a band on the first primary molar with a wire dipping into tissue in front of an unerupted first permanent molar.",
         "diagnosis": "Distal shoe (intra-alveolar) space maintainer.",
-        "viva_pearl": "Extension about 1 mm below the mesial marginal ridge of the molar (TPD p437)."
+        "viva_pearl": "Extension about 1 mm below the mesial marginal ridge of the molar (TPD4 p468)."
     },
     {
         "id": "spot_ch35_nance",
         "title": "Pink Button on the Palate",
         "clue": "A wire from two upper molar bands carries an acrylic disc behind the incisors.",
         "diagnosis": "Nance palatal arch.",
-        "viva_pearl": "0.5 inch button, 1 to 2 mm below the incisive papilla (TPD p433)."
+        "viva_pearl": "0.5 inch button, 1 to 2 mm below the incisive papilla (TPD4 p465)."
     },
     {
         "id": "spot_ch35_loop",
         "title": "One Band, One Loop",
         "clue": "A wire loop from a banded second primary molar touches the primary canine across a gap.",
         "diagnosis": "Band and loop space maintainer.",
-        "viva_pearl": "Wide enough for the premolar to erupt inside (TPD p431)."
+        "viva_pearl": "Wide enough for the premolar to erupt inside (TPD4 p460)."
     },
     {
         "id": "spot_ch35_open_coil",
         "title": "Springs on a U Wire",
         "clue": "A banded lower molar carries a U wire with compressed coil springs pushing against the premolar.",
         "diagnosis": "Open coil (Gerber type) space regainer.",
-        "viva_pearl": "Spring length includes the space needed plus 1 to 2 mm (TPD p446)."
+        "viva_pearl": "Gerber: space needed plus 1 to 2 mm (TPD p446). Open coil: stop to tube plus 2 to 3 mm (TPD4 p478)."
+    },
+    {
+        "id": "spot_ch35_tube_loop",
+        "title": "A Wire with a Curl",
+        "clue": "Buccal tubes on two banded teeth hold a wire with a central helix across a single gap, made in one sitting.",
+        "diagnosis": "Tube and loop space maintainer.",
+        "viva_pearl": "No laboratory work; used in single unilateral loss (TPD4 p471)."
     },
     {
         "id": "spot_ch30_dishpan",
@@ -8675,7 +8696,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch35_nance_tpa",
-        "title": "Nance Arch versus Transpalatal Arch (TPD p433-435; TOP p405-407)",
+        "title": "Nance Arch versus Transpalatal Arch (TPD4 p464-466; TOP p405-407)",
         "table": [
             ["Palate", "Nance: acrylic button rests on it", "TPA: does not touch it"],
             ["Best use", "Nance: bilateral loss", "TPA: one side intact, several teeth lost on the other"],
@@ -8684,7 +8705,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch35_bl_la",
-        "title": "Band and Loop versus Lingual Arch (TPD p430-433)",
+        "title": "Band and Loop versus Lingual Arch (TPD4 p460-463)",
         "table": [
             ["Extent", "Band and loop: unilateral", "Lingual arch: bilateral"],
             ["Teeth lost", "Band and loop: single", "Lingual arch: multiple"],
@@ -8693,7 +8714,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch35_reverse_shoe",
-        "title": "Reverse Band and Loop versus Distal Shoe (TPD p420, p431, p436)",
+        "title": "Reverse Band and Loop versus Distal Shoe (TPD4 p448, p461, p467)",
         "table": [
             ["First permanent molar", "Reverse loop: emerging", "Distal shoe: unerupted"],
             ["Tissue", "Reverse loop: outside", "Distal shoe: enters the socket"],
