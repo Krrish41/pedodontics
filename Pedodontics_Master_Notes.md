@@ -7262,12 +7262,12 @@ Draw a velocity curve with age on the base line: the girls' peak at 10 to 12 yea
 **Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 8 min read
 
 ### High-Yield Key Points
-- Growth is an increase in size; development is an increase in complexity (Todd 1931, TPD Reference, p104).
-- Moyers (1988): development is naturally occurring unidirectional change from a single cell to death (TPD p104).
+- Growth is an increase in size; development is an increase in complexity (Todd 1931, TPD4 Reference, p142).
+- Moyers (1988): development is naturally occurring unidirectional change from a single cell to death (TPD4 p142).
 - Bone grows only by apposition at its surfaces; cartilage can grow interstitially (TOP Reference, p75).
 - Drift is migration by remodelling; displacement (translation) is movement of the whole bone (TOP p75).
-- Enlow's V: deposition on the inner side and wide ends, resorption on the outer side (TPD p108).
-- Counterpart principle: each facial part relates to a structural and geometric counterpart (TPD p108).
+- Enlow's V: deposition on the inner side and wide ends, resorption on the outer side (TPD4 p146).
+- Counterpart principle: each facial part relates to a structural and geometric counterpart (TPD4 p146).
 
 > [!TIP]
 > **Clinical Pearl:** An orthopedic force may stop growth by displacement while drift continues or even increases to compensate (TOP p75), so appliance effects can be partly masked by remodelling.
@@ -7285,21 +7285,22 @@ Draw a velocity curve with age on the base line: the girls' peak at 10 to 12 yea
 * **Short Notes (5 Marks each):** (a) Enlow's V principle; (b) Counterpart principle; (c) Drift and displacement.
 * **Brief Answers (2 Marks each):** (1) Growth, Moss; (2) Development, Enlow; (3) Theory versus hypothesis; (4) Interstitial growth.
 
-*The chapter's own questionnaire (TPD Reference, p109) asks: define growth and development; the cartilaginous theory with experiments; the functional matrix concept; cybernetics; the growth principle of the mandible.*
+*The chapter's own questionnaire (TPD4 Reference, p147) asks: define growth and development; the cartilaginous theory with experiments; the functional matrix concept; cybernetics; the growth principle of the mandible.*
 
 
 #### 2. Definitions of Growth
 
-> **Growth:** "It is a dynamic process with stable pattern of changes resulting in the increase in physical change of mass during the course of development." *(TPD Reference, p104)*
+> **Growth:** "It is a dynamic process with stable pattern of changes resulting in the increase in physical change of mass during the course of development." *(TPD4 Reference, p142)*
 
-| Author | Definition, word for word (TPD p104) |
+| Author | Definition, word for word (TPD4 p142) |
 | :--- | :--- |
 | **Stewart (1982)** | "Defined as developmental increase in mass" |
 | **Proffit (1986)** | "Growth refers to increase in size or number" |
 | **Moyers (1988)** (printed "Moyer") | "Changes in amount of living substance" |
+| **Moyers** (printed "Moyer") | "Quantitative aspect of biologic development per unit time" |
 | **Moss** | "Change in any morphological parameter which is measurable" |
 | **Todd (1931)** | "Growth refers to increase in size" |
-| **JS Huxley** | "Self multiplication of living substance." |
+| **JS Huxley** | "Self-multiplication of living substance" |
 
 **TOP Reference wording** *(TOP p43)*
 
@@ -7322,11 +7323,12 @@ Growth is **not a random process**; it is dynamic, has a stable pattern and can 
 
 #### 3. Definitions of Development
 
-| Author | Definition, word for word (TPD Reference, p104) |
+| Author | Definition, word for word (TPD4 Reference, p142-143) |
 | :--- | :--- |
-| **Todd (1931)** | "Increase in complexity." |
+| **Todd (1931)** | "Increase in complexity" |
+| **Todd (1931)** | "Progress toward maturity" |
 | **Moyers (1988)** | "Naturally occurring unidirectional changes in the life of an individual from its existence as a single cell to its elaboration as a multifunctional unit terminating in death." |
-| **Pinkham (1994)** | "Development addressess the progressive development of a tissue." *(spelling as printed)* |
+| **Pinkham (1994)** | "Development addresses the progressive development of a tissue" |
 | **Enlow** | "A maturational process involving progressive differentiation at the cellular and tissue levels." |
 
 **TOP Reference wording** *(TOP p43-44)*
@@ -7343,19 +7345,19 @@ Growth is **not a random process**; it is dynamic, has a stable pattern and can 
 
 > **Summary definition:** "Therefore, development comprises all the normal sequential series of events which result in the increased complexity or maturity in the course of natural progression from a single cell to the multi-functional organism ending at death." *(TOP p44)*
 
-**Pinkham differs between the books:** "progressive development of a tissue" in TPD, "progressive **evolution** of a tissue" in TOP.
+**Pinkham differs between the books:** "progressive development of a tissue" in TPD4, "progressive **evolution** of a tissue" in TOP.
 
-**Facial growth and development** is a morphogenic process working towards a composite state of aggregate structural and functional balance among the regional growth centers and the changing hard and soft tissue parts. The same process continues through adulthood to keep equilibrium as internal and external conditions change. From fertilization to maturation and then **senescence**, many functions are orchestrated together to give the harmonious pattern of normal development *(TPD p104)*.
+**Facial growth and development** is a morphogenic process working towards a composite state of aggregate structural and functional balance among the regional growth centers and the changing hard and soft tissue parts. The same process continues through adulthood to keep equilibrium as internal and external conditions change. From fertilization to maturation and then **senescence**, many functions are orchestrated together to give the harmonious pattern of normal development *(TPD4 p142)*.
 
 
 #### 4. Theory, Concept, Hypothesis, Principle
 
 | Term | Meaning, word for word | Source |
 | :--- | :--- | :--- |
-| **Theory** | "A set of ideas formulated to explain something; an opinion; a supposition." | TPD Reference, p104 |
-| **Concept** | "An idea; a general notion." | TPD p105 |
-| **Hypothesis** | "A supposition put forward as a basis for reasoning or investigation." | TPD p105 |
-| **Principle** | "General truth used as a basis of action." | TPD p105 |
+| **Theory** | "A set of ideas formulated to explain something—an opinion; a supposition" | TPD4 Reference, p143 |
+| **Concept** | "An idea; a general notion." | TPD4 p143 |
+| **Hypothesis** | "A supposition put forward as a basis for reasoning or investigation." | TPD4 p143 |
+| **Principle** | "General truth used as a basis of action." | TPD4 p143 |
 
 
 #### 5. Principles of Bone Growth
@@ -7377,19 +7379,19 @@ Growth is **not a random process**; it is dynamic, has a stable pattern and can 
 
 #### 6. Enlow's Expanding V Principle
 
-This is "the most basic and useful concept of growth" *(TPD Reference, p108)*.
+This is "the most basic and useful concept of growth" *(TPD4 Reference, p146)*.
 
 * Many facial and cranial bones have a **V-shaped pattern** of growth.
-* **Deposition** occurs along the **inner side and wide ends** of the V, **resorption** on the **outer** aspect *(TPD p108; TOP Reference, p75-76)*.
+* **Deposition** occurs along the **inner side and wide ends** of the V, **resorption** on the **outer** aspect *(TPD4 p146; TOP Reference, p75-76)*.
 * The bone enlarges and moves **toward the wide end** of the V, yet keeps its characteristic shape *(TOP p75-76: deposition on the internal surface "in the direction of growth")*.
-* **Examples:** ends of long bones, base of mandible, mandibular body and palate *(TPD p108)*; the head of the mandible *(TOP p76)*.
+* **Examples:** ends of long bones, base of mandible, mandibular body and palate *(TPD4 p146)*; the head of the mandible *(TOP p76)*.
 
 
 #### 7. Enlow's Counterpart Principle
 
-> "This principle states that growth of any facial or cranial part relates specifically to other structural and geometric counterparts in face and cranium." *(TPD Reference, p108)*
+> "This principle states that growth of any facial or cranial part relates specifically to other structural and geometric counterparts in face and cranium." *(TPD4 Reference, p146)*
 
-| Part | Geometric counterpart (TPD p108) |
+| Part | Geometric counterpart (TPD4 p146) |
 | :--- | :--- |
 | **Nasomaxillary complex** | Anterior cranial fossa |
 | **Maxillary arch** | Mandibular arch |
@@ -7400,9 +7402,9 @@ This is "the most basic and useful concept of growth" *(TPD Reference, p108)*.
 #### 8. High-Yield Viva Pearls & Rapid Review
 
 * **Catch question:** can bone grow interstitially? **No.** Only cartilage (and soft tissue) can; bone grows by apposition *(TOP p75)*.
-* **Catch question:** in the V principle, which side is deposition on? The **inner** side *(TPD p108)*.
-* **Catch question:** which definition ends in death? **Moyers'** definition of development *(TPD p104)*.
-* **Catch question:** growth without numbers? **Moss**: any *measurable* morphological change *(TPD p104)*.
+* **Catch question:** in the V principle, which side is deposition on? The **inner** side *(TPD4 p146)*.
+* **Catch question:** which definition ends in death? **Moyers'** definition of development *(TPD4 p142)*.
+* **Catch question:** growth without numbers? **Moss**: any *measurable* morphological change *(TPD4 p142)*.
 
 
 #### 9. Must-Draw Diagram: Enlow's V Principle
@@ -7412,7 +7414,7 @@ Draw two Vs, one inside and above the other, with plus signs on the inner surfac
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Growth versus Development (TPD p104)
+##### Growth versus Development (TPD4 p142)
 
 | Feature | Growth | Development |
 | --- | --- | --- |
@@ -7426,19 +7428,19 @@ Draw two Vs, one inside and above the other, with plus signs on the inner surfac
 
 
 ### High-Yield Viva Voce Pearls
-- Define growth after Todd. (Answer: Growth refers to increase in size [TPD p104].)
-- Define development after Todd. (Answer: Increase in complexity [TPD p104].)
-- Define growth after Moss. (Answer: Change in any morphological parameter which is measurable [TPD p104].)
-- Who defined growth as self multiplication of living substance? (Answer: JS Huxley [TPD p104].)
-- What is Enlow's definition of development? (Answer: A maturational process involving progressive differentiation at the cellular and tissue levels [TPD p104].)
-- What is a hypothesis? (Answer: A supposition put forward as a basis for reasoning or investigation [TPD p105].)
+- Define growth after Todd. (Answer: Growth refers to increase in size [TPD4 p142].)
+- Define development after Todd. (Answer: Increase in complexity [TPD4 p142].)
+- Define growth after Moss. (Answer: Change in any morphological parameter which is measurable [TPD4 p142].)
+- Who defined growth as self multiplication of living substance? (Answer: JS Huxley [TPD4 p142].)
+- What is Enlow's definition of development? (Answer: A maturational process involving progressive differentiation at the cellular and tissue levels [TPD4 p143].)
+- What is a hypothesis? (Answer: A supposition put forward as a basis for reasoning or investigation [TPD4 p143].)
 - How does bone grow? (Answer: By apposition on periosteal and endosteal surfaces [TOP p75].)
 - Which tissue can grow interstitially? (Answer: Cartilage [TOP p75].)
 - What is drift? (Answer: Migration of bone produced by remodelling [TOP p75].)
 - What is displacement? (Answer: Movement of the bone, also called translation [TOP p75].)
-- Where is bone deposited in Enlow's V? (Answer: Inner side and wide ends [TPD p108].)
-- Name bones that follow the V principle. (Answer: Ends of long bones, base and body of mandible, palate [TPD p108].)
-- What is the counterpart of the maxillary tuberosity? (Answer: Lingual tuberosity [TPD p108].)
+- Where is bone deposited in Enlow's V? (Answer: Inner side and wide ends [TPD4 p146].)
+- Name bones that follow the V principle. (Answer: Ends of long bones, base and body of mandible, palate [TPD4 p146].)
+- What is the counterpart of the maxillary tuberosity? (Answer: Lingual tuberosity [TPD4 p146].)
 
 
 ---
@@ -7448,15 +7450,16 @@ Draw two Vs, one inside and above the other, with plus signs on the inner surfac
 **Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 8 min read
 
 ### High-Yield Key Points
-- Genetic theory: Brodie 1941, genes control all growth (TPD Reference, p105).
-- Cartilaginous or nasal septum theory: Scott 1953 (TPD p105).
-- Sutural dominance theory: Sicher 1955 (TPD p106).
-- Septal and epiphyseal cartilage grow in culture; condylar cartilage does not (TPD p105).
-- Sutures transplanted to an abdominal pouch do not grow (TPD p106).
-- Conclusion: sutures are growth sites, not primary determinants (TPD p106).
+- Bone remodeling theory: Brash 1930, the first general theory of craniofacial growth (TPD4 Reference, p143).
+- Genetic theory: Brodie 1940, genes control all growth (TPD4 p143).
+- Cartilaginous or nasal septum theory: Scott 1950 (TPD4 p143).
+- Sutural dominance theory: Sicher and Weinmann 1941 (TPD4 p143).
+- Septal and epiphyseal cartilage grow in culture; condylar cartilage does not (TPD4 p144).
+- Sutures transplanted to an abdominal pouch do not grow (TPD4 p143).
+- Conclusion: sutures are growth sites, not primary determinants (TPD4 p143).
 
 > [!TIP]
-> **Clinical Pearl:** The untreated cleft palate patient still shows midfacial growth without the suture (TPD p106): the best clinical argument against the sutural theory.
+> **Clinical Pearl:** The untreated cleft palate patient still shows midfacial growth without the suture (TPD4 p143): the best clinical argument against the sutural theory.
 
 > [!NOTE]
 > **Layman's Intuition — Who Pushes the Car?:**
@@ -7468,33 +7471,49 @@ Draw two Vs, one inside and above the other, with plus signs on the inner surfac
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Enumerate the theories of growth. Explain the cartilaginous theory with experiments.
-* **Short Notes (5 Marks each):** (a) Genetic theory; (b) Nasal septum theory; (c) Sutural dominance theory.
+* **Short Notes (5 Marks each):** (a) Bone remodeling theory; (b) Genetic theory; (c) Nasal septum theory; (d) Sutural dominance theory.
 * **Brief Answers (2 Marks each):** (1) Growth center versus growth site; (2) Evidence against sutural theory; (3) Author and year of each theory.
 
 
 #### 2. List of Theories with Authors and Years
 
-Explanations were first at a simple genetic level; the role of environment must not be forgotten. The theories help in understanding the cause of **malocclusion and dentofacial deformities** *(TPD Reference, p105)*.
+Explanations were first at a simple genetic level; the role of environment must not be forgotten. The theories help in understanding the cause of **malocclusion and dentofacial deformities** *(TPD4 Reference, p143)*.
 
-| Theory | Author, year | Controlling factor |
-| :--- | :--- | :--- |
-| **Genetic theory (blue print)** | Brodie, 1941 | Genes |
-| **Cartilaginous (nasal septum) theory** | Scott, 1953 | Cartilage |
-| **Sutural dominance theory** | Sicher, 1955 | Sutural connective tissue |
-| **Functional matrix concept** | Moss, 1962 | Soft tissues and functioning spaces |
-| **Multifactorial concept** | Van Limborgh, 1970 (printed "Limborg" in TPD) | Five genetic and environmental factors |
-| **Cybernetics (servo-system)** | Petrovic, Stutzman, 1974 | Feedback signals |
+| Theory | Author, year (TPD4 p143) | Year in TPD (p104-106) | Controlling factor |
+| :--- | :--- | :--- | :--- |
+| **Bone remodeling theory** | Brash, 1930 | Not listed | Bone surfaces |
+| **Genetic theory (blueprint)** | Allan G Brodie, 1940 | 1941 | Genes |
+| **Sutural dominance theory** | Sicher and Weinmann, 1941 | 1955 | Sutural connective tissue |
+| **Cartilaginous (nasal septum) theory** | Scott, 1950 | 1953 | Cartilage |
+| **Functional matrix concept** | Moss, 1962 | 1962 | Soft tissues and functioning spaces |
+| **Multifactorial concept** | Van Limborgh, 1970 (printed "Limborg" in TPD4) | 1970 | Five genetic and environmental factors |
+| **Cybernetics (servo-system)** | Petrovic, Stutzman, 1974 | 1974 | Feedback signals |
+| **Functional matrix hypothesis revisited** | Moss, 1997 *(TPD4 p146)* | Not listed | Genetic and environmental factors |
 
-**Other theories** *(TPD p105)*: Enlow's expanding V principle; Enlow's counterpart principle; neurotrophic process in orofacial growth (Behrents, Moss, 1976).
+**Other theories** *(TPD4 p143)*: Enlow's expanding V principle; Enlow's counterpart principle; neurotrophic process in orofacial growth (Behrents, Moss, 1976).
+
+**The years changed between the editions.** Give the 4th edition year first; if the examiner expects 1941, 1953 and 1955, those are the 3rd edition years for Brodie, Scott and Sicher.
 
 
-#### 3. Genetic Theory / Genetic Blue Print (Brodie, 1941)
+#### 3. Bone Remodeling Theory (Brash, 1930)
+
+*(TPD4 Reference, p143)*
+
+* Brash's research on bone gave the foundation for the **first general theory of craniofacial growth**, the bone remodeling theory.
+* **Principles**
+ 1. Bone only grows **appositionally at surfaces**.
+ 2. Growth of the jaws is characterized by **deposition of bone at the posterior surface of the maxilla and mandible**, sometimes described as **"Hunterian growth of the jaws"**.
+* **Postulate:** all craniofacial skeletal growth occurs **exclusively by bone remodeling**, the selective addition and resorption of bone at its surfaces.
+* **Limitation:** it failed to explain the role of **sutures, cranial bone synchondroses and the mandibular condylar cartilage** in the growth of the craniofacial skeleton.
+
+
+#### 4. Genetic Theory / Genetic Blueprint (Allan G Brodie, 1940)
 
 * Genes control **all** the functions of growth and development.
 * Genetic programming was long presumed to have a fundamental and perhaps overriding influence on the basic facial pattern.
-* **Epigenetic regulation** can determine the behavioral growth activities of certain tissues *(TPD Reference, p105)*.
+* **Epigenetic regulation** can determine the behavioral growth activities of certain tissues *(TPD4 Reference, p143)*.
 
-| For | Against |
+| For (TPD Reference, p105) | Against (TPD p105) |
 | :--- | :--- |
 | Some tissues do not entirely govern their own differentiation; their growth is controlled by genetic influence | Relationship between genotype and phenotype of man and apes |
 | Inheritance is **polygenic**, as in predisposition to **class III malocclusion** | Large biological differences between 2 species with similar karyotypes |
@@ -7502,16 +7521,16 @@ Explanations were first at a simple genetic level; the role of environment must 
 **TOP adds:** external factors have a significant modifying effect, reducing the genetic effect vastly *(TOP Reference, p77)*.
 
 
-#### 4. Cartilaginous / Nasal Septum Theory (Scott, 1953)
+#### 5. Cartilaginous / Nasal Septum Theory (James Scott, 1950)
 
-* James Scott, an Irish anatomist, proposed that the **cartilaginous nasal septum**, not the sutures, displaces the midface *(TPD Reference, p105)*.
+* James Scott, an Irish anatomist, proposed that the **cartilaginous nasal septum**, not the sutures, displaces the midface *(TPD4 Reference, p143)*.
 * Cartilage is more **pressure tolerant**, so it can push the nasomaxillary complex **downward and forward**.
 * The determinant of craniofacial growth is the growth of cartilages.
 * Cartilage grows actively and bone later replaces it, so cartilage has innate growth potential *(TOP Reference, p77)*.
 
-**Probable misprint in TPD:** "cartilage does not grow while bone merely replaces it" *(p105)*. The theory, and TOP, say cartilage **does** grow.
+**Probable misprint in TPD4:** "cartilage does not grow while bone merely replaces it" *(p144)*. The theory, and TOP, say cartilage **does** grow.
 
-| For (TPD p105) | Against (TPD p105) |
+| For (TPD4 p144) | Against (TPD4 p144) |
 | :--- | :--- |
 | The maxilla has no cartilage, but the nasal septum has, and the nasomaxillary complex grows as a unit | **Mandibular condylar cartilage does not grow in culture**: some cartilages are only growth **sites**, not centers |
 | Nasal septum and epiphyseal cartilages continue to grow **in culture**: innate potential | After injury the condyle resorbs; a true growth stimulator should grow back |
@@ -7520,46 +7539,47 @@ Explanations were first at a simple genetic level; the role of environment must 
 **Applications in TOP** *(p77)*: transplantation and extirpation experiments show some innate potential, though results are **equivocal**. The mandible was explained as a long bone with a condyle at each end (TOP prints "diaphysis"; growth at the ends of a long bone is epiphyseal), but condylar growth is now shown to be **mostly reactive, not primary**. Maxillary growth is explained by translation of the nasomaxillary complex as a unit.
 
 
-#### 5. Sutural Dominance Theory (Sicher, 1955)
+#### 6. Sutural Dominance Theory / Weinmann-Sicher Hypothesis (Sicher, 1941)
 
-* Sutures cause **most** of craniofacial growth; Sicher supported this with **vital dye** experiments *(TPD Reference, p106)*.
+* Sutures cause **most** of craniofacial growth; Sicher supported this with **vital dye** experiments *(TPD4 Reference, p143)*.
 * The primary event is **proliferation of connective tissue** between two bones, leading to appositional growth.
 * Connective tissue in the sutures of the vault and nasomaxillary complex produces **forces that separate the bones** and cause expansion.
 * TOP: genetic factor was accepted; membranous bones were considered growth centers; maxillary growth is the result of pressure created at the sutures *(TOP Reference, p77)*.
 
 | For | Against |
 | :--- | :--- |
-| If sutures are pulled apart, bone fills in; if compressed, growth is impeded *(TPD p106)* | Sutures **transplanted to an abdominal pouch** do not grow *(TPD p106; TOP p77)* |
-| | Forces trigger bone **resorption**, not deposition *(TPD p106)* |
-| | Growth is seen in **untreated cleft palate** even without sutures *(TPD p106; TOP p77)* |
+| If sutures are pulled apart, bone fills in; if compressed, growth is impeded *(TPD4 p143)* | Sutures **transplanted to an abdominal pouch** do not grow *(TPD4 p143; TOP p77)* |
+| | Forces trigger bone **resorption**, not deposition *(TPD4 p143)* |
+| | Growth is seen in **untreated cleft palate** even without sutures *(TPD4 p143; TOP p77)* |
 | | Sutures respond to external influences *(TOP p77)* |
 
-**Conclusion:** "sutures are not primary determinants of growth and are just the growth sites" *(TPD p106)*.
+**Conclusion:** "sutures are not primary determinants of growth and are just the growth sites" *(TPD4 p143)*.
 
 
-#### 6. High-Yield Viva Pearls & Rapid Review
+#### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Order by year:** Brodie 41, Scott 53, Sicher 55, Moss 62, Van Limborgh 70, Petrovic 74, Behrents 76 *(TPD p105, p108)*.
-* **Catch question:** is the condyle a growth center? **No**, its cartilage does not grow in culture; it is a growth site *(TPD p105; TOP p77)*.
-* **Catch question:** which two experiments support Scott? **Culture** of septal cartilage and **removal** of the septum *(TPD p105)*.
+* **Order by year:** Brash 30, Brodie 40, Sicher 41, Scott 50, Moss 62, Van Limborgh 70, Petrovic 74, Behrents 76, Moss revisited 97 *(TPD4 p143, p146)*.
+* **Catch question:** what is "Hunterian growth of the jaws"? Deposition at the **posterior surface** of the maxilla and mandible, in Brash's theory *(TPD4 p143)*.
+* **Catch question:** is the condyle a growth center? **No**, its cartilage does not grow in culture; it is a growth site *(TPD4 p144; TOP p77)*.
+* **Catch question:** which two experiments support Scott? **Culture** of septal cartilage and **removal** of the septum *(TPD4 p144)*.
 * **Catch question:** which malocclusion shows polygenic inheritance? **Class III** *(TPD p105)*.
 
 
-#### 7. Must-Draw Diagram: Nasal Septum Thrust
+#### 8. Must-Draw Diagram: Nasal Septum Thrust
 
 Draw a midface in side view with the nasal septum cartilage shaded, an arrow pushing the maxilla downward and forward, and the opened suture behind with new bone. View the vector diagram in the **Diagrams & Spotters** tab.
 
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Genetic, Cartilaginous and Sutural Theories (TPD p105-106)
+##### Genetic, Cartilaginous and Sutural Theories (TPD4 p143-144)
 
 | Feature | Genetic | Cartilaginous | Sutural |
 | --- | --- | --- | --- |
-| Author, year | Brodie, 1941 | Scott, 1953 | Sicher, 1955 |
+| Author, year | Brodie, 1940 | Scott, 1950 | Sicher, 1941 |
 | Primary determinant | Genes | Cartilage, mainly nasal septum | Sutural connective tissue |
-| Best support | Class III runs polygenically | Septum grows in culture | Bone fills a suture pulled apart |
-| Best objection | Similar karyotypes, different species | Condylar cartilage does not grow in culture | Transplanted suture does not grow |
+| Best support | Class III runs polygenically (TPD p105) | Septum grows in culture | Bone fills a suture pulled apart |
+| Best objection | Similar karyotypes, different species (TPD p105) | Condylar cartilage does not grow in culture | Transplanted suture does not grow |
 
 
 > [!IMPORTANT]
@@ -7567,18 +7587,20 @@ Draw a midface in side view with the nasal septum cartilage shaded, an arrow pus
 
 
 ### High-Yield Viva Voce Pearls
-- Who gave the genetic theory and when? (Answer: Brodie, 1941 [TPD p105].)
-- Who gave the nasal septum theory? (Answer: James Scott, 1953 [TPD p105].)
-- Who gave the sutural dominance theory? (Answer: Sicher, 1955 [TPD p106].)
-- Why can cartilage push the midface? (Answer: It is more pressure tolerant [TPD p105].)
-- In which direction does the septum push the nasomaxillary complex? (Answer: Downward and forward [TPD p105].)
-- Which cartilages grow in culture? (Answer: Nasal septum and epiphyseal cartilages [TPD p105].)
-- Which cartilage does not grow in culture? (Answer: Mandibular condylar cartilage [TPD p105].)
-- What does removal of the nasal septum cause? (Answer: Midfacial deformity [TPD p105].)
-- What did Sicher use in his experiments? (Answer: Vital dyes [TPD p106].)
-- What happens to a suture in an abdominal pouch? (Answer: It does not grow [TPD p106].)
-- What does cleft palate prove about sutures? (Answer: Growth occurs even without them [TPD p106].)
-- Are sutures growth centers or sites? (Answer: Sites [TPD p106].)
+- What was the first general theory of craniofacial growth? (Answer: Bone remodeling theory, Brash, 1930 [TPD4 p143].)
+- What did the bone remodeling theory fail to explain? (Answer: The role of sutures, synchondroses and condylar cartilage [TPD4 p143].)
+- Who gave the genetic theory and when? (Answer: Brodie, 1940 [TPD4 p143]; 1941 in the 3rd edition [TPD p105].)
+- Who gave the nasal septum theory? (Answer: James Scott, 1950 [TPD4 p143]; 1953 in the 3rd edition [TPD p105].)
+- Who gave the sutural dominance theory? (Answer: Sicher and Weinmann, 1941 [TPD4 p143]; Sicher, 1955 in the 3rd edition [TPD p106].)
+- Why can cartilage push the midface? (Answer: It is more pressure tolerant [TPD4 p144].)
+- In which direction does the septum push the nasomaxillary complex? (Answer: Downward and forward [TPD4 p144].)
+- Which cartilages grow in culture? (Answer: Nasal septum and epiphyseal cartilages [TPD4 p144].)
+- Which cartilage does not grow in culture? (Answer: Mandibular condylar cartilage [TPD4 p144].)
+- What does removal of the nasal septum cause? (Answer: Midfacial deformity [TPD4 p144].)
+- What did Sicher use in his experiments? (Answer: Vital dyes [TPD4 p143].)
+- What happens to a suture in an abdominal pouch? (Answer: It does not grow [TPD4 p143].)
+- What does cleft palate prove about sutures? (Answer: Growth occurs even without them [TPD4 p143].)
+- Are sutures growth centers or sites? (Answer: Sites [TPD4 p143].)
 - What does TOP say of condylar growth? (Answer: Mostly reactive and not of primary nature [TOP p77].)
 
 
@@ -7589,15 +7611,16 @@ Draw a midface in side view with the nasal septum cartilage shaded, an arrow pus
 **Category:** Growth and Development | **Standard:** Long Essay Model | **Reading Time:** 7 min read
 
 ### High-Yield Key Points
-- Introduced by Melvin Moss, 1962, from the functional cranial component of Van der Klaauw (printed Van Der Klaaus) (TPD Reference, p106).
-- Control of growth lies in adjacent soft tissues, not in cartilage or bone (TPD p106).
-- Functional cranial component = functional matrix + skeletal unit (TPD p106).
-- Periosteal matrix acts directly and actively: transformation (TPD p106).
-- Capsular matrix acts indirectly and passively: translation (TPD p106).
-- Orofacial capsule: volumetric growth of the oronasopharyngeal space is the primary morphogenic event (TPD p106).
+- Introduced by Melvin Moss, 1962, from the functional cranial component of Van der Klaauw (printed Van Der Klaaus) (TPD4 Reference, p144).
+- Control of growth lies in adjacent soft tissues, not in cartilage or bone (TPD4 p144).
+- Functional cranial component = functional matrix + skeletal unit (TPD4 p144).
+- Periosteal matrix acts directly and actively: transformation (TPD4 p144).
+- Capsular matrix acts indirectly and passively: translation (TPD4 p144).
+- Orofacial capsule: volumetric growth of the oronasopharyngeal space is the primary morphogenic event (TPD4 p145).
+- Revisited in 1997: mechanical stimuli reach the bone genome; growth depends on genetic and environmental factors (TPD4 p146-147).
 
 > [!TIP]
-> **Clinical Pearl:** The orbit follows the eye: an enlarged or small eye changes the size of the orbit (TPD p107). Extra, not in the source: this is why a growing child who loses an eye needs a prosthesis enlarged in steps.
+> **Clinical Pearl:** The orbit follows the eye: an enlarged or small eye changes the size of the orbit (TPD4 p145). Extra, not in the source: this is why a growing child who loses an eye needs a prosthesis enlarged in steps.
 
 > [!NOTE]
 > **Layman's Intuition — A Tent around a Growing Crowd:**
@@ -7609,13 +7632,13 @@ Draw a midface in side view with the nasal septum cartilage shaded, an arrow pus
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the functional matrix concept of growth.
-* **Short Notes (5 Marks each):** (a) Capsular matrix; (b) Periosteal matrix; (c) Functional cranial component; (d) Skeletal unit.
-* **Brief Answers (2 Marks each):** (1) Transformation versus translation; (2) Neurocranial capsule; (3) Microskeletal unit; (4) Evidence for Moss's theory.
+* **Short Notes (5 Marks each):** (a) Capsular matrix; (b) Periosteal matrix; (c) Functional cranial component; (d) Skeletal unit; (e) Functional matrix hypothesis revisited.
+* **Brief Answers (2 Marks each):** (1) Transformation versus translation; (2) Neurocranial capsule; (3) Microskeletal unit; (4) Evidence for Moss's theory; (5) Mechanoperception.
 
 
 #### 2. Statement of the Hypothesis
 
-> "The functional matrix hypothesis claims that the origin, form, position, growth and maintenance of all skeletal tissues and organs are always secondary, compensatory and necessary response to chronologically and morphologically prior events or processes that occur in specifically related non-skeletal tissues, organs or functioning spaces." *(TPD Reference, p106)*
+> "The functional matrix hypothesis (FMH) claims that the origin, form, position, growth, and maintenance of all skeletal tissues and organs are always secondary, compensatory, and necessary response to chronologically and morphologically prior events or processes that occur in specifically related nonskeletal tissues, organs, or functioning spaces." *(TPD4 Reference, p144)*
 
 * **Melvin Moss, 1962**, built it on the **functional cranial component** of Van der Klaauw (printed "Van Der Klaaus").
 * Control for growth is **not in cartilage or bone** but in adjacent **soft tissues**: neither the nasal septum nor the mandibular condyle is a determinant of growth.
@@ -7625,7 +7648,7 @@ Draw a midface in side view with the nasal septum cartilage shaded, an arrow pus
 
 #### 3. Functional Cranial Component
 
-Functions such as **respiration, olfaction, hearing and chewing** are carried out independently, each by a functional cranial component *(TPD Reference, p106; Flow chart 11.1, p107)*.
+Functions such as **respiration, olfaction, hearing and chewing** are carried out independently, each by a functional cranial component *(TPD4 Reference, p144; Flow chart 11.1, p145)*.
 
 ```
 FUNCTIONAL CRANIAL COMPONENT
@@ -7641,6 +7664,8 @@ FUNCTIONAL CRANIAL COMPONENT
 
 **Functional matrix:** teeth, organs, glands, muscles, nerves and vessels as well as **nonskeletal cartilages**.
 
+**Probable misprint:** Flowchart 11.1 of the 4th edition labels both skeletal boxes "Microskeletal unit"; the text calls the maxilla the **macroskeletal** unit *(TPD4 p144-145)*.
+
 
 #### 4. Periosteal and Capsular Matrices
 
@@ -7651,7 +7676,7 @@ FUNCTIONAL CRANIAL COMPONENT
 | **Result** | Secondary compensatory **transformation** | Secondary compensatory **translation** |
 | **Bone change** | *Extra, not in the source: size and shape change by deposition and resorption* | Moves in the expanded capsule **without deposition and resorption** |
 
-*(TPD Reference, p106)*
+*(TPD4 Reference, p144-145)*
 
 * **Neurocranial capsule:** sandwiched between **skin and dura mater**. As it expands, the skeletal units move within it (translative growth).
 * **Orofacial capsule:** surrounds and protects the **oronasopharyngeal space**. Volumetric growth of these spaces is the **primary morphogenic event** in facial growth.
@@ -7659,9 +7684,9 @@ FUNCTIONAL CRANIAL COMPONENT
 
 #### 5. Skeletal Unit
 
-May be **bone, cartilage or tendon**. Every skeletal tissue is related to a specific functional matrix, that is, to a single function *(TPD Reference, p106)*.
+May be **bone, cartilage or tendon**. Every skeletal tissue is related to a specific functional matrix, that is, to a single function *(TPD4 Reference, p145)*.
 
-| Unit | TPD wording | Example |
+| Unit | TPD4 wording | Example |
 | :--- | :--- | :--- |
 | **Microskeletal** | Bones consisting of a number of small skeletal units | Mandible |
 | **Macroskeletal** | Contribution of parts of many adjacent bones | Maxilla |
@@ -7673,29 +7698,60 @@ May be **bone, cartilage or tendon**. Every skeletal tissue is related to a spec
 
 | For | Against |
 | :--- | :--- |
-| Growth of the cranial vault is directly a response to growth of the **brain** *(TPD Reference, p107)* | In hydrocephalus "the size of brain is small but the cranial vault is bigger" *(TPD p107)* |
-| Enlarged or small **eye** changes the size of the **orbit** *(TPD p107)* | |
+| Growth of the cranial vault is directly a response to growth of the **brain** *(TPD4 Reference, p145)* | In hydrocephalus "the size of brain is small but the cranial vault is bigger" *(TPD4 p145)* |
+| Enlarged or small **eye** changes the size of the **orbit** *(TPD4 p145)* | |
 | **Hydrocephalus**: excessive growth of the cranial vault *(TOP Reference, p77)* | |
 
-**Conflict between the books:** hydrocephalus is **against** the theory in TPD (small brain, big vault) and **for** it in TOP (vault responds to the raised volume within the capsule). Give both.
+**Conflict between the books:** hydrocephalus is **against** the theory in TPD4 (small brain, big vault) and **for** it in TOP (vault responds to the raised volume within the capsule). Give both.
 
 
-#### 7. High-Yield Viva Pearls & Rapid Review
+#### 7. Functional Matrix Hypothesis Revisited (Moss, 1997)
 
-* **Memory line:** Periosteal is **direct, active, transformation**; capsular is **indirect, passive, translation** *(TPD p106)*.
-* **Catch question:** where does the neurocranial capsule lie? Between **skin and dura mater** *(TPD p106)*.
-* **Catch question:** is the condyle a growth determinant for Moss? **No** *(TPD p106)*.
-* **Catch question:** is any cartilage part of the functional matrix? Yes, **nonskeletal cartilages** *(TPD p106)*.
+*(TPD4 Reference, p146-147)*
+
+* Moss first put forth the hypothesis from his study of the regulatory roles of **intrinsic (genomic)** and **extrinsic (epigenetic)** factors in cephalic growth.
+* The initial version stressed **epigenetic primacy** and became peer accepted as one explanatory paradigm.
+* With advances in the **biomedical, bioengineering and computer sciences**, more comprehensive versions were proposed. Moss published the continuation as a series of articles in the American Journal of Orthodontics in **1997**.
+
+**Based on**
+
+1. The role of **mechanotransduction**.
+2. The role of the **osseous connected cellular network**.
+3. The **genomic thesis**.
+4. The **epigenetic antithesis** and the **resolving synthesis**.
+
+**How the signal reaches the bone**
+
+```
+MECHANICAL STIMULUS
+ -> MECHANOPERCEPTION: specialized cells pick up the stimulus
+ -> MECHANOCONDUCTION (mechanotransmission): signals pass through the tissues
+ -> GENOME OF THE BONE, where protein synthesis takes place
+ -> PROTEIN METABOLISM ALTERED, by the severity and longevity of the stimulus
+```
+
+* Moss quotes the **human genome project**: genes affect the physical growth, behavior and psychology of the person.
+* **Conclusion:** the ultimate growth controlling factor of the craniofacial skeleton depends on **two factors: genetic and environmental**.
+* The earlier concept stays the same, that **form is determined by function**, but Moss also recognizes the important role of genetics and the human genome in the ultimate **size and shape** of the craniofacial skeleton.
 
 
-#### 8. Must-Draw Diagram: Functional Cranial Component
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** what changed in 1997? Moss accepted the **genome** beside the functional (epigenetic) factors *(TPD4 p146-147)*.
+* **Memory line:** Periosteal is **direct, active, transformation**; capsular is **indirect, passive, translation** *(TPD4 p144)*.
+* **Catch question:** where does the neurocranial capsule lie? Between **skin and dura mater** *(TPD4 p144)*.
+* **Catch question:** is the condyle a growth determinant for Moss? **No** *(TPD4 p144)*.
+* **Catch question:** is any cartilage part of the functional matrix? Yes, **nonskeletal cartilages** *(TPD4 p144)*.
+
+
+#### 9. Must-Draw Diagram: Functional Cranial Component
 
 Draw the tree: functional cranial component, functional matrix (periosteal, capsular with neurocranial and orofacial capsules), skeletal unit (micro, macro). View the vector diagram in the **Diagrams & Spotters** tab.
 
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Periosteal versus Capsular Matrix (TPD p106)
+##### Periosteal versus Capsular Matrix (TPD4 p144)
 
 | Feature | Periosteal | Capsular |
 | --- | --- | --- |
@@ -7704,7 +7760,17 @@ Draw the tree: functional cranial component, functional matrix (periosteal, caps
 | Subtypes | None | Neurocranial, orofacial |
 
 
-##### Scott versus Moss (TPD p105-106)
+##### Functional Matrix: 1962 versus 1997 (TPD4 p144-147)
+
+| Feature | 1962 | Revisited, 1997 |
+| --- | --- | --- |
+| Emphasis | Epigenetic primacy | Genomic thesis, epigenetic antithesis, resolving synthesis |
+| Controlling factor | Soft tissues and functioning spaces | Genetic and environmental factors |
+| Mechanism | Transformation and translation | Mechanoperception, conduction, change in protein synthesis |
+| Unchanged | Form follows function | Form follows function |
+
+
+##### Scott versus Moss (TPD4 p143-144)
 
 | Feature | Scott | Moss |
 | --- | --- | --- |
@@ -7718,19 +7784,22 @@ Draw the tree: functional cranial component, functional matrix (periosteal, caps
 
 
 ### High-Yield Viva Voce Pearls
-- Who introduced the functional matrix concept? (Answer: Melvin Moss, 1962 [TPD p106].)
-- On whose idea was it based? (Answer: Van der Klaauw's functional cranial component [TPD p106].)
-- Where does control of growth lie for Moss? (Answer: Adjacent soft tissues [TPD p106].)
-- What are the two parts of a functional cranial component? (Answer: Functional matrix and skeletal unit [TPD p106].)
-- What does the functional matrix consist of? (Answer: Teeth, organs, glands, muscles, nerves, vessels and nonskeletal cartilages [TPD p106].)
-- How does the periosteal matrix act? (Answer: Directly and actively, producing transformation [TPD p106].)
-- How does the capsular matrix act? (Answer: Indirectly and passively, producing translation [TPD p106].)
-- What lies in the neurocranial capsule's walls? (Answer: It is between skin and dura mater [TPD p106].)
-- What does the orofacial capsule surround? (Answer: The oronasopharyngeal space [TPD p106].)
-- What is the primary morphogenic event in facial growth? (Answer: Volumetric growth of the oronasopharyngeal spaces [TPD p106].)
-- Give an example of a macroskeletal unit. (Answer: Maxilla [TPD p106].)
-- What may a skeletal unit be made of? (Answer: Bone, cartilage or tendon [TPD p106].)
-- Give an example supporting Moss. (Answer: The cranial vault follows the brain; the orbit follows the eye [TPD p107].)
+- Who introduced the functional matrix concept? (Answer: Melvin Moss, 1962 [TPD4 p144].)
+- On whose idea was it based? (Answer: Van der Klaauw's functional cranial component [TPD4 p144].)
+- Where does control of growth lie for Moss? (Answer: Adjacent soft tissues [TPD4 p144].)
+- What are the two parts of a functional cranial component? (Answer: Functional matrix and skeletal unit [TPD4 p144].)
+- What does the functional matrix consist of? (Answer: Teeth, organs, glands, muscles, nerves, vessels and nonskeletal cartilages [TPD4 p144].)
+- How does the periosteal matrix act? (Answer: Directly and actively, producing transformation [TPD4 p144].)
+- How does the capsular matrix act? (Answer: Indirectly and passively, producing translation [TPD4 p144].)
+- What lies in the neurocranial capsule's walls? (Answer: It is between skin and dura mater [TPD4 p144].)
+- What does the orofacial capsule surround? (Answer: The oronasopharyngeal space [TPD4 p145].)
+- What is the primary morphogenic event in facial growth? (Answer: Volumetric growth of the oronasopharyngeal spaces [TPD4 p145].)
+- Give an example of a macroskeletal unit. (Answer: Maxilla [TPD4 p145].)
+- What may a skeletal unit be made of? (Answer: Bone, cartilage or tendon [TPD4 p145].)
+- Give an example supporting Moss. (Answer: The cranial vault follows the brain; the orbit follows the eye [TPD4 p145].)
+- When was the functional matrix hypothesis revisited? (Answer: 1997 [TPD4 p146].)
+- What is mechanoperception? (Answer: The mechanical stimulus is taken up by specialized cells [TPD4 p147].)
+- What two factors control growth in the revisited hypothesis? (Answer: Genetic and environmental [TPD4 p147].)
 
 
 ---
@@ -7740,12 +7809,12 @@ Draw the tree: functional cranial component, functional matrix (periosteal, caps
 **Category:** Growth and Development | **Standard:** Short Notes Model | **Reading Time:** 7 min read
 
 ### High-Yield Key Points
-- Van Limborgh (1970) proposed a multifactorial theory with five controlling factors (TPD Reference, p107).
-- Intrinsic genetic, local and general epigenetic, local and general environmental factors (TPD p107; TOP Reference, p77).
-- Petrovic and Stutzman (1974): growth is decided by feedback (servo-system) (TPD p108).
-- Primary cartilage takes a command; secondary cartilage responds by direct and indirect effects (TPD p108).
-- Gain = output divided by input (TPD p108).
-- Neurotrophism (1976): nerve control of skeletal growth by a substance carried through axons (TPD p108).
+- Van Limborgh (1970) proposed a multifactorial theory with five controlling factors (TPD4 Reference, p145).
+- Intrinsic genetic, local and general epigenetic, local and general environmental factors (TPD4 p145; TOP Reference, p77).
+- Petrovic and Stutzman (1974): growth is decided by feedback (servo-system) (TPD4 p145).
+- Primary cartilage takes a command; secondary cartilage responds by direct and indirect effects (TPD4 p145).
+- Gain = output divided by input (TPD4 p146).
+- Neurotrophism (1976): nerve control of skeletal growth by a substance carried through axons (TPD4 p146).
 
 > [!TIP]
 > **Clinical Pearl:** Cybernetics explains the mode of action of functional appliances directed at the condyle: the upper arch acts as a mould into which the lower arch adjusts itself (TOP p78).
@@ -7766,7 +7835,7 @@ Draw the tree: functional cranial component, functional matrix (periosteal, caps
 
 #### 2. Van Limborgh's Concept (1970)
 
-All previous theories were incomplete, but each had elements that cannot be denied, so he postulated the **multifactorial theory** *(TPD Reference, p107)*.
+All previous theories were incomplete, but each had elements that cannot be denied, so he postulated the **multifactorial theory** *(TPD4 Reference, p145)*.
 
 | Factor | Meaning | Example |
 | :--- | :--- | :--- |
@@ -7776,9 +7845,9 @@ All previous theories were incomplete, but each had elements that cannot be deni
 | **4. Local environmental** | Nongenetic factors from the external environment | Habits, muscle forces |
 | **5. General environmental** | General nongenetic factors | Nutrition, oxygen |
 
-**Flow chart** *(TPD p107)*: genome gives intrinsic genetic factors (local) and epigenetic factors (local, general); environment gives environmental factors (local, general).
+**Flow chart** *(TPD4 p145)*: genome gives intrinsic genetic factors (local) and epigenetic factors (local, general); environment gives environmental factors (local, general).
 
-**Key points** *(TPD p107)*
+**Key points** *(TPD4 p145)*
 
 1. Chondrocranial growth is mainly controlled by **intrinsic genetic** factors.
 2. Desmocranial growth is controlled by intrinsic genetic factors *(as printed)*.
@@ -7794,7 +7863,7 @@ All previous theories were incomplete, but each had elements that cannot be deni
 
 #### 3. Cybernetics / Servo-System Theory (Petrovic, Stutzman, 1974)
 
-> **Cybernetics:** "Science dealing with comparative study of operations of complex computers of human nervous system." *(TPD Reference, p108)*
+> **Cybernetics:** "Science dealing with comparative study of operations of complex computers of human nervous system." *(TPD4 Reference, p145)*
 
 * A series of causal changes (printed "casual") and **feedback mechanisms** determine the growth of craniofacial regions.
 * Control of **primary cartilage** takes the form of a **command**.
@@ -7804,7 +7873,7 @@ All previous theories were incomplete, but each had elements that cannot be deni
 
 #### 4. Components of the Servo-System
 
-*(TPD Reference, p108)*
+*(TPD4 Reference, p145-146)*
 
 | Component | Meaning |
 | :--- | :--- |
@@ -7825,11 +7894,11 @@ All previous theories were incomplete, but each had elements that cannot be deni
 
 #### 5. Neurotrophism (Behrents, Moss, 1976)
 
-> "Nerve control of skeletal growth by transmission of a substance through its axons is called as neurotrophism." *(TPD Reference, p108)*
+> "Nerve control of skeletal growth by transmission of a substance through its axons is called neurotrophism." *(TPD4 Reference, p146)*
 
 Besides conducting efferents and afferents, the nervous system is concerned with the **integrity of body structures**.
 
-| Type | Points (TPD p108) |
+| Type | Points (TPD4 p146) |
 | :--- | :--- |
 | **Neuroepithelial** | Epithelial mitosis and synthesis are neurotrophically controlled; normal epithelial growth depends on neurotrophic substances from the nerve synapse; **taste buds** depend on intact innervation |
 | **Neurovisceral** | Salivary glands and fat tissue are partly trophically regulated |
@@ -7842,21 +7911,23 @@ Besides conducting efferents and afferents, the nervous system is concerned with
 
 | Theory | Assumption | Clinical application or limit |
 | :--- | :--- | :--- |
-| **Brodie 1941** | Genes control all growth | Modified by external factors; class III |
-| **Scott 1953** | Cartilage has innate potential | Condyle is mostly reactive; maxilla moves as a unit |
-| **Sicher 1955** | Sutures push bones apart | Cannot explain transplants or cleft palate |
+| **Brodie 1940** | Genes control all growth | Modified by external factors; class III |
+| **Scott 1950** | Cartilage has innate potential | Condyle is mostly reactive; maxilla moves as a unit |
+| **Sicher 1941** | Sutures push bones apart | Cannot explain transplants or cleft palate |
 | **Moss 1962** | Matrices control, bone is passive | Hydrocephalus |
 | **Van Limborgh 1970** | Five factors interact | Parents' faces do not predict the child's |
 | **Petrovic 1974** | Feedback system | Functional appliances |
 | **Behrents 1976** | Axoplasmic transport | Reported negligible |
 
-*(TOP Reference, Table 2.4, p77-78)*
+*(TOP Reference, Table 2.4, p77-78; years from TPD4 Reference, p143)*
+
+**Not in TOP's table:** Brash 1930, all growth is surface remodeling, but sutures, synchondroses and condyle are unexplained *(TPD4 p143)*; Moss 1997, mechanical signals act through the bone genome *(TPD4 p146-147)*.
 
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** a hormone is which of Van Limborgh's factors? **General epigenetic** *(TPD p107)*.
-* **Catch question:** thumb sucking is which factor? **Local environmental** (habits) *(TPD p107)*.
+* **Catch question:** a hormone is which of Van Limborgh's factors? **General epigenetic** *(TPD4 p145)*.
+* **Catch question:** thumb sucking is which factor? **Local environmental** (habits) *(TPD4 p145)*.
 * **Catch question:** which theory explains the interaction between genetic and environmental factors? **Van Limborgh's** *(TOP p77)*.
 * **Catch question:** which theory explains functional appliances? **Petrovic's** *(TOP p78)*.
 
@@ -7868,7 +7939,7 @@ Draw genome and environment on the left, their arrows to the five factors in the
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Epigenetic versus Environmental Factors (TPD p107)
+##### Epigenetic versus Environmental Factors (TPD4 p145)
 
 | Feature | Epigenetic | Environmental |
 | --- | --- | --- |
@@ -7877,7 +7948,7 @@ Draw genome and environment on the left, their arrows to the five factors in the
 | General | Growth and sex hormones | Nutrition, oxygen |
 
 
-##### Primary versus Secondary Cartilage in Cybernetics (TPD p108; TOP p78)
+##### Primary versus Secondary Cartilage in Cybernetics (TPD4 p145; TOP p78)
 
 | Feature | Primary cartilage | Secondary cartilage |
 | --- | --- | --- |
@@ -7891,18 +7962,18 @@ Draw genome and environment on the left, their arrows to the five factors in the
 
 
 ### High-Yield Viva Voce Pearls
-- What is Van Limborgh's theory called? (Answer: Multifactorial theory, 1970 [TPD p107].)
-- Name the five factors. (Answer: Intrinsic genetic, local epigenetic, general epigenetic, local environmental, general environmental [TPD p107].)
-- Give examples of local epigenetic factors. (Answer: Brain and eyes [TPD p107].)
-- Give examples of general environmental factors. (Answer: Nutrition, oxygen [TPD p107].)
-- Which part of the skull is the growth center for Van Limborgh? (Answer: The cartilaginous part [TPD p107].)
-- Who gave the servo-system theory? (Answer: Petrovic and Stutzman, 1974 [TPD p108].)
-- Define cybernetics as printed in TPD. (Answer: Science dealing with comparative study of operations of complex computers of human nervous system [TPD p108].)
-- What is the command? (Answer: A signal independent of feedback, e.g. growth hormone [TPD p108].)
-- What is the gain? (Answer: Output divided by input [TPD p108].)
-- What is the peripheral comparator? (Answer: It compares reference input and output, e.g. position of jaws [TPD p108].)
-- Define neurotrophism. (Answer: Nerve control of skeletal growth by transmission of a substance through its axons [TPD p108].)
-- Name its three types. (Answer: Neuroepithelial, neurovisceral, neuromuscular [TPD p108].)
+- What is Van Limborgh's theory called? (Answer: Multifactorial theory, 1970 [TPD4 p145].)
+- Name the five factors. (Answer: Intrinsic genetic, local epigenetic, general epigenetic, local environmental, general environmental [TPD4 p145].)
+- Give examples of local epigenetic factors. (Answer: Brain and eyes [TPD4 p145].)
+- Give examples of general environmental factors. (Answer: Nutrition, oxygen [TPD4 p145].)
+- Which part of the skull is the growth center for Van Limborgh? (Answer: The cartilaginous part [TPD4 p145].)
+- Who gave the servo-system theory? (Answer: Petrovic and Stutzman, 1974 [TPD4 p145].)
+- Define cybernetics as printed in TPD4. (Answer: Science dealing with comparative study of operations of complex computers of human nervous system [TPD4 p145].)
+- What is the command? (Answer: A signal independent of feedback, e.g. growth hormone [TPD4 p145].)
+- What is the gain? (Answer: Output divided by input [TPD4 p146].)
+- What is the peripheral comparator? (Answer: It compares reference input and output, e.g. position of jaws [TPD4 p146].)
+- Define neurotrophism. (Answer: Nerve control of skeletal growth by transmission of a substance through its axons [TPD4 p146].)
+- Name its three types. (Answer: Neuroepithelial, neurovisceral, neuromuscular [TPD4 p146].)
 - What does TOP say of the neurotrophic effect? (Answer: Reported to be negligible [TOP p78].)
 
 
@@ -83738,18 +83809,19 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Growth, development** | Todd: increase in size; increase in complexity | TPD p104 |
+| **Growth, development** | Todd: increase in size; increase in complexity | TPD4 p142 |
 | **Bone, cartilage** | Bone by apposition only; cartilage also interstitially | TOP p75 |
 | **Drift, displacement** | Migration by remodelling; movement of the whole bone | TOP p75 |
-| **Enlow's V** | Deposition inside, resorption outside, moves to the wide end | TPD p108 |
-| **Counterparts** | Nasomaxilla: anterior cranial fossa; tuberosity: lingual tuberosity | TPD p108 |
-| **Genetic** | Brodie 1941 | TPD p105 |
-| **Nasal septum** | Scott 1953; septum grows in culture, condyle does not | TPD p105 |
-| **Sutural** | Sicher 1955; fails on transplantation and in cleft palate | TPD p106 |
-| **Functional matrix** | Moss 1962; periosteal: transformation; capsular: translation | TPD p106 |
-| **Multifactorial** | Van Limborgh 1970; intrinsic, 2 epigenetic, 2 environmental | TPD p107 |
-| **Cybernetics** | Petrovic 1974; command, comparator, gain; functional appliances | TPD p108; TOP p78 |
-| **Neurotrophism** | Behrents, Moss 1976; epithelial, visceral, muscular | TPD p108 |
+| **Enlow's V** | Deposition inside, resorption outside, moves to the wide end | TPD4 p146 |
+| **Counterparts** | Nasomaxilla: anterior cranial fossa; tuberosity: lingual tuberosity | TPD4 p146 |
+| **Bone remodeling** | Brash 1930; surface apposition only; Hunterian growth of the jaws | TPD4 p143 |
+| **Genetic** | Brodie 1940 (TPD: 1941) | TPD4 p143 |
+| **Nasal septum** | Scott 1950 (TPD: 1953); septum grows in culture, condyle does not | TPD4 p144 |
+| **Sutural** | Sicher and Weinmann 1941 (TPD: Sicher 1955); fails on transplantation and in cleft palate | TPD4 p143 |
+| **Functional matrix** | Moss 1962; periosteal: transformation; capsular: translation. Revisited 1997: mechanoperception, genome | TPD4 p144-147 |
+| **Multifactorial** | Van Limborgh 1970; intrinsic, 2 epigenetic, 2 environmental | TPD4 p145 |
+| **Cybernetics** | Petrovic 1974; command, comparator, gain; functional appliances | TPD4 p145-146; TOP p78 |
+| **Neurotrophism** | Behrents, Moss 1976; epithelial, visceral, muscular | TPD4 p146 |
 
 
 #### 49. Master Matrix: Prenatal and Postnatal Head and Face (Chapter 12)

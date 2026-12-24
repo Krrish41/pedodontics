@@ -5663,7 +5663,7 @@ def _svg_ch10_velocity():
 
 def _svg_ch11_enlow_v():
     p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="ENLOW'S EXPANDING V, AND DRIFT VERSUS DISPLACEMENT")]
-    p.append(_panel(20, 48, 440, 366, "V PRINCIPLE (TPD p108)"))
+    p.append(_panel(20, 48, 440, 366, "V PRINCIPLE (TPD4 p146)"))
     p.append('<path d="M112 196 L240 372 L368 196" fill="none" stroke="#475569" stroke-width="20" stroke-linejoin="round" stroke-dasharray="9,6"/>')
     p.append('<path d="M92 128 L240 322 L388 128" fill="none" stroke="#fde68a" stroke-width="22" stroke-linejoin="round"/>')
     for x, y in ((136, 156), (168, 198), (200, 240), (344, 156), (312, 198), (280, 240)):
@@ -5682,7 +5682,7 @@ def _svg_ch11_enlow_v():
 
 
 def _svg_ch11_septum():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="THREE VIEWS OF MIDFACE GROWTH (TPD p105-106)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="THREE VIEWS OF MIDFACE GROWTH (TPD4 p143-144)")]
     p.append('<path d="M62 176 Q70 74 210 66 Q356 62 384 176 Q390 226 352 250 L318 262 L300 226 L214 206 L118 206 Q84 206 62 176 Z" fill="#e8dcc0" stroke="#a8936a" stroke-width="2.5"/>')
     p.append('<path d="M118 206 L300 226" stroke="#7c6a45" stroke-width="3"/><circle cx="168" cy="226" r="22" fill="#0b1329" stroke="#a8936a" stroke-width="3"/>')
     p.append('<path d="M110 214 L126 216 L138 246 L196 256 L262 232 L270 262 L254 318 L128 318 L108 292 Z" fill="#fde68a" stroke="#a8936a" stroke-width="2.5"/>')
@@ -5692,14 +5692,14 @@ def _svg_ch11_septum():
     p.append('<path d="M272 236 L286 262 M266 256 L280 284" stroke="#f43f5e" stroke-width="5"/>')
     p.append(_arrow(116, 284, 58, 374, "#7dd3fc") + _lines(40, 394, ["downward and forward"], 15.5, 18, "#bae6fd"))
     p.append(_lines(126, 274, ["nasal septum"], 15, 18, "#ffffff", "start") + f'<line x1="288" y1="264" x2="330" y2="318" stroke="#fda4af" stroke-width="2"/>' + _lines(300, 338, ["suture: bone", "fills behind"], 15, 19, "#fda4af"))
-    for i, (t, c, r) in enumerate((("GENETIC: Brodie 1941", "#a78bfa", ["Genes control all growth", "Against: similar karyotypes, different species"]), ("CARTILAGE: Scott 1953", "#38bdf8", ["Septum pushes the midface", "Against: condyle does not grow in culture"]), ("SUTURE: Sicher 1955", "#f43f5e", ["Sutural tissue pushes bones apart", "Against: transplant does not grow; cleft palate"]))):
+    for i, (t, c, r) in enumerate((("GENETIC: Brodie 1940", "#a78bfa", ["Genes control all growth", "Against: similar karyotypes, different species"]), ("CARTILAGE: Scott 1950", "#38bdf8", ["Septum pushes the midface", "Against: condyle does not grow in culture"]), ("SUTURE: Sicher 1941", "#f43f5e", ["Sutural tissue pushes bones apart", "Against: transplant does not grow; cleft palate"]))):
         p.append(_box(430, 58 + i * 120, 372, 106, c, [(t, c, True), (r[0], "#e2e8f0", False), (r[1], "#fde68a", False)], 16))
     p.append(_lines(616, 428, ["Sutures are growth sites, not determinants."], 15.5, 18, "#6ee7b7", "middle"))
     return "".join(p) + '</svg>'
 
 
 def _svg_ch11_matrix_tree():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="FUNCTIONAL CRANIAL COMPONENT, MOSS 1962 (TPD p106-107)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="FUNCTIONAL CRANIAL COMPONENT, MOSS 1962 (TPD4 p144-145)")]
     ln = lambda d: f'<path d="{d}" fill="none" stroke="#64748b" stroke-width="2.5"/>'
     p.append(ln("M410 100 V122 M248 142 V122 H686 V142 M248 184 V206 M116 226 V206 H396 V226 M396 294 V316 M290 336 V316 H476 V336 M686 184 V206 M606 226 V206 H742 V226"))
     p.append(_box(260, 54, 300, 46, "#fda4af", [("Functional cranial component", "#ffffff", True)], 17))
@@ -5714,7 +5714,7 @@ def _svg_ch11_matrix_tree():
 
 
 def _svg_ch11_limborgh():
-    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="VAN LIMBORGH'S FIVE FACTORS, 1970 (TPD p107)")]
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="VAN LIMBORGH'S FIVE FACTORS, 1970 (TPD4 p145)")]
     p.append(_box(20, 128, 134, 60, "#a78bfa", [("GENOME", "#ddd6fe", True)], 17) + _box(20, 318, 134, 60, "#fb923c", [("ENVIRONMENT", "#fed7aa", True)], 16))
     rows = (("Intrinsic genetic", "the bone's own genes", "#a78bfa"), ("Local epigenetic", "brain, eyes", "#a78bfa"), ("General epigenetic", "growth and sex hormones", "#a78bfa"), ("Local environmental", "habits, muscle forces", "#fb923c"), ("General environmental", "nutrition, oxygen", "#fb923c"))
     for i, (a, b, c) in enumerate(rows):
@@ -13694,23 +13694,23 @@ FLASHCARDS = {
         {"q": "Conditioned oral reflex?", "a": "Mastication (TOP p65)."}
     ],
     "growth_ch11_definitions_principles": [
-        {"q": "Todd: growth?", "a": "Increase in size (TPD p104)."},
-        {"q": "Todd: development?", "a": "Increase in complexity (TPD p104)."},
-        {"q": "Deposition in Enlow's V?", "a": "Inner side and wide ends (TPD p108)."}
+        {"q": "Todd: growth?", "a": "Increase in size (TPD4 p142)."},
+        {"q": "Todd: development?", "a": "Increase in complexity (TPD4 p142)."},
+        {"q": "Deposition in Enlow's V?", "a": "Inner side and wide ends (TPD4 p146)."}
     ],
     "growth_ch11_genetic_scott_sicher": [
-        {"q": "Nasal septum theory?", "a": "Scott, 1953 (TPD p105)."},
-        {"q": "Cartilage that fails in culture?", "a": "Condylar (TPD p105)."},
-        {"q": "Suture in an abdominal pouch?", "a": "Does not grow (TPD p106)."}
+        {"q": "Nasal septum theory?", "a": "Scott, 1950 (TPD4 p143)."},
+        {"q": "Cartilage that fails in culture?", "a": "Condylar (TPD4 p144)."},
+        {"q": "Suture in an abdominal pouch?", "a": "Does not grow (TPD4 p143)."}
     ],
     "growth_ch11_functional_matrix": [
-        {"q": "Periosteal matrix gives?", "a": "Transformation (TPD p106)."},
-        {"q": "Capsular matrix gives?", "a": "Translation (TPD p106)."},
-        {"q": "Neurocranial capsule lies between?", "a": "Skin and dura mater (TPD p106)."}
+        {"q": "Periosteal matrix gives?", "a": "Transformation (TPD4 p144)."},
+        {"q": "Capsular matrix gives?", "a": "Translation (TPD4 p144)."},
+        {"q": "Neurocranial capsule lies between?", "a": "Skin and dura mater (TPD4 p144)."}
     ],
     "growth_ch11_limborgh_cybernetics": [
-        {"q": "Hormones are which factor?", "a": "General epigenetic (TPD p107)."},
-        {"q": "Gain?", "a": "Output divided by input (TPD p108)."},
+        {"q": "Hormones are which factor?", "a": "General epigenetic (TPD4 p145)."},
+        {"q": "Gain?", "a": "Output divided by input (TPD4 p146)."},
         {"q": "Theory behind functional appliances?", "a": "Petrovic's cybernetics (TOP p78)."}
     ],
     "growth_ch10_motor_milestones": [

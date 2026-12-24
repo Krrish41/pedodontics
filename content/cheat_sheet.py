@@ -1114,18 +1114,19 @@ CHAPTERS = [
                 "title": "48. Master Matrix: Theories of Growth (Chapter 11)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Growth, development** | Todd: increase in size; increase in complexity | TPD p104 |
+| **Growth, development** | Todd: increase in size; increase in complexity | TPD4 p142 |
 | **Bone, cartilage** | Bone by apposition only; cartilage also interstitially | TOP p75 |
 | **Drift, displacement** | Migration by remodelling; movement of the whole bone | TOP p75 |
-| **Enlow's V** | Deposition inside, resorption outside, moves to the wide end | TPD p108 |
-| **Counterparts** | Nasomaxilla: anterior cranial fossa; tuberosity: lingual tuberosity | TPD p108 |
-| **Genetic** | Brodie 1941 | TPD p105 |
-| **Nasal septum** | Scott 1953; septum grows in culture, condyle does not | TPD p105 |
-| **Sutural** | Sicher 1955; fails on transplantation and in cleft palate | TPD p106 |
-| **Functional matrix** | Moss 1962; periosteal: transformation; capsular: translation | TPD p106 |
-| **Multifactorial** | Van Limborgh 1970; intrinsic, 2 epigenetic, 2 environmental | TPD p107 |
-| **Cybernetics** | Petrovic 1974; command, comparator, gain; functional appliances | TPD p108; TOP p78 |
-| **Neurotrophism** | Behrents, Moss 1976; epithelial, visceral, muscular | TPD p108 |"""
+| **Enlow's V** | Deposition inside, resorption outside, moves to the wide end | TPD4 p146 |
+| **Counterparts** | Nasomaxilla: anterior cranial fossa; tuberosity: lingual tuberosity | TPD4 p146 |
+| **Bone remodeling** | Brash 1930; surface apposition only; Hunterian growth of the jaws | TPD4 p143 |
+| **Genetic** | Brodie 1940 (TPD: 1941) | TPD4 p143 |
+| **Nasal septum** | Scott 1950 (TPD: 1953); septum grows in culture, condyle does not | TPD4 p144 |
+| **Sutural** | Sicher and Weinmann 1941 (TPD: Sicher 1955); fails on transplantation and in cleft palate | TPD4 p143 |
+| **Functional matrix** | Moss 1962; periosteal: transformation; capsular: translation. Revisited 1997: mechanoperception, genome | TPD4 p144-147 |
+| **Multifactorial** | Van Limborgh 1970; intrinsic, 2 epigenetic, 2 environmental | TPD4 p145 |
+| **Cybernetics** | Petrovic 1974; command, comparator, gain; functional appliances | TPD4 p145-146; TOP p78 |
+| **Neurotrophism** | Behrents, Moss 1976; epithelial, visceral, muscular | TPD4 p146 |"""
             },
             {
                 "title": "49. Master Matrix: Prenatal and Postnatal Head and Face (Chapter 12)",

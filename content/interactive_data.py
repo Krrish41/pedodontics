@@ -2415,11 +2415,12 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch11_theories": {
-        "title": "Growth Theory Explorer (TPD p105-108)",
+        "title": "Growth Theory Explorer (TPD4 p143-146)",
         "types": [
-            {"name": "Genetic", "badge": "Brodie 1941", "hemodynamics": "Genes", "summary": "Class III predisposition is polygenic."},
-            {"name": "Cartilaginous", "badge": "Scott 1953", "hemodynamics": "Nasal Septum", "summary": "Pushes the midface downward and forward."},
-            {"name": "Sutural", "badge": "Sicher 1955", "hemodynamics": "Connective Tissue", "summary": "Fails on transplantation."},
+            {"name": "Bone Remodeling", "badge": "Brash 1930", "hemodynamics": "Bone Surfaces", "summary": "Cannot explain sutures or condyle."},
+            {"name": "Genetic", "badge": "Brodie 1940", "hemodynamics": "Genes", "summary": "Genes control all growth."},
+            {"name": "Cartilaginous", "badge": "Scott 1950", "hemodynamics": "Nasal Septum", "summary": "Pushes the midface downward and forward."},
+            {"name": "Sutural", "badge": "Sicher 1941", "hemodynamics": "Connective Tissue", "summary": "Fails on transplantation."},
             {"name": "Functional Matrix", "badge": "Moss 1962", "hemodynamics": "Soft Tissue", "summary": "Bone responds secondarily."},
             {"name": "Multifactorial", "badge": "Van Limborgh 1970", "hemodynamics": "Five Factors", "summary": "Genome and environment."},
             {"name": "Cybernetics", "badge": "Petrovic 1974", "hemodynamics": "Feedback", "summary": "Explains functional appliances."},
@@ -2427,7 +2428,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch11_matrix": {
-        "title": "Functional Matrix Explorer (TPD p106)",
+        "title": "Functional Matrix Explorer (TPD4 p144-145)",
         "types": [
             {"name": "Periosteal Matrix", "badge": "Direct, Active", "hemodynamics": "Transformation", "summary": "Nonskeletal units next to bone."},
             {"name": "Neurocranial Capsule", "badge": "Skin to Dura", "hemodynamics": "Translation", "summary": "Expands with the brain."},
@@ -2437,7 +2438,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch11_limborgh": {
-        "title": "Van Limborgh Factor Explorer (TPD p107)",
+        "title": "Van Limborgh Factor Explorer (TPD4 p145)",
         "types": [
             {"name": "Intrinsic Genetic", "badge": "Local", "hemodynamics": "Skeletal Unit", "summary": "Genes of the bone itself."},
             {"name": "Local Epigenetic", "badge": "Adjacent", "hemodynamics": "Brain, Eyes", "summary": "Genetic control from neighbors."},
@@ -2447,7 +2448,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch11_enlow": {
-        "title": "Enlow Counterpart Explorer (TPD p108)",
+        "title": "Enlow Counterpart Explorer (TPD4 p146)",
         "types": [
             {"name": "Nasomaxillary Complex", "badge": "Counterpart", "hemodynamics": "Anterior Cranial Fossa", "summary": "Grow in relation."},
             {"name": "Maxillary Arch", "badge": "Counterpart", "hemodynamics": "Mandibular Arch", "summary": "Arch to arch."},
@@ -6054,21 +6055,21 @@ SPOTTER_HOTSPOTS = [
         "title": "Plus Inside, Minus Outside",
         "clue": "A diagram shows two V shapes with plus signs on the inner side and minus signs on the outer side.",
         "diagnosis": "Enlow's expanding V principle.",
-        "viva_pearl": "Bone moves toward the wide end (TPD p108)."
+        "viva_pearl": "Bone moves toward the wide end (TPD4 p146)."
     },
     {
         "id": "spot_ch11_cleft",
         "title": "Growth without a Suture",
         "clue": "A child with an untreated cleft palate shows forward growth of the midface.",
         "diagnosis": "Evidence against the sutural dominance theory.",
-        "viva_pearl": "Sutures are growth sites only (TPD p106)."
+        "viva_pearl": "Sutures are growth sites only (TPD4 p143)."
     },
     {
         "id": "spot_ch11_orbit",
         "title": "Small Eye, Small Orbit",
         "clue": "The orbit of a child with a congenitally small eye is also small.",
         "diagnosis": "Supports the functional matrix concept.",
-        "viva_pearl": "Bone responds to soft tissue (TPD p107)."
+        "viva_pearl": "Bone responds to soft tissue (TPD4 p145)."
     },
     {
         "id": "spot_ch11_stairs",
@@ -8383,7 +8384,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch11_growth_development",
-        "title": "Growth versus Development (TPD p104)",
+        "title": "Growth versus Development (TPD4 p142)",
         "table": [
             ["Todd", "Growth: increase in size", "Development: increase in complexity"],
             ["Nature", "Growth: quantitative", "Development: differentiation"]
@@ -8391,7 +8392,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch11_matrices",
-        "title": "Periosteal versus Capsular Matrix (TPD p106)",
+        "title": "Periosteal versus Capsular Matrix (TPD4 p144)",
         "table": [
             ["Action", "Periosteal: direct, active", "Capsular: indirect, passive"],
             ["Result", "Periosteal: transformation", "Capsular: translation"]
@@ -8407,7 +8408,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch11_septum_condyle",
-        "title": "Nasal Septum versus Condylar Cartilage (TPD p105)",
+        "title": "Nasal Septum versus Condylar Cartilage (TPD4 p144)",
         "table": [
             ["In culture", "Septum: grows", "Condyle: does not grow"],
             ["Status", "Septum: innate potential", "Condyle: growth site"]
