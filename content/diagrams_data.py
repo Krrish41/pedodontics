@@ -3687,7 +3687,7 @@ def _svg_ch50_molars():
 
 
 def _svg_ch51_zones():
-    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="ZONES OF THE DENTAL PULP (TOP p336-337; TPD p616)")]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="ZONES OF THE DENTAL PULP (TOP p336-337; TPD4 p658)")]
     z = [(20, 130, "#a78b5a", "DENTIN", ["Unyielding", "wall"]), (150, 90, "#38bdf8", "ODONTOBLASTS", ["Predentin", "matrix"]), (240, 150, "#64748b", "ZONE OF WEIL", ["Cell free", "Free nerve endings"]), (390, 170, "#f59e0b", "CELL RICH ZONE", ["Reserve cells", "Fibroblasts"]), (560, 240, "#be123c", "CENTRAL PULP", ["Loose stroma", "Large nerves, vessels"])]
     for x, w, c, a, b in z:
         p.append(f'<rect x="{x}" y="78" width="{w}" height="180" fill="{c}" fill-opacity="0.38" stroke="{c}" stroke-width="1.5"/>')
@@ -3707,7 +3707,7 @@ def _svg_ch51_zones():
 
 
 def _svg_ch51_diseases():
-    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="COURSE OF PULP DISEASE (TPD p617-618; TOP p337-338)")]
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="COURSE OF PULP DISEASE (TPD4 p658-659; TOP p337-338)")]
     p.append(_box(20, 60, 190, 74, "#94a3b8", [("IRRITANT", "#fda4af", True), ("Bacterial, mechanical,", "#e2e8f0", False), ("thermal, chemical", "#e2e8f0", False)], 13))
     p.append(_box(270, 60, 220, 74, "#34d399", [("REVERSIBLE PULPITIS", "#6ee7b7", True), ("Sharp, stops at once", "#e2e8f0", False), ("Never spontaneous", "#e2e8f0", False)], 13))
     p.append(_box(560, 60, 240, 74, "#fbbf24", [("IRREVERSIBLE PULPITIS", "#fde68a", True), ("Lingers, spontaneous", "#e2e8f0", False), ("Worse on lying down", "#e2e8f0", False)], 13))
@@ -3731,7 +3731,7 @@ def _svg_ch51_diseases():
 
 
 def _svg_ch51_periapical():
-    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="SIX PERIAPICAL LESIONS (TPD p619-620)")]
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="SIX PERIAPICAL LESIONS (TPD4 p660-661)")]
     root = '<path d="M-26 0 H26 Q24 60 0 100 Q-24 60 -26 0 Z" fill="#d6b97b" stroke="#f1f5f9" stroke-width="2"/><path d="M-6 0 H6 L1 98 H-1 Z" fill="#475569"/>'
     lig = '<path d="M-31 0 Q-28 64 0 106 Q28 64 31 0" fill="none" stroke="{c}" stroke-width="{w}"/>'
     d = [("ACUTE APICAL PERIODONTITIS", lig.format(c="#fb7185", w=8), "", ["Percussion positive", "Ligament may be widened"], "#f43f5e"),
@@ -3749,7 +3749,7 @@ def _svg_ch51_periapical():
 
 
 def _svg_ch51_diagnosis():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="FROM PAIN TO DIAGNOSIS (TPD p620-621; TOP p338-339)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="FROM PAIN TO DIAGNOSIS (TPD4 p661-662; TOP p338-339)")]
     p.append(_box(310, 52, 200, 44, "#f43f5e", [("PAIN IN A TOOTH", "#fda4af", True)], 14))
     p.append('<path d="M410 96 V112 M210 112 H610" stroke="#94a3b8" stroke-width="2" fill="none"/>' + _arrow(210, 112, 210, 130) + _arrow(610, 112, 610, 130))
     p.append(_box(90, 130, 240, 50, "#38bdf8", [("PROVOKED", "#7dd3fc", True), ("Hot, cold, sweet, touch", "#e2e8f0", False)], 13))
@@ -14012,24 +14012,24 @@ FLASHCARDS = {
         {"q": "Test that works with an open apex?", "a": "Carbon dioxide snow (TPD p630)."}
     ],
     "pulp_ch51_pulp_features": [
-        {"q": "Life of a primary pulp?", "a": "8.3 years on average (TPD p616)."},
+        {"q": "Life of a primary pulp?", "a": "8.3 years on average (TPD4 p658)."},
         {"q": "Intrapulpal pressure?", "a": "10 mm Hg (TOP p336)."},
         {"q": "Zone of Weil?", "a": "Cell free zone under the odontoblasts (TOP p336)."}
     ],
     "pulp_ch51_pulp_diseases": [
-        {"q": "Two signs of irreversible pulpitis?", "a": "Lingering and spontaneous pain (TPD p617)."},
-        {"q": "Pink tooth?", "a": "Internal resorption (TPD p618)."},
-        {"q": "Localized pulp calcification?", "a": "Pulp stones (TPD p618)."}
+        {"q": "Two signs of irreversible pulpitis?", "a": "Lingering and spontaneous pain (TPD4 p658-659)."},
+        {"q": "Pink tooth?", "a": "Internal resorption (TPD4 p659)."},
+        {"q": "Localized pulp calcification?", "a": "Pulp stones (TPD4 p659)."}
     ],
     "pulp_ch51_periapical_lesions": [
-        {"q": "Hallmark of acute apical periodontitis?", "a": "Percussion sensitivity (TPD p619)."},
-        {"q": "Radiopaque periapical lesion?", "a": "Condensing osteitis (TPD p620)."},
-        {"q": "Treatment of a sinus tract?", "a": "None special; treat the tooth (TPD p619)."}
+        {"q": "Hallmark of acute apical periodontitis?", "a": "Percussion sensitivity (TPD4 p660)."},
+        {"q": "Radiopaque periapical lesion?", "a": "Condensing osteitis (TPD4 p660)."},
+        {"q": "Treatment of a sinus tract?", "a": "None special; treat the tooth (TPD4 p660)."}
     ],
     "pulp_ch51_diagnosis": [
-        {"q": "Three C's?", "a": "Color, contour, consistency (TPD p621)."},
-        {"q": "Grade 3 mobility?", "a": "Over 2 mm and vertical (TPD p621)."},
-        {"q": "Deep red blood at exposure?", "a": "Inflammation in the canals (TPD p621)."}
+        {"q": "Three C's?", "a": "Color, contour, consistency (TPD4 p662)."},
+        {"q": "Grade 3 mobility?", "a": "Over 2 mm and vertical (TPD4 p662)."},
+        {"q": "Deep red blood at exposure?", "a": "Inflammation in the canals (TPD4 p662)."}
     ],
     "pulp_ch50_general_anterior": [
         {"q": "When are primary roots complete?", "a": "16 to 20 months after eruption (TPD4 p651)."},

@@ -3350,7 +3350,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch51_pulp_diseases": {
-        "title": "Pulp Disease Explorer (TPD p617-618; TOP p337-338)",
+        "title": "Pulp Disease Explorer (TPD4 p658-659; TOP p337-338)",
         "types": [
             {"name": "Reversible Pulpitis", "badge": "Heals", "hemodynamics": "Pain Stops at Once", "summary": "Remove the irritant."},
             {"name": "Irreversible Pulpitis", "badge": "Beyond Repair", "hemodynamics": "Lingering Pain", "summary": "Endodontic therapy or extraction."},
@@ -3361,19 +3361,19 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch51_periapical_lesions": {
-        "title": "Periapical Lesion Explorer (TPD p619-620)",
+        "title": "Periapical Lesion Explorer (TPD4 p660-661)",
         "types": [
             {"name": "Acute Apical Periodontitis", "badge": "Percussion", "hemodynamics": "Pain on Biting", "summary": "Vitality may or may not be present."},
             {"name": "Acute Abscess", "badge": "Pus", "hemodynamics": "Rapid Onset", "summary": "Drain and treat the canal."},
             {"name": "Chronic Abscess", "badge": "Sinus Tract", "hemodynamics": "Painless", "summary": "Found on a routine radiograph."},
             {"name": "Recrudescent Abscess", "badge": "Acute on Chronic", "hemodynamics": "Elevated Tooth", "summary": "Well defined radiolucency."},
             {"name": "Condensing Osteitis", "badge": "Radiopaque", "hemodynamics": "Low-Grade Irritation", "summary": "Resolves after endodontic therapy."},
-            {"name": "Granuloma", "badge": "Granulation Tissue", "hemodynamics": "Lamina Dura Lost", "summary": "Root canal therapy."},
-            {"name": "Radicular Cyst", "badge": "Epithelium Lined", "hemodynamics": "Thin Radiopaque Border", "summary": "Surgery only if root canal treatment fails."}
+            {"name": "Granuloma", "badge": "Granulation Tissue", "hemodynamics": "Lamina Dura Lost", "summary": "Pulp or endodontic therapy."},
+            {"name": "Radicular Cyst", "badge": "Epithelium Lined", "hemodynamics": "Thin Radiopaque Border", "summary": "Recall for regression; surgery if there is none."}
         ]
     },
     "pulp_ch51_diagnosis": {
-        "title": "Pain Type Explorer (TPD p620-621)",
+        "title": "Pain Type Explorer (TPD4 p661)",
         "types": [
             {"name": "Momentary", "badge": "Coronal Pulp", "hemodynamics": "Stops with Stimulus", "summary": "Limited pathosis."},
             {"name": "Persistent", "badge": "Radicular Pulp", "hemodynamics": "Thermal", "summary": "Widespread inflammation."},
@@ -6328,21 +6328,21 @@ SPOTTER_HOTSPOTS = [
         "title": "Red Mass in an Open Molar",
         "clue": "A firm, painless red mass fills the open crown of a young molar; lifting it with a spoon excavator shows a stalk going into the chamber.",
         "diagnosis": "Chronic hyperplastic pulpitis (pulp polyp).",
-        "viva_pearl": "Differentiate from pyogenic granuloma of the gingiva by the pedicle (TPD p618)."
+        "viva_pearl": "Differentiate from pyogenic granuloma of the gingiva by the pedicle (TPD4 p659)."
     },
     {
         "id": "spot_ch51_pink",
         "title": "Pink Crown",
         "clue": "A symptomless incisor with a history of impact shows a pink area through its enamel.",
         "diagnosis": "Internal resorption (pink tooth).",
-        "viva_pearl": "Endodontic therapy arrests it (TPD p618)."
+        "viva_pearl": "Endodontic therapy arrests it (TPD4 p659)."
     },
     {
         "id": "spot_ch51_opaque",
         "title": "White Bone at the Apex",
         "clue": "A radiograph shows increased radiodensity around the root of a heavily restored molar.",
         "diagnosis": "Focal sclerosing osteomyelitis (condensing osteitis).",
-        "viva_pearl": "It resolves after endodontic therapy when the pulp has irreversible pulpitis (TPD p620)."
+        "viva_pearl": "It resolves gradually after endodontic therapy (TPD4 p661)."
     },
     {
         "id": "spot_ch50_canine",
@@ -8679,7 +8679,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch51_pulpitis",
-        "title": "Reversible versus Irreversible Pulpitis (TPD p617; TOP p338)",
+        "title": "Reversible versus Irreversible Pulpitis (TPD4 p658-659; TOP p338)",
         "table": [
             ["Pain", "Reversible: stops at once", "Irreversible: lingers"],
             ["Spontaneous", "Reversible: never", "Irreversible: often"],
@@ -8688,7 +8688,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch51_granuloma_cyst",
-        "title": "Granuloma versus Radicular Cyst (TPD p620)",
+        "title": "Granuloma versus Radicular Cyst (TPD4 p661)",
         "table": [
             ["Content", "Granuloma: granulation tissue", "Cyst: epithelium lined cavity"],
             ["Border", "Granuloma: lamina dura lost", "Cyst: thin radiopaque border"],

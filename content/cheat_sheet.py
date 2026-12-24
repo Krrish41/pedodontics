@@ -773,21 +773,22 @@ CHAPTERS = [
                 "title": "31. Master Matrix: Pulp and Periapical Diseases (Chapter 51)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Primary pulp life** | 8.3 years: growth 1, maturation 3, regression 3 to 6 | TPD p616 |
-| **Apical foramen** | 0.4 mm maxillary, 0.3 mm mandibular anteriors | TPD p616 |
+| **Primary pulp life** | 8.3 years: growth 1, maturation 3, regression 3 to 6 | TPD4 p658 |
+| **Apical foramen** | 0.4 mm maxillary, 0.3 mm mandibular anteriors | TPD4 p657 |
+| **Accessory roots** | Hertwig sheath splits (two similar roots) or folds (independent root): Ahmed and Abbott | TPD4 p657 |
 | **Intrapulpal pressure** | 10 mm Hg | TOP p336 |
 | **Zone of Weil** | Cell free, sub-dentinoblastic | TOP p336 |
 | **Pulp disease classes** | Hyperemia, pulpitis, degeneration, necrosis | TOP p337 |
-| **Reversible pulpitis** | Short, sharp, never spontaneous; remove the cause | TPD p617 |
-| **Irreversible pulpitis** | Lingers minutes to hours, spontaneous, worse lying down | TPD p617 |
-| **Pulp polyp** | Young pulp, open cavity; see the pedicle with a spoon excavator | TPD p618 |
-| **Pink tooth** | Internal resorption; pulp removal arrests it | TPD p618 |
-| **Acute apical periodontitis** | Percussion is the hallmark | TPD p619 |
-| **Recrudescent abscess** | Acute on chronic; well defined radiolucency | TPD p619 |
-| **Condensing osteitis** | Radiopaque; low-grade irritation | TPD p620 |
-| **Radicular cyst** | Rests of Malassez; thin radiopaque border | TPD p620 |
-| **Mobility** | Below 0.2, 0.2 to 1, 1 to 2, over 2 mm with vertical | TPD p621 |
-| **Exposure bleeding** | Light red: coronal; deep red: into the canals | TPD p621 |"""
+| **Reversible pulpitis** | Short, sharp, never spontaneous; remove the cause | TPD4 p658 |
+| **Irreversible pulpitis** | Lingers minutes to hours, spontaneous, worse lying down | TPD4 p658-659 |
+| **Pulp polyp** | Young pulp, open cavity; see the pedicle with a spoon excavator | TPD4 p659 |
+| **Pink tooth** | Internal resorption; pulp removal arrests it | TPD4 p659 |
+| **Acute apical periodontitis** | Percussion is the hallmark | TPD4 p660 |
+| **Recrudescent abscess** | Acute on chronic; after endodontic therapy or poor debridement; well defined radiolucency | TPD4 p660 |
+| **Condensing osteitis** | Radiopaque; low-grade irritation | TPD4 p660 |
+| **Radicular cyst** | Rests of Malassez; thin radiopaque border; endodontics with recall, surgery if no regression | TPD4 p661 |
+| **Mobility (Wyman, 1975)** | Below 0.2, 0.2 to 1, 1 to 2, over 2 mm with vertical | TPD4 p662 |
+| **Exposure bleeding** | Light red: coronal; deep red: into the canals | TPD4 p662 |"""
             },
             {
                 "title": "32. Master Matrix: Diagnostic Pulp Testing (Chapter 52)",
