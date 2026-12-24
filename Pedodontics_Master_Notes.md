@@ -100,356 +100,357 @@
 95. [Behaviour Management Techniques: Classification, Preappointment Modification, Communication and Tell-Show-Do](#behav_ch21_communication_tsd) - *Behaviour Management*
 96. [Behaviour Modification: Desensitization, Modeling, Behaviour Shaping, Contingency Management and Retraining](#behav_ch21_behaviour_modification) - *Behaviour Management*
 97. [Distraction, Coping, Audio Analgesia, Biofeedback, Humor and Hypnosis](#behav_ch21_distraction_coping_hypnosis) - *Behaviour Management*
-98. [Voice Control, Hand Over Mouth Exercise and Protective Stabilization](#behav_ch21_voice_control_home_restraint) - *Behaviour Management*
-99. [Conscious Sedation: Definitions, Objectives, Patient Selection and Clinical Guidelines](#behav_ch22_definitions_guidelines) - *Behaviour Management*
-100. [Routes of Conscious Sedation and Table of Oral, Intramuscular and Intravenous Agents](#behav_ch22_routes_sedation) - *Behaviour Management*
-101. [Nitrous Oxide-Oxygen Inhalation Sedation (Relative Analgesia)](#behav_ch22_nitrous_oxide) - *Behaviour Management*
-102. [Drugs Used for Conscious Sedation: Opioids, Benzodiazepines, Barbiturates, Chloral Hydrate, Propofol and Ketamine](#behav_ch22_sedative_drugs) - *Behaviour Management*
-103. [Reversal Agents and Complications of Moderate and Deep Sedation](#behav_ch22_reversal_complications) - *Behaviour Management*
-104. [General Anesthesia and Premedication for the Child Dental Patient](#behav_ch22_general_anesthesia) - *Behaviour Management*
-105. [The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations](#behav_ch23_dentally_handicapped_shcn) - *Behaviour Management*
-106. [Behavior Management of the Child with Mental Retardation and Cerebral Palsy](#behav_ch23_mental_retardation_cerebral_palsy) - *Behaviour Management*
-107. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
-108. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
-109. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
-110. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
-111. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
-112. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
-113. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
-114. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
-115. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
-116. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
-117. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
-118. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
-119. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
-120. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
-121. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
-122. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
-123. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
-124. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
-125. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
-126. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
-127. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
-128. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
-129. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
-130. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
-131. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
-132. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
-133. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
-134. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
-135. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
-136. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
-137. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
-138. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
-139. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
-140. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
-141. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
-142. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
-143. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
-144. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
-145. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
-146. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
-147. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
-148. [Silver Diamine Fluoride: History, Chemistry and Mechanism of Action](#prev_ch84_sdf_history_mechanism) - *Preventive Dentistry*
-149. [Silver Diamine Fluoride: Indications, Contraindications, Application, SMART and Products](#prev_ch84_sdf_clinical_use) - *Preventive Dentistry*
-150. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
-151. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
-152. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
-153. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
-154. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
-155. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
-156. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
-157. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
-158. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
-159. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
-160. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
-161. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
-162. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
-163. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
-164. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
-165. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
-166. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
-167. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
-168. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
-169. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
-170. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
-171. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
-172. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
-173. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
-174. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
-175. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
-176. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
-177. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
-178. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
-179. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
-180. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
-181. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
-182. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
-183. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
-184. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
-185. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
-186. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
-187. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
-188. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
-189. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
-190. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
-191. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
-192. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
-193. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
-194. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
-195. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
-196. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
-197. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
-198. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
-199. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
-200. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
-201. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
-202. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
-203. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
-204. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
-205. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
-206. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
-207. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
-208. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
-209. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
-210. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
-211. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
-212. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
-213. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
-214. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
-215. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
-216. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
-217. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
-218. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
-219. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
-220. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
-221. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
-222. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
-223. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
-224. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
-225. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
-226. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
-227. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
-228. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
-229. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
-230. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
-231. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
-232. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
-233. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
-234. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
-235. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
-236. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
-237. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
-238. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
-239. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
-240. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
-241. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
-242. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
-243. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
-244. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
-245. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
-246. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
-247. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
-248. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
-249. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
-250. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
-251. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
-252. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
-253. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
-254. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
-255. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
-256. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
-257. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
-258. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
-259. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
-260. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
-261. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
-262. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
-263. [Zirconia Crowns: History, Properties, Indications and Crown Systems](#resto_ch82_zirconia_material) - *Restorative Dentistry*
-264. [Zirconia Crowns: Tooth Preparation, Cementation, Modification and Limits](#resto_ch82_zirconia_technique) - *Restorative Dentistry*
-265. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
-266. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-267. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
-268. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
-269. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
-270. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
-271. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
-272. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
-273. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
-274. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-275. [Recent Developments in Pulp Testing](#pulp_ch52_recent_developments) - *Pulp Therapy*
-276. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-277. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-278. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-279. [Irrigation: Solutions, Syringes, Needles and Devices](#pulp_ch53_irrigation) - *Pulp Therapy*
-280. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-281. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-282. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-283. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-284. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-285. [Newer Pulpotomy Agents: Biodentine, Portland Cement, Calcium-Enriched Mixture, Platelet-Rich Plasma, Pulpotec and Natural Agents](#pulp_ch54_newer_pulpotomy_agents) - *Pulp Therapy*
-286. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-287. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-288. [Lesion Sterilization and Tissue Repair, and Newer Obturating Pastes](#pulp_ch55_lstr_newer_pastes) - *Pulp Therapy*
-289. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-290. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-291. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-292. [Rotary Files Made for Primary Teeth: Kedo, PrimePedo and Pro-AF-Baby](#pulp_ch56_pediatric_rotary_files) - *Pulp Therapy*
-293. [Revascularization and Pulp Regeneration: Concepts, Stem Cells, Scaffolds and Growth Factors](#pulp_ch83_concepts_triad) - *Pulp Therapy*
-294. [Revascularization: Case Selection, Two-Appointment Protocol and Follow-up](#pulp_ch83_clinical_protocol) - *Pulp Therapy*
-295. [Revascularization: Histology of the New Tissue, Problems, Merits and Limitations](#pulp_ch83_outcomes_problems) - *Pulp Therapy*
-296. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
-297. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
-298. [Gingivitis in Children: Stages and Types](#ging_ch58_stages_types) - *Gingiva and Periodontium*
-299. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
-300. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
-301. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
-302. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
-303. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
-304. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
-305. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
-306. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
-307. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
-308. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
-309. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
-310. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
-311. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
-312. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
-313. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
-314. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
-315. [Newer Injection Devices and Nonconventional Techniques for Pain Control](#surg_ch61_newer_devices) - *Oral Surgery and Trauma*
-316. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
-317. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
-318. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
-319. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
-320. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
-321. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-322. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-323. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-324. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-325. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-326. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-327. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-328. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
-329. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
-330. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
-331. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
-332. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
-333. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
-334. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-335. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-336. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-337. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-338. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
-339. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
-340. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
-341. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
-342. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
-343. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
-344. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
-345. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
-346. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
-347. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
-348. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
-349. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
-350. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
-351. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
-352. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
-353. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
-354. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
-355. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
-356. [Dental Care under General Anesthesia: Indications, ASA Status, Outpatient or Inpatient, Decision Making](#hosp_ch85_ga_decision) - *Hospital Dentistry and Drugs*
-357. [Full Mouth Rehabilitation under General Anesthesia: Step by Step and Operative Protocol](#hosp_ch85_ga_step_by_step) - *Hospital Dentistry and Drugs*
-358. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
-359. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
-360. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
-361. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
-362. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
-363. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
-364. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
-365. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
-366. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
-367. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
-368. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
-369. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
-370. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
-371. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
-372. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
-373. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
-374. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
-375. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
-376. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
-377. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
-378. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
-379. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
-380. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
-381. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
-382. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
-383. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
-384. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
-385. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
-386. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
-387. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
-388. [Presurgical Nasoalveolar Molding (PNAM): Deformity, History, Rationale, Objectives and Advantages](#special_ch86_pnam_rationale) - *Special Child*
-389. [PNAM Procedure: Preparation, Impression, Molding Plate, Taping and Activation](#special_ch86_pnam_plate_taping) - *Special Child*
-390. [PNAM Procedure: Nasal Stent, Bilateral Case, Follow-up, Complications and Modifications](#special_ch86_pnam_stent_followup) - *Special Child*
-391. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
-392. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
-393. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
-394. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
-395. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
-396. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
-397. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
-398. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
-399. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
-400. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
-401. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
-402. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
-403. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
-404. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
-405. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
-406. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
-407. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
-408. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
-409. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
-410. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
-411. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
-412. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
-413. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
-414. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
-415. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
-416. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
-417. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
-418. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
-419. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
-420. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
-421. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
-422. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
-423. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
-424. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
-425. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
-426. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
-427. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
-428. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
-429. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
-430. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
-431. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
-432. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
-433. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
-434. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
-435. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
-436. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
-437. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
-438. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
-439. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
-440. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
-441. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
-442. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
-443. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
-444. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
-445. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
-446. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
-447. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+98. [Newer Techniques: Ask-Tell-Ask, Tell-Play-Do, Signaling, Memory Restructuring and Relaxation](#behav_ch21_newer_techniques) - *Behaviour Management*
+99. [Voice Control, Hand Over Mouth Exercise and Protective Stabilization](#behav_ch21_voice_control_home_restraint) - *Behaviour Management*
+100. [Conscious Sedation: Definitions, Objectives, Patient Selection and Clinical Guidelines](#behav_ch22_definitions_guidelines) - *Behaviour Management*
+101. [Routes of Conscious Sedation and Table of Oral, Intramuscular and Intravenous Agents](#behav_ch22_routes_sedation) - *Behaviour Management*
+102. [Nitrous Oxide-Oxygen Inhalation Sedation (Relative Analgesia)](#behav_ch22_nitrous_oxide) - *Behaviour Management*
+103. [Drugs Used for Conscious Sedation: Opioids, Benzodiazepines, Barbiturates, Chloral Hydrate, Propofol and Ketamine](#behav_ch22_sedative_drugs) - *Behaviour Management*
+104. [Reversal Agents and Complications of Moderate and Deep Sedation](#behav_ch22_reversal_complications) - *Behaviour Management*
+105. [General Anesthesia and Premedication for the Child Dental Patient](#behav_ch22_general_anesthesia) - *Behaviour Management*
+106. [The Dentally Handicapped Child: Definition, Reasons for Neglect and AAPD Recommendations](#behav_ch23_dentally_handicapped_shcn) - *Behaviour Management*
+107. [Behavior Management of the Child with Mental Retardation and Cerebral Palsy](#behav_ch23_mental_retardation_cerebral_palsy) - *Behaviour Management*
+108. [Behavior Management of the Child with Autism, Visual Impairment and Hearing Loss](#behav_ch23_autism_vision_hearing) - *Behaviour Management*
+109. [Ephebodontics I: Definition, Dental Problems, Changes and Examination of the Adolescent](#behav_ch23_adolescent_changes) - *Behaviour Management*
+110. [Ephebodontics II: Psychology, Personality Types and Management of the Adolescent](#behav_ch23_adolescent_psychology) - *Behaviour Management*
+111. [Infant Oral Health Care: Rationale, Approach and Risk-Based Care](#prev_ch03_infant_oral_health_care) - *Preventive Dentistry*
+112. [Infant Feeding: Breast and Bottle Feeding, Weaning and Pacifiers](#prev_ch03_feeding_weaning_pacifiers) - *Preventive Dentistry*
+113. [Infant Oral Hygiene, Anticipatory Guidance and the Health Team](#prev_ch03_infant_hygiene_guidance) - *Preventive Dentistry*
+114. [Parent Counselling: Definition, Purpose and Prenatal to Toddler Guidance](#prev_ch03_parent_counselling) - *Preventive Dentistry*
+115. [Parent Education by Age: 3 Years to Adolescence and Injury Prevention](#prev_ch03_parent_education_by_age) - *Preventive Dentistry*
+116. [Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance](#prev_ch24_definitions_energy_rda) - *Preventive Dentistry*
+117. [Vitamins and Minerals: Functions, Sources, Deficiency and Oral Manifestations](#prev_ch24_vitamins_minerals) - *Preventive Dentistry*
+118. [Food Group Guides, Servings and the Daily Food Plan](#prev_ch24_food_groups_servings) - *Preventive Dentistry*
+119. [Food Guide Pyramid, My Plate and Dietary Goals](#prev_ch24_pyramid_myplate_goals) - *Preventive Dentistry*
+120. [Healthy Beverages, Sugar Limits and Snacks: AAPD Policy on Nutrition](#prev_ch24_aapd_beverages_sugar) - *Preventive Dentistry*
+121. [Diet and Dental Caries: Principles of Diet Management and Patient Selection](#prev_ch25_principles_diet_caries) - *Preventive Dentistry*
+122. [Food Diary, Sugar Exposures and the Dental Health Diet Score](#prev_ch25_diary_diet_score) - *Preventive Dentistry*
+123. [Diet Counseling Technique: Interview, Counseling Visit, Motivation and Follow-up](#prev_ch25_counseling_visit_motivation) - *Preventive Dentistry*
+124. [Pits and Fissures: Definitions, Morphology, Fissure Caries and History of Sealants](#prev_ch26_morphology_fissure_caries_history) - *Preventive Dentistry*
+125. [Types and Properties of Pit and Fissure Sealants, with Current Products](#prev_ch26_types_properties_products) - *Preventive Dentistry*
+126. [Sealant Case Selection: Indications, Treatment Alternatives and the Sealant Cycle](#prev_ch26_case_selection_sealant_cycle) - *Preventive Dentistry*
+127. [Acid Etching and Clinical Technique of Sealant Placement](#prev_ch26_acid_etching_technique) - *Preventive Dentistry*
+128. [Critical Issues in Sealant Use: Retention, Attitudes, Cost, Safety and Evidence](#prev_ch26_retention_cost_safety_evidence) - *Preventive Dentistry*
+129. [Dental Plaque, Methods of Plaque Control and Disclosing Agents](#prev_ch27_plaque_disclosing_agents) - *Preventive Dentistry*
+130. [Dentifrices: Composition, Functions and Therapeutic Types](#prev_ch27_dentifrices) - *Preventive Dentistry*
+131. [Toothbrush: Evolution, Design, ADA Specifications and Powered Brushes](#prev_ch27_toothbrush_powered) - *Preventive Dentistry*
+132. [Toothbrushing Techniques, Jenkins Concept and Tongue Cleansing](#prev_ch27_brushing_techniques) - *Preventive Dentistry*
+133. [Interdental Cleaning Aids and Oral Irrigation](#prev_ch27_interdental_irrigation) - *Preventive Dentistry*
+134. [Chemotherapeutic Plaque Control: Chlorhexidine and Other Agents](#prev_ch27_chemical_plaque_control) - *Preventive Dentistry*
+135. [Guidelines for Home Oral Hygiene from Infancy to Adolescence](#prev_ch27_home_hygiene_by_age) - *Preventive Dentistry*
+136. [Disabled Child: Personal Oral Hygiene Program, Caregiver Support and Positions for Home Care](#prev_ch28_poh_program_positions) - *Preventive Dentistry*
+137. [Disabled Child: Oral Hygiene Aids and Toothbrush Modifications](#prev_ch28_aids_brush_modifications) - *Preventive Dentistry*
+138. [Fluoride in the Environment and Foods, and the Metabolism of Fluoride](#prev_ch29_environment_foods_metabolism) - *Preventive Dentistry*
+139. [History of Fluorides, Shoe Leather Survey and Milestone Fluoridation Studies](#prev_ch29_history_milestone_studies) - *Preventive Dentistry*
+140. [Mechanism of Action of Fluoride](#prev_ch29_mechanism_of_action) - *Preventive Dentistry*
+141. [Community Water Fluoridation and School Water Fluoridation](#prev_ch29_water_school_fluoridation) - *Preventive Dentistry*
+142. [Salt, Milk and Sugar Fluoridation, Dietary Supplements and Prenatal Fluoride](#prev_ch29_salt_milk_supplements) - *Preventive Dentistry*
+143. [Professionally Applied Topical Fluorides: Sodium, Stannous and Acidulated Phosphate Fluoride](#prev_ch29_topical_naf_snf2_apf) - *Preventive Dentistry*
+144. [Fluoride Varnish, Foam, Silver Diamine Fluoride and Other Professional Methods](#prev_ch29_varnish_foam_sdf) - *Preventive Dentistry*
+145. [Self-Applied Fluorides (Dentifrices, Rinses, Floss) and Slow-Release Fluoride Devices](#prev_ch29_self_applied_slow_release) - *Preventive Dentistry*
+146. [Fluoride Toxicity, Dental Fluorosis, Fluorosis Indices and Skeletal Fluorosis](#prev_ch29_toxicity_fluorosis) - *Preventive Dentistry*
+147. [Defluoridation of Water and the Nalgonda Technique](#prev_ch29_defluoridation_nalgonda) - *Preventive Dentistry*
+148. [Methods on the Horizon in Caries Prevention, with the Caries Vaccine (TOP 6.6)](#prev_ch29_methods_horizon_vaccine) - *Preventive Dentistry*
+149. [Silver Diamine Fluoride: History, Chemistry and Mechanism of Action](#prev_ch84_sdf_history_mechanism) - *Preventive Dentistry*
+150. [Silver Diamine Fluoride: Indications, Contraindications, Application, SMART and Products](#prev_ch84_sdf_clinical_use) - *Preventive Dentistry*
+151. [Oral Habits: Definitions, Classification and Interplay](#ortho_ch30_habit_classification) - *Habits and Space Management*
+152. [Thumb Sucking: Classification, Theories, Etiology, Diagnosis and Effects](#ortho_ch30_thumb_sucking_etiology) - *Habits and Space Management*
+153. [Thumb Sucking: Prevention and Management, with the Pacifier Habit](#ortho_ch30_thumb_sucking_management) - *Habits and Space Management*
+154. [Tongue Thrusting: Definitions, Classification, Etiology, Features and Diagnosis](#ortho_ch30_tongue_thrusting) - *Habits and Space Management*
+155. [Tongue Thrusting: Management by Exercise, Appliance and Speech Therapy](#ortho_ch30_tongue_thrust_management) - *Habits and Space Management*
+156. [Mouth Breathing: Types, Adenoid Facies, Diagnostic Tests and Management](#ortho_ch30_mouth_breathing) - *Habits and Space Management*
+157. [Bruxism in Children: Types, Etiology, Features and Treatment](#ortho_ch30_bruxism) - *Habits and Space Management*
+158. [Lip Biting, Cheek Biting, Nail Biting and Self-Injurious Habits](#ortho_ch30_lip_nail_self_injurious) - *Habits and Space Management*
+159. [Cephalometrics: History, Technique and Methods of Analysis](#ortho_ch31_cephalometric_technique) - *Habits and Space Management*
+160. [Cephalometric Landmarks and Reference Planes](#ortho_ch31_landmarks_planes) - *Habits and Space Management*
+161. [Downs Analysis](#ortho_ch31_downs_analysis) - *Habits and Space Management*
+162. [Steiner Analysis, Tweed Triangle and Wits Appraisal](#ortho_ch31_steiner_tweed_wits) - *Habits and Space Management*
+163. [Incipient Malocclusion: Definition, Types and Essentials of Diagnosis](#ortho_ch32_incipient_diagnosis) - *Habits and Space Management*
+164. [Incipient Malocclusion: Problems by Stage of Development](#ortho_ch32_incipient_stages) - *Habits and Space Management*
+165. [Preventive Orthodontics: Procedures](#ortho_ch32_preventive_procedures) - *Habits and Space Management*
+166. [Early Intervention and Interceptive Orthodontics](#ortho_ch32_interceptive_procedures) - *Habits and Space Management*
+167. [Regaining Space and Managing Crowding](#ortho_ch32_space_crowding) - *Habits and Space Management*
+168. [Crossbite: Anterior and Posterior](#ortho_ch32_crossbite) - *Habits and Space Management*
+169. [Midline Diastema and Frenectomy](#ortho_ch32_midline_diastema) - *Habits and Space Management*
+170. [Myofunctional Appliances: Definition, Classification, Effects and Timing](#ortho_ch33_myofunctional_basics) - *Habits and Space Management*
+171. [Vestibular Screen, Lip Bumper and Pre-Orthodontic Trainer](#ortho_ch33_vestibular_screen_lip_bumper) - *Habits and Space Management*
+172. [Activator](#ortho_ch33_activator) - *Habits and Space Management*
+173. [Function Regulator (Frankel Appliance)](#ortho_ch33_function_regulator) - *Habits and Space Management*
+174. [Bionator](#ortho_ch33_bionator) - *Habits and Space Management*
+175. [Fixed Functional Appliances: Herbst and Jasper Jumper](#ortho_ch33_herbst_jasper) - *Habits and Space Management*
+176. [Twin Block Appliance](#ortho_ch33_twin_block) - *Habits and Space Management*
+177. [Headgear, Chin Cap, Pendulum and Horseshoe Appliances](#ortho_ch33_headgear_chincap_pendulum) - *Habits and Space Management*
+178. [Model Analysis: Definition, Types and Arch Width Indices (Pont, Linder Harth, Korkhaus)](#ortho_ch34_arch_width) - *Habits and Space Management*
+179. [Arch Perimeter, Carey's and Ashley Howe's Analyses](#ortho_ch34_carey_howe) - *Habits and Space Management*
+180. [Tooth Size Analyses: Bolton, Peck and Peck, Sanin-Savara](#ortho_ch34_tooth_size) - *Habits and Space Management*
+181. [Mixed Dentition Analyses: Huckaba, Hixon and Oldfather, Nance Carey, Tanaka-Johnston](#ortho_ch34_mixed_dentition) - *Habits and Space Management*
+182. [Moyer's Mixed Dentition Analysis with Probability Tables](#ortho_ch34_moyers) - *Habits and Space Management*
+183. [Total Space Analysis (Merrifield)](#ortho_ch34_total_space) - *Habits and Space Management*
+184. [Preventive and Interceptive Orthodontics](#ortho_ch35_preventive_interceptive) - *Habits and Space Management*
+185. [Space Loss after Premature Loss of Primary Teeth](#ortho_ch35_space_loss) - *Habits and Space Management*
+186. [Planning for Space Maintenance and Space Analysis](#ortho_ch35_space_planning) - *Habits and Space Management*
+187. [Space Maintainers: Definition, Classification and Choice by Tooth](#ortho_ch35_space_maintainer_classification) - *Habits and Space Management*
+188. [Band Construction, Welding and Soldering](#ortho_ch35_band_construction) - *Habits and Space Management*
+189. [Band and Loop Space Maintainer](#ortho_ch35_band_and_loop) - *Habits and Space Management*
+190. [Lingual Arch, Nance Palatal Arch and Transpalatal Arch](#ortho_ch35_arch_holding_appliances) - *Habits and Space Management*
+191. [Distal Shoe Space Maintainer](#ortho_ch35_distal_shoe) - *Habits and Space Management*
+192. [Functional, Anterior and Bonded Space Maintainers](#ortho_ch35_functional_anterior_bonded) - *Habits and Space Management*
+193. [Removable Space Maintainers](#ortho_ch35_removable_space_maintainers) - *Habits and Space Management*
+194. [Space Regainers](#ortho_ch35_space_regainers) - *Habits and Space Management*
+195. [Serial Extraction: Definition, History, Principles and Case Selection](#ortho_ch36_serial_extraction_basis) - *Habits and Space Management*
+196. [Serial Extraction: Stages and Methods](#ortho_ch36_serial_extraction_methods) - *Habits and Space Management*
+197. [Timely, Incisor and Wilkinson's Extractions](#ortho_ch36_timely_wilkinson_extraction) - *Habits and Space Management*
+198. [Removable Orthodontic Appliances: Definition, Types, Requirements and Parts](#ortho_ch37_removable_basics) - *Habits and Space Management*
+199. [Clasps: Definition, Requirements and Types](#ortho_ch37_clasps) - *Habits and Space Management*
+200. [Adam's Clasp and its Modifications](#ortho_ch37_adams_clasp) - *Habits and Space Management*
+201. [Springs and Canine Retractors](#ortho_ch37_springs_retractors) - *Habits and Space Management*
+202. [Labial Bows: Types and Uses](#ortho_ch37_labial_bow) - *Habits and Space Management*
+203. [Hawley's Appliance](#ortho_ch37_hawley) - *Habits and Space Management*
+204. [Vestibular (Oral) Screen in Mouth Breathing](#ortho_ch37_oral_screen) - *Habits and Space Management*
+205. [Dental Caries: Definitions and Classification](#caries_ch38_definition_classification) - *Dental Caries*
+206. [Epidemiology of Dental Caries and the Global Decline](#caries_ch38_epidemiology_decline) - *Dental Caries*
+207. [Theories of Dental Caries](#caries_ch38_theories) - *Dental Caries*
+208. [Current Concept of Dental Caries and the Stephan Curve](#caries_ch38_current_concept_stephan) - *Dental Caries*
+209. [Histopathology of Enamel and Dentinal Caries](#caries_ch38_histopathology) - *Dental Caries*
+210. [Saliva and Dental Caries](#caries_ch38_saliva) - *Dental Caries*
+211. [Diet and Dental Caries: Constituents and Landmark Studies](#caries_ch38_diet_studies) - *Dental Caries*
+212. [Food Sugar Substitutes](#caries_ch38_sugar_substitutes) - *Dental Caries*
+213. [Caries Vaccine and Replacement Therapy](#caries_ch38_vaccine_replacement) - *Dental Caries*
+214. [Etiology and Risk Factors of Dental Caries](#caries_ch39_etiology_risk_factors) - *Dental Caries*
+215. [Caries Risk Assessment: Definitions, Uses and the High Risk Child](#caries_ch39_risk_definitions_high_risk) - *Dental Caries*
+216. [Microbial Tests: Mutans Streptococci and Lactobacilli](#caries_ch39_microbial_tests) - *Dental Caries*
+217. [Caries Activity Tests and Salivary Buffer Capacity](#caries_ch39_activity_tests_buffer) - *Dental Caries*
+218. [Cariogram](#caries_ch39_cariogram) - *Dental Caries*
+219. [Caries-Risk Assessment Tool (CAT) and AAPD Care Pathways](#caries_ch39_cat_aapd_pathways) - *Dental Caries*
+220. [Diagnostic Aids in Caries: Classification and Conventional Methods](#caries_ch40_classification_conventional) - *Dental Caries*
+221. [Advanced Radiographic Methods in Caries Diagnosis](#caries_ch40_advanced_radiography) - *Dental Caries*
+222. [Light, Laser and Fluorescence Methods of Caries Diagnosis](#caries_ch40_light_laser_fluorescence) - *Dental Caries*
+223. [Electrical, Ultrasonic and Other Methods of Caries Diagnosis](#caries_ch40_electrical_ultrasonic_other) - *Dental Caries*
+224. [Early Childhood Caries: Definitions, Classification and Stages](#caries_ch41_definition_classification_stages) - *Dental Caries*
+225. [Primary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_primary_risk_factors) - *Dental Caries*
+226. [Secondary Etiological Risk Factors of Early Childhood Caries](#caries_ch41_secondary_risk_factors) - *Dental Caries*
+227. [Prevention of Early Childhood Caries](#caries_ch41_prevention_barriers) - *Dental Caries*
+228. [Management of Nursing Caries and Early Childhood Caries](#caries_ch41_management) - *Dental Caries*
+229. [Rampant Caries: Definition and Clinical Features](#caries_ch42_definition_clinical_features) - *Dental Caries*
+230. [Rampant Caries: Treatment and Prevention](#caries_ch42_treatment_prevention) - *Dental Caries*
+231. [Chemomechanical Caries Removal: Principle and Caridex](#caries_ch43_principle_caridex) - *Dental Caries*
+232. [Carisolv: Composition, Action, Instruments and Procedure](#caries_ch43_carisolv) - *Dental Caries*
+233. [Papain Gel (Papacarie)](#caries_ch43_papain_gel) - *Dental Caries*
+234. [Pediatric Operative Dentistry: Importance of Primary Teeth and Differences from Permanent Teeth](#resto_ch44_primary_permanent_differences) - *Restorative Dentistry*
+235. [Classification of Cavity Preparation: Black, Simon, Finn, Charbeneu, Sturdevant, Baume, Mount and Hume](#resto_ch44_cavity_classification) - *Restorative Dentistry*
+236. [Principles of Cavity Preparation: Black's Steps, Recent Concept and Protection of the Pulp](#resto_ch44_cavity_principles) - *Restorative Dentistry*
+237. [Modifications of Cavity Preparation in Primary Teeth and Young Permanent First Molars](#resto_ch44_primary_modifications) - *Restorative Dentistry*
+238. [Isolation in Children: Rubber Dam and Other Aids](#resto_ch44_rubber_dam) - *Restorative Dentistry*
+239. [Matrices and Wedges in Pediatric Restorative Dentistry](#resto_ch44_matrix_wedges) - *Restorative Dentistry*
+240. [Air Abrasion: Microabrasion and Kinetic Cavity Preparation](#resto_ch44_air_abrasion) - *Restorative Dentistry*
+241. [Silver Amalgam in Children: Classification, Composition, Properties and Manipulation](#resto_ch45_silver_amalgam) - *Restorative Dentistry*
+242. [Mercury Toxicity and Hygiene, Marginal Sealing and Bonded Amalgam Restoration](#resto_ch45_mercury_bonded_amalgam) - *Restorative Dentistry*
+243. [Composite Resins: History, Constituents, Classification and Types](#resto_ch45_composite_types) - *Restorative Dentistry*
+244. [Composite Resins: Properties, Etching, Dentin Bonding, Curing and Clinical Use](#resto_ch45_composite_technique) - *Restorative Dentistry*
+245. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
+246. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
+247. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
+248. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
+249. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
+250. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
+251. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
+252. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
+253. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
+254. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
+255. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
+256. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
+257. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
+258. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
+259. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
+260. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
+261. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
+262. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
+263. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
+264. [Zirconia Crowns: History, Properties, Indications and Crown Systems](#resto_ch82_zirconia_material) - *Restorative Dentistry*
+265. [Zirconia Crowns: Tooth Preparation, Cementation, Modification and Limits](#resto_ch82_zirconia_technique) - *Restorative Dentistry*
+266. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
+267. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
+268. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+269. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+270. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+271. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+272. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
+273. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
+274. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
+275. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
+276. [Recent Developments in Pulp Testing](#pulp_ch52_recent_developments) - *Pulp Therapy*
+277. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+278. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+279. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+280. [Irrigation: Solutions, Syringes, Needles and Devices](#pulp_ch53_irrigation) - *Pulp Therapy*
+281. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+282. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+283. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+284. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+285. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+286. [Newer Pulpotomy Agents: Biodentine, Portland Cement, Calcium-Enriched Mixture, Platelet-Rich Plasma, Pulpotec and Natural Agents](#pulp_ch54_newer_pulpotomy_agents) - *Pulp Therapy*
+287. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+288. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+289. [Lesion Sterilization and Tissue Repair, and Newer Obturating Pastes](#pulp_ch55_lstr_newer_pastes) - *Pulp Therapy*
+290. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+291. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+292. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+293. [Rotary Files Made for Primary Teeth: Kedo, PrimePedo and Pro-AF-Baby](#pulp_ch56_pediatric_rotary_files) - *Pulp Therapy*
+294. [Revascularization and Pulp Regeneration: Concepts, Stem Cells, Scaffolds and Growth Factors](#pulp_ch83_concepts_triad) - *Pulp Therapy*
+295. [Revascularization: Case Selection, Two-Appointment Protocol and Follow-up](#pulp_ch83_clinical_protocol) - *Pulp Therapy*
+296. [Revascularization: Histology of the New Tissue, Problems, Merits and Limitations](#pulp_ch83_outcomes_problems) - *Pulp Therapy*
+297. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
+298. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
+299. [Gingivitis in Children: Stages and Types](#ging_ch58_stages_types) - *Gingiva and Periodontium*
+300. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
+301. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
+302. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
+303. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
+304. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
+305. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
+306. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
+307. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
+308. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
+309. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
+310. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
+311. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
+312. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
+313. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
+314. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
+315. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
+316. [Newer Injection Devices and Nonconventional Techniques for Pain Control](#surg_ch61_newer_devices) - *Oral Surgery and Trauma*
+317. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
+318. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
+319. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
+320. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
+321. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
+322. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+323. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+324. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+325. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+326. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+327. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+328. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+329. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
+330. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
+331. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
+332. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
+333. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
+334. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
+335. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+336. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+337. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+338. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+339. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
+340. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
+341. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
+342. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
+343. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
+344. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
+345. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
+346. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
+347. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
+348. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
+349. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
+350. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
+351. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
+352. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
+353. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
+354. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
+355. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
+356. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
+357. [Dental Care under General Anesthesia: Indications, ASA Status, Outpatient or Inpatient, Decision Making](#hosp_ch85_ga_decision) - *Hospital Dentistry and Drugs*
+358. [Full Mouth Rehabilitation under General Anesthesia: Step by Step and Operative Protocol](#hosp_ch85_ga_step_by_step) - *Hospital Dentistry and Drugs*
+359. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
+360. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
+361. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
+362. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
+363. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
+364. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
+365. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
+366. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
+367. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
+368. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
+369. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
+370. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
+371. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
+372. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
+373. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
+374. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
+375. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
+376. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
+377. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
+378. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
+379. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
+380. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
+381. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
+382. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
+383. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
+384. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
+385. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
+386. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
+387. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
+388. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
+389. [Presurgical Nasoalveolar Molding (PNAM): Deformity, History, Rationale, Objectives and Advantages](#special_ch86_pnam_rationale) - *Special Child*
+390. [PNAM Procedure: Preparation, Impression, Molding Plate, Taping and Activation](#special_ch86_pnam_plate_taping) - *Special Child*
+391. [PNAM Procedure: Nasal Stent, Bilateral Case, Follow-up, Complications and Modifications](#special_ch86_pnam_stent_followup) - *Special Child*
+392. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
+393. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
+394. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
+395. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
+396. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
+397. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
+398. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
+399. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
+400. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
+401. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
+402. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
+403. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
+404. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
+405. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
+406. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
+407. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
+408. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
+409. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
+410. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
+411. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
+412. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
+413. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
+414. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
+415. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
+416. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
+417. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
+418. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
+419. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
+420. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
+421. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
+422. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
+423. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
+424. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
+425. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
+426. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
+427. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
+428. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
+429. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
+430. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
+431. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
+432. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
+433. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
+434. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
+435. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
+436. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
+437. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
+438. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
+439. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
+440. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
+441. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
+442. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
+443. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
+444. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
+445. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
+446. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
+447. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
+448. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -15690,12 +15691,12 @@ Draw the **five faces** of the facial image scale scored 5 to 1 (unhappy to happ
 **Category:** Behaviour Management | **Standard:** Short Note Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Behavior is any activity that can be observed, recorded and measured (TPD p214).
-- Behavior management (Wright, 1975): the means by which the dental health team effectively and efficiently performs treatment for a child and at the same time instils a positive dental attitude (TPD p215; TOP p153).
-- Behavior modification (Eysenck, 1964): the attempt to alter human behavior and emotion in a beneficial manner according to the laws of modern learning theory (TPD p215).
-- Objectives of behavior management: Snowder, 1980 - communication, confidence, positive aspect of preventive care, relaxing environment (TPD p215).
-- Attention span: 2 years 1-5 min; 3 years 4-8 min; 4 years 8-12 min; 5 years 12-28 min (TPD p215-216).
-- Vocabulary: 2 years 5-200 words; 3 years 800-900; 4 years about 1500; 5 years about 2200 (TPD p215-216).
+- Behavior is any activity that can be observed, recorded and measured (TPD4 p247).
+- Behavior management (Wright, 1975): the means by which the dental health team effectively and efficiently performs treatment for a child and at the same time instils a positive dental attitude (TPD4 p247; TOP p153).
+- Behavior modification (Eysenck, 1964): the attempt to alter human behavior and emotion in a beneficial manner according to the laws of modern learning theory (TPD4 p247).
+- Objectives of behavior management: Snowder, 1980 - communication, confidence, positive aspect of preventive care, relaxing environment (TPD4 p247).
+- Attention span: 2 years 1-5 min; 3 years 4-8 min; 4 years 8-12 min; 5 years 12-28 min (TPD4 p247-248).
+- Vocabulary: 2 years 5-200 words; 3 years 800-900; 4 years about 1500; 5 years about 2200 (TPD4 p247-248).
 - Nearly one in four children (22%) seen by pediatric dentists may present marked management problems (TOP p157).
 
 > [!TIP]
@@ -15710,12 +15711,12 @@ Draw the **five faces** of the facial image scale scored 5 to 1 (unhappy to happ
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define behavior and behavior management and enumerate the techniques for child management. (*TPD questionnaire, p235*)
-* **Short Notes (5 Marks each):** (a) Objectives of behavior management (*TPD p235*); (b) Word picture of a 3-year-old child; (c) Differentiate behaviour management and behaviour modification (*TOP p160*).
+* **Long Essay (15 Marks):** Define behavior and behavior management and enumerate the techniques for child management. (*TPD4 questionnaire, p267*)
+* **Short Notes (5 Marks each):** (a) Objectives of behavior management (*TPD4 p267*); (b) Word picture of a 3-year-old child; (c) Differentiate behaviour management and behaviour modification (*TOP p160*).
 * **Brief Answers (2 Marks each):** (1) Define behavioural science (*TOP p160*); (2) Define behavioral pedodontics; (3) Define behavior shaping; (4) Attention span of a 4-year-old; (5) Name the fundamentals of behavior management.
 
 ### Definitions (quote word for word)
-> **Behavior (TPD):** "Behavior is any activity that can be observed, recorded and measured. It is an observable act or any change in the functioning of an organism." *(TPD Reference, p214)*
+> **Behavior (TPD4):** "Behavior is any activity that can be observed, recorded, and measured. It is an observable act or any change in the functioning of an organism." *(TPD4 Reference, p247)*
 
 > **Behaviour (TOP):** "is an observable act, which can be described in similar ways by more than one person. It is defined as any change observed in the functioning of an organism." *(TOP Reference, p146)*
 
@@ -15723,31 +15724,31 @@ Draw the **five faces** of the facial image scale scored 5 to 1 (unhappy to happ
 
 > **Behavioural science (TOP):** "is the science which deals with the observation of behavioural habits of man and lower animals in various physical and social environment including behaviour pedodontics, psychology, sociology and social anthropology." *(TOP Reference, p146)*
 
-> **Behavioral pedodontics (TPD):** "is the study of science that helps to understand development of fear, anxiety, anger and associated acts as it applies to the child in the dental situation." *(TPD Reference, p215)*
+> **Behavioral pedodontics (TPD4):** "is the study of science that helps to understand development of fear, anxiety, anger, and associated acts as it applies to the child in the dental situation." *(TPD4 Reference, p247)*
 
 > **Behavioural Pedodontics (TOP):** "It is a study of science which helps to understand development of fear, anxiety and anger as it applies to child in the dental situations." *(TOP Reference, p146)*
 
-> **Behavior management (Wright, 1975) (TPD):** "Behavior management is the means by which the dental health team effectively and efficiently performs treatment for a child and at the same time, instils a positive dental attitude." *(TPD Reference, p215)*
+> **Behavior management (Wright, 1975) (TPD4):** "Behavior management is the means by which the dental health team effectively and efficiently performs treatment for a child and, at the same time, instills a positive dental attitude." *(TPD4 Reference, p247)*
 
 > **Behaviour management (Wright 1975) (TOP):** "is defined as the means by which the dental health team effectively and efficiently performs dental treatment and thereby instills a positive dental attitude." *(TOP Reference, p153)*
 
-> **Behavior modification (Eysenck, 1964) (TPD):** "is defined as the attempt to alter human behavior and emotion in a beneficial manner according to the laws of modern learning theory." *(TPD Reference, p215)*
+> **Behavior modification (Eysenck, 1964) (TPD4):** "is defined as the attempt to alter human behavior and emotion in a beneficial manner according to the laws of modern learning theory." *(TPD4 Reference, p247)*
 
 > **Behaviour modification (TOP):** "is defined as the attempt to alter human behaviour and emotion in a beneficial way and in accordance with the laws of learning." *(TOP Reference, p153)*
 
-> **Behavior shaping (TPD):** "is the procedure, which slowly develops behavior by reinforcing a successive approximation of the desired behavior until the desired behavior comes into being, e.g. desensitization, tell show do, modeling, distraction, contingency management." *(TPD Reference, p215)*
+> **Behavior shaping (TPD4):** "is the procedure, which slowly develops behavior by reinforcing a successive approximation of the desired behavior until the desired behavior comes into being, for example, desensitization, tell-show-do (TSD), modeling, distraction, contingency management." *(TPD4 Reference, p247)*
 
-> **Behavior guidance (TPD):** "is a continuum of interaction involving the dentist, the dental team, the patient and the parent directed towards communication and education 'which ultimately builds trust and allays fear and anxiety'." *(TPD Reference, p215)*
+> **Behavior guidance (TPD4):** "is a continuum of interaction involving the dentist, the dental team, the patient, and the parent directed toward communication and education 'which ultimately builds trust and allays fear and anxiety'." *(TPD4 Reference, p247)*
 
 
 #### 2. Scope, Aim and Objectives of Behaviour Management
 
 ### Why it is Needed
-* Behavior is the manner in which a person acts or performs. Behavior management is **not just the application of individual techniques** formulated to deal with individuals, but a **comprehensive methodology** meant to build a relationship between patient and dental professional *(TPD p214; TOP p157)*.
-* Childhood experience plays an important role in forming adult behavior, so proper management from the early stages helps develop a proper oral health attitude throughout life *(TPD p214)*.
-* Most children willingly accept treatment when approached in a positive, supportive manner; those with considerable anxiety or problematic behavior need skills in **expressive communication, empathetic listening and coaching** *(TPD p214)*.
-* No method is applicable in all situations: choose by the individual child's requirements and the dentist's experience and expertise *(TPD p214)*.
-* *"Although the operative dentistry may be perfect but appointment is a failure if the child departs in tears."* - McElroy (1895) *(TPD p214)*
+* Behavior is the manner in which a person acts or performs. Behavior management is **not just the application of individual techniques** formulated to deal with individuals, but a **comprehensive methodology** meant to build a relationship between patient and dental professional *(TPD4 p246; TOP p157)*.
+* Childhood experience plays an important role in forming adult behavior, so proper management from the early stages helps develop a proper oral health attitude throughout life *(TPD4 p246)*.
+* Most children willingly accept treatment when approached in a positive, supportive manner; those with considerable anxiety or problematic behavior need skills in **expressive communication, empathetic listening and coaching** *(TPD4 p246)*.
+* No method is applicable in all situations: choose by the individual child's requirements and the dentist's experience and expertise *(TPD4 p246)*.
+* *"Although the operative dentistry may be perfect but appointment is a failure if the child departs in tears."* - McElroy (1895) *(TPD4 p246)*
 
 ### Behavioural Dentistry *(TOP p146)*
 * An **interdisciplinary science** which needs to be learned, practiced and reinforced in the context of clinical care and within the community oral health care delivery system.
@@ -15760,16 +15761,16 @@ Draw the **five faces** of the facial image scale scored 5 to 1 (unhappy to happ
 * Clinicians rank the uncooperative child among the most troublesome problems; **nearly one in four children (22%)** seen by pediatric dentists may present marked management problems.
 
 ### Aim and Goals
-* **Aim (TPD p214):** to instil a positive dental attitude and create a long-term interest on the patient's part, so as to facilitate ongoing prevention and improved dental health in the future.
+* **Aim (TPD4 p246-247):** to instil a positive dental attitude and create a long-term interest on the patient's part, so as to facilitate ongoing prevention and improved dental health in the future.
 * **Goals (TOP p157):** to achieve good dental health in the child and to help develop the child's positive attitude towards dental health. Methods are directed towards **communication and education**; the relationship is built through a dynamic process of **dialogue, facial expression and voice tone**.
 
-### Objectives of Behavior Management (Snowder, 1980) *(TPD p215)*
+### Objectives of Behavior Management (Snowder, 1980) *(TPD4 p247)*
 1. To establish effective communication with child and parent.
 2. Gain child and parent confidence for dental treatment.
 3. Teach child positive aspect of preventive dental care.
 4. Provide a comfortable, relaxing environment to the child.
 
-### Fundamentals of Behavior Management *(TPD p217)*
+### Fundamentals of Behavior Management *(TPD4 p249)*
 1. Team attitude
 2. Organization
 3. Positive approach
@@ -15780,7 +15781,7 @@ Draw the **five faces** of the facial image scale scored 5 to 1 (unhappy to happ
 
 #### 3. Behavioural Characteristics: Word Pictures at 2 to 5 Years
 
-The **University of Washington Nursing School and Forrester** developed a series of word pictures of various ages, which help determine the behavioral patterns of children at different ages *(TPD p215)*.
+The **University of Washington Nursing School and Forrester** developed a series of word pictures of various ages, which help determine the behavioral patterns of children at different ages *(TPD4 p247)*.
 
 ### Quick Numbers
 | Age | Attention span | Vocabulary | Play |
@@ -15790,7 +15791,7 @@ The **University of Washington Nursing School and Forrester** developed a series
 | **4 years** | 8 to 12 min | About 1500 words | Cooperative play (with 2 or 3) |
 | **5 years** | 12-28 min | About 2200 words | Groups of 2 to 5 children |
 
-### Table 21.1: Word Picture of a 2-year-old *(TPD p215)*
+### Table 21.1: Word Picture of a 2-year-old *(TPD4 p247)*
 | Emotional development | Mental development | Motor development |
 | :--- | :--- | :--- |
 | Self-centered; cannot share; gives up readily | Investigative - touch, taste; one thing at a time | Whole body action; marks time |
@@ -15800,18 +15801,18 @@ The **University of Washington Nursing School and Forrester** developed a series
 | Easily distracted; easily frustrated | Matches words with objects; one/two word sentences | Depends on adult for dressing |
 | Complete dependence on adults | May stutter; wide vocabulary range 5-200 words | Hugs, topples |
 
-### Table 21.2: Word Picture of a 3-year-old *(TPD p215)*
+### Table 21.2: Word Picture of a 3-year-old *(TPD4 p247)*
 | Emotional development | Mental development | Motor development |
 | :--- | :--- | :--- |
 | Highly imitative of adults; jealous | Lively imagination; makes simple choice | Well-balanced body |
 | Asserts independence often | Very talkative regardless of a listener | Rides a tricycle; walks erect |
 | Exuberant - very talkative | Alert, excited, curious; moves and talks at the same time | Alternates feet in stair climbing |
 | Beginning parallel play; beginning to share | Puts words into action; tries new words | Enjoys rhythm; nimble on feet |
-| Lively humor (mixed identities, incongruities) | Talks about nonpresent situations; attention span 4-8 minutes | Some finger control in handling of small objects |
+| Lively humor (mixed identities, incongruities) | Talks about imaginary situations (3rd edition: "nonpresent situations", TPD Reference, p215); attention span 4-8 minutes | Some finger control in handling of small objects |
 | Often gets frustrated; enjoys contacts | Vocabulary 800 to 900 words; names and matches simple colors | Can carry liquids |
 | Wants to please adults; goes after what he wants | Difficulty in combining two activities | - |
 
-### Table 21.3: Word Picture of a 4-year-old *(TPD p216)*
+### Table 21.3: Word Picture of a 4-year-old *(TPD4 p248)*
 | Emotional development | Mental development | Motor development |
 | :--- | :--- | :--- |
 | Dominates - bossy, boastful; hits, grabs for what he wants | Can do two things at once; likes variety of materials | A longer, leaner body built |
@@ -15823,7 +15824,7 @@ The **University of Washington Nursing School and Forrester** developed a series
 | Can jump about own height *(printed under emotional and again under motor)* | Able to talk to solve conflicts; age conscious and birthday conscious | Sureness and control in finger hand activities |
 | Loves to tease, to outwit; terrific humor, nonsense loving, silly | Comments, criticizes, compares; vocabulary about 1500 words | Can jump about own height; lands upright |
 
-### Table 21.4: Word Picture of a 5-year-old *(TPD p216)*
+### Table 21.4: Word Picture of a 5-year-old *(TPD4 p248)*
 | Emotional development | Mental development | Motor development |
 | :--- | :--- | :--- |
 | Becoming poised, self-confident; harbors wounded feelings | Curious about everything; attention span 12-28 minutes | Enjoys activities requiring hand skills |
@@ -15838,12 +15839,12 @@ The **University of Washington Nursing School and Forrester** developed a series
 
 #### 4. High-Yield Viva Pearls & Rapid Review
 
-* **Behavior management** - Wright 1975; **behavior modification** - Eysenck 1964; **objectives** - Snowder 1980 *(TPD p215)*.
-* **Management versus modification:** management is the means by which the team performs treatment and instils a positive attitude; modification is the attempt to alter behavior and emotion by the laws of learning *(TPD p215; TOP p153)*.
-* Attention span: **1-5, 4-8, 8-12, 12-28 minutes** at 2, 3, 4 and 5 years *(TPD p215-216)*.
-* Vocabulary: **5-200, 800-900, 1500, 2200 words** *(TPD p215-216)*.
-* **Catch question:** which age shows cooperative play with 2 or 3 children? Four years; parallel play begins at three *(TPD p215-216)*.
-* **Catch question:** who said the appointment is a failure if the child departs in tears? McElroy, 1895 *(TPD p214)*.
+* **Behavior management** - Wright 1975; **behavior modification** - Eysenck 1964; **objectives** - Snowder 1980 *(TPD4 p247)*.
+* **Management versus modification:** management is the means by which the team performs treatment and instils a positive attitude; modification is the attempt to alter behavior and emotion by the laws of learning *(TPD4 p247; TOP p153)*.
+* Attention span: **1-5, 4-8, 8-12, 12-28 minutes** at 2, 3, 4 and 5 years *(TPD4 p247-248)*.
+* Vocabulary: **5-200, 800-900, 1500, 2200 words** *(TPD4 p247-248)*.
+* **Catch question:** which age shows cooperative play with 2 or 3 children? Four years; parallel play begins at three *(TPD4 p247-248)*.
+* **Catch question:** who said the appointment is a failure if the child departs in tears? McElroy, 1895 *(TPD4 p246)*.
 
 
 #### 5. Must-Draw Diagram: Word Picture Ladder
@@ -15857,7 +15858,7 @@ Draw a **four-step ladder (2, 3, 4 and 5 years)**: on each step write the attent
 
 | Point | Management | Modification | Shaping |
 | --- | --- | --- | --- |
-| Author | Wright, 1975 | Eysenck, 1964 | Lenchner and Wright, 1975 (TPD p226) |
+| Author | Wright, 1975 | Eysenck, 1964 | Lenchner and Wright, 1975 (TPD4 p258) |
 | Meaning | Means by which the team performs treatment and instils a positive dental attitude | Attempt to alter human behavior and emotion in a beneficial manner | Slowly develops behavior by reinforcing successive approximations |
 | Basis | Relationship, communication and education | Laws of (modern) learning theory | Stimulus-response theory |
 | Scope | All techniques, including pharmacological | Desensitization, modelling, contingency management (TOP p153) | Step by step teaching of the child |
@@ -15868,18 +15869,18 @@ Draw a **four-step ladder (2, 3, 4 and 5 years)**: on each step write the attent
 
 
 ### High-Yield Viva Voce Pearls
-- Define behavior (TPD). (Answer: Any activity that can be observed, recorded and measured; an observable act or any change in the functioning of an organism [TPD p214].)
-- Define behavior management. (Answer: The means by which the dental health team effectively and efficiently performs treatment for a child and at the same time instils a positive dental attitude - Wright 1975 [TPD p215].)
-- Define behavior modification. (Answer: Attempt to alter human behavior and emotion in a beneficial manner according to the laws of modern learning theory - Eysenck 1964 [TPD p215].)
+- Define behavior (TPD4). (Answer: Any activity that can be observed, recorded and measured; an observable act or any change in the functioning of an organism [TPD4 p247].)
+- Define behavior management. (Answer: The means by which the dental health team effectively and efficiently performs treatment for a child and at the same time instils a positive dental attitude - Wright 1975 [TPD4 p247].)
+- Define behavior modification. (Answer: Attempt to alter human behavior and emotion in a beneficial manner according to the laws of modern learning theory - Eysenck 1964 [TPD4 p247].)
 - Define behavioural science. (Answer: Science dealing with observation of behavioural habits of man and lower animals in various physical and social environment, including behaviour pedodontics, psychology, sociology and social anthropology [TOP p146].)
-- What is behavior guidance? (Answer: A continuum of interaction involving dentist, team, patient and parent directed towards communication and education, which builds trust and allays fear and anxiety [TPD p215].)
-- Who gave the objectives of behavior management? (Answer: Snowder, 1980 [TPD p215].)
-- Name the fundamentals of behavior management. (Answer: Team attitude, organization, positive approach, truthfulness, tolerance, flexibility [TPD p217].)
-- Who developed the word pictures? (Answer: University of Washington Nursing School and Forrester [TPD p215].)
-- Attention span of a 2-year-old? (Answer: 1-5 minutes [TPD p215].)
-- Attention span of a 5-year-old? (Answer: 12-28 minutes [TPD p216].)
-- Vocabulary of a 3-year-old? (Answer: 800 to 900 words [TPD p215].)
-- Vocabulary of 4- and 5-year-olds? (Answer: About 1500 and about 2200 words [TPD p216].)
+- What is behavior guidance? (Answer: A continuum of interaction involving dentist, team, patient and parent directed towards communication and education, which builds trust and allays fear and anxiety [TPD4 p247].)
+- Who gave the objectives of behavior management? (Answer: Snowder, 1980 [TPD4 p247].)
+- Name the fundamentals of behavior management. (Answer: Team attitude, organization, positive approach, truthfulness, tolerance, flexibility [TPD4 p249].)
+- Who developed the word pictures? (Answer: University of Washington Nursing School and Forrester [TPD4 p247].)
+- Attention span of a 2-year-old? (Answer: 1-5 minutes [TPD4 p247].)
+- Attention span of a 5-year-old? (Answer: 12-28 minutes [TPD4 p248].)
+- Vocabulary of a 3-year-old? (Answer: 800 to 900 words [TPD4 p247].)
+- Vocabulary of 4- and 5-year-olds? (Answer: About 1500 and about 2200 words [TPD4 p248].)
 - What share of children present marked management problems? (Answer: Nearly one in four, 22% [TOP p157].)
 - Define learning as related to behaviour. (Answer: A process in which past experience or practice results in relatively permanent changes in an individual's behaviour [TOP p146].)
 
@@ -15891,12 +15892,12 @@ Draw a **four-step ladder (2, 3, 4 and 5 years)**: on each step write the attent
 **Category:** Behaviour Management | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
 
 ### High-Yield Key Points
-- Wright's factors: medical history, maternal anxiety, family and peer influence, dental office environment, growth and development, personal, environmental and other variables (TPD p215).
+- Wright's factors: medical history, maternal anxiety, family and peer influence, dental office environment, growth and development, personal, environmental and other variables (TPD4 p248).
 - TOP groups the factors by control: under the dentist, out of the dentist's control, and under the parents (TOP p148).
-- It is the emotional quality of past visits, not their number, that is significant (TPD p216; TOP p150).
-- The intellectual age of 3 years signifies maturational readiness to accept dental treatment (TPD p217; TOP p150).
+- It is the emotional quality of past visits, not their number, that is significant (TPD4 p248; TOP p150).
+- The intellectual age of 3 years signifies maturational readiness to accept dental treatment (TPD4 p249; TOP p150).
 - Jenks (1964): data gathering and observation, structuring, externalization, empathy and support, flexible authority, education and training (TOP p149).
-- Appointments: short, less than 30 minutes, early morning for younger children (TOP p148; TPD p218).
+- Appointments: short, less than 30 minutes, early morning for younger children (TOP p148; TPD4 p250).
 - Older sibling: most noticeable effect on 4-year-olds, little at 3, none at 5 (TOP p150).
 
 > [!TIP]
@@ -15911,14 +15912,14 @@ Draw a **four-step ladder (2, 3, 4 and 5 years)**: on each step write the attent
 #### 1. Likely Exam Questions & Classification of Factors
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What are the factors influencing child behavior in the dental office? Describe the role of the dentist in child management. (*TPD questionnaire, p235; TOP p160*)
+* **Long Essay (15 Marks):** What are the factors influencing child behavior in the dental office? Describe the role of the dentist in child management. (*TPD4 questionnaire, p267; TOP p160*)
 * **Short Notes (5 Marks each):** (a) Dental office environment; (b) Role of dentist in child's behavior; (c) Jenks' six categories of activities.
 * **Brief Answers (2 Marks each):** (1) Structuring; (2) Empathy; (3) Effect of dentist's attire; (4) Effect of an older sibling; (5) Belonephobia.
 
 ### Definition
 > **Empathy (TOP):** "Empathy is the capacity to understand and to experience the feelings of another without losing one's own objectivity." *(TOP Reference, p149)*
 
-### Wright's Summary of Factors *(TPD p215)*
+### Wright's Summary of Factors *(TPD4 p248)*
 1. Medical history
 2. Maternal anxiety
 3. Family and peer influence
@@ -15943,18 +15944,18 @@ Draw a **four-step ladder (2, 3, 4 and 5 years)**: on each step write the attent
 
 | Factor | What the books say | Source |
 | :--- | :--- | :--- |
-| **Medical history / past experience** | The **emotional quality** of past visits rather than the number is significant. A favorable view of the physician means less apprehension at the dentist; fears transfer from one situation to another. Past unpleasant dental experience, prior hospitalization, surgical intervention and sickness go with a high degree of uncooperative behavior | TPD p216; TOP p150 |
-| **Maternal anxiety** | Mothers more often than fathers accompanied children, so it was considered important; a highly anxious mother had a negative influence on the child | TPD p216 |
-| **Family and peer influence** | Low socioeconomic class with below average education attends to dental needs only when symptoms dictate; the family harbors anxiety and the child takes it on and is less cooperative. With ample financial and educational means, families value dental health and are easily established in a preventive program | TPD p216 |
-| **Growth and development** | Chronological age plays a significant role; the younger the child, the more atypical the response. **Intellectual age of 3 years** = maturational readiness to accept dental treatment | TPD p217; TOP p150 |
+| **Medical history / past experience** | The **emotional quality** of past visits rather than the number is significant. A favorable view of the physician means less apprehension at the dentist; fears transfer from one situation to another. Past unpleasant dental experience, prior hospitalization, surgical intervention and sickness go with a high degree of uncooperative behavior | TPD4 p248; TOP p150 |
+| **Maternal anxiety** | Mothers more often than fathers accompanied children, so it was considered important; a highly anxious mother had a negative influence on the child | TPD4 p248 |
+| **Family and peer influence** | Low socioeconomic class with below average education attends to dental needs only when symptoms dictate; the family harbors anxiety and the child takes it on and is less cooperative. With ample financial and educational means, families value dental health and are easily established in a preventive program | TPD4 p248-249 |
+| **Growth and development** | Chronological age plays a significant role; the younger the child, the more atypical the response. **Intellectual age of 3 years** = maturational readiness to accept dental treatment | TPD4 p249; TOP p150 |
 | **Deficiency or deformity** | Awareness of a congenital malformation, e.g. cleft lip, leads to psychological trauma from rejection by society. Mental retardation, epilepsy, cerebral palsy etc.: child cannot react to the mother's requirements and society's expectations - failure of cognitive development and variations in behavior | TOP p150 |
-| **Personal factors** | Temperament and general fearfulness; influence behavior the most, but are themselves affected by environment | TPD p217 |
-| **Environmental factors** | Age, socioeconomic status, family situation, frequent invasive medical care, past operative dental care. **Parental dental fear** is the most influencing environmental factor | TPD p217 |
+| **Personal factors** | Temperament and general fearfulness; influence behavior the most, but are themselves affected by environment | TPD4 p249 |
+| **Environmental factors** | Age, socioeconomic status, family situation, frequent invasive medical care, past operative dental care. **Parental dental fear** is the most influencing environmental factor | TPD4 p249 |
 | **Nutritional factors** | Increased sugar - irritable behavior; hypoglycemia - criminal behavior; skipping breakfast - impaired performance; deficiency affects biological and cognitive milestones | TOP p150 |
 | **Genetics** | Very important in psychological development, but modified by environment: constant interaction between the two | TOP p150 |
 | **School environment** | **50%** of the child's development is affected by school and the remaining **50%** by home; teachers and peers influence younger children, seniors become role models to juniors | TOP p150 |
 | **Socioeconomic status** | High: develops normally as needs are met, but may be spoilt if he always gets what he wants. Low: resentment, tense, little attention and often neglected; also affects attitude towards the value of dental health | TOP p150 |
-| **Other variables (Stephen Wei)** | Socioeconomic status, culture, sex, sibling relation, number of children, presence of parent and attitude of dentist | TPD p217 |
+| **Other variables (Stephen Wei)** | Socioeconomic status, culture, sex, sibling relation, number of children, presence of parent and attitude of dentist | TPD4 p249 |
 
 ### Older Sibling
 * An older sibling serves as a **role model**, depending on the age of the patient: **little effect at 3 years, most noticeable effect at 4 years, no effect at 5 years** *(TOP p150)*.
@@ -15964,9 +15965,9 @@ Draw a **four-step ladder (2, 3, 4 and 5 years)**: on each step write the attent
 
 #### 3. Dental Office Environment
 
-Bohuslov (1970) stated that psychologic preparation of the child is based on the **physical environment**. The first objective is to put the child at ease and make him realize that his experience is not unusual *(TPD p216-217)*.
+Bohuslov (1970) stated that psychologic preparation of the child is based on the **physical environment**. The first objective is to put the child at ease and make him realize that his experience is not unusual *(TPD4 p249)*.
 
-### Finn's Factors Related to the Dental Office *(TPD p217)*
+### Finn's Factors Related to the Dental Office *(TPD4 p249)*
 1. Waiting room should be made in respect to home environment.
 2. Make the reception room comfortable, so that the room is not foreign to them.
 3. Have a library with books for children of all ages.
@@ -15989,7 +15990,7 @@ Bohuslov (1970) stated that psychologic preparation of the child is based on the
 
 #### 4. Role of the Dentist in Child's Behaviour
 
-### Ten Points *(TPD p218)*
+### Ten Points *(TPD4 p250)*
 | Point | What the dentist does |
 | :--- | :--- |
 | **1. Appearance of dental office** | One corner of the waiting room for the child to play, sit and read; soothing music; appealing appointment cards; avoid children during adult treatment and vice versa; cartoons and pictures on operating room walls |
@@ -16021,7 +16022,7 @@ If a child has previously experienced a stressful situation with someone in **wh
 
 #### 5. Scientific Research on Child Behaviour
 
-*(All from TPD Reference, p217)*
+*(All from TPD4 Reference, p249)*
 
 | Author | Finding |
 | :--- | :--- |
@@ -16038,12 +16039,12 @@ If a child has previously experienced a stressful situation with someone in **wh
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Emotional quality**, not number, of past visits *(TPD p216; TOP p150)*.
-* **Intellectual age 3 years** = readiness for treatment *(TPD p217; TOP p150)*.
-* **Belonephobia** = fear of injections *(TPD p217)*.
-* **Jenks 1964** - six categories; **Bohuslov 1970** - physical environment; **Finn** - office factors *(TOP p149; TPD p216-217)*.
+* **Emotional quality**, not number, of past visits *(TPD4 p248; TOP p150)*.
+* **Intellectual age 3 years** = readiness for treatment *(TPD4 p249; TOP p150)*.
+* **Belonephobia** = fear of injections *(TPD4 p249)*.
+* **Jenks 1964** - six categories; **Bohuslov 1970** - physical environment; **Finn** - office factors *(TOP p149; TPD4 p249)*.
 * School **50%**, home **50%** *(TOP p150)*.
-* **Catch question:** is an uncooperative child always fearful? No - Klingberg G 2007 *(TPD p217)*.
+* **Catch question:** is an uncooperative child always fearful? No - Klingberg G 2007 *(TPD4 p249)*.
 * **Catch question:** at which age does an older sibling matter most? Four years *(TOP p150)*.
 
 
@@ -16068,20 +16069,20 @@ Draw the **child in the centre** with three boxes around: **dentist's control, o
 
 
 ### High-Yield Viva Voce Pearls
-- Who summarized the factors influencing child behavior in TPD? (Answer: Wright [TPD p215].)
+- Who summarized the factors influencing child behavior in TPD4? (Answer: Wright [TPD4 p248].)
 - How does TOP group the factors? (Answer: Under the control of the dentist, out of control of the dentist, under the control of the parents [TOP p148].)
-- What matters about past medical visits? (Answer: Their emotional quality rather than their number [TPD p216; TOP p150].)
-- Which age signifies readiness to accept dental treatment? (Answer: Intellectual age of 3 years [TPD p217; TOP p150].)
-- What is belonephobia? (Answer: Fear of injections - Milgrom 1997 [TPD p217].)
+- What matters about past medical visits? (Answer: Their emotional quality rather than their number [TPD4 p248; TOP p150].)
+- Which age signifies readiness to accept dental treatment? (Answer: Intellectual age of 3 years [TPD4 p249; TOP p150].)
+- What is belonephobia? (Answer: Fear of injections - Milgrom 1997 [TPD4 p249].)
 - Name Jenks' six categories. (Answer: Data gathering and observation, structuring, externalization, empathy and support, flexible authority, education and training - 1964 [TOP p149].)
 - Define empathy. (Answer: Capacity to understand and to experience the feelings of another without losing one's own objectivity [TOP p149].)
 - What is structuring? (Answer: Establishing guidelines of behavior so that the child knows what to expect and how to react [TOP p149].)
 - Two components of externalization? (Answer: Distraction and involvement [TOP p149].)
 - How long should a child's appointment be? (Answer: Less than 30 minutes, early morning for younger children [TOP p148].)
 - Effect of an older sibling by age? (Answer: Little at 3, most noticeable at 4, none at 5 years [TOP p150].)
-- Why must the dentist never lose temper? (Answer: It is a mark of defeat and shows the child he has undermined the dentist's dignity [TPD p218].)
-- Which environmental factor is most influential? (Answer: Parental dental fear [TPD p217].)
-- Who stated that psychologic preparation is based on the physical environment? (Answer: Bohuslov, 1970 [TPD p216].)
+- Why must the dentist never lose temper? (Answer: It is a mark of defeat and shows the child he has undermined the dentist's dignity [TPD4 p250].)
+- Which environmental factor is most influential? (Answer: Parental dental fear [TPD4 p249].)
+- Who stated that psychologic preparation is based on the physical environment? (Answer: Bohuslov, 1970 [TPD4 p249].)
 - How does nutrition affect behavior? (Answer: More sugar - irritable; hypoglycemia - criminal behavior; skipping breakfast - impaired performance [TOP p150].)
 
 
@@ -16092,13 +16093,13 @@ Draw the **child in the centre** with three boxes around: **dentist's control, o
 **Category:** Behaviour Management | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
 
 ### High-Yield Key Points
-- The parent-child relationship was termed 'one-tailed' by Bell: parental characteristics have a unilateral influence on the child (TPD p218).
-- Two broad categories: autonomy versus control, hostility versus love (TPD p218; TOP p151).
-- Maternal attitudes (Bayley and Schaefer): overprotective, overindulgent, under affectionate, rejecting, authoritarian (TPD p218-219).
-- Overprotective - submissive, shy, anxious; overindulgent - aggressive, spoilt, temper tantrums (TPD p218).
-- Rejecting - aggressive, overactive, disobedient; authoritarian - evasive and dawdling (TPD p219; TOP p151).
-- Frankl: children of 42 to 49 months benefit from the mother's presence (TPD p220).
-- Parents allowed in the operatory: 84% Carr 1999, 82% Ajlouni 2010, 61% Grewal 2003 (TPD p228).
+- The parent-child relationship was termed 'one-tailed' by Bell: parental characteristics have a unilateral influence on the child (TPD4 p250).
+- Two broad categories: autonomy versus control, hostility versus love (TPD4 p250; TOP p151).
+- Maternal attitudes (Bayley and Schaefer): overprotective, overindulgent, under affectionate, rejecting, authoritarian (TPD4 p250-251).
+- Overprotective - submissive, shy, anxious; overindulgent - aggressive, spoilt, temper tantrums (TPD4 p250).
+- Rejecting - aggressive, overactive, disobedient; authoritarian - evasive and dawdling (TPD4 p251; TOP p151).
+- Frankl: children of 42 to 49 months benefit from the mother's presence (TPD4 p251).
+- Parents allowed in the operatory: 84% Carr 1999, 82% Ajlouni 2010, 61% Grewal 2003 (TPD4 p261).
 
 > [!TIP]
 > **Clinical Pearl:** Read the mother to predict the child: clinging and answering for him means a shy child who needs tell-show-do and confidence; giving in to every demand means tantrums; indifference means a quiet child who may cry easily and blossoms with affection.
@@ -16113,13 +16114,13 @@ Draw the **child in the centre** with three boxes around: **dentist's control, o
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss maternal influence on the child's behavior in the dental situation and its management.
-* **Short Notes (5 Marks each):** (a) Maternal influence in the dental operatory (*TPD p235*); (b) Overprotective mother; (c) Parental presence or absence in the operatory; (d) Instructions to parents.
+* **Short Notes (5 Marks each):** (a) Maternal influence in the dental operatory (*TPD4 p267*); (b) Overprotective mother; (c) Parental presence or absence in the operatory; (d) Instructions to parents.
 * **Brief Answers (2 Marks each):** (1) One-tailed relationship; (2) Causes of overprotection (*TOP p160*); (3) Behaviour of a neglected child (*TOP p160*); (4) Child of an authoritarian mother; (5) Age group benefited by the mother's presence.
 
 ### Basis
-* The parent-child relationship was termed **'one-tailed' by Bell**, because parental characteristics have a **unilateral influence** on the developing child *(TPD p218)*. Behavior, personality, anxiety and reaction to stress are directly influenced by the parent's characters.
-* Both parents play an important role, but more emphasis is placed on the mother because she has intimate contact with the child since the **prenatal period** *(TPD p218)*.
-* **Two broad categories:** (1) **autonomy versus control**; (2) **hostility versus love** *(TPD p218; TOP p151)*.
+* The parent-child relationship was termed **'one-tailed' by Bell**, because parental characteristics have a **unilateral influence** on the developing child *(TPD4 p250)*. Behavior, personality, anxiety and reaction to stress are directly influenced by the parent's characters.
+* Both parents play an important role, but more emphasis is placed on the mother because she has intimate contact with the child since the **prenatal period** *(TPD4 p250)*.
+* **Two broad categories:** (1) **autonomy versus control**; (2) **hostility versus love** *(TPD4 p250; TOP p151)*.
 * Mothers who allowed enough autonomy and expressed affection had children who were friendly and cooperative. Punitive mothers and those who ignored their children did not have sons who exhibited these positive features *(TOP p151)*.
 
 ### Influence Begins Before Birth *(TOP p151)*
@@ -16133,8 +16134,8 @@ Draw the **child in the centre** with three boxes around: **dentist's control, o
 
 #### 2. Maternal Attitudes and the Child's Behaviour
 
-### Master Table (Bayley and Schaefer) *(TPD p218-219; TOP p151)*
-| Maternal attitude | Child's behavior (TPD) | Child's behavior (TOP) |
+### Master Table (Bayley and Schaefer) *(TPD4 p250-251; TOP p151)*
+| Maternal attitude | Child's behavior (TPD4) | Child's behavior (TOP) |
 | :--- | :--- | :--- |
 | **Overprotective** (TOP: overprotective dominant) | Submissive, shy, anxious | Shy, submissive, anxious |
 | **Overindulgent** | Aggressive, spoilt, demanding, displays temper tantrums | Aggressive, demanding, display of temper tantrums |
@@ -16143,11 +16144,11 @@ Draw the **child in the centre** with three boxes around: **dentist's control, o
 | **Authoritarian** | Evasive | Evasive and dawdling |
 
 ### 1. Overprotective Mother
-* Excessive care in feeding, dressing and bathing that continues past the usual age; constantly involved with the child's daily social activities and may not allow risk-involving games; excessive concern about routine dental condition; **infantizes the child** and retards normal psychological maturation *(TPD p218)*.
-* TPD describes two outcomes: a **submissive, shy** child, or an **aggressive** child who is demanding, expects constant attention and service and displays temper tantrums. The TPD table adds "He will not be anxious of new environment", while TOP p152 says the child "fears new situations" - quote both with the source.
+* Excessive care in feeding, dressing and bathing that continues past the usual age; constantly involved with the child's daily social activities and may not allow risk-involving games; excessive concern about routine dental condition; **infantizes the child** and retards normal psychological maturation *(TPD4 p250)*.
+* TPD4 describes two outcomes: a **submissive, shy** child, or an **aggressive** child who is demanding, expects constant attention and service and displays temper tantrums. The TPD4 table adds "He will not be anxious of new environment", while TOP p152 says the child "fears new situations" - quote both with the source.
 * Close physical and emotional interdependence is usual from **birth to 4 years**; exaggeration leads to overprotection, seen when mothers are over indulgent or dominating; the child becomes totally dependent *(TOP p151)*.
 
-| Causes of overprotection (TPD p218) | Causes of overprotection (TOP p151-152) |
+| Causes of overprotection (TPD4 p250) | Causes of overprotection (TOP p151-152) |
 | :--- | :--- |
 | Miscarriages | Mother conceived after a long time |
 | Long delay in conception, may be due to family financial condition or sterility | Only child |
@@ -16158,25 +16159,25 @@ Draw the **child in the centre** with three boxes around: **dentist's control, o
 * **Management (TOP p152):** create self-confidence in the child; familiarize the child with the clinic and the dentist's auxiliaries; tell-show-do technique.
 
 ### 2. Overindulgent Mother
-* May be associated with an overprotective or dominant natural trait; gives the child whatever he might want, as far as financially possible, including toys, candy and clothes; relatives such as grandparents are also overindulgent *(TPD p218)*.
-* Child is spoiled and accustomed to getting his own way; emotional development impeded, kept in an **infantile dependent state** in which crying and tantrums produce the behavior he demands; incapable of amusing himself, keeps adults busy *(TPD p218)*.
+* May be associated with an overprotective or dominant natural trait; gives the child whatever he might want, as far as financially possible, including toys, candy and clothes; relatives such as grandparents are also overindulgent *(TPD4 p250)*.
+* Child is spoiled and accustomed to getting his own way; emotional development impeded, kept in an **infantile dependent state** in which crying and tantrums produce the behavior he demands; incapable of amusing himself, keeps adults busy *(TPD4 p250)*.
 * TOP (overprotective-overindulgent): obstinate, stubborn, spoilt; tries to **dominate over the dentist**; angry outburst if demands are not met *(TOP p152)*.
 
 ### 3. Under Affectionate Mother
-* Varies from mild detachment to indifference to neglect; mother is less emotionally supportive because of outside interests, employment, or because the child is unwanted *(TPD p219)*. May begin during pregnancy or later in childhood *(TOP p152)*.
-* Child is well behaved and appears well adjusted, but is unsure of decision making; emotional contact is difficult; may cry easily, shy, unable or unwilling to cooperate; **responds well to a dentist who gives emotional support and affection** *(TPD p219; TOP p152)*.
+* Varies from mild detachment to indifference to neglect; mother is less emotionally supportive because of outside interests, employment, or because the child is unwanted *(TPD4 p251)*. May begin during pregnancy or later in childhood *(TOP p152)*.
+* Child is well behaved and appears well adjusted, but is unsure of decision making; emotional contact is difficult; may cry easily, shy, unable or unwilling to cooperate; **responds well to a dentist who gives emotional support and affection** *(TPD4 p251; TOP p152)*.
 * **Causes (TOP p152):** unwanted child; childbirth was not anticipated; hampers the mother's career and ambitions; unhappy mother because of absent father due to death, divorce etc.; lack of attention; emotional problems.
 
 ### 4. Rejecting Mother
-* Acceptance versus rejection is one of the most significant family influences; may arise whenever a child is unwanted; **usually overt** *(TPD p219)*.
-* Mother: neglect, severe punishment, nagging, resistant to spending time and money on the child *(TPD p219)*. TOP: physical violence or verbal ridicule *(TOP p152)*.
+* Acceptance versus rejection is one of the most significant family influences; may arise whenever a child is unwanted; **usually overt** *(TPD4 p251)*.
+* Mother: neglect, severe punishment, nagging, resistant to spending time and money on the child *(TPD4 p251)*. TOP: physical violence or verbal ridicule *(TOP p152)*.
 * **Neglect manifests as (TOP p152):** physical punishment and violence, especially in uneducated mothers - **battered baby syndrome**; refusal to spend time; refusal to spend money; neglect of child's health; emotional and physical neglect.
-* **Child:** may show extreme anxiety; aggressive, overactive, disobedient; resorts to any behavior to gain attention; abuse can be physical and emotional *(TPD p219)*. TOP: over reactive, revolting; constantly criticized, nagged; lack of self-esteem; **most difficult to deal with in the clinic** because outwardly well behaved but emotionally insecure *(TOP p152)*.
+* **Child:** may show extreme anxiety; aggressive, overactive, disobedient; resorts to any behavior to gain attention; abuse can be physical and emotional *(TPD4 p251)*. TOP: over reactive, revolting; constantly criticized, nagged; lack of self-esteem; **most difficult to deal with in the clinic** because outwardly well behaved but emotionally insecure *(TOP p152)*.
 * **Management (TOP p152):** develop confidence in the child by showing love and care; meet their demands as soon as possible.
 
 ### 5. Authoritarian Mother
-* Chooses **nonlove oriented** techniques: physical punishment or verbal ridicule; insists the child conform to her set of norms; is usually herself the product of an authoritarian upbringing *(TPD p219)*.
-* **Child:** submissive coupled with resentment and evasion; will not directly disobey a command, but has a **heightened avoidance gradient** *(TPD p219)*; evasive, dawdling, obeys slowly and with delay; parents criticize rather than support, so these children are often afraid of the dentist and resist treatment *(TOP p153)*.
+* Chooses **nonlove oriented** techniques: physical punishment or verbal ridicule; insists the child conform to her set of norms; is usually herself the product of an authoritarian upbringing *(TPD4 p251)*.
+* **Child:** submissive coupled with resentment and evasion; will not directly disobey a command, but has a **heightened avoidance gradient** *(TPD4 p251)*; evasive, dawdling, obeys slowly and with delay; parents criticize rather than support, so these children are often afraid of the dentist and resist treatment *(TOP p153)*.
 
 
 #### 3. Effects of Maternal Anxiety and Research
@@ -16186,7 +16187,7 @@ Draw the **child in the centre** with three boxes around: **dentist's control, o
 2. People who come conditioned to respond with tension and fear do so chiefly because of the way dentistry is presented to them in their homes.
 3. The mother's reaction to dental treatment has a profound influence on the child's attitude; highly anxious mothers may have children displaying negative and uncooperative behaviors.
 
-### Research on Maternal Influence *(TPD p219)*
+### Research on Maternal Influence *(TPD4 p251)*
 | Author | Finding |
 | :--- | :--- |
 | Hane (2008) | Maternal positivity and negativity influence the development of social withdrawal. Negativity is associated with poor social functioning in children with an established history of social withdrawal; positivity with better social outcome in temperamentally shy preschoolers |
@@ -16196,7 +16197,7 @@ Draw the **child in the centre** with three boxes around: **dentist's control, o
 
 #### 4. Parental Presence or Absence in the Operatory
 
-### Effect of Parental Presence *(TPD p219-220)*
+### Effect of Parental Presence *(TPD4 p251)*
 * Dentists generally prefer parents absent because most children behave satisfactorily without them; as children get older and emotionally independent, they themselves prefer the parent to remain in the waiting room.
 * With uncooperative behavior, the parent's presence may **lend support to this behavior** and **limit the range of behavior control techniques**.
 * Do **not routinely exclude** the parent: on certain occasions their presence is desirable and enhances positive behavior.
@@ -16204,21 +16205,21 @@ Draw the **child in the centre** with three boxes around: **dentist's control, o
 * Young children have fear of the unknown and exhibit anxiety during short-term separation; response is affected by the length of separation.
 * **TOP p149:** depends on the behavior of the child, parent and dentist. Mother's presence is **essential for a preschool child, handicapped child** etc.; an older child does not require it. Dentists are usually comfortable when parents are in the reception room.
 
-### As a Technique *(TPD p228)*
+### As a Technique *(TPD4 p261)*
 | Objectives | Advantages of presence | Advantages of absence |
 | :--- | :--- | :--- |
 | To gain patient's attention and compliance | Supporting and communicating with the child | Overcoming parental conditioning |
 | To avert avoidance behavior | Very young patients | Avoiding communication interference |
 | To establish authority | - | Avoiding parental interference |
 
-### Reasons for Parent-Child Separation (Wright) *(TPD p220)*
+### Reasons for Parent-Child Separation (Wright) *(TPD4 p252)*
 1. Parents often repeat orders, creating an annoyance for both dentist and child patient.
 2. Parents impose orders, becoming a barrier to rapport between dentist and child.
 3. Dentist is unable to use voice intonation in the presence of the parent because he may be offended.
 4. Child divides attention between parent and dentist.
 5. Dentist's attention is divided between parent and child.
 
-### Research *(TPD p228)*
+### Research *(TPD4 p261)*
 | Study | Finding |
 | :--- | :--- |
 | Ajlouni (2010) | 82% of pediatric dentists allow parents to be present |
@@ -16230,7 +16231,7 @@ Draw the **child in the centre** with three boxes around: **dentist's control, o
 
 #### 5. Instructions to Parents
 
-If invited in, the parent must assume the role of a **passive guest** and either sit or stand away from the chair *(TPD p220)*.
+If invited in, the parent must assume the role of a **passive guest** and either sit or stand away from the chair *(TPD4 p252)*.
 
 1. Do not voice your own personal fears in front of the child.
 2. Never use dentistry as a threat of punishment.
@@ -16246,12 +16247,12 @@ If invited in, the parent must assume the role of a **passive guest** and either
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Bell** - 'one-tailed'; **Bayley and Schaefer** - maternal attitudes *(TPD p218)*.
-* Overprotected child is **shy**; overindulged child is **aggressive**; rejected child is **disobedient**; authoritarian mother's child is **evasive, dawdling** *(TPD p218-219; TOP p151)*.
-* **42 to 49 months** - benefit from mother's presence (Frankl) *(TPD p220)*.
+* **Bell** - 'one-tailed'; **Bayley and Schaefer** - maternal attitudes *(TPD4 p250)*.
+* Overprotected child is **shy**; overindulged child is **aggressive**; rejected child is **disobedient**; authoritarian mother's child is **evasive, dawdling** *(TPD4 p250-251; TOP p151)*.
+* **42 to 49 months** - benefit from mother's presence (Frankl) *(TPD4 p251)*.
 * Rejection can go as far as the **battered baby syndrome** *(TOP p152)*.
-* **Catch question:** which child looks well behaved but is hard to reach? The under affectionate mother's child *(TPD p219)*.
-* **Catch question:** parent's role in the operatory? **Passive guest** *(TPD p220)*.
+* **Catch question:** which child looks well behaved but is hard to reach? The under affectionate mother's child *(TPD4 p251)*.
+* **Catch question:** parent's role in the operatory? **Passive guest** *(TPD4 p252)*.
 
 
 #### 7. Must-Draw Diagram: Mother to Child Map
@@ -16267,7 +16268,7 @@ Draw the **two axes autonomy-control and hostility-love** as a cross, and beside
 | --- | --- | --- | --- |
 | Overprotective | Excessive care past the usual age | Submissive, shy, anxious | Build self-confidence, familiarize, tell-show-do (TOP p152) |
 | Overindulgent | Gives whatever he wants | Aggressive, spoilt, tantrums | Expects to dominate the dentist (TOP p152) |
-| Under affectionate | Mild detachment to neglect | Well behaved, cries easily | Emotional support and affection (TPD p219) |
+| Under affectionate | Mild detachment to neglect | Well behaved, cries easily | Emotional support and affection (TPD4 p251) |
 | Rejecting | Neglect, severe punishment, nagging | Aggressive, overactive, disobedient | Show love and care, meet demands soon (TOP p152) |
 | Authoritarian | Nonlove oriented discipline, set norms | Evasive, dawdling | Expect delay; often afraid of the dentist (TOP p153) |
 
@@ -16286,20 +16287,20 @@ Draw the **two axes autonomy-control and hostility-love** as a cross, and beside
 
 
 ### High-Yield Viva Voce Pearls
-- Who termed the parent-child relationship one-tailed? (Answer: Bell [TPD p218].)
-- Why one-tailed? (Answer: Parental characteristics have a unilateral influence on the developing child [TPD p218].)
-- Two broad categories of mother-child relationship? (Answer: Autonomy versus control, hostility versus love [TPD p218; TOP p151].)
-- Who summarized the maternal attitudes? (Answer: Bayley and Schaefer [TPD p218].)
-- Child of an overprotective mother? (Answer: Submissive, shy, anxious [TPD p218; TOP p151].)
-- Child of an overindulgent mother? (Answer: Aggressive, spoilt, demanding, temper tantrums [TPD p218].)
-- Child of a rejecting mother? (Answer: Aggressive, overactive, disobedient [TPD p219; TOP p151].)
+- Who termed the parent-child relationship one-tailed? (Answer: Bell [TPD4 p250].)
+- Why one-tailed? (Answer: Parental characteristics have a unilateral influence on the developing child [TPD4 p250].)
+- Two broad categories of mother-child relationship? (Answer: Autonomy versus control, hostility versus love [TPD4 p250; TOP p151].)
+- Who summarized the maternal attitudes? (Answer: Bayley and Schaefer [TPD4 p250].)
+- Child of an overprotective mother? (Answer: Submissive, shy, anxious [TPD4 p250; TOP p151].)
+- Child of an overindulgent mother? (Answer: Aggressive, spoilt, demanding, temper tantrums [TPD4 p250].)
+- Child of a rejecting mother? (Answer: Aggressive, overactive, disobedient [TPD4 p251; TOP p151].)
 - Child of an authoritarian mother? (Answer: Evasive and dawdling [TOP p151].)
-- Causes of overprotection? (Answer: Conceived after a long time, only child, sick or handicapped child, financial reasons [TOP p151-152]; miscarriages, death of other sibling [TPD p218].)
+- Causes of overprotection? (Answer: Conceived after a long time, only child, sick or handicapped child, financial reasons [TOP p151-152]; miscarriages, death of other sibling [TPD4 p250].)
 - Management of the overprotected child? (Answer: Create self-confidence, familiarize with clinic and auxiliaries, tell-show-do [TOP p152].)
-- Which age group benefits from the mother's presence? (Answer: 42 to 49 months - Frankl [TPD p220].)
-- What is the parent's role if invited into the operatory? (Answer: Passive guest, sitting or standing away from the chair [TPD p220].)
-- Why does the dentist lose voice intonation with a parent present? (Answer: The parent may be offended [TPD p220].)
-- Name three advantages of parental absence. (Answer: Overcomes parental conditioning, avoids communication interference, avoids parental interference [TPD p228].)
+- Which age group benefits from the mother's presence? (Answer: 42 to 49 months - Frankl [TPD4 p251].)
+- What is the parent's role if invited into the operatory? (Answer: Passive guest, sitting or standing away from the chair [TPD4 p252].)
+- Why does the dentist lose voice intonation with a parent present? (Answer: The parent may be offended [TPD4 p252].)
+- Name three advantages of parental absence. (Answer: Overcomes parental conditioning, avoids communication interference, avoids parental interference [TPD4 p261].)
 - What does stress in pregnancy lead to? (Answer: An excessively active and irritable infant [TOP p151].)
 
 
@@ -16310,13 +16311,13 @@ Draw the **two axes autonomy-control and hostility-love** as a cross, and beside
 **Category:** Behaviour Management | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Frankl behavior rating scale, 1962: definitely negative, negative, positive, definitely positive (TPD p220; TOP p146).
-- Wright (1975) added the symbols; an arrow to the right records a change in behavior (TPD p220).
+- Frankl behavior rating scale, 1962: definitely negative, negative, positive, definitely positive (TPD4 p253; TOP p146).
+- Wright (1975) added the symbols; an arrow to the right records a change in behavior (TPD4 p253).
 - Wilson (1933): normal or bold, tasteful or timid, hysterical or rebellious, nervous or fearful (TOP p146).
-- Lampshire (1970): eight types from cooperative to emotionally immature (TPD p221; TOP p147).
-- Wright (1975): cooperative, lacking cooperative ability, potentially cooperative with five subtypes (TPD p221).
-- Pinkham: four categories - emotionally compromised, shy introvert, frightened, adverse to authority (TPD p221).
-- Stoic behavior: accepts everything without protest; characteristic of physically abused children (TPD p222; TOP p148).
+- Lampshire (1970): eight types from cooperative to emotionally immature (TPD4 p252; TOP p147).
+- Wright (1975): cooperative, lacking cooperative ability, potentially cooperative with five subtypes (TPD4 p253).
+- Pinkham: four categories - emotionally compromised, shy introvert, frightened, adverse to authority (TPD4 p252).
+- Stoic behavior: accepts everything without protest; characteristic of physically abused children (TPD4 p253; TOP p148).
 
 > [!TIP]
 > **Clinical Pearl:** The child who sits perfectly still through an injection without a flicker of expression is not your best patient: stoic behavior is characteristic of physical abuse. Look for other signs.
@@ -16330,18 +16331,18 @@ Draw the **two axes autonomy-control and hostility-love** as a cross, and beside
 #### 1. Likely Exam Questions & Frankl's Behaviour Rating Scale
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Classify child behavior and give details about Frankl's classification. (*TPD questionnaire, p235*)
+* **Long Essay (15 Marks):** Classify child behavior and give details about Frankl's classification. (*TPD4 questionnaire, p267*)
 * **Short Notes (5 Marks each):** (a) Frankl's behaviour rating scale (*TOP p160*); (b) Wright's classification; (c) Lampshire's classification.
 * **Brief Answers (2 Marks each):** (1) What is timid behaviour? (*TOP p160*); (2) Stoic behavior; (3) Wilson's classification; (4) Hypermotive child; (5) Pinkham's categories.
 
-### Frankl's Classification (1962) *(TPD p220-221; TOP p146, spelt Frankel there)*
+### Frankl's Classification (1962) *(TPD4 p253; TOP p146, spelt Frankel there)*
 * One of the **most reliable tools** developed for behavior measurement; ratings numbered **1 to 4**, each defining a specific behavior.
 * **Wright (1975)** suggested a symbol be added, so that the dentist can record a **behavior base at the inception** of treatment and keep a progressive record. A right sided **arrow** indicates a change in behavior in the operatory (due to fear or behavior guidance).
 
-| Rating | Symbol | TOP description (p146) | TPD features (p221) |
+| Rating | Symbol | TOP description (p146) | TPD4 features (p253) |
 | :--- | :--- | :--- | :--- |
-| **1. Definitely negative** | (- -) in TOP; the TPD table prints (-) | Refuses treatment, cries forcefully, extremely negative behavior associated with fear | **Refuses treatment:** immature (cannot reason or cope, e.g. toddler, special child), uncontrolled (temper tantrum of extreme anxiety, e.g. preschooler), defiant (resistance, e.g. spoiled, stubborn child, middle school years). **Cries forcefully:** late preschooler or middle years child. **Extreme negative with fear:** uncontrollable (older children with deep-rooted emotional problems), defiant (passive resistance approaching adolescence) |
-| **2. Negative** | (-) | Reluctant to accept treatment and displays evidence of slight negativism | **Reluctant:** immature (toddlers or preschooler), timid (overprotected, exposed to few people or dominated by strange environment), influenced (family and peer pressure). **Slight negativism:** timid, whining |
+| **1. Definitely negative** | (- -) in TPD4 and TOP; the 3rd edition table printed (-) (TPD Reference, p221) | Refuses treatment, cries forcefully, extremely negative behavior associated with fear | **Refuses treatment:** immature (cannot reason or cope, e.g. babies, special child), uncontrolled (temper tantrum of extreme anxiety, e.g. preschooler), defiant (resistance, e.g. spoiled, stubborn child, middle school years). **Cries forcefully:** late preschooler or middle years child. **Extreme negative with fear:** uncontrollable (older children with deep-rooted emotional problems), defiant (passive resistance approaching adolescence) |
+| **2. Negative** | (-) | Reluctant to accept treatment and displays evidence of slight negativism | **Reluctant:** immature (babies or preschooler), timid (overprotected, exposed to few people or dominated by strange environment), influenced (family and peer pressure). **Slight negativism:** timid, whining |
 | **3. Positive** | (+) | Accepts treatment, but if the child has a bad experience during treatment, may become uncooperative | **Accepts treatment:** tense cooperative (all stages, follows directions but may be resistant and cautious), conservative (responds harmoniously), timid (follows direction in a shy, quiet manner; can become uncooperative after a bad experience) |
 | **4. Definitely positive** | (++) | Unique behavior, looks forward to and understands the importance of good preventive care | **Unique behavior:** looks forward to understand the importance of good preventive care and establishes a good rapport |
 
@@ -16349,26 +16350,26 @@ Draw the **two axes autonomy-control and hostility-love** as a cross, and beside
 #### 2. Wright's Classification (1975)
 
 ### Both Versions Side by Side
-| TPD p221-222 | TOP p147-148 |
+| TPD4 p253 | TOP p147-148 |
 | :--- | :--- |
 | 1. Cooperative behavior | **A. Cooperative (positive behaviour):** a) cooperative - relaxed with minimal apprehension; b) lacking cooperative ability - young child 0-3 years, disabled, physical and mental handicap; c) potentially cooperative - has the potential but does not cooperate because of inherent fears (subjective/objective) |
 | 2. Lacking cooperative behavior | **B. Un-cooperative (negative behaviour):** a) uncontrolled/hysterical/incorrigible; b) defiant/obstinate; c) tense cooperative; d) timid/shy; e) whining; f) stoic |
-| 3. Potentially cooperative behavior (5 subtypes): incorrigible/uncontrolled, defiant/obstinate, timid, tense cooperative, whining | Stoic listed as a sixth negative type; TPD treats it as a note, commonly mistaken as potentially cooperative |
+| 3. Potentially cooperative behavior (5 subtypes): incorrigible/uncontrolled, defiant/obstinate, timid, tense cooperative, whining | Stoic listed as a sixth negative type; TPD4 treats it as a note, commonly mistaken as potentially cooperative |
 
 ### The Subtypes
 | Type | Picture | Source |
 | :--- | :--- | :--- |
-| **Incorrigible / uncontrolled / hysterical** | Typically 3 to 4 years at first dental visit, or older children at the time of injection; loud crying, kicking, temper tantrums (lashing out of legs and arms); hypermotive category of Lampshire | TPD p221; TOP p147 |
-| **Defiant / obstinate** | 'Spoiled kid' (Lampshire 1970); challenges the authority of the dentist: 'I do not want my teeth fixed', 'you can't make me open my mouth'; potentially severe emotional problems at home, school and elsewhere. TOP: any age group, spoilt or stubborn, can be made cooperative | TPD p221-222; TOP p147 |
-| **Timid / shy** | Young children, particularly at the first appointment; anxiety prevents attentive listening, so instruct slowly, quietly and repeat; becomes an excellent patient once confident. TOP: usually the overprotected child at the first visit, shy but cooperative | TPD p222; TOP p147 |
-| **Tense cooperative (borderline)** | Extremely tensed; body language, tremor in voice, sweating palms and hands; cooperative if managed well. TOP: borderline between positive and negative, does not resist but is tensed at mind | TPD p222; TOP p147 |
-| **Whining** | Allows treatment but whines throughout; extremely frustrating to treat | TPD p222; TOP p148 |
-| **Stoic** | Cooperative, sits quietly, accepts all treatment including injection without protest or sign of discomfort, no facial expression; **characteristic of physically abused children** | TPD p222; TOP p148 |
+| **Incorrigible / uncontrolled / hysterical** | Typically 3 to 4 years at first dental visit, or older children at the time of injection; loud crying, kicking, temper tantrums (lashing out of legs and arms); hypermotive category of Lampshire | TPD4 p253; TOP p147 |
+| **Defiant / obstinate** | 'Spoiled kid' (Lampshire 1970); challenges the authority of the dentist: 'I do not want my teeth fixed', 'you can't make me open my mouth'; potentially severe emotional problems at home, school and elsewhere. TOP: any age group, spoilt or stubborn, can be made cooperative | TPD4 p253; TOP p147 |
+| **Timid / shy** | Young children, particularly at the first appointment; anxiety prevents attentive listening, so instruct slowly, quietly and repeat; becomes an excellent patient once confident. TOP: usually the overprotected child at the first visit, shy but cooperative | TPD4 p253; TOP p147 |
+| **Tense cooperative (borderline)** | Extremely tensed; body language, tremor in voice, sweating palms and hands; cooperative if managed well. TOP: borderline between positive and negative, does not resist but is tensed at mind | TPD4 p253; TOP p147 |
+| **Whining** | Allows treatment but whines throughout; extremely frustrating to treat | TPD4 p253; TOP p148 |
+| **Stoic** | Cooperative, sits quietly, accepts all treatment including injection without protest or sign of discomfort, no facial expression; **characteristic of physically abused children** | TPD4 p253; TOP p148 |
 
 
 #### 3. Lampshire, Wilson, Pinkham and Table 4.6
 
-### Lampshire's Classification (1970) *(TPD p221; TOP p147)*
+### Lampshire's Classification (1970) *(TPD4 p252; TOP p147)*
 | Type | Description |
 | :--- | :--- |
 | **1. Cooperative** | Physically and emotionally relaxed and cooperative throughout the entire visit, regardless of treatment undertaken |
@@ -16388,7 +16389,7 @@ Draw the **two axes autonomy-control and hostility-love** as a cross, and beside
 | **c) Hysterical or rebellious** | Influenced by home environment - throws temper tantrums and is rebellious |
 | **d) Nervous or fearful** | Tense and anxious, fears dentistry |
 
-### Pinkham's Classification *(TPD p221)*
+### Pinkham's Classification *(TPD4 p252)*
 * **Category I** - Emotionally compromised child
 * **Category II** - Shy, introvert child
 * **Category III** - Frightened child
@@ -16404,11 +16405,11 @@ Draw the **two axes autonomy-control and hostility-love** as a cross, and beside
 
 #### 4. High-Yield Viva Pearls & Rapid Review
 
-* Years in order: **Wilson 1933, Frankl 1962, Lampshire 1970, Wright 1975** *(TOP p146-147; TPD p220-222)*.
-* **Frankl** gave the four ratings; **Wright** gave the symbols *(TPD p220)*.
-* **Hypermotive** (Lampshire) = **incorrigible** (Wright) = Frankl **definitely negative** in the preschooler *(TPD p221)*.
-* **Catch question:** which quiet child should worry you? The **stoic** child - physical abuse *(TPD p222)*.
-* **Catch question:** symbol for a child who changed during treatment? An **arrow to the right** between the symbols *(TPD p220)*.
+* Years in order: **Wilson 1933, Frankl 1962, Lampshire 1970, Wright 1975** *(TOP p146-147; TPD4 p252-253)*.
+* **Frankl** gave the four ratings; **Wright** gave the symbols *(TPD4 p253)*.
+* **Hypermotive** (Lampshire) = **incorrigible** (Wright) = Frankl **definitely negative** in the preschooler *(TPD4 p253)*.
+* **Catch question:** which quiet child should worry you? The **stoic** child - physical abuse *(TPD4 p253)*.
+* **Catch question:** symbol for a child who changed during treatment? An **arrow to the right** between the symbols *(TPD4 p253)*.
 * For management Frankl's definitely negative child who does not respond to moderate techniques is the candidate for aversive conditioning *(TOP p158)*.
 
 
@@ -16444,20 +16445,20 @@ Draw a **horizontal bar in four parts (- -, -, +, ++)** with rating number, name
 
 
 ### High-Yield Viva Voce Pearls
-- Who introduced the behavior rating scale and when? (Answer: Frankl, 1962 [TPD p220].)
-- Who added the symbols? (Answer: Wright, 1975 [TPD p220].)
-- What does the arrow mean? (Answer: Change in behavior in the operatory due to fear or behavior guidance [TPD p220].)
+- Who introduced the behavior rating scale and when? (Answer: Frankl, 1962 [TPD4 p253].)
+- Who added the symbols? (Answer: Wright, 1975 [TPD4 p253].)
+- What does the arrow mean? (Answer: Change in behavior in the operatory due to fear or behavior guidance [TPD4 p253].)
 - Describe Frankl rating 1. (Answer: Refuses treatment, cries forcefully, extremely negative behavior associated with fear [TOP p146].)
 - Describe Frankl rating 3. (Answer: Accepts treatment, but may become uncooperative after a bad experience [TOP p146].)
 - Name Wilson's four types. (Answer: Normal or bold, tasteful or timid, hysterical or rebellious, nervous or fearful - 1933 [TOP p146].)
 - How many types did Lampshire give? (Answer: Eight, 1970 [TOP p147].)
-- What is a hypermotive child? (Answer: Acutely agitated, screaming or kicking as coping defense mechanism [TPD p221; TOP p147].)
-- Five subtypes of potentially cooperative behavior? (Answer: Incorrigible, defiant, timid, tense cooperative, whining [TPD p221-222].)
+- What is a hypermotive child? (Answer: Acutely agitated, screaming or kicking as coping defense mechanism [TPD4 p252; TOP p147].)
+- Five subtypes of potentially cooperative behavior? (Answer: Incorrigible, defiant, timid, tense cooperative, whining [TPD4 p253].)
 - Who lacks cooperative ability? (Answer: Child of 0-3 years, disabled, physical and mental handicap [TOP p147].)
-- What is stoic behavior? (Answer: Accepts all treatment without protest or facial expression; characteristic of physically abused children [TPD p222; TOP p148].)
-- Pinkham's categories? (Answer: I emotionally compromised, II shy introvert, III frightened, IV adverse to authority [TPD p221].)
-- Signs of a tense cooperative child? (Answer: Tremor in voice, sweating palms and hands, changed body language [TPD p222].)
-- What is whining behavior? (Answer: Allows treatment but complains throughout [TPD p222; TOP p148].)
+- What is stoic behavior? (Answer: Accepts all treatment without protest or facial expression; characteristic of physically abused children [TPD4 p253; TOP p148].)
+- Pinkham's categories? (Answer: I emotionally compromised, II shy introvert, III frightened, IV adverse to authority [TPD4 p252].)
+- Signs of a tense cooperative child? (Answer: Tremor in voice, sweating palms and hands, changed body language [TPD4 p253].)
+- What is whining behavior? (Answer: Allows treatment but complains throughout [TPD4 p253; TOP p148].)
 
 
 ---
@@ -16467,13 +16468,14 @@ Draw a **horizontal bar in four parts (- -, -, +, ++)** with rating number, name
 **Category:** Behaviour Management | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
 
 ### High-Yield Key Points
-- Techniques: psychological, physical and pharmacological approaches (TPD p222); non-pharmacological and pharmacological (TOP p153).
-- Tell-show-do: Addleston, 1959 - the cornerstone of behavior management (TPD p223; TOP p155).
+- Techniques: psychological, physical and pharmacological approaches (TPD4 p254); non-pharmacological and pharmacological (TOP p153).
+- New alternatives to TSD: Ask-Tell-Ask and Tell-Play-Do (TPD4 p256).
+- Tell-show-do: Addleston, 1959 - the cornerstone of behavior management (TPD4 p255; TOP p155).
 - Indications of TSD: first visit, new procedure at later visits, fearful child, apprehensive child; effective above 3 years (TOP p155).
-- Communication: verbal and nonverbal; source is the dentist, medium the clinic, receiver the child (TPD p222-223).
-- Euphemisms are substitute words, most effective in preschool children (TOP p154; TPD p223).
+- Communication: verbal and nonverbal; source is the dentist, medium the clinic, receiver the child (TPD4 p254).
+- Euphemisms are substitute words, most effective in preschool children (TOP p154; TPD4 p255).
 - Reframing: Benjamin Peretz 1999 (TOP p154).
-- Preappointment modification: audiovisual modeling and preappointment mailing (TPD p222).
+- Preappointment modification: audiovisual modeling and preappointment mailing (TPD4 p254).
 
 > [!TIP]
 > **Clinical Pearl:** Tell, show and do must be the same thing: do exactly what was told and shown, in the same tone of voice, and never show the bare anesthetic syringe.
@@ -16487,8 +16489,8 @@ Draw a **horizontal bar in four parts (- -, -, +, ++)** with rating number, name
 #### 1. Likely Exam Questions & Classification of Techniques
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Classify behavior management techniques. Describe tell-show-do in detail. (*TPD questionnaire, p235*)
-* **Short Notes (5 Marks each):** (a) Preappointment behavior modification (*TPD p235*); (b) Communication with the child; (c) Euphemisms (*TPD p235*); (d) Tell-show-do (*TPD p235; TOP p160*).
+* **Long Essay (15 Marks):** Classify behavior management techniques. Describe tell-show-do in detail. (*TPD4 questionnaire, p267*)
+* **Short Notes (5 Marks each):** (a) Preappointment behavior modification (*TPD4 p267*); (b) Communication with the child; (c) Euphemisms (*TPD4 p267*); (d) Tell-show-do (*TPD4 p267; TOP p160*).
 * **Brief Answers (2 Marks each):** (1) Reframing; (2) Four euphemisms; (3) Indications of TSD; (4) Animism; (5) Nonverbal communication.
 
 ### Definitions (quote word for word)
@@ -16496,7 +16498,7 @@ Draw a **horizontal bar in four parts (- -, -, +, ++)** with rating number, name
 
 > **Reframing (Benjamin Peretz 1999) (TOP):** "It is defined as taking a situation outside the frame that up to that moment contained the individual in different conditions, and visualize (reframe) it in a way acceptable to the person involved and with this reframing, such that both the original threat and the threatened situation can be safely abandoned." *(TOP Reference, p154)*
 
-### Classification in TPD Reference *(p222)*
+### Classification in TPD4 Reference *(p254)*
 | Psychological approach | Physical approach | Pharmacological |
 | :--- | :--- | :--- |
 | Preappointment behavior modification; communication; use of second language; tell show do; tender love care | Hand over mouth | Premedication |
@@ -16513,7 +16515,7 @@ Draw a **horizontal bar in four parts (- -, -, +, ++)** with rating number, name
 
 #### 2. Preappointment Behaviour Modification
 
-*(TPD Reference, p222)*
+*(TPD4 Reference, p254)*
 
 ### Audiovisual Modeling
 * **Goal:** the patient reproduces the behavior exhibited by the model.
@@ -16535,19 +16537,21 @@ Draw a **horizontal bar in four parts (- -, -, +, ++)** with rating number, name
 #### 3. Communication
 
 ### Principles
-* **First objective** in successful management of the young child is to establish communication *(TPD p222)*. Communicative management is universally used with both the cooperative and uncooperative child (Chambers 1976) and is the most fundamental form of behaviour management *(TOP p153)*.
+* **First objective** in successful management of the young child is to establish communication *(TPD4 p254)*. Communicative management is universally used with both the cooperative and uncooperative child (Chambers 1976) and is the most fundamental form of behaviour management *(TOP p153)*.
 * It is the means by which the dentist gets his point across, by words or expressions; start from the first entry into the reception area *(TOP p154)*.
-* Conversation teaches the dentist about the patient and relaxes the youngster; explain each and every step *(TPD p222)*.
+* Conversation teaches the dentist about the patient and relaxes the youngster; explain each and every step *(TPD4 p254)*.
 
-### Types *(TPD p222; TOP p154)*
+### Types *(TPD4 p254; TOP p154)*
 | Type | Means |
 | :--- | :--- |
 | **Verbal** | Spoken language, to gain confidence |
 | **Nonverbal (multisensory)** | Body language, smiling, eye contact, expression of feelings without speaking, showing concern, touching the child, giving a pat, giving a hug; welcome hand shake |
 | **Both** | Verbal and nonverbal together |
 
+TPD4 p254 names two ways, verbal and nonverbal ("welcome handshake, patting, eye contact"), and now gives nonverbal communication its own definition: see the topic on newer techniques.
+
 ### Three Facets
-| Facet | TPD p223 | TOP p154 |
+| Facet | TPD4 p254 | TOP p154 |
 | :--- | :--- | :--- |
 | Source / transmitter | Dentist: good, sympathetic, confident, honest | Transmitter |
 | Medium | Dental clinic: neat, quiet, familiar, full of toys | The spoken word (also the office, reception and waiting area) |
@@ -16561,20 +16565,20 @@ Draw a **horizontal bar in four parts (- -, -, +, ++)** with rating number, name
 5. Ask name, age, class and background; address him by name; compliment his appearance; ask likes and dislikes *(TOP p154)*.
 6. **Single source** - dentist and child, or child and assistant - to avoid confusion *(TOP p154)*.
 7. Sit and speak at **eye level** *(TOP p154)*.
-8. From **2 to 7 years** use the Piagetian concept of **animism** (giving life to an inanimate object), e.g. the handpiece is called whistling Charlie *(TPD p222)*.
-9. Be honest: it brings out cooperative behavior *(TPD p222)*.
-10. Commands take time to sink in and must be within the child's ability; use positive language - "please can you move your hand" rather than "do not get your hand here" *(TPD p223)*.
+8. From **2 to 7 years** use the Piagetian concept of **animism** (giving life to an inanimate object), e.g. the handpiece is called whistling Charlie *(TPD4 p254)*.
+9. Be honest: it brings out cooperative behavior *(TPD4 p254)*.
+10. Commands take time to sink in and must be within the child's ability; use positive language - "please can you move your hand" rather than "do not get your hand here" *(TPD4 p254)*.
 
 
 #### 4. Second Language: Euphemisms
 
-* Address the child at his or her level of comprehension; this is **not baby talk**, but words that have meaning for that child *(TPD p223)*.
-* Replace fear promoting words: "spraying sleepy water on the tooth" is far less offensive than "I am going to give you a shot on your gum!" *(TPD p223)*.
-* The whole staff should be oriented to the second language. Most effective with **preschool children**; older children may feel it as "talking down" *(TPD p223)*.
-* Tone matters: it is not what you say but how you say it *(TPD p223)*.
-* **Animatopia** is giving animated sounds to objects, e.g. the handpiece is called whistling train *(TPD p235)*.
+* Address the child at his or her level of comprehension; this is **not baby talk**, but words that have meaning for that child: do not speak to an 8-year-old as if he were 3, and vice versa *(TPD4 p255)*.
+* Replace fear promoting words: "spraying sleepy water on the tooth" is far less offensive than "I am going to give you a shot on your gum!" *(TPD4 p255)*.
+* The whole staff should be oriented to the second language. Most effective with **preschool children**; older children may feel it as "talking down" *(TPD4 p255)*.
+* Tone matters: it is not what you say but how you say it *(TPD4 p255)*.
+* **Animatopia** is giving animated sounds to objects, e.g. the handpiece is called whistling train *(TPD4 p267)*.
 
-| Dental terminology | Word substitute (TPD p223) |
+| Dental terminology | Word substitute (TPD4 p255) |
 | :--- | :--- |
 | Air | Wind |
 | Impression material | Pudding, mashed potatoes |
@@ -16596,29 +16600,29 @@ Draw a **horizontal bar in four parts (- -, -, +, ++)** with rating number, name
 
 #### 5. Tell-Show-Do Step by Step
 
-**Addleston, 1959** *(TPD p223; TOP p155)*. The cornerstone of behavior management; the classic model for communicating with children and favorably conditioning them. In TOP it is the popular method of **desensitization**.
+**Addleston, 1959** *(TPD4 p255; TOP p155)*. The cornerstone of behavior management; the classic model for communicating with children and favorably conditioning them. In TOP it is the popular method of **desensitization**.
 
-| Objectives (TPD p223) | Indications (TOP p155) |
+| Objectives (TPD4 p255) | Indications (TOP p155) |
 | :--- | :--- |
 | Teach aspects of the dental visit and familiarize the patient with the dental setting | First visit |
 | Shape the patient's response to various procedures | Subsequent visits when introducing a new dental procedure |
 | - | Fearful child |
 | - | Child apprehensive because of information received from parents/peers |
 
-### 1. Tell *(TPD p223-224)*
+### 1. Tell *(TPD4 p255-256)*
 * Verbal explanations in phrases appropriate to the developmental level; explain exactly what you are going to do.
 * Tell the child **before you do it, while you are doing it, and after you have done it**.
 * Voice soft, yet firm, confident and continuous. Be truthful: if it is going to be painful or uncomfortable, say so.
 * Distraction is sometimes indicated, but not at the expense of the child being properly informed.
 * TOP: presented slowly and repeatedly *(p155)*.
 
-### 2. Show *(TPD p224)*
+### 2. Show *(TPD4 p256)*
 * Demonstrate **visual, auditory, olfactory and tactile** aspects in a carefully defined, nonthreatening setting, on the dentist himself or an inanimate object (TOP: a model or himself, slowly).
 * Noise of a running handpiece shows through hearing; a pinch on the arm shows how the injection might feel.
 * **Avoid fear promoting instruments** such as the anesthesia syringe; bring equipment from behind the child or below the visual level. In selected situations show the syringe with the sleeve over the needle as the instrument used to "spray the sleepy medicine on your tooth".
 * Multisensory approach: the child can see, touch, smell and hear.
 
-### 3. Do *(TPD p224)*
+### 3. Do *(TPD4 p256)*
 * **Without deviating** from the explanation and demonstration, proceed directly to perform the previewed operation.
 * Do what you said you would do, in the same tone of voice.
 * Do not do until the child has a clear awareness of what you are going to do.
@@ -16626,7 +16630,7 @@ Draw a **horizontal bar in four parts (- -, -, +, ++)** with rating number, name
 ### Grading *(TOP p155)*
 Tell and show every step and instrument continuously and **in grades from the least fear promoting object** to more fearful ones. By verbal (tell) and nonverbal (show and do) interaction the many small dental anxieties are overcome. **Effective in children more than 3 years of age.**
 
-### Research on Tell-Show-Do *(TPD p224)*
+### Research on Tell-Show-Do *(TPD4 p257)*
 | Study | Finding |
 | :--- | :--- |
 | Levy and Domoto (1979) | One of the most highly employed techniques |
@@ -16635,16 +16639,21 @@ Tell and show every step and instrument continuously and **in grades from the le
 | Grewal (2003) | 70% use it, but normal conversation listed as first strategy |
 | Beretz et al. (2003) | 97% of pediatric dentists use it |
 | Sharma A and Tyagi R (2011) | Modifies behavior and achieves treatment goals effectively in all age groups |
+| Al Daghanin S and Balharith M (2017) | Parents accepted **TSD most**, then nitrous oxide inhalation sedation, then general anesthesia; least preferred were passive restraint, followed by HOM. Male parents preferred general anesthesia, female parents nitrous oxide inhalation sedation |
+| Sayed Azhar (2016) | Live visual output of the **dental operating microscope** as an adjunct to TSD: anxiety fell from the first visit to the second visit for restorative treatment |
+
+### New Alternatives to Tell-Show-Do *(TPD4 p256)*
+**Ask-Tell-Ask** and **Tell-Play-Do**: described with the other newer techniques in the next topics.
 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Addleston 1959** - TSD; **Peretz 1999** - reframing; **Chambers 1976** - communicative management *(TPD p223; TOP p153-154)*.
+* **Addleston 1959** - TSD; **Peretz 1999** - reframing; **Chambers 1976** - communicative management *(TPD4 p255; TOP p153-154)*.
 * TSD works from **3 years** upward *(TOP p155)*.
-* Source - medium - receiver = dentist - clinic - child *(TPD p223)*.
-* **Catch question:** is the euphemism the same as baby talk? No - words that have meaning for that child *(TPD p223)*.
-* **Catch question:** do you show the syringe in TSD? No, avoid it; only with the sleeve over the needle in selected cases *(TPD p224)*.
-* **Catch question:** ideal model for audiovisual modeling? Same age as the patient *(TPD p222)*.
+* Source - medium - receiver = dentist - clinic - child *(TPD4 p254)*.
+* **Catch question:** is the euphemism the same as baby talk? No - words that have meaning for that child *(TPD4 p255)*.
+* **Catch question:** do you show the syringe in TSD? No, avoid it; only with the sleeve over the needle in selected cases *(TPD4 p256)*.
+* **Catch question:** ideal model for audiovisual modeling? Same age as the patient *(TPD4 p254)*.
 
 
 #### 7. Must-Draw Diagram: Tell-Show-Do Flow
@@ -16669,21 +16678,23 @@ Draw **three linked boxes TELL - SHOW - DO** with the rule for each, and a strip
 
 
 ### High-Yield Viva Voce Pearls
-- Who introduced tell-show-do? (Answer: Addleston, 1959 [TPD p223; TOP p155].)
+- Who introduced tell-show-do? (Answer: Addleston, 1959 [TPD4 p255; TOP p155].)
 - Indications of TSD? (Answer: First visit, new procedure at later visits, fearful child, child apprehensive from parents or peers [TOP p155].)
 - From what age is TSD effective? (Answer: More than 3 years [TOP p155].)
-- Which senses are used in 'show'? (Answer: Visual, auditory, olfactory and tactile [TPD p224].)
-- Do you show the anesthetic syringe? (Answer: Avoid it; in selected situations with the sleeve over the needle [TPD p224].)
+- Which senses are used in 'show'? (Answer: Visual, auditory, olfactory and tactile [TPD4 p256].)
+- Do you show the anesthetic syringe? (Answer: Avoid it; in selected situations with the sleeve over the needle [TPD4 p256].)
 - Define euphemism. (Answer: Substitute words which can be used in the presence of children [TOP p154].)
-- Euphemism for stainless steel crown and explorer? (Answer: Hat for the tooth; tooth counter [TPD p223].)
+- Euphemism for stainless steel crown and explorer? (Answer: Hat for the tooth; tooth counter [TPD4 p255].)
 - Who defined reframing? (Answer: Benjamin Peretz, 1999 [TOP p154].)
 - Name nonverbal means of communication. (Answer: Body language, smiling, eye contact, touch, pat, hug, showing concern [TOP p154].)
-- Source, medium and receiver in dental communication? (Answer: Dentist, dental clinic, child [TPD p223].)
-- What is animism? (Answer: Giving life to an inanimate object; used from 2 to 7 years, e.g. handpiece as whistling Charlie [TPD p222].)
-- Disadvantages of audiovisual modeling? (Answer: Expensive and time consuming [TPD p222].)
-- Name the three approaches in TPD's classification. (Answer: Psychological, physical, pharmacological [TPD p222].)
+- Source, medium and receiver in dental communication? (Answer: Dentist, dental clinic, child [TPD4 p254].)
+- What is animism? (Answer: Giving life to an inanimate object; used from 2 to 7 years, e.g. handpiece as whistling Charlie [TPD4 p254].)
+- Disadvantages of audiovisual modeling? (Answer: Expensive and time consuming [TPD4 p254].)
+- Name the three approaches in TPD4's classification. (Answer: Psychological, physical, pharmacological [TPD4 p254].)
 - Why should communication be from a single source? (Answer: To avoid confusion [TOP p154].)
-- What percentage of pediatric dentists used TSD in Beretz's study? (Answer: 97% [TPD p224].)
+- What percentage of pediatric dentists used TSD in Beretz's study? (Answer: 97% [TPD4 p257].)
+- Which technique did parents accept most in Al Daghanin and Balharith's study? (Answer: Tell-show-do, then nitrous oxide, then general anesthesia; passive restraint and HOM least - 2017 [TPD4 p257].)
+- Name two new alternatives to TSD. (Answer: Ask-Tell-Ask and Tell-Play-Do [TPD4 p256].)
 
 
 ---
@@ -16693,13 +16704,13 @@ Draw **three linked boxes TELL - SHOW - DO** with the rule for each, and a strip
 **Category:** Behaviour Management | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
 
 ### High-Yield Key Points
-- Desensitization: demonstrated by James and popularized by Wolpe (TPD p224); Joseph Wolpe 1975 (TOP p155).
-- Howitt and Stricker hierarchy: injection > exposure to dental environment > dental drill > rubber dam > hand instruments > prophylaxis (TPD p225).
-- Modeling: Bandura's social learning theory (TPD p225); Bandura 1969 (TOP p155).
-- Johnson and Machen: a 12-minute video model gave more positive behavior than no modeling (TPD p225).
-- Behavior shaping: Lenchner and Wright 1975; stimulus-response theory (TPD p226; TOP p154).
-- Contingency management: Skinner's operant conditioning - positive and negative reinforcement, omission, punishment (TPD p226).
-- Social reinforcers are the best (TPD p226) and most effective (TOP p157); rewards come after, bribes before (TPD p226).
+- Desensitization: demonstrated by James and popularized by Wolpe (TPD4 p257); Joseph Wolpe 1975 (TOP p155).
+- Howitt and Stricker hierarchy: injection > exposure to dental environment > dental drill > rubber dam > hand instruments > prophylaxis (TPD4 p257).
+- Modeling: Bandura's social learning theory (TPD4 p257); Bandura 1969 (TOP p155).
+- Johnson and Machen: a 12-minute video model gave more positive behavior than no modeling (TPD4 p258).
+- Behavior shaping: Lenchner and Wright 1975; stimulus-response theory (TPD4 p258; TOP p154).
+- Contingency management: Skinner's operant conditioning - positive and negative reinforcement, omission, punishment (TPD4 p258-259).
+- Social reinforcers are the best (TPD4 p259) and most effective (TOP p157); rewards come after, bribes before (TPD4 p259).
 
 > [!TIP]
 > **Clinical Pearl:** Reward after, never bribe before: a sticker given once the work is done reinforces the behavior, while a sweet promised beforehand is a bribe, and causes caries as well.
@@ -16714,17 +16725,17 @@ Draw **three linked boxes TELL - SHOW - DO** with the rule for each, and a strip
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe behavior modification techniques used in pediatric dentistry.
-* **Short Notes (5 Marks each):** (a) Modeling - indications and procedure (*TPD p235*); (b) Desensitization (*TOP p160*); (c) Contingency management (*TOP p160*); (d) Behavior shaping; (e) Retraining.
+* **Short Notes (5 Marks each):** (a) Modeling - indications and procedure (*TPD4 p267*); (b) Desensitization (*TOP p160*); (c) Contingency management (*TOP p160*); (d) Behavior shaping; (e) Retraining.
 * **Brief Answers (2 Marks each):** (1) Stimulus-response theory (*TOP p160*); (2) Positive and negative reinforcers; (3) Time-out; (4) Hierarchy of fear in dentistry; (5) Reward versus bribe.
 
 ### Definitions (quote word for word)
-> **Desensitization (TPD):** "Desensitization is a therapeutic technique that pairs an anxiety-evoking stimulus with a response inhibitory to anxiety." *(TPD Reference, p225)*
+> **Desensitization (TPD4):** "Desensitization is a therapeutic technique that pairs an anxiety-evoking stimulus with a response inhibitory to anxiety." *(TPD4 Reference, p257)*
 
-> **Behavior shaping (Lenchner and Wright, 1975) (TPD):** "It is defined as a process which slowly develops a behavior by reinforcing successive approximations of the desired behavior until the desired behavior is expressed." *(TPD Reference, p226)*
+> **Behavior shaping (Lenchner and Wright, 1975) (TPD4):** "It is defined as a process which slowly develops a behavior by reinforcing successive approximations of the desired behavior until the desired behavior is expressed." *(TPD4 Reference, p258)*
 
 > **Behaviour shaping (TOP):** "is the procedure which slowly develops behavior by reinforcing a successive approximation of the desired behaviour until the desired behaviour comes into being." *(TOP Reference, p153)*
 
-> **Contingency management (TPD):** "The presentation of positive reinforcers or withdrawal of negative reinforcers is termed contingency management." *(TPD Reference, p226)*
+> **Contingency management (TPD4):** "The presentation of positive reinforcers or withdrawal of negative reinforcers is termed contingency management." *(TPD4 Reference, p258)*
 
 > **Contingency management (TOP):** "It is a method of modifying the behavior of children by presentation or withdrawal of reinforcers." *(TOP Reference, p157)*
 
@@ -16735,20 +16746,20 @@ Draw **three linked boxes TELL - SHOW - DO** with the rule for each, and a strip
 
 #### 2. Desensitization
 
-* Demonstrated by **James**, popularized by **Wolpe** *(TPD p224)*; **Joseph Wolpe (1975)** *(TOP p155)*. It means to take away one's sensitivity to a type of behavior *(TPD p224)*.
-* **Indication:** children with pre-established fears, previous unpleasant dental experience, uncooperative or negative behavior *(TPD p225; TOP p155)*.
-* **Principle:** teach the child a **competing response such as relaxation**, then introduce progressively more threatening stimuli; the link between stimulus and anxiety weakens. The patient substitutes an adaptive response (relaxation) for a maladaptive one (anxiety) *(TOP p155; TPD p225)*.
+* Demonstrated by **James**, popularized by **Wolpe** *(TPD4 p257)*; **Joseph Wolpe (1975)** *(TOP p155)*. It means to take away one's sensitivity to a type of behavior *(TPD4 p257)*.
+* **Indication:** children with pre-established fears, previous unpleasant dental experience, uncooperative or negative behavior *(TPD4 p257; TOP p155)*.
+* **Principle:** teach the child a **competing response such as relaxation**, then introduce progressively more threatening stimuli; the link between stimulus and anxiety weakens. The patient substitutes an adaptive response (relaxation) for a maladaptive one (anxiety) *(TOP p155; TPD4 p257)*.
 
-### Steps (Gale and Ayer, for dental phobia) *(TPD p225)*
+### Steps (Gale and Ayer, for dental phobia) *(TPD4 p257)*
 1. Teach the patient to induce a state of **deep muscle relaxation**.
 2. In the relaxed state, ask him to imagine scenes relevant to his fears.
 3. Present scenes in a **graduated fashion**: first those provoking only minimal anxiety, then more stressful situations.
 4. The patient conquers low and moderate anxiety stimuli before the more dramatic ones.
 
-### Hierarchy of Anxiety Evoking Stimuli (Howitt and Stricker) *(TPD p225)*
+### Hierarchy of Anxiety Evoking Stimuli (Howitt and Stricker) *(TPD4 p257)*
 **Injection > exposure to dental environment > dental drill > rubber dam > hand instruments > prophylaxis**
 
-### Preventive Desensitization *(TPD p225)*
+### Preventive Desensitization *(TPD4 p257)*
 * Graded introduction of the child to dentistry: tell-show-do and easy procedures first - **examination, prophylaxis, fluoride treatment, brushing instruction**.
 * The term is debated, because nothing can be desensitized unless previously sensitized; but through mass media, siblings, peers, parents and medical appointments, most children aged **30 months or older** are to a degree sensitized before their first appointment.
 * The method popularly used in children is **tell-show-do** *(TOP p155)*.
@@ -16756,32 +16767,41 @@ Draw **three linked boxes TELL - SHOW - DO** with the rule for each, and a strip
 
 #### 3. Modeling
 
-* Based on **Bandura's social learning theory**: learning or behavior acquisition occurs through observation of a suitable model performing a specific behavior *(TPD p225)*; introduced by **Bandura (1969)** *(TOP p155)*.
-* **Synonyms:** imitation, observational learning, identification, internalization, introjections, coping, social facilitation, contagion and role taking *(TPD p225)*.
-* Useful for the fearful child (Lampshire) *(TPD p221)*; improves apprehensive children with **no previous dental experience** (Klarman R 1980) *(TOP p155-157)*.
+* Based on **Bandura's social learning theory**: learning or behavior acquisition occurs through observation of a suitable model performing a specific behavior *(TPD4 p257)*; introduced by **Bandura (1969)** *(TOP p155)*.
+* **Synonyms:** imitation, observational learning, identification, internalization, introjections, coping, social facilitation, contagion and role taking *(TPD4 p257)*.
+* Useful for the fearful child (Lampshire) *(TPD4 p252)*; improves apprehensive children with **no previous dental experience** (Klarman R 1980) *(TOP p155-157)*.
 
-| Types and means | TPD p225 | TOP p155 |
+| Types and means | TPD4 p258 | TOP p155 |
 | :--- | :--- | :--- |
 | How | Audiovisual; live modeling by sibling or parent | Live models (siblings, parents); filmed models; posters; audiovisual aids |
 | Type of model | **Mastery** (cooperative patient who enjoys treatment); **coping** (just manages to cope up) | - |
 
-| Objectives (TPD p225) | Advantages (Rim and Masters, 1974; TPD p226) | Effective when (TOP p155) |
+| Objectives (TPD4 p258) | Advantages (Rim and Masters, 1974; TPD4 p258) | Effective when (TOP p155) |
 | :--- | :--- | :--- |
 | Stimulates acquisition of new behavior | Patient's attention is obtained | Observer is in a state of arousal |
 | Facilitates behavior already present in a more appropriate manner | Designed behavior is modeled | Model has relatively more status and prestige |
 | Elimination of avoidance behavior | Physical guidance of the desired behavior | There are positive consequences associated with the model's behavior |
 | Extinction of fear | Reinforcement of the guided behavior | - |
 
-* Effect is more pronounced if the model is of the **same age group** *(TPD p225)*. Live modeling needs no additional equipment, personnel or alteration in routine *(TOP p157)*.
-* **Evidence:** Johnson and Machen - a **12-minute** videotape of a child undergoing examination, radiographs, local anesthesia and restoration produced more positive behavior than controls; Chambers DW (1970) - both live and filmed modeling reduce fear and anxiety *(TPD p225)*.
+* Effect is more pronounced if the model is of the **same age group** *(TPD4 p258)*. Live modeling needs no additional equipment, personnel or alteration in routine *(TOP p157)*.
+* **Evidence:** Johnson and Machen - a **12-minute** videotape of a child undergoing examination, radiographs, local anesthesia and restoration produced more positive behavior than controls; Chambers DW (1970) - both live and filmed modeling reduce fear and anxiety *(TPD4 p258)*.
+
+### Newer Research on Modeling *(TPD4 p258)*
+| Study | Finding |
+| :--- | :--- |
+| Sharma Karan and Malik Manvi (2016) | **Mother as a live model** can be a highly effective regimen; live modeling can be safely incorporated in routine clinical practice |
+| Nada Farhat Mchayleh (2009) | Heart rates during treatment: live modeling with the **mother as model gave lower heart rates** than with the father as model or TSD (**p<0.01**); the model used and the child's age determine the results |
+| Roberts (2010), Shapiro (2007) | A patient can be conditioned to exhibit positive behavior after observing another patient, an older sibling or a family member in a similar situation, e.g. in the dental chair |
+
+* Its efficacy has been shown in situations requiring cooperation, aggressive behavior, language development and moral judgments *(TPD4 p258)*.
 
 
 #### 4. Behaviour Shaping
 
-* Based on principles of social learning; most behavior is learned, and learning is the establishment of a connection between a stimulus and a response - hence **stimulus-response (S-R) theory** *(TPD p226)*. Example: a child who links the reception room with a past unpleasant visit has fear and anxiety as **internal** response and crying as **external** response *(TOP p154)*.
-* The dentist or assistant is **teaching the child how to behave**, step by step; the child must be communicative and cooperative *(TPD p226; TOP p155)*.
+* Based on principles of social learning; most behavior is learned, and learning is the establishment of a connection between a stimulus and a response - hence **stimulus-response (S-R) theory** *(TPD4 p258)*. Example: a child who links the reception room with a past unpleasant visit has fear and anxiety as **internal** response and crying as **external** response *(TOP p154)*.
+* The dentist or assistant is **teaching the child how to behave**, step by step; the child must be communicative and cooperative *(TPD4 p258; TOP p155)*.
 
-### Behavior Shaping Model *(TPD p226)*
+### Behavior Shaping Model *(TPD4 p258)*
 1. State the general goal or task to the child at the outset.
 2. Explain the necessity for the procedure.
 3. Divide the explanation for the procedure slowly.
@@ -16793,9 +16813,9 @@ Draw **three linked boxes TELL - SHOW - DO** with the rule for each, and a strip
 
 #### 5. Contingency Management
 
-Based on **BF Skinner's operant conditioning** *(TPD p226)*.
+Based on **BF Skinner's operant conditioning** *(TPD4 p258)*.
 
-### Four Procedures *(TPD p226)*
+### Four Procedures *(TPD4 p259)*
 | Procedure | What is done | Response probability | Example |
 | :--- | :--- | :--- | :--- |
 | **Positive reinforcement ("reward")** | Pleasant stimulus presented | Increases | Praise, sticker |
@@ -16803,27 +16823,27 @@ Based on **BF Skinner's operant conditioning** *(TPD p226)*.
 | **Omission / time-out** | Pleasant stimulus withdrawn | Decreases | Asking the mother to stay out of the operatory |
 | **Punishment** | Unpleasant stimulus presented | Decreases | Voice control, hand over mouth exercise |
 
-[NOTE] The books differ on withdrawing the mother: TPD p226 gives it as **time-out (omission)**; TOP p157 gives withdrawal of the mother as an example of a **negative reinforcer**, "usually a termination of an aversive stimulus". Quote each with its source.
+[NOTE] The books differ on withdrawing the mother: TPD4 p259 gives it as **time-out (omission)**; TOP p157 gives withdrawal of the mother as an example of a **negative reinforcer**, "usually a termination of an aversive stimulus". Quote each with its source.
 
-### Types of Reinforcers *(TPD p226; TOP p157)*
+### Types of Reinforcers *(TPD4 p259; TOP p157)*
 | Type | Examples | Comment |
 | :--- | :--- | :--- |
 | **Material** | Stickers, pencils, small toys, games | Preferably not candies and sweets (they cause caries). Given **after** the procedure |
 | **Social** | Praise, positive facial expression, hand shake, smile, hug, pat on the shoulder or back | Best / most effective |
 | **Activity** | Cartoon show, visit to the park, TV show | Child must behave before he gets it |
 
-* **Rewards are given after, bribes before.** Bribes should not be given. The reward in one visit acts like a bribe for the next visit *(TPD p226)*.
-* Negative reinforcement is similar to the de-emphasis or substitution type of retraining *(TPD p226)*.
-* Levy and Domoto (1979): positive reinforcement highly preferred in Washington pedodontic practices *(TPD p226)*.
+* **Rewards are given after, bribes before.** Bribes should not be given. The reward in one visit acts like a bribe for the next visit *(TPD4 p259)*.
+* Negative reinforcement is similar to the de-emphasis or substitution type of retraining *(TPD4 p259)*.
+* Levy and Domoto (1979): positive reinforcement highly preferred in Washington pedodontic practices *(TPD4 p258)*.
 
 
 #### 6. Retraining
 
-* Similar to behavior shaping; designed to fabricate positive values and to replace negative behavior *(TPD p228)*.
-* **Indication:** considerable apprehension or negative behavior from a previous eventful dental visit, improper parental or peer orientation, or experience in a medical setting. Such a child associates every clinic and dentist with the old experience; the team must make this experience different *(TPD p228)*.
+* Similar to behavior shaping; designed to fabricate positive values and to replace negative behavior *(TPD4 p261)*.
+* **Indication:** considerable apprehension or negative behavior from a previous eventful dental visit, improper parental or peer orientation, or experience in a medical setting. Such a child associates every clinic and dentist with the old experience; the team must make this experience different *(TPD4 p261)*.
 * **Essence:** locate the problem so that it can be avoided or distracted, and build a new relation so the child forgets the previous thought process.
 
-| Approach | Example (TPD p228) |
+| Approach | Example (TPD4 p261) |
 | :--- | :--- |
 | **Avoidance** | Avoid extensive pulp therapy with pulp capping |
 | **De-emphasis and substitution** | Substitute high speed handpiece with spoon excavator |
@@ -16832,12 +16852,12 @@ Based on **BF Skinner's operant conditioning** *(TPD p226)*.
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Wolpe** - desensitization; **Bandura** - modeling; **Skinner** - contingency management; **Lenchner and Wright** - shaping *(TPD p224-226)*.
-* Most feared item is the **injection**, least feared is **prophylaxis** (Howitt and Stricker) *(TPD p225)*.
-* **30 months** - by this age most children are already sensitized *(TPD p225)*.
-* **Catch question:** negative reinforcement is not punishment: it **increases** behavior by removing something unpleasant *(TPD p226)*.
-* **Catch question:** which reinforcer is best? Social *(TPD p226; TOP p157)*.
-* **Catch question:** mastery versus coping model? Enjoys treatment versus just manages *(TPD p225)*.
+* **Wolpe** - desensitization; **Bandura** - modeling; **Skinner** - contingency management; **Lenchner and Wright** - shaping *(TPD4 p257-258)*.
+* Most feared item is the **injection**, least feared is **prophylaxis** (Howitt and Stricker) *(TPD4 p257)*.
+* **30 months** - by this age most children are already sensitized *(TPD4 p257)*.
+* **Catch question:** negative reinforcement is not punishment: it **increases** behavior by removing something unpleasant *(TPD4 p259)*.
+* **Catch question:** which reinforcer is best? Social *(TPD4 p259; TOP p157)*.
+* **Catch question:** mastery versus coping model? Enjoys treatment versus just manages *(TPD4 p258)*.
 
 
 #### 8. Must-Draw Diagram: Contingency Grid and Fear Ladder
@@ -16870,21 +16890,22 @@ Draw a **2 x 2 grid** (pleasant or unpleasant stimulus against presented or with
 
 
 ### High-Yield Viva Voce Pearls
-- Who popularized desensitization? (Answer: Wolpe; demonstrated by James [TPD p224].)
-- Give the hierarchy of Howitt and Stricker. (Answer: Injection, exposure to dental environment, dental drill, rubber dam, hand instruments, prophylaxis [TPD p225].)
+- Who popularized desensitization? (Answer: Wolpe; demonstrated by James [TPD4 p257].)
+- Give the hierarchy of Howitt and Stricker. (Answer: Injection, exposure to dental environment, dental drill, rubber dam, hand instruments, prophylaxis [TPD4 p257].)
 - What competing response is taught in desensitization? (Answer: Relaxation [TOP p155].)
-- Why is 'preventive desensitization' a conflicting term? (Answer: Nothing can be desensitized unless previously sensitized [TPD p225].)
-- Theory behind modeling? (Answer: Bandura's social learning theory [TPD p225].)
-- Types of models? (Answer: Mastery and coping [TPD p225].)
+- Why is 'preventive desensitization' a conflicting term? (Answer: Nothing can be desensitized unless previously sensitized [TPD4 p257].)
+- Theory behind modeling? (Answer: Bandura's social learning theory [TPD4 p257].)
+- Types of models? (Answer: Mastery and coping [TPD4 p258].)
 - When is modeling most effective? (Answer: Observer aroused, model of more status and prestige, positive consequences for the model [TOP p155].)
-- How long was the video of Johnson and Machen? (Answer: 12 minutes [TPD p225].)
-- Define behavior shaping. (Answer: Process which slowly develops a behavior by reinforcing successive approximations until the desired behavior is expressed - Lenchner and Wright 1975 [TPD p226].)
-- What is stimulus-response theory? (Answer: Learning is the establishment of a connection between a stimulus and a response [TPD p226].)
-- Name four parts of contingency management. (Answer: Positive reinforcement, negative reinforcement, omission or time out, punishment [TPD p226].)
-- Best type of reinforcer? (Answer: Social [TPD p226; TOP p157].)
-- Difference between reward and bribe? (Answer: Reward after the procedure, bribe before [TPD p226].)
-- Example of time-out? (Answer: Asking the mother to stay out of the operatory [TPD p226].)
-- Three approaches in retraining? (Answer: Avoidance, de-emphasis and substitution, distraction [TPD p228].)
+- How long was the video of Johnson and Machen? (Answer: 12 minutes [TPD4 p258].)
+- Who made the better live model in Mchayleh's study? (Answer: The mother - lower heart rates than with the father as model or with TSD, p<0.01, 2009 [TPD4 p258].)
+- Define behavior shaping. (Answer: Process which slowly develops a behavior by reinforcing successive approximations until the desired behavior is expressed - Lenchner and Wright 1975 [TPD4 p258].)
+- What is stimulus-response theory? (Answer: Learning is the establishment of a connection between a stimulus and a response [TPD4 p258].)
+- Name four parts of contingency management. (Answer: Positive reinforcement, negative reinforcement, omission or time out, punishment [TPD4 p258].)
+- Best type of reinforcer? (Answer: Social [TPD4 p259; TOP p157].)
+- Difference between reward and bribe? (Answer: Reward after the procedure, bribe before [TPD4 p259].)
+- Example of time-out? (Answer: Asking the mother to stay out of the operatory [TPD4 p259].)
+- Three approaches in retraining? (Answer: Avoidance, de-emphasis and substitution, distraction [TPD4 p261].)
 
 
 ---
@@ -16894,14 +16915,14 @@ Draw a **2 x 2 grid** (pleasant or unpleasant stimulus against presented or with
 **Category:** Behaviour Management | **Standard:** Short Note Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Distraction: audio (headphones) or audiovisual (television, video eyeglasses) (TPD p227-228).
-- Coping: cognitive and behavioral efforts to master, tolerate or reduce stressful situations (TPD p227; TOP p158).
-- Behavioral coping is visible to the dentist; cognitive coping is not (TPD p227).
+- Distraction: audio (headphones) or audiovisual (television, video games, audiovisual glasses) (TPD4 p259).
+- Coping: cognitive and behavioral efforts to master, tolerate or reduce stressful situations (TPD4 p260; TOP p158).
+- Behavioral coping is visible to the dentist; cognitive coping is not (TPD4 p260).
 - Audio analgesia or white noise: Gardner and Licklider, 1959 (TOP p157).
 - Biofeedback: instruments detect physiological processes associated with fear; Buonomono 1979 (TOP p157).
-- Hypnosis: first suggested by Franz A Mesmer, 1773 (TPD p229); hypnodontics - Richardson 1980 (TOP p158).
+- Hypnosis: first suggested by Franz A Mesmer, 1773 (TPD4 p263); hypnodontics - Richardson 1980 (TOP p158).
 - Signal system: child raises his hand when it hurts; Musslemann 1991 (TOP p158).
-- Drawings suit 3 to 5 years; poetry above 7 years (TPD p229).
+- Drawings suit 3 to 5 years; poetry above 7 years (TPD4 p262).
 
 > [!TIP]
 > **Clinical Pearl:** Let the child choose the cartoon or the music: choosing the distraction himself gives him control over the unpleasant stimulus.
@@ -16915,17 +16936,17 @@ Draw a **2 x 2 grid** (pleasant or unpleasant stimulus against presented or with
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Short Notes (5 Marks each):** (a) Distraction (*TPD p235*); (b) Hypnosis in pediatric dentistry; (c) Coping; (d) Audio analgesia; (e) Use of poetry and drawings.
+* **Short Notes (5 Marks each):** (a) Distraction (*TPD4 p267*); (b) Hypnosis in pediatric dentistry; (c) Coping; (d) Audio analgesia; (e) Use of poetry and drawings.
 * **Brief Answers (2 Marks each):** (1) What is audio analgesia / white noise? (*TOP p160*); (2) What is hypnodontics? (*TOP p160*); (3) Biofeedback; (4) Visual imagery; (5) Signal system; (6) Functions of humor.
 
 ### Definitions (quote word for word)
-> **Externalization (TPD):** "It is a process by which child's attention is focused away from the sensation associated with dental treatment by involving in verbal or dental activity." *(TPD Reference, p226)*
+> **Externalization (TPD4):** "It is a process by which child's attention is focused away from the sensation associated with dental treatment by involving in verbal or dental activity." *(TPD4 Reference, p259)*
 
-> **Coping (TPD):** "Coping refers to cognitive and behavioral efforts made by individuals to master, tolerate or reduce stressful situations." *(TPD Reference, p227)*
+> **Coping (TPD4):** "Coping refers to cognitive and behavioral efforts made by individuals to master, tolerate, or reduce stressful situations." *(TPD4 Reference, p260)*
 
 > **Coping (TOP; author printed "Lazaue 1980"):** "It is the mechanism by which the child copes up with the dental treatment. It is defined as the cognitive and behavioral efforts made by an individual to master, tolerate or reduce stressful situations." *(TOP Reference, p158)*
 
-> **Hypnosis (TPD):** "It is defined as a state of mental relaxation and restricted awareness in which subjects are usually engrossed in their inner experiences such as imagery, are less analytical and logical in their thinking and have enhanced capacity to respond to suggestions in an automatic and dissociated manner." *(TPD Reference, p229)*
+> **Hypnosis (TPD4):** "It is defined as a state of mental relaxation and restricted awareness in which subjects are usually engrossed in their inner experiences such as imagery, are less analytical and logical in their thinking, and have enhanced capacity to respond to suggestions in an automatic and dissociated manner." *(TPD4 Reference, p263)*
 
 > **Hypnosis (TOP):** "Hypnosis is an altered state of consciousness characterized by a heightened suggestibility to produce desirable behavioral and physiological changes." *(TOP Reference, p158)*
 
@@ -16934,10 +16955,10 @@ Draw a **2 x 2 grid** (pleasant or unpleasant stimulus against presented or with
 
 #### 2. Externalization, Distraction and Visual Imagery
 
-### Externalization *(TPD p226)*
+### Externalization *(TPD4 p259)*
 **Objectives:** to decrease perception of unpleasantness; to interest and involve children. Components: distraction and involvement *(TOP p149)*.
 
-### Distraction *(TPD p227)*
+### Distraction *(TPD4 p259)*
 * A newer method: the patient is distracted from the **sounds and/or sight** of dental treatment, reducing anxiety. Objective: relax the patient and reduce anxiety.
 * Use stories and fairy tales, slow instrumental music; music eliminates unpleasant sounds like the handpiece.
 * The **choice is made by the patient**: gives control and a familiar environment. Also a placebo effect.
@@ -16945,20 +16966,23 @@ Draw a **2 x 2 grid** (pleasant or unpleasant stimulus against presented or with
 | Type | How | Mechanism |
 | :--- | :--- | :--- |
 | **Audio** | Audio presentation through headphones throughout treatment | Masks unpleasant sounds |
-| **Audiovisual** | Audiovisual presentation through television during the entire treatment | **Multisensory**: the screen hides the sight and the sound hides the handpiece |
+| **Audiovisual** | Audiovisual presentation through television during the entire treatment; also by **video games** or **audiovisual glasses** | **Multisensory**: the screen hides the sight and the sound hides the handpiece |
 
-### Research *(TPD p228)*
+### Research *(TPD4 p260)*
 * Levy and Domoto (1979): highly preferred technique in Washington.
 * Magora F (2010): audiovisual wireless eyeglasses replace environmental signals with a pleasant movie; possible nonpharmacological sedation for uncooperative, very anxious children.
 * Frere CL (2001), Bensten B (2001), Prabhakar AR (2007), Ram D (2010): audiovisual distraction is a promising additional nonpharmacological mode of sedation.
+* Abdelmonien Soad and Mahmoud Sara (2015): passive, active and passive-active distraction all reduce pain perception during local anesthesia administration.
+* Agarwal Nidhi and Dhawan Jayata (2017): **EMLA cream** (eutectic mixture of local anesthetic) **with AV aids** was better than EMLA without AV aids, followed by benzocaine with AV aids.
+* Sivakumar (2014): **3D glasses** for audiovisual distraction during local anesthesia help to reduce anxiety, with a better effect than music.
 
-### Visual Imagery *(TPD p228)*
+### Visual Imagery *(TPD4 p262)*
 **Controlled day dreaming.** The subject imagines being in his favorite place or performing his favorite activity, which acts as a fantasy during treatment.
 
 
 #### 3. Assimilation and Coping
 
-* Stress increases pain perception; coping decreases it by a process called **assimilation** *(TPD p227)*.
+* Stress increases pain perception; coping decreases it by a process called **assimilation** *(TPD4 p260)*.
 * Patients under stress draw comfort or reassurance from an **authority figure**, so establish a close, trusting relationship *(TOP p158)*.
 
 | Type | What it is | Visible? |
@@ -16966,18 +16990,18 @@ Draw a **2 x 2 grid** (pleasant or unpleasant stimulus against presented or with
 | **Behavioral** | Physical or verbal activities, e.g. inquisitive questions about the procedure | Readily visible to the dentist |
 | **Cognitive** | Manipulation of emotions; child silent and thinking to keep calm | Not visible, but crucial for dealing with treatment and a positive outlook |
 
-*(TPD p227; TOP p158)*
+*(TPD4 p260; TOP p158)*
 
 ### Cognitive Strategies (Sandra L Curry, 1988) *(TOP p158)*
 1. Maintain realistic perspective on events at hand - **reality-oriented working**.
 2. Perceive the situation as less threatening - **cognitive reappraisal**.
 3. Calm and reassure themselves that everything will be all right - **emotion regulating cognitions**.
 
-* Children taught imagery, relaxation and self-talk showed less stress *(TPD p227)*.
+* Children taught imagery, relaxation and self-talk showed less stress *(TPD4 p260)*.
 * **Signal system:** when it hurts, the child raises his hand (Musslemann 1991) *(TOP p158)*.
 * Normal coping mechanisms used by dentists: friendliness, support and reassurance *(TOP p158)*.
 
-### Coping Strategies and Dentist's Behavior *(TPD p227)*
+### Coping Strategies and Dentist's Behavior *(TPD4 p261)*
 | Coping strategy | Dentist's behavior |
 | :--- | :--- |
 | 1. Distraction / displacement | Talk to patient about hobbies, or just babble |
@@ -17009,7 +17033,7 @@ Draw a **2 x 2 grid** (pleasant or unpleasant stimulus against presented or with
 
 #### 5. Poetry and Drawings
 
-*(TPD p229)*
+*(TPD4 p262-263)*
 
 | Point | Poetry | Drawings |
 | :--- | :--- | :--- |
@@ -17022,17 +17046,17 @@ Draw a **2 x 2 grid** (pleasant or unpleasant stimulus against presented or with
 
 #### 6. Hypnosis
 
-* First suggested by **Franz A Mesmer**, a Viennese physician, in **1773** *(TPD p229)*. One of the most effective nonpharmacologic therapies for children (Romanson 1981) *(TOP p158)*.
+* First suggested by **Franz A Mesmer**, a Viennese physician, in **1773** *(TPD4 p263)*. One of the most effective nonpharmacologic therapies for children (Romanson 1981) *(TOP p158)*.
 * In dentistry: **hypnodontics** (Richardson 1980), psychosomatic or suggestion therapy. Greatest benefit: reduces anxiety and pain *(TOP p158)*.
 
-### Uses (Hennon) *(TPD p229)*
+### Uses (Hennon) *(TPD4 p263)*
 1. Reduce nervousness and apprehension.
 2. Eliminate defense mechanisms used to postpone dental work.
 3. Control functional or psychosomatic gagging (printed "gapping").
 4. Prevent thumb sucking and bruxism.
 5. Induce anesthesia.
 
-### Technique *(TPD p229-230)*
+### Technique *(TPD4 p263)*
 | Step | What is done |
 | :--- | :--- |
 | **1. Patient preparation** | Informed consent from parent and child (Children Act of 1989); simple verbal explanation; answer questions |
@@ -17045,11 +17069,11 @@ Draw a **2 x 2 grid** (pleasant or unpleasant stimulus against presented or with
 #### 7. High-Yield Viva Pearls & Rapid Review
 
 * **White noise** = audio analgesia, 1959; **biofeedback** 1979; **hypnodontics** 1980 *(TOP p157-158)*.
-* **Mesmer 1773** *(TPD p229)*.
+* **Mesmer 1773** *(TPD4 p263)*.
 * Relaxation practice **15 min per day** *(TOP p158)*.
-* Drawings **3-5 years**, poetry **above 7 years** *(TPD p229)*.
-* **Catch question:** which coping can the dentist not see? Cognitive *(TPD p227)*.
-* **Catch question:** what is controlled day dreaming? Visual imagery *(TPD p228)*.
+* Drawings **3-5 years**, poetry **above 7 years** *(TPD4 p262)*.
+* **Catch question:** which coping can the dentist not see? Cognitive *(TPD4 p260)*.
+* **Catch question:** what is controlled day dreaming? Visual imagery *(TPD4 p262)*.
 
 
 #### 8. Must-Draw Diagram: Five Steps of Hypnosis and Two Kinds of Coping
@@ -17063,7 +17087,7 @@ Draw a **five-step flow** (preparation, induction, deepening, posthypnotic sugge
 
 | Point | Audio distraction | Audiovisual distraction | Audio analgesia |
 | --- | --- | --- | --- |
-| Means | Headphones | Television or video eyeglasses | Intense sound (white noise) |
+| Means | Headphones | Television, video games or audiovisual glasses | Intense sound (white noise) |
 | Blocks | Sound | Sight and sound | Attention to pain |
 | Purpose | Reduce anxiety | Reduce anxiety, multisensory | Reduce pain |
 
@@ -17082,21 +17106,207 @@ Draw a **five-step flow** (preparation, induction, deepening, posthypnotic sugge
 
 
 ### High-Yield Viva Voce Pearls
-- Define externalization. (Answer: Process by which the child's attention is focused away from the sensation associated with dental treatment by involving in verbal or dental activity [TPD p226].)
-- Types of distraction? (Answer: Audio and audiovisual [TPD p227].)
-- Why let the child choose the distraction? (Answer: It gives control over the unpleasant stimulus and a familiar feeling [TPD p227].)
+- Define externalization. (Answer: Process by which the child's attention is focused away from the sensation associated with dental treatment by involving in verbal or dental activity [TPD4 p259].)
+- Types of distraction? (Answer: Audio and audiovisual [TPD4 p259].)
+- Three means of audiovisual distraction? (Answer: Television, video games, audiovisual glasses [TPD4 p259].)
+- Music or 3D glasses during local anesthesia? (Answer: 3D glasses had the better effect - Sivakumar 2014 [TPD4 p260].)
+- Why let the child choose the distraction? (Answer: It gives control over the unpleasant stimulus and a familiar feeling [TPD4 p259].)
 - What is audio analgesia? (Answer: White noise - a sound so intense the patient finds it difficult to attend to anything else; Gardner, Licklider 1959 [TOP p157].)
 - What is biofeedback? (Answer: Instruments detect physiological processes associated with fear and the subject learns to control them; Buonomono 1979 [TOP p157].)
-- Define coping. (Answer: Cognitive and behavioral efforts made by individuals to master, tolerate or reduce stressful situations [TPD p227].)
-- Two types of coping? (Answer: Behavioral (visible) and cognitive (not visible) [TPD p227].)
-- What is assimilation? (Answer: The process by which coping decreases pain perception [TPD p227].)
+- Define coping. (Answer: Cognitive and behavioral efforts made by individuals to master, tolerate or reduce stressful situations [TPD4 p260].)
+- Two types of coping? (Answer: Behavioral (visible) and cognitive (not visible) [TPD4 p260].)
+- What is assimilation? (Answer: The process by which coping decreases pain perception [TPD4 p260].)
 - What is the signal system? (Answer: Child raises his hand when it hurts - Musslemann 1991 [TOP p158].)
 - Five functions of humor? (Answer: Social, emotional, informative, motivation, cognitive [TOP p157].)
-- Who first suggested hypnosis? (Answer: Franz A Mesmer, 1773 [TPD p229].)
+- Who first suggested hypnosis? (Answer: Franz A Mesmer, 1773 [TPD4 p263].)
 - What is hypnodontics? (Answer: Hypnosis used in dentistry - Richardson 1980 [TOP p158].)
-- Steps of hypnosis? (Answer: Preparation, induction, deepening, posthypnotic suggestion, alerting the patient [TPD p229-230].)
-- Age for poetry and for drawings? (Answer: Above 7 years; 3 to 5 years [TPD p229].)
+- Steps of hypnosis? (Answer: Preparation, induction, deepening, posthypnotic suggestion, alerting the patient [TPD4 p263].)
+- Age for poetry and for drawings? (Answer: Above 7 years; 3 to 5 years [TPD4 p262].)
 - How long should relaxation be practised at home? (Answer: At least 15 minutes per day [TOP p158].)
+
+
+---
+
+<a id='behav_ch21_newer_techniques'></a>
+## Newer Techniques: Ask-Tell-Ask, Tell-Play-Do, Signaling, Memory Restructuring and Relaxation
+**Category:** Behaviour Management | **Standard:** Short Note Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Nonverbal communication: reinforcement and guidance of behavior through appropriate contacts, posture, facial expression and body language (TPD4 p254).
+- Descriptive praise names the specific cooperative behavior: 'Thank you for sitting still', not 'good job' (TPD4 p255).
+- Signaling: a raised hand or finger means stop; prompt response improves trust - Armfield 2013 (TPD4 p255).
+- Positive previsit imagery: positive photographs of dentistry shown in the waiting area before the appointment (TPD4 p255).
+- Two new alternatives to tell-show-do: Ask-Tell-Ask and Tell-Play-Do (TPD4 p256).
+- Memory restructuring (Kenath 2013) has 4 components: visual reminder, positive reinforcement through visualization, concrete example to encode sensory details, sense of accomplishment (TPD4 p261).
+- Relaxation breathing is the counterpart of the fight or flight reaction; progressive muscle relaxation is tense, then relax, muscle by muscle (TPD4 p262).
+
+> [!TIP]
+> **Clinical Pearl:** Agree on the stop signal before you start, and when the hand goes up, stop at once: trust comes from the prompt response, not from the signal itself.
+
+> [!NOTE]
+> **Layman's Intuition — Learning to Ride a Bicycle:**
+> The child looks at pictures of cyclists, watches a friend, practises on a toy, and knows that a raised hand makes you hold the saddle. Afterwards you show the photograph of the smile, not of the fall, and the next ride begins with a good memory.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Enumerate the nonpharmacologic behavior management techniques. Describe the newer techniques.
+* **Short Notes (5 Marks each):** (a) Memory restructuring; (b) Ask-Tell-Ask and Tell-Play-Do; (c) Signaling; (d) Relaxation breathing and progressive muscle relaxation; (e) Positive previsit imagery and direct observation.
+* **Brief Answers (2 Marks each):** (1) Define nonverbal communication; (2) Descriptive praise with an example; (3) Four components of memory restructuring; (4) Objectives of direct observation; (5) Principle of progressive muscle relaxation.
+
+### Definitions (quote word for word)
+> **Nonverbal communication:** "Nonverbal communication is the reinforcement and guidance of behavior through appropriate contacts, posture, facial expression and body language." *(TPD4 Reference, p254)*
+
+> **Descriptive praise:** "This praise emphasizes specific cooperative behaviors (e.g. 'Thank you for sitting still', 'you are doing a great job keeping your hands in your lap') rather than a generalized praise (e.g. 'good job')." *(TPD4 Reference, p255)*
+
+> **Positive previsit imagery:** "Patients are shown positive photographs and images of dentistry and dental treatment in the waiting area before the dental appointment." *(TPD4 Reference, p255)*
+
+> **Direct observation:** "Patients are shown a video or are permitted to directly observe a young cooperative patient undergoing dental treatment." *(TPD4 Reference, p258)*
+
+> **Memory restructuring (Kenath 2013):** "It is a behavioral approach in which memories associated with a negative or difficult event (e.g. first dental visit, LA, restorative procedures, extraction) are restructured into the positive memories using information suggested after the event has taken place." *(TPD4 Reference, p261)*
+
+
+#### 2. Preparing the Child: Previsit Imagery and Direct Observation
+
+| Point | Positive previsit imagery *(TPD4 p255)* | Direct observation *(TPD4 p258)* |
+| :--- | :--- | :--- |
+| **What is shown** | Positive photographs and images of dentistry and dental treatment | A video, or a young cooperative patient being treated, watched directly |
+| **When / where** | In the waiting area, before the appointment | Before the child's own treatment (extra: the book gives no timing) |
+| **Objective 1** | Give children and parents visual information on what to expect during the visit | Familiarize the patient with the dental setting (printed "sitting") and the specific steps of a procedure |
+| **Objective 2** | Give children context, to be able to ask the provider relevant questions before procedures are initiated | Give patient and parents an opportunity to ask questions about the procedure in a safe environment |
+
+[NOTE] Direct observation overlaps with **modeling** (audiovisual or live); the book lists it separately, straight after modeling *(TPD4 p258)*.
+
+
+#### 3. Talking With the Child: Nonverbal Communication, Praise and Signaling
+
+### Nonverbal Communication *(TPD4 p254)*
+**Objectives:**
+1. Enhances the effectiveness of other communicative management techniques.
+2. Gains patient attention and compliance and motivates him.
+
+### Descriptive Praise *(TPD4 p255)*
+| Descriptive praise | Generalized praise |
+| :--- | :--- |
+| Names the specific cooperative behavior | Names no behavior |
+| "Thank you for sitting still"; "you are doing a great job keeping your hands in your lap" | "Good job" |
+
+### Signaling *(TPD4 p255)*
+* The patient communicates with the dental team **during any phase of treatment** by a **previously established signal with specific meanings**.
+* Raising a **hand or a finger** tells the team that he wishes to **stop** the treatment, for a rest break or to report any unpleasant feeling.
+* **Armfield (2013):** the relationship of trust is greatly improved when the clinician responds **promptly and appropriately** to the signal.
+* The same idea is the **signal system** of TOP: the child raises his hand when it hurts (Musslemann 1991) *(TOP p158)*.
+
+
+#### 4. New Alternatives to Tell-Show-Do
+
+*(TPD4 p256)*
+
+### Ask-Tell-Ask
+| Step | What the dentist does |
+| :--- | :--- |
+| **Ask** | Inquires about the patient's visit and feelings towards or about any planned procedure |
+| **Tell** | Explains the procedures through demonstrations in a nonthreatening language appropriate to the cognitive level of the patient |
+| **Ask** | Inquires again if the patient understands and how he or she feels about the impending treatment |
+
+### Tell-Play-Do
+* Based on the **learning theory**, where there is interchange of thought and two-way interchange of information.
+* Done by performing dental treatment on **dental imitating toys**: the child understands the dentist's frame of reference, feels more comfortable and develops cooperative behavior.
+* **Source given:** Vishwakarma (2017), a randomized controlled trial of two behavior modification techniques in children of **5-7 years**.
+
+
+#### 5. Memory Restructuring
+
+*(TPD4 p261; Kenath 2013 as printed)*
+
+* Negative memories of a difficult event (**first dental visit, local anesthesia, restorative procedures, extraction**) are turned into positive ones with information suggested **after** the event.
+* **Objective:** restructures difficult or negative past dental experience and improves patient behavior at **subsequent dental visits**.
+
+| Component | Example |
+| :--- | :--- |
+| **1. Visual reminder** | A photograph of the child smiling at the initial visit, i.e. before the difficult experience |
+| **2. Positive reinforcement through visualization** | Extra: ask whether the child told the parents how well he did |
+| **3. Concrete example to encode sensory details** | Extra: praise a particular act, such as keeping the hands still, and let him show it |
+| **4. Sense of accomplishment** | Extra: ask the child to show or tell what he managed |
+
+The book gives an example only for the visual reminder; the other three examples are extra.
+
+
+#### 6. Relaxation Breathing and Progressive Muscle Relaxation
+
+### Relaxation Breathing (Diaphragmatic Breathing) *(TPD4 p262)*
+* Believed to benefit almost every fearful patient, through **paced breathing**.
+* Its physiologic changes form a counterpart to the emergency **"fight or flight reaction"** of an anxious individual.
+* It is difficult to be tense and to breathe from the abdomen at the same time.
+* **Evidence on pain is mixed:** a systematic review for 1996-2005 found **no association** between rhythmic breathing relaxation and pain relief in a single identified study; one recent study shows that it does lower **both anxiety and perceived pain**.
+* **Armfield (2013):** easy to perform; can be used in the dental chair immediately before treatment, or at home.
+* **Milgron (2009, as printed):** provides more oxygen to the body, thus reducing the heart rate.
+
+### Progressive Muscle Relaxation *(TPD4 p262)*
+* **Principle:** muscle physiology - even if the muscle is tensed, releasing the tension causes relaxation in the muscle.
+* **Process:** the patient focuses on specific voluntary muscles and, **in sequence, tenses and then relaxes** each one.
+* **Effects as the sequence progresses:** breathing slower and deeper; heart rate and BP decrease; vasodilation in the small capillaries of the extremities (printed "extreme") may occur; a subjective sense of calmness and ease.
+* **Link:** deep muscle relaxation is also the inhibitor of anxiety in Wolpe's **desensitization** *(TPD4 p257)*. TOP asks for practice at home for at least 15 minutes per day *(TOP p158)*.
+
+
+#### 7. High-Yield Viva Pearls & Rapid Review
+
+* **Armfield 2013** - signaling and breathing; **Kenath 2013** - memory restructuring; **Vishwakarma 2017** - Tell-Play-Do *(TPD4 p255-262)*.
+* **Catch question:** which technique acts after the visit? **Memory restructuring** *(TPD4 p261)*.
+* **Catch question:** is "good job" descriptive praise? No, it is generalized praise *(TPD4 p255)*.
+* **Catch question:** what replaces "show" in Tell-Play-Do? **Play** with dental imitating toys *(TPD4 p256)*.
+* **Catch question:** what is the opposite of the fight or flight reaction? The changes of **diaphragmatic breathing** *(TPD4 p262)*.
+
+
+#### 8. Must-Draw Diagram: Newer Techniques Along the Visit
+
+Draw a **time line of three boxes - before, during and after the visit** - and put each technique in its box, with the four components of memory restructuring in the last one. The grouping by time is extra; the techniques are from *TPD4 p254-262*. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Tell-Show-Do versus Ask-Tell-Ask versus Tell-Play-Do
+
+| Point | Tell-Show-Do | Ask-Tell-Ask | Tell-Play-Do |
+| --- | --- | --- | --- |
+| Author given | Addleston 1959 | Not given | Vishwakarma 2017 (study cited) |
+| Middle step | Demonstration on self or inanimate object | Explanation through demonstrations | Child treats dental imitating toys |
+| Last step | Perform exactly as shown | Ask if he understands and how he feels | Perform the treatment |
+| Special strength | Cornerstone; all senses used | Finds out the child's feelings | Two-way interchange; learning theory |
+
+
+##### Relaxation Breathing versus Progressive Muscle Relaxation
+
+| Point | Relaxation breathing | Progressive muscle relaxation |
+| --- | --- | --- |
+| Tool | Paced, diaphragmatic breathing | Tense, then relax voluntary muscles in sequence |
+| Basis | Counterpart to fight or flight reaction | Releasing tension relaxes the muscle |
+| Effect | More oxygen, lower heart rate; may lower anxiety and pain | Slower breathing, lower heart rate and BP, vasodilation, calmness |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Time line of three boxes (before, during, after the visit) with the newer techniques in each and the four components of memory restructuring.
+
+
+### High-Yield Viva Voce Pearls
+- Define nonverbal communication. (Answer: The reinforcement and guidance of behavior through appropriate contacts, posture, facial expression and body language [TPD4 p254].)
+- Objectives of nonverbal communication? (Answer: Enhances the effectiveness of other communicative techniques; gains attention and compliance and motivates the patient [TPD4 p254].)
+- What is descriptive praise? (Answer: Praise that emphasizes specific cooperative behaviors, e.g. 'Thank you for sitting still' [TPD4 p255].)
+- What is signaling? (Answer: Use of a previously established signal, such as a raised hand or finger, to tell the team to stop or that something is unpleasant [TPD4 p255].)
+- Who linked prompt response to the signal with trust? (Answer: Armfield, 2013 [TPD4 p255].)
+- What is positive previsit imagery? (Answer: Showing positive photographs and images of dentistry in the waiting area before the appointment [TPD4 p255].)
+- Name the new alternatives to TSD. (Answer: Ask-Tell-Ask and Tell-Play-Do [TPD4 p256].)
+- What is asked in the second 'Ask' of Ask-Tell-Ask? (Answer: Whether the patient understands and how he feels about the impending treatment [TPD4 p256].)
+- On what theory is Tell-Play-Do based? (Answer: Learning theory, with two-way interchange of information; it uses dental imitating toys [TPD4 p256].)
+- Objectives of direct observation? (Answer: Familiarize the patient with the dental setting and steps; opportunity to ask questions in a safe environment [TPD4 p258].)
+- What is memory restructuring? (Answer: Memories of a negative or difficult event are restructured into positive ones using information suggested after the event - Kenath 2013 [TPD4 p261].)
+- Four components of memory restructuring? (Answer: Visual reminder, positive reinforcement through visualization, concrete example to encode sensory details, sense of accomplishment [TPD4 p261].)
+- Example of a visual reminder? (Answer: Photograph of the child smiling at the initial visit [TPD4 p261].)
+- How does relaxation breathing work? (Answer: Paced diaphragmatic breathing gives changes that counter the fight or flight reaction [TPD4 p262].)
+- Principle of progressive muscle relaxation? (Answer: Releasing the tension of a tensed muscle causes relaxation in it; muscles are tensed and relaxed in sequence [TPD4 p262].)
+- Does relaxation breathing relieve pain? (Answer: Evidence is mixed: no association in a 1996-2005 systematic review, but one recent study shows lower anxiety and perceived pain [TPD4 p262].)
 
 
 ---
@@ -17106,12 +17316,12 @@ Draw a **five-step flow** (preparation, induction, deepening, posthypnotic sugge
 **Category:** Behaviour Management | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
 
 ### High-Yield Key Points
-- Voice control: Pinkham, 1985 - sudden and firm commands to get the child's attention and stop the current activity (TPD p229).
+- Voice control: Pinkham, 1985 - sudden and firm commands to get the child's attention and stop the current activity (TPD4 p262).
 - Implosion (flooding) therapy comprises HOME, voice control and physical restraints (TOP p158).
-- Hand over mouth: first described by Evangeline Jordan, 1920 (TPD p230; TOP p158).
+- Hand over mouth: first described by Evangeline Jordan, 1920 (TPD4 p263; TOP p158).
 - HOME: healthy child of 3-6 years who understands but is defiant or hysterical; not longer than 20-30 seconds (TOP p159).
-- HOMAR: nostrils pinched for 15 seconds; Belanger 1993 - should be avoided (TOP p159); legally more objectionable (TPD p230).
-- Protective stabilization needs documented informed consent; never as punishment or for staff convenience (TPD p231).
+- HOMAR: nostrils pinched for 15 seconds; Belanger 1993 - should be avoided (TOP p159); legally more objectionable (TPD4 p265).
+- Protective stabilization needs documented informed consent; never as punishment or for staff convenience (TPD4 p265).
 - Active restraint: without a device; passive: with a device (TOP p159).
 
 > [!TIP]
@@ -17126,28 +17336,28 @@ Draw a **five-step flow** (preparation, induction, deepening, posthypnotic sugge
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Give the indications, procedure and modifications of HOME. Add a note on physical restraints. (*TPD questionnaire, p235*)
-* **Short Notes (5 Marks each):** (a) Voice control (*TOP p160*); (b) HOME (*TOP p160*); (c) Mechanical restraints used for immobilization (*TPD p235*); (d) Implosion therapy.
+* **Long Essay (15 Marks):** Give the indications, procedure and modifications of HOME. Add a note on physical restraints. (*TPD4 questionnaire, p267*)
+* **Short Notes (5 Marks each):** (a) Voice control (*TOP p160*); (b) HOME (*TOP p160*); (c) Mechanical restraints used for immobilization (*TPD4 p267*); (d) Implosion therapy.
 * **Brief Answers (2 Marks each):** (1) What is aversive conditioning? (*TOP p160*); (2) HOMAR; (3) Papoose board; (4) Pedi-Wrap; (5) Contraindications of protective stabilization.
 
 ### Definitions (quote word for word)
-> **Voice control (TPD):** "Sudden and firm commands that are used to get the child's attention and stop the child from his current activity." *(TPD Reference, p229)*
+> **Voice control (TPD4):** "Sudden and firm commands that are used to get the child's attention and stop the child from his current activity." *(TPD4 Reference, p262)*
 
 > **Voice control (TOP):** "It is the modification of intensity and pitch of one's own voice in an attempt to dominate the interaction between the dentist and the child." *(TOP Reference, p158)*
 
-> **Flooding technique (TPD):** "Described as behavior modification technique that eliminates a child's attempts to avoid experiences that he perceives to be undesirable, e.g. hand over mouth (HOM), physical restraints." *(TPD Reference, p228)*
+> **Flooding technique (TPD4):** "Described as behavior modification technique that eliminates a child's attempts to avoid experiences that he perceives to be undesirable, for example, HOM, physical restraints." *(TPD4 Reference, p262)*
 
 > **Implosion therapy (TOP):** "Sudden flooding with a barrage of stimuli which have affected him adversely and the child has no other choice but to face the stimuli until a negative response disappears." *(TOP Reference, p158)*
 
-> **Hand over mouth, Evangeline Jordan (1920):** "If a normal child will not listen but continues to cry and struggle - hold a folded napkin over the child's mouth and gently but firmly hold the mouth shut. His scream increases his condition of hysteria, but if the mouth is held closed, there is little sound, and he soon begins to reason." *(TPD Reference, p230)*
+> **Hand over mouth, Evangeline Jordan (1920):** "If a normal child will not listen but continues to cry and struggle - hold a folded napkin over the child's mouth and gently but firmly hold the mouth shut. His scream increases his condition of hysteria, but if the mouth is held closed, there is little sound, and he soon begins to reason." *(TPD4 Reference, p263)*
 
 
 #### 2. Voice Control
 
-**Given by Pinkham in 1985** *(TPD p229)*.
+**Given by Pinkham in 1985** *(TPD4 p262)*.
 
-* A soft, monotonous, soothing conversation can also be used, functioning like music to set the mood. In both, **what is heard is more important**, because the dentist influences behavior directly and not through understanding *(TPD p229)*.
-* Tone of voice and facial expression function like a mirror *(TPD p229)*.
+* A soft, monotonous, soothing conversation can also be used, functioning like music to set the mood. In both, **what is heard is more important**, because the dentist influences behavior directly and not through understanding *(TPD4 p262)*.
+* Tone of voice and facial expression function like a mirror *(TPD4 p262)*.
 * Change in tone from **gentle to firm** gains attention and reminds the child that the dentist is an authority figure *(TOP p158)*.
 * Used with some form of physical restraint and HOME; considered acceptable by parents for nearly all dental procedures (Henry and Marilyn 1984) *(TOP p158)*.
 
@@ -17157,7 +17367,7 @@ Draw a **five-step flow** (preparation, induction, deepening, posthypnotic sugge
 | Avoid negative or avoidance behavior | - | - |
 | Establish authority | - | - |
 
-*(TPD p229)*
+*(TPD4 p262)*
 
 
 #### 3. Aversive Conditioning and HOME
@@ -17165,23 +17375,23 @@ Draw a **five-step flow** (preparation, induction, deepening, posthypnotic sugge
 ### Aversive Conditioning *(TOP p158)*
 A child who displays negative behavior and does not respond to moderate behavior modification falls into **Frankl's definitely negative** category. Aversive conditioning can be a safe and effective method of managing extremely negative behavior; obtain **parental consent** before use (Patricia P Hagan 1984). Two common methods: **HOME and physical restraint**.
 
-### Names for Hand Over Mouth *(TPD p230)*
+### Names for Hand Over Mouth *(TPD4 p263)*
 | Name | Author |
 | :--- | :--- |
 | Hand over mouth, first described | Dr Evangeline Jordan, 1920 |
 | Aversive conditioning | Lenchner and Wright (1975) |
 | Emotional surprise therapy | Lampshire |
-| Hand over mouth airway restricted (HOMAR) | Levitas (1947) as printed; the TPD bibliography dates the Levitas HOME paper 1974 |
+| Hand over mouth airway restricted (HOMAR) | Levitas (1947) as printed; the TPD4 bibliography dates the Levitas HOME paper 1974 |
 | Aversion | Crammer (1973) |
 
-### Objectives *(TPD p230)*
+### Objectives *(TPD4 p264)*
 1. Gain the child's attention, enabling communication so that appropriate behavioral expectations can be explained.
 2. Eliminate inappropriate avoidance behavior and establish appropriate learned response.
 3. Increase the child's confidence in coping with anxiety provoking dental stimuli.
 4. Assure child safety in delivery of quality dental care.
 
 ### Indications and Contraindications
-| | TPD p230 | TOP p159 |
+| | TPD4 p264 | TOP p159 |
 | :--- | :--- | :--- |
 | **Indications** | Healthy child able to understand and cooperate but who exhibits defiant, obstreperous or hysterical behavior | Healthy child who can understand but exhibits defiance and hysterical behavior; **3-6 years old**; understands simple verbal commands; uncontrollable behavior |
 | **Contraindications** | Immature child; when it prevents the child from breathing; when the dentist is emotionally involved with the child | Child **under 3 years**; handicapped, immature or frightened child; physical, mental and emotional handicap |
@@ -17195,14 +17405,14 @@ A child who displays negative behavior and does not respond to moderate behavior
 ### Technique, Step by Step
 1. Determine the child's behavior; confirm the indication and consent *(TOP p159)*.
 2. Place the hand firmly over the child's mouth; **airway not restricted** *(TOP p159)*.
-3. Calmly explain behavioral expectations **close to the child's ear** *(TOP p159)*. Tell the child the hand will be removed as soon as appropriate behavior begins *(TPD p230)*.
+3. Calmly explain behavioral expectations **close to the child's ear** *(TOP p159)*. Tell the child the hand will be removed as soon as appropriate behavior begins *(TPD4 p264)*.
 4. Remove the hand when the outburst has completely stopped and the child indicates willingness to cooperate *(TOP p159)*.
 5. Compliment him for being quiet and praise good behavior *(TOP p159)*.
-6. Repeat if negative behavior returns *(TPD p230)*.
+6. Repeat if negative behavior returns *(TPD4 p264)*.
 7. The whole procedure should not last more than **20-30 seconds** *(TOP p159)*.
 
-### Variations *(TOP p159; TPD p230)*
-1. Hand over mouth with the airway unrestricted (TPD prints "airway uninstructed").
+### Variations *(TOP p159; TPD4 p264)*
+1. Hand over mouth with the airway unrestricted (TPD4 prints "airway uninstructed").
 2. Hand over mouth and nose, airway restricted (HOMAR).
 3. Towel held over the mouth only.
 4. Dry towel held over the nose and mouth.
@@ -17211,19 +17421,20 @@ A child who displays negative behavior and does not respond to moderate behavior
 ### HOMAR *(TOP p159)*
 Rationale: the child becomes quiet so as to breathe, and screaming decreases. Along with hand over mouth the nostrils are pinched for **15 seconds**. **Belanger (1993)** believed airway restriction was the critical element and should be avoided.
 
-### Legality and Research *(TPD p230)*
+### Legality and Research *(TPD4 p264-265)*
 * HOME used properly with parental consent will not subject the dentist to liability; **HOMAR is more nearly objectionable legally** and may result in liability.
 * Association of Pedodontic Diplomates 1970: **80%** used HOME frequently. Carr et al. 1999: around **57%** did not practice HOME. Adair et al. 2004: **79%** did not use HOME.
+* Newton and Patel H et al. (2004), UK specialist pediatric dentists: approximately **60%** said HOM should **never** be used; those who used and suggested it kept it for hysterical, tantrum behavior (57 respondents, **32%**). The psychological sequel most commonly anticipated was **subsequent fear of dental treatment**.
 
 
 #### 4. Protective Stabilization (Physical Restraint)
 
-* Partial or complete immobilization is sometimes necessary to diagnose and deliver care to patients who need help in controlling their extremities, and for combative, resistant patients, protecting patient, practitioner and staff *(TPD p230-231)*.
-* The term **physical restraint** has been replaced by **medical immobilization or protective stabilization** *(TPD p231)*.
-* Parents must be informed and **consent documented**: type, rationale and duration *(TPD p231)*. AAPD Standard of Care for Behavior Management (revised May 1996, cited in TPD): need to diagnose and treat, and safety, must justify use; consider emotional development, physical and medical considerations, dental need, alternative modalities and quality of care *(TPD p231)*.
+* Partial or complete immobilization is sometimes necessary to diagnose and deliver care to patients who need help in controlling their extremities, and for combative, resistant patients, protecting patient, practitioner and staff *(TPD4 p265)*.
+* The term **physical restraint** has been replaced by **medical immobilization or protective stabilization** *(TPD4 p265)*.
+* Parents must be informed and **consent documented**: type, rationale and duration *(TPD4 p265)*. AAPD Standard of Care for Behavior Management (revised May 1996, cited in TPD4): need to diagnose and treat, and safety, must justify use; consider emotional development, physical and medical considerations, dental need, alternative modalities and quality of care *(TPD4 p265)*.
 * TOP: **last resort** for uncooperative or handicapped patients; usually hypermotive, stubborn or defiant children (Kelly 1976) *(TOP p159)*.
 
-| Indications (TPD p231) | Contraindications (TPD p231) |
+| Indications (TPD4 p265) | Contraindications (TPD4 p265) |
 | :--- | :--- |
 | Cannot cooperate because of lack of maturity | Cooperative patient |
 | Cannot cooperate because of mental or physical disabilities | Cannot be safely immobilized because of underlying medical or systemic conditions |
@@ -17234,7 +17445,7 @@ Rationale: the child becomes quiet so as to breathe, and screaming decreases. Al
 * **Active:** by dentist, staff or parent **without** a restraining device. The child sits in the mother's lap; one of her hands is on the child's forehead, the other on both the child's wrists.
 * **Passive:** with the aid of a restraining device.
 
-### Mechanical Aids *(TPD p232-234; TOP p159-160)*
+### Mechanical Aids *(TPD4 p265-266; TOP p159-160)*
 | Part | Aid | What it is and why it matters |
 | :--- | :--- | :--- |
 | **Mouth** | Tongue blades | Used directly to open mouth (TOP: banded tongue blades) |
@@ -17254,19 +17465,19 @@ Rationale: the child becomes quiet so as to breathe, and screaming decreases. Al
 
 **Mouth props (TOP p159-160)** are used at the time of local anesthesia to prevent closing; also for the handicapped child, a young child who cannot keep the mouth open for a long time, and a child extremely fatigued by long appointments.
 
-### Research *(TPD p231)*
+### Research *(TPD4 p265)*
 * Association of Pedodontic Diplomats 1972: **84%** used physical restraints in selected patients.
 * Nathan JE (1989): only **4%** employed immobilization.
 
 
 #### 5. High-Yield Viva Pearls & Rapid Review
 
-* **Jordan 1920** - HOME; **Pinkham 1985** - voice control; **Mink** - triangular sheet *(TPD p229-233)*.
+* **Jordan 1920** - HOME; **Pinkham 1985** - voice control; **Mink** - triangular sheet *(TPD4 p262-266)*.
 * HOME: **3-6 years**, **20-30 s**, airway free, consent; HOMAR: nostrils **15 s**, avoid *(TOP p159)*.
-* **Catch question:** which wrap avoids hyperthermia? Pedi-Wrap, because of its mesh *(TPD p233)*.
-* **Catch question:** why tie floss to a bite block? For retrieval if dislodged *(TPD p232)*.
-* **Catch question:** can restraint be used as punishment? Never - it is a contraindication *(TPD p231)*.
-* Use of HOME has fallen: 80% frequent users in 1970; 57% (1999) and 79% (2004) not using it *(TPD p230)*.
+* **Catch question:** which wrap avoids hyperthermia? Pedi-Wrap, because of its mesh *(TPD4 p266)*.
+* **Catch question:** why tie floss to a bite block? For retrieval if dislodged *(TPD4 p265)*.
+* **Catch question:** can restraint be used as punishment? Never - it is a contraindication *(TPD4 p265)*.
+* Use of HOME has fallen: 80% frequent users in 1970; 57% (1999) and 79% (2004) not using it *(TPD4 p264)*.
 
 
 #### 6. Must-Draw Diagram: HOME Flow and Restraint Map
@@ -17283,7 +17494,7 @@ Draw the **HOME decision flow** (healthy child 3-6 years, consent, hand over mou
 | Covered | Mouth only | Mouth, with nostrils pinched |
 | Airway | Not restricted | Restricted |
 | Time | Not more than 20-30 s (TOP) | 15 s (TOP) |
-| Legal position | No liability if used properly with consent (TPD) | Objectionable, may result in liability (TPD) |
+| Legal position | No liability if used properly with consent (TPD4) | Objectionable, may result in liability (TPD4) |
 | Verdict | Not routine; selected cases | Belanger 1993: should be avoided |
 
 
@@ -17302,22 +17513,23 @@ Draw the **HOME decision flow** (healthy child 3-6 years, consent, hand over mou
 
 
 ### High-Yield Viva Voce Pearls
-- Who gave voice control? (Answer: Pinkham, 1985 [TPD p229].)
+- Who gave voice control? (Answer: Pinkham, 1985 [TPD4 p262].)
 - Define voice control (TOP). (Answer: Modification of intensity and pitch of one's own voice in an attempt to dominate the interaction between the dentist and the child [TOP p158].)
-- Contraindication of voice control? (Answer: Children unable to understand due to age, disability, mental or emotional immaturity [TPD p229].)
+- Contraindication of voice control? (Answer: Children unable to understand due to age, disability, mental or emotional immaturity [TPD4 p262].)
 - What does implosion therapy comprise? (Answer: HOME, voice control and physical restraints [TOP p158].)
-- Who first described hand over mouth? (Answer: Dr Evangeline Jordan, 1920 [TPD p230; TOP p158].)
-- Other names of HOME? (Answer: Aversive conditioning, emotional surprise therapy, aversion [TPD p230].)
+- Who first described hand over mouth? (Answer: Dr Evangeline Jordan, 1920 [TPD4 p263; TOP p158].)
+- Other names of HOME? (Answer: Aversive conditioning, emotional surprise therapy, aversion [TPD4 p263].)
 - Indications of HOME? (Answer: Healthy child 3-6 years who understands simple commands but is defiant or hysterical [TOP p159].)
-- Contraindications of HOME? (Answer: Under 3 years, handicapped, immature or frightened child [TOP p159]; when it prevents breathing or the dentist is emotionally involved [TPD p230].)
+- Contraindications of HOME? (Answer: Under 3 years, handicapped, immature or frightened child [TOP p159]; when it prevents breathing or the dentist is emotionally involved [TPD4 p264].)
 - Maximum duration of HOME? (Answer: 20-30 seconds [TOP p159].)
 - What is HOMAR and its duration? (Answer: Hand over mouth airway restricted; nostrils pinched for 15 seconds [TOP p159].)
 - Who advised against airway restriction? (Answer: Belanger, 1993 [TOP p159].)
-- Modern term for physical restraint? (Answer: Medical immobilization or protective stabilization [TPD p231].)
+- What did UK specialists say about HOM? (Answer: About 60% said it should never be used; the feared sequel was later fear of dental treatment - Newton and Patel 2004 [TPD4 p264].)
+- Modern term for physical restraint? (Answer: Medical immobilization or protective stabilization [TPD4 p265].)
 - Active versus passive restraint? (Answer: Without versus with a restraining device [TOP p159].)
-- Contraindications of immobilization? (Answer: Cooperative patient, underlying medical or systemic condition, as punishment, for staff convenience [TPD p231].)
-- Which body wrap prevents hyperthermia? (Answer: Pedi-Wrap, mesh fabric [TPD p233].)
-- Hazards of the Molt mouth prop? (Answer: Lip and palatal lacerations and luxation of teeth [TPD p232].)
+- Contraindications of immobilization? (Answer: Cooperative patient, underlying medical or systemic condition, as punishment, for staff convenience [TPD4 p265].)
+- Which body wrap prevents hyperthermia? (Answer: Pedi-Wrap, mesh fabric [TPD4 p266].)
+- Hazards of the Molt mouth prop? (Answer: Lip and palatal lacerations and luxation of teeth [TPD4 p265].)
 
 
 ---
@@ -81441,7 +81653,7 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Trauma: upper central incisor 37 percent; Hallet 1954 four factors; Ellis and Davey 9 classes; Andreasen 1981 four groups (TPD4 p802-810).
 - Trauma, new in the 4th edition: Fried and Erickson 1995 (primary teeth, Classes I to VI); Spinas 2002 (crown lesions A to D, with b1, c1, d1 for pulp exposure) (TPD4 p810).
 - Avulsion: DCNA 1995 cut-offs 20 and 60 minutes; HBSS pH 7.2, 320 mOsm/kg; IADT storage order milk, HBSS, saliva, saline (TPD4 p824-826; IADT 2 p2).
-- Behavior management: Wright 1975; Frankl scale 1962 with Wright's symbols; tell-show-do, Addleston 1959; HOME, Jordan 1920, 3-6 years, not more than 20-30 s (TPD p215-230; TOP p146-159).
+- Behavior management: Wright 1975; Frankl scale 1962 with Wright's symbols; tell-show-do, Addleston 1959; HOME, Jordan 1920, 3-6 years, not more than 20-30 s (TPD4 p247-264; TOP p146-159).
 - Sedation: nitrous oxide 30% with 70% oxygen, 100% oxygen 5 min after; oral midazolam 0.5-0.75 mg/kg; chloral hydrate 50 mg/kg; flumazenil 0.01 mg/kg; naloxone 0.1 mg/kg (TPD p243-253).
 - Special child: mental retardation - one instruction at a time; cerebral palsy - stabilize the head; autism - consistency; blind - feel-show-do; deaf - face the patient (TPD p255-259). Third molars erupt at 17-21, roots by 25 (TOP p176-177).
 - Caries: Newbrun 1989, Shafer 1993; Keyes and Jordan 1960; Orland 1954; Stephan and Miller 1944, critical pH 5.5, recovery 30-60 min; Miller 1889; Hopewood DMF 1.6 vs 10.7; Vipeholm 436 patients; Turku xylitol (TPD p466-479).
@@ -81641,17 +81853,18 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | Author (year) | Key point | Source |
 | :--- | :--- | :--- | :--- |
-| **Behavior management / modification** | Wright 1975 / Eysenck 1964 | Positive dental attitude / laws of learning theory | TPD p215 |
-| **Word pictures** | Washington Nursing School, Forrester | Attention 1-5, 4-8, 8-12, 12-28 min at 2-5 years | TPD p215-216 |
+| **Behavior management / modification** | Wright 1975 / Eysenck 1964 | Positive dental attitude / laws of learning theory | TPD4 p247 |
+| **Word pictures** | Washington Nursing School, Forrester | Attention 1-5, 4-8, 8-12, 12-28 min at 2-5 years | TPD4 p247-248 |
 | **Six activities** | Jenks 1964 | Data, structuring, externalization, empathy, flexible authority, education | TOP p149 |
-| **Maternal attitudes** | Bayley and Schaefer | Overprotective shy; overindulgent aggressive; rejecting disobedient; authoritarian evasive | TPD p218-219 |
-| **Behavior classifications** | Wilson 1933, Frankl 1962, Lampshire 1970, Wright 1975, Pinkham | 4, 4, 8, 3 and 4 groups | TPD p220-222; TOP p146-147 |
-| **Tell-show-do** | Addleston 1959 | First visit, new procedure; above 3 years | TPD p223; TOP p155 |
-| **Desensitization / modeling** | Wolpe / Bandura | Relaxation and graded stimuli / mastery and coping models | TPD p224-225 |
-| **Contingency management** | Skinner | Positive, negative, omission, punishment; social reinforcer best | TPD p226 |
-| **White noise / biofeedback / hypnosis** | Gardner 1959 / Buonomono 1979 / Mesmer 1773 | Audio analgesia; hypnodontics - Richardson 1980 | TOP p157-158; TPD p229 |
-| **Voice control / HOME** | Pinkham 1985 / Jordan 1920 | HOME 3-6 years, 20-30 s; HOMAR 15 s, avoid | TPD p229-230; TOP p159 |
-| **Stabilization** | Mink (sheet) | Consent; Pedi-Wrap mesh prevents hyperthermia | TPD p231-233 |
+| **Maternal attitudes** | Bayley and Schaefer | Overprotective shy; overindulgent aggressive; rejecting disobedient; authoritarian evasive | TPD4 p250-251 |
+| **Behavior classifications** | Wilson 1933, Frankl 1962, Lampshire 1970, Wright 1975, Pinkham | 4, 4, 8, 3 and 4 groups | TPD4 p252-253; TOP p146-147 |
+| **Tell-show-do** | Addleston 1959 | First visit, new procedure; above 3 years | TPD4 p255; TOP p155 |
+| **Desensitization / modeling** | Wolpe / Bandura | Relaxation and graded stimuli / mastery and coping models | TPD4 p257-258 |
+| **Contingency management** | Skinner | Positive, negative, omission, punishment; social reinforcer best | TPD4 p258-259 |
+| **White noise / biofeedback / hypnosis** | Gardner 1959 / Buonomono 1979 / Mesmer 1773 | Audio analgesia; hypnodontics - Richardson 1980 | TOP p157-158; TPD4 p263 |
+| **Newer techniques** | Armfield 2013 / Kenath 2013 / Vishwakarma 2017 | Signaling, relaxation breathing / memory restructuring, 4 components / Tell-Play-Do; also Ask-Tell-Ask, descriptive praise | TPD4 p254-262 |
+| **Voice control / HOME** | Pinkham 1985 / Jordan 1920 | HOME 3-6 years, 20-30 s; HOMAR 15 s, avoid | TPD4 p262-264; TOP p159 |
+| **Stabilization** | Mink (sheet) | Consent; Pedi-Wrap mesh prevents hyperthermia | TPD4 p265-266 |
 
 
 #### 9. Master Matrix: Conscious Sedation (Chapter 22)
@@ -83230,8 +83443,8 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Four types of cry (Elsbach 1963)? (Answer: Obstinate, frightened, hurt, compensatory [TOP p137-138].)
 - MDAS range and cut off? (Answer: 5-25; 19 or above [TPD4 p242].)
 - CFSS-DS clinical dental fear score? (Answer: 38 or more, range 15-75 [TPD4 p241].)
-- Who gave tell-show-do? (Answer: Addleston, 1959 [TPD p223; TOP p155].)
-- Frankl's four ratings? (Answer: Definitely negative, negative, positive, definitely positive [TPD p221].)
+- Who gave tell-show-do? (Answer: Addleston, 1959 [TPD4 p255; TOP p155].)
+- Frankl's four ratings? (Answer: Definitely negative, negative, positive, definitely positive [TPD4 p253].)
 - Longest duration of HOME? (Answer: 20-30 seconds [TOP p159].)
 - Ideal nitrous oxide concentration? (Answer: 30% with 70% oxygen [TPD p253].)
 - Dose of oral midazolam? (Answer: 0.5 to 0.75 mg/kg [TPD p247].)

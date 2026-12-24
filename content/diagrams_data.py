@@ -1046,7 +1046,7 @@ def _arrow(x1, y1, x2, y2, col="#94a3b8"):
 
 
 def _svg_ch21_word_pictures():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="WORD PICTURE LADDER: 2 TO 5 YEARS (TPD p215-216)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="WORD PICTURE LADDER: 2 TO 5 YEARS (TPD4 p247-248)")]
     steps = [("2 YEARS", "1-5 min", "5-200 words", "Watches others", "Unsteady, topples", "#f43f5e"),
              ("3 YEARS", "4-8 min", "800-900 words", "Beginning parallel play", "Rides a tricycle", "#fbbf24"),
              ("4 YEARS", "8-12 min", "About 1500 words", "Cooperative, 2 or 3", "Throws large ball", "#38bdf8"),
@@ -1061,7 +1061,7 @@ def _svg_ch21_word_pictures():
             p.append(f'<text x="{x + 172}" y="{y + 52 + k * 26}" fill="#e2e8f0" font-size="10" text-anchor="end">{val}</text>')
     p.append('<text x="40" y="76" fill="#e2e8f0" font-size="11">Plan each step within the attention span.</text>')
     p.append('<text x="40" y="96" fill="#94a3b8" font-size="10.5">University of Washington Nursing School and Forrester</text>')
-    p.append('<text x="410" y="448" fill="#fbbf24" font-size="11" text-anchor="middle">Intellectual age of 3 years = maturational readiness to accept dental treatment (TPD p217)</text></svg>')
+    p.append('<text x="410" y="448" fill="#fbbf24" font-size="11" text-anchor="middle">Intellectual age of 3 years = maturational readiness to accept dental treatment (TPD4 p249)</text></svg>')
     return "".join(p)
 
 
@@ -1084,7 +1084,7 @@ def _svg_ch21_factors():
 
 
 def _svg_ch21_maternal():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="MATERNAL ATTITUDE AND THE CHILD (TPD p218-219; TOP p151)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="MATERNAL ATTITUDE AND THE CHILD (TPD4 p250-251; TOP p151)")]
     p.append(_panel(24, 50, 290, 400, "TWO AXES (ONE-TAILED, BELL)"))
     p.append(_arrow(169, 250, 169, 130, "#fbbf24") + _arrow(169, 250, 169, 370, "#fbbf24") + _arrow(169, 250, 66, 250, "#38bdf8") + _arrow(169, 250, 272, 250, "#38bdf8"))
     p.append('<text x="169" y="120" fill="#fbbf24" font-size="12" font-weight="700" text-anchor="middle">AUTONOMY</text><text x="169" y="390" fill="#fbbf24" font-size="12" font-weight="700" text-anchor="middle">CONTROL</text>')
@@ -1099,12 +1099,12 @@ def _svg_ch21_maternal():
         p.append(_box(346, y, 160, 46, col, [(m, col, True)], 12))
         p.append(_arrow(508, y + 23, 548, y + 23, col))
         p.append(_box(550, y, 232, 46, col, [(c, "#e2e8f0", False)], 11))
-    p.append('<text x="563" y="436" fill="#94a3b8" font-size="10.5" text-anchor="middle">Mother\'s presence helps at 42 to 49 months (Frankl, TPD p220)</text></svg>')
+    p.append('<text x="563" y="436" fill="#94a3b8" font-size="10.5" text-anchor="middle">Mother\'s presence helps at 42 to 49 months (Frankl, TPD4 p251)</text></svg>')
     return "".join(p)
 
 
 def _svg_ch21_frankl():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="FRANKL BEHAVIOUR RATING SCALE, 1962 (TPD p220-221; TOP p146)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="FRANKL BEHAVIOUR RATING SCALE, 1962 (TPD4 p253; TOP p146)")]
     r = [("1", "(- -)", "DEFINITELY NEGATIVE", ["Refuses treatment", "Cries forcefully", "Extreme fear"], "#f43f5e"), ("2", "(-)", "NEGATIVE", ["Reluctant to accept", "Slight negativism", "Timid, whining"], "#fb923c"),
          ("3", "(+)", "POSITIVE", ["Accepts treatment", "Cautious", "May turn uncooperative"], "#fbbf24"), ("4", "(++)", "DEFINITELY POSITIVE", ["Unique behavior", "Good rapport", "Values prevention"], "#34d399")]
     for i, (n, sym, name, rows, col) in enumerate(r):
@@ -1126,7 +1126,7 @@ def _svg_ch21_frankl():
 
 
 def _svg_ch21_tsd():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="TELL - SHOW - DO, ADDLESTON 1959 (TPD p223-224; TOP p155)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="TELL - SHOW - DO, ADDLESTON 1959 (TPD4 p255-256; TOP p155)")]
     b = [("TELL", "#fbbf24", ["Words of the child's level", "Before, during and after", "Soft, firm, confident voice", "Truthful about discomfort"]),
          ("SHOW", "#38bdf8", ["See, hear, smell, touch", "On self, model or object", "Slowly, nonthreatening", "Do not show the syringe"]),
          ("DO", "#34d399", ["Without deviating", "Exactly as told and shown", "Same tone of voice", "Only when child is aware"])]
@@ -1139,7 +1139,7 @@ def _svg_ch21_tsd():
             p.append(_arrow(x + 230, 142, x + 268, 142, "#f43f5e"))
     p.append(_arrow(60, 256, 760, 256, "#fb7185"))
     p.append('<text x="410" y="276" fill="#fda4af" font-size="11" text-anchor="middle">Graded from the least fear promoting object to the more fearful; effective above 3 years</text>')
-    p.append(_panel(26, 290, 768, 164, "SECOND LANGUAGE (EUPHEMISMS, TPD p223)"))
+    p.append(_panel(26, 290, 768, 164, "SECOND LANGUAGE (EUPHEMISMS, TPD4 p255)"))
     e = [("Rubber dam", "Raincoat"), ("Steel crown", "Hat for the tooth"), ("Anesthetic", "Sleepy water"), ("X-ray", "Camera"), ("Explorer", "Tooth counter"), ("Matrix", "Fence for filling"), ("Evacuator", "Vacuum cleaner"), ("Handpiece", "Whistling train")]
     for i, (a, c) in enumerate(e):
         p.append(_box(40 + (i % 4) * 187, 326 + (i // 4) * 60, 179, 50, "#94a3b8", [(a, "#94a3b8", False), (c, "#fbbf24", True)], 11.5))
@@ -1148,7 +1148,7 @@ def _svg_ch21_tsd():
 
 
 def _svg_ch21_contingency():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CONTINGENCY GRID AND THE LADDER OF DENTAL FEAR (TPD p225-226)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CONTINGENCY GRID AND THE LADDER OF DENTAL FEAR (TPD4 p257-259)")]
     p.append(_panel(24, 50, 470, 400, "CONTINGENCY MANAGEMENT (SKINNER)"))
     p.append('<text x="220" y="100" fill="#94a3b8" font-size="11" font-weight="700" text-anchor="middle">PRESENTED</text><text x="396" y="100" fill="#94a3b8" font-size="11" font-weight="700" text-anchor="middle">WITHDRAWN</text>')
     p.append(_lines(82, 172, ["PLEASANT", "stimulus"], 10.5, 15, "#94a3b8", "middle") + _lines(82, 322, ["UNPLEASANT", "stimulus"], 10.5, 15, "#94a3b8", "middle"))
@@ -1172,7 +1172,7 @@ def _svg_ch21_contingency():
 
 
 def _svg_ch21_hypnosis():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="HYPNOSIS STEPS AND TWO KINDS OF COPING (TPD p227-230; TOP p158)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="HYPNOSIS STEPS AND TWO KINDS OF COPING (TPD4 p260-263; TOP p158)")]
     st = [("1. Preparation", ["Consent,", "simple explanation"]), ("2. Induction", ["Focus, repeat,", "couple"]), ("3. Deepening", ["3 or 4 inductions", "in sequence"]), ("4. Posthypnotic", ["Suggest calm", "next visit"]), ("5. Alerting", ["Count 1 to 5,", "eyes open at 5"])]
     for i, (t, rows) in enumerate(st):
         x = 24 + i * 157
@@ -1194,8 +1194,34 @@ def _svg_ch21_hypnosis():
     return "".join(p)
 
 
+def _svg_ch21_newer():
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="NEWER TECHNIQUES ALONG THE VISIT (TPD4 p254-262)")]
+    p.append(_panel(24, 50, 220, 236, "BEFORE THE VISIT") + _panel(264, 50, 292, 236, "DURING THE VISIT") + _panel(576, 50, 220, 236, "AFTER THE VISIT"))
+    p.append(_arrow(244, 168, 264, 168, "#f43f5e") + _arrow(556, 168, 576, 168, "#f43f5e"))
+    p.append(_box(38, 92, 192, 84, "#38bdf8", [("Positive previsit imagery", "#38bdf8", True), ("Photographs in the", "#e2e8f0", False), ("waiting area", "#e2e8f0", False)], 11))
+    p.append(_box(38, 188, 192, 84, "#38bdf8", [("Direct observation", "#38bdf8", True), ("Video, or watch a", "#e2e8f0", False), ("cooperative child", "#e2e8f0", False)], 11))
+    d = [("Nonverbal communication", "Contact, posture, face"), ("Descriptive praise", "'Thank you for sitting still'"), ("Signaling", "Raised hand = stop"), ("Relaxation breathing", "Paced, from the abdomen"), ("Progressive muscle relaxation", "Tense, then relax")]
+    for i, (a, b) in enumerate(d):
+        y = 98 + i * 38
+        p.append(f'<text x="280" y="{y}" fill="#fbbf24" font-size="11.5" font-weight="700">{a}</text><text x="280" y="{y + 15}" fill="#e2e8f0" font-size="10.5">{b}</text>')
+    p.append('<path d="M508 216 L508 176 M514 214 L514 170 M520 216 L520 174 M526 220 L526 182 M502 224 L492 208" stroke="#34d399" stroke-width="5" stroke-linecap="round"/><path d="M502 216 L530 216 L528 240 Q516 250 504 240 Z" fill="#34d399"/>')
+    p.append('<text x="516" y="266" fill="#34d399" font-size="10" font-weight="700" text-anchor="middle">STOP</text>')
+    p.append('<text x="686" y="96" fill="#a78bfa" font-size="12.5" font-weight="700" text-anchor="middle">Memory restructuring</text>')
+    for i, r in enumerate(["1. Visual reminder", "2. Reinforce by visualization", "3. Concrete sensory example", "4. Sense of accomplishment"]):
+        p.append(_box(588, 110 + i * 42, 196, 34, "#a78bfa", [(r, "#e2e8f0", False)], 11))
+    p.append(_panel(24, 300, 772, 126, "NEW ALTERNATIVES TO TELL-SHOW-DO (TPD4 p256)"))
+    for j, (x, st) in enumerate([(40, [("ASK", "Feelings"), ("TELL", "Explain, demonstrate"), ("ASK", "Understood?")]), (424, [("TELL", "Explain"), ("PLAY", "Treats a toy"), ("DO", "Treat the child")])]):
+        col = ("#38bdf8", "#34d399")[j]
+        for i, (a, b) in enumerate(st):
+            p.append(_box(x + i * 122, 342, 108, 66, col, [(a, col, True), (b, "#e2e8f0", False)], 10.5))
+            if i < 2:
+                p.append(_arrow(x + 108 + i * 122, 375, x + 122 + i * 122, 375, "#fbbf24"))
+    p.append('<text x="410" y="450" fill="#94a3b8" font-size="10.5" text-anchor="middle">Grouping by time is extra; the techniques are from the book</text></svg>')
+    return "".join(p)
+
+
 def _svg_ch21_home():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="HAND OVER MOUTH FLOW AND STABILIZATION AIDS (TPD p230-234; TOP p158-160)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="HAND OVER MOUTH FLOW AND STABILIZATION AIDS (TPD4 p263-266; TOP p158-160)")]
     p.append(_panel(24, 50, 380, 400, "HOME (JORDAN 1920)"))
     st = [("Healthy, 3-6 years, understands,", "but defiant or hysterical", "#fbbf24"), ("Parents informed,", "consent obtained", "#fbbf24"), ("Hand over mouth,", "AIRWAY FREE", "#f43f5e"), ("Explain expectations", "calmly, close to the ear", "#38bdf8"), ("Cooperates: remove hand,", "compliment and praise", "#34d399")]
     for i, (a, b, col) in enumerate(st):
@@ -10230,6 +10256,8 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch21_contingency()
     if "behav_ch21_distraction_coping_hypnosis" in ch_id:
         return _svg_ch21_hypnosis()
+    if "behav_ch21_newer_techniques" in ch_id:
+        return _svg_ch21_newer()
     if "behav_ch21_voice_control_home_restraint" in ch_id:
         return _svg_ch21_home()
     if "behav_ch20_self_report_scales" in ch_id:
@@ -11951,6 +11979,10 @@ LAYMAN_ANALOGIES = {
     "behav_ch21_distraction_coping_hypnosis": {
         "title": "Watching a Film on a Long Flight",
         "analogy": "A passenger absorbed in a film hardly notices the bumps. Distraction, imagery and hypnosis fill the child's attention so that less is left for the drill."
+    },
+    "behav_ch21_newer_techniques": {
+        "title": "Learning to Ride a Bicycle",
+        "analogy": "The child looks at pictures of cyclists, watches a friend, practises on a toy, and knows that a raised hand makes you hold the saddle. Afterwards you show the photograph of the smile, not of the fall, and the next ride begins with a good memory."
     },
     "behav_ch21_voice_control_home_restraint": {
         "title": "The Emergency Brake",
@@ -14656,9 +14688,9 @@ FLASHCARDS = {
         {"q": "Absolute contraindications of thiopental?", "a": "Respiratory obstruction, shock, severe asthma, porphyria (TOP p172)."}
     ],
     "behav_ch21_definitions_word_pictures": [
-        {"q": "Attention span at 2, 3, 4 and 5 years?", "a": "1-5, 4-8, 8-12 and 12-28 minutes (TPD p215-216)."},
-        {"q": "Who defined behavior management and when?", "a": "Wright, 1975 (TPD p215; TOP p153)."},
-        {"q": "Who gave the objectives of behavior management?", "a": "Snowder, 1980 (TPD p215)."}
+        {"q": "Attention span at 2, 3, 4 and 5 years?", "a": "1-5, 4-8, 8-12 and 12-28 minutes (TPD4 p247-248)."},
+        {"q": "Who defined behavior management and when?", "a": "Wright, 1975 (TPD4 p247; TOP p153)."},
+        {"q": "Who gave the objectives of behavior management?", "a": "Snowder, 1980 (TPD4 p247)."}
     ],
     "behav_ch21_factors_dentist_role": [
         {"q": "Jenks' six categories (1964)?", "a": "Data gathering and observation, structuring, externalization, empathy and support, flexible authority, education and training (TOP p149)."},
@@ -14667,28 +14699,33 @@ FLASHCARDS = {
     ],
     "behav_ch21_maternal_influence": [
         {"q": "Child of an authoritarian mother?", "a": "Evasive and dawdling (TOP p151)."},
-        {"q": "Two axes of the mother-child relationship?", "a": "Autonomy versus control, hostility versus love (TPD p218)."},
-        {"q": "Age helped by the mother's presence?", "a": "42 to 49 months, Frankl (TPD p220)."}
+        {"q": "Two axes of the mother-child relationship?", "a": "Autonomy versus control, hostility versus love (TPD4 p250)."},
+        {"q": "Age helped by the mother's presence?", "a": "42 to 49 months, Frankl (TPD4 p251)."}
     ],
     "behav_ch21_classification_behaviour": [
-        {"q": "Frankl's four ratings?", "a": "Definitely negative, negative, positive, definitely positive - 1962 (TPD p220-221)."},
+        {"q": "Frankl's four ratings?", "a": "Definitely negative, negative, positive, definitely positive - 1962 (TPD4 p253)."},
         {"q": "Wilson's four types (1933)?", "a": "Normal or bold, tasteful or timid, hysterical or rebellious, nervous or fearful (TOP p146)."},
-        {"q": "What does stoic behavior suggest?", "a": "Physical abuse (TPD p222; TOP p148)."}
+        {"q": "What does stoic behavior suggest?", "a": "Physical abuse (TPD4 p253; TOP p148)."}
     ],
     "behav_ch21_communication_tsd": [
-        {"q": "Who gave tell-show-do?", "a": "Addleston, 1959 (TPD p223; TOP p155)."},
-        {"q": "Euphemism for rubber dam and matrix?", "a": "Raincoat; fence for filling (TPD p223)."},
+        {"q": "Who gave tell-show-do?", "a": "Addleston, 1959 (TPD4 p255; TOP p155)."},
+        {"q": "Euphemism for rubber dam and matrix?", "a": "Raincoat; fence for filling (TPD4 p255)."},
         {"q": "Who defined reframing?", "a": "Benjamin Peretz, 1999 (TOP p154)."}
     ],
     "behav_ch21_behaviour_modification": [
-        {"q": "Howitt and Stricker hierarchy?", "a": "Injection, dental environment, drill, rubber dam, hand instruments, prophylaxis (TPD p225)."},
-        {"q": "Time-out versus negative reinforcement?", "a": "Pleasant stimulus withdrawn versus unpleasant stimulus withdrawn (TPD p226)."},
-        {"q": "Types of models?", "a": "Mastery and coping (TPD p225)."}
+        {"q": "Howitt and Stricker hierarchy?", "a": "Injection, dental environment, drill, rubber dam, hand instruments, prophylaxis (TPD4 p257)."},
+        {"q": "Time-out versus negative reinforcement?", "a": "Pleasant stimulus withdrawn versus unpleasant stimulus withdrawn (TPD4 p259)."},
+        {"q": "Types of models?", "a": "Mastery and coping (TPD4 p258)."}
     ],
     "behav_ch21_distraction_coping_hypnosis": [
         {"q": "What is audio analgesia?", "a": "White noise - Gardner, Licklider 1959 (TOP p157)."},
-        {"q": "Who first suggested hypnosis?", "a": "Franz A Mesmer, 1773 (TPD p229)."},
-        {"q": "Age for drawings and for poetry?", "a": "3 to 5 years; above 7 years (TPD p229)."}
+        {"q": "Who first suggested hypnosis?", "a": "Franz A Mesmer, 1773 (TPD4 p263)."},
+        {"q": "Age for drawings and for poetry?", "a": "3 to 5 years; above 7 years (TPD4 p262)."}
+    ],
+    "behav_ch21_newer_techniques": [
+        {"q": "Two new alternatives to tell-show-do?", "a": "Ask-Tell-Ask and Tell-Play-Do (TPD4 p256)."},
+        {"q": "Four components of memory restructuring?", "a": "Visual reminder, positive reinforcement through visualization, concrete example to encode sensory details, sense of accomplishment (TPD4 p261)."},
+        {"q": "What does a raised hand mean in signaling?", "a": "Stop: the child wants a rest or feels something unpleasant (Armfield 2013, TPD4 p255)."}
     ],
     "behav_ch21_voice_control_home_restraint": [
         {"q": "HOME age and duration?", "a": "3-6 years; not more than 20-30 seconds (TOP p159)."},

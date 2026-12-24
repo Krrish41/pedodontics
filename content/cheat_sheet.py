@@ -27,7 +27,7 @@ CHAPTERS = [
             "Trauma: upper central incisor 37 percent; Hallet 1954 four factors; Ellis and Davey 9 classes; Andreasen 1981 four groups (TPD4 p802-810).",
             "Trauma, new in the 4th edition: Fried and Erickson 1995 (primary teeth, Classes I to VI); Spinas 2002 (crown lesions A to D, with b1, c1, d1 for pulp exposure) (TPD4 p810).",
             "Avulsion: DCNA 1995 cut-offs 20 and 60 minutes; HBSS pH 7.2, 320 mOsm/kg; IADT storage order milk, HBSS, saliva, saline (TPD4 p824-826; IADT 2 p2).",
-            "Behavior management: Wright 1975; Frankl scale 1962 with Wright's symbols; tell-show-do, Addleston 1959; HOME, Jordan 1920, 3-6 years, not more than 20-30 s (TPD p215-230; TOP p146-159).",
+            "Behavior management: Wright 1975; Frankl scale 1962 with Wright's symbols; tell-show-do, Addleston 1959; HOME, Jordan 1920, 3-6 years, not more than 20-30 s (TPD4 p247-264; TOP p146-159).",
             "Sedation: nitrous oxide 30% with 70% oxygen, 100% oxygen 5 min after; oral midazolam 0.5-0.75 mg/kg; chloral hydrate 50 mg/kg; flumazenil 0.01 mg/kg; naloxone 0.1 mg/kg (TPD p243-253).",
             "Special child: mental retardation - one instruction at a time; cerebral palsy - stabilize the head; autism - consistency; blind - feel-show-do; deaf - face the patient (TPD p255-259). Third molars erupt at 17-21, roots by 25 (TOP p176-177).",
             "Caries: Newbrun 1989, Shafer 1993; Keyes and Jordan 1960; Orland 1954; Stephan and Miller 1944, critical pH 5.5, recovery 30-60 min; Miller 1889; Hopewood DMF 1.6 vs 10.7; Vipeholm 436 patients; Turku xylitol (TPD p466-479).",
@@ -134,8 +134,8 @@ CHAPTERS = [
             "Four types of cry (Elsbach 1963)? (Answer: Obstinate, frightened, hurt, compensatory [TOP p137-138].)",
             "MDAS range and cut off? (Answer: 5-25; 19 or above [TPD4 p242].)",
             "CFSS-DS clinical dental fear score? (Answer: 38 or more, range 15-75 [TPD4 p241].)",
-            "Who gave tell-show-do? (Answer: Addleston, 1959 [TPD p223; TOP p155].)",
-            "Frankl's four ratings? (Answer: Definitely negative, negative, positive, definitely positive [TPD p221].)",
+            "Who gave tell-show-do? (Answer: Addleston, 1959 [TPD4 p255; TOP p155].)",
+            "Frankl's four ratings? (Answer: Definitely negative, negative, positive, definitely positive [TPD4 p253].)",
             "Longest duration of HOME? (Answer: 20-30 seconds [TOP p159].)",
             "Ideal nitrous oxide concentration? (Answer: 30% with 70% oxygen [TPD p253].)",
             "Dose of oral midazolam? (Answer: 0.5 to 0.75 mg/kg [TPD p247].)",
@@ -351,17 +351,18 @@ CHAPTERS = [
                 "title": "8. Master Matrix: Nonpharmacologic Behavior Management (Chapter 21)",
                 "content": """| Item | Author (year) | Key point | Source |
 | :--- | :--- | :--- | :--- |
-| **Behavior management / modification** | Wright 1975 / Eysenck 1964 | Positive dental attitude / laws of learning theory | TPD p215 |
-| **Word pictures** | Washington Nursing School, Forrester | Attention 1-5, 4-8, 8-12, 12-28 min at 2-5 years | TPD p215-216 |
+| **Behavior management / modification** | Wright 1975 / Eysenck 1964 | Positive dental attitude / laws of learning theory | TPD4 p247 |
+| **Word pictures** | Washington Nursing School, Forrester | Attention 1-5, 4-8, 8-12, 12-28 min at 2-5 years | TPD4 p247-248 |
 | **Six activities** | Jenks 1964 | Data, structuring, externalization, empathy, flexible authority, education | TOP p149 |
-| **Maternal attitudes** | Bayley and Schaefer | Overprotective shy; overindulgent aggressive; rejecting disobedient; authoritarian evasive | TPD p218-219 |
-| **Behavior classifications** | Wilson 1933, Frankl 1962, Lampshire 1970, Wright 1975, Pinkham | 4, 4, 8, 3 and 4 groups | TPD p220-222; TOP p146-147 |
-| **Tell-show-do** | Addleston 1959 | First visit, new procedure; above 3 years | TPD p223; TOP p155 |
-| **Desensitization / modeling** | Wolpe / Bandura | Relaxation and graded stimuli / mastery and coping models | TPD p224-225 |
-| **Contingency management** | Skinner | Positive, negative, omission, punishment; social reinforcer best | TPD p226 |
-| **White noise / biofeedback / hypnosis** | Gardner 1959 / Buonomono 1979 / Mesmer 1773 | Audio analgesia; hypnodontics - Richardson 1980 | TOP p157-158; TPD p229 |
-| **Voice control / HOME** | Pinkham 1985 / Jordan 1920 | HOME 3-6 years, 20-30 s; HOMAR 15 s, avoid | TPD p229-230; TOP p159 |
-| **Stabilization** | Mink (sheet) | Consent; Pedi-Wrap mesh prevents hyperthermia | TPD p231-233 |"""
+| **Maternal attitudes** | Bayley and Schaefer | Overprotective shy; overindulgent aggressive; rejecting disobedient; authoritarian evasive | TPD4 p250-251 |
+| **Behavior classifications** | Wilson 1933, Frankl 1962, Lampshire 1970, Wright 1975, Pinkham | 4, 4, 8, 3 and 4 groups | TPD4 p252-253; TOP p146-147 |
+| **Tell-show-do** | Addleston 1959 | First visit, new procedure; above 3 years | TPD4 p255; TOP p155 |
+| **Desensitization / modeling** | Wolpe / Bandura | Relaxation and graded stimuli / mastery and coping models | TPD4 p257-258 |
+| **Contingency management** | Skinner | Positive, negative, omission, punishment; social reinforcer best | TPD4 p258-259 |
+| **White noise / biofeedback / hypnosis** | Gardner 1959 / Buonomono 1979 / Mesmer 1773 | Audio analgesia; hypnodontics - Richardson 1980 | TOP p157-158; TPD4 p263 |
+| **Newer techniques** | Armfield 2013 / Kenath 2013 / Vishwakarma 2017 | Signaling, relaxation breathing / memory restructuring, 4 components / Tell-Play-Do; also Ask-Tell-Ask, descriptive praise | TPD4 p254-262 |
+| **Voice control / HOME** | Pinkham 1985 / Jordan 1920 | HOME 3-6 years, 20-30 s; HOMAR 15 s, avoid | TPD4 p262-264; TOP p159 |
+| **Stabilization** | Mink (sheet) | Consent; Pedi-Wrap mesh prevents hyperthermia | TPD4 p265-266 |"""
             },
             {
                 "title": "9. Master Matrix: Conscious Sedation (Chapter 22)",

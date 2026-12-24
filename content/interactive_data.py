@@ -4715,7 +4715,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch21_maternal_influence": {
-        "title": "Maternal Attitude Explorer (TPD p218-219; TOP p151-153)",
+        "title": "Maternal Attitude Explorer (TPD4 p250-251; TOP p151-153)",
         "types": [
             {
                 "name": "Overprotective",
@@ -4750,7 +4750,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch21_classification_behaviour": {
-        "title": "Frankl Behaviour Rating Explorer (TPD p220-221; TOP p146)",
+        "title": "Frankl Behaviour Rating Explorer (TPD4 p253; TOP p146)",
         "types": [
             {
                 "name": "Rating 1: Definitely Negative",
@@ -4778,8 +4778,49 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "behav_ch21_newer_techniques": {
+        "title": "Newer Behaviour Techniques Explorer (TPD4 p254-262)",
+        "types": [
+            {
+                "name": "Ask-Tell-Ask",
+                "badge": "Alternative to TSD",
+                "hemodynamics": "Feelings | Explain | Check",
+                "summary": "Ask about the visit and feelings, explain in nonthreatening language, ask again if he understands and how he feels."
+            },
+            {
+                "name": "Tell-Play-Do",
+                "badge": "Alternative to TSD",
+                "hemodynamics": "Learning Theory | Toys",
+                "summary": "Dental treatment is performed on dental imitating toys, so the child understands the dentist's frame of reference."
+            },
+            {
+                "name": "Signaling",
+                "badge": "Armfield 2013",
+                "hemodynamics": "Raised Hand = Stop",
+                "summary": "Previously established signal with a specific meaning; prompt response improves trust."
+            },
+            {
+                "name": "Memory Restructuring",
+                "badge": "Kenath 2013",
+                "hemodynamics": "Four Components | After the Visit",
+                "summary": "Visual reminder, positive reinforcement through visualization, concrete example to encode sensory details, sense of accomplishment."
+            },
+            {
+                "name": "Relaxation Breathing",
+                "badge": "Counter to Fight or Flight",
+                "hemodynamics": "Paced | Diaphragmatic",
+                "summary": "Easy to perform in the chair or at home; evidence on pain relief is mixed."
+            },
+            {
+                "name": "Progressive Muscle Relaxation",
+                "badge": "Tense, Then Relax",
+                "hemodynamics": "Heart Rate and BP Fall",
+                "summary": "Voluntary muscles are tensed and relaxed in sequence; breathing becomes slower and deeper."
+            }
+        ]
+    },
     "behav_ch21_voice_control_home_restraint": {
-        "title": "Stabilization Aids Explorer (TPD p232-234)",
+        "title": "Stabilization Aids Explorer (TPD4 p265-266)",
         "types": [
             {
                 "name": "Papoose Board",
@@ -6819,21 +6860,21 @@ SPOTTER_HOTSPOTS = [
         "title": "Silent, Expressionless Child During an Injection",
         "clue": "A child accepts a painful injection and extraction without any protest, sound or change of expression.",
         "diagnosis": "Stoic behavior.",
-        "viva_pearl": "Characteristic of physically abused children; often mistaken as cooperative (TPD p222; TOP p148)."
+        "viva_pearl": "Characteristic of physically abused children; often mistaken as cooperative (TPD4 p253; TOP p148)."
     },
     {
         "id": "spot_ch21_hides",
         "title": "Hiding Behind the Mother in the Waiting Room",
         "clue": "A 4-year-old hides behind the mother, stalls and avoids looking at or talking to the dentist, but finally sits in the chair.",
         "diagnosis": "Outwardly apprehensive child (Lampshire 1970).",
-        "viva_pearl": "Eventually accepts dental treatment (TPD p221; TOP p147)."
+        "viva_pearl": "Eventually accepts dental treatment (TPD4 p252; TOP p147)."
     },
     {
         "id": "spot_ch21_mesh_wrap",
         "title": "Mesh Fabric Wrap With Straps",
         "clue": "A wrap of mesh fabric in various sizes confines a child in the dental chair while allowing some movement.",
         "diagnosis": "Pedi-Wrap (passive protective stabilization).",
-        "viva_pearl": "Mesh prevents hyperthermia; straps and constant supervision are needed (TPD p233)."
+        "viva_pearl": "Mesh prevents hyperthermia; straps and constant supervision are needed (TPD4 p266)."
     },
     {
         "id": "spot_ch20_venham_five",
@@ -9493,7 +9534,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_home_homar",
-        "title": "HOME versus HOMAR (TOP p159; TPD p230)",
+        "title": "HOME versus HOMAR (TOP p159; TPD4 p264-265)",
         "table": [
             ["Airway", "HOME: not restricted", "HOMAR: nostrils pinched"],
             ["Time", "HOME: not more than 20-30 s", "HOMAR: 15 s"],
@@ -9502,7 +9543,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_reward_bribe",
-        "title": "Positive versus Negative Reinforcement (TPD p226; TOP p157)",
+        "title": "Positive versus Negative Reinforcement (TPD4 p259; TOP p157)",
         "table": [
             ["Stimulus", "Positive: pleasant, presented", "Negative: unpleasant, withdrawn"],
             ["Effect", "Positive: behavior increases", "Negative: behavior increases"],
@@ -9511,7 +9552,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_mgmt_modification",
-        "title": "Behavior Management versus Modification (TPD p215; TOP p153)",
+        "title": "Behavior Management versus Modification (TPD4 p247; TOP p153)",
         "table": [
             ["Author", "Management: Wright 1975", "Modification: Eysenck 1964"],
             ["Meaning", "Management: means of performing treatment and instilling a positive attitude", "Modification: attempt to alter behavior and emotion"],
