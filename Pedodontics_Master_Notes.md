@@ -281,174 +281,175 @@
 276. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
 277. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
 278. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-279. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-280. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-281. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-282. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-283. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-284. [Newer Pulpotomy Agents: Biodentine, Portland Cement, Calcium-Enriched Mixture, Platelet-Rich Plasma, Pulpotec and Natural Agents](#pulp_ch54_newer_pulpotomy_agents) - *Pulp Therapy*
-285. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-286. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-287. [Lesion Sterilization and Tissue Repair, and Newer Obturating Pastes](#pulp_ch55_lstr_newer_pastes) - *Pulp Therapy*
-288. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-289. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-290. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-291. [Rotary Files Made for Primary Teeth: Kedo, PrimePedo and Pro-AF-Baby](#pulp_ch56_pediatric_rotary_files) - *Pulp Therapy*
-292. [Revascularization and Pulp Regeneration: Concepts, Stem Cells, Scaffolds and Growth Factors](#pulp_ch83_concepts_triad) - *Pulp Therapy*
-293. [Revascularization: Case Selection, Two-Appointment Protocol and Follow-up](#pulp_ch83_clinical_protocol) - *Pulp Therapy*
-294. [Revascularization: Histology of the New Tissue, Problems, Merits and Limitations](#pulp_ch83_outcomes_problems) - *Pulp Therapy*
-295. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
-296. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
-297. [Gingivitis in Children: Stages and Types](#ging_ch58_stages_types) - *Gingiva and Periodontium*
-298. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
-299. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
-300. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
-301. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
-302. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
-303. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
-304. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
-305. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
-306. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
-307. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
-308. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
-309. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
-310. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
-311. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
-312. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
-313. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
-314. [Newer Injection Devices and Nonconventional Techniques for Pain Control](#surg_ch61_newer_devices) - *Oral Surgery and Trauma*
-315. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
-316. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
-317. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
-318. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
-319. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
-320. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-321. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-322. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-323. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-324. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-325. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-326. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-327. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
-328. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
-329. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
-330. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
-331. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
-332. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
-333. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-334. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-335. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-336. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-337. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
-338. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
-339. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
-340. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
-341. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
-342. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
-343. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
-344. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
-345. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
-346. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
-347. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
-348. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
-349. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
-350. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
-351. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
-352. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
-353. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
-354. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
-355. [Dental Care under General Anesthesia: Indications, ASA Status, Outpatient or Inpatient, Decision Making](#hosp_ch85_ga_decision) - *Hospital Dentistry and Drugs*
-356. [Full Mouth Rehabilitation under General Anesthesia: Step by Step and Operative Protocol](#hosp_ch85_ga_step_by_step) - *Hospital Dentistry and Drugs*
-357. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
-358. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
-359. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
-360. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
-361. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
-362. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
-363. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
-364. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
-365. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
-366. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
-367. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
-368. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
-369. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
-370. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
-371. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
-372. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
-373. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
-374. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
-375. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
-376. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
-377. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
-378. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
-379. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
-380. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
-381. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
-382. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
-383. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
-384. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
-385. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
-386. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
-387. [Presurgical Nasoalveolar Molding (PNAM): Deformity, History, Rationale, Objectives and Advantages](#special_ch86_pnam_rationale) - *Special Child*
-388. [PNAM Procedure: Preparation, Impression, Molding Plate, Taping and Activation](#special_ch86_pnam_plate_taping) - *Special Child*
-389. [PNAM Procedure: Nasal Stent, Bilateral Case, Follow-up, Complications and Modifications](#special_ch86_pnam_stent_followup) - *Special Child*
-390. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
-391. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
-392. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
-393. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
-394. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
-395. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
-396. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
-397. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
-398. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
-399. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
-400. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
-401. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
-402. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
-403. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
-404. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
-405. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
-406. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
-407. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
-408. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
-409. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
-410. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
-411. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
-412. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
-413. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
-414. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
-415. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
-416. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
-417. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
-418. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
-419. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
-420. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
-421. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
-422. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
-423. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
-424. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
-425. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
-426. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
-427. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
-428. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
-429. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
-430. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
-431. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
-432. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
-433. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
-434. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
-435. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
-436. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
-437. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
-438. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
-439. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
-440. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
-441. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
-442. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
-443. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
-444. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
-445. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
-446. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+279. [Irrigation: Solutions, Syringes, Needles and Devices](#pulp_ch53_irrigation) - *Pulp Therapy*
+280. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+281. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+282. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+283. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+284. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+285. [Newer Pulpotomy Agents: Biodentine, Portland Cement, Calcium-Enriched Mixture, Platelet-Rich Plasma, Pulpotec and Natural Agents](#pulp_ch54_newer_pulpotomy_agents) - *Pulp Therapy*
+286. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+287. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+288. [Lesion Sterilization and Tissue Repair, and Newer Obturating Pastes](#pulp_ch55_lstr_newer_pastes) - *Pulp Therapy*
+289. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+290. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+291. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+292. [Rotary Files Made for Primary Teeth: Kedo, PrimePedo and Pro-AF-Baby](#pulp_ch56_pediatric_rotary_files) - *Pulp Therapy*
+293. [Revascularization and Pulp Regeneration: Concepts, Stem Cells, Scaffolds and Growth Factors](#pulp_ch83_concepts_triad) - *Pulp Therapy*
+294. [Revascularization: Case Selection, Two-Appointment Protocol and Follow-up](#pulp_ch83_clinical_protocol) - *Pulp Therapy*
+295. [Revascularization: Histology of the New Tissue, Problems, Merits and Limitations](#pulp_ch83_outcomes_problems) - *Pulp Therapy*
+296. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
+297. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
+298. [Gingivitis in Children: Stages and Types](#ging_ch58_stages_types) - *Gingiva and Periodontium*
+299. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
+300. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
+301. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
+302. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
+303. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
+304. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
+305. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
+306. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
+307. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
+308. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
+309. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
+310. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
+311. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
+312. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
+313. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
+314. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
+315. [Newer Injection Devices and Nonconventional Techniques for Pain Control](#surg_ch61_newer_devices) - *Oral Surgery and Trauma*
+316. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
+317. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
+318. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
+319. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
+320. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
+321. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+322. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+323. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+324. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+325. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+326. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+327. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+328. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
+329. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
+330. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
+331. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
+332. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
+333. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
+334. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+335. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+336. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+337. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+338. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
+339. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
+340. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
+341. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
+342. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
+343. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
+344. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
+345. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
+346. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
+347. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
+348. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
+349. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
+350. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
+351. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
+352. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
+353. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
+354. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
+355. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
+356. [Dental Care under General Anesthesia: Indications, ASA Status, Outpatient or Inpatient, Decision Making](#hosp_ch85_ga_decision) - *Hospital Dentistry and Drugs*
+357. [Full Mouth Rehabilitation under General Anesthesia: Step by Step and Operative Protocol](#hosp_ch85_ga_step_by_step) - *Hospital Dentistry and Drugs*
+358. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
+359. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
+360. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
+361. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
+362. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
+363. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
+364. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
+365. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
+366. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
+367. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
+368. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
+369. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
+370. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
+371. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
+372. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
+373. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
+374. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
+375. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
+376. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
+377. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
+378. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
+379. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
+380. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
+381. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
+382. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
+383. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
+384. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
+385. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
+386. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
+387. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
+388. [Presurgical Nasoalveolar Molding (PNAM): Deformity, History, Rationale, Objectives and Advantages](#special_ch86_pnam_rationale) - *Special Child*
+389. [PNAM Procedure: Preparation, Impression, Molding Plate, Taping and Activation](#special_ch86_pnam_plate_taping) - *Special Child*
+390. [PNAM Procedure: Nasal Stent, Bilateral Case, Follow-up, Complications and Modifications](#special_ch86_pnam_stent_followup) - *Special Child*
+391. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
+392. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
+393. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
+394. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
+395. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
+396. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
+397. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
+398. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
+399. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
+400. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
+401. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
+402. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
+403. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
+404. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
+405. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
+406. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
+407. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
+408. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
+409. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
+410. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
+411. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
+412. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
+413. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
+414. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
+415. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
+416. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
+417. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
+418. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
+419. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
+420. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
+421. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
+422. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
+423. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
+424. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
+425. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
+426. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
+427. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
+428. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
+429. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
+430. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
+431. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
+432. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
+433. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
+434. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
+435. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
+436. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
+437. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
+438. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
+439. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
+440. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
+441. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
+442. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
+443. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
+444. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
+445. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
+446. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
+447. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -48500,16 +48501,16 @@ Draw the **xenon 133 curves** (vital falling, pulpless flat), the **oxygen satur
 **Category:** Pulp Therapy | **Standard:** Long Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- First endodontic hand instrument: Edward Maynard, from notched watch springs (TPD Reference, p633).
-- Arthur 1852 used small files; K file introduced in 1915 (TPD p633).
-- Standardization: Trebitsch 1929, Ingle 1958, ISO specifications published 1974 (TPD p633).
-- Grossman: exploring, debridement, cleaning and shaping, obturating (TPD p633).
-- ISO Groups I to IV: hand; engine latch; engine latch; filling points (TPD p633-634).
-- Cutting part 16 mm; diameter at 16 mm = tip diameter + 0.32 mm (TPD p634, Figs 53.1 to 53.3).
-- Color order from size 15: white, yellow, red, blue, green, black (TPD p634, Fig 53.3).
+- First endodontic hand instrument: Edward Maynard, from notched watch springs (TPD4 Reference, p675).
+- Arthur 1852 used small files; K file introduced in 1915 (TPD4 p675).
+- Standardization: Trebitsch 1929, Ingle 1958, ISO specifications published 1974 (TPD4 p675).
+- Grossman: exploring, debridement, cleaning and shaping, obturating (TPD4 p676).
+- ISO Groups I to IV: hand; engine latch; engine latch; filling points (TPD4 p676).
+- Cutting part 16 mm; diameter at 16 mm = tip diameter + 0.32 mm (TPD4 p676, Figs 53.1 to 53.3).
+- Color order from size 15: white, yellow, red, blue, green, black (TPD4 p676, Fig 53.3).
 
 > [!TIP]
-> **Clinical Pearl:** The size number is the tip diameter in hundredths of a millimetre: a number 20 file is 0.20 mm at the tip and 0.52 mm at 16 mm (TPD p634, Fig 53.3).
+> **Clinical Pearl:** The size number is the tip diameter in hundredths of a millimetre: a number 20 file is 0.20 mm at the tip and 0.52 mm at 16 mm (TPD4 p676, Fig 53.3).
 
 > [!NOTE]
 > **Layman's Intuition — Shoe Sizes for Files:**
@@ -48520,14 +48521,14 @@ Draw the **xenon 133 curves** (vital falling, pulpless flat), the **oxygen satur
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Classify endodontic instruments and outline the goals of biomechanical preparation (*TPD questionnaire, p638*).
-* **Short Notes (5 Marks each):** (a) Explain the concept of ISO standardization of endodontic instruments (*TPD questionnaire, p638*); (b) Grossman's and Ingle's classifications; (c) Color coding of files.
+* **Long Essay (15 Marks):** Classify endodontic instruments and outline the goals of biomechanical preparation (*TPD4 questionnaire, p682*).
+* **Short Notes (5 Marks each):** (a) Explain the concept of ISO standardization of endodontic instruments (*TPD4 questionnaire, p682*); (b) Grossman's and Ingle's classifications; (c) Color coding of files.
 * **Brief Answers (2 Marks each):** (1) D0 and D16; (2) Taper of a standard file; (3) Who made the first endodontic hand instrument?; (4) Half sizes; (5) Chemomechanical preparation.
 
 
 #### 2. Introduction and History
 
-*(TPD Reference, p633)*
+*(TPD4 Reference, p675)*
 
 * Root canal preparation removes **vital and necrotic tissue** and **infected root dentin**, and in retreatment metallic and non-metallic obstacles.
 * Mechanical preparation and chemical disinfection cannot be separated: together they are **chemomechanical or biomechanical preparation**.
@@ -48537,19 +48538,19 @@ Draw the **xenon 133 curves** (vital falling, pulpless flat), the **oxygen satur
 | 18th century book | **Fauchard**, *Le Chirurgien Dentiste*: instruments for trepanation, canal preparation and cauterization of pulps; no systematic description of canal preparation |
 | - | **Edward Maynard:** first endodontic hand instrument, by notching a round wire (watch springs, later piano wires) to extirpate pulp |
 | **1852** | **Arthur** used small files for canal enlargement |
-| **1904** | K file designed by **Kerr** *(p636)* |
+| **1904** | K file designed by **Kerr** *(p678)* |
 | **1915** | K file introduced |
 | **1929** | **Trebitsch** first proposed standardization |
 | **1958** | **Ingle** proposed standardization |
 | **1974** | **ISO specifications** published |
-| **2002** | New standardization *(p634, p638)* |
+| **2002** | New standardization *(p676, p682)* |
 
-* **Two dates for the K file:** designed as early as 1904 *(p636)*, introduced in 1915 *(p633)*.
+* **Two dates for the K file:** designed as early as 1904 *(p678)*, introduced in 1915 *(p675)*.
 
 
 #### 3. Goals of Mechanical Root Canal Preparation
 
-*(TPD Reference, p633)*
+*(TPD4 Reference, p675)*
 
 Instrumentation creates the **space** in which irrigants and medicaments can eradicate bacteria and their by-products.
 
@@ -48561,10 +48562,12 @@ Instrumentation creates the **space** in which irrigants and medicaments can era
 6. Avoidance of further **irritation or infection of the periradicular tissues**.
 7. Preservation of **sound root dentin** for long-term function of the tooth.
 
+**Link:** the irrigants themselves are in the topic on irrigation of this chapter *(p679-680)*.
+
 
 #### 4. Classification
 
-### Grossman (TPD Reference, p633)
+### Grossman (TPD4 Reference, p676)
 
 | Group | Example |
 | :--- | :--- |
@@ -48573,13 +48576,13 @@ Instrumentation creates the **space** in which irrigants and medicaments can era
 | **Cleaning and shaping** | Files |
 | **Obturating** | Spreaders, pluggers |
 
-### Ingle, ISO Groups (TPD p633-634)
+### Ingle, ISO Groups (TPD4 p676)
 
 | Group | Description | Examples |
 | :--- | :--- | :--- |
 | **I** | Hand use only | K files, H files, broach, pluggers |
 | **II** | Engine driven latch type | Lentulo-spiral |
-| **III** | Engine driven latch type | Gates Glidden, Peeso reamer (printed "paeso-reamer") |
+| **III** | Engine driven latch type | Gates Glidden, Peeso reamer (printed "peeso-reamer"; "paeso-reamer" in TPD p634) |
 | **IV** | Root canal filling points | Gutta-percha, silver points |
 
 **Print point:** groups II and III carry the same description in the book; learn them by their examples.
@@ -48587,7 +48590,7 @@ Instrumentation creates the **space** in which irrigants and medicaments can era
 
 #### 5. ISO Standardization
 
-*(TPD Reference, p634, Figs 53.1 and 53.2, read from the page image)*
+*(TPD4 Reference, p676, Figs 53.1 and 53.2, read from the page image)*
 
 | Feature | Original: Ingle and Levine, 1958 | New proposal, 2002 |
 | :--- | :--- | :--- |
@@ -48599,12 +48602,12 @@ Instrumentation creates the **space** in which irrigants and medicaments can era
 | **Sizes** | - | Numbers **6 to 140** |
 | **Additions** | - | **Half sizes** in 0.02 flare, printed "2.5, 17.5"; Ni-Ti Profile named **0.29 series** |
 
-* Points to Remember *(p638)*: the 2002 standard changed the numbers and added half diameters and **ProTaper** files.
+* Points to Remember *(p682)*: the 2002 standard changed the numbers and added half diameters and **ProTaper** files.
 
 
 #### 6. Color Code and Diameters
 
-*(TPD Reference, p634, Fig 53.3, read from the page image; tolerance 0.02 mm. The two columns are both headed "d."; by Fig 53.2 they are D0 and D16)*
+*(TPD4 Reference, p676, Fig 53.3, read from the page image; tolerance 0.02 mm. The two columns are both headed "d."; by Fig 53.2 they are D0 and D16)*
 
 | Color as drawn | Size: D0, D16 (mm) | Size: D0, D16 (mm) | Size: D0, D16 (mm) |
 | :--- | :--- | :--- | :--- |
@@ -48630,10 +48633,10 @@ Instrumentation creates the **space** in which irrigants and medicaments can era
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **1929, 1958, 1974, 2002:** Trebitsch, Ingle, ISO, new standard *(TPD p633-634)*.
-* **Catch question:** did the length of the cutting part change in 2002? No, still **16 mm** *(TPD p634)*.
-* **Catch question:** how do you get D16 from D0? Add **0.32 mm** *(TPD p634)*.
-* **Catch question:** which ISO group has gutta-percha? **Group IV** *(TPD p634)*.
+* **1929, 1958, 1974, 2002:** Trebitsch, Ingle, ISO, new standard *(TPD4 p675-676)*.
+* **Catch question:** did the length of the cutting part change in 2002? No, still **16 mm** *(TPD4 p676)*.
+* **Catch question:** how do you get D16 from D0? Add **0.32 mm** *(TPD4 p676)*.
+* **Catch question:** which ISO group has gutta-percha? **Group IV** *(TPD4 p676)*.
 
 
 #### 8. Must-Draw Diagram: The Standard File
@@ -48643,7 +48646,7 @@ Draw a **file** with D0 and D16, the **16 mm** cutting part, the nominal length,
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Grossman versus Ingle Classification (TPD p633-634)
+##### Grossman versus Ingle Classification (TPD4 p676)
 
 | Feature | Grossman | Ingle (ISO) |
 | --- | --- | --- |
@@ -48654,7 +48657,7 @@ Draw a **file** with D0 and D16, the **16 mm** cutting part, the nominal length,
 | Gutta-percha | Not listed | Group IV |
 
 
-##### Old and New Standardization (TPD p634)
+##### Old and New Standardization (TPD4 p676)
 
 | Feature | 1958 | 2002 |
 | --- | --- | --- |
@@ -48668,23 +48671,23 @@ Draw a **file** with D0 and D16, the **16 mm** cutting part, the nominal length,
 
 
 ### High-Yield Viva Voce Pearls
-- Who made the first endodontic hand instrument? (Answer: Edward Maynard [TPD p633].)
-- What did he make it from? (Answer: Notched watch springs, later piano wires [TPD p633].)
-- Who first used files for canal enlargement? (Answer: Arthur, 1852 [TPD p633].)
-- When was the K file introduced? (Answer: 1915; designed as early as 1904 [TPD p633, p636].)
-- Who first proposed standardization? (Answer: Trebitsch, 1929 [TPD p633].)
-- When were ISO specifications published? (Answer: 1974 [TPD p633].)
-- State three goals of canal preparation. (Answer: Remove tissue, create space for irrigation, preserve the apical anatomy [TPD p633].)
-- Give Grossman's classification. (Answer: Exploring, debridement, cleaning and shaping, obturating [TPD p633].)
-- ISO Group I? (Answer: Hand instruments such as K files, H files, broaches and pluggers [TPD p633].)
-- Example of ISO Group II? (Answer: Lentulo-spiral [TPD p634].)
-- Example of ISO Group III? (Answer: Gates Glidden, Peeso reamer [TPD p634].)
-- ISO Group IV? (Answer: Root canal filling points [TPD p634].)
-- What are D0 and D16? (Answer: Diameters at the tip and at 16 mm; formerly D1 and D2 [TPD p634].)
-- Length of the cutting part? (Answer: 16 mm [TPD p634].)
-- Tip diameter of a size 25 file? (Answer: 0.25 mm; D16 is 0.57 mm [TPD p634].)
-- Tip angle in the original standard? (Answer: 75 degrees [TPD p634].)
-- Tolerance of the diameters? (Answer: Plus or minus 0.02 mm [TPD p634].)
+- Who made the first endodontic hand instrument? (Answer: Edward Maynard [TPD4 p675].)
+- What did he make it from? (Answer: Notched watch springs, later piano wires [TPD4 p675].)
+- Who first used files for canal enlargement? (Answer: Arthur, 1852 [TPD4 p675].)
+- When was the K file introduced? (Answer: 1915; designed as early as 1904 [TPD4 p675, p678].)
+- Who first proposed standardization? (Answer: Trebitsch, 1929 [TPD4 p675].)
+- When were ISO specifications published? (Answer: 1974 [TPD4 p675].)
+- State three goals of canal preparation. (Answer: Remove tissue, create space for irrigation, preserve the apical anatomy [TPD4 p675].)
+- Give Grossman's classification. (Answer: Exploring, debridement, cleaning and shaping, obturating [TPD4 p676].)
+- ISO Group I? (Answer: Hand instruments such as K files, H files, broaches and pluggers [TPD4 p676].)
+- Example of ISO Group II? (Answer: Lentulo-spiral [TPD4 p676].)
+- Example of ISO Group III? (Answer: Gates Glidden, Peeso reamer [TPD4 p676].)
+- ISO Group IV? (Answer: Root canal filling points [TPD4 p676].)
+- What are D0 and D16? (Answer: Diameters at the tip and at 16 mm; formerly D1 and D2 [TPD4 p676].)
+- Length of the cutting part? (Answer: 16 mm [TPD4 p676].)
+- Tip diameter of a size 25 file? (Answer: 0.25 mm; D16 is 0.57 mm [TPD4 p676].)
+- Tip angle in the original standard? (Answer: 75 degrees [TPD4 p676].)
+- Tolerance of the diameters? (Answer: Plus or minus 0.02 mm [TPD4 p676].)
 
 
 ---
@@ -48694,16 +48697,16 @@ Draw a **file** with D0 and D16, the **16 mm** cutting part, the nominal length,
 **Category:** Pulp Therapy | **Standard:** Short Notes Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- Endodontic ruler: metal, 0.5 mm divisions (TPD Reference, p634).
-- Endodontic syringe: flat tip with a groove, so irrigant returns coronally (TPD p634-635).
-- Stopper must be perpendicular to the long axis of the reamer (TPD p635).
-- Endodontic explorer: straight end finds orifices, L-shaped end finds remaining roof (TPD p635).
-- Smooth broach = Miller needle: pathfinder for fine curved canals (TPD p635).
-- Barbed broach: soft steel wire with barbs, extirpates pulp in straight canals (TPD p636).
-- Spreader is pointed, for lateral condensation; plugger is blunt, for vertical (TPD p637).
+- Endodontic ruler: metal, 0.5 mm divisions (TPD4 Reference, p677).
+- Endodontic syringe: flat tip with a groove, so irrigant returns coronally (TPD4 p677).
+- Stopper must be perpendicular to the long axis of the reamer (TPD4 p677).
+- Endodontic explorer: straight end finds orifices, L-shaped end finds remaining roof (TPD4 p677).
+- Smooth broach = Miller needle: pathfinder for fine curved canals (TPD4 p677).
+- Barbed broach: soft steel wire with barbs, extirpates pulp in straight canals (TPD4 p677).
+- Spreader is pointed, for lateral condensation; plugger is blunt, for vertical (TPD4 p680-681).
 
 > [!TIP]
-> **Clinical Pearl:** Barbed broach to take the pulp out, smooth broach to find the way in: one has teeth, the other does not (TPD p635-636).
+> **Clinical Pearl:** Barbed broach to take the pulp out, smooth broach to find the way in: one has teeth, the other does not (TPD4 p677).
 
 > [!NOTE]
 > **Layman's Intuition — A Plumber's Tool Bag:**
@@ -48714,13 +48717,13 @@ Draw a **file** with D0 and D16, the **16 mm** cutting part, the nominal length,
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Short Notes (5 Marks each):** (a) Write a note on broaches (*TPD questionnaire, p638*); (b) What are obturating instruments (*TPD questionnaire, p638*)?; (c) Lentulo-spiral; (d) Endodontic explorer; (e) Basic endodontic instruments.
+* **Short Notes (5 Marks each):** (a) Write a note on broaches (*TPD4 questionnaire, p682*); (b) What are obturating instruments (*TPD4 questionnaire, p682*)?; (c) Lentulo-spiral; (d) Endodontic explorer; (e) Basic endodontic instruments.
 * **Brief Answers (2 Marks each):** (1) Miller needles; (2) Rubber stopper; (3) Spreader versus plugger; (4) Groove in the endodontic syringe; (5) Endodontic excavator.
 
 
 #### 2. General or Basic Instruments
 
-*(TPD Reference, p634-635, Figs 53.4A to D)*
+*(TPD4 Reference, p676-677)*
 
 | Instrument | What it is | Why it matters |
 | :--- | :--- | :--- |
@@ -48736,7 +48739,7 @@ Draw a **file** with D0 and D16, the **16 mm** cutting part, the nominal length,
 
 #### 3. Exploring Instruments
 
-**Use (TPD Reference, p635):** to locate the root canal orifice and to determine or assist in obtaining **patency** of the canal.
+**Use (TPD4 Reference, p677):** to locate the root canal orifice and to determine or assist in obtaining **patency** of the canal.
 
 ### Endodontic Explorer
 
@@ -48752,13 +48755,13 @@ Draw a **file** with D0 and D16, the **16 mm** cutting part, the nominal length,
 
 #### 4. Debridement Instruments
 
-**Use (TPD Reference, p635):** to extirpate the pulp from the root canal or pulp chamber, or necrotic debris.
+**Use (TPD4 Reference, p677):** to extirpate the pulp from the root canal or pulp chamber, or necrotic debris.
 
 ### Endodontic Excavator
 
-* Larger than a spoon excavator; empties the **pulp chamber**; curettage in surgical endodontics *(p635)*.
+* Larger than a spoon excavator; empties the **pulp chamber**; curettage in surgical endodontics *(p677)*.
 
-### Barbed Broaches (TPD p636)
+### Barbed Broaches (TPD4 p677)
 
 * **Design:** short handle; shaft with projections directed **obliquely towards the handle**. Made from tapered round **soft steel wire**, in which angle cuts produce the barbs.
 * **Uses:** extirpate the pulp; remove **cotton and paper points**; loosen debris in necrotic canals.
@@ -48767,9 +48770,9 @@ Draw a **file** with D0 and D16, the **16 mm** cutting part, the nominal length,
 
 #### 5. Obturating Instruments
 
-*(TPD Reference, p637, Figs 53.6 to 53.9)*
+*(TPD4 Reference, p680-681, Figs 53.5 to 53.8)*
 
-**Function:** to pack the canal with obturating material, or to help in doing so.
+**Function:** to pack the root canal with obturating material, or to help in doing so.
 
 | Instrument | Design | Use |
 | :--- | :--- | :--- |
@@ -48784,9 +48787,9 @@ Draw a **file** with D0 and D16, the **16 mm** cutting part, the nominal length,
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** which way do the barbs point? **Towards the handle** *(TPD p636)*.
-* **Catch question:** which obturating instrument matters most in primary teeth? The **lentulo-spiral**, as paste is used *(TPD p637)*.
-* **Catch question:** why a flat needle tip? It cannot bind in a small canal, and the groove lets fluid come back *(TPD p634-635)*.
+* **Catch question:** which way do the barbs point? **Towards the handle** *(TPD4 p677)*.
+* **Catch question:** which obturating instrument matters most in primary teeth? The **lentulo-spiral**, as paste is used *(TPD4 p681)*.
+* **Catch question:** why a flat needle tip? It cannot bind in a small canal, and the groove lets fluid come back *(TPD4 p677)*.
 
 
 #### 7. Must-Draw Diagram: Instruments Side by Side
@@ -48796,7 +48799,7 @@ Draw the **smooth broach, barbed broach, spreader, plugger, lentulo-spiral and e
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Smooth versus Barbed Broach (TPD p635-636)
+##### Smooth versus Barbed Broach (TPD4 p677)
 
 | Feature | Smooth broach | Barbed broach |
 | --- | --- | --- |
@@ -48807,7 +48810,7 @@ Draw the **smooth broach, barbed broach, spreader, plugger, lentulo-spiral and e
 | Use | Pathfinder | Extirpates pulp, removes cotton and paper points |
 
 
-##### Spreader versus Plugger (TPD p637)
+##### Spreader versus Plugger (TPD4 p680-681)
 
 | Feature | Spreader | Plugger |
 | --- | --- | --- |
@@ -48821,22 +48824,22 @@ Draw the **smooth broach, barbed broach, spreader, plugger, lentulo-spiral and e
 
 
 ### High-Yield Viva Voce Pearls
-- Divisions on an endodontic ruler? (Answer: 0.5 mm [TPD p634].)
-- Why does the irrigating needle have a groove? (Answer: To let irrigant flow coronally instead of through the apex [TPD p634-635].)
-- Position of a stopper? (Answer: Perpendicular to the long axis of the reamer [TPD p635].)
-- Two features of endodontic tweezers? (Answer: A lock and a groove [TPD p634].)
-- Another use of the endodontic excavator? (Answer: Curettage of periapical lesions in apicectomy [TPD p634].)
-- Use of the straight end of the explorer? (Answer: Locates canal orifices [TPD p635].)
-- Use of the L-shaped end? (Answer: Finds the unremoved roof of the pulp chamber [TPD p635].)
-- Another name for smooth broaches? (Answer: Miller needles [TPD p635].)
-- Cross-sections of a smooth broach? (Answer: Round, pentagonal or square [TPD p635].)
-- How is a barbed broach made? (Answer: Angle cuts in a tapered round soft steel wire [TPD p636].)
-- Three uses of a barbed broach? (Answer: Extirpate pulp, remove cotton or paper points, loosen debris [TPD p636].)
-- Its limitation? (Answer: Used only in straight canals [TPD p636].)
-- Instrument for lateral condensation? (Answer: Spreader [TPD p637].)
-- Instrument for vertical condensation? (Answer: Plugger [TPD p637].)
-- Function of the lentulo-spiral? (Answer: Places sealer, and paste in primary teeth [TPD p637].)
-- Its disadvantage? (Answer: Breakage of the spiral [TPD p637].)
+- Divisions on an endodontic ruler? (Answer: 0.5 mm [TPD4 p677].)
+- Why does the irrigating needle have a groove? (Answer: To let irrigant flow coronally instead of through the apex [TPD4 p677].)
+- Position of a stopper? (Answer: Perpendicular to the long axis of the reamer [TPD4 p677].)
+- Two features of endodontic tweezers? (Answer: A lock and a groove [TPD4 p676-677].)
+- Another use of the endodontic excavator? (Answer: Curettage of periapical lesions in apicectomy [TPD4 p676].)
+- Use of the straight end of the explorer? (Answer: Locates canal orifices [TPD4 p677].)
+- Use of the L-shaped end? (Answer: Finds the unremoved roof of the pulp chamber [TPD4 p677].)
+- Another name for smooth broaches? (Answer: Miller needles [TPD4 p677].)
+- Cross-sections of a smooth broach? (Answer: Round, pentagonal or square [TPD4 p677].)
+- How is a barbed broach made? (Answer: Angle cuts in a tapered round soft steel wire [TPD4 p677].)
+- Three uses of a barbed broach? (Answer: Extirpate pulp, remove cotton or paper points, loosen debris [TPD4 p677].)
+- Its limitation? (Answer: Used only in straight canals [TPD4 p677].)
+- Instrument for lateral condensation? (Answer: Spreader [TPD4 p680].)
+- Instrument for vertical condensation? (Answer: Plugger [TPD4 p681].)
+- Function of the lentulo-spiral? (Answer: Places sealer, and paste in primary teeth [TPD4 p681].)
+- Its disadvantage? (Answer: Breakage of the spiral [TPD4 p681].)
 
 
 ---
@@ -48846,16 +48849,16 @@ Draw the **smooth broach, barbed broach, spreader, plugger, lentulo-spiral and e
 **Category:** Pulp Therapy | **Standard:** Long Essay Model | **Reading Time:** 12 min read
 
 ### High-Yield Key Points
-- K file: Kerr 1904; square or triangular blank, twisted; 1.5 to 2.5 flutes per mm (TPD Reference, p636).
-- Reamer: 0.5 to 1 flute per mm; cuts only when rotated (TPD p636).
-- K-Flex 1982: rhomboid blank, high and low flutes; Flex-O: triangular, 1.81 flutes per mm (TPD p636).
-- H file: machined from a round tapered blank, cuts on pulling (TPD p637).
-- Kennedy recommends H files in primary teeth: no pushing of infected material through the apex (TPD p637).
-- Main fault of H files: fracture (TPD p637).
-- Ni-Ti: 55 percent nickel, 45 percent titanium; memory effect (TPD p637).
+- K file: Kerr 1904; square or triangular blank, twisted; 1.5 to 2.5 flutes per mm (TPD4 Reference, p678).
+- Reamer: 0.5 to 1 flute per mm; cuts only when rotated (TPD4 p678).
+- K-Flex 1982: rhomboid blank, high and low flutes; Flex-O: triangular, 1.81 flutes per mm (TPD4 p678).
+- H file: machined from a round tapered blank, cuts on pulling (TPD4 p678).
+- Kennedy recommends H files in primary teeth: no pushing of infected material through the apex (TPD4 p678).
+- Main fault of H files: fracture (TPD4 p678).
+- Ni-Ti: 55 percent nickel, 45 percent titanium; memory effect (TPD4 p679).
 
 > [!TIP]
-> **Clinical Pearl:** In a primary tooth pull, do not push: the H file cuts only on withdrawal, so debris comes out instead of going towards the permanent tooth germ (TPD p637; last clause is an inference).
+> **Clinical Pearl:** In a primary tooth pull, do not push: the H file cuts only on withdrawal, so debris comes out instead of going towards the permanent tooth germ (TPD4 p678; last clause is an inference).
 
 > [!NOTE]
 > **Layman's Intuition — Screw, Drill and Grater:**
@@ -48866,14 +48869,14 @@ Draw the **smooth broach, barbed broach, spreader, plugger, lentulo-spiral and e
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain and differentiate between K files, H files, reamers and Ni-Ti files (*TPD questionnaire, p638*).
-* **Short Notes (5 Marks each):** (a) What are the recent modifications of K files (*TPD questionnaire, p638*)?; (b) H files in primary teeth; (c) Nickel-titanium files; (d) Modifications of the H file.
+* **Long Essay (15 Marks):** Explain and differentiate between K files, H files, reamers and Ni-Ti files (*TPD4 questionnaire, p682*).
+* **Short Notes (5 Marks each):** (a) What are the recent modifications of K files (*TPD4 questionnaire, p682*)?; (b) H files in primary teeth; (c) Nickel-titanium files; (d) Modifications of the H file.
 * **Brief Answers (2 Marks each):** (1) K-Flex file; (2) Safety H file; (3) Flutes per mm in file and reamer; (4) Memory effect; (5) Kennedy's recommendation.
 
 
 #### 2. General Principle
 
-*(TPD Reference, p636, Fig 53.5)*
+*(TPD4 Reference, p678, Fig 53.4)*
 
 * These instruments shape the canal **laterally and apically**: K files, H files, reamers and Ni-Ti files.
 * The basic function is the same. They differ in **design, number of flutes and cross-section**, which decide the action and cutting efficiency.
@@ -48881,7 +48884,7 @@ Draw the **smooth broach, barbed broach, spreader, plugger, lentulo-spiral and e
 
 #### 3. K File and Its Modifications
 
-### K File (TPD Reference, p636)
+### K File (TPD4 Reference, p678)
 
 * Designed as early as **1904 by Kerr**. Made from a **square or triangular** blank, machine **twisted** into a tight spiral with **more flutes than a reamer**.
 * **1.5 to 2.5 flutes per mm.**
@@ -48899,7 +48902,7 @@ Draw the **smooth broach, barbed broach, spreader, plugger, lentulo-spiral and e
 
 #### 4. Reamer
 
-*(TPD Reference, p636)*
+*(TPD4 Reference, p678)*
 
 * Square or triangular blank twisted into a spiral with **fewer flutes** than a file.
 * **0.5 to 1 flute per mm.**
@@ -48910,7 +48913,7 @@ Draw the **smooth broach, barbed broach, spreader, plugger, lentulo-spiral and e
 
 #### 5. H File (Hedstrom) and Its Modifications
 
-*(TPD Reference, p637)*
+*(TPD4 Reference, p678-679)*
 
 * **Stainless steel**, **machined from a round tapered blank**.
 * Good cutting efficiency; used in **pulling** action.
@@ -48937,9 +48940,9 @@ Draw the **smooth broach, barbed broach, spreader, plugger, lentulo-spiral and e
 
 #### 6. Nickel-Titanium Files
 
-*(TPD Reference, p637)*
+*(TPD4 Reference, p679)*
 
-* Introduced by **Elizabeth S Bair in 1999-2000** (as printed; the bibliography of Chapter 56 spells the name **Barr**, *Pediatric Dentistry* 1999 and 2000, for rotary files in **primary teeth**, *p672*).
+* Introduced by **Elizabeth S Bair in 1999-2000** (as printed; the bibliography of Chapter 56 spells the name **Barr**, *Pediatric Dentistry* 1999 and 2000, for rotary files in **primary teeth**, *p730*).
 * **Nickel 55 percent, titanium 45 percent.**
 * Flexibility and design let the file **follow the original canal path**.
 * Tortuous, irregular canals of **primary molars** are cleaned well, as the clockwise motion of rotary files **pulls pulp tissue and dentin out** of the canal.
@@ -48956,10 +48959,10 @@ Draw the **smooth broach, barbed broach, spreader, plugger, lentulo-spiral and e
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Flutes:** file 1.5 to 2.5, Flex-O 1.81, reamer 0.5 to 1 per mm *(TPD p636)*.
-* **Catch question:** which are twisted and which is machined? K file and reamer **twisted**, H file **machined** *(TPD p636-637)*.
-* **Catch question:** you push an H file in. What does it cut? **Nothing**: it cuts on withdrawal *(TPD p637)*.
-* **55 and 45** = nickel and titanium *(TPD p637)*.
+* **Flutes:** file 1.5 to 2.5, Flex-O 1.81, reamer 0.5 to 1 per mm *(TPD4 p678)*.
+* **Catch question:** which are twisted and which is machined? K file and reamer **twisted**, H file **machined** *(TPD4 p678)*.
+* **Catch question:** you push an H file in. What does it cut? **Nothing**: it cuts on withdrawal *(TPD4 p678)*.
+* **55 and 45** = nickel and titanium *(TPD4 p679)*.
 
 
 #### 8. Must-Draw Diagram: Flutes and Cross-Sections
@@ -48969,7 +48972,7 @@ Draw the **K file, reamer, H file and K-Flex** with their flutes and cross-secti
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### K File, Reamer, H File and Ni-Ti File (TPD p636-637)
+##### K File, Reamer, H File and Ni-Ti File (TPD4 p678-679)
 
 | Feature | K file | Reamer | H file | Ni-Ti file |
 | --- | --- | --- | --- | --- |
@@ -48982,7 +48985,7 @@ Draw the **K file, reamer, H file and K-Flex** with their flutes and cross-secti
 | Weak point | Stiff | Must be rotated | Fracture | Cost, learning |
 
 
-##### Modifications of K and H Files (TPD p636-637)
+##### Modifications of K and H Files (TPD4 p678-679)
 
 | K file group | H file group |
 | --- | --- |
@@ -48996,23 +48999,211 @@ Draw the **K file, reamer, H file and K-Flex** with their flutes and cross-secti
 
 
 ### High-Yield Viva Voce Pearls
-- Who designed the K file? (Answer: Kerr, as early as 1904 [TPD p636].)
-- How is it made? (Answer: A square or triangular blank twisted into a tight spiral [TPD p636].)
-- Flutes per mm of a K file? (Answer: 1.5 to 2.5 [TPD p636].)
-- Flutes per mm of a reamer? (Answer: 0.5 to 1 [TPD p636].)
-- When does a reamer cut? (Answer: Only when rotated [TPD p636].)
-- Cross-section of the K-Flex file? (Answer: Diamond or rhomboid [TPD p636].)
-- Why is K-Flex good at removing debris? (Answer: Alternating high and low flutes [TPD p636].)
-- Flutes per mm of a Flex-O file? (Answer: 1.81 [TPD p636].)
-- What does H file stand for? (Answer: Hedstrom file [TPD p637].)
-- How is an H file made? (Answer: Machined from a round tapered blank [TPD p637].)
-- Which file is recommended for primary teeth and by whom? (Answer: H file, by Kennedy [TPD p637].)
-- Why? (Answer: It cuts only on withdrawal, so infected material is not pushed through the apex [TPD p637].)
-- Main disadvantage of an H file? (Answer: Fracture [TPD p637].)
-- What is a safety H file? (Answer: One with a noncutting side to prevent ledging; Kerr, 1998 [TPD p637].)
-- Which H file suits calcified canals? (Answer: Miltex Hi-5, pentagonal [TPD p637].)
-- Composition of Ni-Ti files? (Answer: Nickel 55 percent, titanium 45 percent [TPD p637].)
-- Two disadvantages of Ni-Ti files? (Answer: Cost and learning the technique [TPD p637].)
+- Who designed the K file? (Answer: Kerr, as early as 1904 [TPD4 p678].)
+- How is it made? (Answer: A square or triangular blank twisted into a tight spiral [TPD4 p678].)
+- Flutes per mm of a K file? (Answer: 1.5 to 2.5 [TPD4 p678].)
+- Flutes per mm of a reamer? (Answer: 0.5 to 1 [TPD4 p678].)
+- When does a reamer cut? (Answer: Only when rotated [TPD4 p678].)
+- Cross-section of the K-Flex file? (Answer: Diamond or rhomboid [TPD4 p678].)
+- Why is K-Flex good at removing debris? (Answer: Alternating high and low flutes [TPD4 p678].)
+- Flutes per mm of a Flex-O file? (Answer: 1.81 [TPD4 p678].)
+- What does H file stand for? (Answer: Hedstrom file [TPD4 p678].)
+- How is an H file made? (Answer: Machined from a round tapered blank [TPD4 p678].)
+- Which file is recommended for primary teeth and by whom? (Answer: H file, by Kennedy [TPD4 p678].)
+- Why? (Answer: It cuts only on withdrawal, so infected material is not pushed through the apex [TPD4 p678].)
+- Main disadvantage of an H file? (Answer: Fracture [TPD4 p678].)
+- What is a safety H file? (Answer: One with a noncutting side to prevent ledging; Kerr, 1998 [TPD4 p678-679].)
+- Which H file suits calcified canals? (Answer: Miltex Hi-5, pentagonal [TPD4 p679].)
+- Composition of Ni-Ti files? (Answer: Nickel 55 percent, titanium 45 percent [TPD4 p679].)
+- Two disadvantages of Ni-Ti files? (Answer: Cost and learning the technique [TPD4 p679].)
+
+
+---
+
+<a id='pulp_ch53_irrigation'></a>
+## Irrigation: Solutions, Syringes, Needles and Devices
+**Category:** Pulp Therapy | **Standard:** Long Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- No single irrigant covers all functions: combine two or several in a specific sequence (TPD4 Reference, p679).
+- NaOCl: most popular; hypochlorous acid (HOCl) is the antibacterial part; use throughout instrumentation (TPD4 p679).
+- EDTA or citric acid: dissolve inorganic material; 2 to 3 minutes at the end, after NaOCl; remove the smear layer (TPD4 p679).
+- Chlorhexidine: substantivity, but no tissue-dissolving capability, so it cannot replace NaOCl (TPD4 p679).
+- Syringe 1 to 5 mL, Luer-Lok, a separate one for each solution (TPD4 p680).
+- Needles: 27 G = ISO size 0.42, 30 G = 0.31; little effect beyond the tip (TPD4 p680).
+- EndoVac works by negative pressure and lowers the risk near the apical foramen (TPD4 p680).
+
+> [!TIP]
+> **Clinical Pearl:** Files make the space, irrigants do the cleaning: NaOCl for the organic part and microbes all through, then EDTA or citric acid for the inorganic part at the end (TPD4 p679).
+
+> [!NOTE]
+> **Layman's Intuition — Washing a Narrow Bottle:**
+> The brush only opens the way; the water does the washing. One soap lifts the grease, another lifts the lime scale, so you use both in order. A straw at the bottom that sucks is safer than a hose that pushes.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss root canal irrigation: desired functions, solutions, and devices.
+* **Short Notes (5 Marks each):** (a) Sodium hypochlorite; (b) EDTA and citric acid; (c) Chlorhexidine as an irrigant; (d) Irrigation needles; (e) EndoVac; (f) Sonic and ultrasonic irrigation.
+* **Brief Answers (2 Marks each):** (1) Substantivity; (2) Smear layer removal; (3) Dead-water zone; (4) Why a separate syringe for each solution?; (5) Luer-Lok design.
+
+The chapter's own questionnaire *(p682)* has no question on irrigation.
+
+
+#### 2. Why Irrigate
+
+*(TPD4 Reference, p679)*
+
+* Success of endodontic treatment depends on **eradication of microbes** from the canal system and **prevention of reinfection**.
+* The main goal of **instrumentation** is to facilitate effective **irrigation, disinfection and filling**.
+* **No single irrigating solution** covers all the functions required. Optimal irrigation is the **combined use of two or several solutions in a specific sequence**.
+* Traditional delivery: syringes and metal needles of different size and tip design.
+
+
+#### 3. Desired Functions of Irrigating Solutions
+
+*(TPD4 Reference, p679)*
+
+1. **Washing action:** helps remove debris.
+2. **Reduce instrument friction** during preparation (lubricant).
+3. **Facilitate dentin removal** (lubricant).
+4. **Dissolve inorganic tissue** (dentin).
+5. **Penetrate to the canal periphery.**
+6. **Dissolve organic matter** (dentin collagen, pulp tissue, biofilm).
+7. **Kill bacteria and yeasts**, also in biofilm.
+8. **Do not irritate or damage** vital periapical tissue; no caustic or cytotoxic effects.
+9. **Do not weaken** tooth structure.
+
+
+#### 4. Sodium Hypochlorite (NaOCl)
+
+*(TPD4 Reference, p679)*
+
+* The **most popular** irrigating solution.
+* **Chemistry:** ionizes in water into the sodium ion (printed "Na1") and the **hypochlorite ion, OCl**, in equilibrium with **hypochlorous acid (HOCl)**.
+* **Action:** **hypochlorous acid** gives the antibacterial activity; it disrupts several vital functions of the microbial cell, and the cell dies.
+* **Smear layer:** hypochlorite alone does not remove it, but affects its **organic part**. Later irrigation with **EDTA or citric acid** can then remove it completely.
+* **Effectiveness depends on** continuous irrigation and **time**.
+* **When:** throughout the instrumentation phase.
+* **Undesired:** bad smell and strong irritation to periapical tissues.
+
+
+#### 5. EDTA, Citric Acid and Chlorhexidine
+
+### EDTA and Citric Acid (CA) (TPD4 Reference, p679)
+
+* EDTA = **ethylenediaminetetraacetic acid**.
+* Dissolve **inorganic** material, including **hydroxyapatite**. Little or no effect on organic tissue.
+* **Alone they have no antibacterial activity**, despite some conflicting reports on EDTA.
+* **When:** for **2 to 3 minutes** at the **end of instrumentation**, after NaOCl.
+* **Benefit:** removing the smear layer improves the effect of locally used disinfecting agents in the **deeper layers of dentin**.
+
+### Chlorhexidine Digluconate (CHX) (TPD4 p679)
+
+* Good antimicrobial activity; used as an **irrigant** and as an **intracanal medicament**.
+* **Merit:** no bad smell and no strong periapical irritation, unlike NaOCl.
+* **Demerit:** **no tissue-dissolving capability**, so it **cannot replace NaOCl**.
+* In **high concentrations** it causes **coagulation of intracellular components**.
+* **Substantivity:** continued antimicrobial effect, because CHX **binds to hard tissue** and remains antimicrobial.
+
+**Link:** the use of irrigants in primary teeth is described in Chapter 55.
+
+
+#### 6. Syringes and Needles
+
+*(TPD4 Reference, p679-680)*
+
+| Item | What it is | Why it matters |
+| :--- | :--- | :--- |
+| **Plastic syringe** | 1 to 20 mL in use; **1 to 5 mL recommended** | Large syringes save time but the pressure is hard to control and accidents may happen |
+| **Luer-Lok design** | Required for all endodontic irrigation syringes | The book gives no reason |
+| **Separate syringe** | One for **each solution** | Many irrigants react chemically with each other |
+| **Needle gauge** | 25 G replaced by **27 G**; now **30 G and even 31 G** | 27 G = ISO size **0.42**, 30 G = **0.31**: smaller sizes are preferred |
+| **Tip design** | Several modifications in recent years | Better effect, less safety risk |
+
+* **Limit of the needle:** the irrigant has only a limited effect **beyond the tip**, because of the **dead-water zone** or sometimes **air bubbles** in the apical canal.
+* **Safety:** small needles deliver irrigant close to the apex, which is not without safety concerns.
+
+
+#### 7. Irrigation Devices
+
+*(TPD4 Reference, p680)*
+
+| Device | Principle | Points |
+| :--- | :--- | :--- |
+| **EndoActivator** (Advanced Endodontics) | **Sonic** vibration of a **plastic tip**, up to **10,000 cpm** | Three snap-on tip sizes. **Does not deliver** new irrigant; helps its penetration and renewal. Two studies: better penetration and mechanical cleansing than needle irrigation, no added risk of extrusion |
+| **Vibringe** | **Sonic**, battery driven, **9000 cpm** | Manual irrigation with the usual syringe or needle, plus vibration |
+| **RinsEndo** (Durr) | **Pressure-suction**, about **100 cycles per minute** | Risk of overirrigation comparable with manual irrigation, higher than EndoActivator or EndoVac |
+| **EndoVac** (Discus Dental) | **Negative pressure** | Irrigant placed in the pulp chamber is sucked down the canal and back up through a thin special needle. Considerably lowers the risks near the apical foramen |
+| **Ultrasound** | **Cavitation and acoustic streaming** | Most studies: with an irrigant, cleans better than irrigation and hand instrumentation alone. The file must move **freely, without touching the wall** |
+
+**Source named by the book:** Haapasalo et al., *Irrigation in Endodontics*, Dent Clin N Am 2010 *(p682)*.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** can chlorhexidine replace hypochlorite? **No**, it does not dissolve tissue *(TPD4 p679)*.
+* **Catch question:** does EDTA kill bacteria? **Not alone**; reports conflict *(TPD4 p679)*.
+* **Catch question:** which device brings no new irrigant? **EndoActivator** *(TPD4 p680)*.
+* **Catch question:** which device sucks instead of pushing? **EndoVac** *(TPD4 p680)*.
+* **Numbers:** 10,000 EndoActivator, 9000 Vibringe, 100 RinsEndo *(TPD4 p680)*.
+* **Print points:** the reference list spells the first author "Haspasalo", the bibliography "Haapasalo" *(p682)*.
+
+
+#### 9. Must-Draw Diagram: Irrigants and Delivery
+
+Draw the **sequence** NaOCl then EDTA or citric acid, and **two canals**: a needle with the dead-water zone below its tip, and EndoVac with the flow drawn down the canal and up the needle. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### NaOCl, EDTA or Citric Acid, and Chlorhexidine (TPD4 p679)
+
+| Feature | NaOCl | EDTA or citric acid | Chlorhexidine |
+| --- | --- | --- | --- |
+| Organic tissue | Acts on it | Little or no effect | Does not dissolve tissue |
+| Inorganic tissue | Smear layer not removed by it alone | Dissolves, with hydroxyapatite | Does not dissolve tissue |
+| Antimicrobial | Yes, by hypochlorous acid | None alone (reports conflict) | Good, with substantivity |
+| When | Throughout instrumentation | Last 2 to 3 minutes, after NaOCl | Irrigant or medicament |
+| Drawback | Bad smell, periapical irritation | Not antibacterial alone | Cannot replace NaOCl |
+
+
+##### Needle Irrigation versus EndoVac (TPD4 p680)
+
+| Feature | Syringe and needle | EndoVac |
+| --- | --- | --- |
+| Pressure | Positive (inference) | Negative |
+| Irrigant enters | Through the needle | From the pulp chamber |
+| Beyond the tip | Limited effect, dead-water zone | Sucked down the canal |
+| Risk near the apex | Higher | Considerably lower |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Sequence of NaOCl then EDTA or citric acid, needle with the dead-water zone, and EndoVac with negative pressure flow.
+
+
+### High-Yield Viva Voce Pearls
+- What is the main goal of instrumentation? (Answer: To facilitate effective irrigation, disinfection and filling [TPD4 p679].)
+- Why are two or more irrigants combined? (Answer: No single solution covers all the functions required [TPD4 p679].)
+- State four desired functions of an irrigant. (Answer: Wash out debris, lubricate, dissolve organic and inorganic tissue, kill bacteria and yeasts [TPD4 p679].)
+- Most popular irrigating solution? (Answer: Sodium hypochlorite [TPD4 p679].)
+- Which part of it is antibacterial? (Answer: Hypochlorous acid, HOCl [TPD4 p679].)
+- Does NaOCl remove the smear layer? (Answer: Not alone; it affects the organic part [TPD4 p679].)
+- When is NaOCl used? (Answer: Throughout the instrumentation phase [TPD4 p679].)
+- What does EDTA dissolve? (Answer: Inorganic material, including hydroxyapatite [TPD4 p679].)
+- How long and when is EDTA used? (Answer: 2 to 3 minutes at the end of instrumentation, after NaOCl [TPD4 p679].)
+- What is substantivity? (Answer: Continued antimicrobial effect, because chlorhexidine binds to hard tissue [TPD4 p679].)
+- Why can chlorhexidine not replace NaOCl? (Answer: It has no tissue-dissolving capability [TPD4 p679].)
+- Recommended syringe size? (Answer: 1 to 5 mL, with a Luer-Lok design [TPD4 p680].)
+- Why a separate syringe for each irrigant? (Answer: Many irrigants react chemically with each other [TPD4 p680].)
+- ISO size of 27 G and 30 G needles? (Answer: 0.42 and 0.31 [TPD4 p680].)
+- What stops irrigant beyond the needle tip? (Answer: The dead-water zone, or air bubbles [TPD4 p680].)
+- Speed of the EndoActivator? (Answer: Up to 10,000 cpm, sonic [TPD4 p680].)
+- Principle of the EndoVac? (Answer: Negative pressure [TPD4 p680].)
+- How does ultrasound help? (Answer: Cavitation and acoustic streaming of the irrigant [TPD4 p680].)
+- Condition for an ultrasonic file to work? (Answer: Free movement, without touching the canal wall [TPD4 p680].)
 
 
 ---
@@ -81253,10 +81444,10 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - ART: hand instruments alone plus adhesive material; Zimbabwe and Thailand, WHO 1994; eye to tooth 30-35 cm, assistant 10-15 cm higher; liquid on a wet pellet conditions; finger press; no biting for half an hour; life two years, one surface only (TPD p572-577; TOP p314-315).
 - Stainless steel crowns: 1947 Rocky Mountain, Humphrey 1950, Mink and Bennett; 18-8 steel, Inconel 600; occlusal 1.0-1.5 mm (TPD) or 1.5-2.0 mm (TOP), taper 2-5 or 10 degrees, feather edge; cut 1 mm below scratch line; pliers 114 contour, 417 crimp; two-thirds cement; Hall: separators, GIC, 2-3 min bite (TPD p579-592; TOP p321-332).
 - Anterior crowns: open face for maxillary canines, facial 1 mm and lingual 0.5 mm; Cheng 1987; polycarbonate 0.5 mm labiolingual, 1-2 mm incisal, not in bruxism; strip crown etch 1 min, bond 15 s, cure 1 min, vent holes, 80% at 3 years; Artglass 55+20=75% filler; zirconia 1.5-2 mm, 93/85/76% (TPD p596-604; TOP p321; AAPD Restorative p8-9).
-- Primary canals: roots complete 16-20 months after eruption; no clear canal entrances; incisor chamber fan-shaped, no apical constriction; mandibular central has a constriction, lateral none; canine longest, curves distally; molar horn 2 mm from surface; horns 3, one per cusp, 4, 5 (TPD p609-614).
-- Pulp and periapex: primary pulp lives 8.3 years (1, 3, 3-6), foramen 0.4 and 0.3 mm, pressure 10 mm Hg, zone of Weil cell free; lingering or spontaneous pain = irreversible; pink tooth; condensing osteitis is radiopaque; mobility 0.2, 1, 2 mm; light red blood = coronal pulp only (TPD p616-621; TOP p336-339).
-- Pulp testing: vitality = blood, sensibility = nerve; Jack 1899 thermal, Magitot 1867 electric; ice 5 s, heat 5 s at most; probe labial, incisal two-thirds; laser Doppler Gazelius 1986, 632.8 nm; oximeter Aoyagi, 640 and 940 nm; test cavity 1975, anesthetic test 1978, hemogram 1966; unreliable below 10 years (TPD p623-631; TOP p339-341).
-- Armamentarium: Maynard first instrument, Arthur 1852, Trebitsch 1929, Ingle 1958, ISO 1974, new 2002; D16 = D0 + 0.32 mm over 16 mm; K file 1.5-2.5 and reamer 0.5-1 flutes per mm; K-Flex 1982 rhomboid; H file pulls, Kennedy's choice in primary teeth; Ni-Ti 55 and 45 percent (TPD p633-637).
+- Primary canals: roots complete 16-20 months after eruption; no clear canal entrances; incisor chamber fan-shaped, no apical constriction; mandibular central has a constriction, lateral none; canine longest, curves distally; molar horn 2 mm from surface; horns 3, one per cusp, 4, 5 (TPD4 p651-656).
+- Pulp and periapex: primary pulp lives 8.3 years (1, 3, 3-6), foramen 0.4 and 0.3 mm, pressure 10 mm Hg, zone of Weil cell free; lingering or spontaneous pain = irreversible; pink tooth; condensing osteitis is radiopaque; mobility 0.2, 1, 2 mm; light red blood = coronal pulp only (TPD4 p657-663; TOP p336-339).
+- Pulp testing: vitality = blood, sensibility = nerve; Jack 1899 thermal, Magitot 1867 electric; ice 5 s, heat 5 s at most; probe labial, incisal two-thirds; laser Doppler Gazelius 1986, 632.8 nm; oximeter Aoyagi, 640 and 940 nm; test cavity 1975, anesthetic test 1978, hemogram 1966; unreliable below 10 years; recent tests: Goho oximetry, xenon 133 washout (TPD4 p664-673; TOP p339-341).
+- Armamentarium: Maynard first instrument, Arthur 1852, Trebitsch 1929, Ingle 1958, ISO 1974, new 2002; D16 = D0 + 0.32 mm over 16 mm; K file 1.5-2.5 and reamer 0.5-1 flutes per mm; K-Flex 1982 rhomboid; H file pulls, Kennedy's choice in primary teeth; Ni-Ti 55 and 45 percent; NaOCl throughout, EDTA 2-3 min at the end; EndoVac negative pressure (TPD4 p675-681).
 - Rotary: Oltramare first, Rollins 1889, Giromatic 1964, ProFile 1994 first Ni-Ti; ProTaper in primary molars: SX and S2 (size 20, 4%), not S1 or F (7-9%), 200-400 rpm (TPD4) or 150-300 (TPD), two entries, H file 20 or 30 for ribbon canals, 4-5 min, discard after 5 teeth; Yared 2007 reciprocation, Wave-One and Reciproc in M-Wire (TPD4 p720-730; TPD p669-671).
 - Pediatric rotary files: Kedo (Jeevanandan 2016) D1 red 25, E1 blue 30, U1 black 40; PrimePedo Starter, P1, P2; Pro-AF-Baby B0 to B5; working length 1-2 mm short (TPD4 p723-729).
 - Introduction: AAPD 1999 age-defined specialty; Wright 1975 triangle, McDonald 2004 society, Padmanabhan square; Bunon 1764, Hurlock 1763, AAP 1947, AAPD 1984; Amritsar 1950, ISPPD 1979, Vacher (TPD4 p39-46; TOP p8-12).
@@ -81922,20 +82113,25 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **History** | Maynard; Arthur 1852; Trebitsch 1929; Ingle 1958; ISO 1974 | TPD p633 |
-| **Grossman's groups** | Exploring, debridement, cleaning and shaping, obturating | TPD p633 |
-| **ISO groups** | I hand, II lentulo-spiral, III Gates Glidden, IV points | TPD p633-634 |
-| **D0 and D16** | Old D1 and D2; 16 mm apart; difference 0.32 mm | TPD p634 |
-| **Color code from 15** | White, yellow, red, blue, green, black | TPD p634 |
-| **Smooth broach** | Miller needle; pathfinder | TPD p635 |
-| **Barbed broach** | Barbs towards the handle; straight canals | TPD p636 |
-| **K file; reamer** | 1.5 to 2.5; 0.5 to 1 flutes per mm | TPD p636 |
-| **K-Flex; Flex-O** | Rhomboid 1982; triangular, 1.81 flutes per mm | TPD p636 |
-| **H file** | Round blank, cuts on withdrawal; Kennedy; may fracture | TPD p637 |
-| **Safety H file** | Noncutting side, 1998; prevents ledging | TPD p637 |
-| **Ni-Ti** | 55 percent nickel, 45 percent titanium; memory effect | TPD p637 |
-| **Spreader; plugger** | Pointed, lateral; blunt, vertical | TPD p637 |
-| **Lentulo-spiral** | Reverse spiral; paste in primary teeth | TPD p637 |
+| **History** | Maynard; Arthur 1852; Trebitsch 1929; Ingle 1958; ISO 1974 | TPD4 p675 |
+| **Grossman's groups** | Exploring, debridement, cleaning and shaping, obturating | TPD4 p676 |
+| **ISO groups** | I hand, II lentulo-spiral, III Gates Glidden, IV points | TPD4 p676 |
+| **D0 and D16** | Old D1 and D2; 16 mm apart; difference 0.32 mm | TPD4 p676 |
+| **Color code from 15** | White, yellow, red, blue, green, black | TPD4 p676 |
+| **Smooth broach** | Miller needle; pathfinder | TPD4 p677 |
+| **Barbed broach** | Barbs towards the handle; straight canals | TPD4 p677 |
+| **K file; reamer** | 1.5 to 2.5; 0.5 to 1 flutes per mm | TPD4 p678 |
+| **K-Flex; Flex-O** | Rhomboid 1982; triangular, 1.81 flutes per mm | TPD4 p678 |
+| **H file** | Round blank, cuts on withdrawal; Kennedy; may fracture | TPD4 p678 |
+| **Safety H file** | Noncutting side, 1998; prevents ledging | TPD4 p678-679 |
+| **Ni-Ti** | 55 percent nickel, 45 percent titanium; memory effect | TPD4 p679 |
+| **Spreader; plugger** | Pointed, lateral; blunt, vertical | TPD4 p680-681 |
+| **Lentulo-spiral** | Reverse spiral; paste in primary teeth | TPD4 p681 |
+| **NaOCl** | HOCl is antibacterial; acts on organic part; throughout instrumentation | TPD4 p679 |
+| **EDTA, citric acid** | Inorganic part; 2 to 3 min at the end, after NaOCl | TPD4 p679 |
+| **Chlorhexidine** | Substantivity; does not dissolve tissue | TPD4 p679 |
+| **Syringe; needle** | 1 to 5 mL, Luer-Lok, one per solution; 27 G = 0.42, 30 G = 0.31 | TPD4 p680 |
+| **Devices** | EndoActivator 10,000 cpm, Vibringe 9000 cpm, RinsEndo 100 cycles/min, EndoVac negative pressure, ultrasound cavitation | TPD4 p680 |
 
 
 #### 34. Master Matrix: Rotary Endodontics in Primary Molars (Chapter 56)

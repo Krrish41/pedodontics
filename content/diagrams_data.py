@@ -3864,7 +3864,7 @@ def _svg_ch52_limits():
 
 
 def _svg_ch53_iso():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="THE STANDARD FILE (TPD p634)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="THE STANDARD FILE (TPD4 p676)")]
     p.append(_panel(20, 48, 780, 210, "DIMENSIONS"))
     p.append('<rect x="660" y="118" width="112" height="52" rx="16" fill="#fbbf24"/><path d="M684 118 V170 M702 118 V170 M720 118 V170" stroke="#92400e" stroke-width="3"/><path d="M420 130 H660 V158 H420 Z" fill="#94a3b8"/>')
     p.append('<path d="M74 144 L96 138 L420 126 V162 L96 150 Z" fill="#cbd5e1"/>' + "".join(f'<path d="M{100 + i * 20} {151 + i * 0.7:.1f} L{112 + i * 20} {137 - i * 0.7:.1f}" stroke="#334155" stroke-width="3"/>' for i in range(16)))
@@ -3883,7 +3883,7 @@ def _svg_ch53_iso():
 
 
 def _svg_ch53_basic():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="SIX INSTRUMENTS TO RECOGNIZE (TPD p635-637)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="SIX INSTRUMENTS TO RECOGNIZE (TPD4 p677-681)")]
     h = '<rect x="-94" y="-9" width="52" height="18" rx="6" fill="{c}"/>'
     barbs = "".join(f'<path d="M{x} 0 L{x - 9} -9 M{x + 5} 0 L{x - 4} 9" stroke="#e2e8f0" stroke-width="2.5"/>' for x in range(16, 88, 11))
     spiral = "".join(f'<path d="M{x} -10 Q{x + 9} 0 {x} 10 Q{x - 4} 0 {x + 11} -10" fill="none" stroke="#e2e8f0" stroke-width="2.5"/>' for x in range(-6, 80, 12))
@@ -3903,7 +3903,7 @@ def _svg_ch53_basic():
 
 
 def _svg_ch53_files():
-    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="FLUTES, CROSS-SECTIONS AND ACTION (TPD p636-637)")]
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="FLUTES, CROSS-SECTIONS AND ACTION (TPD4 p678-679)")]
 
     def shaft(kind):
         o = ['<path d="M-15 0 H15 L4 196 L0 210 L-4 196 Z" fill="#94a3b8"/>']
@@ -3933,6 +3933,34 @@ def _svg_ch53_files():
             p.append(_arrow(x + 138, 300, x + 138, 222, c) + _arrow(x + 138, 222, x + 138, 300, c))
         p.append(_lines(x + 94, 336, b, 13, 19, "#e2e8f0", "middle"))
     p.append(_panel(20, 418, 780, 68, "NICKEL-TITANIUM: 55 PERCENT NICKEL, 45 PERCENT TITANIUM", "#a78bfa") + _lines(410, 468, ["Memory effect, follows the original canal, faster; but costly and must be learnt"], 14, 16, "#e2e8f0", "middle"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_ch53_irrigation():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="ROOT CANAL IRRIGATION (TPD4 p679-680)")]
+    p.append(_panel(20, 48, 500, 176, "WHAT EACH SOLUTION DOES"))
+    rows = [("", "Organic", "Inorganic", "Microbes", "#7dd3fc"), ("NaOCl", "Acts", "Not alone", "Kills (HOCl)", "#e2e8f0"),
+            ("EDTA, citric acid", "Little or none", "Dissolves", "None alone", "#e2e8f0"), ("Chlorhexidine", "No", "No", "Kills, lasts", "#e2e8f0")]
+    for i, (a, b, c, e, col) in enumerate(rows):
+        y = 102 + i * 34
+        if i:
+            p.append(f'<path d="M34 {y - 22} H506" stroke="#334155" stroke-width="1"/>')
+        p.append(_lines(36, y, [a], 14, 16, "#fde68a") + _lines(214, y, [b], 14, 16, col, "middle") + _lines(326, y, [c], 14, 16, col, "middle") + _lines(442, y, [e], 14, 16, col, "middle"))
+    p.append(_panel(532, 48, 268, 176, "SEQUENCE", "#fbbf24"))
+    p.append('<rect x="548" y="84" width="236" height="48" rx="8" fill="#13223e" stroke="#38bdf8" stroke-width="1.6"/><rect x="548" y="160" width="236" height="48" rx="8" fill="#13223e" stroke="#34d399" stroke-width="1.6"/>')
+    p.append(_lines(666, 104, ["1. NaOCl", "All through instrumentation"], 13.5, 18, "#e2e8f0", "middle") + _arrow(666, 134, 666, 158, "#fbbf24") + _lines(666, 180, ["2. EDTA or citric acid", "2 to 3 minutes at the end"], 13.5, 18, "#e2e8f0", "middle"))
+    for x, t, col in ((20, "NEEDLE", "#f43f5e"), (276, "ENDOVAC", "#34d399")):
+        p.append(_panel(x, 236, 244, 250, t, col))
+        cx = x + 70
+        p.append(f'<path d="M{cx - 44} 274 H{cx + 44} L{cx + 30} 340 L{cx + 7} 464 Q{cx} 474 {cx - 7} 464 L{cx - 30} 340 Z" fill="#d6b97b"/><path d="M{cx - 26} 274 H{cx + 26} L{cx + 16} 340 L{cx + 3} 456 H{cx - 3} L{cx - 16} 340 Z" fill="#0b1329"/>')
+    p.append('<path d="M81 398 H99 L93 456 H87 Z" fill="#f43f5e" opacity="0.75"/><path d="M90 264 V392" stroke="#e2e8f0" stroke-width="5"/>')
+    p.append(_arrow(90, 330, 90, 394, "#38bdf8") + _arrow(102, 384, 108, 318, "#38bdf8") + _arrow(78, 384, 72, 318, "#38bdf8"))
+    p.append(_lines(142, 300, ["Irrigant leaves", "at the tip"], 13.5, 18, "#7dd3fc") + _lines(142, 400, ["Dead-water", "zone or air", "bubbles"], 13.5, 18, "#fda4af"))
+    p.append('<path d="M346 264 V444" stroke="#e2e8f0" stroke-width="5"/>' + _arrow(326, 296, 338, 424, "#38bdf8") + _arrow(366, 296, 354, 424, "#38bdf8") + _arrow(346, 420, 346, 276, "#34d399"))
+    p.append(_lines(398, 300, ["Irrigant from", "the chamber"], 13.5, 18, "#7dd3fc") + _lines(398, 364, ["Sucked up", "the needle"], 13.5, 18, "#6ee7b7") + _lines(398, 428, ["Lower risk", "at the apex"], 13.5, 18, "#fde68a"))
+    p.append(_panel(532, 236, 268, 250, "DEVICES AND NUMBERS", "#a78bfa"))
+    p.append(_lines(546, 290, ["EndoActivator: sonic, 10,000 cpm", "Vibringe: sonic, 9000 cpm", "RinsEndo: 100 cycles a minute", "Ultrasound: cavitation", "Syringe: 1 to 5 mL, Luer-Lok", "27 G = 0.42; 30 G = 0.31"], 13.5, 34))
     p.append('</svg>')
     return "".join(p)
 
@@ -9946,6 +9974,8 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch53_iso()
     if "pulp_ch53_basic_obturating" in ch_id:
         return _svg_ch53_basic()
+    if "pulp_ch53_irrigation" in ch_id:
+        return _svg_ch53_irrigation()
     if "pulp_ch53_files_reamers" in ch_id:
         return _svg_ch53_files()
     if "pulp_ch52_classification_thermal" in ch_id:
@@ -11409,6 +11439,10 @@ LAYMAN_ANALOGIES = {
     "pulp_ch53_basic_obturating": {
         "title": "A Plumber's Tool Bag",
         "analogy": "First a thin wire to see if the pipe is open, then a hook to pull out the blockage, then a brush for the walls and lastly a rod to pack the filling. Each endodontic group does one of these jobs."
+    },
+    "pulp_ch53_irrigation": {
+        "title": "Washing a Narrow Bottle",
+        "analogy": "The brush only opens the way; the water does the washing. One soap lifts the grease, another lifts the lime scale, so you use both in order. A straw at the bottom that sucks is safer than a hose that pushes."
     },
     "pulp_ch53_files_reamers": {
         "title": "Screw, Drill and Grater",
@@ -14007,19 +14041,24 @@ FLASHCARDS = {
         {"q": "Working length in a primary tooth?", "a": "1 to 2 mm short of the radiographic apex (TPD4 p723); 2 or 3 mm (TOP p360)."}
     ],
     "pulp_ch53_classification_iso": [
-        {"q": "Difference between D0 and D16?", "a": "0.32 mm (TPD p634)."},
-        {"q": "Who first proposed standardization?", "a": "Trebitsch, 1929 (TPD p633)."},
-        {"q": "Color of a size 30 file?", "a": "Blue (TPD p634)."}
+        {"q": "Difference between D0 and D16?", "a": "0.32 mm (TPD4 p676)."},
+        {"q": "Who first proposed standardization?", "a": "Trebitsch, 1929 (TPD4 p675)."},
+        {"q": "Color of a size 30 file?", "a": "Blue (TPD4 p676)."}
     ],
     "pulp_ch53_basic_obturating": [
-        {"q": "Miller needle?", "a": "Smooth broach (TPD p635)."},
-        {"q": "Direction of barbs?", "a": "Towards the handle (TPD p636)."},
-        {"q": "Instrument for paste in primary teeth?", "a": "Lentulo-spiral (TPD p637)."}
+        {"q": "Miller needle?", "a": "Smooth broach (TPD4 p677)."},
+        {"q": "Direction of barbs?", "a": "Towards the handle (TPD4 p677)."},
+        {"q": "Instrument for paste in primary teeth?", "a": "Lentulo-spiral (TPD4 p681)."}
+    ],
+    "pulp_ch53_irrigation": [
+        {"q": "Antibacterial part of NaOCl?", "a": "Hypochlorous acid (TPD4 p679)."},
+        {"q": "EDTA is used for how long?", "a": "2 to 3 minutes at the end of instrumentation (TPD4 p679)."},
+        {"q": "Which system uses negative pressure?", "a": "EndoVac (TPD4 p680)."}
     ],
     "pulp_ch53_files_reamers": [
-        {"q": "Flutes per mm of a K file?", "a": "1.5 to 2.5 (TPD p636)."},
-        {"q": "File recommended by Kennedy?", "a": "H file (TPD p637)."},
-        {"q": "Nickel content of Ni-Ti?", "a": "55 percent (TPD p637)."}
+        {"q": "Flutes per mm of a K file?", "a": "1.5 to 2.5 (TPD4 p678)."},
+        {"q": "File recommended by Kennedy?", "a": "H file (TPD4 p678)."},
+        {"q": "Nickel content of Ni-Ti?", "a": "55 percent (TPD4 p679)."}
     ],
     "pulp_ch52_classification_thermal": [
         {"q": "Who first reported thermal tests?", "a": "Jack, 1899 (TPD4 p665)."},

@@ -49,10 +49,10 @@ CHAPTERS = [
             "ART: hand instruments alone plus adhesive material; Zimbabwe and Thailand, WHO 1994; eye to tooth 30-35 cm, assistant 10-15 cm higher; liquid on a wet pellet conditions; finger press; no biting for half an hour; life two years, one surface only (TPD p572-577; TOP p314-315).",
             "Stainless steel crowns: 1947 Rocky Mountain, Humphrey 1950, Mink and Bennett; 18-8 steel, Inconel 600; occlusal 1.0-1.5 mm (TPD) or 1.5-2.0 mm (TOP), taper 2-5 or 10 degrees, feather edge; cut 1 mm below scratch line; pliers 114 contour, 417 crimp; two-thirds cement; Hall: separators, GIC, 2-3 min bite (TPD p579-592; TOP p321-332).",
             "Anterior crowns: open face for maxillary canines, facial 1 mm and lingual 0.5 mm; Cheng 1987; polycarbonate 0.5 mm labiolingual, 1-2 mm incisal, not in bruxism; strip crown etch 1 min, bond 15 s, cure 1 min, vent holes, 80% at 3 years; Artglass 55+20=75% filler; zirconia 1.5-2 mm, 93/85/76% (TPD p596-604; TOP p321; AAPD Restorative p8-9).",
-            "Primary canals: roots complete 16-20 months after eruption; no clear canal entrances; incisor chamber fan-shaped, no apical constriction; mandibular central has a constriction, lateral none; canine longest, curves distally; molar horn 2 mm from surface; horns 3, one per cusp, 4, 5 (TPD p609-614).",
-            "Pulp and periapex: primary pulp lives 8.3 years (1, 3, 3-6), foramen 0.4 and 0.3 mm, pressure 10 mm Hg, zone of Weil cell free; lingering or spontaneous pain = irreversible; pink tooth; condensing osteitis is radiopaque; mobility 0.2, 1, 2 mm; light red blood = coronal pulp only (TPD p616-621; TOP p336-339).",
-            "Pulp testing: vitality = blood, sensibility = nerve; Jack 1899 thermal, Magitot 1867 electric; ice 5 s, heat 5 s at most; probe labial, incisal two-thirds; laser Doppler Gazelius 1986, 632.8 nm; oximeter Aoyagi, 640 and 940 nm; test cavity 1975, anesthetic test 1978, hemogram 1966; unreliable below 10 years (TPD p623-631; TOP p339-341).",
-            "Armamentarium: Maynard first instrument, Arthur 1852, Trebitsch 1929, Ingle 1958, ISO 1974, new 2002; D16 = D0 + 0.32 mm over 16 mm; K file 1.5-2.5 and reamer 0.5-1 flutes per mm; K-Flex 1982 rhomboid; H file pulls, Kennedy's choice in primary teeth; Ni-Ti 55 and 45 percent (TPD p633-637).",
+            "Primary canals: roots complete 16-20 months after eruption; no clear canal entrances; incisor chamber fan-shaped, no apical constriction; mandibular central has a constriction, lateral none; canine longest, curves distally; molar horn 2 mm from surface; horns 3, one per cusp, 4, 5 (TPD4 p651-656).",
+            "Pulp and periapex: primary pulp lives 8.3 years (1, 3, 3-6), foramen 0.4 and 0.3 mm, pressure 10 mm Hg, zone of Weil cell free; lingering or spontaneous pain = irreversible; pink tooth; condensing osteitis is radiopaque; mobility 0.2, 1, 2 mm; light red blood = coronal pulp only (TPD4 p657-663; TOP p336-339).",
+            "Pulp testing: vitality = blood, sensibility = nerve; Jack 1899 thermal, Magitot 1867 electric; ice 5 s, heat 5 s at most; probe labial, incisal two-thirds; laser Doppler Gazelius 1986, 632.8 nm; oximeter Aoyagi, 640 and 940 nm; test cavity 1975, anesthetic test 1978, hemogram 1966; unreliable below 10 years; recent tests: Goho oximetry, xenon 133 washout (TPD4 p664-673; TOP p339-341).",
+            "Armamentarium: Maynard first instrument, Arthur 1852, Trebitsch 1929, Ingle 1958, ISO 1974, new 2002; D16 = D0 + 0.32 mm over 16 mm; K file 1.5-2.5 and reamer 0.5-1 flutes per mm; K-Flex 1982 rhomboid; H file pulls, Kennedy's choice in primary teeth; Ni-Ti 55 and 45 percent; NaOCl throughout, EDTA 2-3 min at the end; EndoVac negative pressure (TPD4 p675-681).",
             "Rotary: Oltramare first, Rollins 1889, Giromatic 1964, ProFile 1994 first Ni-Ti; ProTaper in primary molars: SX and S2 (size 20, 4%), not S1 or F (7-9%), 200-400 rpm (TPD4) or 150-300 (TPD), two entries, H file 20 or 30 for ribbon canals, 4-5 min, discard after 5 teeth; Yared 2007 reciprocation, Wave-One and Reciproc in M-Wire (TPD4 p720-730; TPD p669-671).",
             "Pediatric rotary files: Kedo (Jeevanandan 2016) D1 red 25, E1 blue 30, U1 black 40; PrimePedo Starter, P1, P2; Pro-AF-Baby B0 to B5; working length 1-2 mm short (TPD4 p723-729).",
             "Introduction: AAPD 1999 age-defined specialty; Wright 1975 triangle, McDonald 2004 society, Padmanabhan square; Bunon 1764, Hurlock 1763, AAP 1947, AAPD 1984; Amritsar 1950, ISPPD 1979, Vacher (TPD4 p39-46; TOP p8-12).",
@@ -817,20 +817,25 @@ CHAPTERS = [
                 "title": "33. Master Matrix: Endodontic Armamentarium (Chapter 53)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **History** | Maynard; Arthur 1852; Trebitsch 1929; Ingle 1958; ISO 1974 | TPD p633 |
-| **Grossman's groups** | Exploring, debridement, cleaning and shaping, obturating | TPD p633 |
-| **ISO groups** | I hand, II lentulo-spiral, III Gates Glidden, IV points | TPD p633-634 |
-| **D0 and D16** | Old D1 and D2; 16 mm apart; difference 0.32 mm | TPD p634 |
-| **Color code from 15** | White, yellow, red, blue, green, black | TPD p634 |
-| **Smooth broach** | Miller needle; pathfinder | TPD p635 |
-| **Barbed broach** | Barbs towards the handle; straight canals | TPD p636 |
-| **K file; reamer** | 1.5 to 2.5; 0.5 to 1 flutes per mm | TPD p636 |
-| **K-Flex; Flex-O** | Rhomboid 1982; triangular, 1.81 flutes per mm | TPD p636 |
-| **H file** | Round blank, cuts on withdrawal; Kennedy; may fracture | TPD p637 |
-| **Safety H file** | Noncutting side, 1998; prevents ledging | TPD p637 |
-| **Ni-Ti** | 55 percent nickel, 45 percent titanium; memory effect | TPD p637 |
-| **Spreader; plugger** | Pointed, lateral; blunt, vertical | TPD p637 |
-| **Lentulo-spiral** | Reverse spiral; paste in primary teeth | TPD p637 |"""
+| **History** | Maynard; Arthur 1852; Trebitsch 1929; Ingle 1958; ISO 1974 | TPD4 p675 |
+| **Grossman's groups** | Exploring, debridement, cleaning and shaping, obturating | TPD4 p676 |
+| **ISO groups** | I hand, II lentulo-spiral, III Gates Glidden, IV points | TPD4 p676 |
+| **D0 and D16** | Old D1 and D2; 16 mm apart; difference 0.32 mm | TPD4 p676 |
+| **Color code from 15** | White, yellow, red, blue, green, black | TPD4 p676 |
+| **Smooth broach** | Miller needle; pathfinder | TPD4 p677 |
+| **Barbed broach** | Barbs towards the handle; straight canals | TPD4 p677 |
+| **K file; reamer** | 1.5 to 2.5; 0.5 to 1 flutes per mm | TPD4 p678 |
+| **K-Flex; Flex-O** | Rhomboid 1982; triangular, 1.81 flutes per mm | TPD4 p678 |
+| **H file** | Round blank, cuts on withdrawal; Kennedy; may fracture | TPD4 p678 |
+| **Safety H file** | Noncutting side, 1998; prevents ledging | TPD4 p678-679 |
+| **Ni-Ti** | 55 percent nickel, 45 percent titanium; memory effect | TPD4 p679 |
+| **Spreader; plugger** | Pointed, lateral; blunt, vertical | TPD4 p680-681 |
+| **Lentulo-spiral** | Reverse spiral; paste in primary teeth | TPD4 p681 |
+| **NaOCl** | HOCl is antibacterial; acts on organic part; throughout instrumentation | TPD4 p679 |
+| **EDTA, citric acid** | Inorganic part; 2 to 3 min at the end, after NaOCl | TPD4 p679 |
+| **Chlorhexidine** | Substantivity; does not dissolve tissue | TPD4 p679 |
+| **Syringe; needle** | 1 to 5 mL, Luer-Lok, one per solution; 27 G = 0.42, 30 G = 0.31 | TPD4 p680 |
+| **Devices** | EndoActivator 10,000 cpm, Vibringe 9000 cpm, RinsEndo 100 cycles/min, EndoVac negative pressure, ultrasound cavitation | TPD4 p680 |"""
             },
             {
                 "title": "34. Master Matrix: Rotary Endodontics in Primary Molars (Chapter 56)",

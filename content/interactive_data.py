@@ -3267,7 +3267,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch53_classification_iso": {
-        "title": "Instrument Group Explorer (TPD p633-634)",
+        "title": "Instrument Group Explorer (TPD4 p676)",
         "types": [
             {"name": "ISO Group I", "badge": "Hand Use", "hemodynamics": "Files, Broaches, Pluggers", "summary": "Hand instruments only."},
             {"name": "ISO Group II", "badge": "Engine Latch", "hemodynamics": "Lentulo-Spiral", "summary": "Engine driven."},
@@ -3277,7 +3277,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch53_basic_obturating": {
-        "title": "Basic Instrument Explorer (TPD p634-637)",
+        "title": "Basic Instrument Explorer (TPD4 p676-681)",
         "types": [
             {"name": "Endodontic Explorer", "badge": "Double Ended", "hemodynamics": "Straight and L-Shaped", "summary": "Orifices and remaining roof."},
             {"name": "Smooth Broach", "badge": "Miller Needle", "hemodynamics": "Flexible", "summary": "Pathfinder."},
@@ -3288,7 +3288,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch53_files_reamers": {
-        "title": "File Explorer (TPD p636-637)",
+        "title": "File Explorer (TPD4 p678-679)",
         "types": [
             {"name": "K File", "badge": "Kerr 1904", "hemodynamics": "1.5-2.5 Flutes per mm", "summary": "Resists breakage, less flexible."},
             {"name": "Reamer", "badge": "0.5-1 Flute per mm", "hemodynamics": "Rotation", "summary": "More cutting efficiency."},
@@ -3296,6 +3296,17 @@ CLASSIFICATION_PRESETS = {
             {"name": "Flex-O", "badge": "Triangular", "hemodynamics": "1.81 Flutes per mm", "summary": "Does not fracture easily."},
             {"name": "H File", "badge": "Round Blank", "hemodynamics": "Pull Only", "summary": "Kennedy's choice in primary teeth."},
             {"name": "Ni-Ti File", "badge": "55 + 45", "hemodynamics": "Memory Effect", "summary": "Costly, must be learnt."}
+        ]
+    },
+    "pulp_ch53_irrigation": {
+        "title": "Irrigation Explorer (TPD4 p679-680)",
+        "types": [
+            {"name": "NaOCl", "badge": "Most Popular", "hemodynamics": "Hypochlorous Acid", "summary": "Throughout instrumentation."},
+            {"name": "EDTA, Citric Acid", "badge": "2-3 Minutes", "hemodynamics": "Inorganic Part", "summary": "At the end, after NaOCl."},
+            {"name": "Chlorhexidine", "badge": "Substantivity", "hemodynamics": "Binds Hard Tissue", "summary": "Does not dissolve tissue."},
+            {"name": "EndoActivator", "badge": "Sonic", "hemodynamics": "10,000 cpm", "summary": "Moves irrigant, does not deliver it."},
+            {"name": "EndoVac", "badge": "Negative Pressure", "hemodynamics": "Suction at the Apex", "summary": "Lower risk near the foramen."},
+            {"name": "Ultrasound", "badge": "Cavitation", "hemodynamics": "Acoustic Streaming", "summary": "File must not touch the wall."}
         ]
     },
     "pulp_ch52_classification_thermal": {
@@ -6300,25 +6311,32 @@ SPOTTER_HOTSPOTS = [
         "viva_pearl": "Discard at once; even a sound file is discarded after five primary teeth (TPD4 p729)."
     },
     {
+        "id": "spot_ch53_endovac",
+        "title": "Needle That Sucks",
+        "clue": "Irrigant is placed in the pulp chamber, travels down the canal and returns up through a thin special needle.",
+        "diagnosis": "EndoVac, a negative-pressure irrigation system.",
+        "viva_pearl": "It lowers the risks of irrigation close to the apical foramen (TPD4 p680)."
+    },
+    {
         "id": "spot_ch53_barbed",
         "title": "Thin Wire with Hooks",
         "clue": "A short handled soft steel instrument has fine projections slanting towards its handle.",
         "diagnosis": "Barbed broach.",
-        "viva_pearl": "Extirpates pulp in straight canals (TPD p636)."
+        "viva_pearl": "Extirpates pulp in straight canals (TPD4 p677)."
     },
     {
         "id": "spot_ch53_lentulo",
         "title": "Tiny Spring on a Latch",
         "clue": "A fine reverse spiral wire fits a slow speed handpiece and carries paste into a primary canal.",
         "diagnosis": "Lentulo-spiral.",
-        "viva_pearl": "It may break in the canal (TPD p637)."
+        "viva_pearl": "It may break in the canal (TPD4 p681)."
     },
     {
         "id": "spot_ch53_hfile",
         "title": "File Like Stacked Cones",
         "clue": "A stainless steel file with cone-like flutes cuts only when it is withdrawn.",
         "diagnosis": "Hedstrom (H) file.",
-        "viva_pearl": "Kennedy recommends it for primary teeth (TPD p637)."
+        "viva_pearl": "Kennedy recommends it for primary teeth (TPD4 p678)."
     },
     {
         "id": "spot_ch52_odontometer",
@@ -8660,8 +8678,17 @@ COMPARISON_PAIRS = [
         ]
     },
     {
+        "id": "comp_ch53_irrigants",
+        "title": "NaOCl versus Chlorhexidine (TPD4 p679)",
+        "table": [
+            ["Tissue", "NaOCl: acts on organic matter", "CHX: does not dissolve tissue"],
+            ["Periapical irritation", "NaOCl: strong", "CHX: not a feature"],
+            ["Special point", "NaOCl: hypochlorous acid", "CHX: substantivity"]
+        ]
+    },
+    {
         "id": "comp_ch53_k_reamer",
-        "title": "K File versus Reamer (TPD p636)",
+        "title": "K File versus Reamer (TPD4 p678)",
         "table": [
             ["Flutes per mm", "K file: 1.5 to 2.5", "Reamer: 0.5 to 1"],
             ["Action", "K file: rasp or pull", "Reamer: push, rotate, retract"],
@@ -8670,7 +8697,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch53_broaches",
-        "title": "Smooth versus Barbed Broach (TPD p635-636)",
+        "title": "Smooth versus Barbed Broach (TPD4 p677)",
         "table": [
             ["Group", "Smooth: exploring", "Barbed: debridement"],
             ["Canal", "Smooth: fine, curved", "Barbed: straight"],
