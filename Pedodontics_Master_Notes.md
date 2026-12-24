@@ -250,207 +250,208 @@
 245. [Calcium Hydroxide and Lining Materials in Pediatric Dentistry](#resto_ch45_calcium_hydroxide_liners) - *Restorative Dentistry*
 246. [Glass Ionomer Cement: Development, Composition, Classification and Setting Reaction](#resto_ch45_gic_composition_setting) - *Restorative Dentistry*
 247. [Glass Ionomer Cement: Clinical Use, Water Balance, Modifications, Compomer and Bioactive Materials](#resto_ch45_gic_clinical_modifications) - *Restorative Dentistry*
-248. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
-249. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
-250. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
-251. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
-252. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
-253. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
-254. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
-255. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
-256. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
-257. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
-258. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
-259. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
-260. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
-261. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
-262. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
-263. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
-264. [Zirconia Crowns: History, Properties, Indications and Crown Systems](#resto_ch82_zirconia_material) - *Restorative Dentistry*
-265. [Zirconia Crowns: Tooth Preparation, Cementation, Modification and Limits](#resto_ch82_zirconia_technique) - *Restorative Dentistry*
-266. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
-267. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
-268. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
-269. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
-270. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
-271. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
-272. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
-273. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
-274. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
-275. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-276. [Recent Developments in Pulp Testing](#pulp_ch52_recent_developments) - *Pulp Therapy*
-277. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-278. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-279. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-280. [Irrigation: Solutions, Syringes, Needles and Devices](#pulp_ch53_irrigation) - *Pulp Therapy*
-281. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-282. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-283. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-284. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-285. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-286. [Newer Pulpotomy Agents: Biodentine, Portland Cement, Calcium-Enriched Mixture, Platelet-Rich Plasma, Pulpotec and Natural Agents](#pulp_ch54_newer_pulpotomy_agents) - *Pulp Therapy*
-287. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-288. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-289. [Lesion Sterilization and Tissue Repair, and Newer Obturating Pastes](#pulp_ch55_lstr_newer_pastes) - *Pulp Therapy*
-290. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-291. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-292. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-293. [Rotary Files Made for Primary Teeth: Kedo, PrimePedo and Pro-AF-Baby](#pulp_ch56_pediatric_rotary_files) - *Pulp Therapy*
-294. [Revascularization and Pulp Regeneration: Concepts, Stem Cells, Scaffolds and Growth Factors](#pulp_ch83_concepts_triad) - *Pulp Therapy*
-295. [Revascularization: Case Selection, Two-Appointment Protocol and Follow-up](#pulp_ch83_clinical_protocol) - *Pulp Therapy*
-296. [Revascularization: Histology of the New Tissue, Problems, Merits and Limitations](#pulp_ch83_outcomes_problems) - *Pulp Therapy*
-297. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
-298. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
-299. [Gingivitis in Children: Stages and Types](#ging_ch58_stages_types) - *Gingiva and Periodontium*
-300. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
-301. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
-302. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
-303. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
-304. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
-305. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
-306. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
-307. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
-308. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
-309. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
-310. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
-311. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
-312. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
-313. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
-314. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
-315. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
-316. [Newer Injection Devices and Nonconventional Techniques for Pain Control](#surg_ch61_newer_devices) - *Oral Surgery and Trauma*
-317. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
-318. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
-319. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
-320. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
-321. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
-322. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-323. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-324. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-325. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-326. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-327. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-328. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-329. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
-330. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
-331. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
-332. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
-333. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
-334. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
-335. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-336. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-337. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-338. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-339. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
-340. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
-341. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
-342. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
-343. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
-344. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
-345. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
-346. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
-347. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
-348. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
-349. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
-350. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
-351. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
-352. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
-353. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
-354. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
-355. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
-356. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
-357. [Dental Care under General Anesthesia: Indications, ASA Status, Outpatient or Inpatient, Decision Making](#hosp_ch85_ga_decision) - *Hospital Dentistry and Drugs*
-358. [Full Mouth Rehabilitation under General Anesthesia: Step by Step and Operative Protocol](#hosp_ch85_ga_step_by_step) - *Hospital Dentistry and Drugs*
-359. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
-360. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
-361. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
-362. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
-363. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
-364. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
-365. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
-366. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
-367. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
-368. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
-369. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
-370. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
-371. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
-372. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
-373. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
-374. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
-375. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
-376. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
-377. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
-378. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
-379. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
-380. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
-381. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
-382. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
-383. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
-384. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
-385. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
-386. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
-387. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
-388. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
-389. [Presurgical Nasoalveolar Molding (PNAM): Deformity, History, Rationale, Objectives and Advantages](#special_ch86_pnam_rationale) - *Special Child*
-390. [PNAM Procedure: Preparation, Impression, Molding Plate, Taping and Activation](#special_ch86_pnam_plate_taping) - *Special Child*
-391. [PNAM Procedure: Nasal Stent, Bilateral Case, Follow-up, Complications and Modifications](#special_ch86_pnam_stent_followup) - *Special Child*
-392. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
-393. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
-394. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
-395. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
-396. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
-397. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
-398. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
-399. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
-400. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
-401. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
-402. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
-403. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
-404. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
-405. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
-406. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
-407. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
-408. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
-409. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
-410. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
-411. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
-412. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
-413. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
-414. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
-415. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
-416. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
-417. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
-418. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
-419. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
-420. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
-421. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
-422. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
-423. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
-424. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
-425. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
-426. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
-427. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
-428. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
-429. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
-430. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
-431. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
-432. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
-433. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
-434. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
-435. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
-436. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
-437. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
-438. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
-439. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
-440. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
-441. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
-442. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
-443. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
-444. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
-445. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
-446. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
-447. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
-448. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+248. [Newer Restorative Materials: Nanocomposite, Smart Composites, Nanoionomer and Zirconomer](#resto_ch45_newer_materials) - *Restorative Dentistry*
+249. [Minimal Intervention Dentistry: Concept and Four Principles](#resto_ch46_concept_principles) - *Restorative Dentistry*
+250. [Mount and Hume Site and Size Classification and Management of Each Lesion](#resto_ch46_site_size_management) - *Restorative Dentistry*
+251. [Conservative Proximal Cavities: Tunnel, Slot and Proximal Approach](#resto_ch46_tunnel_slot_proximal) - *Restorative Dentistry*
+252. [Preventive Resin Restoration, Lamination Technique and Smart Materials](#resto_ch46_prr_lamination_smart) - *Restorative Dentistry*
+253. [When to Restore, Deep Caries Excavation and Resin Infiltration (AAPD)](#resto_ch46_when_to_restore_deep_caries) - *Restorative Dentistry*
+254. [Atraumatic Restorative Treatment: Concept, Working Positions, Instruments and Materials](#resto_ch47_art_concept_armamentarium) - *Restorative Dentistry*
+255. [Atraumatic Restorative Treatment: Procedure, Merits, Limits and Evidence](#resto_ch47_art_procedure_evidence) - *Restorative Dentistry*
+256. [Stainless Steel Crowns: Definition, History, Classification and Composition](#resto_ch48_ssc_definition_classification) - *Restorative Dentistry*
+257. [Stainless Steel Crowns: Indications, Contraindications, Pre-operative Evaluation and Evidence](#resto_ch48_ssc_indications_evaluation) - *Restorative Dentistry*
+258. [Stainless Steel Crowns: Crown Selection and Tooth Preparation](#resto_ch48_ssc_selection_preparation) - *Restorative Dentistry*
+259. [Stainless Steel Crowns: Adaptation, Contouring, Crimping, Finishing and Cementation](#resto_ch48_ssc_adaptation_cementation) - *Restorative Dentistry*
+260. [Hall Technique: Biological Approach to Stainless Steel Crowns](#resto_ch48_hall_technique) - *Restorative Dentistry*
+261. [Stainless Steel Crowns: Clinical Modifications and Complications](#resto_ch48_ssc_modifications_complications) - *Restorative Dentistry*
+262. [Anterior Crowns: Options, Stainless Steel, Facial Cut Out and Preveneered Crowns](#resto_ch49_anterior_ssc_preveneered) - *Restorative Dentistry*
+263. [Anterior Crowns: Polycarbonate Crowns and Strip Crowns](#resto_ch49_polycarbonate_strip) - *Restorative Dentistry*
+264. [Anterior Crowns: Shell Crowns, Recent Developments and Zirconia](#resto_ch49_shell_recent_zirconia) - *Restorative Dentistry*
+265. [Zirconia Crowns: History, Properties, Indications and Crown Systems](#resto_ch82_zirconia_material) - *Restorative Dentistry*
+266. [Zirconia Crowns: Tooth Preparation, Cementation, Modification and Limits](#resto_ch82_zirconia_technique) - *Restorative Dentistry*
+267. [Primary Root Canal Morphology: General Features, Incisors and Canines](#pulp_ch50_general_anterior) - *Pulp Therapy*
+268. [Primary Root Canal Morphology: Deciduous Molars](#pulp_ch50_molars) - *Pulp Therapy*
+269. [Dental Pulp: General Features, Physiology, Histology and Goals of Pulp Therapy](#pulp_ch51_pulp_features) - *Pulp Therapy*
+270. [Diseases of the Pulp](#pulp_ch51_pulp_diseases) - *Pulp Therapy*
+271. [Periapical Lesions](#pulp_ch51_periapical_lesions) - *Pulp Therapy*
+272. [Diagnosis of Pulp Pathology in Children](#pulp_ch51_diagnosis) - *Pulp Therapy*
+273. [Pulp Testing: Classification and Thermal Tests](#pulp_ch52_classification_thermal) - *Pulp Therapy*
+274. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
+275. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
+276. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
+277. [Recent Developments in Pulp Testing](#pulp_ch52_recent_developments) - *Pulp Therapy*
+278. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+279. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+280. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+281. [Irrigation: Solutions, Syringes, Needles and Devices](#pulp_ch53_irrigation) - *Pulp Therapy*
+282. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+283. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+284. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+285. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+286. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+287. [Newer Pulpotomy Agents: Biodentine, Portland Cement, Calcium-Enriched Mixture, Platelet-Rich Plasma, Pulpotec and Natural Agents](#pulp_ch54_newer_pulpotomy_agents) - *Pulp Therapy*
+288. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+289. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+290. [Lesion Sterilization and Tissue Repair, and Newer Obturating Pastes](#pulp_ch55_lstr_newer_pastes) - *Pulp Therapy*
+291. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+292. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+293. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+294. [Rotary Files Made for Primary Teeth: Kedo, PrimePedo and Pro-AF-Baby](#pulp_ch56_pediatric_rotary_files) - *Pulp Therapy*
+295. [Revascularization and Pulp Regeneration: Concepts, Stem Cells, Scaffolds and Growth Factors](#pulp_ch83_concepts_triad) - *Pulp Therapy*
+296. [Revascularization: Case Selection, Two-Appointment Protocol and Follow-up](#pulp_ch83_clinical_protocol) - *Pulp Therapy*
+297. [Revascularization: Histology of the New Tissue, Problems, Merits and Limitations](#pulp_ch83_outcomes_problems) - *Pulp Therapy*
+298. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
+299. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
+300. [Gingivitis in Children: Stages and Types](#ging_ch58_stages_types) - *Gingiva and Periodontium*
+301. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
+302. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
+303. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
+304. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
+305. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
+306. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
+307. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
+308. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
+309. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
+310. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
+311. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
+312. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
+313. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
+314. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
+315. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
+316. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
+317. [Newer Injection Devices and Nonconventional Techniques for Pain Control](#surg_ch61_newer_devices) - *Oral Surgery and Trauma*
+318. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
+319. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
+320. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
+321. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
+322. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
+323. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+324. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+325. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+326. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+327. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+328. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+329. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+330. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
+331. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
+332. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
+333. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
+334. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
+335. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
+336. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+337. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+338. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+339. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+340. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
+341. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
+342. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
+343. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
+344. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
+345. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
+346. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
+347. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
+348. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
+349. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
+350. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
+351. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
+352. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
+353. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
+354. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
+355. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
+356. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
+357. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
+358. [Dental Care under General Anesthesia: Indications, ASA Status, Outpatient or Inpatient, Decision Making](#hosp_ch85_ga_decision) - *Hospital Dentistry and Drugs*
+359. [Full Mouth Rehabilitation under General Anesthesia: Step by Step and Operative Protocol](#hosp_ch85_ga_step_by_step) - *Hospital Dentistry and Drugs*
+360. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
+361. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
+362. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
+363. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
+364. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
+365. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
+366. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
+367. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
+368. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
+369. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
+370. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
+371. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
+372. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
+373. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
+374. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
+375. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
+376. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
+377. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
+378. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
+379. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
+380. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
+381. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
+382. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
+383. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
+384. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
+385. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
+386. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
+387. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
+388. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
+389. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
+390. [Presurgical Nasoalveolar Molding (PNAM): Deformity, History, Rationale, Objectives and Advantages](#special_ch86_pnam_rationale) - *Special Child*
+391. [PNAM Procedure: Preparation, Impression, Molding Plate, Taping and Activation](#special_ch86_pnam_plate_taping) - *Special Child*
+392. [PNAM Procedure: Nasal Stent, Bilateral Case, Follow-up, Complications and Modifications](#special_ch86_pnam_stent_followup) - *Special Child*
+393. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
+394. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
+395. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
+396. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
+397. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
+398. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
+399. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
+400. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
+401. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
+402. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
+403. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
+404. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
+405. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
+406. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
+407. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
+408. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
+409. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
+410. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
+411. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
+412. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
+413. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
+414. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
+415. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
+416. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
+417. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
+418. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
+419. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
+420. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
+421. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
+422. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
+423. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
+424. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
+425. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
+426. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
+427. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
+428. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
+429. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
+430. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
+431. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
+432. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
+433. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
+434. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
+435. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
+436. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
+437. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
+438. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
+439. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
+440. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
+441. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
+442. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
+443. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
+444. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
+445. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
+446. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
+447. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
+448. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
+449. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -42234,11 +42235,11 @@ Draw a **nozzle at 45 degrees, 1 to 2 mm from a tooth**, with aluminium oxide pa
 **Category:** Restorative Dentistry | **Standard:** Long Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- Amalgam is mercury mixed with an alloy of silver, tin, copper and sometimes zinc, palladium, indium and selenium (TPD Reference, p553).
-- High copper more than 12 percent; low copper less than 6 percent; zinc limit 0.01 percent (TPD p553; TOP Reference, p310).
-- High-copper unicompositional alloy: more than 250 MPa at 1 hour; lathe-cut 45 MPa (TPD p553).
-- Creep: 6.3 percent in low-copper cut alloy; 0.05 to 0.09 percent in high-copper spherical (TPD p554).
-- Mercury: 50 percent for lathe-cut, about 42 percent for spherical alloys (TPD p554).
+- Amalgam is mercury mixed with an alloy of silver, tin, copper and sometimes zinc, palladium, indium and selenium (TPD4 Reference, p592).
+- High copper more than 12 percent; low copper less than 6 percent; zinc limit 0.01 percent (TPD4 p592; TOP Reference, p310).
+- High-copper unicompositional alloy: more than 250 MPa at 1 hour; lathe-cut 45 MPa (TPD4 p592).
+- Creep: 6.3 percent in low-copper cut alloy; 0.05 to 0.09 percent in high-copper spherical (TPD4 p593).
+- Mercury: 50 percent for lathe-cut, about 42 percent for spherical alloys (TPD4 p593).
 - Condense within 4 minutes of trituration (TOP p311).
 - AAPD: amalgam may be used in Class I and II cavities of primary and permanent teeth (AAPD Restorative p4).
 
@@ -42254,15 +42255,15 @@ Draw a **nozzle at 45 degrees, 1 to 2 mm from a tooth**, with aluminium oxide pa
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Classify amalgam and write a note on its clinical application (*TPD questionnaire, p565*).
+* **Long Essay (15 Marks):** Classify amalgam and write a note on its clinical application (*TPD4 questionnaire, p607*).
 * **Short Notes (5 Marks each):** (a) Requirements of an ideal restorative material; (b) Amalgamation reaction; (c) Trituration and condensation; (d) Creep; (e) Zinc free alloy (*TOP self-assessment, p320*).
 * **Brief Answers (2 Marks each):** (1) What is amalgam? (*TOP self-assessment, p320*); (2) Gamma 2 phase; (3) Mulling; (4) Delayed expansion; (5) Gallium alloy.
 
 
 #### 2. Definition and Requirements
 
-* **Dental amalgam (TPD Reference, p553):** "Dental amalgam is produced by mixing liquid mercury with solid particles of an alloy of silver, tin, copper, and sometimes zinc, palladium, indium, and selenium. This combination of solid metals is known as the amalgam alloy."
-* Used for more than **150 years** *(TPD p553)*. TOP p310 calls it the most reliable and inexpensive material for deciduous teeth.
+* **Dental amalgam (TPD4 Reference, p592):** "Dental amalgam is produced by mixing liquid mercury with solid particles of an alloy of silver, tin, copper, and sometimes zinc, palladium, indium, and selenium. This combination of solid metals is known as the amalgam alloy."
+* Used for more than **150 years** *(TPD4 p592)*. TOP p310 calls it the most reliable and inexpensive material for deciduous teeth.
 * Deciduous teeth have a limited life span, so **plastic materials placed directly** are normal. Gold inlays and foils are difficult in young patients *(TOP Reference, p299)*.
 
 ### Requirements of an Ideal Restorative Material (TOP p299)
@@ -42276,13 +42277,13 @@ Draw a **nozzle at 45 degrees, 1 to 2 mm from a tooth**, with aluminium oxide pa
 
 #### 3. Classification and Composition
 
-*(TPD Reference, p553; TOP Reference, p310)*
+*(TPD4 Reference, p592; TOP Reference, p310)*
 
 | Basis | Types |
 | :--- | :--- |
 | **Copper** | High copper, more than **12 percent**; low copper, less than **6 percent**; gallium alloy (TOP) |
 | **Zinc** | Zinc containing, more than **0.01 percent**; zinc free, less than 0.01 percent |
-| **Particle shape** | **Lathe-cut:** irregular filings cut from an ingot on a lathe. **Spherical:** liquid alloy atomized into a stream of inert gas |
+| **Particle shape** | **Lathe-cut:** irregular filings cut from an ingot on a lathe. **Spherical:** liquid alloy atomized into a stream of inert gas. **Admixed:** contains both lathe-cut and spherical particles |
 | **Gamma 2 content (TOP)** | Gamma 2 containing; gamma 2 free |
 
 ### Composition by Weight (TOP p311, Table 7.4; read from page image)
@@ -42302,7 +42303,7 @@ Draw a **nozzle at 45 degrees, 1 to 2 mm from a tooth**, with aluminium oxide pa
 
 #### 4. Physical Properties
 
-*(TPD Reference, p553-554)*
+*(TPD4 Reference, p592-593)*
 
 | Property | Facts |
 | :--- | :--- |
@@ -42313,12 +42314,12 @@ Draw a **nozzle at 45 degrees, 1 to 2 mm from a tooth**, with aluminium oxide pa
 | **Creep** | Higher creep, more **marginal deterioration**. Highest **6.3 percent** (low-copper cut); lowest **0.05 to 0.09 percent** (high-copper spherical) |
 | **Corrosion** | "Corrosion is the progressive destruction of a metal by chemical or electrochemical reaction with its environment." Gives porosity, poor margins, loss of strength and metal release. High tin in low-copper alloys lowers resistance. Average depth printed as "100 to 500 pm" |
 
-* **Print point:** corrosion depth is printed in pm; micrometres is the probable unit. TPD's advantages box (p554) lists "high tensile strength", which contradicts p553; quote p553.
+* **Print point:** corrosion depth is printed in pm; micrometres is the probable unit. TPD4's advantages box (p594) lists "high tensile strength", which contradicts p592; quote p592.
 
 
 #### 5. Amalgamation and Setting
 
-*(TPD Reference, p554)*
+*(TPD4 Reference, p593)*
 
 1. **Trituration** rubs off the **oxide film** so that clean alloy meets mercury. Done by mortar and pestle or an amalgamator.
 2. Silver and tin of the outer particle dissolve in mercury. Solubility: silver **0.035**, tin **0.6** weight percent.
@@ -42336,7 +42337,7 @@ Draw a **nozzle at 45 degrees, 1 to 2 mm from a tooth**, with aluminium oxide pa
 
 | Step | What to do | Source |
 | :--- | :--- | :--- |
-| **Mercury ratio** | Lathe-cut about **1:1 (50 percent)**; spherical about **42 percent**, as spheres have a lower surface to volume ratio | TPD p554 |
+| **Mercury ratio** | Lathe-cut about **1:1 (50 percent)**; spherical about **42 percent**, as spheres have a lower surface to volume ratio | TPD4 p593 |
 | **Trituration** | Wet every particle. Trial mix dropped from about **30 cm**. Slight over-trituration is better than under; greatly extended trituration lowers plasticity, shortens working time and increases contraction | TOP p311 |
 | **Packability** | Resistance to condensation force; spherical alloys are easy to pack | TOP p311 |
 | **Condensation** | Increments, compressed into one homogeneous mass adapted to margins, walls and angles. Hand instruments with a smooth flat face are best | TOP p311 |
@@ -42348,7 +42349,7 @@ Draw a **nozzle at 45 degrees, 1 to 2 mm from a tooth**, with aluminium oxide pa
 
 #### 7. Indications, Contraindications, Merits
 
-*(TPD Reference, p554)*
+*(TPD4 Reference, p593)*
 
 | Indications | Contraindications |
 | :--- | :--- |
@@ -42382,8 +42383,8 @@ Draw a **nozzle at 45 degrees, 1 to 2 mm from a tooth**, with aluminium oxide pa
 
 #### 9. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** which phase forms first? Gamma 1, since silver is less soluble in mercury *(TPD p554)*.
-* **Catch question:** which phase is weakest for corrosion? The tin-mercury gamma 2 phase of low-copper alloys *(TPD p554 blames the high tin; TOP p311 names the phase)*.
+* **Catch question:** which phase forms first? Gamma 1, since silver is less soluble in mercury *(TPD4 p593)*.
+* **Catch question:** which phase is weakest for corrosion? The tin-mercury gamma 2 phase of low-copper alloys *(TPD4 p593 blames the high tin; TOP p311 names the phase)*.
 * **Catch question:** what is a mercury free substitute? **Gallium** alloy *(TOP p312)*.
 
 
@@ -42398,11 +42399,11 @@ Draw **three frames**: oxide coated particle in mercury, dissolving surface with
 
 | Feature | High copper | Low copper |
 | --- | --- | --- |
-| Copper | More than 12 percent (TPD p553) | Less than 6 percent (TPD p553) |
+| Copper | More than 12 percent (TPD4 p592) | Less than 6 percent (TPD4 p592) |
 | Gamma 2 | Free within hours (TOP p311) | Present (TOP p311) |
-| Creep | 0.05 to 0.09 percent, spherical (TPD p554) | 6.3 percent, cut alloy (TPD p554) |
-| Stiffness | Higher (TPD p553) | Lower |
-| Corrosion resistance | Better | Reduced by tin (TPD p554) |
+| Creep | 0.05 to 0.09 percent, spherical (TPD4 p593) | 6.3 percent, cut alloy (TPD4 p593) |
+| Stiffness | Higher (TPD4 p593) | Lower |
+| Corrosion resistance | Better | Reduced by tin (TPD4 p593) |
 
 
 ##### Lathe-Cut versus Spherical Alloy
@@ -42410,7 +42411,7 @@ Draw **three frames**: oxide coated particle in mercury, dissolving surface with
 | Feature | Lathe-cut | Spherical |
 | --- | --- | --- |
 | Made by | Cutting an ingot | Atomizing liquid alloy |
-| Mercury needed | About 50 percent (TPD p554) | About 42 percent (TPD p554) |
+| Mercury needed | About 50 percent (TPD4 p593) | About 42 percent (TPD4 p593) |
 | Packing | More resistance (extra) | Relatively easy (TOP p311) |
 
 
@@ -42419,17 +42420,18 @@ Draw **three frames**: oxide coated particle in mercury, dissolving surface with
 
 
 ### High-Yield Viva Voce Pearls
-- What is dental amalgam? (Answer: Liquid mercury mixed with solid particles of an alloy of silver, tin, copper and sometimes zinc, palladium, indium and selenium [TPD p553].)
-- Copper content of a high-copper alloy? (Answer: More than 12 percent [TPD p553].)
-- What is a zinc free alloy? (Answer: Less than 0.01 percent zinc [TPD p553].)
-- How is spherical alloy made? (Answer: Liquid alloy atomized into a stream of inert gas [TPD p553].)
-- 1-hour strength of high-copper unicompositional alloy? (Answer: More than 250 MPa [TPD p553].)
-- What does high creep cause? (Answer: Marginal deterioration [TPD p553].)
-- Purpose of trituration? (Answer: To remove the oxide film so that mercury wets the alloy [TPD p554].)
-- Formula of gamma 1? (Answer: Ag2Hg3 [TPD p554].)
-- Formula of gamma 2 as printed? (Answer: Sn7Hg [TPD p554].)
-- What is mulling? (Answer: Rubbing the mix to remove excess mercury and make it cohesive [TPD p554].)
-- Mercury needed for spherical alloy? (Answer: About 42 percent [TPD p554].)
+- What is dental amalgam? (Answer: Liquid mercury mixed with solid particles of an alloy of silver, tin, copper and sometimes zinc, palladium, indium and selenium [TPD4 p592].)
+- Copper content of a high-copper alloy? (Answer: More than 12 percent [TPD4 p592].)
+- What is a zinc free alloy? (Answer: Less than 0.01 percent zinc [TPD4 p592].)
+- How is spherical alloy made? (Answer: Liquid alloy atomized into a stream of inert gas [TPD4 p592].)
+- What is an admixed alloy? (Answer: One with both lathe-cut and spherical particles [TPD4 p592].)
+- 1-hour strength of high-copper unicompositional alloy? (Answer: More than 250 MPa [TPD4 p592].)
+- What does high creep cause? (Answer: Marginal deterioration [TPD4 p593].)
+- Purpose of trituration? (Answer: To remove the oxide film so that mercury wets the alloy [TPD4 p593].)
+- Formula of gamma 1? (Answer: Ag2Hg3 [TPD4 p593].)
+- Formula of gamma 2 as printed? (Answer: Sn7Hg [TPD4 p593].)
+- What is mulling? (Answer: Rubbing the mix to remove excess mercury and make it cohesive [TPD4 p593].)
+- Mercury needed for spherical alloy? (Answer: About 42 percent [TPD4 p593].)
 - Within what time is amalgam condensed? (Answer: 4 minutes of trituration [TOP p311].)
 - What causes delayed expansion? (Answer: Moisture in a zinc containing alloy [TOP p311-312].)
 - Why avoid ultrasonic condensation? (Answer: It releases much mercury vapour [TOP p311].)
@@ -42444,11 +42446,11 @@ Draw **three frames**: oxide coated particle in mercury, dissolving surface with
 **Category:** Restorative Dentistry | **Standard:** Short Notes Model | **Reading Time:** 6 min read
 
 ### High-Yield Key Points
-- Toxic effects were first evaluated in fishermen with Minamata disease (TPD Reference, p554).
-- Maximum safe occupational level: 50 micrograms of mercury per cubic metre of air per day (TPD p554).
-- Store scrap under water in sealed containers; never incinerate or heat sterilize it (TPD p555).
-- Bonded amalgam: Panavia EX and Amalgambond (TPD p555).
-- Bonded amalgam reduces leakage, cuspal flexure and tooth removal (TPD p555).
+- Toxic effects were first evaluated in fishermen with Minamata disease (TPD4 Reference, p593).
+- Maximum safe occupational level: 50 micrograms of mercury per cubic metre of air per day (TPD4 p594).
+- Store scrap under water in sealed containers; never incinerate or heat sterilize it (TPD4 p594).
+- Bonded amalgam: Panavia EX and Amalgambond (TPD4 p594).
+- Bonded amalgam reduces leakage, cuspal flexure and tooth removal (TPD4 p594).
 - Copal varnish seals only for a limited time; two thin coats (TOP Reference, p312).
 - FDA 2020 advises avoiding amalgam in high-risk groups, including children under 6 (AAPD Restorative p3).
 
@@ -42464,14 +42466,14 @@ Draw **three frames**: oxide coated particle in mercury, dissolving surface with
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Write about mercury toxicity (*TPD questionnaire, p565*) and the steps for mercury hygiene in the operatory.
-* **Short Notes (5 Marks each):** (a) Waste management of amalgam and other restorative materials (*TPD questionnaire, p565*); (b) Bonded amalgam restoration; (c) Copal varnish and resin bond under amalgam.
+* **Long Essay (15 Marks):** Write about mercury toxicity (*TPD4 questionnaire, p607*) and the steps for mercury hygiene in the operatory.
+* **Short Notes (5 Marks each):** (a) Waste management of amalgam and other restorative materials (*TPD4 questionnaire, p607*); (b) Bonded amalgam restoration; (c) Copal varnish and resin bond under amalgam.
 * **Brief Answers (2 Marks each):** (1) Minamata disease; (2) Safe mercury level; (3) Amalgam tattoo; (4) Panavia EX; (5) Gallium alloy.
 
 
 #### 2. Mercury Toxicity
 
-*(TPD Reference, p554)*
+*(TPD4 Reference, p593)*
 
 * First evaluated in **fishermen** who developed **Minamata disease** from excess mercury in water.
 * Mercury penetrates from the restoration into dentin, which may partly explain **discoloration**. Radioactive studies show some may reach the **pulp**.
@@ -42493,7 +42495,7 @@ Draw **three frames**: oxide coated particle in mercury, dissolving surface with
 
 #### 3. Operatory Prevention and Waste
 
-*(TPD Reference, p555)*
+*(TPD4 Reference, p594)*
 
 1. Keep the operatory well **ventilated**.
 2. Collect excess mercury, capsules and condensed scrap in **well sealed containers containing water**.
@@ -42513,7 +42515,7 @@ New amalgam always has some microleakage. Two alternatives *(TOP Reference, p312
 
 #### 5. Bonded Amalgam Restoration
 
-*(TPD Reference, p555)*
+*(TPD4 Reference, p594)*
 
 **Origin:** technology of resin-retained prostheses. **Materials:** **Panavia EX** (Kuraray), a chemically active resin that bonds to enamel and metal; **Amalgambond** (Parkell), developed to bond amalgam to etched enamel and dentin.
 
@@ -42538,8 +42540,8 @@ New amalgam always has some microleakage. Two alternatives *(TOP Reference, p312
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **50 and 50:** 50 percent mercury in the mix, 50 micrograms in the air *(TPD p554)*.
-* **Catch question:** can amalgam scrap be autoclaved? No *(TPD p555)*.
+* **50 and 50:** 50 percent mercury in the mix, 50 micrograms in the air *(TPD4 p593, p594)*.
+* **Catch question:** can amalgam scrap be autoclaved? No *(TPD4 p594)*.
 * **Catch question:** how many coats of varnish? Two; resin bond, one *(TOP p312)*.
 
 
@@ -42550,7 +42552,7 @@ Draw a **cavity in section** with glass ionomer, etched margins and amalgam, bes
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Conventional versus Bonded Amalgam (TPD p555)
+##### Conventional versus Bonded Amalgam (TPD4 p594)
 
 | Feature | Conventional | Bonded |
 | --- | --- | --- |
@@ -42574,16 +42576,16 @@ Draw a **cavity in section** with glass ionomer, etched margins and amalgam, bes
 
 
 ### High-Yield Viva Voce Pearls
-- In whom was mercury toxicity first evaluated? (Answer: Fishermen with Minamata disease [TPD p554].)
-- Safe occupational mercury level? (Answer: 50 micrograms per cubic metre of air per day [TPD p554].)
-- Can mercury reach the pulp? (Answer: Some might, as shown with radioactive mercury [TPD p554].)
-- How is scrap stored? (Answer: In well sealed containers containing water [TPD p555].)
-- Why avoid carpets in the operatory? (Answer: They hold mercury vapour and waste [TPD p555].)
-- Mercury on the skin: what to do? (Answer: Wash with soap and water [TPD p555].)
-- Name two resins for bonded amalgam. (Answer: Panavia EX and Amalgambond [TPD p555].)
-- Advantages of bonded amalgam? (Answer: Less tooth removal, less leakage, less cuspal flexure, no polymerization contraction [TPD p555].)
-- Acid used to remove the smear layer for it? (Answer: 10 to 40 percent polyacrylic acid for 10 seconds [TPD p555].)
-- How long does the glass ionomer base set undisturbed? (Answer: 6 minutes [TPD p555].)
+- In whom was mercury toxicity first evaluated? (Answer: Fishermen with Minamata disease [TPD4 p593].)
+- Safe occupational mercury level? (Answer: 50 micrograms per cubic metre of air per day [TPD4 p594].)
+- Can mercury reach the pulp? (Answer: Some might, as shown with radioactive mercury [TPD4 p593].)
+- How is scrap stored? (Answer: In well sealed containers containing water [TPD4 p594].)
+- Why avoid carpets in the operatory? (Answer: They hold mercury vapour and waste [TPD4 p594].)
+- Mercury on the skin: what to do? (Answer: Wash with soap and water [TPD4 p594].)
+- Name two resins for bonded amalgam. (Answer: Panavia EX and Amalgambond [TPD4 p594].)
+- Advantages of bonded amalgam? (Answer: Less tooth removal, less leakage, less cuspal flexure, no polymerization contraction [TPD4 p594].)
+- Acid used to remove the smear layer for it? (Answer: 10 to 40 percent polyacrylic acid for 10 seconds [TPD4 p594].)
+- How long does the glass ionomer base set undisturbed? (Answer: 6 minutes [TPD4 p594].)
 - How is copal varnish applied? (Answer: Two very thin coats [TOP p312].)
 - Mercury free alternative? (Answer: Gallium alloy [TOP p312].)
 - Which children should avoid amalgam as per FDA 2020? (Answer: Those under 6 years [AAPD Restorative p3].)
@@ -42597,16 +42599,16 @@ Draw a **cavity in section** with glass ionomer, etched margins and amalgam, bes
 **Category:** Restorative Dentistry | **Standard:** Long Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- Composite: resin matrix, filler, silane coupling agent and initiator (TPD Reference, p555-556; TOP Reference, p306).
-- Bowen developed it in 1962; TPD cites Bowen 1963 (p556).
+- Composite: resin matrix, filler, silane coupling agent and initiator (TPD4 Reference, p595; TOP Reference, p306).
+- Bowen developed it in 1962; TPD4 cites Bowen 1963 (p595).
 - Buonocore 1954: acid etching of enamel (TOP p305).
-- Lutz and Phillips 1983: classification by filler (TPD p556; TOP p306).
-- Hybrid: 60 percent or more inorganic, 0.6 to 1 micrometre glass and 0.04 micrometre silica (TPD p557).
-- Flowable: low filler, high wetting, high shrinkage; packable: high filler, good contact point (TPD p557).
-- Silorane has siloxanes and oxiranes and aims at low shrinkage (TPD p558).
+- Lutz and Phillips 1983: classification by filler (TPD4 p595; TOP p306).
+- Hybrid: 60 percent or more inorganic, 0.6 to 1 micrometre glass and 0.04 micrometre silica (TPD4 p596).
+- Flowable: low filler, high wetting, high shrinkage; packable: high filler, good contact point (TPD4 p596).
+- Silorane has siloxanes and oxiranes and aims at low shrinkage (TPD4 p597).
 
 > [!TIP]
-> **Clinical Pearl:** Filler decides everything: more filler gives strength and less shrinkage, less filler gives flow (TPD p557; TOP p306).
+> **Clinical Pearl:** Filler decides everything: more filler gives strength and less shrinkage, less filler gives flow (TPD4 p596; TOP p306).
 
 > [!NOTE]
 > **Layman's Intuition — Concrete with Different Stones:**
@@ -42617,16 +42619,16 @@ Draw a **cavity in section** with glass ionomer, etched margins and amalgam, bes
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Classify composites and explain its various types (*TPD questionnaire, p565*).
+* **Long Essay (15 Marks):** Classify composites and explain its various types (*TPD4 questionnaire, p607*).
 * **Short Notes (5 Marks each):** (a) Types of composite resins (*TOP self-assessment, p320*); (b) Flowable composite; (c) Compomer; (d) Ormocer; (e) Silorane; (f) Giomer.
 * **Brief Answers (2 Marks each):** (1) Coupling agent; (2) Bowen; (3) Camphorquinone; (4) Dual cure; (5) Condensable composite.
 
 
 #### 2. Definition and History
 
-* **Composite (TPD Reference, p555):** "In material science, a composite is a mixture produced from at least two of the different classes of materials, i.e. metals, ceramics, and polymers."
-* **Dental composites (TPD p555-556):** "Dental composites are complex, tooth-colored filling materials composed of synthetic polymers, particulate ceramic reinforcing fillers, molecules which promote or modify the polymerization reaction that produces the cross-linked polymer matrix from the dimethacrylate resin monomers, and silane coupling agents which bond the reinforcing fillers to the polymer matrix."
-* **Word:** componere, to combine. Developed in **1962** by combining dimethacrylates (epoxy resin and methacrylic acid) with silanized quartz powder, Bowen 1963 *(TPD p556)*.
+* **Composite (TPD4 Reference, p595):** "In material science, a composite is a mixture produced from at least two of the different classes of materials, i.e., metals, ceramics, and polymers."
+* **Dental composites (TPD4 p595):** "Dental composites are complex, tooth-colored filling materials composed of synthetic polymers, particulate ceramic reinforcing fillers, molecules which promote or modify the polymerization reaction that produces the cross-linked polymer matrix from the dimethacrylate resin monomers, and silane-coupling agents which bond the reinforcing fillers to the polymer matrix."
+* **Word:** componere, to combine. Developed in **1962** by combining dimethacrylates (epoxy resin and methacrylic acid) with silanized quartz powder, Bowen 1963 *(TPD4 p595)*.
 
 | Person | Date | Contribution (TOP Reference, p305, Table 7.3) |
 | :--- | :--- | :--- |
@@ -42650,7 +42652,7 @@ Draw a **cavity in section** with glass ionomer, etched margins and amalgam, bes
 | **Stabilizers** | Inhibitors |
 | **Pigments** | Colour |
 
-**Print point:** TOP prints filler sizes in mm; TPD p557 gives 0.04 **micrometre** for colloidal silica, so micrometres are meant.
+**Print point:** TOP prints filler sizes in mm; TPD4 p596 gives 0.04 **micrometre** for colloidal silica, so micrometres are meant.
 
 ### Activation Systems
 
@@ -42661,7 +42663,7 @@ Draw a **cavity in section** with glass ionomer, etched margins and amalgam, bes
 
 #### 4. Classification by Matrix
 
-*(TPD Reference, p556; read from page image)*
+*(TPD4 Reference, p595; read from page image)*
 
 | Matrix | Chemical system | Group | Example |
 | :--- | :--- | :--- | :--- |
@@ -42673,14 +42675,14 @@ Draw a **cavity in section** with glass ionomer, etched margins and amalgam, bes
 
 #### 5. Classification by Filler: Lutz and Phillips 1983
 
-*(TPD Reference, p556; read from page image)*
+*(TPD4 Reference, p595; read from page image; the author is misprinted "Phiups")*
 
 | Feature | Macrofiller (above 10 micrometres) | Hybrid (macrofiller with 0.01-0.1 micrometre, as printed) | Homogeneous microfiller | Inhomogeneous microfiller |
 | :--- | :--- | :--- | :--- | :--- |
 | **Good** | Physical properties, radiopacity | Radiopacity, polishability, physical properties | Polishability | Polishability, esthetics |
 | **Poor** | Polishability, wear resistance | Polymerization shrinkage | Wear resistance, water absorption, radiopacity, shrinkage | Physical properties |
-| **Use** | Core build-up; no longer indicated | All classes | Small anterior, Class V | Small anterior, Class V |
-| **Example** | Prisma-Fil | Tetric Ceram | Palfique | Filtek A110 (print unclear) |
+| **Use** | Core build-up under indirect restoration, printed with a question mark; no longer indicated | All classes | Small anterior, Class V | Small anterior, Class V |
+| **Example** | Prisma-Fil | Tetric Ceram | Palfique | Filtek A110 (printed "AI l0") |
 
 ### Same Scheme in TOP Reference p306
 
@@ -42691,18 +42693,18 @@ Draw a **cavity in section** with glass ionomer, etched margins and amalgam, bes
 
 #### 6. Hybrid, Flowable and Condensable Composites
 
-*(TPD Reference, p557; TOP Reference, p306)*
+*(TPD4 Reference, p596; TOP Reference, p306)*
 
 | Type | Composition | Advantages | Drawbacks | Use |
 | :--- | :--- | :--- | :--- | :--- |
-| **Hybrid** | 60 percent or more inorganic; glass **0.6 to 1 micrometre** with **0.04 micrometre** silica | Many colours, less shrinkage, low water absorption, good polish, tooth-like wear and thermal expansion | Shrinkage still present *(p556)* | Anterior and posterior |
+| **Hybrid** | 60 percent or more inorganic; glass **0.6 to 1 micrometre** with **0.04 micrometre** silica | Many colours, less shrinkage, low water absorption, good polish, tooth-like wear and thermal expansion | Shrinkage still present *(p595)* | Anterior and posterior |
 | **Flowable** | Low filler, low viscosity | Wets every irregularity, thin layers, no air trapping, radiopaque | High shrinkage, weaker | Class V, cervical wear, minimal occlusal, liner in Class I and II. TOP: mainly deciduous teeth |
 | **Condensable or packable** | High filler; varied particle size | Condenses like amalgam, good contact point and occlusal anatomy; sticks less to instruments (TOP) | Poor layer adaptation, difficult handling, poor anterior esthetics | Class II |
 
 
 #### 7. Ormocer, Compomer, Silorane and Giomer
 
-*(TPD Reference, p557-558)*
+*(TPD4 Reference, p596-597; giomer p606)*
 
 ### Ormocer (organically modified ceramic)
 
@@ -42717,7 +42719,6 @@ Draw a **cavity in section** with glass ionomer, etched margins and amalgam, bes
 * Best for **deciduous teeth**, because of low abrasion resistance (Zantner 2004; Kramer 2006).
 * Cervical restorations: better than resin modified glass ionomer, not as good as hybrid (Folwaczny 2000).
 * Fluoride release rises fast in the first **24 hours** and falls equally fast; recharge discussed by Vieira 1999.
-* Indications: root and cervical caries, Class V, primary teeth.
 
 ### Silorane
 
@@ -42728,14 +42729,17 @@ Draw a **cavity in section** with glass ionomer, etched margins and amalgam, bes
 ### Giomer
 
 * **Pre-reacted glass ionomer (PRG)** technology: fluoroaluminosilicate glass reacted with polyalkenoic acid in water **before** inclusion in silica filled **urethane** resin.
-* The advantages printed on p559 are continuous fluoride release, clinical stability, biocompatibility, esthetics and easy bonding; indicated for root, cervical and Class V caries and primary teeth.
+* **Advantages:** continuous fluoride release, clinical stability, high biocompatibility, high esthetics and ease of bonding.
+* **Indications:** root caries, cervical caries, Class V cavities and primary teeth.
+
+Nanocomposite, antimicrobial and stimuli responsive composites, nanoionomer and zirconomer have their own topic at the end of this chapter.
 
 
 #### 8. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** which composite has the smoothest surface? Microfill *(TPD p556)*.
-* **Catch question:** which matrix opens rings instead of joining chains? Silorane *(TPD p556)*.
-* **Catch question:** what joins filler to resin? Silane *(TPD p555; TOP p306)*.
+* **Catch question:** which composite has the smoothest surface? Microfill *(TPD4 p595)*.
+* **Catch question:** which matrix opens rings instead of joining chains? Silorane *(TPD4 p595)*.
+* **Catch question:** what joins filler to resin? Silane *(TPD4 p595; TOP p306)*.
 * **Print point:** the year of etching is 1954 here *(TOP p305)*; the sealant chapter quotes 1955 for Buonocore.
 
 
@@ -42746,7 +42750,7 @@ Draw **four squares** of resin with macrofiller, microfiller, hybrid and flowabl
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Flowable versus Packable Composite (TPD p557)
+##### Flowable versus Packable Composite (TPD4 p596)
 
 | Feature | Flowable | Packable |
 | --- | --- | --- |
@@ -42771,20 +42775,20 @@ Draw **four squares** of resin with macrofiller, microfiller, hybrid and flowabl
 
 
 ### High-Yield Viva Voce Pearls
-- Define dental composite. (Answer: Tooth-colored filling material of synthetic polymers, ceramic reinforcing fillers, polymerization modifiers and silane coupling agents [TPD p555-556].)
-- Who developed composite? (Answer: Bowen, 1962 [TPD p556].)
+- Define dental composite. (Answer: Tooth-colored filling material of synthetic polymers, ceramic reinforcing fillers, polymerization modifiers and silane coupling agents [TPD4 p595].)
+- Who developed composite? (Answer: Bowen, 1962 [TPD4 p595].)
 - Who introduced acid etching? (Answer: Buonocore, 1954 [TOP p305].)
-- Who classified composites by filler? (Answer: Lutz and Phillips, 1983 [TPD p556; TOP p306].)
-- Role of silane? (Answer: Couples filler to resin matrix [TPD p555; TOP p306].)
+- Who classified composites by filler? (Answer: Lutz and Phillips, 1983 [TPD4 p595; TOP p306].)
+- Role of silane? (Answer: Couples filler to resin matrix [TPD4 p595; TOP p306].)
 - Photoinitiator? (Answer: Camphorquinone, 0.2 to 0.7 percent, about 470 nm [TOP p306-307].)
 - Chemical initiator? (Answer: Benzoyl peroxide [TOP p306].)
-- Filler load of hybrid composite? (Answer: 60 percent or more [TPD p557].)
-- Drawback of flowable composite? (Answer: High shrinkage and weak mechanical properties [TPD p557].)
-- Best use of condensable composite? (Answer: Class II, for a better contact point [TPD p557].)
-- Expand ormocer. (Answer: Organically modified ceramic [TPD p557].)
-- Why is compomer suited to primary teeth? (Answer: Low abrasion resistance [TPD p558].)
-- What is silorane made of? (Answer: Siloxanes and oxiranes [TPD p558].)
-- What is a giomer? (Answer: Pre-reacted glass ionomer filler in silica filled urethane resin [TPD p558].)
+- Filler load of hybrid composite? (Answer: 60 percent or more [TPD4 p596].)
+- Drawback of flowable composite? (Answer: High shrinkage and weak mechanical properties [TPD4 p596].)
+- Best use of condensable composite? (Answer: Class II, for a better contact point [TPD4 p596].)
+- Expand ormocer. (Answer: Organically modified ceramic [TPD4 p597].)
+- Why is compomer suited to primary teeth? (Answer: Low abrasion resistance [TPD4 p597].)
+- What is silorane made of? (Answer: Siloxanes and oxiranes [TPD4 p597].)
+- What is a giomer? (Answer: Pre-reacted glass ionomer filler in silica filled urethane resin [TPD4 p606].)
 - Most commonly used composite? (Answer: Hybrid [TOP p306].)
 - Why was macrofilled composite abandoned? (Answer: Unacceptable wear of itself and the opposing tooth [TOP p306].)
 
@@ -42797,12 +42801,12 @@ Draw **four squares** of resin with macrofiller, microfiller, hybrid and flowabl
 
 ### High-Yield Key Points
 - Etch enamel with 37 percent orthophosphoric acid to a depth of 20 to 30 micrometres (TOP Reference, p308).
-- Light: 400 to 500 nm, about 600 mW/cm2 at source so that 400 mW/cm2 reaches the first increment (TPD Reference, p557).
-- Resin thickness 1 to 2 mm; light within 1 mm at 90 degrees (TPD p557).
+- Light: 400 to 500 nm, about 600 mW/cm2 at source so that 400 mW/cm2 reaches the first increment (TPD4 Reference, p596).
+- Resin thickness 1 to 2 mm; light within 1 mm at 90 degrees (TPD4 p596).
 - Increments are needed when deeper than about 2.0 mm (TOP p309).
 - Depth of cure: microfilled 2 to 3 mm, hybrid 4 to 5 mm (TOP p309).
 - Curing time cut by 25 percent: 2 fold sorption, 4 to 6 fold solubility (TOP p307).
-- Contraindicated when the site cannot be isolated (TPD p558).
+- Contraindicated when the site cannot be isolated (TPD4 p598).
 
 > [!TIP]
 > **Clinical Pearl:** The first position of the light decides the restoration: resin shrinks towards the light, so aim it so that shrinkage is towards the tooth (TOP p307, p309).
@@ -42823,13 +42827,13 @@ Draw **four squares** of resin with macrofiller, microfiller, hybrid and flowabl
 
 #### 2. Properties
 
-*(TPD Reference, p556-557; TOP Reference, p307-308)*
+*(TPD4 Reference, p595-596; TOP Reference, p307-308)*
 
 | Property | Meaning and facts |
 | :--- | :--- |
 | **Linear coefficient of thermal expansion** | "It is the rate of dimensional change of a material per unit change in temperature." Improved composite is about **three times** that of tooth |
 | **Water absorption** | Lowers properties; less with high filler. TOP: higher in microfilled; a minimum amount is useful, as expansion counteracts contraction |
-| **Wear resistance** | Generally good in TPD; a **main weakness** on load bearing surfaces in TOP. Use the most heavily filled material |
+| **Wear resistance** | Generally good in TPD4; a **main weakness** on load bearing surfaces in TOP. Use the most heavily filled material |
 | **Surface texture** | Microfill smoothest; hybrid compatible with soft tissue |
 | **Radiopacity** | Needed to see recurrent caries; **barium glass** |
 | **Modulus of elasticity** | Stiffness. Flexible **microfill** may do better in some Class V |
@@ -42844,7 +42848,7 @@ Draw **four squares** of resin with macrofiller, microfiller, hybrid and flowabl
 
 #### 3. Factors in Polymerization
 
-*(TPD Reference, p557, Table 45.1)*
+*(TPD4 Reference, p596, Table 45.1)*
 
 | Factor | Clinical effect |
 | :--- | :--- |
@@ -42925,7 +42929,7 @@ Draw **four squares** of resin with macrofiller, microfiller, hybrid and flowabl
 
 #### 7. Indications, Contraindications, Merits
 
-*(TPD Reference, p558)*
+*(TPD4 Reference, p598)*
 
 * **Indications:** Class I to VI; core build-ups; sealants and preventive resin restorations; veneers, contour change, diastema closure; cements; temporary restorations; periodontal splinting.
 * **Contraindications:** site cannot be isolated; all occlusal load on the material; economics; extension onto the root surface.
@@ -42953,7 +42957,7 @@ Draw **four squares** of resin with macrofiller, microfiller, hybrid and flowabl
 
 #### 9. High-Yield Viva Pearls & Rapid Review
 
-* **Four, four, six:** 400 to 500 nm, 400 mW/cm2 at the resin, 600 at the source *(TPD p557)*.
+* **Four, four, six:** 400 to 500 nm, 400 mW/cm2 at the resin, 600 at the source *(TPD4 p596)*.
 * **Catch question:** should dentin be bone dry before bonding? No, wet but not flooded *(TOP p309)*.
 * **Catch question:** can composite be over-cured? No *(TOP p309)*.
 
@@ -42979,10 +42983,10 @@ Draw a **cavity with oblique increments** of 2 mm, light within 1 mm at 90 degre
 
 | Feature | Composite | Amalgam |
 | --- | --- | --- |
-| Isolation | Essential (TPD p558) | Can be used when isolation is poor (TPD p554) |
-| Tooth removal | Conservative (TPD p558) | Less conservative (TPD p554) |
-| Cost | Higher (TPD p558) | Lower (TPD p554) |
-| Bond | Bonded (TPD p558) | Needs mechanical retention (TPD p555) |
+| Isolation | Essential (TPD4 p598) | Can be used when isolation is poor (TPD4 p593) |
+| Tooth removal | Conservative (TPD4 p598) | Less conservative (TPD4 p594) |
+| Cost | Higher (TPD4 p598) | Lower (TPD4 p594) |
+| Bond | Bonded (TPD4 p598) | Needs mechanical retention (TPD4 p594) |
 
 
 > [!IMPORTANT]
@@ -42994,17 +42998,17 @@ Draw a **cavity with oblique increments** of 2 mm, light within 1 mm at 90 degre
 - Depth of etching? (Answer: 20 to 30 micrometres [TOP p308].)
 - What is the smear layer? (Answer: Tooth debris, plaque, pellicle and other debris left on the cavity surface after cutting [TOP p303].)
 - Prerequisites for etching? (Answer: Mineralized enamel on sound dentin, no microcracks, long bevel [TOP p308].)
-- Curing wavelength? (Answer: 400 to 500 nm [TPD p557].)
-- Best thickness of an increment? (Answer: 1 to 2 mm [TPD p557].)
+- Curing wavelength? (Answer: 400 to 500 nm [TPD4 p596].)
+- Best thickness of an increment? (Answer: 1 to 2 mm [TPD4 p596].)
 - Maximum distance of the light tip? (Answer: Never more than 4 mm [TOP p309].)
 - Depth of cure of microfilled resin? (Answer: 2 to 3 mm [TOP p309].)
 - Direction of contraction in light cured resin? (Answer: Towards the light [TOP p307].)
 - Effect of curing for 25 percent less time? (Answer: 2 fold sorption and 4 to 6 fold solubility [TOP p307].)
-- Thermal expansion of composite compared with tooth? (Answer: About three times [TPD p556].)
-- Why is barium glass added? (Answer: For radiopacity [TPD p556].)
+- Thermal expansion of composite compared with tooth? (Answer: About three times [TPD4 p595].)
+- Why is barium glass added? (Answer: For radiopacity [TPD4 p595].)
 - Why is dentin bonding difficult in deciduous teeth? (Answer: More tubules and fluid near the pulp, less mineral [TOP p308].)
 - Which constituent is an allergen? (Answer: HEMA [TOP p310].)
-- Main contraindication of composite? (Answer: Site that cannot be isolated [TPD p558].)
+- Main contraindication of composite? (Answer: Site that cannot be isolated [TPD4 p598].)
 - Main cause of composite failure? (Answer: Recurrent caries [AAPD Restorative p4].)
 
 
@@ -43015,12 +43019,12 @@ Draw a **cavity with oblique increments** of 2 mm, light within 1 mm at 90 degre
 **Category:** Restorative Dentistry | **Standard:** Long Essay Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- Calcium hydroxide: white odorless powder, molecular weight 74.08, pH about 12.5 to 12.8 (TPD Reference, p559).
-- Nygren 1838 first reference; Hermann introduced it to dentistry; Teuscher and Zander, United States, 1938 (TPD p559).
-- Date of Hermann is printed as 1936 (TPD p559, p565).
-- Kills bacteria by hydroxyl ions; activates alkaline phosphatase (TPD p559).
-- Three zones in 4 to 9 days under the dressing (TPD p560).
-- Weeping canal: calcium hydroxide turns acidic tissue basic (TPD p560).
+- Calcium hydroxide: white odorless powder, molecular weight 74.08, pH about 12.5 to 12.8 (TPD4 Reference, p598).
+- Nygren 1838 first reference; Hermann introduced it to dentistry; Teuscher and Zander, United States, 1938 (TPD4 p598).
+- Date of Hermann is printed as 1936 (TPD4 p598, p607).
+- Kills bacteria by hydroxyl ions; activates alkaline phosphatase (TPD4 p598).
+- Three zones in 4 to 9 days under the dressing (TPD4 p600).
+- Weeping canal: calcium hydroxide turns acidic tissue basic (TPD4 p600).
 - Glass ionomer is now the lining of choice (TOP Reference, p313).
 
 > [!TIP]
@@ -43035,14 +43039,14 @@ Draw a **cavity with oblique increments** of 2 mm, light within 1 mm at 90 degre
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What are the uses, advantages and disadvantages of calcium hydroxide? (*TPD questionnaire, p565*) Describe its role in endodontics (*TPD questionnaire, p565*).
+* **Long Essay (15 Marks):** What are the uses, advantages and disadvantages of calcium hydroxide? (*TPD4 questionnaire, p607*) Describe its role in endodontics (*TPD4 questionnaire, p607*).
 * **Short Notes (5 Marks each):** (a) Mechanism of action of calcium hydroxide; (b) Weeping canal; (c) Lining materials; (d) Zinc oxide eugenol.
 * **Brief Answers (2 Marks each):** (1) Who introduced calcium hydroxide? (2) Three histologic zones; (3) Dycal; (4) pH; (5) Quicklime.
 
 
 #### 2. Nature, History and Properties
 
-*(TPD Reference, p559)*
+*(TPD4 Reference, p598)*
 
 * **Limestone** (calcium carbonate) gives calcium oxide, **quicklime**, which is corrosive. Calcium hydroxide, **Ca(OH)2**, is a white odorless powder.
 * Molecular weight **74.08**. pH about **12.5 to 12.8**. Insoluble in alcohol. Low solubility in water, **falling as temperature rises**; a good clinical feature, since it dissolves slowly in tissue fluid.
@@ -43061,11 +43065,11 @@ Draw a **cavity with oblique increments** of 2 mm, light within 1 mm at 90 degre
 
 #### 3. Mechanism of Action
 
-*(TPD Reference, p559)*
+*(TPD4 Reference, p598)*
 
 ### On Bacteria
 
-* Hydroxyl ions, pH **12.6**, alter membrane proteins and the ionization of organic components. Transfer through the cytoplasmic membrane is disturbed, giving inhibition and toxicity. TPD calls this **lipidic peroxidation**.
+* Hydroxyl ions, pH **12.6**, alter membrane proteins and the ionization of organic components. Transfer through the cytoplasmic membrane is disturbed, giving inhibition and toxicity. TPD4 calls this **lipidic peroxidation**.
 
 ### On Tissue
 
@@ -43075,16 +43079,29 @@ Draw a **cavity with oblique increments** of 2 mm, light within 1 mm at 90 degre
 
 #### 4. Uses
 
-*(TPD Reference, p559-560)*
+*(TPD4 Reference, p599-600)*
 
 | Use | Points |
 | :--- | :--- |
+| **Cavity liner** | For specific areas of deep cavities. Supplied as pastes that set to a hard mass; also light cured. See the liner table below |
 | **Intracanal medicament** | Slurry in a water base. Not a conventional antiseptic, but kills bacteria. Slow: needs **24 hours** contact to kill enterococci |
 | **Endodontic sealer** | Fills the gap between dentin and gutta-percha: **Sealapex**, **Apexkit** |
-| **Pulp capping** | Accepted material of choice; complete dentinal bridging. **Pulpdent, Dycal, Hydrex** |
+| **Pulp capping** | Accepted material of choice; complete dentinal bridging. **Pulpdent** (printed "Pulpadent"), **Dycal, Hydrex** (MPC) |
 | **Apexification** | Clean and disinfect; when free of symptoms, fill with stiff mix of calcium hydroxide and **CMCP**. Pastes: Calasept, Pulpdent, Metapex. Osteodentin forms; closure may be partial or complete but keeps minute communications |
 | **Pulpotomy** | Most recommended for vital **young permanent** teeth with incomplete apices |
 | **Weeping canal** | See below |
+
+### Calcium Hydroxide Cavity Liner (TPD4 p599)
+
+| Part | Contents |
+| :--- | :--- |
+| **Base paste** | Calcium tungstate, tribasic calcium phosphate and zinc oxide in **glycol salicylate** |
+| **Catalyst paste** | Calcium hydroxide, zinc oxide and zinc stearate in **ethylene toluene sulfonamide** |
+| **Setting** | Calcium hydroxide and salicylate react to form amorphous **calcium disalicylate** |
+| **Radiopacity** | Calcium tungstate or barium sulfate |
+| **Light cured liner** | Calcium hydroxide and barium sulfate in **urethane dimethacrylate** resin |
+
+* **Weakness:** self cured liners have low tensile strength, compressive strength and elastic modulus compared with high-strength bases.
 
 ### Healing Under the Dressing
 
@@ -43099,7 +43116,7 @@ Draw a **cavity with oblique increments** of 2 mm, light within 1 mm at 90 degre
 
 #### 5. Advantages and Disadvantages
 
-*(TPD Reference, p560)*
+*(TPD4 Reference, p600)*
 
 | Advantages | Disadvantages |
 | :--- | :--- |
@@ -43125,9 +43142,9 @@ Reasons for a lining: sedate an inflamed pulp and prevent irritation from sudden
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **pH in the two books:** 12.5 to 12.8 and 12.6 *(TPD p559)*; 13 *(TOP p313)*.
-* **Catch question:** where does the calcium of the bridge come from? The **blood stream**, not the dressing *(TPD p559; TOP p313)*.
-* **Catch question:** why not for pulpotomy in primary teeth? It is associated with primary tooth **resorption** *(TPD p560)*.
+* **pH in the two books:** 12.5 to 12.8 and 12.6 *(TPD4 p598)*; 13 *(TOP p313)*.
+* **Catch question:** where does the calcium of the bridge come from? The **blood stream**, not the dressing *(TPD4 p598; TOP p313)*.
+* **Catch question:** why not for pulpotomy in primary teeth? It is associated with primary tooth **resorption** *(TPD4 p600)*.
 
 
 #### 8. Must-Draw Diagram: Zones Under Calcium Hydroxide
@@ -43141,13 +43158,13 @@ Draw a **pulp section** under calcium hydroxide with the three zones, and the ch
 
 | Feature | Calcium hydroxide | Glass ionomer |
 | --- | --- | --- |
-| Adhesion | None to dentin or resin (TPD p560) | Ion exchange (TOP p313) |
-| Durability | Dissolves after a year (TPD p560) | Low solubility (TPD p561) |
+| Adhesion | None to dentin or resin (TPD4 p600) | Ion exchange (TOP p313) |
+| Durability | Dissolves after a year (TPD4 p600) | Low solubility (TPD4 p601) |
 | Pulp effect | Necrosis, then barrier (TOP p313) | Mild; high molecular weight acid (TOP p304) |
 | Status | Older lining | Material of choice (TOP p313) |
 
 
-##### Action on Bacteria versus Action on Tissue (TPD p559)
+##### Action on Bacteria versus Action on Tissue (TPD4 p598)
 
 | Feature | Bacteria | Tissue |
 | --- | --- | --- |
@@ -43160,19 +43177,22 @@ Draw a **pulp section** under calcium hydroxide with the three zones, and the ch
 
 
 ### High-Yield Viva Voce Pearls
-- Molecular weight of calcium hydroxide? (Answer: 74.08 [TPD p559].)
-- pH? (Answer: About 12.5 to 12.8 [TPD p559]; 13 [TOP p313].)
-- First reference? (Answer: Nygren, 1838 [TPD p559].)
-- Who introduced it to dentistry? (Answer: Hermann, printed as 1936 [TPD p559].)
-- Who introduced it in the United States? (Answer: Teuscher and Zander, 1938 [TPD p559].)
-- Which enzyme does it activate? (Answer: Alkaline phosphatase [TPD p559].)
-- Contact time to kill enterococci? (Answer: 24 hours [TPD p559].)
-- Name calcium hydroxide sealers. (Answer: Sealapex and Apexkit [TPD p559].)
-- Name pulp capping products. (Answer: Pulpdent, Dycal, Hydrex [TPD p560].)
-- Three zones under calcium hydroxide? (Answer: Coagulation necrosis, deep staining areas with osteodentin, relatively normal hyperemic pulp [TPD p560].)
-- What is a weeping canal? (Answer: Canal with constant exudate that reappears at each visit, with a periapical radiolucency [TPD p560].)
-- Why are antibiotics useless there? (Answer: Cultures are usually negative [TPD p560].)
-- Main disadvantage in primary teeth? (Answer: Associated with resorption [TPD p560].)
+- Molecular weight of calcium hydroxide? (Answer: 74.08 [TPD4 p598].)
+- pH? (Answer: About 12.5 to 12.8 [TPD4 p598]; 13 [TOP p313].)
+- First reference? (Answer: Nygren, 1838 [TPD4 p598].)
+- Who introduced it to dentistry? (Answer: Hermann, printed as 1936 [TPD4 p598].)
+- Who introduced it in the United States? (Answer: Teuscher and Zander, 1938 [TPD4 p598].)
+- Which enzyme does it activate? (Answer: Alkaline phosphatase [TPD4 p598].)
+- Contact time to kill enterococci? (Answer: 24 hours [TPD4 p600].)
+- Setting reaction of a calcium hydroxide liner? (Answer: Calcium hydroxide and salicylate form amorphous calcium disalicylate [TPD4 p599].)
+- What makes the liner radiopaque? (Answer: Calcium tungstate or barium sulfate [TPD4 p599].)
+- Resin of the light cured liner? (Answer: Urethane dimethacrylate [TPD4 p599].)
+- Name calcium hydroxide sealers. (Answer: Sealapex and Apexkit [TPD4 p600].)
+- Name pulp capping products. (Answer: Pulpdent, Dycal, Hydrex [TPD4 p600].)
+- Three zones under calcium hydroxide? (Answer: Coagulation necrosis, deep staining areas with osteodentin, relatively normal hyperemic pulp [TPD4 p600].)
+- What is a weeping canal? (Answer: Canal with constant exudate that reappears at each visit, with a periapical radiolucency [TPD4 p600].)
+- Why are antibiotics useless there? (Answer: Cultures are usually negative [TPD4 p600].)
+- Main disadvantage in primary teeth? (Answer: Associated with resorption [TPD4 p600].)
 - Why is zinc oxide eugenol a good temporary dressing? (Answer: Sedative, and bacteria cannot pass the eugenol seal [TOP p313].)
 - Lining of choice now? (Answer: Glass ionomer [TOP p313].)
 
@@ -43184,13 +43204,13 @@ Draw a **pulp section** under calcium hydroxide with the three zones, and the ch
 **Category:** Restorative Dentistry | **Standard:** Long Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Developed by AD Wilson and BE Kent, 1969 (TPD Reference, p560); early 1970s in TOP Reference (p299).
-- Powder: calcium fluoroaluminosilicate glass; liquid: polyalkenoic acid (TPD p562; TOP p301).
-- Alumina 16.6, silica 29, calcium fluoride 34.2, aluminum phosphate 9.9, cryolite 5 percent (TPD p561-562).
-- Tartaric acid controls working time and set (TPD p561; TOP p301).
-- Types by use: I luting to IX geriatric and pediatric (TPD p561).
-- Powder to liquid ratio: luting 1.5:1, restoration 3:1 (TPD p562; TOP p299).
-- Calcium polyacrylate forms first, aluminium polyacrylate later (TPD p563; TOP p303).
+- Developed by AD Wilson and BE Kent, 1969 (TPD4 Reference, p601); early 1970s in TOP Reference (p299).
+- Powder: calcium fluoroaluminosilicate glass; liquid: polyalkenoic acid (TPD4 p603; TOP p301).
+- Alumina 16.6, silica 29, calcium fluoride 34.2, aluminum phosphate 9.9, cryolite 5 percent (TPD4 p601-603).
+- Tartaric acid controls working time and set (TPD4 p601; TOP p301).
+- Types by use: I luting to IX geriatric and pediatric (TPD4 p601-602).
+- Powder to liquid ratio: luting 1.5:1, restoration 3:1 (TPD4 p603; TOP p299).
+- Calcium polyacrylate forms first, aluminium polyacrylate later (TPD4 p604; TOP p303).
 
 > [!TIP]
 > **Clinical Pearl:** Calcium chains form first but are fragile and soluble in water; the strong aluminium chains come later. That gap is why every fresh glass ionomer needs a varnish or resin coat (TOP p303-304).
@@ -43204,16 +43224,16 @@ Draw a **pulp section** under calcium hydroxide with the three zones, and the ch
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Classify GIC and give its composition (*TPD questionnaire, p565*). Add the setting reaction (*TOP self-assessment, p320*).
+* **Long Essay (15 Marks):** Classify GIC and give its composition (*TPD4 questionnaire, p607*). Add the setting reaction (*TOP self-assessment, p320*).
 * **Short Notes (5 Marks each):** (a) Setting reaction of glass ionomer; (b) Classification by intended application; (c) Properties of glass ionomer; (d) Dispensing and mixing.
 * **Brief Answers (2 Marks each):** (1) ASPA IV; (2) Role of tartaric acid; (3) Cryolite; (4) Powder liquid ratios; (5) Tri cure.
 
 
 #### 2. Development
 
-Made to combine the merits of **silicate** and **polycarboxylate** cements. First materials were opaque, with few shades and difficult handling *(TPD Reference, p560)*.
+Made to combine the merits of **silicate** and **polycarboxylate** cements. First materials were opaque, with few shades and difficult handling *(TPD4 Reference, p600-601)*.
 
-| Year | Event (TPD p560) |
+| Year | Event (TPD4 p600) |
 | :--- | :--- |
 | **1969** | First developed by AD Wilson and BE Kent |
 | **1973** | First material marketed, ASPA IV (USA 1977) |
@@ -43229,7 +43249,7 @@ Made to combine the merits of **silicate** and **polycarboxylate** cements. Firs
 
 #### 3. Composition
 
-### Powder (TPD Reference, p561-562)
+### Powder (TPD4 Reference, p601-603)
 
 | Component | Percent | Role |
 | :--- | :--- | :--- |
@@ -43247,13 +43267,13 @@ Made to combine the merits of **silicate** and **polycarboxylate** cements. Firs
 
 ### Liquid
 
-* **TPD p561:** polyacid (acrylic, maleic, itaconic) and water; **D-tartaric acid** accelerates the set and increases working time, translucency and strength; polyvinyl phosphoric acid added recently.
+* **TPD4 p601:** polyacid (acrylic, maleic, itaconic) and water; **D-tartaric acid** accelerates the set and increases working time, translucency and strength; polyvinyl phosphoric acid added recently.
 * **TOP p301:** **40 to 55 percent** solution of 2:1 polyacrylic and itaconic copolymer, or maleic and polyacrylic copolymer. Copolymers improve storage; tartaric acid keeps the working time.
 
 
 #### 4. Classification
 
-### By Intended Application (TPD Reference, p561, Fig 45.1)
+### By Intended Application (TPD4 Reference, p601-602, Fig 45.1)
 
 | Type | Use |
 | :--- | :--- |
@@ -43267,7 +43287,7 @@ Made to combine the merits of **silicate** and **polycarboxylate** cements. Firs
 | **VIII** | GIC for ART |
 | **IX** | Geriatric and pediatric |
 
-### By Author (TPD p561; read from page image)
+### By Author (TPD4 p601-602; read from page image)
 
 | Author | Scheme |
 | :--- | :--- |
@@ -43292,7 +43312,7 @@ Made to combine the merits of **silicate** and **polycarboxylate** cements. Firs
 
 #### 5. Setting Reaction
 
-An **acid base** reaction *(TPD Reference, p563 flowchart, read from page image; TOP Reference, p301-303)*
+An **acid base** reaction *(TPD4 Reference, p604 flowchart, read from page image; TOP Reference, p301-303)*
 
 1. Powder and liquid are mixed; **hydrogen ions** attack the glass surface.
 2. **Calcium, aluminium, sodium and fluoride** ions are released.
@@ -43301,6 +43321,14 @@ An **acid base** reaction *(TPD Reference, p563 flowchart, read from page image;
 5. Salts hydrate into a gel matrix. Unreacted glass is surrounded by **silica gel**.
 6. **Set cement:** unreacted glass in silica gel, bound by hydrated calcium and aluminium polysalts.
 7. Sodium replaces hydrogen on carboxyl groups; the rest forms NaF. **Fluoride lies free** and can be released.
+
+### Three Phases (TPD4 p604, Fig 45.3)
+
+| Phase | Event |
+| :--- | :--- |
+| **I** | Polyacid extracts ions from the glass powder |
+| **II** | Ions form the polyacid matrix: initial gelation, the ionomer becomes rigid |
+| **III** | Silica gel forms and attaches the powder to the matrix |
 
 * Calcium chains are **fragile and water soluble**; aluminium chains are **strong and insoluble** and form the body *(TOP p303)*.
 * The silica hydrogel gradient reaches about **one third** of the way into the glass, so glass and matrix are chemically one mass *(TOP p303)*.
@@ -43317,7 +43345,7 @@ Acid base reaction, a little slower; **light** activated poly HEMA; then **oxida
 
 #### 6. Properties
 
-*(TPD Reference, p561)*
+*(TPD4 Reference, p601)*
 
 * Low solubility; thermal expansion similar to dentin; fluoride release and recharge.
 * High compressive strength; **low flexural and shear** strength; brittle.
@@ -43336,11 +43364,11 @@ Acid base reaction, a little slower; **light** activated poly HEMA; then **oxida
 
 #### 7. Dispensing and Mixing
 
-* Conventional: powder and liquid. Proportion and mixing are **critical** *(TPD Reference, p562)*.
-* Lining, restorative and luting types differ only in **particle size**; other constituents and liquid are the same *(TPD p562)*.
+* Conventional: powder and liquid. Proportion and mixing are **critical** *(TPD4 Reference, p603)*.
+* Lining, restorative and luting types differ only in **particle size**; other constituents and liquid are the same *(TPD4 p603)*.
 * **Hand mixing (TOP Reference, p303):** divide powder in two. Spread the liquid. Roll in the first half within **10 seconds**, then the rest. Finish in **25 to 30 seconds**. Only **wet** the particles; do not try to dissolve the powder.
 
-### Newer Dispensing (TPD p563-564)
+### Newer Dispensing (TPD4 p605)
 
 * **Modified powder and liquid:** specialized granulates; better wetting, reproducible dose.
 * **Capsules:** premeasured; correct ratio; angled nozzle acts as a syringe.
@@ -43349,9 +43377,9 @@ Acid base reaction, a little slower; **light** activated poly HEMA; then **oxida
 
 #### 8. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** which component is most in the powder? Calcium fluoride, 34.2 percent *(TPD p561)*.
-* **Catch question:** which type is for ART? Type VIII *(TPD p561)*.
-* **Catch question:** is stiffness of GIC lower than composite? No, its modulus is higher, 20,000 MPa *(TPD p561)*.
+* **Catch question:** which component is most in the powder? Calcium fluoride, 34.2 percent *(TPD4 p601)*.
+* **Catch question:** which type is for ART? Type VIII *(TPD4 p602)*.
+* **Catch question:** is stiffness of GIC lower than composite? No, its modulus is higher, 20,000 MPa *(TPD4 p601)*.
 
 
 #### 9. Must-Draw Diagram: Setting Reaction
@@ -43374,8 +43402,8 @@ Draw a **glass particle under acid attack** releasing calcium, aluminium and flu
 
 | Feature | Type I luting | Type II restorative |
 | --- | --- | --- |
-| Powder:liquid | 1.5:1 (TPD p562) | 3:1 (TPD p562) |
-| Difference | Particle size only (TPD p562) | Particle size only |
+| Powder:liquid | 1.5:1 (TPD4 p603) | 3:1 (TPD4 p603) |
+| Difference | Particle size only (TPD4 p603) | Particle size only |
 | Use | Crowns, bridges, bands (TOP p299) | Aesthetic or high load restorations (TOP p299) |
 
 
@@ -43384,19 +43412,19 @@ Draw a **glass particle under acid attack** releasing calcium, aluminium and flu
 
 
 ### High-Yield Viva Voce Pearls
-- Who developed GIC? (Answer: AD Wilson and BE Kent, 1969 [TPD p560].)
-- First marketed GIC? (Answer: ASPA IV, 1973 [TPD p560].)
-- Which two cements were combined? (Answer: Silicate and polycarboxylate [TPD p560].)
-- What is the powder? (Answer: Acid soluble calcium aluminosilicate glass containing fluoride [TPD p562].)
-- Percentage of silica? (Answer: 29 percent [TPD p561].)
-- Role of alumina? (Answer: Forms the skeleton and increases opacity [TPD p561].)
-- Role of tartaric acid? (Answer: Accelerates set and increases working time, translucency and strength [TPD p561].)
+- Who developed GIC? (Answer: AD Wilson and BE Kent, 1969 [TPD4 p601].)
+- First marketed GIC? (Answer: ASPA IV, 1973 [TPD4 p601].)
+- Which two cements were combined? (Answer: Silicate and polycarboxylate [TPD4 p600].)
+- What is the powder? (Answer: Acid soluble calcium aluminosilicate glass containing fluoride [TPD4 p603].)
+- Percentage of silica? (Answer: 29 percent [TPD4 p601].)
+- Role of alumina? (Answer: Forms the skeleton and increases opacity [TPD4 p601].)
+- Role of tartaric acid? (Answer: Accelerates set and increases working time, translucency and strength [TPD4 p601].)
 - Concentration of polyacid in the liquid? (Answer: 40 to 55 percent [TOP p301].)
-- Type IX GIC? (Answer: Geriatric and pediatric [TPD p561].)
-- Powder liquid ratio for restoration? (Answer: 3:1 [TPD p562].)
-- Which salt forms first? (Answer: Calcium polyacrylate [TPD p563; TOP p303].)
-- What surrounds unreacted glass? (Answer: Silica gel [TPD p563].)
-- How does GIC bond? (Answer: Mainly chemically by calcium-carboxyl groups, and micromechanically [TPD p561].)
+- Type IX GIC? (Answer: Geriatric and pediatric [TPD4 p602].)
+- Powder liquid ratio for restoration? (Answer: 3:1 [TPD4 p603].)
+- Which salt forms first? (Answer: Calcium polyacrylate [TPD4 p604; TOP p303].)
+- What surrounds unreacted glass? (Answer: Silica gel [TPD4 p604].)
+- How does GIC bond? (Answer: Mainly chemically by calcium-carboxyl groups, and micromechanically [TPD4 p601].)
 - What is a tri cure? (Answer: Acid base, light and oxidation-reduction setting [TOP p303].)
 - Mixing time by hand? (Answer: 25 to 30 seconds [TOP p303].)
 - How to lengthen working time? (Answer: Use a cool slab above the dew point [TOP p303].)
@@ -43413,8 +43441,8 @@ Draw a **glass particle under acid attack** releasing calcium, aluminium and flu
 - Ion exchange union fails cohesively, not at the interface (TOP p304).
 - Protect Type II.1 cement from water for at least 1 hour and up to 24 hours (TOP p304).
 - Steady fluoride release settles at about 10 ppm in saliva (TOP p305).
-- Not for dry mouth patients (TPD Reference, p563; TOP p305).
-- Miracle mix: Simmons; cermet: McLean and Gasser; first RMGIC: Vitrebond (TPD p564).
+- Not for dry mouth patients (TPD4 Reference, p605; TOP p305).
+- Miracle mix: Simmons; cermet: McLean and Gasser; first RMGIC: Vitrebond (TPD4 p605).
 - AAPD: conventional GIC for Class I, RMGIC for Class I and II in primary teeth (AAPD Restorative p5).
 
 > [!TIP]
@@ -43429,14 +43457,14 @@ Draw a **glass particle under acid attack** releasing calcium, aluminium and flu
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What are the modifications of GIC? (*TPD questionnaire, p565*) Add indications, contraindications, merits and demerits.
+* **Long Essay (15 Marks):** What are the modifications of GIC? (*TPD4 questionnaire, p607*) Add indications, contraindications, merits and demerits.
 * **Short Notes (5 Marks each):** (a) Resin modified glass ionomer (*TOP self-assessment, p320*); (b) Ion exchange adhesion (*TOP self-assessment, p320*); (c) Water balance; (d) Cermet; (e) Compomer versus glass ionomer.
 * **Brief Answers (2 Marks each):** (1) Miracle mix; (2) Fluoride reservoir; (3) Anhydrous cement; (4) Fuji IX; (5) Bioactive materials.
 
 
 #### 2. Indications, Contraindications, Merits
 
-*(TPD Reference, p563)*
+*(TPD4 Reference, p605)*
 
 | Indications | Contraindications |
 | :--- | :--- |
@@ -43448,7 +43476,7 @@ Draw a **glass particle under acid attack** releasing calcium, aluminium and flu
 | Base under amalgam, resin, ceramic, gold | |
 | Core build-up with at least **3 walls** | |
 
-* **Note:** TPD lists Class II under both headings; it is indicated in **primary** teeth and contraindicated otherwise.
+* **Note:** TPD4 lists Class II under both headings; it is indicated in **primary** teeth and contraindicated otherwise.
 
 | Advantages | Disadvantages |
 | :--- | :--- |
@@ -43498,7 +43526,7 @@ Draw a **glass particle under acid attack** releasing calcium, aluminium and flu
 
 #### 6. Modifications
 
-*(TPD Reference, p564; TOP Reference, p301)*
+*(TPD4 Reference, p605-606; TOP Reference, p301)*
 
 | Modification | Key facts |
 | :--- | :--- |
@@ -43506,6 +43534,8 @@ Draw a **glass particle under acid attack** releasing calcium, aluminium and flu
 | **Cermet** | McLean and Gasser **sintered** metal and glass. Much better abrasion resistance, higher flexural strength; still only low stress cavities |
 | **Resin modified (RMGIC)** | Solves moisture sensitivity and lack of command cure. HEMA or Bis-GMA in the liquid, **15 to 25 percent HEMA**, less than **1 percent** photoinitiator (TOP). Dual cure or tri cure. First: Vitrebond liner |
 | **High strength, packable, high viscosity** | For **ART** and as an amalgam alternative. Fuji IX, Ketac Molar. Sets only by neutralization; rapid set, less moisture sensitivity, very low solubility |
+| **Giomer** | Pre-reacted glass ionomer in silica filled urethane resin; described with the composites |
+| **Nanoionomer, zirconomer** | Nanoparticles, or zirconia fillers, in the glass; see the topic on newer materials |
 | **"Anhydrous" (TOP)** | Freeze dried acid in the powder; mixed with **water** or dilute tartaric acid. Better shelf life; a **misnomer**, since ion transfer needs water |
 
 
@@ -43515,7 +43545,7 @@ Draw a **glass particle under acid attack** releasing calcium, aluminium and flu
 
 * A **composite** with ionomer glass as filler and a little dehydrated polyalkenoic acid, in an **anhydrous** resin matrix.
 * Sets by **light** only; no acid base reaction until water is taken up later.
-* Fluoride release is low, not sustained; no uptake, so **not a reservoir**. TPD p558 mentions recharge with fluoride (Vieira et al. 1999).
+* Fluoride release is low, not sustained; no uptake, so **not a reservoir**. TPD4 p597 mentions recharge with fluoride (Vieira et al. 1999).
 * **No ion exchange adhesion:** needs acid etch and resin bond.
 * Less filler than hybrid: more water uptake and wear.
 
@@ -43557,7 +43587,7 @@ Draw **cement, ion enriched layer and tooth** with crossing ions, and a **fluori
 | Fluoride | Sustained reservoir | Low, not sustained |
 
 
-##### Miracle Mix versus Cermet (TPD p564)
+##### Miracle Mix versus Cermet (TPD4 p605)
 
 | Feature | Miracle mix | Cermet |
 | --- | --- | --- |
@@ -43570,10 +43600,10 @@ Draw **cement, ion enriched layer and tooth** with crossing ions, and a **fluori
 
 | Situation | Material | Source |
 | --- | --- | --- |
-| Poor isolation, heavy load | Amalgam | TPD p554 |
-| Good isolation, esthetics | Composite | TPD p558; AAPD Restorative p4 |
+| Poor isolation, heavy load | Amalgam | TPD4 p593 |
+| Good isolation, esthetics | Composite | TPD4 p598; AAPD Restorative p4 |
 | High caries risk, small Class II | RMGIC | AAPD Restorative p5 |
-| ART or caries control | High viscosity GIC | TPD p564; AAPD Restorative p5 |
+| ART or caries control | High viscosity GIC | TPD4 p606; AAPD Restorative p5 |
 
 
 > [!IMPORTANT]
@@ -43588,15 +43618,184 @@ Draw **cement, ion enriched layer and tooth** with crossing ions, and a **fluori
 - How long is Type II.1 susceptible to water uptake? (Answer: At least 1 hour and up to 24 hours [TOP p304].)
 - Steady fluoride level in saliva? (Answer: About 10 ppm [TOP p305].)
 - Why avoid GIC in dry mouth? (Answer: It dehydrates throughout its life [TOP p305].)
-- Who introduced miracle mix? (Answer: Simmons [TPD p564].)
-- Who developed cermet? (Answer: McLean and Gasser [TPD p564].)
+- Who introduced miracle mix? (Answer: Simmons [TPD4 p605].)
+- Who developed cermet? (Answer: McLean and Gasser [TPD4 p605].)
 - Resin in RMGIC? (Answer: HEMA, 15 to 25 percent of the liquid [TOP p301].)
-- First commercial RMGIC? (Answer: Vitrebond [TPD p564].)
-- GIC for ART? (Answer: High viscosity, such as Fuji IX or Ketac Molar [TPD p564].)
+- First commercial RMGIC? (Answer: Vitrebond [TPD4 p606].)
+- GIC for ART? (Answer: High viscosity, such as Fuji IX or Ketac Molar [TPD4 p606].)
 - Why is anhydrous a misnomer? (Answer: Ion transfer cannot occur without water [TOP p301].)
-- Can GIC be used for core build-up? (Answer: Only with at least 3 walls remaining [TPD p563].)
+- Can GIC be used for core build-up? (Answer: Only with at least 3 walls remaining [TPD4 p605].)
 - Is compomer a fluoride reservoir? (Answer: No, since it cannot take up fluoride [TOP p301].)
 - AAPD view on RMGIC in primary Class II? (Answer: Supported by expert opinion, small to moderate cavities [AAPD Restorative p5].)
+
+
+---
+
+<a id='resto_ch45_newer_materials'></a>
+## Newer Restorative Materials: Nanocomposite, Smart Composites, Nanoionomer and Zirconomer
+**Category:** Restorative Dentistry | **Standard:** Short Notes Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Nanocomposite: much smaller filler, dissolved in higher concentration and polymerized into the resin (TPD4 Reference, p597).
+- Antimicrobial composite: silver and titanium particles, or an MDPB type monomer that is not released (TPD4 p597).
+- Stimuli responsive composite: releases antimicrobials or fluoride on command (TPD4 p597).
+- Nanoionomer: nanoparticles fill the spaces between glass particles of 10 to 20 micrometres (TPD4 p606).
+- Zirconomer: glass ionomer reinforced with zirconia fillers, also called the white amalgam (TPD4 p607).
+- Zirconomer is indicated in Class I and II cavities, under sandwich restorations and for ART (TPD4 p607).
+
+> [!TIP]
+> **Clinical Pearl:** Zirconomer is offered where amalgam strength is wanted without mercury: load bearing primary molars, sandwich bases and ART (TPD4 p607).
+
+> [!NOTE]
+> **Layman's Intuition — Sand Between the Stones:**
+> A wall of stones alone has gaps. Nanoparticles are sand poured into the gaps, and zirconia is steel mixed with the stone. A stimuli responsive filling is a door that opens only when the bell rings.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the recent advances in tooth coloured restorative materials used in children.
+* **Short Notes (5 Marks each):** (a) Zirconomer; (b) Nanoionomer; (c) Nanocomposite; (d) Smart or stimuli responsive composite; (e) Antimicrobial composite; (f) Modifications of GIC (*TPD4 questionnaire, p607*).
+* **Brief Answers (2 Marks each):** (1) White amalgam; (2) Filler of zirconomer; (3) Release on command; (4) Bonding of nanoionomer; (5) Zirconomer in ART.
+
+
+#### 2. Definitions
+
+* **Zirconomer (TPD4 Reference, p607):** "Zirconomer defines a new class of restorative glass ionomer that promises the strength and durability of amalgam with the protective benefits of glass ionomer while completely eliminating the hazard of mercury."
+* **Stimuli-responsive materials (TPD4 p597):** "Stimuli-responsive materials possess properties that may be considerably changed in a controlled fashion by external stimuli such as changes of temperature, mechanical stress, pH, moisture or electric or magnetic fields."
+* **Nanocomposite (TPD4 p597):** "Nanotechnology may provide composite resins with a dramatically smaller filler particle size that can be dissolved in higher concentrations and polymerized into the resin system."
+
+
+#### 3. Classification
+
+*(Grouping is extra; the materials are from TPD4 Reference, p597, p606-607)*
+
+| Parent material | Newer form | What was added |
+| :--- | :--- | :--- |
+| **Composite** | Nanocomposite | Nano-sized filler |
+| | Antimicrobial composite | Silver and titanium particles; bactericidal monomer |
+| | Stimuli responsive composite | Agent released on a trigger |
+| **Glass ionomer** | Nanoionomer | Nanoparticles in the glass powder |
+| | Zirconomer | Zirconia fillers in the glass |
+
+
+#### 4. Nanocomposite
+
+*(TPD4 Reference, p597)*
+
+* **Filler:** dramatically smaller particles, dissolved in higher concentration and polymerized into the resin.
+* **Molecules** can be designed to be compatible when coupled with a polymer. They give unique physical, mechanical and optical characteristics.
+* **Interface:** better continuity between tooth structure and nano-sized filler, so a more stable and natural interface between the mineralized hard tissue and the material.
+* **Example:** Filtek Supreme XT, in the pure methacrylate group *(TPD4 p595)*.
+
+
+#### 5. Antimicrobial and Stimuli Responsive Composites
+
+*(TPD4 Reference, p597)*
+
+| Type | How it works | Benefit |
+| :--- | :--- | :--- |
+| **Silver and titanium particles** | Added to dental composite | Antimicrobial; better biocompatibility ("respectively", as printed) |
+| **Methacryloyloxy-dodecyl-pyridinium-bromide monomer** | Incorporated in the resin | **No release** of the monomer, but still antibacterial |
+| **Stimuli responsive** | Triggers: temperature, mechanical stress, pH, moisture, electric or magnetic field | "Release-on-command" of **antimicrobials** against microbes or **fluoride** against secondary caries |
+
+* The abbreviation MDPB for this monomer is extra; the book prints only the full name.
+
+
+#### 6. Nanoionomer
+
+*(TPD4 Reference, p606)*
+
+* **Principle:** nanoparticles added to the glass powder widen the particle size distribution. They occupy the **empty spaces** between the glass particles, about **10 to 20 micrometres**, and act as a reinforcing material: higher mechanical values.
+* Nanofillers also improve some physical properties of the hardened restorative.
+* **Bonding:** micromechanical interlocking from surface roughness, most likely with chemical interaction through **acrylic or itaconic acid copolymers**.
+* **Advantages:** superb polish, excellent esthetics, improved wear resistance.
+* **Indications:** primary teeth; transitional restorations; small Class I; sandwich restorations; Class III and V; core build-ups.
+* **Print point:** glass particles are 10 to 20 micrometres here, but the powder is "20-50-u" on p603. Quote each for its own context.
+
+
+#### 7. Zirconomer: The White Amalgam
+
+*(TPD4 Reference, p607)*
+
+### Structure
+
+1. **Zirconia fillers** in the glass component reinforce the structural integrity of the restoration, for posterior load bearing areas where amalgam is the conventional choice.
+2. The glass undergoes finely controlled **micronization** for optimum particle size and characteristics.
+3. Zirconia particles are **homogeneously** incorporated: lasting durability and high tolerance to occlusal load.
+4. **Polyalkenoic acid** and glass are specially processed for better mechanical and handling qualities.
+
+| Indications | Advantages |
+| :--- | :--- |
+| Class I and II cavities | Strength and durability to match amalgam |
+| Structural base in **sandwich** restorations | Sustained high **fluoride** release |
+| All classes where **radiopacity** is a prime requirement | Packable and condensable like amalgam, without mercury |
+| Core build-up under indirect restorations | High flexural modulus and compressive strength: longevity in stress bearing areas |
+| Root surfaces where **overdentures** rest | Bonds **chemically** to enamel and dentin; tooth-like thermal expansion |
+| **Pediatric and geriatric** restorations | Adequate working time with **snap-set** reaction |
+| Long-term temporary replacement for fractured cusps | Easy mixing and handling: less chair time, bulk placement |
+| Fractured amalgam restoration | Excellent resistance to **abrasion and erosion** |
+| Suitable for **ART** techniques | |
+
+* The book lists **no contraindications, disadvantages or strength values** for zirconomer.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** is zirconomer an amalgam? No, it is a **glass ionomer** with zirconia fillers; only its nickname is white amalgam *(TPD4 p607)*.
+* **Catch question:** does the antibacterial monomer leach out? No release was shown, yet it stays antibacterial *(TPD4 p597)*.
+* **Catch question:** cermet or zirconomer for a load bearing cavity? Cermet is confined to **low stress** cavities *(TPD4 p606)*; zirconomer is meant for **load bearing** areas *(TPD4 p607)*.
+
+
+#### 9. Must-Draw Diagram: Filling the Gaps
+
+Draw **conventional glass ionomer, nanoionomer and zirconomer** as three squares: glass particles alone, with nanoparticles in the gaps, and with zirconia fillers. Below, draw a **trigger and release** arrow for the stimuli responsive composite. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Cermet, Nanoionomer and Zirconomer (TPD4 p605-607)
+
+| Feature | Cermet | Nanoionomer | Zirconomer |
+| --- | --- | --- | --- |
+| Reinforced by | Metal sintered to glass | Nanoparticles | Zirconia fillers |
+| Main gain | Abrasion resistance | Polish, esthetics, wear resistance | Strength and durability like amalgam |
+| Load | Low stress only | Small Class I | Posterior load bearing areas |
+| Use in children | Low stress cavities | Primary teeth, transitional | Pediatric restorations, ART |
+
+
+##### Zirconomer versus Silver Amalgam
+
+| Feature | Zirconomer (TPD4 p607) | Amalgam (TPD4 p594) |
+| --- | --- | --- |
+| Mercury | None | Present |
+| Fluoride release | Sustained, high | Not listed |
+| Bond | Chemical | Mechanical retention |
+| Packing | Packable and condensable | Condensed |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three squares (conventional glass ionomer, nanoionomer, zirconomer) showing how the filler changes, with a trigger and release strip for stimuli responsive composite.
+
+
+### High-Yield Viva Voce Pearls
+- What is zirconomer? (Answer: A new class of restorative glass ionomer reinforced with zirconia fillers [TPD4 p607].)
+- Nickname of zirconomer? (Answer: The white amalgam [TPD4 p607].)
+- What hazard does zirconomer remove? (Answer: Mercury [TPD4 p607].)
+- What is micronization of the glass for? (Answer: Optimum particle size and characteristics [TPD4 p607].)
+- Name three indications of zirconomer. (Answer: Class I and II cavities, structural base in sandwich restorations, ART [TPD4 p607].)
+- Setting behaviour of zirconomer? (Answer: Adequate working time with a snap-set reaction [TPD4 p607].)
+- How does zirconomer bond? (Answer: Chemically to enamel and dentin [TPD4 p607].)
+- How do nanoparticles strengthen glass ionomer? (Answer: They fill the empty spaces between glass particles [TPD4 p606].)
+- Average glass ionomer particle size quoted for nanoionomer? (Answer: Around 10 to 20 micrometres [TPD4 p606].)
+- Advantages of nanoionomer? (Answer: Superb polish, excellent esthetics, improved wear resistance [TPD4 p606].)
+- How does nanoionomer bond? (Answer: Micromechanical interlocking, most likely with chemical interaction through acrylic or itaconic acid copolymers [TPD4 p606].)
+- Which particles make composite antimicrobial? (Answer: Silver and titanium particles [TPD4 p597].)
+- Which monomer is antibacterial without being released? (Answer: Methacryloyloxy-dodecyl-pyridinium-bromide [TPD4 p597].)
+- Triggers of a stimuli responsive material? (Answer: Temperature, mechanical stress, pH, moisture, electric or magnetic field [TPD4 p597].)
+- What does release on command deliver? (Answer: Antimicrobial compounds or fluoride [TPD4 p597].)
+- Give an example of a nanocomposite. (Answer: Filtek Supreme XT [TPD4 p595].)
 
 
 ---
@@ -81953,7 +82152,7 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Sealants: Simonsen 1978; Nagano V 34, IK 26, I 19, U 14, inverted Y 7%; Buonocore 1955, Bowen 1965, Nuva-Seal 1971; 37% acid, 30 s primary, 20 s permanent, wash 30, dry 15, re-etch 10; ages 3-4, 6-7, 11-13 (TPD p280-289; TOP p242).
 - Fluorides: 1 ppm; ppm = 0.34/E; school 4.5 times; NaF 2% x 4, SnF2 8% yearly, APF 1.23% twice a year; Duraphat 22,600 ppm; supplements 0.25, 0.50, 1.00 mg; safe 8-16, toxic 16-32, lethal 32-64 mg/kg; act at 5 and 15 mg/kg; Dean 0-4, TF 0-9; Nalgonda 1974 (TPD p331-343).
 - Operative dentistry: Black 1924, Simon VI, Finn, Mount and Hume 1998 (3 x 4); enamel 1 mm; Class I 0.5 mm into dentin, total 1.5-2.0; isthmus 1/2 (TPD4) or 1/3 (TOP); 1.6 mm to horn, Rodda 1 mm; pulp 46 and 55 C, 2 mm dentin; Barnum 1864; dam 0.15-0.35 mm; air abrasion 27 or 50 micrometres, 100 psi (TPD4 p575-590; TOP p280-298).
-- Materials: high copper above 12%, creep 0.05-0.09%, condense in 4 min, mercury 50 micrograms per cubic metre; composite Bowen 1962, etch 37%, 20-30 micrometres, 400-500 nm, 1-2 mm layers; Ca(OH)2 pH 12.5-12.8, Hermann; GIC Wilson and Kent 1969, 1.5:1 and 3:1, 10% polyacrylic 10 s, 10 ppm fluoride (TPD p553-564; TOP p299-313).
+- Materials: high copper above 12%, creep 0.05-0.09%, condense in 4 min, mercury 50 micrograms per cubic metre; composite Bowen 1962, etch 37%, 20-30 micrometres, 400-500 nm, 1-2 mm layers; Ca(OH)2 pH 12.5-12.8, Hermann; GIC Wilson and Kent 1969, 1.5:1 and 3:1, 10% polyacrylic 10 s, 10 ppm fluoride; zirconomer, the white amalgam (TPD4 p592-607; TOP p299-313).
 - Minimal intervention: control, remineralize, minimal surgery, repair; Knight and Hunt 1984, Mount and Hume 1997, 3 sites and sizes 0-4; tunnel 2-2.5 mm below ridge, slot in deciduous teeth, proximal approach radiopaque; laminate etch 15 s; partial excavation 80% vs stepwise 56% (TPD p566-571; TOP p313-320; AAPD Restorative p2-3).
 - ART: hand instruments alone plus adhesive material; Zimbabwe and Thailand, WHO 1994; eye to tooth 30-35 cm, assistant 10-15 cm higher; liquid on a wet pellet conditions; finger press; no biting for half an hour; life two years, one surface only (TPD p572-577; TOP p314-315).
 - Stainless steel crowns: 1947 Rocky Mountain, Humphrey 1950, Mink and Bennett; 18-8 steel, Inconel 600; occlusal 1.0-1.5 mm (TPD) or 1.5-2.0 mm (TOP), taper 2-5 or 10 degrees, feather edge; cut 1 mm below scratch line; pliers 114 contour, 417 crimp; two-thirds cement; Hall: separators, GIC, 2-3 min bite (TPD p579-592; TOP p321-332).
@@ -82481,19 +82680,23 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Amalgam alloys** | High copper above 12 percent, low below 6 percent; zinc limit 0.01 percent | TPD p553 |
-| **1-hour strength** | High-copper above 250 MPa; lathe-cut 45 MPa | TPD p553 |
-| **Phases** | Gamma 1 Ag2Hg3 first, gamma 2 Sn7Hg later | TPD p554 |
-| **Mercury** | 50 micrograms per cubic metre a day; scrap under water | TPD p554-555 |
-| **Bonded amalgam** | Panavia EX, Amalgambond; less leakage and flexure | TPD p555 |
-| **Composite** | Bowen 1962; Buonocore 1954; Lutz and Phillips 1983 | TPD p556; TOP p305 |
-| **Curing** | 400 to 500 nm; 600 and 400 mW/cm2; 1 to 2 mm; below 1 mm away | TPD p557 |
+| **Amalgam alloys** | High copper above 12 percent, low below 6 percent; zinc limit 0.01 percent | TPD4 p592 |
+| **1-hour strength** | High-copper above 250 MPa; lathe-cut 45 MPa | TPD4 p592 |
+| **Phases** | Gamma 1 Ag2Hg3 first, gamma 2 Sn7Hg later | TPD4 p593 |
+| **Mercury** | 50 micrograms per cubic metre a day; scrap under water | TPD4 p594 |
+| **Bonded amalgam** | Panavia EX, Amalgambond; less leakage and flexure | TPD4 p594 |
+| **Composite** | Bowen 1962; Buonocore 1954; Lutz and Phillips 1983 | TPD4 p595; TOP p305 |
+| **Curing** | 400 to 500 nm; 600 and 400 mW/cm2; 1 to 2 mm; below 1 mm away | TPD4 p596 |
 | **Etch and condition** | 37 percent phosphoric; 10 percent polyacrylic for 10 s | TOP p303, p308 |
-| **Compomer** | Light cured composite with ionomer glass; primary teeth | TPD p558; TOP p301 |
-| **Calcium hydroxide** | Nygren 1838, Hermann; alkaline phosphatase; three zones | TPD p559-560 |
-| **Weeping canal** | Calcium hydroxide changes acidic to basic | TPD p560 |
-| **GIC powder** | CaF2 34.2, silica 29, alumina 16.6, AlPO4 9.9, cryolite 5 percent | TPD p561-562 |
-| **GIC types** | I luting, II restorative, III lining, VIII ART, IX pediatric | TPD p561 |
+| **Compomer** | Light cured composite with ionomer glass; primary teeth | TPD4 p597; TOP p301 |
+| **Calcium hydroxide** | Nygren 1838, Hermann; alkaline phosphatase; three zones | TPD4 p598-600 |
+| **Calcium hydroxide liner** | Sets as amorphous calcium disalicylate; radiopaque by calcium tungstate or barium sulfate | TPD4 p599 |
+| **Weeping canal** | Calcium hydroxide changes acidic to basic | TPD4 p600 |
+| **GIC powder** | CaF2 34.2, silica 29, alumina 16.6, AlPO4 9.9, cryolite 5 percent | TPD4 p601-603 |
+| **GIC types** | I luting, II restorative, III lining, VIII ART, IX pediatric | TPD4 p602 |
+| **Nanoionomer** | Nanoparticles fill gaps between glass particles; polish, esthetics, wear resistance | TPD4 p606 |
+| **Zirconomer** | Zirconia filled glass ionomer, white amalgam; load bearing, ART, no mercury | TPD4 p607 |
+| **Smart composite** | Release on command of antimicrobials or fluoride | TPD4 p597 |
 | **GIC set** | Calcium chains first, aluminium later; coat with resin | TOP p303-304 |
 | **Fluoride** | Settles at 10 ppm; rechargeable | TOP p305 |
 | **AAPD choices** | GIC Class I; RMGIC, composite, amalgam, compomer Class I and II in primary teeth | AAPD Restorative p4-6 |
