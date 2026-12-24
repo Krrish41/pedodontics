@@ -2307,7 +2307,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch13_hormones": {
-        "title": "Growth Hormone Group Explorer (TPD p122)",
+        "title": "Growth Hormone Group Explorer (TPD4 p160)",
         "types": [
             {"name": "Group I", "badge": "Skeletal Growth", "hemodynamics": "GH, Insulin, Thyrotropic", "summary": "Dwarfism, cretinism, acromegaly, gigantism."},
             {"name": "Group II", "badge": "Ossification", "hemodynamics": "Parathormone", "summary": "Resorption, vitamin D, calcium absorption."},
@@ -2316,7 +2316,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch13_scammon": {
-        "title": "Scammon's Curve Explorer (TPD p124-125)",
+        "title": "Scammon's Curve Explorer (TPD4 p162-163)",
         "types": [
             {"name": "General", "badge": "S Shaped", "hemodynamics": "Ends 18-20 Years", "summary": "Stature, weight, bone, muscle."},
             {"name": "Neural", "badge": "Early", "hemodynamics": "Adult by 6-7 Years", "summary": "Brain, eyes, upper face."},
@@ -2325,7 +2325,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch13_trends": {
-        "title": "Tweed's Growth Trend Explorer (TPD p126-127)",
+        "title": "Tweed's Growth Trend Explorer (TPD4 p163-164)",
         "types": [
             {"name": "Type A", "badge": "Together", "hemodynamics": "ANB Same", "summary": "No treatment if class I and ANB up to 4.5."},
             {"name": "A Subdivision", "badge": "Maxilla Protrudes", "hemodynamics": "ANB Over 4.5", "summary": "Restrict the maxilla; good prognosis."},
@@ -2336,7 +2336,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch13_handwrist": {
-        "title": "Hand-Wrist Stage Explorer (TPD p131)",
+        "title": "Hand-Wrist Stage Explorer (TPD4 p168)",
         "types": [
             {"name": "Stage 1", "badge": "M 10.6 / F 8.1", "hemodynamics": "Index Proximal Phalanx", "summary": "Epiphysis equals diaphysis."},
             {"name": "Stage 2", "badge": "M 12.0 / F 8.1", "hemodynamics": "Middle Phalanx", "summary": "Epiphysis equals diaphysis."},
@@ -2350,7 +2350,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch13_demirjian": {
-        "title": "Demirjian Stage Explorer (TPD p133)",
+        "title": "Demirjian Stage Explorer (TPD4 p170)",
         "types": [
             {"name": "A", "badge": "Calcification", "hemodynamics": "Top of Crypt", "summary": "First points."},
             {"name": "B", "badge": "Cusps Fuse", "hemodynamics": "Occlusal Surface", "summary": "Outline forms."},
@@ -5999,28 +5999,28 @@ SPOTTER_HOTSPOTS = [
         "title": "The Tiny Bone by the Thumb",
         "clue": "A hand-wrist film of an 11 year old girl shows a small round bone near the thumb joint that was absent last year.",
         "diagnosis": "Ulnar sesamoid, stage 4.",
-        "viva_pearl": "Beginning of the pubertal growth spurt (TPD p131)."
+        "viva_pearl": "Beginning of the pubertal growth spurt (TPD4 p168)."
     },
     {
         "id": "spot_ch13_cap",
         "title": "Cap on the Finger Bone",
         "clue": "The epiphysis overlaps the edges of the diaphysis in the middle phalanx of the third finger.",
         "diagnosis": "Stage 5, capping.",
-        "viva_pearl": "Peak of the pubertal growth spurt (TPD p131)."
+        "viva_pearl": "Peak of the pubertal growth spurt (TPD4 p168)."
     },
     {
         "id": "spot_ch13_lymphoid",
         "title": "Big Tonsils at Ten",
         "clue": "A healthy 10 year old has large tonsils and no symptoms.",
         "diagnosis": "Normal lymphoid overshoot on Scammon's curve.",
-        "viva_pearl": "Almost 200 percent of adult size, then involutes by 18 years (TPD p125)."
+        "viva_pearl": "Almost 200 percent of adult size, then involutes by 18 years (TPD4 p163)."
     },
     {
         "id": "spot_ch13_nolla",
         "title": "Crown Without a Root",
         "clue": "A radiograph shows a premolar with a complete crown and no root.",
         "diagnosis": "Nolla stage 6; crown completed.",
-        "viva_pearl": "In Demirjian's method the crown is complete at stage D (TPD p132-133)."
+        "viva_pearl": "In Demirjian's method the crown is complete at stage D (TPD4 p170)."
     },
     {
         "id": "spot_ch12_shelves",
@@ -8326,7 +8326,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch13_trend",
-        "title": "Tweed Type B versus Type C (TPD p126-127)",
+        "title": "Tweed Type B versus Type C (TPD4 p164)",
         "table": [
             ["Faster jaw", "B: maxilla", "C: mandible"],
             ["ANB", "B: increases", "C: decreases"],
@@ -8335,7 +8335,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch13_build",
-        "title": "Endomorph versus Ectomorph (TPD p127)",
+        "title": "Endomorph versus Ectomorph (TPD4 p165)",
         "table": [
             ["Build", "Endomorph: stocky", "Ectomorph: tall, thin"],
             ["Maturation", "Endomorph: early", "Ectomorph: late"]
@@ -8343,7 +8343,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch13_scales",
-        "title": "Nolla versus Demirjian (TPD p132-133)",
+        "title": "Nolla versus Demirjian (TPD4 p169-170)",
         "table": [
             ["Crown complete", "Nolla: 6", "Demirjian: D"],
             ["Apex closed", "Nolla: 10", "Demirjian: H"]

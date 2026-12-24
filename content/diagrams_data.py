@@ -5855,7 +5855,7 @@ def _smooth(pts, col, dash=""):
 
 
 def _svg_ch13_factors():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="FACTORS AFFECTING GROWTH AND THE HORMONE GROUPS (TPD p121-123)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="FACTORS AFFECTING GROWTH AND THE HORMONE GROUPS (TPD4 p159-161)")]
     p.append(_panel(20, 48, 270, 232, "INHERITED AND BEFORE BIRTH", "#a78bfa") + _panel(530, 48, 270, 232, "AFTER BIRTH", "#fbbf24"))
     p.append(_lines(38, 98, ["Genes: size and rate of onset", "Birth size: 18% fetal genome,", "20% maternal genome", "Size and placenta of the mother", "Race", "Family size and birth order", "Adult physique"], 15.5, 26, "#e2e8f0"))
     p.append(_lines(548, 98, ["Nutrition: catch-up growth", "Muscles: broad or poor arches", "Illness, stress", "Socioeconomic status", "Climate and season", "Pressure on the skull", "Exercise: no effect on height"], 15.5, 26, "#e2e8f0"))
@@ -5869,7 +5869,7 @@ def _svg_ch13_factors():
 
 
 def _svg_ch13_scammon():
-    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="SCAMMON'S CURVES OF GROWTH, SCHEMATIC (TPD p124-125; TOP p73)")]
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="SCAMMON'S CURVES OF GROWTH, SCHEMATIC (TPD4 p162-163; TOP p73)")]
     X = lambda a: 80 + a * 25
     Y = lambda v: 400 - v * 1.65
     for v in (0, 50, 100, 150, 200):
@@ -5886,7 +5886,7 @@ def _svg_ch13_scammon():
 
 
 def _svg_ch13_spurts():
-    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="GROWTH VELOCITY AND TWEED'S TRENDS (TPD p125-127; TOP p74)")]
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="GROWTH VELOCITY AND TWEED'S TRENDS (TPD4 p163-164; TOP p74)")]
     X = lambda a: 62 + a * 21
     Y = lambda v: 392 - v * 16
     for v in (5, 10, 15, 20):
@@ -5926,7 +5926,7 @@ def _svg_ch13_methods():
 
 
 def _svg_ch13_somatotypes():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="SHELDON'S SOMATOTYPES AND KROGMAN'S AGES (TPD p127-128; TOP p84)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="SHELDON'S SOMATOTYPES AND KROGMAN'S AGES (TPD4 p164-165; TOP p84)")]
     for i, (t, w, h, b, n, c) in enumerate((("ENDOMORPH", 46, 0, 26, ["Stocky, more fat", "Matures EARLY"], "#fbbf24"), ("MESOMORPH", 38, 14, 19, ["Athletic, muscular", "In between"], "#34d399"), ("ECTOMORPH", 21, 18, 11, ["Tall, thin, fragile", "Matures LATE"], "#38bdf8"))):
         x = 20 + i * 180
         cx = x + 85
@@ -5945,7 +5945,7 @@ def _svg_ch13_somatotypes():
 
 
 def _svg_ch13_hand():
-    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="HAND-WRIST LANDMARKS OF THE PUBERTAL SPURT (TPD p129-131)")]
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="HAND-WRIST LANDMARKS OF THE PUBERTAL SPURT (TPD4 p167-168)")]
     bone = lambda x, y, w, h, c="#e8dcc0": f'<rect x="{x - w / 2:.1f}" y="{y}" width="{w}" height="{h}" rx="{w * .32:.1f}" fill="{c}" stroke="#a8936a" stroke-width="1.6"/>'
     for x, top, k in ((176, 104, 1), (226, 70, 1.06), (276, 92, 1), (324, 142, .82)):
         y = top
@@ -5980,7 +5980,7 @@ def _svg_ch13_hand():
 
 
 def _svg_ch13_demirjian():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="DEMIRJIAN'S STAGES A TO H IN A MOLAR (TPD p133)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="DEMIRJIAN'S STAGES A TO H IN A MOLAR (TPD4 p170)")]
     notes = (("A", ["Calcification", "points"]), ("B", ["Cusps fuse", "together"]), ("C", ["Enamel complete,", "dentin begins"]), ("D", ["CROWN COMPLETE", "to the CEJ"]), ("E", ["Root shorter", "than crown"]), ("F", ["Root equal to or", "longer than crown"]), ("G", ["Canals parallel,", "apex open"]), ("H", ["APEX CLOSED,", "even membrane"]))
     for i, (t, n) in enumerate(notes):
         x, y = 20 + (i % 4) * 197, 48 + (i // 4) * 180
@@ -6013,7 +6013,7 @@ def _svg_ch13_demirjian():
 
 
 def _svg_ch13_forecast():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="RICKETTS GROWTH PREDICTION LINES (TPD p135-136)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="RICKETTS GROWTH PREDICTION LINES (TPD4 p172-173)")]
     p.append('<path d="M96 60 Q60 110 72 150 Q34 206 40 222 Q48 232 70 230 Q58 250 68 262 Q58 282 72 296 Q56 330 84 368 Q104 392 160 388" fill="none" stroke="#f5cfae" stroke-width="3"/>')
     p.append('<path d="M360 192 Q386 184 390 208 L372 324 Q362 360 320 364 Q200 392 118 366 Q92 346 104 306 Q190 322 270 296 L292 214 Q310 200 318 226 Q336 236 348 214 Z" fill="#e8dcc0" fill-opacity=".9" stroke="#a8936a" stroke-width="2.5"/><path d="M108 206 L180 190 L262 204 L258 262 L112 270 Q96 240 108 206 Z" fill="#cdbf9f" stroke="#a8936a" stroke-width="2.5"/>')
     L = lambda a, b, c, d, col, w=3.5: f'<line x1="{a}" y1="{b}" x2="{c}" y2="{d}" stroke="{col}" stroke-width="{w}"/>'
@@ -13624,19 +13624,19 @@ FLASHCARDS = {
         {"q": "Water line limit?", "a": "Less than 500 CFU/mL (TPD4 p766)."}
     ],
     "growth_ch13_factors": [
-        {"q": "Group II hormone?", "a": "Parathormone (TPD p122)."},
-        {"q": "Exercise and height?", "a": "No relation with linear growth (TPD p123)."},
-        {"q": "Birth size from the fetal genome?", "a": "18 percent (TPD p121)."}
+        {"q": "Group II hormone?", "a": "Parathormone (TPD4 p160)."},
+        {"q": "Exercise and height?", "a": "No relation with linear growth (TPD4 p161)."},
+        {"q": "Birth size from the fetal genome?", "a": "18 percent (TPD4 p159)."}
     ],
     "growth_ch13_pattern_scammon": [
-        {"q": "Which curve reaches almost 200 percent?", "a": "Lymphoid (TPD p125)."},
-        {"q": "Neural adult size by?", "a": "6 to 7 years (TPD p124)."},
+        {"q": "Which curve reaches almost 200 percent?", "a": "Lymphoid (TPD4 p163)."},
+        {"q": "Neural adult size by?", "a": "6 to 7 years (TPD4 p162)."},
         {"q": "Legs grow how many times?", "a": "5 (TOP p73)."}
     ],
     "growth_ch13_spurts_trends": [
-        {"q": "Adolescent spurt, girls and boys?", "a": "11 to 13 and 14 to 16 years (TPD p125)."},
-        {"q": "Poor growth trend?", "a": "Type B (TPD p126)."},
-        {"q": "Normal ANB?", "a": "2 degrees (TPD p126)."}
+        {"q": "Adolescent spurt, girls and boys?", "a": "11 to 13 and 14 to 16 years (TPD4 p163)."},
+        {"q": "Poor growth trend?", "a": "Type B (TPD4 p164)."},
+        {"q": "Normal ANB?", "a": "2 degrees (TPD4 p164)."}
     ],
     "growth_ch13_methods": [
         {"q": "Vital staining, who and when?", "a": "Belchier, 1736 (TOP p83)."},
@@ -13644,24 +13644,24 @@ FLASHCARDS = {
         {"q": "Isotope for rapid bone growth?", "a": "99mTc (TOP p84)."}
     ],
     "growth_ch13_assessment_ages": [
-        {"q": "Late maturing build?", "a": "Ectomorph (TPD p127)."},
-        {"q": "Stages of sexual age?", "a": "Five (TPD p128)."},
-        {"q": "Ultimate goal of assessment?", "a": "Facial age (TPD p128)."}
+        {"q": "Late maturing build?", "a": "Ectomorph (TPD4 p165)."},
+        {"q": "Stages of sexual age?", "a": "Five (TPD4 p166)."},
+        {"q": "Ultimate goal of assessment?", "a": "Facial age (TPD4 p166)."}
     ],
     "growth_ch13_skeletal_age": [
-        {"q": "Ulnar sesamoid means?", "a": "Spurt begins (TPD p131)."},
-        {"q": "Capping means?", "a": "Peak of the spurt (TPD p131)."},
-        {"q": "Grave and Brown stages?", "a": "Nine (TPD p130)."}
+        {"q": "Ulnar sesamoid means?", "a": "Spurt begins (TPD4 p168)."},
+        {"q": "Capping means?", "a": "Peak of the spurt (TPD4 p168)."},
+        {"q": "Grave and Brown stages?", "a": "Nine (TPD4 p168)."}
     ],
     "growth_ch13_dental_age": [
-        {"q": "Nolla stage 6?", "a": "Crown completed (TPD p132)."},
-        {"q": "Demirjian stage D?", "a": "Crown complete to the CEJ (TPD p133)."},
-        {"q": "Demirjian stage H?", "a": "Apex closed (TPD p133)."}
+        {"q": "Nolla stage 6?", "a": "Crown completed (TPD4 p170)."},
+        {"q": "Demirjian stage D?", "a": "Crown complete to the CEJ (TPD4 p170)."},
+        {"q": "Demirjian stage H?", "a": "Apex closed (TPD4 p170)."}
     ],
     "growth_ch13_forecasting": [
-        {"q": "Pioneer of forecasting?", "a": "Ricketts (TPD p133)."},
-        {"q": "Cranial base grows?", "a": "2 mm a year (TPD p135)."},
-        {"q": "VTO designed by?", "a": "Bench (TPD p136)."}
+        {"q": "Pioneer of forecasting?", "a": "Ricketts (TPD4 p172)."},
+        {"q": "Cranial base grows?", "a": "2 mm a year (TPD4 p172)."},
+        {"q": "VTO designed by?", "a": "Bench (TPD4 p173)."}
     ],
     "growth_ch12_prenatal_periods": [
         {"q": "Period of embryo?", "a": "End of week 1 to week 8 (TPD4 p150)."},

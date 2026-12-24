@@ -1151,20 +1151,20 @@ CHAPTERS = [
                 "title": "50. Master Matrix: Growth Assessment and Factors (Chapter 13)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Hormone groups** | I skeletal (GH, insulin, thyrotropic); II parathormone; III sex hormones; IV prolactin | TPD p122 |
-| **Three concepts** | Pattern, variability, timing | TPD p123 |
-| **Scammon** | General S shaped; neural by 6 to 7 years; genital at puberty; lymphoid almost 200 percent | TPD p124-125 |
-| **Growth spurts** | Before birth; 1 year; mixed dentition (boys 8-11, girls 7-9); adolescent (boys 14-16, girls 11-13) | TPD p125 |
-| **Tweed** | A together; B maxilla more, poor; C mandible more, favorable | TPD p126-127 |
-| **ANB** | Normal 2 degrees; TPD prints the class II and III meanings reversed | TPD p126 |
+| **Hormone groups** | I skeletal (GH, insulin, thyrotropic); II parathormone; III sex hormones; IV prolactin | TPD4 p160 |
+| **Three concepts** | Pattern, variability, timing | TPD4 p161 |
+| **Scammon** | General S shaped; neural by 6 to 7 years; genital at puberty; lymphoid almost 200 percent | TPD4 p162-163 |
+| **Growth spurts** | Before birth; 1 year; mixed dentition (boys 8-11, girls 7-9); adolescent (boys 14-16, girls 11-13) | TPD4 p163 |
+| **Tweed** | A together; B maxilla more, poor; C mandible more, favorable | TPD4 p163-164 |
+| **ANB** | Normal 2 degrees; TPD4 prints the class II and III meanings reversed | TPD4 p164 |
 | **Study designs** | Longitudinal, cross-sectional, semi longitudinal | TOP p82 |
 | **Vital staining** | Belchier 1736, alizarin | TOP p83 |
-| **Somatotypes** | Endomorph early, ectomorph late | TPD p127 |
-| **Spurt on the hand film** | Sesamoid begins, capping peak, distal phalanx fusion ends, radius fusion stops growth | TPD p131 |
-| **Nolla** | 0 no crypt, 6 crown complete, 10 apex complete | TPD p132 |
-| **Demirjian** | D crown complete; E root shorter; F equal or longer; H apex closed | TPD p133 |
-| **Yearly growth** | Ba-N 2 mm; Xi 1 mm; corpus axis 2 mm | TPD p135 |
-| **A-Pog** | Lower incisor 1 mm, upper 3.5 mm, interincisal 130 degrees | TPD p135 |"""
+| **Somatotypes** | Endomorph early, ectomorph late | TPD4 p165 |
+| **Spurt on the hand film** | Sesamoid begins, capping peak, distal phalanx fusion ends, radius fusion stops growth | TPD4 p168 |
+| **Nolla** | 0 no crypt, 6 crown complete, 10 apex complete | TPD4 p170 |
+| **Demirjian** | D crown complete; E root shorter; F equal or longer; H apex closed | TPD4 p170 |
+| **Yearly growth** | Ba-N 2 mm; Xi 1 mm; corpus axis 2 mm | TPD4 p172 |
+| **A-Pog** | Lower incisor 1 mm, upper 3.5 mm, interincisal 130 degrees | TPD4 p173 |"""
             },
             {
                 "title": "51. Master Matrix: Infection Control (Chapter 60)",
