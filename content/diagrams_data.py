@@ -4745,10 +4745,10 @@ def _svg_ch32_diastema():
 
 
 def _svg_ch33_tree():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="CLASSIFICATION OF MYOFUNCTIONAL APPLIANCES (TPD p397-398; TOP p428)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="CLASSIFICATION OF MYOFUNCTIONAL APPLIANCES (TPD4 p424-425; TOP p428)")]
     p.append(_box(260, 48, 300, 44, "#fbbf24", [("MYOFUNCTIONAL APPLIANCES", "#fde68a", True)], 16))
     p.append('<path d="M410 92 V112 M145 112 H675 M145 112 V130 M410 112 V130 M675 112 V130" stroke="#94a3b8" stroke-width="2" fill="none"/>')
-    for x, t, a, b, c in ((20, "TOOTH-BORNE PASSIVE", "Muscle stretch only", "Activator, bionator, Herbst", "#38bdf8"), (285, "TOOTH-BORNE ACTIVE", "Springs or screws added", "Twin block (TOP)", "#34d399"), (550, "TISSUE-BORNE", "Lies in the vestibule", "Frankel regulator", "#f43f5e")):
+    for x, t, a, b, c in ((20, "TOOTH-BORNE PASSIVE", "Muscle stretch only", "Activator, bionator, Herbst", "#38bdf8"), (285, "TOOTH-BORNE ACTIVE", "Springs or screws added", "Twin block (TOP)", "#34d399"), (550, "TISSUE-BORNE", "Passive: oral screen", "Active: Frankel, FOMA", "#f43f5e")):
         p.append(_box(x, 132, 250, 96, c, [(t, c, True), (a, "#e2e8f0", False), (b, "#ffffff", True)], 16))
     for x, t, r in ((20, "BY MUSCLE", ["Myotonic: muscle mass", "Myodynamic: activity"]), (285, "BY REMOVAL", ["Removable: by the patient", "Fixed: by the operator"])):
         p.append(_panel(x, 246, 250, 186, t, "#a78bfa") + _lines(x + 125, 316, r, 16, 40, "#e2e8f0", "middle"))
@@ -4763,7 +4763,7 @@ def _side_jaws33(ox, oy):
 
 
 def _svg_ch33_screen():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="VESTIBULAR SCREEN AND LIP BUMPER (TPD p398-399, p403)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="VESTIBULAR SCREEN AND LIP BUMPER (TPD4 p426, p431)")]
     p.append(_panel(20, 48, 385, 376, "VESTIBULAR SCREEN, SIDE VIEW", "#38bdf8") + _side_jaws33(196, 196))
     p.append('<path d="M178 104 Q170 150 172 196 Q172 246 184 290" fill="none" stroke="#f472b6" stroke-width="9" stroke-linecap="round"/>')
     p.append(_lines(262, 112, ["Touches the", "upper labial fold"], 15, 19, "#f9a8d4") + _arrow(258, 112, 190, 106, "#f472b6") + _lines(262, 284, ["Touches the", "lower labial fold"], 15, 19, "#f9a8d4") + _arrow(258, 286, 194, 288, "#f472b6") + _lines(262, 196, ["Clear of the teeth"], 15, 19, "#fde68a"))
@@ -4781,7 +4781,7 @@ def _svg_ch33_screen():
 
 
 def _svg_ch33_activator():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="ACTIVATOR: HOW IT WORKS (TPD p399)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="ACTIVATOR: HOW IT WORKS (TPD4 p427)")]
     p.append(_panel(20, 48, 440, 376, "SIDE VIEW, FRONT ON THE LEFT", "#38bdf8"))
     p.append('<rect x="100" y="96" width="330" height="62" rx="10" fill="#5b2636"/><rect x="100" y="278" width="316" height="62" rx="10" fill="#5b2636"/>')
     p.append(_tooth_side(116, 156, 32, "", True, 14, crown=48, root=46, two=False) + "".join(_tooth_side(x, 156, w, "", True, crown=38, root=40, two=t) for x, w, t in ((172, 34, False), (222, 40, False), (284, 62, True), (358, 62, True))))
@@ -4800,7 +4800,7 @@ def _svg_ch33_activator():
 
 
 def _svg_ch33_frankel():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="FRANKEL FUNCTION REGULATOR (TPD p400-401)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="FRANKEL FUNCTION REGULATOR (TPD4 p428)")]
     p.append(_panel(20, 48, 470, 376, "CROSS-SECTION AT THE MOLARS", "#38bdf8"))
     p.append('<path d="M150 80 Q255 172 360 80 L388 80 L388 152 L122 152 L122 80 Z" fill="#5b2636"/><path d="M138 338 L138 300 L200 300 L200 338 Z M310 338 L310 300 L372 300 L372 338 Z" fill="#5b2636"/>')
     p.append(_tooth_side(166, 152, 58, "", True, crown=44, root=46) + _tooth_side(344, 152, 58, "", True, crown=44, root=46) + _tooth_side(168, 302, 56, "", False, 0, "#e2e8f0", 44, 32) + _tooth_side(342, 302, 56, "", False, 0, "#e2e8f0", 44, 32))
@@ -4813,7 +4813,7 @@ def _svg_ch33_frankel():
 
 
 def _svg_ch33_bionator():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="BIONATOR SEEN FROM THE PALATE (TPD p401-402)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="BIONATOR SEEN FROM THE PALATE (TPD4 p428-429)")]
     for x, t, c, rev, tx in ((20, "STANDARD", "#38bdf8", False, ["Class II division 1", "Arch curves to the back", "Front of palate open"]), (285, "CLASS III (REVERSED)", "#f43f5e", True, ["Mandibular prognathism", "Arch curves to the front", "Wire before lower incisors"]), (550, "OPEN BITE", "#34d399", False, ["Tongue thrust", "Acrylic covers the front", "Blocks the tongue"])):
         p.append(_panel(x, 48, 250, 376, t, c))
         cx = x + 125
@@ -4841,7 +4841,7 @@ def _arches33(ox, oy):
 
 
 def _svg_ch33_herbst():
-    p = [_SVG_OPEN.format(w=820, h=400), _TITLE.format(x=410, t="FIXED FUNCTIONAL APPLIANCES (TPD p402-403)")]
+    p = [_SVG_OPEN.format(w=820, h=400), _TITLE.format(x=410, t="FIXED FUNCTIONAL APPLIANCES (TPD4 p429-430)")]
     p.append(_panel(20, 48, 385, 336, "HERBST: RIGID TUBE AND PLUNGER", "#38bdf8") + _arches33(46, 180))
     p.append('<path d="M190 224 L252 184" stroke="#e2e8f0" stroke-width="7"/><path d="M236 195 L294 157" stroke="#38bdf8" stroke-width="15" stroke-linecap="round"/><circle cx="190" cy="224" r="8" fill="#fbbf24"/><circle cx="294" cy="157" r="8" fill="#fbbf24"/>')
     p.append(_lines(212, 290, ["Tube: upper molar", "Rod: lower first premolar", "Holds the mandible forward"], 16, 28, "#e2e8f0", "middle"))
@@ -4852,7 +4852,7 @@ def _svg_ch33_herbst():
 
 
 def _svg_ch33_twinblock():
-    p = [_SVG_OPEN.format(w=820, h=410), _TITLE.format(x=410, t="TWIN BLOCK: TWO STAGES (TPD p404-406)")]
+    p = [_SVG_OPEN.format(w=820, h=410), _TITLE.format(x=410, t="TWIN BLOCK: TWO STAGES (TPD4 p431-434)")]
     p.append(_panel(20, 48, 385, 346, "STAGE 1: ACTIVE PHASE, 6 TO 9 MONTHS", "#38bdf8"))
     p.append('<rect x="46" y="96" width="330" height="40" rx="8" fill="#5b2636"/><rect x="40" y="232" width="330" height="40" rx="8" fill="#5b2636"/>')
     for x, w, t in ((26, 30, False), (62, 32, False), (102, 36, False), (146, 38, False), (192, 38, False), (246, 58, True), (304, 50, True)):
@@ -13911,39 +13911,40 @@ FLASHCARDS = {
         {"q": "Yearly posterior increase?", "a": "3 mm, 1.5 mm a side (TPD4 p443)."}
     ],
     "ortho_ch33_myofunctional_basics": [
-        {"q": "Roux studied?", "a": "Dolphin tail fins, 1883 (TPD p397)."},
+        {"q": "Roux studied?", "a": "Dolphin tail fins, 1883 (TPD4 p424)."},
         {"q": "Only true tissue-borne appliance?", "a": "Frankel functional regulator (TOP p431)."},
         {"q": "Best time to start?", "a": "Late mixed dentition (TOP p433)."}
     ],
     "ortho_ch33_vestibular_screen_lip_bumper": [
-        {"q": "Wax relief for the screen?", "a": "2 to 3 mm (TPD p399)."},
-        {"q": "Lip bumper tube?", "a": "0.93 mm (TPD p403)."},
-        {"q": "Maxillary lip bumper?", "a": "Denholtz appliance (TPD p403)."}
+        {"q": "Wax relief for the screen?", "a": "2 to 3 mm (TPD4 p427)."},
+        {"q": "Lip bumper tube?", "a": "0.93 mm (TPD4 p431)."},
+        {"q": "Maxillary lip bumper?", "a": "Denholtz appliance (TPD4 p431)."}
     ],
     "ortho_ch33_activator": [
-        {"q": "Construction bite?", "a": "4 to 5 mm forward, 2 to 3 mm beyond freeway space (TPD p399)."},
-        {"q": "Labial bow wire?", "a": "0.8 to 0.9 mm (TPD p399)."},
-        {"q": "Class III modification?", "a": "Wunderer's (TPD p400)."}
+        {"q": "Construction bite?", "a": "4 to 5 mm forward, 2 to 3 mm beyond freeway space (TPD4 p427)."},
+        {"q": "Labial bow wire?", "a": "0.8 to 0.9 mm (TPD4 p427)."},
+        {"q": "Class III modification?", "a": "Wunderer's (TPD4 p427)."}
     ],
     "ortho_ch33_function_regulator": [
-        {"q": "FR Ib or Ic for 9 mm overjet?", "a": "FR Ic (TPD p401)."},
-        {"q": "FR IV?", "a": "Open bite and bimaxillary protrusion (TPD p401)."},
-        {"q": "Full time wear from?", "a": "After 8 weeks (TPD p401)."}
+        {"q": "FR Ib or Ic for 9 mm overjet?", "a": "FR Ic (TPD4 p428)."},
+        {"q": "FR IV?", "a": "Open bite and bimaxillary protrusion (TPD4 p428)."},
+        {"q": "Full time wear from?", "a": "After 8 weeks (TPD4 p428)."}
     ],
     "ortho_ch33_bionator": [
-        {"q": "Palatal arch wire?", "a": "1.2 mm (TPD p402)."},
-        {"q": "Vestibular wire?", "a": "0.9 mm (TPD p402)."},
+        {"q": "Palatal arch wire?", "a": "1.2 mm (TPD4 p429)."},
+        {"q": "Vestibular wire?", "a": "0.9 mm (TPD4 p429)."},
         {"q": "Also called?", "a": "Open activator (TOP p431)."}
     ],
     "ortho_ch33_herbst_jasper": [
-        {"q": "Herbst tube is fixed at?", "a": "Maxillary molar (TPD p402)."},
-        {"q": "Who revived the Herbst?", "a": "Pancherz, 1979 (TPD p402)."},
-        {"q": "Jasper skeletal to dental ratio?", "a": "40:60 (TPD p403)."}
+        {"q": "Herbst tube is fixed at?", "a": "Maxillary molar (TPD4 p429)."},
+        {"q": "Who revived the Herbst?", "a": "Pancherz, 1979 (TPD4 p429)."},
+        {"q": "Jasper skeletal to dental ratio?", "a": "40:60 (TPD4 p430)."}
     ],
     "ortho_ch33_twin_block": [
-        {"q": "Angle of the blocks?", "a": "70 degrees (TPD p404)."},
-        {"q": "Active phase?", "a": "6 to 9 months (TPD p405)."},
-        {"q": "Support phase appliance?", "a": "Upper plate with anterior inclined plane (TPD p406)."}
+        {"q": "Angle of the blocks?", "a": "70 degrees (TPD4 p431)."},
+        {"q": "Active phase?", "a": "6 to 9 months (TPD4 p431)."},
+        {"q": "Support phase appliance?", "a": "Upper plate with anterior inclined plane (TPD4 p433)."},
+        {"q": "Twin block for Class III?", "a": "Reverse twin block (TPD4 p434)."}
     ],
     "ortho_ch33_headgear_chincap_pendulum": [
         {"q": "Headgear force?", "a": "400 g on either side (TOP p432)."},

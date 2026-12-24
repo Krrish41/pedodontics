@@ -976,16 +976,18 @@ CHAPTERS = [
                 "title": "40. Master Matrix: Myofunctional Therapy (Chapter 33)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Definition** | Harnesses the natural forces of the orofacial musculature | TPD p397 |
-| **Types** | Tooth-borne passive, tooth-borne active, tissue-borne; Groups I to III | TPD p397-398 |
-| **Vestibular screen** | 2 to 3 mm wax relief; no holding ring | TPD p399 |
-| **Activator** | Andresen and Haupl; 4 to 5 mm forward, 2 to 3 mm beyond freeway space | TPD p399 |
-| **Frankel** | FR I to V; buccal shields, lip pads, lingual pad | TPD p400-401 |
-| **Bionator** | Balters; palatal arch 1.2 mm, vestibular wire 0.9 mm | TPD p401-402 |
-| **Herbst** | Tube upper molar, rod lower first premolar; Pancherz 1979 | TPD p402 |
-| **Jasper jumper** | 1980; seven sizes, 26 to 38 mm; 40:60 | TPD p403 |
-| **Lip bumper** | 0.93 mm tubes; Denholtz in the maxilla | TPD p403 |
-| **Twin block** | Clark 1977 (TOP 1988); 70 degrees; full time | TPD p404; TOP p431 |
+| **Definition** | Harnesses the natural forces of the orofacial musculature | TPD4 p424 |
+| **Types** | Proffit: tooth-borne passive or active, tissue-borne passive or active; Tom Graber Groups A to C; Groups I to III | TPD4 p424-425 |
+| **Vestibular screen** | 2 to 3 mm wax relief; no holding ring | TPD4 p426 |
+| **Activator** | Andresen and Haupl; 4 to 5 mm forward, 2 to 3 mm beyond freeway space | TPD4 p427 |
+| **Frankel** | FR I to V, FR II for Class II divisions 1 and 2; buccal shields, lip pads, lingual pad | TPD4 p428 |
+| **Bionator** | Balters; palatal arch 1.2 mm, vestibular wire 0.9 mm | TPD4 p428-429 |
+| **Herbst** | Tube upper molar, rod lower first premolar; Pancherz 1979 | TPD4 p429 |
+| **Jasper jumper** | 1980; seven sizes, 26 to 38 mm; 40:60 | TPD4 p430 |
+| **Lip bumper** | 0.93 mm tubes; Denholtz in the maxilla | TPD4 p431 |
+| **Twin block** | Clark 1977 (TOP 1988); 70 degrees; full time | TPD4 p431; TOP p431 |
+| **Reverse twin block** | Developing Class III; planes reversed, 70 degrees | TPD4 p434 |
+| **Clark analysis** | Superimpose at basion, Frankfort plane horizontal; 1 to 1 is 128 degrees | TPD4 p432 |
 | **Headgear** | 12 to 16 hours, 400 g a side | TOP p432 |
 | **Pendulum** | Nance button, 0.032 TMA springs | TOP p432 |"""
             },

@@ -2836,17 +2836,18 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch33_myofunctional_basics": {
-        "title": "Functional Appliance Group Explorer (TPD p397-398)",
+        "title": "Functional Appliance Group Explorer (TPD4 p424-425)",
         "types": [
             {"name": "Tooth-borne passive", "badge": "No Springs", "hemodynamics": "Muscle Stretch", "summary": "Activator, bionator, Herbst."},
             {"name": "Tooth-borne active", "badge": "Springs, Screws", "hemodynamics": "Added Force", "summary": "Modified activator; twin block in TOP."},
-            {"name": "Tissue-borne", "badge": "Vestibule", "hemodynamics": "Little Tooth Contact", "summary": "Frankel functional regulator."},
+            {"name": "Tissue-borne passive", "badge": "Vestibule", "hemodynamics": "Little Tooth Contact", "summary": "Oral screen."},
+            {"name": "Tissue-borne active", "badge": "Vestibule", "hemodynamics": "Significant Contact", "summary": "Frankel functional regulator, FOMA."},
             {"name": "Myotonic", "badge": "Muscle Mass", "hemodynamics": "Passive", "summary": "Depends on muscle mass."},
             {"name": "Myodynamic", "badge": "Muscle Activity", "hemodynamics": "Active", "summary": "Depends on muscle activity."}
         ]
     },
     "ortho_ch33_vestibular_screen_lip_bumper": {
-        "title": "Screening Appliance Explorer (TPD p398, p403)",
+        "title": "Screening Appliance Explorer (TPD4 p426, p431)",
         "types": [
             {"name": "Vestibular screen", "badge": "Basic", "hemodynamics": "Labial Folds", "summary": "Stops sucking habits and lip dysfunction."},
             {"name": "With breathing holes", "badge": "Mouth Breather", "hemodynamics": "Nasal Breathing", "summary": "Re-establishes nasal breathing."},
@@ -2856,7 +2857,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch33_activator": {
-        "title": "Activator Modification Explorer (TPD p400)",
+        "title": "Activator Modification Explorer (TPD4 p427)",
         "types": [
             {"name": "Schwarz bow", "badge": "Elastic Bow", "hemodynamics": "Stepwise", "summary": "Gradual sagittal advancement."},
             {"name": "Wunderer", "badge": "Class III", "hemodynamics": "Anterior Screw", "summary": "Moves the maxillary part forward."},
@@ -2866,17 +2867,17 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch33_function_regulator": {
-        "title": "Frankel Type Explorer (TPD p401)",
+        "title": "Frankel Type Explorer (TPD4 p428)",
         "types": [
             {"name": "FR I", "badge": "Class I, II div 1", "hemodynamics": "Ia, Ib, Ic", "summary": "Ib up to 7 mm overjet, Ic above."},
-            {"name": "FR II", "badge": "Class II", "hemodynamics": "Mandibular Deficiency", "summary": "Division number missing in print."},
+            {"name": "FR II", "badge": "Class II div 1, 2", "hemodynamics": "Mandibular Deficiency", "summary": "For Class II divisions 1 and 2."},
             {"name": "FR III", "badge": "Class III", "hemodynamics": "Maxillary Deficiency", "summary": "For Class III malocclusion."},
             {"name": "FR IV", "badge": "Open Bite", "hemodynamics": "Bimaxillary", "summary": "Open bite and bimaxillary protrusion."},
             {"name": "FR V", "badge": "Headgear", "hemodynamics": "Combined", "summary": "Regulator with headgear."}
         ]
     },
     "ortho_ch33_bionator": {
-        "title": "Bionator Type Explorer (TPD p401-402)",
+        "title": "Bionator Type Explorer (TPD4 p428-429)",
         "types": [
             {"name": "Standard", "badge": "Class II div 1", "hemodynamics": "Narrow Arches", "summary": "Anterior palate uncovered."},
             {"name": "Class III", "badge": "Reversed", "hemodynamics": "Palatal Arch Forward", "summary": "Wire in front of the lower incisors."},
@@ -2884,20 +2885,21 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch33_herbst_jasper": {
-        "title": "Fixed Functional Explorer (TPD p402-403)",
+        "title": "Fixed Functional Explorer (TPD4 p429-430)",
         "types": [
             {"name": "Herbst", "badge": "Rigid", "hemodynamics": "Tube and Plunger", "summary": "Upper molar to lower first premolar."},
             {"name": "Jasper jumper", "badge": "Flexible", "hemodynamics": "Coil Module", "summary": "Seven sizes, 26 to 38 mm."}
         ]
     },
     "ortho_ch33_twin_block": {
-        "title": "Twin Block Visit Explorer (TPD p405-406)",
+        "title": "Twin Block Visit Explorer (TPD4 p433-434)",
         "types": [
             {"name": "First visit", "badge": "Fit", "hemodynamics": "Measure Overjet", "summary": "Relieve the lingual flange."},
             {"name": "Second visit", "badge": "10 Days", "hemodynamics": "Trim Upper Block", "summary": "Lower molars 1 mm clear in deep bite."},
             {"name": "Third visit", "badge": "4 Weeks", "hemodynamics": "Review", "summary": "Keep the labial bow off the incisors."},
             {"name": "Fourth visit", "badge": "6 Weeks", "hemodynamics": "Trim in Sequence", "summary": "Reduce the overbite."},
-            {"name": "Support phase", "badge": "Stage 2", "hemodynamics": "Inclined Plane", "summary": "Buccal teeth settle in 4 to 6 months."}
+            {"name": "Support phase", "badge": "Stage 2", "hemodynamics": "Inclined Plane", "summary": "Buccal teeth settle in 4 to 6 months."},
+            {"name": "Reverse twin block", "badge": "Class III", "hemodynamics": "70 Degrees Reversed", "summary": "Upper arch forward, lower molars distal and down."}
         ]
     },
     "ortho_ch33_headgear_chincap_pendulum": {
@@ -6254,14 +6256,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Two Blocks Meeting on a Slope",
         "clue": "Separate upper and lower plates carry acrylic blocks that meet at a 70 degree slope.",
         "diagnosis": "Twin block appliance (Clark).",
-        "viva_pearl": "Worn full time, even for meals (TPD p404)."
+        "viva_pearl": "Worn full time, even for meals (TPD4 p431)."
     },
     {
         "id": "spot_ch33_herbst",
         "title": "Telescope between the Jaws",
         "clue": "A metal tube at the upper molar receives a plunger fixed at the lower first premolar.",
         "diagnosis": "Herbst appliance.",
-        "viva_pearl": "Fixed functional appliance; suits uncooperative patients (TPD p402)."
+        "viva_pearl": "Fixed functional appliance; suits uncooperative patients (TPD4 p430)."
     },
     {
         "id": "spot_ch33_pendulum",
@@ -8616,7 +8618,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch33_activator_bionator",
-        "title": "Activator versus Bionator (TPD p399-401)",
+        "title": "Activator versus Bionator (TPD4 p427-428)",
         "table": [
             ["Bulk", "Activator: bulky", "Bionator: slender and elastic"],
             ["Developer", "Activator: Andresen and Haupl", "Bionator: Balters"]
@@ -8624,7 +8626,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch33_herbst_jasper",
-        "title": "Herbst versus Jasper Jumper (TPD p402-403)",
+        "title": "Herbst versus Jasper Jumper (TPD4 p429-430)",
         "table": [
             ["Rigidity", "Herbst: rigid tube and plunger", "Jasper jumper: flexible coil"],
             ["Hygiene", "Herbst: plaque and decalcification", "Jasper jumper: easier to maintain"]
