@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the diet counseling of a child for caries prevention (*TPD4 questionnaire, p310*).
 * **Short Notes (5 Marks each):** (a) What are the principles of diet management? (*TPD4 questionnaire, p310*); (b) Cariogenicity of foods; (c) Objectives of a diet counseling program.
 * **Brief Answers (2 Marks each):** (1) Topical effect of food; (2) Who should give counseling? (3) Where should counseling take place? (4) Intelligent use of sugar; (5) Order of cariogenicity."""
@@ -189,7 +189,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the assessment of a child's diet by food diary and Dental Health Diet Score.
 * **Short Notes (5 Marks each):** (a) Explain the concept of food diary (*TPD4 questionnaire, p310*); (b) What is dental health score? (*TPD4 questionnaire, p310*); (c) Prepare a diet chart that highlights the sugar exposures (*TOP self-assessment, p239*).
 * **Brief Answers (2 Marks each):** (1) Define exposure; (2) 24-hour recall; (3) Sweet score; (4) Total acid time; (5) Red and blue Xs."""
@@ -328,7 +328,7 @@ A simple scoring procedure that can disclose a potential dietary problem likely 
 * **Catch question:** why is a cough drop worse than a cake? It dissolves slowly, so its multiplier is 15 against 10 *(TPD4 p306)*.
 * **Catch question:** five toffees eaten together or five through the day? One exposure against five *(applies the definition on TOP p237)*.
 * **Catch question:** can medicine cause exposures? Yes: cough syrups and antacids *(TOP p236)*.
-* **Source conflict kept:** diary of 24 hours, 5 days or one week (TPD4) against 6 consecutive days (TOP)."""
+* **Answer: 5 to 7 days, including a weekend.** The books: diary of 24 hours, 5 days or one week (TPD4) against 6 consecutive days (TOP)."""
             },
             {
                 "title": "8. Must-Draw Diagram: One Day of Sugar",
@@ -395,7 +395,7 @@ A simple scoring procedure that can disclose a potential dietary problem likely 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe counseling of a dental patient (*TPD4 questionnaire, p310*). What are the steps in conducting diet counseling for a high risk caries child? (*TOP self-assessment, p239*)
 * **Short Notes (5 Marks each):** (a) Directive and nondirective counseling; (b) Stages in changing a dietary pattern; (c) Sugar substitutes for snacks.
 * **Brief Answers (2 Marks each):** (1) Open-ended question; (2) Goal of the interview; (3) Diet prescription; (4) When is the follow-up visit? (5) Define motivation."""
@@ -531,7 +531,7 @@ Peanuts, walnuts, pecans, almonds and other nuts; popcorn, corn chips, potato ch
 * **Catch question:** who writes the diet prescription? The patient *(TPD4 p309)*.
 * **Catch question:** involvement or action? Involvement is intention; action is a trial *(TPD4 p310)*.
 * **Catch question:** can you do a filling on the same day? No dentistry on the counseling day *(TPD4 p309)*.
-* **Conflict kept:** both books accept unsweetened juice and sugarless gum or sugar-free drinks; the AAPD policy limits juice and does not recommend nonsugar sweeteners for children *(AAPD Guideline, Diet p2)*."""
+* **Answer:** water and plain milk are best; keep juice small and at meals. The sources: both books accept unsweetened juice and sugarless gum or sugar-free drinks; the AAPD policy limits juice and does not recommend nonsugar sweeteners for children *(AAPD Guideline, Diet p2)*."""
             },
             {
                 "title": "9. Must-Draw Diagram: Counseling Flowchart",

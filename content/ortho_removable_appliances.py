@@ -34,7 +34,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define, classify and give indications of removable orthodontic appliances (*TPD4 questionnaire, p498*).
 * **Short Notes (5 Marks each):** (a) Ideal requirements of an appliance; (b) Advantages and disadvantages of removable appliances; (c) Base plate.
 * **Brief Answers (2 Marks each):** (1) Lischer's definition; (2) Active versus functional appliance; (3) Parts of a removable appliance; (4) Who introduced the first one?"""
@@ -152,7 +152,7 @@ The base plate can carry **bite planes**, for reducing overbite and reinforcing 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe various types of clasps (*TPD4 questionnaire, p498*).
 * **Short Notes (5 Marks each):** (a) Requirements of an ideal clasp; (b) Circumferential and Jackson's clasps; (c) Accessory clasps.
 * **Brief Answers (2 Marks each):** (1) Mode of action of clasps; (2) Southend clasp; (3) Delta clasp; (4) Ball end clasp."""
@@ -265,7 +265,7 @@ The base plate can carry **bite planes**, for reducing overbite and reinforcing 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Write a note on Adam's clasps (*TPD4 questionnaire, p498*); (b) Modifications of Adam's clasp; (c) Advantages of Adam's clasp.
 * **Brief Answers (2 Marks each):** (1) Other names; (2) Position of the bridge; (3) Wire for deciduous molars; (4) Single arrowhead clasp."""
             },
@@ -363,7 +363,7 @@ The base plate can carry **bite planes**, for reducing overbite and reinforcing 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain springs in appliances (*TPD4 questionnaire, p498*). Add canine retractors.
 * **Short Notes (5 Marks each):** (a) Classification of springs; (b) U-loop canine retractor; (c) Buccal self-supported canine retractor.
 * **Brief Answers (2 Marks each):** (1) Z-spring; (2) Coffin spring; (3) Open versus closed coil spring; (4) Activation of the helical retractor."""
@@ -416,7 +416,7 @@ The base plate can carry **bite planes**, for reducing overbite and reinforcing 
 | **Helical** | 0.6 mm | Active arm **towards the tissue**; 3 mm helix; loop base **3 to 4 mm** below the gingival margin. **Distal** arm forms the active arm; **mesial** arm passes between the premolars as retentive tag *(as printed)* | Not stated | Open the helix **2 mm**, or cut 2 mm off the active arm and readapt |
 
 * The U-loop is **mechanically less effective** than the others.
-* **Conflict in the chapter:** the summary calls the buccal self-supported "the only canine retractor made of 0.7 mm wire" *(p498)*, but the U-loop may be 0.6 **or 0.7 mm** *(p495)*."""
+* **Answer: 0.7 mm for the buccal self-supported retractor**, 0.6 or 0.7 mm for the U-loop. The chapter: the summary calls the buccal self-supported "the only canine retractor made of 0.7 mm wire" *(p498)*, but the U-loop may be 0.6 **or 0.7 mm** *(p495)*."""
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
@@ -486,7 +486,7 @@ The base plate can carry **bite planes**, for reducing overbite and reinforcing 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Give various modifications of labial bow and their uses (*TPD4 questionnaire, p498*); (b) Robert's retractor; (c) Short versus long labial bow.
 * **Brief Answers (2 Marks each):** (1) Split labial bow; (2) Apron spring; (3) Reverse loop labial bow; (4) Fitted labial bow."""
             },
@@ -577,7 +577,7 @@ The base plate can carry **bite planes**, for reducing overbite and reinforcing 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Summarize Hawley's appliance (*TPD4 questionnaire, p498*).
 * **Short Notes (5 Marks each):** (a) Modifications of Hawley's appliance; (b) Instructions to a patient with a removable appliance.
 * **Brief Answers (2 Marks each):** (1) Components; (2) Anterior bite plane; (3) Posterior bite plane; (4) Recall schedule."""
@@ -693,7 +693,7 @@ The base plate can carry **bite planes**, for reducing overbite and reinforcing 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Management of mouth breathing habit through oral screen (*TPD4 questionnaire, p498*); (b) Principle of the vestibular screen.
 * **Brief Answers (2 Marks each):** (1) Who introduced the oral screen?; (2) Why is ENT clearance needed?; (3) Why are holes made?; (4) Other uses."""
             },

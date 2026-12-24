@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define gingivitis and explain its stages *(TPD4 questionnaire, p743)*. What are the different types of gingivitis seen in children? *(TPD4 p743)*
 * **Short Notes (5 Marks each):** (a) Stages of gingivitis, Page and Schroeder; (b) Eruption gingivitis; (c) Pubertal gingivitis; (d) Plasma cell gingivitis; (e) Chronic marginal gingivitis in children.
 * **Brief Answers (2 Marks each):** (1) Established lesion; (2) Mouth breathing gingivitis; (3) Life preserver-like bulge; (4) Predominant cell of the early lesion; (5) Gingival epulis of puberty."""
@@ -181,7 +181,7 @@ Throughout, viable bacteria stay **outside** the gingiva, on the tooth and in th
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, differential diagnosis and management of acute herpetic gingivostomatitis in a child.
 * **Short Notes (5 Marks each):** (a) Herpetic gingivostomatitis *(TPD4 questionnaire, p743)*; (b) Laboratory diagnosis of herpes simplex infection; (c) Oral manifestations of HIV disease.
 * **Brief Answers (2 Marks each):** (1) Herpes labialis; (2) Tzanck smear; (3) Prodrome; (4) Dyclonine hydrochloride; (5) Linear gingival erythema."""
@@ -334,7 +334,7 @@ HIV disease in the child as a whole is covered in the Special Child section."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the etiology, clinical features and treatment of ANUG *(TPD4 questionnaire, p743)*.
 * **Short Notes (5 Marks each):** (a) Predisposing factors of ANUG; (b) Primary and secondary diagnostic signs; (c) Treatment of ANUG in a child.
 * **Brief Answers (2 Marks each):** (1) Trench mouth; (2) Cancrum oris; (3) Fusospirochetal complex; (4) Punched-out papillae; (5) Wooden sensation of teeth."""
@@ -473,7 +473,7 @@ HIV disease in the child as a whole is covered in the Special Child section."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the types of gingival enlargement seen in children? *(TOP self-assessment, p685)* Discuss drug-induced gingival enlargement and its management.
 * **Short Notes (5 Marks each):** (a) Management of drug-induced gingival enlargement *(TPD4 questionnaire, p743)*; (b) Conditioned gingival enlargement; (c) Leukemic gingival enlargement; (d) Gingival abscess; (e) Pyogenic granuloma.
 * **Brief Answers (2 Marks each):** (1) Drugs that cause gingival enlargement *(TOP p685)*; (2) Combined enlargement; (3) Scorbutic gingiva; (4) Gingival cyst; (5) PIGO."""

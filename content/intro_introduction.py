@@ -32,7 +32,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define pediatric dentistry. Discuss the aims and objectives of pedodontics and the importance of primary teeth (*from the chapter questionnaire, TPD4 p46*).
 * **Short Notes (5 Marks each):** (a) Importance of primary teeth; (b) Aims and objectives of pedodontics; (c) Definitions of pedodontics.
 * **Brief Answers (2 Marks each):** (1) Derivation of the word pedodontics; (2) AAPD 1999 definition; (3) Stewart's definition; (4) When should prevention begin? (5) Why is 3 years too late for the first visit?"""
@@ -166,7 +166,7 @@ The child "is not just a miniature adult but a dynamic organism undergoing const
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the concept of the pedodontic triangle and its modifications. How does a child patient differ from an adult patient?
 * **Short Notes (5 Marks each):** (a) Pedodontic triangle; (b) Pediatric dentistry treatment model; (c) Differences between child and adult patient.
 * **Brief Answers (2 Marks each):** (1) Who gave the pedodontic triangle? (2) Why is the child at the apex? (3) What was added in the modified model? (4) Isosceles triangle; (5) Right-angled triangle."""
@@ -301,7 +301,7 @@ Proposed by **Padmanabhan et al.** (2012, reference list p46). The former triang
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give a brief history of pediatric dentistry in the world and in India (*TPD4 questionnaire, p46*).
 * **Short Notes (5 Marks each):** (a) Evolution of pedodontics in India; (b) Dr Rafiuddin Ahmed; (c) International associations of dentistry for children.
 * **Brief Answers (2 Marks each):** (1) Father of pedodontics; (2) Father of pedodontics in India; (3) First book on children's dentistry; (4) Year ISPPD was formed; (5) Dentist Act."""
@@ -477,7 +477,7 @@ TOP adds that pediatric dentistry was recognized as a specialty in **1942** *(TO
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the scope of pedodontics and its changing trends (*TOP self-assessment, p12*).
 * **Short Notes (5 Marks each):** (a) Indian Society of Pedodontics and Preventive Dentistry; (b) Emblem of ISPPD; (c) Attitudes of a pedodontist.
 * **Brief Answers (2 Marks each):** (1) First president of ISPPD; (2) Meaning of the triangle in the emblem; (3) Staff of Aesculapius; (4) Belief of ISPPD; (5) Dominant branch of pedodontics today."""

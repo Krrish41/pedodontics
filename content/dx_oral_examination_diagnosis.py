@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the recording of case history in a pediatric dental patient and the significance of each part.
 * **Short Notes (5 Marks each):** (a) Role of vital statistics in case history (*TPD4 questionnaire, p91*); (b) Role of diet history in the management of a dental patient (*TPD4 questionnaire, p91*); (c) Prenatal, natal and postnatal history; (d) Dental history.
 * **Brief Answers (2 Marks each):** (1) Define symptom and sign; (2) Chief complaint; (3) Neonatorum jaundice; (4) Source of information; (5) Why is prenatal history important?"""
@@ -263,7 +263,7 @@ TPD4 calls the diagnosis "an explanation for the patient's symptoms and identifi
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical examination of a child patient.
 * **Short Notes (5 Marks each):** (a) Examination of TMJ and lymph nodes (*TPD4 questionnaire, p91*); (b) Hard tissue examination (*TPD4 questionnaire, p91*); (c) Head shapes, facial forms and profiles; (d) Examination of soft tissues.
 * **Brief Answers (2 Marks each):** (1) Normal mouth opening; (2) Competent and incompetent lips; (3) Dolichocephalic head; (4) Knee to knee position; (5) Causes of facial asymmetry."""
@@ -446,7 +446,7 @@ The case sheet adds overjet and overbite in mm, and crossbite *(TOP p22-23)*. FD
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Plaque Index of Silness and Loe; (b) Gingival Index of Loe and Silness; (c) WHO caries criteria for primary and permanent teeth; (d) Advanced diagnostic aids.
 * **Brief Answers (2 Marks each):** (1) Index teeth; (2) Perio temp probe; (3) DNA probe; (4) CADIA; (5) Xeroradiography."""
             },
@@ -606,7 +606,7 @@ The case sheet adds overjet and overbite in mm, and crossbite *(TOP p22-23)*. FD
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the phases of the treatment plan for a child (*TPD4 questionnaire, p91*).
 * **Short Notes (5 Marks each):** (a) Provisional and final diagnosis; (b) Specialized examination; (c) Preparatory phase; (d) Assessment of a completed treatment plan.
 * **Brief Answers (2 Marks each):** (1) Emergency phase; (2) Differential diagnosis; (3) Recall interval; (4) Systemic phase; (5) Why oral prophylaxis first?"""

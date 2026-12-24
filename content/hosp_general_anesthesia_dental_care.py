@@ -32,7 +32,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the indications and contraindications of general anesthesia (*TPD4 questionnaire, p1061*)? Add its advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Indications for inpatient and outpatient GA (*TPD4 questionnaire, p1061*); (b) Factors affecting decision making under GA (*TPD4 questionnaire, p1061*); (c) ASA physical status classification.
 * **Brief Answers (2 Marks each):** (1) When is GA cancelled?; (2) ASA class III; (3) FDA warning of 2017; (4) Four advantages of GA; (5) What does E denote in ASA?"""
@@ -190,7 +190,7 @@ American Society of Anesthesiologists; last approved by its House of Delegates o
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write in detail about the step by step procedure for performing a dental procedure under GA (*TPD4 questionnaire, p1061*).
 * **Short Notes (5 Marks each):** (a) Protocol for operative procedures under GA (*TPD4 questionnaire, p1061*); (b) Preanesthetic evaluation; (c) Consent for GA; (d) Discharge criteria.
 * **Brief Answers (2 Marks each):** (1) Why nasal intubation?; (2) Throat pack; (3) Why sevoflurane?; (4) Three ways to save time; (5) Laboratory tests before GA."""

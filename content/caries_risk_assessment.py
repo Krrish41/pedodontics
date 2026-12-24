@@ -39,7 +39,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the etiology of dental caries. (*TOP self-assessment, p202*)
 * **Short Notes (5 Marks each):** (a) Caries tetralogy (*TOP p202*); (b) Window of infectivity; (c) Secondary factors of caries (*TOP p202*); (d) Role of the tooth in caries.
 * **Brief Answers (2 Marks each):** (1) Concept of critical pH (*TOP p202*); (2) Organisms responsible for initiation and progression (*TOP p202*); (3) Post-eruptive maturation; (4) Burch and Jackson hypothesis; (5) Heredity and caries."""
@@ -257,7 +257,7 @@ Cariogenicity varies with **frequency of ingestion, physical form, chemical comp
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and explain caries risk assessment. (*TPD4 questionnaire, p533*)
 * **Short Notes (5 Marks each):** (a) High risk versus low risk child (*TOP p202*); (b) Uses of caries risk assessment; (c) Ideal requirements of a caries activity test.
 * **Brief Answers (2 Marks each):** (1) Caries activity versus caries susceptibility; (2) Risk factor versus risk indicator; (3) Most and least susceptible teeth (*TOP p202*); (4) Beck's risk model; (5) Prediction model.
@@ -413,7 +413,7 @@ Susceptibility varies between individuals, between teeth and between surfaces.""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the microbial tests for mutans streptococci detection? (*TPD4 questionnaire, p533*)
 * **Short Notes (5 Marks each):** (a) Strip mutans test; (b) Lactobacillus count test; (c) Dentocult LB.
 * **Brief Answers (2 Marks each):** (1) MSB agar; (2) Adherence method; (3) Role of bacitracin; (4) Uses of the S. mutans test; (5) Interpretation of the lactobacillus count."""
@@ -582,7 +582,7 @@ TOP: more than **10,000 CFU/ml high**, less than **1000 low** *(p201)*.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the caries activity tests and describe the Snyder test.
 * **Short Notes (5 Marks each):** (a) Snyder test (*TPD4 questionnaire, p533*); (b) Reductase test and its color changes (*TPD4 p533*); (c) Salivary buffer capacity test (*TPD4 p533*).
 * **Brief Answers (2 Marks each):** (1) Alban test; (2) Swab test; (3) Dentobuff; (4) Bromcresol green; (5) Diazoresorcinol.
@@ -751,7 +751,7 @@ Measures the activity of the **reductase enzyme** of salivary bacteria: the rate
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Note (5 Marks):** Describe the Cariogram. (*TPD4 questionnaire, p533; TOP p202*)
 * **Brief Answers (2 Marks each):** (1) Green sector; (2) Factors in the light blue sector; (3) Who developed the Cariogram? (4) Advantages; (5) Preset value of clinical judgement."""
             },
@@ -807,7 +807,7 @@ Affordable; user-friendly; easy to understand; motivates the patient; supports c
                 "content": """* **Green good, everything else small** *(TPD4 p531)*.
 * Light blue has **three** factors, all others two *(TPD4 p531)*.
 * **Catch question:** does it plan the treatment? It gives examples of strategies but expresses risk only *(TPD4 p530)*.
-* **Catch question:** 1997 or 1999? TPD4 1997, TOP 1999: quote both *(TPD4 p530; TOP p202)*."""
+* **Catch question:** 1997 or 1999? **1997** in TPD4, the newer book; TOP prints 1999 *(TPD4 p530; TOP p202)*."""
             },
             {
                 "title": "5. Must-Draw Diagram: Cariogram Pie",
@@ -863,7 +863,7 @@ Affordable; user-friendly; easy to understand; motivates the patient; supports c
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the caries-risk assessment tool and risk-based management of caries in children.
 * **Short Notes (5 Marks each):** (a) CAT of the AAPD; (b) Management of a high caries risk child; (c) Active surveillance.
 * **Brief Answers (2 Marks each):** (1) Caveats of CAT; (2) Disease indicators; (3) Protective factors; (4) Recall interval by risk; (5) CAMBRA."""

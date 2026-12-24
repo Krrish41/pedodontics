@@ -34,7 +34,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define rampant caries. Give its clinical features and treatment options. (*TPD4 questionnaire, p562*)
 * **Short Notes (5 Marks each):** (a) Nursing versus rampant caries (*TOP self-assessment, p215*); (b) Clinical appearance of rampant caries; (c) Radiation caries.
 * **Brief Answers (2 Marks each):** (1) Define rampant caries (*TPD4 p562; TOP p215*); (2) Massler's definition; (3) Winter's definition; (4) Rampant caries in adolescents.
@@ -169,7 +169,7 @@ Rampant caries in children and adolescents with **greatly reduced salivary flow*
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the treatment and prevention of rampant caries. (*TPD4 questionnaire, p562*)
 * **Short Notes (5 Marks each):** (a) Fluoride regimen for children with rampant caries (*TPD4 p562*); (b) Dietary management; (c) Age specific prevention; (d) Rampant Caries Control Program.
 * **Brief Answers (2 Marks each):** (1) Weaning from the bottle; (2) Tooth brushing by age; (3) Strip crowns; (4) Provisional restorations; (5) Chewing a fluoride tablet."""

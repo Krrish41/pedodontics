@@ -38,7 +38,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks):** Define child psychology and give its aims. (Textbook questionnaire item 1, *TPD4 Reference, p232*.)
 * **Short Notes (5 Marks):** Classify theories of child psychology. (Item 2, *TPD4 p232*.)
 * **Short Notes (5 Marks):** Importance of child psychology in pediatric dentistry. (*TOP Reference, p128*.)
@@ -112,7 +112,7 @@ Psychological development is a dynamic process which begins at birth and proceed
 
 **TOP version (p129):** I. Psychodynamic theories - psychosexual (Freud), psychosocial (Eric Erickson), cognitive (Piaget); II. **Behavioural theories** - hierarchy of needs (Maslow), social learning (Bandura), classical conditioning (Pavlov), operant conditioning (Skinner). TOP also describes **Mahler's theory (1933)** of object relations (p132).
 
-[NOTE] Year conflicts kept: Erikson's theory is dated **1963** in the classification (TPD4 p218, TOP p135) but "proposed by Erikson in **1950** in his book Childhood and Society" (TPD4 p223). Maslow is **1954** in the classification (TPD4 p218, TOP p135) but "given in **1943** ... in his paper A Theory of Human Motivation" (TPD4 p231)."""
+[NOTE] **Answer:** Erikson **1950** (Childhood and Society; second edition 1963), Maslow **1943** (book 1954). The books: Erikson's theory is dated **1963** in the classification (TPD4 p218, TOP p135) but "proposed by Erikson in **1950** in his book Childhood and Society" (TPD4 p223). Maslow is **1954** in the classification (TPD4 p218, TOP p135) but "given in **1943** ... in his paper A Theory of Human Motivation" (TPD4 p231)."""
             },
             {
                 "title": "4. Approaches (Perspectives) in Psychology",
@@ -196,7 +196,7 @@ Psychological development is a dynamic process which begins at birth and proceed
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the psychosexual theory by Freud and its dental applications. (Questionnaire item 3, *TPD4 Reference, p232*.)
 * **Short Notes (5 Marks each):** (a) Psychic structure / psychic triad (*TOP p136*); (b) Oedipus complex (*TOP p136*); (c) Electra complex (*TOP p136*).
 * **Brief Answers (2 Marks each):** (1) Phi and Psi neurons; (2) Archaic discharge; (3) Symptoms of oral fixation; (4) Anal-retentive personality; (5) Free association.
@@ -269,7 +269,7 @@ Behavior influenced by **biological drives (id), social rules (superego) and med
 * **Oedipus complex:** named after the young man in a Greek myth who killed his father and married his mother unaware of their identities *(TPD4 p221)*. TOP: young boys are attached to the mother and consider the father their enemy, so they imitate the father to get the mother's affection; Oedipus, King of Thebes *(TOP p129)*.
 * **Electra complex:** TPD4 - after Agamemnon's daughter, who arranged for her mother to be murdered; the girl notices she lacks her father's organs, experiences **penis envy**, resents her mother, yet identifies with her *(TPD4 p221)*. TOP - Electra helped her brother slay the lover of their father Agamemnon *(TOP p129)*.
 
-[NOTE] The two books tell the Electra myth differently; both kept."""
+[NOTE] The two books tell the Electra myth differently. **Answer:** it is the girl's attachment to her father, with rivalry toward the mother."""
             },
             {
                 "title": "4. TOP Table 4.1: Freud's Stages of Development",
@@ -289,7 +289,7 @@ Behavior influenced by **biological drives (id), social rules (superego) and med
 | Objectives | Similar to anal stage | Realizes sexual qualities without embarrassment; regulation of drive impulse | Further development of personality; consolidation of sex roles; maturation of ego, mastery over skills | Matures the personality; separation from dependence on parents; acceptance of adult role |
 | Pathology | Loss of urethra control gives shame; competitiveness; ambition | Unresolved - balance between male and female roles does not develop | Lack of or excessive inner control - pathological trait; lack gives immature behaviour, fewer skills | Unresolved traits of previous phases in modified form |
 
-[NOTE] Age conflict kept: phallic stage **4 to 5 years** (TPD4 p221) versus **3rd to 5th year** (TOP p131); genital stage **puberty onwards** (TPD4 p222) versus **11 to 13 years to young adulthood** (TOP p131)."""
+[NOTE] **Answer:** phallic **3 to 5 years**, genital **from puberty**. The books: phallic stage **4 to 5 years** (TPD4 p221) versus **3rd to 5th year** (TOP p131); genital stage **puberty onwards** (TPD4 p222) versus **11 to 13 years to young adulthood** (TOP p131)."""
             },
             {
                 "title": "5. Summary: Assumptions, Applications, Strengths and Limitations",
@@ -392,7 +392,7 @@ Behavior influenced by **biological drives (id), social rules (superego) and med
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Background",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is Erikson's psychosocial theory? Describe its stages and their dental applications. (Questionnaire item 4, *TPD4 Reference, p232*; *TOP p136*.)
 * **Short Notes (5 Marks each):** (a) Comparison of Erikson's and Freud's stages (*TOP Table 4.4*); (b) Identity crisis and the adolescent dental patient.
 * **Brief Answers (2 Marks each):** (1) Crisis at 6-12 years; (2) Who coined 'identity crisis'? (3) Dental application of the trust vs mistrust stage; (4) Book in which the theory was proposed; (5) 'Firm but tolerant' advice applies to which stage?
@@ -439,7 +439,7 @@ Behavior influenced by **biological drives (id), social rules (superego) and med
 "Who am I?" - Erikson considered the identity crisis **the single most significant conflict a person must face**; identity includes belonging to a larger group and realizing one can exist outside the family; peers become role models and parents' values are likely to be rejected."""
             },
             {
-                "title": "3. Summary Tables and Age Conflicts",
+                "title": "3. Summary Tables and the Ages to Give",
                 "content": """### A Summary of Erikson's Stages (TPD4 box) *(TPD4 Reference, p225)*
 | Stage | Approximate age | Positive outcomes | Negative outcomes |
 | :--- | :--- | :--- | :--- |
@@ -464,7 +464,7 @@ Behavior influenced by **biological drives (id), social rules (superego) and med
 | 26-50 | Generativity versus stagnation - rears children or performs creative act, failing which stagnation | - |
 | 50+ | Ego integrity versus despair - integrates earlier stages, sense of integrity | - |
 
-[NOTE] Age conflicts kept: stage 2 is **1-2 years** in the TPD4 text, **1.5-3 years** in the TPD4 box, **2-3** in TOP Table 4.4 and **1-3 years** in the TOP appendix; stage 3 is **2-6 years** (TPD4 text), **3-6** (TPD4 box), **4-5** (TOP), **3-5** (TOP appendix); stage 6 is **19-40** (TPD4) versus **19-25** (TOP); stage 7 is **40-65** (TPD4) versus **26-50** (TOP); stage 8 is **65 to death** (TPD4) versus **50+** (TOP). TPD4's text calls stage 7 "Creativity vs Stagnation", its box "Generativity vs Stagnation"."""
+[NOTE] **Answer:** stage 2 at **1-3 years**, stage 3 at **3-6**, stage 6 at **19-40**, stage 7 at **40-65** and called **Generativity versus Stagnation**, stage 8 **after 65**. The books: stage 2 is **1-2 years** in the TPD4 text, **1.5-3 years** in the TPD4 box, **2-3** in TOP Table 4.4 and **1-3 years** in the TOP appendix; stage 3 is **2-6 years** (TPD4 text), **3-6** (TPD4 box), **4-5** (TOP), **3-5** (TOP appendix); stage 6 is **19-40** (TPD4) versus **19-25** (TOP); stage 7 is **40-65** (TPD4) versus **26-50** (TOP); stage 8 is **65 to death** (TPD4) versus **50+** (TOP). TPD4's text calls stage 7 "Creativity vs Stagnation", its box "Generativity vs Stagnation"."""
             },
             {
                 "title": "4. High-Yield Viva Pearls & Rapid Review",
@@ -534,7 +534,7 @@ Behavior influenced by **biological drives (id), social rules (superego) and med
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Piaget's theory of cognitive development and its applications in pediatric dentistry. (Questionnaire item 5, *TPD4 Reference, p232*; *TOP p136*.)
 * **Short Notes (5 Marks each):** (a) Preoperational stage and its dental application; (b) Assimilation and accommodation.
 * **Brief Answers (2 Marks each):** (1) Define genetic epistemology; (2) What is animism? (3) Glass water experiment; (4) Ages of the concrete operational period; (5) What is object permanence?
@@ -570,7 +570,7 @@ Examples: a child who learns "bird" calls a bee or helicopter a bird (**assimila
 | **Concrete operational** | 7 to 11 years | 6 to 12 years | Improved reasoning with objects that can be handled; decentres; conservation and reversibility; syllogistic reasoning | Concrete instructions ("this is a retainer, brush like this"); hold the mirror; hold the suction tip |
 | **Formal operational** | Beyond 11 years (abstract reasoning by 11-12) | 11 to 15 years | Abstract concepts; thinks about thinking; new egocentrism; hypothetical problems with systematic search | Understands health, disease and prevention; esthetic and corrective treatment |
 
-[NOTE] Age conflict kept: TPD4 2-7 / 7-11 / beyond 11; TOP text 2-6 / 6-12 / 11-15; TOP appendix item 8 gives preoperational 2-7, concrete operational 7-11, formal 11 years through adolescence *(TOP p737)*.
+[NOTE] **Answer:** preoperational **2-7**, concrete **7-11**, formal **11 onwards**. The books: TPD4 2-7 / 7-11 / beyond 11; TOP text 2-6 / 6-12 / 11-15; TOP appendix item 8 gives preoperational 2-7, concrete operational 7-11, formal 11 years through adolescence *(TOP p737)*.
 
 ### Sensorimotor Substages (Table 18.1) *(TPD4 Reference, p226)*
 | Stage | Age | Schemata | Coordinated reflexes |
@@ -680,7 +680,7 @@ Examples: a child who learns "bird" calls a bee or helicopter a bird (**assimila
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the behavior learning theories and their dental applications. (Questionnaire item 6, *TPD4 Reference, p232*.)
 * **Short Notes (5 Marks each):** (a) Classical conditioning; (b) Operant conditioning (*TOP p136*); (c) Social learning theory (*TOP p136*).
 * **Brief Answers (2 Marks each):** (1) Generalization; (2) Negative reinforcement with example; (3) Omission (time out); (4) Contingency; (5) Name the processes of modeling."""
@@ -829,7 +829,7 @@ Social learning theory is "the most complete, clinically useful and theoreticall
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Maslow's hierarchy of needs; (b) Mahler's theory of object relations; (c) Comparison of psychological theories (*TOP appendix item 8*).
 * **Brief Answers (2 Marks each):** (1) Five levels of Maslow's hierarchy; (2) Rapprochement crisis; (3) Characteristic anxiety of the differentiation subphase; (4) What is self-actualization? (5) Normal autistic phase."""
             },
@@ -852,7 +852,7 @@ Social learning theory is "the most complete, clinically useful and theoreticall
 | 4 | **Esteem** | Self-respect, self-esteem, respect of others; competence, achievement, success, independence | Desire to be acknowledged and appreciated |
 | 5 (apex) | **Self-actualization** | All needs met; finding one's "passion or mission" | Reached by a very small group of people |
 
-[NOTE] Year conflict kept: **1943** (paper; TPD4 p231) versus **1954** (classification; TPD4 p218, TOP p135)."""
+[NOTE] **Answer: 1943**. The books: **1943** (paper; TPD4 p231) versus **1954** (classification; TPD4 p218, TOP p135)."""
             },
             {
                 "title": "3. Mahler's Theory (1933) - TOP Reference Only",
@@ -892,7 +892,7 @@ Social learning theory is "the most complete, clinically useful and theoreticall
 
 (" = continues from the row above. The appendix prints "Normal symbolic phase" for symbiotic.)
 
-[NOTE] This appendix gives Freud's oral phase as **birth to 1 year** and anal **1 to 3 years**, whereas TPD4 gives **0-1.5** and **1.5-3 years** (TPD4 p220). Both kept."""
+[NOTE] This appendix gives Freud's oral phase as **birth to 1 year** and anal **1 to 3 years**, whereas TPD4 gives **0-1.5** and **1.5-3 years** (TPD4 p220). **Answer:** oral **0-1.5**, anal **1.5-3 years**."""
             },
             {
                 "title": "5. High-Yield Viva Pearls & Rapid Review",

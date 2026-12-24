@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the gross motor and fine motor milestones in a child from birth to 4 years.
 * **Short Notes (5 Marks each):** (a) Gross motor milestones; (b) Development of grasp; (c) Laws of neurodevelopment.
 * **Brief Answers (2 Marks each):** (1) Types of milestones; (2) Pincer grasp; (3) Age of walking without support; (4) Goal of gross motor development; (5) Fencer posture.
@@ -141,7 +141,7 @@ By convention these neurodevelopmental "laws" or sequences are described as the 
 | **10 months** | Releases a cube into a container or drops things onto the floor; inferior pincer grasp of a pellet | TPD4 p131, p136 |
 | **12 months** | Fine pincer grasp of a pellet | TPD4 p136 |
 
-**Conflict inside TPD4:** Table 10.2 gives pincer grasp at 9 months; the age chart gives inferior pincer at 10 and fine pincer at 12 months. TOP gives thumb and forefinger grasp at 40 weeks *(TOP p67)*."""
+**Answer:** thumb and finger grasp at **9 to 10 months**, fine pincer by **12 months**. The books: Table 10.2 gives pincer grasp at 9 months; the age chart gives inferior pincer at 10 and fine pincer at 12 months. TOP gives thumb and forefinger grasp at 40 weeks *(TOP p67)*."""
             },
             {
                 "title": "8. Fine Motor Skill after the First Year",
@@ -216,7 +216,7 @@ By convention these neurodevelopmental "laws" or sequences are described as the 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the social and emotional milestones from birth to 4 years? Add a note on language development.
 * **Short Notes (5 Marks each):** (a) Language milestones; (b) Social smile and stranger anxiety; (c) Emotional development.
 * **Brief Answers (2 Marks each):** (1) First measurable social milestone; (2) Emotions present at birth; (3) Temperament; (4) Vocabulary at 18 months; (5) Three elements of emotional development."""
@@ -258,7 +258,7 @@ By convention these neurodevelopmental "laws" or sequences are described as the 
 | **12 months** | Plays a simple ball game |
 | **36 months** | Knows gender |
 
-**Conflict on the social smile:** 2 months in Table 10.4, **6 weeks** in the age chart *(TPD4 p135)*, 3 months in the caption of Fig. 10.15 *(TPD4 p132)*; TOP has "beginning to smile" at 4 weeks and "smiles on social contact" at 8 weeks *(TOP p67)*."""
+**Answer: social smile at 6 to 8 weeks.** The books: 2 months in Table 10.4, **6 weeks** in the age chart *(TPD4 p135)*, 3 months in the caption of Fig. 10.15 *(TPD4 p132)*; TOP has "beginning to smile" at 4 weeks and "smiles on social contact" at 8 weeks *(TOP p67)*."""
             },
             {
                 "title": "5. How Social Behavior Develops",
@@ -369,7 +369,7 @@ By convention these neurodevelopmental "laws" or sequences are described as the 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the neonatal reflexes. Add a note on developmental red flags and their types.
 * **Short Notes (5 Marks each):** (a) Moro reflex; (b) Rooting and sucking reflexes; (c) Motor red flags; (d) Social and emotional red flags.
 * **Brief Answers (2 Marks each):** (1) Define neonatal reflex; (2) Babinski reflex; (3) Asymmetric tonic neck reflex; (4) Developmental red flag; (5) Galant reflex."""
@@ -400,7 +400,7 @@ By convention these neurodevelopmental "laws" or sequences are described as the 
 
 **Asymmetric tonic neck reflex:** arm and leg extend on the face side and flex on the opposite side, the **"fencer posture"** *(Fig. 10.2, TPD4 p128)*.
 
-**Conflict inside TPD4:** the Moro reflex disappears by **6 months** in the text *(p129)* and by **16 weeks** in the table *(p128)*."""
+**Answer:** the Moro reflex goes by **4 to 6 months**; beyond 6 months it is abnormal. The book: the Moro reflex disappears by **6 months** in the text *(p129)* and by **16 weeks** in the table *(p128)*."""
             },
             {
                 "title": "4. Motor Red Flags",
@@ -432,7 +432,7 @@ By convention these neurodevelopmental "laws" or sequences are described as the 
 | **18 months** | Lack of simple pretend play; lack of spoken language/gesture combinations |
 | **24 months** | Lack of two-word meaningful phrases (without imitating or repeating); **any age**: loss of previously acquired babbling, speech, or social skills |
 
-**Conflict inside TPD4:** lack of single words is a red flag at **15 months** in Table 10.7 and at **24 months** in Table 10.6."""
+**Answer:** no single words by **15 to 16 months** needs assessment. The book: lack of single words is a red flag at **15 months** in Table 10.7 and at **24 months** in Table 10.6."""
             },
             {
                 "title": "7. Assessment and Action",
@@ -523,7 +523,7 @@ By convention these neurodevelopmental "laws" or sequences are described as the 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the normal development of a child from birth to 5 years.
 * **Short Notes (5 Marks each):** (a) Milestones at 1 year; (b) Milestones at 3 years; (c) Criteria for a premature newborn; (d) Self-help skills.
 * **Brief Answers (2 Marks each):** (1) Cube tower by age; (2) Vocabulary at 2 years; (3) Parallel play; (4) Age of toilet training; (5) Age of skipping."""
@@ -745,7 +745,7 @@ By convention these neurodevelopmental "laws" or sequences are described as the 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the growth changes of the school period and puberty in boys and girls.
 * **Short Notes (5 Marks each):** (a) Events of puberty; (b) Prediction of adult height and weight; (c) Peak height velocity.
 * **Brief Answers (2 Marks each):** (1) Best index of nutrition; (2) Weight at 5 years; (3) Menarche and height spurt; (4) Voice change."""
@@ -800,7 +800,7 @@ By convention these neurodevelopmental "laws" or sequences are described as the 
 | **Adult height** | 2 x height at **8 years** | 2 x height at **7 1/2 years** | TOP Reference, p72 |
 | **Adult weight** | 5 x weight at **2 years** | 5 x weight at **1 1/2 years** | TOP p73 |
 
-**Worked example (extra, invented numbers):** a boy of 125 cm at 8 years: 2 x 125 = 250 cm, which is far too tall. The usual rule doubles the height at **2 years** for boys and about **1 1/2 years** for girls. TOP prints 8 and 7 1/2 years, so its height rule is a **probable misprint**: give the printed rule if asked for TOP, and state the 2-year rule as extra."""
+**Worked example (extra, invented numbers):** a boy of 125 cm at 8 years: 2 x 125 = 250 cm, which is far too tall. The usual rule doubles the height at **2 years** for boys and about **1 1/2 years** for girls. TOP prints 8 and 7 1/2 years, so its height rule is a **probable misprint**: **answer with the 2-year rule** (1 1/2 years for girls)."""
             },
             {
                 "title": "6. Weight at Different Ages",
@@ -854,7 +854,7 @@ By convention these neurodevelopmental "laws" or sequences are described as the 
             "When does the voice change? (Answer: 14 to 16 years [TOP p72].)",
             "How long is the sterile period after menarche? (Answer: 3 years [TOP p72].)",
             "How is adult weight predicted in boys? (Answer: 5 x weight at 2 years [TOP p73].)",
-            "What does TOP print for predicting adult height in boys? (Answer: 2 x height at 8 years, a probable misprint for 2 years [TOP p72].)",
+            "How is adult height predicted in boys? (Answer: 2 x height at 2 years; TOP prints 8 years, a misprint [TOP p72].)",
             "When is birth weight doubled? (Answer: 4 months [TOP p73].)",
             "What is the weight at 5 years? (Answer: 5 x birth weight [TOP p73].)",
             "What is the best index of nutrition and growth? (Answer: Body weight [TOP p73].)"

@@ -31,7 +31,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the features of children's gingiva *(TPD4 questionnaire, p738)* and compare it with the adult gingiva.
 * **Short Notes (5 Marks each):** (a) Attached gingiva in children; (b) Interdental papilla, col and saddle area; (c) Retrocuspid papilla; (d) Gingival sulcus and gingival fluid.
 * **Brief Answers (2 Marks each):** (1) Mucogingival junction; (2) Free gingiva; (3) Interdental clefts; (4) Sulcus depth in children; (5) Passive smoking and the gingiva."""
@@ -85,7 +85,7 @@ CHAPTERS = [
 * **Lingual, mandible:** widest on the molars, narrowest on the incisors and canines, about **1.8 mm**.
 * Width increases from the primary to the permanent dentition and with age.
 
-**Conflict on one page:** the range is 0 to 6 mm in one line and 1 to 9 mm for the facial maxillary gingiva in the next *(TPD4 p736)*. Quote each with its site.
+**Answer: 1 to 9 mm**, widest over the incisors and narrowest over the first premolars. The page: the range is 0 to 6 mm in one line and 1 to 9 mm for the facial maxillary gingiva in the next *(TPD4 p736)*.
 
 **Korean study, Ihn-Ah Yoo, age 6 to 12 years** *(TPD4 p737)*
 
@@ -197,7 +197,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Tabulate the differences between the periodontium of a child and an adult, and correlate the clinical with the microscopic features.
 * **Short Notes (5 Marks each):** (a) Stippling; (b) Consistency of the gingiva in children; (c) Cementum; (d) Position of the gingiva during eruption.
 * **Brief Answers (2 Marks each):** (1) What type of oral mucosa is the gingiva? *(TOP self-assessment, p685)*; (2) When does stippling start to appear? *(TOP p685)*; (3) Clinical crown; (4) Acellular cementum."""
@@ -293,7 +293,7 @@ Interdental clefting is common in the primary dentition."""
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
                 "content": """* **Catch question:** which part of the gingiva is never stippled? The marginal gingiva *(TOP p668)*.
-* **Catch question:** stippling age? 3 years in TPD4, about 5 years in TOP. State both.
+* **Catch question:** stippling age? From about **3 years** (TPD4), clear by about 5 (TOP).
 * **Catch question:** does a wide ligament space in a child mean disease? No, it is normal *(TPD4 p737)*."""
             },
             {

@@ -41,7 +41,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define conscious sedation, deep sedation and general anesthesia. Enumerate the indications and objectives of conscious sedation. (*TPD4 questionnaire, p287; TOP p174*)
 * **Short Notes (5 Marks each):** (a) ASA classification for patient selection (*TPD4 p287*); (b) Monitoring during sedation; (c) Instructions to parents before sedation; (d) Objectives of relative analgesia (*TOP p174*).
 * **Brief Answers (2 Marks each):** (1) SOAPME; (2) Fasting before sedation; (3) Discharge criteria; (4) Capnography; (5) Day care anesthesia.
@@ -220,7 +220,7 @@ Selection of patient - informed consent - instructions to parents - patient prep
 | Galeotti et al. | Inhalation conscious sedation is effective and safe **even in very young patients**; could reduce referrals to hospitals for general anesthesia (survey of 688 working sessions, *TPD4 p287*) |
 | Attri et al. | Safe and adequate sedative and analgesic medication makes painful and anxiety provoking situations tolerable |
 
-[NOTE] Galeotti's finding in very young patients differs from the chapter's own contraindications of nitrous oxide, "poor attenders and very young children" and precooperative children *(TPD4 p276)*. Give both with the page."""
+[NOTE] Galeotti's finding in very young patients differs from the chapter's own contraindications of nitrous oxide, "poor attenders and very young children" and precooperative children *(TPD4 p276)*. **Answer:** nitrous oxide needs a child who can cooperate and breathe through the nose."""
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
@@ -289,7 +289,7 @@ Selection of patient - informed consent - instructions to parents - patient prep
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Objective",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the various routes of conscious sedation in children with their advantages and limitations.
 * **Short Notes (5 Marks each):** (a) Oral sedation; (b) Intravenous sedation; (c) Intranasal sedation.
 * **Brief Answers (2 Marks each):** (1) IM injection sites in children; (2) Lytic cocktail; (3) Maximum dose of chloral hydrate; (4) Why is inhalation recommended?
@@ -406,7 +406,7 @@ Rectal, submucosal or subcutaneous routes are rarely used *(TOP p163)*."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Properties",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write about the importance of nitrous oxide in pediatric dentistry; describe the procedure of administration. (*TPD4 questionnaire, p287*)
 * **Short Notes (5 Marks each):** (a) Diffusion hypoxia (*TPD4 p287*); (b) Stages of relative analgesia (*TOP p174*); (c) Hazards of nitrous oxide; (d) Clinical signs of sedation.
 * **Brief Answers (2 Marks each):** (1) Ideal concentration; (2) Blood gas coefficient; (3) Roberts' triad; (4) Open mouth sign; (5) Scavenging.
@@ -611,7 +611,7 @@ At the end, nitrous oxide escapes into the alveoli so rapidly that the oxygen pr
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Classification",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the drugs used for conscious sedation. (*TPD4 questionnaire, p287*)
 * **Short Notes (5 Marks each):** (a) Midazolam sedation (*TPD4 p287*); (b) Ketamine (*TPD4 p287*); (c) Chloral hydrate; (d) Propofol.
 * **Brief Answers (2 Marks each):** (1) Dissociative anesthesia; (2) Stiff chest syndrome; (3) Angry Child Syndrome; (4) Milk of amnesia; (5) Dose of oral midazolam.
@@ -804,7 +804,7 @@ At the end, nitrous oxide escapes into the alveoli so rapidly that the oxygen pr
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Reversal Agents",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the complications of sedation? Describe their management. (*TPD4 questionnaire, p287*)
 * **Short Notes (5 Marks each):** (a) Reversal agents for benzodiazepines and opioids (*TPD4 p287*); (b) Airway obstruction during sedation; (c) Aspiration.
 * **Brief Answers (2 Marks each):** (1) Flumazenil; (2) Naloxone; (3) Hypercarbia; (4) Resedation.
@@ -913,7 +913,7 @@ Keep flumazenil immediately available whenever a benzodiazepine is used *(TPD4 p
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Indications",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the indications for general anesthesia in children. Describe preanesthetic evaluation and premedication. (*TOP p174*)
 * **Short Notes (5 Marks each):** (a) Drugs used for premedication (*TPD4 p287; TOP p174*); (b) Pediatric considerations for general anesthesia (*TOP p174*); (c) Day care anesthesia; (d) Conscious sedation versus general anesthesia.
 * **Brief Answers (2 Marks each):** (1) Absolute contraindications of thiopental (*TOP p174*); (2) STATICS; (3) Preoxygenation; (4) NPO instructions; (5) Mallampati classification.

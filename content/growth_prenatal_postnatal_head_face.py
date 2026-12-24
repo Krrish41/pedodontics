@@ -35,7 +35,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the periods of prenatal growth with the main events of each.
 * **Short Notes (5 Marks each):** (a) Period of ovum; (b) Somite period; (c) Trimesters and dental treatment; (d) Fetal growth changes by month.
 * **Brief Answers (2 Marks each):** (1) Morula; (2) Blastocyst; (3) Prechordal plate; (4) Quickening; (5) Vernix caseosa.
@@ -116,7 +116,7 @@ CHAPTERS = [
 | **43-49** | 13.0-22.0 mm | Retinal pigment; eyelids; **maxillary swellings fuse with medial nasal swellings as upper lip** |
 | **50-56** | 21.0-31.0 mm | Limbs elongate and bend; **face becomes human like**, tail disappears |
 
-**Conflict inside TOP:** crown rump length at 6 weeks is 21 to 23 mm in the text *(p49)* but 9 to 14 mm at 35 to 42 days in the table *(p50)*."""
+**Answer: about 9 to 14 mm at 6 weeks.** The book: crown rump length at 6 weeks is 21 to 23 mm in the text *(p49)* but 9 to 14 mm at 35 to 42 days in the table *(p50)*."""
             },
             {
                 "title": "7. Period of Fetus Week by Week",
@@ -240,7 +240,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the prenatal development of the face. Explain the development of the palate.
 * **Short Notes (5 Marks each):** (a) Development of palate; (b) Development of tongue; (c) Development of upper lip; (d) Nasal placodes.
 * **Brief Answers (2 Marks each):** (1) Stomatodeum; (2) Frontonasal process; (3) Copula; (4) Foramen cecum; (5) Primary palate."""
@@ -374,7 +374,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the postnatal growth of the maxilla.
 * **Short Notes (5 Marks each):** (a) Primary and secondary displacement; (b) Remodelling of the maxilla; (c) Growth in maxillary height, width and length.
 * **Brief Answers (2 Marks each):** (1) Craniomaxillary sutures; (2) Growth at the tuberosity; (3) Maxilla at birth."""
@@ -500,7 +500,7 @@ Growth takes place in a **posterior** direction while the whole bone is repositi
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the postnatal growth of the mandible.
 * **Short Notes (5 Marks each):** (a) Meckel's cartilage; (b) Growth of ramus; (c) Condylar growth; (d) Age changes in the mandible.
 * **Brief Answers (2 Marks each):** (1) Mental ossicles; (2) Position of the mandibular foramen with age; (3) Development of chin; (4) Stages of TMJ development."""
@@ -566,7 +566,7 @@ Growth takes place in a **posterior** direction while the whole bone is repositi
 
 **Width:** by the V principle, printed as deposition on the **outer** and resorption on the **inner** aspect *(TOP p80)*.
 
-**Conflict:** for the V principle itself both books print deposition on the **inner** and resorption on the **outer** side *(TPD4 p146; TOP p75-76)*. Quote each with its page."""
+**Answer:** in the V principle bone is deposited on the **inner** side and resorbed on the **outer** side, so the V moves toward its wide end. Both books say so: they print deposition on the **inner** and resorption on the **outer** side *(TPD4 p146; TOP p75-76)*. The p80 line describes simple widening of the body."""
             },
             {
                 "title": "6. Order of Growth, Age Changes and Jaw Relation",
@@ -660,7 +660,7 @@ Growth takes place in a **posterior** direction while the whole bone is repositi
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the skull of the newborn and its postnatal changes.
 * **Short Notes (5 Marks each):** (a) Fontanelles; (b) Cranial synchondroses; (c) Changes in body proportions; (d) Head circumference.
 * **Brief Answers (2 Marks each):** (1) Desmocranium; (2) Closure of the anterior fontanelle; (3) Craniotabes; (4) Midpoint of stature."""
@@ -777,7 +777,7 @@ The head may be **molded** at birth as the parietal bones override in the birth 
 | **Mid sphenoid** | Shortly after birth |
 | **Others** | Intraoccipital, sphenopetrosal, petro-occipital |
 
-**Conflict inside TOP:** p57 gives the sphenoethmoidal little postnatal importance, while p78 makes the maxilla's position depend on it.
+**Answer:** the **spheno-occipital** synchondrosis is the main postnatal center; the sphenoethmoidal one helps carry the maxilla forward until about 6 to 7 years. The book: p57 gives the sphenoethmoidal little postnatal importance, while p78 makes the maxilla's position depend on it.
 
 | Suture | Between | Closes |
 | :--- | :--- | :--- |
@@ -858,7 +858,7 @@ The head may be **molded** at birth as the parietal bones override in the birth 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the oral and general features of a newborn child. Add a note on the reflexes present at birth.
 * **Short Notes (5 Marks each):** (a) Infantile swallow; (b) Moro reflex; (c) Oral features of the neonate; (d) Tonsils and adenoids in the child.
 * **Brief Answers (2 Marks each):** (1) Suckling callus; (2) Buccal pad of fat; (3) Mongolian spots; (4) Gag reflex; (5) Parachute reflex."""

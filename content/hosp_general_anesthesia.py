@@ -37,7 +37,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define general anesthesia and give its indications, contraindications and goals (questionnaire item 2, *TPD4 Reference, p882*).
 * **Short Notes (5 Marks each):** (a) What is preanesthetic medication? (item 1); (b) Properties of an ideal anesthetic; (c) History of general anesthesia.
 * **Brief Answers (2 Marks each):** (1) Four cardinal features; (2) Two contraindications; (3) Atropine in premedication; (4) Who first used ether? (5) Use of H2 blockers before anesthesia.
@@ -205,7 +205,7 @@ GA is sometimes necessary to provide quality dental care for the child. Dependin
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain in detail the procedure for general anesthesia (questionnaire item 3, *TPD4 Reference, p882*).
 * **Short Notes (5 Marks each):** (a) Consent for general anesthesia; (b) Monitoring during general anesthesia; (c) Discharge advice to parents; (d) Care pathway for a child who needs extractions under GA.
 * **Brief Answers (2 Marks each):** (1) Minimum number of persons; (2) What is EUA? (3) Four parameters monitored; (4) When may fluids be given? (5) What is 4-handed dentistry used for here?
@@ -379,7 +379,7 @@ The procedure follows the **American Dental Association, October 2012** guidelin
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Principle",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) What are the stages of anesthesia? (questionnaire item 4, *TPD4 Reference, p882*); (b) Describe the complications of general anesthesia (item 6); (c) Planes of surgical anesthesia.
 * **Brief Answers (2 Marks each):** (1) Guedel; (2) Stage of delirium; (3) Sign that plane 1 has ended; (4) Medullary paralysis; (5) Acid pneumonitis.
 
@@ -503,7 +503,7 @@ The procedure follows the **American Dental Association, October 2012** guidelin
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Classification",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write a note on drugs used for general anesthesia (questionnaire item 5, *TPD4 Reference, p882*).
 * **Short Notes (5 Marks each):** (a) Propofol; (b) Ketamine and dissociative anesthesia; (c) Thiopentone sodium; (d) Clinical signs during nitrous oxide sedation; (e) Halothane.
 * **Brief Answers (2 Marks each):** (1) MAC of nitrous oxide; (2) Inducing agents; (3) Dose of propofol; (4) Why is recovery from thiopentone quick? (5) Desflurane vaporizer.

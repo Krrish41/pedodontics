@@ -81,7 +81,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define model analysis and enumerate the mixed dentition analysis (*TPD4 questionnaire, p445*). Describe any one arch width index.
 * **Short Notes (5 Marks each):** (a) Pont's index; (b) Korkhaus analysis; (c) Linder Harth index.
 * **Brief Answers (2 Marks each):** (1) Sum of incisors; (2) Measured premolar value; (3) Orthometer; (4) Drawbacks of Pont's index."""
@@ -223,7 +223,7 @@ SI = **32 mm**, MPV = **36 mm**, MMV = **46 mm**.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is Carey's analysis? (*TPD4 questionnaire, p445*) Add the treatment plan by discrepancy and a worked example.
 * **Short Notes (5 Marks each):** (a) Arch perimeter analysis; (b) Ashley Howe's analysis.
 * **Brief Answers (2 Marks each):** (1) Arch length discrepancy; (2) PMBAW; (3) Which premolar is extracted at 4 mm?; (4) Canine fossa."""
@@ -351,7 +351,7 @@ Tooth material more than space: **crowding**. Less: **spacing**.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Write a note on Bolton's analysis (*TPD4 questionnaire, p445*); (b) Peck and Peck index; (c) Sanin-Savara analysis.
 * **Brief Answers (2 Marks each):** (1) Overall ratio; (2) Anterior ratio; (3) When is proximal stripping of lower incisors indicated?; (4) Boley gauge."""
             },
@@ -482,7 +482,7 @@ Tooth material more than space: **crowding**. Less: **spacing**.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Huckaba model analysis (*TPD4 questionnaire, p445*). Compare radiographic with non-radiographic methods.
 * **Short Notes (5 Marks each):** (a) Tanaka-Johnston analysis; (b) Hixon and Oldfather's method; (c) Nance Carey's analysis; (d) Boston University approach; (e) Digital dental model analysis.
 * **Brief Answers (2 Marks each):** (1) Radiographic enlargement; (2) Values 10.5 and 11.0; (3) Limitation of Tanaka-Johnston; (4) Huckaba formula; (5) Formula of the Boston University approach."""
@@ -591,7 +591,7 @@ The chart is not printed in TPD4 Reference. It is in TOP *(TOP Reference, p395)*
 * **Catch question:** per arch or per quadrant? **Quadrant** *(TPD4 p444)*.
 * **Catch question:** which method suits all ethnic groups? **Huckaba** *(TPD4 p441)*.
 * **Catch question:** analysis before any permanent tooth erupts? **Boston University** approach *(TPD4 p444)*.
-* **Conflict:** most reliable: **Moyers** *(TPD4 p444)*; most accurate: **Hixon and Oldfather** *(TOP p395)*."""
+* **Answer:** **Moyers** is the most used and needs no radiographs; **Hixon and Oldfather** is the most accurate. The books: most reliable: **Moyers** *(TPD4 p444)*; most accurate: **Hixon and Oldfather** *(TOP p395)*."""
             },
             {
                 "title": "10. Must-Draw Diagram: Huckaba, Tanaka-Johnston and Boston University",
@@ -650,7 +650,7 @@ The chart is not printed in TPD4 Reference. It is in TOP *(TOP Reference, p395)*
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Moyer's mixed dentition analysis (*TPD4 questionnaire, p445*) with a worked example.
 * **Short Notes (5 Marks each):** (a) Advantages of Moyer's analysis; (b) Moyer's probability chart.
 * **Brief Answers (2 Marks each):** (1) Why the 75 percent level?; (2) Why are mandibular incisors used?; (3) Range of error in Moyer's analysis; (4) Inference."""
@@ -791,7 +791,7 @@ Both lower sides together: a deficit of **2.8 mm**."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Total space analysis; (b) Anterior area in total space analysis; (c) Estimated increase in the posterior area.
 * **Brief Answers (2 Marks each):** (1) Three areas; (2) Z angle; (3) Wheeler's method; (4) Curve of occlusion."""
             },

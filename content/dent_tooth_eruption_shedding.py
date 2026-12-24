@@ -34,7 +34,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the evolution of the human dentition and the stages of development of a tooth.
 * **Short Notes (5 Marks each):** (a) Stages of tooth evolution; (b) Nolla's stages; (c) Theories of origin of teeth.
 * **Brief Answers (2 Marks each):** (1) Define dentition; (2) Thecodont; (3) Diphyodont; (4) Dental formula of man; (5) Parts of a tooth germ."""
@@ -136,7 +136,7 @@ From reptile to mammal the dentition went from **polyphyodont to diphyodont**, a
 
 **Timing of initiation, as printed** *(TOP p95)*: deciduous teeth, 5th month in utero; permanent teeth, 6th month; accessional teeth, from the 4th month in utero to 4 to 5 years.
 
-**Internal conflict in TOP:** the same page puts the deciduous buds about two weeks after the 4th week, and the permanent buds in the 4th and 5th intrauterine months. The "5th month" for deciduous initiation is therefore a probable misprint.
+**Answer:** deciduous teeth start at **6 weeks** in utero, permanent successors from the **5th month**. The books: the same page puts the deciduous buds about two weeks after the 4th week, and the permanent buds in the 4th and 5th intrauterine months. The "5th month" for deciduous initiation is therefore a probable misprint.
 
 **Tooth germ: three parts** *(TOP p95)*
 
@@ -224,7 +224,7 @@ From reptile to mammal the dentition went from **polyphyodont to diphyodont**, a
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define eruption. Explain the pattern of tooth movements and discuss the changes that take place in the tissues during eruption of a tooth (*TPD4 questionnaire, p187*).
 * **Short Notes (5 Marks each):** (a) Anatomic stages of tooth eruption (*TPD4 questionnaire, p187*); (b) Gubernacular cord; (c) Posteruptive tooth movement.
 * **Brief Answers (2 Marks each):** (1) Define eruption; (2) Eccentric movement; (3) Bony ladder; (4) Mesial drift; (5) Continuously invested teeth."""
@@ -364,7 +364,7 @@ In function, teeth erupt at the **same rate as vertical growth of the jaws**, un
                 "content": """* **Catch question:** when does eruption begin? With the **onset of root formation**, not with emergence *(TPD4 p177)*.
 * **Catch question:** which stage of Noyes and Schour is clinical eruption? **Stage III** *(TPD4 p178)*.
 * **Catch question:** what is seen on the mesial wall in mesial drift? **Resorption** *(TPD4 p180)*.
-* **Conflict:** root completion after eruption is 1 to 1.5 years (deciduous) and 2 to 3 years (permanent) in TPD4 *(p180)*; 1 year and 3 years in TOP *(p98)*."""
+* **Answer:** **1 to 1.5 years** for primary and **2 to 3 years** for permanent teeth. The books: root completion after eruption is 1 to 1.5 years (deciduous) and 2 to 3 years (permanent) in TPD4 *(p180)*; 1 year and 3 years in TOP *(p98)*."""
             },
             {
                 "title": "12. Must-Draw Diagram: Path of an Erupting Tooth",
@@ -419,7 +419,7 @@ In function, teeth erupt at the **same rate as vertical growth of the jaws**, un
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the theories of tooth eruption with special reference to periodontal traction and bony remodeling theory (*TPD4 questionnaire, p187*).
 * **Short Notes (5 Marks each):** (a) Bony remodeling theory; (b) Periodontal ligament contraction theory; (c) Eruption rhythm and its clinical significance.
 * **Brief Answers (2 Marks each):** (1) Evidence against the root elongation theory; (2) Role of the dental follicle; (3) Foreign body theory; (4) Vascularity theory."""
@@ -579,7 +579,7 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is the mechanism of shedding of the primary teeth? Describe the pattern of resorption of anterior and posterior teeth (*TPD4 questionnaire, p187*).
 * **Short Notes (5 Marks each):** (a) Exfoliation (*TOP self-assessment, p103*); (b) Retained deciduous teeth; (c) Remnants of deciduous teeth.
 * **Brief Answers (2 Marks each):** (1) Define shedding; (2) Howship's lacunae; (3) RANK; (4) Why two dentitions are needed."""
@@ -708,7 +708,7 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define chronology. Write the chronology of the deciduous and permanent dentition (*TPD4 questionnaire, p187; TOP self-assessment, p103*).
 * **Short Notes (5 Marks each):** (a) Chronology of eruption of primary teeth; (b) Eruption of deciduous teeth in Indian children, with the Guna Shekhar study; (c) Mineralization of the permanent teeth.
 * **Brief Answers (2 Marks each):** (1) At what age is the maximum number of teeth present (*TOP p103*)?; (2) First permanent tooth to erupt; (3) First primary tooth to erupt; (4) Calcification of the first permanent molar."""
@@ -897,7 +897,7 @@ Mean age in months, with the standard deviation in brackets.
 * Eruption begins on completion of the crown and/or the beginning of the root; at clinical eruption the root is about **three quarters** formed."""
             },
             {
-                "title": "10. Conflicts between the Books",
+                "title": "10. Where the Books Differ: The Answer to Give",
                 "content": """| Item | TPD4 Reference | TOP Reference |
 | :--- | :--- | :--- |
 | Primary crown completed, upper central | 4 months *(p183)* | 1 1/2 months *(p734)* |
@@ -910,7 +910,9 @@ Mean age in months, with the standard deviation in brackets.
 | Upper third molar erupts | 17-24 years | 17-21 years |
 | Lower first premolar erupts | 10-11 years | 10-12 years |
 | Start of primary eruption | Average 7 1/2 months *(p183)*, though its table gives 6 months for the lower central *(p183)* | Fifth or sixth month *(p100)* |
-| End of primary eruption | About 29 months *(p183)*, though its table gives 24 months for the last tooth *(p183)* | 24 months (6a), 29 months (6b) |"""
+| End of primary eruption | About 29 months *(p183)*, though its table gives 24 months for the last tooth *(p183)* | 24 months (6a), 29 months (6b) |
+
+**Answers to give:** primary crowns by the **TOP** figures, which follow the widely used Lunt and Law table (extra); lower primary canine root **3 1/4 years**, first molar root **2 1/4 years**; second permanent molar **12-13 years**, third molar **17-21 years**, lower first premolar **10-12 years**; primary eruption from about **6 to 7 months** to **24 to 30 months**."""
             },
             {
                 "title": "11. High-Yield Viva Pearls & Rapid Review",
@@ -977,7 +979,7 @@ Mean age in months, with the standard deviation in brackets.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What do you understand by dental age and how will you assess it (*TOP self-assessment, p103*)? Add the factors affecting development of the dentition.
 * **Short Notes (5 Marks each):** (a) Causes of delayed eruption (*TOP self-assessment, p103*); (b) Methods of estimating dental age.
 * **Brief Answers (2 Marks each):** (1) Teeth used for dental age before 9 years; (2) Syndrome with accelerated eruption; (3) Four systemic causes of delayed eruption."""

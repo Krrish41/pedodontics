@@ -45,7 +45,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the distribution of fluoride in the environment (*TPD4 questionnaire, p374*) and describe the metabolism of fluoride (*TPD4 questionnaire, p374*).
 * **Short Notes (5 Marks each):** (a) Absorption and excretion of fluoride; (b) Sources of fluoride (*TOP self-assessment, p272*); (c) Endemic fluoride areas in India (*TOP p273*).
 * **Brief Answers (2 Marks each):** (1) What is fluoride? (*TOP p272*); (2) Plasma half-life of fluoride (*TOP p272*); (3) Lake Nakuru; (4) Fluoride content of cementum; (5) Best index of fluoride intake."""
@@ -88,7 +88,7 @@ Enters the air by **volcanic action** and by wind lifting soil and water; return
 | Soil: 500 ppm | Animal feed | Sea water: 15-18 mg | Ground lofty mountains |
 | Volcano | - | Rain water | - |
 
-**Conflict kept:** sea water is 0.8-1.4 mg/L in TPD4 and 15-18 mg in TOP (no volume printed)."""
+**Answer: about 1 mg/L** (0.8-1.4). The books: sea water is 0.8-1.4 mg/L in TPD4 and 15-18 mg in TOP (no volume printed)."""
             },
             {
                 "title": "4. Fluorosis Belts: India and the World",
@@ -137,7 +137,7 @@ Mexico, Argentina, Algeria, Libya, Morocco, Egypt, Senegal, Palestine, Jordan, S
 
 **Tea leaves** hold **82-371 ppm** in the facts file, after Wei et al. 1989 *(TPD4 p351)*.
 
-**Print conflicts kept:** coconut water is "negligible" in the facts file *(p351)* and 0.508 in the table *(p352)*. Tea is 56.640 ppm in the table *(p352)*, but the summary prints "56,640 ppm" for tea leaves *(p373)*; a slip for the decimal point is likely *(extra)*."""
+**Answers:** coconut water is low, about 0.5 ppm; tea is **56.64 ppm**. The book: coconut water is "negligible" in the facts file *(p351)* and 0.508 in the table *(p352)*. Tea is 56.640 ppm in the table *(p352)*, but the summary prints "56,640 ppm" for tea leaves *(p373)*; a slip for the decimal point is likely *(extra)*."""
             },
             {
                 "title": "6. Fluoride Content of Foods: TOP Reference",
@@ -306,7 +306,7 @@ Depends on the physical form of the dose, food in the stomach, gastric pH, gastr
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give a brief description of the history of fluoride (*TPD4 questionnaire, p374*) with the milestone studies of water fluoridation (*TOP self-assessment, p273*).
 * **Short Notes (5 Marks each):** (a) What is the Shoe Leather Survey? (*TPD4 p374*); (b) Grand Rapids-Muskegon study; (c) Tiel-Culemborg study.
 * **Brief Answers (2 Marks each):** (1) Colorado stains (*TOP p272*); (2) Mottling (*TOP p272*); (3) Who was HV Churchill? (*TOP p272*); (4) McKay and Martin (*TOP p272*); (5) Denti di chiaie."""
@@ -463,7 +463,7 @@ In December **1942** the US Public Health Service began the study in Grand Rapid
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the mechanism of action of fluoride (*TPD4 questionnaire, p374*).
 * **Short Notes (5 Marks each):** (a) Void theory; (b) Structure of hydroxyapatite; (c) How does fluoride bring about remineralization of incipient caries? (*TOP self-assessment, p272*); (d) Role of low fluoride.
 * **Brief Answers (2 Marks each):** (1) Antienzymatic action of topical fluoride (*TOP p272*); (2) Unit cell; (3) White spot; (4) Why HF enters bacteria; (5) Fluorapatite versus hydroxyapatite."""
@@ -622,7 +622,7 @@ Crystals are arranged in rods with **structural imperfections** and inclusions o
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write a note on water fluoridation (*TPD4 questionnaire, p374*). Add its history, compounds, equipment, optimum level, advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Discuss school water fluoridation (*TPD4 p374*); (b) What is the Galagan and Vermillion formula? (*TPD4 p374*); (c) Why is water fluoridation not effective in India? (*TOP self-assessment, p273*).
 * **Brief Answers (2 Marks each):** (1) Define fluoridation and defluoridation (*TOP p273*); (2) Optimum level of fluoride (*TOP p273*); (3) Halo effect; (4) Venturi system; (5) Saturator system."""
@@ -790,7 +790,7 @@ Crystals are arranged in rods with **structural imperfections** and inclusions o
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Name the modes of administration of fluorides (*TOP self-assessment, p272*). Discuss systemic fluorides other than water fluoridation.
 * **Short Notes (5 Marks each):** (a) Why is salt fluoridation a viable method? (*TOP p273*); (b) Milk fluoridation and its feasibility in India; (c) Dietary fluoride supplement schedule; (d) Prenatal fluoride.
 * **Brief Answers (2 Marks each):** (1) Who introduced milk and salt fluoridation? (*TOP p273*); (2) Fluoride drops (*TOP p273*); (3) Fluoride tablets (*TOP p273*); (4) Daily dose of fluoride tablets (*TOP p273*)."""
@@ -863,8 +863,8 @@ Crystals are arranged in rods with **structural imperfections** and inclusions o
 
 *Source: TPD4 p360; the same table is in the AAPD Guideline (Fluoride Therapy p2).*
 
-**Conflict kept:** TOP Table 6.16 (revised 1999, *p260*) prints **None** in the 0.3-0.6 ppm column at **every** age.
-**Conflict kept:** TPD4 text says the American Academy of Pediatrics allows supplements from **2 weeks after birth** to 16 years *(p360)*; the schedule beside it gives none before 6 months.
+**Answer: 0.25 mg at 3-6 years and 0.50 mg at 6-16 years** in this column, as in TPD4. TOP Table 6.16 (revised 1999, *p260*) prints **None** in the 0.3-0.6 ppm column at **every** age.
+**Answer: start at 6 months.** TPD4 text says the American Academy of Pediatrics allows supplements from **2 weeks after birth** to 16 years *(p360)*; the schedule beside it gives none before 6 months.
 
 ### Rules
 * No more than **1 mg** a day from supplements and water together *(TPD4 p360)*. **Ripa:** full or half strength by age and water fluoride *(TPD4 p360)*.
@@ -949,7 +949,7 @@ Crystals are arranged in rods with **structural imperfections** and inclusions o
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are topical fluorides? Write a note on Knutson's technique (*TPD4 questionnaire, p374*). Compare NaF, SnF2 and APF.
 * **Short Notes (5 Marks each):** (a) APF (*TPD4 p374*); (b) Choking off mechanism (*TPD4 p374; TOP self-assessment, p272*); (c) Technique of stannous fluoride application (*TOP p272*); (d) APF gel versus solution (*TOP p272*).
 * **Brief Answers (2 Marks each):** (1) Preparation of 2 percent NaF (*TOP p272*); (2) DCPD (*TOP p272*); (3) Thixotropic property (*TOP p272*); (4) Products of SnF2 application (*TOP p272*); (5) Frequency of 8 percent SnF2 (*TOP p272*)."""
@@ -1064,7 +1064,7 @@ TOP seats upper and lower trays **together** and has the patient bite down tight
 | **Solution** *(TOP p264)* | Uptake much faster than NaF, **50 percent more effective**; cheap; stable in an **opaque plastic** bottle | Wet for 4 minutes; acidic, sour and bitter, needs suction |
 | **Gel** *(TOP p264)* | Flavored; constant contact, no reapplication; can be self-applied; thixotropic; more caries reduction than solution | Irritates inflamed gingiva and open lesions: **restore carious teeth first** |
 
-**Print conflict kept:** taste is acceptable *(TPD4 p363)* yet sour and bitter *(TPD4 p362; TOP p264)*."""
+**Answer:** the plain solution is acidic and sour; flavored gels taste acceptable. The books: taste is acceptable *(TPD4 p363)* yet sour and bitter *(TPD4 p362; TOP p264)*."""
             },
             {
                 "title": "6. AAPD Guideline on Professional Topical Fluoride",
@@ -1153,7 +1153,7 @@ TOP seats upper and lower trays **together** and has the patient bite down tight
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are fluoride varnishes? (*TPD4 questionnaire, p374*) Describe their composition, technique, mechanism and safety.
 * **Short Notes (5 Marks each):** (a) Technique of application of Duraphat, Fluor Protector and Bifluoride 12 (*TOP self-assessment, p272*); (b) Advantages of varnish (*TOP p272*); (c) Silver diamine fluoride; (d) Iontophoresis.
 * **Brief Answers (2 Marks each):** (1) Commonly used varnishes (*TOP p272*); (2) Composition of varnishes (*TOP p272*); (3) Fluoride foam; (4) Fluoride in amalgam; (5) Epoxylite 9070."""
@@ -1367,7 +1367,7 @@ Peak plasma fluoride **60 to 120**, within **2 hours** (unit printed mg/mL; ng/m
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe self-applied topical fluorides. What are the recent advancements in intraoral fluoride? (*TPD4 questionnaire, p374*)
 * **Short Notes (5 Marks each):** (a) Mechanism of action of sodium monofluorophosphate (*TOP self-assessment, p272*); (b) Recommendations for fluoride tooth paste in children (*TOP p272*); (c) Slow-release fluoride devices; (d) Fluoride mouth rinses (*TOP p272*).
 * **Brief Answers (2 Marks each):** (1) Copolymer membrane device; (2) Eudragit RS100; (3) Fluoride floss; (4) Pea-sized paste."""
@@ -1410,7 +1410,7 @@ ADA-accepted pastes: **1,000 to 1,500 ppm**, NaF or MFP, none with SnF2 *(TOP p2
 
 Twice daily, **supervised**, starting with the **first tooth**; keep rinsing to a minimum.
 
-**Conflict kept:** the textbooks withhold fluoride paste below 4 years; the newer AAPD Guideline starts it at the first tooth, in a tiny amount. In a viva, give the textbook table first and then the current guideline.
+**Answer: start at the first tooth with a smear**, then a pea size from 3 years. The textbooks withhold fluoride paste below 4 years; the newer AAPD Guideline starts it at the first tooth, in a tiny amount.
 
 ### Precautions
 * Supervise preschool children; pea size up to **6 years** *(TOP p266)*.
@@ -1542,7 +1542,7 @@ Twice daily, **supervised**, starting with the **first tooth**; keep rinsing to 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** (a) Discuss acute toxicity with its clinical features and management (*TPD4 questionnaire, p374*); (b) Explain dental fluorosis (*TPD4 p374*).
 * **Short Notes (5 Marks each):** (a) Fluorosis indices (*TPD4 p374*); (b) Emergency treatment of acute fluoride toxicity (*TOP self-assessment, p273*); (c) Skeletal fluorosis.
 * **Brief Answers (2 Marks each):** (1) CLD and STD (*TOP p273*); (2) Probably toxic dose; (3) Two types of fluoride toxicity (*TOP p273*); (4) Snow cap phenomenon; (5) Echinocytes."""
@@ -1567,7 +1567,7 @@ Twice daily, **supervised**, starting with the **first tooth**; keep rinsing to 
 | **Toxic** | **16-32 mg** | AAPD: **probably toxic dose 5 mg/kg** *(Fluoride Therapy p4)* |
 | **Lethal** | **32-64 mg** | TOP: **certainly lethal dose** 32-64 mg F/kg, or **5-10 g NaF** *(p270)*; text gives 35-70 mg F/kg, 1.0-2.0 g NaF for a 15 kg child *(p268)*. AAPD: **15 mg/kg** likely fatal for a small child |
 
-**Conflict kept:** the TPD4 "safe" range is above the AAPD probably toxic dose. TPD4 itself starts hospital care at **5 mg/kg** *(p367)*. In an emergency, act on 5 mg/kg.
+**Answer: act on 5 mg/kg**, the probably toxic dose. The TPD4 "safe" range is above the AAPD probably toxic dose. TPD4 itself starts hospital care at **5 mg/kg** *(p367)*.
 
 ### CLD and STD by age (Table 6.23b) *(TOP p270; read from page image)*
 | Age (years) | Weight (lb) | CLD (mg) | STD (mg) |
@@ -1806,7 +1806,7 @@ Parental supervision; a small amount of paste; low-fluoride products; teach chil
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss defluoridation with special reference to the Nalgonda technique (*TPD4 questionnaire, p374*).
 * **Short Notes (5 Marks each):** (a) Nalgonda technique (*TOP self-assessment, p273*); (b) Anion and cation exchange resins (*TOP p273*); (c) Bone char; (d) Prasanti technology.
 * **Brief Answers (2 Marks each):** (1) Define defluoridation (*TOP p273*); (2) Name the defluoridation methods (*TOP p273*); (3) Defluoron-2; (4) Role of bleaching powder; (5) Two bucket technique."""
@@ -1969,7 +1969,7 @@ Three chemicals in sequence: **sodium aluminate or lime, bleaching powder, filte
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss newer methods of caries prevention.
 * **Short Notes (5 Marks each):** (a) Caries vaccine: routes of administration; (b) Passive immunization; (c) Replacement therapy; (d) Chewing gums in caries prevention.
 * **Brief Answers (2 Marks each):** (1) Define vaccine; (2) Self assembling polypeptides; (3) Microdentistry; (4) Teledentistry; (5) Transgenic plants.

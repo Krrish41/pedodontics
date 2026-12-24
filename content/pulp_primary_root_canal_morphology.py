@@ -31,7 +31,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the endodontic morphology of deciduous dentition (*TPD4 questionnaire, p656*).
 * **Short Notes (5 Marks each):** (a) What are the features of deciduous pulp cavity (*TPD4 questionnaire, p656*); (b) Pulp morphology of deciduous incisors; (c) Pulp morphology of the deciduous canine.
 * **Brief Answers (2 Marks each):** (1) When are primary roots completed?; (2) Why is the primary pulp chamber relatively larger?; (3) Shape of the incisor pulp chamber; (4) Longest primary root canal; (5) Mandibular central versus lateral incisor."""
@@ -210,7 +210,7 @@ The figures print numbers beside the outer surface and inside the dentin. **The 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the pulp morphology of deciduous molars and its clinical significance.
 * **Short Notes (5 Marks each):** (a) Root canals of primary molars; (b) Pulp morphology of the maxillary first primary molar; (c) Pulp morphology of the mandibular second primary molar.
 * **Brief Answers (2 Marks each):** (1) Eastman burs; (2) Why is furcal perforation common?; (3) Number of pulp horns in each primary molar; (4) Ribbon-shaped canals; (5) Workers who described canal variations."""

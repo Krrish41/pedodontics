@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify bite marks. Describe the mechanisms and the factors that influence them *(TPD4 questionnaire, p999)*.
 * **Short Notes (5 Marks each):** (a) Factors influencing bite marks *(TPD4 p999; TOP self-assessment, p723)*; (b) Bite mechanisms; (c) Bite marks in child abuse; (d) Classification by etiological factors *(TOP p723)*.
 * **Brief Answers (2 Marks each):** (1) Define bite, tooth and arch marks *(TOP p723)*; (2) Amorous bite mark *(TOP p723)*; (3) Suck mark; (4) Tooth scrape; (5) Sorup."""
@@ -196,7 +196,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the analysis of bite marks *(TPD4 questionnaire, p999)*.
 * **Short Notes (5 Marks each):** (a) Human bite marks *(TPD4 p999)*; (b) ABFO guidelines; (c) Human versus animal bite; (d) Recent advances in bite mark analysis.
 * **Brief Answers (2 Marks each):** (1) Class and individual characteristics; (2) ABFO scale number 2; (3) Alternate light imaging; (4) Epiluminescence microscopy; (5) Furness."""
@@ -349,7 +349,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is the role of the dentist in forensics? Explain dental identification *(TPD4 questionnaire, p999)*.
 * **Short Notes (5 Marks each):** (a) DNA fingerprinting *(TOP self-assessment, p727)*; (b) Cheiloscopy *(TOP p723)*; (c) Determination of sex; (d) Dental team in mass fatality incidents.
 * **Brief Answers (2 Marks each):** (1) CAPMI; (2) Secretors; (3) Loci used in DNA fingerprinting *(TOP p727)*; (4) Barr body; (5) Sources of dental DNA."""
@@ -489,7 +489,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the methods of dental age assessment in children.
 * **Short Notes (5 Marks each):** (a) Importance of age determination in forensic pedodontics *(TOP self-assessment, p727)*; (b) Gravimetric method and its indications *(TOP p727)*; (c) Neonatal line in age estimation; (d) Age estimation after dental maturity.
 * **Brief Answers (2 Marks each):** (1) Basis of the Townsend and Hammel method *(TOP p727)*; (2) Gustafson's method; (3) Rate of dentin formation; (4) Why are third molars not used? (5) Mornstad's method."""

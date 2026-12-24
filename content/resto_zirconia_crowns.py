@@ -32,7 +32,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are preformed zirconia crowns? Describe their properties, indications, contraindications and the systems available.
 * **Short Notes (5 Marks each):** (a) Pre-formed zirconia crowns in pediatric dentistry (*TPD4 questionnaire, p1039*); (b) Indications and contraindications of zirconia crowns (*TPD4 questionnaire, p1039*); (c) Properties of zirconia.
 * **Brief Answers (2 Marks each):** (1) Ceramic steel; (2) Zir-Lock Ultra; (3) NuSmile Try-In crown; (4) Kids-e-Crown; (5) Mid-size Kinder Krowns."""
@@ -203,7 +203,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write in detail the preparation technique for pre-formed zirconia crowns in pediatric dentistry (*TPD4 questionnaire, p1039*).
 * **Short Notes (5 Marks each):** (a) Cementation of zirconia crowns; (b) Advantages and disadvantages of zirconia crowns; (c) Modifying a zirconia crown.
 * **Brief Answers (2 Marks each):** (1) Passive fit; (2) Finish line for zirconia; (3) Why must a trimmed crown be polished?; (4) Donut shape bur; (5) Why does bleeding matter at cementation?"""

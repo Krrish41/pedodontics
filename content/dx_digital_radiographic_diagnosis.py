@@ -34,7 +34,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the principle of digital imaging, with its types, advantages and disadvantages (*TPD4 questionnaire, p123*).
 * **Short Notes (5 Marks each):** (a) Types of intraoral receptors (*TPD4 questionnaire, p123*); (b) Digora system (*TPD4 questionnaire, p123*); (c) Film versus CCD versus PSP.
 * **Brief Answers (2 Marks each):** (1) CCD; (2) PSP; (3) Dynamic range; (4) Contrast resolution; (5) DenOptix."""
@@ -195,7 +195,7 @@ The book also calls it the "safest method with reduced exposure" *(p118)*."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss in detail the components, functions and uses of RVG (*TPD4 questionnaire, p123*).
 * **Short Notes (5 Marks each):** (a) Components of RVG; (b) Image enhancement in RVG; (c) Advantages and disadvantages of RVG.
 * **Brief Answers (2 Marks each):** (1) Who invented RVG? (2) X-function; (3) ZHR; (4) RVG dose; (5) Pseudocolor."""
@@ -342,7 +342,7 @@ The book adds that full clinical evaluation over a range of dental uses is still
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss cone-beam computed tomography: principle, advantages, disadvantages and uses in dentistry.
 * **Short Notes (5 Marks each):** (a) Computed tomography; (b) Newer techniques for radiographic diagnosis (*TOP self-assessment, p35*); (c) MRI; (d) Nuclear imaging.
 * **Brief Answers (2 Marks each):** (1) Hounsfield; (2) Dentascan; (3) TACT; (4) Basis images; (5) CBCT uses in pediatric dentistry."""
@@ -434,7 +434,7 @@ The book adds that full clinical evaluation over a range of dental uses is still
 | **Endodontics** | Periapical lesions, identification of canals, endodontic surgery |
 | **Periodontology** | Bone lesions and healing |
 
-**Contradiction on one page:** "to determine quality of bone" is listed as a use, while the disadvantages say the gray levels "do not allow for assessment of bone quality" *(p122)*. Safe answer: good for bone **shape and dimensions**, not for true density *(extra)*."""
+**Answer:** good for bone **shape and dimensions**, not for true density *(extra)*. The page says two things: "to determine quality of bone" is listed as a use, while the disadvantages say the gray levels "do not allow for assessment of bone quality" *(p122)*."""
             },
             {
                 "title": "7. Ultrasound",

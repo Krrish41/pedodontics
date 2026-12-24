@@ -42,7 +42,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify dental caries. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Incipient caries and its differentiation from enamel hypoplasia (*TOP p191*); (b) Occult caries; (c) Root caries grading by Billings.
 * **Brief Answers (2 Marks each):** (1) What is odontoclasia or linear enamel caries? (*TOP p191*); (2) What are recurrent and arrested caries? (*TOP p191*); (3) Forward and backward caries; (4) Fluoride bombs; (5) Three peaks of caries incidence.
@@ -240,7 +240,7 @@ Caries incidence (new lesions occurring in a year) shows **three peaks: 4-8, 11-
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Epidemiology of caries in India (*TPD4 questionnaire, p523*); (b) Reasons for the decline in dental caries (*TPD4 p523*); (c) Global patterns of caries.
 * **Brief Answers (2 Marks each):** (1) What is the trend of caries in India? (*TOP p191*); (2) Average number of DMF teeth in rural India (*TOP p191*); (3) First national oral health survey; (4) Name four factors in the caries decline; (5) Caries site in ancient versus modern man."""
             },
@@ -470,7 +470,7 @@ Widespread use of fluoride toothpastes; fluoride tablets and gels; fluoride rins
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the theories of dental caries. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Miller's chemoparasitic theory; (b) Proteolysis-chelation theory; (c) Proteolytic theory.
 * **Brief Answers (2 Marks each):** (1) Legend of the Worm; (2) Humoral theory; (3) Vital theory; (4) Sulfatase theory; (5) Miller's summary of dental decay; (6) Sucrose-chelation theory; (7) Autoimmunity theory; (8) Drawbacks of Miller's theory."""
@@ -628,7 +628,7 @@ Widespread use of fluoride toothpastes; fluoride tablets and gels; fluoride rins
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the current concept of dental caries. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Stephan's curve with its applicability in daily routine (*TPD4 p523*); (b) Demineralization-remineralization cycle (*TPD4 p523*); (c) Keyes model.
 * **Brief Answers (2 Marks each):** (1) Critical pH; (2) Resting plaque pH; (3) Orland's experiment; (4) Fitzgerald's conclusions; (5) Four landmarks of the Stephan curve."""
@@ -787,7 +787,7 @@ Caries process plotted against time:
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Histopathology of enamel and dentinal caries. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Zones of enamel caries; (b) Zones of dentinal caries.
 * **Brief Answers (2 Marks each):** (1) Translucent zone; (2) Dark zone; (3) Surface zone; (4) Liquefaction foci; (5) Dentinal sclerosis.
@@ -905,7 +905,7 @@ Caries process plotted against time:
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay or Short Note:** Role of saliva in dental caries. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Salivary antibacterial substances; (b) Buffering capacity of saliva.
 * **Brief Answers (2 Marks each):** (1) Statherin; (2) Lactoferrin; (3) Lactoperoxidase system; (4) Unstimulated salivary flow rate; (5) Salivary agglutinins."""
@@ -1014,7 +1014,7 @@ Their role in oral ecology is largely unknown; possibly they prevent establishme
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the relation of diet and dental caries. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Vipeholm study; (b) Hopewood House study; (c) Turku sugar study.
 * **Brief Answers (2 Marks each):** (1) Hereditary fructose intolerance; (2) Experimental caries in man; (3) Why is sucrose called cariogenic; (4) Role of fats in caries; (5) Vitamin deficiencies and teeth."""
@@ -1160,7 +1160,7 @@ Their role in oral ecology is largely unknown; possibly they prevent establishme
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Ideal Requirements",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Note (5 Marks):** Food sugar substitutes. (*TPD4 questionnaire, p523*)
 * **Short Note (5 Marks):** Xylitol.
 * **Brief Answers (2 Marks each):** (1) Ideal requirements of a sugar substitute; (2) Aspartame; (3) Saccharin; (4) Stevia; (5) Sorbitol versus xylitol.
@@ -1261,7 +1261,7 @@ None of the marketed agents possesses all of these."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Rationale",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay or Short Note:** Write a note on caries vaccine. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Molecular targets for a caries vaccine; (b) Passive immunization; (c) Replacement therapy; (d) Advantages, disadvantages and risks of a caries vaccine; (e) Newer caries vaccines.
 * **Brief Answers (2 Marks each):** (1) Routes of immunization; (2) Adjuvants; (3) Mutacin 1140; (4) Glucosyltransferase; (5) Secretory IgA; (6) p1025; (7) pGJA-P/VAX.

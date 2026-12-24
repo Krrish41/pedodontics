@@ -32,7 +32,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define laser and give the principle of laser radiation. Describe the components and delivery systems *(TPD4 questionnaire, p1011)*.
 * **Short Notes (5 Marks each):** (a) Laser delivery systems *(p1011)*; (b) Components of laser *(p1011)*; (c) Laser emission modes; (d) Stimulated emission.
 * **Brief Answers (2 Marks each):** (1) Expand LASER; (2) Population inversion; (3) Monochromatic and coherent; (4) Active medium; (5) First working laser."""
@@ -204,7 +204,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain laser tissue interactions *(TPD4 questionnaire, p1011)*.
 * **Short Notes (5 Marks each):** (a) Absorption of laser energy; (b) Photothermal and photochemical effects; (c) Transmission and reflection.
 * **Brief Answers (2 Marks each):** (1) Chromophore; (2) Photoacoustic effect; (3) Photoplasmolysis; (4) Scattering; (5) Danger of reflection."""
@@ -336,7 +336,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify and compare lasers *(TPD4 questionnaire, p1011)*.
 * **Short Notes (5 Marks each):** (a) CO2 laser; (b) Argon laser; (c) Nd:YAG laser; (d) Erbium lasers; (e) Diode laser; (f) Hard and soft lasers.
 * **Brief Answers (2 Marks each):** (1) KTP laser; (2) Excimer; (3) Ho:YAG; (4) Wavelength of Er:YAG; (5) Laser that activates camphorquinone."""

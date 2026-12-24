@@ -38,7 +38,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the X-ray unit with a diagram, and the ideal requisites of a radiograph (*TPD4 questionnaire, p116*).
 * **Short Notes (5 Marks each):** (a) History and discovery of X-rays (*TPD4 questionnaire, p116*); (b) Uses of X-rays (*TPD4 questionnaire, p116*); (c) Properties of X-rays; (d) Composition and sizes of films.
 * **Brief Answers (2 Marks each):** (1) Define radiology; (2) First dental radiograph; (3) Density and contrast; (4) Function of the copper stem; (5) Latent image."""
@@ -245,7 +245,7 @@ Most extraoral films are used with **intensifying screens**."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss paralleling and bisecting angle radiographic techniques (*TPD4 questionnaire, p116*).
 * **Short Notes (5 Marks each):** (a) Vertical angulations for primary and permanent teeth; (b) Advantages of the paralleling technique; (c) Indications of periapical radiographs in children; (d) Common technical errors.
 * **Brief Answers (2 Marks each):** (1) Cieszynski's rule; (2) XCP; (3) Cone cut; (4) Angulation for a primary maxillary molar; (5) Elongation and foreshortening."""
@@ -415,7 +415,7 @@ TOP Fig. 1.6 *(p29)* prints **50 degrees (-)** for mandibular posterior teeth. T
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Radiographic localization procedures (*TPD4 questionnaire, p116*); (b) Bitewing radiograph; (c) Occlusal radiograph; (d) Bent film technique.
 * **Brief Answers (2 Marks each):** (1) SLOB rule; (2) Miller's technique; (3) Who introduced the bitewing? (4) Occlusal film angulation; (5) Film size for bitewing in children."""
             },
@@ -556,7 +556,7 @@ Two views at right angles: a periapical for the mesiodistal and vertical positio
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the role of radiographs in pediatric dentistry (*TPD4 questionnaire, p116*).
 * **Short Notes (5 Marks each):** (a) Radiographic protocol (*TPD4 questionnaire, p116*); (b) Radiographic survey, or "12-film survey" (*TPD4 questionnaire, p116*); (c) Clinical significance of radiographs in children; (d) Recommended radiographs for children and adolescents.
 * **Brief Answers (2 Marks each):** (1) 4-film series; (2) Films for a child aged 3-5 with closed contacts; (3) 16-film survey; (4) What is checked at periodic visits?"""
@@ -695,7 +695,7 @@ Two views at right angles: a periapical for the mesiodistal and vertical positio
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss panoramic radiography in children: principle, indications, advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Xeroradiography (*TPD4 questionnaire, p116*); (b) Sialography and its appearances (*TPD4 questionnaire, p116*); (c) Extraoral projections; (d) Hand-wrist radiograph.
 * **Brief Answers (2 Marks each):** (1) Zone of image layer; (2) Waters projection; (3) Cherry blossom appearance; (4) Contrast media; (5) View for condylar neck fracture."""
@@ -886,7 +886,7 @@ A small amount of contrast is injected into the duct of a single gland, then rou
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the patient and operator radiation protection guidelines (*TPD4 questionnaire, p116*).
 * **Short Notes (5 Marks each):** (a) ALARA; (b) Collimation and filtration; (c) Radiographic infection control; (d) Operator protection.
 * **Brief Answers (2 Marks each):** (1) Position indicating device; (2) Thyroid collar; (3) Film badge; (4) Operator's angle to the beam; (5) E-speed film."""
@@ -1019,7 +1019,7 @@ The book prints that the apron reduces scattered radiation "**to 98%**"; read **
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Behavior modification for radiography in children (*TPD4 questionnaire, p116*); (b) Radiography for children with disabilities; (c) Obtaining cooperation for radiographs.
 * **Brief Answers (2 Marks each):** (1) Two euphemisms in radiography; (2) Why dampen the film? (3) Which films are taken first? (4) Extraoral view of choice in a disabled child; (5) Parent lap technique."""
             },

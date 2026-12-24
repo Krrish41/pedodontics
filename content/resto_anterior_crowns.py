@@ -32,7 +32,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the options for restoring primary anterior teeth (*TPD4 questionnaire, p648*)?
 * **Short Notes (5 Marks each):** (a) Stainless steel crowns for anterior teeth and their modifications (*TPD4 questionnaire, p648*); (b) Preveneered stainless steel crowns; (c) Cheng crowns; (d) Open faced stainless steel crowns.
 * **Brief Answers (2 Marks each):** (1) Facial cut out crown; (2) Two drawbacks of preveneered crowns; (3) IncisaLock; (4) Pedo Pearls; (5) Effects of early loss of primary incisors."""
@@ -240,7 +240,7 @@ Select the crown, prepare the tooth, refine the preparation, trim, crimp, cement
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the indications, advantages and technique for placement of strip crowns (*TPD4 questionnaire, p648*).
 * **Short Notes (5 Marks each):** (a) Polycarbonate crowns (*TPD4 questionnaire, p648*); (b) Technique of polycarbonate crowns; (c) Modified polycarbonate crowns.
 * **Brief Answers (2 Marks each):** (1) Use of polycarbonate crowns (*TOP self-assessment, p332, printed "polycarboxylate"*); (2) Two contraindications; (3) Vent holes; (4) Why is the crown removed and reseated as acrylic sets?; (5) Composition of polycarbonate."""
@@ -294,7 +294,7 @@ Select the crown, prepare the tooth, refine the preparation, trim, crimp, cement
 5. Cement.
 6. Check the final fit.
 
-**Conflict:** TPD4 gives a single figure of 2 mm without naming the surface; TOP separates 0.5 mm labiolingual and 1 to 2 mm incisal."""
+**Answer: 1 to 2 mm incisal, about 0.5 mm on the other surfaces.** The books: TPD4 gives a single figure of 2 mm without naming the surface; TOP separates 0.5 mm labiolingual and 1 to 2 mm incisal."""
             },
             {
                 "title": "5. Modified Polycarbonate Crowns",
@@ -430,7 +430,7 @@ Select the crown, prepare the tooth, refine the preparation, trim, crimp, cement
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) What are Artglass crowns (*TPD4 questionnaire, p648*); (b) Explain the fabrication of shell crowns (*TPD4 questionnaire, p648*); (c) Recent developments in anterior crowns; (d) Zirconia crowns in primary teeth.
 * **Brief Answers (2 Marks each):** (1) Pedo Jacket; (2) New Millenium crowns; (3) Silicone positioner; (4) Filler content of Artglass; (5) Reduction for zirconia crowns."""
             },

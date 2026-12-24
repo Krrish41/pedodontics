@@ -40,7 +40,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definition",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define a medical emergency. Discuss the prevention and general management of medical emergencies in the child dental patient, and tabulate the common emergencies with their signs and treatment.
 * **Short Notes (5 Marks each):** (a) Prevention of medical emergencies; (b) Pediatric dosage schedule for emergency drugs; (c) Emergency preparedness of a pedodontic office.
 * **Brief Answers (2 Marks each):** (1) Define emergency; (2) First three concerns in any emergency; (3) Why are child doses listed as a range? (4) Epinephrine dose for a child in anaphylaxis; (5) Treatment of insulin shock in an unconscious child.
@@ -114,7 +114,9 @@ CHAPTERS = [
 | **Angina pectoris** | Substernal and precordial pain radiating to arm, rapid pulse | Oxygen; sublingual nitroglycerin tablet, repeat 3 minutes (x 3); hospitalization |
 | **Myocardial infarction** | Severe, persistent substernal pain (printed "gain") radiating to left arm; possible cyanosis; cold clammy skin; no relief with nitroglycerin | Oxygen, supportive therapy, keep warm until hospitalized |
 | **Cardiac arrest** | 20-30 seconds of gasping respirations, respiratory arrest, no pulse, cyanosis, pupils dilated, centric and fixed | Place patient on floor, CPR until hospitalization |
-| **Adrenal crisis** | Past history of episodes, weakness, pallor, perspiration, weak and rapid pulse | Oxygen and supportive therapy until hospitalized; **Decadron IV or IM 1-4 mg (child)**, 4-6 mg (adult) |"""
+| **Adrenal crisis** | Past history of episodes, weakness, pallor, perspiration, weak and rapid pulse | Oxygen and supportive therapy until hospitalized; **Decadron IV or IM 1-4 mg (child)**, 4-6 mg (adult) |
+
+[WARNING] Extra, not in the book: the table prints "IV or intralingual" for epinephrine in anaphylaxis. Current guidelines give the first dose **intramuscularly** into the outer thigh: **0.01 mg/kg of 1:1000** (0.01 mL/kg), up to 0.3 mg in a child and 0.5 mg in an adult. Undiluted 1:1000 is not given as an IV bolus."""
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
@@ -181,7 +183,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define syncope. Describe its predisposing factors, stages, clinical features, management and prevention in the dental office. (Questionnaire item 4, *TPD4 Reference, p867*: "How do you manage syncope?")
 * **Short Notes (5 Marks each):** (a) Shock and its management in the dental setting (questionnaire item 1, *TPD4 Reference, p867*); (b) Hypotension during oral surgery; (c) Hypertensive episode in the dental chair.
 * **Brief Answers (2 Marks each):** (1) Define shock; (2) Shock position; (3) Dose of atropine; (4) Early signs of syncope; (5) When may dental treatment restart after syncope?
@@ -390,7 +392,7 @@ A fall in blood pressure during oral surgical procedures can be due to a simple 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify hypersensitivity reactions. Describe the signs, symptoms and management of anaphylaxis in the dental office.
 * **Short Notes (5 Marks each):** (a) Management of anaphylaxis in the dental operatory (questionnaire item 2, *TPD4 Reference, p867*); (b) Gell and Coombs classification; (c) Angioedema.
 * **Brief Answers (2 Marks each):** (1) Drug of choice in anaphylaxis; (2) Child dose of epinephrine; (3) Which type is IgE mediated? (4) Two antihistamines with doses; (5) Why are corticosteroids not the first drug?
@@ -530,7 +532,7 @@ A fall in blood pressure during oral surgical procedures can be due to a simple 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss acute airway obstruction in the pediatric dental patient: causes, prevention, signs and management.
 * **Short Notes (5 Marks each):** (a) Management of an asthmatic attack in the dental chair; (b) Hyperventilation; (c) Swallowed and aspirated objects; (d) Dental considerations for the asthmatic child.
 * **Brief Answers (2 Marks each):** (1) Three ways to prevent aspiration; (2) Maneuver for an infant; (3) Phases of complete obstruction; (4) Extrinsic asthma; (5) Globus hystericus.
@@ -752,7 +754,7 @@ A fall in blood pressure during oral surgical procedures can be due to a simple 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Management of angina pectoris in the dental office; (b) Differentiate angina from myocardial infarction; (c) Cardiopulmonary arrest; (d) Cerebrovascular accident.
 * **Brief Answers (2 Marks each):** (1) Dose of nitroglycerin; (2) Aspirin in infarction; (3) Elective surgery after infarction; (4) Signs of cardiac arrest; (5) What is a TIA?
 
@@ -912,7 +914,7 @@ A fall in blood pressure during oral surgical procedures can be due to a simple 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the medical emergencies that may arise in a diabetic child in the dental office, with differential diagnosis and management.
 * **Short Notes (5 Marks each):** (a) Management of an epileptic seizure in the dental chair; (b) Acute adrenal insufficiency; (c) Steroid supplementation before dental treatment; (d) Status epilepticus.
 * **Brief Answers (2 Marks each):** (1) Kussmaul's respiration; (2) Dose of glucagon; (3) Pediatric dose of diazepam; (4) Addison's disease; (5) When is steroid supplementation not required?
@@ -1115,7 +1117,7 @@ Use stress reduction protocols and get a medical consult. These guidelines repla
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definition",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Local anesthetic toxicity in a child: signs and management; (b) What is hypochlorite accident? (questionnaire item 3, *TPD4 Reference, p867*); (c) Epinephrine overdose; (d) Prevention of adverse drug reactions.
 * **Brief Answers (2 Marks each):** (1) Maximum dose of lidocaine; (2) Cause of slow onset toxicity; (3) Why aspirate? (4) Two drug interactions of epinephrine; (5) Three signs of a hypochlorite accident.
 

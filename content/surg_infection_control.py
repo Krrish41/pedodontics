@@ -36,7 +36,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define infection control terms. Describe the personal protective equipment and hand hygiene used in pediatric dental practice.
 * **Short Notes (5 Marks each):** (a) Write a note on personal protective equipment (questionnaire item 1, *TPD4 Reference, p768*); (b) Describe handwashing for infection control in detail (item 2); (c) Surface barriers; (d) Glove types and indications.
 * **Brief Answers (2 Marks each):** (1) Define sterilization; (2) What are universal precautions? (3) What is blow-by? (4) What is strike through? (5) Who is the father of oral microbiology?
@@ -259,7 +259,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Classification of Agents",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the procedure of sterilization in detail (questionnaire item 4, *TPD4 Reference, p768*).
 * **Short Notes (5 Marks each):** (a) What is disinfection and what are the agents used for it? (item 3); (b) Describe the working of autoclave (item 5); (c) Sterilization monitoring; (d) Sterilization of handpieces.
 * **Brief Answers (2 Marks each):** (1) Chemiclave parameters; (2) Flash sterilization; (3) Biological indicator; (4) Two high level disinfectants; (5) Why is ethylene oxide not used in private practice?
@@ -492,7 +492,7 @@ Chemical indicators do not prove sterilization, but they detect some equipment m
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Classification of Waste",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Write a note on management of biomedical waste in dental operatory (questionnaire item 6, *TPD4 Reference, p768*); (b) What are the OSHA regulations? (item 7); (c) Dental unit water line contamination; (d) Safe handling of sharps.
 * **Brief Answers (2 Marks each):** (1) Items for the yellow bag; (2) How are needles recapped? (3) CFU limit for dental water; (4) Name four nonregulated wastes; (5) How full should a sharps container be?
 

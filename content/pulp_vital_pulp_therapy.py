@@ -39,7 +39,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define indirect pulp capping. Discuss its rationale, objectives, indications, contraindications and the step-by-step procedure. (Textbook questionnaire item 1, *TPD4 Reference, p703*.)
 * **Short Notes (5 Marks each):** (a) Layers of carious dentin and their significance in indirect pulp capping; (b) Infected versus affected dentin; (c) Single-appointment versus two-appointment indirect pulp therapy; (d) Stepwise excavation technique.
 * **Brief Answers (2 Marks each):** (1) Who gave the objectives of indirect pulp capping and in which year? (2) After how many weeks is the tooth re-entered? (3) Name the three types of new dentin formed after IPC; (4) Name two caries detector dyes; (5) Who termed IPC "Reconstructed Dentin"?
@@ -227,7 +227,7 @@ Three distinct types of new dentin formation take place:
 * **1/5th of reparative dentin formation begins in less than 30 days.**
 * **After 3 months, 0.1 mm is formed.**
 
-### Rate of Reparative Dentin (two books differ - both kept)
+### Rate of Reparative Dentin (answer: about 1.5 microns a day)
 | Source | Statement |
 | :--- | :--- |
 | TPD4 Reference, p686 | 1/5th begins in less than 30 days; 0.1 mm after 3 months |
@@ -360,7 +360,7 @@ Three distinct types of new dentin formation take place:
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define direct pulp capping. Give its indications, contraindications and procedure, and describe the materials used as pulp capping agents.
 * **Short Notes (5 Marks each):** (a) Why is direct pulp capping contraindicated in primary teeth? (Textbook questionnaire item 3, *TPD4 Reference, p703*); (b) Calcium hydroxide as a pulp capping agent; (c) Histological changes after pulp capping.
 * **Brief Answers (2 Marks each):** (1) pH of calcium hydroxide; (2) Composition of the two Dycal pastes; (3) Who described histological changes after pulp capping? (4) Who introduced BMP? (5) Success rate of MTA pulp capping.
@@ -483,7 +483,7 @@ Vitality maintained; no prolonged post-treatment signs or symptoms of sensitivit
 
 ### Direct Pulp Capping in Primary Teeth: a Dissenting Study *(TPD4 Reference, p686)*
 * **Sujlana A et al. (2017)** concluded that DPC **should not be disregarded as a treatment option in primary teeth**. Calcium hydroxide still remains the **"gold standard"** for DPC in primary teeth and is even the active product providing success with MTA.
-* **Conflict within the same chapter, both kept:** the limitation box on p689 still says that direct pulp capping is primarily contraindicated in primary teeth and that lasers are the only option with demonstrated success. The examination answer is the contraindication; quote Sujlana as the recent opinion.
+* **Answer: contraindicated in primary teeth.** The limitation box on p689 still says that direct pulp capping is primarily contraindicated in primary teeth and that lasers are the only option with demonstrated success. The examination answer is the contraindication; quote Sujlana as the recent opinion.
 
 ### Success Rate in Direct Pulp Capping, Primary Teeth (Table 8.6) *(TOP Reference, p346)*
 | Year | Author | Age | Material | Observation | Success % |
@@ -629,7 +629,7 @@ Figs 54.2A to C: remove the caries with a slow-speed bur; place the pulp capping
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give the definition, indications, contraindications and classification of pulpotomy. Describe the procedure of formocresol pulpotomy. (Textbook questionnaire items 5 and 6, *TPD4 Reference, p703*.)
 * **Short Notes (5 Marks each):** (a) Buckley's formocresol: composition, dilution and mechanism of action; (b) Histological changes after formocresol pulpotomy; (c) Concerns about formocresol toxicity.
 * **Brief Answers (2 Marks each):** (1) Composition of Buckley's formula; (2) How is 1/5th dilution prepared? (3) Current application time of formocresol; (4) Who described histological zones? (5) Minimum root length required for pulpotomy.
@@ -722,7 +722,7 @@ It prevents tissue autolysis by bonding to the proteins. The bonding is of pepti
 | At least **2/3rd of root length** still present to ensure reasonable functional life | Tooth possesses at least **2/3rd of its root length** |
 | Young permanent tooth with vital exposed pulp and incompletely formed apices | In mixed dentition a primary tooth is preferable to a space maintainer |
 
-**Conflict kept:** TPD4 prints "History of only spontaneous pain" as an indication, whereas TOP states that pain, if present, is neither spontaneous nor persistent; the exam answer should state that spontaneous persistent pain points to radicular involvement (TOP), and quote both if asked.
+**Answer: no spontaneous pain.** Spontaneous or persistent pain means the radicular pulp is involved. TPD4 prints "History of only spontaneous pain" as an indication, whereas TOP states that pain, if present, is neither spontaneous nor persistent.
 
 ### Contraindications
 | TPD4 Reference (p689) | TOP Reference (p349) |
@@ -938,7 +938,7 @@ Permanent tooth hypoplasia; systemic distribution; antigenicity; mutagenicity an
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the alternatives to formocresol pulpotomy in primary teeth.
 * **Short Notes (5 Marks each):** (a) Glutaraldehyde pulpotomy and its advantages over formocresol (TOP self-assessment item 7, *TOP Reference, p369*); (b) Mortal pulpotomy (TOP item 8); (c) Electrosurgical pulpotomy; (d) Two-visit devitalization pulpotomy.
 * **Brief Answers (2 Marks each):** (1) Concentration of ferric sulfate used; (2) Name the three two-visit devitalizing pastes; (3) Who introduced glutaraldehyde? (4) Laser used for pulpotomy; (5) Electrode distance in electrosurgical pulpotomy.
@@ -1245,7 +1245,7 @@ TOP adds: low antigenicity, low toxicity and **elimination of cresol** *(TOP p35
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the newer materials used for pulpotomy (Textbook questionnaire item 7, *TPD4 Reference, p703*) and discuss apexogenesis.
 * **Short Notes (5 Marks each):** (a) Mineral trioxide aggregate (questionnaire item 8); (b) Cvek's pulpotomy (questionnaire item 4); (c) Apexogenesis.
 * **Brief Answers (2 Marks each):** (1) pH of MTA before and after setting; (2) Growth factors in lyophilized platelet preparation; (3) Who proposed Cvek's pulpotomy? (4) Depth of partial pulpotomy; (5) Define apexogenesis.
@@ -1554,7 +1554,7 @@ Figs 54.11A to C: traumatic injury to young permanent teeth; Ca(OH)2 apexogenesi
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the newer materials used for pulpotomy? Describe Biodentine in detail and compare it with MTA. (Textbook questionnaire item 7, *TPD4 Reference, p703*.)
 * **Short Notes (5 Marks each):** (a) Biodentine; (b) Portland cement as a pulpotomy agent; (c) Platelet-rich plasma in pulp therapy; (d) Pulpotec; (e) Natural agents in pulpotomy.
 * **Brief Answers (2 Marks each):** (1) Composition of Biodentine powder; (2) Setting time of Biodentine; (3) Who introduced PRP? (4) Name the five plants in Ankaferd blood stopper; (5) What does bismuth oxide do in MTA?

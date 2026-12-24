@@ -39,7 +39,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define a dentally handicapped person. Discuss the management of a child with special health care needs in the dental office.
 * **Short Notes (5 Marks each):** (a) Reasons for lack of dental care in differently-abled children (*TPD4 questionnaire, p292*); (b) AAPD recommendations for SHCN; (c) Preventive strategies for the handicapped child.
 * **Brief Answers (2 Marks each):** (1) Dental home; (2) SHCN; (3) Informed consent in the handicapped; (4) Barriers to care.
@@ -151,7 +151,7 @@ Memory aid (extra): **Profession, Information, Planners, Parents, Home care**.""
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the management of a child with mental retardation. (*TPD4 questionnaire, p292*) How will you manage a child with cerebral palsy in the dental operatory? (*TPD4 p292*)
 * **Short Notes (5 Marks each):** (a) First visit of a child with mental retardation; (b) Positioning and stabilization in cerebral palsy; (c) Control of the gag and startle reflex.
 * **Brief Answers (2 Marks each):** (1) Two-person lift; (2) Definition of mental retardation; (3) Definition of cerebral palsy.
@@ -261,7 +261,7 @@ Memory aid (extra): **Profession, Information, Planners, Parents, Home care**.""
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the dental management strategies in a child with vision or hearing loss? (*TPD4 questionnaire, p292*)
 * **Short Notes (5 Marks each):** (a) Dental management of the autistic child (*TPD4 p292*); (b) Management of a blind child; (c) Communication with a deaf child.
 * **Brief Answers (2 Marks each):** (1) Definition of blindness; (2) Rewards in autism; (3) Hearing aid and handpiece; (4) Feel-show-do.
@@ -391,7 +391,7 @@ Summary in Points to Remember: Braille signs and **feel-show-do** are most effec
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define ephebodontics. Discuss the changes seen in adolescence and their dental importance.
 * **Short Notes (5 Marks each):** (a) Common dental problems of adolescents (*TOP self-assessment, p183*); (b) Examination findings in the adolescent; (c) Dental changes in adolescence.
 * **Brief Answers (2 Marks each):** (1) Define ephebodontics (*TOP p183*); (2) When is the third molar complete? (*TOP p183*); (3) Puberty.
@@ -553,7 +553,7 @@ Summary in Points to Remember: Braille signs and **feel-show-do** are most effec
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Key Terms",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the psychology of adolescence and the role of the dentist in managing the adolescent. (*TOP self-assessment, p183*)
 * **Short Notes (5 Marks each):** (a) Characteristics of a self directed adolescent (*TOP p183*); (b) The defiant adolescent (*TOP p183*); (c) Identity confusion (*TOP p183*); (d) Behaviour problems and suggested solutions.
 * **Brief Answers (2 Marks each):** (1) Negative identity; (2) Sub-stages of adolescence; (3) Peer group; (4) Time and industry diffusion.

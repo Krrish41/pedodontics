@@ -31,7 +31,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define research. Describe its categories and scientific foundations.
 * **Short Notes (5 Marks each):** (a) Inductive and deductive reasoning; (b) Hypothesis and Mill's canons; (c) Basic and applied research.
 * **Brief Answers (2 Marks each):** (1) Define research; (2) Define dental research; (3) Methodology; (4) Empirical research; (5) Maintenance of probability."""
@@ -164,7 +164,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** (a) What are the components of research projects? *(TPD4 questionnaire, p1093)*; (b) What are the guidelines for preparing a scientific protocol? *(TOP self-assessment, p701)*
 * **Short Notes (5 Marks each):** (a) RIFEN *(TOP p701)*; (b) Vancouver style *(TOP p701)*; (c) Ethical consideration of a research proposal *(TOP p701)*; (d) Requisites of a sample *(TPD4 p1093)*.
 * **Brief Answers (2 Marks each):** (1) Protocol; (2) Pilot testing; (3) Appendices of a protocol; (4) ICMJE; (5) Panels for studying trends."""
@@ -349,7 +349,7 @@ The research committee reviews the protocol and its suggestions go into the fina
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe various strategies and designs of research *(TPD4 questionnaire, p1093)*.
 * **Short Notes (5 Marks each):** (a) Case-control and cohort studies *(TOP self-assessment, p706)*; (b) Cross-sectional study; (c) Descriptive studies; (d) Historical cohort study.
 * **Brief Answers (2 Marks each):** (1) What do you understand by epidemiology? *(TOP p706)*; (2) Point prevalence; (3) Ecological fallacy; (4) Hawthorne effect; (5) Attrition."""
@@ -519,7 +519,7 @@ The research committee reviews the protocol and its suggestions go into the fina
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain clinical trials, its phases and designs *(TPD4 questionnaire, p1093)*.
 * **Short Notes (5 Marks each):** (a) International declaration guidelines *(TPD4 p1093)*; (b) Phases of clinical trials; (c) Factors influencing the design of a trial.
 * **Brief Answers (2 Marks each):** (1) Blinding; (2) Randomized design; (3) Nuremberg Code; (4) Beneficence; (5) Phase IV trial."""

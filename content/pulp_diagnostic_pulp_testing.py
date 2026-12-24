@@ -34,7 +34,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify pulp testing (*TPD4 questionnaire, p673*). Describe thermal tests in detail.
 * **Short Notes (5 Marks each):** (a) Write a note on thermal tests of pulp vitality (*TPD4 questionnaire, p673*); (b) Cold tests; (c) Carbon dioxide snow; (d) Conventional pulp testing methods.
 * **Brief Answers (2 Marks each):** (1) Sensibility versus sensitivity; (2) Hydrodynamic forces; (3) DDM; (4) Odontotest; (5) Dangers of the heat test.
@@ -220,7 +220,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain electric pulp testing with its principle and procedure (*TPD4 questionnaire, p673*).
 * **Short Notes (5 Marks each):** (a) Why electrical pulp tester is unreliable in children (*TOP self-assessment, p341*)?; (b) False positive and false negative responses; (c) History of electric pulp testing.
 * **Brief Answers (2 Marks each):** (1) Conducting medium; (2) Site of the probe tip; (3) Plexus of Raschkow; (4) Pacemaker and pulp tester; (5) Odontometer."""
@@ -249,7 +249,7 @@ CHAPTERS = [
 3. **Inflamed** pulps had a much **lower threshold**.
 4. Teeth with normal enamel responded best **near the neck**.
 
-**Conflict:** Futy found the neck best; Jacobson found the incisal or occlusal two-thirds most consistent *(p667)*."""
+**Answer:** place the tip on the **incisal edge or cusp tip side**, away from the gingiva. The studies: Futy found the neck best; Jacobson found the incisal or occlusal two-thirds most consistent *(p667)*."""
             },
             {
                 "title": "3. Working Principle",
@@ -393,7 +393,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe pulp vitality tests (*TPD4 questionnaire, p673*). What are the recent modifications in the area of pulp testing (*TPD4 questionnaire, p673*)?
 * **Short Notes (5 Marks each):** (a) Laser Doppler flowmetry; (b) Pulse oximetry; (c) Test cavity; (d) Anesthetic test; (e) Thermography.
 * **Brief Answers (2 Marks each):** (1) Perfusion units; (2) Physiometric tests; (3) Hughes Probeye camera; (4) Dual wavelength spectrometry; (5) Pulp hemogram."""
@@ -558,7 +558,7 @@ For vague, diffuse, strong pain that is poorly localized or referred.
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate and explain the limitations of pulp testing (*TPD4 questionnaire, p673*).
 * **Short Notes (5 Marks each):** (a) Why electrical pulp tester is unreliable in children (*TOP self-assessment, p341*)?; (b) Sensitivity and specificity of pulp tests; (c) Pulp testing after trauma.
 * **Brief Answers (2 Marks each):** (1) False positive result; (2) False negative result; (3) Control tooth; (4) Effect of drugs on pulp testing.
@@ -633,7 +633,7 @@ For vague, diffuse, strong pain that is poorly localized or referred.
 * **Leading questions** by the dentist bring false positive or negative answers *(TPD4 p672)*.
 * The unpleasant stimulus may cause **behavior management** problems *(TPD4 p672)*.
 * **TOP Reference (p340):** primary and immature permanent teeth may lack full alpha myelinated axon innervation until **4 to 5 years after eruption**; fewer pain receptors, less response. Thermal and electric tests "cannot be considered reliable vitality tests for children".
-* **Accuracy in primary teeth, Nagarathna et al., 2015:** electric 0.814, cold 0.777, heat 0.759 *(TPD4 p668)*. **Conflict:** the chapter gives these figures and also calls the same tests not completely reliable in children *(p672)*.
+* **Accuracy in primary teeth, Nagarathna et al., 2015:** electric 0.814, cold 0.777, heat 0.759 *(TPD4 p668)*. **Answer:** useful but **not fully reliable in children**; confirm with history and a radiograph. The chapter gives these figures and also calls the same tests not completely reliable in children *(p672)*.
 * **Better option:** tests based on the **pulpal vasculature** *(TPD4 p673)*; the pulse oximeter did better than the electric test in children's molars (**Shahi et al., 2015**, *p668*)."""
             },
             {
@@ -708,7 +708,7 @@ For vague, diffuse, strong pain that is poorly localized or referred.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the recent modifications in the area of pulp testing (*TPD4 questionnaire, p673*)?
 * **Short Notes (5 Marks each):** (a) Cholesteric liquid crystals; (b) Xenon 133 washout; (c) Color power Doppler; (d) Thermographic imaging; (e) Gas desaturation.
 * **Brief Answers (2 Marks each):** (1) Interleukin-1 in periapical lesions; (2) Optical reflection vitalometry; (3) Goho's study; (4) Normal pulpal blood flow; (5) Why is blood circulation the best determinant of vitality?"""

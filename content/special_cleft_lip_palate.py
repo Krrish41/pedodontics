@@ -38,7 +38,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the development of palate (questionnaire item 1, *TPD4 Reference, p928*).
 * **Short Notes (5 Marks each):** (a) Primary palate; (b) Elevation of the palatal shelves; (c) Historical perspective of cleft surgery.
 * **Brief Answers (2 Marks each):** (1) Submucous cleft palate; (2) Velopharyngeal insufficiency; (3) Obturator; (4) Intermaxillary segment; (5) Cheiloplasty.
@@ -198,7 +198,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiopathogenesis of clefting (questionnaire item 2, *TPD4 Reference, p928*).
 * **Short Notes (5 Marks each):** (a) Theories of cleft formation; (b) Incidence of cleft lip and palate; (c) Syndromes associated with clefts.
 * **Brief Answers (2 Marks each):** (1) Dursy-His hypothesis; (2) Van der Woude syndrome; (3) Pierre Robin syndrome; (4) Teratogens causing clefts; (5) Why cleft palate is commoner in girls."""
@@ -373,7 +373,7 @@ About **25 percent** have an associated birth defect, chromosomal abnormality or
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify the clefts (questionnaire item 3, *TPD4 Reference, p928*; *TOP Reference, p597*).
 * **Short Notes (5 Marks each):** (a) Veau's classification; (b) Kernahan's striped Y; (c) Tessier's classification.
 * **Brief Answers (2 Marks each):** (1) Davis and Ritchie group 3; (2) Millard's modification; (3) Areas 9 and 11 of the striped Y; (4) Spina's groups; (5) Landmark of Tessier clefts."""
@@ -541,7 +541,7 @@ Kernahan proposed it in **1971** for rapid graphic presentation. The shaded area
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the dental features of cleft patients? (questionnaire item 4, *TPD4 Reference, p928*). What are the common dental findings in cleft lip and palate patients before and following surgery? (*TOP Reference, p597*)
 * **Short Notes (5 Marks each):** (a) Facial growth after lip and palate repair; (b) Speech and hearing problems in clefts; (c) Examination of the cleft infant.
 * **Brief Answers (2 Marks each):** (1) Natal teeth in clefts; (2) Glue ear; (3) Consonant sounds affected; (4) Premaxilla in bilateral cleft; (5) When is the nose corrected?"""
@@ -686,7 +686,7 @@ A **functionally normal** facial skeleton develops, except for the bony defect a
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the cleft management team (questionnaire item 5, *TPD4 Reference, p928*). What is the role of pedodontist in cleft lip and palate patients? (*TOP Reference, p597*)
 * **Short Notes (5 Marks each):** (a) Prenatal genetic counseling of clefts (item 9, *TPD4 p928*); (b) Parental attitudes to a cleft child; (c) Fundamentals of the cleft palate team.
 * **Brief Answers (2 Marks each):** (1) Weachter's attitudes; (2) Recurrence risk; (3) Role of the audiologist; (4) Prenatal ultrasound; (5) Role of the nurse.
@@ -841,7 +841,7 @@ A **functionally normal** facial skeleton develops, except for the bony defect a
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the management of a neonate with cleft lip and palate.
 * **Short Notes (5 Marks each):** (a) Write a note on feeding management of a cleft neonate (questionnaire item 6, *TPD4 Reference, p928*); (b) Feeding bottles for cleft infants; (c) Care of the feeding obturator.
 * **Brief Answers (2 Marks each):** (1) Haberman feeder; (2) Why a cleft palate infant cannot suck; (3) Position for feeding; (4) Neonatal respiratory obstruction; (5) Prevention of air swallowing."""
@@ -977,7 +977,7 @@ Normally the soft palate moves up and closes the nose, so that sucking makes **n
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the treatment plan of managing a child with cleft lip and palate with special reference to the cleft lip surgery (questionnaire item 8, *TPD4 Reference, p928*).
 * **Short Notes (5 Marks each):** (a) Rule of ten; (b) Millard's repair; (c) Different surgical techniques for cleft lip and palate (*TOP Reference, p597*); (d) Presurgical orthopedics; (e) Secondary alveolar bone grafting.
 * **Brief Answers (2 Marks each):** (1) Schweckendiek procedure; (2) Von Langenbeck repair; (3) Appliance for early expansion; (4) Abandoned procedures; (5) Furlow Z-plasty."""
@@ -1082,7 +1082,7 @@ Close in **three layers**: mucosa, muscle, skin. Equal philtral ridges, horizont
 4. Overdenture.
 5. Obturators in asymptomatic fistulae.
 
-[NOTE] TPD4 still lists obturators, presurgical orthopedics and retraction tape in Stage I (p922-923). Give both views. TOP itself includes presurgical orthopedics in its birth protocol (p588)."""
+[NOTE] TPD4 still lists obturators, presurgical orthopedics and retraction tape in Stage I (p922-923). **Answer:** they are still used in many centers, but not in every protocol. TOP itself includes presurgical orthopedics in its birth protocol (p588)."""
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
@@ -1160,7 +1160,7 @@ Close in **three layers**: mucosa, muscle, skin. Equal philtral ridges, horizont
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is the age specific management of cleft child? (questionnaire item 7, *TPD4 Reference, p928*). What is the treatment protocol for cleft lip and palate patients? (*TOP Reference, p597*)
 * **Short Notes (5 Marks each):** (a) Dental protocol from birth to 6 years; (b) Orthodontic intervention by age; (c) Speech and language follow-up.
 * **Brief Answers (2 Marks each):** (1) Work at 5 to 15 months; (2) Age of bone graft; (3) Suction myringotomy; (4) Speech evaluation after palate repair."""

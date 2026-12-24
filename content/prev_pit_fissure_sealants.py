@@ -37,7 +37,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define pits and fissures. Describe their morphology, the histopathology of fissure caries and the history of pit and fissure sealants.
 * **Short Notes (5 Marks each):** (a) History of pit and fissure sealants (*TPD4 questionnaire, p324*); (b) Morphology of fissures (*TOP self-assessment, p246*); (c) Histopathology of fissure caries.
 * **Brief Answers (2 Marks each):** (1) Define pit; (2) Define fissure; (3) Prophylactic odontotomy; (4) Fissure eradication; (5) Bikerman's equation; (6) Nuva-Seal."""
@@ -77,7 +77,7 @@ CHAPTERS = [
 | **IK (TPD4) / K (TOP)** | **26 percent**; extremely narrow slit with a larger space at the bottom | Also very susceptible to caries | Invasive |
 | **Inverted Y** | **7 percent**; **most prone to caries** *(p324)* | Not listed | Not stated |
 
-**Source conflict kept:** five types, 1961 (TPD4) against four types, 1960 (TOP). The bottleneck shape is given to IK by TPD4 and to I by TOP.
+**Answer: Nagano, 1961: V, U, I, IK and others**; the bottleneck shape is the **I type**. The books: five types, 1961 (TPD4) against four types, 1960 (TOP). The bottleneck shape is given to IK by TPD4 and to I by TOP.
 
 ### Penetration of a Sealant: Bikerman's Equation *(TPD4 p312; read from page image)*
 **1.50 z² = (S · γ · cos θ ÷ 6 η) × t**
@@ -199,7 +199,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the classification, indications and ideal properties of sealants. (*TPD4 questionnaire, p324*)
 * **Short Notes (5 Marks each):** (a) New developments in the field of sealants (*TPD4 p324*); (b) Generations of sealants; (c) Requisites of an efficient sealant; (d) Fluoride releasing sealants.
 * **Brief Answers (2 Marks each):** (1) BIS-GMA; (2) Filled versus unfilled sealant; (3) ACP sealant; (4) Moist bonding sealant; (5) Resin tags."""
@@ -356,7 +356,7 @@ A traditional sealant does not spread on a moist tooth because it is **hydrophob
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What considerations govern the application of sealants? Give indications, contraindications and treatment alternatives. (*TOP self-assessment, p246*)
 * **Short Notes (5 Marks each):** (a) Indications and contraindications of sealants; (b) Fissure sealant cycle; (c) Pit and fissure treatment alternatives; (d) Patient and tooth selection.
 * **Brief Answers (2 Marks each):** (1) Age ranges for sealing; (2) Simonsen's three groups; (3) Recall interval; (4) Transitional sealant."""
@@ -431,7 +431,7 @@ A traditional sealant does not spread on a moist tooth because it is **hydrophob
 * A **low-viscosity hydrophilic bonding layer**, as part of or under the sealant, is recommended for long-term retention.
 * Glass ionomer can be a **transitional sealant**.
 
-**Source conflict kept:** TOP limits sealing by time since eruption (2 and 4 years) and leaves out high-risk Group 3; the AAPD points select by risk and include high-risk surfaces."""
+**Answer: choose by caries risk**, not by years since eruption. The books: TOP limits sealing by time since eruption (2 and 4 years) and leaves out high-risk Group 3; the AAPD points select by risk and include high-risk surfaces."""
             },
             {
                 "title": "5. Pit and Fissure Treatment Alternatives",
@@ -468,7 +468,7 @@ Sealants for high-risk individuals or groups are part of an overall program: **t
 * Isolation fails: wait **1 to 3 months** *(TPD4 p315)*.
 * Recall: **6 months** for observation or doubtful lesions, **12 months** at most after a sound seal *(TPD4 p315-316, p323)*.
 * **Catch question:** can you seal over incipient caries? Yes, enamel lesions, to stop progression *(TPD4 p314; AAPD Guideline p5)*. Not dentinal caries *(TPD4 p315)*.
-* **Catch question:** should rampant caries patients be sealed? Simonsen 1983 says no *(TOP p242)*; TPD's AAPD points choose surfaces at high risk *(TPD p284)*. Quote both."""
+* **Catch question:** should rampant caries patients be sealed? Simonsen 1983 says no *(TOP p242)*; TPD's AAPD points choose surfaces at high risk *(TPD p284)*. **Answer:** seal sound and early lesions in high-risk children once active cavities are treated."""
             },
             {
                 "title": "8. Must-Draw Diagram: Selection Flowchart",
@@ -538,7 +538,7 @@ Sealants for high-risk individuals or groups are part of an overall program: **t
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define pit and fissure sealant and discuss the method of its placement. (*TPD4 questionnaire, p324*)
 * **Short Notes (5 Marks each):** (a) Acid etching (*TPD4 p324*); (b) Patterns of etching; (c) Isolation for sealants; (d) Fissurotomy burs.
 * **Brief Answers (2 Marks each):** (1) Etching time for primary and permanent teeth; (2) Functions of resin tags; (3) Zones of etched enamel; (4) Frosted appearance; (5) Role of bonding agent."""
@@ -736,7 +736,7 @@ Air water spray **30 s**; dry **15 s** with uncontaminated compressed air. Look 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the critical issues regarding pit and fissure sealant usage.
 * **Short Notes (5 Marks each):** (a) Retention of sealants; (b) Cost-effectiveness of sealants; (c) Estrogenicity issue; (d) Current AAPD/ADA recommendations.
 * **Brief Answers (2 Marks each):** (1) Simonsen's 15-year study; (2) Why are sealants underused? (3) Bisphenol A; (4) GI versus resin retention."""

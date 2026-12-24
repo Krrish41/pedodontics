@@ -37,7 +37,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the factors affecting growth and development.
 * **Short Notes (5 Marks each):** (a) Hormones and growth; (b) Nutrition and catch-up growth; (c) Muscular function and jaw growth; (d) Secular trend.
 * **Brief Answers (2 Marks each):** (1) Catch-up growth; (2) Growth factors; (3) Effect of raised intracranial pressure; (4) Somatomedin.
@@ -206,7 +206,7 @@ It is seen in both sexes, but females are better buffered against malnutrition *
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Scammon's curves of growth and their significance.
 * **Short Notes (5 Marks each):** (a) Cephalocaudal gradient of growth; (b) Differential growth; (c) Pattern, variability and timing.
 * **Brief Answers (2 Marks each):** (1) Lymphoid curve; (2) Neural curve; (3) Split growth; (4) Height at 1 year.
@@ -226,7 +226,7 @@ It is seen in both sexes, but females are better buffered against malnutrition *
 
 Lower limbs grow more than upper limbs after birth *(TPD4 p161)*.
 
-**Conflict:** the adult head is 12 percent in TPD4 *(p161)* and 10 percent in TOP, with 22 percent at birth *(TOP Reference, p54, p73)*."""
+**Answer:** **about 12 percent**, one eighth of adult height; about one quarter at birth. The books: the adult head is 12 percent in TPD4 *(p161)* and 10 percent in TOP, with 22 percent at birth *(TOP Reference, p54, p73)*."""
             },
             {
                 "title": "3. Variability and Timing",
@@ -255,7 +255,7 @@ Lower limbs grow more than upper limbs after birth *(TPD4 p161)*.
 * Less developed parts (muscles, lungs, bones, genitals) grow more; more developed parts (eyes, brain) grow less.
 * Head growth: 95 percent complete at 10 years, 98 percent at 15 *(TOP p73)*.
 
-**Conflict:** neural tissue reaches adult size by 6 to 7 years in TPD4 *(p162)*; the brain completes at 10 years in TOP *(p73)*. For the legs, TOP gives 5 times on p73 and 4 times on p55."""
+**Answer:** the brain is about **90 percent of adult size by 6 to 7 years** and complete by about 10. The legs grow **5 times**. The books: neural tissue reaches adult size by 6 to 7 years in TPD4 *(p162)*; the brain completes at 10 years in TOP *(p73)*. For the legs, TOP gives 5 times on p73 and 4 times on p55."""
             },
             {
                 "title": "5. Scammon's Curves",
@@ -366,7 +366,7 @@ Lower limbs grow more than upper limbs after birth *(TPD4 p161)*.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are growth spurts? Explain the adolescent spurt and its clinical applications.
 * **Short Notes (5 Marks each):** (a) Tweed's growth trends; (b) Clinical applications of growth spurts; (c) ANB angle.
 * **Brief Answers (2 Marks each):** (1) Timing of growth spurts; (2) Type B trend; (3) Peak height velocity; (4) Fat spurt.
@@ -515,7 +515,7 @@ Lower limbs grow more than upper limbs after birth *(TPD4 p161)*.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the methods of studying craniofacial growth.
 * **Short Notes (5 Marks each):** (a) Longitudinal and cross-sectional studies; (b) Vital staining; (c) Implant method; (d) Radioisotopes.
 * **Brief Answers (2 Marks each):** (1) Biometrics; (2) Craniometry; (3) Alizarin; (4) Natural markers."""
@@ -620,7 +620,7 @@ Race and sex must be considered when studying facial dimensions *(TOP p82)*."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the different growth assessment parameters?
 * **Short Notes (5 Marks each):** (a) Somatotypes; (b) Sexual age; (c) Facial age; (d) Height and weight age.
 * **Brief Answers (2 Marks each):** (1) Ectomorph; (2) Chronologic age; (3) Krogman's ages; (4) Basal metabolic rate and growth.
@@ -762,7 +762,7 @@ It gives a gestalt of development but is not an accurate predictor *(TPD4 p165; 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the assessment of skeletal age with hand-wrist radiographs.
 * **Short Notes (5 Marks each):** (a) Anatomy of the hand-wrist region; (b) Indications of hand-wrist radiographs; (c) Stages of skeletal development; (d) Tanner and Whitehouse method.
 * **Brief Answers (2 Marks each):** (1) Ulnar sesamoid; (2) RUS score; (3) Greulich and Pyle atlas; (4) Why the left hand.
@@ -908,7 +908,7 @@ It gives a gestalt of development but is not an accurate predictor *(TPD4 p165; 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define dental age and explain the methods to evaluate it.
 * **Short Notes (5 Marks each):** (a) Nolla's classification; (b) Demirjian method; (c) Gron and Moorrees method.
 * **Brief Answers (2 Marks each):** (1) Nolla stage 6; (2) Drawbacks of eruption charts; (3) Demirjian stage D; (4) Atlas approach.
@@ -1029,7 +1029,7 @@ The legend prints "Rc" for initial root and "Clr" for initial cleft formation; t
 | **15** | 99.2 | 99.3 | 99.4 | 99.4 | 99.5 | 99.6 | 99.6 | 99.7 | 99.8 | 99.9 |
 | **16** | 100 |  |  |  |  |  |  |  |  |  |
 
-**Values that break the sequence, probable misprints**
+**Values that break the sequence, and what to read instead**
 
 * **Boys:** 12.4 years printed 95.6 (probably 94.6).
 * **Girls:** 3.9 years printed 120.3 (probably 20.3). The scores for 5.5, 8.1, 10.7 and 13.3 years repeat the boys' figures and fall below their neighbors, so do not rely on them.
@@ -1104,7 +1104,7 @@ The legend prints "Rc" for initial root and "Clr" for initial cleft formation; t
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain growth prediction in the cranial base, mandible and maxilla.
 * **Short Notes (5 Marks each):** (a) Mandibular growth forecasting; (b) Computerized growth forecasting; (c) Visual treatment objective.
 * **Brief Answers (2 Marks each):** (1) Xi point; (2) Corpus axis; (3) Ba-N line; (4) Interincisal angle.

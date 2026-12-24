@@ -34,7 +34,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify indices *(TPD4 questionnaire, p1104)*.
 * **Short Notes (5 Marks each):** (a) Ideal requisites of an index; (b) Uses of an index; (c) Indices for dental fluorosis.
 * **Brief Answers (2 Marks each):** (1) Russell's definition; (2) Reversible index; (3) Cumulative index; (4) Validity; (5) Symptom index."""
@@ -173,7 +173,7 @@ Their scores are in the Fluorides chapter of this portal."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write in detail about the indices used for the evaluation of oral hygiene *(TPD4 questionnaire, p1104)*.
 * **Short Notes (5 Marks each):** (a) CPITN *(TPD4 p1104)*; (b) OHI-S; (c) Plaque index; (d) Gingival index; (e) Russell's periodontal index.
 * **Brief Answers (2 Marks each):** (1) Index teeth of OHI-S; (2) CPITN probe; (3) Treatment needs; (4) Shepherd's hook; (5) Why PI jumps from 2 to 6."""
@@ -395,7 +395,7 @@ Their scores are in the Fluorides chapter of this portal."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate indices used for caries. Write in detail about the index used for evaluation of caries in primary teeth *(TPD4 questionnaire, p1104)*.
 * **Short Notes (5 Marks each):** (a) DMFT index; (b) dmf index; (c) PUFA index; (d) DMFS; (e) Dental caries severity index for primary teeth.
 * **Brief Answers (2 Marks each):** (1) deft; (2) Stone's index; (3) Functional measure index; (4) WHO modification of DMF; (5) Caries susceptibility index."""
@@ -652,7 +652,7 @@ In doubt, give the **lesser score**. No R4 is printed in either edition."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the causes of tooth discoloration in children.
 * **Short Notes (5 Marks each):** (a) Fluorosis versus non-fluoride opacities; (b) Causes of intraoral bleeding; (c) Endocrine growth axis; (d) Exanthemas of childhood.
 * **Brief Answers (2 Marks each):** (1) Snow cap; (2) Pink tooth; (3) Koplik spots; (4) Slapped cheeks; (5) Normal hemoglobin in a child."""
@@ -853,7 +853,7 @@ In doubt, give the **lesser score**. No R4 is printed in either edition."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the levels of prevention for dental caries.
 * **Short Notes (5 Marks each):** (a) Levels of prevention for periodontal disease; (b) Vaccination schedule; (c) Choice of restorative material in primary teeth; (d) Common abnormalities of the deciduous dentition.
 * **Brief Answers (2 Marks each):** (1) Specific protection; (2) Disability limitation; (3) Vaccines at birth; (4) Survival of amalgam; (5) Causes of posterior crossbite."""

@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define, classify and explain the concept of minimal intervention (*TPD4 questionnaire, p613*).
 * **Short Notes (5 Marks each):** (a) Principles of minimal intervention; (b) Faults of the surgical approach; (c) Repair versus replacement of restorations.
 * **Brief Answers (2 Marks each):** (1) White-spot lesion; (2) Extension for prevention; (3) Role of chlorhexidine; (4) Who began the concept?"""
@@ -138,7 +138,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is Mount and Hume's classification? (*TPD4 questionnaire, p613*) Add the management of each lesion.
 * **Short Notes (5 Marks each):** (a) Size 0 lesion; (b) Fissure protection; (c) Transitional restoration.
 * **Brief Answers (2 Marks each):** (1) Site 2; (2) Size 3; (3) Speed of proximal caries; (4) Fissure seal versus fissure protection."""
@@ -283,7 +283,7 @@ The table on p611 does not print entries for Site 2 Size 1 and 2 or for Site 3; 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe conservative cavity designs for proximal lesions in children.
 * **Short Notes (5 Marks each):** (a) Design of tunnel cavity preparation (*TPD4 questionnaire, p613*); (b) Slot cavity design (*TPD4 questionnaire, p613; TOP self-assessment, p320*); (c) Proximal approach (*TPD4 questionnaire, p613*); (d) Merits and demerits of tunnel cavity preparation (*TOP self-assessment, p320*).
 * **Brief Answers (2 Marks each):** (1) Minibox; (2) Blind tunnel; (3) Critical pH; (4) Why a radiopaque material?"""
@@ -414,7 +414,7 @@ The table on p611 does not print entries for Site 2 Size 1 and 2 or for Site 3; 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe recent modifications in restorations: preventive resin restoration and lamination.
 * **Short Notes (5 Marks each):** (a) Preventive resin restoration; (b) Sandwich or lamination technique; (c) Smart materials; (d) Glass ionomer rest-a-seal.
 * **Brief Answers (2 Marks each):** (1) Three groups of preventive resin restoration; (2) Biomimetic material; (3) Why laminate? (4) Etching time in lamination."""
@@ -472,7 +472,7 @@ The table on p611 does not print entries for Site 2 Size 1 and 2 or for Site 3; 
 9. Composite in increments of not more than **3.0 mm**, each lit for at least **40 seconds**. **Overbuild** a little.
 10. Contour, then a final light activation of at least **40 seconds**.
 
-* **Conflict:** increments up to 3.0 mm here; **1 to 2 mm** is the optimum in TPD4 Reference p596."""
+* **Answer: up to 2 mm.** The book: increments up to 3.0 mm here; **1 to 2 mm** is the optimum in TPD4 Reference p596."""
             },
             {
                 "title": "5. Smart Materials",
@@ -552,7 +552,7 @@ The table on p611 does not print entries for Site 2 Size 1 and 2 or for Site 3; 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the management of deep caries in children with current evidence.
 * **Short Notes (5 Marks each):** (a) Stepwise excavation; (b) Resin infiltration; (c) Benefits and risks of restorative therapy; (d) Molar-incisor hypomineralization and restoration.
 * **Brief Answers (2 Marks each):** (1) Three criteria to restore; (2) Partial excavation; (3) Active surveillance; (4) Uses of resin infiltration."""

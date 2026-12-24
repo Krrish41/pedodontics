@@ -40,7 +40,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify local anesthetics (questionnaire item 1, *TPD4 Reference, p789*). Add composition and mechanism of action.
 * **Short Notes (5 Marks each):** (a) What are the ideal requirements of LA solution? (item 2); (b) What is the mechanism of action of local anesthesia? (item 3); (c) What is the role of vasoconstrictor when given with a local anesthetic agent? (*TOP p477*); (d) What are the constituents and their concentrations in a local anesthetic solution? (*TOP p477*).
 * **Brief Answers (2 Marks each):** (1) Role of sodium metabisulfite; (2) Fungicide used; (3) Which theory explains benzocaine? (4) Enzyme that breaks down esters; (5) Name a quinoline anesthetic.
@@ -233,7 +233,7 @@ All local anesthetics **except cocaine** dilate vessels. The vasoconstrictor:
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the local anesthetic agents used in children with their maximum doses.
 * **Short Notes (5 Marks each):** (a) Write a short note on lignocaine (questionnaire item 4, *TPD4 Reference, p789*); (b) Articaine; (c) Prilocaine and methemoglobinemia; (d) Mepivacaine in children.
 * **Brief Answers (2 Marks each):** (1) Maximum dose of lidocaine with adrenaline; (2) Treatment of methemoglobinemia; (3) Why is bupivacaine avoided in children? (4) Drug allergy that contraindicates articaine; (5) Agent with a thiophene ring."""
@@ -255,7 +255,7 @@ All local anesthetics **except cocaine** dilate vessels. The vasoconstrictor:
 | **Chloroprocaine 2%** | 11 mg/kg (p773) | Not given | Not given |
 | **Procaine** | 15-20 mg/kg (p773) | Not given | Not given |
 
-[NOTE] The books differ most for lidocaine with adrenaline: 7 mg/kg against 4 mg/kg. In the exam quote both with their source. TOP prints "4-8 mg/kg" for mepivacaine 3%; the page image is clear, but the range is unusually wide and may be a misprint.
+[NOTE] **Answer for a child: lidocaine 4.4 mg/kg, not above 300 mg, with or without adrenaline**, the long-standing AAPD dental maximum (extra). TPD4 gives 7 mg/kg with adrenaline, the manufacturer's limit; TOP gives 4 mg/kg. TOP prints "4-8 mg/kg" for mepivacaine 3%; the page image is clear, but the range is unusually wide and may be a misprint; **use 4.4 mg/kg**.
 
 ### Worked Example (extra, invented weight)
 A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
@@ -423,7 +423,7 @@ A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain anterior, middle and posterior superior alveolar nerve blocks (questionnaire item 5, *TPD4 Reference, p789*).
 * **Short Notes (5 Marks each):** (a) Write a note on infiltration anesthesia (item 6); (b) Nasopalatine nerve block; (c) Greater palatine nerve block; (d) Intraligamentary injection.
 * **Brief Answers (2 Marks each):** (1) Needle gauge and length for block and infiltration (*TOP p477*); (2) Tooth root spared by the posterior superior alveolar block; (3) Volume for a nasopalatine block; (4) Define field block; (5) Intraseptal injection.
@@ -625,7 +625,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Classification",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe in details the indications, area of activity, technique of injection of inferior alveolar nerve block in children (questionnaire item 7, *TPD4 Reference, p789*).
 * **Short Notes (5 Marks each):** (a) What are the considerations for an inferior alveolar nerve block in a child? (*TOP p477*); (b) Vazirani-Akinosi technique; (c) Mental nerve block; (d) Long buccal nerve block.
 * **Brief Answers (2 Marks each):** (1) Level of the mandibular foramen at 3, 6 and 12 years; (2) Four landmarks of the inferior alveolar block; (3) Depth of the long buccal injection; (4) Name the open mouth technique for a mandibular nerve block; (5) Area numbed by the mental block.
@@ -653,7 +653,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 | About 6 years | **At** the occlusal plane | At | TOP p472, p474 |
 | Over 6 years (figure: 12 years) | **Above** | Above | TOP p472, p474 |
 
-[NOTE] The books differ between 6 and 12 years: TPD4 injects **at** the plane for the whole period, TOP goes **above** it after 6 years. The age table of TPD4 is new in the 4th edition. Quote both.
+[NOTE] The books differ between 6 and 12 years: TPD4 injects **at** the plane for the whole period, TOP goes **above** it after 6 years. The age table of TPD4 is new in the 4th edition. **Answer: at the plane from 6 to 12 years, above it after 12.**
 
 > **TPD4:** "In children mandibular foramen is situated at a level lower than the occlusal plane of primary teeth. So, injection is made at a lower level and posteriorly." *(TPD4 Reference, p784)*
 
@@ -808,7 +808,7 @@ Usually successful for primary canines and incisors and often for primary molars
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definition",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the recent modifications in the field of local anesthesia? (questionnaire item 8, *TPD4 Reference, p789*).
 * **Short Notes (5 Marks each):** (a) What is Wand? (item 9); (b) EMLA; (c) Electronic dental anesthesia; (d) Topical anesthetics in children.
 * **Brief Answers (2 Marks each):** (1) Two flow rates of the Wand; (2) Composition of EMLA; (3) Two contraindications to electronic dental anesthesia; (4) Jet injection; (5) Iontophoresis.
@@ -964,7 +964,7 @@ Centbucridine, ropivacaine, tetrodotoxin."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the recent modifications in the field of local anesthesia? (questionnaire item 8, *TPD4 Reference, p789*). Use this topic together with the Wand, EMLA and electronic dental anesthesia.
 * **Short Notes (5 Marks each):** (a) Vibrating devices for painless injection; (b) Jet injectors; (c) Intraosseous anesthesia; (d) Single Tooth Anesthesia; (e) Buzzy system; (f) Periodontal ligament injection.
 * **Brief Answers (2 Marks each):** (1) Principle of jet injection; (2) Teeth covered by the AMSA block; (3) What does DPS stand for? (4) Disadvantage of Stabident; (5) Calibration of an insulin syringe."""
@@ -1156,7 +1156,7 @@ Also called the **intraligamentary injection (ILI)**.
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Classification",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify the complications of local anesthesia. Describe those of special concern in children and their management.
 * **Short Notes (5 Marks each):** (a) Local anesthetic toxicity; (b) Lip biting; (c) Facial paralysis after an inferior alveolar block; (d) Allergy to local anesthetics.
 * **Brief Answers (2 Marks each):** (1) Four causes of toxicity; (2) Why is syncope rare in children? (3) Cause of trismus; (4) Primary versus secondary complication; (5) Which preservative causes allergy?

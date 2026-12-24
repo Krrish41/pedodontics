@@ -45,7 +45,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define handicapped child and list out its classification (questionnaire item 1, *TPD4 Reference, p910*). Discuss the factors to be considered before treating a handicapped child (*TOP Reference, p544*).
 * **Short Notes (5 Marks each):** (a) Nowak's classification (*TOP p544*); (b) Parental attitudes to handicap (*TOP p553*); (c) Reasons for inadequate dental care.
 * **Brief Answers (2 Marks each):** (1) Dental handicap; (2) Intrinsic handicap (*TOP p544*); (3) Disability versus handicap; (4) WHO definition; (5) Overprotection and underprotection.
@@ -247,7 +247,7 @@ It must always be positive. Reasons for a negative attitude: (a) lack of educati
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the barriers in providing care to handicapped children? (questionnaire item 2, *TPD4 Reference, p910*)
 * **Short Notes (5 Marks each):** (a) Disability accessibility guidelines (item 3, *TPD4 p910*); (b) Preventive considerations in handicapped children (*TOP p544*); (c) Role of the dental assistant; (d) Wheelchair transfer.
 * **Brief Answers (2 Marks each):** (1) Slope of a ramp; (2) Modified toothbrush handle; (3) Concerns of the pediatric dentist; (4) Three types of transfer; (5) Fluoride for the handicapped child."""
@@ -424,7 +424,7 @@ Pit and fissure sealants, preventive resin restorations, and **stainless steel c
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the features, oral manifestations and treatment implications in case of dental treatment of a child of mental retardation (questionnaire item 4, *TPD4 Reference, p910*).
 * **Short Notes (5 Marks each):** (a) Clinical features of Down's syndrome (*TOP p553*); (b) Oral manifestations of Down's syndrome (*TOP p553*); (c) Classification of mental retardation (*TOP p553*); (d) Learning disability; (e) IQ tests.
 * **Brief Answers (2 Marks each):** (1) What is IQ? (*TOP p553*); (2) Causes of mental retardation (*TOP p553*); (3) Brushfield's spots; (4) Omega palate; (5) Idiot, imbecile and moron.
@@ -693,7 +693,7 @@ Excludes learning problems from visual, hearing or motor handicap, mental retard
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is cerebral palsy? How do you manage the dental treatment for such patients? (questionnaire item 5, *TPD4 Reference, p910*)
 * **Short Notes (5 Marks each):** (a) Types of cerebral palsy (*TOP p553*); (b) Oral manifestations of cerebral palsy (*TOP p553*); (c) Home dental care; (d) Persistent neonatal reflexes.
 * **Brief Answers (2 Marks each):** (1) Four P's; (2) Athetosis; (3) Rumination, pouching and pica; (4) Radiographic techniques; (5) Monoplegia and paraplegia.
@@ -925,7 +925,7 @@ Support growth and nutrition; ophthalmologic therapy by glasses and surgery; den
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify epilepsy. Describe the oral manifestations and the dental management of an epileptic child.
 * **Short Notes (5 Marks each):** (a) Office management of a seizure; (b) Oral manifestations of epilepsy; (c) Tonic-clonic seizure.
 * **Brief Answers (2 Marks each):** (1) Absence seizure; (2) Dilantin hyperplasia; (3) Drug of choice for sedation; (4) Drugs that promote seizures.
@@ -1077,7 +1077,7 @@ Support growth and nutrition; ophthalmologic therapy by glasses and surgery; den
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the features of childhood autism and the dental management of an autistic child.
 * **Short Notes (5 Marks each):** (a) Write a note on autism (questionnaire item 6, *TPD4 Reference, p910*); (b) Theories of autism; (c) Dental findings of an autistic child.
 * **Brief Answers (2 Marks each):** (1) Refrigerator mother theory; (2) Early signs of autism; (3) Rewards in behavior modification; (4) Papoose board; (5) Subtypes of ASD.
@@ -1242,7 +1242,7 @@ Only **two-thirds** achieve some functional speech; they speak infrequently *(TP
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the dental management of a visually impaired child, or of a child with hearing loss.
 * **Short Notes (5 Marks each):** (a) Classification of hearing loss; (b) Etiology of deafness; (c) Do's and don'ts of conversing with a deaf patient; (d) Communication with a blind child.
 * **Brief Answers (2 Marks each):** (1) Definition of blindness; (2) Prelingual deafness; (3) Cocktail party effect; (4) Hearing aid and handpiece; (5) Ototoxic drugs.
@@ -1456,7 +1456,7 @@ CHAPTERS += [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify heart disease in children and describe the dental management of a child with congenital heart disease.
 * **Short Notes (5 Marks each):** (a) Explain prophylactic antibiotic regimen (questionnaire item 7, *TPD4 Reference, p910*); (b) Infective endocarditis; (c) Rheumatic fever; (d) Procedures that need prophylaxis.
 * **Brief Answers (2 Marks each):** (1) Tetralogy of Fallot; (2) Jones criteria; (3) Dose of amoxicillin for a child; (4) Drug in penicillin allergy; (5) Distal shoe in heart disease.
@@ -1643,7 +1643,7 @@ CHAPTERS += [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the oral manifestations and the dental management of a child with diabetes mellitus.
 * **Short Notes (5 Marks each):** (a) Hypoglycemic attack in the dental chair; (b) Oral manifestations of diabetes; (c) Type I versus type II diabetes.
 * **Brief Answers (2 Marks each):** (1) Diabetic sialadenosis; (2) Kussmaul's respiration; (3) Appointment timing; (4) Adrenaline in a diabetic.
@@ -1823,7 +1823,7 @@ CHAPTERS += [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the dental findings and management of a child with chronic renal failure (*TOP Reference, p580*).
 * **Short Notes (5 Marks each):** (a) Asthma in the dental office; (b) Cystic fibrosis; (c) Radiographic findings in renal disease.
 * **Brief Answers (2 Marks each):** (1) Why is caries low in cystic fibrosis? (2) Drugs avoided in asthma; (3) Brown tumor; (4) Timing of treatment and dialysis; (5) Steroid cover.
@@ -2002,7 +2002,7 @@ Anemia is printed as "monocytic normochromic"; **normocytic** is the probable re
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the oral manifestations of leukemia in children and the dental management of a leukemic child.
 * **Short Notes (5 Marks each):** (a) Classification of leukemia; (b) Sickle cell anemia; (c) Thalassemia major; (d) Aplastic anemia; (e) Oral features of deficiency anemias.
 * **Brief Answers (2 Marks each):** (1) Numb chin syndrome; (2) Platelet levels for dental care; (3) Hunter glossitis; (4) Chipmunk facies; (5) Diffusion hypoxia.
@@ -2209,7 +2209,7 @@ Anemia is printed as "monocytic normochromic"; **normocytic** is the probable re
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the oral manifestation and management of hemophilic patient in dental operatory (questionnaire item 8, *TPD4 Reference, p910*).
 * **Short Notes (5 Marks each):** (a) Types of hemophilia (*TOP p579*); (b) Oral manifestations of platelet disorders (*TOP p580*); (c) Von Willebrand's disease; (d) Idiopathic thrombocytopenic purpura; (e) Replacement therapy (*TOP p579*).
 * **Brief Answers (2 Marks each):** (1) Antifibrinolytics (*TOP p579*); (2) Christmas disease; (3) DDAVP; (4) Local anesthesia in hemophilia; (5) Factor level for extraction.
@@ -2441,7 +2441,7 @@ Anemia is printed as "monocytic normochromic"; **normocytic** is the probable re
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the oral manifestations of HIV infection in children and the precautions in the dental office.
 * **Short Notes (5 Marks each):** (a) Modes of transmission; (b) Candidiasis in HIV and its treatment; (c) HIV associated gingivitis and periodontitis; (d) Disinfection against HIV.
 * **Brief Answers (2 Marks each):** (1) Causative factor of herpes zoster (*TOP Reference, p580*); (2) First seropositive infant in India (*TOP p580*); (3) Window period; (4) Hairy leukoplakia; (5) Zidovudine.

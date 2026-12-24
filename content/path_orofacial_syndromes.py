@@ -34,7 +34,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write in detail the clinical features of Down syndrome *(TPD4 questionnaire, p969)*.
 * **Short Notes (5 Marks each):** (a) Turner syndrome *(TPD4 p969)*; (b) Etiology and dental findings of Down's syndrome *(TOP self-assessment, p615)*; (c) Klinefelter syndrome; (d) Classification of orofacial syndromes.
 * **Brief Answers (2 Marks each):** (1) Define syndrome; (2) Brushfield spots; (3) Trisomy 13; (4) Trisomy 18; (5) Eruption in Turner and in Down syndrome."""
@@ -143,7 +143,7 @@ The three figures add to 102.8%, so one is probably a misprint.
                 "content": """*(TPD4 p961)* Klinefelter et al., **1942**. **Extra X chromosome in males** *(TOP p613)*.
 
 * Postpubertal males: **small testes, azoospermia, gynecomastia**. Usually diagnosed at puberty.
-* **Growth:** unremarkable to 3 years; average or slightly tall adults from **leg length**. TOP prints "relatively short limbs" *(p613)*: conflict.
+* **Growth:** unremarkable to 3 years; average or slightly tall adults from **leg length**. **Answer: long limbs**; TOP prints "relatively short limbs" *(p613)*.
 * **Performance:** delayed speech and emotional development, poor gross motor coordination; average **IQ about 90**. Adults may have behavior problems, alcoholism, depression, mania; many lead normal married lives.
 * **Hormones:** defective Leydig cells; testosterone **50% or less** of normal; FSH and LH normal or high; fourfold urinary gonadotropin.
 * **Craniofacial:** smaller calvaria and cranial base angle, larger gonial angle, both jaws tend to **prognathism**, **larger permanent crowns, taurodontism**.
@@ -223,7 +223,7 @@ The three figures add to 102.8%, so one is probably a misprint.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the syndromes affecting bone and describe the general and oral features of cleidocranial dysplasia.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of cleidocranial dysostosis *(TPD4 questionnaire, p969)*; (b) Infantile cortical hyperostosis; (c) McCune-Albright syndrome; (d) Osteopetrosis; (e) Ellis-van Creveld syndrome; (f) Marfan syndrome.
 * **Brief Answers (2 Marks each):** (1) In which syndrome are cafe-au-lait spots found? *(TOP p615)*; (2) FGFR3; (3) Ground-glass appearance; (4) CBFA1; (5) Arachnodactyly."""
@@ -414,7 +414,7 @@ TPD4 gives both retrognathia and common mandibular prognathism *(p963)*."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the syndromes with craniosynostosis and their oral manifestations.
 * **Short Notes (5 Marks each):** (a) Apert's syndrome *(TPD4 questionnaire, p969)*; (b) Rubinstein-Taybi syndrome *(TPD4 p969)*; (c) Crouzon syndrome; (d) Beckwith-Wiedemann syndrome; (e) Hemihyperplasia.
 * **Brief Answers (2 Marks each):** (1) Apert versus Crouzon; (2) Cloverleaf skull; (3) Broad thumbs; (4) Causes of macroglossia; (5) Bloom syndrome."""
@@ -560,7 +560,7 @@ TPD4 gives both retrognathia and common mandibular prognathism *(p963)*."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe mandibulofacial dysostosis. Add a note on Pierre Robin syndrome.
 * **Short Notes (5 Marks each):** (a) Treacher Collins syndrome; (b) Pierre Robin sequence; (c) Goldenhar syndrome *(TOP self-assessment, p615)*; (d) Progressive hemifacial atrophy; (e) Papillon-Lefevre syndrome; (f) Van der Woude syndrome.
 * **Brief Answers (2 Marks each):** (1) In which syndrome is the mandible extremely retrognathic? *(TOP p615)*; (2) Glossoptosis; (3) Lip pits; (4) TCOF1; (5) Noonan versus Turner."""
@@ -717,7 +717,7 @@ Treatment and genetics are in the periodontal topic on systemic disease (Chapter
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Tabulate the etiology and craniofacial features of the common syndromes in children.
 * **Short Notes (5 Marks each):** (a) Hurler's syndrome *(TOP self-assessment, p615)*; (b) Gorlin-Goltz syndrome; (c) Ehlers-Danlos syndrome; (d) Sturge-Weber syndrome.
 * **Brief Answers (2 Marks each):** (1) Aldrich syndrome; (2) Horner's syndrome; (3) Stevens-Johnson syndrome; (4) Aniridia; (5) Bloch-Sulzberger syndrome."""

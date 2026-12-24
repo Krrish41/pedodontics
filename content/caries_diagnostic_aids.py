@@ -37,7 +37,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify the diagnostic aids in dental caries and describe the conventional methods. (*TPD4 questionnaire, p544*)
 * **Short Notes (5 Marks each):** (a) Caries detector dyes (*TPD4 p544; TOP p207*); (b) Clinical methods of diagnosing caries (*TOP p207*); (c) Reasons the use of the explorer has been condemned (*TOP p207*).
 * **Brief Answers (2 Marks each):** (1) Tooth separation; (2) UV illumination; (3) Limitations of radiographs; (4) Dyes for enamel and for dentin caries; (5) In vitro methods of caries detection; (6) ICDAS codes; (7) ADA categories of caries."""
@@ -266,7 +266,7 @@ Right angle probe (**No. 6**); back action probe (**No. 17**); shepherd's crook 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the advanced methods of radiographic diagnosis? (*TPD4 questionnaire, p544*)
 * **Short Notes (5 Marks each):** (a) Digital radiography; (b) Digital subtraction radiography; (c) TACT.
 * **Brief Answers (2 Marks each):** (1) Principle of DSR; (2) Drawbacks of digital sensors; (3) MRMI; (4) Photo stimulable phosphor; (5) Xeroradiography; (6) Microtomography; (7) CBCT in caries diagnosis."""
@@ -406,7 +406,7 @@ TACT is effective for recurrent caries (printed 'primary stimulated recurrent ca
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** List the newer methods of caries detection and describe the light and laser based methods. (*TOP self-assessment, p207*)
 * **Short Notes (5 Marks each):** (a) Principle and working of DIAGNOdent (*TPD4 questionnaire, p544*); (b) What is QLF? (*TPD4 p544*); (c) FOTI and DIFOTI; (d) D-Carie mini (*TPD4 p544*).
 * **Brief Answers (2 Marks each):** (1) DIAGNOdent readings; (2) Midwest Caries ID; (3) Fluorescence camera; (4) WFOTI; (5) DELF; (6) Optical coherence tomography; (7) Canary System."""
@@ -602,7 +602,7 @@ TACT is effective for recurrent caries (printed 'primary stimulated recurrent ca
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss electrical conductance and ultrasonic methods in the diagnosis of caries.
 * **Short Notes (5 Marks each):** (a) CarieScan Pro (*TPD4 questionnaire, p544*); (b) Caries meter; (c) Ultrasound caries detector.
 * **Brief Answers (2 Marks each):** (1) Values of the caries meter; (2) Vanguard detector; (3) Infrared thermography; (4) Species specific monoclonal antibodies; (5) Intraoral television camera."""

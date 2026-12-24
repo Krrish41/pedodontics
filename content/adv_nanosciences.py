@@ -31,7 +31,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define nanotechnology. Enumerate the various nanosystems used in pedodontics *(TPD4 questionnaire, p1029)*.
 * **Short Notes (5 Marks each):** (a) Size-dependent properties of a nanosystem *(p1029)*; (b) Bottom-up and top-down synthesis.
 * **Brief Answers (2 Marks each):** (1) Feynman; (2) Taniguchi; (3) Ostwald ripening; (4) Lithography; (5) Range of the nanoscale."""
@@ -160,7 +160,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the various nanosystems used in pedodontics and describe nanocomposites *(TPD4 questionnaire, p1029)*.
 * **Short Notes (5 Marks each):** (a) Nano-adhesive systems *(p1029)*; (b) Nano GIC *(p1029)*; (c) Nanofilled versus microfilled composite.
 * **Brief Answers (2 Marks each):** (1) Nanohybrid composite; (2) Silane coupling agent; (3) Nanocluster; (4) Why nanofillers look translucent; (5) Drawback of nanocomposites."""
@@ -301,7 +301,7 @@ It is a **surfactant** in the precured resin and a **bonding agent** during curi
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Elaborate the features of the nano-implant *(TPD4 questionnaire, p1029)*.
 * **Short Notes (5 Marks each):** (a) Nanoscale surface and cell attachment; (b) Nanobots in dentistry.
 * **Brief Answers (2 Marks each):** (1) Cell adhesion selectivity; (2) Wettability; (3) RGD proteins; (4) Surface roughness of bone."""

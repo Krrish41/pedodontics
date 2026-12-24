@@ -31,7 +31,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define dental home. Discuss its characteristics and advantages (*from the questionnaire, TPD4 p56*).
 * **Short Notes (5 Marks each):** (a) Medical home concept; (b) Characteristics of a dental home; (c) ABCD program.
 * **Brief Answers (2 Marks each):** (1) AAPD definition of dental home; (2) By what age should it be established? (3) Who described the term? (4) Meaning of "culturally competent"; (5) Meaning of "comprehensive"."""
@@ -160,7 +160,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Advantages of a dental home; (b) Specialized care referral; (c) Anticipatory guidance; (d) Individualized recall.
 * **Brief Answers (2 Marks each):** (1) Risk factors considered in prevention; (2) Why is a fixed recall outdated? (3) Example of tracking a preventive intervention; (4) Benefit to children with special needs; (5) Effect of familiarity on behavior."""
             },

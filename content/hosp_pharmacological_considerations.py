@@ -39,7 +39,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the principles of pediatric pharmacology? (questionnaire item 1, *TPD4 Reference, p885*).
 * **Short Notes (5 Marks each):** (a) Drug absorption in infants; (b) Hepatic and renal immaturity and drug toxicity; (c) Why neonates need lower antibiotic doses.
 * **Brief Answers (2 Marks each):** (1) Why are syrups avoided at night? (2) Minimum oxygen concentration during anesthesia; (3) Barbiturates and porphyria; (4) Effect of long steroid therapy on growth.
@@ -164,7 +164,7 @@ Hence a **lower antibiotic dosing** is required in neonates."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the various drug dosage formulas and explain in detail about dosage calculation using body surface area (questionnaire item 2, *TPD4 Reference, p885*).
 * **Short Notes (5 Marks each):** (a) Clark's and Young's rules; (b) Body surface area method; (c) Gabius' and Catzel's fractions.
 * **Brief Answers (2 Marks each):** (1) Fried's rule; (2) Dilling's rule; (3) DuBois formula; (4) Augsberger's rule.
@@ -342,7 +342,7 @@ A small child has a large surface for the weight, and metabolism, water loss and
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify analgesics and discuss their use in children with dosages (self-assessment item 2, *TOP Reference, p536*).
 * **Short Notes (5 Marks each):** (a) Pain perception and pain reaction; (b) AAPD guidelines on analgesics; (c) Combination therapy for pain; (d) Prescription after extraction of an infected tooth in a seven year old (self-assessment item 3, *TOP p536*).
 * **Brief Answers (2 Marks each):** (1) Paracetamol dose; (2) Ibuprofen dose; (3) Why not aspirin below 12 years; (4) Three narcotic analgesics.
@@ -536,7 +536,7 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Principles of antibiotic therapy in children, with the AAPD guidelines for dental conditions.
 * **Short Notes (5 Marks each):** (a) Antibiotic prophylaxis: which cases need it? (self-assessment item 4, *TOP Reference, p536*); (b) Development of oral microflora; (c) Antibiotic resistance; (d) Complications of antibiotic therapy (item 5, *TOP p536*).
 * **Brief Answers (2 Marks each):** (1) Define antibiotic prophylaxis; (2) First oral streptococcus; (3) Antibiotic for an avulsed tooth; (4) Amoxicillin dose for prophylaxis.
@@ -709,7 +709,7 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Which are the antibiotics commonly prescribed in pediatric dentistry? Give doses, actions and side effects (self-assessment item 1, *TOP Reference, p536*).
 * **Short Notes (5 Marks each):** (a) Amoxicillin; (b) Metronidazole; (c) Cotrimoxazole; (d) Complications of antibiotic therapy (item 5, *TOP p536*).
 * **Brief Answers (2 Marks each):** (1) Child dose of amoxicillin; (2) Age limit of tetracycline; (3) Mode of action of erythromycin; (4) Drug for anaerobes.

@@ -34,7 +34,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Differentiate between primary and permanent teeth (*TPD4 questionnaire, p591*). Add the clinical importance of each difference.
 * **Short Notes (5 Marks each):** (a) Define operative dentistry and give the importance of primary teeth (*TPD4 questionnaire, p591*); (b) Functions of deciduous teeth (*TOP self-assessment, p284*); (c) Pulpal differences between primary and permanent teeth.
 * **Brief Answers (2 Marks each):** (1) Enamel rod direction at the cervix; (2) Neonatal line; (3) Why primary teeth are called milk teeth; (4) Localization of infection in primary teeth (*TOP self-assessment, p284*); (5) Site of accessory canals."""
@@ -118,10 +118,10 @@ CHAPTERS = [
 | **Potential for repair** | High | Less | TOP p282 |
 | **Accessory canals** | In the **furcation**; pulp floor porous | At the **root apices**; pulp floor has none | TPD4 p576; TOP p283 |
 | **Regressive changes** | None seen | Calcifications and pulp stones | TPD4 p576 |
-| **Root canals** | Ribbon like (Hibbard and Ireland 1957) | See the conflict below | TPD4 p576; TOP p283 |
+| **Root canals** | Ribbon like (Hibbard and Ireland 1957) | Well defined, less branching | TPD4 p576; TOP p283 |
 
 * The pulp chamber in both dentitions closely follows the surface shape of the crown *(TOP p282)*.
-* **Books differ on canals:** TPD4 p576 says permanent canals are "more tortuous and curved". TOP p283 says the primary radicular pulp follows a "thin, tortuous and branching path" and permanent canals are well defined with less branching."""
+* **Answer:** primary canals are ribbon-like, thin and branching; permanent canals are better defined. The books: TPD4 p576 says permanent canals are "more tortuous and curved". TOP p283 says the primary radicular pulp follows a "thin, tortuous and branching path" and permanent canals are well defined with less branching."""
             },
             {
                 "title": "6. Histological and Mineral Differences",
@@ -226,7 +226,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify cavity preparation and give the principles of cavity preparation (*TPD4 questionnaire, p591*).
 * **Short Notes (5 Marks each):** (a) Finn's classification of cavities (*TOP self-assessment, p298*); (b) Newer classification based on site and size (*TOP self-assessment, p289*); (c) Components of Black's classification (*TOP self-assessment, p289*).
 * **Brief Answers (2 Marks each):** (1) Class VI cavity; (2) Compound cavity; (3) Baume's classification; (4) What is size 3? (5) Charbeneu's Class VI."""
@@ -374,7 +374,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the principles of cavity preparation (*TPD4 questionnaire, p591*). How does the recent concept differ from Black's? (*TOP self-assessment, p289*)
 * **Short Notes (5 Marks each):** (a) Difference between resistance and retention (*TOP self-assessment, p298*); (b) Outline form; (c) Iatrogenic factors affecting the pulp; (d) Extension for prevention.
 * **Brief Answers (2 Marks each):** (1) Convenience form; (2) Kidd and Smith sequence; (3) Critical temperatures for the pulp; (4) Remaining dentin thickness; (5) Pressure during cutting."""
@@ -591,7 +591,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the modifications of cavity preparation in primary teeth. What are the specific modifications of Class II cavities in primary molars? (*TOP self-assessment, p298*)
 * **Short Notes (5 Marks each):** (a) Class II cavity in the first primary molar; (b) Class III cavity in primary teeth; (c) Fissure anatomy of the young permanent first molar; (d) Isthmus of the primary molar (*TOP self-assessment, p298*).
 * **Brief Answers (2 Marks each):** (1) Rodda's recommendation; (2) Kennedy on dovetail; (3) Why the gingival seat is not bevelled; (4) Depth of Class I; (5) Axiopulpal line angle."""
@@ -683,7 +683,7 @@ CHAPTERS = [
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
                 "content": """* **Four numbers:** 0.5 mm into dentin, 1.5 to 2.0 mm total, 1.6 mm to the pulp horn, 1 mm Rodda *(TPD4 p579)*.
-* **Catch question:** how wide is the isthmus? Quote both: half *(TPD4 p579)*, one third *(TOP p296)*.
+* **Catch question:** how wide is the isthmus? **One third** of the intercuspal width *(TOP p296)*; TPD4 allows up to half *(p579)*.
 * **Catch question:** which ridge is spared in the upper second primary molar? The oblique ridge *(TPD4 p579)*."""
             },
             {
@@ -751,7 +751,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe rubber dam components and its placement techniques (*TPD4 questionnaire, p591*).
 * **Short Notes (5 Marks each):** (a) Need for isolation in pedodontics; (b) Saliva ejectors; (c) Split dam technique; (d) Quick dam (*TOP self-assessment, p298*); (e) Clamps for primary teeth.
 * **Brief Answers (2 Marks each):** (1) Who introduced rubber dam? (2) Thickness of sheets; (3) Euphemisms; (4) Rubber dam napkin; (5) OraSeal; (6) Contraindications."""
@@ -1035,7 +1035,7 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is matricing? Enumerate the new systems (*TPD4 questionnaire, p591*). Add wedges.
 * **Short Notes (5 Marks each):** (a) Matrices used in pedodontics (*TOP self-assessment, p298*); (b) Wedges; (c) Sectional matrix; (d) Ideal requirements of a matrix.
 * **Brief Answers (2 Marks each):** (1) Rationale for a matrix; (2) Light reflecting wedge; (3) T-band; (4) Wedge height; (5) Matrix for Class V."""
@@ -1192,7 +1192,7 @@ A wedge should press the band to healthy tooth through its entire buccolingual l
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is air abrasion technology? (*TPD4 questionnaire, p591*) Describe its principle, procedure, uses and precautions.
 * **Short Notes (5 Marks each):** (a) Kinetic cavity preparation; (b) Operating parameters of air abrasion; (c) Advantages of air abrasion in children.
 * **Brief Answers (2 Marks each):** (1) Particle used; (2) Airdent; (3) RONDOflex plus; (4) Working distance; (5) Complication."""

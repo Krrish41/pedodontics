@@ -39,7 +39,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Principles of minor oral surgery in children, with flap design and suture materials.
 * **Short Notes (5 Marks each):** (a) What are the common suture materials used in children? (self-assessment item 1, *TOP Reference, p496*); (b) What are the requirements of flap design? (item 2); (c) What are the indications for incisional biopsy? (item 6); (d) Incision and drainage.
 * **Brief Answers (2 Marks each):** (1) Envelope flap; (2) Fixative for a biopsy; (3) When does a swelling "point"? (4) Suture for skin closure; (5) Why sound bone under a suture line?"""
@@ -183,7 +183,7 @@ Swelling and pain fall dramatically."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the clinical features and technique of removal of ranula (questionnaire item 2, *TPD4 Reference, p843*). Add mucocele.
 * **Short Notes (5 Marks each):** (a) Write a short note on mucocele (item 1, *TPD4 p843*); (b) What is the treatment of ranula? (item 4, *TOP p496*); (c) Why is enucleation contraindicated in ranula? (item 5, *TOP p496*); (d) Lesions of the newborn; (e) Eruption cyst.
 * **Brief Answers (2 Marks each):** (1) Epstein's pearls; (2) Bohn's nodules; (3) Plunging ranula; (4) Origin of the word ranula; (5) Ducts of Rivini.
@@ -367,7 +367,7 @@ Swelling and pain fall dramatically."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain maxillary frenectomy (questionnaire item 3, *TPD4 Reference, p843*). Describe the clinical implications and management of ankyloglossia (item 4).
 * **Short Notes (5 Marks each):** (a) What is a tongue-tie? (item 3, *TOP p496*); (b) Diagnosis of an abnormal frenum; (c) Z-plasty; (d) Timing of frenectomy in midline diastema.
 * **Brief Answers (2 Marks each):** (1) Frenectomy versus frenotomy; (2) Blanching test; (3) Tectolabial bands; (4) Heart-shaped tongue; (5) Bell shaped defect.
@@ -535,7 +535,7 @@ Observation and history are sufficient. Short, thick frenum with decreased mobil
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Management of odontogenic cysts in children.
 * **Short Notes (5 Marks each):** (a) What is marsupialization? (self-assessment item 7, *TOP Reference, p496*); (b) Traumatic bone cyst; (c) Removal of an impacted supernumerary tooth; (d) Odontoma; (e) SLOB rule.
 * **Brief Answers (2 Marks each):** (1) Marsupialization versus enucleation; (2) Best radiograph for a deeply impacted tooth with a cyst; (3) Types of odontoma; (4) Lining of a traumatic bone cyst.
@@ -700,7 +700,7 @@ TOP also illustrates an **impacted primary central incisor** exposed after bone 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 Marks):** Osteomyelitis of the jaws in children: etiology, features, radiology and treatment.
 * **Short Notes (5 Marks each):** (a) Acute osteomyelitis in infants; (b) Chronic osteomyelitis; (c) Radiological picture.
 * **Brief Answers (2 Marks each):** (1) Organism; (2) Sequestrum; (3) Saucerization; (4) Exanthemata that precede it.
@@ -849,7 +849,7 @@ TOP illustrates osteomyelitis of the mandible treated by curettage *(Fig. 10.14,
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 Marks):** Define apicoectomy. Give indications, contraindications and technique.
 * **Short Notes (5 Marks each):** (a) Indications and contraindications; (b) Flap design in apicoectomy; (c) Retrofilling materials.
 * **Brief Answers (2 Marks each):** (1) Purpose of the bevel; (2) How much root is removed? (3) Ochsenbein-Luebke flap.

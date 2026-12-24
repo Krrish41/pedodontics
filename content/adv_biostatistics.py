@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** (a) Define biostatistics and explain its uses in dentistry; (b) Classify the different types of charts for presentation of data *(TPD4 questionnaire, p1085)*.
 * **Short Notes (5 Marks each):** (a) Types of data; (b) Histogram and frequency polygon; (c) Census.
 * **Brief Answers (2 Marks each):** (1) Nominal and ordinal data; (2) Interval and ratio scale; (3) Pie chart; (4) Pictogram; (5) John Graunt."""
@@ -197,7 +197,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are sampling methods? *(TPD4 questionnaire, p1085)*
 * **Short Notes (5 Marks each):** (a) Stratified random sampling; (b) Cluster sampling *(TOP self-assessment, p706)*; (c) Multistage sampling *(TOP p706)*; (d) Pathfinder survey; (e) Errors in sampling.
 * **Brief Answers (2 Marks each):** (1) What is sampling? *(TOP p706)*; (2) Sampling frame; (3) Sample interval; (4) Pilot study; (5) Nonresponse."""
@@ -392,7 +392,7 @@ A **pilot study** gives an idea of the size; statisticians should be consulted."
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the measures of central tendency and dispersion.
 * **Short Notes (5 Marks each):** (a) Standard deviation *(TPD4 questionnaire, p1085)*; (b) Normal distribution; (c) Mean, median and mode; (d) Coefficient of variation.
 * **Brief Answers (2 Marks each):** (1) Formula for standard deviation *(TOP self-assessment, p706)*; (2) Median; (3) Mode; (4) Range; (5) Gaussian curve."""
@@ -572,7 +572,7 @@ If data are normal, the mean and SD describe them completely. Data that are not 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are tests of significance? *(TPD4 questionnaire, p1085)*
 * **Short Notes (5 Marks each):** (a) Chi-square test; (b) ANOVA; (c) Parametric and nonparametric tests.
 * **Brief Answers (2 Marks each):** (1) Karl Pearson; (2) F ratio; (3) Goodness of fit; (4) Student's t test; (5) Mann-Whitney test."""

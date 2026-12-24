@@ -36,7 +36,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify amalgam and write a note on its clinical application (*TPD4 questionnaire, p607*).
 * **Short Notes (5 Marks each):** (a) Requirements of an ideal restorative material; (b) Amalgamation reaction; (c) Trituration and condensation; (d) Creep; (e) Zinc free alloy (*TOP self-assessment, p320*).
 * **Brief Answers (2 Marks each):** (1) What is amalgam? (*TOP self-assessment, p320*); (2) Gamma 2 phase; (3) Mulling; (4) Delayed expansion; (5) Gallium alloy."""
@@ -228,7 +228,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write about mercury toxicity (*TPD4 questionnaire, p607*) and the steps for mercury hygiene in the operatory.
 * **Short Notes (5 Marks each):** (a) Waste management of amalgam and other restorative materials (*TPD4 questionnaire, p607*); (b) Bonded amalgam restoration; (c) Copal varnish and resin bond under amalgam.
 * **Brief Answers (2 Marks each):** (1) Minamata disease; (2) Safe mercury level; (3) Amalgam tattoo; (4) Panavia EX; (5) Gallium alloy."""
@@ -365,7 +365,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify composites and explain its various types (*TPD4 questionnaire, p607*).
 * **Short Notes (5 Marks each):** (a) Types of composite resins (*TOP self-assessment, p320*); (b) Flowable composite; (c) Compomer; (d) Ormocer; (e) Silorane; (f) Giomer.
 * **Brief Answers (2 Marks each):** (1) Coupling agent; (2) Bowen; (3) Camphorquinone; (4) Dual cure; (5) Condensable composite."""
@@ -548,7 +548,7 @@ Nanocomposite, antimicrobial and stimuli responsive composites, nanoionomer and 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the properties of composite resin and the clinical steps of its placement in a child.
 * **Short Notes (5 Marks each):** (a) Difference between conditioning and etching (*TOP self-assessment, p320*); (b) Prerequisites for etching (*TOP self-assessment, p320*); (c) Factors influencing polymerization; (d) Incremental build up; (e) Resin-dentin bonding.
 * **Brief Answers (2 Marks each):** (1) Smear layer (*TOP self-assessment, p320*); (2) Depth of cure; (3) LCTE; (4) HEMA allergy; (5) Contraindications of composite."""
@@ -748,7 +748,7 @@ Nanocomposite, antimicrobial and stimuli responsive composites, nanoionomer and 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the uses, advantages and disadvantages of calcium hydroxide? (*TPD4 questionnaire, p607*) Describe its role in endodontics (*TPD4 questionnaire, p607*).
 * **Short Notes (5 Marks each):** (a) Mechanism of action of calcium hydroxide; (b) Weeping canal; (c) Lining materials; (d) Zinc oxide eugenol.
 * **Brief Answers (2 Marks each):** (1) Who introduced calcium hydroxide? (2) Three histologic zones; (3) Dycal; (4) pH; (5) Quicklime."""
@@ -916,7 +916,7 @@ Nanocomposite, antimicrobial and stimuli responsive composites, nanoionomer and 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify GIC and give its composition (*TPD4 questionnaire, p607*). Add the setting reaction (*TOP self-assessment, p320*).
 * **Short Notes (5 Marks each):** (a) Setting reaction of glass ionomer; (b) Classification by intended application; (c) Properties of glass ionomer; (d) Dispensing and mixing.
 * **Brief Answers (2 Marks each):** (1) ASPA IV; (2) Role of tartaric acid; (3) Cryolite; (4) Powder liquid ratios; (5) Tri cure."""
@@ -1131,7 +1131,7 @@ Acid base reaction, a little slower; **light** activated poly HEMA; then **oxida
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the modifications of GIC? (*TPD4 questionnaire, p607*) Add indications, contraindications, merits and demerits.
 * **Short Notes (5 Marks each):** (a) Resin modified glass ionomer (*TOP self-assessment, p320*); (b) Ion exchange adhesion (*TOP self-assessment, p320*); (c) Water balance; (d) Cermet; (e) Compomer versus glass ionomer.
 * **Brief Answers (2 Marks each):** (1) Miracle mix; (2) Fluoride reservoir; (3) Anhydrous cement; (4) Fuji IX; (5) Bioactive materials."""
@@ -1310,7 +1310,7 @@ Acid base reaction, a little slower; **light** activated poly HEMA; then **oxida
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the recent advances in tooth coloured restorative materials used in children.
 * **Short Notes (5 Marks each):** (a) Zirconomer; (b) Nanoionomer; (c) Nanocomposite; (d) Smart or stimuli responsive composite; (e) Antimicrobial composite; (f) Modifications of GIC (*TPD4 questionnaire, p607*).
 * **Brief Answers (2 Marks each):** (1) White amalgam; (2) Filler of zirconomer; (3) Release on command; (4) Bonding of nanoionomer; (5) Zirconomer in ART."""

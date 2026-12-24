@@ -32,7 +32,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify rotary endodontic systems (*TPD4 questionnaire, p730*). Add their development and features.
 * **Short Notes (5 Marks each):** (a) ProTaper system; (b) ProFile instrument; (c) History of rotary endodontics.
 * **Brief Answers (2 Marks each):** (1) Oltramare; (2) Giromatic; (3) Heroshaper; (4) Speed of the K3 system; (5) Disadvantage of Light-speed."""
@@ -195,7 +195,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the technique of biomechanical preparation using ProTaper rotary system in children (*TPD4 questionnaire, p730*).
 * **Short Notes (5 Marks each):** (a) What are the precautions to be exercised while using rotary system in children (*TPD4 questionnaire, p730*)?; (b) What are the recent modifications in rotary endodontics (*TPD4 questionnaire, p730*)?; (c) Cleaning of rotary Ni-Ti instruments.
 * **Brief Answers (2 Marks each):** (1) Why is the S1 file avoided?; (2) Why is crown-down not needed?; (3) Role of the H file; (4) Reciproc; (5) M-Wire; (6) Working length in a primary tooth; (7) Why is floss tied to hand files?"""
@@ -391,7 +391,7 @@ Ni-Ti rotary files are designed for **conical** canals. Most primary molar canal
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the different rotary systems used in primary tooth? (*TPD4 questionnaire item 3, p730*.) Add the technique of one system.
 * **Short Notes (5 Marks each):** (a) Kedo file system; (b) PrimePedo files; (c) Pro-AF-Baby files.
 * **Brief Answers (2 Marks each):** (1) Who introduced Kedo files? (2) Variably variable taper; (3) Kedo-SG blue; (4) Use of the U1 file; (5) B0 file."""
@@ -476,7 +476,7 @@ Length, taper, colors, tip sizes and uses of D1, E1 and U1 are the same in all t
 
 **Features (Fig. 56.9B):** controlled memory, short length, stopper marker ring, better durability and fatigue resistance.
 
-**Conflict kept:** starting the engine after entering the orifice *(p726)* differs from the general rule to insert and withdraw while rotating *(p729)*."""
+**Answer:** enter and leave the canal with the file **already rotating**. The book: starting the engine after entering the orifice *(p726)* differs from the general rule to insert and withdraw while rotating *(p729)*."""
             },
             {
                 "title": "7. Technique: Pro-AF-Baby",

@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define pulp revascularization. Discuss its rationale and the biological concept of regenerative endodontics.
 * **Short Notes (5 Marks each):** (a) What are the triads of tissue regeneration (*TPD4 questionnaire, p1048*)? (b) Difference between pulp regeneration and revascularization (*TPD4 questionnaire, p1048*); (c) Scaffolds in regenerative endodontics; (d) Platelet-rich fibrin.
 * **Brief Answers (2 Marks each):** (1) Revitalization; (2) SCAP; (3) Ideal properties of a scaffold; (4) Chitosan; (5) Three goals of Banchs and Trope."""
@@ -246,7 +246,7 @@ Three goals of a regenerative endodontic procedure in an immature tooth:
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is the procedure for revascularization and what are its limitations (*TPD4 questionnaire, p1048*)?
 * **Short Notes (5 Marks each):** (a) Triple antibiotic paste; (b) Case selection for regenerative endodontics; (c) Follow-up after revascularization; (d) Autologous fibrin matrix.
 * **Brief Answers (2 Marks each):** (1) Why is epinephrine avoided?; (2) Role of EDTA; (3) Concentration of NaOCl and why; (4) Material for the coronal seal; (5) Why is instrumentation of the walls avoided?"""
@@ -444,7 +444,7 @@ Necrosis or infection; periodontal status; periapical lesions; stage of root dev
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the problems, merits and limitations of revascularization of immature necrotic teeth.
 * **Short Notes (5 Marks each):** (a) Histology of the regenerated tissue; (b) Discoloration after revascularization and its prevention; (c) Limitations of revascularization (*TPD4 questionnaire, p1048*).
 * **Brief Answers (2 Marks each):** (1) Collapse of MTA; (2) Root Canal Projector; (3) Four healing outcomes; (4) Two merits; (5) Goals of apexogenesis by Webber."""

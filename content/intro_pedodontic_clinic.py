@@ -32,7 +32,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the design of a pedodontic clinic (*TPD4 questionnaire, p62, as "dental clinic"*).
 * **Short Notes (5 Marks each):** (a) Play and waiting area; (b) Colors, smells and sounds; (c) Front desk; (d) Team approach.
 * **Brief Answers (2 Marks each):** (1) Place memory; (2) Horse-shoe traffic pattern; (3) White coat anxiety; (4) Audiovisual aids; (5) Compartments of the clinic."""
@@ -200,7 +200,7 @@ Both are correct in their own book: quote the source. TPD4 also says bright colo
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Factors in the dental set-up that affect child behavior; (b) Instructions to parents before a dental visit; (c) Attitudes of children towards dentistry; (d) Attitude of a pedodontist.
 * **Brief Answers (2 Marks each):** (1) What is an "I" message? (2) Language competence by Pinkham; (3) Two instructions to parents; (4) What do children dislike about the chair? (5) When does a crying child worry you?"""
             },
@@ -348,7 +348,7 @@ Discuss these **away from the child**."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Design of equipment in a pedodontic clinic; (b) Additional considerations in a clinic that treats young children; (c) Positioning the child in the dental chair; (d) Four handed dentistry.
 * **Brief Answers (2 Marks each):** (1) Height of door knobs; (2) Quiet operatory; (3) Contour chair; (4) Use of Patco doors; (5) Preparatory room."""
             },

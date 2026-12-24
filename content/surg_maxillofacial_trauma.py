@@ -37,7 +37,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Epidemiology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give the incidence and site prevalence of maxillofacial trauma in children. (Textbook questionnaire item 1, *TPD4 Reference, p856*.)
 * **Long Essay (15 Marks):** Provide a brief narration on the history, clinical evaluation and emergent care in a pediatric trauma patient with maxillofacial injuries. (*TOP Reference, p532*.)
 * **Short Notes (5 Marks each):** (a) Radiographic examination in trauma patients (item 2); (b) Why are children less prone to midfacial fractures? (*TOP p532*); (c) Glasgow coma scale in children; (d) Differences between pediatric and adult trauma patients.
@@ -315,7 +315,7 @@ OPG combined with Towne's view generally gives excellent imaging of mandibular f
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Classification",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Management of facial soft tissue injuries in children; (b) Classification of soft tissue injuries; (c) Burns in children; (d) Bite wounds.
 * **Brief Answers (2 Marks each):** (1) Define abrasion; (2) What is accidental tattoo? (3) When are facial sutures removed? (4) When is secondary closure needed? (5) Minor burn in a child under 6 per ABA.
 
@@ -451,7 +451,7 @@ All injuries to the face may be divided into two basic groups: **injuries to sof
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Classification",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features and management of mandibular fractures in children. (Questionnaire item 3, *TPD4 Reference, p856*.)
 * **Short Notes (5 Marks each):** (a) What are dentoalveolar fractures? (item 4); (b) Write a note on mandibular dislocation (item 7); (c) How does the treatment of condylar fractures differ in children? (*TOP p532*); (d) How does fixation of facial fractures in children differ from adults? (*TOP p532*).
 * **Brief Answers (2 Marks each):** (1) Splint used in a 1-year-old with a body fracture; (2) Why are monocortical screws used? (3) Duration of MMF in condylar fractures; (4) Commonest type of TMJ dislocation; (5) Which screws give no risk to tooth germs?
@@ -647,7 +647,7 @@ All injuries to the face may be divided into two basic groups: **injuries to sof
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Classification",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the Le Fort fractures. (Questionnaire item 5, *TPD4 Reference, p856*.)
 * **Short Notes (5 Marks each):** (a) Clinical features and management of orbital fracture (item 6); (b) Classify and describe zygomatic fracture (item 8); (c) What is the impact of nasal and condylar injuries in children? (*TOP p532*); (d) Why are children less prone to midfacial fractures? (*TOP p532*).
 * **Brief Answers (2 Marks each):** (1) Other name of Le Fort I; (2) Radiographic sign of blowout fracture; (3) Jug handle view is for? (4) Why is antral packing avoided in children? (5) Characteristic nasal fracture in children.

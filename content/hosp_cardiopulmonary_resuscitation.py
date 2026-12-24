@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definition",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) What is CPR? (questionnaire item 1, *TPD4 Reference, p873*); (b) Why was A-B-C changed to C-A-B? (c) CPR guidelines for adults.
 * **Brief Answers (2 Marks each):** (1) Expand C-A-B; (2) Depth of adult compression; (3) Rate of compression; (4) Compression to ventilation ratio; (5) What is an AED?
 
@@ -163,7 +163,7 @@ The **2010 AHA Guidelines** for CPR and emergency cardiovascular care (ECC) reco
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the process of C-A-B in children (questionnaire item 2, *TPD4 Reference, p873*) and compare it with that in infants and adults.
 * **Short Notes (5 Marks each):** (a) CPR for infants; (b) Two-rescuer CPR; (c) Use of the AED.
 * **Brief Answers (2 Marks each):** (1) Compression depth in an infant; (2) Two-thumb encircling technique; (3) Ratio with two rescuers; (4) When to call for help if alone with a child; (5) Site of compression in a child."""

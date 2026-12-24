@@ -35,7 +35,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the indications and advantages of chemomechanical caries removal? (*TPD4 questionnaire, p570*)
 * **Short Notes (5 Marks each):** (a) Caridex (*TPD4 p570*); (b) Evolution of chemomechanical agents; (c) Disadvantages of conventional caries removal.
 * **Brief Answers (2 Marks each):** (1) GK-101; (2) GK-101E; (3) Mechanism of Caridex; (4) Why did Caridex fail? (5) Habib's method."""
@@ -166,7 +166,7 @@ Reservoir, heater, pump, and handpiece with an applicator tip.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the composition, instrumentation, mode of action and clinical procedure of Carisolv. (*TPD4 questionnaire, p570*)
 * **Short Notes (5 Marks each):** (a) Mode of action of Carisolv; (b) Caridex versus Carisolv; (c) Carisolv hand instruments; (d) Indications of Carisolv.
 * **Brief Answers (2 Marks each):** (1) Constituents; (2) Role of the three amino acids; (3) Power Drive; (4) Use in children; (5) End point of excavation; (6) Studies on Carisolv."""
@@ -366,7 +366,7 @@ Do not rush; give the gel **30 seconds**; keep the child informed; if there is p
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss papain based chemomechanical caries removal and compare it with Carisolv.
 * **Short Notes (5 Marks each):** (a) Papacarie; (b) Clinical procedure with papain gel; (c) Properties of papain.
 * **Brief Answers (2 Marks each):** (1) Composition of Papacarie; (2) Source of papain; (3) End point of caries removal; (4) Antimicrobial action; (5) Why does papain spare normal tissue? (6) Studies on Papacarie."""

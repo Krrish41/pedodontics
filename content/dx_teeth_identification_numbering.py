@@ -30,7 +30,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Trait categories (*TPD4 questionnaire, p99*); (b) Mammalian dental formula (*TPD4 questionnaire, p99*).
 * **Brief Answers (2 Marks each):** (1) Define trait; (2) Set trait; (3) Type trait; (4) Dental formula of the primary dentition; (5) Order for naming a tooth; (6) Origin of the word "molar"."""
             },
@@ -161,7 +161,7 @@ TPD4 prints that type traits are for "interclass" differentiation; the examples 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the tooth numbering systems with their advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Zsigmondy-Palmer system; (b) Universal system; (c) FDI system (*all in the TPD4 questionnaire, p99*).
 * **Brief Answers (2 Marks each):** (1) FDI code of the primary upper left canine; (2) Haderup system; (3) Universal letters of primary central incisors; (4) Disadvantage of the Palmer notation; (5) Who proposed the two-digit system?"""

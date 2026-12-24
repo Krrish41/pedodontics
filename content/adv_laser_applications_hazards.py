@@ -32,7 +32,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** (a) Describe the applications of laser in pediatric dentistry; (b) Explain the role of lasers in dental caries *(TPD4 questionnaire, p1021)*.
 * **Short Notes (5 Marks each):** (a) Laser diagnosis of caries; (b) Lasers in caries prevention; (c) Argon laser curing of composite; (d) Classify lasers according to their uses *(p1021)*.
 * **Brief Answers (2 Marks each):** (1) DIAGNOdent; (2) Quantitative laser fluorescence; (3) Optical coherence tomography; (4) Laser bleaching; (5) Dentin desensitization."""
@@ -197,7 +197,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the uses of lasers in soft tissue treatments? *(TPD4 questionnaire, p1021)*
 * **Short Notes (5 Marks each):** (a) Laser frenectomy; (b) Laser exposure of unerupted teeth; (c) Laser-induced analgesia.
 * **Brief Answers (2 Marks each):** (1) Laser for a child with a bleeding disorder; (2) Laser in herpes labialis; (3) Power used for canine exposure; (4) Mode for aphthous ulcers."""
@@ -311,7 +311,7 @@ The **pulsed Nd:YAG** laser has commanded the most attention."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Uses of lasers in endodontics *(TPD4 questionnaire, p1021)*.
 * **Short Notes (5 Marks each):** (a) Laser pulpotomy; (b) Laser in direct and indirect pulp capping; (c) Laser root canal preparation and disinfection.
 * **Brief Answers (2 Marks each):** (1) Laser Doppler flowmetry; (2) Why black ink with Nd:YAG; (3) Er:YAG settings for canals; (4) 38% silver ammonium solution; (5) Laser in a sinus tract."""
@@ -446,7 +446,7 @@ The **pulsed Nd:YAG** laser has commanded the most attention."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** (a) Describe the hazards of dental laser; (b) Enumerate the advantages and disadvantages of laser *(TPD4 questionnaire, p1021)*.
 * **Short Notes (5 Marks each):** (a) Classify lasers according to OSHA standards *(p1021)*; (b) Laser safety; (c) Limitations of lasers.
 * **Brief Answers (2 Marks each):** (1) Class IV laser; (2) Laser plume; (3) Eye protection for Nd:YAG; (4) Protecting the endotracheal tube; (5) Surgical embolism."""

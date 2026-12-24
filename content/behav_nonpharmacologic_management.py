@@ -44,7 +44,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define behavior and behavior management and enumerate the techniques for child management. (*TPD4 questionnaire, p267*)
 * **Short Notes (5 Marks each):** (a) Objectives of behavior management (*TPD4 p267*); (b) Word picture of a 3-year-old child; (c) Differentiate behaviour management and behaviour modification (*TOP p160*).
 * **Brief Answers (2 Marks each):** (1) Define behavioural science (*TOP p160*); (2) Define behavioral pedodontics; (3) Define behavior shaping; (4) Attention span of a 4-year-old; (5) Name the fundamentals of behavior management.
@@ -234,7 +234,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Classification of Factors",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the factors influencing child behavior in the dental office? Describe the role of the dentist in child management. (*TPD4 questionnaire, p267; TOP p160*)
 * **Short Notes (5 Marks each):** (a) Dental office environment; (b) Role of dentist in child's behavior; (c) Jenks' six categories of activities.
 * **Brief Answers (2 Marks each):** (1) Structuring; (2) Empathy; (3) Effect of dentist's attire; (4) Effect of an older sibling; (5) Belonephobia.
@@ -422,7 +422,7 @@ If a child has previously experienced a stressful situation with someone in **wh
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Basis",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss maternal influence on the child's behavior in the dental situation and its management.
 * **Short Notes (5 Marks each):** (a) Maternal influence in the dental operatory (*TPD4 p267*); (b) Overprotective mother; (c) Parental presence or absence in the operatory; (d) Instructions to parents.
 * **Brief Answers (2 Marks each):** (1) One-tailed relationship; (2) Causes of overprotection (*TOP p160*); (3) Behaviour of a neglected child (*TOP p160*); (4) Child of an authoritarian mother; (5) Age group benefited by the mother's presence.
@@ -454,7 +454,7 @@ If a child has previously experienced a stressful situation with someone in **wh
 
 ### 1. Overprotective Mother
 * Excessive care in feeding, dressing and bathing that continues past the usual age; constantly involved with the child's daily social activities and may not allow risk-involving games; excessive concern about routine dental condition; **infantizes the child** and retards normal psychological maturation *(TPD4 p250)*.
-* TPD4 describes two outcomes: a **submissive, shy** child, or an **aggressive** child who is demanding, expects constant attention and service and displays temper tantrums. The TPD4 table adds "He will not be anxious of new environment", while TOP p152 says the child "fears new situations" - quote both with the source.
+* TPD4 describes two outcomes: a **submissive, shy** child, or an **aggressive** child who is demanding, expects constant attention and service and displays temper tantrums. The TPD4 table adds "He will not be anxious of new environment", while TOP p152 says the child "fears new situations". **Answer:** the overprotected child is usually **shy and anxious in new situations**.
 * Close physical and emotional interdependence is usual from **birth to 4 years**; exaggeration leads to overprotection, seen when mothers are over indulgent or dominating; the child becomes totally dependent *(TOP p151)*.
 
 | Causes of overprotection (TPD4 p250) | Causes of overprotection (TOP p151-152) |
@@ -627,7 +627,7 @@ If a child has previously experienced a stressful situation with someone in **wh
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Frankl's Behaviour Rating Scale",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify child behavior and give details about Frankl's classification. (*TPD4 questionnaire, p267*)
 * **Short Notes (5 Marks each):** (a) Frankl's behaviour rating scale (*TOP p160*); (b) Wright's classification; (c) Lampshire's classification.
 * **Brief Answers (2 Marks each):** (1) What is timid behaviour? (*TOP p160*); (2) Stoic behavior; (3) Wilson's classification; (4) Hypermotive child; (5) Pinkham's categories.
@@ -774,7 +774,7 @@ If a child has previously experienced a stressful situation with someone in **wh
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Classification of Techniques",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify behavior management techniques. Describe tell-show-do in detail. (*TPD4 questionnaire, p267*)
 * **Short Notes (5 Marks each):** (a) Preappointment behavior modification (*TPD4 p267*); (b) Communication with the child; (c) Euphemisms (*TPD4 p267*); (d) Tell-show-do (*TPD4 p267; TOP p160*).
 * **Brief Answers (2 Marks each):** (1) Reframing; (2) Four euphemisms; (3) Indications of TSD; (4) Animism; (5) Nonverbal communication.
@@ -996,7 +996,7 @@ Tell and show every step and instrument continuously and **in grades from the le
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe behavior modification techniques used in pediatric dentistry.
 * **Short Notes (5 Marks each):** (a) Modeling - indications and procedure (*TPD4 p267*); (b) Desensitization (*TOP p160*); (c) Contingency management (*TOP p160*); (d) Behavior shaping; (e) Retraining.
 * **Brief Answers (2 Marks each):** (1) Stimulus-response theory (*TOP p160*); (2) Positive and negative reinforcers; (3) Time-out; (4) Hierarchy of fear in dentistry; (5) Reward versus bribe.
@@ -1194,7 +1194,7 @@ Tell and show every step and instrument continuously and **in grades from the le
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Distraction (*TPD4 p267*); (b) Hypnosis in pediatric dentistry; (c) Coping; (d) Audio analgesia; (e) Use of poetry and drawings.
 * **Brief Answers (2 Marks each):** (1) What is audio analgesia / white noise? (*TOP p160*); (2) What is hypnodontics? (*TOP p160*); (3) Biofeedback; (4) Visual imagery; (5) Signal system; (6) Functions of humor.
 
@@ -1396,7 +1396,7 @@ Tell and show every step and instrument continuously and **in grades from the le
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the nonpharmacologic behavior management techniques. Describe the newer techniques.
 * **Short Notes (5 Marks each):** (a) Memory restructuring; (b) Ask-Tell-Ask and Tell-Play-Do; (c) Signaling; (d) Relaxation breathing and progressive muscle relaxation; (e) Positive previsit imagery and direct observation.
 * **Brief Answers (2 Marks each):** (1) Define nonverbal communication; (2) Descriptive praise with an example; (3) Four components of memory restructuring; (4) Objectives of direct observation; (5) Principle of progressive muscle relaxation.
@@ -1567,7 +1567,7 @@ The book gives an example only for the visual reminder; the other three examples
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give the indications, procedure and modifications of HOME. Add a note on physical restraints. (*TPD4 questionnaire, p267*)
 * **Short Notes (5 Marks each):** (a) Voice control (*TOP p160*); (b) HOME (*TOP p160*); (c) Mechanical restraints used for immobilization (*TPD4 p267*); (d) Implosion therapy.
 * **Brief Answers (2 Marks each):** (1) What is aversive conditioning? (*TOP p160*); (2) HOMAR; (3) Papoose board; (4) Pedi-Wrap; (5) Contraindications of protective stabilization.

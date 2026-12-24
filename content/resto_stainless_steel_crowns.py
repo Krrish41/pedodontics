@@ -34,7 +34,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give the indications and classification of stainless steel crowns (*TPD4 questionnaire, p637*).
 * **Short Notes (5 Marks each):** (a) Different types of stainless steel crowns (*TOP self-assessment, p332*); (b) Composition of stainless steel crowns; (c) Nickel-base crowns.
 * **Brief Answers (2 Marks each):** (1) Define stainless steel crown; (2) What is 18-8 steel?; (3) Who introduced the stainless steel crown?; (4) Precontoured crown; (5) Role of chromium."""
@@ -55,7 +55,7 @@ CHAPTERS = [
 | **1968** | **Mink and Bennett** crown preparation, still used, the most comprehensive and successful | TPD4 p621, year from reference list p637 |
 | **1966** | Simplified technique of **Rapp**; also **Castaldi** | TPD4 p621, year from reference list p637 |
 
-**Conflict:** 1947 by a company (TPD4) and 1950 by Humphrey (TOP). Quote both with the source."""
+**Answer: Humphrey, 1950**, for use in children (TOP); a company had made them from 1947 (TPD4)."""
             },
             {
                 "title": "3. Why Primary Teeth Need Them, and Objectives",
@@ -169,7 +169,7 @@ Rocky Mountain, **Prime Pedo**, 3M, Inconel, NuSmile *(TPD4 p622)*. TPD Referenc
 
 **In the exam:** give one full column and name its source. All three give nickel at 70 percent or more and chromium at 14 to 15 percent.
 
-**Conflict:** TPD4 stresses that the Ion crown is hard to adapt; TOP praises its formability but also speaks of its hardness and the difficulty of manipulating it on p328."""
+**Answer:** Ion crowns come pre-contoured and need little trimming, but the harder metal resists adjustment. The books: TPD4 stresses that the Ion crown is hard to adapt; TOP praises its formability but also speaks of its hardness and the difficulty of manipulating it on p328."""
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
@@ -247,7 +247,7 @@ Rocky Mountain, **Prime Pedo**, 3M, Inconel, NuSmile *(TPD4 p622)*. TPD Referenc
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the indications of stainless steel crowns (*TOP self-assessment, p332*)? Add contraindications, advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Pre-operative evaluation before a stainless steel crown; (b) Crown versus multisurface amalgam; (c) Stainless steel crowns in hypoplastic teeth.
 * **Brief Answers (2 Marks each):** (1) Four contraindications; (2) Why crown a pulp treated tooth?; (3) Crown in single tooth crossbite; (4) Limit of bite opening; (5) Two disadvantages."""
@@ -454,7 +454,7 @@ Rocky Mountain, **Prime Pedo**, 3M, Inconel, NuSmile *(TPD4 p622)*. TPD Referenc
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe in detail the procedure of stainless steel crown placement (*TPD4 questionnaire, p637*). Use this topic for the tooth and the next one for the crown.
 * **Short Notes (5 Marks each):** (a) Crown selection; (b) Proximal reduction; (c) Evaluation criteria for tooth preparation; (d) Buccal and lingual reduction: is it needed?
 * **Brief Answers (2 Marks each):** (1) How much occlusal reduction should be done (*TOP self-assessment, p332*); (2) Which surface should be reduced first (*TOP self-assessment, p332*); (3) Finish line; (4) Bur for proximal slice; (5) Pliers used for crowns."""
@@ -612,9 +612,9 @@ The names do not agree. In the viva give the **number with its job** and the sou
             },
             {
                 "title": "9. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Conflict to quote:** occlusal reduction 1.0 to 1.5 mm *(TPD4 p626)* or 1.5 to 2.0 mm *(TOP p326)*. TOP's own figure caption prints 1.0 to 1.5 mm *(p327)*.
-* **Conflict to quote:** taper 2 to 5 degrees *(TPD4 p626)* or 10 degrees *(TOP p326)*.
-* **Conflict inside TOP:** buccolingual reduction is "unnecessary or very minimal" *(p326)*, yet the criteria ask for at least 0.5 mm *(p328)*.
+                "content": """* **Answer: 1.0 to 1.5 mm.** The books: occlusal reduction 1.0 to 1.5 mm *(TPD4 p626)* or 1.5 to 2.0 mm *(TOP p326)*. TOP's own figure caption prints 1.0 to 1.5 mm *(p327)*.
+* **Answer: slight taper, 2 to 5 degrees.** The books: taper 2 to 5 degrees *(TPD4 p626)* or 10 degrees *(TOP p326)*.
+* **Answer: minimal, about 0.5 mm**, only where a bulge stops the crown seating. The book: buccolingual reduction is "unnecessary or very minimal" *(p326)*, yet the criteria ask for at least 0.5 mm *(p328)*.
 * **Catch question:** what retains the crown? Undercuts of the uncut buccal and lingual walls, the crimped margin and the cement."""
             },
             {
@@ -689,7 +689,7 @@ The names do not agree. In the viva give the **number with its job** and the sou
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** After tooth preparation, describe the adaptation and cementation of a stainless steel crown.
 * **Short Notes (5 Marks each):** (a) How is crimping accomplished and what are its uses (*TPD4 questionnaire, p637*); (b) Spedding's principles; (c) Contouring; (d) Cements for stainless steel crowns; (e) Checking the final fit.
 * **Brief Answers (2 Marks each):** (1) What is snap fit of a crown (*TOP self-assessment, p332*); (2) Shape of gingival margins; (3) Blanching; (4) Why varnish before zinc phosphate?; (5) Crimping pliers."""
@@ -746,7 +746,7 @@ The names do not agree. In the viva give the **number with its job** and the sou
 4. Seat lingual first and press buccally. **Resistance** should be felt as it slips over the buccal bulge.
 5. Margins must be in the sulcus **without blanching**.
 
-**Conflict:** TPD4 removes the dam for the trial *(p628)*; TOP wants it kept until cementation to prevent aspiration *(p332)*."""
+**Answer:** keep the dam on through the trial; if it blocks seating, remove it and guard the airway with gauze. The books: TPD4 removes the dam for the trial *(p628)*; TOP wants it kept until cementation to prevent aspiration *(p332)*."""
             },
             {
                 "title": "5. Contouring",
@@ -809,7 +809,7 @@ The names do not agree. In the viva give the **number with its job** and the sou
 * The stroke from margin to centre draws metal **closer to the tooth** without reducing height *(TOP p329)*.
 * **When:** before cementation; rough crowns collect plaque and inflame gingiva *(TOP p329)*.
 
-**Conflict:** sharp feather edge (TPD4) against blunt margin (TOP). Quote both."""
+**Answer:** thin, smooth and polished, with no sharp burr. The books: sharp feather edge (TPD4), blunt margin (TOP)."""
             },
             {
                 "title": "9. Cementation",
@@ -939,7 +939,7 @@ The names do not agree. In the viva give the **number with its job** and the sou
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) What is Hall's approach for placement of stainless steel crowns (*TPD4 questionnaire, p637*); (b) Hall versus conventional technique.
 * **Brief Answers (2 Marks each):** (1) Who gave the Hall technique?; (2) Two contraindications; (3) Role of separators; (4) Cement used; (5) Six stages."""
             },
@@ -1060,7 +1060,7 @@ The names do not agree. In the viva give the **number with its job** and the sou
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the modifications of stainless steel crowns (*TPD4 questionnaire, p637; TOP self-assessment, p332*).
 * **Short Notes (5 Marks each):** (a) Complications of stainless steel crowns (*TPD4 p637; TOP p333*); (b) Crowns in areas of space loss; (c) Crown next to a Class II amalgam; (d) Management of an inhaled crown; (e) Open-face crown.
 * **Brief Answers (2 Marks each):** (1) Oversized crown; (2) Undersized crown; (3) Crown tilt; (4) Interproximal ledge; (5) Open contact."""
@@ -1075,7 +1075,7 @@ The names do not agree. In the viva give the **number with its job** and the sou
 | **Order of work** | Finish and **cement one crown** before going to the next; if both are prepared at once, one may encroach on the other's space | Trim, contour and prepare **both for cementation together**, to adjust the interproximal space and contacts |
 | **Sequence** | - | Seat the **most distal** tooth first and go mesially |
 
-**Conflict:** quote both with the source."""
+**Answer:** prepare and fit **both crowns before cementing either**, so the contact can be adjusted, and seat the most distal one first."""
             },
             {
                 "title": "3. Crown Next to a Class II Amalgam",

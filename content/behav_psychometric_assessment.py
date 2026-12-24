@@ -35,7 +35,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Classification of Scales",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the fear and anxiety scales used in children. Discuss Corah's dental anxiety scale. (Questionnaire items 1-2, *TPD4 Reference, p245*.)
 * **Short Notes (5 Marks each):** (a) Children's fear survey schedule (item 3); (b) Modified dental anxiety scale; (c) State-trait anxiety inventory.
 * **Brief Answers (2 Marks each):** (1) Scoring and cut-offs of DAS; (2) Who modified DAS and how? (3) CFSS-DS score range and clinical cut-off; (4) Define state and trait anxiety; (5) What is the dental anxiety question?
@@ -235,7 +235,7 @@ Form dated 1978, Kleinknecht, Klepac, Alexander *(TPD4 p241)*.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) What is facial image scale? (item 4, *TPD4 p245*); (b) Explain the anxiety assessment parameters proposed by Venham (item 5); (c) What is Smiley Faces Program? (item 6); (d) Children's dental fear picture test (*TOP p144*).
 * **Brief Answers (2 Marks each):** (1) Faces indicating high anxiety on FIS; (2) Venham anxiety score 5; (3) Who developed Smiley Faces? (4) Three subtests of CDFP; (5) Two reliable picture tests for children."""
             },

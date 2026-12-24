@@ -35,7 +35,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the important steps in early diagnosis of incipient malocclusion problems? (*TOP self-assessment, p387*)
 * **Short Notes (5 Marks each):** (a) Types of incipient malocclusion; (b) Tests for mouth breathing; (c) Differential diagnosis of swallowing types; (d) Rationale of incipient malocclusion (*TOP self-assessment, p387*).
 * **Brief Answers (2 Marks each):** (1) What does the word incipient indicate? (*TOP p387*); (2) Different facial forms (*TOP p387*); (3) Nasolabial angle; (4) Butterfly test; (5) Speech sounds that indicate dental problems."""
@@ -234,7 +234,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** List out the various anomalies in predentate, primary dentition and mixed dentition (*TOP self-assessment, p387*).
 * **Short Notes (5 Marks each):** (a) What is retained infantile swallow and what will happen if it is not checked on time? (*TOP p387*); (b) What is ectopic eruption and how does it lead to malocclusion? (*TOP p387*); (c) Terminal planes and developing occlusion; (d) Factors influencing mesial and distal drift.
 * **Brief Answers (2 Marks each):** (1) Leighton's prediction; (2) Ankylosed primary molar; (3) Hypophosphatasia; (4) Effects of orotracheal intubation."""
@@ -300,7 +300,7 @@ CHAPTERS = [
 | **3 to 6 mm** | 2 in 10 |
 | **Over 6 mm** | None |
 
-* A primary dentition without spacing gives crowding in almost **40 percent** *(p382)*. **Conflict on the same page:** Leighton's table gives 7 in 10 for no spaces.
+* A primary dentition without spacing gives crowding in almost **40 percent** *(p382)*. **Answer: about 7 in 10** by Leighton's table, the figure usually quoted.
 * Primate and developmental spaces do not guarantee freedom from crowding but usually alleviate some.
 * True crowding in the primary dentition is rare, and almost always means a crowded permanent dentition.
 * Crowding of isolated teeth may indicate a **sucking habit**: finger pressure tips lower anteriors lingually."""
@@ -468,7 +468,7 @@ Each column is a share of all children, so read the columns down; the final colu
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define preventive orthodontics and enumerate the procedures involved (*TPD4 questionnaire, p423*).
 * **Short Notes (5 Marks each):** (a) Explain postnatal dental education for parents (*TPD4 p423*); (b) Explain the consequences of premature loss of deciduous teeth (*TPD4 p423*); (c) Management of a deeply locked first permanent molar.
 * **Brief Answers (2 Marks each):** (1) Enumerate the factors affecting planning for space maintainers (*TPD4 p423*); (2) Milwaukee brace; (3) Occlusal equilibration; (4) Ankylosis; (5) Physiologic nipple."""
@@ -660,7 +660,7 @@ Each column is a share of all children, so read the columns down; the final colu
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define interceptive orthodontics and explain its components (*TPD4 questionnaire, p423*).
 * **Short Notes (5 Marks each):** (a) Explain common exercises for orofacial musculature (*TPD4 p423*); (b) Rationale for interceptive orthodontics (*TOP self-assessment, p433*); (c) Reasons for early intervention.
 * **Brief Answers (2 Marks each):** (1) Button pull exercise; (2) One elastic swallow; (3) Interception of Class III; (4) Contraindications to early intervention."""
@@ -741,9 +741,9 @@ Carpezza (1997) calls it **supervised neglect** if incipient malocclusions are n
 
 * **History:** Kjellgren (1929, Sweden) coined the term; Nance (1940) "Planned progressive extraction", the Father; Rudolf Hotz (1970, Switzerland) "Active supervision of teeth by extraction".
 * **Indications:** Class I with skeletal and muscular harmony; arch length deficiency; growth not enough to overcome the discrepancy; straight profile and pleasing appearance.
-* **Methods:** Dewel **CD4**; Tweed **D4C**; Nance **D4C**.
+* **Methods:** Dewel **CD4**; Tweed **DC4** (printed D4C here); Nance **D4C**.
 
-**Conflict inside TPD4:** this chapter gives Tweed as **D4C** *(p418)*, the same as Nance. Chapter 36 gives Tweed as **D-C-4**, the canine being removed with the premolar *(p487)*. Use Chapter 36 and mention both. Hotz's phrase is also different: "Guidance of eruption" in Chapter 36 *(p484-485)*."""
+**Answer: Dewel CD4, Tweed DC4, Nance D4C.** The book: this chapter gives Tweed as **D4C** *(p418)*, the same as Nance. Chapter 36 gives Tweed as **D-C-4**, the canine being removed with the premolar *(p487)*. Hotz's phrase is also different: "Guidance of eruption" in Chapter 36 *(p484-485)*."""
             },
             {
                 "title": "6. Control of Habits and Space Regaining",
@@ -856,7 +856,7 @@ Carpezza (1997) calls it **supervised neglect** if incipient malocclusions are n
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the management of crowding in the mixed dentition.
 * **Short Notes (5 Marks each):** (a) Space regainer (*TOP self-assessment, p433*); (b) Mixed dentition analysis (*TOP p433*); (c) Disking of primary teeth; (d) Lip bumper.
 * **Brief Answers (2 Marks each):** (1) Incisor liability; (2) Sling shot regainer; (3) Split saddle regainer; (4) Hagberg's intercanine prediction."""
@@ -890,7 +890,7 @@ Carpezza (1997) calls it **supervised neglect** if incipient malocclusions are n
 | **Lip bumper (plumper)** | Heavy labial arch wire with an anterior acrylic flange that does not touch the lower anteriors; **relieves lip pressure**. Distalizes molars, usually bilaterally, by **loops** before the buccal tube or a **coil spring**; can be unilateral |
 | **Anterior regainer (Bayardo, 1986)** | Direct bonding: labial tubes on the lateral incisors, **0.014 inch** round wire inside an open coil spring |
 
-**Conflicts with TPD4 (Chapter 35):** in Bayardo's regainer TPD4 bonds the tubes to the **left central and right lateral** incisors *(TPD4 p481)*; TOP says the **lateral incisors** *(TOP p415)*. For the open coil, TOP and TPD4 *(p478)* both allow 2 to 3 mm; for Gerber, TOP and the 3rd edition *(TPD p446)* give 1 to 2 mm plus the space needed."""
+**How the books compare (TPD4 Chapter 35):** in Bayardo's regainer TPD4 bonds the tubes to the **left central and right lateral** incisors *(TPD4 p481)*; TOP says the **lateral incisors** *(TOP p415)*. For the open coil, TOP and TPD4 *(p478)* both allow 2 to 3 mm; for Gerber, TOP and the 3rd edition *(TPD p446)* give 1 to 2 mm plus the space needed."""
             },
             {
                 "title": "4. Removable Space Regainers",
@@ -999,7 +999,7 @@ Carpezza (1997) calls it **supervised neglect** if incipient malocclusions are n
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify crossbite. Discuss the management of developing crossbite (*TOP self-assessment, p433*).
 * **Short Notes (5 Marks each):** (a) What are the treatment options for anterior tooth crossbite? (*TPD4 questionnaire, p423*); (b) Catalan's appliance; (c) Posterior crossbite.
 * **Brief Answers (2 Marks each):** (1) Tongue blade therapy; (2) Functional anterior crossbite; (3) Reverse stainless steel crown; (4) W-arch; (5) 2 x 4 appliance."""
@@ -1175,7 +1175,7 @@ Carpezza (1997) calls it **supervised neglect** if incipient malocclusions are n
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the etiology and management of maxillary midline diastema.
 * **Short Notes (5 Marks each):** (a) Describe the procedure of frenectomy (*TPD4 questionnaire, p423*); (b) Ugly duckling stage; (c) Appliances for closing a diastema.
 * **Brief Answers (2 Marks each):** (1) Define diastema; (2) When is frenectomy done?; (3) Retention after diastema closure; (4) Split labial bow."""

@@ -36,7 +36,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify oral habits (*TPD4 questionnaire, p397*). Add a note on the interplay of habits.
 * **Short Notes (5 Marks each):** (a) Compulsive and noncompulsive habits; (b) Meaningful and empty habits; (c) Development of a habit.
 * **Brief Answers (2 Marks each):** (1) Define a habit (*TOP self-assessment, p466*); (2) Useful habits; (3) Secondary habit with an example; (4) Retained and cultivated habits; (5) Difference between instinct and habit."""
@@ -91,7 +91,7 @@ CHAPTERS = [
 | | **Noncompulsive** | Children undergo continuing behavior modification, release undesirable habits and form new, socially accepted ones *(TPD4 p380)* |
 | | **Primary and secondary** | Secondary habit is due to a supplemental problem: a large tongue causes tongue thrusting *(TPD4 p380; attributed to Finn in TOP p435)* |
 
-**Conflict:** TPD4 puts sucking and biting habits both under *pressure* habits; TOP's table lists (a) pressure and non-pressure habits and (b) biting habits as a separate group *(TOP p435)*."""
+**Answer:** pressure habits include sucking and lip or nail biting; mouth breathing is the nonpressure habit. The books: TPD4 puts sucking and biting habits both under *pressure* habits; TOP's table lists (a) pressure and non-pressure habits and (b) biting habits as a separate group *(TOP p435)*."""
             },
             {
                 "title": "6. Other Groupings",
@@ -203,7 +203,7 @@ Habits feed each other, so one child may show three together.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features and management of thumb sucking habit (*TPD4 questionnaire, p397*).
 * **Short Notes (5 Marks each):** (a) Theories of etiology of thumb sucking (*TOP self-assessment, p466*); (b) Dentofacial changes in thumb sucking; (c) Subtelny's classification; (d) Classification of non-nutritive sucking habits.
 * **Brief Answers (2 Marks each):** (1) Dishpan thumb; (2) Sucking reflex; (3) Rooting reflex; (4) Oral drive theory; (5) Why does the maxillary arch become V-shaped?"""
@@ -357,7 +357,7 @@ Habits feed each other, so one child may show three together.
 | **Tongue** | Tongue thrust, lower tongue position *(both)*; lip to tongue resting position *(TOP)* |
 | **Other (TOP)** | Psychologic risk, poisoning, deformed digits, speech defects, especially **lisping** |
 
-* **Conflict:** the TOP table says mandibular incisors are **proclined**, but TOP's own text *(p441-442)* and TPD4 *(p383)* say **retroclined**. Answer retroclined and mention the table.
+* **Answer: retroclined.** The TOP table says mandibular incisors are **proclined**, but TOP's own text *(p441-442)* and TPD4 *(p383)* say **retroclined**.
 * **Print point:** the TOP table title says "prolonged **nutritive** sucking habits"; the section is about non-nutritive sucking."""
             },
             {
@@ -437,7 +437,7 @@ Habits feed each other, so one child may show three together.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the prevention and management of thumb sucking in a 6 year old child.
 * **Short Notes (5 Marks each):** (a) Blue grass appliance; (b) Dunlop's beta hypothesis; (c) Three alarm system, previous and revised; (d) Pacifier habit; (e) Reminder therapy.
 * **Brief Answers (2 Marks each):** (1) Hay rakes; (2) Thumb-home concept; (3) Thermoplastic thumb post; (4) Nipple confusion; (5) Safety issues of pacifiers; (6) RURS' elbow guard."""
@@ -678,7 +678,7 @@ A **chart** with days of the week and blank spaces is used.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify tongue thrusting and explain its clinical features (*TPD4 questionnaire, p397*). Add a note on diagnosis.
 * **Short Notes (5 Marks each):** (a) Types of tongue thrusting (*TOP self-assessment, p466*); (b) Simple and complex tongue thrust; (c) Moyers' classification of swallowing; (d) Infantile and mature swallow.
 * **Brief Answers (2 Marks each):** (1) Define tongue thrust; (2) Functional tongue thrust; (3) Temporalis test; (4) Speech sounds affected; (5) Retained infantile swallow."""
@@ -788,7 +788,7 @@ It is the **most controversial** of all oral habits *(TPD4 p388)*."""
 
 * **Lateral tongue thrust:** posterior open bite with the tongue thrusting laterally *(TOP p449)*.
 * **Proffit and Mason:** tongue thrust may **sustain** an open bite rather than create one *(TPD4 p390)*.
-* **Conflict:** in complex thrust TPD4 describes **marked** lip and facial contraction *(p389)*; TOP prints "absence of contraction of lip and muscle and teeth contact in occlusion" *(p449)*."""
+* **Answer:** complex thrust shows **marked lip and facial contraction with the teeth apart**. The books: in complex thrust TPD4 describes **marked** lip and facial contraction *(p389)*; TOP prints "absence of contraction of lip and muscle and teeth contact in occlusion" *(p449)*."""
             },
             {
                 "title": "9. Diagnosis",
@@ -886,7 +886,7 @@ Simple: **excellent**. Complex: **good**. Retained infantile swallow: **very poo
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the management of tongue thrusting.
 * **Short Notes (5 Marks each):** (a) Management of tongue thrusting habit by exercise (*TPD4 questionnaire, p397*); (b) Tongue crib; (c) Galella habit appliance; (d) Preorthodontic trainer.
 * **Brief Answers (2 Marks each):** (1) What is a 4S exercise (*TOP self-assessment, p466*)?; (2) Subconscious therapy; (3) Button pull exercise; (4) When is no treatment needed?; (5) Nance palatal arch in tongue thrust."""
@@ -1041,7 +1041,7 @@ Simple: **excellent**. Complex: **good**. Retained infantile swallow: **very poo
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the diagnostic tests and clinical features of mouth breathers (*TPD4 questionnaire, p397*)? Outline the management.
 * **Short Notes (5 Marks each):** (a) Clinical tests for the mouth breathing habit (*TOP self-assessment, p466*); (b) Adenoid facies; (c) Oral screen; (d) Lip exercises.
 * **Brief Answers (2 Marks each):** (1) Classification by Finn; (2) Butterfly test; (3) Pigeon chest; (4) Mouth breathing gingivitis; (5) Inductive plethysmography."""
@@ -1116,7 +1116,7 @@ Simple: **excellent**. Complex: **good**. Retained infantile swallow: **very poo
 * **TPD4 Reference (p393):** protrusion of maxillary and mandibular incisors; mandible hangs open; more **caries**; tenacious mucus and plaque; **chronic keratinized marginal gingivitis**.
 * **TOP Reference (p454):** posterior crossbite; narrow cranial width; **rolled gingival margin** and **enlarged interdental papilla** in the anterior maxilla; heavy plaque; interproximal bone loss and deep pockets.
 * **Other (TOP p454):** **otitis media**; dull smell and loss of taste; palatoglossus active in nose breathers, levator palatini activity lower.
-* **Conflict on incisors:** TPD4 says **protruded**. TOP says upper and lower incisors are **retroclined**, then adds that there may be **flaring**."""
+* **Answer:** the usual finding is **proclined upper incisors** with short, incompetent lips. The books: TPD4 says **protruded**. TOP says upper and lower incisors are **retroclined**, then adds that there may be **flaring**."""
             },
             {
                 "title": "8. Diagnosis: History and Examination",
@@ -1262,7 +1262,7 @@ Even a nasal breather with temporary congestion shows the alar reflex *(TOP p455
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define bruxism. Discuss its etiology, clinical features and treatment in children.
 * **Short Notes (5 Marks each):** (a) What is bruxism (*TPD4 questionnaire, p397*)?; (b) Etiology of bruxism; (c) Splints in bruxism.
 * **Brief Answers (2 Marks each):** (1) Diurnal and nocturnal bruxism; (2) Magnesium and bruxism; (3) Biofeedback; (4) Olkinuora's groups; (5) TMJ appliance."""
@@ -1399,7 +1399,7 @@ Even a nasal breather with temporary congestion shows the alar reflex *(TOP p455
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Self-injurious habits (*TPD4 questionnaire, p397; TOP self-assessment, p466*); (b) Lip biting habit; (c) Lip bumper; (d) Nail biting; (e) Mentalis habit.
 * **Brief Answers (2 Marks each):** (1) Lip trap; (2) Frenum thrusting; (3) Bobby pin opening; (4) Cheek biting; (5) Lesch-Nyhan disease and oral habits."""
             },

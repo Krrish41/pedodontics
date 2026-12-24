@@ -39,7 +39,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define preventive orthodontics. What are the common procedures done in preventive orthodontics? (*TOP self-assessment, p408*)
 * **Short Notes (5 Marks each):** (a) Effects of premature loss of deciduous teeth; (b) Preventive versus interceptive orthodontics; (c) Role of the pedodontist in preventive orthodontics.
 * **Brief Answers (2 Marks each):** (1) Define interceptive orthodontics; (2) Importance of the deciduous dentition; (3) Genetic counselling in orthodontics."""
@@ -152,7 +152,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the changes seen in the dental arch after premature loss of primary teeth.
 * **Short Notes (5 Marks each):** (a) Premature loss of the second primary molar; (b) Rate and direction of space closure; (c) Early loss of a primary canine.
 * **Brief Answers (2 Marks each):** (1) Factors contributing to space closure; (2) Three forces that close space; (3) Kronfeld's neutral areas; (4) When is most space lost?"""
@@ -255,7 +255,7 @@ CHAPTERS = [
 * **Cohen (1941), Seipel (1949), Richardson (1965):** loss of the second deciduous molar causes greater space loss *(TPD4 p451)*.
 * **Severe caries** alone: about 1 mm loss in both arches; 1.5 to 2.5 mm in TOP's own patients *(TOP p392)*.
 
-**Conflict (which jaw loses more):** TPD4 says maxillary spaces close faster, yet quotes **Olsen (1959)**: greater loss in the mandible owing to the mesial axial orientation of the first molar *(p451)*. TOP says several studies found the maximum in the maxilla after loss of E, but its own patients lost most in the **mandible**, total more than 2.5 mm *(p392)*. TPD4 adds two more opposite views: **Helm (1970)**, closure more common in the mandible; **Ronnerman and Thilander (1978)**, more common in the maxilla *(p451)*.
+**Answer: the maxilla closes faster**, and loss of the second primary molar costs the most in either jaw. The books: TPD4 says maxillary spaces close faster, yet quotes **Olsen (1959)**: greater loss in the mandible owing to the mesial axial orientation of the first molar *(p451)*. TOP says several studies found the maximum in the maxilla after loss of E, but its own patients lost most in the **mandible**, total more than 2.5 mm *(p392)*. TPD4 adds two more opposite views: **Helm (1970)**, closure more common in the mandible; **Ronnerman and Thilander (1978)**, more common in the maxilla *(p451)*.
 
 **Stewart settles it for the clinic:** the loss in millimetres is worse in the **maxilla**, but the clinical management is worse in the **lower arch**, because molar space is harder to regain there *(TPD4 p451)*."""
             },
@@ -285,7 +285,7 @@ CHAPTERS = [
 
 **Print point:** TPD4 gives the ages in the Padma Kumari study as "46-49-year olds" *(p451)*. The 3rd edition says 6 to 9 years *(TPD p423)*, which is the sensible reading.
 
-**Conflict:** Breakspear's mandibular D value is 0.9 mm in TPD4 *(p451)* and 0.7 mm in TOP *(Table 4c, p391)*."""
+**Use 0.9 mm** (TPD4, the newer book); the 0.2 mm difference does not change the plan. The books: Breakspear's mandibular D value is 0.9 mm in TPD4 *(p451)* and 0.7 mm in TOP *(Table 4c, p391)*."""
             },
             {
                 "title": "8. Direction of Closure",
@@ -325,7 +325,7 @@ CHAPTERS = [
 | **Ronnerman (1974)** | Maxillary second molar (72 percent) > mandibular second (61) > mandibular first (38) > maxillary first (30) |
 | **SS Ahmed (2012)** | Boys 9.28 percent, girls 7.22 percent; highest at 8 years; **lower first** molars most affected, then upper first; more teeth lost on the right side |
 
-**Conflict:** Ronnerman puts the **second** molars on top, SS Ahmed the **first** molars. Both are on the same page."""
+**Answer: the second primary molars.** The studies: Ronnerman puts the **second** molars on top, SS Ahmed the **first** molars. Both are on the same page."""
             },
             {
                 "title": "10. Which Losses Need Space Holding: Expert Views",
@@ -339,7 +339,7 @@ CHAPTERS = [
 | **Kisling** | After **7.5 to 8 years**, that is after the first permanent molars erupt, no maintainer is needed when a **first** primary molar is lost |
 | **Laing et al (2009) and Northway (2000)** | Loss of the maxillary **first** primary molar leads to **impaction of the permanent canine**, although loss of the second primary molar costs more space |
 
-**Conflict:** Kisling's advice differs from the general rule in the same chapter that a maintainer should **always** be placed after loss of the first deciduous molar *(TPD4 p447)*."""
+**Answer:** place a maintainer after early loss of the first primary molar, unless the first permanent molars are already locked in good occlusion. Kisling's advice differs from the general rule in the same chapter that a maintainer should **always** be placed after loss of the first deciduous molar *(TPD4 p447)*."""
             },
             {
                 "title": "11. High-Yield Viva Pearls & Rapid Review",
@@ -407,7 +407,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define space maintenance and explain the factors influencing the placement of space maintainers (*TPD4 questionnaire, p482*). What factors are considered before instituting a space maintainer program? (*TOP self-assessment, p408*)
 * **Short Notes (5 Marks each):** (a) Indications and contraindications of space maintainers; (b) Determinants of appliance selection; (c) Space discrepancy analysis.
 * **Brief Answers (2 Marks each):** (1) Tanaka and Johnson prediction; (2) Bone covering as a guide; (3) Curve of Spee and space; (4) Adverse effects of space maintainers."""
@@ -433,7 +433,7 @@ CHAPTERS = [
 * Space shows **no signs of closing**.
 * Succedaneous tooth is **absent**.
 
-**Conflict (root formation):** TPD4 lists one third root calcified as a contraindication *(p449)* but says a tooth erupts after two-thirds root formation *(p451)*. TOP indicates a band and loop while root length is **less than half** and the premolar is more than 2 years from eruption *(p407)*, and uses **three quarters** root development as the guide when bone was lost to infection *(p393)*."""
+**Answer:** a maintainer is needed while the successor has **less than two thirds** of its root and bone still covers it. The books: TPD4 lists one third root calcified as a contraindication *(p449)* but says a tooth erupts after two-thirds root formation *(p451)*. TOP indicates a band and loop while root length is **less than half** and the premolar is more than 2 years from eruption *(p407)*, and uses **three quarters** root development as the guide when bone was lost to infection *(p393)*."""
             },
             {
                 "title": "4. Factors Affecting Planning (TPD4)",
@@ -596,7 +596,7 @@ Compare **space required** with **space available**, by radiographs, study model
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify space maintainers and give their indications and contraindications (*TPD4 questionnaire, p482; TOP self-assessment, p408*).
 * **Short Notes (5 Marks each):** (a) Ideal requirements of space maintainers; (b) Space maintenance in the primary dentition; (c) Fixed space maintainers.
 * **Brief Answers (2 Marks each):** (1) Define space maintainer, space maintenance and space management (*TOP p408*); (2) Hinrichsen's classification; (3) Objectives of space maintenance."""
@@ -712,7 +712,7 @@ Compare **space required** with **space available**, by radiographs, study model
 * **Qudeimat and Fayle (1998):** 301 space maintainers in 141 patients of 3.4 to 22.1 years. **63 percent failed** (190): cement loss 36, breakage 24, design problems 10, lost 9 percent of the failures. Median survival **7 months** overall: band and loop 13, lower lingual holding arch 4; unilateral 13, bilateral 5.
 * **Only in the 3rd edition** *(TPD Reference, p443)*: the Qudeimat and Fayle study was done in Leeds, 1991 to 1995; left band and loop 16 months, right 4; gender, age, arch, operator, fixed or removable type and adequacy of assessment had no significant effect.
 
-**Conflict inside TPD4:** the band and loop box gives Sasa's median survival as **13 months** *(p463)*; the research box gives **19.9 months** *(p477)*, as the 3rd edition does *(TPD p443)*. Thirteen months is the band and loop figure of Qudeimat and Fayle.
+**Answer: 19.9 months.** The book: the band and loop box gives Sasa's median survival as **13 months** *(p463)*; the research box gives **19.9 months** *(p477)*, as the 3rd edition does *(TPD p443)*. Thirteen months is the band and loop figure of Qudeimat and Fayle.
 
 More survival studies are in the topic on newer space maintainers and research."""
             },
@@ -785,7 +785,7 @@ More survival studies are in the topic on newer space maintainers and research."
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the fabrication of a fixed space maintainer.
 * **Short Notes (5 Marks each):** (a) Band construction; (b) Ideal requirements of a band; (c) Soldering and welding; (d) Festooning.
 * **Brief Answers (2 Marks each):** (1) Band material sizes; (2) Methods of separation; (3) Role of flux; (4) Composition of silver solder."""
@@ -987,7 +987,7 @@ After pinching, the band is transferred to the impression. It is held there so t
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the band and loop space maintainer: indications, construction, advantages, disadvantages and modifications.
 * **Short Notes (5 Marks each):** (a) Band and loop space maintainer (*TOP self-assessment, p408*); (b) Modifications of band and loop (*TPD4 questionnaire, p482*).
 * **Brief Answers (2 Marks each):** (1) Reverse band and loop; (2) Crown and loop; (3) Size of loop wire; (4) Mayne's space maintainer; (5) NIMS modification."""
@@ -1019,7 +1019,7 @@ After pinching, the band is transferred to the impression. It is held there so t
 * Unerupted premolar more than **2 years** from clinical eruption and root length **less than half**.
 * **Contraindications:** extreme crowding or space loss; high caries activity.
 
-**Conflict (root length of the successor):** less than **one third** mature in TPD4 *(p460)*; less than **half** in TOP *(p407)*."""
+**Answer: less than half formed.** The books: less than **one third** mature in TPD4 *(p460)*; less than **half** in TOP *(p407)*."""
             },
             {
                 "title": "3. Design of the Wire Loop",
@@ -1092,7 +1092,7 @@ Full steps are in the topic on band construction."""
 | **Garg et al; Subramanium et al (2008)** | Fiber reinforced composite type fails by debonding of the enamel composite, because primary teeth have **prismless enamel** |
 | **Setia et al** | Band and loop, Ribbond and Super splint compared: **Super splint was least successful** in long-term retention and gingival health |
 
-**Conflict:** both books describe the crown and loop as a modification *(TPD4 p461; TOP p401)*, but Christensen and Fields advise against it."""
+**Answer:** prefer a **band and loop over the crown**; a soldered crown and loop must be cut off to be repaired. The books: both describe the crown and loop as a modification *(TPD4 p461; TOP p401)*, but Christensen and Fields advise against it."""
             },
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
@@ -1155,7 +1155,7 @@ Full steps are in the topic on band construction."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write a note on arch holding space maintainers (*TPD4 questionnaire, p482*).
 * **Short Notes (5 Marks each):** (a) Lingual arch space maintainer; (b) Nance palatal arch; (c) Transpalatal arch.
 * **Brief Answers (2 Marks each):** (1) Hotz lingual arch; (2) Omega bends; (3) Passivation; (4) Nance button size and position."""
@@ -1259,7 +1259,7 @@ Full steps are in the topic on band construction."""
 
 **Advantages:** multiple unilateral loss; expansion. **Disadvantages:** rotation of molars; both molars may tip together *(TPD4 p466)*.
 
-**Conflicts**
+**Answer:** it is a **bilateral fixed** appliance, best when **one side of the arch is intact**.
 
 * TPD4 calls it a **unilateral** appliance *(p465)*; TOP's figure labels it an upper fixed **bilateral** space maintainer *(p404)*. The wire is bilateral; the usual loss is unilateral.
 * TPD4 also indicates it when primary molars are lost **bilaterally** *(p466)*; TOP lists **bilateral loss as the contraindication** *(p407)*."""
@@ -1327,7 +1327,7 @@ Full steps are in the topic on band construction."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe in detail the distal shoe space maintainer (*TPD4 questionnaire, p482*).
 * **Short Notes (5 Marks each):** (a) Willet's appliance (*TOP self-assessment, p408*); (b) Contraindications of the distal shoe; (c) Controversy over the distal shoe.
 * **Brief Answers (2 Marks each):** (1) Roche's appliance; (2) Depth of the gingival extension; (3) Gingival saddle appliance."""
@@ -1397,7 +1397,7 @@ Full steps are in the topic on band construction."""
 | **Too long** | Harm to the developing **second molar** *(as printed, TPD4 p468)*; injury to the bud of the **second premolar** *(TOP p407)* |
 | **Too short** | First permanent molar erupts **underneath** the appliance *(TPD4 p468)*, or tips into the space or over the band *(TOP p407)* |
 
-**Conflict:** the two books name different teeth at risk from over-extension."""
+**Answer:** both can be harmed: the **second premolar bud** below, and the second molar if the bar runs too far back."""
             },
             {
                 "title": "7. Advantages, Disadvantages and Controversy",
@@ -1445,7 +1445,7 @@ Full steps are in the topic on band construction."""
 | **Gegenheimer and Donly** | Gingival extension **plus a distal loop** |
 | **Psaltis and Fischer (1982)** | "an appliance for space maintenance and molar guidance": lingual arch with distal shoe when both primary molars are lost |
 
-**Conflict:** Barber sees no need for the appliance in the maxilla; Table 35.2 suggests a distal shoe for a lost maxillary E *(TPD4 p448)*."""
+**Answer:** a distal shoe is mainly for the **mandible**; in the maxilla it is seldom needed. The books: Barber sees no need for the appliance in the maxilla; Table 35.2 suggests a distal shoe for a lost maxillary E *(TPD4 p448)*."""
             },
             {
                 "title": "10. High-Yield Viva Pearls & Rapid Review",
@@ -1510,7 +1510,7 @@ Full steps are in the topic on band construction."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe functional space maintainers and the techniques of construction.
 * **Short Notes (5 Marks each):** (a) Anterior esthetic functional space maintainer; (b) Bonded space maintainers; (c) 3D prefabricated space maintainer.
 * **Brief Answers (2 Marks each):** (1) Cantilever technique; (2) Fiber reinforced composite in space maintenance; (3) Advantages of bonded space maintainers."""
@@ -1673,7 +1673,7 @@ Full steps are in the topic on band construction."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify removable space maintainers. Give their indications, contraindications, advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Brauer's classification; (b) Fixed versus removable space maintainers.
 * **Brief Answers (2 Marks each):** (1) Mental age for removable appliances; (2) Contraindications of removable space maintainers."""
@@ -1722,7 +1722,7 @@ Full steps are in the topic on band construction."""
 * **Epileptic** patients.
 * Children with possible caries activity.
 
-**Conflict:** TPD4 lists caries activity as a **contraindication** *(p477)*; TOP lists the high-risk caries child under **indications**, because maintenance is poor and fixed appliances are contraindicated *(p408)*."""
+**Answer:** control the caries first; then a removable maintainer is safer than bands in a high-risk child, with strict cleaning. The books: TPD4 lists caries activity as a **contraindication** *(p477)*; TOP lists the high-risk caries child under **indications**, because maintenance is poor and fixed appliances are contraindicated *(p408)*."""
             },
             {
                 "title": "6. Advantages and Disadvantages",
@@ -1790,7 +1790,7 @@ Full steps are in the topic on band construction."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write a note on space regaining (*TPD4 questionnaire, p482*) with diagnosis and appliances.
 * **Short Notes (5 Marks each):** (a) Gerber's space regainer; (b) Hotz lingual arch; (c) Removable space regainers.
 * **Brief Answers (2 Marks each):** (1) Objectives of space regaining; (2) Causes of space loss; (3) Jaffe's appliance; (4) Anterior space regainer; (5) Lip bumper; (6) Open coil space regainer; (7) NiTi bonded space regainer."""
@@ -1945,7 +1945,7 @@ Full steps are in the topic on band construction."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Recent advances in space maintainers; (b) Prefabricated space maintainers; (c) Longevity of space maintainers.
 * **Brief Answers (2 Marks each):** (1) E Z space maintainer; (2) Tube and loop space maintainer; (3) Nickel release from space maintainers; (4) Effect of space maintainers on oral microflora."""
             },

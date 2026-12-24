@@ -29,7 +29,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain plaque control for a differently-abled child (*TPD4 questionnaire, p350*).
 * **Short Notes (5 Marks each):** (a) Explain the guidelines for home care of oral hygiene in differently-abled children (*TPD4 questionnaire, p350*); (b) Levels of caregiver support; (c) Personal oral hygiene program.
 * **Brief Answers (2 Marks each):** (1) Who leads the POH program? (2) Monitoring of the program; (3) Wheelchair position; (4) Beanbag chair; (5) Partial independent toothbrushing."""
@@ -170,7 +170,7 @@ The numbers 1 to 5 are added here for recall *(extra: the source uses bullets)*.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the modifications of toothbrush for a differently-abled child? (*TPD4 questionnaire, p350*) Add other oral hygiene aids.
 * **Short Notes (5 Marks each):** (a) Commercially available modified toothbrushes; (b) Dentifrices in the disabled child; (c) Mouthwash and fluoride for the disabled child.
 * **Brief Answers (2 Marks each):** (1) Velcro strapped brush; (2) Collis Curve brush; (3) Vac-U-Brush; (4) Toothette; (5) Why fluoride trays are contraindicated."""

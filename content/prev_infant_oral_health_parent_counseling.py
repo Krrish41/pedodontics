@@ -35,7 +35,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the reasons for starting oral health care in infants? Summarize the various measures involved (*TOP self-assessment, p224*).
 * **Short Notes (5 Marks each):** (a) Modalities of treatment based on risk assessment; (b) Timing and goals of the first dental visit; (c) Role of the dentist in infant oral health.
 * **Brief Answers (2 Marks each):** (1) What do you understand by colonization of pioneer bacteria? (*TOP p224*); (2) When does the oral cavity get invaded with microorganisms? (*TOP p224*); (3) Define infant; (4) Teething advice; (5) Recall interval in a high risk child.
@@ -185,7 +185,7 @@ A difference of **6 to 12 months** can be considered normal.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss infant feeding practices and their dental importance.
 * **Short Notes (5 Marks each):** (a) List out the differences between breast and bottle feeding (*TOP self-assessment, p224*); (b) Weaning; (c) Pacifiers.
 * **Brief Answers (2 Marks each):** (1) Define weaning; (2) Colostrum; (3) Gradual dilution of the bottle; (4) Nuk nipple; (5) Tips on bottle feeding."""
@@ -326,7 +326,7 @@ At **10 months** the child is assertive and parents may give in. Dilute graduall
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe oral hygiene practices for the infant and the guidelines given to parents.
 * **Short Notes (5 Marks each):** (a) What is anticipatory guidance? (*TOP self-assessment, p224*); (b) How are the gum pads of the infant cleaned? (*TOP p224*); (c) What is the role of the pediatrician in infant's oral health care? (*TOP p224*)
 * **Brief Answers (2 Marks each):** (1) When to start gum pad cleaning; (2) Gauze size; (3) Role of the neonatologist; (4) Effect of maternal periodontal disease; (5) Advice on sugared medicines."""
@@ -456,7 +456,7 @@ At **10 months** the child is assertive and parents may give in. Dilute graduall
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define parent counselling. What is its purpose, and what topics need to be discussed with the parents? (*TOP self-assessment, p230*)
 * **Short Notes (5 Marks each):** (a) What is the significance of prenatal counselling? (*TOP p230*); (b) Instructions to the parent before a dental visit; (c) Parent education guidelines for infants and toddlers.
 * **Brief Answers (2 Marks each):** (1) Define parent counselling; (2) Why are primary teeth important? (3) Role of the mother; (4) Home child proofing; (5) Age to begin professional fluoride."""
@@ -524,7 +524,7 @@ Many children have dental disease **before 3 years**; nursing caries is a partic
 | **Nutrition and diet** | Baby bottle tooth decay; importance of diet | Proper feeding and use of bottle; food for growth; frequent sugar initiates caries |
 | **Injury prevention** | Oral trauma; home child proofing | Immediate referral; **baby walker** when learning to walk; **car seat** or mother's lap; do not leave alone for long; electric cord safety |
 
-**Source conflict kept:** this table advises against topical fluoride before 3 years, yet lists pea size paste for this group. For the guideline on early fluoride paste and varnish see the Fluorides topics of Chapter 29 *(AAPD Guideline)*.
+**Answer:** use a **smear** of fluoride paste under 3 years, and varnish when the risk is high. This table advises against topical fluoride before 3 years, yet lists pea size paste for this group. For the guideline on early fluoride paste and varnish see the Fluorides topics of Chapter 29 *(AAPD Guideline)*.
 
 **Extra (not in the source):** many child safety bodies now advise against wheeled baby walkers and against carrying a child on the lap in a car. Quote the table for the exam only."""
             },
@@ -594,7 +594,7 @@ Many children have dental disease **before 3 years**; nursing caries is a partic
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the education of parents for prevention of dental disease from 3 years of age to adolescence.
 * **Short Notes (5 Marks each):** (a) Prevention of dental disease in the adolescent; (b) Parent advice for the 3 to 6 year old; (c) Prevention of dental injuries.
 * **Brief Answers (2 Marks each):** (1) Who influences an adolescent more to develop the smokeless tobacco habit? (*TOP self-assessment, p230*); (2) Safe snacks; (3) Why bedtime brushing? (4) Storage of an avulsed tooth; (5) When systemic fluoride stops helping."""

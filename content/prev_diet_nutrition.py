@@ -37,7 +37,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define nutrition, diet and balanced diet. Describe the energy needs of the body and the recommended dietary allowances.
 * **Short Notes (5 Marks each):** (a) Recommended dietary allowance (*TPD4 questionnaire, p304*); (b) Basal metabolic rate; (c) Classes of nutrients.
 * **Brief Answers (2 Marks each):** (1) What is specific dynamic action? (*TPD4 questionnaire, p304*); (2) Define food, nutrition, diet and balanced diet (*TOP self-assessment, p239*); (3) Local effect of food; (4) Three factors of energy need; (5) Caloric need of a preschool child."""
@@ -193,7 +193,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the vitamins with their functions, sources, daily allowance, deficiency states and oral manifestations.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of vitamin B complex deficiency; (b) Vitamin C and the oral tissues; (c) Trace minerals.
 * **Brief Answers (2 Marks each):** (1) Oral signs of vitamin A deficiency; (2) Effect of vitamin D deficiency on teeth; (3) RDA of vitamin C; (4) Magenta tongue; (5) Functions of calcium."""
@@ -335,7 +335,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the food group guides (*TPD4 questionnaire, p304*), with the servings and nutrients of each group.
 * **Short Notes (5 Marks each):** (a) Basic food groups and their recommended allowance in children (*TOP self-assessment, p239*); (b) Milk-cheese group; (c) Daily food plan of a preschool child.
 * **Brief Answers (2 Marks each):** (1) Foundation foods; (2) One serving of the bread-cereal group; (3) Source of vitamin B12; (4) Fats, sweets and alcohol group; (5) Objective of food guides."""
@@ -443,7 +443,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
                 "content": """* **4, 4, 3 to 4, 2, 0:** vegetable-fruit, bread-cereal, milk (child), meat, fats *(TPD4 p299-300)*.
 * **Superlatives:** bread-cereal is the most economical group; meat usually the most expensive *(TPD4 p299)*.
 * **Catch question:** can a strict vegetarian get B12 from plants? No, only animal foods provide it *(TPD4 p299)*.
-* **Source conflict kept:** a child's milk is 3 to 4 servings *(TPD4 p299)*, 2 servings at 2-8 years *(TPD p266 chart)*, or 1 1/2 to 2 servings *(TOP p239)*. Serving sizes differ: TPD4 uses a cup, TOP uses 100 mL."""
+* **Answer: about 2 to 3 cups a day.** The books: a child's milk is 3 to 4 servings *(TPD4 p299)*, 2 servings at 2-8 years *(TPD p266 chart)*, or 1 1/2 to 2 servings *(TOP p239)*. Serving sizes differ: TPD4 uses a cup, TOP uses 100 mL."""
             },
             {
                 "title": "8. Must-Draw Diagram: Child's Food Guide",
@@ -513,7 +513,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the historical evolution of the food guide pyramid (*TPD4 questionnaire, p304*).
 * **Short Notes (5 Marks each):** (a) What is the My Plate concept? (*TPD4 questionnaire, p304*); (b) Dietary goals; (c) Basic seven and basic four.
 * **Brief Answers (2 Marks each):** (1) Define food guide pyramid; (2) Atwater; (3) Food wheel; (4) Meaning of the stairs in My Pyramid; (5) Vegetarian pyramid."""
@@ -718,7 +718,7 @@ Eat a variety of foods; adequate starch and fiber (whole-grain bread, cereals, r
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss current dietary recommendations for infants, children and adolescents from a dental viewpoint.
 * **Short Notes (5 Marks each):** (a) Sugar-sweetened beverages; (b) Fruit juice in children; (c) Breastfeeding, bottle feeding and caries.
 * **Brief Answers (2 Marks each):** (1) Sugar-containing beverage; (2) AHA sugar limit; (3) Dental erosion and diet; (4) Smart snack; (5) Role of BMI in the dental clinic.
@@ -811,8 +811,8 @@ No juice in containers that make sipping easy, none at **bedtime**. These are ma
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
                 "content": """* **Juice ladder:** 0, 4, 4-6, 8 oz *(AAPD Diet p2)*.
 * **Catch question:** is 100 percent juice an SSB? No, it is a sugar-**containing** beverage *(AAPD Diet p2)*.
-* **Conflict kept:** TOP lists **unsweetened and freshly squeezed fruit juice** as an acceptable substitute *(TOP p238)*, and TPD4 suggests unsweetened juice as a snack drink *(TPD4 p307)*; the AAPD limits even 100 percent juice.
-* **Conflict kept:** TPD4 advises **1 percent or skim milk** *(p303)* and TOP lists **sugarless gum** as a substitute *(p238)*; the AAPD policy does not recommend nonsugar sweeteners for children *(Diet p2)*."""
+* **Answer:** whole fruit instead of juice. The sources: TOP lists **unsweetened and freshly squeezed fruit juice** as an acceptable substitute *(TOP p238)*, and TPD4 suggests unsweetened juice as a snack drink *(TPD4 p307)*; the AAPD limits even 100 percent juice.
+* **Answer:** low-fat milk from 2 years; do not recommend sweeteners routinely for children. The sources: TPD4 advises **1 percent or skim milk** *(p303)* and TOP lists **sugarless gum** as a substitute *(p238)*; the AAPD policy does not recommend nonsugar sweeteners for children *(Diet p2)*."""
             },
             {
                 "title": "8. Must-Draw Diagram: Drinks by Age",

@@ -30,7 +30,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is serial extraction? Discuss in detail the methods, indications, advantages and disadvantages of serial extraction (*TOP self-assessment, p433*).
 * **Short Notes (5 Marks each):** (a) Define serial extraction and give its brief history (*TPD4 questionnaire, p489*); (b) Indications and contraindications of serial extraction; (c) Role of the pedodontist in serial extraction.
 * **Brief Answers (2 Marks each):** (1) Who coined the term serial extraction?; (2) Father of serial extraction; (3) Principles of serial extraction; (4) Ditching."""
@@ -61,7 +61,7 @@ It is an **interceptive** procedure, usually begun in the **early mixed dentitio
 | **1940** | Nance | "Progressive extraction"; **Father of Serial Extraction** philosophy in the United States | TPD4 p485; TOP p416 |
 | **1941** | Hotz | Named it **"Guidance of eruption"**, which covers all measures that influence tooth eruption | TPD4 p485 |
 
-**Conflict:** TOP cites Hotz as **1970** for "Guidance of eruption" *(p417)*; TPD4 gives **1941** *(p485)*. TOP prefers this term, because extraction is often done without proper diagnostic aids or later comprehensive correction."""
+**Answer:** **Hotz, 1970**, the year of his paper on guidance of eruption (extra). The books: TOP cites Hotz as **1970** for "Guidance of eruption" *(p417)*; TPD4 gives **1941** *(p485)*. TOP prefers this term, because extraction is often done without proper diagnostic aids or later comprehensive correction."""
             },
             {
                 "title": "4. Principles",
@@ -116,7 +116,7 @@ It is an **interceptive** procedure, usually begun in the **early mixed dentitio
 4. Dental **midlines coincide**.
 5. **Neither open bite nor deep bite.**
 
-**Conflict (how much crowding):** TPD4 8 to 10 mm for the arch *(p485)*, but "not less than 5 to 7 mm" according to most authors *(p486)*; TOP 10 mm or more, or at least 5 mm in every quadrant *(p417)*."""
+**Answer: 10 mm or more**, about 5 mm in each quadrant; 8 to 10 mm is the borderline. The books: TPD4 8 to 10 mm for the arch *(p485)*, but "not less than 5 to 7 mm" according to most authors *(p486)*; TOP 10 mm or more, or at least 5 mm in every quadrant *(p417)*."""
             },
             {
                 "title": "7. Advantages",
@@ -198,7 +198,7 @@ It is an **interceptive** procedure, usually begun in the **early mixed dentitio
             "What did Bunon propose in 1743? (Answer: Removal of deciduous teeth for better alignment of permanent teeth [TPD4 p484].)",
             "Name the two principles. (Answer: Arch length-tooth material discrepancy and physiologic tooth movement [TPD4 p484-485].)",
             "In which malocclusion is it most effective? (Answer: Class I [TPD4 p484].)",
-            "How much discrepancy is needed? (Answer: At least 8 to 10 mm in TPD4; 10 mm or more in TOP [TPD4 p485; TOP p417].)",
+            "How much discrepancy is needed? (Answer: 10 mm or more; TPD4 accepts from 8 mm [TPD4 p485; TOP p417].)",
             "Which congenitally missing tooth contraindicates it? (Answer: The lower second premolar [TPD4 p485].)",
             "What is ditching? (Answer: Distal inclination of the canine and mesial inclination of the second premolar, leaving a gap [TOP p418].)",
             "How long does the treatment take? (Answer: 2 to 3 years [TPD4 p486].)",
@@ -224,7 +224,7 @@ It is an **interceptive** procedure, usually begun in the **early mixed dentitio
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the technique and stages of serial extraction with the different methods.
 * **Short Notes (5 Marks each), from the TPD4 questionnaire (p489):** (a) Dewel method; (b) Tweed method; (c) Nance method; (d) Moyer method.
 * **Brief Answers (2 Marks each):** (1) When is the first premolar extracted?; (2) Enucleation; (3) Diagnostic records for serial extraction; (4) Why does Tweed keep the deciduous canine?"""
@@ -391,7 +391,7 @@ TOP dates the sequence **Dewel 1978** *(p417)*."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Timely extraction; (b) Wilkinson's extraction; (c) Extraction procedures for space creation in the mixed dentition.
 * **Brief Answers (2 Marks each):** (1) Difference between serial and timely extraction; (2) When is an incisor extracted?; (3) Best time for Wilkinson's extraction."""
             },

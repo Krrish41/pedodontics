@@ -39,7 +39,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define dental plaque and enumerate the methods of plaque control (*TPD4 questionnaire, p344*).
 * **Short Notes (5 Marks each):** (a) Disclosing solutions (*TPD4 questionnaire, p344*); (b) Types of plaque and their disease association; (c) Two-tone disclosing solution.
 * **Brief Answers (2 Marks each):** (1) WHO definition of plaque; (2) Plaque control; (3) Skinner's solution; (4) Uses of disclosing agents; (5) Plak light system."""
@@ -166,7 +166,7 @@ Plaque is **supragingival** or **subgingival** by its position on the tooth.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss dentifrices with their composition, functions and use in children.
 * **Short Notes (5 Marks each):** (a) What is the composition of a dentifrice? (*TPD4 questionnaire, p344*); (b) Therapeutic dentifrices; (c) Toothpaste for the preschool child.
 * **Brief Answers (2 Marks each):** (1) Define dentifrice; (2) Humectants; (3) Detergent in toothpaste; (4) Abrasive versus polishing agent; (5) Binders."""
@@ -286,7 +286,7 @@ For current guideline amounts (smear to 3 years, pea size later) see the Fluorid
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the evolution of the toothbrush (*TPD4 questionnaire, p344*) and describe its design.
 * **Short Notes (5 Marks each):** (a) Powered toothbrush (*TPD4 questionnaire, p344*); (b) What are the newer modifications of toothbrush? (*TPD4 questionnaire, p344*); (c) ADA specifications of a toothbrush.
 * **Brief Answers (2 Marks each):** (1) Parts of a toothbrush; (2) Superbrush; (3) Pulsar; (4) Brush head size by age; (5) Sonic versus ultrasonic."""
@@ -473,7 +473,7 @@ For current guideline amounts (smear to 3 years, pea size later) see the Fluorid
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain various techniques of toothbrushing with special reference to the technique used in children (*TPD4 questionnaire, p344*).
 * **Short Notes (5 Marks each):** (a) What is Jenkins concept? (*TPD4 questionnaire, p344*); (b) Bass technique; (c) Tongue cleansing.
 * **Brief Answers (2 Marks each):** (1) Best technique for small children; (2) Fones method; (3) Charters method; (4) Difference between Stillman's and modified Stillman's; (5) Why the tongue holds bacteria."""
@@ -600,7 +600,7 @@ For current guideline amounts (smear to 3 years, pea size later) see the Fluorid
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are interdental cleaning aids? (*TPD4 questionnaire, p344*) Describe the technique of flossing.
 * **Short Notes (5 Marks each):** (a) Dental floss; (b) Interproximal brushes; (c) Oral irrigation.
 * **Brief Answers (2 Marks each):** (1) ADA types of floss; (2) Precautions in flossing; (3) Stim-U-Dent; (4) End-tufted brush; (5) Contraindications of irrigation."""
@@ -785,7 +785,7 @@ For current guideline amounts (smear to 3 years, pea size later) see the Fluorid
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify chemotherapeutic plaque control agents and describe chlorhexidine.
 * **Short Notes (5 Marks each):** (a) Write a note on chlorhexidine (*TPD4 questionnaire, p344*); (b) Essential oils; (c) Triclosan.
 * **Brief Answers (2 Marks each):** (1) Substantivity; (2) Side effects of chlorhexidine; (3) Sanguinarine; (4) Prebrushing rinse; (5) Why cetylpyridinium is weaker than chlorhexidine."""
@@ -928,7 +928,7 @@ Binds to teeth, mucosa, pellicle and saliva. After one rinse **saliva is antibac
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the guidelines of home oral hygiene for children from infancy to adolescence? (*TPD4 questionnaire, p344*)
 * **Short Notes (5 Marks each):** (a) Oral hygiene of the infant; (b) Role of the parent in a toddler's plaque control; (c) Prenatal counseling.
 * **Brief Answers (2 Marks each):** (1) When to start cleaning; (2) Knee-to-knee position; (3) Amount of paste for a preschool child; (4) Disclosing agents at school age; (5) Problem in adolescents."""
@@ -947,7 +947,7 @@ Binds to teeth, mucosa, pellicle and saliva. After one rinse **saliva is antibac
 5. Give secure physical support with slow, careful movements.
 6. **Position:** cuddle the infant in one arm, with one of the child's arms slipped around the parent's back; stabilize with one hand and work with the other.
 
-**Source conflict kept:** TOP starts gum pad cleaning **within the first week of birth, twice a day** *(TOP p222)*."""
+**Answer:** wipe the gum pads **daily from birth**. TOP starts gum pad cleaning **within the first week of birth, twice a day** *(TOP p222)*."""
             },
             {
                 "title": "3. The Toddler and Preschool Child",

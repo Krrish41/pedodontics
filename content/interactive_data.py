@@ -3717,7 +3717,7 @@ CLASSIFICATION_PRESETS = {
         "types": [
             {"name": "Class I", "badge": "0.5 mm into Dentin", "hemodynamics": "Total 1.5 to 2.0 mm", "summary": "Narrow, rounded, slightly concave floor."},
             {"name": "Class II Box", "badge": "Wide Gingival Floor", "hemodynamics": "No Bevel", "summary": "Walls converge occlusally and are not flared."},
-            {"name": "Isthmus", "badge": "1/2 or 1/3", "hemodynamics": "TPD4 versus TOP", "summary": "Of the intercuspal width; quote both."},
+            {"name": "Isthmus", "badge": "One third", "hemodynamics": "Conservative", "summary": "Of the intercuspal width (TOP p296); TPD4 allows half (p579)."},
             {"name": "Lower First Molar", "badge": "1.6 mm to Horn", "hemodynamics": "Rodda 1 mm", "summary": "The central pit decays first."},
             {"name": "Class III", "badge": "Triangle", "hemodynamics": "Lingual Dovetail", "summary": "Base of the outline is gingival."}
         ]
@@ -9701,28 +9701,28 @@ COMPARISON_PAIRS = [
 
 EXAM_RUBRIC_CRITERIA = [
     {
-        "section": "1. Verbatim Definitions",
+        "section": "1. Definitions",
         "weight": "2 Marks",
-        "criteria": "Exact definitions with author and source (Ingle, McDonald, Kopel 1992, Finn 1995, AAPD 1998, Mathewson 1995, Cohen) and page citation; both books quoted when they differ."
+        "criteria": "The definition with its author."
     },
     {
         "section": "2. Classification",
         "weight": "2 Marks",
-        "criteria": "Pulpotomy by treatment objective (devitalization, preservation, regeneration, mortal) with examples; capping agents and obturating materials grouped."
+        "criteria": "Every type or group, with an example of each."
     },
     {
-        "section": "3. Indications and Contraindications",
+        "section": "3. Features, Indications & Contraindications",
         "weight": "3 Marks",
-        "criteria": "History, clinical and radiographic criteria in a table; hemorrhage colour and control time; root length 2/3."
+        "criteria": "Clinical and radiographic points, or the indications and contraindications, in a table."
     },
     {
-        "section": "4. Step-by-Step Procedure",
+        "section": "4. Management or Step-by-Step Procedure",
         "weight": "5 Marks",
-        "criteria": "Numbered steps with exact materials, concentrations and times (1/5 formocresol, 4-5 min, 1-2 weeks seal, 5-7 days apart, 2 mm short)."
+        "criteria": "Numbered steps with exact materials, concentrations, doses and times, and how the child is managed."
     },
     {
-        "section": "5. Diagrams, Comparisons and Numbers",
+        "section": "5. Diagram, Comparisons & Numbers",
         "weight": "3 Marks",
-        "criteria": "Labelled diagram, a differentiate-between table and exact numbers and names."
-    },
+        "criteria": "A labelled diagram, a difference table and exact values."
+    }
 ]

@@ -36,7 +36,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define myofunctional appliance and give its classification (*TPD4 questionnaire, p434*). Add the mode of action, advantages and limitations.
 * **Short Notes (5 Marks each):** (a) Effects of functional appliances on the dentoskeletal complex; (b) Limitations of functional appliances; (c) When to treat.
 * **Brief Answers (2 Marks each):** (1) Tissue-borne appliance; (2) Myotonic versus myodynamic; (3) Construction bite; (4) Hybrid appliance; (5) Who studied dolphin tail fins?"""
@@ -74,7 +74,7 @@ They are primarily **orthopedic** tools acting on the condylar and sutural areas
 | **Tissue-borne passive** | Mostly in the **vestibule**; **little or no contact** with the dentition | **Oral screen** |
 | **Tissue-borne active** | Mostly in the vestibule; **significant contact** with the dentition | **Functional regulator of Frankel**; functional orthopedic magnetic appliances (**FOMA**) |
 
-**Conflict (Frankel):** tissue-borne **active** in the text *(TPD4 p424)*, but tissue-borne **passive** in Points to Remember *(TPD4 p434)*. The 3rd edition has only one tissue-borne group, little or no contact, with Frankel as its example *(TPD Reference, p397)*.
+**Answer: Frankel is tissue-borne and passive.** The books: tissue-borne **active** in the text *(TPD4 p424)*, but tissue-borne **passive** in Points to Remember *(TPD4 p434)*. The 3rd edition has only one tissue-borne group, little or no contact, with Frankel as its example *(TPD Reference, p397)*.
 
 **2. Tom Graber classification** *(TPD4 p425)*
 
@@ -157,7 +157,7 @@ They are primarily **orthopedic** tools acting on the condylar and sutural areas
 | Fixed therapy may be needed to finish | Two-stage treatment may add **up to 18 months** |
 | | May interfere with speech; needs laboratory resources; high cost |
 
-**Conflict (cost):** TOP lists **high cost** *(p433)*; TPD4 calls the activator **economical** *(p427)*."""
+**Answer:** the activator is **economical** compared with fixed treatment. The books: TOP lists **high cost** *(p433)*; TPD4 calls the activator **economical** *(p427)*."""
             },
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
@@ -230,7 +230,7 @@ They are primarily **orthopedic** tools acting on the condylar and sutural areas
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Write a note on vestibular screen (*TPD4 questionnaire, p434*); (b) What are the uses of lip bumper? (*TPD4 p434*); (c) Fabrication of the vestibular screen.
 * **Brief Answers (2 Marks each):** (1) Modifications of the vestibular screen; (2) Denholtz appliance; (3) Why is there no holding ring?; (4) Pre-orthodontic trainer."""
             },
@@ -356,7 +356,7 @@ They are primarily **orthopedic** tools acting on the condylar and sutural areas
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the indications, contraindications, mode of action and modifications of activator (*TPD4 questionnaire, p434*).
 * **Short Notes (5 Marks each):** (a) Construction bite; (b) Modifications of the activator; (c) Trimming of the activator.
 * **Brief Answers (2 Marks each):** (1) Monobloc; (2) Why the name activator?; (3) Wunderer's modification; (4) Wear time."""
@@ -371,7 +371,7 @@ They are primarily **orthopedic** tools acting on the condylar and sutural areas
 * **Viggo Andresen (1908):** a modified Kinsley plate, with vertical extensions on the lingual surfaces of the mandibular teeth, as a **retainer for his daughter** over the summer vacation after fixed treatment of a distoocclusion. The bite kept improving: "biomechanical working retainer".
 * **Andresen and Karl Haupl** (University of Oslo) called it the **activator**, for its ability to activate muscle forces.
 
-**Conflict (dates):** TPD4 gives Andresen **1908** *(p426)*. TOP says Robin designed the monobloc in **1902**, Andresen modified it in **1936**, and it was termed activator in **1957** *(TOP Reference, p429)*."""
+**Answer:** Robin's monobloc **1902**, Andresen's activator **1908**, popularized with Haupl in **1936**. The books: TPD4 gives Andresen **1908** *(p426)*. TOP says Robin designed the monobloc in **1902**, Andresen modified it in **1936**, and it was termed activator in **1957** *(TOP Reference, p429)*."""
             },
             {
                 "title": "3. Mode of Action",
@@ -506,7 +506,7 @@ Overjet of **more than 10 mm**: **stage-wise** advancement *(TOP p429)*."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is Frankel appliance and what are its various types? (*TPD4 questionnaire, p434*)
 * **Short Notes (5 Marks each):** (a) Mode of action of the Frankel appliance; (b) Types of function regulator.
 * **Brief Answers (2 Marks each):** (1) Buccal shield; (2) Lip pads; (3) FR III; (4) Wear time of the Frankel appliance."""
@@ -619,7 +619,7 @@ Overjet of **more than 10 mm**: **stage-wise** advancement *(TOP p429)*."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the Bionator (*TPD4 questionnaire, p434*).
 * **Short Notes (5 Marks each):** (a) Types of bionator; (b) Wire components of the standard bionator.
 * **Brief Answers (2 Marks each):** (1) Why is it called an open activator?; (2) Palatal arch; (3) Reverse bionator; (4) Indications."""
@@ -631,7 +631,7 @@ Overjet of **more than 10 mm**: **stage-wise** advancement *(TOP p429)*."""
 * Termed **"open activators"** for their reduced bulk *(TOP Reference, p431)*.
 * Maximum benefit when worn **day and night** *(TOP p431)*.
 
-**Conflict (date):** TPD4 early **1950s** *(p428)*; TOP **1964** *(p431)*."""
+**Answer: Balters, early 1950s.** The books: TPD4 early **1950s** *(p428)*; TOP **1964** *(p431)*."""
             },
             {
                 "title": "3. Standard Appliance",
@@ -728,7 +728,7 @@ Overjet of **more than 10 mm**: **stage-wise** advancement *(TOP p429)*."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Write a note on Herbst appliance (*TPD4 questionnaire, p434*); (b) Jasper jumper; (c) Fixed functional appliances.
 * **Brief Answers (2 Marks each):** (1) Parts of the Herbst appliance; (2) Advantages of the Herbst appliance; (3) Effects of the Jasper jumper; (4) Pancherz."""
             },
@@ -840,7 +840,7 @@ Overjet of **more than 10 mm**: **stage-wise** advancement *(TOP p429)*."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the features, construction and treatment with twin block appliance (*TPD4 questionnaire, p434*).
 * **Short Notes (5 Marks each):** (a) Stages of twin block treatment; (b) Features of the twin block.
 * **Brief Answers (2 Marks each):** (1) Angle of the inclined planes; (2) Support phase; (3) Trimming in deep overbite; (4) Objectives in early mixed dentition."""
@@ -856,7 +856,7 @@ Overjet of **more than 10 mm**: **stage-wise** advancement *(TOP p429)*."""
 
 **TOP** *(TOP Reference, p431)*: upper and lower removable plates with acrylic trimmed at **70 degrees** (printed "acrylic hooks") and a **midline expansion screw** in the upper plate for simultaneous expansion. Originally for **high angle cases**, often with an attachment in the upper block for **high-pull headgear**.
 
-**Conflict (date):** TPD4 **1977** *(p431)*; TOP **1988** *(p431)*."""
+**Answer: Clark, 1977.** The books: TPD4 **1977** *(p431)*; TOP **1988** *(p431)*."""
             },
             {
                 "title": "3. Features",
@@ -1011,7 +1011,7 @@ Overjet of **more than 10 mm**: **stage-wise** advancement *(TOP p429)*."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Headgear; (b) What is non-compliance therapy for distalization of molars? (*TOP self-assessment, p433*); (c) Chin cap.
 * **Brief Answers (2 Marks each):** (1) Force and hours for headgear; (2) Anchorage regions of headgear; (3) Horseshoe appliance; (4) TMA springs."""
             },
@@ -1054,7 +1054,7 @@ TPD4 uses the chin cup with headgear to restrict mandibular growth in Class III 
 * **Two separate plates**, upper and lower, covering the whole dentition.
 * **Advantages:** easy to construct; prevents **extrusion** and individual tooth movement, as acrylic covers all the teeth.
 
-**Conflict inside TOP (date):** developed by Schwarz **1997** on p431, but **1966** on p433, where 1997 belongs to Yang. Use 1966 for Schwarz."""
+**Answer: Schwarz, 1966.** The book: developed by Schwarz **1997** on p431, but **1966** on p433, where 1997 belongs to Yang."""
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",

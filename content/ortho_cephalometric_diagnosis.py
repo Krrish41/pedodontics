@@ -31,7 +31,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain lateral cephalometric assessment (*TPD4 questionnaire, p410*). Describe the technique, landmarks, planes and one analysis.
 * **Short Notes (5 Marks each):** (a) Technique of lateral cephalometry; (b) History of cephalometrics; (c) Landmark-based versus boundary outline techniques.
 * **Brief Answers (2 Marks each):** (1) Aim of cephalometrics; (2) Who is the pioneer of cephalometrics?; (3) Position of the Frankfort plane during exposure; (4) Limitations of cephalometry; (5) What is EDMA?"""
@@ -173,7 +173,7 @@ It is an integral part of orthodontics as well as pedodontics.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the landmarks and reference planes used in lateral cephalometrics.
 * **Short Notes (5 Marks each):** (a) What are lateral reference points? (*TPD4 questionnaire, p410*); (b) Reference planes; (c) Frontal and soft tissue reference points.
 * **Brief Answers (2 Marks each):** (1) Point A and point B; (2) Frankfort horizontal plane; (3) Gonion; (4) Facial axis; (5) E-plane."""
@@ -248,7 +248,7 @@ It is an integral part of orthodontics as well as pedodontics.
 | **Pterygoid vertical (PTV) plane** | Line perpendicular to FH plane through Pt point | Vertical reference |
 | **Sella-Nasion (SN) plane** | From Sella (S) to Nasion (N) | Cranial base; Steiner |
 
-**Conflict inside the book (facial plane):** the list defines it as a line through nasion **perpendicular to FH** *(p403)*. Under Downs analysis the facial plane is **N-Pog** *(p403)*. If it were always perpendicular, the facial angle would always be 90 degrees, so use N-Pog for Downs.
+**Answer: the facial plane is N-Pog.** The list defines it as a line through nasion **perpendicular to FH** *(p403)*. Under Downs analysis the facial plane is **N-Pog** *(p403)*. If it were always perpendicular, the facial angle would always be 90 degrees, so use N-Pog for Downs.
 
 **Count:** the chapter states 12 reference planes *(p410)*; its list names the 11 above, and the S-line of Steiner is described separately *(p408)*."""
             },
@@ -320,7 +320,7 @@ It is an integral part of orthodontics as well as pedodontics.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is Down's analysis? (*TPD4 questionnaire, p410*). Describe its skeletal and dental parameters with their normal values.
 * **Short Notes (5 Marks each):** (a) Skeletal parameters of Downs analysis; (b) Dental parameters of Downs analysis; (c) Y-axis.
 * **Brief Answers (2 Marks each):** (1) Facial angle; (2) Angle of convexity; (3) A-B plane angle; (4) Interincisal angle; (5) Cant of the occlusal plane."""
@@ -380,7 +380,7 @@ All values in degrees."""
 | 1 to mandibular plane | -8.5 | +7 | +1.4 |
 | 1 to A-P plane | -1 mm | +5 mm | +2.7 mm |
 
-**Conflicts between text and table**
+**Answers to give: facial angle 87.8, Y-axis 59.4, upper incisor to A-Pog minus 1 to 5 mm**
 
 * **Facial angle:** 87.8 in the text *(p403)*, 87.0 in the table *(p406)*. `OAS Reference`, used in the Orthodontics portal, gives 87.8 (p169); write 87.8.
 * **Y-axis:** 59 in the text *(p405)*, 59.4 in the table *(p406)*.
@@ -455,7 +455,7 @@ All values in degrees."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain Steiner's analysis (*TPD4 questionnaire, p410*).
 * **Short Notes (5 Marks each):** (a) SNA and SNB angle (*TPD4 questionnaire, p410*); (b) Write a note on soft tissue assessment (*TPD4 questionnaire, p410*); (c) Tweed triangle; (d) Wits appraisal.
 * **Brief Answers (2 Marks each):** (1) ANB angle; (2) S-line; (3) FMA, IMPA and FMIA; (4) When is ANB unreliable?"""
@@ -523,7 +523,7 @@ All values in degrees. **Steiner's occlusal plane:** a line through the occlusal
 | Occlusal plane to S-N | **14** degrees |
 | GoGn to S-N | 32 degrees |
 
-**Conflicts between text and table:** interincisal **130** in the text, **131** in the table *(both p408)*; occlusal plane **14.5** in the text *(p407)*, **14** in the table *(p408)*. In this table Po stands for the chin point, pogonion *(extra: the book does not expand it here)*."""
+**Answers to give: interincisal 131, occlusal plane 14.** The book: interincisal **130** in the text, **131** in the table *(both p408)*; occlusal plane **14.5** in the text *(p407)*, **14** in the table *(p408)*. In this table Po stands for the chin point, pogonion *(extra: the book does not expand it here)*."""
             },
             {
                 "title": "6. Tweed Analysis",

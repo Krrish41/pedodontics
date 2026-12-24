@@ -35,7 +35,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify developmental anomalies of dentition and explain anomalies of number *(TPD4 questionnaire, p958)*.
 * **Short Notes (5 Marks each):** (a) Supernumerary teeth *(TPD4 p958)*; (b) Hypodontia; (c) Mesiodens; (d) Microdontia.
 * **Brief Answers (2 Marks each):** (1) Hamartoma; (2) Oligodontia; (3) Paramolar and distomolar; (4) Peg lateral; (5) Transposition; (6) Syndromes with hyperdontia."""
@@ -193,7 +193,7 @@ True generalized, relative generalized and single-tooth forms are given by TOP *
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the developmental anomalies of shape. Explain taurodontism *(TPD4 questionnaire, p958)*.
 * **Short Notes (5 Marks each):** (a) Differentiate between fusion, gemination and concrescence *(TPD4 p958)*; (b) Talon cusp; (c) Dens invaginatus; (d) Dilaceration; (e) Enamel pearl.
 * **Brief Answers (2 Marks each):** (1) Cusp of Carabelli; (2) Hypercementosis; (3) Dens evaginatus; (4) Triple teeth; (5) Supernumerary roots."""
@@ -368,7 +368,7 @@ TOP places the talon cusp at half or more of the crown height and treats dens ev
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the developmental anomalies of dentinal structure? *(TPD4 questionnaire, p958)*
 * **Short Notes (5 Marks each):** (a) Dentinogenesis imperfecta; (b) Dentin dysplasia; (c) Regional odontodysplasia (ghost teeth); (d) Shields' classification.
 * **Brief Answers (2 Marks each):** (1) Brandywine isolate; (2) Rootless teeth; (3) DSPP gene; (4) Capdepont's teeth; (5) Why full crowns in dentinogenesis imperfecta?"""
@@ -383,7 +383,7 @@ TOP places the talon cusp at half or more of the crown height and treats dens ev
 
 > **Regional odontodysplasia:** "Localized, hereditary developmental anomaly with adverse effects on enamel, dentin and pulp"
 
-**Contradiction:** the definition of dentinogenesis imperfecta says no systemic disease, yet type I goes with osteogenesis imperfecta *(p954)*. TOP says it "may be seen alone or in conjunction with" osteogenesis imperfecta *(p111)*."""
+**Answer:** type I goes with osteogenesis imperfecta; types II and III occur alone. The book: the definition of dentinogenesis imperfecta says no systemic disease, yet type I goes with osteogenesis imperfecta *(p954)*. TOP says it "may be seen alone or in conjunction with" osteogenesis imperfecta *(p111)*."""
             },
             {
                 "title": "3. Classification of Dentin Disorders",
@@ -513,7 +513,7 @@ TOP places the talon cusp at half or more of the crown height and treats dens ev
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give the classification, etiology and clinical features of amelogenesis imperfecta *(TPD4 questionnaire, p958)*.
 * **Short Notes (5 Marks each):** (a) Hypoplastic amelogenesis imperfecta; (b) Snow-capped teeth; (c) Genes in amelogenesis imperfecta; (d) Management.
 * **Brief Answers (2 Marks each):** (1) Type IG; (2) AMELX; (3) Hypocalcified enamel; (4) Type IV and taurodontism."""

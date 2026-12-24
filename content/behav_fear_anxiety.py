@@ -37,7 +37,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Types of cry seen in children in the dental clinic; (b) Emotional development in children; (c) Development of anger.
 * **Brief Answers (2 Marks each):** (1) What is the emotion present at birth? (*TOP p145*); (2) What are the different types of cries? (*TOP p145*); (3) How does a two year old boy express his anger? (*TOP p145*); (4) What is a compensatory cry? (5) Name four effects of emotions on children.
 
@@ -183,7 +183,7 @@ Outburst caused by the child's **lack of skill in handling the situation**; infa
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define fear, anxiety and phobia. Describe the types of fear and their significance in pediatric dentistry. (Questionnaire items 1-2, *TPD4 Reference, p238*.)
 * **Short Notes (5 Marks each):** (a) Objective and subjective fear; (b) Fear-related emotional patterns; (c) Types of anxiety; (d) Phobia in childhood.
 * **Brief Answers (2 Marks each):** (1) Define fear (TOP p145); (2) What is imitative fear? (TOP p145); (3) Difference between anxiety and phobia (TOP p145); (4) Define dental phobia; (5) What is free-floating anxiety?
@@ -404,7 +404,7 @@ Despite revolutionary techniques, anxiety and fear towards dentistry have stayed
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the etiology of dental fear and outline the approach for management of fear and anxiety in children. (Questionnaire items 3-4, *TPD4 Reference, p238*.)
 * **Short Notes (5 Marks each):** (a) Enumerate the determinants of fear (item 3); (b) Reality approach for the anxious child; (c) Fear of loss of control.
 * **Brief Answers (2 Marks each):** (1) Prevalence of dental fear in children; (2) Five factors of dental fear; (3) Explaining LA to a five year old; (4) What is vicarious learning of distrust? (5) Name pharmacologic strategies in Table 19.2."""

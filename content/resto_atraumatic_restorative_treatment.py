@@ -30,7 +30,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define ART and explain the working positions of the operator (*TPD4 questionnaire, p620*).
 * **Short Notes (5 Marks each):** (a) Instruments and materials of ART (*TPD4 questionnaire, p620*); (b) Assistance and patient position; (c) Saliva control in ART; (d) Origin of ART.
 * **Brief Answers (2 Marks each):** (1) Indication of ART (*TOP self-assessment, p320*); (2) Dental hatchet; (3) Use of petroleum jelly; (4) Eye to tooth distance; (5) Expand ART."""
@@ -182,7 +182,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the procedure of ART (*TPD4 questionnaire, p619*) with its advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Reasons for hand instruments in ART; (b) Why glass ionomer in ART; (c) ART versus interim therapeutic restoration; (d) Press finger technique.
 * **Brief Answers (2 Marks each):** (1) Average life of ART; (2) Conditioner in ART; (3) Special groups for ART; (4) Postoperative instruction."""
@@ -217,7 +217,7 @@ CHAPTERS = [
 * **Mix:** thick. The **gloved finger is the matrix** and stays until the initial set, so the filling remains dry.
 * Cover with **varnish**. Adjust occlusion with **spoon excavators** (TPD4 uses the sharp carver).
 
-**Conflict:** TPD4 says the cavity is acid-etched and speaks of micro tags (p617, p619). For glass ionomer TOP is firm: always **condition**, not etch (p304)."""
+**Answer: condition with polyacrylic acid, do not etch.** The books: TPD4 says the cavity is acid-etched and speaks of micro tags (p617, p619). For glass ionomer TOP is firm: always **condition**, not etch (p304)."""
             },
             {
                 "title": "4. Advantages and Disadvantages",

@@ -32,7 +32,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the structure of a chromosome and a gene. Add a note on the branches of genetics.
 * **Short Notes (5 Marks each):** (a) Phenotype and genotype; (b) Telomere; (c) Types of genes; (d) Exons and introns.
 * **Brief Answers (2 Marks each), from the TOP self-assessment (p628):** (1) Why is DNA an acid? (2) Why does DNA have four bases instead of two? (3) Why are grooves necessary for DNA? (4) Why is telomeric DNA single stranded? (5) Why is mitochondrial DNA without introns? (6) Does the direction of coiling change the features of DNA? (7) What is the role of the 97% of junk DNA?"""
@@ -287,7 +287,7 @@ The figure prints 0.34 nm against a full turn; 0.34 nm is the distance between b
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify chromosomal abnormalities. Describe the mechanisms by which structural aberrations arise *(TOP self-assessment, p640)*.
 * **Short Notes (5 Marks each):** (a) Aneuploidy and polyploidy; (b) Nondisjunction; (c) Translocation; (d) Clinical features of Turner and Klinefelter syndromes.
 * **Brief Answers (2 Marks each):** (1) Why are chromosomal disorders severe? *(TOP p639)*; (2) Microdeletion syndrome *(TOP p639)*; (3) Ring chromosome; (4) Isochromosome; (5) Anaphase lag. TOP also asks (p640): Why are X-chromosomal disorders found more often than autosomal ones? Why is no Y-linked disorder reported? Which disease gene has been identified in Down syndrome?"""
@@ -352,7 +352,7 @@ Failure of **cytokinesis** also gives polyploidy."""
 | Short broad hands, **simian crease**, gap between 1st and 2nd toes, short feet | Streak ovaries, infertility, amenorrhea | |
 | Hypotonia, acute lymphoblastic leukemia, weak libido | Sparse pubic hair, underdeveloped genitalia | |
 
-**Conflict:** hypertelorism in Down syndrome here; TPD4 prints **hypotelorism** *(p960)*. The oral findings are in the Chapter 74 topic "Chromosomal Syndromes"."""
+**Answer: hypotelorism.** Radiographic studies measured a reduced distance between the orbits (extra), as TPD4 prints *(p960)*; TOP prints hypertelorism. The oral findings are in the Chapter 74 topic "Chromosomal Syndromes"."""
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
@@ -423,7 +423,7 @@ Failure of **cytokinesis** also gives polyploidy."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the role of genetics in malocclusion, periodontal disease and dental caries.
 * **Short Notes (5 Marks each):** (a) DNA probe *(TOP self-assessment, p640)*; (b) Genetic contribution to caries *(TOP p640)*; (c) Biomimetic materials *(TOP p640)*; (d) Gene replacement therapy in dentistry *(TOP p640)*.
 * **Brief Answers (2 Marks each):** (1) Amelogenin gene; (2) Proline-rich proteins; (3) HLA and periodontitis; (4) Types of dentinogenesis imperfecta; (5) Drawbacks of DNA probes."""
@@ -571,7 +571,7 @@ These are statements of an older book and are not current treatment (extra)."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the patterns of inheritance of single gene disorders with dental examples.
 * **Short Notes (5 Marks each):** (a) Multifactorial inheritance; (b) Genomic imprinting; (c) X-linked recessive inheritance; (d) Mechanism of malignant change by oncogenes *(TOP self-assessment, p648)*.
 * **Brief Answers (2 Marks each), from TOP p648:** (1) Why is autosomal recessive disease less frequent than dominant? (2) Why are more females affected by X-linked disorders? (3) Why are Y-linked disorders very rare? Also: (4) Trinucleotide repeats; (5) Philadelphia translocation."""

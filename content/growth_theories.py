@@ -32,7 +32,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define growth and development. Describe the principles of bone growth and Enlow's principles.
 * **Short Notes (5 Marks each):** (a) Enlow's V principle; (b) Counterpart principle; (c) Drift and displacement.
 * **Brief Answers (2 Marks each):** (1) Growth, Moss; (2) Development, Enlow; (3) Theory versus hypothesis; (4) Interstitial growth.
@@ -203,7 +203,7 @@ Growth is **not a random process**; it is dynamic, has a stable pattern and can 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the theories of growth. Explain the cartilaginous theory with experiments.
 * **Short Notes (5 Marks each):** (a) Bone remodeling theory; (b) Genetic theory; (c) Nasal septum theory; (d) Sutural dominance theory.
 * **Brief Answers (2 Marks each):** (1) Growth center versus growth site; (2) Evidence against sutural theory; (3) Author and year of each theory."""
@@ -347,7 +347,7 @@ Growth is **not a random process**; it is dynamic, has a stable pattern and can 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the functional matrix concept of growth.
 * **Short Notes (5 Marks each):** (a) Capsular matrix; (b) Periosteal matrix; (c) Functional cranial component; (d) Skeletal unit; (e) Functional matrix hypothesis revisited.
 * **Brief Answers (2 Marks each):** (1) Transformation versus translation; (2) Neurocranial capsule; (3) Microskeletal unit; (4) Evidence for Moss's theory; (5) Mechanoperception."""
@@ -414,7 +414,7 @@ FUNCTIONAL CRANIAL COMPONENT
 | Enlarged or small **eye** changes the size of the **orbit** *(TPD4 p145)* | |
 | **Hydrocephalus**: excessive growth of the cranial vault *(TOP Reference, p77)* | |
 
-**Conflict between the books:** hydrocephalus is **against** the theory in TPD4 (small brain, big vault) and **for** it in TOP (vault responds to the raised volume within the capsule). Give both."""
+**Answer:** hydrocephalus **supports** the theory, because the vault grows in response to the enlarged contents. The books: hydrocephalus is **against** the theory in TPD4 (small brain, big vault) and **for** it in TOP (vault responds to the raised volume within the capsule)."""
             },
             {
                 "title": "7. Functional Matrix Hypothesis Revisited (Moss, 1997)",
@@ -526,7 +526,7 @@ MECHANICAL STIMULUS
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Van Limborgh's multifactorial concept and the servo-system theory of growth.
 * **Short Notes (5 Marks each):** (a) Van Limborgh's concept; (b) Cybernetics; (c) Neurotrophism.
 * **Brief Answers (2 Marks each):** (1) Epigenetic factor; (2) Command; (3) Gain; (4) Peripheral comparator; (5) Types of neurotrophism."""

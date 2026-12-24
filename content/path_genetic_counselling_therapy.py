@@ -30,7 +30,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define genetic counselling. Describe the steps of counselling and the methods of prenatal diagnosis.
 * **Short Notes (5 Marks each):** (a) Amniocentesis; (b) Chorionic villus sampling; (c) Preimplantation diagnosis; (d) Indications for prenatal diagnosis; (e) Recurrence risk.
 * **Brief Answers (2 Marks each), from the TOP self-assessment (p653):** (1) Why is anti-gamma globin antibody used to tell fetal from adult cells? (2) What is the earliest time for detecting fetal cells in maternal samples? (3) How long do fetal cells persist after delivery? (4) Which cell separation technique is optimal in maternal blood analysis? (5) Can fetal cells be cultured selectively in vitro? (6) What is the main advantage of preimplantation over prenatal diagnosis?"""
@@ -223,7 +223,7 @@ One or two cells are removed from cleavage stage embryos, affected embryos are i
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is gene therapy? Describe the methods of gene delivery with their benefits and drawbacks. Add a note on safety and ethics.
 * **Short Notes (5 Marks each):** (a) Viral vectors; (b) Nonviral gene delivery; (c) Enhancers; (d) Ethics of germline therapy.
 * **Brief Answers (2 Marks each), from the TOP self-assessment (p658):** (1) Is it right to use the word "gene therapy"? (2) Can genes be transferred with their control elements as a single unit? (3) How important is the chromosome location for delivering foreign genes? (4) How much impact will gene therapy have on practice? (5) Is it an ultimate medicine?"""
@@ -376,7 +376,7 @@ Microinjection and receptor mediated delivery are also named *(p654)*. A whole g
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the latest advances in genetics and their importance in health care.
 * **Short Notes (5 Marks each):** (a) DNA vaccination; (b) Biochips; (c) Cloning; (d) Benefits and dangers of human cloning.
 * **Brief Answers (2 Marks each), from the TOP self-assessment (p663):** (1) How does DNA vaccination differ from routine vaccination? (2) Is it safe? (3) What is a biochip? (4) What will be the impact of DNA array technology? (5) Is it possible to clone humans? (6) What is the mechanism of cloning?"""

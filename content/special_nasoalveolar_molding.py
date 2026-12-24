@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is presurgical nasoalveolar molding? Discuss its rationale, objectives and advantages.
 * **Short Notes (5 Marks each):** (a) What is the rationale for PNAM (*TPD4 questionnaire, p1071*)? (b) What are the advantages of PNAM (*TPD4 questionnaire, p1071*)? (c) History of presurgical orthopedics.
 * **Brief Answers (2 Marks each):** (1) Hyaluronic acid and cartilage; (2) Matsuo; (3) McNeil; (4) Best age to start PNAM; (5) Nose in a unilateral cleft."""
@@ -132,7 +132,7 @@ The incidence figures of the older books and all classifications are in the Chap
 | **Americleft**, Long and colleagues, 2011 | **Better outcomes with standard, simpler, less burdensome protocols without PSIO** (presurgical infant orthopedics), without primary bone grafting, and with fewer surgeons |
 | **Rau** and colleagues, 2015, 40 patients, Germany | Nasoalveolar molding is **suitable**; positive effect in unilateral and bilateral clefts against status at birth |
 
-* **Other book:** TOP lists presurgical orthopedics among the **abandoned** procedures *(TOP Reference, p596; see the Chapter 71 treatment topic)*, while TPD4 recommends PNAM. Give both views."""
+* **Other book:** TOP lists presurgical orthopedics among the **abandoned** procedures *(TOP Reference, p596; see the Chapter 71 treatment topic)*, while TPD4 recommends PNAM. **Answer:** PNAM is in current use; the older passive plates and pin-retained appliances are the abandoned ones."""
             },
             {
                 "title": "9. High-Yield Viva Pearls & Rapid Review",
@@ -198,7 +198,7 @@ The incidence figures of the older books and all classifications are in the Chap
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the PNAM procedure in detail (*TPD4 questionnaire, p1071*).
 * **Short Notes (5 Marks each):** (a) Impression making in an infant with cleft lip and palate; (b) Molding plate; (c) Importance of the small hole in the posterior part of the plate (*TPD4 questionnaire, p1071*); (d) Lip taping.
 * **Brief Answers (2 Marks each):** (1) Why not alginate?; (2) Retention button; (3) Negative sculpturing; (4) Force of the elastics; (5) Contents of the PNAM kit."""
@@ -364,7 +364,7 @@ The incidence figures of the older books and all classifications are in the Chap
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** How is the PNAM procedure in a bilateral case different from that of a unilateral case (*TPD4 questionnaire, p1071*)? Describe the nasal stent.
 * **Short Notes (5 Marks each):** (a) What are the likely complications encountered during the PNAM procedure (*TPD4 questionnaire, p1071*)? (b) Nasal stent; (c) Care after lip surgery; (d) Modifications of PNAM.
 * **Brief Answers (2 Marks each):** (1) Three force vectors; (2) Meganostril; (3) T shaped arch; (4) Nasal conformer; (5) CAD NAM."""

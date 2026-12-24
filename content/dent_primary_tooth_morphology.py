@@ -34,7 +34,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the morphology of the primary anterior teeth.
 * **Short Notes (5 Marks each):** (a) Primary maxillary central incisor; (b) Primary maxillary and mandibular canines compared; (c) Primary mandibular incisors.
 * **Brief Answers (2 Marks each):** (1) Crown proportion of the upper central incisor; (2) Longer incisal edge of the upper canine; (3) Root of the lower lateral incisor.
@@ -180,7 +180,7 @@ The figures print **no unit**; **Extra:** the values fit millimeters. The row an
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the morphology of the primary molars.
 * **Short Notes (5 Marks each):** (a) Primary mandibular first molar; (b) Primary maxillary first molar; (c) Primary mandibular second molar and the permanent first molar.
 * **Brief Answers (2 Marks each):** (1) Transverse ridge; (2) Buccocervical ridge; (3) Largest cusp of the upper molars; (4) Root flare."""
@@ -313,7 +313,7 @@ The figures print **no unit**; **Extra:** the values fit millimeters. The row an
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify the developmental disturbances of teeth and describe those of number and size.
 * **Short Notes (5 Marks each):** (a) Hypodontia; (b) Supernumerary teeth; (c) Classify microdontia (*TOP self-assessment, p112*).
 * **Brief Answers (2 Marks each):** (1) Mesiodens; (2) Relative generalized macrodontia; (3) Syndromes with hyperdontia."""
@@ -435,7 +435,7 @@ The figures print **no unit**; **Extra:** the values fit millimeters. The row an
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the developmental disturbances in the shape of teeth.
 * **Short Notes (5 Marks each):** (a) Difference between fusion and concrescence; (b) Gemination; (c) Etiology of talon cusp; (d) Clinical features of taurodontism; (e) Treatment of dilaceration (*all TOP self-assessment, p112*).
 * **Brief Answers (2 Marks each):** (1) Dens evaginatus; (2) Taurodont tooth; (3) Treatment of talon cusp."""
@@ -559,7 +559,7 @@ The figures print **no unit**; **Extra:** the values fit millimeters. The row an
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify amelogenesis imperfecta. Describe its clinical features and management.
 * **Short Notes (5 Marks each):** (a) Difference between amelogenesis imperfecta and dentinogenesis imperfecta (*TOP self-assessment, p112*); (b) Dentinogenesis imperfecta; (c) Regional odontodysplasia.
 * **Brief Answers (2 Marks each):** (1) Ghost teeth (*TOP p112*); (2) Snow-capped teeth; (3) Frequency of dentinogenesis imperfecta type I."""

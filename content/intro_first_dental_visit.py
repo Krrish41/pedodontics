@@ -30,7 +30,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the first dental visit of a child. Add a note on preappointment behavior modification (*from the questionnaire, TPD4 p52*).
 * **Short Notes (5 Marks each):** (a) Modeling; (b) Preappointment mailing; (c) Role of parents in the first dental visit; (d) Tips for parents.
 * **Brief Answers (2 Marks each):** (1) When should the first dental visit be? (2) Behavior contagion; (3) Two types of modeling; (4) One disadvantage of live modeling; (5) Words to avoid before a child."""
@@ -189,7 +189,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What should be the protocol for the first dental visit of a child? Describe the examination of the infant and toddler (*from the questionnaire, TPD4 p52*).
 * **Short Notes (5 Marks each):** (a) Procedures on the first dental visit; (b) Knee to knee examination; (c) Objectives of infant examination; (d) Recall schedule in infants.
 * **Brief Answers (2 Marks each):** (1) What should not be done on the first visit? (2) Best time of day; (3) Prophylaxis at the first visit; (4) Below which age is a child unable to cooperate? (5) Where is the forefinger placed?"""

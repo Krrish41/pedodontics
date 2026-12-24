@@ -35,7 +35,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is the role of the pediatric dentist in forensic dental science? *(TOP self-assessment, p710)*.
 * **Short Notes (5 Marks each):** (a) Define forensic odontology and give its major fields *(TOP p710)*; (b) History of forensic odontology; (c) Dental records in identification.
 * **Brief Answers (2 Marks each):** (1) When was the first forensic evidence found? *(TOP p710)*; (2) In which country were dental findings first reported as forensic evidence? *(TOP p710)*; (3) Cheiloscopy; (4) Forensic medicine; (5) Dental fraud."""
@@ -109,7 +109,7 @@ In India forensic dentistry is dealt with as part of forensic medicine. TOP asks
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
                 "content": """* **Catch question:** who decides guilt, the expert or the court? The court. The expert only reports findings *(TOP p708)*.
 * **Catch question:** which field gives the majority of the work? Civil identification, not crime *(TOP p709)*.
-* **Name conflict:** TPD4 credits the definition to Pederson 1969, TOP to Kieser Neilson 1981."""
+* **Answer: Keiser-Nielsen**, the name usually given for this definition (extra). The books: TPD4 credits the definition to Pederson 1969, TOP to Kieser Neilson 1981."""
             },
             {
                 "title": "7. Must-Draw Diagram: Fields and Roles",
@@ -165,7 +165,7 @@ In India forensic dentistry is dealt with as part of forensic medicine. TOP asks
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define child abuse and give the characteristics of the abused and the abuser *(TPD4 questionnaire, p994)*.
 * **Short Notes (5 Marks each):** (a) Battered child syndrome *(TPD4 p994)*; (b) Types of child abuse and neglect *(TOP self-assessment, p716)*; (c) Factors responsible for child abuse *(TOP p716)*; (d) Examination of a suspected case.
 * **Brief Answers (2 Marks each):** (1) Persecuted child *(TOP p716)*; (2) PITS; (3) Frozen watchfulness; (4) Neglected child; (5) Mary Ellen."""
@@ -307,8 +307,8 @@ TOP says "four types" of neglect but lists three. It prints "International drugg
                 "title": "10. High-Yield Viva Pearls & Rapid Review",
                 "content": """* **Catch question:** Caffey or Kempe? Caffey described the features in 1946; Kempe coined the term in 1962 *(TPD4 p985)*.
 * **Catch question:** commission or omission? Abuse is commission, neglect is omission *(TPD4 p986; TOP p711)*.
-* **Conflict:** the same definition is credited to Gill 1968 *(TPD4)* and Selwyn 1985 *(TOP)*.
-* **Conflict:** physical abuse 31.8% *(TOP p711)*; TPD4 says only "more than 10%" *(p986)*."""
+* **Answer: Gil, 1968.** The books: the same definition is credited to Gill 1968 *(TPD4)* and Selwyn 1985 *(TOP)*.
+* **How common is physical abuse?** It varies with the survey: 31.8% *(TOP p711)*; TPD4 says only "more than 10%" *(p986)*."""
             },
             {
                 "title": "11. Must-Draw Diagram: Head to Toe Examination",
@@ -367,7 +367,7 @@ TOP says "four types" of neglect but lists three. It prints "International drugg
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe physical abuse with special reference to the bruises *(TPD4 questionnaire, p994)*.
 * **Short Notes (5 Marks each):** (a) Dating of bruises; (b) Marks in physical child abuse; (c) Orofacial injuries in child abuse; (d) Inflicted versus accidental bruises.
 * **Brief Answers (2 Marks each):** (1) Color of a 7 to 10 day old bruise *(TOP self-assessment, p716)*; (2) Loop marks; (3) Cao gio; (4) Pseudobruises; (5) Significance of a torn frenum."""
@@ -542,7 +542,7 @@ TOP figures also show a fractured femur and burns from hot water poured to stop 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe child sexual abuse under definition, victim, perpetrator, act and reasons for underreporting.
 * **Short Notes (5 Marks each):** (a) Child sexual abuse *(TPD4 questionnaire, p994)*; (b) Munchausen syndrome by proxy; (c) Why is child sexual abuse underreported?
 * **Brief Answers (2 Marks each):** (1) Define sexual abuse; (2) Sex ratio of victims; (3) Who described Munchausen syndrome?; (4) Who coined "by proxy"?; (5) Two factitious signs."""
@@ -666,7 +666,7 @@ US federal statutes include child pornography, rape, molestation, incest and chi
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the phenomenon of child neglect and its various implications *(TPD4 questionnaire, p994)*.
 * **Short Notes (5 Marks each):** (a) Dental neglect; (b) Failure to thrive; (c) Emotional abuse; (d) Effects of neglect at different ages.
 * **Brief Answers (2 Marks each):** (1) Define dental neglect; (2) Safety neglect; (3) Causes of failure to thrive; (4) Healthcare neglect; (5) Physical neglect."""
@@ -787,7 +787,7 @@ TOP shares: emotional 27.8%, health care including dental 8.7%, physical 7.8% *(
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the role of the pedodontist in child abuse and neglect *(TPD4 questionnaire, p994)*.
 * **Short Notes (5 Marks each):** (a) Levels of prevention of child abuse; (b) Legal aspects of child abuse; (c) Management of the abused child; (d) Role of the social worker.
 * **Brief Answers (2 Marks each):** (1) Parens Patriae; (2) Penalty for failure to report; (3) Tertiary prevention; (4) Draft Model Child Protection Act; (5) When is a child removed from home?"""

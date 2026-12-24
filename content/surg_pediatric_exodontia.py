@@ -37,7 +37,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the indications and contraindications for tooth extraction? (questionnaire item 1, *TPD4 Reference, p800*; self-assessment item 3, *TOP Reference, p482*). Add preoperative preparation.
 * **Short Notes (5 Marks each):** (a) Contraindications of extraction in children; (b) Pre-extraction radiograph; (c) What are the pediatric considerations in oral surgery? (*TOP p482*).
 * **Brief Answers (2 Marks each):** (1) Define ideal extraction; (2) Two absolute contraindications; (3) Rubber band extraction; (4) Waiting time after irradiation; (5) Diet advice for a diabetic child.
@@ -203,7 +203,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the techniques of extraction (questionnaire item 2, *TPD4 Reference, p800*). Add principles and positions.
 * **Short Notes (5 Marks each):** (a) Explain the principles of extraction (item 3; *TOP p482* item 2); (b) What are the operating positions for extracting different teeth? (item 4); (c) Extraction of roots.
 * **Brief Answers (2 Marks each):** (1) Odontotomy; (2) Moon's probe; (3) Elevator as a wedge; (4) Chair height for maxillary teeth; (5) Open beak technique."""
@@ -371,7 +371,7 @@ Cutting the tooth apart: multirooted deciduous or permanent teeth with **diverge
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write a note on extraction of deciduous teeth (questionnaire item 5, *TPD4 Reference, p800*). Add preparation of child and parent, forces and precautions.
 * **Short Notes (5 Marks each):** (a) Preoperative preparation of the parent and the child; (b) Forces used in primary teeth; (c) Management of a fractured primary root; (d) Behavior shaping before extraction.
 * **Brief Answers (2 Marks each):** (1) Why no curettage? (2) Fractured versus resorbed root end; (3) When to tell the child; (4) Euphemisms for the needle; (5) What if the tooth bud comes out?"""
@@ -518,7 +518,7 @@ Cutting the tooth apart: multirooted deciduous or permanent teeth with **diverge
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 to 15 Marks):** Complications of extraction in relation to children (questionnaire item 7, *TPD4 Reference, p800*; item 4, *TOP Reference, p482*).
 * **Short Notes (5 Marks each):** (a) Enumerate the postextraction instructions given to a patient (item 6, *TPD4 p800*; item 5, *TOP p482*); (b) Control of hemorrhage in children.
 * **Brief Answers (2 Marks each):** (1) Gel foam; (2) Hot salt water method; (3) Why no straw? (4) Prevention of dry socket; (5) Blood on the pillow."""

@@ -36,7 +36,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define pulpectomy and give its indications and contraindications. Explain the procedure of pulpectomy in primary molars. (Textbook questionnaire items 1 and 2, *TPD4 Reference, p718*.)
 * **Short Notes (5 Marks each):** (a) Root canal anatomy of primary molars; (b) Single visit versus multiple visit pulpectomy; (c) Access opening in primary teeth; (d) Lesion sterilization and tissue repair (guideline).
 * **Brief Answers (2 Marks each):** (1) Why is "pulp canal treatment" preferred to pulpectomy in primary teeth? (2) Interval between pulpectomy appointments; (3) Working length in primary teeth; (4) Who gave indications for multiple visit pulpectomy? (5) Approach for access in maxillary primary incisors.
@@ -300,7 +300,7 @@ Open the chamber; enlarge orifices into receptacles; clean walls with 37% phosph
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the materials used for obturation of primary teeth and explain their ideal properties. Describe the obturation techniques. (Textbook questionnaire items 3 and 4, *TPD4 Reference, p718*.)
 * **Short Notes (5 Marks each):** (a) Zinc oxide eugenol as a root canal filling material for primary teeth; (b) Vitapex; (c) Iodoform pastes (KRI, Maisto).
 * **Brief Answers (2 Marks each):** (1) Who gave the ideal requirements? (2) Who advocated the lentulospiral technique? (3) Composition of KRI paste; (4) Why is gutta percha contraindicated? (5) Gauge of mechanical syringe needle; (6) Bidirectional spiral; (7) NaviTip; (8) Hollow tube effect.
@@ -466,7 +466,7 @@ Barr et al. 82.3 percent; Gould 86.1 percent; Coll et al. 86.1 percent; Barcelos
 | **Grover et al.** | **Pastinject** most effective among lentulo spiral, bidirectional spiral, Pastinject and pressure syringe |
 | **Pandranki et al.** | With Endoflas, motor driven lentulo spiral and pluggers were almost equally efficient; both better than NaviTip |
 
-**Conflict kept:** most studies favour the lentulo spiral, but Grover et al. ranked Pastinject first *(p711)*.
+**Answer: lentulo spiral.** Most studies favour the lentulo spiral, but Grover et al. ranked Pastinject first *(p711)*.
 
 ### Instruments *(TPD4 Reference, p710-711; TOP Reference, p361-363)*
 Endodontic pressure syringe (syringe barrel, threaded plunger, wrench, threaded needle); mechanical syringe with **30 gauge** needle; tuberculin syringe with standard **26 gauge, 3/8th inch** needle; endodontic plugger with rubber stop; lentulospiral on micromotor handpiece (Fig. 8.9); endodontic instrument holder (Fig. 8.10); reamer; amalgam plugger; paper points; wet cotton pellet."""
@@ -623,7 +623,7 @@ Vitapex - Neo Dental Chemical Products Co. Ltd., Tokyo, Japan (2000).
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Lesion sterilization and tissue repair; (b) Triple antibiotic paste; (c) Newer obturating materials for primary teeth.
 * **Brief Answers (2 Marks each):** (1) NIET; (2) Ratio of the three mixture; (3) Endoflas-CF; (4) Calen paste; (5) Which drug of the mixture discolors teeth?
 
@@ -801,7 +801,7 @@ Vitapex - Neo Dental Chemical Products Co. Ltd., Tokyo, Japan (2000).
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define apexification. Discuss its indications, materials and procedure, and differentiate it from apexogenesis. (Textbook questionnaire items 5 and 6, *TPD4 Reference, p718*.)
 * **Short Notes (5 Marks each):** (a) Frank's criteria for apexification (questionnaire item 7); (b) MTA apical barrier versus calcium hydroxide apexification; (c) Problems in treating an immature incisor with a necrotic pulp.
 * **Brief Answers (2 Marks each):** (1) Define apexification (Cohen); (2) What is a blunderbuss canal? (3) How short of the apex is Ca(OH)2 placed? (4) When is the tooth re-entered? (5) Which file size tests the apical barrier?

@@ -32,7 +32,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Mechanism of action of silver diamine fluoride (*TPD4 questionnaire, p1054*). Add its history and chemistry.
 * **Short Notes (5 Marks each):** (a) Silver diamine fluoride (*TPD4 questionnaire, p1054*); (b) History of silver compounds in dentistry; (c) Ohaguro.
 * **Brief Answers (2 Marks each):** (1) Zombie effect; (2) Diamine or diammine?; (3) Why does the lesion turn black?; (4) Saforide; (5) Breakthrough therapy."""
@@ -199,7 +199,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Indications and contraindications of SDF (*TPD4 questionnaire, p1054*). Describe its application.
 * **Short Notes (5 Marks each):** (a) Medical management of dental caries (*TPD4 questionnaire, p1054*); (b) SMART technique; (c) Minimal intervention dentistry (*TPD4 questionnaire, p1054*; full answer in the Chapter 46 topic).
 * **Brief Answers (2 Marks each):** (1) Expand SMART; (2) Three contraindications of SDF; (3) How often is SDF applied?; (4) Two products and their strength; (5) Advantages of SDF."""

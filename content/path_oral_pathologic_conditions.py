@@ -35,7 +35,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiopathogenesis, clinical features, radiographic and histologic picture of dentigerous cyst *(TPD4 questionnaire, p982)*.
 * **Short Notes (5 Marks each):** (a) Radiographic and histological features of odontogenic keratocyst *(TPD4 p982)*; (b) What is radicular cyst? *(TPD4 p982)*; (c) Radiological types of keratocyst.
 * **Brief Answers (2 Marks each):** (1) Define cyst *(TPD4 p982)*; (2) Pseudocyst; (3) Residual cyst; (4) Daughter cysts; (5) Arcading pattern; (6) Syndromes with multiple keratocysts."""
@@ -201,7 +201,7 @@ Marsupialization and enucleation: see Minor Oral Surgery."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is ameloblastoma? Classify its histological variants *(TPD4 questionnaire, p982)*.
 * **Short Notes (5 Marks each):** (a) Odontome *(TPD4 p982)*; (b) Cherubism *(TPD4 p982)*; (c) Compound and complex odontome.
 * **Brief Answers (2 Marks each):** (1) Eggshell crackling; (2) Heavenward look; (3) Floating tooth syndrome; (4) Grades of cherubism; (5) Ghost cells in odontome."""
@@ -365,7 +365,7 @@ Marsupialization and enucleation: see Minor Oral Surgery."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe pleomorphic adenoma in detail *(TPD4 questionnaire, p982)*.
 * **Short Notes (5 Marks each):** (a) Clinical features and diagnostic tests for Sjogren's syndrome *(TPD4 p982)*; (b) Etiology and site of ranula *(TOP self-assessment, p696)*; (c) Sialadenitis *(TOP p696)*; (d) Mucocele.
 * **Brief Answers (2 Marks each):** (1) Schirmer test; (2) Rose Bengal test; (3) Plunging ranula; (4) Plasmacytoid cells; (5) Mumps."""
@@ -540,7 +540,7 @@ TPD4's decision tree calls the mucocele a **mucous extravasation phenomenon** *(
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define cysts and classify the oral mucosal lesions *(TPD4 questionnaire, p982)*.
 * **Short Notes (5 Marks each):** (a) Riga-Fede disease; (b) Aphthous ulcers; (c) Hemangioma; (d) Tongue tie; (e) Geographic tongue.
 * **Brief Answers (2 Marks each):** (1) Fordyce granules; (2) Frictional keratosis; (3) Lingual thyroid; (4) Cystic hygroma; (5) TUGSE; (6) Types of nevi."""
@@ -730,7 +730,7 @@ TPD4's decision tree calls the mucocele a **mucous extravasation phenomenon** *(
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the viral lesions of the oral cavity in children and their management.
 * **Short Notes (5 Marks each):** (a) Thrush *(TOP self-assessment, p696)*; (b) Koplik's spots *(TOP p696)*; (c) Spaces involved in Ludwig's angina *(TOP p696)*; (d) Congenital syphilis; (e) Noma.
 * **Brief Answers (2 Marks each):** (1) Which virus causes herpes zoster? *(TOP p696)*; (2) Strawberry tongue; (3) Hutchinson's triad; (4) Congenital epulis; (5) Cellulitis."""

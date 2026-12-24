@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify endodontic instruments and outline the goals of biomechanical preparation (*TPD4 questionnaire, p682*).
 * **Short Notes (5 Marks each):** (a) Explain the concept of ISO standardization of endodontic instruments (*TPD4 questionnaire, p682*); (b) Grossman's and Ingle's classifications; (c) Color coding of files.
 * **Brief Answers (2 Marks each):** (1) D0 and D16; (2) Taper of a standard file; (3) Who made the first endodontic hand instrument?; (4) Half sizes; (5) Chemomechanical preparation."""
@@ -212,7 +212,7 @@ Instrumentation creates the **space** in which irrigants and medicaments can era
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Write a note on broaches (*TPD4 questionnaire, p682*); (b) What are obturating instruments (*TPD4 questionnaire, p682*)?; (c) Lentulo-spiral; (d) Endodontic explorer; (e) Basic endodontic instruments.
 * **Brief Answers (2 Marks each):** (1) Miller needles; (2) Rubber stopper; (3) Spreader versus plugger; (4) Groove in the endodontic syringe; (5) Endodontic excavator."""
             },
@@ -348,7 +348,7 @@ Instrumentation creates the **space** in which irrigants and medicaments can era
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain and differentiate between K files, H files, reamers and Ni-Ti files (*TPD4 questionnaire, p682*).
 * **Short Notes (5 Marks each):** (a) What are the recent modifications of K files (*TPD4 questionnaire, p682*)?; (b) H files in primary teeth; (c) Nickel-titanium files; (d) Modifications of the H file.
 * **Brief Answers (2 Marks each):** (1) K-Flex file; (2) Safety H file; (3) Flutes per mm in file and reamer; (4) Memory effect; (5) Kennedy's recommendation."""
@@ -507,7 +507,7 @@ Instrumentation creates the **space** in which irrigants and medicaments can era
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss root canal irrigation: desired functions, solutions, and devices.
 * **Short Notes (5 Marks each):** (a) Sodium hypochlorite; (b) EDTA and citric acid; (c) Chlorhexidine as an irrigant; (d) Irrigation needles; (e) EndoVac; (f) Sonic and ultrasonic irrigation.
 * **Brief Answers (2 Marks each):** (1) Substantivity; (2) Smear layer removal; (3) Dead-water zone; (4) Why a separate syringe for each solution?; (5) Luer-Lok design.

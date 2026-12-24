@@ -46,7 +46,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the classifications of traumatic injuries to anterior teeth and explain Andreasen's classification in detail. (Textbook questionnaire item 1, *TPD4 Reference, p833*.)
 * **Long Essay (15 Marks):** Explain the Ellis and Davey classification and give the management of a Class IV injury. (Questionnaire item 2, *TPD4 Reference, p833*.)
 * **Short Notes (5 Marks each):** (a) Hallet's factors influencing dental trauma; (b) Etiology and predisposing factors of dental injuries in children; (c) Response of oral tissues to trauma; (d) Classify injuries to the permanent teeth in a pediatric patient (*TOP Reference, p532*).
@@ -604,7 +604,7 @@ In the primary dentition teeth are more frequently displaced or luxated than fra
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Principles",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the history, clinical and radiographic examination of a child with traumatic injury to the anterior teeth.
 * **Short Notes (5 Marks each):** (a) Pulp testing after dental trauma; (b) Radiographic examination of dental injuries (IADT series); (c) Telephone advice to a parent after avulsion.
 * **Brief Answers (2 Marks each):** (1) What does a metallic percussion sound indicate? (2) Within what angle must the central beam lie to show a root fracture? (3) What is a Periotest? (4) Who introduced laser Doppler flowmetry for the pulp? (5) Why are pulp sensibility tests unreliable after trauma?
@@ -760,7 +760,7 @@ All traumatized teeth are reviewed initially after **1 month, at 3 months and th
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify root fractures and explain their management. (Questionnaire item 3, *TPD4 Reference, p833*.)
 * **Long Essay (15 Marks):** Discuss the management of Ellis Class II and Class III fractures in a young permanent incisor.
 * **Short Notes (5 Marks each):** (a) Enamel infraction; (b) Crown-root fracture; (c) Vertical root fracture; (d) Reattachment of a fractured fragment.
@@ -979,7 +979,7 @@ The exam answer is the textbooks'; the guideline is quoted as current best pract
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give the detailed management of luxation injuries. (Questionnaire item 4, *TPD4 Reference, p833*.)
 * **Short Notes (5 Marks each):** (a) Intrusive luxation; (b) Concussion versus subluxation; (c) Lateral luxation.
 * **Brief Answers (2 Marks each):** (1) Radiographic feature of lateral luxation; (2) How long to wait for re-eruption of a 2 mm intrusion? (3) Another name for extrusive luxation; (4) Which luxation shows the crown shorter? (5) Splinting period for extrusion.
@@ -1145,7 +1145,7 @@ Early endodontic treatment is advisable for fully developed teeth that have been
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is avulsion? Explain its management in the dental office with reference to reimplantation. (Questionnaire item 5, *TPD4 Reference, p833*.)
 * **Long Essay (15 Marks):** Explain the different types of storage media available for avulsed teeth. (Questionnaire item 6.)
 * **Short Notes (5 Marks each):** (a) Healing reactions after avulsive injury (item 8); (b) Ideal requirements of a storage medium; (c) Hank's balanced salt solution; (d) Precautions by parents after an avulsed tooth (*TOP Reference, p532*).
@@ -1392,7 +1392,7 @@ Age, width and length of the root canal, stage of root development, mechanical d
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Note (5 Marks):** Write a note on splinting. (Questionnaire item 7, *TPD4 Reference, p833*.)
 * **Short Note (5 Marks):** Procedure for composite (wire-composite) splinting.
 * **Brief Answers (2 Marks each):** (1) Define a splint; (2) Two contraindications of splinting; (3) What is a SVED splint? (4) IADT wire diameter; (5) Etching time for a composite splint.
@@ -1544,7 +1544,7 @@ Occlusal therapy; effects of splinting; implant and treatment planning paradigm 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Principles",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe trauma to the primary dentition and its management. (Questionnaire item 9, *TPD4 Reference, p833*.)
 * **Short Notes (5 Marks each):** (a) Effects of trauma to primary teeth on the developing permanent dentition; (b) Management of an intruded primary incisor; (c) Sequelae of dental injuries; (d) Prevention of dental injuries.
 * **Brief Answers (2 Marks each):** (1) Why are avulsed primary teeth not replanted? (2) What is root duplication? (3) Colour change meaning in a traumatized primary tooth (black versus yellow); (4) Frequency of enamel discoloration after primary trauma; (5) Who classified prevention into primary and secondary?
@@ -1633,7 +1633,7 @@ Symptoms; crown discoloration; signs of pulp necrosis and infection (sinus tract
 | **Kapur et al (2014)** | 3-year-old: avulsed primary central incisor; pulpectomy, then reimplantation with a multiflex wire and composite splint |
 | **Shanmugam HV et al (2011)** | 4-year-old girl: **surgical repositioning** as an alternative treatment for an intruded primary tooth |
 
-**Conflict inside the book:** the text says avulsed primary teeth are not reimplanted *(p830)* and that reimplantation is contraindicated *(p833)*, while the research box reports three replanted cases. In the exam answer "not replanted", as `TOP Reference` and the IADT guideline also say, and mention the case reports as isolated exceptions.
+**Answer: do not replant an avulsed primary tooth.** The text says avulsed primary teeth are not reimplanted *(p830)* and that reimplantation is contraindicated *(p833)*, while the research box reports three replanted cases. In the exam answer "not replanted", as `TOP Reference` and the IADT guideline also say, and mention the case reports as isolated exceptions.
 
 ### Treatment Modalities for a Traumatized Primary Incisor (Table 10.10) *(TOP Reference, p530)*
 | Trauma present | Pulp treatment | Restoration |

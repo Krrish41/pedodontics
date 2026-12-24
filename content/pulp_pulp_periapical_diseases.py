@@ -34,7 +34,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) What is dental pulp and what is so special about it (*TOP self-assessment, p341*)?; (b) What are the important factors to be considered for planning pulp therapy (*TOP, p341*)?; (c) Primary objectives of pulp therapy (*TOP, p341*); (d) Functions of dental pulp (*TOP, p341*).
 * **Brief Answers (2 Marks each):** (1) What is the Zone of Weil (*TOP, p341*)?; (2) Apical foramen relocation; (3) Primary pulp organs; (4) Intrapulpal pressure; (5) Accessory canals; (6) How do accessory roots form?
 
@@ -219,7 +219,7 @@ It is desirable to keep the pulp vital, but a tooth can function without a vital
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the diseases of pulp (*TPD4 questionnaire, p663*).
 * **Short Notes (5 Marks each):** (a) How will you differentiate clinically reversible pulpitis and symptomatic irreversible pulpitis (*TOP self-assessment, p341*)?; (b) Chronic hyperplastic pulpitis; (c) Internal resorption; (d) Pulp degenerations; (e) Dentinal hypersensitivity.
 * **Brief Answers (2 Marks each):** (1) Pink tooth; (2) Pulp stones; (3) Painful pulpitis; (4) Asymptomatic irreversible pulpitis; (5) Grossman's saying on reversible pulpitis.
@@ -253,7 +253,7 @@ It is desirable to keep the pulp vital, but a tooth can function without a vital
 6. Internal resorption.
 7. Pulp degenerations: atrophy, fibrosis, calcification.
 
-**Conflict:** TOP's list puts **internal resorption** under degeneration, but its text (p338) describes it as a form of **asymptomatic irreversible pulpitis**; TPD4 lists it separately. TOP starts with **hyperemia**, which TPD4 does not use."""
+**Answer:** internal resorption is a sign of **irreversible inflammation**, listed separately. The books: TOP's list puts **internal resorption** under degeneration, but its text (p338) describes it as a form of **asymptomatic irreversible pulpitis**; TPD4 lists it separately. TOP starts with **hyperemia**, which TPD4 does not use."""
             },
             {
                 "title": "3. Etiology",
@@ -426,7 +426,7 @@ Asymptomatic; **mild to moderate transient** response to thermal and electric st
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the diseases of periapical tissues (*TPD4 questionnaire, p663*).
 * **Short Notes (5 Marks each):** (a) Acute periapical abscess; (b) Chronic periradicular abscess; (c) Periapical granuloma versus cyst; (d) Condensing osteitis.
 * **Brief Answers (2 Marks each):** (1) Recrudescent abscess; (2) Hallmark of acute apical periodontitis; (3) Rests in a radicular cyst; (4) Management of a sinus tract; (5) Two options for a periapical cyst.
@@ -587,7 +587,7 @@ Asymptomatic; **mild to moderate transient** response to thermal and electric st
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the methods for diagnosis of pulp and periapical pathologies (*TPD4 questionnaire, p663*)?
 * **Short Notes (5 Marks each):** (a) History of pain in a child; (b) Types of pain and their meaning; (c) Grading of tooth mobility; (d) Significance of the exposure site and bleeding.
 * **Brief Answers (2 Marks each):** (1) Three C's; (2) Menstrual toothache; (3) Percussion test in a child; (4) Transillumination; (5) Why is a pulp test unreliable in deciduous teeth?"""

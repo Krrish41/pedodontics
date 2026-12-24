@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify gingival and periodontal disease in children *(TPD4 questionnaire, p752)*.
 * **Short Notes (5 Marks each):** (a) International Workshop classification, 1999; (b) AAP classification, 1989; (c) European classification, 1993.
 * **Brief Answers (2 Marks each):** (1) Periodontitis; (2) Generalized periodontitis; (3) Clinical attachment loss grades; (4) Refractory periodontitis."""
@@ -167,7 +167,7 @@ Severe is **5 mm or more** in the workshop system; the "greater than" signs look
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss early-onset periodontitis in children and adolescents: types, clinical features, radiographic findings, microbiology and management.
 * **Short Notes (5 Marks each):** (a) Localized juvenile periodontitis *(TPD4 questionnaire, p752)*; (b) Prepubertal periodontitis; (c) Characteristic features of juvenile periodontitis *(TOP self-assessment, p685)*; (d) Necrotizing ulcerative periodontitis.
 * **Brief Answers (2 Marks each):** (1) Arc-shaped bone loss; (2) Hart's criteria; (3) Why tetracycline; (4) Incidental attachment loss; (5) Adult periodontitis."""
@@ -252,7 +252,7 @@ TPD4 p745 on the localized form: moderate plaque, little inflammation but **blee
 | **Ethnic** | Indo-Pakistani | Blacks | Blacks | Blacks |
 | **Genetic basis** | Not a key feature | Yes | Yes | Little research |
 
-**Conflict on attachment loss:** Hart's criteria need over 4 mm and over 5 mm *(p745-746)*; Table 59.2 uses over 3 mm for both *(p746)*."""
+**Answer:** use Hart's limits, over **4 mm** for localized and over **5 mm** for generalized. The books: Hart's criteria need over 4 mm and over 5 mm *(p745-746)*; Table 59.2 uses over 3 mm for both *(p746)*."""
             },
             {
                 "title": "6. Etiology of Juvenile Periodontitis",
@@ -369,7 +369,7 @@ TPD4 p745 on the localized form: moderate plaque, little inflammation but **blee
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiopathogenesis of periodontitis in children and the host's protective mechanisms.
 * **Short Notes (5 Marks each):** (a) Enumerate the organisms causing gingival and periodontal disease in children *(TPD4 questionnaire, p752)*; (b) Protective mechanisms of the periodontium; (c) Role of interleukin-1.
 * **Brief Answers (2 Marks each):** (1) Gingival crevicular fluid in defense; (2) E-selectin; (3) Species associated with health; (4) Collagenase."""
@@ -492,7 +492,7 @@ TPD4 p745 on the localized form: moderate plaque, little inflammation but **blee
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the influence of systemic diseases on periodontitis in children and adolescents. Add a note on premature loss of primary teeth.
 * **Short Notes (5 Marks each):** (a) Papillon-Lefevre syndrome; (b) Hypophosphatasia *(TOP self-assessment, p685)*; (c) Cyclic neutropenia *(TOP p685)*; (d) Histiocytosis X; (e) Chediak-Higashi syndrome.
 * **Brief Answers (2 Marks each):** (1) Floating teeth; (2) Retinoids; (3) Leukocyte adhesion deficiency; (4) Ehlers-Danlos type VIII; (5) Risk factors in children *(TPD4 questionnaire, p752)*."""
@@ -686,7 +686,7 @@ They reduce the **host response** and raise susceptibility to bone loss and toot
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** How will you screen, diagnose and manage periodontal disease in a child or adolescent?
 * **Short Notes (5 Marks each):** (a) Basic periodontal examination in children; (b) Prevention of periodontal disease in children and adolescents; (c) Risk factors for gingival disease in children *(TPD4 questionnaire, p752)*.
 * **Brief Answers (2 Marks each):** (1) Index teeth; (2) Codes 0 to 4; (3) Four A's; (4) Supportive therapy."""

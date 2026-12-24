@@ -30,7 +30,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss growth and implant placement *(TPD4 questionnaire, p1033)*.
 * **Short Notes (5 Marks each):** (a) Vertical growth and implants; (b) Implants and the midpalatal suture; (c) Implants in ectodermal dysplasia.
 * **Brief Answers (2 Marks each):** (1) Define dental implant; (2) Infraocclusion; (3) Bjork; (4) Two concerns with implants in children; (5) Rate of maxillary incisor eruption."""
@@ -164,7 +164,7 @@ Such changes are hard to compensate if an implant is placed in a girl of 9-10 ye
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** (a) Explain the implications of timing on implant; (b) What factors are considered when placing implants in children? *(TPD4 questionnaire, p1033)*
 * **Short Notes (5 Marks each):** (a) Quadrant-wise recommendation; (b) Implants in anodontia; (c) Scandinavian consensus.
 * **Brief Answers (2 Marks each):** (1) Best site in a child; (2) Age for girls and boys; (3) Sign that growth has ceased; (4) Why boys wait longer."""

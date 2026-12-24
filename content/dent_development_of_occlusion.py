@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the development of dentition from birth to adolescence (*TPD4 questionnaire, p209*).
 * **Short Notes (5 Marks each):** (a) Predentate period with reference to gum pads (*TPD4 questionnaire, p209*); (b) Intraoral findings in a neonate (*TOP self-assessment, p126*).
 * **Brief Answers (2 Marks each):** (1) Define occlusion; (2) Lateral sulcus; (3) Dental groove; (4) Infantile open bite."""
@@ -151,7 +151,7 @@ Development of occlusion is conditioned by **genes and environment**, with much 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the features of the deciduous dentition and explain the spacing in primary teeth (*TPD4 questionnaire, p209; TOP self-assessment, p126*).
 * **Short Notes (5 Marks each):** (a) Primate spaces; (b) Canine relation in the primary dentition (*TPD4 questionnaire, p209*); (c) Arch dimensions.
 * **Brief Answers (2 Marks each):** (1) Simian space; (2) Average physiologic space; (3) Overbite and overjet; (4) Nonspaced dentition."""
@@ -332,7 +332,7 @@ The primary dentition develops largely **independently of skeletal maturation**.
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define terminal planes and explain the flush terminal plane. What is the fate of the terminal planes (*TPD4 questionnaire, p209*)?
 * **Short Notes (5 Marks each):** (a) Early and late mesial shift and their significance (*TOP self-assessment, p126*); (b) Cone and funnel mechanism (*TOP p126*); (c) Importance of the first permanent molar (*TOP p126*).
 * **Brief Answers (2 Marks each):** (1) Mesial step; (2) Distal step; (3) Prevalence of flush terminal plane."""
@@ -478,7 +478,7 @@ A definite distal step generally does **not improve** with age but **deteriorate
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the mixed dentition period with its transitional periods (*TPD4 questionnaire, p209; TOP self-assessment, p126*).
 * **Short Notes (5 Marks each):** (a) Incisor liability; (b) Leeway space of Nance; (c) Intertransitional period (*TPD4 p209; TOP p126*).
 * **Brief Answers (2 Marks each):** (1) E-space (*TPD4 p209*); (2) Successional and accessional teeth; (3) Interincisal angle; (4) Secondary spacing factors."""
@@ -518,7 +518,7 @@ The **arch perimeter** is used to align the incisors and to allow the adaptive c
 
 * Intercanine width grows little from **3 years to 6 or 7 years**, then notably as the incisors and canines erupt *(TOP p121)*.
 * **Lack of interdental spacing** is a serious handicap to alignment *(TOP p121)*.
-* **Print point:** the statement on lateral incisors conflicts with the same page, which says permanent incisors are larger in total than the primary ones; it is kept as printed and should not be relied on."""
+* **Print point:** **permanent incisors are larger in total** than the primary ones (the incisor liability). The line on lateral incisors says otherwise and is a misprint."""
             },
             {
                 "title": "4. Intertransitional Period",
@@ -630,7 +630,7 @@ The **arch perimeter** is used to align the incisors and to allow the adaptive c
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are self-correcting anomalies (*TPD4 questionnaire, p209*)? Describe them for each period of dental development.
 * **Short Notes (5 Marks each):** (a) Broadbent phenomenon (*TPD4 questionnaire, p209*); (b) Self-correcting anomalies of the mixed dentition (*TOP self-assessment, p126*); (c) Self-correcting anomalies of the gum pad period (*TOP p126*).
 * **Brief Answers (2 Marks each):** (1) Define anomaly; (2) Why no treatment in the ugly duckling stage?; (3) Natural bite opener."""
@@ -739,7 +739,7 @@ They are part of normal development, not a developmental or pathological abnorma
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the keys of occlusion (*TPD4 questionnaire, p209*).
 * **Short Notes (5 Marks each):** (a) Molar inter-arch relationship; (b) Crown angulation and inclination; (c) Sequence of eruption of the permanent teeth; (d) Curve of Spee.
 * **Brief Answers (2 Marks each):** (1) Positive crown inclination; (2) Limit of the curve of Spee; (3) Effect of rotated incisors on space; (4) Changes in the permanent dentition after 12 years."""

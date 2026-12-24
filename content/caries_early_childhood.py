@@ -38,7 +38,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify early childhood caries and describe its developmental stages. (*TPD4 questionnaire, p556*)
 * **Short Notes (5 Marks each):** (a) Stages of nursing caries (*TOP p215*); (b) Terminologies of nursing caries (*TOP p215*); (c) Severe early childhood caries; (d) Clinical features of nursing caries.
 * **Brief Answers (2 Marks each):** (1) AAPD definition of ECC; (2) Why are mandibular incisors spared? (3) MDSMD; (4) Type II ECC; (5) Nursing bottle mouth; (6) AAPD definition as modified in 2014.
@@ -228,7 +228,7 @@ US survey 2013-2018: overall prevalence unchanged, but **severe ECC increased si
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the primary and secondary etiological factors of ECC. (*TPD4 questionnaire, p556*)
 * **Short Notes (5 Marks each):** (a) Role of mutans streptococci in ECC (*TPD4 p556*); (b) Infant feeding patterns and caries; (c) Bovine and human milk; (d) Oral clearance.
 * **Brief Answers (2 Marks each):** (1) Virulence factors of S. mutans; (2) Transmission of mutans streptococci; (3) Casein; (4) Sucrose; (5) Role of saliva."""
@@ -419,7 +419,7 @@ Differences are probably insignificant for cariogenicity (1976). The link with c
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the secondary etiological factors of ECC. (*TPD4 questionnaire, p556*)
 * **Short Notes (5 Marks each):** (a) Predisposing factors of nursing caries (*TOP p215*); (b) Immunological factors in ECC; (c) Socioeconomic status and ECC.
 * **Brief Answers (2 Marks each):** (1) sIgA; (2) Enamel maturation; (3) Acid fruit drinks; (4) Stress and caries; (5) Low birth weight; (6) Maternal background factors in ECC."""
@@ -535,7 +535,7 @@ Differences are probably insignificant for cariogenicity (1976). The link with c
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the prevention of early childhood caries.
 * **Short Notes (5 Marks each):** (a) RAPIDD scale; (b) Fluoride protocol for ECC patients (*TPD4 questionnaire, p556*); (c) Prevention of transmission of cariogenic bacteria; (d) Barriers in ECC (*TPD4 p556*).
 * **Brief Answers (2 Marks each):** (1) Stop BBTD; (2) Smear versus pea-sized toothpaste; (3) Dental home; (4) Juice limits; (5) Risk-based treatment."""
@@ -705,7 +705,7 @@ Definition and applicable age; larger, representative studies; longitudinal natu
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the management of a child with ECC. (*TPD4 questionnaire, p556*)
 * **Short Notes (5 Marks each):** (a) Parent counseling in nursing caries; (b) Treatment protocol for nursing caries; (c) Conventional and recent models of caries management.
 * **Brief Answers (2 Marks each):** (1) Aims of management; (2) First visit; (3) Weaning from the bottle; (4) Diet record; (5) Recall interval."""

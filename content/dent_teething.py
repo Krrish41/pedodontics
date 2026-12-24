@@ -31,7 +31,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is teething (*TOP self-assessment, p103*)? Describe its signs and symptoms and its management.
 * **Short Notes (5 Marks each):** (a) Historical perspectives of teething (*TPD4 questionnaire, p196*); (b) Signs and symptoms of teething.
 * **Brief Answers (2 Marks each):** (1) Define teething; (2) Who first wrote on teething?; (3) Name local problems associated with teething (*TOP p103*); (4) Carpenter's finding."""
@@ -166,7 +166,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the management of teething (*TPD4 questionnaire, p196*).
 * **Short Notes (5 Marks each):** (a) Pharmacological management of teething; (b) Steward's approach; (c) Advice to the parents of a teething child.
 * **Brief Answers (2 Marks each):** (1) Dose of paracetamol at 3 to 12 months; (2) Why solid rings are preferred; (3) Harm of alcohol on the gums; (4) Choline salicylate."""
@@ -301,7 +301,7 @@ Repeat at **4 to 6 hourly** intervals; maximum **four doses in 24 hours**."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate teething complications with a note on eruption hematoma (*TPD4 questionnaire, p196*).
 * **Short Notes (5 Marks each):** (a) Eruption hematoma; (b) Eruption sequestrum; (c) Ectopic eruption.
 * **Brief Answers (2 Marks each):** (1) Color of an eruption cyst; (2) Tooth associated with eruption sequestrum; (3) Management of noneruption."""
@@ -403,7 +403,7 @@ Natal and neonatal teeth have their own topic."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the history, prevalence, appearance, management and complications of natal teeth (*TPD4 questionnaire, p196*).
 * **Short Notes (5 Marks each):** (a) What are natal and neonatal teeth (*TOP self-assessment, p103*)?; (b) Riga-Fede disease; (c) Considerations while removing natal teeth (*TOP p103*).
 * **Brief Answers (2 Marks each):** (1) Define neonatal teeth; (2) Hebling's categories; (3) Syndromes with natal teeth; (4) Predeciduous teeth."""

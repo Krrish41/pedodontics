@@ -18,7 +18,7 @@ Essay topics:
 """
 
 _CAT = "Introduction and Practice"
-_PRED = "### Likely Questions (Predicted - No Past University Papers in Workspace)\n"
+_PRED = "### Likely Questions (Predicted - No Past University Papers Available)\n"
 
 CHAPTERS = [
     {
