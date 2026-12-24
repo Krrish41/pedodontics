@@ -2,6 +2,16 @@
 
 *Comprehensive Clinical Pedodontics Study Guide for Final-Year BDS (Year IV) Examinations based on primary references & Year IV University Blueprints*
 
+**[Star BDS Clinical Vault on GitHub](https://github.com/Krrish41/bds-vault)** if these notes help you.
+
+**Books behind these notes**
+
+- **TPD4** = Textbook of Pediatric Dentistry, 4th edition (Nikhil Marwah). Printed page = page shown minus 36.
+- **TOP** = Textbook of Pedodontics (Shobha Tandon). Printed page = page shown minus 7 (minus 11 from chapter 12.4).
+- **TPD** = Textbook of Pediatric Dentistry, 3rd edition (Nikhil Marwah). Older edition, cited only where the 4th edition dropped or changed something.
+- **AAPD** = American Academy of Pediatric Dentistry guidelines. Official guideline, cited by name.
+- **IADT** = International Association of Dental Traumatology guidelines. Official guideline, cited by name.
+
 ## Curriculum Table of Contents
 1. [Pedodontics: Definitions, Importance of Primary Teeth, Aims and Objectives](#intro_ch01_definitions_aims) - *Introduction and Practice*
 2. [Pedodontic Triangle and the Child versus the Adult Patient](#intro_ch01_pedodontic_triangle) - *Introduction and Practice*
@@ -480,7 +490,7 @@
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define pediatric dentistry. Discuss the aims and objectives of pedodontics and the importance of primary teeth (*from the chapter questionnaire, TPD4 p46*).
 * **Short Notes (5 Marks each):** (a) Importance of primary teeth; (b) Aims and objectives of pedodontics; (c) Definitions of pedodontics.
 * **Brief Answers (2 Marks each):** (1) Derivation of the word pedodontics; (2) AAPD 1999 definition; (3) Stewart's definition; (4) When should prevention begin? (5) Why is 3 years too late for the first visit?
@@ -630,7 +640,7 @@ Draw a **wheel** with the child at the hub and the **ten aims** as spokes, and b
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the concept of the pedodontic triangle and its modifications. How does a child patient differ from an adult patient?
 * **Short Notes (5 Marks each):** (a) Pedodontic triangle; (b) Pediatric dentistry treatment model; (c) Differences between child and adult patient.
 * **Brief Answers (2 Marks each):** (1) Who gave the pedodontic triangle? (2) Why is the child at the apex? (3) What was added in the modified model? (4) Isosceles triangle; (5) Right-angled triangle.
@@ -781,7 +791,7 @@ Draw the **equilateral triangle** (child, family, dentist) with two-way arrows, 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give a brief history of pediatric dentistry in the world and in India (*TPD4 questionnaire, p46*).
 * **Short Notes (5 Marks each):** (a) Evolution of pedodontics in India; (b) Dr Rafiuddin Ahmed; (c) International associations of dentistry for children.
 * **Brief Answers (2 Marks each):** (1) Father of pedodontics; (2) Father of pedodontics in India; (3) First book on children's dentistry; (4) Year ISPPD was formed; (5) Dentist Act.
@@ -973,7 +983,7 @@ Draw **two parallel timelines**: the world (1763, 1764, 1865, 1926, 1947, 1969, 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the scope of pedodontics and its changing trends (*TOP self-assessment, p12*).
 * **Short Notes (5 Marks each):** (a) Indian Society of Pedodontics and Preventive Dentistry; (b) Emblem of ISPPD; (c) Attitudes of a pedodontist.
 * **Brief Answers (2 Marks each):** (1) First president of ISPPD; (2) Meaning of the triangle in the emblem; (3) Staff of Aesculapius; (4) Belief of ISPPD; (5) Dominant branch of pedodontics today.
@@ -1165,7 +1175,7 @@ Draw **three overlapping circles** (tooth, bacteria, diet) with the caries trian
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the first dental visit of a child. Add a note on preappointment behavior modification (*from the questionnaire, TPD4 p52*).
 * **Short Notes (5 Marks each):** (a) Modeling; (b) Preappointment mailing; (c) Role of parents in the first dental visit; (d) Tips for parents.
 * **Brief Answers (2 Marks each):** (1) When should the first dental visit be? (2) Behavior contagion; (3) Two types of modeling; (4) One disadvantage of live modeling; (5) Words to avoid before a child.
@@ -1342,7 +1352,7 @@ Draw a **flowchart**: preappointment mailing and modeling (audiovisual, live), t
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What should be the protocol for the first dental visit of a child? Describe the examination of the infant and toddler (*from the questionnaire, TPD4 p52*).
 * **Short Notes (5 Marks each):** (a) Procedures on the first dental visit; (b) Knee to knee examination; (c) Objectives of infant examination; (d) Recall schedule in infants.
 * **Brief Answers (2 Marks each):** (1) What should not be done on the first visit? (2) Best time of day; (3) Prophylaxis at the first visit; (4) Below which age is a child unable to cooperate? (5) Where is the forefinger placed?
@@ -1507,7 +1517,7 @@ Draw a **top view** of the knee to knee position: parent and dentist facing each
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define dental home. Discuss its characteristics and advantages (*from the questionnaire, TPD4 p56*).
 * **Short Notes (5 Marks each):** (a) Medical home concept; (b) Characteristics of a dental home; (c) ABCD program.
 * **Brief Answers (2 Marks each):** (1) AAPD definition of dental home; (2) By what age should it be established? (3) Who described the term? (4) Meaning of "culturally competent"; (5) Meaning of "comprehensive".
@@ -1653,7 +1663,7 @@ Draw a **house**: the roof carries the relationship and "by 12 months", and **se
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Advantages of a dental home; (b) Specialized care referral; (c) Anticipatory guidance; (d) Individualized recall.
 * **Brief Answers (2 Marks each):** (1) Risk factors considered in prevention; (2) Why is a fixed recall outdated? (3) Example of tracking a preventive intervention; (4) Benefit to children with special needs; (5) Effect of familiarity on behavior.
 
@@ -1770,7 +1780,7 @@ Draw a **hub and spokes**: dental home in the center; around it prevention, anti
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the design of a pedodontic clinic (*TPD4 questionnaire, p62, as "dental clinic"*).
 * **Short Notes (5 Marks each):** (a) Play and waiting area; (b) Colors, smells and sounds; (c) Front desk; (d) Team approach.
 * **Brief Answers (2 Marks each):** (1) Place memory; (2) Horse-shoe traffic pattern; (3) White coat anxiety; (4) Audiovisual aids; (5) Compartments of the clinic.
@@ -1955,7 +1965,7 @@ Draw the **floor plan**: entry, play area, waiting area with rest room, front de
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Factors in the dental set-up that affect child behavior; (b) Instructions to parents before a dental visit; (c) Attitudes of children towards dentistry; (d) Attitude of a pedodontist.
 * **Brief Answers (2 Marks each):** (1) What is an "I" message? (2) Language competence by Pinkham; (3) Two instructions to parents; (4) What do children dislike about the chair? (5) When does a crying child worry you?
 
@@ -2120,7 +2130,7 @@ Draw a **two-column chart** by sense: sight, sound, smell and taste, touch, word
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Design of equipment in a pedodontic clinic; (b) Additional considerations in a clinic that treats young children; (c) Positioning the child in the dental chair; (d) Four handed dentistry.
 * **Brief Answers (2 Marks each):** (1) Height of door knobs; (2) Quiet operatory; (3) Contour chair; (4) Use of Patco doors; (5) Preparatory room.
 
@@ -2275,7 +2285,7 @@ Draw the **supine child** in a contour chair with the dentist on one side and th
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the styles of pedodontic practice and the criteria of an ideal practice.
 * **Short Notes (5 Marks each):** (a) Exclusive pedodontic practice; (b) Myths about pedodontic practice; (c) Components of a practice; (d) Objectives of a pediatric dental practice.
 * **Brief Answers (2 Marks each):** (1) Consulting practice; (2) Internal and external marketing; (3) Mission statement; (4) What are the objectives of practice management? (*TOP self-assessment, p41*).
@@ -2424,7 +2434,7 @@ Draw **three columns** (general, consulting, exclusive) with one advantage and o
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) SWOT analysis of a pedodontic practice; (b) Financial parameters; (c) Quality assessment; (d) Patient feedback form.
 * **Brief Answers (2 Marks each):** (1) Net profit formula; (2) Productivity of the hour; (3) Internal audit; (4) Employee feedback form.
 
@@ -2562,7 +2572,7 @@ Draw the **four-box SWOT grid** with two examples in each box and the formula NP
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss leadership and team-building for a pediatric dental practice.
 * **Short Notes (5 Marks each):** (a) Styles of leadership; (b) Managerial grid; (c) Team versus group; (d) Belbin's team roles; (e) Theory X and Theory Y.
 * **Brief Answers (2 Marks each):** (1) Define leadership; (2) Three essential traits of a leader; (3) Work redesign; (4) Country club style.
@@ -2741,7 +2751,7 @@ Draw a graph with **concern for production** on the x-axis and **concern for peo
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Selection of staff for a dental practice; (b) Staff appraisal; (c) Role of ancillary personnel in a pedodontic practice.
 * **Brief Answers (2 Marks each):** (1) Technical and personal skills; (2) Frequency of appraisal; (3) Self-appraisal; (4) Checking references.
 
@@ -2863,7 +2873,7 @@ Draw a **cycle**: criteria, interview, references, agreement, yearly appraisal, 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss dentist-patient communication and the models of interaction.
 * **Short Notes (5 Marks each):** (a) Types of patients in a practice; (b) Patients' expectations; (c) Myths of customer management; (d) Mutual model.
 * **Brief Answers (2 Marks each):** (1) New and old patient; (2) Regular attender; (3) Switchers; (4) Paralinguistic communication; (5) Patient centeredness.
@@ -3034,7 +3044,7 @@ Draw the **loyalty-satisfaction matrix** and the **motivation-time curve**. View
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Porter's five forces model; (b) Marketing of a pedodontic practice; (c) Networking; (d) Barriers to entry.
 * **Brief Answers (2 Marks each):** (1) Five processes of a business; (2) Word of mouth; (3) Brand identity; (4) Substitute products.
 
@@ -3147,7 +3157,7 @@ Draw **industry competitors** in the center with entrants above, substitutes bel
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss time management in a pedodontic practice.
 * **Short Notes (5 Marks each):** (a) Preparation of parents; (b) Appointment planning for children; (c) Quadrant dentistry; (d) Sequence of procedures in a child.
 * **Brief Answers (2 Marks each):** (1) Most desirable time for a child's appointment (*TOP self-assessment, p41*); (2) Dead time; (3) 6/8 handed dentistry; (4) Open mouth time.
@@ -3301,7 +3311,7 @@ Draw a **staircase**: emergency, prevention, restoration, orthodontic or prostho
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Consent in pediatric dentistry; (b) Record keeping (*TOP self-assessment, p41*); (c) Establishing professional fees; (d) Consultation with parents.
 * **Brief Answers (2 Marks each):** (1) Exceptions to consent; (2) Four "never do it" rules; (3) Accountability; (4) Rational method of fixing the fee (*TOP self-assessment, p41*).
 
@@ -3441,7 +3451,7 @@ Draw a **flowchart**: invasive procedure planned, exception or not, consent in t
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the recording of case history in a pediatric dental patient and the significance of each part.
 * **Short Notes (5 Marks each):** (a) Role of vital statistics in case history (*TPD4 questionnaire, p91*); (b) Role of diet history in the management of a dental patient (*TPD4 questionnaire, p91*); (c) Prenatal, natal and postnatal history; (d) Dental history.
 * **Brief Answers (2 Marks each):** (1) Define symptom and sign; (2) Chief complaint; (3) Neonatorum jaundice; (4) Source of information; (5) Why is prenatal history important?
@@ -3691,7 +3701,7 @@ Draw the **six components** as a vertical flow and list the **eleven heads of hi
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical examination of a child patient.
 * **Short Notes (5 Marks each):** (a) Examination of TMJ and lymph nodes (*TPD4 questionnaire, p91*); (b) Hard tissue examination (*TPD4 questionnaire, p91*); (c) Head shapes, facial forms and profiles; (d) Examination of soft tissues.
 * **Brief Answers (2 Marks each):** (1) Normal mouth opening; (2) Competent and incompetent lips; (3) Dolichocephalic head; (4) Knee to knee position; (5) Causes of facial asymmetry.
@@ -3892,7 +3902,7 @@ Draw three rows: **head from above**, **face from the front** and **profile from
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Plaque Index of Silness and Loe; (b) Gingival Index of Loe and Silness; (c) WHO caries criteria for primary and permanent teeth; (d) Advanced diagnostic aids.
 * **Brief Answers (2 Marks each):** (1) Index teeth; (2) Perio temp probe; (3) DNA probe; (4) CADIA; (5) Xeroradiography.
 
@@ -4069,7 +4079,7 @@ Draw both arches with the **six index teeth** marked, and one tooth divided into
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the phases of the treatment plan for a child (*TPD4 questionnaire, p91*).
 * **Short Notes (5 Marks each):** (a) Provisional and final diagnosis; (b) Specialized examination; (c) Preparatory phase; (d) Assessment of a completed treatment plan.
 * **Brief Answers (2 Marks each):** (1) Emergency phase; (2) Differential diagnosis; (3) Recall interval; (4) Systemic phase; (5) Why oral prophylaxis first?
@@ -4239,7 +4249,7 @@ Draw a **staircase of six phases** from emergency to maintenance, with one examp
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Trait categories (*TPD4 questionnaire, p99*); (b) Mammalian dental formula (*TPD4 questionnaire, p99*).
 * **Brief Answers (2 Marks each):** (1) Define trait; (2) Set trait; (3) Type trait; (4) Dental formula of the primary dentition; (5) Order for naming a tooth; (6) Origin of the word "molar".
 
@@ -4385,7 +4395,7 @@ Draw a **narrowing funnel**: set, arch, class, type, with the question each answ
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the tooth numbering systems with their advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Zsigmondy-Palmer system; (b) Universal system; (c) FDI system (*all in the TPD4 questionnaire, p99*).
 * **Brief Answers (2 Marks each):** (1) FDI code of the primary upper left canine; (2) Haderup system; (3) Universal letters of primary central incisors; (4) Disadvantage of the Palmer notation; (5) Who proposed the two-digit system?
@@ -4589,7 +4599,7 @@ Draw a **cross for each system** (Palmer, FDI, Universal), permanent and primary
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the X-ray unit with a diagram, and the ideal requisites of a radiograph (*TPD4 questionnaire, p116*).
 * **Short Notes (5 Marks each):** (a) History and discovery of X-rays (*TPD4 questionnaire, p116*); (b) Uses of X-rays (*TPD4 questionnaire, p116*); (c) Properties of X-rays; (d) Composition and sizes of films.
 * **Brief Answers (2 Marks each):** (1) Define radiology; (2) First dental radiograph; (3) Density and contrast; (4) Function of the copper stem; (5) Latent image.
@@ -4814,7 +4824,7 @@ Draw the **X-ray tube**: glass envelope, cathode with filament and molybdenum cu
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss paralleling and bisecting angle radiographic techniques (*TPD4 questionnaire, p116*).
 * **Short Notes (5 Marks each):** (a) Vertical angulations for primary and permanent teeth; (b) Advantages of the paralleling technique; (c) Indications of periapical radiographs in children; (d) Common technical errors.
 * **Brief Answers (2 Marks each):** (1) Cieszynski's rule; (2) XCP; (3) Cone cut; (4) Angulation for a primary maxillary molar; (5) Elongation and foreshortening.
@@ -5001,7 +5011,7 @@ Draw a **tooth, film and central ray** for each technique: parallel film with th
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Radiographic localization procedures (*TPD4 questionnaire, p116*); (b) Bitewing radiograph; (c) Occlusal radiograph; (d) Bent film technique.
 * **Brief Answers (2 Marks each):** (1) SLOB rule; (2) Miller's technique; (3) Who introduced the bitewing? (4) Occlusal film angulation; (5) Film size for bitewing in children.
 
@@ -5159,7 +5169,7 @@ Draw the teeth **from above** with a buccal and a lingual object, two tube posit
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the role of radiographs in pediatric dentistry (*TPD4 questionnaire, p116*).
 * **Short Notes (5 Marks each):** (a) Radiographic protocol (*TPD4 questionnaire, p116*); (b) Radiographic survey, or "12-film survey" (*TPD4 questionnaire, p116*); (c) Clinical significance of radiographs in children; (d) Recommended radiographs for children and adolescents.
 * **Brief Answers (2 Marks each):** (1) 4-film series; (2) Films for a child aged 3-5 with closed contacts; (3) 16-film survey; (4) What is checked at periodic visits?
@@ -5315,7 +5325,7 @@ Draw the **four mounts** (4, 8, 12 and 16 films) with the bitewings on the sides
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss panoramic radiography in children: principle, indications, advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Xeroradiography (*TPD4 questionnaire, p116*); (b) Sialography and its appearances (*TPD4 questionnaire, p116*); (c) Extraoral projections; (d) Hand-wrist radiograph.
 * **Brief Answers (2 Marks each):** (1) Zone of image layer; (2) Waters projection; (3) Cherry blossom appearance; (4) Contrast media; (5) View for condylar neck fracture.
@@ -5524,7 +5534,7 @@ Draw the **head from above** with source and film moving in opposite directions 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the patient and operator radiation protection guidelines (*TPD4 questionnaire, p116*).
 * **Short Notes (5 Marks each):** (a) ALARA; (b) Collimation and filtration; (c) Radiographic infection control; (d) Operator protection.
 * **Brief Answers (2 Marks each):** (1) Position indicating device; (2) Thyroid collar; (3) Film badge; (4) Operator's angle to the beam; (5) E-speed film.
@@ -5673,7 +5683,7 @@ Draw the **patient from above** with apron and collar, the tube and primary beam
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Behavior modification for radiography in children (*TPD4 questionnaire, p116*); (b) Radiography for children with disabilities; (c) Obtaining cooperation for radiographs.
 * **Brief Answers (2 Marks each):** (1) Two euphemisms in radiography; (2) Why dampen the film? (3) Which films are taken first? (4) Extraoral view of choice in a disabled child; (5) Parent lap technique.
 
@@ -5806,7 +5816,7 @@ Draw a **five-step strip**: show and touch, dampen, curve, insert flat, rotate u
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the principle of digital imaging, with its types, advantages and disadvantages (*TPD4 questionnaire, p123*).
 * **Short Notes (5 Marks each):** (a) Types of intraoral receptors (*TPD4 questionnaire, p123*); (b) Digora system (*TPD4 questionnaire, p123*); (c) Film versus CCD versus PSP.
 * **Brief Answers (2 Marks each):** (1) CCD; (2) PSP; (3) Dynamic range; (4) Contrast resolution; (5) DenOptix.
@@ -5984,7 +5994,7 @@ Draw **two flow lines**: X-ray to scintillation screen to CCD to computer, and X
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss in detail the components, functions and uses of RVG (*TPD4 questionnaire, p123*).
 * **Short Notes (5 Marks each):** (a) Components of RVG; (b) Image enhancement in RVG; (c) Advantages and disadvantages of RVG.
 * **Brief Answers (2 Marks each):** (1) Who invented RVG? (2) X-function; (3) ZHR; (4) RVG dose; (5) Pseudocolor.
@@ -6148,7 +6158,7 @@ Draw the **four components in line**: X-ray set with timer, sensor (screen and C
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss cone-beam computed tomography: principle, advantages, disadvantages and uses in dentistry.
 * **Short Notes (5 Marks each):** (a) Computed tomography; (b) Newer techniques for radiographic diagnosis (*TOP self-assessment, p35*); (c) MRI; (d) Nuclear imaging.
 * **Brief Answers (2 Marks each):** (1) Hounsfield; (2) Dentascan; (3) TACT; (4) Basis images; (5) CBCT uses in pediatric dentistry.
@@ -6245,7 +6255,7 @@ Draw the **four components in line**: X-ray set with timer, sensor (screen and C
 | **Endodontics** | Periapical lesions, identification of canals, endodontic surgery |
 | **Periodontology** | Bone lesions and healing |
 
-**Contradiction on one page:** "to determine quality of bone" is listed as a use, while the disadvantages say the gray levels "do not allow for assessment of bone quality" *(p122)*. Safe answer: good for bone **shape and dimensions**, not for true density *(extra)*.
+**Answer:** good for bone **shape and dimensions**, not for true density *(extra)*. The page says two things: "to determine quality of bone" is listed as a use, while the disadvantages say the gray levels "do not allow for assessment of bone quality" *(p122)*.
 
 
 #### 7. Ultrasound
@@ -6343,7 +6353,7 @@ Draw a **fan beam with a detector arc** giving one slice, and a **cone beam with
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the gross motor and fine motor milestones in a child from birth to 4 years.
 * **Short Notes (5 Marks each):** (a) Gross motor milestones; (b) Development of grasp; (c) Laws of neurodevelopment.
 * **Brief Answers (2 Marks each):** (1) Types of milestones; (2) Pincer grasp; (3) Age of walking without support; (4) Goal of gross motor development; (5) Fencer posture.
@@ -6457,7 +6467,7 @@ Fine motor skills use the **upper extremities to engage and manipulate the envir
 | **10 months** | Releases a cube into a container or drops things onto the floor; inferior pincer grasp of a pellet | TPD4 p131, p136 |
 | **12 months** | Fine pincer grasp of a pellet | TPD4 p136 |
 
-**Conflict inside TPD4:** Table 10.2 gives pincer grasp at 9 months; the age chart gives inferior pincer at 10 and fine pincer at 12 months. TOP gives thumb and forefinger grasp at 40 weeks *(TOP p67)*.
+**Answer:** thumb and finger grasp at **9 to 10 months**, fine pincer by **12 months**. The books: Table 10.2 gives pincer grasp at 9 months; the age chart gives inferior pincer at 10 and fine pincer at 12 months. TOP gives thumb and forefinger grasp at 40 weeks *(TOP p67)*.
 
 
 #### 8. Fine Motor Skill after the First Year
@@ -6545,7 +6555,7 @@ Draw a rising staircase with age in months along the base and mark neck holding 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the social and emotional milestones from birth to 4 years? Add a note on language development.
 * **Short Notes (5 Marks each):** (a) Language milestones; (b) Social smile and stranger anxiety; (c) Emotional development.
 * **Brief Answers (2 Marks each):** (1) First measurable social milestone; (2) Emotions present at birth; (3) Temperament; (4) Vocabulary at 18 months; (5) Three elements of emotional development.
@@ -6590,7 +6600,7 @@ Draw a rising staircase with age in months along the base and mark neck holding 
 | **12 months** | Plays a simple ball game |
 | **36 months** | Knows gender |
 
-**Conflict on the social smile:** 2 months in Table 10.4, **6 weeks** in the age chart *(TPD4 p135)*, 3 months in the caption of Fig. 10.15 *(TPD4 p132)*; TOP has "beginning to smile" at 4 weeks and "smiles on social contact" at 8 weeks *(TOP p67)*.
+**Answer: social smile at 6 to 8 weeks.** The books: 2 months in Table 10.4, **6 weeks** in the age chart *(TPD4 p135)*, 3 months in the caption of Fig. 10.15 *(TPD4 p132)*; TOP has "beginning to smile" at 4 weeks and "smiles on social contact" at 8 weeks *(TOP p67)*.
 
 
 #### 5. How Social Behavior Develops
@@ -6715,7 +6725,7 @@ Draw one time line from birth to 36 months with language milestones above it and
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the neonatal reflexes. Add a note on developmental red flags and their types.
 * **Short Notes (5 Marks each):** (a) Moro reflex; (b) Rooting and sucking reflexes; (c) Motor red flags; (d) Social and emotional red flags.
 * **Brief Answers (2 Marks each):** (1) Define neonatal reflex; (2) Babinski reflex; (3) Asymmetric tonic neck reflex; (4) Developmental red flag; (5) Galant reflex.
@@ -6748,7 +6758,7 @@ Draw one time line from birth to 36 months with language milestones above it and
 
 **Asymmetric tonic neck reflex:** arm and leg extend on the face side and flex on the opposite side, the **"fencer posture"** *(Fig. 10.2, TPD4 p128)*.
 
-**Conflict inside TPD4:** the Moro reflex disappears by **6 months** in the text *(p129)* and by **16 weeks** in the table *(p128)*.
+**Answer:** the Moro reflex goes by **4 to 6 months**; beyond 6 months it is abnormal. The book: the Moro reflex disappears by **6 months** in the text *(p129)* and by **16 weeks** in the table *(p128)*.
 
 
 #### 4. Motor Red Flags
@@ -6783,7 +6793,7 @@ Draw one time line from birth to 36 months with language milestones above it and
 | **18 months** | Lack of simple pretend play; lack of spoken language/gesture combinations |
 | **24 months** | Lack of two-word meaningful phrases (without imitating or repeating); **any age**: loss of previously acquired babbling, speech, or social skills |
 
-**Conflict inside TPD4:** lack of single words is a red flag at **15 months** in Table 10.7 and at **24 months** in Table 10.6.
+**Answer:** no single words by **15 to 16 months** needs assessment. The book: lack of single words is a red flag at **15 months** in Table 10.7 and at **24 months** in Table 10.6.
 
 
 #### 7. Assessment and Action
@@ -6887,7 +6897,7 @@ Draw a time axis from 8 weeks in utero to 12 months after birth with a line at b
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the normal development of a child from birth to 5 years.
 * **Short Notes (5 Marks each):** (a) Milestones at 1 year; (b) Milestones at 3 years; (c) Criteria for a premature newborn; (d) Self-help skills.
 * **Brief Answers (2 Marks each):** (1) Cube tower by age; (2) Vocabulary at 2 years; (3) Parallel play; (4) Age of toilet training; (5) Age of skipping.
@@ -7130,7 +7140,7 @@ Draw four boxes: circle (3 years), square (4), triangle (5), diamond (6), with t
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the growth changes of the school period and puberty in boys and girls.
 * **Short Notes (5 Marks each):** (a) Events of puberty; (b) Prediction of adult height and weight; (c) Peak height velocity.
 * **Brief Answers (2 Marks each):** (1) Best index of nutrition; (2) Weight at 5 years; (3) Menarche and height spurt; (4) Voice change.
@@ -7189,7 +7199,7 @@ There is considerable variability in the chronologic age at which the pubertal p
 | **Adult height** | 2 x height at **8 years** | 2 x height at **7 1/2 years** | TOP Reference, p72 |
 | **Adult weight** | 5 x weight at **2 years** | 5 x weight at **1 1/2 years** | TOP p73 |
 
-**Worked example (extra, invented numbers):** a boy of 125 cm at 8 years: 2 x 125 = 250 cm, which is far too tall. The usual rule doubles the height at **2 years** for boys and about **1 1/2 years** for girls. TOP prints 8 and 7 1/2 years, so its height rule is a **probable misprint**: give the printed rule if asked for TOP, and state the 2-year rule as extra.
+**Worked example (extra, invented numbers):** a boy of 125 cm at 8 years: 2 x 125 = 250 cm, which is far too tall. The usual rule doubles the height at **2 years** for boys and about **1 1/2 years** for girls. TOP prints 8 and 7 1/2 years, so its height rule is a **probable misprint**: **answer with the 2-year rule** (1 1/2 years for girls).
 
 
 #### 6. Weight at Different Ages
@@ -7249,7 +7259,7 @@ Draw a velocity curve with age on the base line: the girls' peak at 10 to 12 yea
 - When does the voice change? (Answer: 14 to 16 years [TOP p72].)
 - How long is the sterile period after menarche? (Answer: 3 years [TOP p72].)
 - How is adult weight predicted in boys? (Answer: 5 x weight at 2 years [TOP p73].)
-- What does TOP print for predicting adult height in boys? (Answer: 2 x height at 8 years, a probable misprint for 2 years [TOP p72].)
+- How is adult height predicted in boys? (Answer: 2 x height at 2 years; TOP prints 8 years, a misprint [TOP p72].)
 - When is birth weight doubled? (Answer: 4 months [TOP p73].)
 - What is the weight at 5 years? (Answer: 5 x birth weight [TOP p73].)
 - What is the best index of nutrition and growth? (Answer: Body weight [TOP p73].)
@@ -7280,7 +7290,7 @@ Draw a velocity curve with age on the base line: the girls' peak at 10 to 12 yea
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define growth and development. Describe the principles of bone growth and Enlow's principles.
 * **Short Notes (5 Marks each):** (a) Enlow's V principle; (b) Counterpart principle; (c) Drift and displacement.
 * **Brief Answers (2 Marks each):** (1) Growth, Moss; (2) Development, Enlow; (3) Theory versus hypothesis; (4) Interstitial growth.
@@ -7469,7 +7479,7 @@ Draw two Vs, one inside and above the other, with plus signs on the inner surfac
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the theories of growth. Explain the cartilaginous theory with experiments.
 * **Short Notes (5 Marks each):** (a) Bone remodeling theory; (b) Genetic theory; (c) Nasal septum theory; (d) Sutural dominance theory.
 * **Brief Answers (2 Marks each):** (1) Growth center versus growth site; (2) Evidence against sutural theory; (3) Author and year of each theory.
@@ -7630,7 +7640,7 @@ Draw a midface in side view with the nasal septum cartilage shaded, an arrow pus
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the functional matrix concept of growth.
 * **Short Notes (5 Marks each):** (a) Capsular matrix; (b) Periosteal matrix; (c) Functional cranial component; (d) Skeletal unit; (e) Functional matrix hypothesis revisited.
 * **Brief Answers (2 Marks each):** (1) Transformation versus translation; (2) Neurocranial capsule; (3) Microskeletal unit; (4) Evidence for Moss's theory; (5) Mechanoperception.
@@ -7702,7 +7712,7 @@ May be **bone, cartilage or tendon**. Every skeletal tissue is related to a spec
 | Enlarged or small **eye** changes the size of the **orbit** *(TPD4 p145)* | |
 | **Hydrocephalus**: excessive growth of the cranial vault *(TOP Reference, p77)* | |
 
-**Conflict between the books:** hydrocephalus is **against** the theory in TPD4 (small brain, big vault) and **for** it in TOP (vault responds to the raised volume within the capsule). Give both.
+**Answer:** hydrocephalus **supports** the theory, because the vault grows in response to the enlarged contents. The books: hydrocephalus is **against** the theory in TPD4 (small brain, big vault) and **for** it in TOP (vault responds to the raised volume within the capsule).
 
 
 #### 7. Functional Matrix Hypothesis Revisited (Moss, 1997)
@@ -7827,7 +7837,7 @@ Draw the tree: functional cranial component, functional matrix (periosteal, caps
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Van Limborgh's multifactorial concept and the servo-system theory of growth.
 * **Short Notes (5 Marks each):** (a) Van Limborgh's concept; (b) Cybernetics; (c) Neurotrophism.
 * **Brief Answers (2 Marks each):** (1) Epigenetic factor; (2) Command; (3) Gain; (4) Peripheral comparator; (5) Types of neurotrophism.
@@ -8003,7 +8013,7 @@ Draw genome and environment on the left, their arrows to the five factors in the
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the periods of prenatal growth with the main events of each.
 * **Short Notes (5 Marks each):** (a) Period of ovum; (b) Somite period; (c) Trimesters and dental treatment; (d) Fetal growth changes by month.
 * **Brief Answers (2 Marks each):** (1) Morula; (2) Blastocyst; (3) Prechordal plate; (4) Quickening; (5) Vernix caseosa.
@@ -8089,7 +8099,7 @@ Growth has a prenatal and a postnatal period; the prenatal is the more dynamic, 
 | **43-49** | 13.0-22.0 mm | Retinal pigment; eyelids; **maxillary swellings fuse with medial nasal swellings as upper lip** |
 | **50-56** | 21.0-31.0 mm | Limbs elongate and bend; **face becomes human like**, tail disappears |
 
-**Conflict inside TOP:** crown rump length at 6 weeks is 21 to 23 mm in the text *(p49)* but 9 to 14 mm at 35 to 42 days in the table *(p50)*.
+**Answer: about 9 to 14 mm at 6 weeks.** The book: crown rump length at 6 weeks is 21 to 23 mm in the text *(p49)* but 9 to 14 mm at 35 to 42 days in the table *(p50)*.
 
 
 #### 7. Period of Fetus Week by Week
@@ -8228,7 +8238,7 @@ Draw a 40 week line with the three periods and three trimesters, and mark dental
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the prenatal development of the face. Explain the development of the palate.
 * **Short Notes (5 Marks each):** (a) Development of palate; (b) Development of tongue; (c) Development of upper lip; (d) Nasal placodes.
 * **Brief Answers (2 Marks each):** (1) Stomatodeum; (2) Frontonasal process; (3) Copula; (4) Foramen cecum; (5) Primary palate.
@@ -8379,7 +8389,7 @@ Draw the front of the embryo's face with the frontonasal, medial and lateral nas
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the postnatal growth of the maxilla.
 * **Short Notes (5 Marks each):** (a) Primary and secondary displacement; (b) Remodelling of the maxilla; (c) Growth in maxillary height, width and length.
 * **Brief Answers (2 Marks each):** (1) Craniomaxillary sutures; (2) Growth at the tuberosity; (3) Maxilla at birth.
@@ -8522,7 +8532,7 @@ Draw a side view of the maxilla with plus signs at the tuberosity, oral side of 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the postnatal growth of the mandible.
 * **Short Notes (5 Marks each):** (a) Meckel's cartilage; (b) Growth of ramus; (c) Condylar growth; (d) Age changes in the mandible.
 * **Brief Answers (2 Marks each):** (1) Mental ossicles; (2) Position of the mandibular foramen with age; (3) Development of chin; (4) Stages of TMJ development.
@@ -8592,7 +8602,7 @@ The mandible is made up of many small units, each a mini-skeletal unit, so study
 
 **Width:** by the V principle, printed as deposition on the **outer** and resorption on the **inner** aspect *(TOP p80)*.
 
-**Conflict:** for the V principle itself both books print deposition on the **inner** and resorption on the **outer** side *(TPD4 p146; TOP p75-76)*. Quote each with its page.
+**Answer:** in the V principle bone is deposited on the **inner** side and resorbed on the **outer** side, so the V moves toward its wide end. Both books say so: they print deposition on the **inner** and resorption on the **outer** side *(TPD4 p146; TOP p75-76)*. The p80 line describes simple widening of the body.
 
 
 #### 6. Order of Growth, Age Changes and Jaw Relation
@@ -8700,7 +8710,7 @@ Draw a side view of the mandible: plus signs on the posterior ramus, condyle, si
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the skull of the newborn and its postnatal changes.
 * **Short Notes (5 Marks each):** (a) Fontanelles; (b) Cranial synchondroses; (c) Changes in body proportions; (d) Head circumference.
 * **Brief Answers (2 Marks each):** (1) Desmocranium; (2) Closure of the anterior fontanelle; (3) Craniotabes; (4) Midpoint of stature.
@@ -8823,7 +8833,7 @@ They bridge the gap between the bones that limit them. Layers from inside out: *
 | **Mid sphenoid** | Shortly after birth |
 | **Others** | Intraoccipital, sphenopetrosal, petro-occipital |
 
-**Conflict inside TOP:** p57 gives the sphenoethmoidal little postnatal importance, while p78 makes the maxilla's position depend on it.
+**Answer:** the **spheno-occipital** synchondrosis is the main postnatal center; the sphenoethmoidal one helps carry the maxilla forward until about 6 to 7 years. The book: p57 gives the sphenoethmoidal little postnatal importance, while p78 makes the maxilla's position depend on it.
 
 | Suture | Between | Closes |
 | :--- | :--- | :--- |
@@ -8916,7 +8926,7 @@ Draw the newborn skull from above (anterior and posterior fontanelles, metopic, 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the oral and general features of a newborn child. Add a note on the reflexes present at birth.
 * **Short Notes (5 Marks each):** (a) Infantile swallow; (b) Moro reflex; (c) Oral features of the neonate; (d) Tonsils and adenoids in the child.
 * **Brief Answers (2 Marks each):** (1) Suckling callus; (2) Buccal pad of fat; (3) Mongolian spots; (4) Gag reflex; (5) Parachute reflex.
@@ -9099,7 +9109,7 @@ Draw two side views of the mouth: infantile swallow with gum pads apart and the 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the factors affecting growth and development.
 * **Short Notes (5 Marks each):** (a) Hormones and growth; (b) Nutrition and catch-up growth; (c) Muscular function and jaw growth; (d) Secular trend.
 * **Brief Answers (2 Marks each):** (1) Catch-up growth; (2) Growth factors; (3) Effect of raised intracranial pressure; (4) Somatomedin.
@@ -9286,7 +9296,7 @@ Draw a growing child in the center, genetic and prenatal factors on one side, en
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Scammon's curves of growth and their significance.
 * **Short Notes (5 Marks each):** (a) Cephalocaudal gradient of growth; (b) Differential growth; (c) Pattern, variability and timing.
 * **Brief Answers (2 Marks each):** (1) Lymphoid curve; (2) Neural curve; (3) Split growth; (4) Height at 1 year.
@@ -9307,7 +9317,7 @@ Draw a growing child in the center, genetic and prenatal factors on one side, en
 
 Lower limbs grow more than upper limbs after birth *(TPD4 p161)*.
 
-**Conflict:** the adult head is 12 percent in TPD4 *(p161)* and 10 percent in TOP, with 22 percent at birth *(TOP Reference, p54, p73)*.
+**Answer:** **about 12 percent**, one eighth of adult height; about one quarter at birth. The books: the adult head is 12 percent in TPD4 *(p161)* and 10 percent in TOP, with 22 percent at birth *(TOP Reference, p54, p73)*.
 
 
 #### 3. Variability and Timing
@@ -9338,7 +9348,7 @@ Lower limbs grow more than upper limbs after birth *(TPD4 p161)*.
 * Less developed parts (muscles, lungs, bones, genitals) grow more; more developed parts (eyes, brain) grow less.
 * Head growth: 95 percent complete at 10 years, 98 percent at 15 *(TOP p73)*.
 
-**Conflict:** neural tissue reaches adult size by 6 to 7 years in TPD4 *(p162)*; the brain completes at 10 years in TOP *(p73)*. For the legs, TOP gives 5 times on p73 and 4 times on p55.
+**Answer:** the brain is about **90 percent of adult size by 6 to 7 years** and complete by about 10. The legs grow **5 times**. The books: neural tissue reaches adult size by 6 to 7 years in TPD4 *(p162)*; the brain completes at 10 years in TOP *(p73)*. For the legs, TOP gives 5 times on p73 and 4 times on p55.
 
 
 #### 5. Scammon's Curves
@@ -9463,7 +9473,7 @@ Draw age 0 to 20 years on the x axis and percent of adult size 0 to 200 on the y
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are growth spurts? Explain the adolescent spurt and its clinical applications.
 * **Short Notes (5 Marks each):** (a) Tweed's growth trends; (b) Clinical applications of growth spurts; (c) ANB angle.
 * **Brief Answers (2 Marks each):** (1) Timing of growth spurts; (2) Type B trend; (3) Peak height velocity; (4) Fat spurt.
@@ -9629,7 +9639,7 @@ Draw growth rate against age for boys and girls, mark the prepubertal minimum an
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the methods of studying craniofacial growth.
 * **Short Notes (5 Marks each):** (a) Longitudinal and cross-sectional studies; (b) Vital staining; (c) Implant method; (d) Radioisotopes.
 * **Brief Answers (2 Marks each):** (1) Biometrics; (2) Craniometry; (3) Alizarin; (4) Natural markers.
@@ -9750,7 +9760,7 @@ Draw three time charts for longitudinal, cross-sectional and semi longitudinal d
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the different growth assessment parameters?
 * **Short Notes (5 Marks each):** (a) Somatotypes; (b) Sexual age; (c) Facial age; (d) Height and weight age.
 * **Brief Answers (2 Marks each):** (1) Ectomorph; (2) Chronologic age; (3) Krogman's ages; (4) Basal metabolic rate and growth.
@@ -9911,7 +9921,7 @@ Draw three body outlines, endomorph, mesomorph and ectomorph, with build and tim
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the assessment of skeletal age with hand-wrist radiographs.
 * **Short Notes (5 Marks each):** (a) Anatomy of the hand-wrist region; (b) Indications of hand-wrist radiographs; (c) Stages of skeletal development; (d) Tanner and Whitehouse method.
 * **Brief Answers (2 Marks each):** (1) Ulnar sesamoid; (2) RUS score; (3) Greulich and Pyle atlas; (4) Why the left hand.
@@ -10074,7 +10084,7 @@ Draw the hand and wrist with radius, ulna, eight carpals, metacarpals, phalanges
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define dental age and explain the methods to evaluate it.
 * **Short Notes (5 Marks each):** (a) Nolla's classification; (b) Demirjian method; (c) Gron and Moorrees method.
 * **Brief Answers (2 Marks each):** (1) Nolla stage 6; (2) Drawbacks of eruption charts; (3) Demirjian stage D; (4) Atlas approach.
@@ -10201,7 +10211,7 @@ Read down to the year and across to the tenth of a year.
 | **15** | 99.2 | 99.3 | 99.4 | 99.4 | 99.5 | 99.6 | 99.6 | 99.7 | 99.8 | 99.9 |
 | **16** | 100 | | | | | | | | | |
 
-**Values that break the sequence, probable misprints**
+**Values that break the sequence, and what to read instead**
 
 * **Boys:** 12.4 years printed 95.6 (probably 94.6).
 * **Girls:** 3.9 years printed 120.3 (probably 20.3). The scores for 5.5, 8.1, 10.7 and 13.3 years repeat the boys' figures and fall below their neighbors, so do not rely on them.
@@ -10288,7 +10298,7 @@ Draw a molar in eight steps, A to H, with the crown complete at D, root shorter 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain growth prediction in the cranial base, mandible and maxilla.
 * **Short Notes (5 Marks each):** (a) Mandibular growth forecasting; (b) Computerized growth forecasting; (c) Visual treatment objective.
 * **Brief Answers (2 Marks each):** (1) Xi point; (2) Corpus axis; (3) Ba-N line; (4) Interincisal angle.
@@ -10430,7 +10440,7 @@ Draw a side view of the face with Ba-N, DC, Xi, condylar axis, corpus axis, poin
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the evolution of the human dentition and the stages of development of a tooth.
 * **Short Notes (5 Marks each):** (a) Stages of tooth evolution; (b) Nolla's stages; (c) Theories of origin of teeth.
 * **Brief Answers (2 Marks each):** (1) Define dentition; (2) Thecodont; (3) Diphyodont; (4) Dental formula of man; (5) Parts of a tooth germ.
@@ -10539,7 +10549,7 @@ The primitive oral cavity (**stomatodeum**) and perforation of the buccopharynge
 
 **Timing of initiation, as printed** *(TOP p95)*: deciduous teeth, 5th month in utero; permanent teeth, 6th month; accessional teeth, from the 4th month in utero to 4 to 5 years.
 
-**Internal conflict in TOP:** the same page puts the deciduous buds about two weeks after the 4th week, and the permanent buds in the 4th and 5th intrauterine months. The "5th month" for deciduous initiation is therefore a probable misprint.
+**Answer:** deciduous teeth start at **6 weeks** in utero, permanent successors from the **5th month**. The books: the same page puts the deciduous buds about two weeks after the 4th week, and the permanent buds in the 4th and 5th intrauterine months. The "5th month" for deciduous initiation is therefore a probable misprint.
 
 **Tooth germ: three parts** *(TOP p95)*
 
@@ -10640,7 +10650,7 @@ Draw a row of teeth from crypt to closed apex and number them 1 to 10. Mark stag
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define eruption. Explain the pattern of tooth movements and discuss the changes that take place in the tissues during eruption of a tooth (*TPD4 questionnaire, p187*).
 * **Short Notes (5 Marks each):** (a) Anatomic stages of tooth eruption (*TPD4 questionnaire, p187*); (b) Gubernacular cord; (c) Posteruptive tooth movement.
 * **Brief Answers (2 Marks each):** (1) Define eruption; (2) Eccentric movement; (3) Bony ladder; (4) Mesial drift; (5) Continuously invested teeth.
@@ -10790,7 +10800,7 @@ In function, teeth erupt at the **same rate as vertical growth of the jaws**, un
 * **Catch question:** when does eruption begin? With the **onset of root formation**, not with emergence *(TPD4 p177)*.
 * **Catch question:** which stage of Noyes and Schour is clinical eruption? **Stage III** *(TPD4 p178)*.
 * **Catch question:** what is seen on the mesial wall in mesial drift? **Resorption** *(TPD4 p180)*.
-* **Conflict:** root completion after eruption is 1 to 1.5 years (deciduous) and 2 to 3 years (permanent) in TPD4 *(p180)*; 1 year and 3 years in TOP *(p98)*.
+* **Answer:** **1 to 1.5 years** for primary and **2 to 3 years** for permanent teeth. The books: root completion after eruption is 1 to 1.5 years (deciduous) and 2 to 3 years (permanent) in TPD4 *(p180)*; 1 year and 3 years in TOP *(p98)*.
 
 
 #### 12. Must-Draw Diagram: Path of an Erupting Tooth
@@ -10856,7 +10866,7 @@ Draw the tooth in its crypt, under the mucosa with the gubernacular cord, emergi
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the theories of tooth eruption with special reference to periodontal traction and bony remodeling theory (*TPD4 questionnaire, p187*).
 * **Short Notes (5 Marks each):** (a) Bony remodeling theory; (b) Periodontal ligament contraction theory; (c) Eruption rhythm and its clinical significance.
 * **Brief Answers (2 Marks each):** (1) Evidence against the root elongation theory; (2) Role of the dental follicle; (3) Foreign body theory; (4) Vascularity theory.
@@ -11035,7 +11045,7 @@ Draw three crypts: tooth removed with follicle kept (pathway forms), follicle re
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is the mechanism of shedding of the primary teeth? Describe the pattern of resorption of anterior and posterior teeth (*TPD4 questionnaire, p187*).
 * **Short Notes (5 Marks each):** (a) Exfoliation (*TOP self-assessment, p103*); (b) Retained deciduous teeth; (c) Remnants of deciduous teeth.
 * **Brief Answers (2 Marks each):** (1) Define shedding; (2) Howship's lacunae; (3) RANK; (4) Why two dentitions are needed.
@@ -11181,7 +11191,7 @@ Draw an anterior tooth with the permanent germ lingual to the apical third, and 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define chronology. Write the chronology of the deciduous and permanent dentition (*TPD4 questionnaire, p187; TOP self-assessment, p103*).
 * **Short Notes (5 Marks each):** (a) Chronology of eruption of primary teeth; (b) Eruption of deciduous teeth in Indian children, with the Guna Shekhar study; (c) Mineralization of the permanent teeth.
 * **Brief Answers (2 Marks each):** (1) At what age is the maximum number of teeth present (*TOP p103*)?; (2) First permanent tooth to erupt; (3) First primary tooth to erupt; (4) Calcification of the first permanent molar.
@@ -11378,7 +11388,7 @@ Mean age in months, with the standard deviation in brackets.
 * Eruption begins on completion of the crown and/or the beginning of the root; at clinical eruption the root is about **three quarters** formed.
 
 
-#### 10. Conflicts between the Books
+#### 10. Where the Books Differ: The Answer to Give
 
 | Item | TPD4 Reference | TOP Reference |
 | :--- | :--- | :--- |
@@ -11393,6 +11403,8 @@ Mean age in months, with the standard deviation in brackets.
 | Lower first premolar erupts | 10-11 years | 10-12 years |
 | Start of primary eruption | Average 7 1/2 months *(p183)*, though its table gives 6 months for the lower central *(p183)* | Fifth or sixth month *(p100)* |
 | End of primary eruption | About 29 months *(p183)*, though its table gives 24 months for the last tooth *(p183)* | 24 months (6a), 29 months (6b) |
+
+**Answers to give:** primary crowns by the **TOP** figures, which follow the widely used Lunt and Law table (extra); lower primary canine root **3 1/4 years**, first molar root **2 1/4 years**; second permanent molar **12-13 years**, third molar **17-21 years**, lower first premolar **10-12 years**; primary eruption from about **6 to 7 months** to **24 to 30 months**.
 
 
 #### 11. High-Yield Viva Pearls & Rapid Review
@@ -11471,7 +11483,7 @@ Draw a time axis from 6 to 24 months with the upper primary teeth above and the 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What do you understand by dental age and how will you assess it (*TOP self-assessment, p103*)? Add the factors affecting development of the dentition.
 * **Short Notes (5 Marks each):** (a) Causes of delayed eruption (*TOP self-assessment, p103*); (b) Methods of estimating dental age.
 * **Brief Answers (2 Marks each):** (1) Teeth used for dental age before 9 years; (2) Syndrome with accelerated eruption; (3) Four systemic causes of delayed eruption.
@@ -11611,7 +11623,7 @@ Draw two charts of selected teeth: 46, 44, 43, 11 (birth to 9 years) and 47, 44,
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is teething (*TOP self-assessment, p103*)? Describe its signs and symptoms and its management.
 * **Short Notes (5 Marks each):** (a) Historical perspectives of teething (*TPD4 questionnaire, p196*); (b) Signs and symptoms of teething.
 * **Brief Answers (2 Marks each):** (1) Define teething; (2) Who first wrote on teething?; (3) Name local problems associated with teething (*TOP p103*); (4) Carpenter's finding.
@@ -11762,7 +11774,7 @@ Draw an infant's face and label the red cheek, circumoral rash, drooling, swolle
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the management of teething (*TPD4 questionnaire, p196*).
 * **Short Notes (5 Marks each):** (a) Pharmacological management of teething; (b) Steward's approach; (c) Advice to the parents of a teething child.
 * **Brief Answers (2 Marks each):** (1) Dose of paracetamol at 3 to 12 months; (2) Why solid rings are preferred; (3) Harm of alcohol on the gums; (4) Choline salicylate.
@@ -11916,7 +11928,7 @@ Draw a three-step ladder: cold objects to bite, sugar-free paracetamol, lignocai
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate teething complications with a note on eruption hematoma (*TPD4 questionnaire, p196*).
 * **Short Notes (5 Marks each):** (a) Eruption hematoma; (b) Eruption sequestrum; (c) Ectopic eruption.
 * **Brief Answers (2 Marks each):** (1) Color of an eruption cyst; (2) Tooth associated with eruption sequestrum; (3) Management of noneruption.
@@ -12035,7 +12047,7 @@ Draw two molars under the gum: one with a blood-filled dome above it, the other 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the history, prevalence, appearance, management and complications of natal teeth (*TPD4 questionnaire, p196*).
 * **Short Notes (5 Marks each):** (a) What are natal and neonatal teeth (*TOP self-assessment, p103*)?; (b) Riga-Fede disease; (c) Considerations while removing natal teeth (*TOP p103*).
 * **Brief Answers (2 Marks each):** (1) Define neonatal teeth; (2) Hebling's categories; (3) Syndromes with natal teeth; (4) Predeciduous teeth.
@@ -12246,7 +12258,7 @@ Draw four small ridges: shell crown, solid crown, incisal edge showing, and swel
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the development of dentition from birth to adolescence (*TPD4 questionnaire, p209*).
 * **Short Notes (5 Marks each):** (a) Predentate period with reference to gum pads (*TPD4 questionnaire, p209*); (b) Intraoral findings in a neonate (*TOP self-assessment, p126*).
 * **Brief Answers (2 Marks each):** (1) Define occlusion; (2) Lateral sulcus; (3) Dental groove; (4) Infantile open bite.
@@ -12381,7 +12393,7 @@ Draw a horseshoe with ten segments. Label the dental groove, gingival groove and
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the features of the deciduous dentition and explain the spacing in primary teeth (*TPD4 questionnaire, p209; TOP self-assessment, p126*).
 * **Short Notes (5 Marks each):** (a) Primate spaces; (b) Canine relation in the primary dentition (*TPD4 questionnaire, p209*); (c) Arch dimensions.
 * **Brief Answers (2 Marks each):** (1) Simian space; (2) Average physiologic space; (3) Overbite and overjet; (4) Nonspaced dentition.
@@ -12581,7 +12593,7 @@ Draw upper and lower primary teeth in side view with the two primate spaces mark
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define terminal planes and explain the flush terminal plane. What is the fate of the terminal planes (*TPD4 questionnaire, p209*)?
 * **Short Notes (5 Marks each):** (a) Early and late mesial shift and their significance (*TOP self-assessment, p126*); (b) Cone and funnel mechanism (*TOP p126*); (c) Importance of the first permanent molar (*TOP p126*).
 * **Brief Answers (2 Marks each):** (1) Mesial step; (2) Distal step; (3) Prevalence of flush terminal plane.
@@ -12744,7 +12756,7 @@ Draw the upper and lower second primary molars three times with a line on their 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the mixed dentition period with its transitional periods (*TPD4 questionnaire, p209; TOP self-assessment, p126*).
 * **Short Notes (5 Marks each):** (a) Incisor liability; (b) Leeway space of Nance; (c) Intertransitional period (*TPD4 p209; TOP p126*).
 * **Brief Answers (2 Marks each):** (1) E-space (*TPD4 p209*); (2) Successional and accessional teeth; (3) Interincisal angle; (4) Secondary spacing factors.
@@ -12786,7 +12798,7 @@ The first permanent molars and terminal planes are covered in their own topic. I
 
 * Intercanine width grows little from **3 years to 6 or 7 years**, then notably as the incisors and canines erupt *(TOP p121)*.
 * **Lack of interdental spacing** is a serious handicap to alignment *(TOP p121)*.
-* **Print point:** the statement on lateral incisors conflicts with the same page, which says permanent incisors are larger in total than the primary ones; it is kept as printed and should not be relied on.
+* **Print point:** **permanent incisors are larger in total** than the primary ones (the incisor liability). The line on lateral incisors says otherwise and is a misprint.
 
 
 #### 4. Intertransitional Period
@@ -12914,7 +12926,7 @@ Draw C, D and E above 3, 4 and 5 for one side and mark the difference (0.9 mm up
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are self-correcting anomalies (*TPD4 questionnaire, p209*)? Describe them for each period of dental development.
 * **Short Notes (5 Marks each):** (a) Broadbent phenomenon (*TPD4 questionnaire, p209*); (b) Self-correcting anomalies of the mixed dentition (*TOP self-assessment, p126*); (c) Self-correcting anomalies of the gum pad period (*TOP p126*).
 * **Brief Answers (2 Marks each):** (1) Define anomaly; (2) Why no treatment in the ugly duckling stage?; (3) Natural bite opener.
@@ -13039,7 +13051,7 @@ Draw the four upper incisors with the canines pressing on the lateral roots, cro
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the keys of occlusion (*TPD4 questionnaire, p209*).
 * **Short Notes (5 Marks each):** (a) Molar inter-arch relationship; (b) Crown angulation and inclination; (c) Sequence of eruption of the permanent teeth; (d) Curve of Spee.
 * **Brief Answers (2 Marks each):** (1) Positive crown inclination; (2) Limit of the curve of Spee; (3) Effect of rotated incisors on space; (4) Changes in the permanent dentition after 12 years.
@@ -13212,7 +13224,7 @@ Draw six small boxes: molar relation, tip, inclination, rotation, contacts and a
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the morphology of the primary anterior teeth.
 * **Short Notes (5 Marks each):** (a) Primary maxillary central incisor; (b) Primary maxillary and mandibular canines compared; (c) Primary mandibular incisors.
 * **Brief Answers (2 Marks each):** (1) Crown proportion of the upper central incisor; (2) Longer incisal edge of the upper canine; (3) Root of the lower lateral incisor.
@@ -13374,7 +13386,7 @@ Draw the six anterior teeth of one side from the labial. Mark the wide upper cen
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the morphology of the primary molars.
 * **Short Notes (5 Marks each):** (a) Primary mandibular first molar; (b) Primary maxillary first molar; (c) Primary mandibular second molar and the permanent first molar.
 * **Brief Answers (2 Marks each):** (1) Transverse ridge; (2) Buccocervical ridge; (3) Largest cusp of the upper molars; (4) Root flare.
@@ -13524,7 +13536,7 @@ Draw the four molars from the occlusal: triangle, four-cusped second molar, rhom
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify the developmental disturbances of teeth and describe those of number and size.
 * **Short Notes (5 Marks each):** (a) Hypodontia; (b) Supernumerary teeth; (c) Classify microdontia (*TOP self-assessment, p112*).
 * **Brief Answers (2 Marks each):** (1) Mesiodens; (2) Relative generalized macrodontia; (3) Syndromes with hyperdontia.
@@ -13662,7 +13674,7 @@ Draw an upper arch marking a mesiodens, paramolar and distomolar, and three pair
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the developmental disturbances in the shape of teeth.
 * **Short Notes (5 Marks each):** (a) Difference between fusion and concrescence; (b) Gemination; (c) Etiology of talon cusp; (d) Clinical features of taurodontism; (e) Treatment of dilaceration (*all TOP self-assessment, p112*).
 * **Brief Answers (2 Marks each):** (1) Dens evaginatus; (2) Taurodont tooth; (3) Treatment of talon cusp.
@@ -13802,7 +13814,7 @@ Draw gemination, fusion and concrescence side by side with their pulps, then a t
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify amelogenesis imperfecta. Describe its clinical features and management.
 * **Short Notes (5 Marks each):** (a) Difference between amelogenesis imperfecta and dentinogenesis imperfecta (*TOP self-assessment, p112*); (b) Dentinogenesis imperfecta; (c) Regional odontodysplasia.
 * **Brief Answers (2 Marks each):** (1) Ghost teeth (*TOP p112*); (2) Snow-capped teeth; (3) Frequency of dentinogenesis imperfecta type I.
@@ -13992,7 +14004,7 @@ Draw five tooth sections: normal, hypoplastic, hypomaturation, hypocalcified and
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks):** Define child psychology and give its aims. (Textbook questionnaire item 1, *TPD4 Reference, p232*.)
 * **Short Notes (5 Marks):** Classify theories of child psychology. (Item 2, *TPD4 p232*.)
 * **Short Notes (5 Marks):** Importance of child psychology in pediatric dentistry. (*TOP Reference, p128*.)
@@ -14068,7 +14080,7 @@ No one theory accounts for the intricate matrix of psychology, but integrated to
 
 **TOP version (p129):** I. Psychodynamic theories - psychosexual (Freud), psychosocial (Eric Erickson), cognitive (Piaget); II. **Behavioural theories** - hierarchy of needs (Maslow), social learning (Bandura), classical conditioning (Pavlov), operant conditioning (Skinner). TOP also describes **Mahler's theory (1933)** of object relations (p132).
 
-[NOTE] Year conflicts kept: Erikson's theory is dated **1963** in the classification (TPD4 p218, TOP p135) but "proposed by Erikson in **1950** in his book Childhood and Society" (TPD4 p223). Maslow is **1954** in the classification (TPD4 p218, TOP p135) but "given in **1943** ... in his paper A Theory of Human Motivation" (TPD4 p231).
+[NOTE] **Answer:** Erikson **1950** (Childhood and Society; second edition 1963), Maslow **1943** (book 1954). The books: Erikson's theory is dated **1963** in the classification (TPD4 p218, TOP p135) but "proposed by Erikson in **1950** in his book Childhood and Society" (TPD4 p223). Maslow is **1954** in the classification (TPD4 p218, TOP p135) but "given in **1943** ... in his paper A Theory of Human Motivation" (TPD4 p231).
 
 
 #### 4. Approaches (Perspectives) in Psychology
@@ -14161,7 +14173,7 @@ Draw a **tree**: child psychology theories branching into **psychodynamic** (Fre
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the psychosexual theory by Freud and its dental applications. (Questionnaire item 3, *TPD4 Reference, p232*.)
 * **Short Notes (5 Marks each):** (a) Psychic structure / psychic triad (*TOP p136*); (b) Oedipus complex (*TOP p136*); (c) Electra complex (*TOP p136*).
 * **Brief Answers (2 Marks each):** (1) Phi and Psi neurons; (2) Archaic discharge; (3) Symptoms of oral fixation; (4) Anal-retentive personality; (5) Free association.
@@ -14236,7 +14248,7 @@ Freud outlined **five stages** of sexual development (TPD4 also describes a tran
 * **Oedipus complex:** named after the young man in a Greek myth who killed his father and married his mother unaware of their identities *(TPD4 p221)*. TOP: young boys are attached to the mother and consider the father their enemy, so they imitate the father to get the mother's affection; Oedipus, King of Thebes *(TOP p129)*.
 * **Electra complex:** TPD4 - after Agamemnon's daughter, who arranged for her mother to be murdered; the girl notices she lacks her father's organs, experiences **penis envy**, resents her mother, yet identifies with her *(TPD4 p221)*. TOP - Electra helped her brother slay the lover of their father Agamemnon *(TOP p129)*.
 
-[NOTE] The two books tell the Electra myth differently; both kept.
+[NOTE] The two books tell the Electra myth differently. **Answer:** it is the girl's attachment to her father, with rivalry toward the mother.
 
 
 #### 4. TOP Table 4.1: Freud's Stages of Development
@@ -14257,7 +14269,7 @@ Freud outlined **five stages** of sexual development (TPD4 also describes a tran
 | Objectives | Similar to anal stage | Realizes sexual qualities without embarrassment; regulation of drive impulse | Further development of personality; consolidation of sex roles; maturation of ego, mastery over skills | Matures the personality; separation from dependence on parents; acceptance of adult role |
 | Pathology | Loss of urethra control gives shame; competitiveness; ambition | Unresolved - balance between male and female roles does not develop | Lack of or excessive inner control - pathological trait; lack gives immature behaviour, fewer skills | Unresolved traits of previous phases in modified form |
 
-[NOTE] Age conflict kept: phallic stage **4 to 5 years** (TPD4 p221) versus **3rd to 5th year** (TOP p131); genital stage **puberty onwards** (TPD4 p222) versus **11 to 13 years to young adulthood** (TOP p131).
+[NOTE] **Answer:** phallic **3 to 5 years**, genital **from puberty**. The books: phallic stage **4 to 5 years** (TPD4 p221) versus **3rd to 5th year** (TOP p131); genital stage **puberty onwards** (TPD4 p222) versus **11 to 13 years to young adulthood** (TOP p131).
 
 
 #### 5. Summary: Assumptions, Applications, Strengths and Limitations
@@ -14369,7 +14381,7 @@ Draw an **iceberg** at the water line: conscious above water, preconscious just 
 
 #### 1. Likely Exam Questions & Background
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is Erikson's psychosocial theory? Describe its stages and their dental applications. (Questionnaire item 4, *TPD4 Reference, p232*; *TOP p136*.)
 * **Short Notes (5 Marks each):** (a) Comparison of Erikson's and Freud's stages (*TOP Table 4.4*); (b) Identity crisis and the adolescent dental patient.
 * **Brief Answers (2 Marks each):** (1) Crisis at 6-12 years; (2) Who coined 'identity crisis'? (3) Dental application of the trust vs mistrust stage; (4) Book in which the theory was proposed; (5) 'Firm but tolerant' advice applies to which stage?
@@ -14417,7 +14429,7 @@ Draw an **iceberg** at the water line: conscious above water, preconscious just 
 "Who am I?" - Erikson considered the identity crisis **the single most significant conflict a person must face**; identity includes belonging to a larger group and realizing one can exist outside the family; peers become role models and parents' values are likely to be rejected.
 
 
-#### 3. Summary Tables and Age Conflicts
+#### 3. Summary Tables and the Ages to Give
 
 ### A Summary of Erikson's Stages (TPD4 box) *(TPD4 Reference, p225)*
 | Stage | Approximate age | Positive outcomes | Negative outcomes |
@@ -14443,7 +14455,7 @@ Draw an **iceberg** at the water line: conscious above water, preconscious just 
 | 26-50 | Generativity versus stagnation - rears children or performs creative act, failing which stagnation | - |
 | 50+ | Ego integrity versus despair - integrates earlier stages, sense of integrity | - |
 
-[NOTE] Age conflicts kept: stage 2 is **1-2 years** in the TPD4 text, **1.5-3 years** in the TPD4 box, **2-3** in TOP Table 4.4 and **1-3 years** in the TOP appendix; stage 3 is **2-6 years** (TPD4 text), **3-6** (TPD4 box), **4-5** (TOP), **3-5** (TOP appendix); stage 6 is **19-40** (TPD4) versus **19-25** (TOP); stage 7 is **40-65** (TPD4) versus **26-50** (TOP); stage 8 is **65 to death** (TPD4) versus **50+** (TOP). TPD4's text calls stage 7 "Creativity vs Stagnation", its box "Generativity vs Stagnation".
+[NOTE] **Answer:** stage 2 at **1-3 years**, stage 3 at **3-6**, stage 6 at **19-40**, stage 7 at **40-65** and called **Generativity versus Stagnation**, stage 8 **after 65**. The books: stage 2 is **1-2 years** in the TPD4 text, **1.5-3 years** in the TPD4 box, **2-3** in TOP Table 4.4 and **1-3 years** in the TOP appendix; stage 3 is **2-6 years** (TPD4 text), **3-6** (TPD4 box), **4-5** (TOP), **3-5** (TOP appendix); stage 6 is **19-40** (TPD4) versus **19-25** (TOP); stage 7 is **40-65** (TPD4) versus **26-50** (TOP); stage 8 is **65 to death** (TPD4) versus **50+** (TOP). TPD4's text calls stage 7 "Creativity vs Stagnation", its box "Generativity vs Stagnation".
 
 
 #### 4. High-Yield Viva Pearls & Rapid Review
@@ -14521,7 +14533,7 @@ Draw an **ascending staircase** of eight steps labelled with each crisis and its
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Piaget's theory of cognitive development and its applications in pediatric dentistry. (Questionnaire item 5, *TPD4 Reference, p232*; *TOP p136*.)
 * **Short Notes (5 Marks each):** (a) Preoperational stage and its dental application; (b) Assimilation and accommodation.
 * **Brief Answers (2 Marks each):** (1) Define genetic epistemology; (2) What is animism? (3) Glass water experiment; (4) Ages of the concrete operational period; (5) What is object permanence?
@@ -14558,7 +14570,7 @@ Examples: a child who learns "bird" calls a bee or helicopter a bird (**assimila
 | **Concrete operational** | 7 to 11 years | 6 to 12 years | Improved reasoning with objects that can be handled; decentres; conservation and reversibility; syllogistic reasoning | Concrete instructions ("this is a retainer, brush like this"); hold the mirror; hold the suction tip |
 | **Formal operational** | Beyond 11 years (abstract reasoning by 11-12) | 11 to 15 years | Abstract concepts; thinks about thinking; new egocentrism; hypothetical problems with systematic search | Understands health, disease and prevention; esthetic and corrective treatment |
 
-[NOTE] Age conflict kept: TPD4 2-7 / 7-11 / beyond 11; TOP text 2-6 / 6-12 / 11-15; TOP appendix item 8 gives preoperational 2-7, concrete operational 7-11, formal 11 years through adolescence *(TOP p737)*.
+[NOTE] **Answer:** preoperational **2-7**, concrete **7-11**, formal **11 onwards**. The books: TPD4 2-7 / 7-11 / beyond 11; TOP text 2-6 / 6-12 / 11-15; TOP appendix item 8 gives preoperational 2-7, concrete operational 7-11, formal 11 years through adolescence *(TOP p737)*.
 
 ### Sensorimotor Substages (Table 18.1) *(TPD4 Reference, p226)*
 | Stage | Age | Schemata | Coordinated reflexes |
@@ -14676,7 +14688,7 @@ Draw a **timeline** of the four stages with both books' ages, and beneath the pr
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the behavior learning theories and their dental applications. (Questionnaire item 6, *TPD4 Reference, p232*.)
 * **Short Notes (5 Marks each):** (a) Classical conditioning; (b) Operant conditioning (*TOP p136*); (c) Social learning theory (*TOP p136*).
 * **Brief Answers (2 Marks each):** (1) Generalization; (2) Negative reinforcement with example; (3) Omission (time out); (4) Contingency; (5) Name the processes of modeling.
@@ -14836,7 +14848,7 @@ Draw the **bell-dog sequence** (food - salivation; bell alone - nothing; food pl
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Maslow's hierarchy of needs; (b) Mahler's theory of object relations; (c) Comparison of psychological theories (*TOP appendix item 8*).
 * **Brief Answers (2 Marks each):** (1) Five levels of Maslow's hierarchy; (2) Rapprochement crisis; (3) Characteristic anxiety of the differentiation subphase; (4) What is self-actualization? (5) Normal autistic phase.
 
@@ -14860,7 +14872,7 @@ Draw the **bell-dog sequence** (food - salivation; bell alone - nothing; food pl
 | 4 | **Esteem** | Self-respect, self-esteem, respect of others; competence, achievement, success, independence | Desire to be acknowledged and appreciated |
 | 5 (apex) | **Self-actualization** | All needs met; finding one's "passion or mission" | Reached by a very small group of people |
 
-[NOTE] Year conflict kept: **1943** (paper; TPD4 p231) versus **1954** (classification; TPD4 p218, TOP p135).
+[NOTE] **Answer: 1943**. The books: **1943** (paper; TPD4 p231) versus **1954** (classification; TPD4 p218, TOP p135).
 
 
 #### 3. Mahler's Theory (1933) - TOP Reference Only
@@ -14902,7 +14914,7 @@ This theory **categorises the early childhood object relations** to understand p
 
 (" = continues from the row above. The appendix prints "Normal symbolic phase" for symbiotic.)
 
-[NOTE] This appendix gives Freud's oral phase as **birth to 1 year** and anal **1 to 3 years**, whereas TPD4 gives **0-1.5** and **1.5-3 years** (TPD4 p220). Both kept.
+[NOTE] This appendix gives Freud's oral phase as **birth to 1 year** and anal **1 to 3 years**, whereas TPD4 gives **0-1.5** and **1.5-3 years** (TPD4 p220). **Answer:** oral **0-1.5**, anal **1.5-3 years**.
 
 
 #### 5. High-Yield Viva Pearls & Rapid Review
@@ -14978,7 +14990,7 @@ Draw a **five-tier pyramid**: physiologic (base), safety, love and belonging, es
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Types of cry seen in children in the dental clinic; (b) Emotional development in children; (c) Development of anger.
 * **Brief Answers (2 Marks each):** (1) What is the emotion present at birth? (*TOP p145*); (2) What are the different types of cries? (*TOP p145*); (3) How does a two year old boy express his anger? (*TOP p145*); (4) What is a compensatory cry? (5) Name four effects of emotions on children.
 
@@ -15134,7 +15146,7 @@ Draw **four panels**, one per cry (obstinate, frightened, hurt, compensatory) wi
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define fear, anxiety and phobia. Describe the types of fear and their significance in pediatric dentistry. (Questionnaire items 1-2, *TPD4 Reference, p238*.)
 * **Short Notes (5 Marks each):** (a) Objective and subjective fear; (b) Fear-related emotional patterns; (c) Types of anxiety; (d) Phobia in childhood.
 * **Brief Answers (2 Marks each):** (1) Define fear (TOP p145); (2) What is imitative fear? (TOP p145); (3) Difference between anxiety and phobia (TOP p145); (4) Define dental phobia; (5) What is free-floating anxiety?
@@ -15367,7 +15379,7 @@ Draw a **four-quadrant chart**: known versus unknown stimulus against general ve
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the etiology of dental fear and outline the approach for management of fear and anxiety in children. (Questionnaire items 3-4, *TPD4 Reference, p238*.)
 * **Short Notes (5 Marks each):** (a) Enumerate the determinants of fear (item 3); (b) Reality approach for the anxious child; (c) Fear of loss of control.
 * **Brief Answers (2 Marks each):** (1) Prevalence of dental fear in children; (2) Five factors of dental fear; (3) Explaining LA to a five year old; (4) What is vicarious learning of distrust? (5) Name pharmacologic strategies in Table 19.2.
@@ -15513,7 +15525,7 @@ Draw **five spokes** around "Dental fear" (pain, betrayal, loss of control, unkn
 
 #### 1. Likely Exam Questions & Classification of Scales
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the fear and anxiety scales used in children. Discuss Corah's dental anxiety scale. (Questionnaire items 1-2, *TPD4 Reference, p245*.)
 * **Short Notes (5 Marks each):** (a) Children's fear survey schedule (item 3); (b) Modified dental anxiety scale; (c) State-trait anxiety inventory.
 * **Brief Answers (2 Marks each):** (1) Scoring and cut-offs of DAS; (2) Who modified DAS and how? (3) CFSS-DS score range and clinical cut-off; (4) Define state and trait anxiety; (5) What is the dental anxiety question?
@@ -15724,7 +15736,7 @@ Draw **three horizontal score bars**: DAS 4-20 with bands 9-12 moderate, 13-14 h
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) What is facial image scale? (item 4, *TPD4 p245*); (b) Explain the anxiety assessment parameters proposed by Venham (item 5); (c) What is Smiley Faces Program? (item 6); (d) Children's dental fear picture test (*TOP p144*).
 * **Brief Answers (2 Marks each):** (1) Faces indicating high anxiety on FIS; (2) Venham anxiety score 5; (3) Who developed Smiley Faces? (4) Three subtests of CDFP; (5) Two reliable picture tests for children.
 
@@ -15887,7 +15899,7 @@ Draw the **five faces** of the facial image scale scored 5 to 1 (unhappy to happ
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define behavior and behavior management and enumerate the techniques for child management. (*TPD4 questionnaire, p267*)
 * **Short Notes (5 Marks each):** (a) Objectives of behavior management (*TPD4 p267*); (b) Word picture of a 3-year-old child; (c) Differentiate behaviour management and behaviour modification (*TOP p160*).
 * **Brief Answers (2 Marks each):** (1) Define behavioural science (*TOP p160*); (2) Define behavioral pedodontics; (3) Define behavior shaping; (4) Attention span of a 4-year-old; (5) Name the fundamentals of behavior management.
@@ -16088,7 +16100,7 @@ Draw a **four-step ladder (2, 3, 4 and 5 years)**: on each step write the attent
 
 #### 1. Likely Exam Questions & Classification of Factors
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the factors influencing child behavior in the dental office? Describe the role of the dentist in child management. (*TPD4 questionnaire, p267; TOP p160*)
 * **Short Notes (5 Marks each):** (a) Dental office environment; (b) Role of dentist in child's behavior; (c) Jenks' six categories of activities.
 * **Brief Answers (2 Marks each):** (1) Structuring; (2) Empathy; (3) Effect of dentist's attire; (4) Effect of an older sibling; (5) Belonephobia.
@@ -16289,7 +16301,7 @@ Draw the **child in the centre** with three boxes around: **dentist's control, o
 
 #### 1. Likely Exam Questions & Basis
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss maternal influence on the child's behavior in the dental situation and its management.
 * **Short Notes (5 Marks each):** (a) Maternal influence in the dental operatory (*TPD4 p267*); (b) Overprotective mother; (c) Parental presence or absence in the operatory; (d) Instructions to parents.
 * **Brief Answers (2 Marks each):** (1) One-tailed relationship; (2) Causes of overprotection (*TOP p160*); (3) Behaviour of a neglected child (*TOP p160*); (4) Child of an authoritarian mother; (5) Age group benefited by the mother's presence.
@@ -16322,7 +16334,7 @@ Draw the **child in the centre** with three boxes around: **dentist's control, o
 
 ### 1. Overprotective Mother
 * Excessive care in feeding, dressing and bathing that continues past the usual age; constantly involved with the child's daily social activities and may not allow risk-involving games; excessive concern about routine dental condition; **infantizes the child** and retards normal psychological maturation *(TPD4 p250)*.
-* TPD4 describes two outcomes: a **submissive, shy** child, or an **aggressive** child who is demanding, expects constant attention and service and displays temper tantrums. The TPD4 table adds "He will not be anxious of new environment", while TOP p152 says the child "fears new situations" - quote both with the source.
+* TPD4 describes two outcomes: a **submissive, shy** child, or an **aggressive** child who is demanding, expects constant attention and service and displays temper tantrums. The TPD4 table adds "He will not be anxious of new environment", while TOP p152 says the child "fears new situations". **Answer:** the overprotected child is usually **shy and anxious in new situations**.
 * Close physical and emotional interdependence is usual from **birth to 4 years**; exaggeration leads to overprotection, seen when mothers are over indulgent or dominating; the child becomes totally dependent *(TOP p151)*.
 
 | Causes of overprotection (TPD4 p250) | Causes of overprotection (TOP p151-152) |
@@ -16507,7 +16519,7 @@ Draw the **two axes autonomy-control and hostility-love** as a cross, and beside
 
 #### 1. Likely Exam Questions & Frankl's Behaviour Rating Scale
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify child behavior and give details about Frankl's classification. (*TPD4 questionnaire, p267*)
 * **Short Notes (5 Marks each):** (a) Frankl's behaviour rating scale (*TOP p160*); (b) Wright's classification; (c) Lampshire's classification.
 * **Brief Answers (2 Marks each):** (1) What is timid behaviour? (*TOP p160*); (2) Stoic behavior; (3) Wilson's classification; (4) Hypermotive child; (5) Pinkham's categories.
@@ -16665,7 +16677,7 @@ Draw a **horizontal bar in four parts (- -, -, +, ++)** with rating number, name
 
 #### 1. Likely Exam Questions & Classification of Techniques
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify behavior management techniques. Describe tell-show-do in detail. (*TPD4 questionnaire, p267*)
 * **Short Notes (5 Marks each):** (a) Preappointment behavior modification (*TPD4 p267*); (b) Communication with the child; (c) Euphemisms (*TPD4 p267*); (d) Tell-show-do (*TPD4 p267; TOP p160*).
 * **Brief Answers (2 Marks each):** (1) Reframing; (2) Four euphemisms; (3) Indications of TSD; (4) Animism; (5) Nonverbal communication.
@@ -16900,7 +16912,7 @@ Draw **three linked boxes TELL - SHOW - DO** with the rule for each, and a strip
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe behavior modification techniques used in pediatric dentistry.
 * **Short Notes (5 Marks each):** (a) Modeling - indications and procedure (*TPD4 p267*); (b) Desensitization (*TOP p160*); (c) Contingency management (*TOP p160*); (d) Behavior shaping; (e) Retraining.
 * **Brief Answers (2 Marks each):** (1) Stimulus-response theory (*TOP p160*); (2) Positive and negative reinforcers; (3) Time-out; (4) Hierarchy of fear in dentistry; (5) Reward versus bribe.
@@ -17112,7 +17124,7 @@ Draw a **2 x 2 grid** (pleasant or unpleasant stimulus against presented or with
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Distraction (*TPD4 p267*); (b) Hypnosis in pediatric dentistry; (c) Coping; (d) Audio analgesia; (e) Use of poetry and drawings.
 * **Brief Answers (2 Marks each):** (1) What is audio analgesia / white noise? (*TOP p160*); (2) What is hypnodontics? (*TOP p160*); (3) Biofeedback; (4) Visual imagery; (5) Signal system; (6) Functions of humor.
 
@@ -17328,7 +17340,7 @@ Draw a **five-step flow** (preparation, induction, deepening, posthypnotic sugge
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the nonpharmacologic behavior management techniques. Describe the newer techniques.
 * **Short Notes (5 Marks each):** (a) Memory restructuring; (b) Ask-Tell-Ask and Tell-Play-Do; (c) Signaling; (d) Relaxation breathing and progressive muscle relaxation; (e) Positive previsit imagery and direct observation.
 * **Brief Answers (2 Marks each):** (1) Define nonverbal communication; (2) Descriptive praise with an example; (3) Four components of memory restructuring; (4) Objectives of direct observation; (5) Principle of progressive muscle relaxation.
@@ -17513,7 +17525,7 @@ Draw a **time line of three boxes - before, during and after the visit** - and p
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give the indications, procedure and modifications of HOME. Add a note on physical restraints. (*TPD4 questionnaire, p267*)
 * **Short Notes (5 Marks each):** (a) Voice control (*TOP p160*); (b) HOME (*TOP p160*); (c) Mechanical restraints used for immobilization (*TPD4 p267*); (d) Implosion therapy.
 * **Brief Answers (2 Marks each):** (1) What is aversive conditioning? (*TOP p160*); (2) HOMAR; (3) Papoose board; (4) Pedi-Wrap; (5) Contraindications of protective stabilization.
@@ -17736,7 +17748,7 @@ Draw the **HOME decision flow** (healthy child 3-6 years, consent, hand over mou
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define conscious sedation, deep sedation and general anesthesia. Enumerate the indications and objectives of conscious sedation. (*TPD4 questionnaire, p287; TOP p174*)
 * **Short Notes (5 Marks each):** (a) ASA classification for patient selection (*TPD4 p287*); (b) Monitoring during sedation; (c) Instructions to parents before sedation; (d) Objectives of relative analgesia (*TOP p174*).
 * **Brief Answers (2 Marks each):** (1) SOAPME; (2) Fasting before sedation; (3) Discharge criteria; (4) Capnography; (5) Day care anesthesia.
@@ -17920,7 +17932,7 @@ Selection of patient - informed consent - instructions to parents - patient prep
 | Galeotti et al. | Inhalation conscious sedation is effective and safe **even in very young patients**; could reduce referrals to hospitals for general anesthesia (survey of 688 working sessions, *TPD4 p287*) |
 | Attri et al. | Safe and adequate sedative and analgesic medication makes painful and anxiety provoking situations tolerable |
 
-[NOTE] Galeotti's finding in very young patients differs from the chapter's own contraindications of nitrous oxide, "poor attenders and very young children" and precooperative children *(TPD4 p276)*. Give both with the page.
+[NOTE] Galeotti's finding in very young patients differs from the chapter's own contraindications of nitrous oxide, "poor attenders and very young children" and precooperative children *(TPD4 p276)*. **Answer:** nitrous oxide needs a child who can cooperate and breathe through the nose.
 
 
 #### 7. High-Yield Viva Pearls & Rapid Review
@@ -17998,7 +18010,7 @@ Draw a **horizontal continuum** from minimal sedation to general anesthesia with
 
 #### 1. Likely Exam Questions & Objective
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the various routes of conscious sedation in children with their advantages and limitations.
 * **Short Notes (5 Marks each):** (a) Oral sedation; (b) Intravenous sedation; (c) Intranasal sedation.
 * **Brief Answers (2 Marks each):** (1) IM injection sites in children; (2) Lytic cocktail; (3) Maximum dose of chloral hydrate; (4) Why is inhalation recommended?
@@ -18126,7 +18138,7 @@ Draw a **child outline with six labelled routes**, each with its key fact (30 se
 
 #### 1. Likely Exam Questions & Properties
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write about the importance of nitrous oxide in pediatric dentistry; describe the procedure of administration. (*TPD4 questionnaire, p287*)
 * **Short Notes (5 Marks each):** (a) Diffusion hypoxia (*TPD4 p287*); (b) Stages of relative analgesia (*TOP p174*); (c) Hazards of nitrous oxide; (d) Clinical signs of sedation.
 * **Brief Answers (2 Marks each):** (1) Ideal concentration; (2) Blood gas coefficient; (3) Roberts' triad; (4) Open mouth sign; (5) Scavenging.
@@ -18344,7 +18356,7 @@ Draw a **vertical or horizontal scale of nitrous oxide concentration** with the 
 
 #### 1. Likely Exam Questions & Classification
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the drugs used for conscious sedation. (*TPD4 questionnaire, p287*)
 * **Short Notes (5 Marks each):** (a) Midazolam sedation (*TPD4 p287*); (b) Ketamine (*TPD4 p287*); (c) Chloral hydrate; (d) Propofol.
 * **Brief Answers (2 Marks each):** (1) Dissociative anesthesia; (2) Stiff chest syndrome; (3) Angry Child Syndrome; (4) Milk of amnesia; (5) Dose of oral midazolam.
@@ -18552,7 +18564,7 @@ Draw a **dose card**: three routes of midazolam with dose and timing, and a bar 
 
 #### 1. Likely Exam Questions & Reversal Agents
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the complications of sedation? Describe their management. (*TPD4 questionnaire, p287*)
 * **Short Notes (5 Marks each):** (a) Reversal agents for benzodiazepines and opioids (*TPD4 p287*); (b) Airway obstruction during sedation; (c) Aspiration.
 * **Brief Answers (2 Marks each):** (1) Flumazenil; (2) Naloxone; (3) Hypercarbia; (4) Resedation.
@@ -18672,7 +18684,7 @@ Draw a **five-step rescue ladder** from repositioning to intubation, with the re
 
 #### 1. Likely Exam Questions & Indications
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the indications for general anesthesia in children. Describe preanesthetic evaluation and premedication. (*TOP p174*)
 * **Short Notes (5 Marks each):** (a) Drugs used for premedication (*TPD4 p287; TOP p174*); (b) Pediatric considerations for general anesthesia (*TOP p174*); (c) Day care anesthesia; (d) Conscious sedation versus general anesthesia.
 * **Brief Answers (2 Marks each):** (1) Absolute contraindications of thiopental (*TOP p174*); (2) STATICS; (3) Preoxygenation; (4) NPO instructions; (5) Mallampati classification.
@@ -18916,7 +18928,7 @@ Draw a **timeline** (assessment 2 weeks, solids 6-8 h, clear liquids 2-3 h, atro
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define a dentally handicapped person. Discuss the management of a child with special health care needs in the dental office.
 * **Short Notes (5 Marks each):** (a) Reasons for lack of dental care in differently-abled children (*TPD4 questionnaire, p292*); (b) AAPD recommendations for SHCN; (c) Preventive strategies for the handicapped child.
 * **Brief Answers (2 Marks each):** (1) Dental home; (2) SHCN; (3) Informed consent in the handicapped; (4) Barriers to care.
@@ -19039,7 +19051,7 @@ Draw the **dental home** in the center with the AAPD headings around it, and the
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the management of a child with mental retardation. (*TPD4 questionnaire, p292*) How will you manage a child with cerebral palsy in the dental operatory? (*TPD4 p292*)
 * **Short Notes (5 Marks each):** (a) First visit of a child with mental retardation; (b) Positioning and stabilization in cerebral palsy; (c) Control of the gag and startle reflex.
 * **Brief Answers (2 Marks each):** (1) Two-person lift; (2) Definition of mental retardation; (3) Definition of cerebral palsy.
@@ -19160,7 +19172,7 @@ Draw the **patient in the chair** with the back slightly elevated, head stabiliz
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the dental management strategies in a child with vision or hearing loss? (*TPD4 questionnaire, p292*)
 * **Short Notes (5 Marks each):** (a) Dental management of the autistic child (*TPD4 p292*); (b) Management of a blind child; (c) Communication with a deaf child.
 * **Brief Answers (2 Marks each):** (1) Definition of blindness; (2) Rewards in autism; (3) Hearing aid and handpiece; (4) Feel-show-do.
@@ -19302,7 +19314,7 @@ Draw **three columns** (autism, visual impairment, hearing loss) with the channe
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define ephebodontics. Discuss the changes seen in adolescence and their dental importance.
 * **Short Notes (5 Marks each):** (a) Common dental problems of adolescents (*TOP self-assessment, p183*); (b) Examination findings in the adolescent; (c) Dental changes in adolescence.
 * **Brief Answers (2 Marks each):** (1) Define ephebodontics (*TOP p183*); (2) When is the third molar complete? (*TOP p183*); (3) Puberty.
@@ -19477,7 +19489,7 @@ Draw a **timeline from 12 to 25 years** with eruption and root completion, and a
 
 #### 1. Likely Exam Questions & Key Terms
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the psychology of adolescence and the role of the dentist in managing the adolescent. (*TOP self-assessment, p183*)
 * **Short Notes (5 Marks each):** (a) Characteristics of a self directed adolescent (*TOP p183*); (b) The defiant adolescent (*TOP p183*); (c) Identity confusion (*TOP p183*); (d) Behaviour problems and suggested solutions.
 * **Brief Answers (2 Marks each):** (1) Negative identity; (2) Sub-stages of adolescence; (3) Peer group; (4) Time and industry diffusion.
@@ -19648,7 +19660,7 @@ Draw a **scale of identity** from the self-directed to the defiant and unadjuste
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the reasons for starting oral health care in infants? Summarize the various measures involved (*TOP self-assessment, p224*).
 * **Short Notes (5 Marks each):** (a) Modalities of treatment based on risk assessment; (b) Timing and goals of the first dental visit; (c) Role of the dentist in infant oral health.
 * **Brief Answers (2 Marks each):** (1) What do you understand by colonization of pioneer bacteria? (*TOP p224*); (2) When does the oral cavity get invaded with microorganisms? (*TOP p224*); (3) Define infant; (4) Teething advice; (5) Recall interval in a high risk child.
@@ -19814,7 +19826,7 @@ Draw a **timeline** from birth (6 to 8 hours, microorganisms) through eruption (
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss infant feeding practices and their dental importance.
 * **Short Notes (5 Marks each):** (a) List out the differences between breast and bottle feeding (*TOP self-assessment, p224*); (b) Weaning; (c) Pacifiers.
 * **Brief Answers (2 Marks each):** (1) Define weaning; (2) Colostrum; (3) Gradual dilution of the bottle; (4) Nuk nipple; (5) Tips on bottle feeding.
@@ -19971,7 +19983,7 @@ Draw a **two-column chart** of breast and bottle feeding, and **three bottles** 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe oral hygiene practices for the infant and the guidelines given to parents.
 * **Short Notes (5 Marks each):** (a) What is anticipatory guidance? (*TOP self-assessment, p224*); (b) How are the gum pads of the infant cleaned? (*TOP p224*); (c) What is the role of the pediatrician in infant's oral health care? (*TOP p224*)
 * **Brief Answers (2 Marks each):** (1) When to start gum pad cleaning; (2) Gauze size; (3) Role of the neonatologist; (4) Effect of maternal periodontal disease; (5) Advice on sugared medicines.
@@ -20117,7 +20129,7 @@ Draw a **gum pad with a gauze-wrapped finger** and the numbers (first week, 2 x 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define parent counselling. What is its purpose, and what topics need to be discussed with the parents? (*TOP self-assessment, p230*)
 * **Short Notes (5 Marks each):** (a) What is the significance of prenatal counselling? (*TOP p230*); (b) Instructions to the parent before a dental visit; (c) Parent education guidelines for infants and toddlers.
 * **Brief Answers (2 Marks each):** (1) Define parent counselling; (2) Why are primary teeth important? (3) Role of the mother; (4) Home child proofing; (5) Age to begin professional fluoride.
@@ -20189,7 +20201,7 @@ Many children have dental disease **before 3 years**; nursing caries is a partic
 | **Nutrition and diet** | Baby bottle tooth decay; importance of diet | Proper feeding and use of bottle; food for growth; frequent sugar initiates caries |
 | **Injury prevention** | Oral trauma; home child proofing | Immediate referral; **baby walker** when learning to walk; **car seat** or mother's lap; do not leave alone for long; electric cord safety |
 
-**Source conflict kept:** this table advises against topical fluoride before 3 years, yet lists pea size paste for this group. For the guideline on early fluoride paste and varnish see the Fluorides topics of Chapter 29 *(AAPD Guideline)*.
+**Answer:** use a **smear** of fluoride paste under 3 years, and varnish when the risk is high. This table advises against topical fluoride before 3 years, yet lists pea size paste for this group. For the guideline on early fluoride paste and varnish see the Fluorides topics of Chapter 29 *(AAPD Guideline)*.
 
 **Extra (not in the source):** many child safety bodies now advise against wheeled baby walkers and against carrying a child on the lap in a car. Quote the table for the exam only.
 
@@ -20271,7 +20283,7 @@ Draw a **two-panel card** of what parents should and should not do, over a **row
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the education of parents for prevention of dental disease from 3 years of age to adolescence.
 * **Short Notes (5 Marks each):** (a) Prevention of dental disease in the adolescent; (b) Parent advice for the 3 to 6 year old; (c) Prevention of dental injuries.
 * **Brief Answers (2 Marks each):** (1) Who influences an adolescent more to develop the smokeless tobacco habit? (*TOP self-assessment, p230*); (2) Safe snacks; (3) Why bedtime brushing? (4) Storage of an avulsed tooth; (5) When systemic fluoride stops helping.
@@ -20436,7 +20448,7 @@ Draw a **three-column chart** (3 to 6, 6 to 12, adolescent) with rows for hygien
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define nutrition, diet and balanced diet. Describe the energy needs of the body and the recommended dietary allowances.
 * **Short Notes (5 Marks each):** (a) Recommended dietary allowance (*TPD4 questionnaire, p304*); (b) Basal metabolic rate; (c) Classes of nutrients.
 * **Brief Answers (2 Marks each):** (1) What is specific dynamic action? (*TPD4 questionnaire, p304*); (2) Define food, nutrition, diet and balanced diet (*TOP self-assessment, p239*); (3) Local effect of food; (4) Three factors of energy need; (5) Caloric need of a preschool child.
@@ -20605,7 +20617,7 @@ Draw a **stacked bar** of basal metabolism, physical activity and specific dynam
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the vitamins with their functions, sources, daily allowance, deficiency states and oral manifestations.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of vitamin B complex deficiency; (b) Vitamin C and the oral tissues; (c) Trace minerals.
 * **Brief Answers (2 Marks each):** (1) Oral signs of vitamin A deficiency; (2) Effect of vitamin D deficiency on teeth; (3) RDA of vitamin C; (4) Magenta tongue; (5) Functions of calcium.
@@ -20760,7 +20772,7 @@ Draw a **tooth and gingiva** with vitamins A, C, D and K pointing to enamel, den
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the food group guides (*TPD4 questionnaire, p304*), with the servings and nutrients of each group.
 * **Short Notes (5 Marks each):** (a) Basic food groups and their recommended allowance in children (*TOP self-assessment, p239*); (b) Milk-cheese group; (c) Daily food plan of a preschool child.
 * **Brief Answers (2 Marks each):** (1) Foundation foods; (2) One serving of the bread-cereal group; (3) Source of vitamin B12; (4) Fats, sweets and alcohol group; (5) Objective of food guides.
@@ -20874,7 +20886,7 @@ Draw a **tooth and gingiva** with vitamins A, C, D and K pointing to enamel, den
 * **4, 4, 3 to 4, 2, 0:** vegetable-fruit, bread-cereal, milk (child), meat, fats *(TPD4 p299-300)*.
 * **Superlatives:** bread-cereal is the most economical group; meat usually the most expensive *(TPD4 p299)*.
 * **Catch question:** can a strict vegetarian get B12 from plants? No, only animal foods provide it *(TPD4 p299)*.
-* **Source conflict kept:** a child's milk is 3 to 4 servings *(TPD4 p299)*, 2 servings at 2-8 years *(TPD p266 chart)*, or 1 1/2 to 2 servings *(TOP p239)*. Serving sizes differ: TPD4 uses a cup, TOP uses 100 mL.
+* **Answer: about 2 to 3 cups a day.** The books: a child's milk is 3 to 4 servings *(TPD4 p299)*, 2 servings at 2-8 years *(TPD p266 chart)*, or 1 1/2 to 2 servings *(TOP p239)*. Serving sizes differ: TPD4 uses a cup, TOP uses 100 mL.
 
 
 #### 8. Must-Draw Diagram: Child's Food Guide
@@ -20952,7 +20964,7 @@ Draw a **four-step pyramid** with cereals at the base and fats at the tip, servi
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the historical evolution of the food guide pyramid (*TPD4 questionnaire, p304*).
 * **Short Notes (5 Marks each):** (a) What is the My Plate concept? (*TPD4 questionnaire, p304*); (b) Dietary goals; (c) Basic seven and basic four.
 * **Brief Answers (2 Marks each):** (1) Define food guide pyramid; (2) Atwater; (3) Food wheel; (4) Meaning of the stairs in My Pyramid; (5) Vegetarian pyramid.
@@ -21171,7 +21183,7 @@ Draw the **1992 pyramid with servings** next to **My Plate with percentages**, a
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss current dietary recommendations for infants, children and adolescents from a dental viewpoint.
 * **Short Notes (5 Marks each):** (a) Sugar-sweetened beverages; (b) Fruit juice in children; (c) Breastfeeding, bottle feeding and caries.
 * **Brief Answers (2 Marks each):** (1) Sugar-containing beverage; (2) AHA sugar limit; (3) Dental erosion and diet; (4) Smart snack; (5) Role of BMI in the dental clinic.
@@ -21270,8 +21282,8 @@ No juice in containers that make sipping easy, none at **bedtime**. These are ma
 
 * **Juice ladder:** 0, 4, 4-6, 8 oz *(AAPD Diet p2)*.
 * **Catch question:** is 100 percent juice an SSB? No, it is a sugar-**containing** beverage *(AAPD Diet p2)*.
-* **Conflict kept:** TOP lists **unsweetened and freshly squeezed fruit juice** as an acceptable substitute *(TOP p238)*, and TPD4 suggests unsweetened juice as a snack drink *(TPD4 p307)*; the AAPD limits even 100 percent juice.
-* **Conflict kept:** TPD4 advises **1 percent or skim milk** *(p303)* and TOP lists **sugarless gum** as a substitute *(p238)*; the AAPD policy does not recommend nonsugar sweeteners for children *(Diet p2)*.
+* **Answer:** whole fruit instead of juice. The sources: TOP lists **unsweetened and freshly squeezed fruit juice** as an acceptable substitute *(TOP p238)*, and TPD4 suggests unsweetened juice as a snack drink *(TPD4 p307)*; the AAPD limits even 100 percent juice.
+* **Answer:** low-fat milk from 2 years; do not recommend sweeteners routinely for children. The sources: TPD4 advises **1 percent or skim milk** *(p303)* and TOP lists **sugarless gum** as a substitute *(p238)*; the AAPD policy does not recommend nonsugar sweeteners for children *(Diet p2)*.
 
 
 #### 8. Must-Draw Diagram: Drinks by Age
@@ -21345,7 +21357,7 @@ Draw an **age line from birth to 18 years** with milk, water, juice limits and t
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the diet counseling of a child for caries prevention (*TPD4 questionnaire, p310*).
 * **Short Notes (5 Marks each):** (a) What are the principles of diet management? (*TPD4 questionnaire, p310*); (b) Cariogenicity of foods; (c) Objectives of a diet counseling program.
 * **Brief Answers (2 Marks each):** (1) Topical effect of food; (2) Who should give counseling? (3) Where should counseling take place? (4) Intelligent use of sugar; (5) Order of cariogenicity.
@@ -21515,7 +21527,7 @@ Draw a **four-step ladder** of cariogenicity from liquid at meals up to sticky b
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the assessment of a child's diet by food diary and Dental Health Diet Score.
 * **Short Notes (5 Marks each):** (a) Explain the concept of food diary (*TPD4 questionnaire, p310*); (b) What is dental health score? (*TPD4 questionnaire, p310*); (c) Prepare a diet chart that highlights the sugar exposures (*TOP self-assessment, p239*).
 * **Brief Answers (2 Marks each):** (1) Define exposure; (2) 24-hour recall; (3) Sweet score; (4) Total acid time; (5) Red and blue Xs.
@@ -21660,7 +21672,7 @@ Count servings in each food group and compare with the recommended number *(TOP 
 * **Catch question:** why is a cough drop worse than a cake? It dissolves slowly, so its multiplier is 15 against 10 *(TPD4 p306)*.
 * **Catch question:** five toffees eaten together or five through the day? One exposure against five *(applies the definition on TOP p237)*.
 * **Catch question:** can medicine cause exposures? Yes: cough syrups and antacids *(TOP p236)*.
-* **Source conflict kept:** diary of 24 hours, 5 days or one week (TPD4) against 6 consecutive days (TOP).
+* **Answer: 5 to 7 days, including a weekend.** The books: diary of 24 hours, 5 days or one week (TPD4) against 6 consecutive days (TOP).
 
 
 #### 8. Must-Draw Diagram: One Day of Sugar
@@ -21735,7 +21747,7 @@ Draw a **24-hour line** with the nine exposures of the sample day as 20-minute a
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe counseling of a dental patient (*TPD4 questionnaire, p310*). What are the steps in conducting diet counseling for a high risk caries child? (*TOP self-assessment, p239*)
 * **Short Notes (5 Marks each):** (a) Directive and nondirective counseling; (b) Stages in changing a dietary pattern; (c) Sugar substitutes for snacks.
 * **Brief Answers (2 Marks each):** (1) Open-ended question; (2) Goal of the interview; (3) Diet prescription; (4) When is the follow-up visit? (5) Define motivation.
@@ -21878,7 +21890,7 @@ Peanuts, walnuts, pecans, almonds and other nuts; popcorn, corn chips, potato ch
 * **Catch question:** who writes the diet prescription? The patient *(TPD4 p309)*.
 * **Catch question:** involvement or action? Involvement is intention; action is a trial *(TPD4 p310)*.
 * **Catch question:** can you do a filling on the same day? No dentistry on the counseling day *(TPD4 p309)*.
-* **Conflict kept:** both books accept unsweetened juice and sugarless gum or sugar-free drinks; the AAPD policy limits juice and does not recommend nonsugar sweeteners for children *(AAPD Guideline, Diet p2)*.
+* **Answer:** water and plain milk are best; keep juice small and at meals. The sources: both books accept unsweetened juice and sugarless gum or sugar-free drinks; the AAPD policy limits juice and does not recommend nonsugar sweeteners for children *(AAPD Guideline, Diet p2)*.
 
 
 #### 9. Must-Draw Diagram: Counseling Flowchart
@@ -21955,7 +21967,7 @@ Draw the **eight-step visit** as a flowchart returning to the diary at 2 weeks, 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define pits and fissures. Describe their morphology, the histopathology of fissure caries and the history of pit and fissure sealants.
 * **Short Notes (5 Marks each):** (a) History of pit and fissure sealants (*TPD4 questionnaire, p324*); (b) Morphology of fissures (*TOP self-assessment, p246*); (c) Histopathology of fissure caries.
 * **Brief Answers (2 Marks each):** (1) Define pit; (2) Define fissure; (3) Prophylactic odontotomy; (4) Fissure eradication; (5) Bikerman's equation; (6) Nuva-Seal.
@@ -21998,7 +22010,7 @@ Draw the **eight-step visit** as a flowchart returning to the diary at 2 weeks, 
 | **IK (TPD4) / K (TOP)** | **26 percent**; extremely narrow slit with a larger space at the bottom | Also very susceptible to caries | Invasive |
 | **Inverted Y** | **7 percent**; **most prone to caries** *(p324)* | Not listed | Not stated |
 
-**Source conflict kept:** five types, 1961 (TPD4) against four types, 1960 (TOP). The bottleneck shape is given to IK by TPD4 and to I by TOP.
+**Answer: Nagano, 1961: V, U, I, IK and others**; the bottleneck shape is the **I type**. The books: five types, 1961 (TPD4) against four types, 1960 (TOP). The bottleneck shape is given to IK by TPD4 and to I by TOP.
 
 ### Penetration of a Sealant: Bikerman's Equation *(TPD4 p312; read from page image)*
 **1.50 z² = (S · γ · cos θ ÷ 6 η) × t**
@@ -22131,7 +22143,7 @@ Draw the **five fissure outlines** (V, U, I, IK, inverted Y) between two cusps w
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the classification, indications and ideal properties of sealants. (*TPD4 questionnaire, p324*)
 * **Short Notes (5 Marks each):** (a) New developments in the field of sealants (*TPD4 p324*); (b) Generations of sealants; (c) Requisites of an efficient sealant; (d) Fluoride releasing sealants.
 * **Brief Answers (2 Marks each):** (1) BIS-GMA; (2) Filled versus unfilled sealant; (3) ACP sealant; (4) Moist bonding sealant; (5) Resin tags.
@@ -22300,7 +22312,7 @@ Draw a **tree** with five branches (monomer, generation, filler, color, curing),
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What considerations govern the application of sealants? Give indications, contraindications and treatment alternatives. (*TOP self-assessment, p246*)
 * **Short Notes (5 Marks each):** (a) Indications and contraindications of sealants; (b) Fissure sealant cycle; (c) Pit and fissure treatment alternatives; (d) Patient and tooth selection.
 * **Brief Answers (2 Marks each):** (1) Age ranges for sealing; (2) Simonsen's three groups; (3) Recall interval; (4) Transitional sealant.
@@ -22378,7 +22390,7 @@ Draw a **tree** with five branches (monomer, generation, filler, color, curing),
 * A **low-viscosity hydrophilic bonding layer**, as part of or under the sealant, is recommended for long-term retention.
 * Glass ionomer can be a **transitional sealant**.
 
-**Source conflict kept:** TOP limits sealing by time since eruption (2 and 4 years) and leaves out high-risk Group 3; the AAPD points select by risk and include high-risk surfaces.
+**Answer: choose by caries risk**, not by years since eruption. The books: TOP limits sealing by time since eruption (2 and 4 years) and leaves out high-risk Group 3; the AAPD points select by risk and include high-risk surfaces.
 
 
 #### 5. Pit and Fissure Treatment Alternatives
@@ -22418,7 +22430,7 @@ Sealants for high-risk individuals or groups are part of an overall program: **t
 * Isolation fails: wait **1 to 3 months** *(TPD4 p315)*.
 * Recall: **6 months** for observation or doubtful lesions, **12 months** at most after a sound seal *(TPD4 p315-316, p323)*.
 * **Catch question:** can you seal over incipient caries? Yes, enamel lesions, to stop progression *(TPD4 p314; AAPD Guideline p5)*. Not dentinal caries *(TPD4 p315)*.
-* **Catch question:** should rampant caries patients be sealed? Simonsen 1983 says no *(TOP p242)*; TPD's AAPD points choose surfaces at high risk *(TPD p284)*. Quote both.
+* **Catch question:** should rampant caries patients be sealed? Simonsen 1983 says no *(TOP p242)*; TPD's AAPD points choose surfaces at high risk *(TPD p284)*. **Answer:** seal sound and early lesions in high-risk children once active cavities are treated.
 
 
 #### 8. Must-Draw Diagram: Selection Flowchart
@@ -22496,7 +22508,7 @@ Draw the **doubtful fissure flowchart**: bite wing radiograph, then no dentin in
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define pit and fissure sealant and discuss the method of its placement. (*TPD4 questionnaire, p324*)
 * **Short Notes (5 Marks each):** (a) Acid etching (*TPD4 p324*); (b) Patterns of etching; (c) Isolation for sealants; (d) Fissurotomy burs.
 * **Brief Answers (2 Marks each):** (1) Etching time for primary and permanent teeth; (2) Functions of resin tags; (3) Zones of etched enamel; (4) Frosted appearance; (5) Role of bonding agent.
@@ -22708,7 +22720,7 @@ Draw a **section of etched enamel** with the 10, 20 and 20 µm zones and resin t
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the critical issues regarding pit and fissure sealant usage.
 * **Short Notes (5 Marks each):** (a) Retention of sealants; (b) Cost-effectiveness of sealants; (c) Estrogenicity issue; (d) Current AAPD/ADA recommendations.
 * **Brief Answers (2 Marks each):** (1) Simonsen's 15-year study; (2) Why are sealants underused? (3) Bisphenol A; (4) GI versus resin retention.
@@ -22914,7 +22926,7 @@ Draw a **bar chart** of complete retention at 1, 2, 3, 5, 7, 10 and 20 years, wi
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define dental plaque and enumerate the methods of plaque control (*TPD4 questionnaire, p344*).
 * **Short Notes (5 Marks each):** (a) Disclosing solutions (*TPD4 questionnaire, p344*); (b) Types of plaque and their disease association; (c) Two-tone disclosing solution.
 * **Brief Answers (2 Marks each):** (1) WHO definition of plaque; (2) Plaque control; (3) Skinner's solution; (4) Uses of disclosing agents; (5) Plak light system.
@@ -23054,7 +23066,7 @@ Draw a **tooth in section** with marginal, supragingival and subgingival plaque 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss dentifrices with their composition, functions and use in children.
 * **Short Notes (5 Marks each):** (a) What is the composition of a dentifrice? (*TPD4 questionnaire, p344*); (b) Therapeutic dentifrices; (c) Toothpaste for the preschool child.
 * **Brief Answers (2 Marks each):** (1) Define dentifrice; (2) Humectants; (3) Detergent in toothpaste; (4) Abrasive versus polishing agent; (5) Binders.
@@ -23187,7 +23199,7 @@ Draw a **toothpaste tube cut into bands** in proportion to the components with o
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the evolution of the toothbrush (*TPD4 questionnaire, p344*) and describe its design.
 * **Short Notes (5 Marks each):** (a) Powered toothbrush (*TPD4 questionnaire, p344*); (b) What are the newer modifications of toothbrush? (*TPD4 questionnaire, p344*); (c) ADA specifications of a toothbrush.
 * **Brief Answers (2 Marks each):** (1) Parts of a toothbrush; (2) Superbrush; (3) Pulsar; (4) Brush head size by age; (5) Sonic versus ultrasonic.
@@ -23388,7 +23400,7 @@ Draw a **manual brush** labelled head, shank and handle with the ADA numbers, **
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain various techniques of toothbrushing with special reference to the technique used in children (*TPD4 questionnaire, p344*).
 * **Short Notes (5 Marks each):** (a) What is Jenkins concept? (*TPD4 questionnaire, p344*); (b) Bass technique; (c) Tongue cleansing.
 * **Brief Answers (2 Marks each):** (1) Best technique for small children; (2) Fones method; (3) Charters method; (4) Difference between Stillman's and modified Stillman's; (5) Why the tongue holds bacteria.
@@ -23527,7 +23539,7 @@ Draw **tooth and gingiva in section** six times with the brush head and an arrow
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are interdental cleaning aids? (*TPD4 questionnaire, p344*) Describe the technique of flossing.
 * **Short Notes (5 Marks each):** (a) Dental floss; (b) Interproximal brushes; (c) Oral irrigation.
 * **Brief Answers (2 Marks each):** (1) ADA types of floss; (2) Precautions in flossing; (3) Stim-U-Dent; (4) End-tufted brush; (5) Contraindications of irrigation.
@@ -23726,7 +23738,7 @@ Draw **two teeth with floss in a C-shape** below the papilla tip, beside an **ai
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify chemotherapeutic plaque control agents and describe chlorhexidine.
 * **Short Notes (5 Marks each):** (a) Write a note on chlorhexidine (*TPD4 questionnaire, p344*); (b) Essential oils; (c) Triclosan.
 * **Brief Answers (2 Marks each):** (1) Substantivity; (2) Side effects of chlorhexidine; (3) Sanguinarine; (4) Prebrushing rinse; (5) Why cetylpyridinium is weaker than chlorhexidine.
@@ -23881,7 +23893,7 @@ Draw a **bacterial cell** with a negative wall, positive chlorhexidine molecules
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the guidelines of home oral hygiene for children from infancy to adolescence? (*TPD4 questionnaire, p344*)
 * **Short Notes (5 Marks each):** (a) Oral hygiene of the infant; (b) Role of the parent in a toddler's plaque control; (c) Prenatal counseling.
 * **Brief Answers (2 Marks each):** (1) When to start cleaning; (2) Knee-to-knee position; (3) Amount of paste for a preschool child; (4) Disclosing agents at school age; (5) Problem in adolescents.
@@ -23901,7 +23913,7 @@ Draw a **bacterial cell** with a negative wall, positive chlorhexidine molecules
 5. Give secure physical support with slow, careful movements.
 6. **Position:** cuddle the infant in one arm, with one of the child's arms slipped around the parent's back; stabilize with one hand and work with the other.
 
-**Source conflict kept:** TOP starts gum pad cleaning **within the first week of birth, twice a day** *(TOP p222)*.
+**Answer:** wipe the gum pads **daily from birth**. TOP starts gum pad cleaning **within the first week of birth, twice a day** *(TOP p222)*.
 
 
 #### 3. The Toddler and Preschool Child
@@ -24005,7 +24017,7 @@ Draw a **crossing chart** of parent's share falling and child's share rising fro
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain plaque control for a differently-abled child (*TPD4 questionnaire, p350*).
 * **Short Notes (5 Marks each):** (a) Explain the guidelines for home care of oral hygiene in differently-abled children (*TPD4 questionnaire, p350*); (b) Levels of caregiver support; (c) Personal oral hygiene program.
 * **Brief Answers (2 Marks each):** (1) Who leads the POH program? (2) Monitoring of the program; (3) Wheelchair position; (4) Beanbag chair; (5) Partial independent toothbrushing.
@@ -24162,7 +24174,7 @@ Draw a **five-step ladder** of caregiver support and **five labelled boxes** for
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the modifications of toothbrush for a differently-abled child? (*TPD4 questionnaire, p350*) Add other oral hygiene aids.
 * **Short Notes (5 Marks each):** (a) Commercially available modified toothbrushes; (b) Dentifrices in the disabled child; (c) Mouthwash and fluoride for the disabled child.
 * **Brief Answers (2 Marks each):** (1) Velcro strapped brush; (2) Collis Curve brush; (3) Vac-U-Brush; (4) Toothette; (5) Why fluoride trays are contraindicated.
@@ -24318,7 +24330,7 @@ Draw **four toothbrushes**: velcro strapped, ball grip, three-headed and long-ha
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the distribution of fluoride in the environment (*TPD4 questionnaire, p374*) and describe the metabolism of fluoride (*TPD4 questionnaire, p374*).
 * **Short Notes (5 Marks each):** (a) Absorption and excretion of fluoride; (b) Sources of fluoride (*TOP self-assessment, p272*); (c) Endemic fluoride areas in India (*TOP p273*).
 * **Brief Answers (2 Marks each):** (1) What is fluoride? (*TOP p272*); (2) Plasma half-life of fluoride (*TOP p272*); (3) Lake Nakuru; (4) Fluoride content of cementum; (5) Best index of fluoride intake.
@@ -24363,7 +24375,7 @@ Enters the air by **volcanic action** and by wind lifting soil and water; return
 | Soil: 500 ppm | Animal feed | Sea water: 15-18 mg | Ground lofty mountains |
 | Volcano | - | Rain water | - |
 
-**Conflict kept:** sea water is 0.8-1.4 mg/L in TPD4 and 15-18 mg in TOP (no volume printed).
+**Answer: about 1 mg/L** (0.8-1.4). The books: sea water is 0.8-1.4 mg/L in TPD4 and 15-18 mg in TOP (no volume printed).
 
 
 #### 4. Fluorosis Belts: India and the World
@@ -24414,7 +24426,7 @@ Mean content in ppm of common Indian foods; Lakdawala and Punekar, 1973 *(TPD4 p
 
 **Tea leaves** hold **82-371 ppm** in the facts file, after Wei et al. 1989 *(TPD4 p351)*.
 
-**Print conflicts kept:** coconut water is "negligible" in the facts file *(p351)* and 0.508 in the table *(p352)*. Tea is 56.640 ppm in the table *(p352)*, but the summary prints "56,640 ppm" for tea leaves *(p373)*; a slip for the decimal point is likely *(extra)*.
+**Answers:** coconut water is low, about 0.5 ppm; tea is **56.64 ppm**. The book: coconut water is "negligible" in the facts file *(p351)* and 0.508 in the table *(p352)*. Tea is 56.640 ppm in the table *(p352)*, but the summary prints "56,640 ppm" for tea leaves *(p373)*; a slip for the decimal point is likely *(extra)*.
 
 
 #### 6. Fluoride Content of Foods: TOP Reference
@@ -24597,7 +24609,7 @@ Draw a flow chart: **intake, stomach (passive diffusion), plasma (half-life 4-10
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give a brief description of the history of fluoride (*TPD4 questionnaire, p374*) with the milestone studies of water fluoridation (*TOP self-assessment, p273*).
 * **Short Notes (5 Marks each):** (a) What is the Shoe Leather Survey? (*TPD4 p374*); (b) Grand Rapids-Muskegon study; (c) Tiel-Culemborg study.
 * **Brief Answers (2 Marks each):** (1) Colorado stains (*TOP p272*); (2) Mottling (*TOP p272*); (3) Who was HV Churchill? (*TOP p272*); (4) McKay and Martin (*TOP p272*); (5) Denti di chiaie.
@@ -24768,7 +24780,7 @@ Draw a **timeline** 1901, 1916, 1931, 1934, 1939, 1945, 1969 with one name on ea
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the mechanism of action of fluoride (*TPD4 questionnaire, p374*).
 * **Short Notes (5 Marks each):** (a) Void theory; (b) Structure of hydroxyapatite; (c) How does fluoride bring about remineralization of incipient caries? (*TOP self-assessment, p272*); (d) Role of low fluoride.
 * **Brief Answers (2 Marks each):** (1) Antienzymatic action of topical fluoride (*TOP p272*); (2) Unit cell; (3) White spot; (4) Why HF enters bacteria; (5) Fluorapatite versus hydroxyapatite.
@@ -24943,7 +24955,7 @@ Draw the **calcium triangle column** with hydroxyl off the plane and a void, bes
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write a note on water fluoridation (*TPD4 questionnaire, p374*). Add its history, compounds, equipment, optimum level, advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Discuss school water fluoridation (*TPD4 p374*); (b) What is the Galagan and Vermillion formula? (*TPD4 p374*); (c) Why is water fluoridation not effective in India? (*TOP self-assessment, p273*).
 * **Brief Answers (2 Marks each):** (1) Define fluoridation and defluoridation (*TOP p273*); (2) Optimum level of fluoride (*TOP p273*); (3) Halo effect; (4) Venturi system; (5) Saturator system.
@@ -25126,7 +25138,7 @@ Draw a **thermometer scale** with the three Richards bands, the **formula box**,
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Name the modes of administration of fluorides (*TOP self-assessment, p272*). Discuss systemic fluorides other than water fluoridation.
 * **Short Notes (5 Marks each):** (a) Why is salt fluoridation a viable method? (*TOP p273*); (b) Milk fluoridation and its feasibility in India; (c) Dietary fluoride supplement schedule; (d) Prenatal fluoride.
 * **Brief Answers (2 Marks each):** (1) Who introduced milk and salt fluoridation? (*TOP p273*); (2) Fluoride drops (*TOP p273*); (3) Fluoride tablets (*TOP p273*); (4) Daily dose of fluoride tablets (*TOP p273*).
@@ -25204,8 +25216,8 @@ Domestic salt is **second only to drinking water** as a vehicle *(TPD4 p359)*.
 
 *Source: TPD4 p360; the same table is in the AAPD Guideline (Fluoride Therapy p2).*
 
-**Conflict kept:** TOP Table 6.16 (revised 1999, *p260*) prints **None** in the 0.3-0.6 ppm column at **every** age.
-**Conflict kept:** TPD4 text says the American Academy of Pediatrics allows supplements from **2 weeks after birth** to 16 years *(p360)*; the schedule beside it gives none before 6 months.
+**Answer: 0.25 mg at 3-6 years and 0.50 mg at 6-16 years** in this column, as in TPD4. TOP Table 6.16 (revised 1999, *p260*) prints **None** in the 0.3-0.6 ppm column at **every** age.
+**Answer: start at 6 months.** TPD4 text says the American Academy of Pediatrics allows supplements from **2 weeks after birth** to 16 years *(p360)*; the schedule beside it gives none before 6 months.
 
 ### Rules
 * No more than **1 mg** a day from supplements and water together *(TPD4 p360)*. **Ripa:** full or half strength by age and water fluoride *(TPD4 p360)*.
@@ -25300,7 +25312,7 @@ Draw a **tree** of systemic and topical modes and beside it a **step chart** of 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are topical fluorides? Write a note on Knutson's technique (*TPD4 questionnaire, p374*). Compare NaF, SnF2 and APF.
 * **Short Notes (5 Marks each):** (a) APF (*TPD4 p374*); (b) Choking off mechanism (*TPD4 p374; TOP self-assessment, p272*); (c) Technique of stannous fluoride application (*TOP p272*); (d) APF gel versus solution (*TOP p272*).
 * **Brief Answers (2 Marks each):** (1) Preparation of 2 percent NaF (*TOP p272*); (2) DCPD (*TOP p272*); (3) Thixotropic property (*TOP p272*); (4) Products of SnF2 application (*TOP p272*); (5) Frequency of 8 percent SnF2 (*TOP p272*).
@@ -25419,7 +25431,7 @@ TOP seats upper and lower trays **together** and has the patient bite down tight
 | **Solution** *(TOP p264)* | Uptake much faster than NaF, **50 percent more effective**; cheap; stable in an **opaque plastic** bottle | Wet for 4 minutes; acidic, sour and bitter, needs suction |
 | **Gel** *(TOP p264)* | Flavored; constant contact, no reapplication; can be self-applied; thixotropic; more caries reduction than solution | Irritates inflamed gingiva and open lesions: **restore carious teeth first** |
 
-**Print conflict kept:** taste is acceptable *(TPD4 p363)* yet sour and bitter *(TPD4 p362; TOP p264)*.
+**Answer:** the plain solution is acidic and sour; flavored gels taste acceptable. The books: taste is acceptable *(TPD4 p363)* yet sour and bitter *(TPD4 p362; TOP p264)*.
 
 
 #### 6. AAPD Guideline on Professional Topical Fluoride
@@ -25519,7 +25531,7 @@ Draw three columns for **NaF, SnF2 and APF** with strength, pH, visits, reaction
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are fluoride varnishes? (*TPD4 questionnaire, p374*) Describe their composition, technique, mechanism and safety.
 * **Short Notes (5 Marks each):** (a) Technique of application of Duraphat, Fluor Protector and Bifluoride 12 (*TOP self-assessment, p272*); (b) Advantages of varnish (*TOP p272*); (c) Silver diamine fluoride; (d) Iontophoresis.
 * **Brief Answers (2 Marks each):** (1) Commonly used varnishes (*TOP p272*); (2) Composition of varnishes (*TOP p272*); (3) Fluoride foam; (4) Fluoride in amalgam; (5) Epoxylite 9070.
@@ -25750,7 +25762,7 @@ Draw a **fluoride ladder** in ppm (Fluor Protector 7000, NaF 9200, APF 12,300, S
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe self-applied topical fluorides. What are the recent advancements in intraoral fluoride? (*TPD4 questionnaire, p374*)
 * **Short Notes (5 Marks each):** (a) Mechanism of action of sodium monofluorophosphate (*TOP self-assessment, p272*); (b) Recommendations for fluoride tooth paste in children (*TOP p272*); (c) Slow-release fluoride devices; (d) Fluoride mouth rinses (*TOP p272*).
 * **Brief Answers (2 Marks each):** (1) Copolymer membrane device; (2) Eudragit RS100; (3) Fluoride floss; (4) Pea-sized paste.
@@ -25795,7 +25807,7 @@ ADA-accepted pastes: **1,000 to 1,500 ppm**, NaF or MFP, none with SnF2 *(TOP p2
 
 Twice daily, **supervised**, starting with the **first tooth**; keep rinsing to a minimum.
 
-**Conflict kept:** the textbooks withhold fluoride paste below 4 years; the newer AAPD Guideline starts it at the first tooth, in a tiny amount. In a viva, give the textbook table first and then the current guideline.
+**Answer: start at the first tooth with a smear**, then a pea size from 3 years. The textbooks withhold fluoride paste below 4 years; the newer AAPD Guideline starts it at the first tooth, in a tiny amount.
 
 ### Precautions
 * Supervise preschool children; pea size up to **6 years** *(TOP p266)*.
@@ -25940,7 +25952,7 @@ Draw a toothbrush with **smear** and **pea** amounts, then the three devices wit
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** (a) Discuss acute toxicity with its clinical features and management (*TPD4 questionnaire, p374*); (b) Explain dental fluorosis (*TPD4 p374*).
 * **Short Notes (5 Marks each):** (a) Fluorosis indices (*TPD4 p374*); (b) Emergency treatment of acute fluoride toxicity (*TOP self-assessment, p273*); (c) Skeletal fluorosis.
 * **Brief Answers (2 Marks each):** (1) CLD and STD (*TOP p273*); (2) Probably toxic dose; (3) Two types of fluoride toxicity (*TOP p273*); (4) Snow cap phenomenon; (5) Echinocytes.
@@ -25967,7 +25979,7 @@ Draw a toothbrush with **smear** and **pea** amounts, then the three devices wit
 | **Toxic** | **16-32 mg** | AAPD: **probably toxic dose 5 mg/kg** *(Fluoride Therapy p4)* |
 | **Lethal** | **32-64 mg** | TOP: **certainly lethal dose** 32-64 mg F/kg, or **5-10 g NaF** *(p270)*; text gives 35-70 mg F/kg, 1.0-2.0 g NaF for a 15 kg child *(p268)*. AAPD: **15 mg/kg** likely fatal for a small child |
 
-**Conflict kept:** the TPD4 "safe" range is above the AAPD probably toxic dose. TPD4 itself starts hospital care at **5 mg/kg** *(p367)*. In an emergency, act on 5 mg/kg.
+**Answer: act on 5 mg/kg**, the probably toxic dose. The TPD4 "safe" range is above the AAPD probably toxic dose. TPD4 itself starts hospital care at **5 mg/kg** *(p367)*.
 
 ### CLD and STD by age (Table 6.23b) *(TOP p270; read from page image)*
 | Age (years) | Weight (lb) | CLD (mg) | STD (mg) |
@@ -26221,7 +26233,7 @@ Draw **six incisors** graded by Dean's index from 0 to 4, and below them a **thr
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss defluoridation with special reference to the Nalgonda technique (*TPD4 questionnaire, p374*).
 * **Short Notes (5 Marks each):** (a) Nalgonda technique (*TOP self-assessment, p273*); (b) Anion and cation exchange resins (*TOP p273*); (c) Bone char; (d) Prasanti technology.
 * **Brief Answers (2 Marks each):** (1) Define defluoridation (*TOP p273*); (2) Name the defluoridation methods (*TOP p273*); (3) Defluoron-2; (4) Role of bleaching powder; (5) Two bucket technique.
@@ -26399,7 +26411,7 @@ Draw a **20-25 L bucket** with a tap 3-5 cm above the base, sediment below and c
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss newer methods of caries prevention.
 * **Short Notes (5 Marks each):** (a) Caries vaccine: routes of administration; (b) Passive immunization; (c) Replacement therapy; (d) Chewing gums in caries prevention.
 * **Brief Answers (2 Marks each):** (1) Define vaccine; (2) Self assembling polypeptides; (3) Microdentistry; (4) Teledentistry; (5) Transgenic plants.
@@ -26559,7 +26571,7 @@ Draw **three columns** (microorganism, tooth, diet) with the methods under each,
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Mechanism of action of silver diamine fluoride (*TPD4 questionnaire, p1054*). Add its history and chemistry.
 * **Short Notes (5 Marks each):** (a) Silver diamine fluoride (*TPD4 questionnaire, p1054*); (b) History of silver compounds in dentistry; (c) Ohaguro.
 * **Brief Answers (2 Marks each):** (1) Zombie effect; (2) Diamine or diammine?; (3) Why does the lesion turn black?; (4) Saforide; (5) Breakthrough therapy.
@@ -26744,7 +26756,7 @@ Draw a **cavitated lesion** with a drop of SDF and three arrows: **silver ions**
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Indications and contraindications of SDF (*TPD4 questionnaire, p1054*). Describe its application.
 * **Short Notes (5 Marks each):** (a) Medical management of dental caries (*TPD4 questionnaire, p1054*); (b) SMART technique; (c) Minimal intervention dentistry (*TPD4 questionnaire, p1054*; full answer in the Chapter 46 topic).
 * **Brief Answers (2 Marks each):** (1) Expand SMART; (2) Three contraindications of SDF; (3) How often is SDF applied?; (4) Two products and their strength; (5) Advantages of SDF.
@@ -26914,7 +26926,7 @@ Draw a **yes or no ladder** (silver allergy, open lesion, irreversible pulpitis)
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify oral habits (*TPD4 questionnaire, p397*). Add a note on the interplay of habits.
 * **Short Notes (5 Marks each):** (a) Compulsive and noncompulsive habits; (b) Meaningful and empty habits; (c) Development of a habit.
 * **Brief Answers (2 Marks each):** (1) Define a habit (*TOP self-assessment, p466*); (2) Useful habits; (3) Secondary habit with an example; (4) Retained and cultivated habits; (5) Difference between instinct and habit.
@@ -26973,7 +26985,7 @@ Draw a **yes or no ladder** (silver allergy, open lesion, irreversible pulpitis)
 | | **Noncompulsive** | Children undergo continuing behavior modification, release undesirable habits and form new, socially accepted ones *(TPD4 p380)* |
 | | **Primary and secondary** | Secondary habit is due to a supplemental problem: a large tongue causes tongue thrusting *(TPD4 p380; attributed to Finn in TOP p435)* |
 
-**Conflict:** TPD4 puts sucking and biting habits both under *pressure* habits; TOP's table lists (a) pressure and non-pressure habits and (b) biting habits as a separate group *(TOP p435)*.
+**Answer:** pressure habits include sucking and lip or nail biting; mouth breathing is the nonpressure habit. The books: TPD4 puts sucking and biting habits both under *pressure* habits; TOP's table lists (a) pressure and non-pressure habits and (b) biting habits as a separate group *(TOP p435)*.
 
 
 #### 6. Other Groupings
@@ -27100,7 +27112,7 @@ Draw **thumb sucking**, **tongue thrusting** and **mouth breathing** as three bo
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features and management of thumb sucking habit (*TPD4 questionnaire, p397*).
 * **Short Notes (5 Marks each):** (a) Theories of etiology of thumb sucking (*TOP self-assessment, p466*); (b) Dentofacial changes in thumb sucking; (c) Subtelny's classification; (d) Classification of non-nutritive sucking habits.
 * **Brief Answers (2 Marks each):** (1) Dishpan thumb; (2) Sucking reflex; (3) Rooting reflex; (4) Oral drive theory; (5) Why does the maxillary arch become V-shaped?
@@ -27263,7 +27275,7 @@ Draw **thumb sucking**, **tongue thrusting** and **mouth breathing** as three bo
 | **Tongue** | Tongue thrust, lower tongue position *(both)*; lip to tongue resting position *(TOP)* |
 | **Other (TOP)** | Psychologic risk, poisoning, deformed digits, speech defects, especially **lisping** |
 
-* **Conflict:** the TOP table says mandibular incisors are **proclined**, but TOP's own text *(p441-442)* and TPD4 *(p383)* say **retroclined**. Answer retroclined and mention the table.
+* **Answer: retroclined.** The TOP table says mandibular incisors are **proclined**, but TOP's own text *(p441-442)* and TPD4 *(p383)* say **retroclined**.
 * **Print point:** the TOP table title says "prolonged **nutritive** sucking habits"; the section is about non-nutritive sucking.
 
 
@@ -27355,7 +27367,7 @@ Draw a **side view** with the thumb pushing upper incisors labially and lower in
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the prevention and management of thumb sucking in a 6 year old child.
 * **Short Notes (5 Marks each):** (a) Blue grass appliance; (b) Dunlop's beta hypothesis; (c) Three alarm system, previous and revised; (d) Pacifier habit; (e) Reminder therapy.
 * **Brief Answers (2 Marks each):** (1) Hay rakes; (2) Thumb-home concept; (3) Thermoplastic thumb post; (4) Nipple confusion; (5) Safety issues of pacifiers; (6) RURS' elbow guard.
@@ -27618,7 +27630,7 @@ Draw the palatal view of a **fixed crib**, a **hay rake**, a **blue grass roller
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify tongue thrusting and explain its clinical features (*TPD4 questionnaire, p397*). Add a note on diagnosis.
 * **Short Notes (5 Marks each):** (a) Types of tongue thrusting (*TOP self-assessment, p466*); (b) Simple and complex tongue thrust; (c) Moyers' classification of swallowing; (d) Infantile and mature swallow.
 * **Brief Answers (2 Marks each):** (1) Define tongue thrust; (2) Functional tongue thrust; (3) Temporalis test; (4) Speech sounds affected; (5) Retained infantile swallow.
@@ -27735,7 +27747,7 @@ Depend on **intensity, duration, frequency and type** *(TOP Reference, p448)*.
 
 * **Lateral tongue thrust:** posterior open bite with the tongue thrusting laterally *(TOP p449)*.
 * **Proffit and Mason:** tongue thrust may **sustain** an open bite rather than create one *(TPD4 p390)*.
-* **Conflict:** in complex thrust TPD4 describes **marked** lip and facial contraction *(p389)*; TOP prints "absence of contraction of lip and muscle and teeth contact in occlusion" *(p449)*.
+* **Answer:** complex thrust shows **marked lip and facial contraction with the teeth apart**. The books: in complex thrust TPD4 describes **marked** lip and facial contraction *(p389)*; TOP prints "absence of contraction of lip and muscle and teeth contact in occlusion" *(p449)*.
 
 
 #### 9. Diagnosis
@@ -27846,7 +27858,7 @@ Draw two **side views** of a swallow: simple (molars in contact, sharp-edged ope
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the management of tongue thrusting.
 * **Short Notes (5 Marks each):** (a) Management of tongue thrusting habit by exercise (*TPD4 questionnaire, p397*); (b) Tongue crib; (c) Galella habit appliance; (d) Preorthodontic trainer.
 * **Brief Answers (2 Marks each):** (1) What is a 4S exercise (*TOP self-assessment, p466*)?; (2) Subconscious therapy; (3) Button pull exercise; (4) When is no treatment needed?; (5) Nance palatal arch in tongue thrust.
@@ -28020,7 +28032,7 @@ Draw the four frames of the **4S exercise** and a side view of a **tongue crib**
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the diagnostic tests and clinical features of mouth breathers (*TPD4 questionnaire, p397*)? Outline the management.
 * **Short Notes (5 Marks each):** (a) Clinical tests for the mouth breathing habit (*TOP self-assessment, p466*); (b) Adenoid facies; (c) Oral screen; (d) Lip exercises.
 * **Brief Answers (2 Marks each):** (1) Classification by Finn; (2) Butterfly test; (3) Pigeon chest; (4) Mouth breathing gingivitis; (5) Inductive plethysmography.
@@ -28101,7 +28113,7 @@ Draw the four frames of the **4S exercise** and a side view of a **tongue crib**
 * **TPD4 Reference (p393):** protrusion of maxillary and mandibular incisors; mandible hangs open; more **caries**; tenacious mucus and plaque; **chronic keratinized marginal gingivitis**.
 * **TOP Reference (p454):** posterior crossbite; narrow cranial width; **rolled gingival margin** and **enlarged interdental papilla** in the anterior maxilla; heavy plaque; interproximal bone loss and deep pockets.
 * **Other (TOP p454):** **otitis media**; dull smell and loss of taste; palatoglossus active in nose breathers, levator palatini activity lower.
-* **Conflict on incisors:** TPD4 says **protruded**. TOP says upper and lower incisors are **retroclined**, then adds that there may be **flaring**.
+* **Answer:** the usual finding is **proclined upper incisors** with short, incompetent lips. The books: TPD4 says **protruded**. TOP says upper and lower incisors are **retroclined**, then adds that there may be **flaring**.
 
 
 #### 8. Diagnosis: History and Examination
@@ -28264,7 +28276,7 @@ Draw a **long face** with labelled features and small panels of the **mirror**, 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define bruxism. Discuss its etiology, clinical features and treatment in children.
 * **Short Notes (5 Marks each):** (a) What is bruxism (*TPD4 questionnaire, p397*)?; (b) Etiology of bruxism; (c) Splints in bruxism.
 * **Brief Answers (2 Marks each):** (1) Diurnal and nocturnal bruxism; (2) Magnesium and bruxism; (3) Biofeedback; (4) Olkinuora's groups; (5) TMJ appliance.
@@ -28418,7 +28430,7 @@ Draw a **central grinding force** with arrows to **teeth, periodontium, muscles,
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Self-injurious habits (*TPD4 questionnaire, p397; TOP self-assessment, p466*); (b) Lip biting habit; (c) Lip bumper; (d) Nail biting; (e) Mentalis habit.
 * **Brief Answers (2 Marks each):** (1) Lip trap; (2) Frenum thrusting; (3) Bobby pin opening; (4) Cheek biting; (5) Lesch-Nyhan disease and oral habits.
 
@@ -28609,7 +28621,7 @@ Draw a side view of the **lip trapped** behind the upper incisors, then the same
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain lateral cephalometric assessment (*TPD4 questionnaire, p410*). Describe the technique, landmarks, planes and one analysis.
 * **Short Notes (5 Marks each):** (a) Technique of lateral cephalometry; (b) History of cephalometrics; (c) Landmark-based versus boundary outline techniques.
 * **Brief Answers (2 Marks each):** (1) Aim of cephalometrics; (2) Who is the pioneer of cephalometrics?; (3) Position of the Frankfort plane during exposure; (4) Limitations of cephalometry; (5) What is EDMA?
@@ -28768,7 +28780,7 @@ Draw the X-ray source, the head with **ear rods** and **nasal piece**, the **Fra
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the landmarks and reference planes used in lateral cephalometrics.
 * **Short Notes (5 Marks each):** (a) What are lateral reference points? (*TPD4 questionnaire, p410*); (b) Reference planes; (c) Frontal and soft tissue reference points.
 * **Brief Answers (2 Marks each):** (1) Point A and point B; (2) Frankfort horizontal plane; (3) Gonion; (4) Facial axis; (5) E-plane.
@@ -28847,7 +28859,7 @@ Draw the X-ray source, the head with **ear rods** and **nasal piece**, the **Fra
 | **Pterygoid vertical (PTV) plane** | Line perpendicular to FH plane through Pt point | Vertical reference |
 | **Sella-Nasion (SN) plane** | From Sella (S) to Nasion (N) | Cranial base; Steiner |
 
-**Conflict inside the book (facial plane):** the list defines it as a line through nasion **perpendicular to FH** *(p403)*. Under Downs analysis the facial plane is **N-Pog** *(p403)*. If it were always perpendicular, the facial angle would always be 90 degrees, so use N-Pog for Downs.
+**Answer: the facial plane is N-Pog.** The list defines it as a line through nasion **perpendicular to FH** *(p403)*. Under Downs analysis the facial plane is **N-Pog** *(p403)*. If it were always perpendicular, the facial angle would always be 90 degrees, so use N-Pog for Downs.
 
 **Count:** the chapter states 12 reference planes *(p410)*; its list names the 11 above, and the S-line of Steiner is described separately *(p408)*.
 
@@ -28931,7 +28943,7 @@ Draw a lateral tracing with **S, N, Po, Or, Ba, ANS, PNS, A, B, Pog, Gn, Me and 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is Down's analysis? (*TPD4 questionnaire, p410*). Describe its skeletal and dental parameters with their normal values.
 * **Short Notes (5 Marks each):** (a) Skeletal parameters of Downs analysis; (b) Dental parameters of Downs analysis; (c) Y-axis.
 * **Brief Answers (2 Marks each):** (1) Facial angle; (2) Angle of convexity; (3) A-B plane angle; (4) Interincisal angle; (5) Cant of the occlusal plane.
@@ -28995,7 +29007,7 @@ All values in degrees.
 | 1 to mandibular plane | -8.5 | +7 | +1.4 |
 | 1 to A-P plane | -1 mm | +5 mm | +2.7 mm |
 
-**Conflicts between text and table**
+**Answers to give: facial angle 87.8, Y-axis 59.4, upper incisor to A-Pog minus 1 to 5 mm**
 
 * **Facial angle:** 87.8 in the text *(p403)*, 87.0 in the table *(p406)*. `OAS Reference`, used in the Orthodontics portal, gives 87.8 (p169); write 87.8.
 * **Y-axis:** 59 in the text *(p405)*, 59.4 in the table *(p406)*.
@@ -29082,7 +29094,7 @@ Draw a lateral tracing with the **FH plane, N-Pog, N-A, A-Pog, mandibular plane 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain Steiner's analysis (*TPD4 questionnaire, p410*).
 * **Short Notes (5 Marks each):** (a) SNA and SNB angle (*TPD4 questionnaire, p410*); (b) Write a note on soft tissue assessment (*TPD4 questionnaire, p410*); (c) Tweed triangle; (d) Wits appraisal.
 * **Brief Answers (2 Marks each):** (1) ANB angle; (2) S-line; (3) FMA, IMPA and FMIA; (4) When is ANB unreliable?
@@ -29154,7 +29166,7 @@ All values in degrees. **Steiner's occlusal plane:** a line through the occlusal
 | Occlusal plane to S-N | **14** degrees |
 | GoGn to S-N | 32 degrees |
 
-**Conflicts between text and table:** interincisal **130** in the text, **131** in the table *(both p408)*; occlusal plane **14.5** in the text *(p407)*, **14** in the table *(p408)*. In this table Po stands for the chin point, pogonion *(extra: the book does not expand it here)*.
+**Answers to give: interincisal 131, occlusal plane 14.** The book: interincisal **130** in the text, **131** in the table *(both p408)*; occlusal plane **14.5** in the text *(p407)*, **14** in the table *(p408)*. In this table Po stands for the chin point, pogonion *(extra: the book does not expand it here)*.
 
 
 #### 6. Tweed Analysis
@@ -29274,7 +29286,7 @@ Draw three sketches: **(1)** S, N, A and B with SNA 82, SNB 80 and ANB 2; **(2)*
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the important steps in early diagnosis of incipient malocclusion problems? (*TOP self-assessment, p387*)
 * **Short Notes (5 Marks each):** (a) Types of incipient malocclusion; (b) Tests for mouth breathing; (c) Differential diagnosis of swallowing types; (d) Rationale of incipient malocclusion (*TOP self-assessment, p387*).
 * **Brief Answers (2 Marks each):** (1) What does the word incipient indicate? (*TOP p387*); (2) Different facial forms (*TOP p387*); (3) Nasolabial angle; (4) Butterfly test; (5) Speech sounds that indicate dental problems.
@@ -29492,7 +29504,7 @@ Draw three profiles, **straight, convex and concave**, with points A and B, and 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** List out the various anomalies in predentate, primary dentition and mixed dentition (*TOP self-assessment, p387*).
 * **Short Notes (5 Marks each):** (a) What is retained infantile swallow and what will happen if it is not checked on time? (*TOP p387*); (b) What is ectopic eruption and how does it lead to malocclusion? (*TOP p387*); (c) Terminal planes and developing occlusion; (d) Factors influencing mesial and distal drift.
 * **Brief Answers (2 Marks each):** (1) Leighton's prediction; (2) Ankylosed primary molar; (3) Hypophosphatasia; (4) Effects of orotracheal intubation.
@@ -29561,7 +29573,7 @@ Draw three profiles, **straight, convex and concave**, with points A and B, and 
 | **3 to 6 mm** | 2 in 10 |
 | **Over 6 mm** | None |
 
-* A primary dentition without spacing gives crowding in almost **40 percent** *(p382)*. **Conflict on the same page:** Leighton's table gives 7 in 10 for no spaces.
+* A primary dentition without spacing gives crowding in almost **40 percent** *(p382)*. **Answer: about 7 in 10** by Leighton's table, the figure usually quoted.
 * Primate and developmental spaces do not guarantee freedom from crowding but usually alleviate some.
 * True crowding in the primary dentition is rare, and almost always means a crowded permanent dentition.
 * Crowding of isolated teeth may indicate a **sucking habit**: finger pressure tips lower anteriors lingually.
@@ -29746,7 +29758,7 @@ Draw the second primary molars in **mesial step, flush terminal plane and distal
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define preventive orthodontics and enumerate the procedures involved (*TPD4 questionnaire, p423*).
 * **Short Notes (5 Marks each):** (a) Explain postnatal dental education for parents (*TPD4 p423*); (b) Explain the consequences of premature loss of deciduous teeth (*TPD4 p423*); (c) Management of a deeply locked first permanent molar.
 * **Brief Answers (2 Marks each):** (1) Enumerate the factors affecting planning for space maintainers (*TPD4 p423*); (2) Milwaukee brace; (3) Occlusal equilibration; (4) Ankylosis; (5) Physiologic nipple.
@@ -29957,7 +29969,7 @@ Draw the first permanent molar caught under the **distal bulge** of the deciduou
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define interceptive orthodontics and explain its components (*TPD4 questionnaire, p423*).
 * **Short Notes (5 Marks each):** (a) Explain common exercises for orofacial musculature (*TPD4 p423*); (b) Rationale for interceptive orthodontics (*TOP self-assessment, p433*); (c) Reasons for early intervention.
 * **Brief Answers (2 Marks each):** (1) Button pull exercise; (2) One elastic swallow; (3) Interception of Class III; (4) Contraindications to early intervention.
@@ -30042,9 +30054,9 @@ Carpezza (1997) calls it **supervised neglect** if incipient malocclusions are n
 
 * **History:** Kjellgren (1929, Sweden) coined the term; Nance (1940) "Planned progressive extraction", the Father; Rudolf Hotz (1970, Switzerland) "Active supervision of teeth by extraction".
 * **Indications:** Class I with skeletal and muscular harmony; arch length deficiency; growth not enough to overcome the discrepancy; straight profile and pleasing appearance.
-* **Methods:** Dewel **CD4**; Tweed **D4C**; Nance **D4C**.
+* **Methods:** Dewel **CD4**; Tweed **DC4** (printed D4C here); Nance **D4C**.
 
-**Conflict inside TPD4:** this chapter gives Tweed as **D4C** *(p418)*, the same as Nance. Chapter 36 gives Tweed as **D-C-4**, the canine being removed with the premolar *(p487)*. Use Chapter 36 and mention both. Hotz's phrase is also different: "Guidance of eruption" in Chapter 36 *(p484-485)*.
+**Answer: Dewel CD4, Tweed DC4, Nance D4C.** The book: this chapter gives Tweed as **D4C** *(p418)*, the same as Nance. Chapter 36 gives Tweed as **D-C-4**, the canine being removed with the premolar *(p487)*. Hotz's phrase is also different: "Guidance of eruption" in Chapter 36 *(p484-485)*.
 
 
 #### 6. Control of Habits and Space Regaining
@@ -30172,7 +30184,7 @@ Draw a flowchart from **developing malocclusion** to the seven interceptive proc
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the management of crowding in the mixed dentition.
 * **Short Notes (5 Marks each):** (a) Space regainer (*TOP self-assessment, p433*); (b) Mixed dentition analysis (*TOP p433*); (c) Disking of primary teeth; (d) Lip bumper.
 * **Brief Answers (2 Marks each):** (1) Incisor liability; (2) Sling shot regainer; (3) Split saddle regainer; (4) Hagberg's intercanine prediction.
@@ -30208,7 +30220,7 @@ Draw a flowchart from **developing malocclusion** to the seven interceptive proc
 | **Lip bumper (plumper)** | Heavy labial arch wire with an anterior acrylic flange that does not touch the lower anteriors; **relieves lip pressure**. Distalizes molars, usually bilaterally, by **loops** before the buccal tube or a **coil spring**; can be unilateral |
 | **Anterior regainer (Bayardo, 1986)** | Direct bonding: labial tubes on the lateral incisors, **0.014 inch** round wire inside an open coil spring |
 
-**Conflicts with TPD4 (Chapter 35):** in Bayardo's regainer TPD4 bonds the tubes to the **left central and right lateral** incisors *(TPD4 p481)*; TOP says the **lateral incisors** *(TOP p415)*. For the open coil, TOP and TPD4 *(p478)* both allow 2 to 3 mm; for Gerber, TOP and the 3rd edition *(TPD p446)* give 1 to 2 mm plus the space needed.
+**How the books compare (TPD4 Chapter 35):** in Bayardo's regainer TPD4 bonds the tubes to the **left central and right lateral** incisors *(TPD4 p481)*; TOP says the **lateral incisors** *(TOP p415)*. For the open coil, TOP and TPD4 *(p478)* both allow 2 to 3 mm; for Gerber, TOP and the 3rd edition *(TPD p446)* give 1 to 2 mm plus the space needed.
 
 
 #### 4. Removable Space Regainers
@@ -30332,7 +30344,7 @@ Draw a scale of crowding: **under 2 mm observe, up to 3 to 4 mm disk, 4 to 9 mm 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify crossbite. Discuss the management of developing crossbite (*TOP self-assessment, p433*).
 * **Short Notes (5 Marks each):** (a) What are the treatment options for anterior tooth crossbite? (*TPD4 questionnaire, p423*); (b) Catalan's appliance; (c) Posterior crossbite.
 * **Brief Answers (2 Marks each):** (1) Tongue blade therapy; (2) Functional anterior crossbite; (3) Reverse stainless steel crown; (4) W-arch; (5) 2 x 4 appliance.
@@ -30527,7 +30539,7 @@ Draw side views of an incisor in crossbite with a **tongue blade at 45 degrees**
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the etiology and management of maxillary midline diastema.
 * **Short Notes (5 Marks each):** (a) Describe the procedure of frenectomy (*TPD4 questionnaire, p423*); (b) Ugly duckling stage; (c) Appliances for closing a diastema.
 * **Brief Answers (2 Marks each):** (1) Define diastema; (2) When is frenectomy done?; (3) Retention after diastema closure; (4) Split labial bow.
@@ -30661,7 +30673,7 @@ Draw the central incisors with a **low frenum** and a gap, then the same teeth t
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define myofunctional appliance and give its classification (*TPD4 questionnaire, p434*). Add the mode of action, advantages and limitations.
 * **Short Notes (5 Marks each):** (a) Effects of functional appliances on the dentoskeletal complex; (b) Limitations of functional appliances; (c) When to treat.
 * **Brief Answers (2 Marks each):** (1) Tissue-borne appliance; (2) Myotonic versus myodynamic; (3) Construction bite; (4) Hybrid appliance; (5) Who studied dolphin tail fins?
@@ -30702,7 +30714,7 @@ They are primarily **orthopedic** tools acting on the condylar and sutural areas
 | **Tissue-borne passive** | Mostly in the **vestibule**; **little or no contact** with the dentition | **Oral screen** |
 | **Tissue-borne active** | Mostly in the vestibule; **significant contact** with the dentition | **Functional regulator of Frankel**; functional orthopedic magnetic appliances (**FOMA**) |
 
-**Conflict (Frankel):** tissue-borne **active** in the text *(TPD4 p424)*, but tissue-borne **passive** in Points to Remember *(TPD4 p434)*. The 3rd edition has only one tissue-borne group, little or no contact, with Frankel as its example *(TPD Reference, p397)*.
+**Answer: Frankel is tissue-borne and passive.** The books: tissue-borne **active** in the text *(TPD4 p424)*, but tissue-borne **passive** in Points to Remember *(TPD4 p434)*. The 3rd edition has only one tissue-borne group, little or no contact, with Frankel as its example *(TPD Reference, p397)*.
 
 **2. Tom Graber classification** *(TPD4 p425)*
 
@@ -30788,7 +30800,7 @@ They are primarily **orthopedic** tools acting on the condylar and sutural areas
 | Fixed therapy may be needed to finish | Two-stage treatment may add **up to 18 months** |
 | | May interfere with speech; needs laboratory resources; high cost |
 
-**Conflict (cost):** TOP lists **high cost** *(p433)*; TPD4 calls the activator **economical** *(p427)*.
+**Answer:** the activator is **economical** compared with fixed treatment. The books: TOP lists **high cost** *(p433)*; TPD4 calls the activator **economical** *(p427)*.
 
 
 #### 8. High-Yield Viva Pearls & Rapid Review
@@ -30873,7 +30885,7 @@ Draw a tree: **tooth-borne passive and active, tissue-borne passive and active**
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Write a note on vestibular screen (*TPD4 questionnaire, p434*); (b) What are the uses of lip bumper? (*TPD4 p434*); (c) Fabrication of the vestibular screen.
 * **Brief Answers (2 Marks each):** (1) Modifications of the vestibular screen; (2) Denholtz appliance; (3) Why is there no holding ring?; (4) Pre-orthodontic trainer.
 
@@ -31016,7 +31028,7 @@ Draw a side view of the **vestibular screen** between the lips and incisors, tou
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the indications, contraindications, mode of action and modifications of activator (*TPD4 questionnaire, p434*).
 * **Short Notes (5 Marks each):** (a) Construction bite; (b) Modifications of the activator; (c) Trimming of the activator.
 * **Brief Answers (2 Marks each):** (1) Monobloc; (2) Why the name activator?; (3) Wunderer's modification; (4) Wear time.
@@ -31032,7 +31044,7 @@ Draw a side view of the **vestibular screen** between the lips and incisors, tou
 * **Viggo Andresen (1908):** a modified Kinsley plate, with vertical extensions on the lingual surfaces of the mandibular teeth, as a **retainer for his daughter** over the summer vacation after fixed treatment of a distoocclusion. The bite kept improving: "biomechanical working retainer".
 * **Andresen and Karl Haupl** (University of Oslo) called it the **activator**, for its ability to activate muscle forces.
 
-**Conflict (dates):** TPD4 gives Andresen **1908** *(p426)*. TOP says Robin designed the monobloc in **1902**, Andresen modified it in **1936**, and it was termed activator in **1957** *(TOP Reference, p429)*.
+**Answer:** Robin's monobloc **1902**, Andresen's activator **1908**, popularized with Haupl in **1936**. The books: TPD4 gives Andresen **1908** *(p426)*. TOP says Robin designed the monobloc in **1902**, Andresen modified it in **1936**, and it was termed activator in **1957** *(TOP Reference, p429)*.
 
 
 #### 3. Mode of Action
@@ -31185,7 +31197,7 @@ Draw a side view with the **acrylic block** between the jaws and the **upper lab
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is Frankel appliance and what are its various types? (*TPD4 questionnaire, p434*)
 * **Short Notes (5 Marks each):** (a) Mode of action of the Frankel appliance; (b) Types of function regulator.
 * **Brief Answers (2 Marks each):** (1) Buccal shield; (2) Lip pads; (3) FR III; (4) Wear time of the Frankel appliance.
@@ -31314,7 +31326,7 @@ Draw a cross-section through the molars with the **buccal shields** standing awa
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the Bionator (*TPD4 questionnaire, p434*).
 * **Short Notes (5 Marks each):** (a) Types of bionator; (b) Wire components of the standard bionator.
 * **Brief Answers (2 Marks each):** (1) Why is it called an open activator?; (2) Palatal arch; (3) Reverse bionator; (4) Indications.
@@ -31327,7 +31339,7 @@ Draw a cross-section through the molars with the **buccal shields** standing awa
 * Termed **"open activators"** for their reduced bulk *(TOP Reference, p431)*.
 * Maximum benefit when worn **day and night** *(TOP p431)*.
 
-**Conflict (date):** TPD4 early **1950s** *(p428)*; TOP **1964** *(p431)*.
+**Answer: Balters, early 1950s.** The books: TPD4 early **1950s** *(p428)*; TOP **1964** *(p431)*.
 
 
 #### 3. Standard Appliance
@@ -31439,7 +31451,7 @@ Draw occlusal views of the **standard** bionator (arch curving to the back) and 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Write a note on Herbst appliance (*TPD4 questionnaire, p434*); (b) Jasper jumper; (c) Fixed functional appliances.
 * **Brief Answers (2 Marks each):** (1) Parts of the Herbst appliance; (2) Advantages of the Herbst appliance; (3) Effects of the Jasper jumper; (4) Pancherz.
 
@@ -31567,7 +31579,7 @@ Draw side views of the arches with the rigid **tube and plunger** of the Herbst 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the features, construction and treatment with twin block appliance (*TPD4 questionnaire, p434*).
 * **Short Notes (5 Marks each):** (a) Stages of twin block treatment; (b) Features of the twin block.
 * **Brief Answers (2 Marks each):** (1) Angle of the inclined planes; (2) Support phase; (3) Trimming in deep overbite; (4) Objectives in early mixed dentition.
@@ -31584,7 +31596,7 @@ Draw side views of the arches with the rigid **tube and plunger** of the Herbst 
 
 **TOP** *(TOP Reference, p431)*: upper and lower removable plates with acrylic trimmed at **70 degrees** (printed "acrylic hooks") and a **midline expansion screw** in the upper plate for simultaneous expansion. Originally for **high angle cases**, often with an attachment in the upper block for **high-pull headgear**.
 
-**Conflict (date):** TPD4 **1977** *(p431)*; TOP **1988** *(p431)*.
+**Answer: Clark, 1977.** The books: TPD4 **1977** *(p431)*; TOP **1988** *(p431)*.
 
 
 #### 3. Features
@@ -31757,7 +31769,7 @@ Draw side views of the upper and lower blocks meeting at **70 degrees**, the man
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Headgear; (b) What is non-compliance therapy for distalization of molars? (*TOP self-assessment, p433*); (c) Chin cap.
 * **Brief Answers (2 Marks each):** (1) Force and hours for headgear; (2) Anchorage regions of headgear; (3) Horseshoe appliance; (4) TMA springs.
 
@@ -31804,7 +31816,7 @@ TPD4 uses the chin cup with headgear to restrict mandibular growth in Class III 
 * **Two separate plates**, upper and lower, covering the whole dentition.
 * **Advantages:** easy to construct; prevents **extrusion** and individual tooth movement, as acrylic covers all the teeth.
 
-**Conflict inside TOP (date):** developed by Schwarz **1997** on p431, but **1966** on p433, where 1997 belongs to Yang. Use 1966 for Schwarz.
+**Answer: Schwarz, 1966.** The book: developed by Schwarz **1997** on p431, but **1966** on p433, where 1997 belongs to Yang.
 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
@@ -31883,7 +31895,7 @@ Draw a head with the **cervical, occipital and parietal** pulls of headgear, a *
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define model analysis and enumerate the mixed dentition analysis (*TPD4 questionnaire, p445*). Describe any one arch width index.
 * **Short Notes (5 Marks each):** (a) Pont's index; (b) Korkhaus analysis; (c) Linder Harth index.
 * **Brief Answers (2 Marks each):** (1) Sum of incisors; (2) Measured premolar value; (3) Orthometer; (4) Drawbacks of Pont's index.
@@ -32042,7 +32054,7 @@ Draw an upper arch with **line A** between first premolars, **line B** between f
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is Carey's analysis? (*TPD4 questionnaire, p445*) Add the treatment plan by discrepancy and a worked example.
 * **Short Notes (5 Marks each):** (a) Arch perimeter analysis; (b) Ashley Howe's analysis.
 * **Brief Answers (2 Marks each):** (1) Arch length discrepancy; (2) PMBAW; (3) Which premolar is extracted at 4 mm?; (4) Canine fossa.
@@ -32187,7 +32199,7 @@ Draw an arch with the **brass wire** from first molar to first molar, the discre
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Write a note on Bolton's analysis (*TPD4 questionnaire, p445*); (b) Peck and Peck index; (c) Sanin-Savara analysis.
 * **Brief Answers (2 Marks each):** (1) Overall ratio; (2) Anterior ratio; (3) When is proximal stripping of lower incisors indicated?; (4) Boley gauge.
 
@@ -32335,7 +32347,7 @@ Draw two pairs of bars: **mandibular 12 over maxillary 12 (91.3)** and **mandibu
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Huckaba model analysis (*TPD4 questionnaire, p445*). Compare radiographic with non-radiographic methods.
 * **Short Notes (5 Marks each):** (a) Tanaka-Johnston analysis; (b) Hixon and Oldfather's method; (c) Nance Carey's analysis; (d) Boston University approach; (e) Digital dental model analysis.
 * **Brief Answers (2 Marks each):** (1) Radiographic enlargement; (2) Values 10.5 and 11.0; (3) Limitation of Tanaka-Johnston; (4) Huckaba formula; (5) Formula of the Boston University approach.
@@ -32452,7 +32464,7 @@ The chart is not printed in TPD4 Reference. It is in TOP *(TOP Reference, p395)*
 * **Catch question:** per arch or per quadrant? **Quadrant** *(TPD4 p444)*.
 * **Catch question:** which method suits all ethnic groups? **Huckaba** *(TPD4 p441)*.
 * **Catch question:** analysis before any permanent tooth erupts? **Boston University** approach *(TPD4 p444)*.
-* **Conflict:** most reliable: **Moyers** *(TPD4 p444)*; most accurate: **Hixon and Oldfather** *(TOP p395)*.
+* **Answer:** **Moyers** is the most used and needs no radiographs; **Hixon and Oldfather** is the most accurate. The books: most reliable: **Moyers** *(TPD4 p444)*; most accurate: **Hixon and Oldfather** *(TOP p395)*.
 
 
 #### 10. Must-Draw Diagram: Huckaba, Tanaka-Johnston and Boston University
@@ -32522,7 +32534,7 @@ Draw the cast and film of a **primary molar over a premolar** with X1, X2, Y1, Y
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Moyer's mixed dentition analysis (*TPD4 questionnaire, p445*) with a worked example.
 * **Short Notes (5 Marks each):** (a) Advantages of Moyer's analysis; (b) Moyer's probability chart.
 * **Brief Answers (2 Marks each):** (1) Why the 75 percent level?; (2) Why are mandibular incisors used?; (3) Range of error in Moyer's analysis; (4) Inference.
@@ -32721,7 +32733,7 @@ Draw the lower arch with the **four incisors** bracketed and the **space** from 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Total space analysis; (b) Anterior area in total space analysis; (c) Estimated increase in the posterior area.
 * **Brief Answers (2 Marks each):** (1) Three areas; (2) Z angle; (3) Wheeler's method; (4) Curve of occlusion.
 
@@ -32864,7 +32876,7 @@ Draw a lower arch coloured in **three areas**, with what is measured in each: in
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define preventive orthodontics. What are the common procedures done in preventive orthodontics? (*TOP self-assessment, p408*)
 * **Short Notes (5 Marks each):** (a) Effects of premature loss of deciduous teeth; (b) Preventive versus interceptive orthodontics; (c) Role of the pedodontist in preventive orthodontics.
 * **Brief Answers (2 Marks each):** (1) Define interceptive orthodontics; (2) Importance of the deciduous dentition; (3) Genetic counselling in orthodontics.
@@ -32993,7 +33005,7 @@ Draw a time line from **normal occlusion** to **developing malocclusion**, with 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the changes seen in the dental arch after premature loss of primary teeth.
 * **Short Notes (5 Marks each):** (a) Premature loss of the second primary molar; (b) Rate and direction of space closure; (c) Early loss of a primary canine.
 * **Brief Answers (2 Marks each):** (1) Factors contributing to space closure; (2) Three forces that close space; (3) Kronfeld's neutral areas; (4) When is most space lost?
@@ -33101,7 +33113,7 @@ Draw a time line from **normal occlusion** to **developing malocclusion**, with 
 * **Cohen (1941), Seipel (1949), Richardson (1965):** loss of the second deciduous molar causes greater space loss *(TPD4 p451)*.
 * **Severe caries** alone: about 1 mm loss in both arches; 1.5 to 2.5 mm in TOP's own patients *(TOP p392)*.
 
-**Conflict (which jaw loses more):** TPD4 says maxillary spaces close faster, yet quotes **Olsen (1959)**: greater loss in the mandible owing to the mesial axial orientation of the first molar *(p451)*. TOP says several studies found the maximum in the maxilla after loss of E, but its own patients lost most in the **mandible**, total more than 2.5 mm *(p392)*. TPD4 adds two more opposite views: **Helm (1970)**, closure more common in the mandible; **Ronnerman and Thilander (1978)**, more common in the maxilla *(p451)*.
+**Answer: the maxilla closes faster**, and loss of the second primary molar costs the most in either jaw. The books: TPD4 says maxillary spaces close faster, yet quotes **Olsen (1959)**: greater loss in the mandible owing to the mesial axial orientation of the first molar *(p451)*. TOP says several studies found the maximum in the maxilla after loss of E, but its own patients lost most in the **mandible**, total more than 2.5 mm *(p392)*. TPD4 adds two more opposite views: **Helm (1970)**, closure more common in the mandible; **Ronnerman and Thilander (1978)**, more common in the maxilla *(p451)*.
 
 **Stewart settles it for the clinic:** the loss in millimetres is worse in the **maxilla**, but the clinical management is worse in the **lower arch**, because molar space is harder to regain there *(TPD4 p451)*.
 
@@ -33132,7 +33144,7 @@ Draw a time line from **normal occlusion** to **developing malocclusion**, with 
 
 **Print point:** TPD4 gives the ages in the Padma Kumari study as "46-49-year olds" *(p451)*. The 3rd edition says 6 to 9 years *(TPD p423)*, which is the sensible reading.
 
-**Conflict:** Breakspear's mandibular D value is 0.9 mm in TPD4 *(p451)* and 0.7 mm in TOP *(Table 4c, p391)*.
+**Use 0.9 mm** (TPD4, the newer book); the 0.2 mm difference does not change the plan. The books: Breakspear's mandibular D value is 0.9 mm in TPD4 *(p451)* and 0.7 mm in TOP *(Table 4c, p391)*.
 
 
 #### 8. Direction of Closure
@@ -33174,7 +33186,7 @@ Draw a time line from **normal occlusion** to **developing malocclusion**, with 
 | **Ronnerman (1974)** | Maxillary second molar (72 percent) > mandibular second (61) > mandibular first (38) > maxillary first (30) |
 | **SS Ahmed (2012)** | Boys 9.28 percent, girls 7.22 percent; highest at 8 years; **lower first** molars most affected, then upper first; more teeth lost on the right side |
 
-**Conflict:** Ronnerman puts the **second** molars on top, SS Ahmed the **first** molars. Both are on the same page.
+**Answer: the second primary molars.** The studies: Ronnerman puts the **second** molars on top, SS Ahmed the **first** molars. Both are on the same page.
 
 
 #### 10. Which Losses Need Space Holding: Expert Views
@@ -33189,7 +33201,7 @@ Draw a time line from **normal occlusion** to **developing malocclusion**, with 
 | **Kisling** | After **7.5 to 8 years**, that is after the first permanent molars erupt, no maintainer is needed when a **first** primary molar is lost |
 | **Laing et al (2009) and Northway (2000)** | Loss of the maxillary **first** primary molar leads to **impaction of the permanent canine**, although loss of the second primary molar costs more space |
 
-**Conflict:** Kisling's advice differs from the general rule in the same chapter that a maintainer should **always** be placed after loss of the first deciduous molar *(TPD4 p447)*.
+**Answer:** place a maintainer after early loss of the first primary molar, unless the first permanent molars are already locked in good occlusion. Kisling's advice differs from the general rule in the same chapter that a maintainer should **always** be placed after loss of the first deciduous molar *(TPD4 p447)*.
 
 
 #### 11. High-Yield Viva Pearls & Rapid Review
@@ -33269,7 +33281,7 @@ Draw two maxillary quadrants: with **D lost**, 6 and E move mesially and the can
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define space maintenance and explain the factors influencing the placement of space maintainers (*TPD4 questionnaire, p482*). What factors are considered before instituting a space maintainer program? (*TOP self-assessment, p408*)
 * **Short Notes (5 Marks each):** (a) Indications and contraindications of space maintainers; (b) Determinants of appliance selection; (c) Space discrepancy analysis.
 * **Brief Answers (2 Marks each):** (1) Tanaka and Johnson prediction; (2) Bone covering as a guide; (3) Curve of Spee and space; (4) Adverse effects of space maintainers.
@@ -33297,7 +33309,7 @@ Draw two maxillary quadrants: with **D lost**, 6 and E move mesially and the can
 * Space shows **no signs of closing**.
 * Succedaneous tooth is **absent**.
 
-**Conflict (root formation):** TPD4 lists one third root calcified as a contraindication *(p449)* but says a tooth erupts after two-thirds root formation *(p451)*. TOP indicates a band and loop while root length is **less than half** and the premolar is more than 2 years from eruption *(p407)*, and uses **three quarters** root development as the guide when bone was lost to infection *(p393)*.
+**Answer:** a maintainer is needed while the successor has **less than two thirds** of its root and bone still covers it. The books: TPD4 lists one third root calcified as a contraindication *(p449)* but says a tooth erupts after two-thirds root formation *(p451)*. TOP indicates a band and loop while root length is **less than half** and the premolar is more than 2 years from eruption *(p407)*, and uses **three quarters** root development as the guide when bone was lost to infection *(p393)*.
 
 
 #### 4. Factors Affecting Planning (TPD4)
@@ -33478,7 +33490,7 @@ Draw the decision path: **successor present**, **eruption not near**, **space ad
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify space maintainers and give their indications and contraindications (*TPD4 questionnaire, p482; TOP self-assessment, p408*).
 * **Short Notes (5 Marks each):** (a) Ideal requirements of space maintainers; (b) Space maintenance in the primary dentition; (c) Fixed space maintainers.
 * **Brief Answers (2 Marks each):** (1) Define space maintainer, space maintenance and space management (*TOP p408*); (2) Hinrichsen's classification; (3) Objectives of space maintenance.
@@ -33602,7 +33614,7 @@ Draw the decision path: **successor present**, **eruption not near**, **space ad
 * **Qudeimat and Fayle (1998):** 301 space maintainers in 141 patients of 3.4 to 22.1 years. **63 percent failed** (190): cement loss 36, breakage 24, design problems 10, lost 9 percent of the failures. Median survival **7 months** overall: band and loop 13, lower lingual holding arch 4; unilateral 13, bilateral 5.
 * **Only in the 3rd edition** *(TPD Reference, p443)*: the Qudeimat and Fayle study was done in Leeds, 1991 to 1995; left band and loop 16 months, right 4; gender, age, arch, operator, fixed or removable type and adequacy of assessment had no significant effect.
 
-**Conflict inside TPD4:** the band and loop box gives Sasa's median survival as **13 months** *(p463)*; the research box gives **19.9 months** *(p477)*, as the 3rd edition does *(TPD p443)*. Thirteen months is the band and loop figure of Qudeimat and Fayle.
+**Answer: 19.9 months.** The book: the band and loop box gives Sasa's median survival as **13 months** *(p463)*; the research box gives **19.9 months** *(p477)*, as the 3rd edition does *(TPD p443)*. Thirteen months is the band and loop figure of Qudeimat and Fayle.
 
 More survival studies are in the topic on newer space maintainers and research.
 
@@ -33687,7 +33699,7 @@ Draw **space maintainers** dividing into removable and fixed, each split by cons
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the fabrication of a fixed space maintainer.
 * **Short Notes (5 Marks each):** (a) Band construction; (b) Ideal requirements of a band; (c) Soldering and welding; (d) Festooning.
 * **Brief Answers (2 Marks each):** (1) Band material sizes; (2) Methods of separation; (3) Role of flux; (4) Composition of silver solder.
@@ -33910,7 +33922,7 @@ Draw a molar with a band: occlusal margin **1 mm below the marginal ridge**, gin
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the band and loop space maintainer: indications, construction, advantages, disadvantages and modifications.
 * **Short Notes (5 Marks each):** (a) Band and loop space maintainer (*TOP self-assessment, p408*); (b) Modifications of band and loop (*TPD4 questionnaire, p482*).
 * **Brief Answers (2 Marks each):** (1) Reverse band and loop; (2) Crown and loop; (3) Size of loop wire; (4) Mayne's space maintainer; (5) NIMS modification.
@@ -33943,7 +33955,7 @@ Draw a molar with a band: occlusal margin **1 mm below the marginal ridge**, gin
 * Unerupted premolar more than **2 years** from clinical eruption and root length **less than half**.
 * **Contraindications:** extreme crowding or space loss; high caries activity.
 
-**Conflict (root length of the successor):** less than **one third** mature in TPD4 *(p460)*; less than **half** in TOP *(p407)*.
+**Answer: less than half formed.** The books: less than **one third** mature in TPD4 *(p460)*; less than **half** in TOP *(p407)*.
 
 
 #### 3. Design of the Wire Loop
@@ -34021,7 +34033,7 @@ Full steps are in the topic on band construction.
 | **Garg et al; Subramanium et al (2008)** | Fiber reinforced composite type fails by debonding of the enamel composite, because primary teeth have **prismless enamel** |
 | **Setia et al** | Band and loop, Ribbond and Super splint compared: **Super splint was least successful** in long-term retention and gingival health |
 
-**Conflict:** both books describe the crown and loop as a modification *(TPD4 p461; TOP p401)*, but Christensen and Fields advise against it.
+**Answer:** prefer a **band and loop over the crown**; a soldered crown and loop must be cut off to be repaired. The books: both describe the crown and loop as a modification *(TPD4 p461; TOP p401)*, but Christensen and Fields advise against it.
 
 
 #### 8. High-Yield Viva Pearls & Rapid Review
@@ -34096,7 +34108,7 @@ Draw the banded second primary molar, the loop resting on the ridge and touching
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write a note on arch holding space maintainers (*TPD4 questionnaire, p482*).
 * **Short Notes (5 Marks each):** (a) Lingual arch space maintainer; (b) Nance palatal arch; (c) Transpalatal arch.
 * **Brief Answers (2 Marks each):** (1) Hotz lingual arch; (2) Omega bends; (3) Passivation; (4) Nance button size and position.
@@ -34206,7 +34218,7 @@ Draw the banded second primary molar, the loop resting on the ridge and touching
 
 **Advantages:** multiple unilateral loss; expansion. **Disadvantages:** rotation of molars; both molars may tip together *(TPD4 p466)*.
 
-**Conflicts**
+**Answer:** it is a **bilateral fixed** appliance, best when **one side of the arch is intact**.
 
 * TPD4 calls it a **unilateral** appliance *(p465)*; TOP's figure labels it an upper fixed **bilateral** space maintainer *(p404)*. The wire is bilateral; the usual loss is unilateral.
 * TPD4 also indicates it when primary molars are lost **bilaterally** *(p466)*; TOP lists **bilateral loss as the contraindication** *(p407)*.
@@ -34286,7 +34298,7 @@ Draw three occlusal views: the **lingual arch** on the lower incisor cingula wit
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe in detail the distal shoe space maintainer (*TPD4 questionnaire, p482*).
 * **Short Notes (5 Marks each):** (a) Willet's appliance (*TOP self-assessment, p408*); (b) Contraindications of the distal shoe; (c) Controversy over the distal shoe.
 * **Brief Answers (2 Marks each):** (1) Roche's appliance; (2) Depth of the gingival extension; (3) Gingival saddle appliance.
@@ -34361,7 +34373,7 @@ Draw three occlusal views: the **lingual arch** on the lower incisor cingula wit
 | **Too long** | Harm to the developing **second molar** *(as printed, TPD4 p468)*; injury to the bud of the **second premolar** *(TOP p407)* |
 | **Too short** | First permanent molar erupts **underneath** the appliance *(TPD4 p468)*, or tips into the space or over the band *(TOP p407)* |
 
-**Conflict:** the two books name different teeth at risk from over-extension.
+**Answer:** both can be harmed: the **second premolar bud** below, and the second molar if the bar runs too far back.
 
 
 #### 7. Advantages, Disadvantages and Controversy
@@ -34412,7 +34424,7 @@ Draw three occlusal views: the **lingual arch** on the lower incisor cingula wit
 | **Gegenheimer and Donly** | Gingival extension **plus a distal loop** |
 | **Psaltis and Fischer (1982)** | "an appliance for space maintenance and molar guidance": lingual arch with distal shoe when both primary molars are lost |
 
-**Conflict:** Barber sees no need for the appliance in the maxilla; Table 35.2 suggests a distal shoe for a lost maxillary E *(TPD4 p448)*.
+**Answer:** a distal shoe is mainly for the **mandible**; in the maxilla it is seldom needed. The books: Barber sees no need for the appliance in the maxilla; Table 35.2 suggests a distal shoe for a lost maxillary E *(TPD4 p448)*.
 
 
 #### 10. High-Yield Viva Pearls & Rapid Review
@@ -34489,7 +34501,7 @@ Draw a side view: band on D, **horizontal bar** over the socket of E, **vertical
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe functional space maintainers and the techniques of construction.
 * **Short Notes (5 Marks each):** (a) Anterior esthetic functional space maintainer; (b) Bonded space maintainers; (c) 3D prefabricated space maintainer.
 * **Brief Answers (2 Marks each):** (1) Cantilever technique; (2) Fiber reinforced composite in space maintenance; (3) Advantages of bonded space maintainers.
@@ -34672,7 +34684,7 @@ Draw the **double abutment** design (crown on canine, pontic, crown on molar) be
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify removable space maintainers. Give their indications, contraindications, advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Brauer's classification; (b) Fixed versus removable space maintainers.
 * **Brief Answers (2 Marks each):** (1) Mental age for removable appliances; (2) Contraindications of removable space maintainers.
@@ -34725,7 +34737,7 @@ Draw the **double abutment** design (crown on canine, pontic, crown on molar) be
 * **Epileptic** patients.
 * Children with possible caries activity.
 
-**Conflict:** TPD4 lists caries activity as a **contraindication** *(p477)*; TOP lists the high-risk caries child under **indications**, because maintenance is poor and fixed appliances are contraindicated *(p408)*.
+**Answer:** control the caries first; then a removable maintainer is safer than bands in a high-risk child, with strict cleaning. The books: TPD4 lists caries activity as a **contraindication** *(p477)*; TOP lists the high-risk caries child under **indications**, because maintenance is poor and fixed appliances are contraindicated *(p408)*.
 
 
 #### 6. Advantages and Disadvantages
@@ -34806,7 +34818,7 @@ Draw eight small arches and shade the missing segments for each class. View the 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write a note on space regaining (*TPD4 questionnaire, p482*) with diagnosis and appliances.
 * **Short Notes (5 Marks each):** (a) Gerber's space regainer; (b) Hotz lingual arch; (c) Removable space regainers.
 * **Brief Answers (2 Marks each):** (1) Objectives of space regaining; (2) Causes of space loss; (3) Jaffe's appliance; (4) Anterior space regainer; (5) Lip bumper; (6) Open coil space regainer; (7) NiTi bonded space regainer.
@@ -34980,7 +34992,7 @@ Draw a banded molar with a **U tube**, a sliding **U wire**, soldered **stops** 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Recent advances in space maintainers; (b) Prefabricated space maintainers; (c) Longevity of space maintainers.
 * **Brief Answers (2 Marks each):** (1) E Z space maintainer; (2) Tube and loop space maintainer; (3) Nickel release from space maintainers; (4) Effect of space maintainers on oral microflora.
 
@@ -35120,7 +35132,7 @@ Draw two gaps side by side. In one, a wire with a **central helix** joins **bucc
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is serial extraction? Discuss in detail the methods, indications, advantages and disadvantages of serial extraction (*TOP self-assessment, p433*).
 * **Short Notes (5 Marks each):** (a) Define serial extraction and give its brief history (*TPD4 questionnaire, p489*); (b) Indications and contraindications of serial extraction; (c) Role of the pedodontist in serial extraction.
 * **Brief Answers (2 Marks each):** (1) Who coined the term serial extraction?; (2) Father of serial extraction; (3) Principles of serial extraction; (4) Ditching.
@@ -35153,7 +35165,7 @@ It is an **interceptive** procedure, usually begun in the **early mixed dentitio
 | **1940** | Nance | "Progressive extraction"; **Father of Serial Extraction** philosophy in the United States | TPD4 p485; TOP p416 |
 | **1941** | Hotz | Named it **"Guidance of eruption"**, which covers all measures that influence tooth eruption | TPD4 p485 |
 
-**Conflict:** TOP cites Hotz as **1970** for "Guidance of eruption" *(p417)*; TPD4 gives **1941** *(p485)*. TOP prefers this term, because extraction is often done without proper diagnostic aids or later comprehensive correction.
+**Answer:** **Hotz, 1970**, the year of his paper on guidance of eruption (extra). The books: TOP cites Hotz as **1970** for "Guidance of eruption" *(p417)*; TPD4 gives **1941** *(p485)*. TOP prefers this term, because extraction is often done without proper diagnostic aids or later comprehensive correction.
 
 
 #### 4. Principles
@@ -35211,7 +35223,7 @@ It is an **interceptive** procedure, usually begun in the **early mixed dentitio
 4. Dental **midlines coincide**.
 5. **Neither open bite nor deep bite.**
 
-**Conflict (how much crowding):** TPD4 8 to 10 mm for the arch *(p485)*, but "not less than 5 to 7 mm" according to most authors *(p486)*; TOP 10 mm or more, or at least 5 mm in every quadrant *(p417)*.
+**Answer: 10 mm or more**, about 5 mm in each quadrant; 8 to 10 mm is the borderline. The books: TPD4 8 to 10 mm for the arch *(p485)*, but "not less than 5 to 7 mm" according to most authors *(p486)*; TOP 10 mm or more, or at least 5 mm in every quadrant *(p417)*.
 
 
 #### 7. Advantages
@@ -35301,7 +35313,7 @@ Draw two columns, **suitable** (Class I, severe crowding, good profile, all teet
 - What did Bunon propose in 1743? (Answer: Removal of deciduous teeth for better alignment of permanent teeth [TPD4 p484].)
 - Name the two principles. (Answer: Arch length-tooth material discrepancy and physiologic tooth movement [TPD4 p484-485].)
 - In which malocclusion is it most effective? (Answer: Class I [TPD4 p484].)
-- How much discrepancy is needed? (Answer: At least 8 to 10 mm in TPD4; 10 mm or more in TOP [TPD4 p485; TOP p417].)
+- How much discrepancy is needed? (Answer: 10 mm or more; TPD4 accepts from 8 mm [TPD4 p485; TOP p417].)
 - Which congenitally missing tooth contraindicates it? (Answer: The lower second premolar [TPD4 p485].)
 - What is ditching? (Answer: Distal inclination of the canine and mesial inclination of the second premolar, leaving a gap [TOP p418].)
 - How long does the treatment take? (Answer: 2 to 3 years [TPD4 p486].)
@@ -35334,7 +35346,7 @@ Draw two columns, **suitable** (Class I, severe crowding, good profile, all teet
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the technique and stages of serial extraction with the different methods.
 * **Short Notes (5 Marks each), from the TPD4 questionnaire (p489):** (a) Dewel method; (b) Tweed method; (c) Nance method; (d) Moyer method.
 * **Brief Answers (2 Marks each):** (1) When is the first premolar extracted?; (2) Enucleation; (3) Diagnostic records for serial extraction; (4) Why does Tweed keep the deciduous canine?
@@ -35521,7 +35533,7 @@ Draw four rows, **Dewel, Tweed, Nance and Moyer**, with the teeth removed at eac
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Timely extraction; (b) Wilkinson's extraction; (c) Extraction procedures for space creation in the mixed dentition.
 * **Brief Answers (2 Marks each):** (1) Difference between serial and timely extraction; (2) When is an incisor extracted?; (3) Best time for Wilkinson's extraction.
 
@@ -35633,7 +35645,7 @@ Draw three lower quadrants: **serial** (C, D and 4 removed), **timely** (deciduo
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define, classify and give indications of removable orthodontic appliances (*TPD4 questionnaire, p498*).
 * **Short Notes (5 Marks each):** (a) Ideal requirements of an appliance; (b) Advantages and disadvantages of removable appliances; (c) Base plate.
 * **Brief Answers (2 Marks each):** (1) Lischer's definition; (2) Active versus functional appliance; (3) Parts of a removable appliance; (4) Who introduced the first one?
@@ -35768,7 +35780,7 @@ Draw an upper plate with the **acrylic base**, **Adam's clasps** on the first mo
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe various types of clasps (*TPD4 questionnaire, p498*).
 * **Short Notes (5 Marks each):** (a) Requirements of an ideal clasp; (b) Circumferential and Jackson's clasps; (c) Accessory clasps.
 * **Brief Answers (2 Marks each):** (1) Mode of action of clasps; (2) Southend clasp; (3) Delta clasp; (4) Ball end clasp.
@@ -35897,7 +35909,7 @@ Draw buccal views of posterior teeth with the **C clasp, Jackson's, triangular, 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Write a note on Adam's clasps (*TPD4 questionnaire, p498*); (b) Modifications of Adam's clasp; (c) Advantages of Adam's clasp.
 * **Brief Answers (2 Marks each):** (1) Other names; (2) Position of the bridge; (3) Wire for deciduous molars; (4) Single arrowhead clasp.
 
@@ -36010,7 +36022,7 @@ Draw a molar in buccal view with the **bridge**, two **arrowheads** at the mesia
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain springs in appliances (*TPD4 questionnaire, p498*). Add canine retractors.
 * **Short Notes (5 Marks each):** (a) Classification of springs; (b) U-loop canine retractor; (c) Buccal self-supported canine retractor.
 * **Brief Answers (2 Marks each):** (1) Z-spring; (2) Coffin spring; (3) Open versus closed coil spring; (4) Activation of the helical retractor.
@@ -36067,7 +36079,7 @@ Draw a molar in buccal view with the **bridge**, two **arrowheads** at the mesia
 | **Helical** | 0.6 mm | Active arm **towards the tissue**; 3 mm helix; loop base **3 to 4 mm** below the gingival margin. **Distal** arm forms the active arm; **mesial** arm passes between the premolars as retentive tag *(as printed)* | Not stated | Open the helix **2 mm**, or cut 2 mm off the active arm and readapt |
 
 * The U-loop is **mechanically less effective** than the others.
-* **Conflict in the chapter:** the summary calls the buccal self-supported "the only canine retractor made of 0.7 mm wire" *(p498)*, but the U-loop may be 0.6 **or 0.7 mm** *(p495)*.
+* **Answer: 0.7 mm for the buccal self-supported retractor**, 0.6 or 0.7 mm for the U-loop. The chapter: the summary calls the buccal self-supported "the only canine retractor made of 0.7 mm wire" *(p498)*, but the U-loop may be 0.6 **or 0.7 mm** *(p495)*.
 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
@@ -36149,7 +36161,7 @@ Draw a palatal view with a **Z-spring, finger spring, T spring and coffin spring
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Give various modifications of labial bow and their uses (*TPD4 questionnaire, p498*); (b) Robert's retractor; (c) Short versus long labial bow.
 * **Brief Answers (2 Marks each):** (1) Split labial bow; (2) Apron spring; (3) Reverse loop labial bow; (4) Fitted labial bow.
 
@@ -36254,7 +36266,7 @@ Draw the upper front teeth with the **short, long, split, Robert's, Mills** and 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Summarize Hawley's appliance (*TPD4 questionnaire, p498*).
 * **Short Notes (5 Marks each):** (a) Modifications of Hawley's appliance; (b) Instructions to a patient with a removable appliance.
 * **Brief Answers (2 Marks each):** (1) Components; (2) Anterior bite plane; (3) Posterior bite plane; (4) Recall schedule.
@@ -36386,7 +36398,7 @@ Draw the palatal view of the plain **Hawley's**, one with an **anterior bite pla
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Management of mouth breathing habit through oral screen (*TPD4 questionnaire, p498*); (b) Principle of the vestibular screen.
 * **Brief Answers (2 Marks each):** (1) Who introduced the oral screen?; (2) Why is ENT clearance needed?; (3) Why are holes made?; (4) Other uses.
 
@@ -36493,7 +36505,7 @@ Draw the oral screen in front view with **50 holes**, then half closed, then sea
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify dental caries. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Incipient caries and its differentiation from enamel hypoplasia (*TOP p191*); (b) Occult caries; (c) Root caries grading by Billings.
 * **Brief Answers (2 Marks each):** (1) What is odontoclasia or linear enamel caries? (*TOP p191*); (2) What are recurrent and arrested caries? (*TOP p191*); (3) Forward and backward caries; (4) Fluoride bombs; (5) Three peaks of caries incidence.
@@ -36703,7 +36715,7 @@ Draw a **classification tree** with 'Dental caries' at the top, the seven TPD4 b
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Epidemiology of caries in India (*TPD4 questionnaire, p523*); (b) Reasons for the decline in dental caries (*TPD4 p523*); (c) Global patterns of caries.
 * **Brief Answers (2 Marks each):** (1) What is the trend of caries in India? (*TOP p191*); (2) Average number of DMF teeth in rural India (*TOP p191*); (3) First national oral health survey; (4) Name four factors in the caries decline; (5) Caries site in ancient versus modern man.
 
@@ -36945,7 +36957,7 @@ Draw a **horizontal bar chart** of the leading factors with their significance r
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the theories of dental caries. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Miller's chemoparasitic theory; (b) Proteolysis-chelation theory; (c) Proteolytic theory.
 * **Brief Answers (2 Marks each):** (1) Legend of the Worm; (2) Humoral theory; (3) Vital theory; (4) Sulfatase theory; (5) Miller's summary of dental decay; (6) Sucrose-chelation theory; (7) Autoimmunity theory; (8) Drawbacks of Miller's theory.
@@ -37115,7 +37127,7 @@ Draw a **timeline** from the Legend of the Worm to Schatz with author, year and 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the current concept of dental caries. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Stephan's curve with its applicability in daily routine (*TPD4 p523*); (b) Demineralization-remineralization cycle (*TPD4 p523*); (c) Keyes model.
 * **Brief Answers (2 Marks each):** (1) Critical pH; (2) Resting plaque pH; (3) Orland's experiment; (4) Fitzgerald's conclusions; (5) Four landmarks of the Stephan curve.
@@ -37286,7 +37298,7 @@ Draw the **three overlapping circles** (host, agent, substrate) with caries at t
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Histopathology of enamel and dentinal caries. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Zones of enamel caries; (b) Zones of dentinal caries.
 * **Brief Answers (2 Marks each):** (1) Translucent zone; (2) Dark zone; (3) Surface zone; (4) Liquefaction foci; (5) Dentinal sclerosis.
@@ -37415,7 +37427,7 @@ Draw the **enamel cone** with the four zones and their pore volumes, and the **d
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay or Short Note:** Role of saliva in dental caries. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Salivary antibacterial substances; (b) Buffering capacity of saliva.
 * **Brief Answers (2 Marks each):** (1) Statherin; (2) Lactoferrin; (3) Lactoperoxidase system; (4) Unstimulated salivary flow rate; (5) Salivary agglutinins.
@@ -37536,7 +37548,7 @@ Draw a **salivary drop in the centre** with six arms: clearance, minerals and fl
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the relation of diet and dental caries. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Vipeholm study; (b) Hopewood House study; (c) Turku sugar study.
 * **Brief Answers (2 Marks each):** (1) Hereditary fructose intolerance; (2) Experimental caries in man; (3) Why is sucrose called cariogenic; (4) Role of fats in caries; (5) Vitamin deficiencies and teeth.
@@ -37694,7 +37706,7 @@ Draw **three columns** (Hopewood House, Vipeholm, Turku) with place, year, subje
 
 #### 1. Likely Exam Questions & Ideal Requirements
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Note (5 Marks):** Food sugar substitutes. (*TPD4 questionnaire, p523*)
 * **Short Note (5 Marks):** Xylitol.
 * **Brief Answers (2 Marks each):** (1) Ideal requirements of a sugar substitute; (2) Aspartame; (3) Saccharin; (4) Stevia; (5) Sorbitol versus xylitol.
@@ -37805,7 +37817,7 @@ Draw a **ladder** from sorbitol (half) to neotame (6000-9000 times) with one cau
 
 #### 1. Likely Exam Questions & Rationale
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay or Short Note:** Write a note on caries vaccine. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Molecular targets for a caries vaccine; (b) Passive immunization; (c) Replacement therapy; (d) Advantages, disadvantages and risks of a caries vaccine; (e) Newer caries vaccines.
 * **Brief Answers (2 Marks each):** (1) Routes of immunization; (2) Adjuvants; (3) Mutacin 1140; (4) Glucosyltransferase; (5) Secretory IgA; (6) p1025; (7) pGJA-P/VAX.
@@ -38030,7 +38042,7 @@ Draw the **three stages** (attachment, accumulation, acid) with the antigen for 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the etiology of dental caries. (*TOP self-assessment, p202*)
 * **Short Notes (5 Marks each):** (a) Caries tetralogy (*TOP p202*); (b) Window of infectivity; (c) Secondary factors of caries (*TOP p202*); (d) Role of the tooth in caries.
 * **Brief Answers (2 Marks each):** (1) Concept of critical pH (*TOP p202*); (2) Organisms responsible for initiation and progression (*TOP p202*); (3) Post-eruptive maturation; (4) Burch and Jackson hypothesis; (5) Heredity and caries.
@@ -38262,7 +38274,7 @@ Draw **four overlapping circles** (tooth, flora, substrate, time) with caries at
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and explain caries risk assessment. (*TPD4 questionnaire, p533*)
 * **Short Notes (5 Marks each):** (a) High risk versus low risk child (*TOP p202*); (b) Uses of caries risk assessment; (c) Ideal requirements of a caries activity test.
 * **Brief Answers (2 Marks each):** (1) Caries activity versus caries susceptibility; (2) Risk factor versus risk indicator; (3) Most and least susceptible teeth (*TOP p202*); (4) Beck's risk model; (5) Prediction model.
@@ -38430,7 +38442,7 @@ Draw a **balance**: high risk factors on one pan and protective ones on the othe
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the microbial tests for mutans streptococci detection? (*TPD4 questionnaire, p533*)
 * **Short Notes (5 Marks each):** (a) Strip mutans test; (b) Lactobacillus count test; (c) Dentocult LB.
 * **Brief Answers (2 Marks each):** (1) MSB agar; (2) Adherence method; (3) Role of bacitracin; (4) Uses of the S. mutans test; (5) Interpretation of the lactobacillus count.
@@ -38611,7 +38623,7 @@ Draw two **flow strips**: Strip Mutans (discs 15 min, chew 1 min, strip, closed 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the caries activity tests and describe the Snyder test.
 * **Short Notes (5 Marks each):** (a) Snyder test (*TPD4 questionnaire, p533*); (b) Reductase test and its color changes (*TPD4 p533*); (c) Salivary buffer capacity test (*TPD4 p533*).
 * **Brief Answers (2 Marks each):** (1) Alban test; (2) Swab test; (3) Dentobuff; (4) Bromcresol green; (5) Diazoresorcinol.
@@ -38792,7 +38804,7 @@ Draw **colored tubes** for the Snyder test at 24, 48 and 72 hours, the reductase
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Note (5 Marks):** Describe the Cariogram. (*TPD4 questionnaire, p533; TOP p202*)
 * **Brief Answers (2 Marks each):** (1) Green sector; (2) Factors in the light blue sector; (3) Who developed the Cariogram? (4) Advantages; (5) Preset value of clinical judgement.
 
@@ -38851,7 +38863,7 @@ Affordable; user-friendly; easy to understand; motivates the patient; supports c
 * **Green good, everything else small** *(TPD4 p531)*.
 * Light blue has **three** factors, all others two *(TPD4 p531)*.
 * **Catch question:** does it plan the treatment? It gives examples of strategies but expresses risk only *(TPD4 p530)*.
-* **Catch question:** 1997 or 1999? TPD4 1997, TOP 1999: quote both *(TPD4 p530; TOP p202)*.
+* **Catch question:** 1997 or 1999? **1997** in TPD4, the newer book; TOP prints 1999 *(TPD4 p530; TOP p202)*.
 
 
 #### 5. Must-Draw Diagram: Cariogram Pie
@@ -38915,7 +38927,7 @@ Draw the **pie** with the five colored sectors, and write beside each the factor
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the caries-risk assessment tool and risk-based management of caries in children.
 * **Short Notes (5 Marks each):** (a) CAT of the AAPD; (b) Management of a high caries risk child; (c) Active surveillance.
 * **Brief Answers (2 Marks each):** (1) Caveats of CAT; (2) Disease indicators; (3) Protective factors; (4) Recall interval by risk; (5) CAMBRA.
@@ -39077,7 +39089,7 @@ Draw a **three-step ladder** (low, moderate, high) with the textbook criteria on
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify the diagnostic aids in dental caries and describe the conventional methods. (*TPD4 questionnaire, p544*)
 * **Short Notes (5 Marks each):** (a) Caries detector dyes (*TPD4 p544; TOP p207*); (b) Clinical methods of diagnosing caries (*TOP p207*); (c) Reasons the use of the explorer has been condemned (*TOP p207*).
 * **Brief Answers (2 Marks each):** (1) Tooth separation; (2) UV illumination; (3) Limitations of radiographs; (4) Dyes for enamel and for dentin caries; (5) In vitro methods of caries detection; (6) ICDAS codes; (7) ADA categories of caries.
@@ -39321,7 +39333,7 @@ Draw a **two-branch tree**: conventional (visual, tactile, UV, dyes, radiographs
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the advanced methods of radiographic diagnosis? (*TPD4 questionnaire, p544*)
 * **Short Notes (5 Marks each):** (a) Digital radiography; (b) Digital subtraction radiography; (c) TACT.
 * **Brief Answers (2 Marks each):** (1) Principle of DSR; (2) Drawbacks of digital sensors; (3) MRMI; (4) Photo stimulable phosphor; (5) Xeroradiography; (6) Microtomography; (7) CBCT in caries diagnosis.
@@ -39474,7 +39486,7 @@ Draw **two radiographs of the same tooth** at different dates, a minus sign, and
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** List the newer methods of caries detection and describe the light and laser based methods. (*TOP self-assessment, p207*)
 * **Short Notes (5 Marks each):** (a) Principle and working of DIAGNOdent (*TPD4 questionnaire, p544*); (b) What is QLF? (*TPD4 p544*); (c) FOTI and DIFOTI; (d) D-Carie mini (*TPD4 p544*).
 * **Brief Answers (2 Marks each):** (1) DIAGNOdent readings; (2) Midwest Caries ID; (3) Fluorescence camera; (4) WFOTI; (5) DELF; (6) Optical coherence tomography; (7) Canary System.
@@ -39685,7 +39697,7 @@ Draw the **tooth, tip and display** of DIAGNOdent with the four-zone scale (4, 1
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss electrical conductance and ultrasonic methods in the diagnosis of caries.
 * **Short Notes (5 Marks each):** (a) CarieScan Pro (*TPD4 questionnaire, p544*); (b) Caries meter; (c) Ultrasound caries detector.
 * **Brief Answers (2 Marks each):** (1) Values of the caries meter; (2) Vanguard detector; (3) Infrared thermography; (4) Species specific monoclonal antibodies; (5) Intraoral television camera.
@@ -39845,7 +39857,7 @@ Draw a **tooth section** with four depths marked by the four lights and their im
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify early childhood caries and describe its developmental stages. (*TPD4 questionnaire, p556*)
 * **Short Notes (5 Marks each):** (a) Stages of nursing caries (*TOP p215*); (b) Terminologies of nursing caries (*TOP p215*); (c) Severe early childhood caries; (d) Clinical features of nursing caries.
 * **Brief Answers (2 Marks each):** (1) AAPD definition of ECC; (2) Why are mandibular incisors spared? (3) MDSMD; (4) Type II ECC; (5) Nursing bottle mouth; (6) AAPD definition as modified in 2014.
@@ -40049,7 +40061,7 @@ Draw **four pairs of maxillary incisors**: white cervical band, brown ring lesio
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the primary and secondary etiological factors of ECC. (*TPD4 questionnaire, p556*)
 * **Short Notes (5 Marks each):** (a) Role of mutans streptococci in ECC (*TPD4 p556*); (b) Infant feeding patterns and caries; (c) Bovine and human milk; (d) Oral clearance.
 * **Brief Answers (2 Marks each):** (1) Virulence factors of S. mutans; (2) Transmission of mutans streptococci; (3) Casein; (4) Sucrose; (5) Role of saliva.
@@ -40255,7 +40267,7 @@ Draw the **flowchart** from sugars and bacteria through acids and demineralizati
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the secondary etiological factors of ECC. (*TPD4 questionnaire, p556*)
 * **Short Notes (5 Marks each):** (a) Predisposing factors of nursing caries (*TOP p215*); (b) Immunological factors in ECC; (c) Socioeconomic status and ECC.
 * **Brief Answers (2 Marks each):** (1) sIgA; (2) Enamel maturation; (3) Acid fruit drinks; (4) Stress and caries; (5) Low birth weight; (6) Maternal background factors in ECC.
@@ -40383,7 +40395,7 @@ Draw **three rings** around the tooth: host factors, family factors and society.
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the prevention of early childhood caries.
 * **Short Notes (5 Marks each):** (a) RAPIDD scale; (b) Fluoride protocol for ECC patients (*TPD4 questionnaire, p556*); (c) Prevention of transmission of cariogenic bacteria; (d) Barriers in ECC (*TPD4 p556*).
 * **Brief Answers (2 Marks each):** (1) Stop BBTD; (2) Smear versus pea-sized toothpaste; (3) Dental home; (4) Juice limits; (5) Risk-based treatment.
@@ -40568,7 +40580,7 @@ Draw a **timeline from pregnancy to 6 years** with mother care, first tooth, den
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the management of a child with ECC. (*TPD4 questionnaire, p556*)
 * **Short Notes (5 Marks each):** (a) Parent counseling in nursing caries; (b) Treatment protocol for nursing caries; (c) Conventional and recent models of caries management.
 * **Brief Answers (2 Marks each):** (1) Aims of management; (2) First visit; (3) Weaning from the bottle; (4) Diet record; (5) Recall interval.
@@ -40710,7 +40722,7 @@ Draw **three columns** for the visits with their steps and a loop marked recall 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define rampant caries. Give its clinical features and treatment options. (*TPD4 questionnaire, p562*)
 * **Short Notes (5 Marks each):** (a) Nursing versus rampant caries (*TOP self-assessment, p215*); (b) Clinical appearance of rampant caries; (c) Radiation caries.
 * **Brief Answers (2 Marks each):** (1) Define rampant caries (*TPD4 p562; TOP p215*); (2) Massler's definition; (3) Winter's definition; (4) Rampant caries in adolescents.
@@ -40858,7 +40870,7 @@ Draw **two charts of upper and lower teeth**: nursing caries with sound lower in
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the treatment and prevention of rampant caries. (*TPD4 questionnaire, p562*)
 * **Short Notes (5 Marks each):** (a) Fluoride regimen for children with rampant caries (*TPD4 p562*); (b) Dietary management; (c) Age specific prevention; (d) Rampant Caries Control Program.
 * **Brief Answers (2 Marks each):** (1) Weaning from the bottle; (2) Tooth brushing by age; (3) Strip crowns; (4) Provisional restorations; (5) Chewing a fluoride tablet.
@@ -41022,7 +41034,7 @@ Draw a **flowchart**: assess, emergency or stabilize, control phase (diet, hygie
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the indications and advantages of chemomechanical caries removal? (*TPD4 questionnaire, p570*)
 * **Short Notes (5 Marks each):** (a) Caridex (*TPD4 p570*); (b) Evolution of chemomechanical agents; (c) Disadvantages of conventional caries removal.
 * **Brief Answers (2 Marks each):** (1) GK-101; (2) GK-101E; (3) Mechanism of Caridex; (4) Why did Caridex fail? (5) Habib's method.
@@ -41165,7 +41177,7 @@ Draw a **timeline** from hypochlorite to papain with the active ingredient of ea
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the composition, instrumentation, mode of action and clinical procedure of Carisolv. (*TPD4 questionnaire, p570*)
 * **Short Notes (5 Marks each):** (a) Mode of action of Carisolv; (b) Caridex versus Carisolv; (c) Carisolv hand instruments; (d) Indications of Carisolv.
 * **Brief Answers (2 Marks each):** (1) Constituents; (2) Role of the three amino acids; (3) Power Drive; (4) Use in children; (5) End point of excavation; (6) Studies on Carisolv.
@@ -41380,7 +41392,7 @@ Draw the **two syringes**, the mixed gel on carious dentin, the star instrument 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss papain based chemomechanical caries removal and compare it with Carisolv.
 * **Short Notes (5 Marks each):** (a) Papacarie; (b) Clinical procedure with papain gel; (c) Properties of papain.
 * **Brief Answers (2 Marks each):** (1) Composition of Papacarie; (2) Source of papain; (3) End point of caries removal; (4) Antimicrobial action; (5) Why does papain spare normal tissue? (6) Studies on Papacarie.
@@ -41513,7 +41525,7 @@ Draw **six steps**: clean, isolate, gel for 30-40 seconds with bubbles, back of 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Differentiate between primary and permanent teeth (*TPD4 questionnaire, p591*). Add the clinical importance of each difference.
 * **Short Notes (5 Marks each):** (a) Define operative dentistry and give the importance of primary teeth (*TPD4 questionnaire, p591*); (b) Functions of deciduous teeth (*TOP self-assessment, p284*); (c) Pulpal differences between primary and permanent teeth.
 * **Brief Answers (2 Marks each):** (1) Enamel rod direction at the cervix; (2) Neonatal line; (3) Why primary teeth are called milk teeth; (4) Localization of infection in primary teeth (*TOP self-assessment, p284*); (5) Site of accessory canals.
@@ -41601,10 +41613,10 @@ TPD4 rows are from Table 44.1 *(p576-577)*; TOP rows are from Table 7.1 *(p281-2
 | **Potential for repair** | High | Less | TOP p282 |
 | **Accessory canals** | In the **furcation**; pulp floor porous | At the **root apices**; pulp floor has none | TPD4 p576; TOP p283 |
 | **Regressive changes** | None seen | Calcifications and pulp stones | TPD4 p576 |
-| **Root canals** | Ribbon like (Hibbard and Ireland 1957) | See the conflict below | TPD4 p576; TOP p283 |
+| **Root canals** | Ribbon like (Hibbard and Ireland 1957) | Well defined, less branching | TPD4 p576; TOP p283 |
 
 * The pulp chamber in both dentitions closely follows the surface shape of the crown *(TOP p282)*.
-* **Books differ on canals:** TPD4 p576 says permanent canals are "more tortuous and curved". TOP p283 says the primary radicular pulp follows a "thin, tortuous and branching path" and permanent canals are well defined with less branching.
+* **Answer:** primary canals are ribbon-like, thin and branching; permanent canals are better defined. The books: TPD4 p576 says permanent canals are "more tortuous and curved". TOP p283 says the primary radicular pulp follows a "thin, tortuous and branching path" and permanent canals are well defined with less branching.
 
 
 #### 6. Histological and Mineral Differences
@@ -41722,7 +41734,7 @@ Draw a **primary molar and a permanent molar side by side**. Label enamel thickn
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify cavity preparation and give the principles of cavity preparation (*TPD4 questionnaire, p591*).
 * **Short Notes (5 Marks each):** (a) Finn's classification of cavities (*TOP self-assessment, p298*); (b) Newer classification based on site and size (*TOP self-assessment, p289*); (c) Components of Black's classification (*TOP self-assessment, p289*).
 * **Brief Answers (2 Marks each):** (1) Class VI cavity; (2) Compound cavity; (3) Baume's classification; (4) What is size 3? (5) Charbeneu's Class VI.
@@ -41886,7 +41898,7 @@ Draw **six small teeth** with the lesion of each class shaded, and beside them t
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the principles of cavity preparation (*TPD4 questionnaire, p591*). How does the recent concept differ from Black's? (*TOP self-assessment, p289*)
 * **Short Notes (5 Marks each):** (a) Difference between resistance and retention (*TOP self-assessment, p298*); (b) Outline form; (c) Iatrogenic factors affecting the pulp; (d) Extension for prevention.
 * **Brief Answers (2 Marks each):** (1) Convenience form; (2) Kidd and Smith sequence; (3) Critical temperatures for the pulp; (4) Remaining dentin thickness; (5) Pressure during cutting.
@@ -42121,7 +42133,7 @@ Draw a **nine-step flowchart** in two groups, initial and final, with a **pulp t
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the modifications of cavity preparation in primary teeth. What are the specific modifications of Class II cavities in primary molars? (*TOP self-assessment, p298*)
 * **Short Notes (5 Marks each):** (a) Class II cavity in the first primary molar; (b) Class III cavity in primary teeth; (c) Fissure anatomy of the young permanent first molar; (d) Isthmus of the primary molar (*TOP self-assessment, p298*).
 * **Brief Answers (2 Marks each):** (1) Rodda's recommendation; (2) Kennedy on dovetail; (3) Why the gingival seat is not bevelled; (4) Depth of Class I; (5) Axiopulpal line angle.
@@ -42220,7 +42232,7 @@ All principles for permanent teeth hold for primary teeth, but consider *(TOP Re
 #### 8. High-Yield Viva Pearls & Rapid Review
 
 * **Four numbers:** 0.5 mm into dentin, 1.5 to 2.0 mm total, 1.6 mm to the pulp horn, 1 mm Rodda *(TPD4 p579)*.
-* **Catch question:** how wide is the isthmus? Quote both: half *(TPD4 p579)*, one third *(TOP p296)*.
+* **Catch question:** how wide is the isthmus? **One third** of the intercuspal width *(TOP p296)*; TPD4 allows up to half *(p579)*.
 * **Catch question:** which ridge is spared in the upper second primary molar? The oblique ridge *(TPD4 p579)*.
 
 
@@ -42299,7 +42311,7 @@ Draw a **mesiodistal section of a primary molar** with a Class II cavity: 0.5 mm
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe rubber dam components and its placement techniques (*TPD4 questionnaire, p591*).
 * **Short Notes (5 Marks each):** (a) Need for isolation in pedodontics; (b) Saliva ejectors; (c) Split dam technique; (d) Quick dam (*TOP self-assessment, p298*); (e) Clamps for primary teeth.
 * **Brief Answers (2 Marks each):** (1) Who introduced rubber dam? (2) Thickness of sheets; (3) Euphemisms; (4) Rubber dam napkin; (5) OraSeal; (6) Contraindications.
@@ -42603,7 +42615,7 @@ Draw a **labelled clamp** (bow, wing, hole, jaw, prongs) and the **maxillary and
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is matricing? Enumerate the new systems (*TPD4 questionnaire, p591*). Add wedges.
 * **Short Notes (5 Marks each):** (a) Matrices used in pedodontics (*TOP self-assessment, p298*); (b) Wedges; (c) Sectional matrix; (d) Ideal requirements of a matrix.
 * **Brief Answers (2 Marks each):** (1) Rationale for a matrix; (2) Light reflecting wedge; (3) T-band; (4) Wedge height; (5) Matrix for Class V.
@@ -42777,7 +42789,7 @@ Draw two molars in section with the **band and wedge** in place, and beside it t
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is air abrasion technology? (*TPD4 questionnaire, p591*) Describe its principle, procedure, uses and precautions.
 * **Short Notes (5 Marks each):** (a) Kinetic cavity preparation; (b) Operating parameters of air abrasion; (c) Advantages of air abrasion in children.
 * **Brief Answers (2 Marks each):** (1) Particle used; (2) Airdent; (3) RONDOflex plus; (4) Working distance; (5) Complication.
@@ -42950,7 +42962,7 @@ Draw a **nozzle at 45 degrees, 1 to 2 mm from a tooth**, with aluminium oxide pa
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify amalgam and write a note on its clinical application (*TPD4 questionnaire, p607*).
 * **Short Notes (5 Marks each):** (a) Requirements of an ideal restorative material; (b) Amalgamation reaction; (c) Trituration and condensation; (d) Creep; (e) Zinc free alloy (*TOP self-assessment, p320*).
 * **Brief Answers (2 Marks each):** (1) What is amalgam? (*TOP self-assessment, p320*); (2) Gamma 2 phase; (3) Mulling; (4) Delayed expansion; (5) Gallium alloy.
@@ -43161,7 +43173,7 @@ Draw **three frames**: oxide coated particle in mercury, dissolving surface with
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write about mercury toxicity (*TPD4 questionnaire, p607*) and the steps for mercury hygiene in the operatory.
 * **Short Notes (5 Marks each):** (a) Waste management of amalgam and other restorative materials (*TPD4 questionnaire, p607*); (b) Bonded amalgam restoration; (c) Copal varnish and resin bond under amalgam.
 * **Brief Answers (2 Marks each):** (1) Minamata disease; (2) Safe mercury level; (3) Amalgam tattoo; (4) Panavia EX; (5) Gallium alloy.
@@ -43314,7 +43326,7 @@ Draw a **cavity in section** with glass ionomer, etched margins and amalgam, bes
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify composites and explain its various types (*TPD4 questionnaire, p607*).
 * **Short Notes (5 Marks each):** (a) Types of composite resins (*TOP self-assessment, p320*); (b) Flowable composite; (c) Compomer; (d) Ormocer; (e) Silorane; (f) Giomer.
 * **Brief Answers (2 Marks each):** (1) Coupling agent; (2) Bowen; (3) Camphorquinone; (4) Dual cure; (5) Condensable composite.
@@ -43515,7 +43527,7 @@ Draw **four squares** of resin with macrofiller, microfiller, hybrid and flowabl
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the properties of composite resin and the clinical steps of its placement in a child.
 * **Short Notes (5 Marks each):** (a) Difference between conditioning and etching (*TOP self-assessment, p320*); (b) Prerequisites for etching (*TOP self-assessment, p320*); (c) Factors influencing polymerization; (d) Incremental build up; (e) Resin-dentin bonding.
 * **Brief Answers (2 Marks each):** (1) Smear layer (*TOP self-assessment, p320*); (2) Depth of cure; (3) LCTE; (4) HEMA allergy; (5) Contraindications of composite.
@@ -43734,7 +43746,7 @@ Draw a **cavity with oblique increments** of 2 mm, light within 1 mm at 90 degre
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the uses, advantages and disadvantages of calcium hydroxide? (*TPD4 questionnaire, p607*) Describe its role in endodontics (*TPD4 questionnaire, p607*).
 * **Short Notes (5 Marks each):** (a) Mechanism of action of calcium hydroxide; (b) Weeping canal; (c) Lining materials; (d) Zinc oxide eugenol.
 * **Brief Answers (2 Marks each):** (1) Who introduced calcium hydroxide? (2) Three histologic zones; (3) Dycal; (4) pH; (5) Quicklime.
@@ -43919,7 +43931,7 @@ Draw a **pulp section** under calcium hydroxide with the three zones, and the ch
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify GIC and give its composition (*TPD4 questionnaire, p607*). Add the setting reaction (*TOP self-assessment, p320*).
 * **Short Notes (5 Marks each):** (a) Setting reaction of glass ionomer; (b) Classification by intended application; (c) Properties of glass ionomer; (d) Dispensing and mixing.
 * **Brief Answers (2 Marks each):** (1) ASPA IV; (2) Role of tartaric acid; (3) Cryolite; (4) Powder liquid ratios; (5) Tri cure.
@@ -44152,7 +44164,7 @@ Draw a **glass particle under acid attack** releasing calcium, aluminium and flu
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the modifications of GIC? (*TPD4 questionnaire, p607*) Add indications, contraindications, merits and demerits.
 * **Short Notes (5 Marks each):** (a) Resin modified glass ionomer (*TOP self-assessment, p320*); (b) Ion exchange adhesion (*TOP self-assessment, p320*); (c) Water balance; (d) Cermet; (e) Compomer versus glass ionomer.
 * **Brief Answers (2 Marks each):** (1) Miracle mix; (2) Fluoride reservoir; (3) Anhydrous cement; (4) Fuji IX; (5) Bioactive materials.
@@ -44350,7 +44362,7 @@ Draw **cement, ion enriched layer and tooth** with crossing ions, and a **fluori
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the recent advances in tooth coloured restorative materials used in children.
 * **Short Notes (5 Marks each):** (a) Zirconomer; (b) Nanoionomer; (c) Nanocomposite; (d) Smart or stimuli responsive composite; (e) Antimicrobial composite; (f) Modifications of GIC (*TPD4 questionnaire, p607*).
 * **Brief Answers (2 Marks each):** (1) White amalgam; (2) Filler of zirconomer; (3) Release on command; (4) Bonding of nanoionomer; (5) Zirconomer in ART.
@@ -44520,7 +44532,7 @@ Draw **conventional glass ionomer, nanoionomer and zirconomer** as three squares
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define, classify and explain the concept of minimal intervention (*TPD4 questionnaire, p613*).
 * **Short Notes (5 Marks each):** (a) Principles of minimal intervention; (b) Faults of the surgical approach; (c) Repair versus replacement of restorations.
 * **Brief Answers (2 Marks each):** (1) White-spot lesion; (2) Extension for prevention; (3) Role of chlorhexidine; (4) Who began the concept?
@@ -44641,7 +44653,7 @@ Draw a **staircase of four steps**, control, remineralize, minimal surgery and r
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is Mount and Hume's classification? (*TPD4 questionnaire, p613*) Add the management of each lesion.
 * **Short Notes (5 Marks each):** (a) Size 0 lesion; (b) Fissure protection; (c) Transitional restoration.
 * **Brief Answers (2 Marks each):** (1) Site 2; (2) Size 3; (3) Speed of proximal caries; (4) Fissure seal versus fissure protection.
@@ -44802,7 +44814,7 @@ Draw a **molar with three sites** marked, and a **row of five teeth** with lesio
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe conservative cavity designs for proximal lesions in children.
 * **Short Notes (5 Marks each):** (a) Design of tunnel cavity preparation (*TPD4 questionnaire, p613*); (b) Slot cavity design (*TPD4 questionnaire, p613; TOP self-assessment, p320*); (c) Proximal approach (*TPD4 questionnaire, p613*); (d) Merits and demerits of tunnel cavity preparation (*TOP self-assessment, p320*).
 * **Brief Answers (2 Marks each):** (1) Minibox; (2) Blind tunnel; (3) Critical pH; (4) Why a radiopaque material?
@@ -44950,7 +44962,7 @@ Draw **three molars in section**: a tunnel under an intact ridge, a slot through
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe recent modifications in restorations: preventive resin restoration and lamination.
 * **Short Notes (5 Marks each):** (a) Preventive resin restoration; (b) Sandwich or lamination technique; (c) Smart materials; (d) Glass ionomer rest-a-seal.
 * **Brief Answers (2 Marks each):** (1) Three groups of preventive resin restoration; (2) Biomimetic material; (3) Why laminate? (4) Etching time in lamination.
@@ -45011,7 +45023,7 @@ Draw **three molars in section**: a tunnel under an intact ridge, a slot through
 9. Composite in increments of not more than **3.0 mm**, each lit for at least **40 seconds**. **Overbuild** a little.
 10. Contour, then a final light activation of at least **40 seconds**.
 
-* **Conflict:** increments up to 3.0 mm here; **1 to 2 mm** is the optimum in TPD4 Reference p596.
+* **Answer: up to 2 mm.** The book: increments up to 3.0 mm here; **1 to 2 mm** is the optimum in TPD4 Reference p596.
 
 
 #### 5. Smart Materials
@@ -45104,7 +45116,7 @@ Draw **three fissures** for Groups A, B and C with their burs and fillings, and 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the management of deep caries in children with current evidence.
 * **Short Notes (5 Marks each):** (a) Stepwise excavation; (b) Resin infiltration; (c) Benefits and risks of restorative therapy; (d) Molar-incisor hypomineralization and restoration.
 * **Brief Answers (2 Marks each):** (1) Three criteria to restore; (2) Partial excavation; (3) Active surveillance; (4) Uses of resin infiltration.
@@ -45245,7 +45257,7 @@ Draw **four molars in section**: complete, stepwise, partial and no removal, sho
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define ART and explain the working positions of the operator (*TPD4 questionnaire, p620*).
 * **Short Notes (5 Marks each):** (a) Instruments and materials of ART (*TPD4 questionnaire, p620*); (b) Assistance and patient position; (c) Saliva control in ART; (d) Origin of ART.
 * **Brief Answers (2 Marks each):** (1) Indication of ART (*TOP self-assessment, p320*); (2) Dental hatchet; (3) Use of petroleum jelly; (4) Eye to tooth distance; (5) Expand ART.
@@ -45414,7 +45426,7 @@ Draw a **clock around the patient's head** with operator and assistant, the **he
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the procedure of ART (*TPD4 questionnaire, p619*) with its advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Reasons for hand instruments in ART; (b) Why glass ionomer in ART; (c) ART versus interim therapeutic restoration; (d) Press finger technique.
 * **Brief Answers (2 Marks each):** (1) Average life of ART; (2) Conditioner in ART; (3) Special groups for ART; (4) Postoperative instruction.
@@ -45451,7 +45463,7 @@ Draw a **clock around the patient's head** with operator and assistant, the **he
 * **Mix:** thick. The **gloved finger is the matrix** and stays until the initial set, so the filling remains dry.
 * Cover with **varnish**. Adjust occlusion with **spoon excavators** (TPD4 uses the sharp carver).
 
-**Conflict:** TPD4 says the cavity is acid-etched and speaks of micro tags (p617, p619). For glass ionomer TOP is firm: always **condition**, not etch (p304).
+**Answer: condition with polyacrylic acid, do not etch.** The books: TPD4 says the cavity is acid-etched and speaks of micro tags (p617, p619). For glass ionomer TOP is firm: always **condition**, not etch (p304).
 
 
 #### 4. Advantages and Disadvantages
@@ -45595,7 +45607,7 @@ Draw **six frames**: open with hatchet, excavate, condition, fill, finger press,
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give the indications and classification of stainless steel crowns (*TPD4 questionnaire, p637*).
 * **Short Notes (5 Marks each):** (a) Different types of stainless steel crowns (*TOP self-assessment, p332*); (b) Composition of stainless steel crowns; (c) Nickel-base crowns.
 * **Brief Answers (2 Marks each):** (1) Define stainless steel crown; (2) What is 18-8 steel?; (3) Who introduced the stainless steel crown?; (4) Precontoured crown; (5) Role of chromium.
@@ -45617,7 +45629,7 @@ Draw **six frames**: open with hatchet, excavate, condition, fill, finger press,
 | **1968** | **Mink and Bennett** crown preparation, still used, the most comprehensive and successful | TPD4 p621, year from reference list p637 |
 | **1966** | Simplified technique of **Rapp**; also **Castaldi** | TPD4 p621, year from reference list p637 |
 
-**Conflict:** 1947 by a company (TPD4) and 1950 by Humphrey (TOP). Quote both with the source.
+**Answer: Humphrey, 1950**, for use in children (TOP); a company had made them from 1947 (TPD4).
 
 
 #### 3. Why Primary Teeth Need Them, and Objectives
@@ -45735,7 +45747,7 @@ Rocky Mountain, **Prime Pedo**, 3M, Inconel, NuSmile *(TPD4 p622)*. TPD Referenc
 
 **In the exam:** give one full column and name its source. All three give nickel at 70 percent or more and chromium at 14 to 15 percent.
 
-**Conflict:** TPD4 stresses that the Ion crown is hard to adapt; TOP praises its formability but also speaks of its hardness and the difficulty of manipulating it on p328.
+**Answer:** Ion crowns come pre-contoured and need little trimming, but the harder metal resists adjustment. The books: TPD4 stresses that the Ion crown is hard to adapt; TOP praises its formability but also speaks of its hardness and the difficulty of manipulating it on p328.
 
 
 #### 7. High-Yield Viva Pearls & Rapid Review
@@ -45825,7 +45837,7 @@ Draw three crowns side by side: **untrimmed** (straight wall, flat edge), **pret
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the indications of stainless steel crowns (*TOP self-assessment, p332*)? Add contraindications, advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Pre-operative evaluation before a stainless steel crown; (b) Crown versus multisurface amalgam; (c) Stainless steel crowns in hypoplastic teeth.
 * **Brief Answers (2 Marks each):** (1) Four contraindications; (2) Why crown a pulp treated tooth?; (3) Crown in single tooth crossbite; (4) Limit of bite opening; (5) Two disadvantages.
@@ -46050,7 +46062,7 @@ Draw a **decision chart**: restorable, root resorption less than half, no mobili
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe in detail the procedure of stainless steel crown placement (*TPD4 questionnaire, p637*). Use this topic for the tooth and the next one for the crown.
 * **Short Notes (5 Marks each):** (a) Crown selection; (b) Proximal reduction; (c) Evaluation criteria for tooth preparation; (d) Buccal and lingual reduction: is it needed?
 * **Brief Answers (2 Marks each):** (1) How much occlusal reduction should be done (*TOP self-assessment, p332*); (2) Which surface should be reduced first (*TOP self-assessment, p332*); (3) Finish line; (4) Bur for proximal slice; (5) Pliers used for crowns.
@@ -46216,9 +46228,9 @@ The names do not agree. In the viva give the **number with its job** and the sou
 
 #### 9. High-Yield Viva Pearls & Rapid Review
 
-* **Conflict to quote:** occlusal reduction 1.0 to 1.5 mm *(TPD4 p626)* or 1.5 to 2.0 mm *(TOP p326)*. TOP's own figure caption prints 1.0 to 1.5 mm *(p327)*.
-* **Conflict to quote:** taper 2 to 5 degrees *(TPD4 p626)* or 10 degrees *(TOP p326)*.
-* **Conflict inside TOP:** buccolingual reduction is "unnecessary or very minimal" *(p326)*, yet the criteria ask for at least 0.5 mm *(p328)*.
+* **Answer: 1.0 to 1.5 mm.** The books: occlusal reduction 1.0 to 1.5 mm *(TPD4 p626)* or 1.5 to 2.0 mm *(TOP p326)*. TOP's own figure caption prints 1.0 to 1.5 mm *(p327)*.
+* **Answer: slight taper, 2 to 5 degrees.** The books: taper 2 to 5 degrees *(TPD4 p626)* or 10 degrees *(TOP p326)*.
+* **Answer: minimal, about 0.5 mm**, only where a bulge stops the crown seating. The book: buccolingual reduction is "unnecessary or very minimal" *(p326)*, yet the criteria ask for at least 0.5 mm *(p328)*.
 * **Catch question:** what retains the crown? Undercuts of the uncut buccal and lingual walls, the crimped margin and the cement.
 
 
@@ -46304,7 +46316,7 @@ Draw a **proximal view and a buccal view** of the prepared molar inside the outl
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** After tooth preparation, describe the adaptation and cementation of a stainless steel crown.
 * **Short Notes (5 Marks each):** (a) How is crimping accomplished and what are its uses (*TPD4 questionnaire, p637*); (b) Spedding's principles; (c) Contouring; (d) Cements for stainless steel crowns; (e) Checking the final fit.
 * **Brief Answers (2 Marks each):** (1) What is snap fit of a crown (*TOP self-assessment, p332*); (2) Shape of gingival margins; (3) Blanching; (4) Why varnish before zinc phosphate?; (5) Crimping pliers.
@@ -46364,7 +46376,7 @@ Draw a **proximal view and a buccal view** of the prepared molar inside the outl
 4. Seat lingual first and press buccally. **Resistance** should be felt as it slips over the buccal bulge.
 5. Margins must be in the sulcus **without blanching**.
 
-**Conflict:** TPD4 removes the dam for the trial *(p628)*; TOP wants it kept until cementation to prevent aspiration *(p332)*.
+**Answer:** keep the dam on through the trial; if it blocks seating, remove it and guard the airway with gauze. The books: TPD4 removes the dam for the trial *(p628)*; TOP wants it kept until cementation to prevent aspiration *(p332)*.
 
 
 #### 5. Contouring
@@ -46431,7 +46443,7 @@ Draw a **proximal view and a buccal view** of the prepared molar inside the outl
 * The stroke from margin to centre draws metal **closer to the tooth** without reducing height *(TOP p329)*.
 * **When:** before cementation; rough crowns collect plaque and inflame gingiva *(TOP p329)*.
 
-**Conflict:** sharp feather edge (TPD4) against blunt margin (TOP). Quote both.
+**Answer:** thin, smooth and polished, with no sharp burr. The books: sharp feather edge (TPD4), blunt margin (TOP).
 
 
 #### 9. Cementation
@@ -46575,7 +46587,7 @@ Draw the **smile, stretched S and frown**; a crown wall with the **middle third*
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) What is Hall's approach for placement of stainless steel crowns (*TPD4 questionnaire, p637*); (b) Hall versus conventional technique.
 * **Brief Answers (2 Marks each):** (1) Who gave the Hall technique?; (2) Two contraindications; (3) Role of separators; (4) Cement used; (5) Six stages.
 
@@ -46713,7 +46725,7 @@ Draw **six frames**: size, fill, seat, wipe, bite, clean, with the caries still 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the modifications of stainless steel crowns (*TPD4 questionnaire, p637; TOP self-assessment, p332*).
 * **Short Notes (5 Marks each):** (a) Complications of stainless steel crowns (*TPD4 p637; TOP p333*); (b) Crowns in areas of space loss; (c) Crown next to a Class II amalgam; (d) Management of an inhaled crown; (e) Open-face crown.
 * **Brief Answers (2 Marks each):** (1) Oversized crown; (2) Undersized crown; (3) Crown tilt; (4) Interproximal ledge; (5) Open contact.
@@ -46729,7 +46741,7 @@ Draw **six frames**: size, fill, seat, wipe, bite, clean, with the caries still 
 | **Order of work** | Finish and **cement one crown** before going to the next; if both are prepared at once, one may encroach on the other's space | Trim, contour and prepare **both for cementation together**, to adjust the interproximal space and contacts |
 | **Sequence** | - | Seat the **most distal** tooth first and go mesially |
 
-**Conflict:** quote both with the source.
+**Answer:** prepare and fit **both crowns before cementing either**, so the contact can be adjusted, and seat the most distal one first.
 
 
 #### 3. Crown Next to a Class II Amalgam
@@ -46918,7 +46930,7 @@ Draw an **oversized crown** cut and overlapped, an **undersized crown** with a w
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the options for restoring primary anterior teeth (*TPD4 questionnaire, p648*)?
 * **Short Notes (5 Marks each):** (a) Stainless steel crowns for anterior teeth and their modifications (*TPD4 questionnaire, p648*); (b) Preveneered stainless steel crowns; (c) Cheng crowns; (d) Open faced stainless steel crowns.
 * **Brief Answers (2 Marks each):** (1) Facial cut out crown; (2) Two drawbacks of preveneered crowns; (3) IncisaLock; (4) Pedo Pearls; (5) Effects of early loss of primary incisors.
@@ -47144,7 +47156,7 @@ Draw the **plain**, **open face** and **preveneered** crowns from the front and 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the indications, advantages and technique for placement of strip crowns (*TPD4 questionnaire, p648*).
 * **Short Notes (5 Marks each):** (a) Polycarbonate crowns (*TPD4 questionnaire, p648*); (b) Technique of polycarbonate crowns; (c) Modified polycarbonate crowns.
 * **Brief Answers (2 Marks each):** (1) Use of polycarbonate crowns (*TOP self-assessment, p332, printed "polycarboxylate"*); (2) Two contraindications; (3) Vent holes; (4) Why is the crown removed and reseated as acrylic sets?; (5) Composition of polycarbonate.
@@ -47201,7 +47213,7 @@ Draw the **plain**, **open face** and **preveneered** crowns from the front and 
 5. Cement.
 6. Check the final fit.
 
-**Conflict:** TPD4 gives a single figure of 2 mm without naming the surface; TOP separates 0.5 mm labiolingual and 1 to 2 mm incisal.
+**Answer: 1 to 2 mm incisal, about 0.5 mm on the other surfaces.** The books: TPD4 gives a single figure of 2 mm without naming the surface; TOP separates 0.5 mm labiolingual and 1 to 2 mm incisal.
 
 
 #### 5. Modified Polycarbonate Crowns
@@ -47352,7 +47364,7 @@ Draw **six frames**: prepare, trim and vent, fill, etch and bond, seat and cure,
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) What are Artglass crowns (*TPD4 questionnaire, p648*); (b) Explain the fabrication of shell crowns (*TPD4 questionnaire, p648*); (c) Recent developments in anterior crowns; (d) Zirconia crowns in primary teeth.
 * **Brief Answers (2 Marks each):** (1) Pedo Jacket; (2) New Millenium crowns; (3) Silicone positioner; (4) Filler content of Artglass; (5) Reduction for zirconia crowns.
 
@@ -47524,7 +47536,7 @@ Draw the **shell crown sequence** (cast, build-up, positioner, seating) and a **
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are preformed zirconia crowns? Describe their properties, indications, contraindications and the systems available.
 * **Short Notes (5 Marks each):** (a) Pre-formed zirconia crowns in pediatric dentistry (*TPD4 questionnaire, p1039*); (b) Indications and contraindications of zirconia crowns (*TPD4 questionnaire, p1039*); (c) Properties of zirconia.
 * **Brief Answers (2 Marks each):** (1) Ceramic steel; (2) Zir-Lock Ultra; (3) NuSmile Try-In crown; (4) Kids-e-Crown; (5) Mid-size Kinder Krowns.
@@ -47713,7 +47725,7 @@ Draw a **molar crown in section** on its preparation, label the **0.2 mm margin,
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write in detail the preparation technique for pre-formed zirconia crowns in pediatric dentistry (*TPD4 questionnaire, p1039*).
 * **Short Notes (5 Marks each):** (a) Cementation of zirconia crowns; (b) Advantages and disadvantages of zirconia crowns; (c) Modifying a zirconia crown.
 * **Brief Answers (2 Marks each):** (1) Passive fit; (2) Finish line for zirconia; (3) Why must a trimmed crown be polished?; (4) Donut shape bur; (5) Why does bleeding matter at cementation?
@@ -47892,7 +47904,7 @@ Draw **six frames** for a primary molar: selection, occlusal, supragingival cham
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the endodontic morphology of deciduous dentition (*TPD4 questionnaire, p656*).
 * **Short Notes (5 Marks each):** (a) What are the features of deciduous pulp cavity (*TPD4 questionnaire, p656*); (b) Pulp morphology of deciduous incisors; (c) Pulp morphology of the deciduous canine.
 * **Brief Answers (2 Marks each):** (1) When are primary roots completed?; (2) Why is the primary pulp chamber relatively larger?; (3) Shape of the incisor pulp chamber; (4) Longest primary root canal; (5) Mandibular central versus lateral incisor.
@@ -48089,7 +48101,7 @@ Draw the **maxillary central, mandibular central, mandibular lateral and canine*
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the pulp morphology of deciduous molars and its clinical significance.
 * **Short Notes (5 Marks each):** (a) Root canals of primary molars; (b) Pulp morphology of the maxillary first primary molar; (c) Pulp morphology of the mandibular second primary molar.
 * **Brief Answers (2 Marks each):** (1) Eastman burs; (2) Why is furcal perforation common?; (3) Number of pulp horns in each primary molar; (4) Ribbon-shaped canals; (5) Workers who described canal variations.
@@ -48273,7 +48285,7 @@ Draw a **primary molar** with its horns, thin walls, low furcation and ribbon ca
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) What is dental pulp and what is so special about it (*TOP self-assessment, p341*)?; (b) What are the important factors to be considered for planning pulp therapy (*TOP, p341*)?; (c) Primary objectives of pulp therapy (*TOP, p341*); (d) Functions of dental pulp (*TOP, p341*).
 * **Brief Answers (2 Marks each):** (1) What is the Zone of Weil (*TOP, p341*)?; (2) Apical foramen relocation; (3) Primary pulp organs; (4) Intrapulpal pressure; (5) Accessory canals; (6) How do accessory roots form?
 
@@ -48476,7 +48488,7 @@ Draw **dentin, odontoblasts, zone of Weil, cell rich zone and central pulp** in 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the diseases of pulp (*TPD4 questionnaire, p663*).
 * **Short Notes (5 Marks each):** (a) How will you differentiate clinically reversible pulpitis and symptomatic irreversible pulpitis (*TOP self-assessment, p341*)?; (b) Chronic hyperplastic pulpitis; (c) Internal resorption; (d) Pulp degenerations; (e) Dentinal hypersensitivity.
 * **Brief Answers (2 Marks each):** (1) Pink tooth; (2) Pulp stones; (3) Painful pulpitis; (4) Asymptomatic irreversible pulpitis; (5) Grossman's saying on reversible pulpitis.
@@ -48511,7 +48523,7 @@ Draw **dentin, odontoblasts, zone of Weil, cell rich zone and central pulp** in 
 6. Internal resorption.
 7. Pulp degenerations: atrophy, fibrosis, calcification.
 
-**Conflict:** TOP's list puts **internal resorption** under degeneration, but its text (p338) describes it as a form of **asymptomatic irreversible pulpitis**; TPD4 lists it separately. TOP starts with **hyperemia**, which TPD4 does not use.
+**Answer:** internal resorption is a sign of **irreversible inflammation**, listed separately. The books: TOP's list puts **internal resorption** under degeneration, but its text (p338) describes it as a form of **asymptomatic irreversible pulpitis**; TPD4 lists it separately. TOP starts with **hyperemia**, which TPD4 does not use.
 
 
 #### 3. Etiology
@@ -48702,7 +48714,7 @@ Draw a **flowchart**: irritant, reversible pulpitis, irreversible pulpitis (symp
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the diseases of periapical tissues (*TPD4 questionnaire, p663*).
 * **Short Notes (5 Marks each):** (a) Acute periapical abscess; (b) Chronic periradicular abscess; (c) Periapical granuloma versus cyst; (d) Condensing osteitis.
 * **Brief Answers (2 Marks each):** (1) Recrudescent abscess; (2) Hallmark of acute apical periodontitis; (3) Rests in a radicular cyst; (4) Management of a sinus tract; (5) Two options for a periapical cyst.
@@ -48880,7 +48892,7 @@ Draw **six root apices**: widened ligament, abscess, sinus tract, sclerosed bone
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the methods for diagnosis of pulp and periapical pathologies (*TPD4 questionnaire, p663*)?
 * **Short Notes (5 Marks each):** (a) History of pain in a child; (b) Types of pain and their meaning; (c) Grading of tooth mobility; (d) Significance of the exposure site and bleeding.
 * **Brief Answers (2 Marks each):** (1) Three C's; (2) Menstrual toothache; (3) Percussion test in a child; (4) Transillumination; (5) Why is a pulp test unreliable in deciduous teeth?
@@ -49070,7 +49082,7 @@ Draw a **flowchart**: pain provoked or spontaneous, lingering or not, leading to
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify pulp testing (*TPD4 questionnaire, p673*). Describe thermal tests in detail.
 * **Short Notes (5 Marks each):** (a) Write a note on thermal tests of pulp vitality (*TPD4 questionnaire, p673*); (b) Cold tests; (c) Carbon dioxide snow; (d) Conventional pulp testing methods.
 * **Brief Answers (2 Marks each):** (1) Sensibility versus sensitivity; (2) Hydrodynamic forces; (3) DDM; (4) Odontotest; (5) Dangers of the heat test.
@@ -49274,7 +49286,7 @@ Draw **four curves** of pain against time: none, normal, reversible and irrevers
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain electric pulp testing with its principle and procedure (*TPD4 questionnaire, p673*).
 * **Short Notes (5 Marks each):** (a) Why electrical pulp tester is unreliable in children (*TOP self-assessment, p341*)?; (b) False positive and false negative responses; (c) History of electric pulp testing.
 * **Brief Answers (2 Marks each):** (1) Conducting medium; (2) Site of the probe tip; (3) Plexus of Raschkow; (4) Pacemaker and pulp tester; (5) Odontometer.
@@ -49304,7 +49316,7 @@ Draw **four curves** of pain against time: none, normal, reversible and irrevers
 3. **Inflamed** pulps had a much **lower threshold**.
 4. Teeth with normal enamel responded best **near the neck**.
 
-**Conflict:** Futy found the neck best; Jacobson found the incisal or occlusal two-thirds most consistent *(p667)*.
+**Answer:** place the tip on the **incisal edge or cusp tip side**, away from the gingiva. The studies: Futy found the neck best; Jacobson found the incisal or occlusal two-thirds most consistent *(p667)*.
 
 
 #### 3. Working Principle
@@ -49465,7 +49477,7 @@ Draw the **circuit**: tester, probe with paste, enamel and dentin, pulp, patient
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe pulp vitality tests (*TPD4 questionnaire, p673*). What are the recent modifications in the area of pulp testing (*TPD4 questionnaire, p673*)?
 * **Short Notes (5 Marks each):** (a) Laser Doppler flowmetry; (b) Pulse oximetry; (c) Test cavity; (d) Anesthetic test; (e) Thermography.
 * **Brief Answers (2 Marks each):** (1) Perfusion units; (2) Physiometric tests; (3) Hughes Probeye camera; (4) Dual wavelength spectrometry; (5) Pulp hemogram.
@@ -49647,7 +49659,7 @@ Draw a tooth with a **single probe** and splint for laser Doppler, and a tooth w
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate and explain the limitations of pulp testing (*TPD4 questionnaire, p673*).
 * **Short Notes (5 Marks each):** (a) Why electrical pulp tester is unreliable in children (*TOP self-assessment, p341*)?; (b) Sensitivity and specificity of pulp tests; (c) Pulp testing after trauma.
 * **Brief Answers (2 Marks each):** (1) False positive result; (2) False negative result; (3) Control tooth; (4) Effect of drugs on pulp testing.
@@ -49727,7 +49739,7 @@ Draw a tooth with a **single probe** and splint for laser Doppler, and a tooth w
 * **Leading questions** by the dentist bring false positive or negative answers *(TPD4 p672)*.
 * The unpleasant stimulus may cause **behavior management** problems *(TPD4 p672)*.
 * **TOP Reference (p340):** primary and immature permanent teeth may lack full alpha myelinated axon innervation until **4 to 5 years after eruption**; fewer pain receptors, less response. Thermal and electric tests "cannot be considered reliable vitality tests for children".
-* **Accuracy in primary teeth, Nagarathna et al., 2015:** electric 0.814, cold 0.777, heat 0.759 *(TPD4 p668)*. **Conflict:** the chapter gives these figures and also calls the same tests not completely reliable in children *(p672)*.
+* **Accuracy in primary teeth, Nagarathna et al., 2015:** electric 0.814, cold 0.777, heat 0.759 *(TPD4 p668)*. **Answer:** useful but **not fully reliable in children**; confirm with history and a radiograph. The chapter gives these figures and also calls the same tests not completely reliable in children *(p672)*.
 * **Better option:** tests based on the **pulpal vasculature** *(TPD4 p673)*; the pulse oximeter did better than the electric test in children's molars (**Shahi et al., 2015**, *p668*).
 
 
@@ -49814,7 +49826,7 @@ Draw a **two by two table**: pulp vital or nonvital against response or no respo
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the recent modifications in the area of pulp testing (*TPD4 questionnaire, p673*)?
 * **Short Notes (5 Marks each):** (a) Cholesteric liquid crystals; (b) Xenon 133 washout; (c) Color power Doppler; (d) Thermographic imaging; (e) Gas desaturation.
 * **Brief Answers (2 Marks each):** (1) Interleukin-1 in periapical lesions; (2) Optical reflection vitalometry; (3) Goho's study; (4) Normal pulpal blood flow; (5) Why is blood circulation the best determinant of vitality?
@@ -50002,7 +50014,7 @@ Draw the **xenon 133 curves** (vital falling, pulpless flat), the **oxygen satur
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify endodontic instruments and outline the goals of biomechanical preparation (*TPD4 questionnaire, p682*).
 * **Short Notes (5 Marks each):** (a) Explain the concept of ISO standardization of endodontic instruments (*TPD4 questionnaire, p682*); (b) Grossman's and Ingle's classifications; (c) Color coding of files.
 * **Brief Answers (2 Marks each):** (1) D0 and D16; (2) Taper of a standard file; (3) Who made the first endodontic hand instrument?; (4) Half sizes; (5) Chemomechanical preparation.
@@ -50198,7 +50210,7 @@ Draw a **file** with D0 and D16, the **16 mm** cutting part, the nominal length,
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Write a note on broaches (*TPD4 questionnaire, p682*); (b) What are obturating instruments (*TPD4 questionnaire, p682*)?; (c) Lentulo-spiral; (d) Endodontic explorer; (e) Basic endodontic instruments.
 * **Brief Answers (2 Marks each):** (1) Miller needles; (2) Rubber stopper; (3) Spreader versus plugger; (4) Groove in the endodontic syringe; (5) Endodontic excavator.
 
@@ -50350,7 +50362,7 @@ Draw the **smooth broach, barbed broach, spreader, plugger, lentulo-spiral and e
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain and differentiate between K files, H files, reamers and Ni-Ti files (*TPD4 questionnaire, p682*).
 * **Short Notes (5 Marks each):** (a) What are the recent modifications of K files (*TPD4 questionnaire, p682*)?; (b) H files in primary teeth; (c) Nickel-titanium files; (d) Modifications of the H file.
 * **Brief Answers (2 Marks each):** (1) K-Flex file; (2) Safety H file; (3) Flutes per mm in file and reamer; (4) Memory effect; (5) Kennedy's recommendation.
@@ -50526,7 +50538,7 @@ Draw the **K file, reamer, H file and K-Flex** with their flutes and cross-secti
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss root canal irrigation: desired functions, solutions, and devices.
 * **Short Notes (5 Marks each):** (a) Sodium hypochlorite; (b) EDTA and citric acid; (c) Chlorhexidine as an irrigant; (d) Irrigation needles; (e) EndoVac; (f) Sonic and ultrasonic irrigation.
 * **Brief Answers (2 Marks each):** (1) Substantivity; (2) Smear layer removal; (3) Dead-water zone; (4) Why a separate syringe for each solution?; (5) Luer-Lok design.
@@ -50715,7 +50727,7 @@ Draw the **sequence** NaOCl then EDTA or citric acid, and **two canals**: a need
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define indirect pulp capping. Discuss its rationale, objectives, indications, contraindications and the step-by-step procedure. (Textbook questionnaire item 1, *TPD4 Reference, p703*.)
 * **Short Notes (5 Marks each):** (a) Layers of carious dentin and their significance in indirect pulp capping; (b) Infected versus affected dentin; (c) Single-appointment versus two-appointment indirect pulp therapy; (d) Stepwise excavation technique.
 * **Brief Answers (2 Marks each):** (1) Who gave the objectives of indirect pulp capping and in which year? (2) After how many weeks is the tooth re-entered? (3) Name the three types of new dentin formed after IPC; (4) Name two caries detector dyes; (5) Who termed IPC "Reconstructed Dentin"?
@@ -50909,7 +50921,7 @@ Three distinct types of new dentin formation take place:
 * **1/5th of reparative dentin formation begins in less than 30 days.**
 * **After 3 months, 0.1 mm is formed.**
 
-### Rate of Reparative Dentin (two books differ - both kept)
+### Rate of Reparative Dentin (answer: about 1.5 microns a day)
 | Source | Statement |
 | :--- | :--- |
 | TPD4 Reference, p686 | 1/5th begins in less than 30 days; 0.1 mm after 3 months |
@@ -51051,7 +51063,7 @@ In a 15-mark answer draw a **section of a primary molar with a deep cavity** sho
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define direct pulp capping. Give its indications, contraindications and procedure, and describe the materials used as pulp capping agents.
 * **Short Notes (5 Marks each):** (a) Why is direct pulp capping contraindicated in primary teeth? (Textbook questionnaire item 3, *TPD4 Reference, p703*); (b) Calcium hydroxide as a pulp capping agent; (c) Histological changes after pulp capping.
 * **Brief Answers (2 Marks each):** (1) pH of calcium hydroxide; (2) Composition of the two Dycal pastes; (3) Who described histological changes after pulp capping? (4) Who introduced BMP? (5) Success rate of MTA pulp capping.
@@ -51178,7 +51190,7 @@ Vitality maintained; no prolonged post-treatment signs or symptoms of sensitivit
 
 ### Direct Pulp Capping in Primary Teeth: a Dissenting Study *(TPD4 Reference, p686)*
 * **Sujlana A et al. (2017)** concluded that DPC **should not be disregarded as a treatment option in primary teeth**. Calcium hydroxide still remains the **"gold standard"** for DPC in primary teeth and is even the active product providing success with MTA.
-* **Conflict within the same chapter, both kept:** the limitation box on p689 still says that direct pulp capping is primarily contraindicated in primary teeth and that lasers are the only option with demonstrated success. The examination answer is the contraindication; quote Sujlana as the recent opinion.
+* **Answer: contraindicated in primary teeth.** The limitation box on p689 still says that direct pulp capping is primarily contraindicated in primary teeth and that lasers are the only option with demonstrated success. The examination answer is the contraindication; quote Sujlana as the recent opinion.
 
 ### Success Rate in Direct Pulp Capping, Primary Teeth (Table 8.6) *(TOP Reference, p346)*
 | Year | Author | Age | Material | Observation | Success % |
@@ -51335,7 +51347,7 @@ Draw a **molar section with a small pin point exposure** capped by **Ca(OH)2** u
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give the definition, indications, contraindications and classification of pulpotomy. Describe the procedure of formocresol pulpotomy. (Textbook questionnaire items 5 and 6, *TPD4 Reference, p703*.)
 * **Short Notes (5 Marks each):** (a) Buckley's formocresol: composition, dilution and mechanism of action; (b) Histological changes after formocresol pulpotomy; (c) Concerns about formocresol toxicity.
 * **Brief Answers (2 Marks each):** (1) Composition of Buckley's formula; (2) How is 1/5th dilution prepared? (3) Current application time of formocresol; (4) Who described histological zones? (5) Minimum root length required for pulpotomy.
@@ -51431,7 +51443,7 @@ It prevents tissue autolysis by bonding to the proteins. The bonding is of pepti
 | At least **2/3rd of root length** still present to ensure reasonable functional life | Tooth possesses at least **2/3rd of its root length** |
 | Young permanent tooth with vital exposed pulp and incompletely formed apices | In mixed dentition a primary tooth is preferable to a space maintainer |
 
-**Conflict kept:** TPD4 prints "History of only spontaneous pain" as an indication, whereas TOP states that pain, if present, is neither spontaneous nor persistent; the exam answer should state that spontaneous persistent pain points to radicular involvement (TOP), and quote both if asked.
+**Answer: no spontaneous pain.** Spontaneous or persistent pain means the radicular pulp is involved. TPD4 prints "History of only spontaneous pain" as an indication, whereas TOP states that pain, if present, is neither spontaneous nor persistent.
 
 ### Contraindications
 | TPD4 Reference (p689) | TOP Reference (p349) |
@@ -51659,7 +51671,7 @@ Draw a **primary molar** showing: coronal pulp removed, **formocresol-fixed stum
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the alternatives to formocresol pulpotomy in primary teeth.
 * **Short Notes (5 Marks each):** (a) Glutaraldehyde pulpotomy and its advantages over formocresol (TOP self-assessment item 7, *TOP Reference, p369*); (b) Mortal pulpotomy (TOP item 8); (c) Electrosurgical pulpotomy; (d) Two-visit devitalization pulpotomy.
 * **Brief Answers (2 Marks each):** (1) Concentration of ferric sulfate used; (2) Name the three two-visit devitalizing pastes; (3) Who introduced glutaraldehyde? (4) Laser used for pulpotomy; (5) Electrode distance in electrosurgical pulpotomy.
@@ -51981,7 +51993,7 @@ Draw a **flowchart from the amputated pulp stump** to the three categories: **de
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the newer materials used for pulpotomy (Textbook questionnaire item 7, *TPD4 Reference, p703*) and discuss apexogenesis.
 * **Short Notes (5 Marks each):** (a) Mineral trioxide aggregate (questionnaire item 8); (b) Cvek's pulpotomy (questionnaire item 4); (c) Apexogenesis.
 * **Brief Answers (2 Marks each):** (1) pH of MTA before and after setting; (2) Growth factors in lyophilized platelet preparation; (3) Who proposed Cvek's pulpotomy? (4) Depth of partial pulpotomy; (5) Define apexogenesis.
@@ -52305,7 +52317,7 @@ Draw a **young permanent incisor with an open apex** showing a **complicated cro
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the newer materials used for pulpotomy? Describe Biodentine in detail and compare it with MTA. (Textbook questionnaire item 7, *TPD4 Reference, p703*.)
 * **Short Notes (5 Marks each):** (a) Biodentine; (b) Portland cement as a pulpotomy agent; (c) Platelet-rich plasma in pulp therapy; (d) Pulpotec; (e) Natural agents in pulpotomy.
 * **Brief Answers (2 Marks each):** (1) Composition of Biodentine powder; (2) Setting time of Biodentine; (3) Who introduced PRP? (4) Name the five plants in Ankaferd blood stopper; (5) What does bismuth oxide do in MTA?
@@ -52569,7 +52581,7 @@ Draw a **primary molar** with the coronal pulp removed, **Biodentine** on the st
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define pulpectomy and give its indications and contraindications. Explain the procedure of pulpectomy in primary molars. (Textbook questionnaire items 1 and 2, *TPD4 Reference, p718*.)
 * **Short Notes (5 Marks each):** (a) Root canal anatomy of primary molars; (b) Single visit versus multiple visit pulpectomy; (c) Access opening in primary teeth; (d) Lesion sterilization and tissue repair (guideline).
 * **Brief Answers (2 Marks each):** (1) Why is "pulp canal treatment" preferred to pulpectomy in primary teeth? (2) Interval between pulpectomy appointments; (3) Working length in primary teeth; (4) Who gave indications for multiple visit pulpectomy? (5) Approach for access in maxillary primary incisors.
@@ -52848,7 +52860,7 @@ Draw a **mandibular primary molar** in three panels: **(1) access and deroofing*
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the materials used for obturation of primary teeth and explain their ideal properties. Describe the obturation techniques. (Textbook questionnaire items 3 and 4, *TPD4 Reference, p718*.)
 * **Short Notes (5 Marks each):** (a) Zinc oxide eugenol as a root canal filling material for primary teeth; (b) Vitapex; (c) Iodoform pastes (KRI, Maisto).
 * **Brief Answers (2 Marks each):** (1) Who gave the ideal requirements? (2) Who advocated the lentulospiral technique? (3) Composition of KRI paste; (4) Why is gutta percha contraindicated? (5) Gauge of mechanical syringe needle; (6) Bidirectional spiral; (7) NaviTip; (8) Hollow tube effect.
@@ -53018,7 +53030,7 @@ Barr et al. 82.3 percent; Gould 86.1 percent; Coll et al. 86.1 percent; Barcelos
 | **Grover et al.** | **Pastinject** most effective among lentulo spiral, bidirectional spiral, Pastinject and pressure syringe |
 | **Pandranki et al.** | With Endoflas, motor driven lentulo spiral and pluggers were almost equally efficient; both better than NaviTip |
 
-**Conflict kept:** most studies favour the lentulo spiral, but Grover et al. ranked Pastinject first *(p711)*.
+**Answer: lentulo spiral.** Most studies favour the lentulo spiral, but Grover et al. ranked Pastinject first *(p711)*.
 
 ### Instruments *(TPD4 Reference, p710-711; TOP Reference, p361-363)*
 Endodontic pressure syringe (syringe barrel, threaded plunger, wrench, threaded needle); mechanical syringe with **30 gauge** needle; tuberculin syringe with standard **26 gauge, 3/8th inch** needle; endodontic plugger with rubber stop; lentulospiral on micromotor handpiece (Fig. 8.9); endodontic instrument holder (Fig. 8.10); reamer; amalgam plugger; paper points; wet cotton pellet.
@@ -53186,7 +53198,7 @@ Draw a **primary molar root** with four labelled inset methods: **pressure syrin
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Lesion sterilization and tissue repair; (b) Triple antibiotic paste; (c) Newer obturating materials for primary teeth.
 * **Brief Answers (2 Marks each):** (1) NIET; (2) Ratio of the three mixture; (3) Endoflas-CF; (4) Calen paste; (5) Which drug of the mixture discolors teeth?
 
@@ -53379,7 +53391,7 @@ Draw a **primary molar** with **antibiotic paste on the pulpal floor**, glass io
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define apexification. Discuss its indications, materials and procedure, and differentiate it from apexogenesis. (Textbook questionnaire items 5 and 6, *TPD4 Reference, p718*.)
 * **Short Notes (5 Marks each):** (a) Frank's criteria for apexification (questionnaire item 7); (b) MTA apical barrier versus calcium hydroxide apexification; (c) Problems in treating an immature incisor with a necrotic pulp.
 * **Brief Answers (2 Marks each):** (1) Define apexification (Cohen); (2) What is a blunderbuss canal? (3) How short of the apex is Ca(OH)2 placed? (4) When is the tooth re-entered? (5) Which file size tests the apical barrier?
@@ -53675,7 +53687,7 @@ Draw **two immature incisors with blunderbuss canals**: **(A) Ca(OH)2** filling 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify rotary endodontic systems (*TPD4 questionnaire, p730*). Add their development and features.
 * **Short Notes (5 Marks each):** (a) ProTaper system; (b) ProFile instrument; (c) History of rotary endodontics.
 * **Brief Answers (2 Marks each):** (1) Oltramare; (2) Giromatic; (3) Heroshaper; (4) Speed of the K3 system; (5) Disadvantage of Light-speed.
@@ -53854,7 +53866,7 @@ Draw a **tree** of the five groups and a **bar chart of speeds** of the Ni-Ti sy
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the technique of biomechanical preparation using ProTaper rotary system in children (*TPD4 questionnaire, p730*).
 * **Short Notes (5 Marks each):** (a) What are the precautions to be exercised while using rotary system in children (*TPD4 questionnaire, p730*)?; (b) What are the recent modifications in rotary endodontics (*TPD4 questionnaire, p730*)?; (c) Cleaning of rotary Ni-Ti instruments.
 * **Brief Answers (2 Marks each):** (1) Why is the S1 file avoided?; (2) Why is crown-down not needed?; (3) Role of the H file; (4) Reciproc; (5) M-Wire; (6) Working length in a primary tooth; (7) Why is floss tied to hand files?
@@ -54068,7 +54080,7 @@ Draw the **file choice** (SX, S1, S2, F), the **steps** and a **ribbon canal wit
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the different rotary systems used in primary tooth? (*TPD4 questionnaire item 3, p730*.) Add the technique of one system.
 * **Short Notes (5 Marks each):** (a) Kedo file system; (b) PrimePedo files; (c) Pro-AF-Baby files.
 * **Brief Answers (2 Marks each):** (1) Who introduced Kedo files? (2) Variably variable taper; (3) Kedo-SG blue; (4) Use of the U1 file; (5) B0 file.
@@ -54158,7 +54170,7 @@ Length, taper, colors, tip sizes and uses of D1, E1 and U1 are the same in all t
 
 **Features (Fig. 56.9B):** controlled memory, short length, stopper marker ring, better durability and fatigue resistance.
 
-**Conflict kept:** starting the engine after entering the orifice *(p726)* differs from the general rule to insert and withdraw while rotating *(p729)*.
+**Answer:** enter and leave the canal with the file **already rotating**. The book: starting the engine after entering the orifice *(p726)* differs from the general rule to insert and withdraw while rotating *(p729)*.
 
 
 #### 7. Technique: Pro-AF-Baby
@@ -54266,7 +54278,7 @@ Draw **three columns** (Kedo, PrimePedo, Pro-AF-Baby) and, under each, the file 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define pulp revascularization. Discuss its rationale and the biological concept of regenerative endodontics.
 * **Short Notes (5 Marks each):** (a) What are the triads of tissue regeneration (*TPD4 questionnaire, p1048*)? (b) Difference between pulp regeneration and revascularization (*TPD4 questionnaire, p1048*); (c) Scaffolds in regenerative endodontics; (d) Platelet-rich fibrin.
 * **Brief Answers (2 Marks each):** (1) Revitalization; (2) SCAP; (3) Ideal properties of a scaffold; (4) Chitosan; (5) Three goals of Banchs and Trope.
@@ -54499,7 +54511,7 @@ Draw an **immature root** with SCAP at the open apex, a scaffold in the canal an
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is the procedure for revascularization and what are its limitations (*TPD4 questionnaire, p1048*)?
 * **Short Notes (5 Marks each):** (a) Triple antibiotic paste; (b) Case selection for regenerative endodontics; (c) Follow-up after revascularization; (d) Autologous fibrin matrix.
 * **Brief Answers (2 Marks each):** (1) Why is epinephrine avoided?; (2) Role of EDTA; (3) Concentration of NaOCl and why; (4) Material for the coronal seal; (5) Why is instrumentation of the walls avoided?
@@ -54717,7 +54729,7 @@ Draw **four immature roots** in a row: irrigation, antibiotic paste under Cavit,
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the problems, merits and limitations of revascularization of immature necrotic teeth.
 * **Short Notes (5 Marks each):** (a) Histology of the regenerated tissue; (b) Discoloration after revascularization and its prevention; (c) Limitations of revascularization (*TPD4 questionnaire, p1048*).
 * **Brief Answers (2 Marks each):** (1) Collapse of MTA; (2) Root Canal Projector; (3) Four healing outcomes; (4) Two merits; (5) Goals of apexogenesis by Webber.
@@ -54896,7 +54908,7 @@ Draw **four roots** showing canal obliteration, cementum with PDL, cementum with
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the features of children's gingiva *(TPD4 questionnaire, p738)* and compare it with the adult gingiva.
 * **Short Notes (5 Marks each):** (a) Attached gingiva in children; (b) Interdental papilla, col and saddle area; (c) Retrocuspid papilla; (d) Gingival sulcus and gingival fluid.
 * **Brief Answers (2 Marks each):** (1) Mucogingival junction; (2) Free gingiva; (3) Interdental clefts; (4) Sulcus depth in children; (5) Passive smoking and the gingiva.
@@ -54954,7 +54966,7 @@ Draw **four roots** showing canal obliteration, cementum with PDL, cementum with
 * **Lingual, mandible:** widest on the molars, narrowest on the incisors and canines, about **1.8 mm**.
 * Width increases from the primary to the permanent dentition and with age.
 
-**Conflict on one page:** the range is 0 to 6 mm in one line and 1 to 9 mm for the facial maxillary gingiva in the next *(TPD4 p736)*. Quote each with its site.
+**Answer: 1 to 9 mm**, widest over the incisors and narrowest over the first premolars. The page: the range is 0 to 6 mm in one line and 1 to 9 mm for the facial maxillary gingiva in the next *(TPD4 p736)*.
 
 **Korean study, Ihn-Ah Yoo, age 6 to 12 years** *(TPD4 p737)*
 
@@ -55080,7 +55092,7 @@ Draw **spaced primary incisors** with papillary, marginal and attached gingiva, 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Tabulate the differences between the periodontium of a child and an adult, and correlate the clinical with the microscopic features.
 * **Short Notes (5 Marks each):** (a) Stippling; (b) Consistency of the gingiva in children; (c) Cementum; (d) Position of the gingiva during eruption.
 * **Brief Answers (2 Marks each):** (1) What type of oral mucosa is the gingiva? *(TOP self-assessment, p685)*; (2) When does stippling start to appear? *(TOP p685)*; (3) Clinical crown; (4) Acellular cementum.
@@ -55183,7 +55195,7 @@ Marginal and attached gingiva round primary teeth are **very flaccid and retract
 #### 8. High-Yield Viva Pearls & Rapid Review
 
 * **Catch question:** which part of the gingiva is never stippled? The marginal gingiva *(TOP p668)*.
-* **Catch question:** stippling age? 3 years in TPD4, about 5 years in TOP. State both.
+* **Catch question:** stippling age? From about **3 years** (TPD4), clear by about 5 (TOP).
 * **Catch question:** does a wide ligament space in a child mean disease? No, it is normal *(TPD4 p737)*.
 
 
@@ -55266,7 +55278,7 @@ Draw **two halves of a tooth section**. Child: round margin, wide ligament, thic
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define gingivitis and explain its stages *(TPD4 questionnaire, p743)*. What are the different types of gingivitis seen in children? *(TPD4 p743)*
 * **Short Notes (5 Marks each):** (a) Stages of gingivitis, Page and Schroeder; (b) Eruption gingivitis; (c) Pubertal gingivitis; (d) Plasma cell gingivitis; (e) Chronic marginal gingivitis in children.
 * **Brief Answers (2 Marks each):** (1) Established lesion; (2) Mouth breathing gingivitis; (3) Life preserver-like bulge; (4) Predominant cell of the early lesion; (5) Gingival epulis of puberty.
@@ -55430,7 +55442,7 @@ Draw a **time line** from day 0 to over a month with four boxes: initial, early,
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, differential diagnosis and management of acute herpetic gingivostomatitis in a child.
 * **Short Notes (5 Marks each):** (a) Herpetic gingivostomatitis *(TPD4 questionnaire, p743)*; (b) Laboratory diagnosis of herpes simplex infection; (c) Oral manifestations of HIV disease.
 * **Brief Answers (2 Marks each):** (1) Herpes labialis; (2) Tzanck smear; (3) Prodrome; (4) Dyclonine hydrochloride; (5) Linear gingival erythema.
@@ -55600,7 +55612,7 @@ Draw a **flow**: exposure, 99% subclinical, prodrome, vesicles, ulcers, healing 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the etiology, clinical features and treatment of ANUG *(TPD4 questionnaire, p743)*.
 * **Short Notes (5 Marks each):** (a) Predisposing factors of ANUG; (b) Primary and secondary diagnostic signs; (c) Treatment of ANUG in a child.
 * **Brief Answers (2 Marks each):** (1) Trench mouth; (2) Cancrum oris; (3) Fusospirochetal complex; (4) Punched-out papillae; (5) Wooden sensation of teeth.
@@ -55756,7 +55768,7 @@ Draw **lower incisors** with cratered, punched-out papillae covered by a gray sl
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the types of gingival enlargement seen in children? *(TOP self-assessment, p685)* Discuss drug-induced gingival enlargement and its management.
 * **Short Notes (5 Marks each):** (a) Management of drug-induced gingival enlargement *(TPD4 questionnaire, p743)*; (b) Conditioned gingival enlargement; (c) Leukemic gingival enlargement; (d) Gingival abscess; (e) Pyogenic granuloma.
 * **Brief Answers (2 Marks each):** (1) Drugs that cause gingival enlargement *(TOP p685)*; (2) Combined enlargement; (3) Scorbutic gingiva; (4) Gingival cyst; (5) PIGO.
@@ -55954,7 +55966,7 @@ Draw a **tree of enlargements** and a sketch of **lobulated phenytoin overgrowth
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify gingival and periodontal disease in children *(TPD4 questionnaire, p752)*.
 * **Short Notes (5 Marks each):** (a) International Workshop classification, 1999; (b) AAP classification, 1989; (c) European classification, 1993.
 * **Brief Answers (2 Marks each):** (1) Periodontitis; (2) Generalized periodontitis; (3) Clinical attachment loss grades; (4) Refractory periodontitis.
@@ -56105,7 +56117,7 @@ Draw the **flowchart** health, gingivitis, periodontitis with its side branches.
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss early-onset periodontitis in children and adolescents: types, clinical features, radiographic findings, microbiology and management.
 * **Short Notes (5 Marks each):** (a) Localized juvenile periodontitis *(TPD4 questionnaire, p752)*; (b) Prepubertal periodontitis; (c) Characteristic features of juvenile periodontitis *(TOP self-assessment, p685)*; (d) Necrotizing ulcerative periodontitis.
 * **Brief Answers (2 Marks each):** (1) Arc-shaped bone loss; (2) Hart's criteria; (3) Why tetracycline; (4) Incidental attachment loss; (5) Adult periodontitis.
@@ -56194,7 +56206,7 @@ TPD4 p745 on the localized form: moderate plaque, little inflammation but **blee
 | **Ethnic** | Indo-Pakistani | Blacks | Blacks | Blacks |
 | **Genetic basis** | Not a key feature | Yes | Yes | Little research |
 
-**Conflict on attachment loss:** Hart's criteria need over 4 mm and over 5 mm *(p745-746)*; Table 59.2 uses over 3 mm for both *(p746)*.
+**Answer:** use Hart's limits, over **4 mm** for localized and over **5 mm** for generalized. The books: Hart's criteria need over 4 mm and over 5 mm *(p745-746)*; Table 59.2 uses over 3 mm for both *(p746)*.
 
 
 #### 6. Etiology of Juvenile Periodontitis
@@ -56326,7 +56338,7 @@ Draw **lower second premolar, first molar and second molar** with an arc of bone
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiopathogenesis of periodontitis in children and the host's protective mechanisms.
 * **Short Notes (5 Marks each):** (a) Enumerate the organisms causing gingival and periodontal disease in children *(TPD4 questionnaire, p752)*; (b) Protective mechanisms of the periodontium; (c) Role of interleukin-1.
 * **Brief Answers (2 Marks each):** (1) Gingival crevicular fluid in defense; (2) E-selectin; (3) Species associated with health; (4) Collagenase.
@@ -56465,7 +56477,7 @@ Draw the **two panels**: IL-8 calling a neutrophil through a vessel wall, and IL
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the influence of systemic diseases on periodontitis in children and adolescents. Add a note on premature loss of primary teeth.
 * **Short Notes (5 Marks each):** (a) Papillon-Lefevre syndrome; (b) Hypophosphatasia *(TOP self-assessment, p685)*; (c) Cyclic neutropenia *(TOP p685)*; (d) Histiocytosis X; (e) Chediak-Higashi syndrome.
 * **Brief Answers (2 Marks each):** (1) Floating teeth; (2) Retinoids; (3) Leukocyte adhesion deficiency; (4) Ehlers-Danlos type VIII; (5) Risk factors in children *(TPD4 questionnaire, p752)*.
@@ -56677,7 +56689,7 @@ Draw a **decision map**: child with premature tooth loss, then the clue (palms a
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** How will you screen, diagnose and manage periodontal disease in a child or adolescent?
 * **Short Notes (5 Marks each):** (a) Basic periodontal examination in children; (b) Prevention of periodontal disease in children and adolescents; (c) Risk factors for gingival disease in children *(TPD4 questionnaire, p752)*.
 * **Brief Answers (2 Marks each):** (1) Index teeth; (2) Codes 0 to 4; (3) Four A's; (4) Supportive therapy.
@@ -56806,7 +56818,7 @@ Draw the **six-box grid** of index teeth and a **ladder of codes 0-4** with find
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define infection control terms. Describe the personal protective equipment and hand hygiene used in pediatric dental practice.
 * **Short Notes (5 Marks each):** (a) Write a note on personal protective equipment (questionnaire item 1, *TPD4 Reference, p768*); (b) Describe handwashing for infection control in detail (item 2); (c) Surface barriers; (d) Glove types and indications.
 * **Brief Answers (2 Marks each):** (1) Define sterilization; (2) What are universal precautions? (3) What is blow-by? (4) What is strike through? (5) Who is the father of oral microbiology?
@@ -57041,7 +57053,7 @@ Draw a **clinician in protective equipment** labelled eyewear or face shield, th
 
 #### 1. Likely Exam Questions & Classification of Agents
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the procedure of sterilization in detail (questionnaire item 4, *TPD4 Reference, p768*).
 * **Short Notes (5 Marks each):** (a) What is disinfection and what are the agents used for it? (item 3); (b) Describe the working of autoclave (item 5); (c) Sterilization monitoring; (d) Sterilization of handpieces.
 * **Brief Answers (2 Marks each):** (1) Chemiclave parameters; (2) Flash sterilization; (3) Biological indicator; (4) Two high level disinfectants; (5) Why is ethylene oxide not used in private practice?
@@ -57286,7 +57298,7 @@ Draw a **cycle**: receive, clean (ultrasonic 8 to 10 minutes), inspect, pack wit
 
 #### 1. Likely Exam Questions & Classification of Waste
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Write a note on management of biomedical waste in dental operatory (questionnaire item 6, *TPD4 Reference, p768*); (b) What are the OSHA regulations? (item 7); (c) Dental unit water line contamination; (d) Safe handling of sharps.
 * **Brief Answers (2 Marks each):** (1) Items for the yellow bag; (2) How are needles recapped? (3) CFU limit for dental water; (4) Name four nonregulated wastes; (5) How full should a sharps container be?
 
@@ -57447,7 +57459,7 @@ Draw **four containers** in yellow, red, blue or white and black. Write two or t
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify local anesthetics (questionnaire item 1, *TPD4 Reference, p789*). Add composition and mechanism of action.
 * **Short Notes (5 Marks each):** (a) What are the ideal requirements of LA solution? (item 2); (b) What is the mechanism of action of local anesthesia? (item 3); (c) What is the role of vasoconstrictor when given with a local anesthetic agent? (*TOP p477*); (d) What are the constituents and their concentrations in a local anesthetic solution? (*TOP p477*).
 * **Brief Answers (2 Marks each):** (1) Role of sodium metabisulfite; (2) Fungicide used; (3) Which theory explains benzocaine? (4) Enzyme that breaks down esters; (5) Name a quinoline anesthetic.
@@ -57652,7 +57664,7 @@ Draw the **three-part molecule** (aromatic ring, ester or amide chain, amine) an
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the local anesthetic agents used in children with their maximum doses.
 * **Short Notes (5 Marks each):** (a) Write a short note on lignocaine (questionnaire item 4, *TPD4 Reference, p789*); (b) Articaine; (c) Prilocaine and methemoglobinemia; (d) Mepivacaine in children.
 * **Brief Answers (2 Marks each):** (1) Maximum dose of lidocaine with adrenaline; (2) Treatment of methemoglobinemia; (3) Why is bupivacaine avoided in children? (4) Drug allergy that contraindicates articaine; (5) Agent with a thiophene ring.
@@ -57675,7 +57687,7 @@ Draw the **three-part molecule** (aromatic ring, ester or amide chain, amine) an
 | **Chloroprocaine 2%** | 11 mg/kg (p773) | Not given | Not given |
 | **Procaine** | 15-20 mg/kg (p773) | Not given | Not given |
 
-[NOTE] The books differ most for lidocaine with adrenaline: 7 mg/kg against 4 mg/kg. In the exam quote both with their source. TOP prints "4-8 mg/kg" for mepivacaine 3%; the page image is clear, but the range is unusually wide and may be a misprint.
+[NOTE] **Answer for a child: lidocaine 4.4 mg/kg, not above 300 mg, with or without adrenaline**, the long-standing AAPD dental maximum (extra). TPD4 gives 7 mg/kg with adrenaline, the manufacturer's limit; TOP gives 4 mg/kg. TOP prints "4-8 mg/kg" for mepivacaine 3%; the page image is clear, but the range is unusually wide and may be a misprint; **use 4.4 mg/kg**.
 
 ### Worked Example (extra, invented weight)
 A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
@@ -57854,7 +57866,7 @@ Draw a **bar chart** of maximum dose in mg/kg: bupivacaine 1.3, lidocaine plain 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain anterior, middle and posterior superior alveolar nerve blocks (questionnaire item 5, *TPD4 Reference, p789*).
 * **Short Notes (5 Marks each):** (a) Write a note on infiltration anesthesia (item 6); (b) Nasopalatine nerve block; (c) Greater palatine nerve block; (d) Intraligamentary injection.
 * **Brief Answers (2 Marks each):** (1) Needle gauge and length for block and infiltration (*TOP p477*); (2) Tooth root spared by the posterior superior alveolar block; (3) Volume for a nasopalatine block; (4) Define field block; (5) Intraseptal injection.
@@ -58068,7 +58080,7 @@ Draw the **maxillary arch from below** with the incisive papilla, the greater pa
 
 #### 1. Likely Exam Questions & Classification
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe in details the indications, area of activity, technique of injection of inferior alveolar nerve block in children (questionnaire item 7, *TPD4 Reference, p789*).
 * **Short Notes (5 Marks each):** (a) What are the considerations for an inferior alveolar nerve block in a child? (*TOP p477*); (b) Vazirani-Akinosi technique; (c) Mental nerve block; (d) Long buccal nerve block.
 * **Brief Answers (2 Marks each):** (1) Level of the mandibular foramen at 3, 6 and 12 years; (2) Four landmarks of the inferior alveolar block; (3) Depth of the long buccal injection; (4) Name the open mouth technique for a mandibular nerve block; (5) Area numbed by the mental block.
@@ -58097,7 +58109,7 @@ Draw the **maxillary arch from below** with the incisive papilla, the greater pa
 | About 6 years | **At** the occlusal plane | At | TOP p472, p474 |
 | Over 6 years (figure: 12 years) | **Above** | Above | TOP p472, p474 |
 
-[NOTE] The books differ between 6 and 12 years: TPD4 injects **at** the plane for the whole period, TOP goes **above** it after 6 years. The age table of TPD4 is new in the 4th edition. Quote both.
+[NOTE] The books differ between 6 and 12 years: TPD4 injects **at** the plane for the whole period, TOP goes **above** it after 6 years. The age table of TPD4 is new in the 4th edition. **Answer: at the plane from 6 to 12 years, above it after 12.**
 
 > **TPD4:** "In children mandibular foramen is situated at a level lower than the occlusal plane of primary teeth. So, injection is made at a lower level and posteriorly." *(TPD4 Reference, p784)*
 
@@ -58263,7 +58275,7 @@ Draw **three rami** side by side with the occlusal plane as a dotted line. Put t
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the recent modifications in the field of local anesthesia? (questionnaire item 8, *TPD4 Reference, p789*).
 * **Short Notes (5 Marks each):** (a) What is Wand? (item 9); (b) EMLA; (c) Electronic dental anesthesia; (d) Topical anesthetics in children.
 * **Brief Answers (2 Marks each):** (1) Two flow rates of the Wand; (2) Composition of EMLA; (3) Two contraindications to electronic dental anesthesia; (4) Jet injection; (5) Iontophoresis.
@@ -58430,7 +58442,7 @@ Draw the **Wand**: computer unit with cartridge, microtubing, pen-like handpiece
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the recent modifications in the field of local anesthesia? (questionnaire item 8, *TPD4 Reference, p789*). Use this topic together with the Wand, EMLA and electronic dental anesthesia.
 * **Short Notes (5 Marks each):** (a) Vibrating devices for painless injection; (b) Jet injectors; (c) Intraosseous anesthesia; (d) Single Tooth Anesthesia; (e) Buzzy system; (f) Periodontal ligament injection.
 * **Brief Answers (2 Marks each):** (1) Principle of jet injection; (2) Teeth covered by the AMSA block; (3) What does DPS stand for? (4) Disadvantage of Stabident; (5) Calibration of an insulin syringe.
@@ -58636,7 +58648,7 @@ Draw **three panels**: a bee and vibrating tip closing the pain gate; a jet stre
 
 #### 1. Likely Exam Questions & Classification
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify the complications of local anesthesia. Describe those of special concern in children and their management.
 * **Short Notes (5 Marks each):** (a) Local anesthetic toxicity; (b) Lip biting; (c) Facial paralysis after an inferior alveolar block; (d) Allergy to local anesthetics.
 * **Brief Answers (2 Marks each):** (1) Four causes of toxicity; (2) Why is syncope rare in children? (3) Cause of trismus; (4) Primary versus secondary complication; (5) Which preservative causes allergy?
@@ -58800,7 +58812,7 @@ Draw a **rising ladder** with plasma level from 0 to 24 mcg/mL on the side and t
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the indications and contraindications for tooth extraction? (questionnaire item 1, *TPD4 Reference, p800*; self-assessment item 3, *TOP Reference, p482*). Add preoperative preparation.
 * **Short Notes (5 Marks each):** (a) Contraindications of extraction in children; (b) Pre-extraction radiograph; (c) What are the pediatric considerations in oral surgery? (*TOP p482*).
 * **Brief Answers (2 Marks each):** (1) Define ideal extraction; (2) Two absolute contraindications; (3) Rubber band extraction; (4) Waiting time after irradiation; (5) Diet advice for a diabetic child.
@@ -58977,7 +58989,7 @@ Draw a **three-column decision chart**: extract now, wait or consult, and never 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the techniques of extraction (questionnaire item 2, *TPD4 Reference, p800*). Add principles and positions.
 * **Short Notes (5 Marks each):** (a) Explain the principles of extraction (item 3; *TOP p482* item 2); (b) What are the operating positions for extracting different teeth? (item 4); (c) Extraction of roots.
 * **Brief Answers (2 Marks each):** (1) Odontotomy; (2) Moon's probe; (3) Elevator as a wedge; (4) Chair height for maxillary teeth; (5) Open beak technique.
@@ -59158,7 +59170,7 @@ Draw three sockets side by side: **expansion** with forceps, **lever and fulcrum
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write a note on extraction of deciduous teeth (questionnaire item 5, *TPD4 Reference, p800*). Add preparation of child and parent, forces and precautions.
 * **Short Notes (5 Marks each):** (a) Preoperative preparation of the parent and the child; (b) Forces used in primary teeth; (c) Management of a fractured primary root; (d) Behavior shaping before extraction.
 * **Brief Answers (2 Marks each):** (1) Why no curettage? (2) Fractured versus resorbed root end; (3) When to tell the child; (4) Euphemisms for the needle; (5) What if the tooth bud comes out?
@@ -59317,7 +59329,7 @@ Draw the **four root sections** with their force arrows, and a **primary molar w
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 to 15 Marks):** Complications of extraction in relation to children (questionnaire item 7, *TPD4 Reference, p800*; item 4, *TOP Reference, p482*).
 * **Short Notes (5 Marks each):** (a) Enumerate the postextraction instructions given to a patient (item 6, *TPD4 p800*; item 5, *TOP p482*); (b) Control of hemorrhage in children.
 * **Brief Answers (2 Marks each):** (1) Gel foam; (2) Hot salt water method; (3) Why no straw? (4) Prevention of dry socket; (5) Blood on the pillow.
@@ -59471,7 +59483,7 @@ Draw the **three-step bleeding ladder** (pressure, hot salt water, socket pack) 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the classifications of traumatic injuries to anterior teeth and explain Andreasen's classification in detail. (Textbook questionnaire item 1, *TPD4 Reference, p833*.)
 * **Long Essay (15 Marks):** Explain the Ellis and Davey classification and give the management of a Class IV injury. (Questionnaire item 2, *TPD4 Reference, p833*.)
 * **Short Notes (5 Marks each):** (a) Hallet's factors influencing dental trauma; (b) Etiology and predisposing factors of dental injuries in children; (c) Response of oral tissues to trauma; (d) Classify injuries to the permanent teeth in a pediatric patient (*TOP Reference, p532*).
@@ -60043,7 +60055,7 @@ Draw a **maxillary central incisor in longitudinal section** marked with fractur
 
 #### 1. Likely Exam Questions & Principles
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the history, clinical and radiographic examination of a child with traumatic injury to the anterior teeth.
 * **Short Notes (5 Marks each):** (a) Pulp testing after dental trauma; (b) Radiographic examination of dental injuries (IADT series); (c) Telephone advice to a parent after avulsion.
 * **Brief Answers (2 Marks each):** (1) What does a metallic percussion sound indicate? (2) Within what angle must the central beam lie to show a root fracture? (3) What is a Periotest? (4) Who introduced laser Doppler flowmetry for the pulp? (5) Why are pulp sensibility tests unreliable after trauma?
@@ -60210,7 +60222,7 @@ Draw a **flowchart**: ABC and cervical spine -> neurological signs (refer if pre
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify root fractures and explain their management. (Questionnaire item 3, *TPD4 Reference, p833*.)
 * **Long Essay (15 Marks):** Discuss the management of Ellis Class II and Class III fractures in a young permanent incisor.
 * **Short Notes (5 Marks each):** (a) Enamel infraction; (b) Crown-root fracture; (c) Vertical root fracture; (d) Reattachment of a fractured fragment.
@@ -60442,7 +60454,7 @@ Draw an **incisor with three horizontal fracture lines** - **cervical (near ging
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give the detailed management of luxation injuries. (Questionnaire item 4, *TPD4 Reference, p833*.)
 * **Short Notes (5 Marks each):** (a) Intrusive luxation; (b) Concussion versus subluxation; (c) Lateral luxation.
 * **Brief Answers (2 Marks each):** (1) Radiographic feature of lateral luxation; (2) How long to wait for re-eruption of a 2 mm intrusion? (3) Another name for extrusive luxation; (4) Which luxation shows the crown shorter? (5) Splinting period for extrusion.
@@ -60619,7 +60631,7 @@ Draw **five incisors in their sockets** side by side: **concussion** (normal pos
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is avulsion? Explain its management in the dental office with reference to reimplantation. (Questionnaire item 5, *TPD4 Reference, p833*.)
 * **Long Essay (15 Marks):** Explain the different types of storage media available for avulsed teeth. (Questionnaire item 6.)
 * **Short Notes (5 Marks each):** (a) Healing reactions after avulsive injury (item 8); (b) Ideal requirements of a storage medium; (c) Hank's balanced salt solution; (d) Precautions by parents after an avulsed tooth (*TOP Reference, p532*).
@@ -60879,7 +60891,7 @@ Draw a **decision chart**: avulsed permanent tooth -> extraoral time **less than
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Note (5 Marks):** Write a note on splinting. (Questionnaire item 7, *TPD4 Reference, p833*.)
 * **Short Note (5 Marks):** Procedure for composite (wire-composite) splinting.
 * **Brief Answers (2 Marks each):** (1) Define a splint; (2) Two contraindications of splinting; (3) What is a SVED splint? (4) IADT wire diameter; (5) Etching time for a composite splint.
@@ -61043,7 +61055,7 @@ Draw the **labial view of maxillary incisors** (13 to 23) with a **thin wire** b
 
 #### 1. Likely Exam Questions & Principles
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe trauma to the primary dentition and its management. (Questionnaire item 9, *TPD4 Reference, p833*.)
 * **Short Notes (5 Marks each):** (a) Effects of trauma to primary teeth on the developing permanent dentition; (b) Management of an intruded primary incisor; (c) Sequelae of dental injuries; (d) Prevention of dental injuries.
 * **Brief Answers (2 Marks each):** (1) Why are avulsed primary teeth not replanted? (2) What is root duplication? (3) Colour change meaning in a traumatized primary tooth (black versus yellow); (4) Frequency of enamel discoloration after primary trauma; (5) Who classified prevention into primary and secondary?
@@ -61135,7 +61147,7 @@ Symptoms; crown discoloration; signs of pulp necrosis and infection (sinus tract
 | **Kapur et al (2014)** | 3-year-old: avulsed primary central incisor; pulpectomy, then reimplantation with a multiflex wire and composite splint |
 | **Shanmugam HV et al (2011)** | 4-year-old girl: **surgical repositioning** as an alternative treatment for an intruded primary tooth |
 
-**Conflict inside the book:** the text says avulsed primary teeth are not reimplanted *(p830)* and that reimplantation is contraindicated *(p833)*, while the research box reports three replanted cases. In the exam answer "not replanted", as `TOP Reference` and the IADT guideline also say, and mention the case reports as isolated exceptions.
+**Answer: do not replant an avulsed primary tooth.** The text says avulsed primary teeth are not reimplanted *(p830)* and that reimplantation is contraindicated *(p833)*, while the research box reports three replanted cases. In the exam answer "not replanted", as `TOP Reference` and the IADT guideline also say, and mention the case reports as isolated exceptions.
 
 ### Treatment Modalities for a Traumatized Primary Incisor (Table 10.10) *(TOP Reference, p530)*
 | Trauma present | Pulp treatment | Restoration |
@@ -61244,7 +61256,7 @@ Draw a **primary maxillary incisor** with its **permanent successor germ palatal
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Principles of minor oral surgery in children, with flap design and suture materials.
 * **Short Notes (5 Marks each):** (a) What are the common suture materials used in children? (self-assessment item 1, *TOP Reference, p496*); (b) What are the requirements of flap design? (item 2); (c) What are the indications for incisional biopsy? (item 6); (d) Incision and drainage.
 * **Brief Answers (2 Marks each):** (1) Envelope flap; (2) Fixative for a biopsy; (3) When does a swelling "point"? (4) Suture for skin closure; (5) Why sound bone under a suture line?
@@ -61401,7 +61413,7 @@ Draw the **envelope flap with two releasing incisions** (broad base, about 100 d
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the clinical features and technique of removal of ranula (questionnaire item 2, *TPD4 Reference, p843*). Add mucocele.
 * **Short Notes (5 Marks each):** (a) Write a short note on mucocele (item 1, *TPD4 p843*); (b) What is the treatment of ranula? (item 4, *TOP p496*); (c) Why is enucleation contraindicated in ranula? (item 5, *TOP p496*); (d) Lesions of the newborn; (e) Eruption cyst.
 * **Brief Answers (2 Marks each):** (1) Epstein's pearls; (2) Bohn's nodules; (3) Plunging ranula; (4) Origin of the word ranula; (5) Ducts of Rivini.
@@ -61597,7 +61609,7 @@ Draw the **elliptical excision of a lower lip mucocele** with its glands, and a 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain maxillary frenectomy (questionnaire item 3, *TPD4 Reference, p843*). Describe the clinical implications and management of ankyloglossia (item 4).
 * **Short Notes (5 Marks each):** (a) What is a tongue-tie? (item 3, *TOP p496*); (b) Diagnosis of an abnormal frenum; (c) Z-plasty; (d) Timing of frenectomy in midline diastema.
 * **Brief Answers (2 Marks each):** (1) Frenectomy versus frenotomy; (2) Blanching test; (3) Tectolabial bands; (4) Heart-shaped tongue; (5) Bell shaped defect.
@@ -61777,7 +61789,7 @@ Draw the **maxillary midline** with the frenum outlined and the bell and diamond
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Management of odontogenic cysts in children.
 * **Short Notes (5 Marks each):** (a) What is marsupialization? (self-assessment item 7, *TOP Reference, p496*); (b) Traumatic bone cyst; (c) Removal of an impacted supernumerary tooth; (d) Odontoma; (e) SLOB rule.
 * **Brief Answers (2 Marks each):** (1) Marsupialization versus enucleation; (2) Best radiograph for a deeply impacted tooth with a cyst; (3) Types of odontoma; (4) Lining of a traumatic bone cyst.
@@ -61955,7 +61967,7 @@ Draw **marsupialization beside enucleation** of a dentigerous cyst, and the **SL
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 Marks):** Osteomyelitis of the jaws in children: etiology, features, radiology and treatment.
 * **Short Notes (5 Marks each):** (a) Acute osteomyelitis in infants; (b) Chronic osteomyelitis; (c) Radiological picture.
 * **Brief Answers (2 Marks each):** (1) Organism; (2) Sequestrum; (3) Saucerization; (4) Exanthemata that precede it.
@@ -62115,7 +62127,7 @@ Draw a **time line** from acute infection to sequestrum with the ten day radiogr
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 Marks):** Define apicoectomy. Give indications, contraindications and technique.
 * **Short Notes (5 Marks each):** (a) Indications and contraindications; (b) Flap design in apicoectomy; (c) Retrofilling materials.
 * **Brief Answers (2 Marks each):** (1) Purpose of the bevel; (2) How much root is removed? (3) Ochsenbein-Luebke flap.
@@ -62262,7 +62274,7 @@ Draw four incisors in sequence: **lesion and filled canal**, **flap and bony win
 
 #### 1. Likely Exam Questions, Definitions & Epidemiology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give the incidence and site prevalence of maxillofacial trauma in children. (Textbook questionnaire item 1, *TPD4 Reference, p856*.)
 * **Long Essay (15 Marks):** Provide a brief narration on the history, clinical evaluation and emergent care in a pediatric trauma patient with maxillofacial injuries. (*TOP Reference, p532*.)
 * **Short Notes (5 Marks each):** (a) Radiographic examination in trauma patients (item 2); (b) Why are children less prone to midfacial fractures? (*TOP p532*); (c) Glasgow coma scale in children; (d) Differences between pediatric and adult trauma patients.
@@ -62552,7 +62564,7 @@ Draw a **child's skull beside an adult skull** showing the **large cranium and s
 
 #### 1. Likely Exam Questions, Definitions & Classification
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Management of facial soft tissue injuries in children; (b) Classification of soft tissue injuries; (c) Burns in children; (d) Bite wounds.
 * **Brief Answers (2 Marks each):** (1) Define abrasion; (2) What is accidental tattoo? (3) When are facial sutures removed? (4) When is secondary closure needed? (5) Minor burn in a child under 6 per ABA.
 
@@ -62698,7 +62710,7 @@ Draw a **through-and-through lip laceration** in cross-section with the **order 
 
 #### 1. Likely Exam Questions, Definitions & Classification
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features and management of mandibular fractures in children. (Questionnaire item 3, *TPD4 Reference, p856*.)
 * **Short Notes (5 Marks each):** (a) What are dentoalveolar fractures? (item 4); (b) Write a note on mandibular dislocation (item 7); (c) How does the treatment of condylar fractures differ in children? (*TOP p532*); (d) How does fixation of facial fractures in children differ from adults? (*TOP p532*).
 * **Brief Answers (2 Marks each):** (1) Splint used in a 1-year-old with a body fracture; (2) Why are monocortical screws used? (3) Duration of MMF in condylar fractures; (4) Commonest type of TMJ dislocation; (5) Which screws give no risk to tooth germs?
@@ -62906,7 +62918,7 @@ Draw (A) a **child mandible with an acrylic open cap splint held by two circumfe
 
 #### 1. Likely Exam Questions, Definitions & Classification
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the Le Fort fractures. (Questionnaire item 5, *TPD4 Reference, p856*.)
 * **Short Notes (5 Marks each):** (a) Clinical features and management of orbital fracture (item 6); (b) Classify and describe zygomatic fracture (item 8); (c) What is the impact of nasal and condylar injuries in children? (*TOP p532*); (d) Why are children less prone to midfacial fractures? (*TOP p532*).
 * **Brief Answers (2 Marks each):** (1) Other name of Le Fort I; (2) Radiographic sign of blowout fracture; (3) Jug handle view is for? (4) Why is antral packing avoided in children? (5) Characteristic nasal fracture in children.
@@ -63124,7 +63136,7 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define a medical emergency. Discuss the prevention and general management of medical emergencies in the child dental patient, and tabulate the common emergencies with their signs and treatment.
 * **Short Notes (5 Marks each):** (a) Prevention of medical emergencies; (b) Pediatric dosage schedule for emergency drugs; (c) Emergency preparedness of a pedodontic office.
 * **Brief Answers (2 Marks each):** (1) Define emergency; (2) First three concerns in any emergency; (3) Why are child doses listed as a range? (4) Epinephrine dose for a child in anaphylaxis; (5) Treatment of insulin shock in an unconscious child.
@@ -63204,6 +63216,8 @@ Draw a **frontal view of the facial skeleton** with the **Le Fort I** (horizonta
 | **Cardiac arrest** | 20-30 seconds of gasping respirations, respiratory arrest, no pulse, cyanosis, pupils dilated, centric and fixed | Place patient on floor, CPR until hospitalization |
 | **Adrenal crisis** | Past history of episodes, weakness, pallor, perspiration, weak and rapid pulse | Oxygen and supportive therapy until hospitalized; **Decadron IV or IM 1-4 mg (child)**, 4-6 mg (adult) |
 
+[WARNING] Extra, not in the book: the table prints "IV or intralingual" for epinephrine in anaphylaxis. Current guidelines give the first dose **intramuscularly** into the outer thigh: **0.01 mg/kg of 1:1000** (0.01 mL/kg), up to 0.3 mg in a child and 0.5 mg in an adult. Undiluted 1:1000 is not given as an IV bolus.
+
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
@@ -63277,7 +63291,7 @@ Draw a **flowchart**: prevention (history, examination, preparation), then stop 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define syncope. Describe its predisposing factors, stages, clinical features, management and prevention in the dental office. (Questionnaire item 4, *TPD4 Reference, p867*: "How do you manage syncope?")
 * **Short Notes (5 Marks each):** (a) Shock and its management in the dental setting (questionnaire item 1, *TPD4 Reference, p867*); (b) Hypotension during oral surgery; (c) Hypertensive episode in the dental chair.
 * **Brief Answers (2 Marks each):** (1) Define shock; (2) Shock position; (3) Dose of atropine; (4) Early signs of syncope; (5) When may dental treatment restart after syncope?
@@ -63500,7 +63514,7 @@ Draw the **dental chair lowered** with the head below the level of the feet and 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify hypersensitivity reactions. Describe the signs, symptoms and management of anaphylaxis in the dental office.
 * **Short Notes (5 Marks each):** (a) Management of anaphylaxis in the dental operatory (questionnaire item 2, *TPD4 Reference, p867*); (b) Gell and Coombs classification; (c) Angioedema.
 * **Brief Answers (2 Marks each):** (1) Drug of choice in anaphylaxis; (2) Child dose of epinephrine; (3) Which type is IgE mediated? (4) Two antihistamines with doses; (5) Why are corticosteroids not the first drug?
@@ -63651,7 +63665,7 @@ Draw **two columns** from one box "allergic signs": mild (skin only) leads to an
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss acute airway obstruction in the pediatric dental patient: causes, prevention, signs and management.
 * **Short Notes (5 Marks each):** (a) Management of an asthmatic attack in the dental chair; (b) Hyperventilation; (c) Swallowed and aspirated objects; (d) Dental considerations for the asthmatic child.
 * **Brief Answers (2 Marks each):** (1) Three ways to prevent aspiration; (2) Maneuver for an infant; (3) Phases of complete obstruction; (4) Extrinsic asthma; (5) Globus hystericus.
@@ -63886,7 +63900,7 @@ Draw a **flowchart**: can the child cough and speak? Yes: encourage coughing. No
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Management of angina pectoris in the dental office; (b) Differentiate angina from myocardial infarction; (c) Cardiopulmonary arrest; (d) Cerebrovascular accident.
 * **Brief Answers (2 Marks each):** (1) Dose of nitroglycerin; (2) Aspirin in infarction; (3) Elective surgery after infarction; (4) Signs of cardiac arrest; (5) What is a TIA?
 
@@ -64058,7 +64072,7 @@ Draw a **chest outline** with pain spreading to the left arm, shoulder, neck and
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the medical emergencies that may arise in a diabetic child in the dental office, with differential diagnosis and management.
 * **Short Notes (5 Marks each):** (a) Management of an epileptic seizure in the dental chair; (b) Acute adrenal insufficiency; (c) Steroid supplementation before dental treatment; (d) Status epilepticus.
 * **Brief Answers (2 Marks each):** (1) Kussmaul's respiration; (2) Dose of glucagon; (3) Pediatric dose of diazepam; (4) Addison's disease; (5) When is steroid supplementation not required?
@@ -64273,7 +64287,7 @@ Draw **two columns**, low sugar and high sugar, with skin, pulse, breath and ons
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Local anesthetic toxicity in a child: signs and management; (b) What is hypochlorite accident? (questionnaire item 3, *TPD4 Reference, p867*); (c) Epinephrine overdose; (d) Prevention of adverse drug reactions.
 * **Brief Answers (2 Marks each):** (1) Maximum dose of lidocaine; (2) Cause of slow onset toxicity; (3) Why aspirate? (4) Two drug interactions of epinephrine; (5) Three signs of a hypochlorite accident.
 
@@ -64433,7 +64447,7 @@ Draw **two teeth**: in one the irrigating needle is loose and fluid returns to t
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) What is CPR? (questionnaire item 1, *TPD4 Reference, p873*); (b) Why was A-B-C changed to C-A-B? (c) CPR guidelines for adults.
 * **Brief Answers (2 Marks each):** (1) Expand C-A-B; (2) Depth of adult compression; (3) Rate of compression; (4) Compression to ventilation ratio; (5) What is an AED?
 
@@ -64574,7 +64588,7 @@ Draw a **cycle of three circles**: C (two hands on the chest, at least 2 inches,
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the process of C-A-B in children (questionnaire item 2, *TPD4 Reference, p873*) and compare it with that in infants and adults.
 * **Short Notes (5 Marks each):** (a) CPR for infants; (b) Two-rescuer CPR; (c) Use of the AED.
 * **Brief Answers (2 Marks each):** (1) Compression depth in an infant; (2) Two-thumb encircling technique; (3) Ratio with two rescuers; (4) When to call for help if alone with a child; (5) Site of compression in a child.
@@ -64735,7 +64749,7 @@ Draw **three chests in a row**: adult with two hands, child with one hand, infan
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define general anesthesia and give its indications, contraindications and goals (questionnaire item 2, *TPD4 Reference, p882*).
 * **Short Notes (5 Marks each):** (a) What is preanesthetic medication? (item 1); (b) Properties of an ideal anesthetic; (c) History of general anesthesia.
 * **Brief Answers (2 Marks each):** (1) Four cardinal features; (2) Two contraindications; (3) Atropine in premedication; (4) Who first used ether? (5) Use of H2 blockers before anesthesia.
@@ -64915,7 +64929,7 @@ Draw **four pillars** under a roof "General anesthesia": no pain, sleep and amne
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain in detail the procedure for general anesthesia (questionnaire item 3, *TPD4 Reference, p882*).
 * **Short Notes (5 Marks each):** (a) Consent for general anesthesia; (b) Monitoring during general anesthesia; (c) Discharge advice to parents; (d) Care pathway for a child who needs extractions under GA.
 * **Brief Answers (2 Marks each):** (1) Minimum number of persons; (2) What is EUA? (3) Four parameters monitored; (4) When may fluids be given? (5) What is 4-handed dentistry used for here?
@@ -65102,7 +65116,7 @@ Draw the **care pathway** from referring dentist to assessment to hospital, with
 
 #### 1. Likely Exam Questions & Principle
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) What are the stages of anesthesia? (questionnaire item 4, *TPD4 Reference, p882*); (b) Describe the complications of general anesthesia (item 6); (c) Planes of surgical anesthesia.
 * **Brief Answers (2 Marks each):** (1) Guedel; (2) Stage of delirium; (3) Sign that plane 1 has ended; (4) Medullary paralysis; (5) Acid pneumonitis.
 
@@ -65236,7 +65250,7 @@ Draw a **chart with four columns** (stages 1 to 4) and split stage 3 into four p
 
 #### 1. Likely Exam Questions & Classification
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write a note on drugs used for general anesthesia (questionnaire item 5, *TPD4 Reference, p882*).
 * **Short Notes (5 Marks each):** (a) Propofol; (b) Ketamine and dissociative anesthesia; (c) Thiopentone sodium; (d) Clinical signs during nitrous oxide sedation; (e) Halothane.
 * **Brief Answers (2 Marks each):** (1) MAC of nitrous oxide; (2) Inducing agents; (3) Dose of propofol; (4) Why is recovery from thiopentone quick? (5) Desflurane vaporizer.
@@ -65451,7 +65465,7 @@ Draw the **classification tree** (inhalation: gas, volatile liquids; intravenous
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the principles of pediatric pharmacology? (questionnaire item 1, *TPD4 Reference, p885*).
 * **Short Notes (5 Marks each):** (a) Drug absorption in infants; (b) Hepatic and renal immaturity and drug toxicity; (c) Why neonates need lower antibiotic doses.
 * **Brief Answers (2 Marks each):** (1) Why are syrups avoided at night? (2) Minimum oxygen concentration during anesthesia; (3) Barbiturates and porphyria; (4) Effect of long steroid therapy on growth.
@@ -65586,7 +65600,7 @@ Draw an **infant outline** with three labelled organs: **gut** (low acid, slow e
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the various drug dosage formulas and explain in detail about dosage calculation using body surface area (questionnaire item 2, *TPD4 Reference, p885*).
 * **Short Notes (5 Marks each):** (a) Clark's and Young's rules; (b) Body surface area method; (c) Gabius' and Catzel's fractions.
 * **Brief Answers (2 Marks each):** (1) Fried's rule; (2) Dilling's rule; (3) DuBois formula; (4) Augsberger's rule.
@@ -65776,7 +65790,7 @@ Draw a **board of formulas** in two groups: weight or age rules (Clark, Young, C
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify analgesics and discuss their use in children with dosages (self-assessment item 2, *TOP Reference, p536*).
 * **Short Notes (5 Marks each):** (a) Pain perception and pain reaction; (b) AAPD guidelines on analgesics; (c) Combination therapy for pain; (d) Prescription after extraction of an infected tooth in a seven year old (self-assessment item 3, *TOP p536*).
 * **Brief Answers (2 Marks each):** (1) Paracetamol dose; (2) Ibuprofen dose; (3) Why not aspirin below 12 years; (4) Three narcotic analgesics.
@@ -65984,7 +65998,7 @@ Draw a **tooth, nerve and brain**. Mark where **peripheral** drugs act (at the i
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Principles of antibiotic therapy in children, with the AAPD guidelines for dental conditions.
 * **Short Notes (5 Marks each):** (a) Antibiotic prophylaxis: which cases need it? (self-assessment item 4, *TOP Reference, p536*); (b) Development of oral microflora; (c) Antibiotic resistance; (d) Complications of antibiotic therapy (item 5, *TOP p536*).
 * **Brief Answers (2 Marks each):** (1) Define antibiotic prophylaxis; (2) First oral streptococcus; (3) Antibiotic for an avulsed tooth; (4) Amoxicillin dose for prophylaxis.
@@ -66169,7 +66183,7 @@ Draw a **flow chart** from "child with a dental problem" to three columns: **No*
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Which are the antibiotics commonly prescribed in pediatric dentistry? Give doses, actions and side effects (self-assessment item 1, *TOP Reference, p536*).
 * **Short Notes (5 Marks each):** (a) Amoxicillin; (b) Metronidazole; (c) Cotrimoxazole; (d) Complications of antibiotic therapy (item 5, *TOP p536*).
 * **Brief Answers (2 Marks each):** (1) Child dose of amoxicillin; (2) Age limit of tetracycline; (3) Mode of action of erythromycin; (4) Drug for anaerobes.
@@ -66339,7 +66353,7 @@ Draw **one bacterial cell** with a wall, ribosomes, folic acid pathway and DNA. 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the indications and contraindications of general anesthesia (*TPD4 questionnaire, p1061*)? Add its advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Indications for inpatient and outpatient GA (*TPD4 questionnaire, p1061*); (b) Factors affecting decision making under GA (*TPD4 questionnaire, p1061*); (c) ASA physical status classification.
 * **Brief Answers (2 Marks each):** (1) When is GA cancelled?; (2) ASA class III; (3) FDA warning of 2017; (4) Four advantages of GA; (5) What does E denote in ASA?
@@ -66515,7 +66529,7 @@ Draw a **ladder**: chairside management possible, fit for GA today, ASA class an
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write in detail about the step by step procedure for performing a dental procedure under GA (*TPD4 questionnaire, p1061*).
 * **Short Notes (5 Marks each):** (a) Protocol for operative procedures under GA (*TPD4 questionnaire, p1061*); (b) Preanesthetic evaluation; (c) Consent for GA; (d) Discharge criteria.
 * **Brief Answers (2 Marks each):** (1) Why nasal intubation?; (2) Throat pack; (3) Why sevoflurane?; (4) Three ways to save time; (5) Laboratory tests before GA.
@@ -66749,7 +66763,7 @@ Draw the **child on the table** with nasal tube, throat pack, mouth prop, taped 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define handicapped child and list out its classification (questionnaire item 1, *TPD4 Reference, p910*). Discuss the factors to be considered before treating a handicapped child (*TOP Reference, p544*).
 * **Short Notes (5 Marks each):** (a) Nowak's classification (*TOP p544*); (b) Parental attitudes to handicap (*TOP p553*); (c) Reasons for inadequate dental care.
 * **Brief Answers (2 Marks each):** (1) Dental handicap; (2) Intrinsic handicap (*TOP p544*); (3) Disability versus handicap; (4) WHO definition; (5) Overprotection and underprotection.
@@ -66964,7 +66978,7 @@ Draw a **tree**: handicapped child, dividing into developmentally disabled and m
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the barriers in providing care to handicapped children? (questionnaire item 2, *TPD4 Reference, p910*)
 * **Short Notes (5 Marks each):** (a) Disability accessibility guidelines (item 3, *TPD4 p910*); (b) Preventive considerations in handicapped children (*TOP p544*); (c) Role of the dental assistant; (d) Wheelchair transfer.
 * **Brief Answers (2 Marks each):** (1) Slope of a ramp; (2) Modified toothbrush handle; (3) Concerns of the pediatric dentist; (4) Three types of transfer; (5) Fluoride for the handicapped child.
@@ -67154,7 +67168,7 @@ Draw the **route**: parking space, ramp, door, corridor and operatory, with one 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the features, oral manifestations and treatment implications in case of dental treatment of a child of mental retardation (questionnaire item 4, *TPD4 Reference, p910*).
 * **Short Notes (5 Marks each):** (a) Clinical features of Down's syndrome (*TOP p553*); (b) Oral manifestations of Down's syndrome (*TOP p553*); (c) Classification of mental retardation (*TOP p553*); (d) Learning disability; (e) IQ tests.
 * **Brief Answers (2 Marks each):** (1) What is IQ? (*TOP p553*); (2) Causes of mental retardation (*TOP p553*); (3) Brushfield's spots; (4) Omega palate; (5) Idiot, imbecile and moron.
@@ -67438,7 +67452,7 @@ Draw the **IQ scale** with both sets of cut-offs, and a **front face** in Down's
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is cerebral palsy? How do you manage the dental treatment for such patients? (questionnaire item 5, *TPD4 Reference, p910*)
 * **Short Notes (5 Marks each):** (a) Types of cerebral palsy (*TOP p553*); (b) Oral manifestations of cerebral palsy (*TOP p553*); (c) Home dental care; (d) Persistent neonatal reflexes.
 * **Brief Answers (2 Marks each):** (1) Four P's; (2) Athetosis; (3) Rumination, pouching and pica; (4) Radiographic techniques; (5) Monoplegia and paraplegia.
@@ -67685,7 +67699,7 @@ Draw the **brain** in side view with cortex, basal ganglia and cerebellum shaded
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify epilepsy. Describe the oral manifestations and the dental management of an epileptic child.
 * **Short Notes (5 Marks each):** (a) Office management of a seizure; (b) Oral manifestations of epilepsy; (c) Tonic-clonic seizure.
 * **Brief Answers (2 Marks each):** (1) Absence seizure; (2) Dilantin hyperplasia; (3) Drug of choice for sedation; (4) Drugs that promote seizures.
@@ -67849,7 +67863,7 @@ Draw a **time line** of the tonic-clonic seizure with the dentist's action under
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the features of childhood autism and the dental management of an autistic child.
 * **Short Notes (5 Marks each):** (a) Write a note on autism (questionnaire item 6, *TPD4 Reference, p910*); (b) Theories of autism; (c) Dental findings of an autistic child.
 * **Brief Answers (2 Marks each):** (1) Refrigerator mother theory; (2) Early signs of autism; (3) Rewards in behavior modification; (4) Papoose board; (5) Subtypes of ASD.
@@ -68027,7 +68041,7 @@ Draw a **time line** from birth to 24 months with the red flags, and below it th
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the dental management of a visually impaired child, or of a child with hearing loss.
 * **Short Notes (5 Marks each):** (a) Classification of hearing loss; (b) Etiology of deafness; (c) Do's and don'ts of conversing with a deaf patient; (d) Communication with a blind child.
 * **Brief Answers (2 Marks each):** (1) Definition of blindness; (2) Prelingual deafness; (3) Cocktail party effect; (4) Hearing aid and handpiece; (5) Ototoxic drugs.
@@ -68252,7 +68266,7 @@ Draw the **ear** in section with conductive (outer and middle) and sensorineural
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify heart disease in children and describe the dental management of a child with congenital heart disease.
 * **Short Notes (5 Marks each):** (a) Explain prophylactic antibiotic regimen (questionnaire item 7, *TPD4 Reference, p910*); (b) Infective endocarditis; (c) Rheumatic fever; (d) Procedures that need prophylaxis.
 * **Brief Answers (2 Marks each):** (1) Tetralogy of Fallot; (2) Jones criteria; (3) Dose of amoxicillin for a child; (4) Drug in penicillin allergy; (5) Distal shoe in heart disease.
@@ -68453,7 +68467,7 @@ Draw **two hearts**: left-to-right shunt (acyanotic) and right-to-left shunt (cy
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the oral manifestations and the dental management of a child with diabetes mellitus.
 * **Short Notes (5 Marks each):** (a) Hypoglycemic attack in the dental chair; (b) Oral manifestations of diabetes; (c) Type I versus type II diabetes.
 * **Brief Answers (2 Marks each):** (1) Diabetic sialadenosis; (2) Kussmaul's respiration; (3) Appointment timing; (4) Adrenaline in a diabetic.
@@ -68646,7 +68660,7 @@ Draw **two children** side by side, hypoglycemia and hyperglycemia, with skin, p
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the dental findings and management of a child with chronic renal failure (*TOP Reference, p580*).
 * **Short Notes (5 Marks each):** (a) Asthma in the dental office; (b) Cystic fibrosis; (c) Radiographic findings in renal disease.
 * **Brief Answers (2 Marks each):** (1) Why is caries low in cystic fibrosis? (2) Drugs avoided in asthma; (3) Brown tumor; (4) Timing of treatment and dialysis; (5) Steroid cover.
@@ -68838,7 +68852,7 @@ Draw the **renal jaw** (normal tooth with lamina dura beside a tooth without it,
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the oral manifestations of leukemia in children and the dental management of a leukemic child.
 * **Short Notes (5 Marks each):** (a) Classification of leukemia; (b) Sickle cell anemia; (c) Thalassemia major; (d) Aplastic anemia; (e) Oral features of deficiency anemias.
 * **Brief Answers (2 Marks each):** (1) Numb chin syndrome; (2) Platelet levels for dental care; (3) Hunter glossitis; (4) Chipmunk facies; (5) Diffusion hypoxia.
@@ -69060,7 +69074,7 @@ Draw the **platelet ladder** (100,000, 50,000, 20,000, 10,000) with what is allo
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the oral manifestation and management of hemophilic patient in dental operatory (questionnaire item 8, *TPD4 Reference, p910*).
 * **Short Notes (5 Marks each):** (a) Types of hemophilia (*TOP p579*); (b) Oral manifestations of platelet disorders (*TOP p580*); (c) Von Willebrand's disease; (d) Idiopathic thrombocytopenic purpura; (e) Replacement therapy (*TOP p579*).
 * **Brief Answers (2 Marks each):** (1) Antifibrinolytics (*TOP p579*); (2) Christmas disease; (3) DDAVP; (4) Local anesthesia in hemophilia; (5) Factor level for extraction.
@@ -69307,7 +69321,7 @@ Draw a **factor scale** (1, 5, 35, 40, 80 to 100 percent) and a **packed socket*
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the oral manifestations of HIV infection in children and the precautions in the dental office.
 * **Short Notes (5 Marks each):** (a) Modes of transmission; (b) Candidiasis in HIV and its treatment; (c) HIV associated gingivitis and periodontitis; (d) Disinfection against HIV.
 * **Brief Answers (2 Marks each):** (1) Causative factor of herpes zoster (*TOP Reference, p580*); (2) First seropositive infant in India (*TOP p580*); (3) Window period; (4) Hairy leukoplakia; (5) Zidovudine.
@@ -69581,7 +69595,7 @@ Draw the **virus** with GP120 docking on **CD4**, then RNA, DNA and provirus; be
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the development of palate (questionnaire item 1, *TPD4 Reference, p928*).
 * **Short Notes (5 Marks each):** (a) Primary palate; (b) Elevation of the palatal shelves; (c) Historical perspective of cleft surgery.
 * **Brief Answers (2 Marks each):** (1) Submucous cleft palate; (2) Velopharyngeal insufficiency; (3) Obturator; (4) Intermaxillary segment; (5) Cheiloplasty.
@@ -69753,7 +69767,7 @@ Draw **three frontal sections**: 7th week (shelves vertical beside the tongue), 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiopathogenesis of clefting (questionnaire item 2, *TPD4 Reference, p928*).
 * **Short Notes (5 Marks each):** (a) Theories of cleft formation; (b) Incidence of cleft lip and palate; (c) Syndromes associated with clefts.
 * **Brief Answers (2 Marks each):** (1) Dursy-His hypothesis; (2) Van der Woude syndrome; (3) Pierre Robin syndrome; (4) Teratogens causing clefts; (5) Why cleft palate is commoner in girls.
@@ -69940,7 +69954,7 @@ Draw **two panels**: Dursy-His (two processes that do not meet) and Veau (epithe
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify the clefts (questionnaire item 3, *TPD4 Reference, p928*; *TOP Reference, p597*).
 * **Short Notes (5 Marks each):** (a) Veau's classification; (b) Kernahan's striped Y; (c) Tessier's classification.
 * **Brief Answers (2 Marks each):** (1) Davis and Ritchie group 3; (2) Millard's modification; (3) Areas 9 and 11 of the striped Y; (4) Spina's groups; (5) Landmark of Tessier clefts.
@@ -70121,7 +70135,7 @@ Draw **four palates** for Veau I to IV and the **striped Y** with its numbers an
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the dental features of cleft patients? (questionnaire item 4, *TPD4 Reference, p928*). What are the common dental findings in cleft lip and palate patients before and following surgery? (*TOP Reference, p597*)
 * **Short Notes (5 Marks each):** (a) Facial growth after lip and palate repair; (b) Speech and hearing problems in clefts; (c) Examination of the cleft infant.
 * **Brief Answers (2 Marks each):** (1) Natal teeth in clefts; (2) Glue ear; (3) Consonant sounds affected; (4) Premaxilla in bilateral cleft; (5) When is the nose corrected?
@@ -70279,7 +70293,7 @@ Draw the **face** with a left cleft (nasal tip to the normal side, flared ala) a
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the cleft management team (questionnaire item 5, *TPD4 Reference, p928*). What is the role of pedodontist in cleft lip and palate patients? (*TOP Reference, p597*)
 * **Short Notes (5 Marks each):** (a) Prenatal genetic counseling of clefts (item 9, *TPD4 p928*); (b) Parental attitudes to a cleft child; (c) Fundamentals of the cleft palate team.
 * **Brief Answers (2 Marks each):** (1) Weachter's attitudes; (2) Recurrence risk; (3) Role of the audiologist; (4) Prenatal ultrasound; (5) Role of the nurse.
@@ -70446,7 +70460,7 @@ Draw a **wheel** with the child and parents in the center and the members around
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the management of a neonate with cleft lip and palate.
 * **Short Notes (5 Marks each):** (a) Write a note on feeding management of a cleft neonate (questionnaire item 6, *TPD4 Reference, p928*); (b) Feeding bottles for cleft infants; (c) Care of the feeding obturator.
 * **Brief Answers (2 Marks each):** (1) Haberman feeder; (2) Why a cleft palate infant cannot suck; (3) Position for feeding; (4) Neonatal respiratory obstruction; (5) Prevention of air swallowing.
@@ -70595,7 +70609,7 @@ Draw **two infant heads** in section, one with the palate closing the nose and o
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the treatment plan of managing a child with cleft lip and palate with special reference to the cleft lip surgery (questionnaire item 8, *TPD4 Reference, p928*).
 * **Short Notes (5 Marks each):** (a) Rule of ten; (b) Millard's repair; (c) Different surgical techniques for cleft lip and palate (*TOP Reference, p597*); (d) Presurgical orthopedics; (e) Secondary alveolar bone grafting.
 * **Brief Answers (2 Marks each):** (1) Schweckendiek procedure; (2) Von Langenbeck repair; (3) Appliance for early expansion; (4) Abandoned procedures; (5) Furlow Z-plasty.
@@ -70705,7 +70719,7 @@ Close in **three layers**: mucosa, muscle, skin. Equal philtral ridges, horizont
 4. Overdenture.
 5. Obturators in asymptomatic fistulae.
 
-[NOTE] TPD4 still lists obturators, presurgical orthopedics and retraction tape in Stage I (p922-923). Give both views. TOP itself includes presurgical orthopedics in its birth protocol (p588).
+[NOTE] TPD4 still lists obturators, presurgical orthopedics and retraction tape in Stage I (p922-923). **Answer:** they are still used in many centers, but not in every protocol. TOP itself includes presurgical orthopedics in its birth protocol (p588).
 
 
 #### 7. High-Yield Viva Pearls & Rapid Review
@@ -70791,7 +70805,7 @@ Draw **Millard's** rotation-advancement flaps (a, b, c) and the **Tennison-Randa
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is the age specific management of cleft child? (questionnaire item 7, *TPD4 Reference, p928*). What is the treatment protocol for cleft lip and palate patients? (*TOP Reference, p597*)
 * **Short Notes (5 Marks each):** (a) Dental protocol from birth to 6 years; (b) Orthodontic intervention by age; (c) Speech and language follow-up.
 * **Brief Answers (2 Marks each):** (1) Work at 5 to 15 months; (2) Age of bone graft; (3) Suction myringotomy; (4) Speech evaluation after palate repair.
@@ -70949,7 +70963,7 @@ Draw a **life line** from prenatal to 21 years with surgery above the line and d
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss prosthodontic treatment options for children and the considerations that make a child different from an adult (self assessment items 1 to 3, *TOP Reference, p618*).
 * **Short Notes (5 Marks each):** (a) Causes of tooth loss in children; (b) Pre-prosthetic preparation; (c) Treatment planning considerations.
 * **Brief Answers (2 Marks each):** (1) Why replace teeth in a child? (2) Residual bone changes; (3) Interarch distance; (4) Minimum age for fixed prosthesis.
@@ -71126,7 +71140,7 @@ Draw a **tree**: missing or damaged tooth, first bonding or veneer, then the fou
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the crowns used for permanent anterior teeth rehabilitation (questionnaire item 1, *TPD4 Reference, p941*).
 * **Long Essay (15 Marks):** Describe post and core fabrication in detail (questionnaire item 2, *TPD4 Reference, p941*).
 * **Short Notes (5 Marks each):** (a) All-ceramic crown preparation; (b) Metal ceramic crown; (c) Functional cusp bevel.
@@ -71173,7 +71187,7 @@ Draw a **tree**: missing or damaged tooth, first bonding or veneer, then the fou
 | **Lingual clearance** | 1.0 mm |
 | **Incisal** | 2.0 mm |
 
-> **[NOTE]** Two points differ within the source. The text gives a uniform 1.5 mm reduction, while the list gives 1.0 mm lingual clearance *(p931)*. The text gives a **chamfer**, while the caption of Fig. 72.4 gives a facial **shoulder** and lingual **chamfer** *(p931)*. Quote both.
+> **[NOTE]** Two points differ within the source. The text gives a uniform 1.5 mm reduction, while the list gives 1.0 mm lingual clearance *(p931)*. The text gives a **chamfer**, while the caption of Fig. 72.4 gives a facial **shoulder** and lingual **chamfer** *(p931)*. **Answer:** 1.5 mm facial and 1.0 mm lingual, with a facial shoulder and a lingual chamfer.
 
 
 #### 4. Crown on a Single Posterior Tooth
@@ -71283,7 +71297,7 @@ Draw an **all-ceramic preparation** with a shoulder, a **metal ceramic preparati
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the indications, advantages and techniques for fixed partial denture? (questionnaire item 4, *TPD4 Reference, p941*).
 * **Short Notes (5 Marks each):** (a) Resin bonded retainers; (b) Components of a fixed partial denture; (c) Contraindications of FPD in children (item 6, *TOP Reference, p618*).
 * **Brief Answers (2 Marks each):** (1) Pontic; (2) Connector; (3) Rochette bridge; (4) Bisque trial.
@@ -71435,7 +71449,7 @@ Draw a **three unit bridge** with retainer, connector and pontic labelled, and b
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write a note on removable partial denture (questionnaire item 3, *TPD4 Reference, p941*).
 * **Short Notes (5 Marks each):** (a) Classification of removable partial dentures (item 5, *TOP Reference, p618*); (b) Acrylic partial denture design; (c) Steps for construction.
 * **Brief Answers (2 Marks each):** (1) Brauer's Class 7; (2) Occlusal rest; (3) Cross arch stabilization; (4) Three objectives.
@@ -71612,7 +71626,7 @@ Draw a **maxillary acrylic partial denture** with base, clasp, rest and teeth la
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is an important indication for a complete denture? How do you prepare a complete denture for a child patient? (self assessment item 4, *TOP Reference, p618*).
 * **Short Notes (5 Marks each):** (a) Impression making in a child; (b) Teeth setting according to age; (c) Denture delivery and recall.
 * **Brief Answers (2 Marks each):** (1) Operant conditioning; (2) Zero degree teeth; (3) Dentatus ARL; (4) Induced anodontia.
@@ -71763,7 +71777,7 @@ Draw a **flow chart** of the ten steps, with the mirror head and wire tray, and 
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the dental rehabilitation of a child with ectodermal dysplasia (questionnaire item 6, *TPD4 Reference, p941*).
 * **Short Notes (5 Marks each):** (a) Dental features of ectodermal dysplasia; (b) Factors in denture construction for a growing child; (c) Hypohidrotic versus hidrotic type.
 * **Brief Answers (2 Marks each):** (1) Triad; (2) EDA gene; (3) Monoplane occlusion; (4) Clouston syndrome.
@@ -71935,7 +71949,7 @@ Draw the **face** (sparse hair, frontal bossing, saddle nose, everted lips), the
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 Marks):** What is the rationale for use of overdentures in children? (questionnaire item 5, *TPD4 Reference, p941*).
 * **Short Notes (5 Marks each):** (a) Overdentures and their advantage over complete dentures (item 8, *TOP Reference, p618*); (b) Immediate dentures.
 * **Brief Answers (2 Marks each):** (1) Types of overdentures; (2) Magnets; (3) Overdenture abutment; (4) Age for a primary overdenture.
@@ -72084,7 +72098,7 @@ Draw **two ridges in section**: a retained root filled and domed under the dentu
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe obturators (questionnaire item 7, *TPD4 Reference, p941*). How is an obturator fabricated for cleft lip-palate patients? (item 9, *TOP Reference, p618*).
 * **Short Notes (5 Marks each):** (a) Types of obturators; (b) Prosthetic speech appliances; (c) Intraoral appliance for infants (item 10, *TOP p618*).
 * **Brief Answers (2 Marks each):** (1) Feeding obturator; (2) Speech bulb; (3) Hollow obturator; (4) Obturare.
@@ -72251,7 +72265,7 @@ Draw a **sagittal section** with a dental obturator closing a hard palate defect
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 Marks):** Classify the various types of maxillofacial prosthesis (questionnaire item 8, *TPD4 Reference, p941*).
 * **Short Notes (5 Marks each):** (a) Objectives of maxillofacial prosthetics; (b) History; (c) Advantages and disadvantages.
 * **Brief Answers (2 Marks each):** (1) Somato prosthesis; (2) Trismus appliance; (3) Palatal augmentation prosthesis; (4) Ocular versus orbital prosthesis.
@@ -72390,7 +72404,7 @@ Draw a **face with labels**: ocular, orbital, nasal, auricular, midfacial, skull
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is presurgical nasoalveolar molding? Discuss its rationale, objectives and advantages.
 * **Short Notes (5 Marks each):** (a) What is the rationale for PNAM (*TPD4 questionnaire, p1071*)? (b) What are the advantages of PNAM (*TPD4 questionnaire, p1071*)? (c) History of presurgical orthopedics.
 * **Brief Answers (2 Marks each):** (1) Hyaluronic acid and cartilage; (2) Matsuo; (3) McNeil; (4) Best age to start PNAM; (5) Nose in a unilateral cleft.
@@ -72496,7 +72510,7 @@ The incidence figures of the older books and all classifications are in the Chap
 | **Americleft**, Long and colleagues, 2011 | **Better outcomes with standard, simpler, less burdensome protocols without PSIO** (presurgical infant orthopedics), without primary bone grafting, and with fewer surgeons |
 | **Rau** and colleagues, 2015, 40 patients, Germany | Nasoalveolar molding is **suitable**; positive effect in unilateral and bilateral clefts against status at birth |
 
-* **Other book:** TOP lists presurgical orthopedics among the **abandoned** procedures *(TOP Reference, p596; see the Chapter 71 treatment topic)*, while TPD4 recommends PNAM. Give both views.
+* **Other book:** TOP lists presurgical orthopedics among the **abandoned** procedures *(TOP Reference, p596; see the Chapter 71 treatment topic)*, while TPD4 recommends PNAM. **Answer:** PNAM is in current use; the older passive plates and pin-retained appliances are the abandoned ones.
 
 
 #### 9. High-Yield Viva Pearls & Rapid Review
@@ -72574,7 +72588,7 @@ Draw the **unilateral and bilateral noses** from below with their labels, and a 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the PNAM procedure in detail (*TPD4 questionnaire, p1071*).
 * **Short Notes (5 Marks each):** (a) Impression making in an infant with cleft lip and palate; (b) Molding plate; (c) Importance of the small hole in the posterior part of the plate (*TPD4 questionnaire, p1071*); (d) Lip taping.
 * **Brief Answers (2 Marks each):** (1) Why not alginate?; (2) Retention button; (3) Negative sculpturing; (4) Force of the elastics; (5) Contents of the PNAM kit.
@@ -72758,7 +72772,7 @@ Draw the **molding plate** from above with its airway hole and retention button,
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** How is the PNAM procedure in a bilateral case different from that of a unilateral case (*TPD4 questionnaire, p1071*)? Describe the nasal stent.
 * **Short Notes (5 Marks each):** (a) What are the likely complications encountered during the PNAM procedure (*TPD4 questionnaire, p1071*)? (b) Nasal stent; (c) Care after lip surgery; (d) Modifications of PNAM.
 * **Brief Answers (2 Marks each):** (1) Three force vectors; (2) Meganostril; (3) T shaped arch; (4) Nasal conformer; (5) CAD NAM.
@@ -72952,7 +72966,7 @@ Draw a **side view** of the nose with plate, button, swan neck wire and two lobe
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify developmental anomalies of dentition and explain anomalies of number *(TPD4 questionnaire, p958)*.
 * **Short Notes (5 Marks each):** (a) Supernumerary teeth *(TPD4 p958)*; (b) Hypodontia; (c) Mesiodens; (d) Microdontia.
 * **Brief Answers (2 Marks each):** (1) Hamartoma; (2) Oligodontia; (3) Paramolar and distomolar; (4) Peg lateral; (5) Transposition; (6) Syndromes with hyperdontia.
@@ -73127,7 +73141,7 @@ Draw an **upper arch** with a mesiodens between the incisors, a paramolar buccal
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the developmental anomalies of shape. Explain taurodontism *(TPD4 questionnaire, p958)*.
 * **Short Notes (5 Marks each):** (a) Differentiate between fusion, gemination and concrescence *(TPD4 p958)*; (b) Talon cusp; (c) Dens invaginatus; (d) Dilaceration; (e) Enamel pearl.
 * **Brief Answers (2 Marks each):** (1) Cusp of Carabelli; (2) Hypercementosis; (3) Dens evaginatus; (4) Triple teeth; (5) Supernumerary roots.
@@ -73319,7 +73333,7 @@ Draw **fusion, gemination and concrescence** side by side with their pulps, and 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the developmental anomalies of dentinal structure? *(TPD4 questionnaire, p958)*
 * **Short Notes (5 Marks each):** (a) Dentinogenesis imperfecta; (b) Dentin dysplasia; (c) Regional odontodysplasia (ghost teeth); (d) Shields' classification.
 * **Brief Answers (2 Marks each):** (1) Brandywine isolate; (2) Rootless teeth; (3) DSPP gene; (4) Capdepont's teeth; (5) Why full crowns in dentinogenesis imperfecta?
@@ -73335,7 +73349,7 @@ Draw **fusion, gemination and concrescence** side by side with their pulps, and 
 
 > **Regional odontodysplasia:** "Localized, hereditary developmental anomaly with adverse effects on enamel, dentin and pulp"
 
-**Contradiction:** the definition of dentinogenesis imperfecta says no systemic disease, yet type I goes with osteogenesis imperfecta *(p954)*. TOP says it "may be seen alone or in conjunction with" osteogenesis imperfecta *(p111)*.
+**Answer:** type I goes with osteogenesis imperfecta; types II and III occur alone. The book: the definition of dentinogenesis imperfecta says no systemic disease, yet type I goes with osteogenesis imperfecta *(p954)*. TOP says it "may be seen alone or in conjunction with" osteogenesis imperfecta *(p111)*.
 
 
 #### 3. Classification of Dentin Disorders
@@ -73481,7 +73495,7 @@ Draw **four molars**: normal, dentinogenesis imperfecta (no pulp), dentin dyspla
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give the classification, etiology and clinical features of amelogenesis imperfecta *(TPD4 questionnaire, p958)*.
 * **Short Notes (5 Marks each):** (a) Hypoplastic amelogenesis imperfecta; (b) Snow-capped teeth; (c) Genes in amelogenesis imperfecta; (d) Management.
 * **Brief Answers (2 Marks each):** (1) Type IG; (2) AMELX; (3) Hypocalcified enamel; (4) Type IV and taurodontism.
@@ -73664,7 +73678,7 @@ Draw **deposition, mineralization, maturation** as three steps and mark which fa
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write in detail the clinical features of Down syndrome *(TPD4 questionnaire, p969)*.
 * **Short Notes (5 Marks each):** (a) Turner syndrome *(TPD4 p969)*; (b) Etiology and dental findings of Down's syndrome *(TOP self-assessment, p615)*; (c) Klinefelter syndrome; (d) Classification of orofacial syndromes.
 * **Brief Answers (2 Marks each):** (1) Define syndrome; (2) Brushfield spots; (3) Trisomy 13; (4) Trisomy 18; (5) Eruption in Turner and in Down syndrome.
@@ -73780,7 +73794,7 @@ The three figures add to 102.8%, so one is probably a misprint.
 *(TPD4 p961)* Klinefelter et al., **1942**. **Extra X chromosome in males** *(TOP p613)*.
 
 * Postpubertal males: **small testes, azoospermia, gynecomastia**. Usually diagnosed at puberty.
-* **Growth:** unremarkable to 3 years; average or slightly tall adults from **leg length**. TOP prints "relatively short limbs" *(p613)*: conflict.
+* **Growth:** unremarkable to 3 years; average or slightly tall adults from **leg length**. **Answer: long limbs**; TOP prints "relatively short limbs" *(p613)*.
 * **Performance:** delayed speech and emotional development, poor gross motor coordination; average **IQ about 90**. Adults may have behavior problems, alcoholism, depression, mania; many lead normal married lives.
 * **Hormones:** defective Leydig cells; testosterone **50% or less** of normal; FSH and LH normal or high; fourfold urinary gonadotropin.
 * **Craniofacial:** smaller calvaria and cranial base angle, larger gonial angle, both jaws tend to **prognathism**, **larger permanent crowns, taurodontism**.
@@ -73872,7 +73886,7 @@ Draw a **five-column chart**: chromosome, key body sign, key mouth sign. View th
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the syndromes affecting bone and describe the general and oral features of cleidocranial dysplasia.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of cleidocranial dysostosis *(TPD4 questionnaire, p969)*; (b) Infantile cortical hyperostosis; (c) McCune-Albright syndrome; (d) Osteopetrosis; (e) Ellis-van Creveld syndrome; (f) Marfan syndrome.
 * **Brief Answers (2 Marks each):** (1) In which syndrome are cafe-au-lait spots found? *(TOP p615)*; (2) FGFR3; (3) Ground-glass appearance; (4) CBFA1; (5) Arachnodactyly.
@@ -74083,7 +74097,7 @@ Draw the **shoulders meeting in front** and the row of unerupted extra teeth of 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the syndromes with craniosynostosis and their oral manifestations.
 * **Short Notes (5 Marks each):** (a) Apert's syndrome *(TPD4 questionnaire, p969)*; (b) Rubinstein-Taybi syndrome *(TPD4 p969)*; (c) Crouzon syndrome; (d) Beckwith-Wiedemann syndrome; (e) Hemihyperplasia.
 * **Brief Answers (2 Marks each):** (1) Apert versus Crouzon; (2) Cloverleaf skull; (3) Broad thumbs; (4) Causes of macroglossia; (5) Bloom syndrome.
@@ -74246,7 +74260,7 @@ Draw **four hands or feet**: Crouzon normal, Apert fused, Pfeiffer broad thumb, 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe mandibulofacial dysostosis. Add a note on Pierre Robin syndrome.
 * **Short Notes (5 Marks each):** (a) Treacher Collins syndrome; (b) Pierre Robin sequence; (c) Goldenhar syndrome *(TOP self-assessment, p615)*; (d) Progressive hemifacial atrophy; (e) Papillon-Lefevre syndrome; (f) Van der Woude syndrome.
 * **Brief Answers (2 Marks each):** (1) In which syndrome is the mandible extremely retrognathic? *(TOP p615)*; (2) Glossoptosis; (3) Lip pits; (4) TCOF1; (5) Noonan versus Turner.
@@ -74422,7 +74436,7 @@ Draw **normal and Pierre Robin profiles** with the tongue falling over the airwa
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Tabulate the etiology and craniofacial features of the common syndromes in children.
 * **Short Notes (5 Marks each):** (a) Hurler's syndrome *(TOP self-assessment, p615)*; (b) Gorlin-Goltz syndrome; (c) Ehlers-Danlos syndrome; (d) Sturge-Weber syndrome.
 * **Brief Answers (2 Marks each):** (1) Aldrich syndrome; (2) Horner's syndrome; (3) Stevens-Johnson syndrome; (4) Aniridia; (5) Bloch-Sulzberger syndrome.
@@ -74566,7 +74580,7 @@ Draw a **face map** and connect each mouth sign to its syndromes. View the vecto
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiopathogenesis, clinical features, radiographic and histologic picture of dentigerous cyst *(TPD4 questionnaire, p982)*.
 * **Short Notes (5 Marks each):** (a) Radiographic and histological features of odontogenic keratocyst *(TPD4 p982)*; (b) What is radicular cyst? *(TPD4 p982)*; (c) Radiological types of keratocyst.
 * **Brief Answers (2 Marks each):** (1) Define cyst *(TPD4 p982)*; (2) Pseudocyst; (3) Residual cyst; (4) Daughter cysts; (5) Arcading pattern; (6) Syndromes with multiple keratocysts.
@@ -74750,7 +74764,7 @@ Draw a mandible with a **dentigerous cyst at the crown, keratocyst at the angle,
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is ameloblastoma? Classify its histological variants *(TPD4 questionnaire, p982)*.
 * **Short Notes (5 Marks each):** (a) Odontome *(TPD4 p982)*; (b) Cherubism *(TPD4 p982)*; (c) Compound and complex odontome.
 * **Brief Answers (2 Marks each):** (1) Eggshell crackling; (2) Heavenward look; (3) Floating tooth syndrome; (4) Grades of cherubism; (5) Ghost cells in odontome.
@@ -74933,7 +74947,7 @@ Draw **compound and complex odontomes**, a **soap-bubble ameloblastoma** and the
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe pleomorphic adenoma in detail *(TPD4 questionnaire, p982)*.
 * **Short Notes (5 Marks each):** (a) Clinical features and diagnostic tests for Sjogren's syndrome *(TPD4 p982)*; (b) Etiology and site of ranula *(TOP self-assessment, p696)*; (c) Sialadenitis *(TOP p696)*; (d) Mucocele.
 * **Brief Answers (2 Marks each):** (1) Schirmer test; (2) Rose Bengal test; (3) Plunging ranula; (4) Plasmacytoid cells; (5) Mumps.
@@ -75127,7 +75141,7 @@ Draw the **three major glands** with their tumor percentages, and the **mucocele
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define cysts and classify the oral mucosal lesions *(TPD4 questionnaire, p982)*.
 * **Short Notes (5 Marks each):** (a) Riga-Fede disease; (b) Aphthous ulcers; (c) Hemangioma; (d) Tongue tie; (e) Geographic tongue.
 * **Brief Answers (2 Marks each):** (1) Fordyce granules; (2) Frictional keratosis; (3) Lingual thyroid; (4) Cystic hygroma; (5) TUGSE; (6) Types of nevi.
@@ -75336,7 +75350,7 @@ Draw the **decision tree** from clinical impression to the main groups. View the
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the viral lesions of the oral cavity in children and their management.
 * **Short Notes (5 Marks each):** (a) Thrush *(TOP self-assessment, p696)*; (b) Koplik's spots *(TOP p696)*; (c) Spaces involved in Ludwig's angina *(TOP p696)*; (d) Congenital syphilis; (e) Noma.
 * **Brief Answers (2 Marks each):** (1) Which virus causes herpes zoster? *(TOP p696)*; (2) Strawberry tongue; (3) Hutchinson's triad; (4) Congenital epulis; (5) Cellulitis.
@@ -75472,7 +75486,7 @@ Draw an **open mouth** and mark herpes (gingiva), herpangina (back), Koplik's sp
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is the role of the pediatric dentist in forensic dental science? *(TOP self-assessment, p710)*.
 * **Short Notes (5 Marks each):** (a) Define forensic odontology and give its major fields *(TOP p710)*; (b) History of forensic odontology; (c) Dental records in identification.
 * **Brief Answers (2 Marks each):** (1) When was the first forensic evidence found? *(TOP p710)*; (2) In which country were dental findings first reported as forensic evidence? *(TOP p710)*; (3) Cheiloscopy; (4) Forensic medicine; (5) Dental fraud.
@@ -75551,7 +75565,7 @@ The first role is to create awareness of the specialty in society *(TOP p709)*.
 
 * **Catch question:** who decides guilt, the expert or the court? The court. The expert only reports findings *(TOP p708)*.
 * **Catch question:** which field gives the majority of the work? Civil identification, not crime *(TOP p709)*.
-* **Name conflict:** TPD4 credits the definition to Pederson 1969, TOP to Kieser Neilson 1981.
+* **Answer: Keiser-Nielsen**, the name usually given for this definition (extra). The books: TPD4 credits the definition to Pederson 1969, TOP to Kieser Neilson 1981.
 
 
 #### 7. Must-Draw Diagram: Fields and Roles
@@ -75618,7 +75632,7 @@ Draw a **tree** with civil, criminal and research branches and a wheel of the ni
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define child abuse and give the characteristics of the abused and the abuser *(TPD4 questionnaire, p994)*.
 * **Short Notes (5 Marks each):** (a) Battered child syndrome *(TPD4 p994)*; (b) Types of child abuse and neglect *(TOP self-assessment, p716)*; (c) Factors responsible for child abuse *(TOP p716)*; (d) Examination of a suspected case.
 * **Brief Answers (2 Marks each):** (1) Persecuted child *(TOP p716)*; (2) PITS; (3) Frozen watchfulness; (4) Neglected child; (5) Mary Ellen.
@@ -75769,8 +75783,8 @@ TOP says "four types" of neglect but lists three. It prints "International drugg
 
 * **Catch question:** Caffey or Kempe? Caffey described the features in 1946; Kempe coined the term in 1962 *(TPD4 p985)*.
 * **Catch question:** commission or omission? Abuse is commission, neglect is omission *(TPD4 p986; TOP p711)*.
-* **Conflict:** the same definition is credited to Gill 1968 *(TPD4)* and Selwyn 1985 *(TOP)*.
-* **Conflict:** physical abuse 31.8% *(TOP p711)*; TPD4 says only "more than 10%" *(p986)*.
+* **Answer: Gil, 1968.** The books: the same definition is credited to Gill 1968 *(TPD4)* and Selwyn 1985 *(TOP)*.
+* **How common is physical abuse?** It varies with the survey: 31.8% *(TOP p711)*; TPD4 says only "more than 10%" *(p986)*.
 
 
 #### 11. Must-Draw Diagram: Head to Toe Examination
@@ -75840,7 +75854,7 @@ Draw a **body outline** with the signs to look for at each site and the five sus
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe physical abuse with special reference to the bruises *(TPD4 questionnaire, p994)*.
 * **Short Notes (5 Marks each):** (a) Dating of bruises; (b) Marks in physical child abuse; (c) Orofacial injuries in child abuse; (d) Inflicted versus accidental bruises.
 * **Brief Answers (2 Marks each):** (1) Color of a 7 to 10 day old bruise *(TOP self-assessment, p716)*; (2) Loop marks; (3) Cao gio; (4) Pseudobruises; (5) Significance of a torn frenum.
@@ -76033,7 +76047,7 @@ Draw a **color bar** of a healing bruise with days, and small sketches of the ma
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe child sexual abuse under definition, victim, perpetrator, act and reasons for underreporting.
 * **Short Notes (5 Marks each):** (a) Child sexual abuse *(TPD4 questionnaire, p994)*; (b) Munchausen syndrome by proxy; (c) Why is child sexual abuse underreported?
 * **Brief Answers (2 Marks each):** (1) Define sexual abuse; (2) Sex ratio of victims; (3) Who described Munchausen syndrome?; (4) Who coined "by proxy"?; (5) Two factitious signs.
@@ -76173,7 +76187,7 @@ Draw two **flowcharts**: why sexual abuse goes unreported, and how factitious il
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the phenomenon of child neglect and its various implications *(TPD4 questionnaire, p994)*.
 * **Short Notes (5 Marks each):** (a) Dental neglect; (b) Failure to thrive; (c) Emotional abuse; (d) Effects of neglect at different ages.
 * **Brief Answers (2 Marks each):** (1) Define dental neglect; (2) Safety neglect; (3) Causes of failure to thrive; (4) Healthcare neglect; (5) Physical neglect.
@@ -76311,7 +76325,7 @@ Draw a **wheel of six forms** round the child, with a pie of the causes of failu
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the role of the pedodontist in child abuse and neglect *(TPD4 questionnaire, p994)*.
 * **Short Notes (5 Marks each):** (a) Levels of prevention of child abuse; (b) Legal aspects of child abuse; (c) Management of the abused child; (d) Role of the social worker.
 * **Brief Answers (2 Marks each):** (1) Parens Patriae; (2) Penalty for failure to report; (3) Tertiary prevention; (4) Draft Model Child Protection Act; (5) When is a child removed from home?
@@ -76455,7 +76469,7 @@ Draw a **flowchart** from suspicion to report, investigation and service plan. V
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify bite marks. Describe the mechanisms and the factors that influence them *(TPD4 questionnaire, p999)*.
 * **Short Notes (5 Marks each):** (a) Factors influencing bite marks *(TPD4 p999; TOP self-assessment, p723)*; (b) Bite mechanisms; (c) Bite marks in child abuse; (d) Classification by etiological factors *(TOP p723)*.
 * **Brief Answers (2 Marks each):** (1) Define bite, tooth and arch marks *(TOP p723)*; (2) Amorous bite mark *(TOP p723)*; (3) Suck mark; (4) Tooth scrape; (5) Sorup.
@@ -76635,7 +76649,7 @@ Draw the **oval bite mark** with upper and lower arches and three small panels f
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the analysis of bite marks *(TPD4 questionnaire, p999)*.
 * **Short Notes (5 Marks each):** (a) Human bite marks *(TPD4 p999)*; (b) ABFO guidelines; (c) Human versus animal bite; (d) Recent advances in bite mark analysis.
 * **Brief Answers (2 Marks each):** (1) Class and individual characteristics; (2) ABFO scale number 2; (3) Alternate light imaging; (4) Epiluminescence microscopy; (5) Furness.
@@ -76804,7 +76818,7 @@ Draw the **round human** and **long narrow animal** arches side by side with the
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is the role of the dentist in forensics? Explain dental identification *(TPD4 questionnaire, p999)*.
 * **Short Notes (5 Marks each):** (a) DNA fingerprinting *(TOP self-assessment, p727)*; (b) Cheiloscopy *(TOP p723)*; (c) Determination of sex; (d) Dental team in mass fatality incidents.
 * **Brief Answers (2 Marks each):** (1) CAPMI; (2) Secretors; (3) Loci used in DNA fingerprinting *(TOP p727)*; (4) Barr body; (5) Sources of dental DNA.
@@ -76962,7 +76976,7 @@ Draw a **flowchart** from unknown body to the three routes, and the male and fem
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the methods of dental age assessment in children.
 * **Short Notes (5 Marks each):** (a) Importance of age determination in forensic pedodontics *(TOP self-assessment, p727)*; (b) Gravimetric method and its indications *(TOP p727)*; (c) Neonatal line in age estimation; (d) Age estimation after dental maturity.
 * **Brief Answers (2 Marks each):** (1) Basis of the Townsend and Hammel method *(TOP p727)*; (2) Gustafson's method; (3) Rate of dentin formation; (4) Why are third molars not used? (5) Mornstad's method.
@@ -77115,7 +77129,7 @@ Draw a **timeline** from the uterus to adult life with the method for each perio
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the structure of a chromosome and a gene. Add a note on the branches of genetics.
 * **Short Notes (5 Marks each):** (a) Phenotype and genotype; (b) Telomere; (c) Types of genes; (d) Exons and introns.
 * **Brief Answers (2 Marks each), from the TOP self-assessment (p628):** (1) Why is DNA an acid? (2) Why does DNA have four bases instead of two? (3) Why are grooves necessary for DNA? (4) Why is telomeric DNA single stranded? (5) Why is mitochondrial DNA without introns? (6) Does the direction of coiling change the features of DNA? (7) What is the role of the 97% of junk DNA?
@@ -77389,7 +77403,7 @@ Draw a **metaphase chromosome** with telomere, p arm, centromere and q arm, the 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify chromosomal abnormalities. Describe the mechanisms by which structural aberrations arise *(TOP self-assessment, p640)*.
 * **Short Notes (5 Marks each):** (a) Aneuploidy and polyploidy; (b) Nondisjunction; (c) Translocation; (d) Clinical features of Turner and Klinefelter syndromes.
 * **Brief Answers (2 Marks each):** (1) Why are chromosomal disorders severe? *(TOP p639)*; (2) Microdeletion syndrome *(TOP p639)*; (3) Ring chromosome; (4) Isochromosome; (5) Anaphase lag. TOP also asks (p640): Why are X-chromosomal disorders found more often than autosomal ones? Why is no Y-linked disorder reported? Which disease gene has been identified in Down syndrome?
@@ -77458,7 +77472,7 @@ Failure of **cytokinesis** also gives polyploidy.
 | Short broad hands, **simian crease**, gap between 1st and 2nd toes, short feet | Streak ovaries, infertility, amenorrhea | |
 | Hypotonia, acute lymphoblastic leukemia, weak libido | Sparse pubic hair, underdeveloped genitalia | |
 
-**Conflict:** hypertelorism in Down syndrome here; TPD4 prints **hypotelorism** *(p960)*. The oral findings are in the Chapter 74 topic "Chromosomal Syndromes".
+**Answer: hypotelorism.** Radiographic studies measured a reduced distance between the orbits (extra), as TPD4 prints *(p960)*; TOP prints hypertelorism. The oral findings are in the Chapter 74 topic "Chromosomal Syndromes".
 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
@@ -77541,7 +77555,7 @@ Draw the **tree** of numerical and structural changes with sketches of each rear
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the role of genetics in malocclusion, periodontal disease and dental caries.
 * **Short Notes (5 Marks each):** (a) DNA probe *(TOP self-assessment, p640)*; (b) Genetic contribution to caries *(TOP p640)*; (c) Biomimetic materials *(TOP p640)*; (d) Gene replacement therapy in dentistry *(TOP p640)*.
 * **Brief Answers (2 Marks each):** (1) Amelogenin gene; (2) Proline-rich proteins; (3) HLA and periodontitis; (4) Types of dentinogenesis imperfecta; (5) Drawbacks of DNA probes.
@@ -77706,7 +77720,7 @@ Draw the **X and Y chromosomes** with the amelogenin sites and arrows to enamel,
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the patterns of inheritance of single gene disorders with dental examples.
 * **Short Notes (5 Marks each):** (a) Multifactorial inheritance; (b) Genomic imprinting; (c) X-linked recessive inheritance; (d) Mechanism of malignant change by oncogenes *(TOP self-assessment, p648)*.
 * **Brief Answers (2 Marks each), from TOP p648:** (1) Why is autosomal recessive disease less frequent than dominant? (2) Why are more females affected by X-linked disorders? (3) Why are Y-linked disorders very rare? Also: (4) Trinucleotide repeats; (5) Philadelphia translocation.
@@ -77883,7 +77897,7 @@ Draw **four small pedigrees**, one for each pattern. View the vector diagram in 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define genetic counselling. Describe the steps of counselling and the methods of prenatal diagnosis.
 * **Short Notes (5 Marks each):** (a) Amniocentesis; (b) Chorionic villus sampling; (c) Preimplantation diagnosis; (d) Indications for prenatal diagnosis; (e) Recurrence risk.
 * **Brief Answers (2 Marks each), from the TOP self-assessment (p653):** (1) Why is anti-gamma globin antibody used to tell fetal from adult cells? (2) What is the earliest time for detecting fetal cells in maternal samples? (3) How long do fetal cells persist after delivery? (4) Which cell separation technique is optimal in maternal blood analysis? (5) Can fetal cells be cultured selectively in vitro? (6) What is the main advantage of preimplantation over prenatal diagnosis?
@@ -78095,7 +78109,7 @@ Draw a **time line in weeks** with each test, and the four steps of counselling.
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is gene therapy? Describe the methods of gene delivery with their benefits and drawbacks. Add a note on safety and ethics.
 * **Short Notes (5 Marks each):** (a) Viral vectors; (b) Nonviral gene delivery; (c) Enhancers; (d) Ethics of germline therapy.
 * **Brief Answers (2 Marks each), from the TOP self-assessment (p658):** (1) Is it right to use the word "gene therapy"? (2) Can genes be transferred with their control elements as a single unit? (3) How important is the chromosome location for delivering foreign genes? (4) How much impact will gene therapy have on practice? (5) Is it an ultimate medicine?
@@ -78267,7 +78281,7 @@ Draw a **viral vector** entering a cell and placing the gene in the nucleus, wit
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the latest advances in genetics and their importance in health care.
 * **Short Notes (5 Marks each):** (a) DNA vaccination; (b) Biochips; (c) Cloning; (d) Benefits and dangers of human cloning.
 * **Brief Answers (2 Marks each), from the TOP self-assessment (p663):** (1) How does DNA vaccination differ from routine vaccination? (2) Is it safe? (3) What is a biochip? (4) What will be the impact of DNA array technology? (5) Is it possible to clone humans? (6) What is the mechanism of cloning?
@@ -78444,7 +78458,7 @@ Draw the **four steps of nuclear transfer** and the action of a DNA vaccine. Vie
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define laser and give the principle of laser radiation. Describe the components and delivery systems *(TPD4 questionnaire, p1011)*.
 * **Short Notes (5 Marks each):** (a) Laser delivery systems *(p1011)*; (b) Components of laser *(p1011)*; (c) Laser emission modes; (d) Stimulated emission.
 * **Brief Answers (2 Marks each):** (1) Expand LASER; (2) Population inversion; (3) Monochromatic and coherent; (4) Active medium; (5) First working laser.
@@ -78634,7 +78648,7 @@ Draw the **resonating chamber** with the active medium, pumping source, full mir
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain laser tissue interactions *(TPD4 questionnaire, p1011)*.
 * **Short Notes (5 Marks each):** (a) Absorption of laser energy; (b) Photothermal and photochemical effects; (c) Transmission and reflection.
 * **Brief Answers (2 Marks each):** (1) Chromophore; (2) Photoacoustic effect; (3) Photoplasmolysis; (4) Scattering; (5) Danger of reflection.
@@ -78782,7 +78796,7 @@ Draw a **block of tissue with four beams**: one stopping inside (absorption), on
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify and compare lasers *(TPD4 questionnaire, p1011)*.
 * **Short Notes (5 Marks each):** (a) CO2 laser; (b) Argon laser; (c) Nd:YAG laser; (d) Erbium lasers; (e) Diode laser; (f) Hard and soft lasers.
 * **Brief Answers (2 Marks each):** (1) KTP laser; (2) Excimer; (3) Ho:YAG; (4) Wavelength of Er:YAG; (5) Laser that activates camphorquinone.
@@ -78998,7 +79012,7 @@ Draw a **horizontal scale from 400 nm to 10,600 nm** with each laser marked, the
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** (a) Describe the applications of laser in pediatric dentistry; (b) Explain the role of lasers in dental caries *(TPD4 questionnaire, p1021)*.
 * **Short Notes (5 Marks each):** (a) Laser diagnosis of caries; (b) Lasers in caries prevention; (c) Argon laser curing of composite; (d) Classify lasers according to their uses *(p1021)*.
 * **Brief Answers (2 Marks each):** (1) DIAGNOdent; (2) Quantitative laser fluorescence; (3) Optical coherence tomography; (4) Laser bleaching; (5) Dentin desensitization.
@@ -79181,7 +79195,7 @@ Draw the **DIAGNOdent probe on an occlusal fissure** with the 0-99 display, and 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the uses of lasers in soft tissue treatments? *(TPD4 questionnaire, p1021)*
 * **Short Notes (5 Marks each):** (a) Laser frenectomy; (b) Laser exposure of unerupted teeth; (c) Laser-induced analgesia.
 * **Brief Answers (2 Marks each):** (1) Laser for a child with a bleeding disorder; (2) Laser in herpes labialis; (3) Power used for canine exposure; (4) Mode for aphthous ulcers.
@@ -79311,7 +79325,7 @@ Draw a **child's anterior mouth** and mark the six soft tissue uses with the las
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Uses of lasers in endodontics *(TPD4 questionnaire, p1021)*.
 * **Short Notes (5 Marks each):** (a) Laser pulpotomy; (b) Laser in direct and indirect pulp capping; (c) Laser root canal preparation and disinfection.
 * **Brief Answers (2 Marks each):** (1) Laser Doppler flowmetry; (2) Why black ink with Nd:YAG; (3) Er:YAG settings for canals; (4) 38% silver ammonium solution; (5) Laser in a sinus tract.
@@ -79464,7 +79478,7 @@ Draw a **primary molar in section** with four callouts: indirect capping, direct
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** (a) Describe the hazards of dental laser; (b) Enumerate the advantages and disadvantages of laser *(TPD4 questionnaire, p1021)*.
 * **Short Notes (5 Marks each):** (a) Classify lasers according to OSHA standards *(p1021)*; (b) Laser safety; (c) Limitations of lasers.
 * **Brief Answers (2 Marks each):** (1) Class IV laser; (2) Laser plume; (3) Eye protection for Nd:YAG; (4) Protecting the endotracheal tube; (5) Surgical embolism.
@@ -79672,7 +79686,7 @@ Draw a **table of hazards with the control for each** and an eye showing where C
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define nanotechnology. Enumerate the various nanosystems used in pedodontics *(TPD4 questionnaire, p1029)*.
 * **Short Notes (5 Marks each):** (a) Size-dependent properties of a nanosystem *(p1029)*; (b) Bottom-up and top-down synthesis.
 * **Brief Answers (2 Marks each):** (1) Feynman; (2) Taniguchi; (3) Ostwald ripening; (4) Lithography; (5) Range of the nanoscale.
@@ -79817,7 +79831,7 @@ Draw the **ring of six properties** round a nanoparticle, and below it a block b
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the various nanosystems used in pedodontics and describe nanocomposites *(TPD4 questionnaire, p1029)*.
 * **Short Notes (5 Marks each):** (a) Nano-adhesive systems *(p1029)*; (b) Nano GIC *(p1029)*; (c) Nanofilled versus microfilled composite.
 * **Brief Answers (2 Marks each):** (1) Nanohybrid composite; (2) Silane coupling agent; (3) Nanocluster; (4) Why nanofillers look translucent; (5) Drawback of nanocomposites.
@@ -79975,7 +79989,7 @@ Draw **three squares of resin**: microfilled, nanofilled and nanohybrid with sma
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Elaborate the features of the nano-implant *(TPD4 questionnaire, p1029)*.
 * **Short Notes (5 Marks each):** (a) Nanoscale surface and cell attachment; (b) Nanobots in dentistry.
 * **Brief Answers (2 Marks each):** (1) Cell adhesion selectivity; (2) Wettability; (3) RGD proteins; (4) Surface roughness of bone.
@@ -80079,7 +80093,7 @@ Draw an **implant surface magnified** with the protein layer, osteoblasts attach
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss growth and implant placement *(TPD4 questionnaire, p1033)*.
 * **Short Notes (5 Marks each):** (a) Vertical growth and implants; (b) Implants and the midpalatal suture; (c) Implants in ectodermal dysplasia.
 * **Brief Answers (2 Marks each):** (1) Define dental implant; (2) Infraocclusion; (3) Bjork; (4) Two concerns with implants in children; (5) Rate of maxillary incisor eruption.
@@ -80230,7 +80244,7 @@ Draw **two panels of maxillary incisors**: the implant level with its neighbors 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** (a) Explain the implications of timing on implant; (b) What factors are considered when placing implants in children? *(TPD4 questionnaire, p1033)*
 * **Short Notes (5 Marks each):** (a) Quadrant-wise recommendation; (b) Implants in anodontia; (c) Scandinavian consensus.
 * **Brief Answers (2 Marks each):** (1) Best site in a child; (2) Age for girls and boys; (3) Sign that growth has ceased; (4) Why boys wait longer.
@@ -80380,7 +80394,7 @@ Draw **both arches in four zones** and color them: anterior mandible green, post
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** (a) Define biostatistics and explain its uses in dentistry; (b) Classify the different types of charts for presentation of data *(TPD4 questionnaire, p1085)*.
 * **Short Notes (5 Marks each):** (a) Types of data; (b) Histogram and frequency polygon; (c) Census.
 * **Brief Answers (2 Marks each):** (1) Nominal and ordinal data; (2) Interval and ratio scale; (3) Pie chart; (4) Pictogram; (5) John Graunt.
@@ -80562,7 +80576,7 @@ Draw small sketches of a **bar chart, histogram with polygon, line diagram, scat
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are sampling methods? *(TPD4 questionnaire, p1085)*
 * **Short Notes (5 Marks each):** (a) Stratified random sampling; (b) Cluster sampling *(TOP self-assessment, p706)*; (c) Multistage sampling *(TOP p706)*; (d) Pathfinder survey; (e) Errors in sampling.
 * **Brief Answers (2 Marks each):** (1) What is sampling? *(TOP p706)*; (2) Sampling frame; (3) Sample interval; (4) Pilot study; (5) Nonresponse.
@@ -80777,7 +80791,7 @@ Draw **four boxes of dots**: simple (scattered picks), systematic (every K-th), 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the measures of central tendency and dispersion.
 * **Short Notes (5 Marks each):** (a) Standard deviation *(TPD4 questionnaire, p1085)*; (b) Normal distribution; (c) Mean, median and mode; (d) Coefficient of variation.
 * **Brief Answers (2 Marks each):** (1) Formula for standard deviation *(TOP self-assessment, p706)*; (2) Median; (3) Mode; (4) Range; (5) Gaussian curve.
@@ -80974,7 +80988,7 @@ Draw a **bell curve** with mean, median and mode at the center and brackets for 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are tests of significance? *(TPD4 questionnaire, p1085)*
 * **Short Notes (5 Marks each):** (a) Chi-square test; (b) ANOVA; (c) Parametric and nonparametric tests.
 * **Brief Answers (2 Marks each):** (1) Karl Pearson; (2) F ratio; (3) Goodness of fit; (4) Student's t test; (5) Mann-Whitney test.
@@ -81121,7 +81135,7 @@ Draw a **flowchart**: is the data normal and numerical? Then two samples or more
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define research. Describe its categories and scientific foundations.
 * **Short Notes (5 Marks each):** (a) Inductive and deductive reasoning; (b) Hypothesis and Mill's canons; (c) Basic and applied research.
 * **Brief Answers (2 Marks each):** (1) Define research; (2) Define dental research; (3) Methodology; (4) Empirical research; (5) Maintenance of probability.
@@ -81271,7 +81285,7 @@ Draw **two triangles**: deduction narrowing from general to specific, induction 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** (a) What are the components of research projects? *(TPD4 questionnaire, p1093)*; (b) What are the guidelines for preparing a scientific protocol? *(TOP self-assessment, p701)*
 * **Short Notes (5 Marks each):** (a) RIFEN *(TOP p701)*; (b) Vancouver style *(TOP p701)*; (c) Ethical consideration of a research proposal *(TOP p701)*; (d) Requisites of a sample *(TPD4 p1093)*.
 * **Brief Answers (2 Marks each):** (1) Protocol; (2) Pilot testing; (3) Appendices of a protocol; (4) ICMJE; (5) Panels for studying trends.
@@ -81475,7 +81489,7 @@ Draw **five steps** in a row: problem (RIFEN), literature, protocol, conduct, re
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe various strategies and designs of research *(TPD4 questionnaire, p1093)*.
 * **Short Notes (5 Marks each):** (a) Case-control and cohort studies *(TOP self-assessment, p706)*; (b) Cross-sectional study; (c) Descriptive studies; (d) Historical cohort study.
 * **Brief Answers (2 Marks each):** (1) What do you understand by epidemiology? *(TOP p706)*; (2) Point prevalence; (3) Ecological fallacy; (4) Hawthorne effect; (5) Attrition.
@@ -81663,7 +81677,7 @@ Draw **three flowcharts**: case-control (disease, then exposure), cohort (exposu
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain clinical trials, its phases and designs *(TPD4 questionnaire, p1093)*.
 * **Short Notes (5 Marks each):** (a) International declaration guidelines *(TPD4 p1093)*; (b) Phases of clinical trials; (c) Factors influencing the design of a trial.
 * **Brief Answers (2 Marks each):** (1) Blinding; (2) Randomized design; (3) Nuremberg Code; (4) Beneficence; (5) Phase IV trial.
@@ -81834,7 +81848,7 @@ Draw **four rising steps**, phase I to IV, with subjects and purpose on each. Vi
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify indices *(TPD4 questionnaire, p1104)*.
 * **Short Notes (5 Marks each):** (a) Ideal requisites of an index; (b) Uses of an index; (c) Indices for dental fluorosis.
 * **Brief Answers (2 Marks each):** (1) Russell's definition; (2) Reversible index; (3) Cumulative index; (4) Validity; (5) Symptom index.
@@ -81990,7 +82004,7 @@ Draw a **tree** with four branches: direction, extent, entity, general, with one
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write in detail about the indices used for the evaluation of oral hygiene *(TPD4 questionnaire, p1104)*.
 * **Short Notes (5 Marks each):** (a) CPITN *(TPD4 p1104)*; (b) OHI-S; (c) Plaque index; (d) Gingival index; (e) Russell's periodontal index.
 * **Brief Answers (2 Marks each):** (1) Index teeth of OHI-S; (2) CPITN probe; (3) Treatment needs; (4) Shepherd's hook; (5) Why PI jumps from 2 to 6.
@@ -82230,7 +82244,7 @@ Draw the **OHI-S teeth**, the **plaque index teeth** and the **CPITN probe** wit
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate indices used for caries. Write in detail about the index used for evaluation of caries in primary teeth *(TPD4 questionnaire, p1104)*.
 * **Short Notes (5 Marks each):** (a) DMFT index; (b) dmf index; (c) PUFA index; (d) DMFS; (e) Dental caries severity index for primary teeth.
 * **Brief Answers (2 Marks each):** (1) deft; (2) Stone's index; (3) Functional measure index; (4) WHO modification of DMF; (5) Caries susceptibility index.
@@ -82509,7 +82523,7 @@ Draw **four teeth** showing D, M, F and sound, with **P, U, F, A** beside them. 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the causes of tooth discoloration in children.
 * **Short Notes (5 Marks each):** (a) Fluorosis versus non-fluoride opacities; (b) Causes of intraoral bleeding; (c) Endocrine growth axis; (d) Exanthemas of childhood.
 * **Brief Answers (2 Marks each):** (1) Snow cap; (2) Pink tooth; (3) Koplik spots; (4) Slapped cheeks; (5) Normal hemoglobin in a child.
@@ -82728,7 +82742,7 @@ Draw **three incisors**: snow cap at the edge (fluorosis), round central spot (n
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the levels of prevention for dental caries.
 * **Short Notes (5 Marks each):** (a) Levels of prevention for periodontal disease; (b) Vaccination schedule; (c) Choice of restorative material in primary teeth; (d) Common abnormalities of the deciduous dentition.
 * **Brief Answers (2 Marks each):** (1) Specific protection; (2) Disability limitation; (3) Vaccines at birth; (4) Survival of amalgam; (5) Causes of posterior crossbite.
