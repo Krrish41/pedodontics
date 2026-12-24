@@ -29550,15 +29550,15 @@ Draw the second primary molars in **mesial step, flush terminal plane and distal
 **Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- Preventive procedures are done while dentition and occlusion are perfectly normal; interceptive ones once signs have appeared (TPD Reference, p384).
-- Twelve procedures, from parent education to space maintenance (TPD p384).
-- Bottle feeding is withdrawn completely by 18 to 24 months (TPD p385).
-- Not more than 3 months difference in shedding between quadrants (TPD p387).
-- Bitewing radiograph is the most effective tool to detect proximal caries (TPD p386).
-- Deciduous teeth are the best natural space maintainers (TPD p386).
+- Preventive procedures are done while dentition and occlusion are perfectly normal; interceptive ones once signs have appeared (TPD4 Reference, p411).
+- Twelve procedures, from parent education to space maintenance (TPD4 p411).
+- Bottle feeding is withdrawn completely by 18 to 24 months (TPD4 p412).
+- Not more than 3 months difference in shedding between quadrants (TPD4 p414).
+- Bitewing radiograph is the most effective tool to detect proximal caries (TPD4 p413).
+- Deciduous teeth are the best natural space maintainers (TPD4 p413).
 
 > [!TIP]
-> **Clinical Pearl:** At each recall compare the four quadrants. If one is more than 3 months behind, look for a retained root, supernumerary, cyst or ankylosed tooth (TPD p387).
+> **Clinical Pearl:** At each recall compare the four quadrants. If one is more than 3 months behind, look for a retained root, supernumerary, cyst or ankylosed tooth (TPD4 p414).
 
 > [!NOTE]
 > **Layman's Intuition — Keeping the Road Clear:**
@@ -29569,21 +29569,21 @@ Draw the second primary molars in **mesial step, flush terminal plane and distal
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define preventive orthodontics and enumerate the procedures involved (*TPD questionnaire, p396*).
-* **Short Notes (5 Marks each):** (a) Explain postnatal dental education for parents (*TPD p396*); (b) Explain the consequences of premature loss of deciduous teeth (*TPD p396*); (c) Management of a deeply locked first permanent molar.
-* **Brief Answers (2 Marks each):** (1) Enumerate the factors affecting planning for space maintainers (*TPD p396*); (2) Milwaukee brace; (3) Occlusal equilibration; (4) Ankylosis; (5) Physiologic nipple.
+* **Long Essay (15 Marks):** Define preventive orthodontics and enumerate the procedures involved (*TPD4 questionnaire, p423*).
+* **Short Notes (5 Marks each):** (a) Explain postnatal dental education for parents (*TPD4 p423*); (b) Explain the consequences of premature loss of deciduous teeth (*TPD4 p423*); (c) Management of a deeply locked first permanent molar.
+* **Brief Answers (2 Marks each):** (1) Enumerate the factors affecting planning for space maintainers (*TPD4 p423*); (2) Milwaukee brace; (3) Occlusal equilibration; (4) Ankylosis; (5) Physiologic nipple.
 
 
 #### 2. Definitions
 
-*(TPD Reference, p384)*
+*(TPD4 Reference, p411)*
 
 * **Graber (1966):** "the action taken to preserve the integrity of what appears to be normal occlusion at a specific time."
 * **Proffit and Ackerman (1980):** "the prevention of potential interference with occlusal development."
 
 **Preventive or interceptive?** The same procedure can be either; the **timing** differs. Extracting a supernumerary tooth **before** it displaces others is preventive; extracting it **after** signs of malocclusion appear is interceptive. The definitions of `TOP Reference` are in the Chapter 35 topic on preventive and interceptive orthodontics.
 
-**Procedures** *(p384)*
+**Procedures** *(p411)*
 
 1. Parent education
 2. Caries control
@@ -29601,15 +29601,15 @@ Draw the second primary molars in **mesial step, flush terminal plane and distal
 
 #### 3. Parent Education
 
-Should ideally begin in the **prenatal period** and continue till at least **6 years**, after which the focus shifts to child dental education *(TPD Reference, p384)*.
+Should ideally begin in the **prenatal period** and continue till at least **6 years**, after which the focus shifts to child dental education *(TPD4 Reference, p411)*.
 
-**Prenatal** *(p384)*
+**Prenatal** *(p411)*
 
 * Nutrition, to give an ideal environment for the developing fetus.
 * The mother's **oral hygiene**: recent studies indicate a possible link between poor oral hygiene and **premature births**.
 * Natural foods with **calcium and phosphorus** (milk, milk products, egg), especially in the **third trimester**, for proper formation of deciduous crowns.
 
-**Postnatal** *(p385)*
+**Postnatal** *(p412-413)*
 
 | Age | Advice |
 | :--- | :--- |
@@ -29621,7 +29621,7 @@ Should ideally begin in the **prenatal period** and continue till at least **6 y
 
 #### 4. Caries Control and Care of Deciduous Teeth
 
-*(TPD Reference, p385-386)*
+*(TPD4 Reference, p413)*
 
 * Unrestored **proximal caries** loses arch length as adjacent teeth move into the space.
 * Prevent by diet counseling, topical fluoride and pit and fissure sealants.
@@ -29629,7 +29629,7 @@ Should ideally begin in the **prenatal period** and continue till at least **6 y
 * Restore at once to the proper **mesiodistal dimension**.
 * Deciduous teeth are the **best natural space maintainers**: they hold space **and guide** the permanent teeth.
 
-**Consequences of premature loss of deciduous teeth** *(p386)*
+**Consequences of premature loss of deciduous teeth** *(p413)*
 
 1. Migration of adjacent teeth into the space.
 2. Noneruption or altered path of eruption of the succedaneous tooth.
@@ -29640,15 +29640,15 @@ Should ideally begin in the **prenatal period** and continue till at least **6 y
 
 #### 5. Supernumerary Teeth, Equilibration and Shedding Time Table
 
-**Supernumerary teeth** *(TPD Reference, p386-387)*
+**Supernumerary teeth** *(TPD4 Reference, p413-414)*
 
 * Additional to the normal series; any region of the arch.
 * Prevalence **0.3 to 0.8 percent** in the primary and **0.1 to 3.8 percent** in the permanent dentition; more in **males** and the **anterior region**. TOP gives about 0.3 percent in the primary dentition *(TOP Reference, p386)*.
 * **Complications:** delayed eruption, ectopic eruption, crowding, incomplete space closure during orthodontic treatment, root resorption of adjacent teeth. Extract **before** these occur.
 
-**Occlusal equilibration** *(p387)*: "the systematic reshaping of the occlusal anatomy of teeth to minimize or eliminate the role of occlusal interferences in reflexly determined mandibular positions." Done in the preventive, interceptive and corrective phases; more during **active growth**.
+**Occlusal equilibration** *(p414)*: "the systematic reshaping of the occlusal anatomy of teeth to minimize or eliminate the role of occlusal interferences in reflexly determined mandibular positions." Done in the preventive, interceptive and corrective phases; more during **active growth**.
 
-**Quadrant wise shedding** *(p387)*
+**Quadrant wise shedding** *(p414)*
 
 * Difference between quadrants should be **not more than 3 months**.
 * **Causes of delay:** over retained deciduous teeth or roots; supernumerary tooth; cysts and tumors of the jaw; overhanging restoration; fibrosis of gingiva; ankylosis; absence of the permanent tooth bud.
@@ -29658,24 +29658,24 @@ Should ideally begin in the **prenatal period** and continue till at least **6 y
 
 #### 6. Ankylosed Teeth, Frenum and Oral Habits
 
-**Ankylosis** *(TPD Reference, p387)*: "a condition characterized by absence of the periodontal membrane in a small area or the whole of the root surface." Such teeth are **not resorbed**; they prevent permanent teeth from erupting or deflect them. Diagnose and remove surgically at the appropriate time.
+**Ankylosis** *(TPD4 Reference, p414)*: "a condition characterized by absence of the periodontal membrane in a small area or the whole of the root surface." Such teeth are **not resorbed**; they prevent permanent teeth from erupting or deflect them. Diagnose and remove surgically at the appropriate time.
 
-**Abnormal frenal attachment** *(p387)*: a thick, fleshy, low maxillary labial frenum keeps the central incisors apart and causes a **diastema**, which may leave no room for the succedaneous teeth. Frenectomy is covered in the topic on midline diastema.
+**Abnormal frenal attachment** *(p414-415)*: a thick, fleshy, low maxillary labial frenum keeps the central incisors apart and causes a **diastema**, which may leave no room for the succedaneous teeth. Frenectomy is covered in the topic on midline diastema.
 
-**Tongue tie (ankyloglossia)** *(p388)*: the tongue lies low, with abnormal speech and swallowing; **correct surgically**.
+**Tongue tie (ankyloglossia)** *(p415)*: the tongue lies low, with abnormal speech and swallowing; **correct surgically**.
 
-**Oral habits** *(p388)*: identify finger and thumb sucking, nail biting, tongue thrusting and lip biting; educate patient and parents on ill effects; motivate them to stop.
+**Oral habits** *(p415)*: identify finger and thumb sucking, nail biting, tongue thrusting and lip biting; educate patient and parents on ill effects; motivate them to stop.
 
 
 #### 7. Milwaukee Brace and Locked First Permanent Molar
 
-**Milwaukee brace** *(TPD Reference, p388)*
+**Milwaukee brace** *(TPD4 Reference, p416)*
 
 * An **orthopedic appliance for scoliosis**.
 * Exerts tremendous force on the mandible and developing occlusion: **retards mandibular growth**, with possible deformities.
 * **Prevention:** specially designed intraoral splints, activators, positioners and dentofacial orthopedic appliances.
 
-**Deeply locked first permanent molar** *(p388)*: locked under the **crest of contour** of the distal surface of the deciduous second molar.
+**Deeply locked first permanent molar** *(p416)*: locked under the **crest of contour** of the distal surface of the deciduous second molar.
 
 | Degree | Management |
 | :--- | :--- |
@@ -29686,11 +29686,11 @@ Should ideally begin in the **prenatal period** and continue till at least **6 y
 
 #### 8. Space Maintenance
 
-**Definition** *(TPD Reference, p389)*: "Space maintainer is a device used to maintain the space created by the loss of a deciduous tooth." Loss leads to drifting, abnormal axial inclination, spacing and midline shift. Full details are in Chapter 35.
+**Definition** *(TPD4 Reference, p416)*: "Space maintainer is a device used to maintain the space created by the loss of a deciduous tooth." Loss leads to drifting, abnormal axial inclination, spacing and midline shift. Full details are in Chapter 35.
 
-**Factors affecting planning** *(p389)*: time elapsed since tooth loss; dental age; thickness of bone covering the unerupted teeth; sequence of eruption; delayed eruption of permanent teeth; congenital absence of a permanent tooth.
+**Factors affecting planning** *(p416)*: time elapsed since tooth loss; dental age; thickness of bone covering the unerupted teeth; sequence of eruption; delayed eruption of permanent teeth; congenital absence of a permanent tooth.
 
-**Pre-requisites of a space maintainer** *(p389)*
+**Pre-requisites of a space maintainer** *(p416)*
 
 1. Maintains the mesiodistal dimension of the space.
 2. Functional if possible, at least preventing over-eruption of the opposing tooth.
@@ -29705,15 +29705,15 @@ Should ideally begin in the **prenatal period** and continue till at least **6 y
 11. Durable and corrosion resistant.
 12. Reasonable in cost.
 
-**Types shown** *(Fig. 32.14, p390)*: removable non-functional, removable functional, band and loop, crown and loop, band and bar, crown and bar, lingual arch, Nance palatal arch, transpalatal arch, distal shoe.
+**Types shown** *(Fig. 32.14, p417)*: removable non-functional, removable functional, band and loop, crown and loop, band and bar, crown and bar, lingual arch, Nance palatal arch, transpalatal arch, distal shoe.
 
 
 #### 9. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** what decides whether a procedure is preventive or interceptive? **Timing** *(TPD p384)*.
-* **Catch question:** Milwaukee brace is used for what? **Scoliosis**, not teeth *(TPD p388)*.
-* **Catch question:** most important period of counseling? **Birth to 1 year** *(TPD p385)*.
-* **Catch question:** dentifrice with a finger brush? **No** *(TPD p385)*.
+* **Catch question:** what decides whether a procedure is preventive or interceptive? **Timing** *(TPD4 p411)*.
+* **Catch question:** Milwaukee brace is used for what? **Scoliosis**, not teeth *(TPD4 p415)*.
+* **Catch question:** most important period of counseling? **Birth to 1 year** *(TPD4 p412)*.
+* **Catch question:** dentifrice with a finger brush? **No** *(TPD4 p412)*.
 
 
 #### 10. Must-Draw Diagram: Locked First Permanent Molar
@@ -29723,7 +29723,7 @@ Draw the first permanent molar caught under the **distal bulge** of the deciduou
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Preventive versus Interceptive Orthodontics (TPD p384)
+##### Preventive versus Interceptive Orthodontics (TPD4 p411)
 
 | Feature | Preventive | Interceptive |
 | --- | --- | --- |
@@ -29738,20 +29738,20 @@ Draw the first permanent molar caught under the **distal bulge** of the deciduou
 
 
 ### High-Yield Viva Voce Pearls
-- Define preventive orthodontics (Graber). (Answer: The action taken to preserve the integrity of what appears to be normal occlusion at a specific time [TPD p384].)
-- How do Proffit and Ackerman define it? (Answer: The prevention of potential interference with occlusal development [TPD p384].)
-- Until what age should parent education continue? (Answer: At least 6 years [TPD p384].)
-- Which trimester needs extra calcium and phosphorus? (Answer: The third [TPD p384].)
-- When should bottle feeding stop? (Answer: By 18 to 24 months [TPD p385].)
-- How are gum pads cleaned? (Answer: With soft cotton cloth dipped in warm saline [TPD p385].)
-- What is the best tool for detecting proximal caries? (Answer: The bitewing radiograph [TPD p386].)
-- What is the prevalence of supernumerary teeth in the primary dentition? (Answer: 0.3 to 0.8 percent [TPD p386]; about 0.3 percent in TOP [p386].)
-- What is the acceptable difference in shedding between quadrants? (Answer: Not more than 3 months [TPD p387].)
-- Give four causes of delayed eruption. (Answer: Retained deciduous tooth or root, supernumerary tooth, cyst or tumor, ankylosis [TPD p387].)
-- Define ankylosis. (Answer: Absence of the periodontal membrane in a small area or the whole of the root surface [TPD p387].)
-- What does a Milwaukee brace do to the jaws? (Answer: Retards mandibular growth [TPD p388].)
-- How is a slightly locked first molar freed? (Answer: With a ligature wire or separator [TPD p388].)
-- Name five factors in planning space maintenance. (Answer: Time elapsed, dental age, bone cover, eruption sequence, delayed eruption or absence of the permanent tooth [TPD p389].)
+- Define preventive orthodontics (Graber). (Answer: The action taken to preserve the integrity of what appears to be normal occlusion at a specific time [TPD4 p411].)
+- How do Proffit and Ackerman define it? (Answer: The prevention of potential interference with occlusal development [TPD4 p411].)
+- Until what age should parent education continue? (Answer: At least 6 years [TPD4 p411].)
+- Which trimester needs extra calcium and phosphorus? (Answer: The third [TPD4 p411].)
+- When should bottle feeding stop? (Answer: By 18 to 24 months [TPD4 p412].)
+- How are gum pads cleaned? (Answer: With soft cotton cloth dipped in warm saline [TPD4 p412].)
+- What is the best tool for detecting proximal caries? (Answer: The bitewing radiograph [TPD4 p413].)
+- What is the prevalence of supernumerary teeth in the primary dentition? (Answer: 0.3 to 0.8 percent [TPD4 p414]; about 0.3 percent in TOP [p386].)
+- What is the acceptable difference in shedding between quadrants? (Answer: Not more than 3 months [TPD4 p414].)
+- Give four causes of delayed eruption. (Answer: Retained deciduous tooth or root, supernumerary tooth, cyst or tumor, ankylosis [TPD4 p414].)
+- Define ankylosis. (Answer: Absence of the periodontal membrane in a small area or the whole of the root surface [TPD4 p414].)
+- What does a Milwaukee brace do to the jaws? (Answer: Retards mandibular growth [TPD4 p415].)
+- How is a slightly locked first molar freed? (Answer: With a ligature wire or separator [TPD4 p416].)
+- Name five factors in planning space maintenance. (Answer: Time elapsed, dental age, bone cover, eruption sequence, delayed eruption or absence of the permanent tooth [TPD4 p416].)
 
 
 ---
@@ -29761,15 +29761,15 @@ Draw the first permanent molar caught under the **distal bulge** of the deciduou
 **Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- AAO: recognize and eliminate potential irregularities and malpositions in the developing dentofacial complex (TPD Reference, p389).
-- Seven procedures: serial extraction, crossbite correction, habit control, space regaining, muscle exercises, skeletal interception, removal of barriers (TPD p389).
+- AAO: recognize and eliminate potential irregularities and malpositions in the developing dentofacial complex (TPD4 Reference, p418).
+- Seven procedures: serial extraction, crossbite correction, habit control, space regaining, muscle exercises, skeletal interception, removal of barriers (TPD4 p418).
 - Interceptive orthodontics is the secondary level of prevention (TOP Reference, p412).
 - The mixed dentition is the time of greatest opportunity (TOP p411).
-- Lip exercise: 15 to 20 minutes a day for 4 to 5 months (TPD p394).
-- To help an obstructed tooth erupt, expose the greatest diameter of its crown (TPD p395).
+- Lip exercise: 15 to 20 minutes a day for 4 to 5 months (TPD4 p422).
+- To help an obstructed tooth erupt, expose the greatest diameter of its crown (TPD4 p423).
 
 > [!TIP]
-> **Clinical Pearl:** Exposing only the tip of an unerupted crown is not enough: remove soft tissue and bone until its greatest diameter is free (TPD p395).
+> **Clinical Pearl:** Exposing only the tip of an unerupted crown is not enough: remove soft tissue and bone until its greatest diameter is free (TPD4 p423).
 
 > [!NOTE]
 > **Layman's Intuition — Turning the Wheel Early:**
@@ -29780,14 +29780,14 @@ Draw the first permanent molar caught under the **distal bulge** of the deciduou
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define interceptive orthodontics and explain its components (*TPD questionnaire, p396*).
-* **Short Notes (5 Marks each):** (a) Explain common exercises for orofacial musculature (*TPD p396*); (b) Rationale for interceptive orthodontics (*TOP self-assessment, p433*); (c) Reasons for early intervention.
+* **Long Essay (15 Marks):** Define interceptive orthodontics and explain its components (*TPD4 questionnaire, p423*).
+* **Short Notes (5 Marks each):** (a) Explain common exercises for orofacial musculature (*TPD4 p423*); (b) Rationale for interceptive orthodontics (*TOP self-assessment, p433*); (c) Reasons for early intervention.
 * **Brief Answers (2 Marks each):** (1) Button pull exercise; (2) One elastic swallow; (3) Interception of Class III; (4) Contraindications to early intervention.
 
 
 #### 2. Definitions
 
-*(TPD Reference, p389)*
+*(TPD4 Reference, p418)*
 
 * **American Association of Orthodontists:** "That phase of the science and art of orthodontics employed to recognize and eliminate potential irregularities and malpositions in the developing dentofacial complex."
 * **Graber:** "Measures undertaken to intercept a malocclusion that has already developed or is developing, and the goal is to restore a normal function."
@@ -29850,7 +29850,7 @@ Carpezza (1997) calls it **supervised neglect** if incipient malocclusions are n
 
 #### 5. Procedures in Interceptive Orthodontics
 
-*(TPD Reference, p389)*
+*(TPD4 Reference, p418)*
 
 1. **Serial extraction**
 2. Correction of **developing crossbite**
@@ -29860,20 +29860,20 @@ Carpezza (1997) calls it **supervised neglect** if incipient malocclusions are n
 6. Interception of **skeletal malrelation**
 7. Removal of **soft tissue or bony barrier** to enable eruption of teeth
 
-**Serial extraction as given here** *(p389, p391; full account in Chapter 36)*: extracting certain deciduous and later specific permanent teeth in an orderly sequence and predetermined pattern to guide erupting teeth into a more favorable position. Starts in the **early mixed dentition**.
+**Serial extraction as given here** *(p418; full account in Chapter 36)*: extracting certain deciduous and later specific permanent teeth in an orderly sequence and predetermined pattern to guide erupting teeth into a more favorable position. Starts in the **early mixed dentition**.
 
 * **History:** Kjellgren (1929, Sweden) coined the term; Nance (1940) "Planned progressive extraction", the Father; Rudolf Hotz (1970, Switzerland) "Active supervision of teeth by extraction".
 * **Indications:** Class I with skeletal and muscular harmony; arch length deficiency; growth not enough to overcome the discrepancy; straight profile and pleasing appearance.
 * **Methods:** Dewel **CD4**; Tweed **D4C**; Nance **D4C**.
 
-**Conflict inside TPD:** this chapter gives Tweed as **D4C** *(p391)*, the same as Nance. Chapter 36 gives Tweed as **D-C-4**, the canine being removed with the premolar *(p451-454)*. Use Chapter 36 and mention both. Hotz's phrase is also different: "Guidance of eruption" in Chapter 36 *(p449)*.
+**Conflict inside TPD4:** this chapter gives Tweed as **D4C** *(p418)*, the same as Nance. Chapter 36 gives Tweed as **D-C-4**, the canine being removed with the premolar *(p487)*. Use Chapter 36 and mention both. Hotz's phrase is also different: "Guidance of eruption" in Chapter 36 *(p484-485)*.
 
 
 #### 6. Control of Habits and Space Regaining
 
-**Habits** *(TPD Reference, p392)*: actions involving the teeth and other oral or perioral structures, "repeated often enough to have a profound and deleterious effect on the dentofacial structures." Details in Chapter 30.
+**Habits** *(TPD4 Reference, p421)*: actions involving the teeth and other oral or perioral structures, "repeated often enough to have a profound and deleterious effect on the dentofacial structures." Details in Chapter 30.
 
-**Chart of common habits** *(Fig. 32.20, p393; read from the page image)*
+**Chart of common habits** *(Fig. 32.20, p421; read from the page image)*
 
 | Habit | Clinical features | Management shown |
 | :--- | :--- | :--- |
@@ -29884,12 +29884,12 @@ Carpezza (1997) calls it **supervised neglect** if incipient malocclusions are n
 | **Lip biting** | Red ulcer formation | Appliance for localized lip biting, lip exercises, oral screen |
 | **Masochistic habits** | Picking gingiva with fingernail, broken fingernail in gingiva, chewing inner cheek | Full mouth guard, psychiatric approach, oral screen |
 
-**Space regaining** *(p393-395)*: space lost by mesial movement of the first molar is regained by **distalizing** it, preferably **before the second molar erupts**. Regainers shown: Gerber, jack screws, cantilever spring.
+**Space regaining** *(p422)*: space lost by mesial movement of the first molar is regained by **distalizing** it, preferably **before the second molar erupts**. Regainers shown: Gerber, jack screws, cantilever spring.
 
 
 #### 7. Muscle Exercises
 
-Normal development depends on normal orofacial muscle function; exercises improve aberrant activity *(TPD Reference, p395; Table 32.1, p394)*.
+Normal development depends on normal orofacial muscle function; exercises improve aberrant activity *(TPD Reference, p395)*. The exercises are in *(TPD4 Reference, Table 32.1, p422)*.
 
 | Muscle | Exercise |
 | :--- | :--- |
@@ -29910,7 +29910,7 @@ Normal development depends on normal orofacial muscle function; exercises improv
 
 #### 8. Skeletal Malrelation and Barriers to Eruption
 
-**Skeletal malrelation** *(TPD Reference, p394-395)*: early interception reduces later severity.
+**Skeletal malrelation** *(TPD4 Reference, p423)*: early interception reduces later severity.
 
 | Malocclusion | Cause | Interception |
 | :--- | :--- | :--- |
@@ -29919,7 +29919,7 @@ Normal development depends on normal orofacial muscle function; exercises improv
 | **Class III** | Mandibular prognathism | **Chin cup with headgear** |
 | | Maxillary retrognathism | **Face mask**, or **FR-III** |
 
-**Removal of soft tissue and bony barriers** *(p395)*
+**Removal of soft tissue and bony barriers** *(p423)*
 
 * **Causes of noneruption:** over retained primary teeth, fibrous or bony obstructions, ankylosed primary teeth, supernumerary teeth.
 * **Procedure:** excise the soft tissue and remove any bone over the crown, until the **greatest diameter of the crown** is exposed.
@@ -29928,9 +29928,9 @@ Normal development depends on normal orofacial muscle function; exercises improv
 #### 9. High-Yield Viva Pearls & Rapid Review
 
 * **Catch question:** level of prevention? **Secondary** *(TOP p412)*.
-* **Catch question:** elastic size in tongue exercises? **5/16 inch** *(TPD p394)*.
-* **Catch question:** which exercise stretches the lingual frenum? **Hold pull** *(TPD p394)*.
-* **Catch question:** FR-II or FR-III for a deficient maxilla? **FR-III** *(TPD p395)*.
+* **Catch question:** elastic size in tongue exercises? **5/16 inch** *(TPD4 p422)*.
+* **Catch question:** which exercise stretches the lingual frenum? **Hold pull** *(TPD4 p422)*.
+* **Catch question:** FR-II or FR-III for a deficient maxilla? **FR-III** *(TPD4 p423)*.
 
 
 #### 10. Must-Draw Diagram: Interceptive Procedures
@@ -29940,7 +29940,7 @@ Draw a flowchart from **developing malocclusion** to the seven interceptive proc
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Intercepting Class II versus Class III (TPD p395)
+##### Intercepting Class II versus Class III (TPD4 p423)
 
 | Feature | Class II | Class III |
 | --- | --- | --- |
@@ -29953,20 +29953,20 @@ Draw a flowchart from **developing malocclusion** to the seven interceptive proc
 
 
 ### High-Yield Viva Voce Pearls
-- Define interceptive orthodontics (AAO). (Answer: That phase of the science and art of orthodontics employed to recognize and eliminate potential irregularities and malpositions in the developing dentofacial complex [TPD p389].)
-- How does Graber define it? (Answer: Measures undertaken to intercept a malocclusion that has already developed or is developing, to restore a normal function [TPD p389].)
-- Enumerate the interceptive procedures. (Answer: Serial extraction, crossbite correction, habit control, space regaining, muscle exercises, skeletal interception and removal of barriers [TPD p389].)
+- Define interceptive orthodontics (AAO). (Answer: That phase of the science and art of orthodontics employed to recognize and eliminate potential irregularities and malpositions in the developing dentofacial complex [TPD4 p418].)
+- How does Graber define it? (Answer: Measures undertaken to intercept a malocclusion that has already developed or is developing, to restore a normal function [TPD4 p418].)
+- Enumerate the interceptive procedures. (Answer: Serial extraction, crossbite correction, habit control, space regaining, muscle exercises, skeletal interception and removal of barriers [TPD4 p418].)
 - Which level of prevention is it? (Answer: Secondary [TOP p412].)
 - Which dentition gives the greatest opportunity? (Answer: The mixed dentition [TOP p411].)
 - How soon can early Class II problems of 3.5 mm or less be corrected? (Answer: Within 6 to 8 months [TOP p409].)
 - Give two contraindications to early intervention. (Answer: Social immaturity and unwillingness to cooperate [TOP p411].)
 - What is the drawback of diphasic treatment? (Answer: It may lengthen the chronological treatment time [TOP p411].)
-- What size is the button in the button pull exercise? (Answer: 1 1/2 inch [TPD p394].)
-- What size elastic is used for the tongue? (Answer: 5/16 inch [TPD p394].)
-- How long is the upper lip exercise done? (Answer: 15 to 20 minutes a day for 4 to 5 months [TPD p394].)
-- Which instrument may intercept Class II division 1? (Answer: A wind instrument [TPD p394].)
-- How is maxillary overgrowth restrained? (Answer: Face bow with headgear [TPD p395].)
-- How much of an unerupted crown is exposed? (Answer: Its greatest diameter [TPD p395].)
+- What size is the button in the button pull exercise? (Answer: 1 1/2 inch [TPD4 p422].)
+- What size elastic is used for the tongue? (Answer: 5/16 inch [TPD4 p422].)
+- How long is the upper lip exercise done? (Answer: 15 to 20 minutes a day for 4 to 5 months [TPD4 p422].)
+- Which instrument may intercept Class II division 1? (Answer: A wind instrument [TPD4 p422].)
+- How is maxillary overgrowth restrained? (Answer: Face bow with headgear [TPD4 p423].)
+- How much of an unerupted crown is exposed? (Answer: Its greatest diameter [TPD4 p423].)
 
 
 ---
@@ -30002,7 +30002,7 @@ Draw a flowchart from **developing malocclusion** to the seven interceptive proc
 
 #### 2. Diagnosis before Regaining Space
 
-*(TOP Reference, p412-413; the TPD account is in Chapter 35)*
+*(TOP Reference, p412-413; the TPD4 account is in Chapter 35)*
 
 **Consider:** alignment and space needs of the other teeth; relation of teeth to the denture base; transverse and sagittal dental relationships; vertical relationships; soft tissue profile.
 
@@ -30137,14 +30137,14 @@ Draw a scale of crowding: **under 2 mm observe, up to 3 to 4 mm disk, 4 to 9 mm 
 
 ### High-Yield Key Points
 - Anterior crossbite: abnormal labiolingual relation; posterior: abnormal buccolingual relation (TOP Reference, p419).
-- Anterior crossbite is self-perpetuating, so treat it early (TPD Reference, p391).
-- Three types of anterior crossbite: dentoalveolar, functional, skeletal (TPD p391).
-- Tongue blade: 1 to 2 hours a day for 10 to 14 days, at 45 degrees (TPD p391; TOP p420).
+- Anterior crossbite is self-perpetuating, so treat it early (TPD4 Reference, p418).
+- Three types of anterior crossbite: dentoalveolar, functional, skeletal (TPD4 p418).
+- Tongue blade: 1 to 2 hours a day for 10 to 14 days, at 45 degrees (TPD4 p419; TOP p420).
 - Catalan's appliance is a lower inclined plane at 45 degrees; it opens the bite if worn beyond 2 or 3 weeks (TOP p420).
-- Pseudo Class III is treated by removing occlusal prematurities (TPD p392; TOP p420).
+- Pseudo Class III is treated by removing occlusal prematurities (TPD4 p419; TOP p420).
 
 > [!TIP]
-> **Clinical Pearl:** Guide the child back into centric relation. If the incisors meet edge to edge and then slide forward, the crossbite is functional: remove the interference, not the teeth (principle TPD p392; the edge-to-edge check is extra).
+> **Clinical Pearl:** Guide the child back into centric relation. If the incisors meet edge to edge and then slide forward, the crossbite is functional: remove the interference, not the teeth (principle TPD4 p419; the edge-to-edge check is extra).
 
 > [!NOTE]
 > **Layman's Intuition — A Door Caught behind Its Frame:**
@@ -30156,19 +30156,19 @@ Draw a scale of crowding: **under 2 mm observe, up to 3 to 4 mm disk, 4 to 9 mm 
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define and classify crossbite. Discuss the management of developing crossbite (*TOP self-assessment, p433*).
-* **Short Notes (5 Marks each):** (a) What are the treatment options for anterior tooth crossbite? (*TPD questionnaire, p396*); (b) Catalan's appliance; (c) Posterior crossbite.
+* **Short Notes (5 Marks each):** (a) What are the treatment options for anterior tooth crossbite? (*TPD4 questionnaire, p423*); (b) Catalan's appliance; (c) Posterior crossbite.
 * **Brief Answers (2 Marks each):** (1) Tongue blade therapy; (2) Functional anterior crossbite; (3) Reverse stainless steel crown; (4) W-arch; (5) 2 x 4 appliance.
 
 
 #### 2. Definitions and Classification
 
-**TPD:** "Anterior cross bite is a condition in which one or more maxillary anterior teeth are in lingual relation to the mandibular teeth." *(TPD Reference, p391)*
+**TPD4:** "Anterior cross bite is a condition in which one or more maxillary anterior teeth are in lingual relation to the mandibular teeth." *(TPD4 Reference, p418)*
 
 **TOP:** "An anterior crossbite is an abnormal labiolingual relationship between one or more maxillary and mandibular anterior teeth while a posterior crossbite is an abnormal buccolingual relationship of a tooth or teeth in the maxilla or mandible, or both, when the two dental arches are brought into a centric occlusion." *(TOP Reference, p419)*
 
 **Classification**
 
-* **TPD** *(p391)*, anterior: **dentoalveolar, functional, skeletal**.
+* **TPD4** *(p418)*, anterior: **dentoalveolar, functional, skeletal**.
 * **TOP** *(p419, chart read from the page image)*: anterior or posterior; unilateral or bilateral; true or functional; combination of the above.
 
 
@@ -30189,13 +30189,13 @@ May be dental, skeletal or a combination *(TOP Reference, Table 9.6, p420; read 
 
 #### 4. Types of Anterior Crossbite
 
-Intercept early: it is a **self-perpetuating condition** that may grow into a skeletal malocclusion needing major orthodontic treatment with surgery *(TPD Reference, p391)*.
+Intercept early: it is a **self-perpetuating condition** that may grow into a skeletal malocclusion needing major orthodontic treatment with surgery *(TPD4 Reference, p418)*.
 
 | Type | Features | Treatment |
 | :--- | :--- | :--- |
-| **Dentoalveolar** *(p391)* | Often a **single tooth**; usually from over retained deciduous teeth | Tongue blade if space is adequate; Catalan's appliance; double cantilever springs with posterior bite plate |
-| **Functional** *(p392)* | Occlusal prematurities deflect the mandible **forward**; **pseudo Class III** | Eliminate the prematurities |
-| **Skeletal** *(p392)* | **Whole segment**; maxillary retrognathism, mandibular prognathism or both | Growth modification: myofunctional or orthopedic appliances |
+| **Dentoalveolar** *(p418-419)* | Often a **single tooth**; usually from over retained deciduous teeth | Tongue blade if space is adequate; Catalan's appliance; most commonly a **posterior bite plane with Z spring** *(p419)*; double cantilever springs with posterior bite plate *(TPD p391-392)* |
+| **Functional** *(p419-420)* | Occlusal prematurities deflect the mandible **forward**; **pseudo Class III** | Eliminate the prematurities |
+| **Skeletal** *(p420)* | **Whole segment**; maxillary retrognathism, mandibular prognathism or both | Growth modification: myofunctional or orthopedic appliances |
 
 **Factors to evaluate before treatment** *(TOP Reference, p419-420)*
 
@@ -30213,17 +30213,34 @@ Intercept early: it is a **self-perpetuating condition** that may grow into a sk
 | Method | Details |
 | :--- | :--- |
 | **Occlusal equilibration** | Pseudo Class III may need only incisal grinding of premature contacts *(TOP Reference, p420)* |
-| **Tongue blade** | One tooth, early eruption, adequate space. Blade rests on the mandibular incisor as **fulcrum**, **45 degrees** behind the locked tooth *(TOP p420)*; child bites with constant pressure *(TPD Reference, p391)*. **1 to 2 hours daily, 10 to 14 days** *(both)* |
-| **Lower inclined plane (Catalan)** | One or two teeth. Cemented lower acrylic plane at **45 degrees** to the long axis of the lower incisors; steeper angle, greater force. **Disadvantages:** opens the bite if worn longer than **2 or 3 weeks**; amount of labial movement unpredictable and uncontrollable *(TOP p420)* |
+| **Tongue blade** | One tooth, early eruption, adequate space. Blade rests on the mandibular incisor as **fulcrum**, **45 degrees** behind the locked tooth *(TOP p420)*; child bites with constant pressure *(TPD4 Reference, p419)*. **1 to 2 hours daily, 10 to 14 days** *(both)* |
+| **Lower inclined plane (Catalan)** | One or two teeth. Cemented lower acrylic plane at **45 degrees** to the long axis of the lower incisors; steeper angle, greater force. **Disadvantages:** opens the bite if worn longer than **2 or 3 weeks**; amount of labial movement unpredictable and uncontrollable *(TOP p420)*. TPD4: acrylic or cast metal at 45 degrees on the **lower anteriors**; uses **muscle forces**, with teeth touching only in the anterior region; for young patients whose permanent molars have not erupted and whose deciduous molars are lost *(TPD4 p419)* |
 | **Reverse stainless steel crown** | Single tooth, where the lower incisor has been displaced **labially** *(TOP p420)* |
 | **Composite inclines** | Composite slope on the lower teeth. Croll (1999): bonded **compomer** slope, weaker and so easily removed *(TOP p423)* |
 | **Hawley appliance with Z springs** | One or more teeth; ball, Adams or C clasps. Activate **1.5 to 2 mm every 1 or 2 weeks**; wear **24 hours a day**; bite plane if the bite is deep or progress slow *(TOP p423)* |
-| **Double cantilever springs with posterior bite plate** | Removable; needs nearly **fulltime wear** *(TPD p391-392)* |
+| **Posterior bite plane with Z spring** | The **most common appliance** for a dentoalveolar crossbite; removable, so it needs nearly **fulltime wear** *(TPD4 p419)* |
+| **Double cantilever springs with posterior bite plate** | The 3rd edition's version of the same appliance *(TPD p391-392)* |
 | **Lingual or palatal arch with auxiliary springs** | Where space control is also needed *(TOP p423)* |
-| **2 x 4 appliance** | **2 molar bands, 4 bonded incisor brackets**; tips incisors forward. Best for an older mixed dentition with crowding, rotations and more permanent teeth in crossbite *(TPD p392)* |
+| **2 x 4 appliance** | **2 molar bands, 4 bonded incisor brackets**; tips incisors forward. Best for an older mixed dentition with crowding, rotations and more permanent teeth in crossbite *(TPD4 p419)* |
 
 
-#### 6. Diagnosis of Posterior Crossbite
+#### 6. Alternative Modalities for Anterior Crossbite
+
+*(TPD4 Reference, box, p420; new in the 4th edition)*
+
+| Method | Described by | What it is and how it works |
+| :--- | :--- | :--- |
+| **Essix appliance** | **Sheridan**, 1993 | Esthetic removable device **thermoformed from plastic polyester**. Practically invisible, inexpensive, quickly made; minimum bulk, superior strength, **retained without clasps**; does not interfere with speech or function |
+| **Modified Essix** | **Biradar et al.**, 2011 | New method of correcting anterior crossbite with a modified Essix appliance |
+| **Bruckl appliance** | **Liepa et al.**, 2008 | Simple functional appliance for a crossbite of **several teeth**: mandibular **Hawley type retainer + inclined plane + labial bow**. The plane stimulates forward movement of the upper incisors. When the bow is activated, acrylic is cut away lingual to the lower incisors; the bow **retrudes and uprights** them and closes spaces |
+| **Planas direct tracks (PDTs)** | Author not named in the box | **Composite built up on the primary molars** guides the mandible to slide **backward** and lets the tongue apply force to the maxillary incisors. For anterior **and** posterior crossbites in the **primary dentition**; works in a short time |
+| **Strip crowns** | **Ramirez-Yañez** | Primary maxillary incisors restored with esthetic crowns placed to create an **interference** on closing, which moves the mandible backward |
+| **Lingual arch with finger springs** | **Cheng et al.**, 2017 | Effective **regardless of the number** of teeth in crossbite |
+
+**Print point:** the box dates Biradar's paper 2011 *(p420)*; the reference list gives 2012 *(p423)*.
+
+
+#### 7. Diagnosis of Posterior Crossbite
 
 Decide whether it is **unilateral or bilateral**, and whether it has a **functional** component *(TOP Reference, p423)*.
 
@@ -30234,7 +30251,7 @@ Decide whether it is **unilateral or bilateral**, and whether it has a **functio
 * **Facebow transfer** may confirm a functional shift; watching closure from rest to centric occlusion often shows a lateral deviation.
 
 
-#### 7. Correction of Posterior Crossbite
+#### 8. Correction of Posterior Crossbite
 
 *(TOP Reference, p423, p426)*
 
@@ -30247,22 +30264,22 @@ Decide whether it is **unilateral or bilateral**, and whether it has a **functio
 | **Skeletal correction** | **Slow** or **rapid palatal expansion**: Minnesota expander, Hyrax jackscrew, fixed split palate acrylic appliance |
 
 
-#### 8. High-Yield Viva Pearls & Rapid Review
+#### 9. High-Yield Viva Pearls & Rapid Review
 
 * **Catch question:** Catalan's appliance is worn how long? Not beyond **2 or 3 weeks**, or the bite opens *(TOP p420)*.
 * **Catch question:** fulcrum in tongue blade therapy? The **lower incisor** *(TOP p420)*.
 * **Catch question:** W-arch in unilateral crossbite? **No**, its action is reciprocal *(TOP p423)*.
-* **Catch question:** one tooth or a whole segment? One tooth suggests **dentoalveolar**; a segment suggests **skeletal** *(TPD p391-392)*.
+* **Catch question:** one tooth or a whole segment? One tooth suggests **dentoalveolar**; a segment suggests **skeletal** *(TPD4 p418-420)*.
 
 
-#### 9. Must-Draw Diagram: Tongue Blade and Inclined Plane
+#### 10. Must-Draw Diagram: Tongue Blade and Inclined Plane
 
 Draw side views of an incisor in crossbite with a **tongue blade at 45 degrees** and with **Catalan's inclined plane**, arrows showing the upper tooth moving labially. View the vector diagram in the **Diagrams & Spotters** tab.
 
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Dentoalveolar, Functional and Skeletal Anterior Crossbite (TPD p391-392)
+##### Dentoalveolar, Functional and Skeletal Anterior Crossbite (TPD4 p418-420)
 
 | Feature | Dentoalveolar | Functional | Skeletal |
 | --- | --- | --- | --- |
@@ -30286,18 +30303,22 @@ Draw side views of an incisor in crossbite with a **tongue blade at 45 degrees**
 
 
 ### High-Yield Viva Voce Pearls
-- Define anterior crossbite. (Answer: One or more maxillary anterior teeth are in lingual relation to the mandibular teeth [TPD p391].)
+- Define anterior crossbite. (Answer: One or more maxillary anterior teeth are in lingual relation to the mandibular teeth [TPD4 p418].)
 - Define posterior crossbite. (Answer: An abnormal buccolingual relationship of a tooth or teeth in the maxilla or mandible, or both, in centric occlusion [TOP p419].)
-- Why treat anterior crossbite early? (Answer: It is self-perpetuating and may grow into a skeletal malocclusion [TPD p391].)
-- Name the three types of anterior crossbite. (Answer: Dentoalveolar, functional and skeletal [TPD p391].)
-- How long is a tongue blade used? (Answer: 1 to 2 hours a day for 10 to 14 days [TPD p391; TOP p420].)
+- Why treat anterior crossbite early? (Answer: It is self-perpetuating and may grow into a skeletal malocclusion [TPD4 p418].)
+- Name the three types of anterior crossbite. (Answer: Dentoalveolar, functional and skeletal [TPD4 p418].)
+- How long is a tongue blade used? (Answer: 1 to 2 hours a day for 10 to 14 days [TPD4 p419; TOP p420].)
 - What is the angle of a lower inclined plane? (Answer: 45 degrees to the long axis of the lower incisors [TOP p420].)
 - What is the chief danger of Catalan's appliance? (Answer: Opening the bite if worn longer than 2 or 3 weeks [TOP p420].)
+- What is the most common appliance for a dentoalveolar crossbite? (Answer: Posterior bite plane with Z spring, worn nearly full time [TPD4 p419].)
+- What is an Essix appliance? (Answer: A thermoformed plastic polyester removable appliance, nearly invisible and retained without clasps; Sheridan, 1993 [TPD4 p420].)
+- What is the Bruckl appliance? (Answer: A mandibular Hawley type retainer with an inclined plane and labial bow, for a crossbite of several teeth [TPD4 p420].)
+- How do Planas direct tracks work? (Answer: Composite on the primary molars guides the mandible backward while the tongue pushes the maxillary incisors forward [TPD4 p420].)
 - When is a reverse stainless steel crown used? (Answer: In a single tooth crossbite with the lower incisor displaced labially [TOP p420].)
 - How much are Z springs activated? (Answer: 1.5 to 2 mm every one or two weeks [TOP p423].)
-- What is a 2 x 4 appliance? (Answer: Two molar bands and four bonded incisor brackets [TPD p392].)
+- What is a 2 x 4 appliance? (Answer: Two molar bands and four bonded incisor brackets [TPD4 p419].)
 - Why compomer for an incline? (Answer: It is weaker than composite and easily removed [TOP p423].)
-- How is pseudo Class III treated? (Answer: By eliminating occlusal prematurities [TPD p392].)
+- How is pseudo Class III treated? (Answer: By eliminating occlusal prematurities [TPD4 p419].)
 - How often is the jackscrew turned in posterior crossbite? (Answer: 1/4 turn every week [TOP p423].)
 - How long is passive retention after correction? (Answer: 3 to 6 months [TOP p423].)
 - Name three palatal expanders. (Answer: Minnesota expander, Hyrax jackscrew and fixed split palate acrylic appliance [TOP p426].)
@@ -30313,12 +30334,12 @@ Draw side views of an incisor in crossbite with a **tongue blade at 45 degrees**
 - Diastema: a space greater than 0.5 mm between the proximal surfaces of adjacent teeth (TOP Reference, p426).
 - In the ugly duckling stage it closes when the permanent canines erupt (TOP p425).
 - Spontaneous closure is less frequent with generalized spacing or a gap over 3 mm (TOP p425).
-- Close the space first, then do the frenectomy (TPD Reference, p387; TOP p425).
-- Remove the interdental fibrous tissue; do not excise a large part of the frenum (TPD p387).
+- Close the space first, then do the frenectomy (TPD4 Reference, p415; TOP p425).
+- Remove the interdental fibrous tissue; do not excise a large part of the frenum (TPD4 p415).
 - Removable appliances only tip teeth; long term retention prevents relapse (TOP p426, p428).
 
 > [!TIP]
-> **Clinical Pearl:** Do not cut the frenum at 8 years for a gap that the canines will close. If it must be done later, bring the teeth together at least partly first, so that the scar holds them closed (TPD p387; TOP p425).
+> **Clinical Pearl:** Do not cut the frenum at 8 years for a gap that the canines will close. If it must be done later, bring the teeth together at least partly first, so that the scar holds them closed (TPD4 p414-415; TOP p425).
 
 > [!NOTE]
 > **Layman's Intuition — A Rope between Two Boats:**
@@ -30330,7 +30351,7 @@ Draw side views of an incisor in crossbite with a **tongue blade at 45 degrees**
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss the etiology and management of maxillary midline diastema.
-* **Short Notes (5 Marks each):** (a) Describe the procedure of frenectomy (*TPD questionnaire, p396*); (b) Ugly duckling stage; (c) Appliances for closing a diastema.
+* **Short Notes (5 Marks each):** (a) Describe the procedure of frenectomy (*TPD4 questionnaire, p423*); (b) Ugly duckling stage; (c) Appliances for closing a diastema.
 * **Brief Answers (2 Marks each):** (1) Define diastema; (2) When is frenectomy done?; (3) Retention after diastema closure; (4) Split labial bow.
 
 
@@ -30380,7 +30401,7 @@ A common complaint. Incidence varies culturally, racially and with age.
 
 #### 5. Frenum and Frenectomy
 
-*(TPD Reference, p387)*
+*(TPD4 Reference, p415)*
 
 * A thick, fleshy, **low attached** maxillary labial frenum prevents the central incisors from approximating.
 * Frenectomy is done **along with** orthodontic treatment and **not before** it.
@@ -30396,7 +30417,7 @@ A common complaint. Incidence varies culturally, racially and with age.
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** frenectomy first or closure first? **Closure**, at least partly *(TPD p387; TOP p425)*.
+* **Catch question:** frenectomy first or closure first? **Closure**, at least partly *(TPD4 p414-415; TOP p425)*.
 * **Catch question:** which teeth close the ugly duckling gap? **Permanent canines** *(TOP p425)*.
 * **Catch question:** which appliance gives bodily movement? **Edgewise with rectangular wire** *(TOP p428)*.
 
@@ -30427,8 +30448,8 @@ Draw the central incisors with a **low frenum** and a gap, then the same teeth t
 - When does it close? (Answer: With the eruption of the permanent canines [TOP p425].)
 - When is spontaneous closure less likely? (Answer: With generalized spacing or an initial gap of more than 3 mm [TOP p425].)
 - Why close the space before frenectomy? (Answer: Otherwise the surgical scar maintains the diastema [TOP p425].)
-- What is the key to successful frenectomy? (Answer: Removal of the interdental fibrous tissue [TPD p387].)
-- Where is the frenum sutured? (Answer: At a higher level [TPD p387].)
+- What is the key to successful frenectomy? (Answer: Removal of the interdental fibrous tissue [TPD4 p415].)
+- Where is the frenum sutured? (Answer: At a higher level [TPD4 p415].)
 - How is a diastema due to deep overlap treated? (Answer: Intrusion of the maxillary incisors, then retraction [TOP p425].)
 - What are the two options for missing laterals? (Answer: Hold space for a fixed prosthesis, or move and recontour the canines [TOP p425].)
 - What anchorage is used in fixed closure? (Answer: Reciprocal [TOP p426].)
@@ -31522,7 +31543,7 @@ Draw side views of the upper and lower blocks meeting at **70 degrees**, the man
 | **Through the condyle** | Supported by animal experiments, but clinical findings are **disappointing**, partly because the maxilla and mandible grow by different mechanisms |
 | **Below the condyle** | Chin rotates **downward and backward**. Ideal in **short vertical height** |
 
-TPD uses the chin cup with headgear to restrict mandibular growth in Class III *(TPD Reference, p395)*.
+TPD uses the chin cup with headgear to restrict mandibular growth in Class III *(TPD4 Reference, p423)*.
 
 
 #### 5. Horseshoe Appliance
@@ -83472,12 +83493,14 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 | **Incipient malocclusion** | A condition with a tendency to develop into a deviation; dental, skeletal, dento-skeletal | TOP p371-372 |
 | **Leighton 1971** | Crowded 10, no spaces 7, under 3 mm 5, 3 to 6 mm 2 in 10; over 6 mm none | TOP p382 |
 | **Terminal planes** | Mesial 49, flush 37, distal 14 percent | TOP p384 |
-| **Preventive** | Graber 1966: preserve the integrity of normal occlusion | TPD p384 |
-| **Shedding** | Not more than 3 months difference between quadrants | TPD p387 |
-| **Interceptive** | Seven procedures; secondary prevention | TPD p389; TOP p412 |
+| **Preventive** | Graber 1966: preserve the integrity of normal occlusion | TPD4 p411 |
+| **Shedding** | Not more than 3 months difference between quadrants | TPD4 p414 |
+| **Interceptive** | Seven procedures; secondary prevention | TPD4 p418; TOP p412 |
 | **Crowding** | Under 2 mm observe; up to 3 to 4 mm disk; then extraction | TOP p416 |
-| **Tongue blade** | 45 degrees, 1 to 2 hours a day, 10 to 14 days | TPD p391; TOP p420 |
+| **Tongue blade** | 45 degrees, 1 to 2 hours a day, 10 to 14 days | TPD4 p419; TOP p420 |
 | **Catalan** | 45 degree lower inclined plane, not beyond 2 or 3 weeks | TOP p420 |
+| **Commonest crossbite appliance** | Posterior bite plane with Z spring, nearly full time wear | TPD4 p419 |
+| **Newer crossbite options** | Essix (Sheridan 1993), Bruckl, Planas direct tracks, strip crowns, lingual arch with finger springs | TPD4 p420 |
 | **Posterior crossbite** | W-arch bilateral; cross elastics unilateral; screw 1/4 turn a week | TOP p423 |
 | **Diastema** | Over 0.5 mm; close before frenectomy; long term retention | TOP p425-428 |
 

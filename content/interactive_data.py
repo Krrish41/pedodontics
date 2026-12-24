@@ -2930,7 +2930,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch32_preventive_procedures": {
-        "title": "Parent Education by Age (TPD p384-385)",
+        "title": "Parent Education by Age (TPD4 p411-413)",
         "types": [
             {"name": "Prenatal", "badge": "Before Birth", "hemodynamics": "Mother", "summary": "Nutrition, calcium and phosphorus, oral hygiene."},
             {"name": "Birth to 1", "badge": "Most Important", "hemodynamics": "Feeding", "summary": "Breastfeeding, physiologic nipple, cloth and warm saline."},
@@ -2940,7 +2940,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch32_interceptive_procedures": {
-        "title": "Muscle Exercise Explorer (TPD p394)",
+        "title": "Muscle Exercise Explorer (TPD4 p422)",
         "types": [
             {"name": "Masseter", "badge": "Count to 10", "hemodynamics": "Clench", "summary": "Relax ten seconds, repeat until fatigued."},
             {"name": "Upper lip", "badge": "15-20 min", "hemodynamics": "Stretch", "summary": "Daily for 4 to 5 months."},
@@ -2960,9 +2960,9 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch32_crossbite": {
-        "title": "Anterior Crossbite Type Explorer (TPD p391-392)",
+        "title": "Anterior Crossbite Type Explorer (TPD4 p418-420)",
         "types": [
-            {"name": "Dentoalveolar", "badge": "One Tooth", "hemodynamics": "Retained Tooth", "summary": "Tongue blade, Catalan or springs."},
+            {"name": "Dentoalveolar", "badge": "One Tooth", "hemodynamics": "Retained Tooth", "summary": "Tongue blade, Catalan, or posterior bite plane with Z spring."},
             {"name": "Functional", "badge": "Pseudo III", "hemodynamics": "Forward Shift", "summary": "Remove occlusal prematurities."},
             {"name": "Skeletal", "badge": "Segment", "hemodynamics": "Jaw Growth", "summary": "Myofunctional or orthopedic appliances."}
         ]
@@ -6282,7 +6282,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Molar Caught under a Bulge",
         "clue": "A radiograph shows the first permanent molar under the distal bulge of the deciduous second molar.",
         "diagnosis": "Deeply locked (ectopic) first permanent molar.",
-        "viva_pearl": "Slice the distal surface of the deciduous molar (TPD p388)."
+        "viva_pearl": "Slice the distal surface of the deciduous molar (TPD4 p416)."
     },
     {
         "id": "spot_ch32_lip_bumper",
@@ -8640,7 +8640,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch32_prev_inter",
-        "title": "Preventive versus Interceptive Orthodontics (TPD p384)",
+        "title": "Preventive versus Interceptive Orthodontics (TPD4 p411)",
         "table": [
             ["Timing", "Preventive: occlusion still normal", "Interceptive: signs have appeared"],
             ["Supernumerary tooth", "Preventive: extract before displacement", "Interceptive: extract after displacement"]
@@ -8656,7 +8656,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch32_functional_skeletal",
-        "title": "Functional versus Skeletal Anterior Crossbite (TPD p392)",
+        "title": "Functional versus Skeletal Anterior Crossbite (TPD4 p419-420)",
         "table": [
             ["Cause", "Functional: occlusal prematurities", "Skeletal: jaw growth discrepancy"],
             ["Treatment", "Functional: eliminate prematurities", "Skeletal: growth modification"]

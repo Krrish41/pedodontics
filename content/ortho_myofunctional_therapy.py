@@ -973,7 +973,7 @@ Overjet of **more than 10 mm**: **stage-wise** advancement *(TOP p429)*."""
 | **Through the condyle** | Supported by animal experiments, but clinical findings are **disappointing**, partly because the maxilla and mandible grow by different mechanisms |
 | **Below the condyle** | Chin rotates **downward and backward**. Ideal in **short vertical height** |
 
-TPD uses the chin cup with headgear to restrict mandibular growth in Class III *(TPD Reference, p395)*."""
+TPD uses the chin cup with headgear to restrict mandibular growth in Class III *(TPD4 Reference, p423)*."""
             },
             {
                 "title": "5. Horseshoe Appliance",

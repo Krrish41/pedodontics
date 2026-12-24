@@ -4664,7 +4664,7 @@ def _svg_ch32_planes():
 
 
 def _svg_ch32_locked():
-    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="LOCKED FIRST PERMANENT MOLAR (TPD p388)")]
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="LOCKED FIRST PERMANENT MOLAR (TPD4 p416)")]
     rows = ((20, "SLIGHT LOCK", "#34d399", ["Often frees itself", "Pass a ligature wire", "or a separator"]),
             (285, "DEEP LOCK", "#fbbf24", ["Slice the distal", "surface of E", "to guide 6"]),
             (550, "E ROOT RESORBED", "#f43f5e", ["Extract E", "Hold the space for", "the second premolar"]))
@@ -4685,7 +4685,7 @@ def _svg_ch32_locked():
 
 
 def _svg_ch32_flow():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="INTERCEPTIVE ORTHODONTICS: SEVEN PROCEDURES (TPD p389-395)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="INTERCEPTIVE ORTHODONTICS: SEVEN PROCEDURES (TPD4 p418-423)")]
     p.append(_box(250, 48, 320, 52, "#fbbf24", [("DEVELOPING MALOCCLUSION", "#fde68a", True), ("secondary level of prevention", "#e2e8f0", False)], 16))
     cells = [("Serial extraction", "C, D, then 4", "#38bdf8"), ("Developing crossbite", "tongue blade, Catalan", "#38bdf8"), ("Abnormal habits", "thumb, tongue, mouth", "#38bdf8"), ("Space regaining", "distalize the first molar", "#38bdf8"),
              ("Muscle exercises", "lips, tongue, masseter", "#34d399"), ("Skeletal malrelation", "headgear, FR, chin cup", "#34d399"), ("Remove barriers", "soft tissue or bone", "#34d399")]
@@ -4715,7 +4715,7 @@ def _svg_ch32_crowding():
 
 
 def _svg_ch32_crossbite():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CORRECTING AN ANTERIOR CROSSBITE (TPD p391; TOP p420)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CORRECTING AN ANTERIOR CROSSBITE (TPD4 p419; TOP p420)")]
     for x, t, c in ((20, "CROSSBITE", "#f43f5e"), (285, "TONGUE BLADE", "#34d399"), (550, "INCLINED PLANE", "#fbbf24")):
         p.append(_panel(x, 48, 250, 406, t, c) + _lines(x + 14, 98, ["lip"], 14, 18, "#94a3b8") + _lines(x + 236, 98, ["tongue"], 14, 18, "#94a3b8", "end"))
     p.append(_tooth_side(166, 160, 36, "", True, 0, crown=62, root=56, two=False) + _tooth_side(120, 280, 34, "", False, 0, "#e2e8f0", 66, 50, False))
@@ -4730,7 +4730,7 @@ def _svg_ch32_crossbite():
 
 
 def _svg_ch32_diastema():
-    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="LOW FRENUM AND MIDLINE DIASTEMA (TPD p387; TOP p425-428)")]
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="LOW FRENUM AND MIDLINE DIASTEMA (TPD4 p414-415; TOP p425-428)")]
     p.append(_panel(20, 48, 385, 366, "BEFORE", "#f43f5e") + _panel(415, 48, 385, 366, "AFTER", "#34d399"))
     for x, g in ((212, 22), (607, 0)):
         p.append(f'<rect x="{x - 170}" y="86" width="340" height="118" fill="#e07a8d"/>')
@@ -13961,14 +13961,14 @@ FLASHCARDS = {
         {"q": "Most mesial drift follows loss of?", "a": "Second primary molar (TOP p386)."}
     ],
     "ortho_ch32_preventive_procedures": [
-        {"q": "Shedding difference between quadrants?", "a": "Not more than 3 months (TPD p387)."},
-        {"q": "Stop the bottle by?", "a": "18 to 24 months (TPD p385)."},
-        {"q": "Milwaukee brace treats?", "a": "Scoliosis (TPD p388)."}
+        {"q": "Shedding difference between quadrants?", "a": "Not more than 3 months (TPD4 p414)."},
+        {"q": "Stop the bottle by?", "a": "18 to 24 months (TPD4 p412)."},
+        {"q": "Milwaukee brace treats?", "a": "Scoliosis (TPD4 p415)."}
     ],
     "ortho_ch32_interceptive_procedures": [
         {"q": "Level of prevention?", "a": "Secondary (TOP p412)."},
-        {"q": "Tongue elastic size?", "a": "5/16 inch (TPD p394)."},
-        {"q": "Face mask is for?", "a": "Maxillary deficiency in Class III (TPD p395)."}
+        {"q": "Tongue elastic size?", "a": "5/16 inch (TPD4 p422)."},
+        {"q": "Face mask is for?", "a": "Maxillary deficiency in Class III (TPD4 p423)."}
     ],
     "ortho_ch32_space_crowding": [
         {"q": "Crowding under 2 mm?", "a": "Observe (TOP p416)."},
@@ -13982,7 +13982,7 @@ FLASHCARDS = {
     ],
     "ortho_ch32_midline_diastema": [
         {"q": "Diastema size?", "a": "More than 0.5 mm (TOP p426)."},
-        {"q": "Frenectomy when?", "a": "After at least partial closure (TPD p387)."},
+        {"q": "Frenectomy when?", "a": "After at least partial closure (TPD4 p415)."},
         {"q": "Retention?", "a": "Bonded multistranded wire (TOP p428)."}
     ],
     "ortho_ch31_cephalometric_technique": [
