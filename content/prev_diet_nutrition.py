@@ -2,9 +2,10 @@
 """
 Pedodontics Pro - Section 6: Preventive Pedodontics
 Chapter 24: Diet and Nutrition
-Sources: TPD Reference Ch 24 (PDF p262-273) merged with the nutrition part of
+Sources: TPD4 Reference Ch 24 (PDF p295-304), read in full, merged with the nutrition part of
 TOP Reference 6.3 (PDF p231-234, p239) and the AAPD policy on nutrition and
-dietary counseling, latest revision 2026 (AAPD Guideline).
+dietary counseling, latest revision 2026 (AAPD Guideline). The servings chart by age and the My Pyramid amounts are
+only in the 3rd edition (TPD Reference, PDF p262-273).
 
 Essay topics:
 1. Nutrition: Definitions, Energy Needs and Recommended Dietary Allowance
@@ -25,21 +26,21 @@ CHAPTERS = [
         "category": "Preventive Dentistry",
         "reading_time": "7 min read",
         "key_points": [
-            "Balanced diet: nutrients from each food group in recommended servings for optimal functioning (TPD Reference, p262); Chauliac 1984 (TOP Reference, p231).",
-            "Energy need = basal metabolism + physical activity + specific dynamic action (TPD p262).",
-            "BMR is in kcal per square meter per hour; men 1600 to 1800, women 1200 to 1450 kcal daily (TPD p262).",
-            "Specific dynamic action: fat 2, carbohydrate 6, protein 12 percent (TPD p262).",
-            "RDA: published since 1943 by the Food and Nutrition Board, revised about every 5 years; meant for groups, not individuals (TPD p262-263).",
+            "Balanced diet: nutrients from each food group in recommended servings for optimal functioning (TPD4 Reference, p295); Chauliac 1984 (TOP Reference, p231).",
+            "Energy need = basal metabolism + physical activity + specific dynamic action (TPD4 p295-296).",
+            "BMR is in kcal per square meter per hour; men 1600 to 1800, women 1200 to 1450 kcal daily (TPD4 p295).",
+            "Specific dynamic action: fat 2, carbohydrate 6, protein 12 percent (TPD4 p296).",
+            "RDA: published since 1943 by the Food and Nutrition Board, revised about every 5 years; meant for groups, not individuals (TPD4 p296).",
             "Child needs: toddler 1200-1500 kcal and 18-20 g protein; preschool 1500 and 22; school 1800 and 33; adolescent 2500 and 50 (TOP p234)."
         ],
-        "clinical_pearl": "The RDA is a yardstick for populations. A child who falls below it is not automatically deficient, but one who meets it is very unlikely to be (TPD p263).",
+        "clinical_pearl": "The RDA is a yardstick for populations. A child who falls below it is not automatically deficient, but one who meets it is very unlikely to be (TPD4 p296).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Define nutrition, diet and balanced diet. Describe the energy needs of the body and the recommended dietary allowances.
-* **Short Notes (5 Marks each):** (a) Recommended dietary allowance (*TPD questionnaire, p273*); (b) Basal metabolic rate; (c) Classes of nutrients.
-* **Brief Answers (2 Marks each):** (1) What is specific dynamic action? (*TPD questionnaire, p273*); (2) Define food, nutrition, diet and balanced diet (*TOP self-assessment, p239*); (3) Local effect of food; (4) Three factors of energy need; (5) Caloric need of a preschool child."""
+* **Short Notes (5 Marks each):** (a) Recommended dietary allowance (*TPD4 questionnaire, p304*); (b) Basal metabolic rate; (c) Classes of nutrients.
+* **Brief Answers (2 Marks each):** (1) What is specific dynamic action? (*TPD4 questionnaire, p304*); (2) Define food, nutrition, diet and balanced diet (*TOP self-assessment, p239*); (3) Local effect of food; (4) Three factors of energy need; (5) Caloric need of a preschool child."""
             },
             {
                 "title": "2. Definitions",
@@ -51,12 +52,12 @@ CHAPTERS = [
 | **Food** (Nizel 1989) | "Anything that is eaten, drunk or absorbed for maintenance of life, growth and repair of the tissues." | TOP p231 |
 | **Diet** (Oxford Dental Dictionary) | "referred to as food and drink regularly consumed." | TOP p231 |
 | **Diet** (Nizel 1989) | "Total oral intake of a substance that provides nourishment and energy." | TOP p231 |
-| **Balanced diet** | "A balanced diet is one in which nutrients from each food group in recommended servings is present for the optimal functioning of the human." | TPD p262, p272 |
+| **Balanced diet** | "A balanced diet is one in which nutrients from each food group in recommended servings is present for the optimal functioning of the human." | TPD4 p295, p304 |
 | **Balanced diet** (Chauliac 1984) | "one which contains varieties of foods in such quantities and proportion that the need for energy, amino acids, vitamins, fats, carbohydrates and other nutrients is adequately met for maintaining health, vitality and general well-being and also makes provision for a short duration of leanness." | TOP p231 |
-| **Basal metabolism** | "Basal metabolism is the minimum amount of energy needed to regulate and maintain the involuntary essential life processes, such as breathing, circulation of the blood, cellular activity, keeping muscles in good tone, and maintaining body temperature." | TPD p262 |
-| **Basal metabolic rate (BMR)** | "The basal metabolic rate (BMR) is defined as the number of kilocalories expended by the organism per square meter of body surface per hour (kcal/m²/hour)." | TPD p262 |
-| **Specific dynamic action (SDA)** | "Specific dynamic action (SDA) is the term used to describe the expenditure of calories during the digestion and absorption of food." | TPD p262 |
-| **RDA** | "The RDAs are sets of values for levels of intake of the nutrients currently considered essential and which meet the physiological needs of nearly all individuals." | TPD p263 |"""
+| **Basal metabolism** | "Basal metabolism is the minimum amount of energy needed to regulate and maintain the involuntary essential life processes, such as breathing, circulation of the blood, cellular activity, keeping muscles in good tone, and maintaining body temperature." | TPD4 p295 |
+| **Basal metabolic rate (BMR)** | "The basal metabolic rate (BMR) is defined as the number of kilocalories expended by the organism per square meter of body surface per hour (kcal/m²/h)." | TPD4 p295 |
+| **Specific dynamic action (SDA)** | "SDA is the term used to describe the expenditure of calories during the digestion and absorption of food." | TPD4 p296 |
+| **RDA** | "The RDAs are sets of values for levels of intake of the nutrients currently considered essential and which meet the physiological needs of nearly all individuals." | TPD4 p296 |"""
             },
             {
                 "title": "3. How Food Affects Health",
@@ -75,7 +76,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Energy Needs of the Body",
-                "content": """*(TPD Reference, p262)*
+                "content": """*(TPD4 Reference, p295-296)*
 
 Energy has such high priority that **protein**, whose primary function is to build tissue, is burned for energy when carbohydrate and fat are not eaten in adequate amounts.
 
@@ -101,11 +102,11 @@ Energy has such high priority that **protein**, whose primary function is to bui
             },
             {
                 "title": "5. Recommended Dietary Allowance (RDA)",
-                "content": """* Published **since 1943** by the **Food and Nutrition Board**, a group of nutrition scientists; revised at about **5-year intervals** *(TPD p262-263)*.
-* Designed for planning and procuring adequate food for **population groups rather than individuals** *(TPD p263)*.
-* Recommendations for the **average daily amounts** that meet the needs of most people. If intake meets the RDA, the probability of deficiency is **negligible** *(TPD p263)*.
+                "content": """* Published **since 1943** by the **Food and Nutrition Board**, a group of nutrition scientists; revised at about **5-year intervals** *(TPD4 p296)*.
+* Designed for planning and procuring adequate food for **population groups rather than individuals** *(TPD4 p296)*.
+* Recommendations for the **average daily amounts** that meet the needs of most people. If intake meets the RDA, the probability of deficiency is **negligible** *(TPD4 p296)*.
 
-**The RDA is the basis for** *(TPD p263)*:
+**The RDA is the basis for** *(TPD4 p296)*:
 
 1. Standards for USRDA nutritional labeling
 2. The food guides
@@ -121,10 +122,10 @@ Energy has such high priority that **protein**, whose primary function is to bui
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **SDA order:** fat 2, carbohydrate 6, protein 12 *(TPD p262)*. Protein costs most to digest.
-* **Catch question:** is the RDA a target for one patient? No, it is designed mainly for population groups *(TPD p263)*.
-* **Catch question:** can protein supply energy? Yes, when carbohydrate and fat are lacking *(TPD p262)*.
-* **Catch question:** what is a nutritional effect and what is a dietary effect? Before eruption food acts **nutritionally** on matrix and mineralization; after eruption it acts **topically** *(TPD p274)*."""
+                "content": """* **SDA order:** fat 2, carbohydrate 6, protein 12 *(TPD4 p296)*. Protein costs most to digest.
+* **Catch question:** is the RDA a target for one patient? No, it is designed mainly for population groups *(TPD4 p296)*.
+* **Catch question:** can protein supply energy? Yes, when carbohydrate and fat are lacking *(TPD4 p295)*.
+* **Catch question:** what is a nutritional effect and what is a dietary effect? Before eruption food acts **nutritionally** on matrix and mineralization; after eruption it acts **topically** *(TPD4 p305)*."""
             },
             {
                 "title": "7. Must-Draw Diagram: The Energy Stack",
@@ -138,11 +139,11 @@ Energy has such high priority that **protein**, whose primary function is to bui
                 "rows": [
                     ["Depends on (TOP p231)", "Nutrient content", "Presence of food in the mouth"],
                     ["Acts on (TOP p231)", "Growth, repair, resistance to disease", "Plaque, then hard and soft oral tissues"],
-                    ["Dental period (TPD p274)", "Pre-eruptive: matrix and mineralization", "Posteruptive: topical effect"]
+                    ["Dental period (TPD4 p305)", "Pre-eruptive: matrix and mineralization", "Posteruptive: topical effect"]
                 ]
             },
             {
-                "title": "Basal Metabolism versus Specific Dynamic Action (TPD p262)",
+                "title": "Basal Metabolism versus Specific Dynamic Action (TPD4 p295-296)",
                 "headers": ["Feature", "Basal metabolism", "Specific dynamic action"],
                 "rows": [
                     ["Energy for", "Involuntary essential life processes", "Digestion and absorption of food"],
@@ -155,16 +156,16 @@ Energy has such high priority that **protein**, whose primary function is to bui
         "viva_questions": [
             "Define nutrition as given by WHO in 1971. (Answer: Science of food and its relationships to health, concerned primarily with the part played by nutrients in body growth, development and maintenance [TOP p231].)",
             "Define diet (Nizel). (Answer: Total oral intake of a substance that provides nourishment and energy [TOP p231].)",
-            "Define a balanced diet. (Answer: One in which nutrients from each food group in recommended servings is present for optimal functioning of the human [TPD p262].)",
-            "Define BMR. (Answer: Kilocalories expended per square meter of body surface per hour [TPD p262].)",
-            "Basal need of a healthy man? (Answer: About 1600 to 1800 kcal daily [TPD p262].)",
-            "Basal need of a woman? (Answer: About 1200 to 1450 kcal daily [TPD p262].)",
-            "What is specific dynamic action? (Answer: Calories expended during digestion and absorption of food [TPD p262].)",
-            "SDA of fat, carbohydrate and protein? (Answer: 2, 6 and 12 percent [TPD p262].)",
-            "Name the three components of energy need. (Answer: Basal metabolism, physical activity and specific dynamic action [TPD p262].)",
-            "Four forms in which food energy is used? (Answer: Chemical, mechanical, electrical and thermal [TPD p262].)",
-            "Who publishes the RDA, and since when? (Answer: The Food and Nutrition Board, since 1943 [TPD p262].)",
-            "Is the RDA for individuals or groups? (Answer: Primarily for population groups [TPD p263].)",
+            "Define a balanced diet. (Answer: One in which nutrients from each food group in recommended servings is present for optimal functioning of the human [TPD4 p295].)",
+            "Define BMR. (Answer: Kilocalories expended per square meter of body surface per hour [TPD4 p295].)",
+            "Basal need of a healthy man? (Answer: About 1600 to 1800 kcal daily [TPD4 p295].)",
+            "Basal need of a woman? (Answer: About 1200 to 1450 kcal daily [TPD4 p295].)",
+            "What is specific dynamic action? (Answer: Calories expended during digestion and absorption of food [TPD4 p296].)",
+            "SDA of fat, carbohydrate and protein? (Answer: 2, 6 and 12 percent [TPD4 p296].)",
+            "Name the three components of energy need. (Answer: Basal metabolism, physical activity and specific dynamic action [TPD4 p295].)",
+            "Four forms in which food energy is used? (Answer: Chemical, mechanical, electrical and thermal [TPD4 p295].)",
+            "Who publishes the RDA, and since when? (Answer: The Food and Nutrition Board, since 1943 [TPD4 p296].)",
+            "Is the RDA for individuals or groups? (Answer: Primarily for population groups [TPD4 p296].)",
             "Give the classes of nutrients. (Answer: Energy providing, tissue building, regulator, and water [TOP p232].)",
             "Water as a share of body weight? (Answer: 55 to 65 percent [TOP p232].)",
             "Daily protein RDA of a school child? (Answer: 33 g, with 1800 calories [TOP p234].)"
@@ -180,13 +181,13 @@ Energy has such high priority that **protein**, whose primary function is to bui
         "category": "Preventive Dentistry",
         "reading_time": "10 min read",
         "key_points": [
-            "B group deficiency shows as angular cheilosis and glossitis; B2 gives a magenta tongue, B12 a beefy red smooth tongue (TPD Reference, p263).",
-            "Vitamin C, 60 mg/day: collagen formation; scurvy with red swollen, friable gingivae (TPD p263).",
-            "Vitamin A, 5000 IU: disturbed enamel development, irregular tubular dentin, increased caries risk (TPD p263).",
-            "Vitamin D, 400 IU: incomplete mineralization of teeth and alveolar bone, enamel hypoplasia (TPD p263).",
-            "Vitamin K, 70-140 micrograms/day: prothrombin synthesis; bleeding (TPD p263).",
-            "No oral manifestations listed for thiamine or vitamin E (TPD p263).",
-            "Fluorine is built into tooth structure and resists caries; excess phytic or oxalic acid binds minerals in food (TPD p264)."
+            "B group deficiency shows as angular cheilosis and glossitis; B2 gives a magenta tongue, B12 a beefy red smooth tongue (TPD4 Reference, p296-297).",
+            "Vitamin C, 60 mg/day: collagen formation; scurvy with red swollen, friable gingivae (TPD4 p297).",
+            "Vitamin A, 5000 IU: disturbed enamel development, irregular tubular dentin, increased caries risk (TPD4 p297).",
+            "Vitamin D, 400 IU: incomplete mineralization of teeth and alveolar bone, enamel hypoplasia (TPD4 p297).",
+            "Vitamin K, 70-140 micrograms/day: prothrombin synthesis; bleeding (TPD4 p297).",
+            "No oral manifestations listed for thiamine or vitamin E (TPD4 p296-297).",
+            "Fluorine is built into tooth structure and resists caries; excess phytic or oxalic acid binds minerals in food (TPD4 p298)."
         ],
         "clinical_pearl": "A child with bleeding, swollen gums and little plaque needs a diet history: gingival erythema, edema and bleeding have been reported in vitamin deficiency, especially in selective eaters (AAPD Guideline, Diet p2).",
         "sections": [
@@ -199,25 +200,25 @@ Energy has such high priority that **protein**, whose primary function is to bui
             },
             {
                 "title": "2. Water-Soluble Vitamins",
-                "content": """*(TPD Table 24.1, p263; read from page image)*
+                "content": """*(TPD4 Table 24.1, p296-297; read from page image)*
 
 | Vitamin | Functions | Deficiency | RDA | Food sources | Oral manifestations |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **B1 Thiamine** | Co-enzyme; helps in DNA, RNA formation; metabolism of fats, proteins; neurophysiology | Wet, dry and infantile **beriberi** | 1 mg/day | Cereals, meat, liver, peas, beef, nuts, milk, leafy vegetables, legumes, pork | **No oral manifestations** |
 | **B2 Riboflavin** | Co-enzyme; ATP generation; metabolism | Dermatitis, glossitis, angular stomatitis | 1.5 mg/day | Milk, liver, cheese, eggs, cereals, whole grains, vegetables | Angular cheilosis, atrophy of filiform papillae, enlarged fungiform papillae, shiny red lips, **magenta tongue**, sore tongue |
-| **Niacin** (printed "B4") | Co-enzyme; tissue respiration; CNS functioning | **Pellagra** | 16-33 niacin equivalents | Liver, yeast, meat, legumes, cereals | Angular cheilosis, mucositis, stomatitis, oral pain, ulceration, ulcerative gingivitis, denuded tongue, glossitis, glossodynia; **tip of tongue red and swollen, dorsum dry and smooth** |
+| **Niacin** (printed "B4") | Co-enzyme; tissue respiration; CNS functioning | **Pellagra** | 16-33 mg/day niacin equivalents (TPD: "16-33 niacin equivalents", p263) | Liver, yeast, meat, legumes, cereals | Angular cheilosis, mucositis, stomatitis, oral pain, ulceration, ulcerative gingivitis, denuded tongue, glossitis, glossodynia; **tip of tongue red and swollen, dorsum dry and smooth** |
 | **B5 Pantothenic acid** | Kreb's cycle; component of sterols | Paresthesia, fatigue, abdominal stress | 4-7 mg/day | Eggs, cereals, legumes, milk, potatoes | None listed |
 | **Biotin** | Stimulates growth of yeast; constituent of DNA | Dermatitis, paresthesia, glossitis | 100-200 µg/day | Liver, milk, egg yolk, yeast | None listed |
 | **B6 Pyridoxine** | Co-factor for enzymes; synthesis of amino acids | Dermatitis, glossitis, convulsions | 0.3-2 mg/day | Meat, liver, yeast, legumes, wheat bran, cereals | Angular cheilosis, sore or burning mouth, glossitis, glossodynia |
-| **B12 Cyanocobalamin** | Co-enzyme; maintenance of myelin sheath | Atrophic glossitis, combined system disease | 3 µ/day (as printed) | Meat, egg, milk, cheese, fish | Angular cheilosis, mucositis, stomatitis, sore or burning mouth, hemorrhagic gingiva, halitosis, **epithelial dysplasia** of oral mucosa, loss or distortion of taste, ulceration, denuded tongue, glossitis (**"beefy" red, smooth and glossy**), delayed wound healing, xerostomia, bone loss, aphthous ulcers |
+| **B12 Cyanocobalamin** | Co-enzyme; maintenance of myelin sheath | Atrophic glossitis, combined system disease | 3 µg/day | Meat, egg, milk, cheese, fish | Angular cheilosis, mucositis, stomatitis, sore or burning mouth, hemorrhagic gingiva, halitosis, **epithelial dysplasia** of oral mucosa, loss or distortion of taste, ulceration, denuded tongue, glossitis (**"beefy" red, smooth and glossy**), delayed wound healing, xerostomia, bone loss, aphthous ulcers |
 | **Folic acid** | Maturation of blood cells; co-enzyme; DNA synthesis | Malabsorption, anemia, angular cheilosis | 0.4 mg/day | Liver, dark green leafy vegetables, nuts, orange, asparagus, soya | None listed in that column; angular cheilosis is given under deficiency |
 | **C Ascorbic acid** | Formation of **collagen**; wound healing; hematology; phagocytosis; metabolism of amino acids | **Scurvy**, hemorrhagic skin follicles, swollen and bleeding gums | 60 mg/day | Pepper, turnip, citrus fruits, cabbage, beans, tomatoes, carrot, tamarind | Scurvy: red swollen gingivae, gingival friability, periodontal destruction, sore burning mouth, soft tissue ulceration, increased risk of candidiasis, **malformed teeth (inadequate dentine)** |
 
-**Print note:** the table labels niacin **B4**; it is usually called **B3** *(extra: not in the source)*. The B12 unit is printed only as "µ/day"; micrograms are meant *(extra)*."""
+**Print note:** the table labels niacin **B4**; it is usually called **B3** *(extra: not in the source)*. The B12 unit is printed as µg/day in the 4th edition; the 3rd printed only "µ/day" *(TPD p263)*."""
             },
             {
                 "title": "3. Fat-Soluble Vitamins",
-                "content": """*(TPD Table 24.1, p263; read from page image)*
+                "content": """*(TPD4 Table 24.1, p297; read from page image)*
 
 | Vitamin | Functions | Deficiency | RDA | Food sources | Oral manifestations |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -226,16 +227,16 @@ Energy has such high priority that **protein**, whose primary function is to bui
 | **E Tocopherol** | Antioxidant; stabilizes cell membrane; prevents fats from decay | Anemia | 10-20 IU | Cereals, soybean, corn, meat, milk, egg | **No oral manifestation** |
 | **K Menadione** | Synthesis of prothrombin and other clotting factors | Clotting disorders | 70-140 µg/day | Lettuce, spinach, cauliflower, cabbage | Increased risk of **bleeding** and candidiasis |
 
-**Unsure wording:** the vitamin D cell prints "alveolar bone excess- Pulp calcification, enamel hypoplasia". It is read here as deficiency giving incomplete mineralization and hypoplasia, and excess giving pulp calcification; the print does not say to which side hypoplasia belongs."""
+**Unsure wording:** the vitamin D cell prints "alveolar bone excess—Pulp calcification, enamel hypoplasia". It is read here as deficiency giving incomplete mineralization and hypoplasia, and excess giving pulp calcification; the print does not say to which side hypoplasia belongs."""
             },
             {
                 "title": "4. Major Minerals",
-                "content": """*(TPD Table 24.2, p264; read from page image)*
+                "content": """*(TPD4 Table 24.2, p298; read from page image)*
 
 | Mineral | Functions | Sources | Deficiency |
 | :--- | :--- | :--- | :--- |
 | **Calcium** | Rigidity of bones and teeth; transmission of impulses across the neuromuscular junction; chemical trigger in muscle contraction; essential in clotting | Milk and milk products; leafy greens (kale, mustard greens, broccoli). **Spinach contains oxalic acid, which binds calcium so that it cannot be absorbed** | Hypocalcemia, tetany |
-| **Phosphorus** | Skeletal structure; storage and release of energy in carbohydrate metabolism; component of RNA, DNA and cell membranes | Meat, poultry, fish, eggs, milk, dried peas and beans; whole grain is rich, but much is **bound by phytic acid** | Irritability, weakness, blood cell disorders, GIT dysfunction |
+| **Phosphorus** | Skeletal structure; storage and release of energy in carbohydrate metabolism; component of RNA, DNA and cell membranes | Meat, poultry, fish, eggs, milk, dried peas and beans; whole grain is rich, but much is **bound by phytic acid** | Irritability, weakness, blood cell disorders, gait dysfunction (TPD p264 prints "GIT dysfunction") |
 | **Sodium and chlorine** | Major components of extracellular fluid (osmotic pressure); acid-base balance | Salt in processing, cooking and at the table | Sodium: hyponatremia, coma, confusion. Chlorine: alkalosis, failure to thrive |
 | **Potassium** | Osmotic pressure and acid-base balance | Bran, brewer's yeast, dried peas and beans, oranges | Hypokalemia, paralysis, cardiac problems |
 | **Magnesium** | Anabolic and catabolic processes | Leafy green vegetables, nuts, soybeans, snails | Neuromuscular irritability |
@@ -243,7 +244,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
             },
             {
                 "title": "5. Trace Minerals",
-                "content": """*(TPD Table 24.2, p264; read from page image)*
+                "content": """*(TPD4 Table 24.2, p298; read from page image)*
 
 | Mineral | Functions | Sources | Deficiency |
 | :--- | :--- | :--- | :--- |
@@ -260,11 +261,11 @@ Energy has such high priority that **protein**, whose primary function is to bui
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Tongue code** *(TPD p263)*: B2 magenta; niacin red swollen tip with dry smooth dorsum; B12 beefy red, smooth and glossy.
-* **Teeth code** *(TPD p263)*: A enamel development and tubular dentin; C dentin; D mineralization.
-* **Candidiasis risk** rises with lack of **A, C and K** *(TPD p263)*.
-* **Catch question:** which B vitamin has no oral signs in the table? Thiamine *(TPD p263)*.
-* **Catch question:** is spinach a good source of calcium? No, oxalic acid binds it *(TPD p264)*."""
+                "content": """* **Tongue code** *(TPD4 p296-297)*: B2 magenta; niacin red swollen tip with dry smooth dorsum; B12 beefy red, smooth and glossy.
+* **Teeth code** *(TPD4 p297)*: A enamel development and tubular dentin; C dentin; D mineralization.
+* **Candidiasis risk** rises with lack of **A, C and K** *(TPD4 p297)*.
+* **Catch question:** which B vitamin has no oral signs in the table? Thiamine *(TPD4 p296)*.
+* **Catch question:** is spinach a good source of calcium? No, oxalic acid binds it *(TPD4 p298)*."""
             },
             {
                 "title": "7. Must-Draw Diagram: Vitamins and the Mouth",
@@ -273,7 +274,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
         ],
         "comparisons": [
             {
-                "title": "Tongue in Vitamin B Deficiency (TPD p263)",
+                "title": "Tongue in Vitamin B Deficiency (TPD4 p296-297)",
                 "headers": ["Feature", "Riboflavin (B2)", "Niacin", "Cyanocobalamin (B12)"],
                 "rows": [
                     ["Appearance", "Magenta, sore", "Tip red and swollen, dorsum dry and smooth", "Beefy red, smooth and glossy"],
@@ -282,7 +283,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
                 ]
             },
             {
-                "title": "Vitamins That Shape the Teeth (TPD p263)",
+                "title": "Vitamins That Shape the Teeth (TPD4 p297)",
                 "headers": ["Feature", "Vitamin A", "Vitamin C", "Vitamin D"],
                 "rows": [
                     ["Tooth defect", "Disturbed enamel, irregular tubular dentin", "Inadequate dentin", "Incomplete mineralization, hypoplasia"],
@@ -294,23 +295,23 @@ Energy has such high priority that **protein**, whose primary function is to bui
         ],
         "must_draw": "Tooth, gingiva and bone labelled with the vitamins that affect each, and three tongues showing B2, niacin and B12 deficiency.",
         "viva_questions": [
-            "Which vitamin deficiency gives a magenta tongue? (Answer: Riboflavin, B2 [TPD p263].)",
-            "Tongue in B12 deficiency? (Answer: Beefy red, smooth and glossy [TPD p263].)",
-            "Tongue in niacin deficiency? (Answer: Tip red and swollen, dorsum dry and smooth [TPD p263].)",
-            "Disease due to niacin deficiency? (Answer: Pellagra [TPD p263].)",
-            "Forms of beriberi? (Answer: Wet, dry and infantile [TPD p263].)",
-            "Main function of vitamin C? (Answer: Formation of collagen [TPD p263].)",
-            "RDA of vitamin C? (Answer: 60 mg/day [TPD p263].)",
-            "Dental effect of vitamin A deficiency? (Answer: Disturbed or arrested enamel development, irregular tubular dentin and increased caries risk [TPD p263].)",
-            "Dental effect of vitamin D deficiency? (Answer: Incomplete mineralization of teeth and alveolar bone [TPD p263].)",
-            "RDA of vitamin D? (Answer: 400 IU [TPD p263].)",
-            "Function of vitamin K? (Answer: Synthesis of prothrombin and other clotting factors [TPD p263].)",
-            "Which vitamins have no oral manifestations in the table? (Answer: Thiamine and vitamin E [TPD p263].)",
-            "Why is spinach a poor calcium source? (Answer: Its oxalic acid binds calcium [TPD p264].)",
-            "What binds phosphorus in whole grain? (Answer: Phytic acid [TPD p264].)",
-            "Which mineral is a constituent of vitamin B12? (Answer: Cobalt [TPD p264].)",
-            "Menkes syndrome is due to lack of? (Answer: Copper [TPD p264].)",
-            "Dental role of fluorine? (Answer: Incorporated into tooth structure and aids resistance to caries [TPD p264].)"
+            "Which vitamin deficiency gives a magenta tongue? (Answer: Riboflavin, B2 [TPD4 p296].)",
+            "Tongue in B12 deficiency? (Answer: Beefy red, smooth and glossy [TPD4 p297].)",
+            "Tongue in niacin deficiency? (Answer: Tip red and swollen, dorsum dry and smooth [TPD4 p296].)",
+            "Disease due to niacin deficiency? (Answer: Pellagra [TPD4 p296].)",
+            "Forms of beriberi? (Answer: Wet, dry and infantile [TPD4 p296].)",
+            "Main function of vitamin C? (Answer: Formation of collagen [TPD4 p297].)",
+            "RDA of vitamin C? (Answer: 60 mg/day [TPD4 p297].)",
+            "Dental effect of vitamin A deficiency? (Answer: Disturbed or arrested enamel development, irregular tubular dentin and increased caries risk [TPD4 p297].)",
+            "Dental effect of vitamin D deficiency? (Answer: Incomplete mineralization of teeth and alveolar bone [TPD4 p297].)",
+            "RDA of vitamin D? (Answer: 400 IU [TPD4 p297].)",
+            "Function of vitamin K? (Answer: Synthesis of prothrombin and other clotting factors [TPD4 p297].)",
+            "Which vitamins have no oral manifestations in the table? (Answer: Thiamine and vitamin E [TPD4 p296-297].)",
+            "Why is spinach a poor calcium source? (Answer: Its oxalic acid binds calcium [TPD4 p298].)",
+            "What binds phosphorus in whole grain? (Answer: Phytic acid [TPD4 p298].)",
+            "Which mineral is a constituent of vitamin B12? (Answer: Cobalt [TPD4 p298].)",
+            "Menkes syndrome is due to lack of? (Answer: Copper [TPD4 p298].)",
+            "Dental role of fluorine? (Answer: Incorporated into tooth structure and aids resistance to caries [TPD4 p298].)"
         ]
     },
     # ------------------------------------------------------------------
@@ -323,10 +324,10 @@ Energy has such high priority that **protein**, whose primary function is to bui
         "category": "Preventive Dentistry",
         "reading_time": "10 min read",
         "key_points": [
-            "USDA five groups: vegetable-fruit; bread-cereal; milk-cheese; meat, poultry, fish and beans; fats, sweets and alcohol (TPD Reference, p264).",
-            "Servings: vegetable-fruit 4, bread-cereal 4, milk 3 to 4 for children, meat 2 or more, fats none defined (TPD p265-267).",
-            "Milk gives two-thirds of the calcium, one half of the riboflavin and one-fourth of the protein eaten (TPD p265).",
-            "Only animal foods provide vitamin B12 (TPD p265).",
+            "USDA five groups: vegetable-fruit; bread-cereal; milk-cheese; meat, poultry, fish and beans; fats, sweets and alcohol (TPD4 Reference, p298-299).",
+            "Servings: vegetable-fruit 4, bread-cereal 4, milk 3 to 4 for children, meat 2 or more, fats none defined (TPD4 p299-300).",
+            "Milk gives two-thirds of the calcium, one half of the riboflavin and one-fourth of the protein eaten (TPD4 p299).",
+            "Only animal foods provide vitamin B12 (TPD4 p299).",
             "Foundation foods supply 75 to 100 percent of the RDA but are low in calories (TOP Reference, p232).",
             "Child's food guide: cereals 4-6, vegetables 1-5, fruit 1-2, milk 1 1/2-2, meat 1-2 servings; fats and sweets minimal (TOP p239)."
         ],
@@ -335,20 +336,20 @@ Energy has such high priority that **protein**, whose primary function is to bui
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe the food group guides (*TPD questionnaire, p273*), with the servings and nutrients of each group.
+* **Long Essay (15 Marks):** Describe the food group guides (*TPD4 questionnaire, p304*), with the servings and nutrients of each group.
 * **Short Notes (5 Marks each):** (a) Basic food groups and their recommended allowance in children (*TOP self-assessment, p239*); (b) Milk-cheese group; (c) Daily food plan of a preschool child.
 * **Brief Answers (2 Marks each):** (1) Foundation foods; (2) One serving of the bread-cereal group; (3) Source of vitamin B12; (4) Fats, sweets and alcohol group; (5) Objective of food guides."""
             },
             {
                 "title": "2. Purpose of Food Guides",
-                "content": """* **Objective:** to translate dietary standards into **simple and reliable devices** for nutrition education of the layperson *(TPD p264)*.
-* **Factors considered:** customary food patterns, availability of food, food economics, nutritive value of foods in a locale *(TPD p264)*.
-* **Use:** a practical plan that helps the homemaker choose the type and amount of food in each day's meals for a balanced diet *(TPD p264)*.
+                "content": """* **Objective:** to translate dietary standards into **simple and reliable devices** for nutrition education of the layperson *(TPD4 p298)*.
+* **Factors considered:** customary food patterns, availability of food, food economics, nutritive value of foods in a locale *(TPD4 p298)*.
+* **Use:** a practical plan that helps the homemaker choose the type and amount of food in each day's meals for a balanced diet *(TPD4 p298)*.
 * **Foundation foods:** the basic **five food groups**. Eaten in the recommended quantity they give **75 to 100 percent of the RDA**. They are **low in calories**, so fats and oils (butter, vegetable oil) and sugars are added *(TOP p232)*."""
             },
             {
                 "title": "3. The Five USDA Food Groups",
-                "content": """*(TPD Reference, p264-267)*
+                "content": """*(TPD4 Reference, p298-300)*
 
 | Group | Servings a day | One serving | Main nutrients | Points |
 | :--- | :--- | :--- | :--- | :--- |
@@ -358,9 +359,9 @@ Energy has such high priority that **protein**, whose primary function is to bui
 | **4. Meat, poultry, fish and beans** | **2 or more** | 3 to 4 oz lean cooked meat or fish. Equal to 1 oz: 1/2 to 3/4 cup cooked beans, dry peas, soybeans or lentils; 2 tablespoons peanut butter; 1/4 to 1/2 cup nuts or seeds | Protein, phosphorus, niacin, vitamin B12, iron | Usually the **most expensive** items |
 | **5. Fats, sweets and alcohol** | **None defined** | - | Mostly calories | Butter, margarine, mayonnaise, dressings, oils, candy, sugar, jams, jellies, syrups, soft drinks, wine, beer, liquor, unenriched refined flour products. Best members: vegetable oils (vitamin E, essential fatty acids); margarine and butter (some vitamin A) |
 
-**Fortified cereals:** adding vitamins not normally present in cereal, especially **A and D**, is not desirable. Fiber and trace minerals are not replaced when refined cereal is restored, so natural whole grain is strongly recommended *(TPD p265)*.
+**Fortified cereals:** adding vitamins not normally present in cereal, especially **A and D**, is not desirable. Fiber and trace minerals are not replaced when refined cereal is restored, so natural whole grain is strongly recommended *(TPD4 p299)*.
 
-### Choosing Within the Meat Group *(TPD p265)*
+### Choosing Within the Meat Group *(TPD4 p299)*
 * **Organ meats** (liver, heart, kidneys): high nutritional value for cost.
 * Beef, veal, lamb and pork differ little in protein and iron; **pork is richer in thiamine**.
 * Fish, poultry and eggs are **complete protein** foods and equal to meat; nuts and peanut butter add variety.
@@ -371,7 +372,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
             },
             {
                 "title": "4. Servings by Age and Sex",
-                "content": """*(TPD p266; uncaptioned chart, read from page image)*
+                "content": """*(TPD Reference, p266; uncaptioned chart of the 3rd edition, read from page image. The 4th edition leaves it out)*
 
 | Group | 2-3 y | 4-8 y | 9-13 y | Teen F 14-18 | Teen M 14-18 | F 19-50 | M 19-50 | F 51+ | M 51+ |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -439,10 +440,10 @@ Energy has such high priority that **protein**, whose primary function is to bui
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **4, 4, 3 to 4, 2, 0:** vegetable-fruit, bread-cereal, milk (child), meat, fats *(TPD p265-267)*.
-* **Superlatives:** bread-cereal is the most economical group; meat usually the most expensive *(TPD p265)*.
-* **Catch question:** can a strict vegetarian get B12 from plants? No, only animal foods provide it *(TPD p265)*.
-* **Source conflict kept:** a child's milk is 3 to 4 servings *(TPD p265)*, 2 servings at 2-8 years *(TPD p266 chart)*, or 1 1/2 to 2 servings *(TOP p239)*. Serving sizes differ: TPD uses a cup, TOP uses 100 mL."""
+                "content": """* **4, 4, 3 to 4, 2, 0:** vegetable-fruit, bread-cereal, milk (child), meat, fats *(TPD4 p299-300)*.
+* **Superlatives:** bread-cereal is the most economical group; meat usually the most expensive *(TPD4 p299)*.
+* **Catch question:** can a strict vegetarian get B12 from plants? No, only animal foods provide it *(TPD4 p299)*.
+* **Source conflict kept:** a child's milk is 3 to 4 servings *(TPD4 p299)*, 2 servings at 2-8 years *(TPD p266 chart)*, or 1 1/2 to 2 servings *(TOP p239)*. Serving sizes differ: TPD4 uses a cup, TOP uses 100 mL."""
             },
             {
                 "title": "8. Must-Draw Diagram: Child's Food Guide",
@@ -451,7 +452,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
         ],
         "comparisons": [
             {
-                "title": "Bread-Cereal versus Meat Group (TPD p265)",
+                "title": "Bread-Cereal versus Meat Group (TPD4 p299)",
                 "headers": ["Feature", "Bread-cereal", "Meat, poultry, fish and beans"],
                 "rows": [
                     ["Servings", "4 daily", "2 or more daily"],
@@ -461,8 +462,8 @@ Energy has such high priority that **protein**, whose primary function is to bui
                 ]
             },
             {
-                "title": "Child's Servings: TPD Text versus TOP Food Guide",
-                "headers": ["Group", "TPD p265-267", "TOP p239"],
+                "title": "Child's Servings: TPD4 Text versus TOP Food Guide",
+                "headers": ["Group", "TPD4 p299-300", "TOP p239"],
                 "rows": [
                     ["Cereal and bread", "4", "4-6 (with pulses)"],
                     ["Vegetables and fruit", "4 together", "1-5 and 1-2, separate"],
@@ -474,19 +475,19 @@ Energy has such high priority that **protein**, whose primary function is to bui
         ],
         "must_draw": "Four-step food guide for children with servings on each block, and the five USDA groups with their key nutrients.",
         "viva_questions": [
-            "Name the five USDA food groups. (Answer: Vegetable-fruit; bread-cereal; milk-cheese; meat, poultry, fish and beans; fats, sweets and alcohol [TPD p264].)",
-            "Objective of food guides? (Answer: To translate dietary standards into simple, reliable devices for educating the layperson [TPD p264].)",
+            "Name the five USDA food groups. (Answer: Vegetable-fruit; bread-cereal; milk-cheese; meat, poultry, fish and beans; fats, sweets and alcohol [TPD4 p298-299].)",
+            "Objective of food guides? (Answer: To translate dietary standards into simple, reliable devices for educating the layperson [TPD4 p298].)",
             "What are foundation foods? (Answer: The basic five food groups, giving 75 to 100 percent of the RDA [TOP p232].)",
             "Why must fats and sugars be added to foundation foods? (Answer: The five groups are low in calories [TOP p232].)",
-            "Servings of vegetable-fruit daily? (Answer: Four, with one good vitamin C source [TPD p265].)",
-            "Most economical group? (Answer: Bread and cereal [TPD p265].)",
-            "One bread-cereal serving? (Answer: One slice of bread, 1 oz ready-to-eat cereal or 1/2 to 3/4 cup cooked cereal [TPD p265].)",
-            "Share of calcium from milk products? (Answer: About two-thirds [TPD p265].)",
-            "What does milk lack? (Answer: It is low in vitamin C and iron [TPD p265].)",
-            "Milk servings for children and adolescents? (Answer: 3 to 4 daily [TPD p265].)",
-            "Which foods provide vitamin B12? (Answer: Only foods of animal origin [TPD p265].)",
-            "Which meat is richer in thiamine? (Answer: Pork [TPD p265].)",
-            "Servings of fats, sweets and alcohol? (Answer: None are defined [TPD p267].)",
+            "Servings of vegetable-fruit daily? (Answer: Four, with one good vitamin C source [TPD4 p299].)",
+            "Most economical group? (Answer: Bread and cereal [TPD4 p299].)",
+            "One bread-cereal serving? (Answer: One slice of bread, 1 oz ready-to-eat cereal or 1/2 to 3/4 cup cooked cereal [TPD4 p299].)",
+            "Share of calcium from milk products? (Answer: About two-thirds [TPD4 p299].)",
+            "What does milk lack? (Answer: It is low in vitamin C and iron [TPD4 p299].)",
+            "Milk servings for children and adolescents? (Answer: 3 to 4 daily [TPD4 p299].)",
+            "Which foods provide vitamin B12? (Answer: Only foods of animal origin [TPD4 p299].)",
+            "Which meat is richer in thiamine? (Answer: Pork [TPD4 p299].)",
+            "Servings of fats, sweets and alcohol? (Answer: None are defined [TPD4 p300].)",
             "Base of the child's food guide? (Answer: Cereal, wheat, pulses, rice and rava, 4 to 6 servings [TOP p239].)",
             "Calories in one 90 g cereal serving? (Answer: 325, with 10 g protein [TOP p233].)"
         ]
@@ -501,33 +502,33 @@ Energy has such high priority that **protein**, whose primary function is to bui
         "category": "Preventive Dentistry",
         "reading_time": "9 min read",
         "key_points": [
-            "Atwater 1894: first USDA dietary guidelines (TPD Reference, p267).",
-            "Basic seven 1943; basic four 1957; five groups 1979; pyramid 1992; My Pyramid 2005; My Plate 2011 (TPD p267-273).",
-            "First food pyramid: Sweden, 1974 (TPD p269).",
-            "1992 pyramid: bread 6-11, vegetable 3-5, fruit 2-4, milk 2-3, meat 2-3 servings (TPD p269).",
-            "My Plate: 30 percent grains, 30 vegetables, 20 fruits, 20 protein, with a dairy circle (TPD p269).",
-            "Goals: complex carbohydrate 28 to 48 percent, fat 40 to 30 percent, cholesterol 300 mg, salt 5 g/day (TPD p269)."
+            "Atwater 1894: first USDA dietary guidelines (TPD4 Reference, p300).",
+            "Basic seven 1943; basic four 1957; five groups 1979; pyramid 1992; My Pyramid 2005; My Plate 2011 (TPD4 p300-304).",
+            "First food pyramid: Sweden, 1974 (TPD4 p301).",
+            "1992 pyramid: bread 6-11, vegetable 3-5, fruit 2-4, milk 2-3, meat 2-3 servings (TPD4 p302).",
+            "My Plate: 30 percent grains, 30 vegetables, 20 fruits, 20 protein, with a dairy circle (TPD4 p303).",
+            "Goals: complex carbohydrate 28 to 48 percent, fat 40 to 30 percent, cholesterol 300 mg, salt 5 g/day (TPD4 p303)."
         ],
-        "clinical_pearl": "Teach the plate, not the pyramid: half of it fruits and vegetables, a cup of dairy beside it. A child can see at once what is missing (TPD p269).",
+        "clinical_pearl": "Teach the plate, not the pyramid: half of it fruits and vegetables, a cup of dairy beside it. A child can see at once what is missing (TPD4 p303).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain the historical evolution of the food guide pyramid (*TPD questionnaire, p273*).
-* **Short Notes (5 Marks each):** (a) What is the My Plate concept? (*TPD questionnaire, p273*); (b) Dietary goals; (c) Basic seven and basic four.
+* **Long Essay (15 Marks):** Explain the historical evolution of the food guide pyramid (*TPD4 questionnaire, p304*).
+* **Short Notes (5 Marks each):** (a) What is the My Plate concept? (*TPD4 questionnaire, p304*); (b) Dietary goals; (c) Basic seven and basic four.
 * **Brief Answers (2 Marks each):** (1) Define food guide pyramid; (2) Atwater; (3) Food wheel; (4) Meaning of the stairs in My Pyramid; (5) Vegetarian pyramid."""
             },
             {
                 "title": "2. Definition and Early Work",
-                "content": """> "A food guide pyramid is a pyramid shaped guide of healthy foods divided into sections to show the recommended intake for each food group." *(TPD Reference, p267)*
+                "content": """> "A food guide pyramid is a pyramid-shaped guide of healthy foods divided into sections to show the recommended intake for each food group." *(TPD4 Reference, p300)*
 
 * **1894:** first USDA dietary guidelines, by **Dr Wilbur Olin Atwater**.
 * **1904:** Atwater's *Principles of Nutrition and Nutritive Value of Food* advocated **variety, proportionality and moderation**, measuring calories, and an efficient, affordable diet with less fat, sugar and starch.
-* **1992:** history of food guides explained by **Welsh S and Shaw** *(TPD p267)*."""
+* **1992:** history of food guides explained by **Welsh S and Shaw** *(TPD4 p300)*."""
             },
             {
                 "title": "3. Evolution of Food Guides",
-                "content": """*(TPD Reference, p267-273)*
+                "content": """*(TPD4 Reference, p300-304)*
 
 | Year | Guide | Features |
 | :--- | :--- | :--- |
@@ -540,7 +541,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
 | **15 April 2005** | **My Pyramid** | Vertical colored wedges, stairs for exercise, based on BMR; versions for adults, children, vegetarians |
 | **2 June 2011** | **My Plate** | Pyramids discontinued |
 
-### Basic Seven *(TPD p267-268)*
+### Basic Seven *(TPD4 p300)*
 1. Green and yellow vegetables (some raw; some cooked, frozen or canned)
 2. Oranges, tomatoes, grapefruit (or raw cabbage or salad greens)
 3. Potatoes and other vegetables and fruits
@@ -549,7 +550,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
 6. Bread, flour and cereals (whole grain, enriched or restored)
 7. Butter and fortified margarine (with added vitamin A)
 
-### Basic Four *(TPD p268)*
+### Basic Four *(TPD4 p300-301)*
 | Group | Why recommended |
 | :--- | :--- |
 | **Vegetables and fruits** | Vitamins C and A, fiber; a dark-green or deep-yellow one every other day |
@@ -557,11 +558,13 @@ Energy has such high priority that **protein**, whose primary function is to bui
 | **Meat** | Protein, iron, certain B vitamins; includes eggs, dry beans and peas, peanut butter |
 | **Cereals and breads** | Iron, B vitamins, carbohydrate, protein, fiber |
 
+**Amounts on the basic four chart** *(TPD4 Fig. 24.2, p301; read from page image)*: milk 2 to 3 cups under 9 years, 3 or more at 9 to 12, 4 or more for teenagers, 2 or more for adults; meat 2 or more servings; vegetable-fruit 4 or more; bread-cereal 4 or more.
+
 **"Other foods"** (extra servings, butter, margarine, salad dressing, oil, sauces, jellies, syrups) round out meals and satisfy appetite."""
             },
             {
                 "title": "4. The Pyramids",
-                "content": """### Food Wheel and 1992 Pyramid *(TPD Fig. 24.4 and 24.5, p269; read from page image)*
+                "content": """### Food Wheel and 1992 Pyramid *(TPD4 Fig. 24.4 and 24.5, p301-302; read from page image)*
 | Level | Group | Servings |
 | :--- | :--- | :--- |
 | **Base** | Bread, cereal, rice and pasta | **6-11** |
@@ -571,10 +574,12 @@ Energy has such high priority that **protein**, whose primary function is to bui
 
 On the food wheel the milk segment is marked **2** servings.
 
-### My Pyramid, 2005 *(TPD p269-271)*
+### My Pyramid, 2005 *(TPD4 p302-303)*
 * Horizontal levels replaced by **vertical wedges**, often without food images; **stairs** with a climbing figure stand for exercise.
 * Grains only narrowly exceed vegetables and milk, which are equal; then fruits, a narrower wedge for protein and a **sliver for oils**.
 * The **unmarked white tip** is discretionary calories: candy, alcohol, extra food from any group.
+
+**Amounts by age** *(TPD Reference, p270-271; the 4th edition pictures are too small to give them)*
 
 | Group and message | Adult, 2,000 kcal | Child 2-5 years | Older child (printed "4-11") |
 | :--- | :--- | :--- | :--- |
@@ -584,13 +589,13 @@ On the food wheel the milk segment is marked **2** servings.
 | **Milk:** calcium-rich foods | 3 cups (2 cups at 2-8 years) | 2 cups | 2-3 cups |
 | **Meat and beans:** go lean with protein | 5 1/2 oz | 2-5 oz | 4-5 1/2 oz |
 
-* **Choices** *(p270)*: at least 3 oz whole grain daily; more dark-green and orange vegetables, dry beans and peas; varied fruit but go easy on juice; low-fat or fat-free milk, or lactose-free and fortified foods; lean meat baked, broiled or grilled, with more fish, beans, peas, nuts and seeds.
-* **Activity** *(p270-271)*: adults at least 30 minutes on most days, about 60 minutes to prevent weight gain, 60 to 90 minutes to sustain weight loss; children and teenagers **60 minutes** every day or most days.
-* **Limits** *(p270-271)*: fat mostly from fish, nuts and vegetable oils; limit butter, stick margarine, shortening and lard; keep saturated fat, trans fat, sodium and added sugar low.
+* **Choices** *(TPD p270)*: at least 3 oz whole grain daily; more dark-green and orange vegetables, dry beans and peas; varied fruit but go easy on juice; low-fat or fat-free milk, or lactose-free and fortified foods; lean meat baked, broiled or grilled, with more fish, beans, peas, nuts and seeds.
+* **Activity** *(TPD p270-271)*: adults at least 30 minutes on most days, about 60 minutes to prevent weight gain, 60 to 90 minutes to sustain weight loss; children and teenagers **60 minutes** every day or most days.
+* **Limits** *(TPD p270-271)*: fat mostly from fish, nuts and vegetable oils; limit butter, stick margarine, shortening and lard; keep saturated fat, trans fat, sodium and added sugar low.
 
 **Print note:** the child chart gives ages "2-5" and "4 - II"; the ranges overlap, so the second is probably 6-11.
 
-### Vegetarian Pyramid, Loma Linda University, 2008 *(TPD Fig. 24.8, p272; read from page image)*
+### Vegetarian Pyramid, Loma Linda University, 2008 *(TPD4 Fig. 24.8, p303; read from page image)*
 | Level | Group | Servings |
 | :--- | :--- | :--- |
 | **Base** | Whole grains / Legumes and soy | 5-12 / 1-3 |
@@ -605,7 +610,7 @@ On the food wheel the milk segment is marked **2** servings.
             },
             {
                 "title": "5. My Plate, 2011",
-                "content": """*(TPD Reference, p269, p272)*
+                "content": """*(TPD4 Reference, p303, p303)*
 
 * Four slightly different sections: **vegetables 30, grains 30, fruits 20, protein 20 percent**. Fruits and vegetables fill **half**; grains and protein the other half.
 * A smaller **circle for dairy**: a glass of low-fat or nonfat milk, or a yogurt cup.
@@ -614,7 +619,7 @@ On the food wheel the milk segment is marked **2** servings.
             },
             {
                 "title": "6. Dietary Goals",
-                "content": """*(TPD Reference, p269, p272)*
+                "content": """*(TPD4 Reference, p303, p303)*
 
 | Item | Goal |
 | :--- | :--- |
@@ -638,10 +643,10 @@ Eat a variety of foods; adequate starch and fiber (whole-grain bread, cereals, r
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Count the groups:** 7 (1943), 4 (1957), 5 (1979), pyramid (1992), plate (2011) *(TPD p273)*.
-* **Catch question:** first food pyramid? **Sweden, 1974**, not the USDA *(TPD p269)*.
-* **Catch question:** what is the white tip of My Pyramid? Discretionary calories *(TPD p269)*.
-* **Catch question:** does the whole plate include dairy? No, dairy is a separate circle *(TPD p269)*.
+                "content": """* **Count the groups:** 7 (1943), 4 (1957), 5 (1979), pyramid (1992), plate (2011) *(TPD4 p304)*.
+* **Catch question:** first food pyramid? **Sweden, 1974**, not the USDA *(TPD4 p301)*.
+* **Catch question:** what is the white tip of My Pyramid? Discretionary calories *(TPD4 p303)*.
+* **Catch question:** does the whole plate include dairy? No, dairy is a separate circle *(TPD4 p303)*.
 * **Newer advice kept separately:** the AAPD policy cites the 2025-2030 Dietary Guidelines for Americans, which are revised every 5 years *(AAPD Guideline, Diet p3)*."""
             },
             {
@@ -651,7 +656,7 @@ Eat a variety of foods; adequate starch and fiber (whole-grain bread, cereals, r
         ],
         "comparisons": [
             {
-                "title": "Food Guide Pyramid versus My Pyramid versus My Plate (TPD p269)",
+                "title": "Food Guide Pyramid versus My Pyramid versus My Plate (TPD4 p301-303)",
                 "headers": ["Feature", "Pyramid 1992", "My Pyramid 2005", "My Plate 2011"],
                 "rows": [
                     ["Layout", "Horizontal levels", "Vertical colored wedges", "Four sections and a circle"],
@@ -661,7 +666,7 @@ Eat a variety of foods; adequate starch and fiber (whole-grain bread, cereals, r
                 ]
             },
             {
-                "title": "Basic Seven versus Basic Four (TPD p267-268)",
+                "title": "Basic Seven versus Basic Four (TPD4 p300-301)",
                 "headers": ["Feature", "Basic seven", "Basic four"],
                 "rows": [
                     ["Year", "1943", "1957"],
@@ -673,22 +678,22 @@ Eat a variety of foods; adequate starch and fiber (whole-grain bread, cereals, r
         ],
         "must_draw": "1992 food guide pyramid with servings, My Plate with percentages, and a timeline of food guides from 1894 to 2011.",
         "viva_questions": [
-            "Define a food guide pyramid. (Answer: A pyramid shaped guide of healthy foods divided into sections to show the recommended intake for each food group [TPD p267].)",
-            "Who wrote the first USDA dietary guidelines? (Answer: Dr Wilbur Olin Atwater, 1894 [TPD p267].)",
-            "Atwater's three principles? (Answer: Variety, proportionality and moderation [TPD p267].)",
-            "First food guide? (Answer: Basic seven, 1943 [TPD p267].)",
-            "What was group seven? (Answer: Butter and fortified margarine [TPD p268].)",
-            "When did the basic four replace it? (Answer: 1957 [TPD p268].)",
-            "What did the 1979 guide add? (Answer: Fats, sweets and alcohol [TPD p268].)",
-            "Where was the first food pyramid published? (Answer: Sweden, 1974 [TPD p269].)",
-            "Bread servings in the 1992 pyramid? (Answer: 6 to 11 [TPD p269].)",
-            "What do the stairs in My Pyramid represent? (Answer: Exercise [TPD p269].)",
-            "When did My Plate start? (Answer: 2 June 2011 [TPD p269].)",
-            "Percentages in My Plate? (Answer: Grains 30, vegetables 30, fruits 20, protein 20 [TPD p269].)",
-            "Goal for total fat? (Answer: From about 40 to about 30 percent [TPD p269].)",
-            "Goals for cholesterol and salt? (Answer: About 300 mg and about 5 g a day [TPD p269].)",
+            "Define a food guide pyramid. (Answer: A pyramid shaped guide of healthy foods divided into sections to show the recommended intake for each food group [TPD4 p300].)",
+            "Who wrote the first USDA dietary guidelines? (Answer: Dr Wilbur Olin Atwater, 1894 [TPD4 p300].)",
+            "Atwater's three principles? (Answer: Variety, proportionality and moderation [TPD4 p300].)",
+            "First food guide? (Answer: Basic seven, 1943 [TPD4 p300].)",
+            "What was group seven? (Answer: Butter and fortified margarine [TPD4 p300].)",
+            "When did the basic four replace it? (Answer: 1957 [TPD4 p300].)",
+            "What did the 1979 guide add? (Answer: Fats, sweets and alcohol [TPD4 p301].)",
+            "Where was the first food pyramid published? (Answer: Sweden, 1974 [TPD4 p301].)",
+            "Bread servings in the 1992 pyramid? (Answer: 6 to 11 [TPD4 p302].)",
+            "What do the stairs in My Pyramid represent? (Answer: Exercise [TPD4 p302].)",
+            "When did My Plate start? (Answer: 2 June 2011 [TPD4 p303].)",
+            "Percentages in My Plate? (Answer: Grains 30, vegetables 30, fruits 20, protein 20 [TPD4 p303].)",
+            "Goal for total fat? (Answer: From about 40 to about 30 percent [TPD4 p303].)",
+            "Goals for cholesterol and salt? (Answer: About 300 mg and about 5 g a day [TPD4 p303].)",
             "Physical activity for children? (Answer: 60 minutes every day or most days [TPD p270-271].)",
-            "Special caution in the vegetarian pyramid? (Answer: A reliable source of vitamin B12 if no dairy or eggs are eaten [TPD p272].)"
+            "Special caution in the vegetarian pyramid? (Answer: A reliable source of vitamin B12 if no dairy or eggs are eaten [TPD4 p303].)"
         ]
     },
     # ------------------------------------------------------------------
@@ -806,8 +811,8 @@ No juice in containers that make sipping easy, none at **bedtime**. These are ma
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
                 "content": """* **Juice ladder:** 0, 4, 4-6, 8 oz *(AAPD Diet p2)*.
 * **Catch question:** is 100 percent juice an SSB? No, it is a sugar-**containing** beverage *(AAPD Diet p2)*.
-* **Conflict kept:** TOP lists **unsweetened and freshly squeezed fruit juice** as an acceptable substitute *(TOP p238)*, and TPD suggests unsweetened juice as a snack drink *(TPD p276)*; the AAPD limits even 100 percent juice.
-* **Conflict kept:** TPD advises **1 percent or skim milk** *(p269)* and TOP lists **sugarless gum** as a substitute *(p238)*; the AAPD policy does not recommend nonsugar sweeteners for children *(Diet p2)*."""
+* **Conflict kept:** TOP lists **unsweetened and freshly squeezed fruit juice** as an acceptable substitute *(TOP p238)*, and TPD4 suggests unsweetened juice as a snack drink *(TPD4 p307)*; the AAPD limits even 100 percent juice.
+* **Conflict kept:** TPD4 advises **1 percent or skim milk** *(p303)* and TOP lists **sugarless gum** as a substitute *(p238)*; the AAPD policy does not recommend nonsugar sweeteners for children *(Diet p2)*."""
             },
             {
                 "title": "8. Must-Draw Diagram: Drinks by Age",

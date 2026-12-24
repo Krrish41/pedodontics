@@ -3897,7 +3897,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch25_diary_diet_score": {
-        "title": "Dental Health Diet Score Explorer (TPD p275)",
+        "title": "Dental Health Diet Score Explorer (TPD4 p306)",
         "types": [
             {"name": "72 to 96", "badge": "Excellent", "hemodynamics": "No Counseling", "summary": "Counseling not required."},
             {"name": "64 to 72", "badge": "Adequate", "hemodynamics": "Educate", "summary": "Educate the patient."},
@@ -3906,7 +3906,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch25_counseling_visit_motivation": {
-        "title": "Stage of Change Explorer (TPD p279)",
+        "title": "Stage of Change Explorer (TPD4 p309-310)",
         "types": [
             {"name": "Awareness", "badge": "Stage 1", "hemodynamics": "Problem Seen", "summary": "Hard candies produce acid, which can cause my teeth to decay."},
             {"name": "Interest", "badge": "Stage 2", "hemodynamics": "No Action Yet", "summary": "Maybe I should give up the hard candies."},
@@ -3925,7 +3925,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch24_vitamins_minerals": {
-        "title": "Vitamin Deficiency Explorer (TPD p263)",
+        "title": "Vitamin Deficiency Explorer (TPD4 p296-297)",
         "types": [
             {"name": "Riboflavin", "badge": "1.5 mg/day", "hemodynamics": "Magenta Tongue", "summary": "Angular cheilosis, atrophy of filiform papillae, shiny red lips."},
             {"name": "Vitamin B12", "badge": "Animal Foods Only", "hemodynamics": "Beefy Red Tongue", "summary": "Smooth glossy tongue, epithelial dysplasia, taste loss, xerostomia."},
@@ -3935,7 +3935,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch24_food_groups_servings": {
-        "title": "USDA Five Group Explorer (TPD p265-267)",
+        "title": "USDA Five Group Explorer (TPD4 p299-300)",
         "types": [
             {"name": "Vegetable-Fruit", "badge": "4 Servings", "hemodynamics": "Vitamins A and C", "summary": "One good vitamin C source daily; one serving is half a cup."},
             {"name": "Bread-Cereal", "badge": "4 Servings", "hemodynamics": "B Vitamins, Iron", "summary": "Most economical source of nutrients; prefer whole grain."},
@@ -3945,7 +3945,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch24_pyramid_myplate_goals": {
-        "title": "Food Guide Timeline Explorer (TPD p267-273)",
+        "title": "Food Guide Timeline Explorer (TPD4 p300-304)",
         "types": [
             {"name": "Basic Seven", "badge": "1943", "hemodynamics": "Wartime Rationing", "summary": "First food guide; butter and margarine formed group seven."},
             {"name": "Basic Four", "badge": "1957", "hemodynamics": "Four Groups", "summary": "Vegetables and fruits, milk, meat, cereals and breads."},
@@ -6733,28 +6733,28 @@ SPOTTER_HOTSPOTS = [
         "title": "Ice Cream for Breakfast",
         "clue": "The counselor looks shocked at the first answer. The child then claims a dinner of meat, potatoes, spinach and salad.",
         "diagnosis": "False diet history caused by negative and positive feedback.",
-        "viva_pearl": "Give neither positive nor negative feedback during recall (TPD p278)."
+        "viva_pearl": "Give neither positive nor negative feedback during recall (TPD4 p309)."
     },
     {
         "id": "spot_ch24_magenta",
         "title": "A Purple-Red Tongue",
         "clue": "A child on a poor diet has cracked corners of the mouth, shiny red lips and a sore magenta tongue with enlarged fungiform papillae.",
         "diagnosis": "Riboflavin (vitamin B2) deficiency.",
-        "viva_pearl": "B12 gives a beefy red, smooth and glossy tongue instead (TPD p263)."
+        "viva_pearl": "B12 gives a beefy red, smooth and glossy tongue instead (TPD4 p297)."
     },
     {
         "id": "spot_ch24_plate",
         "title": "A Plate in Four Colors",
         "clue": "A chart shows a plate in four slightly different sections with a small circle beside it.",
         "diagnosis": "My Plate, USDA, 2 June 2011; the circle is dairy.",
-        "viva_pearl": "Grains 30, vegetables 30, fruits 20, protein 20 percent (TPD p269)."
+        "viva_pearl": "Grains 30, vegetables 30, fruits 20, protein 20 percent (TPD4 p303)."
     },
     {
         "id": "spot_ch24_stairs",
         "title": "A Pyramid with a Staircase",
         "clue": "A pyramid is drawn in vertical colored wedges with a figure climbing stairs on its left side.",
         "diagnosis": "My Pyramid, USDA, 15 April 2005.",
-        "viva_pearl": "Stairs mean exercise; the white tip means discretionary calories (TPD p269)."
+        "viva_pearl": "Stairs mean exercise; the white tip means discretionary calories (TPD4 p302-303)."
     },
     {
         "id": "spot_ch29_snowcap",
@@ -9083,7 +9083,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_directive_nondirective",
-        "title": "Directive versus Nondirective Counseling (TPD p277)",
+        "title": "Directive versus Nondirective Counseling (TPD4 p308)",
         "table": [
             ["Patient", "Directive: passive", "Nondirective: decides"],
             ["Counselor", "Directive: decides", "Nondirective: clarifies and guides"],
@@ -9092,17 +9092,17 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_diary_tpd_top",
-        "title": "Diet Assessment: TPD versus TOP",
+        "title": "Diet Assessment: TPD4 versus TOP",
         "table": [
-            ["Diary", "TPD: 24 hours, 5 days or a week", "TOP: 24 hours, then 6 days"],
-            ["Marking", "TPD: circles", "TOP: red and blue Xs"],
-            ["Adequacy", "TPD: Dental Health Diet Score", "TOP: servings of five groups"],
-            ["Recall", "TPD: 2 weeks", "TOP: regular intervals, Snyder test"]
+            ["Diary", "TPD4: 24 hours, 5 days or a week", "TOP: 24 hours, then 6 days"],
+            ["Marking", "TPD4: circles", "TOP: red and blue Xs"],
+            ["Adequacy", "TPD4: Dental Health Diet Score", "TOP: servings of five groups"],
+            ["Recall", "TPD4: 2 weeks", "TOP: regular intervals, Snyder test"]
         ]
     },
     {
         "id": "comp_pyramid_plate",
-        "title": "Food Guide Pyramid versus My Plate (TPD p269)",
+        "title": "Food Guide Pyramid versus My Plate (TPD4 p301-303)",
         "table": [
             ["Year", "Pyramid: 1992", "My Plate: 2011"],
             ["Amounts", "Pyramid: servings", "My Plate: percent of plate"],

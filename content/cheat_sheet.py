@@ -36,8 +36,8 @@ CHAPTERS = [
             "ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD4 p546-554; AAPD p1-3).",
             "Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD4 p557-559; TOP p214).",
             "Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD4 p563-571).",
-            "Diet and nutrition: BMR kcal/m²/hour; SDA fat 2, carbohydrate 6, protein 12%; B2 magenta tongue, B12 beefy red; basic seven 1943, basic four 1957, five groups 1979, pyramid 1992 (Sweden 1974), My Plate 2011 = 30, 30, 20, 20; juice 0, 4, 4-6, 8 oz; added sugar under 25 g a day (TPD p262-273; AAPD Diet p2-3).",
-            "Diet counseling: worst is sticky sucrose between meals; exposures x 20 min; diet score = food (max 96) + nutrient - sweet (x5, x10, x15); 56 or less = modify diet; nondirective approach; 8 steps; follow-up at 2 weeks; awareness, interest, involvement, action, habit (TPD p274-279; TOP p232-238).",
+            "Diet and nutrition: BMR kcal/m²/h; SDA fat 2, carbohydrate 6, protein 12%; B2 magenta tongue, B12 beefy red; basic seven 1943, basic four 1957, five groups 1979, pyramid 1992 (Sweden 1974), My Plate 2011 = 30, 30, 20, 20; juice 0, 4, 4-6, 8 oz; added sugar under 25 g a day (TPD4 p295-304; AAPD Diet p2-3).",
+            "Diet counseling: worst is sticky sucrose between meals; exposures x 20 min; diet score = food (max 96) + nutrient - sweet (x5, x10, x15); 56 or less = modify diet; nondirective approach; 8 steps; follow-up at 2 weeks; awareness, interest, involvement, action, habit (TPD4 p305-310; TOP p232-238).",
             "Plaque control: WHO 1978; two-tone, Block 1975, old blue and new red; SLS 1.2%; NaF 0.24% = 1100 ppm; Addis 1780, DuPont 1938, Woog 1954; head 15, 19, 22, 25 mm; scrub then Bass (45 degrees); Jenkins: brush before meals; Parmly 1819, 18 inches; chlorhexidine 0.12-0.2%, 5 h saliva, 12 h surfaces (TPD p296-315).",
             "Disabled child: same goals, modified means; hygienist leads, checklist monitors; 5 support levels; 5 positions; grasp: velcro, closure: thick grip, manipulation: Superbrush or powered, reach: long handle; chlorhexidine by spray or swab; fluoride gel by brush, trays usually contraindicated (TPD p317-321).",
             "Infant and parent: microbes 6-8 h after birth; first visit within 6 months of first tooth; Nowak 1995 guidance, 1997 first visit; gum pads first week, 2 x 2 inch gauze, twice a day; bottle dilution 1/3, 2/3, water; recall 3 months high risk, 6 months low; paste once, twice, thrice by age; injuries 12-30 months (TOP p217-230).",
@@ -560,18 +560,18 @@ CHAPTERS = [
                 "content": """| Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **Nutrition** | WHO 1971 | Science of food and its relationships to health | TOP p231 |
-| **Balanced diet** | TPD p262; Chauliac 1984 | Each food group in recommended servings | - |
-| **BMR** | TPD p262 | kcal/m²/hour | Men 1600-1800, women 1200-1450 kcal/day |
-| **SDA** | TPD p262 | Calories used in digestion | Fat 2, carbohydrate 6, protein 12 percent |
+| **Balanced diet** | TPD4 p295; Chauliac 1984 | Each food group in recommended servings | - |
+| **BMR** | TPD4 p295 | kcal/m²/h | Men 1600-1800, women 1200-1450 kcal/day |
+| **SDA** | TPD4 p296 | Calories used in digestion | Fat 2, carbohydrate 6, protein 12 percent |
 | **RDA** | Food and Nutrition Board 1943 | For groups, not individuals | Revised about every 5 years |
 | **Child needs** | TOP p234 | Toddler, preschool, school, adolescent | 1200-1500, 1500, 1800, 2500 kcal |
-| **Tongue signs** | TPD p263 | B2 magenta; niacin red tip; B12 beefy red | - |
-| **Teeth and vitamins** | TPD p263 | A enamel; C dentin; D mineralization | 5000 IU; 60 mg; 400 IU |
+| **Tongue signs** | TPD4 p296-297 | B2 magenta; niacin red tip; B12 beefy red | - |
+| **Teeth and vitamins** | TPD4 p297 | A enamel; C dentin; D mineralization | 5000 IU; 60 mg; 400 IU |
 | **Food groups** | USDA | Vegetable-fruit, bread, milk, meat, fats | 4, 4, 3-4, 2 or more, none |
 | **Food guides** | USDA | Seven, four, five, pyramid, plate | 1943, 1957, 1979, 1992, 2011 |
-| **1992 pyramid** | TPD p269 | Bread, vegetable, fruit, milk, meat | 6-11, 3-5, 2-4, 2-3, 2-3 |
+| **1992 pyramid** | TPD4 p302 | Bread, vegetable, fruit, milk, meat | 6-11, 3-5, 2-4, 2-3, 2-3 |
 | **My Plate** | USDA 2011 | Grains, vegetables, fruits, protein | 30, 30, 20, 20 percent |
-| **Dietary goals** | TPD p269 | Fat 40 to 30; complex carbohydrate 28 to 48 percent | Cholesterol 300 mg, salt 5 g |
+| **Dietary goals** | TPD4 p303 | Fat 40 to 30; complex carbohydrate 28 to 48 percent | Cholesterol 300 mg, salt 5 g |
 | **Juice limits** | AAP 2017 | Under 1, 1-3, 4-6, 7-18 years | None, 4, 4-6, 8 oz |
 | **Added sugar** | AHA | None under 2 years | Under 25 g a day |"""
             },
@@ -579,17 +579,17 @@ CHAPTERS = [
                 "title": "20. Master Matrix: Diet Counseling (Chapter 25)",
                 "content": """| Item | Source | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **Effect of food** | TPD p274 | Nutritional before eruption, topical after | - |
+| **Effect of food** | TPD4 p305 | Nutritional before eruption, topical after | - |
 | **Cariogenicity order** | TOP p232 | Sticky between, sticky at, liquid between, liquid at meals | 4 groups |
-| **Rules of diet** | TPD p274 | Adequate, least change, nutrients, likes | 4 rules |
+| **Rules of diet** | TPD4 p305 | Adequate, least change, nutrients, likes | 4 rules |
 | **Session** | TOP p235 | Consultation room, not the operatory | Max 45 min; several of 20 |
-| **Diary** | TPD p275-278; TOP p235 | Mother writes for a young child | 24 h, 5 days, week; TOP 6 days |
+| **Diary** | TPD4 p306-309; TOP p235 | Mother writes for a young child | 24 h, 5 days, week; TOP 6 days |
 | **Exposure** | TOP p237 | One time of eating, whatever the amount | x 20 minutes |
-| **Food score** | TPD p275 | Milk x8, meat x12, others x6 | Highest 96 |
-| **Sweet score** | TPD p275 | Liquid, sticky, slowly dissolving | x5, x10, x15 |
-| **Bands** | TPD p275 | Excellent, adequate, barely, not adequate | 72-96, 64-72, 56-64, 56 or less |
-| **Counseling visit** | TPD p278 | No dentistry on that day | 8 steps; recall 2 weeks |
-| **Stages of change** | TPD p279 | Awareness to habit | 5 stages |
+| **Food score** | TPD4 p306 | Milk x8, meat x12, others x6 | Highest 96 |
+| **Sweet score** | TPD4 p306 | Liquid, sticky, slowly dissolving | x5, x10, x15 |
+| **Bands** | TPD4 p306 | Excellent, adequate, barely, not adequate | 72-96, 64-72, 56-64, 56 or less |
+| **Counseling visit** | TPD4 p309 | No dentistry on that day | 8 steps; recall 2 weeks |
+| **Stages of change** | TPD4 p309-310 | Awareness to habit | 5 stages |
 | **Substitutes** | TOP p238; Katz 1981 | Nuts and cheese | - |
 | **Recall** | TOP p238 | Comments, diaries, Snyder test, judgement | - |"""
             },

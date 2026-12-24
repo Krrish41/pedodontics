@@ -2481,7 +2481,7 @@ def _svg_ch29_horizon():
 
 
 def _svg_ch24_energy():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="ENERGY NEED OF THE BODY (TPD p262; TOP p234)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="ENERGY NEED OF THE BODY (TPD4 p295-296; TOP p234)")]
     p.append(_panel(20, 48, 390, 384, "THREE COMPONENTS", "#38bdf8"))
     for y, h, col, a, b in [(88, 70, "#fbbf24", "Specific dynamic action", "digesting and absorbing food"), (164, 96, "#34d399", "Physical activity", "maintenance, light, moderate, strenuous"), (266, 150, "#38bdf8", "Basal metabolism", "men 1600-1800, women 1200-1450 kcal")]:
         p.append(f'<rect x="40" y="{y}" width="350" height="{h}" rx="6" fill="{col}" opacity="0.9"/>')
@@ -2500,7 +2500,7 @@ def _svg_ch24_energy():
 
 
 def _svg_ch24_vitamins():
-    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="VITAMIN DEFICIENCY AND THE MOUTH (TPD p263)")]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="VITAMIN DEFICIENCY AND THE MOUTH (TPD4 p296-297)")]
     p.append('<rect x="250" y="330" width="320" height="126" fill="#64748b"/>')
     p.append('<path d="M300 250 C300 330 330 420 366 420 C384 420 382 340 410 340 C438 340 436 420 454 420 C490 420 520 330 520 250 Z" fill="#fde68a"/>')
     p.append('<path d="M296 250 C282 170 300 96 350 104 C380 108 390 124 410 124 C430 124 440 108 470 104 C520 96 538 170 524 250 Z" fill="#f8fafc"/>')
@@ -2541,7 +2541,7 @@ def _svg_ch24_groups():
     p.append(_box(222, 248, 156, 82, "#a3e635", [("Fruits", "#d9f99d", True), ("1 to 2", "#e2e8f0", False)], 14))
     p.append(_box(34, 336, 372, 88, "#fbbf24", [("Cereal, wheat, pulses, rice, rava", "#fde68a", True), ("4 to 6", "#e2e8f0", False)], 15))
     p.append('<text x="220" y="454" fill="#cbd5e1" font-size="12.5" text-anchor="middle">Foundation foods give 75-100% of the RDA (TOP p232)</text>')
-    p.append(_panel(436, 48, 364, 424, "USDA FIVE GROUPS (TPD p264-267)", "#fbbf24"))
+    p.append(_panel(436, 48, 364, 424, "USDA FIVE GROUPS (TPD4 p298-300)", "#fbbf24"))
     for i, (n, sv, nu, col) in enumerate([("Vegetable-fruit", "4", "Vitamins A and C, fiber", "#34d399"), ("Bread-cereal", "4", "B vitamins, iron; cheapest", "#fbbf24"), ("Milk-cheese", "3-4", "2/3 calcium, 1/2 riboflavin", "#38bdf8"), ("Meat, fish, beans", "2+", "Protein, iron, B12", "#f472b6"), ("Fats, sweets, alcohol", "0", "Mostly calories", "#f43f5e")]):
         y = 88 + i * 76
         p.append(f'<rect x="450" y="{y}" width="336" height="66" rx="8" fill="#13223e" stroke="{col}" stroke-width="1.6"/><circle cx="486" cy="{y + 33}" r="23" fill="{col}"/><text x="486" y="{y + 38}" fill="#0b1329" font-size="15" font-weight="700" text-anchor="middle">{sv}</text>')
@@ -2551,7 +2551,7 @@ def _svg_ch24_groups():
 
 
 def _svg_ch24_pyramid():
-    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="FROM PYRAMID TO PLATE (TPD p267-273)")]
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="FROM PYRAMID TO PLATE (TPD4 p300-304)")]
     p.append(_panel(20, 48, 440, 326, "FOOD GUIDE PYRAMID, 1992: SERVINGS", "#fbbf24"))
     p.append('<path d="M240 82 L278 146 H202 Z" fill="#f43f5e"/><path d="M200 150 H238 V214 H162 Z" fill="#38bdf8"/><path d="M242 150 H280 L318 214 H242 Z" fill="#f472b6"/><path d="M160 218 H238 V284 H121 Z" fill="#34d399"/><path d="M242 218 H320 L359 284 H242 Z" fill="#a3e635"/><path d="M119 288 H361 L402 358 H78 Z" fill="#fbbf24"/>')
     for x, y, t in [(208, 180, "Milk"), (272, 180, "Meat"), (190, 250, "Vegetable"), (290, 250, "Fruit"), (240, 318, "Bread, cereal, rice, pasta")]:
@@ -2605,7 +2605,7 @@ def _svg_ch24_drinks():
 
 
 def _svg_ch25_ladder():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="LADDER OF CARIOGENICITY AND RULES OF DIET (TOP p232; TPD p274)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="LADDER OF CARIOGENICITY AND RULES OF DIET (TOP p232; TPD4 p305)")]
     st = [("LIQUID, AT MEALS", "least of the four", "#34d399"), ("LIQUID, BETWEEN MEALS", "sweet drinks, frequent", "#fbbf24"), ("STICKY, AT MEALS", "retained on teeth", "#fb923c"), ("STICKY, BETWEEN MEALS", "most cariogenic", "#f43f5e")]
     for i, (a, b, col) in enumerate(st):
         x, y = 24 + i * 100, 322 - i * 76
@@ -2613,16 +2613,16 @@ def _svg_ch25_ladder():
     p.append(_arrow(60, 300, 226, 84, "#f43f5e"))
     p.append('<text x="30" y="72" fill="#fda4af" font-size="13" font-weight="700">Cariogenicity rises</text>')
     p.append(_lines(278, 354, ["Depends on: retention, acid formation,", "enamel dissolution, buffering"], 12.5, 19))
-    p.append(_panel(536, 48, 264, 214, "FOUR RULES (TPD p274)", "#38bdf8"))
+    p.append(_panel(536, 48, 264, 214, "FOUR RULES (TPD4 p305)", "#38bdf8"))
     p.append(_lines(552, 102, ["1. Adequate: all food groups", "2. Change as little as possible", "3. Essential nutrients met", "4. Respect likes, dislikes, habits"], 13.5, 38))
     p.append(_panel(536, 276, 264, 156, "INTELLIGENT SUGAR (TOP p238)", "#a78bfa"))
     p.append(_lines(552, 328, ["Sugared food only at mealtime", "Follow with oral hygiene", "Accept a compromise"], 13.5, 34))
-    p.append('<text x="270" y="424" fill="#fbbf24" font-size="13" text-anchor="middle">Form and frequency matter more than amount (TPD p278)</text></svg>')
+    p.append('<text x="270" y="424" fill="#fbbf24" font-size="13" text-anchor="middle">Form and frequency matter more than amount (TPD4 p309)</text></svg>')
     return "".join(p)
 
 
 def _svg_ch25_day():
-    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="ONE DAY OF SUGAR AND THE DIET SCORE (TOP p237; TPD p275)")]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="ONE DAY OF SUGAR AND THE DIET SCORE (TOP p237; TPD4 p306)")]
     p.append(_panel(20, 48, 780, 190, "SAMPLE DAY: 9 EXPOSURES, 20 MINUTES OF ACID EACH", "#f43f5e"))
     p.append('<path d="M50 180 H772" stroke="#94a3b8" stroke-width="3"/>')
     ev = [("7.30 am", ["Milk, sugar"], 1), ("10.30 am", ["Cookies", "Coke"], 2), ("12.30 pm", ["Doughnut"], 1), ("1.30 pm", ["Pastry", "Cup cake"], 2), ("6.00 pm", ["Candy bar"], 1), ("7.30 pm", ["No sugar"], 0), ("9.00 pm", ["Caramel", "Choc. milk"], 2)]
@@ -2647,7 +2647,7 @@ def _svg_ch25_day():
 
 
 def _svg_ch25_visit():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="DIET COUNSELING VISIT AND STAGES OF CHANGE (TPD p278-279)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="DIET COUNSELING VISIT AND STAGES OF CHANGE (TPD4 p309-310)")]
     st = [("1. DIARY", "Pursue for", "completion"), ("2. ROUTINE", "What and why", "the child eats"), ("3. CAUSE", "Sugar, bacteria,", "acid"), ("4. SUGAR", "Circle every", "exposure"), ("5. SWEETS", "Form and", "frequency"), ("6. ADEQUACY", "Dental Health", "Diet Score"), ("7. PRESCRIBE", "Patient writes", "diet and menu"), ("8. FOLLOW-UP", "2 weeks, new", "5-day diary")]
     for i, (t, a, b) in enumerate(st):
         r, c = divmod(i, 4)
@@ -14442,38 +14442,38 @@ FLASHCARDS = {
     ],
     "prev_ch25_principles_diet_caries": [
         {"q": "Most cariogenic pattern?", "a": "Adherent sucrose foods, often between meals (TOP p232)."},
-        {"q": "Rule 2 of diet management?", "a": "Vary from the normal diet as little as possible (TPD p274)."},
+        {"q": "Rule 2 of diet management?", "a": "Vary from the normal diet as little as possible (TPD4 p305)."},
         {"q": "Whom to counsel under 6 years?", "a": "The mother (TOP p235)."}
     ],
     "prev_ch25_diary_diet_score": [
         {"q": "Acid time per exposure?", "a": "20 minutes (TOP p237)."},
-        {"q": "Sweet score multipliers?", "a": "Liquid 5, sticky 10, slowly dissolving 15 (TPD p275)."},
-        {"q": "Score that needs diet modification?", "a": "56 or less (TPD p275)."}
+        {"q": "Sweet score multipliers?", "a": "Liquid 5, sticky 10, slowly dissolving 15 (TPD4 p306)."},
+        {"q": "Score that needs diet modification?", "a": "56 or less (TPD4 p306)."}
     ],
     "prev_ch25_counseling_visit_motivation": [
-        {"q": "Recommended counseling approach?", "a": "Nondirective (TPD p277)."},
-        {"q": "Follow-up visit?", "a": "2 weeks later with a second 5-day diary (TPD p278)."},
-        {"q": "Five stages of change?", "a": "Awareness, interest, involvement, action, habit (TPD p279)."}
+        {"q": "Recommended counseling approach?", "a": "Nondirective (TPD4 p308)."},
+        {"q": "Follow-up visit?", "a": "2 weeks later with a second 5-day diary (TPD4 p309)."},
+        {"q": "Five stages of change?", "a": "Awareness, interest, involvement, action, habit (TPD4 p309-310)."}
     ],
     "prev_ch24_definitions_energy_rda": [
-        {"q": "Define BMR.", "a": "Kilocalories expended per square meter of body surface per hour (TPD p262)."},
-        {"q": "SDA of protein?", "a": "12 percent (TPD p262)."},
-        {"q": "RDA published since?", "a": "1943, by the Food and Nutrition Board (TPD p262)."}
+        {"q": "Define BMR.", "a": "Kilocalories expended per square meter of body surface per hour (TPD4 p295)."},
+        {"q": "SDA of protein?", "a": "12 percent (TPD4 p296)."},
+        {"q": "RDA published since?", "a": "1943, by the Food and Nutrition Board (TPD4 p296)."}
     ],
     "prev_ch24_vitamins_minerals": [
-        {"q": "Magenta tongue?", "a": "Riboflavin deficiency (TPD p263)."},
-        {"q": "RDA of vitamin C?", "a": "60 mg/day (TPD p263)."},
-        {"q": "What in spinach binds calcium?", "a": "Oxalic acid (TPD p264)."}
+        {"q": "Magenta tongue?", "a": "Riboflavin deficiency (TPD4 p296)."},
+        {"q": "RDA of vitamin C?", "a": "60 mg/day (TPD4 p297)."},
+        {"q": "What in spinach binds calcium?", "a": "Oxalic acid (TPD4 p298)."}
     ],
     "prev_ch24_food_groups_servings": [
-        {"q": "Most economical food group?", "a": "Bread and cereal (TPD p265)."},
-        {"q": "Milk servings for a child?", "a": "3 to 4 (TPD p265); 1 1/2 to 2 (TOP p239)."},
+        {"q": "Most economical food group?", "a": "Bread and cereal (TPD4 p299)."},
+        {"q": "Milk servings for a child?", "a": "3 to 4 (TPD4 p299); 1 1/2 to 2 (TOP p239)."},
         {"q": "RDA covered by foundation foods?", "a": "75 to 100 percent (TOP p232)."}
     ],
     "prev_ch24_pyramid_myplate_goals": [
-        {"q": "First food guide?", "a": "Basic seven, 1943 (TPD p267)."},
-        {"q": "First food pyramid?", "a": "Sweden, 1974 (TPD p269)."},
-        {"q": "My Plate percentages?", "a": "Grains 30, vegetables 30, fruits 20, protein 20 (TPD p269)."}
+        {"q": "First food guide?", "a": "Basic seven, 1943 (TPD4 p300)."},
+        {"q": "First food pyramid?", "a": "Sweden, 1974 (TPD4 p301)."},
+        {"q": "My Plate percentages?", "a": "Grains 30, vegetables 30, fruits 20, protein 20 (TPD4 p303)."}
     ],
     "prev_ch24_aapd_beverages_sugar": [
         {"q": "Juice before 1 year?", "a": "None (AAPD Diet p2)."},
