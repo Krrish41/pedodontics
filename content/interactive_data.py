@@ -3799,7 +3799,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch28_poh_program_positions": {
-        "title": "Home Care Position Explorer (TPD p321)",
+        "title": "Home Care Position Explorer (TPD4 p349)",
         "types": [
             {"name": "Wheelchair", "badge": "Lock Wheels", "hemodynamics": "Tilt into Lap", "summary": "Stand or sit behind; lock first, then tilt back."},
             {"name": "Bed or Sofa", "badge": "Head in Lap", "hemodynamics": "Arm Support", "summary": "Support head and shoulders with your arm."},
@@ -3809,7 +3809,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch28_aids_brush_modifications": {
-        "title": "Toothbrush Modification Explorer (TPD p318-320)",
+        "title": "Toothbrush Modification Explorer (TPD4 p346-348)",
         "types": [
             {"name": "Velcro Strap", "badge": "Cannot Grasp", "hemodynamics": "Palm Pocket", "summary": "The handle is fastened to the hand."},
             {"name": "Thick Handle", "badge": "Limited Closure", "hemodynamics": "Ball or Sponge", "summary": "Sponge, tubing, handlebar grip or soft rubber ball."},
@@ -3819,7 +3819,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch27_plaque_disclosing_agents": {
-        "title": "Disclosing Agent Explorer (TPD p297)",
+        "title": "Disclosing Agent Explorer (TPD4 p327)",
         "types": [
             {"name": "Two-Tone", "badge": "Block 1975", "hemodynamics": "Green 3 + Red 3", "summary": "Older plaque stains blue, newer plaque stains red."},
             {"name": "Erythrosine", "badge": "Topical or Tablet", "hemodynamics": "FD and C Red 3", "summary": "0.8 g in 100 mL water, or a 15 mg tablet."},
@@ -3828,7 +3828,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch27_dentifrices": {
-        "title": "Dentifrice Component Explorer (TPD p298)",
+        "title": "Dentifrice Component Explorer (TPD4 p328)",
         "types": [
             {"name": "Abrasive", "badge": "20-40 Percent", "hemodynamics": "Calcium Carbonate", "summary": "Cleans; polishing agents leave a smooth surface."},
             {"name": "Humectant", "badge": "20-40 Percent", "hemodynamics": "Glycerin, Sorbitol", "summary": "Retains moisture and prevents hardening."},
@@ -3838,7 +3838,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch27_toothbrush_powered": {
-        "title": "Newer Toothbrush Explorer (TPD p302-305)",
+        "title": "Newer Toothbrush Explorer (TPD4 p332-334)",
         "types": [
             {"name": "Superbrush", "badge": "Three Heads", "hemodynamics": "Disabled Children", "summary": "Outer, inner and chewing surfaces are cleaned together."},
             {"name": "Pulsar", "badge": "Manual with Chip", "hemodynamics": "Vibrating Bristles", "summary": "Helps break up plaque between teeth."},
@@ -3848,7 +3848,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch27_brushing_techniques": {
-        "title": "Brushing Technique Explorer (TPD p306)",
+        "title": "Brushing Technique Explorer (TPD4 p335)",
         "types": [
             {"name": "Scrub", "badge": "Small Children", "hemodynamics": "Horizontal", "summary": "Anterior-posterior strokes; easy to learn."},
             {"name": "Bass", "badge": "Older Children", "hemodynamics": "45 Degrees Apical", "summary": "Short vibration with bristles in the sulcus."},
@@ -3858,7 +3858,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch27_interdental_irrigation": {
-        "title": "Interdental Aid Explorer (TPD p306-311)",
+        "title": "Interdental Aid Explorer (TPD4 p336-340)",
         "types": [
             {"name": "Floss", "badge": "Parmly 1819", "hemodynamics": "18 Inches", "summary": "2 to 3 mm below the papilla tip; never snap."},
             {"name": "Interproximal Brush", "badge": "ISO 1 to 7", "hemodynamics": "Wide Spaces", "summary": "Slightly larger than the embrasure."},
@@ -3868,7 +3868,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch27_chemical_plaque_control": {
-        "title": "Plaque Control Agent Explorer (TPD p312-313)",
+        "title": "Plaque Control Agent Explorer (TPD4 p341-342)",
         "types": [
             {"name": "Chlorhexidine", "badge": "0.12-0.2 Percent", "hemodynamics": "Over 12 Hours", "summary": "Cationic bisbiguanide; stains teeth, alters taste."},
             {"name": "Essential Oils", "badge": "Listerine", "hemodynamics": "Plaque 20-34 Percent", "summary": "Cell wall disruption; initial burning."},
@@ -3878,7 +3878,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch27_home_hygiene_by_age": {
-        "title": "Home Care by Age Explorer (TPD p314-315)",
+        "title": "Home Care by Age Explorer (TPD4 p342-343)",
         "types": [
             {"name": "Infant", "badge": "Parent", "hemodynamics": "Damp Gauze", "summary": "From the first tooth, once a day, no paste."},
             {"name": "Toddler", "badge": "Parent Totally", "hemodynamics": "Soft Brush", "summary": "Knee-to-knee; pea-sized paste given by the parent."},
@@ -6677,49 +6677,49 @@ SPOTTER_HOTSPOTS = [
         "title": "Brush in a Palm Strap",
         "clue": "A toothbrush sits in a pocket on the palm side of a velcro strap around the hand.",
         "diagnosis": "Velcro strapped brush for a child who cannot grasp and hold.",
-        "viva_pearl": "The objective is to fasten the brush handle to the hand (TPD p318)."
+        "viva_pearl": "The objective is to fasten the brush handle to the hand (TPD4 p346)."
     },
     {
         "id": "spot_ch28_ball",
         "title": "Handle Pushed into a Rubber Ball",
         "clue": "The handle of an ordinary toothbrush has been pushed into a soft rubber ball.",
         "diagnosis": "Enlarged grip for limited hand closure or reduced dexterity.",
-        "viva_pearl": "Sponge, tubing or a bicycle handlebar grip does the same job (TPD p318)."
+        "viva_pearl": "Sponge, tubing or a bicycle handlebar grip does the same job (TPD4 p347-348)."
     },
     {
         "id": "spot_ch28_vac",
         "title": "Brush with a Suction Groove",
         "clue": "A child-size head has soft bristles in a horseshoe pattern, a central groove and a tube at the end of the handle.",
         "diagnosis": "Vac-U-Brush.",
-        "viva_pearl": "For bedside use in patients at risk of aspiration (TPD p319)."
+        "viva_pearl": "For bedside use in patients at risk of aspiration (TPD4 p347)."
     },
     {
         "id": "spot_ch27_twotone",
         "title": "Blue and Red Plaque",
         "clue": "After a rinse with a disclosing solution some areas of plaque look blue and others red.",
         "diagnosis": "Two-tone disclosing solution (Block and co-workers, 1975).",
-        "viva_pearl": "Blue is thicker, older plaque; red is thinner, newer plaque (TPD p297)."
+        "viva_pearl": "Blue is thicker, older plaque; red is thinner, newer plaque (TPD4 p327)."
     },
     {
         "id": "spot_ch27_superbrush",
         "title": "A Brush with Three Heads",
         "clue": "Three small brush heads are joined on one handle so that all sides of a tooth are brushed at once.",
         "diagnosis": "Superbrush, mostly indicated in disabled children.",
-        "viva_pearl": "Cleans outer, inner and chewing surfaces together and shortens brushing time (TPD p303)."
+        "viva_pearl": "Cleans outer, inner and chewing surfaces together and shortens brushing time (TPD4 p333)."
     },
     {
         "id": "spot_ch27_chx_stain",
         "title": "Yellowish Stain after a Mouthwash",
         "clue": "A child with poor brushing used a prescribed rinse for some weeks. The teeth have a yellowish stain and food tastes different.",
         "diagnosis": "Side effects of chlorhexidine.",
-        "viva_pearl": "Its key feature is substantivity: over 12 hours on oral surfaces (TPD p312)."
+        "viva_pearl": "Its key feature is substantivity: over 12 hours on oral surfaces (TPD4 p341)."
     },
     {
         "id": "spot_ch27_wood",
         "title": "Small Triangular Wooden Sticks",
         "clue": "Soft triangular sticks of bass wood are pushed in and out of the embrasure from the facial side.",
         "diagnosis": "Wooden tips, Stim-U-Dent.",
-        "viva_pearl": "Use is limited to facial surfaces (TPD p310)."
+        "viva_pearl": "Use is limited to facial surfaces (TPD4 p339)."
     },
     {
         "id": "spot_ch25_xs",
@@ -9023,15 +9023,15 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch03_first_cleaning",
-        "title": "Start of Cleaning: TOP versus TPD",
+        "title": "Start of Cleaning: TOP versus TPD4",
         "table": [
-            ["Start", "TOP p222: first week of birth", "TPD p314: first tooth"],
-            ["Frequency", "TOP p222: twice a day", "TPD p314: once a day"]
+            ["Start", "TOP p222: first week of birth", "TPD4 p342: first tooth"],
+            ["Frequency", "TOP p222: twice a day", "TPD4 p343: once a day"]
         ]
     },
     {
         "id": "comp_ch28_grasp_reach",
-        "title": "Loss of Grasp versus Loss of Reach (TPD p318-320)",
+        "title": "Loss of Grasp versus Loss of Reach (TPD4 p346-348)",
         "table": [
             ["Objective", "Grasp: fasten brush to hand", "Reach: lengthen the handle"],
             ["Means", "Grasp: velcro strap", "Reach: strong long material"]
@@ -9039,7 +9039,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch28_tray_brush",
-        "title": "Fluoride by Tray versus Toothbrush (TPD p321)",
+        "title": "Fluoride by Tray versus Toothbrush (TPD4 p349)",
         "table": [
             ["Status", "Tray: usually contraindicated", "Toothbrush: method of choice"],
             ["Reason", "Tray: poor cooperation, bruxism", "Toothbrush: applied after normal brushing"]
@@ -9047,7 +9047,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_bass_charters",
-        "title": "Bass versus Charters Technique (TPD p306)",
+        "title": "Bass versus Charters Technique (TPD4 p335)",
         "table": [
             ["Bristles", "Bass: apical, 45 degrees", "Charters: coronal, 45 degrees"],
             ["Motion", "Bass: short vibration", "Charters: small circles"],
@@ -9057,7 +9057,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_manual_powered",
-        "title": "Manual versus Powered Toothbrush (TPD p303)",
+        "title": "Manual versus Powered Toothbrush (TPD4 p333)",
         "table": [
             ["Duration", "Manual: 20-40 seconds", "Powered: 1-3 minutes"],
             ["Load", "Manual: 150-1000 g", "Powered: 50-250 g"],
@@ -9066,7 +9066,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_chx_cpc",
-        "title": "Chlorhexidine versus Cetylpyridinium (TPD p312-313)",
+        "title": "Chlorhexidine versus Cetylpyridinium (TPD4 p341-342)",
         "table": [
             ["Strength", "Chlorhexidine: 0.12-0.2 percent", "CPC: 0.05 percent"],
             ["Retention", "Chlorhexidine: over 12 hours", "CPC: released rapidly"],
@@ -9075,7 +9075,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_sonic_ultrasonic",
-        "title": "Sonic versus Ultrasonic Brush (TPD p304)",
+        "title": "Sonic versus Ultrasonic Brush (TPD4 p334)",
         "table": [
             ["Frequency", "Sonic: below 20,000 Hz", "Ultrasonic: 20,000 Hz or more"],
             ["Movements", "Sonic: below 2.4 million/min", "Ultrasonic: 2.4 million/min or more"]

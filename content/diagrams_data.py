@@ -2668,7 +2668,7 @@ def _svg_ch25_visit():
 
 
 def _svg_ch27_plaque():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="PLAQUE BY SITE AND METHODS OF CONTROL (TPD p296-297)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="PLAQUE BY SITE AND METHODS OF CONTROL (TPD4 p326-327)")]
     p.append(_panel(20, 48, 400, 374, "WHERE PLAQUE SITS", "#f43f5e"))
     p.append('<rect x="36" y="250" width="150" height="150" fill="#fb7185"/><path d="M186 400 V250 C186 226 164 214 150 236 L128 250 Z" fill="#fb7185"/><rect x="36" y="318" width="136" height="82" fill="#94a3b8"/>')
     p.append('<path d="M200 90 C260 84 300 100 300 150 V232 H196 C186 190 184 120 200 90 Z" fill="#f8fafc"/><path d="M196 232 H300 V400 H208 C200 340 198 280 196 232 Z" fill="#fde68a"/>')
@@ -2686,7 +2686,7 @@ def _svg_ch27_plaque():
 
 
 def _svg_ch27_tube():
-    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="INSIDE THE TOOTHPASTE TUBE (TPD p298, p314-315)")]
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="INSIDE THE TOOTHPASTE TUBE (TPD4 p328, p343)")]
     d = [("Abrasive", "20-40%", "calcium carbonate", "cleans, polishes", "#f43f5e", 170), ("Humectant", "20-40%", "glycerin, sorbitol", "keeps moist", "#38bdf8", 170), ("Water", "20-40%", "transport", "medium", "#60a5fa", 150), ("Flavor", "1-15%", "peppermint", "masks taste", "#34d399", 116)]
     x = 24
     for n, pc, e, u, col, w in d:
@@ -2709,7 +2709,7 @@ def _svg_ch27_tube():
 
 
 def _svg_ch27_brush():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="TOOTHBRUSH: PARTS, ADA VALUES, SIZE AND HISTORY (TPD p299-301)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="TOOTHBRUSH: PARTS, ADA VALUES, SIZE AND HISTORY (TPD4 p329-331)")]
     p.append('<rect x="40" y="112" width="190" height="24" rx="10" fill="#38bdf8"/><path d="M228 116 C270 116 290 122 330 122 V132 C290 132 270 134 228 134 Z" fill="#60a5fa"/><path d="M328 114 H740 C764 114 764 142 740 142 H328 Z" fill="#a78bfa"/>')
     for i in range(10):
         p.append(f'<rect x="{50 + i * 17}" y="70" width="11" height="42" rx="2" fill="#f8fafc"/>')
@@ -2731,7 +2731,7 @@ def _svg_ch27_brush():
 
 
 def _svg_ch27_techniques():
-    p = [_SVG_OPEN.format(w=820, h=600), _TITLE.format(x=410, t="TOOTHBRUSHING TECHNIQUES AND JENKINS CONCEPT (TPD p302, p306)")]
+    p = [_SVG_OPEN.format(w=820, h=600), _TITLE.format(x=410, t="TOOTHBRUSHING TECHNIQUES AND JENKINS CONCEPT (TPD4 p332, p335)")]
     d = [("SCRUB", "Horizontal; back and forth", "Small children", 0, "h", "#34d399"), ("BASS", "45 degrees into sulcus", "Older children", 45, "v", "#34d399"), ("CHARTERS", "45 degrees coronal; circles", "Hard; interproximal", -45, "c", "#38bdf8"), ("FONES", "Perpendicular; teeth closed", "Rotary; may traumatize", 0, "c", "#fbbf24"), ("ROLL", "Apical, then roll over tooth", "Sulcus not cleaned", 70, "r", "#fbbf24"), ("STILLMAN'S", "Oblique, ends stationary", "Best stimulation", 60, "v", "#38bdf8")]
     for i, (n, a, b, ang, mo, col) in enumerate(d):
         x, y = 20 + (i % 3) * 263, 48 + (i // 3) * 190
@@ -2760,7 +2760,7 @@ def _svg_ch27_techniques():
 
 
 def _svg_ch27_floss():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="FLOSSING AND INTERDENTAL AIDS (TPD p306-311)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="FLOSSING AND INTERDENTAL AIDS (TPD4 p336-340)")]
     p.append(_panel(20, 48, 360, 270, "FLOSS IN A C-SHAPE", "#38bdf8"))
     p.append('<path d="M40 250 C60 200 90 214 100 250 C130 210 160 200 196 236 C230 200 270 210 296 250 C310 214 340 206 360 250 V304 H40 Z" fill="#fb7185"/>')
     p.append('<path d="M70 96 C110 84 180 90 192 120 C200 150 186 220 172 262 H104 C80 220 58 130 70 96 Z" fill="#f8fafc"/><path d="M322 96 C282 84 212 90 200 120 C192 150 206 220 222 262 H290 C314 220 334 130 322 96 Z" fill="#f8fafc"/>')
@@ -2781,7 +2781,7 @@ def _svg_ch27_floss():
 
 
 def _svg_ch27_chx():
-    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="HOW CHLORHEXIDINE WORKS (TPD p312)")]
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="HOW CHLORHEXIDINE WORKS (TPD4 p341)")]
     p.append(_panel(20, 48, 470, 300, "ACTION ON THE BACTERIAL CELL", "#38bdf8"))
     p.append('<ellipse cx="290" cy="212" rx="170" ry="104" fill="#13223e" stroke="#34d399" stroke-width="8"/><ellipse cx="290" cy="212" rx="148" ry="84" fill="none" stroke="#fbbf24" stroke-width="4" stroke-dasharray="40 10"/>')
     for x, y in [(290, 112), (400, 136), (454, 212), (400, 292), (290, 316), (180, 292)]:
@@ -2803,7 +2803,7 @@ def _svg_ch27_chx():
 
 
 def _svg_ch27_ages():
-    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="HANDING OVER THE BRUSH (TPD p314-315)")]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="HANDING OVER THE BRUSH (TPD4 p342-343)")]
     p.append('<path d="M20 60 H800 V110 L20 250 Z" fill="#be123c" opacity="0.85"/><path d="M20 254 L800 114 V254 Z" fill="#38bdf8" opacity="0.85"/>')
     p.append('<text x="150" y="132" fill="#ffffff" font-size="17" font-weight="700">PARENT CLEANS</text><text x="560" y="226" fill="#0b1329" font-size="17" font-weight="700">CHILD CLEANS</text>')
     d = [("INFANT", ["Damp cloth, gauze", "once a day", "No paste"], "#f43f5e"), ("TODDLER", ["Soft brush, floss", "Pea-sized paste", "by the parent"], "#fb923c"), ("EARLY SCHOOL", ["Child tries, parent", "finishes at night", "Disclosing agent"], "#fbbf24"), ("PREADOLESCENT", ["Skill by", "10 or 11 years", "Supervise"], "#34d399"), ("ADOLESCENT", ["Skill present", "Motivation", "may be lacking"], "#38bdf8")]
@@ -2818,7 +2818,7 @@ def _svg_ch27_ages():
 
 
 def _svg_ch28_positions():
-    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="CAREGIVER SUPPORT AND HOME CARE POSITIONS (TPD p318, p321)")]
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="CAREGIVER SUPPORT AND HOME CARE POSITIONS (TPD4 p346, p349)")]
     p.append(_panel(20, 48, 780, 214, "FIVE LEVELS OF SUPPORT: DEPENDENCE RISES", "#38bdf8"))
     d = [("Independent", ["No assistance"], "#34d399"), ("Partial", ["Verbal prompt or", "hand over hand"], "#38bdf8"), ("Dependent", ["Staff brushes; no", "behavior problem"], "#fbbf24"), ("Dependent", ["Head, lip and", "jaw control"], "#fb923c"), ("Dependent", ["More than one", "staff person"], "#f43f5e")]
     for i, (a, l, col) in enumerate(d):
@@ -2848,7 +2848,7 @@ def _svg_ch28_positions():
 
 
 def _svg_ch28_brushes():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="MATCH THE HANDLE TO THE HAND (TPD p318-321)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="MATCH THE HANDLE TO THE HAND (TPD4 p346-349)")]
     d = [("CANNOT GRASP", "Velcro strap, palm pocket", "#f43f5e"), ("LIMITED HAND CLOSURE", "Thick grip: ball, sponge, tubing", "#fbbf24"), ("CANNOT MANIPULATE", "Two or three heads, or powered", "#34d399"), ("LIMITED ARM REACH", "Long, strong handle", "#38bdf8")]
     for i, (a, b, col) in enumerate(d):
         x, y = 20 + (i % 2) * 396, 48 + (i // 2) * 146
@@ -14396,49 +14396,49 @@ FLASHCARDS = {
         {"q": "Peak age of primary tooth injury?", "a": "12 to 30 months (TOP p230)."}
     ],
     "prev_ch28_poh_program_positions": [
-        {"q": "Who leads the POH program?", "a": "Usually the dental hygienist (TPD p317)."},
-        {"q": "How is it monitored?", "a": "Checklist of staff compliance (TPD p317)."},
-        {"q": "First step with a wheelchair?", "a": "Lock the wheels (TPD p321)."}
+        {"q": "Who leads the POH program?", "a": "Usually the dental hygienist (TPD4 p345)."},
+        {"q": "How is it monitored?", "a": "Checklist of staff compliance (TPD4 p345)."},
+        {"q": "First step with a wheelchair?", "a": "Lock the wheels (TPD4 p349)."}
     ],
     "prev_ch28_aids_brush_modifications": [
-        {"q": "Child cannot grasp?", "a": "Velcro strap with palm pocket (TPD p318)."},
-        {"q": "Risk of aspiration?", "a": "Vac-U-Brush (TPD p319)."},
-        {"q": "Fluoride gel: method of choice?", "a": "Toothbrush after normal brushing (TPD p321)."}
+        {"q": "Child cannot grasp?", "a": "Velcro strap with palm pocket (TPD4 p346)."},
+        {"q": "Risk of aspiration?", "a": "Vac-U-Brush (TPD4 p347)."},
+        {"q": "Fluoride gel: method of choice?", "a": "Toothbrush after normal brushing (TPD4 p349)."}
     ],
     "prev_ch27_plaque_disclosing_agents": [
-        {"q": "Which plaque causes gingivitis?", "a": "Marginal plaque (TPD p296)."},
-        {"q": "Old plaque with two-tone solution?", "a": "Blue (TPD p297)."},
-        {"q": "Easlick's solution?", "a": "Bismark brown (TPD p297)."}
+        {"q": "Which plaque causes gingivitis?", "a": "Marginal plaque (TPD4 p326)."},
+        {"q": "Old plaque with two-tone solution?", "a": "Blue (TPD4 p327)."},
+        {"q": "Easlick's solution?", "a": "Bismark brown (TPD4 p327)."}
     ],
     "prev_ch27_dentifrices": [
-        {"q": "Detergent in toothpaste?", "a": "Sodium lauryl sulphate (TPD p298)."},
-        {"q": "Humectants?", "a": "Glycerin and sorbitol, 20-40 percent (TPD p298)."},
-        {"q": "0.24 percent NaF gives?", "a": "1100 ppm fluoride (TPD p298)."}
+        {"q": "Detergent in toothpaste?", "a": "Sodium lauryl sulphate (TPD4 p328)."},
+        {"q": "Humectants?", "a": "Glycerin and sorbitol, 20-40 percent (TPD4 p328)."},
+        {"q": "0.24 percent NaF gives?", "a": "1100 ppm fluoride (TPD4 p328)."}
     ],
     "prev_ch27_toothbrush_powered": [
-        {"q": "First nylon brush?", "a": "DuPont, 24 February 1938 (TPD p300)."},
-        {"q": "First electric brush?", "a": "Woog, Switzerland, 1954 (TPD p300)."},
-        {"q": "Head size at 6-12 years?", "a": "22 mm (TPD p301)."}
+        {"q": "First nylon brush?", "a": "DuPont, 24 February 1938 (TPD4 p330)."},
+        {"q": "First electric brush?", "a": "Woog, Switzerland, 1954 (TPD4 p330)."},
+        {"q": "Head size at 6-12 years?", "a": "22 mm (TPD4 p331)."}
     ],
     "prev_ch27_brushing_techniques": [
-        {"q": "Technique for small children?", "a": "Scrub (TPD p305)."},
-        {"q": "Bass angle?", "a": "45 degrees apically, into the sulcus (TPD p306)."},
-        {"q": "Jenkins concept?", "a": "Brush before meals (TPD p302)."}
+        {"q": "Technique for small children?", "a": "Scrub (TPD4 p334)."},
+        {"q": "Bass angle?", "a": "45 degrees apically, into the sulcus (TPD4 p335)."},
+        {"q": "Jenkins concept?", "a": "Brush before meals (TPD4 p332)."}
     ],
     "prev_ch27_interdental_irrigation": [
-        {"q": "Inventor of floss?", "a": "Parmly, 1819 (TPD p306)."},
-        {"q": "Floss length, string method?", "a": "18 inches (TPD p307)."},
-        {"q": "ADA Type III floss?", "a": "Contains a drug (TPD p307)."}
+        {"q": "Inventor of floss?", "a": "Parmly, 1819 (TPD4 p336)."},
+        {"q": "Floss length, string method?", "a": "18 inches (TPD4 p336)."},
+        {"q": "ADA Type III floss?", "a": "Contains a drug (TPD4 p336)."}
     ],
     "prev_ch27_chemical_plaque_control": [
-        {"q": "Chlorhexidine rinse strength?", "a": "0.12 to 0.2 percent (TPD p312)."},
-        {"q": "Key feature of chlorhexidine?", "a": "Substantivity (TPD p312)."},
-        {"q": "Agent that does not stain?", "a": "Triclosan, nonionic (TPD p313)."}
+        {"q": "Chlorhexidine rinse strength?", "a": "0.12 to 0.2 percent (TPD4 p341)."},
+        {"q": "Key feature of chlorhexidine?", "a": "Substantivity (TPD4 p341)."},
+        {"q": "Agent that does not stain?", "a": "Triclosan, nonionic (TPD4 p342)."}
     ],
     "prev_ch27_home_hygiene_by_age": [
-        {"q": "Paste for an infant?", "a": "None (TPD p314)."},
-        {"q": "Age of brushing and flossing skill?", "a": "10 or 11 years (TPD p315)."},
-        {"q": "Problem in adolescence?", "a": "Motivation (TPD p315)."}
+        {"q": "Paste for an infant?", "a": "None (TPD4 p343)."},
+        {"q": "Age of brushing and flossing skill?", "a": "10 or 11 years (TPD4 p343)."},
+        {"q": "Problem in adolescence?", "a": "Motivation (TPD4 p343)."}
     ],
     "prev_ch25_principles_diet_caries": [
         {"q": "Most cariogenic pattern?", "a": "Adherent sucrose foods, often between meals (TOP p232)."},

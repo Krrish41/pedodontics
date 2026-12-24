@@ -38,8 +38,8 @@ CHAPTERS = [
             "Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD4 p563-571).",
             "Diet and nutrition: BMR kcal/m²/h; SDA fat 2, carbohydrate 6, protein 12%; B2 magenta tongue, B12 beefy red; basic seven 1943, basic four 1957, five groups 1979, pyramid 1992 (Sweden 1974), My Plate 2011 = 30, 30, 20, 20; juice 0, 4, 4-6, 8 oz; added sugar under 25 g a day (TPD4 p295-304; AAPD Diet p2-3).",
             "Diet counseling: worst is sticky sucrose between meals; exposures x 20 min; diet score = food (max 96) + nutrient - sweet (x5, x10, x15); 56 or less = modify diet; nondirective approach; 8 steps; follow-up at 2 weeks; awareness, interest, involvement, action, habit (TPD4 p305-310; TOP p232-238).",
-            "Plaque control: WHO 1978; two-tone, Block 1975, old blue and new red; SLS 1.2%; NaF 0.24% = 1100 ppm; Addis 1780, DuPont 1938, Woog 1954; head 15, 19, 22, 25 mm; scrub then Bass (45 degrees); Jenkins: brush before meals; Parmly 1819, 18 inches; chlorhexidine 0.12-0.2%, 5 h saliva, 12 h surfaces (TPD p296-315).",
-            "Disabled child: same goals, modified means; hygienist leads, checklist monitors; 5 support levels; 5 positions; grasp: velcro, closure: thick grip, manipulation: Superbrush or powered, reach: long handle; chlorhexidine by spray or swab; fluoride gel by brush, trays usually contraindicated (TPD p317-321).",
+            "Plaque control: WHO 1978; two-tone, Block 1975, old blue and new red; SLS 1.2%; NaF 0.24% = 1100 ppm; Addis 1780, DuPont 1938, Woog 1954; head 15, 19, 22, 25 mm; scrub then Bass (45 degrees); Jenkins: brush before meals; Parmly 1819, 18 inches; chlorhexidine 0.12-0.2%, 5 h saliva, 12 h surfaces (TPD4 p326-344).",
+            "Disabled child: same goals, modified means; hygienist leads, checklist monitors; 5 support levels; 5 positions; grasp: velcro, closure: thick grip, manipulation: Superbrush or powered, reach: long handle; chlorhexidine by spray or swab; fluoride gel by brush, trays usually contraindicated (TPD4 p345-349).",
             "Infant and parent: microbes 6-8 h after birth; first visit within 6 months of first tooth; Nowak 1995 guidance, 1997 first visit; gum pads first week, 2 x 2 inch gauze, twice a day; bottle dilution 1/3, 2/3, water; recall 3 months high risk, 6 months low; paste once, twice, thrice by age; injuries 12-30 months (TOP p217-230).",
             "Sealants: Simonsen 1978; Nagano V 34, IK 26, I 19, U 14, inverted Y 7%; Buonocore 1955, Bowen 1965, Nuva-Seal 1971; 37% acid, 30 s primary, 20 s permanent, wash 30, dry 15, re-etch 10; ages 3-4, 6-7, 11-13 (TPD4 p311-319; TOP p242).",
             "Fluorides: 1 ppm; ppm = 0.34/E; school 4.5 times; NaF 2% x 4, SnF2 8% yearly, APF 1.23% twice a year; Duraphat 22,600 ppm; supplements 0.25, 0.50, 1.00 mg; safe 8-16, toxic 16-32, lethal 32-64 mg/kg; act at 5 and 15 mg/kg; Dean 0-4, TF 0-9; Nalgonda 1974 (TPD p331-343).",
@@ -597,40 +597,40 @@ CHAPTERS = [
                 "title": "21. Master Matrix: Plaque Control in Children (Chapter 27)",
                 "content": """| Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **Plaque** | WHO 1978 | Specific but highly variable structural entity | TPD p296 |
+| **Plaque** | WHO 1978 | Specific but highly variable structural entity | TPD4 p326 |
 | **Two-tone solution** | Block 1975 | Old plaque blue, new plaque red | Green 3, red 3 |
 | **Dentifrice** | Hippocrates first advised | Abrasive, humectant, water | 20-40 percent each |
-| **Fluoride paste** | TPD p298 | NaF 0.24; MFP 0.76 percent | 1100; 1000 ppm |
+| **Fluoride paste** | TPD4 p328 | NaF 0.24; MFP 0.76 percent | 1100; 1000 ppm |
 | **Toothbrush** | Addis; Wadsworth; DuPont; Woog | Mass made; patent; nylon; electric | 1780; 1857; 1938; 1954 |
-| **ADA brush** | TPD p300 | 2-4 rows, 5-12 tufts, 80-85 bristles | 1-1.25 by 5/16-3/8 inch |
-| **Head size** | TPD p301 | 0-2, 2-6, 6-12, over 12 years | 15, 19, 22, 25 mm |
-| **Ultrasonic** | TPD p304 | Below this is sonic | 20,000 Hz |
-| **Technique** | TPD p305-306 | Scrub first, Bass later | 45 degrees |
-| **Timing** | Jenkins | Brush before meals | TPD p302 |
+| **ADA brush** | TPD4 p330 | 2-4 rows, 5-12 tufts, 80-85 bristles | 1-1.25 by 5/16-3/8 inch |
+| **Head size** | TPD4 p331 | 0-2, 2-6, 6-12, over 12 years | 15, 19, 22, 25 mm |
+| **Ultrasonic** | TPD4 p334 | Below this is sonic | 20,000 Hz |
+| **Technique** | TPD4 p334-335 | Scrub first, Bass later | 45 degrees |
+| **Timing** | Jenkins | Brush before meals | TPD4 p332 |
 | **Floss** | Parmly 1819; Bass 1948 | ADA Types I, II, III | 18 inches; 2-3 mm deep |
 | **Interdental brush** | ISO 16409:2006 | Slightly larger than embrasure | Sizes 1-7 |
-| **Chlorhexidine** | TPD p312 | Cationic, substantivity, stain | 0.12-0.2 percent; 5 h, 12 h |
+| **Chlorhexidine** | TPD4 p341 | Cationic, substantivity, stain | 0.12-0.2 percent; 5 h, 12 h |
 | **Listerine** | Goodson 1985 | Essential oils | Plaque 20-34 percent less |
-| **CPC; triclosan** | TPD p313 | Rapid release; nonionic, no stain | 0.05 percent |
-| **Home care** | TPD p314-315 | Parent until the child has skill | 10 or 11 years |"""
+| **CPC; triclosan** | TPD4 p341-342 | Rapid release; nonionic, no stain | 0.05 percent |
+| **Home care** | TPD4 p342-343 | Parent until the child has skill | 10 or 11 years |"""
             },
             {
                 "title": "22. Master Matrix: Plaque Control for the Disabled Child (Chapter 28)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **POH program** | Led by the hygienist; checklist; evaluated at recall | TPD p317 |
-| **Support levels** | Independent; partial; complete (3 grades) | TPD p318 |
-| **Preferred brush** | Soft nylon, rounded, multitufted, long strong neck | TPD p318 |
-| **Cannot grasp** | Velcro strap | TPD p318 |
-| **Limited closure** | Sponge, tubing, handlebar grip, rubber ball | TPD p318 |
-| **Cannot manipulate** | Double or three-headed brush, powered brush | TPD p320 |
-| **Limited reach** | Long strong handle | TPD p320 |
-| **Collis Curve** | Three surfaces together | TPD p319 |
-| **Vac-U-Brush** | Suction, aspiration risk | TPD p319 |
-| **Dentifrice** | Limited role: foam, gagging, ingestion | TPD p320, p322 |
-| **Chlorhexidine** | Spray or swab | TPD p321 |
-| **Fluoride gel** | Toothbrush after brushing; trays usually contraindicated | TPD p321 |
-| **Positions** | Wheelchair, bed or sofa, floor lying, beanbag, floor sitting | TPD p321 |"""
+| **POH program** | Led by the hygienist; checklist; evaluated at recall | TPD4 p345 |
+| **Support levels** | Independent; partial; complete (3 grades) | TPD4 p346 |
+| **Preferred brush** | Soft nylon, rounded, multitufted, long strong neck | TPD4 p346 |
+| **Cannot grasp** | Velcro strap | TPD4 p346 |
+| **Limited closure** | Sponge, tubing, handlebar grip, rubber ball | TPD4 p347-348 |
+| **Cannot manipulate** | Double or three-headed brush, powered brush | TPD4 p348 |
+| **Limited reach** | Long strong handle | TPD4 p348 |
+| **Collis Curve** | Three surfaces together | TPD4 p347 |
+| **Vac-U-Brush** | Suction, aspiration risk | TPD4 p347 |
+| **Dentifrice** | Limited role: foam, gagging, ingestion | TPD4 p348, p350 |
+| **Chlorhexidine** | Spray or swab | TPD4 p349 |
+| **Fluoride gel** | Toothbrush after brushing; trays usually contraindicated | TPD4 p349 |
+| **Positions** | Wheelchair, bed or sofa, floor lying, beanbag, floor sitting | TPD4 p349 |"""
             },
             {
                 "title": "23. Master Matrix: Infant Oral Health and Parent Counselling (TOP 6.1, 6.2)",
