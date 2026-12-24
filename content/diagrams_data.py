@@ -3483,7 +3483,7 @@ def _ssc(x, y, s=1.0, kind="contoured", extra=""):
 
 
 def _svg_ch48_types():
-    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="STAINLESS STEEL CROWNS: TYPES AND ALLOYS (TPD p580-581; TOP p323)")]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="STAINLESS STEEL CROWNS: TYPES AND ALLOYS (TPD4 p622-623; TOP p323)")]
     r = [("UNTRIMMED", "straight", "Straight wall, flat edge", "Most work", "Rocky Mountain", "#f43f5e"),
          ("PRETRIMMED", "festooned", "Straight wall, festooned edge", "Contour, trim a little", "Unitek, Denovo", "#fbbf24"),
          ("PRECONTOURED", "contoured", "Curved wall, festooned edge", "Least work", "Ni-Chro Ion, Unitek", "#34d399")]
@@ -3493,7 +3493,7 @@ def _svg_ch48_types():
         p.append(_lines(x + 127, 226, [b, c], 14, 20, "#e2e8f0", "middle") + _lines(x + 127, 268, [d], 14, 18, "#7dd3fc", "middle"))
     p.append(_panel(20, 294, 780, 172, "COMPOSITION"))
     bars = [("18-8 STEEL", 346, [(67, "Iron 67%", "#64748b", "#ffffff"), (18, "Cr 17-19%", "#0ea5e9", "#04131f"), (11, "Ni 10-13%", "#fbbf24", "#1f1300"), (4, "", "#f43f5e", "#ffffff")]),
-            ("INCONEL 600", 404, [(76, "Nickel 76% (TPD), 72% (TOP)", "#fbbf24", "#1f1300"), (15, "Cr 14-15%", "#0ea5e9", "#04131f"), (9, "Iron", "#64748b", "#ffffff")])]
+            ("INCONEL 600", 404, [(76, "Nickel 76% (TPD4), 72% (TOP)", "#fbbf24", "#1f1300"), (15, "Cr 14-15%", "#0ea5e9", "#04131f"), (9, "Iron", "#64748b", "#ffffff")])]
     for n, y, seg in bars:
         p.append(_lines(36, y + 22, [n], 14, 16, "#fda4af"))
         x = 150.0
@@ -3508,7 +3508,7 @@ def _svg_ch48_types():
 
 
 def _svg_ch48_decision():
-    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="CROWN OR NO CROWN? (TPD p579-580; TOP p324)")]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="CROWN OR NO CROWN? (TPD4 p621-622; TOP p324)")]
     p.append(_panel(20, 48, 385, 418, "FOUR GATES", "#fbbf24"))
     g = [("Can the tooth be restored?", "No"), ("Firm, not close to exfoliation?", "No"), ("Half or more of the root present?", "No"), ("Free of nickel allergy?", "No")]
     for i, (a, b) in enumerate(g):
@@ -3534,7 +3534,7 @@ def _svg_ch48_preparation():
     shapes = ["M40 70 Q60 48 100 70 Q140 48 160 70 L176 160 L168 205 H32 L24 160 Z",
               "M46 72 Q66 50 100 70 Q134 50 154 72 L185 98 Q188 126 178 150 L168 205 H32 L22 150 Q12 126 15 98 Z",
               "M40 70 Q60 48 100 70 Q140 48 160 70 L164 146 H179 L168 205 H32 L21 146 H36 Z"]
-    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="TOOTH PREPARATION FOR A STEEL CROWN (TPD p582-585; TOP p326-328)")]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="TOOTH PREPARATION FOR A STEEL CROWN (TPD4 p625-627; TOP p326-328)")]
     heads = [("MESIODISTAL VIEW", "#34d399"), ("BUCCOLINGUAL VIEW", "#38bdf8"), ("THE ERROR: LEDGE", "#f43f5e")]
     for i, (h, c) in enumerate(heads):
         x = 20 + i * 263
@@ -3548,7 +3548,7 @@ def _svg_ch48_preparation():
     p.append('<circle cx="744" cy="238" r="12" fill="none" stroke="#fb7185" stroke-width="3"/><circle cx="602" cy="238" r="12" fill="none" stroke="#fb7185" stroke-width="3"/>')
     p.append(_lines(673, 318, ["Wrong bur angle leaves a step", "Crown will not seat"], 13.5, 18, "#fda4af", "middle"))
     p.append(_panel(20, 358, 780, 108, "NUMBERS IN THE TWO BOOKS", "#fbbf24"))
-    for x, r, c in ((40, ["", "TPD Reference", "TOP Reference"], "#fde68a"), (230, ["Occlusal", "1.0 to 1.5 mm", "1.5 to 2.0 mm"], "#e2e8f0"), (400, ["Taper", "2 to 5 degrees", "10 degrees"], "#e2e8f0"), (580, ["Check", "Wax bite, thin probe", "Explorer passes between"], "#e2e8f0")):
+    for x, r, c in ((40, ["", "TPD4 Reference", "TOP Reference"], "#fde68a"), (230, ["Occlusal", "1.0 to 1.5 mm", "1.5 to 2.0 mm"], "#e2e8f0"), (400, ["Taper", "2 to 5 degrees", "10 degrees"], "#e2e8f0"), (580, ["Check", "Wax bite, thin probe", "Explorer passes between"], "#e2e8f0")):
         p.append(_lines(x, 404, r, 14, 22, c))
     p.append(_lines(30, 368, [""], 13, 16))
     p.append('</svg>')
@@ -3556,7 +3556,7 @@ def _svg_ch48_preparation():
 
 
 def _svg_ch48_adaptation():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="MARGINS, PLIERS AND SEATING (TPD p586-588; TOP p325-329)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="MARGINS, PLIERS AND SEATING (TPD4 p628-630; TOP p325-329)")]
     p.append(_panel(20, 48, 780, 176, "GINGIVAL MARGIN DECIDES THE CROWN MARGIN"))
     r = [("SMILE", "Second molar: buccal, lingual", "First molar: lingual", "M-60 -8 Q0 34 60 -8"), ("STRETCHED S", "First molar: buccal", "Lowest at mesiobuccal", "M-60 20 C-30 34 -10 -6 20 -4 S50 2 60 -8"), ("FROWN", "Proximal surface", "All primary molars", "M-60 20 Q0 -22 60 20")]
     for i, (a, b, c, d) in enumerate(r):
@@ -3579,7 +3579,7 @@ def _svg_ch48_adaptation():
 
 
 def _svg_ch48_hall():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="HALL TECHNIQUE IN SIX STAGES (TPD p582)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="HALL TECHNIQUE IN SIX STAGES (TPD4 p623)")]
     car = '<path d="M150 30 H190 V96 Q160 104 146 76 Z" fill="#7c2d12"/>'
     cem = '<path d="M14 30 Q56 6 100 30 Q144 6 186 30 Q208 96 186 152" fill="none" stroke="#e0f2fe" stroke-width="9"/>'
     d = [("1. SIZE", "Smallest that covers all surfaces", -52, False), ("2. FILL", "Dry crown, glass ionomer", -52, True), ("3. LOCATE, SEAT", "Finger pressure, then bite", -26, True), ("4. WIPE", "Cotton roll takes the excess", 0, True), ("5. SEAT FURTHER", "Firm bite 2 to 3 minutes", 0, True), ("6. CLEAN", "Scaler, then floss contacts", 0, True)]
@@ -3600,7 +3600,7 @@ def _svg_ch48_hall():
 
 
 def _svg_ch48_modifications():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="CHANGING THE CROWN, AND THE LOST CROWN (TPD p590-591; TOP p331-332)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="CHANGING THE CROWN, AND THE LOST CROWN (TPD4 p632-633; TOP p331-332)")]
     dots = "".join(f'<circle cx="60" cy="{y}" r="3.5" fill="#f43f5e"/>' for y in (38, 56, 74, 92))
     r = [("OVERSIZED CROWN", "Cut, overlap, spot weld", '<path d="M50 22 H72 V106 H50 Z" fill="#475569" stroke="#f1f5f9" stroke-width="1.5"/>' + dots, "#38bdf8"),
          ("UNDERSIZED CROWN", "Add 0.004 inch band, solder", '<path d="M44 20 H76 V107 H44 Z" fill="#fbbf24" stroke="#1f1300" stroke-width="1.5"/>', "#fbbf24"),
@@ -14197,29 +14197,29 @@ FLASHCARDS = {
         {"q": "Reduction for zirconia?", "a": "1.5 to 2 mm (AAPD Restorative p9)."}
     ],
     "resto_ch48_ssc_definition_classification": [
-        {"q": "Untrimmed crown example?", "a": "Rocky Mountain (TPD p580)."},
-        {"q": "Alloy of Ion crowns?", "a": "Inconel 600 (TPD p581)."},
-        {"q": "Best occlusal anatomy?", "a": "Unitek (TPD p580)."}
+        {"q": "Untrimmed crown example?", "a": "Rocky Mountain (TPD4 p622)."},
+        {"q": "Alloy of Ion crowns?", "a": "Inconel 600 (TPD4 p623)."},
+        {"q": "Best occlusal anatomy?", "a": "Unitek (TPD4 p622)."}
     ],
     "resto_ch48_ssc_indications_evaluation": [
-        {"q": "Carious surfaces that call for a crown?", "a": "Three or more (TPD p579)."},
+        {"q": "Carious surfaces that call for a crown?", "a": "Three or more (TPD4 p621)."},
         {"q": "Safe bite opening?", "a": "Less than 2 mm (TOP p324)."},
-        {"q": "Allergy that forbids it?", "a": "Nickel (TPD p580)."}
+        {"q": "Allergy that forbids it?", "a": "Nickel (TPD4 p622)."}
     ],
     "resto_ch48_ssc_selection_preparation": [
-        {"q": "Occlusal reduction?", "a": "1.0 to 1.5 mm (TPD p582); 1.5 to 2.0 mm (TOP p326)."},
-        {"q": "Finish line?", "a": "Feather edge (TPD p582)."},
+        {"q": "Occlusal reduction?", "a": "1.0 to 1.5 mm (TPD4 p626); 1.5 to 2.0 mm (TOP p326)."},
+        {"q": "Finish line?", "a": "Feather edge (TPD4 p626)."},
         {"q": "Which surface first?", "a": "Occlusal (TOP p326)."}
     ],
     "resto_ch48_ssc_adaptation_cementation": [
-        {"q": "Crimping pliers?", "a": "No. 417 (TPD p587)."},
-        {"q": "Cement fill?", "a": "Two-thirds (TPD p588)."},
-        {"q": "Second molar gingival shape?", "a": "Smile (TPD p586)."}
+        {"q": "Crimping pliers?", "a": "No. 417 (TPD4 p629)."},
+        {"q": "Cement fill?", "a": "Two-thirds (TPD4 p630)."},
+        {"q": "Second molar gingival shape?", "a": "Smile (TPD4 p628)."}
     ],
     "resto_ch48_hall_technique": [
-        {"q": "Named after?", "a": "Dr Norna Hall (TPD p581)."},
-        {"q": "Mandatory first step?", "a": "Separators (TPD p582)."},
-        {"q": "Bite time?", "a": "2 to 3 minutes (TPD p582)."}
+        {"q": "Named after?", "a": "Dr Norna Hall (TPD4 p623)."},
+        {"q": "Mandatory first step?", "a": "Separators (TPD4 p623)."},
+        {"q": "Bite time?", "a": "2 to 3 minutes (TPD4 p623)."}
     ],
     "resto_ch48_ssc_modifications_complications": [
         {"q": "Oversized crown?", "a": "Cut, overlap, spot weld (TOP p331)."},

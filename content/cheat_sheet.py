@@ -47,7 +47,7 @@ CHAPTERS = [
             "Materials: high copper above 12%, creep 0.05-0.09%, condense in 4 min, mercury 50 micrograms per cubic metre; composite Bowen 1962, etch 37%, 20-30 micrometres, 400-500 nm, 1-2 mm layers; Ca(OH)2 pH 12.5-12.8, Hermann; GIC Wilson and Kent 1969, 1.5:1 and 3:1, 10% polyacrylic 10 s, 10 ppm fluoride; zirconomer, the white amalgam (TPD4 p592-607; TOP p299-313).",
             "Minimal intervention: control, remineralize, minimal surgery, repair; Knight and Hunt 1984, Mount and Hume 1997, 3 sites and sizes 0-4; tunnel 2-2.5 mm below ridge, slot in deciduous teeth, proximal approach radiopaque; laminate etch 15 s; partial excavation 80% vs stepwise 56% (TPD4 p609-613; TOP p313-320; AAPD Restorative p2-3).",
             "ART: hand instruments alone plus adhesive material; Zimbabwe and Thailand, WHO 1994; eye to tooth 30-35 cm, assistant 10-15 cm higher; liquid on a wet pellet conditions; finger press; no biting for half an hour; life two years, one surface only (TPD4 p614-619; TOP p314-315).",
-            "Stainless steel crowns: 1947 Rocky Mountain, Humphrey 1950, Mink and Bennett; 18-8 steel, Inconel 600; occlusal 1.0-1.5 mm (TPD) or 1.5-2.0 mm (TOP), taper 2-5 or 10 degrees, feather edge; cut 1 mm below scratch line; pliers 114 contour, 417 crimp; two-thirds cement; Hall: separators, GIC, 2-3 min bite (TPD p579-592; TOP p321-332).",
+            "Stainless steel crowns: 1947 Rocky Mountain, Humphrey 1950, Mink and Bennett; 18-8 steel, Inconel 600; occlusal 1.0-1.5 mm (TPD4) or 1.5-2.0 mm (TOP), taper 2-5 or 10 degrees, feather edge; cut 1 mm below scratch line; pliers 114 contour, 417 crimp; two-thirds cement; Hall: separators, GIC, 2-3 min bite (TPD4 p621-636; TOP p321-332).",
             "Anterior crowns: open face for maxillary canines, facial 1 mm and lingual 0.5 mm; Cheng 1987; polycarbonate 0.5 mm labiolingual, 1-2 mm incisal, not in bruxism; strip crown etch 1 min, bond 15 s, cure 1 min, vent holes, 80% at 3 years; Artglass 55+20=75% filler; zirconia 1.5-2 mm, 93/85/76% (TPD p596-604; TOP p321; AAPD Restorative p8-9).",
             "Primary canals: roots complete 16-20 months after eruption; no clear canal entrances; incisor chamber fan-shaped, no apical constriction; mandibular central has a constriction, lateral none; canine longest, curves distally; molar horn 2 mm from surface; horns 3, one per cusp, 4, 5 (TPD4 p651-656).",
             "Pulp and periapex: primary pulp lives 8.3 years (1, 3, 3-6), foramen 0.4 and 0.3 mm, pressure 10 mm Hg, zone of Weil cell free; lingering or spontaneous pain = irreversible; pink tooth; condensing osteitis is radiopaque; mobility 0.2, 1, 2 mm; light red blood = coronal pulp only (TPD4 p657-663; TOP p336-339).",
@@ -737,22 +737,23 @@ CHAPTERS = [
                 "title": "28. Master Matrix: Stainless Steel Crowns (Chapter 48)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Definition** | Prefabricated crown forms, adapted to individual teeth, cemented with a biocompatible luting agent | TPD p579 |
-| **Origin** | Rocky Mountain 1947; Humphrey 1950 | TPD p579; TOP p321 |
-| **By trimming** | Untrimmed, pretrimmed, precontoured | TPD p580 |
-| **18-8 steel** | Iron 67, chromium 17 to 19, nickel 10 to 13, minor 4 percent | TPD p581; TOP p323 |
-| **Contraindications** | Near exfoliation, over half the root gone, mobile, unrestorable, nickel allergy | TPD p580 |
+| **Definition** | Prefabricated crown forms, adapted to individual teeth, cemented with a biocompatible luting agent | TPD4 p621 |
+| **Origin** | Rocky Mountain 1947; Humphrey 1950 | TPD4 p621; TOP p321 |
+| **By trimming** | Untrimmed, pretrimmed, precontoured | TPD4 p622 |
+| **18-8 steel** | Iron 67, chromium 17 to 19, nickel 10 to 13, minor 4 percent | TPD4 p623; TOP p323 |
+| **Contraindications** | Near exfoliation, over half the root gone, mobile, unrestorable, nickel allergy | TPD4 p622 |
 | **Bite opening** | Less than 2 mm | TOP p324 |
-| **Occlusal reduction** | 1.0 to 1.5 mm; 1.5 to 2.0 mm | TPD p582; TOP p326 |
-| **Proximal taper** | 2 to 5 degrees; 10 degrees | TPD p582; TOP p326 |
-| **Margin** | Cut 1 mm below the scratch line; 1 mm buccal, 0.5 mm lingual | TPD p586 |
-| **Gingival shapes** | Second molar smile; first molar buccal stretched S; proximal frown | TPD p586 |
-| **Pliers** | 114 contour, 417 crimp, 112 contact | TPD p587; TOP p328 |
-| **Cement** | Two-thirds full; glass ionomer (TPD), polycarboxylate (TOP) | TPD p588, p591; TOP p330 |
-| **Hall** | Separators, no cutting, glass ionomer, bite 2 to 3 minutes | TPD p581-582 |
+| **Occlusal reduction** | 1.0 to 1.5 mm; 1.5 to 2.0 mm | TPD4 p626; TOP p326 |
+| **Proximal taper** | 2 to 5 degrees; 10 degrees | TPD4 p626; TOP p326 |
+| **Margin** | Cut 1 mm below the scratch line; 1 mm buccal, 0.5 mm lingual | TPD4 p628 |
+| **Gingival shapes** | Second molar smile; first molar buccal stretched S; proximal frown | TPD4 p628 |
+| **Pliers** | 114 contour, 417 crimp, 112 contact | TPD4 p629; TOP p328 |
+| **Cement** | Two-thirds full; glass ionomer (TPD4), polycarboxylate (TOP) | TPD4 p630, p633; TOP p330 |
+| **Hall** | Separators, no cutting, glass ionomer, bite 2 to 3 minutes | TPD4 p623 |
 | **Wrong size** | Overlap and weld; or add 0.004 inch band | TOP p331 |
 | **Swallowed crown** | Chest radiograph; passes in 5 to 10 days | TOP p332 |
-| **5-year failure** | Amalgam 26 percent, metal crown 7 percent | AAPD Restorative p6 |"""
+| **5-year failure** | Amalgam 26 percent, metal crown 7 percent | AAPD Restorative p6 |
+| **Studies** | Ludwig 2014: Hall equals traditional; Yilmaz 2011: repair with cermet glass ionomer; Einwag 1996: crowns outlast amalgam | TPD4 p636 |"""
             },
             {
                 "title": "29. Master Matrix: Anterior Crowns (Chapter 49)",

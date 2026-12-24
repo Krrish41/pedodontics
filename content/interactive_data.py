@@ -3454,7 +3454,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch48_ssc_definition_classification": {
-        "title": "Crown Type Explorer (TPD p580-581)",
+        "title": "Crown Type Explorer (TPD4 p622-623)",
         "types": [
             {"name": "Untrimmed", "badge": "Rocky Mountain", "hemodynamics": "Straight Walls", "summary": "Needs a lot of adaptation."},
             {"name": "Pretrimmed", "badge": "Denovo", "hemodynamics": "Festooned Margin", "summary": "Still needs contouring."},
@@ -3464,7 +3464,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch48_ssc_indications_evaluation": {
-        "title": "Indication Explorer (TPD p579-580; TOP p324)",
+        "title": "Indication Explorer (TPD4 p621-622; TOP p324)",
         "types": [
             {"name": "Extensive Caries", "badge": "3 Surfaces", "hemodynamics": "Or Past Line Angles", "summary": "Filling would not hold."},
             {"name": "Pulp Therapy", "badge": "Mandatory", "hemodynamics": "Weak and Brittle", "summary": "Prevents fracture."},
@@ -3474,7 +3474,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch48_ssc_selection_preparation": {
-        "title": "Preparation Explorer (TPD p582-585; TOP p326)",
+        "title": "Preparation Explorer (TPD4 p625-627; TOP p326)",
         "types": [
             {"name": "Occlusal", "badge": "1.0-1.5 mm", "hemodynamics": "TOP 1.5-2.0 mm", "summary": "Reduce first."},
             {"name": "Proximal", "badge": "2-5 Degrees", "hemodynamics": "TOP 10 Degrees", "summary": "Feather edge, no ledge."},
@@ -3484,7 +3484,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch48_ssc_adaptation_cementation": {
-        "title": "Adaptation Explorer (TPD p585-589)",
+        "title": "Adaptation Explorer (TPD4 p627-631)",
         "types": [
             {"name": "Floss", "badge": "Buccal Glue", "hemodynamics": "Safety", "summary": "Prevents aspiration."},
             {"name": "Trim", "badge": "1 mm", "hemodynamics": "Below Scratch Line", "summary": "Blanching means too long."},
@@ -3494,7 +3494,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch48_hall_technique": {
-        "title": "Hall Stage Explorer (TPD p582)",
+        "title": "Hall Stage Explorer (TPD4 p623)",
         "types": [
             {"name": "Size", "badge": "Smallest", "hemodynamics": "Covers All Surfaces", "summary": "After separators."},
             {"name": "Fill", "badge": "Glass Ionomer", "hemodynamics": "Dry Crown", "summary": "No anesthesia."},
@@ -3504,7 +3504,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch48_ssc_modifications_complications": {
-        "title": "Modification Explorer (TPD p589-591; TOP p330-332)",
+        "title": "Modification Explorer (TPD4 p631-633; TOP p330-332)",
         "types": [
             {"name": "Oversized Crown", "badge": "Overlap", "hemodynamics": "Spot Weld", "summary": "Mink and Hill 1971."},
             {"name": "Undersized Crown", "badge": "0.004 Inch Band", "hemodynamics": "Weld and Solder", "summary": "For a larger tooth."},
@@ -6511,21 +6511,21 @@ SPOTTER_HOTSPOTS = [
         "title": "Crown That Will Not Seat",
         "clue": "A well sized crown stops short of full seating; a probe catches on a step at the mesial gingival margin.",
         "diagnosis": "Interproximal ledge from wrong bur angulation.",
-        "viva_pearl": "The slice must end in a feather edge below the contact (TPD p582, p591)."
+        "viva_pearl": "The slice must end in a feather edge below the contact (TPD4 p626, p633)."
     },
     {
         "id": "spot_ch48_blanch",
         "title": "White Gingiva Round a New Crown",
         "clue": "During trial fit the buccal gingiva turns pale at one point.",
         "diagnosis": "Overextended crown margin.",
-        "viva_pearl": "Re-mark and trim only where blanching is seen (TPD p586)."
+        "viva_pearl": "Re-mark and trim only where blanching is seen (TPD4 p628)."
     },
     {
         "id": "spot_ch48_hall",
         "title": "Crown Without a Bur",
         "clue": "Separators were placed a few days ago; a crown full of glass ionomer is now bitten into place over a carious molar.",
         "diagnosis": "Hall technique.",
-        "viva_pearl": "No anesthesia, caries removal or preparation (TPD p581-582)."
+        "viva_pearl": "No anesthesia, caries removal or preparation (TPD4 p623)."
     },
     {
         "id": "spot_ch47_finger",
@@ -8874,7 +8874,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch48_hall",
-        "title": "Hall versus Conventional Crown (TPD p581-588)",
+        "title": "Hall versus Conventional Crown (TPD4 p623-630)",
         "table": [
             ["Preparation", "Hall: none", "Conventional: occlusal and proximal"],
             ["Caries", "Hall: sealed in", "Conventional: removed"],
@@ -8883,7 +8883,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch48_contour_crimp",
-        "title": "Contouring versus Crimping (TPD p587; TOP p328)",
+        "title": "Contouring versus Crimping (TPD4 p629; TOP p328)",
         "table": [
             ["Pliers", "Contouring: No. 114", "Crimping: No. 417"],
             ["Region", "Contouring: middle third", "Crimping: gingival third"],

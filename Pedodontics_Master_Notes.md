@@ -44880,16 +44880,16 @@ Draw **six frames**: open with hatchet, excavate, condition, fill, finger press,
 **Category:** Restorative Dentistry | **Standard:** Long Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- Prefabricated crown forms adapted to individual teeth and cemented with a biocompatible luting agent (TPD Reference, p579).
-- Introduced by the Rocky Mountain company in 1947, made familiar by Humphrey and Engel in the 1950s (TPD p579); introduced by Humphrey in 1950 as the chrome-steel crown (TOP Reference, p321).
-- Preparation still in use: Mink and Bennett (TPD p579).
-- By trimming: untrimmed, pretrimmed, precontoured (TPD p580; TOP p323).
-- 18-8 austenitic steel: 67% iron, 17 to 19% chromium, 10 to 13% nickel, 4% minor elements (TPD p581; TOP p323).
-- Nickel-base (Inconel 600) crowns are harder and more difficult to contour (TPD p581).
-- Unitek has the best occlusal anatomy; Ormco is the smallest and least carved (TPD p580).
+- Prefabricated crown forms adapted to individual teeth and cemented with a biocompatible luting agent (TPD4 Reference, p621).
+- Introduced by the Rocky Mountain company in 1947, made familiar by Humphrey and Engel in the 1950s (TPD4 p621); introduced by Humphrey in 1950 as the chrome-steel crown (TOP Reference, p321).
+- Preparation still in use: Mink and Bennett (TPD4 p621).
+- By trimming: untrimmed, pretrimmed, precontoured (TPD4 p622; TOP p323).
+- 18-8 austenitic steel: 67% iron, 17 to 19% chromium, 10 to 13% nickel, 4% minor elements (TPD4 p623; TOP p323).
+- Nickel-base (Inconel 600) crowns are harder and more difficult to contour (TPD4 p623).
+- Unitek has the best occlusal anatomy; Ormco is the smallest and least carved (TPD4 p622).
 
 > [!TIP]
-> **Clinical Pearl:** Know the brand before you plan the bench work: an untrimmed Rocky Mountain crown needs everything done to it, a precontoured crown needs almost nothing (TPD p580).
+> **Clinical Pearl:** Know the brand before you plan the bench work: an untrimmed Rocky Mountain crown needs everything done to it, a precontoured crown needs almost nothing (TPD4 p622).
 
 > [!NOTE]
 > **Layman's Intuition — Ready-Made Shoes:**
@@ -44900,33 +44900,33 @@ Draw **six frames**: open with hatchet, excavate, condition, fill, finger press,
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Give the indications and classification of stainless steel crowns (*TPD questionnaire, p594*).
+* **Long Essay (15 Marks):** Give the indications and classification of stainless steel crowns (*TPD4 questionnaire, p637*).
 * **Short Notes (5 Marks each):** (a) Different types of stainless steel crowns (*TOP self-assessment, p332*); (b) Composition of stainless steel crowns; (c) Nickel-base crowns.
 * **Brief Answers (2 Marks each):** (1) Define stainless steel crown; (2) What is 18-8 steel?; (3) Who introduced the stainless steel crown?; (4) Precontoured crown; (5) Role of chromium.
 
 
 #### 2. Definition and History
 
-* **Stainless steel crowns (TPD Reference, p579):** "Stainless steel crowns (SSC) can be defined as prefabricated crown forms that are adapted to individual teeth and cemented with a biocompatible luting agent."
+* **Stainless steel crowns (TPD4 Reference, p621):** "Stainless steel crowns can be defined as prefabricated crown forms that are adapted to individual teeth and cemented with a biocompatible luting agent."
 * **Stainless steel crown (TOP Reference, p321):** "Stainless steel crown is a semi-permanent restoration used in the primary and young permanent teeth."
-* **AAPD name (AAPD Restorative, p6):** preformed metal crowns (**PMC**), also known as SSC. The definition is the same as in TPD.
+* **AAPD name (AAPD Restorative, p6):** preformed metal crowns (**PMC**), also known as SSC. The definition is the same as in TPD4.
 
 ### History
 
 | Year | Event | Source |
 | :--- | :--- | :--- |
-| **1947** | Rocky Mountain company introduced them | TPD p579 |
+| **1947** | Rocky Mountain company introduced them | TPD4 p621 |
 | **1950** | Introduced by **Humphrey** as the "chrome-steel crown" | TOP p321, p323 |
-| **1950s** | Made familiar by **Humphrey** and **Engel** | TPD p579 |
-| **1968** | **Mink and Bennett** crown preparation, still used, the most comprehensive and successful | TPD p579, year from reference list p594 |
-| **1966** | Simplified technique of **Rapp**; also **Castaldi** | TPD p579, year from reference list p594 |
+| **1950s** | Made familiar by **Humphrey** and **Engel** | TPD4 p621 |
+| **1968** | **Mink and Bennett** crown preparation, still used, the most comprehensive and successful | TPD4 p621, year from reference list p637 |
+| **1966** | Simplified technique of **Rapp**; also **Castaldi** | TPD4 p621, year from reference list p637 |
 
-**Conflict:** 1947 by a company (TPD) and 1950 by Humphrey (TOP). Quote both with the source.
+**Conflict:** 1947 by a company (TPD4) and 1950 by Humphrey (TOP). Quote both with the source.
 
 
 #### 3. Why Primary Teeth Need Them, and Objectives
 
-### Why a Prefabricated Crown and Not a Cast One (TPD Reference, p579)
+### Why a Prefabricated Crown and Not a Cast One (TPD4 Reference, p621)
 
 * Distinctive anatomy of primary teeth and their short life in the mouth.
 * Short attention span of the child.
@@ -44949,7 +44949,7 @@ Draw **six frames**: open with hatchet, excavate, condition, fill, finger press,
 
 #### 4. Classification
 
-*(TPD Reference, p580; TOP Reference, p323)*
+*(TPD4 Reference, p622; TOP Reference, p323)*
 
 ### A. According to Trimming
 
@@ -44964,16 +44964,16 @@ Draw **six frames**: open with hatchet, excavate, condition, fill, finger press,
 | Type | Composition in this list | Example |
 | :--- | :--- | :--- |
 | **Stainless steel** (18-8 austenitic) | 67% iron, 18% chromium, 8% nickel | Unitek (3M) |
-| **Nickel-chromium** | 70% nickel, 15% chromium, 10% iron | Ni-Chro Ion crowns, Inconel (printed "Iconel") |
+| **Nickel-chromium** | 70% nickel, 15% chromium, 10% iron | Ni-Chro Ion crowns, Inconel |
 
 ### C. According to Position
 
 * **Posterior:** Unitek (3M).
-* **Anterior:** NuSmile crowns.
+* **Anterior:** NuSmile crowns (Orthodontic Technologies, USA).
 
 ### D. According to Company
 
-Rocky Mountain, Unitek, 3M, Inconel (printed "Iconel"), NuSmile.
+Rocky Mountain, **Prime Pedo**, 3M, Inconel, NuSmile *(TPD4 p622)*. TPD Reference (p580) also lists Unitek here and does not name Prime Pedo.
 
 ### E. According to Occlusal Anatomy
 
@@ -44989,7 +44989,7 @@ Rocky Mountain, Unitek, 3M, Inconel (printed "Iconel"), NuSmile.
 
 #### 5. Composition: 18-8 Stainless Steel
 
-*(TPD Reference, p580-581, boxes read from page image; TOP Reference, p323)*
+*(TPD4 Reference, p623, boxes read from page image; TOP Reference, p323)*
 
 * Stainless steels are **low-carbon** alloy steels with at least **11.5 percent chromium**.
 
@@ -45021,14 +45021,14 @@ Rocky Mountain, Unitek, 3M, Inconel (printed "Iconel"), NuSmile.
 
 #### 6. Composition: Nickel-Base Crowns
 
-* **Ion crowns** made of **Inconel 600** (TPD prints "Iconel"), primarily nickel-chromium *(TPD p581; TOP p323)*.
-* **Strain hardened** during manufacture *(TPD p581)*; fully shaped and strain hardened without a defect *(TOP p323)*.
-* **Higher hardness** makes the crown **more difficult to contour and adapt** *(TPD p581)*.
+* **Ion crowns** made of **Inconel 600**, primarily nickel-chromium *(TPD4 p623; TOP p323)*.
+* **Strain hardened** during manufacture *(TPD4 p623)*; fully shaped and strain hardened without a defect *(TOP p323)*.
+* **Higher hardness** makes the crown **more difficult to contour and adapt** *(TPD4 p623)*.
 * Good formability and ductility for clinical adaptation, and wear resistance against occlusal forces *(TOP p323)*.
 
 ### The Three Printed Compositions (Read from Page Images)
 
-| Element | TPD box, p581 | TPD classification, p580 | TOP p323 |
+| Element | TPD4 box, p623 | TPD4 classification, p622 | TOP p323 |
 | :--- | :--- | :--- | :--- |
 | **Nickel** | 76% | 70% | 72% |
 | **Chromium** | 15% | 15% | 14% |
@@ -45039,15 +45039,15 @@ Rocky Mountain, Unitek, 3M, Inconel (printed "Iconel"), NuSmile.
 
 **In the exam:** give one full column and name its source. All three give nickel at 70 percent or more and chromium at 14 to 15 percent.
 
-**Conflict:** TPD stresses that the Ion crown is hard to adapt; TOP praises its formability but also speaks of its hardness and the difficulty of manipulating it on p328.
+**Conflict:** TPD4 stresses that the Ion crown is hard to adapt; TOP praises its formability but also speaks of its hardness and the difficulty of manipulating it on p328.
 
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
 * **Catch question:** is the crown permanent? It is a **semi-permanent** restoration *(TOP p321)*.
-* **Catch question:** which steel is it? **Austenitic**, 300 series chromium nickel *(TPD p581)*.
-* **Minimum chromium** to call a steel stainless: **11.5 percent** *(TPD p580)*.
-* **Festooned** means the margin follows the gingival crest; **contoured** means the sides are shaped *(TPD p580)*.
+* **Catch question:** which steel is it? **Austenitic**, 300 series chromium nickel *(TPD4 p623)*.
+* **Minimum chromium** to call a steel stainless: **11.5 percent** *(TPD4 p623)*.
+* **Festooned** means the margin follows the gingival crest; **contoured** means the sides are shaped *(TPD4 p622)*.
 
 
 #### 8. Must-Draw Diagram: Three Crown Types and Two Alloys
@@ -45057,7 +45057,7 @@ Draw three crowns side by side: **untrimmed** (straight wall, flat edge), **pret
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Untrimmed, Pretrimmed and Precontoured Crowns (TPD p580; TOP p323)
+##### Untrimmed, Pretrimmed and Precontoured Crowns (TPD4 p622; TOP p323)
 
 | Feature | Untrimmed | Pretrimmed | Precontoured |
 | --- | --- | --- | --- |
@@ -45067,12 +45067,12 @@ Draw three crowns side by side: **untrimmed** (straight wall, flat edge), **pret
 | Example | Rocky Mountain | Unitek, Denovo | Ni-Chro Ion, Unitek |
 
 
-##### 18-8 Steel versus Nickel-Base Crowns (TPD p581; TOP p323, p328)
+##### 18-8 Steel versus Nickel-Base Crowns (TPD4 p623; TOP p323, p328)
 
 | Feature | 18-8 stainless steel | Nickel-base (Ion) |
 | --- | --- | --- |
-| Main metal | Iron 67% | Nickel 76% (TPD), 72% (TOP) |
-| Chromium | 17 to 19% | 15% (TPD), 14% (TOP) |
+| Main metal | Iron 67% | Nickel 76% (TPD4), 72% (TOP) |
+| Chromium | 17 to 19% | 15% (TPD4), 14% (TOP) |
 | Hardness | Softer (Rocky Mountain) | Harder |
 | Adaptation | Easier | More difficult |
 | Hardening | Work hardened by manipulation | Strain hardened in manufacture |
@@ -45083,23 +45083,23 @@ Draw three crowns side by side: **untrimmed** (straight wall, flat edge), **pret
 
 
 ### High-Yield Viva Voce Pearls
-- Define stainless steel crowns. (Answer: Prefabricated crown forms adapted to individual teeth and cemented with a biocompatible luting agent [TPD p579].)
-- Who introduced them? (Answer: Rocky Mountain company in 1947 [TPD p579]; Humphrey in 1950 as chrome-steel crowns [TOP p321].)
-- Who popularized them? (Answer: Humphrey [TPD p594], with Engel in the 1950s [TPD p579].)
-- Whose preparation is still used? (Answer: Mink and Bennett [TPD p579].)
-- Who gave simplified techniques? (Answer: Rapp and Castaldi [TPD p579].)
-- Classify by trimming. (Answer: Untrimmed, pretrimmed, precontoured [TPD p580].)
-- Example of an untrimmed crown? (Answer: Rocky Mountain [TPD p580].)
-- What is a pretrimmed crown? (Answer: Straight noncontoured sides, festooned parallel to the gingival crest [TPD p580].)
-- Example of a precontoured crown? (Answer: Ni-Chro Ion crown [TPD p580].)
-- Which brand has the best occlusal anatomy? (Answer: Unitek [TPD p580].)
-- Which is the smallest and least carved? (Answer: Ormco [TPD p580].)
-- Composition of an 18-8 crown? (Answer: 67% iron, 17 to 19% chromium, 10 to 13% nickel, 4% minor elements [TPD p581; TOP p323].)
-- Minimum chromium in stainless steel? (Answer: 11.5 percent [TPD p580].)
-- Role of chromium? (Answer: Thin surface film, probably oxide, against corrosion [TPD p581].)
-- Three classes of stainless steel? (Answer: Martensitic, ferritic, austenitic [TPD p581].)
-- Why the austenitic type? (Answer: Ductile, weldable, work hardens and resists corrosion best [TPD p581].)
-- Alloy of the Ion crown? (Answer: Inconel 600, nickel-chromium [TPD p581; TOP p323].)
+- Define stainless steel crowns. (Answer: Prefabricated crown forms adapted to individual teeth and cemented with a biocompatible luting agent [TPD4 p621].)
+- Who introduced them? (Answer: Rocky Mountain company in 1947 [TPD4 p621]; Humphrey in 1950 as chrome-steel crowns [TOP p321].)
+- Who popularized them? (Answer: Humphrey [TPD4 p636], with Engel in the 1950s [TPD4 p621].)
+- Whose preparation is still used? (Answer: Mink and Bennett [TPD4 p621].)
+- Who gave simplified techniques? (Answer: Rapp and Castaldi [TPD4 p621].)
+- Classify by trimming. (Answer: Untrimmed, pretrimmed, precontoured [TPD4 p622].)
+- Example of an untrimmed crown? (Answer: Rocky Mountain [TPD4 p622].)
+- What is a pretrimmed crown? (Answer: Straight noncontoured sides, festooned parallel to the gingival crest [TPD4 p622].)
+- Example of a precontoured crown? (Answer: Ni-Chro Ion crown [TPD4 p622].)
+- Which brand has the best occlusal anatomy? (Answer: Unitek [TPD4 p622].)
+- Which is the smallest and least carved? (Answer: Ormco [TPD4 p622].)
+- Composition of an 18-8 crown? (Answer: 67% iron, 17 to 19% chromium, 10 to 13% nickel, 4% minor elements [TPD4 p623; TOP p323].)
+- Minimum chromium in stainless steel? (Answer: 11.5 percent [TPD4 p623].)
+- Role of chromium? (Answer: Thin surface film, probably oxide, against corrosion [TPD4 p623].)
+- Three classes of stainless steel? (Answer: Martensitic, ferritic, austenitic [TPD4 p623].)
+- Why the austenitic type? (Answer: Ductile, weldable, work hardens and resists corrosion best [TPD4 p623].)
+- Alloy of the Ion crown? (Answer: Inconel 600, nickel-chromium [TPD4 p623; TOP p323].)
 - Two reasons primary teeth need crowns more often? (Answer: Small teeth break down faster, and the pulp is relatively large [TOP p323].)
 
 
@@ -45110,10 +45110,10 @@ Draw three crowns side by side: **untrimmed** (straight wall, flat edge), **pret
 **Category:** Restorative Dentistry | **Standard:** Long Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Caries on three or more surfaces, or beyond the line angles (TPD Reference, p579; TOP Reference, p324).
-- After pulp therapy the tooth is weak and brittle: crown it (TPD p579; TOP p324).
-- Enamel defects, severe bruxism, abutment, part of a space maintainer, fractured tooth (TPD p579-580).
-- Not when close to exfoliation, more than half the root resorbed, mobile, unrestorable, or nickel allergy (TPD p580).
+- Caries on three or more surfaces, or beyond the line angles (TPD4 Reference, p621; TOP Reference, p324).
+- After pulp therapy the tooth is weak and brittle: crown it (TPD4 p621; TOP p324).
+- Enamel defects, severe bruxism, abutment, part of a space maintainer, fractured tooth (TPD4 p621-622).
+- Not when close to exfoliation, more than half the root resorbed, mobile, unrestorable, or nickel allergy (TPD4 p622).
 - Opening the bite by less than 2 mm is acceptable; more gives tenderness (TOP p324).
 - Exfoliation expected within 2 years: amalgam can be done (TOP p324-325).
 - Average 5-year failure: amalgam 26 percent, metal crowns 7 percent (AAPD Restorative p6).
@@ -45139,21 +45139,21 @@ Draw three crowns side by side: **untrimmed** (straight wall, flat edge), **pret
 
 | Indication | Detail | Source |
 | :--- | :--- | :--- |
-| **Extensive caries** | Three or more surfaces: not enough tooth to hold a filling; a crown is cost effective and prevents further damage | TPD p579 |
+| **Extensive caries** | Three or more surfaces: not enough tooth to hold a filling; a crown is cost effective and prevents further damage | TPD4 p621 |
 | | Or beyond the **anatomic line angles**, e.g. mesial surface of the first primary molars, where the near pulp makes a good amalgam difficult | TOP p324 |
 | | **Class V plus Class II** in the same tooth of a preschool child, above all the first primary molar. Class V shows poor hygiene and a cariogenic diet | TOP p324 |
 | | Primary incisors with mesial and distal **Class IV plus Class V** (nursing bottle syndrome) | TOP p324 |
-| **Extensive decalcification** | On any one surface such as the proximal; may lead to space loss | TPD p579 |
-| **Rampant caries** | Many fillings on one tooth would cost more and be more traumatic | TPD p579 |
-| **Recurrent caries** | Removes the chance of caries around an existing filling | TPD p579 |
-| **After pulp therapy** | Dentin removal weakens the tooth, crown **mandatory** (TPD); brittle from **fluid loss** (TOP). Primary and permanent teeth | TPD p579; TOP p324 |
-| **Enamel defects**, inherited or acquired | Hypoplasia, amelogenesis imperfecta (primary and permanent): avoids pain and fracture, restores vertical dimension | TPD p579-580 |
+| **Extensive decalcification** | On any one surface such as the proximal; may lead to space loss | TPD4 p621 |
+| **Rampant caries** | Many fillings on one tooth would cost more and be more traumatic | TPD4 p621 |
+| **Recurrent caries** | Removes the chance of caries around an existing filling | TPD4 p621 |
+| **After pulp therapy** | Dentin removal weakens the tooth, crown **mandatory** (TPD4); brittle from **fluid loss** (TOP). Primary and permanent teeth | TPD4 p621; TOP p324 |
+| **Enamel defects**, inherited or acquired | Hypoplasia, amelogenesis imperfecta (primary and permanent): avoids pain and fracture, restores vertical dimension | TPD4 p621-622 |
 | | Enamel dysplasia, **dentinogenesis imperfecta** | TOP p324 |
-| **Intermediate restoration** | Class II division 1 malocclusion with a hypoplastic or carious molar, until premolars and second molars erupt | TPD p580 |
-| **Fractured incisors** | Primary or permanent: temporary dressing over exposed dentin | TPD p580; TOP p324 |
-| **Severe bruxism** | Crown neither wears down nor fractures; restores vertical dimension, prevents pulp exposure | TPD p580; TOP p324 |
-| **Abutment** | For a removable prosthesis; first primary molar for a **distal extension** appliance | TPD p580; TOP p324 |
-| **Space maintainer** | Crown and loop, or crown band and loop | TPD p580 |
+| **Intermediate restoration** | Class II division 1 malocclusion with a hypoplastic or carious molar, until premolars and second molars erupt | TPD4 p622 |
+| **Fractured incisors** | Primary or permanent: temporary dressing over exposed dentin | TPD4 p622; TOP p324 |
+| **Severe bruxism** | Crown neither wears down nor fractures; restores vertical dimension, prevents pulp exposure | TPD4 p622; TOP p324 |
+| **Abutment** | For a removable prosthesis; first primary molar for a **distal extension** appliance | TPD4 p622; TOP p324 |
+| **Space maintainer** | Crown and loop, or crown band and loop | TPD4 p622 |
 | **Preventive restoration** | High caries susceptibility; handicapped child with poor hygiene | TOP p324 |
 | **Mixed dentition** | On primary molars, prevents undue wear of first permanent molars | TOP p324 |
 | **Single tooth crossbite** | See section 3 | TOP p324 |
@@ -45181,7 +45181,7 @@ Draw three crowns side by side: **untrimmed** (straight wall, flat edge), **pret
 
 #### 4. Contraindications
 
-*(TPD Reference, p580)*
+*(TPD4 Reference, p622)*
 
 1. Primary molars **close to exfoliation**.
 2. Primary molars with **more than half the roots resorbed**.
@@ -45206,13 +45206,13 @@ Draw three crowns side by side: **untrimmed** (straight wall, flat edge), **pret
 
 ### Advantages
 
-* Single appointment; less time than cast restorations; no laboratory work *(TPD p591)*.
-* Less sensitive to moisture; less prone to fracture; long life *(TPD p591)*.
-* More durable than multisurface fillings; cost effective *(TPD p591; TOP p323)*.
-* Premature contacts are well tolerated by the child; comfortable *(TPD p591)*.
+* Single appointment; less time than cast restorations; no laboratory work *(TPD4 p633)*.
+* Less sensitive to moisture; less prone to fracture; long life *(TPD4 p633)*.
+* More durable than multisurface fillings; cost effective *(TPD4 p633; TOP p323)*.
+* Premature contacts are well tolerated by the child; comfortable *(TPD4 p633)*.
 * Good **retention and resistance**; acceptable to patient and dentist *(TOP p323)*.
 
-### Disadvantages (TPD p591)
+### Disadvantages (TPD4 p633)
 
 * A significant amount of tooth structure is removed.
 * **Unesthetic**.
@@ -45220,7 +45220,7 @@ Draw three crowns side by side: **untrimmed** (straight wall, flat edge), **pret
 * Gingival inflammation from excess cement left behind.
 * **Overhanging distal margins** may cause **impaction of the first permanent molar**.
 
-### Considerations for Successful Use (TPD p591)
+### Considerations for Successful Use (TPD4 p633)
 
 1. Caries removed, and pulp therapy where needed.
 2. Optimum reduction for retention.
@@ -45233,11 +45233,29 @@ Draw three crowns side by side: **untrimmed** (straight wall, flat edge), **pret
 
 #### 7. Evidence
 
-### In the Textbook (TPD Reference, p591)
+### In the Textbook (TPD4 Reference, p636)
 
 * **Randall:** review of 5 clinical studies; crowns superior to multisurface amalgam.
-* **Seale:** crowns are the restoration of choice in children at **high risk** for caries.
+* **Seale:** compiled the evidence that crowns are the restoration of choice in children at **high risk** for caries.
 * **Rector; Noffsinger:** **cement** retention is more critical than mechanical retention. No clinical studies compare types of cement or preparation.
+
+### Newer Studies on Steel Crowns (TPD4 Reference, p636)
+
+| Study | What was compared | Result |
+| :--- | :--- | :--- |
+| **Einwag, 1996** | Crowns and multisurface amalgam, paired, clinical longitudinal (8 years in the reference title, p637) | Crowns **far superior** in lifespan and replacement rate; more acceptable to patient and dentist, more cost effective |
+| **Mata, 2006** | Crowns and multisurface amalgam | Greater longevity, less retreatment; high-level evidence for cost effectiveness, ease and longevity |
+| **Subramaniam, 2010** | Three luting cements | **Adhesive resin cement** and **resin modified glass ionomer** hold significantly better than conventional glass ionomer |
+| **Ushton, 2011** | Review of indications, placement, advantages and drawbacks | The crown should still be recognized as efficient, cost effective and successful |
+| **Yilmaz, 2011** | Wear, and repair of perforated crowns | Occlusal surfaces of first and second molar crowns wear. Perforations can be repaired; **cermet glass ionomer** leaks less than packable composite |
+| **Veerabadhran, 2012** | Groove, sandblasting and cement, second primary molars | Resin modified glass ionomer retains better than glass ionomer. Crowns **without** sandblasting had the higher mean retention. A groove made **no** difference |
+| **Ludwig, 2014** | Traditional and **Hall** technique | **Similar** success |
+| **Memarpour, 2015** | Fillings under the crown margin | **Amalgam or glass ionomer** placed before the crown gave less microleakage and material loss |
+| **Afshar, 2015** | Crown and tooth dimensions, Iranian children | Best adaptation: **lower second** molars. Least: upper first and second molars |
+| **Pathak, 2016** | Two self-adhesive resin cements and a resin modified glass ionomer | Self-adhesive resin cements better; **RelyX U200** better than SmartCem2 and RelyX Luting 2 |
+| **Prabhakar, 2017** | **Zirconia** and steel crowns, finite element analysis | At maximal physiologic biting force a grossly destroyed tooth with a zirconia crown withstands stress better |
+
+* **Print point:** Memarpour is dated 2015 in the text (p636) and 2016 in the reference list (p637).
 
 ### In the Guideline (AAPD Restorative, p6-8)
 
@@ -45257,9 +45275,9 @@ Draw three crowns side by side: **untrimmed** (straight wall, flat edge), **pret
 
 #### 8. High-Yield Viva Pearls & Rapid Review
 
-* **Three** surfaces, **half** the root, **two** years, **two** mm: the four limits *(TPD p579-580; TOP p324)*.
-* **Catch question:** why crown after pulpotomy? Weak from dentin loss *(TPD p579)* and brittle from fluid loss *(TOP p324)*.
-* **Catch question:** which tooth is impacted by a bad crown? First permanent molar, by an overhanging **distal** margin *(TPD p591)*.
+* **Three** surfaces, **half** the root, **two** years, **two** mm: the four limits *(TPD4 p621-622; TOP p324)*.
+* **Catch question:** why crown after pulpotomy? Weak from dentin loss *(TPD4 p621)* and brittle from fluid loss *(TOP p324)*.
+* **Catch question:** which tooth is impacted by a bad crown? First permanent molar, by an overhanging **distal** margin *(TPD4 p633)*.
 
 
 #### 9. Must-Draw Diagram: Crown or No Crown
@@ -45273,11 +45291,11 @@ Draw a **decision chart**: restorable, root resorption less than half, no mobili
 
 | Feature | Stainless steel crown | Multisurface amalgam |
 | --- | --- | --- |
-| Life span | Superior (TPD p591; TOP p323) | Shorter |
+| Life span | Superior (TPD4 p636; TOP p323) | Shorter |
 | Average 5-year failure | 7% (AAPD Restorative p6) | 26% (AAPD Restorative p6) |
 | Use when exfoliation is within 2 years | Avoids failure of a large filling (TOP p325) | Can be done (TOP p325) |
-| Recurrent caries | Full coverage protects (TPD p579) | Possible at margins |
-| Appearance | Unesthetic (TPD p591) | Unesthetic (extra) |
+| Recurrent caries | Full coverage protects (TPD4 p621) | Possible at margins |
+| Appearance | Unesthetic (TPD4 p633) | Unesthetic (extra) |
 
 
 > [!IMPORTANT]
@@ -45285,12 +45303,12 @@ Draw a **decision chart**: restorable, root resorption less than half, no mobili
 
 
 ### High-Yield Viva Voce Pearls
-- How many carious surfaces call for a crown? (Answer: Three or more [TPD p579; TOP p324].)
-- Why is a crown mandatory after pulp therapy? (Answer: Dentin removal weakens the tooth and it may fracture [TPD p579].)
+- How many carious surfaces call for a crown? (Answer: Three or more [TPD4 p621; TOP p324].)
+- Why is a crown mandatory after pulp therapy? (Answer: Dentin removal weakens the tooth and it may fracture [TPD4 p621].)
 - What makes a pulp treated tooth brittle? (Answer: Fluid loss [TOP p324].)
-- Name five contraindications. (Answer: Near exfoliation, more than half the root resorbed, mobility, unrestorable tooth, nickel allergy [TPD p580].)
-- Why use a crown in bruxism? (Answer: It neither wears nor fractures and restores vertical dimension [TPD p580].)
-- How is it used in space maintenance? (Answer: As part of a crown and loop or crown band and loop [TPD p580].)
+- Name five contraindications. (Answer: Near exfoliation, more than half the root resorbed, mobility, unrestorable tooth, nickel allergy [TPD4 p622].)
+- Why use a crown in bruxism? (Answer: It neither wears nor fractures and restores vertical dimension [TPD4 p622].)
+- How is it used in space maintenance? (Answer: As part of a crown and loop or crown band and loop [TPD4 p622].)
 - How are hypoplastic teeth in four quadrants crowned? (Answer: Quadrant wise, cementing one before preparing the next [TOP p324].)
 - Acceptable opening of the bite? (Answer: Less than 2 mm [TOP p324].)
 - What happens beyond 2 mm? (Answer: Tenderness and possibly an adverse pulp response [TOP p324].)
@@ -45299,10 +45317,15 @@ Draw a **decision chart**: restorable, root resorption less than half, no mobili
 - When can amalgam be chosen instead? (Answer: Exfoliation expected within 2 years [TOP p324-325].)
 - Crown height under general anesthesia? (Answer: Level with or slightly below the adjacent tooth [TOP p325].)
 - Why antibiotic prophylaxis in a cardiac child? (Answer: Tooth reduction is a subgingival procedure [TOP p325].)
-- Three advantages? (Answer: Single visit, no laboratory work, long life [TPD p591].)
-- Two causes of gingivitis with crowns? (Answer: Poor margins and leftover cement [TPD p591].)
-- What did Randall conclude? (Answer: Crowns are superior to multisurface amalgams [TPD p591].)
-- What did Rector and Noffsinger show? (Answer: Cement retention matters more than mechanical retention [TPD p591].)
+- Three advantages? (Answer: Single visit, no laboratory work, long life [TPD4 p633].)
+- Two causes of gingivitis with crowns? (Answer: Poor margins and leftover cement [TPD4 p633].)
+- What did Randall conclude? (Answer: Crowns are superior to multisurface amalgams [TPD4 p636].)
+- What did Rector and Noffsinger show? (Answer: Cement retention matters more than mechanical retention [TPD4 p636].)
+- What did Einwag find in 1996? (Answer: Crowns far superior to multisurface amalgam in lifespan and replacement rate [TPD4 p636].)
+- Repair of a perforated crown: which material leaks less? (Answer: Cermet glass ionomer, less than packable composite; Yilmaz 2011 [TPD4 p636].)
+- Does a retentive groove help? (Answer: No, it did not influence retention; Veerabadhran 2012 [TPD4 p636].)
+- Filling under the crown margin: what is best? (Answer: Amalgam or glass ionomer before the crown, less microleakage; Memarpour [TPD4 p636].)
+- Zirconia or steel under maximal biting force? (Answer: The tooth with a zirconia crown withstands stress better in finite element analysis; Prabhakar 2017 [TPD4 p636].)
 
 
 ---
@@ -45312,16 +45335,16 @@ Draw a **decision chart**: restorable, root resorption less than half, no mobili
 **Category:** Restorative Dentistry | **Standard:** Long Essay Model | **Reading Time:** 13 min read
 
 ### High-Yield Key Points
-- Choose the smallest crown that completely covers the preparation (TPD Reference, p582; TOP Reference, p325).
-- Occlusal reduction: 1.0 to 1.5 mm (TPD p582); 1.5 to 2.0 mm (TOP p326).
-- Proximal slice: 2 to 5 degree taper (TPD p582); 10 degrees (TOP p326).
-- Feather edge finish line, no shoulder or ledge (TPD p582; TOP p326).
-- Buccal and lingual walls are left mainly uncut: their undercuts retain the crown (TPD p584; TOP p326).
+- Choose the smallest crown that completely covers the preparation (TPD4 Reference, p625; TOP Reference, p325).
+- Occlusal reduction: 1.0 to 1.5 mm (TPD4 p626); 1.5 to 2.0 mm (TOP p326).
+- Proximal slice: 2 to 5 degree taper (TPD4 p626); 10 degrees (TOP p326).
+- Feather edge finish line, no shoulder or ledge (TPD4 p626; TOP p326).
+- Buccal and lingual walls are left mainly uncut: their undercuts retain the crown (TPD4 p626; TOP p326).
 - Reduce the occlusal surface first, so that bleeding does not hide a small exposure (TOP p326).
-- Clearance is checked on a wax sheet; the proximal wall with a probe (TPD p585).
+- Clearance is checked on a wax sheet; the proximal wall with a probe (TPD4 p627).
 
 > [!TIP]
-> **Clinical Pearl:** If an explorer passes freely between the teeth at the gingival margin and catches on nothing, the slice is right. If it catches, there is a ledge and the crown will not seat (TPD p585; TOP p328).
+> **Clinical Pearl:** If an explorer passes freely between the teeth at the gingival margin and catches on nothing, the slice is right. If it catches, there is a ledge and the crown will not seat (TPD4 p627; TOP p328).
 
 > [!NOTE]
 > **Layman's Intuition — Sharpening a Pencil to Fit Its Cap:**
@@ -45332,14 +45355,14 @@ Draw a **decision chart**: restorable, root resorption less than half, no mobili
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe in detail the procedure of stainless steel crown placement (*TPD questionnaire, p594*). Use this topic for the tooth and the next one for the crown.
+* **Long Essay (15 Marks):** Describe in detail the procedure of stainless steel crown placement (*TPD4 questionnaire, p637*). Use this topic for the tooth and the next one for the crown.
 * **Short Notes (5 Marks each):** (a) Crown selection; (b) Proximal reduction; (c) Evaluation criteria for tooth preparation; (d) Buccal and lingual reduction: is it needed?
 * **Brief Answers (2 Marks each):** (1) How much occlusal reduction should be done (*TOP self-assessment, p332*); (2) Which surface should be reduced first (*TOP self-assessment, p332*); (3) Finish line; (4) Bur for proximal slice; (5) Pliers used for crowns.
 
 
 #### 2. Armamentarium
 
-*(TPD Reference, p582)*
+*(TPD4 Reference, p625)*
 
 | Group | Items |
 | :--- | :--- |
@@ -45353,49 +45376,49 @@ Draw a **decision chart**: restorable, root resorption less than half, no mobili
 
 ### Pliers in the Two Books
 
-| Pliers | TPD Reference | TOP Reference |
+| Pliers | TPD4 Reference | TOP Reference |
 | :--- | :--- | :--- |
-| **No. 114** | Johnson contouring (p582, p587) | "Ball and socket", middle third (p328) |
-| **No. 112** | Ball and socket (p582) | **Abell**, proximal contact (p328); ball and socket (p331) |
+| **No. 114** | Johnson contouring (p625, p629) | "Ball and socket", middle third (p328) |
+| **No. 112** | Ball and socket (p625) | **Abell**, proximal contact (p328); ball and socket (p331) |
 | **No. 137** | - | **Gordon** (printed "Gordan"), gingival third (p328) |
-| **No. 417** | Crimping, gingival third (p587) | - |
+| **No. 417** | Crimping, gingival third (p629) | - |
 | **Unitek 800-412** | - | Marked gingival crimping (p329) |
-| **Hoe / Howe** | Hoe pliers flatten contacts (p589) | Howe utility pliers squeeze marginal ridges (p330) |
+| **Hoe / Howe** | Hoe pliers flatten contacts (p632) | Howe utility pliers squeeze marginal ridges (p330) |
 
 The names do not agree. In the viva give the **number with its job** and the source.
 
 
 #### 3. Evaluate the Occlusion First
 
-* **Objective:** to replicate the existing occlusion after the crown is placed *(TPD p582)*.
-* Note the **dental midline** and the **cusp-fossa relationship** on both sides *(TPD p582; TOP p325)*.
+* **Objective:** to replicate the existing occlusion after the crown is placed *(TPD4 p625)*.
+* Note the **dental midline** and the **cusp-fossa relationship** on both sides *(TPD4 p625; TOP p325)*.
 
 | Method | Source |
 | :--- | :--- |
-| Look, then record the bite on a **wax sheet** | TPD p582 |
+| Look, then record the bite on a **wax sheet** | TPD4 p625 |
 | **Alginate** impression of both arches, cast in dental stone | TOP p325 |
 
 
 #### 4. Crown Selection
 
-### Three Considerations (TPD Reference, p582)
+### Three Considerations (TPD4 Reference, p625)
 
 1. Adequate **mesiodistal** diameter.
 2. **Light resistance** to seating.
 3. Proper **occlusal height**.
 
-### Three Methods (TPD p582)
+### Three Methods (TPD4 p625-626)
 
 1. **Trial and error**, trying different sizes.
-2. **Measuring** the mesiodistal width with a **Boley gauge** or vernier calipers (printed "venire").
+2. **Measuring** the mesiodistal width with a **Boley gauge** or vernier calipers.
 3. **Charts** (Table 48.1).
 
 * The crown should be somewhat **larger** than the tooth, as the gingival part is trimmed and crimped. The goal is the **smallest crown that completely covers the preparation** with proper contacts.
 * Pick it up with sterile tweezers or thumb forceps.
-* Sizes **2 to 7** are available and can be tried until one fits *(TPD p593, Fig 48.24)*.
-* **When:** before preparation from the tooth width, or after reduction by trial *(TOP p325)*. TPD measures the tooth before preparation *(p593)*.
+* Sizes **2 to 7** are available and can be tried until one fits *(TPD4 p635, Fig 48.24)*.
+* **When:** before preparation from the tooth width, or after reduction by trial *(TOP p325)*. TPD4 measures the tooth before preparation *(p635)*.
 
-### Table 48.1: Crown Dimensions in mm (TPD p584, Read from Page Image)
+### Table 48.1: Crown Dimensions in mm (TPD4 p626, Read from Page Image)
 
 | Crown | Mesiodistal | Labiolingual | Occlusocervical |
 | :--- | :--- | :--- | :--- |
@@ -45416,12 +45439,12 @@ The names do not agree. In the viva give the **number with its job** and the sou
 | E5 | 10.0 | 10.8 | 6.5 |
 | E6 | 10.4 | 11.0 | 6.8 |
 
-**Print point:** both sets carry the same quadrant sign in print, so the arch is not stated. Lower primary molars are wider mesiodistally and upper ones buccolingually, so the first set is probably **lower** and the second **upper** (extra, inferred).
+**Print point:** the table prints the sixteen rows one after another without naming the arch *(TPD4 p626)*; in TPD Reference (p584) both sets carry the same quadrant sign. Lower primary molars are wider mesiodistally and upper ones buccolingually, so the first set is probably **lower** and the second **upper** (extra, inferred).
 
 
 #### 5. Anesthesia, Isolation and Caries Removal
 
-* **Local anesthesia** is given *(TPD p592 flowchart; TOP p325)*.
+* **Local anesthesia** is given *(TPD4 p634 flowchart; TOP p325)*.
 * **Rubber dam is mandatory**; cotton rolls are held by a retainer. For a terminal tooth, where dam is not possible, use a **gauze oral screen** so that the crown is not aspirated *(TOP p325)*.
 * **Caries:** large round bur at slow speed, or a spoon excavator *(TOP p325)*.
 * **Build up** the carious area after pulp therapy, if needed, with quick setting **reinforced zinc oxide eugenol** and/or zinc phosphate (printed "oxyphosphate") cement *(TOP p326)*.
@@ -45437,40 +45460,40 @@ The names do not agree. In the viva give the **number with its job** and the sou
 
 ### Step 1. Occlusal Reduction
 
-* **TPD p582:** **pear shaped** bur; **1.0 to 1.5 mm** uniformly along the cusps, so that a smaller tooth with the same anatomy results.
+* **TPD4 p626:** **pear shaped** bur; **1.0 to 1.5 mm** uniformly along the cusps, so that a smaller tooth with the same anatomy results.
 * **TOP p326:** **69L or 169L** bur; **1.5 to 2.0 mm**, following the cuspal outline.
 * **Judge** by comparing with the marginal ridges of the adjacent teeth *(both)*.
 
 ### Step 2. Proximal Reduction
 
 * **Objective:** to break the contact.
-* Protect the neighbour: **wooden wedges** *(TOP p326)*, safe sided discs or separators *(TPD p584)*.
-* **TPD p582:** slice with a **needle** bur, break the contact with a tapering fissure bur (**No. 169L**), held slightly angled to the long axis; extend to the buccal and lingual line angles; **2 to 5 degree** taper.
+* Protect the neighbour: **wooden wedges** *(TOP p326)*, safe sided discs, separators or wedges, or **band material** placed between the cutting surfaces *(TPD4 p626)*.
+* **TPD4 p626:** slice with a **needle** bur, break the contact with a tapering fissure bur (**No. 169L**), held slightly angled to the long axis; extend to the buccal and lingual line angles; **2 to 5 degree** taper.
 * **TOP p326:** 69L or 169L moved **buccolingually** from the marginal ridge, **10 degrees** convergent to the occlusal.
 * **Finish line:** feather (knife) edge, **below any caries**, no shoulder or ledge. The cervical constriction of the primary tooth gives the feather edge if the slice is deep enough *(TOP p326)*.
-* **Too much taper** reduces retention; a **ledge** prevents seating (**Myers, 1976**) *(TPD p582)*.
+* **Too much taper** reduces retention; a **ledge** prevents seating (**Myers, 1976**) *(TPD4 p626)*.
 
 ### Step 3. Buccal and Lingual Surfaces
 
-* Usually **not reduced**: natural undercuts aid retention *(TPD p584; TOP p326)*.
-* **Exception:** a large **buccal bulge** of the **first primary molar** that stops the crown seating *(TPD p585; TOP p326)*.
-* **Other view:** some authors reduce at least **0.5 mm**, because the tongue feels even **0.05 mm** of extra crown and tries to dislodge it *(TPD p584)*.
-* If done, only the **occlusal one-third**, by mesiodistal strokes of a taper fissure bur at **30 to 45 degrees** to the occlusal surface *(TPD p584)*.
-* TPD concludes that more research is needed and that for now no buccal or lingual reduction is followed *(p585)*.
+* Usually **not reduced**: natural undercuts aid retention *(TPD4 p626; TOP p326)*.
+* **Exception:** a large **buccal bulge** of the **first primary molar** that stops the crown seating *(TPD4 p626; TOP p326)*.
+* **Other view:** some authors reduce at least **0.5 mm**, because the tongue feels even **0.05 mm** of extra crown and tries to dislodge it *(TPD4 p626)*.
+* If done, only the **occlusal one-third**, by mesiodistal strokes of a taper fissure bur at **30 to 45 degrees** to the occlusal surface *(TPD4 p626)*.
+* TPD4 concludes that more research is needed and that for now no buccal or lingual reduction is followed *(p626)*.
 
 ### Step 4. Finishing
 
-* Round **all line angles** and sharp corners with finishing burs, without further reduction *(TPD p585)*.
+* Round **all line angles** and sharp corners with finishing burs, without further reduction *(TPD4 p626)*.
 * Occlusobuccal and occlusolingual line angles: side of the bur at **30 to 45 degrees**, moved mesiodistally *(TOP p326)*.
 
 
 #### 7. Checking the Preparation
 
-### TPD Reference, p585
+### TPD4 Reference, p627
 
 * Gap to the opposing tooth: **1 to 1.5 mm**. The patient bites on wax; **no mark** of the prepared tooth should be seen.
 * Pass a **thin probe** mesially and distally and feel for ledges.
-* The prepared tooth must be completely out of occlusion *(p593)*.
+* The prepared tooth must be completely out of occlusion *(p635)*.
 
 ### Evaluation Criteria in TOP Reference, p328
 
@@ -45497,8 +45520,8 @@ The names do not agree. In the viva give the **number with its job** and the sou
 
 #### 9. High-Yield Viva Pearls & Rapid Review
 
-* **Conflict to quote:** occlusal reduction 1.0 to 1.5 mm *(TPD p582)* or 1.5 to 2.0 mm *(TOP p326)*. TOP's own figure caption prints 1.0 to 1.5 mm *(p327)*.
-* **Conflict to quote:** taper 2 to 5 degrees *(TPD p582)* or 10 degrees *(TOP p326)*.
+* **Conflict to quote:** occlusal reduction 1.0 to 1.5 mm *(TPD4 p626)* or 1.5 to 2.0 mm *(TOP p326)*. TOP's own figure caption prints 1.0 to 1.5 mm *(p327)*.
+* **Conflict to quote:** taper 2 to 5 degrees *(TPD4 p626)* or 10 degrees *(TOP p326)*.
 * **Conflict inside TOP:** buccolingual reduction is "unnecessary or very minimal" *(p326)*, yet the criteria ask for at least 0.5 mm *(p328)*.
 * **Catch question:** what retains the crown? Undercuts of the uncut buccal and lingual walls, the crimped margin and the cement.
 
@@ -45512,17 +45535,17 @@ Draw a **proximal view and a buccal view** of the prepared molar inside the outl
 
 ##### Tooth Preparation in the Two Books
 
-| Step | TPD Reference | TOP Reference |
+| Step | TPD4 Reference | TOP Reference |
 | --- | --- | --- |
-| Occlusal reduction | 1.0 to 1.5 mm (p582) | 1.5 to 2.0 mm (p326); 1.0 to 1.5 mm in caption (p327) |
-| Occlusal bur | Pear shaped (p582) | 69L or 169L (p326) |
-| Proximal taper | 2 to 5 degrees (p582) | 10 degrees (p326) |
+| Occlusal reduction | 1.0 to 1.5 mm (p626) | 1.5 to 2.0 mm (p326); 1.0 to 1.5 mm in caption (p327) |
+| Occlusal bur | Pear shaped (p626) | 69L or 169L (p326) |
+| Proximal taper | 2 to 5 degrees (p626) | 10 degrees (p326) |
 | Finish line | Feather (knife) edge | Feather edge |
-| Buccolingual | Not followed for now (p585) | Unnecessary or very minimal (p326); at least 0.5 mm in criteria (p328) |
-| Occlusal record | Wax sheet (p582) | Alginate impression and cast (p325) |
+| Buccolingual | Not followed for now (p626) | Unnecessary or very minimal (p326); at least 0.5 mm in criteria (p328) |
+| Occlusal record | Wax sheet (p625) | Alginate impression and cast (p325) |
 
 
-##### Correct Slice versus Ledge (TPD p582, p591; TOP p326)
+##### Correct Slice versus Ledge (TPD4 p626, p633; TOP p326)
 
 | Feature | Correct slice | Ledge |
 | --- | --- | --- |
@@ -45537,23 +45560,23 @@ Draw a **proximal view and a buccal view** of the prepared molar inside the outl
 
 
 ### High-Yield Viva Voce Pearls
-- How much occlusal reduction? (Answer: 1.0 to 1.5 mm [TPD p582]; 1.5 to 2.0 mm [TOP p326].)
-- Which bur for the occlusal surface? (Answer: Pear shaped [TPD p582]; 69L or 169L [TOP p326].)
-- How is occlusal reduction judged? (Answer: Against marginal ridges of the adjacent teeth [TPD p582; TOP p326].)
+- How much occlusal reduction? (Answer: 1.0 to 1.5 mm [TPD4 p626]; 1.5 to 2.0 mm [TOP p326].)
+- Which bur for the occlusal surface? (Answer: Pear shaped [TPD4 p626]; 69L or 169L [TOP p326].)
+- How is occlusal reduction judged? (Answer: Against marginal ridges of the adjacent teeth [TPD4 p626; TOP p326].)
 - Which surface is reduced first and why? (Answer: Occlusal, so that gingival bleeding does not hide a small exposure [TOP p326].)
-- Objective of proximal reduction? (Answer: To break the contact [TPD p582].)
-- Proximal taper? (Answer: 2 to 5 degrees [TPD p582]; 10 degrees [TOP p326].)
-- Finish line for a stainless steel crown? (Answer: Feather or knife edge [TPD p582].)
-- Effect of excessive taper? (Answer: Less retention [TPD p582].)
-- Effect of a ledge? (Answer: Crown is difficult to seat [TPD p582].)
-- Why are buccal and lingual walls left? (Answer: Their natural undercuts retain the crown [TPD p584; TOP p326].)
-- When is the buccal bulge reduced? (Answer: First primary molar, when it interferes with seating [TPD p585].)
-- Which crown size is right? (Answer: The smallest that completely covers the preparation [TPD p582; TOP p325].)
-- Three methods of selection? (Answer: Trial and error, measuring with a Boley gauge, charts [TPD p582].)
-- Sizes available? (Answer: 2 to 7 [TPD p593].)
-- How is occlusal clearance checked? (Answer: Bite on wax; no mark of the prepared tooth [TPD p585].)
-- How are ledges found? (Answer: Thin probe passed mesially and distally [TPD p585].)
-- How is the neighbour protected? (Answer: Wedges, separators or safe sided discs [TPD p584; TOP p326].)
+- Objective of proximal reduction? (Answer: To break the contact [TPD4 p626].)
+- Proximal taper? (Answer: 2 to 5 degrees [TPD4 p626]; 10 degrees [TOP p326].)
+- Finish line for a stainless steel crown? (Answer: Feather or knife edge [TPD4 p626].)
+- Effect of excessive taper? (Answer: Less retention [TPD4 p626].)
+- Effect of a ledge? (Answer: Crown is difficult to seat [TPD4 p626].)
+- Why are buccal and lingual walls left? (Answer: Their natural undercuts retain the crown [TPD4 p626; TOP p326].)
+- When is the buccal bulge reduced? (Answer: First primary molar, when it interferes with seating [TPD4 p626].)
+- Which crown size is right? (Answer: The smallest that completely covers the preparation [TPD4 p625; TOP p325].)
+- Three methods of selection? (Answer: Trial and error, measuring with a Boley gauge, charts [TPD4 p625-626].)
+- Sizes available? (Answer: 2 to 7 [TPD4 p635].)
+- How is occlusal clearance checked? (Answer: Bite on wax; no mark of the prepared tooth [TPD4 p627].)
+- How are ledges found? (Answer: Thin probe passed mesially and distally [TPD4 p627].)
+- How is the neighbour protected? (Answer: Wedges, separators, safe sided discs or band material [TPD4 p626; TOP p326].)
 - Isolation when dam is impossible? (Answer: Gauze oral screen [TOP p325].)
 - Material to build up the carious area? (Answer: Reinforced zinc oxide eugenol and/or zinc phosphate [TOP p326].)
 
@@ -45565,17 +45588,17 @@ Draw a **proximal view and a buccal view** of the prepared molar inside the outl
 **Category:** Restorative Dentistry | **Standard:** Long Essay Model | **Reading Time:** 13 min read
 
 ### High-Yield Key Points
-- Tie floss to the crown before trying it in; buccal glue is the best method (TPD Reference, p585).
-- Trim 1 mm below the scratch line (TPD p586); final margin about 1 mm into the crevice (TOP Reference, p328).
-- Second molar gingiva smiles, first molar buccal gingiva is a stretched S, proximal gingiva frowns (TPD p586; TOP p325).
-- Contour with No. 114 pliers, crimp the gingival third with No. 417 (TPD p587).
-- Seat lingual to buccal; the crown should snap into place (TPD p588; TOP p329).
-- Radiograph before cementation (TPD p588); bite wing (TOP p329).
-- Fill two-thirds of the crown with cement (TPD p588; TOP p329).
-- Preferred cement: glass ionomer (TPD p591); polycarboxylate (TOP p330).
+- Tie floss to the crown before trying it in; buccal glue is the best method (TPD4 Reference, p628).
+- Trim 1 mm below the scratch line (TPD4 p628); final margin about 1 mm into the crevice (TOP Reference, p328).
+- Second molar gingiva smiles, first molar buccal gingiva is a stretched S, proximal gingiva frowns (TPD4 p628; TOP p325).
+- Contour with No. 114 pliers, crimp the gingival third with No. 417 (TPD4 p629).
+- Seat lingual to buccal; the crown should snap into place (TPD4 p630; TOP p329).
+- Radiograph before cementation (TPD4 p630); bite wing (TOP p329).
+- Fill two-thirds of the crown with cement (TPD4 p630; TOP p329).
+- Preferred cement: glass ionomer (TPD4 p633); polycarboxylate (TOP p330).
 
 > [!TIP]
-> **Clinical Pearl:** Blanching is the crown telling you where it is too long. Trim only there, not all round (TPD p586).
+> **Clinical Pearl:** Blanching is the crown telling you where it is too long. Trim only there, not all round (TPD4 p628).
 
 > [!NOTE]
 > **Layman's Intuition — Fitting a Jar Lid:**
@@ -45587,19 +45610,19 @@ Draw a **proximal view and a buccal view** of the prepared molar inside the outl
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** After tooth preparation, describe the adaptation and cementation of a stainless steel crown.
-* **Short Notes (5 Marks each):** (a) How is crimping accomplished and what are its uses (*TPD questionnaire, p594*); (b) Spedding's principles; (c) Contouring; (d) Cements for stainless steel crowns; (e) Checking the final fit.
+* **Short Notes (5 Marks each):** (a) How is crimping accomplished and what are its uses (*TPD4 questionnaire, p637*); (b) Spedding's principles; (c) Contouring; (d) Cements for stainless steel crowns; (e) Checking the final fit.
 * **Brief Answers (2 Marks each):** (1) What is snap fit of a crown (*TOP self-assessment, p332*); (2) Shape of gingival margins; (3) Blanching; (4) Why varnish before zinc phosphate?; (5) Crimping pliers.
 
 
 #### 2. Crown Attachment (Safety Floss)
 
-*(TPD Reference, p585)* The most critical step: it prevents swallowing (printed "injection") or inhalation of a slipped crown.
+*(TPD4 Reference, p627-628)* The most critical step: it prevents swallowing (printed "injection") or inhalation of a slipped crown.
 
 1. Solder a **hook** on the lingual aspect and tie floss to it.
 2. Solder a **lingual attachment** and tie floss to it.
 3. Fix floss to the **buccal** aspect with **special glue**. **Best method:** it does not interfere with manipulation.
 
-**Print point:** under complications the same book puts the soldered hook on the **buccal** surface *(p591)*.
+**Print point:** under complications the same book puts the soldered hook on the **buccal** surface *(p633)*.
 
 
 #### 3. Gingival Contours and Spedding's Principles
@@ -45611,21 +45634,21 @@ Draw a **proximal view and a buccal view** of the prepared molar inside the outl
 | **First primary molar**, buccal | **Stretched S** | **Mesiobuccal** |
 | **All primary molars**, proximal | **Frown** | - |
 
-*(TPD p586; TOP p325. TOP limits the S to most lower and many upper first molars.)*
+*(TPD4 p628; TOP p325. TOP limits the S to most lower and many upper first molars.)*
 
 * The crown margin must match the gingival margin of its own surface.
 
-### Spedding (1984): Two Principles (TPD p587; TOP p328)
+### Spedding (1984): Two Principles (TPD4 p628-629; TOP p328)
 
-1. **Length:** occlusal surface in the occlusal plane, margins just apical to the marginal gingival crest. TPD: **1 mm** beneath the free margin.
+1. **Length:** occlusal surface in the occlusal plane, margins just apical to the marginal gingival crest. TPD4: **1 mm** beneath the free margin.
 2. **Margin shape:** margins parallel the contour of the marginal gingiva.
 
-* **Why subgingival?** In primary teeth the buccal, lingual and proximal contours lie just above the gingival crest. The margin must pass them to engage the **natural undercuts** *(TPD p587)*.
+* **Why subgingival?** In primary teeth the buccal, lingual and proximal contours lie just above the gingival crest. The margin must pass them to engage the **natural undercuts** *(TPD4 p629)*.
 
 
 #### 4. Trimming and Trial Fit
 
-### TPD Reference, p586
+### TPD4 Reference, p628
 
 1. Remove the **rubber dam** at this stage, if used.
 2. **Festoon** the proximal surface before trying the crown. It eases placement and limits **false blanching**.
@@ -45645,18 +45668,18 @@ Draw a **proximal view and a buccal view** of the prepared molar inside the outl
 4. Seat lingual first and press buccally. **Resistance** should be felt as it slips over the buccal bulge.
 5. Margins must be in the sulcus **without blanching**.
 
-**Conflict:** TPD removes the dam for the trial *(p586)*; TOP wants it kept until cementation to prevent aspiration *(p332)*.
+**Conflict:** TPD4 removes the dam for the trial *(p628)*; TOP wants it kept until cementation to prevent aspiration *(p332)*.
 
 
 #### 5. Contouring
 
-* **Aim:** to reproduce the original contour of the tooth. Even precontoured crowns gain from minimal contouring *(TPD p587)*.
-* **Extra gain:** manipulation **work hardens** the crown and makes it more retentive *(TPD p587)*.
+* **Aim:** to reproduce the original contour of the tooth. Even precontoured crowns gain from minimal contouring *(TPD4 p629)*.
+* **Extra gain:** manipulation **work hardens** the crown and makes it more retentive *(TPD4 p629)*.
 
 | Region | Pliers | Source |
 | :--- | :--- | :--- |
-| **General** | No. 114 Johnson contouring | TPD p587 |
-| **Buccal and lingual**, gingival third bent inward | Ball and socket; force from the opposite side | TPD p587 |
+| **General** | No. 114 Johnson contouring | TPD4 p629 |
+| **Buccal and lingual**, gingival third bent inward | Ball and socket; force from the opposite side | TPD4 p629 |
 | **Middle third**, "belling effect" | No. 114 | TOP p328 |
 | **Gingival third** | No. 137 Gordon | TOP p328 |
 | **Proximal contact**, occasionally | No. 112 Abell | TOP p328 |
@@ -45667,11 +45690,11 @@ Draw a **proximal view and a buccal view** of the prepared molar inside the outl
 #### 6. Crimping
 
 * **What:** bending the **gingival third** inward for a tight margin.
-* **Pliers:** **No. 417** *(TPD p587)*; **Unitek 800-412** for marked crimping *(TOP p329)*.
-* **How:** the pliers are **"walked"** round the whole crown continuously **without lifting**, leaving a gradual bend *(TPD p587)*.
-* **Why:** a badly adapted crown collects bacteria and leads to recurrent caries or incipient periodontal disease *(TPD p587)*.
+* **Pliers:** **No. 417** *(TPD4 p629)*; **Unitek 800-412** for marked crimping *(TOP p329)*.
+* **How:** the pliers are **"walked"** round the whole crown continuously **without lifting**, leaving a gradual bend *(TPD4 p629)*.
+* **Why:** a badly adapted crown collects bacteria and leads to recurrent caries or incipient periodontal disease *(TPD4 p629)*.
 
-| Uses in TPD Reference (p588) | Uses in TOP Reference (p329) |
+| Uses in TPD4 Reference (p629) | Uses in TOP Reference (p329) |
 | :--- | :--- |
 | Protection of soft tissues | Maintenance of gingival health |
 | Prevents leakage of cement | Protects cement from oral fluids |
@@ -45681,7 +45704,7 @@ Draw a **proximal view and a buccal view** of the prepared molar inside the outl
 
 #### 7. Checking the Final Fit
 
-### TPD Reference, p588
+### TPD4 Reference, p630
 
 1. Check all margins with an **explorer**.
 2. Seat lingual to buccal; it should **snap** into position under firm finger pressure.
@@ -45703,7 +45726,7 @@ Draw a **proximal view and a buccal view** of the prepared molar inside the outl
 
 #### 8. Finishing and Polishing
 
-| Point | TPD Reference (p588) | TOP Reference (p329) |
+| Point | TPD4 Reference (p630) | TOP Reference (p329) |
 | :--- | :--- | :--- |
 | **Instrument** | Green stone at an angle, slow speed | Broad stone wheel, slow, light strokes **from margin to centre** |
 | **Edge** | **Sharp feather edge**, for close adaptation | **Blunt**: a knife edge gives sharp ends that hold plaque |
@@ -45712,34 +45735,35 @@ Draw a **proximal view and a buccal view** of the prepared molar inside the outl
 * The stroke from margin to centre draws metal **closer to the tooth** without reducing height *(TOP p329)*.
 * **When:** before cementation; rough crowns collect plaque and inflame gingiva *(TOP p329)*.
 
-**Conflict:** sharp feather edge (TPD) against blunt margin (TOP). Quote both.
+**Conflict:** sharp feather edge (TPD4) against blunt margin (TOP). Quote both.
 
 
 #### 9. Cementation
 
-1. **Clean and dry** crown and tooth. Isolate with cotton rolls; the patient must not close *(TPD p588; TOP p329)*.
-2. **Varnish** on a vital tooth to seal exposed tubules: **Myers, 1983** *(TPD p588)*. With zinc phosphate, **2 coats** *(TOP p329)*.
+1. **Clean and dry** crown and tooth. Isolate with cotton rolls; the patient must not close *(TPD4 p630; TOP p329)*.
+2. **Varnish** on a vital tooth to seal exposed tubules: **Myers, 1983** *(TPD4 p630)*. With zinc phosphate, **2 coats** *(TOP p329)*.
 3. **Mix.** Zinc phosphate should string about **1 1/2 inches** from the pad *(TOP p329)*.
 4. **Fill** about **two-thirds** of the crown, all inner surfaces covered *(both)*.
-5. **Seat** lingual first, then buccal, supporting the mandible with the other hand *(TPD p588)*. A mirror handle or band pusher helps; cement must appear **all round** *(TOP p329)*.
-6. **Bite:** slowly *(TPD p588)*; into centric occlusion on a **cotton roll** before the cement sets *(TOP p330)*.
+5. **Seat** lingual first, then buccal, supporting the mandible with the other hand *(TPD4 p630)*. A mirror handle or band pusher helps; cement must appear **all round** *(TOP p329)*.
+6. **Bite:** slowly *(TPD4 p630)*; into centric occlusion on a **cotton roll** before the cement sets *(TOP p330)*.
 7. **Remove excess** with a scaler or explorer. Zinc phosphate: after setting. Polycarboxylate: in the **rubbery** stage *(TOP p330)*. Check the whole sulcus.
-8. **Floss** the contacts: waxed *(TPD p589)*, knotted *(TOP p327)*.
-9. **Polish** with **acidulated phosphate fluoride** prophylaxis paste. Recheck occlusion and fit *(TPD p589)*.
-10. Rinse and re-examine soft tissues *(TOP p330)*. Show the shining crown to the child as **positive reinforcement** *(TPD p589)*.
+8. **Floss** the contacts: waxed *(TPD4 p631)*, knotted *(TOP p327)*.
+9. **Polish** with **acidulated phosphate fluoride** prophylaxis paste. Recheck occlusion and fit *(TPD4 p631)*.
+10. Rinse and re-examine soft tissues *(TOP p330)*. Show the shining crown to the child as **positive reinforcement** *(TPD4 p631)*.
 
 ### Which Cement?
 
 | Cement | What the books say |
 | :--- | :--- |
-| **In common use** | Zinc phosphate, zinc oxide eugenol, reinforced zinc oxide eugenol, polycarboxylate, glass ionomer *(TPD p588)* |
-| **Glass ionomer** | **Preferred in TPD** over zinc phosphate: adhesive and anticariogenic *(p591)*. TOP: strength like zinc phosphate, releases fluoride, bonds, kind to pulp, but **gingival enlargement and sulcular bleeding** were seen, perhaps from excess in the sulcus *(p330)* |
+| **In common use** | Zinc phosphate, zinc oxide eugenol, reinforced zinc oxide eugenol, polycarboxylate, glass ionomer *(TPD4 p630)* |
+| **Glass ionomer** | **Preferred in TPD4** over zinc phosphate: adhesive and anticariogenic *(p633)*. TOP: strength like zinc phosphate, releases fluoride, bonds, kind to pulp, but **gingival enlargement and sulcular bleeding** were seen, perhaps from excess in the sulcus *(p330)* |
+| **Resin and resin modified glass ionomer** | Laboratory studies: both retain better than conventional glass ionomer (Subramaniam 2010); self-adhesive resin cements better than resin modified glass ionomer (Pathak 2016) *(TPD4 p636)* |
 | **Polycarboxylate** | **Preferred in TOP**: "the most versatile, retentive and least irritating cement available at present time" *(p330)* |
 
 
 #### 10. The Whole Procedure in Order
 
-*(TPD Reference, p592 flowchart, read from page image)*
+*(TPD4 Reference, p634 flowchart, read from page image)*
 
 1. Select crown by mesiodistal diameter; pick it up with sterile tweezers
 2. Evaluate the occlusion
@@ -45759,12 +45783,17 @@ Draw a **proximal view and a buccal view** of the prepared molar inside the outl
 16. Remove excess cement
 17. Polish with acidulated phosphate fluoride paste
 
+### The Ten Picture Steps (Fig 48.24, TPD4 p635, Read from Page Image)
+
+* **Tooth:** 1 rubber dam, mesiodistal width measured before preparation; 2 occlusal reduction with a large diamond bur, 1 to 1.5 mm; 3 proximal reduction with a tapered diamond bur, no ledge; 4 final preparation.
+* **Crown:** 5 selection for trial fit; 6 placement; 7 clinical trial (blanching, festooning, trimming); 8 contouring and crimping; 9 cementation, lingual to buccal; 10 final check.
+
 
 #### 11. High-Yield Viva Pearls & Rapid Review
 
-* **Contour before crimp:** 114 then 417 *(TPD p587)*.
+* **Contour before crimp:** 114 then 417 *(TPD4 p629)*.
 * **Lingual first, buccal last**, because the larger undercut is buccal *(TOP p329)*.
-* **Catch question:** should the margin blanch the gingiva? No; blanching means too long *(TPD p586)*.
+* **Catch question:** should the margin blanch the gingiva? No; blanching means too long *(TPD4 p628)*.
 * **Zinc phosphate in the sulcus:** young tissues tolerated even a large excess without gingivitis in one case *(TOP p332)*, but always remove it.
 
 
@@ -45779,21 +45808,21 @@ Draw the **smile, stretched S and frown**; a crown wall with the **middle third*
 
 | Feature | Contouring | Crimping |
 | --- | --- | --- |
-| Region | Middle third (TOP p328); buccal and lingual walls (TPD p587) | Gingival third (TPD p587; TOP p327) |
-| Pliers | No. 114 | No. 417 (TPD p587); Unitek 800-412 (TOP p329) |
+| Region | Middle third (TOP p328); buccal and lingual walls (TPD4 p629) | Gingival third (TPD4 p629; TOP p327) |
+| Pliers | No. 114 | No. 417 (TPD4 p629); Unitek 800-412 (TOP p329) |
 | Order | First | Second |
 | Purpose | Restores tooth shape | Tight margin, retention, gingival health |
 
 
 ##### Points on Which the Two Books Differ
 
-| Point | TPD Reference | TOP Reference |
+| Point | TPD4 Reference | TOP Reference |
 | --- | --- | --- |
-| Rubber dam | Remove for trial (p586) | Keep until cementation (p332) |
-| Margin finish | Sharp feather edge (p588) | Blunt (p329) |
-| Best cement | Glass ionomer (p591) | Polycarboxylate (p330) |
-| Marking | Scratch line (p586) | Three points each side (p328) |
-| Radiograph | Precementation (p588) | Bite wing (p329) |
+| Rubber dam | Remove for trial (p628) | Keep until cementation (p332) |
+| Margin finish | Sharp feather edge (p630) | Blunt (p329) |
+| Best cement | Glass ionomer (p633) | Polycarboxylate (p330) |
+| Marking | Scratch line (p628) | Three points each side (p328) |
+| Radiograph | Precementation (p630) | Bite wing (p329) |
 
 
 > [!IMPORTANT]
@@ -45802,24 +45831,25 @@ Draw the **smile, stretched S and frown**; a crown wall with the **middle third*
 
 ### High-Yield Viva Voce Pearls
 - What is snap fit? (Answer: The crown snaps into place and cannot be removed with finger pressure [TOP p329].)
-- How is floss best attached? (Answer: Buccally with special glue [TPD p585].)
-- Shape of the buccal gingiva of the second primary molar? (Answer: Smile [TPD p586].)
-- Shape on the buccal of the first primary molar? (Answer: Stretched S [TPD p586; TOP p325].)
-- Proximal gingival shape? (Answer: Frown [TPD p586].)
-- Spedding's two principles? (Answer: Correct length, and margins shaped parallel to the gingiva [TPD p587; TOP p328].)
-- How far below the scratch line is the crown cut? (Answer: 1 mm [TPD p586].)
-- Subgingival limits when probed? (Answer: 1 mm buccal and 0.5 mm lingual [TPD p586].)
-- Meaning of blanching? (Answer: Crown is too long there; trim only that area [TPD p586].)
-- Contouring pliers? (Answer: No. 114 [TPD p587; TOP p328].)
-- Crimping pliers? (Answer: No. 417 [TPD p587]; Unitek 800-412 [TOP p329].)
-- How is crimping done? (Answer: Pliers walked round the gingival third without lifting [TPD p587].)
-- Four uses of crimping? (Answer: Protects soft tissue, prevents cement leakage, prevents contamination, gives retention [TPD p588].)
-- Direction of seating? (Answer: Lingual to buccal [TPD p588; TOP p328].)
-- How much of the crown is filled with cement? (Answer: Two-thirds [TPD p588; TOP p329].)
-- Why varnish on a vital tooth? (Answer: To prevent sensitivity from exposed tubules, Myers 1983 [TPD p588].)
+- How is floss best attached? (Answer: Buccally with special glue [TPD4 p628].)
+- Shape of the buccal gingiva of the second primary molar? (Answer: Smile [TPD4 p628].)
+- Shape on the buccal of the first primary molar? (Answer: Stretched S [TPD4 p628; TOP p325].)
+- Proximal gingival shape? (Answer: Frown [TPD4 p628].)
+- Spedding's two principles? (Answer: Correct length, and margins shaped parallel to the gingiva [TPD4 p629; TOP p328].)
+- How far below the scratch line is the crown cut? (Answer: 1 mm [TPD4 p628].)
+- Subgingival limits when probed? (Answer: 1 mm buccal and 0.5 mm lingual [TPD4 p628].)
+- Meaning of blanching? (Answer: Crown is too long there; trim only that area [TPD4 p628].)
+- Contouring pliers? (Answer: No. 114 [TPD4 p629; TOP p328].)
+- Crimping pliers? (Answer: No. 417 [TPD4 p629]; Unitek 800-412 [TOP p329].)
+- How is crimping done? (Answer: Pliers walked round the gingival third without lifting [TPD4 p629].)
+- Four uses of crimping? (Answer: Protects soft tissue, prevents cement leakage, prevents contamination, gives retention [TPD4 p629].)
+- Direction of seating? (Answer: Lingual to buccal [TPD4 p630; TOP p328].)
+- How much of the crown is filled with cement? (Answer: Two-thirds [TPD4 p630; TOP p329].)
+- Why varnish on a vital tooth? (Answer: To prevent sensitivity from exposed tubules, Myers 1983 [TPD4 p630].)
 - Zinc phosphate consistency? (Answer: Strings about 1 1/2 inches [TOP p329].)
 - When is excess polycarboxylate removed? (Answer: In the rubbery stage [TOP p330].)
-- Cement of choice? (Answer: Glass ionomer [TPD p591]; polycarboxylate [TOP p330].)
+- Which cements hold better than glass ionomer? (Answer: Adhesive resin cement and resin modified glass ionomer; Subramaniam 2010 [TPD4 p636].)
+- Cement of choice? (Answer: Glass ionomer [TPD4 p633]; polycarboxylate [TOP p330].)
 - Crown too short on the radiograph? (Answer: Add orthodontic band or adapt another crown [TOP p329].)
 
 
@@ -45830,16 +45860,16 @@ Draw the **smile, stretched S and frown**; a crown wall with the **middle third*
 **Category:** Restorative Dentistry | **Standard:** Short Notes Model | **Reading Time:** 6 min read
 
 ### High-Yield Key Points
-- Named after Dr Norna Hall, general dental practitioner from Scotland (TPD Reference, p581).
-- No tooth preparation, no caries removal, no local anesthesia, no rubber dam (TPD p581).
-- Separators are mandatory (TPD p582).
-- Glass ionomer cement; child bites firmly for 2 to 3 minutes (TPD p582).
-- Six stages: size, fill, locate and seat, wipe, seat further, clean (TPD p582).
-- Not in irreversible pulpitis, pulp exposure, unrestorable crowns or endocarditis risk (TPD p582).
+- Named after Dr Norna Hall, general dental practitioner from Scotland (TPD4 Reference, p623).
+- No tooth preparation, no caries removal, no local anesthesia, no rubber dam (TPD4 p623).
+- Separators are mandatory (TPD4 p623).
+- Glass ionomer cement; child bites firmly for 2 to 3 minutes (TPD4 p623).
+- Six stages: size, fill, locate and seat, wipe, seat further, clean (TPD4 p623).
+- Not in irreversible pulpitis, pulp exposure, unrestorable crowns or endocarditis risk (TPD4 p623).
 - Sealed bacteria without substrate die (AAPD Restorative p8).
 
 > [!TIP]
-> **Clinical Pearl:** The Hall crown treats the biofilm, not the hole. It works only if the pulp is healthy and the seal is complete (TPD p582; AAPD Restorative p7-8).
+> **Clinical Pearl:** The Hall crown treats the biofilm, not the hole. It works only if the pulp is healthy and the seal is complete (TPD4 p623; AAPD Restorative p7-8).
 
 > [!NOTE]
 > **Layman's Intuition — Locking the Thief in an Empty Room:**
@@ -45850,20 +45880,20 @@ Draw the **smile, stretched S and frown**; a crown wall with the **middle third*
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Short Notes (5 Marks each):** (a) What is Hall's approach for placement of stainless steel crowns (*TPD questionnaire, p594*); (b) Hall versus conventional technique.
+* **Short Notes (5 Marks each):** (a) What is Hall's approach for placement of stainless steel crowns (*TPD4 questionnaire, p637*); (b) Hall versus conventional technique.
 * **Brief Answers (2 Marks each):** (1) Who gave the Hall technique?; (2) Two contraindications; (3) Role of separators; (4) Cement used; (5) Six stages.
 
 
 #### 2. Definition and Basis
 
-* **Hall technique (TPD Reference, p581):** "This method of stainless steel crowns is based on biologic or minimal cutting approach and was named after Dr Norna Hall, a general dental practitioner from Scotland who developed and used the technique with good success."
+* **Hall technique (TPD4 Reference, p623):** "This method of SSCs is based on biologic or minimal cutting approach and was named after Dr Norna Hall, a general dental practitioner from Scotland who developed and used the technique with good success."
 * **AAPD Restorative (p7):** a crown is cemented over a caries-affected primary molar **without local anesthetic, caries removal or tooth preparation**.
 * **How it works (AAPD Restorative, p7-8):** caries is controlled by managing the **biofilm**. Bacteria sealed in and denied substrate die, and a crown is the best way to make the marginal seal.
 
 
 #### 3. Advantages and Disadvantages
 
-*(TPD Reference, p581)*
+*(TPD4 Reference, p623)*
 
 | Advantages | Disadvantages |
 | :--- | :--- |
@@ -45878,7 +45908,7 @@ Draw the **smile, stretched S and frown**; a crown wall with the **middle third*
 
 #### 4. Indications and Contraindications
 
-*(TPD Reference, p581-582)*
+*(TPD4 Reference, p623)*
 
 | Indications | Contraindications |
 | :--- | :--- |
@@ -45892,7 +45922,7 @@ Draw the **smile, stretched S and frown**; a crown wall with the **middle third*
 
 #### 5. Technique: Six Stages
 
-*(TPD Reference, p582-583; stages from the Hall technique manual of Innes and Evans)*
+*(TPD4 Reference, p623-624; stages from the Hall technique manual of Innes and Evans)*
 
 **Before:** placement of **separators is mandatory**.
 
@@ -45906,16 +45936,17 @@ Draw the **smile, stretched S and frown**; a crown wall with the **middle third*
 
 #### 6. Evidence and Place in Practice
 
-* TPD: the conventional approach is better for the **pediatric dentist**; the Hall technique suits the **general practitioner**, or the pediatric dentist in special circumstances *(p591)*.
+* **Ludwig, 2014:** similar clinical and radiographic success for the traditional and the Hall technique in primary molars *(TPD4 p636)*.
+* TPD4: the conventional approach is better for the **pediatric dentist**; the Hall technique suits the **general practitioner**, or the pediatric dentist in special circumstances *(p633)*.
 * A randomized **split mouth** trial with general dentists: Hall crowns did significantly better than their standard fillings for interproximal caries, and in the long term *(AAPD Restorative p8)*.
 * More research against traditionally placed crowns is needed *(AAPD Restorative p8)*.
 
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Four nos:** no anesthesia, no dam, no caries removal, no preparation *(TPD p581)*.
-* **Catch question:** how does a crown fit without a proximal slice? **Separators** open the contacts *(TPD p582)*.
-* **Catch question:** is it a replacement for the usual technique? No, a **supplement** *(TPD p581)*.
+* **Four nos:** no anesthesia, no dam, no caries removal, no preparation *(TPD4 p623)*.
+* **Catch question:** how does a crown fit without a proximal slice? **Separators** open the contacts *(TPD4 p623)*.
+* **Catch question:** is it a replacement for the usual technique? No, a **supplement** *(TPD4 p623)*.
 
 
 #### 8. Must-Draw Diagram: Hall Technique
@@ -45925,7 +45956,7 @@ Draw **six frames**: size, fill, seat, wipe, bite, clean, with the caries still 
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Hall versus Conventional Technique (TPD p581-588)
+##### Hall versus Conventional Technique (TPD4 p623-630)
 
 | Feature | Hall | Conventional |
 | --- | --- | --- |
@@ -45935,7 +45966,7 @@ Draw **six frames**: size, fill, seat, wipe, bite, clean, with the caries still 
 | Contacts opened by | Separators | Proximal slice |
 | Crown | No trimming in the six stages | Trimmed, contoured, crimped |
 | Cement | Glass ionomer | Several; glass ionomer preferred |
-| Suits | General practitioner, special circumstances (p591) | Pediatric dentist (p591) |
+| Suits | General practitioner, special circumstances (p633) | Pediatric dentist (p633) |
 
 
 > [!IMPORTANT]
@@ -45943,19 +45974,20 @@ Draw **six frames**: size, fill, seat, wipe, bite, clean, with the caries still 
 
 
 ### High-Yield Viva Voce Pearls
-- Who is the technique named after? (Answer: Dr Norna Hall, general dental practitioner, Scotland [TPD p581].)
-- Another name? (Answer: Biological approach [TPD p581].)
-- What is not needed? (Answer: Preparation, caries removal, local anesthesia, rubber dam [TPD p581].)
-- What is mandatory before placement? (Answer: Separators [TPD p582].)
-- Name the six stages. (Answer: Size, fill, locate and seat, wipe, seat further, clean [TPD p582].)
-- Which cement? (Answer: Glass ionomer [TPD p582].)
-- How long does the child bite? (Answer: 2 to 3 minutes [TPD p582].)
-- Which size is chosen? (Answer: The smallest crown that covers all surfaces [TPD p582].)
-- Name four contraindications. (Answer: Irreversible pulpitis, pulp exposure, unrestorable crown, risk of bacterial endocarditis [TPD p582].)
-- Indication in a noncavitated Class I lesion? (Answer: Child unable to accept fissure sealant [TPD p581].)
-- Main risk? (Answer: Untreated caries may cause pulp pathology [TPD p581].)
+- Who is the technique named after? (Answer: Dr Norna Hall, general dental practitioner, Scotland [TPD4 p623].)
+- Another name? (Answer: Biological approach [TPD4 p623].)
+- What is not needed? (Answer: Preparation, caries removal, local anesthesia, rubber dam [TPD4 p623].)
+- What is mandatory before placement? (Answer: Separators [TPD4 p623].)
+- Name the six stages. (Answer: Size, fill, locate and seat, wipe, seat further, clean [TPD4 p623].)
+- Which cement? (Answer: Glass ionomer [TPD4 p623].)
+- How long does the child bite? (Answer: 2 to 3 minutes [TPD4 p623].)
+- Which size is chosen? (Answer: The smallest crown that covers all surfaces [TPD4 p623].)
+- Name four contraindications. (Answer: Irreversible pulpitis, pulp exposure, unrestorable crown, risk of bacterial endocarditis [TPD4 p623].)
+- Indication in a noncavitated Class I lesion? (Answer: Child unable to accept fissure sealant [TPD4 p623].)
+- Main risk? (Answer: Untreated caries may cause pulp pathology [TPD4 p623].)
 - Why does the caries stop? (Answer: Sealed bacteria are denied substrate [AAPD Restorative p8].)
-- Is it a substitute for the conventional technique? (Answer: No, a supplement [TPD p581].)
+- Is its success comparable? (Answer: Similar to the traditional technique; Ludwig 2014 [TPD4 p636].)
+- Is it a substitute for the conventional technique? (Answer: No, a supplement [TPD4 p623].)
 - What discomfort can it cause? (Answer: From separators and from biting the crown into place [AAPD Restorative p8].)
 
 
@@ -45966,12 +45998,12 @@ Draw **six frames**: size, fill, seat, wipe, bite, clean, with the caries still 
 **Category:** Restorative Dentistry | **Standard:** Long Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Adjacent crowns need more proximal reduction: Nash (TPD Reference, p589; TOP Reference, p330).
-- Space loss: flatten contacts with Hoe pliers and reduce the tooth more (TPD p589-590; McEvoy 1977, TOP p330).
-- Oversized crown: cut, overlap, weld. Undersized: cut and weld in 0.004 inch band (TPD p590; TOP p331).
-- Mink and Hill, 1971 (TPD p590; TOP p331).
-- Open-face crown: labial window with composite (TPD p590; TOP p331-332).
-- Four complications: ledge, tilt, poor margins, inhalation or ingestion (TPD p591; TOP p332).
+- Adjacent crowns need more proximal reduction: Nash (TPD4 Reference, p631; TOP Reference, p330).
+- Space loss: flatten contacts with Hoe pliers and reduce the tooth more (TPD4 p631-632; McEvoy 1977, TOP p330).
+- Oversized crown: cut, overlap, weld. Undersized: cut and weld in 0.004 inch band (TPD4 p632; TOP p331).
+- Mink and Hill, 1971 (TPD4 p632; TOP p331).
+- Open-face crown: labial window with composite (TPD4 p633; TOP p331-332).
+- Four complications: ledge, tilt, poor margins, inhalation or ingestion (TPD4 p633; TOP p332).
 - Swallowed crown passes in 5 to 10 days (TOP p332).
 
 > [!TIP]
@@ -45986,17 +46018,17 @@ Draw **six frames**: size, fill, seat, wipe, bite, clean, with the caries still 
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain the modifications of stainless steel crowns (*TPD questionnaire, p594; TOP self-assessment, p332*).
-* **Short Notes (5 Marks each):** (a) Complications of stainless steel crowns (*TPD p594; TOP p333*); (b) Crowns in areas of space loss; (c) Crown next to a Class II amalgam; (d) Management of an inhaled crown; (e) Open-face crown.
+* **Long Essay (15 Marks):** Explain the modifications of stainless steel crowns (*TPD4 questionnaire, p637; TOP self-assessment, p332*).
+* **Short Notes (5 Marks each):** (a) Complications of stainless steel crowns (*TPD4 p637; TOP p333*); (b) Crowns in areas of space loss; (c) Crown next to a Class II amalgam; (d) Management of an inhaled crown; (e) Open-face crown.
 * **Brief Answers (2 Marks each):** (1) Oversized crown; (2) Undersized crown; (3) Crown tilt; (4) Interproximal ledge; (5) Open contact.
 
 
 #### 2. Adjacent Crowns (Quadrant Dentistry)
 
-* **Nash:** reduce the adjacent proximal surfaces **more** than for a single crown *(TPD p589; TOP p330)*. It eases placement and approximation.
+* **Nash:** reduce the adjacent proximal surfaces **more** than for a single crown *(TPD4 p631; TOP p330)*. It eases placement and approximation.
 * Finish the occlusal reduction of **one tooth before** starting the other; if done together, both tend to be **under-reduced** *(TOP p330)*.
 
-| Question | TPD Reference (p589) | TOP Reference (p330) |
+| Question | TPD4 Reference (p631) | TOP Reference (p330) |
 | :--- | :--- | :--- |
 | **Order of work** | Finish and **cement one crown** before going to the next; if both are prepared at once, one may encroach on the other's space | Trim, contour and prepare **both for cementation together**, to adjust the interproximal space and contacts |
 | **Sequence** | - | Seat the **most distal** tooth first and go mesially |
@@ -46006,7 +46038,7 @@ Draw **six frames**: size, fill, seat, wipe, bite, clean, with the caries still 
 
 #### 3. Crown Next to a Class II Amalgam
 
-| TPD Reference (p589) | TOP Reference (p330-331, McEvoy 1985) |
+| TPD4 Reference (p631) | TOP Reference (p330-331, McEvoy 1985) |
 | :--- | :--- |
 | 1. Finish and **cement the crown first** | 1. Rubber dam; reduce the tooth and **adapt** the crown, not cemented |
 | 2. Clean excess cement | 2. Matrix band and wedges; insert and carve amalgam |
@@ -46019,10 +46051,10 @@ Draw **six frames**: size, fill, seat, wipe, bite, clean, with the caries still 
 
 #### 4. Crowns with Arch Length Loss
 
-* **Cause:** long-standing caries lets primary teeth shift into the contact area *(TPD p589; TOP p330)*.
+* **Cause:** long-standing caries lets primary teeth shift into the contact area *(TPD4 p631; TOP p330)*.
 * **Problem:** a crown that fits **buccolingually** is too wide mesiodistally; one that fits the space is too small in circumference *(TOP p330)*.
 
-### TPD Reference, p589-590
+### TPD4 Reference, p631-632
 
 * Reduce the teeth **further** and **flatten the contacts** of the crowns with **Hoe pliers**.
 * **Myers:** more than usual reduction, so that the crown fits the available mesiodistal space.
@@ -46038,28 +46070,50 @@ Draw **six frames**: size, fill, seat, wipe, bite, clean, with the caries still 
 
 #### 5. Wrong Size: Mink and Hill (1971)
 
-*(TPD Reference, p590; TOP Reference, p331)*
+*(TPD4 Reference, p632; TOP Reference, p331)*
 
 | Problem | Method |
 | :--- | :--- |
 | **Crown too large** (small tooth, often after space loss) | Cut up the **buccal** surface to the occlusal surface; **overlap** the edges; try in and mark the overlap; **spot weld**; polish with rubber wheel and fine abrasives |
 | **Crown too small** (large tooth) | Cut, separate the edges and weld a piece of **0.004 inch** orthodontic band across; contour; **solder** to fill microscopic gaps; polish |
 
+### Step Lists in TPD4 (p632, Flowcharts Read from Page Image)
+
+| Step | Oversized crown | Undersized crown |
+| :--- | :--- | :--- |
+| 1 | Try the crown on the tooth | Check the crown on the tooth |
+| 2 | Cut from the gingival to the occlusal surface, **buccally or lingually** | Cut a **V-shaped groove**, buccal or lingual |
+| 3 | **Pinch** the crown together | Try for fit |
+| 4 | Try again: crown margins should approximate the gingival margins | **Spot-weld** a strip of orthodontic band over the V |
+| 5 | Reposition the cut edges and **spot-weld** | Retry |
+| 6 | Polish the soldered areas | **Solder**, adapt, contour and crimp |
+| 7 | Check marginal adaptation, contour, crimp, cement | Polish the soldered area and cement |
+
+* The 0.004 inch size of the band is from TOP *(p331)*; TPD4 says only "orthodontic band material".
+
 
 #### 6. Other Modifications
 
 | Modification | Method | Source |
 | :--- | :--- | :--- |
-| **Deep subgingival or proximal caries** | (a) Pulp treatment, restore with **amalgam** as a substitute for tooth, slice and crown over it; (b) **unfestooned Rocky Mountain** crown, deep enough to cover; (c) **solder an extension** interproximally | TOP p331; extension also drawn in TPD p590 |
+| **Deep subgingival or proximal caries** | (a) Pulp treatment, restore with **amalgam** as a substitute for tooth, slice and crown over it; (b) **unfestooned Rocky Mountain** crown, deep enough to cover; (c) **solder an extension** interproximally | TOP p331; steps in TPD4 p633, below |
 | **Open contact** (except the primate space) | Causes food packing, plaque and gingivitis. Use a **larger crown**, exaggerate the contour with No. 112 pliers, or add **solder** | TOP p331 |
-| **Open-face crown** | Labial metal cut away, window filled with composite. **Hartman** | TPD p590 |
+| **Open-face crown** | Labial metal cut away, window filled with composite. **Hartmann** (1983) | TPD4 p633 |
 | | Better esthetics, and tooth can be **pulp tested**. Marginal discrepancy raises plaque and gingivitis. **Croll 1998** | TOP p331-332 |
-| **Bruxism** | Increase the **occlusal thickness** of the crown: **Croll** | TPD p590 |
+| **Bruxism** | Increase the **occlusal thickness** of the crown to compensate for wear: **Croll** (1982) | TPD4 p633 |
+| **Lower molar with a small mesiodistal width** | Use an **upper molar crown** | TPD4 p633 |
+
+### Crown Extension for a Deep Proximal Lesion (TPD4 p633, Flowchart Read from Page Image)
+
+1. Prepare the crown for the tooth.
+2. Cut a piece of **orthodontic band** conforming to the lesion.
+3. **Spot-weld** the piece to the crown; check adaptation and extent.
+4. **Solder** and polish the area; cement the crown.
 
 
 #### 7. Complications
 
-*(TPD Reference, p591; TOP Reference, p332)*
+*(TPD4 Reference, p633; TOP Reference, p332)*
 
 | Complication | Cause | Effect | Prevention or treatment |
 | :--- | :--- | :--- | :--- |
@@ -46071,7 +46125,7 @@ Draw **six frames**: size, fill, seat, wipe, bite, clean, with the caries still 
 
 #### 8. Inhaled or Swallowed Crown: What to Do
 
-1. **Hold the child upside down** as soon as possible and try to remove the crown *(TPD p591; TOP p332)*.
+1. **Hold the child upside down** as soon as possible and try to remove the crown *(TPD4 p633; TOP p332)*.
 2. If this fails, refer at once for a **chest radiograph** *(both)*.
 3. **Crown in bronchus or lung:** medical consultation, probably removal by **bronchoscopy** *(TOP p332)*.
 4. **Not in the chest:** it was swallowed. It usually passes through the alimentary tract in **5 to 10 days** *(TOP p332)*.
@@ -46082,7 +46136,7 @@ Draw **six frames**: size, fill, seat, wipe, bite, clean, with the caries still 
 
 #### 9. High-Yield Viva Pearls & Rapid Review
 
-* **Names:** Nash (adjacent), McEvoy (space loss, amalgam), Mink and Hill (size), Hartman (open face), Croll (thick occlusal surface).
+* **Names:** Nash (adjacent), McEvoy (space loss, amalgam), Mink and Hill (size), Hartmann (open face), Croll (thick occlusal surface).
 * **Catch question:** which contact may stay open? The **primate space** *(TOP p331)*.
 * **Catch question:** what does the open-face crown allow besides beauty? **Pulp testing** *(TOP p332)*.
 
@@ -46094,7 +46148,7 @@ Draw an **oversized crown** cut and overlapped, an **undersized crown** with a w
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Oversized versus Undersized Crown (TPD p590; TOP p331)
+##### Oversized versus Undersized Crown (TPD4 p632; TOP p331)
 
 | Feature | Oversized crown | Undersized crown |
 | --- | --- | --- |
@@ -46119,24 +46173,26 @@ Draw an **oversized crown** cut and overlapped, an **undersized crown** with a w
 
 
 ### High-Yield Viva Voce Pearls
-- Who described adjacent crowns? (Answer: Nash [TPD p589; TOP p330].)
-- What changes when two adjacent teeth are crowned? (Answer: More proximal reduction [TPD p589; TOP p330].)
-- Are adjacent crowns cemented together? (Answer: One at a time [TPD p589]; both prepared for cementation together [TOP p330].)
+- Who described adjacent crowns? (Answer: Nash [TPD4 p631; TOP p330].)
+- What changes when two adjacent teeth are crowned? (Answer: More proximal reduction [TPD4 p631; TOP p330].)
+- Are adjacent crowns cemented together? (Answer: One at a time [TPD4 p631]; both prepared for cementation together [TOP p330].)
 - Which tooth is seated first in a quadrant? (Answer: The most distal [TOP p330].)
 - How is a crown narrowed mesiodistally in space loss? (Answer: Marginal ridges squeezed with Howe utility pliers [TOP p330].)
 - Who described crowns in space loss? (Answer: McEvoy, 1977 [TOP p330].)
-- How is an oversized crown reduced? (Answer: Cut, overlapped and spot welded [TPD p590; TOP p331].)
+- How is an oversized crown reduced? (Answer: Cut, overlapped and spot welded [TPD4 p632; TOP p331].)
 - How is an undersized crown enlarged? (Answer: Cut and a 0.004 inch band piece welded in [TOP p331].)
 - Who gave these modifications? (Answer: Mink and Hill, 1971 [TOP p331].)
-- What is an open-face crown? (Answer: Labial metal cut away and window restored with composite [TPD p590].)
+- What is an open-face crown? (Answer: Labial metal cut away and window restored with composite [TPD4 p633].)
+- Lower molar with little mesiodistal width: which crown? (Answer: An upper molar crown [TPD4 p633].)
+- How is a crown extended for a deep proximal lesion? (Answer: Orthodontic band piece spot-welded, soldered and polished, then cemented [TPD4 p633].)
 - Two advantages of it? (Answer: Esthetics and access for pulp testing [TOP p332].)
 - How is deep subgingival caries managed? (Answer: Amalgam core, untrimmed Rocky Mountain crown, or soldered extension [TOP p331].)
 - Effects of an open contact? (Answer: Food packing, plaque and gingivitis [TOP p331].)
-- List the complications. (Answer: Interproximal ledge, crown tilt, poor margins, inhalation or ingestion [TPD p591].)
-- Cause of crown tilt? (Answer: Loss of a buccal or lingual wall [TPD p591; TOP p332].)
+- List the complications. (Answer: Interproximal ledge, crown tilt, poor margins, inhalation or ingestion [TPD4 p633].)
+- Cause of crown tilt? (Answer: Loss of a buccal or lingual wall [TPD4 p633; TOP p332].)
 - How is tilt prevented? (Answer: Core restoration before crowning [TOP p332].)
-- First step if a crown is inhaled? (Answer: Hold the child upside down and try to remove it [TPD p591; TOP p332].)
-- Next step? (Answer: Immediate chest radiograph [TPD p591].)
+- First step if a crown is inhaled? (Answer: Hold the child upside down and try to remove it [TPD4 p633; TOP p332].)
+- Next step? (Answer: Immediate chest radiograph [TPD4 p633].)
 - How long does a swallowed crown take to pass? (Answer: 5 to 10 days [TOP p332].)
 
 
@@ -82155,7 +82211,7 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Materials: high copper above 12%, creep 0.05-0.09%, condense in 4 min, mercury 50 micrograms per cubic metre; composite Bowen 1962, etch 37%, 20-30 micrometres, 400-500 nm, 1-2 mm layers; Ca(OH)2 pH 12.5-12.8, Hermann; GIC Wilson and Kent 1969, 1.5:1 and 3:1, 10% polyacrylic 10 s, 10 ppm fluoride; zirconomer, the white amalgam (TPD4 p592-607; TOP p299-313).
 - Minimal intervention: control, remineralize, minimal surgery, repair; Knight and Hunt 1984, Mount and Hume 1997, 3 sites and sizes 0-4; tunnel 2-2.5 mm below ridge, slot in deciduous teeth, proximal approach radiopaque; laminate etch 15 s; partial excavation 80% vs stepwise 56% (TPD4 p609-613; TOP p313-320; AAPD Restorative p2-3).
 - ART: hand instruments alone plus adhesive material; Zimbabwe and Thailand, WHO 1994; eye to tooth 30-35 cm, assistant 10-15 cm higher; liquid on a wet pellet conditions; finger press; no biting for half an hour; life two years, one surface only (TPD4 p614-619; TOP p314-315).
-- Stainless steel crowns: 1947 Rocky Mountain, Humphrey 1950, Mink and Bennett; 18-8 steel, Inconel 600; occlusal 1.0-1.5 mm (TPD) or 1.5-2.0 mm (TOP), taper 2-5 or 10 degrees, feather edge; cut 1 mm below scratch line; pliers 114 contour, 417 crimp; two-thirds cement; Hall: separators, GIC, 2-3 min bite (TPD p579-592; TOP p321-332).
+- Stainless steel crowns: 1947 Rocky Mountain, Humphrey 1950, Mink and Bennett; 18-8 steel, Inconel 600; occlusal 1.0-1.5 mm (TPD4) or 1.5-2.0 mm (TOP), taper 2-5 or 10 degrees, feather edge; cut 1 mm below scratch line; pliers 114 contour, 417 crimp; two-thirds cement; Hall: separators, GIC, 2-3 min bite (TPD4 p621-636; TOP p321-332).
 - Anterior crowns: open face for maxillary canines, facial 1 mm and lingual 0.5 mm; Cheng 1987; polycarbonate 0.5 mm labiolingual, 1-2 mm incisal, not in bruxism; strip crown etch 1 min, bond 15 s, cure 1 min, vent holes, 80% at 3 years; Artglass 55+20=75% filler; zirconia 1.5-2 mm, 93/85/76% (TPD p596-604; TOP p321; AAPD Restorative p8-9).
 - Primary canals: roots complete 16-20 months after eruption; no clear canal entrances; incisor chamber fan-shaped, no apical constriction; mandibular central has a constriction, lateral none; canine longest, curves distally; molar horn 2 mm from surface; horns 3, one per cusp, 4, 5 (TPD4 p651-656).
 - Pulp and periapex: primary pulp lives 8.3 years (1, 3, 3-6), foramen 0.4 and 0.3 mm, pressure 10 mm Hg, zone of Weil cell free; lingering or spontaneous pain = irreversible; pink tooth; condensing osteitis is radiopaque; mobility 0.2, 1, 2 mm; light red blood = coronal pulp only (TPD4 p657-663; TOP p336-339).
@@ -82741,22 +82797,23 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Definition** | Prefabricated crown forms, adapted to individual teeth, cemented with a biocompatible luting agent | TPD p579 |
-| **Origin** | Rocky Mountain 1947; Humphrey 1950 | TPD p579; TOP p321 |
-| **By trimming** | Untrimmed, pretrimmed, precontoured | TPD p580 |
-| **18-8 steel** | Iron 67, chromium 17 to 19, nickel 10 to 13, minor 4 percent | TPD p581; TOP p323 |
-| **Contraindications** | Near exfoliation, over half the root gone, mobile, unrestorable, nickel allergy | TPD p580 |
+| **Definition** | Prefabricated crown forms, adapted to individual teeth, cemented with a biocompatible luting agent | TPD4 p621 |
+| **Origin** | Rocky Mountain 1947; Humphrey 1950 | TPD4 p621; TOP p321 |
+| **By trimming** | Untrimmed, pretrimmed, precontoured | TPD4 p622 |
+| **18-8 steel** | Iron 67, chromium 17 to 19, nickel 10 to 13, minor 4 percent | TPD4 p623; TOP p323 |
+| **Contraindications** | Near exfoliation, over half the root gone, mobile, unrestorable, nickel allergy | TPD4 p622 |
 | **Bite opening** | Less than 2 mm | TOP p324 |
-| **Occlusal reduction** | 1.0 to 1.5 mm; 1.5 to 2.0 mm | TPD p582; TOP p326 |
-| **Proximal taper** | 2 to 5 degrees; 10 degrees | TPD p582; TOP p326 |
-| **Margin** | Cut 1 mm below the scratch line; 1 mm buccal, 0.5 mm lingual | TPD p586 |
-| **Gingival shapes** | Second molar smile; first molar buccal stretched S; proximal frown | TPD p586 |
-| **Pliers** | 114 contour, 417 crimp, 112 contact | TPD p587; TOP p328 |
-| **Cement** | Two-thirds full; glass ionomer (TPD), polycarboxylate (TOP) | TPD p588, p591; TOP p330 |
-| **Hall** | Separators, no cutting, glass ionomer, bite 2 to 3 minutes | TPD p581-582 |
+| **Occlusal reduction** | 1.0 to 1.5 mm; 1.5 to 2.0 mm | TPD4 p626; TOP p326 |
+| **Proximal taper** | 2 to 5 degrees; 10 degrees | TPD4 p626; TOP p326 |
+| **Margin** | Cut 1 mm below the scratch line; 1 mm buccal, 0.5 mm lingual | TPD4 p628 |
+| **Gingival shapes** | Second molar smile; first molar buccal stretched S; proximal frown | TPD4 p628 |
+| **Pliers** | 114 contour, 417 crimp, 112 contact | TPD4 p629; TOP p328 |
+| **Cement** | Two-thirds full; glass ionomer (TPD4), polycarboxylate (TOP) | TPD4 p630, p633; TOP p330 |
+| **Hall** | Separators, no cutting, glass ionomer, bite 2 to 3 minutes | TPD4 p623 |
 | **Wrong size** | Overlap and weld; or add 0.004 inch band | TOP p331 |
 | **Swallowed crown** | Chest radiograph; passes in 5 to 10 days | TOP p332 |
 | **5-year failure** | Amalgam 26 percent, metal crown 7 percent | AAPD Restorative p6 |
+| **Studies** | Ludwig 2014: Hall equals traditional; Yilmaz 2011: repair with cermet glass ionomer; Einwag 1996: crowns outlast amalgam | TPD4 p636 |
 
 
 #### 29. Master Matrix: Anterior Crowns (Chapter 49)
