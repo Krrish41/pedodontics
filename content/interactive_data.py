@@ -2781,16 +2781,16 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch34_arch_width": {
-        "title": "Arch Width Index Explorer (TPD p408-409)",
+        "title": "Arch Width Index Explorer (TPD4 p436-437)",
         "types": [
             {"name": "Pont premolar", "badge": "SI x 100 / 80", "hemodynamics": "Distal Pits", "summary": "Upper first premolar width."},
-            {"name": "Pont molar", "badge": "SI x 100 / 64", "hemodynamics": "Mesial Pits", "summary": "Printed 84 in TPD; 64 is correct (OAS p196)."},
+            {"name": "Pont molar", "badge": "SI x 100 / 64", "hemodynamics": "Mesial Pits", "summary": "The 3rd edition misprinted 84 (TPD p409)."},
             {"name": "Linder Harth", "badge": "85 and 64", "hemodynamics": "New Formula", "summary": "Premolar 85, molar 64."},
             {"name": "Korkhaus", "badge": "Orthometer", "hemodynamics": "Perpendicular", "summary": "More than ideal: proclined incisors."}
         ]
     },
     "ortho_ch34_carey_howe": {
-        "title": "Discrepancy Explorer (TPD p410-411)",
+        "title": "Discrepancy Explorer (TPD4 p438-439)",
         "types": [
             {"name": "0 to 2.5 mm", "badge": "Strip", "hemodynamics": "No Extraction", "summary": "Proximal stripping."},
             {"name": "2.5 to 5 mm", "badge": "Second Premolars", "hemodynamics": "Extraction", "summary": "Extract second premolars."},
@@ -2800,7 +2800,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch34_tooth_size": {
-        "title": "Tooth Size Ratio Explorer (TPD p411-412)",
+        "title": "Tooth Size Ratio Explorer (TPD4 p439-440)",
         "types": [
             {"name": "Overall ratio", "badge": "91.3", "hemodynamics": "12 Teeth", "summary": "Lower 12 over upper 12."},
             {"name": "Anterior ratio", "badge": "77.2", "hemodynamics": "6 Teeth", "summary": "Lower 6 over upper 6."},
@@ -2809,16 +2809,17 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch34_mixed_dentition": {
-        "title": "Mixed Dentition Method Explorer (TPD p412-416)",
+        "title": "Mixed Dentition Method Explorer (TPD4 p440-444)",
         "types": [
             {"name": "Huckaba", "badge": "Y1 = X1 x Y2 / X2", "hemodynamics": "Cast and Film", "summary": "Corrects enlargement."},
             {"name": "Hixon and Oldfather", "badge": "Chart", "hemodynamics": "Paralleling Film", "summary": "Incisors plus premolars of one side."},
             {"name": "Nance Carey", "badge": "IOPA", "hemodynamics": "Brass Wire", "summary": "Every tooth measured."},
-            {"name": "Tanaka-Johnston", "badge": "10.5 and 11.0", "hemodynamics": "No Chart", "summary": "Half the lower incisor sum plus a constant."}
+            {"name": "Tanaka-Johnston", "badge": "10.5 and 11.0", "hemodynamics": "No Chart", "summary": "Half the lower incisor sum plus a constant."},
+            {"name": "Boston University", "badge": "C + 2 x D", "hemodynamics": "Primary Dentition", "summary": "Primary lower canine plus twice the first molar (Gianelly)."}
         ]
     },
     "ortho_ch34_moyers": {
-        "title": "Moyer's Chart Explorer, 75 Percent Level (TPD p414)",
+        "title": "Moyer's Chart Explorer, 75 Percent Level (TPD4 p442)",
         "types": [
             {"name": "Boy, 22.0 mm", "badge": "21.4 Lower", "hemodynamics": "21.5 Upper", "summary": "Per quadrant."},
             {"name": "Boy, 23.0 mm", "badge": "21.9 Lower", "hemodynamics": "22.0 Upper", "summary": "Per quadrant."},
@@ -2827,7 +2828,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch34_total_space": {
-        "title": "Total Space Area Explorer (TPD p413, p415)",
+        "title": "Total Space Area Explorer (TPD4 p441, p443)",
         "types": [
             {"name": "Anterior", "badge": "TMIA x 0.8", "hemodynamics": "Incisors, Canines", "summary": "Also lip, chin and Z angle."},
             {"name": "Middle", "badge": "Curve", "hemodynamics": "Premolars, First Molar", "summary": "Level the curve of occlusion."},
@@ -6224,14 +6225,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Brass Wire on a Cast",
         "clue": "A soft brass wire is laid on a cast from the first molar of one side to the other, along the premolar contacts.",
         "diagnosis": "Measurement of arch perimeter (Carey's analysis on the lower cast).",
-        "viva_pearl": "2.5 to 5 mm short: extract second premolars (TPD p410)."
+        "viva_pearl": "2.5 to 5 mm short: extract second premolars (TPD4 p438)."
     },
     {
         "id": "spot_ch34_probability_chart",
         "title": "Chart with Probability Levels",
         "clue": "A chart lists the width of four lower incisors on top and levels from 95 to 5 percent at the side.",
         "diagnosis": "Moyer's probability chart.",
-        "viva_pearl": "Read at 75 percent, to stay on the safe side (TPD p414)."
+        "viva_pearl": "Read at 75 percent, to stay on the safe side (TPD4 p442)."
     },
     {
         "id": "spot_ch33_twin_block",
@@ -8569,15 +8570,15 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch34_pont_linder",
-        "title": "Pont versus Linder Harth (TPD p409)",
+        "title": "Pont versus Linder Harth (TPD4 p437)",
         "table": [
             ["Premolar divisor", "Pont: 80", "Linder Harth: 85"],
-            ["Molar divisor", "Pont: 64 (printed 84)", "Linder Harth: 64"]
+            ["Molar divisor", "Pont: 64", "Linder Harth: 64"]
         ]
     },
     {
         "id": "comp_ch34_carey_howe",
-        "title": "Carey versus Ashley Howe (TPD p410-412)",
+        "title": "Carey versus Ashley Howe (TPD4 p438-440)",
         "table": [
             ["Blames", "Carey: arch length", "Howe: arch width"],
             ["Cut-offs", "Carey: 2.5 and 5 mm", "Howe: 37 and 44 percent"]
@@ -8585,7 +8586,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch34_moyers_tanaka",
-        "title": "Moyer's versus Tanaka-Johnston (TPD p413-416)",
+        "title": "Moyer's versus Tanaka-Johnston (TPD4 p441-444)",
         "table": [
             ["Prediction", "Moyer's: chart at 75 percent", "Tanaka-Johnston: add 10.5 or 11.0"],
             ["Sex", "Moyer's: separate tables", "Tanaka-Johnston: one formula"]

@@ -987,17 +987,18 @@ CHAPTERS = [
                 "title": "41. Master Matrix: Model Analysis (Chapter 34)",
                 "content": """| Analysis | Formula or rule | Source |
 | :--- | :--- | :--- |
-| **Pont** | SI x 100 / 80 (premolar); SI x 100 / 64 (molar, printed 84) | TPD p409; OAS p196 |
-| **Linder Harth** | SI x 100 / 85; SI x 100 / 64 | TPD p409 |
-| **Korkhaus** | Linder Harth formula plus anterior perpendicular; Orthometer | TPD p409 |
-| **Carey (lower), arch perimeter (upper)** | 2.5 and 5 mm: strip, second premolars, first premolars | TPD p410 |
-| **Ashley Howe** | PMBAW / TTM x 100; under 37 extract, 44 ideal | TPD p411-412 |
-| **Bolton** | Overall 91.3; anterior 77.2 | TPD p411 |
-| **Peck and Peck** | MD / LL x 100; central 88 to 92, lateral 90 to 95 | TPD p412 |
-| **Huckaba** | Y1 = X1 x Y2 / X2 | TPD p413 |
-| **Tanaka-Johnston** | Half the lower incisors + 10.5 or 11.0 | TPD p416 |
-| **Moyers** | Lower incisors, chart at 75 percent | TPD p413-414 |
-| **Total space** | Anterior, middle, posterior; TMIA x 0.8; 3 mm a year | TPD p413-415 |"""
+| **Pont** | SI x 100 / 80 (premolar); SI x 100 / 64 (molar) | TPD4 p437 |
+| **Linder Harth** | SI x 100 / 85; SI x 100 / 64 | TPD4 p437 |
+| **Korkhaus** | Linder Harth formula plus anterior perpendicular; Orthometer | TPD4 p437 |
+| **Carey (lower), arch perimeter (upper)** | 2.5 and 5 mm: strip, second premolars, first premolars | TPD4 p438 |
+| **Ashley Howe** | PMBAW / TTM x 100; under 37 extract, 44 ideal | TPD4 p439-440 |
+| **Bolton** | Overall 91.3; anterior 77.2 | TPD4 p439 |
+| **Peck and Peck** | MD / LL x 100; central 88 to 92, lateral 90 to 95 | TPD4 p440 |
+| **Huckaba** | Y1 = X1 x Y2 / X2 | TPD4 p441 |
+| **Tanaka-Johnston** | Half the lower incisors + 10.5 or 11.0 | TPD4 p444 |
+| **Boston University** | Primary dentition: lower canine + 2 x first molar (Gianelly) | TPD4 p444 |
+| **Moyers** | Lower incisors, chart at 75 percent | TPD4 p441-442 |
+| **Total space** | Anterior, middle, posterior; TMIA x 0.8; 3 mm a year | TPD4 p441-443 |"""
             },
             {
                 "title": "42. Master Matrix: Removable Orthodontic Appliances (Chapter 37)",
