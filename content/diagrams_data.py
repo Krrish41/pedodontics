@@ -4563,7 +4563,7 @@ _S31 = {"S": (-10, 4, "end"), "N": (-8, -8, "end"), "Po": (-2, -10, "middle"), "
 
 
 def _svg_ch31_cephalostat():
-    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="LATERAL CEPHALOSTAT SET-UP (TPD p371)")]
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="LATERAL CEPHALOSTAT SET-UP (TPD4 p399)")]
     p.append(_panel(20, 48, 480, 356, "SEEN FROM IN FRONT", "#38bdf8"))
     p.append(_box(36, 178, 92, 62, "#fbbf24", [("X-ray", "#fde68a", True), ("source", "#fde68a", True)], 16))
     p.append('<path d="M250 170 Q250 104 306 104 Q362 104 362 170 L360 236 Q350 296 306 306 Q262 296 252 236 Z" fill="#13223e" stroke="#e0a98f" stroke-width="2.5"/>'
@@ -4579,7 +4579,7 @@ def _svg_ch31_cephalostat():
 
 
 def _svg_ch31_landmarks():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LATERAL LANDMARKS AND PLANES (TPD p372-375)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LATERAL LANDMARKS AND PLANES (TPD4 p400-403)")]
     p.append(_panel(20, 46, 480, 430, "SCHEMATIC TRACING, NOT TO SCALE", "#38bdf8") + '<g transform="translate(66,66) scale(0.96)">')
     p.append(_ceph31())
     p.append(_cl31("S", "N", "#a78bfa", 0.2, 0.15) + _cl31("Po", "Or", "#34d399", 0.18, 0.3) + _cl31("PNS", "ANS", "#38bdf8", 0.3, 0.2) + _cl31("Go", "Me", "#f43f5e", 0.25, 0.25) + _cl31("Ba", "N", "#94a3b8", 0, 0, True))
@@ -4603,7 +4603,7 @@ def _ceph31_points(names):
 
 
 def _svg_ch31_downs():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="DOWNS ANALYSIS (TPD p376-379)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="DOWNS ANALYSIS (TPD4 p403-406)")]
     p.append(_panel(20, 46, 480, 430, "LINES FOR THE FIVE SKELETAL ANGLES", "#38bdf8") + '<g transform="translate(66,66) scale(0.96)">')
     p.append(_ceph31())
     p.append(_cl31("Po", "Or", "#34d399", 0.18, 0.3) + _cl31("N", "Pog", "#f8fafc", 0, 0.06) + _cl31("N", "A", "#38bdf8") + _cl31("A", "Pog", "#38bdf8") + _cl31("Go", "Me", "#f43f5e", 0.25, 0.25) + _cl31("S", "Gn", "#fbbf24", 0, 0.03, True) + _cl31("A", "B", "#f472b6", 0.1, 0.1, True))
@@ -4617,7 +4617,7 @@ def _svg_ch31_downs():
 
 
 def _svg_ch31_steiner():
-    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="STEINER, TWEED AND WITS (TPD p379-382)")]
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="STEINER, TWEED AND WITS (TPD4 p406-410)")]
     p.append(_panel(20, 48, 256, 396, "STEINER AT NASION", "#38bdf8") + _panel(286, 48, 262, 396, "TWEED TRIANGLE", "#fbbf24") + _panel(558, 48, 242, 396, "WITS APPRAISAL", "#34d399"))
     p.append('<path d="M58 128 L216 104" stroke="#a78bfa" stroke-width="3"/><path d="M216 104 L212 226" stroke="#38bdf8" stroke-width="3"/><path d="M216 104 L184 306" stroke="#f43f5e" stroke-width="3"/>')
     for x, y, n, dx, dy in ((58, 128, "S", -8, -12), (216, 104, "N", 14, -4), (212, 226, "A", 18, 6), (184, 306, "B", 16, 8)):
@@ -13986,24 +13986,24 @@ FLASHCARDS = {
         {"q": "Retention?", "a": "Bonded multistranded wire (TOP p428)."}
     ],
     "ortho_ch31_cephalometric_technique": [
-        {"q": "Pioneer of cephalometrics?", "a": "B Holly Broadbent (TPD p383)."},
-        {"q": "First cephalometer?", "a": "TW Todd (TPD p383)."},
-        {"q": "Plane parallel to the floor?", "a": "Frankfort horizontal (TPD p371)."}
+        {"q": "Pioneer of cephalometrics?", "a": "B Holly Broadbent (TPD4 p410)."},
+        {"q": "First cephalometer?", "a": "TW Todd (TPD4 p410)."},
+        {"q": "Plane parallel to the floor?", "a": "Frankfort horizontal (TPD4 p399)."}
     ],
     "ortho_ch31_landmarks_planes": [
-        {"q": "Point A?", "a": "Subspinale (TPD p372)."},
-        {"q": "Frankfort plane points?", "a": "Porion and orbitale (TPD p375)."},
-        {"q": "Facial axis?", "a": "Pt point to gnathion (TPD p375)."}
+        {"q": "Point A?", "a": "Subspinale (TPD4 p400)."},
+        {"q": "Frankfort plane points?", "a": "Porion and orbitale (TPD4 p403)."},
+        {"q": "Facial axis?", "a": "Pt point to gnathion (TPD4 p403)."}
     ],
     "ortho_ch31_downs_analysis": [
-        {"q": "Downs sample?", "a": "20 Caucasians, 12 to 17 years (TPD p376)."},
-        {"q": "Mean facial angle?", "a": "87.8 degrees (TPD p376)."},
-        {"q": "Mean interincisal angle?", "a": "135.4 degrees (TPD p378)."}
+        {"q": "Downs sample?", "a": "20 Caucasians, 12 to 17 years (TPD4 p403)."},
+        {"q": "Mean facial angle?", "a": "87.8 degrees (TPD4 p403)."},
+        {"q": "Mean interincisal angle?", "a": "135.4 degrees (TPD4 p405)."}
     ],
     "ortho_ch31_steiner_tweed_wits": [
-        {"q": "SNA, SNB, ANB?", "a": "82, 80 and 2 degrees (TPD p379)."},
-        {"q": "Tweed angles?", "a": "FMA 25, IMPA 90, FMIA 65 (TPD p381)."},
-        {"q": "Wits in Class II?", "a": "BO behind AO (TPD p382)."}
+        {"q": "SNA, SNB, ANB?", "a": "82, 80 and 2 degrees (TPD4 p406)."},
+        {"q": "Tweed angles?", "a": "FMA 25, IMPA 90, FMIA 65 (TPD4 p409)."},
+        {"q": "Wits in Class II?", "a": "BO behind AO (TPD4 p410)."}
     ],
     "ortho_ch36_serial_extraction_basis": [
         {"q": "Who coined serial extraction?", "a": "Kjellgren, 1929 (TPD4 p484)."},

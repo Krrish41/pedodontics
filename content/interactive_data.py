@@ -2978,7 +2978,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch31_cephalometric_technique": {
-        "title": "Cephalometrics History Explorer (TPD p371)",
+        "title": "Cephalometrics History Explorer (TPD4 p399)",
         "types": [
             {"name": "Simon", "badge": "1922", "hemodynamics": "Photographic Technique", "summary": "Evaluated facial morphology."},
             {"name": "Rancini and Carrera", "badge": "1926", "hemodynamics": "Lateral Skull View", "summary": "First lateral view of the skull."},
@@ -2987,7 +2987,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch31_landmarks_planes": {
-        "title": "Reference Plane Explorer (TPD p372, p375)",
+        "title": "Reference Plane Explorer (TPD4 p403)",
         "types": [
             {"name": "Frankfort", "badge": "Po-Or", "hemodynamics": "Horizontal", "summary": "Parallel to the floor during exposure."},
             {"name": "SN", "badge": "S-N", "hemodynamics": "Cranial Base", "summary": "Sella to nasion."},
@@ -2997,7 +2997,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch31_downs_analysis": {
-        "title": "Downs Skeletal Angle Explorer (TPD p376-377)",
+        "title": "Downs Skeletal Angle Explorer (TPD4 p403-405)",
         "types": [
             {"name": "Facial angle", "badge": "87.8", "hemodynamics": "82 to 95", "summary": "Increased in Class III, decreased in Class II."},
             {"name": "Convexity", "badge": "0", "hemodynamics": "-8.5 to 10", "summary": "Positive means a convex profile."},
@@ -3007,7 +3007,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch31_steiner_tweed_wits": {
-        "title": "Steiner and Tweed Value Explorer (TPD p379-381)",
+        "title": "Steiner and Tweed Value Explorer (TPD4 p406-409)",
         "types": [
             {"name": "SNA", "badge": "82", "hemodynamics": "Maxilla", "summary": "Larger: prognathic maxilla."},
             {"name": "SNB", "badge": "80", "hemodynamics": "Mandible", "summary": "Larger: prognathic mandible."},
@@ -6296,14 +6296,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Positive Angle at Point A",
         "clue": "On a lateral tracing, N-A and A-Pog meet at a positive angle of 14 degrees.",
         "diagnosis": "Convex skeletal profile with a prominent maxilla.",
-        "viva_pearl": "Normal is 0, range -8.5 to 10 degrees (TPD p376)."
+        "viva_pearl": "Normal is 0, range -8.5 to 10 degrees (TPD4 p404)."
     },
     {
         "id": "spot_ch31_tear_drop",
         "title": "Tear Drop behind the Maxilla",
         "clue": "A tear drop shaped shadow lies between the pterygoid plate and the maxilla on a lateral film.",
         "diagnosis": "Pterygomaxillary fissure (Ptm).",
-        "viva_pearl": "The Pt point is on its posterior wall (TPD p372)."
+        "viva_pearl": "The Pt point is on its posterior wall (TPD4 p400)."
     },
     {
         "id": "spot_ch36_ditching",
@@ -8664,7 +8664,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch31_downs_steiner",
-        "title": "Downs versus Steiner (TPD p376-381)",
+        "title": "Downs versus Steiner (TPD4 p403-408)",
         "table": [
             ["Main plane", "Downs: Frankfort horizontal", "Steiner: sella-nasion"],
             ["Mandibular plane angle", "Downs: 21.9 degrees", "Steiner: 32 degrees"],
@@ -8673,7 +8673,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch31_sna_snb",
-        "title": "SNA versus SNB (TPD p379)",
+        "title": "SNA versus SNB (TPD4 p406)",
         "table": [
             ["Jaw", "SNA: maxilla", "SNB: mandible"],
             ["Mean", "SNA: 82 degrees", "SNB: 80 degrees"]

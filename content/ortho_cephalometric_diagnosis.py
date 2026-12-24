@@ -2,7 +2,8 @@
 """
 Pedodontics Pro - Section 7: Pediatric Orthodontics
 Chapter 31: Cephalometric Diagnosis
-Source: TPD Reference Ch 31 (PDF p371-383). TOP Reference has no cephalometric chapter.
+Source: TPD4 Reference Ch 31 (PDF p399-410), read in full; the 3rd edition (TPD Reference, PDF p371-383) has the same
+clinical content. TOP Reference has no cephalometric chapter.
 
 Essay topics:
 1. Cephalometrics: History, Technique and Methods of Analysis
@@ -19,29 +20,29 @@ CHAPTERS = [
         "category": "Habits and Space Management",
         "reading_time": "7 min read",
         "key_points": [
-            "Primary aim: to assess the dental, skeletal and facial relationships as seen on a radiograph (TPD Reference, p371).",
-            "B Holly Broadbent (1931) is the pioneer; TW Todd developed the first cephalometer at Western Reserve University (TPD p371, p383).",
-            "The Frankfort horizontal plane is kept parallel to the floor (TPD p371).",
-            "The beam is at the level of the ear rods and perpendicular to the film; the cassette is as close to the patient as possible (TPD p371).",
-            "Two valid groups of analysis: landmark-based techniques and boundary outline techniques (TPD p376, p383).",
-            "Its main limitation is error in identifying and recording structures (TPD p376)."
+            "Primary aim: to assess the dental, skeletal and facial relationships as seen on a radiograph (TPD4 Reference, p399).",
+            "B Holly Broadbent (1931) is the pioneer; TW Todd developed the first cephalometer at Western Reserve University (TPD4 p399, p410).",
+            "The Frankfort horizontal plane is kept parallel to the floor (TPD4 p399).",
+            "The beam is at the level of the ear rods and perpendicular to the film; the cassette is as close to the patient as possible (TPD4 p399).",
+            "Two valid groups of analysis: landmark-based techniques and boundary outline techniques (TPD4 p403, p410).",
+            "Its main limitation is error in identifying and recording structures (TPD4 p403)."
         ],
-        "clinical_pearl": "Check the head position before exposure: ear rods in, nasal piece seated, Frankfort plane parallel to the floor. A film taken with the head tilted cannot be corrected by careful tracing (first part TPD p371; the last sentence is extra, not in the source).",
+        "clinical_pearl": "Check the head position before exposure: ear rods in, nasal piece seated, Frankfort plane parallel to the floor. A film taken with the head tilted cannot be corrected by careful tracing (first part TPD4 p399; the last sentence is extra, not in the source).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain lateral cephalometric assessment (*TPD questionnaire, p383*). Describe the technique, landmarks, planes and one analysis.
+* **Long Essay (15 Marks):** Explain lateral cephalometric assessment (*TPD4 questionnaire, p410*). Describe the technique, landmarks, planes and one analysis.
 * **Short Notes (5 Marks each):** (a) Technique of lateral cephalometry; (b) History of cephalometrics; (c) Landmark-based versus boundary outline techniques.
 * **Brief Answers (2 Marks each):** (1) Aim of cephalometrics; (2) Who is the pioneer of cephalometrics?; (3) Position of the Frankfort plane during exposure; (4) Limitations of cephalometry; (5) What is EDMA?"""
             },
             {
                 "title": "2. Aim and Uses",
-                "content": """**Aim:** "The primary aim of cephalometrics is to assess the dental, skeletal and facial relationships as seen on radiograph." *(TPD Reference, p371)*
+                "content": """**Aim:** "The primary aim of cephalometrics is to assess the dental, skeletal and facial relationships as seen on radiograph." *(TPD4 Reference, p399)*
 
 It is an integral part of orthodontics as well as pedodontics.
 
-**What it gives information on** *(TPD p372)*
+**What it gives information on** *(TPD4 p400)*
 
 * Facial types.
 * Growth.
@@ -50,24 +51,24 @@ It is an integral part of orthodontics as well as pedodontics.
 * Progress reports.
 * All other treatment aspects of the patient.
 
-**How measurements are made** *(TPD p372)*: linear assessment is by joining **two** lines, and angular assessment by joining **three** lines *(as printed)*. Linear and angular measurements are combined."""
+**How measurements are made** *(TPD4 p400)*: linear assessment is by joining **two** lines, and angular assessment by joining **three** lines *(as printed)*. Linear and angular measurements are combined."""
             },
             {
                 "title": "3. History",
-                "content": """*(TPD Reference, p371)*
+                "content": """*(TPD4 Reference, p399)*
 
 | Date | Name | Contribution |
 | :--- | :--- | :--- |
 | **4th century BC** | Greeks | Earliest reference to the shape and morphology of the face |
 | **1922** | Simon | Photographic technique to evaluate facial morphology |
 | **1926** | Rancini and Carrera *(spelling as printed)* | First lateral view of the skull |
-| **1931** | B Holly Broadbent | Recognized the need to assess craniofacial morphology; **pioneer of cephalometrics** (p383) |
+| **1931** | B Holly Broadbent | Recognized the need to assess craniofacial morphology; **pioneer of cephalometrics** (p410) |
 | **Later** | TW Todd | First **cephalometer**, based on the anthropometer used at Case Western Reserve University |
-| **1946** | CH Tweed | Tweed triangle (p381) |"""
+| **1946** | CH Tweed | Tweed triangle (p409) |"""
             },
             {
                 "title": "4. Cephalometric Technique",
-                "content": """*(TPD Reference, p371-372)*
+                "content": """*(TPD4 Reference, p399-400)*
 
 **Exposure**
 
@@ -85,14 +86,14 @@ It is an integral part of orthodontics as well as pedodontics.
             },
             {
                 "title": "5. Methods of Evaluating Craniofacial Form",
-                "content": """**Methods available** *(TPD Reference, p375)*: anthropometry, cephalometry, ultrasound, computed tomographic (CT) scanning, magnetic resonance imaging (MRI) and optical surface scanning.
+                "content": """**Methods available** *(TPD4 Reference, p403)*: anthropometry, cephalometry, ultrasound, computed tomographic (CT) scanning, magnetic resonance imaging (MRI) and optical surface scanning.
 
-**Why cephalometry remains the most versatile** *(p375)*
+**Why cephalometry remains the most versatile** *(p403)*
 
 * Validity and practicality.
 * High diagnostic yield at a **low physiological cost**, compared with newer imaging techniques, despite inherent distortion and differential magnification.
 
-**Limitations** *(p375-376)*
+**Limitations** *(p403)*
 
 * Inherent cephalometric **distortion** and **differential magnification** of the craniofacial complex.
 * Form is the combination of **size and shape**, and separating shape from size is complex.
@@ -100,14 +101,14 @@ It is an integral part of orthodontics as well as pedodontics.
             },
             {
                 "title": "6. Landmark-Based and Boundary Outline Techniques",
-                "content": """Conventional cephalometric analysis (**CCA**) has been supplemented by morphometric methods. These have mathematical and statistical advantages, but each has limitations *(TPD Reference, p376)*.
+                "content": """Conventional cephalometric analysis (**CCA**) has been supplemented by morphometric methods. These have mathematical and statistical advantages, but each has limitations *(TPD4 Reference, p403)*.
 
 | Group | What it is | Techniques |
 | :--- | :--- | :--- |
 | **Landmark-based** | Depends on landmarks: "discrete points defined intrinsically in terms of the surrounding anatomy to represent the craniofacial form" | CCA; Procrustes superimposition; Euclidean distance matrix analysis (**EDMA**); thin-plate spline analysis (**TPS**); biorthogonal grids (**BOG**); finite element morphometry/finite element scaling analysis (**FEM/FESA**) |
 | **Boundary outline** | Needs no landmarks; investigates only the shape of the perimeter of a structure | Medial axis analysis (**MAA**); resistant-fit theta RHO analysis; Eigen shape analysis; elliptical Fourier functions (**EFF**) |
 
-**Limits of landmarks** *(p376)*
+**Limits of landmarks** *(p403)*
 
 * They convey only their **location**; nothing about the area between landmarks or the surrounding anatomy.
 * They cannot represent **curving anatomy**.
@@ -115,10 +116,10 @@ It is an integral part of orthodontics as well as pedodontics.
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** pioneer, or first cephalometer? **Broadbent** is the pioneer; **Todd** developed the first cephalometer *(TPD p383)*.
-* **Catch question:** which plane is parallel to the floor? **Frankfort horizontal** *(TPD p371)*.
-* **Catch question:** which technique does not need landmarks? **Boundary outline** *(TPD p376)*.
-* **Catch question:** form equals what? **Size plus shape** *(TPD p375-376)*."""
+                "content": """* **Catch question:** pioneer, or first cephalometer? **Broadbent** is the pioneer; **Todd** developed the first cephalometer *(TPD4 p410)*.
+* **Catch question:** which plane is parallel to the floor? **Frankfort horizontal** *(TPD4 p399)*.
+* **Catch question:** which technique does not need landmarks? **Boundary outline** *(TPD4 p403)*.
+* **Catch question:** form equals what? **Size plus shape** *(TPD4 p403)*."""
             },
             {
                 "title": "8. Must-Draw Diagram: Lateral Cephalostat",
@@ -127,7 +128,7 @@ It is an integral part of orthodontics as well as pedodontics.
         ],
         "comparisons": [
             {
-                "title": "Landmark-Based versus Boundary Outline Techniques (TPD p376)",
+                "title": "Landmark-Based versus Boundary Outline Techniques (TPD4 p403)",
                 "headers": ["Feature", "Landmark-based", "Boundary outline"],
                 "rows": [
                     ["Landmarks", "Required", "Not required"],
@@ -138,20 +139,20 @@ It is an integral part of orthodontics as well as pedodontics.
         ],
         "must_draw": "Lateral cephalostat set-up: X-ray source, ear rods, nasal piece, Frankfort plane parallel to the floor and film perpendicular to the beam.",
         "viva_questions": [
-            "What is the primary aim of cephalometrics? (Answer: To assess the dental, skeletal and facial relationships as seen on a radiograph [TPD p371].)",
-            "Who is the pioneer of cephalometrics? (Answer: B Holly Broadbent, 1931 [TPD p371, p383].)",
-            "Who developed the first cephalometer? (Answer: TW Todd, at Western Reserve University [TPD p383].)",
-            "On which instrument was the first cephalometer based? (Answer: The anthropometer [TPD p371].)",
-            "What did Simon introduce in 1922? (Answer: A photographic technique to evaluate facial morphology [TPD p371].)",
-            "Who took the first lateral view of the skull? (Answer: Rancini and Carrera, 1926, as printed [TPD p371].)",
-            "Which plane is kept parallel to the floor? (Answer: The Frankfort horizontal plane [TPD p371].)",
-            "Where is the X-ray beam directed? (Answer: At the level of the ear rods, perpendicular to the film [TPD p371].)",
-            "Where is the cassette placed? (Answer: As close as possible to the patient [TPD p371].)",
-            "Why is a tracing made? (Answer: Multiple structures make it difficult to assess relationships on the radiograph alone [TPD p371-372].)",
-            "What is the most important limitation of cephalometry? (Answer: Errors in identifying and recording the structures [TPD p376].)",
-            "Name the two groups of analytical methods. (Answer: Landmark-based and boundary outline techniques [TPD p376].)",
-            "Name two boundary outline techniques. (Answer: Medial axis analysis and elliptical Fourier functions [TPD p376].)",
-            "Expand EDMA. (Answer: Euclidean distance matrix analysis [TPD p376].)"
+            "What is the primary aim of cephalometrics? (Answer: To assess the dental, skeletal and facial relationships as seen on a radiograph [TPD4 p399].)",
+            "Who is the pioneer of cephalometrics? (Answer: B Holly Broadbent, 1931 [TPD4 p399, p410].)",
+            "Who developed the first cephalometer? (Answer: TW Todd, at Western Reserve University [TPD4 p410].)",
+            "On which instrument was the first cephalometer based? (Answer: The anthropometer [TPD4 p399].)",
+            "What did Simon introduce in 1922? (Answer: A photographic technique to evaluate facial morphology [TPD4 p399].)",
+            "Who took the first lateral view of the skull? (Answer: Rancini and Carrera, 1926, as printed [TPD4 p399].)",
+            "Which plane is kept parallel to the floor? (Answer: The Frankfort horizontal plane [TPD4 p399].)",
+            "Where is the X-ray beam directed? (Answer: At the level of the ear rods, perpendicular to the film [TPD4 p399].)",
+            "Where is the cassette placed? (Answer: As close as possible to the patient [TPD4 p399].)",
+            "Why is a tracing made? (Answer: Multiple structures make it difficult to assess relationships on the radiograph alone [TPD4 p400].)",
+            "What is the most important limitation of cephalometry? (Answer: Errors in identifying and recording the structures [TPD4 p403].)",
+            "Name the two groups of analytical methods. (Answer: Landmark-based and boundary outline techniques [TPD4 p403].)",
+            "Name two boundary outline techniques. (Answer: Medial axis analysis and elliptical Fourier functions [TPD4 p403].)",
+            "Expand EDMA. (Answer: Euclidean distance matrix analysis [TPD4 p403].)"
         ]
     },
     {
@@ -161,25 +162,25 @@ It is an integral part of orthodontics as well as pedodontics.
         "category": "Habits and Space Management",
         "reading_time": "9 min read",
         "key_points": [
-            "18 main reference points on the face and 12 reference planes, as stated in the chapter (TPD Reference, p372, p383).",
-            "Reference points are lateral, frontal and soft tissue (TPD p372).",
-            "Point A is subspinale; point B is supramentale (TPD p372).",
-            "Frankfort horizontal plane runs from porion to orbitale (TPD p375).",
-            "SN plane runs from sella to nasion; the palatal plane from ANS to PNS (TPD p375).",
-            "The facial axis (Pt to Gn) crosses the basion-nasion plane at a right angle (TPD p375)."
+            "18 main reference points on the face and 12 reference planes, as stated in the chapter (TPD4 Reference, p400, p410).",
+            "Reference points are lateral, frontal and soft tissue (TPD4 p400).",
+            "Point A is subspinale; point B is supramentale (TPD4 p400).",
+            "Frankfort horizontal plane runs from porion to orbitale (TPD4 p403).",
+            "SN plane runs from sella to nasion; the palatal plane from ANS to PNS (TPD4 p403).",
+            "The facial axis (Pt to Gn) crosses the basion-nasion plane at a right angle (TPD4 p403)."
         ],
-        "clinical_pearl": "Learn each point with the plane it serves: Po and Or give Frankfort, S and N give the cranial base, ANS and PNS give the palate, N and Pog give the face (TPD p372, p375-376).",
+        "clinical_pearl": "Learn each point with the plane it serves: Po and Or give Frankfort, S and N give the cranial base, ANS and PNS give the palate, N and Pog give the face (TPD4 p400, p403).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the landmarks and reference planes used in lateral cephalometrics.
-* **Short Notes (5 Marks each):** (a) What are lateral reference points? (*TPD questionnaire, p383*); (b) Reference planes; (c) Frontal and soft tissue reference points.
+* **Short Notes (5 Marks each):** (a) What are lateral reference points? (*TPD4 questionnaire, p410*); (b) Reference planes; (c) Frontal and soft tissue reference points.
 * **Brief Answers (2 Marks each):** (1) Point A and point B; (2) Frankfort horizontal plane; (3) Gonion; (4) Facial axis; (5) E-plane."""
             },
             {
                 "title": "2. Lateral Reference Points: Cranial Base and Upper Face",
-                "content": """*(TPD Reference, Table 31.1, p372; the use column is taken from p375-380)*
+                "content": """*(TPD4 Reference, Table 31.1, p400; the use column is taken from p403-407)*
 
 | Symbol | Point | Details in the book | Why it matters |
 | :--- | :--- | :--- | :--- |
@@ -197,7 +198,7 @@ It is an integral part of orthodontics as well as pedodontics.
             },
             {
                 "title": "3. Lateral Reference Points: Maxilla and Mandible",
-                "content": """*(TPD Reference, Table 31.1, p372; the use column is taken from p375-382)*
+                "content": """*(TPD4 Reference, Table 31.1, p400; the use column is taken from p403-410)*
 
 | Symbol | Point | Details in the book | Why it matters |
 | :--- | :--- | :--- | :--- |
@@ -212,11 +213,11 @@ It is an integral part of orthodontics as well as pedodontics.
 | **Ar** | Articulare | Point of intersection of dorsal contour of mandibular process and temporal bone | Condylar region |
 | **Cd** | Condylion | Most superior point on articular head of condyle | Top of the condyle |
 
-**Print point:** the book describes both gnathion and menton as an inferior most point *(p372)*. Fig. 31.2 *(p373)* shows gnathion **between** pogonion and menton, so draw it there."""
+**Print point:** the book describes both gnathion and menton as an inferior most point *(p400)*. Fig. 31.2 *(p401)* shows gnathion **between** pogonion and menton, so draw it there."""
             },
             {
                 "title": "4. Frontal and Soft Tissue Reference Points",
-                "content": """**Frontal reference points** *(TPD Reference, Table 31.2, p372)*
+                "content": """**Frontal reference points** *(TPD4 Reference, Table 31.2, p400)*
 
 | Symbol | Point | Details |
 | :--- | :--- | :--- |
@@ -227,11 +228,11 @@ It is an integral part of orthodontics as well as pedodontics.
 | **M** | Menton | Inferior point of mental protuberance |
 | **I** | I point | Point at the junction of crown and gingiva in maxillary and mandibular region |
 
-**Soft tissue reference points** *(Table 31.3, p372)*: glabella, soft tissue nasion, nasal tip, subnasale, upper lip point, stomion, lower lip point, supradentale, infradentale, soft tissue pogonion."""
+**Soft tissue reference points** *(Table 31.3, p400)*: glabella, soft tissue nasion, nasal tip, subnasale, upper lip point, stomion, lower lip point, supradentale, infradentale, soft tissue pogonion."""
             },
             {
                 "title": "5. Reference Planes",
-                "content": """*(TPD Reference, p372, p375)*
+                "content": """*(TPD4 Reference, p403)*
 
 | Plane | Definition in the book | Use |
 | :--- | :--- | :--- |
@@ -247,16 +248,16 @@ It is an integral part of orthodontics as well as pedodontics.
 | **Pterygoid vertical (PTV) plane** | Line perpendicular to FH plane through Pt point | Vertical reference |
 | **Sella-Nasion (SN) plane** | From Sella (S) to Nasion (N) | Cranial base; Steiner |
 
-**Conflict inside the book (facial plane):** the list defines it as a line through nasion **perpendicular to FH** *(p375)*. Under Downs analysis the facial plane is **N-Pog** *(p376)*. If it were always perpendicular, the facial angle would always be 90 degrees, so use N-Pog for Downs.
+**Conflict inside the book (facial plane):** the list defines it as a line through nasion **perpendicular to FH** *(p403)*. Under Downs analysis the facial plane is **N-Pog** *(p403)*. If it were always perpendicular, the facial angle would always be 90 degrees, so use N-Pog for Downs.
 
-**Count:** the chapter states 12 reference planes *(p383)*; its list names the 11 above, and the S-line of Steiner is described separately *(p381)*."""
+**Count:** the chapter states 12 reference planes *(p410)*; its list names the 11 above, and the S-line of Steiner is described separately *(p408)*."""
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** is gnathion the lowest point? The lowest point of the symphysis is **menton** *(TPD p372)*; gnathion lies between it and pogonion *(Fig. 31.2, p373)*.
-* **Catch question:** which two planes meet at right angles? The **facial axis** and the **BN plane** *(TPD p375)*.
-* **Catch question:** E-plane or S-line? The E-plane uses the **tip of the nose**; the S-line uses the **middle of the S** below the nose *(TPD p375, p381)*.
-* **Catch question:** which point shows the posterior limit of the maxilla? **PNS** *(TPD p372)*."""
+                "content": """* **Catch question:** is gnathion the lowest point? The lowest point of the symphysis is **menton** *(TPD4 p400)*; gnathion lies between it and pogonion *(Fig. 31.2, p401)*.
+* **Catch question:** which two planes meet at right angles? The **facial axis** and the **BN plane** *(TPD4 p403)*.
+* **Catch question:** E-plane or S-line? The E-plane uses the **tip of the nose**; the S-line uses the **middle of the S** below the nose *(TPD4 p403, p408)*.
+* **Catch question:** which point shows the posterior limit of the maxilla? **PNS** *(TPD4 p400)*."""
             },
             {
                 "title": "7. Must-Draw Diagram: Lateral Tracing",
@@ -265,7 +266,7 @@ It is an integral part of orthodontics as well as pedodontics.
         ],
         "comparisons": [
             {
-                "title": "Point A versus Point B (TPD p372, p379)",
+                "title": "Point A versus Point B (TPD4 p400, p406)",
                 "headers": ["Feature", "Point A", "Point B"],
                 "rows": [
                     ["Name", "Subspinale", "Supramentale"],
@@ -274,7 +275,7 @@ It is an integral part of orthodontics as well as pedodontics.
                 ]
             },
             {
-                "title": "E-Plane versus S-Line (TPD p375, p381)",
+                "title": "E-Plane versus S-Line (TPD4 p403, p408)",
                 "headers": ["Feature", "E-plane", "S-line"],
                 "rows": [
                     ["Upper end", "Anterior point on the nose", "Middle of the S formed by the lower border of the nose"],
@@ -284,21 +285,21 @@ It is an integral part of orthodontics as well as pedodontics.
         ],
         "must_draw": "Lateral cephalometric tracing with the main landmarks and the SN, FH, palatal, occlusal and mandibular planes.",
         "viva_questions": [
-            "How many main reference points and planes does the book count? (Answer: 18 points and 12 planes [TPD p383].)",
-            "Define point A. (Answer: Subspinale, the deepest point on the maxilla [TPD p372].)",
-            "Define point B. (Answer: Supramentale, the most posterior point between infradentale and pogonion [TPD p372].)",
-            "What is porion? (Answer: The most superior point on the external auditory meatus [TPD p372].)",
-            "What is orbitale? (Answer: The lowermost point on the lower border of the orbit [TPD p372].)",
-            "Which points form the Frankfort horizontal plane? (Answer: Porion and orbitale [TPD p375].)",
-            "What is sella? (Answer: The midpoint of the hypophyseal fossa [TPD p372].)",
-            "What is nasion? (Answer: The intersection of the internasal suture with the nasofrontal suture [TPD p372].)",
-            "What is pogonion? (Answer: The anterior most point on the contour of the chin [TPD p372].)",
-            "What is basion? (Answer: The lowest point on the anterior aspect of the foramen magnum [TPD p372].)",
-            "What does PNS denote? (Answer: The posterior limit of the maxilla [TPD p372].)",
-            "What is the shape of the pterygomaxillary fissure? (Answer: Tear drop [TPD p372].)",
-            "Define the facial axis. (Answer: Pt point to gnathion, crossing the BN plane at a right angle [TPD p375].)",
-            "Which plane extends from ANS to PNS? (Answer: The palatal plane [TPD p375].)",
-            "Name three frontal reference points. (Answer: Zygomaticofrontal, jugal process and antegonial points [TPD p372].)"
+            "How many main reference points and planes does the book count? (Answer: 18 points and 12 planes [TPD4 p410].)",
+            "Define point A. (Answer: Subspinale, the deepest point on the maxilla [TPD4 p400].)",
+            "Define point B. (Answer: Supramentale, the most posterior point between infradentale and pogonion [TPD4 p400].)",
+            "What is porion? (Answer: The most superior point on the external auditory meatus [TPD4 p400].)",
+            "What is orbitale? (Answer: The lowermost point on the lower border of the orbit [TPD4 p400].)",
+            "Which points form the Frankfort horizontal plane? (Answer: Porion and orbitale [TPD4 p403].)",
+            "What is sella? (Answer: The midpoint of the hypophyseal fossa [TPD4 p400].)",
+            "What is nasion? (Answer: The intersection of the internasal suture with the nasofrontal suture [TPD4 p400].)",
+            "What is pogonion? (Answer: The anterior most point on the contour of the chin [TPD4 p400].)",
+            "What is basion? (Answer: The lowest point on the anterior aspect of the foramen magnum [TPD4 p400].)",
+            "What does PNS denote? (Answer: The posterior limit of the maxilla [TPD4 p400].)",
+            "What is the shape of the pterygomaxillary fissure? (Answer: Tear drop [TPD4 p400].)",
+            "Define the facial axis. (Answer: Pt point to gnathion, crossing the BN plane at a right angle [TPD4 p403].)",
+            "Which plane extends from ANS to PNS? (Answer: The palatal plane [TPD4 p403].)",
+            "Name three frontal reference points. (Answer: Zygomaticofrontal, jugal process and antegonial points [TPD4 p400].)"
         ]
     },
     {
@@ -308,25 +309,25 @@ It is an integral part of orthodontics as well as pedodontics.
         "category": "Habits and Space Management",
         "reading_time": "8 min read",
         "key_points": [
-            "One of the most frequently used analyses; based on 20 Caucasian individuals aged 12 to 17 years of both sexes (TPD Reference, p376).",
-            "Ten parameters: 5 skeletal and 5 dental (TPD p376).",
-            "Skeletal: facial angle, angle of convexity, A-B plane angle, mandibular plane angle, Y-axis (TPD p376).",
-            "Dental: cant of occlusal plane, interincisal, incisor-occlusal, incisor-mandibular, upper incisor to A-Pog (TPD p377).",
-            "Facial angle 87.8 degrees; interincisal angle 135.4 degrees (TPD p376, p378).",
-            "Only one of the ten is linear: upper incisor to A-Pog, 2.7 mm (TPD p378)."
+            "One of the most frequently used analyses; based on 20 Caucasian individuals aged 12 to 17 years of both sexes (TPD4 Reference, p403).",
+            "Ten parameters: 5 skeletal and 5 dental (TPD4 p403).",
+            "Skeletal: facial angle, angle of convexity, A-B plane angle, mandibular plane angle, Y-axis (TPD4 p403).",
+            "Dental: cant of occlusal plane, interincisal, incisor-occlusal, incisor-mandibular, upper incisor to A-Pog (TPD4 p405).",
+            "Facial angle 87.8 degrees; interincisal angle 135.4 degrees (TPD4 p403, p405).",
+            "Only one of the ten is linear: upper incisor to A-Pog, 2.7 mm (TPD4 p406)."
         ],
-        "clinical_pearl": "Read the skeletal five first. A large Y-axis with a steep mandibular plane means a vertical grower, whatever the teeth show (TPD p377).",
+        "clinical_pearl": "Read the skeletal five first. A large Y-axis with a steep mandibular plane means a vertical grower, whatever the teeth show (TPD4 p404-405).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What is Down's analysis? (*TPD questionnaire, p383*). Describe its skeletal and dental parameters with their normal values.
+* **Long Essay (15 Marks):** What is Down's analysis? (*TPD4 questionnaire, p410*). Describe its skeletal and dental parameters with their normal values.
 * **Short Notes (5 Marks each):** (a) Skeletal parameters of Downs analysis; (b) Dental parameters of Downs analysis; (c) Y-axis.
 * **Brief Answers (2 Marks each):** (1) Facial angle; (2) Angle of convexity; (3) A-B plane angle; (4) Interincisal angle; (5) Cant of the occlusal plane."""
             },
             {
                 "title": "2. Basis of the Analysis",
-                "content": """*(TPD Reference, p376)*
+                "content": """*(TPD4 Reference, p403)*
 
 * One of the most frequently used cephalometric analyses.
 * Sample: **20 Caucasian individuals, 12 to 17 years**, both sexes.
@@ -334,7 +335,7 @@ It is an integral part of orthodontics as well as pedodontics.
             },
             {
                 "title": "3. Skeletal Parameters",
-                "content": """*(TPD Reference, p376-377)*
+                "content": """*(TPD4 Reference, p403-405)*
 
 | Parameter | How it is formed | Mean | Range | Reading |
 | :--- | :--- | :--- | :--- | :--- |
@@ -348,7 +349,7 @@ All values in degrees."""
             },
             {
                 "title": "4. Dental Parameters",
-                "content": """*(TPD Reference, p377-378)*
+                "content": """*(TPD4 Reference, p405-406)*
 
 | Parameter | How it is formed | Mean | Range | Reading |
 | :--- | :--- | :--- | :--- | :--- |
@@ -358,13 +359,13 @@ All values in degrees."""
 | **Incisor-mandibular plane angle** | Long axis of the lower incisor with the mandibular plane | 1.4 | -8.5 to 7 | **Increased:** lower incisor proclination |
 | **Upper incisor to A-Pog** | Linear: incisal edge of maxillary central incisor to line A-Pog | 2.7 mm | -1 to 5 mm | **More:** upper incisor proclination |
 
-**Occlusal plane as Downs described it:** "A line passing through the cusp tips of the maxillary and mandibular first permanent molars and midway between the incisal edges of the maxillary and mandibular central incisors (bisecting the overbite)." *(p377)*
+**Occlusal plane as Downs described it:** "A line passing through the cusp tips of the maxillary and mandibular first permanent molars and midway between the incisal edges of the maxillary and mandibular central incisors (bisecting the overbite)." *(p405)*
 
-**Interincisal angle, as introduced by WB Downs:** "A measurement of the degree of procumbency of the incisor teeth" *(p378)*."""
+**Interincisal angle, as introduced by WB Downs:** "A measurement of the degree of procumbency of the incisor teeth" *(p405)*."""
             },
             {
                 "title": "5. Reference Table and Print Points",
-                "content": """*(Table, TPD Reference, p379; read from the page image)*
+                "content": """*(Table, TPD4 Reference, p406)*
 
 | Parameter | Minimum | Maximum | Mean |
 | :--- | :--- | :--- | :--- |
@@ -381,17 +382,17 @@ All values in degrees."""
 
 **Conflicts between text and table**
 
-* **Facial angle:** 87.8 in the text *(p376)*, 87.0 in the table *(p379)*. `OAS Reference`, used in the Orthodontics portal, gives 87.8 (p169); write 87.8.
-* **Y-axis:** 59 in the text *(p377)*, 59.4 in the table *(p379)*.
-* **Upper incisor to A-Pog:** the text range reads "1 to 5 mm" after a dash *(p378)*; the table confirms the lower limit is **minus 1 mm** *(p379)*."""
+* **Facial angle:** 87.8 in the text *(p403)*, 87.0 in the table *(p406)*. `OAS Reference`, used in the Orthodontics portal, gives 87.8 (p169); write 87.8.
+* **Y-axis:** 59 in the text *(p405)*, 59.4 in the table *(p406)*.
+* **Upper incisor to A-Pog:** the lower limit is **minus 1 mm** in both the text and the table *(p406)*. The 3rd edition text printed the minus sign like a dash *(TPD Reference, p378)*, so it can be misread there as 1 to 5 mm."""
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** which skeletal angle is normally zero? **Angle of convexity** *(TPD p376)*.
-* **Catch question:** which is normally negative? **A-B plane angle** *(TPD p377)*.
-* **Catch question:** which value is in millimetres? **Upper incisor to A-Pog** *(TPD p378)*.
-* **Catch question:** does the interincisal angle rise or fall with proclination? It **falls**, as in Class II division 1 *(TPD p378)*.
-* **Catch question:** another name for the Y-axis? **Growth axis** *(TPD p377)*."""
+                "content": """* **Catch question:** which skeletal angle is normally zero? **Angle of convexity** *(TPD4 p404)*.
+* **Catch question:** which is normally negative? **A-B plane angle** *(TPD4 p404)*.
+* **Catch question:** which value is in millimetres? **Upper incisor to A-Pog** *(TPD4 p406)*.
+* **Catch question:** does the interincisal angle rise or fall with proclination? It **falls**, as in Class II division 1 *(TPD4 p405)*.
+* **Catch question:** another name for the Y-axis? **Growth axis** *(TPD4 p405)*."""
             },
             {
                 "title": "7. Must-Draw Diagram: Downs Angles",
@@ -400,7 +401,7 @@ All values in degrees."""
         ],
         "comparisons": [
             {
-                "title": "Downs Readings in Class II and Class III (TPD p376-377)",
+                "title": "Downs Readings in Class II and Class III (TPD4 p403-405)",
                 "headers": ["Parameter", "Class II", "Class III"],
                 "rows": [
                     ["Facial angle", "Decreased", "Increased, prominent chin"],
@@ -409,7 +410,7 @@ All values in degrees."""
                 ]
             },
             {
-                "title": "Vertical versus Horizontal Grower (TPD p377, p380)",
+                "title": "Vertical versus Horizontal Grower (TPD4 p404-405, p407)",
                 "headers": ["Feature", "Vertical", "Horizontal"],
                 "rows": [
                     ["Mandibular plane angle", "Increased", "Lower"],
@@ -419,21 +420,21 @@ All values in degrees."""
         ],
         "must_draw": "Lateral tracing showing the five skeletal angles of Downs analysis with their mean values.",
         "viva_questions": [
-            "What sample did Downs study? (Answer: 20 Caucasian individuals, 12 to 17 years, both sexes [TPD p376].)",
-            "How many parameters are there? (Answer: Ten: 5 skeletal and 5 dental [TPD p376].)",
-            "Name the skeletal parameters. (Answer: Facial angle, angle of convexity, A-B plane angle, mandibular plane angle and Y-axis [TPD p376].)",
-            "Name the dental parameters. (Answer: Cant of occlusal plane, interincisal angle, incisor-occlusal plane angle, incisor-mandibular plane angle, upper incisor to A-Pog [TPD p377].)",
-            "What is the mean facial angle? (Answer: 87.8 degrees, range 82 to 95 [TPD p376].)",
-            "When does the facial angle increase? (Answer: In Class III malocclusion with a prominent chin [TPD p376].)",
-            "Which lines form the angle of convexity? (Answer: N-A and A-Pog [TPD p376].)",
-            "What does a negative angle of convexity mean? (Answer: A concave profile [TPD p376].)",
-            "Why is the A-B plane angle usually negative? (Answer: Point B lies behind point A [TPD p377].)",
-            "What does a high mandibular plane angle suggest? (Answer: A vertical grower with a hyperdivergent face [TPD p377].)",
-            "Which line and plane form the Y-axis angle? (Answer: S-Gn and the FH plane [TPD p377].)",
-            "What is the mean interincisal angle in Downs analysis? (Answer: 135.4 degrees, range 130 to 150.5 [TPD p378].)",
-            "In which malocclusion does the interincisal angle increase? (Answer: Class II division 2 [TPD p378].)",
-            "What is the mean cant of the occlusal plane? (Answer: 9.3 degrees [TPD p377].)",
-            "Which parameter is linear? (Answer: Upper incisor to A-Pog line, mean 2.7 mm [TPD p378].)"
+            "What sample did Downs study? (Answer: 20 Caucasian individuals, 12 to 17 years, both sexes [TPD4 p403].)",
+            "How many parameters are there? (Answer: Ten: 5 skeletal and 5 dental [TPD4 p403].)",
+            "Name the skeletal parameters. (Answer: Facial angle, angle of convexity, A-B plane angle, mandibular plane angle and Y-axis [TPD4 p403].)",
+            "Name the dental parameters. (Answer: Cant of occlusal plane, interincisal angle, incisor-occlusal plane angle, incisor-mandibular plane angle, upper incisor to A-Pog [TPD4 p405].)",
+            "What is the mean facial angle? (Answer: 87.8 degrees, range 82 to 95 [TPD4 p403].)",
+            "When does the facial angle increase? (Answer: In Class III malocclusion with a prominent chin [TPD4 p403].)",
+            "Which lines form the angle of convexity? (Answer: N-A and A-Pog [TPD4 p403].)",
+            "What does a negative angle of convexity mean? (Answer: A concave profile [TPD4 p404].)",
+            "Why is the A-B plane angle usually negative? (Answer: Point B lies behind point A [TPD4 p404].)",
+            "What does a high mandibular plane angle suggest? (Answer: A vertical grower with a hyperdivergent face [TPD4 p404].)",
+            "Which line and plane form the Y-axis angle? (Answer: S-Gn and the FH plane [TPD4 p405].)",
+            "What is the mean interincisal angle in Downs analysis? (Answer: 135.4 degrees, range 130 to 150.5 [TPD4 p405].)",
+            "In which malocclusion does the interincisal angle increase? (Answer: Class II division 2 [TPD4 p405].)",
+            "What is the mean cant of the occlusal plane? (Answer: 9.3 degrees [TPD4 p405].)",
+            "Which parameter is linear? (Answer: Upper incisor to A-Pog line, mean 2.7 mm [TPD4 p406].)"
         ]
     },
     {
@@ -443,25 +444,25 @@ All values in degrees."""
         "category": "Habits and Space Management",
         "reading_time": "9 min read",
         "key_points": [
-            "Steiner has skeletal, dental and soft tissue parts (TPD Reference, p379).",
-            "SNA 82, SNB 80, ANB 2 degrees (TPD p379).",
-            "Upper incisor to N-A: 22 degrees and 4 mm; lower incisor to N-B: 25 degrees and 4 mm (TPD p380).",
-            "S-line: chin to the middle of the S below the nose; the lips should fall on it (TPD p381).",
-            "Tweed triangle (1946): FMA 25, IMPA 90, FMIA 65 degrees (TPD p381).",
-            "Wits appraisal is used where ANB is not reliable; in Class II, BO is behind AO (TPD p382)."
+            "Steiner has skeletal, dental and soft tissue parts (TPD4 Reference, p406).",
+            "SNA 82, SNB 80, ANB 2 degrees (TPD4 p406).",
+            "Upper incisor to N-A: 22 degrees and 4 mm; lower incisor to N-B: 25 degrees and 4 mm (TPD4 p408).",
+            "S-line: chin to the middle of the S below the nose; the lips should fall on it (TPD4 p408).",
+            "Tweed triangle (1946): FMA 25, IMPA 90, FMIA 65 degrees (TPD4 p409).",
+            "Wits appraisal is used where ANB is not reliable; in Class II, BO is behind AO (TPD4 p410)."
         ],
-        "clinical_pearl": "If ANB and the clinical picture disagree, do the Wits appraisal: it compares the jaws on the occlusal plane (TPD p382; the occlusal plane construction is shown in Fig. 31.11).",
+        "clinical_pearl": "If ANB and the clinical picture disagree, do the Wits appraisal: it compares the jaws on the occlusal plane (TPD4 p410; the occlusal plane construction is shown in Fig. 31.11).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain Steiner's analysis (*TPD questionnaire, p383*).
-* **Short Notes (5 Marks each):** (a) SNA and SNB angle (*TPD questionnaire, p383*); (b) Write a note on soft tissue assessment (*TPD questionnaire, p383*); (c) Tweed triangle; (d) Wits appraisal.
+* **Long Essay (15 Marks):** Explain Steiner's analysis (*TPD4 questionnaire, p410*).
+* **Short Notes (5 Marks each):** (a) SNA and SNB angle (*TPD4 questionnaire, p410*); (b) Write a note on soft tissue assessment (*TPD4 questionnaire, p410*); (c) Tweed triangle; (d) Wits appraisal.
 * **Brief Answers (2 Marks each):** (1) ANB angle; (2) S-line; (3) FMA, IMPA and FMIA; (4) When is ANB unreliable?"""
             },
             {
                 "title": "2. Steiner: Parts of the Analysis",
-                "content": """*(TPD Reference, p379)*
+                "content": """*(TPD4 Reference, p406)*
 
 | Skeletal analysis | Dental parameters | Soft tissue analysis |
 | :--- | :--- | :--- |
@@ -473,7 +474,7 @@ All values in degrees."""
             },
             {
                 "title": "3. Steiner: Skeletal Parameters",
-                "content": """*(TPD Reference, p379-380)*
+                "content": """*(TPD4 Reference, p406-407)*
 
 | Parameter | How it is formed | Mean | Reading |
 | :--- | :--- | :--- | :--- |
@@ -483,13 +484,13 @@ All values in degrees."""
 | **Mandibular plane angle** | Anterior angle between SN and Go-Gn | 32 | Steepness of the mandibular plane to the cranial base. Lower: horizontal growth pattern |
 | **Occlusal plane angle** | Occlusal plane with SN plane | 14.5 | Relation of the occlusal plane to the cranial base and face; growth pattern |
 
-All values in degrees. **Steiner's occlusal plane:** a line through the occlusal surfaces of the maxillary and mandibular first permanent molars and first premolars *(p380)*.
+All values in degrees. **Steiner's occlusal plane:** a line through the occlusal surfaces of the maxillary and mandibular first permanent molars and first premolars *(p407)*.
 
-**Print point:** the text says SNB is formed by "lines NA and NB" *(p379)*. Fig. 31.7B on the same page shows it between **SN and NB**; NA with NB is the ANB angle."""
+**Print point:** the text says SNB is formed by "lines NA and NB" *(p406)*. Fig. 31.7B *(p407)* shows it between **SN and NB**; NA with NB is the ANB angle."""
             },
             {
                 "title": "4. Steiner: Dental Parameters",
-                "content": """*(TPD Reference, p380)*
+                "content": """*(TPD4 Reference, p408)*
 
 | Parameter | How it is formed | Mean | Reading |
 | :--- | :--- | :--- | :--- |
@@ -501,13 +502,13 @@ All values in degrees. **Steiner's occlusal plane:** a line through the occlusal
             },
             {
                 "title": "5. Steiner: Soft Tissue Analysis and Reference Table",
-                "content": """**S-line (esthetic plane of Steiner)** *(TPD Reference, p381)*
+                "content": """**S-line (esthetic plane of Steiner)** *(TPD4 Reference, p408)*
 
 * "Formed by a line extending from soft tissue contour of chin to the middle of 'S' formed by lower border of nose."
 * The lips **should fall on this line**; any deviation shows prominence or flatness of the lips.
 * Lips **beyond** the line: **protrusive lips, convex profile**.
 
-**Reference measurements** *(table, p381; read from the page image)*
+**Reference measurements** *(table, p408)*
 
 | Parameter | Reference measurement |
 | :--- | :--- |
@@ -522,11 +523,11 @@ All values in degrees. **Steiner's occlusal plane:** a line through the occlusal
 | Occlusal plane to S-N | **14** degrees |
 | GoGn to S-N | 32 degrees |
 
-**Conflicts between text and table:** interincisal **130** in the text *(p380)*, **131** in the table; occlusal plane **14.5** in the text *(p380)*, **14** in the table *(p381)*. In this table Po stands for the chin point, pogonion *(extra: the book does not expand it here)*."""
+**Conflicts between text and table:** interincisal **130** in the text, **131** in the table *(both p408)*; occlusal plane **14.5** in the text *(p407)*, **14** in the table *(p408)*. In this table Po stands for the chin point, pogonion *(extra: the book does not expand it here)*."""
             },
             {
                 "title": "6. Tweed Analysis",
-                "content": """"A set of three angular measurements (which constitute what has come to be known as the **Tweed triangle**), introduced by CH Tweed in **1946**." *(TPD Reference, p381)*
+                "content": """"A set of three angular measurements (which constitute what has come to be known as the **Tweed triangle**), introduced by CH Tweed in **1946**." *(TPD4 Reference, p409)*
 
 | Angle | Formed by | Mean |
 | :--- | :--- | :--- |
@@ -538,7 +539,7 @@ All values in degrees. **Steiner's occlusal plane:** a line through the occlusal
             },
             {
                 "title": "7. Wits Appraisal",
-                "content": """*(TPD Reference, p382; printed as "Wit's appraisal")*
+                "content": """*(TPD4 Reference, p410; printed as "Wit's appraisal")*
 
 * Measures the **extent to which the maxilla and mandible are related to each other** in the anteroposterior or sagittal plane.
 * Used where **ANB is not reliable**.
@@ -551,9 +552,9 @@ All values in degrees. **Steiner's occlusal plane:** a line through the occlusal
             },
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** SNA is large and SNB normal. Which jaw is at fault? The **maxilla** is prognathic *(TPD p379)*.
-* **Catch question:** Steiner's mandibular plane, or Downs's? Steiner uses **Go-Gn to SN** (32); Downs uses a **tangent to FH** (21.9) *(TPD p377, p380)*.
-* **Catch question:** angle or millimetres? The angle shows **inclination**, the linear value shows **position** *(TPD p380)*.
+                "content": """* **Catch question:** SNA is large and SNB normal. Which jaw is at fault? The **maxilla** is prognathic *(TPD4 p406)*.
+* **Catch question:** Steiner's mandibular plane, or Downs's? Steiner uses **Go-Gn to SN** (32); Downs uses a **tangent to FH** (21.9) *(TPD4 p404, p407)*.
+* **Catch question:** angle or millimetres? The angle shows **inclination**, the linear value shows **position** *(TPD4 p407-408)*.
 * **Catch question:** sum of the Tweed angles? **180 degrees**."""
             },
             {
@@ -563,7 +564,7 @@ All values in degrees. **Steiner's occlusal plane:** a line through the occlusal
         ],
         "comparisons": [
             {
-                "title": "Downs versus Steiner (TPD p376-381)",
+                "title": "Downs versus Steiner (TPD4 p403-408)",
                 "headers": ["Feature", "Downs", "Steiner"],
                 "rows": [
                     ["Main reference plane", "Frankfort horizontal", "Sella-nasion"],
@@ -574,7 +575,7 @@ All values in degrees. **Steiner's occlusal plane:** a line through the occlusal
                 ]
             },
             {
-                "title": "SNA versus SNB (TPD p379)",
+                "title": "SNA versus SNB (TPD4 p406)",
                 "headers": ["Feature", "SNA", "SNB"],
                 "rows": [
                     ["Jaw assessed", "Maxilla", "Mandible"],
@@ -583,7 +584,7 @@ All values in degrees. **Steiner's occlusal plane:** a line through the occlusal
                 ]
             },
             {
-                "title": "ANB versus Wits Appraisal (TPD p379, p382)",
+                "title": "ANB versus Wits Appraisal (TPD4 p407, p410)",
                 "headers": ["Feature", "ANB", "Wits"],
                 "rows": [
                     ["Type", "Angle at nasion", "Distance between AO and BO"],
@@ -594,20 +595,20 @@ All values in degrees. **Steiner's occlusal plane:** a line through the occlusal
         ],
         "must_draw": "Three sketches: SNA, SNB and ANB at nasion; the Tweed triangle; AO and BO on the occlusal plane.",
         "viva_questions": [
-            "What are the three parts of Steiner's analysis? (Answer: Skeletal, dental and soft tissue [TPD p379].)",
-            "What is the mean SNA and what does it show? (Answer: 82 degrees; the anteroposterior position of the maxilla to the cranial base [TPD p379].)",
-            "What is the mean SNB? (Answer: 80 degrees [TPD p379].)",
-            "What does an increased ANB indicate? (Answer: A Class II skeletal tendency [TPD p379].)",
-            "What is the mean ANB? (Answer: 2 degrees [TPD p379].)",
-            "How is Steiner's mandibular plane angle formed? (Answer: SN with Go-Gn; mean 32 degrees [TPD p380].)",
-            "Give the values for the upper incisor to N-A. (Answer: 22 degrees and 4 mm [TPD p380].)",
-            "Give the values for the lower incisor to N-B. (Answer: 25 degrees and 4 mm [TPD p380].)",
-            "What is the S-line? (Answer: A line from the soft tissue contour of the chin to the middle of the S formed by the lower border of the nose [TPD p381].)",
-            "What do lips beyond the S-line indicate? (Answer: Protrusive lips, convex profile [TPD p381].)",
-            "Who introduced the Tweed triangle and when? (Answer: CH Tweed, 1946 [TPD p381].)",
-            "Give the three Tweed angles. (Answer: FMA 25, IMPA 90 and FMIA 65 degrees [TPD p381].)",
-            "When is the Wits appraisal used? (Answer: When ANB is not reliable [TPD p382].)",
-            "What is the Wits finding in Class III? (Answer: BO lies ahead of AO [TPD p382].)"
+            "What are the three parts of Steiner's analysis? (Answer: Skeletal, dental and soft tissue [TPD4 p406].)",
+            "What is the mean SNA and what does it show? (Answer: 82 degrees; the anteroposterior position of the maxilla to the cranial base [TPD4 p406].)",
+            "What is the mean SNB? (Answer: 80 degrees [TPD4 p406].)",
+            "What does an increased ANB indicate? (Answer: A Class II skeletal tendency [TPD4 p407].)",
+            "What is the mean ANB? (Answer: 2 degrees [TPD4 p407].)",
+            "How is Steiner's mandibular plane angle formed? (Answer: SN with Go-Gn; mean 32 degrees [TPD4 p407].)",
+            "Give the values for the upper incisor to N-A. (Answer: 22 degrees and 4 mm [TPD4 p407-408].)",
+            "Give the values for the lower incisor to N-B. (Answer: 25 degrees and 4 mm [TPD4 p408].)",
+            "What is the S-line? (Answer: A line from the soft tissue contour of the chin to the middle of the S formed by the lower border of the nose [TPD4 p408].)",
+            "What do lips beyond the S-line indicate? (Answer: Protrusive lips, convex profile [TPD4 p408].)",
+            "Who introduced the Tweed triangle and when? (Answer: CH Tweed, 1946 [TPD4 p409].)",
+            "Give the three Tweed angles. (Answer: FMA 25, IMPA 90 and FMIA 65 degrees [TPD4 p409].)",
+            "When is the Wits appraisal used? (Answer: When ANB is not reliable [TPD4 p410].)",
+            "What is the Wits finding in Class III? (Answer: BO lies ahead of AO [TPD4 p410].)"
         ]
     }
 ]
