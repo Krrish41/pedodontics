@@ -4172,7 +4172,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch41_definition_classification_stages": {
-        "title": "Stages of ECC Explorer (TPD p510)",
+        "title": "Stages of ECC Explorer (TPD4 p547-548)",
         "types": [
             {
                 "name": "I",
@@ -4201,7 +4201,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch41_prevention_barriers": {
-        "title": "Fluoride Supplement Explorer (TPD p517)",
+        "title": "Fluoride Supplement Explorer (TPD4 p554)",
         "types": [
             {
                 "name": "0-2 years",
@@ -6788,21 +6788,21 @@ SPOTTER_HOTSPOTS = [
         "title": "Brown Upper Teeth, Clean Lower Teeth",
         "clue": "A 20-month-old who sleeps with a sweet bottle has brown cervical lesions on all maxillary incisors; the lower incisors are sound.",
         "diagnosis": "Early childhood caries, Type II, damaged carious stage.",
-        "viva_pearl": "Lower incisors are protected by the tongue and saliva (TOP p212; TPD p509-510)."
+        "viva_pearl": "Lower incisors are protected by the tongue and saliva (TOP p212; TPD4 p547)."
     },
     {
         "id": "spot_ch41_white",
         "title": "The White Line Under the Lip",
         "clue": "A 12-month-old has a dull chalky band along the gum line of the upper incisors. The parent has not noticed it.",
         "diagnosis": "Initial reversible stage; by AAPD criteria, severe ECC.",
-        "viva_pearl": "Any smooth-surface caries under 3 years is S-ECC (TPD p510)."
+        "viva_pearl": "Any smooth-surface caries under 3 years is S-ECC (TPD4 p546)."
     },
     {
         "id": "spot_ch41_stumps",
         "title": "Broken Incisors After a Tiny Fall",
         "clue": "A 3-year-old's upper incisors broke off after a light bump, leaving brown black stumps.",
         "diagnosis": "Traumatic stage of ECC.",
-        "viva_pearl": "Teeth weakened by caries fracture on small forces, age 36-48 months (TPD p510)."
+        "viva_pearl": "Teeth weakened by caries fracture on small forces, age 36-48 months (TPD4 p548)."
     },
     {
         "id": "spot_ch40_diagnodent",
@@ -9193,7 +9193,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ecc_type2_3",
-        "title": "Type II versus Type III ECC (TPD p509; TOP p210)",
+        "title": "Type II versus Type III ECC (TPD4 p547; TOP p210)",
         "table": [
             [
                 "Lower incisors",
@@ -9214,7 +9214,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_milk",
-        "title": "Human versus Bovine Milk (TPD p514)",
+        "title": "Human versus Bovine Milk (TPD4 p551)",
         "table": [
             [
                 "Lactose",

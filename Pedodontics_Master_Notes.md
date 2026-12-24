@@ -39129,11 +39129,11 @@ Draw a **tooth section** with four depths marked by the four lights and their im
 **Category:** Dental Caries | **Standard:** Long Essay Model | **Reading Time:** 13 min read
 
 ### High-Yield Key Points
-- ECC (AAPD): 1 or more decayed, missing (due to caries) or filled surfaces in any primary tooth in a child 71 months or younger (TPD Reference, p510).
-- S-ECC: any smooth-surface caries under 3 years; or dmfs of 4 or more (age 3), 5 (age 4), 6 (age 5) (TPD p510).
-- Fass 1962 gave the first comprehensive description, 'nursing bottle mouth' (TPD p509).
-- Three types: I mild to moderate, II moderate to severe, III severe (TPD p509; TOP Reference, p210).
-- Four stages: initial 10-18, damaged 18-24, deep 24-36, traumatic 36-48 months (TPD p510).
+- ECC (AAPD): 1 or more decayed, missing (due to caries) or filled surfaces in any primary tooth in a child 71 months or younger (TPD4 Reference, p546).
+- S-ECC: any smooth-surface caries under 3 years; or dmfs of 4 or more (age 3), 5 (age 4), 6 (age 5) (TPD4 p546).
+- Fass 1962 gave the first comprehensive description, 'nursing bottle mouth' (TPD4 p546).
+- Three types: I mild to moderate, II moderate to severe, III severe (TPD4 p547; TOP Reference, p210).
+- Four stages: initial 10-18, damaged 18-24, deep 24-36, traumatic 36-48 months (TPD4 p547-548).
 - Sequence: maxillary centrals, laterals, first molars, canines and second molars, then mandibular molars (TOP p212).
 - Mandibular incisors are spared by the tongue and saliva (TOP p212).
 
@@ -39149,16 +39149,18 @@ Draw a **tooth section** with four depths marked by the four lights and their im
 #### 1. Likely Exam Questions & Definitions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define and classify early childhood caries and describe its developmental stages. (*TPD questionnaire, p519*)
+* **Long Essay (15 Marks):** Define and classify early childhood caries and describe its developmental stages. (*TPD4 questionnaire, p556*)
 * **Short Notes (5 Marks each):** (a) Stages of nursing caries (*TOP p215*); (b) Terminologies of nursing caries (*TOP p215*); (c) Severe early childhood caries; (d) Clinical features of nursing caries.
-* **Brief Answers (2 Marks each):** (1) AAPD definition of ECC; (2) Why are mandibular incisors spared? (3) MDSMD; (4) Type II ECC; (5) Nursing bottle mouth.
+* **Brief Answers (2 Marks each):** (1) AAPD definition of ECC; (2) Why are mandibular incisors spared? (3) MDSMD; (4) Type II ECC; (5) Nursing bottle mouth; (6) AAPD definition as modified in 2014.
 
 ### Definitions (quote word for word)
-> **ECC, Davies (1998):** "Complex disease involving maxillary primary incisors within a month after eruption and spreading rapidly to other primary teeth is called childhood caries." *(TPD Reference, p509)*
+> **ECC, Davies (1998):** "Complex disease involving maxillary primary incisors within a month after eruption and spreading rapidly to other primary teeth is called childhood caries." *(TPD4 Reference, p546)*
 
-> **ECC, Abid Ismail (1998):** "Early childhood caries (ECC) is defined as occurrence of any sign of dental caries on the tooth surface during first 3 years of life." *(TPD Reference, p510)*
+> **ECC, Abid Ismail (1998):** "ECC is defined as occurrence of any sign of dental caries on the tooth surface during first 3 years of life." *(TPD4 Reference, p546)*
 
-> **ECC, AAPD:** "The disease of early childhood caries is the presence of 1 or more decayed (noncavitated or cavitated lesions), missing (due to caries), or filled tooth surfaces in any primary tooth in a child 71 months of age or younger. In children younger than 3 years of age, any sign of smooth-surface caries is indicative of severe early childhood caries (S-ECC). From ages 3 through 5, 1 or more cavitated, missing (due to caries), or filled smooth surfaces in primary maxillary anterior teeth or a decayed, missing, or filled score of >= 4 (age 3), >= 5 (age 4), or >= 6 (age 5) surfaces constitutes S-ECC." *(TPD Reference, p510)*
+> **ECC, AAPD:** "The disease of ECC is the presence of one or more decayed (noncavitated or cavitated lesions), missing (due to caries), or filled tooth surfaces in any primary tooth in a child 71 months of age or younger. In children younger than 3 years of age, any sign of smooth-surface caries is indicative of severe early childhood caries (S-ECC). From ages 3-5, one or more cavitated, missing (due to caries), or filled smooth surfaces in primary maxillary anterior teeth or a decayed, missing, or filled score of >= 4 (age 3), >= 5 (age 4), or >= 6 (age 5) surfaces constitutes S-ECC." *(TPD4 Reference, p546)*
+
+> **ECC, AAPD as modified in 2014:** "ECC is defined as the presence of one or more decayed (noncavitated or cavitated lesions), missing (due to caries), or filled tooth surfaces in any primary tooth in a child under the age of six." *(TPD4 Reference, p547)* Its definition of S-ECC is unchanged.
 
 > **Nursing caries (TOP):** "Nursing caries is an unique pattern of dental caries in very young children due to prolonged and improper feeding habits." *(TOP Reference, p208)*
 
@@ -39167,10 +39169,11 @@ The 2025 AAPD policy keeps the same definition, worded as a child 'less than 72 
 
 #### 2. History and Terminology
 
-* **Beltrami, 1930s:** les dents noire de tout-petits, 'black teeth of the very young' *(TPD Reference, p509)*.
-* **Dr Elias Fass, 1962:** first comprehensive description, **nursing bottle mouth** *(TPD p509)*.
+* Recognized as a clinical syndrome for decades; described as early as the middle of the last century *(TPD4 p546)*.
+* **Beltrami, 1930s:** les dents noire de tout-petits, 'black teeth of the very young' *(TPD4 Reference, p546)*.
+* **Dr Elias Fass, 1962:** first comprehensive description, **nursing bottle mouth** *(TPD4 p546)*.
 * **1978:** joint statement 'Nursing Bottle Caries' by the pedodontic and pediatric academies *(AAPD Policy, p1)*.
-* **1994, Centers for Disease Control and Prevention conference:** recommended the less specific term **ECC**, since the link between bottle habits and caries was **not absolute** *(TPD p509)*.
+* **1994, Centers for Disease Control and Prevention conference:** recommended the less specific term **ECC**, since the link between bottle habits and caries was **not absolute** *(TPD4 p546)*.
 
 ### Table 5.8: Terminologies and Definitions *(TOP Reference, p209; read from page image)*
 | Term | Author and year | Definition as given |
@@ -39187,25 +39190,25 @@ The 2025 AAPD policy keeps the same definition, worded as a child 'less than 72 
 | **RIECDD** (rampant infant and early childhood dental decay) | Horowitz, 1998 | It does define the age group affected by the disease and the usual rapidity of its development |
 | **Early childhood caries** | Davies, 1998 | A complex disease involving maxillary primary incisors within a month after eruption and spread rapidly to involve other primary teeth |
 
-**Newest term:** **MDSMD**, maternally derived Streptococcus mutans disease *(TPD p509, p518)*.
+**Newest term:** **MDSMD**, maternally derived Streptococcus mutans disease *(TPD4 p546, p555)*.
 
-[NOTE: 'nursing bottle mouth' is credited to Fass 1962 on TPD p509 and to Kroll 1967 on TPD p520 and TOP p209. TPD p518 calls Winter's 'nursing caries' (1966) the first terminology.]
+[NOTE: 'nursing bottle mouth' is credited to Fass 1962 on TPD4 p546 and to Kroll 1967 on TPD4 p557 and TOP p209. TPD4 p555 calls Winter's 'nursing caries' (1966) the first terminology.]
 
 
 #### 3. Classification of ECC
 
-Classification by **Wyne** (printed Wayne H) *(TPD Reference, p509; TOP Reference, Table 5.9, p210; read from page images)*.
+Classification by **Wyne** (the 3rd edition printed Wayne H) *(TPD4 Reference, p547; TOP Reference, Table 5.9, p210; read from page images)*.
 
 | Type | Teeth | Age | Cause |
 | :--- | :--- | :--- | :--- |
 | **Type I, mild to moderate** | **Isolated** lesions of molars and incisors; number increases as the cariogenic challenge persists | **2-5 years** | Cariogenic semi-solid (TOP: or solid) food and lack of oral hygiene |
 | **Type II, moderate to severe** | **Labiolingual** lesions of maxillary incisors, with or without molar caries depending on age (TOP). **Mandibular incisors unaffected** | Soon after eruption of teeth | Feeding bottle or at will breastfeeding or both, with or without poor oral hygiene. Unless controlled, proceeds to an advanced stage (TOP) |
-| **Type III, severe** | Almost **all teeth including lower incisors**; involves immune surfaces (TOP) | **3-5 years** (TOP) | Cariogenic food and poor oral hygiene (TPD); a combination of factors (TOP). **Rampant** |
+| **Type III, severe** | Almost **all teeth including lower incisors**; involves immune surfaces (TOP) | **3-5 years** (TOP) | Cariogenic food and poor oral hygiene (TPD4); a combination of factors (TOP). **Rampant** |
 
 
 #### 4. Developmental Stages
 
-### TPD Table *(TPD Reference, p510; read from page image)*
+### TPD4 Table *(TPD4 Reference, p547-548; read from page image)*
 | Stage | Age | Features |
 | :--- | :--- | :--- |
 | **I. Initial reversible** | **10-18 months** | Chalky white demineralization cervically, occasionally interproximally. **No pain** |
@@ -39237,7 +39240,7 @@ The decay pattern is **characteristic and pathognomonic** *(TOP Reference, p212)
 
 ### Why Mandibular Anterior Teeth Are Spared *(TOP p212)*
 * **Protection by the tongue.**
-* **Cleansing by saliva:** the duct orifice of the **sublingual glands** is very close to the lower incisors. (TPD p520 names the **submandibular** glands.)
+* **Cleansing by saliva:** the duct orifice of the **sublingual glands** is very close to the lower incisors. (TPD4 p557 names the **submandibular** glands.)
 
 ### Progression *(TOP p212)*
 **Dull white area** along the gum line of maxillary incisors, undetected by parents -> cavities at the neck in a **ring-like lesion** -> whole crown destroyed, leaving **brown black root stumps**.
@@ -39265,10 +39268,10 @@ US survey 2013-2018: overall prevalence unchanged, but **severe ECC increased si
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* S-ECC scores: **age plus one** (3 needs 4, 4 needs 5, 5 needs 6) *(TPD p510)*.
-* Stage words: **white, brown, deep, broken** *(TPD p510)*.
-* **Catch question:** lower incisors carious? Type III, not Type II *(TPD p509)*.
-* **Catch question:** Is a white spot ECC? Yes, noncavitated lesions count; on a smooth surface under 3 years it is S-ECC *(TPD p510)*.
+* S-ECC scores: **age plus one** (3 needs 4, 4 needs 5, 5 needs 6) *(TPD4 p546)*.
+* Stage words: **white, brown, deep, broken** *(TPD4 p547-548)*.
+* **Catch question:** lower incisors carious? Type III, not Type II *(TPD4 p547)*.
+* **Catch question:** Is a white spot ECC? Yes, noncavitated lesions count; on a smooth surface under 3 years it is S-ECC *(TPD4 p546)*.
 
 
 #### 8. Must-Draw Diagram: Stages of ECC
@@ -39289,9 +39292,9 @@ Draw **four pairs of maxillary incisors**: white cervical band, brown ring lesio
 | Cause | Semi-solid food, poor hygiene | Bottle or at will breastfeeding | Food and poor hygiene |
 
 
-##### Ages of the Stages: TPD versus TOP
+##### Ages of the Stages: TPD4 versus TOP
 
-| Stage | TPD | TOP |
+| Stage | TPD4 | TOP |
 | --- | --- | --- |
 | Initial | 10-18 months | 10-20 months |
 | Damaged | 18-24 months | 16-24 months |
@@ -39304,18 +39307,19 @@ Draw **four pairs of maxillary incisors**: white cervical band, brown ring lesio
 
 
 ### High-Yield Viva Voce Pearls
-- Define ECC according to AAPD. (Answer: 1 or more decayed, missing due to caries, or filled surfaces in any primary tooth in a child 71 months or younger [TPD p510].)
-- When is ECC severe under 3 years? (Answer: Any sign of smooth-surface caries [TPD p510].)
-- What dmfs score is S-ECC at age 4? (Answer: 5 or more [TPD p510].)
-- Who first comprehensively described infant caries? (Answer: Dr Elias Fass, 1962 [TPD p509].)
-- Who coined nursing caries? (Answer: Winter, 1966 [TPD p509].)
-- Expand MDSMD. (Answer: Maternally derived Streptococcus mutans disease [TPD p509].)
+- Define ECC according to AAPD. (Answer: 1 or more decayed, missing due to caries, or filled surfaces in any primary tooth in a child 71 months or younger [TPD4 p546].)
+- What age limit did the AAPD use in its 2014 definition? (Answer: Under the age of six [TPD4 p547].)
+- When is ECC severe under 3 years? (Answer: Any sign of smooth-surface caries [TPD4 p546].)
+- What dmfs score is S-ECC at age 4? (Answer: 5 or more [TPD4 p546].)
+- Who first comprehensively described infant caries? (Answer: Dr Elias Fass, 1962 [TPD4 p546].)
+- Who coined nursing caries? (Answer: Winter, 1966 [TPD4 p546].)
+- Expand MDSMD. (Answer: Maternally derived Streptococcus mutans disease [TPD4 p546].)
 - Who used 'tooth cleaning neglect' and why? (Answer: Moss, 1996, to shift emphasis from the bottle to cleaning [TOP p209].)
-- Which type spares the lower incisors? (Answer: Type II [TPD p509].)
-- Which type is rampant? (Answer: Type III [TPD p509].)
-- Age of the initial stage? (Answer: 10-18 months [TPD p510]; 10-20 months [TOP p738].)
-- In which stage does cold cause pain? (Answer: Stage II, damaged carious stage [TPD p510].)
-- In which stage do teeth fracture? (Answer: Stage IV, traumatic [TPD p510].)
+- Which type spares the lower incisors? (Answer: Type II [TPD4 p547].)
+- Which type is rampant? (Answer: Type III [TPD4 p547].)
+- Age of the initial stage? (Answer: 10-18 months [TPD4 p547]; 10-20 months [TOP p738].)
+- In which stage does cold cause pain? (Answer: Stage II, damaged carious stage [TPD4 p547].)
+- In which stage do teeth fracture? (Answer: Stage IV, traumatic [TPD4 p548].)
 - First teeth affected? (Answer: Maxillary central incisors [TOP p212].)
 - Why are mandibular incisors spared? (Answer: Tongue protection and cleansing saliva near the duct orifice [TOP p212].)
 - Prevalence in Manipal? (Answer: 65.5 percent, 1996 [TOP p210].)
@@ -39329,16 +39333,16 @@ Draw **four pairs of maxillary incisors**: white cervical band, brown ring lesio
 **Category:** Dental Caries | **Standard:** Long Essay Model | **Reading Time:** 14 min read
 
 ### High-Yield Key Points
-- Visible plaque alone classified 91 percent of children correctly into risk groups (Alaluusua and Malmivirta) (TPD Reference, p512).
-- Mutans streptococci: insoluble glucans, intracellular polysaccharide, lactic acid, aciduricity, dextranase (TPD p512).
-- They need a nonshedding surface, so appear as the first teeth erupt (TPD p512).
-- Maternal count of 10^5 CFU: 52 percent infant infection; 10^3 or below: 6 percent (TPD p512).
-- Bottle use beyond age 1 is a major risk factor, but the bottle is not the sole factor (TPD p512-513).
-- Glucose clears slowest from labial maxillary incisors and buccal mandibular molars (Hanaki 1993) (TPD p513).
-- Bovine milk is not cariogenic and may be cariostatic through casein (TPD p513-514).
+- Visible plaque alone classified 91 percent of children correctly into risk groups (Alaluusua and Malmivirta) (TPD4 Reference, p549).
+- Mutans streptococci: insoluble glucans, intracellular polysaccharide, lactic acid, aciduricity, dextranase (TPD4 p549).
+- They need a nonshedding surface, so appear as the first teeth erupt (TPD4 p549).
+- Maternal count of 10^5 CFU: 52 percent infant infection; 10^3 or below: 6 percent (TPD4 p549).
+- Bottle use beyond age 1 is a major risk factor, but the bottle is not the sole factor (TPD4 p550).
+- Glucose clears slowest from labial maxillary incisors and buccal mandibular molars (Hanaki 1993) (TPD4 p550).
+- Bovine milk is not cariogenic and may be cariostatic through casein (TPD4 p551).
 
 > [!TIP]
-> **Clinical Pearl:** At night salivary flow and swallowing fall: a sweet bottle in bed bathes the maxillary incisors, where clearance is already slowest (TPD p513; TOP Reference, p212).
+> **Clinical Pearl:** At night salivary flow and swallowing fall: a sweet bottle in bed bathes the maxillary incisors, where clearance is already slowest (TPD4 p550; TOP Reference, p212).
 
 > [!NOTE]
 > **Layman's Intuition — A Night-Long Party:**
@@ -39349,16 +39353,16 @@ Draw **four pairs of maxillary incisors**: white cervical band, brown ring lesio
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain the primary and secondary etiological factors of ECC. (*TPD questionnaire, p519*)
-* **Short Notes (5 Marks each):** (a) Role of mutans streptococci in ECC (*TPD p519*); (b) Infant feeding patterns and caries; (c) Bovine and human milk; (d) Oral clearance.
+* **Long Essay (15 Marks):** Explain the primary and secondary etiological factors of ECC. (*TPD4 questionnaire, p556*)
+* **Short Notes (5 Marks each):** (a) Role of mutans streptococci in ECC (*TPD4 p556*); (b) Infant feeding patterns and caries; (c) Bovine and human milk; (d) Oral clearance.
 * **Brief Answers (2 Marks each):** (1) Virulence factors of S. mutans; (2) Transmission of mutans streptococci; (3) Casein; (4) Sucrose; (5) Role of saliva.
 
 
 #### 2. Overview of ECC
 
-In infants the flora and host defence are still being established, and the teeth are newly erupted, immature and may be hypoplastic, so ECC may have **unique risk factors** *(TPD Reference, p511)*.
+In infants the flora and host defence are still being established, and the teeth are newly erupted, immature and may be hypoplastic, so ECC may have **unique risk factors** *(TPD4 Reference, p547)*.
 
-### Flowchart *(TPD p510; read from page image)*
+### Flowchart *(TPD4 p547; read from page image)*
 Sugars (cariogenicity, frequency, oral clearance) -> **fermentable carbohydrates + cariogenic bacteria** -> **acids** -> **demineralization** -> **tooth surface** -> **ECC**.
 
 | Influence | Acts on |
@@ -39374,7 +39378,7 @@ TOP applies the **caries tetralogy**: microorganism, substrate, host and time; t
 
 #### 3. Dental Plaque
 
-*(TPD Reference, p511-512)*
+*(TPD4 Reference, p548-549)*
 * **Pellicle:** lubrication, protection from acid, prevention of crystal growth, role in remineralization, modulation of flora.
 * **Without** fermentable carbohydrate: **acetate, propionate, butyrate**. **With** it: mainly **lactate**, with a pH drop.
 * **pH rise:** alkaline products; base-generating metabolism is a significant determinant of cariogenicity.
@@ -39383,9 +39387,9 @@ TOP applies the **caries tetralogy**: microorganism, substrate, host and time; t
 
 #### 4. Mutans Streptococci
 
-**S. mutans and S. sobrinus** are most commonly isolated *(TPD Reference, p512)*.
+**S. mutans and S. sobrinus** are most commonly isolated *(TPD4 Reference, p549)*.
 
-### Virulence *(TPD p512)*
+### Virulence *(TPD4 p549)*
 | Trait | Effect |
 | :--- | :--- |
 | **Alpha-1,3 rich water insoluble glucans** from sucrose (Tanzer et al. 1984) | Irreversible adhesion; thicker plaque; faster sugar diffusion and acid in deep layers (Van Houte et al. 1985) |
@@ -39394,16 +39398,16 @@ TOP applies the **caries tetralogy**: microorganism, substrate, host and time; t
 | **Aciduricity** | Persists under cariogenic conditions |
 | **Dextranase** | Replaces earlier dextran producers such as S. sanguis (Tanzer 1989) |
 
-### Colonization *(p512)*
+### Colonization *(p549)*
 * **Initial attachment** is independent of sucrose: adhesins (printed 'adhesions') bind salivary proteins.
 * Without sucrose S. sanguis has a higher affinity for pellicle. **With sucrose**, mutans streptococci adhere irreversibly through glucans made by **glucosyltransferases** (Bowen et al. 1991; Loesche 1986).
 
-### Establishment in Infants *(p512)*
+### Establishment in Infants *(p549)*
 * Not usually cultured before teeth erupt: they need a **nonshedding surface**. First found with the first primary teeth or with **obturators for palatal clefts**.
 * Infection rises with **age and number of teeth**.
 * **Earlier colonization, higher caries risk** (Berkovitz et al. 1980; Caufield 1993). **Kohler 1988:** 89 percent of children colonized at age 2 had a higher DMFT at 4 years than noncolonized children.
 
-### Transmission *(p512)*
+### Transmission *(p549)*
 | Maternal salivary count | Infection rate in children |
 | :--- | :--- |
 | **10^5 CFU** | **52 percent** |
@@ -39416,7 +39420,7 @@ TOP adds: S. mutans is more evident in **rapid and smooth surface** caries, less
 
 #### 5. Infant Feeding Patterns and Tooth Brushing
 
-### Feeding *(TPD Reference, p512-513)*
+### Feeding *(TPD4 Reference, p550)*
 * A baby bottle in bed is reported by **18 to 85 percent** of parents.
 * The bottle is **not the sole factor**; **length of night contact** matters. It is common in children with and without anterior caries.
 * **Bottle use beyond age 1** is a **major risk factor**; children with caries stop the bottle **4-7 months later** (Marino et al. 1989).
@@ -39428,21 +39432,21 @@ Bovine milk or formula; human milk at will or on demand; fruit juices and sweet 
 ### AAPD View *(AAPD Policy, p2)*
 Night bottle with sweet drinks, continuous sippy or no-spill cup, and frequent sweet snacks increase risk. **On demand or nocturnal breastfeeding beyond the first year** is associated with ECC, though the benefits of breastfeeding are clear.
 
-### Tooth Brushing *(TPD p513)*
+### Tooth Brushing *(TPD4 p550)*
 ECC begins on surfaces easily reached by a brush. Frequent brushing and better hygiene go with lower caries; the difficulty in studies is measuring frequency and quality of plaque removal.
 
 
 #### 6. Saliva, Sugars and Oral Clearance
 
-### Saliva *(TPD Reference, p513)*
+### Saliva *(TPD4 Reference, p550)*
 Main host defence: clears food, buffers acid, mediates selective adhesion. Antimicrobials: **lysozyme, lactoferrin, agglutinins** (mucins, agglutinating glycoproteins, fibronectin, lysozyme, secretory immunoglobulins). All depend on **flow rate**.
 
-### Sugars *(p513)*
+### Sugars *(p550)*
 * **Sucrose, glucose, fructose** in juices, vitamin C drinks and solids are the main sugars.
 * **Sucrose** is most important: the only substrate for plaque **dextrans** (Newbrun 1982), needed for adherence.
 * **High frequency**, from the bottle and from sweet solids: more acid plaque, dominance of aciduric mutans streptococci and too little time for remineralization.
 
-### Oral Clearance *(p513)*
+### Oral Clearance *(p550)*
 * Sugar at **sleep time**: low salivary flow prolongs contact.
 * **Hanaki et al. 1993:** glucose clears slowest from the **labial maxillary incisors** and **buccal mandibular molars**, partly explaining lesion sites (maxillary incisors and first molars).
 * TOP: in sleep both **salivary flow and the swallowing reflex** decrease *(TOP Reference, p212)*.
@@ -39450,12 +39454,12 @@ Main host defence: clears food, buffers acid, mediates selective adhesion. Antim
 
 #### 7. Milk and Fluorides
 
-### Bovine Milk *(TPD Reference, p513-514)*
+### Bovine Milk *(TPD4 Reference, p551)*
 * Most studies: **not cariogenic**; may be **cariostatic**. In vitro it lowers enamel solubility; cheese extracts prevented softening by sucrose.
 * **Mechanisms:** less demineralization, more remineralization, more calcium and phosphate in plaque, better plaque buffering.
 * **Casein** (printed as mu-casein, sodium caseinate and alpha-casein) concentrates in pellicle and inhibits adherence of mutans streptococci and their glucosyltransferases (Reynolds et al. 1995).
 
-### Human Milk *(p514)*
+### Human Milk *(p551)*
 | Component | Human | Bovine |
 | :--- | :--- | :--- |
 | Lactose | **7%** | 3% |
@@ -39464,9 +39468,9 @@ Main host defence: clears food, buffers acid, mediates selective adhesion. Antim
 
 Differences are probably insignificant for cariogenicity (1976). The link with caries is confounded by infection, hypoplasia, sugar, education and socioeconomic status.
 
-[NOTE: TOP implicates bovine milk, formula and human milk in nursing caries because of their **lactose** *(TOP Reference, p208)*; TPD says milk is not cariogenic *(p513)*.]
+[NOTE: TOP implicates bovine milk, formula and human milk in nursing caries because of their **lactose** *(TOP Reference, p208)*; TPD4 says milk is not cariogenic *(p551)*.]
 
-### Fluorides *(p514)*
+### Fluorides *(p551)*
 * Little information on topical fluoride in the early primary dentition for ECC.
 * Even low levels reduce subsurface dissolution and deposit **fluoridated apatite** in the surface zone.
 * In plaque, fluoride affects **proton extruding ATPases**: cytoplasm acidifies and glycolytic enzymes are inhibited, reducing acid tolerance.
@@ -39474,10 +39478,10 @@ Differences are probably insignificant for cariogenicity (1976). The link with c
 
 #### 8. High-Yield Viva Pearls & Rapid Review
 
-* Maternal count: **10^5 gives 52 percent, 10^3 gives 6 percent** *(TPD p512)*.
-* Virulence: **glucan, IPS, acid, aciduric, dextranase** *(TPD p512)*.
-* **Catch question:** does S. mutans need sucrose to attach first? No, only for irreversible adhesion *(TPD p512)*.
-* **Catch question:** is milk cariogenic? TPD: no *(p513)*; TOP: implicated for its lactose *(p208)*.
+* Maternal count: **10^5 gives 52 percent, 10^3 gives 6 percent** *(TPD4 p549)*.
+* Virulence: **glucan, IPS, acid, aciduric, dextranase** *(TPD4 p549)*.
+* **Catch question:** does S. mutans need sucrose to attach first? No, only for irreversible adhesion *(TPD4 p549)*.
+* **Catch question:** is milk cariogenic? TPD4: no *(p551)*; TOP: implicated for its lactose *(p208)*.
 
 
 #### 9. Must-Draw Diagram: Overview of ECC
@@ -39511,20 +39515,20 @@ Draw the **flowchart** from sugars and bacteria through acids and demineralizati
 
 
 ### High-Yield Viva Voce Pearls
-- What percentage of children did visible plaque classify correctly? (Answer: 91 percent, Alaluusua and Malmivirta [TPD p512].)
-- Which acid predominates when carbohydrate is present? (Answer: Lactate [TPD p511].)
-- Name five virulence traits of mutans streptococci. (Answer: Insoluble glucans, intracellular polysaccharide, lactic acid, aciduricity, dextranase [TPD p512].)
-- Why are mutans streptococci absent before teeth erupt? (Answer: They need a nonshedding surface [TPD p512].)
-- Where else can they colonize before teeth? (Answer: Obturators for palatal clefts [TPD p512].)
-- Infant infection rate at a maternal count of 10^5 CFU? (Answer: 52 percent [TPD p512].)
-- Infection rate at 10^3 or below? (Answer: 6 percent [TPD p512].)
+- What percentage of children did visible plaque classify correctly? (Answer: 91 percent, Alaluusua and Malmivirta [TPD4 p549].)
+- Which acid predominates when carbohydrate is present? (Answer: Lactate [TPD4 p549].)
+- Name five virulence traits of mutans streptococci. (Answer: Insoluble glucans, intracellular polysaccharide, lactic acid, aciduricity, dextranase [TPD4 p549].)
+- Why are mutans streptococci absent before teeth erupt? (Answer: They need a nonshedding surface [TPD4 p549].)
+- Where else can they colonize before teeth? (Answer: Obturators for palatal clefts [TPD4 p549].)
+- Infant infection rate at a maternal count of 10^5 CFU? (Answer: 52 percent [TPD4 p549].)
+- Infection rate at 10^3 or below? (Answer: 6 percent [TPD4 p549].)
 - How much greater is infection above 100,000 CFU in TOP? (Answer: Nine times [TOP p208].)
-- At what age does bottle use become a major risk factor? (Answer: Beyond 1 year [TPD p513].)
-- Why is sucrose most important? (Answer: Only substrate for bacterial synthesis of plaque dextrans [TPD p513].)
-- Where is glucose clearance slowest? (Answer: Labial of maxillary incisors and buccal of mandibular molars [TPD p513].)
-- Which milk protein is protective? (Answer: Casein [TPD p513-514].)
-- Lactose in human versus bovine milk? (Answer: 7 versus 3 percent [TPD p514].)
-- How does fluoride reduce acid tolerance? (Answer: It affects proton extruding ATPases, acidifying the cytoplasm [TPD p514].)
+- At what age does bottle use become a major risk factor? (Answer: Beyond 1 year [TPD4 p550].)
+- Why is sucrose most important? (Answer: Only substrate for bacterial synthesis of plaque dextrans [TPD4 p550].)
+- Where is glucose clearance slowest? (Answer: Labial of maxillary incisors and buccal of mandibular molars [TPD4 p550].)
+- Which milk protein is protective? (Answer: Casein [TPD4 p551].)
+- Lactose in human versus bovine milk? (Answer: 7 versus 3 percent [TPD4 p551].)
+- How does fluoride reduce acid tolerance? (Answer: It affects proton extruding ATPases, acidifying the cytoplasm [TPD4 p551].)
 - Which organisms besides mutans streptococci are linked with ECC? (Answer: Scardovia wiggsiae, Veillonella and Candida [AAPD p2].)
 
 
@@ -39535,15 +39539,16 @@ Draw the **flowchart** from sugars and bacteria through acids and demineralizati
 **Category:** Dental Caries | **Standard:** Short Note Model | **Reading Time:** 7 min read
 
 ### High-Yield Key Points
-- Host defence aims to prevent colonization, since hard tissues are immunologically inactive (TPD Reference, p514).
-- sIgA from saliva; IgG from serum and crevicular fluid (TPD p514).
-- Teeth are most susceptible just after eruption, before maturation (TPD p514).
-- Some ethnic groups show ECC rates of 70 to 80 percent (TPD p514).
-- Unexpected finding: higher caregiver knowledge, more caries (TPD p515).
+- Host defence aims to prevent colonization, since hard tissues are immunologically inactive (TPD4 Reference, p551).
+- sIgA from saliva; IgG from serum and crevicular fluid (TPD4 p551).
+- Teeth are most susceptible just after eruption, before maturation (TPD4 p551).
+- Some ethnic groups show ECC rates of 70 to 80 percent (TPD4 p551).
+- Background factors include low income, mother with 10 or more decayed teeth, maternal age under 22 years and more than 4 snacks a day (TPD4 p552).
+- Unexpected finding: higher caregiver knowledge, more caries (TPD4 p552).
 - TOP adds over-indulgence, crowded homes, less sleep, malnutrition, iron deficiency, lead, birth weight under 2500 g (TOP Reference, p212).
 
 > [!TIP]
-> **Clinical Pearl:** Teaching alone does not prevent ECC: knowledge did not protect the children in the study quoted by TPD, so behaviour and access must change too (TPD p515).
+> **Clinical Pearl:** Teaching alone does not prevent ECC: knowledge did not protect the children in the study quoted by TPD4, so behaviour and access must change too (TPD4 p552).
 
 > [!NOTE]
 > **Layman's Intuition — Why Some Houses Leak:**
@@ -39554,29 +39559,42 @@ Draw the **flowchart** from sugars and bacteria through acids and demineralizati
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Discuss the secondary etiological factors of ECC. (*TPD questionnaire, p519*)
+* **Long Essay (15 Marks):** Discuss the secondary etiological factors of ECC. (*TPD4 questionnaire, p556*)
 * **Short Notes (5 Marks each):** (a) Predisposing factors of nursing caries (*TOP p215*); (b) Immunological factors in ECC; (c) Socioeconomic status and ECC.
-* **Brief Answers (2 Marks each):** (1) sIgA; (2) Enamel maturation; (3) Acid fruit drinks; (4) Stress and caries; (5) Low birth weight.
+* **Brief Answers (2 Marks each):** (1) sIgA; (2) Enamel maturation; (3) Acid fruit drinks; (4) Stress and caries; (5) Low birth weight; (6) Maternal background factors in ECC.
 
 
 #### 2. Host Factors
 
 | Factor | Points |
 | :--- | :--- |
-| **Immunological** *(TPD Reference, p514)* | Specific: **sIgA** (saliva), **IgG** (serum and gingival crevicular fluid); nonspecific salivary antimicrobials. sIgA inhibits adherence, agglutinates and neutralizes enzymes, but there is **little evidence** that natural sIgA protects against caries (Brandtzaeg 1979) |
-| **Tooth maturation and defects** *(TPD p514)* | Most susceptible **immediately after eruption**, before final maturation; structural defects add risk |
+| **Immunological** *(TPD4 Reference, p551)* | Specific: **sIgA** (saliva), **IgG** (serum and gingival crevicular fluid); nonspecific salivary antimicrobials. sIgA inhibits adherence, agglutinates and neutralizes enzymes, but there is **little evidence** that natural sIgA protects against caries (Brandtzaeg 1979) |
+| **Tooth maturation and defects** *(TPD4 p551)* | Most susceptible **immediately after eruption**, before final maturation; structural defects add risk |
 | **Host in TOP** *(TOP Reference, p212)* | Hypomineralization or hypoplasia; **thin enamel** of primary teeth allows early spread; developmental grooves retain plaque |
 
 
 #### 3. Social and Behavioral Factors
 
-| Factor | Points *(TPD Reference, p514-515)* |
+| Factor | Points *(TPD4 Reference, p551-552)* |
 | :--- | :--- |
 | **Race and ethnicity** | Rates of **70 to 80 percent** in some ethnic areas. **Milnes:** so pervasive that parents consider it a normal childhood disease. Postulated: cultural norms, prenatal diet causing hypoplasia, care of primary teeth, child rearing, access to care, cost and availability |
 | **Socioeconomic status** | Financial, social and material disadvantage reduces self-care, professional care and a healthy environment |
 | **Dental knowledge** | Thought necessary for prevention, but **the higher the caregiver's knowledge, the more the caries** in the group studied |
 | **Stress** | Greater in families with financial and social instability. **Brown:** parents' dental anxiety relates positively to children's caries. Effect on immunity, coping or behavior needs study |
 | **Acid fruit drink** | Acid lowers oral pH; with sugar it enhances fermentation and demineralization |
+
+### Background Factors Associated with ECC *(TPD4 p552; read from page image)*
+| Authors | Socioeconomic and maternal | Diet, feeding and hygiene |
+| :--- | :--- | :--- |
+| **Thitasomakul et al. (2009)** | Children aged 12-18 months; low income; mothers without a daily intake of milk; no calcium in pregnancy; mother's poor oral health; mothers with only primary school education; mothers with **10 or more decayed teeth** | Breastfed; not fed cooked rice or commercial cereal by 3 months; soft drinks at 9 months; local traditional desserts at 9 months; vegetables started later than 6 months; sweetened food; sugary food by 5 months; soft drinks; sugary snacks; teeth not brushed at 9 months |
+| **Nunn et al. (2009)** | Race; parent's education; annual household income; history of a child's visit to the dentist | - |
+| **Barnabe et al. (2010)** | **Gini coefficient** (extra: a measure of income inequality) | - |
+| **Niji et al. (2010)** | Mother's age at childbirth **under 22 years** | Between meal snacks **more than 4 times a day**; caries activity test score at 1.5 years equal to or greater than +1.5 |
+| **Tyagi (2008)** | - | Bottle fed; use of dummy or pacifier |
+| **Tiberia et al. (2007)** | Being Caucasian | Leaving the bottle with the child; problems brushing; holding liquids in the mouth for a prolonged time |
+| **Feldens et al. (2010)** | Maternal schooling; per capita income; teeth at 12 months | Duration and frequency of breastfeeding; night-time bottle of liquids other than milk; high density of sugar; high density of lipids |
+
+[NOTE: the table groups these only by author; the split into two columns is ours.]
 
 
 #### 4. Other Predisposing Factors in TOP and AAPD
@@ -39589,10 +39607,10 @@ Draw the **flowchart** from sugars and bacteria through acids and demineralizati
 
 #### 5. High-Yield Viva Pearls & Rapid Review
 
-* **sIgA from saliva, IgG from crevicular fluid** *(TPD p514)*.
+* **sIgA from saliva, IgG from crevicular fluid** *(TPD4 p551)*.
 * Birth weight cut-off **2500 g** *(TOP p212)*.
-* **Catch question:** is the tooth safest just after eruption? No, it is most susceptible *(TPD p514)*.
-* **Catch question:** does natural sIgA protect against caries? Little evidence *(TPD p514)*.
+* **Catch question:** is the tooth safest just after eruption? No, it is most susceptible *(TPD4 p551)*.
+* **Catch question:** does natural sIgA protect against caries? Little evidence *(TPD4 p551)*.
 
 
 #### 6. Must-Draw Diagram: Layers of Influence
@@ -39608,7 +39626,7 @@ Draw **three rings** around the tooth: host factors, family factors and society.
 | --- | --- | --- |
 | Nature | Directly in the caries process | Modify risk |
 | Examples | Plaque, mutans streptococci, feeding, sugars, clearance, saliva | Immunity, tooth defects, ethnicity, socioeconomic status, knowledge, stress |
-| TPD page | p511-514 | p514-515 |
+| TPD4 page | p547-551 | p551-552 |
 
 
 ##### sIgA versus IgG
@@ -39625,15 +39643,17 @@ Draw **three rings** around the tooth: host factors, family factors and society.
 
 
 ### High-Yield Viva Voce Pearls
-- Which immunoglobulin comes from saliva? (Answer: Secretory IgA [TPD p514].)
-- Source of IgG in the mouth? (Answer: Serum and gingival crevicular fluid [TPD p514].)
-- Does natural sIgA protect against caries? (Answer: There is little evidence [TPD p514].)
-- When is a tooth most susceptible? (Answer: Immediately after eruption, before final maturation [TPD p514].)
-- ECC rate in some ethnic areas? (Answer: 70 to 80 percent [TPD p514].)
-- Who noted that parents see ECC as normal? (Answer: Milnes [TPD p514].)
-- What surprising finding concerned dental knowledge? (Answer: More caregiver knowledge, more caries [TPD p515].)
-- What did Brown show? (Answer: A positive relation between parents' dental anxiety and children's caries [TPD p515].)
-- How do acid fruit drinks act? (Answer: They lower oral pH and, with sugar, enhance fermentation [TPD p514].)
+- Which immunoglobulin comes from saliva? (Answer: Secretory IgA [TPD4 p551].)
+- Source of IgG in the mouth? (Answer: Serum and gingival crevicular fluid [TPD4 p551].)
+- Does natural sIgA protect against caries? (Answer: There is little evidence [TPD4 p551].)
+- When is a tooth most susceptible? (Answer: Immediately after eruption, before final maturation [TPD4 p551].)
+- ECC rate in some ethnic areas? (Answer: 70 to 80 percent [TPD4 p551].)
+- Who noted that parents see ECC as normal? (Answer: Milnes [TPD4 p552].)
+- What surprising finding concerned dental knowledge? (Answer: More caregiver knowledge, more caries [TPD4 p552].)
+- What did Brown show? (Answer: A positive relation between parents' dental anxiety and children's caries [TPD4 p552].)
+- How do acid fruit drinks act? (Answer: They lower oral pH and, with sugar, enhance fermentation [TPD4 p552].)
+- Name maternal factors linked with ECC by Thitasomakul. (Answer: Low income, poor oral health, primary education only, 10 or more decayed teeth, no calcium in pregnancy [TPD4 p552].)
+- Snack frequency linked with ECC by Niji? (Answer: More than 4 between-meal snacks a day [TPD4 p552].)
 - Low birth weight limit? (Answer: Less than 2500 g [TOP p212].)
 - Which deficiency impairs salivary glands? (Answer: Iron deficiency [TOP p212].)
 - Which metal excess impairs salivary glands? (Answer: Lead [TOP p212].)
@@ -39647,16 +39667,16 @@ Draw **three rings** around the tooth: host factors, family factors and society.
 **Category:** Dental Caries | **Standard:** Long Essay Model | **Reading Time:** 13 min read
 
 ### High-Yield Key Points
-- Three approaches: community education, clinic-based care, home dietary and self-care habits (TPD Reference, p515).
-- RAPIDD scale: 38 items, 5 points, 4 constructs; stages precontemplative, contemplative, action (TPD p515-516).
-- Stop BBTD: prevalence fell 33, 18 and 27 percent in high, medium and low intensity sites after 3 years (TPD p516).
-- Mother and infant genotypes of mutans streptococci identical in 71 percent of pairs (TPD p516).
+- Three approaches: community education, clinic-based care, home dietary and self-care habits (TPD4 Reference, p553).
+- RAPIDD scale: 38 items, 5 points, 4 constructs; stages precontemplative, contemplative, action (TPD4 p553).
+- Stop BBTD: prevalence fell 33, 18 and 27 percent in high, medium and low intensity sites after 3 years (TPD4 p554).
+- Mother and infant genotypes of mutans streptococci identical in 71 percent of pairs (TPD4 p554).
 - Dental home within 6 months of the first tooth and no later than 12 months (AAPD Policy, p2).
 - Toothpaste 1000 ppm: smear under 3 years (0.1 mg F), pea size 3-6 years (0.25 mg F) (AAPD p2).
 - Varnish 5 percent NaF, 22,500 ppm, for children at risk (AAPD p2).
 
 > [!TIP]
-> **Clinical Pearl:** Treat the mother to protect the child: children of treated high-count mothers had a DMFT of 5.2 against 8.6 in controls (TPD p516).
+> **Clinical Pearl:** Treat the mother to protect the child: children of treated high-count mothers had a DMFT of 5.2 against 8.6 in controls (TPD4 p554).
 
 > [!NOTE]
 > **Layman's Intuition — Guarding the Gate:**
@@ -39668,24 +39688,24 @@ Draw **three rings** around the tooth: host factors, family factors and society.
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Discuss the prevention of early childhood caries.
-* **Short Notes (5 Marks each):** (a) RAPIDD scale; (b) Fluoride protocol for ECC patients (*TPD questionnaire, p519*); (c) Prevention of transmission of cariogenic bacteria; (d) Barriers in ECC (*TPD p519*).
+* **Short Notes (5 Marks each):** (a) RAPIDD scale; (b) Fluoride protocol for ECC patients (*TPD4 questionnaire, p556*); (c) Prevention of transmission of cariogenic bacteria; (d) Barriers in ECC (*TPD4 p556*).
 * **Brief Answers (2 Marks each):** (1) Stop BBTD; (2) Smear versus pea-sized toothpaste; (3) Dental home; (4) Juice limits; (5) Risk-based treatment.
 
 
 #### 2. Strategy and Recommended Maneuvers
 
-* **Screen from the first year of life**; target high-risk children with varnish, fluoridated dentifrice, supplements, sealants, diet counseling and chlorhexidine *(TPD Reference, p515)*.
-* **Three approaches** *(p515)*: (1) community-based education of mothers; (2) examination and preventive care in clinics; (3) dietary and self-care habits at home.
+* **Screen from the first year of life**; target high-risk children with varnish, fluoridated dentifrice, supplements, sealants, diet counseling and chlorhexidine *(TPD4 Reference, p553)*.
+* **Three approaches** *(p553)*: (1) community-based education of mothers; (2) examination and preventive care in clinics; (3) dietary and self-care habits at home.
 
-| Target *(TPD p515; read from page image)* | Interventions |
+| Target *(TPD4 p553; read from page image)* | Interventions |
 | :--- | :--- |
-| **All infants and toddlers** | Education; fluoride dentifrices; prenatal fluoride supplements (as printed) |
+| **All infants and babies** | Education; fluoride dentifrices; prenatal fluoride supplements (as printed) |
 | **All infants before 1 year** | Early detection |
 | **High-ECC risk groups** | Chlorhexidine varnish; dietary counseling; fluoride supplements; fluoride varnish; sealants; xylitol substitutes; control of mother-infant infection |
 | **High-ECC risk communities** | Education |
 | **Community** | Water fluoridation |
 
-### Table 41.1: Risk-Based Treatment *(TPD p517; read from page image)*
+### Table 41.1: Risk-Based Treatment *(TPD4 p554; read from page image)*
 | No signs or low risk | Signs or high risk |
 | :--- | :--- |
 | Fluoridated dentifrices; review of dietary and oral hygiene | Fluoride varnish; sealants; chlorhexidine varnish; xylitol pacifiers; fluoridated supplements and dentifrices; dietary counseling |
@@ -39693,7 +39713,7 @@ Draw **three rings** around the tooth: host factors, family factors and society.
 
 #### 3. RAPIDD Scale
 
-**Readiness Assessment of Parents concerning Infant Dental Decay** *(TPD Reference, p515-516)*
+**Readiness Assessment of Parents concerning Infant Dental Decay** *(TPD4 Reference, p553)*
 * Finds the parent's **stage of change**: precontemplative, contemplative or action. Based on **Prochaska and DiClemente**.
 * **38 items** on a **5-point scale** (strongly agree to strongly disagree), read to the caretaker in the native language.
 * **Four constructs:** openness to health information; valuing dental health; convenience and change difficulty; child permissiveness.
@@ -39703,7 +39723,7 @@ Draw **three rings** around the tooth: host factors, family factors and society.
 
 #### 4. Community Education and Prevention of Transmission
 
-### Community Program *(TPD Reference, p516)*
+### Community Program *(TPD4 Reference, p553-554)*
 * American Indian and Alaskan native communities; aim: **50 percent** reduction in **5 years**; logo **'Stop BBTD'** (baby bottle tooth decay); one-to-one counseling.
 
 | Site | Training | ECC reduction after 3 years |
@@ -39712,16 +39732,16 @@ Draw **three rings** around the tooth: host factors, family factors and society.
 | **Medium intensity** | Coordinators attended one session | **18 percent** |
 | **Low intensity** | Material mailed, no training | **27 percent** |
 
-Changes in feeding practice are **modest** even with community involvement *(p516)*.
+Changes in feeding practice are **modest** even with community involvement *(p553)*.
 
-### Preventing Transmission *(TPD p516)*
+### Preventing Transmission *(TPD4 p554)*
 * Mother and infant genotypes identical in **71 percent** of pairs.
 * Mothers with at least **10^6** mutans streptococci (printed 'per mm'): education, hygiene instruction, treatment, tooth cleaning, **2 percent sodium fluoride** and varnish, from child age **3-8 months to 3 years**. DMFT: **5.2** (test) versus **8.6** (control).
 
 
 #### 5. Fluoride Schedule
 
-### Table 41.2: Supplement Dosage, mg F per Day *(TPD Reference, p517; read from page image)*
+### Table 41.2: Supplement Dosage, mg F per Day *(TPD4 Reference, p554; read from page image)*
 | Age (years) | Water < 0.3 ppm | 0.3-0.7 ppm | > 0.7 ppm |
 | :--- | :--- | :--- | :--- |
 | **0-2** | 0.25 | 0.00 | 0.00 |
@@ -39759,23 +39779,23 @@ Changes in feeding practice are **modest** even with community involvement *(p51
 
 #### 7. Barriers and Research Needs
 
-### Barriers *(TPD Reference, p516)*
+### Barriers *(TPD4 Reference, p554)*
 1. Lack of involvement and commitment of dental and health organizations.
 2. No shared vision of the problem, its prevention or who is responsible.
 3. No integrated plan for social, economic and nutritional issues of low socioeconomic groups.
 4. Weak direct support for research.
 5. Dental health is not a priority of most programs and insurance packages.
 
-### Model for Prevention: Consensus Needed *(TPD p518)*
+### Model for Prevention: Consensus Needed *(TPD4 p554)*
 Definition and applicable age; larger, representative studies; longitudinal natural history; role of the baby bottle; screening integrated with pediatricians; role of professional care and access.
 
 
 #### 8. High-Yield Viva Pearls & Rapid Review
 
-* RAPIDD: **38 items, 5 points, 4 constructs, 3 stages** *(TPD p515-516)*.
+* RAPIDD: **38 items, 5 points, 4 constructs, 3 stages** *(TPD4 p553)*.
 * Smear **0.1 mg**, pea **0.25 mg** *(AAPD p2)*.
-* **Catch question:** which site did worst in Stop BBTD? Medium intensity, 18 percent *(TPD p516)*.
-* **Catch question:** supplement at 0.5 ppm water for a 1-year-old? None *(TPD p517)*.
+* **Catch question:** which site did worst in Stop BBTD? Medium intensity, 18 percent *(TPD4 p554)*.
+* **Catch question:** supplement at 0.5 ppm water for a 1-year-old? None *(TPD4 p554)*.
 
 
 #### 9. Must-Draw Diagram: Prevention Timeline
@@ -39808,21 +39828,21 @@ Draw a **timeline from pregnancy to 6 years** with mother care, first tooth, den
 
 
 ### High-Yield Viva Voce Pearls
-- Name the three approaches to prevention of ECC. (Answer: Community education, clinic-based preventive care, home dietary and self-care habits [TPD p515].)
-- Expand RAPIDD. (Answer: Readiness Assessment of Parents concerning Infant Dental Decay [TPD p515].)
-- How many items are in RAPIDD? (Answer: 38 on a five-point scale [TPD p515].)
-- Name the four RAPIDD constructs. (Answer: Openness to health information, valuing dental health, convenience and change difficulty, child permissiveness [TPD p515-516].)
-- On whose work is RAPIDD based? (Answer: Prochaska and DiClemente [TPD p515].)
-- What was Stop BBTD? (Answer: Logo of a community program against baby bottle tooth decay [TPD p516].)
-- Percentage of identical mother-infant genotypes? (Answer: 71 percent [TPD p516].)
-- DMFT in children of treated and control mothers? (Answer: 5.2 and 8.6 [TPD p516].)
-- Supplement for a 4-year-old with water below 0.3 ppm? (Answer: 1.00 mg F daily [TPD p517].)
+- Name the three approaches to prevention of ECC. (Answer: Community education, clinic-based preventive care, home dietary and self-care habits [TPD4 p553].)
+- Expand RAPIDD. (Answer: Readiness Assessment of Parents concerning Infant Dental Decay [TPD4 p553].)
+- How many items are in RAPIDD? (Answer: 38 on a five-point scale [TPD4 p553].)
+- Name the four RAPIDD constructs. (Answer: Openness to health information, valuing dental health, convenience and change difficulty, child permissiveness [TPD4 p553].)
+- On whose work is RAPIDD based? (Answer: Prochaska and DiClemente [TPD4 p553].)
+- What was Stop BBTD? (Answer: Logo of a community program against baby bottle tooth decay [TPD4 p554].)
+- Percentage of identical mother-infant genotypes? (Answer: 71 percent [TPD4 p554].)
+- DMFT in children of treated and control mothers? (Answer: 5.2 and 8.6 [TPD4 p554].)
+- Supplement for a 4-year-old with water below 0.3 ppm? (Answer: 1.00 mg F daily [TPD4 p554].)
 - When should a dental home be established? (Answer: Within 6 months of the first tooth, no later than 12 months [AAPD p2].)
 - Toothpaste amount under 3 years? (Answer: Smear or rice size, about 0.1 mg F [AAPD p2].)
 - Strength of varnish? (Answer: 5 percent NaF, 22,500 ppm [AAPD p2].)
 - Juice limit at 1-3 years? (Answer: 4 ounces a day [AAPD p2].)
 - Is juice allowed before 1 year? (Answer: No [AAPD p2].)
-- Name two barriers in ECC. (Answer: No shared vision; dental health not a priority of programs and insurance [TPD p516].)
+- Name two barriers in ECC. (Answer: No shared vision; dental health not a priority of programs and insurance [TPD4 p554].)
 
 
 ---
@@ -39837,7 +39857,7 @@ Draw a **timeline from pregnancy to 6 years** with mother care, first tooth, den
 - First visit: excavate and restore, drain abscess, radiographs, saliva, topical fluoride, counsel parents (TOP p213).
 - Diet record for one week; second visit one week later (TOP p213).
 - Third visit onward: endodontics, extraction with space maintenance, crowns; recall every 3 months (TOP p213).
-- TPD: GIC and composites, endodontic therapy, crowns, extraction and space maintainers (TPD Reference, p516).
+- TPD4: GIC and composites, endodontic therapy, crowns, extraction and space maintainers (TPD4 Reference, p554).
 - 21st century model: restore only cavitated lesions; when in doubt seal, repair or remineralize (TOP p738).
 
 > [!TIP]
@@ -39852,7 +39872,7 @@ Draw a **timeline from pregnancy to 6 years** with mother care, first tooth, den
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe the management of a child with ECC. (*TPD questionnaire, p519*)
+* **Long Essay (15 Marks):** Describe the management of a child with ECC. (*TPD4 questionnaire, p556*)
 * **Short Notes (5 Marks each):** (a) Parent counseling in nursing caries; (b) Treatment protocol for nursing caries; (c) Conventional and recent models of caries management.
 * **Brief Answers (2 Marks each):** (1) Aims of management; (2) First visit; (3) Weaning from the bottle; (4) Diet record; (5) Recall interval.
 
@@ -39895,8 +39915,8 @@ Draw a **timeline from pregnancy to 6 years** with mother care, first tooth, den
 | **Lesions in enamel or dentin** | Preventive resin restoration; glass ionomer; composite crowns in anteriors; posterior composite; amalgam, preferably gallium alloy; nickel chrome stainless steel crowns; 'Fuk' crowns (as printed); polycarbonate crowns |
 | **Pulp involvement** | Pulp therapy with full coverage; extraction with space management |
 
-### TPD *(TPD Reference, p516-517)*
-From diet counseling to prosthodontic rehabilitation: **GIC and composites**, endodontic therapy as indicated then **crowns**; grossly decayed teeth extracted, then **space maintainers**. Its illustrated case: compomer on central incisors; pulpotomy 54, 55 with a stainless steel crown on 55; pulpectomy 75, 85 with crown and **band and loop** on 75.
+### TPD4 *(TPD4 Reference, p554-555)*
+From diet counseling to prosthodontic rehabilitation: **GIC and composites**, endodontic therapy as indicated then **crowns**; grossly decayed teeth extracted, then **space maintainers**. Its illustrated case: compomer on central incisors; pulpectomy 54, 55 with a stainless steel crown on 55 (the 3rd edition, *TPD Reference, p517*, called this pulpotomy); pulpectomy 75, 85 with crown and **band and loop** on 75.
 
 **SDF 38 percent** may arrest cavitated lesions within an ongoing plan *(AAPD Policy, p2)*.
 
@@ -39916,7 +39936,7 @@ From diet counseling to prosthodontic rehabilitation: **GIC and composites**, en
 #### 6. High-Yield Viva Pearls & Rapid Review
 
 * Visits: **control, diet, rehabilitate** *(TOP p213)*.
-* Diet record **one week** here; three days in TPD's rampant caries chapter *(TOP p213; TPD p521)*.
+* Diet record **one week** here; three days in TPD4's rampant caries chapter *(TOP p213; TPD4 p559)*.
 * **Catch question:** does a filling cure ECC? No; the recent model reduces infection risk first *(TOP p738)*.
 * **Catch question:** recall interval? Every **3 months** *(TOP p213)*.
 
@@ -39960,7 +39980,7 @@ Draw **three columns** for the visits with their steps and a loop marked recall 
 - How often are caries activity tests repeated? (Answer: Monthly [TOP p213].)
 - What replaces the bottle content in a dependent child? (Answer: Plain or fluoridated water [TOP p213].)
 - Recall interval? (Answer: Every 3 months [TOP p213].)
-- What follows extraction of primary teeth? (Answer: Space maintenance [TOP p213; TPD p516].)
+- What follows extraction of primary teeth? (Answer: Space maintenance [TOP p213; TPD4 p554].)
 - When is the well baby examination? (Answer: Within 6 months of eruption of the first tooth [TOP p739].)
 - Treatment of a white spot? (Answer: Topical fluoride and observation, or sealant [TOP p739].)
 - Modern rule for a doubtful lesion? (Answer: Seal, repair or remineralize [TOP p738].)
@@ -81867,7 +81887,7 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Caries: Newbrun 1989, Shafer 1993; Keyes and Jordan 1960; Orland 1954; Stephan and Miller 1944, critical pH 5.5, recovery 30-60 min; Miller 1889; Hopewood DMF 1.6 vs 10.7; Vipeholm 436 patients; Turku xylitol (TPD4 p501-514).
 - Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD4 p525-533; TOP p194-202).
 - Caries diagnosis: visual 25-50%, radiograph 40-65%; DIAGNOdent 655 nm with cut-offs 4, 10, 18; QLF 370 nm; caries meter 600, 250, 15 K = green, yellow, orange, red; DSR above zero = progression; ICDAS 0-6 (3 enamel breakdown, 4 dentin shadow, 5 visible dentin) (TPD4 p535-542).
-- ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD p509-517; AAPD p1-3).
+- ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD4 p546-554; AAPD p1-3).
 - Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD p520-522; TOP p214).
 - Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD p525-533).
 - Diet and nutrition: BMR kcal/m²/hour; SDA fat 2, carbohydrate 6, protein 12%; B2 magenta tongue, B12 beefy red; basic seven 1943, basic four 1957, five groups 1979, pyramid 1992 (Sweden 1974), My Plate 2011 = 30, 30, 20, 20; juice 0, 4, 4-6, 8 oz; added sugar under 25 g a day (TPD p262-273; AAPD Diet p2-3).
@@ -82180,19 +82200,21 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **ECC** | AAPD | 1 or more dmf surfaces, primary teeth | 71 months or younger (TPD p510) |
+| **ECC** | AAPD | 1 or more dmf surfaces, primary teeth | 71 months or younger (TPD4 p546) |
+| **ECC, 2014** | AAPD | Same surfaces, age reworded | Under the age of six (TPD4 p547) |
 | **S-ECC** | AAPD | Smooth-surface caries under 3 years | Score 4, 5, 6 at ages 3, 4, 5 |
-| **Nursing bottle mouth** | Fass 1962 | First comprehensive description | TPD p509 |
+| **Nursing bottle mouth** | Fass 1962 | First comprehensive description | TPD4 p546 |
 | **Nursing caries** | Winter 1966 | Prolonged nursing habit | TOP p209 |
-| **Types** | Wyne | I isolated; II maxillary incisors; III all teeth | TPD p509 |
-| **Stages** | TPD p510 | White, brown, deep, fractured | 10-18, 18-24, 24-36, 36-48 months |
+| **Types** | Wyne | I isolated; II maxillary incisors; III all teeth | TPD4 p547 |
+| **Stages** | TPD4 p547-548 | White, brown, deep, fractured | 10-18, 18-24, 24-36, 36-48 months |
 | **Visible plaque** | Alaluusua | Classifies risk | 91 percent |
 | **Transmission** | Berkovitz 1981 | Maternal saliva | 10^5: 52 percent; 10^3: 6 percent |
-| **Clearance** | Hanaki 1993 | Slowest on labial maxillary incisors | TPD p513 |
+| **Clearance** | Hanaki 1993 | Slowest on labial maxillary incisors | TPD4 p550 |
 | **Milk** | Reynolds 1995 | Casein protects | Lactose 7 v 3 percent |
+| **Background factors** | Thitasomakul 2009; Niji 2010 | Income, maternal caries, snacks | 10 decayed teeth; under 22 years; over 4 snacks (TPD4 p552) |
 | **RAPIDD** | Prochaska, DiClemente | Parent's stage of change | 38 items, 4 constructs |
 | **Stop BBTD** | - | Community program | 33, 18, 27 percent |
-| **Supplements** | TPD p517 | By age and water level | 0.25, 0.50, 1.00 mg below 0.3 ppm |
+| **Supplements** | TPD4 p554 | By age and water level | 0.25, 0.50, 1.00 mg below 0.3 ppm |
 | **Toothpaste** | AAPD | 1000 ppm twice daily | 0.1 and 0.25 mg F |
 | **Management** | TOP p213 | Three visits | Diet record 1 week; recall 3 months |
 
@@ -83673,7 +83695,7 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - DIAGNOdent wavelength? (Answer: 655 nm [TPD4 p540].)
 - Caries meter red light? (Answer: Below 15 K, pulpal involvement [TPD4 p540].)
 - Why is the explorer condemned? (Answer: Damages early lesions, spreads organisms, false catch [TOP p204].)
-- Severe ECC under 3 years? (Answer: Any smooth-surface caries [TPD p510].)
+- Severe ECC under 3 years? (Answer: Any smooth-surface caries [TPD4 p546].)
 - Why are lower incisors spared? (Answer: Tongue and saliva [TOP p212].)
 - Juice before 1 year? (Answer: None [AAPD p2].)
 - Rampant caries in numbers? (Answer: More than 5 new lesions in a year [TPD p520].)

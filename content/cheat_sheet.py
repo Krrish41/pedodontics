@@ -33,7 +33,7 @@ CHAPTERS = [
             "Caries: Newbrun 1989, Shafer 1993; Keyes and Jordan 1960; Orland 1954; Stephan and Miller 1944, critical pH 5.5, recovery 30-60 min; Miller 1889; Hopewood DMF 1.6 vs 10.7; Vipeholm 436 patients; Turku xylitol (TPD4 p501-514).",
             "Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD4 p525-533; TOP p194-202).",
             "Caries diagnosis: visual 25-50%, radiograph 40-65%; DIAGNOdent 655 nm with cut-offs 4, 10, 18; QLF 370 nm; caries meter 600, 250, 15 K = green, yellow, orange, red; DSR above zero = progression; ICDAS 0-6 (3 enamel breakdown, 4 dentin shadow, 5 visible dentin) (TPD4 p535-542).",
-            "ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD p509-517; AAPD p1-3).",
+            "ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD4 p546-554; AAPD p1-3).",
             "Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD p520-522; TOP p214).",
             "Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD p525-533).",
             "Diet and nutrition: BMR kcal/m²/hour; SDA fat 2, carbohydrate 6, protein 12%; B2 magenta tongue, B12 beefy red; basic seven 1943, basic four 1957, five groups 1979, pyramid 1992 (Sweden 1974), My Plate 2011 = 30, 30, 20, 20; juice 0, 4, 4-6, 8 oz; added sugar under 25 g a day (TPD p262-273; AAPD Diet p2-3).",
@@ -152,7 +152,7 @@ CHAPTERS = [
             "DIAGNOdent wavelength? (Answer: 655 nm [TPD4 p540].)",
             "Caries meter red light? (Answer: Below 15 K, pulpal involvement [TPD4 p540].)",
             "Why is the explorer condemned? (Answer: Damages early lesions, spreads organisms, false catch [TOP p204].)",
-            "Severe ECC under 3 years? (Answer: Any smooth-surface caries [TPD p510].)",
+            "Severe ECC under 3 years? (Answer: Any smooth-surface caries [TPD4 p546].)",
             "Why are lower incisors spared? (Answer: Tongue and saliva [TOP p212].)",
             "Juice before 1 year? (Answer: None [AAPD p2].)",
             "Rampant caries in numbers? (Answer: More than 5 new lesions in a year [TPD p520].)",
@@ -464,19 +464,21 @@ CHAPTERS = [
                 "title": "14. Master Matrix: Early Childhood Caries (Chapter 41)",
                 "content": """| Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **ECC** | AAPD | 1 or more dmf surfaces, primary teeth | 71 months or younger (TPD p510) |
+| **ECC** | AAPD | 1 or more dmf surfaces, primary teeth | 71 months or younger (TPD4 p546) |
+| **ECC, 2014** | AAPD | Same surfaces, age reworded | Under the age of six (TPD4 p547) |
 | **S-ECC** | AAPD | Smooth-surface caries under 3 years | Score 4, 5, 6 at ages 3, 4, 5 |
-| **Nursing bottle mouth** | Fass 1962 | First comprehensive description | TPD p509 |
+| **Nursing bottle mouth** | Fass 1962 | First comprehensive description | TPD4 p546 |
 | **Nursing caries** | Winter 1966 | Prolonged nursing habit | TOP p209 |
-| **Types** | Wyne | I isolated; II maxillary incisors; III all teeth | TPD p509 |
-| **Stages** | TPD p510 | White, brown, deep, fractured | 10-18, 18-24, 24-36, 36-48 months |
+| **Types** | Wyne | I isolated; II maxillary incisors; III all teeth | TPD4 p547 |
+| **Stages** | TPD4 p547-548 | White, brown, deep, fractured | 10-18, 18-24, 24-36, 36-48 months |
 | **Visible plaque** | Alaluusua | Classifies risk | 91 percent |
 | **Transmission** | Berkovitz 1981 | Maternal saliva | 10^5: 52 percent; 10^3: 6 percent |
-| **Clearance** | Hanaki 1993 | Slowest on labial maxillary incisors | TPD p513 |
+| **Clearance** | Hanaki 1993 | Slowest on labial maxillary incisors | TPD4 p550 |
 | **Milk** | Reynolds 1995 | Casein protects | Lactose 7 v 3 percent |
+| **Background factors** | Thitasomakul 2009; Niji 2010 | Income, maternal caries, snacks | 10 decayed teeth; under 22 years; over 4 snacks (TPD4 p552) |
 | **RAPIDD** | Prochaska, DiClemente | Parent's stage of change | 38 items, 4 constructs |
 | **Stop BBTD** | - | Community program | 33, 18, 27 percent |
-| **Supplements** | TPD p517 | By age and water level | 0.25, 0.50, 1.00 mg below 0.3 ppm |
+| **Supplements** | TPD4 p554 | By age and water level | 0.25, 0.50, 1.00 mg below 0.3 ppm |
 | **Toothpaste** | AAPD | 1000 ppm twice daily | 0.1 and 0.25 mg F |
 | **Management** | TOP p213 | Three visits | Diet record 1 week; recall 3 months |"""
             },

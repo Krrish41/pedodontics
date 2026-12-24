@@ -1874,7 +1874,7 @@ def _svg_ch40_meter():
 
 
 def _svg_ch41_stages():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="STAGES OF EARLY CHILDHOOD CARIES (TPD p510)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="STAGES OF EARLY CHILDHOOD CARIES (TPD4 p547-548)")]
     def pair(x, st):
         s = f'<path d="M{x} 78 H{x + 172} V110 Q{x + 129} 132 {x + 86} 108 Q{x + 43} 132 {x} 110 Z" fill="#fb7185" fill-opacity="0.75"/>'
         for k in (0, 1):
@@ -1904,7 +1904,7 @@ def _svg_ch41_stages():
 
 
 def _svg_ch41_overview():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="HOW EARLY CHILDHOOD CARIES DEVELOPS (TPD p510)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="HOW EARLY CHILDHOOD CARIES DEVELOPS (TPD4 p547)")]
     B = lambda x, y, w, t, col, h=44: _box(x, y, w, h, col, [(a, "#e2e8f0", k == 0) for k, a in enumerate(t)], 12)
     p.append(B(24, 56, 220, ["Sugars", "Frequency, oral clearance"], "#fbbf24", 52))
     p.append(_arrow(134, 108, 134, 138))
@@ -1929,7 +1929,7 @@ def _svg_ch41_overview():
 
 
 def _svg_ch41_rings():
-    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="SECONDARY RISK FACTORS OF ECC (TPD p514-515; TOP p212)")]
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="SECONDARY RISK FACTORS OF ECC (TPD4 p551-552; TOP p212)")]
     for r, col in [(182, "#c4b5fd"), (128, "#fbbf24"), (74, "#38bdf8")]:
         p.append(f'<circle cx="230" cy="250" r="{r}" fill="{col}" fill-opacity="0.12" stroke="{col}" stroke-width="2"/>')
     p.append('<path d="M206 226 Q216 214 230 222 Q244 214 254 226 Q260 246 252 262 L246 284 L236 266 H224 L214 284 L208 262 Q200 246 206 226 Z" fill="#f8fafc"/>')
@@ -1947,7 +1947,7 @@ def _svg_ch41_rings():
 
 
 def _svg_ch41_timeline():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PREVENTION OF ECC: BIRTH TO SIX YEARS (TPD p515-517; AAPD p2-3)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="PREVENTION OF ECC: BIRTH TO SIX YEARS (TPD4 p553-554; AAPD p2-3)")]
     p.append('<path d="M50 150 H786" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>')
     pts = [(74, "Mother", ["Treat caries,", "lower her count"]), (212, "First tooth", ["Start brushing", "with a smear"]), (350, "12 months", ["Dental home set;", "stop night bottle"]), (488, "2 years", ["No added sugar", "until now"]), (626, "3 years", ["Change to", "pea size"]), (752, "6 years", ["Varnish advice", "to here"])]
     for x, t, l in pts:
@@ -14514,22 +14514,23 @@ FLASHCARDS = {
         {"q": "Weaning period for the bottle?", "a": "2 or 3 weeks (TPD p521)."}
     ],
     "caries_ch41_definition_classification_stages": [
-        {"q": "Age limit in the AAPD definition of ECC?", "a": "71 months or younger (TPD p510)."},
-        {"q": "Which type spares lower incisors?", "a": "Type II (TPD p509)."},
-        {"q": "Age of the traumatic stage?", "a": "36-48 months (TPD p510)."}
+        {"q": "Age limit in the AAPD definition of ECC?", "a": "71 months or younger (TPD4 p546)."},
+        {"q": "Which type spares lower incisors?", "a": "Type II (TPD4 p547)."},
+        {"q": "Age of the traumatic stage?", "a": "36-48 months (TPD4 p548)."}
     ],
     "caries_ch41_primary_risk_factors": [
-        {"q": "Infant infection at maternal 10^5 CFU?", "a": "52 percent (TPD p512)."},
-        {"q": "Slowest glucose clearance?", "a": "Labial of maxillary incisors (TPD p513)."},
-        {"q": "Protective milk protein?", "a": "Casein (TPD p513)."}
+        {"q": "Infant infection at maternal 10^5 CFU?", "a": "52 percent (TPD4 p549)."},
+        {"q": "Slowest glucose clearance?", "a": "Labial of maxillary incisors (TPD4 p550)."},
+        {"q": "Protective milk protein?", "a": "Casein (TPD4 p551)."}
     ],
     "caries_ch41_secondary_risk_factors": [
-        {"q": "Most susceptible time for a tooth?", "a": "Immediately after eruption (TPD p514)."},
-        {"q": "Source of oral IgG?", "a": "Serum and crevicular fluid (TPD p514)."},
+        {"q": "Most susceptible time for a tooth?", "a": "Immediately after eruption (TPD4 p551)."},
+        {"q": "Mother's decayed teeth linked with ECC?", "a": "10 or more, Thitasomakul 2009 (TPD4 p552)."},
+        {"q": "Source of oral IgG?", "a": "Serum and crevicular fluid (TPD4 p551)."},
         {"q": "Low birth weight?", "a": "Under 2500 g (TOP p212)."}
     ],
     "caries_ch41_prevention_barriers": [
-        {"q": "RAPIDD items?", "a": "38, on a five-point scale (TPD p515)."},
+        {"q": "RAPIDD items?", "a": "38, on a five-point scale (TPD4 p553)."},
         {"q": "Dental home by?", "a": "12 months (AAPD p2)."},
         {"q": "Smear of toothpaste carries?", "a": "About 0.1 mg fluoride (AAPD p2)."}
     ],
