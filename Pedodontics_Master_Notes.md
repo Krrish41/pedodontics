@@ -11594,14 +11594,14 @@ Draw two charts of selected teeth: 46, 44, 43, 11 (birth to 9 years) and 47, 44,
 
 ### High-Yield Key Points
 - Teething is a term limited by common usage to eruption of the primary dentition (TOP Reference, p100).
-- Hippocrates wrote the first treatise on dentition, 4th century BC (TPD Reference, p151, p159).
-- Symptoms now accepted are relatively minor and temporary (TPD p152).
-- Carpenter (1978), 120 subjects: symptoms in 39 percent with anterior and 78 percent with posterior teeth (TPD p152).
-- Symptoms disappear on the day of eruption or the day after (TPD p152).
+- Hippocrates wrote the first treatise on dentition, 4th century BC (TPD4 Reference, p188, p196).
+- Symptoms now accepted are relatively minor and temporary (TPD4 p189).
+- Carpenter (1978), 120 subjects: symptoms in 39 percent with anterior and 78 percent with posterior teeth (TPD4 p189).
+- Symptoms disappear on the day of eruption or the day after (TPD4 p189).
 - Serious illness must not be put down to teething; the link is often a coincidence (TOP p100).
 
 > [!TIP]
-> **Clinical Pearl:** An infant with severe systemic upset is referred to a physician for diagnosis; do not label it teething (TPD p153).
+> **Clinical Pearl:** An infant with severe systemic upset is referred to a physician for diagnosis; do not label it teething (TPD4 p190).
 
 > [!NOTE]
 > **Layman's Intuition — Blaming the Doorbell:**
@@ -11613,7 +11613,7 @@ Draw two charts of selected teeth: 46, 44, 43, 11 (birth to 9 years) and 47, 44,
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** What is teething (*TOP self-assessment, p103*)? Describe its signs and symptoms and its management.
-* **Short Notes (5 Marks each):** (a) Historical perspectives of teething (*TPD questionnaire, p159*); (b) Signs and symptoms of teething.
+* **Short Notes (5 Marks each):** (a) Historical perspectives of teething (*TPD4 questionnaire, p196*); (b) Signs and symptoms of teething.
 * **Brief Answers (2 Marks each):** (1) Define teething; (2) Who first wrote on teething?; (3) Name local problems associated with teething (*TOP p103*); (4) Carpenter's finding.
 
 
@@ -11621,13 +11621,13 @@ Draw two charts of selected teeth: 46, 44, 43, 11 (birth to 9 years) and 47, 44,
 
 * **Teething (TOP):** "Teething is a term limited by common usage to eruption of primary dentition." *(TOP Reference, p100)*
 * Primary eruption usually begins in the **fifth or sixth month** *(TOP p100)*.
-* The first tooth is a developmental landmark that parents await eagerly. In most cases it causes no distress; sometimes there is minor local irritation, enough to disturb sleep *(TOP p100; TPD Reference, p151)*.
-* The enigma of teething is partly historical, and many myths persist in child health *(TPD p151)*.
+* The first tooth is a developmental landmark that parents await eagerly. In most cases it causes no distress; sometimes there is minor local irritation, enough to disturb sleep *(TOP p100; TPD4 Reference, p188)*.
+* The enigma of teething is partly historical, and many myths persist in child health *(TPD4 p188)*.
 
 
 #### 3. Historical Perspectives
 
-*(TPD Reference, p151-152)*
+*(TPD4 Reference, p188-189)*
 
 | Date | Name | Contribution |
 | :--- | :--- | :--- |
@@ -11644,13 +11644,13 @@ Draw two charts of selected teeth: 46, 44, 43, 11 (birth to 9 years) and 47, 44,
 | **1896** | Dr SS Foster | Dental Cosmos: said more deaths occur in the teething period than in any similar period of life |
 | **1900** | **Dr WC Barrett** | "The Slaughter of the Innocents": attacked colleagues who hid poor diagnosis behind "only teething" |
 
-* **Hippocrates** was the first to advocate a treatise; **Barrett** was the first to change the line of treatment from lancing *(TPD p159)*.
+* **Hippocrates** was the first to advocate a treatise; **Barrett** was the first to change the line of treatment from lancing *(TPD4 p196)*.
 * **TOP** *(p100)*: since Hippocrates (460-377 BC), teething was blamed for fever, convulsions, bronchitis, otitis media and diarrhea, and for **12 percent** of deaths in children under four years. The opposite view is that these diseases only **coincide** with teething.
 
 
 #### 4. Signs and Symptoms
 
-**TPD list** *(p152)*
+**TPD4 list** *(p189)*
 
 * Pain.
 * Inflammation of the mucosa over the tooth, possibly with small hemorrhages.
@@ -11683,7 +11683,7 @@ Draw two charts of selected teeth: 46, 44, 43, 11 (birth to 9 years) and 47, 44,
 
 #### 5. Evidence
 
-*(TPD Reference, p152)*
+*(TPD4 Reference, p189)*
 
 | Study | Finding |
 | :--- | :--- |
@@ -11694,9 +11694,9 @@ Draw two charts of selected teeth: 46, 44, 43, 11 (birth to 9 years) and 47, 44,
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** who developed gum lancing? **Ambroise Pare**, 1575 *(TPD p151)*.
-* **Catch question:** who turned the profession away from it? **WC Barrett** *(TPD p159)*.
-* **Catch question:** which teeth give more symptoms? **Posterior** teeth, 78 percent *(TPD p152)*.
+* **Catch question:** who developed gum lancing? **Ambroise Pare**, 1575 *(TPD4 p189)*.
+* **Catch question:** who turned the profession away from it? **WC Barrett** *(TPD4 p196)*.
+* **Catch question:** which teeth give more symptoms? **Posterior** teeth, 78 percent *(TPD4 p189)*.
 
 
 #### 7. Must-Draw Diagram: Signs of Teething
@@ -11706,7 +11706,7 @@ Draw an infant's face and label the red cheek, circumoral rash, drooling, swolle
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Accepted Signs versus Coincidental Illness (TPD p152-153; TOP p100-101)
+##### Accepted Signs versus Coincidental Illness (TPD4 p189-190; TOP p100-101)
 
 | Feature | Teething | Illness wrongly blamed on teething |
 | --- | --- | --- |
@@ -11722,16 +11722,16 @@ Draw an infant's face and label the red cheek, circumoral rash, drooling, swolle
 
 ### High-Yield Viva Voce Pearls
 - Define teething. (Answer: A term limited by common usage to eruption of the primary dentition [TOP p100].)
-- Who wrote the first treatise on teething? (Answer: Hippocrates [TPD p159].)
-- What remedy did Soranus suggest? (Answer: Hare's brain [TPD p151].)
-- Who developed gum lancing? (Answer: Ambroise Pare, 1575 [TPD p151].)
-- Who lanced gums up to ten times? (Answer: Joseph Hurlock, 1742 [TPD p152].)
-- Who wrote The Slaughter of the Innocents? (Answer: Dr WC Barrett, 1900 [TPD p152].)
-- Which symptoms did Macknin list? (Answer: Irritability, disturbed sleep, drooling, loss of appetite, rash and others, all temporary [TPD p152].)
-- Carpenter's figure for anterior teeth? (Answer: 39 percent [TPD p152].)
-- Carpenter's figure for posterior teeth? (Answer: 78 percent [TPD p152].)
-- When do symptoms stop? (Answer: On the day of eruption or the day after [TPD p152].)
-- Which ear is rubbed? (Answer: The side of the erupting tooth [TPD p152].)
+- Who wrote the first treatise on teething? (Answer: Hippocrates [TPD4 p196].)
+- What remedy did Soranus suggest? (Answer: Hare's brain [TPD4 p188].)
+- Who developed gum lancing? (Answer: Ambroise Pare, 1575 [TPD4 p189].)
+- Who lanced gums up to ten times? (Answer: Joseph Hurlock, 1742 [TPD4 p189].)
+- Who wrote The Slaughter of the Innocents? (Answer: Dr WC Barrett, 1900 [TPD4 p189].)
+- Which symptoms did Macknin list? (Answer: Irritability, disturbed sleep, drooling, loss of appetite, rash and others, all temporary [TPD4 p189].)
+- Carpenter's figure for anterior teeth? (Answer: 39 percent [TPD4 p189].)
+- Carpenter's figure for posterior teeth? (Answer: 78 percent [TPD4 p189].)
+- When do symptoms stop? (Answer: On the day of eruption or the day after [TPD4 p189].)
+- Which ear is rubbed? (Answer: The side of the erupting tooth [TPD4 p189].)
 - Name five local problems. (Answer: Eruption hematoma, eruption sequestrum, ectopic eruption, transmigration, transposition [TOP p101].)
 - When does primary eruption begin? (Answer: Fifth or sixth month [TOP p100].)
 
@@ -11743,16 +11743,16 @@ Draw an infant's face and label the red cheek, circumoral rash, drooling, swolle
 **Category:** Developing Dentition | **Standard:** Long Essay Model | **Reading Time:** 8 min read
 
 ### High-Yield Key Points
-- Start with reassurance and chilled teething rings (TPD Reference, p153).
-- Solid silicone rings are better than liquid-filled ones (TPD p153).
-- Never tie a ring around the neck: strangulation risk (TPD p153).
-- Lignocaine gel: about 7.5 mm, 20 minutes apart, at most six applications a day (TPD p153).
-- Sugar-free paracetamol elixir is the systemic drug of choice (TPD p153).
-- Paracetamol: 60 to 120 mg at 3 to 12 months, 120 to 250 mg at 1 to 5 years, 4 to 6 hourly, maximum four doses in 24 hours (TPD p154).
-- Never add honey, sugar, alcohol or medicine to the bottle (TPD p154).
+- Start with reassurance and chilled teething rings (TPD4 Reference, p190).
+- Solid silicone rings are better than liquid-filled ones (TPD4 p190).
+- Never tie a ring around the neck: strangulation risk (TPD4 p190).
+- Lignocaine gel: about 7.5 mm, 20 minutes apart, at most six applications a day (TPD4 p190).
+- Sugar-free paracetamol elixir is the systemic drug of choice (TPD4 p190).
+- Paracetamol: 60 to 120 mg at 3 to 12 months, 120 to 250 mg at 1 to 5 years, 4 to 6 hourly, maximum four doses in 24 hours (TPD4 p190).
+- Never add honey, sugar, alcohol or medicine to the bottle (TPD4 p191).
 
 > [!TIP]
-> **Clinical Pearl:** Steward's order is easy to recall: something cold to bite, then sugar-free paracetamol, then a lignocaine gel (TPD p154).
+> **Clinical Pearl:** Steward's order is easy to recall: something cold to bite, then sugar-free paracetamol, then a lignocaine gel (TPD4 p191).
 
 > [!NOTE]
 > **Layman's Intuition — Ice on a Bruise First:**
@@ -11763,26 +11763,26 @@ Draw an infant's face and label the red cheek, circumoral rash, drooling, swolle
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain the management of teething (*TPD questionnaire, p159*).
+* **Long Essay (15 Marks):** Explain the management of teething (*TPD4 questionnaire, p196*).
 * **Short Notes (5 Marks each):** (a) Pharmacological management of teething; (b) Steward's approach; (c) Advice to the parents of a teething child.
 * **Brief Answers (2 Marks each):** (1) Dose of paracetamol at 3 to 12 months; (2) Why solid rings are preferred; (3) Harm of alcohol on the gums; (4) Choline salicylate.
 
 
 #### 2. Principles
 
-* Little research has looked at treatment of teething pain; most studies only confirm or deny symptoms *(TPD Reference, p153)*.
-* Severe systemic upset: **refer promptly to a physician** *(TPD p153)*.
-* **Summary box** *(TPD p153)*: chilled teething rings; hard sugar-free rusks; peeled cucumber; frozen items (ice cubes, frozen bagels, banana, sliced fruit, pretzels, vegetables); pacifier, even frozen; rubbing the gums with a clean finger or wet gauze; reassurance; analgesics and antipyretics; topical anesthetics; alternative holistic medicine.
+* Little research has looked at treatment of teething pain; most studies only confirm or deny symptoms *(TPD4 Reference, p190)*.
+* Severe systemic upset: **refer promptly to a physician** *(TPD4 p190)*.
+* **Summary box** *(TPD4 p190)*: chilled teething rings; hard sugar-free rusks; peeled cucumber; frozen items (ice cubes, frozen bagels, banana, sliced fruit, pretzels, vegetables); pacifier, even frozen; rubbing the gums with a clean finger or wet gauze; reassurance; analgesics and antipyretics; topical anesthetics; alternative holistic medicine.
 
 
 #### 3. Nonpharmacological Management
 
-*(TPD Reference, p153)*
+*(TPD4 Reference, p190)*
 
 | Measure | Details |
 | :--- | :--- |
 | **Teething rings** | Relief comes from the pressure of chewing and is greatest when **chilled**. **Solid silicone** is superior: liquid-filled rings may leak irritant contents and usually cannot be sterilized. Check the packaging for harmful substances. Attach to the **clothing**, never around the neck |
-| **Rusks** | Hard, **nonsweetened**, wheat flour; may be attached to the clothing |
+| **Rusks** | Hard, **unsweetened**, from flour and wheat; may be attached to the clothing |
 | **Fruit and vegetables** | Fresh or frozen, from peeled cucumber to frozen banana |
 | **Pacifier** | Comforts many children; chewing the teat gives temporary relief |
 | **Reassurance** | Often one of the most effective methods |
@@ -11790,7 +11790,7 @@ Draw an infant's face and label the red cheek, circumoral rash, drooling, swolle
 
 #### 4. Pharmacological Management: Topical
 
-For use when local measures fail. Parents must **wash their hands** before applying any agent *(TPD Reference, p153)*.
+For use when local measures fail. Parents must **wash their hands** before applying any agent *(TPD4 Reference, p190)*.
 
 | Agent | Action | Dose as printed |
 | :--- | :--- | :--- |
@@ -11804,7 +11804,7 @@ For use when local measures fail. Parents must **wash their hands** before apply
 
 #### 5. Pharmacological Management: Systemic
 
-**Sugar-free paracetamol elixir** is the systemic medicament of choice: it reduces both **pain and pyrexia** *(TPD Reference, p153-154)*.
+**Sugar-free paracetamol elixir** is the systemic medicament of choice: it reduces both **pain and pyrexia** *(TPD4 Reference, p190)*.
 
 | Age | Dose |
 | :--- | :--- |
@@ -11816,19 +11816,19 @@ Repeat at **4 to 6 hourly** intervals; maximum **four doses in 24 hours**.
 
 #### 6. Alternative Holistic Medicine
 
-*(TPD Reference, p154)*
+*(TPD4 Reference, p191)*
 
 | Method | Details |
 | :--- | :--- |
 | **Acupressure** | Parent presses key skin points; immediate, temporary relief |
 | **Aromatherapy** | Essential oils (clove, tea tree, olive), often with massage, to neutralize inflammatory mediators; or chamomile oil in a diffuser in the bedroom |
 | **Massage** | Used with the above |
-| **Homeopathy** | Treats the whole person. Ashton and Parsons Infant Powders: **matricaria tincture 4 mg**, a carminative related to chamomile. Teetha and Boots granules: **6C Chamomilla**, one sachet every **2 hours**, maximum **six doses in 24 hours** |
+| **Homeopathy** | Treats the whole person. Ashton and Parsons Infant Powders: **matricaria tincture 4 mg**, a carminative related to chamomile. Teetha and Boots granules: **6C Chamomilla**, one sachet every **2 hours**, maximum **six doses in 24 hours**. Said to soothe the child and relieve restlessness and fretfulness |
 
 
 #### 7. Advice to Parents
 
-*(TPD Reference, p154)*
+*(TPD4 Reference, p191)*
 
 * **No sugar, honey or jam** on or in the bottle: no pain relief and highly cariogenic.
 * **No alcohol** on the mucosa: ineffective as an anesthetic and, with a small body weight, may cause **hypoglycemia**.
@@ -11838,7 +11838,7 @@ Repeat at **4 to 6 hourly** intervals; maximum **four doses in 24 hours**.
 
 #### 8. Steward's Approach
 
-*(TPD Reference, p154)*
+*(TPD4 Reference, p191)*
 
 1. Give the child **teething objects to bite**. Cold gives most relief, so keep rings in the fridge.
 2. If pain is troublesome, give the appropriate dose of **paracetamol elixir, preferably sugar-free**, regularly every 4 to 6 hours if needed.
@@ -11847,9 +11847,9 @@ Repeat at **4 to 6 hourly** intervals; maximum **four doses in 24 hours**.
 
 #### 9. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** advantage of choline salicylate over lignocaine? **Anti-inflammatory and antipyretic** *(TPD p153)*.
-* **Catch question:** ring in the fridge or on a string? Fridge yes; string around the neck **never** *(TPD p153)*.
-* **Catch question:** why sugar-free? To avoid caries; sweetened comforters are highly cariogenic *(TPD p154)*.
+* **Catch question:** advantage of choline salicylate over lignocaine? **Anti-inflammatory and antipyretic** *(TPD4 p190)*.
+* **Catch question:** ring in the fridge or on a string? Fridge yes; string around the neck **never** *(TPD4 p190)*.
+* **Catch question:** why sugar-free? To avoid caries; sweetened comforters are highly cariogenic *(TPD4 p191)*.
 
 
 #### 10. Must-Draw Diagram: Management Ladder
@@ -11859,7 +11859,7 @@ Draw a three-step ladder: cold objects to bite, sugar-free paracetamol, lignocai
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Lignocaine Gel versus Choline Salicylate Gel (TPD p153)
+##### Lignocaine Gel versus Choline Salicylate Gel (TPD4 p190)
 
 | Feature | Lignocaine | Choline salicylate |
 | --- | --- | --- |
@@ -11875,20 +11875,20 @@ Draw a three-step ladder: cold objects to bite, sugar-free paracetamol, lignocai
 
 
 ### High-Yield Viva Voce Pearls
-- First step in managing teething? (Answer: Reassurance and a chilled object to bite [TPD p153-154].)
-- Why solid silicone rings? (Answer: Liquid-filled rings may leak and usually cannot be sterilized [TPD p153].)
-- Where is the ring attached? (Answer: To the clothing, not around the neck [TPD p153].)
-- Topical anesthetic used? (Answer: Lignocaine hydrochloride gel [TPD p153].)
-- Minimum gap between lignocaine applications? (Answer: 20 minutes [TPD p153].)
-- Maximum lignocaine applications a day? (Answer: Six [TPD p153].)
-- Advantage of choline salicylate? (Answer: Also anti-inflammatory and antipyretic [TPD p153].)
-- Systemic drug of choice? (Answer: Sugar-free paracetamol elixir [TPD p153].)
-- Dose at 3 to 12 months? (Answer: 60 to 120 mg [TPD p154].)
-- Dose at 1 to 5 years? (Answer: 120 to 250 mg [TPD p154].)
-- Maximum doses in 24 hours? (Answer: Four [TPD p154].)
-- Danger of alcohol on the gums? (Answer: Hypoglycemia [TPD p154].)
-- What is in Ashton and Parsons powders? (Answer: Matricaria tincture, 4 mg [TPD p154].)
-- Third step in Steward's approach? (Answer: Lignocaine-based gel [TPD p154].)
+- First step in managing teething? (Answer: Reassurance and a chilled object to bite [TPD4 p190-191].)
+- Why solid silicone rings? (Answer: Liquid-filled rings may leak and usually cannot be sterilized [TPD4 p190].)
+- Where is the ring attached? (Answer: To the clothing, not around the neck [TPD4 p190].)
+- Topical anesthetic used? (Answer: Lignocaine hydrochloride gel [TPD4 p190].)
+- Minimum gap between lignocaine applications? (Answer: 20 minutes [TPD4 p190].)
+- Maximum lignocaine applications a day? (Answer: Six [TPD4 p190].)
+- Advantage of choline salicylate? (Answer: Also anti-inflammatory and antipyretic [TPD4 p190].)
+- Systemic drug of choice? (Answer: Sugar-free paracetamol elixir [TPD4 p190].)
+- Dose at 3 to 12 months? (Answer: 60 to 120 mg [TPD4 p190].)
+- Dose at 1 to 5 years? (Answer: 120 to 250 mg [TPD4 p190].)
+- Maximum doses in 24 hours? (Answer: Four [TPD4 p190].)
+- Danger of alcohol on the gums? (Answer: Hypoglycemia [TPD4 p191].)
+- What is in Ashton and Parsons powders? (Answer: Matricaria tincture, 4 mg [TPD4 p191].)
+- Third step in Steward's approach? (Answer: Lignocaine-based gel [TPD4 p191].)
 
 
 ---
@@ -11898,15 +11898,15 @@ Draw a three-step ladder: cold objects to bite, sugar-free paracetamol, lignocai
 **Category:** Developing Dentition | **Standard:** Short Notes Model | **Reading Time:** 5 min read
 
 ### High-Yield Key Points
-- Eruption hematoma is a bluish purple, elevated, blood-filled cyst (TPD Reference, p154-155).
-- Common sites: primary second molar and first permanent molar (TPD p155).
-- It is almost always self-limited (TPD p155).
-- Eruption sequestrum: a cementum-like fragment over the central fossa of the first permanent molar (TPD p155).
-- Ectopic eruption: arch length inadequacy or local factors (TPD p155).
-- Delayed tooth without impaction or pathology: a minor incision may help (TPD p158).
+- Eruption hematoma is a bluish purple, elevated, blood-filled cyst (TPD4 Reference, p191).
+- Common sites: primary second molar and first permanent molar (TPD4 p191).
+- Most often it is self-limited (TPD4 p191).
+- Eruption sequestrum: a cementum-like fragment over the central fossa of the first permanent molar (TPD4 p192).
+- Ectopic eruption: arch length inadequacy or local factors (TPD4 p192).
+- Delayed tooth without impaction or pathology: a minor incision may help (TPD4 p195).
 
 > [!TIP]
-> **Clinical Pearl:** A blue swelling over an erupting molar needs reassurance and observation, not the scalpel; the tooth usually breaks through within a few days (TPD p155).
+> **Clinical Pearl:** A blue swelling over an erupting molar needs reassurance and observation, not the scalpel; the tooth usually breaks through within a few days (TPD4 p191).
 
 > [!NOTE]
 > **Layman's Intuition — A Blister over a New Shoe:**
@@ -11917,14 +11917,14 @@ Draw a three-step ladder: cold objects to bite, sugar-free paracetamol, lignocai
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Enumerate teething complications with a note on eruption hematoma (*TPD questionnaire, p159*).
+* **Long Essay (15 Marks):** Enumerate teething complications with a note on eruption hematoma (*TPD4 questionnaire, p196*).
 * **Short Notes (5 Marks each):** (a) Eruption hematoma; (b) Eruption sequestrum; (c) Ectopic eruption.
 * **Brief Answers (2 Marks each):** (1) Color of an eruption cyst; (2) Tooth associated with eruption sequestrum; (3) Management of noneruption.
 
 
 #### 2. Classification
 
-* **TPD:** eruption hematoma (eruption cyst), eruption sequestrum, ectopic eruption, natal and neonatal teeth *(TPD Reference, p154-155, p159)*; noneruption of teeth is described last *(p158)*.
+* **TPD4:** eruption hematoma (eruption cyst), eruption sequestrum, ectopic eruption, natal and neonatal teeth *(TPD4 Reference, p191-192, p196)*; noneruption of teeth is described last *(p195)*.
 * **TOP (local problems):** eruption hematoma, eruption sequestrum, ectopic eruption, **transmigration** and **transposition** *(TOP Reference, p101)*.
 
 Natal and neonatal teeth have their own topic.
@@ -11932,7 +11932,7 @@ Natal and neonatal teeth have their own topic.
 
 #### 3. Eruption Hematoma (Eruption Cyst)
 
-*(TPD Reference, p154-155)*
+*(TPD4 Reference, p191)*
 
 | Aspect | Details |
 | :--- | :--- |
@@ -11941,12 +11941,12 @@ Natal and neonatal teeth have their own topic.
 | **Where** | Most often the **primary second molar** or **first permanent molar** region |
 | **Cause** | Trauma to the soft tissue during function; the common sites support this |
 | **Course** | The tooth usually breaks through within a few days and the hematoma subsides |
-| **Treatment** | Almost always self-limited; treatment only **occasionally** justified |
+| **Treatment** | **Most often self-limited**; treatment may **occasionally** be justified |
 
 
 #### 4. Eruption Sequestrum
 
-*(TPD Reference, p155)*
+*(TPD4 Reference, p192)*
 
 * Seen occasionally at eruption of the **first permanent molar**.
 * Composed of **cementum-like material** formed within the dental follicle.
@@ -11957,19 +11957,19 @@ Natal and neonatal teeth have their own topic.
 
 #### 5. Ectopic Eruption
 
-**Arch length inadequacy** or a variety of **local factors** may make a tooth erupt in a position other than normal *(TPD Reference, p155)*. Its management is covered with space management and interceptive orthodontics (Chapters 32 and 35).
+**Arch length inadequacy** or a variety of **local factors** may make a tooth erupt in a position other than normal *(TPD4 Reference, p192)*. Its management is covered with space management and interceptive orthodontics (Chapters 32 and 35).
 
 
 #### 6. Noneruption of Teeth
 
-If teeth fail to erupt beyond the usual schedule and there is **no impaction or pathology**, a **minor incision** may be given to facilitate eruption *(TPD Reference, p158)*. The figures show a nonerupting central incisor erupting after incision.
+If teeth fail to erupt beyond the usual schedule and there is **no impaction or pathology**, a **minor incision** may be given to facilitate eruption *(TPD4 Reference, p195)*. The figures show a nonerupting central incisor erupting after incision.
 
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** should an eruption cyst be opened? Usually **no**; it is self-limited *(TPD p155)*.
-* **Catch question:** where does the sequestrum lie? Over the **central fossa** *(TPD p155)*.
-* **Catch question:** material of the sequestrum? **Cementum-like** *(TPD p155)*.
+* **Catch question:** should an eruption cyst be opened? Usually **no**; it is self-limited *(TPD4 p191)*.
+* **Catch question:** where does the sequestrum lie? Over the **central fossa** *(TPD4 p192)*.
+* **Catch question:** material of the sequestrum? **Cementum-like** *(TPD4 p192)*.
 
 
 #### 8. Must-Draw Diagram: Hematoma versus Sequestrum
@@ -11979,7 +11979,7 @@ Draw two molars under the gum: one with a blood-filled dome above it, the other 
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Eruption Hematoma versus Eruption Sequestrum (TPD p154-155)
+##### Eruption Hematoma versus Eruption Sequestrum (TPD4 p191-192)
 
 | Feature | Eruption hematoma | Eruption sequestrum |
 | --- | --- | --- |
@@ -11995,18 +11995,18 @@ Draw two molars under the gum: one with a blood-filled dome above it, the other 
 
 
 ### High-Yield Viva Voce Pearls
-- Another name for eruption hematoma? (Answer: Eruption cyst [TPD p154].)
-- Its color? (Answer: Bluish purple [TPD p154].)
-- Common sites? (Answer: Primary second molar and first permanent molar [TPD p155].)
-- Its cause? (Answer: Trauma to the soft tissue during function [TPD p155].)
-- Its treatment? (Answer: Usually none; self-limited [TPD p155].)
-- When does it appear? (Answer: A few weeks before eruption [TPD p154].)
-- What is an eruption sequestrum made of? (Answer: Cementum-like material [TPD p155].)
-- Which tooth is associated with it? (Answer: First permanent molar [TPD p155].)
-- Where does it lie? (Answer: Over the central fossa [TPD p155].)
-- When is it removed? (Answer: When it irritates and has surfaced [TPD p155].)
-- Causes of ectopic eruption? (Answer: Arch length inadequacy and local factors [TPD p155].)
-- What helps a delayed tooth with no pathology? (Answer: A minor incision [TPD p158].)
+- Another name for eruption hematoma? (Answer: Eruption cyst [TPD4 p191].)
+- Its color? (Answer: Bluish purple [TPD4 p191].)
+- Common sites? (Answer: Primary second molar and first permanent molar [TPD4 p191].)
+- Its cause? (Answer: Trauma to the soft tissue during function [TPD4 p191].)
+- Its treatment? (Answer: Usually none; self-limited [TPD4 p191].)
+- When does it appear? (Answer: A few weeks before eruption [TPD4 p191].)
+- What is an eruption sequestrum made of? (Answer: Cementum-like material [TPD4 p192].)
+- Which tooth is associated with it? (Answer: First permanent molar [TPD4 p192].)
+- Where does it lie? (Answer: Over the central fossa [TPD4 p192].)
+- When is it removed? (Answer: When it irritates and has surfaced [TPD4 p192].)
+- Causes of ectopic eruption? (Answer: Arch length inadequacy and local factors [TPD4 p192].)
+- What helps a delayed tooth with no pathology? (Answer: A minor incision [TPD4 p195].)
 
 
 ---
@@ -12016,16 +12016,16 @@ Draw two molars under the gum: one with a blood-filled dome above it, the other 
 **Category:** Developing Dentition | **Standard:** Long Essay Model | **Reading Time:** 10 min read
 
 ### High-Yield Key Points
-- Natal: present at birth; neonatal: erupts within the first 30 days (Massler and Savara, 1950) (TPD Reference, p155).
-- Natal to neonatal ratio about 3:1, more in females (TPD p156).
-- 85 percent are mandibular incisors (Bodenhoff) (TPD p156; TOP Reference, p114).
-- Accepted cause: superficial position of the tooth germ (TPD p156).
-- Hebling (1997) gives four clinical categories (TPD p156).
-- Preferred approach: leave the tooth in place; extract if there is danger of aspiration (TPD p157).
-- Riga-Fede disease: traumatic ulcer under the tongue (TPD p158).
+- Natal: present at birth; neonatal: erupts within the first 30 days (Massler and Savara, 1950) (TPD4 Reference, p192).
+- Natal to neonatal ratio about 3:1, more in females (TPD4 p193).
+- 85 percent are mandibular incisors (Bodenhoff) (TPD4 p193; TOP Reference, p114).
+- Accepted cause: superficial position of the tooth germ (TPD4 p193).
+- Hebling (1997) gives four clinical categories (TPD4 p193).
+- Preferred approach: leave the tooth in place; extract if there is danger of aspiration (TPD4 p194-195).
+- Riga-Fede disease: traumatic ulcer under the tongue (TPD4 p195).
 
 > [!TIP]
-> **Clinical Pearl:** Take a radiograph first: most of these teeth are the normal primary incisors, so keep a stable one, and curette the socket if you must extract (TPD p157; TOP p114).
+> **Clinical Pearl:** Take a radiograph first: most of these teeth are the normal primary incisors, so keep a stable one, and curette the socket if you must extract (TPD4 p193-194; TOP p114).
 
 > [!NOTE]
 > **Layman's Intuition — An Early Guest:**
@@ -12036,7 +12036,7 @@ Draw two molars under the gum: one with a blood-filled dome above it, the other 
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe the history, prevalence, appearance, management and complications of natal teeth (*TPD questionnaire, p159*).
+* **Long Essay (15 Marks):** Describe the history, prevalence, appearance, management and complications of natal teeth (*TPD4 questionnaire, p196*).
 * **Short Notes (5 Marks each):** (a) What are natal and neonatal teeth (*TOP self-assessment, p103*)?; (b) Riga-Fede disease; (c) Considerations while removing natal teeth (*TOP p103*).
 * **Brief Answers (2 Marks each):** (1) Define neonatal teeth; (2) Hebling's categories; (3) Syndromes with natal teeth; (4) Predeciduous teeth.
 
@@ -12045,18 +12045,18 @@ Draw two molars under the gum: one with a blood-filled dome above it, the other 
 
 | Term | Meaning | Source |
 | :--- | :--- | :--- |
-| **Natal teeth** | Present at birth (Massler and Savara, 1950) | TPD Reference, p155 |
-| **Neonatal teeth** | Erupt during the **first thirty days** of life (Massler and Savara, 1950) | TPD p155 |
-| **Older names** | "congenital teeth", "fetal teeth", "dentition praecox" | TPD p155 |
-| **Mature** | Normal development; relatively good prognosis | TPD p155 |
-| **Immature** | Defective development; poor prognosis for retention | TPD p155 |
+| **Natal teeth** | Present at birth (Massler and Savara, 1950) | TPD4 Reference, p192 |
+| **Neonatal teeth** | Erupt during the **first thirty days** of life (Massler and Savara, 1950) | TPD4 p192 |
+| **Older names** | "congenital teeth", "fetal teeth", "dentition praecox" | TPD4 p192 |
+| **Mature** | Normal development; relatively good prognosis | TPD4 p192 |
+| **Immature** | Defective development; poor prognosis for retention | TPD4 p192 |
 | **Premature teeth** | Emerge before the first three months of life | TOP Reference, p114 |
 | **Predeciduous teeth** | Supernumerary calcified structures, 10 percent | TOP p114 |
 
 
 #### 3. History and Beliefs
 
-*(TPD Reference, p155-156)*
+*(TPD4 Reference, p192)*
 
 * Reports go back to **59 BC**, with cuneiform inscriptions found in the 19th century.
 * **Titus Livius (59 BC):** a prediction of disastrous events.
@@ -12068,7 +12068,7 @@ Draw two molars under the gum: one with a blood-filled dome above it, the other 
 
 #### 4. Prevalence
 
-* **TPD:** from 1 in 11.25 to 1 in 30,000 births; natal more than neonatal, about **3:1**; more in **females** *(p156)*.
+* **TPD4:** from 1 in 11.25 to 1 in 30,000 births; natal more than neonatal, about **3:1**; more in **females** *(p192-193)*.
 * **TOP:** 1:1000 to 1:30000 *(p114)*.
 
 | Study | Prevalence | Sample | Study | Prevalence | Sample |
@@ -12083,14 +12083,14 @@ Draw two molars under the gum: one with a blood-filled dome above it, the other 
 | Bodenhoff and Gorlin, 1963 | 1:3000 | Not given | Almeida and Gomide, 1996 | 1:21.6 | 1,019 |
 | Mayhall, 1967 | 1:1125 | 90 | | | |
 
-*(TPD Table 15.1, p156)*
+*(TPD4 Table 15.1, p193)*
 
 **Print point:** Mayhall's 1:1125 cannot come from a sample of 90, and the text gives 1 in 11.25 as the highest rate, so the table has probably lost a decimal point.
 
 
 #### 5. Teeth Affected
 
-Most often the **lower primary central incisors** *(TPD Reference, p156)*.
+Most often the **lower primary central incisors** *(TPD4 Reference, p193)*.
 
 | Teeth (Bodenhoff) | Share |
 | :--- | :--- |
@@ -12099,25 +12099,26 @@ Most often the **lower primary central incisors** *(TPD Reference, p156)*.
 | **Mandibular canines and molars** | 3 percent |
 | **Maxillary canines or molars** | 1 percent |
 
-*(TPD p156; same figures in TOP Reference, p114)*
+*(TPD4 p193; same figures in TOP Reference, p114)*
 
 **TOP adds** *(p114)*: almost **90 percent** of precociously erupted teeth are true primary teeth and **10 percent** are supernumerary calcified structures (predeciduous teeth).
 
 
 #### 6. Etiology
 
-* **Current concept:** **superficial position of the developing germ**. The tooth lies not in an alveolus but slightly below the surface of the alveolar bone, far above the germ of its successor; shown by **Boyd and Miles** in sections and radiographs of the fetal mandible *(TPD Reference, p156)*.
-* **Heredity:** Holt and McIntosh, one family over **3 successive generations**; Hyatt, **five siblings** *(TPD p156)*.
-* **Proposed, not proven:** hypovitaminosis, hormonal stimulation, trauma, febrile states, syphilis *(TPD p156)*.
+* **Current concept:** **superficial position of the developing germ**. The tooth lies not in an alveolus but slightly below the surface of the alveolar bone, far above the germ of its successor; shown by **Boyd and Miles** in sections and radiographs of the fetal mandible *(TPD4 Reference, p193)*.
+* **Heredity:** Holt and McIntosh, one family over **3 successive generations**; Hyatt, **five siblings** *(TPD4 p193)*.
+* **Proposed, not proven:** hypovitaminosis, hormonal stimulation, trauma, febrile states, syphilis *(TPD4 p193)*.
+* **Syndromes:** also found with multisystem syndromes and developmental abnormalities, evidence of a **genetic contribution** *(TPD4 p193)*.
 * **TOP:** superficial germ, faster eruption with febrile incidents, hormonal stimulation, heredity; eruption may depend on **osteoclastic activity** around the germ *(p114)*.
 * **Syndromes (TOP p114):** chondroectodermal dysplasia, Hallermann-Streiff syndrome, pachyonychia congenita, Ellis-van Creveld, and "Rigafede syndrome".
 
-**Notes on the TOP list, extra:** chondroectodermal dysplasia and Ellis-van Creveld are two names for the same condition. Riga-Fede disease is a complication of these teeth *(TPD p158)*, not a cause.
+**Notes on the TOP list, extra:** chondroectodermal dysplasia and Ellis-van Creveld are two names for the same condition. Riga-Fede disease is a complication of these teeth *(TPD4 p195)*, not a cause.
 
 
 #### 7. Clinical Appearance: Hebling's Categories (1997)
 
-May look like normal primary teeth, but are often poorly developed, small, conical and yellowish, with white hypoplastic enamel and dentin and little or no root *(TPD Reference, p156)*.
+May look like normal primary teeth, but are often poorly developed, small, conical and yellowish, with white hypoplastic enamel and dentin and little or no root *(TPD4 Reference, p193)*.
 
 | Category | Appearance |
 | :--- | :--- |
@@ -12129,7 +12130,7 @@ May look like normal primary teeth, but are often poorly developed, small, conic
 
 #### 8. Histology
 
-*(TPD Reference, p156-157)*
+*(TPD4 Reference, p193)*
 
 * Hypoplastic enamel of varying severity.
 * No root formation.
@@ -12141,7 +12142,7 @@ May look like normal primary teeth, but are often poorly developed, small, conic
 
 #### 9. Management
 
-*(TPD Reference, p157)*
+*(TPD4 Reference, p193-195)*
 
 1. **Radiograph:** root development and relation to adjacent teeth.
 2. **Inflamed gingiva:** chlorhexidine gluconate gel **3 times a day** (King and Lee).
@@ -12155,7 +12156,7 @@ May look like normal primary teeth, but are often poorly developed, small, conic
 
 #### 10. Complications: Riga-Fede Disease
 
-*(TPD Reference, p158)*
+*(TPD4 Reference, p195)*
 
 * Most common complication: **traumatic ulceration** of the ventral surface of the tongue, frenulum or lip.
 * **Cardarelli, 1857:** first described sublingual ulceration in infants.
@@ -12165,9 +12166,9 @@ May look like normal primary teeth, but are often poorly developed, small, conic
 
 #### 11. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** extract every natal tooth? **No**; leave it unless aspiration is a danger *(TPD p157)*.
-* **Catch question:** why curette the socket? Remnants may form a tooth-like structure *(TPD p157)*.
-* **Catch question:** natal or neonatal, which is commoner? **Natal**, 3:1 *(TPD p156)*.
+* **Catch question:** extract every natal tooth? **No**; leave it unless aspiration is a danger *(TPD4 p194-195)*.
+* **Catch question:** why curette the socket? Remnants may form a tooth-like structure *(TPD4 p194)*.
+* **Catch question:** natal or neonatal, which is commoner? **Natal**, 3:1 *(TPD4 p193)*.
 * **Catch question:** normal or extra tooth? Usually the **normal primary** tooth, about 90 percent *(TOP p114)*.
 
 
@@ -12178,7 +12179,7 @@ Draw four small ridges: shell crown, solid crown, incisal edge showing, and swel
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Natal versus Neonatal Teeth (TPD p155-156)
+##### Natal versus Neonatal Teeth (TPD4 p192-193)
 
 | Feature | Natal | Neonatal |
 | --- | --- | --- |
@@ -12188,7 +12189,7 @@ Draw four small ridges: shell crown, solid crown, incisal edge showing, and swel
 | Management | Leave unless aspiration risk | The same |
 
 
-##### Keep or Extract? (TPD p157)
+##### Keep or Extract? (TPD4 p194-195)
 
 | Finding | Decision |
 | --- | --- |
@@ -12203,21 +12204,21 @@ Draw four small ridges: shell crown, solid crown, incisal edge showing, and swel
 
 
 ### High-Yield Viva Voce Pearls
-- Define natal teeth. (Answer: Teeth present at birth [TPD p155].)
-- Define neonatal teeth. (Answer: Teeth that erupt during the first thirty days of life [TPD p155].)
-- Who defined them? (Answer: Massler and Savara, 1950 [TPD p155].)
-- Ratio of natal to neonatal? (Answer: About 3:1 [TPD p156].)
-- Which teeth are most affected? (Answer: Lower primary central incisors [TPD p156].)
-- What share are mandibular incisors? (Answer: 85 percent [TPD p156].)
-- Accepted cause? (Answer: Superficial position of the tooth germ [TPD p156].)
+- Define natal teeth. (Answer: Teeth present at birth [TPD4 p192].)
+- Define neonatal teeth. (Answer: Teeth that erupt during the first thirty days of life [TPD4 p192].)
+- Who defined them? (Answer: Massler and Savara, 1950 [TPD4 p192].)
+- Ratio of natal to neonatal? (Answer: About 3:1 [TPD4 p193].)
+- Which teeth are most affected? (Answer: Lower primary central incisors [TPD4 p193].)
+- What share are mandibular incisors? (Answer: 85 percent [TPD4 p193].)
+- Accepted cause? (Answer: Superficial position of the tooth germ [TPD4 p193].)
 - Name syndromes with natal teeth. (Answer: Chondroectodermal dysplasia (Ellis-van Creveld), Hallermann-Streiff, pachyonychia congenita [TOP p114].)
-- Who classified the appearance? (Answer: Hebling, 1997 [TPD p156].)
-- What is Hebling's category 1? (Answer: Shell-like crown loosely attached by mucosa, no root [TPD p156].)
-- Main indication for extraction? (Answer: Danger of aspiration [TPD p157].)
-- Why curette after extraction? (Answer: To remove odontogenic remnants that may form a tooth-like structure [TPD p157].)
-- Why was extraction delayed to the 10th day? (Answer: Poor clotting; now vitamin K is given routinely [TPD p157].)
-- What is Riga-Fede disease? (Answer: Neonatal sublingual traumatic ulceration from these teeth [TPD p158].)
-- Who first described the ulcer? (Answer: Cardarelli, 1857 [TPD p158].)
+- Who classified the appearance? (Answer: Hebling, 1997 [TPD4 p193].)
+- What is Hebling's category 1? (Answer: Shell-like crown loosely attached by mucosa, no root [TPD4 p193].)
+- Main indication for extraction? (Answer: Danger of aspiration [TPD4 p194].)
+- Why curette after extraction? (Answer: To remove odontogenic remnants that may form a tooth-like structure [TPD4 p194].)
+- Why was extraction delayed to the 10th day? (Answer: Poor clotting; now vitamin K is given routinely [TPD4 p194].)
+- What is Riga-Fede disease? (Answer: Neonatal sublingual traumatic ulceration from these teeth [TPD4 p195].)
+- Who first described the ulcer? (Answer: Cardarelli, 1857 [TPD4 p195].)
 
 
 ---
@@ -83780,17 +83781,17 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 | Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Teething** | Term limited by common usage to eruption of the primary dentition | TOP p100 |
-| **Names** | Hippocrates treatise; Pare lancing 1575; Barrett 1900 against it | TPD p151-152 |
-| **Carpenter 1978** | Symptoms: anterior 39, posterior 78 percent | TPD p152 |
-| **Steward** | Cold object, then paracetamol, then lignocaine gel | TPD p154 |
-| **Paracetamol** | 60-120 mg at 3-12 months; 120-250 mg at 1-5 years; 4-6 hourly, maximum four doses | TPD p154 |
-| **Lignocaine gel** | 7.5 mm, 20 minutes apart, six a day | TPD p153 |
-| **Never** | Ring around the neck; honey, alcohol or medicine in the bottle | TPD p153-154 |
-| **Eruption hematoma** | Bluish purple, self-limited; E and 6 | TPD p154-155 |
-| **Eruption sequestrum** | Cementum-like, central fossa of 6 | TPD p155 |
-| **Natal, neonatal** | At birth; first 30 days; 3:1; 85 percent lower incisors | TPD p155-156 |
-| **Hebling 1997** | Shell, solid crown, incisal edge, swelling | TPD p156 |
-| **Riga-Fede** | Traumatic ulcer under the tongue | TPD p158 |
+| **Names** | Hippocrates treatise; Pare lancing 1575; Barrett 1900 against it | TPD4 p188-189 |
+| **Carpenter 1978** | Symptoms: anterior 39, posterior 78 percent | TPD4 p189 |
+| **Steward** | Cold object, then paracetamol, then lignocaine gel | TPD4 p191 |
+| **Paracetamol** | 60-120 mg at 3-12 months; 120-250 mg at 1-5 years; 4-6 hourly, maximum four doses | TPD4 p190 |
+| **Lignocaine gel** | 7.5 mm, 20 minutes apart, six a day | TPD4 p190 |
+| **Never** | Ring around the neck; honey, alcohol or medicine in the bottle | TPD4 p190-191 |
+| **Eruption hematoma** | Bluish purple, self-limited; E and 6 | TPD4 p191 |
+| **Eruption sequestrum** | Cementum-like, central fossa of 6 | TPD4 p192 |
+| **Natal, neonatal** | At birth; first 30 days; 3:1; 85 percent lower incisors | TPD4 p192-193 |
+| **Hebling 1997** | Shell, solid crown, incisal edge, swelling | TPD4 p193 |
+| **Riga-Fede** | Traumatic ulcer under the tongue | TPD4 p195 |
 
 
 #### 45. Master Matrix: Development of Occlusion (Chapter 16)

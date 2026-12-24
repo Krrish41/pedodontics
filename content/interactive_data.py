@@ -2619,7 +2619,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch15_teething_signs": {
-        "title": "Teething History Explorer (TPD p151-152)",
+        "title": "Teething History Explorer (TPD4 p188-189)",
         "types": [
             {"name": "Hippocrates", "badge": "4th Century BC", "hemodynamics": "First Treatise", "summary": "Itching gums, fever, convulsions, diarrhea."},
             {"name": "Soranus", "badge": "117 AD", "hemodynamics": "Hare's Brain", "summary": "Remedy used until the 17th century."},
@@ -2629,7 +2629,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch15_teething_management": {
-        "title": "Teething Remedy Explorer (TPD p153-154)",
+        "title": "Teething Remedy Explorer (TPD4 p190-191)",
         "types": [
             {"name": "Teething Ring", "badge": "Chilled, Solid", "hemodynamics": "Pressure", "summary": "Tie to clothing, never the neck."},
             {"name": "Lignocaine Gel", "badge": "7.5 mm", "hemodynamics": "Six a Day", "summary": "20 minutes between applications."},
@@ -2639,7 +2639,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch15_eruption_problems": {
-        "title": "Teething Problem Explorer (TPD p154-158)",
+        "title": "Teething Problem Explorer (TPD4 p191-195)",
         "types": [
             {"name": "Eruption Hematoma", "badge": "Bluish Purple", "hemodynamics": "Self-Limited", "summary": "Primary second molar and first permanent molar."},
             {"name": "Eruption Sequestrum", "badge": "Cementum-Like", "hemodynamics": "Central Fossa", "summary": "First permanent molar."},
@@ -2648,7 +2648,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch15_natal_neonatal": {
-        "title": "Hebling's Category Explorer, 1997 (TPD p156)",
+        "title": "Hebling's Category Explorer, 1997 (TPD4 p193)",
         "types": [
             {"name": "Category 1", "badge": "Shell Crown", "hemodynamics": "No Root", "summary": "Held loosely by a rim of mucosa."},
             {"name": "Category 2", "badge": "Solid Crown", "hemodynamics": "Little or No Root", "summary": "Held loosely by mucosa."},
@@ -6168,28 +6168,28 @@ SPOTTER_HOTSPOTS = [
         "title": "Blue Dome behind the Primary Molars",
         "clue": "A 6-year-old has a bluish purple swelling over the site of the erupting first permanent molar.",
         "diagnosis": "Eruption hematoma (eruption cyst).",
-        "viva_pearl": "Self-limited; the tooth breaks through in a few days (TPD p155)."
+        "viva_pearl": "Self-limited; the tooth breaks through in a few days (TPD4 p191)."
     },
     {
         "id": "spot_ch15_sequestrum",
         "title": "White Speck over a New Molar",
         "clue": "A small hard fragment lies in the gum over the central fossa of an erupting first permanent molar.",
         "diagnosis": "Eruption sequestrum.",
-        "viva_pearl": "Cementum-like material from the follicle; remove only if it irritates (TPD p155)."
+        "viva_pearl": "Cementum-like material from the follicle; remove only if it irritates (TPD4 p192)."
     },
     {
         "id": "spot_ch15_natal",
         "title": "Baby Born with a Tooth",
         "clue": "A newborn has a small, yellowish, mobile lower incisor.",
         "diagnosis": "Natal tooth.",
-        "viva_pearl": "Radiograph first; extract only if it may be aspirated (TPD p157)."
+        "viva_pearl": "Radiograph first; extract only if it may be aspirated (TPD4 p193-194)."
     },
     {
         "id": "spot_ch15_riga_fede",
         "title": "Ulcer under a Baby's Tongue",
         "clue": "A 3-week-old with a lower incisor has an ulcer on the ventral surface of the tongue.",
         "diagnosis": "Riga-Fede disease.",
-        "viva_pearl": "Neonatal sublingual traumatic ulceration; smooth the edge (TPD p157-158)."
+        "viva_pearl": "Neonatal sublingual traumatic ulceration; smooth the edge (TPD4 p194-195)."
     },
     {
         "id": "spot_ch14_blanched",
@@ -8517,7 +8517,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch15_hema_seq",
-        "title": "Eruption Hematoma versus Sequestrum (TPD p154-155)",
+        "title": "Eruption Hematoma versus Sequestrum (TPD4 p191-192)",
         "table": [
             ["Content", "Hematoma: blood", "Sequestrum: cementum-like fragment"],
             ["Tooth", "Hematoma: primary second or first permanent molar", "Sequestrum: first permanent molar"]
@@ -8525,7 +8525,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch15_natal_neo",
-        "title": "Natal versus Neonatal Teeth (TPD p155-156)",
+        "title": "Natal versus Neonatal Teeth (TPD4 p192-193)",
         "table": [
             ["Time", "Natal: at birth", "Neonatal: first 30 days"],
             ["Frequency", "Natal: three times commoner", "Neonatal: less common"]
@@ -8533,7 +8533,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch15_gels",
-        "title": "Lignocaine versus Choline Salicylate Gel (TPD p153)",
+        "title": "Lignocaine versus Choline Salicylate Gel (TPD4 p190)",
         "table": [
             ["Interval", "Lignocaine: 20 minutes", "Choline salicylate: 3 hours"],
             ["Action", "Lignocaine: anesthetic only", "Choline salicylate: analgesic and anti-inflammatory"]

@@ -5261,7 +5261,7 @@ def _svg_ch14_dental_age():
 
 
 def _svg_ch15_signs():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="SIGNS OF TEETHING (TPD p152; TOP p100-101)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="SIGNS OF TEETHING (TPD4 p189; TOP p100-101)")]
     p.append('<ellipse cx="410" cy="232" rx="118" ry="140" fill="#f5cfae" stroke="#b4805a" stroke-width="2.5"/>')
     p.append('<ellipse cx="290" cy="232" rx="17" ry="30" fill="#f5cfae" stroke="#b4805a" stroke-width="2.5"/><ellipse cx="530" cy="232" rx="17" ry="30" fill="#fb7185" stroke="#b4805a" stroke-width="2.5"/>')
     p.append('<path d="M396 98 Q410 74 428 94" fill="none" stroke="#7c5a3a" stroke-width="5"/>')
@@ -5279,7 +5279,7 @@ def _svg_ch15_signs():
 
 
 def _svg_ch15_ladder():
-    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="MANAGEMENT OF TEETHING, STEWARD'S STEPS (TPD p153-154)")]
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="MANAGEMENT OF TEETHING, STEWARD'S STEPS (TPD4 p191)")]
     for i, (t, a, b, c) in enumerate((("1. COLD OBJECT TO BITE", "Chilled solid ring, cucumber,", "sugar-free rusk; reassure", "#38bdf8"), ("2. PARACETAMOL ELIXIR", "Sugar-free, every 4 to 6 hours,", "maximum four doses in 24 hours", "#fbbf24"), ("3. LIGNOCAINE GEL", "7.5 mm, 20 minutes apart,", "maximum six times a day", "#f43f5e"))):
         x, y = 20 + i * 90, 296 - i * 118
         p.append(_box(x, y, 316, 96, c, [(t, c, True), (a, "#e2e8f0", False), (b, "#e2e8f0", False)], 16.5))
@@ -5294,7 +5294,7 @@ def _svg_ch15_ladder():
 
 
 def _svg_ch15_problems():
-    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="ERUPTION HEMATOMA AND ERUPTION SEQUESTRUM (TPD p154-155)")]
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="ERUPTION HEMATOMA AND ERUPTION SEQUESTRUM (TPD4 p191-192)")]
     for i, (t, c, n) in enumerate((("ERUPTION HEMATOMA", "#a78bfa", ["Bluish purple, blood-filled", "Primary second or first permanent molar", "Self-limited: observe"]), ("ERUPTION SEQUESTRUM", "#fbbf24", ["Cementum-like hard fragment", "First permanent molar, central fossa", "Remove only if it irritates"]))):
         x = 20 + i * 397
         m = x + 191
@@ -5308,7 +5308,7 @@ def _svg_ch15_problems():
 
 
 def _svg_ch15_hebling():
-    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="NATAL AND NEONATAL TEETH: HEBLING'S CATEGORIES, 1997 (TPD p156)")]
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="NATAL AND NEONATAL TEETH: HEBLING'S CATEGORIES, 1997 (TPD4 p193)")]
     for i, (t, n) in enumerate((("CATEGORY 1", ["Shell-like crown,", "no root"]), ("CATEGORY 2", ["Solid crown, little", "or no root"]), ("CATEGORY 3", ["Incisal edge", "just erupted"]), ("CATEGORY 4", ["Swelling, tooth", "felt beneath"]))):
         x = 20 + i * 198
         m = x + 93
@@ -13795,24 +13795,24 @@ FLASHCARDS = {
         {"q": "Upper incisor inclination?", "a": "Positive (TPD p170)."}
     ],
     "dent_ch15_teething_signs": [
-        {"q": "First treatise on teething?", "a": "Hippocrates (TPD p159)."},
-        {"q": "Who began gum lancing?", "a": "Ambroise Pare, 1575 (TPD p151)."},
-        {"q": "Carpenter: posterior teeth?", "a": "78 percent had symptoms (TPD p152)."}
+        {"q": "First treatise on teething?", "a": "Hippocrates (TPD4 p196)."},
+        {"q": "Who began gum lancing?", "a": "Ambroise Pare, 1575 (TPD4 p189)."},
+        {"q": "Carpenter: posterior teeth?", "a": "78 percent had symptoms (TPD4 p189)."}
     ],
     "dent_ch15_teething_management": [
-        {"q": "Systemic drug of choice?", "a": "Sugar-free paracetamol elixir (TPD p153)."},
-        {"q": "Dose at 3 to 12 months?", "a": "60 to 120 mg (TPD p154)."},
-        {"q": "Risk of alcohol on gums?", "a": "Hypoglycemia (TPD p154)."}
+        {"q": "Systemic drug of choice?", "a": "Sugar-free paracetamol elixir (TPD4 p190)."},
+        {"q": "Dose at 3 to 12 months?", "a": "60 to 120 mg (TPD4 p190)."},
+        {"q": "Risk of alcohol on gums?", "a": "Hypoglycemia (TPD4 p191)."}
     ],
     "dent_ch15_eruption_problems": [
-        {"q": "Color of an eruption hematoma?", "a": "Bluish purple (TPD p154)."},
-        {"q": "Site of the sequestrum?", "a": "Central fossa of the first permanent molar (TPD p155)."},
-        {"q": "Treatment of the hematoma?", "a": "Usually none (TPD p155)."}
+        {"q": "Color of an eruption hematoma?", "a": "Bluish purple (TPD4 p191)."},
+        {"q": "Site of the sequestrum?", "a": "Central fossa of the first permanent molar (TPD4 p192)."},
+        {"q": "Treatment of the hematoma?", "a": "Usually none (TPD4 p191)."}
     ],
     "dent_ch15_natal_neonatal": [
-        {"q": "Neonatal period?", "a": "First 30 days (TPD p155)."},
-        {"q": "Commonest natal tooth?", "a": "Lower primary central incisor (TPD p156)."},
-        {"q": "When to extract?", "a": "Danger of aspiration (TPD p157)."}
+        {"q": "Neonatal period?", "a": "First 30 days (TPD4 p192)."},
+        {"q": "Commonest natal tooth?", "a": "Lower primary central incisor (TPD4 p193)."},
+        {"q": "When to extract?", "a": "Danger of aspiration (TPD4 p194)."}
     ],
     "dent_ch14_evolution_development": [
         {"q": "Human tooth attachment?", "a": "Thecodont (TOP p93)."},

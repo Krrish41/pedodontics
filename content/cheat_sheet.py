@@ -1047,17 +1047,17 @@ CHAPTERS = [
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Teething** | Term limited by common usage to eruption of the primary dentition | TOP p100 |
-| **Names** | Hippocrates treatise; Pare lancing 1575; Barrett 1900 against it | TPD p151-152 |
-| **Carpenter 1978** | Symptoms: anterior 39, posterior 78 percent | TPD p152 |
-| **Steward** | Cold object, then paracetamol, then lignocaine gel | TPD p154 |
-| **Paracetamol** | 60-120 mg at 3-12 months; 120-250 mg at 1-5 years; 4-6 hourly, maximum four doses | TPD p154 |
-| **Lignocaine gel** | 7.5 mm, 20 minutes apart, six a day | TPD p153 |
-| **Never** | Ring around the neck; honey, alcohol or medicine in the bottle | TPD p153-154 |
-| **Eruption hematoma** | Bluish purple, self-limited; E and 6 | TPD p154-155 |
-| **Eruption sequestrum** | Cementum-like, central fossa of 6 | TPD p155 |
-| **Natal, neonatal** | At birth; first 30 days; 3:1; 85 percent lower incisors | TPD p155-156 |
-| **Hebling 1997** | Shell, solid crown, incisal edge, swelling | TPD p156 |
-| **Riga-Fede** | Traumatic ulcer under the tongue | TPD p158 |"""
+| **Names** | Hippocrates treatise; Pare lancing 1575; Barrett 1900 against it | TPD4 p188-189 |
+| **Carpenter 1978** | Symptoms: anterior 39, posterior 78 percent | TPD4 p189 |
+| **Steward** | Cold object, then paracetamol, then lignocaine gel | TPD4 p191 |
+| **Paracetamol** | 60-120 mg at 3-12 months; 120-250 mg at 1-5 years; 4-6 hourly, maximum four doses | TPD4 p190 |
+| **Lignocaine gel** | 7.5 mm, 20 minutes apart, six a day | TPD4 p190 |
+| **Never** | Ring around the neck; honey, alcohol or medicine in the bottle | TPD4 p190-191 |
+| **Eruption hematoma** | Bluish purple, self-limited; E and 6 | TPD4 p191 |
+| **Eruption sequestrum** | Cementum-like, central fossa of 6 | TPD4 p192 |
+| **Natal, neonatal** | At birth; first 30 days; 3:1; 85 percent lower incisors | TPD4 p192-193 |
+| **Hebling 1997** | Shell, solid crown, incisal edge, swelling | TPD4 p193 |
+| **Riga-Fede** | Traumatic ulcer under the tongue | TPD4 p195 |"""
             },
             {
                 "title": "45. Master Matrix: Development of Occlusion (Chapter 16)",
