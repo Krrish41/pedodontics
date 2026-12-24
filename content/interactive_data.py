@@ -4282,7 +4282,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch39_activity_tests_buffer": {
-        "title": "Caries Activity Tests Explorer (TPD p493-495)",
+        "title": "Caries Activity Tests Explorer (TPD4 p528-530)",
         "types": [
             {
                 "name": "Snyder",
@@ -4317,7 +4317,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch39_cat_aapd_pathways": {
-        "title": "Caries Risk Level Explorer (TPD p497; AAPD p4-5)",
+        "title": "Caries Risk Level Explorer (TPD4 p532; AAPD p4-5)",
         "types": [
             {
                 "name": "Low",
@@ -6783,21 +6783,21 @@ SPOTTER_HOTSPOTS = [
         "title": "The Pie with a Small Green Slice",
         "clue": "A computer printout shows a pie chart with a large red sector and a small green one.",
         "diagnosis": "Cariogram of a high caries risk patient; bacteria is the main factor.",
-        "viva_pearl": "Red combines plaque amount and mutans streptococci; the green sector is the chance of avoiding caries (TPD p495-496)."
+        "viva_pearl": "Red combines plaque amount and mutans streptococci; the green sector is the chance of avoiding caries (TPD4 p531)."
     },
     {
         "id": "spot_ch39_strip",
         "title": "Blue Dots on a Plastic Strip",
         "clue": "A plastic strip incubated for 48 hours carries many small blue dots and is matched to a chart.",
         "diagnosis": "Strip Mutans (Dentocult SM) test.",
-        "viva_pearl": "Class 3 is equivalent to 10^6 mutans CFU per mL of saliva (TPD p492)."
+        "viva_pearl": "Class 3 is equivalent to 10^6 mutans CFU per mL of saliva (TPD4 p527)."
     },
     {
         "id": "spot_ch39_snyder",
         "title": "A Green Tube Turned Yellow Overnight",
         "clue": "A tube of glucose agar inoculated with saliva is yellow at 24 hours.",
         "diagnosis": "Snyder test: marked caries activity.",
-        "viva_pearl": "Bromcresol green in agar of pH 4.7 to 5; green at 72 hours means inactive (TPD p493)."
+        "viva_pearl": "Bromcresol green in agar of pH 4.7 to 5; green at 72 hours means inactive (TPD4 p528-529)."
     },
     {
         "id": "spot_ch38_white_spot",
@@ -9265,7 +9265,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_sm_lb",
-        "title": "Strip Mutans versus Dentocult LB (TPD p492-493; TOP p201)",
+        "title": "Strip Mutans versus Dentocult LB (TPD4 p527-528; TOP p201)",
         "table": [
             [
                 "Organism",
@@ -9286,7 +9286,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_snyder_alban",
-        "title": "Snyder versus Alban Test (TPD p493-494)",
+        "title": "Snyder versus Alban Test (TPD4 p528-529)",
         "table": [
             [
                 "Sample",
@@ -9307,7 +9307,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_risk_activity",
-        "title": "Caries Risk versus Caries Activity (TPD p490)",
+        "title": "Caries Risk versus Caries Activity (TPD4 p525)",
         "table": [
             [
                 "Question",

@@ -1698,7 +1698,7 @@ def _svg_ch39_balance():
 
 
 def _svg_ch39_microbial():
-    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="CHAIR-SIDE MICROBIAL TESTS (TPD p491-493; TOP p201-202)")]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="CHAIR-SIDE MICROBIAL TESTS (TPD4 p526-528; TOP p201-202)")]
     p.append(_panel(16, 52, 788, 190, "STRIP MUTANS (DENTOCULT SM): MUTANS STREPTOCOCCI", "#38bdf8"))
     st = [("Discs", "15 min in broth"), ("Chew", "paraffin 1 min"), ("Strip", "turned in mouth"), ("Withdraw", "closed lips"), ("Incubate", "48 h, 35-37 C")]
     for i, (a, b) in enumerate(st):
@@ -1724,7 +1724,7 @@ def _svg_ch39_microbial():
 
 
 def _svg_ch39_colors():
-    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="READING THE CARIES ACTIVITY TESTS (TPD p493-495)")]
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="READING THE CARIES ACTIVITY TESTS (TPD4 p528-530)")]
     Y, G, B = "#facc15", "#22c55e", "#3b82f6"
     p.append(_panel(16, 52, 386, 222, "SNYDER: BROMCRESOL GREEN", "#fbbf24"))
     for i, (h, yv, gv) in enumerate([("24 h", "Marked", "Incubate"), ("48 h", "Definite", "Incubate"), ("72 h", "Limited", "Inactive")]):
@@ -1754,7 +1754,7 @@ def _svg_ch39_colors():
 
 def _svg_ch39_cariogram():
     import math
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="CARIOGRAM: FIVE SECTORS (TPD p495-496; TOP p202)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="CARIOGRAM: FIVE SECTORS (TPD4 p530-531; TOP p202)")]
     cx, cy, r = 210, 236, 150
     secs = [("Chance to avoid caries", 56, "#16a34a"), ("Diet", 9, "#1e3a8a"), ("Bacteria", 18, "#dc2626"), ("Susceptibility", 9, "#38bdf8"), ("Circumstances", 9, "#facc15")]
     tot = sum(v for _, v, _ in secs)
@@ -1772,12 +1772,12 @@ def _svg_ch39_cariogram():
         y = 70 + i * 66
         p.append(f'<rect x="410" y="{y}" width="394" height="56" rx="8" fill="#13223e"/><rect x="410" y="{y}" width="14" height="56" rx="4" fill="{c}" stroke="#94a3b8" stroke-width="0.6"/>')
         p.append(f'<text x="438" y="{y + 23}" fill="#f8fafc" font-size="12.5" font-weight="700">{t}</text><text x="438" y="{y + 42}" fill="#cbd5e1" font-size="11.5">{s}</text>')
-    p.append('<text x="410" y="430" fill="#94a3b8" font-size="11" text-anchor="middle">Example values from TPD p496. Krasse laid the foundation; Bratthall 1997 developed the program</text></svg>')
+    p.append('<text x="410" y="430" fill="#94a3b8" font-size="11" text-anchor="middle">Example values from TPD4 p531. Krasse laid the foundation; Bratthall 1997 developed the program</text></svg>')
     return "".join(p)
 
 
 def _svg_ch39_ladder():
-    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="CARIES RISK: CRITERIA AND CARE PATHWAY (TPD p497; AAPD p4-5)")]
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="CARIES RISK: CRITERIA AND CARE PATHWAY (TPD4 p532; AAPD p4-5)")]
     rows = [("HIGH RISK", "#f43f5e", ["Decay within 12 months", "More than one white spot area", "Between-meal sugar 3 or more", "Active decay in the mother"], ["Recall 3 months; radiographs 6 months", "Topical fluoride every 3 months", "38 percent SDF on cavitated lesions", "Restore; interim restorations"]),
             ("MODERATE RISK", "#fbbf24", ["Decay within 24 months", "One white spot area; gingivitis", "Between-meal sugar 1-2", "Irregular dental care"], ["Recall 6 months; radiographs 6-12", "Topical fluoride every 6 months", "Active surveillance of white spots", "Restore cavitated lesions"]),
             ("LOW RISK", "#34d399", ["No decay in 24 months", "No white spots or plaque", "Sugar mainly at mealtimes", "Dental home"], ["Recall 6-12; radiographs 12-24 months", "Fluoridated water and toothpaste", "Diet counseling and sealants", "Surveillance"])]
@@ -14564,29 +14564,29 @@ FLASHCARDS = {
         {"q": "pH at which fluorapatite also dissolves?", "a": "4.5 and below (TOP p194)."}
     ],
     "caries_ch39_risk_definitions_high_risk": [
-        {"q": "Risk assessment versus activity test?", "a": "Future caries versus present disease state (TPD p490)."},
+        {"q": "Risk assessment versus activity test?", "a": "Future caries versus present disease state (TPD4 p525)."},
         {"q": "Sugar exposures in a high risk child?", "a": "Solid over 3, liquid over 5 (TOP p200)."},
         {"q": "Most susceptible primary tooth?", "a": "Second molar (TOP p201)."}
     ],
     "caries_ch39_microbial_tests": [
-        {"q": "Strip Mutans incubation?", "a": "48 hours at 35-37 C (TPD p492)."},
-        {"q": "Who introduced the lactobacillus count?", "a": "Hadley, 1933 (TPD p493)."},
-        {"q": "High lactobacillus count?", "a": "More than 10,000 per mL (TPD p493)."}
+        {"q": "Strip Mutans incubation?", "a": "48 hours at 35-37 C (TPD4 p527)."},
+        {"q": "Who introduced the lactobacillus count?", "a": "Hadley, 1933 (TPD4 p528)."},
+        {"q": "High lactobacillus count?", "a": "More than 10,000 per mL (TPD4 p528)."}
     ],
     "caries_ch39_activity_tests_buffer": [
-        {"q": "Snyder indicator?", "a": "Bromcresol green (TPD p493)."},
-        {"q": "Test for an uncooperative child?", "a": "Swab test, Grainger 1965 (TPD p494)."},
-        {"q": "Dentobuff blue?", "a": "Normal buffer capacity (TPD p495)."}
+        {"q": "Snyder indicator?", "a": "Bromcresol green (TPD4 p528)."},
+        {"q": "Test for an uncooperative child?", "a": "Swab test, Grainger 1965 (TPD4 p529)."},
+        {"q": "Dentobuff blue?", "a": "Normal buffer capacity (TPD4 p530)."}
     ],
     "caries_ch39_cariogram": [
-        {"q": "Green sector?", "a": "Chance of avoiding caries (TPD p495)."},
-        {"q": "Light blue sector?", "a": "Fluoride program, saliva secretion, buffer capacity (TPD p496)."},
-        {"q": "Developer?", "a": "Douglas Bratthall, 1997 (TPD p495)."}
+        {"q": "Green sector?", "a": "Chance of avoiding caries (TPD4 p531)."},
+        {"q": "Light blue sector?", "a": "Fluoride program, saliva secretion, buffer capacity (TPD4 p531)."},
+        {"q": "Developer?", "a": "Douglas Bratthall, 1997 (TPD4 p530)."}
     ],
     "caries_ch39_cat_aapd_pathways": [
-        {"q": "Decay-free period for low risk?", "a": "24 months (TPD p497)."},
+        {"q": "Decay-free period for low risk?", "a": "24 months (TPD4 p532)."},
         {"q": "Recall in high risk?", "a": "3 months (AAPD p4)."},
-        {"q": "Does CAT diagnose?", "a": "No (TPD p497)."}
+        {"q": "Does CAT diagnose?", "a": "No (TPD4 p533)."}
     ],
     "caries_ch38_definition_classification": [
         {"q": "Which definition calls caries irreversible?", "a": "Shafer, 1993 (TPD4 p501)."},

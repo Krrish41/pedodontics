@@ -31,7 +31,7 @@ CHAPTERS = [
             "Sedation: nitrous oxide 30% with 70% oxygen, 100% oxygen 5 min after; oral midazolam 0.5-0.75 mg/kg; chloral hydrate 50 mg/kg; flumazenil 0.01 mg/kg; naloxone 0.1 mg/kg (TPD4 p276-286).",
             "Special child: mental retardation - one instruction at a time; cerebral palsy - stabilize the head; autism - consistency; blind - feel-show-do; deaf - face the patient (TPD4 p288-292). Third molars erupt at 17-21, roots by 25 (TOP p176-177).",
             "Caries: Newbrun 1989, Shafer 1993; Keyes and Jordan 1960; Orland 1954; Stephan and Miller 1944, critical pH 5.5, recovery 30-60 min; Miller 1889; Hopewood DMF 1.6 vs 10.7; Vipeholm 436 patients; Turku xylitol (TPD4 p501-514).",
-            "Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD p490-497; TOP p194-202).",
+            "Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD4 p525-533; TOP p194-202).",
             "Caries diagnosis: visual 25-50%, radiograph 40-65%; DIAGNOdent 655 nm with cut-offs 4, 10, 18; QLF 370 nm; caries meter 600, 250, 15 K = green, yellow, orange, red; DSR above zero = progression (TPD p499-506).",
             "ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD p509-517; AAPD p1-3).",
             "Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD p520-522; TOP p214).",
@@ -147,8 +147,8 @@ CHAPTERS = [
             "Four zones of enamel caries? (Answer: Translucent, dark, body, surface [TPD4 p510].)",
             "Main lesson of Vipeholm? (Answer: Retentive sugar between meals is worst [TPD4 p514].)",
             "Window of infectivity? (Answer: 7-24 months; second 6-12 years [TOP p196].)",
-            "Snyder test yellow at 24 hours? (Answer: Marked caries activity [TPD p493].)",
-            "Green sector of the Cariogram? (Answer: Chance of avoiding caries [TPD p495].)",
+            "Snyder test yellow at 24 hours? (Answer: Marked caries activity [TPD4 p529].)",
+            "Green sector of the Cariogram? (Answer: Chance of avoiding caries [TPD4 p531].)",
             "DIAGNOdent wavelength? (Answer: 655 nm [TPD p503].)",
             "Caries meter red light? (Answer: Below 15 K, pulpal involvement [TPD p504].)",
             "Why is the explorer condemned? (Answer: Damages early lesions, spreads organisms, false catch [TOP p204].)",
@@ -422,17 +422,17 @@ CHAPTERS = [
 | :--- | :--- | :--- | :--- |
 | **Tetralogy** | Newbrun 1982 | Tooth, flora, substrate, time | TOP p194 |
 | **Window of infectivity** | Printed Carfield 1993 | Erupting primary teeth | 7-24 months; second 6-12 years (TOP p196) |
-| **Risk / activity** | TPD p490 | Future / present | - |
+| **Risk / activity** | TPD4 p525 | Future / present | - |
 | **High risk child** | TOP p200 | Sugar, xerostomia, plaque | Solid over 3, liquid over 5; S. mutans over 10^5 |
-| **Strip Mutans** | Jensen and Bratthall 1989 | Sucrose broth with bacitracin | 1 min chew; 48 h; class 0-3 (TPD p492) |
-| **Adherence method** | TPD p492 | Growth on glass | 0.1 mL; 60 degrees; 24 h |
+| **Strip Mutans** | Jensen and Bratthall 1989 | Sucrose broth with bacitracin | 1 min chew; 48 h; class 0-3 (TPD4 p527) |
+| **Adherence method** | TPD4 p527-528 | Growth on glass | 0.1 mL; 60 degrees; 24 h |
 | **Lactobacillus count** | Hadley 1933; Larmas 1975 | Rogosa agar; dip slide | 4 days; over 10,000 marked |
-| **Snyder** | Snyder | Bromcresol green, pH 4.7-5 | 0.2 mL; 24, 48, 72 h (TPD p493) |
+| **Snyder** | Snyder | Bromcresol green, pH 4.7-5 | 0.2 mL; 24, 48, 72 h (TPD4 p528-529) |
 | **Alban** | - | Simplified Snyder | 60 g/L; 98.6 F; 4 days |
 | **Swab** | Grainger 1965 | No saliva collection | pH 4.1 to over 4.6; 48 h |
 | **Reductase** | Treatex kit | Diazoresorcinol | 5 mL; 15 min; score 1-5 |
 | **Buffer** | Dentobuff | Acid from pH 7 to 6 | 0.05 N lactic acid; 5 min |
-| **Cariogram** | Krasse; Bratthall 1997 | Green, dark blue, red, light blue, yellow | 5 sectors (TPD p495-496) |
+| **Cariogram** | Krasse; Bratthall 1997 | Green, dark blue, red, light blue, yellow | 5 sectors (TPD4 p530-531) |
 | **CAT / pathway** | AAPD | Low, moderate, high | Decay 24, 24, 12 months; recall 6-12, 6, 3 months |"""
             },
             {
