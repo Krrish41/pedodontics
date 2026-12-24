@@ -277,177 +277,178 @@
 272. [Electric Pulp Testing](#pulp_ch52_electric_pulp_test) - *Pulp Therapy*
 273. [Pulp Vitality Tests and Experimental Tests](#pulp_ch52_vitality_experimental) - *Pulp Therapy*
 274. [Limitations of Pulp Testing, with Special Reference to Children](#pulp_ch52_limitations) - *Pulp Therapy*
-275. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
-276. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
-277. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
-278. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
-279. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
-280. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
-281. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
-282. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
-283. [Newer Pulpotomy Agents: Biodentine, Portland Cement, Calcium-Enriched Mixture, Platelet-Rich Plasma, Pulpotec and Natural Agents](#pulp_ch54_newer_pulpotomy_agents) - *Pulp Therapy*
-284. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
-285. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
-286. [Lesion Sterilization and Tissue Repair, and Newer Obturating Pastes](#pulp_ch55_lstr_newer_pastes) - *Pulp Therapy*
-287. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
-288. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
-289. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
-290. [Rotary Files Made for Primary Teeth: Kedo, PrimePedo and Pro-AF-Baby](#pulp_ch56_pediatric_rotary_files) - *Pulp Therapy*
-291. [Revascularization and Pulp Regeneration: Concepts, Stem Cells, Scaffolds and Growth Factors](#pulp_ch83_concepts_triad) - *Pulp Therapy*
-292. [Revascularization: Case Selection, Two-Appointment Protocol and Follow-up](#pulp_ch83_clinical_protocol) - *Pulp Therapy*
-293. [Revascularization: Histology of the New Tissue, Problems, Merits and Limitations](#pulp_ch83_outcomes_problems) - *Pulp Therapy*
-294. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
-295. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
-296. [Gingivitis in Children: Stages and Types](#ging_ch58_stages_types) - *Gingiva and Periodontium*
-297. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
-298. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
-299. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
-300. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
-301. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
-302. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
-303. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
-304. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
-305. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
-306. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
-307. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
-308. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
-309. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
-310. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
-311. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
-312. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
-313. [Newer Injection Devices and Nonconventional Techniques for Pain Control](#surg_ch61_newer_devices) - *Oral Surgery and Trauma*
-314. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
-315. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
-316. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
-317. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
-318. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
-319. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
-320. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
-321. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
-322. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
-323. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
-324. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
-325. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
-326. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
-327. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
-328. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
-329. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
-330. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
-331. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
-332. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
-333. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
-334. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
-335. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
-336. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
-337. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
-338. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
-339. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
-340. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
-341. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
-342. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
-343. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
-344. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
-345. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
-346. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
-347. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
-348. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
-349. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
-350. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
-351. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
-352. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
-353. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
-354. [Dental Care under General Anesthesia: Indications, ASA Status, Outpatient or Inpatient, Decision Making](#hosp_ch85_ga_decision) - *Hospital Dentistry and Drugs*
-355. [Full Mouth Rehabilitation under General Anesthesia: Step by Step and Operative Protocol](#hosp_ch85_ga_step_by_step) - *Hospital Dentistry and Drugs*
-356. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
-357. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
-358. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
-359. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
-360. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
-361. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
-362. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
-363. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
-364. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
-365. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
-366. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
-367. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
-368. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
-369. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
-370. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
-371. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
-372. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
-373. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
-374. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
-375. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
-376. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
-377. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
-378. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
-379. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
-380. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
-381. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
-382. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
-383. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
-384. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
-385. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
-386. [Presurgical Nasoalveolar Molding (PNAM): Deformity, History, Rationale, Objectives and Advantages](#special_ch86_pnam_rationale) - *Special Child*
-387. [PNAM Procedure: Preparation, Impression, Molding Plate, Taping and Activation](#special_ch86_pnam_plate_taping) - *Special Child*
-388. [PNAM Procedure: Nasal Stent, Bilateral Case, Follow-up, Complications and Modifications](#special_ch86_pnam_stent_followup) - *Special Child*
-389. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
-390. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
-391. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
-392. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
-393. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
-394. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
-395. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
-396. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
-397. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
-398. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
-399. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
-400. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
-401. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
-402. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
-403. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
-404. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
-405. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
-406. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
-407. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
-408. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
-409. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
-410. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
-411. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
-412. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
-413. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
-414. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
-415. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
-416. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
-417. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
-418. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
-419. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
-420. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
-421. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
-422. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
-423. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
-424. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
-425. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
-426. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
-427. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
-428. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
-429. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
-430. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
-431. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
-432. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
-433. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
-434. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
-435. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
-436. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
-437. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
-438. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
-439. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
-440. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
-441. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
-442. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
-443. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
-444. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
-445. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+275. [Recent Developments in Pulp Testing](#pulp_ch52_recent_developments) - *Pulp Therapy*
+276. [Endodontic Instruments: Goals, Classification and ISO Standardization](#pulp_ch53_classification_iso) - *Pulp Therapy*
+277. [Endodontic Instruments: Basic, Exploring, Debridement and Obturating](#pulp_ch53_basic_obturating) - *Pulp Therapy*
+278. [Cleaning and Shaping Instruments: K Files, Reamers, H Files and Ni-Ti Files](#pulp_ch53_files_reamers) - *Pulp Therapy*
+279. [Indirect Pulp Capping (Indirect Pulp Therapy)](#pulp_ch54_indirect_pulp_capping) - *Pulp Therapy*
+280. [Direct Pulp Capping and Pulp Capping Agents](#pulp_ch54_direct_pulp_capping) - *Pulp Therapy*
+281. [Pulpotomy: Definition, Indications, Classification and Formocresol Pulpotomy](#pulp_ch54_pulpotomy_formocresol) - *Pulp Therapy*
+282. [Other Pulpotomy Techniques: Two-visit Devitalization, Mortal, Glutaraldehyde, Ferric Sulfate, Laser and Electrosurgical](#pulp_ch54_other_pulpotomy_techniques) - *Pulp Therapy*
+283. [Current Concepts in Pulpotomy (MTA, Lyophilized Platelet, Enamel Matrix Derivative), Cvek's Pulpotomy and Apexogenesis](#pulp_ch54_current_concepts_cvek_apexogenesis) - *Pulp Therapy*
+284. [Newer Pulpotomy Agents: Biodentine, Portland Cement, Calcium-Enriched Mixture, Platelet-Rich Plasma, Pulpotec and Natural Agents](#pulp_ch54_newer_pulpotomy_agents) - *Pulp Therapy*
+285. [Pulpectomy in Primary Teeth: Definitions, Indications, Root Canal Anatomy and Procedure](#pulp_ch55_pulpectomy_primary_teeth) - *Pulp Therapy*
+286. [Obturation of Primary Teeth: Ideal Requirements, Techniques and Materials](#pulp_ch55_obturation_materials) - *Pulp Therapy*
+287. [Lesion Sterilization and Tissue Repair, and Newer Obturating Pastes](#pulp_ch55_lstr_newer_pastes) - *Pulp Therapy*
+288. [Apexification of Nonvital Immature Permanent Teeth](#pulp_ch55_apexification) - *Pulp Therapy*
+289. [Rotary Endodontics: Development and Classification of Systems](#pulp_ch56_rotary_systems) - *Pulp Therapy*
+290. [Rotary Endodontics in Primary Molars: Technique, Precautions and Recent Systems](#pulp_ch56_rotary_technique) - *Pulp Therapy*
+291. [Rotary Files Made for Primary Teeth: Kedo, PrimePedo and Pro-AF-Baby](#pulp_ch56_pediatric_rotary_files) - *Pulp Therapy*
+292. [Revascularization and Pulp Regeneration: Concepts, Stem Cells, Scaffolds and Growth Factors](#pulp_ch83_concepts_triad) - *Pulp Therapy*
+293. [Revascularization: Case Selection, Two-Appointment Protocol and Follow-up](#pulp_ch83_clinical_protocol) - *Pulp Therapy*
+294. [Revascularization: Histology of the New Tissue, Problems, Merits and Limitations](#pulp_ch83_outcomes_problems) - *Pulp Therapy*
+295. [Normal Gingiva in Children: Parts and Landmarks](#ging_ch57_parts_landmarks) - *Gingiva and Periodontium*
+296. [Clinical and Microscopic Features: Child versus Adult Periodontium](#ging_ch57_child_adult) - *Gingiva and Periodontium*
+297. [Gingivitis in Children: Stages and Types](#ging_ch58_stages_types) - *Gingiva and Periodontium*
+298. [Acute Herpetic Gingivostomatitis and HIV-Associated Gingivitis](#ging_ch58_herpetic_hiv) - *Gingiva and Periodontium*
+299. [Acute Necrotizing Ulcerative Gingivitis (ANUG)](#ging_ch58_anug) - *Gingiva and Periodontium*
+300. [Gingival Enlargement in Children](#ging_ch58_enlargement) - *Gingiva and Periodontium*
+301. [Classification of Periodontal Diseases in Children](#ging_ch59_classification) - *Gingiva and Periodontium*
+302. [Early-Onset Periodontitis: Prepubertal and Juvenile Forms](#ging_ch59_early_onset) - *Gingiva and Periodontium*
+303. [Microbiology and Etiopathogenesis of Periodontitis](#ging_ch59_micro_pathogenesis) - *Gingiva and Periodontium*
+304. [Systemic Diseases and Periodontitis in Children](#ging_ch59_systemic) - *Gingiva and Periodontium*
+305. [Periodontal Screening, Diagnosis and Prevention in Children](#ging_ch59_screening) - *Gingiva and Periodontium*
+306. [Infection Control: Definitions, Personal Protective Equipment, Hand Hygiene and Surface Barriers](#surg_ch60_ppe_hand_hygiene) - *Oral Surgery and Trauma*
+307. [Disinfection and Sterilization of Dental Instruments](#surg_ch60_sterilization_disinfection) - *Oral Surgery and Trauma*
+308. [Dental Biowaste Management, Safe Handling of Sharps, Water Lines and OSHA Regulations](#surg_ch60_biowaste_osha) - *Oral Surgery and Trauma*
+309. [Local Anesthesia: Definition, Classification, Composition and Mechanism of Action](#surg_ch61_basics_mechanism) - *Oral Surgery and Trauma*
+310. [Local Anesthetic Agents and Maximum Doses in Children](#surg_ch61_agents_doses) - *Oral Surgery and Trauma*
+311. [Injection Techniques in Children: Infiltration and Maxillary Nerve Blocks](#surg_ch61_infiltration_maxillary) - *Oral Surgery and Trauma*
+312. [Mandibular Nerve Blocks in Children: Inferior Alveolar, Long Buccal and Mental](#surg_ch61_mandibular_blocks) - *Oral Surgery and Trauma*
+313. [Topical Anesthesia and Recent Trends in Pain Control](#surg_ch61_topical_recent_trends) - *Oral Surgery and Trauma*
+314. [Newer Injection Devices and Nonconventional Techniques for Pain Control](#surg_ch61_newer_devices) - *Oral Surgery and Trauma*
+315. [Complications of Local Anesthesia in Children](#surg_ch61_complications) - *Oral Surgery and Trauma*
+316. [Extraction in Children: Definition, Indications, Contraindications and Preparation](#surg_ch62_indications_contraindications) - *Oral Surgery and Trauma*
+317. [Principles and Techniques of Extraction: Permanent Teeth and Roots](#surg_ch62_principles_techniques) - *Oral Surgery and Trauma*
+318. [Extraction of Primary Teeth and Preparing the Child and Parent](#surg_ch62_primary_teeth) - *Oral Surgery and Trauma*
+319. [Extraction in Children: Complications, Control of Hemorrhage and Postoperative Care](#surg_ch62_complications_postop) - *Oral Surgery and Trauma*
+320. [Traumatic Dental Injuries: Tissue Response, Etiology, Epidemiology, Mechanism and Classification](#surg_ch63_classification_etiology) - *Oral Surgery and Trauma*
+321. [Examination and Diagnosis of the Traumatized Child](#surg_ch63_examination_diagnosis) - *Oral Surgery and Trauma*
+322. [Crown, Crown-Root and Root Fractures of Permanent Anterior Teeth](#surg_ch63_crown_root_fractures) - *Oral Surgery and Trauma*
+323. [Luxation Injuries: Concussion, Subluxation, Intrusive, Extrusive and Lateral Luxation](#surg_ch63_luxation_injuries) - *Oral Surgery and Trauma*
+324. [Avulsion, Reimplantation, Storage Media and Periodontal Healing Reactions](#surg_ch63_avulsion_reimplantation) - *Oral Surgery and Trauma*
+325. [Splinting of Traumatized Teeth](#surg_ch63_splinting) - *Oral Surgery and Trauma*
+326. [Trauma to the Primary Dentition, Effects on the Developing Dentition, Sequelae and Prevention](#surg_ch63_primary_dentition_trauma) - *Oral Surgery and Trauma*
+327. [Minor Oral Surgery in Children: Considerations, Flaps, Drainage, Biopsy and Sutures](#surg_ch64_principles_flaps_sutures) - *Oral Surgery and Trauma*
+328. [Lesions of the Newborn, Eruption Cyst, Mucocele and Ranula](#surg_ch64_mucocele_ranula) - *Oral Surgery and Trauma*
+329. [Maxillary Frenectomy and Ankyloglossia (Tongue-Tie)](#surg_ch64_frenectomy_ankyloglossia) - *Oral Surgery and Trauma*
+330. [Jaw Cysts, Supernumerary Teeth and Odontoma in Children](#surg_ch64_cysts_supernumerary) - *Oral Surgery and Trauma*
+331. [Osteomyelitis of the Jaws in Infants and Children](#surg_ch64_osteomyelitis) - *Oral Surgery and Trauma*
+332. [Apicoectomy](#surg_ch64_apicoectomy) - *Oral Surgery and Trauma*
+333. [Maxillofacial Trauma in Children: Incidence, Pediatric Anatomy, Evaluation and Emergency Care](#surg_ch65_maxillofacial_evaluation) - *Oral Surgery and Trauma*
+334. [Soft Tissue Injuries and Burns of the Face in Children](#surg_ch65_soft_tissue_injuries) - *Oral Surgery and Trauma*
+335. [Mandibular Fractures in Children, Dentoalveolar Fractures and Mandibular Dislocation](#surg_ch65_mandibular_fractures) - *Oral Surgery and Trauma*
+336. [Midface, Zygomatic, Orbital, Nasal and Upper Facial Fractures in Children](#surg_ch65_midface_fractures) - *Oral Surgery and Trauma*
+337. [Medical Emergencies in the Child Dental Patient: Definition, Prevention, Principles and Quick Reference Table](#hosp_ch66_principles_quick_reference) - *Hospital Dentistry and Drugs*
+338. [Syncope, Shock, Hypotension and Hypertension in the Dental Chair](#hosp_ch66_syncope_shock_pressure) - *Hospital Dentistry and Drugs*
+339. [Allergic Reaction and Anaphylaxis: Gell and Coombs Classification, Signs and Management](#hosp_ch66_allergy_anaphylaxis) - *Hospital Dentistry and Drugs*
+340. [Respiratory Emergencies: Airway Obstruction, Aspirated Objects, Asthma and Hyperventilation](#hosp_ch66_respiratory_emergencies) - *Hospital Dentistry and Drugs*
+341. [Cardiac Emergencies and Stroke: Angina, Myocardial Infarction, Cardiopulmonary Arrest and Cerebrovascular Accident](#hosp_ch66_cardiac_stroke) - *Hospital Dentistry and Drugs*
+342. [Diabetic Emergencies, Acute Adrenal Insufficiency and Epileptic Seizures](#hosp_ch66_diabetic_adrenal_epilepsy) - *Hospital Dentistry and Drugs*
+343. [Toxic Reactions to Local Anesthetic and Epinephrine, and the Hypochlorite Accident](#hosp_ch66_drug_toxicity_hypochlorite) - *Hospital Dentistry and Drugs*
+344. [Cardiopulmonary Resuscitation: Principles, the Change from A-B-C to C-A-B, and CPR for Adults](#hosp_ch67_cpr_principles_adult) - *Hospital Dentistry and Drugs*
+345. [CPR for Children and Infants, with the Summary of Basic Life Support Components](#hosp_ch67_cpr_children_infants) - *Hospital Dentistry and Drugs*
+346. [General Anesthesia in Children: Definition, History, Objectives, Indications and Preanesthetic Medication](#hosp_ch68_definition_indications_premedication) - *Hospital Dentistry and Drugs*
+347. [Procedure of General Anesthesia: Care Pathway, Consent, Personnel, Monitoring and Discharge](#hosp_ch68_procedure_monitoring_discharge) - *Hospital Dentistry and Drugs*
+348. [Stages of Anesthesia (Guedel) and Complications of General Anesthesia](#hosp_ch68_stages_complications) - *Hospital Dentistry and Drugs*
+349. [Drugs Used for General Anesthesia: Inhalational and Intravenous Agents](#hosp_ch68_anesthetic_drugs) - *Hospital Dentistry and Drugs*
+350. [Principles of Pediatric Pharmacology: How the Growing Body Handles Drugs](#hosp_ch69_principles_pediatric_pharmacology) - *Hospital Dentistry and Drugs*
+351. [Drug Dosage Formulas and Calculation in Children](#hosp_ch69_drug_dosage_formulas) - *Hospital Dentistry and Drugs*
+352. [Pain and Analgesics in Children](#hosp_ch69_analgesics) - *Hospital Dentistry and Drugs*
+353. [Antibiotic Therapy, Resistance and Prophylaxis in Children](#hosp_ch69_antibiotic_therapy_prophylaxis) - *Hospital Dentistry and Drugs*
+354. [Commonly Used Antibiotics in Children: Doses, Actions, Forms and Side Effects](#hosp_ch69_common_antibiotics) - *Hospital Dentistry and Drugs*
+355. [Dental Care under General Anesthesia: Indications, ASA Status, Outpatient or Inpatient, Decision Making](#hosp_ch85_ga_decision) - *Hospital Dentistry and Drugs*
+356. [Full Mouth Rehabilitation under General Anesthesia: Step by Step and Operative Protocol](#hosp_ch85_ga_step_by_step) - *Hospital Dentistry and Drugs*
+357. [The Handicapped Child: Definitions, Classification and Attitudes](#special_ch70_definition_classification) - *Special Child*
+358. [Barriers to Care, Accessibility Guidelines, Role of the Dental Assistant and Preventive Care](#special_ch70_barriers_accessibility_prevention) - *Special Child*
+359. [Mental Retardation, Down's Syndrome and Learning Disability](#special_ch70_mental_retardation_down_learning) - *Special Child*
+360. [Cerebral Palsy: Types, Oral Features and Dental Management](#special_ch70_cerebral_palsy) - *Special Child*
+361. [Epilepsy: Seizure Types, Oral Features and Office Management](#special_ch70_epilepsy) - *Special Child*
+362. [Childhood Autism: Theories, Features and Dental Management](#special_ch70_childhood_autism) - *Special Child*
+363. [Visual Impairment and Hearing Loss: Etiology, Classification and Dental Management](#special_ch70_visual_hearing_impairment) - *Special Child*
+364. [Heart Disease in Children and Antibiotic Prophylaxis for Infective Endocarditis](#special_ch70_heart_disease_prophylaxis) - *Special Child*
+365. [Diabetes Mellitus in Children: Oral Features, Dental Management and Emergencies](#special_ch70_diabetes_mellitus) - *Special Child*
+366. [Cystic Fibrosis, Asthma and Chronic Renal Failure: Oral Features and Dental Management](#special_ch70_respiratory_renal) - *Special Child*
+367. [Leukemia and Anemias in Children: Oral Manifestations and Dental Management](#special_ch70_leukemia_anemias) - *Special Child*
+368. [Hemophilia, Von Willebrand's Disease and Platelet Disorders: Dental Management](#special_ch70_hemophilia_bleeding_disorders) - *Special Child*
+369. [HIV Infection and AIDS in Children: Oral Manifestations, Treatment and Prevention](#special_ch70_hiv_aids) - *Special Child*
+370. [Cleft Lip and Palate: Definitions, History and Development of the Palate](#special_ch71_definitions_history_development) - *Special Child*
+371. [Cleft Lip and Palate: Pathogenesis, Incidence, Etiology and Syndromes](#special_ch71_pathogenesis_incidence_etiology) - *Special Child*
+372. [Classification of Cleft Lip and Palate](#special_ch71_classification) - *Special Child*
+373. [Clinical Features, Dental Problems and Facial Growth in Cleft Lip and Palate](#special_ch71_clinical_features_growth) - *Special Child*
+374. [Cleft Palate Team, Parental Attitudes and Genetic Counseling](#special_ch71_team_parents_counseling) - *Special Child*
+375. [Neonatal Care and Feeding of the Infant with Cleft Lip and Palate](#special_ch71_neonate_feeding) - *Special Child*
+376. [Treatment Plan of Cleft Lip and Palate: Four Stages, Lip Repair and Palate Repair](#special_ch71_treatment_stages_surgery) - *Special Child*
+377. [Age Specific and Branch Specific Intervention in Cleft Lip and Palate](#special_ch71_age_branch_intervention) - *Special Child*
+378. [Pediatric Prosthodontics: Scope, Child Considerations and Treatment Planning](#special_ch72_introduction_planning) - *Special Child*
+379. [Crowns for Young Permanent Teeth: All-Ceramic, Metal Ceramic, Posterior Crown, Post and Core](#special_ch72_crowns_post_core) - *Special Child*
+380. [Fixed Partial Denture and Resin Bonded Retainers in Young Patients](#special_ch72_fixed_partial_denture) - *Special Child*
+381. [Removable Partial Denture in Children](#special_ch72_removable_partial_denture) - *Special Child*
+382. [Complete Denture Construction for a Child Patient](#special_ch72_complete_denture_child) - *Special Child*
+383. [Ectodermal Dysplasia: Features and Denture Rehabilitation](#special_ch72_ectodermal_dysplasia) - *Special Child*
+384. [Overdentures and Immediate Dentures in Children](#special_ch72_overdentures_immediate) - *Special Child*
+385. [Obturators and the Intraoral Appliance for Infants](#special_ch72_obturators_infant_appliance) - *Special Child*
+386. [Maxillofacial Prosthesis: Definition, History, Objectives and Types](#special_ch72_maxillofacial_prosthesis) - *Special Child*
+387. [Presurgical Nasoalveolar Molding (PNAM): Deformity, History, Rationale, Objectives and Advantages](#special_ch86_pnam_rationale) - *Special Child*
+388. [PNAM Procedure: Preparation, Impression, Molding Plate, Taping and Activation](#special_ch86_pnam_plate_taping) - *Special Child*
+389. [PNAM Procedure: Nasal Stent, Bilateral Case, Follow-up, Complications and Modifications](#special_ch86_pnam_stent_followup) - *Special Child*
+390. [Developmental Anomalies: Classification, Number, Size and Position](#path_ch73_number_size_position) - *Oral Pathology and Forensics*
+391. [Developmental Anomalies: Shape of Teeth and Roots](#path_ch73_shape) - *Oral Pathology and Forensics*
+392. [Developmental Anomalies of Dentin and Regional Odontodysplasia](#path_ch73_dentin) - *Oral Pathology and Forensics*
+393. [Amelogenesis Imperfecta](#path_ch73_amelogenesis) - *Oral Pathology and Forensics*
+394. [Orofacial Syndromes: Classification and Chromosomal Syndromes](#path_ch74_chromosomal) - *Oral Pathology and Forensics*
+395. [Orofacial Syndromes Affecting Bone](#path_ch74_bone) - *Oral Pathology and Forensics*
+396. [Craniosynostosis, Short Stature and Overgrowth Syndromes](#path_ch74_craniosynostosis_growth) - *Oral Pathology and Forensics*
+397. [Branchial Arch, Clefting, Unusual Facies and Periodontal Syndromes](#path_ch74_facial_clefting) - *Oral Pathology and Forensics*
+398. [Other Craniofacial Syndromes in Children](#path_ch74_other_syndromes) - *Oral Pathology and Forensics*
+399. [Cysts of the Jaws: Dentigerous, Keratocyst and Radicular](#path_ch75_cysts) - *Oral Pathology and Forensics*
+400. [Odontoma, Ameloblastoma and Cherubism](#path_ch75_tumors_cherubism) - *Oral Pathology and Forensics*
+401. [Salivary Gland Conditions: Pleomorphic Adenoma, Sjogren's Syndrome and Others](#path_ch75_salivary) - *Oral Pathology and Forensics*
+402. [Oral Mucosal Lesions: Decision Tree, Lip, Tongue and Cheek](#path_ch75_mucosal_lesions) - *Oral Pathology and Forensics*
+403. [Viral, Fungal and Bacterial Lesions and Oral Swellings](#path_ch75_infections) - *Oral Pathology and Forensics*
+404. [Forensic Odontology and the Role of the Pedodontist](#path_ch76_forensic_odontology) - *Oral Pathology and Forensics*
+405. [Child Abuse: Definitions, Types and Recognition](#path_ch76_definitions_recognition) - *Oral Pathology and Forensics*
+406. [Physical Child Abuse: Bruises and Marks](#path_ch76_physical_abuse) - *Oral Pathology and Forensics*
+407. [Child Sexual Abuse and Munchausen Syndrome by Proxy](#path_ch76_sexual_munchausen) - *Oral Pathology and Forensics*
+408. [Child Neglect: Nutritional, Healthcare, Dental, Safety, Emotional and Physical](#path_ch76_neglect) - *Oral Pathology and Forensics*
+409. [Child Abuse: Role of the Pedodontist, Prevention, Law and Management](#path_ch76_role_management) - *Oral Pathology and Forensics*
+410. [Bite Marks: Definition, Classification, Mechanism and Factors](#path_ch77_classification) - *Oral Pathology and Forensics*
+411. [Identification and Analysis of Bite Marks](#path_ch77_identification_analysis) - *Oral Pathology and Forensics*
+412. [Dental Identification: Records, DNA, Lip Prints and Sex](#path_ch77_dental_identification) - *Oral Pathology and Forensics*
+413. [Dental Age Assessment in Forensic Pedodontics](#path_ch77_dental_age) - *Oral Pathology and Forensics*
+414. [Basic Concepts in Genetics: Phenotype, Genotype, Chromosome and Gene](#path_top12_basic_concepts) - *Oral Pathology and Forensics*
+415. [Chromosomal Abnormalities: Structural and Numerical](#path_top12_chromosomal) - *Oral Pathology and Forensics*
+416. [Genetic Basis of Dental Disorders](#path_top12_dental_disorders) - *Oral Pathology and Forensics*
+417. [Single Gene, Multifactorial and Cancer Genetics](#path_top12_single_gene) - *Oral Pathology and Forensics*
+418. [Genetic Counselling and Prenatal Diagnosis](#path_top12_counselling) - *Oral Pathology and Forensics*
+419. [Human Gene Therapy](#path_top12_gene_therapy) - *Oral Pathology and Forensics*
+420. [Advances in Genetics: DNA Vaccines, Biochips and Cloning](#path_top12_recent_advances) - *Oral Pathology and Forensics*
+421. [Laser: Definition, History, Principle, Components and Delivery Systems](#adv_ch78_principle_components) - *Advances and Research*
+422. [Laser Tissue Interaction](#adv_ch78_tissue_interaction) - *Advances and Research*
+423. [Types of Lasers: Classification, Wavelengths and Properties](#adv_ch78_types_of_lasers) - *Advances and Research*
+424. [Lasers in Dental Caries: Detection, Prevention, Removal and Curing](#adv_ch79_caries) - *Advances and Research*
+425. [Lasers in Soft Tissue Surgery and Analgesia](#adv_ch79_soft_tissue) - *Advances and Research*
+426. [Lasers in Pulp Therapy and Endodontics](#adv_ch79_pulp) - *Advances and Research*
+427. [Advantages, Limitations and Hazards of Lasers](#adv_ch79_hazards) - *Advances and Research*
+428. [Nanotechnology: Definition, History, Size-Dependent Properties and Synthesis](#adv_ch80_basics) - *Advances and Research*
+429. [Nanocomposites, Nano-adhesives and Nano-Glass Ionomer](#adv_ch80_materials) - *Advances and Research*
+430. [Nano-implants and Future Nanosystems](#adv_ch80_implants) - *Advances and Research*
+431. [Dental Implants in Children: Rationale and Effect of Growth](#adv_ch81_growth) - *Advances and Research*
+432. [Timing, Factors and Quadrant-wise Recommendations for Implants in Children](#adv_ch81_timing) - *Advances and Research*
+433. [Biostatistics: Definition, Uses, Data and its Presentation](#adv_ch87_data) - *Advances and Research*
+434. [Sampling: Methods, Sample Size and Errors](#adv_ch87_sampling) - *Advances and Research*
+435. [Measures of Central Tendency, Variability and Normal Distribution](#adv_ch87_measures) - *Advances and Research*
+436. [Tests of Significance](#adv_ch87_significance) - *Advances and Research*
+437. [Research: Definition, Categories and Scientific Foundations](#adv_ch88_foundations) - *Advances and Research*
+438. [Research Project: Components, Protocol and Report](#adv_ch88_protocol) - *Advances and Research*
+439. [Descriptive and Analytical Studies](#adv_ch88_observational) - *Advances and Research*
+440. [Experimental Studies, Clinical Trials and Ethics](#adv_ch88_trials_ethics) - *Advances and Research*
+441. [Dental Indices: Definition, Uses, Classification and Requisites](#adv_ch89_index_basics) - *Advances and Research*
+442. [Oral Hygiene, Plaque, Gingival and Periodontal Indices](#adv_ch89_hygiene_periodontal) - *Advances and Research*
+443. [Caries Indices](#adv_ch89_caries_indices) - *Advances and Research*
+444. [Reference Tables: Diagnosis (Opacities, Stains, Bleeding, Normal Values, Exanthemas)](#adv_ch89_reference_diagnosis) - *Advances and Research*
+445. [Reference Tables: Prevention and Treatment (Protocols, Vaccines, Materials, Bite Problems)](#adv_ch89_reference_management) - *Advances and Research*
+446. [Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -47567,16 +47568,16 @@ Draw a **flowchart**: pain provoked or spontaneous, lingering or not, leading to
 **Category:** Pulp Therapy | **Standard:** Long Essay Model | **Reading Time:** 13 min read
 
 ### High-Yield Key Points
-- Vitality = blood supply; sensibility = nerve response; sensitivity = over-responsive pulp (TPD Reference, p623).
-- Thermal and electric tests are sensibility tests, not vitality tests (TPD p623).
-- Thermal test first reported by Jack, 1899 (TPD p624).
-- Normal and reversible: pain subsides in 1 to 2 seconds; irreversible: lingers for several seconds (TPD p624).
-- Cold is more reliable than heat, and the colder the better (TPD p624).
-- Ice for 5 seconds on the facial surface; heat for no more than 5 seconds (TPD p624-625).
-- Heat needs a lubricant; it stimulates A delta, then C fibers (TPD p625).
+- Vitality = blood supply; sensibility = nerve response; sensitivity = over-responsive pulp (TPD4 Reference, p664).
+- Thermal and electric tests are sensibility tests, not vitality tests (TPD4 p664).
+- Thermal test first reported by Jack, 1899 (TPD4 p665).
+- Normal and reversible: pain subsides in 1 to 2 seconds; irreversible: lingers for several seconds (TPD4 p665).
+- Cold is more reliable than heat, and the colder the better (TPD4 p665).
+- Ice for 5 seconds on the facial surface; heat for no more than 5 seconds (TPD4 p665-666).
+- Heat needs a lubricant; it stimulates A delta, then C fibers (TPD4 p666).
 
 > [!TIP]
-> **Clinical Pearl:** A tooth that answers cold has a live nerve; you only assume that it has blood. A traumatized tooth may have blood and no answer (TPD p623).
+> **Clinical Pearl:** A tooth that answers cold has a live nerve; you only assume that it has blood. A traumatized tooth may have blood and no answer (TPD4 p664).
 
 > [!NOTE]
 > **Layman's Intuition — Knocking on a Door:**
@@ -47587,11 +47588,11 @@ Draw a **flowchart**: pain provoked or spontaneous, lingering or not, leading to
 #### 1. Likely Exam Questions, Definitions & Terminology
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define and classify pulp testing (*TPD questionnaire, p631*). Describe thermal tests in detail.
-* **Short Notes (5 Marks each):** (a) Write a note on thermal tests of pulp vitality (*TPD questionnaire, p631*); (b) Cold tests; (c) Carbon dioxide snow; (d) Conventional pulp testing methods.
+* **Long Essay (15 Marks):** Define and classify pulp testing (*TPD4 questionnaire, p673*). Describe thermal tests in detail.
+* **Short Notes (5 Marks each):** (a) Write a note on thermal tests of pulp vitality (*TPD4 questionnaire, p673*); (b) Cold tests; (c) Carbon dioxide snow; (d) Conventional pulp testing methods.
 * **Brief Answers (2 Marks each):** (1) Sensibility versus sensitivity; (2) Hydrodynamic forces; (3) DDM; (4) Odontotest; (5) Dangers of the heat test.
 
-### Definitions (TPD Reference, p623)
+### Definitions (TPD4 Reference, p664)
 
 * **Dental pulp tests:** "Dental pulp tests are investigations that provide valuable diagnostic and treatment planning information to the dental clinician."
 * **Pulp vitality testing:** "Assessment of the pulp's blood supply."
@@ -47602,7 +47603,7 @@ Draw a **flowchart**: pain provoked or spontaneous, lingering or not, leading to
 
 #### 2. Classification of Pulp Tests
 
-### By the Component Tested (TPD Reference, p623)
+### By the Component Tested (TPD4 Reference, p664)
 
 | Group | Tests | Point |
 | :--- | :--- | :--- |
@@ -47610,13 +47611,14 @@ Draw a **flowchart**: pain provoked or spontaneous, lingering or not, leading to
 | **Sensibility** (nerve supply) | Thermal, electric | Do not detect or measure blood supply |
 | **Sensitivity** | Thermal and electric, when used to find **pulpitis** | Such teeth respond more than normal |
 
-### Whole Chapter at a Glance (TPD p623-629)
+### Whole Chapter at a Glance (TPD4 p664-673)
 
 1. **Thermal:** cold (ice, refrigerant spray, carbon dioxide snow); heat.
 2. **Electric pulp test.**
 3. **Vitality tests:** laser Doppler flowmetry, pulse oximetry.
 4. **Experimental noninvasive:** transmitted laser light, transillumination, ultraviolet photography, surface temperature, photoplethysmography, thermography, transmitted light photoplethysmography, dual wavelength spectrometry, Hughes Probeye camera.
 5. **Experimental invasive:** test cavity, anesthetic testing, pulp hemogram.
+6. **Recent developments (p672-673):** interleukins, gas desaturation, thermographic imaging, optical reflection vitalometry, cholesteric liquid crystals, color power Doppler, radiolabeled microspheres, xenon 133.
 
 ### Conventional Methods, Table 8.2 (TOP Reference, p340, read from page image)
 
@@ -47631,13 +47633,13 @@ Draw a **flowchart**: pain provoked or spontaneous, lingering or not, leading to
 
 #### 3. Reading the Response
 
-### Three Types of Response to Sensibility Tests (TPD Reference, p623)
+### Three Types of Response to Sensibility Tests (TPD4 Reference, p664)
 
 1. **Normal:** responds, not exaggerated, does **not linger**.
 2. **Pulpitis:** exaggerated and painful. **Mild and short:** reversible. **Severe and lingering:** irreversible.
 3. **No response:** likely **necrosis**, a pulpless tooth, or previous root canal therapy.
 
-### Responses to Thermal Test (TPD p624, box)
+### Responses to Thermal Test (TPD4 p665, box)
 
 | Response | Diagnosis |
 | :--- | :--- |
@@ -47649,7 +47651,7 @@ Draw a **flowchart**: pain provoked or spontaneous, lingering or not, leading to
 
 #### 4. Cold Tests: Principle and Value
 
-*(TPD Reference, p624)*
+*(TPD4 Reference, p665)*
 
 * **History:** thermal tests first reported by **Jack in 1899**. Agents raise or lower the temperature and stimulate the pulp by thermal conduction.
 * **Principle:** cold **contracts the dentinal fluid**, causing a rapid **outward flow** in patent tubules. These **hydrodynamic forces** act on the A delta nerve fibers (symbol misprinted) in the pulp-dentine complex: a **sharp sensation** lasting as long as the test.
@@ -47662,7 +47664,7 @@ Draw a **flowchart**: pain provoked or spontaneous, lingering or not, leading to
 
 #### 5. Cold Agents and Technique
 
-*(TPD Reference, p624-625, Figs 52.1 and 52.2)*
+*(TPD4 Reference, p665-666, Figs 52.1 and 52.2)*
 
 | Agent | How it is used | Remarks |
 | :--- | :--- | :--- |
@@ -47679,7 +47681,7 @@ Draw a **flowchart**: pain provoked or spontaneous, lingering or not, leading to
 
 #### 6. Heat Test
 
-*(TPD Reference, p625, Fig 52.3)*
+*(TPD4 Reference, p666, Fig 52.3)*
 
 **Methods**
 
@@ -47696,7 +47698,7 @@ Draw a **flowchart**: pain provoked or spontaneous, lingering or not, leading to
 
 #### 7. Safety of Thermal Tests
 
-*(TPD Reference, p627)*
+*(TPD4 Reference, p668)*
 
 | Test | Concern | Evidence |
 | :--- | :--- | :--- |
@@ -47706,10 +47708,10 @@ Draw a **flowchart**: pain provoked or spontaneous, lingering or not, leading to
 
 #### 8. High-Yield Viva Pearls & Rapid Review
 
-* **Vitality is blood, sensibility is nerve** *(TPD p623)*.
-* **Catch question:** normal and reversible pulpitis both stop in 1 to 2 seconds. What differs? The **strength** of the pain *(TPD p624)*.
-* **Catch question:** which carrier for a refrigerant spray? A **cotton pellet** *(TPD p624)*.
-* **5 seconds** for ice, and **5 seconds at most** for heat *(TPD p624-625)*.
+* **Vitality is blood, sensibility is nerve** *(TPD4 p664)*.
+* **Catch question:** normal and reversible pulpitis both stop in 1 to 2 seconds. What differs? The **strength** of the pain *(TPD4 p665)*.
+* **Catch question:** which carrier for a refrigerant spray? A **cotton pellet** *(TPD4 p666)*.
+* **5 seconds** for ice, and **5 seconds at most** for heat *(TPD4 p665-666)*.
 
 
 #### 9. Must-Draw Diagram: Thermal Response Chart
@@ -47719,7 +47721,7 @@ Draw **four curves** of pain against time: none, normal, reversible and irrevers
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Cold Test versus Heat Test (TPD p624-625)
+##### Cold Test versus Heat Test (TPD4 p665-666)
 
 | Feature | Cold | Heat |
 | --- | --- | --- |
@@ -47730,7 +47732,7 @@ Draw **four curves** of pain against time: none, normal, reversible and irrevers
 | Danger | Enamel cracks, thought insignificant | Pulp damage |
 
 
-##### Vitality, Sensibility and Sensitivity (TPD p623)
+##### Vitality, Sensibility and Sensitivity (TPD4 p664)
 
 | Feature | Vitality | Sensibility | Sensitivity |
 | --- | --- | --- | --- |
@@ -47743,23 +47745,23 @@ Draw **four curves** of pain against time: none, normal, reversible and irrevers
 
 
 ### High-Yield Viva Voce Pearls
-- Define pulp vitality testing. (Answer: Assessment of the pulp's blood supply [TPD p623].)
-- Define sensibility. (Answer: The ability to respond to a stimulus [TPD p623].)
-- What is pulp sensitivity? (Answer: Condition of the pulp being very responsive to a stimulus [TPD p623].)
-- Do thermal tests measure vitality? (Answer: No, they test the nerve response [TPD p623].)
-- Who first reported thermal tests? (Answer: Jack, 1899 [TPD p624].)
-- How does cold cause pain? (Answer: Dentinal fluid contracts and flows outward; hydrodynamic forces excite A delta fibers [TPD p624].)
-- Response of a normal pulp? (Answer: Mild to moderate pain that subsides in 1 to 2 seconds [TPD p624].)
-- Response in irreversible pulpitis? (Answer: Pain that lingers for several seconds after removal [TPD p624].)
-- How long is ice applied? (Answer: 5 seconds on the facial surface [TPD p624].)
-- How are ice sticks made? (Answer: Water frozen in empty local anesthetic cartridges [TPD p624].)
-- Why has DDM declined? (Answer: It is a chlorofluorocarbon that depletes ozone [TPD p624].)
-- What replaced it? (Answer: Tetrafluoroethane or a propane, butane and isobutane mixture [TPD p624].)
-- Apparatus for carbon dioxide snow? (Answer: Odontotest [TPD p624].)
-- Why use a lubricant with heated gutta-percha? (Answer: To help its removal from the tooth [TPD p625].)
-- Maximum time for heat? (Answer: 5 seconds [TPD p625].)
-- What temperature rise can harm the pulp? (Answer: 11 degrees C, Zach [TPD p627].)
-- Melting temperature of gutta-percha used in testing? (Answer: About 78 to 150 degrees C [TPD p627].)
+- Define pulp vitality testing. (Answer: Assessment of the pulp's blood supply [TPD4 p664].)
+- Define sensibility. (Answer: The ability to respond to a stimulus [TPD4 p664].)
+- What is pulp sensitivity? (Answer: Condition of the pulp being very responsive to a stimulus [TPD4 p664].)
+- Do thermal tests measure vitality? (Answer: No, they test the nerve response [TPD4 p664].)
+- Who first reported thermal tests? (Answer: Jack, 1899 [TPD4 p665].)
+- How does cold cause pain? (Answer: Dentinal fluid contracts and flows outward; hydrodynamic forces excite A delta fibers [TPD4 p665].)
+- Response of a normal pulp? (Answer: Mild to moderate pain that subsides in 1 to 2 seconds [TPD4 p665].)
+- Response in irreversible pulpitis? (Answer: Pain that lingers for several seconds after removal [TPD4 p665].)
+- How long is ice applied? (Answer: 5 seconds on the facial surface [TPD4 p665].)
+- How are ice sticks made? (Answer: Water frozen in empty local anesthetic cartridges [TPD4 p665].)
+- Why has DDM declined? (Answer: It is a chlorofluorocarbon that depletes ozone [TPD4 p665].)
+- What replaced it? (Answer: Tetrafluoroethane or a propane, butane and isobutane mixture [TPD4 p665].)
+- Apparatus for carbon dioxide snow? (Answer: Odontotest [TPD4 p666].)
+- Why use a lubricant with heated gutta-percha? (Answer: To help its removal from the tooth [TPD4 p666].)
+- Maximum time for heat? (Answer: 5 seconds [TPD4 p666].)
+- What temperature rise can harm the pulp? (Answer: 11 degrees C, Zach [TPD4 p668].)
+- Melting temperature of gutta-percha used in testing? (Answer: About 78 to 150 degrees C [TPD4 p668].)
 - Meaning of pain on lateral percussion? (Answer: Lateral periodontal space inflammation [TOP p340].)
 
 
@@ -47770,16 +47772,16 @@ Draw **four curves** of pain against time: none, normal, reversible and irrevers
 **Category:** Pulp Therapy | **Standard:** Long Essay Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Magitot, 1867: use of electricity in dentistry (TPD Reference, p625).
-- Principle: ionic change across the neural membrane, action potential hopping at the nodes of Ranvier (TPD p625).
-- Circuit: probe, enamel prisms and tubules, pulp, patient, lip clip or hand (TPD p625).
-- Probe flat on the labial surface, in the incisal or occlusal two-thirds, with a conducting medium such as toothpaste (TPD p626).
-- End point: tingling sensation at the pain threshold (TPD p625).
-- False positive: nonvital tooth responds; false negative: vital tooth does not (TPD p626-627).
+- Magitot, 1867: use of electricity in dentistry (TPD4 Reference, p666).
+- Principle: ionic change across the neural membrane, action potential hopping at the nodes of Ranvier (TPD4 p667).
+- Circuit: probe, enamel prisms and tubules, pulp, patient, lip clip or hand (TPD4 p667).
+- Probe flat on the labial surface, in the incisal or occlusal two-thirds, with a conducting medium such as toothpaste (TPD4 p667).
+- End point: tingling sensation at the pain threshold (TPD4 p667).
+- False positive: nonvital tooth responds; false negative: vital tooth does not (TPD4 p668).
 - Acute pulpitis needs less current; chronic inflammation or a nonvital pulp needs more (TOP Reference, p340).
 
 > [!TIP]
-> **Clinical Pearl:** The electric pulp tester says 'nerve present' or 'no answer'. It never says how healthy the pulp is and never proves blood flow (TPD p626).
+> **Clinical Pearl:** The electric pulp tester says 'nerve present' or 'no answer'. It never says how healthy the pulp is and never proves blood flow (TPD4 p667).
 
 > [!NOTE]
 > **Layman's Intuition — Testing a Bulb:**
@@ -47790,14 +47792,14 @@ Draw **four curves** of pain against time: none, normal, reversible and irrevers
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain electric pulp testing with its principle and procedure (*TPD questionnaire, p631*).
+* **Long Essay (15 Marks):** Explain electric pulp testing with its principle and procedure (*TPD4 questionnaire, p673*).
 * **Short Notes (5 Marks each):** (a) Why electrical pulp tester is unreliable in children (*TOP self-assessment, p341*)?; (b) False positive and false negative responses; (c) History of electric pulp testing.
-* **Brief Answers (2 Marks each):** (1) Conducting medium; (2) Site of the probe tip; (3) Plexus of Rashkow; (4) Pacemaker and pulp tester; (5) Odontometer.
+* **Brief Answers (2 Marks each):** (1) Conducting medium; (2) Site of the probe tip; (3) Plexus of Raschkow; (4) Pacemaker and pulp tester; (5) Odontometer.
 
 
 #### 2. History
 
-*(TPD Reference, p625)*
+*(TPD4 Reference, p666)*
 
 | Year | Name | Contribution |
 | :--- | :--- | :--- |
@@ -47819,12 +47821,12 @@ Draw **four curves** of pain against time: none, normal, reversible and irrevers
 3. **Inflamed** pulps had a much **lower threshold**.
 4. Teeth with normal enamel responded best **near the neck**.
 
-**Conflict:** Futy found the neck best; Jacobson found the incisal or occlusal two-thirds most consistent *(p626)*.
+**Conflict:** Futy found the neck best; Jacobson found the incisal or occlusal two-thirds most consistent *(p667)*.
 
 
 #### 3. Working Principle
 
-*(TPD Reference, p625-626, Fig 52.5)*
+*(TPD4 Reference, p667, Fig 52.5)*
 
 * Electrical stimuli cause an **ionic change across the neural membrane**, inducing an **action potential** with rapid hopping at the **nodes of Ranvier** in **myelinated** nerves.
 * **Pathway:** probe tip, tooth surface, along the lines of the **enamel prisms and dentine tubules**, then the pulp.
@@ -47835,14 +47837,14 @@ Draw **four curves** of pain against time: none, normal, reversible and irrevers
 
 #### 4. Procedure
 
-1. Explain the tingling to the child, so that fear does not give a false answer *(inference from TPD p626)*.
-2. **Isolate and dry** the tooth. Failure to isolate, or inadequate drying, gives a false positive *(TPD p626, p629)*.
-3. Put a **conducting medium such as toothpaste** on the probe tip *(TPD p626)*.
-4. Place the tip **flat** against the contact area, **labially**, within the **incisal or occlusal two-thirds** of the crown *(Jacobson, incisors and premolars in vitro; TPD p626)*.
-5. Keep it off **metal restorations and gingiva** *(TPD p626)*.
-6. Complete the circuit by **lip clip** or the patient's hand on the handle *(TPD p625)*.
-7. Raise the current until **tingling** is felt and note the reading *(TPD p625)*.
-8. Test a **control tooth** on the opposite side *(TPD p630)*, and verify with a **cold test** *(TPD p624)*.
+1. Explain the tingling to the child, so that fear does not give a false answer *(inference from TPD4 p667)*.
+2. **Isolate and dry** the tooth. Failure to isolate, or inadequate drying, gives a false positive *(TPD4 p668, p671)*.
+3. Put a **conducting medium such as toothpaste** on the probe tip *(TPD4 p667)*.
+4. Place the tip **flat** against the contact area, **labially**, within the **incisal or occlusal two-thirds** of the crown *(Jacobson, incisors and premolars in vitro; TPD4 p667)*.
+5. Keep it off **metal restorations and gingiva** *(TPD4 p668)*.
+6. Complete the circuit by **lip clip** or the patient's hand on the handle *(TPD4 p667)*.
+7. Raise the current until **tingling** is felt and note the reading *(TPD4 p667)*.
+8. Test a **control tooth** on the opposite side *(TPD4 p671)*, and verify with a **cold test** *(TPD4 p665)*.
 
 ### Interpretation (TOP Reference, p340)
 
@@ -47852,20 +47854,27 @@ Draw **four curves** of pain against time: none, normal, reversible and irrevers
 
 #### 5. Limitations
 
-*(TPD Reference, p626)*
+*(TPD4 Reference, p667-668)*
 
 * Depends on **vital sensory fibers**; gives **no information on vascular supply**, the true determinant of vitality.
-* **Immature teeth:** may take **up to five years** before the maximum number of myelinated fibers reaches the pulp-dentin border at the **plexus of Rashkow**. **TOP (p340):** full innervation not until **4 to 5 years** after eruption, in primary and immature permanent teeth.
+* **Immature teeth:** may take **up to five years** before the maximum number of myelinated fibers reaches the pulp-dentin border at the **plexus of Raschkow**. **TOP (p340):** full innervation not until **4 to 5 years** after eruption, in primary and immature permanent teeth.
 * **Trauma:** pulps may need a minimum of **4 to 6 weeks** to recover sensation. **Ohman's** theories: pressure or tension on nerve fibers, blood vessel rupture, ischemic injury. **Pileggi:** 10 to 12 days before the sensory component starts to respond.
 * **Not recommended** for **crowned teeth** or patients with **orthodontic bands**.
 * Anxious or young patients may respond **prematurely**.
 
-**Three figures for trauma:** 10 to 12 days to begin *(p626)*, 4 to 6 weeks minimum for a valid test *(p626, and Points to Remember p631)*, and 8 weeks or longer for a normal response *(p631)*.
+**Three figures for trauma:** 10 to 12 days to begin *(p668)*, 4 to 6 weeks minimum for a valid test *(p667, and Points to Remember p673)*, and 8 weeks or longer for a normal response *(p672)*.
+
+### Two Studies in Children's Teeth (TPD4 p668)
+
+| Study | Compared | Result |
+| :--- | :--- | :--- |
+| **Nagarathna et al., 2015** | Thermal and electric tests in **primary teeth** | Accuracy: **electric 0.814**, then **cold 0.777**, then **heat 0.759** |
+| **Shahi et al., 2015** (in vivo) | Pulse oximeter and electric test in **primary second molars and young permanent first molars** | The **pulse oximeter** was more **sensitive and specific** |
 
 
 #### 6. False Responses
 
-*(TPD Reference, p626-627)*
+*(TPD4 Reference, p668)*
 
 | | False positive | False negative |
 | :--- | :--- | :--- |
@@ -47880,7 +47889,7 @@ Draw **four curves** of pain against time: none, normal, reversible and irrevers
 
 #### 7. Safety
 
-*(TPD Reference, p627)*
+*(TPD4 Reference, p668)*
 
 * The current may interfere with a **cardiac pacemaker**, with a risk of **arrhythmia**.
 * **More recent studies** have shown **no interference** from pulp testers or similar electrical dental devices.
@@ -47888,10 +47897,10 @@ Draw **four curves** of pain against time: none, normal, reversible and irrevers
 
 #### 8. High-Yield Viva Pearls & Rapid Review
 
-* **Toothpaste** is the usual conducting medium *(TPD p626)*.
-* **Catch question:** what does a low reading mean? **Acute pulpitis**: the threshold is lower *(TOP p340; TPD p625)*.
-* **Catch question:** why test a tooth dry but with a paste? The **tooth** must not leak current to the gingiva, while the **tip** needs contact *(TPD p626, p629)*.
-* **Catch question:** can you test a crowned tooth? **Not recommended** *(TPD p626)*.
+* **Toothpaste** is the usual conducting medium *(TPD4 p667)*.
+* **Catch question:** what does a low reading mean? **Acute pulpitis**: the threshold is lower *(TOP p340; TPD4 p666)*.
+* **Catch question:** why test a tooth dry but with a paste? The **tooth** must not leak current to the gingiva, while the **tip** needs contact *(TPD4 p668, p671)*.
+* **Catch question:** can you test a crowned tooth? **Not recommended** *(TPD4 p668)*.
 
 
 #### 9. Must-Draw Diagram: Circuit of the Electric Pulp Test
@@ -47901,7 +47910,7 @@ Draw the **circuit**: tester, probe with paste, enamel and dentin, pulp, patient
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### False Positive versus False Negative (TPD p626-630)
+##### False Positive versus False Negative (TPD4 p668, p671)
 
 | Feature | False positive | False negative |
 | --- | --- | --- |
@@ -47911,7 +47920,7 @@ Draw the **circuit**: tester, probe with paste, enamel and dentin, pulp, patient
 | Risk (inference) | A dead pulp is missed | A live pulp is removed |
 
 
-##### Electric Test versus Cold Test (TPD p624-630)
+##### Electric Test versus Cold Test (TPD4 p665-672)
 
 | Feature | Electric | Cold |
 | --- | --- | --- |
@@ -47926,21 +47935,23 @@ Draw the **circuit**: tester, probe with paste, enamel and dentin, pulp, patient
 
 
 ### High-Yield Viva Voce Pearls
-- Who first used electricity in dentistry? (Answer: Magitot, 1867 [TPD p625].)
-- What did Futy find in inflamed pulps? (Answer: A much lower threshold, needing less current [TPD p625].)
-- Principle of the electric pulp test? (Answer: Ionic change across the neural membrane causing an action potential [TPD p625].)
-- Where does the impulse hop? (Answer: Nodes of Ranvier in myelinated nerves [TPD p625].)
-- How is the circuit completed? (Answer: Lip clip, or the patient's hand on the probe handle [TPD p625].)
-- What does the patient feel? (Answer: Tingling [TPD p625].)
-- Conducting medium? (Answer: Toothpaste [TPD p626].)
-- Best site of the probe tip? (Answer: Labially in the incisal or occlusal two-thirds, Jacobson [TPD p626].)
-- Main disadvantage of the test? (Answer: No information about vascular supply [TPD p626].)
-- Why is it unreliable in immature teeth? (Answer: Up to five years before the maximum myelinated fibers reach the plexus of Rashkow [TPD p626].)
-- How long after trauma should you wait? (Answer: At least 4 to 6 weeks [TPD p626].)
-- Three causes of a false positive? (Answer: Metal or gingival contact, anxiety, liquefaction necrosis [TPD p626].)
-- Three causes of a false negative? (Answer: Recent trauma, immature apex, calcified canal [TPD p627].)
-- In which patients is it avoided? (Answer: Crowned teeth and orthodontic bands [TPD p626].)
-- Is a pacemaker a contraindication? (Answer: Risk was feared, but recent studies show no interference [TPD p627].)
+- Who first used electricity in dentistry? (Answer: Magitot, 1867 [TPD4 p666].)
+- What did Futy find in inflamed pulps? (Answer: A much lower threshold, needing less current [TPD4 p666].)
+- Principle of the electric pulp test? (Answer: Ionic change across the neural membrane causing an action potential [TPD4 p667].)
+- Where does the impulse hop? (Answer: Nodes of Ranvier in myelinated nerves [TPD4 p667].)
+- How is the circuit completed? (Answer: Lip clip, or the patient's hand on the probe handle [TPD4 p667].)
+- What does the patient feel? (Answer: Tingling [TPD4 p667].)
+- Conducting medium? (Answer: Toothpaste [TPD4 p667].)
+- Best site of the probe tip? (Answer: Labially in the incisal or occlusal two-thirds, Jacobson [TPD4 p667].)
+- Main disadvantage of the test? (Answer: No information about vascular supply [TPD4 p667].)
+- Which test was most accurate in primary teeth in the study of Nagarathna, 2015? (Answer: Electric 0.814, then cold 0.777, then heat 0.759 [TPD4 p668].)
+- What did Shahi, 2015, conclude? (Answer: The pulse oximeter was more sensitive and specific than the electric test in primary second and young permanent first molars [TPD4 p668].)
+- Why is it unreliable in immature teeth? (Answer: Up to five years before the maximum myelinated fibers reach the plexus of Raschkow [TPD4 p667].)
+- How long after trauma should you wait? (Answer: At least 4 to 6 weeks [TPD4 p667].)
+- Three causes of a false positive? (Answer: Metal or gingival contact, anxiety, liquefaction necrosis [TPD4 p668].)
+- Three causes of a false negative? (Answer: Recent trauma, immature apex, calcified canal [TPD4 p668].)
+- In which patients is it avoided? (Answer: Crowned teeth and orthodontic bands [TPD4 p668].)
+- Is a pacemaker a contraindication? (Answer: Risk was feared, but recent studies show no interference [TPD4 p668].)
 - Higher current needed means? (Answer: Nonvital pulp or chronic inflammation [TOP p340].)
 - Lower current needed means? (Answer: Acute pulpitis [TOP p340].)
 
@@ -47952,13 +47963,13 @@ Draw the **circuit**: tester, probe with paste, enamel and dentin, pulp, patient
 **Category:** Pulp Therapy | **Standard:** Long Essay Model | **Reading Time:** 14 min read
 
 ### High-Yield Key Points
-- Laser Doppler flowmetry: velocity of red blood cells; Gazelius 1986; 632.8 nm, 1 mW (TPD Reference, p627).
-- Probe 2 to 3 mm from the gingival margin, tooth and probe splinted still (TPD p627).
-- Pulse oximetry: Aoyagi, early 1970s; red 640 nm and infrared 940 nm (TPD p628).
-- Physiometric tests: term by Taylor, 1960 (TPD p628).
-- Photoplethysmography: Reich, 1952 (TPD p628).
-- Dual wavelength spectrometry does not depend on pulsatile flow (TPD p629; TOP Reference, p340-341).
-- Test cavity: Seltzer and Bender 1975; anesthetic test: Grossman 1978; hemogram: Guthrie and Baume 1966 (TPD p629).
+- Laser Doppler flowmetry: velocity of red blood cells; Gazelius 1986; 632.8 nm, 1 mW (TPD4 Reference, p668).
+- Probe 2 to 3 mm from the gingival margin, tooth and probe splinted still (TPD4 p668).
+- Pulse oximetry: Aoyagi, early 1970s; red 640 nm and infrared 940 nm (TPD4 p669).
+- Physiometric tests: term by Taylor, 1960 (TPD4 p670).
+- Photoplethysmography: Reich, 1952 (TPD4 p670).
+- Dual wavelength spectrometry does not depend on pulsatile flow (TPD4 p670; TOP Reference, p340-341).
+- Test cavity: Seltzer and Bender 1975; anesthetic test: Grossman 1978; hemogram: Guthrie and Baume 1966 (TPD4 p670-671).
 
 > [!TIP]
 > **Clinical Pearl:** For a child with a knocked incisor, a blood flow test is the one to want: painless, objective and right even while the nerve is silent (TOP p339-340).
@@ -47972,7 +47983,7 @@ Draw the **circuit**: tester, probe with paste, enamel and dentin, pulp, patient
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe pulp vitality tests (*TPD questionnaire, p631*). What are the recent modifications in the area of pulp testing (*TPD questionnaire, p631*)?
+* **Long Essay (15 Marks):** Describe pulp vitality tests (*TPD4 questionnaire, p673*). What are the recent modifications in the area of pulp testing (*TPD4 questionnaire, p673*)?
 * **Short Notes (5 Marks each):** (a) Laser Doppler flowmetry; (b) Pulse oximetry; (c) Test cavity; (d) Anesthetic test; (e) Thermography.
 * **Brief Answers (2 Marks each):** (1) Perfusion units; (2) Physiometric tests; (3) Hughes Probeye camera; (4) Dual wavelength spectrometry; (5) Pulp hemogram.
 
@@ -47981,15 +47992,15 @@ Draw the **circuit**: tester, probe with paste, enamel and dentin, pulp, patient
 
 * Pulp vitality is purely a function of **vascular health**. A vital pulp may test nonvital if only its nerve is injured, as in a recently traumatized tooth *(TOP Reference, p339)*.
 * **Direct measurement of pulp circulation is the only real measure of pulp vitality** *(TOP p340)*.
-* Blood circulation, not innervation, is the most accurate determinant, as it objectively separates necrotic from vital pulp *(TPD Reference, p631)*.
+* Blood circulation, not innervation, is the most accurate determinant, as it objectively separates necrotic from vital pulp *(TPD4 Reference, p673)*.
 
 
 #### 3. Laser Doppler Flowmetry
 
-*(TPD Reference, p627, Fig 52.6; TOP Reference, p339)*
+*(TPD4 Reference, p668-669, Fig 52.6; TOP Reference, p339)*
 
 * **Measures:** velocity of red blood cells in capillaries.
-* **History:** first described in dental literature by **Gazelius, 1986** *(TPD)*; developed in the **1970s** *(TOP)*.
+* **History:** first described in dental literature by **Gazelius, 1986** *(TPD4)*; developed in the **1970s** *(TOP)*.
 * **Light:** wavelength **632.8 nm**, from a **1 mW helium neon** laser; carried by a flexible fiber optic conductor inside a round dental probe **2 mm** in diameter. The book calls it "near infrared".
 * **Principle:** light travels to the pulp along the **dentinal tubules**. Light scattered back from moving blood cells is **Doppler-shifted**; light from static tissue is not. The output is the **flux** (concentration and velocity of cells) in **perfusion units**; **2.5 volts = 250 PU**.
 
@@ -48005,25 +48016,25 @@ Draw the **circuit**: tester, probe with paste, enamel and dentin, pulp, patient
 
 | Merits | Limits |
 | :--- | :--- |
-| Noninvasive, objective, painless; promising in young children *(TOP)* | False "no flow" if the laser path is obstructed *(TPD)* |
-| Follow-up of traumatized permanent incisors *(TOP)* | False "flow" from the **periodontium** *(TPD)* |
-| | Costlier than pulse oximeters *(TPD p628)* |
+| Noninvasive, objective, painless; promising in young children *(TOP)* | False "no flow" if the laser path is obstructed *(TPD4)* |
+| Follow-up of traumatized permanent incisors *(TOP)* | False "flow" from the **periodontium** *(TPD4)* |
+| | Costlier than pulse oximeters *(TPD4 p669)* |
 
 
 #### 4. Pulse Oximetry
 
-*(TPD Reference, p627-628, Fig 52.7; TOP Reference, p339-340)*
+*(TPD4 Reference, p669, Fig 52.7; TOP Reference, p339-340)*
 
 * **What:** oxygen saturation monitor used in medicine during intravenous anesthesia. Invented by **Aoyagi**, early **1970s**.
 * **Sensor:** two light-emitting diodes, **red 640 nm** and **infrared 940 nm**, with a **photodetector** on the opposite side of the vascular bed.
 * **Principle:** oxygenated and deoxygenated hemoglobin absorb different amounts of red and infrared light. **Pulsatile change** in blood volume changes the absorption; the ratio gives arterial **oxygen saturation**.
-* **Merits:** entirely objective, no response needed from the patient; relatively **inexpensive**. **Noblett** compared it with blood gas saturation in vitro, with promising results.
+* **Merits:** entirely objective, no response needed from the patient; relatively **inexpensive**. **Noblett** compared it with blood gas saturation in vitro, with promising results. In children's molars **Shahi et al. (2015)** found it more sensitive and specific than the electric test *(p668)*.
 * **Limit:** dependence on a **pulsatile** blood flow *(TOP p340)*.
 
 
 #### 5. Experimental Noninvasive Tests
 
-*(TPD Reference, p628-629)*
+*(TPD4 Reference, p669-670)*
 
 | Test | Principle | Limits or remarks |
 | :--- | :--- | :--- |
@@ -48035,14 +48046,14 @@ Draw the **circuit**: tester, probe with paste, enamel and dentin, pulp, patient
 | **Thermography** | Infrared radiation of a warm object; thermistors, infrared, liquid crystals. Vital teeth are **warmer** | Rubber dam, acclimatization, **1 hour rest** before testing |
 | **Transmitted light photoplethysmography (TLP)** | Monitors pulpal flow; less periodontal contamination than laser Doppler | More studies needed |
 | **Dual wavelength spectrometry** | Oxygenation change in the **capillary bed** | **Not dependent on pulsatile flow** |
-| **Hughes Probeye camera** | Detects temperature change as small as **0.1 degree C** | Experimental |
+| **Hughes Probeye camera** | Detects temperature change as small as **0.1 degree C** | Experimental. The **4300 Thermal Hughes Probeye Video System** was reported in **1989 by Pogrel et al.**; newer models are less cumbersome and easier to use |
 
 * **Physiometric tests:** word coined by **Taylor, 1960**, for tests of the state of **pulpal circulation** rather than of nerve integrity.
 
 
 #### 6. Experimental Invasive Tests
 
-*(TPD Reference, p629)*
+*(TPD4 Reference, p670-671)*
 
 ### Test Cavity (Seltzer and Bender, 1975)
 
@@ -48068,10 +48079,10 @@ For vague, diffuse, strong pain that is poorly localized or referred.
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** laser Doppler or pulse oximeter: which reads **velocity** and which reads **oxygen**? Doppler velocity, oximeter oxygen *(TPD p627-628)*.
-* **Catch question:** which test works without a pulse? **Dual wavelength spectrometry** *(TPD p629)*.
-* **Catch question:** which tooth do you anesthetize first? The **most posterior** *(TPD p629)*.
-* **Two methods** detect temperature: thermography and the Probeye camera *(TPD p629)*.
+* **Catch question:** laser Doppler or pulse oximeter: which reads **velocity** and which reads **oxygen**? Doppler velocity, oximeter oxygen *(TPD4 p668-669)*.
+* **Catch question:** which test works without a pulse? **Dual wavelength spectrometry** *(TPD4 p670)*.
+* **Catch question:** which tooth do you anesthetize first? The **most posterior** *(TPD4 p670)*.
+* **Two methods** detect temperature: thermography and the Probeye camera *(TPD4 p670)*.
 
 
 #### 8. Must-Draw Diagram: Laser Doppler and Pulse Oximeter
@@ -48081,7 +48092,7 @@ Draw a tooth with a **single probe** and splint for laser Doppler, and a tooth w
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Laser Doppler Flowmetry versus Pulse Oximetry (TPD p627-628; TOP p339-340)
+##### Laser Doppler Flowmetry versus Pulse Oximetry (TPD4 p668-669; TOP p339-340)
 
 | Feature | Laser Doppler | Pulse oximetry |
 | --- | --- | --- |
@@ -48093,7 +48104,7 @@ Draw a tooth with a **single probe** and splint for laser Doppler, and a tooth w
 | Weak point | Movement, periodontal signal | Needs pulsatile flow |
 
 
-##### Test Cavity versus Anesthetic Test (TPD p629)
+##### Test Cavity versus Anesthetic Test (TPD4 p670)
 
 | Feature | Test cavity | Anesthetic test |
 | --- | --- | --- |
@@ -48108,23 +48119,23 @@ Draw a tooth with a **single probe** and splint for laser Doppler, and a tooth w
 
 
 ### High-Yield Viva Voce Pearls
-- What does laser Doppler flowmetry measure? (Answer: Velocity of red blood cells in capillaries [TPD p627].)
-- Who described it in dental literature? (Answer: Gazelius, 1986 [TPD p627].)
-- Wavelength and power of the laser? (Answer: 632.8 nm, 1 mW helium neon [TPD p627].)
-- Unit of the output? (Answer: Perfusion units; 2.5 volts equal 250 PU [TPD p627].)
-- Where is the probe placed? (Answer: 2 to 3 mm from the gingival margin [TPD p627].)
-- Why is a splint needed? (Answer: Probe and tooth must be completely still [TPD p627].)
-- Who invented the pulse oximeter? (Answer: Aoyagi, early 1970s [TPD p628].)
-- Wavelengths used in it? (Answer: Red 640 nm and infrared 940 nm [TPD p628].)
-- Why is it good for children? (Answer: Objective, needs no response from the patient [TPD p628; TOP p340].)
+- What does laser Doppler flowmetry measure? (Answer: Velocity of red blood cells in capillaries [TPD4 p668].)
+- Who described it in dental literature? (Answer: Gazelius, 1986 [TPD4 p668].)
+- Wavelength and power of the laser? (Answer: 632.8 nm, 1 mW helium neon [TPD4 p668].)
+- Unit of the output? (Answer: Perfusion units; 2.5 volts equal 250 PU [TPD4 p668].)
+- Where is the probe placed? (Answer: 2 to 3 mm from the gingival margin [TPD4 p668].)
+- Why is a splint needed? (Answer: Probe and tooth must be completely still [TPD4 p668].)
+- Who invented the pulse oximeter? (Answer: Aoyagi, early 1970s [TPD4 p669].)
+- Wavelengths used in it? (Answer: Red 640 nm and infrared 940 nm [TPD4 p669].)
+- Why is it good for children? (Answer: Objective, needs no response from the patient [TPD4 p669; TOP p340].)
 - Its disadvantage? (Answer: Depends on pulsatile blood flow [TOP p340].)
-- Which test does not need pulsatile flow? (Answer: Dual wavelength spectrometry [TPD p629; TOP p340-341].)
-- Who coined the word physiometric? (Answer: Taylor, 1960 [TPD p628].)
-- Who gave photoplethysmography? (Answer: Reich, 1952 [TPD p628].)
-- Sensitivity of the Hughes Probeye camera? (Answer: 0.1 degree C [TPD p629; TOP p341].)
-- How is a test cavity cut? (Answer: To the enamel dentin junction, slow speed, no anesthesia and no water [TPD p629].)
-- Order of teeth in the anesthetic test? (Answer: Most posterior first, then mesially [TPD p629].)
-- What is a pulp hemogram? (Answer: Differential white cell count of the first drop of blood from an exposed pulp [TPD p629].)
+- Which test does not need pulsatile flow? (Answer: Dual wavelength spectrometry [TPD4 p670; TOP p340-341].)
+- Who coined the word physiometric? (Answer: Taylor, 1960 [TPD4 p670].)
+- Who gave photoplethysmography? (Answer: Reich, 1952 [TPD4 p670].)
+- Sensitivity of the Hughes Probeye camera? (Answer: 0.1 degree C [TPD4 p670; TOP p341].)
+- How is a test cavity cut? (Answer: To the enamel dentin junction, slow speed, no anesthesia and no water [TPD4 p670].)
+- Order of teeth in the anesthetic test? (Answer: Most posterior first, then mesially [TPD4 p670].)
+- What is a pulp hemogram? (Answer: Differential white cell count of the first drop of blood from an exposed pulp [TPD4 p671].)
 
 
 ---
@@ -48134,16 +48145,16 @@ Draw a tooth with a **single probe** and splint for laser Doppler, and a tooth w
 **Category:** Pulp Therapy | **Standard:** Short Notes Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Sensitivity: ability to identify nonvital teeth; specificity: ability to identify vital teeth (TPD Reference, p630).
-- Vitality responses correlate poorly with histology (TPD p630).
-- Erupting teeth have a raised electric threshold or give no response (TPD p630).
-- Carbon dioxide snow responds consistently at every stage of root development: Fulling and Andreasen (TPD p630).
-- After trauma a normal response may take 8 weeks or longer (TPD p631).
-- Below 10 years pulp testing is unreliable: Mumford (TPD p631).
-- Bhaskar and Rappaport: delay endodontics in traumatized teeth unless there is a sinus tract or periapical radiolucency (TPD p631).
+- Sensitivity: ability to identify nonvital teeth; specificity: ability to identify vital teeth (TPD4 Reference, p671).
+- Vitality responses correlate poorly with histology (TPD4 p671).
+- Erupting teeth have a raised electric threshold or give no response (TPD4 p672).
+- Carbon dioxide snow responds consistently at every stage of root development: Fulling and Andreasen (TPD4 p672).
+- After trauma a normal response may take 8 weeks or longer (TPD4 p672).
+- Below 10 years pulp testing is unreliable: Mumford (TPD4 p672).
+- Bhaskar and Rappaport: delay endodontics in traumatized teeth unless there is a sinus tract or periapical radiolucency (TPD4 p672).
 
 > [!TIP]
-> **Clinical Pearl:** Never open a child's traumatized tooth because of one silent pulp test. Wait, repeat, and look for a sinus tract or a radiolucency (TPD p630-631).
+> **Clinical Pearl:** Never open a child's traumatized tooth because of one silent pulp test. Wait, repeat, and look for a sinus tract or a radiolucency (TPD4 p671-672).
 
 > [!NOTE]
 > **Layman's Intuition — A Smoke Alarm with a Low Battery:**
@@ -48154,21 +48165,21 @@ Draw a tooth with a **single probe** and splint for laser Doppler, and a tooth w
 #### 1. Likely Exam Questions, Definitions & Terminology
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Enumerate and explain the limitations of pulp testing (*TPD questionnaire, p631*).
+* **Long Essay (15 Marks):** Enumerate and explain the limitations of pulp testing (*TPD4 questionnaire, p673*).
 * **Short Notes (5 Marks each):** (a) Why electrical pulp tester is unreliable in children (*TOP self-assessment, p341*)?; (b) Sensitivity and specificity of pulp tests; (c) Pulp testing after trauma.
 * **Brief Answers (2 Marks each):** (1) False positive result; (2) False negative result; (3) Control tooth; (4) Effect of drugs on pulp testing.
 
-### Definitions (TPD Reference, p629-630)
+### Definitions (TPD4 Reference, p671)
 
-* **False positive:** "A false positive response is where a nonvital tooth appears to respond positively to testing."
-* **False negative:** "A false negative result means that a vital tooth has not responded positively to testing."
+* **False positive:** "A false-positive response is where a nonvital tooth appears to respond positively to testing."
+* **False negative:** "A false-negative result means that a vital tooth has not responded positively to testing."
 * **Sensitivity:** "Sensitivity denotes the ability of a test to detect disease in patients who actually have the disease."
 * **Specificity:** "describes the ability of a test to detect the absence of disease."
 
 
 #### 2. False Results
 
-*(TPD Reference, p629-630)*
+*(TPD4 Reference, p671)*
 
 ### False Positive
 
@@ -48185,7 +48196,7 @@ Draw a tooth with a **single probe** and splint for laser Doppler, and a tooth w
 
 #### 3. Sensitivity and Specificity
 
-*(TPD Reference, p630)*
+*(TPD4 Reference, p671)*
 
 | | Sensitivity | Specificity |
 | :--- | :--- | :--- |
@@ -48198,7 +48209,7 @@ Draw a tooth with a **single probe** and splint for laser Doppler, and a tooth w
 
 #### 4. Limits of the Method
 
-*(TPD Reference, p630)*
+*(TPD4 Reference, p671)*
 
 | Heading | Point |
 | :--- | :--- |
@@ -48210,7 +48221,7 @@ Draw a tooth with a **single probe** and splint for laser Doppler, and a tooth w
 
 #### 5. Limits from the Tooth and the Patient
 
-*(TPD Reference, p630-631)*
+*(TPD4 Reference, p672)*
 
 | Factor | Effect |
 | :--- | :--- |
@@ -48228,20 +48239,21 @@ Draw a tooth with a **single probe** and splint for laser Doppler, and a tooth w
 
 #### 6. Limitations in Children
 
-* **Mumford:** unreliable **below 10 years**, as children may not cooperate *(TPD Reference, p631)*.
-* **Incomplete innervation** of newly erupted teeth; in primary teeth neural sensitivity varies with root development **and resorption** *(TPD p631)*.
-* **Leading questions** by the dentist bring false positive or negative answers *(TPD p631)*.
-* The unpleasant stimulus may cause **behavior management** problems *(TPD p631)*.
+* **Mumford:** unreliable **below 10 years**, as children may not cooperate *(TPD4 Reference, p672)*.
+* **Incomplete innervation** of newly erupted teeth; in primary teeth neural sensitivity varies with root development **and resorption** *(TPD4 p672)*.
+* **Leading questions** by the dentist bring false positive or negative answers *(TPD4 p672)*.
+* The unpleasant stimulus may cause **behavior management** problems *(TPD4 p672)*.
 * **TOP Reference (p340):** primary and immature permanent teeth may lack full alpha myelinated axon innervation until **4 to 5 years after eruption**; fewer pain receptors, less response. Thermal and electric tests "cannot be considered reliable vitality tests for children".
-* **Better option:** tests based on the **pulpal vasculature** *(TPD p631)*.
+* **Accuracy in primary teeth, Nagarathna et al., 2015:** electric 0.814, cold 0.777, heat 0.759 *(TPD4 p668)*. **Conflict:** the chapter gives these figures and also calls the same tests not completely reliable in children *(p672)*.
+* **Better option:** tests based on the **pulpal vasculature** *(TPD4 p673)*; the pulse oximeter did better than the electric test in children's molars (**Shahi et al., 2015**, *p668*).
 
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **SeNsitivity finds Nonvital; sPecificity finds the pulp that is Present** *(memory aid; definitions TPD p630)*.
-* **Catch question:** which conventional test still works with an open apex? **Carbon dioxide snow** *(TPD p630)*.
-* **Catch question:** is the control tooth foolproof? No, it may not be normal *(TPD p630)*.
-* **Age 10** is Mumford's limit *(TPD p631)*.
+* **SeNsitivity finds Nonvital; sPecificity finds the pulp that is Present** *(memory aid; definitions TPD4 p671)*.
+* **Catch question:** which conventional test still works with an open apex? **Carbon dioxide snow** *(TPD4 p672)*.
+* **Catch question:** is the control tooth foolproof? No, it may not be normal *(TPD4 p671)*.
+* **Age 10** is Mumford's limit *(TPD4 p672)*.
 
 
 #### 8. Must-Draw Diagram: Two by Two Table of Results
@@ -48251,7 +48263,7 @@ Draw a **two by two table**: pulp vital or nonvital against response or no respo
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Sensitivity versus Specificity (TPD p630)
+##### Sensitivity versus Specificity (TPD4 p671)
 
 | Feature | Sensitivity | Specificity |
 | --- | --- | --- |
@@ -48260,7 +48272,7 @@ Draw a **two by two table**: pulp vital or nonvital against response or no respo
 | Value of 0.80 | 80 percent chance of a positive result with disease | 80 percent chance of a negative result without disease |
 
 
-##### Pulp Testing in a Child versus an Adult (child: TPD p621, p630-631, TOP p340; adult: by contrast)
+##### Pulp Testing in a Child versus an Adult (child: TPD4 p662, p671-672, TOP p340; adult: by contrast)
 
 | Feature | Child | Adult with mature teeth |
 | --- | --- | --- |
@@ -48275,22 +48287,210 @@ Draw a **two by two table**: pulp vital or nonvital against response or no respo
 
 
 ### High-Yield Viva Voce Pearls
-- Define a false positive response. (Answer: A nonvital tooth appears to respond positively [TPD p629].)
-- Define a false negative result. (Answer: A vital tooth has not responded positively [TPD p630].)
-- How can a necrotic pulp give a response? (Answer: Breakdown products conduct current to viable nerve tissue [TPD p629].)
-- What does the sensitivity of a pulp test show? (Answer: Its ability to identify nonvital teeth [TPD p630].)
-- What does its specificity show? (Answer: Its ability to identify vital teeth [TPD p630].)
-- Do pulp tests match histology? (Answer: No, they correlate poorly [TPD p630].)
-- What is a control tooth? (Answer: A tooth on the opposite side tested for comparison [TPD p630].)
-- What did Reiss and Furedi report? (Answer: Responses differ on different days and hours [TPD p630].)
-- Which test is reliable at all stages of root development? (Answer: Carbon dioxide snow, Fulling and Andreasen [TPD p630].)
-- Effect of sedatives? (Answer: Raise the threshold in some patients [TPD p630].)
-- Does periodontal disease change the threshold? (Answer: No increase has been reported [TPD p630].)
-- How long may a normal response take after trauma? (Answer: 8 weeks or longer [TPD p631].)
-- Advice of Bhaskar and Rappaport? (Answer: Delay endodontics; treat the pulp as vital unless there is a sinus tract or radiolucency [TPD p631].)
-- Age below which testing is unreliable? (Answer: 10 years, Mumford [TPD p631].)
+- Define a false positive response. (Answer: A nonvital tooth appears to respond positively [TPD4 p671].)
+- Define a false negative result. (Answer: A vital tooth has not responded positively [TPD4 p671].)
+- How can a necrotic pulp give a response? (Answer: Breakdown products conduct current to viable nerve tissue [TPD4 p671].)
+- What does the sensitivity of a pulp test show? (Answer: Its ability to identify nonvital teeth [TPD4 p671].)
+- What does its specificity show? (Answer: Its ability to identify vital teeth [TPD4 p671].)
+- Do pulp tests match histology? (Answer: No, they correlate poorly [TPD4 p671].)
+- What is a control tooth? (Answer: A tooth on the opposite side tested for comparison [TPD4 p671].)
+- What did Reiss and Furedi report? (Answer: Responses differ on different days and hours [TPD4 p671].)
+- Which test is reliable at all stages of root development? (Answer: Carbon dioxide snow, Fulling and Andreasen [TPD4 p672].)
+- Effect of sedatives? (Answer: Raise the threshold in some patients [TPD4 p672].)
+- Does periodontal disease change the threshold? (Answer: No increase has been reported [TPD4 p672].)
+- How long may a normal response take after trauma? (Answer: 8 weeks or longer [TPD4 p672].)
+- Advice of Bhaskar and Rappaport? (Answer: Delay endodontics; treat the pulp as vital unless there is a sinus tract or radiolucency [TPD4 p672].)
+- Age below which testing is unreliable? (Answer: 10 years, Mumford [TPD4 p672].)
 - How long may innervation take after eruption? (Answer: 4 to 5 years [TOP p340].)
-- Most accurate determinant of vitality? (Answer: Blood circulation [TPD p631].)
+- Most accurate determinant of vitality? (Answer: Blood circulation [TPD4 p673].)
+
+
+---
+
+<a id='pulp_ch52_recent_developments'></a>
+## Recent Developments in Pulp Testing
+**Category:** Pulp Therapy | **Standard:** Short Notes Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Interleukin-1 beta: active in periapical samples (mean 604.4, SD 563.0 pg per mg protein), no activity in normal pulp (TPD4 Reference, p672).
+- Goho: tooth oxygen saturation 93 to 94 percent, index finger about 97 percent, root-filled teeth 0 percent (TPD4 p672).
+- Thermographic imaging: computer-controlled infrared color image of surface temperature (TPD4 p672).
+- Optical reflection vitalometry: Oikarinen, 1997; one can see the pulse of the pulp (TPD4 p672).
+- Cholesteric liquid crystals: Howell, 1970; color change with temperature; nonvital teeth are cooler (TPD4 p672-673).
+- Color power Doppler: flow towards the transducer red, away from it blue (TPD4 p673).
+- Xenon 133: 0.2 mCi in saline by buccal intraligament injection; washout shows blood flow (TPD4 p673).
+
+> [!TIP]
+> **Clinical Pearl:** Every method in this list looks for blood, warmth or chemistry and none asks the child what is felt. That is the direction in which pulp testing is moving (TPD4 p672-673; grouping is an inference).
+
+> [!NOTE]
+> **Layman's Intuition — Is Anyone Living There?:**
+> Old tests knock and wait for an answer. New tests stand outside and look for warm windows, moving water in the pipes and fresh air going in. Nobody has to come to the door.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** What are the recent modifications in the area of pulp testing (*TPD4 questionnaire, p673*)?
+* **Short Notes (5 Marks each):** (a) Cholesteric liquid crystals; (b) Xenon 133 washout; (c) Color power Doppler; (d) Thermographic imaging; (e) Gas desaturation.
+* **Brief Answers (2 Marks each):** (1) Interleukin-1 in periapical lesions; (2) Optical reflection vitalometry; (3) Goho's study; (4) Normal pulpal blood flow; (5) Why is blood circulation the best determinant of vitality?
+
+
+#### 2. Overview
+
+*(TPD4 Reference, p672-673; the grouping is added for memory)*
+
+| What is detected | Methods |
+| :--- | :--- |
+| **Inflammatory mediator** | Interleukins |
+| **Oxygen** | Gas desaturation (pulse oximetry study of Goho) |
+| **Surface temperature** | Thermographic imaging; cholesteric liquid crystals |
+| **Pulse and blood flow** | Optical reflection vitalometry; color power Doppler; radiolabeled microspheres; xenon 133 |
+
+**Print point:** *Points to Remember (p673)* gives a different list as "recent advancements": transmitted laser light, transillumination, ultraviolet light photography, surface temperature measurement, photoplethysmography, thermography, transmitted light photoplethysmography, dual wavelength spectrometry and the Hughes Probeye camera. The text calls these the **experimental noninvasive** tests *(p669-670)*. For a full answer give both lists.
+
+
+#### 3. Detection of Interleukins
+
+*(TPD4 Reference, p672)*
+
+* Interleukins modulate **bone cell activity**. **Interleukin-1 (IL-1)** is a potent stimulus of **bone resorption** in organ culture.
+* It is a hormone-peptide produced mainly by **monocytes and macrophages**; many inflammatory cell types are present in periapical lesions.
+* **Finding:** periapical samples showed significant activity of **IL-1 beta, mean 604.4, plus or minus 563.0 pg per mg protein**; **normal pulp had none**.
+
+
+#### 4. Oxygen and Light Methods
+
+*(TPD4 Reference, p672)*
+
+### Gas Desaturation (Goho)
+
+| Site | Oxygen saturation |
+| :--- | :--- |
+| Permanent and deciduous teeth | **93 to 94 percent** on average |
+| Index finger | About **97 percent** |
+| Ten root-filled teeth (controls) | **0 percent** in all |
+
+### Optical Reflection Vitalometry (ORV)
+
+* Work began in the late 1990s; preliminary report by **Oikarinen et al., 1997**.
+* **Noninvasive.** One can "see" the **pulse** of the pulp or of the oral mucosa.
+* Not yet clinically accepted or commercially available.
+
+
+#### 5. Temperature Methods
+
+*(TPD4 Reference, p672-673)*
+
+**Principle of both:** teeth with an intact pulp blood supply have a **higher surface temperature** than teeth with none.
+
+### Thermographic Imaging (TI)
+
+* **Computer-controlled infrared** imaging records surface temperature and gives a **color image** of the relative differences in superficial and deep areas.
+* Noninvasive and **highly sensitive**; much used in nonmedical, military work.
+* Still **under investigation** for pulp vitality in human teeth.
+
+### Cholesteric Liquid Crystals
+
+* A "liquid" crystal: an **ordered fluid with a helical structure** along the long axis (**chiral-nematic**). Being fluid, it is easily influenced by **temperature or pressure**.
+* **Howell et al., Lexington, 1970:** nonvital teeth have a **lower temperature** than vital teeth.
+* **Method:** cholesteric compounds in a **10 percent** solution in a **chlorinated hydrocarbon solvent** are applied to the tooth surface; the **color changes** are compared with **adjacent or contralateral** teeth.
+
+
+#### 6. Blood Flow Methods
+
+*(TPD4 Reference, p673)*
+
+### Color Power Doppler
+
+* Shows the **presence and direction** of blood flow in the tissue. The Doppler signal appears as a **graph in real time** and as **color spots** on the gray-scale image.
+* **Positive shift, red:** blood moving **towards** the transducer. **Negative shift, blue:** blood moving the **opposite** way.
+* **Power Doppler** is added for **low flow rates**: it uses the integrated power spectrum and can show the **minor vessels**.
+
+### Radiolabeled Microspheres
+
+* Pulpal blood flow in intact teeth: **20 to 60 mL per minute per 100 g** of tissue.
+* In exposed pulp the **tissue fluid pressure is high and pulsatile**.
+* Micropuncture studies: **arteriolar pressure is lower and venular pressure higher** than in other tissues.
+
+### Xenon 133 Washout
+
+1. Inject **0.2 mCi xenon 133 in saline** by a **buccal intraligament** injection.
+2. Count the radiation from the tooth with a small **cadmium telluride** probe.
+3. Read the **washout**, which measures pulpal blood flow.
+
+| Tooth | Counts |
+| :--- | :--- |
+| **Pulpless** | Relatively **constant, 200 to 300**, through the experiment |
+| **Vital** | Much higher at first, **718 to 981**, then a **gradual decrease** |
+
+
+#### 7. Conclusion of the Chapter
+
+*(TPD4 Reference, p673)*
+
+* **Blood circulation, not innervation, is the most accurate determinant** of pulp vitality: it separates necrotic from vital pulp objectively.
+* The nerve response of a tooth is **unpredictable**. When sensation is inhibited or abolished, traditional tests are of little value and a test of the **pulpal vasculature** is better.
+* Consider recent methods that measure the condition of the pulp **objectively**.
+
+
+#### 8. High-Yield Viva Pearls & Rapid Review
+
+* **Catch question:** a root-filled tooth under the oximeter reads? **0 percent** *(TPD4 p672)*.
+* **Catch question:** is red in a color Doppler picture arterial blood? No, it is flow **towards the transducer** *(TPD4 p673)*.
+* **Catch question:** in the xenon test, which tooth shows a falling count? The **vital** tooth, because blood washes the tracer out *(TPD4 p673)*.
+* **Order of years:** Howell 1970, Oikarinen 1997 *(TPD4 p672-673)*.
+
+
+#### 9. Must-Draw Diagram: Reading the New Tests
+
+Draw the **xenon 133 curves** (vital falling, pulpless flat), the **oxygen saturation bars** (finger, tooth, root-filled tooth) and the **red and blue** directions of color Doppler. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Vital versus Nonvital Tooth in the Recent Tests (TPD4 p672-673)
+
+| Test | Vital | Nonvital |
+| --- | --- | --- |
+| Oxygen saturation (Goho) | 93 to 94 percent | 0 percent in root-filled teeth |
+| Surface temperature | Higher | Lower |
+| Xenon 133 counts | 718 to 981, then falling | 200 to 300, constant |
+| Interleukin-1 beta | None in normal pulp | Active in periapical lesions |
+
+
+##### Thermographic Imaging versus Cholesteric Crystals (TPD4 p672-673)
+
+| Feature | Thermographic imaging | Cholesteric crystals |
+| --- | --- | --- |
+| Detector | Computer-controlled infrared | Crystals painted on the tooth |
+| Reading | Color image | Color change beside a control tooth |
+| Name | None given in the text | Howell, 1970 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Xenon 133 washout curves of a vital and a pulpless tooth, oxygen saturation bars, and red and blue flow in color Doppler.
+
+
+### High-Yield Viva Voce Pearls
+- Which interleukin is studied in periapical lesions? (Answer: Interleukin-1 beta [TPD4 p672].)
+- What does interleukin-1 do to bone? (Answer: It is a potent stimulus of bone resorption [TPD4 p672].)
+- Its activity in normal pulp? (Answer: None [TPD4 p672].)
+- Average oxygen saturation of a tooth in Goho's study? (Answer: 93 to 94 percent, against about 97 percent in the index finger [TPD4 p672].)
+- Reading of root-filled teeth? (Answer: 0 percent in all ten controls [TPD4 p672].)
+- What does thermographic imaging record? (Answer: Surface temperature, by computer-controlled infrared, as a color image [TPD4 p672].)
+- Who reported optical reflection vitalometry? (Answer: Oikarinen and co-workers, 1997 [TPD4 p672].)
+- What does it show? (Answer: The pulse of the pulp or oral mucosa [TPD4 p672].)
+- What are cholesteric crystals? (Answer: Ordered fluids with a helical structure, or chiral-nematic liquid crystals [TPD4 p672].)
+- Who used them on teeth? (Answer: Howell and co-workers, Lexington, 1970, as a 10 percent solution in a chlorinated hydrocarbon solvent [TPD4 p673].)
+- Meaning of red and blue in color Doppler? (Answer: Red is flow towards the transducer, blue is flow in the opposite direction [TPD4 p673].)
+- Why add power Doppler? (Answer: To improve sensitivity to low flow rates and show minor vessels [TPD4 p673].)
+- Normal pulpal blood flow by radiolabeled microspheres? (Answer: 20 to 60 mL per minute per 100 g of tissue [TPD4 p673].)
+- Dose and route of xenon 133? (Answer: 0.2 mCi in saline by buccal intraligament injection [TPD4 p673].)
+- Counts in a pulpless tooth? (Answer: Constant at 200 to 300 [TPD4 p673].)
+- Counts in a vital tooth? (Answer: 718 to 981 at first, then a gradual decrease [TPD4 p673].)
+- Which probe counts the radiation? (Answer: A small cadmium telluride probe [TPD4 p673].)
 
 
 ---
@@ -81698,20 +81898,24 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Vitality, sensibility** | Blood supply; nerve response | TPD p623 |
-| **Thermal test** | Jack 1899; lingering pain = irreversible pulpitis | TPD p624 |
-| **Cold agents** | Ice 5 seconds, spray on cotton, carbon dioxide snow (Odontotest) | TPD p624-625 |
-| **Heat** | Lubricant; 5 seconds at most; 11 degrees C rise harms the pulp | TPD p625, p627 |
-| **Electric test** | Magitot 1867; toothpaste; labial, incisal two-thirds; tingling | TPD p625-626 |
+| **Vitality, sensibility** | Blood supply; nerve response | TPD4 p664 |
+| **Thermal test** | Jack 1899; lingering pain = irreversible pulpitis | TPD4 p665 |
+| **Cold agents** | Ice 5 seconds, spray on cotton, carbon dioxide snow (Odontotest) | TPD4 p665-666 |
+| **Heat** | Lubricant; 5 seconds at most; 11 degrees C rise harms the pulp | TPD4 p666, p668 |
+| **Electric test** | Magitot 1867; toothpaste; labial, incisal two-thirds; tingling | TPD4 p666-667 |
 | **Current** | Lower: acute pulpitis; higher: chronic or nonvital | TOP p340 |
-| **False positive** | Metal, gingiva, wet tooth, anxiety, liquefaction | TPD p626, p629 |
-| **False negative** | Trauma, open apex, calcification, drugs | TPD p627, p630 |
-| **Laser Doppler** | Gazelius 1986; 632.8 nm, 1 mW; 2 to 3 mm from margin | TPD p627 |
-| **Pulse oximeter** | Aoyagi; 640 and 940 nm; needs a pulse | TPD p628; TOP p340 |
-| **Physiometric; photoplethysmography** | Taylor 1960; Reich 1952 | TPD p628 |
-| **Invasive tests** | Cavity 1975, anesthetic 1978, hemogram 1966 | TPD p629 |
-| **After trauma** | 10 to 12 days, 4 to 6 weeks, 8 weeks or longer | TPD p626, p631 |
-| **Children** | Unreliable below 10 years; innervation takes 4 to 5 years | TPD p631; TOP p340 |
+| **False positive** | Metal, gingiva, wet tooth, anxiety, liquefaction | TPD4 p668, p671 |
+| **False negative** | Trauma, open apex, calcification, drugs | TPD4 p668, p671-672 |
+| **Laser Doppler** | Gazelius 1986; 632.8 nm, 1 mW; 2 to 3 mm from margin | TPD4 p668 |
+| **Pulse oximeter** | Aoyagi; 640 and 940 nm; needs a pulse | TPD4 p669; TOP p340 |
+| **Physiometric; photoplethysmography** | Taylor 1960; Reich 1952 | TPD4 p670 |
+| **Invasive tests** | Cavity 1975, anesthetic 1978, hemogram 1966 | TPD4 p670-671 |
+| **After trauma** | 10 to 12 days, 4 to 6 weeks, 8 weeks or longer | TPD4 p667-668, p672 |
+| **Children** | Unreliable below 10 years; innervation takes 4 to 5 years | TPD4 p672; TOP p340 |
+| **Accuracy in primary teeth** | Electric 0.814, cold 0.777, heat 0.759 (Nagarathna 2015); oximeter better than electric (Shahi 2015) | TPD4 p668 |
+| **Oxygen saturation (Goho)** | Teeth 93 to 94, finger 97, root-filled 0 percent | TPD4 p672 |
+| **Xenon 133** | 0.2 mCi, buccal intraligament; vital 718 to 981 and falling, pulpless 200 to 300 constant | TPD4 p673 |
+| **Other recent tests** | Interleukin-1 beta; thermographic imaging; Oikarinen 1997; cholesteric crystals, Howell 1970; color power Doppler; microspheres 20 to 60 mL/min/100 g | TPD4 p672-673 |
 
 
 #### 33. Master Matrix: Endodontic Armamentarium (Chapter 53)

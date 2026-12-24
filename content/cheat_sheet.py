@@ -794,20 +794,24 @@ CHAPTERS = [
                 "title": "32. Master Matrix: Diagnostic Pulp Testing (Chapter 52)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Vitality, sensibility** | Blood supply; nerve response | TPD p623 |
-| **Thermal test** | Jack 1899; lingering pain = irreversible pulpitis | TPD p624 |
-| **Cold agents** | Ice 5 seconds, spray on cotton, carbon dioxide snow (Odontotest) | TPD p624-625 |
-| **Heat** | Lubricant; 5 seconds at most; 11 degrees C rise harms the pulp | TPD p625, p627 |
-| **Electric test** | Magitot 1867; toothpaste; labial, incisal two-thirds; tingling | TPD p625-626 |
+| **Vitality, sensibility** | Blood supply; nerve response | TPD4 p664 |
+| **Thermal test** | Jack 1899; lingering pain = irreversible pulpitis | TPD4 p665 |
+| **Cold agents** | Ice 5 seconds, spray on cotton, carbon dioxide snow (Odontotest) | TPD4 p665-666 |
+| **Heat** | Lubricant; 5 seconds at most; 11 degrees C rise harms the pulp | TPD4 p666, p668 |
+| **Electric test** | Magitot 1867; toothpaste; labial, incisal two-thirds; tingling | TPD4 p666-667 |
 | **Current** | Lower: acute pulpitis; higher: chronic or nonvital | TOP p340 |
-| **False positive** | Metal, gingiva, wet tooth, anxiety, liquefaction | TPD p626, p629 |
-| **False negative** | Trauma, open apex, calcification, drugs | TPD p627, p630 |
-| **Laser Doppler** | Gazelius 1986; 632.8 nm, 1 mW; 2 to 3 mm from margin | TPD p627 |
-| **Pulse oximeter** | Aoyagi; 640 and 940 nm; needs a pulse | TPD p628; TOP p340 |
-| **Physiometric; photoplethysmography** | Taylor 1960; Reich 1952 | TPD p628 |
-| **Invasive tests** | Cavity 1975, anesthetic 1978, hemogram 1966 | TPD p629 |
-| **After trauma** | 10 to 12 days, 4 to 6 weeks, 8 weeks or longer | TPD p626, p631 |
-| **Children** | Unreliable below 10 years; innervation takes 4 to 5 years | TPD p631; TOP p340 |"""
+| **False positive** | Metal, gingiva, wet tooth, anxiety, liquefaction | TPD4 p668, p671 |
+| **False negative** | Trauma, open apex, calcification, drugs | TPD4 p668, p671-672 |
+| **Laser Doppler** | Gazelius 1986; 632.8 nm, 1 mW; 2 to 3 mm from margin | TPD4 p668 |
+| **Pulse oximeter** | Aoyagi; 640 and 940 nm; needs a pulse | TPD4 p669; TOP p340 |
+| **Physiometric; photoplethysmography** | Taylor 1960; Reich 1952 | TPD4 p670 |
+| **Invasive tests** | Cavity 1975, anesthetic 1978, hemogram 1966 | TPD4 p670-671 |
+| **After trauma** | 10 to 12 days, 4 to 6 weeks, 8 weeks or longer | TPD4 p667-668, p672 |
+| **Children** | Unreliable below 10 years; innervation takes 4 to 5 years | TPD4 p672; TOP p340 |
+| **Accuracy in primary teeth** | Electric 0.814, cold 0.777, heat 0.759 (Nagarathna 2015); oximeter better than electric (Shahi 2015) | TPD4 p668 |
+| **Oxygen saturation (Goho)** | Teeth 93 to 94, finger 97, root-filled 0 percent | TPD4 p672 |
+| **Xenon 133** | 0.2 mCi, buccal intraligament; vital 718 to 981 and falling, pulpless 200 to 300 constant | TPD4 p673 |
+| **Other recent tests** | Interleukin-1 beta; thermographic imaging; Oikarinen 1997; cholesteric crystals, Howell 1970; color power Doppler; microspheres 20 to 60 mL/min/100 g | TPD4 p672-673 |"""
             },
             {
                 "title": "33. Master Matrix: Endodontic Armamentarium (Chapter 53)",

@@ -2,14 +2,16 @@
 """
 Pedodontics Pro - Section 10: Pediatric Endodontics
 Chapter 52: Diagnostic Pulp Testing
-Sources: TPD Reference Ch 52 (PDF p623-632) merged with the pulp testing part of TOP Reference 8.1
-(PDF p339-341; Table 8.2 read from the page image).
+Sources: TPD4 Reference (4th edition) Ch 52 (PDF p664-674) merged with the pulp testing part of TOP
+Reference 8.1 (PDF p339-341; Table 8.2 read from the page image). The 3rd edition (TPD Reference, PDF
+p623-632) has nothing that the 4th lacks; the two 2015 studies and topic 5 are new in the 4th.
 
 Essay topics:
 1. Classification of Pulp Tests and Thermal Tests
 2. Electric Pulp Testing
 3. Vitality Tests and Experimental Tests
 4. Limitations of Pulp Testing, with Children
+5. Recent Developments in Pulp Testing
 """
 
 CHAPTERS = [
@@ -20,24 +22,24 @@ CHAPTERS = [
         "category": "Pulp Therapy",
         "reading_time": "13 min read",
         "key_points": [
-            "Vitality = blood supply; sensibility = nerve response; sensitivity = over-responsive pulp (TPD Reference, p623).",
-            "Thermal and electric tests are sensibility tests, not vitality tests (TPD p623).",
-            "Thermal test first reported by Jack, 1899 (TPD p624).",
-            "Normal and reversible: pain subsides in 1 to 2 seconds; irreversible: lingers for several seconds (TPD p624).",
-            "Cold is more reliable than heat, and the colder the better (TPD p624).",
-            "Ice for 5 seconds on the facial surface; heat for no more than 5 seconds (TPD p624-625).",
-            "Heat needs a lubricant; it stimulates A delta, then C fibers (TPD p625)."
+            "Vitality = blood supply; sensibility = nerve response; sensitivity = over-responsive pulp (TPD4 Reference, p664).",
+            "Thermal and electric tests are sensibility tests, not vitality tests (TPD4 p664).",
+            "Thermal test first reported by Jack, 1899 (TPD4 p665).",
+            "Normal and reversible: pain subsides in 1 to 2 seconds; irreversible: lingers for several seconds (TPD4 p665).",
+            "Cold is more reliable than heat, and the colder the better (TPD4 p665).",
+            "Ice for 5 seconds on the facial surface; heat for no more than 5 seconds (TPD4 p665-666).",
+            "Heat needs a lubricant; it stimulates A delta, then C fibers (TPD4 p666)."
         ],
-        "clinical_pearl": "A tooth that answers cold has a live nerve; you only assume that it has blood. A traumatized tooth may have blood and no answer (TPD p623).",
+        "clinical_pearl": "A tooth that answers cold has a live nerve; you only assume that it has blood. A traumatized tooth may have blood and no answer (TPD4 p664).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define and classify pulp testing (*TPD questionnaire, p631*). Describe thermal tests in detail.
-* **Short Notes (5 Marks each):** (a) Write a note on thermal tests of pulp vitality (*TPD questionnaire, p631*); (b) Cold tests; (c) Carbon dioxide snow; (d) Conventional pulp testing methods.
+* **Long Essay (15 Marks):** Define and classify pulp testing (*TPD4 questionnaire, p673*). Describe thermal tests in detail.
+* **Short Notes (5 Marks each):** (a) Write a note on thermal tests of pulp vitality (*TPD4 questionnaire, p673*); (b) Cold tests; (c) Carbon dioxide snow; (d) Conventional pulp testing methods.
 * **Brief Answers (2 Marks each):** (1) Sensibility versus sensitivity; (2) Hydrodynamic forces; (3) DDM; (4) Odontotest; (5) Dangers of the heat test.
 
-### Definitions (TPD Reference, p623)
+### Definitions (TPD4 Reference, p664)
 
 * **Dental pulp tests:** "Dental pulp tests are investigations that provide valuable diagnostic and treatment planning information to the dental clinician."
 * **Pulp vitality testing:** "Assessment of the pulp's blood supply."
@@ -47,7 +49,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Classification of Pulp Tests",
-                "content": """### By the Component Tested (TPD Reference, p623)
+                "content": """### By the Component Tested (TPD4 Reference, p664)
 
 | Group | Tests | Point |
 | :--- | :--- | :--- |
@@ -55,13 +57,14 @@ CHAPTERS = [
 | **Sensibility** (nerve supply) | Thermal, electric | Do not detect or measure blood supply |
 | **Sensitivity** | Thermal and electric, when used to find **pulpitis** | Such teeth respond more than normal |
 
-### Whole Chapter at a Glance (TPD p623-629)
+### Whole Chapter at a Glance (TPD4 p664-673)
 
 1. **Thermal:** cold (ice, refrigerant spray, carbon dioxide snow); heat.
 2. **Electric pulp test.**
 3. **Vitality tests:** laser Doppler flowmetry, pulse oximetry.
 4. **Experimental noninvasive:** transmitted laser light, transillumination, ultraviolet photography, surface temperature, photoplethysmography, thermography, transmitted light photoplethysmography, dual wavelength spectrometry, Hughes Probeye camera.
 5. **Experimental invasive:** test cavity, anesthetic testing, pulp hemogram.
+6. **Recent developments (p672-673):** interleukins, gas desaturation, thermographic imaging, optical reflection vitalometry, cholesteric liquid crystals, color power Doppler, radiolabeled microspheres, xenon 133.
 
 ### Conventional Methods, Table 8.2 (TOP Reference, p340, read from page image)
 
@@ -75,13 +78,13 @@ CHAPTERS = [
             },
             {
                 "title": "3. Reading the Response",
-                "content": """### Three Types of Response to Sensibility Tests (TPD Reference, p623)
+                "content": """### Three Types of Response to Sensibility Tests (TPD4 Reference, p664)
 
 1. **Normal:** responds, not exaggerated, does **not linger**.
 2. **Pulpitis:** exaggerated and painful. **Mild and short:** reversible. **Severe and lingering:** irreversible.
 3. **No response:** likely **necrosis**, a pulpless tooth, or previous root canal therapy.
 
-### Responses to Thermal Test (TPD p624, box)
+### Responses to Thermal Test (TPD4 p665, box)
 
 | Response | Diagnosis |
 | :--- | :--- |
@@ -92,7 +95,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Cold Tests: Principle and Value",
-                "content": """*(TPD Reference, p624)*
+                "content": """*(TPD4 Reference, p665)*
 
 * **History:** thermal tests first reported by **Jack in 1899**. Agents raise or lower the temperature and stimulate the pulp by thermal conduction.
 * **Principle:** cold **contracts the dentinal fluid**, causing a rapid **outward flow** in patent tubules. These **hydrodynamic forces** act on the A delta nerve fibers (symbol misprinted) in the pulp-dentine complex: a **sharp sensation** lasting as long as the test.
@@ -104,7 +107,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Cold Agents and Technique",
-                "content": """*(TPD Reference, p624-625, Figs 52.1 and 52.2)*
+                "content": """*(TPD4 Reference, p665-666, Figs 52.1 and 52.2)*
 
 | Agent | How it is used | Remarks |
 | :--- | :--- | :--- |
@@ -120,7 +123,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Heat Test",
-                "content": """*(TPD Reference, p625, Fig 52.3)*
+                "content": """*(TPD4 Reference, p666, Fig 52.3)*
 
 **Methods**
 
@@ -136,7 +139,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Safety of Thermal Tests",
-                "content": """*(TPD Reference, p627)*
+                "content": """*(TPD4 Reference, p668)*
 
 | Test | Concern | Evidence |
 | :--- | :--- | :--- |
@@ -145,10 +148,10 @@ CHAPTERS = [
             },
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Vitality is blood, sensibility is nerve** *(TPD p623)*.
-* **Catch question:** normal and reversible pulpitis both stop in 1 to 2 seconds. What differs? The **strength** of the pain *(TPD p624)*.
-* **Catch question:** which carrier for a refrigerant spray? A **cotton pellet** *(TPD p624)*.
-* **5 seconds** for ice, and **5 seconds at most** for heat *(TPD p624-625)*."""
+                "content": """* **Vitality is blood, sensibility is nerve** *(TPD4 p664)*.
+* **Catch question:** normal and reversible pulpitis both stop in 1 to 2 seconds. What differs? The **strength** of the pain *(TPD4 p665)*.
+* **Catch question:** which carrier for a refrigerant spray? A **cotton pellet** *(TPD4 p666)*.
+* **5 seconds** for ice, and **5 seconds at most** for heat *(TPD4 p665-666)*."""
             },
             {
                 "title": "9. Must-Draw Diagram: Thermal Response Chart",
@@ -157,7 +160,7 @@ CHAPTERS = [
         ],
         "comparisons": [
             {
-                "title": "Cold Test versus Heat Test (TPD p624-625)",
+                "title": "Cold Test versus Heat Test (TPD4 p665-666)",
                 "headers": ["Feature", "Cold", "Heat"],
                 "rows": [
                     ["Reliability", "More reliable", "Less reliable"],
@@ -168,7 +171,7 @@ CHAPTERS = [
                 ]
             },
             {
-                "title": "Vitality, Sensibility and Sensitivity (TPD p623)",
+                "title": "Vitality, Sensibility and Sensitivity (TPD4 p664)",
                 "headers": ["Feature", "Vitality", "Sensibility", "Sensitivity"],
                 "rows": [
                     ["Meaning", "Blood supply", "Ability to respond to a stimulus", "Very responsive to a stimulus"],
@@ -178,23 +181,23 @@ CHAPTERS = [
         ],
         "must_draw": "Pain against time for normal, reversible, irreversible and nonvital pulp after a cold stimulus; ice stick on the facial surface.",
         "viva_questions": [
-            "Define pulp vitality testing. (Answer: Assessment of the pulp's blood supply [TPD p623].)",
-            "Define sensibility. (Answer: The ability to respond to a stimulus [TPD p623].)",
-            "What is pulp sensitivity? (Answer: Condition of the pulp being very responsive to a stimulus [TPD p623].)",
-            "Do thermal tests measure vitality? (Answer: No, they test the nerve response [TPD p623].)",
-            "Who first reported thermal tests? (Answer: Jack, 1899 [TPD p624].)",
-            "How does cold cause pain? (Answer: Dentinal fluid contracts and flows outward; hydrodynamic forces excite A delta fibers [TPD p624].)",
-            "Response of a normal pulp? (Answer: Mild to moderate pain that subsides in 1 to 2 seconds [TPD p624].)",
-            "Response in irreversible pulpitis? (Answer: Pain that lingers for several seconds after removal [TPD p624].)",
-            "How long is ice applied? (Answer: 5 seconds on the facial surface [TPD p624].)",
-            "How are ice sticks made? (Answer: Water frozen in empty local anesthetic cartridges [TPD p624].)",
-            "Why has DDM declined? (Answer: It is a chlorofluorocarbon that depletes ozone [TPD p624].)",
-            "What replaced it? (Answer: Tetrafluoroethane or a propane, butane and isobutane mixture [TPD p624].)",
-            "Apparatus for carbon dioxide snow? (Answer: Odontotest [TPD p624].)",
-            "Why use a lubricant with heated gutta-percha? (Answer: To help its removal from the tooth [TPD p625].)",
-            "Maximum time for heat? (Answer: 5 seconds [TPD p625].)",
-            "What temperature rise can harm the pulp? (Answer: 11 degrees C, Zach [TPD p627].)",
-            "Melting temperature of gutta-percha used in testing? (Answer: About 78 to 150 degrees C [TPD p627].)",
+            "Define pulp vitality testing. (Answer: Assessment of the pulp's blood supply [TPD4 p664].)",
+            "Define sensibility. (Answer: The ability to respond to a stimulus [TPD4 p664].)",
+            "What is pulp sensitivity? (Answer: Condition of the pulp being very responsive to a stimulus [TPD4 p664].)",
+            "Do thermal tests measure vitality? (Answer: No, they test the nerve response [TPD4 p664].)",
+            "Who first reported thermal tests? (Answer: Jack, 1899 [TPD4 p665].)",
+            "How does cold cause pain? (Answer: Dentinal fluid contracts and flows outward; hydrodynamic forces excite A delta fibers [TPD4 p665].)",
+            "Response of a normal pulp? (Answer: Mild to moderate pain that subsides in 1 to 2 seconds [TPD4 p665].)",
+            "Response in irreversible pulpitis? (Answer: Pain that lingers for several seconds after removal [TPD4 p665].)",
+            "How long is ice applied? (Answer: 5 seconds on the facial surface [TPD4 p665].)",
+            "How are ice sticks made? (Answer: Water frozen in empty local anesthetic cartridges [TPD4 p665].)",
+            "Why has DDM declined? (Answer: It is a chlorofluorocarbon that depletes ozone [TPD4 p665].)",
+            "What replaced it? (Answer: Tetrafluoroethane or a propane, butane and isobutane mixture [TPD4 p665].)",
+            "Apparatus for carbon dioxide snow? (Answer: Odontotest [TPD4 p666].)",
+            "Why use a lubricant with heated gutta-percha? (Answer: To help its removal from the tooth [TPD4 p666].)",
+            "Maximum time for heat? (Answer: 5 seconds [TPD4 p666].)",
+            "What temperature rise can harm the pulp? (Answer: 11 degrees C, Zach [TPD4 p668].)",
+            "Melting temperature of gutta-percha used in testing? (Answer: About 78 to 150 degrees C [TPD4 p668].)",
             "Meaning of pain on lateral percussion? (Answer: Lateral periodontal space inflammation [TOP p340].)"
         ]
     },
@@ -205,26 +208,26 @@ CHAPTERS = [
         "category": "Pulp Therapy",
         "reading_time": "11 min read",
         "key_points": [
-            "Magitot, 1867: use of electricity in dentistry (TPD Reference, p625).",
-            "Principle: ionic change across the neural membrane, action potential hopping at the nodes of Ranvier (TPD p625).",
-            "Circuit: probe, enamel prisms and tubules, pulp, patient, lip clip or hand (TPD p625).",
-            "Probe flat on the labial surface, in the incisal or occlusal two-thirds, with a conducting medium such as toothpaste (TPD p626).",
-            "End point: tingling sensation at the pain threshold (TPD p625).",
-            "False positive: nonvital tooth responds; false negative: vital tooth does not (TPD p626-627).",
+            "Magitot, 1867: use of electricity in dentistry (TPD4 Reference, p666).",
+            "Principle: ionic change across the neural membrane, action potential hopping at the nodes of Ranvier (TPD4 p667).",
+            "Circuit: probe, enamel prisms and tubules, pulp, patient, lip clip or hand (TPD4 p667).",
+            "Probe flat on the labial surface, in the incisal or occlusal two-thirds, with a conducting medium such as toothpaste (TPD4 p667).",
+            "End point: tingling sensation at the pain threshold (TPD4 p667).",
+            "False positive: nonvital tooth responds; false negative: vital tooth does not (TPD4 p668).",
             "Acute pulpitis needs less current; chronic inflammation or a nonvital pulp needs more (TOP Reference, p340)."
         ],
-        "clinical_pearl": "The electric pulp tester says 'nerve present' or 'no answer'. It never says how healthy the pulp is and never proves blood flow (TPD p626).",
+        "clinical_pearl": "The electric pulp tester says 'nerve present' or 'no answer'. It never says how healthy the pulp is and never proves blood flow (TPD4 p667).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain electric pulp testing with its principle and procedure (*TPD questionnaire, p631*).
+* **Long Essay (15 Marks):** Explain electric pulp testing with its principle and procedure (*TPD4 questionnaire, p673*).
 * **Short Notes (5 Marks each):** (a) Why electrical pulp tester is unreliable in children (*TOP self-assessment, p341*)?; (b) False positive and false negative responses; (c) History of electric pulp testing.
-* **Brief Answers (2 Marks each):** (1) Conducting medium; (2) Site of the probe tip; (3) Plexus of Rashkow; (4) Pacemaker and pulp tester; (5) Odontometer."""
+* **Brief Answers (2 Marks each):** (1) Conducting medium; (2) Site of the probe tip; (3) Plexus of Raschkow; (4) Pacemaker and pulp tester; (5) Odontometer."""
             },
             {
                 "title": "2. History",
-                "content": """*(TPD Reference, p625)*
+                "content": """*(TPD4 Reference, p666)*
 
 | Year | Name | Contribution |
 | :--- | :--- | :--- |
@@ -246,11 +249,11 @@ CHAPTERS = [
 3. **Inflamed** pulps had a much **lower threshold**.
 4. Teeth with normal enamel responded best **near the neck**.
 
-**Conflict:** Futy found the neck best; Jacobson found the incisal or occlusal two-thirds most consistent *(p626)*."""
+**Conflict:** Futy found the neck best; Jacobson found the incisal or occlusal two-thirds most consistent *(p667)*."""
             },
             {
                 "title": "3. Working Principle",
-                "content": """*(TPD Reference, p625-626, Fig 52.5)*
+                "content": """*(TPD4 Reference, p667, Fig 52.5)*
 
 * Electrical stimuli cause an **ionic change across the neural membrane**, inducing an **action potential** with rapid hopping at the **nodes of Ranvier** in **myelinated** nerves.
 * **Pathway:** probe tip, tooth surface, along the lines of the **enamel prisms and dentine tubules**, then the pulp.
@@ -260,14 +263,14 @@ CHAPTERS = [
             },
             {
                 "title": "4. Procedure",
-                "content": """1. Explain the tingling to the child, so that fear does not give a false answer *(inference from TPD p626)*.
-2. **Isolate and dry** the tooth. Failure to isolate, or inadequate drying, gives a false positive *(TPD p626, p629)*.
-3. Put a **conducting medium such as toothpaste** on the probe tip *(TPD p626)*.
-4. Place the tip **flat** against the contact area, **labially**, within the **incisal or occlusal two-thirds** of the crown *(Jacobson, incisors and premolars in vitro; TPD p626)*.
-5. Keep it off **metal restorations and gingiva** *(TPD p626)*.
-6. Complete the circuit by **lip clip** or the patient's hand on the handle *(TPD p625)*.
-7. Raise the current until **tingling** is felt and note the reading *(TPD p625)*.
-8. Test a **control tooth** on the opposite side *(TPD p630)*, and verify with a **cold test** *(TPD p624)*.
+                "content": """1. Explain the tingling to the child, so that fear does not give a false answer *(inference from TPD4 p667)*.
+2. **Isolate and dry** the tooth. Failure to isolate, or inadequate drying, gives a false positive *(TPD4 p668, p671)*.
+3. Put a **conducting medium such as toothpaste** on the probe tip *(TPD4 p667)*.
+4. Place the tip **flat** against the contact area, **labially**, within the **incisal or occlusal two-thirds** of the crown *(Jacobson, incisors and premolars in vitro; TPD4 p667)*.
+5. Keep it off **metal restorations and gingiva** *(TPD4 p668)*.
+6. Complete the circuit by **lip clip** or the patient's hand on the handle *(TPD4 p667)*.
+7. Raise the current until **tingling** is felt and note the reading *(TPD4 p667)*.
+8. Test a **control tooth** on the opposite side *(TPD4 p671)*, and verify with a **cold test** *(TPD4 p665)*.
 
 ### Interpretation (TOP Reference, p340)
 
@@ -276,19 +279,26 @@ CHAPTERS = [
             },
             {
                 "title": "5. Limitations",
-                "content": """*(TPD Reference, p626)*
+                "content": """*(TPD4 Reference, p667-668)*
 
 * Depends on **vital sensory fibers**; gives **no information on vascular supply**, the true determinant of vitality.
-* **Immature teeth:** may take **up to five years** before the maximum number of myelinated fibers reaches the pulp-dentin border at the **plexus of Rashkow**. **TOP (p340):** full innervation not until **4 to 5 years** after eruption, in primary and immature permanent teeth.
+* **Immature teeth:** may take **up to five years** before the maximum number of myelinated fibers reaches the pulp-dentin border at the **plexus of Raschkow**. **TOP (p340):** full innervation not until **4 to 5 years** after eruption, in primary and immature permanent teeth.
 * **Trauma:** pulps may need a minimum of **4 to 6 weeks** to recover sensation. **Ohman's** theories: pressure or tension on nerve fibers, blood vessel rupture, ischemic injury. **Pileggi:** 10 to 12 days before the sensory component starts to respond.
 * **Not recommended** for **crowned teeth** or patients with **orthodontic bands**.
 * Anxious or young patients may respond **prematurely**.
 
-**Three figures for trauma:** 10 to 12 days to begin *(p626)*, 4 to 6 weeks minimum for a valid test *(p626, and Points to Remember p631)*, and 8 weeks or longer for a normal response *(p631)*."""
+**Three figures for trauma:** 10 to 12 days to begin *(p668)*, 4 to 6 weeks minimum for a valid test *(p667, and Points to Remember p673)*, and 8 weeks or longer for a normal response *(p672)*.
+
+### Two Studies in Children's Teeth (TPD4 p668)
+
+| Study | Compared | Result |
+| :--- | :--- | :--- |
+| **Nagarathna et al., 2015** | Thermal and electric tests in **primary teeth** | Accuracy: **electric 0.814**, then **cold 0.777**, then **heat 0.759** |
+| **Shahi et al., 2015** (in vivo) | Pulse oximeter and electric test in **primary second molars and young permanent first molars** | The **pulse oximeter** was more **sensitive and specific** |"""
             },
             {
                 "title": "6. False Responses",
-                "content": """*(TPD Reference, p626-627)*
+                "content": """*(TPD4 Reference, p668)*
 
 | | False positive | False negative |
 | :--- | :--- | :--- |
@@ -302,17 +312,17 @@ CHAPTERS = [
             },
             {
                 "title": "7. Safety",
-                "content": """*(TPD Reference, p627)*
+                "content": """*(TPD4 Reference, p668)*
 
 * The current may interfere with a **cardiac pacemaker**, with a risk of **arrhythmia**.
 * **More recent studies** have shown **no interference** from pulp testers or similar electrical dental devices."""
             },
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Toothpaste** is the usual conducting medium *(TPD p626)*.
-* **Catch question:** what does a low reading mean? **Acute pulpitis**: the threshold is lower *(TOP p340; TPD p625)*.
-* **Catch question:** why test a tooth dry but with a paste? The **tooth** must not leak current to the gingiva, while the **tip** needs contact *(TPD p626, p629)*.
-* **Catch question:** can you test a crowned tooth? **Not recommended** *(TPD p626)*."""
+                "content": """* **Toothpaste** is the usual conducting medium *(TPD4 p667)*.
+* **Catch question:** what does a low reading mean? **Acute pulpitis**: the threshold is lower *(TOP p340; TPD4 p666)*.
+* **Catch question:** why test a tooth dry but with a paste? The **tooth** must not leak current to the gingiva, while the **tip** needs contact *(TPD4 p668, p671)*.
+* **Catch question:** can you test a crowned tooth? **Not recommended** *(TPD4 p668)*."""
             },
             {
                 "title": "9. Must-Draw Diagram: Circuit of the Electric Pulp Test",
@@ -321,7 +331,7 @@ CHAPTERS = [
         ],
         "comparisons": [
             {
-                "title": "False Positive versus False Negative (TPD p626-630)",
+                "title": "False Positive versus False Negative (TPD4 p668, p671)",
                 "headers": ["Feature", "False positive", "False negative"],
                 "rows": [
                     ["Pulp", "Nonvital", "Vital"],
@@ -331,7 +341,7 @@ CHAPTERS = [
                 ]
             },
             {
-                "title": "Electric Test versus Cold Test (TPD p624-630)",
+                "title": "Electric Test versus Cold Test (TPD4 p665-672)",
                 "headers": ["Feature", "Electric", "Cold"],
                 "rows": [
                     ["Stimulus", "Ionic change in the nerve", "Movement of dentinal fluid"],
@@ -343,21 +353,23 @@ CHAPTERS = [
         ],
         "must_draw": "Circuit of the electric pulp test from probe tip through enamel prisms, tubules and pulp to the lip clip, with the correct probe site.",
         "viva_questions": [
-            "Who first used electricity in dentistry? (Answer: Magitot, 1867 [TPD p625].)",
-            "What did Futy find in inflamed pulps? (Answer: A much lower threshold, needing less current [TPD p625].)",
-            "Principle of the electric pulp test? (Answer: Ionic change across the neural membrane causing an action potential [TPD p625].)",
-            "Where does the impulse hop? (Answer: Nodes of Ranvier in myelinated nerves [TPD p625].)",
-            "How is the circuit completed? (Answer: Lip clip, or the patient's hand on the probe handle [TPD p625].)",
-            "What does the patient feel? (Answer: Tingling [TPD p625].)",
-            "Conducting medium? (Answer: Toothpaste [TPD p626].)",
-            "Best site of the probe tip? (Answer: Labially in the incisal or occlusal two-thirds, Jacobson [TPD p626].)",
-            "Main disadvantage of the test? (Answer: No information about vascular supply [TPD p626].)",
-            "Why is it unreliable in immature teeth? (Answer: Up to five years before the maximum myelinated fibers reach the plexus of Rashkow [TPD p626].)",
-            "How long after trauma should you wait? (Answer: At least 4 to 6 weeks [TPD p626].)",
-            "Three causes of a false positive? (Answer: Metal or gingival contact, anxiety, liquefaction necrosis [TPD p626].)",
-            "Three causes of a false negative? (Answer: Recent trauma, immature apex, calcified canal [TPD p627].)",
-            "In which patients is it avoided? (Answer: Crowned teeth and orthodontic bands [TPD p626].)",
-            "Is a pacemaker a contraindication? (Answer: Risk was feared, but recent studies show no interference [TPD p627].)",
+            "Who first used electricity in dentistry? (Answer: Magitot, 1867 [TPD4 p666].)",
+            "What did Futy find in inflamed pulps? (Answer: A much lower threshold, needing less current [TPD4 p666].)",
+            "Principle of the electric pulp test? (Answer: Ionic change across the neural membrane causing an action potential [TPD4 p667].)",
+            "Where does the impulse hop? (Answer: Nodes of Ranvier in myelinated nerves [TPD4 p667].)",
+            "How is the circuit completed? (Answer: Lip clip, or the patient's hand on the probe handle [TPD4 p667].)",
+            "What does the patient feel? (Answer: Tingling [TPD4 p667].)",
+            "Conducting medium? (Answer: Toothpaste [TPD4 p667].)",
+            "Best site of the probe tip? (Answer: Labially in the incisal or occlusal two-thirds, Jacobson [TPD4 p667].)",
+            "Main disadvantage of the test? (Answer: No information about vascular supply [TPD4 p667].)",
+            "Which test was most accurate in primary teeth in the study of Nagarathna, 2015? (Answer: Electric 0.814, then cold 0.777, then heat 0.759 [TPD4 p668].)",
+            "What did Shahi, 2015, conclude? (Answer: The pulse oximeter was more sensitive and specific than the electric test in primary second and young permanent first molars [TPD4 p668].)",
+            "Why is it unreliable in immature teeth? (Answer: Up to five years before the maximum myelinated fibers reach the plexus of Raschkow [TPD4 p667].)",
+            "How long after trauma should you wait? (Answer: At least 4 to 6 weeks [TPD4 p667].)",
+            "Three causes of a false positive? (Answer: Metal or gingival contact, anxiety, liquefaction necrosis [TPD4 p668].)",
+            "Three causes of a false negative? (Answer: Recent trauma, immature apex, calcified canal [TPD4 p668].)",
+            "In which patients is it avoided? (Answer: Crowned teeth and orthodontic bands [TPD4 p668].)",
+            "Is a pacemaker a contraindication? (Answer: Risk was feared, but recent studies show no interference [TPD4 p668].)",
             "Higher current needed means? (Answer: Nonvital pulp or chronic inflammation [TOP p340].)",
             "Lower current needed means? (Answer: Acute pulpitis [TOP p340].)"
         ]
@@ -369,20 +381,20 @@ CHAPTERS = [
         "category": "Pulp Therapy",
         "reading_time": "14 min read",
         "key_points": [
-            "Laser Doppler flowmetry: velocity of red blood cells; Gazelius 1986; 632.8 nm, 1 mW (TPD Reference, p627).",
-            "Probe 2 to 3 mm from the gingival margin, tooth and probe splinted still (TPD p627).",
-            "Pulse oximetry: Aoyagi, early 1970s; red 640 nm and infrared 940 nm (TPD p628).",
-            "Physiometric tests: term by Taylor, 1960 (TPD p628).",
-            "Photoplethysmography: Reich, 1952 (TPD p628).",
-            "Dual wavelength spectrometry does not depend on pulsatile flow (TPD p629; TOP Reference, p340-341).",
-            "Test cavity: Seltzer and Bender 1975; anesthetic test: Grossman 1978; hemogram: Guthrie and Baume 1966 (TPD p629)."
+            "Laser Doppler flowmetry: velocity of red blood cells; Gazelius 1986; 632.8 nm, 1 mW (TPD4 Reference, p668).",
+            "Probe 2 to 3 mm from the gingival margin, tooth and probe splinted still (TPD4 p668).",
+            "Pulse oximetry: Aoyagi, early 1970s; red 640 nm and infrared 940 nm (TPD4 p669).",
+            "Physiometric tests: term by Taylor, 1960 (TPD4 p670).",
+            "Photoplethysmography: Reich, 1952 (TPD4 p670).",
+            "Dual wavelength spectrometry does not depend on pulsatile flow (TPD4 p670; TOP Reference, p340-341).",
+            "Test cavity: Seltzer and Bender 1975; anesthetic test: Grossman 1978; hemogram: Guthrie and Baume 1966 (TPD4 p670-671)."
         ],
         "clinical_pearl": "For a child with a knocked incisor, a blood flow test is the one to want: painless, objective and right even while the nerve is silent (TOP p339-340).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe pulp vitality tests (*TPD questionnaire, p631*). What are the recent modifications in the area of pulp testing (*TPD questionnaire, p631*)?
+* **Long Essay (15 Marks):** Describe pulp vitality tests (*TPD4 questionnaire, p673*). What are the recent modifications in the area of pulp testing (*TPD4 questionnaire, p673*)?
 * **Short Notes (5 Marks each):** (a) Laser Doppler flowmetry; (b) Pulse oximetry; (c) Test cavity; (d) Anesthetic test; (e) Thermography.
 * **Brief Answers (2 Marks each):** (1) Perfusion units; (2) Physiometric tests; (3) Hughes Probeye camera; (4) Dual wavelength spectrometry; (5) Pulp hemogram."""
             },
@@ -390,14 +402,14 @@ CHAPTERS = [
                 "title": "2. Why Test Blood Flow?",
                 "content": """* Pulp vitality is purely a function of **vascular health**. A vital pulp may test nonvital if only its nerve is injured, as in a recently traumatized tooth *(TOP Reference, p339)*.
 * **Direct measurement of pulp circulation is the only real measure of pulp vitality** *(TOP p340)*.
-* Blood circulation, not innervation, is the most accurate determinant, as it objectively separates necrotic from vital pulp *(TPD Reference, p631)*."""
+* Blood circulation, not innervation, is the most accurate determinant, as it objectively separates necrotic from vital pulp *(TPD4 Reference, p673)*."""
             },
             {
                 "title": "3. Laser Doppler Flowmetry",
-                "content": """*(TPD Reference, p627, Fig 52.6; TOP Reference, p339)*
+                "content": """*(TPD4 Reference, p668-669, Fig 52.6; TOP Reference, p339)*
 
 * **Measures:** velocity of red blood cells in capillaries.
-* **History:** first described in dental literature by **Gazelius, 1986** *(TPD)*; developed in the **1970s** *(TOP)*.
+* **History:** first described in dental literature by **Gazelius, 1986** *(TPD4)*; developed in the **1970s** *(TOP)*.
 * **Light:** wavelength **632.8 nm**, from a **1 mW helium neon** laser; carried by a flexible fiber optic conductor inside a round dental probe **2 mm** in diameter. The book calls it "near infrared".
 * **Principle:** light travels to the pulp along the **dentinal tubules**. Light scattered back from moving blood cells is **Doppler-shifted**; light from static tissue is not. The output is the **flux** (concentration and velocity of cells) in **perfusion units**; **2.5 volts = 250 PU**.
 
@@ -413,23 +425,23 @@ CHAPTERS = [
 
 | Merits | Limits |
 | :--- | :--- |
-| Noninvasive, objective, painless; promising in young children *(TOP)* | False "no flow" if the laser path is obstructed *(TPD)* |
-| Follow-up of traumatized permanent incisors *(TOP)* | False "flow" from the **periodontium** *(TPD)* |
-| | Costlier than pulse oximeters *(TPD p628)* |"""
+| Noninvasive, objective, painless; promising in young children *(TOP)* | False "no flow" if the laser path is obstructed *(TPD4)* |
+| Follow-up of traumatized permanent incisors *(TOP)* | False "flow" from the **periodontium** *(TPD4)* |
+| | Costlier than pulse oximeters *(TPD4 p669)* |"""
             },
             {
                 "title": "4. Pulse Oximetry",
-                "content": """*(TPD Reference, p627-628, Fig 52.7; TOP Reference, p339-340)*
+                "content": """*(TPD4 Reference, p669, Fig 52.7; TOP Reference, p339-340)*
 
 * **What:** oxygen saturation monitor used in medicine during intravenous anesthesia. Invented by **Aoyagi**, early **1970s**.
 * **Sensor:** two light-emitting diodes, **red 640 nm** and **infrared 940 nm**, with a **photodetector** on the opposite side of the vascular bed.
 * **Principle:** oxygenated and deoxygenated hemoglobin absorb different amounts of red and infrared light. **Pulsatile change** in blood volume changes the absorption; the ratio gives arterial **oxygen saturation**.
-* **Merits:** entirely objective, no response needed from the patient; relatively **inexpensive**. **Noblett** compared it with blood gas saturation in vitro, with promising results.
+* **Merits:** entirely objective, no response needed from the patient; relatively **inexpensive**. **Noblett** compared it with blood gas saturation in vitro, with promising results. In children's molars **Shahi et al. (2015)** found it more sensitive and specific than the electric test *(p668)*.
 * **Limit:** dependence on a **pulsatile** blood flow *(TOP p340)*."""
             },
             {
                 "title": "5. Experimental Noninvasive Tests",
-                "content": """*(TPD Reference, p628-629)*
+                "content": """*(TPD4 Reference, p669-670)*
 
 | Test | Principle | Limits or remarks |
 | :--- | :--- | :--- |
@@ -441,13 +453,13 @@ CHAPTERS = [
 | **Thermography** | Infrared radiation of a warm object; thermistors, infrared, liquid crystals. Vital teeth are **warmer** | Rubber dam, acclimatization, **1 hour rest** before testing |
 | **Transmitted light photoplethysmography (TLP)** | Monitors pulpal flow; less periodontal contamination than laser Doppler | More studies needed |
 | **Dual wavelength spectrometry** | Oxygenation change in the **capillary bed** | **Not dependent on pulsatile flow** |
-| **Hughes Probeye camera** | Detects temperature change as small as **0.1 degree C** | Experimental |
+| **Hughes Probeye camera** | Detects temperature change as small as **0.1 degree C** | Experimental. The **4300 Thermal Hughes Probeye Video System** was reported in **1989 by Pogrel et al.**; newer models are less cumbersome and easier to use |
 
 * **Physiometric tests:** word coined by **Taylor, 1960**, for tests of the state of **pulpal circulation** rather than of nerve integrity."""
             },
             {
                 "title": "6. Experimental Invasive Tests",
-                "content": """*(TPD Reference, p629)*
+                "content": """*(TPD4 Reference, p670-671)*
 
 ### Test Cavity (Seltzer and Bender, 1975)
 
@@ -472,10 +484,10 @@ For vague, diffuse, strong pain that is poorly localized or referred.
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** laser Doppler or pulse oximeter: which reads **velocity** and which reads **oxygen**? Doppler velocity, oximeter oxygen *(TPD p627-628)*.
-* **Catch question:** which test works without a pulse? **Dual wavelength spectrometry** *(TPD p629)*.
-* **Catch question:** which tooth do you anesthetize first? The **most posterior** *(TPD p629)*.
-* **Two methods** detect temperature: thermography and the Probeye camera *(TPD p629)*."""
+                "content": """* **Catch question:** laser Doppler or pulse oximeter: which reads **velocity** and which reads **oxygen**? Doppler velocity, oximeter oxygen *(TPD4 p668-669)*.
+* **Catch question:** which test works without a pulse? **Dual wavelength spectrometry** *(TPD4 p670)*.
+* **Catch question:** which tooth do you anesthetize first? The **most posterior** *(TPD4 p670)*.
+* **Two methods** detect temperature: thermography and the Probeye camera *(TPD4 p670)*."""
             },
             {
                 "title": "8. Must-Draw Diagram: Laser Doppler and Pulse Oximeter",
@@ -484,7 +496,7 @@ For vague, diffuse, strong pain that is poorly localized or referred.
         ],
         "comparisons": [
             {
-                "title": "Laser Doppler Flowmetry versus Pulse Oximetry (TPD p627-628; TOP p339-340)",
+                "title": "Laser Doppler Flowmetry versus Pulse Oximetry (TPD4 p668-669; TOP p339-340)",
                 "headers": ["Feature", "Laser Doppler", "Pulse oximetry"],
                 "rows": [
                     ["Measures", "Velocity (flux) of red blood cells", "Oxygen saturation"],
@@ -496,7 +508,7 @@ For vague, diffuse, strong pain that is poorly localized or referred.
                 ]
             },
             {
-                "title": "Test Cavity versus Anesthetic Test (TPD p629)",
+                "title": "Test Cavity versus Anesthetic Test (TPD4 p670)",
                 "headers": ["Feature", "Test cavity", "Anesthetic test"],
                 "rows": [
                     ["By", "Seltzer and Bender, 1975", "Grossman, 1978"],
@@ -508,23 +520,23 @@ For vague, diffuse, strong pain that is poorly localized or referred.
         ],
         "must_draw": "Laser Doppler probe with splint 2 to 3 mm from the gingival margin, and a pulse oximeter sensor with diodes on one side and detector on the other.",
         "viva_questions": [
-            "What does laser Doppler flowmetry measure? (Answer: Velocity of red blood cells in capillaries [TPD p627].)",
-            "Who described it in dental literature? (Answer: Gazelius, 1986 [TPD p627].)",
-            "Wavelength and power of the laser? (Answer: 632.8 nm, 1 mW helium neon [TPD p627].)",
-            "Unit of the output? (Answer: Perfusion units; 2.5 volts equal 250 PU [TPD p627].)",
-            "Where is the probe placed? (Answer: 2 to 3 mm from the gingival margin [TPD p627].)",
-            "Why is a splint needed? (Answer: Probe and tooth must be completely still [TPD p627].)",
-            "Who invented the pulse oximeter? (Answer: Aoyagi, early 1970s [TPD p628].)",
-            "Wavelengths used in it? (Answer: Red 640 nm and infrared 940 nm [TPD p628].)",
-            "Why is it good for children? (Answer: Objective, needs no response from the patient [TPD p628; TOP p340].)",
+            "What does laser Doppler flowmetry measure? (Answer: Velocity of red blood cells in capillaries [TPD4 p668].)",
+            "Who described it in dental literature? (Answer: Gazelius, 1986 [TPD4 p668].)",
+            "Wavelength and power of the laser? (Answer: 632.8 nm, 1 mW helium neon [TPD4 p668].)",
+            "Unit of the output? (Answer: Perfusion units; 2.5 volts equal 250 PU [TPD4 p668].)",
+            "Where is the probe placed? (Answer: 2 to 3 mm from the gingival margin [TPD4 p668].)",
+            "Why is a splint needed? (Answer: Probe and tooth must be completely still [TPD4 p668].)",
+            "Who invented the pulse oximeter? (Answer: Aoyagi, early 1970s [TPD4 p669].)",
+            "Wavelengths used in it? (Answer: Red 640 nm and infrared 940 nm [TPD4 p669].)",
+            "Why is it good for children? (Answer: Objective, needs no response from the patient [TPD4 p669; TOP p340].)",
             "Its disadvantage? (Answer: Depends on pulsatile blood flow [TOP p340].)",
-            "Which test does not need pulsatile flow? (Answer: Dual wavelength spectrometry [TPD p629; TOP p340-341].)",
-            "Who coined the word physiometric? (Answer: Taylor, 1960 [TPD p628].)",
-            "Who gave photoplethysmography? (Answer: Reich, 1952 [TPD p628].)",
-            "Sensitivity of the Hughes Probeye camera? (Answer: 0.1 degree C [TPD p629; TOP p341].)",
-            "How is a test cavity cut? (Answer: To the enamel dentin junction, slow speed, no anesthesia and no water [TPD p629].)",
-            "Order of teeth in the anesthetic test? (Answer: Most posterior first, then mesially [TPD p629].)",
-            "What is a pulp hemogram? (Answer: Differential white cell count of the first drop of blood from an exposed pulp [TPD p629].)"
+            "Which test does not need pulsatile flow? (Answer: Dual wavelength spectrometry [TPD4 p670; TOP p340-341].)",
+            "Who coined the word physiometric? (Answer: Taylor, 1960 [TPD4 p670].)",
+            "Who gave photoplethysmography? (Answer: Reich, 1952 [TPD4 p670].)",
+            "Sensitivity of the Hughes Probeye camera? (Answer: 0.1 degree C [TPD4 p670; TOP p341].)",
+            "How is a test cavity cut? (Answer: To the enamel dentin junction, slow speed, no anesthesia and no water [TPD4 p670].)",
+            "Order of teeth in the anesthetic test? (Answer: Most posterior first, then mesially [TPD4 p670].)",
+            "What is a pulp hemogram? (Answer: Differential white cell count of the first drop of blood from an exposed pulp [TPD4 p671].)"
         ]
     },
     {
@@ -534,33 +546,33 @@ For vague, diffuse, strong pain that is poorly localized or referred.
         "category": "Pulp Therapy",
         "reading_time": "11 min read",
         "key_points": [
-            "Sensitivity: ability to identify nonvital teeth; specificity: ability to identify vital teeth (TPD Reference, p630).",
-            "Vitality responses correlate poorly with histology (TPD p630).",
-            "Erupting teeth have a raised electric threshold or give no response (TPD p630).",
-            "Carbon dioxide snow responds consistently at every stage of root development: Fulling and Andreasen (TPD p630).",
-            "After trauma a normal response may take 8 weeks or longer (TPD p631).",
-            "Below 10 years pulp testing is unreliable: Mumford (TPD p631).",
-            "Bhaskar and Rappaport: delay endodontics in traumatized teeth unless there is a sinus tract or periapical radiolucency (TPD p631)."
+            "Sensitivity: ability to identify nonvital teeth; specificity: ability to identify vital teeth (TPD4 Reference, p671).",
+            "Vitality responses correlate poorly with histology (TPD4 p671).",
+            "Erupting teeth have a raised electric threshold or give no response (TPD4 p672).",
+            "Carbon dioxide snow responds consistently at every stage of root development: Fulling and Andreasen (TPD4 p672).",
+            "After trauma a normal response may take 8 weeks or longer (TPD4 p672).",
+            "Below 10 years pulp testing is unreliable: Mumford (TPD4 p672).",
+            "Bhaskar and Rappaport: delay endodontics in traumatized teeth unless there is a sinus tract or periapical radiolucency (TPD4 p672)."
         ],
-        "clinical_pearl": "Never open a child's traumatized tooth because of one silent pulp test. Wait, repeat, and look for a sinus tract or a radiolucency (TPD p630-631).",
+        "clinical_pearl": "Never open a child's traumatized tooth because of one silent pulp test. Wait, repeat, and look for a sinus tract or a radiolucency (TPD4 p671-672).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Enumerate and explain the limitations of pulp testing (*TPD questionnaire, p631*).
+* **Long Essay (15 Marks):** Enumerate and explain the limitations of pulp testing (*TPD4 questionnaire, p673*).
 * **Short Notes (5 Marks each):** (a) Why electrical pulp tester is unreliable in children (*TOP self-assessment, p341*)?; (b) Sensitivity and specificity of pulp tests; (c) Pulp testing after trauma.
 * **Brief Answers (2 Marks each):** (1) False positive result; (2) False negative result; (3) Control tooth; (4) Effect of drugs on pulp testing.
 
-### Definitions (TPD Reference, p629-630)
+### Definitions (TPD4 Reference, p671)
 
-* **False positive:** "A false positive response is where a nonvital tooth appears to respond positively to testing."
-* **False negative:** "A false negative result means that a vital tooth has not responded positively to testing."
+* **False positive:** "A false-positive response is where a nonvital tooth appears to respond positively to testing."
+* **False negative:** "A false-negative result means that a vital tooth has not responded positively to testing."
 * **Sensitivity:** "Sensitivity denotes the ability of a test to detect disease in patients who actually have the disease."
 * **Specificity:** "describes the ability of a test to detect the absence of disease.\""""
             },
             {
                 "title": "2. False Results",
-                "content": """*(TPD Reference, p629-630)*
+                "content": """*(TPD4 Reference, p671)*
 
 ### False Positive
 
@@ -576,7 +588,7 @@ For vague, diffuse, strong pain that is poorly localized or referred.
             },
             {
                 "title": "3. Sensitivity and Specificity",
-                "content": """*(TPD Reference, p630)*
+                "content": """*(TPD4 Reference, p671)*
 
 | | Sensitivity | Specificity |
 | :--- | :--- | :--- |
@@ -588,7 +600,7 @@ For vague, diffuse, strong pain that is poorly localized or referred.
             },
             {
                 "title": "4. Limits of the Method",
-                "content": """*(TPD Reference, p630)*
+                "content": """*(TPD4 Reference, p671)*
 
 | Heading | Point |
 | :--- | :--- |
@@ -599,7 +611,7 @@ For vague, diffuse, strong pain that is poorly localized or referred.
             },
             {
                 "title": "5. Limits from the Tooth and the Patient",
-                "content": """*(TPD Reference, p630-631)*
+                "content": """*(TPD4 Reference, p672)*
 
 | Factor | Effect |
 | :--- | :--- |
@@ -616,19 +628,20 @@ For vague, diffuse, strong pain that is poorly localized or referred.
             },
             {
                 "title": "6. Limitations in Children",
-                "content": """* **Mumford:** unreliable **below 10 years**, as children may not cooperate *(TPD Reference, p631)*.
-* **Incomplete innervation** of newly erupted teeth; in primary teeth neural sensitivity varies with root development **and resorption** *(TPD p631)*.
-* **Leading questions** by the dentist bring false positive or negative answers *(TPD p631)*.
-* The unpleasant stimulus may cause **behavior management** problems *(TPD p631)*.
+                "content": """* **Mumford:** unreliable **below 10 years**, as children may not cooperate *(TPD4 Reference, p672)*.
+* **Incomplete innervation** of newly erupted teeth; in primary teeth neural sensitivity varies with root development **and resorption** *(TPD4 p672)*.
+* **Leading questions** by the dentist bring false positive or negative answers *(TPD4 p672)*.
+* The unpleasant stimulus may cause **behavior management** problems *(TPD4 p672)*.
 * **TOP Reference (p340):** primary and immature permanent teeth may lack full alpha myelinated axon innervation until **4 to 5 years after eruption**; fewer pain receptors, less response. Thermal and electric tests "cannot be considered reliable vitality tests for children".
-* **Better option:** tests based on the **pulpal vasculature** *(TPD p631)*."""
+* **Accuracy in primary teeth, Nagarathna et al., 2015:** electric 0.814, cold 0.777, heat 0.759 *(TPD4 p668)*. **Conflict:** the chapter gives these figures and also calls the same tests not completely reliable in children *(p672)*.
+* **Better option:** tests based on the **pulpal vasculature** *(TPD4 p673)*; the pulse oximeter did better than the electric test in children's molars (**Shahi et al., 2015**, *p668*)."""
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **SeNsitivity finds Nonvital; sPecificity finds the pulp that is Present** *(memory aid; definitions TPD p630)*.
-* **Catch question:** which conventional test still works with an open apex? **Carbon dioxide snow** *(TPD p630)*.
-* **Catch question:** is the control tooth foolproof? No, it may not be normal *(TPD p630)*.
-* **Age 10** is Mumford's limit *(TPD p631)*."""
+                "content": """* **SeNsitivity finds Nonvital; sPecificity finds the pulp that is Present** *(memory aid; definitions TPD4 p671)*.
+* **Catch question:** which conventional test still works with an open apex? **Carbon dioxide snow** *(TPD4 p672)*.
+* **Catch question:** is the control tooth foolproof? No, it may not be normal *(TPD4 p671)*.
+* **Age 10** is Mumford's limit *(TPD4 p672)*."""
             },
             {
                 "title": "8. Must-Draw Diagram: Two by Two Table of Results",
@@ -637,7 +650,7 @@ For vague, diffuse, strong pain that is poorly localized or referred.
         ],
         "comparisons": [
             {
-                "title": "Sensitivity versus Specificity (TPD p630)",
+                "title": "Sensitivity versus Specificity (TPD4 p671)",
                 "headers": ["Feature", "Sensitivity", "Specificity"],
                 "rows": [
                     ["Detects", "Disease when present", "Absence of disease"],
@@ -646,7 +659,7 @@ For vague, diffuse, strong pain that is poorly localized or referred.
                 ]
             },
             {
-                "title": "Pulp Testing in a Child versus an Adult (child: TPD p621, p630-631, TOP p340; adult: by contrast)",
+                "title": "Pulp Testing in a Child versus an Adult (child: TPD4 p662, p671-672, TOP p340; adult: by contrast)",
                 "headers": ["Feature", "Child", "Adult with mature teeth"],
                 "rows": [
                     ["Innervation", "Incomplete for 4 to 5 years after eruption", "Complete"],
@@ -658,22 +671,192 @@ For vague, diffuse, strong pain that is poorly localized or referred.
         ],
         "must_draw": "Two by two table of vital and nonvital pulp against response, with false positive and false negative; trauma time line of 10 to 12 days, 4 to 6 weeks, 8 weeks.",
         "viva_questions": [
-            "Define a false positive response. (Answer: A nonvital tooth appears to respond positively [TPD p629].)",
-            "Define a false negative result. (Answer: A vital tooth has not responded positively [TPD p630].)",
-            "How can a necrotic pulp give a response? (Answer: Breakdown products conduct current to viable nerve tissue [TPD p629].)",
-            "What does the sensitivity of a pulp test show? (Answer: Its ability to identify nonvital teeth [TPD p630].)",
-            "What does its specificity show? (Answer: Its ability to identify vital teeth [TPD p630].)",
-            "Do pulp tests match histology? (Answer: No, they correlate poorly [TPD p630].)",
-            "What is a control tooth? (Answer: A tooth on the opposite side tested for comparison [TPD p630].)",
-            "What did Reiss and Furedi report? (Answer: Responses differ on different days and hours [TPD p630].)",
-            "Which test is reliable at all stages of root development? (Answer: Carbon dioxide snow, Fulling and Andreasen [TPD p630].)",
-            "Effect of sedatives? (Answer: Raise the threshold in some patients [TPD p630].)",
-            "Does periodontal disease change the threshold? (Answer: No increase has been reported [TPD p630].)",
-            "How long may a normal response take after trauma? (Answer: 8 weeks or longer [TPD p631].)",
-            "Advice of Bhaskar and Rappaport? (Answer: Delay endodontics; treat the pulp as vital unless there is a sinus tract or radiolucency [TPD p631].)",
-            "Age below which testing is unreliable? (Answer: 10 years, Mumford [TPD p631].)",
+            "Define a false positive response. (Answer: A nonvital tooth appears to respond positively [TPD4 p671].)",
+            "Define a false negative result. (Answer: A vital tooth has not responded positively [TPD4 p671].)",
+            "How can a necrotic pulp give a response? (Answer: Breakdown products conduct current to viable nerve tissue [TPD4 p671].)",
+            "What does the sensitivity of a pulp test show? (Answer: Its ability to identify nonvital teeth [TPD4 p671].)",
+            "What does its specificity show? (Answer: Its ability to identify vital teeth [TPD4 p671].)",
+            "Do pulp tests match histology? (Answer: No, they correlate poorly [TPD4 p671].)",
+            "What is a control tooth? (Answer: A tooth on the opposite side tested for comparison [TPD4 p671].)",
+            "What did Reiss and Furedi report? (Answer: Responses differ on different days and hours [TPD4 p671].)",
+            "Which test is reliable at all stages of root development? (Answer: Carbon dioxide snow, Fulling and Andreasen [TPD4 p672].)",
+            "Effect of sedatives? (Answer: Raise the threshold in some patients [TPD4 p672].)",
+            "Does periodontal disease change the threshold? (Answer: No increase has been reported [TPD4 p672].)",
+            "How long may a normal response take after trauma? (Answer: 8 weeks or longer [TPD4 p672].)",
+            "Advice of Bhaskar and Rappaport? (Answer: Delay endodontics; treat the pulp as vital unless there is a sinus tract or radiolucency [TPD4 p672].)",
+            "Age below which testing is unreliable? (Answer: 10 years, Mumford [TPD4 p672].)",
             "How long may innervation take after eruption? (Answer: 4 to 5 years [TOP p340].)",
-            "Most accurate determinant of vitality? (Answer: Blood circulation [TPD p631].)"
+            "Most accurate determinant of vitality? (Answer: Blood circulation [TPD4 p673].)"
+        ]
+    },
+    {
+        "id": "pulp_ch52_recent_developments",
+        "title": "Recent Developments in Pulp Testing",
+        "badge": "Short Notes Model",
+        "category": "Pulp Therapy",
+        "reading_time": "10 min read",
+        "key_points": [
+            "Interleukin-1 beta: active in periapical samples (mean 604.4, SD 563.0 pg per mg protein), no activity in normal pulp (TPD4 Reference, p672).",
+            "Goho: tooth oxygen saturation 93 to 94 percent, index finger about 97 percent, root-filled teeth 0 percent (TPD4 p672).",
+            "Thermographic imaging: computer-controlled infrared color image of surface temperature (TPD4 p672).",
+            "Optical reflection vitalometry: Oikarinen, 1997; one can see the pulse of the pulp (TPD4 p672).",
+            "Cholesteric liquid crystals: Howell, 1970; color change with temperature; nonvital teeth are cooler (TPD4 p672-673).",
+            "Color power Doppler: flow towards the transducer red, away from it blue (TPD4 p673).",
+            "Xenon 133: 0.2 mCi in saline by buccal intraligament injection; washout shows blood flow (TPD4 p673)."
+        ],
+        "clinical_pearl": "Every method in this list looks for blood, warmth or chemistry and none asks the child what is felt. That is the direction in which pulp testing is moving (TPD4 p672-673; grouping is an inference).",
+        "sections": [
+            {
+                "title": "1. Likely Exam Questions",
+                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** What are the recent modifications in the area of pulp testing (*TPD4 questionnaire, p673*)?
+* **Short Notes (5 Marks each):** (a) Cholesteric liquid crystals; (b) Xenon 133 washout; (c) Color power Doppler; (d) Thermographic imaging; (e) Gas desaturation.
+* **Brief Answers (2 Marks each):** (1) Interleukin-1 in periapical lesions; (2) Optical reflection vitalometry; (3) Goho's study; (4) Normal pulpal blood flow; (5) Why is blood circulation the best determinant of vitality?"""
+            },
+            {
+                "title": "2. Overview",
+                "content": """*(TPD4 Reference, p672-673; the grouping is added for memory)*
+
+| What is detected | Methods |
+| :--- | :--- |
+| **Inflammatory mediator** | Interleukins |
+| **Oxygen** | Gas desaturation (pulse oximetry study of Goho) |
+| **Surface temperature** | Thermographic imaging; cholesteric liquid crystals |
+| **Pulse and blood flow** | Optical reflection vitalometry; color power Doppler; radiolabeled microspheres; xenon 133 |
+
+**Print point:** *Points to Remember (p673)* gives a different list as "recent advancements": transmitted laser light, transillumination, ultraviolet light photography, surface temperature measurement, photoplethysmography, thermography, transmitted light photoplethysmography, dual wavelength spectrometry and the Hughes Probeye camera. The text calls these the **experimental noninvasive** tests *(p669-670)*. For a full answer give both lists."""
+            },
+            {
+                "title": "3. Detection of Interleukins",
+                "content": """*(TPD4 Reference, p672)*
+
+* Interleukins modulate **bone cell activity**. **Interleukin-1 (IL-1)** is a potent stimulus of **bone resorption** in organ culture.
+* It is a hormone-peptide produced mainly by **monocytes and macrophages**; many inflammatory cell types are present in periapical lesions.
+* **Finding:** periapical samples showed significant activity of **IL-1 beta, mean 604.4, plus or minus 563.0 pg per mg protein**; **normal pulp had none**."""
+            },
+            {
+                "title": "4. Oxygen and Light Methods",
+                "content": """*(TPD4 Reference, p672)*
+
+### Gas Desaturation (Goho)
+
+| Site | Oxygen saturation |
+| :--- | :--- |
+| Permanent and deciduous teeth | **93 to 94 percent** on average |
+| Index finger | About **97 percent** |
+| Ten root-filled teeth (controls) | **0 percent** in all |
+
+### Optical Reflection Vitalometry (ORV)
+
+* Work began in the late 1990s; preliminary report by **Oikarinen et al., 1997**.
+* **Noninvasive.** One can "see" the **pulse** of the pulp or of the oral mucosa.
+* Not yet clinically accepted or commercially available."""
+            },
+            {
+                "title": "5. Temperature Methods",
+                "content": """*(TPD4 Reference, p672-673)*
+
+**Principle of both:** teeth with an intact pulp blood supply have a **higher surface temperature** than teeth with none.
+
+### Thermographic Imaging (TI)
+
+* **Computer-controlled infrared** imaging records surface temperature and gives a **color image** of the relative differences in superficial and deep areas.
+* Noninvasive and **highly sensitive**; much used in nonmedical, military work.
+* Still **under investigation** for pulp vitality in human teeth.
+
+### Cholesteric Liquid Crystals
+
+* A "liquid" crystal: an **ordered fluid with a helical structure** along the long axis (**chiral-nematic**). Being fluid, it is easily influenced by **temperature or pressure**.
+* **Howell et al., Lexington, 1970:** nonvital teeth have a **lower temperature** than vital teeth.
+* **Method:** cholesteric compounds in a **10 percent** solution in a **chlorinated hydrocarbon solvent** are applied to the tooth surface; the **color changes** are compared with **adjacent or contralateral** teeth."""
+            },
+            {
+                "title": "6. Blood Flow Methods",
+                "content": """*(TPD4 Reference, p673)*
+
+### Color Power Doppler
+
+* Shows the **presence and direction** of blood flow in the tissue. The Doppler signal appears as a **graph in real time** and as **color spots** on the gray-scale image.
+* **Positive shift, red:** blood moving **towards** the transducer. **Negative shift, blue:** blood moving the **opposite** way.
+* **Power Doppler** is added for **low flow rates**: it uses the integrated power spectrum and can show the **minor vessels**.
+
+### Radiolabeled Microspheres
+
+* Pulpal blood flow in intact teeth: **20 to 60 mL per minute per 100 g** of tissue.
+* In exposed pulp the **tissue fluid pressure is high and pulsatile**.
+* Micropuncture studies: **arteriolar pressure is lower and venular pressure higher** than in other tissues.
+
+### Xenon 133 Washout
+
+1. Inject **0.2 mCi xenon 133 in saline** by a **buccal intraligament** injection.
+2. Count the radiation from the tooth with a small **cadmium telluride** probe.
+3. Read the **washout**, which measures pulpal blood flow.
+
+| Tooth | Counts |
+| :--- | :--- |
+| **Pulpless** | Relatively **constant, 200 to 300**, through the experiment |
+| **Vital** | Much higher at first, **718 to 981**, then a **gradual decrease** |"""
+            },
+            {
+                "title": "7. Conclusion of the Chapter",
+                "content": """*(TPD4 Reference, p673)*
+
+* **Blood circulation, not innervation, is the most accurate determinant** of pulp vitality: it separates necrotic from vital pulp objectively.
+* The nerve response of a tooth is **unpredictable**. When sensation is inhibited or abolished, traditional tests are of little value and a test of the **pulpal vasculature** is better.
+* Consider recent methods that measure the condition of the pulp **objectively**."""
+            },
+            {
+                "title": "8. High-Yield Viva Pearls & Rapid Review",
+                "content": """* **Catch question:** a root-filled tooth under the oximeter reads? **0 percent** *(TPD4 p672)*.
+* **Catch question:** is red in a color Doppler picture arterial blood? No, it is flow **towards the transducer** *(TPD4 p673)*.
+* **Catch question:** in the xenon test, which tooth shows a falling count? The **vital** tooth, because blood washes the tracer out *(TPD4 p673)*.
+* **Order of years:** Howell 1970, Oikarinen 1997 *(TPD4 p672-673)*."""
+            },
+            {
+                "title": "9. Must-Draw Diagram: Reading the New Tests",
+                "content": """Draw the **xenon 133 curves** (vital falling, pulpless flat), the **oxygen saturation bars** (finger, tooth, root-filled tooth) and the **red and blue** directions of color Doppler. View the vector diagram in the **Diagrams & Spotters** tab."""
+            }
+        ],
+        "comparisons": [
+            {
+                "title": "Vital versus Nonvital Tooth in the Recent Tests (TPD4 p672-673)",
+                "headers": ["Test", "Vital", "Nonvital"],
+                "rows": [
+                    ["Oxygen saturation (Goho)", "93 to 94 percent", "0 percent in root-filled teeth"],
+                    ["Surface temperature", "Higher", "Lower"],
+                    ["Xenon 133 counts", "718 to 981, then falling", "200 to 300, constant"],
+                    ["Interleukin-1 beta", "None in normal pulp", "Active in periapical lesions"]
+                ]
+            },
+            {
+                "title": "Thermographic Imaging versus Cholesteric Crystals (TPD4 p672-673)",
+                "headers": ["Feature", "Thermographic imaging", "Cholesteric crystals"],
+                "rows": [
+                    ["Detector", "Computer-controlled infrared", "Crystals painted on the tooth"],
+                    ["Reading", "Color image", "Color change beside a control tooth"],
+                    ["Name", "None given in the text", "Howell, 1970"]
+                ]
+            }
+        ],
+        "must_draw": "Xenon 133 washout curves of a vital and a pulpless tooth, oxygen saturation bars, and red and blue flow in color Doppler.",
+        "viva_questions": [
+            "Which interleukin is studied in periapical lesions? (Answer: Interleukin-1 beta [TPD4 p672].)",
+            "What does interleukin-1 do to bone? (Answer: It is a potent stimulus of bone resorption [TPD4 p672].)",
+            "Its activity in normal pulp? (Answer: None [TPD4 p672].)",
+            "Average oxygen saturation of a tooth in Goho's study? (Answer: 93 to 94 percent, against about 97 percent in the index finger [TPD4 p672].)",
+            "Reading of root-filled teeth? (Answer: 0 percent in all ten controls [TPD4 p672].)",
+            "What does thermographic imaging record? (Answer: Surface temperature, by computer-controlled infrared, as a color image [TPD4 p672].)",
+            "Who reported optical reflection vitalometry? (Answer: Oikarinen and co-workers, 1997 [TPD4 p672].)",
+            "What does it show? (Answer: The pulse of the pulp or oral mucosa [TPD4 p672].)",
+            "What are cholesteric crystals? (Answer: Ordered fluids with a helical structure, or chiral-nematic liquid crystals [TPD4 p672].)",
+            "Who used them on teeth? (Answer: Howell and co-workers, Lexington, 1970, as a 10 percent solution in a chlorinated hydrocarbon solvent [TPD4 p673].)",
+            "Meaning of red and blue in color Doppler? (Answer: Red is flow towards the transducer, blue is flow in the opposite direction [TPD4 p673].)",
+            "Why add power Doppler? (Answer: To improve sensitivity to low flow rates and show minor vessels [TPD4 p673].)",
+            "Normal pulpal blood flow by radiolabeled microspheres? (Answer: 20 to 60 mL per minute per 100 g of tissue [TPD4 p673].)",
+            "Dose and route of xenon 133? (Answer: 0.2 mCi in saline by buccal intraligament injection [TPD4 p673].)",
+            "Counts in a pulpless tooth? (Answer: Constant at 200 to 300 [TPD4 p673].)",
+            "Counts in a vital tooth? (Answer: 718 to 981 at first, then a gradual decrease [TPD4 p673].)",
+            "Which probe counts the radiation? (Answer: A small cadmium telluride probe [TPD4 p673].)"
         ]
     },
 ]

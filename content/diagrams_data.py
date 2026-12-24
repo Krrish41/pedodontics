@@ -3770,7 +3770,7 @@ def _svg_ch51_diagnosis():
 
 
 def _svg_ch52_thermal():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="PULP TESTS AND THERMAL RESPONSE (TPD p623-625)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="PULP TESTS AND THERMAL RESPONSE (TPD4 p664-666)")]
     for i, (a, b, c, col) in enumerate((("VITALITY", "Blood supply", "Laser Doppler, oximeter", "#f43f5e"), ("SENSIBILITY", "Nerve response", "Thermal, electric", "#38bdf8"), ("SENSITIVITY", "Over-responsive pulp", "Seen in pulpitis", "#fbbf24"))):
         p.append(_box(20 + i * 263, 50, 254, 70, col, [(a, col, True), (b, "#e2e8f0", False), (c, "#e2e8f0", False)], 13.5))
     p.append(_panel(20, 134, 520, 340, "PAIN AFTER A COLD STIMULUS"))
@@ -3789,7 +3789,7 @@ def _svg_ch52_thermal():
 
 
 def _svg_ch52_ept():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="ELECTRIC PULP TEST: THE CIRCUIT (TPD p625-627)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="ELECTRIC PULP TEST: THE CIRCUIT (TPD4 p667-668)")]
     p.append(_panel(20, 48, 480, 426, "CIRCUIT"))
     p.append('<path d="M250 110 Q300 96 350 110 Q372 180 350 250 Q340 370 300 440 Q260 370 250 250 Q228 180 250 110 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/><path d="M262 130 Q300 118 338 130 Q352 184 336 250 Q328 360 300 428 Q272 360 264 250 Q248 184 262 130 Z" fill="#d6b97b"/><path d="M282 176 Q300 166 318 176 Q322 220 312 260 Q308 360 300 420 Q292 360 288 260 Q278 220 282 176 Z" fill="#e11d48"/>')
     p.append('<rect x="44" y="96" width="112" height="70" rx="8" fill="#13223e" stroke="#38bdf8" stroke-width="2"/><rect x="58" y="108" width="84" height="28" rx="3" fill="#a7f3d0"/>' + _lines(100, 128, ["34"], 16, 16, "#064e3b", "middle") + _lines(100, 156, ["TESTER"], 12, 14, "#7dd3fc", "middle"))
@@ -3805,7 +3805,7 @@ def _svg_ch52_ept():
 
 
 def _svg_ch52_vitality():
-    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="TESTS OF BLOOD FLOW (TPD p627-629; TOP p339-341)")]
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="TESTS OF BLOOD FLOW (TPD4 p668-671; TOP p339-341)")]
     tooth = '<path d="M-46 30 Q0 14 46 30 Q60 84 44 134 Q34 200 0 236 Q-34 200 -44 134 Q-60 84 -46 30 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/><path d="M-22 66 Q0 56 22 66 Q26 104 14 136 Q10 190 0 224 Q-10 190 -14 136 Q-26 104 -22 66 Z" fill="#e11d48"/>' + "".join(f'<circle cx="{x}" cy="{y}" r="5" fill="#fecdd3"/>' for x, y in ((-8, 82), (8, 100), (-4, 118), (6, 142), (-2, 168)))
     gum = '<path d="M-104 252 V144 Q-74 128 -46 140 M46 140 Q74 128 104 144 V252" fill="none" stroke="#fb7185" stroke-width="6"/>'
     p.append(_panel(20, 48, 384, 312, "LASER DOPPLER FLOWMETRY"))
@@ -3822,8 +3822,32 @@ def _svg_ch52_vitality():
     return "".join(p)
 
 
+def _svg_ch52_recent():
+    p = [_SVG_OPEN.format(w=820, h=500), _TITLE.format(x=410, t="READING THE RECENT PULP TESTS (TPD4 p672-673)")]
+    p.append(_panel(20, 48, 452, 268, "XENON 133: COUNTS AFTER INJECTION"))
+    p.append('<path d="M92 88 V270 H452" fill="none" stroke="#94a3b8" stroke-width="2"/>')
+    for v in (250, 500, 750, 1000):
+        y = 270 - v * 0.17
+        p.append(f'<path d="M88 {y} H452" stroke="#334155" stroke-width="1"/>' + _lines(82, y + 5, [str(v)], 12.5, 14, "#cbd5e1", "end"))
+    p.append('<path d="M100 118 C170 140 250 184 446 206" fill="none" stroke="#fb7185" stroke-width="4"/><path d="M100 227 H446" stroke="#94a3b8" stroke-width="4" stroke-dasharray="8,5"/>')
+    p.append(_lines(210, 134, ["Vital: 718 to 981, then falls"], 14, 16, "#fda4af") + _lines(210, 250, ["Pulpless: constant, 200 to 300"], 14, 16, "#cbd5e1"))
+    p.append(_lines(272, 298, ["Time: blood washes the tracer out (curve is schematic)"], 13, 16, "#7dd3fc", "middle"))
+    p.append(_panel(484, 48, 316, 268, "OXYGEN SATURATION (GOHO)", "#38bdf8"))
+    p.append('<path d="M516 250 H784" stroke="#94a3b8" stroke-width="2"/>')
+    for x, v, a, b, c in ((530, 97, "about 97%", ["Index", "finger"], "#38bdf8"), (618, 93.5, "93 to 94%", ["Vital", "tooth"], "#fb7185"), (706, 0, "0%", ["Root-filled", "tooth"], "#94a3b8")):
+        h = v * 1.4
+        p.append(f'<rect x="{x}" y="{250 - h}" width="60" height="{h if h else 2}" fill="{c}"/>' + _lines(x + 30, 242 - h, [a], 13.5, 16, "#f8fafc", "middle") + _lines(x + 30, 272, b, 13.5, 18, "#e2e8f0", "middle"))
+    p.append(_panel(20, 328, 252, 158, "COLOR POWER DOPPLER", "#a78bfa"))
+    p.append('<rect x="126" y="362" width="40" height="20" rx="4" fill="#cbd5e1"/>' + _arrow(98, 434, 134, 388, "#f43f5e") + _arrow(158, 388, 194, 434, "#38bdf8"))
+    p.append(_lines(36, 456, ["Red: towards", "the probe"], 13, 17, "#fda4af") + _lines(258, 456, ["Blue: away", "from it"], 13, 17, "#7dd3fc", "end"))
+    p.append(_panel(284, 328, 252, 158, "TEMPERATURE", "#fbbf24") + _lines(300, 380, ["Vital tooth: warmer", "Infrared color image", "Cholesteric crystals change", "color (Howell 1970)"], 13.5, 25))
+    p.append(_panel(548, 328, 252, 158, "OTHERS", "#34d399") + _lines(564, 380, ["Interleukin-1: none in health", "Oikarinen 1997: sees the pulse", "Microspheres: 20 to 60 mL", "per minute per 100 g"], 13.5, 25))
+    p.append('</svg>')
+    return "".join(p)
+
+
 def _svg_ch52_limits():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LIMITATIONS OF PULP TESTING (TPD p629-631; TOP p340)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LIMITATIONS OF PULP TESTING (TPD4 p671-672; TOP p340)")]
     p.append(_lines(330, 72, ["RESPONDS"], 14, 16, "#7dd3fc", "middle") + _lines(620, 72, ["NO RESPONSE"], 14, 16, "#7dd3fc", "middle"))
     p.append(_lines(104, 124, ["PULP", "VITAL"], 14, 20, "#6ee7b7", "middle") + _lines(104, 214, ["PULP", "NONVITAL"], 14, 20, "#fda4af", "middle"))
     for x, y, c, r in ((190, 84, "#34d399", ["TRUE RESPONSE"]), (480, 84, "#fbbf24", ["FALSE NEGATIVE", "Trauma, open apex, drugs"]), (190, 174, "#f43f5e", ["FALSE POSITIVE", "Metal, wet tooth, fear"]), (480, 174, "#34d399", ["TRUE NO RESPONSE"])):
@@ -9930,6 +9954,8 @@ def generate_svg_schematic(ch_id, title=""):
         return _svg_ch52_ept()
     if "pulp_ch52_vitality_experimental" in ch_id:
         return _svg_ch52_vitality()
+    if "pulp_ch52_recent_developments" in ch_id:
+        return _svg_ch52_recent()
     if "pulp_ch52_limitations" in ch_id:
         return _svg_ch52_limits()
     if "pulp_ch51_pulp_features" in ch_id:
@@ -11399,6 +11425,10 @@ LAYMAN_ANALOGIES = {
     "pulp_ch52_vitality_experimental": {
         "title": "Traffic Camera for the Pulp",
         "analogy": "Laser Doppler is a speed camera watching red cells move. The pulse oximeter checks what they carry. Neither needs the patient to say a word."
+    },
+    "pulp_ch52_recent_developments": {
+        "title": "Is Anyone Living There?",
+        "analogy": "Old tests knock and wait for an answer. New tests stand outside and look for warm windows, moving water in the pipes and fresh air going in. Nobody has to come to the door."
     },
     "pulp_ch52_limitations": {
         "title": "A Smoke Alarm with a Low Battery",
@@ -13992,24 +14022,29 @@ FLASHCARDS = {
         {"q": "Nickel content of Ni-Ti?", "a": "55 percent (TPD p637)."}
     ],
     "pulp_ch52_classification_thermal": [
-        {"q": "Who first reported thermal tests?", "a": "Jack, 1899 (TPD p624)."},
-        {"q": "Longest time for heat?", "a": "5 seconds (TPD p625)."},
-        {"q": "Lingering pain means?", "a": "Irreversible pulpitis (TPD p624)."}
+        {"q": "Who first reported thermal tests?", "a": "Jack, 1899 (TPD4 p665)."},
+        {"q": "Longest time for heat?", "a": "5 seconds (TPD4 p666)."},
+        {"q": "Lingering pain means?", "a": "Irreversible pulpitis (TPD4 p665)."}
     ],
     "pulp_ch52_electric_pulp_test": [
-        {"q": "Conducting medium?", "a": "Toothpaste (TPD p626)."},
-        {"q": "Probe site?", "a": "Labial, incisal or occlusal two-thirds (TPD p626)."},
+        {"q": "Conducting medium?", "a": "Toothpaste (TPD4 p667)."},
+        {"q": "Probe site?", "a": "Labial, incisal or occlusal two-thirds (TPD4 p667)."},
         {"q": "Low current response?", "a": "Acute pulpitis (TOP p340)."}
     ],
     "pulp_ch52_vitality_experimental": [
-        {"q": "Wavelengths of the pulse oximeter?", "a": "640 and 940 nm (TPD p628)."},
-        {"q": "Laser Doppler: who and when?", "a": "Gazelius, 1986 (TPD p627)."},
-        {"q": "Last resort test?", "a": "Test cavity (TPD p629)."}
+        {"q": "Wavelengths of the pulse oximeter?", "a": "640 and 940 nm (TPD4 p669)."},
+        {"q": "Laser Doppler: who and when?", "a": "Gazelius, 1986 (TPD4 p668)."},
+        {"q": "Last resort test?", "a": "Test cavity (TPD4 p670)."}
+    ],
+    "pulp_ch52_recent_developments": [
+        {"q": "Oxygen saturation of a root-filled tooth?", "a": "0 percent (TPD4 p672)."},
+        {"q": "Red in color Doppler means?", "a": "Flow towards the transducer (TPD4 p673)."},
+        {"q": "Xenon 133 count that falls?", "a": "Vital tooth (TPD4 p673)."}
     ],
     "pulp_ch52_limitations": [
-        {"q": "Unreliable below what age?", "a": "10 years (TPD p631)."},
-        {"q": "Sensitivity of a pulp test finds?", "a": "Nonvital teeth (TPD p630)."},
-        {"q": "Test that works with an open apex?", "a": "Carbon dioxide snow (TPD p630)."}
+        {"q": "Unreliable below what age?", "a": "10 years (TPD4 p672)."},
+        {"q": "Sensitivity of a pulp test finds?", "a": "Nonvital teeth (TPD4 p671)."},
+        {"q": "Test that works with an open apex?", "a": "Carbon dioxide snow (TPD4 p672)."}
     ],
     "pulp_ch51_pulp_features": [
         {"q": "Life of a primary pulp?", "a": "8.3 years on average (TPD4 p658)."},

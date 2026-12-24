@@ -3299,7 +3299,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch52_classification_thermal": {
-        "title": "Thermal Test Explorer (TPD p624-625)",
+        "title": "Thermal Test Explorer (TPD4 p665-666)",
         "types": [
             {"name": "Ice", "badge": "5 Seconds", "hemodynamics": "Facial Surface", "summary": "Made in empty anesthetic cartridges."},
             {"name": "Refrigerant Spray", "badge": "Cotton Pellet", "hemodynamics": "1-3 s Faster", "summary": "DDM replaced because of ozone."},
@@ -3309,7 +3309,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch52_electric_pulp_test": {
-        "title": "Electric Pulp Test Explorer (TPD p625-627; TOP p340)",
+        "title": "Electric Pulp Test Explorer (TPD4 p666-668; TOP p340)",
         "types": [
             {"name": "Principle", "badge": "Action Potential", "hemodynamics": "Nodes of Ranvier", "summary": "Myelinated fibers only."},
             {"name": "Contact", "badge": "Toothpaste", "hemodynamics": "Flat Tip", "summary": "Labial, incisal two-thirds."},
@@ -3319,7 +3319,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch52_vitality_experimental": {
-        "title": "Vitality Test Explorer (TPD p627-629)",
+        "title": "Vitality Test Explorer (TPD4 p668-670)",
         "types": [
             {"name": "Laser Doppler", "badge": "Gazelius 1986", "hemodynamics": "Red Cell Flux", "summary": "Splint the probe."},
             {"name": "Pulse Oximeter", "badge": "Aoyagi", "hemodynamics": "Oxygen Saturation", "summary": "Needs pulsatile flow."},
@@ -3329,8 +3329,19 @@ CLASSIFICATION_PRESETS = {
             {"name": "Anesthetic Test", "badge": "Grossman 1978", "hemodynamics": "Posterior Tooth First", "summary": "Finds the source of pain."}
         ]
     },
+    "pulp_ch52_recent_developments": {
+        "title": "Recent Pulp Test Explorer (TPD4 p672-673)",
+        "types": [
+            {"name": "Interleukin-1 Beta", "badge": "Mediator", "hemodynamics": "Bone Resorption", "summary": "Absent in normal pulp."},
+            {"name": "Gas Desaturation", "badge": "Goho", "hemodynamics": "Teeth 93-94%", "summary": "Root-filled teeth read 0."},
+            {"name": "Thermographic Imaging", "badge": "Infrared", "hemodynamics": "Color Image", "summary": "Vital teeth are warmer."},
+            {"name": "Cholesteric Crystals", "badge": "Howell 1970", "hemodynamics": "10% Solution", "summary": "Color changes with temperature."},
+            {"name": "Color Power Doppler", "badge": "Red and Blue", "hemodynamics": "Direction of Flow", "summary": "Power mode shows minor vessels."},
+            {"name": "Xenon 133", "badge": "0.2 mCi", "hemodynamics": "Washout", "summary": "Counts fall in a vital tooth."}
+        ]
+    },
     "pulp_ch52_limitations": {
-        "title": "Limitation Explorer (TPD p629-631)",
+        "title": "Limitation Explorer (TPD4 p671-672)",
         "types": [
             {"name": "False Positive", "badge": "Nonvital Responds", "hemodynamics": "Metal, Wet, Fear", "summary": "Dead pulp missed."},
             {"name": "False Negative", "badge": "Vital Silent", "hemodynamics": "Trauma, Open Apex", "summary": "Live pulp at risk."},
@@ -6314,14 +6325,21 @@ SPOTTER_HOTSPOTS = [
         "title": "Box with a Probe and Lip Hook",
         "clue": "A small battery unit with a digital readout is used with toothpaste on its flat tip; the child feels tingling.",
         "diagnosis": "Electric pulp tester.",
-        "viva_pearl": "It shows nerve response, not blood flow (TPD p625-626)."
+        "viva_pearl": "It shows nerve response, not blood flow (TPD4 p667)."
+    },
+    {
+        "id": "spot_ch52_xenon",
+        "title": "Two Counting Curves",
+        "clue": "After a buccal intraligament injection of a radioactive gas in saline, one tooth starts near 900 counts and falls; the other stays near 250.",
+        "diagnosis": "Xenon 133 washout: the falling curve is the vital tooth.",
+        "viva_pearl": "Washout measures pulpal blood flow (TPD4 p673)."
     },
     {
         "id": "spot_ch52_oximeter",
         "title": "Clip with a Red Light",
         "clue": "Two diodes shine through a tooth to a detector on the other side and a saturation value appears.",
         "diagnosis": "Pulse oximeter for pulp vitality.",
-        "viva_pearl": "Red 640 nm and infrared 940 nm; no response needed from the child (TPD p628)."
+        "viva_pearl": "Red 640 nm and infrared 940 nm; no response needed from the child (TPD4 p669)."
     },
     {
         "id": "spot_ch51_polyp",
@@ -8661,7 +8679,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch52_ldf_po",
-        "title": "Laser Doppler versus Pulse Oximeter (TPD p627-628)",
+        "title": "Laser Doppler versus Pulse Oximeter (TPD4 p668-669)",
         "table": [
             ["Reads", "Laser Doppler: red cell velocity", "Oximeter: oxygen saturation"],
             ["Light", "Laser Doppler: 632.8 nm", "Oximeter: 640 and 940 nm"],
@@ -8669,8 +8687,17 @@ COMPARISON_PAIRS = [
         ]
     },
     {
+        "id": "comp_ch52_recent",
+        "title": "Vital versus Pulpless Tooth in Recent Tests (TPD4 p672-673)",
+        "table": [
+            ["Oxygen", "Vital: 93 to 94 percent", "Root-filled: 0 percent"],
+            ["Temperature", "Vital: warmer", "Nonvital: cooler"],
+            ["Xenon 133", "Vital: 718 to 981, falling", "Pulpless: 200 to 300, constant"]
+        ]
+    },
+    {
         "id": "comp_ch52_false",
-        "title": "False Positive versus False Negative (TPD p626-630)",
+        "title": "False Positive versus False Negative (TPD4 p668, p671)",
         "table": [
             ["Pulp", "False positive: nonvital", "False negative: vital"],
             ["Cause", "False positive: metal, wet tooth, anxiety", "False negative: trauma, open apex, drugs"],
