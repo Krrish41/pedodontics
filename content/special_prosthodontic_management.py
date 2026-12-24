@@ -2,7 +2,7 @@
 """
 Pedodontics Pro - Section 14: Dentistry for the Special Child
 Chapter 72: Prosthodontic Management of Pediatric Patient
-Sources: TPD Reference Ch 72 (PDF p870-881), merged with TOP Reference 11.6 Pediatric
+Sources: TPD4 Reference Ch 72 (PDF p929-941), merged with TOP Reference 11.6 Pediatric
 Prosthodontics (PDF p604-611 and p616-618). TOP p612-615 are syndrome tables of 11.5 bound
 inside 11.6; they are not used here.
 
@@ -29,9 +29,9 @@ CHAPTERS = [
         "category": "Special Child",
         "reading_time": "10 min read",
         "key_points": [
-            "Resin bonding and porcelain laminate veneers are the treatment of first choice whenever possible (TPD p870).",
-            "Fixed treatment is often possible at 12 to 14 years: fully erupted, roots complete, no irreversible pulp damage (TPD p870).",
-            "Four groups of options: fixed, removable, maxillofacial, special case prostheses (TPD p870).",
+            "Resin bonding and porcelain laminate veneers are the treatment of first choice whenever possible (TPD4 p929).",
+            "Fixed treatment is often possible at 12 to 14 years: fully erupted, roots complete, no irreversible pulp damage (TPD4 p929).",
+            "Four groups of options: fixed, removable, maxillofacial, special case prostheses (TPD4 p929).",
             "TOP lists seven replacements, from complete denture to pedodontic implants under trial (TOP p604).",
             "A child's denture bearing mucosa is thicker and well circulated, so less prone to trauma (TOP p604).",
             "Growth of the arches means a frequent change of denture (TOP p604)."
@@ -50,7 +50,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Causes of Tooth Loss and Need for Replacement",
-                "content": """| Cause | TPD p870 | TOP p604 |
+                "content": """| Cause | TPD4 p929 | TOP p604 |
 | :--- | :--- | :--- |
 | **Caries** | May be decreasing all over the world | Yes |
 | **Trauma, infection, neoplasm** | Yes | Yes |
@@ -67,13 +67,13 @@ CHAPTERS = [
 6. Prevention of undesirable habits.
 7. Psychological and mental health.
 
-Children are often affected psychologically by diseased, damaged or missing teeth, so **chronologic age should not preclude** the treatment needed for function and esthetics *(TPD p870)*."""
+Children are often affected psychologically by diseased, damaged or missing teeth, so **chronologic age should not preclude** the treatment needed for function and esthetics *(TPD4 p929)*."""
             },
             {
                 "title": "3. Treatment Options",
-                "content": """**First choice:** resin bonding procedures and porcelain laminate veneers, whenever possible. Prosthodontic procedures are indicated when these are not satisfactory or when teeth are missing *(TPD Reference, p870)*.
+                "content": """**First choice:** resin bonding procedures and porcelain laminate veneers, whenever possible. Prosthodontic procedures are indicated when these are not satisfactory or when teeth are missing *(TPD4 Reference, p929)*.
 
-| Group *(TPD p870)* | Contents |
+| Group *(TPD4 p929)* | Contents |
 | :--- | :--- |
 | **A. Fixed prosthesis** | Single crowns (anterior, posterior); fixed partial dentures with full veneer, partial veneer or resin bonded retainers; radicular retained prosthesis (post and core); implant prosthesis |
 | **B. Removable prosthesis** | Overdentures; removable partial dentures; implant retained prosthesis |
@@ -89,7 +89,7 @@ Children are often affected psychologically by diseased, damaged or missing teet
 6. Intraoral appliance for infants.
 7. Pedodontic implants (under trial).
 
-### Age for Fixed Treatment *(TPD p870)*
+### Age for Fixed Treatment *(TPD4 p929)*
 Often successful in patients as young as **12 to 14 years**, if the teeth:
 
 * are fully erupted;
@@ -98,7 +98,7 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
             },
             {
                 "title": "4. How a Child Differs: Anatomy and Psychology",
-                "content": """TPD: more challenging because of anatomy, erupting teeth, growth patterns, cooperation and understanding; more follow-up for relines and refits *(TPD p870)*.
+                "content": """TPD4: more challenging because of anatomy, erupting teeth, growth patterns, cooperation and understanding; more follow-up for relines and refits *(TPD4 p929)*.
 
 | Tissue *(TOP p604-605)* | In a child | Why it matters |
 | :--- | :--- | :--- |
@@ -141,7 +141,7 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** first choice for an unesthetic anterior tooth? Resin bonding or a laminate veneer, not a crown *(TPD p870)*.
+                "content": """* **Catch question:** first choice for an unesthetic anterior tooth? Resin bonding or a laminate veneer, not a crown *(TPD4 p929)*.
 * **Catch question:** is a child's denture mucosa thinner than an adult's? No, thicker and well circulated *(TOP p604)*.
 * **Catch question:** what may you do with a badly decayed but restorable tooth? Keep it for an overdenture *(TOP p605)*.
 * **Catch question:** what lies under the ridge during alveolectomy? The permanent tooth bud *(TOP p605)*."""
@@ -153,13 +153,13 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
         ],
         "comparisons": [
             {
-                "title": "Child versus Adult Denture Patient (TOP p604-606; TPD p870)",
+                "title": "Child versus Adult Denture Patient (TOP p604-606; TPD4 p929)",
                 "headers": ["Feature", "Child", "Adult"],
                 "rows": [
                     ["Mucosa", "Thicker, well circulated", "Thinner, more prone to trauma (by contrast)"],
                     ["Bone", "Porous, heals fast", "Denser, heals slower (by contrast)"],
                     ["Saliva", "Good flow", "More problems (by contrast)"],
-                    ["Denture life", "Frequent change with growth", "Fewer relines and refits (TPD p870)"],
+                    ["Denture life", "Frequent change with growth", "Fewer relines and refits (TPD4 p929)"],
                     ["Neuromuscular skill", "Still developing", "Developed"]
                 ]
             }
@@ -167,10 +167,10 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
         "must_draw": "Tree of prosthodontic options for a child: bonding or veneer first, then fixed, removable, maxillofacial and special case prostheses, with the eight planning considerations.",
         "viva_questions": [
             "Define prosthodontics for children. (Answer: The division of art and science of dentistry concerned with the replacement of missing primary and permanent teeth by fixed or removable substitutes [TOP p604].)",
-            "What is the first choice for esthetic needs? (Answer: Resin bonding procedures and porcelain laminate veneers [TPD p870].)",
-            "From what age is fixed treatment often possible? (Answer: 12 to 14 years [TPD p870].)",
-            "Three conditions for fixed treatment? (Answer: Full eruption, complete root formation, preparation without irreversible pulp damage [TPD p870].)",
-            "Name the four groups of options. (Answer: Fixed, removable, maxillofacial, special case prostheses [TPD p870].)",
+            "What is the first choice for esthetic needs? (Answer: Resin bonding procedures and porcelain laminate veneers [TPD4 p929].)",
+            "From what age is fixed treatment often possible? (Answer: 12 to 14 years [TPD4 p929].)",
+            "Three conditions for fixed treatment? (Answer: Full eruption, complete root formation, preparation without irreversible pulp damage [TPD4 p929].)",
+            "Name the four groups of options. (Answer: Fixed, removable, maxillofacial, special case prostheses [TPD4 p929].)",
             "Name a systemic disorder that causes tooth loss. (Answer: Osteopetrosis [TOP p604].)",
             "Why do sockets heal faster in a child? (Answer: Bone is more porous with abundant blood supply [TOP p604].)",
             "What happens to the tongue after tooth loss? (Answer: It lies between the edentulous ridges [TOP p604].)",
@@ -193,33 +193,33 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
         "category": "Special Child",
         "reading_time": "10 min read",
         "key_points": [
-            "All-ceramic: shoulder 0.8 mm, axial 0.8 mm, lingual 1.0 mm, incisal 1.5 to 2.0 mm (TPD p871).",
-            "Margin equigingival; a subgingival margin in an adolescent speeds recession (TPD p871).",
-            "Heavy occlusal forces and parafunction contraindicate all-ceramic crowns (TPD p871).",
-            "Metal ceramic: labial 1.2 mm, chamfer 1 mm, lingual finish line not more than 0.5 mm, lingual clearance 1.0 mm, incisal 2 mm (TPD p871-872).",
-            "Posterior crown: 1.5 mm on functional and 1.0 mm on nonfunctional cusps, chamfer, functional cusp bevel (TPD p872).",
-            "Post space: remove up to 2/3rd of the obturation, keep apical 3 to 6 mm (TPD p873)."
+            "All-ceramic: shoulder 0.8 mm, axial 0.8 mm, lingual 1.0 mm, incisal 1.5 to 2.0 mm (TPD4 p931).",
+            "Margin equigingival; a subgingival margin in an adolescent speeds recession (TPD4 p930).",
+            "Heavy occlusal forces and parafunction contraindicate all-ceramic crowns (TPD4 p930).",
+            "Metal ceramic: labial 1.2 mm, chamfer 1 mm, lingual finish line not more than 0.5 mm, lingual clearance 1.0 mm, incisal 2 mm (TPD4 p931).",
+            "Posterior crown: 1.5 mm on functional and 1.0 mm on nonfunctional cusps, chamfer, functional cusp bevel (TPD4 p931).",
+            "Post space: remove up to 2/3rd of the obturation, keep apical 3 to 6 mm (TPD4 p932)."
         ],
         "clinical_pearl": "Keep the margin level with the gingiva in a teenager. The gingiva is still moving apically, and a buried margin is soon exposed.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain the crowns used for permanent anterior teeth rehabilitation (questionnaire item 1, *TPD Reference, p881*).
-* **Long Essay (15 Marks):** Describe post and core fabrication in detail (questionnaire item 2, *TPD Reference, p881*).
+* **Long Essay (15 Marks):** Explain the crowns used for permanent anterior teeth rehabilitation (questionnaire item 1, *TPD4 Reference, p941*).
+* **Long Essay (15 Marks):** Describe post and core fabrication in detail (questionnaire item 2, *TPD4 Reference, p941*).
 * **Short Notes (5 Marks each):** (a) All-ceramic crown preparation; (b) Metal ceramic crown; (c) Functional cusp bevel.
 * **Brief Answers (2 Marks each):** (1) Equigingival margin; (2) Apical seal; (3) Glass fiber post; (4) Planar reduction.
 
 ### Descriptions as Printed
-> **All-ceramic crowns:** "These are the most esthetic complete coverage restorations currently available in dentistry." *(TPD Reference, p870)*
+> **All-ceramic crowns:** "These are the most esthetic complete coverage restorations currently available in dentistry." *(TPD4 Reference, p930)*
 
-> **Metal ceramic crown:** "This restoration consists of a ceramic layer bonded to a thin cast metal coping that fits over the tooth preparation." *(TPD Reference, p871)*
+> **Metal ceramic crown:** "This restoration consists of a ceramic layer bonded to a thin cast metal coping that fits over the tooth preparation." *(TPD4 Reference, p931)*
 
-> **Posts:** "The posts are primarily used to retain a core in the tooth with extensive loss of tooth structure." *(TPD Reference, p872)*"""
+> **Posts:** "The posts are primarily used to retain a core in the tooth with extensive loss of tooth structure." *(TPD4 Reference, p932)*"""
             },
             {
                 "title": "2. All-Ceramic Crown",
-                "content": """*(TPD Reference, p870-871)*
+                "content": """*(TPD4 Reference, p930-931)*
 
 * **Longevity** needs a normal preparation form, because the prepared tooth must support the restoration.
 * If much tooth is missing (trauma, caries, or an old restoration dislodged during reduction), first place a **separate, well-retained restoration** to build the ideal form.
@@ -238,9 +238,9 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
             },
             {
                 "title": "3. Metal Ceramic Crown",
-                "content": """**Indication:** ideal preparation form is compromised, or occlusal forces contraindicate an all-ceramic crown *(TPD Reference, p871)*. It joins the strength and accurate fit of a cast crown with the cosmetic effect of ceramic.
+                "content": """**Indication:** ideal preparation form is compromised, or occlusal forces contraindicate an all-ceramic crown *(TPD4 Reference, p931)*. It joins the strength and accurate fit of a cast crown with the cosmetic effect of ceramic.
 
-| Feature *(TPD p871-872)* | Value |
+| Feature *(TPD4 p931)* | Value |
 | :--- | :--- |
 | **Labial** | 1.2 mm overall, **planar reduction** |
 | **Palatal** | Anatomy maintained; uniform reduction of 1.5 mm, with clearance from the opposing teeth |
@@ -249,11 +249,11 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
 | **Lingual clearance** | 1.0 mm |
 | **Incisal** | 2.0 mm |
 
-> **[NOTE]** Two points differ within the source. The text gives a uniform 1.5 mm reduction, while the list gives 1.0 mm lingual clearance *(p872)*. The text gives a **chamfer**, while the caption of Fig. 72.4 gives a facial **shoulder** and lingual **chamfer** *(p872)*. Quote both."""
+> **[NOTE]** Two points differ within the source. The text gives a uniform 1.5 mm reduction, while the list gives 1.0 mm lingual clearance *(p931)*. The text gives a **chamfer**, while the caption of Fig. 72.4 gives a facial **shoulder** and lingual **chamfer** *(p931)*. Quote both."""
             },
             {
                 "title": "4. Crown on a Single Posterior Tooth",
-                "content": """**Indication:** all or most axial surfaces are carious, restored, or the tooth is endodontically treated *(TPD Reference, p872)*.
+                "content": """**Indication:** all or most axial surfaces are carious, restored, or the tooth is endodontically treated *(TPD4 Reference, p931)*.
 
 1. **Occlusal reduction:** about 1.5 mm on functional cusps, 1.0 mm on nonfunctional cusps.
 2. **Axial reduction** of buccal and lingual walls to a uniform **chamfer**.
@@ -262,15 +262,15 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
             },
             {
                 "title": "5. Post and Core with Crown",
-                "content": """**Indication:** pulpally involved teeth whose remaining crown cannot support or retain the final restoration *(TPD Reference, p872)*.
+                "content": """**Indication:** pulpally involved teeth whose remaining crown cannot support or retain the final restoration *(TPD4 Reference, p932)*.
 
-| Post *(TPD p872-873)* | Used in | Why |
+| Post *(TPD4 p932)* | Used in | Why |
 | :--- | :--- | :--- |
 | **Glass fiber** | Anterior teeth | Esthetics is of prime importance |
 | **Metal** | Posterior teeth | Load bearing capacity |
 | **Fiber, preformed** | As required | Any type can be used anywhere |
 
-### Steps *(TPD p873)*
+### Steps *(TPD4 p932)*
 1. Complete the endodontic treatment.
 2. Remove **up to 2/3rd** of the obturation; keep only the apical **3-6 mm** for the apical seal.
 3. Prepare the canal for a post of appropriate length and width.
@@ -284,10 +284,10 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **0.8, 0.8, 1.0, 1.5-2.0:** shoulder, axial, lingual, incisal for all-ceramic *(TPD p871)*.
-* **Catch question:** teenager who grinds the teeth: all-ceramic or metal ceramic? Metal ceramic *(TPD p871)*.
-* **Catch question:** which cusps get the bevel? Mandibular buccal and maxillary lingual *(TPD p872)*.
-* **Catch question:** does a post strengthen the root? The source says it retains the core *(TPD p872)*.
+                "content": """* **0.8, 0.8, 1.0, 1.5-2.0:** shoulder, axial, lingual, incisal for all-ceramic *(TPD4 p931)*.
+* **Catch question:** teenager who grinds the teeth: all-ceramic or metal ceramic? Metal ceramic *(TPD4 p930)*.
+* **Catch question:** which cusps get the bevel? Mandibular buccal and maxillary lingual *(TPD4 p931)*.
+* **Catch question:** does a post strengthen the root? The source says it retains the core *(TPD4 p932)*.
 * Polycarbonate crowns (*TOP p618*, item 7) are covered with anterior crowns for primary teeth."""
             },
             {
@@ -297,7 +297,7 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
         ],
         "comparisons": [
             {
-                "title": "All-Ceramic versus Metal Ceramic Crown (TPD p870-872)",
+                "title": "All-Ceramic versus Metal Ceramic Crown (TPD4 p930-931)",
                 "headers": ["Feature", "All-ceramic", "Metal ceramic"],
                 "rows": [
                     ["Main merit", "Most esthetic", "Strength and accurate fit with esthetics"],
@@ -311,20 +311,20 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
         ],
         "must_draw": "All-ceramic preparation with shoulder and depths, metal ceramic preparation with depths, and a root with post, composite core, crown and 3 to 6 mm of apical seal.",
         "viva_questions": [
-            "Most esthetic full coverage restoration? (Answer: All-ceramic crown [TPD p870].)",
-            "Finish line for an all-ceramic crown? (Answer: Smooth uniform shoulder, 0.8 mm deep [TPD p871].)",
-            "Incisal reduction for all-ceramic? (Answer: 1.5 to 2.0 mm [TPD p871].)",
-            "Two contraindications of all-ceramic crowns? (Answer: Heavy occlusal forces and parafunctional habits [TPD p871].)",
-            "Where should centric contacts lie? (Answer: Over the cingulum concavity [TPD p871].)",
-            "Why avoid subgingival margins in adolescents? (Answer: Accelerated recession or interference with normal gingival relocation [TPD p871].)",
-            "What is a metal ceramic crown? (Answer: A ceramic layer bonded to a thin cast metal coping [TPD p871].)",
-            "Labial reduction for metal ceramic? (Answer: 1.2 mm, planar [TPD p871-872].)",
-            "Occlusal reduction for a posterior crown? (Answer: 1.5 mm functional, 1.0 mm nonfunctional cusps [TPD p872].)",
-            "Where is the functional cusp bevel? (Answer: Buccal inclines of mandibular buccal cusps and lingual inclines of maxillary lingual cusps [TPD p872].)",
-            "Main purpose of a post? (Answer: To retain a core [TPD p872].)",
-            "How much obturation is left? (Answer: Apical 3 to 6 mm [TPD p873].)",
-            "Which post in an anterior tooth? (Answer: Glass fiber, for esthetics [TPD p872-873].)",
-            "Which post in a posterior tooth? (Answer: Metal, for load bearing [TPD p873].)"
+            "Most esthetic full coverage restoration? (Answer: All-ceramic crown [TPD4 p930].)",
+            "Finish line for an all-ceramic crown? (Answer: Smooth uniform shoulder, 0.8 mm deep [TPD4 p930].)",
+            "Incisal reduction for all-ceramic? (Answer: 1.5 to 2.0 mm [TPD4 p930].)",
+            "Two contraindications of all-ceramic crowns? (Answer: Heavy occlusal forces and parafunctional habits [TPD4 p930].)",
+            "Where should centric contacts lie? (Answer: Over the cingulum concavity [TPD4 p930].)",
+            "Why avoid subgingival margins in adolescents? (Answer: Accelerated recession or interference with normal gingival relocation [TPD4 p930].)",
+            "What is a metal ceramic crown? (Answer: A ceramic layer bonded to a thin cast metal coping [TPD4 p931].)",
+            "Labial reduction for metal ceramic? (Answer: 1.2 mm, planar [TPD4 p931].)",
+            "Occlusal reduction for a posterior crown? (Answer: 1.5 mm functional, 1.0 mm nonfunctional cusps [TPD4 p931].)",
+            "Where is the functional cusp bevel? (Answer: Buccal inclines of mandibular buccal cusps and lingual inclines of maxillary lingual cusps [TPD4 p931].)",
+            "Main purpose of a post? (Answer: To retain a core [TPD4 p932].)",
+            "How much obturation is left? (Answer: Apical 3 to 6 mm [TPD4 p932].)",
+            "Which post in an anterior tooth? (Answer: Glass fiber, for esthetics [TPD4 p932].)",
+            "Which post in a posterior tooth? (Answer: Metal, for load bearing [TPD4 p932].)"
         ]
     },
 
@@ -338,38 +338,38 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
         "category": "Special Child",
         "reading_time": "10 min read",
         "key_points": [
-            "FPD: tooth borne partial denture intended to be permanently attached to teeth or roots (TPD p873; TOP p610).",
-            "Not for teeth with high pulp horns (TPD p873).",
-            "In children: interim RPD, wait for growth to finish, then implants; FPD if implants cannot be given (TPD p873).",
-            "Components: retainer, connector, pontic (TPD p875).",
-            "Resin bonded retainers: Rochette, 1973; best for one missing anterior tooth (TPD p875).",
-            "Commonest failure of a resin bonded prosthesis is debonding (TPD p875)."
+            "FPD: tooth borne partial denture intended to be permanently attached to teeth or roots (TPD4 p934; TOP p610).",
+            "Not for teeth with high pulp horns (TPD4 p934).",
+            "In children: interim RPD, wait for growth to finish, then implants; FPD if implants cannot be given (TPD4 p934).",
+            "Components: retainer, connector, pontic (TPD4 p934).",
+            "Resin bonded retainers: Rochette, 1973; best for one missing anterior tooth (TPD4 p934-935).",
+            "Commonest failure of a resin bonded prosthesis is debonding (TPD4 p935)."
         ],
         "clinical_pearl": "Congenitally missing lateral incisor, sound neighbours, large pulps: think of a resin bonded bridge. It costs almost no enamel and needs no injection.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What are the indications, advantages and techniques for fixed partial denture? (questionnaire item 4, *TPD Reference, p881*).
+* **Long Essay (15 Marks):** What are the indications, advantages and techniques for fixed partial denture? (questionnaire item 4, *TPD4 Reference, p941*).
 * **Short Notes (5 Marks each):** (a) Resin bonded retainers; (b) Components of a fixed partial denture; (c) Contraindications of FPD in children (item 6, *TOP Reference, p618*).
 * **Brief Answers (2 Marks each):** (1) Pontic; (2) Connector; (3) Rochette bridge; (4) Bisque trial.
 
 ### Formal Verbatim Definitions
-> **Fixed partial denture (TPD):** "Fixed partial dentures is a tooth borne partial denture that is intended to be permanently attached to teeth or roots that furnish support to the restorations." *(TPD Reference, p873)*
+> **Fixed partial denture (TPD4):** "Fixed partial dentures is a tooth-borne partial denture that is intended to be permanently attached to teeth or roots that furnish support to the restorations." *(TPD4 Reference, p934)*
 
-> **Fixed partial denture (GPT, as printed):** "a partial denture that is lasted or securely retained to natural teeth, roots or dental implant abutment that furnishes primary support for prosthesis (GPT)." *(TPD Reference, p873)*
+> **Fixed partial denture (GPT, as printed):** "a partial denture that is lasted or securely retained to natural teeth, roots, or dental implant abutment that furnishes primary support for prosthesis" *(TPD4 Reference, p934)*
 
 > **Fixed partial denture (Boucher 1982):** "Fixed partial denture is a tooth borne partial denture that is intended to be permanently attached to the teeth or roots that furnish support to the restoration." *(TOP Reference, p610)*
 
-> **Connector:** "It is the portion of a fixed partial prosthesis that unites the retainer and pontic." *(TPD Reference, p875)*
+> **Connector:** "It is the portion of a fixed partial prosthesis that unites the retainer and pontic." *(TPD4 Reference, p934)*
 
-> **Pontic:** "It is an artificial tooth on a fixed dental prosthesis that replaces a missing natural tooth, restores function, and usually fills the space previously occupied by the clinical crown." *(TPD Reference, p875)*
+> **Pontic:** "It is an artificial tooth on a fixed dental prosthesis that replaces a missing natural tooth, restores function, and usually fills the space previously occupied by the clinical crown." *(TPD4 Reference, p934)*
 
 > **[NOTE]** "Lasted" in the printed GPT definition is probably a misprint for "luted" (extra)."""
             },
             {
                 "title": "2. Planning in a Growing Child",
-                "content": """*(TPD Reference, p873)*
+                "content": """*(TPD4 Reference, p934)*
 
 1. Tooth lost: **maintain space immediately**, to prevent tipping or rotation of abutments and eruption of the opposing teeth.
 2. An FPD usually needs complete coronal preparation, so it is **not given in teeth with high pulp horns**.
@@ -378,7 +378,7 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
             },
             {
                 "title": "3. Indications and Contraindications",
-                "content": """| | TPD *(p873, p875)* | TOP *(p610)* |
+                "content": """| | TPD4 *(p934)* | TOP *(p610)* |
 | :--- | :--- | :--- |
 | **Indications** | Missing teeth; endodontically treated teeth; congenitally malformed or missing teeth; proper function and esthetics | Endodontically treated; congenitally malformed; hypoplastic; fractured; congenitally missing; discolored teeth |
 | **Contraindications** | Age (young or advanced); long edentulous span; excessive bone loss in the area | Large pulp of deciduous and young permanent teeth; partial eruption; mobile or periodontally involved teeth; grossly carious teeth with minimal structure |
@@ -389,13 +389,13 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
             },
             {
                 "title": "4. Components and Options",
-                "content": """| Component *(TPD p875)* | What it is |
+                "content": """| Component *(TPD4 p934)* | What it is |
 | :--- | :--- |
 | **Retainer** | Full veneer crown or resin bonded retainer on the abutment |
 | **Connector** | Unites retainer and pontic |
 | **Pontic** | Artificial tooth that fills the space |
 
-| Options in TPD *(p875)* | Options in TOP *(p610)* |
+| Options in TPD4 *(p934)* | Options in TOP *(p610)* |
 | :--- | :--- |
 | Porcelain fused to metal FPD | Resin bonded retainers, as an alternative to conventional FPD |
 | All metal FPD | Pin ledge and partial veneer crown retainers |
@@ -405,7 +405,7 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
             },
             {
                 "title": "5. Clinical and Laboratory Steps",
-                "content": """*(TPD Reference, p875)*
+                "content": """*(TPD4 Reference, p934)*
 
 | | Metal crown | Porcelain fused to metal crown |
 | :--- | :--- | :--- |
@@ -414,9 +414,9 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
             },
             {
                 "title": "6. Resin Bonded Retainers",
-                "content": """Introduced by **Rochette in 1973**. Most ideal in a young patient, as minimal preparation reduces damage to the pulp. They cannot withstand strong occlusal forces or replace many teeth. **Dunne and Millar:** higher success with single pontics than long spans *(TPD Reference, p875)*.
+                "content": """Introduced by **Rochette in 1973**. Most ideal in a young patient, as minimal preparation reduces damage to the pulp. They cannot withstand strong occlusal forces or replace many teeth. **Dunne and Millar:** higher success with single pontics than long spans *(TPD4 Reference, p934)*.
 
-| Aspect *(TPD p875)* | Points |
+| Aspect *(TPD4 p935)* | Points |
 | :--- | :--- |
 | **Indications** | Congenitally missing single anterior tooth, e.g. lateral incisor (commonest); missing mandibular incisors |
 | **Contraindications** | Affected enamel such as hypoplasia (poor bonding); posterior teeth; parafunction; crowding of abutment teeth |
@@ -425,9 +425,9 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** hypoplastic teeth: FPD or resin bonded? Conventional FPD is indicated *(TOP p610)*; resin bonded is contraindicated because bonding is poor *(TPD p875)*.
-* **Catch question:** TPD lists missing teeth as an indication, yet young age as a contraindication? The large pulp decides *(TPD p873, p875; TOP p610)*.
-* **Catch question:** two trials added for PFM? Coping trial and bisque trial *(TPD p875)*."""
+                "content": """* **Catch question:** hypoplastic teeth: FPD or resin bonded? Conventional FPD is indicated *(TOP p610)*; resin bonded is contraindicated because bonding is poor *(TPD4 p935)*.
+* **Catch question:** TPD4 lists missing teeth as an indication, yet young age as a contraindication? The large pulp decides *(TPD4 p934; TOP p610)*.
+* **Catch question:** two trials added for PFM? Coping trial and bisque trial *(TPD4 p934)*."""
             },
             {
                 "title": "8. Must-Draw Diagram: Conventional and Resin Bonded Bridge",
@@ -436,7 +436,7 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
         ],
         "comparisons": [
             {
-                "title": "Conventional FPD versus Resin Bonded Prosthesis (TPD p873-875)",
+                "title": "Conventional FPD versus Resin Bonded Prosthesis (TPD4 p934-935)",
                 "headers": ["Feature", "Conventional FPD", "Resin bonded"],
                 "rows": [
                     ["Preparation", "Complete coronal", "Minimal"],
@@ -450,20 +450,20 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
         ],
         "must_draw": "Three unit fixed partial denture with retainers, connectors and pontic, beside a resin bonded bridge seen from the lingual side with two wings and one pontic.",
         "viva_questions": [
-            "Define fixed partial denture. (Answer: A tooth borne partial denture intended to be permanently attached to teeth or roots that furnish support to the restoration [TPD p873; TOP p610].)",
-            "Three components of an FPD? (Answer: Retainer, connector, pontic [TPD p875].)",
-            "Define connector. (Answer: The portion of a fixed partial prosthesis that unites the retainer and pontic [TPD p875].)",
-            "Define pontic. (Answer: An artificial tooth on a fixed dental prosthesis that replaces a missing natural tooth, restores function and usually fills the space of the clinical crown [TPD p875].)",
-            "Why is FPD avoided in young teeth? (Answer: High pulp horns and complete coronal preparation [TPD p873].)",
-            "Advised plan for a missing tooth in a growing child? (Answer: Interim RPD until growth is complete, then an implant [TPD p873].)",
-            "What happens if the space is not maintained? (Answer: Tipping or rotation of abutments and eruption of opposing teeth [TPD p873].)",
-            "Three TPD contraindications? (Answer: Age, long edentulous span, excessive bone loss [TPD p875].)",
-            "Who introduced resin bonded retainers? (Answer: Rochette, 1973 [TPD p875].)",
-            "Commonest indication of a resin bonded bridge? (Answer: Congenitally missing single anterior tooth such as a lateral incisor [TPD p875].)",
-            "Why not in enamel hypoplasia? (Answer: Bonding is poor [TPD p875].)",
-            "Commonest failure? (Answer: Debonding [TPD p875].)",
-            "What did Dunne and Millar find? (Answer: Higher success with single pontics than long spans [TPD p875].)",
-            "Extra clinical steps for a PFM bridge? (Answer: Coping trial with shade matching, and bisque trial [TPD p875].)"
+            "Define fixed partial denture. (Answer: A tooth borne partial denture intended to be permanently attached to teeth or roots that furnish support to the restoration [TPD4 p934; TOP p610].)",
+            "Three components of an FPD? (Answer: Retainer, connector, pontic [TPD4 p934].)",
+            "Define connector. (Answer: The portion of a fixed partial prosthesis that unites the retainer and pontic [TPD4 p934].)",
+            "Define pontic. (Answer: An artificial tooth on a fixed dental prosthesis that replaces a missing natural tooth, restores function and usually fills the space of the clinical crown [TPD4 p934].)",
+            "Why is FPD avoided in young teeth? (Answer: High pulp horns and complete coronal preparation [TPD4 p934].)",
+            "Advised plan for a missing tooth in a growing child? (Answer: Interim RPD until growth is complete, then an implant [TPD4 p934].)",
+            "What happens if the space is not maintained? (Answer: Tipping or rotation of abutments and eruption of opposing teeth [TPD4 p934].)",
+            "Three TPD4 contraindications? (Answer: Age, long edentulous span, excessive bone loss [TPD4 p934].)",
+            "Who introduced resin bonded retainers? (Answer: Rochette, 1973 [TPD4 p934].)",
+            "Commonest indication of a resin bonded bridge? (Answer: Congenitally missing single anterior tooth such as a lateral incisor [TPD4 p935].)",
+            "Why not in enamel hypoplasia? (Answer: Bonding is poor [TPD4 p935].)",
+            "Commonest failure? (Answer: Debonding [TPD4 p935].)",
+            "What did Dunne and Millar find? (Answer: Higher success with single pontics than long spans [TPD4 p934-935].)",
+            "Extra clinical steps for a PFM bridge? (Answer: Coping trial with shade matching, and bisque trial [TPD4 p934].)"
         ]
     },
 
@@ -477,9 +477,9 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
         "category": "Special Child",
         "reading_time": "10 min read",
         "key_points": [
-            "Three objectives: mastication and speech; esthetics; preservation of remaining teeth and support (TPD p875-876).",
-            "Acrylic is preferred in a child as it is easy to reline, repair and remake (TPD p876).",
-            "Parts: denture base, retentive clasps, artificial teeth (TPD p876); base, clasps, occlusal rests (TOP p609).",
+            "Three objectives: mastication and speech; esthetics; preservation of remaining teeth and support (TPD4 p935-936).",
+            "Acrylic is preferred in a child as it is easy to reline, repair and remake (TPD4 p936).",
+            "Parts: denture base, retentive clasps, artificial teeth (TPD4 p936); base, clasps, occlusal rests (TOP p609).",
             "Brauer, 1964: eight classes. Finn, 1997: by material (TOP p609).",
             "Indicated where more than 1 mm of bone covers the erupting tooth (TOP p609).",
             "Rest on the first permanent molar prevents its mesial tipping (TOP p609-610)."
@@ -489,23 +489,23 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
             {
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Write a note on removable partial denture (questionnaire item 3, *TPD Reference, p881*).
+* **Long Essay (15 Marks):** Write a note on removable partial denture (questionnaire item 3, *TPD4 Reference, p941*).
 * **Short Notes (5 Marks each):** (a) Classification of removable partial dentures (item 5, *TOP Reference, p618*); (b) Acrylic partial denture design; (c) Steps for construction.
 * **Brief Answers (2 Marks each):** (1) Brauer's Class 7; (2) Occlusal rest; (3) Cross arch stabilization; (4) Three objectives.
 
 ### Formal Verbatim Definitions
-> **Removable partial denture (GPT):** "any prosthesis that replaces some teeth in a partial dentate arch. It can be removed from mouth and replaced at will (GPT)." *(TPD Reference, p875)*
+> **Removable partial denture (GPT):** "any prosthesis that replaces some teeth in a partial dentate arch. It can be removed from mouth and replaced at will (GPT)." *(TPD4 Reference, p935)*
 
 > **Removable partial denture (Boucher 1982):** "Removable partial denture is a partial denture that can be readily placed in the mouth and removed by the wearer." *(TOP Reference, p609)*
 
-### Three Major Objectives in an Adolescent *(TPD Reference, p875-876)*
+### Three Major Objectives in an Adolescent *(TPD4 Reference, p935-936)*
 1. "The restoration of the functions of mastication and speech"
 2. "The restoration of dental and facial esthetics"
 3. "The preservation of the remaining teeth and their supportive tissues." """
             },
             {
                 "title": "2. Indications and Contraindications",
-                "content": """| TPD indications *(p876)* | TOP indications *(p609)* |
+                "content": """| TPD4 indications *(p936)* | TOP indications *(p609)* |
 | :--- | :--- |
 | Long span contraindicated for FPD | Restoration of appearance |
 | Distal extension cases | Weak abutments that cannot support a fixed appliance |
@@ -516,7 +516,7 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
 | | Restoration of masticatory efficiency |
 | | Primary or young permanent teeth lost by trauma |
 
-### Contraindications *(TPD p876)*
+### Contraindications *(TPD4 p936)*
 * When an FPD is possible.
 * Esthetics is the primary concern and few anterior teeth are missing.
 * Disabled patients who cannot maintain an RPD.
@@ -554,7 +554,7 @@ For longer use, the cast framework and clasps are made in **chrome cobalt** with
             },
             {
                 "title": "4. Design and Components",
-                "content": """**Material:** heat cured or self cured acrylic. Easy to fabricate, biocompatible, strong enough for occlusal forces. In a growing child it is easier than a cast partial denture to remake, reline, repair or adjust *(TPD Reference, p876)*.
+                "content": """**Material:** heat cured or self cured acrylic. Easy to fabricate, biocompatible, strong enough for occlusal forces. In a growing child it is easier than a cast partial denture to remake, reline, repair or adjust *(TPD4 Reference, p936)*.
 
 | Part | What it is | Why it matters |
 | :--- | :--- | :--- |
@@ -562,18 +562,18 @@ For longer use, the cast framework and clasps are made in **chrome cobalt** with
 | **Clasps, maxillary** | Cast or wrought *(TOP p609)* | Main function is **retention** |
 | **Clasps, mandibular** | One piece casting with lingual bar; or cast clasps and lingual bar soldered; or wrought clasps and wrought bar soldered *(TOP p609)* | Retention |
 | **Occlusal rests** | On the first permanent molar *(TOP p609-610)* | Prevent its **mesial tipping** as the denture settles in the 2nd deciduous molar area |
-| **Artificial teeth** | Replacement teeth *(TPD p876)* | Function and esthetics |"""
+| **Artificial teeth** | Replacement teeth *(TPD4 p936)* | Function and esthetics |"""
             },
             {
                 "title": "5. Advantages and Disadvantages",
-                "content": """| | TPD *(p876-877)* | TOP *(p609)* |
+                "content": """| | TPD4 *(p936)* | TOP *(p609)* |
 | :--- | :--- | :--- |
 | **Advantages** | Easily relined and refitted; can be a space maintainer; easy to fabricate and economical; oral hygiene is easy | Easier to fabricate; space maintainer; not very expensive; easy to remodel or reline as the jaw grows |
 | **Disadvantages** | Needs patient cooperation; patient must be motivated; palatal coverage may be uncomfortable; **accidental aspiration** | Caries in adjacent teeth; periodontal disease; untoward effects on growth; loss of alveolar bone; oral mucosal disorders |"""
             },
             {
                 "title": "6. Steps for Construction",
-                "content": """*(Chart, TPD Reference, p877)*
+                "content": """*(Chart, TPD4 Reference, p936)*
 
 | Clinical step | Laboratory step |
 | :--- | :--- |
@@ -590,9 +590,9 @@ For longer use, the cast framework and clasps are made in **chrome cobalt** with
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
                 "content": """* **Catch question:** clasps or base for retention? Clasps mainly; the base gives stability and retention *(TOP p609)*.
-* **Catch question:** why not cast metal in a small child? It cannot be easily relined or remade *(TPD p876)*.
+* **Catch question:** why not cast metal in a small child? It cannot be easily relined or remade *(TPD4 p936)*.
 * **Catch question:** Brauer 5 versus 7? Class 5 is maxillary anterior and posterior on both sides; Class 7 is anterior teeth only *(TOP p609)*.
-* Hygiene is easy *(TPD p877)*, yet caries of adjacent teeth is a risk *(TOP p609)*: both are true if the child removes and cleans it (extra)."""
+* Hygiene is easy *(TPD4 p936)*, yet caries of adjacent teeth is a risk *(TOP p609)*: both are true if the child removes and cleans it (extra)."""
             },
             {
                 "title": "8. Must-Draw Diagram: Acrylic RPD and Brauer's Classes",
@@ -601,7 +601,7 @@ For longer use, the cast framework and clasps are made in **chrome cobalt** with
         ],
         "comparisons": [
             {
-                "title": "Removable versus Fixed Partial Denture in a Child (TPD p873-877; TOP p609-610)",
+                "title": "Removable versus Fixed Partial Denture in a Child (TPD4 p934-936; TOP p609-610)",
                 "headers": ["Feature", "Removable", "Fixed"],
                 "rows": [
                     ["Tooth preparation", "None or little (extra)", "Complete coronal"],
@@ -614,11 +614,11 @@ For longer use, the cast framework and clasps are made in **chrome cobalt** with
         ],
         "must_draw": "Maxillary acrylic partial denture with base, clasp, occlusal rest on the first permanent molar and teeth, beside small arches showing Brauer's eight classes.",
         "viva_questions": [
-            "Define removable partial denture, GPT. (Answer: Any prosthesis that replaces some teeth in a partial dentate arch; it can be removed from mouth and replaced at will [TPD p875].)",
+            "Define removable partial denture, GPT. (Answer: Any prosthesis that replaces some teeth in a partial dentate arch; it can be removed from mouth and replaced at will [TPD4 p935].)",
             "Boucher's definition? (Answer: A partial denture that can be readily placed in the mouth and removed by the wearer [TOP p609].)",
-            "Three objectives of an RPD? (Answer: Mastication and speech, esthetics, preservation of remaining teeth and supportive tissues [TPD p875-876].)",
-            "Why acrylic for a child? (Answer: Remaking, relining and repair are easy as the child grows [TPD p876].)",
-            "Three contraindications? (Answer: FPD possible, esthetics with few anterior teeth missing, disabled patient who cannot maintain it [TPD p876].)",
+            "Three objectives of an RPD? (Answer: Mastication and speech, esthetics, preservation of remaining teeth and supportive tissues [TPD4 p935-936].)",
+            "Why acrylic for a child? (Answer: Remaking, relining and repair are easy as the child grows [TPD4 p936].)",
+            "Three contraindications? (Answer: FPD possible, esthetics with few anterior teeth missing, disabled patient who cannot maintain it [TPD4 p936].)",
             "How much bone should lie over the erupting tooth? (Answer: More than 1 mm [TOP p609].)",
             "Who classified RPDs for children by edentulous area? (Answer: Brauer, 1964 [TOP p609].)",
             "Brauer's Class 3? (Answer: Bilateral maxillary posterior [TOP p609].)",
@@ -627,7 +627,7 @@ For longer use, the cast framework and clasps are made in **chrome cobalt** with
             "Main function of clasps? (Answer: Retention [TOP p609].)",
             "Why place an occlusal rest on the first permanent molar? (Answer: To prevent its mesial tipping as the denture settles [TOP p609-610].)",
             "Which metal is used for a long-term framework? (Answer: Chrome cobalt [TOP p609].)",
-            "One serious accident with an RPD? (Answer: Aspiration of the prosthesis [TPD p877].)"
+            "One serious accident with an RPD? (Answer: Aspiration of the prosthesis [TPD4 p936].)"
         ]
     },
 
@@ -643,8 +643,8 @@ For longer use, the cast framework and clasps are made in **chrome cobalt** with
         "key_points": [
             "Indications: induced anodontia from rampant caries, and hereditary ectodermal dysplasia (TOP p608).",
             "Operant conditioning: the child takes the upper tray home to practice (Frank 1989; TOP p606).",
-            "Take the lower impression first; the upper one causes gagging (TOP p606; TPD p878).",
-            "Neuromuscular development completes only by 7 years, so jaw relation is hard to record (TOP p606; TPD p878).",
+            "Take the lower impression first; the upper one causes gagging (TOP p606; TPD4 p938).",
+            "Neuromuscular development completes only by 7 years, so jaw relation is hard to record (TOP p606; TPD4 p938).",
             "Zero degree teeth in a flat plane; set according to age (TOP p606-608).",
             "Recall after 24 hours, then 6 monthly at 2-3 years and 3 monthly at about 5 years (TOP p608)."
         ],
@@ -723,12 +723,12 @@ The denture resembles the deciduous dentition and gives psychological satisfacti
 * **Relieve** the base over erupting teeth after checking radiographs, then **reline**.
 * **Replace** periodically to avoid restricting skeletal growth.
 
-> **[NOTE]** *TPD (p878)*: examine at least once a year; reline every 2 to 4 years; replace every 4 to 6 years."""
+> **[NOTE]** *TPD4 (p937)*: examine at least once a year; reline every 2 to 4 years; replace every 4 to 6 years."""
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
                 "content": """* **Ten steps:** tray, primary impression, lower then upper, primary cast, secondary impression, rims, mounting, selection, setting, delivery *(TOP p606-608)*.
-* **Catch question:** why the lower arch first? The upper causes gagging *(TOP p606; TPD p878)*.
+* **Catch question:** why the lower arch first? The upper causes gagging *(TOP p606; TPD4 p938)*.
 * **Catch question:** smallest upper tray? A mirror head *(TOP p606)*.
 * **Catch question:** which rims in osteopetrosis? Upper only *(TOP p606)*."""
             },
@@ -739,8 +739,8 @@ The denture resembles the deciduous dentition and gives psychological satisfacti
         ],
         "comparisons": [
             {
-                "title": "Follow-up of Children's Dentures: TOP versus TPD",
-                "headers": ["Point", "TOP p608", "TPD p878"],
+                "title": "Follow-up of Children's Dentures: TOP versus TPD4",
+                "headers": ["Point", "TOP p608", "TPD4 p937"],
                 "rows": [
                     ["First recall", "24 hours", "Not stated"],
                     ["Routine recall", "6 months at 2-3 years; 3 months at about 5 years", "At least once a year"],
@@ -756,9 +756,9 @@ The denture resembles the deciduous dentition and gives psychological satisfacti
             "What is operant conditioning here? (Answer: The child practices with the upper stock tray at home under supervision, Frank 1989 [TOP p606].)",
             "Tray for a very small upper jaw? (Answer: Dental mirror head [TOP p606].)",
             "Tray for a very small lower jaw? (Answer: 1.6 mm stainless steel wire in tray form [TOP p606].)",
-            "Which impression is taken first? (Answer: Lower, to avoid gagging [TOP p606; TPD p878].)",
+            "Which impression is taken first? (Answer: Lower, to avoid gagging [TOP p606; TPD4 p938].)",
             "Material if alginate is not tolerated? (Answer: Silicone based material [TOP p606].)",
-            "By what age is neuromuscular development complete? (Answer: 7 years [TOP p606; TPD p878].)",
+            "By what age is neuromuscular development complete? (Answer: 7 years [TOP p606; TPD4 p938].)",
             "Rims for ectodermal dysplasia? (Answer: Soft wax rims [TOP p606].)",
             "Articulator for teenagers? (Answer: Semi-adjustable such as Dentatus ARL [TOP p606].)",
             "Which posterior teeth are used? (Answer: Zero degree teeth in a flat plane [TOP p606].)",
@@ -778,31 +778,31 @@ The denture resembles the deciduous dentition and gives psychological satisfacti
         "category": "Special Child",
         "reading_time": "12 min read",
         "key_points": [
-            "A heterogeneous group of hereditary diseases involving the epidermis and its appendages (TPD p877).",
-            "Freire-Maia-Pinheiro: 154 patterns, 11 subgroups (TPD p877).",
-            "Triad: hypotrichosis, hypodontia or anodontia, hypohidrosis (TPD p877).",
-            "Hypohidrotic: Christ-Siemens-Touraine, Thurman 1848. Hidrotic: Clouston 1929 (TPD p877).",
-            "Yearly check, reline every 2 to 4 years, replace every 4 to 6 years (TPD p878).",
-            "Mandibular dentures fracture at the midline: keep the acrylic thick there (TPD p878).",
-            "Use monoplane occlusion (TPD p879)."
+            "A heterogeneous group of hereditary diseases involving the epidermis and its appendages (TPD4 p937).",
+            "Freire-Maia-Pinheiro: 154 patterns, 11 subgroups (TPD4 p937).",
+            "Triad: hypotrichosis, hypodontia or anodontia, hypohidrosis (TPD4 p937).",
+            "Hypohidrotic: Christ-Siemens-Touraine, Thurman 1848. Hidrotic: Clouston 1929 (TPD4 p937).",
+            "Yearly check, reline every 2 to 4 years, replace every 4 to 6 years (TPD4 p937).",
+            "Mandibular dentures fracture at the midline: keep the acrylic thick there (TPD4 p937-938).",
+            "Use monoplane occlusion (TPD4 p938)."
         ],
         "clinical_pearl": "A child with fine sparse hair, cone shaped incisors and unexplained fevers: ask about sweating. The dentist may be the first to name the syndrome.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definition",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain the dental rehabilitation of a child with ectodermal dysplasia (questionnaire item 6, *TPD Reference, p881*).
+* **Long Essay (15 Marks):** Explain the dental rehabilitation of a child with ectodermal dysplasia (questionnaire item 6, *TPD4 Reference, p941*).
 * **Short Notes (5 Marks each):** (a) Dental features of ectodermal dysplasia; (b) Factors in denture construction for a growing child; (c) Hypohidrotic versus hidrotic type.
 * **Brief Answers (2 Marks each):** (1) Triad; (2) EDA gene; (3) Monoplane occlusion; (4) Clouston syndrome.
 
-### Formal Verbatim Definition *(TPD Reference, p877)*
+### Formal Verbatim Definition *(TPD4 Reference, p937)*
 > The term "ectodermal dysplasias" "indicates a heterogeneous group of hereditary diseases involving the epidermis and its appendages."
 
 It is the most important and commonly encountered condition that causes anodontia and calls for complete dentures in pedodontics."""
             },
             {
                 "title": "2. Classification and Types",
-                "content": """**Freire-Maia-Pinheiro:** 154 patterns in 11 subgroups, classified by the structures involved: hair, teeth, some or all of the sweat glands *(TPD Reference, p877)*.
+                "content": """**Freire-Maia-Pinheiro:** 154 patterns in 11 subgroups, classified by the structures involved: hair, teeth, some or all of the sweat glands *(TPD4 Reference, p937)*.
 
 | | Hypohidrotic-anhidrotic | Hidrotic |
 | :--- | :--- | :--- |
@@ -816,7 +816,7 @@ It is the most important and commonly encountered condition that causes anodonti
             },
             {
                 "title": "3. Etiology and Genetics",
-                "content": """*(TPD Reference, p877)*
+                "content": """*(TPD4 Reference, p937)*
 
 * Printed as unknown, yet linked to mutation of the **EDA** gene (ectodermal dysplasias anhidrotic).
 * **Site:** q12 to q13 of **chromosome X**.
@@ -827,7 +827,7 @@ It is the most important and commonly encountered condition that causes anodonti
             },
             {
                 "title": "4. Clinical Signs and Manifestations",
-                "content": """### Four Clinical Signs *(TPD Reference, p877)*
+                "content": """### Four Clinical Signs *(TPD4 Reference, p937)*
 
 | Term | Meaning |
 | :--- | :--- |
@@ -836,7 +836,7 @@ It is the most important and commonly encountered condition that causes anodonti
 | **Onchondysplasia** | Abnormal nails |
 | **Dyshidrosis** | Abnormal or missing sweat glands |
 
-### Manifestations *(TPD Reference, p877-878)*
+### Manifestations *(TPD4 Reference, p937)*
 
 | Site | Findings |
 | :--- | :--- |
@@ -848,7 +848,7 @@ It is the most important and commonly encountered condition that causes anodonti
 | **Face** | Supraorbital ridges, frontal bossing, saddle nose; pinched nose with hypoplastic alae |
 | **Others** | Diminished resistance to respiratory infections; extramedullary hematopoiesis of cranial dura; nasopharyngeal rhabdomyosarcoma |
 
-### Dental Features *(TPD Reference, p878)*
+### Dental Features *(TPD4 Reference, p937)*
 * Complete or partial anodontia of both dentitions; malformed teeth.
 * **Peg-shaped incisors and canines.**
 * Primary second molar, if present, mostly shows **taurodontism**.
@@ -857,9 +857,9 @@ It is the most important and commonly encountered condition that causes anodonti
             },
             {
                 "title": "5. Denture Rehabilitation: Growth and Strength",
-                "content": """**Team:** pediatric dentistry, orthodontics, prosthodontics, oral-maxillofacial surgery. **Plan depends on** age, pattern of dysplasia and morphology of the ridges *(TPD Reference, p878)*.
+                "content": """**Team:** pediatric dentistry, orthodontics, prosthodontics, oral-maxillofacial surgery. **Plan depends on** age, pattern of dysplasia and morphology of the ridges *(TPD4 Reference, p937)*.
 
-| Factor *(TPD p878)* | Rule |
+| Factor *(TPD4 p937)* | Rule |
 | :--- | :--- |
 | **Examination** | At least once a year during growth |
 | **Reline** | Every **2 to 4 years**; number depends on growth |
@@ -870,7 +870,7 @@ It is the most important and commonly encountered condition that causes anodonti
             },
             {
                 "title": "6. Denture Rehabilitation: Impressions to Teeth",
-                "content": """*(TPD Reference, p878-879)*
+                "content": """*(TPD4 Reference, p938)*
 
 * **Impressions** are hard because of limited mouth opening and developing swallowing.
     * **Mandible before maxilla**, to decrease anxiety and avoid gagging.
@@ -884,11 +884,11 @@ It is the most important and commonly encountered condition that causes anodonti
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Numbers:** 154 patterns, 11 subgroups, 1848, 1929; 1, 2-4, 4-6 and 10 years *(TPD p877-878)*.
-* **Catch question:** which type sweats normally? Hidrotic, Clouston *(TPD p877; meaning is extra)*.
-* **Catch question:** why does the child get fevers? Too few sweat glands *(TPD p878)*.
-* **Catch question:** which primary tooth shows taurodontism? Second molar *(TPD p878)*.
-* **Catch question:** why put an arch wire in a denture? To look like other children *(TPD p879)*."""
+                "content": """* **Numbers:** 154 patterns, 11 subgroups, 1848, 1929; 1, 2-4, 4-6 and 10 years *(TPD4 p937)*.
+* **Catch question:** which type sweats normally? Hidrotic, Clouston *(TPD4 p937; meaning is extra)*.
+* **Catch question:** why does the child get fevers? Too few sweat glands *(TPD4 p937)*.
+* **Catch question:** which primary tooth shows taurodontism? Second molar *(TPD4 p937)*.
+* **Catch question:** why put an arch wire in a denture? To look like other children *(TPD4 p938)*."""
             },
             {
                 "title": "8. Must-Draw Diagram: Face and Denture Timeline",
@@ -897,7 +897,7 @@ It is the most important and commonly encountered condition that causes anodonti
         ],
         "comparisons": [
             {
-                "title": "Hypohidrotic versus Hidrotic Ectodermal Dysplasia (TPD p877)",
+                "title": "Hypohidrotic versus Hidrotic Ectodermal Dysplasia (TPD4 p937)",
                 "headers": ["Feature", "Hypohidrotic-anhidrotic", "Hidrotic"],
                 "rows": [
                     ["Eponym", "Christ-Siemens-Touraine", "Clouston"],
@@ -910,21 +910,21 @@ It is the most important and commonly encountered condition that causes anodonti
         ],
         "must_draw": "Face of a child with hypohidrotic ectodermal dysplasia with labels, peg-shaped incisors and canines, and a timeline of yearly check, reline at 2-4 years and replacement at 4-6 years.",
         "viva_questions": [
-            "Define ectodermal dysplasias. (Answer: A heterogeneous group of hereditary diseases involving the epidermis and its appendages [TPD p877].)",
-            "Triad of the hypohidrotic type? (Answer: Hypotrichosis, hypodontia or anodontia, hypohidrosis [TPD p877].)",
-            "How many patterns and subgroups? (Answer: 154 patterns, 11 subgroups, Freire-Maia-Pinheiro [TPD p877].)",
-            "Eponym of the commonest form? (Answer: Christ-Siemens-Touraine syndrome [TPD p877].)",
-            "Who first described it? (Answer: Thurman, 1848 [TPD p877].)",
-            "Who defined the hidrotic type? (Answer: Clouston, 1929 [TPD p877].)",
-            "Where is the EDA gene? (Answer: Xq12 to q13 [TPD p877].)",
-            "Why does body temperature rise? (Answer: Sweat glands are absent, few or nonfunctioning [TPD p878].)",
-            "Shape of the incisors and canines? (Answer: Peg-shaped [TPD p878].)",
-            "Which tooth shows taurodontism? (Answer: Primary second molar [TPD p878].)",
-            "How often are dentures relined and replaced? (Answer: Relined every 2 to 4 years, replaced every 4 to 6 years [TPD p878].)",
-            "Where does the lower denture fracture, and how is this prevented? (Answer: At the midline; thick acrylic in that region [TPD p878].)",
-            "Why use fast setting, high viscosity alginate? (Answer: To prevent aspiration of the material [TPD p878].)",
-            "Which occlusion is recommended? (Answer: Monoplane, for simplicity and freedom of movement [TPD p879].)",
-            "Why avoid green stick border molding? (Answer: Time, discomfort and risk of thermal injury [TPD p878].)"
+            "Define ectodermal dysplasias. (Answer: A heterogeneous group of hereditary diseases involving the epidermis and its appendages [TPD4 p937].)",
+            "Triad of the hypohidrotic type? (Answer: Hypotrichosis, hypodontia or anodontia, hypohidrosis [TPD4 p937].)",
+            "How many patterns and subgroups? (Answer: 154 patterns, 11 subgroups, Freire-Maia-Pinheiro [TPD4 p937].)",
+            "Eponym of the commonest form? (Answer: Christ-Siemens-Touraine syndrome [TPD4 p937].)",
+            "Who first described it? (Answer: Thurman, 1848 [TPD4 p937].)",
+            "Who defined the hidrotic type? (Answer: Clouston, 1929 [TPD4 p937].)",
+            "Where is the EDA gene? (Answer: Xq12 to q13 [TPD4 p937].)",
+            "Why does body temperature rise? (Answer: Sweat glands are absent, few or nonfunctioning [TPD4 p937].)",
+            "Shape of the incisors and canines? (Answer: Peg-shaped [TPD4 p937].)",
+            "Which tooth shows taurodontism? (Answer: Primary second molar [TPD4 p937].)",
+            "How often are dentures relined and replaced? (Answer: Relined every 2 to 4 years, replaced every 4 to 6 years [TPD4 p937].)",
+            "Where does the lower denture fracture, and how is this prevented? (Answer: At the midline; thick acrylic in that region [TPD4 p937-938].)",
+            "Why use fast setting, high viscosity alginate? (Answer: To prevent aspiration of the material [TPD4 p938].)",
+            "Which occlusion is recommended? (Answer: Monoplane, for simplicity and freedom of movement [TPD4 p938].)",
+            "Why avoid green stick border molding? (Answer: Time, discomfort and risk of thermal injury [TPD4 p938].)"
         ]
     },
 
@@ -938,9 +938,9 @@ It is the most important and commonly encountered condition that causes anodonti
         "category": "Special Child",
         "reading_time": "9 min read",
         "key_points": [
-            "Overdenture covers and rests on remaining teeth, roots and/or implants (TPD p879).",
-            "Abutments usually need intentional endodontics, as the crown is reduced (TPD p879).",
-            "Main rationale: bone and proprioception are preserved (TPD p879; TOP p610, p616).",
+            "Overdenture covers and rests on remaining teeth, roots and/or implants (TPD4 p938).",
+            "Abutments usually need intentional endodontics, as the crown is reduced (TPD4 p938).",
+            "Main rationale: bone and proprioception are preserved (TPD4 p938; TOP p610, p616).",
             "A primary overdenture can be made at 3 years (TOP p610).",
             "Types: immediate, transitional, remote (TOP p616).",
             "Immediate denture: made before, and inserted immediately after, the last teeth are removed (TOP p616)."
@@ -950,12 +950,12 @@ It is the most important and commonly encountered condition that causes anodonti
             {
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (10 Marks):** What is the rationale for use of overdentures in children? (questionnaire item 5, *TPD Reference, p881*).
+* **Long Essay (10 Marks):** What is the rationale for use of overdentures in children? (questionnaire item 5, *TPD4 Reference, p941*).
 * **Short Notes (5 Marks each):** (a) Overdentures and their advantage over complete dentures (item 8, *TOP Reference, p618*); (b) Immediate dentures.
 * **Brief Answers (2 Marks each):** (1) Types of overdentures; (2) Magnets; (3) Overdenture abutment; (4) Age for a primary overdenture.
 
 ### Formal Verbatim Definitions
-> **Overdenture (TPD):** "any removable dental prosthesis that covers and rests on one or more remaining natural teeth, roots of natural teeth and/or implants." *(TPD Reference, p879)*
+> **Overdenture (TPD4):** "any removable dental prosthesis that covers and rests on one or more remaining natural teeth, roots of natural teeth, and/or implants." *(TPD4 Reference, p938)*
 
 > **Overdenture (Boucher, 1982):** "Over denture is a complete or partial removable denture supported by retained roots to provide support, stability, tactile and proprioceptive sensation to reduce ridge resorption." *(TOP Reference, p610)*
 
@@ -963,7 +963,7 @@ It is the most important and commonly encountered condition that causes anodonti
             },
             {
                 "title": "2. Principle, Abutments and Timing",
-                "content": """* Retained roots or teeth are called **abutments** and are treated to receive the overdenture. They usually need **intentional endodontics**, as the crown is reduced *(TPD Reference, p879)*.
+                "content": """* Retained roots or teeth are called **abutments** and are treated to receive the overdenture. They usually need **intentional endodontics**, as the crown is reduced *(TPD4 Reference, p938)*.
 * A **primary overdenture** can be made at **3 years**, as growth of the maxillary arch anterior to the intercanine line is reduced by then *(TOP Reference, p610)*.
 * As the jaw grows posteriorly, the patient **"grows out"** of the denture distally *(TOP p610)*.
 * Keep in mind growth of the **palatal vault from the 5th to the 11th years** *(TOP p610)*.
@@ -981,7 +981,7 @@ It is the most important and commonly encountered condition that causes anodonti
             },
             {
                 "title": "4. Advantages, Disadvantages, Complications",
-                "content": """| Advantages in TPD *(p879)* | Advantages in TOP *(p616)* |
+                "content": """| Advantages in TPD4 *(p938)* | Advantages in TOP *(p616)* |
 | :--- | :--- |
 | Abutments preserve bone and improve proprioception | Superior when few teeth remain: broader distribution of functional and parafunctional forces |
 | Better stability and retention than conventional dentures | Conserves alveolar ridges |
@@ -992,12 +992,12 @@ It is the most important and commonly encountered condition that causes anodonti
 | | Fewer denture adjustments |
 | | Easily modified to complete dentures |
 
-| Disadvantages in TPD *(p879)* | Disadvantages in TOP *(p616)* |
+| Disadvantages in TPD4 *(p938)* | Disadvantages in TOP *(p616)* |
 | :--- | :--- |
 | More clinical sittings, so more cooperation | May be bulkier than a complete denture |
 | More expensive, as abutments need treatment | Increased risk of caries with poor oral hygiene |
 
-**Complications and care** *(TPD p879)*: abutments are prone to decay; compliance is a must; **6 month recall** to check for reline or refit."""
+**Complications and care** *(TPD4 p938)*: abutments are prone to decay; compliance is a must; **6 month recall** to check for reline or refit."""
             },
             {
                 "title": "5. Types of Overdentures",
@@ -1022,8 +1022,8 @@ The source names the types without defining them. In general use (extra): immedi
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** one word for the greatest benefit? Proprioception, with bone preservation *(TPD p879)*.
-* **Catch question:** what kills an overdenture? Caries of the abutments *(TPD p879; TOP p616)*.
+                "content": """* **Catch question:** one word for the greatest benefit? Proprioception, with bone preservation *(TPD4 p938)*.
+* **Catch question:** what kills an overdenture? Caries of the abutments *(TPD4 p938; TOP p616)*.
 * **Catch question:** is an immediate denture final? No, it is relined and later replaced *(TOP p616)*."""
             },
             {
@@ -1033,7 +1033,7 @@ The source names the types without defining them. In general use (extra): immedi
         ],
         "comparisons": [
             {
-                "title": "Overdenture versus Conventional Complete Denture (TPD p879; TOP p616)",
+                "title": "Overdenture versus Conventional Complete Denture (TPD4 p938; TOP p616)",
                 "headers": ["Feature", "Overdenture", "Conventional denture"],
                 "rows": [
                     ["Support", "Abutments and mucosa", "Mucosa only (extra)"],
@@ -1047,17 +1047,17 @@ The source names the types without defining them. In general use (extra): immedi
         ],
         "must_draw": "Section of an overdenture on an endodontically treated domed root with a full ridge, beside a conventional denture on a resorbed ridge.",
         "viva_questions": [
-            "Define overdenture. (Answer: Any removable dental prosthesis that covers and rests on one or more remaining natural teeth, roots of natural teeth and/or implants [TPD p879].)",
-            "What are retained roots under an overdenture called? (Answer: Abutments [TPD p879].)",
-            "Why is endodontic treatment needed? (Answer: The coronal structure is reduced to receive the denture [TPD p879].)",
+            "Define overdenture. (Answer: Any removable dental prosthesis that covers and rests on one or more remaining natural teeth, roots of natural teeth and/or implants [TPD4 p938].)",
+            "What are retained roots under an overdenture called? (Answer: Abutments [TPD4 p938].)",
+            "Why is endodontic treatment needed? (Answer: The coronal structure is reduced to receive the denture [TPD4 p938].)",
             "Earliest age for a primary overdenture? (Answer: 3 years [TOP p610].)",
             "Why 3 years? (Answer: Growth of the maxillary arch anterior to the intercanine line is reduced by then [TOP p610].)",
             "When does the palatal vault grow? (Answer: From the 5th to the 11th years [TOP p610].)",
-            "Rationale for overdentures? (Answer: Preserve bone and proprioception with better support and stability [TPD p879].)",
+            "Rationale for overdentures? (Answer: Preserve bone and proprioception with better support and stability [TPD4 p938].)",
             "Three types? (Answer: Immediate, transitional, remote [TOP p616].)",
             "Three contraindications? (Answer: Another prosthesis gives a better result, poor oral hygiene, psychological factors [TOP p610].)",
-            "Main complication? (Answer: Decay of abutment teeth [TPD p879].)",
-            "Recall interval? (Answer: 6 months [TPD p879].)",
+            "Main complication? (Answer: Decay of abutment teeth [TPD4 p938].)",
+            "Recall interval? (Answer: 6 months [TPD4 p938].)",
             "How are magnets used? (Answer: Fitted into cavities prepared in endodontically treated teeth [TOP p616].)",
             "Define immediate denture. (Answer: Constructed before all remaining teeth are removed and inserted immediately after their removal [TOP p616].)",
             "Why must an immediate denture be relined? (Answer: Bone resorbs after extraction [TOP p616].)"
@@ -1074,9 +1074,9 @@ The source names the types without defining them. In general use (extra): immedi
         "category": "Special Child",
         "reading_time": "11 min read",
         "key_points": [
-            "Obturator: a disc or plate that closes an opening or defect of the maxilla (Chalian 1971; TPD p879).",
-            "From the Latin obturare, to stop up (TPD p879).",
-            "TPD types: feeding, surgical, functional, speech (TPD p880).",
+            "Obturator: a disc or plate that closes an opening or defect of the maxilla (Chalian 1971; TPD4 p939).",
+            "From the Latin obturare, to stop up (TPD4 p939).",
+            "TPD4 types: feeding, surgical, functional, speech (TPD4 p939).",
             "TOP types: feeding, surgical, interim, hollow, metal base, palatal (TOP p616-617).",
             "Cleft obturators in three stages: 0-18 months, 18 months-5 years, 6-10 or 11 years (TOP p617-618).",
             "The infant appliance holds orogastric and orotracheal tubes and spares the nares and palate (TOP p618)."
@@ -1086,22 +1086,22 @@ The source names the types without defining them. In general use (extra): immedi
             {
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe obturators (questionnaire item 7, *TPD Reference, p881*). How is an obturator fabricated for cleft lip-palate patients? (item 9, *TOP Reference, p618*).
+* **Long Essay (15 Marks):** Describe obturators (questionnaire item 7, *TPD4 Reference, p941*). How is an obturator fabricated for cleft lip-palate patients? (item 9, *TOP Reference, p618*).
 * **Short Notes (5 Marks each):** (a) Types of obturators; (b) Prosthetic speech appliances; (c) Intraoral appliance for infants (item 10, *TOP p618*).
 * **Brief Answers (2 Marks each):** (1) Feeding obturator; (2) Speech bulb; (3) Hollow obturator; (4) Obturare.
 
 ### Formal Verbatim Definitions
-> **Obturator (Chalian 1971):** "An obturator is a disc or plate, natural or artificial, which closes an opening or defect of the maxilla as a result of a cleft palate or partial or total removal of maxilla for a tumor mass." *(TPD Reference, p879)*
+> **Obturator (Chalian 1971):** "An obturator is a disk or plate, natural or artificial, which closes an opening or defect of the maxilla as a result of a cleft palate or partial or total removal of maxilla for a tumor mass." *(TPD4 Reference, p939)*
 
 > **Obturator (Boucher 1982):** "Obturator is prosthesis used to close a congenital or acquired opening in the palate." *(TOP Reference, p616)*
 
-> **Speech obturator:** "A temporary or interim prosthesis used to close a defect in the hard and/or soft palate to replace tissue lost due to developmental or surgical alterations which is necessary for the production of intelligible speech." *(TPD Reference, p880)*
+> **Speech obturator:** "A temporary or interim prosthesis used to close a defect in the hard and/or soft palate to replace tissue lost due to developmental or surgical alterations, which is necessary for the production of intelligible speech." *(TPD4 Reference, p939)*
 
-**History:** "Ambioise" (as printed) was one of the first to close a palatal defect by artificial means, "as early as 1500" *(TOP p616)*. This is Ambroise Pare (extra); Chapter 71 dates Pare's obturators to 1561 *(TPD p849)*."""
+**History:** "Ambioise" (as printed) was one of the first to close a palatal defect by artificial means, "as early as 1500" *(TOP p616)*. This is Ambroise Pare (extra); Chapter 71 dates Pare's obturators to 1561 *(TPD4 p911)*."""
             },
             {
                 "title": "2. Indications",
-                "content": """| TPD *(p879-880)* | TOP *(p616)* |
+                "content": """| TPD4 *(p939)* | TOP *(p616)* |
 | :--- | :--- |
 | Framework over which the surgeon may shape tissues | Congenital oral defects, e.g. cleft lip and palate |
 | Temporary prosthesis during surgical correction | Acquired defects of maxillary carcinomas |
@@ -1112,7 +1112,7 @@ The source names the types without defining them. In general use (extra): immedi
             },
             {
                 "title": "3. Uses and Advantages",
-                "content": """### Uses *(TPD Reference, p880)*
+                "content": """### Uses *(TPD4 Reference, p939)*
 1. Feeding.
 2. Keeps the wound or defect clean; may enhance healing of traumatic or postsurgical defects.
 3. Helps reshape and reconstruct the palatal contour and/or soft palate.
@@ -1128,7 +1128,7 @@ Restores mastication, deglutition and speech; restores esthetics; improves psych
             },
             {
                 "title": "4. Types of Obturator",
-                "content": """| Type | TPD *(p880)* | TOP *(p616-617)* |
+                "content": """| Type | TPD4 *(p939)* | TOP *(p616-617)* |
 | :--- | :--- | :--- |
 | **Feeding** | Covers maxillary defects in newborns; aids feeding and suckling | For the newborn or infant with congenital maxillary defects |
 | **Surgical** | After surgery: wound healing, holds dressings, pressure on split thickness grafts | Immediately after surgery: feeding and wound healing |
@@ -1189,7 +1189,7 @@ The Pedodontist provides it to help the Neonatologist."""
         ],
         "comparisons": [
             {
-                "title": "Surgical versus Interim versus Metal Base Obturator (TPD p880; TOP p616)",
+                "title": "Surgical versus Interim versus Metal Base Obturator (TPD4 p939; TOP p616)",
                 "headers": ["Feature", "Surgical", "Interim", "Metal base"],
                 "rows": [
                     ["Time", "Immediately after surgery", "During healing", "After complete healing and growth"],
@@ -1200,12 +1200,12 @@ The Pedodontist provides it to help the Neonatologist."""
         ],
         "must_draw": "Sagittal section showing a dental obturator over a hard palate defect and a speech bulb at the velopharynx, with the three stages of cleft obturators by age.",
         "viva_questions": [
-            "Define obturator, Chalian 1971. (Answer: A disc or plate, natural or artificial, which closes an opening or defect of the maxilla as a result of a cleft palate or partial or total removal of maxilla for a tumor mass [TPD p879].)",
-            "Origin of the word? (Answer: Latin obturare, to stop up [TPD p879].)",
-            "Four types in TPD? (Answer: Feeding, surgical, functional, speech [TPD p880].)",
-            "What is a feeding obturator for? (Answer: Covers maxillary defects in newborns to aid feeding and suckling [TPD p880].)",
-            "How does an obturator save a skin graft? (Answer: Pressure adapts the graft to the wound and prevents hematoma [TPD p880].)",
-            "Other names of the speech obturator? (Answer: Speech aid prosthesis, nasopharyngeal obturator, speech bulb [TPD p880].)",
+            "Define obturator, Chalian 1971. (Answer: A disc or plate, natural or artificial, which closes an opening or defect of the maxilla as a result of a cleft palate or partial or total removal of maxilla for a tumor mass [TPD4 p939].)",
+            "Origin of the word? (Answer: Latin obturare, to stop up [TPD4 p939].)",
+            "Four types in TPD4? (Answer: Feeding, surgical, functional, speech [TPD4 p939].)",
+            "What is a feeding obturator for? (Answer: Covers maxillary defects in newborns to aid feeding and suckling [TPD4 p939].)",
+            "How does an obturator save a skin graft? (Answer: Pressure adapts the graft to the wound and prevents hematoma [TPD4 p939].)",
+            "Other names of the speech obturator? (Answer: Speech aid prosthesis, nasopharyngeal obturator, speech bulb [TPD4 p939].)",
             "Why is an obturator made hollow? (Answer: To reduce bulk and improve retention and stability [TOP p616].)",
             "When is a metal base obturator placed? (Answer: After complete healing and growth completion [TOP p616].)",
             "Which obturator for a soft palate defect? (Answer: Speech bulb type [TOP p617].)",
@@ -1227,39 +1227,39 @@ The Pedodontist provides it to help the Neonatologist."""
         "category": "Special Child",
         "reading_time": "8 min read",
         "key_points": [
-            "Reconstruction by nonliving substitutes of missing or defective regions of maxilla, mandible and face (TPD p880).",
-            "Five objectives: esthetics, function, tissue protection, healing, psychologic therapy (TPD p880).",
-            "Facial types: nasal, orbital, ocular, auricular, midfacial, somato, implant craniofacial (TPD p880).",
-            "Oral types: obturator, mandibular resection, cleft palate, palatal augmentation, speech aid, trismus appliance (TPD p881).",
-            "Tycho Brahe wore a nose of silver and gold in the 16th century (TPD p880).",
-            "Main advantage: little or no surgery. Main drawback: daily fastening to the skin (TPD p881)."
+            "Reconstruction by nonliving substitutes of missing or defective regions of maxilla, mandible and face (TPD4 p940).",
+            "Five objectives: esthetics, function, tissue protection, healing, psychologic therapy (TPD4 p940).",
+            "Facial types: nasal, orbital, ocular, auricular, midfacial, somato, implant craniofacial (TPD4 p940).",
+            "Oral types: obturator, mandibular resection, cleft palate, palatal augmentation, speech aid, trismus appliance (TPD4 p940).",
+            "Tycho Brahe wore a nose of silver and gold in the 16th century (TPD4 p940).",
+            "Main advantage: little or no surgery. Main drawback: daily fastening to the skin (TPD4 p940)."
         ],
         "clinical_pearl": "Orbital and ocular are not the same. Ocular replaces the eyeball only; orbital replaces the contents of the socket and the structures around it.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definition",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (10 Marks):** Classify the various types of maxillofacial prosthesis (questionnaire item 8, *TPD Reference, p881*).
+* **Long Essay (10 Marks):** Classify the various types of maxillofacial prosthesis (questionnaire item 8, *TPD4 Reference, p941*).
 * **Short Notes (5 Marks each):** (a) Objectives of maxillofacial prosthetics; (b) History; (c) Advantages and disadvantages.
 * **Brief Answers (2 Marks each):** (1) Somato prosthesis; (2) Trismus appliance; (3) Palatal augmentation prosthesis; (4) Ocular versus orbital prosthesis.
 
-### Formal Verbatim Definition *(TPD Reference, p880)*
-> "Maxillofacial prosthetics is the art and science of anatomic, functional or cosmetic reconstruction by means of nonliving substitutes of those regions in the maxilla, mandible and face that are missing or defective because of surgical intervention, trauma, pathology or development or congenital malformation."
+### Formal Verbatim Definition *(TPD4 Reference, p940)*
+> "Maxillofacial prosthetics is the art and science of anatomic, functional, or cosmetic reconstruction by means of nonliving substitutes of those regions in the maxilla, mandible, and face that are missing or defective because of surgical intervention, trauma, pathology, or development or congenital malformation."
 
-**Need:** surgery has advanced, but plastic surgery alone cannot satisfactorily repair every facial defect, so demand for these devices has grown *(TPD p880)*."""
+**Need:** surgery has advanced, but plastic surgery alone cannot satisfactorily repair every facial defect, so demand for these devices has grown *(TPD4 p940)*."""
             },
             {
                 "title": "2. History",
-                "content": """| Time *(TPD p880)* | Event |
+                "content": """| Time *(TPD4 p940)* | Event |
 | :--- | :--- |
 | **Ancient Egypt** | Artificial eyes, ears and nose found on mummies |
 | **Ancient China** | Facial restorations with waxes and resins |
-| **16th century** | **Tycho Brahe** (printed "Tycho-Brache"), Danish astronomer, lost his nose in a duel and wore one of silver and gold |
+| **16th century** | **Tycho Brahe** (the 3rd edition printed "Tycho-Brache", TPD p880), Danish astronomer, lost his nose in a duel and wore one of silver and gold |
 | **1832** | London Medical Gazette: the "Gunner with silver mask", a French soldier with a serious face injury |"""
             },
             {
                 "title": "3. Objectives",
-                "content": """*(TPD Reference, p880)*
+                "content": """*(TPD4 Reference, p940)*
 
 1. Restoration of esthetics or cosmetic appearance.
 2. Restoration of function.
@@ -1269,7 +1269,7 @@ The Pedodontist provides it to help the Neonatologist."""
             },
             {
                 "title": "4. Types: Facial and Body Prostheses",
-                "content": """| Prosthesis *(TPD p880)* | What it replaces |
+                "content": """| Prosthesis *(TPD4 p940)* | What it replaces |
 | :--- | :--- |
 | **Nasal** | Missing nose; removable |
 | **Orbital** | Contents and surrounding structures of the eye socket; removable |
@@ -1281,7 +1281,7 @@ The Pedodontist provides it to help the Neonatologist."""
             },
             {
                 "title": "5. Types: Oral Prostheses",
-                "content": """| Prosthesis *(TPD p881)* | Purpose |
+                "content": """| Prosthesis *(TPD4 p940)* | Purpose |
 | :--- | :--- |
 | **Obturators for hard and soft palate defects** | Replace a missing portion of the hard or soft palate |
 | **Mandibular resection** | Replaces a missing portion of the jaw and teeth |
@@ -1294,7 +1294,7 @@ The division into facial and oral groups is an arrangement for study (extra); th
             },
             {
                 "title": "6. Advantages and Disadvantages",
-                "content": """| Advantages *(TPD p881)* | Disadvantages *(TPD p881)* |
+                "content": """| Advantages *(TPD4 p940)* | Disadvantages *(TPD4 p940)* |
 | :--- | :--- |
 | Little or no surgery | Must be fastened to the skin and removed every day |
 | Less time away from home and job | Occasional need to construct a new prosthesis |
@@ -1302,9 +1302,9 @@ The division into facial and oral groups is an arrangement for study (extra); th
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** the only permanently implanted type in the list? Implant craniofacial, the skull plate *(TPD p880)*.
-* **Catch question:** tongue partly removed, speech poor: which prosthesis? Palatal augmentation *(TPD p881)*.
-* **Catch question:** cleft palate or neurologic impairment: which needs the speech aid prosthesis? In this list, neurologic impairment *(TPD p881)*; the speech obturator closes a palatal defect *(TPD p880)*."""
+                "content": """* **Catch question:** the only permanently implanted type in the list? Implant craniofacial, the skull plate *(TPD4 p940)*.
+* **Catch question:** tongue partly removed, speech poor: which prosthesis? Palatal augmentation *(TPD4 p940)*.
+* **Catch question:** cleft palate or neurologic impairment: which needs the speech aid prosthesis? In this list, neurologic impairment *(TPD4 p940)*; the speech obturator closes a palatal defect *(TPD4 p939)*."""
             },
             {
                 "title": "8. Must-Draw Diagram: Map of Prostheses",
@@ -1313,7 +1313,7 @@ The division into facial and oral groups is an arrangement for study (extra); th
         ],
         "comparisons": [
             {
-                "title": "Orbital versus Ocular Prosthesis (TPD p880)",
+                "title": "Orbital versus Ocular Prosthesis (TPD4 p940)",
                 "headers": ["Feature", "Orbital", "Ocular"],
                 "rows": [
                     ["Replaces", "Contents and surrounding structures of the eye socket", "Missing or damaged eyeball"],
@@ -1324,20 +1324,20 @@ The division into facial and oral groups is an arrangement for study (extra); th
         ],
         "must_draw": "Face showing the sites of ocular, orbital, nasal, auricular, midfacial and skull prostheses, with a list of the oral types.",
         "viva_questions": [
-            "Define maxillofacial prosthetics. (Answer: Art and science of anatomic, functional or cosmetic reconstruction by nonliving substitutes of regions in the maxilla, mandible and face that are missing or defective [TPD p880].)",
-            "Name four causes in the definition. (Answer: Surgical intervention, trauma, pathology, developmental or congenital malformation [TPD p880].)",
-            "Five objectives? (Answer: Esthetics, function, protection of tissues, healing effect, psychologic therapy [TPD p880].)",
-            "Who wore a silver and gold nose? (Answer: Tycho Brahe, 16th century [TPD p880].)",
-            "What was the Gunner with silver mask? (Answer: A French soldier with a severe facial injury, London Medical Gazette, 1832 [TPD p880].)",
-            "Orbital prosthesis? (Answer: Replaces the contents and surrounding structures of the eye socket [TPD p880].)",
-            "Ocular prosthesis? (Answer: Replaces a missing or damaged eyeball [TPD p880].)",
-            "Somato prosthesis? (Answer: Replaces external body parts such as fingers and breasts [TPD p880].)",
-            "Another name for implant craniofacial prosthesis? (Answer: Skull plate [TPD p880].)",
-            "Midfacial prosthesis may include what? (Answer: Upper jaw, lip, nose and orbit [TPD p880].)",
-            "Use of a palatal augmentation prosthesis? (Answer: For a partially removed tongue or lower jaw when the tongue cannot be lifted [TPD p881].)",
-            "What does a trismus appliance do? (Answer: Assists in increasing mouth opening [TPD p881].)",
-            "Three advantages? (Answer: Little or no surgery, less time away from home and job, more natural look [TPD p881].)",
-            "Two disadvantages? (Answer: Daily fastening and removal; occasional need for a new prosthesis [TPD p881].)"
+            "Define maxillofacial prosthetics. (Answer: Art and science of anatomic, functional or cosmetic reconstruction by nonliving substitutes of regions in the maxilla, mandible and face that are missing or defective [TPD4 p940].)",
+            "Name four causes in the definition. (Answer: Surgical intervention, trauma, pathology, developmental or congenital malformation [TPD4 p940].)",
+            "Five objectives? (Answer: Esthetics, function, protection of tissues, healing effect, psychologic therapy [TPD4 p940].)",
+            "Who wore a silver and gold nose? (Answer: Tycho Brahe, 16th century [TPD4 p940].)",
+            "What was the Gunner with silver mask? (Answer: A French soldier with a severe facial injury, London Medical Gazette, 1832 [TPD4 p940].)",
+            "Orbital prosthesis? (Answer: Replaces the contents and surrounding structures of the eye socket [TPD4 p940].)",
+            "Ocular prosthesis? (Answer: Replaces a missing or damaged eyeball [TPD4 p940].)",
+            "Somato prosthesis? (Answer: Replaces external body parts such as fingers and breasts [TPD4 p940].)",
+            "Another name for implant craniofacial prosthesis? (Answer: Skull plate [TPD4 p940].)",
+            "Midfacial prosthesis may include what? (Answer: Upper jaw, lip, nose and orbit [TPD4 p940].)",
+            "Use of a palatal augmentation prosthesis? (Answer: For a partially removed tongue or lower jaw when the tongue cannot be lifted [TPD4 p940].)",
+            "What does a trismus appliance do? (Answer: Assists in increasing mouth opening [TPD4 p940].)",
+            "Three advantages? (Answer: Little or no surgery, less time away from home and job, more natural look [TPD4 p940].)",
+            "Two disadvantages? (Answer: Daily fastening and removal; occasional need for a new prosthesis [TPD4 p940].)"
         ]
     }
 ]
