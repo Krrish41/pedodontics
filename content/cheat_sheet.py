@@ -41,7 +41,7 @@ CHAPTERS = [
             "Plaque control: WHO 1978; two-tone, Block 1975, old blue and new red; SLS 1.2%; NaF 0.24% = 1100 ppm; Addis 1780, DuPont 1938, Woog 1954; head 15, 19, 22, 25 mm; scrub then Bass (45 degrees); Jenkins: brush before meals; Parmly 1819, 18 inches; chlorhexidine 0.12-0.2%, 5 h saliva, 12 h surfaces (TPD p296-315).",
             "Disabled child: same goals, modified means; hygienist leads, checklist monitors; 5 support levels; 5 positions; grasp: velcro, closure: thick grip, manipulation: Superbrush or powered, reach: long handle; chlorhexidine by spray or swab; fluoride gel by brush, trays usually contraindicated (TPD p317-321).",
             "Infant and parent: microbes 6-8 h after birth; first visit within 6 months of first tooth; Nowak 1995 guidance, 1997 first visit; gum pads first week, 2 x 2 inch gauze, twice a day; bottle dilution 1/3, 2/3, water; recall 3 months high risk, 6 months low; paste once, twice, thrice by age; injuries 12-30 months (TOP p217-230).",
-            "Sealants: Simonsen 1978; Nagano V 34, IK 26, I 19, U 14, inverted Y 7%; Buonocore 1955, Bowen 1965, Nuva-Seal 1971; 37% acid, 30 s primary, 20 s permanent, wash 30, dry 15, re-etch 10; ages 3-4, 6-7, 11-13 (TPD p280-289; TOP p242).",
+            "Sealants: Simonsen 1978; Nagano V 34, IK 26, I 19, U 14, inverted Y 7%; Buonocore 1955, Bowen 1965, Nuva-Seal 1971; 37% acid, 30 s primary, 20 s permanent, wash 30, dry 15, re-etch 10; ages 3-4, 6-7, 11-13 (TPD4 p311-319; TOP p242).",
             "Fluorides: 1 ppm; ppm = 0.34/E; school 4.5 times; NaF 2% x 4, SnF2 8% yearly, APF 1.23% twice a year; Duraphat 22,600 ppm; supplements 0.25, 0.50, 1.00 mg; safe 8-16, toxic 16-32, lethal 32-64 mg/kg; act at 5 and 15 mg/kg; Dean 0-4, TF 0-9; Nalgonda 1974 (TPD p331-343).",
             "Operative dentistry: Black 1924, Simon VI, Finn, Mount and Hume 1998 (3 x 4); enamel 1 mm; Class I 0.5 mm into dentin, total 1.5-2.0; isthmus 1/2 (TPD4) or 1/3 (TOP); 1.6 mm to horn, Rodda 1 mm; pulp 46 and 55 C, 2 mm dentin; Barnum 1864; dam 0.15-0.35 mm; air abrasion 27 or 50 micrometres, 100 psi (TPD4 p575-590; TOP p280-298).",
             "Materials: high copper above 12%, creep 0.05-0.09%, condense in 4 min, mercury 50 micrograms per cubic metre; composite Bowen 1962, etch 37%, 20-30 micrometres, 400-500 nm, 1-2 mm layers; Ca(OH)2 pH 12.5-12.8, Hermann; GIC Wilson and Kent 1969, 1.5:1 and 3:1, 10% polyacrylic 10 s, 10 ppm fluoride; zirconomer, the white amalgam (TPD4 p592-607; TOP p299-313).",
@@ -161,9 +161,9 @@ CHAPTERS = [
             "Amino acids of Carisolv? (Answer: Glutamic acid, leucine, lysine [TPD4 p565].)",
             "End point with Carisolv? (Answer: Gel no longer cloudy, surface hard [TPD4 p568].)",
             "Source of papain? (Answer: Carica papaya latex [TPD4 p569].)",
-            "Who introduced acid etching? (Answer: Buonocore, 1955 [TPD p281].)",
-            "Etching time, primary and permanent? (Answer: 30 and 20 seconds [TPD p287].)",
-            "Most caries-prone fissure? (Answer: Inverted Y [TPD p294].)",
+            "Who introduced acid etching? (Answer: Buonocore, 1955 [TPD4 p312].)",
+            "Etching time, primary and permanent? (Answer: 30 and 20 seconds [TPD4 p318].)",
+            "Most caries-prone fissure? (Answer: Inverted Y [TPD4 p324].)",
             "What is the choking off effect? (Answer: The first CaF2 layer blocks further fluoride uptake [TPD p334].)",
             "Fluoride level in school water? (Answer: 4.5 times normal [TPD p332].)",
             "Lethal dose of fluoride? (Answer: 32 to 64 mg/kg [TPD p339].)",
@@ -518,19 +518,19 @@ CHAPTERS = [
                 "title": "17. Master Matrix: Pit and Fissure Sealants (Chapter 26)",
                 "content": """| Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **Sealant** | Simonsen 1978 | Micromechanically bonded protective layer | TPD p280 |
+| **Sealant** | Simonsen 1978 | Micromechanically bonded protective layer | TPD4 p311 |
 | **Fissure types** | Nagano 1961; TOP: 1960, four types | V, U, I, IK, inverted Y | 34, 14, 19, 26, 7 percent |
 | **Acid etching** | Buonocore 1955 | Now 37 percent phosphoric acid | TOP: 85 percent, 30 s |
 | **BIS-GMA** | Bowen 1965 | Base resin of most sealants | - |
 | **Nuva-Seal** | LD Caulk 1971 | First commercial sealant, UV light | - |
-| **Generations** | TPD p282-284 | UV, self, visible, fluoride releasing | - |
+| **Generations** | TPD4 p313-314 | UV, self, visible, fluoride releasing | - |
 | **Requisites** | Brauer 1978 | Viscosity, working time, cure, adhesion, wear | Ratings 53, 62, 75% |
 | **Case selection** | Simonsen 1983 | Seal Group 2 | 3-4, 6-7, 11-13 years (TOP p242) |
 | **Etch times** | IADR 1991 | Primary, permanent | 30 s, 20 s; wash 30; dry 15 |
 | **Etched zones** | Silverstone | Etched, qualitative, quantitative porous | 10, 20, 20 microns |
 | **Retention** | Simonsen | 15 years, single application | 27.6% complete, 35% partial |
 | **Cost** | Simonsen 1987 | Restoring unsealed surfaces | 1.64 times in 10 years |
-| **Estrogenicity** | Olea 1996 | BPA; no concrete evidence | TPD p290 |
+| **Estrogenicity** | Olea 1996 | BPA; no concrete evidence | TPD4 p320 |
 | **Guideline** | AAPD/ADA 2016 | Seal sound and noncavitated molars | 76 percent less caries |"""
             },
             {

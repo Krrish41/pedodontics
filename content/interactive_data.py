@@ -4063,26 +4063,26 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch26_morphology_fissure_caries_history": {
-        "title": "Fissure Type Explorer (TPD p281-282; TOP p241)",
+        "title": "Fissure Type Explorer (TPD4 p312; TOP p241)",
         "types": [
             {"name": "V Type", "badge": "34 Percent", "hemodynamics": "Non-invasive", "summary": "Wide at the top, narrowing toward the bottom; self-cleansing."},
             {"name": "U Type", "badge": "14 Percent", "hemodynamics": "Non-invasive", "summary": "Almost the same width from top to bottom; self-cleansing."},
             {"name": "I Type", "badge": "19 Percent", "hemodynamics": "Invasive", "summary": "Extremely narrow slit; caries susceptible."},
             {"name": "IK Type", "badge": "26 Percent", "hemodynamics": "Invasive (K, TOP)", "summary": "Extremely narrow slit with a larger space at the bottom."},
-            {"name": "Inverted Y", "badge": "7 Percent", "hemodynamics": "Most Caries-Prone", "summary": "Slit that divides at the base (TPD p282, p294)."}
+            {"name": "Inverted Y", "badge": "7 Percent", "hemodynamics": "Most Caries-Prone", "summary": "Slit that divides at the base (TPD4 p312, p324)."}
         ]
     },
     "prev_ch26_types_properties_products": {
-        "title": "Sealant Generation Explorer (TPD p282-284)",
+        "title": "Sealant Generation Explorer (TPD4 p313-314)",
         "types": [
             {"name": "First Generation", "badge": "Ultraviolet Light", "hemodynamics": "Nuva-lite", "summary": "Excessive absorption and incomplete polymerization at depth."},
             {"name": "Second Generation", "badge": "Self Cure", "hemodynamics": "Concise White", "summary": "Accelerator catalyst system."},
             {"name": "Third Generation", "badge": "Visible Blue Light", "hemodynamics": "Helioseal", "summary": "Polymerized on demand by blue light."},
-            {"name": "Fourth Generation", "badge": "Fluoride Releasing", "hemodynamics": "Seal right", "summary": "Release peaks by 24 hours, then falls sharply (TPD p291)."}
+            {"name": "Fourth Generation", "badge": "Fluoride Releasing", "hemodynamics": "Seal right", "summary": "Release peaks by 24 hours, then falls sharply (TPD4 p321)."}
         ]
     },
     "prev_ch26_case_selection_sealant_cycle": {
-        "title": "Treatment Alternative Explorer (TPD p285)",
+        "title": "Treatment Alternative Explorer (TPD4 p315)",
         "types": [
             {"name": "Observe", "badge": "Self-Cleansing", "hemodynamics": "6-Month Recall", "summary": "Well coalesced, shallow fissures with no explorer wedging."},
             {"name": "Seal", "badge": "Stained or Wedging", "hemodynamics": "Isolation Needed", "summary": "No interproximal caries; if isolation fails, seal within 1 to 3 months."},
@@ -4091,7 +4091,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch26_acid_etching_technique": {
-        "title": "Etch Pattern Explorer (TPD p287)",
+        "title": "Etch Pattern Explorer (TPD4 p318)",
         "types": [
             {"name": "Type 1", "badge": "Centers Hollowed", "hemodynamics": "Silverstone 1975", "summary": "Prism centers lost, peripheries relatively intact."},
             {"name": "Type 2", "badge": "Peripheries Damaged", "hemodynamics": "Silverstone 1975", "summary": "Prism cores project towards the original surface."},
@@ -6782,14 +6782,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Frosted White Enamel",
         "clue": "A first permanent molar under rubber dam was rinsed for 30 seconds and dried for 15. The occlusal surface now looks frosted white.",
         "diagnosis": "Correctly etched enamel, ready for bonding agent and sealant.",
-        "viva_pearl": "Etch 30 s primary, 20 s permanent; if saliva touches it, re-etch 10 s (TPD p287-288)."
+        "viva_pearl": "Etch 30 s primary, 20 s permanent; if saliva touches it, re-etch 10 s (TPD4 p318)."
     },
     {
         "id": "spot_ch26_glow",
         "title": "A Molar That Glows Under a Pen Light",
         "clue": "At recall a UV pen light makes the fissures of a molar glow blue/white, showing the margins of the material.",
         "diagnosis": "Fluorescing pit and fissure sealant (Delton Seal-N-Glo).",
-        "viva_pearl": "Verifies margins at placement and retention at recall (TPD p291)."
+        "viva_pearl": "Verifies margins at placement and retention at recall (TPD4 p321)."
     },
     {
         "id": "spot_ch43_carisolv",
@@ -9141,7 +9141,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_filled_unfilled_sealant",
-        "title": "Unfilled versus Filled Sealant (TPD p284, p289)",
+        "title": "Unfilled versus Filled Sealant (TPD4 p314, p319)",
         "table": [
             ["Flow", "Unfilled: better", "Filled: less"],
             ["Wear", "Unfilled: abrades rapidly", "Filled: resists wear"],
@@ -9150,7 +9150,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_etch_primary_permanent",
-        "title": "Etching Primary versus Permanent Teeth (TPD p287)",
+        "title": "Etching Primary versus Permanent Teeth (TPD4 p318)",
         "table": [
             ["Etch", "Primary: 30 seconds", "Permanent: 20 seconds"],
             ["Wash", "Primary: 30 seconds", "Permanent: 30 seconds"],

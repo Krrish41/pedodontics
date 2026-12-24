@@ -2106,7 +2106,7 @@ def _svg_ch43_papain():
 
 
 def _svg_ch26_fissures():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="FISSURE TYPES (NAGANO 1961) AND FISSURE CARIES (TPD p281-282)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="FISSURE TYPES (NAGANO 1961) AND FISSURE CARIES (TPD4 p312)")]
     d = [("V", "34%", "M-30 0 L0 56 L30 0", "Wide top, narrow", "bottom", "#34d399"),
          ("U", "14%", "M-17 0 V34 Q-17 56 0 56 Q17 56 17 34 V0", "Same width top", "to bottom", "#34d399"),
          ("I", "19%", "M-4 0 V62 H4 V0", "Extremely", "narrow slit", "#fbbf24"),
@@ -2142,7 +2142,7 @@ def _svg_ch26_fissures():
 
 
 def _svg_ch26_types():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CLASSIFICATION OF PIT AND FISSURE SEALANTS (TPD p282-284)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="CLASSIFICATION OF PIT AND FISSURE SEALANTS (TPD4 p313-314)")]
     p.append(_box(300, 48, 220, 34, "#f43f5e", [("SEALANTS", "#fecdd3", True)], 13))
     d = [("MONOMER", ["MMA, TEGDM", "BPD, Bis-GMA", "ESPE monomer", "PMU"], "#38bdf8"), ("GENERATION", ["1. UV light", "2. Self cure", "3. Visible light", "4. Fluoride releasing"], "#a78bfa"),
          ("FILLER", ["Unfilled: flows,", "abrades", "Filled: resists wear,", "adjust occlusion"], "#fbbf24"), ("COLOR", ["Clear: Helioseal", "Opaque: Delton", "Colored: Clinpro", "(pink on setting)"], "#f472b6"), ("CURING", ["Auto-", "polymerizing", "Light cure"], "#34d399")]
@@ -2152,11 +2152,11 @@ def _svg_ch26_types():
         p.append(_arrow(x + 74, 98, x + 74, 114))
         p.append(_panel(x, 116, 148, 130, t, col))
         p.append(_lines(x + 74, 166, l, 12, 21, anchor="middle"))
-    p.append(_panel(18, 262, 392, 192, "RATING AGAINST THE IDEAL (TPD p284)", "#fbbf24"))
+    p.append(_panel(18, 262, 392, 192, "RATING AGAINST THE IDEAL (TPD4 p315)", "#fbbf24"))
     for i, (n, v, col) in enumerate([("Ideal", 100, "#34d399"), ("Light cured, filled", 75, "#38bdf8"), ("Light cured, unfilled", 62, "#a78bfa"), ("Self cured", 53, "#fb923c")]):
         y = 304 + i * 36
         p.append(f'<text x="34" y="{y + 15}" fill="#e2e8f0" font-size="12">{n}</text><rect x="164" y="{y}" width="{v * 1.9:.0f}" height="20" rx="4" fill="{col}"/><text x="{170 + v * 1.9:.0f}" y="{y + 15}" fill="#f8fafc" font-size="12" font-weight="700">{v}%</text>')
-    p.append(_panel(426, 262, 376, 192, "CURRENT PRODUCTS (TPD p290-292)", "#34d399"))
+    p.append(_panel(426, 262, 376, 192, "CURRENT PRODUCTS (TPD4 p321-322)", "#34d399"))
     for i, (a, b) in enumerate([("Fluoride", "Seal-Rite, FluoroShield, Conceal F"), ("Fluorescing", "Delton Seal-N-Glo, UV pen"), ("Moist bonding", "Embrace WetBond, 12 microns"), ("With ACP", "Aegis, acts at pH 5.9"), ("BPA-free", "UltraSeal XT hydro")]):
         y = 314 + i * 29
         p.append(f'<text x="440" y="{y}" fill="#6ee7b7" font-size="12" font-weight="700">{a}</text><text x="540" y="{y}" fill="#e2e8f0" font-size="12">{b}</text>')
@@ -2188,7 +2188,7 @@ def _svg_ch26_selection():
 
 
 def _svg_ch26_etching():
-    p = [_SVG_OPEN.format(w=820, h=510), _TITLE.format(x=410, t="ACID ETCHING AND SEALANT PLACEMENT (TPD p285-289)")]
+    p = [_SVG_OPEN.format(w=820, h=510), _TITLE.format(x=410, t="ACID ETCHING AND SEALANT PLACEMENT (TPD4 p316-319)")]
     p.append(_panel(20, 48, 390, 262, "ETCHED ENAMEL AND RESIN TAGS", "#38bdf8"))
     p.append('<rect x="40" y="84" width="200" height="40" fill="#60a5fa"/><text x="140" y="109" fill="#0b1329" font-size="13" font-weight="700" text-anchor="middle">Sealant</text>')
     p.append('<rect x="40" y="124" width="200" height="166" fill="#e2e8f0"/>')
@@ -2226,7 +2226,7 @@ def _svg_ch26_etching():
 
 
 def _svg_ch26_retention():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="COMPLETE SEALANT RETENTION OVER TIME (TPD p289)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="COMPLETE SEALANT RETENTION OVER TIME (TPD4 p320)")]
     p.append(_panel(20, 48, 500, 372, "COMPLETE RETENTION, PERCENT OF SEALANTS", "#38bdf8"))
     p.append('<path d="M56 90 V376 H506" stroke="#94a3b8" stroke-width="2" fill="none"/>')
     for i, (y, v) in enumerate([(1, 92), (2, 85), (3, 71), (5, 67), (7, 66), (10, 53), (20, 28)]):
@@ -2239,7 +2239,7 @@ def _svg_ch26_retention():
         p.append(f'<text x="552" y="{y}" fill="#e2e8f0" font-size="12.5">{n}</text><rect x="552" y="{y + 8}" width="{v * 2.5:.0f}" height="22" rx="4" fill="{col}"/><text x="{560 + v * 2.5:.0f}" y="{y + 24}" fill="#f8fafc" font-size="13" font-weight="700">{v}%</text>')
     p.append('<text x="668" y="234" fill="#94a3b8" font-size="11.5" text-anchor="middle">Simonsen, permanent molars</text>')
     p.append(_panel(536, 262, 264, 158, "NUMBERS TO QUOTE", "#fbbf24"))
-    p.append(_lines(668, 310, ["Cost if unsealed: 1.64 times in 10 years", "(TPD p290)", "Fissure caries: 76% less than unsealed", "at 2-3 years (AAPD p5)"], 11.5, 26, anchor="middle"))
+    p.append(_lines(668, 310, ["Cost if unsealed: 1.64 times in 10 years", "(TPD4 p320)", "Fissure caries: 76% less than unsealed", "at 2-3 years (AAPD p5)"], 11.5, 26, anchor="middle"))
     p.append('</svg>')
     return "".join(p)
 
@@ -14536,28 +14536,28 @@ FLASHCARDS = {
         {"q": "Which gum gave the highest plaque pH?", "a": "Urea (TOP p275)."}
     ],
     "prev_ch26_morphology_fissure_caries_history": [
-        {"q": "Define a fissure.", "a": "Deep clefts between adjoining cusps (TPD p280)."},
-        {"q": "Commonest fissure type?", "a": "V type, 34 percent (TPD p281)."},
-        {"q": "First commercial sealant?", "a": "Nuva-Seal, 1971 (TPD p281)."}
+        {"q": "Define a fissure.", "a": "Deep clefts between adjoining cusps (TPD4 p311)."},
+        {"q": "Commonest fissure type?", "a": "V type, 34 percent (TPD4 p312)."},
+        {"q": "First commercial sealant?", "a": "Nuva-Seal, 1971 (TPD4 p312)."}
     ],
     "prev_ch26_types_properties_products": [
-        {"q": "Four generations?", "a": "UV light, self cure, visible light, fluoride releasing (TPD p282-284)."},
-        {"q": "Who gave the requisites of a sealant?", "a": "Brauer, 1978 (TPD p284)."},
-        {"q": "pH at which ACP is released?", "a": "5.9 (TPD p292)."}
+        {"q": "Four generations?", "a": "UV light, self cure, visible light, fluoride releasing (TPD4 p313-314)."},
+        {"q": "Who gave the requisites of a sealant?", "a": "Brauer, 1978 (TPD4 p314)."},
+        {"q": "pH at which ACP is released?", "a": "5.9 (TPD4 p322)."}
     ],
     "prev_ch26_case_selection_sealant_cycle": [
         {"q": "Age for sealing first permanent molars?", "a": "6-7 years (TOP p242)."},
         {"q": "Which Simonsen group is sealed?", "a": "Group 2, moderate risk (TOP p242)."},
-        {"q": "Longest recall for a high-risk child?", "a": "12 months (TPD p285)."}
+        {"q": "Longest recall for a high-risk child?", "a": "12 months (TPD4 p316)."}
     ],
     "prev_ch26_acid_etching_technique": [
-        {"q": "Etching time?", "a": "Primary 30 s, permanent 20 s (TPD p287)."},
-        {"q": "Depth of the three etched zones?", "a": "10, 20 and 20 microns (TPD p287)."},
-        {"q": "Saliva touches etched enamel?", "a": "Re-etch for 10 seconds (TPD p288)."}
+        {"q": "Etching time?", "a": "Primary 30 s, permanent 20 s (TPD4 p318)."},
+        {"q": "Depth of the three etched zones?", "a": "10, 20 and 20 microns (TPD4 p318)."},
+        {"q": "Saliva touches etched enamel?", "a": "Re-etch for 10 seconds (TPD4 p318)."}
     ],
     "prev_ch26_retention_cost_safety_evidence": [
-        {"q": "Complete retention at 15 years?", "a": "27.6 percent (TPD p289)."},
-        {"q": "Cost ratio of unsealed to sealed?", "a": "1.64 over 10 years (TPD p290)."},
+        {"q": "Complete retention at 15 years?", "a": "27.6 percent (TPD4 p319)."},
+        {"q": "Cost ratio of unsealed to sealed?", "a": "1.64 over 10 years (TPD4 p320)."},
         {"q": "Reduction in occlusal caries?", "a": "76 percent at 2-3 years (AAPD Guideline p5)."}
     ],
     "caries_ch43_principle_caridex": [
