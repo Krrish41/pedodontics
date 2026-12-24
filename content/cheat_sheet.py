@@ -1132,14 +1132,14 @@ CHAPTERS = [
                 "title": "49. Master Matrix: Prenatal and Postnatal Head and Face (Chapter 12)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Periods** | Ovum 7 days; embryo to 8 weeks; fetus | TPD p110-111 |
-| **Somite period** | 21 to 31 days; organs form; open to insults | TPD p112 |
+| **Periods** | Ovum 7 days; embryo to 8 weeks; fetus | TPD4 p148-150 |
+| **Somite period** | 21 to 31 days; organs form; open to insults | TPD4 p151 |
 | **Dental lamina, tooth buds** | 24 to 25 days; 6th week | TOP p49-50 |
-| **Upper lip** | Maxillary at the sides, frontonasal in the middle | TPD p115 |
-| **Palate** | Primary 6th week; secondary 8th week; shelves meet by 8.5 weeks | TPD p117; TOP p49 |
-| **Tongue** | Front: lingual swellings and tuberculum impar; back: copula | TPD p117 |
-| **Maxilla** | Primary and secondary displacement, sutures, remodelling | TPD p117-118 |
-| **Mandible** | Lateral to Meckel's cartilage, 7th week; ramus + behind, - in front | TPD p116, p118 |
+| **Upper lip** | Maxillary at the sides, frontonasal in the middle | TPD4 p153 |
+| **Palate** | Primary 6th week; secondary 8th week; shelves meet by 8.5 weeks | TPD4 p154-155; TOP p49 |
+| **Tongue** | Front: lingual swellings and tuberculum impar; back: copula | TPD4 p154 |
+| **Maxilla** | Primary and secondary displacement, sutures, remodelling | TPD4 p155-156 |
+| **Mandible** | Lateral to Meckel's cartilage, 7th week; ramus + behind, - in front | TPD4 p154, p157 |
 | **Angle** | 135 to 100 degrees | TOP p80 |
 | **Mandibular foramen** | Below, at, then 7 mm above the occlusal plane | TOP p60 |
 | **Order of growth** | Width, length, height | TOP p80 |

@@ -2,7 +2,7 @@
 """
 Pedodontics Pro - Section 3: Growth and Development
 Chapter 12: Prenatal and Postnatal Development of Head and Face
-Sources: TPD Reference Ch 12 (PDF p110-120) merged with TOP Reference 2.1 (PDF p43-51),
+Sources: TPD4 Reference Ch 12 (PDF p148-158), read in full, merged with TOP Reference 2.1 (PDF p43-51),
 2.2 Pedologic Anatomy (PDF p52-66; gum pads are in Chapter 16) and the jaw growth part of 2.3
 (PDF p76-80).
 
@@ -23,10 +23,10 @@ CHAPTERS = [
         "category": "Growth and Development",
         "reading_time": "12 min read",
         "key_points": [
-            "Prenatal growth is 5000 times the postnatal growth (TPD Reference, p110).",
-            "Three periods: ovum (first week), embryo (to the eighth week), fetus (TPD p110-111).",
-            "Embryo: presomite 8 to 21 days, somite 21 to 31, postsomite 32 to 56 (TPD p112-113).",
-            "Fertilization takes place in the ampulla of the uterine tube (TPD p111).",
+            "Prenatal growth is 5000 times the postnatal growth (TPD4 Reference, p148).",
+            "Three periods: ovum (first week), embryo (to the eighth week), fetus (TPD4 p148-150).",
+            "Embryo: presomite 8 to 21 days, somite 21 to 31, postsomite 32 to 56 (TPD4 p150-151).",
+            "Fertilization takes place in the ampulla of the uterine tube (TPD4 p149).",
             "Prenatal life is 40 weeks; the fetus is considered viable after 28 weeks (TOP Reference, p44).",
             "Dental lamina forms at 24 to 25 days (TOP p50); tooth buds of primary teeth at 6 weeks (TOP p49).",
             "The second trimester is relatively safe for dental treatment of the mother (TOP p49)."
@@ -40,27 +40,27 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Period of ovum; (b) Somite period; (c) Trimesters and dental treatment; (d) Fetal growth changes by month.
 * **Brief Answers (2 Marks each):** (1) Morula; (2) Blastocyst; (3) Prechordal plate; (4) Quickening; (5) Vernix caseosa.
 
-*The chapter's own questionnaire (TPD Reference, p120) asks for the prenatal growth of the face, the postnatal growth of maxilla and of mandible, and the development of the palate.*"""
+*The chapter's own questionnaire (TPD4 Reference, p158) asks for the prenatal growth of the face, the postnatal growth of maxilla and of mandible, and the development of the palate.*"""
             },
             {
                 "title": "2. Periods and Definitions",
-                "content": """Growth has a prenatal and a postnatal period; the prenatal is the more dynamic, with growth **5000 times** that of the postnatal era *(TPD Reference, p110)*.
+                "content": """Growth has a prenatal and a postnatal period; the prenatal is the more dynamic, with growth **5000 times** that of the postnatal era *(TPD4 Reference, p148)*.
 
 | Period | Time | Note |
 | :--- | :--- | :--- |
-| **Ovum** (preimplantation) | First seven days | The ovum cleaves and attaches to the intrauterine wall *(TPD p110)* |
-| **Embryo** | End of first week till the eighth week | Presomite, somite and postsomite *(TPD p111)* |
+| **Ovum** (preimplantation) | First seven days | The ovum cleaves and attaches to the intrauterine wall *(TPD4 p148)* |
+| **Embryo** | End of first week till the eighth week | Presomite, somite and postsomite *(TPD4 p150)* |
 | **Fetus** | After the embryo; from the 9th week *(TOP Reference, p49)* | Rapid proliferation and differentiation |
 
-> **Spermatogenesis:** "It is the process of forming of spermatozoa in the walls of seminiferous tubules of testes" *(TPD p110)*
+> **Spermatogenesis:** "It is the process of forming of spermatozoa in the walls of seminiferous tubules of testes" *(TPD4 p148)*
 
-> **Oogenesis:** "Process of formation of ovum by cells called oogonia" *(TPD p110)*
+> **Oogenesis:** "Process of formation of ovum by cells called oogonia" *(TPD4 p148)*
 
-> **Fertilization:** "It is the process in which male and female gamete fuse to form a zygote and fertilization takes place in ampulla of uterine tube" *(TPD p111)*"""
+> **Fertilization:** "It is the process in which male and female gamete fuse to form a zygote and fertilization takes place in ampulla of uterine tube" *(TPD4 p149)*"""
             },
             {
                 "title": "3. Period of Ovum: Events",
-                "content": """*(TPD Reference, p110-111)*
+                "content": """*(TPD4 Reference, p148-150)*
 
 1. **Spermatogenesis.**
 2. **Oogenesis.**
@@ -72,11 +72,11 @@ CHAPTERS = [
 
 **TOP** *(TOP Reference, p44-45)*: fertilization within **24 hours** of ovulation; cleavage after **30 hours**; morula at 72 hours; implantation by **3 to 5 days**.
 
-**Difference:** implantation is at the end of the first week in TPD and by 3 to 5 days in TOP."""
+**Difference:** implantation is at the end of the first week in TPD4 and by 3 to 5 days in TOP."""
             },
             {
                 "title": "4. Period of Embryo in Three Stages",
-                "content": """| Stage | Days | Events (TPD Reference, p112-113) |
+                "content": """| Stage | Days | Events (TPD4 Reference, p150-151) |
 | :--- | :--- | :--- |
 | **Presomite** | 8 to 21 | Trophoblast and embryoblast; embryoblast gives epiblast and hypoblast, a two layered germ disc (8 days); disc of ectoderm and endoderm (2 weeks); axis established; **prechordal plate** at the head end, which organizes the head; **primitive streak** forms the mesoderm (3 weeks) |
 | **Somite** | 21 to 31 | Ectoderm at the head end forms the **neural plate**; major organs and tissues differentiate, so the embryo is **susceptible to environmental influences** |
@@ -184,7 +184,7 @@ CHAPTERS = [
                 "title": "10. High-Yield Viva Pearls & Rapid Review",
                 "content": """* **Catch question:** first system to function? **Cardiovascular** *(TOP p44)*.
 * **Catch question:** why is the 7th week critical for clefts? The blood supply of the face changes from the **internal to the external carotid** artery *(TOP p49)*.
-* **Catch question:** which stage is most open to teratogens? The **somite** period, when organs differentiate *(TPD p112)*.
+* **Catch question:** which stage is most open to teratogens? The **somite** period, when organs differentiate *(TPD4 p151)*.
 * **Cranium to face:** 40:1 at 6 weeks, 8:1 near birth *(TOP p49, p51)*."""
             },
             {
@@ -194,7 +194,7 @@ CHAPTERS = [
         ],
         "comparisons": [
             {
-                "title": "Ovum, Embryo and Fetus (TPD p110-113; TOP p44-51)",
+                "title": "Ovum, Embryo and Fetus (TPD4 p148-151; TOP p44-51)",
                 "headers": ["Feature", "Ovum", "Embryo", "Fetus"],
                 "rows": [
                     ["Time", "First 7 days", "End of week 1 to week 8", "Week 9 to birth"],
@@ -206,14 +206,14 @@ CHAPTERS = [
         ],
         "must_draw": "Forty week time line with periods, trimesters, dental lamina, tooth buds, palate fusion and first calcification.",
         "viva_questions": [
-            "How much more is prenatal growth than postnatal? (Answer: 5000 times [TPD p110].)",
-            "Name the three prenatal periods. (Answer: Ovum, embryo, fetus [TPD p110].)",
-            "Where does fertilization occur? (Answer: Ampulla of the uterine tube [TPD p111].)",
-            "What does the inner cell mass form? (Answer: The embryo proper [TPD p111].)",
-            "What does the outer cell mass form? (Answer: It contributes to the placenta [TPD p111].)",
-            "What is the somite period? (Answer: 21 to 31 days [TPD p112].)",
-            "What does the primitive streak form? (Answer: Mesoderm [TPD p112].)",
-            "Which plate organizes the head? (Answer: Prechordal plate [TPD p112].)",
+            "How much more is prenatal growth than postnatal? (Answer: 5000 times [TPD4 p148].)",
+            "Name the three prenatal periods. (Answer: Ovum, embryo, fetus [TPD4 p148].)",
+            "Where does fertilization occur? (Answer: Ampulla of the uterine tube [TPD4 p149].)",
+            "What does the inner cell mass form? (Answer: The embryo proper [TPD4 p149].)",
+            "What does the outer cell mass form? (Answer: It contributes to the placenta [TPD4 p149].)",
+            "What is the somite period? (Answer: 21 to 31 days [TPD4 p151].)",
+            "What does the primitive streak form? (Answer: Mesoderm [TPD4 p150].)",
+            "Which plate organizes the head? (Answer: Prechordal plate [TPD4 p150].)",
             "When does the dental lamina form? (Answer: 24 to 25 days [TOP p50].)",
             "When do primary tooth buds develop? (Answer: 6th week [TOP p49].)",
             "When does the face become human like? (Answer: 50 to 56 days [TOP p50].)",
@@ -229,14 +229,14 @@ CHAPTERS = [
         "category": "Growth and Development",
         "reading_time": "8 min read",
         "key_points": [
-            "The face forms around the stomatodeum from the frontonasal, maxillary and mandibular processes (TPD Reference, p113).",
-            "Nasal placodes sink to form nasal pits with medial and lateral nasal processes (TPD p113).",
-            "Upper lip: lateral part from the maxillary process, median part from the frontonasal process (TPD p115).",
-            "Primary palate: medial nasal and frontonasal processes; secondary palate: palatal shelves of the maxillary process (TPD p117).",
-            "Shelves are first directed downwards beside the tongue and fuse by about 8.5 weeks (TPD p117).",
-            "Anterior two-thirds of tongue: two lingual swellings and tuberculum impar; posterior third: cranial hypobranchial eminence (TPD p117)."
+            "The face forms around the stomatodeum from the frontonasal, maxillary and mandibular processes (TPD4 Reference, p152).",
+            "Nasal placodes sink to form nasal pits with medial and lateral nasal processes (TPD4 p152).",
+            "Upper lip: lateral part from the maxillary process, median part from the frontonasal process (TPD4 p153).",
+            "Primary palate: medial nasal and frontonasal processes; secondary palate: palatal shelves of the maxillary process (TPD4 p154).",
+            "Shelves are first directed downwards beside the tongue and fuse by about 8.5 weeks (TPD4 p154-155).",
+            "Anterior two-thirds of tongue: two lingual swellings and tuberculum impar; posterior third: cranial hypobranchial eminence (TPD4 p154)."
         ],
-        "clinical_pearl": "Maxillary and medial nasal swellings fuse as the upper lip at 43 to 49 days (TOP p50) and the shelves meet by 8.5 weeks (TPD p117). Extra, not in the source: failure at the first gives cleft lip, at the second cleft palate.",
+        "clinical_pearl": "Maxillary and medial nasal swellings fuse as the upper lip at 43 to 49 days (TOP p50) and the shelves meet by 8.5 weeks (TPD4 p155). Extra, not in the source: failure at the first gives cleft lip, at the second cleft palate.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
@@ -247,7 +247,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Processes of the Face",
-                "content": """*(TPD Reference, p113)*
+                "content": """*(TPD4 Reference, p152)*
 
 * After the head fold forms, the **developing brain** and the **pericardium** make two swellings on the ventral aspect of the embryo, separated by the **stomatodeum**.
 * Mesoderm over the forebrain proliferates and overlaps the stomatodeum to form the **frontonasal process**.
@@ -255,16 +255,16 @@ CHAPTERS = [
 
 | Process | Gives |
 | :--- | :--- |
-| **Frontonasal** | Median part of upper lip; nose; with the medial nasal process, primary palate *(TPD p115, p117)* |
-| **Medial and lateral nasal** | Borders of the nasal pits; fuse with the maxillary process *(TPD p113)* |
-| **Maxillary** | Lateral part of upper lip; maxilla; palatal shelves *(TPD p115, p117)* |
-| **Mandibular** | Lower jaw and lower lip *(TPD p115)* |
+| **Frontonasal** | Median part of upper lip; nose; with the medial nasal process, primary palate *(TPD4 p153, p154)* |
+| **Medial and lateral nasal** | Borders of the nasal pits; fuse with the maxillary process *(TPD4 p152)* |
+| **Maxillary** | Lateral part of upper lip; maxilla; palatal shelves *(TPD4 p153, p154)* |
+| **Mandibular** | Lower jaw and lower lip *(TPD4 p153)* |
 
 **Dated stages** *(Fig. 2.6, TOP Reference, p48)*: 24th day stomodeum, branchial arches and heart prominence; 28th day lens and nasal placodes; 31st day nasal pit and nasolacrimal groove; 35th day medial and lateral nasal prominences; 48th day medial nasal prominences merge with each other and with the lateral prominences; 14 weeks the intermaxillary segment forms the **philtrum**."""
             },
             {
                 "title": "3. Development of the Nose",
-                "content": """*(TPD Reference, p113 and p115)*
+                "content": """*(TPD4 Reference, p152; Fig. 12.19, p153)*
 
 1. Bilateral ectodermal thickenings over the frontonasal process: **nasal placodes**.
 2. The placodes sink: **nasal pits**, with raised edges, the **medial and lateral nasal processes**.
@@ -274,14 +274,14 @@ CHAPTERS = [
             },
             {
                 "title": "4. Lips, Cheeks and Eyes",
-                "content": """* **Lower lip and jaw:** mandibular processes of both sides fuse in the midline *(TPD Reference, p115)*.
-* **Upper lip:** lateral part from the **maxillary process**, median part from the **frontonasal process** *(TPD p115)*. TOP names the partner more exactly: maxillary swellings fuse with **medial nasal** swellings, 43 to 49 days *(TOP Reference, p50)*.
-* **Cheeks:** the stomatodeum, now the mouth, is very broad at first; progressive fusion of the maxillary and mandibular processes narrows it and forms the cheeks *(TPD p115)*.
-* **Eyes:** the **lens placode**, an ectodermal thickening on the ventrolateral side of the forebrain, sinks from the surface. The eyes first look **laterally**, between the maxillary and lateral nasal processes, and come forward as the frontonasal process narrows *(TPD p115)*."""
+                "content": """* **Lower lip and jaw:** mandibular processes of both sides fuse in the midline *(TPD4 Reference, p153)*.
+* **Upper lip:** lateral part from the **maxillary process**, median part from the **frontonasal process** *(TPD4 p153)*. TOP names the partner more exactly: maxillary swellings fuse with **medial nasal** swellings, 43 to 49 days *(TOP Reference, p50)*.
+* **Cheeks:** the stomatodeum, now the mouth, is very broad at first; progressive fusion of the maxillary and mandibular processes narrows it and forms the cheeks *(TPD4 p153)*.
+* **Eyes:** the **lens placode**, an ectodermal thickening on the ventrolateral side of the forebrain, sinks from the surface. The eyes first look **laterally**, between the maxillary and lateral nasal processes, and come forward as the frontonasal process narrows *(TPD4 p153)*."""
             },
             {
                 "title": "5. Development of the Tongue",
-                "content": """*(TPD Reference, p116-117)*
+                "content": """*(TPD4 Reference, p154)*
 
 * Two **lingual swellings** from the medial part of the mandibular arch, separated by the median **tuberculum impar**.
 * Epithelium of the tuberculum impar grows down as the **thyroglossal duct**, marked by the **foramen cecum**.
@@ -294,7 +294,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Development of the Palate",
-                "content": """*(TPD Reference, p117)*
+                "content": """*(TPD4 Reference, p154)*
 
 1. At first the oronasal cavity is bounded in front by the **primary palate** and filled mainly by the **tongue**.
 2. **Primary palate:** from the **medial nasal and frontonasal** processes. TOP dates it to the **6th week** *(TOP Reference, p49)*.
@@ -310,10 +310,10 @@ CHAPTERS = [
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** what stands between the shelves at first? The **tongue** *(TPD p117)*.
-* **Catch question:** where does palatal fusion start? The **central** region *(TPD p117)*.
-* **Catch question:** what does the foramen cecum mark? The origin of the **thyroglossal duct** *(TPD p116)*.
-* **Catch question:** which process forms both the lateral upper lip and the palatal shelves? The **maxillary process** *(TPD p115, p117)*."""
+                "content": """* **Catch question:** what stands between the shelves at first? The **tongue** *(TPD4 p154)*.
+* **Catch question:** where does palatal fusion start? The **central** region *(TPD4 p155)*.
+* **Catch question:** what does the foramen cecum mark? The origin of the **thyroglossal duct** *(TPD4 p154)*.
+* **Catch question:** which process forms both the lateral upper lip and the palatal shelves? The **maxillary process** *(TPD4 p153, p154)*."""
             },
             {
                 "title": "8. Must-Draw Diagram: Facial Processes and Palatal Shelves",
@@ -322,7 +322,7 @@ CHAPTERS = [
         ],
         "comparisons": [
             {
-                "title": "Primary versus Secondary Palate (TPD p117; TOP p49)",
+                "title": "Primary versus Secondary Palate (TPD4 p154-155; TOP p49)",
                 "headers": ["Feature", "Primary palate", "Secondary palate"],
                 "rows": [
                     ["Origin", "Medial nasal and frontonasal processes", "Maxillary palatal shelves"],
@@ -331,7 +331,7 @@ CHAPTERS = [
                 ]
             },
             {
-                "title": "Anterior versus Posterior Tongue (TPD p117)",
+                "title": "Anterior versus Posterior Tongue (TPD4 p154)",
                 "headers": ["Feature", "Anterior two-thirds", "Posterior one-third"],
                 "rows": [
                     ["Source", "Lingual swellings and tuberculum impar", "Cranial hypobranchial eminence"],
@@ -341,19 +341,19 @@ CHAPTERS = [
         ],
         "must_draw": "Embryonic face with its processes, and two coronal views of the palatal shelves before and after the tongue descends.",
         "viva_questions": [
-            "What separates the brain and pericardial swellings? (Answer: The stomatodeum [TPD p113].)",
-            "How is the frontonasal process formed? (Answer: Mesoderm over the forebrain proliferates and overlaps the stomatodeum [TPD p113].)",
-            "From which arch does the maxillary process arise? (Answer: Mandibular, the first arch [TPD p113].)",
-            "What are nasal placodes? (Answer: Bilateral ectodermal thickenings over the frontonasal process [TPD p113].)",
-            "What forms the median part of the upper lip? (Answer: Frontonasal process [TPD p115].)",
-            "What forms the lateral part of the upper lip? (Answer: Maxillary process [TPD p115].)",
-            "How are cheeks formed? (Answer: Fusion of maxillary and mandibular processes narrows the mouth [TPD p115].)",
-            "Where do the eyes first face? (Answer: Laterally [TPD p115].)",
-            "What forms the anterior two-thirds of the tongue? (Answer: Two lingual swellings and tuberculum impar [TPD p117].)",
-            "What is the copula? (Answer: Cranial part of the hypobranchial eminence [TPD p117].)",
-            "What forms the primary palate? (Answer: Medial nasal and frontonasal processes [TPD p117].)",
-            "When does secondary palate formation start? (Answer: 8th week [TPD p117].)",
-            "By when do the shelves approximate? (Answer: 8.5 weeks [TPD p117].)"
+            "What separates the brain and pericardial swellings? (Answer: The stomatodeum [TPD4 p151].)",
+            "How is the frontonasal process formed? (Answer: Mesoderm over the forebrain proliferates and overlaps the stomatodeum [TPD4 p152].)",
+            "From which arch does the maxillary process arise? (Answer: Mandibular, the first arch [TPD4 p152].)",
+            "What are nasal placodes? (Answer: Bilateral ectodermal thickenings over the frontonasal process [TPD4 p152].)",
+            "What forms the median part of the upper lip? (Answer: Frontonasal process [TPD4 p153].)",
+            "What forms the lateral part of the upper lip? (Answer: Maxillary process [TPD4 p153].)",
+            "How are cheeks formed? (Answer: Fusion of maxillary and mandibular processes narrows the mouth [TPD4 p153].)",
+            "Where do the eyes first face? (Answer: Laterally [TPD4 p153].)",
+            "What forms the anterior two-thirds of the tongue? (Answer: Two lingual swellings and tuberculum impar [TPD4 p154].)",
+            "What is the copula? (Answer: Cranial part of the hypobranchial eminence [TPD4 p154].)",
+            "What forms the primary palate? (Answer: Medial nasal and frontonasal processes [TPD4 p154].)",
+            "When does secondary palate formation start? (Answer: 8th week [TPD4 p154].)",
+            "By when do the shelves approximate? (Answer: 8.5 weeks [TPD4 p155].)"
         ]
     },
     {
@@ -363,14 +363,14 @@ CHAPTERS = [
         "category": "Growth and Development",
         "reading_time": "8 min read",
         "key_points": [
-            "The maxilla ossifies in the mesenchyme of the maxillary process of the first arch (TPD Reference, p115).",
+            "The maxilla ossifies in the mesenchyme of the maxillary process of the first arch (TPD4 Reference, p153).",
             "It develops in membranous tissue at the end of the sixth fetal week (TOP Reference, p59).",
-            "Postnatal growth: primary and secondary displacement, sutures and surface remodelling (TPD p117).",
-            "Primary displacement: tuberosity growth carries the maxilla anteriorly (TPD p118).",
-            "Secondary displacement: the growing cranial base pushes it downward and forward (TPD p118).",
+            "Postnatal growth: primary and secondary displacement, sutures and surface remodelling (TPD4 p155).",
+            "Primary displacement: tuberosity growth carries the maxilla anteriorly (TPD4 p155).",
+            "Secondary displacement: the growing cranial base pushes it downward and forward (TPD4 p155).",
             "Height: sutures and alveolar process; width: median suture; length: tuberosity (TOP p76-78)."
         ],
-        "clinical_pearl": "Bone added at the tuberosity makes room for the third molar (TPD p118), so posterior arch length still increases while the anterior surface resorbs (TOP p78).",
+        "clinical_pearl": "Bone added at the tuberosity makes room for the third molar (TPD4 p156), so posterior arch length still increases while the anterior surface resorbs (TOP p78).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
@@ -381,7 +381,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Prenatal Development",
-                "content": """*(TPD Reference, p115)*
+                "content": """*(TPD4 Reference, p153)*
 
 * Center of ossification in the **mesenchyme of the maxillary process** of the first arch.
 * Bone spreads **posteriorly** below the orbit toward the zygoma and **anteriorly** toward the incisor region.
@@ -394,16 +394,16 @@ CHAPTERS = [
                 "title": "3. Mechanisms of Postnatal Growth",
                 "content": """| Mechanism | What happens | Source |
 | :--- | :--- | :--- |
-| **Primary displacement** | Growth in the maxillary **tuberosity**, posteriorly, makes the maxilla move **anteriorly** | TPD Reference, p118 |
-| **Secondary displacement** | The growing **cranial base** presses on the nasomaxillary complex and displaces it **downward and forward** | TPD p118 |
-| **Growth at sutures** | Downward and forward displacement; frontomaxillary, frontonasal, zygomaticotemporal, zygomaticomaxillary and pterygopalatine sutures | TPD p118 |
-| **Surface remodelling** | Selective deposition and resorption | TPD p118 |
+| **Primary displacement** | Growth in the maxillary **tuberosity**, posteriorly, makes the maxilla move **anteriorly** | TPD4 Reference, p155 |
+| **Secondary displacement** | The growing **cranial base** presses on the nasomaxillary complex and displaces it **downward and forward** | TPD4 p155 |
+| **Growth at sutures** | Downward and forward displacement; frontomaxillary, frontonasal, zygomaticotemporal, zygomaticomaxillary and pterygopalatine sutures | TPD4 p156 |
+| **Surface remodelling** | Selective deposition and resorption | TPD4 p156 |
 
 **TOP** *(TOP Reference, p76 and p78)*: the mechanisms are the **sutures, nasal septum, periosteal and endosteal surfaces and alveolar processes**. Two interrelated events: a **shift in position** and an **enlargement** of the complex. Its position depends on growth at the **spheno-occipital and sphenoethmoidal synchondroses**. The face grows by several movements away from each other, so it is incorrect to assume that growth is only forward and downward."""
             },
             {
                 "title": "4. Remodelling, Surface by Surface",
-                "content": """*(TPD Reference, p118)*
+                "content": """*(TPD4 Reference, p156)*
 
 | Site | Change | Purpose |
 | :--- | :--- | :--- |
@@ -445,8 +445,8 @@ Growth takes place in a **posterior** direction while the whole bone is repositi
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** the tuberosity grows backward, so why does the maxilla go forward? It pushes against the structures behind: **primary displacement** *(TPD p118)*.
-* **Catch question:** which displacement is caused by the cranial base? **Secondary** *(TPD p118)*.
+                "content": """* **Catch question:** the tuberosity grows backward, so why does the maxilla go forward? It pushes against the structures behind: **primary displacement** *(TPD4 p155)*.
+* **Catch question:** which displacement is caused by the cranial base? **Secondary** *(TPD4 p155)*.
 * **Catch question:** most important site for maxillary width? The **median suture** *(TOP p78)*.
 * **Catch question:** which side of the palate resorbs? The **nasal** side *(TOP p79)*."""
             },
@@ -457,7 +457,7 @@ Growth takes place in a **posterior** direction while the whole bone is repositi
         ],
         "comparisons": [
             {
-                "title": "Primary versus Secondary Displacement (TPD p118)",
+                "title": "Primary versus Secondary Displacement (TPD4 p155)",
                 "headers": ["Feature", "Primary", "Secondary"],
                 "rows": [
                     ["Caused by", "Growth of the bone itself, at the tuberosity", "Growth of the cranial base"],
@@ -467,15 +467,15 @@ Growth takes place in a **posterior** direction while the whole bone is repositi
         ],
         "must_draw": "Side view of the maxilla with deposition and resorption signs and a downward and forward displacement arrow.",
         "viva_questions": [
-            "Where does the maxilla ossify? (Answer: In mesenchyme of the maxillary process of the first arch [TPD p115].)",
+            "Where does the maxilla ossify? (Answer: In mesenchyme of the maxillary process of the first arch [TPD4 p153].)",
             "When does the maxilla develop? (Answer: End of the sixth fetal week [TOP p59].)",
-            "Name a secondary cartilage of the maxilla. (Answer: Malar cartilage [TPD p115].)",
-            "Name the mechanisms of postnatal maxillary growth. (Answer: Primary and secondary displacement, sutures, remodelling [TPD p117].)",
-            "What is primary displacement? (Answer: Tuberosity growth moving the maxilla anteriorly [TPD p118].)",
-            "What is secondary displacement? (Answer: Downward and forward movement by the growing cranial base [TPD p118].)",
-            "Name four craniomaxillary sutures. (Answer: Frontomaxillary, zygomaticomaxillary, zygomaticotemporal, pterygopalatine [TPD p118].)",
-            "Why does the lateral wall of the nose resorb? (Answer: To enlarge the nasal cavity [TPD p118].)",
-            "How does the zygomatic bone remodel? (Answer: Resorption in front, deposition behind [TPD p118].)",
+            "Name a secondary cartilage of the maxilla. (Answer: Malar cartilage [TPD4 p153].)",
+            "Name the mechanisms of postnatal maxillary growth. (Answer: Primary and secondary displacement, sutures, remodelling [TPD4 p155].)",
+            "What is primary displacement? (Answer: Tuberosity growth moving the maxilla anteriorly [TPD4 p155].)",
+            "What is secondary displacement? (Answer: Downward and forward movement by the growing cranial base [TPD4 p155].)",
+            "Name four craniomaxillary sutures. (Answer: Frontomaxillary, zygomaticomaxillary, zygomaticotemporal, pterygopalatine [TPD4 p156].)",
+            "Why does the lateral wall of the nose resorb? (Answer: To enlarge the nasal cavity [TPD4 p156].)",
+            "How does the zygomatic bone remodel? (Answer: Resorption in front, deposition behind [TPD4 p156].)",
             "How does maxillary length increase? (Answer: Apposition at the tuberosity and sutural growth toward the palatine bone, after the second year [TOP p78].)",
             "Which diameter is greatest in the adult maxilla? (Answer: Vertical [TOP p79].)",
             "What is the maxillary sinus at birth? (Answer: A mere furrow on the lateral wall of the nasal cavity [TOP p78].)",
@@ -489,10 +489,10 @@ Growth takes place in a **posterior** direction while the whole bone is repositi
         "category": "Growth and Development",
         "reading_time": "10 min read",
         "key_points": [
-            "Develops in relation to Meckel's cartilage, the cartilage of the first arch (TPD Reference, p115).",
-            "Intramembranous ossification begins in the 7th week along the lateral aspect of Meckel's cartilage (TPD p116).",
-            "The condylar cartilage appears in the 5th week, ossifies at about 14 weeks and fuses with the ramus (TPD p116).",
-            "Ramus: deposition behind, resorption in front (TPD p118-119).",
+            "Develops in relation to Meckel's cartilage, the cartilage of the first arch (TPD4 Reference, p153).",
+            "Intramembranous ossification begins in the 7th week along the lateral aspect of Meckel's cartilage (TPD4 p154).",
+            "The condylar cartilage appears in the 5th week, ossifies at about 14 weeks and fuses with the ramus (TPD4 p154).",
+            "Ramus: deposition behind, resorption in front (TPD4 p156).",
             "Mandibular angle: about 135 degrees in the newborn, about 100 in the adult (TOP Reference, p80).",
             "Mandibular foramen: below the occlusal plane in the very young child, 7 mm above in the adult (TOP p60)."
         ],
@@ -507,7 +507,7 @@ Growth takes place in a **posterior** direction while the whole bone is repositi
             },
             {
                 "title": "2. Prenatal Development",
-                "content": """*(TPD Reference, p115-116)*
+                "content": """*(TPD4 Reference, p153-154)*
 
 1. **6th week:** Meckel's cartilage, a hyaline rod in a fibrocellular capsule, extends from the **otic capsule** to the midline of the fused mandibular processes.
 2. Mesenchyme condenses.
@@ -534,9 +534,9 @@ Growth takes place in a **posterior** direction while the whole bone is repositi
             },
             {
                 "title": "4. Postnatal Growth, Part by Part",
-                "content": """The mandible is made up of many small units, each a mini-skeletal unit, so study it part by part *(TPD Reference, p118)*.
+                "content": """The mandible is made up of many small units, each a mini-skeletal unit, so study it part by part *(TPD4 Reference, p156)*.
 
-| Part | Growth (TPD p118-120) |
+| Part | Growth (TPD4 p156-157) |
 | :--- | :--- |
 | **Ramus** | Deposition on the **posterior**, resorption on the **anterior** aspect; moves back to accommodate molars and the masticatory muscle mass |
 | **Body** | Old ramal bone becomes the posterior body; deposition along the inferior margin; the body lengthens |
@@ -566,7 +566,7 @@ Growth takes place in a **posterior** direction while the whole bone is repositi
 
 **Width:** by the V principle, printed as deposition on the **outer** and resorption on the **inner** aspect *(TOP p80)*.
 
-**Conflict:** for the V principle itself both books print deposition on the **inner** and resorption on the **outer** side *(TPD p108; TOP p75-76)*. Quote each with its page."""
+**Conflict:** for the V principle itself both books print deposition on the **inner** and resorption on the **outer** side *(TPD4 p146; TOP p75-76)*. Quote each with its page."""
             },
             {
                 "title": "6. Order of Growth, Age Changes and Jaw Relation",
@@ -601,8 +601,8 @@ Growth takes place in a **posterior** direction while the whole bone is repositi
             },
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** does Meckel's cartilage become the mandible? No; bone forms in membrane along its **lateral** side *(TPD p116)*.
-* **Catch question:** how do the molars get space? **Anterior ramus resorption** with posterior deposition *(TPD p118-119; TOP p80)*.
+                "content": """* **Catch question:** does Meckel's cartilage become the mandible? No; bone forms in membrane along its **lateral** side *(TPD4 p154)*.
+* **Catch question:** how do the molars get space? **Anterior ramus resorption** with posterior deposition *(TPD4 p156; TOP p80)*.
 * **Catch question:** is the condyle a primary growth centre? **No longer** *(TOP p79)*.
 * **Catch question:** which jaw dimension finishes first? **Width** *(TOP p80)*."""
             },
@@ -613,7 +613,7 @@ Growth takes place in a **posterior** direction while the whole bone is repositi
         ],
         "comparisons": [
             {
-                "title": "Maxilla versus Mandible (TPD p115-120; TOP p59-80)",
+                "title": "Maxilla versus Mandible (TPD4 p153-157; TOP p59-80)",
                 "headers": ["Feature", "Maxilla", "Mandible"],
                 "rows": [
                     ["Prenatal start", "End of 6th week, maxillary process", "7th week, beside Meckel's cartilage"],
@@ -626,14 +626,14 @@ Growth takes place in a **posterior** direction while the whole bone is repositi
         ],
         "must_draw": "Side view of the mandible with deposition and resorption signs, and the newborn mandible inside the adult outline.",
         "viva_questions": [
-            "What is Meckel's cartilage? (Answer: The cartilage of the first arch [TPD p115].)",
-            "When does mandibular ossification begin? (Answer: 7th week, intramembranous [TPD p116].)",
-            "On which side of Meckel's cartilage does bone form? (Answer: Lateral [TPD p116].)",
-            "When does the condylar cartilage ossify? (Answer: About 14 weeks [TPD p116].)",
-            "What are mental ossicles? (Answer: Formed from accessory cartilages in the mental region [TPD p116].)",
-            "How does the ramus move posteriorly? (Answer: Deposition behind, resorption in front [TPD p118].)",
-            "What causes flaring of the angle? (Answer: Opposite patterns of deposition and resorption lingually and buccally [TPD p119].)",
-            "On which surface does the coronoid gain bone? (Answer: Lingual [TPD p119].)",
+            "What is Meckel's cartilage? (Answer: The cartilage of the first arch [TPD4 p153].)",
+            "When does mandibular ossification begin? (Answer: 7th week, intramembranous [TPD4 p154].)",
+            "On which side of Meckel's cartilage does bone form? (Answer: Lateral [TPD4 p154].)",
+            "When does the condylar cartilage ossify? (Answer: About 14 weeks [TPD4 p154].)",
+            "What are mental ossicles? (Answer: Formed from accessory cartilages in the mental region [TPD4 p154].)",
+            "How does the ramus move posteriorly? (Answer: Deposition behind, resorption in front [TPD4 p156].)",
+            "What causes flaring of the angle? (Answer: Opposite patterns of deposition and resorption lingually and buccally [TPD4 p156].)",
+            "On which surface does the coronoid gain bone? (Answer: Lingual [TPD4 p157].)",
             "What is the mandibular angle at birth and in the adult? (Answer: About 135 and 100 degrees [TOP p80].)",
             "Where is the mandibular foramen in the adult? (Answer: 7 mm above the occlusal plane [TOP p60].)",
             "When does the chin become prominent? (Answer: During pubertal growth [TOP p80].)",
@@ -924,11 +924,11 @@ The head may be **molded** at birth as the parietal bones override in the birth 
 | :--- | :--- | :--- |
 | **1. Moro** | Pull half-way to sitting, let the head fall back a little: arms abduct and extend, hands open, then come together as in an embrace | Shows muscle tone; asymmetry: weak arm or injury to humerus or clavicle. Disappears in **2 or 3 months** |
 | **2. Startle** | Sudden noise: elbows **flexed**, hands **closed**, less embrace | Separate from the Moro in TOP |
-| **3. Grasp** | Palm stimulated: hand closes; a similar plantar reflex | "By 24 months" as printed; TPD gives 2 to 3 months *(TPD Reference, p95)* |
+| **3. Grasp** | Palm stimulated: hand closes; a similar plantar reflex | "By 24 months" as printed; TPD4 gives 2 to 3 months *(TPD4 Reference, p128)* |
 | **4. Walking / stepping** | Sole pressed on the couch: tries to walk | Persists as voluntary standing |
 | **5. Limb placement** | Front of leg or arm touches the table edge: lifts the limb over it | |
 | **6. Asymmetric tonic neck** | Head to one side, arm extended on that side, opposite knee flexed | Gone after 2 or 3 months; may persist in **spastic** children |
-| **15. Babinski** | Lateral sole stroked from heel to toe: flexion of the toe | TPD: toes fan out *(TPD p95)* |
+| **15. Babinski** | Lateral sole stroked from heel to toe: flexion of the toe | TPD4: toes fan out *(TPD4 p128)* |
 | **16. Parachute** | Held in ventral suspension and suddenly lowered: arms extend | Appears 6 to 9 months, **persists**; absent or abnormal in cerebral palsy, asymmetrical in spastic hemiplegia |
 | **17. Landau** | In suspension: head, spine and legs extended; flex the head and hips, knees and elbows flex | From 3 months, hard to elicit after 1 year; absent in hypotonia, hypertonia, severe mental abnormality |
 | **18. Tendon** | Present in the neonate | Exaggerated in spastic children |
@@ -950,7 +950,7 @@ The head may be **molded** at birth as the parietal bones override in the birth 
 | **13. Blink** | Many stimuli; pupils react to light, awake or asleep |
 | **14. Doll's eye** | Holds fixation of faces or light against passive movement of the body, in the 1st week |
 
-**Sucking reflex, dates to compare:** onset 28 weeks *(TPD Reference, p95)*; develops at 17 to 20 weeks *(TOP p49)*; fully established at 32 to 36 weeks *(TOP p65)*."""
+**Sucking reflex, dates to compare:** onset 28 weeks *(TPD4 Reference, p128)*; develops at 17 to 20 weeks *(TOP p49)*; fully established at 32 to 36 weeks *(TOP p65)*."""
             },
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",

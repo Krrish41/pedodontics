@@ -5728,7 +5728,7 @@ def _svg_ch11_limborgh():
 
 
 def _svg_ch12_timeline():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="PRENATAL TIME LINE, 40 WEEKS (TPD p110-117; TOP p44-51)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="PRENATAL TIME LINE, 40 WEEKS (TPD4 p148-155; TOP p44-51)")]
     X = lambda w: 30 + w * 19
     for a, b, t, c in ((0, 1, "", "#a78bfa"), (1, 8, "EMBRYO", "#f43f5e"), (8, 40, "FETUS", "#38bdf8")):
         p.append(f'<rect x="{X(a)}" y="196" width="{X(b) - X(a) - 2}" height="38" rx="4" fill="{c}"/>' + (f'<text x="{(X(a) + X(b)) / 2}" y="221" fill="#0b1329" font-size="16" font-weight="700" text-anchor="middle">{t}</text>' if t else ""))
@@ -5745,7 +5745,7 @@ def _svg_ch12_timeline():
 
 
 def _svg_ch12_face():
-    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="FACIAL PROCESSES AND THE PALATAL SHELVES (TPD p113-117)")]
+    p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="FACIAL PROCESSES AND THE PALATAL SHELVES (TPD4 p152-155)")]
     p.append('<path d="M110 120 Q130 62 220 62 Q310 62 330 120 L330 250 Q330 390 220 396 Q110 390 110 250 Z" fill="#f5cfae" stroke="#b4805a" stroke-width="2.5"/>')
     p.append('<path d="M150 74 Q220 50 290 74 L272 190 Q220 214 168 190 Z" fill="#fde68a" stroke="#b4805a" stroke-width="1.8"/>')
     for s in (1, -1):
@@ -5773,7 +5773,7 @@ def _svg_ch12_face():
 
 
 def _svg_ch12_maxilla():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="POSTNATAL GROWTH OF THE MAXILLA (TPD p118; TOP p76-79)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="POSTNATAL GROWTH OF THE MAXILLA (TPD4 p155-156; TOP p76-79)")]
     p.append('<path d="M96 262 L120 170 L150 84 L188 76 L196 134 Q246 170 312 146 L372 140 L394 170 L352 192 Q384 220 382 288 L366 316 L130 316 L98 296 Z" fill="#e8dcc0" stroke="#a8936a" stroke-width="3"/>')
     p.append('<path d="M196 134 Q246 170 312 146 Q300 96 246 92 Q206 96 196 134 Z" fill="#0b1329" stroke="#a8936a" stroke-width="2"/><path d="M118 252 Q240 236 366 252" fill="none" stroke="#a8936a" stroke-width="2.5" stroke-dasharray="7,5"/>')
     for i in range(8):
@@ -5789,7 +5789,7 @@ def _svg_ch12_maxilla():
 
 
 def _svg_ch12_mandible():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="POSTNATAL GROWTH OF THE MANDIBLE (TPD p118-120; TOP p60, p80)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="POSTNATAL GROWTH OF THE MANDIBLE (TPD4 p156-157; TOP p60, p80)")]
     p.append('<path d="M60 246 Q48 300 74 336 Q180 368 330 350 Q408 340 424 300 L452 112 Q456 78 426 74 Q396 76 398 106 L384 138 Q362 152 344 130 L334 82 Q318 72 312 96 L300 232 Q180 252 60 246 Z" fill="#e8dcc0" stroke="#a8936a" stroke-width="3"/>')
     for i in range(8):
         p.append(f'<path d="M{70 + i * 28} {248 - i * .8:.0f} q-1 -28 5 -31 h13 q6 3 5 31 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>')
@@ -13664,22 +13664,22 @@ FLASHCARDS = {
         {"q": "VTO designed by?", "a": "Bench (TPD p136)."}
     ],
     "growth_ch12_prenatal_periods": [
-        {"q": "Period of embryo?", "a": "End of week 1 to week 8 (TPD p111)."},
+        {"q": "Period of embryo?", "a": "End of week 1 to week 8 (TPD4 p150)."},
         {"q": "Dental lamina forms?", "a": "24 to 25 days (TOP p50)."},
         {"q": "Safe trimester?", "a": "Second (TOP p49)."}
     ],
     "growth_ch12_face_palate": [
-        {"q": "Lateral upper lip?", "a": "Maxillary process (TPD p115)."},
-        {"q": "Shelves meet by?", "a": "8.5 weeks (TPD p117)."},
-        {"q": "Posterior third of tongue?", "a": "Cranial hypobranchial eminence (TPD p117)."}
+        {"q": "Lateral upper lip?", "a": "Maxillary process (TPD4 p153)."},
+        {"q": "Shelves meet by?", "a": "8.5 weeks (TPD4 p155)."},
+        {"q": "Posterior third of tongue?", "a": "Cranial hypobranchial eminence (TPD4 p154)."}
     ],
     "growth_ch12_maxilla": [
-        {"q": "Primary displacement?", "a": "From tuberosity growth (TPD p118)."},
+        {"q": "Primary displacement?", "a": "From tuberosity growth (TPD4 p155)."},
         {"q": "Width of maxilla?", "a": "Median suture (TOP p78)."},
         {"q": "Nasal side of palate?", "a": "Resorbs (TOP p79)."}
     ],
     "growth_ch12_mandible": [
-        {"q": "Ossification begins?", "a": "7th week (TPD p116)."},
+        {"q": "Ossification begins?", "a": "7th week (TPD4 p154)."},
         {"q": "Angle, newborn and adult?", "a": "135 and 100 degrees (TOP p80)."},
         {"q": "Foramen in the adult?", "a": "7 mm above the occlusal plane (TOP p60)."}
     ],

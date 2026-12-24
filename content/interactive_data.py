@@ -2363,7 +2363,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch12_periods": {
-        "title": "Prenatal Period Explorer (TPD p110-113)",
+        "title": "Prenatal Period Explorer (TPD4 p148-151)",
         "types": [
             {"name": "Ovum", "badge": "First 7 Days", "hemodynamics": "Preimplantation", "summary": "Morula, blastocyst, implantation."},
             {"name": "Presomite", "badge": "8-21 Days", "hemodynamics": "Germ Disc", "summary": "Primitive streak forms mesoderm."},
@@ -2373,7 +2373,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch12_processes": {
-        "title": "Facial Process Explorer (TPD p113-117)",
+        "title": "Facial Process Explorer (TPD4 p152-154)",
         "types": [
             {"name": "Frontonasal", "badge": "Forebrain Cover", "hemodynamics": "Median Upper Lip", "summary": "Also nose and primary palate."},
             {"name": "Medial Nasal", "badge": "Nasal Pit Edge", "hemodynamics": "Primary Palate", "summary": "Fuses with the maxillary process."},
@@ -2384,7 +2384,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "growth_ch12_mandible_parts": {
-        "title": "Mandibular Growth Explorer (TPD p118-120)",
+        "title": "Mandibular Growth Explorer (TPD4 p156-157)",
         "types": [
             {"name": "Ramus", "badge": "+ Behind", "hemodynamics": "- In Front", "summary": "Makes room for molars."},
             {"name": "Body", "badge": "+ Lower Border", "hemodynamics": "Old Ramus", "summary": "Lengthens posteriorly."},
@@ -6027,7 +6027,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Two Flaps and a Tongue",
         "clue": "A coronal section of a 7 week embryo shows two shelves hanging down on each side of the tongue.",
         "diagnosis": "Palatal shelves before elevation.",
-        "viva_pearl": "They meet by about 8.5 weeks (TPD p117)."
+        "viva_pearl": "They meet by about 8.5 weeks (TPD4 p154)."
     },
     {
         "id": "spot_ch12_fontanelle",
@@ -8351,7 +8351,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch12_palates",
-        "title": "Primary versus Secondary Palate (TPD p117)",
+        "title": "Primary versus Secondary Palate (TPD4 p154-155)",
         "table": [
             ["Origin", "Primary: medial nasal and frontonasal", "Secondary: maxillary shelves"],
             ["Time", "Primary: 6th week", "Secondary: 8th week"]
@@ -8359,7 +8359,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch12_displacement",
-        "title": "Primary versus Secondary Displacement (TPD p118)",
+        "title": "Primary versus Secondary Displacement (TPD4 p155)",
         "table": [
             ["Cause", "Primary: tuberosity growth", "Secondary: cranial base growth"],
             ["Direction", "Primary: anterior", "Secondary: downward and forward"]
