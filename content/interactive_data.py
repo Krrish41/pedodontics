@@ -4223,8 +4223,55 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
+    "caries_ch40_classification_conventional": {
+        "title": "ICDAS Code Explorer (TPD4 p536)",
+        "types": [
+            {
+                "name": "Code 0",
+                "badge": "Sound",
+                "hemodynamics": "ICDAS 2002",
+                "summary": "Sound tooth surface."
+            },
+            {
+                "name": "Code 1",
+                "badge": "Enamel",
+                "hemodynamics": "ICDAS 2002",
+                "summary": "First visual change in enamel."
+            },
+            {
+                "name": "Code 2",
+                "badge": "Enamel",
+                "hemodynamics": "ICDAS 2002",
+                "summary": "Distinct visual change in enamel."
+            },
+            {
+                "name": "Code 3",
+                "badge": "Enamel Breakdown",
+                "hemodynamics": "ICDAS 2002",
+                "summary": "Localized enamel breakdown due to caries with no visible dentin."
+            },
+            {
+                "name": "Code 4",
+                "badge": "Dentin Shadow",
+                "hemodynamics": "ICDAS 2002",
+                "summary": "Underlying dark shadow from dentin, with or without enamel breakdown."
+            },
+            {
+                "name": "Code 5",
+                "badge": "Cavity",
+                "hemodynamics": "ICDAS 2002",
+                "summary": "Distinct cavity with visible dentin."
+            },
+            {
+                "name": "Code 6",
+                "badge": "Extensive Cavity",
+                "hemodynamics": "ICDAS 2002",
+                "summary": "Extensive distinct cavity with visible dentin."
+            }
+        ]
+    },
     "caries_ch40_light_laser_fluorescence": {
-        "title": "DIAGNOdent Reading Explorer (TPD p504)",
+        "title": "DIAGNOdent Reading Explorer (TPD4 p540)",
         "types": [
             {
                 "name": "0-4",
@@ -4253,7 +4300,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch40_electrical_ultrasonic_other": {
-        "title": "Caries Meter Explorer (TPD p504)",
+        "title": "Caries Meter Explorer (TPD4 p540)",
         "types": [
             {
                 "name": "Green",
@@ -6762,7 +6809,7 @@ SPOTTER_HOTSPOTS = [
         "title": "The Pen That Shows a Number",
         "clue": "A handpiece with a red light at its tip is placed on a fissure and a box displays 20.",
         "diagnosis": "DIAGNOdent; caries extends into the inner half of dentin.",
-        "viva_pearl": "Readings: 0-4, 4.01-10, 10.01-18, over 18.01 (TPD p504)."
+        "viva_pearl": "Readings: 0-4, 4.01-10, 10.01-18, over 18.01 (TPD4 p540)."
     },
     {
         "id": "spot_ch40_foti",
@@ -6772,11 +6819,18 @@ SPOTTER_HOTSPOTS = [
         "viva_pearl": "Decay has a lower index of light transmission; most effective in the anterior region (TOP p206)."
     },
     {
+        "id": "spot_ch40_icdas",
+        "title": "The Grey Shadow Under Intact Enamel",
+        "clue": "A dried molar shows a dark shadow shining through from the dentin. No dentin is exposed.",
+        "diagnosis": "ICDAS code 4.",
+        "viva_pearl": "Code 4 may be with or without enamel breakdown; visible dentin makes it code 5 (TPD4 p536)."
+    },
+    {
         "id": "spot_ch40_cariescan",
         "title": "The Brush Tip and the Lip Clip",
         "clue": "A handheld device has a tufted disposable sensor on the tooth and a metal clip over the lip. The display is yellow with the number 40.",
         "diagnosis": "CarieScan Pro; early caries needing only preventive care.",
-        "viva_pearl": "Green sound, yellow 1-99 preventive, red operative (TPD p505)."
+        "viva_pearl": "Green sound, yellow 1-99 preventive, red operative (TPD4 p541)."
     },
     {
         "id": "spot_ch39_cariogram",
@@ -9202,7 +9256,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_qlf_dd",
-        "title": "QLF versus DIAGNOdent (TPD p502-504)",
+        "title": "QLF versus DIAGNOdent (TPD4 p539-540)",
         "table": [
             [
                 "Wavelength",
@@ -9223,7 +9277,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_foti_difoti",
-        "title": "FOTI versus DIFOTI (TPD p502-503)",
+        "title": "FOTI versus DIFOTI (TPD4 p538-539)",
         "table": [
             [
                 "Seen by",
@@ -9244,7 +9298,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_vanguard_meter",
-        "title": "Vanguard Detector versus Caries Meter (TPD p504)",
+        "title": "Vanguard Detector versus Caries Meter (TPD4 p540)",
         "table": [
             [
                 "Reading",

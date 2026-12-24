@@ -32,7 +32,7 @@ CHAPTERS = [
             "Special child: mental retardation - one instruction at a time; cerebral palsy - stabilize the head; autism - consistency; blind - feel-show-do; deaf - face the patient (TPD4 p288-292). Third molars erupt at 17-21, roots by 25 (TOP p176-177).",
             "Caries: Newbrun 1989, Shafer 1993; Keyes and Jordan 1960; Orland 1954; Stephan and Miller 1944, critical pH 5.5, recovery 30-60 min; Miller 1889; Hopewood DMF 1.6 vs 10.7; Vipeholm 436 patients; Turku xylitol (TPD4 p501-514).",
             "Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD4 p525-533; TOP p194-202).",
-            "Caries diagnosis: visual 25-50%, radiograph 40-65%; DIAGNOdent 655 nm with cut-offs 4, 10, 18; QLF 370 nm; caries meter 600, 250, 15 K = green, yellow, orange, red; DSR above zero = progression (TPD p499-506).",
+            "Caries diagnosis: visual 25-50%, radiograph 40-65%; DIAGNOdent 655 nm with cut-offs 4, 10, 18; QLF 370 nm; caries meter 600, 250, 15 K = green, yellow, orange, red; DSR above zero = progression; ICDAS 0-6 (3 enamel breakdown, 4 dentin shadow, 5 visible dentin) (TPD4 p535-542).",
             "ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD p509-517; AAPD p1-3).",
             "Rampant caries: more than 5 new lesions a year; Massler 1945; lower incisors affected, unlike nursing caries; 3-day diet record; APF 1.23% four times a year (TPD p520-522; TOP p214).",
             "Chemomechanical removal: GK-101 first; Caridex = GK-101E, FDA 1984; Carisolv 0.5% NaOCl with glutamic acid, leucine, lysine, wait 30 s; papain gel 30-40 s, vitreous end point (TPD p525-533).",
@@ -149,8 +149,8 @@ CHAPTERS = [
             "Window of infectivity? (Answer: 7-24 months; second 6-12 years [TOP p196].)",
             "Snyder test yellow at 24 hours? (Answer: Marked caries activity [TPD4 p529].)",
             "Green sector of the Cariogram? (Answer: Chance of avoiding caries [TPD4 p531].)",
-            "DIAGNOdent wavelength? (Answer: 655 nm [TPD p503].)",
-            "Caries meter red light? (Answer: Below 15 K, pulpal involvement [TPD p504].)",
+            "DIAGNOdent wavelength? (Answer: 655 nm [TPD4 p540].)",
+            "Caries meter red light? (Answer: Below 15 K, pulpal involvement [TPD4 p540].)",
             "Why is the explorer condemned? (Answer: Damages early lesions, spreads organisms, false catch [TOP p204].)",
             "Severe ECC under 3 years? (Answer: Any smooth-surface caries [TPD p510].)",
             "Why are lower incisors spared? (Answer: Tongue and saliva [TOP p212].)",
@@ -439,23 +439,26 @@ CHAPTERS = [
                 "title": "13. Master Matrix: Diagnostic Aids in Dental Caries (Chapter 40)",
                 "content": """| Aid | Principle | Author (year) | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **Visual** | Color and texture | - | 25-50 percent (TPD p499) |
+| **Visual** | Color and texture | - | 25-50 percent (TPD4 p535) |
+| **ICDAS** | Visual codes 0 to 6 | ICDAS 2002 | 3 enamel breakdown, 4 shadow, 5 cavity (TPD4 p536) |
 | **Explorer** | Tug back, now condemned | Black 1924 | TOP p203-204 |
-| **Dyes** | Stain porous tissue | - | 10 seconds (TPD p501) |
-| **Radiograph** | Bitewing, IOPA | - | 40-65 percent (TPD p501) |
-| **DSR** | Subtract two images | Hekmatian 2005 | Zero, above, below (TPD p502) |
-| **TACT** | Layers | - | 8 radiographs (TPD p506) |
-| **FOTI** | Dark shadow | Marcus and Friedman 1970 | 150 W halogen (TPD p502) |
-| **DIFOTI** | CCD image | Schneiderman 1997 | TPD p503 |
+| **Dyes** | Stain porous tissue | - | 10 seconds (TPD4 p537) |
+| **Radiograph** | Bitewing, IOPA | - | 40-65 percent (TPD4 p537) |
+| **DSR** | Subtract two images | Hekmatian 2005 | Zero, above, below (TPD4 p538) |
+| **TACT** | Layers | - | 8 radiographs (TPD4 p542) |
+| **FOTI** | Dark shadow | Marcus and Friedman 1970 | 150 W halogen (TPD4 p538) |
+| **DIFOTI** | CCD image | Schneiderman 1997 | TPD4 p539 |
 | **QLF** | Loss of autofluorescence | - | 370 nm; filter over 540 nm; r 0.73-0.86 |
 | **Vista Proof** | Green sound, red caries | Thoms 2006 | Six LEDs, 405 nm |
-| **DIAGNOdent** | Increased fluorescence | KaVo | 655 nm; 4, 10, 18 (TPD p504) |
+| **DIAGNOdent** | Increased fluorescence | KaVo | 655 nm; 4, 10, 18 (TPD4 p540) |
 | **Midwest Caries ID** | Reflectance and refraction | - | 635-880 nm |
 | **D-Carie mini** | Laser fluorescence | Neks 2006 | 92 and 80 percent; FDA 2007 |
 | **Vanguard / caries meter** | Conductance | Magitot; 1980 | 0-9 / 600, 250, 15 K |
 | **CarieScan Pro** | Insensitive current | - | Yellow 1-99; 92.5 percent |
-| **Ultrasound detector** | Pulse-echo | Matalon 2003 | TPD p504 |
-| **Antibodies / thermography** | Bacterial surface / heat | Shi 1998 / Kaneko 1999 | TPD p506 |"""
+| **Ultrasound detector** | Pulse-echo | Matalon 2003 | TPD4 p540-541 |
+| **Antibodies / thermography** | Bacterial surface / heat | Shi 1998 / Kaneko 1999 | TPD4 p542 |
+| **OCT / microtomography / CBCT** | NIR interferometry / micro X-ray CT / cone beam | - | Dose of CBCT: five high-speed films (TPD4 p542) |
+| **Canary (PTR-LUM)** | Heat and luminescence after a laser pulse | Quantum Dental | 5 Hz deep, 1,000 Hz shallow; 4-5 mm (TPD4 p543) |"""
             },
             {
                 "title": "14. Master Matrix: Early Childhood Caries (Chapter 41)",

@@ -1794,25 +1794,25 @@ def _svg_ch39_ladder():
 
 
 def _svg_ch40_tree():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="DIAGNOSTIC AIDS IN DENTAL CARIES (TPD p500)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="DIAGNOSTIC AIDS IN DENTAL CARIES (TPD4 p536, p542-543)")]
     p.append(_box(290, 48, 240, 38, "#f43f5e", [("DIAGNOSTIC AIDS", "#fecdd3", True)], 13))
     p.append(_arrow(350, 86, 200, 112) + _arrow(470, 86, 610, 112))
     p.append(_panel(16, 114, 370, 360, "CONVENTIONAL", "#38bdf8"))
     p.append(_panel(410, 114, 394, 360, "RECENT ADVANCES", "#fbbf24"))
     a = [("Visual", "Eyes, magnifying lens"), ("Tactile", "Probe, floss, separation"), ("Illumination", "Ultraviolet light"), ("Dyes", "Basic fuchsin, Procion"), ("Radiographs", "IOPA, bitewing, xeroradiography")]
-    b = [("Illumination", "FOTI, WFOTI, DIFOTI, camera"), ("Endoscopy", "Filtered fluorescence, videoscope"), ("Ultrasonic", "Ultrasound caries detector"), ("Electrical", "Vanguard, caries meter, CarieScan"), ("Radiographic", "Digital, DSR, MRMI, PSP, TACT"), ("Lasers", "DIAGNOdent, Midwest, DELF, D-Carie"), ("Other", "Antibodies, TV camera, infrared")]
+    b = [("Illumination", "FOTI, WFOTI, DIFOTI, camera"), ("Endoscopy", "Filtered fluorescence, videoscope"), ("Ultrasonic", "Ultrasound caries detector"), ("Electrical", "Vanguard, caries meter, CarieScan"), ("Radiographic", "Digital, DSR, MRMI, PSP, TACT"), ("Lasers", "DIAGNOdent, Midwest, DELF, D-Carie"), ("Other", "Antibodies, TV camera, infrared"), ("In text only", "OCT, microtomography, CBCT, Canary")]
     for i, (n, t) in enumerate(a):
         y = 158 + i * 60
         p.append(f'<rect x="30" y="{y}" width="104" height="42" rx="6" fill="#0c4a6e"/><text x="82" y="{y + 26}" fill="#bae6fd" font-size="12" font-weight="700" text-anchor="middle">{n}</text><text x="146" y="{y + 26}" fill="#e2e8f0" font-size="12">{t}</text>')
     for i, (n, t) in enumerate(b):
-        y = 156 + i * 44
+        y = 153 + i * 39
         p.append(f'<rect x="424" y="{y}" width="104" height="34" rx="6" fill="#713f12"/><text x="476" y="{y + 22}" fill="#fde68a" font-size="12" font-weight="700" text-anchor="middle">{n}</text><text x="540" y="{y + 22}" fill="#e2e8f0" font-size="12">{t}</text>')
     p.append('</svg>')
     return "".join(p)
 
 
 def _svg_ch40_dsr():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="DIGITAL SUBTRACTION RADIOGRAPHY (TPD p502)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="DIGITAL SUBTRACTION RADIOGRAPHY (TPD4 p538)")]
     def tooth(x, y, r):
         s = f'<rect x="{x}" y="{y}" width="170" height="150" rx="8" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>'
         s += f'<path d="M{x + 45} {y + 30} Q{x + 85} {y + 14} {x + 125} {y + 30} Q{x + 138} {y + 60} {x + 122} {y + 84} L{x + 112} {y + 138} L{x + 92} {y + 96} L{x + 78} {y + 96} L{x + 58} {y + 138} L{x + 48} {y + 84} Q{x + 32} {y + 60} {x + 45} {y + 30} Z" fill="#cbd5e1"/>'
@@ -1831,7 +1831,7 @@ def _svg_ch40_dsr():
 
 
 def _svg_ch40_diagnodent():
-    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="DIAGNODENT READINGS AND DEVICE WAVELENGTHS (TPD p502-505)")]
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="DIAGNODENT READINGS AND DEVICE WAVELENGTHS (TPD4 p539-541)")]
     p.append(_panel(16, 52, 788, 290, "DIAGNODENT: LASER FLUORESCENCE AT 655 nm", "#f43f5e"))
     p.append('<path d="M60 170 Q80 134 112 158 L130 172 L148 158 Q180 134 200 170 Q212 220 192 250 L176 322 L150 270 L110 270 L84 322 L68 250 Q48 220 60 170 Z" fill="#e2e8f0"/>')
     p.append('<path d="M78 190 Q100 172 130 194 Q160 172 182 190 Q190 220 178 242 L166 272 L150 256 L110 256 L94 272 L82 242 Q70 220 78 190 Z" fill="#fde68a"/><path d="M106 220 Q130 206 154 220 L146 246 H114 Z" fill="#fb7185"/>')
@@ -1857,7 +1857,7 @@ def _svg_ch40_diagnodent():
 
 
 def _svg_ch40_meter():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="CARIES METER: LIGHT, IMPEDANCE, DEPTH (TPD p504)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="CARIES METER: LIGHT, IMPEDANCE, DEPTH (TPD4 p540)")]
     p.append('<path d="M70 170 Q100 112 160 146 L190 166 L220 146 Q280 112 310 170 Q328 250 300 300 L276 430 L232 336 L148 336 L104 430 L80 300 Q52 250 70 170 Z" fill="#e2e8f0"/>')
     p.append('<path d="M96 204 Q136 172 190 208 Q244 172 284 204 Q296 250 278 296 L262 372 L232 316 L148 316 L118 372 L102 296 Q84 250 96 204 Z" fill="#fde68a"/><path d="M142 260 Q190 238 238 260 L226 300 H154 Z" fill="#fb7185"/>')
     p.append('<path d="M180 160 L190 166 L200 160 L198 246 H182 Z" fill="#451a03"/>')
@@ -14539,24 +14539,26 @@ FLASHCARDS = {
         {"q": "When in doubt today?", "a": "Seal, repair or remineralize (TOP p738)."}
     ],
     "caries_ch40_classification_conventional": [
-        {"q": "Accuracy of visual examination?", "a": "25 to 50 percent (TPD p499)."},
-        {"q": "Floss sign of proximal caries?", "a": "Resistance on withdrawal and torn fibers (TPD p500)."},
-        {"q": "Dye application time?", "a": "About 10 seconds (TPD p501)."}
+        {"q": "Accuracy of visual examination?", "a": "25 to 50 percent (TPD4 p535)."},
+        {"q": "Floss sign of proximal caries?", "a": "Resistance on withdrawal and torn fibers (TPD4 p537)."},
+        {"q": "Dye application time?", "a": "About 10 seconds (TPD4 p537)."},
+        {"q": "ICDAS code for a dark shadow from dentin?", "a": "Code 4 (TPD4 p536)."}
     ],
     "caries_ch40_advanced_radiography": [
-        {"q": "DSR above zero?", "a": "Caries progression (TPD p502)."},
-        {"q": "Radiographs per TACT image?", "a": "Eight (TPD p506)."},
-        {"q": "Risk with phosphor screens?", "a": "Cross infection (TPD p506)."}
+        {"q": "DSR above zero?", "a": "Caries progression (TPD4 p538)."},
+        {"q": "Radiographs per TACT image?", "a": "Eight (TPD4 p542)."},
+        {"q": "Risk with phosphor screens?", "a": "Cross infection (TPD4 p542)."}
     ],
     "caries_ch40_light_laser_fluorescence": [
-        {"q": "DIAGNOdent wavelength?", "a": "655 nm (TPD p503)."},
-        {"q": "DIAGNOdent above 18.01?", "a": "Inner half of dentin (TPD p504)."},
-        {"q": "QLF in demineralization?", "a": "Autofluorescence is reduced (TPD p503)."}
+        {"q": "DIAGNOdent wavelength?", "a": "655 nm (TPD4 p540)."},
+        {"q": "DIAGNOdent above 18.01?", "a": "Inner half of dentin (TPD4 p540)."},
+        {"q": "QLF in demineralization?", "a": "Autofluorescence is reduced (TPD4 p539)."},
+        {"q": "Canary System reads?", "a": "Heat and luminescence after a laser pulse (TPD4 p543)."}
     ],
     "caries_ch40_electrical_ultrasonic_other": [
-        {"q": "Caries meter yellow?", "a": "250-600 K, enamel caries, observe (TPD p504)."},
-        {"q": "CarieScan accuracy?", "a": "92.5 percent sensitivity and specificity (TPD p505)."},
-        {"q": "Method for lesion activity?", "a": "Infrared thermography, Kaneko 1999 (TPD p506)."}
+        {"q": "Caries meter yellow?", "a": "250-600 K, enamel caries, observe (TPD4 p540)."},
+        {"q": "CarieScan accuracy?", "a": "92.5 percent sensitivity and specificity (TPD4 p541)."},
+        {"q": "Method for lesion activity?", "a": "Infrared thermography, Kaneko 1999 (TPD4 p542)."}
     ],
     "caries_ch39_etiology_risk_factors": [
         {"q": "Fourth factor of the tetralogy?", "a": "Time, Newbrun 1982 (TOP p194)."},
