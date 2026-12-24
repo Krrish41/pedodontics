@@ -3018,7 +3018,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch36_serial_extraction_basis": {
-        "title": "Serial Extraction History Explorer (TPD p449; TOP p416)",
+        "title": "Serial Extraction History Explorer (TPD4 p484-485; TOP p416)",
         "types": [
             {"name": "Bunon", "badge": "1743", "hemodynamics": "Essay on Diseases of Teeth", "summary": "Remove deciduous teeth for better alignment."},
             {"name": "Kjellgren", "badge": "1929", "hemodynamics": "Coined the Term", "summary": "Serial extraction."},
@@ -3028,7 +3028,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch36_serial_extraction_methods": {
-        "title": "Serial Extraction Method Explorer (TPD p451-454)",
+        "title": "Serial Extraction Method Explorer (TPD4 p487-489)",
         "types": [
             {"name": "Dewel", "badge": "C-D-4", "hemodynamics": "8-9 Years", "summary": "One year between C and D."},
             {"name": "Tweed", "badge": "D-C-4", "hemodynamics": "8 Years", "summary": "Keeps C to hold back the canine."},
@@ -6295,14 +6295,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Gap beside the Canine",
         "clue": "After serial extraction the canine leans distally and the second premolar leans mesially, with a space between them.",
         "diagnosis": "Ditching after serial extraction.",
-        "viva_pearl": "Often needs fixed appliance correction (TPD p450; TOP p418)."
+        "viva_pearl": "Often needs fixed appliance correction (TPD4 p486; TOP p418)."
     },
     {
         "id": "spot_ch36_opg",
         "title": "Canine Ahead of Premolar",
         "clue": "A panoramic film at 9 years shows the lower permanent canine erupting ahead of the first premolar.",
         "diagnosis": "Unfavorable eruption sequence in serial extraction.",
-        "viva_pearl": "Enucleate the premolar, or remove E about 6 months after D (TPD p451)."
+        "viva_pearl": "Enucleate the premolar, or remove E about 6 months after D (TPD4 p486)."
     },
     {
         "id": "spot_ch35_distal_shoe_film",
@@ -8659,7 +8659,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch36_tweed_nance",
-        "title": "Tweed versus Nance (TPD p452-453)",
+        "title": "Tweed versus Nance (TPD4 p487-488)",
         "table": [
             ["Sequence", "Tweed: D-C-4", "Nance: D-4-C"],
             ["Deciduous canine", "Tweed: removed with the premolar", "Nance: removed after the premolar"]

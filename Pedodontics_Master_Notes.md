@@ -34449,15 +34449,15 @@ Draw a banded molar with a **U tube**, a sliding **U wire**, soldered **stops** 
 **Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- Correctly timed removal of certain deciduous and permanent teeth in the mixed dentition (TPD Reference, p449; TOP Reference, p417).
-- Term coined by Kjellgren in 1929; Nance is the father of serial extraction (TPD p449; TOP p416).
-- Two principles: arch length-tooth material discrepancy and physiologic tooth movement (TPD p449-450).
-- Best in Class I malocclusion with a good profile and severe crowding (TPD p450).
-- Discrepancy of at least 8 to 10 mm in an unmutilated mandibular arch (TPD p450); 10 mm or more in TOP (p417).
-- Appliance treatment is still often required afterwards (TPD p450; TOP p418).
+- Correctly timed removal of certain deciduous and permanent teeth in the mixed dentition (TPD4 Reference, p484; TOP Reference, p417).
+- Term coined by Kjellgren in 1929; Nance is the father of serial extraction (TPD4 p484; TOP p416).
+- Two principles: arch length-tooth material discrepancy and physiologic tooth movement (TPD4 p484-485).
+- Best in Class I malocclusion with a good profile and severe crowding (TPD4 p485).
+- Discrepancy of at least 8 to 10 mm in an unmutilated mandibular arch (TPD4 p485); 10 mm or more in TOP (p417).
+- Appliance treatment is still often required afterwards (TPD4 p486; TOP p418).
 
 > [!TIP]
-> **Clinical Pearl:** Tell parents before the first extraction that it is a 2 to 3 year programme and that an appliance may still be needed at the end (TPD p450, p454).
+> **Clinical Pearl:** Tell parents before the first extraction that it is a 2 to 3 year programme and that an appliance may still be needed at the end (TPD4 p486, p489).
 
 > [!NOTE]
 > **Layman's Intuition — Thinning Seedlings:**
@@ -34469,7 +34469,7 @@ Draw a banded molar with a **U tube**, a sliding **U wire**, soldered **stops** 
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** What is serial extraction? Discuss in detail the methods, indications, advantages and disadvantages of serial extraction (*TOP self-assessment, p433*).
-* **Short Notes (5 Marks each):** (a) Define serial extraction and give its brief history (*TPD questionnaire, p454*); (b) Indications and contraindications of serial extraction; (c) Role of the pedodontist in serial extraction.
+* **Short Notes (5 Marks each):** (a) Define serial extraction and give its brief history (*TPD4 questionnaire, p489*); (b) Indications and contraindications of serial extraction; (c) Role of the pedodontist in serial extraction.
 * **Brief Answers (2 Marks each):** (1) Who coined the term serial extraction?; (2) Father of serial extraction; (3) Principles of serial extraction; (4) Ditching.
 
 
@@ -34477,8 +34477,8 @@ Draw a banded molar with a **U tube**, a sliding **U wire**, soldered **stops** 
 
 | Author | Definition | Source |
 | :--- | :--- | :--- |
-| **TPD** | "the correctly timed removal of certain deciduous and permanent teeth in mixed dentition cases with dentoalveolar disproportion in order to alleviate crowding of incisor teeth; allow unerupted teeth to guide themselves into improved positions; lessen (or eliminate) the period of active appliance therapy." | TPD Reference, p449 |
-| **Dewel (1969)** | "an orthodontic treatment procedure that involves the orderly removal of selected deciduous and permanent teeth in a predetermined sequence" | TPD p449 |
+| **TPD4 Reference** | "the correctly timed removal of certain deciduous and permanent teeth in mixed dentition cases with dentoalveolar disproportion in order to alleviate crowding of incisor teeth; allow unerupted teeth to guide themselves into improved positions; lessen (or eliminate) the period of active appliance therapy." | TPD4 Reference, p484 |
+| **Dewel (1969)** | "an orthodontic treatment procedure that involves the orderly removal of selected deciduous and permanent teeth in a predetermined sequence" | TPD4 p484 |
 | **TOP** | "the correctly timed, planned removal of certain deciduous and permanent teeth in mixed dentition cases with dento alveolar disproportion i.e., teeth to supporting bone imbalance" | TOP Reference, p417 |
 
 **TOP's three aims, with examples** *(p417)*
@@ -34487,25 +34487,25 @@ Draw a banded molar with a **U tube**, a sliding **U wire**, soldered **stops** 
 * **Allow unerupted teeth to guide themselves:** the deciduous first molar is extracted to speed eruption of the first premolar, when its root is **halfway** formed.
 * **Lessen or eliminate** the period of active appliance therapy.
 
-It is an **interceptive** procedure, usually begun in the **early mixed dentition**, on the premise that future growth will be inadequate to accommodate all the teeth in normal alignment. Most effective in **Class I** *(TPD p449)*.
+It is an **interceptive** procedure, usually begun in the **early mixed dentition**, on the premise (printed "promise") that future growth will be inadequate to accommodate all the teeth in normal alignment. It ends with the extraction of specific permanent teeth in an orderly, predetermined pattern, to guide the erupting teeth into a more favorable position. Most effective in **Class I** *(TPD4 p484)*.
 
 
 #### 3. History
 
 | Year | Name | Contribution | Source |
 | :--- | :--- | :--- | :--- |
-| **1600s** | Paisson | First to point out extraction to improve irregular alignment and crowding | TPD Reference, p449 |
-| **1743** | Bunon | "Essay on the Diseases of the teeth": removal of deciduous teeth for better alignment of permanent teeth | TPD p449; TOP Reference, p416 |
-| **1929** | Kjellgren | Coined the term **serial extraction** | TPD p449; TOP p416 |
-| **1940** | Nance | "Progressive extraction"; **Father of Serial Extraction** philosophy in the United States | TPD p449; TOP p416 |
-| **1941** | Hotz | Named it **"Guidance of eruption"**, which covers all measures that influence tooth eruption | TPD p449 |
+| **1600s** | Paisson | First to point out extraction to improve irregular alignment and crowding | TPD4 Reference, p484 |
+| **1743** | Bunon | "Essay on the Diseases of the teeth": removal of deciduous teeth for better alignment of permanent teeth | TPD4 p484; TOP Reference, p416 |
+| **1929** | Kjellgren | Coined the term **serial extraction**: some deciduous teeth, then permanent teeth, are extracted to guide the rest into normal occlusion | TPD4 p484; TOP p416 |
+| **1940** | Nance | "Progressive extraction"; **Father of Serial Extraction** philosophy in the United States | TPD4 p485; TOP p416 |
+| **1941** | Hotz | Named it **"Guidance of eruption"**, which covers all measures that influence tooth eruption | TPD4 p485 |
 
-**Conflict:** TOP cites Hotz as **1970** for "Guidance of eruption" *(p417)*; TPD gives **1941** *(p449)*. TOP prefers this term, because extraction is often done without proper diagnostic aids or later comprehensive correction.
+**Conflict:** TOP cites Hotz as **1970** for "Guidance of eruption" *(p417)*; TPD4 gives **1941** *(p485)*. TOP prefers this term, because extraction is often done without proper diagnostic aids or later comprehensive correction.
 
 
 #### 4. Principles
 
-*(TPD Reference, p449-450)*
+*(TPD4 Reference, p484-485)*
 
 **Treatment objective:** to intercept an arch length deficiency problem and reduce or eliminate the need for extensive appliance therapy.
 
@@ -34515,9 +34515,9 @@ It is an **interceptive** procedure, usually begun in the **early mixed dentitio
 
 #### 5. Indications
 
-**General rule** *(TPD Reference, p450)*: severe discrepancy between total tooth material and basal bone in a **Class I malocclusion with a good facial profile**. Mixed dentition analysis should show at least **8 to 10 mm** excess tooth material in an **unmutilated mandibular arch**.
+**General rule** *(TPD4 Reference, p485)*: severe discrepancy between total tooth material and basal bone in a **Class I malocclusion with a good facial profile**. Mixed dentition analysis should show at least **8 to 10 mm** excess tooth material in an **unmutilated mandibular arch**. The indication must fit the patient's **needs and biologic characteristics** and fulfil the desired objectives.
 
-**List in TPD** *(p450)*
+**List in TPD4 Reference** *(p485)*
 
 * Premature loss of deciduous teeth.
 * Arch length deficiency and tooth size discrepancy.
@@ -34539,7 +34539,7 @@ It is an **interceptive** procedure, usually begun in the **early mixed dentitio
 
 #### 6. Contraindications
 
-| TPD Reference, p450 | TOP Reference, p417 |
+| TPD4 Reference, p485 | TOP Reference, p417 |
 | :--- | :--- |
 | Congenitally missing lower second premolars; unilateral congenital absence of teeth | Congenital absence of teeth providing space |
 | Extensive caries of permanent first molars | Same, where it requires their removal |
@@ -34558,12 +34558,12 @@ It is an **interceptive** procedure, usually begun in the **early mixed dentitio
 4. Dental **midlines coincide**.
 5. **Neither open bite nor deep bite.**
 
-**Conflict (how much crowding):** TPD 8 to 10 mm for the arch *(p450)*, but "not less than 5 to 7 mm" according to most authors *(p451)*; TOP 10 mm or more, or at least 5 mm in every quadrant *(p417)*.
+**Conflict (how much crowding):** TPD4 8 to 10 mm for the arch *(p485)*, but "not less than 5 to 7 mm" according to most authors *(p486)*; TOP 10 mm or more, or at least 5 mm in every quadrant *(p417)*.
 
 
 #### 7. Advantages
 
-*(TPD Reference, p450)*
+*(TPD4 Reference, p485)*
 
 * **Physiologic:** teeth are guided by physiologic forces.
 * Removal of the deciduous canine allows **spontaneous alignment** of crowded incisors, which simplifies later appliance treatment.
@@ -34579,7 +34579,7 @@ It is an **interceptive** procedure, usually begun in the **early mixed dentitio
 
 #### 8. Disadvantages
 
-*(TPD Reference, p450)*
+*(TPD4 Reference, p485-486)*
 
 * Not applicable in Class II and III; avoided in **Class II division 2**. May **increase overbite**.
 * **Psychological trauma:** four teeth extracted each time, on three or four occasions.
@@ -34602,21 +34602,21 @@ It is an **interceptive** procedure, usually begun in the **early mixed dentitio
 
 #### 9. Role of the Pedodontist
 
-*(TPD Reference, p454)*
+*(TPD4 Reference, p489)*
 
 1. The pedodontist **observes** the problem and decides that serial extraction might be appropriate.
 2. Explains the plan to the patient or parents and **refers** to the orthodontist.
 3. The orthodontist decides the sequence and **communicates** with the pedodontist.
 4. The orthodontist explains the plan to the parents and warns that **further orthodontic treatment may be needed**.
-5. The pedodontist carries out the planned extractions, and so shares in the decision.
+5. The pedodontist carries out the planned extractions, and so **shares in the decision-making**; the orthodontist then has no reason to question it.
 
 
 #### 10. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** coined by, fathered by? **Kjellgren 1929** coined it; **Nance** is the father *(TPD p449, p454)*.
-* **Catch question:** which malocclusion? **Class I** only, with a good profile *(TPD p449-450)*.
-* **Catch question:** which bite worsens? Overbite may **increase** *(TPD p450)*.
-* **Catch question:** what is ditching? The space left when the canine leans distally and the second premolar mesially *(TPD p450; TOP p418)*.
+* **Catch question:** coined by, fathered by? **Kjellgren 1929** coined it; **Nance** is the father *(TPD4 p484, p489)*.
+* **Catch question:** which malocclusion? **Class I** only, with a good profile *(TPD4 p484-485)*.
+* **Catch question:** which bite worsens? Overbite may **increase** *(TPD4 p485)*.
+* **Catch question:** what is ditching? The space left when the canine leans distally and the second premolar mesially *(TPD4 p486; TOP p418)*.
 
 
 #### 11. Must-Draw Diagram: Case Selection
@@ -34630,10 +34630,10 @@ Draw two columns, **suitable** (Class I, severe crowding, good profile, all teet
 
 | Feature | Suitable | Unsuitable |
 | --- | --- | --- |
-| Molar relation | Class I on both sides (TOP p417) | Severe Class II or III (TPD p450) |
-| Crowding | 8 to 10 mm or more (TPD p450) | Mild; can be stripped (TPD p450) |
+| Molar relation | Class I on both sides (TOP p417) | Severe Class II or III (TPD4 p485) |
+| Crowding | 8 to 10 mm or more (TPD4 p485) | Mild; can be stripped (TPD4 p485) |
 | Bite | Neither open nor deep (TOP p417) | Deep or open bite |
-| Teeth | All present and sound (TPD p451) | Missing second premolars, carious first molars (TPD p450) |
+| Teeth | All present and sound (TPD4 p486) | Missing second premolars, carious first molars (TPD4 p485) |
 
 
 > [!IMPORTANT]
@@ -34641,18 +34641,18 @@ Draw two columns, **suitable** (Class I, severe crowding, good profile, all teet
 
 
 ### High-Yield Viva Voce Pearls
-- Define serial extraction. (Answer: The correctly timed removal of certain deciduous and permanent teeth in mixed dentition cases with dentoalveolar disproportion to alleviate crowding, let unerupted teeth guide themselves and lessen appliance therapy [TPD p449].)
-- Who coined the term serial extraction? (Answer: Kjellgren, 1929 [TPD p449].)
-- Who is the father of serial extraction? (Answer: Nance [TPD p454; TOP p416].)
-- What did Hotz call the procedure? (Answer: Guidance of eruption [TPD p449].)
-- What did Bunon propose in 1743? (Answer: Removal of deciduous teeth for better alignment of permanent teeth [TPD p449].)
-- Name the two principles. (Answer: Arch length-tooth material discrepancy and physiologic tooth movement [TPD p449-450].)
-- In which malocclusion is it most effective? (Answer: Class I [TPD p449].)
-- How much discrepancy is needed? (Answer: At least 8 to 10 mm in TPD; 10 mm or more in TOP [TPD p450; TOP p417].)
-- Which congenitally missing tooth contraindicates it? (Answer: The lower second premolar [TPD p450].)
+- Define serial extraction. (Answer: The correctly timed removal of certain deciduous and permanent teeth in mixed dentition cases with dentoalveolar disproportion to alleviate crowding, let unerupted teeth guide themselves and lessen appliance therapy [TPD4 p484].)
+- Who coined the term serial extraction? (Answer: Kjellgren, 1929 [TPD4 p484].)
+- Who is the father of serial extraction? (Answer: Nance [TPD4 p489; TOP p416].)
+- What did Hotz call the procedure? (Answer: Guidance of eruption [TPD4 p485].)
+- What did Bunon propose in 1743? (Answer: Removal of deciduous teeth for better alignment of permanent teeth [TPD4 p484].)
+- Name the two principles. (Answer: Arch length-tooth material discrepancy and physiologic tooth movement [TPD4 p484-485].)
+- In which malocclusion is it most effective? (Answer: Class I [TPD4 p484].)
+- How much discrepancy is needed? (Answer: At least 8 to 10 mm in TPD4; 10 mm or more in TOP [TPD4 p485; TOP p417].)
+- Which congenitally missing tooth contraindicates it? (Answer: The lower second premolar [TPD4 p485].)
 - What is ditching? (Answer: Distal inclination of the canine and mesial inclination of the second premolar, leaving a gap [TOP p418].)
-- How long does the treatment take? (Answer: 2 to 3 years [TPD p450].)
-- Which habit may develop during treatment? (Answer: Tongue thrust [TPD p450].)
+- How long does the treatment take? (Answer: 2 to 3 years [TPD4 p486].)
+- Which habit may develop during treatment? (Answer: Tongue thrust [TPD4 p486].)
 - State TOP's rule for each quadrant. (Answer: Discrepancy of at least 5 mm in all quadrants [TOP p417].)
 
 
@@ -34663,15 +34663,15 @@ Draw two columns, **suitable** (Class I, severe crowding, good profile, all teet
 **Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 9 min read
 
 ### High-Yield Key Points
-- Dewel C-D-4; Tweed D-C-4; Nance D-4-C; Moyer B-C-D-4 (TPD Reference, p454).
-- Deciduous canines are removed at about 8.5 years as upper laterals erupt (TPD p451; TOP Reference, p417).
-- First deciduous molars go when the first premolar root is half formed, at about 9.5 years (TPD p451; TOP p417).
-- Removal of the first premolar is the most important stage: recheck the case first (TPD p451; TOP p418).
-- Tweed keeps the deciduous canine to retard the permanent canine (TPD p451; TOP p418).
-- If the lower canine leads, enucleate the premolar or remove the second deciduous molar later (TPD p451; TOP p417-418).
+- Dewel C-D-4; Tweed D-C-4; Nance D-4-C; Moyer B-C-D-4 (TPD4 Reference, p489).
+- Deciduous canines are removed at about 8.5 years as upper laterals erupt (TPD4 p486; TOP Reference, p417).
+- First deciduous molars go when the first premolar root is half formed, at about 9.5 years (TPD4 p486; TOP p417).
+- Removal of the first premolar is the most important stage: recheck the case first (TPD4 p486; TOP p418).
+- Tweed keeps the deciduous canine to retard the permanent canine (TPD4 p487; TOP p418).
+- If the lower canine leads, enucleate the premolar or remove the second deciduous molar later (TPD4 p486; TOP p417-418).
 
 > [!TIP]
-> **Clinical Pearl:** Every step before the first premolar can be stopped; once a premolar is out the plan is fixed, so reassess with fresh records before that visit (TPD p451; TOP p418).
+> **Clinical Pearl:** Every step before the first premolar can be stopped; once a premolar is out the plan is fixed, so reassess with fresh records before that visit (TPD4 p486; TOP p418).
 
 > [!NOTE]
 > **Layman's Intuition — Musical Chairs in Order:**
@@ -34683,13 +34683,13 @@ Draw two columns, **suitable** (Class I, severe crowding, good profile, all teet
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
 * **Long Essay (15 Marks):** Describe the technique and stages of serial extraction with the different methods.
-* **Short Notes (5 Marks each), from the TPD questionnaire (p454):** (a) Dewel method; (b) Tweed method; (c) Nance method; (d) Moyer method.
+* **Short Notes (5 Marks each), from the TPD4 questionnaire (p489):** (a) Dewel method; (b) Tweed method; (c) Nance method; (d) Moyer method.
 * **Brief Answers (2 Marks each):** (1) When is the first premolar extracted?; (2) Enucleation; (3) Diagnostic records for serial extraction; (4) Why does Tweed keep the deciduous canine?
 
 
 #### 2. Diagnosis and Treatment Plan
 
-*(TPD Reference, p451)*
+*(TPD4 Reference, p486)*
 
 * **Timing and sequencing** are the key to success.
 * The technique has a period of **incisor adjustment** followed by a period of **canine adjustment**.
@@ -34708,7 +34708,7 @@ Draw two columns, **suitable** (Class I, severe crowding, good profile, all teet
 
 #### 3. Stage 1: Removal of Deciduous Canines
 
-*(TPD Reference, p451)*
+*(TPD4 Reference, p486)*
 
 * **Purpose:** eruption and optimal alignment of the **lateral incisors**. It also prevents mesial migration of canines into severe malpositions (as printed).
 * **When:** all four, as the upper permanent lateral incisors are erupting, at about **8.5 years**.
@@ -34718,7 +34718,7 @@ Draw two columns, **suitable** (Class I, severe crowding, good profile, all teet
 
 #### 4. Stage 2: Removal of First Deciduous Molars
 
-*(TPD Reference, p451)*
+*(TPD4 Reference, p486)*
 
 * **Purpose:** early eruption of the **first premolar**, ideally before the canine. This often fails in the lower arch.
 * **When:** first premolar root **half formed**, at about **9.5 years**. At 8.5 years the premolar has not reached half root length *(TOP Reference, p417)*.
@@ -34733,7 +34733,7 @@ Draw two columns, **suitable** (Class I, severe crowding, good profile, all teet
 
 #### 5. Stage 3: Removal of Erupting First Premolars
 
-*(TPD Reference, p451)*
+*(TPD4 Reference, p486)*
 
 * **When:** the upper permanent canine has **just emerged through the oral mucosa**.
 * The **most important stage**: recheck that the case is still suitable. TOP also insists on reassessment before this step *(TOP Reference, p418)*.
@@ -34742,21 +34742,21 @@ Draw two columns, **suitable** (Class I, severe crowding, good profile, all teet
 
 #### 6. Selection of Teeth for Extraction
 
-*(TPD Reference, p451, box read from page image. Each entry means the tooth in all four quadrants)*
+*(TPD4 Reference, p486, box "Desired outcome for selection of teeth for extraction". Each entry means the tooth in all four quadrants)*
 
 | Teeth removed | Effect |
 | :--- | :--- |
-| **C** | Maximum self-improvement in incisor crowding, with greatest interception of lingual crossbite of 1 and 2 |
-| **D** | Earliest eruption of 4, but less speed and amount of improvement in incisor crowding because C is retained; limited application |
-| **C and D together** | A compromise between rapid incisor improvement and early eruption of 4. Distal translation is reduced, and **3 and 4 are often impacted** |
-| **Enucleation of 3 buds** | Permits maximum distal translation of 4. Undesirable in certain cases: excessive chin and less resistance of anterior teeth for final space closure |
+| **All primary canines (C)** | Maximum self-improvement in crowding, with the greatest interception of **lingual crossbite** in the anterior region |
+| **All primary first molars (D)** | **Earliest eruption of the first premolars**, but less speed and amount of improvement in anterior crowding because the canine is retained; limited application |
+| **Canines and primary first molars (C and D)** | A **compromise** between rapid improvement of the anteriors and early eruption of the first premolars. **Reduced distal translation** |
+| **Enucleation of permanent canine buds (3)** | Maximum **distal translation of the first premolars**; undesirable in certain cases because it reduces the **resistance value of the anterior teeth** for final space closure |
 
-**Print point:** the last two bullets are garbled in print. The third reads "eruption of" with the tooth symbol misplaced, and the fourth prints enucleation of the **3** (canine) buds. The table gives the printed tooth numbers; check the page before quoting them.
+**From the 3rd edition only** *(TPD Reference, p451)*: with C and D together, **3 and 4 are often impacted**; enucleation is also undesirable where there is an excessive chin. There the box used tooth symbols, partly misplaced; the 4th edition writes the teeth out in words.
 
 
 #### 7. Dewel Method: C-D-4
 
-*(TPD Reference, p452-453; TOP Reference, p417)*
+*(TPD4 Reference, p487-488; TOP Reference, p417)*
 
 1. **8 to 9 years:** extract the four **deciduous canines** to align the incisors.
 2. **One year later:** extract the four **deciduous first molars**, so eruption of the first premolars is accelerated.
@@ -34769,7 +34769,7 @@ TOP dates the sequence **Dewel 1978** *(p417)*.
 
 #### 8. Tweed Method: D-C-4
 
-*(TPD Reference, p451-452; TOP Reference, p418)*
+*(TPD4 Reference, p487; TOP Reference, p418)*
 
 1. **About 8 years:** extract all four **deciduous first molars**. **Keep the deciduous canines** to retard eruption of the permanent canines, unless there is unhealthy soft tissue around the lower incisors or blocked out maxillary incisors.
 2. **After 4 to 10 months:** the first premolars have erupted to gum level. Do not remove them until their **crowns are through alveolar bone**.
@@ -34782,11 +34782,11 @@ TOP dates the sequence **Dewel 1978** *(p417)*.
 
 #### 9. Nance and Moyer Methods
 
-**Nance: D-4-C** *(TPD Reference, p453)*
+**Nance: D-4-C** *(TPD4 Reference, p488)*
 
 * Similar to Tweed. Extract deciduous first molars, then **first premolars**, then deciduous canines. Canines erupt in alignment.
 
-**Moyer: B-C-D-4** *(TPD p453)*
+**Moyer: B-C-D-4** *(TPD4 p488)*
 
 * Indicated when crowding is in the **central incisor region**.
 
@@ -34798,11 +34798,11 @@ TOP dates the sequence **Dewel 1978** *(p417)*.
 
 #### 10. High-Yield Viva Pearls & Rapid Review
 
-* **Sequence code:** Dewel **C**-D-4; Tweed **D-C**-4; Nance **D-4**-C; Moyer **B**-C-D-4 *(TPD p454)*.
-* **Catch question:** Tweed versus Nance? Tweed removes 4 **together with** C; Nance removes 4 **before** C *(TPD p452-453)*.
-* **Catch question:** which method starts with incisors? Moyer *(TPD p453)*.
+* **Sequence code:** Dewel **C**-D-4; Tweed **D-C**-4; Nance **D-4**-C; Moyer **B**-C-D-4 *(TPD4 p489)*.
+* **Catch question:** Tweed versus Nance? Tweed removes 4 **together with** C; Nance removes 4 **before** C *(TPD4 p487-488)*.
+* **Catch question:** which method starts with incisors? Moyer *(TPD4 p488)*.
 * **Catch question:** why not extract D at 8 years by the book's own rule? The premolar root is not yet half formed, so eruption may be delayed rather than hastened *(TOP p417)*. Tweed accepts this age.
-* **Age ladder:** C at 8.5, D at 9.5, 4 when the upper 3 emerges *(TPD p451)*.
+* **Age ladder:** C at 8.5, D at 9.5, 4 when the upper 3 emerges *(TPD4 p486)*.
 
 
 #### 11. Must-Draw Diagram: Four Sequences
@@ -34812,7 +34812,7 @@ Draw four rows, **Dewel, Tweed, Nance and Moyer**, with the teeth removed at eac
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Four Methods of Serial Extraction (TPD p451-453)
+##### Four Methods of Serial Extraction (TPD4 p487-488)
 
 | Method | Sequence | Start | Special point |
 | --- | --- | --- | --- |
@@ -34827,20 +34827,20 @@ Draw four rows, **Dewel, Tweed, Nance and Moyer**, with the teeth removed at eac
 
 
 ### High-Yield Viva Voce Pearls
-- What is Dewel's sequence? (Answer: C-D-4 [TPD p454].)
-- What is Tweed's sequence? (Answer: D-C-4 [TPD p454].)
-- What is Nance's sequence? (Answer: D-4-C [TPD p454].)
-- What is Moyer's sequence? (Answer: B-C-D-4 [TPD p454].)
-- Why are deciduous canines removed first in Dewel's method? (Answer: To create space for alignment of the incisors [TPD p452].)
-- Why does Tweed retain the deciduous canine? (Answer: To retard eruption of the permanent canine [TPD p451].)
-- At what root stage of the first premolar is D removed? (Answer: Half formed, at about 9.5 years [TPD p451].)
-- When is the first premolar extracted? (Answer: When the upper permanent canine has just emerged through the oral mucosa [TPD p451].)
-- What is the modified Dewel technique? (Answer: Enucleation of the first premolars at the time of extraction of the first deciduous molars [TPD p453].)
-- When is Moyer's method indicated? (Answer: When crowding is in the central incisor region [TPD p453].)
-- Which analysis is used in the lower arch? (Answer: Carey's analysis [TPD p451].)
-- How can enucleation be avoided? (Answer: Remove the deciduous second molar about 6 months after the first, so the premolar moves distally [TPD p451].)
-- Which stage is the most important? (Answer: Removal of the erupting first premolars [TPD p451].)
-- When did Tweed propose his sequence? (Answer: 1966 [TPD p451; TOP p418].)
+- What is Dewel's sequence? (Answer: C-D-4 [TPD4 p489].)
+- What is Tweed's sequence? (Answer: D-C-4 [TPD4 p489].)
+- What is Nance's sequence? (Answer: D-4-C [TPD4 p489].)
+- What is Moyer's sequence? (Answer: B-C-D-4 [TPD4 p489].)
+- Why are deciduous canines removed first in Dewel's method? (Answer: To create space for alignment of the incisors [TPD4 p487].)
+- Why does Tweed retain the deciduous canine? (Answer: To retard eruption of the permanent canine [TPD4 p487].)
+- At what root stage of the first premolar is D removed? (Answer: Half formed, at about 9.5 years [TPD4 p486].)
+- When is the first premolar extracted? (Answer: When the upper permanent canine has just emerged through the oral mucosa [TPD4 p486].)
+- What is the modified Dewel technique? (Answer: Enucleation of the first premolars at the time of extraction of the first deciduous molars [TPD4 p488].)
+- When is Moyer's method indicated? (Answer: When crowding is in the central incisor region [TPD4 p488].)
+- Which analysis is used in the lower arch? (Answer: Carey's analysis [TPD4 p486].)
+- How can enucleation be avoided? (Answer: Remove the deciduous second molar about 6 months after the first, so the premolar moves distally [TPD4 p486].)
+- Which stage is the most important? (Answer: Removal of the erupting first premolars [TPD4 p486].)
+- When did Tweed propose his sequence? (Answer: 1966 [TPD4 p487; TOP p418].)
 
 
 ---
@@ -83051,13 +83051,13 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Serial extraction** | Correctly timed removal of certain deciduous and permanent teeth in the mixed dentition | TPD p449 |
-| **Names** | Bunon 1743; Kjellgren 1929 coined it; Nance 1940 father; Hotz guidance of eruption | TPD p449; TOP p416 |
-| **Case** | Class I, good profile, 8 to 10 mm or more | TPD p450 |
-| **Dewel** | C-D-4, from 8 to 9 years | TPD p452 |
-| **Tweed** | D-C-4, from 8 years, keeps C | TPD p451-452 |
-| **Nance** | D-4-C | TPD p453 |
-| **Moyer** | B-C-D-4, gaps of 7 to 8 months | TPD p453 |
+| **Serial extraction** | Correctly timed removal of certain deciduous and permanent teeth in the mixed dentition | TPD4 p484 |
+| **Names** | Bunon 1743; Kjellgren 1929 coined it; Nance 1940 father; Hotz guidance of eruption | TPD4 p484-485; TOP p416 |
+| **Case** | Class I, good profile, 8 to 10 mm or more | TPD4 p485 |
+| **Dewel** | C-D-4, from 8 to 9 years | TPD4 p487 |
+| **Tweed** | D-C-4, from 8 years, keeps C | TPD4 p487 |
+| **Nance** | D-4-C | TPD4 p488 |
+| **Moyer** | B-C-D-4, gaps of 7 to 8 months | TPD4 p488 |
 | **Ditching** | Canine leans distally, second premolar mesially | TOP p418 |
 | **Timely extraction** | No permanent teeth removed; Stemm 1973; 4 to 9 mm | TOP p418-419 |
 | **Wilkinson's extraction** | First molars, before the second molar erupts | TOP p419 |

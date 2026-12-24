@@ -4463,7 +4463,7 @@ def _svg_ch35_gerber():
 
 
 def _svg_ch36_selection():
-    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="SERIAL EXTRACTION: CASE SELECTION (TPD p450; TOP p417-418)")]
+    p = [_SVG_OPEN.format(w=820, h=440), _TITLE.format(x=410, t="SERIAL EXTRACTION: CASE SELECTION (TPD4 p485; TOP p417-418)")]
     p.append(_panel(20, 48, 260, 376, "SUITABLE", "#34d399") + _lines(38, 104, ["Class I molars, both sides", "Good facial profile", "Crowding 8 to 10 mm or more", "All teeth present and sound", "Midlines coincide", "No open bite, no deep bite", "Early mixed dentition"], 15.5, 44))
     p.append(_panel(290, 48, 260, 376, "UNSUITABLE", "#f43f5e") + _lines(308, 104, ["Severe Class II or III", "Mild crowding, spaced arch", "Missing lower second premolar", "Carious first molars", "Cleft lip and palate", "Deep bite, open bite", "Crossbite, rotations"], 15.5, 44))
     p.append(_panel(560, 48, 240, 376, "DITCHING", "#fbbf24") + _gum(576, 240, 208, 90))
@@ -4475,7 +4475,7 @@ def _svg_ch36_selection():
 
 
 def _svg_ch36_methods():
-    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="FOUR SEQUENCES OF SERIAL EXTRACTION (TPD p451-454)")]
+    p = [_SVG_OPEN.format(w=820, h=480), _TITLE.format(x=410, t="FOUR SEQUENCES OF SERIAL EXTRACTION (TPD4 p487-489)")]
     T = {"B": ("B", "lateral incisors"), "C": ("C", "canines"), "D": ("D", "first molars"), "4": ("4", "first premolars"), "C4": ("C + 4", "together"), "3": ("3", "canines align")}
     rows = [("DEWEL", "C-D-4", "#38bdf8", ["C", "D", "4"], ["8-9 yr", "1 year", "erupting"]),
             ("TWEED", "D-C-4", "#fbbf24", ["D", "C4"], ["8 yr", "4-10 mo"]),
@@ -13981,14 +13981,14 @@ FLASHCARDS = {
         {"q": "Wits in Class II?", "a": "BO behind AO (TPD p382)."}
     ],
     "ortho_ch36_serial_extraction_basis": [
-        {"q": "Who coined serial extraction?", "a": "Kjellgren, 1929 (TPD p449)."},
-        {"q": "Father of serial extraction?", "a": "Nance (TPD p454)."},
-        {"q": "Which malocclusion suits it?", "a": "Class I (TPD p449)."}
+        {"q": "Who coined serial extraction?", "a": "Kjellgren, 1929 (TPD4 p484)."},
+        {"q": "Father of serial extraction?", "a": "Nance (TPD4 p489)."},
+        {"q": "Which malocclusion suits it?", "a": "Class I (TPD4 p484)."}
     ],
     "ortho_ch36_serial_extraction_methods": [
-        {"q": "Dewel's sequence?", "a": "C-D-4 (TPD p454)."},
-        {"q": "Tweed's sequence?", "a": "D-C-4 (TPD p454)."},
-        {"q": "Moyer's sequence?", "a": "B-C-D-4 (TPD p454)."}
+        {"q": "Dewel's sequence?", "a": "C-D-4 (TPD4 p489)."},
+        {"q": "Tweed's sequence?", "a": "D-C-4 (TPD4 p489)."},
+        {"q": "Moyer's sequence?", "a": "B-C-D-4 (TPD4 p489)."}
     ],
     "ortho_ch36_timely_wilkinson_extraction": [
         {"q": "Teeth spared in timely extraction?", "a": "Permanent teeth (TOP p418)."},
