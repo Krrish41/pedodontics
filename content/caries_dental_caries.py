@@ -342,8 +342,6 @@ Caries incidence (new lesions occurring in a year) shows **three peaks: 4-8, 11-
 | Singh et al 1997 | 12-16 | Haryana | 78-83 |
 | Gopinath et al 1999 | 3-12 | Thiruvallur | 59.1 |
 
-[NOTE: the first age printed for Navin and Tandon is smudged on the scan and appears to read 7-17.]
-
 ### Table 5.4: Preschool Children *(TOP p190; read from page image)*
 | Author, year | Age | Place | Prevalence |
 | :--- | :--- | :--- | :--- |

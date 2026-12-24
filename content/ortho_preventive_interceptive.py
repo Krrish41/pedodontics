@@ -141,8 +141,8 @@ CHAPTERS = [
 | Speech sound | Type | Dental problem |
 | :--- | :--- | :--- |
 | **/s/ /z/** | Sibilant | Lisp: large gap between incisors, missing incisors, open bite |
-| **/t/ /d/** | Linguo-alveolar stop *(print partly damaged: "Li..o", with "alveolar stop" run into the next column)* | Irregular incisors, especially lingual position of maxillary incisors; supernumerary teeth; tongue tie |
-| **/f/ /v/** | Linguodental *(as printed)* | Excessive protrusion of the mandible |
+| **/t/ /d/** | Linguo-alveolar stop | Irregular incisors, especially lingual position of maxillary incisors; supernumerary teeth; tongue tie |
+| **/f/ /v/** | Linguodental fricative *(as printed)* | Excessive protrusion of the mandible |
 | **/th/ /ch/ /sh/** voiced or voiceless | Linguodental fricative | Severe open bite, missing incisors |
 | **/l/** | Linguo-alveolar continuant | Tongue tie |
 

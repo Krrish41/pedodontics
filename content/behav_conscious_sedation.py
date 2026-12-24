@@ -716,7 +716,9 @@ At the end, nitrous oxide escapes into the alveoli so rapidly that the oxygen pr
 * Barbiturates: more toxicity with other CNS depressants; inactive, debilitated and elderly patients are more susceptible; nausea, vomiting, laryngospasm.
 * Nitrous oxide: mild analgesia; teratogenicity and spontaneous abortion risk in pregnancy.
 
-**Reversal column:** benzodiazepines - flumazenil 0.2 mg over 15 seconds, may repeat at 1 min; opioids - naloxone 0.4 mg, then 0.1-0.2 mg every 2-3 min. None is given for the others."""
+**Reversal column:** benzodiazepines - flumazenil 0.2 mg over 15 seconds, may repeat at 1 min; opioids - naloxone 0.4 mg, then 0.1-0.2 mg every 2-3 min. None is given for the others.
+
+[WARNING] Extra, not in the book: the adult midazolam maximum of "2 mg/kg" is quoted as printed (p283) and is far too high; the same row gives an average total of 5 mg, and 0.2 mg/kg for the elderly. Titrate in 1 to 2.5 mg steps; do not use 2 mg/kg."""
             },
             {
                 "title": "7. Research on Midazolam",

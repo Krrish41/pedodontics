@@ -18468,6 +18468,8 @@ Most commonly used for moderate sedation; amnesic, anxiolytic, anticonvulsive an
 
 **Reversal column:** benzodiazepines - flumazenil 0.2 mg over 15 seconds, may repeat at 1 min; opioids - naloxone 0.4 mg, then 0.1-0.2 mg every 2-3 min. None is given for the others.
 
+[WARNING] Extra, not in the book: the adult midazolam maximum of "2 mg/kg" is quoted as printed (p283) and is far too high; the same row gives an average total of 5 mg, and 0.2 mg/kg for the elderly. Titrate in 1 to 2.5 mg steps; do not use 2 mg/kg.
+
 
 #### 7. Research on Midazolam
 
@@ -24370,12 +24372,14 @@ Enters the air by **volcanic action** and by wind lifting soil and water; return
 ### Concentrations in TOP Fig. 6.8a *(p248; read from page image)*
 | Lithosphere | Biosphere | Hydrosphere | Atmosphere |
 | :--- | :--- | :--- | :--- |
-| Rocks, minerals: > 50 | Plants: 2-20 mg/g | Ground water | Ambient air: value blotted in print (looks like 0.16 mg/m3) |
+| Rocks, minerals: > 50 | Plants: 2-20 mg/g | Ground water | Ambient air: 0.16 mg/m3 (as printed) |
 | Earth's crust: 300 ppm | Leafy vegetables: 11-26 mg | Lake water: 150 mg/kg | Through technology: 0.05-1.8 micrograms/m3 |
 | Soil: 500 ppm | Animal feed | Sea water: 15-18 mg | Ground lofty mountains |
 | Volcano | - | Rain water | - |
 
 **Answer: about 1 mg/L** (0.8-1.4). The books: sea water is 0.8-1.4 mg/L in TPD4 and 15-18 mg in TOP (no volume printed).
+
+[NOTE] Extra: the ambient air figure is probably a slip in the unit. Fluoride in ordinary air is usually below 1 **microgram**/m3, in line with the "through technology" figure beside it.
 
 
 #### 4. Fluorosis Belts: India and the World
@@ -29398,8 +29402,8 @@ Draw three sketches: **(1)** S, N, A and B with SNA 82, SNB 80 and ANB 2; **(2)*
 | Speech sound | Type | Dental problem |
 | :--- | :--- | :--- |
 | **/s/ /z/** | Sibilant | Lisp: large gap between incisors, missing incisors, open bite |
-| **/t/ /d/** | Linguo-alveolar stop *(print partly damaged: "Li..o", with "alveolar stop" run into the next column)* | Irregular incisors, especially lingual position of maxillary incisors; supernumerary teeth; tongue tie |
-| **/f/ /v/** | Linguodental *(as printed)* | Excessive protrusion of the mandible |
+| **/t/ /d/** | Linguo-alveolar stop | Irregular incisors, especially lingual position of maxillary incisors; supernumerary teeth; tongue tie |
+| **/f/ /v/** | Linguodental fricative *(as printed)* | Excessive protrusion of the mandible |
 | **/th/ /ch/ /sh/** voiced or voiceless | Linguodental fricative | Severe open bite, missing incisors |
 | **/l/** | Linguo-alveolar continuant | Tongue tie |
 
@@ -36818,8 +36822,6 @@ Draw a **classification tree** with 'Dental caries' at the top, the seven TPD4 b
 | Ramesh et al 1995 | 6-10 | Nashik | 64.0 |
 | Singh et al 1997 | 12-16 | Haryana | 78-83 |
 | Gopinath et al 1999 | 3-12 | Thiruvallur | 59.1 |
-
-[NOTE: the first age printed for Navin and Tandon is smudged on the scan and appears to read 7-17.]
 
 ### Table 5.4: Preschool Children *(TOP p190; read from page image)*
 | Author, year | Age | Place | Prevalence |

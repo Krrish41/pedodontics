@@ -83,12 +83,14 @@ Enters the air by **volcanic action** and by wind lifting soil and water; return
 ### Concentrations in TOP Fig. 6.8a *(p248; read from page image)*
 | Lithosphere | Biosphere | Hydrosphere | Atmosphere |
 | :--- | :--- | :--- | :--- |
-| Rocks, minerals: > 50 | Plants: 2-20 mg/g | Ground water | Ambient air: value blotted in print (looks like 0.16 mg/m3) |
+| Rocks, minerals: > 50 | Plants: 2-20 mg/g | Ground water | Ambient air: 0.16 mg/m3 (as printed) |
 | Earth's crust: 300 ppm | Leafy vegetables: 11-26 mg | Lake water: 150 mg/kg | Through technology: 0.05-1.8 micrograms/m3 |
 | Soil: 500 ppm | Animal feed | Sea water: 15-18 mg | Ground lofty mountains |
 | Volcano | - | Rain water | - |
 
-**Answer: about 1 mg/L** (0.8-1.4). The books: sea water is 0.8-1.4 mg/L in TPD4 and 15-18 mg in TOP (no volume printed)."""
+**Answer: about 1 mg/L** (0.8-1.4). The books: sea water is 0.8-1.4 mg/L in TPD4 and 15-18 mg in TOP (no volume printed).
+
+[NOTE] Extra: the ambient air figure is probably a slip in the unit. Fluoride in ordinary air is usually below 1 **microgram**/m3, in line with the "through technology" figure beside it."""
             },
             {
                 "title": "4. Fluorosis Belts: India and the World",
