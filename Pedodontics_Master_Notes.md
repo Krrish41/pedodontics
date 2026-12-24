@@ -15317,13 +15317,13 @@ Draw **five spokes** around "Dental fear" (pain, betrayal, loss of control, unkn
 **Category:** Behaviour Management | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
 
 ### High-Yield Key Points
-- Fear and anxiety are assessed in two ways: observation of the child's behavior during treatment, or reports by the child or the parent (most often the mother) on psychometric scales (TPD Reference, p207-208).
-- Corah's DAS (Corah and Pantera, 1969): the most widely used; four items scored 1-5, total 20; 9-12 moderate, 13-14 high, 15-20 severe; self-administered in 2 minutes (TPD Reference, p208).
-- Kleinknecht's DFS: second most used; 27 items (1973) reduced to 20 (1984); summed score 20-100 (TPD Reference, p209).
-- Children's fear survey schedule (Scherer and Nakamura, 1968): 80 items, 5-point Likert; dental subscale CFSS-DS (Cuthbert and Melamed) 15 items, range 15-75, 38 or more = clinical dental fear (TPD Reference, p209).
-- MDAS (Humphris et al, 1995): fifth question on local anesthetic; range 5-25; cut off 19 or above = highly anxious, possibly phobic (TPD Reference, p210).
-- Dental anxiety question: 'Are you afraid of going to the dentist?' four responses scored 1-4 (TPD Reference, p210).
-- STAI (Spielberger, 1983): 40 questions in two sections, state and trait anxiety (TPD Reference, p210-211).
+- Fear and anxiety are assessed in two ways: observation of the child's behavior during treatment, or reports by the child or the parent (most often the mother) on psychometric scales (TPD4 Reference, p239).
+- Corah's DAS (Corah and Pantera, 1969): the most widely used; four items scored 1-5, total 20; 9-12 moderate, 13-14 high, 15-20 severe; self-administered in 2 minutes (TPD4 Reference, p240).
+- Kleinknecht's DFS: second most used; 27 items (1973) reduced to 20 (1984); summed score 20-100 (TPD4 Reference, p240).
+- Children's fear survey schedule (Scherer and Nakamura, 1968): 80 items, 5-point Likert; dental subscale CFSS-DS (Cuthbert and Melamed) 15 items, range 15-75, 38 or more = clinical dental fear (TPD4 Reference, p241).
+- MDAS (Humphris et al, 1995): fifth question on local anesthetic; range 5-25; cut off 19 or above = highly anxious, possibly phobic (TPD4 Reference, p241-242).
+- Dental anxiety question: 'Are you afraid of going to the dentist?' four responses scored 1-4 (TPD4 Reference, p242).
+- STAI (Spielberger, 1983): 40 questions in two sections, state and trait anxiety (TPD4 Reference, p242-243).
 
 > [!TIP]
 > **Clinical Pearl:** A two-minute DAS filled in the waiting room tells you before you start whether this patient needs a slower appointment; for children, the CFSS-DS (15 items, 38 or more) is the scale the chapter rates best.
@@ -15337,15 +15337,18 @@ Draw **five spokes** around "Dental fear" (pain, betrayal, loss of control, unkn
 #### 1. Likely Exam Questions & Classification of Scales
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Enumerate the fear and anxiety scales used in children. Discuss Corah's dental anxiety scale. (Questionnaire items 1-2, *TPD Reference, p213*.)
+* **Long Essay (15 Marks):** Enumerate the fear and anxiety scales used in children. Discuss Corah's dental anxiety scale. (Questionnaire items 1-2, *TPD4 Reference, p245*.)
 * **Short Notes (5 Marks each):** (a) Children's fear survey schedule (item 3); (b) Modified dental anxiety scale; (c) State-trait anxiety inventory.
 * **Brief Answers (2 Marks each):** (1) Scoring and cut-offs of DAS; (2) Who modified DAS and how? (3) CFSS-DS score range and clinical cut-off; (4) Define state and trait anxiety; (5) What is the dental anxiety question?
 
-### Two Methods of Assessment *(TPD Reference, p207-208)*
+### Background *(TPD4 Reference, p239)*
+Anxiety toward dentistry has stayed relatively constant over the past **50 years**. The chapter measures fear of dentists and dentistry as well as of dental pain.
+
+### Two Methods of Assessment *(TPD4 Reference, p239)*
 1. **Observation** of the child's reaction or behavior by the dentist or another person during treatment.
 2. **Reports** by the child himself or herself, or by the accompanying parent (most often the mother), using psychometric scales. Self reports for older children who can comprehend; parental reports for young children.
 
-### Commonly Used Fear and Anxiety Scales *(TPD Reference, p207)*
+### Commonly Used Fear and Anxiety Scales *(TPD4 Reference, p239)*
 | Used in adults and children | General scales for dental anxiety | Child-specific dental anxiety scales |
 | :--- | :--- | :--- |
 | Corah's dental anxiety scale (DAS) | Spielberger's state-trait anxiety inventory (STAI-S) | Children's fear survey schedule - dental subscale (CFSS-DS) |
@@ -15361,12 +15364,12 @@ Draw **five spokes** around "Dental fear" (pain, betrayal, loss of control, unkn
 | Fear of dental pain (FDP) questionnaire | - | - |
 | Single-item measures | - | - |
 
-[NOTE] Column placement follows the printed table's reading order *(TPD p207)*.
+[NOTE] Column placement checked on the page image *(TPD4 p239)*. In this book "VAS" stands for **Venham** anxiety scale, not visual analog scale.
 
 
 #### 2. Corah's Dental Anxiety Scale (DAS) and Modified DAS (MDAS)
 
-### Corah's Dental Anxiety Scale *(TPD Reference, p208)*
+### Corah's Dental Anxiety Scale *(TPD4 Reference, p240)*
 * The **most widely used** measure; originally based on a single-item question to measure "psychologic stress" (**Corah and Pantera, 1969**).
 * Four questions about scenarios varying in temporal and distal proximity to the dental experience; increased proximity believed to increase anxiety - the basis of other scales such as the dental anxiety inventory (DAI) (**Stouthard et al, 1993**).
 * A **four-item** measure; respondents choose the option closest to their likely response.
@@ -15374,7 +15377,7 @@ Draw **five spokes** around "Dental fear" (pain, betrayal, loss of control, unkn
 * **Advantages:** helps the dentist know what to expect and take measures; **self administered in the waiting room in 2 minutes**.
 * **Criticism:** range of scores **too narrow** for effective use in clinical studies.
 
-### Table 20.1: Corah's Dental Anxiety Scale, Revised (DAS-R) *(TPD Reference, p208; checked on page image)*
+### Table 20.1: Corah's Dental Anxiety Scale, Revised (DAS-R) *(TPD4 Reference, p240; checked on page image)*
 1. If you had to go to the dentist tomorrow for a check-up, how would you feel about it? (a) look forward to it as a reasonably enjoyable experience; (b) would not care one way or the other; (c) a little uneasy; (d) afraid it would be unpleasant and painful; (e) very frightened of what the dentist would do.
 2. When you are waiting in the dentist's office for your turn in the chair, how do you feel?
 3. When you are in the dentist's chair waiting while the dentist gets the drill ready to begin working on your teeth, how do you feel?
@@ -15389,14 +15392,14 @@ Options for 2-4: (a) relaxed; (b) a little uneasy; (c) tense; (d) anxious; (e) s
 | **13-14** | High anxiety |
 | **15-20** | Severe anxiety (or phobia); may be manageable with the dental concerns assessment but might require the help of a mental health therapist |
 
-[NOTE] The book prints no band for scores below 9 *(TPD p208, checked on the page image)*. The scoring is not printed on the form patients see.
+[NOTE] The book prints no band for scores below 9 *(TPD4 p240, checked on the page image)*. The scoring is not printed on the form patients see.
 
-### Modified Dental Anxiety Scale (MDAS) *(TPD Reference, p210)*
+### Modified Dental Anxiety Scale (MDAS) *(TPD4 Reference, p241-242)*
 * In **1995** Corah's DAS was modified by **Humphris et al** to overcome its shortcomings.
 * Added a **fifth question relating to local anesthetics**, a major cause of anxiety.
 * Answer options made the same for all five: **not anxious, slightly anxious, fairly anxious, very anxious, extremely anxious**, in clearer order.
 
-### Table 20.3: MDAS *(TPD Reference, p210)*
+### Table 20.3: MDAS *(TPD4 Reference, p242)*
 "Can you tell us how anxious you get, if at all, with your dental visit?"
 1. If you went to your dentist for treatment tomorrow, how would you feel?
 2. If you were sitting in the waiting room (waiting for treatment), how would you feel?
@@ -15412,7 +15415,7 @@ Options for 2-4: (a) relaxed; (b) a little uneasy; (c) tense; (d) anxious; (e) s
 
 #### 3. Kleinknecht's Dental Fear Survey and Children's Fear Survey Schedule
 
-### Kleinknecht's Dental Fear Survey (DFS) *(TPD Reference, p209)*
+### Kleinknecht's Dental Fear Survey (DFS) *(TPD4 Reference, p240)*
 * **Second most commonly used** measure of dental anxiety and fear.
 * Originally **27 items** (Kleinknecht et al, **1973**), reduced to **20 items** after factor analysis (Kleinknecht et al, **1984**).
 * Original 27: 2 avoidance items, 6 physiological arousal, 14 specific stimuli, 1 overall fear, 4 reactions of family and friends.
@@ -15420,40 +15423,40 @@ Options for 2-4: (a) relaxed; (b) a little uneasy; (c) tense; (d) anxious; (e) s
 * Items are almost universally summed: score **20 to 100**.
 * The DFS was not developed to give a single score but to show the variety of specific stimuli that elicit fear or avoidance and the patient's unique response.
 
-### Table 20.2: Kleinknecht's Dental Fear Survey *(TPD Reference, p209)*
+### Table 20.2: Kleinknecht's Dental Fear Survey *(TPD4 Reference, p241)*
 | Items | Response scale |
 | :--- | :--- |
 | 1. Has fear of dental work ever caused you to put off making an appointment? 2. ... to cancel or not appear for an appointment? | 1 never, 2 once or twice, 3 a few times, 4 often, 5 nearly every time |
 | When having dental work done: 3. my muscles become tense; 4. my breathing rate increases; 5. I perspire; 6. I feel nauseated and sick to my stomach; 7. my heart beats faster | Same 1-5 frequency scale |
 | 8. Making an appointment; 9. approaching the dentist's office; 10. sitting in the waiting room; 11. being seated in the dental chair; 12. the smell of the dentist's office; 13. seeing the dentist walk in; 14. seeing the anesthetic needle; 15. feeling the needle injected; 16. seeing the drill; 17. hearing the drill; 18. feeling the vibrations of the drill; 19. having your teeth cleaned; 20. all things considered, how fearful are you of having dental work done? | 1 none at all, 2 a little, 3 somewhat, 4 much, 5 very much |
 
-Form dated 1978, Kleinknecht, Klepac, Alexander *(TPD p209)*.
+Form dated 1978, Kleinknecht, Klepac, Alexander *(TPD4 p241)*.
 
-### Children's Fear Survey Schedule *(TPD Reference, p209-210)*
+### Children's Fear Survey Schedule *(TPD4 Reference, p241)*
 * Developed by **Scherer and Nakamura (1968)**; **80 items** on a **5-point Likert** scale; high reliability and validity, but its cumbersome nature has limited use.
 * **Dental subscale (CFSS-DS)** developed by **Cuthbert and Melamed**: **15 items**, each scored from "not afraid at all (1)" to "very much afraid (5)".
 * Total score **15 to 75**; a score of **38 or more** is associated with **clinical dental fear**.
 * Reliability and validity aptly demonstrated, but the items present specific moments of treatment (like the DFS) - the cognitive, physiological, behavioral and emotional aspects are not measured, undermining a claim to be a theoretically sound measure.
-* Points to remember: CFSS-DS is **best for usage in children** *(TPD p213)*.
+* Points to remember: CFSS-DS is **best for usage in children** *(TPD4 p245)*.
 
-**CFSS-DS items** *(TPD Reference, p210)*: dentists; doctors; injections (shots); having somebody examine your mouth; having to open your mouth; having a stranger touch you; having somebody look at you; the dentist drilling; the sight of the dentist drilling; the noise of the dentist drilling; having somebody put instruments in your mouth; choking; having to go to the hospital; people in white uniforms; having the nurse clean your teeth.
+**CFSS-DS items** *(TPD4 Reference, p241)*: dentists; doctors; injections (shots); having somebody examine your mouth; having to open your mouth; having a stranger touch you; having somebody look at you; the dentist drilling; the sight of the dentist drilling; the noise of the dentist drilling; having somebody put instruments in your mouth; choking; having to go to the hospital; people in white uniforms; having the nurse clean your teeth.
 
 
 #### 4. Dental Anxiety Question and State-Trait Anxiety Inventory
 
-### Dental Anxiety Question (DAQ) *(TPD Reference, p210)*
+### Dental Anxiety Question (DAQ) *(TPD4 Reference, p242)*
 * A **single-item** construct: "**Are you afraid of going to the dentist?**"
 * Four responses: "no," "a little," "yes, quite," "yes, very" - scored **1 to 4** in increasing anxiety; also used with a five-point scale.
 * Correlates well with Corah's DAS in adults and children.
 * Scale developers are skeptical of single items: no control for **response-set bias** (answers believed "correct") and no isolation of components of multidimensional constructs.
 * Useful and brief for **screening** highly anxious people, but tends to **overestimate** the prevalence of severe dental anxiety.
 
-### State-Trait Anxiety Inventory (STAI) *(TPD Reference, p210-211)*
+### State-Trait Anxiety Inventory (STAI) *(TPD4 Reference, p242-243)*
 * Developed in **1983** by **Spielberger**: **40 questions** in **two sections** to distinguish two types of anxiety.
 
-> **State anxiety:** "the anxiety state we experience when something causes us to feel appropriately and temporarily anxious and this anxiety then retreats until we feel 'normal' again." *(TPD Reference, p211)*
+> **State anxiety:** "the anxiety state we experience when something causes us to feel appropriately and temporarily anxious and this anxiety then retreats until we feel 'normal' again." *(TPD4 Reference, p242)*
 
-> **Trait anxiety:** "the 'preset' level of anxiety experienced by an individual who has a tendency to be more anxious; to react less appropriately to anxiety provoking stimuli." *(TPD Reference, p211)*
+> **Trait anxiety:** "the 'preset' level of anxiety experienced by an individual who has a tendency to be more anxious, to react less appropriately to anxiety provoking stimuli." *(TPD4 Reference, p242)*
 
 * Sections differ in item wording, response format and instructions; to control response sets, half the questions are positive emotions and half negative; positive items are **reverse scored**.
 * Not designed for dentistry but commonly used; significant positive correlation with CDAS.
@@ -15468,13 +15471,13 @@ Form dated 1978, Kleinknecht, Klepac, Alexander *(TPD p209)*.
 
 #### 5. High-Yield Viva Pearls & Rapid Review
 
-* **DAS:** Corah and Pantera **1969**; 4 items; total **20**; 9-12 / 13-14 / 15-20; **2 minutes** *(TPD p208)*.
-* **MDAS:** Humphris **1995**; 5 items (LA added); **5-25**; cut off **19** *(TPD p210)*.
-* **DFS:** 27 items (1973) to **20** (1984); **20-100** *(TPD p209)*.
-* **CFSS:** Scherer and Nakamura **1968**, 80 items; **CFSS-DS** Cuthbert and Melamed, 15 items, **15-75**, **38 or more** *(TPD p209)*.
-* **STAI:** Spielberger **1983**, 40 items *(TPD p210)*.
-* **Catch question:** which scale is most widely used? Corah's DAS *(TPD p208, p213)*.
-* **Catch question:** what does the fifth MDAS item ask about? Local anesthetic injection *(TPD p210)*.
+* **DAS:** Corah and Pantera **1969**; 4 items; total **20**; 9-12 / 13-14 / 15-20; **2 minutes** *(TPD4 p240)*.
+* **MDAS:** Humphris **1995**; 5 items (LA added); **5-25**; cut off **19** *(TPD4 p241-242)*.
+* **DFS:** 27 items (1973) to **20** (1984); **20-100** *(TPD4 p240)*.
+* **CFSS:** Scherer and Nakamura **1968**, 80 items; **CFSS-DS** Cuthbert and Melamed, 15 items, **15-75**, **38 or more** *(TPD4 p241)*.
+* **STAI:** Spielberger **1983**, 40 items *(TPD4 p242)*.
+* **Catch question:** which scale is most widely used? Corah's DAS *(TPD4 p240, p245)*.
+* **Catch question:** what does the fifth MDAS item ask about? Local anesthetic injection *(TPD4 p241)*.
 
 
 #### 6. Must-Draw Diagram: Scale Scoring Bars
@@ -15499,22 +15502,22 @@ Draw **three horizontal score bars**: DAS 4-20 with bands 9-12 moderate, 13-14 h
 
 
 ### High-Yield Viva Voce Pearls
-- Two ways of assessing dental anxiety? (Answer: Observation of behavior, or self or parental report on scales [TPD p207-208].)
-- Most widely used dental anxiety scale? (Answer: Corah's DAS [TPD p208].)
-- Who developed the DAS and when? (Answer: Corah and Pantera, 1969 [TPD p208].)
-- How many items in DAS and maximum score? (Answer: Four items, total 20 [TPD p208].)
-- DAS score for high anxiety? (Answer: 13-14 [TPD p208].)
-- Time to fill the DAS? (Answer: 2 minutes in the waiting room [TPD p208].)
-- Main criticism of DAS? (Answer: Range of scores too narrow for clinical studies [TPD p208].)
-- Who modified DAS and what was added? (Answer: Humphris et al 1995; a fifth question on local anesthetic [TPD p210].)
-- MDAS range and cut off? (Answer: 5-25; 19 or above [TPD p210].)
-- Second most used scale? (Answer: Kleinknecht's dental fear survey [TPD p209].)
-- Number of DFS items originally and now? (Answer: 27 in 1973, 20 in 1984 [TPD p209].)
-- Who developed the children's fear survey schedule? (Answer: Scherer and Nakamura, 1968; 80 items [TPD p209].)
-- CFSS-DS score range and clinical cut-off? (Answer: 15-75; 38 or more [TPD p209].)
-- What is the dental anxiety question? (Answer: 'Are you afraid of going to the dentist?' - four responses scored 1-4 [TPD p210].)
-- Define trait anxiety. (Answer: The preset level of anxiety of an individual who tends to be more anxious [TPD p211].)
-- How many items in the STAI? (Answer: 40, in state and trait sections [TPD p210].)
+- Two ways of assessing dental anxiety? (Answer: Observation of behavior, or self or parental report on scales [TPD4 p239].)
+- Most widely used dental anxiety scale? (Answer: Corah's DAS [TPD4 p240].)
+- Who developed the DAS and when? (Answer: Corah and Pantera, 1969 [TPD4 p240].)
+- How many items in DAS and maximum score? (Answer: Four items, total 20 [TPD4 p240].)
+- DAS score for high anxiety? (Answer: 13-14 [TPD4 p240].)
+- Time to fill the DAS? (Answer: 2 minutes in the waiting room [TPD4 p240].)
+- Main criticism of DAS? (Answer: Range of scores too narrow for clinical studies [TPD4 p240].)
+- Who modified DAS and what was added? (Answer: Humphris et al 1995; a fifth question on local anesthetic [TPD4 p241].)
+- MDAS range and cut off? (Answer: 5-25; 19 or above [TPD4 p242].)
+- Second most used scale? (Answer: Kleinknecht's dental fear survey [TPD4 p240].)
+- Number of DFS items originally and now? (Answer: 27 in 1973, 20 in 1984 [TPD4 p240].)
+- Who developed the children's fear survey schedule? (Answer: Scherer and Nakamura, 1968; 80 items [TPD4 p241].)
+- CFSS-DS score range and clinical cut-off? (Answer: 15-75; 38 or more [TPD4 p241].)
+- What is the dental anxiety question? (Answer: 'Are you afraid of going to the dentist?' - four responses scored 1-4 [TPD4 p242].)
+- Define trait anxiety. (Answer: The preset level of anxiety of an individual who tends to be more anxious [TPD4 p242].)
+- How many items in the STAI? (Answer: 40, in state and trait sections [TPD4 p242].)
 
 
 ---
@@ -15524,12 +15527,12 @@ Draw **three horizontal score bars**: DAS 4-20 with bands 9-12 moderate, 13-14 h
 **Category:** Behaviour Management | **Standard:** Short Note Model | **Reading Time:** 11 min read
 
 ### High-Yield Key Points
-- Venham's picture test: eight paired drawings of a child, fearful and nonfearful; score is the number of high-fear choices (TPD Reference, p211).
-- Venham et al (1980): an anxiety rating scale and an uncooperative behavior rating scale, each six points (0-5) (TPD Reference, p212).
-- Venham anxiety scale is the most effective in observational anxiety assessment (TPD Reference, p213).
-- Facial image scale: five faces from very happy (1) to very unhappy (5); faces 4 and 5 indicate high dental anxiety (TPD Reference, p212).
-- Smiley Faces Program (Buchanan): computerized FIS with seven faces, based on MDAS (TPD Reference, p212).
-- Anxiety thermometer: respondent selects a point up to 10 = extreme anxiety (TPD Reference, p212).
+- Venham's picture test: eight paired drawings of a child, fearful and nonfearful; score is the number of high-fear choices (TPD4 Reference, p243).
+- Venham et al (1980): an anxiety rating scale and an uncooperative behavior rating scale, each six points (0-5) (TPD4 Reference, p243-244).
+- Venham anxiety scale is the most effective in observational anxiety assessment (TPD4 Reference, p245).
+- Facial image scale: five faces from very happy (1) to very unhappy (5); faces 4 and 5 indicate high dental anxiety (TPD4 Reference, p244).
+- Smiley Faces Program (Buchanan): computerized FIS with seven faces, based on MDAS (TPD4 Reference, p244).
+- Anxiety thermometer: respondent selects a point up to 10 = extreme anxiety (TPD4 Reference, p244).
 - TOP: pictorial and response card graded 0-4; verbal questions; questionnaire; children's dental fear picture test (Klingberg, 1994) with three subtests (TOP Reference, p143-145).
 
 > [!TIP]
@@ -15544,18 +15547,18 @@ Draw **three horizontal score bars**: DAS 4-20 with bands 9-12 moderate, 13-14 h
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Short Notes (5 Marks each):** (a) What is facial image scale? (item 4, *TPD p213*); (b) Explain the anxiety assessment parameters proposed by Venham (item 5); (c) What is Smiley Faces Program? (item 6); (d) Children's dental fear picture test (*TOP p144*).
+* **Short Notes (5 Marks each):** (a) What is facial image scale? (item 4, *TPD4 p245*); (b) Explain the anxiety assessment parameters proposed by Venham (item 5); (c) What is Smiley Faces Program? (item 6); (d) Children's dental fear picture test (*TOP p144*).
 * **Brief Answers (2 Marks each):** (1) Faces indicating high anxiety on FIS; (2) Venham anxiety score 5; (3) Who developed Smiley Faces? (4) Three subtests of CDFP; (5) Two reliable picture tests for children.
 
 
 #### 2. Venham's Picture Test and Venham's Anxiety Scale
 
-### Venham's Picture Test (Fig. 20.1) *(TPD Reference, p211)*
+### Venham's Picture Test (Fig. 20.1) *(TPD4 Reference, p243)*
 * A series of **eight paired drawings** of a child; each pair has a **nonfearful** and a **fearful** pose (e.g. running away).
 * For each pair the child indicates which picture more accurately reflects his or her feelings at the time.
 * Score = **number of instances the child selects the high-fear stimulus**.
 
-### Venham's Anxiety Scale (Table 20.4) *(TPD Reference, p212; checked on page image)*
+### Venham's Anxiety Scale (Table 20.4) *(TPD4 Reference, p243-244; checked on page image)*
 * **Venham et al (1980)** developed two scales: an **anxiety rating scale** and an **uncooperative behavior rating scale**.
 * Each is a **six-point scale** anchored in objective, specific, readily-observable behavior; one of the most reliable indicators of **observed anxiety**.
 
@@ -15571,26 +15574,26 @@ Draw **three horizontal score bars**: DAS 4-20 with bands 9-12 moderate, 13-14 h
 
 #### 3. Facial Image Scale, Smiley Faces Program and Anxiety Thermometer
 
-### Facial Image Scale (Fig. 20.2) *(TPD Reference, p212)*
+### Facial Image Scale (Fig. 20.2) *(TPD4 Reference, p244)*
 * A row of **five faces** from very happy to very unhappy; children point to the face they feel most like at the moment.
 * Scored **1 for the most positive** face and **5 for the most negative**.
 * **Faces four and five indicate high dental anxiety.**
 
-### Smiley Faces Program (SFP) *(TPD Reference, p212)*
+### Smiley Faces Program (SFP) *(TPD4 Reference, p244)*
 * **Buchanan**, using multimedia tool book, developed an interactive computerized version of the FIS - the Windows program "**Smiley Faces**".
 * Fully computerized; the child selects from **seven facial expressions**.
 * Based on the **MDAS**; consists of **five questions** relevant to a child's experience in the dental practice; also described as a **four-item** computerized dental anxiety scale.
 * Faces describe responses to stimuli from going to the dentist to having an injection; each question appears for a matter of seconds, then the child replaces a neutral face with one of seven faces.
 * Has the psychometric properties and engages anxious children in a novel, innovative way.
 
-[NOTE] The chapter states both "five questions" and "a four-item" scale for the SFP *(TPD p212)*; both are recorded as printed.
+[NOTE] The chapter states both "five questions" and "a four-item" scale for the SFP *(TPD4 p244)*; both are recorded as printed.
 
-### Anxiety Thermometer (Fig. 20.3, "My fear thermometer") *(TPD Reference, p212-213)*
-* Image of a thermometer; the respondent selects a point to rate anxiety, where **10 = extreme anxiety**.
+### Anxiety Thermometer (Fig. 20.3, "My fear thermometer") *(TPD4 Reference, p244-245)*
+* Image of a thermometer; the respondent selects a point to rate anxiety, where **10 = extreme anxiety**. The figure is numbered **1 to 10** with five faces beside it, from smiling at the bottom to terrified at the top *(TPD4 p245)*.
 
-[NOTE] The printed sentence reads "where no anxiety, and 10 = extreme anxiety"; the value for no anxiety is missing in the book *(TPD p212, checked on the page image)*. Not filled in here.
+[NOTE] The printed sentence reads "where no anxiety, and 10 = extreme anxiety"; the value for no anxiety is missing in the book *(TPD4 p244, checked on the page image)*. Not filled in here.
 
-### Points to Remember *(TPD Reference, p213)*
+### Points to Remember *(TPD4 Reference, p245)*
 * Venham anxiety scale is most effective in **observational** anxiety assessment.
 * **Venham picture test and facial image scale** are two reliable picture tests for children.
 * Newer methods: **Smiley Faces Program and anxiety thermometer**.
@@ -15631,12 +15634,12 @@ Three subtests:
 
 #### 5. High-Yield Viva Pearls & Rapid Review
 
-* Venham picture test: **8 pairs**; Venham scales **1980**, **0-5** *(TPD p211-212)*.
-* FIS: **5 faces**, 1 best to 5 worst; **4 and 5 = high anxiety** *(TPD p212)*.
-* SFP: **Buchanan**, **7 faces**, based on **MDAS** *(TPD p212)*.
+* Venham picture test: **8 pairs**; Venham scales **1980**, **0-5** *(TPD4 p243-244)*.
+* FIS: **5 faces**, 1 best to 5 worst; **4 and 5 = high anxiety** *(TPD4 p244)*.
+* SFP: **Buchanan**, **7 faces**, based on **MDAS** *(TPD4 p244)*.
 * CDFP: **Klingberg 1994**; 10 animal pictures, 5 pointing pictures (score **5-20**), 15 sentences *(TOP p144-145)*.
-* **Catch question:** score 5 on both Venham scales needs what? Physical restraint *(TPD p212)*.
-* **Catch question:** which scale is best for observational assessment? Venham anxiety scale *(TPD p213)*.
+* **Catch question:** score 5 on both Venham scales needs what? Physical restraint *(TPD4 p244)*.
+* **Catch question:** which scale is best for observational assessment? Venham anxiety scale *(TPD4 p245)*.
 
 
 #### 6. Must-Draw Diagram: Facial Image Scale and Venham Ladder
@@ -15662,18 +15665,18 @@ Draw the **five faces** of the facial image scale scored 5 to 1 (unhappy to happ
 
 
 ### High-Yield Viva Voce Pearls
-- How many paired drawings in Venham's picture test? (Answer: Eight [TPD p211].)
-- How is Venham's picture test scored? (Answer: Number of times the child picks the high-fear picture [TPD p211].)
-- Which two scales did Venham et al develop in 1980? (Answer: Anxiety rating scale and uncooperative behavior rating scale [TPD p212].)
-- How many points on each Venham scale? (Answer: Six, 0 to 5 [TPD p212].)
-- Venham anxiety score 0? (Answer: Relaxed, smiling, willing and able to converse [TPD p212].)
-- Venham score 5? (Answer: Out of contact with reality; physical restraint required [TPD p212].)
-- How many faces in the facial image scale? (Answer: Five [TPD p212].)
-- Which FIS faces indicate high anxiety? (Answer: Four and five [TPD p212].)
-- Who developed the Smiley Faces Program? (Answer: Buchanan [TPD p212].)
-- How many faces in SFP and on which scale is it based? (Answer: Seven; MDAS [TPD p212].)
-- What does 10 mean on the anxiety thermometer? (Answer: Extreme anxiety [TPD p212].)
-- Two reliable picture tests for children? (Answer: Venham picture test and facial image scale [TPD p213].)
+- How many paired drawings in Venham's picture test? (Answer: Eight [TPD4 p243].)
+- How is Venham's picture test scored? (Answer: Number of times the child picks the high-fear picture [TPD4 p243].)
+- Which two scales did Venham et al develop in 1980? (Answer: Anxiety rating scale and uncooperative behavior rating scale [TPD4 p243].)
+- How many points on each Venham scale? (Answer: Six, 0 to 5 [TPD4 p243].)
+- Venham anxiety score 0? (Answer: Relaxed, smiling, willing and able to converse [TPD4 p244].)
+- Venham score 5? (Answer: Out of contact with reality; physical restraint required [TPD4 p244].)
+- How many faces in the facial image scale? (Answer: Five [TPD4 p244].)
+- Which FIS faces indicate high anxiety? (Answer: Four and five [TPD4 p244].)
+- Who developed the Smiley Faces Program? (Answer: Buchanan [TPD4 p244].)
+- How many faces in SFP and on which scale is it based? (Answer: Seven; MDAS [TPD4 p244].)
+- What does 10 mean on the anxiety thermometer? (Answer: Extreme anxiety [TPD4 p244].)
+- Two reliable picture tests for children? (Answer: Venham picture test and facial image scale [TPD4 p245].)
 - TOP pictorial card grades? (Answer: 0 relaxed to 4 very scared, requires restraint [TOP p143].)
 - Who developed the children's dental fear picture test? (Answer: Klingberg, 1994 [TOP p144].)
 - Three subtests of CDFP? (Answer: Dental setting pictures, pointing pictures, sentence completion [TOP p144].)
@@ -81623,14 +81626,14 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Scale | Author (year) | Format | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **DAS** | Corah and Pantera 1969 | 4 items, a-e = 1-5 | Total 20; 9-12 moderate, 13-14 high, 15-20 severe; 2 minutes (TPD p208) |
-| **MDAS** | Humphris et al 1995 | 5 items (LA added) | 5-25; cut off 19 (TPD p210) |
-| **DFS** | Kleinknecht 1973 / 1984 | 27 to 20 items | 20-100 (TPD p209) |
-| **CFSS / CFSS-DS** | Scherer and Nakamura 1968; Cuthbert and Melamed | 80 items; 15 items | 15-75; 38 or more clinical fear (TPD p209) |
-| **DAQ** | Single item | "Are you afraid of going to the dentist?" | 1-4 (TPD p210) |
-| **STAI** | Spielberger 1983 | 40 items, state and trait | 1-4 each (TPD p210-211) |
-| **Venham** | Venham et al 1980 | Picture test 8 pairs; anxiety and behavior 0-5 | 5 = restraint (TPD p211-212) |
-| **FIS / SFP** | - / Buchanan | 5 faces / 7 faces | Faces 4-5 high anxiety (TPD p212) |
+| **DAS** | Corah and Pantera 1969 | 4 items, a-e = 1-5 | Total 20; 9-12 moderate, 13-14 high, 15-20 severe; 2 minutes (TPD4 p240) |
+| **MDAS** | Humphris et al 1995 | 5 items (LA added) | 5-25; cut off 19 (TPD4 p241-242) |
+| **DFS** | Kleinknecht 1973 / 1984 | 27 to 20 items | 20-100 (TPD4 p240) |
+| **CFSS / CFSS-DS** | Scherer and Nakamura 1968; Cuthbert and Melamed | 80 items; 15 items | 15-75; 38 or more clinical fear (TPD4 p241) |
+| **DAQ** | Single item | "Are you afraid of going to the dentist?" | 1-4 (TPD4 p242) |
+| **STAI** | Spielberger 1983 | 40 items, state and trait | 1-4 each (TPD4 p242-243) |
+| **Venham** | Venham et al 1980 | Picture test 8 pairs; anxiety and behavior 0-5 | 5 = restraint (TPD4 p243-244) |
+| **FIS / SFP** | - / Buchanan | 5 faces / 7 faces | Faces 4-5 high anxiety (TPD4 p244) |
 | **CDFP** | Klingberg 1994 (TOP) | 10 animal pictures, 5 pointing pictures, 15 sentences | Pointing 5-20 (TOP p144-145) |
 
 
@@ -83225,8 +83228,8 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 - Four types of operant conditioning? (Answer: Positive reinforcement, negative reinforcement, omission, punishment [TPD4 p230].)
 - Five factors of dental fear? (Answer: Pain or its anticipation, betrayal, loss of control, the unknown, intrusion [TPD4 p235-236].)
 - Four types of cry (Elsbach 1963)? (Answer: Obstinate, frightened, hurt, compensatory [TOP p137-138].)
-- MDAS range and cut off? (Answer: 5-25; 19 or above [TPD p210].)
-- CFSS-DS clinical dental fear score? (Answer: 38 or more, range 15-75 [TPD p209].)
+- MDAS range and cut off? (Answer: 5-25; 19 or above [TPD4 p242].)
+- CFSS-DS clinical dental fear score? (Answer: 38 or more, range 15-75 [TPD4 p241].)
 - Who gave tell-show-do? (Answer: Addleston, 1959 [TPD p223; TOP p155].)
 - Frankl's four ratings? (Answer: Definitely negative, negative, positive, definitely positive [TPD p221].)
 - Longest duration of HOME? (Answer: 20-30 seconds [TOP p159].)

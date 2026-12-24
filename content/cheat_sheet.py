@@ -132,8 +132,8 @@ CHAPTERS = [
             "Four types of operant conditioning? (Answer: Positive reinforcement, negative reinforcement, omission, punishment [TPD4 p230].)",
             "Five factors of dental fear? (Answer: Pain or its anticipation, betrayal, loss of control, the unknown, intrusion [TPD4 p235-236].)",
             "Four types of cry (Elsbach 1963)? (Answer: Obstinate, frightened, hurt, compensatory [TOP p137-138].)",
-            "MDAS range and cut off? (Answer: 5-25; 19 or above [TPD p210].)",
-            "CFSS-DS clinical dental fear score? (Answer: 38 or more, range 15-75 [TPD p209].)",
+            "MDAS range and cut off? (Answer: 5-25; 19 or above [TPD4 p242].)",
+            "CFSS-DS clinical dental fear score? (Answer: 38 or more, range 15-75 [TPD4 p241].)",
             "Who gave tell-show-do? (Answer: Addleston, 1959 [TPD p223; TOP p155].)",
             "Frankl's four ratings? (Answer: Definitely negative, negative, positive, definitely positive [TPD p221].)",
             "Longest duration of HOME? (Answer: 20-30 seconds [TOP p159].)",
@@ -337,14 +337,14 @@ CHAPTERS = [
                 "title": "7. Master Matrix: Psychometric Assessment of Dental Fear (Chapter 20)",
                 "content": """| Scale | Author (year) | Format | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **DAS** | Corah and Pantera 1969 | 4 items, a-e = 1-5 | Total 20; 9-12 moderate, 13-14 high, 15-20 severe; 2 minutes (TPD p208) |
-| **MDAS** | Humphris et al 1995 | 5 items (LA added) | 5-25; cut off 19 (TPD p210) |
-| **DFS** | Kleinknecht 1973 / 1984 | 27 to 20 items | 20-100 (TPD p209) |
-| **CFSS / CFSS-DS** | Scherer and Nakamura 1968; Cuthbert and Melamed | 80 items; 15 items | 15-75; 38 or more clinical fear (TPD p209) |
-| **DAQ** | Single item | "Are you afraid of going to the dentist?" | 1-4 (TPD p210) |
-| **STAI** | Spielberger 1983 | 40 items, state and trait | 1-4 each (TPD p210-211) |
-| **Venham** | Venham et al 1980 | Picture test 8 pairs; anxiety and behavior 0-5 | 5 = restraint (TPD p211-212) |
-| **FIS / SFP** | - / Buchanan | 5 faces / 7 faces | Faces 4-5 high anxiety (TPD p212) |
+| **DAS** | Corah and Pantera 1969 | 4 items, a-e = 1-5 | Total 20; 9-12 moderate, 13-14 high, 15-20 severe; 2 minutes (TPD4 p240) |
+| **MDAS** | Humphris et al 1995 | 5 items (LA added) | 5-25; cut off 19 (TPD4 p241-242) |
+| **DFS** | Kleinknecht 1973 / 1984 | 27 to 20 items | 20-100 (TPD4 p240) |
+| **CFSS / CFSS-DS** | Scherer and Nakamura 1968; Cuthbert and Melamed | 80 items; 15 items | 15-75; 38 or more clinical fear (TPD4 p241) |
+| **DAQ** | Single item | "Are you afraid of going to the dentist?" | 1-4 (TPD4 p242) |
+| **STAI** | Spielberger 1983 | 40 items, state and trait | 1-4 each (TPD4 p242-243) |
+| **Venham** | Venham et al 1980 | Picture test 8 pairs; anxiety and behavior 0-5 | 5 = restraint (TPD4 p243-244) |
+| **FIS / SFP** | - / Buchanan | 5 faces / 7 faces | Faces 4-5 high anxiety (TPD4 p244) |
 | **CDFP** | Klingberg 1994 (TOP) | 10 animal pictures, 5 pointing pictures, 15 sentences | Pointing 5-20 (TOP p144-145) |"""
             },
             {

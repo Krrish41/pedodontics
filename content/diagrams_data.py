@@ -982,7 +982,7 @@ def _scale_bar(y, label, lo, hi, bands, note):
 
 
 def _svg_ch20_scales():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="SCORING OF DAS, MDAS AND CFSS-DS (TPD p208-210)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="SCORING OF DAS, MDAS AND CFSS-DS (TPD4 p240-242)")]
     p.append(_scale_bar(86, "CORAH'S DAS (Corah and Pantera 1969) - 4 items, total 20", 4, 20,
                         [(9, 13, "#fbbf24", "9-12 moderate"), (13, 15, "#fb7185", "13-14 high"), (15, 20, "#f43f5e", "15-20 severe / phobia")],
                         "No band printed below 9; self-administered in 2 minutes"))
@@ -995,7 +995,7 @@ def _svg_ch20_scales():
 
 
 def _svg_ch20_faces():
-    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="FACIAL IMAGE SCALE AND VENHAM'S ANXIETY RATING (TPD p211-212)")]
+    p = [_SVG_OPEN.format(w=820, h=470), _TITLE.format(x=410, t="FACIAL IMAGE SCALE AND VENHAM'S ANXIETY RATING (TPD4 p243-244)")]
     p.append('<rect x="24" y="50" width="400" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>')
     p.append('<text x="224" y="76" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">FACIAL IMAGE SCALE (5 FACES)</text>')
     curves = [(-9, "#f43f5e"), (-5, "#fb7185"), (0, "#fbbf24"), (5, "#38bdf8"), (9, "#34d399")]
@@ -14696,13 +14696,13 @@ FLASHCARDS = {
         {"q": "Active versus passive restraint?", "a": "Without versus with a restraining device (TOP p159)."}
     ],
     "behav_ch20_self_report_scales": [
-        {"q": "DAS scoring bands?", "a": "a-e scored 1-5, total 20; 9-12 moderate, 13-14 high, 15-20 severe or phobia (TPD p208)."},
-        {"q": "MDAS range and cut off?", "a": "5-25; 19 or above highly anxious, possibly phobic (Humphris 1995, TPD p210)."},
-        {"q": "CFSS-DS range and clinical cut off?", "a": "15-75; 38 or more (Cuthbert and Melamed, TPD p209)."}
+        {"q": "DAS scoring bands?", "a": "a-e scored 1-5, total 20; 9-12 moderate, 13-14 high, 15-20 severe or phobia (TPD4 p240)."},
+        {"q": "MDAS range and cut off?", "a": "5-25; 19 or above highly anxious, possibly phobic (Humphris 1995, TPD4 p242)."},
+        {"q": "CFSS-DS range and clinical cut off?", "a": "15-75; 38 or more (Cuthbert and Melamed, TPD4 p241)."}
     ],
     "behav_ch20_observational_picture_scales": [
-        {"q": "Venham's two scales?", "a": "Anxiety rating scale and uncooperative behavior rating scale, each 0-5 (Venham et al 1980, TPD p212)."},
-        {"q": "Faces indicating high anxiety on FIS?", "a": "Faces four and five (TPD p212)."},
+        {"q": "Venham's two scales?", "a": "Anxiety rating scale and uncooperative behavior rating scale, each 0-5 (Venham et al 1980, TPD4 p243-244)."},
+        {"q": "Faces indicating high anxiety on FIS?", "a": "Faces four and five (TPD4 p244)."},
         {"q": "Three subtests of the CDFP (Klingberg 1994)?", "a": "Dental setting pictures, pointing pictures, sentence completion task (TOP p144)."}
     ],
     "behav_ch19_emotions": [

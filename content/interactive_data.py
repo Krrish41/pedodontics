@@ -4686,7 +4686,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch20_self_report_scales": {
-        "title": "Self-report Dental Anxiety Scales Explorer (TPD p208-211)",
+        "title": "Self-report Dental Anxiety Scales Explorer (TPD4 p240-243)",
         "types": [
             {
                 "name": "Corah's DAS",
@@ -6840,7 +6840,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Loud General Crying, Cannot Listen, Tries to Escape",
         "clue": "During an examination a child cries loudly regardless of what is done, does not respond to the dentist's words and keeps trying to climb out of the chair.",
         "diagnosis": "Venham anxiety rating 5 (and behavior rating 5).",
-        "viva_pearl": "Out of contact with the reality of the threat; physical restraint required (Venham et al 1980, TPD p212)."
+        "viva_pearl": "Out of contact with the reality of the threat; physical restraint required (Venham et al 1980, TPD4 p244)."
     },
     {
         "id": "spot_ch19_parent_stories",
@@ -9484,7 +9484,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_das_mdas",
-        "title": "DAS versus MDAS (TPD p208-210)",
+        "title": "DAS versus MDAS (TPD4 p240-242)",
         "table": [
             ["Author", "DAS: Corah and Pantera 1969", "MDAS: Humphris et al 1995"],
             ["Items", "DAS: 4 (check-up, waiting room, drill, scaling)", "MDAS: 5 (local anesthetic added)"],
