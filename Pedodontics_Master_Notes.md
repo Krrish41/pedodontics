@@ -35437,15 +35437,15 @@ Draw three lower quadrants: **serial** (C, D and 4 removed), **timely** (deciduo
 **Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 7 min read
 
 ### High-Yield Key Points
-- Lischer: a mechanism for applying force to teeth and supporting tissues (TPD Reference, p455).
-- Graber: delivers an optimal force to a tooth or group of teeth in a predetermined direction (TPD p455).
-- First removable appliance: Charles Hawley, 1908 (TPD p455).
-- Graber and Neumann: active and functional appliances (TPD p455).
-- Three parts: retentive, active and base plate (TPD p455-456).
-- Removable appliances tip teeth; they cannot move them bodily (TPD p456).
+- Lischer: a mechanism for applying force to teeth and supporting tissues (TPD4 Reference, p490).
+- Graber: delivers an optimal force to a tooth or group of teeth in a predetermined direction (TPD4 p490).
+- First removable appliance: Charles Hawley, 1908 (TPD4 p490).
+- Graber and Neumann: active and functional appliances (TPD4 p490).
+- Three parts: retentive, active and base plate (TPD4 p491).
+- Removable appliances tip teeth; they cannot move them bodily (TPD4 p491).
 
 > [!TIP]
-> **Clinical Pearl:** Ask what movement is needed. Tipping: removable is fine. Bodily movement: choose a fixed appliance (TPD p456).
+> **Clinical Pearl:** Ask what movement is needed. Tipping: removable is fine. Bodily movement: choose a fixed appliance (TPD4 p491).
 
 > [!NOTE]
 > **Layman's Intuition — A Backpack:**
@@ -35456,18 +35456,18 @@ Draw three lower quadrants: **serial** (C, D and 4 removed), **timely** (deciduo
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define, classify and give indications of removable orthodontic appliances (*TPD questionnaire, p463*).
+* **Long Essay (15 Marks):** Define, classify and give indications of removable orthodontic appliances (*TPD4 questionnaire, p498*).
 * **Short Notes (5 Marks each):** (a) Ideal requirements of an appliance; (b) Advantages and disadvantages of removable appliances; (c) Base plate.
 * **Brief Answers (2 Marks each):** (1) Lischer's definition; (2) Active versus functional appliance; (3) Parts of a removable appliance; (4) Who introduced the first one?
 
 
 #### 2. Definitions and Types
 
-* **Lischer** *(TPD Reference, p455)*: orthodontic appliance is "a mechanism for the application of force to the teeth and their supporting tissues, to produce changes in their relations and to control the growth and development of this structure."
-* **Graber** *(p455)*: "a removable orthodontic appliance is a device through which an optimal force is delivered to a tooth or a group of teeth in a predetermined direction."
-* **First one:** **Charles Hawley, 1908**, the Hawley's appliance *(p455)*.
+* **Lischer** *(TPD4 Reference, p490)*: orthodontic appliance is "a mechanism for the application of force to the teeth and their supporting tissues, to produce changes in their relations and to control the growth and development of this structure."
+* **Graber** *(p490)*: "a removable orthodontic appliance is a device through which an optimal force is delivered to a tooth or a group of teeth in a predetermined direction."
+* **First one:** **Charles Hawley, 1908**, the Hawley's appliance *(p490)*.
 
-**Types (Graber and Neumann)** *(p455)*
+**Types (Graber and Neumann)** *(p490)*
 
 * **Active:** exert force from **within** the appliance.
 * **Functional:** use **muscular** forces.
@@ -35475,7 +35475,7 @@ Draw three lower quadrants: **serial** (C, D and 4 removed), **timely** (deciduo
 
 #### 3. Indications
 
-*(TPD Reference, p455)*
+*(TPD4 Reference, p490)*
 
 1. Simple **tipping** movements.
 2. **Overbite** reduction.
@@ -35488,7 +35488,7 @@ In children it is also used to modulate growth and to intercept and correct dent
 
 #### 4. Ideal Requirements
 
-*(TPD Reference, p455)*
+*(TPD4 Reference, p490)*
 
 | Group | Requirements |
 | :--- | :--- |
@@ -35502,16 +35502,16 @@ In children it is also used to modulate growth and to intercept and correct dent
 
 | Part | What it is | Function |
 | :--- | :--- | :--- |
-| **Retentive component** | **Clasp**, also the anchor unit | Holds the appliance in position *(TPD Reference, p455-456)* |
-| **Active component** | Labial bows, springs, expansion screws | Brings about the tooth movement *(p456)* |
-| **Base plate** | Usually **self-curing** acrylic; sometimes heat curing | Carries all other components *(p456)* |
+| **Retentive component** | **Clasp**, also the anchor unit | Holds the appliance in position *(TPD4 Reference, p491)* |
+| **Active component** | Labial bows, springs, expansion screws | Brings about the tooth movement *(p491)* |
+| **Base plate** | Usually **self-curing** acrylic; sometimes heat curing | Carries all other components *(p491)* |
 
-The base plate can carry **bite planes**, for reducing overbite and reinforcing anchorage *(p456)*.
+The base plate can carry **bite planes**, for reducing overbite and reinforcing anchorage *(p491)*.
 
 
 #### 6. Advantages and Disadvantages
 
-*(TPD Reference, p456)*
+*(TPD4 Reference, p491)*
 
 | Advantages | Disadvantages |
 | :--- | :--- |
@@ -35525,9 +35525,9 @@ The base plate can carry **bite planes**, for reducing overbite and reinforcing 
 
 #### 7. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** which part is the anchor unit? The **clasp** *(TPD p456)*.
-* **Catch question:** self or heat cure base plate? Generally **self-cure** *(TPD p456)*.
-* **Catch question:** is a labial bow retentive or active? **Active** *(TPD p456)*.
+* **Catch question:** which part is the anchor unit? The **clasp** *(TPD4 p491)*.
+* **Catch question:** self or heat cure base plate? Generally **self-cure** *(TPD4 p491)*.
+* **Catch question:** is a labial bow retentive or active? **Active** *(TPD4 p491)*.
 
 
 #### 8. Must-Draw Diagram: Parts of a Removable Appliance
@@ -35537,7 +35537,7 @@ Draw an upper plate with the **acrylic base**, **Adam's clasps** on the first mo
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Active versus Functional Appliance (TPD p455)
+##### Active versus Functional Appliance (TPD4 p490)
 
 | Feature | Active | Functional |
 | --- | --- | --- |
@@ -35550,19 +35550,19 @@ Draw an upper plate with the **acrylic base**, **Adam's clasps** on the first mo
 
 
 ### High-Yield Viva Voce Pearls
-- Give Lischer's definition. (Answer: A mechanism for the application of force to the teeth and their supporting tissues, to produce changes in their relations and to control the growth and development of this structure [TPD p455].)
-- Who introduced the first removable appliance? (Answer: Charles Hawley, 1908 [TPD p455].)
-- Who classified them as active and functional? (Answer: Graber and Neumann [TPD p455].)
-- What is an active appliance? (Answer: One that exerts force from within itself [TPD p455].)
-- Name five indications. (Answer: Tipping, overbite reduction, occlusal interferences, space maintenance and minor incisor derotation [TPD p455].)
-- Name the four groups of ideal requirements. (Answer: Biologic, mechanical, esthetic and hygienic [TPD p455].)
-- What are the three parts? (Answer: Retentive component, active component and base plate [TPD p455-456].)
-- What is the retentive component called? (Answer: Clasp [TPD p456].)
-- Name three active components. (Answer: Labial bows, springs and expansion screws [TPD p456].)
-- What is the base plate made of? (Answer: Self-curing acrylic, sometimes heat curing [TPD p456].)
-- Why are bite planes added? (Answer: To reduce overbite and reinforce anchorage [TPD p456].)
-- Which movement is not possible? (Answer: Bodily movement [TPD p456].)
-- Give three disadvantages. (Answer: Depends on compliance, may affect speech, and may be lost or broken [TPD p456].)
+- Give Lischer's definition. (Answer: A mechanism for the application of force to the teeth and their supporting tissues, to produce changes in their relations and to control the growth and development of this structure [TPD4 p490].)
+- Who introduced the first removable appliance? (Answer: Charles Hawley, 1908 [TPD4 p490].)
+- Who classified them as active and functional? (Answer: Graber and Neumann [TPD4 p490].)
+- What is an active appliance? (Answer: One that exerts force from within itself [TPD4 p490].)
+- Name five indications. (Answer: Tipping, overbite reduction, occlusal interferences, space maintenance and minor incisor derotation [TPD4 p490].)
+- Name the four groups of ideal requirements. (Answer: Biologic, mechanical, esthetic and hygienic [TPD4 p490].)
+- What are the three parts? (Answer: Retentive component, active component and base plate [TPD4 p491].)
+- What is the retentive component called? (Answer: Clasp [TPD4 p491].)
+- Name three active components. (Answer: Labial bows, springs and expansion screws [TPD4 p491].)
+- What is the base plate made of? (Answer: Self-curing acrylic, sometimes heat curing [TPD4 p491].)
+- Why are bite planes added? (Answer: To reduce overbite and reinforce anchorage [TPD4 p491].)
+- Which movement is not possible? (Answer: Bodily movement [TPD4 p491].)
+- Give three disadvantages. (Answer: Depends on compliance, may affect speech, and may be lost or broken [TPD4 p491].)
 
 
 ---
@@ -35572,15 +35572,15 @@ Draw an upper plate with the **acrylic base**, **Adam's clasps** on the first mo
 **Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 7 min read
 
 ### High-Yield Key Points
-- A clasp retains and stabilizes the appliance by contacting teeth or engaging interproximal embrasures (TPD Reference, p456).
-- It works by engaging undercuts between the maximum circumference and the anatomical neck (TPD p456).
-- An ideal clasp applies no active force (TPD p456).
-- Circumferential (C) and Jackson's (U) clasps cannot be used on partially erupted teeth (TPD p458).
-- Southend clasp: anterior retention (TPD p458).
-- Delta clasp: Clark, 0.8 mm wire, used in the twin block (TPD p458).
+- A clasp retains and stabilizes the appliance by contacting teeth or engaging interproximal embrasures (TPD4 Reference, p491).
+- It works by engaging undercuts between the maximum circumference and the anatomical neck (TPD4 p491).
+- An ideal clasp applies no active force (TPD4 p491).
+- Circumferential (C) and Jackson's (U) clasps cannot be used on partially erupted teeth (TPD4 p493).
+- Southend clasp: anterior retention (TPD4 p493).
+- Delta clasp: Clark, 0.8 mm wire, used in the twin block (TPD4 p493).
 
 > [!TIP]
-> **Clinical Pearl:** In a child with half-erupted molars avoid C and Jackson's clasps; use an Adam's clasp with a single arrowhead (TPD p457-458).
+> **Clinical Pearl:** In a child with half-erupted molars avoid C and Jackson's clasps; use an Adam's clasp with a single arrowhead (TPD4 p492-493).
 
 > [!NOTE]
 > **Layman's Intuition — Belt below the Belly:**
@@ -35591,18 +35591,18 @@ Draw an upper plate with the **acrylic base**, **Adam's clasps** on the first mo
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe various types of clasps (*TPD questionnaire, p463*).
+* **Long Essay (15 Marks):** Describe various types of clasps (*TPD4 questionnaire, p498*).
 * **Short Notes (5 Marks each):** (a) Requirements of an ideal clasp; (b) Circumferential and Jackson's clasps; (c) Accessory clasps.
 * **Brief Answers (2 Marks each):** (1) Mode of action of clasps; (2) Southend clasp; (3) Delta clasp; (4) Ball end clasp.
 
 
 #### 2. Definition, Action and Requirements
 
-**Definition** *(TPD Reference, p456)*: "Clasp can be defined as a component of removable orthodontic appliance that retains and stabilizes an orthodontic appliance in the oral cavity by contacting the surface of the teeth or by engaging the interproximal embrasures."
+**Definition** *(TPD4 Reference, p491)*: "Clasp can be defined as a component of removable orthodontic appliance that retains and stabilizes an orthodontic appliance in the oral cavity by contacting the surface of the teeth or by engaging the interproximal embrasures."
 
-**Mode of action** *(p456)*: between the maximum circumference of a tooth and its anatomical neck lie sloped surfaces, the **undercuts**. Clasps engage them.
+**Mode of action** *(p491)*: between the maximum circumference of a tooth and its anatomical neck lie sloped surfaces, the **undercuts**. Clasps engage them.
 
-**Ideal clasp** *(p456)*
+**Ideal clasp** *(p491)*
 
 1. Easy to fabricate.
 2. Adequate retention.
@@ -35614,18 +35614,18 @@ Draw an upper plate with the **acrylic base**, **Adam's clasps** on the first mo
 
 #### 3. Types
 
-*(TPD Reference, p456, p458)*
+*(TPD4 Reference, p491, p493)*
 
 * **Adam's clasp** and its modifications (see the next topic).
 * C clasp or three-quarter clasp.
 * Full clasp or **Jackson's** clasp.
 * Triangular; ball end; **Southend**; Duyzing; Schwarz; eyelet.
-* **Delta** clasp: described in the table on p458, though missing from the list on p456.
+* **Delta** clasp: described in the table on p493, though missing from the list on p491.
 
 
 #### 4. Single Tooth Clasps
 
-*(TPD Reference, p458)*
+*(TPD4 Reference, p493)*
 
 | Clasp | Wire | Design | Remarks |
 | :--- | :--- | :--- | :--- |
@@ -35638,7 +35638,7 @@ Draw an upper plate with the **acrylic base**, **Adam's clasps** on the first mo
 
 #### 5. Interdental and Accessory Clasps
 
-*(TPD Reference, p458)*
+*(TPD4 Reference, p493)*
 
 | Clasp | Wire | Design | Remarks |
 | :--- | :--- | :--- | :--- |
@@ -35650,10 +35650,10 @@ Draw an upper plate with the **acrylic base**, **Adam's clasps** on the first mo
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** should a clasp move the tooth? **No active force** *(TPD p456)*.
-* **Catch question:** simplest clasp? **Circumferential** *(TPD p458)*.
-* **Catch question:** arrowhead or modified arrowhead? **Schwarz** is the arrowhead; **Adam's** the modified arrowhead *(TPD p457-458)*.
-* **Catch question:** clasp for front teeth? **Southend** *(TPD p458)*.
+* **Catch question:** should a clasp move the tooth? **No active force** *(TPD4 p491)*.
+* **Catch question:** simplest clasp? **Circumferential** *(TPD4 p493)*.
+* **Catch question:** arrowhead or modified arrowhead? **Schwarz** is the arrowhead; **Adam's** the modified arrowhead *(TPD4 p492-493)*.
+* **Catch question:** clasp for front teeth? **Southend** *(TPD4 p493)*.
 
 
 #### 7. Must-Draw Diagram: Types of Clasps
@@ -35663,7 +35663,7 @@ Draw buccal views of posterior teeth with the **C clasp, Jackson's, triangular, 
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Circumferential, Jackson's and Adam's Clasps (TPD p457-458)
+##### Circumferential, Jackson's and Adam's Clasps (TPD4 p492-493)
 
 | Feature | Circumferential | Jackson's | Adam's |
 | --- | --- | --- | --- |
@@ -35678,20 +35678,20 @@ Draw buccal views of posterior teeth with the **C clasp, Jackson's, triangular, 
 
 
 ### High-Yield Viva Voce Pearls
-- Define a clasp. (Answer: A component of a removable orthodontic appliance that retains and stabilizes it by contacting the tooth surface or engaging the interproximal embrasures [TPD p456].)
-- How does a clasp retain? (Answer: It engages undercuts between the maximum circumference and the neck [TPD p456].)
-- Name three requirements of an ideal clasp. (Answer: Adequate retention, no active force and no soft tissue impingement [TPD p456].)
-- What is the other name of the C clasp? (Answer: Circumferential or three-quarter clasp [TPD p458].)
-- Who introduced the full clasp? (Answer: Jackson, 1906 [TPD p458].)
-- Which clasps cannot be used on partially erupted teeth? (Answer: Circumferential and Jackson's [TPD p458].)
-- Which clasp uses two wires? (Answer: Duyzing's [TPD p458].)
-- What is its disadvantage? (Answer: Limited retention [TPD p458].)
-- Which clasp is used in the twin block? (Answer: Delta clasp [TPD p458].)
-- What wire is used for the delta clasp? (Answer: 0.8 mm [TPD p458].)
-- When is a Southend clasp used? (Answer: Anterior retention when incisors are not proclined and undercut is limited [TPD p458].)
-- How is the ball end made? (Answer: With silver solder on a 0.7 mm wire [TPD p458].)
-- What are the drawbacks of the Schwarz clasp? (Answer: Takes vestibular space, irritates soft tissue and needs special pliers [TPD p458].)
-- Which clasp helps extraoral traction? (Answer: Multiple eyelets [TPD p458].)
+- Define a clasp. (Answer: A component of a removable orthodontic appliance that retains and stabilizes it by contacting the tooth surface or engaging the interproximal embrasures [TPD4 p491].)
+- How does a clasp retain? (Answer: It engages undercuts between the maximum circumference and the neck [TPD4 p491].)
+- Name three requirements of an ideal clasp. (Answer: Adequate retention, no active force and no soft tissue impingement [TPD4 p491].)
+- What is the other name of the C clasp? (Answer: Circumferential or three-quarter clasp [TPD4 p493].)
+- Who introduced the full clasp? (Answer: Jackson, 1906 [TPD4 p493].)
+- Which clasps cannot be used on partially erupted teeth? (Answer: Circumferential and Jackson's [TPD4 p493].)
+- Which clasp uses two wires? (Answer: Duyzing's [TPD4 p493].)
+- What is its disadvantage? (Answer: Limited retention [TPD4 p493].)
+- Which clasp is used in the twin block? (Answer: Delta clasp [TPD4 p493].)
+- What wire is used for the delta clasp? (Answer: 0.8 mm [TPD4 p493].)
+- When is a Southend clasp used? (Answer: Anterior retention when incisors are not proclined and undercut is limited [TPD4 p493].)
+- How is the ball end made? (Answer: With silver solder on a 0.7 mm wire [TPD4 p493].)
+- What are the drawbacks of the Schwarz clasp? (Answer: Takes vestibular space, irritates soft tissue and needs special pliers [TPD4 p493].)
+- Which clasp helps extraoral traction? (Answer: Multiple eyelets [TPD4 p493].)
 
 
 ---
@@ -35701,15 +35701,15 @@ Draw buccal views of posterior teeth with the **C clasp, Jackson's, triangular, 
 **Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 6 min read
 
 ### High-Yield Key Points
-- Devised by Professor C Philip Adams in 1948 (TPD Reference, p457).
-- Also called modified arrowhead, Universal and Liverpool clasp (TPD p457).
-- 0.7 mm round steel wire; 0.6 mm for deciduous molars (TPD p457).
-- Parts: bridge, two arrowheads, two retentive arms (TPD p457).
-- Bridge: 2 mm from the tooth, midway between occlusal surface and gingival margin, at 45 degrees (TPD p457).
-- Arrowheads sit in the mesial and distal undercuts (TPD p457).
+- Devised by Professor C Philip Adams in 1948 (TPD4 Reference, p492).
+- Also called modified arrowhead, Universal and Liverpool clasp (TPD4 p492).
+- 0.7 mm round steel wire; 0.6 mm for deciduous molars (TPD4 p492).
+- Parts: bridge, two arrowheads, two retentive arms (TPD4 p492).
+- Bridge: 2 mm from the tooth, midway between occlusal surface and gingival margin, at 45 degrees (TPD4 p492).
+- Arrowheads sit in the mesial and distal undercuts (TPD4 p492).
 
 > [!TIP]
-> **Clinical Pearl:** If the plate is loose, look at the arrowheads first: only they enter the undercuts, so only they retain (undercuts TPD p457; the advice is extra).
+> **Clinical Pearl:** If the plate is loose, look at the arrowheads first: only they enter the undercuts, so only they retain (undercuts TPD4 p492; the advice is extra).
 
 > [!NOTE]
 > **Layman's Intuition — Two Fingers and a Handle:**
@@ -35720,13 +35720,13 @@ Draw buccal views of posterior teeth with the **C clasp, Jackson's, triangular, 
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Short Notes (5 Marks each):** (a) Write a note on Adam's clasps (*TPD questionnaire, p463*); (b) Modifications of Adam's clasp; (c) Advantages of Adam's clasp.
+* **Short Notes (5 Marks each):** (a) Write a note on Adam's clasps (*TPD4 questionnaire, p498*); (b) Modifications of Adam's clasp; (c) Advantages of Adam's clasp.
 * **Brief Answers (2 Marks each):** (1) Other names; (2) Position of the bridge; (3) Wire for deciduous molars; (4) Single arrowhead clasp.
 
 
 #### 2. Introduction and Parts
 
-Devised by **Professor C Philip Adams, 1948**. Also **modified arrowhead, Universal, Liverpool** clasp. Offers **maximum retention**. **0.7 mm** round stainless steel wire, for premolars and permanent molars; **0.6 mm** for deciduous molars *(TPD Reference, p457)*.
+Devised by **Professor C Philip Adams, 1948**. Also **modified arrowhead, Universal, Liverpool** clasp. Offers **maximum retention**. **0.7 mm** round stainless steel wire, for premolars and permanent molars; **0.6 mm** for deciduous molars *(TPD4 Reference, p492)*.
 
 | Part | Position | Why |
 | :--- | :--- | :--- |
@@ -35737,7 +35737,7 @@ Devised by **Professor C Philip Adams, 1948**. Also **modified arrowhead, Univer
 
 #### 3. Advantages
 
-*(TPD Reference, p457)*
+*(TPD4 Reference, p492)*
 
 * Simple, strong and easily constructed.
 * **Excellent retention.**
@@ -35749,7 +35749,7 @@ Devised by **Professor C Philip Adams, 1948**. Also **modified arrowhead, Univer
 
 #### 4. Modifications
 
-*(TPD Reference, p457)*
+*(TPD4 Reference, p492)*
 
 | Modification | Design | Use |
 | :--- | :--- | :--- |
@@ -35759,15 +35759,16 @@ Devised by **Professor C Philip Adams, 1948**. Also **modified arrowhead, Univer
 | **J-hook** (soldered hook) | Hook soldered to the bridge | **Elastics** |
 | **Helix** | Helix in the bridge *(from the figure)* | **Elastics** |
 | **Soldered buccal tube** | Tube on the bridge *(from the figure)* | **Extraoral** attachment |
+| **Smart clasp** *(new in the 4th edition)* | **Coils** incorporated in the clasp | With a **magnetic activator device** |
 | **On incisors and premolars** (double clasp) | One clasp over two teeth *(from the figure)* | More retention |
 
 
 #### 5. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** distance of the bridge from the tooth? **2 mm** *(TPD p457)*.
-* **Catch question:** which arrowhead stays in the single arrowhead clasp? The **mesial** *(TPD p457)*.
-* **Catch question:** three ways to hook elastics? **Distal extension, J-hook, helix** *(TPD p457)*.
-* **Catch question:** modification for headgear? **Buccal tube** *(TPD p457, "extraoral attachment")*.
+* **Catch question:** distance of the bridge from the tooth? **2 mm** *(TPD4 p492)*.
+* **Catch question:** which arrowhead stays in the single arrowhead clasp? The **mesial** *(TPD4 p492)*.
+* **Catch question:** three ways to hook elastics? **Distal extension, J-hook, helix** *(TPD4 p492)*.
+* **Catch question:** modification for headgear? **Buccal tube** *(TPD4 p492, "extraoral attachment")*.
 
 
 #### 6. Must-Draw Diagram: Adam's Clasp
@@ -35777,7 +35778,7 @@ Draw a molar in buccal view with the **bridge**, two **arrowheads** at the mesia
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Adam's versus Schwarz Clasp (TPD p457-458)
+##### Adam's versus Schwarz Clasp (TPD4 p492-493)
 
 | Feature | Adam's | Schwarz |
 | --- | --- | --- |
@@ -35791,18 +35792,19 @@ Draw a molar in buccal view with the **bridge**, two **arrowheads** at the mesia
 
 
 ### High-Yield Viva Voce Pearls
-- Who devised Adam's clasp and when? (Answer: Professor C Philip Adams, 1948 [TPD p457].)
-- Give its other names. (Answer: Modified arrowhead, Universal and Liverpool clasp [TPD p457].)
-- What wire is used? (Answer: 0.7 mm round stainless steel; 0.6 mm on deciduous molars [TPD p457].)
-- Name its parts. (Answer: Bridge, arrowheads and retentive arms [TPD p457].)
-- Where should the bridge lie? (Answer: Midway between the occlusal surface and the gingival margin, 2 mm from the tooth [TPD p457].)
-- At what angle is the bridge seen from the side? (Answer: 45 degrees to the tooth surface [TPD p457].)
-- Where do the arrowheads sit? (Answer: In the mesial and distal undercuts, parallel to each other [TPD p457].)
-- Can it be used on a partially erupted tooth? (Answer: Yes, especially with a single arrowhead [TPD p457].)
-- What is the buccal tube modification for? (Answer: Extraoral attachment [TPD p457].)
-- Name three modifications for elastics. (Answer: Distal extension, J-hook and helix [TPD p457].)
-- How is an additional arrowhead attached? (Answer: Soldered to the bridge of the main clasp [TPD p457].)
-- Give four advantages. (Answer: Simple, strong, excellent retention and usable on any tooth [TPD p457].)
+- Who devised Adam's clasp and when? (Answer: Professor C Philip Adams, 1948 [TPD4 p492].)
+- Give its other names. (Answer: Modified arrowhead, Universal and Liverpool clasp [TPD4 p492].)
+- What wire is used? (Answer: 0.7 mm round stainless steel; 0.6 mm on deciduous molars [TPD4 p492].)
+- Name its parts. (Answer: Bridge, arrowheads and retentive arms [TPD4 p492].)
+- Where should the bridge lie? (Answer: Midway between the occlusal surface and the gingival margin, 2 mm from the tooth [TPD4 p492].)
+- At what angle is the bridge seen from the side? (Answer: 45 degrees to the tooth surface [TPD4 p492].)
+- Where do the arrowheads sit? (Answer: In the mesial and distal undercuts, parallel to each other [TPD4 p492].)
+- Can it be used on a partially erupted tooth? (Answer: Yes, especially with a single arrowhead [TPD4 p492].)
+- What is the buccal tube modification for? (Answer: Extraoral attachment [TPD4 p492].)
+- Name three modifications for elastics. (Answer: Distal extension, J-hook and helix [TPD4 p492].)
+- What is a smart clasp? (Answer: A clasp with incorporated coils, used with a magnetic activator device [TPD4 p492].)
+- How is an additional arrowhead attached? (Answer: Soldered to the bridge of the main clasp [TPD4 p492].)
+- Give four advantages. (Answer: Simple, strong, excellent retention and usable on any tooth [TPD4 p492].)
 
 
 ---
@@ -35812,15 +35814,15 @@ Draw a molar in buccal view with the **bridge**, two **arrowheads** at the mesia
 **Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 8 min read
 
 ### High-Yield Key Points
-- A spring is the active component that brings about the desired movement (TPD Reference, p456).
-- Simple or compound; helical or looped; self-supported or supported (TPD p456, p459).
-- Z-spring: labial movement of incisors and rotation. T spring: buccal movement (TPD p459).
-- Coffin spring: dentoalveolar expansion of the maxillary arch (TPD p459).
-- Canine retractors move canines distally (TPD p459).
-- Helix 3 mm in palatal, buccal self-supported and helical retractors; open it 2 mm at a time (TPD p460).
+- A spring is the active component that brings about the desired movement (TPD4 Reference, p494).
+- Simple or compound; helical or looped; self-supported or supported (TPD4 p494).
+- Z-spring: labial movement of incisors and rotation. T spring: buccal movement (TPD4 p494).
+- Coffin spring: dentoalveolar expansion of the maxillary arch (TPD4 p494).
+- Canine retractors move canines distally (TPD4 p495).
+- Helix 3 mm in palatal, buccal self-supported and helical retractors; open it 2 mm at a time (TPD4 p495).
 
 > [!TIP]
-> **Clinical Pearl:** Canine high on the buccal side, overlapping the lateral incisor: choose the buccal self-supported retractor in 0.7 mm wire (TPD p460).
+> **Clinical Pearl:** Canine high on the buccal side, overlapping the lateral incisor: choose the buccal self-supported retractor in 0.7 mm wire (TPD4 p495).
 
 > [!NOTE]
 > **Layman's Intuition — Safety Pin:**
@@ -35831,16 +35833,16 @@ Draw a molar in buccal view with the **bridge**, two **arrowheads** at the mesia
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain springs in appliances (*TPD questionnaire, p463*). Add canine retractors.
+* **Long Essay (15 Marks):** Explain springs in appliances (*TPD4 questionnaire, p498*). Add canine retractors.
 * **Short Notes (5 Marks each):** (a) Classification of springs; (b) U-loop canine retractor; (c) Buccal self-supported canine retractor.
 * **Brief Answers (2 Marks each):** (1) Z-spring; (2) Coffin spring; (3) Open versus closed coil spring; (4) Activation of the helical retractor.
 
 
 #### 2. Springs: Definition and Classification
 
-**Definition** *(TPD Reference, p456)*: "Spring is an active component of removable orthodontic appliances which brings about the desired tooth movement."
+**Definition** *(TPD4 Reference, p494)*: "Spring is an active component of removable orthodontic appliances which brings about the desired tooth movement."
 
-| Basis *(p456, p459)* | Types |
+| Basis *(p494)* | Types |
 | :--- | :--- |
 | **Presence of helix** | **Simple:** no helix. **Compound:** helix incorporated |
 | **Helix or loop** | **Helical**, **looped** |
@@ -35849,7 +35851,7 @@ Draw a molar in buccal view with the **bridge**, two **arrowheads** at the mesia
 
 #### 3. Springs and Their Functions
 
-*(TPD Reference, p459)*
+*(TPD4 Reference, p494)*
 
 | Spring | Function |
 | :--- | :--- |
@@ -35863,12 +35865,12 @@ Draw a molar in buccal view with the **bridge**, two **arrowheads** at the mesia
 | **Open coil spring** | **Compressed** between two teeth to **open** space |
 | **Closed coil spring** | **Stretched** between teeth to **close** space |
 
-**Print point:** the finger spring is generally used for **mesiodistal** movement of a tooth in the line of the arch *(extra; the Orthodontics textbook also needs the tooth to be in line of the arch, OAS Reference, p308)*. TPD prints "labio-lingually".
+**Print point:** the finger spring is generally used for **mesiodistal** movement of a tooth in the line of the arch *(extra; the Orthodontics textbook also needs the tooth to be in line of the arch, OAS Reference, p308)*. TPD4 prints "labiolingually".
 
 
 #### 4. Canine Retractors: Classification
 
-**Definition** *(TPD Reference, p459)*: "Springs that bring about distal movement of canines are called as canine retractors."
+**Definition** *(TPD4 Reference, p495)*: "Springs that bring about distal movement of canines are called as canine retractors."
 
 * **Location:** buccal, palatal.
 * **Design:** helical, looped.
@@ -35877,7 +35879,7 @@ Draw a molar in buccal view with the **bridge**, two **arrowheads** at the mesia
 
 #### 5. Four Canine Retractors
 
-*(TPD Reference, p460)*
+*(TPD4 Reference, p495)*
 
 | Retractor | Wire | Design | Indication | Activation |
 | :--- | :--- | :--- | :--- | :--- |
@@ -35887,15 +35889,15 @@ Draw a molar in buccal view with the **bridge**, two **arrowheads** at the mesia
 | **Helical** | 0.6 mm | Active arm **towards the tissue**; 3 mm helix; loop base **3 to 4 mm** below the gingival margin. **Distal** arm forms the active arm; **mesial** arm passes between the premolars as retentive tag *(as printed)* | Not stated | Open the helix **2 mm**, or cut 2 mm off the active arm and readapt |
 
 * The U-loop is **mechanically less effective** than the others.
-* **Conflict in the chapter:** the summary calls the buccal self-supported "the only canine retractor made of 0.7 mm wire" *(p463)*, but the U-loop may be 0.6 **or 0.7 mm** *(p460)*.
+* **Conflict in the chapter:** the summary calls the buccal self-supported "the only canine retractor made of 0.7 mm wire" *(p498)*, but the U-loop may be 0.6 **or 0.7 mm** *(p495)*.
 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** which coil spring opens space? **Open**, and it is compressed *(TPD p459)*.
-* **Catch question:** which springs move roots? **Uprighting and torquing** *(TPD p459)*.
-* **Catch question:** weakest canine retractor? **U-loop** *(TPD p460)*.
-* **Catch question:** which retractor's active arm is away from the tissue? **Buccal self-supported** *(TPD p460)*.
+* **Catch question:** which coil spring opens space? **Open**, and it is compressed *(TPD4 p494)*.
+* **Catch question:** which springs move roots? **Uprighting and torquing** *(TPD4 p494)*.
+* **Catch question:** weakest canine retractor? **U-loop** *(TPD4 p495)*.
+* **Catch question:** which retractor's active arm is away from the tissue? **Buccal self-supported** *(TPD4 p495)*.
 
 
 #### 7. Must-Draw Diagram: Springs and Retractors
@@ -35905,7 +35907,7 @@ Draw a palatal view with a **Z-spring, finger spring, T spring and coffin spring
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### U-Loop versus Helical Canine Retractor (TPD p460)
+##### U-Loop versus Helical Canine Retractor (TPD4 p495)
 
 | Feature | U-loop | Helical |
 | --- | --- | --- |
@@ -35915,7 +35917,7 @@ Draw a palatal view with a **Z-spring, finger spring, T spring and coffin spring
 | Activation | Compress the loop | Open the helix 2 mm |
 
 
-##### Open versus Closed Coil Spring (TPD p459)
+##### Open versus Closed Coil Spring (TPD4 p494)
 
 | Feature | Open | Closed |
 | --- | --- | --- |
@@ -35928,20 +35930,20 @@ Draw a palatal view with a **Z-spring, finger spring, T spring and coffin spring
 
 
 ### High-Yield Viva Voce Pearls
-- Define a spring. (Answer: An active component of removable orthodontic appliances which brings about the desired tooth movement [TPD p456].)
-- What is a compound spring? (Answer: A spring with a helix [TPD p456].)
-- What does a Z-spring do? (Answer: Moves an incisor labially and corrects rotation [TPD p459].)
-- What is a T spring for? (Answer: Buccal movement of premolar and canine [TPD p459].)
-- What does a coffin spring do? (Answer: Dentoalveolar expansion of the maxillary arch [TPD p459].)
-- Which spring moves the root mesially or distally? (Answer: Uprighting spring [TPD p459].)
-- How does an open coil spring work? (Answer: It is compressed between two teeth and opens space [TPD p459].)
-- What is a canine retractor? (Answer: A spring that brings about distal movement of the canine [TPD p459].)
-- Classify canine retractors. (Answer: By location, design and mode of action [TPD p459].)
-- What is the helix diameter? (Answer: 3 mm [TPD p460].)
-- Why is 0.7 mm wire used in the buccal self-supported retractor? (Answer: To resist deformation [TPD p460].)
-- How much retraction does the U-loop give? (Answer: 1 to 2 mm [TPD p460].)
-- How is the helical retractor activated? (Answer: Open the helix 2 mm, or cut 2 mm from the active arm and readapt [TPD p460].)
-- Which retractor suits a palatally placed canine? (Answer: Palatal canine retractor [TPD p460].)
+- Define a spring. (Answer: An active component of removable orthodontic appliances which brings about the desired tooth movement [TPD4 p494].)
+- What is a compound spring? (Answer: A spring with a helix [TPD4 p494].)
+- What does a Z-spring do? (Answer: Moves an incisor labially and corrects rotation [TPD4 p494].)
+- What is a T spring for? (Answer: Buccal movement of premolar and canine [TPD4 p494].)
+- What does a coffin spring do? (Answer: Dentoalveolar expansion of the maxillary arch [TPD4 p494].)
+- Which spring moves the root mesially or distally? (Answer: Uprighting spring [TPD4 p494].)
+- How does an open coil spring work? (Answer: It is compressed between two teeth and opens space [TPD4 p494].)
+- What is a canine retractor? (Answer: A spring that brings about distal movement of the canine [TPD4 p495].)
+- Classify canine retractors. (Answer: By location, design and mode of action [TPD4 p495].)
+- What is the helix diameter? (Answer: 3 mm [TPD4 p495].)
+- Why is 0.7 mm wire used in the buccal self-supported retractor? (Answer: To resist deformation [TPD4 p495].)
+- How much retraction does the U-loop give? (Answer: 1 to 2 mm [TPD4 p495].)
+- How is the helical retractor activated? (Answer: Open the helix 2 mm, or cut 2 mm from the active arm and readapt [TPD4 p495].)
+- Which retractor suits a palatally placed canine? (Answer: Palatal canine retractor [TPD4 p495].)
 
 
 ---
@@ -35951,15 +35953,15 @@ Draw a palatal view with a **Z-spring, finger spring, T spring and coffin spring
 **Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 5 min read
 
 ### High-Yield Key Points
-- Labial bows are active components for overjet reduction and space closure (TPD Reference, p460).
-- Short bow: minor overjet. Long bow: also closes space distal to the canine (TPD p461).
-- Split bow: midline diastema (TPD p461).
-- Robert's retractor: severe proclination, light force over a longer time (TPD p461).
-- Mills and high labial bow with apron spring: large overjet (TPD p461).
-- Reverse loop and fitted bows: retention (TPD p461).
+- Labial bows are active components for overjet reduction and space closure (TPD4 Reference, p495).
+- Short bow: minor overjet. Long bow: also closes space distal to the canine (TPD4 p496).
+- Split bow: midline diastema (TPD4 p496).
+- Robert's retractor: severe proclination, light force over a longer time (TPD4 p496).
+- Mills and high labial bow with apron spring: large overjet (TPD4 p496).
+- Reverse loop and fitted bows: retention (TPD4 p496).
 
 > [!TIP]
-> **Clinical Pearl:** The larger the overjet, the more flexible the bow: short bow, then Robert's, then Mills or a high bow with apron spring (order made from TPD p461).
+> **Clinical Pearl:** The larger the overjet, the more flexible the bow: short bow, then Robert's, then Mills or a high bow with apron spring (order made from TPD4 p496).
 
 > [!NOTE]
 > **Layman's Intuition — Curtain Rod across the Front:**
@@ -35970,15 +35972,15 @@ Draw a palatal view with a **Z-spring, finger spring, T spring and coffin spring
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Short Notes (5 Marks each):** (a) Give various modifications of labial bow and their uses (*TPD questionnaire, p463*); (b) Robert's retractor; (c) Short versus long labial bow.
+* **Short Notes (5 Marks each):** (a) Give various modifications of labial bow and their uses (*TPD4 questionnaire, p498*); (b) Robert's retractor; (c) Short versus long labial bow.
 * **Brief Answers (2 Marks each):** (1) Split labial bow; (2) Apron spring; (3) Reverse loop labial bow; (4) Fitted labial bow.
 
 
 #### 2. Introduction and Uses
 
-Active components for **overjet reduction**, **anterior space closure** and closing space **distal to canines** *(TPD Reference, p460)*.
+Active components for **overjet reduction**, **anterior space closure** and closing space **distal to canines** *(TPD4 Reference, p495-496)*.
 
-**Uses** *(p460)*
+**Uses** *(p495-496)*
 
 1. Retraction of anterior teeth.
 2. **Retention** after active treatment.
@@ -35989,7 +35991,7 @@ Active components for **overjet reduction**, **anterior space closure** and clos
 
 #### 3. Types and Functions
 
-*(TPD Reference, Table 37.1, p461)*
+*(TPD4 Reference, Table 37.1, p496)*
 
 | Bow | Function |
 | :--- | :--- |
@@ -36002,15 +36004,15 @@ Active components for **overjet reduction**, **anterior space closure** and clos
 | **Reverse loop** | **Retains** anterior teeth after treatment |
 | **Fitted** | **Retention** |
 
-**Difference between books:** TPD says "an overjet of 4 mm" for Robert's retractor *(p461)*; the Orthodontics textbook says **over 4 mm** *(OAS Reference, p306)*.
+**Difference between books:** TPD4 says "an overjet of 4 mm" for Robert's retractor *(p496)*; the Orthodontics textbook says **over 4 mm** *(OAS Reference, p306)*.
 
 
 #### 4. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** space distal to the canine: short or long bow? **Long** *(TPD p461)*.
-* **Catch question:** which two are only for retention? **Reverse loop and fitted** *(TPD p461)*.
-* **Catch question:** bow for adults? **High labial bow with apron spring** *(TPD p461)*.
-* **Catch question:** active or retentive component? **Active** *(TPD p460)*.
+* **Catch question:** space distal to the canine: short or long bow? **Long** *(TPD4 p496)*.
+* **Catch question:** which two are only for retention? **Reverse loop and fitted** *(TPD4 p496)*.
+* **Catch question:** bow for adults? **High labial bow with apron spring** *(TPD4 p496)*.
+* **Catch question:** active or retentive component? **Active** *(TPD4 p495)*.
 
 
 #### 5. Must-Draw Diagram: Labial Bows
@@ -36020,7 +36022,7 @@ Draw the upper front teeth with the **short, long, split, Robert's, Mills** and 
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Short versus Long Labial Bow (TPD p461)
+##### Short versus Long Labial Bow (TPD4 p496)
 
 | Feature | Short | Long |
 | --- | --- | --- |
@@ -36035,18 +36037,18 @@ Draw the upper front teeth with the **short, long, split, Robert's, Mills** and 
 
 
 ### High-Yield Viva Voce Pearls
-- What is a labial bow? (Answer: An active component for overjet reduction and space closure [TPD p460].)
-- Give five uses. (Answer: Retraction, retention, reinforcement, auxiliary springs and soldered attachments [TPD p460].)
-- When is a short labial bow used? (Answer: Minor overjet reduction, anterior space closure and retention [TPD p461].)
-- What extra does a long bow do? (Answer: Closes space distal to the canine and guides the canine [TPD p461].)
-- Which bow corrects a midline diastema? (Answer: Split labial bow [TPD p461].)
-- Why is Robert's retractor good for severe proclination? (Answer: It gives lighter forces over a longer time [TPD p461].)
-- What is the other name of Mills retractor? (Answer: Extended labial bow [TPD p461].)
-- Which bow has an apron spring? (Answer: High labial bow [TPD p461].)
-- Why can it be used in adults? (Answer: It is highly flexible [TPD p461].)
-- What is the reverse loop bow used for? (Answer: Retention of anterior teeth [TPD p461].)
-- What is a fitted labial bow used for? (Answer: Retention [TPD p461].)
-- How do the books differ on Robert's retractor? (Answer: TPD says an overjet of 4 mm; the Orthodontics textbook says over 4 mm [TPD p461; OAS p306].)
+- What is a labial bow? (Answer: An active component for overjet reduction and space closure [TPD4 p495].)
+- Give five uses. (Answer: Retraction, retention, reinforcement, auxiliary springs and soldered attachments [TPD4 p496].)
+- When is a short labial bow used? (Answer: Minor overjet reduction, anterior space closure and retention [TPD4 p496].)
+- What extra does a long bow do? (Answer: Closes space distal to the canine and guides the canine [TPD4 p496].)
+- Which bow corrects a midline diastema? (Answer: Split labial bow [TPD4 p496].)
+- Why is Robert's retractor good for severe proclination? (Answer: It gives lighter forces over a longer time [TPD4 p496].)
+- What is the other name of Mills retractor? (Answer: Extended labial bow [TPD4 p496].)
+- Which bow has an apron spring? (Answer: High labial bow [TPD4 p496].)
+- Why can it be used in adults? (Answer: It is highly flexible [TPD4 p496].)
+- What is the reverse loop bow used for? (Answer: Retention of anterior teeth [TPD4 p496].)
+- What is a fitted labial bow used for? (Answer: Retention [TPD4 p496].)
+- How do the books differ on Robert's retractor? (Answer: TPD4 says an overjet of 4 mm; the Orthodontics textbook says over 4 mm [TPD4 p496; OAS p306].)
 
 
 ---
@@ -36056,15 +36058,15 @@ Draw the upper front teeth with the **short, long, split, Robert's, Mills** and 
 **Category:** Habits and Space Management | **Standard:** Long Essay Model | **Reading Time:** 7 min read
 
 ### High-Yield Key Points
-- A removable wire and acrylic palatal appliance; Charles Hawley, 1908 (TPD Reference, p455, p462).
-- Passive as a retainer, active for minor tooth movement (TPD p462).
-- Parts: acrylic base, Adam's clasp, labial bow (TPD p462).
-- Anterior bite plane: deep bite; leave 1 to 2 mm posterior gap (TPD p462).
-- Posterior bite plane with springs: anterior crossbite (TPD p462).
-- Recall every 4 to 6 weeks (TPD p462).
+- A removable wire and acrylic palatal appliance; Charles Hawley, 1908 (TPD4 Reference, p490, p496).
+- Passive as a retainer, active for minor tooth movement (TPD4 p496).
+- Parts: acrylic base, Adam's clasp, labial bow (TPD4 p497).
+- Anterior bite plane: deep bite; leave 1 to 2 mm posterior gap (TPD4 p497).
+- Posterior bite plane with springs: anterior crossbite (TPD4 p497).
+- Recall every 4 to 6 weeks (TPD4 p497).
 
 > [!TIP]
-> **Clinical Pearl:** Teach the child to pull at the back clasps with a fingernail. Pulling the labial bow bends it and moves teeth the wrong way (TPD p462).
+> **Clinical Pearl:** Teach the child to pull at the back clasps with a fingernail. Pulling the labial bow bends it and moves teeth the wrong way (TPD4 p497).
 
 > [!NOTE]
 > **Layman's Intuition — Plaster after a Fracture:**
@@ -36075,22 +36077,22 @@ Draw the upper front teeth with the **short, long, split, Robert's, Mills** and 
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Summarize Hawley's appliance (*TPD questionnaire, p463*).
+* **Long Essay (15 Marks):** Summarize Hawley's appliance (*TPD4 questionnaire, p498*).
 * **Short Notes (5 Marks each):** (a) Modifications of Hawley's appliance; (b) Instructions to a patient with a removable appliance.
 * **Brief Answers (2 Marks each):** (1) Components; (2) Anterior bite plane; (3) Posterior bite plane; (4) Recall schedule.
 
 
 #### 2. Purpose, Components and Indications
 
-**Purpose** *(TPD Reference, p462)*: "A Hawley appliance can be used both as a passive retainer (for retaining or stabilizing teeth in their new position following orthodontic treatment) and as an active appliance in order to achieve minor tooth movements."
+**Purpose** *(TPD4 Reference, p496)*: "A Hawley's appliance can be used both as a passive retainer (for retaining or stabilizing teeth in their new position following orthodontic treatment) and as an active appliance in order to achieve minor tooth movements."
 
-| Component *(p462)* | Function |
+| Component *(p497)* | Function |
 | :--- | :--- |
 | **Acrylic base** | Supports the elements |
 | **Adam's clasp** | Retention |
 | **Labial bow** | Retraction and stabilization |
 
-**Indications** *(p462)*
+**Indications** *(p497)*
 
 * Hold teeth after correction and prevent **relapse** until bone fills around them.
 * Minor **tipping**, mesiodistal and buccal; simple **anterior crossbite**.
@@ -36098,7 +36100,7 @@ Draw the upper front teeth with the **short, long, split, Robert's, Mills** and 
 
 #### 3. Advantages and Disadvantages
 
-*(TPD Reference, p462)*
+*(TPD4 Reference, p496-497)*
 
 | Advantages | Disadvantages |
 | :--- | :--- |
@@ -36110,7 +36112,7 @@ Draw the upper front teeth with the **short, long, split, Robert's, Mills** and 
 
 #### 4. Modifications
 
-*(TPD Reference, p462)*
+*(TPD4 Reference, p497)*
 
 | Modification | Use | Design | How it works |
 | :--- | :--- | :--- | :--- |
@@ -36121,7 +36123,7 @@ Draw the upper front teeth with the **short, long, split, Robert's, Mills** and 
 
 #### 5. Insertion and Instructions
 
-*(TPD Reference, p462-463)*
+*(TPD4 Reference, p497)*
 
 1. Insert the **posterior** part first, then the anterior.
 2. Seat it by pressing on the occlusal surfaces.
@@ -36133,15 +36135,15 @@ Draw the upper front teeth with the **short, long, split, Robert's, Mills** and 
 8. Avoid chewing gum, candy and hard food such as crusty bread or nuts.
 9. If broken or uncomfortable, make an appointment for a replacement.
 
-**Recall:** every **4 to 6 weeks**, for tooth movement and adjustment *(p462)*.
+**Recall:** every **4 to 6 weeks**, for tooth movement and adjustment *(p497)*.
 
 
 #### 6. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** deep bite: anterior or posterior bite plane? **Anterior** *(TPD p462)*.
-* **Catch question:** crossbite: which bite plane? **Posterior** *(TPD p462)*.
-* **Catch question:** which teeth erupt with the anterior bite plane? **Lower posterior** *(TPD p462)*.
-* **Catch question:** worn at meals? **No** *(TPD p462)*.
+* **Catch question:** deep bite: anterior or posterior bite plane? **Anterior** *(TPD4 p497)*.
+* **Catch question:** crossbite: which bite plane? **Posterior** *(TPD4 p497)*.
+* **Catch question:** which teeth erupt with the anterior bite plane? **Lower posterior** *(TPD4 p497)*.
+* **Catch question:** worn at meals? **No** *(TPD4 p497)*.
 
 
 #### 7. Must-Draw Diagram: Hawley's Appliance and Bite Planes
@@ -36151,7 +36153,7 @@ Draw the palatal view of the plain **Hawley's**, one with an **anterior bite pla
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Anterior versus Posterior Bite Plane (TPD p462)
+##### Anterior versus Posterior Bite Plane (TPD4 p497)
 
 | Feature | Anterior | Posterior |
 | --- | --- | --- |
@@ -36166,19 +36168,19 @@ Draw the palatal view of the plain **Hawley's**, one with an **anterior bite pla
 
 
 ### High-Yield Viva Voce Pearls
-- What is a Hawley's appliance? (Answer: A removable wire and acrylic palatal appliance [TPD p462].)
-- Is it active or passive? (Answer: Both: a passive retainer and an active appliance for minor movements [TPD p462].)
-- Name its components. (Answer: Acrylic base, Adam's clasps and labial bow [TPD p462].)
-- Why is retention needed after treatment? (Answer: To prevent relapse until bone fills around the moved teeth [TPD p462].)
-- What gives its anchorage? (Answer: The palatal acrylic [TPD p462].)
-- Which movement can it produce? (Answer: Only tipping [TPD p462].)
-- What is the anterior bite plane for? (Answer: Anterior deep bite [TPD p462].)
-- How large is the posterior gap? (Answer: 1 to 2 mm [TPD p462].)
-- What does the posterior bite plane do? (Answer: Keeps the anterior teeth apart so that a crossbite can be corrected [TPD p462].)
-- What is the tongue crib version for? (Answer: Thumb sucking and tongue thrusting [TPD p462].)
-- How should it be removed? (Answer: By the back clasps, never the labial bow [TPD p462].)
-- What is the recall interval? (Answer: 4 to 6 weeks [TPD p462].)
-- What food is avoided? (Answer: Chewing gum, candy, crusty bread and nuts [TPD p463].)
+- What is a Hawley's appliance? (Answer: A removable wire and acrylic palatal appliance [TPD4 p496].)
+- Is it active or passive? (Answer: Both: a passive retainer and an active appliance for minor movements [TPD4 p496].)
+- Name its components. (Answer: Acrylic base, Adam's clasps and labial bow [TPD4 p497].)
+- Why is retention needed after treatment? (Answer: To prevent relapse until bone fills around the moved teeth [TPD4 p497].)
+- What gives its anchorage? (Answer: The palatal acrylic [TPD4 p496].)
+- Which movement can it produce? (Answer: Only tipping [TPD4 p497].)
+- What is the anterior bite plane for? (Answer: Anterior deep bite [TPD4 p497].)
+- How large is the posterior gap? (Answer: 1 to 2 mm [TPD4 p497].)
+- What does the posterior bite plane do? (Answer: Keeps the anterior teeth apart so that a crossbite can be corrected [TPD4 p497].)
+- What is the tongue crib version for? (Answer: Thumb sucking and tongue thrusting [TPD4 p497].)
+- How should it be removed? (Answer: By the back clasps, never the labial bow [TPD4 p497].)
+- What is the recall interval? (Answer: 4 to 6 weeks [TPD4 p497].)
+- What food is avoided? (Answer: Chewing gum, candy, crusty bread and nuts [TPD4 p497].)
 
 
 ---
@@ -36188,15 +36190,15 @@ Draw the palatal view of the plain **Hawley's**, one with an **anterior bite pla
 **Category:** Habits and Space Management | **Standard:** Short Notes Model | **Reading Time:** 5 min read
 
 ### High-Yield Key Points
-- A curved acrylic shield in the labial vestibule; Newell, 1912 (TPD Reference, p460).
-- Works by force application and force elimination (TPD p460).
-- Mostly used to intercept mouth breathing (TPD p460).
-- ENT clearance is mandatory first (TPD p462).
-- Start with about 50 holes; close 10 at each weekly visit (TPD p462).
-- Also used for thumb sucking, tongue thrusting, lip and cheek biting (TPD p462).
+- A curved acrylic shield in the labial vestibule; Newell, 1912 (TPD4 Reference, p496).
+- Works by force application and force elimination (TPD4 p496).
+- Mostly used to intercept mouth breathing (TPD4 p496).
+- ENT clearance is mandatory first (TPD4 p496).
+- Start with about 50 holes; close 10 at each weekly visit (TPD4 p496).
+- Also used for thumb sucking, tongue thrusting, lip and cheek biting (TPD4 p496).
 
 > [!TIP]
-> **Clinical Pearl:** Never seal the mouth of a child who cannot breathe through the nose. ENT clearance comes first (TPD p462).
+> **Clinical Pearl:** Never seal the mouth of a child who cannot breathe through the nose. ENT clearance comes first (TPD4 p496).
 
 > [!NOTE]
 > **Layman's Intuition — Closing a Window Slowly:**
@@ -36207,15 +36209,15 @@ Draw the palatal view of the plain **Hawley's**, one with an **anterior bite pla
 #### 1. Likely Exam Questions
 
 ### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Short Notes (5 Marks each):** (a) Management of mouth breathing habit through oral screen (*TPD questionnaire, p463*); (b) Principle of the vestibular screen.
+* **Short Notes (5 Marks each):** (a) Management of mouth breathing habit through oral screen (*TPD4 questionnaire, p498*); (b) Principle of the vestibular screen.
 * **Brief Answers (2 Marks each):** (1) Who introduced the oral screen?; (2) Why is ENT clearance needed?; (3) Why are holes made?; (4) Other uses.
 
 
 #### 2. Definition and Principle
 
-**Definition** *(TPD Reference, p460)*: "It is a simple functional appliance that takes the form of a curved shield of acrylic placed in labial vestibule." Introduced by **Newell, 1912**.
+**Definition** *(TPD4 Reference, p496)*: "It is a simple functional appliance that takes the form of a curved shield of acrylic placed in labial vestibule." Introduced by **Newell, 1912**.
 
-**Principle** *(p460)*
+**Principle** *(p496)*
 
 * **Force application:** applies the circumoral muscle force to certain teeth.
 * **Force elimination:** relieves teeth of those forces, so that the **tongue** can move them.
@@ -36223,7 +36225,7 @@ Draw the palatal view of the plain **Hawley's**, one with an **anterior bite pla
 
 #### 3. Indications
 
-*(TPD Reference, p460, p462)*
+*(TPD4 Reference, p496)*
 
 1. **Mouth breathing**, the main use.
 2. Thumb sucking, tongue thrusting, lip biting, cheek biting.
@@ -36234,7 +36236,7 @@ Draw the palatal view of the plain **Hawley's**, one with an **anterior bite pla
 
 #### 4. Management of Mouth Breathing
 
-*(TPD Reference, p462)*
+*(TPD4 Reference, p496)*
 
 1. **ENT clearance** is mandatory: the mouth passage will be closed. Rule out **adenoids, nasal polyp, deviated nasal septum**.
 2. Make about **50 holes** in the appliance.
@@ -36243,14 +36245,14 @@ Draw the palatal view of the plain **Hawley's**, one with an **anterior bite pla
 
 At 10 holes a week, 50 holes take about **5 weekly visits** *(extra: arithmetic)*.
 
-Fabrication and modifications are in Chapter 33 *(TPD p398-399)*.
+Fabrication and modifications are in Chapter 33 *(TPD4 p425-426)*.
 
 
 #### 5. High-Yield Viva Pearls & Rapid Review
 
-* **Catch question:** first step before an oral screen? **ENT clearance** *(TPD p462)*.
-* **Catch question:** why not seal it on day one? The patient needs time to **acclimatize** *(TPD p462)*.
-* **Catch question:** which force moves teeth when lips are held off? The **tongue** *(TPD p460)*.
+* **Catch question:** first step before an oral screen? **ENT clearance** *(TPD4 p496)*.
+* **Catch question:** why not seal it on day one? The patient needs time to **acclimatize** *(TPD4 p496)*.
+* **Catch question:** which force moves teeth when lips are held off? The **tongue** *(TPD4 p496)*.
 
 
 #### 6. Must-Draw Diagram: Closing the Holes
@@ -36260,7 +36262,7 @@ Draw the oral screen in front view with **50 holes**, then half closed, then sea
 
 ### Structured Differential Diagnosis & Comparisons
 
-##### Two Principles of the Oral Screen (TPD p460)
+##### Two Principles of the Oral Screen (TPD4 p496)
 
 | Feature | Force application | Force elimination |
 | --- | --- | --- |
@@ -36273,18 +36275,18 @@ Draw the oral screen in front view with **50 holes**, then half closed, then sea
 
 
 ### High-Yield Viva Voce Pearls
-- What is an oral screen? (Answer: A simple functional appliance, a curved acrylic shield in the labial vestibule [TPD p460].)
-- Who introduced it? (Answer: Newell, 1912 [TPD p460].)
-- What are its two principles? (Answer: Force application and force elimination [TPD p460].)
-- What is its main use? (Answer: Intercepting mouth breathing [TPD p460].)
-- Name other habits it treats. (Answer: Thumb sucking, tongue thrusting, lip biting and cheek biting [TPD p462].)
-- What must be done first in a mouth breather? (Answer: ENT clearance [TPD p462].)
-- Which nasal problems are ruled out? (Answer: Adenoids, nasal polyp and deviated nasal septum [TPD p462].)
-- How many holes are made? (Answer: Around 50 [TPD p462].)
-- How many are closed at each visit? (Answer: 10 [TPD p462].)
-- How often is the patient recalled? (Answer: Every week [TPD p462].)
-- What is the end point? (Answer: All holes sealed and the patient breathes through the nose [TPD p462].)
-- Can it correct proclination? (Answer: Yes, mild anterior proclination [TPD p462].)
+- What is an oral screen? (Answer: A simple functional appliance, a curved acrylic shield in the labial vestibule [TPD4 p496].)
+- Who introduced it? (Answer: Newell, 1912 [TPD4 p496].)
+- What are its two principles? (Answer: Force application and force elimination [TPD4 p496].)
+- What is its main use? (Answer: Intercepting mouth breathing [TPD4 p496].)
+- Name other habits it treats. (Answer: Thumb sucking, tongue thrusting, lip biting and cheek biting [TPD4 p496].)
+- What must be done first in a mouth breather? (Answer: ENT clearance [TPD4 p496].)
+- Which nasal problems are ruled out? (Answer: Adenoids, nasal polyp and deviated nasal septum [TPD4 p496].)
+- How many holes are made? (Answer: Around 50 [TPD4 p496].)
+- How many are closed at each visit? (Answer: 10 [TPD4 p496].)
+- How often is the patient recalled? (Answer: Every week [TPD4 p496].)
+- What is the end point? (Answer: All holes sealed and the patient breathes through the nose [TPD4 p496].)
+- Can it correct proclination? (Answer: Yes, mild anterior proclination [TPD4 p496].)
 
 
 ---
@@ -83619,16 +83621,17 @@ Draw a **staircase of five modes** in three levels, with one caries and one peri
 
 | Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Parts** | Clasp (retentive), bow, spring, screw (active), base plate | TPD p455-456 |
-| **First appliance** | Charles Hawley, 1908 | TPD p455 |
-| **Adam's clasp** | 1948; 0.7 mm; bridge 2 mm away at 45 degrees | TPD p457 |
-| **C and Jackson's clasps** | 0.7 mm; not on partially erupted teeth | TPD p458 |
-| **Southend, delta** | Front teeth; twin block, 0.8 mm | TPD p458 |
-| **Springs** | Z labial, T buccal, coffin expansion, open coil opens space | TPD p459 |
-| **Canine retractors** | Palatal 0.6, buccal 0.7, U-loop 1 to 2 mm, helical 0.6 | TPD p460 |
-| **Labial bows** | Split: diastema; Robert's: severe proclination; long: distal to canine | TPD p461 |
-| **Hawley's** | Anterior bite plane: deep bite; posterior: crossbite | TPD p462 |
-| **Oral screen** | Newell 1912; ENT clearance; 50 holes, close 10 a week | TPD p460, p462 |
+| **Parts** | Clasp (retentive), bow, spring, screw (active), base plate | TPD4 p491 |
+| **First appliance** | Charles Hawley, 1908 | TPD4 p490 |
+| **Adam's clasp** | 1948; 0.7 mm; bridge 2 mm away at 45 degrees | TPD4 p492 |
+| **Smart clasp** | Coils in the clasp; with a magnetic activator device | TPD4 p492 |
+| **C and Jackson's clasps** | 0.7 mm; not on partially erupted teeth | TPD4 p493 |
+| **Southend, delta** | Front teeth; twin block, 0.8 mm | TPD4 p493 |
+| **Springs** | Z labial, T buccal, coffin expansion, open coil opens space | TPD4 p494 |
+| **Canine retractors** | Palatal 0.6, buccal 0.7, U-loop 1 to 2 mm, helical 0.6 | TPD4 p495 |
+| **Labial bows** | Split: diastema; Robert's: severe proclination; long: distal to canine | TPD4 p496 |
+| **Hawley's** | Anterior bite plane: deep bite; posterior: crossbite | TPD4 p497 |
+| **Oral screen** | Newell 1912; ENT clearance; 50 holes, close 10 a week | TPD4 p496 |
 
 
 #### 43. Master Matrix: Tooth Eruption and Shedding (Chapter 14)

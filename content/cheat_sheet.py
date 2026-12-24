@@ -1012,16 +1012,17 @@ CHAPTERS = [
                 "title": "42. Master Matrix: Removable Orthodontic Appliances (Chapter 37)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Parts** | Clasp (retentive), bow, spring, screw (active), base plate | TPD p455-456 |
-| **First appliance** | Charles Hawley, 1908 | TPD p455 |
-| **Adam's clasp** | 1948; 0.7 mm; bridge 2 mm away at 45 degrees | TPD p457 |
-| **C and Jackson's clasps** | 0.7 mm; not on partially erupted teeth | TPD p458 |
-| **Southend, delta** | Front teeth; twin block, 0.8 mm | TPD p458 |
-| **Springs** | Z labial, T buccal, coffin expansion, open coil opens space | TPD p459 |
-| **Canine retractors** | Palatal 0.6, buccal 0.7, U-loop 1 to 2 mm, helical 0.6 | TPD p460 |
-| **Labial bows** | Split: diastema; Robert's: severe proclination; long: distal to canine | TPD p461 |
-| **Hawley's** | Anterior bite plane: deep bite; posterior: crossbite | TPD p462 |
-| **Oral screen** | Newell 1912; ENT clearance; 50 holes, close 10 a week | TPD p460, p462 |"""
+| **Parts** | Clasp (retentive), bow, spring, screw (active), base plate | TPD4 p491 |
+| **First appliance** | Charles Hawley, 1908 | TPD4 p490 |
+| **Adam's clasp** | 1948; 0.7 mm; bridge 2 mm away at 45 degrees | TPD4 p492 |
+| **Smart clasp** | Coils in the clasp; with a magnetic activator device | TPD4 p492 |
+| **C and Jackson's clasps** | 0.7 mm; not on partially erupted teeth | TPD4 p493 |
+| **Southend, delta** | Front teeth; twin block, 0.8 mm | TPD4 p493 |
+| **Springs** | Z labial, T buccal, coffin expansion, open coil opens space | TPD4 p494 |
+| **Canine retractors** | Palatal 0.6, buccal 0.7, U-loop 1 to 2 mm, helical 0.6 | TPD4 p495 |
+| **Labial bows** | Split: diastema; Robert's: severe proclination; long: distal to canine | TPD4 p496 |
+| **Hawley's** | Anterior bite plane: deep bite; posterior: crossbite | TPD4 p497 |
+| **Oral screen** | Newell 1912; ENT clearance; 50 holes, close 10 a week | TPD4 p496 |"""
             },
             {
                 "title": "43. Master Matrix: Tooth Eruption and Shedding (Chapter 14)",

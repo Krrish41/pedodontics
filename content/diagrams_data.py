@@ -5007,7 +5007,7 @@ def _plate37(cx, oy, k=1.0, bow=True):
 
 
 def _svg_ch37_parts():
-    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="PARTS OF A REMOVABLE APPLIANCE (TPD p455-456)")]
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="PARTS OF A REMOVABLE APPLIANCE (TPD4 p491)")]
     p.append(_panel(20, 48, 400, 356, "UPPER PLATE", "#38bdf8") + _plate37(220, 126, 1.25))
     p.append('<path d="M178 152 L200 204" fill="none" stroke="#34d399" stroke-width="4" stroke-linecap="round"/><circle cx="206" cy="212" r="9" fill="none" stroke="#34d399" stroke-width="4"/><path d="M212 219 L222 246" fill="none" stroke="#34d399" stroke-width="4" stroke-linecap="round"/>')
     p.append(_lines(220, 300, ["base plate"], 16, 18, "#ffffff", "middle") + _lines(40, 104, ["labial bow"], 15.5, 18, "#7dd3fc") + _lines(226, 208, ["spring"], 15.5, 18, "#6ee7b7") + _lines(36, 268, ["clasp"], 15.5, 18, "#fde68a"))
@@ -5022,7 +5022,7 @@ def _pair37(x, y):
 
 
 def _svg_ch37_clasps():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="TYPES OF CLASPS (TPD p458)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="TYPES OF CLASPS (TPD4 p493)")]
     w = 'fill="none" stroke="#fbbf24" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"'
     cells = (("CIRCUMFERENTIAL (C)", ["0.7 mm wire", "Buccal cervical undercut"], "M{a} {t} Q{b} {m} {c} {l} Q{d} {n} {e} {k}"),
              ("JACKSON'S (U), 1906", ["0.7 mm wire", "Fully erupted teeth only"], "U"),
@@ -5054,7 +5054,7 @@ def _svg_ch37_clasps():
 
 
 def _svg_ch37_adams():
-    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="ADAM'S CLASP (TPD p457)")]
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="ADAM'S CLASP (TPD4 p492)")]
     p.append(_panel(20, 48, 385, 366, "FROM THE CHEEK SIDE", "#38bdf8") + '<rect x="50" y="252" width="324" height="70" rx="10" fill="#5b2636"/>' + _tooth_side(212, 256, 170, "", False, 0, "#f8fafc", 122, 60))
     p.append('<path d="M118 128 Q112 190 118 224 Q124 246 138 236 L150 200 H274 L286 236 Q300 246 306 224 Q312 190 306 128" fill="none" stroke="#fbbf24" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>')
     p.append(_lines(212, 190, ["bridge"], 17, 18, "#0b1329", "middle") + _lines(32, 276, ["arrowhead"], 15.5, 18, "#fde68a") + _arrow(92, 262, 122, 242, "#fde68a") + _lines(32, 112, ["retentive arm"], 15.5, 18, "#fde68a") + _arrow(80, 118, 112, 140, "#fde68a"))
@@ -5067,7 +5067,7 @@ def _svg_ch37_adams():
 
 
 def _svg_ch37_springs():
-    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="SPRINGS AND CANINE RETRACTORS (TPD p459-460)")]
+    p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="SPRINGS AND CANINE RETRACTORS (TPD4 p494-495)")]
     w = 'fill="none" stroke="#fbbf24" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"'
     circ = lambda x, y, r=20: f'<circle cx="{x}" cy="{y}" r="{r}" fill="#f8fafc" stroke="#475569" stroke-width="2"/>'
     p.append(_panel(20, 48, 185, 200, "Z-SPRING", "#38bdf8") + circ(92, 118) + circ(134, 118) + f'<path d="M76 142 H112 L78 160 H112 V186" {w}/>' + _arrow(92, 97, 92, 80, "#34d399") + _lines(112, 212, ["incisor labially,", "rotation"], 15, 21, "#e2e8f0", "middle"))
@@ -5090,7 +5090,7 @@ def _svg_ch37_springs():
 
 
 def _svg_ch37_bows():
-    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LABIAL BOWS, FRONT VIEW (TPD p461)")]
+    p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="LABIAL BOWS, FRONT VIEW (TPD4 p496)")]
     w = 'fill="none" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"'
     data = (("SHORT", ["Minor overjet, retention"], 0), ("LONG", ["Space distal to canine"], 1), ("SPLIT", ["Midline diastema"], 2), ("ROBERT'S", ["Severe proclination"], 3), ("MILLS", ["Large overjet"], 4), ("HIGH WITH APRON SPRING", ["Large overjet, adults"], 5))
     for i, (t, rows, d) in enumerate(data):
@@ -5119,7 +5119,7 @@ def _svg_ch37_bows():
 
 
 def _svg_ch37_hawley():
-    p = [_SVG_OPEN.format(w=820, h=390), _TITLE.format(x=410, t="HAWLEY'S APPLIANCE AND MODIFICATIONS (TPD p462)")]
+    p = [_SVG_OPEN.format(w=820, h=390), _TITLE.format(x=410, t="HAWLEY'S APPLIANCE AND MODIFICATIONS (TPD4 p496-497)")]
     for i, (t, c, rows) in enumerate((("PLAIN", "#38bdf8", ["Retainer, or", "minor tipping"]), ("ANTERIOR BITE PLANE", "#fbbf24", ["Deep bite", "1 to 2 mm gap behind"]), ("POSTERIOR BITE PLANE", "#34d399", ["Anterior crossbite", "with springs"]), ("TONGUE CRIB", "#f43f5e", ["Thumb sucking,", "tongue thrusting"]))):
         x = 15 + i * 200
         cx = x + 95
@@ -5135,14 +5135,14 @@ def _svg_ch37_hawley():
 
 
 def _svg_ch37_screen():
-    p = [_SVG_OPEN.format(w=820, h=400), _TITLE.format(x=410, t="ORAL SCREEN FOR MOUTH BREATHING (TPD p462)")]
+    p = [_SVG_OPEN.format(w=820, h=400), _TITLE.format(x=410, t="ORAL SCREEN FOR MOUTH BREATHING (TPD4 p496)")]
     for i, (t, n, c, rows) in enumerate((("START: ABOUT 50 HOLES", 50, "#38bdf8", ["ENT clearance first", "Child gets used to it"]), ("EVERY WEEK: CLOSE 10", 20, "#fbbf24", ["Example: 20 left", "after three visits"]), ("END: ALL SEALED", 0, "#34d399", ["Breathes through", "the nose"]))):
         x = 20 + i * 265
         p.append(_panel(x, 48, 250, 226, t, c) + f'<path d="M{x + 20} 118 Q{x + 125} 84 {x + 230} 118 Q{x + 240} 150 {x + 230} 182 Q{x + 125} 216 {x + 20} 182 Q{x + 10} 150 {x + 20} 118 Z" fill="#f472b6" fill-opacity="0.75" stroke="#f9a8d4" stroke-width="2"/>')
         for k in range(n):
             p.append(f'<circle cx="{x + 35 + (k % 10) * 20}" cy="{(124 if n == 50 else 138) + (k // 10) * (13 if n == 50 else 24)}" r="4.2" fill="#0b1329"/>')
         p.append(_lines(x + 125, 236, rows, 15.5, 23, "#e2e8f0", "middle"))
-    p.append(_panel(20, 288, 780, 96, "HOW IT WORKS (TPD p460)", "#a78bfa") + _lines(410, 340, ["Force application: lip pressure reaches the front teeth", "Force elimination: lip is held off, so the tongue moves the teeth"], 16, 26, "#e2e8f0", "middle") + '</svg>')
+    p.append(_panel(20, 288, 780, 96, "HOW IT WORKS (TPD4 p496)", "#a78bfa") + _lines(410, 340, ["Force application: lip pressure reaches the front teeth", "Force elimination: lip is held off, so the tongue moves the teeth"], 16, 26, "#e2e8f0", "middle") + '</svg>')
     return "".join(p)
 
 
@@ -13845,39 +13845,39 @@ FLASHCARDS = {
         {"q": "Syndrome with early eruption?", "a": "Turner's (TOP p102)."}
     ],
     "ortho_ch37_removable_basics": [
-        {"q": "First removable appliance?", "a": "Charles Hawley, 1908 (TPD p455)."},
-        {"q": "Three parts?", "a": "Retentive, active, base plate (TPD p455-456)."},
-        {"q": "Movement not possible?", "a": "Bodily movement (TPD p456)."}
+        {"q": "First removable appliance?", "a": "Charles Hawley, 1908 (TPD4 p490)."},
+        {"q": "Three parts?", "a": "Retentive, active, base plate (TPD4 p491)."},
+        {"q": "Movement not possible?", "a": "Bodily movement (TPD4 p491)."}
     ],
     "ortho_ch37_clasps": [
-        {"q": "Simplest clasp?", "a": "Circumferential (TPD p458)."},
-        {"q": "Clasp for front teeth?", "a": "Southend (TPD p458)."},
-        {"q": "Clasp of the twin block?", "a": "Delta, 0.8 mm (TPD p458)."}
+        {"q": "Simplest clasp?", "a": "Circumferential (TPD4 p493)."},
+        {"q": "Clasp for front teeth?", "a": "Southend (TPD4 p493)."},
+        {"q": "Clasp of the twin block?", "a": "Delta, 0.8 mm (TPD4 p493)."}
     ],
     "ortho_ch37_adams_clasp": [
-        {"q": "Year of Adam's clasp?", "a": "1948 (TPD p457)."},
-        {"q": "Bridge to tooth distance?", "a": "2 mm (TPD p457)."},
-        {"q": "Wire on deciduous molars?", "a": "0.6 mm (TPD p457)."}
+        {"q": "Year of Adam's clasp?", "a": "1948 (TPD4 p492)."},
+        {"q": "Bridge to tooth distance?", "a": "2 mm (TPD4 p492)."},
+        {"q": "Wire on deciduous molars?", "a": "0.6 mm (TPD4 p492)."}
     ],
     "ortho_ch37_springs_retractors": [
-        {"q": "Coffin spring?", "a": "Expands the maxillary arch (TPD p459)."},
-        {"q": "Helix diameter of retractors?", "a": "3 mm (TPD p460)."},
-        {"q": "Buccal self-supported wire?", "a": "0.7 mm (TPD p460)."}
+        {"q": "Coffin spring?", "a": "Expands the maxillary arch (TPD4 p494)."},
+        {"q": "Helix diameter of retractors?", "a": "3 mm (TPD4 p495)."},
+        {"q": "Buccal self-supported wire?", "a": "0.7 mm (TPD4 p495)."}
     ],
     "ortho_ch37_labial_bow": [
-        {"q": "Bow for diastema?", "a": "Split labial bow (TPD p461)."},
-        {"q": "Mills retractor is also called?", "a": "Extended labial bow (TPD p461)."},
-        {"q": "Bows for retention only?", "a": "Reverse loop and fitted (TPD p461)."}
+        {"q": "Bow for diastema?", "a": "Split labial bow (TPD4 p496)."},
+        {"q": "Mills retractor is also called?", "a": "Extended labial bow (TPD4 p496)."},
+        {"q": "Bows for retention only?", "a": "Reverse loop and fitted (TPD4 p496)."}
     ],
     "ortho_ch37_hawley": [
-        {"q": "Deep bite modification?", "a": "Anterior bite plane (TPD p462)."},
-        {"q": "Crossbite modification?", "a": "Posterior bite plane with springs (TPD p462)."},
-        {"q": "Recall?", "a": "4 to 6 weeks (TPD p462)."}
+        {"q": "Deep bite modification?", "a": "Anterior bite plane (TPD4 p497)."},
+        {"q": "Crossbite modification?", "a": "Posterior bite plane with springs (TPD4 p497)."},
+        {"q": "Recall?", "a": "4 to 6 weeks (TPD4 p497)."}
     ],
     "ortho_ch37_oral_screen": [
-        {"q": "Oral screen introduced by?", "a": "Newell, 1912 (TPD p460)."},
-        {"q": "Before use in mouth breathers?", "a": "ENT clearance (TPD p462)."},
-        {"q": "Holes closed at each visit?", "a": "10 of about 50 (TPD p462)."}
+        {"q": "Oral screen introduced by?", "a": "Newell, 1912 (TPD4 p496)."},
+        {"q": "Before use in mouth breathers?", "a": "ENT clearance (TPD4 p496)."},
+        {"q": "Holes closed at each visit?", "a": "10 of about 50 (TPD4 p496)."}
     ],
     "ortho_ch34_arch_width": [
         {"q": "Pont's premolar formula?", "a": "SI x 100 / 80 (TPD4 p437)."},
