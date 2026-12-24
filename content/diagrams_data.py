@@ -5175,7 +5175,7 @@ def _svg_ch14_nolla():
 
 
 def _svg_ch14_phases():
-    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="PATH OF AN ERUPTING TOOTH (TPD p140-143)")]
+    p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="PATH OF AN ERUPTING TOOTH (TPD4 p177-180)")]
     cols = [("PRE-ERUPTIVE", "#38bdf8", ["Germ in its crypt,", "no root yet"]), ("ERUPTIVE", "#fbbf24", ["Root forming, cord", "guides the tooth"]), ("EMERGENCE", "#34d399", ["Stage III: tip cuts", "the fused epithelium"]), ("POSTERUPTIVE", "#f43f5e", ["Occlusal contact,", "slow movement goes on"])]
     for i, (t, c, n) in enumerate(cols):
         x = 20 + i * 198
@@ -5196,7 +5196,7 @@ def _svg_ch14_phases():
 
 
 def _svg_ch14_follicle():
-    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="THE DENTAL FOLLICLE MAKES THE PATHWAY (TPD p144)")]
+    p = [_SVG_OPEN.format(w=820, h=420), _TITLE.format(x=410, t="THE DENTAL FOLLICLE MAKES THE PATHWAY (TPD4 p181)")]
     for i, (t, c, r, n) in enumerate([("TOOTH OUT, FOLLICLE LEFT", "#34d399", "PATHWAY FORMS", "Bone opens without a tooth"), ("FOLLICLE REMOVED", "#f43f5e", "NO PATHWAY", "Bone stays closed"), ("REPLICA + FOLLICLE", "#fbbf24", "REPLICA ERUPTS", "Metal or silicone tooth moves")]):
         x = 20 + i * 265
         m = x + 125
@@ -5213,7 +5213,7 @@ def _svg_ch14_follicle():
 
 
 def _svg_ch14_shedding():
-    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="PATTERN OF ROOT RESORPTION (TPD p145; TOP p101)")]
+    p = [_SVG_OPEN.format(w=820, h=430), _TITLE.format(x=410, t="PATTERN OF ROOT RESORPTION (TPD4 p182; TOP p101)")]
     p.append(_panel(20, 48, 385, 366, "ANTERIOR TOOTH, SIDE VIEW", "#38bdf8") + _gum(34, 170, 357, 170))
     p.append(_tooth_side(110, 170, 44, "", crown=50, root=110, two=False) + _tooth_side(152, 268, 44, "", False, -12, "#fde68a", 44, 16, False))
     p.append('<path d="M126 224 Q112 240 114 262" fill="none" stroke="#f43f5e" stroke-width="5"/>' + _lines(70, 110, ["1"], 20, 20, "#7dd3fc", "middle"))
@@ -5228,7 +5228,7 @@ def _svg_ch14_shedding():
 
 
 def _svg_ch14_timeline():
-    p = [_SVG_OPEN.format(w=820, h=400), _TITLE.format(x=410, t="ERUPTION OF THE PRIMARY TEETH IN MONTHS (TPD p147)")]
+    p = [_SVG_OPEN.format(w=820, h=400), _TITLE.format(x=410, t="ERUPTION OF THE PRIMARY TEETH IN MONTHS (TPD4 p183)")]
     X = lambda m: 70 + (m - 5) * 36
     p.append(f'<line x1="{X(5)}" y1="205" x2="{X(25)}" y2="205" stroke="#94a3b8" stroke-width="4"/>')
     for m in range(6, 25, 2):
@@ -13820,24 +13820,24 @@ FLASHCARDS = {
         {"q": "Original mammalian teeth?", "a": "44 (TOP p93)."}
     ],
     "dent_ch14_eruption_phases": [
-        {"q": "Latin root of eruption?", "a": "Erumpere, to break out (TPD p140)."},
-        {"q": "Stage of clinical emergence?", "a": "Stage III (TPD p141)."},
-        {"q": "What guides the tooth?", "a": "Gubernacular cord (TPD p141)."}
+        {"q": "Latin root of eruption?", "a": "Erumpere, to break out (TPD4 p177)."},
+        {"q": "Stage of clinical emergence?", "a": "Stage III (TPD4 p178)."},
+        {"q": "What guides the tooth?", "a": "Gubernacular cord (TPD4 p179)."}
     ],
     "dent_ch14_eruption_theories": [
-        {"q": "Two most comprehensive theories?", "a": "Bony remodeling and PDL traction (TPD p150)."},
-        {"q": "Vascularity theory?", "a": "Constant, 1896 (TPD p144)."},
+        {"q": "Two most comprehensive theories?", "a": "Bony remodeling and PDL traction (TPD4 p187)."},
+        {"q": "Vascularity theory?", "a": "Constant, 1896 (TPD4 p181)."},
         {"q": "When do teeth erupt most?", "a": "At night (TOP p100)."}
     ],
     "dent_ch14_shedding": [
-        {"q": "Where do osteoclasts sit?", "a": "Howship's lacunae (TPD p145)."},
-        {"q": "Most often retained primary tooth?", "a": "Upper lateral incisor (TPD p146)."},
+        {"q": "Where do osteoclasts sit?", "a": "Howship's lacunae (TPD4 p182)."},
+        {"q": "Most often retained primary tooth?", "a": "Upper lateral incisor (TPD4 p183)."},
         {"q": "First sign of resorption?", "a": "4 to 5 years (TOP p101)."}
     ],
     "dent_ch14_chronology": [
-        {"q": "First primary tooth?", "a": "Mandibular central incisor, 6 months (TPD p147)."},
-        {"q": "Teeth in the jaws at 6 years?", "a": "48 (TPD p146)."},
-        {"q": "Upper permanent canine?", "a": "11 to 12 years (TPD p147)."}
+        {"q": "First primary tooth?", "a": "Mandibular central incisor, 6 months (TPD4 p183)."},
+        {"q": "Teeth in the jaws at 6 years?", "a": "48 (TPD4 p183)."},
+        {"q": "Upper permanent canine?", "a": "11 to 12 years (TPD4 p184)."}
     ],
     "dent_ch14_dental_age_factors": [
         {"q": "Teeth used up to 9 years?", "a": "46, 44, 43, 11 (TOP p102)."},

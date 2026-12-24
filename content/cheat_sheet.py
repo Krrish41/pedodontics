@@ -1030,15 +1030,16 @@ CHAPTERS = [
 | :--- | :--- | :--- |
 | **Human teeth** | Thecodont, diphyodont, heterodont; 32 and 20 | TOP p93-94 |
 | **Nolla 1952** | 2 calcification starts, 6 crown complete, 10 apex complete | TOP p96 |
-| **Eruption** | Forming tooth migrates from the jaw to its functional position | TPD p140 |
-| **Phases** | Pre-eruptive, eruptive, posteruptive | TPD p140 |
-| **Gubernacular cord** | Inverted funnel of altered tissue; guides eruption | TPD p141 |
-| **Best theories** | Bony remodeling, PDL traction | TPD p150 |
+| **Eruption** | Forming tooth migrates from the jaw to its functional position | TPD4 p177 |
+| **Phases** | Pre-eruptive, eruptive, posteruptive | TPD4 p177 |
+| **Gubernacular cord** | Inverted funnel of altered tissue; guides eruption | TPD4 p179 |
+| **Best theories** | Bony remodeling, PDL traction | TPD4 p187 |
 | **Rhythm** | Mostly at night; 71 micrometres a day; prefunctional 4 mm in 14 weeks | TOP p99-100 |
-| **Shedding** | Anterior lingual then horizontal; molars between the roots | TPD p145 |
-| **Primary eruption** | Lower A 6 mo; upper A 7 1/2; B 7 and 9; D 12 and 14; C 16 and 18; E 20 and 24 (lower, upper) | TPD p147 |
-| **Permanent eruption** | 6 at 6-7 yr; lower 1 at 6-7; upper 1 at 7-8; lower 3 at 9-10; upper 3 at 11-12 | TPD p147 |
-| **6 years** | 48 teeth in the jaws | TPD p146 |
+| **Shedding** | Anterior lingual then horizontal; molars between the roots | TPD4 p182 |
+| **Primary eruption** | Lower A 6 mo; upper A 7 1/2; B 7 and 9; D 12 and 14; C 16 and 18; E 20 and 24 (lower, upper) | TPD4 p183 |
+| **Permanent eruption** | 6 at 6-7 yr; lower 1 at 6-7; upper 1 at 7-8; lower 3 at 9-10; upper 3 at 11-12 | TPD4 p184 |
+| **Indian children** | Guna Shekhar: delayed; lower A 10.5 to 11 mo; upper E 28 to 29 mo | TPD4 p184 |
+| **6 years** | 48 teeth in the jaws | TPD4 p183 |
 | **Dental age** | 46, 44, 43, 11 to 9 years; 47, 44, 43, 13 from 10 years | TOP p102 |"""
             },
             {

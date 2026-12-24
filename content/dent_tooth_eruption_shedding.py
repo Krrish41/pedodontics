@@ -2,7 +2,7 @@
 """
 Pedodontics Pro - Section 4: Developmental Aspects of Dentition
 Chapter 14: Tooth Eruption and Shedding
-Sources: TPD Reference Ch 14 (PDF p140-150) merged with TOP Reference 3.1 (PDF p92-103,
+Sources: TPD4 Reference Ch 14 (PDF p177-187) merged with TOP Reference 3.1 (PDF p92-103,
 teething part kept for Chapter 15) and TOP appendix items 6a and 6b (PDF p734-735).
 
 Essay topics:
@@ -212,35 +212,35 @@ From reptile to mammal the dentition went from **polyphyodont to diphyodont**, a
         "category": "Developing Dentition",
         "reading_time": "11 min read",
         "key_points": [
-            "Eruption comes from the Latin erumpere, to break out (TPD Reference, p140; TOP Reference, p98).",
-            "Three phases: pre-eruptive, eruptive (prefunctional) and posteruptive (functional) (TPD p140).",
-            "Eruptive movement begins with the onset of root formation (TPD p140).",
-            "Pre-eruptive movement is bodily or eccentric (TPD p140).",
-            "Noyes and Schour give six anatomic stages (TPD p141).",
-            "The gubernacular cord guides the tooth to the mucosa (TPD p141).",
+            "Eruption comes from the Latin erumpere, to break out (TPD4 Reference, p177; TOP Reference, p98).",
+            "Three phases: pre-eruptive, eruptive (prefunctional) and posteruptive (functional) (TPD4 p177).",
+            "Eruptive movement begins with the onset of root formation (TPD4 p177).",
+            "Pre-eruptive movement is bodily or eccentric (TPD4 p177-178).",
+            "Noyes and Schour give six anatomic stages (TPD4 p178).",
+            "The gubernacular cord guides the tooth to the mucosa (TPD4 p179).",
             "TOP divides eruption into pre-emergent and post-emergent stages with six phases (TOP p98-99)."
         ],
-        "clinical_pearl": "At clinical emergence the root is only about three quarters formed (TOP p102), and root completion takes another 1 to 1.5 years in deciduous and 2 to 3 years in permanent teeth (TPD p143).",
+        "clinical_pearl": "At clinical emergence the root is only about three quarters formed (TOP p102), and root completion takes another 1 to 1.5 years in deciduous and 2 to 3 years in permanent teeth (TPD4 p180).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define eruption. Explain the pattern of tooth movements and discuss the changes that take place in the tissues during eruption of a tooth (*TPD questionnaire, p150*).
-* **Short Notes (5 Marks each):** (a) Anatomic stages of tooth eruption (*TPD questionnaire, p150*); (b) Gubernacular cord; (c) Posteruptive tooth movement.
+* **Long Essay (15 Marks):** Define eruption. Explain the pattern of tooth movements and discuss the changes that take place in the tissues during eruption of a tooth (*TPD4 questionnaire, p187*).
+* **Short Notes (5 Marks each):** (a) Anatomic stages of tooth eruption (*TPD4 questionnaire, p187*); (b) Gubernacular cord; (c) Posteruptive tooth movement.
 * **Brief Answers (2 Marks each):** (1) Define eruption; (2) Eccentric movement; (3) Bony ladder; (4) Mesial drift; (5) Continuously invested teeth."""
             },
             {
                 "title": "2. Definitions",
                 "content": """| Author | Definition | Source |
 | :--- | :--- | :--- |
-| **Word meaning** | "The word eruption properly refers to the cutting of the tooth through the gum. It is derived from the Latin word erumpere, meaning 'to break out'." | TPD Reference, p140 |
-| **Maury Massler and Schour (1941)** | "a process whereby the forming tooth migrates from its intraosseous location in the jaw to its functional position within the oral cavity." | TPD p140 |
-| **Osborne** | "the axial movement of the tooth which brings the crown of the tooth from its developmental position within the bone of the jaw to its functional position in the occlusal plane." | TPD p140 |
-| **James K Avery** | "the movement of the teeth through the bone of the jaws and the overlying mucosa to appear and function in the oral cavity." | TPD p140 |
+| **Word meaning** | "The word eruption properly refers to the cutting of the tooth through the gum. It is derived from the Latin word erumpere, meaning 'to break out'." | TPD4 Reference, p177 |
+| **Maury Massler and Schour (1941)** | "a process whereby the forming tooth migrates from its intraosseous location in the jaw to its functional position within the oral cavity." | TPD4 p177 |
+| **Osborne** | "the axial movement of the tooth which brings the crown of the tooth from its developmental position within the bone of the jaw to its functional position in the occlusal plane." | TPD4 p177 |
+| **James K Avery** | "the movement of the teeth through the bone of the jaws and the overlying mucosa to appear and function in the oral cavity." | TPD4 p177 |
 | **TOP** | "the movement of the tooth from its position within the jaws to its functional position in an occlusal plane, in vertical/axial direction." | TOP Reference, p98 |
 
 * **Emergence** through the gingiva is the first clinical sign of eruption.
-* Eruption is only part of physiologic tooth movement: teeth also move to hold their place in the growing jaws and to compensate for masticatory wear *(TPD p140)*."""
+* Eruption is only part of physiologic tooth movement: teeth also move to hold their place in the growing jaws and to compensate for masticatory wear *(TPD4 p177)*."""
             },
             {
                 "title": "3. Types of Eruption in Animals and Man",
@@ -254,7 +254,7 @@ From reptile to mammal the dentition went from **polyphyodont to diphyodont**, a
             },
             {
                 "title": "4. Phase 1: Pre-eruptive Phase",
-                "content": """*(TPD Reference, p140)*
+                "content": """*(TPD4 Reference, p177-178)*
 
 * Preparatory to the eruptive phase: movement of the developing tooth germs within the alveolar processes **before root formation**.
 * The tooth moves in two ways to keep its position in the expanding jaws:
@@ -273,9 +273,9 @@ From reptile to mammal the dentition went from **polyphyodont to diphyodont**, a
             },
             {
                 "title": "5. Phase 2: Eruptive (Prefunctional) Phase",
-                "content": """Begins with the **initiation of root formation** and ends when the teeth reach **occlusal contact** *(TPD Reference, p141)*.
+                "content": """Begins with the **initiation of root formation** and ends when the teeth reach **occlusal contact** *(TPD4 Reference, p178)*.
 
-**Anatomic stages (Noyes and Schour)** *(TPD p141)*
+**Anatomic stages (Noyes and Schour)** *(TPD4 p178)*
 
 | Stage | Event |
 | :--- | :--- |
@@ -286,7 +286,7 @@ From reptile to mammal the dentition went from **polyphyodont to diphyodont**, a
 | **V** | Full occlusal contact |
 | **VI** | Continuous eruption |
 
-**Steps of eruption** *(TPD flow chart 14.1, p141)*
+**Steps of eruption** *(TPD4 flowchart, p178)*
 
 1. Roots begin to form by proliferation of the epithelial root sheath and the mesenchyme of the dental papilla and follicle.
 2. The tooth moves through the bone of the crypt and the connective tissue of the oral mucosa.
@@ -300,7 +300,7 @@ From reptile to mammal the dentition went from **polyphyodont to diphyodont**, a
             },
             {
                 "title": "6. Changes in the Tissues Overlying the Tooth",
-                "content": """*(TPD Reference, p141-142)*
+                "content": """*(TPD4 Reference, p179)*
 
 * The connective tissue of the **dental follicle** alters first, to form a pathway.
 * Histologically the pathway is a zone of **decreased and degenerated** fibers, cells, blood vessels and terminal nerves, probably from loss of blood supply and release of enzymes.
@@ -313,7 +313,7 @@ From reptile to mammal the dentition went from **polyphyodont to diphyodont**, a
             },
             {
                 "title": "7. Changes in the Tissues around the Tooth",
-                "content": """*(TPD Reference, p142)*
+                "content": """*(TPD4 Reference, p179)*
 
 * The follicle is at first delicate connective tissue; **collagen fibers** become prominent between the forming root *(printed "knot")* and the alveolar bone.
 * The first periodontal bundles appear at the **cervical area of the root**, angled coronally to the alveolar process. Bone fills in to fit the smaller root diameter.
@@ -323,7 +323,7 @@ From reptile to mammal the dentition went from **polyphyodont to diphyodont**, a
             },
             {
                 "title": "8. Changes in the Tissues Underlying the Tooth",
-                "content": """*(TPD Reference, p143)*
+                "content": """*(TPD4 Reference, p179-180)*
 
 * Changes occur in the soft tissue and **fundic bone** (bone around the root apex).
 * Space for the root comes mainly from occlusal movement of the crown and increase in alveolar height, so fundic changes are largely **compensatory** to root lengthening.
@@ -334,7 +334,7 @@ From reptile to mammal the dentition went from **polyphyodont to diphyodont**, a
             },
             {
                 "title": "9. Phase 3: Posteruptive (Functional) Phase",
-                "content": """Begins when the teeth reach occlusion and lasts as long as the tooth is in the mouth *(TPD Reference, p143)*.
+                "content": """Begins when the teeth reach occlusion and lasts as long as the tooth is in the mouth *(TPD4 Reference, p180)*.
 
 * The alveolar process gains height and the roots continue to grow; teeth keep moving occlusally.
 * The most marked changes come as occlusion is established: bone density rises and the **principal fibers** separate into groups around the gingival third, alveolar crest and root surface.
@@ -361,10 +361,10 @@ In function, teeth erupt at the **same rate as vertical growth of the jaws**, un
             },
             {
                 "title": "11. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** when does eruption begin? With the **onset of root formation**, not with emergence *(TPD p140)*.
-* **Catch question:** which stage of Noyes and Schour is clinical eruption? **Stage III** *(TPD p141)*.
-* **Catch question:** what is seen on the mesial wall in mesial drift? **Resorption** *(TPD p143)*.
-* **Conflict:** root completion after eruption is 1 to 1.5 years (deciduous) and 2 to 3 years (permanent) in TPD *(p143)*; 1 year and 3 years in TOP *(p98)*."""
+                "content": """* **Catch question:** when does eruption begin? With the **onset of root formation**, not with emergence *(TPD4 p177)*.
+* **Catch question:** which stage of Noyes and Schour is clinical eruption? **Stage III** *(TPD4 p178)*.
+* **Catch question:** what is seen on the mesial wall in mesial drift? **Resorption** *(TPD4 p180)*.
+* **Conflict:** root completion after eruption is 1 to 1.5 years (deciduous) and 2 to 3 years (permanent) in TPD4 *(p180)*; 1 year and 3 years in TOP *(p98)*."""
             },
             {
                 "title": "12. Must-Draw Diagram: Path of an Erupting Tooth",
@@ -373,7 +373,7 @@ In function, teeth erupt at the **same rate as vertical growth of the jaws**, un
         ],
         "comparisons": [
             {
-                "title": "Three Phases of Tooth Movement (TPD p140-143)",
+                "title": "Three Phases of Tooth Movement (TPD4 p177-180)",
                 "headers": ["Feature", "Pre-eruptive", "Eruptive", "Posteruptive"],
                 "rows": [
                     ["Begins", "Developing tooth germ", "Root formation begins", "Occlusal contact"],
@@ -385,19 +385,19 @@ In function, teeth erupt at the **same rate as vertical growth of the jaws**, un
         ],
         "must_draw": "Four positions of an erupting tooth with the gubernacular cord, fused epithelium, bony ladder and occlusal contact labelled.",
         "viva_questions": [
-            "What does erumpere mean? (Answer: To break out [TPD p140].)",
-            "Define eruption as given by Massler and Schour. (Answer: A process whereby the forming tooth migrates from its intraosseous location in the jaw to its functional position within the oral cavity [TPD p140].)",
-            "Name the three phases of tooth movement. (Answer: Pre-eruptive, eruptive and posteruptive [TPD p140].)",
-            "What is eccentric movement? (Answer: Relative growth of one part of the tooth while the rest stays constant [TPD p140].)",
-            "Who gave the anatomic stages of eruption? (Answer: Noyes and Schour [TPD p141].)",
-            "What is the gubernacular cord? (Answer: Inverted funnel-shaped altered tissue over the tooth, with follicle fibers directed to the mucosa, that guides eruption [TPD p141].)",
-            "Why does the mucosa blanch before emergence? (Answer: Lack of blood supply as it is stretched and thinned [TPD p142].)",
-            "What is the bony ladder? (Answer: Alternate plates of bone and connective tissue in the fundic area under an erupting tooth [TPD p143].)",
-            "How much enamel is covered when the tooth reaches occlusion? (Answer: About one-third [TPD p143].)",
-            "What is mesial drift? (Answer: Anterior movement of teeth with resorption on the mesial and apposition on the distal socket wall [TPD p143].)",
+            "What does erumpere mean? (Answer: To break out [TPD4 p177].)",
+            "Define eruption as given by Massler and Schour. (Answer: A process whereby the forming tooth migrates from its intraosseous location in the jaw to its functional position within the oral cavity [TPD4 p177].)",
+            "Name the three phases of tooth movement. (Answer: Pre-eruptive, eruptive and posteruptive [TPD4 p177].)",
+            "What is eccentric movement? (Answer: Relative growth of one part of the tooth while the rest stays constant [TPD4 p178].)",
+            "Who gave the anatomic stages of eruption? (Answer: Noyes and Schour [TPD4 p178].)",
+            "What is the gubernacular cord? (Answer: Inverted funnel-shaped altered tissue over the tooth, with follicle fibers directed to the mucosa, that guides eruption [TPD4 p179].)",
+            "Why does the mucosa blanch before emergence? (Answer: Lack of blood supply as it is stretched and thinned [TPD4 p179].)",
+            "What is the bony ladder? (Answer: Alternate plates of bone and connective tissue in the fundic area under an erupting tooth [TPD4 p180].)",
+            "How much enamel is covered when the tooth reaches occlusion? (Answer: About one-third [TPD4 p180].)",
+            "What is mesial drift? (Answer: Anterior movement of teeth with resorption on the mesial and apposition on the distal socket wall [TPD4 p180].)",
             "What type of eruption do human teeth show? (Answer: Continuously invested [TOP p98].)",
             "How fast is prefunctional eruption? (Answer: About 4 mm in 14 weeks [TOP p99].)",
-            "What does reduced enamel epithelium become? (Answer: The junctional or attachment epithelium [TPD p141].)"
+            "What does reduced enamel epithelium become? (Answer: The junctional or attachment epithelium [TPD4 p178].)"
         ]
     },
     {
@@ -407,11 +407,11 @@ In function, teeth erupt at the **same rate as vertical growth of the jaws**, un
         "category": "Developing Dentition",
         "reading_time": "9 min read",
         "key_points": [
-            "Hunter in 1778 attributed eruption to root elongation (TPD Reference, p143).",
-            "TPD tabulates thirteen theories, each with evidence for or against (TPD p144).",
-            "Most comprehensive: bony remodeling and periodontal ligament traction (TPD p150).",
-            "The dental follicle is essential: without it no eruptive pathway forms (TPD p144).",
-            "A metal or silicone replica erupts if the follicle is kept (TPD p144).",
+            "Hunter in 1778 attributed eruption to root elongation (TPD4 Reference, p180).",
+            "TPD4 tabulates thirteen theories, each with evidence for or against (TPD4 p181).",
+            "Most comprehensive: bony remodeling and periodontal ligament traction (TPD4 p187).",
+            "The dental follicle is essential: without it no eruptive pathway forms (TPD4 p181).",
+            "A metal or silicone replica erupts if the follicle is kept (TPD4 p181).",
             "TGF beta 1 and EGF may regulate resorption by attracting monocytes (TOP Reference, p99).",
             "Teeth erupt mostly at night; mean velocity 71 micrometres a day (TOP p100)."
         ],
@@ -420,20 +420,20 @@ In function, teeth erupt at the **same rate as vertical growth of the jaws**, un
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Enumerate the theories of tooth eruption with special reference to periodontal traction and bony remodeling theory (*TPD questionnaire, p150*).
+* **Long Essay (15 Marks):** Enumerate the theories of tooth eruption with special reference to periodontal traction and bony remodeling theory (*TPD4 questionnaire, p187*).
 * **Short Notes (5 Marks each):** (a) Bony remodeling theory; (b) Periodontal ligament contraction theory; (c) Eruption rhythm and its clinical significance.
 * **Brief Answers (2 Marks each):** (1) Evidence against the root elongation theory; (2) Role of the dental follicle; (3) Foreign body theory; (4) Vascularity theory."""
             },
             {
                 "title": "2. Overview",
-                "content": """* The mechanism of eruption is an **enigma**, studied since **1778**, when Hunter attributed it to root elongation. Most teeth erupt while the face is actively growing, so eruption is best seen as part of a **multifactorial** event *(TPD Reference, p143)*.
-* Work on cytokines, membrane receptors, signal transduction and postactivation intercellular events has renewed interest in bone remodeling and eruption *(TPD p143)*.
-* **Most comprehensive theories:** bony remodeling and periodontal ligament traction *(TPD p150)*.
+                "content": """* The mechanism of eruption is an **enigma**, studied since **1778**, when Hunter attributed it to root elongation. Most teeth erupt while the face is actively growing, so eruption is best seen as part of a **multifactorial** event *(TPD4 Reference, p180)*.
+* Work on cytokines, membrane receptors, signal transduction and postactivation intercellular events has renewed interest in bone remodeling and eruption *(TPD4 p180)*.
+* **Most comprehensive theories:** bony remodeling and periodontal ligament traction *(TPD4 p187)*.
 * **TOP's list:** root growth, constriction of pulp, pulp growth, bone growth, tissue fluid pressure, shrinkage of collagen *(TOP Reference, p99)*."""
             },
             {
                 "title": "3. Theories with Evidence (Part 1)",
-                "content": """*(TPD Reference, p144)*
+                "content": """*(TPD4 Reference, p181)*
 
 | Theory | Explanation | Evidence |
 | :--- | :--- | :--- |
@@ -446,7 +446,7 @@ In function, teeth erupt at the **same rate as vertical growth of the jaws**, un
             },
             {
                 "title": "4. Theories with Evidence (Part 2)",
-                "content": """*(TPD Reference, p144)*
+                "content": """*(TPD4 Reference, p181)*
 
 | Theory | Explanation | Comment |
 | :--- | :--- | :--- |
@@ -458,7 +458,7 @@ In function, teeth erupt at the **same rate as vertical growth of the jaws**, un
             },
             {
                 "title": "5. Periodontal Ligament Contraction (Traction) Theory",
-                "content": """*(TPD Reference, p144)*
+                "content": """*(TPD4 Reference, p181)*
 
 * The **contractile element of the periodontal ligament** is responsible: collagen constriction and constriction by **fibroblasts**. The force needed is linked to fibroblast contractility.
 * **Evidence 1:** fibroblasts plated on **silicone rubber** crawl about and wrinkle it, so traction forces go with locomotion.
@@ -472,7 +472,7 @@ In function, teeth erupt at the **same rate as vertical growth of the jaws**, un
             },
             {
                 "title": "6. Dental Follicle and Bony Remodeling Theory",
-                "content": """*(TPD Reference, p144)*
+                "content": """*(TPD4 Reference, p181)*
 
 * **Dental follicle theory:** the follicle is essential for the bony remodeling that lets the tooth move; **osteoblasts** differentiate from it.
 * **Bony remodeling theory:** the inherent growth pattern of the jaws moves teeth by **selective deposition and resorption** of bone around them.
@@ -521,9 +521,9 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
             },
             {
                 "title": "9. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** which experiment supports the follicle? A **replica** erupts if the follicle is kept *(TPD p144)*.
-* **Catch question:** what disproves the muscular theory? Eruption in **facial paralysis** *(TPD p144)*.
-* **Catch question:** what disproves root elongation? **Rootless teeth** erupt *(TPD p144)*.
+                "content": """* **Catch question:** which experiment supports the follicle? A **replica** erupts if the follicle is kept *(TPD4 p181)*.
+* **Catch question:** what disproves the muscular theory? Eruption in **facial paralysis** *(TPD4 p181)*.
+* **Catch question:** what disproves root elongation? **Rootless teeth** erupt *(TPD4 p181)*.
 * **Catch question:** which portion of the follicle is needed? The **coronal** portion *(TOP p99)*."""
             },
             {
@@ -533,7 +533,7 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
         ],
         "comparisons": [
             {
-                "title": "Bony Remodeling versus Periodontal Ligament Traction Theory (TPD p144; TOP p99)",
+                "title": "Bony Remodeling versus Periodontal Ligament Traction Theory (TPD4 p181; TOP p99)",
                 "headers": ["Feature", "Bony remodeling", "PDL traction"],
                 "rows": [
                     ["Active tissue", "Bone, directed by the dental follicle", "Collagen and fibroblasts of the PDL"],
@@ -545,15 +545,15 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
         ],
         "must_draw": "Three crypts comparing follicle kept, follicle removed and replica with follicle, showing when an eruptive pathway forms.",
         "viva_questions": [
-            "Who first attributed eruption to root elongation, and when? (Answer: Hunter, 1778 [TPD p143].)",
-            "Which two theories are the most comprehensive? (Answer: Bony remodeling and periodontal ligament traction [TPD p150].)",
-            "Give the evidence against root elongation. (Answer: Rootless teeth erupt; submerged teeth form roots but do not erupt [TPD p144].)",
-            "Who suggested the muscular theory? (Answer: Berten [TPD p144].)",
-            "What contradicts the muscular theory? (Answer: Eruption in unilateral facial paralysis [TPD p144].)",
-            "Who gave the foreign body theory? (Answer: Gottlieb [TPD p144].)",
-            "Who gave the vascularity theory? (Answer: Constant, 1896 [TPD p144].)",
-            "What happens if the dental follicle is removed? (Answer: No eruptive pathway forms [TPD p144].)",
-            "What did the silicone rubber experiment show? (Answer: Fibroblasts wrinkle it, so they exert traction [TPD p144].)",
+            "Who first attributed eruption to root elongation, and when? (Answer: Hunter, 1778 [TPD4 p180].)",
+            "Which two theories are the most comprehensive? (Answer: Bony remodeling and periodontal ligament traction [TPD4 p187].)",
+            "Give the evidence against root elongation. (Answer: Rootless teeth erupt; submerged teeth form roots but do not erupt [TPD4 p181].)",
+            "Who suggested the muscular theory? (Answer: Berten [TPD4 p181].)",
+            "What contradicts the muscular theory? (Answer: Eruption in unilateral facial paralysis [TPD4 p181].)",
+            "Who gave the foreign body theory? (Answer: Gottlieb [TPD4 p181].)",
+            "Who gave the vascularity theory? (Answer: Constant, 1896 [TPD4 p181].)",
+            "What happens if the dental follicle is removed? (Answer: No eruptive pathway forms [TPD4 p181].)",
+            "What did the silicone rubber experiment show? (Answer: Fibroblasts wrinkle it, so they exert traction [TPD4 p181].)",
             "Name two growth factors in eruption. (Answer: TGF beta 1 and EGF [TOP p99].)",
             "When do teeth erupt most? (Answer: At night [TOP p100].)",
             "Mean daily eruption velocity? (Answer: 71 micrometres a day [TOP p100].)",
@@ -567,12 +567,12 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
         "category": "Developing Dentition",
         "reading_time": "8 min read",
         "key_points": [
-            "Shedding is the physiologic elimination of the deciduous dentition (TPD Reference, p145; TOP Reference, p101).",
-            "It follows progressive resorption of the roots and supporting tissues (TPD p145).",
-            "Pressure of the erupting permanent tooth dictates the pattern, but a successor is not a prerequisite (TPD p145-146).",
-            "Anterior roots resorb first on the lingual side of the apical third, then horizontally (TPD p145; TOP p101).",
-            "Molar roots resorb from their inner, inter-radicular surfaces (TPD p145).",
-            "Cells: odontoclasts and osteoclasts in Howship's lacunae (TPD p145).",
+            "Shedding is the physiologic elimination of the deciduous dentition (TPD4 Reference, p180; TOP Reference, p101).",
+            "It follows progressive resorption of the roots and supporting tissues (TPD4 p180).",
+            "Pressure of the erupting permanent tooth dictates the pattern, but a successor is not a prerequisite (TPD4 p180, p182).",
+            "Anterior roots resorb first on the lingual side of the apical third, then horizontally (TPD4 p182; TOP p101).",
+            "Molar roots resorb from their inner, inter-radicular surfaces (TPD4 p182).",
+            "Cells: odontoclasts and osteoclasts in Howship's lacunae (TPD4 p182).",
             "Resorption is intermittent, with rest and repair, which explains changing mobility (TOP p101)."
         ],
         "clinical_pearl": "Early loss 1 to 2 years before the normal time speeds up the successor; very early loss 2 to 5 years before may slow it, because dense fibrous tissue forms over it (TOP p101).",
@@ -580,25 +580,25 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** What is the mechanism of shedding of the primary teeth? Describe the pattern of resorption of anterior and posterior teeth (*TPD questionnaire, p150*).
+* **Long Essay (15 Marks):** What is the mechanism of shedding of the primary teeth? Describe the pattern of resorption of anterior and posterior teeth (*TPD4 questionnaire, p187*).
 * **Short Notes (5 Marks each):** (a) Exfoliation (*TOP self-assessment, p103*); (b) Retained deciduous teeth; (c) Remnants of deciduous teeth.
 * **Brief Answers (2 Marks each):** (1) Define shedding; (2) Howship's lacunae; (3) RANK; (4) Why two dentitions are needed."""
             },
             {
                 "title": "2. Definition and Need for Two Dentitions",
-                "content": """* **Shedding (TPD):** "The physiologic process resulting in the elimination of the deciduous dentition is called shedding or exfoliation." *(TPD Reference, p145; the same wording in TOP Reference, p101)*
-* **Two generations:** deciduous, then permanent. Infant jaws are small and carry limited teeth; teeth cannot grow once formed, so a second set of **larger and more numerous** teeth is needed for adult jaws *(TPD p143)*."""
+                "content": """* **Shedding (TPD4):** "The physiologic process resulting in the elimination of the deciduous dentition is called shedding or exfoliation." *(TPD4 Reference, p180; the same wording in TOP Reference, p101)*
+* **Two generations:** deciduous, then permanent. Infant jaws are small and carry limited teeth; teeth cannot grow once formed, so a second set of **larger and more numerous** teeth is needed for adult jaws *(TPD4 p180)*."""
             },
             {
                 "title": "3. Pattern of Shedding",
-                "content": """Result of **progressive resorption** of the roots and their supporting tissue, the periodontal ligament *(TPD Reference, p145; TOP Reference, p101)*.
+                "content": """Result of **progressive resorption** of the roots and their supporting tissue, the periodontal ligament *(TPD4 Reference, p180; TOP Reference, p101)*.
 
 | Teeth | Starting relation | Direction of resorption | Source |
 | :--- | :--- | :--- | :--- |
-| **Anterior** | Permanent germ lingual to the **apical third** of the primary root | Occluso-labial, following the germ; later the crown lies directly apical and resorption is **horizontal**, so the tooth erupts into the primary tooth's position | TPD p145 |
-| **Posterior** | Premolar crowns **between the roots** of the primary molars | Inter-radicular **bone first**, then the adjacent root surfaces | TPD p145 |
+| **Anterior** | Permanent germ lingual to the **apical third** of the primary root | Occluso-labial, following the germ; later the crown lies directly apical and resorption is **horizontal**, so the tooth erupts into the primary tooth's position | TPD4 p182 |
+| **Posterior** | Premolar crowns **between the roots** of the primary molars | Inter-radicular **bone first**, then the adjacent root surfaces | TPD4 p182 |
 
-* As premolar roots lengthen, the alveolar process grows and the primary molars move occlusally, so the premolar crowns come to lie more apically. Premolars erupt until the primary roots are entirely resorbed *(TPD p145)*.
+* As premolar roots lengthen, the alveolar process grows and the primary molars move occlusally, so the premolar crowns come to lie more apically. Premolars erupt until the primary roots are entirely resorbed *(TPD4 p182)*.
 * **TOP:** incisors resorb first on the **lingual** side, with horizontal resorption of the apical part later; in molars resorption starts on the inner surfaces, facing the permanent germ *(p101)*."""
             },
             {
@@ -619,7 +619,7 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
             },
             {
                 "title": "5. Mechanism of Resorption",
-                "content": """**Three main reasons:** loss of root, loss of bone and increased force *(TPD Reference, p145)*.
+                "content": """**Three main reasons:** loss of root, loss of bone and increased force *(TPD4 Reference, p182)*.
 
 1. **Kronfield** was one of the first to suggest a role for the **stellate reticulum and dental follicle**.
 2. The growing permanent tooth presses and induces differentiation of **osteoclasts and odontoclasts**.
@@ -629,7 +629,7 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
 6. Resorption occurs at the **ruffled border**, which greatly increases the contact area with bone.
 7. Pressure acts first on the **bone**, then on the **primary tooth**.
 
-**Contributing factors** *(TPD p146)*
+**Contributing factors** *(TPD4 p182-183)*
 
 * **Successor's pressure** has a key role, as odontoclasts appear at predicted pressure sites. It is a **contributor, not a prerequisite**.
 * **Masticatory force:** with growth and loading, forces exceed what the primary periodontal ligament can withstand; trauma to the ligament initiates resorption.
@@ -639,7 +639,7 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
             },
             {
                 "title": "6. Remnants and Retained Deciduous Teeth",
-                "content": """*(TPD Reference, p146)*
+                "content": """*(TPD4 Reference, p183)*
 
 | Feature | Remnants | Retained teeth |
 | :--- | :--- | :--- |
@@ -650,9 +650,9 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** can a primary tooth shed without a successor? Yes; the successor is a **contributor, not a prerequisite** *(TPD p146)*.
+                "content": """* **Catch question:** can a primary tooth shed without a successor? Yes; the successor is a **contributor, not a prerequisite** *(TPD4 p182)*.
 * **Catch question:** which teeth resorb fastest? **Incisors**, 1.5 to 2 years *(TOP p101)*.
-* **Catch question:** what are retained root pieces usually near? The **premolars** *(TPD p146)*."""
+* **Catch question:** what are retained root pieces usually near? The **premolars** *(TPD4 p183)*."""
             },
             {
                 "title": "8. Must-Draw Diagram: Resorption Pattern",
@@ -661,7 +661,7 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
         ],
         "comparisons": [
             {
-                "title": "Resorption of Anterior versus Posterior Primary Teeth (TPD p145; TOP p101)",
+                "title": "Resorption of Anterior versus Posterior Primary Teeth (TPD4 p182; TOP p101)",
                 "headers": ["Feature", "Anterior teeth", "Posterior teeth"],
                 "rows": [
                     ["Position of the germ", "Lingual to the apical third of the root", "Between the roots"],
@@ -673,17 +673,17 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
         ],
         "must_draw": "Primary incisor with lingual germ and primary molar with premolar crown between the roots, resorbing surfaces marked.",
         "viva_questions": [
-            "Define shedding. (Answer: The physiologic process resulting in the elimination of the deciduous dentition [TPD p145].)",
-            "Why are two dentitions needed? (Answer: Infant jaws are small and teeth cannot enlarge once formed [TPD p143].)",
-            "Where is the permanent anterior germ? (Answer: Lingual to the apical third of the primary root [TPD p145].)",
-            "Where does resorption of primary molars begin? (Answer: Inter-radicular bone, then the inner root surfaces [TPD p145].)",
-            "How many nuclei has an osteoclast? (Answer: 4 to 20 [TPD p145].)",
-            "Where do osteoclasts lie? (Answer: In Howship's lacunae [TPD p145].)",
-            "What enzyme do they release? (Answer: Acid phosphatase [TPD p145].)",
-            "Which cells destroy the freed collagen? (Answer: Fibroclasts [TPD p145].)",
-            "Is a successor essential for shedding? (Answer: No, it is a contributor, not a prerequisite [TPD p146].)",
-            "What does RANK stand for? (Answer: Receptor activator of nuclear factor kappa B [TPD p146].)",
-            "Which deciduous tooth is most often retained? (Answer: Upper lateral incisor [TPD p146].)",
+            "Define shedding. (Answer: The physiologic process resulting in the elimination of the deciduous dentition [TPD4 p180].)",
+            "Why are two dentitions needed? (Answer: Infant jaws are small and teeth cannot enlarge once formed [TPD4 p180].)",
+            "Where is the permanent anterior germ? (Answer: Lingual to the apical third of the primary root [TPD4 p182].)",
+            "Where does resorption of primary molars begin? (Answer: Inter-radicular bone, then the inner root surfaces [TPD4 p182].)",
+            "How many nuclei has an osteoclast? (Answer: 4 to 20 [TPD4 p182].)",
+            "Where do osteoclasts lie? (Answer: In Howship's lacunae [TPD4 p182].)",
+            "What enzyme do they release? (Answer: Acid phosphatase [TPD4 p182].)",
+            "Which cells destroy the freed collagen? (Answer: Fibroclasts [TPD4 p182].)",
+            "Is a successor essential for shedding? (Answer: No, it is a contributor, not a prerequisite [TPD4 p182].)",
+            "What does RANK stand for? (Answer: Receptor activator of nuclear factor kappa B [TPD4 p183].)",
+            "Which deciduous tooth is most often retained? (Answer: Upper lateral incisor [TPD4 p183].)",
             "When is root resorption first seen? (Answer: 4 to 5 years, in central incisors and first molars [TOP p101].)",
             "Why does mobility come and go? (Answer: Resorption alternates with rest and repair [TOP p101].)"
         ]
@@ -696,20 +696,21 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
         "reading_time": "11 min read",
         "key_points": [
             "Chronology is the study of the timing of the stages of tooth development (TOP Reference, p97).",
-            "Deciduous eruption begins at about 7 1/2 months and ends at about 29 months (TPD Reference, p146).",
-            "First tooth to erupt: mandibular primary central incisor (TPD p150).",
-            "First permanent tooth: mandibular first molar (TPD p150).",
-            "At 6 years the jaws hold the most teeth: 48 (TPD p146).",
-            "Mixed dentition runs from 6 to 12 years (TPD p146).",
-            "Indian children erupt their primary incisors later than Western children in most groups (TOP p97, Table 3.1)."
+            "Deciduous eruption begins at about 7 1/2 months and ends at about 29 months (TPD4 Reference, p183).",
+            "First tooth to erupt: mandibular primary central incisor (TPD4 p187).",
+            "First permanent tooth: mandibular first molar (TPD4 p187).",
+            "At 6 years the jaws hold the most teeth: 48 (TPD4 p183).",
+            "Mixed dentition runs from 6 to 12 years (TPD4 p184).",
+            "Indian children erupt their primary incisors later than Western children in most groups (TOP p97, Table 3.1).",
+            "Guna Shekhar et al.: primary eruption is delayed in Indian children; lower central incisor at about 10.5 to 11 months (TPD4 p184)."
         ],
         "clinical_pearl": "Give the Logan and Kronfeld eruption ages first, then add the Lunt and Law (1974) means, which are later for most primary teeth (TOP p734-735).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define chronology. Write the chronology of the deciduous and permanent dentition (*TPD questionnaire, p150; TOP self-assessment, p103*).
-* **Short Notes (5 Marks each):** (a) Chronology of eruption of primary teeth; (b) Eruption status of deciduous teeth in Indian children; (c) Mineralization of the permanent teeth.
+* **Long Essay (15 Marks):** Define chronology. Write the chronology of the deciduous and permanent dentition (*TPD4 questionnaire, p187; TOP self-assessment, p103*).
+* **Short Notes (5 Marks each):** (a) Chronology of eruption of primary teeth; (b) Eruption of deciduous teeth in Indian children, with the Guna Shekhar study; (c) Mineralization of the permanent teeth.
 * **Brief Answers (2 Marks each):** (1) At what age is the maximum number of teeth present (*TOP p103*)?; (2) First permanent tooth to erupt; (3) First primary tooth to erupt; (4) Calcification of the first permanent molar."""
             },
             {
@@ -717,11 +718,11 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
                 "content": """* **Chronology (TOP):** Chronos, time; logos, study. "chronology may be defined as the study which deals with the timings of the various stages of tooth development, starting with the initiation of the first dental tissue laid down to the emergence of tooth into the oral cavity and its completion of calcification (completion of root formation)." *(TOP Reference, p97)*
 * **Stages of development:** growth, calcification, eruption, attrition, resorption and exfoliation *(TOP p97)*.
 * **Original data:** Logan and Kronfeld, 1933. Later reviews: Massler and Schour 1941; Moorrees, Fanning and Hunt 1963; Kraus and Jordan 1965; Nystrom 1977 *(TOP p97)*.
-* The regular sequence suggests **genetic control**, but nutrition, hormones and disease affect it. Disturbed sequence or age contributes to **malocclusion** *(TPD Reference, p146)*."""
+* The regular sequence suggests **genetic control**, but nutrition, hormones and disease affect it. Disturbed sequence or age contributes to **malocclusion** *(TPD4 Reference, p183)*."""
             },
             {
                 "title": "3. Timeline of the Dentition",
-                "content": """*(TPD Reference, p146)*
+                "content": """*(TPD4 Reference, p183-184)*
 
 | Age | Event |
 | :--- | :--- |
@@ -729,7 +730,7 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
 | **7 1/2 months** | Deciduous eruption begins, on average |
 | **29 months** | Deciduous eruption ends, on average |
 | **Next, nearly 4 years** | Quiescent period |
-| **6 years** | Jaws contain more teeth than at any other time: **48** *(TPD prints "filling the body of mandible"; the sense is both jaws)* |
+| **6 years** | Jaws contain more teeth than at any other time: **48** *(TPD4 prints "filling the body of mandible"; the sense is both jaws)* |
 | **Next 2 1/2 years, until 10 1/2 years** | Quiet period |
 | **Next 18 months** | The remaining **12 deciduous teeth are lost and 16 permanent teeth erupt** |
 | **6 to 12 years** | **Mixed dentition:** the most complicated period, when malocclusion is most likely to develop |
@@ -737,11 +738,11 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
 | **9 years** | Third molars begin to calcify |
 | **16 years onwards** | Third molars erupt: completion of dentofacial growth |
 
-**Teeth in the jaws, by drawn stage** *(TPD Fig. 14.10 and 14.11, p148-149)*: prenatal 5 and 7 months; infancy birth, 6 and 9 months (plus or minus 2 months), 1 year and 18 months (plus or minus 3 months); early childhood 2 to 5 years (plus or minus 9 months) and 6 years (plus or minus 3 months, as printed); late childhood 7 to 10 years (plus or minus 9 months); then 11 (plus or minus 9 months), 12 and 15 years (plus or minus 6 months), 21 and 35 years."""
+**Teeth in the jaws, by drawn stage** *(TPD4 Fig. 14.10 and 14.11, p185-186)*: prenatal 5 and 7 months; infancy birth, 6 and 9 months (plus or minus 2 months), 1 year and 18 months (plus or minus 3 months); early childhood 2 to 5 years (plus or minus 9 months; the first is printed "2 months") and 6 years (plus or minus 3 months, as printed); late childhood 7 to 10 years (plus or minus 9 months); then 11 (plus or minus 9 months), 12 and 15 years (plus or minus 6 months), 21 and 35 years."""
             },
             {
-                "title": "4. Chronology of the Primary Dentition (TPD)",
-                "content": """*(TPD Reference, p147)*
+                "title": "4. Chronology of the Primary Dentition (TPD4)",
+                "content": """*(TPD4 Reference, p183)*
 
 | Tooth | Hard tissue begins (in utero) | Crown completed | Eruption | Root completed |
 | :--- | :--- | :--- | :--- | :--- |
@@ -793,7 +794,7 @@ The upper limits for the mandibular lateral incisor and canine are missing in th
             },
             {
                 "title": "6. Chronology of the Permanent Dentition",
-                "content": """*(TPD Reference, p147; differences from TOP appendix 6a, p734, marked in the last column)*
+                "content": """*(TPD4 Reference, p184; differences from TOP appendix 6a, p734, marked in the last column)*
 
 | Tooth | Hard tissue begins | Crown completed | Eruption | Root completed | TOP differs |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -840,7 +841,39 @@ TOP adds that the first permanent molars sometimes show a **trace of enamel at b
 The "18-12" for girls of Central India cannot be right as a range; it is kept as printed."""
             },
             {
-                "title": "8. Rates and General Rules",
+                "title": "8. Indian Children: Guna Shekhar Study",
+                "content": """A **longitudinal** study of the age and order of eruption of primary teeth in Indian children, by **Guna Shekhar et al.**, compared with other populations *(TPD4 Reference, p184; paper dated 2010, p187)*.
+
+1. Indian children had **delayed** eruption of primary teeth compared with other populations.
+2. **Boys** tended to erupt **earlier** for all teeth, except the maxillary second molar and the maxillary and mandibular first molars, which came earlier in **girls**.
+3. In both sexes the **mandibular** central incisors, lateral incisors and second molars tended to erupt before the maxillary.
+
+Mean age in months, with the standard deviation in brackets.
+
+**Boys** *(Table 14.1, TPD4 p184)*
+
+| Tooth | Upper right | Upper left | Lower right | Lower left |
+| :--- | :--- | :--- | :--- | :--- |
+| **Central incisor** | 11.88 (0.74) | 12.05 (0.84) | 10.86 (0.73) | 10.50 (0.41) |
+| **Lateral incisor** | 13.35 (0.88) | 13.36 (1.03) | 12.55 (0.92) | 12.66 (0.79) |
+| **Canine** | 21.04 (1.28) | 21.15 (1.35) | 22.18 (1.37) | 21.89 (1.14) |
+| **First molar** | 17.28 (1.05) | 17.50 (1.11) | 19.00 (0.85) | 19.13 (0.79) |
+| **Second molar** | 29.29 (1.02) | 29.48 (1.39) | 26.82 (1.80) | 27.16 (0.78) |
+
+**Girls** *(Table 14.2, TPD4 p184)*
+
+| Tooth | Upper right | Upper left | Lower right | Lower left |
+| :--- | :--- | :--- | :--- | :--- |
+| **Central incisor** | 12.00 (0.74) | 12.16 (0.85) | 10.97 (0.72) | 10.56 (0.42) |
+| **Lateral incisor** | 13.56 (0.79) | 13.57 (0.97) | 12.55 (0.98) | 12.69 (0.84) |
+| **Canine** | 21.17 (1.36) | 21.32 (1.40) | 22.35 (1.41) | 21.99 (1.21) |
+| **First molar** | 17.09 (1.06) | 17.16 (0.92) | 18.94 (0.93) | 18.91 (0.74) |
+| **Second molar** | 27.81 (0.78) | 28.14 (1.25) | 27.53 (0.98) | 27.19 (0.85) |
+
+**Reading the tables:** the lower central incisor is first (about 10.5 to 11 months, against 6 months in the chronology table). The upper canine and upper first molar come before the lower ones, the reverse of the incisors."""
+            },
+            {
+                "title": "9. Rates and General Rules",
                 "content": """**Deciduous teeth** *(TOP Reference, p97-98)*
 
 * Hard tissue of all deciduous teeth starts between **3.5 and 4.5** intrauterine months.
@@ -864,10 +897,10 @@ The "18-12" for girls of Central India cannot be right as a range; it is kept as
 * Eruption begins on completion of the crown and/or the beginning of the root; at clinical eruption the root is about **three quarters** formed."""
             },
             {
-                "title": "9. Conflicts between the Books",
-                "content": """| Item | TPD Reference | TOP Reference |
+                "title": "10. Conflicts between the Books",
+                "content": """| Item | TPD4 Reference | TOP Reference |
 | :--- | :--- | :--- |
-| Primary crown completed, upper central | 4 months *(p147)* | 1 1/2 months *(p734)* |
+| Primary crown completed, upper central | 4 months *(p183)* | 1 1/2 months *(p734)* |
 | Upper lateral | 5 months | 2 1/2 months |
 | Lower central | 4 1/2 months | 2 1/2 months |
 | Lower lateral | 4 months | 3 months |
@@ -876,24 +909,24 @@ The "18-12" for girls of Central India cannot be right as a range; it is kept as
 | Upper second permanent molar erupts | 12-15 years | 12-13 years |
 | Upper third molar erupts | 17-24 years | 17-21 years |
 | Lower first premolar erupts | 10-11 years | 10-12 years |
-| Start of primary eruption | Average 7 1/2 months *(p146)*, though its table gives 6 months for the lower central *(p147)* | Fifth or sixth month *(p100)* |
-| End of primary eruption | About 29 months *(p146)*, though its table gives 24 months for the last tooth *(p147)* | 24 months (6a), 29 months (6b) |"""
+| Start of primary eruption | Average 7 1/2 months *(p183)*, though its table gives 6 months for the lower central *(p183)* | Fifth or sixth month *(p100)* |
+| End of primary eruption | About 29 months *(p183)*, though its table gives 24 months for the last tooth *(p183)* | 24 months (6a), 29 months (6b) |"""
             },
             {
-                "title": "10. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** which primary tooth erupts out of order? The **first molar before the canine** *(TPD p147)*.
-* **Catch question:** maximum teeth in the jaws? **48 at 6 years** *(TPD p146)*.
-* **Catch question:** the crowns of which teeth calcify at birth? The **first permanent molars** begin *(TPD p146)*.
+                "title": "11. High-Yield Viva Pearls & Rapid Review",
+                "content": """* **Catch question:** which primary tooth erupts out of order? The **first molar before the canine** *(TPD4 p183)*.
+* **Catch question:** maximum teeth in the jaws? **48 at 6 years** *(TPD4 p183)*.
+* **Catch question:** the crowns of which teeth calcify at birth? The **first permanent molars** begin *(TPD4 p183)*.
 * **Catch question:** who is ahead, boys or girls? **Girls**, by about half a year *(TOP p102)*."""
             },
             {
-                "title": "11. Must-Draw Diagram: Eruption Timeline",
+                "title": "12. Must-Draw Diagram: Eruption Timeline",
                 "content": """Draw a time axis from 6 to 24 months with the upper primary teeth above and the lower primary teeth below, in the order A, B, D, C, E. View the vector diagram in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
             {
-                "title": "Chronology: Primary versus Permanent Teeth (TPD p146-147; TOP p95-102)",
+                "title": "Chronology: Primary versus Permanent Teeth (TPD4 p183-184; TOP p95-102)",
                 "headers": ["Feature", "Primary", "Permanent"],
                 "rows": [
                     ["Mineralization starts", "14th intrauterine week", "Birth, first molar"],
@@ -908,18 +941,21 @@ The "18-12" for girls of Central India cannot be right as a range; it is kept as
         "viva_questions": [
             "Define chronology. (Answer: The study which deals with the timings of the various stages of tooth development, from initiation of the first dental tissue to emergence and completion of calcification [TOP p97].)",
             "Whose data is the original chronology based on? (Answer: Logan and Kronfeld, 1933 [TOP p97].)",
-            "First primary tooth to erupt? (Answer: Mandibular central incisor [TPD p150].)",
-            "First permanent tooth to erupt? (Answer: Mandibular first molar [TPD p150].)",
-            "When does the upper primary canine erupt? (Answer: 18 months [TPD p147].)",
-            "When does the lower primary second molar erupt? (Answer: 20 months [TPD p147].)",
-            "When does the upper permanent canine erupt? (Answer: 11 to 12 years [TPD p147].)",
-            "When does the lower permanent canine erupt? (Answer: 9 to 10 years [TPD p147].)",
-            "How many teeth are in the jaws at 6 years? (Answer: 48 [TPD p146].)",
-            "When does the first permanent molar begin to calcify? (Answer: At birth [TPD p147].)",
-            "When does its root complete? (Answer: 9 to 10 years [TPD p147].)",
-            "When do third molars begin to calcify? (Answer: 9th year [TPD p146]; upper 7 to 9, lower 8 to 10 in the table [TPD p147].)",
-            "What is the span of the mixed dentition? (Answer: 6 to 12 years [TPD p146].)",
-            "Which jaw develops teeth earlier? (Answer: The mandible [TOP p102].)"
+            "First primary tooth to erupt? (Answer: Mandibular central incisor [TPD4 p187].)",
+            "First permanent tooth to erupt? (Answer: Mandibular first molar [TPD4 p187].)",
+            "When does the upper primary canine erupt? (Answer: 18 months [TPD4 p183].)",
+            "When does the lower primary second molar erupt? (Answer: 20 months [TPD4 p183].)",
+            "When does the upper permanent canine erupt? (Answer: 11 to 12 years [TPD4 p184].)",
+            "When does the lower permanent canine erupt? (Answer: 9 to 10 years [TPD4 p184].)",
+            "How many teeth are in the jaws at 6 years? (Answer: 48 [TPD4 p183].)",
+            "When does the first permanent molar begin to calcify? (Answer: At birth [TPD4 p184].)",
+            "When does its root complete? (Answer: 9 to 10 years [TPD4 p184].)",
+            "When do third molars begin to calcify? (Answer: 9th year [TPD4 p184]; upper 7 to 9, lower 8 to 10 in the table [TPD4 p184].)",
+            "What is the span of the mixed dentition? (Answer: 6 to 12 years [TPD4 p184].)",
+            "Which jaw develops teeth earlier? (Answer: The mandible [TOP p102].)",
+            "What did Guna Shekhar find in Indian children? (Answer: Delayed eruption of primary teeth compared with other populations [TPD4 p184].)",
+            "In that study, which teeth erupted earlier in girls? (Answer: Maxillary second molar and both first molars [TPD4 p184].)",
+            "Mean age of the upper right central incisor in Indian boys? (Answer: 11.88 months, SD 0.74 [TPD4 p184].)"
         ]
     },
     {
@@ -1010,7 +1046,7 @@ Dental age assessment for forensic use has its own chapter (15.4) in TOP Referen
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Catch question:** why does tooth 13 replace 11 after 10 years? *(Extra, reasoning from the tables:)* the upper central incisor's root is complete at 10 years *(TPD p147)*, so it no longer gives information.
+                "content": """* **Catch question:** why does tooth 13 replace 11 after 10 years? *(Extra, reasoning from the tables:)* the upper central incisor's root is complete at 10 years *(TPD4 p184)*, so it no longer gives information.
 * **Catch question:** which method is rough? Counting **erupted teeth** *(TOP p102)*.
 * **Catch question:** which vitamins, when deficient, delay eruption? **A and D** *(TOP p103)*."""
             },

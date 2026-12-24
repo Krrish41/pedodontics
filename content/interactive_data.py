@@ -2666,7 +2666,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch14_eruption_phases": {
-        "title": "Stages of Eruption Explorer, Noyes and Schour (TPD p141)",
+        "title": "Stages of Eruption Explorer, Noyes and Schour (TPD4 p178)",
         "types": [
             {"name": "Stage I", "badge": "Preparatory", "hemodynamics": "Crypt Opens", "summary": "Bone crypt opens."},
             {"name": "Stage II", "badge": "Migration", "hemodynamics": "Toward Epithelium", "summary": "Tooth moves to the oral epithelium."},
@@ -2677,7 +2677,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch14_eruption_theories": {
-        "title": "Theories of Eruption Explorer (TPD p144)",
+        "title": "Theories of Eruption Explorer (TPD4 p181)",
         "types": [
             {"name": "Root Elongation", "badge": "Hunter 1778", "hemodynamics": "Push from Below", "summary": "Rootless teeth still erupt."},
             {"name": "Muscular Pressure", "badge": "Berten", "hemodynamics": "Cheeks and Lips", "summary": "Fails in facial paralysis."},
@@ -2688,7 +2688,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch14_shedding": {
-        "title": "Shedding Explorer (TPD p145-146; TOP p101)",
+        "title": "Shedding Explorer (TPD4 p180-183; TOP p101)",
         "types": [
             {"name": "Anterior Teeth", "badge": "Lingual Apex", "hemodynamics": "Then Horizontal", "summary": "Germ lies lingual to the apical third."},
             {"name": "Posterior Teeth", "badge": "Between Roots", "hemodynamics": "Bone First", "summary": "Premolar crown sits between the roots."},
@@ -2698,13 +2698,14 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch14_chronology": {
-        "title": "Eruption Age Explorer (TPD p146-150)",
+        "title": "Eruption Age Explorer (TPD4 p183-187)",
         "types": [
             {"name": "Lower A", "badge": "6 Months", "hemodynamics": "First Primary Tooth", "summary": "Root complete at 1 1/2 years."},
             {"name": "Upper E", "badge": "24 Months", "hemodynamics": "Last Primary Tooth", "summary": "Root complete at 3 years."},
             {"name": "Lower 6", "badge": "6-7 Years", "hemodynamics": "First Permanent Tooth", "summary": "Calcifies from birth."},
             {"name": "Upper 3", "badge": "11-12 Years", "hemodynamics": "Late Eruption", "summary": "Root complete at 13 to 15 years."},
-            {"name": "Jaws at 6 Years", "badge": "48 Teeth", "hemodynamics": "Maximum", "summary": "More teeth than at any other time."}
+            {"name": "Jaws at 6 Years", "badge": "48 Teeth", "hemodynamics": "Maximum", "summary": "More teeth than at any other time."},
+            {"name": "Indian Children", "badge": "Delayed", "hemodynamics": "Guna Shekhar Study", "summary": "Lower central incisor at about 10.5 to 11 months."}
         ]
     },
     "dent_ch14_dental_age_factors": {
@@ -6195,7 +6196,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Pale Gum over a Cusp",
         "clue": "The mucosa over an erupting molar looks stretched, thin and white.",
         "diagnosis": "Blanching from loss of blood supply before emergence.",
-        "viva_pearl": "The reduced enamel epithelium has fused with the oral epithelium (TPD p142)."
+        "viva_pearl": "The reduced enamel epithelium has fused with the oral epithelium (TPD4 p179)."
     },
     {
         "id": "spot_ch14_nolla",
@@ -6209,14 +6210,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Root Chip beside a Premolar",
         "clue": "A film shows a small root fragment in bone next to an erupted lower second premolar.",
         "diagnosis": "Remnant of the deciduous second molar root.",
-        "viva_pearl": "The strongly curved roots lie outside the path of eruption (TPD p146)."
+        "viva_pearl": "The strongly curved roots lie outside the path of eruption (TPD4 p183)."
     },
     {
         "id": "spot_ch14_retained",
         "title": "Small Lateral in an Adult Arch",
         "clue": "A 16-year-old still has a primary upper lateral incisor; the permanent one is not visible on the film.",
         "diagnosis": "Retained deciduous tooth without a successor.",
-        "viva_pearl": "The upper lateral incisor is the one most often retained (TPD p146)."
+        "viva_pearl": "The upper lateral incisor is the one most often retained (TPD4 p183)."
     },
     {
         "id": "spot_ch37_adams_clasp",
@@ -8540,7 +8541,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch14_bodily_eccentric",
-        "title": "Bodily versus Eccentric Movement (TPD p140)",
+        "title": "Bodily versus Eccentric Movement (TPD4 p177)",
         "table": [
             ["What moves", "Bodily: the entire germ", "Eccentric: one part grows, the rest is constant"],
             ["Bone", "Bodily: resorbs in front, forms behind", "Eccentric: alveolar height compensates for root growth"]
@@ -8548,7 +8549,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch14_ant_post",
-        "title": "Anterior versus Posterior Resorption (TPD p145)",
+        "title": "Anterior versus Posterior Resorption (TPD4 p182)",
         "table": [
             ["Germ position", "Anterior: lingual to the apical third", "Posterior: between the roots"],
             ["First loss", "Anterior: lingual root surface", "Posterior: inter-radicular bone"]
@@ -8556,7 +8557,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch14_remnant_retained",
-        "title": "Root Remnant versus Retained Tooth (TPD p146)",
+        "title": "Root Remnant versus Retained Tooth (TPD4 p183)",
         "table": [
             ["What", "Remnant: part of a root in bone", "Retained: whole tooth in the arch"],
             ["Common site", "Remnant: near premolars", "Retained: upper lateral incisor"]
