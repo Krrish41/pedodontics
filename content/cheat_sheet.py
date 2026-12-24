@@ -1252,36 +1252,36 @@ CHAPTERS = [
                 "title": "55. Master Matrix: Medical Emergencies in Dental Practice (Chapter 66)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Child doses** | Range for 30 to 60 pounds; adult 150 pounds | TPD p802 |
-| **Syncope** | Head down, oxygen, ammonia; atropine 0.6 mg; delay 24 hours | TPD p803 |
-| **Shock** | 15 degree Trendelenburg; fluids; hydrocortisone 100 mg | TPD p796 |
-| **Hypertension** | Above 160/100; semi sitting; nifedipine 10 mg sublingual | TPD p798-799 |
-| **Anaphylaxis** | Epinephrine 1:1000: child 0.125-0.25 cc, adult 0.3-0.5 mg IM | TPD p797, p804 |
-| **Choking infant** | Under 1 year: back slaps and chest thrust | TPD p798 |
-| **Aspirated object** | Left lateral decubitus; bronchoscopy | TPD p797 |
-| **Asthma** | Upright; albuterol 2 puffs every 2 minutes; epinephrine 0.3 ml SC | TPD p798; TOP p560 |
-| **Hyperventilation** | Paper bag, 6-10 breaths a minute | TPD p798 |
-| **Angina, infarction** | Nitroglycerin 0.5 mg every 5 minutes; aspirin 162-325 mg | TPD p800 |
-| **Insulin shock** | 20 gm by mouth; 50% IV, child 20-30 cc; in doubt give glucose | TPD p800, p804; TOP p559 |
-| **Adrenal crisis** | Hydrocortisone 100 mg every 6 hours for 24 hours | TPD p801 |
-| **Seizure** | Over 2 minutes: diazepam 0.2-0.5 mg/kg | TPD p802 |
-| **LA overdose** | Lidocaine 4.4 plain, 7.0 mg/kg with epinephrine | TPD p802 |
-| **Hypochlorite accident** | Pain, swelling, bleeding; let it bleed | TPD p801 |"""
+| **Child doses** | Range for 30 to 60 pounds; adult 150 pounds | TPD4 p865 |
+| **Syncope** | Head down, oxygen, ammonia; atropine 0.6 mg; delay 24 hours | TPD4 p866 |
+| **Shock** | 15 degree Trendelenburg; fluids; hydrocortisone 100 mg | TPD4 p859 |
+| **Hypertension** | Above 160/100; semi sitting; nifedipine 10 mg sublingual | TPD4 p861-862 |
+| **Anaphylaxis** | Epinephrine 1:1000: child 0.125-0.25 cc, adult 0.3-0.5 mg IM | TPD4 p860, p867 |
+| **Choking infant** | Under 1 year: back slaps and chest thrust | TPD4 p861 |
+| **Aspirated object** | Left lateral decubitus; bronchoscopy | TPD4 p860 |
+| **Asthma** | Upright; albuterol 2 puffs every 2 minutes; epinephrine 0.3 ml SC | TPD4 p861; TOP p560 |
+| **Hyperventilation** | Paper bag, 6-10 breaths a minute | TPD4 p861 |
+| **Angina, infarction** | Nitroglycerin 0.5 mg every 5 minutes; aspirin 162-325 mg | TPD4 p863 |
+| **Insulin shock** | 20 gm by mouth; 50% IV, child 20-30 cc; in doubt give glucose | TPD4 p863, p867; TOP p559 |
+| **Adrenal crisis** | Hydrocortisone 100 mg every 6 hours for 24 hours; Decadron child 1-4 mg | TPD p801; TPD4 p867 |
+| **Seizure** | Over 2 minutes: diazepam 0.2-0.5 mg/kg | TPD4 p865 |
+| **LA overdose** | Lidocaine 4.4 plain, 7.0 mg/kg with epinephrine | TPD4 p865 |
+| **Hypochlorite accident** | Pain, swelling, bleeding; let it bleed | TPD4 p864 |"""
             },
             {
                 "title": "56. Master Matrix: Cardiopulmonary Resuscitation (Chapter 67)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
-| **Sequence** | C-A-B since AHA 2010 | TPD p806 |
-| **Reason** | Compressions start sooner; ventilation delay is minimal | TPD p807 |
-| **Rate** | At least 100 per minute at every age | TPD p810 |
-| **Depth** | Adult at least 2 inches, child about 2, infant about 1½ | TPD p810 |
-| **Ratio** | 30:2; child and infant 15:2 with two rescuers | TPD p808-810 |
-| **Hands** | Adult two, child one or two, infant two fingers or thumbs | TPD p807-809 |
-| **Calling** | Adult first; child and infant after 2 minutes (5 sets) | TPD p807-809 |
-| **Breaths** | 2, one second each; advanced airway 8-10 per minute | TPD p807, p810 |
-| **Trauma** | Jaw thrust | TPD p810 |
-| **AED** | As soon as available; compress immediately after the shock | TPD p810 |"""
+| **Sequence** | C-A-B since AHA 2010 | TPD4 p869 |
+| **Reason** | Compressions start sooner; ventilation delay is minimal | TPD4 p869 |
+| **Rate** | At least 100 per minute at every age | TPD4 p873 |
+| **Depth** | Adult at least 2 inches, child about 2, infant about 1½ | TPD4 p873 |
+| **Ratio** | 30:2; child and infant 15:2 with two rescuers | TPD4 p871-873 |
+| **Hands** | Adult two, child one or two, infant two fingers or thumbs | TPD4 p870-872 |
+| **Calling** | Adult first; child and infant after 2 minutes (5 sets) | TPD4 p870-872 |
+| **Breaths** | 2, one second each; advanced airway 8-10 per minute | TPD4 p870, p873 |
+| **Trauma** | Jaw thrust | TPD4 p873 |
+| **AED** | As soon as available; compress immediately after the shock | TPD4 p873 |"""
             },
             {
                 "title": "57. Master Matrix: General Anesthesia in Pediatric Dentistry (Chapter 68)",

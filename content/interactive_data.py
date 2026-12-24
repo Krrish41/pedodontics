@@ -2151,7 +2151,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "hosp_ch67_ages": {
-        "title": "CPR by Age Explorer (TPD p807-810)",
+        "title": "CPR by Age Explorer (TPD4 p870-873)",
         "types": [
             {"name": "Adult", "badge": "At Least 2 Inches", "hemodynamics": "30:2", "summary": "Two hands, center of the chest; call first."},
             {"name": "Child", "badge": "About 2 Inches", "hemodynamics": "30:2 or 15:2", "summary": "One or two hands below the nipple line."},
@@ -2159,7 +2159,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "hosp_ch67_cab": {
-        "title": "C-A-B Explorer (TPD p806-807)",
+        "title": "C-A-B Explorer (TPD4 p869-870)",
         "types": [
             {"name": "Compressions", "badge": "First", "hemodynamics": "100 per Minute", "summary": "Full recoil; interruptions under 10 seconds."},
             {"name": "Airway", "badge": "Second", "hemodynamics": "Head Tilt-Chin Lift", "summary": "Jaw thrust if trauma is suspected."},
@@ -2167,7 +2167,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "hosp_ch66_position": {
-        "title": "Position in an Emergency Explorer (TPD p796-803)",
+        "title": "Position in an Emergency Explorer (TPD4 p859-866; steroid schedule TPD p801)",
         "types": [
             {"name": "Syncope", "badge": "Head Down", "hemodynamics": "Legs Raised", "summary": "Venous return to the heart and brain."},
             {"name": "Shock", "badge": "15 Degrees", "hemodynamics": "Trendelenburg", "summary": "Blanket, fluids, oxygen."},
@@ -2178,7 +2178,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "hosp_ch66_gell_coombs": {
-        "title": "Gell and Coombs Explorer (TPD p796)",
+        "title": "Gell and Coombs Explorer (TPD4 p859)",
         "types": [
             {"name": "Type 1", "badge": "IgE", "hemodynamics": "Few Minutes", "summary": "Most life threatening."},
             {"name": "Type 2", "badge": "IgM or IgG", "hemodynamics": "Cytotoxic", "summary": "Antibody mediated."},
@@ -2187,7 +2187,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "hosp_ch66_child_doses": {
-        "title": "Child Emergency Dose Explorer (TPD p802, p804)",
+        "title": "Child Emergency Dose Explorer (TPD4 p865, p867)",
         "types": [
             {"name": "Epinephrine 1:1000", "badge": "0.125-0.25 cc", "hemodynamics": "Anaphylaxis, Asthma", "summary": "Adult 0.5 cc in anaphylaxis."},
             {"name": "Benadryl", "badge": "25-50 mg", "hemodynamics": "Allergy", "summary": "Oral if mild, IM if moderate."},
@@ -5853,42 +5853,42 @@ SPOTTER_HOTSPOTS = [
         "title": "Two Thumbs on a Small Chest",
         "clue": "A rescuer's hands circle an infant's chest and both thumbs press just below the nipple line.",
         "diagnosis": "Two-thumb encircling technique.",
-        "viva_pearl": "About 1½ inches; 15:2 with two rescuers (TPD p809)."
+        "viva_pearl": "About 1½ inches; 15:2 with two rescuers (TPD4 p872)."
     },
     {
         "id": "spot_ch67_gasp",
         "title": "Gasping Child",
         "clue": "A child does not answer and only gasps now and then.",
         "diagnosis": "Cardiac arrest until proved otherwise.",
-        "viva_pearl": "Start compressions; 2 minutes of CPR before calling (TPD p808)."
+        "viva_pearl": "Start compressions; 2 minutes of CPR before calling (TPD4 p871)."
     },
     {
         "id": "spot_ch66_faint",
         "title": "Pale Child in the Chair",
         "clue": "A fasting child turns pale and sweats at the sight of blood; the pulse races, then becomes slow and weak.",
         "diagnosis": "Syncope.",
-        "viva_pearl": "Lower the head below the feet; 100 percent oxygen (TPD p803)."
+        "viva_pearl": "Lower the head below the feet; 100 percent oxygen (TPD4 p866)."
     },
     {
         "id": "spot_ch66_acetone",
         "title": "Fruity Breath",
         "clue": "A drowsy, thirsty child with dry skin, a weak pulse and deep rapid breathing.",
         "diagnosis": "Hyperglycemia with ketoacidosis.",
-        "viva_pearl": "Kussmaul's respiration; fluids and insulin in hospital (TPD p800; TOP p559)."
+        "viva_pearl": "Kussmaul's respiration; fluids and insulin in hospital (TPD4 p863; TOP p559)."
     },
     {
         "id": "spot_ch66_naocl",
         "title": "Sudden Pain During Irrigation",
         "clue": "Extreme pain, swelling in minutes and profuse bleeding from the canal.",
         "diagnosis": "Hypochlorite accident.",
-        "viva_pearl": "Let it bleed; antibiotic 5 days, analgesic 3 days (TPD p801)."
+        "viva_pearl": "Let it bleed; antibiotic 5 days, analgesic 3 days (TPD4 p864)."
     },
     {
         "id": "spot_ch66_crow",
         "title": "Crowing Child",
         "clue": "After a crown slips, the child has a weak cough, a crowing sound and loses the voice.",
         "diagnosis": "Partial airway obstruction with poor air exchange.",
-        "viva_pearl": "Prevent with rubber dam and floss ligature (TPD p797)."
+        "viva_pearl": "Prevent with rubber dam and floss ligature (TPD4 p860)."
     },
     {
         "id": "spot_ch64_mucocele",
@@ -8137,7 +8137,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch67_abc_cab",
-        "title": "A-B-C versus C-A-B (TPD p806-807)",
+        "title": "A-B-C versus C-A-B (TPD4 p869-870)",
         "table": [
             ["First step", "A-B-C: airway", "C-A-B: compressions"],
             ["Ratio", "A-B-C: 15:2", "C-A-B: 30:2"]
@@ -8145,7 +8145,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch67_child_infant",
-        "title": "Child versus Infant CPR (TPD p808-809)",
+        "title": "Child versus Infant CPR (TPD4 p871-872)",
         "table": [
             ["Depth", "Child: 2 inches", "Infant: 1½ inches"],
             ["Hands", "Child: 1 or 2 hands", "Infant: 2 fingers or thumbs"]
@@ -8153,7 +8153,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch66_sugar",
-        "title": "Hypoglycemia versus Hyperglycemia (TPD p800; TOP p559)",
+        "title": "Hypoglycemia versus Hyperglycemia (TPD4 p863; TOP p559)",
         "table": [
             ["Skin", "Hypoglycemia: sweaty", "Hyperglycemia: dry"],
             ["Pulse", "Hypoglycemia: bounding", "Hyperglycemia: weak"],
@@ -8162,7 +8162,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch66_angina",
-        "title": "Angina versus Infarction (TPD p800)",
+        "title": "Angina versus Infarction (TPD4 p863)",
         "table": [
             ["Duration", "Angina: short", "Infarction: long"],
             ["Nitroglycerin", "Angina: relieves", "Infarction: no relief"]
@@ -8170,7 +8170,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch66_asthma",
-        "title": "Asthma versus Hyperventilation (TPD p798)",
+        "title": "Asthma versus Hyperventilation (TPD4 p861)",
         "table": [
             ["Breath", "Asthma: long expiration", "Hyperventilation: rapid and deep"],
             ["Treatment", "Asthma: albuterol, oxygen", "Hyperventilation: paper bag"]
@@ -8178,7 +8178,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ch66_toxic",
-        "title": "Overdose versus Allergy (TPD p796, p801)",
+        "title": "Overdose versus Allergy (TPD4 p859, p864)",
         "table": [
             ["Cause", "Overdose: dose related", "Allergy: immunological"],
             ["Sign", "Overdose: twitching, tinnitus", "Allergy: urticaria, wheeze"]
