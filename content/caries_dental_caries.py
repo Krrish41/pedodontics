@@ -2,10 +2,12 @@
 """
 Pedodontics Pro - Section 8: Cariology
 Chapter 38: Dental Caries
-Sources: TPD Reference Ch 38 (PDF p466-489), merged with TOP Reference 5.1
+Sources: TPD4 Reference (4th edition) Ch 38 (PDF p501-524; the 3rd edition, TPD Reference
+p466-489, has the same figures), merged with TOP Reference 5.1
 Introduction to dental caries in early childhood (PDF p185-191).
 
 Essay topics:
+
 1. Dental Caries: Definitions and Classification
 2. Epidemiology of Dental Caries and the Global Decline
 3. Theories of Dental Caries
@@ -28,9 +30,9 @@ CHAPTERS = [
         "category": "Dental Caries",
         "reading_time": "11 min read",
         "key_points": [
-            "Caries: from the Latin word for rot or decay, akin to the Greek 'ker' meaning death (TPD Reference, p466; TOP Reference, p185).",
-            "Definitions to quote: Newbrun 1989, Shafer 1993 (TPD p466); Ostrom 1980, Hume 1993 (TOP p185).",
-            "TPD classifies by occurrence, speed, location, direction, age, number of surfaces and type of surface (TPD p466-468).",
+            "Caries: from the Latin word for rot or decay, akin to the Greek 'ker' meaning death (TPD4 Reference, p501; TOP Reference, p185).",
+            "Definitions to quote: Newbrun 1989, Shafer 1993 (TPD4 p501); Ostrom 1980, Hume 1993 (TOP p185).",
+            "TPD4 classifies by occurrence, speed, location, direction, age, number of surfaces and type of surface (TPD4 p501-503).",
             "TOP classifies by anatomic site, severity, progression and chronology (TOP p186-188).",
             "Incipient caries is a white spot with an intact surface over subsurface demineralization; it can remineralize and is not itself an indication for restoration (TOP p186).",
             "Occult (hidden) caries is seen only on radiographs: 0.8% in premolars at 14-15 years to 50% at 20 years (Seow 2000, TOP p186).",
@@ -41,19 +43,19 @@ CHAPTERS = [
             {
                 "title": "1. Likely Exam Questions & Definitions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Define and classify dental caries. (*TPD questionnaire, p488*)
+* **Long Essay (15 Marks):** Define and classify dental caries. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Incipient caries and its differentiation from enamel hypoplasia (*TOP p191*); (b) Occult caries; (c) Root caries grading by Billings.
 * **Brief Answers (2 Marks each):** (1) What is odontoclasia or linear enamel caries? (*TOP p191*); (2) What are recurrent and arrested caries? (*TOP p191*); (3) Forward and backward caries; (4) Fluoride bombs; (5) Three peaks of caries incidence.
 
 ### Origin of the Word
-Derived from the **Latin** word meaning **'rot' or 'decay'**; akin to the **Greek** word **'ker'** meaning **death** *(TPD p466; TOP p185)*.
+Derived from the **Latin** word meaning **'rot' or 'decay'**; akin to the **Greek** word **'ker'** meaning **death** *(TPD4 p501; TOP p185)*.
 
 ### Definitions (quote word for word)
-> **General definition (TPD):** "Caries is defined as microbial disease of the calcified tissues of teeth that leads to demineralization of the inorganic components and the subsequent breakdown of the organic moieties of enamel and dentin." *(TPD Reference, p466)*
+> **General definition (TPD4):** "Caries is defined as microbial disease of the calcified tissues of teeth that leads to demineralization of the inorganic components and the subsequent breakdown of the organic moieties of enamel and dentin." *(TPD4 Reference, p501)*
 
-> **Ernest Newbrun (1989):** "Dental caries is defined as a pathological process of localized destruction of tooth tissues by microorganisms." *(TPD Reference, p466)*
+> **Ernest Newbrun (1989):** "Dental caries is defined as a pathological process of localized destruction of tooth tissues by microorganisms." *(TPD4 Reference, p501)*
 
-> **Shafer (1993):** "Dental caries is an irreversible microbial disease of the calcified tissues of the teeth, characterized by demineralization of the inorganic portion and destruction of the organic substance of the tooth, which often leads to cavitation." *(TPD Reference, p466)*
+> **Shafer (1993):** "Dental caries is an irreversible microbial disease of the calcified tissues of the teeth, characterized by demineralization of the inorganic portion and destruction of the organic substance of the tooth, which often leads to cavitation." *(TPD4 Reference, p501)*
 
 > **Ostrom (1980):** "a process of enamel or dentin dissolution that is caused by microbial action at the tooth surface and is mediated by physiochemical flow of water dissolved ions." *(TOP Reference, p185; read from page image)*
 
@@ -73,8 +75,8 @@ Derived from the **Latin** word meaning **'rot' or 'decay'**; akin to the **Gree
 * Systemic complications such as **subacute bacterial endocarditis** have been documented."""
             },
             {
-                "title": "2. Classification I: TPD Reference",
-                "content": """### Seven Bases of Classification *(TPD Reference, p466-468)*
+                "title": "2. Classification I: TPD4 Reference",
+                "content": """### Seven Bases of Classification *(TPD4 Reference, p501-503)*
 | Basis | Types | What each means |
 | :--- | :--- | :--- |
 | **1. Occurrence** | Incipient | Initial primary caries, often reversible |
@@ -91,7 +93,9 @@ Derived from the **Latin** word meaning **'rot' or 'decay'**; akin to the **Gree
 | | Complex | More than two surfaces |
 | **7. Type of surface** | Occlusal; proximal | Surface involved |
 
-[NOTE: the wording for forward caries is as printed in TPD p466.]"""
+> **Linear enamel caries (odontoclasia) (TPD4):** "An atypical form of dental caries, called linear enamel caries, has been observed in the primary dentition of children, in Latin America and Asian Countries." *(TPD4 Reference, p503)*
+
+[NOTE: the wording for forward caries is as printed in TPD4 p503.]"""
             },
             {
                 "title": "3. Classification II: TOP Reference by Site and Severity",
@@ -112,6 +116,7 @@ Derived from the **Latin** word meaning **'rot' or 'decay'**; akin to the **Gree
 
 ### B. Based on Severity *(p186)*
 **1. Incipient caries**
+
 * Best seen on smooth surfaces as a **'white spot'**. Histologically an apparently **intact surface layer** overlies **subsurface demineralization**.
 * Many such lesions remineralize, so the lesion per se is **not an indication for restorative treatment**.
 
@@ -125,6 +130,7 @@ Derived from the **Latin** word meaning **'rot' or 'decay'**; akin to the **Gree
 [NOTE: TOP p186 states the defect column and the wetting test; the first three entries of the caries column are the implied opposites.]
 
 **2. Occult (hidden) caries**
+
 * A lesion **not clinically diagnosed but detected only on radiographs**; nature, etiology and why it eludes clinical diagnosis are still unclear.
 * Prevalence **0.8% in premolars at 14-15 years to 50% in 20 year olds (Seow 2000)**; increases with age.
 * Aids: bitewing and OPG radiographs, fiber optic transillumination (FOTI), laser luminescence, electrical resistance method (ERM).
@@ -133,6 +139,7 @@ Derived from the **Latin** word meaning **'rot' or 'decay'**; akin to the **Gree
 * Occult caries may originate as **pre-emptive defects** detectable only on radiographs (term as printed).
 
 **3. Cavitation**
+
 * At the dentinoenamel junction the process can spread to the pulp along the **dentinal tubules** and also laterally. Some sensitivity may be present; generally accompanied by cavitation detectable on the radiograph."""
             },
             {
@@ -156,17 +163,17 @@ Caries incidence (new lesions occurring in a year) shows **three peaks: 4-8, 11-
             },
             {
                 "title": "5. High-Yield Viva Pearls & Rapid Review",
-                "content": """* **Shafer calls caries irreversible**, yet incipient caries is often reversible *(TPD p466)*: say both.
-* Simple = one, compound = two, complex = **more than two** surfaces *(TPD p468)*.
-* Residual caries = left by mistake of the dentist; recurrent = next to a restoration *(TPD p466; TOP p187)*.
+                "content": """* **Shafer calls caries irreversible**, yet incipient caries is often reversible *(TPD4 p501)*: say both.
+* Simple = one, compound = two, complex = **more than two** surfaces *(TPD4 p503)*.
+* Residual caries = left by mistake of the dentist; recurrent = next to a restoration *(TPD4 p501; TOP p187)*.
 * **0.50 mm** separates Billings grade 2 from grade 3 *(TOP p187)*.
 * Eburnation of dentin = **arrested caries** *(TOP p187)*.
 * Fluoride bombs = **occult caries** *(TOP p186)*.
-* Odontoclasia = neonatal line, maxillary primary anteriors *(TOP p187)*."""
+* Odontoclasia = neonatal line, maxillary primary anteriors *(TOP p187)*; an atypical form seen in Latin America and Asian countries *(TPD4 p503)*."""
             },
             {
                 "title": "6. Must-Draw Diagram: Classification Tree",
-                "content": """Draw a **classification tree** with 'Dental caries' at the top, the seven TPD bases on one side and the four TOP bases (site, severity, progression, chronology) on the other. View the vector diagram in the **Diagrams & Spotters** tab."""
+                "content": """Draw a **classification tree** with 'Dental caries' at the top, the seven TPD4 bases on one side and the four TOP bases (site, severity, progression, chronology) on the other. View the vector diagram in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -190,15 +197,15 @@ Caries incidence (new lesions occurring in a year) shows **three peaks: 4-8, 11-
                 ]
             }
         ],
-        "must_draw": "Classification tree of dental caries showing the TPD bases (occurrence, speed, location, direction, age, surfaces) and the TOP bases (site, severity, progression, chronology).",
+        "must_draw": "Classification tree of dental caries showing the TPD4 bases (occurrence, speed, location, direction, age, surfaces) and the TOP bases (site, severity, progression, chronology).",
         "viva_questions": [
-            "What does the word caries mean? (Answer: Latin for rot or decay; akin to the Greek 'ker', death [TPD p466].)",
-            "Give Newbrun's definition. (Answer: A pathological process of localized destruction of tooth tissues by microorganisms, 1989 [TPD p466].)",
-            "Give Shafer's definition. (Answer: An irreversible microbial disease of the calcified tissues of the teeth, characterized by demineralization of the inorganic portion and destruction of the organic substance of the tooth, which often leads to cavitation, 1993 [TPD p466].)",
+            "What does the word caries mean? (Answer: Latin for rot or decay; akin to the Greek 'ker', death [TPD4 p501].)",
+            "Give Newbrun's definition. (Answer: A pathological process of localized destruction of tooth tissues by microorganisms, 1989 [TPD4 p501].)",
+            "Give Shafer's definition. (Answer: An irreversible microbial disease of the calcified tissues of the teeth, characterized by demineralization of the inorganic portion and destruction of the organic substance of the tooth, which often leads to cavitation, 1993 [TPD4 p501].)",
             "Who defined caries through a flow of water dissolved ions? (Answer: Ostrom, 1980 [TOP p185].)",
-            "What is residual caries? (Answer: Caries left due to mistake of the dentist [TPD p466].)",
-            "Classify caries by number of surfaces. (Answer: Simple one, compound two, complex more than two [TPD p468].)",
-            "What is backward caries? (Answer: The more extensive destruction is towards the DEJ with a small apex [TPD p466].)",
+            "What is residual caries? (Answer: Caries left due to mistake of the dentist [TPD4 p501].)",
+            "Classify caries by number of surfaces. (Answer: Simple one, compound two, complex more than two [TPD4 p503].)",
+            "What is backward caries? (Answer: The more extensive destruction is towards the DEJ with a small apex [TPD4 p503].)",
             "How do you differentiate incipient caries from hypoplasia clinically? (Answer: Position, shape, symmetry and wetting; the carious lesion disappears when wet [TOP p186].)",
             "Is a white spot an indication for restoration? (Answer: No, many remineralize [TOP p186].)",
             "What is occult caries? (Answer: A lesion not diagnosed clinically but detected only on radiographs [TOP p186].)",
@@ -207,6 +214,7 @@ Caries incidence (new lesions occurring in a year) shows **three peaks: 4-8, 11-
             "Difference between Billings grades 2 and 3? (Answer: Defect less than 0.50 mm versus cavitation greater than 0.50 mm [TOP p187].)",
             "What is eburnation of dentin? (Answer: Brown pigmentation and induration of arrested dentin caries [TOP p187].)",
             "What is odontoclasia? (Answer: Linear enamel caries at the neonatal line of maxillary primary anterior teeth [TOP p187].)",
+            "Where is linear enamel caries reported? (Answer: In the primary dentition of children in Latin America and Asian countries [TPD4 p503].)",
             "Three peaks of caries incidence? (Answer: 4-8, 11-19 and 55-65 years [TOP p187].)"
         ]
     },
@@ -220,33 +228,33 @@ Caries incidence (new lesions occurring in a year) shows **three peaks: 4-8, 11-
         "category": "Dental Caries",
         "reading_time": "11 min read",
         "key_points": [
-            "Prehistoric DMF: lowest in Asiatic man (2.0), highest in Europeans (7.2) (TPD Reference, p468).",
-            "Iron age to Medieval period: low caries, mostly occlusal; modern man at or just below the interproximal contacts (TPD p468).",
-            "Prevalence lowest in Asian and African countries (0.5-1.7 DMF), highest in Americans and other Western countries (12-18 DMF) (TPD p468).",
+            "Prehistoric DMF: lowest in Asiatic man (2.0), highest in Europeans (7.2) (TPD4 Reference, p503).",
+            "Iron age to Medieval period: low caries, mostly occlusal; modern man at or just below the interproximal contacts (TPD4 p503).",
+            "Prevalence lowest in Asian and African countries (0.5-1.7 DMF), highest in Americans and other Western countries (12-18 DMF) (TPD4 p504).",
             "Three global patterns: underdeveloped, newly industrialized or developing (rising), developed (falling) (TOP Reference, p188, p191).",
             "India: 70-80% affected; DMFT at 15-16 years about 4 rural and 5 urban (TOP p191).",
             "Earliest Indian study: Day et al 1940, Lahore, 750 subjects, 94.04% (TOP p191).",
-            "Decline: fluoride toothpastes rated significant by 95%, water fluoridation 85%, better brushing 80% (TPD p487)."
+            "Decline: fluoride toothpastes rated significant by 95%, water fluoridation 85%, better brushing 80% (TPD4 p522)."
         ],
-        "clinical_pearl": "When asked why caries has declined, start with fluoride toothpaste: it carries the highest rating in the textbook table (95 significant, 5 non-significant), ahead of water fluoridation at 85 (TPD p487).",
+        "clinical_pearl": "When asked why caries has declined, start with fluoride toothpaste: it carries the highest rating in the textbook table (95 significant, 5 non-significant), ahead of water fluoridation at 85 (TPD4 p522).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Short Notes (5 Marks each):** (a) Epidemiology of caries in India (*TPD questionnaire, p488*); (b) Reasons for the decline in dental caries (*TPD p488*); (c) Global patterns of caries.
+* **Short Notes (5 Marks each):** (a) Epidemiology of caries in India (*TPD4 questionnaire, p523*); (b) Reasons for the decline in dental caries (*TPD4 p523*); (c) Global patterns of caries.
 * **Brief Answers (2 Marks each):** (1) What is the trend of caries in India? (*TOP p191*); (2) Average number of DMF teeth in rural India (*TOP p191*); (3) First national oral health survey; (4) Name four factors in the caries decline; (5) Caries site in ancient versus modern man."""
             },
             {
                 "title": "2. History and World Pattern",
                 "content": """### Caries Through History
-* **TPD (p468):** no evidence of caries in the relatively few teeth found in skull fragments of **Pithecanthropus**. **TOP (p188):** a carious lesion **has been described** in Pithecanthropus, the Java man. *Keep both.*
-* Fairly extensive decay in **Rhodesian man** (Neanderthal age) and the prehistoric European **Ofnet** race *(TPD p468)*; TOP reports only **occasional** caries in Neanderthal skulls *(p188)*.
-* Prehistoric DMF: least in **Asiatic man 2.0**, most in **Europeans 7.2** *(TPD p468)*.
-* Caries is linked with **progress of civilization** *(TPD p468)*; found in skulls of humans adopting **agriculture** *(TOP p188)*.
-* For 2,000 years or more, from the beginning of the **Iron age to the Medieval period (1066-1500 AD)**, the level was very low and the commonest site was the **occlusal** surface; in modern man lesions are **at or just below the interproximal contact areas** *(TPD p468)*.
+* **TPD4 (p503):** no evidence of caries in the relatively few teeth found in skull fragments of **Pithecanthropus**. **TOP (p188):** a carious lesion **has been described** in Pithecanthropus, the Java man. *Keep both.*
+* Fairly extensive decay in **Rhodesian man** (Neanderthal age) and the prehistoric European **Ofnet** race *(TPD4 p503)*; TOP reports only **occasional** caries in Neanderthal skulls *(p188)*.
+* Prehistoric DMF: least in **Asiatic man 2.0**, most in **Europeans 7.2** *(TPD4 p503)*.
+* Caries is linked with **progress of civilization** *(TPD4 p503)*; found in skulls of humans adopting **agriculture** *(TOP p188)*.
+* For 2,000 years or more, from the beginning of the **Iron age to the Medieval period (1066-1500 AD)**, the level was very low and the commonest site was the **occlusal** surface; in modern man lesions are **at or just below the interproximal contact areas** *(TPD4 p503)*.
 * **Sugar:** Nearchos, admiral of Alexander the Great, found in the Indus valley a rare and costly 'Indian salt' that tasted like honey; sugar spread from India to Persia and Arabia and is now the dental **arch criminal** *(TOP p188)*. Urban settlement with refined carbohydrates made caries highly prevalent.
 
-### Prevalence by Region *(TPD p468)*
+### Prevalence by Region *(TPD4 p504)*
 * Lowest **0.5-1.7 DMF** in Asian and African countries; highest **12-18 DMF** in the Americans and other Western countries. It varies greatly among and even within countries.
 
 ### Three Global Patterns *(TOP p188, p191)*
@@ -296,7 +304,7 @@ Caries incidence (new lesions occurring in a year) shows **three peaks: 4-8, 11-
 | **South** | Increase in both dentitions; declining trend at **Manipal** (organized school health programs) |
 | **West** | Urban Bombay: slight decrease but well above the WHO goal |
 
-### Prevalence in Indian Children by Age *(TPD Reference, p469)*
+### Prevalence in Indian Children by Age *(TPD4 Reference, p504)*
 | Age | Investigators, year, place: prevalence |
 | :--- | :--- |
 | **Below 5 years** | Sarkar and Chaudhary 1992 West Bengal 20.2; Sethi and Tandon 1996 Karnataka 65.5; Goyal et al 1997 Punjab 28.5 |
@@ -346,12 +354,12 @@ Caries incidence (new lesions occurring in a year) shows **three peaks: 4-8, 11-
             },
             {
                 "title": "4. Global Decline in Dental Caries",
-                "content": """A marked reduction has occurred among children in most **industrialized countries**, with **and without** water fluoridation *(TPD Reference, p486)*. The full picture is hard to read because the background is multifactorial *(TPD p466)*.
+                "content": """A marked reduction has occurred among children in most **industrialized countries**, with **and without** water fluoridation *(TPD4 Reference, p521)*. The full picture is hard to read because the background is multifactorial *(TPD4 p501)*.
 
-### Reasons *(TPD p486)*
+### Reasons *(TPD4 p521-522)*
 Widespread use of fluoride toothpastes; fluoride tablets and gels; fluoride rinsing programs; dietary fluoride supplements; increased dental awareness; availability of dental resources; decrease in sugar consumption; dental health education programs; oral prophylaxis; fissure sealants; preventive approach in practice; widespread use of antibiotics; changes in diagnostic criteria; herd immunity; as-yet-unknown factors.
 
-### Rating of Each Factor *(TPD p487)*
+### Rating of Each Factor *(TPD4 p522)*
 | Factor | Significant | Non-significant |
 | :--- | :--- | :--- |
 | **Diet** | | |
@@ -390,11 +398,11 @@ Widespread use of fluoride toothpastes; fluoride tablets and gels; fluoride rins
             },
             {
                 "title": "5. High-Yield Viva Pearls & Rapid Review",
-                "content": """* Ancient man: **occlusal** caries; modern man: **interproximal** *(TPD p468)*.
+                "content": """* Ancient man: **occlusal** caries; modern man: **interproximal** *(TPD4 p503)*.
 * WHO target quoted: **3 DMFT at 12 years** *(TOP p191)*.
 * The two exceptions to the rise in India: **Punjab** and **Manipal** *(TOP p191)*.
-* **Catch question:** did caries fall only where water was fluoridated? No, also in countries without such programs *(TPD p486)*.
-* **Catch question:** frequency or amount of sugar? Frequency was rated 55, amount only 20 *(TPD p487)*."""
+* **Catch question:** did caries fall only where water was fluoridated? No, also in countries without such programs *(TPD4 p521)*.
+* **Catch question:** frequency or amount of sugar? Frequency was rated 55, amount only 20 *(TPD4 p522)*."""
             },
             {
                 "title": "6. Must-Draw Diagram: Reasons for the Caries Decline",
@@ -422,19 +430,19 @@ Widespread use of fluoride toothpastes; fluoride tablets and gels; fluoride rins
         ],
         "must_draw": "Bar chart of the factors behind the global caries decline with their significance ratings: fluoride toothpaste 95, water fluoridation 85, better brushing 80, sugar frequency 55.",
         "viva_questions": [
-            "Prehistoric DMF range? (Answer: Asiatic man 2.0 to Europeans 7.2 [TPD p468].)",
-            "Commonest caries site before the modern era? (Answer: Occlusal surface [TPD p468].)",
-            "Which countries have the lowest prevalence? (Answer: Asian and African, 0.5-1.7 DMF [TPD p468].)",
-            "Highest prevalence? (Answer: Americans and other Western countries, 12-18 DMF [TPD p468].)",
+            "Prehistoric DMF range? (Answer: Asiatic man 2.0 to Europeans 7.2 [TPD4 p503].)",
+            "Commonest caries site before the modern era? (Answer: Occlusal surface [TPD4 p503].)",
+            "Which countries have the lowest prevalence? (Answer: Asian and African, 0.5-1.7 DMF [TPD4 p504].)",
+            "Highest prevalence? (Answer: Americans and other Western countries, 12-18 DMF [TPD4 p504].)",
             "How many global patterns of caries? (Answer: Three [TOP p188].)",
             "What proportion of Indians suffer from caries? (Answer: 70-80% [TOP p191].)",
             "Average DMFT at 15-16 years in India? (Answer: About 4 rural and 5 urban [TOP p191].)",
             "Earliest Indian caries study? (Answer: Day et al 1940, Lahore, 94.04% [TOP p191].)",
             "When and by whom was the first national oral health survey planned? (Answer: 1984, Indian Dental Association [TOP p191].)",
             "WHO target quoted for 12 year olds? (Answer: 3 DMFT [TOP p191].)",
-            "Factor rated highest for the decline? (Answer: Fluoride toothpastes, 95 [TPD p487].)",
-            "Rating of water fluoridation? (Answer: 85 significant, 15 non-significant [TPD p487].)",
-            "Factor rated zero? (Answer: Antimicrobial effects of diet additives [TPD p487].)",
+            "Factor rated highest for the decline? (Answer: Fluoride toothpastes, 95 [TPD4 p522].)",
+            "Rating of water fluoridation? (Answer: 85 significant, 15 non-significant [TPD4 p522].)",
+            "Factor rated zero? (Answer: Antimicrobial effects of diet additives [TPD4 p522].)",
             "What did Nearchos find? (Answer: Indian salt that tasted like honey, i.e. sugar [TOP p188].)"
         ]
     },
@@ -448,51 +456,53 @@ Widespread use of fluoride toothpastes; fluoride tablets and gels; fluoride rins
         "category": "Dental Caries",
         "reading_time": "9 min read",
         "key_points": [
-            "Ten theories: worm, humoral, vital, chemical, parasitic, chemoparasitic, proteolytic, proteolysis-chelation, sulfatase, complexing and phosphorylation (TPD Reference, p469-470).",
-            "Legend of the Worm: Sumerian text, about 5000 BC (TPD p469).",
-            "Chemical theory: Robertson 1835, acid from fermentation of food, no organisms (TPD p469).",
-            "Miller 1889, Berlin: chemoparasitic theory, two stages, decalcification then dissolution of the softened residue (TPD p470).",
-            "Proteolytic theory: Gottlieb 1947, Frisbie and Nuckolls 1947, Pincus 1950; slightly alkaline pH (TPD p470).",
-            "Proteolysis-chelation: Schatz et al 1955 (TPD p470).",
-            "Sulfatase theory: Pincus 1950, sulfuric acid (TPD p470)."
+            "Twelve theories: worm, humoral, vital, chemical, parasitic, chemoparasitic, proteolytic, proteolysis-chelation, sulfatase, complexing and phosphorylation, sucrose-chelation, autoimmunity (TPD4 Reference, p504-506).",
+            "Legend of the Worm: Sumerian text, about 5000 BC (TPD4 p504).",
+            "Chemical theory: Robertson 1835, acid from fermentation of food, no organisms (TPD4 p504).",
+            "Miller 1889, Berlin: chemoparasitic theory, two stages, decalcification then dissolution of the softened residue (TPD4 p505).",
+            "Proteolytic theory: Gottlieb 1947, Frisbie and Nuckolls 1947, Pincus 1950; slightly alkaline pH (TPD4 p505).",
+            "Proteolysis-chelation: Schatz et al 1955 (TPD4 p505).",
+            "Sulfatase theory: Pincus 1950, sulfuric acid (TPD4 p506).",
+            "Sucrose-chelation: Egglers-Lura 1967, ionized calcium saccharate; autoimmunity: Burch and Jackson, odontoblasts as target cells (TPD4 p506).",
+            "Miller's theory cannot explain specific sites, smooth surface initiation, caries-free populations or arrested caries (TPD4 p505)."
         ],
         "clinical_pearl": "One question separates the theories: which goes first, mineral or matrix? Miller says acid removes mineral first; the proteolytic group says the organic matrix goes first; Schatz says both together through chelation.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Describe the theories of dental caries. (*TPD questionnaire, p488*)
+* **Long Essay (15 Marks):** Describe the theories of dental caries. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Miller's chemoparasitic theory; (b) Proteolysis-chelation theory; (c) Proteolytic theory.
-* **Brief Answers (2 Marks each):** (1) Legend of the Worm; (2) Humoral theory; (3) Vital theory; (4) Sulfatase theory; (5) Miller's summary of dental decay."""
+* **Brief Answers (2 Marks each):** (1) Legend of the Worm; (2) Humoral theory; (3) Vital theory; (4) Sulfatase theory; (5) Miller's summary of dental decay; (6) Sucrose-chelation theory; (7) Autoimmunity theory; (8) Drawbacks of Miller's theory."""
             },
             {
                 "title": "2. Early Theories",
-                "content": """Evidence of caries in Homo sapiens exists since **Paleolithic** times *(TPD Reference, p469)*.
+                "content": """Evidence of caries in Homo sapiens exists since **Paleolithic** times *(TPD4 Reference, p504)*.
 
-### 1. Legend of the Worm *(p469)*
+### 1. Legend of the Worm *(p504)*
 * Earliest reference to tooth decay and toothache: an ancient **Sumerian** text from a city in the Euphrates Valley of the lower Mesopotamian era, about **5000 BC**.
 * Remedy: "Mix beer, the plant sa-kil-bir and oil together, repeat thereon the incantation thrice and put it on the tooth."
-* Chinese and Egyptians used **fumigation**, burning leeks and hyoscyamus.
+* Chinese and Egyptians used **fumigation**, burning leeks, onions and hyoscyamus.
 
-### 2. Humoral Theory *(p469)*
+### 2. Humoral Theory *(p504)*
 * Greek physicians. Four elemental humors: **blood, phlegm, black bile, yellow bile**; imbalance results in disease.
 * **Galen:** 'dental caries was produced by internal action of acid and corroding humors'.
 * Cure: local or general medicaments, and strengthening of the teeth with astringents and tonic remedies.
 
-### 3. Vital Theory *(p469)*
+### 3. Vital Theory *(p504)*
 * Hippocrates, Celsius (as printed), Galen and physicians of the middle ages saw teeth as an integral part of the body.
 * Advanced towards the **end of the 18th century**: tooth decay originated, **like bone gangrene, from within the tooth itself**.
 
-### 4. Chemical Theory *(p469)*
+### 4. Chemical Theory *(p504)*
 * **Robertson (1835):** decay is caused by **acid formed by fermentation of food particles** around teeth. Fermentation was considered nonvital, so microorganisms were not recognized.
 
-### 5. Parasitic Theory *(p469-470)*
+### 5. Parasitic Theory *(p504-505)*
 * Ended the vital theory. **Erdl (1843)** described **filamentous parasites** in the membrane removed from teeth.
 * **Antonie van Leeuwenhoek:** early microscopy of scrapings; saw in the white matter between his molars, mixed with rain-water, "many small living animalcules in the said matter, which moved very prettily"."""
             },
             {
                 "title": "3. Miller's Chemoparasitic Theory (1889)",
-                "content": """**Miller**, an American at the **University of Berlin**, published "Die Mikroorganismen der Mundhohle" in **1889**, joining the acid and microorganism ideas. **Pasteur** had discovered that microorganisms convert sucrose to **lactic acid** *(TPD Reference, p470)*.
+                "content": """**Miller**, an American at the **University of Berlin**, published "Die Mikroorganismen der Mundhohle" in **1889**, joining the acid and microorganism ideas. **Pasteur** had discovered that microorganisms convert sucrose to **lactic acid** *(TPD4 Reference, p505)*.
 
 ### Steps
 1. Microorganisms of the mouth, by secretion of enzymes or by their own metabolism, **degrade fermentable carbohydrate to form acids**.
@@ -504,33 +514,58 @@ Widespread use of fluoride toothpastes; fluoride tablets and gels; fluoride rins
 ### Conclusions
 * Caries is **not caused by a single species** but by multiple microbial activities: acid production and protein degradation.
 
-> **Miller's summary:** "Dental decay is a chemoparasitic process consisting of two stages: decalcification or softening of the tissues and dissolution of softened residue." *(TPD Reference, p470)*"""
+> **Miller's summary:** "Dental decay is a chemoparasitic process consisting of two stages: decalcification or softening of the tissues and dissolution of softened residue." *(TPD4 Reference, p505)*
+
+### Critique of the Theory *(TPD4 Reference, p505)*
+1. Unable to explain the **predilection of specific sites** on the tooth.
+2. The initiation of caries on **smooth surfaces** is not accounted for.
+3. Does not explain why **some populations are caries free**.
+4. The phenomenon of **arrested caries** is not explained.
+5. The concept of **tooth resistance**, while logical, did not have any experimental support."""
             },
             {
                 "title": "4. Later Theories",
-                "content": """### 7. Proteolytic Theory *(TPD Reference, p470)*
+                "content": """### 7. Proteolytic Theory *(TPD4 Reference, p505)*
 * **Gottlieb (1947), Frisbie, Nuckolls (1947), Pincus (1950).**
 * Basis: surface coverings in grooves and pits are organic; enamel contains a small but significant organic part; lesions are **pigmented**, interpreted **without evidence** as proteolysis.
 * Lesions start by proteolytic activity at a **slightly alkaline pH**, with depolymerization and liquefaction of the organic matrix of enamel.
 * **Gottlieb:** microorganisms invade the **organic pathways** of enamel; subsequently the inorganic salts are dissolved by **acidogenic bacteria**.
 
-### 8. Proteolysis-Chelation Theory *(p470)*
+### 8. Proteolysis-Chelation Theory *(p505)*
 * **Schatz et al (1955).** Simultaneous microbial degradation of organic components (**proteolysis**) and dissolution of minerals by **chelation**.
 * Initial bacterial and enzymatic proteolytic action on the organic matter **without preliminary demineralization**, releasing **complexing agents**: amino acids, polyphosphates, organic acids. These dissolve the crystalline apatite.
 
-### 9. Sulfatase Theory *(p470)*
+**Critique of the theory** *(TPD4 Reference, p505-506)*
+
+1. The infecting streptococcus **could not hydrolyze gelatin, casein, collagen or chondritin** (as printed). Proteolysis of the organic matrix of dentin may occur **after** demineralization, but there is no satisfactory evidence that the **initial attack on enamel** is proteolytic.
+2. **Gnotobiotic studies:** caries can occur in the **absence of proteolytic organisms**.
+3. Chemical analysis of early enamel lesions shows a **rise in nitrogen content** and a **fall in specific gravity**, indicating persistence or increase in organic matter.
+
+### 9. Sulfatase Theory *(p506)*
 * **Pincus (1950):** bacterial **sulfatase** hydrolyzes the 'mucoitinsulfate' of enamel and the **chondroitin sulfate** of dentin producing **sulfuric acid**, which decalcifies.
 
-### 10. Complexing and Phosphorylation Theory *(p470)*
+### 10. Complexing and Phosphorylation Theory *(p506)*
 * Plaque bacteria take up phosphate during aerobic and anaerobic glycolysis and polyphosphate synthesis.
-* High phosphate use disturbs the local phosphate equilibrium: **loss of inorganic phosphate from enamel**. Soluble calcium complexing compounds cause further disintegration."""
+* High phosphate use disturbs the local phosphate equilibrium: **loss of inorganic phosphate from enamel**. Soluble calcium complexing compounds cause further disintegration.
+
+### 11. Sucrose-Chelation Theory *(TPD4 Reference, p506)*
+* **Egglers-Lura (1967):** **sucrose itself**, not the acid derived from it, can dissolve enamel by forming an **ionized calcium saccharate**.
+* Calcium saccharate and calcium complexing intermediaries require **inorganic phosphate**, which is subsequently removed from the enamel by **phosphorylating enzymes**.
+
+### 12. Autoimmunity Theory *(TPD4 Reference, p506)*
+* **Burch and Jackson** analyzed caries epidemiologic data: **genes, partly inherited and partly mutational**, determine whether a site on a tooth is at risk.
+* **Odontoblasts** may be the target cells, which would change the resistance of the enamel to acid attack.
+
+[NOTE: these two theories and both critiques are only in the 4th edition; the list in its own 'Points to Remember' (p522) still stops at the first ten.]"""
             },
             {
                 "title": "5. High-Yield Viva Pearls & Rapid Review",
-                "content": """* Dates in order: 5000 BC worm, 1835 Robertson, 1843 Erdl, 1889 Miller, 1947 Gottlieb, 1950 Pincus, 1955 Schatz *(TPD p469-470)*.
-* **Pincus appears twice:** proteolytic and sulfatase *(TPD p470)*.
-* Miller's final breakdown of dentin is by **proteolytic enzymes**, not acid *(TPD p470)*.
-* **Catch question:** which theory needs no acid pH to start? Proteolytic, slightly alkaline *(TPD p470)*."""
+                "content": """* Dates in order: 5000 BC worm, 1835 Robertson, 1843 Erdl, 1889 Miller, 1947 Gottlieb, 1950 Pincus, 1955 Schatz, 1967 Egglers-Lura *(TPD4 p504-506)*.
+* **Pincus appears twice:** proteolytic and sulfatase *(TPD4 p505-506)*.
+* Miller's final breakdown of dentin is by **proteolytic enzymes**, not acid *(TPD4 p505)*.
+* **Catch question:** which theory needs no acid pH to start? Proteolytic, slightly alkaline *(TPD4 p505)*.
+* **Catch question:** which theory blames sucrose without acid? Sucrose-chelation, Egglers-Lura *(TPD4 p506)*.
+* Best argument against a proteolytic start: gnotobiotic caries without proteolytic organisms *(TPD4 p506)*."""
             },
             {
                 "title": "6. Must-Draw Diagram: Timeline of Theories",
@@ -549,23 +584,27 @@ Widespread use of fluoride toothpastes; fluoride tablets and gels; fluoride rins
                 ]
             }
         ],
-        "must_draw": "Timeline of the ten theories of caries with author and year, and a three-step strip of Miller's chemoparasitic theory (carbohydrate, acid, decalcification then dissolution).",
+        "must_draw": "Timeline of the twelve theories of caries with author and year, and a three-step strip of Miller's chemoparasitic theory (carbohydrate, acid, decalcification then dissolution).",
         "viva_questions": [
-            "Earliest reference to toothache? (Answer: Sumerian Legend of the Worm, about 5000 BC [TPD p469].)",
-            "Name the four humors. (Answer: Blood, phlegm, black bile, yellow bile [TPD p469].)",
-            "What does the vital theory state? (Answer: Decay originates from within the tooth itself, like bone gangrene [TPD p469].)",
-            "Who proposed the chemical theory? (Answer: Robertson, 1835 [TPD p469].)",
-            "Who described filamentous parasites on teeth? (Answer: Erdl, 1843 [TPD p469].)",
-            "Who saw animalcules in tooth scrapings? (Answer: Antonie van Leeuwenhoek [TPD p469-470].)",
-            "Year and place of Miller's work? (Answer: 1889, University of Berlin [TPD p470].)",
-            "Two stages of Miller's theory? (Answer: Decalcification or softening of the tissues, and dissolution of the softened residue [TPD p470].)",
-            "What did Pasteur contribute? (Answer: Microorganisms mediate conversion of sucrose to lactic acid [TPD p470].)",
-            "Does Miller blame one organism? (Answer: No, multiple microbial activities [TPD p470].)",
-            "Who proposed the proteolytic theory? (Answer: Gottlieb 1947, Frisbie and Nuckolls 1947, Pincus 1950 [TPD p470].)",
-            "Who proposed proteolysis-chelation? (Answer: Schatz et al, 1955 [TPD p470].)",
-            "Name the complexing agents. (Answer: Amino acids, polyphosphates and organic acids [TPD p470].)",
-            "Which acid is formed in the sulfatase theory? (Answer: Sulfuric acid [TPD p470].)",
-            "What is lost in the complexing and phosphorylation theory? (Answer: Inorganic phosphate from enamel [TPD p470].)"
+            "Earliest reference to toothache? (Answer: Sumerian Legend of the Worm, about 5000 BC [TPD4 p504].)",
+            "Name the four humors. (Answer: Blood, phlegm, black bile, yellow bile [TPD4 p504].)",
+            "What does the vital theory state? (Answer: Decay originates from within the tooth itself, like bone gangrene [TPD4 p504].)",
+            "Who proposed the chemical theory? (Answer: Robertson, 1835 [TPD4 p504].)",
+            "Who described filamentous parasites on teeth? (Answer: Erdl, 1843 [TPD4 p504].)",
+            "Who saw animalcules in tooth scrapings? (Answer: Antonie van Leeuwenhoek [TPD4 p504-505].)",
+            "Year and place of Miller's work? (Answer: 1889, University of Berlin [TPD4 p505].)",
+            "Two stages of Miller's theory? (Answer: Decalcification or softening of the tissues, and dissolution of the softened residue [TPD4 p505].)",
+            "What did Pasteur contribute? (Answer: Microorganisms mediate conversion of sucrose to lactic acid [TPD4 p505].)",
+            "Does Miller blame one organism? (Answer: No, multiple microbial activities [TPD4 p505].)",
+            "Who proposed the proteolytic theory? (Answer: Gottlieb 1947, Frisbie and Nuckolls 1947, Pincus 1950 [TPD4 p505].)",
+            "Who proposed proteolysis-chelation? (Answer: Schatz et al, 1955 [TPD4 p505].)",
+            "Name the complexing agents. (Answer: Amino acids, polyphosphates and organic acids [TPD4 p505].)",
+            "Which acid is formed in the sulfatase theory? (Answer: Sulfuric acid [TPD4 p506].)",
+            "Give the drawbacks of Miller's theory. (Answer: It does not explain specific sites, smooth surface caries, caries-free populations or arrested caries, and tooth resistance lacked experimental support [TPD4 p505].)",
+            "Evidence against proteolysis-chelation? (Answer: The streptococcus cannot hydrolyze gelatin, casein or collagen; gnotobiotic caries occurs without proteolytic organisms; nitrogen rises in early lesions [TPD4 p505-506].)",
+            "What is the sucrose-chelation theory? (Answer: Egglers-Lura 1967: sucrose itself dissolves enamel as ionized calcium saccharate [TPD4 p506].)",
+            "Who proposed the autoimmunity theory? (Answer: Burch and Jackson: genes decide the site at risk, odontoblasts may be the target cells [TPD4 p506].)",
+            "What is lost in the complexing and phosphorylation theory? (Answer: Inorganic phosphate from enamel [TPD4 p506].)"
         ]
     },
     # ------------------------------------------------------------------
@@ -578,25 +617,25 @@ Widespread use of fluoride toothpastes; fluoride tablets and gels; fluoride rins
         "category": "Dental Caries",
         "reading_time": "10 min read",
         "key_points": [
-            "Keyes and Jordan 1960: host, agent and environmental influences (TPD Reference, p470).",
-            "Newbrun 1982 added the secondary factors that influence the rate of progression (TPD p471).",
-            "Orland 1954: 22 germ-free rats caries free; 38 of 39 control rats developed caries (TPD p471).",
-            "Fitzgerald 1968: four conclusions; organisms are a prerequisite (TPD p471).",
-            "Caries is an imbalance of the demineralization-remineralization cycle (TPD p471).",
-            "Stephan curve (Stephan and Miller 1944): resting pH 6-7, rapid fall, critical pH about 5.5, recovery in 30-60 minutes (TPD p472)."
+            "Keyes and Jordan 1960: host, agent and environmental influences (TPD4 Reference, p506).",
+            "Newbrun 1982 added the secondary factors that influence the rate of progression (TPD4 p506).",
+            "Orland 1954: 22 germ-free rats caries free; 38 of 39 control rats developed caries (TPD4 p507).",
+            "Fitzgerald 1968: four conclusions; organisms are a prerequisite (TPD4 p507).",
+            "Caries is an imbalance of the demineralization-remineralization cycle (TPD4 p507).",
+            "Stephan curve (Stephan and Miller 1944): resting pH 6-7, rapid fall, critical pH about 5.5, recovery in 30-60 minutes (TPD4 p508)."
         ],
-        "clinical_pearl": "Tell parents that every snack restarts the clock: the plaque needs 30 to 60 minutes to recover, so a snack taken before the pH climbs back above 5.5 cancels the repair period (TPD p472-473).",
+        "clinical_pearl": "Tell parents that every snack restarts the clock: the plaque needs 30 to 60 minutes to recover, so a snack taken before the pH climbs back above 5.5 cancels the repair period (TPD4 p508-509).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain the current concept of dental caries. (*TPD questionnaire, p488*)
-* **Short Notes (5 Marks each):** (a) Stephan's curve with its applicability in daily routine (*TPD p488*); (b) Demineralization-remineralization cycle (*TPD p488*); (c) Keyes model.
+* **Long Essay (15 Marks):** Explain the current concept of dental caries. (*TPD4 questionnaire, p523*)
+* **Short Notes (5 Marks each):** (a) Stephan's curve with its applicability in daily routine (*TPD4 p523*); (b) Demineralization-remineralization cycle (*TPD4 p523*); (c) Keyes model.
 * **Brief Answers (2 Marks each):** (1) Critical pH; (2) Resting plaque pH; (3) Orland's experiment; (4) Fitzgerald's conclusions; (5) Four landmarks of the Stephan curve."""
             },
             {
                 "title": "2. Epidemiological Model and Determinants",
-                "content": """### Keyes Model *(TPD Reference, p470-471)*
+                "content": """### Keyes Model *(TPD4 Reference, p506-507)*
 Disease is due to interplay of **three primary factors (Keyes and Jordan, 1960)**: the **host**, the **agent** or recruiting factor, and **environmental influences**.
 
 | Factor | In caries | Role |
@@ -605,9 +644,9 @@ Disease is due to interplay of **three primary factors (Keyes and Jordan, 1960)*
 | **Agent** | Cariogenic microflora, localized to specific sites | Produces the substances that destroy the inorganic part and then break down the organic moieties |
 | **Substrate** | Suitable local substrate | Nutrition and energy that let the flora colonize, grow and metabolize |
 
-**Newbrun (1982):** many **secondary factors** also influence the **rate of progression** *(p471)*.
+**Newbrun (1982):** many **secondary factors** also influence the **rate of progression** *(p506)*. In Fig. 38.12 the three circles sit inside a ring of **saliva**: flow rate, pH, buffering capacity and composition *(read from page image)*.
 
-### Determinants of Dental Caries *(TPD p474; read from page image)*
+### Determinants of Dental Caries *(TPD4 p509; read from page image)*
 | Primary factor | Secondary factors | Bacterial metabolite | Mechanism | Role |
 | :--- | :--- | :--- | :--- | :--- |
 | **Plaque** | Oral hygiene; oral flora; saliva (pH, composition, flow, buffer); fluoride in plaque; diet; transmissibility | Organic acids | Dissolve ... organic phase (as printed) | Major |
@@ -617,12 +656,14 @@ Disease is due to interplay of **three primary factors (Keyes and Jordan, 1960)*
 
 [NOTE: 'dissolve organic phase' for organic acids is as printed; the chapter text elsewhere says acids dissolve the inorganic components.]
 
-### Proof That Bacteria Are Essential *(TPD p471)*
+### Proof That Bacteria Are Essential *(TPD4 p507)*
 **Orland (1954), University of Chicago:** germ-free animals (cesarean delivery, sterile isolator, sterile food).
+
 * **22 germ-free rats** on a cariogenic diet: **caries free**.
 * **39 control rats** on the same diet in a conventional environment: **38 developed lesions**.
 
 **Fitzgerald (1968) concluded:**
+
 1. Microorganisms are a **prerequisite** for caries initiation.
 2. A **single type** of organism is capable of inducing caries.
 3. Ability to produce acid is a prerequisite, but **not all acid-producing organisms are cariogenic**.
@@ -630,10 +671,10 @@ Disease is due to interplay of **three primary factors (Keyes and Jordan, 1960)*
             },
             {
                 "title": "3. Demineralization-Remineralization Concept",
-                "content": """* Caries is **not the result of a single acid attack**; it is the outcome of an **imbalance in the demineralization-remineralization cycle** operating continuously in the oral cavity *(TPD Reference, p471)*.
+                "content": """* Caries is **not the result of a single acid attack**; it is the outcome of an **imbalance in the demineralization-remineralization cycle** operating continuously in the oral cavity *(TPD4 Reference, p507)*.
 * Factors are either **caries promoting** (demineralization) or **caries inhibiting** (remineralization). All are present in every mouth in **different proportions**, which sets the direction of the cycle.
 
-### The Caries Evolution *(Fig. 38.13, TPD p472; read from page image)*
+### The Caries Evolution *(Fig. 38.13, TPD4 p507; read from page image)*
 Caries process plotted against time:
 
 **Adhesion -> colonization -> de- and remineralization -> white spot -> enamel lesion -> dentin lesion -> pulpal lesion**
@@ -646,7 +687,7 @@ Caries process plotted against time:
             },
             {
                 "title": "4. Stephan Curve",
-                "content": """### Background *(TPD Reference, p471-472)*
+                "content": """### Background *(TPD4 Reference, p507-508)*
 * 1940s: **Dr Robert Stephan**, US Public Health Service, suggested a continuous change in salivary pH after foods and beverages, especially fermentable carbohydrates.
 * The curve was published by **Stephan and Miller in 1944**: the fall in pH following a glucose rinse.
 
@@ -656,7 +697,7 @@ Caries process plotted against time:
 3. Rinse with **10 mL of 10 percent glucose for 10 seconds**.
 4. pH read at intervals until it returned to the original value.
 
-### Four Landmarks *(p472)*
+### Four Landmarks *(p508)*
 | Landmark | Value | Explanation |
 | :--- | :--- | :--- |
 | **1. Resting plaque pH** | **6 to 7** | Plaque not exposed to fermentable carbohydrate for about **2 hours**; stable for long periods, but antibiotics may alter it |
@@ -664,11 +705,11 @@ Caries process plotted against time:
 | **3. Critical pH** | **About 5.5 for enamel** | See definition below |
 | **4. Recovery** | **30 to 60 minutes** to about **6.3-7.0** | Depends on salivary buffering, whether carbohydrate remains, and diffusion of acids from plaque into saliva or teeth |
 
-> **Critical pH:** "The critical pH is the pH at which saliva no longer remains saturated with calcium and phosphate, thereby permitting the hydroxyapatite in dental enamel to dissolve. It is the highest pH at which there is a net loss of enamel from the teeth, which is generally accepted to be about 5.5 for enamel." *(TPD Reference, p472)*
+> **Critical pH:** "The critical pH is the pH at which saliva no longer remains saturated with calcium and phosphate, thereby permitting the hydroxyapatite in dental enamel to dissolve. It is the highest pH at which there is a net loss of enamel from the teeth, which is generally accepted to be about 5.5 for enamel." *(TPD4 Reference, p508)*
 
 * The **caries-active** group had a **significantly lower** plaque pH than the caries-free group. On the graph (Fig. 38.14) the active group stays **below 5.5 throughout** the hour (about 4.6 at 10 min to 5.3 at 50 min), while sound and inactive groups recover above 6.
 
-### Application in Daily Life *(Fig. 38.15, p472-473)*
+### Application in Daily Life *(Fig. 38.15, p508-509)*
 1. **Flat part** = resting pH.
 2. **First dip** = after breakfast; more fermentable carbohydrate gives a steeper and lower fall.
 3. Below the critical pH, saliva is unsaturated and the balance shifts to **demineralization**; buffering and the washing action of saliva raise the pH, and above critical pH **remineralization** starts.
@@ -678,11 +719,11 @@ Caries process plotted against time:
             },
             {
                 "title": "5. High-Yield Viva Pearls & Rapid Review",
-                "content": """* Keyes = three circles; Newbrun = secondary factors *(TPD p470-471)*.
-* Numbers: **22 / 0**, **39 / 38** in Orland's rats *(TPD p471)*.
-* 10 mL, 10 percent, 10 seconds: the three tens of the Stephan rinse *(TPD p472)*.
-* **Catch question:** salivary or plaque pH? The text says the curve reflects the fall in salivary pH, but the measurement was of **plaque** pH on labial surfaces *(TPD p472)*.
-* **Catch question:** are all acid producers cariogenic? No *(TPD p471)*."""
+                "content": """* Keyes = three circles; Newbrun = secondary factors *(TPD4 p506-507)*.
+* Numbers: **22 / 0**, **39 / 38** in Orland's rats *(TPD4 p507)*.
+* 10 mL, 10 percent, 10 seconds: the three tens of the Stephan rinse *(TPD4 p508)*.
+* **Catch question:** salivary or plaque pH? The text says the curve reflects the fall in salivary pH, but the measurement was of **plaque** pH on labial surfaces *(TPD4 p507-508)*.
+* **Catch question:** are all acid producers cariogenic? No *(TPD4 p507)*."""
             },
             {
                 "title": "6. Must-Draw Diagram: Keyes Circles and Stephan Curve",
@@ -709,20 +750,20 @@ Caries process plotted against time:
         ],
         "must_draw": "Keyes' three overlapping circles with caries at the centre, and the Stephan curve labelled with resting pH, rapid fall, critical pH 5.5 and recovery at 30-60 minutes.",
         "viva_questions": [
-            "Three primary factors of the Keyes model? (Answer: Host, agent and environmental influences [TPD p470].)",
-            "What did Newbrun add? (Answer: Secondary factors influencing the rate of progression, 1982 [TPD p471].)",
-            "Who proved bacteria are necessary for caries? (Answer: Orland, 1954, germ-free rats [TPD p471].)",
-            "Orland's results? (Answer: 22 germ-free rats caries free; 38 of 39 controls had caries [TPD p471].)",
-            "Name Fitzgerald's four conclusions. (Answer: Organisms are a prerequisite; one type can induce caries; acid production is needed but not all acid producers are cariogenic; virulence varies [TPD p471].)",
-            "Who published the Stephan curve and when? (Answer: Stephan and Miller, 1944 [TPD p472].)",
-            "What rinse was used? (Answer: 10 mL of 10 percent glucose for 10 seconds [TPD p472].)",
-            "Resting plaque pH? (Answer: Between 6 and 7, about 2 hours after carbohydrate [TPD p472].)",
-            "Critical pH of enamel? (Answer: About 5.5 [TPD p472].)",
-            "Time to recover? (Answer: 30 to 60 minutes [TPD p472].)",
-            "Why does starch lower pH slowly? (Answer: Large molecules diffuse slowly and must be broken down first [TPD p472].)",
-            "Why is dense plaque worse? (Answer: Buffering saliva and oxygen cannot penetrate it [TPD p472].)",
-            "Why is frequent snacking harmful? (Answer: pH falls again before rising above critical, so remineralization is prevented [TPD p473].)",
-            "Sequence of caries evolution? (Answer: Adhesion, colonization, de- and remineralization, white spot, enamel, dentin and pulpal lesion [TPD p472].)"
+            "Three primary factors of the Keyes model? (Answer: Host, agent and environmental influences [TPD4 p506].)",
+            "What did Newbrun add? (Answer: Secondary factors influencing the rate of progression, 1982 [TPD4 p506].)",
+            "Who proved bacteria are necessary for caries? (Answer: Orland, 1954, germ-free rats [TPD4 p507].)",
+            "Orland's results? (Answer: 22 germ-free rats caries free; 38 of 39 controls had caries [TPD4 p507].)",
+            "Name Fitzgerald's four conclusions. (Answer: Organisms are a prerequisite; one type can induce caries; acid production is needed but not all acid producers are cariogenic; virulence varies [TPD4 p507].)",
+            "Who published the Stephan curve and when? (Answer: Stephan and Miller, 1944 [TPD4 p507].)",
+            "What rinse was used? (Answer: 10 mL of 10 percent glucose for 10 seconds [TPD4 p508].)",
+            "Resting plaque pH? (Answer: Between 6 and 7, about 2 hours after carbohydrate [TPD4 p508].)",
+            "Critical pH of enamel? (Answer: About 5.5 [TPD4 p508].)",
+            "Time to recover? (Answer: 30 to 60 minutes [TPD4 p508].)",
+            "Why does starch lower pH slowly? (Answer: Large molecules diffuse slowly and must be broken down first [TPD4 p508].)",
+            "Why is dense plaque worse? (Answer: Buffering saliva and oxygen cannot penetrate it [TPD4 p508].)",
+            "Why is frequent snacking harmful? (Answer: pH falls again before rising above critical, so remineralization is prevented [TPD4 p509].)",
+            "Sequence of caries evolution? (Answer: Adhesion, colonization, de- and remineralization, white spot, enamel, dentin and pulpal lesion [TPD4 p507].)"
         ]
     },
     # ------------------------------------------------------------------
@@ -735,31 +776,31 @@ Caries process plotted against time:
         "category": "Dental Caries",
         "reading_time": "8 min read",
         "key_points": [
-            "Smooth surface enamel lesion: cone with its base on the enamel surface and apex toward the dentin (TPD Reference, p473).",
-            "Enamel zones from the advancing front: translucent, dark, body, surface (TPD p473).",
-            "Pore volumes: normal 0.1%, translucent 1%, dark 2-4%, body 5% at the periphery to 25% (TPD p473-475).",
-            "Dark zone is the positive zone, due to micropores that stay filled with air (TPD p474).",
-            "Surface zone: 1-10% mineral loss, negative birefringence (TPD p475).",
-            "Dentin zones: decomposed dentin, bacterial invasion, demineralization, dentinal sclerosis, fatty degeneration (TPD p475)."
+            "Smooth surface enamel lesion: cone with its base on the enamel surface and apex toward the dentin (TPD4 Reference, p509).",
+            "Enamel zones from the advancing front: translucent, dark, body, surface (TPD4 p510).",
+            "Pore volumes: normal 0.1%, translucent 1%, dark 2-4%, body 5% at the periphery to 25% (TPD4 p510).",
+            "Dark zone is the positive zone, due to micropores that stay filled with air (TPD4 p510).",
+            "Surface zone: 1-10% mineral loss, negative birefringence (TPD4 p510).",
+            "Dentin zones: decomposed dentin, bacterial invasion, demineralization, dentinal sclerosis, fatty degeneration (TPD4 p511)."
         ],
-        "clinical_pearl": "A radiographically detectable initial enamel lesion already shows the process penetrating to the underlying dentin, though bacteria have not yet invaded it (TPD p473).",
+        "clinical_pearl": "A radiographically detectable initial enamel lesion already shows the process penetrating to the underlying dentin, though bacteria have not yet invaded it (TPD4 p509).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Histopathology of enamel and dentinal caries. (*TPD questionnaire, p488*)
+* **Long Essay (15 Marks):** Histopathology of enamel and dentinal caries. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Zones of enamel caries; (b) Zones of dentinal caries.
 * **Brief Answers (2 Marks each):** (1) Translucent zone; (2) Dark zone; (3) Surface zone; (4) Liquefaction foci; (5) Dentinal sclerosis.
 
-**Why learn it?** Histopathology helps in detecting and diagnosing the lesion; the **shape of the lesion** is fundamental to the **design of cavity preparations** *(TPD Reference, p473)*."""
+**Why learn it?** Histopathology helps in detecting and diagnosing the lesion; the **shape of the lesion** is fundamental to the **design of cavity preparations** *(TPD4 Reference, p509)*."""
             },
             {
                 "title": "2. Enamel Caries: Shape and Zones",
-                "content": """### Shape *(TPD Reference, p473)*
+                "content": """### Shape *(TPD4 Reference, p509)*
 * Smooth surface lesion is **conical**: broad **base on the enamel** surface, **apex toward the dentin**.
 * At the enamel-dentin junction it **spreads laterally**, undermining normal enamel.
 
-### Four Zones, from the Advancing Front *(p473-475)*
+### Four Zones, from the Advancing Front *(p510)*
 | Zone | Position | Pore volume or mineral loss | Key features |
 | :--- | :--- | :--- | :--- |
 | **1. Translucent** | Advancing front | About **1%** (normal **0.1%**) | First discernible breakdown; **not a consistent feature**, seen only in longitudinal ground sections; pores at junction sites such as prism boundaries; preferential loss of **acid-labile carbonate and magnesium** with calcium and phosphate; no evidence that organic material is removed |
@@ -767,11 +808,21 @@ Caries process plotted against time:
 | **3. Body** | Deep to the surface layer | Minimum **5% at the periphery**; **25%** even in a small subclinical lesion | Markedly **radiolucent**; enhanced **striae of Retzius** and cross-striations; positively birefringent, i.e. significant mineral loss |
 | **4. Surface** | Outermost | Mineral loss about **1-10%** | Apparently **intact** enamel over subsurface demineralization; zone of **negative birefringence** superficial to the positively birefringent body |
 
-[NOTE: the thickness of the surface zone is printed as "20 to 100 mm"; micrometres are almost certainly meant (TPD p475).]"""
+### Birefringence, X-ray Appearance and Mineral Loss *(TPD4 Reference, p511)*
+| Zone | Birefringence | X-ray | Mineral loss (%) |
+| :--- | :--- | :--- | :--- |
+| **Translucent** | Negative | Opaque | **1.2** |
+| **Dark** | Positive | Opaque | **6** |
+| **Body of lesion** | Positive | Lucent | **24** |
+| **Surface layer** | Negative | Opaque | **10** |
+
+[NOTE: this table gives mineral loss; the zone table above it gives pore volume. The text puts surface zone loss at 1-10%, the table at 10%.]
+
+[NOTE: the thickness of the surface zone is printed as "20 to 100 mm"; micrometres are almost certainly meant (TPD4 p510).]"""
             },
             {
                 "title": "3. Dentinal Caries: Five Zones",
-                "content": """From the lesion **inward to normal dentin** *(TPD Reference, p475)*:
+                "content": """From the lesion **inward to normal dentin** *(TPD4 Reference, p510-511)*:
 
 | Zone | Features |
 | :--- | :--- |
@@ -789,11 +840,12 @@ Caries process plotted against time:
             },
             {
                 "title": "4. High-Yield Viva Pearls & Rapid Review",
-                "content": """* Pore volume ladder: **0.1, 1, 2-4, 5-25 percent** *(TPD p473-475)*.
-* Positive birefringence: **dark zone and body**; negative: **surface zone** (and normal enamel) *(TPD p474-475)*.
-* Order in dentin: "**D**ecomposed, **B**acteria, **D**emineralized, **S**clerosed, **F**atty" *(TPD p475)*.
-* **Catch question:** which enamel zone may be absent? Translucent *(TPD p473)*.
-* **Catch question:** is translucent zone of dentin the same as that of enamel? No: in dentin it is **sclerosis** (zone 4), in enamel the first breakdown *(TPD p473-475)*."""
+                "content": """* Pore volume ladder: **0.1, 1, 2-4, 5-25 percent** *(TPD4 p510)*.
+* Positive birefringence: **dark zone and body**; negative: **surface zone** (and normal enamel) *(TPD4 p510)*.
+* Mineral loss ladder: translucent **1.2**, dark **6**, surface **10**, body **24** percent; only the body is radiolucent *(TPD4 p511)*.
+* Order in dentin: "**D**ecomposed, **B**acteria, **D**emineralized, **S**clerosed, **F**atty" *(TPD4 p511)*.
+* **Catch question:** which enamel zone may be absent? Translucent *(TPD4 p510)*.
+* **Catch question:** is translucent zone of dentin the same as that of enamel? No: in dentin it is **sclerosis** (zone 4), in enamel the first breakdown *(TPD4 p510-511)*."""
             },
             {
                 "title": "5. Must-Draw Diagram: Zones of Enamel and Dentin Caries",
@@ -805,7 +857,7 @@ Caries process plotted against time:
                 "title": "Translucent versus Dark versus Body versus Surface Zone",
                 "headers": ["Zone", "Pore volume", "Birefringence", "Hallmark"],
                 "rows": [
-                    ["Translucent", "1%", "Not stated", "Advancing front, inconsistent"],
+                    ["Translucent", "1%", "Negative", "Advancing front, inconsistent"],
                     ["Dark", "2-4%", "Positive", "Air-filled micropores"],
                     ["Body", "5-25%", "Positive", "Striae of Retzius enhanced, radiolucent"],
                     ["Surface", "1-10% mineral loss", "Negative", "Apparently intact"]
@@ -814,20 +866,22 @@ Caries process plotted against time:
         ],
         "must_draw": "Enamel cone with translucent, dark, body and surface zones and pore volumes, and dentin with decomposed, bacterial invasion, demineralization, sclerosis and fatty degeneration zones.",
         "viva_questions": [
-            "Shape of a smooth surface enamel lesion? (Answer: Cone, base on the enamel surface and apex toward the dentin [TPD p473].)",
-            "Name the four zones of enamel caries. (Answer: Translucent, dark, body, surface [TPD p473].)",
-            "Which zone is the advancing front? (Answer: Translucent zone [TPD p473].)",
-            "Pore volume of the translucent zone? (Answer: About 1 percent against 0.1 percent in normal enamel [TPD p473-474].)",
-            "Which ions go first? (Answer: Acid-labile carbonate and magnesium, with calcium and phosphate [TPD p474].)",
-            "Why is the dark zone dark? (Answer: Its micropores remain filled with air, a molecular sieving effect [TPD p474].)",
-            "What is the positive zone? (Answer: The dark zone, whose birefringence reverses to positive [TPD p474].)",
-            "Pore volume of the body? (Answer: Minimum 5 percent at the periphery, 25 percent even in a small subclinical lesion [TPD p475].)",
-            "Mineral loss in the surface zone? (Answer: About 1 to 10 percent [TPD p475].)",
-            "Name the five zones of dentinal caries. (Answer: Decomposed dentin, bacterial invasion, demineralization, dentinal sclerosis, fatty degeneration [TPD p475].)",
-            "What are liquefaction foci? (Answer: Ballooned dilations of dentinal tubules in the zone of bacterial invasion [TPD p475].)",
-            "Purpose of dentinal sclerosis? (Answer: Presumably to block the advancing lesion [TPD p475].)",
-            "When are the dentin zones discrete? (Answer: Only in slowly advancing lesions [TPD p475].)",
-            "Along which lines may dentin clefts run? (Answer: At right angles to the tubules or along contour lines of Owen [TPD p475].)"
+            "Shape of a smooth surface enamel lesion? (Answer: Cone, base on the enamel surface and apex toward the dentin [TPD4 p509].)",
+            "Name the four zones of enamel caries. (Answer: Translucent, dark, body, surface [TPD4 p510].)",
+            "Which zone is the advancing front? (Answer: Translucent zone [TPD4 p510].)",
+            "Pore volume of the translucent zone? (Answer: About 1 percent against 0.1 percent in normal enamel [TPD4 p510].)",
+            "Which ions go first? (Answer: Acid-labile carbonate and magnesium, with calcium and phosphate [TPD4 p510].)",
+            "Why is the dark zone dark? (Answer: Its micropores remain filled with air, a molecular sieving effect [TPD4 p510].)",
+            "What is the positive zone? (Answer: The dark zone, whose birefringence reverses to positive [TPD4 p510].)",
+            "Pore volume of the body? (Answer: Minimum 5 percent at the periphery, 25 percent even in a small subclinical lesion [TPD4 p510].)",
+            "Mineral loss in the surface zone? (Answer: About 1 to 10 percent [TPD4 p510].)",
+            "Mineral loss in the four enamel zones? (Answer: Translucent 1.2, dark 6, body 24, surface 10 percent [TPD4 p511].)",
+            "Which enamel zone is radiolucent? (Answer: The body of the lesion; the others are opaque on X-ray [TPD4 p511].)",
+            "Name the five zones of dentinal caries. (Answer: Decomposed dentin, bacterial invasion, demineralization, dentinal sclerosis, fatty degeneration [TPD4 p511].)",
+            "What are liquefaction foci? (Answer: Ballooned dilations of dentinal tubules in the zone of bacterial invasion [TPD4 p511].)",
+            "Purpose of dentinal sclerosis? (Answer: Presumably to block the advancing lesion [TPD4 p511].)",
+            "When are the dentin zones discrete? (Answer: Only in slowly advancing lesions [TPD4 p511].)",
+            "Along which lines may dentin clefts run? (Answer: At right angles to the tubules or along contour lines of Owen [TPD4 p511].)"
         ]
     },
     # ------------------------------------------------------------------
@@ -840,40 +894,40 @@ Caries process plotted against time:
         "category": "Dental Caries",
         "reading_time": "7 min read",
         "key_points": [
-            "Average unstimulated flow about 0.3 mL/min; clearance is faster than bacterial generation time (TPD Reference, p475).",
-            "Fluoride in ductal saliva 0.01-0.03 ppm, independent of flow; 3-10 mg daily raises it (TPD p475).",
-            "Antibacterial: lysozyme, lactoperoxidase, lactoferrin, IgA (TPD p476).",
-            "Statherin: molecular weight 5,380, 43 amino acids; keeps saliva supersaturated without precipitation (TPD p476).",
-            "Proline-rich proteins: 25-40% proline (TPD p476).",
-            "Bicarbonate is the most powerful of three buffer systems (TPD p477)."
+            "Average unstimulated flow about 0.3 mL/min; clearance is faster than bacterial generation time (TPD4 Reference, p511).",
+            "Fluoride in ductal saliva 0.01-0.03 ppm, independent of flow; 3-10 mg daily raises it (TPD4 p511).",
+            "Antibacterial: lysozyme, lactoperoxidase, lactoferrin, IgA (TPD4 p511).",
+            "Statherin: molecular weight 5,380, 43 amino acids; keeps saliva supersaturated without precipitation (TPD4 p512).",
+            "Proline-rich proteins: 25-40% proline (TPD4 p512).",
+            "Bicarbonate is the most powerful of three buffer systems (TPD4 p512)."
         ],
-        "clinical_pearl": "Radiation or any cause of reduced salivary flow can produce a rampant form of caries: loss of saliva removes clearance, buffering, minerals and antibacterial factors all at once (TOP p187; TPD p475-477).",
+        "clinical_pearl": "Radiation or any cause of reduced salivary flow can produce a rampant form of caries: loss of saliva removes clearance, buffering, minerals and antibacterial factors all at once (TOP p187; TPD4 p511-512).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay or Short Note:** Role of saliva in dental caries. (*TPD questionnaire, p488*)
+* **Long Essay or Short Note:** Role of saliva in dental caries. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Salivary antibacterial substances; (b) Buffering capacity of saliva.
 * **Brief Answers (2 Marks each):** (1) Statherin; (2) Lactoferrin; (3) Lactoperoxidase system; (4) Unstimulated salivary flow rate; (5) Salivary agglutinins."""
             },
             {
                 "title": "2. Clearance, Ions and Digestive Proteins",
-                "content": """### Clearance from the Oral Cavity *(TPD Reference, p475)*
+                "content": """### Clearance from the Oral Cavity *(TPD4 Reference, p511)*
 * One of the most important functions: removal of **bacteria and food debris**, swallowed into the stomach.
 * Average **unstimulated flow about 0.3 mL/min**; half-life of inert material is only a few minutes, **much less than the mean generation time** of oral microorganisms.
 
-### Inorganic Constituents *(p475-476)*
-* **Sodium, chloride, bicarbonate, potassium, fluoride.**
+### Inorganic Constituents *(p511)*
+* **Sodium, chloride, bicarbonate, potassium, fluoride, calcium, magnesium, phosphorus, glucose, ammonia, iodine**, etc.
 * **Fluoride:** ductal saliva **0.01 to 0.03 ppm**; largely **independent of flow rate**, determined by the amount ingested; **3.0 to 10.0 mg daily** significantly increases it in the major gland secretions.
 * **Calcium and phosphate** help in **remineralization**.
 
-### Digestive Proteins *(p476)*
-* **Amylase** increases the rate of dissolution and removal of **starch-containing food debris** on teeth and mucosa.
-* Small amounts of acid phosphatase, ribonuclease, esterase and aminopeptidase."""
+### Digestive Proteins *(p511)*
+* **Alpha-amylase** increases the rate of dissolution and removal of **starch-containing food debris** on teeth and mucosa.
+* Small amounts of acid phosphatase, ribonuclease, esterase, aminopeptidase and glucoronidase (as printed)."""
             },
             {
                 "title": "3. Antibacterial and Protective Proteins",
-                "content": """### Antibacterial Substances *(TPD Reference, p476)*
+                "content": """### Antibacterial Substances *(TPD4 Reference, p511)*
 Their role in oral ecology is largely unknown; possibly they prevent establishment of more pathogenic **transient invaders**.
 
 | Factor | What it is | Why it matters |
@@ -883,11 +937,11 @@ Their role in oral ecology is largely unknown; possibly they prevent establishme
 | **Lactoferrin** | Strong **iron-binding** protein | Removes iron, an essential nutrient; antagonistic to **S. mutans** |
 | **Immunoglobulin A** | Salivary antibody | See the caries vaccine topic |
 
-### Proteins with Protective Functions *(p476)*
+### Proteins with Protective Functions *(p512)*
 * **Glycoproteins:** covalent complexes of protein and carbohydrate; classified by the linkage of the carbohydrate side chain; the most important protective ones are the **mucinous type**.
-* **Salivary agglutinins (Gibbons 1970):** glycoproteins aggregate oral microorganisms. Two outcomes: **rapid removal** on swallowing, or, if the agglutinated organisms are more adherent, **promotion of colonization**.
+* **Salivary agglutinins (Gibbons and Spinell, 1970):** glycoproteins aggregate oral microorganisms. Two outcomes: **rapid removal** on swallowing, or, if the agglutinated organisms are more adherent, **promotion of colonization**.
 
-### Proteins That Inhibit Hydroxyapatite Formation *(p476-477)*
+### Proteins That Inhibit Hydroxyapatite Formation *(p512)*
 | Protein | What it is | Why it matters |
 | :--- | :--- | :--- |
 | **Statherin** | Polypeptide, molecular weight **5,380**, **43 amino acids** | Prevents precipitation of calcium phosphate, so saliva can be **supersaturated** with hydroxyapatite and **remineralize early lesions** |
@@ -895,16 +949,16 @@ Their role in oral ecology is largely unknown; possibly they prevent establishme
             },
             {
                 "title": "4. Buffering Capacity",
-                "content": """* Saliva has **three buffering systems**; **bicarbonate is the most powerful** *(TPD Reference, p477)*.
+                "content": """* Saliva has **three buffering systems**; **bicarbonate is the most powerful** *(TPD4 Reference, p512)*.
 * Bicarbonate **diffuses into plaque** and neutralizes the acid formed by microorganisms: a very important property affecting the caries process.
-* Rapidly flowing saliva is **more alkaline** than resting saliva and more supersaturated with calcium and phosphate, hence more caries inhibitory *(TPD p477)*."""
+* Rapidly flowing saliva is **more alkaline** than resting saliva and more supersaturated with calcium and phosphate, hence more caries inhibitory *(TPD4 p512)*."""
             },
             {
                 "title": "5. High-Yield Viva Pearls & Rapid Review",
-                "content": """* 0.3 mL/min; 0.01-0.03 ppm; 5,380 and 43; 25-40 percent: the four sets of numbers *(TPD p475-476)*.
-* **Lactoferrin** starves, **lysozyme** lyses, **lactoperoxidase** oxidizes *(TPD p476)*.
-* **Catch question:** can agglutinins harm? Yes, if the clumps are more adherent *(TPD p476)*.
-* **Catch question:** does salivary fluoride change with flow rate? Largely not *(TPD p475)*."""
+                "content": """* 0.3 mL/min; 0.01-0.03 ppm; 5,380 and 43; 25-40 percent: the four sets of numbers *(TPD4 p511-512)*.
+* **Lactoferrin** starves, **lysozyme** lyses, **lactoperoxidase** oxidizes *(TPD4 p511)*.
+* **Catch question:** can agglutinins harm? Yes, if the clumps are more adherent *(TPD4 p512)*.
+* **Catch question:** does salivary fluoride change with flow rate? Largely not *(TPD4 p511)*."""
             },
             {
                 "title": "6. Must-Draw Diagram: Protective Functions of Saliva",
@@ -924,19 +978,19 @@ Their role in oral ecology is largely unknown; possibly they prevent establishme
         ],
         "must_draw": "Salivary drop with six protective functions: clearance, minerals and fluoride, antibacterial factors, agglutinins, statherin and proline-rich proteins, bicarbonate buffering.",
         "viva_questions": [
-            "Average unstimulated salivary flow rate? (Answer: About 0.3 mL/min [TPD p475].)",
-            "Fluoride level in ductal saliva? (Answer: 0.01 to 0.03 ppm [TPD p475].)",
-            "How much daily fluoride raises salivary fluoride? (Answer: 3.0 to 10.0 mg [TPD p475].)",
-            "Name four antibacterial factors of saliva. (Answer: Lysozyme, lactoperoxidase, lactoferrin, immunoglobulin A [TPD p476].)",
-            "How does lactoperoxidase work? (Answer: Oxidizes thiocyanate in the presence of hydrogen peroxide [TPD p476].)",
-            "How does lactoferrin act? (Answer: Binds iron, an essential bacterial nutrient [TPD p476].)",
-            "Which protective glycoproteins are most important? (Answer: The mucinous type [TPD p476].)",
-            "Who showed salivary agglutination of bacteria? (Answer: Gibbons, 1970 [TPD p476].)",
-            "Structure of statherin? (Answer: Polypeptide of molecular weight 5,380 with 43 amino acids [TPD p476].)",
-            "Advantage of statherin? (Answer: Saliva stays supersaturated without spontaneous precipitation, aiding remineralization [TPD p476].)",
-            "Proline content of proline-rich proteins? (Answer: About 25 to 40 percent [TPD p476].)",
-            "Most powerful salivary buffer? (Answer: Bicarbonate [TPD p477].)",
-            "Role of amylase in caries? (Answer: Helps dissolve and remove starch debris around teeth [TPD p476].)"
+            "Average unstimulated salivary flow rate? (Answer: About 0.3 mL/min [TPD4 p511].)",
+            "Fluoride level in ductal saliva? (Answer: 0.01 to 0.03 ppm [TPD4 p511].)",
+            "How much daily fluoride raises salivary fluoride? (Answer: 3.0 to 10.0 mg [TPD4 p511].)",
+            "Name four antibacterial factors of saliva. (Answer: Lysozyme, lactoperoxidase, lactoferrin, immunoglobulin A [TPD4 p511].)",
+            "How does lactoperoxidase work? (Answer: Oxidizes thiocyanate in the presence of hydrogen peroxide [TPD4 p511].)",
+            "How does lactoferrin act? (Answer: Binds iron, an essential bacterial nutrient [TPD4 p511].)",
+            "Which protective glycoproteins are most important? (Answer: The mucinous type [TPD4 p512].)",
+            "Who showed salivary agglutination of bacteria? (Answer: Gibbons and Spinell, 1970 [TPD4 p512].)",
+            "Structure of statherin? (Answer: Polypeptide of molecular weight 5,380 with 43 amino acids [TPD4 p512].)",
+            "Advantage of statherin? (Answer: Saliva stays supersaturated without spontaneous precipitation, aiding remineralization [TPD4 p512].)",
+            "Proline content of proline-rich proteins? (Answer: About 25 to 40 percent [TPD4 p512].)",
+            "Most powerful salivary buffer? (Answer: Bicarbonate [TPD4 p512].)",
+            "Role of amylase in caries? (Answer: Helps dissolve and remove starch debris around teeth [TPD4 p511].)"
         ]
     },
     # ------------------------------------------------------------------
@@ -949,27 +1003,27 @@ Their role in oral ecology is largely unknown; possibly they prevent establishme
         "category": "Dental Caries",
         "reading_time": "10 min read",
         "key_points": [
-            "Sucrose is the most common dietary sugar and the most cariogenic; starch is not highly cariogenic (TPD Reference, p477).",
-            "Hopewood House 1942, Australia: DMF 1.6 versus 10.7; 53% versus 0.4% caries free at 13 years (TPD p478).",
-            "Vipeholm 1939, Lund, Sweden: 436 patients, control and 6 experimental groups; between-meal sticky sugar is worst (TPD p478-479).",
-            "Turku, Finland, Scheinin and Makinen 1975: 125 subjects; xylitol almost no caries (TPD p479).",
-            "Experimental caries: von der Fehr 1970 and Edgar 1978; nine daily rinses of 50% sucrose; white spots in 3 weeks (TPD p479).",
-            "Hereditary fructose intolerance: Froesch 1959, autosomal recessive, fructose-1-phosphate aldolase deficiency, low caries (TPD p479)."
+            "Sucrose is the most common dietary sugar and the most cariogenic; starch is not highly cariogenic (TPD4 Reference, p512).",
+            "Hopewood House 1942, Australia: DMF 1.6 versus 10.7; 53% versus 0.4% caries free at 13 years (TPD4 p513).",
+            "Vipeholm 1939, Lund, Sweden: 436 patients, control and 6 experimental groups; between-meal sticky sugar is worst (TPD4 p513-514).",
+            "Turku, Finland, Scheinin and Makinen 1975: 125 subjects; xylitol almost no caries (TPD4 p514).",
+            "Experimental caries: von der Fehr 1970 and Edgar 1978; nine daily rinses of 50% sucrose; white spots in 3 weeks (TPD4 p514).",
+            "Hereditary fructose intolerance: Froesch 1959, autosomal recessive, fructose-1-phosphate aldolase deficiency, low caries (TPD4 p514)."
         ],
-        "clinical_pearl": "Form and timing beat quantity: the Vipeholm study found the risk greatest when sugar is retained on the teeth and eaten between meals (TPD p479).",
+        "clinical_pearl": "Form and timing beat quantity: the Vipeholm study found the risk greatest when sugar is retained on the teeth and eaten between meals (TPD4 p514).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay (15 Marks):** Explain the relation of diet and dental caries. (*TPD questionnaire, p488*)
+* **Long Essay (15 Marks):** Explain the relation of diet and dental caries. (*TPD4 questionnaire, p523*)
 * **Short Notes (5 Marks each):** (a) Vipeholm study; (b) Hopewood House study; (c) Turku sugar study.
 * **Brief Answers (2 Marks each):** (1) Hereditary fructose intolerance; (2) Experimental caries in man; (3) Why is sucrose called cariogenic; (4) Role of fats in caries; (5) Vitamin deficiencies and teeth."""
             },
             {
                 "title": "2. Dietary Constituents",
-                "content": """**Two-fold effect of food:** nutrition acts **systemically**, diet acts **locally**. Microorganisms cannot cause caries without a suitable substrate. Occurrence depends on **pre-eruptive** (blood, saliva) and **post-eruptive** factors (maturation, mineralization, chelation, plaque, bacteria) *(TPD Reference, p477)*.
+                "content": """**Two-fold effect of food:** nutrition acts **systemically**, diet acts **locally**. Microorganisms cannot cause caries without a suitable substrate. Occurrence depends on **pre-eruptive** (blood, saliva) and **post-eruptive** factors (maturation, mineralization, chelation, plaque, bacteria) *(TPD4 Reference, p512)*.
 
-| Constituent | Effect *(TPD p477-478)* |
+| Constituent | Effect *(TPD4 p512-513)* |
 | :--- | :--- |
 | **Polysaccharides and sugars** | Starch, sucrose, fructose and glucose form most of the food. Starch is **not highly cariogenic**, at least in some circumstances. Excessive and **frequent** use of highly fermentable mono- and disaccharides correlates with high caries. Glucose, fructose, lactose, mannose are cariogenic in animals but minor constituents (dried fruits, honey, milk). **Sucrose is the most common and most cariogenic** |
 | **Physical properties** | Texture: **mechanical** (hardness, cohesiveness, viscosity), **geometric** (particle size and shape), **others** (moisture, fat). They affect retention, clearance, solubility and oral hygiene: **sticky food** gives more chance of caries |
@@ -981,9 +1035,9 @@ Their role in oral ecology is largely unknown; possibly they prevent establishme
             },
             {
                 "title": "3. Hopewood House and Vipeholm Studies",
-                "content": """The single most important determinant of cariogenicity is the **availability of a suitable local substrate** *(TPD Reference, p478)*.
+                "content": """The single most important determinant of cariogenicity is the **availability of a suitable local substrate** *(TPD4 Reference, p513)*.
 
-### Hopewood House Study *(p478)*
+### Hopewood House Study *(p513)*
 * **1942**, NSW, **Australia**: a wealthy businessman turned a country mansion into a home for young children raised on a **natural diet without refined carbohydrates**.
 * Vegetarian, 'spartan': porridge, biscuits, wheat gram, fresh and dried fruit, vegetables, butter, cheese, eggs, milk, fruit juices; vitamin concentrates, occasional nuts, honey. Uncooked as far as possible. **Notable absence of sugar.**
 * Water and food **fluoride insignificant**, no tea; meals very regular.
@@ -996,7 +1050,7 @@ Their role in oral ecology is largely unknown; possibly they prevent establishme
 * Oral hygiene was **poor**, calculus uncommon, gingivitis in about **75%**.
 * **Shows:** a spartan diet can reduce caries to insignificant levels **without fluoride and with poor oral hygiene**.
 
-### Vipeholm Study *(p478-479)*
+### Vipeholm Study *(p513-514)*
 * **1939** request of the Swedish Government to the Royal Medical Board; Vipeholm Hospital, **Lund**, an institution for mentally disabled individuals.
 * Questions: does more carbohydrate (mostly sugar) increase caries, and does less decrease it?
 * **436 patients**: control and **6 experimental groups**. All first had 1 year of a diet low in sugar with none between meals.
@@ -1012,6 +1066,7 @@ Their role in oral ecology is largely unknown; possibly they prevent establishme
 | **24-toffee** | 24 toffees **between meals** |
 
 **Conclusions**
+
 1. Risk is **great** if sugar is consumed in a form with a strong tendency to be **retained** on the teeth.
 2. Risk is **greatest** if sugar is consumed **between meals**.
 3. The increase in caries activity **disappears on withdrawal** of such foods.
@@ -1020,7 +1075,7 @@ Their role in oral ecology is largely unknown; possibly they prevent establishme
             },
             {
                 "title": "4. Turku Study, Experimental Caries and Fructose Intolerance",
-                "content": """### Turku Study *(TPD Reference, p479)*
+                "content": """### Turku Study *(TPD4 Reference, p514)*
 * **Turku, Finland; Scheinin and Makinen, 1975.** Aim: compare cariogenicity of **sucrose, fructose and xylitol**.
 * **125 subjects**, three groups by **their own preference**.
 
@@ -1029,12 +1084,12 @@ Their role in oral ecology is largely unknown; possibly they prevent establishme
 | Year 1 | Equal to fructose | Equal to sucrose | Almost no caries |
 | Year 2 | **Continued to increase** | Unchanged | Some early white spots **remineralized** until they could not be scored |
 
-### Experimental Production of Caries in Man *(p479)*
+### Experimental Production of Caries in Man *(p514)*
 * **Denmark, von der Fehr 1970** (printed Vonder Fehr); **Britain, Edgar 1978**.
 * **9 daily rinses with 10 mL of 50 percent sucrose** and no active oral hygiene: **white spots in 3 weeks**.
 * Oral hygiene restarted with a daily **0.2 percent NaF** rinse: white spots **remineralized**, index scores returned to control values.
 
-### Hereditary Fructose Intolerance *(p479)*
+### Hereditary Fructose Intolerance *(p514)*
 * **Froesch (1959):** inborn error, **autosomal recessive**.
 * Deficiency of hepatic **fructose-1-phosphate aldolase**: fructose-1-phosphate accumulates in cells and inhibits fructose phosphorylation.
 * Pallor, nausea, vomiting, coma and convulsion after fruit containing fructose or cane sugar.
@@ -1042,10 +1097,10 @@ Their role in oral ecology is largely unknown; possibly they prevent establishme
             },
             {
                 "title": "5. High-Yield Viva Pearls & Rapid Review",
-                "content": """* Hopewood = **no sugar**; Vipeholm = **form and frequency**; Turku = **xylitol** *(TPD p478-479)*.
-* 1.6 versus 10.7; 53 versus 0.4 percent *(TPD p478)*.
-* **Catch question:** did Hopewood children have good oral hygiene? No, poor, with gingivitis in 75 percent *(TPD p478)*.
-* **Catch question:** did stopping sugar stop all caries at Vipeholm? No, lesions may continue to appear *(TPD p479)*."""
+                "content": """* Hopewood = **no sugar**; Vipeholm = **form and frequency**; Turku = **xylitol** *(TPD4 p513-514)*.
+* 1.6 versus 10.7; 53 versus 0.4 percent *(TPD4 p513)*.
+* **Catch question:** did Hopewood children have good oral hygiene? No, poor, with gingivitis in 75 percent *(TPD4 p513)*.
+* **Catch question:** did stopping sugar stop all caries at Vipeholm? No, lesions may continue to appear *(TPD4 p514)*."""
             },
             {
                 "title": "6. Must-Draw Diagram: Landmark Diet Studies",
@@ -1067,21 +1122,21 @@ Their role in oral ecology is largely unknown; possibly they prevent establishme
         ],
         "must_draw": "Three-column panel of the Hopewood House, Vipeholm and Turku studies with place, year, design and result, plus experimental caries and hereditary fructose intolerance.",
         "viva_questions": [
-            "Most cariogenic sugar? (Answer: Sucrose [TPD p477].)",
-            "Is starch highly cariogenic? (Answer: No, at least in some circumstances [TPD p477].)",
-            "How may fats protect? (Answer: By a fatty film in proximal areas [TPD p478].)",
-            "Effect of vitamin D deficiency on teeth? (Answer: Calcium and phosphate derangement and hypoplasia [TPD p478].)",
-            "Where and when was the Hopewood House study? (Answer: NSW, Australia, 1942 [TPD p478].)",
-            "DMF at 13 years in Hopewood and NSW children? (Answer: 1.6 and 10.7 [TPD p478].)",
-            "Percent caries free at Hopewood? (Answer: 53 percent against 0.4 percent [TPD p478].)",
-            "How many patients were in the Vipeholm study? (Answer: 436, in control and 6 experimental groups [TPD p478].)",
-            "Main conclusion of Vipeholm? (Answer: Risk is greatest when retentive sugar is eaten between meals [TPD p479].)",
-            "How many caramels did the caramel group get? (Answer: 22 daily in 2 portions between meals [TPD p478].)",
-            "Who did the Turku study? (Answer: Scheinin and Makinen, 1975 [TPD p479].)",
-            "Turku result for xylitol? (Answer: Almost no caries, and some white spots remineralized [TPD p479].)",
-            "How was experimental caries produced? (Answer: 9 daily rinses with 10 mL of 50 percent sucrose without oral hygiene, white spots in 3 weeks [TPD p479].)",
-            "Enzyme deficient in hereditary fructose intolerance? (Answer: Hepatic fructose-1-phosphate aldolase [TPD p479].)",
-            "Inheritance of HFI? (Answer: Autosomal recessive, Froesch 1959 [TPD p479].)"
+            "Most cariogenic sugar? (Answer: Sucrose [TPD4 p512].)",
+            "Is starch highly cariogenic? (Answer: No, at least in some circumstances [TPD4 p512].)",
+            "How may fats protect? (Answer: By a fatty film in proximal areas [TPD4 p513].)",
+            "Effect of vitamin D deficiency on teeth? (Answer: Calcium and phosphate derangement and hypoplasia [TPD4 p513].)",
+            "Where and when was the Hopewood House study? (Answer: NSW, Australia, 1942 [TPD4 p513].)",
+            "DMF at 13 years in Hopewood and NSW children? (Answer: 1.6 and 10.7 [TPD4 p513].)",
+            "Percent caries free at Hopewood? (Answer: 53 percent against 0.4 percent [TPD4 p513].)",
+            "How many patients were in the Vipeholm study? (Answer: 436, in control and 6 experimental groups [TPD4 p513].)",
+            "Main conclusion of Vipeholm? (Answer: Risk is greatest when retentive sugar is eaten between meals [TPD4 p514].)",
+            "How many caramels did the caramel group get? (Answer: 22 daily in 2 portions between meals [TPD4 p513].)",
+            "Who did the Turku study? (Answer: Scheinin and Makinen, 1975 [TPD4 p514].)",
+            "Turku result for xylitol? (Answer: Almost no caries, and some white spots remineralized [TPD4 p514].)",
+            "How was experimental caries produced? (Answer: 9 daily rinses with 10 mL of 50 percent sucrose without oral hygiene, white spots in 3 weeks [TPD4 p514].)",
+            "Enzyme deficient in hereditary fructose intolerance? (Answer: Hepatic fructose-1-phosphate aldolase [TPD4 p514].)",
+            "Inheritance of HFI? (Answer: Autosomal recessive, Froesch 1959 [TPD4 p514].)"
         ]
     },
     # ------------------------------------------------------------------
@@ -1094,26 +1149,26 @@ Their role in oral ecology is largely unknown; possibly they prevent establishme
         "category": "Dental Caries",
         "reading_time": "7 min read",
         "key_points": [
-            "Sucrose consumption in developed countries: 40 to 60 kg/person/year (TPD Reference, p479).",
-            "No marketed agent has all the ideal properties (TPD p479).",
-            "Aspartame: dipeptide methyl ester, 1965, about 200 times sweeter, approved 1981 (TPD p479).",
-            "Saccharin: oldest, 200-500 times sweeter, bitter after-taste, bladder carcinogen concern 1970 (TPD p480).",
-            "Sorbitol: half as sweet, diarrhea in large quantities; xylitol: as sweet as sucrose, bactericidal (TPD p480).",
-            "Stevia: 100-300 times; neotame: 6000-9000 times sweeter (TPD p480-481)."
+            "Sucrose consumption in developed countries: 40 to 60 kg/person/year (TPD4 Reference, p514).",
+            "No marketed agent has all the ideal properties (TPD4 p514).",
+            "Aspartame: dipeptide methyl ester, 1965, about 200 times sweeter, approved 1981 (TPD4 p514).",
+            "Saccharin: oldest, 200-500 times sweeter, bitter after-taste, bladder carcinogen concern 1970 (TPD4 p515).",
+            "Sorbitol: half as sweet, diarrhea in large quantities; xylitol: as sweet as sucrose, bactericidal (TPD4 p515).",
+            "Stevia: 100-300 times; neotame: 6000-9000 times sweeter (TPD4 p515-516)."
         ],
-        "clinical_pearl": "Xylitol is the one to name for a pregnant or nursing mother: it is credited with reducing transmission of cariogenic bacteria from mother to infant (TPD p480).",
+        "clinical_pearl": "Xylitol is the one to name for a pregnant or nursing mother: it is credited with reducing transmission of cariogenic bacteria from mother to infant (TPD4 p515).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Ideal Requirements",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Short Note (5 Marks):** Food sugar substitutes. (*TPD questionnaire, p488*)
+* **Short Note (5 Marks):** Food sugar substitutes. (*TPD4 questionnaire, p523*)
 * **Short Note (5 Marks):** Xylitol.
 * **Brief Answers (2 Marks each):** (1) Ideal requirements of a sugar substitute; (2) Aspartame; (3) Saccharin; (4) Stevia; (5) Sorbitol versus xylitol.
 
 ### Need
-Sucrose is the most common sugar added to food, **40 to 60 kg/person/year** in developed countries *(TPD Reference, p479)*.
+Sucrose is the most common sugar added to food, **40 to 60 kg/person/year** in developed countries *(TPD4 Reference, p514)*.
 
-### Ideal Agent *(p479)*
+### Ideal Agent *(p514)*
 1. Provides sweetness with **no unpleasant after-taste**.
 2. **Little or no calories**.
 3. **Not carcinogenic or mutagenic**.
@@ -1124,7 +1179,7 @@ None of the marketed agents possesses all of these."""
             },
             {
                 "title": "2. The Eight Agents",
-                "content": """The book introduces these as agents approved by the FDA, but its own text says stevia is approved only as a dietary supplement and neotame was **not yet approved** *(TPD Reference, p479-481)*.
+                "content": """The book introduces these as agents approved by the FDA, but its own text says stevia is approved only as a dietary supplement and neotame was **not yet approved** *(TPD4 Reference, p514-516)*.
 
 | Agent | Nature | Sweetness against sucrose | Approval | Uses | Cautions |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -1137,16 +1192,16 @@ None of the marketed agents possesses all of these."""
 | **Stevia** | From **Stevia rebaudiana Bertoni** (chrysanthemum family); **stevioside** = three glucose molecules and steviol; heat stable, calorie-free | **100 to 300 times** | FDA **1995** as **dietary supplement**, not sweetener | Paraguay for centuries; Brazil, Japan, China, Germany | - |
 | **Neotame** | Similar to aspartame; Nutrasweet Company; heat stable in baking | **6000 to 9000** times | Submitted, **not yet approved** at the time of the book | Soft drinks, powdered drinks, yellow cake, yogurt | Potency varies with the food |
 
-### Special Points on Xylitol *(p480)*
+### Special Points on Xylitol *(p515)*
 * Reduces **transmission of cariogenic bacteria from mother to infant**.
 * **Bactericidal** qualities."""
             },
             {
                 "title": "3. High-Yield Viva Pearls & Rapid Review",
-                "content": """* Sweetness ladder: sorbitol 0.5, xylitol 1, stevia 100-300, aspartame 200, saccharin 200-500, neotame 6000-9000 *(TPD p479-481)*.
-* Oldest: **saccharin**. Most used: **aspartame**. No reported health concern: **sucralose** *(TPD p479-480)*.
-* **Catch question:** which two are sugar alcohols (polyols)? Sorbitol and xylitol *(TPD p480)*.
-* **Catch question:** which substitute remineralized white spots in the Turku study? Xylitol *(TPD p479)*."""
+                "content": """* Sweetness ladder: sorbitol 0.5, xylitol 1, stevia 100-300, aspartame 200, saccharin 200-500, neotame 6000-9000 *(TPD4 p514-516)*.
+* Oldest: **saccharin**. Most used: **aspartame**. No reported health concern: **sucralose** *(TPD4 p514-515)*.
+* **Catch question:** which two are sugar alcohols (polyols)? Sorbitol and xylitol *(TPD4 p515)*.
+* **Catch question:** which substitute remineralized white spots in the Turku study? Xylitol *(TPD4 p514)*."""
             },
             {
                 "title": "4. Must-Draw Diagram: Sweetness Ladder",
@@ -1167,19 +1222,19 @@ None of the marketed agents possesses all of these."""
         ],
         "must_draw": "Sweetness ladder of sugar substitutes from sorbitol (0.5) and xylitol (1) through stevia, aspartame and saccharin to neotame (6000-9000), each with one key point.",
         "viva_questions": [
-            "Ideal properties of a sugar substitute? (Answer: Sweet with no after-taste, few or no calories, not carcinogenic or mutagenic, economical, heat stable [TPD p479].)",
-            "What is aspartame chemically? (Answer: A dipeptide methyl ester [TPD p479].)",
-            "How sweet is aspartame? (Answer: About 200 times sucrose [TPD p479].)",
-            "Which is the oldest artificial sweetener? (Answer: Saccharin [TPD p480].)",
-            "Why was saccharin limited? (Answer: Potential bladder carcinogen, 1970 [TPD p480].)",
-            "What is sucralose? (Answer: A trichlorinated derivative of sucrose [TPD p480].)",
-            "Side effect of sorbitol? (Answer: Diarrhea in large quantities [TPD p480].)",
-            "Origin of xylitol? (Answer: Polyol from the pentose sugar xylose [TPD p480].)",
-            "Two dental benefits of xylitol? (Answer: Less mother to infant transmission of cariogenic bacteria, and bactericidal action [TPD p480].)",
-            "Active ingredient of stevia? (Answer: Stevioside [TPD p480].)",
-            "Status of stevia with the FDA? (Answer: Dietary supplement since 1995, not a sweetener [TPD p480].)",
-            "Potency of neotame? (Answer: 6000 to 9000 times sucrose [TPD p480-481].)",
-            "Concern with acesulfame potassium? (Answer: Dose-dependent cytogenetic toxicity [TPD p480].)"
+            "Ideal properties of a sugar substitute? (Answer: Sweet with no after-taste, few or no calories, not carcinogenic or mutagenic, economical, heat stable [TPD4 p514].)",
+            "What is aspartame chemically? (Answer: A dipeptide methyl ester [TPD4 p514].)",
+            "How sweet is aspartame? (Answer: About 200 times sucrose [TPD4 p514].)",
+            "Which is the oldest artificial sweetener? (Answer: Saccharin [TPD4 p515].)",
+            "Why was saccharin limited? (Answer: Potential bladder carcinogen, 1970 [TPD4 p515].)",
+            "What is sucralose? (Answer: A trichlorinated derivative of sucrose [TPD4 p515].)",
+            "Side effect of sorbitol? (Answer: Diarrhea in large quantities [TPD4 p515].)",
+            "Origin of xylitol? (Answer: Polyol from the pentose sugar xylose [TPD4 p515].)",
+            "Two dental benefits of xylitol? (Answer: Less mother to infant transmission of cariogenic bacteria, and bactericidal action [TPD4 p515].)",
+            "Active ingredient of stevia? (Answer: Stevioside [TPD4 p515].)",
+            "Status of stevia with the FDA? (Answer: Dietary supplement since 1995, not a sweetener [TPD4 p515].)",
+            "Potency of neotame? (Answer: 6000 to 9000 times sucrose [TPD4 p515-516].)",
+            "Concern with acesulfame potassium? (Answer: Dose-dependent cytogenetic toxicity [TPD4 p515].)"
         ]
     },
     # ------------------------------------------------------------------
@@ -1192,35 +1247,37 @@ None of the marketed agents possesses all of these."""
         "category": "Dental Caries",
         "reading_time": "11 min read",
         "key_points": [
-            "Three phases: attachment by adhesins, accumulation by glucosyltransferase and glucans, lactic acid formation (TPD Reference, p481, p485).",
-            "Targets: adhesins (antigen I/II, Pac, P1), GTF (B, C, D, I, S), glucan binding proteins (A, B, C) (TPD p482).",
-            "Vaccine types: subunit, recombinant, conjugate (TPD p482-483).",
-            "Active routes: oral, intranasal, tonsillar, minor salivary gland, rectal (TPD p483).",
-            "Salivary S-IgA 100-300 ug/mL in adults is the main defense (TPD p483).",
-            "Passive: bovine milk, egg yolk IgY, monoclonals, transgenic tobacco antibodies protecting for at least 4 months (TPD p483-484).",
-            "Replacement therapy: BCS3-L1, a modified S. mutans making mutacin 1140 (TPD p485-486)."
+            "Three phases: attachment by adhesins, accumulation by glucosyltransferase and glucans, lactic acid formation (TPD4 Reference, p516, p520).",
+            "Targets: adhesins (antigen I/II, Pac, P1), GTF (B, C, D, I, S), glucan binding proteins (A, B, C) (TPD4 p517).",
+            "Vaccine types: subunit, recombinant, conjugate (TPD4 p517).",
+            "Active routes: oral, intranasal, tonsillar, minor salivary gland, rectal (TPD4 p518).",
+            "Salivary S-IgA 100-300 ug/mL in adults is the main defense (TPD4 p518).",
+            "Passive: bovine milk, egg yolk IgY, monoclonals, transgenic tobacco antibodies protecting for at least 4 months (TPD4 p518-519).",
+            "Advantages: prevents the disease in children, fits the universal immunization program, cost effective, life-long immunity; risks: hypersensitivity, microbial resistance, cross-reactivity with heart tissue (TPD4 p519-520).",
+            "Newer: p1025 protein; fusion DNA vaccine pGJA-P/VAX (Pac and GLU), weak against S. sobrinus (TPD4 p520).",
+            "Replacement therapy: BCS3-L1, a modified S. mutans making mutacin 1140 (TPD4 p521)."
         ],
-        "clinical_pearl": "Timing decides both strategies: replacement therapy is best given immediately after the onset of tooth eruption, before the child acquires a disease strain (TPD p486).",
+        "clinical_pearl": "Timing decides both strategies: replacement therapy is best given immediately after the onset of tooth eruption, before the child acquires a disease strain (TPD4 p521).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Rationale",
                 "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
-* **Long Essay or Short Note:** Write a note on caries vaccine. (*TPD questionnaire, p488*)
-* **Short Notes (5 Marks each):** (a) Molecular targets for a caries vaccine; (b) Passive immunization; (c) Replacement therapy.
-* **Brief Answers (2 Marks each):** (1) Routes of immunization; (2) Adjuvants; (3) Mutacin 1140; (4) Glucosyltransferase; (5) Secretory IgA.
+* **Long Essay or Short Note:** Write a note on caries vaccine. (*TPD4 questionnaire, p523*)
+* **Short Notes (5 Marks each):** (a) Molecular targets for a caries vaccine; (b) Passive immunization; (c) Replacement therapy; (d) Advantages, disadvantages and risks of a caries vaccine; (e) Newer caries vaccines.
+* **Brief Answers (2 Marks each):** (1) Routes of immunization; (2) Adjuvants; (3) Mutacin 1140; (4) Glucosyltransferase; (5) Secretory IgA; (6) p1025; (7) pGJA-P/VAX.
 
-### Rationale *(TPD Reference, p481)*
+### Rationale *(TPD4 Reference, p516)*
 * Surgeon General's **2000** report: a majority of children aged 5 to 9 have at least one lesion; **84.7 percent** of adults at least 18 years of age.
 * Experiments of the **1960s** established **mutans streptococci** as the primary etiologic agents and that the infection is **transmissible**. Lactobacilli are also implicated."""
             },
             {
                 "title": "2. Molecular Pathogenesis and Targets",
-                "content": """### Pathogenesis *(TPD Reference, p481)*
+                "content": """### Pathogenesis *(TPD4 Reference, p516)*
 1. **Attachment:** bacterial adhesins, **antigen I/II or Pac** in S. mutans, bind salivary components of the **dental pellicle**. Teeth are the hard surfaces needed for sustained colonization.
 2. **Accumulation:** **glucosyltransferases (GTF)** make insoluble **glucans** (GTF-B and GTF-C most closely associated with pathogenicity), a scaffold for aggregation through cell-associated **glucan-binding proteins**.
 3. **Acid:** substantial accumulation gives destructive concentrations of **lactic acid**.
 
-### Where Antibody Can Intervene *(p482)*
+### Where Antibody Can Intervene *(p517)*
 Antibody mediated aggregation and clearance, blocking of colonization, inactivation of GTF enzymes.
 
 | Target | Members |
@@ -1229,7 +1286,7 @@ Antibody mediated aggregation and clearance, blocking of colonization, inactivat
 | **Glucosyltransferases** | gtfB, gtfC, gtfD, gtfI, gtfS |
 | **Glucan binding proteins** | GbpA, GbpB, GbpC |
 
-### Possible Mechanisms of Antibody-Mediated Intervention *(p484; read from page image)*
+### Possible Mechanisms of Antibody-Mediated Intervention *(p519; read from page image)*
 | Isotype | Step in pathogenesis | Mode of action | Antibody specificity |
 | :--- | :--- | :--- | :--- |
 | **IgA** (printed HgA) | Adherence to salivary pellicle | Blocking of adhesin-receptor interaction | AgI/II |
@@ -1246,14 +1303,14 @@ Antibody mediated aggregation and clearance, blocking of colonization, inactivat
             },
             {
                 "title": "3. Types of Vaccine, Routes and Secretory Immunity",
-                "content": """### Types of Vaccine *(TPD Reference, p482-483)*
+                "content": """### Types of Vaccine *(TPD4 Reference, p517)*
 | Type | What it is | Why it matters |
 | :--- | :--- | :--- |
 | **Subunit** | Structural elements of adhesins, GTF or GBP; single or multiple copies of epitopes | Eliminates unwanted antibody specificities |
 | **Recombinant** | Attenuated expression vectors | Express **larger portions** of functional domains; target lymphoid tissue for mucosal response |
 | **Conjugate** | Peptide components chemically conjugated with bacterial polysaccharides | Intercepts **more than one** aspect of pathogenesis |
 
-### Active Immunization: Routes *(p483)*
+### Active Immunization: Routes *(p518)*
 Mucosal application is preferred because it induces **secretory IgA**, the main immune component of the salivary glands.
 
 | Route | Tissue | Points |
@@ -1261,14 +1318,14 @@ Mucosal application is preferred because it induces **secretory IgA**, the main 
 | **Oral** | Gut-associated lymphoid tissue (**GALT**) | Smith and Taubman 1987: not ideal, but showed mucosal immunity alone can change the course of mutans infection |
 | **Intranasal** | Nasal-associated lymphoid tissue (**NALT**) | Close relation to the oral cavity |
 | **Tonsillar** | Palatine and nasopharyngeal tonsils | Good response with the help of **IgG**; supplies precursor cells to mucosal sites (Van Kempen, Boyoka et al 2000) |
-| **Minor salivary gland** | Ducts allow retrograde access | Antigen in the lips: lower streptococcal proportion over **6 weeks** than placebo (Smith and Taubman) |
+| **Minor salivary gland** | Ducts allow retrograde access of bacteria and their products (Crawford, Nair, Schroder 1983) | Antigen in the lips: lower streptococcal proportion over **6 weeks** than placebo (Smith and Taubman) |
 | **Rectal** | Colorectal inductive tissue | Lam et al 2001: could induce IgA to streptococcal antigens |
 
-### Secretory Immunity *(p483)*
+### Secretory Immunity *(p518)*
 * Defense against **S. mutans and S. sobrinus** depends on salivary S-IgA generated by the mucosal system.
 * Concentration **100 to 300 ug/mL** in adults. **Plasma cells** secrete polymeric IgA; the **secretory component** on glandular epithelial cells takes it up, transports it and releases it as **S-IgA** (Mestecky et al 1991).
 
-### Adjuvants and Delivery Systems *(p484)*
+### Adjuvants and Delivery Systems *(p519)*
 | System | Action |
 | :--- | :--- |
 | **Heat labile enterotoxins** (cholera, E. coli) | Enhance mucosal immunity |
@@ -1278,58 +1335,84 @@ Mucosal application is preferred because it induces **secretory IgA**, the main 
             },
             {
                 "title": "4. Passive Immunization and Panel Report",
-                "content": """### Passive Immunization *(TPD Reference, p483-484)*
+                "content": """### Passive Immunization *(TPD4 Reference, p518-519)*
 * Sources: **bovine milk** and **hen egg yolk (IgY)**. They reduced caries activity in animals (Michalek and Childers 1990; Smith and Taubman 1997) and recoverable S. mutans in humans (Filler et al 1991; Hatta et al 1997).
 * Bovine milk IgG against S. mutans and S. sobrinus inhibits **glucose uptake, GTF and fructosyltransferase** (Loimaranta et al 1997).
 * Mouse **monoclonal antibody to AgI/II** inhibits recolonization after thorough cleaning and **chlorhexidine** (Ma et al 1990; Ma and Lehner 1990).
 * **Transgenic tobacco plants** produce S-IgA to AgI/II (Ma et al 1995): protection in humans for **at least 4 months**.
 
-### NIDCR Panel, January 28, 2003 *(p484-485)*
+### NIDCR Panel, January 28, 2003 *(p519)*
 **Discussion:** different safety issues in small children; public concern over the number of vaccines; a subset of infants not colonized; no accurate information on the real burden; lack of longitudinal studies; fluoride **cannot be the sole solution**, since some children in fluoridated communities have high decay; elements of successful vaccine development.
 
 **Recommendations:** more bioimmunology research; overcome real world barriers; possible advantage of passive immunity; relation with other vaccines; more longitudinal epidemiology; study people not colonized despite exposure.
 
-### Current Status *(p485)*
+### Current Status *(p520)*
 | Group | Work |
 | :--- | :--- |
 | **Taubman and Smith**, Forsyth Institute | Target **GTF and GbP**; subunit vaccines; subcutaneous, intragastric, oral capsular, topical; recently **intranasal** in aluminum phosphate or PLGA |
 | **Noel Childers**, University of Alabama | Antigen I/II and GTF; **liposomes of 100 nm**; oral, nasal and tonsillar safe; **nasal spray gave the best IgA response**, dose-specific |
 | **Michael Russel**, SUNY Buffalo | Saliva-binding region of antigen I/II: anti-adherence |
 | **Debra Trantolo**, Cambridge Scientific | **PLGA matrix** (non-encapsulation) delivery for GTF: aqueous solution sucked under vacuum into polymer foam, lyophilized, compressed to a rod and ground; better oral and nasal uptake with an adhesive |
-| **James Larrick**, Planet Biotechnology | **Cario Rx**: secretory IgA made in plants; reduces adherence and blocks repopulation; no adverse effect |"""
+| **James Larrick**, Planet Biotechnology | **Cario treatment** (Cario Rx in the 3rd edition): secretory IgA made in plants; reduces adherence and blocks repopulation; no adverse effect |"""
             },
             {
-                "title": "5. Replacement Therapy (Genetically Modified S. mutans)",
-                "content": """### Concept *(TPD Reference, p485)*
+                "title": "5. Risks, Advantages, Disadvantages and Newer Vaccines",
+                "content": """### Risks of Using a Caries Vaccine *(TPD4 Reference, p519-520)*
+* The sera of some patients with **rheumatic fever** may show **serological cross-reactivity between heart tissue antigen** and certain antigen from **hemolytic streptococci**.
+* Because streptococcal **whole cells** have the potential to induce **heart reactive antibody**, the development of a **subunit vaccine** has been the focus of intense research interest.
+
+### Advantages and Disadvantages *(TPD4 Reference, p520)*
+| Advantages | Disadvantages |
+| :--- | :--- |
+| Prevents the disease in children | Risk of **hypersensitivity** |
+| Can be incorporated in the **universal immunization program** | Risk of **microbial resistance** |
+| **Cost effective** in the long run | **Cross-reactivity** of certain antigenic components of S. mutans with **heart tissue** |
+| Provides **life-long immunity** | |
+
+### Recent Advance: p1025 *(TPD4 Reference, p520)*
+* A **protein called p1025** tricks S. mutans into a belief that there are **no vacant sites on the tooth** for it to attack. The bacteria carry a surface protein that adheres to the enamel.
+
+### New Types of Caries Vaccine *(TPD4 Reference, p520)*
+| Type | What it is | Result |
+| :--- | :--- | :--- |
+| **Fusion anticaries DNA vaccine** | **pGJA-P/VAX**, Wuhan Institute of Virology, China; encodes two antigenic domains, **PAc and GLU**, of S. mutans, whose two virulence factors are cell surface protein **Pac** and **GTFs** | Reduced S. mutans caries in **gnotobiotic animals**; protection against **S. sobrinus** proved **weak** |
+| **Synthetic peptides** | **Alanine rich repeat region of Ag I/II** is immunogenic; the peptide used is derived from the **GTF** enzyme | Antibodies in **gingival crevicular fluid and saliva** |
+| **Liposomes** | Facilitate **M-cell uptake** and delivery of antigen to the lymphoid elements of inductive tissue | Increased **IgA** antibodies found in humans |
+| **Microcapsules and microparticles** | **PLGA** microspheres: control the rate of release, evade pre-existent antibody clearance, degrade slowly without an inflammatory response to the polymer | Oral immunization released antigen in the **GALT**: disseminated mucosal **IgA antitoxin** response |"""
+            },
+            {
+                "title": "6. Replacement Therapy (Genetically Modified S. mutans)",
+                "content": """### Concept *(TPD4 Reference, p521)*
 A harmless **effector strain** occupies the niche of the pathogen, blocking attachment sites or competing for nutrients: **'replacement therapy' or 'probiotics'**. First attempted by **Cantani** with 'Bacto-Termo' for tuberculosis (reviewed by Florey 1946).
 
-### Prerequisites of the Strain: BCS3-L1 *(p485-486; Hillman et al 2000)*
+### Prerequisites of the Strain: BCS3-L1 *(p521; Hillman et al 2000)*
 1. **Significantly reduced pathogenic potential**.
 2. **Persistently and preemptively colonizes** the S. mutans niche.
 3. **Aggressively displaces** indigenous strains, so already infected subjects can be treated.
 4. **Generally safe**; does not predispose to other disease.
 
-### Why It Works *(p486)*
+### Why It Works *(p521)*
 * A natural strain produces the bacteriocin **mutacin 1140**, killing virtually all other mutans streptococci tested (Hillman et al 1984). Mutacin 1140 and strain **JH1140** were used to construct BCS3-L1.
-* A single **3 minute** application by brushing and flossing: **three years later** all subjects remained colonized by the mutant producing **3-fold** mutacin, with no other mutans strains (Hillman et al 1989).
+* A single **3 minute** application by brushing and flossing: **three years later** all subjects remained colonized by the mutant producing **3-fold** mutacin, with no other mutans strains (Hillman et al 2000; the 3rd edition cites Hillman et al 1989, TPD Reference p486).
 * **Best time:** immediately after onset of tooth eruption, before acquisition of a disease strain.
 
-### Advantages *(p486)*
+### Advantages *(p521)*
 1. **Single** colonization regimen.
 2. **Life-long** protection.
 3. Reapplication possible without added safety concern.
 4. **No patient compliance** needed."""
             },
             {
-                "title": "6. High-Yield Viva Pearls & Rapid Review",
-                "content": """* Pioneers named by the book: **Martin Taubman and Daniel Smith** *(TPD p488)*.
-* **Tobacco** plants give plantibodies: 4 months of protection *(TPD p484)*.
-* Best mucosal IgA response: **nasal spray** *(TPD p485)*.
-* **Catch question:** vaccine or replacement therapy, which uses live S. mutans? Replacement therapy *(TPD p485)*.
-* **Catch question:** which immunoglobulin acts at the cervical margin? IgG, by opsonization *(TPD p484)*."""
+                "title": "7. High-Yield Viva Pearls & Rapid Review",
+                "content": """* Pioneers named by the book: **Martin Taubman and Daniel Smith** *(TPD4 p522)*.
+* **Tobacco** plants give plantibodies: 4 months of protection *(TPD4 p519)*.
+* Why a **subunit** and not a whole cell vaccine? Whole cells may induce heart reactive antibody *(TPD4 p520)*.
+* Best mucosal IgA response: **nasal spray** *(TPD4 p520)*.
+* **Catch question:** vaccine or replacement therapy, which uses live S. mutans? Replacement therapy *(TPD4 p521)*.
+* **Catch question:** which immunoglobulin acts at the cervical margin? IgG, by opsonization *(TPD4 p519)*."""
             },
             {
-                "title": "7. Must-Draw Diagram: Vaccine Targets",
+                "title": "8. Must-Draw Diagram: Vaccine Targets",
                 "content": """Draw the **three stages** (attachment, accumulation, acid) with the antigen for each (AgI/II, GTF, GBP) and an antibody block at each step, and a strip of immunization routes. View the vector diagram in the **Diagrams & Spotters** tab."""
             }
         ],
@@ -1346,21 +1429,25 @@ A harmless **effector strain** occupies the niche of the pathogen, blocking atta
         ],
         "must_draw": "Three-stage diagram of mutans pathogenesis (attachment AgI/II, accumulation GTF and GBP, lactic acid) with antibody blocks, and the five immunization routes.",
         "viva_questions": [
-            "Name the three groups of vaccine targets. (Answer: Adhesins, glucosyltransferases, glucan binding proteins [TPD p482].)",
-            "Which adhesin does S. mutans use? (Answer: Antigen I/II or Pac [TPD p481].)",
-            "Which GTFs are most linked to pathogenicity? (Answer: GTF-B and GTF-C [TPD p481].)",
-            "Types of caries vaccine? (Answer: Subunit, recombinant and conjugate [TPD p482-483].)",
-            "Five routes of active immunization? (Answer: Oral, intranasal, tonsillar, minor salivary gland, rectal [TPD p483].)",
-            "Which tissue does the oral route use? (Answer: Gut-associated lymphoid tissue [TPD p483].)",
-            "S-IgA concentration in adult saliva? (Answer: 100 to 300 ug/mL [TPD p483].)",
-            "Two sources of passive antibodies? (Answer: Bovine milk and hen egg yolk [TPD p483].)",
-            "How long did plant S-IgA protect humans? (Answer: At least 4 months [TPD p484].)",
-            "Name two adjuvants or delivery systems. (Answer: Heat labile enterotoxins, PLGA microparticles, liposomes [TPD p484].)",
-            "When did the NIDCR panel convene? (Answer: January 28, 2003 [TPD p484].)",
-            "What is mutacin 1140? (Answer: A bacteriocin that kills virtually all other mutans strains tested [TPD p486].)",
-            "What is BCS3-L1? (Answer: A genetically modified S. mutans effector strain for replacement therapy [TPD p485-486].)",
-            "Best time for replacement therapy? (Answer: Immediately after the onset of tooth eruption [TPD p486].)",
-            "Advantages of replacement therapy? (Answer: Single regimen, life-long protection, safe reapplication, no compliance needed [TPD p486].)"
+            "Name the three groups of vaccine targets. (Answer: Adhesins, glucosyltransferases, glucan binding proteins [TPD4 p517].)",
+            "Which adhesin does S. mutans use? (Answer: Antigen I/II or Pac [TPD4 p516].)",
+            "Which GTFs are most linked to pathogenicity? (Answer: GTF-B and GTF-C [TPD4 p516].)",
+            "Types of caries vaccine? (Answer: Subunit, recombinant and conjugate [TPD4 p517].)",
+            "Five routes of active immunization? (Answer: Oral, intranasal, tonsillar, minor salivary gland, rectal [TPD4 p518].)",
+            "Which tissue does the oral route use? (Answer: Gut-associated lymphoid tissue [TPD4 p518].)",
+            "S-IgA concentration in adult saliva? (Answer: 100 to 300 ug/mL [TPD4 p518].)",
+            "Two sources of passive antibodies? (Answer: Bovine milk and hen egg yolk [TPD4 p518].)",
+            "How long did plant S-IgA protect humans? (Answer: At least 4 months [TPD4 p519].)",
+            "Name two adjuvants or delivery systems. (Answer: Heat labile enterotoxins, PLGA microparticles, liposomes [TPD4 p519].)",
+            "When did the NIDCR panel convene? (Answer: January 28, 2003 [TPD4 p519].)",
+            "Main safety fear of a caries vaccine? (Answer: Cross-reactivity between streptococcal antigen and heart tissue, as in rheumatic fever sera [TPD4 p519-520].)",
+            "Four advantages of a caries vaccine? (Answer: Prevents the disease in children, fits universal immunization, cost effective, life-long immunity [TPD4 p520].)",
+            "What is p1025? (Answer: A protein that makes S. mutans behave as if there were no vacant sites on the tooth [TPD4 p520].)",
+            "What is pGJA-P/VAX? (Answer: A fusion anticaries DNA vaccine encoding PAc and GLU of S. mutans; weak against S. sobrinus [TPD4 p520].)",
+            "What is mutacin 1140? (Answer: A bacteriocin that kills virtually all other mutans strains tested [TPD4 p521].)",
+            "What is BCS3-L1? (Answer: A genetically modified S. mutans effector strain for replacement therapy [TPD4 p521].)",
+            "Best time for replacement therapy? (Answer: Immediately after the onset of tooth eruption [TPD4 p521].)",
+            "Advantages of replacement therapy? (Answer: Single regimen, life-long protection, safe reapplication, no compliance needed [TPD4 p521].)"
         ]
     }
 ]

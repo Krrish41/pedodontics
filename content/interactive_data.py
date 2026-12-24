@@ -4340,7 +4340,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch38_definition_classification": {
-        "title": "Dental Caries Classification Explorer (TPD p466-468; TOP p186-188)",
+        "title": "Dental Caries Classification Explorer (TPD4 p501-503; TOP p186-188)",
         "types": [
             {
                 "name": "Incipient",
@@ -4375,25 +4375,25 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch38_histopathology": {
-        "title": "Zones of Enamel Caries Explorer (TPD p473-475)",
+        "title": "Zones of Enamel Caries Explorer (TPD4 p510-511)",
         "types": [
             {
                 "name": "Translucent zone",
                 "badge": "Advancing Front",
                 "hemodynamics": "Pore Volume 1 percent",
-                "summary": "Inconsistent; loss of carbonate and magnesium first."
+                "summary": "Inconsistent; loss of carbonate and magnesium first. Mineral loss 1.2 percent, opaque on X-ray, negative birefringence."
             },
             {
                 "name": "Dark zone",
                 "badge": "Positive Zone",
                 "hemodynamics": "Pore Volume 2-4 percent",
-                "summary": "Micropores filled with air; birefringence reverses to positive."
+                "summary": "Micropores filled with air; birefringence reverses to positive. Mineral loss 6 percent, opaque on X-ray."
             },
             {
                 "name": "Body of lesion",
                 "badge": "Radiolucent",
                 "hemodynamics": "Pore Volume 5-25 percent",
-                "summary": "Enhanced striae of Retzius; positively birefringent."
+                "summary": "Enhanced striae of Retzius; positively birefringent. Mineral loss 24 percent, the only zone lucent on X-ray."
             },
             {
                 "name": "Surface zone",
@@ -6818,7 +6818,7 @@ SPOTTER_HOTSPOTS = [
         "title": "The Child Who Never Eats Fruit",
         "clue": "A child vomits and turns pale after fruit or cane sugar and has almost no caries.",
         "diagnosis": "Hereditary fructose intolerance.",
-        "viva_pearl": "Froesch 1959; hepatic fructose-1-phosphate aldolase deficiency, autosomal recessive (TPD p479)."
+        "viva_pearl": "Froesch 1959; hepatic fructose-1-phosphate aldolase deficiency, autosomal recessive (TPD4 p514)."
     },
     {
         "id": "spot_ch23_autism",
@@ -9349,7 +9349,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_miller_schatz",
-        "title": "Chemoparasitic versus Proteolysis-Chelation Theory (TPD p470)",
+        "title": "Chemoparasitic versus Proteolysis-Chelation Theory (TPD4 p505)",
         "table": [
             [
                 "Author",
@@ -9370,7 +9370,7 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_hopewood_vipeholm",
-        "title": "Hopewood House versus Vipeholm (TPD p478-479)",
+        "title": "Hopewood House versus Vipeholm (TPD4 p513-514)",
         "table": [
             [
                 "Idea",

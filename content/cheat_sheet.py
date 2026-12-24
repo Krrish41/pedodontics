@@ -30,7 +30,7 @@ CHAPTERS = [
             "Behavior management: Wright 1975; Frankl scale 1962 with Wright's symbols; tell-show-do, Addleston 1959; HOME, Jordan 1920, 3-6 years, not more than 20-30 s (TPD4 p247-264; TOP p146-159).",
             "Sedation: nitrous oxide 30% with 70% oxygen, 100% oxygen 5 min after; oral midazolam 0.5-0.75 mg/kg; chloral hydrate 50 mg/kg; flumazenil 0.01 mg/kg; naloxone 0.1 mg/kg (TPD4 p276-286).",
             "Special child: mental retardation - one instruction at a time; cerebral palsy - stabilize the head; autism - consistency; blind - feel-show-do; deaf - face the patient (TPD4 p288-292). Third molars erupt at 17-21, roots by 25 (TOP p176-177).",
-            "Caries: Newbrun 1989, Shafer 1993; Keyes and Jordan 1960; Orland 1954; Stephan and Miller 1944, critical pH 5.5, recovery 30-60 min; Miller 1889; Hopewood DMF 1.6 vs 10.7; Vipeholm 436 patients; Turku xylitol (TPD p466-479).",
+            "Caries: Newbrun 1989, Shafer 1993; Keyes and Jordan 1960; Orland 1954; Stephan and Miller 1944, critical pH 5.5, recovery 30-60 min; Miller 1889; Hopewood DMF 1.6 vs 10.7; Vipeholm 436 patients; Turku xylitol (TPD4 p501-514).",
             "Caries risk: tetralogy (Newbrun 1982); window of infectivity 7-24 months; Snyder test yellow 24/48/72 h; Strip Mutans class 0-3 at 48 h; lactobacilli over 10,000 marked; Cariogram green = chance to avoid caries (TPD p490-497; TOP p194-202).",
             "Caries diagnosis: visual 25-50%, radiograph 40-65%; DIAGNOdent 655 nm with cut-offs 4, 10, 18; QLF 370 nm; caries meter 600, 250, 15 K = green, yellow, orange, red; DSR above zero = progression (TPD p499-506).",
             "ECC: any dmf surface at 71 months or younger; stages 10-18, 18-24, 24-36, 36-48 months; maternal 10^5 CFU gives 52% infant infection; dental home by 12 months; smear to 3 years, pea size to 6 (TPD p509-517; AAPD p1-3).",
@@ -143,9 +143,9 @@ CHAPTERS = [
             "Who is a dentally handicapped person? (Answer: One in whom pain, infection or lack of functional dentition affects diet, growth or a major life activity [TPD4 p288].)",
             "Rewards used in autism? (Answer: Sweet foods early, social rewards later [TPD4 p289].)",
             "Emotional disorder specific to adolescence? (Answer: Acute identity confusion [TOP p178].)",
-            "Critical pH of enamel? (Answer: About 5.5 [TPD p472].)",
-            "Four zones of enamel caries? (Answer: Translucent, dark, body, surface [TPD p473].)",
-            "Main lesson of Vipeholm? (Answer: Retentive sugar between meals is worst [TPD p479].)",
+            "Critical pH of enamel? (Answer: About 5.5 [TPD4 p508].)",
+            "Four zones of enamel caries? (Answer: Translucent, dark, body, surface [TPD4 p510].)",
+            "Main lesson of Vipeholm? (Answer: Retentive sugar between meals is worst [TPD4 p514].)",
             "Window of infectivity? (Answer: 7-24 months; second 6-12 years [TOP p196].)",
             "Snyder test yellow at 24 hours? (Answer: Marked caries activity [TPD p493].)",
             "Green sector of the Cariogram? (Answer: Chance of avoiding caries [TPD p495].)",
@@ -400,19 +400,20 @@ CHAPTERS = [
                 "title": "11. Master Matrix: Dental Caries (Chapter 38)",
                 "content": """| Item | Author / source | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
-| **Definitions** | Newbrun 1989, Shafer 1993; Ostrom 1980, Hume 1993 | Localized destruction by microorganisms | TPD p466; TOP p185 |
+| **Definitions** | Newbrun 1989, Shafer 1993; Ostrom 1980, Hume 1993 | Localized destruction by microorganisms | TPD4 p501; TOP p185 |
 | **Root caries** | Billings 1986 | Initial, shallow, cavitation, pulpal | 0.50 mm (TOP p187) |
 | **Occult caries** | Seow 2000 | Radiograph only; fluoride bombs | 0.8% to 50% (TOP p186) |
-| **Epidemiology** | TPD p468; TOP p191 | Peaks 4-8, 11-19, 55-65 years | India 70-80% affected |
-| **Theories** | Robertson 1835, Miller 1889, Gottlieb 1947, Schatz 1955 | Acid, chemoparasitic, proteolytic, chelation | TPD p469-470 |
+| **Epidemiology** | TPD4 p504; TOP p191 | Peaks 4-8, 11-19, 55-65 years | India 70-80% affected |
+| **Theories** | Robertson 1835, Miller 1889, Gottlieb 1947, Schatz 1955 | Acid, chemoparasitic, proteolytic, chelation; sucrose-chelation (Egglers-Lura 1967), autoimmunity (Burch and Jackson) | 12 theories (TPD4 p504-506) |
 | **Bacteria proven** | Orland 1954; Fitzgerald 1968 | Germ-free rats | 0 of 22; 38 of 39 |
 | **Stephan curve** | Stephan and Miller 1944 | Resting, fall, critical, recovery | 6-7; 5.5; 30-60 min |
-| **Enamel zones** | TPD p473-475 | Translucent, dark, body, surface | Pores 1, 2-4, 5-25%; loss 1-10% |
-| **Dentin zones** | TPD p475 | Decomposed, bacterial, demineralized, sclerotic, fatty | 5 zones |
-| **Saliva** | TPD p475-477 | Clearance, ions, proteins, bicarbonate | 0.3 mL/min; F 0.01-0.03 ppm |
+| **Enamel zones** | TPD4 p510-511 | Translucent, dark, body, surface | Pores 1, 2-4, 5-25%; surface loss 1-10%. Mineral loss table 1.2, 6, 24, 10% |
+| **Dentin zones** | TPD4 p511 | Decomposed, bacterial, demineralized, sclerotic, fatty | 5 zones |
+| **Saliva** | TPD4 p511-512 | Clearance, ions, proteins, bicarbonate | 0.3 mL/min; F 0.01-0.03 ppm |
 | **Diet studies** | Hopewood, Vipeholm, Turku | No sugar; frequency; xylitol | 1.6 vs 10.7; 436; 125 |
-| **Sweeteners** | TPD p479-481 | Saccharin oldest, aspartame most used | 0.5 to 9000 times |
+| **Sweeteners** | TPD4 p514-516 | Saccharin oldest, aspartame most used | 0.5 to 9000 times |
 | **Vaccine** | Taubman and Smith | AgI/II, GTF, GBP | S-IgA 100-300 ug/mL |
+| **Vaccine: for and against** | TPD4 p519-520 | Life-long, cost effective; cross-reactivity with heart tissue, hypersensitivity, resistance | p1025; pGJA-P/VAX |
 | **Replacement therapy** | Hillman | BCS3-L1, mutacin 1140 | Single 3 min application |"""
             },
             {
