@@ -203,7 +203,7 @@ CHAPTERS = [
 * **Brief Answers (2 Marks each):** (1) What type of oral mucosa is the gingiva? *(TOP self-assessment, p685)*; (2) When does stippling start to appear? *(TOP p685)*; (3) Clinical crown; (4) Acellular cementum."""
             },
             {
-                "title": "2. Child versus Adult: The Master Table",
+                "title": "2. Child versus Adult",
                 "content": """*(TPD4 p737; read from the page image)*
 
 | Characteristic | Children | Adult |

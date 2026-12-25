@@ -2020,7 +2020,7 @@ CLASSIFICATION_PRESETS = {
             {"name": "Square", "badge": "Padmanabhan et al.", "hemodynamics": "Child in the center", "summary": "Dentist, pediatrician, family, society."}
         ]
     },
-    "special_ch72_brauer_classes": {
+    "special_ch72_removable_partial_denture": {
         "title": "Brauer's Classes of Partial Dentures, 1964 (TOP p609)",
         "types": [
             {"name": "Classes 1 and 2", "badge": "Unilateral", "hemodynamics": "Posterior teeth on one side", "summary": "1 maxillary, 2 mandibular."},
@@ -2029,7 +2029,7 @@ CLASSIFICATION_PRESETS = {
             {"name": "Classes 7 and 8", "badge": "Anterior; complete", "hemodynamics": "7: one or more primary or permanent anterior", "summary": "8: complete primary denture."}
         ]
     },
-    "special_ch72_teeth_by_age": {
+    "special_ch72_complete_denture_child": {
         "title": "Setting Denture Teeth by Age (TOP p608)",
         "types": [
             {"name": "2-5 years", "badge": "Primary", "hemodynamics": "All deciduous teeth", "summary": "Primate spaces."},
@@ -2039,7 +2039,7 @@ CLASSIFICATION_PRESETS = {
             {"name": "12-13 years", "badge": "Permanent", "hemodynamics": "All permanent teeth", "summary": "Third molars absent."}
         ]
     },
-    "special_ch71_veau_groups": {
+    "special_ch71_classification": {
         "title": "Veau's Classification, 1931 (TPD4 p915; TOP p583, p586)",
         "types": [
             {"name": "Group I", "badge": "Soft palate", "hemodynamics": "Cleft of the soft palate only", "summary": "Speech is the main problem (extra)."},
@@ -2048,7 +2048,7 @@ CLASSIFICATION_PRESETS = {
             {"name": "Group IV", "badge": "Bilateral", "hemodynamics": "Soft and hard palate, alveolus and lip on both sides", "summary": "Premaxilla protuberant and mobile (TPD4 p917)."}
         ]
     },
-    "special_ch71_treatment_stages": {
+    "special_ch71_treatment_stages_surgery": {
         "title": "Four Stages of Cleft Treatment (TPD4 p922-924)",
         "types": [
             {"name": "Stage I: maxillary orthopedic", "badge": "Birth-18 months", "hemodynamics": "Feeding, obturator, presurgical orthopedics", "summary": "Lip closure at 3-9 months, palate at 10-18 months."},
@@ -2057,7 +2057,7 @@ CLASSIFICATION_PRESETS = {
             {"name": "Stage IV: permanent dentition", "badge": "Last", "hemodynamics": "Fixed orthodontics", "summary": "Cosmetic repair is the last treatment."}
         ]
     },
-    "special_ch70_cerebral_palsy_types": {
+    "special_ch70_cerebral_palsy": {
         "title": "Cerebral Palsy by Neuromuscular Type (TPD4 p897-898; TOP p549)",
         "types": [
             {"name": "Spastic", "badge": "60-70% (TPD); 70% (TOP)", "hemodynamics": "Lesion: cerebral cortex. Increased tone, flexion deformity.", "summary": "Cigar-shaped tongue, tongue thrust, constricted arches, Class II division 2 in 75% with unilateral crossbite."},
@@ -2068,7 +2068,7 @@ CLASSIFICATION_PRESETS = {
             {"name": "Mixed", "badge": "About 10%", "hemodynamics": "More than one site.", "summary": "For example mixed spastic-athetoid quadriplegia."}
         ]
     },
-    "special_ch70_hemophilia_severity": {
+    "special_ch70_hemophilia_bleeding_disorders": {
         "title": "Severity of Hemophilia A and B (TOP p568)",
         "types": [
             {"name": "Severe", "badge": "Below 1%", "hemodynamics": "Bleeds 2-4 times a month without a history of trauma.", "summary": "Hemarthrosis, jaw pseudotumors, deep hematomas, hematuria."},
@@ -2076,7 +2076,7 @@ CLASSIFICATION_PRESETS = {
             {"name": "Mild", "badge": "5-35%", "hemodynamics": "No spontaneous bleeding expected.", "summary": "Significant hemorrhage only after a major insult."}
         ]
     },
-    "special_ch70_nowak_groups": {
+    "special_ch70_definition_classification": {
         "title": "Nowak's Classification, 1976 (TPD4 p893; TOP p543)",
         "types": [
             {"name": "Physically handicapped", "badge": "Group 1", "hemodynamics": "Poliomyelitis, scoliosis", "summary": "Transfer and stabilization matter."},
@@ -2090,8 +2090,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Malignant disorders", "badge": "Group 9", "hemodynamics": "Leukemia", "summary": "Blood count before treatment."}
         ]
     },
-    "hosp_ch69_formulas": {
-        "title": "Dose Formula Explorer (TPD4 p884)",
+    "hosp_ch69_drug_dosage_formulas": {
+        "title": "Dose Formula (TPD4 p884)",
         "types": [
             {"name": "Clark", "badge": "Weight (lb) / 150", "hemodynamics": "Weight", "summary": "Adult taken as 150 pounds."},
             {"name": "Young", "badge": "Age / (Age + 12)", "hemodynamics": "Age", "summary": "Accurate up to the 11th year."},
@@ -2101,8 +2101,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "BSA", "badge": "BSA / 1.7", "hemodynamics": "Surface Area", "summary": "Nomogram or DuBois formula."}
         ]
     },
-    "hosp_ch69_antibiotics": {
-        "title": "Child Antibiotic Dose Explorer (TPD4 p885)",
+    "hosp_ch69_common_antibiotics": {
+        "title": "Child Antibiotic Doses (TPD4 p885)",
         "types": [
             {"name": "Amoxicillin", "badge": "20-40 mg/kg/day", "hemodynamics": "Every 8 Hours", "summary": "Same in TOP p538."},
             {"name": "Co-amoxiclav", "badge": "25-45 mg/kg/day", "hemodynamics": "Every 12 Hours", "summary": "TOP p538: 20-40, 8 hourly."},
@@ -2112,7 +2112,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "hosp_ch69_analgesics": {
-        "title": "Child Analgesic Dose Explorer (TPD4 p885)",
+        "title": "Child Analgesic Doses (TPD4 p885)",
         "types": [
             {"name": "Paracetamol", "badge": "10-15 mg/kg/dose", "hemodynamics": "Every 4-6 Hours", "summary": "Maximum 2.6 g in 24 hours."},
             {"name": "Ibuprofen", "badge": "4-10 mg/kg/dose", "hemodynamics": "Every 6-8 Hours", "summary": "Maximum 40 mg/kg in 24 hours."},
@@ -2120,8 +2120,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Mefenamic Acid", "badge": "10-25 mg/kg/day", "hemodynamics": "Every 6 Hours", "summary": "Antipyretic 3 mg/kg/dose."}
         ]
     },
-    "hosp_ch68_stages": {
-        "title": "Guedel Stage Explorer (TPD4 p878-879)",
+    "hosp_ch68_stages_complications": {
+        "title": "Guedel Stages (TPD4 p878-879)",
         "types": [
             {"name": "Stage 1", "badge": "Analgesia", "hemodynamics": "Conscious", "summary": "Dream like; short procedures only."},
             {"name": "Stage 2", "badge": "Delirium", "hemodynamics": "Jerky Breathing", "summary": "Struggles, vomits; no stimulus."},
@@ -2129,8 +2129,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Stage 4", "badge": "Medullary Paralysis", "hemodynamics": "No Breathing", "summary": "Wide pupil, circulation fails."}
         ]
     },
-    "hosp_ch68_agents": {
-        "title": "Anesthetic Agent Explorer (TPD4 p879-881)",
+    "hosp_ch68_anesthetic_drugs": {
+        "title": "Anesthetic Agents (TPD4 p879-881)",
         "types": [
             {"name": "Nitrous Oxide", "badge": "Gas", "hemodynamics": "MAC 105 Percent", "summary": "Carrier and adjuvant."},
             {"name": "Halothane", "badge": "Volatile", "hemodynamics": "2-4 Percent, Then 0.5-1", "summary": "Depresses the heart."},
@@ -2140,8 +2140,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Fentanyl", "badge": "Opioid", "hemodynamics": "30-50 Minutes", "summary": "Balanced anesthesia."}
         ]
     },
-    "hosp_ch68_premedication": {
-        "title": "Premedication Explorer (TPD4 p875)",
+    "hosp_ch68_definition_indications_premedication": {
+        "title": "Premedication (TPD4 p875)",
         "types": [
             {"name": "Morphine", "badge": "10 mg IM", "hemodynamics": "Opioid", "summary": "Calm and analgesia."},
             {"name": "Diazepam", "badge": "5-10 mg Oral", "hemodynamics": "Antianxiety", "summary": "Smooth induction."},
@@ -2150,24 +2150,24 @@ CLASSIFICATION_PRESETS = {
             {"name": "Metoclopramide", "badge": "10-20 mg IM", "hemodynamics": "Antiemetic", "summary": "Less vomiting."}
         ]
     },
-    "hosp_ch67_ages": {
-        "title": "CPR by Age Explorer (TPD4 p870-873)",
+    "hosp_ch67_cpr_children_infants": {
+        "title": "CPR by Age (TPD4 p870-873)",
         "types": [
             {"name": "Adult", "badge": "At Least 2 Inches", "hemodynamics": "30:2", "summary": "Two hands, center of the chest; call first."},
             {"name": "Child", "badge": "About 2 Inches", "hemodynamics": "30:2 or 15:2", "summary": "One or two hands below the nipple line."},
             {"name": "Infant", "badge": "About 1½ Inches", "hemodynamics": "30:2 or 15:2", "summary": "Two fingers or two encircling thumbs."}
         ]
     },
-    "hosp_ch67_cab": {
-        "title": "C-A-B Explorer (TPD4 p869-870)",
+    "hosp_ch67_cpr_principles_adult": {
+        "title": "C-A-B (TPD4 p869-870)",
         "types": [
             {"name": "Compressions", "badge": "First", "hemodynamics": "100 per Minute", "summary": "Full recoil; interruptions under 10 seconds."},
             {"name": "Airway", "badge": "Second", "hemodynamics": "Head Tilt-Chin Lift", "summary": "Jaw thrust if trauma is suspected."},
             {"name": "Breathing", "badge": "Third", "hemodynamics": "2 Breaths", "summary": "One second each, chest rises."}
         ]
     },
-    "hosp_ch66_position": {
-        "title": "Position in an Emergency Explorer (TPD4 p859-866; steroid schedule TPD p801)",
+    "hosp_ch66_syncope_shock_pressure": {
+        "title": "Position in an Emergency (TPD4 p859-866; steroid schedule TPD p801)",
         "types": [
             {"name": "Syncope", "badge": "Head Down", "hemodynamics": "Legs Raised", "summary": "Venous return to the heart and brain."},
             {"name": "Shock", "badge": "15 Degrees", "hemodynamics": "Trendelenburg", "summary": "Blanket, fluids, oxygen."},
@@ -2177,8 +2177,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Adrenal Crisis", "badge": "Supine", "hemodynamics": "Hydrocortisone 100 mg", "summary": "Repeat every 6 hours for 24 hours."}
         ]
     },
-    "hosp_ch66_gell_coombs": {
-        "title": "Gell and Coombs Explorer (TPD4 p859)",
+    "hosp_ch66_allergy_anaphylaxis": {
+        "title": "Gell and Coombs (TPD4 p859)",
         "types": [
             {"name": "Type 1", "badge": "IgE", "hemodynamics": "Few Minutes", "summary": "Most life threatening."},
             {"name": "Type 2", "badge": "IgM or IgG", "hemodynamics": "Cytotoxic", "summary": "Antibody mediated."},
@@ -2186,8 +2186,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Type 4", "badge": "T Cells", "hemodynamics": "Delayed", "summary": "Sensitized lymphocytes."}
         ]
     },
-    "hosp_ch66_child_doses": {
-        "title": "Child Emergency Dose Explorer (TPD4 p865, p867)",
+    "hosp_ch66_principles_quick_reference": {
+        "title": "Child Emergency Doses (TPD4 p865, p867)",
         "types": [
             {"name": "Epinephrine 1:1000", "badge": "0.125-0.25 cc", "hemodynamics": "Anaphylaxis, Asthma", "summary": "Adult 0.5 cc in anaphylaxis."},
             {"name": "Benadryl", "badge": "25-50 mg", "hemodynamics": "Allergy", "summary": "Oral if mild, IM if moderate."},
@@ -2196,16 +2196,16 @@ CLASSIFICATION_PRESETS = {
             {"name": "Decadron", "badge": "1-4 mg", "hemodynamics": "Adrenal Crisis", "summary": "IV or IM."}
         ]
     },
-    "surg_ch64_newborn": {
-        "title": "Newborn Lesion Explorer (TPD4 p836-837)",
+    "surg_ch64_mucocele_ranula": {
+        "title": "Newborn Lesions (TPD4 p836-837)",
         "types": [
             {"name": "Epstein's Pearls", "badge": "75-80 Percent", "hemodynamics": "Palatal Midline", "summary": "Trapped epithelium along the fusion line."},
             {"name": "Dental Lamina Cysts", "badge": "Ridge Crest", "hemodynamics": "First Molar Region", "summary": "Remnants of the dental lamina, often bilateral."},
             {"name": "Bohn's Nodules", "badge": "Buccal and Lingual", "hemodynamics": "Away From Midline", "summary": "Salivary gland remnants."}
         ]
     },
-    "surg_ch64_sutures": {
-        "title": "Suture Explorer (TOP p484)",
+    "surg_ch64_principles_flaps_sutures": {
+        "title": "Sutures (TOP p484)",
         "types": [
             {"name": "Silk", "badge": "3/0, 4/0", "hemodynamics": "2 Years", "summary": "General closure; braided."},
             {"name": "Surgical Gut", "badge": "3/0", "hemodynamics": "70 Days", "summary": "Extraction suture; strength 2 to 3 days."},
@@ -2214,8 +2214,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Polyglycolic Acid", "badge": "3/0, 4/0", "hemodynamics": "90 Days", "summary": "Mucosa and gingiva; collects plaque."}
         ]
     },
-    "surg_ch64_soft_tissue_ops": {
-        "title": "Minor Surgery Explorer (TPD4 p837-842; TOP p485-496)",
+    "surg_ch64_frenectomy_ankyloglossia": {
+        "title": "Minor Surgery (TPD4 p837-842; TOP p485-496)",
         "types": [
             {"name": "Mucocele", "badge": "Excision", "hemodynamics": "Lower Lip", "summary": "Take the minor glands as well."},
             {"name": "Ranula", "badge": "Marsupialization", "hemodynamics": "Gauze 7-10 Days", "summary": "Protect the submandibular duct."},
@@ -2224,8 +2224,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Apicoectomy", "badge": "Under One-third", "hemodynamics": "Seal the Tip", "summary": "Flap one tooth on either side."}
         ]
     },
-    "surg_ch62_techniques": {
-        "title": "Exodontia Technique Explorer (TPD4 p793-794)",
+    "surg_ch62_principles_techniques": {
+        "title": "Exodontia Techniques (TPD4 p793-794)",
         "types": [
             {"name": "Forceps", "badge": "Closed", "hemodynamics": "Socket Expansion", "summary": "Most used; not for hypercementosed or deformed roots."},
             {"name": "Elevator as Lever", "badge": "Whole Roots", "hemodynamics": "Crest Is Fulcrum", "summary": "Remove compressed bone afterwards."},
@@ -2234,8 +2234,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Odontotomy", "badge": "Sectioning", "hemodynamics": "Divergent Roots", "summary": "Decayed crown on a multirooted tooth."}
         ]
     },
-    "surg_ch62_primary_forces": {
-        "title": "Primary Tooth Force Explorer (TOP p481)",
+    "surg_ch62_primary_teeth": {
+        "title": "Primary Tooth Forces (TOP p481)",
         "types": [
             {"name": "Maxillary Anterior", "badge": "Round", "hemodynamics": "Unscrewing", "summary": "Apical, slight lingual, counterclockwise, labial."},
             {"name": "Mandibular Anterior", "badge": "Oval", "hemodynamics": "Labial", "summary": "Apical, sustained labial, then counterclockwise."},
@@ -2243,8 +2243,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Mandibular Molar", "badge": "Flat, Elliptical", "hemodynamics": "Buccal", "summary": "No rotation to loosen; slight lingual, then buccal."}
         ]
     },
-    "surg_ch61_agents": {
-        "title": "Local Anesthetic Explorer (TPD4 p773-778)",
+    "surg_ch61_agents_doses": {
+        "title": "Local Anesthetics (TPD4 p773-778)",
         "types": [
             {"name": "Lidocaine", "badge": "4.4 or 7 mg/kg", "hemodynamics": "2-3 Minutes", "summary": "TOP limit is 4 mg/kg. Allergy virtually nonexistent."},
             {"name": "Mepivacaine 3%", "badge": "4.4 mg/kg", "hemodynamics": "1.5-2 Minutes", "summary": "Most used in pediatric patients; no methylparaben."},
@@ -2254,8 +2254,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Dyclonine", "badge": "Ketone", "hemodynamics": "Topical Only", "summary": "For patients allergic to the other groups."}
         ]
     },
-    "surg_ch61_theories": {
-        "title": "Theory Explorer (TPD4 p772)",
+    "surg_ch61_basics_mechanism": {
+        "title": "Theories (TPD4 p772)",
         "types": [
             {"name": "Acetylcholine", "badge": "Dettbarn 1967", "hemodynamics": "Discarded", "summary": "No role along the nerve."},
             {"name": "Calcium Displacement", "badge": "Goldman 1966", "hemodynamics": "Discarded", "summary": "Calcium level does not change potency."},
@@ -2265,7 +2265,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "surg_ch61_newer_devices": {
-        "title": "Gentler Injection Explorer (TPD4 p786-788)",
+        "title": "Gentler Injection (TPD4 p786-788)",
         "types": [
             {"name": "VibraJect", "badge": "1995", "hemodynamics": "Clip-on Motor", "summary": "Studies divided: two found no benefit, one recommends it."},
             {"name": "DentalVibe", "badge": "Cordless", "hemodynamics": "Micro-oscillations", "summary": "Closes the pain gate, lights and retracts."},
@@ -2275,8 +2275,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Single Tooth Anesthesia", "badge": "2006", "hemodynamics": "Dynamic Pressure-Sensing", "summary": "Regulated pressure for PDL, AMSA and P-ASA injections."}
         ]
     },
-    "surg_ch61_blocks": {
-        "title": "Nerve Block Explorer (TPD4 p779-784)",
+    "surg_ch61_infiltration_maxillary": {
+        "title": "Nerve Blocks (TPD4 p779-784)",
         "types": [
             {"name": "Infraorbital", "badge": "Five Anterior Teeth", "hemodynamics": "0.5 cm Below the Notch", "summary": "Also the mesiobuccal root of the first molar."},
             {"name": "Posterior Superior Alveolar", "badge": "Molars", "hemodynamics": "1/2 to 3/4 Inch", "summary": "Up, in and back."},
@@ -2286,8 +2286,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Mental", "badge": "Lip and Chin", "hemodynamics": "5-6 mm", "summary": "Enter at the canine or first premolar."}
         ]
     },
-    "surg_ch60_sterilizers": {
-        "title": "Sterilizer Explorer (TPD4 p764-765)",
+    "surg_ch60_sterilization_disinfection": {
+        "title": "Sterilizer (TPD4 p764-765)",
         "types": [
             {"name": "Autoclave", "badge": "121 C, 15 psi", "hemodynamics": "15-20 Minutes", "summary": "Most common and reliable; corrodes carbon steel."},
             {"name": "Fast Autoclave", "badge": "134 C, 30 psi", "hemodynamics": "3-5 Minutes", "summary": "Same steam, shorter time."},
@@ -2297,8 +2297,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Flash", "badge": "Unwrapped", "hemodynamics": "Limited Use", "summary": "Only with cleaning, monitoring and aseptic transport."}
         ]
     },
-    "surg_ch60_waste": {
-        "title": "Waste Bag Explorer (TPD4 p767)",
+    "surg_ch60_biowaste_osha": {
+        "title": "Waste Bag (TPD4 p767)",
         "types": [
             {"name": "Yellow", "badge": "Tissue, Teeth", "hemodynamics": "Incineration", "summary": "Also deep burial."},
             {"name": "Red", "badge": "Linen, Instruments", "hemodynamics": "Autoclave", "summary": "Never incinerated."},
@@ -2306,8 +2306,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Black", "badge": "Casts, Alginate", "hemodynamics": "Landfill", "summary": "Points to Remember: municipal solid waste."}
         ]
     },
-    "growth_ch13_hormones": {
-        "title": "Growth Hormone Group Explorer (TPD4 p160)",
+    "growth_ch13_factors": {
+        "title": "Growth Hormone Groups (TPD4 p160)",
         "types": [
             {"name": "Group I", "badge": "Skeletal Growth", "hemodynamics": "GH, Insulin, Thyrotropic", "summary": "Dwarfism, cretinism, acromegaly, gigantism."},
             {"name": "Group II", "badge": "Ossification", "hemodynamics": "Parathormone", "summary": "Resorption, vitamin D, calcium absorption."},
@@ -2315,8 +2315,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Group IV", "badge": "Miscellaneous", "hemodynamics": "Prolactin", "summary": "Synthesis of milk."}
         ]
     },
-    "growth_ch13_scammon": {
-        "title": "Scammon's Curve Explorer (TPD4 p162-163)",
+    "growth_ch13_pattern_scammon": {
+        "title": "Scammon's Curve (TPD4 p162-163)",
         "types": [
             {"name": "General", "badge": "S Shaped", "hemodynamics": "Ends 18-20 Years", "summary": "Stature, weight, bone, muscle."},
             {"name": "Neural", "badge": "Early", "hemodynamics": "Adult by 6-7 Years", "summary": "Brain, eyes, upper face."},
@@ -2324,8 +2324,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Lymphoid", "badge": "Overshoots", "hemodynamics": "Almost 200 Percent", "summary": "Involutes by 18 years."}
         ]
     },
-    "growth_ch13_trends": {
-        "title": "Tweed's Growth Trend Explorer (TPD4 p163-164)",
+    "growth_ch13_spurts_trends": {
+        "title": "Tweed's Growth Trend (TPD4 p163-164)",
         "types": [
             {"name": "Type A", "badge": "Together", "hemodynamics": "ANB Same", "summary": "No treatment if class I and ANB up to 4.5."},
             {"name": "A Subdivision", "badge": "Maxilla Protrudes", "hemodynamics": "ANB Over 4.5", "summary": "Restrict the maxilla; good prognosis."},
@@ -2335,8 +2335,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "C Subdivision", "badge": "Mandible Ahead", "hemodynamics": "Incisors Tip", "summary": "Lower lingually, upper labially."}
         ]
     },
-    "growth_ch13_handwrist": {
-        "title": "Hand-Wrist Stage Explorer (TPD4 p168)",
+    "growth_ch13_skeletal_age": {
+        "title": "Hand-Wrist Stages (TPD4 p168)",
         "types": [
             {"name": "Stage 1", "badge": "M 10.6 / F 8.1", "hemodynamics": "Index Proximal Phalanx", "summary": "Epiphysis equals diaphysis."},
             {"name": "Stage 2", "badge": "M 12.0 / F 8.1", "hemodynamics": "Middle Phalanx", "summary": "Epiphysis equals diaphysis."},
@@ -2349,8 +2349,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Stage 9", "badge": "M 18.5 / F 16.0", "hemodynamics": "Radius Fuses", "summary": "Skeletal growth ends."}
         ]
     },
-    "growth_ch13_demirjian": {
-        "title": "Demirjian Stage Explorer (TPD4 p170)",
+    "growth_ch13_dental_age": {
+        "title": "Demirjian Stages (TPD4 p170)",
         "types": [
             {"name": "A", "badge": "Calcification", "hemodynamics": "Top of Crypt", "summary": "First points."},
             {"name": "B", "badge": "Cusps Fuse", "hemodynamics": "Occlusal Surface", "summary": "Outline forms."},
@@ -2362,8 +2362,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "H", "badge": "Apex Closed", "hemodynamics": "Even Membrane", "summary": "Development complete."}
         ]
     },
-    "growth_ch12_periods": {
-        "title": "Prenatal Period Explorer (TPD4 p148-151)",
+    "growth_ch12_prenatal_periods": {
+        "title": "Prenatal Periods (TPD4 p148-151)",
         "types": [
             {"name": "Ovum", "badge": "First 7 Days", "hemodynamics": "Preimplantation", "summary": "Morula, blastocyst, implantation."},
             {"name": "Presomite", "badge": "8-21 Days", "hemodynamics": "Germ Disc", "summary": "Primitive streak forms mesoderm."},
@@ -2372,8 +2372,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Fetus", "badge": "9 Weeks to Birth", "hemodynamics": "Growth", "summary": "Primary teeth calcify from 13 to 15 weeks."}
         ]
     },
-    "growth_ch12_processes": {
-        "title": "Facial Process Explorer (TPD4 p152-154)",
+    "growth_ch12_face_palate": {
+        "title": "Facial Process (TPD4 p152-154)",
         "types": [
             {"name": "Frontonasal", "badge": "Forebrain Cover", "hemodynamics": "Median Upper Lip", "summary": "Also nose and primary palate."},
             {"name": "Medial Nasal", "badge": "Nasal Pit Edge", "hemodynamics": "Primary Palate", "summary": "Fuses with the maxillary process."},
@@ -2383,8 +2383,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Hypobranchial Eminence", "badge": "Copula", "hemodynamics": "Posterior Tongue", "summary": "Cranial part only."}
         ]
     },
-    "growth_ch12_mandible_parts": {
-        "title": "Mandibular Growth Explorer (TPD4 p156-157)",
+    "growth_ch12_mandible": {
+        "title": "Mandibular Growth (TPD4 p156-157)",
         "types": [
             {"name": "Ramus", "badge": "+ Behind", "hemodynamics": "- In Front", "summary": "Makes room for molars."},
             {"name": "Body", "badge": "+ Lower Border", "hemodynamics": "Old Ramus", "summary": "Lengthens posteriorly."},
@@ -2394,8 +2394,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Chin", "badge": "- Above", "hemodynamics": "Puberty", "summary": "Prominent late."}
         ]
     },
-    "growth_ch12_fontanelles": {
-        "title": "Fontanelle Explorer (TOP p57)",
+    "growth_ch12_neonatal_skull": {
+        "title": "Fontanelles (TOP p57)",
         "types": [
             {"name": "Anterior", "badge": "18-24 Months", "hemodynamics": "Frontal and Parietals", "summary": "Closes last; blood sampling landmark."},
             {"name": "Posterior", "badge": "2 Months", "hemodynamics": "Occipital and Parietals", "summary": "Closes first."},
@@ -2403,8 +2403,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Mastoid", "badge": "12 Months", "hemodynamics": "Paired", "summary": "Begins at 1 to 2 months."}
         ]
     },
-    "growth_ch12_reflexes": {
-        "title": "Orofacial Reflex Explorer (TOP p64-65)",
+    "growth_ch12_newborn_features": {
+        "title": "Orofacial Reflexes (TOP p64-65)",
         "types": [
             {"name": "Swallowing", "badge": "12 1/2 Weeks IU", "hemodynamics": "First", "summary": "Full at 32 to 36 weeks."},
             {"name": "Gag", "badge": "18 1/2 Weeks IU", "hemodynamics": "Protective", "summary": "Posterior third of tongue."},
@@ -2414,8 +2414,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Mastication", "badge": "Conditioned", "hemodynamics": "Learned", "summary": "Guided by TMJ and ligament."}
         ]
     },
-    "growth_ch11_theories": {
-        "title": "Growth Theory Explorer (TPD4 p143-146)",
+    "growth_ch11_genetic_scott_sicher": {
+        "title": "Growth Theories (TPD4 p143-146)",
         "types": [
             {"name": "Bone Remodeling", "badge": "Brash 1930", "hemodynamics": "Bone Surfaces", "summary": "Cannot explain sutures or condyle."},
             {"name": "Genetic", "badge": "Brodie 1940", "hemodynamics": "Genes", "summary": "Genes control all growth."},
@@ -2427,8 +2427,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Neurotrophism", "badge": "Behrents 1976", "hemodynamics": "Axoplasm", "summary": "Reported negligible in TOP."}
         ]
     },
-    "growth_ch11_matrix": {
-        "title": "Functional Matrix Explorer (TPD4 p144-145)",
+    "growth_ch11_functional_matrix": {
+        "title": "Functional Matrix (TPD4 p144-145)",
         "types": [
             {"name": "Periosteal Matrix", "badge": "Direct, Active", "hemodynamics": "Transformation", "summary": "Nonskeletal units next to bone."},
             {"name": "Neurocranial Capsule", "badge": "Skin to Dura", "hemodynamics": "Translation", "summary": "Expands with the brain."},
@@ -2437,8 +2437,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Macroskeletal Unit", "badge": "Maxilla", "hemodynamics": "Adjacent Bones", "summary": "Several bones, one unit."}
         ]
     },
-    "growth_ch11_limborgh": {
-        "title": "Van Limborgh Factor Explorer (TPD4 p145)",
+    "growth_ch11_limborgh_cybernetics": {
+        "title": "Van Limborgh Factors (TPD4 p145)",
         "types": [
             {"name": "Intrinsic Genetic", "badge": "Local", "hemodynamics": "Skeletal Unit", "summary": "Genes of the bone itself."},
             {"name": "Local Epigenetic", "badge": "Adjacent", "hemodynamics": "Brain, Eyes", "summary": "Genetic control from neighbors."},
@@ -2447,8 +2447,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "General Environmental", "badge": "Outside", "hemodynamics": "Nutrition, Oxygen", "summary": "Nongenetic, general."}
         ]
     },
-    "growth_ch11_enlow": {
-        "title": "Enlow Counterpart Explorer (TPD4 p146)",
+    "growth_ch11_definitions_principles": {
+        "title": "Enlow Counterpart (TPD4 p146)",
         "types": [
             {"name": "Nasomaxillary Complex", "badge": "Counterpart", "hemodynamics": "Anterior Cranial Fossa", "summary": "Grow in relation."},
             {"name": "Maxillary Arch", "badge": "Counterpart", "hemodynamics": "Mandibular Arch", "summary": "Arch to arch."},
@@ -2456,29 +2456,24 @@ CLASSIFICATION_PRESETS = {
             {"name": "Maxillary Tuberosity", "badge": "Counterpart", "hemodynamics": "Lingual Tuberosity", "summary": "Posterior growth sites."}
         ]
     },
-    "growth_ch10_motor": {
-        "title": "Gross Motor Milestone Explorer (TPD4 p127)",
+    "growth_ch10_motor_milestones": {
+        "title": "Motor milestones and grasp (TPD4 p127, p130-131)",
         "types": [
             {"name": "Neck Holding", "badge": "3 Months", "hemodynamics": "First Control", "summary": "Cephalic part gains control first."},
             {"name": "Sits without Support", "badge": "8 Months", "hemodynamics": "Moro Gone", "summary": "7 months in the age chart; 40 weeks in TOP."},
             {"name": "Stands with Support", "badge": "9 Months", "hemodynamics": "Cortical Control", "summary": "Equilibrium responses appear."},
             {"name": "Walks without Support", "badge": "13 Months", "hemodynamics": "Independent", "summary": "15 months in TOP."},
             {"name": "Runs", "badge": "18 Months", "hemodynamics": "Change of Direction", "summary": "Coordinated movement."},
-            {"name": "Rides Tricycle", "badge": "36 Months", "hemodynamics": "Both Books Agree", "summary": "Pedals and balances."}
+            {"name": "Rides Tricycle", "badge": "36 Months", "hemodynamics": "Both Books Agree", "summary": "Pedals and balances."},
+            {"name": "Grasp: Primitive Grasp", "badge": "Birth", "hemodynamics": "Reflex", "summary": "No voluntary use of the hands."},
+            {"name": "Grasp: Bidextrous", "badge": "5 Months", "hemodynamics": "Ulnar Palm", "summary": "Both hands; transfer through the mouth."},
+            {"name": "Grasp: Palmar", "badge": "7 Months", "hemodynamics": "Radial Palm", "summary": "Crude grasp from the palm."},
+            {"name": "Grasp: Scissors", "badge": "8 Months", "hemodynamics": "Four Fingers", "summary": "All four fingers against the thumb."},
+            {"name": "Grasp: Pincer", "badge": "9 Months", "hemodynamics": "Index and Thumb", "summary": "Picks up a pellet."}
         ]
     },
-    "growth_ch10_grasp": {
-        "title": "Grasp Explorer (TPD4 p130-131)",
-        "types": [
-            {"name": "Primitive Grasp", "badge": "Birth", "hemodynamics": "Reflex", "summary": "No voluntary use of the hands."},
-            {"name": "Bidextrous", "badge": "5 Months", "hemodynamics": "Ulnar Palm", "summary": "Both hands; transfer through the mouth."},
-            {"name": "Palmar", "badge": "7 Months", "hemodynamics": "Radial Palm", "summary": "Crude grasp from the palm."},
-            {"name": "Scissors", "badge": "8 Months", "hemodynamics": "Four Fingers", "summary": "All four fingers against the thumb."},
-            {"name": "Pincer", "badge": "9 Months", "hemodynamics": "Index and Thumb", "summary": "Picks up a pellet."}
-        ]
-    },
-    "growth_ch10_reflex": {
-        "title": "Neonatal Reflex Explorer (TPD4 p128)",
+    "growth_ch10_reflexes_red_flags": {
+        "title": "Neonatal Reflexes (TPD4 p128)",
         "types": [
             {"name": "Rooting", "badge": "Stroke the Cheek", "hemodynamics": "Birth to 6-12 Months", "summary": "Head turns, mouth opens."},
             {"name": "Moro", "badge": "Loud Noise", "hemodynamics": "To 16 Weeks", "summary": "Limbs thrown out, then pulled in."},
@@ -2490,8 +2485,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Landau", "badge": "Placed on Stomach", "hemodynamics": "3 to 12 Months", "summary": "Back arches, head raises."}
         ]
     },
-    "growth_ch10_red_flags": {
-        "title": "Red Flag Explorer (TPD4 p133-134)",
+    "growth_ch10_age_chart": {
+        "title": "Red Flags (TPD4 p133-134)",
         "types": [
             {"name": "Motor", "badge": "4, 9, 18 Months", "hemodynamics": "Head, Sit, Walk", "summary": "No head control, sitting or walking."},
             {"name": "Cognitive", "badge": "2 to 36 Months", "hemodynamics": "Fixation to Speech", "summary": "No single words by 24 months."},
@@ -2499,8 +2494,8 @@ CLASSIFICATION_PRESETS = {
             {"name": "Any Age", "badge": "Loss of Skill", "hemodynamics": "Refer", "summary": "Loss of babbling, speech or social skills."}
         ]
     },
-    "growth_ch10_prediction": {
-        "title": "Growth Prediction Explorer (TOP p71-73)",
+    "growth_ch10_puberty_prediction": {
+        "title": "Growth Prediction (TOP p71-73)",
         "types": [
             {"name": "Girls' Peak", "badge": "10-12 Years", "hemodynamics": "Lower Peak", "summary": "Maximum growth the year before menarche."},
             {"name": "Boys' Peak", "badge": "13-14 Years", "hemodynamics": "Higher Peak", "summary": "Strength spurt follows height."},
@@ -2529,7 +2524,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch17_number_size": {
-        "title": "Number and Size Explorer (TOP p104-106)",
+        "title": "Number and Size (TOP p104-106)",
         "types": [
             {"name": "Hypodontia", "badge": "Missing Teeth", "hemodynamics": "Ectodermal Dysplasia", "summary": "Close the space or give a prosthesis."},
             {"name": "Hyperdontia", "badge": "Extra Teeth", "hemodynamics": "Lamina Overactive", "summary": "Surgical removal, then alignment."},
@@ -2538,7 +2533,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch17_shape": {
-        "title": "Shape Anomaly Explorer (TOP p106-109)",
+        "title": "Shape Anomalies (TOP p106-109)",
         "types": [
             {"name": "Gemination", "badge": "One Bud", "hemodynamics": "One Canal", "summary": "Tooth count normal."},
             {"name": "Fusion", "badge": "Two Buds", "hemodynamics": "Dentin Confluent", "summary": "Separate roots or canals."},
@@ -2550,7 +2545,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch17_structure": {
-        "title": "Structure Anomaly Explorer (TOP p109-112)",
+        "title": "Structure Anomalies (TOP p109-112)",
         "types": [
             {"name": "AI, Hypoplastic", "badge": "Thin Enamel", "hemodynamics": "Type I", "summary": "Pitted or ridged."},
             {"name": "AI, Hypomaturation", "badge": "Soft, Chips", "hemodynamics": "Type II", "summary": "Mottled white, brown or yellow."},
@@ -2560,7 +2555,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch16_gum_pads": {
-        "title": "Gum Pad Landmark Explorer (TPD4 p197; TOP p60-61)",
+        "title": "Gum Pad Landmarks (TPD4 p197; TOP p60-61)",
         "types": [
             {"name": "Dental Groove", "badge": "Labial and Lingual", "hemodynamics": "Dental Lamina", "summary": "Separates the two parts of the pad."},
             {"name": "Gingival Groove", "badge": "Palatal Limit", "hemodynamics": "Inner Border", "summary": "Separates the upper pad from the palate."},
@@ -2569,7 +2564,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch16_primary_dentition": {
-        "title": "Primary Spacing Explorer (TPD4 p198-199)",
+        "title": "Primary Spacing (TPD4 p198-199)",
         "types": [
             {"name": "Upper Primate Space", "badge": "Mesial to C", "hemodynamics": "Between B and C", "summary": "Also called simian or anthropoid."},
             {"name": "Lower Primate Space", "badge": "Distal to C", "hemodynamics": "Between C and D", "summary": "Closed by the early mesial shift."},
@@ -2579,7 +2574,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch16_terminal_planes": {
-        "title": "Terminal Plane Explorer (TPD4 p199-203)",
+        "title": "Terminal Planes (TPD4 p199-203)",
         "types": [
             {"name": "Flush", "badge": "74 Percent", "hemodynamics": "End to End First", "summary": "Class I in 56 percent."},
             {"name": "Mesial Step", "badge": "14 Percent", "hemodynamics": "Class I", "summary": "Class III possible with growth."},
@@ -2589,7 +2584,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch16_mixed_dentition": {
-        "title": "Mixed Dentition Explorer (TPD4 p201-204)",
+        "title": "Mixed Dentition (TPD4 p201-204)",
         "types": [
             {"name": "First Transitional", "badge": "6 to 8 1/2 Years", "hemodynamics": "Molars, Incisors", "summary": "Incisor liability 7 and 5 mm."},
             {"name": "Intertransitional", "badge": "1 1/2 Years", "hemodynamics": "Stable", "summary": "Only attrition of primary teeth."},
@@ -2599,7 +2594,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch16_self_correcting": {
-        "title": "Self-Correcting Anomaly Explorer (TPD4 p208-209; TOP p125)",
+        "title": "Self-Correcting Anomalies (TPD4 p208-209; TOP p125)",
         "types": [
             {"name": "Predentate", "badge": "Open Bite", "hemodynamics": "Primary Incisors", "summary": "Also retrognathic mandible, infantile swallow."},
             {"name": "Primary", "badge": "Deep Bite", "hemodynamics": "Molars Erupt", "summary": "Also flush plane and spacing."},
@@ -2608,7 +2603,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch16_permanent_andrews": {
-        "title": "Andrews' Key Explorer (TPD4 p206-207)",
+        "title": "Andrews' Key (TPD4 p206-207)",
         "types": [
             {"name": "Key 1", "badge": "Molar Relation", "hemodynamics": "MB Cusp in Groove", "summary": "Distobuccal cusp meets the lower second molar."},
             {"name": "Key 2", "badge": "Angulation", "hemodynamics": "Gingival Part Distal", "summary": "Mesiodistal tip of the crown."},
@@ -2619,7 +2614,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch15_teething_signs": {
-        "title": "Teething History Explorer (TPD4 p188-189)",
+        "title": "Teething History (TPD4 p188-189)",
         "types": [
             {"name": "Hippocrates", "badge": "4th Century BC", "hemodynamics": "First Treatise", "summary": "Itching gums, fever, convulsions, diarrhea."},
             {"name": "Soranus", "badge": "117 AD", "hemodynamics": "Hare's Brain", "summary": "Remedy used until the 17th century."},
@@ -2629,7 +2624,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch15_teething_management": {
-        "title": "Teething Remedy Explorer (TPD4 p190-191)",
+        "title": "Teething Remedies (TPD4 p190-191)",
         "types": [
             {"name": "Teething Ring", "badge": "Chilled, Solid", "hemodynamics": "Pressure", "summary": "Tie to clothing, never the neck."},
             {"name": "Lignocaine Gel", "badge": "7.5 mm", "hemodynamics": "Six a Day", "summary": "20 minutes between applications."},
@@ -2639,7 +2634,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch15_eruption_problems": {
-        "title": "Teething Problem Explorer (TPD4 p191-195)",
+        "title": "Teething Problems (TPD4 p191-195)",
         "types": [
             {"name": "Eruption Hematoma", "badge": "Bluish Purple", "hemodynamics": "Self-Limited", "summary": "Primary second molar and first permanent molar."},
             {"name": "Eruption Sequestrum", "badge": "Cementum-Like", "hemodynamics": "Central Fossa", "summary": "First permanent molar."},
@@ -2648,7 +2643,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch15_natal_neonatal": {
-        "title": "Hebling's Category Explorer, 1997 (TPD4 p193)",
+        "title": "Hebling's Categories, 1997 (TPD4 p193)",
         "types": [
             {"name": "Category 1", "badge": "Shell Crown", "hemodynamics": "No Root", "summary": "Held loosely by a rim of mucosa."},
             {"name": "Category 2", "badge": "Solid Crown", "hemodynamics": "Little or No Root", "summary": "Held loosely by mucosa."},
@@ -2657,7 +2652,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch14_evolution_development": {
-        "title": "Tooth Evolution Explorer (TOP p92)",
+        "title": "Tooth Evolution (TOP p92)",
         "types": [
             {"name": "Haplodont", "badge": "Reptilian", "hemodynamics": "Single Cone", "summary": "Many teeth; jaw works as a single hinge."},
             {"name": "Triconodont", "badge": "Early Mammal", "hemodynamics": "Three Cusps in Line", "summary": "Large original cusp in the center."},
@@ -2666,7 +2661,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch14_eruption_phases": {
-        "title": "Stages of Eruption Explorer, Noyes and Schour (TPD4 p178)",
+        "title": "Stages of Eruption, Noyes and Schour (TPD4 p178)",
         "types": [
             {"name": "Stage I", "badge": "Preparatory", "hemodynamics": "Crypt Opens", "summary": "Bone crypt opens."},
             {"name": "Stage II", "badge": "Migration", "hemodynamics": "Toward Epithelium", "summary": "Tooth moves to the oral epithelium."},
@@ -2677,7 +2672,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch14_eruption_theories": {
-        "title": "Theories of Eruption Explorer (TPD4 p181)",
+        "title": "Theories of Eruption (TPD4 p181)",
         "types": [
             {"name": "Root Elongation", "badge": "Hunter 1778", "hemodynamics": "Push from Below", "summary": "Rootless teeth still erupt."},
             {"name": "Muscular Pressure", "badge": "Berten", "hemodynamics": "Cheeks and Lips", "summary": "Fails in facial paralysis."},
@@ -2688,7 +2683,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch14_shedding": {
-        "title": "Shedding Explorer (TPD4 p180-183; TOP p101)",
+        "title": "Shedding (TPD4 p180-183; TOP p101)",
         "types": [
             {"name": "Anterior Teeth", "badge": "Lingual Apex", "hemodynamics": "Then Horizontal", "summary": "Germ lies lingual to the apical third."},
             {"name": "Posterior Teeth", "badge": "Between Roots", "hemodynamics": "Bone First", "summary": "Premolar crown sits between the roots."},
@@ -2698,7 +2693,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch14_chronology": {
-        "title": "Eruption Age Explorer (TPD4 p183-187)",
+        "title": "Eruption Age (TPD4 p183-187)",
         "types": [
             {"name": "Lower A", "badge": "6 Months", "hemodynamics": "First Primary Tooth", "summary": "Root complete at 1 1/2 years."},
             {"name": "Upper E", "badge": "24 Months", "hemodynamics": "Last Primary Tooth", "summary": "Root complete at 3 years."},
@@ -2709,7 +2704,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "dent_ch14_dental_age_factors": {
-        "title": "Dental Age and Eruption Factors Explorer (TOP p102-103)",
+        "title": "Dental Age and Eruption Factors (TOP p102-103)",
         "types": [
             {"name": "Birth to 9 Years", "badge": "46 44 43 11", "hemodynamics": "Selected Teeth", "summary": "Take the mean of the four ages."},
             {"name": "10 Years Onwards", "badge": "47 44 43 13", "hemodynamics": "Selected Teeth", "summary": "Closed apices cannot be used."},
@@ -2719,7 +2714,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch37_removable_basics": {
-        "title": "Removable Appliance Part Explorer (TPD4 p491)",
+        "title": "Removable Appliance Part (TPD4 p491)",
         "types": [
             {"name": "Retentive", "badge": "Clasp", "hemodynamics": "Anchor Unit", "summary": "Holds the appliance in position."},
             {"name": "Active", "badge": "Bow, Spring, Screw", "hemodynamics": "Tooth Movement", "summary": "Moves the teeth."},
@@ -2727,7 +2722,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch37_clasps": {
-        "title": "Clasp Explorer (TPD4 p493)",
+        "title": "Clasps (TPD4 p493)",
         "types": [
             {"name": "Circumferential", "badge": "0.7 mm", "hemodynamics": "Buccal Cervical", "summary": "Simplest; not on partially erupted teeth."},
             {"name": "Jackson's", "badge": "1906", "hemodynamics": "Full, U-Clasp", "summary": "Not on partially erupted teeth."},
@@ -2737,7 +2732,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch37_adams_clasp": {
-        "title": "Adam's Modification Explorer (TPD4 p492)",
+        "title": "Adam's Modifications (TPD4 p492)",
         "types": [
             {"name": "Single arrowhead", "badge": "Partly Erupted", "hemodynamics": "Mesial Undercut", "summary": "Bridge encircles the tooth distally."},
             {"name": "Extra arrowhead", "badge": "More Retention", "hemodynamics": "Soldered", "summary": "Placed on the adjacent tooth."},
@@ -2747,7 +2742,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch37_springs_retractors": {
-        "title": "Canine Retractor Explorer (TPD4 p495)",
+        "title": "Canine Retractors (TPD4 p495)",
         "types": [
             {"name": "Palatal", "badge": "0.6 mm", "hemodynamics": "Palatal Canine", "summary": "3 mm helix; open 2 mm at a time."},
             {"name": "Buccal self-supported", "badge": "0.7 mm", "hemodynamics": "Buccal Canine", "summary": "Active arm away from the tissue."},
@@ -2756,7 +2751,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch37_labial_bow": {
-        "title": "Labial Bow Explorer (TPD4 p496)",
+        "title": "Labial Bow (TPD4 p496)",
         "types": [
             {"name": "Short", "badge": "Minor Overjet", "hemodynamics": "Space Closure", "summary": "Also for retention."},
             {"name": "Long", "badge": "Distal to Canine", "hemodynamics": "Guides Canine", "summary": "Closes space distal to the canine."},
@@ -2766,7 +2761,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch37_hawley": {
-        "title": "Hawley's Modification Explorer (TPD4 p497)",
+        "title": "Hawley's Modifications (TPD4 p497)",
         "types": [
             {"name": "Plain", "badge": "Retainer", "hemodynamics": "Passive or Active", "summary": "Base, Adam's clasps, labial bow."},
             {"name": "Anterior bite plane", "badge": "Deep Bite", "hemodynamics": "1 to 2 mm Gap", "summary": "Lower posterior teeth erupt."},
@@ -2775,7 +2770,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch37_oral_screen": {
-        "title": "Oral Screen Step Explorer (TPD4 p496)",
+        "title": "Oral Screen Steps (TPD4 p496)",
         "types": [
             {"name": "ENT clearance", "badge": "First", "hemodynamics": "Nose Clear", "summary": "Rule out adenoids, polyp, deviated septum."},
             {"name": "50 holes", "badge": "Start", "hemodynamics": "Acclimatize", "summary": "Air still passes through the mouth."},
@@ -2784,7 +2779,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch34_arch_width": {
-        "title": "Arch Width Index Explorer (TPD4 p436-437)",
+        "title": "Arch Width Indices (TPD4 p436-437)",
         "types": [
             {"name": "Pont premolar", "badge": "SI x 100 / 80", "hemodynamics": "Distal Pits", "summary": "Upper first premolar width."},
             {"name": "Pont molar", "badge": "SI x 100 / 64", "hemodynamics": "Mesial Pits", "summary": "The 3rd edition misprinted 84 (TPD p409)."},
@@ -2793,7 +2788,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch34_carey_howe": {
-        "title": "Discrepancy Explorer (TPD4 p438-439)",
+        "title": "Discrepancy (TPD4 p438-439)",
         "types": [
             {"name": "0 to 2.5 mm", "badge": "Strip", "hemodynamics": "No Extraction", "summary": "Proximal stripping."},
             {"name": "2.5 to 5 mm", "badge": "Second Premolars", "hemodynamics": "Extraction", "summary": "Extract second premolars."},
@@ -2803,7 +2798,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch34_tooth_size": {
-        "title": "Tooth Size Ratio Explorer (TPD4 p439-440)",
+        "title": "Tooth Size Ratio (TPD4 p439-440)",
         "types": [
             {"name": "Overall ratio", "badge": "91.3", "hemodynamics": "12 Teeth", "summary": "Lower 12 over upper 12."},
             {"name": "Anterior ratio", "badge": "77.2", "hemodynamics": "6 Teeth", "summary": "Lower 6 over upper 6."},
@@ -2812,7 +2807,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch34_mixed_dentition": {
-        "title": "Mixed Dentition Method Explorer (TPD4 p440-444)",
+        "title": "Mixed Dentition Methods (TPD4 p440-444)",
         "types": [
             {"name": "Huckaba", "badge": "Y1 = X1 x Y2 / X2", "hemodynamics": "Cast and Film", "summary": "Corrects enlargement."},
             {"name": "Hixon and Oldfather", "badge": "Chart", "hemodynamics": "Paralleling Film", "summary": "Incisors plus premolars of one side."},
@@ -2822,7 +2817,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch34_moyers": {
-        "title": "Moyer's Chart Explorer, 75 Percent Level (TPD4 p442)",
+        "title": "Moyer's Chart, 75 Percent Levels (TPD4 p442)",
         "types": [
             {"name": "Boy, 22.0 mm", "badge": "21.4 Lower", "hemodynamics": "21.5 Upper", "summary": "Per quadrant."},
             {"name": "Boy, 23.0 mm", "badge": "21.9 Lower", "hemodynamics": "22.0 Upper", "summary": "Per quadrant."},
@@ -2831,7 +2826,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch34_total_space": {
-        "title": "Total Space Area Explorer (TPD4 p441, p443)",
+        "title": "Total Space Area (TPD4 p441, p443)",
         "types": [
             {"name": "Anterior", "badge": "TMIA x 0.8", "hemodynamics": "Incisors, Canines", "summary": "Also lip, chin and Z angle."},
             {"name": "Middle", "badge": "Curve", "hemodynamics": "Premolars, First Molar", "summary": "Level the curve of occlusion."},
@@ -2839,7 +2834,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch33_myofunctional_basics": {
-        "title": "Functional Appliance Group Explorer (TPD4 p424-425)",
+        "title": "Functional Appliance Groups (TPD4 p424-425)",
         "types": [
             {"name": "Tooth-borne passive", "badge": "No Springs", "hemodynamics": "Muscle Stretch", "summary": "Activator, bionator, Herbst."},
             {"name": "Tooth-borne active", "badge": "Springs, Screws", "hemodynamics": "Added Force", "summary": "Modified activator; twin block in TOP."},
@@ -2850,7 +2845,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch33_vestibular_screen_lip_bumper": {
-        "title": "Screening Appliance Explorer (TPD4 p426, p431)",
+        "title": "Screening Appliances (TPD4 p426, p431)",
         "types": [
             {"name": "Vestibular screen", "badge": "Basic", "hemodynamics": "Labial Folds", "summary": "Stops sucking habits and lip dysfunction."},
             {"name": "With breathing holes", "badge": "Mouth Breather", "hemodynamics": "Nasal Breathing", "summary": "Re-establishes nasal breathing."},
@@ -2860,7 +2855,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch33_activator": {
-        "title": "Activator Modification Explorer (TPD4 p427)",
+        "title": "Activator Modifications (TPD4 p427)",
         "types": [
             {"name": "Schwarz bow", "badge": "Elastic Bow", "hemodynamics": "Stepwise", "summary": "Gradual sagittal advancement."},
             {"name": "Wunderer", "badge": "Class III", "hemodynamics": "Anterior Screw", "summary": "Moves the maxillary part forward."},
@@ -2870,7 +2865,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch33_function_regulator": {
-        "title": "Frankel Type Explorer (TPD4 p428)",
+        "title": "Frankel Types (TPD4 p428)",
         "types": [
             {"name": "FR I", "badge": "Class I, II div 1", "hemodynamics": "Ia, Ib, Ic", "summary": "Ib up to 7 mm overjet, Ic above."},
             {"name": "FR II", "badge": "Class II div 1, 2", "hemodynamics": "Mandibular Deficiency", "summary": "For Class II divisions 1 and 2."},
@@ -2880,7 +2875,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch33_bionator": {
-        "title": "Bionator Type Explorer (TPD4 p428-429)",
+        "title": "Bionator Types (TPD4 p428-429)",
         "types": [
             {"name": "Standard", "badge": "Class II div 1", "hemodynamics": "Narrow Arches", "summary": "Anterior palate uncovered."},
             {"name": "Class III", "badge": "Reversed", "hemodynamics": "Palatal Arch Forward", "summary": "Wire in front of the lower incisors."},
@@ -2888,14 +2883,14 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch33_herbst_jasper": {
-        "title": "Fixed Functional Explorer (TPD4 p429-430)",
+        "title": "Fixed Functional (TPD4 p429-430)",
         "types": [
             {"name": "Herbst", "badge": "Rigid", "hemodynamics": "Tube and Plunger", "summary": "Upper molar to lower first premolar."},
             {"name": "Jasper jumper", "badge": "Flexible", "hemodynamics": "Coil Module", "summary": "Seven sizes, 26 to 38 mm."}
         ]
     },
     "ortho_ch33_twin_block": {
-        "title": "Twin Block Visit Explorer (TPD4 p433-434)",
+        "title": "Twin Block Visit (TPD4 p433-434)",
         "types": [
             {"name": "First visit", "badge": "Fit", "hemodynamics": "Measure Overjet", "summary": "Relieve the lingual flange."},
             {"name": "Second visit", "badge": "10 Days", "hemodynamics": "Trim Upper Block", "summary": "Lower molars 1 mm clear in deep bite."},
@@ -2906,7 +2901,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch33_headgear_chincap_pendulum": {
-        "title": "Orthopedic Appliance Explorer (TOP p431-433)",
+        "title": "Orthopedic Appliances (TOP p431-433)",
         "types": [
             {"name": "Headgear", "badge": "400 g a Side", "hemodynamics": "12-16 Hours", "summary": "Restricts the maxilla."},
             {"name": "Chin cap", "badge": "Class III", "hemodynamics": "Mandible", "summary": "Chin rotates down and back."},
@@ -2915,7 +2910,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch32_incipient_diagnosis": {
-        "title": "Swallowing Type Explorer (TOP p379)",
+        "title": "Swallowing Types (TOP p379)",
         "types": [
             {"name": "Infantile", "badge": "Teeth Apart", "hemodynamics": "Normal in Neonate", "summary": "Tongue between the gum pads, facial muscles contract."},
             {"name": "Mature", "badge": "Teeth Together", "hemodynamics": "Normal", "summary": "No facial or lip contraction."},
@@ -2925,7 +2920,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch32_incipient_stages": {
-        "title": "Leighton Spacing Explorer (TOP p382)",
+        "title": "Leighton Spacing (TOP p382)",
         "types": [
             {"name": "Crowded", "badge": "10 in 10", "hemodynamics": "Primary Crowding", "summary": "Permanent crowding is almost certain."},
             {"name": "No spaces", "badge": "7 in 10", "hemodynamics": "Closed Dentition", "summary": "High chance of crowding."},
@@ -2945,7 +2940,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch32_interceptive_procedures": {
-        "title": "Muscle Exercise Explorer (TPD4 p422)",
+        "title": "Muscle Exercise (TPD4 p422)",
         "types": [
             {"name": "Masseter", "badge": "Count to 10", "hemodynamics": "Clench", "summary": "Relax ten seconds, repeat until fatigued."},
             {"name": "Upper lip", "badge": "15-20 min", "hemodynamics": "Stretch", "summary": "Daily for 4 to 5 months."},
@@ -2955,7 +2950,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch32_space_crowding": {
-        "title": "Space Regainer Explorer (TOP p413-415)",
+        "title": "Space Regainers (TOP p413-415)",
         "types": [
             {"name": "Open coil", "badge": "Fixed", "hemodynamics": "Reciprocal", "summary": "Lower arch with the first premolar erupted."},
             {"name": "Sectional arch", "badge": "Fixed", "hemodynamics": "Up to 4 mm", "summary": "Second molar may be erupted."},
@@ -2965,7 +2960,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch32_crossbite": {
-        "title": "Anterior Crossbite Type Explorer (TPD4 p418-420)",
+        "title": "Anterior Crossbite Types (TPD4 p418-420)",
         "types": [
             {"name": "Dentoalveolar", "badge": "One Tooth", "hemodynamics": "Retained Tooth", "summary": "Tongue blade, Catalan, or posterior bite plane with Z spring."},
             {"name": "Functional", "badge": "Pseudo III", "hemodynamics": "Forward Shift", "summary": "Remove occlusal prematurities."},
@@ -2973,7 +2968,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch32_midline_diastema": {
-        "title": "Diastema Cause Explorer (TOP p425)",
+        "title": "Diastema Causes (TOP p425)",
         "types": [
             {"name": "Ugly duckling", "badge": "Normal", "hemodynamics": "Wait", "summary": "Closes with the permanent canines."},
             {"name": "Habit", "badge": "Thumb, Tongue", "hemodynamics": "Stop Habit", "summary": "May close within limits."},
@@ -2983,7 +2978,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch31_cephalometric_technique": {
-        "title": "Cephalometrics History Explorer (TPD4 p399)",
+        "title": "Cephalometrics History (TPD4 p399)",
         "types": [
             {"name": "Simon", "badge": "1922", "hemodynamics": "Photographic Technique", "summary": "Evaluated facial morphology."},
             {"name": "Rancini and Carrera", "badge": "1926", "hemodynamics": "Lateral Skull View", "summary": "First lateral view of the skull."},
@@ -2992,7 +2987,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch31_landmarks_planes": {
-        "title": "Reference Plane Explorer (TPD4 p403)",
+        "title": "Reference Planes (TPD4 p403)",
         "types": [
             {"name": "Frankfort", "badge": "Po-Or", "hemodynamics": "Horizontal", "summary": "Parallel to the floor during exposure."},
             {"name": "SN", "badge": "S-N", "hemodynamics": "Cranial Base", "summary": "Sella to nasion."},
@@ -3002,7 +2997,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch31_downs_analysis": {
-        "title": "Downs Skeletal Angle Explorer (TPD4 p403-405)",
+        "title": "Downs Skeletal Angle (TPD4 p403-405)",
         "types": [
             {"name": "Facial angle", "badge": "87.8", "hemodynamics": "82 to 95", "summary": "Increased in Class III, decreased in Class II."},
             {"name": "Convexity", "badge": "0", "hemodynamics": "-8.5 to 10", "summary": "Positive means a convex profile."},
@@ -3012,7 +3007,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch31_steiner_tweed_wits": {
-        "title": "Steiner and Tweed Value Explorer (TPD4 p406-409)",
+        "title": "Steiner and Tweed Value (TPD4 p406-409)",
         "types": [
             {"name": "SNA", "badge": "82", "hemodynamics": "Maxilla", "summary": "Larger: prognathic maxilla."},
             {"name": "SNB", "badge": "80", "hemodynamics": "Mandible", "summary": "Larger: prognathic mandible."},
@@ -3023,7 +3018,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch36_serial_extraction_basis": {
-        "title": "Serial Extraction History Explorer (TPD4 p484-485; TOP p416)",
+        "title": "Serial Extraction History (TPD4 p484-485; TOP p416)",
         "types": [
             {"name": "Bunon", "badge": "1743", "hemodynamics": "Essay on Diseases of Teeth", "summary": "Remove deciduous teeth for better alignment."},
             {"name": "Kjellgren", "badge": "1929", "hemodynamics": "Coined the Term", "summary": "Serial extraction."},
@@ -3033,7 +3028,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch36_serial_extraction_methods": {
-        "title": "Serial Extraction Method Explorer (TPD4 p487-489)",
+        "title": "Serial Extraction Methods (TPD4 p487-489)",
         "types": [
             {"name": "Dewel", "badge": "C-D-4", "hemodynamics": "8-9 Years", "summary": "One year between C and D."},
             {"name": "Tweed", "badge": "D-C-4", "hemodynamics": "8 Years", "summary": "Keeps C to hold back the canine."},
@@ -3043,7 +3038,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch36_timely_wilkinson_extraction": {
-        "title": "Extraction Type Explorer (TOP p416-419)",
+        "title": "Extraction Types (TOP p416-419)",
         "types": [
             {"name": "Serial", "badge": "Deciduous and 4", "hemodynamics": "Anterior Crowding", "summary": "10 mm or more."},
             {"name": "Timely", "badge": "Deciduous Only", "hemodynamics": "4-9 mm", "summary": "Stemm 1973."},
@@ -3052,7 +3047,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_preventive_interceptive": {
-        "title": "Preventive Measures Explorer (TOP p389-390)",
+        "title": "Preventive Measures (TOP p389-390)",
         "types": [
             {"name": "Parent Education", "badge": "Start before Birth", "hemodynamics": "First Contact", "summary": "Primary teeth matter as much as permanent ones."},
             {"name": "Caries Control", "badge": "Principal Cause", "hemodynamics": "Diet, Fluoride, Sealant", "summary": "Neglected caries leads to malocclusion."},
@@ -3061,7 +3056,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_space_loss": {
-        "title": "Tooth Loss Explorer (TPD4 p447-448; TOP p392-393)",
+        "title": "Tooth Loss (TPD4 p447-448; TOP p392-393)",
         "types": [
             {"name": "Maxillary D", "badge": "Canine Blocked Out", "hemodynamics": "6 and E Move Mesially", "summary": "3.2 mm lost by the third year."},
             {"name": "Maxillary E", "badge": "Second Premolar Impacted", "hemodynamics": "6 Swings Mesially", "summary": "8.0 mm lost by the third year."},
@@ -3071,7 +3066,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_space_planning": {
-        "title": "Space Analysis Explorer (TOP p395)",
+        "title": "Space Analysis (TOP p395)",
         "types": [
             {"name": "Moyer", "badge": "Most Common", "hemodynamics": "Arch in 4-6 Segments", "summary": "Uses size correlations."},
             {"name": "Radiographic", "badge": "Enlargement Ratio", "hemodynamics": "Mouth over X-ray", "summary": "Multiply by the unerupted image."},
@@ -3080,7 +3075,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_space_maintainer_classification": {
-        "title": "Appliance Choice Explorer (TPD4 p448-449)",
+        "title": "Appliance Choice (TPD4 p448-449)",
         "types": [
             {"name": "D Lost, Primary Dentition", "badge": "Band or Crown and Loop", "hemodynamics": "Both Arches", "summary": "Prevents loss in arch dimension."},
             {"name": "E Lost, 6 Unerupted", "badge": "Distal Shoe", "hemodynamics": "Both Arches", "summary": "Guides the first permanent molar."},
@@ -3090,7 +3085,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_band_construction": {
-        "title": "Band Material Explorer (TPD4 p454; TOP p397)",
+        "title": "Band Materials (TPD4 p454; TOP p397)",
         "types": [
             {"name": "Anterior", "badge": "0.003 Inch", "hemodynamics": "0.125 Wide", "summary": "2 inches long."},
             {"name": "Bicuspid", "badge": "0.004 Inch", "hemodynamics": "0.150 Wide", "summary": "2 inches long."},
@@ -3099,7 +3094,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_band_and_loop": {
-        "title": "Band and Loop Variant Explorer (TPD4 p461-462; TOP p401)",
+        "title": "Band and Loop Variants (TPD4 p461-462; TOP p401)",
         "types": [
             {"name": "Standard", "badge": "Band behind Space", "hemodynamics": "0.030-0.035 Inch", "summary": "Loop rests on the tooth in front."},
             {"name": "Crown and Loop", "badge": "Steel Crown", "hemodynamics": "Broken-down Abutment", "summary": "Loop joined to the crown."},
@@ -3111,7 +3106,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_arch_holding_appliances": {
-        "title": "Arch Holding Explorer (TPD4 p463-466; TOP p401-405)",
+        "title": "Arch Holding (TPD4 p463-466; TOP p401-405)",
         "types": [
             {"name": "Lingual Arch", "badge": "Mandible", "hemodynamics": "On Incisor Cingula", "summary": "Only after the lower laterals erupt."},
             {"name": "Hotz Arch", "badge": "U-Loop", "hemodynamics": "Regains Space", "summary": "Loops allow adjustment."},
@@ -3120,7 +3115,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_distal_shoe": {
-        "title": "Distal Shoe Explorer (TPD4 p466-471; TOP p403-405)",
+        "title": "Distal Shoe (TPD4 p466-471; TOP p403-405)",
         "types": [
             {"name": "Willet", "badge": "1932", "hemodynamics": "Bar Type", "summary": "Cast gold, now rarely used."},
             {"name": "Roche", "badge": "1942", "hemodynamics": "V-Shaped", "summary": "Crown or band and bar."},
@@ -3130,7 +3125,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_functional_anterior_bonded": {
-        "title": "Functional and Bonded Explorer (TPD4 p472-476; TOP p405-406)",
+        "title": "Functional and Bonded (TPD4 p472-476; TOP p405-406)",
         "types": [
             {"name": "Double Abutment", "badge": "Two Crowns", "hemodynamics": "0.030 Blue Elgiloy", "summary": "Pontic between crowns."},
             {"name": "Cantilever", "badge": "One Crown", "hemodynamics": "Occlusal Rest on D", "summary": "No tooth preparation."},
@@ -3140,7 +3135,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_removable_space_maintainers": {
-        "title": "Brauer Class Explorer (TPD4 p476-477)",
+        "title": "Brauer Class (TPD4 p476-477)",
         "types": [
             {"name": "Classes 1 and 2", "badge": "Unilateral", "hemodynamics": "Posterior", "summary": "1 maxillary, 2 mandibular."},
             {"name": "Classes 3 and 4", "badge": "Bilateral", "hemodynamics": "Posterior", "summary": "3 maxillary, 4 mandibular."},
@@ -3150,7 +3145,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_space_regainers": {
-        "title": "Space Regainer Explorer (TPD4 p478-481)",
+        "title": "Space Regainers (TPD4 p478-481)",
         "types": [
             {"name": "Jaffe 1963", "badge": "Sliding Section", "hemodynamics": "Light Spring", "summary": "Minor tooth movement."},
             {"name": "Gerber", "badge": "Open Coil Spring", "hemodynamics": "No Laboratory Work", "summary": "U tube and U wire."},
@@ -3164,7 +3159,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch35_newer_maintainers_research": {
-        "title": "Newer Maintainer Explorer (TPD4 p471, p478)",
+        "title": "Newer Maintainers (TPD4 p471, p478)",
         "types": [
             {"name": "E Z Maintainer", "badge": "Guray 2008", "hemodynamics": "Bonded, Adjustable", "summary": "NiTi coil can regain space."},
             {"name": "Prefabricated", "badge": "Saves Time", "hemodynamics": "No Laboratory", "summary": "Limited fit and high cost."},
@@ -3174,7 +3169,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch30_habit_classification": {
-        "title": "Habit Classification Explorer (TPD4 p379-380; TOP p435)",
+        "title": "Habit Classification (TPD4 p379-380; TOP p435)",
         "types": [
             {"name": "James 1923", "badge": "Useful, Harmful", "hemodynamics": "By Effect", "summary": "Normal function versus perverted stress."},
             {"name": "Kingsley 1958", "badge": "Three Groups", "hemodynamics": "Functional, Muscular", "summary": "The third group is combined."},
@@ -3184,7 +3179,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch30_thumb_sucking_etiology": {
-        "title": "Subtelny Type Explorer (TPD4 p381; TOP p436)",
+        "title": "Subtelny Types (TPD4 p381; TOP p436)",
         "types": [
             {"name": "Type A", "badge": "50%", "hemodynamics": "Pad on Palate", "summary": "Whole digit in; incisor contact present."},
             {"name": "Type B", "badge": "13-24%", "hemodynamics": "Vault Not Touched", "summary": "Incisor contact maintained."},
@@ -3193,7 +3188,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch30_thumb_sucking_management": {
-        "title": "Thumb Sucking Appliance Explorer (TPD4 p384-388; TOP p445-446)",
+        "title": "Thumb Sucking Appliances (TPD4 p384-388; TOP p445-446)",
         "types": [
             {"name": "Thumb Guard", "badge": "Extraoral", "hemodynamics": "Most Effective Outside", "summary": "Worn on the digit."},
             {"name": "Elbow Guard", "badge": "RURS, Shetty", "hemodynamics": "Musical Chip, 2015", "summary": "Thumb cannot reach the mouth."},
@@ -3205,7 +3200,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch30_tongue_thrusting": {
-        "title": "Swallow Explorer (Moyers, TPD4 p389)",
+        "title": "Swallow (Moyers, TPD4 p389)",
         "types": [
             {"name": "Infantile", "badge": "Gum Pads", "hemodynamics": "Buccinator", "summary": "Tongue lies between the pads."},
             {"name": "Transitional", "badge": "Mixed Pattern", "hemodynamics": "Early Mixed Dentition", "summary": "Infantile and mature together."},
@@ -3215,7 +3210,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch30_tongue_thrust_management": {
-        "title": "Tongue Therapy Explorer (TPD4 p391-392; TOP p449-452)",
+        "title": "Tongue Therapy (TPD4 p391-392; TOP p449-452)",
         "types": [
             {"name": "4S Exercise", "badge": "Spot First", "hemodynamics": "Salivate, Squeeze", "summary": "Ends with swallowing."},
             {"name": "Elastic", "badge": "5/16 Inch", "hemodynamics": "With Fruit Drop", "summary": "Held against the palate."},
@@ -3225,7 +3220,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch30_mouth_breathing": {
-        "title": "Mouth Breathing Explorer (TPD4 p392-393; TOP p453-455)",
+        "title": "Mouth Breathing (TPD4 p392-393; TOP p453-455)",
         "types": [
             {"name": "Obstructive", "badge": "Blocked Nose", "hemodynamics": "Necessity", "summary": "Remove the obstruction first."},
             {"name": "Habitual", "badge": "Nose Now Clear", "hemodynamics": "Force of Habit", "summary": "Exercises and oral screen."},
@@ -3235,7 +3230,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch30_bruxism": {
-        "title": "Bruxism Explorer (TPD4 p394; TOP p457-460)",
+        "title": "Bruxism (TPD4 p394; TOP p457-460)",
         "types": [
             {"name": "Diurnal", "badge": "Bruxomania", "hemodynamics": "Usually Silent", "summary": "With pencil, nail or cheek chewing."},
             {"name": "Nocturnal", "badge": "Subconscious", "hemodynamics": "Masseter Rhythm", "summary": "Most damaging in REM sleep."},
@@ -3245,7 +3240,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "ortho_ch30_lip_nail_self_injurious": {
-        "title": "Minor Habit Explorer (TPD4 p394-396; TOP p461-465)",
+        "title": "Minor Habits (TPD4 p394-396; TOP p461-465)",
         "types": [
             {"name": "Lip Sucking", "badge": "Whole Lip In", "hemodynamics": "Chapped Skin", "summary": "Not self-correcting."},
             {"name": "Mentalis Habit", "badge": "Vermilion Everted", "hemodynamics": "Contracture Line", "summary": "Variant of lip sucking."},
@@ -3255,7 +3250,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch56_rotary_systems": {
-        "title": "Rotary System Explorer (TPD4 p721-722)",
+        "title": "Rotary Systems (TPD4 p721-722)",
         "types": [
             {"name": "Light-speed", "badge": "1500 rpm", "hemodynamics": "Low Torque", "summary": "Too many instruments in sequence."},
             {"name": "ProFile", "badge": "1994", "hemodynamics": "150-300 rpm", "summary": "First rotary Ni-Ti; fractures."},
@@ -3266,7 +3261,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch56_pediatric_rotary_files": {
-        "title": "Pediatric Rotary File Explorer (TPD4 p723-729)",
+        "title": "Pediatric Rotary Files (TPD4 p723-729)",
         "types": [
             {"name": "Kedo D1", "badge": "Red 0.25", "hemodynamics": "4-8% Taper", "summary": "Narrower molar canals."},
             {"name": "Kedo E1", "badge": "Blue 0.30", "hemodynamics": "4-8% Taper", "summary": "Wider molar canals."},
@@ -3277,7 +3272,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch56_rotary_technique": {
-        "title": "Primary Molar Protocol Explorer (TPD4 p729-730; TPD p669-671)",
+        "title": "Primary Molar Protocol (TPD4 p729-730; TPD p669-671)",
         "types": [
             {"name": "SX", "badge": "Use", "hemodynamics": "Gradual Taper", "summary": "Selective, safe dentin removal."},
             {"name": "S1", "badge": "Avoid", "hemodynamics": "Too Small", "summary": "Does not prepare the canal."},
@@ -3288,7 +3283,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch53_classification_iso": {
-        "title": "Instrument Group Explorer (TPD4 p676)",
+        "title": "Instrument Groups (TPD4 p676)",
         "types": [
             {"name": "ISO Group I", "badge": "Hand Use", "hemodynamics": "Files, Broaches, Pluggers", "summary": "Hand instruments only."},
             {"name": "ISO Group II", "badge": "Engine Latch", "hemodynamics": "Lentulo-Spiral", "summary": "Engine driven."},
@@ -3298,7 +3293,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch53_basic_obturating": {
-        "title": "Basic Instrument Explorer (TPD4 p676-681)",
+        "title": "Basic Instruments (TPD4 p676-681)",
         "types": [
             {"name": "Endodontic Explorer", "badge": "Double Ended", "hemodynamics": "Straight and L-Shaped", "summary": "Orifices and remaining roof."},
             {"name": "Smooth Broach", "badge": "Miller Needle", "hemodynamics": "Flexible", "summary": "Pathfinder."},
@@ -3309,7 +3304,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch53_files_reamers": {
-        "title": "File Explorer (TPD4 p678-679)",
+        "title": "Files (TPD4 p678-679)",
         "types": [
             {"name": "K File", "badge": "Kerr 1904", "hemodynamics": "1.5-2.5 Flutes per mm", "summary": "Resists breakage, less flexible."},
             {"name": "Reamer", "badge": "0.5-1 Flute per mm", "hemodynamics": "Rotation", "summary": "More cutting efficiency."},
@@ -3320,7 +3315,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch53_irrigation": {
-        "title": "Irrigation Explorer (TPD4 p679-680)",
+        "title": "Irrigation (TPD4 p679-680)",
         "types": [
             {"name": "NaOCl", "badge": "Most Popular", "hemodynamics": "Hypochlorous Acid", "summary": "Throughout instrumentation."},
             {"name": "EDTA, Citric Acid", "badge": "2-3 Minutes", "hemodynamics": "Inorganic Part", "summary": "At the end, after NaOCl."},
@@ -3331,7 +3326,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch52_classification_thermal": {
-        "title": "Thermal Test Explorer (TPD4 p665-666)",
+        "title": "Thermal Tests (TPD4 p665-666)",
         "types": [
             {"name": "Ice", "badge": "5 Seconds", "hemodynamics": "Facial Surface", "summary": "Made in empty anesthetic cartridges."},
             {"name": "Refrigerant Spray", "badge": "Cotton Pellet", "hemodynamics": "1-3 s Faster", "summary": "DDM replaced because of ozone."},
@@ -3341,7 +3336,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch52_electric_pulp_test": {
-        "title": "Electric Pulp Test Explorer (TPD4 p666-668; TOP p340)",
+        "title": "Electric Pulp Tests (TPD4 p666-668; TOP p340)",
         "types": [
             {"name": "Principle", "badge": "Action Potential", "hemodynamics": "Nodes of Ranvier", "summary": "Myelinated fibers only."},
             {"name": "Contact", "badge": "Toothpaste", "hemodynamics": "Flat Tip", "summary": "Labial, incisal two-thirds."},
@@ -3351,7 +3346,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch52_vitality_experimental": {
-        "title": "Vitality Test Explorer (TPD4 p668-670)",
+        "title": "Vitality Tests (TPD4 p668-670)",
         "types": [
             {"name": "Laser Doppler", "badge": "Gazelius 1986", "hemodynamics": "Red Cell Flux", "summary": "Splint the probe."},
             {"name": "Pulse Oximeter", "badge": "Aoyagi", "hemodynamics": "Oxygen Saturation", "summary": "Needs pulsatile flow."},
@@ -3362,7 +3357,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch52_recent_developments": {
-        "title": "Recent Pulp Test Explorer (TPD4 p672-673)",
+        "title": "Recent Pulp Tests (TPD4 p672-673)",
         "types": [
             {"name": "Interleukin-1 Beta", "badge": "Mediator", "hemodynamics": "Bone Resorption", "summary": "Absent in normal pulp."},
             {"name": "Gas Desaturation", "badge": "Goho", "hemodynamics": "Teeth 93-94%", "summary": "Root-filled teeth read 0."},
@@ -3373,7 +3368,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch52_limitations": {
-        "title": "Limitation Explorer (TPD4 p671-672)",
+        "title": "Limitations (TPD4 p671-672)",
         "types": [
             {"name": "False Positive", "badge": "Nonvital Responds", "hemodynamics": "Metal, Wet, Fear", "summary": "Dead pulp missed."},
             {"name": "False Negative", "badge": "Vital Silent", "hemodynamics": "Trauma, Open Apex", "summary": "Live pulp at risk."},
@@ -3383,7 +3378,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch51_pulp_features": {
-        "title": "Pulp Zone Explorer (TOP p336-337)",
+        "title": "Pulp Zones (TOP p336-337)",
         "types": [
             {"name": "Odontoblast Layer", "badge": "First Cells", "hemodynamics": "Under Dentin", "summary": "Glycoprotein synthesis: predentin matrix."},
             {"name": "Zone of Weil", "badge": "Cell Free", "hemodynamics": "Capillary Plexus", "summary": "Free nerve endings give pain only."},
@@ -3393,7 +3388,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch51_pulp_diseases": {
-        "title": "Pulp Disease Explorer (TPD4 p658-659; TOP p337-338)",
+        "title": "Pulp Diseases (TPD4 p658-659; TOP p337-338)",
         "types": [
             {"name": "Reversible Pulpitis", "badge": "Heals", "hemodynamics": "Pain Stops at Once", "summary": "Remove the irritant."},
             {"name": "Irreversible Pulpitis", "badge": "Beyond Repair", "hemodynamics": "Lingering Pain", "summary": "Endodontic therapy or extraction."},
@@ -3404,7 +3399,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch51_periapical_lesions": {
-        "title": "Periapical Lesion Explorer (TPD4 p660-661)",
+        "title": "Periapical Lesions (TPD4 p660-661)",
         "types": [
             {"name": "Acute Apical Periodontitis", "badge": "Percussion", "hemodynamics": "Pain on Biting", "summary": "Vitality may or may not be present."},
             {"name": "Acute Abscess", "badge": "Pus", "hemodynamics": "Rapid Onset", "summary": "Drain and treat the canal."},
@@ -3416,7 +3411,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch51_diagnosis": {
-        "title": "Pain Type Explorer (TPD4 p661)",
+        "title": "Pain Types (TPD4 p661)",
         "types": [
             {"name": "Momentary", "badge": "Coronal Pulp", "hemodynamics": "Stops with Stimulus", "summary": "Limited pathosis."},
             {"name": "Persistent", "badge": "Radicular Pulp", "hemodynamics": "Thermal", "summary": "Widespread inflammation."},
@@ -3426,7 +3421,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch50_general_anterior": {
-        "title": "Anterior Pulp Explorer (TPD4 p651-653)",
+        "title": "Anterior Pulp (TPD4 p651-653)",
         "types": [
             {"name": "Maxillary Central", "badge": "Three Projections", "hemodynamics": "No Constriction", "summary": "Tapers evenly to the apex."},
             {"name": "Maxillary Lateral", "badge": "Demarcation", "hemodynamics": "Like the Central", "summary": "Chamber and canal are separate in form."},
@@ -3436,7 +3431,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch50_molars": {
-        "title": "Molar Pulp Explorer (TPD4 p654-656)",
+        "title": "Molar Pulp (TPD4 p654-656)",
         "types": [
             {"name": "Maxillary First", "badge": "3 Horns", "hemodynamics": "3 Canals", "summary": "Apical anastomoses are common."},
             {"name": "Maxillary Second", "badge": "One Horn per Cusp", "hemodynamics": "Little Branching", "summary": "Mesiobuccal horn is the largest."},
@@ -3445,7 +3440,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch49_anterior_ssc_preveneered": {
-        "title": "Steel Crown Explorer (TPD4 p639-642)",
+        "title": "Steel Crowns (TPD4 p639-642)",
         "types": [
             {"name": "Plain Steel", "badge": "Durable", "hemodynamics": "Silver Look", "summary": "Stays until exfoliation."},
             {"name": "Open Face", "badge": "Maxillary Canine", "hemodynamics": "Composite Window", "summary": "Facial 1 mm, lingual 0.5 mm."},
@@ -3455,7 +3450,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch49_polycarbonate_strip": {
-        "title": "Resin Crown Explorer (TPD4 p642-645; TOP p321)",
+        "title": "Resin Crowns (TPD4 p642-645; TOP p321)",
         "types": [
             {"name": "Polycarbonate", "badge": "Thermoplastic", "hemodynamics": "Poor Abrasion Resistance", "summary": "Not in bruxism or deep bite."},
             {"name": "Reduction", "badge": "0.5 mm", "hemodynamics": "Incisal 1-2 mm", "summary": "Labiolingual figure first."},
@@ -3465,7 +3460,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch49_shell_recent_zirconia": {
-        "title": "New Crown Explorer (TPD4 p646-647; AAPD Restorative p9)",
+        "title": "New Crowns (TPD4 p646-647; AAPD Restorative p9)",
         "types": [
             {"name": "Shell Crown", "badge": "Indirect", "hemodynamics": "Silicone Positioner", "summary": "Made on a cast."},
             {"name": "Pedo Jacket", "badge": "Copolyester", "hemodynamics": "Left On", "summary": "One size only."},
@@ -3475,7 +3470,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch48_ssc_definition_classification": {
-        "title": "Crown Type Explorer (TPD4 p622-623)",
+        "title": "Crown Types (TPD4 p622-623)",
         "types": [
             {"name": "Untrimmed", "badge": "Rocky Mountain", "hemodynamics": "Straight Walls", "summary": "Needs a lot of adaptation."},
             {"name": "Pretrimmed", "badge": "Denovo", "hemodynamics": "Festooned Margin", "summary": "Still needs contouring."},
@@ -3485,7 +3480,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch48_ssc_indications_evaluation": {
-        "title": "Indication Explorer (TPD4 p621-622; TOP p324)",
+        "title": "Indications (TPD4 p621-622; TOP p324)",
         "types": [
             {"name": "Extensive Caries", "badge": "3 Surfaces", "hemodynamics": "Or Past Line Angles", "summary": "Filling would not hold."},
             {"name": "Pulp Therapy", "badge": "Mandatory", "hemodynamics": "Weak and Brittle", "summary": "Prevents fracture."},
@@ -3495,7 +3490,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch48_ssc_selection_preparation": {
-        "title": "Preparation Explorer (TPD4 p625-627; TOP p326)",
+        "title": "Preparation (TPD4 p625-627; TOP p326)",
         "types": [
             {"name": "Occlusal", "badge": "1.0-1.5 mm", "hemodynamics": "TOP 1.5-2.0 mm", "summary": "Reduce first."},
             {"name": "Proximal", "badge": "2-5 Degrees", "hemodynamics": "TOP 10 Degrees", "summary": "Feather edge, no ledge."},
@@ -3505,7 +3500,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch48_ssc_adaptation_cementation": {
-        "title": "Adaptation Explorer (TPD4 p627-631)",
+        "title": "Adaptation (TPD4 p627-631)",
         "types": [
             {"name": "Floss", "badge": "Buccal Glue", "hemodynamics": "Safety", "summary": "Prevents aspiration."},
             {"name": "Trim", "badge": "1 mm", "hemodynamics": "Below Scratch Line", "summary": "Blanching means too long."},
@@ -3515,7 +3510,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch48_hall_technique": {
-        "title": "Hall Stage Explorer (TPD4 p623)",
+        "title": "Hall Stages (TPD4 p623)",
         "types": [
             {"name": "Size", "badge": "Smallest", "hemodynamics": "Covers All Surfaces", "summary": "After separators."},
             {"name": "Fill", "badge": "Glass Ionomer", "hemodynamics": "Dry Crown", "summary": "No anesthesia."},
@@ -3525,7 +3520,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch48_ssc_modifications_complications": {
-        "title": "Modification Explorer (TPD4 p631-633; TOP p330-332)",
+        "title": "Modifications (TPD4 p631-633; TOP p330-332)",
         "types": [
             {"name": "Oversized Crown", "badge": "Overlap", "hemodynamics": "Spot Weld", "summary": "Mink and Hill 1971."},
             {"name": "Undersized Crown", "badge": "0.004 Inch Band", "hemodynamics": "Weld and Solder", "summary": "For a larger tooth."},
@@ -3535,7 +3530,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch47_art_concept_armamentarium": {
-        "title": "ART Instrument Explorer (TPD4 p616)",
+        "title": "ART Instruments (TPD4 p616)",
         "types": [
             {"name": "Hatchet", "badge": "Enamel", "hemodynamics": "Widens Entrance", "summary": "Slices thin unsupported enamel."},
             {"name": "Spoon Excavator", "badge": "Dentin", "hemodynamics": "Soft Caries", "summary": "Small or medium size."},
@@ -3545,7 +3540,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch47_art_procedure_evidence": {
-        "title": "ART Fact Explorer (TPD4 p617-619; AAPD Restorative p5)",
+        "title": "ART Fact (TPD4 p617-619; AAPD Restorative p5)",
         "types": [
             {"name": "Conditioner", "badge": "Cement Liquid", "hemodynamics": "Wet Pellet", "summary": "Washed out at once."},
             {"name": "Finger Press", "badge": "Matrix", "hemodynamics": "Until Initial Set", "summary": "Keeps the filling dry."},
@@ -3555,7 +3550,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch46_concept_principles": {
-        "title": "Principle Explorer (TPD4 p609-610)",
+        "title": "Principles (TPD4 p609-610)",
         "types": [
             {"name": "Control", "badge": "Step 1", "hemodynamics": "Cariogenic Flora", "summary": "Chlorhexidine is probably the best lavage."},
             {"name": "Remineralize", "badge": "Step 2", "hemodynamics": "White Spots", "summary": "Needs patient education and cooperation."},
@@ -3565,7 +3560,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch46_site_size_management": {
-        "title": "Size Explorer (TPD4 p610-611)",
+        "title": "Size (TPD4 p610-611)",
         "types": [
             {"name": "Size 0", "badge": "No Cavity", "hemodynamics": "May Heal", "summary": "Seal the fissure; watch the contact area."},
             {"name": "Size 1", "badge": "Smallest", "hemodynamics": "Just into Dentin", "summary": "Instrument only the defect."},
@@ -3575,7 +3570,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch46_tunnel_slot_proximal": {
-        "title": "Proximal Design Explorer (TPD4 p612-613; TOP p318-320)",
+        "title": "Proximal Design (TPD4 p612-613; TOP p318-320)",
         "types": [
             {"name": "Tunnel", "badge": "2 to 2.5 mm Below", "hemodynamics": "Ridge Kept", "summary": "Entry from the occlusal fossa."},
             {"name": "Blind Tunnel", "badge": "Not Cavitated", "hemodynamics": "Wall Left", "summary": "Enamel remineralizes."},
@@ -3584,7 +3579,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch46_prr_lamination_smart": {
-        "title": "PRR and Lamination Explorer (TOP p313-318)",
+        "title": "PRR and Lamination (TOP p313-318)",
         "types": [
             {"name": "Group A", "badge": "Bur 1/2 or Less", "hemodynamics": "Unfilled Resin", "summary": "Deep susceptible fissure."},
             {"name": "Group B", "badge": "Size 2 Bur", "hemodynamics": "Some Filler", "summary": "Minimal exploratory lesion."},
@@ -3594,7 +3589,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch46_when_to_restore_deep_caries": {
-        "title": "Deep Caries Explorer (AAPD Restorative p2-3)",
+        "title": "Deep Caries (AAPD Restorative p2-3)",
         "types": [
             {"name": "Complete", "badge": "All Removed", "hemodynamics": "More Exposures", "summary": "Avoid when exposure is likely."},
             {"name": "Stepwise", "badge": "2 Visits", "hemodynamics": "56% at 5 Years", "summary": "Temporary filling first."},
@@ -3604,7 +3599,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch45_newer_materials": {
-        "title": "Newer Material Explorer (TPD4 p597, p606-607)",
+        "title": "Newer Materials (TPD4 p597, p606-607)",
         "types": [
             {"name": "Nanocomposite", "badge": "Smaller Filler", "hemodynamics": "Higher Concentration", "summary": "More stable, natural interface with the tooth."},
             {"name": "Antimicrobial", "badge": "Silver, Titanium", "hemodynamics": "Or Bound Monomer", "summary": "Antibacterial without release of the monomer."},
@@ -3614,7 +3609,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch45_silver_amalgam": {
-        "title": "Amalgam Alloy Explorer (TPD4 p592-593; TOP p310-311)",
+        "title": "Amalgam Alloies (TPD4 p592-593; TOP p310-311)",
         "types": [
             {"name": "High Copper", "badge": "Above 12%", "hemodynamics": "Gamma 2 Free", "summary": "Creep 0.05 to 0.09 percent; above 250 MPa at 1 hour."},
             {"name": "Low Copper", "badge": "Below 6%", "hemodynamics": "Gamma 2 Present", "summary": "Creep up to 6.3 percent."},
@@ -3624,7 +3619,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch45_mercury_bonded_amalgam": {
-        "title": "Mercury and Sealing Explorer (TPD4 p593-594; TOP p312)",
+        "title": "Mercury and Sealing (TPD4 p593-594; TOP p312)",
         "types": [
             {"name": "Exposure Limit", "badge": "50 micrograms", "hemodynamics": "Per Cubic Metre a Day", "summary": "Maximum considered safe."},
             {"name": "Scrap", "badge": "Under Water", "hemodynamics": "Sealed Container", "summary": "Never incinerate or heat sterilize."},
@@ -3634,7 +3629,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch45_composite_types": {
-        "title": "Composite Type Explorer (TPD4 p595-597)",
+        "title": "Composite Types (TPD4 p595-597)",
         "types": [
             {"name": "Hybrid", "badge": "60% Filler or More", "hemodynamics": "All Classes", "summary": "Most commonly used."},
             {"name": "Flowable", "badge": "Low Filler", "hemodynamics": "Class V, Liner", "summary": "High shrinkage."},
@@ -3644,7 +3639,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch45_composite_technique": {
-        "title": "Curing and Bonding Explorer (TPD4 p596; TOP p307-309)",
+        "title": "Curing and Bonding (TPD4 p596; TOP p307-309)",
         "types": [
             {"name": "Wavelength", "badge": "400 to 500 nm", "hemodynamics": "Camphorquinone 470", "summary": "Light in the blue range."},
             {"name": "Power", "badge": "600 at Source", "hemodynamics": "400 at Resin", "summary": "mW per square centimetre."},
@@ -3654,7 +3649,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch45_calcium_hydroxide_liners": {
-        "title": "Lining Material Explorer (TPD4 p598-600; TOP p312-313)",
+        "title": "Lining Materials (TPD4 p598-600; TOP p312-313)",
         "types": [
             {"name": "Calcium Hydroxide", "badge": "pH 12.5 to 13", "hemodynamics": "Bridge Formation", "summary": "Dissolves after a year."},
             {"name": "Zinc Oxide Eugenol", "badge": "Sedative", "hemodynamics": "Temporary", "summary": "Too weak under amalgam."},
@@ -3663,7 +3658,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch45_gic_composition_setting": {
-        "title": "GIC Type Explorer (TPD4 p601-602)",
+        "title": "GIC Types (TPD4 p601-602)",
         "types": [
             {"name": "Type I", "badge": "Luting", "hemodynamics": "Ratio 1.5:1", "summary": "Crowns, bridges, orthodontic devices."},
             {"name": "Type II", "badge": "Restorative", "hemodynamics": "Ratio 3:1", "summary": "II.1 aesthetic, II.2 reinforced."},
@@ -3673,7 +3668,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch45_gic_clinical_modifications": {
-        "title": "GIC Modification Explorer (TPD4 p605-606; TOP p301)",
+        "title": "GIC Modifications (TPD4 p605-606; TOP p301)",
         "types": [
             {"name": "Miracle Mix", "badge": "Simmons", "hemodynamics": "Amalgam Alloy", "summary": "Core build-up; poor esthetics."},
             {"name": "Cermet", "badge": "McLean and Gasser", "hemodynamics": "Sintered Silver", "summary": "Better abrasion resistance."},
@@ -3683,7 +3678,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch44_primary_permanent_differences": {
-        "title": "Primary Tooth Feature Explorer (TPD4 p576-577; TOP p281-283)",
+        "title": "Primary Tooth Features (TPD4 p576-577; TOP p281-283)",
         "types": [
             {"name": "Enamel", "badge": "About 1 mm", "hemodynamics": "Permanent 2 to 3 mm", "summary": "Thin and even, so the cavity must be shallow."},
             {"name": "Cervical Rods", "badge": "Slope Occlusally", "hemodynamics": "No Gingival Bevel", "summary": "Permanent rods slope gingivally."},
@@ -3693,7 +3688,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch44_cavity_classification": {
-        "title": "Cavity Classification Explorer (TPD4 p577-578; TOP p285-286)",
+        "title": "Cavity Classification (TPD4 p577-578; TOP p285-286)",
         "types": [
             {"name": "Black", "badge": "Five Classes", "hemodynamics": "Site of Lesion", "summary": "Class I to V."},
             {"name": "Simon", "badge": "Class VI", "hemodynamics": "Edge or Cusp Tip", "summary": "Added to Black's classification."},
@@ -3713,7 +3708,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch44_primary_modifications": {
-        "title": "Primary Tooth Cavity Explorer (TPD4 p579; TOP p295-296)",
+        "title": "Primary Tooth Cavity (TPD4 p579; TOP p295-296)",
         "types": [
             {"name": "Class I", "badge": "0.5 mm into Dentin", "hemodynamics": "Total 1.5 to 2.0 mm", "summary": "Narrow, rounded, slightly concave floor."},
             {"name": "Class II Box", "badge": "Wide Gingival Floor", "hemodynamics": "No Bevel", "summary": "Walls converge occlusally and are not flared."},
@@ -3723,7 +3718,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch44_rubber_dam": {
-        "title": "Rubber Dam Explorer (TPD4 p581-588; TOP p291-295)",
+        "title": "Rubber Dam (TPD4 p581-588; TOP p291-295)",
         "types": [
             {"name": "Sheet", "badge": "Raincoat", "hemodynamics": "0.15 to 0.35 mm", "summary": "Shiny side to the tissues; cis-1,4 polyisoprene, or Isodam and Flexidam in latex allergy."},
             {"name": "Clamp", "badge": "Clip", "hemodynamics": "4 Prongs, 2 Jaws", "summary": "Tie floss before use."},
@@ -3733,7 +3728,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch44_matrix_wedges": {
-        "title": "Matrix and Wedge Explorer (TPD4 p580-581; TOP p297-298)",
+        "title": "Matrix and Wedges (TPD4 p580-581; TOP p297-298)",
         "types": [
             {"name": "Ivory No. 1", "badge": "Unilateral", "hemodynamics": "With Retainer", "summary": "Metallic, patent, nonanatomical."},
             {"name": "Ivory No. 8", "badge": "Universal", "hemodynamics": "With Retainer", "summary": "Metallic."},
@@ -3743,7 +3738,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "resto_ch44_air_abrasion": {
-        "title": "Air Abrasion Parameter Explorer (TPD4 p589-590)",
+        "title": "Air Abrasion Parameters (TPD4 p589-590)",
         "types": [
             {"name": "Cutting", "badge": "100 psi", "hemodynamics": "Range 40 to 160", "summary": "Recommended pressure for cutting."},
             {"name": "Surface Etching", "badge": "80 psi", "hemodynamics": "Lower Pressure", "summary": "Recommended pressure for surface etching."},
@@ -3753,7 +3748,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch03_infant_oral_health_care": {
-        "title": "Infant Risk and Approach Explorer (TOP p217-219)",
+        "title": "Infant Risk and Approaches (TOP p217-219)",
         "types": [
             {"name": "High Risk", "badge": "Recall 3 Months", "hemodynamics": "Varnish", "summary": "Rehabilitation, chlorhexidine gel, sealants, supervised home care."},
             {"name": "Low Risk", "badge": "Recall 6 Months", "hemodynamics": "Annual Fluoride", "summary": "Health education and fluoride dentifrice."},
@@ -3763,7 +3758,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch03_feeding_weaning_pacifiers": {
-        "title": "Infant Feeding Explorer (TOP p219-223)",
+        "title": "Infant Feeding (TOP p219-223)",
         "types": [
             {"name": "Breast Feeding", "badge": "IgA", "hemodynamics": "On Demand Flow", "summary": "Stimulates muscles; infant controls intake."},
             {"name": "Bottle Feeding", "badge": "Continuous Flow", "hemodynamics": "Overfeeding", "summary": "Upright, small hole nipple, remove after the feed."},
@@ -3773,7 +3768,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch03_infant_hygiene_guidance": {
-        "title": "Infant Oral Health Team Explorer (TOP p219-223)",
+        "title": "Infant Oral Health Team (TOP p219-223)",
         "types": [
             {"name": "Parent", "badge": "First Week", "hemodynamics": "2 x 2 Inch Gauze", "summary": "Cleans gum pads twice a day for 2 to 3 minutes."},
             {"name": "Dentist", "badge": "Demonstrates", "hemodynamics": "Risk Assessment", "summary": "Anticipatory guidance at each stage."},
@@ -3783,7 +3778,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch03_parent_counselling": {
-        "title": "Parent Counselling Explorer (TOP p225-227)",
+        "title": "Parent Counselling (TOP p225-227)",
         "types": [
             {"name": "Purpose", "badge": "Five Aims", "hemodynamics": "Cooperation", "summary": "Emotions, influences, attitudes, rapport, education."},
             {"name": "Do Not", "badge": "Five Nots", "hemodynamics": "Fear, Threat", "summary": "No fear talk, threat, shame, promise or bribe."},
@@ -3792,7 +3787,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch03_parent_education_by_age": {
-        "title": "Parent Education by Age Explorer (TOP p226-230)",
+        "title": "Parent Education by Age (TOP p226-230)",
         "types": [
             {"name": "3 to 6 Years", "badge": "Parent Brushes", "hemodynamics": "Bedtime", "summary": "Pea-sized fluoride paste once a day; visits from 3 years."},
             {"name": "6 to 12 Years", "badge": "Sealants", "hemodynamics": "First Molar", "summary": "Supervised self-care; fluoride paste twice a day."},
@@ -3801,7 +3796,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch28_poh_program_positions": {
-        "title": "Home Care Position Explorer (TPD4 p349)",
+        "title": "Home Care Positions (TPD4 p349)",
         "types": [
             {"name": "Wheelchair", "badge": "Lock Wheels", "hemodynamics": "Tilt into Lap", "summary": "Stand or sit behind; lock first, then tilt back."},
             {"name": "Bed or Sofa", "badge": "Head in Lap", "hemodynamics": "Arm Support", "summary": "Support head and shoulders with your arm."},
@@ -3811,7 +3806,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch28_aids_brush_modifications": {
-        "title": "Toothbrush Modification Explorer (TPD4 p346-348)",
+        "title": "Toothbrush Modifications (TPD4 p346-348)",
         "types": [
             {"name": "Velcro Strap", "badge": "Cannot Grasp", "hemodynamics": "Palm Pocket", "summary": "The handle is fastened to the hand."},
             {"name": "Thick Handle", "badge": "Limited Closure", "hemodynamics": "Ball or Sponge", "summary": "Sponge, tubing, handlebar grip or soft rubber ball."},
@@ -3821,7 +3816,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch27_plaque_disclosing_agents": {
-        "title": "Disclosing Agent Explorer (TPD4 p327)",
+        "title": "Disclosing Agents (TPD4 p327)",
         "types": [
             {"name": "Two-Tone", "badge": "Block 1975", "hemodynamics": "Green 3 + Red 3", "summary": "Older plaque stains blue, newer plaque stains red."},
             {"name": "Erythrosine", "badge": "Topical or Tablet", "hemodynamics": "FD and C Red 3", "summary": "0.8 g in 100 mL water, or a 15 mg tablet."},
@@ -3830,7 +3825,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch27_dentifrices": {
-        "title": "Dentifrice Component Explorer (TPD4 p328)",
+        "title": "Dentifrice Components (TPD4 p328)",
         "types": [
             {"name": "Abrasive", "badge": "20-40 Percent", "hemodynamics": "Calcium Carbonate", "summary": "Cleans; polishing agents leave a smooth surface."},
             {"name": "Humectant", "badge": "20-40 Percent", "hemodynamics": "Glycerin, Sorbitol", "summary": "Retains moisture and prevents hardening."},
@@ -3840,7 +3835,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch27_toothbrush_powered": {
-        "title": "Newer Toothbrush Explorer (TPD4 p332-334)",
+        "title": "Newer Toothbrushes (TPD4 p332-334)",
         "types": [
             {"name": "Superbrush", "badge": "Three Heads", "hemodynamics": "Disabled Children", "summary": "Outer, inner and chewing surfaces are cleaned together."},
             {"name": "Pulsar", "badge": "Manual with Chip", "hemodynamics": "Vibrating Bristles", "summary": "Helps break up plaque between teeth."},
@@ -3850,7 +3845,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch27_brushing_techniques": {
-        "title": "Brushing Technique Explorer (TPD4 p335)",
+        "title": "Brushing Techniques (TPD4 p335)",
         "types": [
             {"name": "Scrub", "badge": "Small Children", "hemodynamics": "Horizontal", "summary": "Anterior-posterior strokes; easy to learn."},
             {"name": "Bass", "badge": "Older Children", "hemodynamics": "45 Degrees Apical", "summary": "Short vibration with bristles in the sulcus."},
@@ -3860,7 +3855,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch27_interdental_irrigation": {
-        "title": "Interdental Aid Explorer (TPD4 p336-340)",
+        "title": "Interdental Aids (TPD4 p336-340)",
         "types": [
             {"name": "Floss", "badge": "Parmly 1819", "hemodynamics": "18 Inches", "summary": "2 to 3 mm below the papilla tip; never snap."},
             {"name": "Interproximal Brush", "badge": "ISO 1 to 7", "hemodynamics": "Wide Spaces", "summary": "Slightly larger than the embrasure."},
@@ -3870,7 +3865,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch27_chemical_plaque_control": {
-        "title": "Plaque Control Agent Explorer (TPD4 p341-342)",
+        "title": "Plaque Control Agents (TPD4 p341-342)",
         "types": [
             {"name": "Chlorhexidine", "badge": "0.12-0.2 Percent", "hemodynamics": "Over 12 Hours", "summary": "Cationic bisbiguanide; stains teeth, alters taste."},
             {"name": "Essential Oils", "badge": "Listerine", "hemodynamics": "Plaque 20-34 Percent", "summary": "Cell wall disruption; initial burning."},
@@ -3880,7 +3875,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch27_home_hygiene_by_age": {
-        "title": "Home Care by Age Explorer (TPD4 p342-343)",
+        "title": "Home Care by Age (TPD4 p342-343)",
         "types": [
             {"name": "Infant", "badge": "Parent", "hemodynamics": "Damp Gauze", "summary": "From the first tooth, once a day, no paste."},
             {"name": "Toddler", "badge": "Parent Totally", "hemodynamics": "Soft Brush", "summary": "Knee-to-knee; pea-sized paste given by the parent."},
@@ -3890,7 +3885,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch25_principles_diet_caries": {
-        "title": "Cariogenicity Ladder Explorer (TOP p232)",
+        "title": "Cariogenicity Ladder (TOP p232)",
         "types": [
             {"name": "Sticky, Between Meals", "badge": "Rank 1", "hemodynamics": "Most Cariogenic", "summary": "Adherent sucrose foods eaten frequently between meals."},
             {"name": "Sticky, At Meals", "badge": "Rank 2", "hemodynamics": "High", "summary": "Adherent sucrose foods eaten during meals."},
@@ -3899,7 +3894,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch25_diary_diet_score": {
-        "title": "Dental Health Diet Score Explorer (TPD4 p306)",
+        "title": "Dental Health Diet Scores (TPD4 p306)",
         "types": [
             {"name": "72 to 96", "badge": "Excellent", "hemodynamics": "No Counseling", "summary": "Counseling not required."},
             {"name": "64 to 72", "badge": "Adequate", "hemodynamics": "Educate", "summary": "Educate the patient."},
@@ -3908,7 +3903,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch25_counseling_visit_motivation": {
-        "title": "Stage of Change Explorer (TPD4 p309-310)",
+        "title": "Stage of Change (TPD4 p309-310)",
         "types": [
             {"name": "Awareness", "badge": "Stage 1", "hemodynamics": "Problem Seen", "summary": "Hard candies produce acid, which can cause my teeth to decay."},
             {"name": "Interest", "badge": "Stage 2", "hemodynamics": "No Action Yet", "summary": "Maybe I should give up the hard candies."},
@@ -3918,7 +3913,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch24_definitions_energy_rda": {
-        "title": "Daily Need by Age Explorer (TOP p234)",
+        "title": "Daily Need by Age (TOP p234)",
         "types": [
             {"name": "Toddler", "badge": "1200-1500 kcal", "hemodynamics": "18-20 g Protein", "summary": "Cereals 2 1/3 servings, milk 1 1/2 servings a day."},
             {"name": "Preschool", "badge": "1500 kcal", "hemodynamics": "22 g Protein", "summary": "Milk is highest among children: 2 1/2 servings, 250 mL."},
@@ -3927,7 +3922,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch24_vitamins_minerals": {
-        "title": "Vitamin Deficiency Explorer (TPD4 p296-297)",
+        "title": "Vitamin Deficiency (TPD4 p296-297)",
         "types": [
             {"name": "Riboflavin", "badge": "1.5 mg/day", "hemodynamics": "Magenta Tongue", "summary": "Angular cheilosis, atrophy of filiform papillae, shiny red lips."},
             {"name": "Vitamin B12", "badge": "Animal Foods Only", "hemodynamics": "Beefy Red Tongue", "summary": "Smooth glossy tongue, epithelial dysplasia, taste loss, xerostomia."},
@@ -3937,7 +3932,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch24_food_groups_servings": {
-        "title": "USDA Five Group Explorer (TPD4 p299-300)",
+        "title": "USDA Five Groups (TPD4 p299-300)",
         "types": [
             {"name": "Vegetable-Fruit", "badge": "4 Servings", "hemodynamics": "Vitamins A and C", "summary": "One good vitamin C source daily; one serving is half a cup."},
             {"name": "Bread-Cereal", "badge": "4 Servings", "hemodynamics": "B Vitamins, Iron", "summary": "Most economical source of nutrients; prefer whole grain."},
@@ -3947,7 +3942,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch24_pyramid_myplate_goals": {
-        "title": "Food Guide Timeline Explorer (TPD4 p300-304)",
+        "title": "Food Guide Timeline (TPD4 p300-304)",
         "types": [
             {"name": "Basic Seven", "badge": "1943", "hemodynamics": "Wartime Rationing", "summary": "First food guide; butter and margarine formed group seven."},
             {"name": "Basic Four", "badge": "1957", "hemodynamics": "Four Groups", "summary": "Vegetables and fruits, milk, meat, cereals and breads."},
@@ -3957,7 +3952,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch24_aapd_beverages_sugar": {
-        "title": "Fruit Juice Limit Explorer (AAPD Diet p2)",
+        "title": "Fruit Juice Limit (AAPD Diet p2)",
         "types": [
             {"name": "Under 1 Year", "badge": "No Juice", "hemodynamics": "Breast Milk, Formula", "summary": "Plain fluoridated water from 6 months once solids start."},
             {"name": "1 to 3 Years", "badge": "4 oz a Day", "hemodynamics": "Maximum", "summary": "Not at bedtime and not in containers for easy sipping."},
@@ -3966,7 +3961,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch29_environment_foods_metabolism": {
-        "title": "Fluoride Belt Explorer: India (TPD4 p353)",
+        "title": "Fluoride Belt: India (TPD4 p353)",
         "types": [
             {"name": "70 to 100 Percent", "badge": "Most Affected", "hemodynamics": "3 States", "summary": "Rajasthan, Gujarat and Andhra Pradesh."},
             {"name": "40 to 70 Percent", "badge": "Widely Affected", "hemodynamics": "North, Center, South", "summary": "Haryana reaches 48.0 ppm and Punjab 42.5 ppm."},
@@ -3974,7 +3969,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch29_history_milestone_studies": {
-        "title": "Milestone Study Explorer (TOP p249)",
+        "title": "Milestone Study (TOP p249)",
         "types": [
             {"name": "Grand Rapids-Muskegon", "badge": "USA", "hemodynamics": "DMF 12.48 to 6.22", "summary": "First study: proved cause and effect."},
             {"name": "Newburgh-Kingston", "badge": "USA", "hemodynamics": "23.5 to 13.9 Percent", "summary": "Ten-year study."},
@@ -3984,7 +3979,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch29_mechanism_of_action": {
-        "title": "Mechanism Explorer (TPD4 p356)",
+        "title": "Mechanisms (TPD4 p356)",
         "types": [
             {"name": "Acts on the Crystal", "badge": "Tooth", "hemodynamics": "Less Soluble", "summary": "Improved crystallinity, void theory and fluorapatite formation."},
             {"name": "Acts on Bacteria", "badge": "Plaque", "hemodynamics": "Less Acid", "summary": "Enolase inhibition, thiol oxidation by SnF2, less glucose uptake above 2 ppm."},
@@ -3993,7 +3988,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch29_water_school_fluoridation": {
-        "title": "Fluoridation Equipment Explorer (TPD4 p359)",
+        "title": "Fluoridation Equipment (TPD4 p359)",
         "types": [
             {"name": "Saturator", "badge": "4 Percent NaF", "hemodynamics": "Below 3.8 Million L/day", "summary": "Solution injected by a pump; the gravel bed needs cleaning."},
             {"name": "Dry Feeder", "badge": "Powder", "hemodynamics": "3.8 to 19 Million L/day", "summary": "Powder goes into a dissolving basin; pipes may block."},
@@ -4001,7 +3996,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch29_salt_milk_supplements": {
-        "title": "Supplement Dose Explorer, Water Below 0.3 ppm (TPD4 p360)",
+        "title": "Supplement Doses, Water Below 0.3 ppm (TPD4 p360)",
         "types": [
             {"name": "Birth to 6 Months", "badge": "None", "hemodynamics": "0 mg", "summary": "No supplement at any water level."},
             {"name": "6 Months to 3 Years", "badge": "Drops", "hemodynamics": "0.25 mg", "summary": "None if water has 0.3 ppm or more."},
@@ -4010,7 +4005,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch29_topical_naf_snf2_apf": {
-        "title": "Topical Agent Explorer (TPD4 p361-363)",
+        "title": "Topical Agents (TPD4 p361-363)",
         "types": [
             {"name": "Sodium Fluoride", "badge": "2 Percent", "hemodynamics": "4 Weekly Visits", "summary": "Neutral, stable, no stain; choking off effect."},
             {"name": "Stannous Fluoride", "badge": "8 Percent", "hemodynamics": "Once a Year", "summary": "Fresh mix; metallic taste; stains teeth."},
@@ -4019,7 +4014,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch29_varnish_foam_sdf": {
-        "title": "Varnish, Foam and SDF Explorer",
+        "title": "Varnish, Foam and SDF",
         "types": [
             {"name": "Duraphat", "badge": "22,600 ppm", "hemodynamics": "Sodium Fluoride", "summary": "Most effective varnish (TPD4 p364, p373)."},
             {"name": "Fluor Protector", "badge": "7000 ppm", "hemodynamics": "Difluorosilane", "summary": "Twice the deposit, less caries inhibition (TPD4 p364)."},
@@ -4028,7 +4023,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch29_self_applied_slow_release": {
-        "title": "Slow-Release Device Explorer (TPD4 p372-373)",
+        "title": "Slow-Release Devices (TPD4 p372-373)",
         "types": [
             {"name": "Copolymer Membrane", "badge": "Cowsar 1976", "hemodynamics": "Up to 180 Days", "summary": "HEMA/MMA core and membrane, 0.02 to 1.0 mg F a day."},
             {"name": "Fluoride Glass", "badge": "Leeds", "hemodynamics": "Up to 2 Years", "summary": "Dome, then kidney, then disk in a plastic bracket."},
@@ -4036,7 +4031,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch29_toxicity_fluorosis": {
-        "title": "Dean's Index Explorer (TPD4 p369)",
+        "title": "Dean's Indices (TPD4 p369)",
         "types": [
             {"name": "Questionable", "badge": "0.5", "hemodynamics": "Few Flecks", "summary": "A few white flecks to occasional white spots."},
             {"name": "Very Mild", "badge": "1", "hemodynamics": "Up to 25 Percent", "summary": "Small, opaque, paper white areas."},
@@ -4046,7 +4041,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch29_defluoridation_nalgonda": {
-        "title": "Defluoridation Method Explorer (TPD4 p369-371)",
+        "title": "Defluoridation Methods (TPD4 p369-371)",
         "types": [
             {"name": "Adsorption", "badge": "Activated Alumina", "hemodynamics": "Bone Char, Brick", "summary": "Fluoride is held on the surface of the agent."},
             {"name": "Ion Exchange", "badge": "Defluoron-2", "hemodynamics": "Resins", "summary": "Sulphonated coal on the aluminum cycle, 1968."},
@@ -4056,7 +4051,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch29_methods_horizon_vaccine": {
-        "title": "Passive Immunization Explorer (TOP p277-278)",
+        "title": "Passive Immunization (TOP p277-278)",
         "types": [
             {"name": "Monoclonal Antibody", "badge": "Antigen I/II", "hemodynamics": "Topical", "summary": "Marked fall in implanted S. mutans."},
             {"name": "Bovine Milk and Whey", "badge": "IgG", "hemodynamics": "Diet or Rinse", "summary": "From cows immunized with whole streptococci."},
@@ -4065,7 +4060,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch26_morphology_fissure_caries_history": {
-        "title": "Fissure Type Explorer (TPD4 p312; TOP p241)",
+        "title": "Fissure Types (TPD4 p312; TOP p241)",
         "types": [
             {"name": "V Type", "badge": "34 Percent", "hemodynamics": "Non-invasive", "summary": "Wide at the top, narrowing toward the bottom; self-cleansing."},
             {"name": "U Type", "badge": "14 Percent", "hemodynamics": "Non-invasive", "summary": "Almost the same width from top to bottom; self-cleansing."},
@@ -4075,7 +4070,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch26_types_properties_products": {
-        "title": "Sealant Generation Explorer (TPD4 p313-314)",
+        "title": "Sealant Generation (TPD4 p313-314)",
         "types": [
             {"name": "First Generation", "badge": "Ultraviolet Light", "hemodynamics": "Nuva-lite", "summary": "Excessive absorption and incomplete polymerization at depth."},
             {"name": "Second Generation", "badge": "Self Cure", "hemodynamics": "Concise White", "summary": "Accelerator catalyst system."},
@@ -4084,7 +4079,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch26_case_selection_sealant_cycle": {
-        "title": "Treatment Alternative Explorer (TPD4 p315)",
+        "title": "Treatment Alternative (TPD4 p315)",
         "types": [
             {"name": "Observe", "badge": "Self-Cleansing", "hemodynamics": "6-Month Recall", "summary": "Well coalesced, shallow fissures with no explorer wedging."},
             {"name": "Seal", "badge": "Stained or Wedging", "hemodynamics": "Isolation Needed", "summary": "No interproximal caries; if isolation fails, seal within 1 to 3 months."},
@@ -4093,7 +4088,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch26_acid_etching_technique": {
-        "title": "Etch Pattern Explorer (TPD4 p318)",
+        "title": "Etch Patterns (TPD4 p318)",
         "types": [
             {"name": "Type 1", "badge": "Centers Hollowed", "hemodynamics": "Silverstone 1975", "summary": "Prism centers lost, peripheries relatively intact."},
             {"name": "Type 2", "badge": "Peripheries Damaged", "hemodynamics": "Silverstone 1975", "summary": "Prism cores project towards the original surface."},
@@ -4101,7 +4096,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "prev_ch26_retention_cost_safety_evidence": {
-        "title": "2016 Sealant Recommendation Explorer (AAPD Guideline p5-8)",
+        "title": "2016 Sealant Recommendation (AAPD Guideline p5-8)",
         "types": [
             {"name": "Sealant versus None", "badge": "Strong", "hemodynamics": "Moderate Evidence", "summary": "Use sealants on sound and noncavitated molars; 76 percent less caries."},
             {"name": "Sealant versus Varnish", "badge": "Conditional", "hemodynamics": "Low Evidence", "summary": "Sealants suggested; 73 percent less caries on sound surfaces."},
@@ -4110,7 +4105,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch43_carisolv": {
-        "title": "Carisolv Hand Instrument Explorer (TPD4 p567)",
+        "title": "Carisolv Hand Instruments (TPD4 p567)",
         "types": [
             {
                 "name": "1",
@@ -4145,7 +4140,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch43_principle_caridex": {
-        "title": "Chemomechanical Agent Explorer (TPD4 p563-569)",
+        "title": "Chemomechanical Agents (TPD4 p563-569)",
         "types": [
             {
                 "name": "GK-101",
@@ -4203,7 +4198,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch41_definition_classification_stages": {
-        "title": "Stages of ECC Explorer (TPD4 p547-548)",
+        "title": "Stages of ECC (TPD4 p547-548)",
         "types": [
             {
                 "name": "I",
@@ -4232,7 +4227,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch41_prevention_barriers": {
-        "title": "Fluoride Supplement Explorer (TPD4 p554)",
+        "title": "Fluoride Supplements (TPD4 p554)",
         "types": [
             {
                 "name": "0-2 years",
@@ -4255,7 +4250,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch40_classification_conventional": {
-        "title": "ICDAS Code Explorer (TPD4 p536)",
+        "title": "ICDAS Code (TPD4 p536)",
         "types": [
             {
                 "name": "Code 0",
@@ -4302,7 +4297,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch40_light_laser_fluorescence": {
-        "title": "DIAGNOdent Reading Explorer (TPD4 p540)",
+        "title": "DIAGNOdent Reading (TPD4 p540)",
         "types": [
             {
                 "name": "0-4",
@@ -4331,7 +4326,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch40_electrical_ultrasonic_other": {
-        "title": "Caries Meter Explorer (TPD4 p540)",
+        "title": "Caries Meter (TPD4 p540)",
         "types": [
             {
                 "name": "Green",
@@ -4360,7 +4355,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch39_activity_tests_buffer": {
-        "title": "Caries Activity Tests Explorer (TPD4 p528-530)",
+        "title": "Caries Activity Tests (TPD4 p528-530)",
         "types": [
             {
                 "name": "Snyder",
@@ -4395,7 +4390,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch39_cat_aapd_pathways": {
-        "title": "Caries Risk Level Explorer (TPD4 p532; AAPD p4-5)",
+        "title": "Caries Risk Levels (TPD4 p532; AAPD p4-5)",
         "types": [
             {
                 "name": "Low",
@@ -4418,7 +4413,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch38_definition_classification": {
-        "title": "Dental Caries Classification Explorer (TPD4 p501-503; TOP p186-188)",
+        "title": "Dental Caries Classification (TPD4 p501-503; TOP p186-188)",
         "types": [
             {
                 "name": "Incipient",
@@ -4453,7 +4448,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "caries_ch38_histopathology": {
-        "title": "Zones of Enamel Caries Explorer (TPD4 p510-511)",
+        "title": "Zones of Enamel Caries (TPD4 p510-511)",
         "types": [
             {
                 "name": "Translucent zone",
@@ -4482,7 +4477,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch54_pulpotomy_formocresol": {
-        "title": "Pulpotomy Classification Explorer (TPD4 p690; TOP p348-349)",
+        "title": "Pulpotomy Classification (TPD4 p690; TOP p348-349)",
         "types": [
             {
                 "name": "Devitalization",
@@ -4511,7 +4506,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch54_newer_pulpotomy_agents": {
-        "title": "Newer Pulpotomy Agents Explorer (TPD4 p696-703)",
+        "title": "Newer Pulpotomy Agents (TPD4 p696-703)",
         "types": [
             {"name": "Biodentine", "badge": "Dentin Substitute", "hemodynamics": "Sets in 10.1 min", "summary": "Tricalcium silicate 80.1%; capsule, 5 drops, 30 seconds."},
             {"name": "Portland Cement", "badge": "Conti", "hemodynamics": "No Bismuth Oxide", "summary": "Otherwise the same as MTA."},
@@ -4522,7 +4517,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch54_direct_pulp_capping": {
-        "title": "Pulp Capping Agents Explorer (TPD4 p688-689)",
+        "title": "Pulp Capping Agents (TPD4 p688-689)",
         "types": [
             {
                 "name": "Calcium Hydroxide",
@@ -4551,7 +4546,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch55_lstr_newer_pastes": {
-        "title": "LSTR and Newer Pastes Explorer (TPD4 p714-715)",
+        "title": "LSTR and Newer Pastes (TPD4 p714-715)",
         "types": [
             {"name": "Three Mixture (LSTR)", "badge": "Niigata", "hemodynamics": "Ratio 1:3:3", "summary": "Ciprofloxacin, metronidazole and minocycline on the pulpal floor; canals not filed."},
             {"name": "Endoflas-CF", "badge": "Chlorophenol Free", "hemodynamics": "No Fixation Effect", "summary": "Made to avoid radiolucent lesions after treatment."},
@@ -4561,7 +4556,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "pulp_ch55_obturation_materials": {
-        "title": "Primary Root Canal Filling Materials Explorer (TPD4 p712-714; TOP p361)",
+        "title": "Primary Root Canal Filling Materials (TPD4 p712-714; TOP p361)",
         "types": [
             {
                 "name": "Zinc Oxide Eugenol",
@@ -4590,7 +4585,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "surg_ch63_classification_etiology": {
-        "title": "Andreasen (1981) Classification Explorer (TPD4 p810; TOP p507-509)",
+        "title": "Andreasen (1981) Classification (TPD4 p810; TOP p507-509)",
         "types": [
             {
                 "name": "Hard Dental Tissues and Pulp",
@@ -4619,7 +4614,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "surg_ch63_avulsion_reimplantation": {
-        "title": "Storage Media for Avulsed Teeth Explorer (TPD4 p825-827; IADT 2 p2)",
+        "title": "Storage Media for Avulsed Teeth (TPD4 p825-827; IADT 2 p2)",
         "types": [
             {
                 "name": "Hank's Balanced Salt Solution",
@@ -4648,7 +4643,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "surg_ch65_mandibular_fractures": {
-        "title": "Mandibular Fixation by Dental Age Explorer (TPD4 p848)",
+        "title": "Mandibular Fixation by Dental Age (TPD4 p848)",
         "types": [
             {
                 "name": "Infancy to 2 Years",
@@ -4677,7 +4672,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch18_piaget": {
-        "title": "Piaget's Stages of Cognitive Development Explorer (TPD4 p226-228; TOP p134)",
+        "title": "Piaget's Stages of Cognitive Development (TPD4 p226-228; TOP p134)",
         "types": [
             {
                 "name": "Sensorimotor",
@@ -4706,7 +4701,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch18_learning_theories": {
-        "title": "Operant Conditioning Types Explorer (TPD4 p230; TOP p133)",
+        "title": "Operant Conditioning Types (TPD4 p230; TOP p133)",
         "types": [
             {
                 "name": "Positive Reinforcement",
@@ -4735,7 +4730,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch19_emotions": {
-        "title": "Types of Cry Explorer (Elsbach 1963; TOP p137-138)",
+        "title": "Types of Cry (Elsbach 1963; TOP p137-138)",
         "types": [
             {
                 "name": "Obstinate Cry",
@@ -4764,7 +4759,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch20_self_report_scales": {
-        "title": "Self-report Dental Anxiety Scales Explorer (TPD4 p240-243)",
+        "title": "Self-report Dental Anxiety Scales (TPD4 p240-243)",
         "types": [
             {
                 "name": "Corah's DAS",
@@ -4793,7 +4788,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch21_maternal_influence": {
-        "title": "Maternal Attitude Explorer (TPD4 p250-251; TOP p151-153)",
+        "title": "Maternal Attitude (TPD4 p250-251; TOP p151-153)",
         "types": [
             {
                 "name": "Overprotective",
@@ -4828,7 +4823,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch21_classification_behaviour": {
-        "title": "Frankl Behaviour Rating Explorer (TPD4 p253; TOP p146)",
+        "title": "Frankl Behaviour Rating (TPD4 p253; TOP p146)",
         "types": [
             {
                 "name": "Rating 1: Definitely Negative",
@@ -4857,7 +4852,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch21_newer_techniques": {
-        "title": "Newer Behaviour Techniques Explorer (TPD4 p254-262)",
+        "title": "Newer Behaviour Techniques (TPD4 p254-262)",
         "types": [
             {
                 "name": "Ask-Tell-Ask",
@@ -4898,7 +4893,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch21_voice_control_home_restraint": {
-        "title": "Stabilization Aids Explorer (TPD4 p265-266)",
+        "title": "Stabilization Aids (TPD4 p265-266)",
         "types": [
             {
                 "name": "Papoose Board",
@@ -4927,7 +4922,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch22_definitions_guidelines": {
-        "title": "Levels of Sedation Explorer (TPD4 p270-271)",
+        "title": "Levels of Sedation (TPD4 p270-271)",
         "types": [
             {
                 "name": "Minimal Sedation",
@@ -4956,7 +4951,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch22_nitrous_oxide": {
-        "title": "Planes of Relative Analgesia Explorer (TOP p165-166)",
+        "title": "Planes of Relative Analgesia (TOP p165-166)",
         "types": [
             {
                 "name": "Plane I",
@@ -4985,7 +4980,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch22_sedative_drugs": {
-        "title": "Sedative Drug Explorer (TPD4 p279-282)",
+        "title": "Sedative Drugs (TPD4 p279-282)",
         "types": [
             {
                 "name": "Midazolam",
@@ -5020,7 +5015,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch23_mental_retardation_cerebral_palsy": {
-        "title": "Special Child Management Explorer (TPD4 p288-292)",
+        "title": "Special Child Management (TPD4 p288-292)",
         "types": [
             {
                 "name": "Mental Retardation",
@@ -5055,7 +5050,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "behav_ch23_adolescent_psychology": {
-        "title": "Adolescent Personality Explorer (TOP p178-179)",
+        "title": "Adolescent Personality (TOP p178-179)",
         "types": [
             {
                 "name": "Self-Directed",

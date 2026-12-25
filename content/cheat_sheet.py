@@ -8,9 +8,10 @@ Current coverage: Section 18, Chapter 86 (Presurgical Nasoalveolar Molding); Sec
 CHAPTERS = [
     {
         "id": "chap_rapid_revision_cheat_sheet",
-        "title": "Rapid Revision Master Cheat Sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
-        "badge": "Rapid Revision Master Cheat Sheet",
-        "category": "Rapid Revision & Cheat Sheet",
+        "title": "Cheat sheet: Pulp Therapy, Dental and Maxillofacial Trauma",
+        "address": "rapid-revision-master-cheat-sheet-pulp-therapy-dental-and-maxillofacial-trauma",
+        "badge": "Cheat sheet",
+        "category": "Cheat sheet",
         "reading_time": "6 min read",
         "key_points": [
             "IPC (Ingle): small amount of carious dentin retained to avoid exposure; objectives by Eidelman 1965; re-entry after 6 to 8 weeks (TPD4 p683-685).",
@@ -243,7 +244,7 @@ CHAPTERS = [
         ],
         "sections": [
             {
-                "title": "1. Master Matrix: Vital Pulp Therapy (Chapter 54)",
+                "title": "1. Vital Pulp Therapy (Chapter 54)",
                 "content": """| Procedure | Defined by | Key indication | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **Indirect pulp capping** | Ingle; McDonald | Deep caries close to pulp, minimal inflammation | Re-entry 6-8 weeks; 0.1 mm dentin at 3 months (TPD4 p683-686) |
@@ -261,7 +262,7 @@ CHAPTERS = [
 | **Cvek's pulpotomy** | Mejare and Cvek 1978 | Young permanent tooth, open apex | AAPD: 1-3 mm depth, exposure 4 mm or less, up to 9 days |"""
             },
             {
-                "title": "2. Master Matrix: Nonvital Pulp Therapy (Chapter 55)",
+                "title": "2. Nonvital Pulp Therapy (Chapter 55)",
                 "content": """| Item | Author / source | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **Pulpectomy** | Mathewson 1995; Finn | Pulp canal treatment preferred term (TPD4 p706) | Rabinowitch 1363 canals: 5.5 / 7.7 visits |
@@ -279,7 +280,7 @@ CHAPTERS = [
 | **Apexification (MTA)** | TPD4 p717; AAPD p7 | Apical plug | 3-4 mm; 2 days; recall 3-6 months; above 94% |"""
             },
             {
-                "title": "3. Master Matrix: Traumatic Injuries to Anterior Teeth (Chapter 63)",
+                "title": "3. Traumatic Injuries to Anterior Teeth (Chapter 63)",
                 "content": """| Item | Author / source | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **Prevalence** | TPD4 p802; TOP p499 | Primary 11-30%; permanent 5-29% (TPD4) / 6-29% (TOP) | Teeth: 37 / 18 / 6 / 3 percent |
@@ -295,7 +296,7 @@ CHAPTERS = [
 | **Primary dentition** | TPD4 p829-831; IADT 3 | Never replant; protect successor | Intrusion re-erupts 2-4 months (TPD4) / 6 months; 23 / 12 / 2 percent defects |"""
             },
             {
-                "title": "4. Master Matrix: Maxillofacial Trauma in Children (Chapter 65)",
+                "title": "4. Maxillofacial Trauma in Children (Chapter 65)",
                 "content": """| Item | Author / source | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **Incidence** | TPD4 p844; TOP p497 | Rare; nasal and mandible most | 1.3-4.9% under 11; 4.1-9.2% under 16; midface 0.5% (Rowe) |
@@ -308,7 +309,7 @@ CHAPTERS = [
 | **Orbit / nose** | TPD4 p853-854 | Roof under 7; no antral packing; open book nose | Blowout object under 5-6 cm; drain septal hematoma |"""
             },
             {
-                "title": "5. Master Matrix: Child Psychology (Chapter 18)",
+                "title": "5. Child Psychology (Chapter 18)",
                 "content": """| Theory | Author (year) | Core idea | Numbers / stages |
 | :--- | :--- | :--- | :--- |
 | **Psychosexual** | Freud 1905; triad 1923 | Id (pleasure), ego (reality), superego (conscience) | Oral 0-1.5, anal 1.5-3, urethral 3-4, phallic 4-5, latency 5-puberty, genital (TPD4 p220-222) |
@@ -321,7 +322,7 @@ CHAPTERS = [
 | **Object relations** | Mahler 1933 (TOP) | Separation-individualisation | 5-10, 10-16, 16-24, 24-36 months (TOP p132-133) |"""
             },
             {
-                "title": "6. Master Matrix: Fear and Anxiety (Chapter 19)",
+                "title": "6. Fear and Anxiety (Chapter 19)",
                 "content": """| Item | Source | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **Fear / anxiety / worry / phobia** | TPD4 p233 | Known danger / unknown anticipated / thinking about known / specific thing | Dental fear 4th common, 9th intense; Hall 1897 |
@@ -334,7 +335,7 @@ CHAPTERS = [
 | **Phobia** | TOP p143-144 | Shelhan 1982: exogenous, endogenous; simple, situational, social | Animals 2-4 y; darkness 4-6 y; school 11-12 y |"""
             },
             {
-                "title": "7. Master Matrix: Psychometric Assessment of Dental Fear (Chapter 20)",
+                "title": "7. Psychometric Assessment of Dental Fear (Chapter 20)",
                 "content": """| Scale | Author (year) | Format | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **DAS** | Corah and Pantera 1969 | 4 items, a-e = 1-5 | Total 20; 9-12 moderate, 13-14 high, 15-20 severe; 2 minutes (TPD4 p240) |
@@ -348,7 +349,7 @@ CHAPTERS = [
 | **CDFP** | Klingberg 1994 (TOP) | 10 animal pictures, 5 pointing pictures, 15 sentences | Pointing 5-20 (TOP p144-145) |"""
             },
             {
-                "title": "8. Master Matrix: Nonpharmacologic Behavior Management (Chapter 21)",
+                "title": "8. Nonpharmacologic Behavior Management (Chapter 21)",
                 "content": """| Item | Author (year) | Key point | Source |
 | :--- | :--- | :--- | :--- |
 | **Behavior management / modification** | Wright 1975 / Eysenck 1964 | Positive dental attitude / laws of learning theory | TPD4 p247 |
@@ -365,7 +366,7 @@ CHAPTERS = [
 | **Stabilization** | Mink (sheet) | Consent; Pedi-Wrap mesh prevents hyperthermia | TPD4 p265-266 |"""
             },
             {
-                "title": "9. Master Matrix: Conscious Sedation (Chapter 22)",
+                "title": "9. Conscious Sedation (Chapter 22)",
                 "content": """| Item | Key point | Key numbers | Source |
 | :--- | :--- | :--- | :--- |
 | **Levels** | Minimal, conscious, deep, general anesthesia | ADA 1993 (TOP), ADA 2012 (TPD4) | TPD4 p270-271; TOP p161 |
@@ -381,7 +382,7 @@ CHAPTERS = [
 | **Premedication** | Atropine, glycopyrrolate | 0.02; 0.01 mg/kg | TOP p170 |"""
             },
             {
-                "title": "10. Master Matrix: Handicapped Child and Adolescents (Chapter 23)",
+                "title": "10. Handicapped Child and Adolescents (Chapter 23)",
                 "content": """| Item | Key point | Key numbers | Source |
 | :--- | :--- | :--- | :--- |
 | **Dentally handicapped** | Diet, growth, major life activity | AAPD 1996 | TPD4 p288 |
@@ -397,7 +398,7 @@ CHAPTERS = [
 | **Approach** | Firm but kind; responsibility to the adolescent | - | TOP p182-183 |"""
             },
             {
-                "title": "11. Master Matrix: Dental Caries (Chapter 38)",
+                "title": "11. Dental Caries (Chapter 38)",
                 "content": """| Item | Author / source | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **Definitions** | Newbrun 1989, Shafer 1993; Ostrom 1980, Hume 1993 | Localized destruction by microorganisms | TPD4 p501; TOP p185 |
@@ -417,7 +418,7 @@ CHAPTERS = [
 | **Replacement therapy** | Hillman | BCS3-L1, mutacin 1140 | Single 3 min application |"""
             },
             {
-                "title": "12. Master Matrix: Caries Risk Assessment (Chapter 39)",
+                "title": "12. Caries Risk Assessment (Chapter 39)",
                 "content": """| Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **Tetralogy** | Newbrun 1982 | Tooth, flora, substrate, time | TOP p194 |
@@ -436,7 +437,7 @@ CHAPTERS = [
 | **CAT / pathway** | AAPD | Low, moderate, high | Decay 24, 24, 12 months; recall 6-12, 6, 3 months |"""
             },
             {
-                "title": "13. Master Matrix: Diagnostic Aids in Dental Caries (Chapter 40)",
+                "title": "13. Diagnostic Aids in Dental Caries (Chapter 40)",
                 "content": """| Aid | Principle | Author (year) | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **Visual** | Color and texture | - | 25-50 percent (TPD4 p535) |
@@ -461,7 +462,7 @@ CHAPTERS = [
 | **Canary (PTR-LUM)** | Heat and luminescence after a laser pulse | Quantum Dental | 5 Hz deep, 1,000 Hz shallow; 4-5 mm (TPD4 p543) |"""
             },
             {
-                "title": "14. Master Matrix: Early Childhood Caries (Chapter 41)",
+                "title": "14. Early Childhood Caries (Chapter 41)",
                 "content": """| Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **ECC** | AAPD | 1 or more dmf surfaces, primary teeth | 71 months or younger (TPD4 p546) |
@@ -483,7 +484,7 @@ CHAPTERS = [
 | **Management** | TOP p213 | Three visits | Diet record 1 week; recall 3 months |"""
             },
             {
-                "title": "15. Master Matrix: Rampant Caries (Chapter 42)",
+                "title": "15. Rampant Caries (Chapter 42)",
                 "content": """| Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **Rampant caries** | Massler 1945 | Sudden, widespread, burrowing, early pulp | More than 5 lesions a year (TPD4 p557) |
@@ -499,7 +500,7 @@ CHAPTERS = [
 | **RCCP** | Univ. of Iowa, 2003 | Emergency, operative, chemotherapeutic and preventive | TPD4 p561 |"""
             },
             {
-                "title": "16. Master Matrix: Chemomechanical Caries Removal (Chapter 43)",
+                "title": "16. Chemomechanical Caries Removal (Chapter 43)",
                 "content": """| Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **NaOCl** | Habib 1975 | Toxic to healthy tissue | 5 percent (TPD4 p563) |
@@ -515,7 +516,7 @@ CHAPTERS = [
 | **Pain and time** | Pandit 2007 | Carisolv least painful, slowest | 534.8 seconds (TPD4 p569) |"""
             },
             {
-                "title": "17. Master Matrix: Pit and Fissure Sealants (Chapter 26)",
+                "title": "17. Pit and Fissure Sealants (Chapter 26)",
                 "content": """| Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **Sealant** | Simonsen 1978 | Micromechanically bonded protective layer | TPD4 p311 |
@@ -534,7 +535,7 @@ CHAPTERS = [
 | **Guideline** | AAPD/ADA 2016 | Seal sound and noncavitated molars | 76 percent less caries |"""
             },
             {
-                "title": "18. Master Matrix: Fluorides (Chapter 29)",
+                "title": "18. Fluorides (Chapter 29)",
                 "content": """| Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **Metabolism** | TPD4 p354 | Stomach, passive diffusion; kidney excretes | Half-life 4-10 h (TPD p326); 40-60 percent in 24 h |
@@ -556,7 +557,7 @@ CHAPTERS = [
 | **Nalgonda** | Nawalakhe 1974 | Lime, bleaching powder, alum | Stir 10 min, settle 1 h |"""
             },
             {
-                "title": "19. Master Matrix: Diet and Nutrition (Chapter 24)",
+                "title": "19. Diet and Nutrition (Chapter 24)",
                 "content": """| Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **Nutrition** | WHO 1971 | Science of food and its relationships to health | TOP p231 |
@@ -576,7 +577,7 @@ CHAPTERS = [
 | **Added sugar** | AHA | None under 2 years | Under 25 g a day |"""
             },
             {
-                "title": "20. Master Matrix: Diet Counseling (Chapter 25)",
+                "title": "20. Diet Counseling (Chapter 25)",
                 "content": """| Item | Source | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **Effect of food** | TPD4 p305 | Nutritional before eruption, topical after | - |
@@ -594,7 +595,7 @@ CHAPTERS = [
 | **Recall** | TOP p238 | Comments, diaries, Snyder test, judgement | - |"""
             },
             {
-                "title": "21. Master Matrix: Plaque Control in Children (Chapter 27)",
+                "title": "21. Plaque Control in Children (Chapter 27)",
                 "content": """| Item | Author (year) | Key point | Key numbers |
 | :--- | :--- | :--- | :--- |
 | **Plaque** | WHO 1978 | Specific but highly variable structural entity | TPD4 p326 |
@@ -615,7 +616,7 @@ CHAPTERS = [
 | **Home care** | TPD4 p342-343 | Parent until the child has skill | 10 or 11 years |"""
             },
             {
-                "title": "22. Master Matrix: Plaque Control for the Disabled Child (Chapter 28)",
+                "title": "22. Plaque Control for the Disabled Child (Chapter 28)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **POH program** | Led by the hygienist; checklist; evaluated at recall | TPD4 p345 |
@@ -633,7 +634,7 @@ CHAPTERS = [
 | **Positions** | Wheelchair, bed or sofa, floor lying, beanbag, floor sitting | TPD4 p349 |"""
             },
             {
-                "title": "23. Master Matrix: Infant Oral Health and Parent Counselling (TOP 6.1, 6.2)",
+                "title": "23. Infant Oral Health and Parent Counselling (TOP 6.1, 6.2)",
                 "content": """| Item | Key point | Source |
 | :--- | :--- | :--- |
 | **Microbes** | Established 6 to 8 hours after birth | TOP p217 |
@@ -654,7 +655,7 @@ CHAPTERS = [
 | **Injury** | 12 to 30 months; milk or saline; mouth guard | TOP p230 |"""
             },
             {
-                "title": "24. Master Matrix: Pediatric Operative Dentistry (Chapter 44)",
+                "title": "24. Pediatric Operative Dentistry (Chapter 44)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Primary molar** | Thin enamel, high mesial horn, broad contact, narrow table, furcation canals | TPD4 p576 |
@@ -676,7 +677,7 @@ CHAPTERS = [
 | **Air abrasion** | Robert Black; Airdent 1951; 100 psi cut, 80 psi etch | TPD4 p588-589 |"""
             },
             {
-                "title": "25. Master Matrix: Restorative Materials (Chapter 45)",
+                "title": "25. Restorative Materials (Chapter 45)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Amalgam alloys** | High copper above 12 percent, low below 6 percent; zinc limit 0.01 percent | TPD4 p592 |
@@ -701,7 +702,7 @@ CHAPTERS = [
 | **AAPD choices** | GIC Class I; RMGIC, composite, amalgam, compomer Class I and II in primary teeth | AAPD Restorative p4-6 |"""
             },
             {
-                "title": "26. Master Matrix: Minimal Intervention (Chapter 46)",
+                "title": "26. Minimal Intervention (Chapter 46)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Four principles** | Control, remineralize, minimal surgery, repair | TPD4 p609-610 |
@@ -719,7 +720,7 @@ CHAPTERS = [
 | **Resin infiltration** | Noncavitated interproximal and white-spot lesions | AAPD Restorative p3 |"""
             },
             {
-                "title": "27. Master Matrix: Atraumatic Restorative Treatment (Chapter 47)",
+                "title": "27. Atraumatic Restorative Treatment (Chapter 47)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Definition** | Hand instruments alone, adhesive restorative material | TPD4 p614 |
@@ -734,7 +735,7 @@ CHAPTERS = [
 | **Evidence** | Single surface: 3 years primary, 5 years permanent | AAPD Restorative p5 |"""
             },
             {
-                "title": "28. Master Matrix: Stainless Steel Crowns (Chapter 48)",
+                "title": "28. Stainless Steel Crowns (Chapter 48)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Definition** | Prefabricated crown forms, adapted to individual teeth, cemented with a biocompatible luting agent | TPD4 p621 |
@@ -756,7 +757,7 @@ CHAPTERS = [
 | **Studies** | Ludwig 2014: Hall equals traditional; Yilmaz 2011: repair with cermet glass ionomer; Einwag 1996: crowns outlast amalgam | TPD4 p636 |"""
             },
             {
-                "title": "29. Master Matrix: Anterior Crowns (Chapter 49)",
+                "title": "29. Anterior Crowns (Chapter 49)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Open face crown** | Maxillary canines; facial 1 mm, lingual 0.5 mm; window cut after cementation | TPD4 p639-640 |
@@ -774,7 +775,7 @@ CHAPTERS = [
 | **Zirconia** | 2010; reduce 1.5 to 2 mm; 93, 85, 76 percent at 1, 2, 3 years | AAPD Restorative p9 |"""
             },
             {
-                "title": "30. Master Matrix: Primary Root Canal Morphology (Chapter 50)",
+                "title": "30. Primary Root Canal Morphology (Chapter 50)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Root completion** | 16 to 20 months after eruption | TPD4 p651 |
@@ -788,7 +789,7 @@ CHAPTERS = [
 | **Mandibular mesial canals** | First molar: join near apex; second molar: divide near apex | TPD4 p654, p656 |"""
             },
             {
-                "title": "31. Master Matrix: Pulp and Periapical Diseases (Chapter 51)",
+                "title": "31. Pulp and Periapical Diseases (Chapter 51)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Primary pulp life** | 8.3 years: growth 1, maturation 3, regression 3 to 6 | TPD4 p658 |
@@ -809,7 +810,7 @@ CHAPTERS = [
 | **Exposure bleeding** | Light red: coronal; deep red: into the canals | TPD4 p662 |"""
             },
             {
-                "title": "32. Master Matrix: Diagnostic Pulp Testing (Chapter 52)",
+                "title": "32. Diagnostic Pulp Testing (Chapter 52)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Vitality, sensibility** | Blood supply; nerve response | TPD4 p664 |
@@ -832,7 +833,7 @@ CHAPTERS = [
 | **Other recent tests** | Interleukin-1 beta; thermographic imaging; Oikarinen 1997; cholesteric crystals, Howell 1970; color power Doppler; microspheres 20 to 60 mL/min/100 g | TPD4 p672-673 |"""
             },
             {
-                "title": "33. Master Matrix: Endodontic Armamentarium (Chapter 53)",
+                "title": "33. Endodontic Armamentarium (Chapter 53)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **History** | Maynard; Arthur 1852; Trebitsch 1929; Ingle 1958; ISO 1974 | TPD4 p675 |
@@ -856,7 +857,7 @@ CHAPTERS = [
 | **Devices** | EndoActivator 10,000 cpm, Vibringe 9000 cpm, RinsEndo 100 cycles/min, EndoVac negative pressure, ultrasound cavitation | TPD4 p680 |"""
             },
             {
-                "title": "34. Master Matrix: Rotary Endodontics in Primary Molars (Chapter 56)",
+                "title": "34. Rotary Endodontics in Primary Molars (Chapter 56)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **History** | Oltramare; Rollins 1889; Cursor 1928; Racer 1958; Giromatic 1964 | TPD4 p720 |
@@ -877,7 +878,7 @@ CHAPTERS = [
 | **Reciprocation** | Yared 2007 with F2; Wave-One and Reciproc in M-Wire | TPD4 p730 |"""
             },
             {
-                "title": "35. Master Matrix: Oral Habits (Chapter 30)",
+                "title": "35. Oral Habits (Chapter 30)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Habit (Boucher)** | Repeated performance, relatively fixed, consistent, easy, almost automatic | TPD4 p379 |
@@ -902,7 +903,7 @@ CHAPTERS = [
 | **Self-injury** | Organic (Lesch-Nyhan, De Lange) or functional A, B, C | TPD4 p396; TOP p465 |"""
             },
             {
-                "title": "36. Master Matrix: Pediatric Space Management (Chapter 35)",
+                "title": "36. Pediatric Space Management (Chapter 35)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Preventive orthodontics** | Preserve the integrity of what appears to be normal occlusion at a specific time (Graber 1966) | TPD4 p446 |
@@ -925,7 +926,7 @@ CHAPTERS = [
 | **Survival** | Band and loop 19.9 or 13 months; lower lingual arch 4; Fathian: 63 percent lasted | TPD4 p463, p477-478 |"""
             },
             {
-                "title": "37. Master Matrix: Serial Extraction (Chapter 36)",
+                "title": "37. Serial Extraction (Chapter 36)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Serial extraction** | Correctly timed removal of certain deciduous and permanent teeth in the mixed dentition | TPD4 p484 |
@@ -940,7 +941,7 @@ CHAPTERS = [
 | **Wilkinson's extraction** | First molars, before the second molar erupts | TOP p419 |"""
             },
             {
-                "title": "38. Master Matrix: Cephalometric Diagnosis (Chapter 31)",
+                "title": "38. Cephalometric Diagnosis (Chapter 31)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Names** | Broadbent 1931 pioneer; Todd first cephalometer; Simon 1922 photographs | TPD4 p399, p410 |
@@ -955,7 +956,7 @@ CHAPTERS = [
 | **Wits** | Class II: BO behind AO; Class III: BO ahead | TPD4 p410 |"""
             },
             {
-                "title": "39. Master Matrix: Preventive and Interceptive Orthodontics (Chapter 32)",
+                "title": "39. Preventive and Interceptive Orthodontics (Chapter 32)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Incipient malocclusion** | A condition with a tendency to develop into a deviation; dental, skeletal, dento-skeletal | TOP p371-372 |
@@ -973,7 +974,7 @@ CHAPTERS = [
 | **Diastema** | Over 0.5 mm; close before frenectomy; long term retention | TOP p425-428 |"""
             },
             {
-                "title": "40. Master Matrix: Myofunctional Therapy (Chapter 33)",
+                "title": "40. Myofunctional Therapy (Chapter 33)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Definition** | Harnesses the natural forces of the orofacial musculature | TPD4 p424 |
@@ -992,7 +993,7 @@ CHAPTERS = [
 | **Pendulum** | Nance button, 0.032 TMA springs | TOP p432 |"""
             },
             {
-                "title": "41. Master Matrix: Model Analysis (Chapter 34)",
+                "title": "41. Model Analysis (Chapter 34)",
                 "content": """| Analysis | Formula or rule | Source |
 | :--- | :--- | :--- |
 | **Pont** | SI x 100 / 80 (premolar); SI x 100 / 64 (molar) | TPD4 p437 |
@@ -1009,7 +1010,7 @@ CHAPTERS = [
 | **Total space** | Anterior, middle, posterior; TMIA x 0.8; 3 mm a year | TPD4 p441-443 |"""
             },
             {
-                "title": "42. Master Matrix: Removable Orthodontic Appliances (Chapter 37)",
+                "title": "42. Removable Orthodontic Appliances (Chapter 37)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Parts** | Clasp (retentive), bow, spring, screw (active), base plate | TPD4 p491 |
@@ -1025,7 +1026,7 @@ CHAPTERS = [
 | **Oral screen** | Newell 1912; ENT clearance; 50 holes, close 10 a week | TPD4 p496 |"""
             },
             {
-                "title": "43. Master Matrix: Tooth Eruption and Shedding (Chapter 14)",
+                "title": "43. Tooth Eruption and Shedding (Chapter 14)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Human teeth** | Thecodont, diphyodont, heterodont; 32 and 20 | TOP p93-94 |
@@ -1043,7 +1044,7 @@ CHAPTERS = [
 | **Dental age** | 46, 44, 43, 11 to 9 years; 47, 44, 43, 13 from 10 years | TOP p102 |"""
             },
             {
-                "title": "44. Master Matrix: Teething and Natal Teeth (Chapter 15)",
+                "title": "44. Teething and Natal Teeth (Chapter 15)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Teething** | Term limited by common usage to eruption of the primary dentition | TOP p100 |
@@ -1060,7 +1061,7 @@ CHAPTERS = [
 | **Riga-Fede** | Traumatic ulcer under the tongue | TPD4 p195 |"""
             },
             {
-                "title": "45. Master Matrix: Development of Occlusion (Chapter 16)",
+                "title": "45. Development of Occlusion (Chapter 16)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Gum pads** | 10 segments; dental groove; lateral sulcus between C and D | TPD4 p197 |
@@ -1077,7 +1078,7 @@ CHAPTERS = [
 | **Andrews** | 120 patients; relation, tip, inclination, no rotation, tight contacts, Spee 1.5 mm | TPD4 p206-207 |"""
             },
             {
-                "title": "46. Master Matrix: Morphology of Primary Dentition (Chapter 17)",
+                "title": "46. Morphology of Primary Dentition (Chapter 17)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Upper A** | Wider mesiodistally (6.5) than tall (6.0) | TPD4 p211 |
@@ -1095,7 +1096,7 @@ CHAPTERS = [
 | **Ghost teeth** | Regional odontodysplasia; maxilla | TOP p112 |"""
             },
             {
-                "title": "47. Master Matrix: Developmental Milestones (Chapter 10)",
+                "title": "47. Developmental Milestones (Chapter 10)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Laws** | Cephalic to caudal; proximal to distal; general to specific | TPD4 p127 |
@@ -1113,7 +1114,7 @@ CHAPTERS = [
 | **Weight** | x2 at 4 months, x5 at 5 years; adult = 5 x weight at 2 years (boys), 1 1/2 (girls) | TOP p73 |"""
             },
             {
-                "title": "48. Master Matrix: Theories of Growth (Chapter 11)",
+                "title": "48. Theories of Growth (Chapter 11)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Growth, development** | Todd: increase in size; increase in complexity | TPD4 p142 |
@@ -1131,7 +1132,7 @@ CHAPTERS = [
 | **Neurotrophism** | Behrents, Moss 1976; epithelial, visceral, muscular | TPD4 p146 |"""
             },
             {
-                "title": "49. Master Matrix: Prenatal and Postnatal Head and Face (Chapter 12)",
+                "title": "49. Prenatal and Postnatal Head and Face (Chapter 12)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Periods** | Ovum 7 days; embryo to 8 weeks; fetus | TPD4 p148-150 |
@@ -1150,7 +1151,7 @@ CHAPTERS = [
 | **Infantile swallow** | Jaws apart, tongue thrust; mature from 18 months | TOP p65 |"""
             },
             {
-                "title": "50. Master Matrix: Growth Assessment and Factors (Chapter 13)",
+                "title": "50. Growth Assessment and Factors (Chapter 13)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Hormone groups** | I skeletal (GH, insulin, thyrotropic); II parathormone; III sex hormones; IV prolactin | TPD4 p160 |
@@ -1169,7 +1170,7 @@ CHAPTERS = [
 | **A-Pog** | Lower incisor 1 mm, upper 3.5 mm, interincisal 130 degrees | TPD4 p173 |"""
             },
             {
-                "title": "51. Master Matrix: Infection Control (Chapter 60)",
+                "title": "51. Infection Control (Chapter 60)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Sterilization** | Frees an article of all microorganisms including spores | TPD4 p757 |
@@ -1187,7 +1188,7 @@ CHAPTERS = [
 | **Sharps** | Three fourths full; one hand scoop | TPD4 p767 |"""
             },
             {
-                "title": "52. Master Matrix: Local Anesthesia (Chapter 61)",
+                "title": "52. Local Anesthesia (Chapter 61)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Definition** | Loss of sensation in a circumscribed area; no loss of consciousness | TPD4 p770; TOP p468 |
@@ -1211,7 +1212,7 @@ CHAPTERS = [
 | **Toxicity** | Numb tongue, twitching, convulsions, coma, collapse | TOP p477 |"""
             },
             {
-                "title": "53. Master Matrix: Pediatric Exodontia (Chapter 62)",
+                "title": "53. Pediatric Exodontia (Chapter 62)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Ideal extraction** | Painless, whole tooth or root, minimum trauma, uneventful healing | TPD4 p791; TOP p478 |
@@ -1230,7 +1231,7 @@ CHAPTERS = [
 | **After care** | 10 minutes in the chair; no rinsing 24 hours; no straw | TPD4 p799; TOP p482 |"""
             },
             {
-                "title": "54. Master Matrix: Pediatric Minor Oral Surgery (Chapter 64)",
+                "title": "54. Pediatric Minor Oral Surgery (Chapter 64)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Flap** | Broad base, about 100 degrees, whole papilla, on sound bone | TOP p483 |
@@ -1249,7 +1250,7 @@ CHAPTERS = [
 | **Apicoectomy** | Less than one-third; burnisher or zinc free amalgam | TPD4 p842; TOP p496 |"""
             },
             {
-                "title": "55. Master Matrix: Medical Emergencies in Dental Practice (Chapter 66)",
+                "title": "55. Medical Emergencies in Dental Practice (Chapter 66)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Child doses** | Range for 30 to 60 pounds; adult 150 pounds | TPD4 p865 |
@@ -1269,7 +1270,7 @@ CHAPTERS = [
 | **Hypochlorite accident** | Pain, swelling, bleeding; let it bleed | TPD4 p864 |"""
             },
             {
-                "title": "56. Master Matrix: Cardiopulmonary Resuscitation (Chapter 67)",
+                "title": "56. Cardiopulmonary Resuscitation (Chapter 67)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Sequence** | C-A-B since AHA 2010 | TPD4 p869 |
@@ -1284,7 +1285,7 @@ CHAPTERS = [
 | **AED** | As soon as available; compress immediately after the shock | TPD4 p873 |"""
             },
             {
-                "title": "57. Master Matrix: General Anesthesia in Pediatric Dentistry (Chapter 68)",
+                "title": "57. General Anesthesia in Pediatric Dentistry (Chapter 68)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **History** | Wells 1844 N2O; Morton 1846 ether; thiopentone 1935 | TPD4 p874 |
@@ -1303,7 +1304,7 @@ CHAPTERS = [
 | **Ketamine** | 1-3 mg/kg IV, 5 IM; dissociative; breathing kept | TPD4 p881 |"""
             },
             {
-                "title": "58. Master Matrix: Pharmacological Considerations in Pediatric Dentistry (Chapter 69)",
+                "title": "58. Pharmacological Considerations in Pediatric Dentistry (Chapter 69)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Infant's gut** | Low acid: penicillin favored, benzodiazepines delayed; less lipid soluble drug | TPD4 p883 |
@@ -1324,7 +1325,7 @@ CHAPTERS = [
 | **Prophylaxis (TOP)** | Amoxicillin 50 mg/kg before, 25 mg/kg after 6 hours; now a single dose (extra) | TOP p537 |"""
             },
             {
-                "title": "59. Master Matrix: Handicapped and Medically Compromised Child (Chapter 70)",
+                "title": "59. Handicapped and Medically Compromised Child (Chapter 70)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Handicap** | Social and environmental consequence of impairment and disability; the 4th edition calls the child "differently-abled" | TPD4 p890 |
@@ -1349,7 +1350,7 @@ CHAPTERS = [
 | **HIV** | GP120 binds CD4; red gingival band does not respond to scaling; autoclave 121 C, 15 minutes | TPD4 p909; TOP p574-578 |"""
             },
             {
-                "title": "60. Master Matrix: Cleft Lip and Palate (Chapter 71)",
+                "title": "60. Cleft Lip and Palate (Chapter 71)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Primary palate** | Philtrum, four incisors, palate before the incisive foramen; 5th week, 4-7 weeks in TOP | TPD4 p913; TOP p581 |
@@ -1370,7 +1371,7 @@ CHAPTERS = [
 | **Recurrence** | 2 to 5 percent with one affected child | TPD4 p927 |"""
             },
             {
-                "title": "61. Master Matrix: Prosthodontic Management of Pediatric Patient (Chapter 72)",
+                "title": "61. Prosthodontic Management of Pediatric Patient (Chapter 72)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **First choice** | Resin bonding and laminate veneers; fixed work often from 12-14 years | TPD4 p929 |
@@ -1392,7 +1393,7 @@ CHAPTERS = [
 | **Maxillofacial** | Five objectives; ocular is the eyeball, orbital is the socket | TPD4 p940 |"""
             },
             {
-                "title": "62. Master Matrix: Introduction (Chapter 1)",
+                "title": "62. Introduction (Chapter 1)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Definition** | AAPD 1999: age-defined specialty, primary and comprehensive, preventive and therapeutic | TPD4 p40; TOP p8 |
@@ -1409,7 +1410,7 @@ CHAPTERS = [
 | **Scope** | All branches, lasers, nanodentistry; prevention dominant | TPD4 p43; TOP p12 |"""
             },
             {
-                "title": "63. Master Matrix: First Dental Visit (Chapter 2)",
+                "title": "63. First Dental Visit (Chapter 2)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Timing** | 3 years, then 12 months (Nowak 1997), within 6 months of first tooth (AAPD 1986), now at eruption, 6 months | TPD4 p47 |
@@ -1424,7 +1425,7 @@ CHAPTERS = [
 | **Words to avoid** | Shot, needle, hurt, X-ray, drill | TPD4 p52 |"""
             },
             {
-                "title": "64. Master Matrix: Dental Home (Chapter 3)",
+                "title": "64. Dental Home (Chapter 3)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Medical home** | AAP policy statement 1992; established relationship with child and family | TPD4 p53 |
@@ -1437,7 +1438,7 @@ CHAPTERS = [
 | **Advantages** | Risk-based prevention, guidance, referral, tracking, comfort, own recall, emergency, special needs | TPD4 p55 |"""
             },
             {
-                "title": "65. Master Matrix: Pedodontic Clinic (Chapter 4)",
+                "title": "65. Pedodontic Clinic (Chapter 4)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Principle** | Place memory; children about 40% of the population | TPD4 p57 |
@@ -1454,7 +1455,7 @@ CHAPTERS = [
 | **Four handed dentistry** | Assistant's hands constantly employed | TOP p40 |"""
             },
             {
-                "title": "66. Master Matrix: Practice Management (Chapter 5)",
+                "title": "66. Practice Management (Chapter 5)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Styles** | General, consulting (quick returns), exclusive (child friendly) | TPD4 p63-64 |
@@ -1474,7 +1475,7 @@ CHAPTERS = [
 | **Consent** | Local language; three exceptions | TOP p39 |"""
             },
             {
-                "title": "67. Master Matrix: Oral Examination and Diagnosis (Chapter 6)",
+                "title": "67. Oral Examination and Diagnosis (Chapter 6)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Components** | History, examination, provisional diagnosis, special examination, final diagnosis, plan | TPD4 p81 |
@@ -1493,7 +1494,7 @@ CHAPTERS = [
 | **Recall** | 1 week to 6 months or 1 year (TPD4); 3-6 months (TOP) | TPD4 p90; TOP p19 |"""
             },
             {
-                "title": "68. Master Matrix: Teeth Identification and Numbering Systems (Chapter 7)",
+                "title": "68. Teeth Identification and Numbering Systems (Chapter 7)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Order of naming** | Dentition, arch, quadrant, tooth | TPD4 p92 |
@@ -1507,7 +1508,7 @@ CHAPTERS = [
 | **Universal memory aid** | A, J, K, T second molars; E, F, O, P central incisors | TPD4 p96 |"""
             },
             {
-                "title": "69. Master Matrix: Radiographic Techniques (Chapter 8)",
+                "title": "69. Radiographic Techniques (Chapter 8)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Discovery** | Roentgen, November 8, 1895; first dental film Walkhoff, 1896, 25 min | TPD4 p100-102; TOP p26 |
@@ -1525,7 +1526,7 @@ CHAPTERS = [
 | **Operator** | 6 feet, 90-135 degrees, badge at waist, never holds the film | TPD4 p112 |"""
             },
             {
-                "title": "70. Master Matrix: Digital Radiographic Diagnosis (Chapter 9)",
+                "title": "70. Digital Radiographic Diagnosis (Chapter 9)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Direct** | Scintillation screen, CCD; instant image; thick, rigid | TPD4 p117-118 |
@@ -1540,7 +1541,7 @@ CHAPTERS = [
 | **TACT** | External root resorption | TOP p32 |"""
             },
             {
-                "title": "71. Master Matrix: Normal Features of Gingiva (Chapter 57)",
+                "title": "71. Normal Features of Gingiva (Chapter 57)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Free margin** | 2 mm coronal to the CEJ; thick and round in the child | TPD4 p736-737 |
@@ -1553,7 +1554,7 @@ CHAPTERS = [
 | **Cementum** | Acellular first, cervical two-thirds; cellular after the occlusal plane | TOP p669 |"""
             },
             {
-                "title": "72. Master Matrix: Gingivitis in Children (Chapter 58)",
+                "title": "72. Gingivitis in Children (Chapter 58)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Stages** | 2-4 d PMNL; 4-7 d lymphocyte; 14-21 d plasma and B cell; over a month bone loss | TPD4 p740 |
@@ -1567,7 +1568,7 @@ CHAPTERS = [
 | **Gingival abscess** | Foreign body; points in 24-48 h; incise, rinse every 2 h | TOP p670 |"""
             },
             {
-                "title": "73. Master Matrix: Periodontal Diseases in Children (Chapter 59)",
+                "title": "73. Periodontal Diseases in Children (Chapter 59)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Classifications** | AAP 1977, 1986, 1989; European 1993; International Workshop 1999 (eight groups) | TPD4 p744-745 |
@@ -1582,7 +1583,7 @@ CHAPTERS = [
 | **IL-8 / IL-1** | Calls neutrophils / collagenase and bone resorption | TPD4 p748-749 |"""
             },
             {
-                "title": "74. Master Matrix: Developmental Anomalies of Dentition (Chapter 73)",
+                "title": "74. Developmental Anomalies of Dentition (Chapter 73)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Hypodontia** | 3-8%; third molar, second premolar, lateral incisor; oligodontia over 6 | TPD4 p946 |
@@ -1597,7 +1598,7 @@ CHAPTERS = [
 | **Amelogenesis genes** | ENAM, AMELX, MMP20, KLK4, DLX3 (taurodontism) | TPD4 p957 |"""
             },
             {
-                "title": "75. Master Matrix: Common Orofacial Syndromes (Chapter 74)",
+                "title": "75. Common Orofacial Syndromes (Chapter 74)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Down** | Trisomy 21; IQ 30-50; periodontal disease over 90%; delayed eruption | TPD4 p960 |
@@ -1612,7 +1613,7 @@ CHAPTERS = [
 | **Papillon-Lefevre** | Recessive; palms and soles; teeth lost by 4 and 14 years | TPD4 p969 |"""
             },
             {
-                "title": "76. Master Matrix: Common Oral Pathologic Conditions (Chapter 75)",
+                "title": "76. Common Oral Pathologic Conditions (Chapter 75)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Dentigerous cyst** | Reduced enamel epithelium; lower third molar, upper canine; 1.8:1 | TPD4 p970-972 |
@@ -1627,7 +1628,7 @@ CHAPTERS = [
 | **Ludwig's angina** | Sublingual, submental, submandibular; glottic edema | TOP p694-695 |"""
             },
             {
-                "title": "77. Master Matrix: Child Abuse and Neglect (Chapter 76)",
+                "title": "77. Child Abuse and Neglect (Chapter 76)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Forensic odontology** | Evidence handled, examined, evaluated, presented for the law; Giza 2500 BC | TPD4 p986; TOP p708 |
@@ -1641,7 +1642,7 @@ CHAPTERS = [
 | **Law** | Parens Patriae; Act of 1977; not reporting: fine or 30 days in jail | TPD4 p993 |"""
             },
             {
-                "title": "78. Master Matrix: Bite Marks and Dental Age (Chapter 77)",
+                "title": "78. Bite Marks and Dental Age (Chapter 77)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Bite mark** | By teeth alone or with other oral parts; Sorup 1924; abuse until proven differently | TPD4 p995 |
@@ -1656,7 +1657,7 @@ CHAPTERS = [
 | **Dental age** | Neonatal line 15 days; dentin 4 microns a day; Demirjian 7 teeth, 2928 films | TOP p724-725 |"""
             },
             {
-                "title": "79. Master Matrix: Genetics, Basics and Disorders (TOP 12.1 to 12.3)",
+                "title": "79. Genetics, Basics and Disorders (TOP 12.1 to 12.3)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Phenotype, genotype** | Seen and changeable; inherited and fixed | TOP p621 |
@@ -1671,7 +1672,7 @@ CHAPTERS = [
 | **Cancer genes** | CML 9;22, Burkitt 8;14, retinoblastoma 13q14 | TOP p648 |"""
             },
             {
-                "title": "80. Master Matrix: Genetic Counselling, Gene Therapy and Advances (TOP 12.4 to 12.6)",
+                "title": "80. Genetic Counselling, Gene Therapy and Advances (TOP 12.4 to 12.6)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Counsellor needs** | Diagnosis, pedigree, mode of inheritance | TOP p651 |
@@ -1686,7 +1687,7 @@ CHAPTERS = [
 | **Cloning** | Nuclear transfer; Dolly from an adult udder cell | TOP p661-662 |"""
             },
             {
-                "title": "81. Master Matrix: Laser Principles and Types (Chapter 78)",
+                "title": "81. Laser Principles and Types (Chapter 78)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **LASER** | Light Amplification by Stimulated Emission of Radiation | TPD4 p1003 |
@@ -1701,7 +1702,7 @@ CHAPTERS = [
 | **Diode** | Gingiva, curettage; portable, cheapest | TPD4 p1011 |"""
             },
             {
-                "title": "82. Master Matrix: Laser Applications and Hazards (Chapter 79)",
+                "title": "82. Laser Applications and Hazards (Chapter 79)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Caries detection** | Argon fluorescence, terahertz, QLF 488 nm, DIAGNOdent 655 nm, OCT | TPD4 p1012-1013 |
@@ -1716,7 +1717,7 @@ CHAPTERS = [
 | **Protection** | Clear CO2, green Nd:YAG, orange argon; mask 0.3 microns | TPD4 p1020 |"""
             },
             {
-                "title": "83. Master Matrix: Nanosciences (Chapter 80)",
+                "title": "83. Nanosciences (Chapter 80)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Nanoscale** | About 1-100 nm | TPD4 p1025 |
@@ -1729,7 +1730,7 @@ CHAPTERS = [
 | **Nano-implant** | Bone 32 nm; osteoblast to fibroblast 3:1 | TPD4 p1028 |"""
             },
             {
-                "title": "84. Master Matrix: Dental Implants in Children (Chapter 81)",
+                "title": "84. Dental Implants in Children (Chapter 81)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Reason** | Conservation of bone | TPD4 p1030 |
@@ -1742,7 +1743,7 @@ CHAPTERS = [
 | **Consensus** | NIH, Bethesda 1988; Jonkoping, Sweden | TPD4 p1032-1033 |"""
             },
             {
-                "title": "85. Master Matrix: Biostatistics (Chapter 87)",
+                "title": "85. Biostatistics (Chapter 87)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Father** | John Graunt, 1620-1674 | TPD4 p1075 |
@@ -1758,7 +1759,7 @@ CHAPTERS = [
 | **ANOVA** | More than two samples; F between/within | TPD4 p1084 |"""
             },
             {
-                "title": "86. Master Matrix: Research Methodology (Chapter 88)",
+                "title": "86. Research Methodology (Chapter 88)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Categories** | Empirical, theoretical; basic, applied | TPD4 p1086 |
@@ -1774,7 +1775,7 @@ CHAPTERS = [
 | **Ethics** | Beneficence, respect, justice; Nuremberg 1947 | TPD4 p1092 |"""
             },
             {
-                "title": "87. Master Matrix: Dental Indices (Chapter 89)",
+                "title": "87. Dental Indices (Chapter 89)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Index** | Graduated numerical scale with limits and criteria (Russell) | TPD4 p1094 |
@@ -1791,7 +1792,7 @@ CHAPTERS = [
 | **Prevention** | Promotion, protection, early treatment, limitation, rehabilitation | TOP p740 |"""
             },
             {
-                "title": "88. Master Matrix: Zirconia Crowns (Chapter 82)",
+                "title": "88. Zirconia Crowns (Chapter 82)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Material** | Zirconium dioxide, "ceramic steel"; yttrium-stabilized; milled or injection molded | TPD4 p1035-1036 |
@@ -1804,7 +1805,7 @@ CHAPTERS = [
 | **Trimming** | Diamond bur, intermittent, water, then polish | TPD4 p1039 |"""
             },
             {
-                "title": "89. Master Matrix: Revascularization and Pulp Regeneration (Chapter 83)",
+                "title": "89. Revascularization and Pulp Regeneration (Chapter 83)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Definition** | Reintroduction of vascularity in the root canal system | TPD4 p1040 |
@@ -1818,7 +1819,7 @@ CHAPTERS = [
 | **Outcomes** | PCO; cementum, PDL; with bone; bone and marrow | TPD4 p1046 |"""
             },
             {
-                "title": "90. Master Matrix: Silver Diamine Fluoride (Chapter 84)",
+                "title": "90. Silver Diamine Fluoride (Chapter 84)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Name** | Silver diammine fluoride, Ag(NH3)2F | TPD4 p1051, p1053 |
@@ -1831,7 +1832,7 @@ CHAPTERS = [
 | **SMART** | GIC over SDF, several hours or days later | TPD4 p1053 |"""
             },
             {
-                "title": "91. Master Matrix: Dental Care under General Anesthesia (Chapter 85)",
+                "title": "91. Dental Care under General Anesthesia (Chapter 85)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Indications** | Cannot cooperate; very young, extensive needs; trauma; gag reflex; LA fails; remote area | TPD4 p1055-1056 |
@@ -1845,7 +1846,7 @@ CHAPTERS = [
 | **Discharge** | Airway, vitals, no bleeding or pain, fluids, voiding, alert | TPD4 p1061 |"""
             },
             {
-                "title": "92. Master Matrix: Presurgical Nasoalveolar Molding (Chapter 86)",
+                "title": "92. Presurgical Nasoalveolar Molding (Chapter 86)",
                 "content": """| Item | What to say | Source |
 | :--- | :--- | :--- |
 | **Rationale** | Estrogen, hyaluronic acid, moldable cartilage for 6 weeks | TPD4 p1063 |
