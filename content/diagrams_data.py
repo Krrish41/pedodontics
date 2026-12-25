@@ -1210,10 +1210,10 @@ def _svg_ch21_newer():
     for i, r in enumerate(["1. Visual reminder", "2. Reinforce by visualization", "3. Concrete sensory example", "4. Sense of accomplishment"]):
         p.append(_box(588, 110 + i * 42, 196, 34, "#a78bfa", [(r, "#e2e8f0", False)], 11))
     p.append(_panel(24, 300, 772, 126, "NEW ALTERNATIVES TO TELL-SHOW-DO (TPD4 p256)"))
-    for j, (x, st) in enumerate([(40, [("ASK", "Feelings"), ("TELL", "Explain, demonstrate"), ("ASK", "Understood?")]), (424, [("TELL", "Explain"), ("PLAY", "Treats a toy"), ("DO", "Treat the child")])]):
+    for j, (x, st) in enumerate([(40, [("ASK", "Feelings"), ("TELL", "Explain,|demonstrate"), ("ASK", "Understood?")]), (424, [("TELL", "Explain"), ("PLAY", "Treats a toy"), ("DO", "Treat the child")])]):
         col = ("#38bdf8", "#34d399")[j]
         for i, (a, b) in enumerate(st):
-            p.append(_box(x + i * 122, 342, 108, 66, col, [(a, col, True), (b, "#e2e8f0", False)], 10.5))
+            p.append(_box(x + i * 122, 342, 108, 66, col, [(a, col, True)] + [(r, "#e2e8f0", False) for r in b.split("|")], 10.5))
             if i < 2:
                 p.append(_arrow(x + 108 + i * 122, 375, x + 122 + i * 122, 375, "#fbbf24"))
     p.append('<text x="410" y="450" fill="#94a3b8" font-size="10.5" text-anchor="middle">Grouping by time is extra; the techniques are from the book</text></svg>')
@@ -6963,7 +6963,7 @@ def _svg_ch71_surgery():
 def _svg_ch71_lifeline():
     p = [_SVG_OPEN.format(w=820, h=450), _TITLE.format(x=410, t="LIFE LINE OF THE CLEFT CHILD (TPD4 p924-926; TOP p588-590)")]
     p.append('<path d="M30 234 H790" stroke="#94a3b8" stroke-width="5"/>')
-    cols = (("BIRTH", "#f43f5e", ["team visit", "genetics"], ["feeding plan", "orthopedics*"]), ("3-5 MONTHS", "#fb923c", ["LIP REPAIR", "ears, glue ear"], ["teach care of", "primary teeth"]), ("12 MONTHS", "#fbbf24", ["PALATE REPAIR", "first speech test"], ["explain", "eruption"]), ("2-6 YEARS", "#34d399", ["speech, VPI", "lip and nose"], ["sealant, fluoride", "yearly review"]), ("6-11 YEARS", "#38bdf8", ["BONE GRAFT", "9 years (TOP)"], ["crossbite,", "extra teeth"]), ("12-21 YEARS", "#a78bfa", ["JAW SURGERY", "rhinoplasty"], ["braces, bridge,", "implant"]))
+    cols = (("BIRTH", "#f43f5e", ["TEAM VISIT", "genetics"], ["feeding plan", "orthopedics*"]), ("3-5 MONTHS", "#fb923c", ["LIP REPAIR", "ears, glue ear"], ["teach care of", "primary teeth"]), ("12 MONTHS", "#fbbf24", ["PALATE REPAIR", "first speech test"], ["explain", "eruption"]), ("2-6 YEARS", "#34d399", ["SPEECH, VPI", "lip and nose"], ["sealant, fluoride", "yearly review"]), ("6-11 YEARS", "#38bdf8", ["BONE GRAFT", "9 years (TOP)"], ["crossbite,", "extra teeth"]), ("12-21 YEARS", "#a78bfa", ["JAW SURGERY", "rhinoplasty"], ["braces, bridge,", "implant"]))
     for i, (a, c, up, dn) in enumerate(cols):
         cx = 84 + i * 130
         p.append(f'<path d="M{cx} 158 V310" stroke="{c}" stroke-width="2.5"/><circle cx="{cx}" cy="234" r="11" fill="{c}" stroke="#ffffff" stroke-width="2"/>')
