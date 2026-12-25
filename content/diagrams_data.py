@@ -9350,7 +9350,7 @@ def _svg_ch84_smart():
         px = 14 + i * 200; x = px + 95
         p.append(f'<rect x="{px}" y="172" width="190" height="196" rx="8" fill="#101a33" stroke="{c}" stroke-width="1.6"/><text x="{x}" y="196" fill="{c}" font-size="16" font-weight="700" text-anchor="middle">{t}</text>')
         p.append(f'<path d="M{x - 48} 226 Q{x - 26} 210 {x} 222 Q{x + 26} 210 {x + 48} 226 Q{x + 58} 262 {x + 40} 290 L{x + 34} 340 H{x + 14} Q{x} 296 {x - 14} 340 H{x - 34} L{x - 40} 290 Q{x - 58} 262 {x - 48} 226 Z" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>')
-        p.append(f'<path d="M{x - 22} 219 Q{x - 24} 256 {x} 260 Q{x + 24} 256 {x + 22} 219 Q{x} 222 {x - 22} 219 Z" fill="{["#a16207", "#0f172a", "#0f172a", "#fde68a"][i]}" stroke="#334155"/>')
+        p.append(f'<path d="M{x - 22} 219 Q{x - 24} 256 {x} 260 Q{x + 24} 256 {x + 22} 219 Q{x} 222 {x - 22} 219 Z" data-keep="" fill="{["#a16207", "#0f172a", "#0f172a", "#fde68a"][i]}" stroke="#334155"/>')
         if i == 0:
             p.append(f'<rect x="{x - 88}" y="262" width="26" height="60" rx="12" fill="#e2e8f0"/><rect x="{x + 62}" y="262" width="26" height="60" rx="12" fill="#e2e8f0"/>')
         if i == 1:
@@ -9358,7 +9358,7 @@ def _svg_ch84_smart():
         if i == 2:
             p.append(f'<circle cx="{x + 70}" cy="232" r="17" fill="none" stroke="#c4b5fd" stroke-width="3"/><path d="M{x + 70} 220 V232 H{x + 79}" fill="none" stroke="#c4b5fd" stroke-width="3"/>')
         if i == 3:
-            p.append(f'<path d="M{x - 23} 246 Q{x - 14} 262 {x} 262 Q{x + 14} 262 {x + 23} 246 Q{x} 254 {x - 23} 246 Z" fill="#0f172a"/>')
+            p.append(f'<path d="M{x - 23} 246 Q{x - 14} 262 {x} 262 Q{x + 14} 262 {x + 23} 246 Q{x} 254 {x - 23} 246 Z" data-keep="" fill="#0f172a"/>')
         p.append(_lines(x, 360, [n], 14.5, 18, "#e2e8f0", "middle"))
     b = [("REPEAT", "#fbbf24", ["Every 6-12 months;", "many are better than one"]), ("WHY WAIT?", "#a78bfa", ["Ammonia in wet SDF", "corrodes glass"]), ("BETTER THAN", "#34d399", ["Varnish alone, ITR,", "chlorhexidine; not sealants"])]
     for i, (t, c, n) in enumerate(b):
