@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 1: Introduction to Pediatric Dentistry
+Pedodontics - Section 1: Introduction to Pediatric Dentistry
 Chapter 5: Practice Management
 Sources: TPD4 Reference Ch 5 (PDF p63-76) merged with TOP Reference 1.4 (PDF p36-41).
 The clinic, dental chair and attitude parts of TOP 1.4 are in intro_pedodontic_clinic.

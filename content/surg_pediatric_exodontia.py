@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 12: Oral Surgical Procedures in Children
+Pedodontics - Section 12: Oral Surgical Procedures in Children
 Chapter 62: Pediatric Exodontia
 Sources: TPD4 Reference (4th edition) Ch 62 (PDF p791-800), merged with TOP Reference 10.2
 (PDF p478-482). The 3rd edition (TPD Reference, PDF p727-735) has the same clinical content.

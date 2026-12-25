@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 13: Hospital Dentistry
+Pedodontics - Section 13: Hospital Dentistry
 Chapter 66: Medical Emergencies in Dental Practice
 Source: TPD4 Reference Ch 66 (PDF p859-868); the adrenal crisis steroid schedule is only in
 the 3rd edition (TPD Reference, PDF p801). TOP Reference has no chapter on emergencies;

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 9: Restorative Dentistry
+Pedodontics - Section 9: Restorative Dentistry
 Chapter 44: Pediatric Operative Dentistry
 Sources: TPD4 Reference Ch 44 (PDF p575-591) merged with TOP Reference 7.1 to 7.3 (PDF p280-298).
 

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 3: Growth and Development
+Pedodontics - Section 3: Growth and Development
 Chapter 11: Theories of Growth
 Sources: TPD4 Reference Ch 11 (PDF p142-147), read in full; the older theory years and the evidence for and
 against the genetic theory are kept from the 3rd edition (TPD Reference, PDF p104-106); merged with the definitions in TOP Reference 2.1

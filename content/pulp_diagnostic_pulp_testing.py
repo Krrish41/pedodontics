@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 10: Pediatric Endodontics
+Pedodontics - Section 10: Pediatric Endodontics
 Chapter 52: Diagnostic Pulp Testing
 Sources: TPD4 Reference (4th edition) Ch 52 (PDF p664-674) merged with the pulp testing part of TOP
 Reference 8.1 (PDF p339-341; Table 8.2 read from the page image). The 3rd edition (TPD Reference, PDF

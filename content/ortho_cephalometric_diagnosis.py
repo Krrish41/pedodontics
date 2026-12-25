@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 7: Pediatric Orthodontics
+Pedodontics - Section 7: Pediatric Orthodontics
 Chapter 31: Cephalometric Diagnosis
 Source: TPD4 Reference Ch 31 (PDF p399-410), read in full; the 3rd edition (TPD Reference, PDF p371-383) has the same
 clinical content. TOP Reference has no cephalometric chapter.

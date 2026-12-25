@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 19: Research Methodology in Pedodontics
+Pedodontics - Section 19: Research Methodology in Pedodontics
 Chapter 88: Research Methodology
 Sources: TPD4 Reference Ch 88 (PDF p1086-1093), TOP Reference 14.1 (p698-701) and the epidemiology part of 14.2 (p702-703).
 The sampling section that only the 3rd edition keeps here (TPD Reference Ch 83, p991-992) is tagged TPD.

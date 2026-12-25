@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 6: Preventive Pedodontics
+Pedodontics - Section 6: Preventive Pedodontics
 Chapter 24: Diet and Nutrition
 Sources: TPD4 Reference Ch 24 (PDF p295-304), read in full, merged with the nutrition part of
 TOP Reference 6.3 (PDF p231-234, p239) and the AAPD policy on nutrition and

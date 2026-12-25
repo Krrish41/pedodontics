@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 7: Pediatric Orthodontics
+Pedodontics - Section 7: Pediatric Orthodontics
 Chapter 36: Serial Extractions
 Sources: TPD4 Reference Ch 36 (PDF p484-489), read in full, merged with the serial extraction part of
 TOP Reference 9.3 (PDF p416-419). The 3rd edition (TPD Reference, PDF p449-454) is quoted only where it differs.

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 18: Advancements (shown in Special Child)
+Pedodontics - Section 18: Advancements (shown in Special Child)
 Chapter 86: Presurgical Nasoalveolar Molding in Management of Cleft Lip and Palate
 Source: TPD4 Reference Ch 86 (PDF p1062-1071; p1072 is blank). New in the 4th edition; TOP Reference
 has no chapter on it. Figures 86.8 and 86.9 were read from the page images. Classification, incidence,

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 19: Research Methodology in Pedodontics
+Pedodontics - Section 19: Research Methodology in Pedodontics
 Chapter 89: Dental Indices
 Sources: TPD4 Reference Ch 89 (PDF p1094-1104) and the TOP Reference appendix (PDF p729-747, read from page images).
 The 3rd edition (TPD Reference Ch 84, p994-1004) differs only in the heading and authors of the PUFA index.

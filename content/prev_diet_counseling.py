@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 6: Preventive Pedodontics
+Pedodontics - Section 6: Preventive Pedodontics
 Chapter 25: Diet Counseling for the Prevention of Dental Caries
 Sources: TPD4 Reference Ch 25 (PDF p305-310), read in full, merged with TOP Reference 6.3
 (PDF p231-239); the food group tables of TOP 6.3 are in the Chapter 24 module.

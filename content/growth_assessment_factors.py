@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 3: Growth and Development
+Pedodontics - Section 3: Growth and Development
 Chapter 13: Principles, Assessment and Factors Influencing Growth
 Sources: TPD4 Reference Ch 13 (PDF p159-174) merged with TOP Reference 2.4 Growth Assessment
 (PDF p82-90) and, from 2.3, differential growth, growth spurts, growth trends and physiology

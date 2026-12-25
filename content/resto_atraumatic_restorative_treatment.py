@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 9: Restorative Dentistry
+Pedodontics - Section 9: Restorative Dentistry
 Chapter 47: Atraumatic Restorative Treatment
 Sources: TPD4 Reference Ch 47 (PDF p614-620) merged with TOP Reference 7.4 (PDF p314-315)
 and the AAPD Guideline "Pediatric Restorative Dentistry" (PDF p5), tagged AAPD Restorative.

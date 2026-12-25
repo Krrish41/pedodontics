@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 5: Behavioral Pedodontics
+Pedodontics - Section 5: Behavioral Pedodontics
 Chapter 23: Behavior Management of Handicapped Child, with Dentistry for
 Adolescents (Ephebodontics)
 Sources: TPD4 Reference (4th edition) Ch 23, "Behavior Management of

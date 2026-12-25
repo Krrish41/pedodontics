@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Original inline SVG schematics, intuitive analogies, and active-recall flashcards
-for Pedodontics Pro. Zero textbook images or Unicode emojis.
+for Pedodontics. Zero textbook images or Unicode emojis.
 Coverage: Section 5 (Behavioral Pedodontics), Chapters 18 to 20; Section 10 (Pediatric Endodontics), Chapters 54 and 55; Section 12, Chapters 63 and 65.
 """
 
@@ -16,7 +16,7 @@ def _svg_ch54_ipc_layers():
             <path d="M70 140 Q60 90 110 80 Q170 70 234 80 Q300 70 360 80 Q410 90 400 140 L392 250 Q360 280 320 262 L330 420 L290 420 L262 290 L210 290 L182 420 L142 420 L152 262 Q112 280 80 250 Z" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>
             <path d="M150 200 Q160 150 234 145 Q310 150 322 200 L300 250 L172 250 Z" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.5"/>
             <text x="236" y="236" fill="#fecaca" font-size="11" text-anchor="middle">PULP</text>
-            <rect x="160" y="100" width="150" height="20" fill="#78350f" stroke="#fbbf24" stroke-width="1"/>
+            <rect x="160" y="100" width="150" height="20" fill="#78350f" stroke="#fbbf24" stroke-width="1" data-keep=""/>
             <rect x="160" y="120" width="150" height="14" fill="#a16207"/>
             <rect x="160" y="134" width="150" height="10" fill="#ca8a04"/>
             <rect x="140" y="86" width="190" height="14" fill="#64748b" stroke="#cbd5e1" stroke-width="1"/>
@@ -25,7 +25,7 @@ def _svg_ch54_ipc_layers():
 
             <rect x="460" y="50" width="336" height="400" fill="#101a33" stroke="#f43f5e" stroke-width="1.5" rx="8"/>
             <text x="628" y="74" fill="#fda4af" font-size="12" font-weight="700" text-anchor="middle">LAYERS (outer to inner)</text>
-            <rect x="478" y="90" width="18" height="18" fill="#78350f"/>
+            <rect x="478" y="90" width="18" height="18" fill="#78350f" data-keep=""/>
             <text x="504" y="104" fill="#e2e8f0" font-size="11">Outer: necrotic, soft, brown - teeming</text>
             <text x="504" y="118" fill="#94a3b8" font-size="10">with bacteria, not painful - REMOVE</text>
             <rect x="478" y="134" width="18" height="18" fill="#a16207"/>
@@ -156,7 +156,7 @@ def _svg_ch54_agent_map():
             <line x1="410" y1="88" x2="{x + 92}" y2="112" stroke="#64748b" stroke-width="1.5"/>
             <g transform="translate({x},112)">
                 <rect width="184" height="330" fill="#101a33" stroke="{col}" stroke-width="1.8" rx="8"/>
-                <rect width="184" height="30" fill="{col}" rx="8"/>
+                <rect width="184" height="30" fill="{col}" rx="8" data-keep=""/>
                 <text x="92" y="20" fill="#fff" font-size="11.5" font-weight="700" text-anchor="middle">{name}</text>''')
         for j, it in enumerate(items):
             parts.append(f'''
@@ -1770,7 +1770,7 @@ def _svg_ch39_cariogram():
              ("#38bdf8", "LIGHT BLUE: susceptibility", "Fluoride program, saliva secretion, buffer capacity"), ("#facc15", "YELLOW: circumstances", "Caries experience and related diseases")]
     for i, (c, t, s) in enumerate(notes):
         y = 70 + i * 66
-        p.append(f'<rect x="410" y="{y}" width="394" height="56" rx="8" fill="#13223e"/><rect x="410" y="{y}" width="14" height="56" rx="4" fill="{c}" stroke="#94a3b8" stroke-width="0.6"/>')
+        p.append(f'<rect x="410" y="{y}" width="394" height="56" rx="8" fill="#13223e"/><rect x="410" y="{y}" width="14" height="56" rx="4" fill="{c}" stroke="#94a3b8" stroke-width="0.6" data-keep=""/>')
         p.append(f'<text x="438" y="{y + 23}" fill="#f8fafc" font-size="12.5" font-weight="700">{t}</text><text x="438" y="{y + 42}" fill="#cbd5e1" font-size="11.5">{s}</text>')
     p.append('<text x="410" y="430" fill="#94a3b8" font-size="11" text-anchor="middle">Example values from TPD4 p531. Krasse laid the foundation; Bratthall 1997 developed the program</text></svg>')
     return "".join(p)
@@ -1817,7 +1817,7 @@ def _svg_ch40_dsr():
         s = f'<rect x="{x}" y="{y}" width="170" height="150" rx="8" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>'
         s += f'<path d="M{x + 45} {y + 30} Q{x + 85} {y + 14} {x + 125} {y + 30} Q{x + 138} {y + 60} {x + 122} {y + 84} L{x + 112} {y + 138} L{x + 92} {y + 96} L{x + 78} {y + 96} L{x + 58} {y + 138} L{x + 48} {y + 84} Q{x + 32} {y + 60} {x + 45} {y + 30} Z" fill="#cbd5e1"/>'
         s += f'<path d="M{x + 72} {y + 52} H{x + 98} V{y + 76} H{x + 72} Z" fill="#475569"/>'
-        return s + (f'<circle cx="{x + 126}" cy="{y + 54}" r="{r}" fill="#0f172a"/>' if r else '')
+        return s + (f'<circle cx="{x + 126}" cy="{y + 54}" r="{r}" data-keep="" fill="#0f172a"/>' if r else '')
     p.append(tooth(60, 60, 14) + tooth(326, 60, 7))
     p.append('<text x="278" y="146" fill="#fda4af" font-size="36" font-weight="700" text-anchor="middle">-</text><text x="540" y="146" fill="#fda4af" font-size="32" font-weight="700" text-anchor="middle">=</text>')
     p.append('<rect x="584" y="60" width="170" height="150" rx="8" fill="#64748b" stroke="#94a3b8" stroke-width="1.5"/><circle cx="710" cy="114" r="14" fill="#f43f5e"/><circle cx="710" cy="114" r="7" fill="#64748b"/>')
@@ -1995,7 +1995,7 @@ def _svg_ch42_patterns():
                 w = 32
                 y = 112 if r == 0 else 192
                 hit = n in bad
-                s += f'<rect x="{x:.1f}" y="{y}" width="{w}" height="52" rx="{12 if n in "ED" else 9}" fill="{"#92400e" if hit else "#f8fafc"}" stroke="#64748b"/>'
+                s += f'<rect x="{x:.1f}" y="{y}" width="{w}" height="52" rx="{12 if n in "ED" else 9}" fill="{"#92400e" if hit else "#f8fafc"}" stroke="#64748b" data-keep=""/>'
                 s += f'<text x="{x + w / 2:.1f}" y="{y + 31}" fill="{"#fde68a" if hit else "#0b1329"}" font-size="13" font-weight="700" text-anchor="middle">{n}</text>'
         s += f'<text x="{x0 + 193}" y="104" fill="#94a3b8" font-size="11" text-anchor="middle">Upper</text><text x="{x0 + 193}" y="260" fill="#94a3b8" font-size="11" text-anchor="middle">Lower</text>'
         return s + _lines(x0 + 193, 290, notes, 12.5, 24, anchor="middle")
@@ -3022,7 +3022,7 @@ def _svg_ch44_classes():
         yy = 394 + r * 35
         p.append(f'<text x="40" y="{yy + 21}" fill="#e2e8f0" font-size="13.5" font-weight="700">{s}</text>')
         for c in range(4):
-            p.append(f'<rect x="{236 + c * 138}" y="{yy}" width="128" height="30" rx="5" fill="{cols[c]}"/><text x="{300 + c * 138}" y="{yy + 21}" fill="#f8fafc" font-size="15" font-weight="700" text-anchor="middle">{r + 1}.{c + 1}</text>')
+            p.append(f'<rect x="{236 + c * 138}" y="{yy}" width="128" height="30" rx="5" fill="{cols[c]}" data-keep=""/><text x="{300 + c * 138}" y="{yy + 21}" fill="#f8fafc" font-size="15" font-weight="700" text-anchor="middle">{r + 1}.{c + 1}</text>')
     p.append('</svg>')
     return "".join(p)
 
@@ -3658,7 +3658,7 @@ def _svg_ch49_strip():
     comp = f'<path d="{_INC}" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>'
     d = [("1. PREPARE", "Incisal, mesial, distal", f'<path d="{_INC}" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="6,5"/>' + stump),
          ("2. TRIM AND VENT", "Curved scissors; two holes", form + vent),
-         ("3. FILL", "Composite, hollow center", comp + '<path d="M42 122 Q44 56 60 50 Q76 56 78 122 Z" fill="#0b1329"/>' + form + vent),
+         ("3. FILL", "Composite, hollow center", comp + '<path data-keep="" d="M42 122 Q44 56 60 50 Q76 56 78 122 Z" fill="#0b1329"/>' + form + vent),
          ("4. ETCH AND BOND", "1 minute; cure bond 15 s", stump + '<path d="M36 34 Q60 26 84 34 L92 92" fill="none" stroke="#a78bfa" stroke-width="6"/><path d="M36 34 L28 92" stroke="#a78bfa" stroke-width="6"/>'),
          ("5. SEAT AND CURE", "1 minute, labial and palatal", comp + form + vent + '<path d="M128 40 L172 26 V74 Z" fill="#38bdf8" opacity="0.75"/>'),
          ("6. STRIP AND POLISH", "Probe under the edge", comp + '<path d="M104 116 Q130 92 124 50" fill="none" stroke="#7dd3fc" stroke-width="3"/><path d="M96 120 L150 104" stroke="#cbd5e1" stroke-width="5"/>')]
@@ -3930,7 +3930,7 @@ def _svg_ch53_iso():
     cols = [("White", "#f8fafc", 15, 45, 90), ("Yellow", "#facc15", 20, 50, 100), ("Red", "#ef4444", 25, 55, 110), ("Blue", "#38bdf8", 30, 60, 120), ("Green", "#4ade80", 35, 70, 130), ("Black", "#1f2937", 40, 80, 140)]
     for i, (n, c, a, b, d) in enumerate(cols):
         x = 88 + i * 128
-        p.append(f'<rect x="{x - 48}" y="306" width="96" height="34" rx="12" fill="{c}" stroke="#94a3b8" stroke-width="1.5"/>' + _lines(x, 328, [n], 14, 16, "#ffffff" if n in ("Black", "Red") else "#0f172a", "middle") + _lines(x, 364, [f"{a}", f"{b}", f"{d}"], 15, 24, "#e2e8f0", "middle"))
+        p.append(f'<rect x="{x - 48}" y="306" width="96" height="34" rx="12" fill="{c}" stroke="#94a3b8" stroke-width="1.5" data-keep=""/>' + _lines(x, 328, [n], 14, 16, "#ffffff" if n in ("Black", "Red") else "#0f172a", "middle") + _lines(x, 364, [f"{a}", f"{b}", f"{d}"], 15, 24, "#e2e8f0", "middle"))
     p.append(_lines(410, 448, ["Smallest: 6 pink, 8 grey, 10 purple. Taper 0.02 mm for each mm.", "1929 Trebitsch, 1958 Ingle, 1974 ISO, 2002 new standard"], 13.5, 20, "#fde68a", "middle"))
     p.append('</svg>')
     return "".join(p)
@@ -4070,7 +4070,7 @@ def _svg_ch56_pediatric_files():
         step = 43 if len(files) == 4 else 56
         for k, (n, fc, t) in enumerate(files):
             y = 92 + k * step
-            p.append(f'<rect x="{x + 14}" y="{y}" width="38" height="28" rx="5" fill="{fc}" stroke="#e2e8f0" stroke-width="1.5"/>')
+            p.append(f'<rect x="{x + 14}" y="{y}" width="38" height="28" rx="5" fill="{fc}" stroke="#e2e8f0" stroke-width="1.5" data-keep=""/>')
             p.append(_lines(x + 33, y + 19, [n], 13.5, 16, "#0f172a" if fc in ("#94a3b8", "#facc15") else "#ffffff", "middle") + _lines(x + 62, y + 19, [t], 13.5, 16))
         p.append(_lines(x + 126, 288, notes, 13, 20, "#fde68a", "middle"))
     p.append(_panel(20, 360, 384, 126, "READ THE CANAL WITH A HAND K FILE", "#f43f5e"))
@@ -4946,7 +4946,7 @@ def _svg_ch34_bolton():
 def _svg_ch34_mixed():
     p = [_SVG_OPEN.format(w=820, h=520), _TITLE.format(x=410, t="PREDICTING UNERUPTED TEETH (TPD4 p441, p444)")]
     p.append(_panel(20, 48, 385, 366, "HUCKABA: CAST AND FILM", "#38bdf8"))
-    p.append('<rect x="36" y="92" width="168" height="196" rx="8" fill="#5b2636"/><rect x="220" y="92" width="168" height="196" rx="8" fill="#020617" stroke="#64748b" stroke-width="2"/>')
+    p.append('<rect x="36" y="92" width="168" height="196" rx="8" fill="#5b2636"/><rect x="220" y="92" width="168" height="196" rx="8" fill="#020617" stroke="#64748b" stroke-width="2" data-keep=""/>')
     p.append(_tooth_side(120, 160, 72, "", False, 0, "#f8fafc", 44, 44) + _tooth_side(304, 158, 82, "", False, 0, "#cbd5e1", 50, 44) + _tooth_side(304, 244, 56, "", False, 0, "#94a3b8", 40, 26, False))
     p.append('<path d="M84 122 H156" stroke="#fbbf24" stroke-width="4"/><path d="M263 122 H345" stroke="#fbbf24" stroke-width="4"/><path d="M276 280 H332" stroke="#34d399" stroke-width="4"/>')
     p.append(_lines(166, 127, ["X1"], 17, 18, "#fde68a") + _lines(354, 127, ["X2"], 17, 18, "#fde68a") + _lines(342, 284, ["Y2"], 17, 18, "#6ee7b7") + _lines(120, 262, ["premolar hidden:", "Y1 = ?"], 15.5, 21, "#6ee7b7", "middle"))
@@ -6066,7 +6066,7 @@ def _svg_ch60_waste():
     bins = [("YELLOW", "#facc15", "#1c1917", ["Extracted teeth", "Biopsy tissue", "Bloody gauze", "Gutta-percha"], ["Incinerate,", "deep burial"]), ("RED", "#dc2626", "#ffffff", ["Towels, aprons", "OT gown", "Surgical", "instruments"], ["Autoclave;", "never incinerate"]), ("BLUE / WHITE", "#3b82f6", "#ffffff", ["Burs", "LA cartridges", "Endo files", "Gloves, syringes"], ["Autoclave,", "then shred"]), ("BLACK", "#1f2937", "#f8fafc", ["Alginate", "Old casts", "Acrylic", "Old medicines"], ["Secured", "landfill"])]
     for i, (n, c, tc, items, tr) in enumerate(bins):
         x = 20 + i * 158
-        p.append(f'<path d="M{x + 4} 92 H{x + 142} L{x + 130} 300 H{x + 16} Z" fill="{c}" stroke="#e2e8f0" stroke-width="2"/><rect x="{x}" y="78" width="146" height="16" rx="5" fill="{c}" stroke="#e2e8f0" stroke-width="2"/>')
+        p.append(f'<path d="M{x + 4} 92 H{x + 142} L{x + 130} 300 H{x + 16} Z" fill="{c}" stroke="#e2e8f0" stroke-width="2" data-keep=""/><rect x="{x}" y="78" width="146" height="16" rx="5" fill="{c}" stroke="#e2e8f0" stroke-width="2" data-keep=""/>')
         p.append(f'<text x="{x + 73}" y="124" fill="{tc}" font-size="17" font-weight="700" text-anchor="middle">{n}</text>' + _lines(x + 73, 166, items, 15, 30, tc, "middle"))
         p.append(_arrow(x + 73, 306, x + 73, 334, "#e2e8f0") + _lines(x + 73, 356, tr, 15.5, 21, "#fde68a", "middle"))
     p.append('<path d="M668 130 H792 V300 H668 Z" fill="#f8fafc" stroke="#dc2626" stroke-width="3"/><rect x="662" y="112" width="136" height="20" rx="4" fill="#dc2626"/><rect x="668" y="173" width="124" height="127" fill="#fecaca"/><path d="M668 173 H792" stroke="#dc2626" stroke-width="3" stroke-dasharray="8,5"/>')
@@ -6769,14 +6769,14 @@ def _svg_ch70_comas():
 def _svg_ch70_renal():
     p = [_SVG_OPEN.format(w=820, h=460), _TITLE.format(x=410, t="RENAL JAW AND THREE CHAIR RULES (TOP p560, p572-573)")]
     p.append(_panel(20, 48, 470, 396, "RADIOGRAPH: NORMAL AND RENAL FAILURE", "#38bdf8"))
-    p.append('<rect x="36" y="180" width="210" height="200" fill="#64748b"/><rect x="264" y="180" width="210" height="200" fill="#334155"/>')
+    p.append('<rect x="36" y="180" width="210" height="200" fill="#64748b"/><rect x="264" y="180" width="210" height="200" fill="#334155" data-keep=""/>')
     p.append("".join(f'<path d="M{x} {y} l9 7" stroke="#94a3b8" stroke-width="2"/>' for x in range(44, 240, 24) for y in range(196, 376, 28)))
     tooth = 'M{a} 170 Q{b} 92 {c} 96 Q{d} 92 {e} 170 Q{f} 280 {c} 346 Q{g} 280 {a} 170 Z'
     for c, renal in ((141, 0), (340, 1)):
         path = tooth.format(a=c - 42, b=c - 42, c=c, d=c + 42, e=c + 42, f=c + 34, g=c - 34)
         if not renal: p.append(f'<path d="{path}" fill="none" stroke="#ffffff" stroke-width="18"/><path d="{path}" fill="none" stroke="#0b1329" stroke-width="11"/><rect x="{c - 60}" y="80" width="120" height="98" fill="#101a33"/>')
         p.append(f'<path d="{path}" fill="#e2e8f0"/><path d="M{c} {126 if not renal else 134} Q{c - (14 if not renal else 4)} 170 {c} 332 Q{c + (14 if not renal else 4)} 170 {c} {126 if not renal else 134} Z" fill="#475569"/>')
-    p.append('<ellipse cx="424" cy="306" rx="38" ry="44" fill="#0b1329" stroke="#fb923c" stroke-width="2" stroke-dasharray="5,4"/>')
+    p.append('<ellipse cx="424" cy="306" rx="38" ry="44" data-keep="" fill="#0b1329" stroke="#fb923c" stroke-width="2" stroke-dasharray="5,4"/>')
     p.append(_lines(141, 404, ["white lamina dura", "wide pulp"], 15.5, 21, "#e2e8f0", "middle") + _lines(369, 404, ["lamina dura lost, narrow pulp", "brown tumor (dashed)"], 15.5, 21, "#fdba74", "middle"))
     for y, a, rows, c in ((48, "CYSTIC FIBROSIS", ["Sit upright", "Low caries, tetracycline stain", "Sedation is risky"], "#34d399"), (182, "ASTHMA", ["Upright, inhaler on the tray", "No aspirin or NSAID", "Nitrous oxide suits best"], "#fbbf24"), (316, "RENAL FAILURE", ["1 day after dialysis", "Check bleeding time", "Antibiotic, hepatitis care"], "#f43f5e")):
         p.append(_box(506, y, 294, 128, c, [(a, "#ffffff", True)] + [(r, "#e2e8f0", False) for r in rows], 16))
@@ -6877,7 +6877,7 @@ def _svg_ch71_classes():
         elif i == 1: d = f'M{cx} {y + 40} L{cx + 10} {y + 147} H{cx - 10} Z'
         elif i == 2: d = f'M{cx + 24} {y} L{cx + 36} {y + 6} L{cx + 6} {y + 44} L{cx + 10} {y + 147} H{cx - 10} L{cx - 4} {y + 40} Z'
         else: d = f'M{cx + 24} {y} L{cx + 36} {y + 6} L{cx + 6} {y + 44} L{cx + 10} {y + 147} H{cx - 10} L{cx - 6} {y + 44} L{cx - 36} {y + 6} L{cx - 24} {y} L{cx} {y + 34} Z'
-        p.append(f'<path d="{d}" fill="#0b1329"/><circle cx="{cx}" cy="{y + 40}" r="4" fill="#fbbf24"/>')
+        p.append(f'<path d="{d}" fill="#0b1329" data-keep=""/><circle cx="{cx}" cy="{y + 40}" r="4" fill="#fbbf24"/>')
         p.append(_lines(cx - 92, y + 74, [n], 22, 24, "#fde68a", "middle") + _lines(cx, y + 174, [t], 15.5, 18, "#ffffff", "middle"))
     p.append(_panel(506, 48, 294, 406, "KERNAHAN'S STRIPED Y", "#38bdf8"))
     p.append('<path d="M560 116 V176 Q562 240 628 244 V316 H668 V244 Q734 240 736 176 V116 H700 V176 Q698 206 648 208 Q598 206 596 176 V116 Z" fill="#fcd5b5" stroke="#78350f" stroke-width="2.5"/><path d="M560 160 H596 M700 160 H736 M572 214 L606 192 M724 214 L690 192 M628 268 H668 M628 292 H668 M648 208 V244" stroke="#78350f" stroke-width="2.5"/><circle cx="648" cy="244" r="6" fill="#7f1d1d"/><path d="M562 112 L578 96 L594 112 Z M702 112 L718 96 L734 112 Z" fill="#fbbf24"/>')
@@ -7363,7 +7363,7 @@ def _svg_ch04_chair():
     p.append('<path d="M110 286 Q150 266 190 280 L380 280 Q420 278 462 250 L478 262 Q440 300 392 304 L130 306 Z" fill="#334155" stroke="#94a3b8" stroke-width="2"/><rect x="270" y="304" width="34" height="80" fill="#334155"/><rect x="236" y="380" width="102" height="12" rx="4" fill="#475569"/>')
     p.append('<g fill="#be123c" stroke="#fb7185" stroke-width="2"><circle cx="148" cy="250" r="24"/><rect x="172" y="242" width="124" height="36" rx="17"/><path d="M292 260 L392 260 L456 234" fill="none" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></g>')
     p.append('<g fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"><circle cx="120" cy="136" r="22"/><path d="M100 160 Q120 152 142 160 L150 222 H92 Z"/></g><path d="M140 176 L166 226" stroke="#38bdf8" stroke-width="9" stroke-linecap="round"/><text x="120" y="102" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">Dentist, seated</text>')
-    p.append('<g fill="#3b2a12" stroke="#fbbf24" stroke-width="2"><circle cx="304" cy="136" r="22"/><path d="M284 160 Q304 152 326 160 L332 222 H278 Z"/></g><path d="M288 176 L222 226" stroke="#fbbf24" stroke-width="9" stroke-linecap="round"/><text x="320" y="102" fill="#fbbf24" font-size="14" font-weight="700" text-anchor="middle">Assistant, across the chair</text>')
+    p.append('<g fill="#3b2a12" stroke="#fbbf24" stroke-width="2"><circle cx="304" cy="136" r="22" data-tint=""/><path d="M284 160 Q304 152 326 160 L332 222 H278 Z" data-tint=""/></g><path d="M288 176 L222 226" stroke="#fbbf24" stroke-width="9" stroke-linecap="round"/><text x="320" y="102" fill="#fbbf24" font-size="14" font-weight="700" text-anchor="middle">Assistant, across the chair</text>')
     p.append('<path d="M228 224 L228 190 L420 172" fill="none" stroke="#94a3b8" stroke-dasharray="4 3"/><text x="426" y="170" fill="#e2e8f0" font-size="12.5">Arm just above</text><text x="426" y="187" fill="#e2e8f0" font-size="12.5">the chest: security</text>')
     p.append('<text x="486" y="236" fill="#e2e8f0" font-size="12.5">Feet slightly up</text><text x="300" y="424" fill="#94a3b8" font-size="13" text-anchor="middle">Child supine, body parallel to the floor</text><text x="300" y="446" fill="#94a3b8" font-size="12" text-anchor="middle">Seen from the side; dentist and assistant face each other</text>')
     p.append(_panel(596, 48, 204, 404, "CLINIC NUMBERS", "#34d399"))
@@ -7508,7 +7508,7 @@ def _svg_ch06_faces():
         p.append(f'<ellipse cx="{x}" cy="112" rx="{rx}" ry="{ry}" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2.5"/><path d="M{x - 7} {112 - ry + 1} L{x} {112 - ry - 9} L{x + 7} {112 - ry + 1}" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2.5"/><ellipse cx="{x - rx}" cy="112" rx="5" ry="10" fill="#38bdf8"/><ellipse cx="{x + rx}" cy="112" rx="5" ry="10" fill="#38bdf8"/>')
         p.append(f'<text x="{x}" y="190" fill="#e2e8f0" font-size="14" font-weight="700" text-anchor="middle">{n}</text><text x="{x}" y="206" fill="#94a3b8" font-size="12" text-anchor="middle">{s}</text>')
     for x, (rx, ry, n, s) in zip(xs, [(42, 50, "Mesoprosopic", "average"), (33, 57, "Leptoprosopic", "long, narrow"), (52, 44, "Euryprosopic", "broad, short")]):
-        p.append(f'<ellipse cx="{x}" cy="276" rx="{rx}" ry="{ry}" fill="#7c5a2a" stroke="#fbbf24" stroke-width="2.5"/><circle cx="{x - rx * 0.42}" cy="266" r="4" fill="#0b1329"/><circle cx="{x + rx * 0.42}" cy="266" r="4" fill="#0b1329"/><path d="M{x} 270 V286 M{x - 12} {276 + ry * 0.52} Q{x} {276 + ry * 0.66} {x + 12} {276 + ry * 0.52}" stroke="#0b1329" stroke-width="2.5" fill="none"/>')
+        p.append(f'<ellipse cx="{x}" cy="276" rx="{rx}" ry="{ry}" fill="#7c5a2a" stroke="#fbbf24" stroke-width="2.5" data-tint=""/><circle cx="{x - rx * 0.42}" cy="266" r="4" fill="#0b1329" data-keep=""/><circle cx="{x + rx * 0.42}" cy="266" r="4" fill="#0b1329" data-keep=""/><path d="M{x} 270 V286 M{x - 12} {276 + ry * 0.52} Q{x} {276 + ry * 0.66} {x + 12} {276 + ry * 0.52}" stroke="#0b1329" stroke-width="2.5" fill="none" data-keep=""/>')
         p.append(f'<text x="{x}" y="352" fill="#e2e8f0" font-size="14" font-weight="700" text-anchor="middle">{n}</text><text x="{x}" y="368" fill="#94a3b8" font-size="12" text-anchor="middle">{s}</text>')
     for x, (f, l, c, n) in zip(xs, [(0, 0, 0, "Straight"), (-3, 3, -13, "Convex"), (5, -9, 7, "Concave")]):
         p.append(f'<path d="M{x - 36} 484 L{x - 36} 396 Q{x - 14} 380 {x + 12 + f} 392 L{x + 14 + f} 412 L{x + 26 + l} 430 L{x + 14 + l} 434 L{x + 19 + l} 444 L{x + 13 + (l + c) / 2} 450 L{x + 17 + (l + c) / 2} 458 L{x + 10 + (l + c) / 2} 463 Q{x + 18 + c} 472 {x + 8 + c} 482 Z" fill="#134e4a" stroke="#34d399" stroke-width="2.5" stroke-linejoin="round"/>')
@@ -8061,7 +8061,7 @@ def _svg_ch73_dentin():
     enam = '<path d="M-58 -62 Q-28 -74 0 -60 Q28 -74 58 -62 Q62 -24 48 0 L38 -6 Q46 -28 42 -46 Q20 -54 0 -44 Q-20 -54 -42 -46 Q-46 -28 -38 -6 L-48 0 Q-62 -24 -58 -62 Z" fill="#f8fafc"/>'
     a = [("NORMAL", "#94a3b8", root.format(f="#fde68a", s="#475569", w=2) + enam + '<path d="M-26 -24 Q0 -34 26 -24 L22 6 L30 74 H26 L10 10 H-10 L-26 74 H-30 L-22 6 Z" fill="#e11d48"/>', ["Pulp with canals"]),
          ("DENTINOGENESIS", "#a78bfa", '<path d="M-50 -40 Q0 -48 50 -40 Q56 -20 44 0 L36 84 H24 L8 22 H-8 L-24 84 H-36 L-44 0 Q-56 -20 -50 -40 Z" fill="#8b7bb8" stroke="#475569" stroke-width="2"/><path d="M-30 6 L-31 76 M30 6 L31 76" stroke="#e11d48" stroke-width="1.6"/>', ["Worn, blue to brown", "Pulp obliterated"]),
-         ("DENTIN DYSPLASIA", "#fb923c", '<path d="M-58 -62 Q-28 -74 0 -60 Q28 -74 58 -62 Q62 -24 48 0 L34 18 Q0 28 -34 18 L-48 0 Q-62 -24 -58 -62 Z" fill="#fde68a" stroke="#475569" stroke-width="2"/>' + enam + '<path d="M-20 -8 Q0 4 20 -8 Q0 12 -20 -8 Z" fill="#e11d48"/><ellipse cx="0" cy="42" rx="26" ry="14" fill="#020617" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>', ["Rootless, crescent pulp", "Radiolucency below"]),
+         ("DENTIN DYSPLASIA", "#fb923c", '<path d="M-58 -62 Q-28 -74 0 -60 Q28 -74 58 -62 Q62 -24 48 0 L34 18 Q0 28 -34 18 L-48 0 Q-62 -24 -58 -62 Z" fill="#fde68a" stroke="#475569" stroke-width="2"/>' + enam + '<path d="M-20 -8 Q0 4 20 -8 Q0 12 -20 -8 Z" fill="#e11d48"/><ellipse cx="0" cy="42" rx="26" ry="14" data-keep="" fill="#020617" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>', ["Rootless, crescent pulp", "Radiolucency below"]),
          ("GHOST TOOTH", "#38bdf8", root.format(f="#e11d48", s="#cbd5e1", w=5), ["Thin shell", "Very large pulp"])]
     for i, (t, c, s, n) in enumerate(a):
         x = 14 + i * 201
@@ -9030,7 +9030,7 @@ def _svg_ch87_tests():
 def _svg_ch88_reasoning():
     p = [_SVG_OPEN.format(w=820, h=490), _TITLE.format(x=410, t="TWO WAYS OF REASONING (TPD4 p1087)")]
     p.append(_panel(14, 46, 390, 262, "DEDUCTION", "#38bdf8") + _panel(416, 46, 390, 262, "INDUCTION", "#fbbf24"))
-    p.append('<path d="M44 90 H374 L209 246 Z" fill="#0c4a6e" stroke="#38bdf8" stroke-width="2.5"/><path d="M446 246 H776 L611 90 Z" fill="#713f12" stroke="#fbbf24" stroke-width="2.5"/>')
+    p.append('<path d="M44 90 H374 L209 246 Z" fill="#0c4a6e" stroke="#38bdf8" stroke-width="2.5"/><path d="M446 246 H776 L611 90 Z" fill="#713f12" stroke="#fbbf24" stroke-width="2.5" data-tint=""/>')
     p.append(_lines(209, 116, ["GENERAL"], 16, 20, "#7dd3fc", "middle") + _arrow(209, 128, 209, 186, "#7dd3fc") + _lines(209, 206, ["Specific"], 15, 20, "#e2e8f0", "middle"))
     p.append(_lines(611, 238, ["GENERAL"], 16, 20, "#fde68a", "middle") + _arrow(611, 160, 611, 216, "#fde68a") + _lines(611, 148, ["Specific"], 15, 20, "#e2e8f0", "middle"))
     p.append(_lines(209, 270, ["Conclusion must follow", "No element of chance"], 15.5, 22, "#e2e8f0", "middle") + _lines(611, 270, ["Conclusion is only likely", "Used to make a hypothesis"], 15.5, 22, "#e2e8f0", "middle"))

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 16: Forensic Pedodontics
+Pedodontics - Section 16: Forensic Pedodontics
 Chapter 76: Child Abuse and Neglect
 Sources: TPD4 Reference Ch 76 (PDF p985-994) and TOP Reference 15.1, 15.2 and the law and prevention part of 15.3 (PDF p708-716, p721-723).
 The 3rd edition (TPD Reference p924-933) was compared: same content, nothing extra.

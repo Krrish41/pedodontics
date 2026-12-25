@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 6: Preventive Pedodontics
+Pedodontics - Section 6: Preventive Pedodontics
 Chapter 26: Pit and Fissure Sealants
 Sources: TPD4 Reference Ch 26 (PDF p311-325), read in full, merged with TOP Reference 6.4
 (PDF p240-246) and the AAPD/ADA sealant guideline of 2016 (AAPD Guideline). The AAPD points on case

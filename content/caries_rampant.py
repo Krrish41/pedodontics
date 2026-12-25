@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 8: Cariology
+Pedodontics - Section 8: Cariology
 Chapter 42: Rampant Caries
 Sources: TPD4 Reference Ch 42 (PDF p557-562), merged with TOP Reference 5.4
 Nursing Caries and Rampant Caries (Table 5.11, PDF p214).

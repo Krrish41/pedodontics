@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 2: Diagnosis in Pediatric Dentistry
+Pedodontics - Section 2: Diagnosis in Pediatric Dentistry
 Chapter 6: Oral Examination and Diagnosis
 Sources: TPD4 Reference Ch 6 (PDF p81-91) merged with TOP Reference 1.2 (PDF p13-25).
 The 3rd edition (TPD Reference p42-51) has nothing beyond the 4th for this chapter.

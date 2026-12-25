@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Genetics in Pediatric Dentistry, Part 2: Counselling, Gene Therapy and Advances
+Pedodontics - Genetics in Pediatric Dentistry, Part 2: Counselling, Gene Therapy and Advances
 Source: TOP Reference 12.4 to 12.6 (PDF p649-664). TPD4 Reference and TPD Reference have no chapter on genetics.
 
 Essay topics:

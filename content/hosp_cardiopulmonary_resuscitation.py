@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 13: Hospital Dentistry
+Pedodontics - Section 13: Hospital Dentistry
 Chapter 67: Cardiopulmonary Resuscitation
 Source: TPD4 Reference Ch 67 (PDF p869-873). TOP Reference has no matching chapter.
 The text inside the figures (p869-872) and the summary table (p873) were read from page images.

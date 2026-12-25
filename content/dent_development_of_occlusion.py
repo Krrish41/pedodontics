@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 4: Developmental Aspects of Dentition
+Pedodontics - Section 4: Developmental Aspects of Dentition
 Chapter 16: Development of Occlusion
 Sources: TPD4 Reference Ch 16 (PDF p197-210) merged with TOP Reference 3.3 (PDF p113-126) and the
 gum pad part of TOP Reference 2.2 (PDF p60-62), to which 3.3 cross-refers.

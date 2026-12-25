@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 14: Dentistry for the Special Child
+Pedodontics - Section 14: Dentistry for the Special Child
 Chapter 70: Dental Consideration of Differently-abled Child (3rd edition: Handicapped Child)
 Sources: TPD4 Reference Ch 70 (PDF p889-910), merged with TOP Reference 11.1 Introduction,
 11.2 Management of Developmentally Disabled Child and 11.3 Management of Medically

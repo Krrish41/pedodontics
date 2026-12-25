@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 18: Advancements (shown in Restorative Dentistry)
+Pedodontics - Section 18: Advancements (shown in Restorative Dentistry)
 Chapter 82: Zirconia Crowns in Pediatric Dentistry
 Source: TPD4 Reference Ch 82 (PDF p1035-1039). New in the 4th edition; TOP Reference has no
 chapter on it. The AAPD Guideline figures for zirconia are in the Ch 49 module and are only

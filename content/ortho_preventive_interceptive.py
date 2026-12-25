@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 7: Pediatric Orthodontics
+Pedodontics - Section 7: Pediatric Orthodontics
 Chapter 32: Preventive and Interceptive Orthodontics
 Sources: TPD4 Reference Ch 32 (PDF p411-423), with the 3rd edition (TPD Reference, PDF p384-396) for what the
 4th dropped, merged with TOP Reference 9.1 (PDF p371-387) and

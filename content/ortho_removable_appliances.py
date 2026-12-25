@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 7: Pediatric Orthodontics
+Pedodontics - Section 7: Pediatric Orthodontics
 Chapter 37: Components of Removable Orthodontic Appliances
 Source: TPD4 Reference Ch 37 (PDF p490-498); the 3rd edition (TPD Reference, PDF p455-463) has the same content
 except the smart clasp. Tables were checked against the page images.

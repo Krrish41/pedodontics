@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 1: Introduction to Pediatric Dentistry
+Pedodontics - Section 1: Introduction to Pediatric Dentistry
 Chapter 3: Dental Home: A Primary Care Oral Health Concept
 Source: TPD4 Reference Ch 3 (PDF p53-56), all of it. The chapter is absent from the
 3rd edition copy, and TOP Reference has no dental home chapter.

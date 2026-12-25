@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 12: Oral Surgical Procedures in Children
+Pedodontics - Section 12: Oral Surgical Procedures in Children
 Chapter 60: Infection Control
 Source: TPD4 Reference Ch 60 (PDF p757-768), revised from the 3rd edition (TPD Reference, p696-708);
 the clinical content is the same in both, the 4th adds print errors that are flagged. TOP Reference has no matching chapter;

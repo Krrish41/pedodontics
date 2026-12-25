@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 7: Pediatric Orthodontics
+Pedodontics - Section 7: Pediatric Orthodontics
 Chapter 30: Oral Habits
 Sources: TPD4 Reference Ch 30 (PDF p379-398), read in full, merged with TOP Reference 9.4 (PDF p434-466).
 The 3rd edition (TPD Reference, PDF p351-370) is quoted only where it differs.

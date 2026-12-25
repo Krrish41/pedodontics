@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 8: Cariology
+Pedodontics - Section 8: Cariology
 Chapter 40: Diagnostic Aids in Dental Caries
 Sources: TPD4 Reference Ch 40 (PDF p535-545), merged with TOP Reference 5.3
 Early Diagnosis of Caries (PDF p203-207).

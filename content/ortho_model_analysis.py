@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 7: Pediatric Orthodontics
+Pedodontics - Section 7: Pediatric Orthodontics
 Chapter 34: Model Analysis
 Sources: TPD4 Reference Ch 34 (PDF p436-445), read in full; the procedure flow charts and formulas were read from page images
 and Table 34.1 was compared cell by cell. TPD Reference (3rd edition, PDF p408-417) is quoted only where it prints something different.

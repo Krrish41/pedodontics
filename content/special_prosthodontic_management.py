@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 14: Dentistry for the Special Child
+Pedodontics - Section 14: Dentistry for the Special Child
 Chapter 72: Prosthodontic Management of Pediatric Patient
 Sources: TPD4 Reference Ch 72 (PDF p929-941), merged with TOP Reference 11.6 Pediatric
 Prosthodontics (PDF p604-611 and p616-618). TOP p612-615 are syndrome tables of 11.5 bound

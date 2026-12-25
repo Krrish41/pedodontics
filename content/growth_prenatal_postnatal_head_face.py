@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 3: Growth and Development
+Pedodontics - Section 3: Growth and Development
 Chapter 12: Prenatal and Postnatal Development of Head and Face
 Sources: TPD4 Reference Ch 12 (PDF p148-158), read in full, merged with TOP Reference 2.1 (PDF p43-51),
 2.2 Pedologic Anatomy (PDF p52-66; gum pads are in Chapter 16) and the jaw growth part of 2.3

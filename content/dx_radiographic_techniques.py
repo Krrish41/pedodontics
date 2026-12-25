@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 2: Diagnosis in Pediatric Dentistry
+Pedodontics - Section 2: Diagnosis in Pediatric Dentistry
 Chapter 8: Radiographic Techniques
 Sources: TPD4 Reference Ch 8 (PDF p100-116) merged with TOP Reference 1.3 (PDF p26-35).
 Tables, flowcharts and angulations read from page images. CT, MRI, ultrasound and digital

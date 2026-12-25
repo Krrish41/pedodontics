@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 8: Cariology
+Pedodontics - Section 8: Cariology
 Chapter 41: Early Childhood Caries
 Sources: TPD4 Reference Ch 41 (PDF p546-556), merged with TOP Reference 5.4
 Nursing Caries and Rampant Caries (PDF p208-216), the TOP appendix tables

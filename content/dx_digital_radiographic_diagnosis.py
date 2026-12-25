@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 2: Diagnosis in Pediatric Dentistry
+Pedodontics - Section 2: Diagnosis in Pediatric Dentistry
 Chapter 9: Digital Radiographic Diagnosis
 Sources: TPD4 Reference Ch 9 (PDF p117-123) merged with the digital radiography, CT, TACT,
 MRI and ultrasound parts of TOP Reference 1.3 (PDF p32, p34).

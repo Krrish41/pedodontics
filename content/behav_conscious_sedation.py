@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 5: Behavioral Pedodontics
+Pedodontics - Section 5: Behavioral Pedodontics
 Chapter 22: Conscious Sedation
 Sources: TPD4 Reference (4th edition) Ch 22 (PDF p270-287; flow charts and the
 drug table read from the page images; the 3rd edition, TPD Reference p237-254,

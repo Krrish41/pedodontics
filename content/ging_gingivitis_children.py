@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 11: Gingiva and Periodontium in Children
+Pedodontics - Section 11: Gingiva and Periodontium in Children
 Chapter 58: Gingivitis in Children
 Sources: TPD4 Reference Ch 58 (PDF p739-743) merged with TOP Reference 13.1, gingival diseases (PDF p669-678).
 The 3rd edition (TPD Reference p679-683) has nothing beyond the 4th for this chapter.

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 10: Pediatric Endodontics
+Pedodontics - Section 10: Pediatric Endodontics
 Chapter 56: Rotary Endodontics in Primary Molars
 Source: TPD4 Reference Ch 56 (PDF p720-731), with the ProTaper protocol of the 3rd edition
 (TPD Reference, p669-671) kept where the 4th dropped it; Table 56.1 and the reciprocation table read from the

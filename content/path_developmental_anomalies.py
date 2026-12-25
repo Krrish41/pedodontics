@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 15: Pediatric Oral Pathology
+Pedodontics - Section 15: Pediatric Oral Pathology
 Chapter 73: Developmental Anomalies of Dentition
 Sources: TPD4 Reference Ch 73 (PDF p945-958). TOP Reference 3.2 (PDF p104-112) is merged in full in
 dent_primary_tooth_morphology.py; here only its differences are quoted beside TPD4.

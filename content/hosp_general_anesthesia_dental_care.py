@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 18: Advancements (shown in Hospital Dentistry and Drugs)
+Pedodontics - Section 18: Advancements (shown in Hospital Dentistry and Drugs)
 Chapter 85: General Anesthesia in Pediatric Dentistry
 Source: TPD4 Reference Ch 85 (PDF p1055-1061). New in the 4th edition. The checklist (Fig 85.3)
 was read from the page image. Definition, stages, drugs, monitoring and complications of general

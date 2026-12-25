@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 9: Restorative Dentistry
+Pedodontics - Section 9: Restorative Dentistry
 Chapter 48: Stainless Steel Crowns in Pediatric Dentistry
 Sources: TPD4 Reference Ch 48 (PDF p621-637) merged with TOP Reference 7.5 (PDF p321-332)
 and the AAPD Guideline "Pediatric Restorative Dentistry" (PDF p6-8), tagged AAPD Restorative.

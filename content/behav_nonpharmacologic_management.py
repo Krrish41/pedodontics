@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 5: Behavioral Pedodontics
+Pedodontics - Section 5: Behavioral Pedodontics
 Chapter 21: Nonpharmacologic Behavior Management
 Sources: TPD4 Reference (4th edition) Ch 21 (PDF p246-269; the 3rd edition, TPD
 Reference p214-236, has the same framework without the newer techniques), merged

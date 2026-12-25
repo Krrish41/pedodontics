@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 14: Dentistry for the Special Child
+Pedodontics - Section 14: Dentistry for the Special Child
 Chapter 71: Cleft Lip and Palate
 Sources: TPD4 Reference Ch 71 (PDF p911-928), merged with TOP Reference 11.4 Cleft Lip and
 Palate (PDF p581-597; tables and the striped Y read from the page images).

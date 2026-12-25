@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics Pro."""
+"""Interactive classification presets, spotters, comparison pairs and exam rubric for Pedodontics."""
 
 CLASSIFICATION_PRESETS = {
     "special_ch86_pnam_rationale": {

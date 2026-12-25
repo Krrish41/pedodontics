@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 18: Advancements (shown in Pulp Therapy)
+Pedodontics - Section 18: Advancements (shown in Pulp Therapy)
 Chapter 83: Concepts of Revascularization and Pulp Regeneration
 Source: TPD4 Reference Ch 83 (PDF p1040-1049). New in the 4th edition; TOP Reference has no
 chapter on it. The AAPD Guideline section on regenerative endodontics is in the Ch 55 module

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 10: Pediatric Endodontics
+Pedodontics - Section 10: Pediatric Endodontics
 Chapter 53: Endodontic Armamentarium
 Source: TPD4 Reference (4th edition) Ch 53 (PDF p675-682); ISO figures and the color code table (Figs 53.1
 to 53.3) read from the page image. The 3rd edition (TPD Reference, PDF p633-638) has nothing that the 4th

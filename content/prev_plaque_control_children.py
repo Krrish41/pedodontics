@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 6: Preventive Pedodontics
+Pedodontics - Section 6: Preventive Pedodontics
 Chapter 27: Plaque Control in Children
 Source: TPD4 Reference Ch 27 (PDF p326-344); checked against the 3rd edition,
 TPD Reference Ch 27 (PDF p296-316). TOP Reference has no matching

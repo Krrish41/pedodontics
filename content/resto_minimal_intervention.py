@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 9: Restorative Dentistry
+Pedodontics - Section 9: Restorative Dentistry
 Chapter 46: Minimal Intervention
 Sources: TPD4 Reference Ch 46 (PDF p609-613) merged with TOP Reference 7.4 (PDF p313-320)
 and the AAPD Guideline "Pediatric Restorative Dentistry" (PDF p1-3), tagged AAPD Restorative.

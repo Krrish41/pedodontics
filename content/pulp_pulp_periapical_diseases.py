@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 10: Pediatric Endodontics
+Pedodontics - Section 10: Pediatric Endodontics
 Chapter 51: Pulp and Periapical Diseases
 Sources: TPD4 Reference (4th edition) Ch 51 (PDF p657-663) merged with TOP Reference 8.1
 (Objectives and Diagnostic Procedures, PDF p335-339; tables read from page images). TPD Reference

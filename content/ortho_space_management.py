@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 7: Pediatric Orthodontics
+Pedodontics - Section 7: Pediatric Orthodontics
 Chapter 35: Pediatric Space Management
 Sources: TPD4 Reference Ch 35 (PDF p446-483), the parts of TPD Reference Ch 35 (PDF p418-448) that the
 4th edition dropped or gives differently, and TOP Reference 9.2 (PDF p388-408).

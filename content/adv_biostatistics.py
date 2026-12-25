@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 19: Research Methodology in Pedodontics
+Pedodontics - Section 19: Research Methodology in Pedodontics
 Chapter 87: Biostatistics in Dentistry
 Sources: TPD4 Reference Ch 87 (PDF p1075-1085) and TOP Reference 14.2, biostatistics part (PDF p703-706).
 The 3rd edition (TPD Reference Ch 82, p976-984) was compared: a few sampling lines only it has are tagged TPD.

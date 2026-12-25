@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 1: Introduction to Pediatric Dentistry
+Pedodontics - Section 1: Introduction to Pediatric Dentistry
 Chapter 4: Pedodontic Clinic
 Sources: TPD4 Reference Ch 4 (PDF p57-62) merged with the clinic parts of TOP Reference
 1.4 (PDF p36-41: environment, maintenance, chair position, Table 1.3). One line kept

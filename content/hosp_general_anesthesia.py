@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 13: Hospital Dentistry
+Pedodontics - Section 13: Hospital Dentistry
 Chapter 68: Principles of General Anesthesia
 Source: TPD4 Reference Ch 68 (PDF p874-882). TOP Reference covers general anesthesia inside its
 sedation chapter 4.4 (PDF p167-174); that text is in the Chapter 22 module of this portal

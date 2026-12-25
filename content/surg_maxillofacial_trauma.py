@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 12: Oral Surgical Procedures in Children
+Pedodontics - Section 12: Oral Surgical Procedures in Children
 Chapter 65: Maxillofacial Trauma in Children
 Sources: TPD4 Reference (4th edition) Ch 65 (PDF p844-856), merged with TOP Reference 10.4
 (PDF p497-532, maxillofacial parts: p497-518, p522). The 3rd edition (TPD Reference,

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 10: Pediatric Endodontics
+Pedodontics - Section 10: Pediatric Endodontics
 Chapter 55: Pulp Therapy for Nonvital Teeth
 Sources: TPD4 Reference Ch 55 (PDF p706-719), with TPD Reference (3rd edition, p657-667) values kept
 where they differ, merged with TOP Reference 8.2

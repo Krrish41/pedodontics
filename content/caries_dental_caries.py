@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 8: Cariology
+Pedodontics - Section 8: Cariology
 Chapter 38: Dental Caries
 Sources: TPD4 Reference (4th edition) Ch 38 (PDF p501-524; the 3rd edition, TPD Reference
 p466-489, has the same figures), merged with TOP Reference 5.1

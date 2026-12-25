@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 6: Preventive Pedodontics
+Pedodontics - Section 6: Preventive Pedodontics
 Chapter 28: Plaque Control for the Disabled Child
 Source: TPD4 Reference Ch 28 (PDF p345-350); checked against the 3rd edition,
 TPD Reference Ch 28 (PDF p317-322).

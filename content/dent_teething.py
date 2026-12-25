@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 4: Developmental Aspects of Dentition
+Pedodontics - Section 4: Developmental Aspects of Dentition
 Chapter 15: Teething
 Sources: TPD4 Reference Ch 15 (PDF p188-196) merged with the teething part of TOP Reference 3.1
 (PDF p100-101) and the precociously erupted teeth part of TOP Reference 3.3 (PDF p114).

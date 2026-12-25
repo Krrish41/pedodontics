@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 18: Advancements in Pediatric Dentistry
+Pedodontics - Section 18: Advancements in Pediatric Dentistry
 Chapter 81: Dental Implants in Children
 Source: TPD4 Reference Ch 81 (PDF p1030-1034). TOP Reference has no chapter on this subject.
 The 3rd edition (TPD Reference p969-973) was compared: same content, nothing extra.

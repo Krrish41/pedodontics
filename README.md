@@ -1,6 +1,6 @@
-<p align="center"><img src="favicon.svg" width="88" alt="Pedodontics Pro icon"></p>
+<p align="center"><img src="favicon.svg" width="88" alt="Pedodontics icon"></p>
 
-# Pedodontics Pro
+# Pedodontics
 
 **Year IV** in the [BDS Clinical Vault](https://krrish41.github.io/bds-vault/): Behaviour management, eruption and growth, caries prevention and fluorides, pulp therapy in primary and young teeth, space maintainers, and dental trauma.
 
@@ -52,15 +52,15 @@ If these notes help you, please [star the BDS Clinical Vault repository](https:/
 
 ## Books behind the notes
 
-The code after a fact names the book and the page, so you can open it and check. Where two books differ, the notes give the answer to write first and still cite both.
+The short name after a fact stands for the book, and the number is its page, so you can open it and check. Where two books differ, the notes give the answer to write first and still cite both.
 
-| Code | Book | Authors | Page numbers |
+| Book | Short name | Authors | Page numbers |
 | :--- | :--- | :--- | :--- |
-| `TPD4` | Textbook of Pediatric Dentistry, 4th edition | Nikhil Marwah | Printed page = page shown minus 36. |
-| `TOP` | Textbook of Pedodontics | Shobha Tandon | Printed page = page shown minus 7 (minus 11 from chapter 12.4). |
-| `TPD` | Textbook of Pediatric Dentistry, 3rd edition | Nikhil Marwah | Older edition, cited only where the 4th edition dropped or changed something. |
-| `AAPD` | American Academy of Pediatric Dentistry guidelines |  | Official guideline, cited by name. |
-| `IADT` | International Association of Dental Traumatology guidelines |  | Official guideline, cited by name. |
+| Textbook of Pediatric Dentistry, 4th edition | TPD4 | Nikhil Marwah | Printed page = page shown minus 36. |
+| Textbook of Pedodontics | TOP | Shobha Tandon | Printed page = page shown minus 7 (minus 11 from chapter 12.4). |
+| Textbook of Pediatric Dentistry, 3rd edition | TPD | Nikhil Marwah | Older edition, cited only where the 4th edition dropped or changed something. |
+| American Academy of Pediatric Dentistry guidelines | AAPD |  | Official guideline, cited by name. |
+| International Association of Dental Traumatology guidelines | IADT |  | Official guideline, cited by name. |
 
 These are study notes, not clinical guidance. Check every drug dose in a current formulary before using it on a patient.
 
@@ -68,15 +68,15 @@ These are study notes, not clinical guidance. Check every drug dose in a current
 
 | Year | Subject | Topics | Website | Notes (PDF) | Repository |
 | :--- | :--- | ---: | :--- | :--- | :--- |
-| III | **General Surgery Pro** | 24 | [Open](https://krrish41.github.io/general-surgery/) | [Download](https://krrish41.github.io/general-surgery/General_Surgery_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/general-surgery) |
-| III | **General Medicine Pro** | 21 | [Open](https://krrish41.github.io/General-Medicine/) | [Download](https://krrish41.github.io/General-Medicine/General_Medicine_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/General-Medicine) |
-| III | **Oral Pathology Pro** | 21 | [Open](https://krrish41.github.io/Oral-Pathology/) | [Download](https://krrish41.github.io/Oral-Pathology/Oral_Pathology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/Oral-Pathology) |
-| IV | **Prosthodontics Pro** | 266 | [Open](https://krrish41.github.io/prosthodontics/) | [Download](https://krrish41.github.io/prosthodontics/Prosthodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/prosthodontics) |
-| IV | **Oral and Maxillofacial Surgery Pro** | 480 | [Open](https://krrish41.github.io/oral-surgery/) | [Download](https://krrish41.github.io/oral-surgery/Oral_Surgery_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/oral-surgery) |
-| IV | **Periodontology Pro** | 308 | [Open](https://krrish41.github.io/periodontology/) | [Download](https://krrish41.github.io/periodontology/Periodontology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/periodontology) |
-| IV | **Orthodontics Pro** | 115 | [Open](https://krrish41.github.io/orthodontics/) | [Download](https://krrish41.github.io/orthodontics/Orthodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/orthodontics) |
-| IV | **Oral Medicine and Radiology Pro** | 971 | [Open](https://krrish41.github.io/oral-medicine-radiology/) | [Download](https://krrish41.github.io/oral-medicine-radiology/Oral_Medicine_and_Radiology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/oral-medicine-radiology) |
-| IV | **Pedodontics Pro (this one)** | 450 | [Open](https://krrish41.github.io/pedodontics/) | [Download](https://krrish41.github.io/pedodontics/Pedodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/pedodontics) |
+| III | **General Surgery** | 24 | [Open](https://krrish41.github.io/general-surgery/) | [Download](https://krrish41.github.io/general-surgery/General_Surgery_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/general-surgery) |
+| III | **General Medicine** | 21 | [Open](https://krrish41.github.io/General-Medicine/) | [Download](https://krrish41.github.io/General-Medicine/General_Medicine_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/General-Medicine) |
+| III | **Oral Pathology** | 21 | [Open](https://krrish41.github.io/Oral-Pathology/) | [Download](https://krrish41.github.io/Oral-Pathology/Oral_Pathology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/Oral-Pathology) |
+| IV | **Prosthodontics** | 266 | [Open](https://krrish41.github.io/prosthodontics/) | [Download](https://krrish41.github.io/prosthodontics/Prosthodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/prosthodontics) |
+| IV | **Oral and Maxillofacial Surgery** | 480 | [Open](https://krrish41.github.io/oral-surgery/) | [Download](https://krrish41.github.io/oral-surgery/Oral_Surgery_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/oral-surgery) |
+| IV | **Periodontology** | 308 | [Open](https://krrish41.github.io/periodontology/) | [Download](https://krrish41.github.io/periodontology/Periodontology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/periodontology) |
+| IV | **Orthodontics** | 115 | [Open](https://krrish41.github.io/orthodontics/) | [Download](https://krrish41.github.io/orthodontics/Orthodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/orthodontics) |
+| IV | **Oral Medicine and Radiology** | 971 | [Open](https://krrish41.github.io/oral-medicine-radiology/) | [Download](https://krrish41.github.io/oral-medicine-radiology/Oral_Medicine_and_Radiology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/oral-medicine-radiology) |
+| IV | **Pedodontics (this one)** | 450 | [Open](https://krrish41.github.io/pedodontics/) | [Download](https://krrish41.github.io/pedodontics/Pedodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/pedodontics) |
 
 ## For developers
 

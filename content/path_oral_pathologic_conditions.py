@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 15: Pediatric Oral Pathology
+Pedodontics - Section 15: Pediatric Oral Pathology
 Chapter 75: Common Oral Pathologic Conditions Associated with Pediatric Dentistry
 Sources: TPD4 Reference Ch 75 (PDF p970-982) and TOP Reference 13.2 (PDF p686-697).
 The 3rd edition (TPD Reference p910-922) was compared: same text, nothing extra.

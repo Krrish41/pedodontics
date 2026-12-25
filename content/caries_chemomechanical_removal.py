@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 8: Cariology
+Pedodontics - Section 8: Cariology
 Chapter 43: Chemomechanical Caries Removal
 Source: TPD4 Reference Ch 43 (PDF p563-571). TOP Reference has no matching
 chapter in Section 5.

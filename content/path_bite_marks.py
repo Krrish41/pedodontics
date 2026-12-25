@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 16: Forensic Pedodontics
+Pedodontics - Section 16: Forensic Pedodontics
 Chapter 77: Bite Marks
 Sources: TPD4 Reference Ch 77 (PDF p995-999) and TOP Reference 15.3 and 15.4 (PDF p717-721, p723-727).
 The 3rd edition (TPD Reference p934-938) was compared: same content, nothing extra.

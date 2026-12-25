@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 6: Preventive Pedodontics
+Pedodontics - Section 6: Preventive Pedodontics
 Infant Oral Health Care and Parent Counselling
 Source: TOP Reference 6.1 (PDF p217-224) and 6.2 (PDF p225-230).
 

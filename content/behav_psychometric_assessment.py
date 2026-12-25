@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 5: Behavioral Pedodontics
+Pedodontics - Section 5: Behavioral Pedodontics
 Chapter 20: Psychometric Assessment of Dental Fear and Anxiety
 Sources: TPD4 Reference (4th edition) Ch 20 (PDF p239-245; the 3rd edition, TPD Reference
 p207-213, has the same clinical content), merged with TOP Reference 4.2

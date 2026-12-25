@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 5: Behavioral Pedodontics
+Pedodontics - Section 5: Behavioral Pedodontics
 Chapter 18: Child Psychology
 Sources: TPD4 Reference (4th edition) Ch 18 (PDF p217-232), merged with TOP Reference 4.1
 (PDF p128-136) and TOP appendix item 8, Comparison of psychological theories (PDF p737).

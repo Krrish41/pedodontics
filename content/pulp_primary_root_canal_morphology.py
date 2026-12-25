@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 10: Pediatric Endodontics
+Pedodontics - Section 10: Pediatric Endodontics
 Chapter 50: Primary Root Canal Morphology
 Source: TPD4 Reference (4th edition) Ch 50 (PDF p651-656); wall measurements read from the page
 images of Figs 50.2 to 50.11. The 3rd edition (TPD Reference, PDF p609-615) has the same content.

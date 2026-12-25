@@ -1,4 +1,4 @@
-# Pedodontics Pro: Master Notes
+# Pedodontics: Master Notes
 
 All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds-vault/)
 
@@ -6,11 +6,11 @@ All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds
 
 **Books behind these notes**
 
-- **TPD4** = Textbook of Pediatric Dentistry, 4th edition (Nikhil Marwah). Printed page = page shown minus 36.
-- **TOP** = Textbook of Pedodontics (Shobha Tandon). Printed page = page shown minus 7 (minus 11 from chapter 12.4).
-- **TPD** = Textbook of Pediatric Dentistry, 3rd edition (Nikhil Marwah). Older edition, cited only where the 4th edition dropped or changed something.
-- **AAPD** = American Academy of Pediatric Dentistry guidelines. Official guideline, cited by name.
-- **IADT** = International Association of Dental Traumatology guidelines. Official guideline, cited by name.
+- **Textbook of Pediatric Dentistry, 4th edition** (TPD4), Nikhil Marwah. Printed page = page shown minus 36.
+- **Textbook of Pedodontics** (TOP), Shobha Tandon. Printed page = page shown minus 7 (minus 11 from chapter 12.4).
+- **Textbook of Pediatric Dentistry, 3rd edition** (TPD), Nikhil Marwah. Older edition, cited only where the 4th edition dropped or changed something.
+- **American Academy of Pediatric Dentistry guidelines** (AAPD). Official guideline, cited by name.
+- **International Association of Dental Traumatology guidelines** (IADT). Official guideline, cited by name.
 
 ## Contents
 

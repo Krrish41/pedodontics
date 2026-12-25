@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 8: Cariology
+Pedodontics - Section 8: Cariology
 Chapter 39: Caries Risk Assessment
 Sources: TPD4 Reference Ch 39 (PDF p525-533), merged with TOP Reference 5.2
 Caries Risk Factors (PDF p192-202) and the AAPD Guideline on caries-risk

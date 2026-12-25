@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 18: Advancements (shown in Preventive Dentistry)
+Pedodontics - Section 18: Advancements (shown in Preventive Dentistry)
 Chapter 84: Silver Diamine Fluoride
 Source: TPD4 Reference Ch 84 (PDF p1050-1054). New in the 4th edition; TOP Reference has no
 chapter on it. The AAPD Guideline on SDF (efficacy table, stepwise technique, adverse effects)

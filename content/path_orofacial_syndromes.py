@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 15: Pediatric Oral Pathology
+Pedodontics - Section 15: Pediatric Oral Pathology
 Chapter 74: Common Orofacial Syndromes in Children
 Sources: TPD4 Reference Ch 74 (PDF p959-969) and TOP Reference 11.5, Table 11.21 (PDF p598-603, p612-615).
 The 3rd edition (TPD Reference p897-909) was compared: same text, nothing extra.

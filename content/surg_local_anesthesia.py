@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 12: Oral Surgical Procedures in Children
+Pedodontics - Section 12: Oral Surgical Procedures in Children
 Chapter 61: Local Anesthesia
 Sources: TPD4 Reference Ch 61 (PDF p770-789), revised from the 3rd edition (TPD Reference, p709-726),
 merged with TOP Reference 10.1 (PDF p468-477).

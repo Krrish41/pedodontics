@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 4: Developmental Aspects of Dentition
+Pedodontics - Section 4: Developmental Aspects of Dentition
 Chapter 14: Tooth Eruption and Shedding
 Sources: TPD4 Reference Ch 14 (PDF p177-187) merged with TOP Reference 3.1 (PDF p92-103,
 teething part kept for Chapter 15) and TOP appendix items 6a and 6b (PDF p734-735).

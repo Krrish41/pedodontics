@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 12: Oral Surgical Procedures in Children
+Pedodontics - Section 12: Oral Surgical Procedures in Children
 Chapter 63: Traumatic Injuries to Anterior Teeth
 Sources: TPD4 Reference (4th edition) Ch 63 (PDF p801-835), merged with TOP Reference 10.4
 (PDF p497-532, dental parts; the maxillofacial parts are in Chapter 65) and the

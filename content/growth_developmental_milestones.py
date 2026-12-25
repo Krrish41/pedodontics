@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 3: Growth and Development
+Pedodontics - Section 3: Growth and Development
 Chapter 10: Developmental Milestones in Children
 Sources: TPD4 Reference Ch 10 (PDF p127-141), read in full; two chart entries that the 3rd edition
 (TPD Reference, PDF p96-97) puts at another month are kept beside it; merged with the stages of postnatal growth and

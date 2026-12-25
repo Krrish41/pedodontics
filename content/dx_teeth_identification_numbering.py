@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 2: Diagnosis in Pediatric Dentistry
+Pedodontics - Section 2: Diagnosis in Pediatric Dentistry
 Chapter 7: Teeth Identification and Numbering Systems
 Sources: TPD4 Reference Ch 7 (PDF p92-99; Table 7.1 and Figs 7.1 to 7.8 read from page
 images) merged with the FDI paragraph of TOP Reference 1.2 (PDF p16).

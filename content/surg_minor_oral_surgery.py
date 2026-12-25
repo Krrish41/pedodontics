@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 12: Oral Surgical Procedures in Children
+Pedodontics - Section 12: Oral Surgical Procedures in Children
 Chapter 64: Pediatric Minor Oral Surgery
 Sources: TPD4 Reference (4th edition) Ch 64 (PDF p836-843), merged with TOP Reference 10.3
 (PDF p483-496). The 3rd edition (TPD Reference, PDF p770-779) has the same clinical content.

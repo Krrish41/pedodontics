@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 17: Lasers in Pediatric Dentistry
+Pedodontics - Section 17: Lasers in Pediatric Dentistry
 Chapter 78: Introduction, Principle and Types of Laser
 Source: TPD4 Reference Ch 78 (PDF p1003-1011). TOP Reference has no laser chapter.
 The 3rd edition (TPD Reference p941-950) was compared: same content, nothing extra.

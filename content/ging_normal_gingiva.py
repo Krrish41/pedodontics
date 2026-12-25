@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 11: Gingiva and Periodontium in Children
+Pedodontics - Section 11: Gingiva and Periodontium in Children
 Chapter 57: Normal Features of Gingiva
 Sources: TPD4 Reference Ch 57 (PDF p735-738) merged with TOP Reference 13.1, normal periodontium (PDF p665-669).
 The 3rd edition (TPD Reference p675-678) has nothing beyond the 4th for this chapter.

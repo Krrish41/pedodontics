@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 1: Introduction to Pediatric Dentistry
+Pedodontics - Section 1: Introduction to Pediatric Dentistry
 Chapter 1: Introduction
 Sources: TPD4 Reference Ch 1 (PDF p39-46) merged with TOP Reference 1.1 (PDF p8-12).
 The 3rd edition (TPD Reference) adds nothing beyond wording to this chapter.

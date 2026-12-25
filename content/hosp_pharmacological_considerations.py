@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 13: Hospital Dentistry
+Pedodontics - Section 13: Hospital Dentistry
 Chapter 69: Pharmacological Considerations in Pediatric Dentistry
 Source: TPD4 Reference Ch 69 (PDF p883-885); TPD Reference Ch 69 (3rd edition, PDF p822 to 824) for the
 AAPD analgesic and antibiotic guidelines, which the 4th edition dropped; TOP Reference 10.5, Commonly used Drugs in Children

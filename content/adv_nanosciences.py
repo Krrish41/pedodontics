@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 18: Advancements in Pediatric Dentistry
+Pedodontics - Section 18: Advancements in Pediatric Dentistry
 Chapter 80: Applications of Nanosciences in Pediatric Dentistry
 Source: TPD4 Reference Ch 80 (PDF p1025-1029). TOP Reference has no chapter on this subject.
 The 3rd edition (TPD Reference p964-968) was compared: same content, nothing extra.

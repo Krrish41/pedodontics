@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 9: Restorative Dentistry
+Pedodontics - Section 9: Restorative Dentistry
 Chapter 49: Anterior Crowns in Pediatric Dentistry
 Sources: TPD4 Reference Ch 49 (PDF p638-648) merged with TOP Reference 7.5 (polycarbonate crowns
 and open faced crowns, PDF p321-322, p331-332) and the AAPD Guideline "Pediatric Restorative

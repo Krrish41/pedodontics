@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 9: Restorative Dentistry
+Pedodontics - Section 9: Restorative Dentistry
 Chapter 45: Commonly Used Restorative Materials in Pediatric Dentistry
 Sources: TPD4 Reference Ch 45 (PDF p592-608) merged with TOP Reference 7.4 (PDF p299-313)
 and the AAPD Guideline "Pediatric Restorative Dentistry" (PDF p1-6), tagged AAPD Restorative.

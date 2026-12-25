@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 10: Pediatric Endodontics
+Pedodontics - Section 10: Pediatric Endodontics
 Chapter 54: Pulp Therapy for Vital Teeth
 Sources: TPD4 Reference Ch 54 (4th edition, PDF p683-705), merged with TOP Reference 8.2
 (PDF p342-354, p364) and the AAPD Guideline on pulp therapy (pages 1-7, tagged as guideline).

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 5: Behavioral Pedodontics
+Pedodontics - Section 5: Behavioral Pedodontics
 Chapter 19: Fear and Anxiety
 Sources: TPD4 Reference (4th edition) Ch 19 (PDF p233-238; the 3rd edition, TPD Reference
 p200-206, has the same clinical content), merged with TOP Reference 4.2

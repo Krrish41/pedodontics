@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 4: Developmental Aspects of Dentition
+Pedodontics - Section 4: Developmental Aspects of Dentition
 Chapter 17: Morphology of Primary Dentition, with Common Developmental Disturbances of Teeth
 Sources: TPD4 Reference Ch 17 (PDF p211-214), TPD Reference (3rd edition) Ch 17 (PDF p175-179) only where marked, and TOP Reference 3.2 (PDF p104-112).
 TOP Reference has no section on the morphology of individual primary teeth, so topics 1 and 2 are TPD4 only;

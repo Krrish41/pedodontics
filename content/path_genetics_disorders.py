@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Genetics in Pediatric Dentistry, Part 1: Basics and Disorders
+Pedodontics - Genetics in Pediatric Dentistry, Part 1: Basics and Disorders
 Source: TOP Reference 12.1 to 12.3 (PDF p621-648). TPD4 Reference and TPD Reference have no chapter on genetics.
 In the scan, p635-636 repeat p633-634, and p645-646 repeat p643-644.
 

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 7: Pediatric Orthodontics
+Pedodontics - Section 7: Pediatric Orthodontics
 Chapter 33: Myofunctional Therapy
 Sources: TPD4 Reference Ch 33 (PDF p424-435), with the 3rd edition (TPD Reference, PDF p397-407) where it differs,
 merged with the functional jaw orthopaedics part of

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 6: Preventive Pedodontics
+Pedodontics - Section 6: Preventive Pedodontics
 Chapter 29: Fluorides
 Sources: TPD4 Reference Ch 29 (PDF p351-376), checked against the 3rd edition,
 TPD Reference Ch 29 (PDF p323-348), merged with TOP Reference 6.5 and 6.6

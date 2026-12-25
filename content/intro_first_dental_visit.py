@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 1: Introduction to Pediatric Dentistry
+Pedodontics - Section 1: Introduction to Pediatric Dentistry
 Chapter 2: First Dental Visit
 Source: TPD4 Reference Ch 2 (PDF p47-52). TOP Reference has no matching chapter;
 its first-visit statements are in 6.1 (see the infant oral health topics).

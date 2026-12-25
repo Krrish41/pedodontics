@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Pedodontics Pro - Section 17: Lasers in Pediatric Dentistry
+Pedodontics - Section 17: Lasers in Pediatric Dentistry
 Chapter 79: Applications and Hazards of Laser
 Source: TPD4 Reference Ch 79 (PDF p1012-1022). TOP Reference has no laser chapter.
 The 3rd edition (TPD Reference p951-961) was compared: same content, nothing extra.
